@@ -6911,23 +6911,32 @@ const STORE_COUPONS: Coupon[] = [
     // Link da parceria como veio (Bruno, 28/11/2026): o site com os parâmetros do programa ZZInflu.
     offerUrl: 'https://zzmall.com.br/?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia',
     brandIcon: 'ZZ',
+    brandLogo: '/images/about/partners/zz-mall.png',
+    brandLogoAlt: 'Marca ZZ Mall',
+    bubble: { src: '/images/logos/bolinhas/zz-mall.png', background: '#000000' },
+    brandWatermark: '/images/logos/watermarks/zz-mall.webp',
     brandColor: '#000000',
+    cartPrint: {
+      src: '/images/reviews/zz-mall/cupom-zz-mall-sacola-com-voucher.webp',
+      alt: 'Sacola da ZZ Mall com o voucher ZZCUPOM43177 aplicado: sandália de R$ 199,90 por R$ 169,92, a linha Desconto Influ e o total de R$ 169,92',
+      aspectRatio: 2.802,
+    },
     code: 'ZZCUPOM43177',
     codeFieldLabel: 'Possui voucher?',
-    discount: '10% OFF',
-    discountNumber: 10,
+    discount: 'Até 20% OFF',
+    discountNumber: 20,
     category: 'Sapatos, bolsas, roupas e acessórios de Arezzo, Schutz, Anacapri, Vans e Vicenza',
     hubCategory: 'moda',
     shortDescription: 'sapatos, bolsas e roupas de Arezzo, Schutz, Anacapri, Vans e Vicenza no site da ZZ Mall',
     longDescription:
-      'O cupom ZZ Mall ZZCUPOM43177 dá 10% OFF em sapatos, bolsas, roupas e acessórios de marcas como Arezzo, Schutz, Anacapri, Vans e Vicenza. O código vai no campo "Possui voucher?" da sacola, e o desconto aparece em cada peça antes do pagamento. O parcelamento vai até 10x sem juros no cartão.',
-    metaTitle: 'Cupom ZZ Mall: 10% OFF com ZZCUPOM43177',
+      'O cupom ZZ Mall ZZCUPOM43177 dá até 20% OFF na Black Friday em sapatos, bolsas, roupas e acessórios de marcas como Arezzo, Schutz, Anacapri, Vans e Vicenza, para quem compra pela primeira vez e para quem já é cliente: 15% com uma peça na sacola e 20% com duas ou mais. O código vai no campo "Possui voucher?" da sacola, e o desconto aparece em cada peça antes do pagamento. O parcelamento vai até 10x sem juros no cartão.',
+    metaTitle: 'Cupom ZZ Mall: até 20% OFF com ZZCUPOM43177',
     metaTitleMonth: true,
     metaDescription:
-      'Cupom ZZ Mall: ZZCUPOM43177 dá 10% OFF em Arezzo, Schutz, Anacapri, Vans e Vicenza. O código vai no campo de voucher da sacola, com até 10x sem juros.',
+      'Cupom ZZ Mall: ZZCUPOM43177 dá até 20% OFF na Black Friday em Arezzo, Schutz, Anacapri e Vans, para cliente novo ou antigo: 15% em uma peça, 20% em duas.',
     eligibleCategories: 'Produtos do site da ZZ Mall sem remarcação, segundo a regra do programa; a sacola mostra o desconto em cada peça',
     validity: 'Cupom ativo enquanto a parceria estiver vigente',
-    reusable: 'A loja não informa limite de uso; confira o desconto na sacola antes de pagar',
+    reusable: 'Pode ser usado por clientes novos e antigos',
     shipping: 'Frete grátis nas compras acima de R$ 399,99, segundo o aviso do site; abaixo disso, frete e prazo calculados na sacola pelo CEP',
     combinable:
       'No teste da sacola, soma com as promoções da loja, inclusive em peça remarcada; a regra do programa fala em produtos sem remarcação, então confira o desconto em cada peça. Vale com cartão e Pix',
@@ -6953,17 +6962,22 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Qual é o cupom de desconto da ZZ Mall?',
         answer:
-          'É o ZZCUPOM43177, com 10% OFF no site da ZZ Mall, em marcas como Arezzo, Schutz, Anacapri, Vans e Vicenza. O código vai no campo "Possui voucher?" da sacola.',
+          'É o ZZCUPOM43177, com até 20% OFF na Black Friday no site da ZZ Mall, em marcas como Arezzo, Schutz, Anacapri, Vans e Vicenza. O código vai no campo "Possui voucher?" da sacola.',
       },
       {
         question: 'Quanto de desconto o cupom ZZCUPOM43177 dá?',
         answer:
-          '10% OFF, pela regra do programa. No nosso teste, na Black Friday, o desconto foi maior: 15% numa sandália de R$ 199,90, que saiu por R$ 169,92, e 20% com duas peças na sacola.',
+          'Na Black Friday, até 20% OFF: no nosso teste, 15% numa sandália de R$ 199,90, que saiu por R$ 169,92, e 20% em cada peça com duas na sacola. Fora da campanha, a regra do programa é 10% OFF.',
       },
       {
         question: 'O cupom ZZ Mall vale em produto em promoção?',
         answer:
           'Pela regra do programa, o código vale nos produtos sem remarcação. No nosso teste, na Black Friday, ele entrou também numa bolsa remarcada, de R$ 745,00, que saiu por R$ 633,25. A sacola mostra o desconto em cada peça: confira antes de pagar.',
+      },
+      {
+        question: 'O cupom ZZ Mall vale na primeira compra e para quem já é cliente?',
+        answer:
+          'Vale nos dois casos, com o mesmo percentual: o ZZCUPOM43177 dá o desconto para quem compra na ZZ Mall pela primeira vez e para quem já comprou.',
       },
       {
         question: 'Onde coloco o cupom na ZZ Mall?',
@@ -7008,7 +7022,7 @@ const STORE_COUPONS: Coupon[] = [
     ],
     monthlyHighlight: {
       scope: 'no site da ZZ Mall',
-      note: 'Arezzo, Schutz, Anacapri, Vans e Vicenza, com até 10x sem juros',
+      note: 'Até 20% OFF na Black Friday: 15% com uma peça e 20% com duas ou mais',
     },
     status: 'ativo',
     featured: false,

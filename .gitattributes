@@ -104,6 +104,7 @@ public/images/about/partners/temu.png -text export-ignore
 public/images/about/partners/toda-up-icon.png -text export-ignore
 public/images/about/partners/toda-up.png -text export-ignore
 public/images/about/partners/wap.png -text export-ignore
+public/images/about/partners/zz-mall.png -text export-ignore
 public/images/authors/bruno-luiz.webp -text export-ignore
 public/images/logos/bolinhas/adaptogen.png -text export-ignore
 public/images/logos/bolinhas/aliexpress.png -text export-ignore
@@ -148,6 +149,7 @@ public/images/logos/bolinhas/starlink.png -text export-ignore
 public/images/logos/bolinhas/temu.png -text export-ignore
 public/images/logos/bolinhas/toda-up.png -text export-ignore
 public/images/logos/bolinhas/yesstyle.png -text export-ignore
+public/images/logos/bolinhas/zz-mall.png -text export-ignore
 public/images/logos/logo-em-casa-com-cecilia.png -text export-ignore
 public/images/logos/watermarks/adaptogen.webp -text export-ignore
 public/images/logos/watermarks/aliexpress.webp -text export-ignore
@@ -191,6 +193,7 @@ public/images/logos/watermarks/starlink.webp -text export-ignore
 public/images/logos/watermarks/temu.webp -text export-ignore
 public/images/logos/watermarks/toda-up.webp -text export-ignore
 public/images/logos/watermarks/yesstyle.webp -text export-ignore
+public/images/logos/watermarks/zz-mall.webp -text export-ignore
 public/images/logos/yesstyle.jpg -text export-ignore
 public/images/photos/BRU-1.jpg -text export-ignore
 public/images/recipes/air-fryer/batatas-rusticas-crocantes-na-air-fryer.jpg -text export-ignore
@@ -3888,6 +3891,7 @@ public/images/reviews/yesstyle/yesstyle-vale-a-pena-hero-ko.webp -text export-ig
 public/images/reviews/yesstyle/yesstyle-vale-a-pena-hero-pt.webp -text export-ignore
 public/images/reviews/yesstyle/yesstyle-vale-a-pena-hero-zh-hans.webp -text export-ignore
 public/images/reviews/yesstyle/yesstyle-vale-a-pena-hero-zh-hant.webp -text export-ignore
+public/images/reviews/zz-mall/cupom-zz-mall-sacola-com-voucher.webp -text export-ignore
 public/images/universe/damie-hero-cecilia.webp -text export-ignore
 public/images/universe/dicas-hero-promos.webp -text export-ignore
 public/videos/reviews/damie/poltrona-reclinavel-damie-2-0-hero-loop.mp4 -text export-ignore

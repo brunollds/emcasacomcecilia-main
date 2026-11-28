@@ -46,8 +46,19 @@ Títulos dos agregadores e de outro criador com código ZZInflu: todos destacam 
 produto remarcado não vai ao título, no máximo em asterisco no cartão. Os agregadores anunciam códigos da própria
 loja de 10% a 20%.
 
+## Mídia da Marca
+
+| Arquivo | Origem | Ajuste |
+|---|---|---|
+| `about/partners/zz-mall.png`, `logos/bolinhas/zz-mall.png`, `logos/watermarks/zz-mall.webp` | `https://www.zzmall.com.br/images/zzmall/logo.svg`, lido em 28/11/2026 | Letreiro branco sobre preto (256 × 256); bolinha com o ZZ' recortado do letreiro, branco, 512 × 512 transparente, disco preto; marca-d'água do letreiro em grafite |
+| `reviews/zz-mall/cupom-zz-mall-sacola-com-voucher.webp` | Print da sacola do teste de 28/11/2026, sem login | Recorte da sacola; mostra os 15% da Black Friday: trocar quando o percentual mudar |
+
+## Página
+
+- Destaque "Até 20% OFF" enquanto durar a Black Friday (Bruno, 28/11/2026); depois, voltar a 10% (`discount`, `discountNumber`, título, descrição, abertura, FAQ do desconto, destaque do mês e a linha da trava em `scripts/test-coupon-offer-modes.ts`).
+- Vale para clientes novos e antigos, sem diferença de percentual (Bruno, 28/11/2026).
+
 ## Pendências
 
-- Logo, bolinha e marca-d'água (fluxo de mídia) e a marca na `/sobre`.
-- Print da sacola com o código (`cartPrint`).
+- Reteste depois da campanha: percentual e produto remarcado; trocar o print.
 - Artigos (como usar, primeira compra, "é boa?"): sessão de artigos, por handoff.
