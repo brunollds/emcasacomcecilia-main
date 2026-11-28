@@ -22,7 +22,7 @@
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/presentes/presente-de-natal-para-namorado-ou-marido-hero-pt-v1.webp",
-  "imageAlt": "Capa provisória do guia de presente de Natal para namorado ou marido, com body splash, camiseta e garrafa térmica.",
+  "imageAlt": "Capa do guia de presente de Natal para namorado ou marido, com o nome das lojas",
   "imageFit": "contain",
   "imageAspect": "landscape",
   "contentSections": [
@@ -35,21 +35,21 @@
     {
       "heading": "Gosto e tamanho antes de escolher",
       "paragraphs": [
-        "Body splash é gosto. A ficha da Barbour's descreve o volume e o formato do produto, mas quem decide é quem vai receber. Camiseta é tamanho, e a tabela de medidas muda de uma peça para outra na BAW.",
-        "Antes de escolher a camiseta, saiba da regra de troca: a BAW troca só por crédito, no CPF de quem comprou, sem troca peça por peça. Quem dá o presente e não recebe o crédito precisa saber disso antes de pagar."
+        "Body splash é gosto. A ficha da Barbour's descreve o volume e o formato do produto, mas quem decide é quem vai receber. Camiseta é tamanho, e a medida vem da ficha de cada peça da BAW.",
+        "Antes de escolher a camiseta, saiba da regra de troca: a BAW troca só por crédito, sem troca peça por peça. O crédito fica com quem comprou, não com quem ganhou a camiseta, e é bom saber disso antes de pagar."
       ]
     },
     {
       "heading": "Como ler as faixas",
       "paragraphs": [
-        "A faixa vale pelo preço de tabela da loja, não pelo preço de um dia de promoção. Na Barbour's, a faixa usa o que a loja cobra fora de campanha. Os valores das tabelas abaixo são os lidos em 27/11, e cada um deve ser conferido de novo antes da compra."
+        "A faixa vale pelo preço de tabela da loja, não pelo preço de um dia de promoção. Na Barbour's, a faixa usa o que a loja cobra fora de campanha. Os valores das tabelas abaixo são os lidos em 27/11, e cada um deve ser conferido de novo antes da compra. Os preços da tabela são sem código. CECILIALINHARES na Barbour's dá 15%, BAWEMCASACOMCECILIA na BAW, 10%, e CECILIAA na Gocase, 5%."
       ]
     },
     {
       "heading": "Até R$ 100",
       "paragraphs": [
         "O body splash Homme de 200 ml é a entrada da linha masculina da Barbour's, em seis versões: Bold, Seduction, Ocean, Signature, Midnight e Urban. Se ele já tem um cheiro de preferência, compre o mesmo nome; se não tem, a [ficha dos body splash Homme](/reviews/barbours-body-splash-masculino) é o que dá para comparar.",
-        "A capinha de time sem nome da Gocase entra aqui quando ele tem um time. A camiseta da BAW só entra nessa faixa se a peça custar até 100 reais na tabela, conferida por item."
+        "A capinha de time sem nome da Gocase entra aqui quando ele tem um time. Em capinha com promoção da própria loja, o código pode não entrar; confira no carrinho."
       ],
       "comparisonTable": {
         "caption": "Preço de tabela. Sem frete, que depende do CEP e do mínimo de cada loja.",
@@ -71,6 +71,12 @@
             "Gocase",
             "R$ 89,90",
             "CECILIAA"
+          ],
+          [
+            "Camiseta BR Regular de R$ 99",
+            "BAW",
+            "R$ 99",
+            "BAWEMCASACOMCECILIA"
           ]
         ]
       }
@@ -81,7 +87,7 @@
         "Aqui entram o kit de 2 body splash e a garrafa térmica Urban. O kit faz sentido quando você já sabe o nome que ele usa; a térmica serve a quem leva garrafa para o treino ou para o trabalho. As camisetas da BAW de faixa intermediária também cabem aqui, peça a peça."
       ],
       "comparisonTable": {
-        "caption": "Preço de tabela. A camiseta da BAW foi lida por categoria: confira o preço de cada peça antes de escolher a faixa.",
+        "caption": "Preço de tabela. Camiseta da BAW: confira o preço de cada peça antes de escolher a faixa.",
         "headers": [
           "Presente",
           "Loja",
@@ -102,9 +108,9 @@
             "CECILIAA"
           ],
           [
-            "Camiseta BR Regular, por peça",
+            "Camiseta BR Regular acima de R$ 100",
             "BAW",
-            "De R$ 99 a R$ 119",
+            "até R$ 119",
             "BAWEMCASACOMCECILIA"
           ]
         ]
@@ -113,10 +119,10 @@
     {
       "heading": "Acima de R$ 150",
       "paragraphs": [
-        "Kit de 3 e kit de 6 body splash, garrafas térmicas Fresh e Flip Pro, e as camisetas da BAW de tabela mais alta, que chegam a R$ 159 na leitura por categoria. O kit de 6 faz sentido quando o presente é para quem já usa a linha Homme da Barbour's."
+        "Esta faixa tem kit de 3 e kit de 6 body splash, garrafas térmicas Fresh e Flip Pro, e as camisetas da BAW de tabela mais alta, que chegam a R$ 159 na leitura por categoria. O kit de 6 faz sentido quando o presente é para quem já usa a linha Homme da Barbour's."
       ],
       "comparisonTable": {
-        "caption": "Preço de tabela. Camisetas da BAW por categoria, até R$ 159; confira a peça antes de comprar.",
+        "caption": "Preço de tabela. Camisetas da BAW por categoria, acima de R$ 150 e até R$ 159; confira a peça antes de comprar.",
         "headers": [
           "Presente",
           "Loja",
@@ -149,9 +155,9 @@
             "CECILIAA"
           ],
           [
-            "Camiseta BR Regular e outras de faixa alta",
+            "Camisetas de tabela mais alta",
             "BAW",
-            "Até R$ 159",
+            "acima de R$ 150, até R$ 159",
             "BAWEMCASACOMCECILIA"
           ]
         ]
@@ -161,7 +167,7 @@
       "heading": "Camiseta da BAW: tamanho e uso",
       "paragraphs": [
         "A tabela de medidas da BAW fica na ficha de cada peça, na aba Descrição, e não existe um guia único da loja. Quem vai usar a camiseta é quem define o tamanho, então pegue a medida da tabela da peça e não a de outra marca. Veja o [passo a passo da tabela de medidas da BAW](/reviews/tabela-medidas-baw).",
-        "A Barbour's e a Gocase não vendem roupa: o que está nesta faixa é body splash, kit, garrafa térmica e capinha."
+        "Na Barbour's e na Gocase não há tamanho de roupa: o que está nesta faixa é body splash, kit, garrafa térmica e capinha."
       ],
       "styling": {
         "layout": "tags",
@@ -185,8 +191,8 @@
     {
       "heading": "Frete e prazo",
       "paragraphs": [
-        "A Barbour's tem frete grátis acima de um valor que muda por região. A BAW calcula frete e prazo pelo CEP no carrinho. Na Gocase, a entrega Normal é grátis acima de R$ 199,90 em parte dos estados e acima de R$ 399 nos demais; a lista está na central de ajuda, e vale o que a loja mostrar no carrinho.",
-        "O prazo é o que a loja informa depois do CEP. Antes de pagar, veja a data e confira se ela cabe no seu planejamento."
+        "A Barbour's tem frete grátis acima de um valor que muda por região. A BAW calcula frete e prazo pelo CEP no carrinho. Na Gocase, a entrega Normal tem frete grátis a partir de um valor que muda por estado; vale o que o carrinho mostrar.",
+        "O prazo é o que a loja informa depois do CEP. No carrinho, confira a data de entrega; nenhuma das três lojas promete chegada até o Natal."
       ]
     },
     {
@@ -218,9 +224,9 @@
     {
       "heading": "Qual presente escolher",
       "paragraphs": [
-        "Se ele já tem um cheiro de preferência, a Barbour's é o caminho. Se você não sabe o gosto dele nem o tamanho da camiseta, a garrafa térmica da Gocase é a escolha com menos risco na faixa de 150 reais."
+        "Se ele já tem um cheiro de preferência, a Barbour's é o caminho, com o [cupom Barbour's](/cupons/barbours). Se você não sabe o gosto dele nem o tamanho da camiseta, a garrafa térmica da Gocase é a escolha com menos risco na faixa de 150 reais, com o [cupom Gocase](/cupons/gocase). Este guia não cobre presente gamer ou nerd: nenhuma das três lojas tem item desses temas na leitura."
       ],
-      "emphasis": "Sem saber o gosto dele, eu começaria pela garrafa térmica: não depende de cheiro nem de tamanho.",
+      "emphasis": "Sem saber o gosto dele, eu começaria pela garrafa térmica, que não depende de cheiro nem de tamanho.",
       "links": [
         {
           "label": "Ver body splash Homme na Barbour's",
@@ -246,8 +252,8 @@
         "O que dar de Natal para namorado até 100 reais? Body splash Homme de 200 ml da Barbour's ou a capinha de time sem nome da Gocase, conforme o que ele curte. A ficha da loja descreve o produto; o gosto é de quem vai receber.",
         "Dá para trocar camiseta de presente? Na BAW, sim, mas só por crédito, no CPF de quem comprou, em até 7 dias corridos do recebimento, com a peça sem uso e a etiqueta.",
         "A capinha com nome pode ser trocada? Não. Item personalizado da Gocase só volta por defeito de fabricação.",
-        "O código vale na Black Friday? Os três códigos valem nas lojas enquanto as parcerias estiverem ativas, mas o percentual pode mudar; confira no carrinho.",
-        "Dá para usar mais de um código no mesmo pedido? Não. Cada loja aceita um código por pedido."
+        "O código vale em produto em promoção? Vale nas três lojas, sobre o preço promocional; confira o desconto no carrinho.",
+        "Dá para usar um código em outra loja? Cada código vale só na própria loja: CECILIALINHARES na Barbour's, BAWEMCASACOMCECILIA na BAW e CECILIAA na Gocase."
       ]
     }
   ],
@@ -268,7 +274,7 @@
     "baw",
     "gocase"
   ],
-  "editorialNote": "Preços e frete lidos nas lojas e nas páginas de política; carrinho com código conferido na redação. Sem uso dos produtos. Somos parceiros das lojas citadas e podemos receber comissão pelos códigos.",
+  "editorialNote": "Feito com as informações dos sites oficiais; ninguém da equipe usou os produtos. Somos parceiros das lojas citadas e podemos receber comissão pelos códigos.",
   "relatedArticles": [
     {
       "slug": "presente-amigo-secreto-masculino"

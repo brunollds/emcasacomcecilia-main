@@ -22,30 +22,92 @@
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/presentes/presente-de-natal-para-crianca-de-1-a-3-anos-hero-pt-v1.webp",
-  "imageAlt": "Capa provisória do guia Presente de Natal para criança de 1 a 3 anos, com brinquedos de madeira da Cola e Decora.",
+  "imageAlt": "Capa do guia de presente de Natal para criança de 1 a 3 anos, com o cupom EMCASACOMCECILIA",
   "imageFit": "contain",
   "imageAspect": "landscape",
   "contentSections": [
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "Para dar a uma criança de 1 a 3 anos, comece pela idade que a ficha do brinquedo informa: a loja só traz essa idade em nove dos quarenta itens de madeira. O código EMCASACOMCECILIA dá 10% OFF na Cola e Decora para cliente novo e antigo. Escolha pela faixa de preço e confira o frete no carrinho."
+        "Para dar a uma criança de 1 a 3 anos, comece pela idade que a ficha do brinquedo informa: a loja só traz essa idade em 9 dos 40 itens de madeira. O código EMCASACOMCECILIA dá 10% OFF na Cola e Decora para cliente novo e antigo. Escolha pela faixa de preço e confira o frete no carrinho."
       ]
     },
     {
       "heading": "A idade da ficha vem primeiro",
       "paragraphs": [
-        "A ficha de cada brinquedo traz a idade como “Idade recomendada” ou “a partir de”. Dos 40 brinquedos de madeira que a loja mostra na busca por brinquedo, só nove têm essa informação: três para 12 meses, dois para 18 meses e quatro para 3 anos. Nos outros, a loja não informa a idade indicada, e este texto não completa com palpite, nem pela faixa de preço nem pelo nome do brinquedo.",
-        "Nenhuma ficha lida começa antes de 12 meses. Se a criança é menor que isso, a lista não serve de guia. Quando a ficha não traz idade, confira a indicação na embalagem antes de pagar."
+        "A ficha de cada brinquedo traz a idade como “Idade recomendada” ou “a partir de”. Dos 40 brinquedos de madeira que a loja mostra na busca por brinquedo, 9 têm essa informação: três fichas indicam 12 meses, duas indicam 18 meses e quatro indicam 3 anos. Nos outros, a loja não informa a idade indicada, e não completamos com palpite, nem pela faixa de preço nem pelo nome do brinquedo.",
+        "Nenhuma ficha lida começa antes de 12 meses. Se a criança é menor que isso, a lista não serve de guia. Os quatro de 3 anos são para quem já fez 3; a Carretinha de Encaixe diz “acima de 3 anos”. Para 1 e 2 anos, ficam os cinco de 12 e de 18 meses.",
+        "Quando a ficha não traz idade, pergunte à loja antes de comprar ou escolha um dos 9 com idade informada. Na dúvida sobre o que serve para a criança, o pediatra."
       ]
+    },
+    {
+      "heading": "Por idade",
+      "paragraphs": [
+        "Os nove com idade informada, agrupados pela idade da ficha."
+      ],
+      "comparisonTable": {
+        "caption": "Idade da ficha e preço de tabela, lidos no catálogo da loja em 27/11.",
+        "headers": [
+          "Idade na ficha",
+          "Brinquedo",
+          "Preço de tabela"
+        ],
+        "rows": [
+          [
+            "12 meses",
+            "Aramado Foguete (12 meses ou mais)",
+            "R$ 229,90"
+          ],
+          [
+            "12 meses",
+            "Mesa Musical",
+            "R$ 399,90"
+          ],
+          [
+            "12 meses",
+            "Floresta Aramada",
+            "R$ 399,90"
+          ],
+          [
+            "18 meses",
+            "Vilarejo",
+            "R$ 199,90"
+          ],
+          [
+            "18 meses",
+            "Cidadela",
+            "R$ 399,90"
+          ],
+          [
+            "3 anos",
+            "Carretinha de Encaixe (acima de 3 anos)",
+            "R$ 249,90"
+          ],
+          [
+            "3 anos",
+            "Kit Batedeira",
+            "R$ 299,90"
+          ],
+          [
+            "3 anos",
+            "Caixa Registradora",
+            "R$ 399,90"
+          ],
+          [
+            "3 anos",
+            "Super Cafeteria",
+            "R$ 399,90"
+          ]
+        ]
+      }
     },
     {
       "heading": "Preço de tabela por faixa",
       "paragraphs": [
-        "Cada brinquedo entra na menor faixa em que cabe pelo preço de tabela, sem o riscado e sem a promoção do dia. Quando a loja mostra o preço de um item com desconto, a faixa não muda por causa dele."
+        "Cada brinquedo entra na menor faixa em que cabe pelo preço cheio da loja."
       ],
       "comparisonTable": {
-        "caption": "Preço de tabela e idade da ficha, lidos no catálogo da loja em 27/11. Os demais itens de cozinha e mercadinho, de R$ 329,90 a R$ 699,90, ficam de fora até cada preço ser conferido.",
+        "caption": "A loja tem ainda cozinhas e mercadinhos de R$ 329,90 a R$ 699,90, fora desta tabela.",
         "headers": [
           "Faixa",
           "Brinquedo",
@@ -53,71 +115,186 @@
           "Preço de tabela"
         ],
         "rows": [
-          ["Até R$ 150", "Carrinho Jacaré", "A loja não informa a idade indicada", "R$ 89,90"],
-          ["Até R$ 150", "Carrinho Dinossauro", "A loja não informa a idade indicada", "R$ 89,90"],
-          ["Até R$ 150", "Alfabeto de Encaixe", "A loja não informa a idade indicada", "R$ 119,90"],
-          ["Até R$ 150", "Alfabeto Crocodilo", "A loja não informa a idade indicada", "R$ 119,90"],
-          ["Até R$ 150", "Cavalo", "A loja não informa a idade indicada", "R$ 129,90"],
-          ["Até R$ 150", "Linha Cortando", "A loja não informa a idade indicada", "R$ 149,90"],
-          ["Até R$ 200", "Chocalho de Ursinho", "A loja não informa a idade indicada", "R$ 169,90"],
-          ["Até R$ 200", "Vilarejo", "18 meses", "R$ 199,90"],
-          ["Até R$ 200", "Bichos de puxar", "A loja não informa a idade indicada", "R$ 199,90"],
-          ["Até R$ 250", "Aramado Foguete", "12 meses ou mais", "R$ 229,90"],
-          ["Até R$ 250", "Temperos e Saladas", "A loja não informa a idade indicada", "R$ 229,90"],
-          ["Até R$ 250", "Frutas Diversas", "A loja não informa a idade indicada", "R$ 229,90"],
-          ["Até R$ 250", "Carretinha de Encaixe", "Acima de 3 anos", "R$ 249,90"],
-          ["Até R$ 300", "Minha Horta", "A loja não informa a idade indicada", "R$ 259,90"],
-          ["Até R$ 300", "Kit Feirinha", "A loja não informa a idade indicada", "R$ 259,90"],
-          ["Até R$ 300", "Kit Pizzaiolo", "A loja não informa a idade indicada", "R$ 299,90"],
-          ["Até R$ 300", "Bolo de Aniversário", "A loja não informa a idade indicada", "R$ 299,90"],
-          ["Até R$ 300", "Kit Batedeira", "3 anos", "R$ 299,90"],
-          ["Até R$ 400", "Mesa Musical", "12 meses", "R$ 399,90"],
-          ["Até R$ 400", "Floresta Aramada", "12 meses", "R$ 399,90"],
-          ["Até R$ 400", "Cidadela", "18 meses", "R$ 399,90"],
-          ["Até R$ 400", "Caixa Registradora", "3 anos", "R$ 399,90"],
-          ["Até R$ 400", "Super Cafeteria", "3 anos", "R$ 399,90"]
+          [
+            "Até R$ 150",
+            "Carrinho Jacaré",
+            "A loja não informa a idade indicada",
+            "R$ 89,90"
+          ],
+          [
+            "Até R$ 150",
+            "Carrinho Dinossauro",
+            "A loja não informa a idade indicada",
+            "R$ 89,90"
+          ],
+          [
+            "Até R$ 150",
+            "Alfabeto de Encaixe",
+            "A loja não informa a idade indicada",
+            "R$ 119,90"
+          ],
+          [
+            "Até R$ 150",
+            "Alfabeto Crocodilo",
+            "A loja não informa a idade indicada",
+            "R$ 119,90"
+          ],
+          [
+            "Até R$ 150",
+            "Cavalo",
+            "A loja não informa a idade indicada",
+            "R$ 129,90"
+          ],
+          [
+            "Até R$ 150",
+            "Linha Cortando",
+            "A loja não informa a idade indicada",
+            "R$ 149,90"
+          ],
+          [
+            "Até R$ 200",
+            "Chocalho de Ursinho",
+            "A loja não informa a idade indicada",
+            "R$ 169,90"
+          ],
+          [
+            "Até R$ 200",
+            "Vilarejo",
+            "18 meses",
+            "R$ 199,90"
+          ],
+          [
+            "Até R$ 200",
+            "Bichos de puxar",
+            "A loja não informa a idade indicada",
+            "R$ 199,90"
+          ],
+          [
+            "Até R$ 250",
+            "Aramado Foguete",
+            "12 meses ou mais",
+            "R$ 229,90"
+          ],
+          [
+            "Até R$ 250",
+            "Temperos e Saladas",
+            "A loja não informa a idade indicada",
+            "R$ 229,90"
+          ],
+          [
+            "Até R$ 250",
+            "Frutas Diversas",
+            "A loja não informa a idade indicada",
+            "R$ 229,90"
+          ],
+          [
+            "Até R$ 250",
+            "Carretinha de Encaixe",
+            "Acima de 3 anos",
+            "R$ 249,90"
+          ],
+          [
+            "Até R$ 300",
+            "Minha Horta",
+            "A loja não informa a idade indicada",
+            "R$ 259,90"
+          ],
+          [
+            "Até R$ 300",
+            "Kit Feirinha",
+            "A loja não informa a idade indicada",
+            "R$ 259,90"
+          ],
+          [
+            "Até R$ 300",
+            "Kit Pizzaiolo",
+            "A loja não informa a idade indicada",
+            "R$ 299,90"
+          ],
+          [
+            "Até R$ 300",
+            "Bolo de Aniversário",
+            "A loja não informa a idade indicada",
+            "R$ 299,90"
+          ],
+          [
+            "Até R$ 300",
+            "Kit Batedeira",
+            "3 anos",
+            "R$ 299,90"
+          ],
+          [
+            "Até R$ 400",
+            "Mesa Musical",
+            "12 meses",
+            "R$ 399,90"
+          ],
+          [
+            "Até R$ 400",
+            "Floresta Aramada",
+            "12 meses",
+            "R$ 399,90"
+          ],
+          [
+            "Até R$ 400",
+            "Cidadela",
+            "18 meses",
+            "R$ 399,90"
+          ],
+          [
+            "Até R$ 400",
+            "Caixa Registradora",
+            "3 anos",
+            "R$ 399,90"
+          ],
+          [
+            "Até R$ 400",
+            "Super Cafeteria",
+            "3 anos",
+            "R$ 399,90"
+          ]
         ]
       }
     },
     {
-      "heading": "O que a ficha diz da madeira",
+      "heading": "Material",
       "paragraphs": [
-        "O catálogo lista os brinquedos como de madeira. A equipe não tocou em nenhum deles, então o material e o acabamento são o que a ficha de cada um informa. Este texto não afirma certificação nem selo de nenhum brinquedo."
+        "A loja lista os 40 como brinquedos de madeira. Ninguém da equipe viu as peças; material e acabamento são os da ficha de cada uma."
       ]
     },
     {
       "heading": "Frete, prazo e troca",
       "paragraphs": [
-        "O carrinho mostra frete grátis a partir de R$ 599 para as regiões Sul e Sudeste. Em outras regiões, veja o valor depois de digitar o CEP. A etiqueta de envio imediato aparece em todos os itens, mas não é prazo de entrega: a data para o seu endereço aparece no carrinho, depois do CEP.",
+        "A loja anuncia frete grátis a partir de R$ 599. A página fala em todo o Brasil, mas o carrinho já mostrou a regra só para Sul e Sudeste. Informe o CEP e confira antes de pagar. A etiqueta de envio imediato aparece em todos os itens, mas não é prazo de entrega: o prazo para o seu endereço sai pelo CEP, na etapa de pagamento.",
         "A loja aceita troca em até 7 dias corridos do recebimento, com o produto sem uso, na embalagem original e com etiquetas e nota fiscal. A troca é feita pelo portal da loja. O carrinho também informa a primeira devolução grátis."
       ]
     },
     {
       "heading": "Cupom e promoção",
       "paragraphs": [
-        "O código EMCASACOMCECILIA dá 10% OFF na Cola e Decora para cliente novo e para quem já comprou. No teste feito com quadro e prateleira, o cupom entrou sobre o preço de promoção. Num brinquedo, confira no carrinho se o desconto aparece com o valor que você vê.",
-        "O passo a passo do carrinho está em [como usar o cupom Cola e Decora](/reviews/cupom-colaedecora-como-usar)."
+        "O código EMCASACOMCECILIA dá 10% OFF em todo o site e soma com as promoções: no nosso teste, entrou sobre o preço promocional de um quadro e de uma prateleira. No brinquedo, veja o aviso Cupom aplicado antes de finalizar.",
+        "Regras e passo a passo estão em [cupom Cola e Decora](/cupons/colaedecora)."
       ]
     },
     {
       "heading": "Perguntas frequentes",
       "bullets": [
         "Qual brinquedo dar para criança de 1 ano? A lista com 12 meses tem Mesa Musical, Floresta Aramada e Aramado Foguete, este com a indicação de 12 meses ou mais. Confira a idade do brinquedo que escolher.",
-        "E se a ficha não trouxer idade? Confira a idade indicada na embalagem antes de comprar. A tabela não completa a informação que a loja não dá.",
+        "E se a ficha não trouxer idade? Pergunte à loja antes de comprar ou escolha um dos 9 com idade informada. Na dúvida sobre o que serve para a criança, o pediatra.",
         "Dá para trocar brinquedo de presente? Dá, em até 7 dias corridos do recebimento, com o produto sem uso, na embalagem original e com etiquetas e nota fiscal.",
-        "O cupom vale com promoção? No teste com quadro e prateleira, sim. Num brinquedo, confira no carrinho.",
-        "Tem frete grátis? Sim, a partir de R$ 599 para as regiões Sul e Sudeste, conforme o carrinho. Em outras regiões, veja o valor depois do CEP."
+        "O cupom vale com promoção? Vale. No nosso teste, os 10% entraram sobre o preço de promoção de um quadro e de uma prateleira.",
+        "Tem frete grátis? Tem, a partir de R$ 599, segundo a loja. A região muda entre a página e o carrinho, então confira com o seu CEP."
       ]
     }
   ],
   "decision": {
     "takeIf": [
       "A criança tem de 12 meses a 3 anos e a ficha do brinquedo informa essa idade.",
-      "Você quer uma peça de madeira e já sabe em que faixa de preço cabe."
+      "Você quer um brinquedo de madeira e tem um teto de preço definido."
     ],
     "skipIf": [
-      "A criança tem menos de 12 meses: nenhuma ficha lida começa antes disso.",
-      "A ficha não traz idade e você não consegue conferir a indicação na embalagem antes de comprar."
+      "A criança tem menos de 12 meses, idade em que nenhuma ficha lida começa.",
+      "A ficha não traz idade e a loja não confirma a indicação antes da compra."
     ]
   },
   "pros": [],

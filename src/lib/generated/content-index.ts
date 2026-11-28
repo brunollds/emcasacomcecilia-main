@@ -367768,7 +367768,7 @@ const reviewsChunk2: unknown[] = [
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/presentes/presente-de-natal-para-namorado-ou-marido-hero-pt-v1.webp",
-    "imageAlt": "Capa provisória do guia de presente de Natal para namorado ou marido, com body splash, camiseta e garrafa térmica.",
+    "imageAlt": "Capa do guia de presente de Natal para namorado ou marido, com o nome das lojas",
     "imageFit": "contain",
     "imageAspect": "landscape",
     "contentSections": [
@@ -367781,21 +367781,21 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Gosto e tamanho antes de escolher",
         "paragraphs": [
-          "Body splash é gosto. A ficha da Barbour's descreve o volume e o formato do produto, mas quem decide é quem vai receber. Camiseta é tamanho, e a tabela de medidas muda de uma peça para outra na BAW.",
-          "Antes de escolher a camiseta, saiba da regra de troca: a BAW troca só por crédito, no CPF de quem comprou, sem troca peça por peça. Quem dá o presente e não recebe o crédito precisa saber disso antes de pagar."
+          "Body splash é gosto. A ficha da Barbour's descreve o volume e o formato do produto, mas quem decide é quem vai receber. Camiseta é tamanho, e a medida vem da ficha de cada peça da BAW.",
+          "Antes de escolher a camiseta, saiba da regra de troca: a BAW troca só por crédito, sem troca peça por peça. O crédito fica com quem comprou, não com quem ganhou a camiseta, e é bom saber disso antes de pagar."
         ]
       },
       {
         "heading": "Como ler as faixas",
         "paragraphs": [
-          "A faixa vale pelo preço de tabela da loja, não pelo preço de um dia de promoção. Na Barbour's, a faixa usa o que a loja cobra fora de campanha. Os valores das tabelas abaixo são os lidos em 27/11, e cada um deve ser conferido de novo antes da compra."
+          "A faixa vale pelo preço de tabela da loja, não pelo preço de um dia de promoção. Na Barbour's, a faixa usa o que a loja cobra fora de campanha. Os valores das tabelas abaixo são os lidos em 27/11, e cada um deve ser conferido de novo antes da compra. Os preços da tabela são sem código. CECILIALINHARES na Barbour's dá 15%, BAWEMCASACOMCECILIA na BAW, 10%, e CECILIAA na Gocase, 5%."
         ]
       },
       {
         "heading": "Até R$ 100",
         "paragraphs": [
           "O body splash Homme de 200 ml é a entrada da linha masculina da Barbour's, em seis versões: Bold, Seduction, Ocean, Signature, Midnight e Urban. Se ele já tem um cheiro de preferência, compre o mesmo nome; se não tem, a [ficha dos body splash Homme](/reviews/barbours-body-splash-masculino) é o que dá para comparar.",
-          "A capinha de time sem nome da Gocase entra aqui quando ele tem um time. A camiseta da BAW só entra nessa faixa se a peça custar até 100 reais na tabela, conferida por item."
+          "A capinha de time sem nome da Gocase entra aqui quando ele tem um time. Em capinha com promoção da própria loja, o código pode não entrar; confira no carrinho."
         ],
         "comparisonTable": {
           "caption": "Preço de tabela. Sem frete, que depende do CEP e do mínimo de cada loja.",
@@ -367817,6 +367817,12 @@ const reviewsChunk2: unknown[] = [
               "Gocase",
               "R$ 89,90",
               "CECILIAA"
+            ],
+            [
+              "Camiseta BR Regular de R$ 99",
+              "BAW",
+              "R$ 99",
+              "BAWEMCASACOMCECILIA"
             ]
           ]
         }
@@ -367827,7 +367833,7 @@ const reviewsChunk2: unknown[] = [
           "Aqui entram o kit de 2 body splash e a garrafa térmica Urban. O kit faz sentido quando você já sabe o nome que ele usa; a térmica serve a quem leva garrafa para o treino ou para o trabalho. As camisetas da BAW de faixa intermediária também cabem aqui, peça a peça."
         ],
         "comparisonTable": {
-          "caption": "Preço de tabela. A camiseta da BAW foi lida por categoria: confira o preço de cada peça antes de escolher a faixa.",
+          "caption": "Preço de tabela. Camiseta da BAW: confira o preço de cada peça antes de escolher a faixa.",
           "headers": [
             "Presente",
             "Loja",
@@ -367848,9 +367854,9 @@ const reviewsChunk2: unknown[] = [
               "CECILIAA"
             ],
             [
-              "Camiseta BR Regular, por peça",
+              "Camiseta BR Regular acima de R$ 100",
               "BAW",
-              "De R$ 99 a R$ 119",
+              "até R$ 119",
               "BAWEMCASACOMCECILIA"
             ]
           ]
@@ -367859,10 +367865,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Acima de R$ 150",
         "paragraphs": [
-          "Kit de 3 e kit de 6 body splash, garrafas térmicas Fresh e Flip Pro, e as camisetas da BAW de tabela mais alta, que chegam a R$ 159 na leitura por categoria. O kit de 6 faz sentido quando o presente é para quem já usa a linha Homme da Barbour's."
+          "Esta faixa tem kit de 3 e kit de 6 body splash, garrafas térmicas Fresh e Flip Pro, e as camisetas da BAW de tabela mais alta, que chegam a R$ 159 na leitura por categoria. O kit de 6 faz sentido quando o presente é para quem já usa a linha Homme da Barbour's."
         ],
         "comparisonTable": {
-          "caption": "Preço de tabela. Camisetas da BAW por categoria, até R$ 159; confira a peça antes de comprar.",
+          "caption": "Preço de tabela. Camisetas da BAW por categoria, acima de R$ 150 e até R$ 159; confira a peça antes de comprar.",
           "headers": [
             "Presente",
             "Loja",
@@ -367895,9 +367901,9 @@ const reviewsChunk2: unknown[] = [
               "CECILIAA"
             ],
             [
-              "Camiseta BR Regular e outras de faixa alta",
+              "Camisetas de tabela mais alta",
               "BAW",
-              "Até R$ 159",
+              "acima de R$ 150, até R$ 159",
               "BAWEMCASACOMCECILIA"
             ]
           ]
@@ -367907,7 +367913,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Camiseta da BAW: tamanho e uso",
         "paragraphs": [
           "A tabela de medidas da BAW fica na ficha de cada peça, na aba Descrição, e não existe um guia único da loja. Quem vai usar a camiseta é quem define o tamanho, então pegue a medida da tabela da peça e não a de outra marca. Veja o [passo a passo da tabela de medidas da BAW](/reviews/tabela-medidas-baw).",
-          "A Barbour's e a Gocase não vendem roupa: o que está nesta faixa é body splash, kit, garrafa térmica e capinha."
+          "Na Barbour's e na Gocase não há tamanho de roupa: o que está nesta faixa é body splash, kit, garrafa térmica e capinha."
         ],
         "styling": {
           "layout": "tags",
@@ -367931,8 +367937,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Frete e prazo",
         "paragraphs": [
-          "A Barbour's tem frete grátis acima de um valor que muda por região. A BAW calcula frete e prazo pelo CEP no carrinho. Na Gocase, a entrega Normal é grátis acima de R$ 199,90 em parte dos estados e acima de R$ 399 nos demais; a lista está na central de ajuda, e vale o que a loja mostrar no carrinho.",
-          "O prazo é o que a loja informa depois do CEP. Antes de pagar, veja a data e confira se ela cabe no seu planejamento."
+          "A Barbour's tem frete grátis acima de um valor que muda por região. A BAW calcula frete e prazo pelo CEP no carrinho. Na Gocase, a entrega Normal tem frete grátis a partir de um valor que muda por estado; vale o que o carrinho mostrar.",
+          "O prazo é o que a loja informa depois do CEP. No carrinho, confira a data de entrega; nenhuma das três lojas promete chegada até o Natal."
         ]
       },
       {
@@ -367964,9 +367970,9 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Qual presente escolher",
         "paragraphs": [
-          "Se ele já tem um cheiro de preferência, a Barbour's é o caminho. Se você não sabe o gosto dele nem o tamanho da camiseta, a garrafa térmica da Gocase é a escolha com menos risco na faixa de 150 reais."
+          "Se ele já tem um cheiro de preferência, a Barbour's é o caminho, com o [cupom Barbour's](/cupons/barbours). Se você não sabe o gosto dele nem o tamanho da camiseta, a garrafa térmica da Gocase é a escolha com menos risco na faixa de 150 reais, com o [cupom Gocase](/cupons/gocase). Este guia não cobre presente gamer ou nerd: nenhuma das três lojas tem item desses temas na leitura."
         ],
-        "emphasis": "Sem saber o gosto dele, eu começaria pela garrafa térmica: não depende de cheiro nem de tamanho.",
+        "emphasis": "Sem saber o gosto dele, eu começaria pela garrafa térmica, que não depende de cheiro nem de tamanho.",
         "links": [
           {
             "label": "Ver body splash Homme na Barbour's",
@@ -367992,8 +367998,8 @@ const reviewsChunk2: unknown[] = [
           "O que dar de Natal para namorado até 100 reais? Body splash Homme de 200 ml da Barbour's ou a capinha de time sem nome da Gocase, conforme o que ele curte. A ficha da loja descreve o produto; o gosto é de quem vai receber.",
           "Dá para trocar camiseta de presente? Na BAW, sim, mas só por crédito, no CPF de quem comprou, em até 7 dias corridos do recebimento, com a peça sem uso e a etiqueta.",
           "A capinha com nome pode ser trocada? Não. Item personalizado da Gocase só volta por defeito de fabricação.",
-          "O código vale na Black Friday? Os três códigos valem nas lojas enquanto as parcerias estiverem ativas, mas o percentual pode mudar; confira no carrinho.",
-          "Dá para usar mais de um código no mesmo pedido? Não. Cada loja aceita um código por pedido."
+          "O código vale em produto em promoção? Vale nas três lojas, sobre o preço promocional; confira o desconto no carrinho.",
+          "Dá para usar um código em outra loja? Cada código vale só na própria loja: CECILIALINHARES na Barbour's, BAWEMCASACOMCECILIA na BAW e CECILIAA na Gocase."
         ]
       }
     ],
@@ -368014,7 +368020,7 @@ const reviewsChunk2: unknown[] = [
       "baw",
       "gocase"
     ],
-    "editorialNote": "Preços e frete lidos nas lojas e nas páginas de política; carrinho com código conferido na redação. Sem uso dos produtos. Somos parceiros das lojas citadas e podemos receber comissão pelos códigos.",
+    "editorialNote": "Feito com as informações dos sites oficiais; ninguém da equipe usou os produtos. Somos parceiros das lojas citadas e podemos receber comissão pelos códigos.",
     "relatedArticles": [
       {
         "slug": "presente-amigo-secreto-masculino"
@@ -368057,30 +368063,92 @@ const reviewsChunk2: unknown[] = [
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/presentes/presente-de-natal-para-crianca-de-1-a-3-anos-hero-pt-v1.webp",
-    "imageAlt": "Capa provisória do guia Presente de Natal para criança de 1 a 3 anos, com brinquedos de madeira da Cola e Decora.",
+    "imageAlt": "Capa do guia de presente de Natal para criança de 1 a 3 anos, com o cupom EMCASACOMCECILIA",
     "imageFit": "contain",
     "imageAspect": "landscape",
     "contentSections": [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Para dar a uma criança de 1 a 3 anos, comece pela idade que a ficha do brinquedo informa: a loja só traz essa idade em nove dos quarenta itens de madeira. O código EMCASACOMCECILIA dá 10% OFF na Cola e Decora para cliente novo e antigo. Escolha pela faixa de preço e confira o frete no carrinho."
+          "Para dar a uma criança de 1 a 3 anos, comece pela idade que a ficha do brinquedo informa: a loja só traz essa idade em 9 dos 40 itens de madeira. O código EMCASACOMCECILIA dá 10% OFF na Cola e Decora para cliente novo e antigo. Escolha pela faixa de preço e confira o frete no carrinho."
         ]
       },
       {
         "heading": "A idade da ficha vem primeiro",
         "paragraphs": [
-          "A ficha de cada brinquedo traz a idade como “Idade recomendada” ou “a partir de”. Dos 40 brinquedos de madeira que a loja mostra na busca por brinquedo, só nove têm essa informação: três para 12 meses, dois para 18 meses e quatro para 3 anos. Nos outros, a loja não informa a idade indicada, e este texto não completa com palpite, nem pela faixa de preço nem pelo nome do brinquedo.",
-          "Nenhuma ficha lida começa antes de 12 meses. Se a criança é menor que isso, a lista não serve de guia. Quando a ficha não traz idade, confira a indicação na embalagem antes de pagar."
+          "A ficha de cada brinquedo traz a idade como “Idade recomendada” ou “a partir de”. Dos 40 brinquedos de madeira que a loja mostra na busca por brinquedo, 9 têm essa informação: três fichas indicam 12 meses, duas indicam 18 meses e quatro indicam 3 anos. Nos outros, a loja não informa a idade indicada, e não completamos com palpite, nem pela faixa de preço nem pelo nome do brinquedo.",
+          "Nenhuma ficha lida começa antes de 12 meses. Se a criança é menor que isso, a lista não serve de guia. Os quatro de 3 anos são para quem já fez 3; a Carretinha de Encaixe diz “acima de 3 anos”. Para 1 e 2 anos, ficam os cinco de 12 e de 18 meses.",
+          "Quando a ficha não traz idade, pergunte à loja antes de comprar ou escolha um dos 9 com idade informada. Na dúvida sobre o que serve para a criança, o pediatra."
         ]
+      },
+      {
+        "heading": "Por idade",
+        "paragraphs": [
+          "Os nove com idade informada, agrupados pela idade da ficha."
+        ],
+        "comparisonTable": {
+          "caption": "Idade da ficha e preço de tabela, lidos no catálogo da loja em 27/11.",
+          "headers": [
+            "Idade na ficha",
+            "Brinquedo",
+            "Preço de tabela"
+          ],
+          "rows": [
+            [
+              "12 meses",
+              "Aramado Foguete (12 meses ou mais)",
+              "R$ 229,90"
+            ],
+            [
+              "12 meses",
+              "Mesa Musical",
+              "R$ 399,90"
+            ],
+            [
+              "12 meses",
+              "Floresta Aramada",
+              "R$ 399,90"
+            ],
+            [
+              "18 meses",
+              "Vilarejo",
+              "R$ 199,90"
+            ],
+            [
+              "18 meses",
+              "Cidadela",
+              "R$ 399,90"
+            ],
+            [
+              "3 anos",
+              "Carretinha de Encaixe (acima de 3 anos)",
+              "R$ 249,90"
+            ],
+            [
+              "3 anos",
+              "Kit Batedeira",
+              "R$ 299,90"
+            ],
+            [
+              "3 anos",
+              "Caixa Registradora",
+              "R$ 399,90"
+            ],
+            [
+              "3 anos",
+              "Super Cafeteria",
+              "R$ 399,90"
+            ]
+          ]
+        }
       },
       {
         "heading": "Preço de tabela por faixa",
         "paragraphs": [
-          "Cada brinquedo entra na menor faixa em que cabe pelo preço de tabela, sem o riscado e sem a promoção do dia. Quando a loja mostra o preço de um item com desconto, a faixa não muda por causa dele."
+          "Cada brinquedo entra na menor faixa em que cabe pelo preço cheio da loja."
         ],
         "comparisonTable": {
-          "caption": "Preço de tabela e idade da ficha, lidos no catálogo da loja em 27/11. Os demais itens de cozinha e mercadinho, de R$ 329,90 a R$ 699,90, ficam de fora até cada preço ser conferido.",
+          "caption": "A loja tem ainda cozinhas e mercadinhos de R$ 329,90 a R$ 699,90, fora desta tabela.",
           "headers": [
             "Faixa",
             "Brinquedo",
@@ -368230,44 +368298,44 @@ const reviewsChunk2: unknown[] = [
         }
       },
       {
-        "heading": "O que a ficha diz da madeira",
+        "heading": "Material",
         "paragraphs": [
-          "O catálogo lista os brinquedos como de madeira. A equipe não tocou em nenhum deles, então o material e o acabamento são o que a ficha de cada um informa. Este texto não afirma certificação nem selo de nenhum brinquedo."
+          "A loja lista os 40 como brinquedos de madeira. Ninguém da equipe viu as peças; material e acabamento são os da ficha de cada uma."
         ]
       },
       {
         "heading": "Frete, prazo e troca",
         "paragraphs": [
-          "O carrinho mostra frete grátis a partir de R$ 599 para as regiões Sul e Sudeste. Em outras regiões, veja o valor depois de digitar o CEP. A etiqueta de envio imediato aparece em todos os itens, mas não é prazo de entrega: a data para o seu endereço aparece no carrinho, depois do CEP.",
+          "A loja anuncia frete grátis a partir de R$ 599. A página fala em todo o Brasil, mas o carrinho já mostrou a regra só para Sul e Sudeste. Informe o CEP e confira antes de pagar. A etiqueta de envio imediato aparece em todos os itens, mas não é prazo de entrega: o prazo para o seu endereço sai pelo CEP, na etapa de pagamento.",
           "A loja aceita troca em até 7 dias corridos do recebimento, com o produto sem uso, na embalagem original e com etiquetas e nota fiscal. A troca é feita pelo portal da loja. O carrinho também informa a primeira devolução grátis."
         ]
       },
       {
         "heading": "Cupom e promoção",
         "paragraphs": [
-          "O código EMCASACOMCECILIA dá 10% OFF na Cola e Decora para cliente novo e para quem já comprou. No teste feito com quadro e prateleira, o cupom entrou sobre o preço de promoção. Num brinquedo, confira no carrinho se o desconto aparece com o valor que você vê.",
-          "O passo a passo do carrinho está em [como usar o cupom Cola e Decora](/reviews/cupom-colaedecora-como-usar)."
+          "O código EMCASACOMCECILIA dá 10% OFF em todo o site e soma com as promoções: no nosso teste, entrou sobre o preço promocional de um quadro e de uma prateleira. No brinquedo, veja o aviso Cupom aplicado antes de finalizar.",
+          "Regras e passo a passo estão em [cupom Cola e Decora](/cupons/colaedecora)."
         ]
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual brinquedo dar para criança de 1 ano? A lista com 12 meses tem Mesa Musical, Floresta Aramada e Aramado Foguete, este com a indicação de 12 meses ou mais. Confira a idade do brinquedo que escolher.",
-          "E se a ficha não trouxer idade? Confira a idade indicada na embalagem antes de comprar. A tabela não completa a informação que a loja não dá.",
+          "E se a ficha não trouxer idade? Pergunte à loja antes de comprar ou escolha um dos 9 com idade informada. Na dúvida sobre o que serve para a criança, o pediatra.",
           "Dá para trocar brinquedo de presente? Dá, em até 7 dias corridos do recebimento, com o produto sem uso, na embalagem original e com etiquetas e nota fiscal.",
-          "O cupom vale com promoção? No teste com quadro e prateleira, sim. Num brinquedo, confira no carrinho.",
-          "Tem frete grátis? Sim, a partir de R$ 599 para as regiões Sul e Sudeste, conforme o carrinho. Em outras regiões, veja o valor depois do CEP."
+          "O cupom vale com promoção? Vale. No nosso teste, os 10% entraram sobre o preço de promoção de um quadro e de uma prateleira.",
+          "Tem frete grátis? Tem, a partir de R$ 599, segundo a loja. A região muda entre a página e o carrinho, então confira com o seu CEP."
         ]
       }
     ],
     "decision": {
       "takeIf": [
         "A criança tem de 12 meses a 3 anos e a ficha do brinquedo informa essa idade.",
-        "Você quer uma peça de madeira e já sabe em que faixa de preço cabe."
+        "Você quer um brinquedo de madeira e tem um teto de preço definido."
       ],
       "skipIf": [
-        "A criança tem menos de 12 meses: nenhuma ficha lida começa antes disso.",
-        "A ficha não traz idade e você não consegue conferir a indicação na embalagem antes de comprar."
+        "A criança tem menos de 12 meses, idade em que nenhuma ficha lida começa.",
+        "A ficha não traz idade e a loja não confirma a indicação antes da compra."
       ]
     },
     "pros": [],
@@ -368320,30 +368388,36 @@ const reviewsChunk2: unknown[] = [
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/presentes/presente-de-natal-para-avo-e-pais-idosos-hero-pt-v1.webp",
-    "imageAlt": "Travesseiro e cobertor da I Wanna Sleep ao lado de uma máquina Dolce Gusto, com a chamada Presente de Natal para avó e pais idosos. Capa provisória até a arte final.",
+    "imageAlt": "Capa do guia de presente de Natal para avó e pais idosos, com o nome das lojas",
     "imageFit": "contain",
     "imageAspect": "landscape",
     "contentSections": [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Para avó e pais idosos, o presente de cama é a escolha mais segura. Travesseiros e cobertores da I Wanna Sleep, com o código CECIEMCASA, cabem nas faixas deste guia e têm regra de troca publicada. A máquina Dolce Gusto só vale para quem já toma café em cápsula; o código é CECI."
+          "Para avó e pais idosos, o presente de cama é a escolha mais segura. Travesseiros e cobertores da I Wanna Sleep, com o código CECIEMCASA, cabem nas faixas abaixo e têm regra de troca publicada. A máquina só vale para quem já toma café em cápsula, com o código CECI na Dolce Gusto."
         ]
       },
       {
         "heading": "Antes de escolher",
         "paragraphs": [
-          "Saiba o que a pessoa já usa antes de comprar. A máquina depende da cápsula que ela compra, e o travesseiro depende do formato que ela prefere, não do tamanho de uma roupa.",
-          "O frete e o prazo mudam pelo CEP de quem recebe. Confira o total no endereço da avó ou do pai, no checkout, antes de pagar, especialmente se você mora em outra cidade."
+          "Saiba o que a pessoa já usa antes de comprar. A máquina depende da cápsula que ela compra, e o travesseiro depende do formato que ela prefere.",
+          "O frete e o prazo mudam pelo CEP de quem recebe. Confira o total no carrinho, com o CEP da avó ou do pai, antes de pagar, especialmente se você mora em outra cidade."
         ]
       },
       {
         "heading": "Como ler as faixas",
         "paragraphs": [
-          "As faixas seguem o preço de tabela de cada item. A promoção de Black Friday não muda a faixa, e o preço riscado não aparece aqui. Como o site muda preços com frequência, reconfira o valor no carrinho antes de pagar."
+          "As faixas seguem o preço cheio de cada item, sem a promoção do dia."
+        ]
+      },
+      {
+        "heading": "Até R$ 300",
+        "paragraphs": [
+          "O Coluna Relax é a entrada da linha de travesseiros da I Wanna Sleep. Escolha pelo formato e pela altura que a loja publica, e use o código CECIEMCASA para o desconto de 10%."
         ],
         "comparisonTable": {
-          "caption": "Preços de tabela lidos em 27/11 nas lojas de cama. A Mini Me 2.0 vem do valor de tabela do teste de novembro, porque a loja oficial Dolce Gusto não abriu na leitura.",
+          "caption": "Preços cheios lidos em 27/11 nos sites das lojas.",
           "headers": [
             "Item",
             "Loja e código",
@@ -368356,13 +368430,7 @@ const reviewsChunk2: unknown[] = [
               "R$ 259"
             ]
           ]
-        }
-      },
-      {
-        "heading": "Até R$ 300",
-        "paragraphs": [
-          "O Coluna Relax é a entrada da linha de travesseiros da I Wanna Sleep. Escolha pela ficha, que traz altura e formato, e use o código CECIEMCASA para o desconto de 10% no carrinho."
-        ],
+        },
         "links": [
           {
             "label": "Guia para escolher travesseiro I Wanna Sleep",
@@ -368379,7 +368447,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Até R$ 500",
         "paragraphs": [
-          "Três travesseiros cabem nesta faixa: Ergoblu, Neck Plus Charcoal e Neck Gel. A diferença está no formato e no material que cada ficha descreve, e a escolha deve partir dela."
+          "Três travesseiros cabem nesta faixa: Ergoblu, Neck Plus Charcoal e Neck Gel."
         ],
         "comparisonTable": {
           "headers": [
@@ -368409,10 +368477,11 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Até R$ 600",
         "paragraphs": [
-          "Nesta faixa entram o travesseiro Airgelly 2.0, o cobertor Cozy e a máquina Mini Me 2.0 da Dolce Gusto. A máquina só entra para quem toma café com cápsula e já sabe qual sabor usa.",
-          "Na Dolce Gusto, o código CECI dá 10% a partir de R$ 100 no carrinho, e o desconto vale sobre os produtos. O guia de máquinas compara os modelos e as cápsulas, e este texto não refaz a comparação."
+          "Nesta faixa entram o travesseiro Airgelly 2.0, o cobertor Cozy e a máquina Mini Me 2.0 da Dolce Gusto. A Mini Me 2.0 é do sistema Original da Dolce Gusto. Confira a compatibilidade da cápsula antes; o guia de máquinas mostra os modelos.",
+          "Na Dolce Gusto, o código CECI dá 10% em compras a partir de R$ 100, em produtos; o frete não entra na conta."
         ],
         "comparisonTable": {
+          "caption": "Mini Me 2.0: valor de tabela do teste de novembro, porque a loja oficial Dolce Gusto não abriu na leitura do dia.",
           "headers": [
             "Item",
             "Loja e código",
@@ -368452,7 +368521,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Acima de R$ 600",
         "paragraphs": [
-          "Huggy, Igloo e Manta Kuddle são os cobertores da faixa de cima. A Puffer Ultralight estava indisponível na leitura e ficou de fora. A linha Genio S, da Dolce Gusto, aparece só no guia de máquinas, sem preço neste texto."
+          "Huggy, Igloo e Manta Kuddle são os cobertores da faixa de cima. A Puffer Ultralight estava indisponível na leitura e ficou de fora. A linha Genio S, da Dolce Gusto, aparece só no guia de máquinas, sem preço."
         ],
         "comparisonTable": {
           "headers": [
@@ -368492,22 +368561,22 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Travesseiro: formato e material",
         "paragraphs": [
-          "A ficha de cada modelo diz o formato, a altura e o material. Use essa ficha como critério, não o tamanho de roupa. Quando a ficha não diz o material, não suponha: pergunte à loja antes de comprar.",
-          "Os travesseiros da linha cervical entram aqui só pelo que a ficha descreve de formato e material. Este guia não atribui a eles nenhum efeito sobre o corpo ou o sono."
+          "A ficha de cada modelo diz o formato, a altura e o material. Use essa ficha como critério.",
+          "Os travesseiros da linha cervical entram aqui só pelo que a ficha descreve de formato e material. Não se atribui a eles nenhum efeito sobre o corpo ou o sono."
         ]
       },
       {
         "heading": "Frete e prazo, loja por loja",
         "paragraphs": [
-          "I Wanna Sleep: frete grátis acima de R$ 150, exceto colchão, box, baú e cabeceira, segundo a central de ajuda da loja. Confira no CEP de quem recebe, no checkout.",
-          "Dolce Gusto: o frete segue a política da loja, e o código CECI não desconta o frete. Calcule no CEP antes de pagar.",
+          "Todos os itens da I Wanna Sleep citados passam de R$ 150, o mínimo do frete grátis da loja.",
+          "Dolce Gusto: o frete segue a política da loja. Calcule no CEP antes de pagar.",
           "Não some o frete de lojas diferentes: cada pedido tem o seu total. O prazo é o que a loja mostra no checkout para o endereço de entrega."
         ]
       },
       {
         "heading": "Troca e presente, loja por loja",
         "paragraphs": [
-          "Quem compra de longe precisa saber a troca antes de escolher, porque o presente pode voltar sem solução se a regra não couber no caso."
+          "Quem compra de longe precisa saber a troca antes de escolher."
         ],
         "comparisonTable": {
           "headers": [
@@ -368516,12 +368585,16 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
-              "I Wanna Sleep",
-              "Travesseiro: 30 dias para testar pelo Sleeptest, com uso mínimo de 15 dias. A troca é por crédito para outro produto do site. Arrependimento de 7 dias corridos pela política de compra."
+              "I Wanna Sleep, travesseiro",
+              "30 dias para testar pelo Sleeptest, com uso mínimo de 15 dias. A troca é por crédito para outro produto do site. Arrependimento de 7 dias corridos pela política de compra."
+            ],
+            [
+              "I Wanna Sleep, cobertor",
+              "A política geral não lista cobertores; as páginas do Igloo e do Huggy prometem 30 dias com crédito. Guarde o print da página."
             ],
             [
               "Dolce Gusto",
-              "Pedido não recebido e vício aparente em até 90 dias. Máquina de Outlet tem a mesma garantia, e a troca é por outra máquina de Outlet."
+              "Pedido não recebido e vício aparente em até 90 dias."
             ]
           ]
         },
@@ -368532,7 +368605,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Para pai idoso",
         "paragraphs": [
-          "Para pai idoso que já tem cama e cobertor, a máquina de café costuma ser um presente mais útil. A poltrona do papai tem guia próprio, com a conta de quando ela vale a pena, e este texto não entra na faixa dela."
+          "A poltrona do papai tem guia próprio, com a conta de quando ela vale a pena."
         ],
         "links": [
           {
@@ -368544,9 +368617,9 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Qual presente escolher",
         "paragraphs": [
-          "Se a pessoa usa travesseiro ou cobertor e você quer trocar por um modelo cuja ficha você conferiu, o presente de cama é a escolha segura. A máquina Dolce Gusto entra só quando você sabe que ela toma café em cápsula."
+          "Se a pessoa usa travesseiro ou cobertor e você quer trocar por um modelo cujo formato você conferiu, o presente de cama é a escolha segura. A máquina Dolce Gusto entra só quando você sabe que ela toma café em cápsula."
         ],
-        "emphasis": "Na dúvida sobre a cápsula, escolha o presente de cama: a troca de 30 dias da I Wanna Sleep dá uma saída.",
+        "emphasis": "Na dúvida sobre a cápsula, escolha o travesseiro, que tem o teste de 30 dias da I Wanna Sleep como saída.",
         "links": [
           {
             "label": "Cupom I Wanna Sleep: CECIEMCASA",
@@ -368561,22 +368634,22 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "O que dar de Natal para avó até R$ 300? Um travesseiro da I Wanna Sleep, como o Coluna Relax, com o código CECIEMCASA. Confira a ficha de formato e material antes de pagar.",
+          "O que dar de Natal para avó até R$ 300? Um travesseiro da I Wanna Sleep, como o Coluna Relax, com o código CECIEMCASA. Veja formato e material antes de pagar.",
           "Como escolher travesseiro de presente sem saber o formato? Use a ficha do produto, que descreve formato, altura e material. Se a ficha não disser, pergunte à loja antes de comprar.",
           "Dá para trocar travesseiro de presente? Na I Wanna Sleep, sim, em 30 dias, com uso mínimo de 15 dias e troca por crédito para outro produto do site.",
           "A máquina de café serve para quem já tem cafeteira? Depende da cápsula que a pessoa usa. O guia de máquinas Dolce Gusto explica o que entra na escolha.",
-          "O código vale até quando? Os dois códigos valem enquanto a parceria estiver vigente. Confira o desconto no carrinho antes de pagar."
+          "O código vale até quando? O CECIEMCASA na I Wanna Sleep e o CECI na Dolce Gusto valem enquanto a parceria estiver vigente."
         ]
       }
     ],
     "decision": {
       "takeIf": [
-        "A pessoa já usa travesseiro ou cobertor, e você quer trocar por um modelo cuja ficha você conferiu.",
-        "Você mora longe e quer um presente com regra de troca publicada, como a de 30 dias da I Wanna Sleep."
+        "A pessoa já usa travesseiro ou cobertor, e você quer trocar por um modelo cujo formato você conferiu.",
+        "Você mora longe e quer um presente com regra de troca publicada, como o teste de 30 dias do travesseiro da I Wanna Sleep."
       ],
       "skipIf": [
         "Você não sabe que cápsula a pessoa usa nem se ela já tem cafeteira, e a máquina depende dessa resposta.",
-        "Você não consegue ver a ficha do travesseiro antes de pagar e não tem como perguntar à pessoa qual formato ela prefere."
+        "Você não consegue ver o formato do travesseiro antes de pagar e não tem como perguntar à pessoa qual formato ela prefere."
       ]
     },
     "pros": [],
@@ -368585,7 +368658,7 @@ const reviewsChunk2: unknown[] = [
       "i-wanna-sleep",
       "dolce-gusto"
     ],
-    "editorialNote": "Informações dos sites oficiais das lojas, sem compra concluída e sem uso dos produtos. Somos parceiros das lojas citadas e podemos receber comissão pelos códigos.",
+    "editorialNote": "Informações dos sites oficiais das lojas, sem compra concluída. Ninguém da equipe usou os produtos. Somos parceiros das lojas citadas e podemos receber comissão pelos códigos.",
     "relatedArticles": [
       {
         "slug": "qual-travesseiro-escolher-guia-linhas-i-wanna-sleep"
@@ -368628,31 +368701,31 @@ const reviewsChunk2: unknown[] = [
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/presentes/presente-de-natal-para-adolescente-hero-pt-v1.webp",
-    "imageAlt": "Capa provisória do guia de presente de Natal para adolescente, com a chamada da faixa de preço.",
+    "imageAlt": "Capa do guia de presente de Natal para adolescente, com o nome das lojas",
     "imageFit": "contain",
     "imageAspect": "landscape",
     "contentSections": [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Para adolescente, o presente sem medida é o mais seguro. Lip case e balm com cor da Pink Cheeks, ou uma garrafa da Gocase, não dependem de tamanho. A capinha personalizada só serve se o nome ou o time estiverem certos, porque a Gocase não troca personalizado por gosto. Maquiagem fica para quem já usa."
+          "Para adolescente, o presente sem medida é o mais seguro. Lip case e balm com cor da Pink Cheeks, ou uma garrafa da Gocase, não dependem de tamanho. A capinha personalizada só serve se o nome estiver certo, porque a Gocase não troca personalizado por gosto. Maquiagem só para quem já usa e conhece o tom."
         ]
       },
       {
         "heading": "Antes de escolher: troca e medida",
         "paragraphs": [
           "Quem compra costuma ser pai, mãe, tio ou avó, e nem sempre sabe o gosto de quem vai receber. Por isso a troca pesa tanto quanto o preço. A Pink Cheeks aceita desistência em até 7 dias e troca por defeito em até 30, pelo portal da loja. A Gocase troca em até 7 dias corridos, sem uso, mas o item personalizado só volta por defeito.",
-          "Se a roupa for o caminho, a BAW vende camisetas sem divisão de gênero, e a medida está na aba Descrição de cada peça. Use a [tabela de medidas da BAW](/reviews/tabela-medidas-baw) e não a de outra marca. Avise a quem vai receber que a BAW troca só por crédito na loja, no CPF de quem comprou, sem troca peça por peça."
+          "Se a roupa for o caminho, a BAW vende camisetas sem divisão de gênero, e a medida está na aba Descrição de cada peça. Use a [tabela de medidas da BAW](/reviews/tabela-medidas-baw) e não a de outra marca. Use BAWEMCASACOMCECILIA na BAW, 10% OFF no site e no app. A BAW troca só por crédito na loja, no CPF de quem comprou, sem troca peça por peça. Avise a quem vai receber antes de escolher."
         ]
       },
       {
         "heading": "Até R$ 50",
         "paragraphs": [
-          "Lip case e balm com cor não dependem de tamanho. O balm tem FPS 50 no nome do produto, e o texto diz isso só como o rótulo diz. Maquiagem só para quem já usa e conhece o tom.",
+          "Lip case e balm com cor não dependem de tamanho. O balm com cor leva FPS 50 no nome do produto. Maquiagem só para quem já usa e conhece o tom.",
           "Use PNK-EMCASACOMCECILIA na Pink Cheeks, 10% OFF no site oficial, para cliente novo ou antigo."
         ],
         "comparisonTable": {
-          "caption": "Preços de tabela lidos em 27/11. A faixa segue o preço de tabela, não o do dia.",
+          "caption": "Preços de tabela da mesma leitura.",
           "headers": [
             "Presente",
             "Loja",
@@ -368675,10 +368748,11 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Até R$ 100",
         "paragraphs": [
-          "A capinha da Gocase, com nome, time ou estampa, custa R$ 89,90 de tabela. Use CECILIAA na Gocase, 5% de desconto. Na Pink Cheeks, a faixa tem lápis de olho, máscara de cílios e corretivo, além de um kit pequeno. O corretivo leva FPS 40 no nome, e é só isso que o texto diz sobre ele."
+          "A capinha da Gocase, com nome ou estampa, custa R$ 89,90 de tabela. Para capinha de time para adulto, veja o [presente de Natal para namorado ou marido](/reviews/presente-de-natal-para-namorado-ou-marido). O modelo do celular se escolhe na página do produto.",
+          "Na Pink Cheeks, a faixa tem lápis de olho, máscara de cílios, corretivo, blush, sombra e o Kit Ameixa com Lip Case. O corretivo leva FPS 40 no nome. O blush All in One leva FPS 30 no nome."
         ],
         "comparisonTable": {
-          "caption": "Preços de tabela da mesma leitura. O código entra no carrinho.",
+          "caption": "Use CECILIAA na Gocase e PNK-EMCASACOMCECILIA na Pink Cheeks.",
           "headers": [
             "Presente",
             "Loja",
@@ -368686,7 +368760,7 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
-              "Capinha com nome, time ou estampa",
+              "Capinha com nome ou estampa",
               "Gocase",
               "R$ 89,90"
             ],
@@ -368706,6 +368780,16 @@ const reviewsChunk2: unknown[] = [
               "R$ 79,90"
             ],
             [
+              "Blush All in One FPS 30",
+              "Pink Cheeks",
+              "R$ 89,90"
+            ],
+            [
+              "Sombra cremosa",
+              "Pink Cheeks",
+              "R$ 89,90"
+            ],
+            [
               "Kit Ameixa com Lip Case",
               "Pink Cheeks",
               "R$ 65,80"
@@ -368716,26 +368800,16 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Até R$ 150",
         "paragraphs": [
-          "Blush, sombra e bastão entram aqui para quem já usa maquiagem e sabe o tom. O iluminador e o Pink Stick têm FPS 90 no nome, e o blush All in One tem FPS 30; o texto não diz mais do que isso."
+          "Iluminador e Pink Stick entram aqui, para quem já usa maquiagem. Os dois levam FPS 90 no nome."
         ],
         "comparisonTable": {
-          "caption": "Preços de tabela da mesma leitura. Sem idade indicada na ficha.",
+          "caption": "Preços de tabela da mesma leitura.",
           "headers": [
             "Presente",
             "Loja",
             "Preço de tabela"
           ],
           "rows": [
-            [
-              "Blush All in One FPS 30",
-              "Pink Cheeks",
-              "R$ 89,90"
-            ],
-            [
-              "Sombra cremosa",
-              "Pink Cheeks",
-              "R$ 89,90"
-            ],
             [
               "Iluminador multifuncional FPS 90",
               "Pink Cheeks",
@@ -368752,7 +368826,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Acima de R$ 150",
         "paragraphs": [
-          "Acima de R$ 150, a Gocase tem a garrafa térmica Mini, e a Pink Cheeks tem os kits. O Kit Dupla Blush e o Kit Pronta em 2 Passos entram aqui. O Kit Make Completa é para quem já tem rotina de maquiagem, porque reúne a maquiagem toda num pacote só."
+          "Acima de R$ 150, a Gocase tem a garrafa térmica Mini, e a Pink Cheeks tem três kits. O Kit Make Completa é o mais caro da lista e só faz sentido para quem já usa maquiagem."
         ],
         "comparisonTable": {
           "caption": "Preços de tabela da mesma leitura.",
@@ -368788,19 +368862,19 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Gosto e tamanho",
         "paragraphs": [
-          "Maquiagem pede tom e gosto. A capinha pede nome ou time certos antes de pagar. A garrafa pede só o formato que a pessoa carrega no dia a dia. Nenhum item desta lista tem tabela de tamanho, e o texto não cria uma."
+          "A capinha pede o nome certo antes de pagar, e a maquiagem pede o tom de quem vai usar."
         ]
       },
       {
         "heading": "Frete e prazo",
         "paragraphs": [
-          "A Pink Cheeks dá frete grátis na Entrega Normal a partir de R$ 199, segundo a loja. A Gocase tem uma faixa de frete grátis que muda por estado, e o texto não escreve o número: confira no carrinho, depois do CEP. O prazo é o que a loja mostra para o seu endereço, e o texto não promete chegada até o Natal."
+          "A Pink Cheeks dá frete grátis na Entrega Normal a partir de R$ 199, segundo a loja. A faixa de frete grátis da Gocase muda por estado, e o valor que vale para o seu aparece no carrinho, depois do CEP. A BAW calcula frete e prazo pelo CEP, no carrinho. Confira o prazo antes de pagar."
         ]
       },
       {
         "heading": "Troca e presente",
         "paragraphs": [
-          "A troca depende da loja. Guarde a etiqueta, a embalagem e o número do pedido antes de dar o presente."
+          "Guarde o número do pedido e peça a quem recebe para não tirar a etiqueta nem jogar fora a embalagem antes de decidir."
         ],
         "comparisonTable": {
           "headers": [
@@ -368826,9 +368900,9 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Qual presente escolher",
         "paragraphs": [
-          "Para quem já usa maquiagem, o balm com cor e o lip case são o começo mais seguro. Para quem não usa, a garrafa Mini ou a capinha com nome ou time certos são a saída, desde que o nome esteja conferido."
+          "Para quem já usa maquiagem e você conhece o tom, blush ou sombra. Sem saber o tom, lip case ou balm com cor."
         ],
-        "emphasis": "Se você não sabe o tom de maquiagem de quem vai receber, eu começaria pelo lip case: custa R$ 15,90 de tabela e não depende de medida.",
+        "emphasis": "Sem saber o tom, eu começaria pelo balm com cor, que leva FPS 50 no nome do produto.",
         "links": [
           {
             "label": "Cupom Pink Cheeks: PNK-EMCASACOMCECILIA",
@@ -368847,10 +368921,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "O que dar de Natal para adolescente até R$ 100? Lip case e balm com cor até R$ 50 na Pink Cheeks; lápis, máscara ou corretivo até R$ 80; ou a capinha da Gocase, com nome ou time certos.",
+          "O que dar de Natal para adolescente até R$ 100? Lip case e balm com cor até R$ 50 na Pink Cheeks; lápis, máscara, corretivo, blush ou sombra até R$ 90; ou a capinha da Gocase, com nome ou estampa.",
           "Dá para trocar a capinha personalizada? Não por gosto. Na Gocase, o item com nome ou time só volta por defeito de fabricação.",
           "Qual é o código da Pink Cheeks? PNK-EMCASACOMCECILIA, com 10% OFF no site oficial, para cliente novo ou antigo. Vale em todas as formas de pagamento.",
-          "Maquiagem serve para qualquer adolescente? Só para quem já usa e conhece o tom. Para quem não usa, o lip case é o item mais fácil de acertar.",
+          "Maquiagem serve para qualquer adolescente? Só para quem já usa e conhece o tom. Para quem não usa, a garrafa Mini ou a capinha são saídas sem tom.",
           "Preciso conferir a medida na BAW? Sim, a medida está na aba Descrição de cada peça. A BAW troca só por crédito, no CPF de quem comprou."
         ]
       }
@@ -368858,10 +368932,10 @@ const reviewsChunk2: unknown[] = [
     "decision": {
       "takeIf": [
         "Você conhece o tom ou o gosto de quem vai receber e quer um item de até cem reais sem depender de medida.",
-        "Você quer a capinha com nome ou time certos e aceita que ela não troca por gosto."
+        "Você quer a capinha com nome certo e aceita que ela não troca por gosto."
       ],
       "skipIf": [
-        "Você não sabe se o adolescente usa maquiagem, porque o tom é o que mais erra.",
+        "Você quer dar maquiagem sem saber o tom, que é onde mais se erra.",
         "Você depende de trocar por gosto uma peça de roupa sem ter conferido a medida."
       ]
     },
