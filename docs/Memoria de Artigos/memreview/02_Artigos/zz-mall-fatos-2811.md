@@ -8,7 +8,8 @@ data_leitura: "2026-11-28"
 
 Complementa o dossiê [[ZZ-Mall]] (código, teste do voucher, frete, pagamento e trocas de 28/11). Navegador do app, site
 oficial sem os parâmetros do link, sem login e sem sacola. Briefings: [[cupom-zz-mall-como-usar]] (ZM1),
-[[cupom-zz-mall-primeira-compra]] (ZM2) e [[zz-mall-e-boa]] (ZM3).
+[[cupom-zz-mall-primeira-compra]] (ZM2), [[zz-mall-e-boa]] (ZM3), [[cupom-arezzo-schutz-vans-zz-mall]] (ZM4) e
+[[zz-mall-reclame-aqui-nota-reputacao]] (ZM5).
 
 ## O que é a loja
 
@@ -36,4 +37,6 @@ oficial sem os parâmetros do link, sem login e sem sacola. Briefings: [[cupom-z
   tem cupom de primeira compra".
 - Frete e troca: "frete grátis zz mall", "zz mall tem frete gratis", "zz mall troca".
 - Marcas: "cupom arezzo", "cupom schutz" e "cupom vans", cada um com primeira compra, frete grátis, app, 15, 20, black
-  friday e vendedora/vendedor. É busca da loja de cada marca, não da ZZ Mall (estoque, sem briefing).
+  friday e vendedora/vendedor; "arezzo zz mall", "schutz zz mall" e "vans zz mall" com produtos (bolsa, tênis,
+  sandália, scarpin, Ultrarange, mochila); "zz mall hering" (ZM4).
+- Reclame Aqui: "zz mall reclame aqui", "zz mall é confiável reclame aqui", "zz mall devolução" (ZM5; números no briefing).
