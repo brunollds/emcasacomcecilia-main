@@ -194,6 +194,21 @@ As duas tabelas de "Mudanças propostas, ainda não aplicadas" acima foram resol
   - `PROGRAMA.md`, seção `2.3 Modo de reforço de parceira com pacote no ar` e seção `4. Critérios de decisão`.
 - **Vale para os outros parceiros?** Sim.
 
+## 2026-11-27 · BioBio · modo de reforço (guia de campanha)
+
+- **O que aconteceu:**
+  - A Frente A do `#1533` trocou o "até 50%" vencido do `black-friday-biobio` por "até 70% OFF" no `title`, no
+    `seoTitle` e na `metaDescription`, com o FAQ dizendo "contador até 27/11 às 23h59". A campanha acabava naquela
+    noite e o deploy dependia do GO do Bruno: o artigo iria ao ar com o percentual já vencido. A revisão tirou o
+    percentual do título e passou a campanha ao passado.
+  - No dia seguinte, a loja prorrogou a campanha até o fim de 28/11. O "terminou às 23h59 da sexta" do FAQ ficou
+    errado por um dia, e o arquivo de `content/campanhas/` tirou o banner antes da hora.
+- **O que mudou** (arquivo e seção): nenhum arquivo do programa ainda. A regra foi aplicada no `#1533` e a correção
+  do FAQ entrou na releitura (Fila, seção 4).
+- **Vale para os outros parceiros?** Sim. Num guia de campanha, o percentual e a data de fim ficam fora do `title`,
+  do `seoTitle` e da `metaDescription`. No corpo, o contador entra como leitura datada ("o contador marcava 27/11 às
+  23h59"), nunca como fim certo, porque a loja pode prorrogar.
+
 Modelo de registro:
 
 ```markdown

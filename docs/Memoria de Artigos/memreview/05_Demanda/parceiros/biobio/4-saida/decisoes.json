@@ -1,0 +1,38 @@
+{
+  "op-biobio-0001": {
+    "decisao": "aprovada: Frente A nos artigos no ar. Guia de Black Friday como registro datado de 27/11 (até 70% OFF no passado, título sem percentual), cashback pela página da loja (45 dias, sem a divergência de 30), regra perene de comparar kit e avulsos no biobio-e-boa e biobio-e-boa + BI7 nos relacionados dos seis artigos de 20/11, sem mexer no updatedAt de quem só ganhou relacionados",
+    "data": "2026-11-27",
+    "execucao": "concluída em 2026-11-27: PR #1533 (merge f959d39a3), no ar; o 8x dos outros três artigos e o couponsData.ts ficaram para depois da releitura pós-campanha (op-biobio-0006)",
+    "evidencia": "1-bruto/20261127-1435-reforco-enxuto (leituras.txt e duas capturas do checkout); revisão da coordenação repassada pelo Bruno ao Gemini em 27/11 (\"Sim, repasso\"); PR #1533"
+  },
+  "op-biobio-0002": {
+    "decisao": "aprovada: BI9, BBS BioBio FPS 63 (cor, rótulo e conta do kit), primeira da segunda onda, sem número de cores nem \"em estoque\" no título",
+    "data": "2026-11-27",
+    "execucao": "concluída em 2026-11-28: bbs-biobio-blush-batom-sombra-fps-63 no ar (PR #1535 e #1538, merge 50b519ada), com os preços relidos em 28/11 (02_Artigos/biobio-bbs-fatos-2811.md)",
+    "evidencia": "autocompletar de 27/11 (\"bbs biobio blush batom e sombra fps 63\", \"blush biobio amora\"); 2º lugar em Mais Vendidos; GO de 27/11 registrado na Fila; PR #1538"
+  },
+  "op-biobio-0003": {
+    "decisao": "aprovada: BI8, BioBio ou Ollie, só protetor solar facial de uso diário; a Ollie sem link, cupom nem foto; maquiagem fora",
+    "data": "2026-11-27",
+    "execucao": "concluída em 2026-11-28: biobio-ou-ollie no ar (PR #1535 e #1538, merge 50b519ada)",
+    "evidencia": "autocompletar de 27/11 (\"biobio ou ollie\" e \"ollie ou biobio\"); Trends com a âncora pink cheeks; GO de 27/11 registrado na Fila; PR #1538"
+  },
+  "op-biobio-0004": {
+    "decisao": "adiada: BI11, pós faciais com FPS (solto translúcido FPS 42 contra compacto, por formato, acabamento declarado e preço por grama), para a próxima rodada",
+    "data": "2026-11-27",
+    "execucao": "pendente: no estoque da Fila; reler preço e ficha do pó depois da Black Friday",
+    "evidencia": "Trends de 27/11 (\"po com protetor solar\" e \"protetor solar em pó\" em alta); FONTE.md da coleta"
+  },
+  "op-biobio-0005": {
+    "decisao": "em pesquisa: BI10, bases em bastão, até haver produtos comparáveis (o bastão da Océane é maquiagem sem FPS e o bastão com cor da Ollie é vendido como protetor solar)",
+    "data": "2026-11-27",
+    "execucao": "pendente: no estoque da Fila",
+    "evidencia": "Trends de 27/11 (\"base em bastao\", com oceane, boca rosa, dior e ollie nas principais consultas)"
+  },
+  "op-biobio-0006": {
+    "decisao": "aprovada: releitura pós-campanha antes de trocar as 8x dos artigos (3x sem juros e frete de R$ 9,99 acima de R$ 199 vistos só na campanha)",
+    "data": "2026-11-27",
+    "execucao": "pendente: a loja prorrogou a Black Friday até o fim de 28/11; reler entre 29/11 e 01/12, corrigindo também o \"terminou às 23h59 da sexta-feira\" do FAQ do black-friday-biobio. O que mudar em /cupons/biobio vai à sessão de cupons com o OK do Bruno",
+    "evidencia": "02_Artigos/biobio-bbs-fatos-2811.md (faixa \"PRORROGADO\" ao meio-dia de 28/11); Fila, seção 4"
+  }
+}
