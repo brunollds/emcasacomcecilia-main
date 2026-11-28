@@ -40,3 +40,11 @@ oficial sem os parâmetros do link, sem login e sem sacola. Briefings: [[cupom-z
   friday e vendedora/vendedor; "arezzo zz mall", "schutz zz mall" e "vans zz mall" com produtos (bolsa, tênis,
   sandália, scarpin, Ultrarange, mochila); "zz mall hering" (ZM4).
 - Reclame Aqui: "zz mall reclame aqui", "zz mall é confiável reclame aqui", "zz mall devolução" (ZM5; números no briefing).
+
+## Adendo (28/11, noite, Chrome, sem login): central, rodapé, RI e Reclame Aqui
+
+- Central, "Qual o prazo para que eu solicite a troca/devolução?": "Desistência ou numeração: até 7 dias corridos após a entrega do pedido."; "Defeito de fabricação: até 90 dias corridos após a entrega."; "O prazo é sempre contado a partir da data de recebimento do pedido."; "Produtos devolvidos fora dos prazos serão reenviados ao cliente sem consulta prévia."; "Não realizamos trocas de produtos personalizados."
+- Central, "Solicitei uma devolução. Em quanto tempo serei reembolsado?": Pix e cartão, crédito no cadastro ou reembolso/estorno "em até 7 dias úteis após o retorno da devolução ao nosso estoque"; no cartão, "o estorno pode aparecer na fatura em 30 a 60 dias, dependendo da administradora"; a análise conta "a partir da chegada do produto ao nosso Centro de Distribuição".
+- Rodapé da central: "ZZAB Comércio de Calçados Ltda." (grafado "Z ZAB" no rodapé), Rod. Governador Mario Covas, 3255, Cariacica (ES), CNPJ 07.900.208/0077-04.
+- RI da Azzas 2154 (`ri.azzas2154.com.br/a-companhia/nossas-marcas/zz-mall/`): em 2020 "nasceu o ZZ MALL – a primeira plataforma 100% digital da Arezzo&Co"; o marketplace "conta com todas as marcas Arezzo&Co e AR&CO, além de diversas marcas premium do mercado de moda e beleza mundial, como Vivara, Ginger, Lança Perfume, My Favorite Things, LIVE!". **Nem tudo o que a ZZ Mall vende é do grupo.**
+- Reclame Aqui (`/empresa/outstore/`), relido: Regular, "nota média nos últimos 6 meses 6.7/10", período 01/05/2026 até 31/10/2026; 449 recebidas, 99,3% respondidas, 0 aguardando, 72,6% resolvidas, 56,1% voltariam, 183 avaliadas, nota do consumidor 4,87, tempo médio 19 dias e 20 horas. Iguais à leitura anterior (a revisão externa viu 6,8 e 171, versão antiga do painel).
