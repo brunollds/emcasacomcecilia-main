@@ -10,6 +10,9 @@ O estoque único do que ainda não virou artigo: pautas com briefing esperando r
 
 | Código | Pauta | Parceiro | Idiomas | Briefing | O que falta |
 |---|---|---|---|---|---|
+| ZM1 | Como usar o cupom ZZCUPOM43177 na ZZ Mall | ZZ Mall (ZZCUPOM43177) | PT | [[cupom-zz-mall-como-usar]] (regras do pacote); fatos em [[zz-mall-fatos-2811]] e no dossiê [[ZZ-Mall]] | Pedido do Bruno em 28/11 (parceria aprovada no mesmo dia). **Antes de redigir: o reteste do voucher depois de 30/11** (preço cheio e remarcado), e a página /cupons/zz-mall no ar (PR #1542). Primeiro do pacote |
+| ZM2 | Cupom ZZ Mall primeira compra | ZZ Mall (ZZCUPOM43177) | PT | [[cupom-zz-mall-primeira-compra]] | Pedido do Bruno em 28/11 (parceria aprovada no mesmo dia). **Antes de redigir: o reteste do voucher depois de 30/11** (preço cheio e remarcado), e a página /cupons/zz-mall no ar (PR #1542). Depois da ZM1; o voucher de primeira compra da loja nunca entra |
+| ZM3 | ZZ Mall é boa e confiável? É da Arezzo, produto original | ZZ Mall (ZZCUPOM43177) | PT | [[zz-mall-e-boa]] | Pedido do Bruno em 28/11 (parceria aprovada no mesmo dia). **Antes de redigir: o reteste do voucher depois de 30/11** (preço cheio e remarcado), e a página /cupons/zz-mall no ar (PR #1542). Depois da ZM1. A busca é de "é confiável" e "é original", não de "é boa": um artigo só, título em "é confiável". Reclame Aqui a ler no dia |
 | DV13 | Quitosana, Psyllium e Triptofano Denavita: o que a página declara, cuidados e preço por dia | Denavita (EMCASA na Denavita) | PT | [[quitosana-e-psyllium-denavita]]; ficha em [[denavita-reforco-fatos-2711]] (27/11) | Origem: reforço DenaVita (27/11), busca literal `"quitosana e psyllium denavita para que serve"` no autocompletar + `psyllium` líder do grupo no Trends (`64,6`). **Pendente antes da redação:** conferir no rótulo completo a origem da quitosana, a advertência oficial de alergênicos e a porção a que os mg (`350/250/250 mg`) se referem, além de reler preços fora da BF |
 | NT8 | Presente de Natal para namorado ou marido por faixa de preço | Barbour's, BAW e Gocase, artigo de várias lojas | PT | [[presente-de-natal-para-namorado-ou-marido]]; leituras em [[natal-segunda-rodada-leituras-2711]] | GO de 27/11; **no ar até 10/12**. Faixa pelo preço de tabela, relida de 28/11 em diante; releitura no navegador no dia da redação: preço, código no carrinho, frete e prazo. Faixa da Barbour's provisória (riscado o ano todo); tênis da BAW sem preço lido; troca da BAW só por crédito |
 | NT9 | Presente de Natal para criança de 1 a 3 anos: brinquedos de madeira | Cola e Decora (EMCASACOMCECILIA, 10%) | PT | [[presente-de-natal-para-crianca-de-1-a-3-anos]]; leituras em [[natal-segunda-rodada-leituras-2711]] | GO de 27/11; **no ar até 10/12**. Faixa pelo preço de tabela, relida de 28/11 em diante; releitura no navegador no dia da redação: preço, código no carrinho, frete e prazo. Testar o código num brinquedo; região do frete grátis de R$ 599 diverge (ficha × carrinho); idade só nas 9 fichas que têm |
@@ -151,6 +154,12 @@ O estoque único do que ainda não virou artigo: pautas com briefing esperando r
 GO do Bruno em 24/11 para todas menos a NT5: NT1 a NT4 na seção 1, NT7 parada na seção 2 e NT6 como mudança na seção 4. A NT5 (Kopenhagen) segue aqui.
 
 Hostinger, Proton e Starlink têm "christmas sale" no autocompletar em inglês. Só viram pauta se a loja anunciar oferta de Natal; ler em 08/12 (a Black Friday da Hostinger vai até 14/12).
+
+**ZZ Mall (28/11/2026): estoque, sem briefing.** Evidência em [[zz-mall-fatos-2811]].
+
+| Código | Pauta | Parceiros | Busca | Nota |
+|---|---|---|---|---|
+| ZM4 | Cupom Arezzo, Schutz e Vans na ZZ Mall: o código vale nas marcas, pela ZZ Mall | ZZ Mall | "cupom arezzo", "cupom schutz" e "cupom vans", com primeira compra, frete grátis, app, 15 e 20 | A busca é da loja de cada marca; o artigo só serve se disser, no título e na resposta, que o código vale na ZZ Mall e não no site da marca. Risco de parecer cupom da Arezzo: decisão do Bruno. Lembra o pedido de Vans e Converse da série BAW |
 
 **Natal 2026, segunda rodada (27/11/2026): as pessoas que faltavam.** Evidência em [[Pesquisas-de-Pauta]] (Natal 2026, segunda rodada) e leituras em [[natal-segunda-rodada-leituras-2711]]. Mesmas regras da primeira rodada: faixa pelo preço de tabela, relido de 28/11 em diante; cada código com a loja; sem efeito de produto nem promessa de saúde.
 
