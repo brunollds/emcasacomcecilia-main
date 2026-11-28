@@ -66,6 +66,7 @@ export const PARTNER_HOSTS: readonly string[] = [
   'todaup.com',
   'yesstyle.com',
   'ystyle.co',
+  'zzmall.com.br',
 ];
 
 export function hostMatches(host: string, domain: string): boolean {

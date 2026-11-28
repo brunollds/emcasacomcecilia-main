@@ -4836,6 +4836,52 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/about/partners/zz-mall.png",
+      "local_url": "/images/about/partners/zz-mall.png",
+      "media_kind": "image",
+      "mime": "image/png",
+      "mime_extension_match": true,
+      "bytes": 3908,
+      "sha256": "c1324a656874e119ad7bd250f0aebe668861bfb29dde27f44e7dec293d353e30",
+      "width": 256,
+      "height": 256,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "built-in",
+      "metadata_pending": [],
+      "original_filename": "zz-mall.png",
+      "storage_filename": "zz-mall.png",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "src/lib/aboutPage.ts",
+        "src/lib/couponsData.ts"
+      ],
+      "references": [
+        {
+          "file": "src/lib/aboutPage.ts",
+          "line": 100,
+          "column": 28,
+          "literal": "/images/about/partners/zz-mall.png",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/couponsData.ts",
+          "line": 6914,
+          "column": 17,
+          "literal": "/images/about/partners/zz-mall.png",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/c1324a656874e119ad7bd250f0aebe668861bfb29dde27f44e7dec293d353e30/zz-mall.png",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/c1324a656874e119ad7bd250f0aebe668861bfb29dde27f44e7dec293d353e30/zz-mall.png",
+      "uploaded_at": null,
+      "verified_at": "2026-11-28T19:10:30.505Z",
+      "verification_etag_or_digest": "c1324a656874e119ad7bd250f0aebe668861bfb29dde27f44e7dec293d353e30",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/authors/bruno-luiz.webp",
       "local_url": "/images/authors/bruno-luiz.webp",
       "media_kind": "image",
@@ -7284,6 +7330,44 @@
       "uploaded_at": null,
       "verified_at": "2026-11-11T19:30:51.016Z",
       "verification_etag_or_digest": "11990a821b6098a998398e8dd364328540a14194614740db0ca33e6a66803326",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/logos/bolinhas/zz-mall.png",
+      "local_url": "/images/logos/bolinhas/zz-mall.png",
+      "media_kind": "image",
+      "mime": "image/png",
+      "mime_extension_match": true,
+      "bytes": 6461,
+      "sha256": "26ce286bd9b1ceb6837c1787e3e02c2b221534c3f653a56ad0ac1cfd7eed21a3",
+      "width": 512,
+      "height": 512,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "built-in",
+      "metadata_pending": [],
+      "original_filename": "zz-mall.png",
+      "storage_filename": "zz-mall.png",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "src/lib/couponsData.ts"
+      ],
+      "references": [
+        {
+          "file": "src/lib/couponsData.ts",
+          "line": 6916,
+          "column": 21,
+          "literal": "/images/logos/bolinhas/zz-mall.png",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/26ce286bd9b1ceb6837c1787e3e02c2b221534c3f653a56ad0ac1cfd7eed21a3/zz-mall.png",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/26ce286bd9b1ceb6837c1787e3e02c2b221534c3f653a56ad0ac1cfd7eed21a3/zz-mall.png",
+      "uploaded_at": null,
+      "verified_at": "2026-11-28T19:10:30.506Z",
+      "verification_etag_or_digest": "26ce286bd9b1ceb6837c1787e3e02c2b221534c3f653a56ad0ac1cfd7eed21a3",
       "verification_status": "verified"
     },
     {
@@ -9882,6 +9966,44 @@
       "uploaded_at": null,
       "verified_at": "2026-10-05T19:55:06.188Z",
       "verification_etag_or_digest": "b13c785b206cf7c51fd4a8b256413f8e7cb7d362be93b653531797a8b687134d",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/logos/watermarks/zz-mall.webp",
+      "local_url": "/images/logos/watermarks/zz-mall.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 5830,
+      "sha256": "9081bfc68f70446f19a5c7f82aba6a76ed161db239c42e83acaa798f3bf7cfdb",
+      "width": 480,
+      "height": 75,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "built-in",
+      "metadata_pending": [],
+      "original_filename": "zz-mall.webp",
+      "storage_filename": "zz-mall.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "src/lib/couponsData.ts"
+      ],
+      "references": [
+        {
+          "file": "src/lib/couponsData.ts",
+          "line": 6917,
+          "column": 22,
+          "literal": "/images/logos/watermarks/zz-mall.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/9081bfc68f70446f19a5c7f82aba6a76ed161db239c42e83acaa798f3bf7cfdb/zz-mall.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/9081bfc68f70446f19a5c7f82aba6a76ed161db239c42e83acaa798f3bf7cfdb/zz-mall.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-28T19:10:30.506Z",
+      "verification_etag_or_digest": "9081bfc68f70446f19a5c7f82aba6a76ed161db239c42e83acaa798f3bf7cfdb",
       "verification_status": "verified"
     },
     {
@@ -253221,6 +253343,44 @@
       "uploaded_at": null,
       "verified_at": "2026-11-25T12:51:56.668Z",
       "verification_etag_or_digest": "e2822fa0a304044e28663323ba9b81ec2418d557edccc06ffac106a4e2fb72a2",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/zz-mall/cupom-zz-mall-sacola-com-voucher.webp",
+      "local_url": "/images/reviews/zz-mall/cupom-zz-mall-sacola-com-voucher.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 27508,
+      "sha256": "ca8ec478a0ebce79663c8498d7a40820710b56dec9d7cf1871efdc40bfb23807",
+      "width": 1474,
+      "height": 526,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "cupom-zz-mall-sacola-com-voucher.webp",
+      "storage_filename": "cupom-zz-mall-sacola-com-voucher.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "src/lib/couponsData.ts"
+      ],
+      "references": [
+        {
+          "file": "src/lib/couponsData.ts",
+          "line": 6920,
+          "column": 13,
+          "literal": "/images/reviews/zz-mall/cupom-zz-mall-sacola-com-voucher.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/ca8ec478a0ebce79663c8498d7a40820710b56dec9d7cf1871efdc40bfb23807/cupom-zz-mall-sacola-com-voucher.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/ca8ec478a0ebce79663c8498d7a40820710b56dec9d7cf1871efdc40bfb23807/cupom-zz-mall-sacola-com-voucher.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-28T19:10:30.507Z",
+      "verification_etag_or_digest": "ca8ec478a0ebce79663c8498d7a40820710b56dec9d7cf1871efdc40bfb23807",
       "verification_status": "verified"
     },
     {

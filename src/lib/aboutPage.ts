@@ -97,6 +97,7 @@ const PARTNERS: AboutPartner[] = [
   { name: 'Starlink', src: '/images/about/partners/starlink.png', href: 'https://www.starlink.com/br' },
   { name: 'BioBio', src: '/images/about/partners/biobio.png', href: 'https://biobio.com.br/' },
   { name: 'Océane', src: '/images/about/partners/oceane.png', href: 'https://www.oceane.com.br/' },
+  { name: 'ZZ Mall', src: '/images/about/partners/zz-mall.png', href: 'https://www.zzmall.com.br/' },
 ];
 
 const PORTUGUESE_LONG_DATE = new Intl.DateTimeFormat('pt-BR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
