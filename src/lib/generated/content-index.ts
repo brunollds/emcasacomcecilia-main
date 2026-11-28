@@ -367962,7 +367962,7 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "Gocase",
-              "Sem personalização, 7 dias corridos, sem uso. Item com nome só volta por defeito de fabricação. A capinha de time sem nome segue a regra de 7 dias."
+              "Sem personalização, 7 dias corridos, sem uso. Item com nome só volta por defeito de fabricação. Capinha estampada, a de time inclusive, só troca por defeito. Se a facilidade de troca pesa, a versão Clear (transparente, sem estampa) é a que entra na troca de 7 dias sem uso. O modelo do celular se escolhe na página do produto."
             ]
           ]
         }
@@ -367998,7 +367998,7 @@ const reviewsChunk2: unknown[] = [
           "O que dar de Natal para namorado até 100 reais? Body splash Homme de 200 ml da Barbour's ou a capinha de time sem nome da Gocase, conforme o que ele curte. A ficha da loja descreve o produto; o gosto é de quem vai receber.",
           "Dá para trocar camiseta de presente? Na BAW, sim, mas só por crédito, no CPF de quem comprou, em até 7 dias corridos do recebimento, com a peça sem uso e a etiqueta.",
           "A capinha com nome pode ser trocada? Não. Item personalizado da Gocase só volta por defeito de fabricação.",
-          "O código vale em produto em promoção? Vale nas três lojas, sobre o preço promocional; confira o desconto no carrinho.",
+          "O código vale em produto em promoção? Na Barbour's e na BAW, o código entra sobre o preço promocional. Na Gocase, em capinha com promoção da própria loja, pode não entrar; confira no carrinho antes de pagar.",
           "Dá para usar um código em outra loja? Cada código vale só na própria loja: CECILIALINHARES na Barbour's, BAWEMCASACOMCECILIA na BAW e CECILIAA na Gocase."
         ]
       }
@@ -368055,7 +368055,7 @@ const reviewsChunk2: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "Brinquedos de madeira da Cola e Decora por idade e preço para criança de 1 a 3 anos, com a idade da ficha, a faixa de preço de tabela e o código EMCASACOMCECILIA.",
+    "description": "Nove brinquedos de madeira da Cola e Decora com idade na ficha para criança de 1 a 3 anos, com preço de tabela, faixa de preço e o código EMCASACOMCECILIA para 10% OFF.",
     "metaDescription": "Com o código EMCASACOMCECILIA e 10% OFF na Cola e Decora, brinquedos de madeira por idade e preço para criança de 1 a 3 anos.",
     "publishedAt": "28 de novembro de 2026",
     "publishedAtISO": "2026-11-28",
@@ -368070,229 +368070,163 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Para dar a uma criança de 1 a 3 anos, comece pela idade que a ficha do brinquedo informa: a loja só traz essa idade em 9 dos 40 itens de madeira. O código EMCASACOMCECILIA dá 10% OFF na Cola e Decora para cliente novo e antigo. Escolha pela faixa de preço e confira o frete no carrinho."
-        ]
-      },
-      {
-        "heading": "A idade da ficha vem primeiro",
-        "paragraphs": [
-          "A ficha de cada brinquedo traz a idade como “Idade recomendada” ou “a partir de”. Dos 40 brinquedos de madeira que a loja mostra na busca por brinquedo, 9 têm essa informação: três fichas indicam 12 meses, duas indicam 18 meses e quatro indicam 3 anos. Nos outros, a loja não informa a idade indicada, e não completamos com palpite, nem pela faixa de preço nem pelo nome do brinquedo.",
-          "Nenhuma ficha lida começa antes de 12 meses. Se a criança é menor que isso, a lista não serve de guia. Os quatro de 3 anos são para quem já fez 3; a Carretinha de Encaixe diz “acima de 3 anos”. Para 1 e 2 anos, ficam os cinco de 12 e de 18 meses.",
-          "Quando a ficha não traz idade, pergunte à loja antes de comprar ou escolha um dos 9 com idade informada. Na dúvida sobre o que serve para a criança, o pediatra."
+          "Para uma criança de 1 a 3 anos, a idade da ficha vem primeiro. O Aramado Foguete é indicado a partir de 12 meses, na faixa até duzentos e cinquenta reais, e o Vilarejo a partir de 18 meses, até duzentos reais. Com o código EMCASACOMCECILIA na Cola e Decora, o desconto é de 10%."
         ]
       },
       {
         "heading": "Por idade",
         "paragraphs": [
-          "Os nove com idade informada, agrupados pela idade da ficha."
+          "Dos 40 brinquedos de madeira que a loja mostra na busca por brinquedo, 9 trazem idade na ficha. Nenhum deles cabe até R$ 150: o mais barato, o Vilarejo, custa R$ 199,90. Cada brinquedo entra na menor faixa em que cabe pelo preço cheio da loja.",
+          "Três fichas indicam 12 meses, duas indicam 18 meses e quatro indicam 3 anos. Os quatro de 3 anos são para quem já fez 3; a Carretinha de Encaixe diz “acima de 3 anos”. Para 1 e 2 anos, ficam os cinco de 12 e de 18 meses. Nenhuma ficha lida começa antes de 12 meses: se a criança é menor que isso, a lista não serve de guia."
         ],
         "comparisonTable": {
           "caption": "Idade da ficha e preço de tabela, lidos no catálogo da loja em 27/11.",
           "headers": [
-            "Idade na ficha",
             "Brinquedo",
-            "Preço de tabela"
+            "Idade na ficha",
+            "Preço de tabela",
+            "Faixa"
           ],
           "rows": [
             [
-              "12 meses",
-              "Aramado Foguete (12 meses ou mais)",
-              "R$ 229,90"
+              "Aramado Foguete",
+              "12 meses ou mais",
+              "R$ 229,90",
+              "Até R$ 250"
             ],
             [
-              "12 meses",
               "Mesa Musical",
-              "R$ 399,90"
-            ],
-            [
               "12 meses",
+              "R$ 399,90",
+              "Até R$ 400"
+            ],
+            [
               "Floresta Aramada",
-              "R$ 399,90"
+              "12 meses",
+              "R$ 399,90",
+              "Até R$ 400"
             ],
             [
-              "18 meses",
               "Vilarejo",
-              "R$ 199,90"
-            ],
-            [
               "18 meses",
+              "R$ 199,90",
+              "Até R$ 200"
+            ],
+            [
               "Cidadela",
-              "R$ 399,90"
+              "18 meses",
+              "R$ 399,90",
+              "Até R$ 400"
             ],
             [
-              "3 anos",
-              "Carretinha de Encaixe (acima de 3 anos)",
-              "R$ 249,90"
+              "Carretinha de Encaixe",
+              "Acima de 3 anos",
+              "R$ 249,90",
+              "Até R$ 250"
             ],
             [
-              "3 anos",
               "Kit Batedeira",
-              "R$ 299,90"
+              "3 anos",
+              "R$ 299,90",
+              "Até R$ 300"
             ],
             [
-              "3 anos",
               "Caixa Registradora",
-              "R$ 399,90"
+              "3 anos",
+              "R$ 399,90",
+              "Até R$ 400"
             ],
             [
-              "3 anos",
               "Super Cafeteria",
-              "R$ 399,90"
+              "3 anos",
+              "R$ 399,90",
+              "Até R$ 400"
             ]
           ]
         }
       },
       {
-        "heading": "Preço de tabela por faixa",
+        "heading": "Sem idade na ficha",
         "paragraphs": [
-          "Cada brinquedo entra na menor faixa em que cabe pelo preço cheio da loja."
+          "A loja não informa a idade destes. Antes de comprar, peça à loja a foto da embalagem com a idade indicada e as advertências. Na dúvida sobre o que serve para a criança, o pediatra."
         ],
         "comparisonTable": {
           "caption": "A loja tem ainda cozinhas e mercadinhos de R$ 329,90 a R$ 699,90, fora desta tabela.",
           "headers": [
-            "Faixa",
             "Brinquedo",
-            "Idade na ficha",
-            "Preço de tabela"
+            "Preço de tabela",
+            "Faixa"
           ],
           "rows": [
             [
-              "Até R$ 150",
               "Carrinho Jacaré",
-              "A loja não informa a idade indicada",
-              "R$ 89,90"
+              "R$ 89,90",
+              "Até R$ 150"
             ],
             [
-              "Até R$ 150",
               "Carrinho Dinossauro",
-              "A loja não informa a idade indicada",
-              "R$ 89,90"
+              "R$ 89,90",
+              "Até R$ 150"
             ],
             [
-              "Até R$ 150",
               "Alfabeto de Encaixe",
-              "A loja não informa a idade indicada",
-              "R$ 119,90"
+              "R$ 119,90",
+              "Até R$ 150"
             ],
             [
-              "Até R$ 150",
               "Alfabeto Crocodilo",
-              "A loja não informa a idade indicada",
-              "R$ 119,90"
+              "R$ 119,90",
+              "Até R$ 150"
             ],
             [
-              "Até R$ 150",
               "Cavalo",
-              "A loja não informa a idade indicada",
-              "R$ 129,90"
+              "R$ 129,90",
+              "Até R$ 150"
             ],
             [
-              "Até R$ 150",
               "Linha Cortando",
-              "A loja não informa a idade indicada",
-              "R$ 149,90"
+              "R$ 149,90",
+              "Até R$ 150"
             ],
             [
-              "Até R$ 200",
               "Chocalho de Ursinho",
-              "A loja não informa a idade indicada",
-              "R$ 169,90"
+              "R$ 169,90",
+              "Até R$ 200"
             ],
             [
-              "Até R$ 200",
-              "Vilarejo",
-              "18 meses",
-              "R$ 199,90"
-            ],
-            [
-              "Até R$ 200",
               "Bichos de puxar",
-              "A loja não informa a idade indicada",
-              "R$ 199,90"
+              "R$ 199,90",
+              "Até R$ 200"
             ],
             [
-              "Até R$ 250",
-              "Aramado Foguete",
-              "12 meses ou mais",
-              "R$ 229,90"
-            ],
-            [
-              "Até R$ 250",
               "Temperos e Saladas",
-              "A loja não informa a idade indicada",
-              "R$ 229,90"
+              "R$ 229,90",
+              "Até R$ 250"
             ],
             [
-              "Até R$ 250",
               "Frutas Diversas",
-              "A loja não informa a idade indicada",
-              "R$ 229,90"
+              "R$ 229,90",
+              "Até R$ 250"
             ],
             [
-              "Até R$ 250",
-              "Carretinha de Encaixe",
-              "Acima de 3 anos",
-              "R$ 249,90"
-            ],
-            [
-              "Até R$ 300",
               "Minha Horta",
-              "A loja não informa a idade indicada",
-              "R$ 259,90"
+              "R$ 259,90",
+              "Até R$ 300"
             ],
             [
-              "Até R$ 300",
               "Kit Feirinha",
-              "A loja não informa a idade indicada",
-              "R$ 259,90"
+              "R$ 259,90",
+              "Até R$ 300"
             ],
             [
-              "Até R$ 300",
               "Kit Pizzaiolo",
-              "A loja não informa a idade indicada",
-              "R$ 299,90"
+              "R$ 299,90",
+              "Até R$ 300"
             ],
             [
-              "Até R$ 300",
               "Bolo de Aniversário",
-              "A loja não informa a idade indicada",
-              "R$ 299,90"
-            ],
-            [
-              "Até R$ 300",
-              "Kit Batedeira",
-              "3 anos",
-              "R$ 299,90"
-            ],
-            [
-              "Até R$ 400",
-              "Mesa Musical",
-              "12 meses",
-              "R$ 399,90"
-            ],
-            [
-              "Até R$ 400",
-              "Floresta Aramada",
-              "12 meses",
-              "R$ 399,90"
-            ],
-            [
-              "Até R$ 400",
-              "Cidadela",
-              "18 meses",
-              "R$ 399,90"
-            ],
-            [
-              "Até R$ 400",
-              "Caixa Registradora",
-              "3 anos",
-              "R$ 399,90"
-            ],
-            [
-              "Até R$ 400",
-              "Super Cafeteria",
-              "3 anos",
-              "R$ 399,90"
+              "R$ 299,90",
+              "Até R$ 300"
             ]
           ]
         }
@@ -368320,8 +368254,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual brinquedo dar para criança de 1 ano? A lista com 12 meses tem Mesa Musical, Floresta Aramada e Aramado Foguete, este com a indicação de 12 meses ou mais. Confira a idade do brinquedo que escolher.",
-          "E se a ficha não trouxer idade? Pergunte à loja antes de comprar ou escolha um dos 9 com idade informada. Na dúvida sobre o que serve para a criança, o pediatra.",
+          "Qual brinquedo dar para criança de 1 ano? Entre os nove com idade na ficha, o Aramado Foguete (12 meses ou mais), a Mesa Musical e a Floresta Aramada são indicados a partir de 12 meses. Confira a idade antes de escolher.",
+          "E se a ficha não trouxer idade? Peça à loja a foto da embalagem com a idade indicada e as advertências. Na dúvida sobre o que serve para a criança, o pediatra.",
           "Dá para trocar brinquedo de presente? Dá, em até 7 dias corridos do recebimento, com o produto sem uso, na embalagem original e com etiquetas e nota fiscal.",
           "O cupom vale com promoção? Vale. No nosso teste, os 10% entraram sobre o preço de promoção de um quadro e de uma prateleira.",
           "Tem frete grátis? Tem, a partir de R$ 599, segundo a loja. A região muda entre a página e o carrinho, então confira com o seu CEP."
@@ -368330,12 +368264,12 @@ const reviewsChunk2: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "A criança tem de 12 meses a 3 anos e a ficha do brinquedo informa essa idade.",
-        "Você quer um brinquedo de madeira e tem um teto de preço definido."
+        "Você quer um dos nove brinquedos com idade na ficha, de 12 meses a 3 anos.",
+        "Você quer uma peça de madeira e já sabe em que faixa de preço cabe."
       ],
       "skipIf": [
-        "A criança tem menos de 12 meses, idade em que nenhuma ficha lida começa.",
-        "A ficha não traz idade e a loja não confirma a indicação antes da compra."
+        "A criança tem menos de 12 meses: nenhuma ficha lida começa antes disso.",
+        "O brinquedo não traz idade na ficha e a loja não manda a foto da embalagem com a idade antes da compra."
       ]
     },
     "pros": [],
@@ -368590,11 +368524,15 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "I Wanna Sleep, cobertor",
-              "A política geral não lista cobertores; as páginas do Igloo e do Huggy prometem 30 dias com crédito. Guarde o print da página."
+              "No Igloo e no Huggy, as páginas dos produtos prometem 30 dias para testar, com crédito para outro produto do site, sem devolução do valor em dinheiro. A política geral do Sleeptest não lista cobertores, então guarde o print da página do produto."
             ],
             [
-              "Dolce Gusto",
-              "Pedido não recebido e vício aparente em até 90 dias."
+              "Dolce Gusto, arrependimento",
+              "7 dias depois do recebimento, pelo direito de arrependimento do Código de Defesa do Consumidor na compra online. Embalagem, nota e condições de devolução seguem a política da loja."
+            ],
+            [
+              "Dolce Gusto, defeito ou pedido não recebido",
+              "Até 90 dias para defeito de fabricação, contados do recebimento; pedido não recebido também tem 90 dias, contados da confirmação de entrega pela transportadora."
             ]
           ]
         },
@@ -368658,7 +368596,7 @@ const reviewsChunk2: unknown[] = [
       "i-wanna-sleep",
       "dolce-gusto"
     ],
-    "editorialNote": "Informações dos sites oficiais das lojas, sem compra concluída. Ninguém da equipe usou os produtos. Somos parceiros das lojas citadas e podemos receber comissão pelos códigos.",
+    "editorialNote": "A seleção segue as fichas das lojas. Recebemos o Igloo da I Wanna Sleep e contamos como foi a primeira noite no artigo do cobertor. Somos parceiros das lojas citadas e podemos receber comissão pelos códigos.",
     "relatedArticles": [
       {
         "slug": "qual-travesseiro-escolher-guia-linhas-i-wanna-sleep"
@@ -368708,20 +368646,20 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Para adolescente, o presente sem medida é o mais seguro. Lip case e balm com cor da Pink Cheeks, ou uma garrafa da Gocase, não dependem de tamanho. A capinha personalizada só serve se o nome estiver certo, porque a Gocase não troca personalizado por gosto. Maquiagem só para quem já usa e conhece o tom."
+          "Para adolescente, o presente sem medida é o mais seguro. Sem saber o tom, a garrafa térmica da Gocase não depende de tom de pele nem de tamanho. A capinha personalizada só serve se o nome estiver certo, porque a Gocase não troca personalizado por gosto. Maquiagem só para quem já usa e conhece o tom."
         ]
       },
       {
-        "heading": "Antes de escolher: troca e medida",
+        "heading": "Antes de escolher: troca",
         "paragraphs": [
-          "Quem compra costuma ser pai, mãe, tio ou avó, e nem sempre sabe o gosto de quem vai receber. Por isso a troca pesa tanto quanto o preço. A Pink Cheeks aceita desistência em até 7 dias e troca por defeito em até 30, pelo portal da loja. A Gocase troca em até 7 dias corridos, sem uso, mas o item personalizado só volta por defeito.",
-          "Se a roupa for o caminho, a BAW vende camisetas sem divisão de gênero, e a medida está na aba Descrição de cada peça. Use a [tabela de medidas da BAW](/reviews/tabela-medidas-baw) e não a de outra marca. Use BAWEMCASACOMCECILIA na BAW, 10% OFF no site e no app. A BAW troca só por crédito na loja, no CPF de quem comprou, sem troca peça por peça. Avise a quem vai receber antes de escolher."
+          "Quem compra costuma ser pai, mãe, tio ou avó, e nem sempre sabe o gosto de quem vai receber. Por isso a troca pesa tanto quanto o preço. A Pink Cheeks aceita desistência em até 7 dias e troca por defeito em até 30, pelo portal da loja. A Gocase troca em até 7 dias corridos, sem uso, mas o item personalizado só volta por defeito."
         ]
       },
       {
         "heading": "Até R$ 50",
         "paragraphs": [
-          "Lip case e balm com cor não dependem de tamanho. O balm com cor leva FPS 50 no nome do produto. Maquiagem só para quem já usa e conhece o tom.",
+          "O balm com cor leva FPS 50 no nome do produto. Maquiagem só para quem já usa e conhece o tom.",
+          "O lip case faz mais sentido para quem já tem um dos sticks compatíveis da Pink Cheeks, como o balm.",
           "Use PNK-EMCASACOMCECILIA na Pink Cheeks, 10% OFF no site oficial, para cliente novo ou antigo."
         ],
         "comparisonTable": {
@@ -368733,7 +368671,7 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
-              "Lip case",
+              "Lip Case, porta-balm de silicone vendido avulso",
               "Pink Cheeks",
               "R$ 15,90"
             ],
@@ -368860,9 +368798,10 @@ const reviewsChunk2: unknown[] = [
         }
       },
       {
-        "heading": "Gosto e tamanho",
+        "heading": "Gosto e roupa",
         "paragraphs": [
-          "A capinha pede o nome certo antes de pagar, e a maquiagem pede o tom de quem vai usar."
+          "A capinha pede o nome certo antes de pagar, e a maquiagem pede o tom de quem vai usar.",
+          "Se for roupa, a BAW vende camisetas sem divisão de gênero, e a medida está na aba Descrição de cada peça. Use a [tabela de medidas da BAW](/reviews/tabela-medidas-baw) e não a de outra marca. Use BAWEMCASACOMCECILIA na BAW, 10% OFF no site e no app. A BAW troca só por crédito na loja, no CPF de quem comprou, sem troca peça por peça. Avise a quem vai receber antes de escolher."
         ]
       },
       {
@@ -368900,9 +368839,9 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Qual presente escolher",
         "paragraphs": [
-          "Para quem já usa maquiagem e você conhece o tom, blush ou sombra. Sem saber o tom, lip case ou balm com cor."
+          "Para quem já usa maquiagem e você conhece o tom, blush, sombra ou balm com cor. Sem saber o tom, a garrafa térmica da Gocase."
         ],
-        "emphasis": "Sem saber o tom, eu começaria pelo balm com cor, que leva FPS 50 no nome do produto.",
+        "emphasis": "Sem saber o tom, eu escolheria a garrafa térmica Mini da Gocase, de R$ 219,90 de tabela, que não depende de tom de pele.",
         "links": [
           {
             "label": "Cupom Pink Cheeks: PNK-EMCASACOMCECILIA",
@@ -368921,10 +368860,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "O que dar de Natal para adolescente até R$ 100? Lip case e balm com cor até R$ 50 na Pink Cheeks; lápis, máscara, corretivo, blush ou sombra até R$ 90; ou a capinha da Gocase, com nome ou estampa.",
+          "O que dar de Natal para adolescente até R$ 100? Com o tom conhecido, lápis, máscara, corretivo, blush ou sombra da Pink Cheeks, até R$ 90; sem o tom, a garrafa da Gocase é a escolha, mas a Mini passa de R$ 100 e custa R$ 219,90.",
           "Dá para trocar a capinha personalizada? Não por gosto. Na Gocase, o item com nome ou time só volta por defeito de fabricação.",
           "Qual é o código da Pink Cheeks? PNK-EMCASACOMCECILIA, com 10% OFF no site oficial, para cliente novo ou antigo. Vale em todas as formas de pagamento.",
-          "Maquiagem serve para qualquer adolescente? Só para quem já usa e conhece o tom. Para quem não usa, a garrafa Mini ou a capinha são saídas sem tom.",
+          "Maquiagem serve para qualquer adolescente? Só para quem já usa e conhece o tom. Para quem não usa, a garrafa térmica Mini da Gocase é a saída sem tom.",
           "Preciso conferir a medida na BAW? Sim, a medida está na aba Descrição de cada peça. A BAW troca só por crédito, no CPF de quem comprou."
         ]
       }

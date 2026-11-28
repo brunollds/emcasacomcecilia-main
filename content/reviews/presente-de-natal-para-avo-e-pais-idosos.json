@@ -224,11 +224,15 @@
           ],
           [
             "I Wanna Sleep, cobertor",
-            "A política geral não lista cobertores; as páginas do Igloo e do Huggy prometem 30 dias com crédito. Guarde o print da página."
+            "No Igloo e no Huggy, as páginas dos produtos prometem 30 dias para testar, com crédito para outro produto do site, sem devolução do valor em dinheiro. A política geral do Sleeptest não lista cobertores, então guarde o print da página do produto."
           ],
           [
-            "Dolce Gusto",
-            "Pedido não recebido e vício aparente em até 90 dias."
+            "Dolce Gusto, arrependimento",
+            "7 dias depois do recebimento, pelo direito de arrependimento do Código de Defesa do Consumidor na compra online. Embalagem, nota e condições de devolução seguem a política da loja."
+          ],
+          [
+            "Dolce Gusto, defeito ou pedido não recebido",
+            "Até 90 dias para defeito de fabricação, contados do recebimento; pedido não recebido também tem 90 dias, contados da confirmação de entrega pela transportadora."
           ]
         ]
       },
@@ -292,7 +296,7 @@
     "i-wanna-sleep",
     "dolce-gusto"
   ],
-  "editorialNote": "Informações dos sites oficiais das lojas, sem compra concluída. Ninguém da equipe usou os produtos. Somos parceiros das lojas citadas e podemos receber comissão pelos códigos.",
+  "editorialNote": "A seleção segue as fichas das lojas. Recebemos o Igloo da I Wanna Sleep e contamos como foi a primeira noite no artigo do cobertor. Somos parceiros das lojas citadas e podemos receber comissão pelos códigos.",
   "relatedArticles": [
     {
       "slug": "qual-travesseiro-escolher-guia-linhas-i-wanna-sleep"
