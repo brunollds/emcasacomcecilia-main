@@ -368472,6 +368472,989 @@ const reviewsChunk2: unknown[] = [
       }
     ],
     "bodyDatesReason": "reclame-aqui"
+  },
+  {
+    "id": 1528,
+    "slug": "mesa-cadeira-escrivaninha-infantil-colaedecora",
+    "locale": "pt",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "publishedAt": "28 de novembro de 2026",
+    "publishedAtISO": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "draft": false,
+    "isNew": true,
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "coupon": "EMCASACOMCECILIA",
+    "affiliate": "colaedecora",
+    "title": "Mesa, cadeira e escrivaninha infantil Cola e Decora: medidas por linha e a conta do avulso contra o combo",
+    "seoTitle": "Mesa e escrivaninha infantil Cola e Decora: medidas e conta",
+    "type": "Guia de Compra",
+    "description": "Compare medidas externas, altura de assento, material e carga das mesas e escrivaninhas Cola e Decora e veja quando comprar avulso vence o combo.",
+    "metaDescription": "O EMCASACOMCECILIA dá 10% OFF na Cola e Decora. Compare medidas das mesas Theo, com regulagem e escrivaninhas e a conta das avulsas vs. combo.",
+    "image": "/images/reviews/colaedecora/mesa-cadeira-escrivaninha-infantil-colaedecora-hero-pt.webp",
+    "imageAlt": "Capa com faixa lateral verde-escuro e logo Cola e Decora, título Mesa e escrivaninha infantil e código EMCASACOMCECILIA à esquerda; crianças na Mesa Infantil Branca Theo no topo e Escrivaninha Teen Creative de pinus embaixo à direita.",
+    "cta": {
+      "text": "Confira medidas e estoque no site oficial da Cola e Decora e aplique EMCASACOMCECILIA no campo “Tem um cupom?” do carrinho lateral.",
+      "label": "Ir para a Cola e Decora",
+      "url": "https://www.lojacolaedecora.com.br/",
+      "sponsored": true
+    },
+    "editorialNote": "Feito com as páginas da loja e testes no carrinho; não usamos os móveis. Podemos receber comissão pelo cupom.",
+    "relatedArticles": [
+      {
+        "slug": "bicama-infantil-colaedecora-theo-nina"
+      },
+      {
+        "slug": "cozinha-infantil-madeira-colaedecora"
+      },
+      {
+        "slug": "cama-montessoriana-colaedecora"
+      },
+      {
+        "slug": "colaedecora-e-boa"
+      },
+      {
+        "slug": "cupom-colaedecora-como-usar"
+      },
+      {
+        "slug": "colaedecora-e-confiavel"
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "Você quer escolher pelo tamanho real do quarto entre mesa quadrada, bancada estreita com regulagem, conjunto juvenil com cadeira ou escrivaninha teen.",
+        "Você vai somar as peças avulsas e cotar o CEP antes de fechar o combo pronto de mesa com cadeiras.",
+        "Você aceita receber o móvel desmontado com manual impresso na caixa e conferir a cor antes do pedido."
+      ],
+      "skipIf": [
+        "Você precisa de móvel já montado ao sair da caixa ou de manual em PDF publicado antes da entrega.",
+        "Você confia no frete grátis sem simular no CEP se o cupom derruba o carrinho abaixo do mínimo.",
+        "Você procura penteadeira com espelho e banqueta, que faz parte de outro guia da loja."
+      ]
+    },
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "Mesa e duas Cadeiras Theo avulsas saem R$ 63,18 mais baratas que o combo após o [cupom Cola e Decora](/cupons/colaedecora) EMCASACOMCECILIA (10% OFF), antes do frete. Abaixo você confere medidas por idade até a Escrivaninha Teen de 70 cm e quando o subtotal cai abaixo dos R$ 599 no CEP."
+        ]
+      },
+      {
+        "heading": "Como escolher pelo espaço do quarto antes de olhar o preço",
+        "paragraphs": [
+          "Quem monta um cantinho de desenhar ou estudar no quarto costuma começar olhando a cor, mas o que define a compra é quanto espaço sobra na parede e se a peça já vem com cadeira. Uma mesa quadrada de 60 × 60 cm acomoda duas crianças frente a frente no centro do ambiente; já uma bancada de 34,5 cm de profundidade encosta num corredor estreito sem bloquear a passagem.",
+          "Se a dúvida envolve a cama ou o quarto completo da marca, veja [Cola e Decora é boa?](/reviews/colaedecora-e-boa), onde também ficam a Penteadeira com Regulagem e a Mini Penteadeira Flor, além dos comparativos de [cama montessoriana Cola e Decora](/reviews/cama-montessoriana-colaedecora) e [bicama infantil Cola e Decora](/reviews/bicama-infantil-colaedecora-theo-nina)."
+        ]
+      },
+      {
+        "heading": "Mesa Theo, com Regulagem, Juvenil e Teen: medidas lado a lado",
+        "paragraphs": [
+          "O que separa as quatro linhas da loja é o espaço na parede, a altura do tampo e se a cadeira já vem no pacote. A loja informa: as faixas etárias variam de um modelo para outro, todas usam estrutura em madeira maciça pinus e três linhas recebem tampo de MDF em laca fosca (enquanto a Escrivaninha Teen é 100% pinus)."
+        ],
+        "comparisonTable": {
+          "caption": "Medidas, carga máxima, material, faixa informada e envio nas páginas oficiais.",
+          "headers": [
+            "Linha",
+            "Medidas (A × L × P)",
+            "Material e carga",
+            "Idade e envio (loja)",
+            "Inclui cadeira?"
+          ],
+          "rows": [
+            [
+              "[Mesa Infantil Theo](https://www.lojacolaedecora.com.br/mesa-infantil-branca-theo)",
+              "49 × 60 × 60 cm",
+              "Pinus + tampo MDF; até 40 kg",
+              "2 a 6 anos; imediato",
+              "Não (avulsa ou combo)"
+            ],
+            [
+              "[Mesa com Regulagem](https://www.lojacolaedecora.com.br/mesa-infantil-com-regulagem-de-altura-branca)",
+              "61 (lat.) × 64 × 34,5 cm",
+              "Pinus + tampo MDF; até 40 kg",
+              "10 meses a 10 anos; até 7 dias",
+              "Não (vendida à parte)"
+            ],
+            [
+              "[Conjunto Juvenil](https://www.lojacolaedecora.com.br/conjunto-escrivaninha-juvenil-branco)",
+              "63 × 60 × 42 cm",
+              "Pinus + MDF laca; mesa 30 kg / cad. 65 kg",
+              "6 a 12 anos; imediato",
+              "Sim (assento 35 cm)"
+            ],
+            [
+              "[Escrivaninha Teen - Creative](https://www.lojacolaedecora.com.br/escrivaninha-teen-creative)",
+              "70 × 80 × 50 cm",
+              "100% pinus maciço; até 30 kg",
+              "8 a 15 anos (até 160 cm); até 7 dias",
+              "Não (Cadeira Teen à parte)"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Na Mesa Infantil com Regulagem, os 61 cm são a altura da estrutura lateral e o tampo muda de nível pela furação (28 cm na regulagem baixa, com 56,5 × 38,5 cm de área útil no tampo). Para crianças entre 1 e 3 anos, atenha-se apenas à faixa indicada na página da loja e consulte o pediatra sempre que restar dúvida sobre altura adequada."
+        ],
+        "accordionBlock": {
+          "heading": "Medidas das cadeiras da loja (largura, profundidade, altura total, assento e carga)",
+          "paragraphs": [
+            "Cadeira Infantil Branca - Theo: 28 × 30 cm, altura total 58 cm, assento a 30 cm do chão, estrutura em pinus com assento e encosto em MDF, até 50 kg, página sem faixa etária, envio em até 7 dias.",
+            "Cadeira Infantil com Regulagem - Branca: 31 × 29 cm externos (28 × 22,5 cm internos), altura total 39,5 cm, três alturas de assento (15 cm, 21,5 cm e 28 cm), até 40 kg, faixa de 10 meses a 6 anos na página, envio imediato.",
+            "Cadeira Infantil Flor - Rosa: 30 × 30 cm, altura total 57 cm, assento a 30 cm do chão, até 50 kg, faixa de 3 a 6 anos na página, envio em até 7 dias.",
+            "Cadeira Infantil Urso - Branca: 30 × 30 cm, altura total 56 cm, assento a 30 cm do chão, até 50 kg, faixa de 3 a 6 anos na página, envio imediato.",
+            "Cadeira do Conjunto Escrivaninha Juvenil (inclusa no conjunto): 31 × 31 cm, altura total 63 cm, assento a 35 cm do chão, até 65 kg.",
+            "Cadeira Teen - Creative: 56 × 47 cm, altura total 67 cm, assento a 39 cm do chão, pinus com assento em MDF, até 100 kg, faixa até 16 anos ou 160 cm na página, envio em até 10 dias."
+          ]
+        }
+      },
+      {
+        "heading": "Mesa Theo e Mesa com Regulagem: quadrada ou bancada de parede",
+        "paragraphs": [
+          "A [Mesa Infantil Branca - Theo](https://www.lojacolaedecora.com.br/mesa-infantil-branca-theo) tem tampo quadrado amplo para duas crianças desenharem frente a frente com folga para papel e massinha. No combo [Mesa e 2 Cadeiras Branca - Theo](https://www.lojacolaedecora.com.br/mesa-e-2-cadeiras-branca-theo), o conjunto sai em várias cores na loja.",
+          "Já a [Mesa Infantil com Regulagem](https://www.lojacolaedecora.com.br/mesa-infantil-com-regulagem-de-altura-branca) troca o formato quadrado por uma bancada estreita para encostar na parede sem apertar a passagem. Combinada com a [Cadeira Infantil com Regulagem](https://www.lojacolaedecora.com.br/cadeira-infantil-com-regulagem-branca), a altura acompanha o crescimento mudando apenas a posição dos parafusos na furação lateral."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/colaedecora/mesa-cadeira-escrivaninha-colaedecora-theo-combo.webp",
+            "alt": "Conjunto Mesa e 2 Cadeiras Branca Theo em fundo branco, com pés de pinus maciço e tampos e encostos brancos.",
+            "caption": "Mesa Infantil Theo com duas cadeiras da mesma linha (assento a 30 cm). Foto: Cola e Decora.",
+            "objectFit": "contain",
+            "aspectRatio": 1.5605,
+            "href": "https://www.lojacolaedecora.com.br/mesa-e-2-cadeiras-branca-theo"
+          },
+          {
+            "src": "/images/reviews/colaedecora/mesa-cadeira-escrivaninha-colaedecora-regulagem.webp",
+            "alt": "Criança brincando com bichinhos de madeira na Mesa Infantil com Regulagem branca e sentada na Cadeira com Regulagem.",
+            "caption": "Mesa e Cadeira com Regulagem de altura por furação lateral. Foto: Cola e Decora.",
+            "objectFit": "contain",
+            "aspectRatio": 1,
+            "href": "https://www.lojacolaedecora.com.br/mesa-infantil-com-regulagem-de-altura-branca"
+          }
+        ],
+        "links": [
+          {
+            "label": "Ver Mesa e 2 Cadeiras Theo",
+            "href": "https://www.lojacolaedecora.com.br/mesa-e-2-cadeiras-branca-theo",
+            "sponsored": true
+          },
+          {
+            "label": "Ver Mesa com Regulagem",
+            "href": "https://www.lojacolaedecora.com.br/mesa-infantil-com-regulagem-de-altura-branca",
+            "sponsored": true
+          }
+        ]
+      },
+      {
+        "heading": "Conjunto Escrivaninha Juvenil e Escrivaninha Teen - Creative",
+        "paragraphs": [
+          "Quando o quarto pede mesa dedicada ao estudo diário, o [Conjunto Escrivaninha Juvenil](https://www.lojacolaedecora.com.br/conjunto-escrivaninha-juvenil-branco) já chega pronto em um único pacote com mesa e cadeira coordenada da mesma linha.",
+          "Se você busca área maior para cadernos abertos ou notebook e prefere madeira aparente sem tampo branco laqueado, a [Escrivaninha Teen - Creative](https://www.lojacolaedecora.com.br/escrivaninha-teen-creative) amplia a bancada em pinus maciço. Como vai sem assento, vale somar a [Cadeira Teen - Creative](https://www.lojacolaedecora.com.br/cadeira-teen-creative) no mesmo carrinho para ficar acima do piso de R$ 599 mesmo após o cupom e conferir no CEP se a entrega zera."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/colaedecora/mesa-cadeira-escrivaninha-colaedecora-juvenil.webp",
+            "alt": "Criança sentada lendo livro aberto no Conjunto Escrivaninha Juvenil branco com pés de pinus e cadeira coordenada.",
+            "caption": "Conjunto Escrivaninha Juvenil: único pacote das quatro linhas que já inclui a cadeira. Foto: Cola e Decora.",
+            "objectFit": "contain",
+            "aspectRatio": 1,
+            "href": "https://www.lojacolaedecora.com.br/conjunto-escrivaninha-juvenil-branco"
+          },
+          {
+            "src": "/images/reviews/colaedecora/mesa-cadeira-escrivaninha-colaedecora-teen-creative.webp",
+            "alt": "Pré-adolescente escrevendo na Escrivaninha Teen Creative de pinus maciço e sentado na Cadeira Teen Creative.",
+            "caption": "Escrivaninha Teen - Creative combinada com a Cadeira Teen - Creative vendida à parte. Foto: Cola e Decora.",
+            "objectFit": "contain",
+            "aspectRatio": 1,
+            "href": "https://www.lojacolaedecora.com.br/escrivaninha-teen-creative"
+          }
+        ],
+        "links": [
+          {
+            "label": "Ver Conjunto Escrivaninha Juvenil",
+            "href": "https://www.lojacolaedecora.com.br/conjunto-escrivaninha-juvenil-branco",
+            "sponsored": true
+          },
+          {
+            "label": "Ver Escrivaninha Teen - Creative",
+            "href": "https://www.lojacolaedecora.com.br/escrivaninha-teen-creative",
+            "sponsored": true
+          }
+        ]
+      },
+      {
+        "heading": "Combo pronto contra peças avulsas: a conta do total entregue",
+        "paragraphs": [
+          "Conta nossa: somando os preços das páginas de produto — 1 Mesa Theo (R$ 269,90) e 2 Cadeiras Theo avulsas (R$ 159,90 cada) —, os avulsos fecham em R$ 589,70: economia de R$ 70,20 antes do cupom frente aos R$ 659,90 do combo pronto e vantagem de R$ 63,18 já depois dos 10% OFF do EMCASACOMCECILIA, antes do frete.",
+          "Na entrega, a página de frete da loja anuncia frete grátis para o Brasil a partir de R$ 599, enquanto a gaveta do carrinho exibe o aviso “* Para as regiões Sul e Sudeste.” antes do CEP. Nos dois CEPs testados (São Paulo e Salvador), o frete grátis entrou acima de R$ 599 e o frete voltou quando o código derrubou o subtotal abaixo desse piso (que exige ao menos R$ 665,56 antes do cupom) — e tanto o combo quanto os avulsos caem abaixo dele."
+        ],
+        "comparisonTable": {
+          "caption": "Preços vistos no site em 28/11/2026 e estimativa de 10% OFF com EMCASACOMCECILIA, antes do frete; ofertas mudam sem aviso.",
+          "headers": [
+            "Peça ou simulação",
+            "Preço riscado",
+            "Preço no site",
+            "Com EMCASACOMCECILIA",
+            "Frete grátis pós-cupom?"
+          ],
+          "rows": [
+            [
+              "[Mesa Infantil Theo](https://www.lojacolaedecora.com.br/mesa-infantil-branca-theo)",
+              "R$ 399,90",
+              "R$ 269,90",
+              "R$ 242,91",
+              "Não (abaixo de R$ 599)"
+            ],
+            [
+              "[Cadeira Infantil Theo](https://www.lojacolaedecora.com.br/cadeira-infantil-branca-theo)",
+              "R$ 229,90",
+              "R$ 159,90",
+              "R$ 143,91",
+              "Não (abaixo de R$ 599)"
+            ],
+            [
+              "Simulação: 1x Mesa + 2x Cadeiras Theo avulsas",
+              "R$ 859,70",
+              "R$ 589,70",
+              "R$ 530,73",
+              "Não (faltam R$ 68,27 líquidos)"
+            ],
+            [
+              "[Combo Mesa e 2 Cadeiras Theo](https://www.lojacolaedecora.com.br/mesa-e-2-cadeiras-branca-theo)",
+              "R$ 859,70",
+              "R$ 659,90",
+              "R$ 593,91",
+              "Não (faltam R$ 5,09 líquidos)"
+            ],
+            [
+              "[Mesa Infantil com Regulagem](https://www.lojacolaedecora.com.br/mesa-infantil-com-regulagem-de-altura-branca)",
+              "R$ 399,90",
+              "R$ 289,90",
+              "R$ 260,91",
+              "Não (abaixo de R$ 599)"
+            ],
+            [
+              "[Cadeira Infantil com Regulagem](https://www.lojacolaedecora.com.br/cadeira-infantil-com-regulagem-branca)",
+              "R$ 229,90",
+              "R$ 179,90",
+              "R$ 161,91",
+              "Não (abaixo de R$ 599)"
+            ],
+            [
+              "[Cadeira Flor](https://www.lojacolaedecora.com.br/cadeira-infantil-flor-rosa) ou [Cadeira Urso](https://www.lojacolaedecora.com.br/cadeira-infantil-urso-branca)",
+              "R$ 259,90",
+              "R$ 179,90",
+              "R$ 161,91",
+              "Não (abaixo de R$ 599)"
+            ],
+            [
+              "[Conjunto Escrivaninha Juvenil](https://www.lojacolaedecora.com.br/conjunto-escrivaninha-juvenil-branco)",
+              "R$ 799,90",
+              "R$ 459,90",
+              "R$ 413,91",
+              "Não (abaixo de R$ 599)"
+            ],
+            [
+              "[Escrivaninha Teen - Creative](https://www.lojacolaedecora.com.br/escrivaninha-teen-creative)",
+              "R$ 799,90",
+              "R$ 529,90",
+              "R$ 476,91",
+              "Não (abaixo de R$ 599)"
+            ],
+            [
+              "[Cadeira Teen - Creative](https://www.lojacolaedecora.com.br/cadeira-teen-creative)",
+              "R$ 499,90",
+              "R$ 349,90",
+              "R$ 314,91",
+              "Não (abaixo de R$ 599)"
+            ],
+            [
+              "Simulação: Escrivaninha + Cadeira Teen",
+              "R$ 1.299,80",
+              "R$ 879,80",
+              "R$ 791,82",
+              "Fica acima do piso de R$ 599 após o cupom. Confira pelo CEP."
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Na prática, os totais entregues de R$ 628,33 para São Paulo (com R$ 34,42 de frete) e R$ 635,20 para Salvador (R$ 41,29 de frete) foram simulados no carrinho com o combo pronto; o subtotal dos avulsos veio da soma dos preços das páginas. Já o exemplo de acrescentar uma [Prateleira de Livros 50 cm Theo](https://www.lojacolaedecora.com.br/prateleira-de-livros-50cm-rosa) (R$ 59,90) eleva o combo com cupom para R$ 647,82 com entrega grátis se o CEP for elegível — e ainda saía mais caro do que receber o combo sozinho nos dois CEPs testados. Se quiser só mesa e duas cadeiras, simule as três avulsas + CEP contra o combo + CEP."
+        ],
+        "emphasis": "Sempre compare o total entregue no CEP com EMCASACOMCECILIA aplicado, e não só o valor da vitrine: no combo Theo com 2 cadeiras, o código deixa o subtotal logo abaixo dos R$ 599 e faz o frete voltar nos CEPs testados.",
+        "image": {
+          "src": "/images/reviews/colaedecora/mesa-cadeira-escrivaninha-colaedecora-carrinho-frete.webp",
+          "alt": "Recorte do carrinho lateral da Cola e Decora mostrando o Combo Mesa e 2 Cadeiras Branca Theo com EMCASACOMCECILIA em R$ 593,91 e aviso Faltam R$ 5,09 para o frete grátis naquele teste.",
+          "caption": "Recorte do carrinho lateral com o combo Theo em R$ 593,91 após o EMCASACOMCECILIA e os R$ 5,09 que faltavam para o frete grátis naquele teste. Print: Em Casa com Cecília.",
+          "objectFit": "contain",
+          "aspectRatio": 0.949
+        }
+      },
+      {
+        "heading": "Montagem, devolução e cupom",
+        "paragraphs": [
+          "Os móveis vão desmontados com manual impresso e têm troca em até 7 dias sem uso. Para usar o [cupom Cola e Decora](/cupons/colaedecora) EMCASACOMCECILIA, clique em Comprar e cole o código em “Tem um cupom?” no carrinho lateral: soma com ofertas em todas as formas de pagamento, em até 10x sem juros ou Pix no mesmo valor."
+        ],
+        "links": [
+          {
+            "label": "Como usar o cupom Cola e Decora",
+            "href": "/reviews/cupom-colaedecora-como-usar"
+          },
+          {
+            "label": "Ver regras do cupom Cola e Decora",
+            "href": "/cupons/colaedecora"
+          }
+        ]
+      },
+      {
+        "heading": "Para quem serve cada linha",
+        "paragraphs": [
+          "A melhor escolha depende da parede disponível e de quantas crianças usam a mesa ao mesmo tempo."
+        ],
+        "bullets": [
+          "**Quarto estreito de parede curta:** Mesa com Regulagem com a Cadeira com Regulagem, pela bancada rasa e furação ajustável.",
+          "**Dois lugares para desenhar e brincar:** 1 Mesa Theo + 2 Cadeiras Theo avulsas sempre que o total entregue no CEP bater o combo.",
+          "**Fase escolar com tudo combinado:** Conjunto Escrivaninha Juvenil no pacote completo — e, se precisar de tampo maior em pinus maciço, a Escrivaninha Teen com a Cadeira Teen para passar do piso de R$ 599 após o cupom e conferir a entrega no CEP."
+        ],
+        "links": [
+          {
+            "label": "Visitar site oficial Cola e Decora",
+            "href": "https://www.lojacolaedecora.com.br/",
+            "sponsored": true
+          }
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Qual é o cupom da Cola e Decora? É o EMCASACOMCECILIA, com 10% OFF para novos e antigos clientes em todas as formas de pagamento. Ele soma com as ofertas da loja e entra no campo “Tem um cupom?” do carrinho lateral; veja o impacto no frete no capítulo de preços acima.",
+          "Como montar a escrivaninha ou a mesa da Cola e Decora? Os móveis chegam desmontados na caixa com manual impresso, peças numeradas e ferragens. A loja não publica o manual em PDF online antes da compra, então guarde o folheto da embalagem e confira todas as peças antes de chamar um montador.",
+          "A escrivaninha já vem com cadeira? Apenas o Conjunto Escrivaninha Juvenil já inclui a cadeira. A Escrivaninha Teen - Creative, a Mesa Infantil Theo e a Mesa com Regulagem são vendidas sem cadeira fora dos combos específicos.",
+          "Qual é a diferença entre comprar o combo Mesa Theo + 2 Cadeiras e pegar as peças avulsas? Pela soma dos preços das páginas de produto, 1 mesa + 2 cadeiras avulsas ficavam R$ 63,18 abaixo do combo já com o EMCASACOMCECILIA, antes do frete, e os dois caem abaixo dos R$ 599 quando aplicam o código. Compare o total entregue no CEP antes de pagar.",
+          "O cupom EMCASACOMCECILIA mexe no frete grátis? Sim. Nos CEPs testados em São Paulo e Salvador, o piso de R$ 599 contou sobre o subtotal já descontado pelo cupom (exigindo R$ 665,56 em produtos antes dos 10% OFF); como o site cita Brasil acima de R$ 599 na página de frete e o carrinho mostra aviso de Sul e Sudeste antes do CEP, confirme na simulação do seu endereço.",
+          "Qual o peso suportado pelas mesas e cadeiras? Na tabela técnica e no resumo de cadeiras acima, as mesas Theo e com Regulagem vão até 40 kg e as escrivaninhas Juvenil e Teen até 30 kg; as cadeiras suportam de 40 kg a 100 kg, dependendo da linha."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1529,
+    "slug": "bicama-infantil-colaedecora-theo-nina",
+    "locale": "pt",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "publishedAt": "28 de novembro de 2026",
+    "publishedAtISO": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "draft": false,
+    "isNew": true,
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "coupon": "EMCASACOMCECILIA",
+    "affiliate": "colaedecora",
+    "title": "Bicama infantil Cola e Decora (Theo e Nina) e Cama Theo: medidas, colchão auxiliar e carga",
+    "seoTitle": "Bicama infantil Cola e Decora: Theo, Nina e Cama Theo",
+    "type": "Guia de Compra",
+    "description": "Compare medidas, material, grades, carga por leito e limite de colchão auxiliar entre Bicama Theo, Bicama Nina e Cama Infantil Theo.",
+    "metaDescription": "O EMCASACOMCECILIA dá 10% OFF na Cola e Decora. Compare Bicama Theo, Bicama Nina e Cama Theo por medidas, carga, colchão auxiliar e frete.",
+    "image": "/images/reviews/colaedecora/bicama-infantil-colaedecora-theo-nina-hero-pt.webp",
+    "imageAlt": "Capa com faixa lateral verde-escuro e logo Cola e Decora, título Bicama Theo ou Nina? e código EMCASACOMCECILIA à esquerda; Bicama Theo aberta no topo e Bicama Nina embaixo à direita.",
+    "cta": {
+      "text": "Confira medidas, acabamento e estoque das bicamas no site oficial da Cola e Decora e aplique EMCASACOMCECILIA no carrinho.",
+      "label": "Ir para a Cola e Decora",
+      "url": "https://www.lojacolaedecora.com.br/",
+      "sponsored": true
+    },
+    "editorialNote": "Feito com as páginas da loja e testes no carrinho; não usamos os móveis. Podemos receber comissão pelo cupom.",
+    "relatedArticles": [
+      {
+        "slug": "cama-montessoriana-colaedecora"
+      },
+      {
+        "slug": "mesa-cadeira-escrivaninha-infantil-colaedecora"
+      },
+      {
+        "slug": "colaedecora-e-boa"
+      },
+      {
+        "slug": "colaedecora-e-confiavel"
+      },
+      {
+        "slug": "cupom-colaedecora-como-usar"
+      },
+      {
+        "slug": "cozinha-infantil-madeira-colaedecora"
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "Você quer uma cama de solteiro alta em 100% pinus maciço com carga até 100 kg por leito na linha Theo.",
+        "Você prefere acabamento em laca fosca com 50 cm de altura total (já somando as laterais) e barras ajustáveis na Bicama Nina.",
+        "Você já conferiu a altura do colchão auxiliar e tem corredor livre para puxar o segundo leito."
+      ],
+      "skipIf": [
+        "Você procura cama montessoriana baixa rente ao chão, em casinha ou cercadinho, que estão em outro guia do site.",
+        "Você pretende reaproveitar na cama auxiliar um colchão alto acima de 14 cm ou 15 cm sem conferir antes.",
+        "Você precisa receber a cama pronta montada na entrega sem uso de manual impresso."
+      ]
+    },
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "O colchão (88 × 188 cm) é vendido à parte: no auxiliar, a Theo cita até 15 cm na página do produto e 14 cm no guia da marca, enquanto a Nina informa 15 cm. Todas ficam acima dos R$ 599 com o [cupom Cola e Decora](/cupons/colaedecora) EMCASACOMCECILIA (10% OFF); confira pelo CEP."
+        ]
+      },
+      {
+        "heading": "Quando escolher bicama alta em vez de cama montessoriana baixa",
+        "paragraphs": [
+          "Na hora de passar do berço para a cama de solteiro de 88 × 188 cm, muita casa fica dividida entre colocar o colchão quase no chão ou já subir para uma estrutura alta que esconda uma segunda cama embaixo para visitas ou irmãos.",
+          "Se a prioridade for modelo baixo rente ao chão, cama com telhado de casinha ou cercadinho inteiro de pinus, as sete opções ficam detalhadas em [cama montessoriana Cola e Decora](/reviews/cama-montessoriana-colaedecora). Aqui tratamos exclusivamente dos três modelos altos da linha de solteiro: a Bicama Theo, a Bicama Nina e a Cama Infantil Theo sem leito auxiliar."
+        ]
+      },
+      {
+        "heading": "Bicama Theo, Bicama Nina ou Cama Theo: o que muda de uma para outra",
+        "paragraphs": [
+          "O que define a escolha entre os três modelos de 194 × 95 cm é o material da estrutura, o limite de carga por cama e a necessidade do segundo leito."
+        ],
+        "comparisonTable": {
+          "caption": "Especificações oficiais declaradas pela Cola e Decora nas páginas de produto.",
+          "headers": [
+            "Modelo",
+            "Medidas externas",
+            "Material e laterais",
+            "Carga por leito",
+            "Leito auxiliar e garantia"
+          ],
+          "rows": [
+            [
+              "[Bicama Infantil Pinus - Theo](https://www.lojacolaedecora.com.br/bicama-infantil-pinus-theo)",
+              "194 × 95 × A 60 cm",
+              "100% pinus maciço; grades altas removíveis",
+              "Até 100 kg por cama",
+              "Sim (deslizante); garantia 30 dias"
+            ],
+            [
+              "[Bicama Infantil Branca - Nina](https://www.lojacolaedecora.com.br/bicama-infantil-branca-nina)",
+              "194 × 95 × A 50 cm",
+              "MDF + pinus laca fosca; barras ajustáveis",
+              "Até 90 kg por cama",
+              "Sim (2 rodinhas + 2 pezinhos); garantia 30 dias"
+            ],
+            [
+              "[Cama Infantil Pinus - Theo](https://www.lojacolaedecora.com.br/cama-infantil-pinus-theo)",
+              "194 × 95 × A 60 cm",
+              "100% pinus maciço; grades altas removíveis",
+              "Até 100 kg",
+              "Não tem auxiliar; garantia 30 dias"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "A loja informa: as três peças têm envio em até 7 dias, chegam desmontadas sem colchões e oferecem 30 dias de garantia contra defeito de fábrica. Se surgir dúvida sobre idade mínima de transição para cama infantil entre 1 e 3 anos, as páginas não fixam faixa etária única, então confirme com o pediatra antes de escolher a altura.",
+          "Antes de comparar com as camas baixas ou montar o quarto inteiro com mesa combinando, vale conferir [mesa, cadeira e escrivaninha infantil Cola e Decora](/reviews/mesa-cadeira-escrivaninha-infantil-colaedecora)."
+        ],
+        "accordionBlock": {
+          "heading": "Colchões, acabamentos, cores e itens da embalagem",
+          "paragraphs": [
+            "Colchões compatíveis (vendidos à parte): os três modelos pedem colchão de solteiro padrão de 88 × 188 cm. Na cama superior da Bicama Theo a orientação é de até 20 cm de altura; na cama auxiliar, veja a altura máxima específica no capítulo de colchões abaixo.",
+            "Acabamento e cores: a linha Theo mantém os veios aparentes da madeira natural com variações do pinus, e a Bicama Nina combina pintura em laca fosca com detalhes amadeirados; há opção em várias cores na loja.",
+            "Embalagem: os três móveis vão desmontados com manual impresso, peças numeradas e ferragens."
+          ]
+        }
+      },
+      {
+        "heading": "Bicama Theo e Cama Theo: pinus maciço, 100 kg e diferença pelo segundo leito",
+        "paragraphs": [
+          "Pagar a mais pela [Bicama Infantil Pinus - Theo](https://www.lojacolaedecora.com.br/bicama-infantil-pinus-theo) só compensa se você precisa do segundo leito deslizante, porque a estrutura de madeira maciça e as grades altas removíveis são as mesmas da [Cama Infantil Pinus - Theo](https://www.lojacolaedecora.com.br/cama-infantil-pinus-theo).",
+          "Nos preços do site, optar pela Bicama Theo em vez da Cama Theo custa R$ 200,00 extras antes do cupom — ou R$ 180,00 extras após os 10% do EMCASACOMCECILIA. Para quem recebe avós, primos ou divide o quarto eventualmente sem querer dois móveis fixos, esse segundo leito sai bem mais em conta do que comprar outra cama avulsa depois."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/colaedecora/bicama-infantil-colaedecora-theo-auxiliar.webp",
+            "alt": "Bicama Infantil Pinus Theo em quarto decorado com a cama auxiliar deslizante puxada para fora e grades laterais em madeira maciça.",
+            "caption": "Bicama Infantil Pinus - Theo aberta: estrutura 100% pinus e até 100 kg declarados por cama. Foto: Cola e Decora.",
+            "objectFit": "contain",
+            "aspectRatio": 1,
+            "href": "https://www.lojacolaedecora.com.br/bicama-infantil-pinus-theo"
+          },
+          {
+            "src": "/images/reviews/colaedecora/bicama-infantil-colaedecora-cama-theo.webp",
+            "alt": "Cama Infantil Pinus Theo vista de lado com grade lateral removível em madeira natural, sem cama auxiliar.",
+            "caption": "Cama Infantil Pinus - Theo: mesma medida externa e carga de 100 kg, sem o leito auxiliar. Foto: Cola e Decora.",
+            "objectFit": "contain",
+            "aspectRatio": 1.7192,
+            "href": "https://www.lojacolaedecora.com.br/cama-infantil-pinus-theo"
+          }
+        ],
+        "links": [
+          {
+            "label": "Ver Bicama Infantil Theo",
+            "href": "https://www.lojacolaedecora.com.br/bicama-infantil-pinus-theo",
+            "sponsored": true
+          },
+          {
+            "label": "Ver Cama Infantil Theo",
+            "href": "https://www.lojacolaedecora.com.br/cama-infantil-pinus-theo",
+            "sponsored": true
+          }
+        ]
+      },
+      {
+        "heading": "Bicama Nina: altura menor, laca fosca e barras ajustáveis",
+        "paragraphs": [
+          "A [Bicama Infantil Branca - Nina](https://www.lojacolaedecora.com.br/bicama-infantil-branca-nina) declara 50 cm de altura total do móvel — 10 cm abaixo dos 60 cm totais da linha Theo, medidas que já incluem as laterais — e troca o visual todo em madeira natural pelo acabamento pintado em laca combinado com detalhes em pinus.",
+          "Além de custar R$ 50,00 menos no preço cheio da loja (R$ 45,00 após os 10% OFF), traz barras laterais de altura ajustável à medida que a criança cresce. O ponto de atenção está na carga menor por leito indicada na tabela técnica acima."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/colaedecora/bicama-infantil-colaedecora-nina-auxiliar.webp",
+            "alt": "Bicama Infantil Branca Nina com acabamento branco em laca fosca, detalhes em pinus e cama auxiliar puxada em fundo branco.",
+            "caption": "Bicama Infantil Branca - Nina aberta: barras ajustáveis e limite declarado de 90 kg por cama. Foto: Cola e Decora.",
+            "objectFit": "contain",
+            "aspectRatio": 1.6371,
+            "href": "https://www.lojacolaedecora.com.br/bicama-infantil-branca-nina"
+          }
+        ],
+        "links": [
+          {
+            "label": "Ver Bicama Infantil Nina",
+            "href": "https://www.lojacolaedecora.com.br/bicama-infantil-branca-nina",
+            "sponsored": true
+          }
+        ]
+      },
+      {
+        "heading": "Qual colchão comprar para a bicama e o vão para abrir",
+        "paragraphs": [
+          "As três camas usam colchão de solteiro padrão de 88 × 188 cm, vendido separadamente. Na cama superior da Bicama Theo, as perguntas frequentes da própria página recomendam colchão com altura de até 20 cm.",
+          "Já no colchão da cama auxiliar há duas recomendações oficiais diferentes no site da loja que merecem atenção antes da compra. Na FAQ das páginas de produto da Bicama Theo e da Bicama Nina, a marca orienta: \"Na cama auxiliar, o colchão deve ter no máximo 15 cm de altura\". Por outro lado, o guia geral de camas montessorianas da própria Cola e Decora informa: \"No caso da cama auxiliar da Bicama Theo, recomendamos colchão com altura máxima de 14 cm para garantir o correto funcionamento do mecanismo deslizante\".",
+          "Como a loja não publica o manual de montagem em PDF online, na Bicama Theo a escolha mais prudente para não apertar o mecanismo deslizante é seguir os até 14 cm recomendados no guia da marca (ou confirmar com o atendimento antes da compra); já na Bicama Nina, a única indicação publicada pela loja é de até 15 cm na própria página do produto. Sobre o espaço livre no quarto para puxar o segundo leito, as páginas não informam o vão exato de abertura em centímetros: conte os 95 cm de largura fechada na parede e meça livremente no quarto o corredor lateral equivalente a mais uma cama de solteiro para puxar e circular."
+        ],
+        "emphasis": "Atenção ao colchão auxiliar: o guia de camas da loja recomenda até 14 cm especificamente para a Bicama Theo, enquanto as páginas de produto da Theo e da Nina citam máximo de 15 cm — siga até 14 cm na Theo (ou confirme com a loja) e considere os 15 cm informados na Nina."
+      },
+      {
+        "heading": "Quanto custam com o EMCASACOMCECILIA e a regra do frete",
+        "paragraphs": [
+          "Conta nossa: descontando 10% do [cupom Cola e Decora](/cupons/colaedecora) EMCASACOMCECILIA sobre os preços de R$ 1.099,00 a R$ 1.299,00 das três camas, a economia vai de R$ 109,90 a R$ 129,90 e todos os subtotais seguem acima de R$ 599. Na entrega, a página de frete anuncia frete grátis para o Brasil a partir de R$ 599, o carrinho mostra o aviso “* Para as regiões Sul e Sudeste.” antes do CEP e os testes de São Paulo e Salvador zeraram o frete acima desse piso — confira sempre pelo CEP."
+        ],
+        "comparisonTable": {
+          "caption": "Preços vistos no site em 28/11/2026 com estimativa de 10% OFF do EMCASACOMCECILIA; ofertas mudam sem aviso.",
+          "headers": [
+            "Modelo",
+            "Preço riscado",
+            "Preço no site",
+            "Com EMCASACOMCECILIA",
+            "Economia e frete pós-cupom?"
+          ],
+          "rows": [
+            [
+              "[Cama Infantil Pinus - Theo](https://www.lojacolaedecora.com.br/cama-infantil-pinus-theo)",
+              "R$ 1.499,00",
+              "R$ 1.099,00",
+              "R$ 989,10",
+              "-R$ 109,90 — Fica acima do piso de R$ 599 após o cupom. Confira pelo CEP."
+            ],
+            [
+              "[Bicama Infantil Branca - Nina](https://www.lojacolaedecora.com.br/bicama-infantil-branca-nina)",
+              "R$ 1.999,00",
+              "R$ 1.249,00",
+              "R$ 1.124,10",
+              "-R$ 124,90 — Fica acima do piso de R$ 599 após o cupom. Confira pelo CEP."
+            ],
+            [
+              "[Bicama Infantil Pinus - Theo](https://www.lojacolaedecora.com.br/bicama-infantil-pinus-theo)",
+              "R$ 1.799,00",
+              "R$ 1.299,00",
+              "R$ 1.169,10",
+              "-R$ 129,90 — Fica acima do piso de R$ 599 após o cupom. Confira pelo CEP."
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "No pagamento, clique em Comprar no produto escolhido, abra o carrinho lateral e cole EMCASACOMCECILIA em “Tem um cupom?”. O desconto soma com ofertas do site para novos e antigos clientes em todas as formas de pagamento, com até 10x sem juros no cartão e mesmo valor à vista no Pix. Veja mais sobre entrega em [Cola e Decora é confiável?](/reviews/colaedecora-e-confiavel) e [Cola e Decora é boa?](/reviews/colaedecora-e-boa)."
+        ]
+      },
+      {
+        "heading": "Garantia, montagem e cupom",
+        "paragraphs": [
+          "As camas chegam desmontadas com manual impresso, peças numeradas e ferragens, e as trocas valem em até 7 dias corridos sem uso. Reserve folga sobre o prazo calculado no CEP antes de agendar montador e confira sempre as regras vigentes no [cupom Cola e Decora](/cupons/colaedecora)."
+        ],
+        "links": [
+          {
+            "label": "Como usar o cupom Cola e Decora",
+            "href": "/reviews/cupom-colaedecora-como-usar"
+          },
+          {
+            "label": "Ver regras do cupom Cola e Decora",
+            "href": "/cupons/colaedecora"
+          }
+        ]
+      },
+      {
+        "heading": "Para quem serve cada cama",
+        "paragraphs": [
+          "Com as medidas e os colchões conferidos, a decisão se resume ao acabamento e à necessidade de um segundo leito."
+        ],
+        "bullets": [
+          "**Irmãos ou quarto que recebe hóspedes com frequência:** Bicama Infantil Pinus - Theo, pela madeira maciça e carga maior declarada por leito.",
+          "**Quarto em acabamento laqueado e barras ajustáveis:** Bicama Infantil Branca - Nina, com 50 cm de altura total já incluindo as laterais e opção de regulagem das barras.",
+          "**Filho único sem necessidade de segundo leito:** Cama Infantil Pinus - Theo, que economiza dinheiro mantendo a mesma estrutura."
+        ],
+        "links": [
+          {
+            "label": "Visitar site oficial Cola e Decora",
+            "href": "https://www.lojacolaedecora.com.br/",
+            "sponsored": true
+          }
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Qual é o cupom da Cola e Decora? É o EMCASACOMCECILIA, com 10% OFF para novos e antigos clientes em todas as formas de pagamento. Ele soma com as ofertas da loja e entra no campo “Tem um cupom?” do carrinho lateral; veja o impacto no frete no capítulo de preços acima.",
+          "A Bicama Theo e a Nina vêm com colchão? Não. Nas três páginas oficiais, a marca informa que nenhum colchão acompanha o móvel e recomenda o tamanho padrão de solteiro de 88 × 188 cm.",
+          "Qual a altura do colchão para a cama auxiliar da Bicama Theo e da Nina? A cama de cima da Bicama Theo aceita até 20 cm. No leito auxiliar, o guia de camas da loja recomenda até 14 cm especificamente para a Bicama Theo (embora a página do produto cite até 15 cm), enquanto na Bicama Nina a página informa máximo de 15 cm.",
+          "Quantos quilos suportam as bicamas Cola e Decora? A Bicama Theo e a Cama Theo suportam o maior peso por leito da linha, enquanto a Bicama Nina tem limite menor; confira os valores exatos na tabela do capítulo “Bicama Theo, Bicama Nina ou Cama Theo: o que muda de uma para outra” acima.",
+          "O cupom EMCASACOMCECILIA funciona nas bicamas sem perder o frete grátis? Os subtotais após os 10% OFF (de R$ 989,10 a R$ 1.169,10) continuam acima do piso de R$ 599. Nos testes em São Paulo e Salvador, pedidos acima de R$ 599 tiveram entrega gratuita; como a página de frete cita Brasil acima de R$ 599 e o carrinho mostra aviso de Sul e Sudeste antes do CEP, confirme no seu CEP.",
+          "Onde encontro o manual de montagem da Bicama Theo e da Nina? Os móveis vão desmontados com o manual impresso dentro da embalagem e as ferragens. A loja não disponibiliza o arquivo PDF no site antes do recebimento."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1530,
+    "slug": "cozinha-infantil-madeira-colaedecora",
+    "locale": "pt",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "publishedAt": "28 de novembro de 2026",
+    "publishedAtISO": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "draft": false,
+    "isNew": true,
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "coupon": "EMCASACOMCECILIA",
+    "affiliate": "colaedecora",
+    "title": "Cozinha infantil e mercadinho de madeira Cola e Decora: medidas da Pocket, 3 módulos e prazo de envio",
+    "seoTitle": "Cozinha infantil de madeira Cola e Decora: medidas e prazos",
+    "type": "Guia de Compra",
+    "description": "Compare Mini Cozinha Pocket, 3 módulos, Geladeira e Mercadinho Cola e Decora em espaço de parede, prazo de envio e frete com cupom.",
+    "metaDescription": "O EMCASACOMCECILIA dá 10% OFF na Cola e Decora. Compare Mini Cozinha Pocket, 3 módulos, Geladeira e Mercadinho por medidas, prazo e frete grátis.",
+    "image": "/images/reviews/colaedecora/cozinha-infantil-madeira-colaedecora-hero-pt.webp",
+    "imageAlt": "Capa com faixa lateral verde-escuro e logo Cola e Decora, título Cozinha infantil de madeira e código EMCASACOMCECILIA à esquerda; Mini Cozinha Pocket Verde Oliva no centro e criança na Mini Cozinha 3 Módulos Cinza à direita.",
+    "cta": {
+      "text": "Confira medidas, cores disponíveis e prazos por CEP no site oficial da Cola e Decora e aplique EMCASACOMCECILIA no carrinho.",
+      "label": "Ir para a Cola e Decora",
+      "url": "https://www.lojacolaedecora.com.br/",
+      "sponsored": true
+    },
+    "editorialNote": "Feito com as páginas da loja e testes no carrinho; não usamos os móveis. Podemos receber comissão pelo cupom.",
+    "relatedArticles": [
+      {
+        "slug": "mesa-cadeira-escrivaninha-infantil-colaedecora"
+      },
+      {
+        "slug": "colaedecora-e-boa"
+      },
+      {
+        "slug": "colaedecora-e-confiavel"
+      },
+      {
+        "slug": "cupom-colaedecora-como-usar"
+      },
+      {
+        "slug": "bicama-infantil-colaedecora-theo-nina"
+      },
+      {
+        "slug": "colaedecora-reclame-aqui-nota-reputacao"
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "Você tem parede curta (70 cm) e quer uma cozinha em peça única com despacho rápido na Mini Cozinha Pocket.",
+        "Você tem 120 cm livres de parede, pode esperar até 15 dias para despacho e quer fogão, pia e geladeira altos na de 3 módulos.",
+        "Você planeja começar pela Pocket e ampliar o cantinho depois com a Geladeira Pocket ou o Mercadinho Pocket."
+      ],
+      "skipIf": [
+        "Você precisa entregar o presente em poucos dias sem conferir antes a estimativa para o seu CEP — que já inclui a disponibilidade de envio.",
+        "Você esperava panelinhas, frutinhas ou comidinhas inclusas na caixa sem checar os itens fora da cena.",
+        "Você aplicou o cupom na Mini Cozinha Pocket sozinha sem conferir se o frete do CEP compensa ou pede item extra para superar o piso."
+      ]
+    },
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "A Mini Cozinha Pocket ocupa 70 cm de parede em peça única com envio em até 7 dias, enquanto a de 3 módulos pede 120 cm e envia em até 15 dias. Na Pocket, o [cupom Cola e Decora](/cupons/colaedecora) EMCASACOMCECILIA tira 10%, baixa o subtotal de R$ 599 e muda a conta."
+        ]
+      },
+      {
+        "heading": "Parede livre e prazo na porta decidem antes do modelo",
+        "paragraphs": [
+          "Antes de escolher entre a cozinha compacta e a completa, pegue a trena para medir a parede e o calendário para conferir o prazo. Na Cola e Decora, a diferença prática entre a linha Pocket e a de 3 módulos aparece tanto na largura de chão (70 cm contra 120 cm lado a lado) quanto no prazo de postagem — que dobra de até 7 dias na Pocket para até 15 dias no kit de 3 módulos.",
+          "Todas as quatro peças desta linha combinam MDF com acabamento em laca fosca e estrutura de madeira maciça pinus com selador e verniz amendoado, disponíveis em várias cores no catálogo. Quem também está montando a parte de estudo ou quarto pode ver [mesa e escrivaninha infantil Cola e Decora](/reviews/mesa-cadeira-escrivaninha-infantil-colaedecora) e [Cola e Decora é boa?](/reviews/colaedecora-e-boa)."
+        ]
+      },
+      {
+        "heading": "Pocket, 3 Módulos, Geladeira e Mercadinho: medidas lado a lado",
+        "paragraphs": [
+          "Os quatro móveis são comprados separadamente e variam de 35 a 120 cm na largura de parede, com envio entre até 7 e até 15 dias. A loja informa: apenas a Mini Cozinha de 3 Módulos declara faixa etária (de 1,5 até 8 anos); nas três linhas Pocket, considere a altura do tampo e consulte o pediatra caso tenha dúvida para crianças entre 1 e 3 anos."
+        ],
+        "comparisonTable": {
+          "caption": "Medidas externas, material, faixa informada e prazo de envio nas páginas oficiais.",
+          "headers": [
+            "Produto",
+            "Medidas (A × L × P)",
+            "Material e acabamento",
+            "Idade e envio (loja)"
+          ],
+          "rows": [
+            [
+              "[Mini Cozinha Pocket](https://www.lojacolaedecora.com.br/cozinha-infantil-pocket-verde-oliva)",
+              "55 × 70 × 30 cm",
+              "MDF laca fosca + pinus maciço",
+              "Sem faixa na página; envio em até 7 dias"
+            ],
+            [
+              "[Mini Cozinha 3 Módulos](https://www.lojacolaedecora.com.br/mini-cozinha-infantil)",
+              "59 a 105 × 120 × 33 cm",
+              "MDF laca fosca + pinus maciço",
+              "1,5 a 8 anos; envio em até 15 dias"
+            ],
+            [
+              "[Geladeira Pocket](https://www.lojacolaedecora.com.br/geladeira-infantil-pocket-branca)",
+              "89 × 35 × 30 cm",
+              "MDF laca fosca + pinus maciço",
+              "Sem faixa na página; envio em até 10 dias"
+            ],
+            [
+              "[Mercadinho Pocket](https://www.lojacolaedecora.com.br/mercadinho-infantil-pocket-branco)",
+              "110 × 50 × 30 cm",
+              "MDF laqueado + pinus maciço",
+              "Sem faixa na página; envio em até 10 dias"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Nenhuma das quatro páginas lista panelinhas, pratinhos, talheres ou comidinhas inclusas na caixa. Pelo contrário, todas trazem aviso de foto ilustrativa indicando que os demais objetos que aparecem nas cenas são decorativos ou vendidos à parte."
+        ],
+        "accordionBlock": {
+          "heading": "Medidas individuais da 3 Módulos e detalhes internos da Geladeira e Mercadinho Pocket",
+          "paragraphs": [
+            "Mini Cozinha 3 Módulos — Fogão: 59 cm de altura × 40 cm de largura × 33 cm de profundidade.",
+            "Mini Cozinha 3 Módulos — Pia: 76 cm de altura total com torneira (59 cm até a bancada) × 40 cm de largura × 33 cm de profundidade.",
+            "Mini Cozinha 3 Módulos — Geladeira: 105 cm de altura × 40 cm de largura × 33 cm de profundidade (os três módulos juntos formam 120 cm lado a lado).",
+            "Geladeira Infantil Pocket - Branca: 23 cm de espaço entre as prateleiras internas; a loja avisa expressamente que a Mini Cozinha Pocket não acompanha.",
+            "Mercadinho Infantil Pocket - Branco: 60 cm do chão até o balcão, 40 cm entre as prateleiras, frente com quadro-negro para giz, quatro nichos com visor de acrílico medindo 21 × 10,5 cm internos, três expositores superiores e dois nichos traseiros."
+          ]
+        }
+      },
+      {
+        "heading": "Mini Cozinha Pocket ou 3 Módulos: espaço, altura e combo com geladeira",
+        "paragraphs": [
+          "A [Mini Cozinha Infantil Pocket](https://www.lojacolaedecora.com.br/cozinha-infantil-pocket-verde-oliva) resolve quartos menores em uma única peça com pia e fogão integrados nos seus 70 × 30 cm, com envio em até 7 dias. Para quem quer escalar aos poucos sem comprometer toda a parede, a loja vende a [Geladeira Infantil Pocket](https://www.lojacolaedecora.com.br/geladeira-infantil-pocket-branca) separadamente.",
+          "Já a [Mini Cozinha Infantil de 3 Módulos](https://www.lojacolaedecora.com.br/mini-cozinha-infantil) — disponível em cinza, [rosa](https://www.lojacolaedecora.com.br/mini-cozinha-infantil-rosa) e outras combinações — separa fogão, pia com bancada de 59 cm e geladeira de 105 cm em três peças independentes, mais altas e mais profundas (33 cm) para crianças maiores até 8 anos. Somando a Mini Cozinha Pocket com a Geladeira Pocket, você ocupa 105 × 30 cm na parede — 15 cm mais estreito que os 120 cm da versão de 3 módulos — e economiza R$ 224,28 já com o cupom (comparando R$ 944,82 contra R$ 1.169,10 depois do desconto)."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/colaedecora/cozinha-infantil-colaedecora-pocket-verde-oliva.webp",
+            "alt": "Mini Cozinha Infantil Pocket Verde Oliva em fundo branco, com pia, fogão e armário de madeira em peça única.",
+            "caption": "Mini Cozinha Pocket (55 × 70 × 30 cm): peça compacta com despacho em até 7 dias. Foto: Cola e Decora.",
+            "objectFit": "contain",
+            "aspectRatio": 0.9025,
+            "href": "https://www.lojacolaedecora.com.br/cozinha-infantil-pocket-verde-oliva"
+          },
+          {
+            "src": "/images/reviews/colaedecora/cozinha-infantil-colaedecora-3-modulos.webp",
+            "alt": "Mini Cozinha Infantil 3 Módulos Cinza com fogão, pia e geladeira independentes lado a lado em quarto decorado.",
+            "caption": "Mini Cozinha 3 Módulos (120 cm lado a lado): mais alta e indicada pela loja de 1,5 até 8 anos. Foto: Cola e Decora.",
+            "objectFit": "contain",
+            "aspectRatio": 1,
+            "href": "https://www.lojacolaedecora.com.br/mini-cozinha-infantil"
+          }
+        ],
+        "links": [
+          {
+            "label": "Ver Mini Cozinha Pocket",
+            "href": "https://www.lojacolaedecora.com.br/cozinha-infantil-pocket-verde-oliva",
+            "sponsored": true
+          },
+          {
+            "label": "Ver Mini Cozinha 3 Módulos",
+            "href": "https://www.lojacolaedecora.com.br/mini-cozinha-infantil",
+            "sponsored": true
+          }
+        ]
+      },
+      {
+        "heading": "Geladeira Pocket e Mercadinho Pocket como peças complementares",
+        "paragraphs": [
+          "Para quem começou com a Pocket de 70 cm e sentiu falta de espaço vertical para guardar brinquedos e fingir compras, a [Geladeira Infantil Pocket](https://www.lojacolaedecora.com.br/geladeira-infantil-pocket-branca) acrescenta 35 cm de largura e duas portas frontais de 89 cm de altura.",
+          "Já o [Mercadinho Infantil Pocket](https://www.lojacolaedecora.com.br/mercadinho-infantil-pocket-branco) funciona tanto sozinho quanto formando trio ao lado da cozinha e da geladeira: tem 110 cm de altura até o toldo superior, quadro-negro na frente, prateleiras fundas e nichos de acrílico para separar itens pequenos sem exigir grande largura de parede (50 × 30 cm)."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/colaedecora/cozinha-infantil-colaedecora-geladeira-pocket.webp",
+            "alt": "Geladeira Infantil Pocket Branca com portas em pinus natural e porta inferior aberta mostrando prateleira interna.",
+            "caption": "Geladeira Pocket (89 × 35 × 30 cm): complemento vertical vendido separado da cozinha. Foto: Cola e Decora.",
+            "objectFit": "contain",
+            "aspectRatio": 0.6367,
+            "href": "https://www.lojacolaedecora.com.br/geladeira-infantil-pocket-branca"
+          },
+          {
+            "src": "/images/reviews/colaedecora/cozinha-infantil-colaedecora-mercadinho-pocket.webp",
+            "alt": "Duas crianças brincando no Mercadinho Infantil Pocket Branco com toldo listrado, prateleiras com frutas de brinquedo e geladeira infantil ao lado.",
+            "caption": "Mercadinho Pocket (110 × 50 × 30 cm): bancada com toldo, expositores superiores e nichos de acrílico. Foto: Cola e Decora.",
+            "objectFit": "contain",
+            "aspectRatio": 1,
+            "href": "https://www.lojacolaedecora.com.br/mercadinho-infantil-pocket-branco"
+          }
+        ],
+        "links": [
+          {
+            "label": "Ver Geladeira Pocket",
+            "href": "https://www.lojacolaedecora.com.br/geladeira-infantil-pocket-branca",
+            "sponsored": true
+          },
+          {
+            "label": "Ver Mercadinho Pocket",
+            "href": "https://www.lojacolaedecora.com.br/mercadinho-infantil-pocket-branco",
+            "sponsored": true
+          }
+        ]
+      },
+      {
+        "heading": "Quanto custam com o EMCASACOMCECILIA e a pegadinha do frete na Pocket",
+        "paragraphs": [
+          "Conta nossa: aplicar os 10% OFF do EMCASACOMCECILIA sobre os R$ 649,90 da Mini Cozinha Pocket reduz o subtotal em R$ 64,99 (para R$ 584,91), abaixo do piso de R$ 599 que exigiria R$ 665,56 antes do código — falta somar pelo menos R$ 15,66 no valor de tabela para voltar acima desse limite. Sobre a entrega, a página de frete anuncia frete grátis para o Brasil acima de R$ 599, o carrinho mostra o aviso “* Para as regiões Sul e Sudeste.” antes do CEP e, nos testes em São Paulo e Salvador, o frete zerou acima de R$ 599 e voltou abaixo dele.",
+          "Para aplicar o desconto, clique em Comprar na página do produto e digite o código no campo “Tem um cupom?” do carrinho lateral, onde ele soma com as ofertas do site."
+        ],
+        "comparisonTable": {
+          "caption": "Preços vistos no site em 28/11/2026 com estimativa de 10% OFF do EMCASACOMCECILIA; ofertas mudam sem aviso.",
+          "headers": [
+            "Produto ou combinação",
+            "Preço riscado",
+            "Preço no site",
+            "Com EMCASACOMCECILIA",
+            "Frete grátis pós-cupom?"
+          ],
+          "rows": [
+            [
+              "[Geladeira Pocket](https://www.lojacolaedecora.com.br/geladeira-infantil-pocket-branca)",
+              "R$ 599,00",
+              "R$ 399,90",
+              "R$ 359,91",
+              "Não (abaixo de R$ 599)"
+            ],
+            [
+              "[Mercadinho Pocket](https://www.lojacolaedecora.com.br/mercadinho-infantil-pocket-branco)",
+              "R$ 899,00",
+              "R$ 549,90",
+              "R$ 494,91",
+              "Não (abaixo de R$ 599)"
+            ],
+            [
+              "[Mini Cozinha Pocket](https://www.lojacolaedecora.com.br/cozinha-infantil-pocket-verde-oliva)",
+              "R$ 1.099,00",
+              "R$ 649,90",
+              "R$ 584,91",
+              "Não (faltam R$ 14,09 líquidos)"
+            ],
+            [
+              "Simulação: Pocket + Geladeira Pocket",
+              "R$ 1.698,00",
+              "R$ 1.049,80",
+              "R$ 944,82",
+              "Fica acima do piso de R$ 599 após o cupom. Confira pelo CEP."
+            ],
+            [
+              "[Mini Cozinha 3 Módulos](https://www.lojacolaedecora.com.br/mini-cozinha-infantil)",
+              "R$ 1.999,00",
+              "R$ 1.299,00",
+              "R$ 1.169,10",
+              "Fica acima do piso de R$ 599 após o cupom. Confira pelo CEP."
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Na compra apenas da Mini Cozinha Pocket, compare o frete cobrado pelo seu CEP antes de incluir um item extra — como a [Prateleira de Livros 50 cm Theo](https://www.lojacolaedecora.com.br/prateleira-de-livros-50cm-rosa) (R$ 59,90 na vitrine), levando o carrinho com cupom para R$ 638,82. Somar Pocket + Prateleira só sai mais barato que levar a Pocket sozinha (R$ 584,91 + envio) se o frete da Pocket passar de R$ 53,91 e o pedido combinado ganhar entrega grátis no seu CEP. Já Pocket + Geladeira Pocket fecha em R$ 944,82 após o código, acima de R$ 599 para conferir o benefício no CEP."
+        ],
+        "emphasis": "Atenção na Mini Cozinha Pocket: com EMCASACOMCECILIA ela cai para R$ 584,91 (abaixo de R$ 599) e faz o frete voltar nos CEPs testados; só inclua outro item para superar esse piso se o frete da Pocket passar de R$ 53,91 e o CEP tiver entrega grátis acima de R$ 599."
+      },
+      {
+        "heading": "Prazo de despacho, montagem e cupom",
+        "paragraphs": [
+          "No simulador do CEP, o prazo exibido já inclui a disponibilidade de envio ([Cola e Decora é confiável?](/reviews/colaedecora-e-confiavel)). Os móveis vão desmontados com manual impresso e têm 7 dias para troca sem uso. O [cupom Cola e Decora](/cupons/colaedecora) EMCASACOMCECILIA soma com ofertas em todas as formas de pagamento, em até 10x sem juros ou Pix."
+        ],
+        "links": [
+          {
+            "label": "Como usar o cupom Cola e Decora",
+            "href": "/reviews/cupom-colaedecora-como-usar"
+          },
+          {
+            "label": "Ver regras do cupom Cola e Decora",
+            "href": "/cupons/colaedecora"
+          }
+        ]
+      },
+      {
+        "heading": "Para quem serve cada opção",
+        "paragraphs": [
+          "Cada móvel atende um tamanho de parede e um ritmo de entrega diferente."
+        ],
+        "bullets": [
+          "**Parede compacta e entrega mais rápida:** Mini Cozinha Pocket, que resolve a brincadeira em peça única.",
+          "**Crescer o cantinho por etapas:** Mini Cozinha Pocket junto com a Geladeira Pocket, ocupando menos largura que o kit maior (e podendo somar depois com o Mercadinho Pocket).",
+          "**Quarto amplo de brincar sem pressa de prazo:** Mini Cozinha de 3 Módulos para quem prefere peças maiores separadas."
+        ],
+        "links": [
+          {
+            "label": "Visitar site oficial Cola e Decora",
+            "href": "https://www.lojacolaedecora.com.br/",
+            "sponsored": true
+          }
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Qual é o cupom da Cola e Decora? É o EMCASACOMCECILIA, com 10% OFF para novos e antigos clientes em todas as formas de pagamento. Ele soma com as ofertas da loja e entra no campo “Tem um cupom?” do carrinho lateral; veja o impacto no frete no capítulo de preços acima.",
+          "A cozinha infantil da Cola e Decora já vem com panelinhas e comidinhas? A descrição oficial das quatro peças não lista panelinhas nem comidinhas inclusas e informa que os demais objetos nas fotos são decorativos ou vendidos separadamente.",
+          "Qual é a diferença de largura entre a Mini Cozinha Pocket e a de 3 Módulos? A Pocket mede 70 cm de comprimento em peça única. A de 3 Módulos coloca fogão, pia e geladeira de 40 cm lado a lado, somando 120 cm na parede e 33 cm de profundidade.",
+          "A Geladeira Pocket vem junto com a Cozinha Pocket? Não. A página da Geladeira Pocket informa expressamente que a Mini Cozinha Pocket é vendida separadamente.",
+          "Quanto tempo demora o envio da cozinha infantil? Nas páginas oficiais, a disponibilidade para envio é de até 7 dias na Pocket, até 10 dias na Geladeira e no Mercadinho Pocket e até 15 dias na Mini Cozinha de 3 Módulos — e o simulador de frete informa que o prazo calculado pelo CEP já inclui esse tempo.",
+          "O cupom EMCASACOMCECILIA funciona na Pocket sem perder o frete grátis? Sozinha, ela cai para R$ 584,91 e faz o frete voltar nos CEPs testados abaixo de R$ 599; só some outro item como a Prateleira Theo se o frete da Pocket passar de R$ 53,91 e o pedido combinado tiver entrega grátis no seu CEP."
+        ]
+      }
+    ]
   }
 ];
 

@@ -1,0 +1,134 @@
+# Trechos literais lidos em 2026-11-28 (lojacolaedecora.com.br — vitrine, fichas e simulações de carrinho/CEP)
+# Coleta: 20261128-1504-reforco-enxuto
+# Método: navegador supervisionado, sem preenchimento de e-mail, nome, CPF ou telefone.
+
+================================================================================
+1. PÁGINAS INSTITUCIONAIS DE FRETE E TROCAS (2026-11-28)
+================================================================================
+- URL: https://www.lojacolaedecora.com.br/pagina/frete-gratis.html (HTTP 200)
+  "frete grátis · todo o Brasil"
+  "Frete grátis em compras acima de R$ 599 para todo o Brasil"
+  "Do Oiapoque ao Chuí, sem pagar nada pela entrega. O prazo é calculado pelo seu CEP direto no checkout."
+  "Simples e sem pegadinha: chegou nos R$ 599 em produtos, o frete é por nossa conta."
+  "1 escolha com carinho — Monte o quartinho dos sonhos e some R$ 599 ou mais em produtos no carrinho."
+  "2 informe seu CEP — No carrinho e no checkout você digita o CEP e vê o prazo de entrega para o seu endereço."
+  "3 frete grátis aplicado — Atingiu o valor mínimo? A opção de frete grátis aparece na cotação do checkout. É só finalizar."
+
+- URL: https://www.lojacolaedecora.com.br/pagina/trocas-e-devolucoes (HTTP 200)
+  "até sete (7) dias corridos após o recebimento do produto"
+  Portal: https://lojacolaedecora.troque.app.br
+
+- URLs de campanha testadas em 2026-11-28:
+  https://www.lojacolaedecora.com.br/pagina/ofertas-da-live.html -> HTTP 404 ("Página não encontrada")
+  https://www.lojacolaedecora.com.br/ofertas-da-live -> HTTP 404 ("Página não encontrada")
+  https://www.lojacolaedecora.com.br/live?sort=best_selling&size=40 -> HTTP 200 ("Live - Cola e Decora", "Termina hoje · 28/11")
+
+================================================================================
+2. SIMULAÇÃO 1 — PISO DE FRETE GRÁTIS R$ 599 ANTES vs DEPOIS DO CUPOM (SP e BA)
+   Itens: 1x Estante Montessori Nichos - Branco (R$ 479,90) + 1x Prateleira Dupla Branca (R$ 129,90) = R$ 609,80
+   Prints: carrinho-piso-frete-sp-54882.webp e carrinho-piso-frete-ba-54882.webp
+================================================================================
+[A. Antes de digitar CEP, sem cupom — R$ 609,80]
+- Barra do carrinho:
+  "Oba! Seu frete é GRÁTIS 🎉"
+  "informar o CEP"
+  "* Para as regiões Sul e Sudeste."
+
+[B. Antes do cupom (Subtotal R$ 609,80) — Cotações literais em POST /store/cart/zipcode]
+- CEP 01310-100 (São Paulo/SP):
+  Barra na tela: "Oba! Seu frete é GRÁTIS 🎉" | "CEP considerado: 01310100"
+  Cotações retornadas (/store/cart/zipcode):
+    - R$ 0,00 — Frete Grátis (14 dias úteis)
+    - R$ 45,56 — Smart2c (14 dias úteis)
+    - R$ 59,92 — Transportadora (13 dias úteis)
+    - R$ 65,51 — Magalog
+- CEP 40020-000 (Salvador/BA):
+  Barra na tela: "Oba! Seu frete é GRÁTIS 🎉" | "CEP considerado: 40020000"
+  Cotações retornadas (/store/cart/zipcode):
+    - R$ 0,00 — Frete Grátis (15 dias úteis)
+    - R$ 59,92 — Transportadora (13 dias úteis)
+    - R$ 70,88 — Magalog (18 dias úteis)
+    - R$ 164,44 — Correios - PAC
+
+[C. Depois de aplicar EMCASACOMCECILIA (Subtotal R$ 548,82 < R$ 599,00)]
+- Confirmação literal no carrinho:
+  "Cupom aplicado: EMCASACOMCECILIA (10% OFF)"
+  "Estante Montessori Nichos - Branco: R$ 479,90 -> R$ 431,91"
+  "Prateleira Dupla Branca: R$ 129,90 -> R$ 116,91"
+  "Produtos: R$ 609,80"
+  "Você economiza com o cupom: - R$ 60,98"
+  "Subtotal: R$ 548,82"
+- CEP 01310-100 (São Paulo/SP) pós-cupom:
+  Barra literal na tela: "Faltam R$ 50,18 para o frete grátis" | "CEP considerado: 01310100"
+  Cotações retornadas (/store/cart/zipcode, sem opção Frete Grátis):
+    - R$ 34,12 — Jet Express (14 dias úteis)  [Total entregue = R$ 548,82 + R$ 34,12 = R$ 582,94; economia líquida = R$ 26,86]
+    - R$ 45,56 — Smart2c (14 dias úteis)
+    - R$ 59,92 — Transportadora (13 dias úteis)
+    - R$ 65,51 — Magalog
+- CEP 40020-000 (Salvador/BA) pós-cupom:
+  Barra literal na tela: "Faltam R$ 50,18 para o frete grátis" | "CEP considerado: 40020000"
+  Cotações retornadas (/store/cart/zipcode, sem opção Frete Grátis):
+    - R$ 59,92 — Transportadora (13 dias úteis)  [Total entregue = R$ 548,82 + R$ 59,92 = R$ 608,74; economia líquida = R$ 1,06]
+    - R$ 70,88 — Magalog (18 dias úteis)
+    - R$ 164,44 — Correios - PAC
+- Tela inicial de /checkout (parado antes de digitar e-mail):
+  "Para continuar, informe seu e-mail"
+  "Subtotal: R$ 609,80" | "Cupom ativo: R$ 60,98 (frete não incluso)"
+
+================================================================================
+3. SIMULAÇÃO 2 — COMBO MESA E 2 CADEIRAS BRANCA - THEO vs PEÇAS AVULSAS
+   URL do combo: https://www.lojacolaedecora.com.br/mesa-e-2-cadeiras-branca-theo
+   Print: carrinho-combo-mesa-cadeiras-59391.webp
+================================================================================
+[A. Peças avulsas na vitrine em 2026-11-28]
+- 1x Mesa Infantil Branca - Theo (/mesa-infantil-branca-theo): R$ 269,90 (de R$ 399,90)
+- 2x Cadeira Infantil Branca - Theo (/cadeira-infantil-branca-theo): 2 x R$ 159,90 = R$ 319,80
+- Soma dos 3 itens avulsos antes do cupom: R$ 589,70 (R$ 70,20 abaixo do combo fechado de R$ 659,90; com 10% do EMCASACOMCECILIA, R$ 530,73 nos avulsos contra R$ 593,91 no combo).
+
+[B. Combo fechado no carrinho antes do cupom — CEP 01310-100]
+- Item: 1x "Mesa e 2 Cadeiras Branca - Theo" (`Estoque: 7 dias úteis`) — "Subtotal R$ 659,90"
+- Barra literal: "Oba! Seu frete é GRÁTIS 🎉" | "CEP considerado: 01310100 alterar CEP"
+- Cotações (/store/cart/zipcode, 01310100):
+  - R$ 0,00 — Frete Grátis (14 dias úteis)
+  - R$ 45,82 — Smart2c (14 dias úteis)
+  - R$ 60,42 — Transportadora (13 dias úteis)
+  - R$ 65,85 — Magalog
+
+[C. Combo fechado no carrinho depois do EMCASACOMCECILIA]
+- Confirmação literal:
+  "Cupom aplicado: EMCASACOMCECILIA (10% OFF)"
+  "Produtos: R$ 659,90"
+  "Você economiza com o cupom: - R$ 65,99"
+  "Subtotal: R$ 593,91"
+- Barra literal (CEP 01310100 e CEP 40020000):
+  "Faltam R$ 5,09 para o frete grátis"
+- Cotações pós-cupom (/store/cart/zipcode):
+  - CEP 01310-100 (SP): R$ 34,42 Jet Express (14 dias úteis), R$ 45,82 Smart2c (14 dias úteis), R$ 60,42 Transportadora (13 dias úteis), R$ 65,85 Magalog
+  - CEP 40020-000 (BA): R$ 41,29 Jet Express (15 dias úteis), R$ 60,42 Transportadora (13 dias úteis), R$ 71,20 Magalog (18 dias úteis), R$ 164,94 Correios - PAC
+
+================================================================================
+4. SIMULAÇÃO 3 — BRINQUEDO MESA MUSICAL COM EMCASACOMCECILIA (DESTRAVA NT9)
+   URL: https://www.lojacolaedecora.com.br/brinquedo-mesa-musical
+   Print: carrinho-mesa-musical-33291.webp
+================================================================================
+- Ficha do produto: De R$ 399,90 Por R$ 369,90 | "Envio Imediato" | "Recomendada para bebês a partir de 12 meses"
+- Carrinho com EMCASACOMCECILIA aplicado:
+  "Cupom aplicado: EMCASACOMCECILIA (10% OFF)"
+  "Brinquedo Mesa Musical: R$ 369,90 -> R$ 332,91"
+  "Produtos: R$ 369,90"
+  "Você economiza com o cupom: - R$ 36,99"
+  "Subtotal: R$ 332,91"
+  "Faltam R$ 266,09 para o frete grátis"
+
+================================================================================
+5. CONFERÊNCIA LITERAL DAS BICAMAS E BUSCA POR TORRE DE APRENDIZAGEM (2026-11-28)
+================================================================================
+- Guia geral (/pagina/cama-montessoriana-infantil.html):
+  "Todas as nossas camas montessorianas utilizam colchão tamanho solteiro padrão (88x188 cm). O colchão não acompanha o produto. No caso da cama auxiliar da Bicama Theo, recomendamos colchão com altura máxima de 14 cm para garantir o correto funcionamento do mecanismo deslizante."
+- Ficha da Bicama Infantil Pinus - Theo (/bicama-infantil-pinus-theo):
+  "Não. As camas são vendidas sem colchão. Recomendamos o uso de colchão solteiro medida padrão 88 × 188 cm. Para a cama superior, recomendamos o uso colchão com altura de até 20cm. Na cama auxiliar, o colchão deve ter no máximo 15 cm de altura."
+- Ficha da Bicama Infantil Branca - Nina (/bicama-infantil-branca-nina):
+  "Não. As duas camas são vendidas sem colchão. Recomendamos colchão solteiro medida padrão 88 × 188 cm. Na cama auxiliar, o colchão deve ter no máximo 15 cm de altura."
+  (Nenhuma página publica link de manual PDF online, selo Inmetro, norma ABNT ou data-limite oficial de Natal.)
+- Busca interna por "torre" (/buscar?q=torre, 2026-11-28):
+  Retorna 11 brinquedos com "Torre" no nome; o móvel de degrau do catálogo é a "Escadinha Infantil Montessori - Branco" (/escadinha-infantil-montessori-branco, R$ 179,90 de R$ 229,90).

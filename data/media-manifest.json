@@ -45485,6 +45485,222 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/colaedecora/bicama-infantil-colaedecora-cama-theo.webp",
+      "local_url": "/images/reviews/colaedecora/bicama-infantil-colaedecora-cama-theo.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 47110,
+      "sha256": "ea93b2c8e4557cc667d0f6a66925e018a8e87671da62fa21ac8c44403987d319",
+      "width": 1200,
+      "height": 698,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "bicama-infantil-colaedecora-cama-theo.webp",
+      "storage_filename": "bicama-infantil-colaedecora-cama-theo.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/bicama-infantil-colaedecora-theo-nina.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/bicama-infantil-colaedecora-theo-nina.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/bicama-infantil-colaedecora-theo-nina.json",
+          "line": 152,
+          "column": 19,
+          "literal": "/images/reviews/colaedecora/bicama-infantil-colaedecora-cama-theo.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/bicama-infantil-colaedecora-theo-nina.md",
+          "line": 123,
+          "column": 6,
+          "literal": "/images/reviews/colaedecora/bicama-infantil-colaedecora-cama-theo.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 368999,
+          "column": 21,
+          "literal": "/images/reviews/colaedecora/bicama-infantil-colaedecora-cama-theo.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/ea93b2c8e4557cc667d0f6a66925e018a8e87671da62fa21ac8c44403987d319/bicama-infantil-colaedecora-cama-theo.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/ea93b2c8e4557cc667d0f6a66925e018a8e87671da62fa21ac8c44403987d319/bicama-infantil-colaedecora-cama-theo.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-28T22:31:27.457Z",
+      "verification_etag_or_digest": "ea93b2c8e4557cc667d0f6a66925e018a8e87671da62fa21ac8c44403987d319",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/colaedecora/bicama-infantil-colaedecora-nina-auxiliar.webp",
+      "local_url": "/images/reviews/colaedecora/bicama-infantil-colaedecora-nina-auxiliar.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 26348,
+      "sha256": "c1b0a0355cc6cc9e585082a90b19351702cf2d07d5803207341e2d65b92e7291",
+      "width": 1200,
+      "height": 733,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "bicama-infantil-colaedecora-nina-auxiliar.webp",
+      "storage_filename": "bicama-infantil-colaedecora-nina-auxiliar.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/bicama-infantil-colaedecora-theo-nina.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/bicama-infantil-colaedecora-theo-nina.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/bicama-infantil-colaedecora-theo-nina.json",
+          "line": 181,
+          "column": 19,
+          "literal": "/images/reviews/colaedecora/bicama-infantil-colaedecora-nina-auxiliar.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/bicama-infantil-colaedecora-theo-nina.md",
+          "line": 122,
+          "column": 6,
+          "literal": "/images/reviews/colaedecora/bicama-infantil-colaedecora-nina-auxiliar.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 369028,
+          "column": 21,
+          "literal": "/images/reviews/colaedecora/bicama-infantil-colaedecora-nina-auxiliar.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/c1b0a0355cc6cc9e585082a90b19351702cf2d07d5803207341e2d65b92e7291/bicama-infantil-colaedecora-nina-auxiliar.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/c1b0a0355cc6cc9e585082a90b19351702cf2d07d5803207341e2d65b92e7291/bicama-infantil-colaedecora-nina-auxiliar.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-28T22:31:27.457Z",
+      "verification_etag_or_digest": "c1b0a0355cc6cc9e585082a90b19351702cf2d07d5803207341e2d65b92e7291",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/colaedecora/bicama-infantil-colaedecora-theo-auxiliar.webp",
+      "local_url": "/images/reviews/colaedecora/bicama-infantil-colaedecora-theo-auxiliar.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 221702,
+      "sha256": "77323c7ecb7b3d7761fd177da69d81bddef41f2a1360ff6b53735bafd9e74314",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "bicama-infantil-colaedecora-theo-auxiliar.webp",
+      "storage_filename": "bicama-infantil-colaedecora-theo-auxiliar.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/bicama-infantil-colaedecora-theo-nina.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/bicama-infantil-colaedecora-theo-nina.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/bicama-infantil-colaedecora-theo-nina.json",
+          "line": 144,
+          "column": 19,
+          "literal": "/images/reviews/colaedecora/bicama-infantil-colaedecora-theo-auxiliar.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/bicama-infantil-colaedecora-theo-nina.md",
+          "line": 121,
+          "column": 6,
+          "literal": "/images/reviews/colaedecora/bicama-infantil-colaedecora-theo-auxiliar.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 368991,
+          "column": 21,
+          "literal": "/images/reviews/colaedecora/bicama-infantil-colaedecora-theo-auxiliar.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/77323c7ecb7b3d7761fd177da69d81bddef41f2a1360ff6b53735bafd9e74314/bicama-infantil-colaedecora-theo-auxiliar.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/77323c7ecb7b3d7761fd177da69d81bddef41f2a1360ff6b53735bafd9e74314/bicama-infantil-colaedecora-theo-auxiliar.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-28T22:31:27.457Z",
+      "verification_etag_or_digest": "77323c7ecb7b3d7761fd177da69d81bddef41f2a1360ff6b53735bafd9e74314",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/colaedecora/bicama-infantil-colaedecora-theo-nina-hero-pt.webp",
+      "local_url": "/images/reviews/colaedecora/bicama-infantil-colaedecora-theo-nina-hero-pt.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 178322,
+      "sha256": "a77b0c81ba16722ce348a5b6a0e7dbdd6e5c091a429a0b2a725f72d560f48c09",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "bicama-infantil-colaedecora-theo-nina-hero-pt.webp",
+      "storage_filename": "bicama-infantil-colaedecora-theo-nina-hero-pt.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/bicama-infantil-colaedecora-theo-nina.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/bicama-infantil-colaedecora-theo-nina.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/bicama-infantil-colaedecora-theo-nina.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/colaedecora/bicama-infantil-colaedecora-theo-nina-hero-pt.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/bicama-infantil-colaedecora-theo-nina.md",
+          "line": 120,
+          "column": 6,
+          "literal": "/images/reviews/colaedecora/bicama-infantil-colaedecora-theo-nina-hero-pt.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 368877,
+          "column": 15,
+          "literal": "/images/reviews/colaedecora/bicama-infantil-colaedecora-theo-nina-hero-pt.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/a77b0c81ba16722ce348a5b6a0e7dbdd6e5c091a429a0b2a725f72d560f48c09/bicama-infantil-colaedecora-theo-nina-hero-pt.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/a77b0c81ba16722ce348a5b6a0e7dbdd6e5c091a429a0b2a725f72d560f48c09/bicama-infantil-colaedecora-theo-nina-hero-pt.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-28T22:31:27.457Z",
+      "verification_etag_or_digest": "a77b0c81ba16722ce348a5b6a0e7dbdd6e5c091a429a0b2a725f72d560f48c09",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/colaedecora/black-friday-colaedecora-capa-v2.webp",
       "local_url": "/images/reviews/colaedecora/black-friday-colaedecora-capa-v2.webp",
       "media_kind": "image",
@@ -46716,6 +46932,276 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/colaedecora/cozinha-infantil-colaedecora-3-modulos.webp",
+      "local_url": "/images/reviews/colaedecora/cozinha-infantil-colaedecora-3-modulos.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 67910,
+      "sha256": "310ed4363ee521ff6a5cc22fed9a70b1bb54aa19f2e273dd3fca8b79a8867dfd",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "cozinha-infantil-colaedecora-3-modulos.webp",
+      "storage_filename": "cozinha-infantil-colaedecora-3-modulos.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/cozinha-infantil-madeira-colaedecora.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/cozinha-infantil-madeira-colaedecora.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/cozinha-infantil-madeira-colaedecora.json",
+          "line": 155,
+          "column": 19,
+          "literal": "/images/reviews/colaedecora/cozinha-infantil-colaedecora-3-modulos.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/cozinha-infantil-madeira-colaedecora.md",
+          "line": 125,
+          "column": 6,
+          "literal": "/images/reviews/colaedecora/cozinha-infantil-colaedecora-3-modulos.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 369296,
+          "column": 21,
+          "literal": "/images/reviews/colaedecora/cozinha-infantil-colaedecora-3-modulos.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/310ed4363ee521ff6a5cc22fed9a70b1bb54aa19f2e273dd3fca8b79a8867dfd/cozinha-infantil-colaedecora-3-modulos.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/310ed4363ee521ff6a5cc22fed9a70b1bb54aa19f2e273dd3fca8b79a8867dfd/cozinha-infantil-colaedecora-3-modulos.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-28T22:31:27.457Z",
+      "verification_etag_or_digest": "310ed4363ee521ff6a5cc22fed9a70b1bb54aa19f2e273dd3fca8b79a8867dfd",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/colaedecora/cozinha-infantil-colaedecora-geladeira-pocket.webp",
+      "local_url": "/images/reviews/colaedecora/cozinha-infantil-colaedecora-geladeira-pocket.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 28294,
+      "sha256": "8e0eeb6847e2d1e11ab9441cd3a52aee98d948a44c92e91d39c1f0b5db2b2b85",
+      "width": 764,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "cozinha-infantil-colaedecora-geladeira-pocket.webp",
+      "storage_filename": "cozinha-infantil-colaedecora-geladeira-pocket.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/cozinha-infantil-madeira-colaedecora.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/cozinha-infantil-madeira-colaedecora.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/cozinha-infantil-madeira-colaedecora.json",
+          "line": 184,
+          "column": 19,
+          "literal": "/images/reviews/colaedecora/cozinha-infantil-colaedecora-geladeira-pocket.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/cozinha-infantil-madeira-colaedecora.md",
+          "line": 126,
+          "column": 6,
+          "literal": "/images/reviews/colaedecora/cozinha-infantil-colaedecora-geladeira-pocket.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 369325,
+          "column": 21,
+          "literal": "/images/reviews/colaedecora/cozinha-infantil-colaedecora-geladeira-pocket.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/8e0eeb6847e2d1e11ab9441cd3a52aee98d948a44c92e91d39c1f0b5db2b2b85/cozinha-infantil-colaedecora-geladeira-pocket.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/8e0eeb6847e2d1e11ab9441cd3a52aee98d948a44c92e91d39c1f0b5db2b2b85/cozinha-infantil-colaedecora-geladeira-pocket.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-28T22:31:27.457Z",
+      "verification_etag_or_digest": "8e0eeb6847e2d1e11ab9441cd3a52aee98d948a44c92e91d39c1f0b5db2b2b85",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/colaedecora/cozinha-infantil-colaedecora-mercadinho-pocket.webp",
+      "local_url": "/images/reviews/colaedecora/cozinha-infantil-colaedecora-mercadinho-pocket.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 90012,
+      "sha256": "24cb0cbf98c1be5fa9c83352cbee8cfeb18e8509cac0646b12be522a0d492158",
+      "width": 900,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "cozinha-infantil-colaedecora-mercadinho-pocket.webp",
+      "storage_filename": "cozinha-infantil-colaedecora-mercadinho-pocket.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/cozinha-infantil-madeira-colaedecora.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/cozinha-infantil-madeira-colaedecora.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/cozinha-infantil-madeira-colaedecora.json",
+          "line": 192,
+          "column": 19,
+          "literal": "/images/reviews/colaedecora/cozinha-infantil-colaedecora-mercadinho-pocket.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/cozinha-infantil-madeira-colaedecora.md",
+          "line": 127,
+          "column": 6,
+          "literal": "/images/reviews/colaedecora/cozinha-infantil-colaedecora-mercadinho-pocket.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 369333,
+          "column": 21,
+          "literal": "/images/reviews/colaedecora/cozinha-infantil-colaedecora-mercadinho-pocket.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/24cb0cbf98c1be5fa9c83352cbee8cfeb18e8509cac0646b12be522a0d492158/cozinha-infantil-colaedecora-mercadinho-pocket.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/24cb0cbf98c1be5fa9c83352cbee8cfeb18e8509cac0646b12be522a0d492158/cozinha-infantil-colaedecora-mercadinho-pocket.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-28T22:31:27.457Z",
+      "verification_etag_or_digest": "24cb0cbf98c1be5fa9c83352cbee8cfeb18e8509cac0646b12be522a0d492158",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/colaedecora/cozinha-infantil-colaedecora-pocket-verde-oliva.webp",
+      "local_url": "/images/reviews/colaedecora/cozinha-infantil-colaedecora-pocket-verde-oliva.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 40768,
+      "sha256": "99b307f0776feff0e2d7cdd8542fc294bf67c0dd6554a6b0994ec9fcbcca271c",
+      "width": 1083,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "cozinha-infantil-colaedecora-pocket-verde-oliva.webp",
+      "storage_filename": "cozinha-infantil-colaedecora-pocket-verde-oliva.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/cozinha-infantil-madeira-colaedecora.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/cozinha-infantil-madeira-colaedecora.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/cozinha-infantil-madeira-colaedecora.json",
+          "line": 147,
+          "column": 19,
+          "literal": "/images/reviews/colaedecora/cozinha-infantil-colaedecora-pocket-verde-oliva.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/cozinha-infantil-madeira-colaedecora.md",
+          "line": 124,
+          "column": 6,
+          "literal": "/images/reviews/colaedecora/cozinha-infantil-colaedecora-pocket-verde-oliva.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 369288,
+          "column": 21,
+          "literal": "/images/reviews/colaedecora/cozinha-infantil-colaedecora-pocket-verde-oliva.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/99b307f0776feff0e2d7cdd8542fc294bf67c0dd6554a6b0994ec9fcbcca271c/cozinha-infantil-colaedecora-pocket-verde-oliva.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/99b307f0776feff0e2d7cdd8542fc294bf67c0dd6554a6b0994ec9fcbcca271c/cozinha-infantil-colaedecora-pocket-verde-oliva.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-28T22:31:27.457Z",
+      "verification_etag_or_digest": "99b307f0776feff0e2d7cdd8542fc294bf67c0dd6554a6b0994ec9fcbcca271c",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/colaedecora/cozinha-infantil-madeira-colaedecora-hero-pt.webp",
+      "local_url": "/images/reviews/colaedecora/cozinha-infantil-madeira-colaedecora-hero-pt.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 88426,
+      "sha256": "7f584926c474b3e3ae8fcbce5078c3f674b3ce1203f5f46670a7a629f2014182",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "cozinha-infantil-madeira-colaedecora-hero-pt.webp",
+      "storage_filename": "cozinha-infantil-madeira-colaedecora-hero-pt.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/cozinha-infantil-madeira-colaedecora.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/cozinha-infantil-madeira-colaedecora.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/cozinha-infantil-madeira-colaedecora.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/colaedecora/cozinha-infantil-madeira-colaedecora-hero-pt.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/cozinha-infantil-madeira-colaedecora.md",
+          "line": 123,
+          "column": 6,
+          "literal": "/images/reviews/colaedecora/cozinha-infantil-madeira-colaedecora-hero-pt.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 369171,
+          "column": 15,
+          "literal": "/images/reviews/colaedecora/cozinha-infantil-madeira-colaedecora-hero-pt.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/7f584926c474b3e3ae8fcbce5078c3f674b3ce1203f5f46670a7a629f2014182/cozinha-infantil-madeira-colaedecora-hero-pt.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/7f584926c474b3e3ae8fcbce5078c3f674b3ce1203f5f46670a7a629f2014182/cozinha-infantil-madeira-colaedecora-hero-pt.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-28T22:31:27.457Z",
+      "verification_etag_or_digest": "7f584926c474b3e3ae8fcbce5078c3f674b3ce1203f5f46670a7a629f2014182",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/colaedecora/cupom-colaedecora-carrinho-com-cupom.webp",
       "local_url": "/images/reviews/colaedecora/cupom-colaedecora-carrinho-com-cupom.webp",
       "media_kind": "image",
@@ -47205,6 +47691,330 @@
       "uploaded_at": null,
       "verified_at": "2026-11-19T21:33:07.661Z",
       "verification_etag_or_digest": "34477a3566e13ce89a205f7670fd90eb558502cb3eeb5c071ad3adcb24a0ed35",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/colaedecora/mesa-cadeira-escrivaninha-colaedecora-carrinho-frete.webp",
+      "local_url": "/images/reviews/colaedecora/mesa-cadeira-escrivaninha-colaedecora-carrinho-frete.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 25324,
+      "sha256": "3324a2d88a31dc17bff2172000ad7af9ad98aea9428fc8b54874b5cde30254b4",
+      "width": 596,
+      "height": 628,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "mesa-cadeira-escrivaninha-colaedecora-carrinho-frete.webp",
+      "storage_filename": "mesa-cadeira-escrivaninha-colaedecora-carrinho-frete.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/mesa-cadeira-escrivaninha-infantil-colaedecora.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/mesa-cadeira-escrivaninha-infantil-colaedecora.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/mesa-cadeira-escrivaninha-infantil-colaedecora.json",
+          "line": 319,
+          "column": 17,
+          "literal": "/images/reviews/colaedecora/mesa-cadeira-escrivaninha-colaedecora-carrinho-frete.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/mesa-cadeira-escrivaninha-infantil-colaedecora.md",
+          "line": 118,
+          "column": 6,
+          "literal": "/images/reviews/colaedecora/mesa-cadeira-escrivaninha-colaedecora-carrinho-frete.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 368794,
+          "column": 19,
+          "literal": "/images/reviews/colaedecora/mesa-cadeira-escrivaninha-colaedecora-carrinho-frete.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/3324a2d88a31dc17bff2172000ad7af9ad98aea9428fc8b54874b5cde30254b4/mesa-cadeira-escrivaninha-colaedecora-carrinho-frete.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/3324a2d88a31dc17bff2172000ad7af9ad98aea9428fc8b54874b5cde30254b4/mesa-cadeira-escrivaninha-colaedecora-carrinho-frete.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-28T22:31:27.457Z",
+      "verification_etag_or_digest": "3324a2d88a31dc17bff2172000ad7af9ad98aea9428fc8b54874b5cde30254b4",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/colaedecora/mesa-cadeira-escrivaninha-colaedecora-juvenil.webp",
+      "local_url": "/images/reviews/colaedecora/mesa-cadeira-escrivaninha-colaedecora-juvenil.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 40664,
+      "sha256": "874e288f689d19468ddb77e37e83af39276f4a272a75e647234c7903c75d2620",
+      "width": 1080,
+      "height": 1080,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "mesa-cadeira-escrivaninha-colaedecora-juvenil.webp",
+      "storage_filename": "mesa-cadeira-escrivaninha-colaedecora-juvenil.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/mesa-cadeira-escrivaninha-infantil-colaedecora.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/mesa-cadeira-escrivaninha-infantil-colaedecora.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/mesa-cadeira-escrivaninha-infantil-colaedecora.json",
+          "line": 190,
+          "column": 19,
+          "literal": "/images/reviews/colaedecora/mesa-cadeira-escrivaninha-colaedecora-juvenil.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/mesa-cadeira-escrivaninha-infantil-colaedecora.md",
+          "line": 116,
+          "column": 6,
+          "literal": "/images/reviews/colaedecora/mesa-cadeira-escrivaninha-colaedecora-juvenil.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 368665,
+          "column": 21,
+          "literal": "/images/reviews/colaedecora/mesa-cadeira-escrivaninha-colaedecora-juvenil.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/874e288f689d19468ddb77e37e83af39276f4a272a75e647234c7903c75d2620/mesa-cadeira-escrivaninha-colaedecora-juvenil.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/874e288f689d19468ddb77e37e83af39276f4a272a75e647234c7903c75d2620/mesa-cadeira-escrivaninha-colaedecora-juvenil.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-28T22:31:27.457Z",
+      "verification_etag_or_digest": "874e288f689d19468ddb77e37e83af39276f4a272a75e647234c7903c75d2620",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/colaedecora/mesa-cadeira-escrivaninha-colaedecora-regulagem.webp",
+      "local_url": "/images/reviews/colaedecora/mesa-cadeira-escrivaninha-colaedecora-regulagem.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 86094,
+      "sha256": "7c7b2892c27428a2ac277d43b1f18f7bdf9516dfd939a0f049dea71e9b2498a2",
+      "width": 1080,
+      "height": 1080,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "mesa-cadeira-escrivaninha-colaedecora-regulagem.webp",
+      "storage_filename": "mesa-cadeira-escrivaninha-colaedecora-regulagem.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/mesa-cadeira-escrivaninha-infantil-colaedecora.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/mesa-cadeira-escrivaninha-infantil-colaedecora.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/mesa-cadeira-escrivaninha-infantil-colaedecora.json",
+          "line": 161,
+          "column": 19,
+          "literal": "/images/reviews/colaedecora/mesa-cadeira-escrivaninha-colaedecora-regulagem.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/mesa-cadeira-escrivaninha-infantil-colaedecora.md",
+          "line": 115,
+          "column": 6,
+          "literal": "/images/reviews/colaedecora/mesa-cadeira-escrivaninha-colaedecora-regulagem.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 368636,
+          "column": 21,
+          "literal": "/images/reviews/colaedecora/mesa-cadeira-escrivaninha-colaedecora-regulagem.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/7c7b2892c27428a2ac277d43b1f18f7bdf9516dfd939a0f049dea71e9b2498a2/mesa-cadeira-escrivaninha-colaedecora-regulagem.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/7c7b2892c27428a2ac277d43b1f18f7bdf9516dfd939a0f049dea71e9b2498a2/mesa-cadeira-escrivaninha-colaedecora-regulagem.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-28T22:31:27.457Z",
+      "verification_etag_or_digest": "7c7b2892c27428a2ac277d43b1f18f7bdf9516dfd939a0f049dea71e9b2498a2",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/colaedecora/mesa-cadeira-escrivaninha-colaedecora-teen-creative.webp",
+      "local_url": "/images/reviews/colaedecora/mesa-cadeira-escrivaninha-colaedecora-teen-creative.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 90410,
+      "sha256": "901d847cd6cf42b118ca9fd00d0be20b4dd72f45dc0242bb375a9e3d824b3cf1",
+      "width": 900,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "mesa-cadeira-escrivaninha-colaedecora-teen-creative.webp",
+      "storage_filename": "mesa-cadeira-escrivaninha-colaedecora-teen-creative.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/mesa-cadeira-escrivaninha-infantil-colaedecora.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/mesa-cadeira-escrivaninha-infantil-colaedecora.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/mesa-cadeira-escrivaninha-infantil-colaedecora.json",
+          "line": 198,
+          "column": 19,
+          "literal": "/images/reviews/colaedecora/mesa-cadeira-escrivaninha-colaedecora-teen-creative.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/mesa-cadeira-escrivaninha-infantil-colaedecora.md",
+          "line": 117,
+          "column": 6,
+          "literal": "/images/reviews/colaedecora/mesa-cadeira-escrivaninha-colaedecora-teen-creative.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 368673,
+          "column": 21,
+          "literal": "/images/reviews/colaedecora/mesa-cadeira-escrivaninha-colaedecora-teen-creative.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/901d847cd6cf42b118ca9fd00d0be20b4dd72f45dc0242bb375a9e3d824b3cf1/mesa-cadeira-escrivaninha-colaedecora-teen-creative.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/901d847cd6cf42b118ca9fd00d0be20b4dd72f45dc0242bb375a9e3d824b3cf1/mesa-cadeira-escrivaninha-colaedecora-teen-creative.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-28T22:31:27.457Z",
+      "verification_etag_or_digest": "901d847cd6cf42b118ca9fd00d0be20b4dd72f45dc0242bb375a9e3d824b3cf1",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/colaedecora/mesa-cadeira-escrivaninha-colaedecora-theo-combo.webp",
+      "local_url": "/images/reviews/colaedecora/mesa-cadeira-escrivaninha-colaedecora-theo-combo.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 30548,
+      "sha256": "af37cae86a3bc5b7dce8bb8cf5af3531f5238564029f31231f4f69fc6d426af4",
+      "width": 1200,
+      "height": 769,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "mesa-cadeira-escrivaninha-colaedecora-theo-combo.webp",
+      "storage_filename": "mesa-cadeira-escrivaninha-colaedecora-theo-combo.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/mesa-cadeira-escrivaninha-infantil-colaedecora.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/mesa-cadeira-escrivaninha-infantil-colaedecora.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/mesa-cadeira-escrivaninha-infantil-colaedecora.json",
+          "line": 153,
+          "column": 19,
+          "literal": "/images/reviews/colaedecora/mesa-cadeira-escrivaninha-colaedecora-theo-combo.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/mesa-cadeira-escrivaninha-infantil-colaedecora.md",
+          "line": 114,
+          "column": 6,
+          "literal": "/images/reviews/colaedecora/mesa-cadeira-escrivaninha-colaedecora-theo-combo.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 368628,
+          "column": 21,
+          "literal": "/images/reviews/colaedecora/mesa-cadeira-escrivaninha-colaedecora-theo-combo.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/af37cae86a3bc5b7dce8bb8cf5af3531f5238564029f31231f4f69fc6d426af4/mesa-cadeira-escrivaninha-colaedecora-theo-combo.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/af37cae86a3bc5b7dce8bb8cf5af3531f5238564029f31231f4f69fc6d426af4/mesa-cadeira-escrivaninha-colaedecora-theo-combo.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-28T22:31:27.457Z",
+      "verification_etag_or_digest": "af37cae86a3bc5b7dce8bb8cf5af3531f5238564029f31231f4f69fc6d426af4",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/colaedecora/mesa-cadeira-escrivaninha-infantil-colaedecora-hero-pt.webp",
+      "local_url": "/images/reviews/colaedecora/mesa-cadeira-escrivaninha-infantil-colaedecora-hero-pt.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 112984,
+      "sha256": "91787fa101263e2ba597610447d05b853cfe069d82b36dacb1a635d7077996ac",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "mesa-cadeira-escrivaninha-infantil-colaedecora-hero-pt.webp",
+      "storage_filename": "mesa-cadeira-escrivaninha-infantil-colaedecora-hero-pt.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/mesa-cadeira-escrivaninha-infantil-colaedecora.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/mesa-cadeira-escrivaninha-infantil-colaedecora.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/mesa-cadeira-escrivaninha-infantil-colaedecora.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/colaedecora/mesa-cadeira-escrivaninha-infantil-colaedecora-hero-pt.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/mesa-cadeira-escrivaninha-infantil-colaedecora.md",
+          "line": 113,
+          "column": 6,
+          "literal": "/images/reviews/colaedecora/mesa-cadeira-escrivaninha-infantil-colaedecora-hero-pt.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 368505,
+          "column": 15,
+          "literal": "/images/reviews/colaedecora/mesa-cadeira-escrivaninha-infantil-colaedecora-hero-pt.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/91787fa101263e2ba597610447d05b853cfe069d82b36dacb1a635d7077996ac/mesa-cadeira-escrivaninha-infantil-colaedecora-hero-pt.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/91787fa101263e2ba597610447d05b853cfe069d82b36dacb1a635d7077996ac/mesa-cadeira-escrivaninha-infantil-colaedecora-hero-pt.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-28T22:31:27.457Z",
+      "verification_etag_or_digest": "91787fa101263e2ba597610447d05b853cfe069d82b36dacb1a635d7077996ac",
       "verification_status": "verified"
     },
     {
