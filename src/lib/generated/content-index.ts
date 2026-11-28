@@ -367743,6 +367743,733 @@ const reviewsChunk2: unknown[] = [
       }
     ],
     "updatedAt": "2026-11-28"
+  },
+  {
+    "id": 1537,
+    "slug": "cupom-zz-mall-como-usar",
+    "locale": "pt",
+    "category": "cupons-como-usar",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "publishedAt": "28 de novembro de 2026",
+    "publishedAtISO": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "draft": false,
+    "isNew": true,
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "coupon": "ZZCUPOM43177",
+    "affiliate": "zz-mall",
+    "type": "Guia & Cupons",
+    "title": "Cupom ZZ Mall: como aplicar o ZZCUPOM43177 na sacola e em que produto ele vale",
+    "seoTitle": "Como usar o cupom ZZCUPOM43177 na ZZ Mall",
+    "description": "Onde digitar o ZZCUPOM43177 na sacola da ZZ Mall, em que produto ele vale, quanto tirou no nosso teste e o que saber de frete e de troca antes de escolher o tamanho.",
+    "metaDescription": "ZZCUPOM43177 dá 10% OFF na ZZ Mall em produto sem remarcação, para cliente novo e antigo. Veja onde digitar o voucher, o frete e a troca.",
+    "image": "/images/reviews/zz-mall/cupom-zz-mall-como-usar-hero-pt-v1.webp",
+    "imageAlt": "Capa do guia Como usar o cupom ZZCUPOM43177 na ZZ Mall, com o código em destaque.",
+    "cta": {
+      "text": "Abra a loja pelo botão desta página, monte a sacola e, na sacola, digite ZZCUPOM43177 em “Possui voucher?” e clique em Aplicar. O link não aplica o código sozinho.",
+      "label": "Ir para a ZZ Mall",
+      "url": "https://zzmall.com.br/?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia",
+      "sponsored": true
+    },
+    "editorialNote": "Voucher testado na sacola do site oficial, sem concluir a compra. Ninguém da equipe usou os produtos. Somos parceiros da ZZ Mall e podemos receber comissão pelo código e pelo link.",
+    "relatedArticles": [
+      {
+        "slug": "cupom-zz-mall-primeira-compra"
+      },
+      {
+        "slug": "zz-mall-e-boa"
+      },
+      {
+        "slug": "cupom-arezzo-schutz-vans-zz-mall"
+      },
+      {
+        "slug": "zz-mall-reclame-aqui-nota-reputacao"
+      }
+    ],
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "ZZCUPOM43177 na ZZ Mall dá 10% OFF em produto sem remarcação, para cliente novo e antigo, com o mesmo percentual. Você digita o código na sacola, em “Possui voucher?”, antes de concluir a compra. Produto remarcado fica de fora, pela regra da central da loja."
+        ]
+      },
+      {
+        "heading": "Onde digitar o cupom na ZZ Mall",
+        "paragraphs": [
+          "Testamos o código na sacola do site oficial e paramos antes de concluir a compra. O caminho é o mesmo do cliente, do produto até o campo do voucher."
+        ],
+        "bullets": [
+          "**Escolha o produto e o tamanho.** Antes de escolher o número, leia a seção de troca mais abaixo.",
+          "**Adicione à sacola.** Clique em “Adicionar à sacola”. A sacola abre na própria página do carrinho.",
+          "**Abra o campo do voucher.** Na sacola, clique em “Possui voucher?”.",
+          "**Digite o código.** Cole ZZCUPOM43177 e clique em “Aplicar”. A sacola mostra “Voucher aplicado: ZZCUPOM43177”.",
+          "**Confira o desconto.** Procure a linha “Desconto Influ - ZZ'Mall” antes de concluir a compra."
+        ],
+        "postParagraphs": [
+          "O link desta página leva à loja, mas não aplica o voucher. O código tem de ser digitado na sacola."
+        ]
+      },
+      {
+        "heading": "Em que produto o cupom vale",
+        "paragraphs": [
+          "A loja informa que o voucher vale em produto sem remarcação. Produto remarcado é o que aparece na vitrine com selo de desconto e um preço antigo. Nele, o voucher não entra, segundo a central de ajuda.",
+          "A regra da parceria é 10% OFF em produto sem remarcação. Na Black Friday, a campanha do site deu mais, e a seção seguinte mostra essa conta. Confira o percentual que aparece na sacola antes de pagar."
+        ]
+      },
+      {
+        "heading": "Quanto o cupom tira: a conta da sacola",
+        "paragraphs": [
+          "Conta nossa: na Black Friday de 28 de novembro, o voucher tirou 15% com uma peça e 20% com duas ou mais, inclusive na bolsa remarcada. Essa conta é da campanha do dia, e não da regra do código."
+        ],
+        "comparisonTable": {
+          "caption": "Sacolas do teste na Black Friday, com o voucher aplicado",
+          "headers": [
+            "Sacola",
+            "Antes",
+            "Depois",
+            "Desconto"
+          ],
+          "rows": [
+            [
+              "Sandália Arezzo Tamanco Thong Monique, sem remarcação",
+              "R$ 199,90",
+              "R$ 169,92",
+              "15%"
+            ],
+            [
+              "A sandália e a Bolsa Schutz Tote Mini Riley, remarcada de R$ 1.490 por R$ 745",
+              "R$ 199,90 e R$ 745,00",
+              "R$ 159,92 e R$ 596,00",
+              "20% em cada"
+            ],
+            [
+              "Só a bolsa remarcada",
+              "R$ 745,00",
+              "R$ 633,25",
+              "15%"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Esses números são do teste de campanha. O reteste de dezembro diz qual é a conta na regra, e este texto será atualizado com ele."
+        ]
+      },
+      {
+        "heading": "Cupom ZZ Mall 15 ou 20?",
+        "paragraphs": [
+          "Quem pesquisa esse termo quer saber se o cupom da loja dá 15% ou 20%. O código que vale é o nosso, ZZCUPOM43177 na ZZ Mall, com 10% OFF em produto sem remarcação, para cliente novo e antigo.",
+          "Os 15% e os 20% apareceram no teste de Black Friday. Eles não são o desconto fixo do código."
+        ]
+      },
+      {
+        "heading": "Frete e parcelamento",
+        "paragraphs": [
+          "A loja informa que o frete é grátis nas compras acima de R$ 399,99, pela faixa do site. Abaixo desse valor, o frete entra pelo CEP na sacola.",
+          "Não está confirmado se esse mínimo conta antes ou depois do desconto do voucher. Para não errar, olhe o total da sacola depois de aplicar o código e antes de concluir a compra.",
+          "Sobre o parcelamento, o que dá para dizer com segurança é que ele aparece na sacola, no momento de pagar."
+        ]
+      },
+      {
+        "heading": "Troca e numeração",
+        "paragraphs": [
+          "A loja informa, no aviso da central de atendimento de novembro, que a troca só é feita por defeito, em até 90 dias. Troca por desistência ou por numeração não existe. Nesses casos, a devolução é feita em até 7 dias corridos, com reembolso ou crédito na loja.",
+          "Por isso, o tamanho precisa estar certo antes da compra. Numeração errada entra como devolução, e não como troca."
+        ]
+      },
+      {
+        "heading": "Se o código não entrar",
+        "paragraphs": [
+          "Se o voucher não aparecer na sacola, confira três coisas antes de pagar."
+        ],
+        "bullets": [
+          "**O produto.** Peça com selo de desconto e preço antigo não recebe o voucher.",
+          "**A digitação.** O código é ZZCUPOM43177, com os números 43177 no fim, sem espaço antes ou depois.",
+          "**Outro voucher.** A sacola pode trazer outro código aplicado. Não testamos como a loja trata dois vouchers no mesmo pedido."
+        ],
+        "postParagraphs": [
+          "Se o código continuar sem entrar, veja a página do [cupom ZZ Mall](/cupons/zz-mall) e fale com o atendimento da loja antes de concluir a compra."
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Onde coloco o cupom na ZZ Mall? Na sacola, clique em “Possui voucher?”, cole ZZCUPOM43177 e clique em Aplicar.",
+          "O cupom vale em produto em promoção? Vale em produto sem remarcação. Peça com selo de desconto e preço antigo fica de fora.",
+          "O cupom da ZZ Mall vale para quem já comprou? Sim. A loja informa que o código vale para cliente novo e antigo, com o mesmo percentual.",
+          "A ZZ Mall tem frete grátis? Sim, nas compras acima de R$ 399,99, pela faixa do site. Abaixo disso, o frete entra pelo CEP na sacola.",
+          "O cupom vale no aplicativo? Não testamos no aplicativo. O teste foi no site oficial."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1538,
+    "slug": "cupom-zz-mall-primeira-compra",
+    "locale": "pt",
+    "category": "cupons-como-usar",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "publishedAt": "28 de novembro de 2026",
+    "publishedAtISO": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "draft": false,
+    "isNew": true,
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "coupon": "ZZCUPOM43177",
+    "affiliate": "zz-mall",
+    "type": "Guia & Cupons",
+    "title": "Cupom ZZ Mall primeira compra: ZZCUPOM43177 vale também para quem já é cliente",
+    "seoTitle": "Cupom ZZ Mall primeira compra: ZZCUPOM43177",
+    "description": "O ZZCUPOM43177 vale na primeira compra da ZZ Mall e também depois: onde digitar, em que produto o desconto entra e o que saber de numeração e de frete antes do primeiro pedido.",
+    "metaDescription": "ZZCUPOM43177 dá 10% OFF na primeira compra da ZZ Mall e também para quem já é cliente. Veja como aplicar, a regra do frete e a troca de numeração.",
+    "image": "/images/reviews/zz-mall/cupom-zz-mall-primeira-compra-hero-pt-v1.webp",
+    "imageAlt": "Capa do guia do cupom ZZ Mall para a primeira compra, com o cupom ZZCUPOM43177 em destaque",
+    "cta": {
+      "text": "Abra a loja pelo botão, escolha o produto e, na sacola, digite ZZCUPOM43177 no campo Possui voucher? e toque em Aplicar.",
+      "label": "Ir para a ZZ Mall",
+      "url": "https://zzmall.com.br/?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia",
+      "sponsored": true
+    },
+    "editorialNote": "Informações do site oficial e teste do código na sacola, sem concluir a compra; ninguém da equipe usou os produtos. Somos parceiros da ZZ Mall e podemos receber comissão.",
+    "relatedArticles": [
+      {
+        "slug": "cupom-zz-mall-como-usar"
+      },
+      {
+        "slug": "zz-mall-e-boa"
+      },
+      {
+        "slug": "cupom-arezzo-schutz-vans-zz-mall"
+      },
+      {
+        "slug": "zz-mall-reclame-aqui-nota-reputacao"
+      }
+    ],
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "Sim. O ZZCUPOM43177 na ZZ Mall dá 10% OFF em produto sem remarcação na primeira compra, e o mesmo percentual vale para quem já é cliente. Ele entra no campo “Possui voucher?” da sacola, antes de concluir a compra, e o desconto aparece em cada peça."
+        ]
+      },
+      {
+        "heading": "Vale na primeira compra e depois?",
+        "paragraphs": [
+          "Para a loja, o ZZCUPOM43177 vale para cliente novo e para quem já comprou, com o mesmo percentual. A página do [cupom ZZ Mall](/cupons/zz-mall) reúne o código e as condições.",
+          "Na Black Friday, em 28 de novembro, o teste na sacola deu 15% com uma peça e 20% com duas ou mais, inclusive numa bolsa remarcada. Fora da campanha, a regra do programa é 10% em produto sem remarcação. A central da loja diz que o voucher não vale em produto remarcado, então confira o preço de cada peça antes de pagar."
+        ]
+      },
+      {
+        "heading": "O que saber antes da primeira compra",
+        "bullets": [
+          "**Marcas.** A home da ZZ Mall lista Arezzo, Schutz, Anacapri, Hering, Vans e Vicenza. O código é da ZZ Mall, não das marcas, então não o use no site de cada uma.",
+          "**Numeração e troca.** A central diz que a troca vale só por defeito, em até 90 dias. Por desistência ou numeração errada, a devolução vai até 7 dias corridos depois do recebimento, com reembolso ou crédito na loja. Confirme o tamanho antes de adicionar à sacola.",
+          "**Frete.** A loja informa frete grátis nas compras acima de R$ 399,99, pela faixa do site. Abaixo disso, o frete sai pelo CEP na sacola. Não confirmamos se o mínimo conta antes ou depois do voucher, então olhe o total da sacola.",
+          "**Parcelamento.** O parcelamento aparece na sacola."
+        ]
+      },
+      {
+        "heading": "Por onde começar",
+        "paragraphs": [
+          "Se ainda não sabe se a ZZ Mall vale a pena para o primeiro pedido, leia a [análise sobre a ZZ Mall](/reviews/zz-mall-e-boa) antes de escolher a peça."
+        ]
+      },
+      {
+        "heading": "Como aplicar o cupom",
+        "paragraphs": [
+          "O passo a passo completo, com o print da sacola, está no [guia de como usar o cupom ZZ Mall](/reviews/cupom-zz-mall-como-usar). Em resumo:"
+        ],
+        "bullets": [
+          "Escolha o produto, o tamanho e toque em “Adicionar à sacola”.",
+          "Na sacola, abra “Possui voucher?”, digite ZZCUPOM43177 e toque em “Aplicar”.",
+          "Confira o aviso de voucher aplicado e o preço de cada peça antes de concluir a compra."
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Tem cupom de primeira compra na ZZ Mall? O código que indicamos é o ZZCUPOM43177, que vale no primeiro pedido e nos seguintes, com o mesmo percentual.",
+          "O cupom vale para quem já comprou? Vale. O ZZCUPOM43177 tem o mesmo percentual para cliente novo e para cliente antigo.",
+          "A ZZ Mall tem frete grátis na primeira compra? A loja informa frete grátis nas compras acima de R$ 399,99. Abaixo disso, o frete é calculado pelo CEP na sacola. O ZZCUPOM43177 é desconto em produto, e não indicamos código de frete.",
+          "Preciso de cadastro para usar o cupom? No nosso teste, a sacola abriu sem login e o campo do voucher apareceu antes de qualquer cadastro. O que acontece ao concluir a compra não foi testado."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1539,
+    "slug": "zz-mall-e-boa",
+    "locale": "pt",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "publishedAt": "28 de novembro de 2026",
+    "publishedAtISO": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "draft": false,
+    "isNew": true,
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "coupon": "ZZCUPOM43177",
+    "affiliate": "zz-mall",
+    "type": "Guia de Marca",
+    "title": "ZZ Mall é confiável? É da Arezzo e vende as marcas oficiais",
+    "seoTitle": "ZZ Mall é confiável? É da Arezzo e os produtos são originais",
+    "description": "De quem é a ZZ Mall, que marcas ela vende, o que diz o Reclame Aqui e como funcionam a troca e o frete, para decidir se vale comprar lá com o código da parceria.",
+    "metaDescription": "ZZCUPOM43177 dá 10% OFF na ZZ Mall. Veja de quem é a loja, que marcas ela vende, a troca, o frete e para quem a compra faz sentido.",
+    "image": "/images/reviews/zz-mall/zz-mall-e-boa-hero-pt-v1.webp",
+    "imageAlt": "Capa do guia sobre se a ZZ Mall é confiável, com a chamada sobre a origem da loja e o cupom ZZCUPOM43177",
+    "cta": {
+      "text": "Abra o site pelo botão, monte a sacola e digite ZZCUPOM43177 no campo Possui voucher? antes de concluir a compra.",
+      "label": "Ir para a ZZ Mall",
+      "url": "https://zzmall.com.br/?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia",
+      "sponsored": true
+    },
+    "editorialNote": "Informações do site oficial e do Reclame Aqui; o código foi testado na sacola, sem compra. Ninguém da equipe usou os produtos. Somos afiliados da ZZ Mall e podemos receber comissão.",
+    "relatedArticles": [
+      {
+        "slug": "cupom-zz-mall-como-usar"
+      },
+      {
+        "slug": "cupom-zz-mall-primeira-compra"
+      },
+      {
+        "slug": "cupom-arezzo-schutz-vans-zz-mall"
+      },
+      {
+        "slug": "zz-mall-reclame-aqui-nota-reputacao"
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "Você quer marcas do grupo Arezzo&CO, como Arezzo, Schutz e Vans, num pedido só.",
+        "Você compra com o código ZZCUPOM43177 e aceita as regras de troca da loja."
+      ],
+      "skipIf": [
+        "Você precisa trocar a numeração com calma: a troca por numeração vale só como devolução em até 7 dias corridos.",
+        "Você se importa com a reputação no Reclame Aqui: a loja está na faixa Regular desde setembro."
+      ]
+    },
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "Sim, a ZZ Mall é da Arezzo&CO, o grupo de Arezzo e Schutz, e a loja diz que reúne ali as marcas oficiais do grupo. No Reclame Aqui, a reputação está Regular, com nota 6,7 nos seis meses até 31/10/2026. O código ZZCUPOM43177 dá 10% OFF na ZZ Mall em produto sem remarcação."
+        ]
+      },
+      {
+        "heading": "De quem é a ZZ Mall",
+        "paragraphs": [
+          "A ZZ Mall se apresenta como uma plataforma digital de moda e beleza que reúne, em um só marketplace, as marcas oficiais da Arezzo&CO. A página Sobre da loja diz isso, e o rodapé leva à página da ZZ Mall no site de relações com investidores da Arezzo&CO.",
+          "Antes de pagar, confira no rodapé a razão social e o CNPJ, como faria em qualquer loja online."
+        ]
+      },
+      {
+        "heading": "Os produtos são originais?",
+        "paragraphs": [
+          "A loja informa que vende as marcas oficiais do grupo. A home mostra Arezzo, Schutz, Anacapri, Hering, Vans e Vicenza. Esse é o argumento da própria loja: não compramos peças para conferir a origem.",
+          "Se a peça que chegar não bater com o anúncio, acione o atendimento com a nota e as fotos do produto."
+        ]
+      },
+      {
+        "heading": "O que diz o Reclame Aqui",
+        "paragraphs": [
+          "A ZZ Mall tem perfil no Reclame Aqui, e a reputação está Regular, com nota 6,7 nos seis meses até 31/10/2026. Antes, de maio a agosto, a loja estava na faixa Boa.",
+          "Nota e selo mudam mês a mês. Os problemas mais citados e o histórico estão no [artigo sobre a nota da ZZ Mall no Reclame Aqui](/reviews/zz-mall-reclame-aqui-nota-reputacao)."
+        ]
+      },
+      {
+        "heading": "Troca, devolução e frete",
+        "paragraphs": [
+          "A regra de troca é diferente da de devolução, e a diferença pesa na hora de escolher o tamanho. Pelo aviso que a central publicou em novembro, troca só vale por defeito, em até 90 dias. Por desistência ou numeração, a saída é a devolução em até 7 dias corridos, com reembolso ou crédito na loja.",
+          "Frete grátis nas compras acima de R$ 399,99, pela faixa do site. Abaixo desse valor, o frete aparece na sacola pelo CEP. Não sabemos se o mínimo conta antes ou depois do voucher, então olhe o total da sacola com o código aplicado antes de pagar."
+        ]
+      },
+      {
+        "heading": "O app é confiável?",
+        "paragraphs": [
+          "A ZZ Mall tem app para iOS e Android, com links no rodapé do site, e a loja também atende pelo WhatsApp. O teste do código foi feito no site, não no app, então não afirmamos nada sobre o voucher no aplicativo.",
+          "Baixe o app pela loja oficial do seu celular e confira se o desenvolvedor é a ZZ Mall."
+        ]
+      },
+      {
+        "heading": "Para quem faz sentido",
+        "paragraphs": [
+          "Faz sentido para quem quer marcas do grupo num pedido só e aceita a regra de troca da loja. Quem precisa acertar a numeração deve medir antes de comprar, porque a devolução por numeração tem prazo curto."
+        ]
+      },
+      {
+        "heading": "Quanto sai com o código",
+        "paragraphs": [
+          "O código vale para cliente novo e antigo, e a regra da parceria é 10% OFF em produto sem remarcação. Na Black Friday, o site mostrou percentual maior. O que vale na sua compra aparece na sacola, em cada peça. O parcelamento também aparece na sacola.",
+          "Veja a página do [cupom ZZ Mall](/cupons/zz-mall) e o passo a passo para aplicar o código no [guia de como usar o cupom ZZCUPOM43177](/reviews/cupom-zz-mall-como-usar)."
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "A ZZ Mall é da Arezzo? Sim, segundo a própria loja: a página Sobre diz que ela reúne as marcas oficiais da Arezzo&CO, grupo de Arezzo e Schutz.",
+          "A ZZ Mall vende produto original? A loja diz que vende as marcas oficiais do grupo. Se a peça não bater com o anúncio, acione o atendimento com a nota e as fotos.",
+          "A ZZ Mall é confiável? No que a loja informa, sim: a origem, as marcas e as regras de troca estão escritas no site. No Reclame Aqui, a reputação está Regular, com nota 6,7.",
+          "Como trocar na ZZ Mall? Troca só por defeito, em até 90 dias. Por desistência ou numeração, a devolução vale em até 7 dias corridos. Avise antes de escolher o tamanho.",
+          "O app da ZZ Mall é confiável? Ele existe nas lojas de aplicativo, mas o código foi testado só no site, e não temos teste do voucher no app."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1540,
+    "slug": "cupom-arezzo-schutz-vans-zz-mall",
+    "locale": "pt",
+    "category": "cupons-como-usar",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "publishedAt": "28 de novembro de 2026",
+    "publishedAtISO": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "draft": false,
+    "isNew": true,
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "coupon": "ZZCUPOM43177",
+    "affiliate": "zz-mall",
+    "type": "Guia & Cupons",
+    "title": "Cupom Arezzo, Schutz e Vans na ZZ Mall: como usar o ZZCUPOM43177",
+    "seoTitle": "Cupom Arezzo, Schutz e Vans na ZZ Mall: ZZCUPOM43177",
+    "description": "O ZZCUPOM43177 vale nas peças de Arezzo, Schutz e Vans compradas na ZZ Mall. Veja onde digitar o código na sacola, o que testamos e o que saber da troca.",
+    "metaDescription": "ZZCUPOM43177 dá 10% OFF na ZZ Mall em produto sem remarcação, também em Arezzo, Schutz e Vans. Vale para cliente novo e antigo.",
+    "image": "/images/reviews/zz-mall/cupom-arezzo-schutz-vans-zz-mall-hero-pt-v1.webp",
+    "imageAlt": "Capa do guia sobre o cupom Arezzo, Schutz e Vans na ZZ Mall, com o cupom ZZCUPOM43177.",
+    "cta": {
+      "text": "Abra a ZZ Mall pelo botão desta página, monte a sacola e, em “Possui voucher?”, digite ZZCUPOM43177 e clique em Aplicar antes de concluir a compra.",
+      "label": "Ir para a ZZ Mall",
+      "url": "https://zzmall.com.br/?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia",
+      "sponsored": true
+    },
+    "editorialNote": "Teste do código na sacola do site da ZZ Mall, sem concluir a compra. Ninguém usou os produtos. Somos parceiros da ZZ Mall e podemos receber comissão.",
+    "relatedArticles": [
+      {
+        "slug": "cupom-zz-mall-como-usar"
+      },
+      {
+        "slug": "cupom-zz-mall-primeira-compra"
+      },
+      {
+        "slug": "zz-mall-e-boa"
+      },
+      {
+        "slug": "zz-mall-reclame-aqui-nota-reputacao"
+      }
+    ],
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "O ZZCUPOM43177 dá 10% OFF em produto sem remarcação nas compras de Arezzo, Schutz e Vans feitas na ZZ Mall. O código é da parceria com a ZZ Mall e entra na sacola em “Possui voucher?”. Vale para cliente novo e antigo. No teste da sacola, Arezzo e Schutz receberam o desconto; as outras ainda não foram conferidas."
+        ]
+      },
+      {
+        "heading": "Em que site o código vale",
+        "paragraphs": [
+          "Segundo a própria loja, a ZZ Mall reúne as marcas oficiais da Arezzo&CO em um só marketplace: Arezzo, Schutz, Anacapri, Hering, Vans e Vicenza.",
+          "O ZZCUPOM43177 é o código da parceria com a ZZ Mall e vale nas compras feitas no site dela. No site de cada marca, o código não foi testado, nem para dar certo nem para não dar.",
+          "Para a página do código, veja o [cupom ZZ Mall](/cupons/zz-mall)."
+        ]
+      },
+      {
+        "heading": "Arezzo e Schutz: o que testamos na sacola",
+        "paragraphs": [
+          "Testamos o código na sacola do site da ZZ Mall, sem login e sem concluir a compra. O caminho foi produto, tamanho, “Adicionar à sacola”, a sacola e “Possui voucher?”, com Aplicar.",
+          "Na Black Friday, no teste de 28 de novembro, o desconto foi de 15% com uma peça e de 20% com duas ou mais, inclusive numa bolsa remarcada."
+        ],
+        "comparisonTable": {
+          "caption": "Sacolas testadas com o ZZCUPOM43177, na campanha da Black Friday",
+          "headers": [
+            "Sacola",
+            "Antes",
+            "Depois",
+            "Desconto"
+          ],
+          "rows": [
+            [
+              "Sandália Arezzo Tamanco Thong Monique, sem remarcação",
+              "R$ 199,90",
+              "R$ 169,92",
+              "15%"
+            ],
+            [
+              "Sandália Arezzo e Bolsa Schutz Tote Mini Riley, remarcada de R$ 1.490 por R$ 745",
+              "R$ 944,90",
+              "R$ 755,92",
+              "20% em cada peça"
+            ],
+            [
+              "Só a Bolsa Schutz Tote Mini Riley, remarcada",
+              "R$ 745,00",
+              "R$ 633,25",
+              "15%"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Na sacola aparecem a linha “Voucher aplicado: ZZCUPOM43177” e o desconto de cada peça. Fora da campanha, a regra da parceria é 10% em produto sem remarcação. A central da loja também diz que voucher não vale em produto remarcado, então o teste da bolsa mostra o efeito da campanha."
+        ]
+      },
+      {
+        "heading": "Vans, Hering, Anacapri e Vicenza",
+        "paragraphs": [
+          "Ainda não conferimos o código na sacola de Vans, Hering, Anacapri e Vicenza. Até essa conferência, este texto não diz qual desconto o código dá nelas."
+        ]
+      },
+      {
+        "heading": "Como aplicar o código",
+        "paragraphs": [
+          "Na sacola da ZZ Mall, clique em “Possui voucher?”, digite ZZCUPOM43177 e clique em Aplicar, antes de “Concluir compra”. A sacola mostra “Voucher aplicado: ZZCUPOM43177” quando o código entra.",
+          "O passo a passo completo, com a regra do produto remarcado, está no [guia do ZZCUPOM43177](/reviews/cupom-zz-mall-como-usar)."
+        ]
+      },
+      {
+        "heading": "Frete, parcelamento e troca",
+        "paragraphs": [
+          "Segundo a faixa do site, o frete é grátis em compras acima de R$ 399,99. Não lemos se esse mínimo conta antes ou depois do voucher, então confira o total na sacola depois de aplicar o código. O parcelamento aparece na sacola.",
+          "Antes de escolher o tamanho, leia a troca. Pelo aviso atual da central de ajuda, a troca vale só por defeito, em até 90 dias. Por desistência ou numeração errada, a devolução vale em até 7 dias corridos, com reembolso ou crédito na loja."
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Tem cupom da Arezzo na ZZ Mall? Tem o ZZCUPOM43177, que é da parceria com a ZZ Mall e vale nas compras de peças da Arezzo feitas lá. Quem dá o código é a ZZ Mall.",
+          "O cupom vale na Vans? Ainda não conferimos o código na sacola de Vans. Até lá, o artigo não diz qual desconto ele dá nela.",
+          "Posso usar o cupom no site da Arezzo? O código é da parceria com a ZZ Mall, e o teste foi feito no site da ZZ Mall. No site da Arezzo, não testamos.",
+          "O cupom vale em produto da Schutz em promoção? No teste da Black Friday, uma bolsa Schutz já remarcada ganhou desconto. Fora da campanha, a regra da parceria é 10% em produto sem remarcação.",
+          "O cupom vale no aplicativo da ZZ Mall? Não testamos no app. O teste foi feito no site."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1541,
+    "slug": "zz-mall-reclame-aqui-nota-reputacao",
+    "locale": "pt",
+    "category": "confianca-reputacao",
+    "reviewKind": "editorial",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "publishedAt": "28 de novembro de 2026",
+    "publishedAtISO": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "draft": false,
+    "isNew": true,
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "coupon": "ZZCUPOM43177",
+    "affiliate": "zz-mall",
+    "title": "ZZ Mall no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde",
+    "seoTitle": "ZZ Mall no Reclame Aqui: nota e reclamações",
+    "type": "Análise de Reputação",
+    "description": "A ZZ Mall tem reputação Regular no Reclame Aqui, nota 6,7 de maio a outubro de 2026. Veja o que mais gera queixa, quanto a loja resolve e o que guardar para devolução.",
+    "metaDescription": "ZZCUPOM43177 dá 10% OFF na ZZ Mall. Veja a nota no Reclame Aqui, os problemas mais citados, quanto a loja resolve e o que fazer antes de reclamar.",
+    "image": "/images/reviews/zz-mall/zz-mall-reclame-aqui-nota-reputacao-hero-pt-v1.webp",
+    "imageAlt": "Capa do artigo sobre a ZZ Mall no Reclame Aqui, com a chamada de nota e reclamações e o cupom ZZCUPOM43177",
+    "cta": {
+      "text": "Se a ZZ Mall faz sentido para a sua compra, use o botão e digite ZZCUPOM43177 no campo \"Possui voucher?\" da sacola, antes de concluir a compra.",
+      "label": "Ir para a ZZ Mall",
+      "url": "https://zzmall.com.br/?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia",
+      "sponsored": true
+    },
+    "editorialNote": "Dados do perfil público da ZZ Mall no Reclame Aqui, sem login. Somos parceiros da ZZ Mall e podemos receber comissão pelo código e pelo link.",
+    "relatedArticles": [
+      {
+        "slug": "cupom-zz-mall-como-usar"
+      },
+      {
+        "slug": "cupom-zz-mall-primeira-compra"
+      },
+      {
+        "slug": "zz-mall-e-boa"
+      },
+      {
+        "slug": "cupom-arezzo-schutz-vans-zz-mall"
+      }
+    ],
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "A ZZ Mall tem reputação Regular no Reclame Aqui, com nota 6,7 nos seis meses de maio a outubro de 2026. A loja responde quase todas as reclamações e resolve 72,6% das avaliadas, mas o estorno é o problema mais citado e a resposta leva quase 20 dias. ZZCUPOM43177 na ZZ Mall dá 10% OFF em produto sem remarcação."
+        ]
+      },
+      {
+        "heading": "A nota nos dois recortes",
+        "paragraphs": [
+          "O perfil da ZZ Mall no [Reclame Aqui](https://www.reclameaqui.com.br/empresa/outstore/) traz dois recortes recentes: os últimos 6 meses e os últimos 12. Nos dois, a reputação é Regular."
+        ],
+        "comparisonTable": {
+          "caption": "Indicadores do perfil da ZZ Mall no Reclame Aqui. Últimos 6 meses: 01/05/2026 a 31/10/2026. Últimos 12 meses: 01/11/2025 a 31/10/2026.",
+          "headers": [
+            "Indicador",
+            "Últimos 6 meses",
+            "Últimos 12 meses"
+          ],
+          "rows": [
+            [
+              "Reputação e nota",
+              "Regular, 6,7",
+              "Regular, 6,9"
+            ],
+            [
+              "Reclamações recebidas",
+              "449",
+              "1.070"
+            ],
+            [
+              "Respondidas",
+              "99,3%",
+              "99,4%"
+            ],
+            [
+              "Avaliadas pelo consumidor",
+              "183",
+              "447"
+            ],
+            [
+              "Resolvidas (entre as avaliadas)",
+              "72,6%",
+              "76,2%"
+            ],
+            [
+              "Voltariam a fazer negócio (entre as avaliadas)",
+              "56,1%",
+              "57,5%"
+            ],
+            [
+              "Nota média do consumidor",
+              "4,87",
+              "5,08"
+            ],
+            [
+              "Tempo médio de resposta",
+              "19 dias e 20 horas",
+              "17 dias e 11 horas"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Os índices de solução e de nova compra valem só para as reclamações que o consumidor avaliou, 183 no semestre e 447 em 12 meses, e não para todos os clientes da loja. A nota de reputação resume como a empresa atende o que chega ao Reclame Aqui. A nota média do consumidor é outra conta, a média das notas que quem reclamou deu ao atendimento. Nenhuma das duas mede a qualidade das peças."
+        ]
+      },
+      {
+        "heading": "Histórico: Boa e depois Regular",
+        "paragraphs": [
+          "A reputação mudou no meio do período. Ficou Boa de maio a agosto e Regular em setembro e outubro. O Reclame Aqui não explica a mudança, e este texto também não tenta explicar."
+        ]
+      },
+      {
+        "heading": "O que mais gera reclamação",
+        "paragraphs": [
+          "Na aba Geral do perfil, que reúne até três anos de registros, os três dados mais citados são estes:"
+        ],
+        "bullets": [
+          "**Categoria:** Calçados Femininos, com 34,01% das reclamações.",
+          "**Problema:** estorno do valor pago, com 17,02%.",
+          "**Produto:** bolsas, com 20,22%."
+        ]
+      },
+      {
+        "heading": "Como a loja responde",
+        "paragraphs": [
+          "No recorte de 6 meses:"
+        ],
+        "bullets": [
+          "**Respostas:** 99,3% das reclamações foram respondidas, e nenhuma estava aguardando resposta na data da leitura.",
+          "**Resolução:** 72,6% das reclamações avaliadas pelo consumidor foram resolvidas.",
+          "**Nova compra:** 56,1% dos que avaliaram disseram que voltariam a comprar.",
+          "**Tempo:** a loja levou em média 19 dias e 20 horas para responder."
+        ],
+        "postParagraphs": [
+          "O tempo de resposta é o número que mais pesa para quem precisa de uma saída antes de decidir."
+        ]
+      },
+      {
+        "heading": "Antes de comprar",
+        "paragraphs": [
+          "Pelo aviso da central de ajuda de 25/11, a troca vale só por defeito, em até 90 dias. Por desistência ou numeração errada, a devolução é em até 7 dias corridos, com reembolso ou crédito na loja. Numeração errada cai na devolução de 7 dias, por isso confirme o tamanho antes de fechar a compra.",
+          "Para saber o que mais vale na hora de pagar, como o frete e o voucher, leia [a ZZ Mall é boa?](/reviews/zz-mall-e-boa)."
+        ]
+      },
+      {
+        "heading": "Devolução e estorno: o que guardar",
+        "paragraphs": [
+          "Ao pedir devolução, guarde o número do pedido e o protocolo do atendimento. Com eles, a reclamação no Reclame Aqui ou na central sai com os dados certos.",
+          "Este texto não traz prazo de estorno. A conferência da central de ajuda sobre esse ponto ficou fora da leitura de 28/11, e o prazo publicado pela loja é o que vale."
+        ]
+      },
+      {
+        "heading": "Como reclamar",
+        "paragraphs": [
+          "Comece pela central de ajuda do site, com o número do pedido em mãos. Se o atendimento não resolver, registre a reclamação no perfil da ZZ Mall no Reclame Aqui, que mostra o histórico de respostas da loja.",
+          "Guarde o protocolo de cada contato. Ele é a prova do que foi pedido e de quando foi pedido."
+        ]
+      },
+      {
+        "heading": "Se a compra faz sentido",
+        "paragraphs": [
+          "O [cupom ZZ Mall](/cupons/zz-mall) é o ZZCUPOM43177, que dá 10% OFF em produto sem remarcação, para cliente novo e antigo. O código entra no campo \"Possui voucher?\" da sacola. O passo a passo, com a sacola e o que aparece em cada etapa, está em [como usar o ZZCUPOM43177 na ZZ Mall](/reviews/cupom-zz-mall-como-usar)."
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "A ZZ Mall é confiável no Reclame Aqui? A reputação é Regular, com nota 6,7 de 10 no recorte de 6 meses, e a loja respondeu a 99,3% das reclamações. O número mede o atendimento das reclamações; a qualidade dos produtos fica de fora.",
+          "Qual a nota da ZZ Mall no Reclame Aqui? A nota é 6,7 de 10 nos últimos 6 meses e 6,9 nos últimos 12, com reputação Regular nos dois recortes.",
+          "Quais as reclamações mais comuns da ZZ Mall? Na aba Geral, o estorno do valor pago é o problema mais citado, com 17,02%. Por categoria, lidera Calçados Femininos, com 34,01%.",
+          "Como pedir devolução na ZZ Mall? Por desistência ou numeração, a devolução é em até 7 dias corridos, com reembolso ou crédito na loja. Troca só por defeito, em até 90 dias."
+        ]
+      }
+    ],
+    "bodyDatesReason": "reclame-aqui"
   }
 ];
 
