@@ -587,3 +587,10 @@ São 44 artigos, de 20/01 a 06/11/2026, em 5 páginas ([categoria](https://cupom
 - **Viraram** as propostas NT8 a NT11, a seção da professora dentro da NT2 (NT2+) e o FAQ de presente da Gocase (GC+), na
   [[Fila-de-Pautas]] (seção 3), sem GO.
 - **Ficou de fora:** pet, sogro, cesta de Natal, panetone sem açúcar, lembrancinha e bebê (motivos na Fila).
+
+## ZZ Mall: pacote inicial (28/11/2026)
+
+- **Gatilho:** parceria aprovada pelo ZZInflu em 28/11; o Bruno pediu os artigos de como usar, primeira compra e "é boa?" (dossiê [[ZZ-Mall]], PR #1542).
+- **Autocompletar e leitura do site:** em [[zz-mall-fatos-2811]]. "É boa" e "vale a pena" não têm sugestão; "é confiável", "é original", "é da arezzo" e "reclame aqui" têm.
+- **Viraram** a ZM1, a ZM2 e a ZM3, na seção 1 da [[Fila-de-Pautas]]; a ZM4 (cupom das marcas na ZZ Mall) fica no estoque.
+- **Trava:** o % muda com a Black Friday (15% e 20% no teste de 28/11; a regra é 10% em produto sem remarcação). Redação só depois do reteste de dezembro.
