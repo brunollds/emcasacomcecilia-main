@@ -367774,7 +367774,7 @@ const reviewsChunk2: unknown[] = [
     "description": "Onde digitar o ZZCUPOM43177 na sacola da ZZ Mall, em que produto ele vale, quanto tirou no nosso teste e o que saber de frete e de troca antes de escolher o tamanho.",
     "metaDescription": "ZZCUPOM43177 dá 10% OFF na ZZ Mall em produto sem remarcação, para cliente novo e antigo. Veja onde digitar o voucher e como ficam o frete e a troca.",
     "image": "/images/reviews/zz-mall/cupom-zz-mall-como-usar-hero-pt-v1.webp",
-    "imageAlt": "Capa do guia Como usar o cupom ZZCUPOM43177 na ZZ Mall, com o código em destaque.",
+    "imageAlt": "Bolsa shoulder caramelo com corrente dourada da Arezzo e tamanco thong vinho da Arezzo, em fotos da ZZ Mall. A capa ensina como usar o cupom ZZCUPOM43177.",
     "cta": {
       "text": "Abra a loja pelo botão desta página, monte a sacola e, na sacola, digite ZZCUPOM43177 em “Possui voucher?” e clique em Aplicar. O link não aplica o código sozinho.",
       "label": "Ir para a ZZ Mall",
@@ -367947,7 +367947,7 @@ const reviewsChunk2: unknown[] = [
     "description": "Onde digitar o ZZCUPOM43177 na primeira compra da ZZ Mall, em que produto o desconto entra e o que saber de numeração e de frete. Vale também para quem já é cliente.",
     "metaDescription": "ZZCUPOM43177 dá 10% OFF em produtos sem remarcação na ZZ Mall, na primeira compra e nas seguintes. Veja onde digitar e o que saber de troca e frete.",
     "image": "/images/reviews/zz-mall/cupom-zz-mall-primeira-compra-hero-pt-v1.webp",
-    "imageAlt": "Capa do guia do cupom ZZ Mall para a primeira compra, com o cupom ZZCUPOM43177 em destaque",
+    "imageAlt": "Bolsa tiracolo caramelo com corrente dourada da Arezzo e sandália de salto fino dourada da Schutz, em fotos da ZZ Mall. A capa diz que o cupom ZZCUPOM43177 vale na primeira compra e nas seguintes.",
     "cta": {
       "text": "Abra a loja pelo botão, escolha o produto e, na sacola, abra “Possui voucher?”, digite ZZCUPOM43177 e toque em “Aplicar”.",
       "label": "Ir para a ZZ Mall",
@@ -368045,7 +368045,7 @@ const reviewsChunk2: unknown[] = [
     "description": "De quem é a ZZ Mall desde 2020, quais marcas ela vende, o que diz o Reclame Aqui e como funcionam a devolução e o frete, antes de usar o código da parceria.",
     "metaDescription": "ZZCUPOM43177 dá 10% OFF na ZZ Mall. Veja de quem é a loja, que marcas ela vende, a troca, o frete e para quem a compra faz sentido.",
     "image": "/images/reviews/zz-mall/zz-mall-e-boa-hero-pt-v1.webp",
-    "imageAlt": "Capa do guia sobre se a ZZ Mall é confiável, com a chamada sobre a origem da loja e o cupom ZZCUPOM43177",
+    "imageAlt": "Bolsa hobo grande trançada da Arezzo e tênis branco Cali da Schutz, em fotos da ZZ Mall. A capa pergunta se a loja é confiável e de quem ela é, com o cupom ZZCUPOM43177.",
     "cta": {
       "text": "Abra o site pelo botão, monte a sacola e digite ZZCUPOM43177 no campo Possui voucher? antes de concluir a compra.",
       "label": "Ir para a ZZ Mall",
@@ -368175,7 +368175,7 @@ const reviewsChunk2: unknown[] = [
     "description": "O ZZCUPOM43177 dá 10% em produto sem remarcação na ZZ Mall. Veja o que testamos na sacola com Arezzo e Schutz, onde digitar o código e o que saber da troca.",
     "metaDescription": "ZZCUPOM43177 dá 10% OFF na ZZ Mall em produto sem remarcação, para cliente novo e antigo. Veja onde digitar o código na sacola.",
     "image": "/images/reviews/zz-mall/cupom-arezzo-schutz-vans-zz-mall-hero-pt-v1.webp",
-    "imageAlt": "Capa do guia sobre o cupom Arezzo, Schutz e Vans na ZZ Mall, com o cupom ZZCUPOM43177.",
+    "imageAlt": "Bolsa animal print da Arezzo, sandália prata de tiras da Schutz e tênis Upland cinza da Vans, em fotos da ZZ Mall. A capa pergunta pelas três marcas e mostra o cupom ZZCUPOM43177.",
     "cta": {
       "text": "Abra a ZZ Mall pelo botão desta página, monte a sacola e, em “Possui voucher?”, digite ZZCUPOM43177 e clique em Aplicar antes de concluir a compra.",
       "label": "Ir para a ZZ Mall",
@@ -368324,7 +368324,7 @@ const reviewsChunk2: unknown[] = [
     "description": "A ZZ Mall tem reputação Regular no Reclame Aqui, nota 6,7 de maio a outubro de 2026. Veja o que mais gera queixa, quanto a loja resolve e o que guardar para devolução.",
     "metaDescription": "ZZCUPOM43177 dá 10% OFF em produto sem remarcação na ZZ Mall. Veja a nota no Reclame Aqui, os problemas mais citados e quanto a loja resolve.",
     "image": "/images/reviews/zz-mall/zz-mall-reclame-aqui-nota-reputacao-hero-pt-v1.webp",
-    "imageAlt": "Capa do artigo sobre a ZZ Mall no Reclame Aqui, com a chamada de nota e reclamações e o cupom ZZCUPOM43177",
+    "imageAlt": "Mule preto de salto fino e scarpin slingback amarelo da Schutz, em fotos da ZZ Mall. A capa fala da nota da loja no Reclame Aqui e mostra o cupom ZZCUPOM43177.",
     "cta": {
       "text": "Se a ZZ Mall faz sentido para a sua compra, use o botão e digite ZZCUPOM43177 no campo \"Possui voucher?\" da sacola, antes de concluir a compra.",
       "label": "Ir para a ZZ Mall",

@@ -253346,6 +253346,144 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/zz-mall/cupom-arezzo-schutz-vans-zz-mall-hero-pt-v1.webp",
+      "local_url": "/images/reviews/zz-mall/cupom-arezzo-schutz-vans-zz-mall-hero-pt-v1.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 69716,
+      "sha256": "a8a018d99140010ba9db1169fc9a2407b1c2a831eefaa353cb574a0e72858703",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "cupom-arezzo-schutz-vans-zz-mall-hero-pt-v1.webp",
+      "storage_filename": "cupom-arezzo-schutz-vans-zz-mall-hero-pt-v1.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/cupom-arezzo-schutz-vans-zz-mall.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/cupom-arezzo-schutz-vans-zz-mall.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/zz-mall/cupom-arezzo-schutz-vans-zz-mall-hero-pt-v1.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 368177,
+          "column": 15,
+          "literal": "/images/reviews/zz-mall/cupom-arezzo-schutz-vans-zz-mall-hero-pt-v1.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/a8a018d99140010ba9db1169fc9a2407b1c2a831eefaa353cb574a0e72858703/cupom-arezzo-schutz-vans-zz-mall-hero-pt-v1.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/a8a018d99140010ba9db1169fc9a2407b1c2a831eefaa353cb574a0e72858703/cupom-arezzo-schutz-vans-zz-mall-hero-pt-v1.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-28T21:09:00.960Z",
+      "verification_etag_or_digest": "a8a018d99140010ba9db1169fc9a2407b1c2a831eefaa353cb574a0e72858703",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/zz-mall/cupom-zz-mall-como-usar-hero-pt-v1.webp",
+      "local_url": "/images/reviews/zz-mall/cupom-zz-mall-como-usar-hero-pt-v1.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 47294,
+      "sha256": "fbaa8aa27ab6fd007b1bfe13e543cf2e08170b226bfdfae939b4b556c2ec9f55",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "cupom-zz-mall-como-usar-hero-pt-v1.webp",
+      "storage_filename": "cupom-zz-mall-como-usar-hero-pt-v1.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/cupom-zz-mall-como-usar.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/cupom-zz-mall-como-usar.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/zz-mall/cupom-zz-mall-como-usar-hero-pt-v1.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 367776,
+          "column": 15,
+          "literal": "/images/reviews/zz-mall/cupom-zz-mall-como-usar-hero-pt-v1.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/fbaa8aa27ab6fd007b1bfe13e543cf2e08170b226bfdfae939b4b556c2ec9f55/cupom-zz-mall-como-usar-hero-pt-v1.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/fbaa8aa27ab6fd007b1bfe13e543cf2e08170b226bfdfae939b4b556c2ec9f55/cupom-zz-mall-como-usar-hero-pt-v1.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-28T21:09:01.252Z",
+      "verification_etag_or_digest": "fbaa8aa27ab6fd007b1bfe13e543cf2e08170b226bfdfae939b4b556c2ec9f55",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/zz-mall/cupom-zz-mall-primeira-compra-hero-pt-v1.webp",
+      "local_url": "/images/reviews/zz-mall/cupom-zz-mall-primeira-compra-hero-pt-v1.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 66278,
+      "sha256": "655d4df1be77585d52a5edcbf9f515187a197725fa0ee58a709869f771cd4641",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "cupom-zz-mall-primeira-compra-hero-pt-v1.webp",
+      "storage_filename": "cupom-zz-mall-primeira-compra-hero-pt-v1.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/cupom-zz-mall-primeira-compra.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/cupom-zz-mall-primeira-compra.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/zz-mall/cupom-zz-mall-primeira-compra-hero-pt-v1.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 367949,
+          "column": 15,
+          "literal": "/images/reviews/zz-mall/cupom-zz-mall-primeira-compra-hero-pt-v1.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/655d4df1be77585d52a5edcbf9f515187a197725fa0ee58a709869f771cd4641/cupom-zz-mall-primeira-compra-hero-pt-v1.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/655d4df1be77585d52a5edcbf9f515187a197725fa0ee58a709869f771cd4641/cupom-zz-mall-primeira-compra-hero-pt-v1.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-28T21:09:01.516Z",
+      "verification_etag_or_digest": "655d4df1be77585d52a5edcbf9f515187a197725fa0ee58a709869f771cd4641",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/zz-mall/cupom-zz-mall-sacola-com-voucher.webp",
       "local_url": "/images/reviews/zz-mall/cupom-zz-mall-sacola-com-voucher.webp",
       "media_kind": "image",
@@ -253381,6 +253519,98 @@
       "uploaded_at": null,
       "verified_at": "2026-11-28T19:10:30.507Z",
       "verification_etag_or_digest": "ca8ec478a0ebce79663c8498d7a40820710b56dec9d7cf1871efdc40bfb23807",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/zz-mall/zz-mall-e-boa-hero-pt-v1.webp",
+      "local_url": "/images/reviews/zz-mall/zz-mall-e-boa-hero-pt-v1.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 51216,
+      "sha256": "77ff8e3ed70c60805767fd68ce92c365738d61bf65b2bd3563f1e3bbf6368c97",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "zz-mall-e-boa-hero-pt-v1.webp",
+      "storage_filename": "zz-mall-e-boa-hero-pt-v1.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/zz-mall-e-boa.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/zz-mall-e-boa.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/zz-mall/zz-mall-e-boa-hero-pt-v1.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 368047,
+          "column": 15,
+          "literal": "/images/reviews/zz-mall/zz-mall-e-boa-hero-pt-v1.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/77ff8e3ed70c60805767fd68ce92c365738d61bf65b2bd3563f1e3bbf6368c97/zz-mall-e-boa-hero-pt-v1.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/77ff8e3ed70c60805767fd68ce92c365738d61bf65b2bd3563f1e3bbf6368c97/zz-mall-e-boa-hero-pt-v1.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-28T21:09:01.792Z",
+      "verification_etag_or_digest": "77ff8e3ed70c60805767fd68ce92c365738d61bf65b2bd3563f1e3bbf6368c97",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/zz-mall/zz-mall-reclame-aqui-nota-reputacao-hero-pt-v1.webp",
+      "local_url": "/images/reviews/zz-mall/zz-mall-reclame-aqui-nota-reputacao-hero-pt-v1.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 33968,
+      "sha256": "bf2c049847b21595919791ba03a8a59f7bf95adbf6bda15ef2092411d802ea95",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "zz-mall-reclame-aqui-nota-reputacao-hero-pt-v1.webp",
+      "storage_filename": "zz-mall-reclame-aqui-nota-reputacao-hero-pt-v1.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/zz-mall-reclame-aqui-nota-reputacao.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/zz-mall-reclame-aqui-nota-reputacao.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/zz-mall/zz-mall-reclame-aqui-nota-reputacao-hero-pt-v1.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 368326,
+          "column": 15,
+          "literal": "/images/reviews/zz-mall/zz-mall-reclame-aqui-nota-reputacao-hero-pt-v1.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/bf2c049847b21595919791ba03a8a59f7bf95adbf6bda15ef2092411d802ea95/zz-mall-reclame-aqui-nota-reputacao-hero-pt-v1.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/bf2c049847b21595919791ba03a8a59f7bf95adbf6bda15ef2092411d802ea95/zz-mall-reclame-aqui-nota-reputacao-hero-pt-v1.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-28T21:09:02.078Z",
+      "verification_etag_or_digest": "bf2c049847b21595919791ba03a8a59f7bf95adbf6bda15ef2092411d802ea95",
       "verification_status": "verified"
     },
     {
