@@ -193,13 +193,16 @@
   "editorialNote": "أُعدّ هذا المقال من صفحات الأسعار والميزات لدى Proton وMullvad، دون اختبار عملي للخدمتين. الرابط رابط تسويق بالعمولة وقد نحصل منه على عمولة.",
   "relatedArticles": [
     {
+      "slug": "proton-vpn-vs-nordvpn-ar"
+    },
+    {
       "slug": "proton-vpn-worth-it-ar"
     },
     {
-      "slug": "proton-vpn-trust-ar"
+      "slug": "proton-unlimited-worth-it-ar"
     },
     {
-      "slug": "proton-vpn-refund-ar"
+      "slug": "proton-vpn-trust-ar"
     },
     {
       "slug": "proton-black-friday-ar"

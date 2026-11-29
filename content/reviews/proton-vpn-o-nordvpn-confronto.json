@@ -19,7 +19,7 @@
   "metaDescription": "Proton VPN o NordVPN? Confronta piano gratuito, totale anticipato, rinnovo annuale, giurisdizione e rimborso di 30 giorni prima di abbonarti.",
   "publishedAt": "27 novembre 2026",
   "publishedAtISO": "2026-11-27",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -98,7 +98,8 @@
       "postParagraphs": [
         "Sul piano da 2 anni, Basic di NordVPN costa $20.97 in più di Proton con il nostro link, ma copre 3 mesi in più. Quei mesi extra sono un vantaggio reale ed entrano nella colonna del valore al mese. Comunque, con il nostro link, VPN Plus costa meno al mese ($2.49 contro $2.99). Il piano da 1 anno di NordVPN indica $4.99 al mese con 3 mesi extra, ma non siamo riusciti a confermarne il totale, quindi non è nella tabella.",
         "Il rinnovo pesa di più. Dopo il primo periodo, Proton indica $83.88 per 12 mesi, pari a $6.99 al mese, e NordVPN $139.08 per 12 mesi, cioè $11.59 al mese. Sono $55.20 di differenza all’anno, ai prezzi indicati. Il prezzo può cambiare nel frattempo, e le due pagine già indicano il valore del rinnovo.",
-        "I $59.76 della tabella vengono dalla pagina dei partner di Proton, quella che apre il nostro pulsante: sono $24.00 in meno dei $83.76 dello stesso piano da 2 anni sulla pagina pubblica, con lo stesso rinnovo annunciato di $83.88 all'anno. Con i prezzi della pagina pubblica, il piano da 2 anni di NordVPN costerebbe meno ($80.73), e quello da 1 anno di Proton ($35.88) resterebbe il totale più basso della tabella. Altro sulle offerte della campagna in [Black Friday di Proton](/it/reviews/black-friday-proton-offerte)."
+        "I $59.76 della tabella vengono dalla pagina dei partner di Proton, quella che apre il nostro pulsante: sono $24.00 in meno dei $83.76 dello stesso piano da 2 anni sulla pagina pubblica, con lo stesso rinnovo annunciato di $83.88 all'anno. Con i prezzi della pagina pubblica, il piano da 2 anni di NordVPN costerebbe meno ($80.73), e quello da 1 anno di Proton ($35.88) resterebbe il totale più basso della tabella. Altro sulle offerte della campagna in [Black Friday di Proton](/it/reviews/black-friday-proton-offerte).",
+        "Nella lettura del 29/11/2026, il selettore delle pagine pubbliche di Proton mostrava anche i prezzi in euro con le stesse cifre di listino dei piani pubblici in dollari (ad esempio 35,88 € nel primo anno di VPN Plus e 83,88 € al rinnovo annuale); il prezzo da 2 anni della pagina partner è stato letto solo in dollari e real."
       ],
       "image": {
         "src": "/images/reviews/proton/proton-vpn-ou-nordvpn-precos-usd.webp",
@@ -235,13 +236,16 @@
   "editorialNote": "Realizzato con le pagine dei piani e di assistenza delle due aziende, senza test di velocità. Il link di Proton è di affiliazione e può generare una commissione.",
   "relatedArticles": [
     {
+      "slug": "proton-vpn-o-mullvad-it"
+    },
+    {
       "slug": "proton-vpn-conviene"
     },
     {
-      "slug": "proton-vpn-e-affidabile"
+      "slug": "proton-unlimited-conviene"
     },
     {
-      "slug": "proton-vpn-rimborso-come-disdire"
+      "slug": "proton-vpn-e-affidabile"
     },
     {
       "slug": "black-friday-proton-offerte"

@@ -19,7 +19,7 @@
   "metaDescription": "Proton VPN ou NordVPN ? Comparez offre gratuite, total payé d’avance, renouvellement, juridiction et remboursement sous 30 jours avant de vous abonner.",
   "publishedAt": "27 novembre 2026",
   "publishedAtISO": "2026-11-27",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -98,7 +98,8 @@
       "postParagraphs": [
         "Sur la formule 2 ans, Basic de NordVPN coûte 20,97 $ de plus que Proton via notre lien, mais couvre 3 mois de plus. Ces mois offerts sont un vrai avantage et entrent dans la colonne du prix par mois. Malgré cela, via notre lien, VPN Plus revient moins cher par mois (2,49 $ contre 2,99 $). La formule 1 an de NordVPN annonce 4,99 $ par mois avec 3 mois offerts, mais nous n’avons pas pu confirmer son total ; elle ne figure donc pas dans le tableau.",
         "Le renouvellement pèse plus lourd. Après la première période, Proton annonce 83,88 $ pour 12 mois, soit l’équivalent de 6,99 $ par mois, et NordVPN 139,08 $ pour 12 mois, soit 11,59 $ par mois. Cela fait 55,20 $ d’écart par an, aux prix annoncés. Le prix peut changer d’ici là, et les deux pages annoncent déjà le montant du renouvellement.",
-        "Les 59,76 $ du tableau viennent de la page partenaires de Proton, celle qu’ouvre notre bouton : cela fait 24,00 $ de moins que les 83,76 $ de la même formule 2 ans sur sa page publique, avec le même renouvellement annoncé de 83,88 $ par an. Aux prix de la page publique, la formule 2 ans de NordVPN reviendrait moins cher (80,73 $), et la formule 1 an de Proton (35,88 $) resterait le total le plus bas du tableau. Plus d’infos sur les offres de la campagne dans [Black Friday de Proton](/fr/reviews/black-friday-proton-offres)."
+        "Les 59,76 $ du tableau viennent de la page partenaires de Proton, celle qu’ouvre notre bouton : cela fait 24,00 $ de moins que les 83,76 $ de la même formule 2 ans sur sa page publique, avec le même renouvellement annoncé de 83,88 $ par an. Aux prix de la page publique, la formule 2 ans de NordVPN reviendrait moins cher (80,73 $), et la formule 1 an de Proton (35,88 $) resterait le total le plus bas du tableau. Plus d’infos sur les offres de la campagne dans [Black Friday de Proton](/fr/reviews/black-friday-proton-offres).",
+        "Lors de la lecture du 29/11/2026, le sélecteur des pages publiques de Proton affichait aussi les tarifs en euros avec les mêmes montants catalogue que les offres publiques en dollars (par exemple 35,88 € la première année de VPN Plus et 83,88 € au renouvellement annuel) ; le tarif de 2 ans de la page partenaires n'a été lu qu'en dollars et en réaux."
       ],
       "image": {
         "src": "/images/reviews/proton/proton-vpn-ou-nordvpn-precos-usd.webp",
@@ -235,13 +236,16 @@
   "editorialNote": "Rédigé à partir des pages de tarifs et d’aide des deux entreprises, sans test de vitesse. Le lien de Proton est un lien d’affiliation et peut générer une commission.",
   "relatedArticles": [
     {
+      "slug": "proton-vpn-ou-mullvad-fr"
+    },
+    {
       "slug": "proton-vpn-vaut-il-le-coup"
     },
     {
-      "slug": "proton-vpn-est-il-fiable"
+      "slug": "proton-unlimited-vaut-il-le-coup"
     },
     {
-      "slug": "proton-vpn-remboursement-resilier"
+      "slug": "proton-vpn-est-il-fiable"
     },
     {
       "slug": "black-friday-proton-offres"

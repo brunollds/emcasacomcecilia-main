@@ -19,7 +19,7 @@
   "metaDescription": "Proton VPNは安全？運営会社、監査で確認された内容、無料プランを信頼できるか、VPNでは防げないことをまとめました。",
   "publishedAt": "2026年11月17日",
   "publishedAtISO": "2026-11-17",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -120,7 +120,8 @@
       "heading": "Protonサポートへの連絡方法",
       "paragraphs": [
         "Protonのサポートは、ウェブサイトの[サポートフォーム](https://protonvpn.com/support/contact)で対応しています。ヘルプセンターによると、有料プランには優先サポートとチャットが含まれています。",
-        "請求に関する問い合わせは、サブスクリプションを持つアカウントのメールアドレスから送り、購入の証明を保管しておいてください。スマートフォンのアプリ内で申し込んだ場合は、請求したストアが解約を扱います。"
+        "請求に関する問い合わせは、サブスクリプションを持つアカウントのメールアドレスから送り、購入の証明を保管しておいてください。スマートフォンのアプリ内で申し込んだ場合は、請求したストアが解約を扱います。",
+        "Trustpilotでは、2026年11月29日に確認したprotonvpn.comのプロフィールが約1,000件のレビューで5点満点中2.0点でした。2019年7月から企業が管理する認証済みプロフィールで、利用者にレビュー投稿を案内しており、低評価レビューの98%に通常24時間以内で返信しています。この割合はプラットフォーム上の返信率を示すもので解決件数ではなく、ログなし方針の技術監査とは別に、サポートやアプリ、請求に関する不満を反映しています。"
       ]
     },
     {
@@ -165,16 +166,22 @@
     "sponsored": true
   },
   "affiliate": "proton",
-  "editorialNote": "Protonが公開しているページとレポートをもとに作成しました。当サイト自身が使っているのはProton Mailだけです。このリンクはアフィリエイトリンクで、紹介料を受け取る場合があります。",
+  "editorialNote": "Protonが公開しているページとレポート、およびTrustpilotのデータをもとに作成しました。当サイト自身が使っているのはProton Mailだけです。このリンクはアフィリエイトリンクで、紹介料を受け取る場合があります。",
   "relatedArticles": [
+    {
+      "slug": "proton-vpn-worth-it-ja"
+    },
+    {
+      "slug": "proton-vpn-or-mullvad-ja"
+    },
+    {
+      "slug": "proton-vpn-vs-nordvpn-ja"
+    },
     {
       "slug": "proton-vpn-refund-ja"
     },
     {
       "slug": "proton-black-friday-ja"
-    },
-    {
-      "slug": "proton-vpn-worth-it-ja"
     }
   ]
 }

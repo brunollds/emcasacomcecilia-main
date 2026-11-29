@@ -241,13 +241,16 @@
   "editorialNote": "Feito com as páginas de planos e de ajuda das duas empresas, sem teste de velocidade. O link da Proton é de afiliado e pode gerar comissão.",
   "relatedArticles": [
     {
+      "slug": "proton-vpn-ou-mullvad"
+    },
+    {
       "slug": "proton-vpn-vale-a-pena"
     },
     {
-      "slug": "proton-vpn-e-confiavel"
+      "slug": "proton-unlimited-vale-a-pena"
     },
     {
-      "slug": "proton-vpn-reembolso-como-cancelar"
+      "slug": "proton-vpn-e-confiavel"
     },
     {
       "slug": "black-friday-proton"

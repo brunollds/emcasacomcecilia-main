@@ -19,7 +19,7 @@
   "metaDescription": "Lohnt sich Proton VPN? Free oder Plus: Unser Link bietet 24 Monate für 59,76 $, danach 83,88 $ jährlich. Funktionen und Bedingungen vergleichen.",
   "publishedAt": "17. November 2026",
   "publishedAtISO": "2026-11-17",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -113,7 +113,8 @@
     {
       "heading": "Was VPN Plus kostet",
       "paragraphs": [
-        "Das waren die Preise auf den Seiten von Proton am 17. November 2026, mit der Währung auf US-Dollar eingestellt. Die große Zahl ist die „pro Monat“, abgebucht wird aber der ganze Zeitraum im Voraus. Der 1-Jahres-Tarif galt zum Preis der Black-Friday-Aktion."
+        "Das waren die Preise auf den Seiten von Proton am 17. November 2026, mit der Währung auf US-Dollar eingestellt. Die große Zahl ist die „pro Monat“, abgebucht wird aber der ganze Zeitraum im Voraus. Der 1-Jahres-Tarif galt zum Preis der Black-Friday-Aktion.",
+        "Bei der Abfrage am 29.11.2026 zeigte die Währungsauswahl auf Protons öffentlichen Seiten die öffentlichen Tarife auch in Euro und Schweizer Franken mit denselben Listenbeträgen wie in US-Dollar (etwa 35,88 € bzw. CHF 35.88 im ersten Jahr von VPN Plus und 83,88 € bzw. CHF 83.88 bei der jährlichen Verlängerung); der 2-Jahres-Preis der Partnerseite wurde nur in US-Dollar und Real gelesen."
       ],
       "comparisonTable": {
         "caption": "VPN Plus auf Protons Preis-, öffentlicher Angebots- und Partnerseite, in US-Dollar. Prüfen Sie Währung und Beträge an der Kasse.",
@@ -225,13 +226,19 @@
   "editorialNote": "Verfasst auf Grundlage von Protons Tarifseiten und Bedingungen, ohne eigenen Test. Der Link ist ein Affiliate-Link und kann uns eine Provision einbringen.",
   "relatedArticles": [
     {
-      "slug": "ist-proton-vpn-serioes"
+      "slug": "lohnt-sich-proton-unlimited"
+    },
+    {
+      "slug": "proton-vpn-oder-nordvpn"
+    },
+    {
+      "slug": "proton-vpn-oder-mullvad"
     },
     {
       "slug": "proton-black-friday-angebote"
     },
     {
-      "slug": "proton-vpn-kuendigen-rueckerstattung"
+      "slug": "ist-proton-vpn-serioes"
     }
   ],
   "decision": {

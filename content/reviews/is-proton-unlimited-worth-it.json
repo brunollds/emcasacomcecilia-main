@@ -19,7 +19,7 @@
   "metaDescription": "Is Proton Unlimited worth it? What it includes, why Proton won't combine two Plus plans on one account, and what the bundle costs at renewal.",
   "publishedAt": "November 27, 2026",
   "publishedAtISO": "2026-11-27",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -101,6 +101,7 @@
         ]
       },
       "postParagraphs": [
+        "In Proton's plan comparison, the Lumo Plus AI assistant is sold separately; Proton Unlimited and Duo include only the limited free access.",
         "Our own usage is small: we have used Proton Mail, on the free plan, for almost ten years."
       ]
     },
@@ -224,7 +225,7 @@
         "To share with one more person, Duo costs less per person than Unlimited at renewal.",
         "Duo and Family appear on the plans page for families. Duo serves up to 2 users, has 2 TB and costs $14.99 a month, billed at $179.88 every 12 months. Family serves up to 6 people who live together, has 3 TB and costs $23.99 a month, billed at $287.88 every 12 months.",
         "Unlimited is an individual account for 1 user. Duo makes sense for sharing the bundle with one more person: per person, it comes to $89.94 a year, below Unlimited's $119.88 at renewal and above its $77.88 in the first year (our calculation). We did not compare what each service delivers in Duo and Family against Unlimited, only the price and the space; check the page before switching.",
-        "Proton does not sell a lifetime Unlimited plan. In a post on its blog about the lifetime account, the company says the account is unavailable for purchase and only comes out in the year-end charity raffle. What is on sale is Proton Pass + SimpleLogin Lifetime, at $199, which covers Pass and SimpleLogin, not Unlimited."
+        "Proton does not sell a lifetime Unlimited plan. In a post on its blog about the lifetime account, the company says the account is unavailable for purchase and only comes out in the year-end charity raffle. When checked on November 29, 2026, Proton's support page offered the Proton Pass + SimpleLogin Lifetime bundle for a one-time payment of $199 (available in US dollars, euros or Swiss francs for individual accounts), which covers only Pass and SimpleLogin, not Unlimited."
       ]
     },
     {
@@ -269,7 +270,7 @@
       "bullets": [
         "Can I subscribe to VPN Plus and Mail Plus on the same account? No. Proton says an account cannot hold two Plus plans; to have both paid, the way is Unlimited, which includes the paid VPN with up to 10 devices.",
         "Is there a discount coupon for Proton Unlimited? There is no coupon. The discount appears directly in the plan's price, calculated on the monthly price, with the renewal amount next to it.",
-        "Is there a lifetime Proton Unlimited? Proton says it does not sell one. The lifetime account only comes out in the year-end charity raffle, and the Lifetime on sale covers only Pass and SimpleLogin.",
+        "Is there a lifetime Proton Unlimited? Proton says it does not sell one. The lifetime account only comes out in the year-end charity raffle; on the company's support page, the $199 lifetime bundle described covers only Pass and SimpleLogin.",
         "What happens to my files if I cancel? According to Proton's FAQ, canceling means downgrading in the dashboard. You keep access, but you have to delete whatever exceeds the new plan's limit; with the limit full, the account cannot receive email or upload files.",
         "How does the 30-day refund work? Under the terms, it applies to the initial purchase, once per user, and both the request and the cancellation must happen within the window; the request goes through the support form and only covers a subscription made directly with Proton."
       ]
@@ -291,6 +292,9 @@
     },
     {
       "slug": "proton-black-friday"
+    },
+    {
+      "slug": "proton-vpn-vs-nordvpn"
     },
     {
       "slug": "proton-vpn-refund-how-to-cancel"

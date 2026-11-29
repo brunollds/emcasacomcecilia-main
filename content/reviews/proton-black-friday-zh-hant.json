@@ -244,13 +244,19 @@
   "editorialNote": "本文依據 Proton 的價格頁面與條款撰寫。我們沒有自己的優惠碼。這個連結是聯盟連結，可能為我們帶來佣金。",
   "relatedArticles": [
     {
+      "slug": "proton-unlimited-worth-it-zh-hant"
+    },
+    {
+      "slug": "proton-vpn-worth-it-zh-hant"
+    },
+    {
+      "slug": "proton-vpn-vs-nordvpn-zh-hant"
+    },
+    {
       "slug": "proton-vpn-trust-zh-hant"
     },
     {
       "slug": "proton-vpn-refund-zh-hant"
-    },
-    {
-      "slug": "proton-vpn-worth-it-zh-hant"
     }
   ],
   "decision": {

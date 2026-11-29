@@ -19,7 +19,7 @@
   "metaDescription": "¿Vale la pena Proton VPN? Gratis o Plus: nuestro enlace ofrece 24 meses por $59.76; después, $83.88 al año. Compara funciones y condiciones.",
   "publishedAt": "17 de noviembre de 2026",
   "publishedAtISO": "2026-11-17",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -113,7 +113,8 @@
     {
       "heading": "Cuánto cuesta VPN Plus",
       "paragraphs": [
-        "Estos eran los precios de las páginas de Proton el 17 de noviembre de 2026, con la moneda en dólares estadounidenses. La cifra destacada es la \"por mes\", pero el cobro es por todo el periodo, por adelantado. El plan de 1 año estaba al precio de la campaña de Black Friday."
+        "Estos eran los precios de las páginas de Proton el 17 de noviembre de 2026, con la moneda en dólares estadounidenses. La cifra destacada es la \"por mes\", pero el cobro es por todo el periodo, por adelantado. El plan de 1 año estaba al precio de la campaña de Black Friday.",
+        "En la lectura del 29/11/2026, el selector de las páginas públicas de Proton también mostraba precios en euros con las mismas cifras de tabla que los planes públicos en dólares (por ejemplo, 35,88 € en el primer año de VPN Plus y 83,88 € en su renovación anual); el precio de 2 años de la página de socios solo se leyó en dólares y reales."
       ],
       "comparisonTable": {
         "caption": "VPN Plus en las páginas de precios, ofertas públicas y socios de Proton, en dólares estadounidenses. Confirma moneda e importes al pagar.",
@@ -225,13 +226,19 @@
   "editorialNote": "Escrito a partir de las páginas de planes y los términos de Proton, sin prueba práctica. El enlace es de afiliado y puede generar una comisión.",
   "relatedArticles": [
     {
-      "slug": "proton-vpn-es-confiable"
+      "slug": "proton-unlimited-vale-la-pena"
+    },
+    {
+      "slug": "proton-vpn-o-nordvpn"
+    },
+    {
+      "slug": "proton-vpn-o-mullvad"
     },
     {
       "slug": "black-friday-proton-ofertas"
     },
     {
-      "slug": "proton-vpn-reembolso-cancelar-suscripcion"
+      "slug": "proton-vpn-es-confiable"
     }
   ],
   "decision": {

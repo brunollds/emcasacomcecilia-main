@@ -244,13 +244,19 @@
   "editorialNote": "Protonの料金ページと利用規約をもとに作成しました。当サイト独自のクーポンはありません。このリンクはアフィリエイトリンクで、紹介料を受け取る場合があります。",
   "relatedArticles": [
     {
+      "slug": "proton-unlimited-worth-it-ja"
+    },
+    {
+      "slug": "proton-vpn-worth-it-ja"
+    },
+    {
+      "slug": "proton-vpn-vs-nordvpn-ja"
+    },
+    {
       "slug": "proton-vpn-trust-ja"
     },
     {
       "slug": "proton-vpn-refund-ja"
-    },
-    {
-      "slug": "proton-vpn-worth-it-ja"
     }
   ],
   "decision": {

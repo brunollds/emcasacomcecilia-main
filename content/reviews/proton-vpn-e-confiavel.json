@@ -174,13 +174,19 @@
   "editorialNote": "Feito com as páginas e os relatórios publicados pela Proton e os dados do Reclame Aqui. Nosso uso próprio é só do Proton Mail. O link é de afiliado e pode gerar comissão.",
   "relatedArticles": [
     {
+      "slug": "proton-vpn-vale-a-pena"
+    },
+    {
+      "slug": "proton-vpn-ou-mullvad"
+    },
+    {
+      "slug": "proton-vpn-ou-nordvpn"
+    },
+    {
       "slug": "proton-vpn-reembolso-como-cancelar"
     },
     {
       "slug": "black-friday-proton"
-    },
-    {
-      "slug": "proton-vpn-vale-a-pena"
     }
   ]
 }

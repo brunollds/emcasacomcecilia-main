@@ -193,13 +193,16 @@
   "editorialNote": "Based on Proton's and Mullvad's pricing and feature pages, with no hands-on test of either VPN. The link is an affiliate link and may earn a commission.",
   "relatedArticles": [
     {
+      "slug": "proton-vpn-vs-nordvpn"
+    },
+    {
       "slug": "is-proton-vpn-worth-it"
     },
     {
-      "slug": "is-proton-vpn-safe"
+      "slug": "is-proton-unlimited-worth-it"
     },
     {
-      "slug": "proton-vpn-refund-how-to-cancel"
+      "slug": "is-proton-vpn-safe"
     },
     {
       "slug": "proton-black-friday"

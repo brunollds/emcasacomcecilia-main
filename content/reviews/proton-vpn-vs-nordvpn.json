@@ -235,13 +235,16 @@
   "editorialNote": "Made from both companies’ plan and help pages, with no speed test. Proton’s link is an affiliate link and may earn a commission.",
   "relatedArticles": [
     {
+      "slug": "proton-vpn-or-mullvad"
+    },
+    {
       "slug": "is-proton-vpn-worth-it"
     },
     {
-      "slug": "is-proton-vpn-safe"
+      "slug": "is-proton-unlimited-worth-it"
     },
     {
-      "slug": "proton-vpn-refund-how-to-cancel"
+      "slug": "is-proton-vpn-safe"
     },
     {
       "slug": "proton-black-friday"

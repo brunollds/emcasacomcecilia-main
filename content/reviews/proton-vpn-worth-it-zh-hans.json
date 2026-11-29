@@ -225,13 +225,19 @@
   "editorialNote": "本文依据 Proton 的套餐页面与条款撰写，没有实际测试。这个链接是联盟链接，可能为我们带来佣金。",
   "relatedArticles": [
     {
-      "slug": "proton-vpn-trust-zh-hans"
+      "slug": "proton-unlimited-worth-it-zh-hans"
+    },
+    {
+      "slug": "proton-vpn-vs-nordvpn-zh-hans"
+    },
+    {
+      "slug": "proton-vpn-or-mullvad-zh-hans"
     },
     {
       "slug": "proton-black-friday-zh-hans"
     },
     {
-      "slug": "proton-vpn-refund-zh-hans"
+      "slug": "proton-vpn-trust-zh-hans"
     }
   ],
   "decision": {
