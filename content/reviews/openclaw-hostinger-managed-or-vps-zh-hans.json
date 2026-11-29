@@ -30,11 +30,11 @@
       "initials": "BL"
     }
   ],
-  "description": "Hostinger 上的 OpenClaw：托管版首期更便宜，VPS 则有 root 权限和 Docker。看看各自适合谁。",
-  "metaDescription": "OpenClaw 在 Hostinger 选托管还是 VPS：AI 额度、Telegram 和 WhatsApp，以及谁来维护服务器。",
+  "description": "Hostinger 上的 OpenClaw：用 SONAR20 时 VPS 前 24 个月更便宜，托管版续费更便宜。看看各自适合谁。",
+  "metaDescription": "SONAR20 在 Hostinger VPS 享 20% 折扣。OpenClaw 选托管还是 VPS：AI 额度、Telegram 和 WhatsApp，以及谁来维护服务器。",
   "publishedAt": "2026年10月21日",
   "publishedAtISO": "2026-10-21",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -46,7 +46,7 @@
     {
       "heading": "快速回答",
       "paragraphs": [
-        "不想花时间管服务器、想让助理直接运行，就选托管；想要 root 权限，或想在同一台机器上运行其他程序，就选 VPS。两种方式都可以使用 [Hostinger](/zh-hans/coupons/hostinger) 的 AI 额度或你自己的 API 密钥。SONAR20 对两者的新购都减 20%，续费不适用，关键在于你愿意承担的维护。"
+        "不想花时间管服务器、想让助理直接运行，就选托管；想在同一台服务器上安装其他程序并自己管理配置，就选 VPS（托管版也有通过 SSH 和网页控制台的 root）。在我们的测试中，SONAR20 在 VPS 享 20% 折扣，在托管版被拒绝。在巴西购物车里，用 SONAR20 的 VPS 前 24 个月更便宜，托管版续费更便宜。关键在于你愿意承担的维护。"
       ]
     },
     {
@@ -63,7 +63,7 @@
     {
       "heading": "托管还是 VPS：对比表",
       "paragraphs": [
-        "托管版是“AI 自动化应用”套餐，与 Hermes Agent、Paperclip 是同一套餐，价格也相同，首期比 VPS 便宜。"
+        "托管版是 Hostinger 的托管应用套餐（APP 1 到 APP 4），与 Hermes Agent、Paperclip、n8n 是同一套餐，价格也相同。每个套餐一个应用，内存最多 10 GB。"
       ],
       "image": {
         "src": "/images/reviews/hostinger/openclaw-hostinger-gerenciado-ou-vps-quem-cuida-pt.webp",
@@ -89,8 +89,8 @@
           ],
           [
             "root 访问",
-            "没有",
-            "有"
+            "通过网页控制台和 SSH",
+            "完整"
           ],
           [
             "谁负责更新",
@@ -161,20 +161,20 @@
       ],
       "bullets": [
         "你想让助理直接运行，不想安装或配置服务器；",
-        "你希望 Hostinger 负责更新、备份和安全；",
+        "你希望 Hostinger 负责更新和安全（托管版的备份在帮助中心显示为“即将推出”）；",
         "你不知道 root 或 Docker 是什么；",
-        "你想用 OpenClaw，或想在同一套餐里改用 Hermes Agent 或 Paperclip。"
+        "你想用 OpenClaw、Hermes Agent、Paperclip 或 n8n 其中一个，每个套餐一个应用。"
       ],
       "postParagraphs": [
-        "**如果符合以下情况，选 VPS：** 你需要 root 权限，并想在同一台服务器上运行网站或 n8n 等其他程序；你熟悉服务器，或想学习，并愿意自己维护系统的更新和安全；或者你需要更多内存和硬盘。KVM 套餐提供 4 GB 到 32 GB 的内存。",
-        "**拿不定主意，就从托管开始。** 它首期花费更少，也不需要服务器知识。"
+        "**如果符合以下情况，选 VPS：** 你需要完整 root 权限，并想在同一台服务器上运行网站或 n8n 等其他程序；你熟悉服务器，或想学习，并愿意自己维护系统的更新和安全；或者你需要更多内存和硬盘。KVM 套餐提供 4 GB 到 32 GB 的内存。",
+        "**拿不定主意，就从托管开始。** 它不需要服务器知识，续费也更便宜；VPS 只有在用 SONAR20 的前 24 个月更便宜。"
       ],
-      "emphasis": "从对比表来看，想让 OpenClaw 运行又不想管服务器的人，答案是托管，因为更新和安全由 Hostinger 负责，而 VPS 这两件事都要自己来。"
+      "emphasis": "从对比表来看，想让 OpenClaw 运行又不想管服务器的人，答案是托管：用 SONAR20 时 VPS（KVM 1）前 24 个月更便宜，但托管版续费更便宜，而且更新和安全由 Hostinger 负责，VPS 这两件事都要自己来。"
     },
     {
       "heading": "优惠码 SONAR20",
       "paragraphs": [
-        "在购物车输入 **SONAR20**：符合条件的新购首期享 20% 折扣，已有账户的新购同样适用。12、24、48 个月的周期适用 20%；1 个月的套餐是否接受，取决于套餐本身，付款前请在购物车确认“Coupon applied”那一行。域名注册及续费不适用；续费按标价收费。条件请看 [SONAR20 使用说明](/zh-hans/reviews/hostinger-referral-code-zh-hans) 与 [Hostinger 优惠码页面](/zh-hans/coupons/hostinger)。"
+        "在购物车输入 **SONAR20**：符合条件的新购首期享 20% 折扣，已有账户的新购同样适用。12、24、48 个月的周期适用 20%；1 个月的套餐是否接受，取决于套餐本身，付款前请在购物车确认“Coupon applied”那一行。域名注册及续费不适用；续费按标价收费。在托管版，我们的测试（巴西购物车、APP 1、24 个月）中，这个代码显示无效。条件请看 [SONAR20 使用说明](/zh-hans/reviews/hostinger-referral-code-zh-hans) 与 [Hostinger 优惠码页面](/zh-hans/coupons/hostinger)。"
       ],
       "postParagraphs": [
         "Hostinger 正在进行黑五活动，价格会变动。请看[Hostinger 黑五](/zh-hans/reviews/hostinger-black-friday-zh-hans)，付款前在购物车确认金额。"
@@ -184,9 +184,10 @@
       "heading": "常见问题",
       "bullets": [
         "Hostinger 的优惠码是什么？Hostinger 优惠码是 SONAR20，符合条件的新购首期享 20% 折扣：在购物车的“Have a coupon code?”栏输入代码，付款前确认“Coupon applied”那一行。续费按标价收费，没有折扣。",
-        "OpenClaw 的托管套餐值得买吗？对于不想管理服务器的人来说值得：首期比 VPS 便宜，续费价格相同。需要 root 权限并想在服务器上运行其他程序的人，更适合 VPS。",
+        "OpenClaw 的托管套餐值得买吗？对于不想管理服务器的人来说值得：续费比 VPS 便宜，不过用 SONAR20 的 VPS 前 24 个月更便宜。需要完整 root 权限并想在服务器上运行其他程序的人，更适合 VPS。这个价格比较是巴西购物车的结果。",
         "需要 OpenAI 或 Anthropic 账户吗？不需要。两种方式都可以使用 Hostinger 的 AI 额度。只有想用自己的 API 密钥时，才需要该服务商的账户。",
-        "托管套餐能用于 Hermes Agent 或 Paperclip 吗？可以。三者都在“AI 自动化应用”这同一套餐中，价格也相同。Paperclip 的页面没有列出 AI 额度，所以请自备密钥。",
+        "SONAR20 在托管版能用吗？在我们的测试中不行：巴西购物车里 APP 1、24 个月，代码显示无效。在 VPS 则享有 20% 折扣。",
+        "托管套餐能用于 Hermes Agent 或 Paperclip 吗？可以。OpenClaw、这两者和 n8n 使用相同的托管套餐，价格也相同，每个套餐一个应用。Paperclip 的页面没有列出 AI 额度，所以请自备密钥。",
         "已有客户也能用 SONAR20 吗？同一账户符合条件的新购可以适用，但当前服务的续费不适用。首个合同期间享 20% 折扣，域名注册也除外。请确认购物车总额。"
       ]
     }
@@ -215,12 +216,12 @@
   ],
   "decision": {
     "takeIf": [
-      "如果你想让助理直接运行、不想安装或配置服务器，并希望 Hostinger 负责更新、备份和安全，就选托管。",
-      "如果你想要 root 权限，并在同一台服务器上运行网站或 n8n 等其他程序，就选 VPS。"
+      "如果你想让助理直接运行、不想安装或配置服务器，并希望 Hostinger 负责更新和安全，就选托管。托管版的备份在帮助中心显示为“即将推出”。",
+      "如果你想要完整 root 权限，并在同一台服务器上运行网站或 n8n 等其他程序，就选 VPS。"
     ],
     "skipIf": [
       "如果你不知道 root 或 Docker 是什么，就别选 VPS：更新和保护系统都要由你来做。",
-      "如果你需要 root 权限，或更多内存和硬盘，就别选托管。",
+      "如果你需要在同一台服务器上运行多个程序，或更多内存和硬盘，就别选托管：托管版每个套餐一个应用，内存最多 10 GB。",
       "如果要让彼此不信任的用户共用同一个助理，两者都别选：他们不该共享同一网关。"
     ]
   }

@@ -30,11 +30,11 @@
       "initials": "BL"
     }
   ],
-  "description": "OpenClaw non pubblica una RAM minima generale. Guarda cosa chiede ogni scenario e quale piano KVM di Hostinger ci sta.",
+  "description": "OpenClaw non pubblica una RAM minima generale. Guarda cosa dice la documentazione per ogni scenario, con il modello IA presso il fornitore o in locale, e i piani KVM di Hostinger.",
   "metaDescription": "Miglior VPS per OpenClaw senza RAM minima ufficiale: il KVM per ogni scenario, con modello nel cloud o in locale.",
   "publishedAt": "21 ottobre 2026",
   "publishedAtISO": "2026-10-21",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/hostinger/melhor-vps-para-openclaw-capa-it-v2.webp",
@@ -45,7 +45,7 @@
     {
       "heading": "Risposta rapida",
       "paragraphs": [
-        "Con il modello IA presso il fornitore (chiave API o crediti IA di Hostinger), il KVM 1 (4 GB) è il punto di partenza. Con un modello locale la ricetta più piccola chiede 8 GiB, e il KVM 4 (16 GB) è il primo con margine. Il codice SONAR20 dà il 20% su un VPS nuovo, non sul rinnovo."
+        "Con il modello IA presso il fornitore (chiave API o crediti IA di Hostinger), il KVM 1 (4 GB) è il punto di partenza. Con un modello locale la memoria dipende dal modello e dal contesto, e la documentazione non indica un piano. Il codice SONAR20 dà il 20% su un VPS nuovo, non sul rinnovo."
       ]
     },
     {
@@ -56,12 +56,12 @@
       ],
       "bullets": [
         "**Versione di Node.** La versione stabile di OpenClaw richiede Node 24.22.1 o più recente sulla linea 24, oppure Node 26.12.1 o più recente; Node 25 non è supportato. Node è il programma che esegue OpenClaw, e l'installazione con npm richiede quella versione. La pagina consiglia Node 26. Se Node non è installato, l'installer ufficiale porta la versione (Node 26 su macOS e Node 24 LTS su Linux).",
-        "**Modello locale.** Per la ricetta più piccola offerta dalla documentazione stessa, il minimo è 8 GiB di memoria dell'host, con contesto da 64K. La pagina dice che questi minimi \"non garantiscono che il modello ci stia né che giri veloce\".",
+        "**Modello locale.** La pagina di llama.cpp indica 8 GiB di memoria dell'host come minimo per far girare Qwen3.5 4B (Q4_K_M) con contesto da 64K e dice che questi minimi \"non garantiscono che il modello ci stia né che giri veloce\". Quella dei modelli locali dice che la memoria dipende dal modello, dal contesto, dal programma che fa girare il modello e da cos'altro c'è sul server.",
         "**VPS di Hostinger.** Hostinger installa OpenClaw sul VPS con Docker, un programma che esegue ogni applicazione isolata in un container. Il VPS è un server virtuale in affitto; con l'accesso root, ne hai il controllo totale."
       ],
       "postParagraphs": [
         "Non indica alcun valore di RAM, processore (vCPU) o disco per OpenClaw senza modello locale, né un minimo di server per lo scenario con chiave API o crediti.",
-        "Un dettaglio di conto: 8 GiB equivalgono a circa 8,6 GB. Il KVM 2 è pubblicizzato con 8 GB, cioè circa 7,5 GiB, un po' sotto il minimo, e questo senza contare la memoria occupata da sistema e Docker. La documentazione non dice se questa differenza di unità conti per il minimo."
+        "Il minimo vale per quel modello, in quel programma e con quel contesto. Con un altro modello, con Ollama o con un altro contesto il conto cambia, e la documentazione non dà un valore per quei casi."
       ]
     },
     {
@@ -82,14 +82,14 @@
             "Nessun valore ufficiale. Il KVM 1 è il punto di partenza."
           ],
           [
-            "Modello locale, la ricetta ufficiale più piccola",
+            "Modello locale, Qwen3.5 4B (Q4_K_M) in llama.cpp",
             "Minimo di 8 GiB di memoria dell'host, con contesto da 64K. Non garantisce che ci stia né la velocità.",
-            "Il KVM 1 (4 GB) è sotto il minimo. Il KVM 2 (8 GB) è al limite. Il KVM 4 (16 GB) è il primo con margine."
+            "Vale solo per quel modello, in quel programma e con quel contesto. Non indica un piano."
           ],
           [
-            "Modello locale, ricette più grandi",
-            "La pagina dice che chiedono più memoria, senza un valore.",
-            "Nessun conto ufficiale. Scegli in base alla dimensione del modello che vuoi far girare."
+            "Modello locale, altri modelli od Ollama",
+            "La memoria dipende dal modello, dal contesto, dal programma e da cos'altro gira sul server, senza un valore.",
+            "Nessun conto ufficiale. Scegli in base alla memoria che chiede il modello, con margine per il sistema."
           ]
         ]
       },
@@ -104,8 +104,8 @@
         "Il piano giusto segue dove gira il modello. KVM è il nome dei server virtuali di Hostinger, e la tabella ne riporta quattro. Leggi ogni piano alla luce della documentazione; è un'interpretazione, non una misurazione:"
       ],
       "image": {
-        "src": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-pt.webp",
-        "alt": "Schema con tre righe: modello fuori dal server (chiave API o crediti) porta al KVM 1; piccolo modello locale porta al KVM 2, al limite, o al KVM 4; modello locale con più contesto o altri programmi porta al KVM 4 o al KVM 8",
+        "src": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-it.webp",
+        "alt": "Schema con due righe: modello presso il fornitore (chiave API o crediti) porta al KVM 1 per cominciare; modello locale porta al piano con la memoria che chiede il modello, con margine",
         "caption": "Secondo la documentazione di OpenClaw; senza misurazione delle prestazioni."
       },
       "comparisonTable": {
@@ -143,13 +143,29 @@
         ]
       },
       "bullets": [
-        "**KVM 1 (4 GB).** Punto di partenza per lo scenario con chiave API o crediti. Per un modello locale, è sotto il minimo di 8 GiB della ricetta più piccola.",
-        "**KVM 2 (8 GB).** Con chiave API, c'è ampio margine. Con un modello locale, è al limite del minimo, senza margine per il sistema.",
-        "**KVM 4 (16 GB).** È il primo piano con margine sopra il minimo di 8 GiB della ricetta locale più piccola. La documentazione non dice quanto renda con un modello locale.",
-        "**KVM 8 (32 GB).** Ha senso solo con un modello locale più grande. La documentazione non dice quanta memoria richieda ogni ricetta grande."
+        "**KVM 1 (4 GB).** Punto di partenza per lo scenario con chiave API o crediti. Per un modello locale resta poca memoria.",
+        "**KVM 2 (8 GB).** Con chiave API, c'è ampio margine, anche per altri programmi sullo stesso server.",
+        "**KVM 4 (16 GB).** Più memoria per un modello locale. La documentazione non dice quanto renda con un modello locale.",
+        "**KVM 8 (32 GB).** Il piano con più memoria. Con un modello locale il criterio è lo stesso: la memoria che chiede il modello, con margine, che la documentazione non fissa."
       ],
       "postParagraphs": [
         "SONAR20: 20% sul primo periodo di un nuovo acquisto idoneo, anche con account esistente. Registrazione di dominio e rinnovo sono esclusi; controlla il piano nel carrello. [Vedi come usare il coupon SONAR20](/it/reviews/coupon-hostinger-codice-invito) e [vedi la campagna](/it/reviews/black-friday-hostinger-offerte)."
+      ]
+    },
+    {
+      "heading": "Ollama sul VPS, senza scheda video",
+      "paragraphs": [
+        "Ollama è il programma che fa girare il modello di IA sul server stesso, e il carrello del VPS di Hostinger ha un modello pronto con Ollama. I piani KVM non hanno scheda video (GPU): il modello gira sul processore e sulla memoria del server, e il comando `ollama ps` lo mostra come «100% CPU». OpenClaw e Hermes Agent usano questo modello locale così:"
+      ],
+      "bullets": [
+        "**Memoria:** la documentazione di Ollama dice che un contesto più grande richiede più memoria e che le richieste simultanee sommano il contesto. Non offre una tabella di memoria per dimensione del modello.",
+        "**Contesto:** senza GPU, Ollama parte con 4 mila token, pochi per un assistente. La pagina di Ollama per OpenClaw raccomanda almeno 64 mila token con un modello locale; per i modelli locali di Ollama, OpenClaw usa un tetto di 32.768 token di contesto.",
+        "**OpenClaw:** si collega a Ollama con l'indirizzo nativo, `http://host:11434`, senza `/v1`.",
+        "**Hermes Agent:** entra come endpoint personalizzato, con l'indirizzo compatibile con OpenAI, `http://127.0.0.1:11434/v1`. La documentazione di Hermes avvisa che un modello locale può impiegare minuti per iniziare a rispondere quando il contesto è grande."
+      ],
+      "postParagraphs": [
+        "Nessuna delle documentazioni misura la velocità senza GPU, e noi non l'abbiamo testata. Senza scheda video, ogni risposta dipende dal processore, e un assistente con contesto lungo diventa lento. Per risposte rapide, il modello presso il fornitore (chiave API o crediti) resta la strada. Il modello locale serve per la privacy o per provare, su un piano con memoria in abbondanza per il modello scelto: la documentazione di OpenClaw dice che la memoria dipende dal modello, dal contesto, dal programma che fa girare il modello e da cos'altro c'è sul server.",
+        "Sul piano gestito, il centro assistenza di Hostinger dice che si può far girare Ollama, ma non lo raccomanda."
       ]
     },
     {
@@ -170,13 +186,13 @@
             "Hostinger installa e mantiene l'assistente"
           ],
           [
-            "Vuoi accesso root e altri programmi sullo stesso server, come un sito o n8n",
+            "Vuoi installare altri programmi sullo stesso server, come un sito o n8n, e curare la configurazione",
             "VPS",
             "Hai il controllo totale. Aggiornamenti e sicurezza del server restano a te"
           ],
           [
             "Vuoi far girare il modello IA sul server, senza una chiave di fornitore",
-            "VPS con piano più grande, o computer di casa con memoria abbondante",
+            "VPS con la memoria che chiede il modello, con margine, o computer di casa con memoria abbondante",
             "La memoria decide tutto. Vedi il conto della RAM del modello locale in questo articolo"
           ],
           [
@@ -218,11 +234,11 @@
       ],
       "bullets": [
         "Modello nel cloud, tramite la chiave API o i crediti IA di Hostinger: KVM 1, con 4 GB, come punto di partenza.",
-        "Modello locale: KVM 4, con 16 GB, il primo piano con margine sopra il minimo di 8 GiB della ricetta locale più piccola; il risultato dipende dal modello e dal contesto. Il KVM 8, con 32 GB, ha senso solo con un modello locale più grande.",
+        "Modello locale: il piano con memoria in più per il modello scelto; memoria e resa dipendono dal modello, dal contesto e dal programma che fa girare il modello.",
         "Se non vuoi occuparti di un server: il gestito, in cui Hostinger installa e aggiorna l'assistente.",
         "Per provare senza pagare: Oracle Always Free, sapendo che Oracle può recuperare un'istanza inattiva."
       ],
-      "emphasis": "Dalla tabella, per chi fa girare il modello IA presso il fornitore, la scelta è il KVM 1, con 4 GB; per un modello locale è il KVM 4, con 16 GB, perché è il primo piano con margine sopra il minimo di 8 GiB della ricetta locale più piccola."
+      "emphasis": "Dalla tabella, per chi fa girare il modello IA presso il fornitore, la scelta è il KVM 1, con 4 GB; con un modello locale, il piano dipende dalla memoria che chiede il modello, che la documentazione non fissa."
     },
     {
       "heading": "Coupon SONAR20",
@@ -235,8 +251,8 @@
       "heading": "Domande frequenti",
       "bullets": [
         "Qual è il coupon di Hostinger? Il coupon di Hostinger è SONAR20, con il 20% di sconto sul primo periodo di un nuovo acquisto idoneo: inserisci il codice nel campo «Have a coupon code?» del carrello e controlla la riga «Coupon applied» prima di pagare. Il rinnovo si paga al prezzo di listino, senza sconto.",
-        "Qual è il server minimo per OpenClaw? La documentazione ufficiale non pubblica minimi di RAM, CPU o disco; nella versione stabile richiede Node 24.22.1 o più recente (oppure 26.12.1). Con chiave API o crediti, il KVM 1 è il punto di partenza. Con modello locale, il minimo di 8 GiB vale solo per la ricetta più piccola, e il KVM 4 è il primo con margine per quella.",
-        "Si può usare senza chiave API? Sì, con un modello locale, ma allora la memoria diventa il problema: la documentazione indica 8 GiB come minimo per la ricetta locale più piccola, con contesto da 64K, e avverte che non garantisce né che il modello ci stia, né che giri bene. Con i crediti di Hostinger non ti serve un account presso un fornitore di IA, ma paghi in base all'uso.",
+        "Qual è il server minimo per OpenClaw? La documentazione ufficiale non pubblica minimi di RAM, CPU o disco; nella versione stabile richiede Node 24.22.1 o più recente (oppure 26.12.1). Con chiave API o crediti, il KVM 1 è il punto di partenza. Con un modello locale, la documentazione indica 8 GiB come minimo solo per Qwen3.5 4B in llama.cpp, con contesto da 64K, e non indica un piano.",
+        "Si può usare senza chiave API? Sì, con un modello locale, ma allora la memoria diventa il problema: la documentazione indica 8 GiB come minimo per Qwen3.5 4B in llama.cpp, con contesto da 64K, e avverte che non garantisce né che il modello ci stia, né che giri bene. Con i crediti di Hostinger non ti serve un account presso un fornitore di IA, ma paghi in base all'uso.",
         "Oracle è davvero gratis? Può esserlo, nei limiti dell'Always Free e secondo la disponibilità della regione. Oracle può recuperare un'istanza inattiva in base ai criteri di utilizzo di CPU, rete e, sulle A1, memoria che pubblica. Vedi le risorse e le condizioni qui sopra.",
         "Mac mini o VPS? Dipende dal fatto che il computer possa restare acceso 24 ore. Se può, farlo girare a casa toglie il canone del server; se non può, scegli VPS o gestito.",
         "SONAR20 vale per chi è già cliente di Hostinger? Sì, sugli acquisti nuovi: chi ha già un account e sottoscrive un piano o un prodotto nuovo ottiene comunque il 20%, salvo la registrazione di dominio. Il rinnovo di un piano che hai già si paga al prezzo di listino, senza sconto."
@@ -269,12 +285,12 @@
   "decision": {
     "takeIf": [
       "il modello IA resta presso il fornitore, tramite la chiave API o i crediti IA di Hostinger: il KVM 1, con 4 GB, basta.",
-      "farai girare un modello locale: il KVM 4, con 16 GB, è il primo piano con margine sopra il minimo di 8 GiB della ricetta locale più piccola."
+      "farai girare un modello locale e scegli il piano in base alla memoria che chiede il modello, con margine per il sistema."
     ],
     "skipIf": [
-      "farai girare un modello locale e pensi al KVM 1: 4 GB è sotto il minimo di 8 GiB della ricetta locale più piccola.",
+      "farai girare un modello locale e ti aspetti un piano indicato dalla documentazione: non ne indica nessuno.",
       "non vuoi occuparti di un server: guarda il gestito, in cui Hostinger installa e aggiorna l'assistente.",
-      "non userai un modello locale più grande, perché il KVM 8 ha senso solo con uno."
+      "pensi al KVM 8 per un modello locale senza sapere quanta memoria chiede il modello."
     ]
   }
 }

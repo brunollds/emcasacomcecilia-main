@@ -8,9 +8,9 @@ category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Comparativo"
 anexo_tipo: "Anexo-Moda"
-status: "pauta-aprovada"
-responsavel: "Claude"
-proxima_acao: "redacao (Job 2): GO do Bruno em 28/11; reler preços das duas lojas fora da Black Friday e abrir as tabelas de medidas no dia"
+status: "pronto-em-pr"
+responsavel: "Antigravity"
+proxima_acao: "merge do PR, deploy e link recíproco pós-campanha em toda-up-ou-lupo-sutia-adesivo"
 bloqueado_por: null
 score_autoridade: 55
 score_conversao: 60
@@ -61,7 +61,7 @@ A loja oficial (`lupo.com.br`) vende como "Sutiã Curve Sem Costura" três model
 | Referência | O que a ficha diz | Bojo | Costas | Preço da página |
 |---|---|---|---|---|
 | 41318 | "Tecnologia Seamless", fio trilobal acetinado em jacquard croco, malha dupla, "alças elásticas mais largas" | "Sem aro e com bojo removível" | "Costas regata com fecho e regulador" | R$ 184,90 |
-| 41378 | Seamless, fio trilobal, pontos canelados e malha dupla | "Sem aro e sem bojo" | Costas regata (etiqueta da loja) | R$ 175,90 |
+| 41378 | Seamless, fio trilobal, pontos canelados e malha dupla | "Sem aro e sem bojo" | "Fecho e regulador nas costas" (confirmado na ficha em 29/11; corrigindo etiqueta conflitante) | R$ 175,90 |
 | 41388 | Seamless, fio trilobal, "pontos rendados em toda a peça" | "Sem aro e sem bojo" | "Fecho e regulador nas costas" | R$ 159,90 |
 
 - **Tamanhos:** P (36 a 38), M (40 a 42), G (44 a 46), GG (48 a 50) e XG (52 a 54). Nem toda cor tem todos.
@@ -159,3 +159,20 @@ Em `content/campanhas/` há dois banners da Toda Up: `toda-up-black-november-202
 ## 11. Decisão do Bruno (28/11/2026)
 
 "Aprovo TU25, pode elaborar, vamos mandar TU24 e TU25 juntos para elaborar." A TU24 é o plano de ampliação do capítulo das calcinhas, no fim de [[skinup-ou-cotton-up-toda-up]].
+
+---
+
+## 12. Execução e leituras de 29/11/2026
+
+- **Composição e preços dos Curve (`29/11`):** `41378` (`94% poliamida e 6% elastano`, sem aro e sem bojo, fecho e regulador nas costas) e `41388` (`93% poliamida e 7% elastano`, acabamento rendado, sem aro e sem bojo, fecho e regulador nas costas). As páginas dos modelos `41388` (`R$ 159,90`) e `41378` (`R$ 175,90`) classificam esses valores como promocionais; por isso o artigo os cita como `"preço exibido sem cupom"` (ao lado de `R$ 184,90` no `41318`).
+- **Tabela de medidas Lupo:** botão `Tabela de medidas` (`Sizebay`) devolveu `404` em `29/11`; comparação mantida exclusivamente em letra × manequim numérico (`P 36-38` a `XG 52-54` na Lupo; `PP 34-36` a `G3 54-56` no Comfort Up).
+- **Toda Up (`29/11`, preços de referência fora de campanha):** Black Week seguia ativa no site (`30%/35%/40%` + frete grátis), portanto o texto usou a conta de `10%` sobre o preço de referência fora de campanha (`R$ 189,90` → `R$ 170,91` no Comfort Slim e Comfort Up; `R$ 169,90` → `R$ 152,91` no Top Segunda Pele SkinUp, o mais barato entre os seis nessa conta). Confirmados ao vivo o fecho de colchetes e alças reguláveis no `Comfort Slim` e modelagem inteiriça sem fecho e sem regulagem no `Top Segunda Pele SkinUp`; `MAUAD` verificado na sacola sem finalizar.
+- **Revisão e publicação (`29/11`, com OK do Bruno):** ajustes de texto aplicados e validados; capa `#1` e imagens `#2`–`#3` aprovadas pelo Bruno, enviadas ao CDN `cdn.emcasacomcecilia.com`, verificadas via HTTPS e registradas em `data/media-manifest.json`, `src/lib/generated/media-delivery-map.json` e `.gitattributes` antes do PR conjunto com `TU24`.
+- **Link recíproco pendente:** adicionar o link de `toda-up-ou-lupo-sutia-adesivo` para `sutia-sem-costura-toda-up-ou-lupo` na passada pós-campanha registrada em `Fila-de-Pautas.md`.
+
+### Mídia gerada em 29/11/2026 (aprovada pelo Bruno e no CDN)
+
+1. **Capa PT:** `/images/reviews/toda-up/sutia-sem-costura-toda-up-ou-lupo-hero-pt.webp` (`1600×900`, `imageFit: contain`; esquerda painel `#133d2d` + logo oficial `toda-up.webp` + "Toda Up / ou Lupo? / Sutiã sem costura", sem cupom nem "MAUAD"; direita foto oficial `UP_CAPA_EXPANSAO_1` do Comfort Up rosa da Toda Up Shopify CDN).
+2. **Corpo #2 (`Comfort Slim costas`):** `/images/reviews/toda-up/sutia-sem-costura-toda-up-comfort-slim-costas.webp` (`1080×1080`, `aspectRatio: 1`; origem: `SLIM_03_EXPANSAO` oficial Toda Up Shopify CDN).
+3. **Corpo #3 (`Comfort Up preto`):** `/images/reviews/toda-up/sutia-sem-costura-toda-up-comfort-up-preto.webp` (`1080×1080`, `aspectRatio: 1`; origem: `UP_02_EXPANSAO` oficial Toda Up Shopify CDN).
+- **Cópias locais e CDN:** retidas em `public/images/reviews/toda-up/`, com cópia adicional no diretório de staging externo (`images/reviews/toda-up/`) e entrega verificada por HTTPS em `cdn.emcasacomcecilia.com`.

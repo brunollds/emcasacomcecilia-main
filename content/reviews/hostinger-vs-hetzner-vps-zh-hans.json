@@ -1,0 +1,189 @@
+{
+  "id": 1591,
+  "slug": "hostinger-vs-hetzner-vps-zh-hans",
+  "locale": "zh-hans",
+  "translationKey": "hostinger-ou-hetzner-vps",
+  "title": "Hostinger 还是 Hetzner VPS：价格、地区与预装内容",
+  "seoTitle": "Hostinger 还是 Hetzner：哪个 VPS 划算",
+  "type": "比较指南",
+  "category": "guias-praticos-utilidade",
+  "reviewKind": "guia",
+  "author": {
+    "name": "Bruno Luiz",
+    "slug": "bruno-luiz",
+    "role": "编辑与分析",
+    "initials": "BL"
+  },
+  "authors": [
+    {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "编辑与分析",
+      "initials": "BL"
+    }
+  ],
+  "description": "Hostinger 的 24 个月优惠价比所比较的 CPX 低，一键安装 n8n 与 OpenClaw；Hetzner 按小时计费、没有合约期，vCPU 较多，欧洲的流量也更大。",
+  "metaDescription": "Hostinger 还是 Hetzner？SONAR20 为 Hostinger VPS 首期减 20%。依相同内存配对，比较 24 个月价格、续费与地区。",
+  "publishedAt": "2026年11月29日",
+  "publishedAtISO": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "draft": false,
+  "isNew": true,
+  "hideFromPortugueseListings": true,
+  "image": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-zh-hans.webp",
+  "imageAlt": "封面有 Hostinger 标志，文字“Hostinger 还是 Hetzner？”和 SONAR20。",
+  "imageFit": "contain",
+  "imageAspect": "landscape",
+  "contentSections": [
+    {
+      "heading": "快速回答",
+      "paragraphs": [
+        "Hostinger 在 24 个月优惠价下比所比较的 CPX 套餐便宜，并能一键安装 n8n 与 OpenClaw；Hetzner 则适合想按小时付费、没有最低合约期的人。两家在中国大陆或香港都没有服务器；亚洲方面，Hostinger 有印度、印尼与马来西亚，Hetzner 只有新加坡。SONAR20 为 Hostinger VPS 首期减 20%。"
+      ]
+    },
+    {
+      "heading": "依相同内存配成的套餐",
+      "paragraphs": [
+        "Hostinger 卖 KVM 套餐；Hetzner 卖 Regular Performance（CPX）云套餐。我们依内存把两家配成对，比较同等大小的套餐；vCPU 是虚拟处理器核心。Hostinger 的价格为简体中文页面显示的人民币价，黑五期间的 24 个月套餐（请确认当天价格）；Hetzner 的价格为欧元价，不含欧洲增值税，含 IPv4（服务器的网络地址），于 2026年11月29日 从官网读取："
+      ],
+      "comparisonTable": {
+        "headers": [
+          "内存",
+          "Hostinger（24 个月，人民币）",
+          "Hetzner 欧洲（每月）",
+          "Hetzner 美国（每月）"
+        ],
+        "rows": [
+          [
+            "4 GB",
+            "KVM 1：1 vCPU、50 GB、4 TB。¥47.99/月（期间总额 ¥1,151.76）；续费 ¥87.99/月",
+            "CPX22：2 vCPU、80 GB、20 TB。€16.99（赫尔辛基）至 €19.99（纽伦堡）",
+            "CPX21：3 vCPU、80 GB、2 TB。€32.49"
+          ],
+          [
+            "8 GB",
+            "KVM 2：2 vCPU、100 GB、8 TB。¥64.99/月（期间总额 ¥1,559.76）；使用 SONAR20 约 ¥1,247.81（估算）；续费 ¥109.99/月",
+            "CPX32：4 vCPU、160 GB、20 TB。€30.49 至 €35.99",
+            "CPX31：4 vCPU、160 GB、3 TB。€62.99"
+          ],
+          [
+            "16 GB",
+            "KVM 4：4 vCPU、200 GB、16 TB。¥94.99/月（期间总额 ¥2,279.76）；续费 ¥211.99/月",
+            "CPX42：8 vCPU、320 GB、20 TB。€59.49 起",
+            "CPX41：8 vCPU、240 GB、4 TB。€120.99"
+          ]
+        ]
+      },
+      "postParagraphs": [
+        "配对的套餐内存相同；CPX 的共享 vCPU 更多、硬盘更大，在欧洲还有 20 TB 流量。Hostinger 价格较低，但入门价绑定 24 个月，续费较贵。若要避开汇率，可以看 Hostinger 的欧洲站：在欧元比较中，KVM 2 的 24 个月价为 €7.79/月，续费 €14.99/月，同样不含增值税，而 Hetzner 的 CPX32 为 €30.49 至 €35.99。"
+      ]
+    },
+    {
+      "heading": "实际要花多少",
+      "paragraphs": [
+        "Hostinger 预先收取整个期间的费用；Hetzner 按小时计费，没有合约期。Hostinger 一次付清：入门价适用 24 个月，之后按较高的定价续费。Hetzner 按小时计费，每月有上限，并在使用的下个月寄出账单。它不接受预付，服务器只要还在，不论开机与否都计费。",
+        "要用满 24 个月的人，在 Hostinger 一次付清并锁定入门价；在 Hetzner 则是每个月按定价结账，以欧元或美元计。只想用几周来测试的人，Hetzner 更合适：删掉服务器，就不再付费。"
+      ],
+      "bullets": [
+        "**Hostinger 的付款：** 以你当地的货币。",
+        "**Hetzner 的付款：** 信用卡（Visa、Mastercard、Amex 与 UnionPay）、PayPal、SEPA 直接扣款（欧洲银行的直接扣款，仅限欧元账户）与银行转账。文件提醒，并非每种方式在每个国家都适用。账户币别为欧元或美元，注册时选定，之后不能更改。"
+      ]
+    },
+    {
+      "heading": "地区与流量",
+      "paragraphs": [
+        "在 Hostinger 的购物车里，可选的地点有巴西、美国、法国、英国、德国、立陶宛、印度、印尼与马来西亚。Hetzner 的服务器在德国、芬兰、美国（俄勒冈与弗吉尼亚）和新加坡。",
+        "两家在中国大陆或香港都没有服务器。亚洲方面，Hetzner 有新加坡，Hostinger 有印度、印尼与马来西亚。这里不比较延迟，我们没有测量。",
+        "Hetzner 的内含流量也随地区而异：欧洲每月 20 TB，美国 1 到 5 TB，新加坡 0.5 到 5 TB，依套餐而定。Hostinger 的流量从 KVM 1 的 4 TB 到 KVM 8 的 32 TB。"
+      ],
+      "image": {
+        "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-zh-hans.webp",
+        "alt": "服务器位置对照图：Hostinger 在巴西、美国、法国、英国、德国、立陶宛、印度、印尼与马来西亚；Hetzner 在德国、芬兰、美国与新加坡。",
+        "caption": "依 Hostinger 购物车与 Hetzner 官网。"
+      }
+    },
+    {
+      "heading": "预装了什么",
+      "paragraphs": [
+        "在 Hostinger，VPS 出货时就装好你在购买时选的程序。购物车的清单有 n8n（含 queue mode 版本，也就是让很多运行同时进行的队列模式，以及带 AI 助理的版本）、OpenClaw、Hermes Agent、Ollama、PostgreSQL，以及 Docker 加 Traefik 等。",
+        "Hetzner 一键安装的应用清单较短：Docker CE、Coolify、WordPress、Nextcloud、GitLab、Jitsi、WireGuard 等。n8n、OpenClaw 和 Ollama 不在其中。要在 Hetzner 用 n8n，得自己安装，在装了 Docker 或 Coolify 的服务器上。"
+      ],
+      "bullets": [
+        "**Hostinger 的备份：** 每周免费，从面板还原；每日备份为付费加购。",
+        "**Hetzner 的备份：** 付费加购，每日一次，每台服务器保留 7 份，依服务器每月 €1.098 起，不含增值税。",
+        "**Hetzner 的支援：** 通过邮箱，每天 24 小时，SLA（正常运行时间的承诺）为 99.9%。不支援 Windows。"
+      ]
+    },
+    {
+      "heading": "各自适合谁",
+      "paragraphs": [
+        "**选 Hostinger，如果：**"
+      ],
+      "bullets": [
+        "想在购买时就装好 n8n、OpenClaw 或 Ollama；",
+        "想选印度、印尼或马来西亚的服务器，而不是新加坡；",
+        "要用满 24 个月，想要最低的总额，并以你当地的货币付款。"
+      ],
+      "postParagraphs": [
+        "**选 Hetzner，如果：** 想按小时付费、没有最低合约期，或在欧洲服务器上需要更多 vCPU 或 20 TB 流量。账户以欧元或美元计，程序的安装由你负责。"
+      ],
+      "emphasis": "依价格表，要一台预装 n8n 或 OpenClaw 的 VPS，选择是 Hostinger：KVM 2 按 SONAR20 估算，24 个月约 ¥1,247.81，程序已经装好；Hetzner 没有一键安装它们。"
+    },
+    {
+      "heading": "SONAR20 优惠码与续费",
+      "paragraphs": [
+        "在 VPS 购物车的“Have a coupon code?”栏输入 **SONAR20**，付款前确认“Coupon applied”那一行。SONAR20 的 20% 是在我们 2026年11月29日 的巴西购物车测试中，从 24 个月的 KVM 2 扣除的；表中的人民币总额是按这个比率估算的。续费按定价计算，不含优惠码。见[SONAR20 使用说明](/zh-hans/reviews/hostinger-referral-code-zh-hans)与 [Hostinger 页面](/zh-hans/coupons/hostinger)。",
+        "要在托管与 VPS 之间为 n8n 做选择，见[Hostinger 上的 n8n：托管还是 VPS](/zh-hans/reviews/n8n-hostinger-managed-or-vps-zh-hans)。"
+      ]
+    },
+    {
+      "heading": "常见问题",
+      "bullets": [
+        "Hostinger 的优惠码是什么？是 SONAR20：新购首期享 20% 折扣，在 VPS 的购物车输入。续费按定价计算。",
+        "Hetzner 有亚洲的服务器吗？只有新加坡。Hetzner 列出德国、芬兰、美国与新加坡的服务器；Hostinger 在亚洲有印度、印尼与马来西亚。",
+        "Hetzner 有续费价吗？没有。它按小时计费，每月有上限，没有合约期，也没有促销价，金额只有在 Hetzner 调整价格表时才会变。",
+        "能在 Hetzner 跑 n8n 吗？可以，但要自己安装：n8n 不在 Hetzner 一键安装的清单里，路线是 Docker 或 Coolify。在 Hostinger，n8n 在购买 VPS 时就已装好。",
+        "24 个月哪个比较便宜？在比较的配对中，以 24 个月优惠价来看是 Hostinger。续费方面，欧元的例子是 KVM 2 对 CPX32：KVM 2 续费 €14.99/月，低于 CPX32。",
+        "Hetzner 的价格含税吗？页面上的价格不含欧洲增值税。账单上的税额取决于账户所在的国家。"
+      ]
+    }
+  ],
+  "decision": {
+    "takeIf": [
+      "想在购买时就装好 n8n 或 OpenClaw，并选印度、印尼或马来西亚的服务器（Hostinger）。",
+      "想按小时付费、没有最低合约期，并需要欧洲的更多 vCPU 与流量（Hetzner）。"
+    ],
+    "skipIf": [
+      "不想预付整个期间，也不想接受较贵的续费：Hostinger 的入门价是 24 个月套餐的价格。",
+      "想用你当地的货币付款：Hetzner 只收欧元或美元。"
+    ]
+  },
+  "pros": [],
+  "cons": [],
+  "cta": {
+    "text": "在 VPS 购物车使用 SONAR20：符合资格的新购首期享 20% 折扣。续费按定价计算；付款前请确认总额。",
+    "label": "用 SONAR20 查看 VPS 套餐",
+    "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
+    "sponsored": true
+  },
+  "coupon": "SONAR20",
+  "affiliate": "hostinger",
+  "editorialNote": "使用 SONAR20 或 Hostinger 链接购买，Bruno 可能获得佣金。Hetzner 没有我们的链接。",
+  "relatedArticles": [
+    {
+      "slug": "n8n-hostinger-managed-or-vps-zh-hans"
+    },
+    {
+      "slug": "best-vps-for-openclaw-zh-hans"
+    },
+    {
+      "slug": "hostinger-referral-code-zh-hans"
+    },
+    {
+      "slug": "vps-or-shared-hosting-zh-hans"
+    },
+    {
+      "slug": "is-hostinger-good-zh-hans"
+    }
+  ]
+}

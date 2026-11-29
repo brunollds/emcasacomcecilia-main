@@ -87719,6 +87719,1347 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-de.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-de.webp",
+      "staged": true,
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 62242,
+      "sha256": "adbc6ab006fbf49efbfd7a4525fc05fed92b0e607b8b6a069d035edb1e147375",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-godaddy-sonar20-barras-de.webp",
+      "storage_filename": "hostinger-ou-godaddy-sonar20-barras-de.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-oder-godaddy.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-oder-godaddy.json",
+          "line": 183,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-de.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 219259,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-de.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/adbc6ab006fbf49efbfd7a4525fc05fed92b0e607b8b6a069d035edb1e147375/hostinger-ou-godaddy-sonar20-barras-de.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/adbc6ab006fbf49efbfd7a4525fc05fed92b0e607b8b6a069d035edb1e147375/hostinger-ou-godaddy-sonar20-barras-de.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:21:15.415Z",
+      "verification_etag_or_digest": "adbc6ab006fbf49efbfd7a4525fc05fed92b0e607b8b6a069d035edb1e147375",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-es.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-es.webp",
+      "staged": true,
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 56722,
+      "sha256": "c62e04a480636c56991caabfc429dd4d3314d40453f41225b2dd81d2537d3f3a",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-godaddy-sonar20-barras-es.webp",
+      "storage_filename": "hostinger-ou-godaddy-sonar20-barras-es.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-o-godaddy.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-o-godaddy.json",
+          "line": 183,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-es.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 218284,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-es.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/c62e04a480636c56991caabfc429dd4d3314d40453f41225b2dd81d2537d3f3a/hostinger-ou-godaddy-sonar20-barras-es.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/c62e04a480636c56991caabfc429dd4d3314d40453f41225b2dd81d2537d3f3a/hostinger-ou-godaddy-sonar20-barras-es.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:21:15.416Z",
+      "verification_etag_or_digest": "c62e04a480636c56991caabfc429dd4d3314d40453f41225b2dd81d2537d3f3a",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-fr.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-fr.webp",
+      "staged": true,
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 60188,
+      "sha256": "2d6983ab3b9c3c735edcb54af14fc3843b2b42b896e696ffa2f0951fa5fa57d7",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-godaddy-sonar20-barras-fr.webp",
+      "storage_filename": "hostinger-ou-godaddy-sonar20-barras-fr.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-ou-godaddy-comparatif.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-ou-godaddy-comparatif.json",
+          "line": 183,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-fr.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 218609,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-fr.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/2d6983ab3b9c3c735edcb54af14fc3843b2b42b896e696ffa2f0951fa5fa57d7/hostinger-ou-godaddy-sonar20-barras-fr.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/2d6983ab3b9c3c735edcb54af14fc3843b2b42b896e696ffa2f0951fa5fa57d7/hostinger-ou-godaddy-sonar20-barras-fr.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:21:15.416Z",
+      "verification_etag_or_digest": "2d6983ab3b9c3c735edcb54af14fc3843b2b42b896e696ffa2f0951fa5fa57d7",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-it.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-it.webp",
+      "staged": true,
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 55700,
+      "sha256": "fffe2b878f916778cf1e64e91972b08e4ebbd299efa043342e8c5a25d2ad9582",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-godaddy-sonar20-barras-it.webp",
+      "storage_filename": "hostinger-ou-godaddy-sonar20-barras-it.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-o-godaddy-confronto.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-o-godaddy-confronto.json",
+          "line": 183,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-it.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 218934,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-it.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/fffe2b878f916778cf1e64e91972b08e4ebbd299efa043342e8c5a25d2ad9582/hostinger-ou-godaddy-sonar20-barras-it.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/fffe2b878f916778cf1e64e91972b08e4ebbd299efa043342e8c5a25d2ad9582/hostinger-ou-godaddy-sonar20-barras-it.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:21:15.416Z",
+      "verification_etag_or_digest": "fffe2b878f916778cf1e64e91972b08e4ebbd299efa043342e8c5a25d2ad9582",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-ja.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-ja.webp",
+      "staged": true,
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 57492,
+      "sha256": "c35d060283c621bb198a25a72618a6cc0fc7aafe9c74da94182c6fb3ef1d1551",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-godaddy-sonar20-barras-ja.webp",
+      "storage_filename": "hostinger-ou-godaddy-sonar20-barras-ja.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-or-godaddy-ja.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-or-godaddy-ja.json",
+          "line": 182,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-ja.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 219583,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-ja.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/c35d060283c621bb198a25a72618a6cc0fc7aafe9c74da94182c6fb3ef1d1551/hostinger-ou-godaddy-sonar20-barras-ja.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/c35d060283c621bb198a25a72618a6cc0fc7aafe9c74da94182c6fb3ef1d1551/hostinger-ou-godaddy-sonar20-barras-ja.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:21:15.416Z",
+      "verification_etag_or_digest": "c35d060283c621bb198a25a72618a6cc0fc7aafe9c74da94182c6fb3ef1d1551",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-ko.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-ko.webp",
+      "staged": true,
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 52116,
+      "sha256": "67b447e64f13425aa6f071da6d34f74dd64f52d84f594aa01d29c7db6e7b1f2c",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-godaddy-sonar20-barras-ko.webp",
+      "storage_filename": "hostinger-ou-godaddy-sonar20-barras-ko.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-or-godaddy-ko.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-or-godaddy-ko.json",
+          "line": 183,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-ko.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 219908,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-ko.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/67b447e64f13425aa6f071da6d34f74dd64f52d84f594aa01d29c7db6e7b1f2c/hostinger-ou-godaddy-sonar20-barras-ko.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/67b447e64f13425aa6f071da6d34f74dd64f52d84f594aa01d29c7db6e7b1f2c/hostinger-ou-godaddy-sonar20-barras-ko.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:21:15.416Z",
+      "verification_etag_or_digest": "67b447e64f13425aa6f071da6d34f74dd64f52d84f594aa01d29c7db6e7b1f2c",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-zh-hans.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-zh-hans.webp",
+      "staged": true,
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 59220,
+      "sha256": "e57c3a0d09a883c8516c41efabc2fb103ad2e4829ef523afc7ad63f06615352c",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-godaddy-sonar20-barras-zh-hans.webp",
+      "storage_filename": "hostinger-ou-godaddy-sonar20-barras-zh-hans.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-or-godaddy-zh-hans.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-or-godaddy-zh-hans.json",
+          "line": 183,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-zh-hans.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 220233,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-zh-hans.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/e57c3a0d09a883c8516c41efabc2fb103ad2e4829ef523afc7ad63f06615352c/hostinger-ou-godaddy-sonar20-barras-zh-hans.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/e57c3a0d09a883c8516c41efabc2fb103ad2e4829ef523afc7ad63f06615352c/hostinger-ou-godaddy-sonar20-barras-zh-hans.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:21:15.416Z",
+      "verification_etag_or_digest": "e57c3a0d09a883c8516c41efabc2fb103ad2e4829ef523afc7ad63f06615352c",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-ar.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-ar.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 63782,
+      "sha256": "b7bce48ed65be40aa755b5911d6ec1ad015de79dee105acc88f13af60f959da6",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-hetzner-vps-hero-ar.webp",
+      "storage_filename": "hostinger-ou-hetzner-vps-hero-ar.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-vs-hetzner-vps-ar.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-vs-hetzner-vps-ar.json",
+          "line": 33,
+          "column": 13,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-ar.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 378157,
+          "column": 15,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-ar.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/b7bce48ed65be40aa755b5911d6ec1ad015de79dee105acc88f13af60f959da6/hostinger-ou-hetzner-vps-hero-ar.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/b7bce48ed65be40aa755b5911d6ec1ad015de79dee105acc88f13af60f959da6/hostinger-ou-hetzner-vps-hero-ar.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:38.765Z",
+      "verification_etag_or_digest": "b7bce48ed65be40aa755b5911d6ec1ad015de79dee105acc88f13af60f959da6",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-de.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-de.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 64956,
+      "sha256": "3ca822066a62f7b2da27ca1473e23d8eeb761c8e9b6b8744c6d7721c77b54b2d",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-hetzner-vps-hero-de.webp",
+      "storage_filename": "hostinger-ou-hetzner-vps-hero-de.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-oder-hetzner-vps.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-oder-hetzner-vps.json",
+          "line": 33,
+          "column": 13,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-de.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 377027,
+          "column": 15,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-de.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/3ca822066a62f7b2da27ca1473e23d8eeb761c8e9b6b8744c6d7721c77b54b2d/hostinger-ou-hetzner-vps-hero-de.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/3ca822066a62f7b2da27ca1473e23d8eeb761c8e9b6b8744c6d7721c77b54b2d/hostinger-ou-hetzner-vps-hero-de.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:39.056Z",
+      "verification_etag_or_digest": "3ca822066a62f7b2da27ca1473e23d8eeb761c8e9b6b8744c6d7721c77b54b2d",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-en.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-en.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 63790,
+      "sha256": "3db93199c2d2c4ca42a8254fb0e43b5a1f92c1d69cab151e53994d82dad1e7d8",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-hetzner-vps-hero-en.webp",
+      "storage_filename": "hostinger-ou-hetzner-vps-hero-en.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-vs-hetzner-vps.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-vs-hetzner-vps.json",
+          "line": 33,
+          "column": 13,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-en.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 376463,
+          "column": 15,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-en.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/3db93199c2d2c4ca42a8254fb0e43b5a1f92c1d69cab151e53994d82dad1e7d8/hostinger-ou-hetzner-vps-hero-en.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/3db93199c2d2c4ca42a8254fb0e43b5a1f92c1d69cab151e53994d82dad1e7d8/hostinger-ou-hetzner-vps-hero-en.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:39.334Z",
+      "verification_etag_or_digest": "3db93199c2d2c4ca42a8254fb0e43b5a1f92c1d69cab151e53994d82dad1e7d8",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-es.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-es.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 64098,
+      "sha256": "95c4f1881de8167235344700fd367c6eee025e1953e4e52f1d9f969bcc432ada",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-hetzner-vps-hero-es.webp",
+      "storage_filename": "hostinger-ou-hetzner-vps-hero-es.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-o-hetzner-vps.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-o-hetzner-vps.json",
+          "line": 33,
+          "column": 13,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-es.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 376651,
+          "column": 15,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-es.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/95c4f1881de8167235344700fd367c6eee025e1953e4e52f1d9f969bcc432ada/hostinger-ou-hetzner-vps-hero-es.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/95c4f1881de8167235344700fd367c6eee025e1953e4e52f1d9f969bcc432ada/hostinger-ou-hetzner-vps-hero-es.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:39.632Z",
+      "verification_etag_or_digest": "95c4f1881de8167235344700fd367c6eee025e1953e4e52f1d9f969bcc432ada",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-fr.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-fr.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 63930,
+      "sha256": "b7ba705fd6e05d01095f7ac3665653f264c8252b1a1a7d0177cff1bb02213255",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-hetzner-vps-hero-fr.webp",
+      "storage_filename": "hostinger-ou-hetzner-vps-hero-fr.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-ou-hetzner-vps-comparatif.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-ou-hetzner-vps-comparatif.json",
+          "line": 33,
+          "column": 13,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-fr.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 376839,
+          "column": 15,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-fr.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/b7ba705fd6e05d01095f7ac3665653f264c8252b1a1a7d0177cff1bb02213255/hostinger-ou-hetzner-vps-hero-fr.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/b7ba705fd6e05d01095f7ac3665653f264c8252b1a1a7d0177cff1bb02213255/hostinger-ou-hetzner-vps-hero-fr.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:39.922Z",
+      "verification_etag_or_digest": "b7ba705fd6e05d01095f7ac3665653f264c8252b1a1a7d0177cff1bb02213255",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-it.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-it.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 63596,
+      "sha256": "c2ebb28e09277e4d947e6b53fa718b5e55181e50cb6d8c41093c0fdb4abf43c6",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-hetzner-vps-hero-it.webp",
+      "storage_filename": "hostinger-ou-hetzner-vps-hero-it.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-o-hetzner-vps-confronto.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-o-hetzner-vps-confronto.json",
+          "line": 33,
+          "column": 13,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-it.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 377215,
+          "column": 15,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-it.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/c2ebb28e09277e4d947e6b53fa718b5e55181e50cb6d8c41093c0fdb4abf43c6/hostinger-ou-hetzner-vps-hero-it.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/c2ebb28e09277e4d947e6b53fa718b5e55181e50cb6d8c41093c0fdb4abf43c6/hostinger-ou-hetzner-vps-hero-it.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:40.217Z",
+      "verification_etag_or_digest": "c2ebb28e09277e4d947e6b53fa718b5e55181e50cb6d8c41093c0fdb4abf43c6",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-ja.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-ja.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 64656,
+      "sha256": "633c5f54c7b5bf8578c2fe580dfdf724fd2afa29a8d5ad8cca7d3060776a8b2c",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-hetzner-vps-hero-ja.webp",
+      "storage_filename": "hostinger-ou-hetzner-vps-hero-ja.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-vs-hetzner-vps-ja.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-vs-hetzner-vps-ja.json",
+          "line": 33,
+          "column": 13,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-ja.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 377403,
+          "column": 15,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-ja.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/633c5f54c7b5bf8578c2fe580dfdf724fd2afa29a8d5ad8cca7d3060776a8b2c/hostinger-ou-hetzner-vps-hero-ja.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/633c5f54c7b5bf8578c2fe580dfdf724fd2afa29a8d5ad8cca7d3060776a8b2c/hostinger-ou-hetzner-vps-hero-ja.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:40.510Z",
+      "verification_etag_or_digest": "633c5f54c7b5bf8578c2fe580dfdf724fd2afa29a8d5ad8cca7d3060776a8b2c",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-ko.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-ko.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 63982,
+      "sha256": "cae0f6a6ebfac2904a90a2277b5637d066c5906c9f66480d32b8b61caecfa734",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-hetzner-vps-hero-ko.webp",
+      "storage_filename": "hostinger-ou-hetzner-vps-hero-ko.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-vs-hetzner-vps-ko.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-vs-hetzner-vps-ko.json",
+          "line": 33,
+          "column": 13,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-ko.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 377591,
+          "column": 15,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-ko.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/cae0f6a6ebfac2904a90a2277b5637d066c5906c9f66480d32b8b61caecfa734/hostinger-ou-hetzner-vps-hero-ko.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/cae0f6a6ebfac2904a90a2277b5637d066c5906c9f66480d32b8b61caecfa734/hostinger-ou-hetzner-vps-hero-ko.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:40.807Z",
+      "verification_etag_or_digest": "cae0f6a6ebfac2904a90a2277b5637d066c5906c9f66480d32b8b61caecfa734",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-pt.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-pt.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 64040,
+      "sha256": "7ee5f4db986bde6bb3324969d852d912a4a0b32461b3a157165fe9642b43e8d0",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-hetzner-vps-hero-pt.webp",
+      "storage_filename": "hostinger-ou-hetzner-vps-hero-pt.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-ou-hetzner-vps.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-ou-hetzner-vps.json",
+          "line": 32,
+          "column": 13,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-pt.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 373575,
+          "column": 15,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-pt.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/7ee5f4db986bde6bb3324969d852d912a4a0b32461b3a157165fe9642b43e8d0/hostinger-ou-hetzner-vps-hero-pt.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/7ee5f4db986bde6bb3324969d852d912a4a0b32461b3a157165fe9642b43e8d0/hostinger-ou-hetzner-vps-hero-pt.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:41.143Z",
+      "verification_etag_or_digest": "7ee5f4db986bde6bb3324969d852d912a4a0b32461b3a157165fe9642b43e8d0",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-zh-hans.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-zh-hans.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 65752,
+      "sha256": "c20344bc0520a737cf0acce898441736983054c77aefce0bae46791f4b287c11",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-hetzner-vps-hero-zh-hans.webp",
+      "storage_filename": "hostinger-ou-hetzner-vps-hero-zh-hans.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-vs-hetzner-vps-zh-hans.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-vs-hetzner-vps-zh-hans.json",
+          "line": 33,
+          "column": 13,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-zh-hans.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 377968,
+          "column": 15,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-zh-hans.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/c20344bc0520a737cf0acce898441736983054c77aefce0bae46791f4b287c11/hostinger-ou-hetzner-vps-hero-zh-hans.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/c20344bc0520a737cf0acce898441736983054c77aefce0bae46791f4b287c11/hostinger-ou-hetzner-vps-hero-zh-hans.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:41.411Z",
+      "verification_etag_or_digest": "c20344bc0520a737cf0acce898441736983054c77aefce0bae46791f4b287c11",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-zh-hant.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-zh-hant.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 65470,
+      "sha256": "5006efa31ca0d451423404b9e1234660f7c9e574e843701aaf5958c7b2cbb62d",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-hetzner-vps-hero-zh-hant.webp",
+      "storage_filename": "hostinger-ou-hetzner-vps-hero-zh-hant.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-vs-hetzner-vps-zh-hant.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-vs-hetzner-vps-zh-hant.json",
+          "line": 33,
+          "column": 13,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-zh-hant.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 377779,
+          "column": 15,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-zh-hant.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/5006efa31ca0d451423404b9e1234660f7c9e574e843701aaf5958c7b2cbb62d/hostinger-ou-hetzner-vps-hero-zh-hant.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/5006efa31ca0d451423404b9e1234660f7c9e574e843701aaf5958c7b2cbb62d/hostinger-ou-hetzner-vps-hero-zh-hant.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:41.694Z",
+      "verification_etag_or_digest": "5006efa31ca0d451423404b9e1234660f7c9e574e843701aaf5958c7b2cbb62d",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-ar.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-ar.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 25450,
+      "sha256": "17289c69367a43d89a0b483732d461b57fa97bfebbae5bf3305c611bde2d3056",
+      "width": 1202,
+      "height": 469,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-hetzner-vps-regioes-ar.webp",
+      "storage_filename": "hostinger-ou-hetzner-vps-regioes-ar.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-vs-hetzner-vps-ar.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-vs-hetzner-vps-ar.json",
+          "line": 99,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-ar.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 378223,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-ar.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/17289c69367a43d89a0b483732d461b57fa97bfebbae5bf3305c611bde2d3056/hostinger-ou-hetzner-vps-regioes-ar.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/17289c69367a43d89a0b483732d461b57fa97bfebbae5bf3305c611bde2d3056/hostinger-ou-hetzner-vps-regioes-ar.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:42.004Z",
+      "verification_etag_or_digest": "17289c69367a43d89a0b483732d461b57fa97bfebbae5bf3305c611bde2d3056",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-de.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-de.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 30402,
+      "sha256": "9b2f62e9a12b64bd2ee551eea59b8187ea95e841e46c8c67cf3f5b531170dde8",
+      "width": 1202,
+      "height": 522,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-hetzner-vps-regioes-de.webp",
+      "storage_filename": "hostinger-ou-hetzner-vps-regioes-de.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-oder-hetzner-vps.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-oder-hetzner-vps.json",
+          "line": 99,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-de.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 377093,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-de.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/9b2f62e9a12b64bd2ee551eea59b8187ea95e841e46c8c67cf3f5b531170dde8/hostinger-ou-hetzner-vps-regioes-de.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/9b2f62e9a12b64bd2ee551eea59b8187ea95e841e46c8c67cf3f5b531170dde8/hostinger-ou-hetzner-vps-regioes-de.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:42.293Z",
+      "verification_etag_or_digest": "9b2f62e9a12b64bd2ee551eea59b8187ea95e841e46c8c67cf3f5b531170dde8",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-en.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-en.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 26682,
+      "sha256": "d802af82c22eff82372714c3d77a2d659f8623a6a42d3c189d4fabf4b594603a",
+      "width": 1202,
+      "height": 459,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-hetzner-vps-regioes-en.webp",
+      "storage_filename": "hostinger-ou-hetzner-vps-regioes-en.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-vs-hetzner-vps.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-vs-hetzner-vps.json",
+          "line": 99,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-en.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 376529,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-en.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/d802af82c22eff82372714c3d77a2d659f8623a6a42d3c189d4fabf4b594603a/hostinger-ou-hetzner-vps-regioes-en.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/d802af82c22eff82372714c3d77a2d659f8623a6a42d3c189d4fabf4b594603a/hostinger-ou-hetzner-vps-regioes-en.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:42.607Z",
+      "verification_etag_or_digest": "d802af82c22eff82372714c3d77a2d659f8623a6a42d3c189d4fabf4b594603a",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-es.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-es.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 29622,
+      "sha256": "6b9208b65eee1254ca4c1bb74e20d86d95b297b94a1e4c13256cc4b05f6734f1",
+      "width": 1202,
+      "height": 459,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-hetzner-vps-regioes-es.webp",
+      "storage_filename": "hostinger-ou-hetzner-vps-regioes-es.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-o-hetzner-vps.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-o-hetzner-vps.json",
+          "line": 99,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-es.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 376717,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-es.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/6b9208b65eee1254ca4c1bb74e20d86d95b297b94a1e4c13256cc4b05f6734f1/hostinger-ou-hetzner-vps-regioes-es.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/6b9208b65eee1254ca4c1bb74e20d86d95b297b94a1e4c13256cc4b05f6734f1/hostinger-ou-hetzner-vps-regioes-es.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:42.901Z",
+      "verification_etag_or_digest": "6b9208b65eee1254ca4c1bb74e20d86d95b297b94a1e4c13256cc4b05f6734f1",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-fr.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-fr.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 29424,
+      "sha256": "7979656d1e4ca49d6025974e3a2da27617c482c501751e8c41fea013915a3d3b",
+      "width": 1202,
+      "height": 522,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-hetzner-vps-regioes-fr.webp",
+      "storage_filename": "hostinger-ou-hetzner-vps-regioes-fr.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-ou-hetzner-vps-comparatif.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-ou-hetzner-vps-comparatif.json",
+          "line": 99,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-fr.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 376905,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-fr.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/7979656d1e4ca49d6025974e3a2da27617c482c501751e8c41fea013915a3d3b/hostinger-ou-hetzner-vps-regioes-fr.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/7979656d1e4ca49d6025974e3a2da27617c482c501751e8c41fea013915a3d3b/hostinger-ou-hetzner-vps-regioes-fr.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:43.196Z",
+      "verification_etag_or_digest": "7979656d1e4ca49d6025974e3a2da27617c482c501751e8c41fea013915a3d3b",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-it.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-it.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 27170,
+      "sha256": "726c1197d424954867cff09d8dcb326c4b5ecf552d51c95a3f4e720eeef6ed0a",
+      "width": 1202,
+      "height": 459,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-hetzner-vps-regioes-it.webp",
+      "storage_filename": "hostinger-ou-hetzner-vps-regioes-it.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-o-hetzner-vps-confronto.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-o-hetzner-vps-confronto.json",
+          "line": 99,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-it.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 377281,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-it.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/726c1197d424954867cff09d8dcb326c4b5ecf552d51c95a3f4e720eeef6ed0a/hostinger-ou-hetzner-vps-regioes-it.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/726c1197d424954867cff09d8dcb326c4b5ecf552d51c95a3f4e720eeef6ed0a/hostinger-ou-hetzner-vps-regioes-it.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:43.523Z",
+      "verification_etag_or_digest": "726c1197d424954867cff09d8dcb326c4b5ecf552d51c95a3f4e720eeef6ed0a",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-ja.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-ja.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 23960,
+      "sha256": "7063cd720d81205ea70170802cfa194e3361014ab3fbeb56676ec5eec5a70681",
+      "width": 1202,
+      "height": 572,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-hetzner-vps-regioes-ja.webp",
+      "storage_filename": "hostinger-ou-hetzner-vps-regioes-ja.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-vs-hetzner-vps-ja.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-vs-hetzner-vps-ja.json",
+          "line": 99,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-ja.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 377469,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-ja.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/7063cd720d81205ea70170802cfa194e3361014ab3fbeb56676ec5eec5a70681/hostinger-ou-hetzner-vps-regioes-ja.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/7063cd720d81205ea70170802cfa194e3361014ab3fbeb56676ec5eec5a70681/hostinger-ou-hetzner-vps-regioes-ja.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:43.857Z",
+      "verification_etag_or_digest": "7063cd720d81205ea70170802cfa194e3361014ab3fbeb56676ec5eec5a70681",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-ko.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-ko.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 23330,
+      "sha256": "87139252cb87dce1c8e8e6ebb42a5f536a7916f35d8cecd0e20fd502829ee612",
+      "width": 1202,
+      "height": 461,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-hetzner-vps-regioes-ko.webp",
+      "storage_filename": "hostinger-ou-hetzner-vps-regioes-ko.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-vs-hetzner-vps-ko.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-vs-hetzner-vps-ko.json",
+          "line": 99,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-ko.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 377657,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-ko.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/87139252cb87dce1c8e8e6ebb42a5f536a7916f35d8cecd0e20fd502829ee612/hostinger-ou-hetzner-vps-regioes-ko.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/87139252cb87dce1c8e8e6ebb42a5f536a7916f35d8cecd0e20fd502829ee612/hostinger-ou-hetzner-vps-regioes-ko.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:44.131Z",
+      "verification_etag_or_digest": "87139252cb87dce1c8e8e6ebb42a5f536a7916f35d8cecd0e20fd502829ee612",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-pt.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-pt.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 28894,
+      "sha256": "a112872b29a2249a0a65fa07a692f0b44befdf3dca6b67143824c0f2f4cbaa54",
+      "width": 1202,
+      "height": 459,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-hetzner-vps-regioes-pt.webp",
+      "storage_filename": "hostinger-ou-hetzner-vps-regioes-pt.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-ou-hetzner-vps.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-ou-hetzner-vps.json",
+          "line": 98,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-pt.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 373641,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-pt.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/a112872b29a2249a0a65fa07a692f0b44befdf3dca6b67143824c0f2f4cbaa54/hostinger-ou-hetzner-vps-regioes-pt.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/a112872b29a2249a0a65fa07a692f0b44befdf3dca6b67143824c0f2f4cbaa54/hostinger-ou-hetzner-vps-regioes-pt.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:44.398Z",
+      "verification_etag_or_digest": "a112872b29a2249a0a65fa07a692f0b44befdf3dca6b67143824c0f2f4cbaa54",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-zh-hans.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-zh-hans.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 26674,
+      "sha256": "0b32c7f71661de398d6d7bf4a8c83bc08f99500444a7f97c2b3187fc509c8211",
+      "width": 1202,
+      "height": 463,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-hetzner-vps-regioes-zh-hans.webp",
+      "storage_filename": "hostinger-ou-hetzner-vps-regioes-zh-hans.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-vs-hetzner-vps-zh-hans.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-vs-hetzner-vps-zh-hans.json",
+          "line": 100,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-zh-hans.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 378035,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-zh-hans.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/0b32c7f71661de398d6d7bf4a8c83bc08f99500444a7f97c2b3187fc509c8211/hostinger-ou-hetzner-vps-regioes-zh-hans.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/0b32c7f71661de398d6d7bf4a8c83bc08f99500444a7f97c2b3187fc509c8211/hostinger-ou-hetzner-vps-regioes-zh-hans.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:44.669Z",
+      "verification_etag_or_digest": "0b32c7f71661de398d6d7bf4a8c83bc08f99500444a7f97c2b3187fc509c8211",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-zh-hant.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-zh-hant.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 25544,
+      "sha256": "938613b9bfff717304204cc54012b40bc5af323c90f814d75c94fd9a9d9518cb",
+      "width": 1202,
+      "height": 462,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-hetzner-vps-regioes-zh-hant.webp",
+      "storage_filename": "hostinger-ou-hetzner-vps-regioes-zh-hant.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-vs-hetzner-vps-zh-hant.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-vs-hetzner-vps-zh-hant.json",
+          "line": 100,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-zh-hant.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 377846,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-zh-hant.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/938613b9bfff717304204cc54012b40bc5af323c90f814d75c94fd9a9d9518cb/hostinger-ou-hetzner-vps-regioes-zh-hant.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/938613b9bfff717304204cc54012b40bc5af323c90f814d75c94fd9a9d9518cb/hostinger-ou-hetzner-vps-regioes-zh-hant.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:44.942Z",
+      "verification_etag_or_digest": "938613b9bfff717304204cc54012b40bc5af323c90f814d75c94fd9a9d9518cb",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/hostinger/hostinger-ou-hostgator-capa-v2.webp",
       "local_url": "/images/reviews/hostinger/hostinger-ou-hostgator-capa-v2.webp",
       "media_kind": "image",
@@ -91230,6 +92571,68 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-de-v2.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-de-v2.webp",
+      "staged": true,
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 57208,
+      "sha256": "5e16153310ae8d95195f2008ddca1a8b251cdd00fa3d4fb0e7a70f9b52445060",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-renovacao-cupom-sonar20-barras-de-v2.webp",
+      "storage_filename": "hostinger-renovacao-cupom-sonar20-barras-de-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-black-friday-angebote.json",
+        "content/reviews/hostinger-verlaengerung-code-sonar20.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-black-friday-angebote.json",
+          "line": 205,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-de-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/hostinger-verlaengerung-code-sonar20.json",
+          "line": 94,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-de-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 119063,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-de-v2.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 210849,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-de-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/5e16153310ae8d95195f2008ddca1a8b251cdd00fa3d4fb0e7a70f9b52445060/hostinger-renovacao-cupom-sonar20-barras-de-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/5e16153310ae8d95195f2008ddca1a8b251cdd00fa3d4fb0e7a70f9b52445060/hostinger-renovacao-cupom-sonar20-barras-de-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:21:15.416Z",
+      "verification_etag_or_digest": "5e16153310ae8d95195f2008ddca1a8b251cdd00fa3d4fb0e7a70f9b52445060",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-de.webp",
       "local_url": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-de.webp",
       "media_kind": "image",
@@ -91311,6 +92714,128 @@
       "uploaded_at": null,
       "verified_at": "2026-11-05T01:52:39.587Z",
       "verification_etag_or_digest": "a9c4e5fef9cadfd678ce968ef4afbdb18d5bfcabd0830b49485e6dd4f068b88b",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+      "staged": true,
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 54072,
+      "sha256": "c0dd912029f3a2488e096d576f3c61f8855818b5f259ece2a7c877a9f9767974",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+      "storage_filename": "hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-black-friday-ar.json",
+        "content/reviews/hostinger-black-friday.json",
+        "content/reviews/hostinger-or-godaddy-ar.json",
+        "content/reviews/hostinger-or-godaddy.json",
+        "content/reviews/hostinger-renewal-price-coupon-sonar20.json",
+        "content/reviews/hostinger-renewal-sonar20-ar.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-black-friday-ar.json",
+          "line": 205,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/hostinger-black-friday.json",
+          "line": 205,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/hostinger-or-godaddy-ar.json",
+          "line": 183,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/hostinger-or-godaddy.json",
+          "line": 183,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/hostinger-renewal-price-coupon-sonar20.json",
+          "line": 155,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/hostinger-renewal-sonar20-ar.json",
+          "line": 155,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 118035,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 210111,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 217959,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 316496,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 318259,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 319461,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/c0dd912029f3a2488e096d576f3c61f8855818b5f259ece2a7c877a9f9767974/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/c0dd912029f3a2488e096d576f3c61f8855818b5f259ece2a7c877a9f9767974/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:21:15.416Z",
+      "verification_etag_or_digest": "c0dd912029f3a2488e096d576f3c61f8855818b5f259ece2a7c877a9f9767974",
       "verification_status": "verified"
     },
     {
@@ -91443,6 +92968,68 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-es-v2.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-es-v2.webp",
+      "staged": true,
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 53512,
+      "sha256": "b099613fe8b65411800dd33cb274a38a87b869d07fb8628fc53004ccf5a6e744",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-renovacao-cupom-sonar20-barras-es-v2.webp",
+      "storage_filename": "hostinger-renovacao-cupom-sonar20-barras-es-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/black-friday-hostinger-ofertas.json",
+        "content/reviews/hostinger-renovacion-cupon-sonar20.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/black-friday-hostinger-ofertas.json",
+          "line": 215,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-es-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/hostinger-renovacion-cupon-sonar20.json",
+          "line": 162,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-es-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 118384,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-es-v2.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 210382,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-es-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/b099613fe8b65411800dd33cb274a38a87b869d07fb8628fc53004ccf5a6e744/hostinger-renovacao-cupom-sonar20-barras-es-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/b099613fe8b65411800dd33cb274a38a87b869d07fb8628fc53004ccf5a6e744/hostinger-renovacao-cupom-sonar20-barras-es-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:21:15.416Z",
+      "verification_etag_or_digest": "b099613fe8b65411800dd33cb274a38a87b869d07fb8628fc53004ccf5a6e744",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-es.webp",
       "local_url": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-es.webp",
       "media_kind": "image",
@@ -91524,6 +93111,68 @@
       "uploaded_at": null,
       "verified_at": "2026-11-05T01:52:39.588Z",
       "verification_etag_or_digest": "081e391ba4a6af4b9c3b88ba53f138c68766a374ffb531c404c494b7060149ae",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-fr-v2.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-fr-v2.webp",
+      "staged": true,
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 54578,
+      "sha256": "78372e7ba2efe09fc2b2a4fc1e30c90d3499a2de8ea36e84bbd766bf0eea2e8d",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-renovacao-cupom-sonar20-barras-fr-v2.webp",
+      "storage_filename": "hostinger-renovacao-cupom-sonar20-barras-fr-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/black-friday-hostinger-offres.json",
+        "content/reviews/hostinger-renouvellement-code-sonar20.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/black-friday-hostinger-offres.json",
+          "line": 204,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-fr-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/hostinger-renouvellement-code-sonar20.json",
+          "line": 155,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-fr-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 118723,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-fr-v2.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 210646,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-fr-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/78372e7ba2efe09fc2b2a4fc1e30c90d3499a2de8ea36e84bbd766bf0eea2e8d/hostinger-renovacao-cupom-sonar20-barras-fr-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/78372e7ba2efe09fc2b2a4fc1e30c90d3499a2de8ea36e84bbd766bf0eea2e8d/hostinger-renovacao-cupom-sonar20-barras-fr-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:21:15.416Z",
+      "verification_etag_or_digest": "78372e7ba2efe09fc2b2a4fc1e30c90d3499a2de8ea36e84bbd766bf0eea2e8d",
       "verification_status": "verified"
     },
     {
@@ -91611,6 +93260,68 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-it-v2.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-it-v2.webp",
+      "staged": true,
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 50304,
+      "sha256": "4208ce428c13fb70646c9a7fd4ad92fb692f4c29f7bbc8c97a93fe785d087094",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-renovacao-cupom-sonar20-barras-it-v2.webp",
+      "storage_filename": "hostinger-renovacao-cupom-sonar20-barras-it-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/black-friday-hostinger-offerte.json",
+        "content/reviews/hostinger-rinnovo-codice-sonar20.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/black-friday-hostinger-offerte.json",
+          "line": 205,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-it-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/hostinger-rinnovo-codice-sonar20.json",
+          "line": 94,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-it-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 119402,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-it-v2.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 211113,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-it-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/4208ce428c13fb70646c9a7fd4ad92fb692f4c29f7bbc8c97a93fe785d087094/hostinger-renovacao-cupom-sonar20-barras-it-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/4208ce428c13fb70646c9a7fd4ad92fb692f4c29f7bbc8c97a93fe785d087094/hostinger-renovacao-cupom-sonar20-barras-it-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:21:15.416Z",
+      "verification_etag_or_digest": "4208ce428c13fb70646c9a7fd4ad92fb692f4c29f7bbc8c97a93fe785d087094",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-it.webp",
       "local_url": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-it.webp",
       "media_kind": "image",
@@ -91692,6 +93403,68 @@
       "uploaded_at": null,
       "verified_at": "2026-11-05T01:52:39.588Z",
       "verification_etag_or_digest": "4efc90d22594ed352fbd2331e021e0d5bea555d57c997f23a5cf788d22d0e2eb",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ja-v2.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ja-v2.webp",
+      "staged": true,
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 53518,
+      "sha256": "e9d58f04d104fed77da50356ef01c9c6c541a325b432c4e6b544b5b7795c23ed",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-renovacao-cupom-sonar20-barras-ja-v2.webp",
+      "storage_filename": "hostinger-renovacao-cupom-sonar20-barras-ja-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-black-friday-ja.json",
+        "content/reviews/hostinger-renewal-sonar20-ja.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-black-friday-ja.json",
+          "line": 205,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ja-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/hostinger-renewal-sonar20-ja.json",
+          "line": 94,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ja-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 120078,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ja-v2.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 211641,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ja-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/e9d58f04d104fed77da50356ef01c9c6c541a325b432c4e6b544b5b7795c23ed/hostinger-renovacao-cupom-sonar20-barras-ja-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/e9d58f04d104fed77da50356ef01c9c6c541a325b432c4e6b544b5b7795c23ed/hostinger-renovacao-cupom-sonar20-barras-ja-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:21:15.416Z",
+      "verification_etag_or_digest": "e9d58f04d104fed77da50356ef01c9c6c541a325b432c4e6b544b5b7795c23ed",
       "verification_status": "verified"
     },
     {
@@ -91779,6 +93552,68 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ko-v2.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ko-v2.webp",
+      "staged": true,
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 50794,
+      "sha256": "523eb050d7d6e10b1579d42ef3858d58e236c553e9fc1ad5c568313483719a8e",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-renovacao-cupom-sonar20-barras-ko-v2.webp",
+      "storage_filename": "hostinger-renovacao-cupom-sonar20-barras-ko-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-black-friday-ko.json",
+        "content/reviews/hostinger-renewal-sonar20-ko.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-black-friday-ko.json",
+          "line": 204,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ko-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/hostinger-renewal-sonar20-ko.json",
+          "line": 155,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ko-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 119740,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ko-v2.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 211438,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ko-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/523eb050d7d6e10b1579d42ef3858d58e236c553e9fc1ad5c568313483719a8e/hostinger-renovacao-cupom-sonar20-barras-ko-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/523eb050d7d6e10b1579d42ef3858d58e236c553e9fc1ad5c568313483719a8e/hostinger-renovacao-cupom-sonar20-barras-ko-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:21:15.416Z",
+      "verification_etag_or_digest": "523eb050d7d6e10b1579d42ef3858d58e236c553e9fc1ad5c568313483719a8e",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ko.webp",
       "local_url": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ko.webp",
       "media_kind": "image",
@@ -91860,6 +93695,83 @@
       "uploaded_at": null,
       "verified_at": "2026-11-05T01:52:39.588Z",
       "verification_etag_or_digest": "8f0694922ddfa4e1d8e84609bcff4aea3ccc6d1d6c4dc9f048ebae06818545c6",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-pt-v2.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-pt-v2.webp",
+      "staged": true,
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 61452,
+      "sha256": "5be747ca9981cc14999ecc0e6b65df3531a341f66d7536fbd040f3160f7376af",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-renovacao-cupom-sonar20-barras-pt-v2.webp",
+      "storage_filename": "hostinger-renovacao-cupom-sonar20-barras-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/black-friday-hostinger.json",
+        "content/reviews/hostinger-ou-godaddy.json",
+        "content/reviews/hostinger-renovacao-cupom-sonar20.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/black-friday-hostinger.json",
+          "line": 221,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-pt-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/hostinger-ou-godaddy.json",
+          "line": 229,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-pt-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/hostinger-renovacao-cupom-sonar20.json",
+          "line": 161,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-pt-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 117690,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-pt-v2.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 209847,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-pt-v2.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 217674,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-pt-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/5be747ca9981cc14999ecc0e6b65df3531a341f66d7536fbd040f3160f7376af/hostinger-renovacao-cupom-sonar20-barras-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/5be747ca9981cc14999ecc0e6b65df3531a341f66d7536fbd040f3160f7376af/hostinger-renovacao-cupom-sonar20-barras-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:21:15.416Z",
+      "verification_etag_or_digest": "5be747ca9981cc14999ecc0e6b65df3531a341f66d7536fbd040f3160f7376af",
       "verification_status": "verified"
     },
     {
@@ -91947,6 +93859,68 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hans-v2.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hans-v2.webp",
+      "staged": true,
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 56462,
+      "sha256": "259dd867bbdda958e49b8ceeb24c205028106165717690bab7f1d876a6295eb5",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-renovacao-cupom-sonar20-barras-zh-hans-v2.webp",
+      "storage_filename": "hostinger-renovacao-cupom-sonar20-barras-zh-hans-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-black-friday-zh-hans.json",
+        "content/reviews/hostinger-renewal-sonar20-zh-hans.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-black-friday-zh-hans.json",
+          "line": 205,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hans-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/hostinger-renewal-sonar20-zh-hans.json",
+          "line": 155,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hans-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 120755,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hans-v2.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 212230,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hans-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/259dd867bbdda958e49b8ceeb24c205028106165717690bab7f1d876a6295eb5/hostinger-renovacao-cupom-sonar20-barras-zh-hans-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/259dd867bbdda958e49b8ceeb24c205028106165717690bab7f1d876a6295eb5/hostinger-renovacao-cupom-sonar20-barras-zh-hans-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:21:15.416Z",
+      "verification_etag_or_digest": "259dd867bbdda958e49b8ceeb24c205028106165717690bab7f1d876a6295eb5",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hans.webp",
       "local_url": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hans.webp",
       "media_kind": "image",
@@ -92028,6 +94002,83 @@
       "uploaded_at": null,
       "verified_at": "2026-11-05T01:52:39.588Z",
       "verification_etag_or_digest": "1489b6312d20ab4dc02926f03d31beefd6b08f37126266bba841fb3e6e7779b9",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hant-v2.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hant-v2.webp",
+      "staged": true,
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 56992,
+      "sha256": "a9fd03c8947820ebd7117f1f86579b9393d779978424dc20dd09c393f95e24bb",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-renovacao-cupom-sonar20-barras-zh-hant-v2.webp",
+      "storage_filename": "hostinger-renovacao-cupom-sonar20-barras-zh-hant-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-black-friday-zh-hant.json",
+        "content/reviews/hostinger-or-godaddy-zh-hant.json",
+        "content/reviews/hostinger-renewal-sonar20-zh-hant.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-black-friday-zh-hant.json",
+          "line": 205,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hant-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/hostinger-or-godaddy-zh-hant.json",
+          "line": 183,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hant-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/hostinger-renewal-sonar20-zh-hant.json",
+          "line": 155,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hant-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 120417,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hant-v2.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 211966,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hant-v2.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 220558,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hant-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/a9fd03c8947820ebd7117f1f86579b9393d779978424dc20dd09c393f95e24bb/hostinger-renovacao-cupom-sonar20-barras-zh-hant-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/a9fd03c8947820ebd7117f1f86579b9393d779978424dc20dd09c393f95e24bb/hostinger-renovacao-cupom-sonar20-barras-zh-hant-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:21:15.416Z",
+      "verification_etag_or_digest": "a9fd03c8947820ebd7117f1f86579b9393d779978424dc20dd09c393f95e24bb",
       "verification_status": "verified"
     },
     {
@@ -94859,6 +96910,512 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-ar.webp",
+      "local_url": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-ar.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 21760,
+      "sha256": "6eaf5e06a59d5e8f0e63958c4cc7cd873262664e2de727c060f18ee4d4fb1afc",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "melhor-vps-para-openclaw-qual-kvm-v2-ar.webp",
+      "storage_filename": "melhor-vps-para-openclaw-qual-kvm-v2-ar.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/best-vps-for-openclaw-ar.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/best-vps-for-openclaw-ar.json",
+          "line": 108,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-ar.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 317621,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-ar.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/6eaf5e06a59d5e8f0e63958c4cc7cd873262664e2de727c060f18ee4d4fb1afc/melhor-vps-para-openclaw-qual-kvm-v2-ar.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/6eaf5e06a59d5e8f0e63958c4cc7cd873262664e2de727c060f18ee4d4fb1afc/melhor-vps-para-openclaw-qual-kvm-v2-ar.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T06:10:25.602Z",
+      "verification_etag_or_digest": "6eaf5e06a59d5e8f0e63958c4cc7cd873262664e2de727c060f18ee4d4fb1afc",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-de.webp",
+      "local_url": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-de.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 37752,
+      "sha256": "cb132db77ff6f633de718a0244c6621c8e061faf10b5740e4991244cfbd183c7",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "melhor-vps-para-openclaw-qual-kvm-v2-de.webp",
+      "storage_filename": "melhor-vps-para-openclaw-qual-kvm-v2-de.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/bester-vps-fuer-openclaw.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/bester-vps-fuer-openclaw.json",
+          "line": 107,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-de.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 134506,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-de.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/cb132db77ff6f633de718a0244c6621c8e061faf10b5740e4991244cfbd183c7/melhor-vps-para-openclaw-qual-kvm-v2-de.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/cb132db77ff6f633de718a0244c6621c8e061faf10b5740e4991244cfbd183c7/melhor-vps-para-openclaw-qual-kvm-v2-de.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T06:10:25.934Z",
+      "verification_etag_or_digest": "cb132db77ff6f633de718a0244c6621c8e061faf10b5740e4991244cfbd183c7",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-en.webp",
+      "local_url": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-en.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 31258,
+      "sha256": "dd071e3e3d9cdf9a8571485ad95013b55092b7f3869433ac23896c9c12af136c",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "melhor-vps-para-openclaw-qual-kvm-v2-en.webp",
+      "storage_filename": "melhor-vps-para-openclaw-qual-kvm-v2-en.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/best-vps-for-openclaw.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/best-vps-for-openclaw.json",
+          "line": 108,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-en.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 134227,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-en.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/dd071e3e3d9cdf9a8571485ad95013b55092b7f3869433ac23896c9c12af136c/melhor-vps-para-openclaw-qual-kvm-v2-en.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/dd071e3e3d9cdf9a8571485ad95013b55092b7f3869433ac23896c9c12af136c/melhor-vps-para-openclaw-qual-kvm-v2-en.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T06:10:26.264Z",
+      "verification_etag_or_digest": "dd071e3e3d9cdf9a8571485ad95013b55092b7f3869433ac23896c9c12af136c",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-es.webp",
+      "local_url": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-es.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 33940,
+      "sha256": "b793ab0e60c80e020d67f2e67405d27d1c89142642322a64b6e911478588f8d8",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "melhor-vps-para-openclaw-qual-kvm-v2-es.webp",
+      "storage_filename": "melhor-vps-para-openclaw-qual-kvm-v2-es.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/mejor-vps-para-openclaw.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/mejor-vps-para-openclaw.json",
+          "line": 108,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-es.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 135067,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-es.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/b793ab0e60c80e020d67f2e67405d27d1c89142642322a64b6e911478588f8d8/melhor-vps-para-openclaw-qual-kvm-v2-es.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/b793ab0e60c80e020d67f2e67405d27d1c89142642322a64b6e911478588f8d8/melhor-vps-para-openclaw-qual-kvm-v2-es.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T06:10:26.612Z",
+      "verification_etag_or_digest": "b793ab0e60c80e020d67f2e67405d27d1c89142642322a64b6e911478588f8d8",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-fr.webp",
+      "local_url": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-fr.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 36604,
+      "sha256": "1d03ad244781ebb105b698da2c413121705d8a0d0cdf9f0f0520a845a5963c79",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "melhor-vps-para-openclaw-qual-kvm-v2-fr.webp",
+      "storage_filename": "melhor-vps-para-openclaw-qual-kvm-v2-fr.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/meilleur-vps-pour-openclaw.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/meilleur-vps-pour-openclaw.json",
+          "line": 108,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-fr.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 134787,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-fr.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/1d03ad244781ebb105b698da2c413121705d8a0d0cdf9f0f0520a845a5963c79/melhor-vps-para-openclaw-qual-kvm-v2-fr.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/1d03ad244781ebb105b698da2c413121705d8a0d0cdf9f0f0520a845a5963c79/melhor-vps-para-openclaw-qual-kvm-v2-fr.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T06:10:26.935Z",
+      "verification_etag_or_digest": "1d03ad244781ebb105b698da2c413121705d8a0d0cdf9f0f0520a845a5963c79",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-it.webp",
+      "local_url": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-it.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 34684,
+      "sha256": "321b0ae2b6ca331a8d4522b5540e2b3282d3b653b1dc2b2448fe1e68153c721c",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "melhor-vps-para-openclaw-qual-kvm-v2-it.webp",
+      "storage_filename": "melhor-vps-para-openclaw-qual-kvm-v2-it.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/miglior-vps-per-openclaw.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/miglior-vps-per-openclaw.json",
+          "line": 107,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-it.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 135642,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-it.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/321b0ae2b6ca331a8d4522b5540e2b3282d3b653b1dc2b2448fe1e68153c721c/melhor-vps-para-openclaw-qual-kvm-v2-it.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/321b0ae2b6ca331a8d4522b5540e2b3282d3b653b1dc2b2448fe1e68153c721c/melhor-vps-para-openclaw-qual-kvm-v2-it.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T06:10:27.269Z",
+      "verification_etag_or_digest": "321b0ae2b6ca331a8d4522b5540e2b3282d3b653b1dc2b2448fe1e68153c721c",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-ja.webp",
+      "local_url": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-ja.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 31418,
+      "sha256": "357e9700da4790bfad698bd040aeab2a1a09b244e80273e951dcf1034b0a69fa",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "melhor-vps-para-openclaw-qual-kvm-v2-ja.webp",
+      "storage_filename": "melhor-vps-para-openclaw-qual-kvm-v2-ja.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/best-vps-for-openclaw-ja.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/best-vps-for-openclaw-ja.json",
+          "line": 108,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-ja.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 133107,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-ja.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/357e9700da4790bfad698bd040aeab2a1a09b244e80273e951dcf1034b0a69fa/melhor-vps-para-openclaw-qual-kvm-v2-ja.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/357e9700da4790bfad698bd040aeab2a1a09b244e80273e951dcf1034b0a69fa/melhor-vps-para-openclaw-qual-kvm-v2-ja.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T06:10:27.619Z",
+      "verification_etag_or_digest": "357e9700da4790bfad698bd040aeab2a1a09b244e80273e951dcf1034b0a69fa",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-ko.webp",
+      "local_url": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-ko.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 22444,
+      "sha256": "4b41003bf057e6f83582d16a83ad85f2b0a8355c0f664ec13ada985265a0ac5d",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "melhor-vps-para-openclaw-qual-kvm-v2-ko.webp",
+      "storage_filename": "melhor-vps-para-openclaw-qual-kvm-v2-ko.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/best-vps-for-openclaw-ko.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/best-vps-for-openclaw-ko.json",
+          "line": 107,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-ko.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 133386,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-ko.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/4b41003bf057e6f83582d16a83ad85f2b0a8355c0f664ec13ada985265a0ac5d/melhor-vps-para-openclaw-qual-kvm-v2-ko.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/4b41003bf057e6f83582d16a83ad85f2b0a8355c0f664ec13ada985265a0ac5d/melhor-vps-para-openclaw-qual-kvm-v2-ko.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T06:10:27.966Z",
+      "verification_etag_or_digest": "4b41003bf057e6f83582d16a83ad85f2b0a8355c0f664ec13ada985265a0ac5d",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-pt.webp",
+      "local_url": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-pt.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 33374,
+      "sha256": "c8e3e939569efc946d233817f717ad20b41d66701d7d6402bb29ceb01947f166",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "melhor-vps-para-openclaw-qual-kvm-v2-pt.webp",
+      "storage_filename": "melhor-vps-para-openclaw-qual-kvm-v2-pt.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/melhor-vps-para-openclaw.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/melhor-vps-para-openclaw.json",
+          "line": 107,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-pt.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 135346,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-pt.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/c8e3e939569efc946d233817f717ad20b41d66701d7d6402bb29ceb01947f166/melhor-vps-para-openclaw-qual-kvm-v2-pt.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/c8e3e939569efc946d233817f717ad20b41d66701d7d6402bb29ceb01947f166/melhor-vps-para-openclaw-qual-kvm-v2-pt.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T06:10:28.306Z",
+      "verification_etag_or_digest": "c8e3e939569efc946d233817f717ad20b41d66701d7d6402bb29ceb01947f166",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-zh-hans.webp",
+      "local_url": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-zh-hans.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 29678,
+      "sha256": "56f09b09d69b88114cb90ac97f43d525d12373518b3bc1451dc2062859a3613a",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "melhor-vps-para-openclaw-qual-kvm-v2-zh-hans.webp",
+      "storage_filename": "melhor-vps-para-openclaw-qual-kvm-v2-zh-hans.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/best-vps-for-openclaw-zh-hans.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/best-vps-for-openclaw-zh-hans.json",
+          "line": 108,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-zh-hans.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 133667,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-zh-hans.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/56f09b09d69b88114cb90ac97f43d525d12373518b3bc1451dc2062859a3613a/melhor-vps-para-openclaw-qual-kvm-v2-zh-hans.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/56f09b09d69b88114cb90ac97f43d525d12373518b3bc1451dc2062859a3613a/melhor-vps-para-openclaw-qual-kvm-v2-zh-hans.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T06:10:28.676Z",
+      "verification_etag_or_digest": "56f09b09d69b88114cb90ac97f43d525d12373518b3bc1451dc2062859a3613a",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-zh-hant.webp",
+      "local_url": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-zh-hant.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 30858,
+      "sha256": "660e025e6e2392a89cb045cb9de581eeba786b6c65595d84bfba0f3b3b144a38",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "melhor-vps-para-openclaw-qual-kvm-v2-zh-hant.webp",
+      "storage_filename": "melhor-vps-para-openclaw-qual-kvm-v2-zh-hant.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/best-vps-for-openclaw-zh-hant.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/best-vps-for-openclaw-zh-hant.json",
+          "line": 108,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-zh-hant.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 133947,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-zh-hant.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/660e025e6e2392a89cb045cb9de581eeba786b6c65595d84bfba0f3b3b144a38/melhor-vps-para-openclaw-qual-kvm-v2-zh-hant.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/660e025e6e2392a89cb045cb9de581eeba786b6c65595d84bfba0f3b3b144a38/melhor-vps-para-openclaw-qual-kvm-v2-zh-hant.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T06:10:29.011Z",
+      "verification_etag_or_digest": "660e025e6e2392a89cb045cb9de581eeba786b6c65595d84bfba0f3b3b144a38",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-zh-hans.webp",
       "local_url": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-zh-hans.webp",
       "media_kind": "image",
@@ -94964,6 +97521,1018 @@
       "uploaded_at": null,
       "verified_at": "2026-10-21T21:43:07.241Z",
       "verification_etag_or_digest": "e36d5632e1cc92e3452adad2dd05b14b742774dd66a0e824fb4b56068835b40f",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-ar.webp",
+      "local_url": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-ar.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 39762,
+      "sha256": "d36de5281afc989b73f4ac71652b047390c6e3c22b7dc2bda0b643275a6877a1",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "n8n-hostinger-gerenciado-ou-vps-hero-ar.webp",
+      "storage_filename": "n8n-hostinger-gerenciado-ou-vps-hero-ar.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/n8n-hostinger-managed-or-vps-ar.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/n8n-hostinger-managed-or-vps-ar.json",
+          "line": 33,
+          "column": 13,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-ar.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 376193,
+          "column": 15,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-ar.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/d36de5281afc989b73f4ac71652b047390c6e3c22b7dc2bda0b643275a6877a1/n8n-hostinger-gerenciado-ou-vps-hero-ar.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/d36de5281afc989b73f4ac71652b047390c6e3c22b7dc2bda0b643275a6877a1/n8n-hostinger-gerenciado-ou-vps-hero-ar.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:45.252Z",
+      "verification_etag_or_digest": "d36de5281afc989b73f4ac71652b047390c6e3c22b7dc2bda0b643275a6877a1",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-de.webp",
+      "local_url": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-de.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 44266,
+      "sha256": "aa6f4ab97c3c35288171beb42ecdf3d0856ee15102b6198a3744ad743018ddca",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "n8n-hostinger-gerenciado-ou-vps-hero-de.webp",
+      "storage_filename": "n8n-hostinger-gerenciado-ou-vps-hero-de.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/n8n-hostinger-verwaltet-oder-vps.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/n8n-hostinger-verwaltet-oder-vps.json",
+          "line": 33,
+          "column": 13,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-de.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 374573,
+          "column": 15,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-de.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/aa6f4ab97c3c35288171beb42ecdf3d0856ee15102b6198a3744ad743018ddca/n8n-hostinger-gerenciado-ou-vps-hero-de.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/aa6f4ab97c3c35288171beb42ecdf3d0856ee15102b6198a3744ad743018ddca/n8n-hostinger-gerenciado-ou-vps-hero-de.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:45.575Z",
+      "verification_etag_or_digest": "aa6f4ab97c3c35288171beb42ecdf3d0856ee15102b6198a3744ad743018ddca",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-en.webp",
+      "local_url": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-en.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 42728,
+      "sha256": "126a610f36a7ca756e6d3f56431a321d6aabb5ff99d2a9d0a1756d6f5f2365ce",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "n8n-hostinger-gerenciado-ou-vps-hero-en.webp",
+      "storage_filename": "n8n-hostinger-gerenciado-ou-vps-hero-en.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/n8n-hostinger-managed-or-vps.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/n8n-hostinger-managed-or-vps.json",
+          "line": 33,
+          "column": 13,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-en.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 373763,
+          "column": 15,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-en.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/126a610f36a7ca756e6d3f56431a321d6aabb5ff99d2a9d0a1756d6f5f2365ce/n8n-hostinger-gerenciado-ou-vps-hero-en.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/126a610f36a7ca756e6d3f56431a321d6aabb5ff99d2a9d0a1756d6f5f2365ce/n8n-hostinger-gerenciado-ou-vps-hero-en.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:45.884Z",
+      "verification_etag_or_digest": "126a610f36a7ca756e6d3f56431a321d6aabb5ff99d2a9d0a1756d6f5f2365ce",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-es.webp",
+      "local_url": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-es.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 43732,
+      "sha256": "2489e2b2c58785c229d81bdaee94622e4ea08e5314d3d15477eaa4dda029a4a1",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "n8n-hostinger-gerenciado-ou-vps-hero-es.webp",
+      "storage_filename": "n8n-hostinger-gerenciado-ou-vps-hero-es.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/n8n-hostinger-gestionado-o-vps.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/n8n-hostinger-gestionado-o-vps.json",
+          "line": 33,
+          "column": 13,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-es.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 374033,
+          "column": 15,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-es.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/2489e2b2c58785c229d81bdaee94622e4ea08e5314d3d15477eaa4dda029a4a1/n8n-hostinger-gerenciado-ou-vps-hero-es.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/2489e2b2c58785c229d81bdaee94622e4ea08e5314d3d15477eaa4dda029a4a1/n8n-hostinger-gerenciado-ou-vps-hero-es.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:46.188Z",
+      "verification_etag_or_digest": "2489e2b2c58785c229d81bdaee94622e4ea08e5314d3d15477eaa4dda029a4a1",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-fr.webp",
+      "local_url": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-fr.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 40990,
+      "sha256": "f68b8db99ad38609d1465b4610f6d6c02ea9e126e9603283294ee063d5a5b24f",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "n8n-hostinger-gerenciado-ou-vps-hero-fr.webp",
+      "storage_filename": "n8n-hostinger-gerenciado-ou-vps-hero-fr.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/n8n-hostinger-gere-ou-vps.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/n8n-hostinger-gere-ou-vps.json",
+          "line": 33,
+          "column": 13,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-fr.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 374303,
+          "column": 15,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-fr.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/f68b8db99ad38609d1465b4610f6d6c02ea9e126e9603283294ee063d5a5b24f/n8n-hostinger-gerenciado-ou-vps-hero-fr.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/f68b8db99ad38609d1465b4610f6d6c02ea9e126e9603283294ee063d5a5b24f/n8n-hostinger-gerenciado-ou-vps-hero-fr.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:46.487Z",
+      "verification_etag_or_digest": "f68b8db99ad38609d1465b4610f6d6c02ea9e126e9603283294ee063d5a5b24f",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-it.webp",
+      "local_url": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-it.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 41700,
+      "sha256": "f15c86a02956cf8d5cf201d59fdd9f237f8d4df50fba4547cd749d6b8e751804",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "n8n-hostinger-gerenciado-ou-vps-hero-it.webp",
+      "storage_filename": "n8n-hostinger-gerenciado-ou-vps-hero-it.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/n8n-hostinger-gestito-o-vps.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/n8n-hostinger-gestito-o-vps.json",
+          "line": 33,
+          "column": 13,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-it.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 374843,
+          "column": 15,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-it.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/f15c86a02956cf8d5cf201d59fdd9f237f8d4df50fba4547cd749d6b8e751804/n8n-hostinger-gerenciado-ou-vps-hero-it.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/f15c86a02956cf8d5cf201d59fdd9f237f8d4df50fba4547cd749d6b8e751804/n8n-hostinger-gerenciado-ou-vps-hero-it.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:46.783Z",
+      "verification_etag_or_digest": "f15c86a02956cf8d5cf201d59fdd9f237f8d4df50fba4547cd749d6b8e751804",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-ja.webp",
+      "local_url": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-ja.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 43388,
+      "sha256": "89ade48bf5bce16539c8e7377d07821f60b37cc5124e2dca36cd3fcdde4a93bd",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "n8n-hostinger-gerenciado-ou-vps-hero-ja.webp",
+      "storage_filename": "n8n-hostinger-gerenciado-ou-vps-hero-ja.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/n8n-hostinger-managed-or-vps-ja.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/n8n-hostinger-managed-or-vps-ja.json",
+          "line": 33,
+          "column": 13,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-ja.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 375113,
+          "column": 15,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-ja.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/89ade48bf5bce16539c8e7377d07821f60b37cc5124e2dca36cd3fcdde4a93bd/n8n-hostinger-gerenciado-ou-vps-hero-ja.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/89ade48bf5bce16539c8e7377d07821f60b37cc5124e2dca36cd3fcdde4a93bd/n8n-hostinger-gerenciado-ou-vps-hero-ja.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:47.108Z",
+      "verification_etag_or_digest": "89ade48bf5bce16539c8e7377d07821f60b37cc5124e2dca36cd3fcdde4a93bd",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-ko.webp",
+      "local_url": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-ko.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 40992,
+      "sha256": "9e22518567f65b7b3fd47253be93e581b3d43f02501e41f9142bc22c3b9f9954",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "n8n-hostinger-gerenciado-ou-vps-hero-ko.webp",
+      "storage_filename": "n8n-hostinger-gerenciado-ou-vps-hero-ko.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/n8n-hostinger-managed-or-vps-ko.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/n8n-hostinger-managed-or-vps-ko.json",
+          "line": 33,
+          "column": 13,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-ko.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 375383,
+          "column": 15,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-ko.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/9e22518567f65b7b3fd47253be93e581b3d43f02501e41f9142bc22c3b9f9954/n8n-hostinger-gerenciado-ou-vps-hero-ko.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/9e22518567f65b7b3fd47253be93e581b3d43f02501e41f9142bc22c3b9f9954/n8n-hostinger-gerenciado-ou-vps-hero-ko.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:47.570Z",
+      "verification_etag_or_digest": "9e22518567f65b7b3fd47253be93e581b3d43f02501e41f9142bc22c3b9f9954",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-pt.webp",
+      "local_url": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-pt.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 44060,
+      "sha256": "1507ef2d264ec8e9fa4ab26a789da03ef42a7a4a60ab295e3ada686dfb286767",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "n8n-hostinger-gerenciado-ou-vps-hero-pt.webp",
+      "storage_filename": "n8n-hostinger-gerenciado-ou-vps-hero-pt.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/n8n-hostinger-gerenciado-ou-vps.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/n8n-hostinger-gerenciado-ou-vps.json",
+          "line": 32,
+          "column": 13,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-pt.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 373306,
+          "column": 15,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-pt.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/1507ef2d264ec8e9fa4ab26a789da03ef42a7a4a60ab295e3ada686dfb286767/n8n-hostinger-gerenciado-ou-vps-hero-pt.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/1507ef2d264ec8e9fa4ab26a789da03ef42a7a4a60ab295e3ada686dfb286767/n8n-hostinger-gerenciado-ou-vps-hero-pt.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:47.873Z",
+      "verification_etag_or_digest": "1507ef2d264ec8e9fa4ab26a789da03ef42a7a4a60ab295e3ada686dfb286767",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-zh-hans.webp",
+      "local_url": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-zh-hans.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 43136,
+      "sha256": "a079c76a865f8d7327dc2fdc3118923bbd014ef9ea5943c6102a6c5403b8219b",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "n8n-hostinger-gerenciado-ou-vps-hero-zh-hans.webp",
+      "storage_filename": "n8n-hostinger-gerenciado-ou-vps-hero-zh-hans.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/n8n-hostinger-managed-or-vps-zh-hans.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/n8n-hostinger-managed-or-vps-zh-hans.json",
+          "line": 33,
+          "column": 13,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-zh-hans.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 375923,
+          "column": 15,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-zh-hans.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/a079c76a865f8d7327dc2fdc3118923bbd014ef9ea5943c6102a6c5403b8219b/n8n-hostinger-gerenciado-ou-vps-hero-zh-hans.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/a079c76a865f8d7327dc2fdc3118923bbd014ef9ea5943c6102a6c5403b8219b/n8n-hostinger-gerenciado-ou-vps-hero-zh-hans.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:48.177Z",
+      "verification_etag_or_digest": "a079c76a865f8d7327dc2fdc3118923bbd014ef9ea5943c6102a6c5403b8219b",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-zh-hant.webp",
+      "local_url": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-zh-hant.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 43212,
+      "sha256": "e675f6c26ffe8762a1bc83c02d0d7ce2fdd834689ed110943c512e515e3cdb2c",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "n8n-hostinger-gerenciado-ou-vps-hero-zh-hant.webp",
+      "storage_filename": "n8n-hostinger-gerenciado-ou-vps-hero-zh-hant.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/n8n-hostinger-managed-or-vps-zh-hant.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/n8n-hostinger-managed-or-vps-zh-hant.json",
+          "line": 33,
+          "column": 13,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-zh-hant.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 375653,
+          "column": 15,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-zh-hant.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/e675f6c26ffe8762a1bc83c02d0d7ce2fdd834689ed110943c512e515e3cdb2c/n8n-hostinger-gerenciado-ou-vps-hero-zh-hant.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/e675f6c26ffe8762a1bc83c02d0d7ce2fdd834689ed110943c512e515e3cdb2c/n8n-hostinger-gerenciado-ou-vps-hero-zh-hant.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:48.448Z",
+      "verification_etag_or_digest": "e675f6c26ffe8762a1bc83c02d0d7ce2fdd834689ed110943c512e515e3cdb2c",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-ar.webp",
+      "local_url": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-ar.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 27534,
+      "sha256": "4b1cffcfe17eb9760e7aa6a24a34e9177f8a0320fda7a38c515733a202b9a01f",
+      "width": 1202,
+      "height": 541,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "n8n-hostinger-gerenciado-ou-vps-quadro-ar.webp",
+      "storage_filename": "n8n-hostinger-gerenciado-ou-vps-quadro-ar.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/n8n-hostinger-managed-or-vps-ar.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/n8n-hostinger-managed-or-vps-ar.json",
+          "line": 88,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-ar.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 376248,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-ar.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/4b1cffcfe17eb9760e7aa6a24a34e9177f8a0320fda7a38c515733a202b9a01f/n8n-hostinger-gerenciado-ou-vps-quadro-ar.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/4b1cffcfe17eb9760e7aa6a24a34e9177f8a0320fda7a38c515733a202b9a01f/n8n-hostinger-gerenciado-ou-vps-quadro-ar.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:48.723Z",
+      "verification_etag_or_digest": "4b1cffcfe17eb9760e7aa6a24a34e9177f8a0320fda7a38c515733a202b9a01f",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-de.webp",
+      "local_url": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-de.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 29912,
+      "sha256": "3ff3bd382d197d7a0f5a6c49b22c7bbe9ab75fa69b1a0f40d6e1b49e95e8f7d1",
+      "width": 1202,
+      "height": 577,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "n8n-hostinger-gerenciado-ou-vps-quadro-de.webp",
+      "storage_filename": "n8n-hostinger-gerenciado-ou-vps-quadro-de.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/n8n-hostinger-verwaltet-oder-vps.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/n8n-hostinger-verwaltet-oder-vps.json",
+          "line": 88,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-de.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 374628,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-de.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/3ff3bd382d197d7a0f5a6c49b22c7bbe9ab75fa69b1a0f40d6e1b49e95e8f7d1/n8n-hostinger-gerenciado-ou-vps-quadro-de.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/3ff3bd382d197d7a0f5a6c49b22c7bbe9ab75fa69b1a0f40d6e1b49e95e8f7d1/n8n-hostinger-gerenciado-ou-vps-quadro-de.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:49.039Z",
+      "verification_etag_or_digest": "3ff3bd382d197d7a0f5a6c49b22c7bbe9ab75fa69b1a0f40d6e1b49e95e8f7d1",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-en.webp",
+      "local_url": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-en.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 27026,
+      "sha256": "98a561a0996a51f1af48a9086bcaafa6d32f02e76c5fc4ec57fbb0b5b4a94dc1",
+      "width": 1202,
+      "height": 541,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "n8n-hostinger-gerenciado-ou-vps-quadro-en.webp",
+      "storage_filename": "n8n-hostinger-gerenciado-ou-vps-quadro-en.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/n8n-hostinger-managed-or-vps.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/n8n-hostinger-managed-or-vps.json",
+          "line": 88,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-en.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 373818,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-en.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/98a561a0996a51f1af48a9086bcaafa6d32f02e76c5fc4ec57fbb0b5b4a94dc1/n8n-hostinger-gerenciado-ou-vps-quadro-en.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/98a561a0996a51f1af48a9086bcaafa6d32f02e76c5fc4ec57fbb0b5b4a94dc1/n8n-hostinger-gerenciado-ou-vps-quadro-en.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:49.429Z",
+      "verification_etag_or_digest": "98a561a0996a51f1af48a9086bcaafa6d32f02e76c5fc4ec57fbb0b5b4a94dc1",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-es.webp",
+      "local_url": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-es.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 30652,
+      "sha256": "d4911e2ff89c53abf0edc2b0f9366d6b74ecd79d41b109bd0b34f16b209b241c",
+      "width": 1202,
+      "height": 577,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "n8n-hostinger-gerenciado-ou-vps-quadro-es.webp",
+      "storage_filename": "n8n-hostinger-gerenciado-ou-vps-quadro-es.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/n8n-hostinger-gestionado-o-vps.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/n8n-hostinger-gestionado-o-vps.json",
+          "line": 88,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-es.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 374088,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-es.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/d4911e2ff89c53abf0edc2b0f9366d6b74ecd79d41b109bd0b34f16b209b241c/n8n-hostinger-gerenciado-ou-vps-quadro-es.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/d4911e2ff89c53abf0edc2b0f9366d6b74ecd79d41b109bd0b34f16b209b241c/n8n-hostinger-gerenciado-ou-vps-quadro-es.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:49.737Z",
+      "verification_etag_or_digest": "d4911e2ff89c53abf0edc2b0f9366d6b74ecd79d41b109bd0b34f16b209b241c",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-fr.webp",
+      "local_url": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-fr.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 29468,
+      "sha256": "48c476cc505c651bb844ece1694b60019198eb62e9c0786e863423992852006c",
+      "width": 1202,
+      "height": 541,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "n8n-hostinger-gerenciado-ou-vps-quadro-fr.webp",
+      "storage_filename": "n8n-hostinger-gerenciado-ou-vps-quadro-fr.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/n8n-hostinger-gere-ou-vps.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/n8n-hostinger-gere-ou-vps.json",
+          "line": 88,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-fr.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 374358,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-fr.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/48c476cc505c651bb844ece1694b60019198eb62e9c0786e863423992852006c/n8n-hostinger-gerenciado-ou-vps-quadro-fr.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/48c476cc505c651bb844ece1694b60019198eb62e9c0786e863423992852006c/n8n-hostinger-gerenciado-ou-vps-quadro-fr.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:50.029Z",
+      "verification_etag_or_digest": "48c476cc505c651bb844ece1694b60019198eb62e9c0786e863423992852006c",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-it.webp",
+      "local_url": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-it.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 28448,
+      "sha256": "790648493d5872fa68694c092a00f24b4902ad1cea8a716db9b023d94c30c41c",
+      "width": 1202,
+      "height": 541,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "n8n-hostinger-gerenciado-ou-vps-quadro-it.webp",
+      "storage_filename": "n8n-hostinger-gerenciado-ou-vps-quadro-it.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/n8n-hostinger-gestito-o-vps.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/n8n-hostinger-gestito-o-vps.json",
+          "line": 88,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-it.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 374898,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-it.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/790648493d5872fa68694c092a00f24b4902ad1cea8a716db9b023d94c30c41c/n8n-hostinger-gerenciado-ou-vps-quadro-it.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/790648493d5872fa68694c092a00f24b4902ad1cea8a716db9b023d94c30c41c/n8n-hostinger-gerenciado-ou-vps-quadro-it.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:50.307Z",
+      "verification_etag_or_digest": "790648493d5872fa68694c092a00f24b4902ad1cea8a716db9b023d94c30c41c",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-ja.webp",
+      "local_url": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-ja.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 26708,
+      "sha256": "91d7961a9b880fd6feb5def1322136b70db8921f674e84104618a2e6b4413b4d",
+      "width": 1202,
+      "height": 634,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "n8n-hostinger-gerenciado-ou-vps-quadro-ja.webp",
+      "storage_filename": "n8n-hostinger-gerenciado-ou-vps-quadro-ja.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/n8n-hostinger-managed-or-vps-ja.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/n8n-hostinger-managed-or-vps-ja.json",
+          "line": 88,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-ja.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 375168,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-ja.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/91d7961a9b880fd6feb5def1322136b70db8921f674e84104618a2e6b4413b4d/n8n-hostinger-gerenciado-ou-vps-quadro-ja.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/91d7961a9b880fd6feb5def1322136b70db8921f674e84104618a2e6b4413b4d/n8n-hostinger-gerenciado-ou-vps-quadro-ja.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:50.597Z",
+      "verification_etag_or_digest": "91d7961a9b880fd6feb5def1322136b70db8921f674e84104618a2e6b4413b4d",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-ko.webp",
+      "local_url": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-ko.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 23364,
+      "sha256": "1734a657e19eff09954ecd79c2e65d280a65009e06591855aa517b41a8456baa",
+      "width": 1202,
+      "height": 546,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "n8n-hostinger-gerenciado-ou-vps-quadro-ko.webp",
+      "storage_filename": "n8n-hostinger-gerenciado-ou-vps-quadro-ko.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/n8n-hostinger-managed-or-vps-ko.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/n8n-hostinger-managed-or-vps-ko.json",
+          "line": 88,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-ko.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 375438,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-ko.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/1734a657e19eff09954ecd79c2e65d280a65009e06591855aa517b41a8456baa/n8n-hostinger-gerenciado-ou-vps-quadro-ko.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/1734a657e19eff09954ecd79c2e65d280a65009e06591855aa517b41a8456baa/n8n-hostinger-gerenciado-ou-vps-quadro-ko.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:50.885Z",
+      "verification_etag_or_digest": "1734a657e19eff09954ecd79c2e65d280a65009e06591855aa517b41a8456baa",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-pt.webp",
+      "local_url": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-pt.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 28046,
+      "sha256": "c0469a7ac786ec21bb0c324db5a3e7e1531c8bdf40335846d22548a3daf7fe2e",
+      "width": 1202,
+      "height": 541,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "n8n-hostinger-gerenciado-ou-vps-quadro-pt.webp",
+      "storage_filename": "n8n-hostinger-gerenciado-ou-vps-quadro-pt.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/n8n-hostinger-gerenciado-ou-vps.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/n8n-hostinger-gerenciado-ou-vps.json",
+          "line": 87,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-pt.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 373361,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-pt.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/c0469a7ac786ec21bb0c324db5a3e7e1531c8bdf40335846d22548a3daf7fe2e/n8n-hostinger-gerenciado-ou-vps-quadro-pt.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/c0469a7ac786ec21bb0c324db5a3e7e1531c8bdf40335846d22548a3daf7fe2e/n8n-hostinger-gerenciado-ou-vps-quadro-pt.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:51.162Z",
+      "verification_etag_or_digest": "c0469a7ac786ec21bb0c324db5a3e7e1531c8bdf40335846d22548a3daf7fe2e",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-zh-hans.webp",
+      "local_url": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-zh-hans.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 28612,
+      "sha256": "9be4698d7bae5d85b50f94487ababe90515a5c9575c7f748ade39fd11de6f8c3",
+      "width": 1202,
+      "height": 546,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "n8n-hostinger-gerenciado-ou-vps-quadro-zh-hans.webp",
+      "storage_filename": "n8n-hostinger-gerenciado-ou-vps-quadro-zh-hans.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/n8n-hostinger-managed-or-vps-zh-hans.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/n8n-hostinger-managed-or-vps-zh-hans.json",
+          "line": 88,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-zh-hans.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 375978,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-zh-hans.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/9be4698d7bae5d85b50f94487ababe90515a5c9575c7f748ade39fd11de6f8c3/n8n-hostinger-gerenciado-ou-vps-quadro-zh-hans.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/9be4698d7bae5d85b50f94487ababe90515a5c9575c7f748ade39fd11de6f8c3/n8n-hostinger-gerenciado-ou-vps-quadro-zh-hans.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:51.457Z",
+      "verification_etag_or_digest": "9be4698d7bae5d85b50f94487ababe90515a5c9575c7f748ade39fd11de6f8c3",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-zh-hant.webp",
+      "local_url": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-zh-hant.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 26828,
+      "sha256": "01e12e711b0e8ccd103728079404cf028939e021eba3c174b158a39b063f6625",
+      "width": 1202,
+      "height": 545,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "n8n-hostinger-gerenciado-ou-vps-quadro-zh-hant.webp",
+      "storage_filename": "n8n-hostinger-gerenciado-ou-vps-quadro-zh-hant.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/n8n-hostinger-managed-or-vps-zh-hant.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/n8n-hostinger-managed-or-vps-zh-hant.json",
+          "line": 88,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-zh-hant.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 375708,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-zh-hant.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/01e12e711b0e8ccd103728079404cf028939e021eba3c174b158a39b063f6625/n8n-hostinger-gerenciado-ou-vps-quadro-zh-hant.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/01e12e711b0e8ccd103728079404cf028939e021eba3c174b158a39b063f6625/n8n-hostinger-gerenciado-ou-vps-quadro-zh-hant.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:12:51.739Z",
+      "verification_etag_or_digest": "01e12e711b0e8ccd103728079404cf028939e021eba3c174b158a39b063f6625",
       "verification_status": "verified"
     },
     {
@@ -236485,6 +240054,171 @@
       "verified_at": "2026-11-08T18:38:10.582Z",
       "verification_etag_or_digest": "2936db85d7619477767b7cfad1f30d14a215a55fbf77d7c84426e4ef3fe0982a",
       "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/toda-up/sutia-sem-costura-toda-up-comfort-slim-costas.webp",
+      "local_url": "/images/reviews/toda-up/sutia-sem-costura-toda-up-comfort-slim-costas.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 87332,
+      "sha256": "e63eb5512e73cd7f5381ce1b22bf4f5c36859ec8dd65539a353e2d9457520464",
+      "width": 1080,
+      "height": 1080,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "sutia-sem-costura-toda-up-comfort-slim-costas.webp",
+      "storage_filename": "sutia-sem-costura-toda-up-comfort-slim-costas.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/sutia-sem-costura-toda-up-ou-lupo.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/sutia-sem-costura-toda-up-ou-lupo.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/sutia-sem-costura-toda-up-ou-lupo.json",
+          "line": 151,
+          "column": 19,
+          "literal": "/images/reviews/toda-up/sutia-sem-costura-toda-up-comfort-slim-costas.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/sutia-sem-costura-toda-up-ou-lupo.md",
+          "line": 176,
+          "column": 43,
+          "literal": "/images/reviews/toda-up/sutia-sem-costura-toda-up-comfort-slim-costas.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 378554,
+          "column": 21,
+          "literal": "/images/reviews/toda-up/sutia-sem-costura-toda-up-comfort-slim-costas.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/e63eb5512e73cd7f5381ce1b22bf4f5c36859ec8dd65539a353e2d9457520464/sutia-sem-costura-toda-up-comfort-slim-costas.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/e63eb5512e73cd7f5381ce1b22bf4f5c36859ec8dd65539a353e2d9457520464/sutia-sem-costura-toda-up-comfort-slim-costas.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T06:07:14.139Z",
+      "verification_etag_or_digest": "e63eb5512e73cd7f5381ce1b22bf4f5c36859ec8dd65539a353e2d9457520464",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
+      "source_path": "public/images/reviews/toda-up/sutia-sem-costura-toda-up-comfort-up-preto.webp",
+      "local_url": "/images/reviews/toda-up/sutia-sem-costura-toda-up-comfort-up-preto.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 43154,
+      "sha256": "fbda7c456bc6fffbe3ae2850dbd5882f171ac5988dbb8b1eda4a5084c0d484a1",
+      "width": 1080,
+      "height": 1080,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "sutia-sem-costura-toda-up-comfort-up-preto.webp",
+      "storage_filename": "sutia-sem-costura-toda-up-comfort-up-preto.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/sutia-sem-costura-toda-up-ou-lupo.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/sutia-sem-costura-toda-up-ou-lupo.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/sutia-sem-costura-toda-up-ou-lupo.json",
+          "line": 159,
+          "column": 19,
+          "literal": "/images/reviews/toda-up/sutia-sem-costura-toda-up-comfort-up-preto.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/sutia-sem-costura-toda-up-ou-lupo.md",
+          "line": 177,
+          "column": 40,
+          "literal": "/images/reviews/toda-up/sutia-sem-costura-toda-up-comfort-up-preto.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 378562,
+          "column": 21,
+          "literal": "/images/reviews/toda-up/sutia-sem-costura-toda-up-comfort-up-preto.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/fbda7c456bc6fffbe3ae2850dbd5882f171ac5988dbb8b1eda4a5084c0d484a1/sutia-sem-costura-toda-up-comfort-up-preto.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/fbda7c456bc6fffbe3ae2850dbd5882f171ac5988dbb8b1eda4a5084c0d484a1/sutia-sem-costura-toda-up-comfort-up-preto.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T06:07:14.140Z",
+      "verification_etag_or_digest": "fbda7c456bc6fffbe3ae2850dbd5882f171ac5988dbb8b1eda4a5084c0d484a1",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
+      "source_path": "public/images/reviews/toda-up/sutia-sem-costura-toda-up-ou-lupo-hero-pt.webp",
+      "local_url": "/images/reviews/toda-up/sutia-sem-costura-toda-up-ou-lupo-hero-pt.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 64368,
+      "sha256": "87310d11ce592898576181e0fb6a483069df397de8fba4dc0ecc459e142fd56f",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "sutia-sem-costura-toda-up-ou-lupo-hero-pt.webp",
+      "storage_filename": "sutia-sem-costura-toda-up-ou-lupo-hero-pt.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/sutia-sem-costura-toda-up-ou-lupo.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/sutia-sem-costura-toda-up-ou-lupo.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/sutia-sem-costura-toda-up-ou-lupo.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/toda-up/sutia-sem-costura-toda-up-ou-lupo-hero-pt.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/sutia-sem-costura-toda-up-ou-lupo.md",
+          "line": 175,
+          "column": 18,
+          "literal": "/images/reviews/toda-up/sutia-sem-costura-toda-up-ou-lupo-hero-pt.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 378427,
+          "column": 15,
+          "literal": "/images/reviews/toda-up/sutia-sem-costura-toda-up-ou-lupo-hero-pt.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/87310d11ce592898576181e0fb6a483069df397de8fba4dc0ecc459e142fd56f/sutia-sem-costura-toda-up-ou-lupo-hero-pt.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/87310d11ce592898576181e0fb6a483069df397de8fba4dc0ecc459e142fd56f/sutia-sem-costura-toda-up-ou-lupo-hero-pt.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T06:07:14.140Z",
+      "verification_etag_or_digest": "87310d11ce592898576181e0fb6a483069df397de8fba4dc0ecc459e142fd56f",
+      "verification_status": "verified",
+      "staged": true
     },
     {
       "source_path": "public/images/reviews/toda-up/sutia-toda-up-qual-escolher-capa-discover.webp",

@@ -34,7 +34,7 @@
   "metaDescription": "Hostinger Horizons ahora es el creador con IA. ¿Vale la pena o WordPress? Cuadro por tipo de proyecto, comparación con Wix y Lovable y créditos de IA.",
   "publishedAt": "28 de octubre de 2026",
   "publishedAtISO": "2026-10-28",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -174,10 +174,72 @@
       ]
     },
     {
-      "heading": "Creador con IA o Wix (y Lovable)",
+      "heading": "Creador con IA o Wix",
       "paragraphs": [
-        "Wix es el constructor tradicional de arrastrar y soltar, con hosting propio. Tiene plan gratis en una dirección de Wix, y un dominio propio pide plan de pago. Si quieres un editor visual puro, Wix cumple. Si lo que pesa es poder llevarte el proyecto después, compara por lo que garantiza cada página: la del creador con IA dice que el código se puede exportar, y WordPress es software libre y se va a cualquier hosting.",
-        "Lovable es otra herramienta de vibe coding, la misma idea que el modo con IA del creador: describes, la IA programa. La diferencia está en el paquete. Lovable cobra por créditos, por mensaje, y tiene plan gratis con pocos créditos al día; es la herramienta para crear, y el dominio y el correo los resuelves aparte. En Hostinger, hosting, dominio y correo vienen en el mismo plan, y el modo sin IA no gasta créditos. Para quien ya programa y solo quiere la IA, Lovable es comparable; para quien lo quiere todo en un solo sitio, Hostinger."
+        "Wix es el constructor tradicional de arrastrar y soltar, con hosting propio. Tiene plan gratis en una dirección de Wix, y un dominio propio pide plan de pago. Si quieres un editor visual puro, Wix cumple. Si lo que pesa es poder llevarte el proyecto después, compara por lo que garantiza cada página: la del creador con IA dice que el código se puede exportar, y WordPress es software libre y se va a cualquier hosting."
+      ]
+    },
+    {
+      "heading": "Creador con IA, Lovable, Bolt o Replit",
+      "paragraphs": [
+        "Lovable, Bolt y Replit son herramientas de vibe coding, como el modo con IA del creador: describes la app y la IA escribe el código. La diferencia está en lo que viene en el paquete y en cómo cada una cobra el uso de la IA. Según las páginas de precios oficiales, leídas a finales de noviembre de 2026:"
+      ],
+      "comparisonTable": {
+        "headers": [
+          "",
+          "Creador con IA (Hostinger)",
+          "Lovable",
+          "Bolt",
+          "Replit"
+        ],
+        "rows": [
+          [
+            "Plan de pago de entrada",
+            "Premium: 1,99 US$/mes, en plan de 48 meses pagado de una vez",
+            "Pro: desde 100 créditos al mes; precio en la moneda de tu región en la página de Lovable",
+            "Pro: 25 US$/mes",
+            "Core: 20 US$/mes (18 US$ en el plan anual)"
+          ],
+          [
+            "Cómo se cobra la IA",
+            "Créditos de regalo, una sola vez: 250 en el Premium",
+            "100 créditos al mes, más 5 al día",
+            "10 millones de tokens al mes",
+            "20 US$ en créditos al mes, que pagan la IA, la publicación y la base de datos"
+          ],
+          [
+            "Plan gratis",
+            "No aparece en la página",
+            "Sí: 5 créditos al día, hasta 30 al mes",
+            "Sí: 1 millón de tokens al mes, hasta 300 mil al día",
+            "Starter cerrado a nuevos registros; Core con prueba de 3 días para usuarios nuevos elegibles"
+          ],
+          [
+            "Dominio propio",
+            "Gratis por 1 año",
+            "En el Pro",
+            "En el Pro",
+            "No aparece en la página de precios"
+          ],
+          [
+            "Correo",
+            "2 cuentas por sitio en el Premium, gratis por 1 año",
+            "No aparece en la página de precios",
+            "No aparece en la página de precios",
+            "No aparece en la página de precios"
+          ],
+          [
+            "Código",
+            "Editor y exportación incluidos",
+            "La página dice que el código es tuyo",
+            "No aparece en la página de precios",
+            "No aparece en la página de precios"
+          ]
+        ]
+      },
+      "postParagraphs": [
+        "La forma de cobrar cambia la elección. El creador con IA cobra por adelantado hosting, dominio y correo y trae un saldo de créditos de IA que la página llama regalo de una sola vez, sin decir cuánto cuesta la recarga. Lovable, Bolt y Replit cobran por mes y renuevan la cuota de IA cada mes, en la moneda de tu región en Lovable y en dólares en Bolt y Replit, que avisa de que el impuesto depende del país.",
+        "Quien va a pedirle cambios a la IA cada semana aprovecha bien la cuota de las herramientas mensuales. Quien quiere publicar una web, ajustar poco después y tener dominio y correo en el mismo sitio paga menos en Hostinger. Para quien ya programa y solo quiere la IA, Lovable, Bolt y Replit se comparan entre sí, por la forma de cobrar que encaje con tu uso."
       ]
     },
     {

@@ -1,0 +1,270 @@
+{
+  "id": 1580,
+  "slug": "n8n-hostinger-managed-or-vps-zh-hant",
+  "locale": "zh-hant",
+  "translationKey": "hostinger-n8n-gerenciado-ou-vps",
+  "title": "Hostinger 上的 n8n：託管還是 VPS？價格、備份與各自的要求",
+  "seoTitle": "Hostinger n8n：託管還是 VPS？價格與選擇",
+  "type": "主機指南",
+  "category": "guias-praticos-utilidade",
+  "reviewKind": "guia",
+  "author": {
+    "name": "Bruno Luiz",
+    "slug": "bruno-luiz",
+    "role": "編輯與分析",
+    "initials": "BL"
+  },
+  "authors": [
+    {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "編輯與分析",
+      "initials": "BL"
+    }
+  ],
+  "description": "託管版 n8n 入門價最低，但一個方案只跑一個應用；VPS 接受 SONAR20，面板有備份，也有現成的 queue mode。價格與各自適合誰。",
+  "metaDescription": "Hostinger 的 n8n 用 SONAR20 享 20% 折扣：VPS 可用，託管版被拒絕。24 個月價格、續訂、備份，以及該選哪個方案。",
+  "publishedAt": "2026年11月29日",
+  "publishedAtISO": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "draft": false,
+  "isNew": true,
+  "hideFromPortugueseListings": true,
+  "image": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-zh-hant.webp",
+  "imageAlt": "封面有 Hostinger 標誌，文字「n8n：託管還是 VPS？」和 SONAR20。",
+  "imageFit": "contain",
+  "imageAspect": "landscape",
+  "contentSections": [
+    {
+      "heading": "快速回答",
+      "paragraphs": [
+        "想在幾分鐘內讓自動化上線、只跑 n8n，選託管；想要面板備份、現成的 queue mode，或想在同一台伺服器上跑其他程式，選 VPS。SONAR20 的 20% 是在我們的巴西購物車測試中觀察到的：VPS 可用，託管版卻拒絕了它；以這個比率估算，KVM 2 在 24 個月內只比 APP 2 貴 $1.01，詳見價格表。"
+      ]
+    },
+    {
+      "heading": "託管還是 VPS：差在哪",
+      "paragraphs": [
+        "Hostinger 賣 n8n 有兩種方式。託管是「託管應用」方案：每個方案只跑一個應用（n8n、OpenClaw、Hermes Agent 或 Paperclip），在專屬的虛擬機上，安裝約需 5 到 10 分鐘。VPS 是屬於你的虛擬伺服器，購買時透過現成範本安裝 n8n，選項有「n8n」、「n8n (queue mode)」和「n8n with AI Assistant」。",
+        "依 Hostinger 說明中心與購物車，影響較大的差異如下："
+      ],
+      "comparisonTable": {
+        "headers": [
+          "",
+          "託管（託管應用）",
+          "VPS（KVM）"
+        ],
+        "rows": [
+          [
+            "應用數量",
+            "每個方案一個",
+            "伺服器容納多少就裝多少"
+          ],
+          [
+            "備份",
+            "尚未提供",
+            "每週免費；每日備份為付費加購"
+          ],
+          [
+            "巴西購物車測試中的 SONAR20",
+            "被拒絕",
+            "KVM 2 可用"
+          ],
+          [
+            "root 存取（對系統的完整控制）",
+            "有，透過 SSH 或網頁主控台",
+            "有"
+          ],
+          [
+            "之後轉成 VPS",
+            "不行",
+            "—"
+          ]
+        ]
+      },
+      "postParagraphs": [
+        "託管應用方案不能換成 VPS 方案。從託管開始、之後想改用 VPS 的人，得另外購買 VPS，再用 n8n 的匯出功能把工作流程帶過去。"
+      ],
+      "image": {
+        "src": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-zh-hant.webp",
+        "alt": "兩欄對照圖，託管與 VPS：應用數量為每個方案一個或多個；備份尚未提供或每週免費；SONAR20 被拒絕或在 KVM 2 可用；託管之後不能轉成 VPS。",
+        "caption": "依 Hostinger 說明中心與我們在購物車的測試。"
+      }
+    },
+    {
+      "heading": "實際要花多少",
+      "paragraphs": [
+        "價格為 24 個月方案，一次付清，於 2026年11月29日 黑五期間讀取。vCPU 是方案的虛擬處理器核心。請比較整個期間的總額，而不是單看月費："
+      ],
+      "comparisonTable": {
+        "headers": [
+          "方案",
+          "規格",
+          "入門價",
+          "24 個月總額",
+          "續訂"
+        ],
+        "rows": [
+          [
+            "託管 APP 1",
+            "1 vCPU、4 GB RAM、40 GB",
+            "$4.99/月",
+            "$119.76",
+            "$9.99/月"
+          ],
+          [
+            "託管 APP 2",
+            "2 vCPU、6 GB、80 GB",
+            "$6.99/月",
+            "$167.76",
+            "$12.99/月"
+          ],
+          [
+            "託管 APP 3",
+            "3 vCPU、8 GB、120 GB",
+            "$9.99/月",
+            "$239.76",
+            "$15.99/月"
+          ],
+          [
+            "託管 APP 4",
+            "4 vCPU、10 GB、160 GB",
+            "$11.99/月",
+            "$287.76",
+            "$18.99/月"
+          ],
+          [
+            "VPS KVM 1",
+            "1 vCPU、4 GB、50 GB",
+            "$6.49/月",
+            "$155.76",
+            "$11.99/月"
+          ],
+          [
+            "VPS KVM 2，不含優惠碼",
+            "2 vCPU、8 GB、100 GB",
+            "$8.79/月",
+            "$210.96",
+            "$14.99/月"
+          ],
+          [
+            "VPS KVM 2，使用 SONAR20（估算）",
+            "2 vCPU、8 GB、100 GB",
+            "≈ $7.03/月",
+            "$168.77",
+            "$14.99/月"
+          ],
+          [
+            "VPS KVM 4",
+            "4 vCPU、16 GB、200 GB",
+            "$12.99/月",
+            "$311.76",
+            "$28.99/月"
+          ]
+        ]
+      },
+      "postParagraphs": [
+        "同樣是 2 vCPU，KVM 2 套用 SONAR20 的 20%（估算）時，24 個月內只比 APP 2 貴 $1.01，卻多 2 GB 記憶體和 20 GB 硬碟。續訂時 APP 2 同樣更便宜，差距還會拉大：APP 2 每月 $12.99，KVM 2 每月 $14.99，不含優惠碼。",
+        "在較大的方案上，託管版的續訂也比 VPS 便宜。黑五期間，n8n 託管頁面標示送 1,000 Hostinger 額度。"
+      ]
+    },
+    {
+      "heading": "備份，以及搬家要帶什麼",
+      "paragraphs": [
+        "VPS 上，Hostinger 每週做一次免費備份，你可以從面板還原；每日備份為付費加購。託管版方面，Hostinger 自己的比較表寫著備份尚未提供。",
+        "不論哪一種，真正屬於你的備份來自 n8n。官方文件要求保存三樣東西："
+      ],
+      "bullets": [
+        "**工作流程：** `n8n export:workflow --backup --output=backups/latest/` 會把全部工作流程寫進一個目錄。",
+        "**憑證：** `n8n export:credentials --all`。",
+        "**加密金鑰：** n8n 第一次啟動時建立金鑰，存在 `~/.n8n` 資料夾。沒有它，還原後的憑證打不開。"
+      ],
+      "postParagraphs": [
+        "終端機的匯出不含使用者、執行紀錄、變數和設定。要完整備份，文件建議複製 `.n8n` 資料夾加上資料庫。匯入的工作流程在新伺服器上是停用狀態。"
+      ]
+    },
+    {
+      "heading": "什麼時候 VPS 才划算",
+      "paragraphs": [
+        "當 n8n 變大時，VPS 就划算了：很多執行同時進行，或同一台機器上還有其他程式。資料庫不是判斷標準：託管版 n8n 依 Hostinger 的文件已經在用 PostgreSQL，n8n 文件也建議正式環境用 PostgreSQL。VPS 多出來的是 queue mode，也就是擴大規模的 n8n 運作方式：主要實例接收觸發，佇列程式 Redis 把執行排好順序，worker（輔助程序）再去執行。"
+      ],
+      "bullets": [
+        "很多執行同時進行，需要 queue mode（VPS 有「n8n (queue mode)」範本）；",
+        "同一台伺服器上的其他程式，例如網站或 OpenClaw：託管版每個方案只跑一個應用；",
+        "面板備份，而託管版目前沒有。"
+      ],
+      "postParagraphs": [
+        "n8n 文件沒有訂出正式環境的最低 CPU 與記憶體。官方的 Docker Compose 安裝至少要 4 GB RAM 和 2 vCPU：KVM 2 和 APP 2 兩項都達標；KVM 1 和 APP 1 有 4 GB，但只有 1 vCPU。"
+      ]
+    },
+    {
+      "heading": "該選哪一個",
+      "paragraphs": [
+        "**選託管，如果：**"
+      ],
+      "bullets": [
+        "只跑 n8n，不想安裝任何東西：Hostinger 在 5 到 10 分鐘內架好應用；",
+        "看重長期成本：同樣大小的方案，託管版續訂比 VPS 便宜。"
+      ],
+      "postParagraphs": [
+        "**選 VPS，如果：** 想要面板備份、現成的 queue mode，或在同一台機器上跑其他程式；或想用 SONAR20，以相差不多的價格拿到 2 vCPU 和更多記憶體、硬碟。系統的更新與防護由你負責。",
+        "拿不定主意，就想想你把什麼放在 n8n 裡。如果裡面有客戶的憑證，或不能停的工作流程，VPS 的備份比價差更重要。"
+      ],
+      "emphasis": "從價格表來看，想要有備份、又有成長空間的 n8n，選 VPS KVM 2：以 SONAR20 的 20% 估算，24 個月只比 APP 2 貴 $1.01，記憶體和硬碟卻更多。"
+    },
+    {
+      "heading": "SONAR20 優惠碼與續訂",
+      "paragraphs": [
+        "在購物車的「Have a coupon code?」欄輸入 **SONAR20**，付款前確認「Coupon applied」那一行。SONAR20 的 20% 是在我們 2026年11月29日 的巴西購物車測試中，從 24 個月的 KVM 2 扣除的；表中的美元總額 $168.77（少 $42.19）是依這個比率估算的。黑五期間，購物車拒絕了它（提示代碼無效），包括 APP 1 的 1、12 和 24 個月，以及 24 個月的 APP 2。續訂按定價計算，不含優惠碼。見[SONAR20 使用說明](/zh-hant/reviews/hostinger-referral-code-zh-hant)與 [Hostinger 頁面](/zh-hant/coupons/hostinger)。"
+      ]
+    },
+    {
+      "heading": "常見問題",
+      "bullets": [
+        "Hostinger 的優惠碼是什麼？是 SONAR20：新購首期享 20% 折扣，在 VPS 的購物車輸入。續訂按定價計算。",
+        "SONAR20 能用在託管版 n8n 嗎？在我們的測試中不行：購物車在 APP 1 和 APP 2 方案拒絕了這個代碼。在 VPS KVM 2 上，巴西購物車測試中它為首期減了 20%。",
+        "能從託管版 n8n 改成 VPS 嗎？不能直接改：託管方案不會變成 VPS。做法是購買 VPS，匯出工作流程和憑證，再以同一把加密金鑰匯入新伺服器。",
+        "n8n 需要多少記憶體？文件沒有訂出正式環境的最低值。用 Docker Compose 安裝要 4 GB RAM 和 2 vCPU，APP 2 和 KVM 2 都達標。",
+        "託管版 n8n 有備份嗎？依我們的閱讀，Hostinger 的比較表寫著託管版的備份尚未提供。請自行保存工作流程與憑證的匯出檔，以及加密金鑰。",
+        "Hostinger 的 n8n 要付費嗎？n8n Community 是裝在伺服器上的版本，免費。要付的是 Hostinger 的方案，以及（如果用的話）AI 模型的費用。"
+      ]
+    }
+  ],
+  "decision": {
+    "takeIf": [
+      "只跑 n8n，想幾分鐘內上線，也偏好較便宜的續訂（託管）。",
+      "想要面板備份、現成的 queue mode，或在同一台伺服器上跑其他程式（VPS）。"
+    ],
+    "skipIf": [
+      "n8n 裡存有客戶憑證，又指望 Hostinger 的備份：託管版目前還沒有。",
+      "不想自己更新或防護伺服器系統：VPS 上這些由你負責。"
+    ]
+  },
+  "pros": [],
+  "cons": [],
+  "cta": {
+    "text": "在 VPS 購物車使用 SONAR20：符合資格的新購首期享 20% 折扣。在我們的測試中，這個代碼在託管版沒有生效；續訂按定價計算。",
+    "label": "用 SONAR20 查看 VPS 方案",
+    "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
+    "sponsored": true
+  },
+  "coupon": "SONAR20",
+  "affiliate": "hostinger",
+  "editorialNote": "使用 SONAR20 或本文連結購買，Bruno 可能獲得佣金。Bruno 沒有在 Hostinger 上使用 n8n。",
+  "relatedArticles": [
+    {
+      "slug": "hostinger-referral-code-zh-hant"
+    },
+    {
+      "slug": "best-vps-for-openclaw-zh-hant"
+    },
+    {
+      "slug": "hostinger-renewal-sonar20-zh-hant"
+    },
+    {
+      "slug": "vps-or-shared-hosting-zh-hant"
+    },
+    {
+      "slug": "hostinger-vs-hetzner-vps-zh-hant"
+    }
+  ]
+}

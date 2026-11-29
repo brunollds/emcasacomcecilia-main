@@ -34,7 +34,7 @@
   "metaDescription": "Hostinger 黑色星期五：SONAR20 对合格的新方案额外减 20%。请比较首期总价与续费价；按月付款时，请确认折扣是否生效。",
   "publishedAt": "2026年10月19日",
   "publishedAtISO": "2026-10-19",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -46,14 +46,14 @@
     {
       "heading": "快速回答",
       "paragraphs": [
-        "[Hostinger](/zh-hans/coupons/hostinger) 的黑色星期五持续到 2026 年 12 月 14 日。活动价会自动生效，在购物车的优惠码栏输入代码 **SONAR20**，可对新的合格方案额外减 20%。48 个月的 Cloud Startup，总价从 US$ 383.52 降到 US$ 306.82。1 个月方案能否使用代码取决于具体方案，付款前请先核对购物车里的“Coupon applied”一行。选择周期之前，请先比较首期总价与续费价格。"
+        "[Hostinger](/zh-hans/coupons/hostinger) 的黑色星期五持续到 2026 年 12 月 14 日。活动价自动生效，在购物车输入优惠码 **SONAR20** 可对合格新购方案再减 20%（中文站 /hk 的 48 个月 Premium 从 ¥719.52 降至 ¥575.62；全球站从 US$ 95.52 降至 US$ 76.42）。1 个月方案是否可用取决于具体套餐，付款前请核对优惠码生效提示。"
       ]
     },
     {
       "heading": "Hostinger 的黑色星期五已经开始了吗？",
       "paragraphs": [
-        "已经开始。Hostinger 官方 FAQ 写道：“Hostinger 黑色星期五促销从 2026 年 10 月 19 日持续到 12 月 14 日。”英文全球页面给出的日期相同。",
-        "2026 年 11 月 23 日，英文全球页面的横幅显示网站托管最高 85% 折扣，VPS 最高 67% 折扣。这是横幅数字，按各方案的原价计算：每个方案实际要付多少，见下面的各个表。"
+        "已经开始。Hostinger 官方 FAQ 写明黑色星期五促销从 2026 年 10 月 19 日持续到 12 月 14 日；截至 2026 年 11 月 29 日，并没有单独的“网络星期一（Cyber Monday）”价目表，同一活动一直延续到 12 月 14 日。",
+        "11 月 29 日读取时，页面横幅最高 85% 折扣并附赠双倍 Hostinger 积分。横幅比例按原价折算，各套餐实际支付金额见下方表格。"
       ]
     },
     {
@@ -63,7 +63,7 @@
         "一些地区页面销售 Single 方案（1 个网站，10 GB），但 2026 年 11 月 16 日的英文全球页面没有显示它，所以它不在下面的各个表中。"
       ],
       "comparisonTable": {
-        "caption": "Hostinger 英文全球站点，以美元计价，11 月中旬读取，48 个月方案。我们在购物车里核对了 Cloud Startup；其他方案使用 SONAR20 的总价，是对总价做同样的 20% 计算。",
+        "caption": "Hostinger 中文站（hostinger.com/hk），人民币（税前），2026 年 11 月 29 日读取的 48 个月套餐价格。我们在购物车实测了 Premium，其余行按同样的 20% 折扣计算。",
         "headers": [
           "方案",
           "未使用 SONAR20 的总价",
@@ -73,27 +73,27 @@
         "rows": [
           [
             "[Premium](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)，48 个月",
-            "US$ 95.52",
-            "US$ 76.42",
-            "US$ 1.59"
+            "¥719.52",
+            "¥575.62",
+            "¥11.99"
           ],
           [
             "[Unlimited](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)，48 个月",
-            "US$ 133.92",
-            "US$ 107.14",
-            "US$ 2.23"
+            "¥959.52",
+            "¥767.62",
+            "¥15.99"
           ],
           [
             "[Cloud Startup](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)，48 个月",
-            "US$ 383.52",
-            "US$ 306.82",
-            "US$ 6.39"
+            "¥2,831.52",
+            "¥2,265.22",
+            "¥47.19"
           ]
         ]
       },
       "postParagraphs": [
-        "以上价格取自 2026 年 11 月 16 日的英文全球站点，以美元计价。购物车在填写账单地址之前显示的预估税额为 0%，所以之后可能会加上当地税费。换算成其他货币只是估算。使用 SONAR20 后的总价是周期总价减去 20%，精确到分。用四舍五入后的月价来算，会差出几分钱，与实际扣款对不上。",
-        "我们在不登录的情况下核对了 48 个月 Cloud Startup 的购物车：总价从 US$ 383.52 降到 US$ 306.82，并出现“Coupon savings applied: US$ 76.70”一行。其他方案的数字是同一算法：页面总价减 20%。购物车会在付款前显示折扣：请核对你自己的。"
+        "表中价格取自 2026 年 11 月 29 日 Hostinger 官方中文站（/hk，人民币计价，填地址前税费显示 ¥0）。未登录状态下在购物车输入 SONAR20，48 个月 Premium 总额从 ¥719.52 降到 ¥575.62（立减 ¥143.90，显示“已使用的优惠券：SONAR20”；英文全球站同套餐从 US$ 95.52 降到 US$ 76.42）。",
+        "其他套餐金额同样按页面周期总价减 20% 计算。付款前购物车会列出折扣明细，请以自己的购物车为准。"
       ],
       "links": [
         {
@@ -109,7 +109,7 @@
         "VPS 方面，我们读取的活动周期是 24 个月，同样一次性收取。"
       ],
       "comparisonTable": {
-        "caption": "Hostinger 英文全球站点，以美元计价，11 月中旬读取，24 个月方案。所有方案使用 SONAR20 的总价，都是对页面总价做 20% 计算。",
+        "caption": "Hostinger 中文站（hostinger.com/hk/vps-hosting），人民币（税前），2026 年 11 月 29 日读取的 24 个月套餐价格。",
         "headers": [
           "方案",
           "未使用 SONAR20 的总价",
@@ -119,32 +119,32 @@
         "rows": [
           [
             "[VPS KVM 1](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)，24 个月",
-            "US$ 155.76",
-            "US$ 124.61",
-            "US$ 5.19"
+            "¥1,151.76",
+            "¥921.41",
+            "¥38.39"
           ],
           [
             "[VPS KVM 2](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)，24 个月",
-            "US$ 210.96",
-            "US$ 168.77",
-            "US$ 7.03"
+            "¥1,559.76",
+            "¥1,247.81",
+            "¥51.99"
           ],
           [
             "[VPS KVM 4](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)，24 个月",
-            "US$ 311.76",
-            "US$ 249.41",
-            "US$ 10.39"
+            "¥2,279.76",
+            "¥1,823.81",
+            "¥75.99"
           ],
           [
             "[VPS KVM 8](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)，24 个月",
-            "US$ 623.76",
-            "US$ 499.01",
-            "US$ 20.79"
+            "¥4,559.76",
+            "¥3,647.81",
+            "¥151.99"
           ]
         ]
       },
       "postParagraphs": [
-        "**更短的周期。** 周期越短，每月越贵，续费价也更高：每月价格和续费价请看下面的续费表。12、24 和 48 个月的周期会享 20% 折扣；1 个月方案能否使用代码取决于具体方案，付款前请先核对购物车里的“Coupon applied”一行。"
+        "**更短周期与 1 个月实测。** 12、24 和 48 个月周期均可享 20% 折扣；1 个月周期取决于具体产品（11 月 29 日在全球站实测中，VPS KVM 2 在 24 个月从 US$ 210.96 降至 US$ 168.77，在 1 个月也从 US$ 13.99 降至 US$ 11.19，而入门共享主机的 1 个月周期可能提示优惠码无效）。付款前请务必确认优惠码已生效。"
       ]
     },
     {
@@ -153,7 +153,7 @@
         "续费没有活动折扣，也没有优惠码折扣。选择之前请比较这两列：这是你现在付的，与继续使用要付的之间的差别。"
       ],
       "comparisonTable": {
-        "caption": "Hostinger 全球站点在 11 月中旬公布的每月价格：活动价（未用优惠码），以及续费价。",
+        "caption": "2026 年 11 月 29 日 Hostinger 中文站（人民币）公布的每月价格：未用码的活动月价与续费月价。",
         "headers": [
           "方案",
           "活动的折算月价（未用优惠码）",
@@ -162,49 +162,49 @@
         "rows": [
           [
             "[Premium](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)，48 个月",
-            "US$ 1.99",
-            "US$ 10.99"
+            "¥14.99",
+            "¥80.99"
           ],
           [
             "[Unlimited](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)，48 个月",
-            "US$ 2.79",
-            "US$ 16.99"
+            "¥19.99",
+            "¥117.99"
           ],
           [
             "[Cloud Startup](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)，48 个月",
-            "US$ 7.99",
-            "US$ 25.99"
+            "¥58.99",
+            "¥189.99"
           ],
           [
             "[VPS KVM 1](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)，24 个月",
-            "US$ 6.49",
-            "US$ 11.99"
+            "¥47.99",
+            "¥87.99"
           ],
           [
             "[VPS KVM 2](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)，24 个月",
-            "US$ 8.79",
-            "US$ 14.99"
+            "¥64.99",
+            "¥109.99"
           ],
           [
             "[VPS KVM 4](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)，24 个月",
-            "US$ 12.99",
-            "US$ 28.99"
+            "¥94.99",
+            "¥211.99"
           ],
           [
             "[VPS KVM 8](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)，24 个月",
-            "US$ 25.99",
-            "US$ 49.99"
+            "¥189.99",
+            "¥365.99"
           ]
         ]
       },
       "postParagraphs": [
-        "**续费。** SONAR20 的 20% 适用于新的合格方案，已经是客户、购买新方案的人也适用。已有方案的续费和单独注册域名，代码不提供折扣。例如，24 个月的 KVM 1 按同样的周期续费，每月 US$ 11.99；其他方案的续费周期，我们没有读取。完整的续费计算见 [Hostinger 续费与 SONAR20](/zh-hans/reviews/hostinger-renewal-sonar20-zh-hans)。",
+        "**续费。** SONAR20 的 20% 仅适用于合格新购方案（老客户新购套餐同样可用），已有套餐续费和单独注册域名不打折。11 月 29 日中文站购物车显示，48 个月 Premium 到期后按 ¥80.99/月续订 12 个月，而 48 个月 Unlimited 按 48 个月续订、24 个月 VPS KVM 2 按 24 个月续订。完整说明见 [Hostinger 续费与 SONAR20](/zh-hans/reviews/hostinger-renewal-sonar20-zh-hans)。",
         "代码填在哪里，一步一步的说明见 [Hostinger 优惠码 SONAR20](/zh-hans/reviews/hostinger-referral-code-zh-hans)。"
       ],
       "image": {
-        "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hans.webp",
-        "alt": "Hostinger 各套餐每月价格的柱状图，比较首期与续费：主机有 Premium、Unlimited、Cloud Startup，VPS 有 KVM 1、2、4、8；每个套餐的续费价都更高",
-        "caption": "每个套餐两根柱子：首期与续费的每月价格。由 Em Casa com Cecília 依据 Hostinger 页面上的价格制作的表格。",
+        "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hans-v2.webp",
+        "alt": "Hostinger 中文站各套餐首期与续费每月价格（人民币）柱状图：包含主机 Premium、Unlimited、Cloud Startup 与 VPS KVM 1 至 8，并提示在购物车确认每次续费按几个月扣款",
+        "caption": "每个套餐两根柱子：Hostinger 中文站（人民币，未用优惠码）首期与续费的每月价格。Em Casa com Cecília 制表。",
         "objectFit": "contain",
         "aspectRatio": 1
       }
@@ -262,7 +262,7 @@
         "如果可以等，要知道活动持续到 12 月中旬，但在那之前没有任何价格有保证。SONAR20 的 20% 是从活动价里减的：活动一变，总价也会跟着变。",
         "如果你已经是客户，请查看账户里的升级优惠：FAQ 说现有客户可能会收到单独的优惠。SONAR20 也适用于新方案。"
       ],
-      "emphasis": "从表中数字看，打算把网站用满 48 个月的人，应选使用 SONAR20 后总价最低、又已具备项目所需功能的方案，因为续费每月 US$ 10.99 到 US$ 25.99，且不打折。"
+      "emphasis": "从表中数字看，打算把网站用满 48 个月的人，应选使用 SONAR20 后总价最低、又已具备项目所需功能的方案，因为续费每月 ¥80.99 到 ¥189.99，且不打折。"
     },
     {
       "heading": "付款前如何核对",

@@ -1,0 +1,188 @@
+{
+  "id": 1588,
+  "slug": "hostinger-vs-hetzner-vps-ja",
+  "locale": "ja",
+  "translationKey": "hostinger-ou-hetzner-vps",
+  "title": "Hostinger と Hetzner の VPS：料金、地域、最初から入っているもの",
+  "seoTitle": "Hostinger と Hetzner：どちらの VPS が得か",
+  "type": "比較ガイド",
+  "category": "guias-praticos-utilidade",
+  "reviewKind": "guia",
+  "author": {
+    "name": "Bruno Luiz",
+    "slug": "bruno-luiz",
+    "role": "編集・分析",
+    "initials": "BL"
+  },
+  "authors": [
+    {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "編集・分析",
+      "initials": "BL"
+    }
+  ],
+  "description": "Hostinger は n8n と OpenClaw をワンクリックで入れられ、24か月の特典価格が、比べた CPX より安くなります。Hetzner は時間単位払いで最低期間がなく、欧州では vCPU とトラフィックが多くなります。",
+  "metaDescription": "SONAR20 で Hostinger の VPS が20%オフ。Hostinger と Hetzner を同じメモリ量で比べ、24か月の料金、更新料、地域を整理します。",
+  "publishedAt": "2026年11月29日",
+  "publishedAtISO": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "draft": false,
+  "isNew": true,
+  "hideFromPortugueseListings": true,
+  "image": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-ja.webp",
+  "imageAlt": "Hostinger のロゴと「Hostinger vs Hetzner？」の文字、SONAR20 を載せた表紙。",
+  "imageFit": "contain",
+  "imageAspect": "landscape",
+  "contentSections": [
+    {
+      "heading": "クイックアンサー",
+      "paragraphs": [
+        "n8n と OpenClaw を購入時に入れてほしく、比べた CPX プランより24か月の特典価格で安く済ませたいなら Hostinger です。時間単位で払い、最低期間をなくしたいなら Hetzner が向いています。どちらにも日本のサーバーはありません。Hetzner の拠点はシンガポール、Hostinger はインド、インドネシア、マレーシアにあります。SONAR20 は Hostinger の VPS の最初の期間が20%割引になります。"
+      ]
+    },
+    {
+      "heading": "同じメモリ量で組んだ比較",
+      "paragraphs": [
+        "Hostinger が売るのは KVM プラン、Hetzner が売るのはクラウドの Regular Performance（CPX）プランです。メモリ量で組み合わせたので、同じ大きさのプラン同士を比べられます。vCPU は仮想プロセッサのコア数です。Hostinger の価格は日本円のサイトのブラックフライデー中の24か月プラン（当日の価格を確認してください）。Hetzner の価格は、欧州の付加価値税（IVA、VAT）抜きで、IPv4（サーバーのインターネット上の住所）込み、2026年11月29日に公式サイトで読んだユーロ建てです："
+      ],
+      "comparisonTable": {
+        "headers": [
+          "メモリ",
+          "Hostinger（日本円、24か月）",
+          "Hetzner 欧州（月額）",
+          "Hetzner 米国（月額）"
+        ],
+        "rows": [
+          [
+            "4 GB",
+            "KVM 1：1 vCPU、50 GB、4 TB。1,019円/月（期間で24,456円）、更新は1,879円/月",
+            "CPX22：2 vCPU、80 GB、20 TB。€16.99（ヘルシンキ）〜 €19.99（ニュルンベルク）",
+            "CPX21：3 vCPU、80 GB、2 TB。€32.49"
+          ],
+          [
+            "8 GB",
+            "KVM 2：2 vCPU、100 GB、8 TB。1,379円/月（33,096円）、SONAR20 ありで約26,477円（試算）、更新は2,349円/月",
+            "CPX32：4 vCPU、160 GB、20 TB。€30.49〜 €35.99",
+            "CPX31：4 vCPU、160 GB、3 TB。€62.99"
+          ],
+          [
+            "16 GB",
+            "KVM 4：4 vCPU、200 GB、16 TB。2,039円/月（48,936円）、更新は4,539円/月",
+            "CPX42：8 vCPU、320 GB、20 TB。€59.49から",
+            "CPX41：8 vCPU、240 GB、4 TB。€120.99"
+          ]
+        ]
+      },
+      "postParagraphs": [
+        "組んだ各ペアはメモリ量が同じです。CPX には、共有 vCPU が多く、ディスクも多く、欧州では 20 TB のトラフィックが付きます。Hostinger は安いものの、入口価格は24か月に縛られ、更新は高くなります。為替を挟まずに比べるなら、Hostinger の欧州サイトを使ってください。そこでは KVM 2 が24か月で月 €7.79、更新は月 €14.99（いずれも VAT 抜き）で、CPX32 の €30.49〜 €35.99 と比べられます。"
+      ]
+    },
+    {
+      "heading": "実際の料金",
+      "paragraphs": [
+        "Hostinger は期間全体を前払いで取り、Hetzner は時間単位で、期間はありません。Hostinger では一括払いで、入口価格は24か月ぶんに効き、その後は定価の高い更新料に変わります。Hetzner は月の上限までの時間単位で請求し、請求書は使った月の翌月に届きます。前払いはできず、サーバーが存在するかぎり、電源が入っているかどうかにかかわらず課金されます。",
+        "24か月使うなら、Hostinger では期間を一括で払って入口価格を固定できます。Hetzner では毎月、定価の請求がユーロかドルで届きます。数週間だけテストでサーバーが欲しい人には、Hetzner のほうが向いています。サーバーを削除すれば、支払いも止まります。"
+      ],
+      "bullets": [
+        "**Hostinger の支払い：** 自分の現地通貨（日本円）で。",
+        "**Hetzner の支払い：** クレジットカード（Visa、Mastercard、Amex、UnionPay）、PayPal、SEPA 口座引き落とし（欧州の銀行引き落とし、ユーロ口座のみ）、銀行振込。すべての支払い方法がすべての国で使えるわけではないと、ドキュメントに書かれています。アカウントの通貨はユーロかドルで、登録時に選び、あとから変えられません。"
+      ]
+    },
+    {
+      "heading": "地域とトラフィック",
+      "paragraphs": [
+        "どちらにも日本のサーバーはありません。Hostinger のカートでは、米国、フランス、英国、ドイツ、リトアニア、インド、インドネシア、マレーシア、ブラジルから場所を選べます。Hetzner のサーバーはドイツ、フィンランド、米国（オレゴンとバージニア）、シンガポールにあります。アジアで選べるのは、Hostinger がインド、インドネシア、マレーシア、Hetzner がシンガポールです。",
+        "Hetzner の含まれるトラフィックも地域で変わります。欧州は月 20 TB、米国はプランにより 1〜5 TB、シンガポールは 0.5〜5 TB です。Hostinger は KVM 1 の 4 TB から KVM 8 の 32 TB までです。"
+      ],
+      "image": {
+        "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-ja.webp",
+        "alt": "サーバーの場所の表：Hostinger はブラジル、米国、フランス、英国、ドイツ、リトアニア、インド、インドネシア、マレーシア。Hetzner はドイツ、フィンランド、米国、シンガポール。",
+        "caption": "Hostinger のカートと、Hetzner の公式サイトによる。"
+      }
+    },
+    {
+      "heading": "最初から入っているもの",
+      "paragraphs": [
+        "Hostinger の VPS は、購入時に選んだプログラムが入った状態で届きます。カートの一覧には、n8n（大量の実行を同時にさばくキューモード版や、AI アシスタント付き）、OpenClaw、Hermes Agent、Ollama、PostgreSQL、Docker と Traefik などがあります。",
+        "Hetzner のワンクリックアプリの一覧はもっと短く、Docker CE、Coolify、WordPress、Nextcloud、GitLab、Jitsi、WireGuard などです。n8n、OpenClaw、Ollama は含まれません。Hetzner で n8n を動かすなら、Docker か Coolify を入れたサーバーに自分でインストールします。"
+      ],
+      "bullets": [
+        "**Hostinger のバックアップ：** 毎週無料で、パネルから復元できます。毎日は有料オプションです。",
+        "**Hetzner のバックアップ：** 有料の追加オプションで、毎日、1サーバーにつき7世代。VAT 抜きでサーバーにより月 €1.098 から。",
+        "**Hetzner のサポート：** メールで、毎日24時間、SLA（稼働時間の約束）は99.9%。Windows はサポートされません。"
+      ]
+    },
+    {
+      "heading": "どちらが向くか",
+      "paragraphs": [
+        "**Hostinger を選ぶのは次の場合です：**"
+      ],
+      "bullets": [
+        "n8n、OpenClaw、Ollama を購入時にインストールしてほしい。",
+        "24か月使い、現地通貨で合計をいちばん安く抑えたい。",
+        "アジアの拠点（インド、インドネシア、マレーシア）を含め、サーバーの場所を多くの中から選びたい。"
+      ],
+      "postParagraphs": [
+        "**Hetzner を選ぶのは次の場合です：** 時間単位で払って最低期間をなくしたい、または欧州のサーバーでより多くの vCPU と 20 TB のトラフィックが必要な場合です。アカウントはユーロかドルで、プログラムのインストールは自分で行います。"
+      ],
+      "emphasis": "表の価格を見ると、n8n や OpenClaw 入りの VPS なら Hostinger が向いています。KVM 2 は SONAR20 で24か月26,477円、プログラムは購入時にインストール済みです。比べたペアでは、24か月の特典価格なら Hostinger のほうが安くなります。"
+    },
+    {
+      "heading": "クーポン SONAR20 と更新",
+      "paragraphs": [
+        "VPS のカートの「Have a coupon code?」欄に **SONAR20** を入力し、支払う前に「Coupon applied」の行を確認してください。SONAR20 の20%は、2026年11月29日のブラジルのカートのテストで KVM 2 の24か月から引かれました。表の日本円の合計は、その率で計算した試算です。更新はクーポンなしの通常料金です。[SONAR20 の使い方](/ja/reviews/hostinger-referral-code-ja) と [Hostinger のページ](/ja/coupons/hostinger) を見てください。",
+        "n8n でマネージドと VPS のどちらにするか迷うなら、[Hostinger の n8n：マネージドか VPS か](/ja/reviews/n8n-hostinger-managed-or-vps-ja) を見てください。"
+      ]
+    },
+    {
+      "heading": "よくある質問",
+      "bullets": [
+        "Hostinger のクーポンコードは何ですか？ SONAR20 です。新規購入の最初の期間が20%割引になり、VPS のカートで入力します。更新は通常料金です。",
+        "Hetzner は日本にサーバーがありますか？ いいえ。Hetzner の拠点はドイツ、フィンランド、米国、シンガポールで、日本にはありません。私たちが見た Hostinger のカートの一覧にも日本はありませんでした。",
+        "Hetzner に更新価格はありますか？ ありません。月の上限までの時間単位で請求し、期間も特別価格もなく、金額は Hetzner の料金表が変わったときだけ変わります。",
+        "Hetzner で n8n を動かせますか？ 動かせますが、インストールは自分で行います。n8n は Hetzner のワンクリックアプリの一覧になく、手段は Docker か Coolify です。Hostinger では、VPS の購入時に n8n が入った状態で届きます。",
+        "24か月ではどちらが安いですか？ 比べたペアでは、24か月の特典価格なら Hostinger です。更新は、ユーロの例で KVM 2 と CPX32 を比べると、KVM 2 は月 €14.99 で CPX32 より低くなります。",
+        "Hetzner の価格に税は含まれますか？ ページの価格は欧州の VAT 抜きです。請求書の税は、アカウントの国によって決まります。"
+      ]
+    }
+  ],
+  "decision": {
+    "takeIf": [
+      "n8n や OpenClaw を購入時にインストールしてほしく、24か月の合計をいちばん安く抑えたい（Hostinger）。",
+      "時間単位で払い、最低期間をなくしたい。欧州でより多くの vCPU とトラフィックが必要（Hetzner）。"
+    ],
+    "skipIf": [
+      "期間の前払いも、高い更新料も避けたい人は、Hostinger を見送ってください。入口価格は24か月プランのものです。",
+      "アジアでサーバーの場所を多く選びたい人は、Hetzner を見送ってください。アジアの拠点はシンガポールだけです。"
+    ]
+  },
+  "pros": [],
+  "cons": [],
+  "cta": {
+    "text": "VPS のカートで SONAR20 を使うと、新規購入の最初の期間が20%割引になります。更新は通常料金です。支払う前に合計を確認してください。",
+    "label": "SONAR20 で VPS プランを見る",
+    "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
+    "sponsored": true
+  },
+  "coupon": "SONAR20",
+  "affiliate": "hostinger",
+  "editorialNote": "SONAR20 のコードまたは Hostinger のリンクからの購入で、Bruno に紹介手数料が入る場合があります。Hetzner に私たちのリンクはありません。",
+  "relatedArticles": [
+    {
+      "slug": "n8n-hostinger-managed-or-vps-ja"
+    },
+    {
+      "slug": "best-vps-for-openclaw-ja"
+    },
+    {
+      "slug": "hostinger-referral-code-ja"
+    },
+    {
+      "slug": "vps-or-shared-hosting-ja"
+    },
+    {
+      "slug": "is-hostinger-good-ja"
+    }
+  ]
+}

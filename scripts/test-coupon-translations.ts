@@ -209,6 +209,15 @@ for (const { slug, locale } of routes) {
 // site global, em dólar, e o campo do carrinho é o dele, em inglês.
 const HOSTINGER_GLOBAL_LINK = 'https://www.hostinger.com/?REFERRALCODE=SONAR20';
 assert.ok(translatedSlugs.includes('hostinger'), 'Hostinger deve ter páginas em outros idiomas');
+// Total do Premium de 48 meses com o SONAR20 no site regional de cada idioma (teste de 29/11/2026).
+const HOSTINGER_REGIONAL_TOTALS: Partial<Record<TranslatedLocale, string>> = {
+  es: '68,74',
+  fr: '76,42',
+  de: '76,42',
+  it: '76,42',
+  ja: '11,482',
+  ko: '106,714',
+};
 for (const locale of TRANSLATED_LOCALES) {
   const hostinger = getLocalizedCoupon('hostinger', locale);
   assert.ok(hostinger?.offerMode === 'discount-code', `hostinger/${locale}: deixou de ser loja de código`);
@@ -216,8 +225,15 @@ for (const locale of TRANSLATED_LOCALES) {
   assert.equal(hostinger.offerUrl, HOSTINGER_GLOBAL_LINK, `hostinger/${locale}: link principal não é o global`);
   assert.equal(hostinger.referral, undefined, `hostinger/${locale}: loja de código sem código de indicação na página`);
   assert.equal(hostinger.codeFieldLabel, 'Have a coupon code?', `hostinger/${locale}: o campo é o do carrinho global, em inglês`);
-  assert.match(hostinger.testNote ?? '', /383[.,]52/, `hostinger/${locale}: testNote sem o teste do site global`);
-  assert.match(hostinger.testNote ?? '', /306[.,]82/, `hostinger/${locale}: testNote sem o total com o cupom`);
+  // A nota do teste usa o site regional do idioma quando ele existe, em moeda local; sem site regional, o global em dólar.
+  const regionalTotal = HOSTINGER_REGIONAL_TOTALS[locale];
+  if (regionalTotal) {
+    assert.ok(hostinger.testNote?.includes(regionalTotal), `hostinger/${locale}: testNote sem o total do site regional (${regionalTotal})`);
+    assert.doesNotMatch(hostinger.testNote ?? '', /\$/, `hostinger/${locale}: testNote cita o dólar do site global`);
+  } else {
+    assert.ok(hostinger.testNote?.includes('$95.52'), `hostinger/${locale}: testNote sem o teste do site global`);
+    assert.ok(hostinger.testNote?.includes('$76.42'), `hostinger/${locale}: testNote sem o total com o cupom`);
+  }
   // "O que acumula" fora do PT só leva o que o teste do site global mostrou: os 20% sobre o preço promocional.
   assert.deepEqual(hostinger.stacking?.map((row) => [row.benefit, row.stacks]), [['promocoes', 'sim']], `hostinger/${locale}: "O que acumula" além do teste do site global`);
   assert.equal(hostinger.paymentPerks, undefined, `hostinger/${locale}: as vantagens de pagamento são do site brasileiro`);

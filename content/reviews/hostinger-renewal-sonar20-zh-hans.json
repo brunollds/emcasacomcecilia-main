@@ -34,7 +34,7 @@
   "metaDescription": "SONAR20 优惠码可让新的 Hostinger 套餐享 20% 折扣；续费则按价目表计价。看看各套餐续费多少钱，以及退款期限。",
   "publishedAt": "2026年11月5日",
   "publishedAtISO": "2026-11-05",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -84,10 +84,10 @@
     {
       "heading": "各套餐续费要多少钱",
       "paragraphs": [
-        "入门价只在首期有效，之后要算的是续费价。展示的低价只涵盖所签的期限，主机是 48 个月，VPS 是 24 个月。期限结束后，Hostinger 会按相同期限、以最后一列的价格续费。"
+        "入门低价只在首期有效，之后要付的是续费价。页面展示的低月价对应所签的首期期限：主机 48 个月、VPS 24 个月。虽然套餐卡片写着“按相同期限”续费，但购物车会显示每个套餐实际按几个月扣款——两者不一致时，以购物车显示为准。"
       ],
       "comparisonTable": {
-        "caption": "Hostinger 11 月 4 日的价格，以美元计，未使用优惠码。",
+        "caption": "2026 年 11 月 29 日 Hostinger 中文站（hostinger.com/hk）价格，以人民币计价（税前，未使用优惠码）。",
         "headers": [
           "套餐",
           "首期（每月）",
@@ -98,63 +98,63 @@
         "rows": [
           [
             "[Premium](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)",
-            "US$ 1.99",
+            "¥14.99",
             "48 个月",
-            "US$ 95.52",
-            "US$ 10.99"
+            "¥719.52",
+            "¥80.99"
           ],
           [
             "[Unlimited](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)",
-            "US$ 2.79",
+            "¥19.99",
             "48 个月",
-            "US$ 133.92",
-            "US$ 16.99"
+            "¥959.52",
+            "¥117.99"
           ],
           [
             "[Cloud Startup](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)",
-            "US$ 7.99",
+            "¥58.99",
             "48 个月",
-            "US$ 383.52",
-            "US$ 25.99"
+            "¥2,831.52",
+            "¥189.99"
           ],
           [
             "[VPS KVM 1](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-            "US$ 6.49",
+            "¥47.99",
             "24 个月",
-            "US$ 155.76",
-            "US$ 11.99"
+            "¥1,151.76",
+            "¥87.99"
           ],
           [
             "[VPS KVM 2](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-            "US$ 8.79",
+            "¥64.99",
             "24 个月",
-            "US$ 210.96",
-            "US$ 14.99"
+            "¥1,559.76",
+            "¥109.99"
           ],
           [
             "[VPS KVM 4](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-            "US$ 12.99",
+            "¥94.99",
             "24 个月",
-            "US$ 311.76",
-            "US$ 28.99"
+            "¥2,279.76",
+            "¥211.99"
           ],
           [
             "[VPS KVM 8](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-            "US$ 25.99",
+            "¥189.99",
             "24 个月",
-            "US$ 623.76",
-            "US$ 49.99"
+            "¥4,559.76",
+            "¥365.99"
           ]
         ]
       },
       "postParagraphs": [
-        "我们的计算：按价目表，Premium 再续费 48 个月要 US$ 527.52，是首期所付 US$ 95.52 的五倍多。",
-        "除了需要的功能，也要比较预计使用期间的首期总额与续费总额。价格表显示，续费可能大幅改变预算；决定前请到账户确认续费金额与付款方式。"
+        "在 2026 年 11 月 29 日的购物车实测中，中文站 48 个月 Premium 套餐显示“续订日期为 48 个月后，续订价格为 ¥80.99 / 月 12 个月。可随时取消。”（英文全球站美元页面同样显示“Renews after 48 months at $10.99/mo for 12 months”，首期 US$ 95.52）。而 48 个月 Unlimited 在购物车中按 48 个月续订，24 个月 VPS KVM 2 按 24 个月续订。由于 Hostinger 的年付续费并不是其他周期月价的简单乘法，付款前请务必核对购物车里显示的续费周期与月价。",
+        "除了所需功能，也请把首期总额与续费月价及扣款周期放在一起比较。决定前可在账户的“订阅”页面查看续费金额与付款方式。"
       ],
       "image": {
-        "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hans.webp",
-        "alt": "Hostinger 各套餐每月价格的柱状图，比较首期与续费：主机有 Premium、Unlimited、Cloud Startup，VPS 有 KVM 1、2、4、8；每个套餐的续费价都更高",
-        "caption": "每个套餐两根柱子：首期与续费的每月价格。由 Em Casa com Cecília 依据 Hostinger 页面上的价格制作的表格。",
+        "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hans-v2.webp",
+        "alt": "Hostinger 中文站各套餐首期与续费每月价格（人民币）柱状图：包含主机 Premium、Unlimited、Cloud Startup 与 VPS KVM 1 至 8，并提示在购物车确认每次续费按几个月扣款",
+        "caption": "每个套餐两根柱子：Hostinger 中文站（人民币，未用优惠码）首期与续费的每月价格。Em Casa com Cecília 制表。",
         "objectFit": "contain",
         "aspectRatio": 1
       }
@@ -191,13 +191,13 @@
     {
       "heading": "如何关闭自动续费",
       "paragraphs": [
-        "自动续费要逐项服务关闭，套餐在到期前仍会正常运行。步骤如下："
+        "自动续费按服务逐一关闭，关闭后套餐在到期前仍正常在线。Hostinger 英文帮助中心给出的路径如下："
       ],
       "bullets": [
-        "在 Hostinger 面板打开个人资料，进入“账单”。",
-        "打开“订阅”。",
-        "找到该服务，关闭旁边的开关。",
-        "阅读 Hostinger 针对该产品打开的提示页并确认。想重新开启，再点一次开关即可。"
+        "在 Hostinger 面板打开个人资料，进入“账单（Billing）”。",
+        "打开“订阅（Subscriptions）”。",
+        "找到对应服务，点击“管理（Manage）”。",
+        "在订阅详情底部点击“取消订阅（Cancel subscription）”，阅读提示后确认。"
       ],
       "postParagraphs": [
         "关闭不会改变服务状态：它在到期前仍然有效，也不会再被扣款。已经扣的款不会因此退回；退款有自己的规则，见下一章。按月套餐若有未付账单，账单会被取消，订阅在周期结束时到期。若账单只付了一部分、已使用余额抵扣，或周期为一年以上，可能需要通过 Hostinger 的 AI 助手联系客服。",
@@ -254,7 +254,7 @@
       "bullets": [
         "Hostinger 的优惠码是什么？Hostinger 的优惠码是 SONAR20，对符合条件的新购买首期享 20% 折扣：在购物车的“Have a coupon code?”栏输入代码，付款前确认“Coupon applied”一行。续费按价目表计价，没有折扣。",
         "Hostinger 优惠码适用于续费吗？不适用：SONAR20 让新购买享 20% 折扣，续费按价目表计价。SONAR20 一章说明了优惠码用在哪里。",
-        "如何取消 Hostinger 的自动续费？在“账单”的“订阅”中关闭该服务的开关；服务在到期前仍然有效。步骤见关闭自动续费一章。",
+        "如何取消 Hostinger 的自动续费？按 Hostinger 英文帮助中心的说明，在“账单”→“订阅”中点开该服务的“管理”，再选择“取消订阅”；服务在到期前依然有效。详细步骤见关闭自动续费一章。",
         "Hostinger 会退还续费费用吗？会，符合资格的主机与 VPS KVM 在扣款日起 30 天内可以；域名续费不能退款。例外见退款一章。",
         "Hostinger 什么时候扣自动续费的费用？按年套餐在到期前 14 天，按月在到期当天；域名有自己的时间，见什么时候扣款一章。",
         "Hostinger 套餐到期会怎样？网站会下线，套餐卡片上有提示。要避免这种情况，请在到期前续费，或保持自动续费开启。"

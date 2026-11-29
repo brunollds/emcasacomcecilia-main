@@ -1,0 +1,836 @@
+COLETA DE REFORÇO GLOBAL & REGIONAL — HOSTINGER (29/11/2026)
+
+============================================================
+
+PARTE 1 — LOJA, TRANSIÇÃO BF/CM, CARRINHO SONAR20 (BR/GLOBAL), RECLAME AQUI, TRUSTPILOT E AJUDA
+
+COMPLETED / TASK_COMPLETED
+
+Etapa 2 (Hostinger — Oferta Real, Transição Black Friday → Cyber Monday, Testes de Carrinho com `SONAR20`, Renovação e Reputação) concluída com sucesso em aba dedicada, sem uso de `?REFERRALCODE=`, sem login ou dados pessoais, e com remoção do cupom ao final de cada teste.
+
+---
+
+### 1. Transição Black Friday vs. Cyber Monday & Datas da Campanha (`28/11`–`29/11/2026`)
+- **Branding atual:** A Hostinger **NÃO** mudou para Cyber Monday ou Cyber Week — todas as páginas principais seguem com branding **Black Friday** em `29/11/2026`.
+- **Páginas `/cyber-monday`:** Tanto `https://www.hostinger.com/br/cyber-monday` quanto `https://www.hostinger.com/cyber-monday` retornam **404** (`"Oops! This page can't be found."`).
+- **Datas oficiais no FAQ:**
+  - `/br/black-friday`: `"A Black Friday da Hostinger acontece de 19 de outubro a 14 de dezembro de 2026."`
+  - `/black-friday` (Global): `"The Hostinger Black Friday sale runs from October 19 to December 14, 2026."`
+- **Cronômetros e bônus:**
+  - Não há mais meses grátis (`+2`/`+3 meses grátis`). O bônus atual de Black Friday foi substituído por **2x Créditos Hostinger / IA** (`2x Hostinger credits bonus`, ex.: `500` em vez de `250`, `1.000` em vez de `500`, `2.000` em vez de `1.000` nos planos de 48 meses).
+  - Cronômetro regressivo visível nas páginas de hospedagem/hero em ~`29h` (`28 h 57 min 57 s` em `/br/hospedagem-de-sites`, `28 h 57 m 25 s` em `/web-hosting`).
+- **Spot-check por storefront:**
+  - **BR** (`https://www.hostinger.com/br`): **Black Friday**, `"Até 82% OFF"`, `"a partir de R$ 9,99/mês"` (Single `R$ 5,99/mês` aparece nos cards abaixo), + **2x créditos de IA** (sem meses grátis).
+  - **US / Global** (`https://www.hostinger.com/`): **Black Friday**, `"Up to 85% OFF"`, `"from $1.99/mo + 2x Hostinger credits bonus"`.
+  - **ES** (`https://www.hostinger.com/es`): **Black Friday**, `"Hasta un -87%"`, `"desde 1,79 €/mes + 2x Bonificación de créditos de Hostinger"` (Single a `1,49 €/mes` no card).
+  - **FR** (`https://www.hostinger.com/fr`): **Black Friday**, `"Jusqu'à 85 % de réduction"`, `"dès 2,99 €/mois"` (Premium a `1,99 €/mois` no card) + 2x crédits IA.
+  - **DE** (`https://www.hostinger.com/de`): **Black Friday**, `"Bis zu 85 % RABATT"`, `"ab 1,99 €/Mon. + 2x Hostinger Credits-Bonus"`.
+  - **IT** (`https://www.hostinger.com/it`): **Black Friday**, `"Fino all' 85% di sconto"`, `"da 1,99 €/mese + 2x bonus crediti Hostinger"`.
+  - **KR** (`https://www.hostinger.com/kr`): **블랙 프라이데이** (Black Friday), `"최대 85% 할인"`, `"₩2,779/월 부터 + 2x Hostinger 크레딧 보너스"`.
+  - **JP** (`https://www.hostinger.com/jp`): **Sem banner de Black Friday** na homepage (copy institucional de IA sem destaque promocional de BF).
+- **Screenshots limpos (sem banner de cookies):**
+  - BR Hero: `[captura local convertida em 1-bruto]`
+  - Global Hero: `[captura local convertida em 1-bruto]`
+
+---
+
+### 2. Preços Atuais de Planos e Produtos (`/br` em BRL + Global em USD)
+
+#### A) Hospedagem de Sites & WordPress (`/br/hospedagem-de-sites` e `/web-hosting`)
+- **Mudança de nomenclatura confirmada:** O antigo plano **`Business`** agora se chama **`Unlimited`** tanto no BR quanto no Global!
+- **Brasil (`/br/hospedagem-de-sites`, e `/br/hospedagem-wordpress` espelha os mesmos planos/valores):**
+  - **Single** (apenas no BR; não exibido em Global `/web-hosting`):
+    - `1m`: `R$ 29,99/mês` (renova `R$ 29,99/mês`)
+    - `12m`: `R$ 11,99/mês` (`R$ 143,88`, 60% off) — LP diz renovação `"R$ 23,99/mês pelo mesmo período"`
+    - `24m`: `R$ 9,99/mês` (`R$ 239,76`, 67% off) — LP diz `"R$ 23,99/mês pelo mesmo período"`
+    - `48m`: `R$ 5,99/mês` (`R$ 287,52`, 80% off) — LP diz `"R$ 23,99/mês pelo mesmo período"`
+  - **Premium**:
+    - `1m`: `R$ 48,99/mês` (renova `R$ 48,99/mês`)
+    - `12m`: `R$ 9,99/mês` (`R$ 119,88`, 80% off) — renova `R$ 38,99/mês`
+    - `24m`: `R$ 9,99/mês` (`R$ 239,76`, 80% off) — renova `R$ 38,99/mês`
+    - `48m`: `R$ 9,99/mês` (`R$ 479,52`, 80% off) — renova `R$ 38,99/mês`
+  - **Unlimited** (ex-Business):
+    - `1m`: `R$ 72,99/mês` (renova `R$ 72,99/mês`)
+    - `12m`: `R$ 12,99/mês` (`R$ 155,88`, 82% off) — renova `R$ 64,99/mês`
+    - `24m`: `R$ 12,99/mês` (`R$ 311,76`, 82% off) — renova `R$ 64,99/mês`
+    - `48m`: `R$ 12,99/mês` (`R$ 623,52`, 82% off) — renova `R$ 64,99/mês`
+  - **Cloud Startup**:
+    - `1m`: `R$ 139,99/mês` (renova `R$ 139,99/mês`)
+    - `12m`: `R$ 39,99/mês` (`R$ 479,88`, 71% off) — renova `R$ 129,99/mês`
+    - `24m`: `R$ 39,99/mês` (`R$ 959,76`, 71% off) — renova `R$ 129,99/mês`
+    - `48m`: `R$ 39,99/mês` (`R$ 1.919,52`, 71% off) — renova `R$ 129,99/mês`
+- **Global (`/web-hosting`, USD):**
+  - **Premium**: `1m` `$12.99/mo`; `12m` `$1.99/mo` (`$23.88`); `24m` `$1.99/mo` (`$47.76`); `48m` `$1.99/mo` (`$95.52`, 85% off) — renova `$10.99/mo` (`12m/24m/48m`).
+  - **Unlimited** (ex-Business): `1m` `$18.99/mo`; `12m` `$2.79/mo` (`$33.48`); `24m` `$2.79/mo` (`$66.96`); `48m` `$2.79/mo` (`$133.92`, 85% off) — renova `$16.99/mo`.
+  - **Cloud Startup**: `1m` `$27.99/mo`; `12m` `$7.99/mo` (`$95.88`); `24m` `$7.99/mo` (`$191.76`); `48m` `$7.99/mo` (`$383.52`, 71% off) — renova `$25.99/mo`.
+
+#### B) VPS Hosting (`/br/servidor-vps` e `/vps-hosting`)
+- As landing pages de VPS exibem o ciclo padrão de **24 meses** (ciclos de `12m` e `1m` são selecionáveis no carrinho):
+  - **KVM 1** (1 vCPU, 4 GB RAM, 50 GB NVMe, 4 TB banda):
+    - BR `24m`: `R$ 29,99/mês` (`R$ 719,76`, 66% off de `R$ 87,99`), renova `R$ 59,99/mês`
+    - US `24m`: `$6.49/mo` (`$155.76`, 67% off de `$19.49`), renova `$11.99/mo`
+  - **KVM 2** (2 vCPU, 8 GB RAM, 100 GB NVMe, 8 TB banda):
+    - BR `24m`: `R$ 42,99/mês` (`R$ 1.031,76`, 61% off de `R$ 108,99`), renova `R$ 77,99/mês` *(no carrinho: `12m` `R$ 49,99/mês` / `R$ 599,88` antes de cupom, renova `R$ 88,99/mês`; `1m` `R$ 56,99/mês` antes de cupom, renova `R$ 108,99/mês`)*
+    - US `24m`: `$8.79/mo` (`$210.96`, 64% off de `$24.49`), renova `$14.99/mo` *(no carrinho: `12m` `$9.99/mo` / `$119.88` antes de cupom, renova `$16.99/mo`; `1m` `$13.99/mo` antes de cupom, renova `$24.49/mo`)*
+  - **KVM 4** (4 vCPU, 16 GB RAM, 200 GB NVMe, 16 TB banda):
+    - BR `24m`: `R$ 59,99/mês` (`R$ 1.439,76`, 70% off de `R$ 196,99`), renova `R$ 149,99/mês`
+    - US `24m`: `$12.99/mo` (`$311.76`, 70% off de `$42.99`), renova `$28.99/mo`
+  - **KVM 8** (8 vCPU, 32 GB RAM, 400 GB NVMe, 32 TB banda):
+    - BR `24m`: `R$ 119,99/mês` (`R$ 2.879,76`, 67% off de `R$ 359,99`), renova `R$ 259,99/mês`
+    - US `24m`: `$25.99/mo` (`$623.76`, 65% off de `$73.99`), renova `$49.99/mo`
+- **Templates 1-clique de IA / Agentes confirmados em `/br/servidor-vps` e `/vps-hosting`:**
+  - Confirmados oficialmente na stack 1-clique / aplicativos em alta / catálogo: **`n8n with AI Assistant`**, **`OpenClaw`**, **`Hermes Agent`**, **`Paperclip`**, **`Ollama`** (e `Hollama`), **`Docker and Traefik`**, além de **`9router`**, **`Agent Zero`**, **`Buzz`**, **`Dify`** e **`Nextcloud`**.
+
+#### C) Horizons / AI Builder, Hostinger Reach, Business Email & Ecommerce
+- **Hostinger Horizons → unificado em AI Builder (`Criador com IA`):**
+  - `https://www.hostinger.com/br/horizons` redireciona para `https://www.hostinger.com/br/ai-builder/1` e `https://www.hostinger.com/horizons` redireciona para `https://www.hostinger.com/ai-builder/1`.
+  - Não há mais tiers por quantidade de mensagens; agora utiliza os planos **Premium**, **Unlimited** e **Cloud Startup** com **Créditos Hostinger / IA em dobro** (`500`, `1.000`, `2.000` créditos no plano de 48m) pelos mesmos valores da hospedagem (`R$ 9,99` / `R$ 12,99` / `R$ 39,99/mês` no BR; `$1.99` / `$2.79` / `$7.99/mo` nos EUA).
+- **Hostinger Reach (`/br/email-marketing` e `/email-marketing`):**
+  - **BR:** `Starter` (`R$ 0/mês` grátis 1 ano, renova `R$ 6,99/mês` no ciclo 12m ou `R$ 4,99/mês` no 24m); `Grow` (`R$ 7,69/mês` no 12m = `R$ 92,32`, renova `R$ 10,99/mês` | `R$ 6,29/mês` no 24m = `R$ 151,03`, renova `R$ 8,99/mês`); `Pro` (`R$ 13,99/mês` no 12m = `R$ 167,92`, renova `R$ 19,99/mês` | `R$ 10,49/mês` no 24m = `R$ 251,83`, renova `R$ 14,99/mês`).
+  - **US (24m):** `Starter` `$0/mo` (1 yr free, renews `$0.99/mo`); `Grow` `$1.39/mo` (`$33.43`, renews `$1.99/mo`); `Pro` `$2.09/mo` (`$50.23`, renews `$2.99/mo`).
+- **Business Email (`/br/email-profissional` e `/business-email`, 48m, promo "Compre 2, ganhe 1 grátis"):**
+  - **BR:** `Starter` `R$ 2,49/mês` (`R$ 119,52`, renova `R$ 5,99/mês`); `Standard` `R$ 4,99/mês` (`R$ 239,52`, renova `R$ 9,99/mês`); `Premium` `R$ 7,99/mês` (`R$ 383,52`, renova `R$ 13,99/mês`).
+  - **US:** `Starter` `$0.39/mo` (`$18.72`, renews `$1.59/mo`); `Standard` `$0.99/mo` (`$47.52`, renews `$2.79/mo`); `Premium` `$1.99/mo` (`$95.52`, renews `$3.99/mo`).
+- **Ecommerce (`/br/loja-virtual` e `/ecommerce`, 12m):**
+  - **BR:** `Loja virtual Growth` `R$ 9,99/mês` (`R$ 119,88`, renova `R$ 9,99/mês`); `Unlimited` `R$ 12,99/mês` (`R$ 155,88`, renova `R$ 64,99/mês`); `Cloud Startup` `R$ 39,99/mês` (`R$ 479,88`, renova `R$ 129,99/mês`).
+  - **US:** `Ecommerce Growth` `$1.99/mo` (`$23.88`, renews `$1.99/mo`); `Unlimited` `$2.79/mo` (`$33.48`, renews `$16.99/mo`); `Cloud Startup` `$7.99/mo` (`$95.88`, renews `$25.99/mo`).
+
+---
+
+### 3. Testes Reais de Carrinho com `SONAR20` + Redação Exata de Renovação (CRÍTICO!)
+
+#### Descoberta Crítica sobre a Renovação (Fila-de-Pautas linha 399):
+Existe uma **contradição real** entre a landing page e o carrinho para planos de **48 meses** de entrada (`Single` e `Premium`), enquanto `Unlimited` (48m) e `KVM 2` (24m) renovam pelo mesmo período:
+- **Landing pages** dizem em todos os planos: `"Renovação automática por R$ .../mês pelo mesmo período"` / `"Renews at $.../mo for the same term"`.
+- **No carrinho real (`cart.hostinger.com`)**:
+  - **Single (48 meses, BR)** — **RENOVA A CADA 12 MESES:** `"Renova após 48 meses por R$ 23,99/mês a cada 12 meses. Cancele quando quiser."`
+  - **Premium (48 meses, BR)** — **RENOVA A CADA 12 MESES:** `"Renova após 48 meses por R$ 38,99/mês a cada 12 meses. Cancele quando quiser."`
+  - **Premium (48 months, US)** — **RENOVA A CADA 12 MESES:** `"Renews after 48 months at $10.99/mo for 12 months. Cancel anytime."`
+  - **Unlimited (48 months, US)** — **RENOVA POR 48 MESES:** `"Renews after 48 months at $16.99/mo for 48 months. Cancel anytime."`
+  - **KVM 2 (24 meses, BR & US)** — **RENOVA A CADA 24 MESES:** `"Renova após 24 meses por R$ 77,99/mês a cada 24 meses. Cancele quando quiser."` / `"Renews after 24 months at $14.99/mo for 24 months. Cancel anytime."`
+
+#### Resultados dos Testes no Carrinho:
+1. **Cart Test 1 — BR Web Hosting (`BRL`):**
+   - **Single (`48 meses`)**:
+     - Subtotal antes: `R$ 287,52` (`R$ 5,99/mês`) | Cupom `SONAR20` (`-20%`): **`-R$ 57,50`** | Total final: **`R$ 230,02`** (`R$ 4,79/mês`, Economize 84%).
+     - Screenshot: `[captura local convertida em 1-bruto]`
+   - **Single (`12 meses`)**:
+     - Subtotal antes: `R$ 143,88` (`R$ 11,99/mês`) | Cupom `SONAR20` (`-20%`): **`-R$ 28,78`** | Total final: **`R$ 115,10`** (`R$ 9,59/mês`, Economize 68%).
+     - Texto de renovação: `"Renova após 12 meses por R$ 23,99/mês a cada 12 meses. Cancele quando quiser."`
+     - Screenshot: `[captura local convertida em 1-bruto]`
+   - **Premium (`48 meses`)**:
+     - Subtotal antes: `R$ 479,52` (`R$ 9,99/mês`) | Cupom `SONAR20` (`-20%`): **`-R$ 95,90`** | Total final: **`R$ 383,62`** (`R$ 7,99/mês`, Economize 84%).
+     - Screenshot: `[captura local convertida em 1-bruto]`
+   - **Ciclo de 1 mês (BR)**:
+     - **Premium (`1 mês`)**: `R$ 48,99/mês` → ao aplicar `SONAR20`, retorna **`"O cupom é inválido."`** (HTTP 422). **Confirmado: não aceita cupom no ciclo 1m!**
+     - **Cloud Startup (`1 mês`)**: `R$ 139,99/mês` → ao aplicar `SONAR20` (`-20%`), desconto **`-R$ 28`**, total **`R$ 111,99`** (`R$ 111,99/mês`, Economize 20%). **Confirmado: Cloud Startup 1m aceita `-20%`!**
+
+2. **Cart Test 2 — BR VPS (`BRL`):**
+   - **KVM 2 (`24 meses`)**:
+     - Subtotal antes: `R$ 1.031,76` (`R$ 42,99/mês`) | Cupom `SONAR20` (`-20%`): **`-R$ 206,35`** | Total final: **`R$ 825,41`** (`R$ 34,39/mês`, Economize 68%).
+     - Renovação verbatim: `"Renova após 24 meses por R$ 77,99/mês a cada 24 meses. Cancele quando quiser."`
+     - Screenshot: `[captura local convertida em 1-bruto]`
+   - **KVM 2 (`12 meses`)** com `SONAR20`: `-R$ 119,98` (de `R$ 599,88` para **`R$ 479,90`**, `R$ 39,99/mês`), `"Renova após 12 meses por R$ 88,99/mês a cada 12 meses. Cancele quando quiser."`
+   - **KVM 2 (`1 mês`)** com `SONAR20`: **`-R$ 11,40`** (`-20%`, de `R$ 56,99` para **`R$ 45,59`**), `"Renova após 1 mês por R$ 108,99/mês a cada 1 mês. Cancele quando quiser."`
+
+3. **Cart Test 3 — Global `hostinger.com` (`USD`):**
+   - **Premium (`48 months`, USD)**:
+     - Subtotal antes: `$95.52` (`$1.99/mo`) | `SONAR20` (`-20%`): **`-$19.10`** | Total final: **`$76.42`** (`$1.59/mo`, Save 88%).
+     - Renovação verbatim: `"Renews after 48 months at $10.99/mo for 12 months. Cancel anytime."`
+     - Screenshot: `[captura local convertida em 1-bruto]`
+   - **Unlimited (`48 months`, ex-Business, USD)**:
+     - Subtotal antes: `$133.92` (`$2.79/mo`) | `SONAR20` (`-20%`): **`-$26.78`** | Total final: **`$107.14`** (`$2.23/mo`, Save 88%).
+     - Renovação verbatim: `"Renews after 48 months at $16.99/mo for 48 months. Cancel anytime."`
+     - Screenshot: `[captura local convertida em 1-bruto]`
+   - **VPS KVM 2 (`24 months`, USD)**:
+     - Subtotal antes: `$210.96` (`$8.79/mo`) | `SONAR20` (`-20%`): **`-$42.19`** | Total final: **`$168.77`** (`$7.03/mo`, Save 71%).
+     - Renovação verbatim: `"Renews after 24 months at $14.99/mo for 24 months. Cancel anytime."`
+     - Screenshot: `[captura local convertida em 1-bruto]`
+   - **VPS KVM 2 (`12m` e `1m`, USD)**: `12m` com `SONAR20` = `$95.90` (`-$23.98`, `$7.99/mo`, renova `$16.99/mo` por 12m); `1m` com `SONAR20` = `$11.19` (`-$2.80` de `$13.99`, renova `$24.49/mo` por 1m).
+
+---
+
+### 4. Reputação & Central de Ajuda (Auto-Renovação)
+
+#### A) Reclame Aqui (`https://www.reclameaqui.com.br/empresa/hostinger/`)
+- **Status:** Empresa Verificada (`CNPJ: 47.964.016/0001-88`, 13 anos no RA).
+- **6 meses** (`01/05/2026 até 31/10/2026`): Reputação **Ótima** — Nota **`8.4/10`** | `1.418` reclamações recebidas | `100%` respondidas (`0` aguardando) | `86,7%` índice de solução | `78,6%` voltariam a fazer negócio | `688` avaliadas | Nota do consumidor `7,51` | Tempo médio de resposta `8 dias`.
+- **12 meses** (`01/11/2025 até 31/10/2026`): Reputação **Ótima** — Nota **`8.4/10`** | `2.491` reclamações | `100%` respondidas (`0` aguardando) | `87,3%` índice de solução | `77,6%` voltariam a fazer negócio | `1.256` avaliadas | Nota do consumidor `7,41` | Tempo médio `7 dias e 17 horas`.
+- **Geral** (`29/11/2023 até 28/11/2026`): Reputação **Ótima** — Nota **`8.4/10`** | `5.889` reclamações | `99%` respondidas (`56` aguardando) | `88,9%` índice de solução | `78,6%` voltariam a fazer negócio | `2.894` avaliadas | Nota do consumidor `7,34` | Tempo médio `7 dias e 4 horas`.
+- **Principais problemas comentados (aba Geral, até 3 anos):**
+  - Categorias: `Provedores e serv. de internet` (`25,41%`, 1.498), `Problemas com o Site` (594), `Sites e portais` (407), `Não categorizado` (385), `Cartões de Crédito` (236).
+  - Problemas: **`Cobrança indevida`** (`21,75%`).
+  - Produtos: `Outro Tipo de produto/Serviço` (`13,98%`, 824), `Internet para computador` (295), `Cartão de crédito` (264), `Pagamentos e Documentos` (238), `Acesso ao Cadastro` (160), `Propaganda Enganosa` (151).
+- **Screenshots:** `[captura local convertida em 1-bruto]` (e visão geral em `step_78.png`).
+
+#### B) Trustpilot (`https://www.trustpilot.com/review/hostinger.com`)
+- **TrustScore:** **`4.6 / 5`** (**Excellent**) | **Total de avaliações:** **`74,514`** (`75K reviews`).
+- **Status do perfil:** **`Claimed profile • May 2017`** (`Paid Trustpilot subscription`; convida clientes a avaliar; responde a `99%` das avaliações negativas, geralmente em 24h).
+- **Distribuição de estrelas:**
+  - **5-star:** `87%` (`64,819` — `86,99%`)
+  - **4-star:** `4%` (`3,184` — `4,27%`)
+  - **3-star:** `<1%` (`660` — `0,89%`)
+  - **2-star:** `<1%` (`570` — `0,76%`)
+  - **1-star:** `7%` (`5,281` — `7,09%`)
+- **Screenshot limpo (sem popup de cookies):** `[captura local convertida em 1-bruto]`
+
+#### C) Central de Ajuda — Desativar Renovação Automática (EN vs. PT-BR)
+*(Nota: `support.hostinger.com` redireciona para `https://www.hostinger.com/support/`, enquanto `support.hostinger.com/pt-BR/` dá 404 — a base PT-BR oficial fica em `https://www.hostinger.com/br/support/`).*
+- **Artigo em Inglês (atualizado há 3 semanas — caminho NOVO):**
+  - URL: `https://www.hostinger.com/support/1583234-how-to-disable-auto-renewal-at-hostinger/`
+  - Caminho exato: **`Profile → Billing → Subscriptions → Manage → Cancel subscription`** (no rodapé dos detalhes da assinatura) → confirmar **`Cancel subscription`** → **`Close`**. (Em planos mensais com fatura pendente, a fatura é anulada automaticamente).
+- **Artigo em Português (desatualizado — `"Updated 7 meses ago"`, ainda mostra o caminho ANTIGO):**
+  - URL: `https://www.hostinger.com/br/support/1583234-como-parar-a-renovacao-automatica-na-hostinger/`
+  - Caminho mostrado no texto PT-BR: **`Faturas → Serviços → botão de Opções (três pontinhos ⋮) → Configurações de Renovação → desabilitar "Ativar renovação automática" → Salvar`**.
+  - *(Vale destacar no artigo editorial essa defasagem da documentação PT-BR em relação ao fluxo atual em `Perfil → Faturamento/Cobranças → Assinaturas → Gerenciar → Cancelar assinatura`!)*
+
+*(Obs.: A aba do Google Trends do usuário `trends.google.com.br` permaneceu intacta durante toda a execução.)*
+
+PARTE 2 — VITRINES REGIONAIS E CARRINHOS SONAR20 NOS DEMAIS IDIOMAS (ES/MX, FR, DE, IT, JP, KR, HK/CN, EG/MA)
+
+COMPLETED / TASK_COMPLETED
+
+Regional Pricing & Cart Verification Pass across all 8 non-PT/non-US language groups completed on the dedicated `hostinger.com` / `cart.hostinger.com` session without any `?REFERRALCODE=`, without logging in or entering personal data, without touching existing user tabs, and with `SONAR20` removed after every cart test.
+
+---
+
+### Summary Table — All 8 Language Groups (Exact Displayed Figures Only)
+
+| Language Group | Official Storefront & Currency | Web Hosting 48m (`Premium` Promo → Renewal/mo) | VPS 24m (`KVM 2` Promo → Renewal/mo) | Live Cart `Premium 48m` (`Subtotal` → `SONAR20` `-20%` → `Total`, Tax) | Cart `48m` Renewal Cycle Confirmed |
+|---|---|---|---|---|---|
+| **1a. Spanish — Spain (`es-ES`)** | `hostinger.com/es/hosting-web` & `/es/servidor-vps` (`EUR €`) | `Single` €1,49 → €6,99; `Premium` €1,79 → €9,99; `Unlimited` €2,49 → €16,99; `Cloud Startup` €7,99 → €23,99 | `KVM 1` €5,49 → €11,99; `KVM 2` €7,79 → €14,99; `KVM 4` €10,99 → €27,99; `KVM 8` €21,99 → €49,99 | Opened in `US$` (`100,32 US$` → `-20,06 US$` → `80,26 US$`, `1,67 US$/mes`, `Impuestos: 0 US$`) — see note below | **12 meses** |
+| **1b. Spanish — Mexico (`es-MX`)** | `hostinger.com/mx/hosting-web` & `/mx/vps-hosting` (`MXN`) | `Single` MXN 24.99 → 89.99; `Premium` MXN 32.99 → 149.99; `Unlimited` MXN 49.99 → 299.99; `Cloud Startup` MXN 140.99 → 455.99 | `KVM 1` MXN 104.99 → 210.99; `KVM 2` MXN 150.99 → 273.99; `KVM 4` MXN 210.99 → 525.99; `KVM 8` MXN 420.99 → 910.99 | `MXN 1,583.52` → `-MXN 316.70` → `MXN 1,266.82` (`MXN 26.39/mes`, `Impuestos: MXN 0`) | **12 meses** |
+| **2. French (`fr`)** | `hostinger.com/fr/hebergement-web` & `/fr/vps` (`EUR €`) | No `Single`; `Premium` €1,99 → €9,99; `Unlimited` €2,99 → €16,99; `Cloud Startup` €7,99 → €23,99 | `KVM 1` €5,49 → €11,99; `KVM 2` €7,79 → €14,99; `KVM 4` €10,99 → €27,99; `KVM 8` €21,99 → €49,99 | `95,52 €` → `-19,10 €` → `76,42 €` (`1,59 €/mois`, `Taxes: 0 €`) | **12 mois** |
+| **3. German (`de`)** | `hostinger.com/de/webhosting` & `/de/vps` (`EUR €`) | No `Single`; `Premium` €1,99 → €9,99; `Unlimited` €2,79 → €16,99; `Cloud Startup` €7,99 → €23,99 | `KVM 1` €5,49 → €11,99; `KVM 2` €7,79 → €14,99; `KVM 4` €10,99 → €27,99; `KVM 8` €21,99 → €49,99 | `95,52 €` → `-19,10 €` → `76,42 €` (`1,59 €/Mon.`, `Steuern: 0 €`) | **12 Monate** |
+| **4. Italian (`it`)** | `hostinger.com/it/hosting` & `/it/vps` (`EUR €`) *(note: `/it/hosting-web` error, `/it/hosting-vps` 404)* | No `Single`; `Premium` €1,99 → €9,99; `Unlimited` €2,79 → €16,99; `Cloud Startup` €7,99 → €23,99 | `KVM 1` €5,49 → €11,99; `KVM 2` €7,79 → €14,99; `KVM 4` €10,99 → €27,99; `KVM 8` €21,99 → €49,99 | `95,52 €` → `-19,10 €` → `76,42 €` (`1,59 €/mese`, `Tasse: 0 €`) | **12 mesi** |
+| **5. Japanese (`ja`)** | `hostinger.com/jp/web-hosting` & `/jp/vps-hosting` (`JPY ¥`) | No `Single`; `Premium` ¥299 → ¥1,299; `Unlimited` ¥469 → ¥1,899; `Cloud Startup` ¥1,249 → ¥4,069 | `KVM 1` ¥1,019 → ¥1,879; `KVM 2` ¥1,379 → ¥2,349; `KVM 4` ¥2,039 → ¥4,539; `KVM 8` ¥4,069 → ¥7,829 | `14,352円` → `-2,870円` → `11,482円` (`239円/月`, `税金: 0円`) | **12ヶ月分** |
+| **6. Korean (`ko`)** | `hostinger.com/kr/web-hosting` & `/kr/vps-hosting` (`KRW ₩`) | No `Single`; `Premium` ₩2,779 → ₩15,319; `Unlimited` ₩3,889 → ₩23,679; `Cloud Startup` ₩12,379 → ₩40,259 | `KVM 1` ₩10,059 → ₩18,579; `KVM 2` ₩13,619 → ₩23,219; `KVM 4` ₩20,119 → ₩44,909; `KVM 8` ₩40,259 → ₩77,429 | `₩133,392` → `-₩26,678` → `₩106,714` (`₩2,223/월`, `세금: ₩0`) | **12개월 동안** |
+| **7a. Chinese — Simplified (`zh-CN`)** | `hostinger.com/hk` (`/hk/web-hosting`, `/hk/vps-hosting`) (`CNY ¥`, `hreflang="zh"`) | No `Single`; `Premium` ¥14.99 → ¥80.99; `无限制` (`Unlimited`) ¥19.99 → ¥117.99; `Cloud Startup` ¥58.99 → ¥189.99 | `KVM 1` ¥47.99 → ¥87.99; `KVM 2` ¥64.99 → ¥109.99; `KVM 4` ¥94.99 → ¥211.99; `KVM 8` ¥189.99 → ¥365.99 | `¥719.52` → `-¥143.90` → `¥575.62` (`¥11.99/月`, `税费: ¥0`) | **12 个月** |
+| **7b. Chinese — Traditional (`zh-hant`)** | `/tw` & `/cn` return **404**; `hreflang` has only `zh` → `/hk` (`zh-CN`) | **Fallback: Simplified Chinese `/hk` (`CNY ¥`) or Global USD (`hostinger.com`)** | — | — | — |
+| **8a. Arabic — Egypt (`ar-EG`)** | `hostinger.com/eg` (`/eg/web-hosting`, `/eg/vps-hosting`) (`E£`) | `Single` E£39 → E£159; `Premium` E£79 → E£239; `غير محدود` E£109 → E£349; `Cloud Startup` E£319 → E£849 | `KVM 1` E£319 → E£529; `KVM 2` E£419 → E£639; `KVM 4` E£589 → E£1,279; `KVM 8` E£1,169 → E£2,329 | `E£3,792` → `-E£758.40` → `E£3,033.60` (`E£63.20/شهريًا`, `الضرائب: E£0`) | **12 شهرًا** |
+| **8b. Arabic — Morocco (`ar-MA`)** | `hostinger.com/ma` & `/ma/vps-hosting` (`MAD`) | `Single` MAD 7.99 → 29.99; `Premium` MAD 14.99 → 46.99; `غير محدود` MAD 19.99 → 63.99; `Cloud Startup` MAD 62.99 → 165.99 | `KVM 1` MAD 62.99 → 103.99; `KVM 2` MAD 80.99 → 124.99; `KVM 4` MAD 113.99 → 248.99; `KVM 8` MAD 227.99 → 455.99 | *(Not opened in cart; Egypt `ar-EG` tested)* | — |
+
+*(Note: `hostinger.com/ar` is **Argentina `es-AR`**, not Arabic! And `hostinger.com/ae` is **UAE English `en-AE`** in **US$**, branded `"White Friday"` / `"Blessed Friday"` with `Single US$1.49/mo`, `Premium US$1.99/mo`, `Unlimited US$2.79/mo`, `Cloud Startup US$7.99/mo`.)*
+
+---
+
+### Full Plan Cards, Verbatim Cart Texts & Screenshots per Region
+
+#### 1. Spanish (`es`)
+- **Spain (`EUR €`) — `https://www.hostinger.com/es/hosting-web` & `/es/servidor-vps`**:
+  - **Web Hosting (`48 meses`)**:
+    - `Single`: `1,49€/mes` (`71,52 €` / 48m; renews `6,99 €/mes` *"por el mismo plazo"*)
+    - `Premium`: `1,79€/mes` (`85,92 €` / 48m; renews `9,99 €/mes` *"por el mismo plazo"*)
+    - `Unlimited`: `2,49€/mes` (`119,52 €` / 48m; renews `16,99 €/mes` *"por el mismo plazo"*)
+    - `Cloud Startup`: `7,99€/mes` (`383,52 €` / 48m; renews `23,99 €/mes` *"por el mismo plazo"*)
+  - **VPS (`24 meses`)**:
+    - `KVM 1`: `5,49€/mes` (`131,76 €`; renews `11,99 €/mes`)
+    - `KVM 2`: `7,79€/mes` (`186,96 €`; renews `14,99 €/mes`)
+    - `KVM 4`: `10,99€/mes` (`263,76 €`; renews `27,99 €/mes`)
+    - `KVM 8`: `21,99€/mes` (`527,76 €`; renews `49,99 €/mes`)
+  - **ES Cart (`Premium 48m` + `SONAR20`)**:
+    - Coupon button: `"¿Tienes un cupón de descuento?"` | Applied text: `"Se aplicaron los descuentos del cupón -20,06 US$"` / `"Cupón aplicado: SONAR20"`
+    - Behavior note: Even after revisiting `/es/hosting-web` displaying `EUR` (`85,92 €`), `cart.hostinger.com` opened the Spanish cart in **`US$`** (`100,32 US$` → `-20,06 US$` → `80,26 US$`, `1,67 US$/mes`, `Impuestos: 0 US$`).
+    - Verbatim renewal in cart: `"Se renueva automáticamente después de 48 meses a 11,49 US$/mes durante 12 meses. Cancela cuando quieras."`
+    - Screenshot: `[captura local convertida em 1-bruto]`
+- **Mexico (`MXN`) — `https://www.hostinger.com/mx/hosting-web` & `/mx/vps-hosting`**:
+  - **Web Hosting (`48 meses`)**: `Single` `MXN24.99/mes` (`MXN 1,199.52`, renews `MXN 89.99/mes`); `Premium` `MXN32.99/mes` (`MXN 1,583.52`, renews `MXN 149.99/mes`); `Unlimited` `MXN49.99/mes` (`MXN 2,399.52`, renews `MXN 299.99/mes`); `Cloud Startup` `MXN140.99/mes` (`MXN 6,767.52`, renews `MXN 455.99/mes`).
+  - **VPS (`24 meses`)**: `KVM 1` `MXN104.99/mes` (`MXN 2,519.76`, renews `MXN 210.99/mes`); `KVM 2` `MXN150.99/mes` (`MXN 3,623.76`, renews `MXN 273.99/mes`); `KVM 4` `MXN210.99/mes` (`MXN 5,063.76`, renews `MXN 525.99/mes`); `KVM 8` `MXN420.99/mes` (`MXN 10,103.76`, renews `MXN 910.99/mes`).
+  - **MX Cart (`Plan Premium 48 meses` + `SONAR20`)**:
+    - Coupon button: `"¿Tienes un cupón de descuento?"` | Applied: `"Se aplicaron los descuentos del cupón -MXN 316.70"` / `"Cupón aplicado: SONAR20"`
+    - Subtotal `MXN 1,583.52` (`MXN 32.99/mes`) → `-MXN 316.70` → Total `MXN 1,266.82` (`MXN 26.39/mes`, `Impuestos: MXN 0`).
+    - Verbatim renewal in cart: `"Se renueva automáticamente después de 48 meses a MXN 149.99/ mes por 12 meses. Cancela cuando quieras."`
+
+#### 2. French (`fr` — `EUR €`)
+- **URLs**: `https://www.hostinger.com/fr/hebergement-web` & `https://www.hostinger.com/fr/vps`
+- **Web Hosting (`48 mois`, no `Single`)**: `Premium` `1,99€/mois` (`95,52 €`, renews `9,99 €/mois`); `Unlimited` `2,99€/mois` (`143,52 €`, renews `16,99 €/mois`); `Cloud Startup` `7,99€/mois` (`383,52 €`, renews `23,99 €/mois`).
+- **VPS (`24 mois`)**: `KVM 1` `5,49€/mois` (`131,76 €`, renews `11,99 €/mois`); `KVM 2` `7,79€/mois` (`186,96 €`, renews `14,99 €/mois`); `KVM 4` `10,99€/mois` (`263,76 €`, renews `27,99 €/mois`); `KVM 8` `21,99€/mois` (`527,76 €`, renews `49,99 €/mois`).
+- **FR Cart (`Pack Premium 48 mois` + `SONAR20`)**:
+  - Coupon button: `"Vous avez un code promo ?"` | Applied: `"Réduction du coupon appliquée -19,10 €"` / `"Code appliqué : SONAR20"`
+  - Subtotal `95,52 €` (`1,99 €/mois`) → `-19,10 €` → Total `76,42 €` (`1,59 €/mois`, `Taxes: 0 €`).
+  - Verbatim renewal in cart: `"Renouvellement après 48 mois à 9,99 €/mois pour 12 mois. Annulation possible à tout moment."`
+  - Screenshot: `[captura local convertida em 1-bruto]`
+
+#### 3. German (`de` — `EUR €`)
+- **URLs**: `https://www.hostinger.com/de/webhosting` & `https://www.hostinger.com/de/vps`
+- **Web Hosting (`48 Monate`, no `Single`)**: `Premium` `1,99€/Mon.` (`95,52 €`, renews `9,99 €/Mon.`); `Unlimited` `2,79€/Mon.` (`133,92 €`, renews `16,99 €/Mon.`); `Cloud Startup` `7,99€/Mon.` (`383,52 €`, renews `23,99 €/Mon.`).
+- **VPS (`24 Monate`)**: `KVM 1` `5,49€/Mon.` (`131,76 €`, renews `11,99 €/Mon.`); `KVM 2` `7,79€/Mon.` (`186,96 €`, renews `14,99 €/Mon.`); `KVM 4` `10,99€/Mon.` (`263,76 €`, renews `27,99 €/Mon.`); `KVM 8` `21,99€/Mon.` (`527,76 €`, renews `49,99 €/Mon.`).
+- **DE Cart (`Premium-Plan 48 Monate` + `SONAR20`)**:
+  - Coupon button: `"Haben Sie einen Rabattcode?"` | Applied: `"Rabatt angewendet -19,10 €"` / `"Rabattcode angewendet: SONAR20"`
+  - Subtotal `95,52 €` (`1,99 €/Mon.`) → `-19,10 €` → Total `76,42 €` (`1,59 €/Mon.`, `Steuern: 0 €`).
+  - Verbatim renewal in cart: `"Verlängert sich nach 48 Monaten zum Preis von 9,99 €/Mon. für 12 Monate. Jederzeit kündbar."`
+  - Screenshot: `[captura local convertida em 1-bruto]`
+
+#### 4. Italian (`it` — `EUR €`)
+- **URLs**: `https://www.hostinger.com/it/hosting` & `https://www.hostinger.com/it/vps` (`/it/hosting-web` returned `"Oops, something went wrong"` and `/it/hosting-vps` returned `404`).
+- **Web Hosting (`48 mesi`, no `Single`)**: `Premium` `1,99 €/mese` (`95,52 €`, renews `9,99 €/mese`); `Unlimited` `2,79 €/mese` (`133,92 €`, renews `16,99 €/mese`); `Cloud Startup` `7,99 €/mese` (`383,52 €`, renews `23,99 €/mese`).
+- **VPS (`24 mesi`)**: `KVM 1` `5,49€/mese` (`131,76 €`, renews `11,99 €/mese`); `KVM 2` `7,79€/mese` (`186,96 €`, renews `14,99 €/mese`); `KVM 4` `10,99€/mese` (`263,76 €`, renews `27,99 €/mese`); `KVM 8` `21,99€/mese` (`527,76 €`, renews `49,99 €/mese`).
+- **IT Cart (`Piano Premium 48 mesi` + `SONAR20`)**:
+  - Coupon button: `"Hai un codice sconto?"` | Applied: `"Sconto tramite coupon applicato -19,10 €"` / `"Coupon applicato: SONAR20"`
+  - Subtotal `95,52 €` (`1,99 €/mese`) → `-19,10 €` → Total `76,42 €` (`1,59 €/mese`, `Tasse: 0 €`).
+  - Verbatim renewal in cart: `"Si rinnova dopo 48 mesi al costo di 9,99 €/mese per 12 mesi. Annulla in qualsiasi momento."`
+
+#### 5. Japanese (`ja` — `JPY ¥`)
+- **URLs**: `https://www.hostinger.com/jp/web-hosting` & `https://www.hostinger.com/jp/vps-hosting`
+- **Web Hosting (`48ヶ月`, no `Single`)**: `Premium` `299円/月` (`14,352円`, renews `1,299円/月`); `Unlimited` `469円/月` (`22,512円`, renews `1,899円/月`); `Cloud Startup` `1,249円/月` (`59,952円`, renews `4,069円/月`).
+- **VPS (`24ヶ月`)**: `KVM 1` `1,019円/月` (`24,456円`, renews `1,879円/月`); `KVM 2` `1,379円/月` (`33,096円`, renews `2,349円/月`); `KVM 4` `2,039円/月` (`48,936円`, renews `4,539円/月`); `KVM 8` `4,069円/月` (`97,656円`, renews `7,829円/月`).
+- **JP Cart (`Premiumプラン 48ヶ月` + `SONAR20`)**:
+  - Coupon button: `"クーポンコードをお持ちですか？"` | Applied: `"クーポン割引適用済み -2,870円"` / `"適用されたクーポン：SONAR20"`
+  - Subtotal `14,352円` (`299円/月`) → `-2,870円` → Total `11,482円` (`239円/月`, `税金: 0円`).
+  - Verbatim renewal in cart: `"48ヶ月後に、1,299円/月（12ヶ月分）で更新されます。いつでもキャンセル可能。"`
+  - Screenshot: `[captura local convertida em 1-bruto]`
+
+#### 6. Korean (`ko` — `KRW ₩`)
+- **URLs**: `https://www.hostinger.com/kr/web-hosting` & `https://www.hostinger.com/kr/vps-hosting`
+- **Web Hosting (`48개월`, no `Single`)**: `Premium` `₩2,779/월` (`₩133,392`, renews `₩15,319/월`); `Unlimited` `₩3,889/월` (`₩186,672`, renews `₩23,679/월`); `Cloud Startup` `₩12,379/월` (`₩594,192`, renews `₩40,259/월`).
+- **VPS (`24개월`)**: `KVM 1` `₩10,059/월` (`₩241,416`, renews `₩18,579/월`); `KVM 2` `₩13,619/월` (`₩326,856`, renews `₩23,219/월`); `KVM 4` `₩20,119/월` (`₩482,856`, renews `₩44,909/월`); `KVM 8` `₩40,259/월` (`₩966,216`, renews `₩77,429/월`).
+- **KR Cart (`Premium 상품 48개월` + `SONAR20`)**:
+  - Coupon button: `"쿠폰 코드가 있으신가요?"` | Applied: `"쿠폰 할인 적용됨 -₩26,678"` / `"쿠폰 적용됨: SONAR20"`
+  - Subtotal `₩133,392` (`₩2,779/월`) → `-₩26,678` → Total `₩106,714` (`₩2,223/월`, `세금: ₩0`).
+  - Verbatim renewal in cart: `"48개월 후 ₩15,319/월에서 12개월 동안 갱신됩니다. 언제든지 취소할 수 있습니다."`
+  - Screenshot: `[captura local convertida em 1-bruto]`
+
+#### 7. Simplified & Traditional Chinese (`zh-hans` / `zh-hant`)
+- Verified via `<link rel="alternate" hreflang>` (`step_207.json`): Hostinger exposes **only one** Chinese storefront (`hreflang="zh"` → `https://www.hostinger.com/hk`, `lang="zh-CN"`, navbar `CN`, currency `CNY ¥`). Both `/cn` and `/tw` return HTTP `404`.
+- **Traditional Chinese (`zh-hant`)**: **Fallback: Simplified Chinese `/hk` (`CNY ¥`) or Global USD (`hostinger.com`)** (no `zh-TW`/`zh-Hant` storefront exists).
+- **Simplified Chinese (`/hk/web-hosting` & `/hk/vps-hosting`, `CNY ¥`)**:
+  - **Web Hosting (`48个月`, no `Single`)**: `Premium` `¥14.99/月` (`¥719.52`, renews `¥80.99/月`); `无限制` (`Unlimited`) `¥19.99/月` (`¥959.52`, renews `¥117.99/月`); `Cloud Startup` `¥58.99/月` (`¥2,831.52`, renews `¥189.99/月`).
+  - **VPS (`24个月`)**: `KVM 1` `¥47.99/月` (`¥1,151.76`, renews `¥87.99/月`); `KVM 2` `¥64.99/月` (`¥1,559.76`, renews `¥109.99/月`); `KVM 4` `¥94.99/月` (`¥2,279.76`, renews `¥211.99/月`); `KVM 8` `¥189.99/月` (`¥4,559.76`, renews `¥365.99/月`).
+  - **`/hk` Cart (`Premium套餐 48个月` + `SONAR20`)**:
+    - Coupon button: `"想要使用优惠码?"` | Applied: `"优惠券已生效 -¥143.90"` / `"已使用的优惠券：SONAR20"`
+    - Subtotal `¥719.52` (`¥14.99/月`) → `-¥143.90` → Total `¥575.62` (`¥11.99/月`, `税费: ¥0`).
+    - Verbatim renewal in cart: `"续订日期为 48 个月后，续订价格为 ¥80.99 / 月  12 个月。可随时取消。"`
+
+#### 8. Arabic (`ar`)
+- Verified via `<link rel="alternate" hreflang>`: `hostinger.com/ar` is **Argentina (`es-AR`, ARS)**, and `hostinger.com/ae` is **UAE English (`en-AE`, US$)**. Hostinger operates **two** official Arabic storefronts (`ar-eg` in `E£` and `ar-ma` in `MAD`):
+- **Egypt (`ar-EG`, `https://www.hostinger.com/eg`, `/eg/web-hosting`, `/eg/vps-hosting`, `E£`)** — branded `"الجمعة المباركة"` (Blessed Friday):
+  - **Web Hosting (`48 شهرًا`)**: `Single` `E£39/الشهر` (`E£1,872`, renews `E£159/الشهر`); `Premium` `E£79/الشهر` (`E£3,792`, renews `E£239/الشهر`); `غير محدود` (`Unlimited`) `E£109/الشهر` (`E£5,232`, renews `E£349/الشهر`); `Cloud Startup` `E£319/الشهر` (`E£15,312`, renews `E£849/الشهر`).
+  - **VPS (`24 شهرًا`)**: `KVM 1` `E£319/الشهر` (`E£7,656`, renews `E£529/الشهر`); `KVM 2` `E£419/الشهر` (`E£10,056`, renews `E£639/الشهر`); `KVM 4` `E£589/الشهر` (`E£14,136`, renews `E£1,279/الشهر`); `KVM 8` `E£1,169/الشهر` (`E£28,056`, renews `E£2,329/الشهر`).
+  - **`/eg` Cart (`خطة Premium 48 أشهر` + `SONAR20`)**:
+    - Coupon button: `"هل لديك رمز قسيمة؟"` | Applied: `"تم تطبيق خصم الكوبون -E£758.40"` / `"تم تطبيق القسيمة: SONAR20"`
+    - Subtotal `E£3,792` (`E£79/شهريًا`) → `-E£758.40` → Total `E£3,033.60` (`E£63.20/شهريًا`, `الضرائب: E£0`).
+    - Verbatim renewal in cart: `"يُجدد الاشتراك بعد 48 شهرًا بسعر E£239 / شهر لمدة 12 شهرًا. يمكنك الإلغاء في أي وقت."`
+- **Morocco (`ar-MA`, `https://www.hostinger.com/ma` & `/ma/vps-hosting`, `MAD`)** — branded `"جمعة السخاوة"`:
+  - **Web Hosting (`48 أشهر`)**: `Single` `MAD7.99/شهر` (`MAD 383.52`, renews `MAD 29.99/شهر`); `Premium` `MAD14.99/شهر` (`MAD 719.52`, renews `MAD 46.99/شهر`); `غير محدود` (`Unlimited`) `MAD19.99/شهر` (`MAD 959.52`, renews `MAD 63.99/شهر`); `Cloud Startup` `MAD62.99/شهر` (`MAD 3,023.52`, renews `MAD 165.99/شهر`).
+  - **VPS (`24 أشهر`)**: `KVM 1` `MAD62.99/شهر` (`MAD 1,511.76`, renews `MAD 103.99/شهر`); `KVM 2` `MAD80.99/شهر` (`MAD 1,943.76`, renews `MAD 124.99/شهر`); `KVM 4` `MAD113.99/شهر` (`MAD 2,735.76`, renews `MAD 248.99/شهر`); `KVM 8` `MAD227.99/شهر` (`MAD 5,471.76`, renews `MAD 455.99/شهر`).
+
+---
+
+### Global Cart Pattern Confirmed Across All Regions
+1. **Taxes (`Taxes` / `Steuern` / `Tasse` / `Impuestos` / `税金` / `세금` / `税费` / `الضرائب`)**: Always displayed as `0` before billing country/checkout details are entered.
+2. **48-Month `Premium` Renewal Discrepancy**: In **every single tested region** (`ES`, `MX`, `FR`, `DE`, `IT`, `JP`, `KR`, `HK/CN`, `EG`), the landing page card says `"same term"` (48m), whereas `cart.hostinger.com` explicitly states that `Premium 48m` **renews for 12 months** (`12 meses` / `12 mois` / `12 Monate` / `12 mesi` / `12ヶ月分` / `12개월 동안` / `12 个月` / `12 شهرًا`).
+3. **Cart Screenshots Saved (clean, fully rendered, no skeleton bars)**:
+   - `ES`: `[captura local convertida em 1-bruto]`
+   - `FR` (`EUR`): `[captura local convertida em 1-bruto]`
+   - `DE` (`EUR`): `[captura local convertida em 1-bruto]`
+   - `JP` (`JPY`): `[captura local convertida em 1-bruto]`
+   - `KR` (`KRW`): `[captura local convertida em 1-bruto]`
+
+PARTE 3 — GOOGLE SEARCH CONSOLE (28 DIAS + 2 SEMANAS FECHADAS + COM/SEM MARCA) E BING 30D / COPILOT
+
+BLOCKED / SITE_BROKEN_OR_UNATTAINABLE
+
+Network/DNS connectivity failed mid-run (`net::ERR_NAME_NOT_RESOLVED` on `https://search.google.com` and `net::ERR_FAILED` on `https://www.bing.com` starting at 00:22:28 -03:00 and persisting through 00:26:51 -03:00), blocking completion of:
+- **GSC Task 1.D** query→Pages drill-downs (`cupom hostinger`, `hostinger coupon code`, `hostinger black friday`)
+- **GSC Task 1.E** URL Inspection (6 URLs)
+- **Bing Webmaster Tools Task 2** (Search Performance, AI Performance/Copilot Citations, and URL Inspection)
+
+All pre-existing user tabs (including `trends.google.com.br`) were left untouched; all work ran in dedicated tabs (`agent-tab-6`, `agent-tab-20`, read-only).
+
+---
+
+### Completed Data Collected Before Outage (`https://search.google.com`, `sc-domain:emcasacomcecilia.com`, Web Search)
+
+#### 1.A — 28-Day Window (`2026-10-30` to `2026-11-26`), 19-Family Page Regex
+Page regex tested: `hostinger|openclaw|hermes-agent|paperclip-ai|vps-ou-hospedagem|vps-or-shared|vps-ou-hebergement|vps-oder-shared|vps-o-hosting|vps-o-alojamiento|vps-kyoyu|vps-gongyu|vps-gongxiang`
+- **Regex completeness check:**
+  - `page=~vps`: 4 clicks, 801 impressions, 0.5% CTR, 18.4 pos, **31 URLs** — **31/31 matched** (0 unmatched non-Latin VPS slugs missing).
+  - `page=~hostinger`: 57 clicks, 9,551 impressions, 0.6% CTR, 13.0 pos, **165 URLs**.
+  - 19-family Page regex adds +9 clicks, +871 impressions, +33 URLs (openclaw/hermes/paperclip/vps non-hostinger slugs).
+- **Summary Card Totals (19-family regex):** **66 clicks**, **10,422 impressions**, **0.6% CTR**, **13.3 avg position**.
+- **Pages Tab (500 rows/page, 198/199 URLs ranked):**
+  - Exact Row Sum: **66 clicks**, **10,422 impressions**, **0.63% CTR**, **13.31 weighted avg position** (100% match to Summary Card).
+  - **By Language (11/11 languages ranked):**
+    - `pt`: 20 URLs | 9 clicks | 2,535 impr | 0.36% CTR | 14.05 avg pos
+    - `en`: 19 URLs | 4 clicks | 2,429 impr | 0.16% CTR | 9.76 avg pos
+    - `es`: 19 URLs | 15 clicks | 2,010 impr | 0.75% CTR | 16.67 avg pos
+    - `it`: 19 URLs | 3 clicks | 825 impr | 0.36% CTR | 13.55 avg pos
+    - `de`: 17 URLs | 4 clicks | 687 impr | 0.58% CTR | 17.12 avg pos
+    - `fr`: 17 URLs | 2 clicks | 533 impr | 0.38% CTR | 16.24 avg pos
+    - `ko`: 19 URLs | 14 clicks | 520 impr | 2.69% CTR | 9.89 avg pos
+    - `zh-hant`: 17 URLs | 7 clicks | 332 impr | 2.11% CTR | 9.96 avg pos
+    - `ja`: 16 URLs | 3 clicks | 241 impr | 1.24% CTR | 11.26 avg pos
+    - `zh-hans`: 19 URLs | 5 clicks | 200 impr | 2.50% CTR | 8.86 avg pos
+    - `ar`: 16 URLs | 0 clicks | 110 impr | 0.00% CTR | 12.21 avg pos
+  - **By Article Family:**
+    - `coupon/referral`: 25 URLs | 16 clicks | 3,169 impr | 0.50% CTR | 13.96 pos
+    - `black-friday`: 11 URLs | 13 clicks | 1,401 impr | 0.93% CTR | 7.43 pos
+    - `openclaw/hermes/paperclip`: 41 URLs | 9 clicks | 857 impr | 1.05% CTR | 13.13 pos
+    - `domain`: 11 URLs | 0 clicks | 757 impr | 0.00% CTR | 10.96 pos
+    - `godaddy/hostgator/locaweb`: 13 URLs | 2 clicks | 646 impr | 0.31% CTR | 20.27 pos
+    - `horizons/ai-builder`: 9 URLs | 4 clicks | 637 impr | 0.63% CTR | 17.16 pos
+    - `is-good/review`: 17 URLs | 5 clicks | 636 impr | 0.79% CTR | 15.43 pos
+    - `vps`: 11 URLs | 3 clicks | 614 impr | 0.49% CTR | 18.69 pos
+    - `trustpilot/reclame-aqui`: 19 URLs | 3 clicks | 461 impr | 0.65% CTR | 11.46 pos
+    - `renewal`: 11 URLs | 5 clicks | 365 impr | 1.37% CTR | 8.05 pos
+    - `reach`: 9 URLs | 4 clicks | 307 impr | 1.30% CTR | 7.43 pos
+    - `wordpress`: 11 URLs | 0 clicks | 270 impr | 0.00% CTR | 14.11 pos
+    - `first-purchase`: 4 URLs | 2 clicks | 27 impr | 7.41% CTR | 14.71 pos
+    - `is-legit`: 1 URL | 0 clicks | 11 impr | 0.00% CTR | 8.70 pos
+    - Individual ungrouped slugs (`hostinger-ki-builder-lohnt-sich`, `choisir-hebergeur-hostinger`, `creatore-ia-hostinger-conviene`, `hostinger-opinioni`, `scegliere-hosting-hostinger`): 5 URLs | 0 clicks | 258 impr total
+  - **Top 15 URLs (full 198 URLs saved in `outputs/step_24.json` & `outputs/step_26.json`):**
+    1. `/es/reviews/black-friday-hostinger-ofertas`: 4c | 361i | 1.1% | 7.1
+    2. `/ko/reviews/hostinger-referral-code-ko`: 3c | 149i | 2.0% | 7.2
+    3. `/ko/reviews/hostinger-trust-guide-ko`: 3c | 54i | 5.6% | 6.2
+    4. `/es/reviews/hostinger-reach-o-mailchimp-brevo`: 3c | 40i | 7.5% | 5.2
+    5. `/zh-hans/coupons/hostinger`: 3c | 33i | 9.1% | 11.7
+    6. `/reviews/black-friday-hostinger`: 2c | 501i | 0.4% | 7.7
+    7. `/es/coupons/hostinger`: 2c | 289i | 0.7% | 30.5
+    8. `/cupons/hostinger`: 2c | 258i | 0.8% | 8.6
+    9. `/reviews/hostinger-ou-hostgator`: 2c | 169i | 1.2% | 25.0
+    10. `/es/reviews/creador-ia-hostinger-vale-la-pena`: 2c | 164i | 1.2% | 18.0
+    11. `/reviews/hostinger-renovacao-cupom-sonar20`: 2c | 126i | 1.6% | 8.6
+    12. `/zh-hant/reviews/choose-web-host-hostinger-zh-hant`: 2c | 69i | 2.9% | 14.1
+    13. `/ko/reviews/hostinger-black-friday-ko`: 2c | 40i | 5.0% | 6.0
+    14. `/it/reviews/openclaw-o-hermes-agent-quale-scegliere`: 2c | 31i | 6.5% | 9.7
+    15. `/ja/reviews/hostinger-black-friday-ja`: 2c | 26i | 7.7% | 4.5
+    *(Notable high-impr low-CTR: `/en/coupons/hostinger` 1c | 1,552i | 0.1% | 8.8; `/es/reviews/cupon-hostinger-codigo-de-referido` 1c | 278i | 0.4% | 26.8; `/reviews/dominio-hostinger-comprar-transferir-ou-fora` 0c | 254i | 0% | 10.5; `/reviews/hostinger-ou-locaweb` 0c | 203i | 0% | 24.3)*
+
+- **Queries Tab (500 rows/page, 440 visible queries; full Top 80, zero-click & AI/VPS lists saved in `outputs/step_44.json`):**
+  - Visible query sum: **13 clicks**, **5,487 impressions**.
+  - Top click queries: `호스팅어 쿠폰` (2c/38i/7.2), `호스팅어 환불` (2c/20i/5.2), `cupom hostinger` (1c/40i/9.7), `hostinger优惠码` (1c/35i/10.4), `cupom hostinger 20%` (1c/29i/8.2), `hostinger 优惠码` (1c/11i/10.7), `vps hosting` (1c/10i/21.8), `hostinger 優惠碼` (1c/8i/22.6), `cupom hostinger renovação` (1c/7i/7.7), `hostinger ai builder` (1c/1i/4.0), `no brasil` (1c/1i/14.0).
+  - Top zero-click high-impr queries: `hostinger 20% off referral` (1,519i, pos 8.7), `cupón hostinger` (343i, pos 31.9), `hostinger cupom` (104i, pos 9.7), `hostinger horizons` (102i, pos 30.7), `codice sconto hostinger` (92i, pos 21.2), `hostinger` (90i, pos 11.9), `hostinger black friday` (86i, pos 10.6), `cupón de descuento hostinger` (71i, pos 40.5), `melhores hospedagens para paperclip` (63i, pos 6.2), `hostinger recensioni` (60i, pos 22.1), `hostinger gutschein` (60i, pos 24.4), `hostinger trustpilot` (54i, pos 6.0), `hostinger rabattcode` (54i, pos 32.2), `hostinger horizons よくある質問` (52i, pos 5.6).
+
+- **Countries Tab (76 countries; Top 25 saved in `outputs/step_26.json`):**
+  - Top 20: South Korea 4c/175i/2.3%/12.1; Brazil 3c/999i/0.3%/21.8; Taiwan 2c/123i/1.6%/13.2; China 2c/44i/4.5%/9.8; France 1c/446i/0.2%/16.9; Portugal 1c/29i/3.4%/37.2; Spain 0c/718i/21.3; Germany 0c/648i/18.1; Italy 0c/424i/19.0; Mexico 0c/274i/13.1; Colombia 0c/206i/19.5; South Africa 0c/192i/8.5; Argentina 0c/170i/18.1; Japan 0c/150i/14.3; Singapore 0c/143i/9.9; USA 0c/139i/27.2; Egypt 0c/120i/10.8; UK 0c/62i/16.3; Peru 0c/52i/30.8; India 0c/48i/18.8.
+
+#### 1.B — Branded vs Non-Branded Split (28d, same 19-family Page regex)
+Regex: `hostinger|sonar20|horizons|hpanel|kodee|ホスティンガー|호스팅어`
+- **Branded (matching):** **11 clicks**, **4,570 impressions**, **0.2% CTR**, **16.6 avg pos** (279 queries).
+- **Non-Branded (NOT matching):** **2 clicks**, **917 impressions**, **0.2% CTR**, **24.9 avg pos** (161 queries).
+  - Top non-branded queries (`outputs/step_32.json`): `vps hosting` (1c/10i/21.8), `no brasil` (1c/1i/14.0), `melhores hospedagens para paperclip` (0c/63i/6.2), `cupom locaweb` (0c/49i/54.9), `reach 500` (0c/37i/5.6), `hospedagem compartilhada ou cloud` (0c/32i/35.9), `hospedagem compartilhada ou vps` (0c/30i/22.2), `mejores proveedores de hosting para paperclip` (0c/28i/10.2), `hostgator e bom` (0c/28i/52.6), `hosting compartido o vps` (0c/27i/19.7), `o que é paperclip` (0c/26i/14.8), `best paperclip hosting` (0c/25i/26.2), `was ist shared hosting` (0c/24i/30.5), `hospedagem cloud ou vps` (0c/24i/46.2), `bestes paperclip hosting` (0c/23i/20.5), `shared hosting vs vps` (0c/23i/24.0), `paperclip ai hosting` (0c/18i/17.9), `vps openclaw` (0c/17i/31.6), `cupom desconto locaweb` (0c/17i/36.8), `vps comparativa` (0c/17i/37.4), `共有ホスティングとは何ですか` (0c/16i/21.8), `desconto locaweb` (0c/16i/35.3), `qué es paperclip` (0c/14i/12.7), `godaddy opinioni` (0c/14i/21.1), `호스팅거` (0c/13i/20.7), `vps vs shared hosting` (0c/13i/23.2), `opinioni godaddy` (0c/12i/19.8), `هوستينجر` (0c/11i/24.6), `openclaw vps` (0c/11i/25.0), `paperclip vps hosting` (0c/10i/16.5). *(Note: `호스팅거` and `هوستينجر` are variant spellings not in the Branded regex).*
+- **Omitted anonymized queries** (66 − 13 clicks; 10,422 − 5,487 impr): **53 clicks (80.3%)** and **4,935 impressions (47.4%)**.
+
+#### 1.C — Two Closed Weeks Comparison (`2026-11-20`–`2026-11-26` vs `2026-11-13`–`2026-11-19`)
+- **Summary Card Totals:**
+  - Clicks: **26 vs 16** (**+10**, **+62.5%**)
+  - Impressions: **5,100 vs 2,201** (**+2,899**, **+131.7%**)
+  - CTR: **0.5% vs 0.7%** (**-0.2 pp**)
+  - Avg Position: **11.2 vs 13.4** (**-2.2**, improved)
+- **Queries WoW (366 queries, `outputs/step_80.json`):**
+  - Top click gainers: `호스팅어 쿠폰` (0→2, +2), `cupom hostinger` (0→1, +1; 1→38i), `hostinger ai builder` (0→1, +1).
+  - Top click drops: `hostinger 优惠码` (1→0), `vps hosting` (1→0), `no brasil` (1→0).
+  - Top impr gainers: `hostinger 20% off referral` (1→1,518, +1,517), `hostinger cupom` (5→99, +94), `hostinger` (14→69, +55), `hostinger recensioni` (3→54, +51), `cupom hostinger` (1→38, +37), `reach 500` (0→37, +37), `cupom locaweb` (10→38, +28), `hostinger black friday` (12→33, +21).
+  - Top impr drops: `hostinger优惠码` (23→5, -18), `cupón de descuento hostinger` (18→1, -17), `cupón hostinger` (50→38, -12), `hostinger coupon` (14→2, -12), `hostinger gutschein` (17→6, -11).
+- **Pages WoW (190 rows parsed out of 191, `outputs/step_87.json`; row sum c1=16→c2=25, i1=2,170→i2=5,077):**
+  - Top click gainers: `/es/reviews/black-friday-hostinger-ofertas` (0→3, +3; 87→161i), `/cupons/hostinger` (0→2, +2; 37→185i), `/ko/reviews/hostinger-referral-code-ko` (0→2, +2; 37→69i), `/reviews/hostinger-ou-hostgator` (0→2, +2; 35→59i), `/en/coupons/hostinger` (0→1, +1; 4→1,531i, +1,527i).
+  - Top click drops: `/ja/reviews/hostinger-black-friday-ja` (2→0, -2), `/reviews/black-friday-hostinger` (2→0, -2; impr 139→203, +64), `/reviews/cupom-hostinger-indicacao` (1→0, -1), `/fr/reviews/vps-ou-hebergement-mutualise` (1→0, -1), `/en/reviews/hostinger-black-friday` (1→0, -1; impr 38→62).
+
+#### 1.D — Site-Wide Coupon / BF / CM Cannibalization Check (28d, NO Page filter)
+- **Summary Card Totals:** **3 clicks**, **600 impressions**, **0.5% CTR**, **14.6 avg position** (43 queries total, all extracted in `outputs/step_89.json`).
+- **Top 20 Queries:** `cupom hostinger` (1c/41i/2.4%/10.0), `cupom hostinger 20%` (1c/27i/3.7%/8.1), `cupom hostinger renovação` (1c/5i/20%/7.2), `hostinger cupom` (0c/104i/9.7), `hostinger black friday` (0c/86i/10.6), `hostinger rabattcode` (0c/54i/32.2), `hostinger gutschein` (0c/48i/23.8), `hostinger rabatt` (0c/34i/20.9), `hostinger black friday sale 2026 date` (0c/27i/8.6), `hostinger coupon` (0c/25i/23.2), `cupom hostinger black friday` (0c/22i/9.3), `black friday hostinger` (0c/20i/10.1), `hostinger gutscheincode` (0c/14i/15.6), `hostinger código promocional` (0c/13i/4.0), `cupom black friday hostinger` (0c/12i/8.2), `hostinger gutscheine` (0c/12i/22.5), `coupon hostinger` (0c/7i/20.6), `codigo descuento hostinger` (0c/5i/8.0), `hostinger referral code 20% off` (0c/5i/28.4), `cupom hostinger 2026` (0c/4i/9.5).
+- **Query→Pages drill-downs** were blocked when `ERR_NAME_NOT_RESOLVED` began.
+
+#### Saved Artifacts (`[captura local convertida em 1-bruto]`)
+- Screenshots: `screenshots/step_18.png`, `screenshots/step_24_shot_1.png`, `screenshots/step_28_shot_1.png`, `screenshots/step_34.png`, `screenshots/step_80.png`, `screenshots/step_87_shot_1_wow_pages.png`, `screenshots/step_89.png`
+- Full JSON tables: `outputs/step_24.json`, `outputs/step_26.json`, `outputs/step_32.json`, `outputs/step_44.json`, `outputs/step_80.json`, `outputs/step_87.json`, `outputs/step_89.json`
+
+Once internet/DNS connectivity is restored on the host, please send a follow-up to resume directly from Task 1.D drill-downs, Task 1.E, and Task 2 (Bing Webmaster Tools).
+
+=== BING WEBMASTER TOOLS (30D CSV EXPORTS 29/11/2026) ===
+
+[emcasacomcecilia.com_AIPageStatsReport_11_29_2026.csv] (11 linhas Hostinger; colunas=['Page', 'Citations'])
+  https://emcasacomcecilia.com/reviews/hostinger-ou-hostgator | 13
+  https://emcasacomcecilia.com/en/reviews/wordpress-on-hostinger | 7
+  https://emcasacomcecilia.com/es/reviews/wordpress-en-hostinger | 5
+  https://emcasacomcecilia.com/en/reviews/is-hostinger-legit | 3
+  https://emcasacomcecilia.com/de/reviews/hostinger-black-friday-angebote | 2
+  https://emcasacomcecilia.com/es/reviews/como-elegir-hosting-hostinger | 2
+  https://emcasacomcecilia.com/zh-hans/reviews/hostinger-trust-guide-zh-hans | 1
+  https://emcasacomcecilia.com/it/reviews/dominio-hostinger-comprare-o-trasferire | 1
+  https://emcasacomcecilia.com/es/reviews/dominio-hostinger-comprar-o-transferir | 1
+  https://emcasacomcecilia.com/en/reviews/hostinger-domain-buy-transfer-or-elsewhere | 1
+  https://emcasacomcecilia.com/es/reviews/hostinger-es-confiable | 1
+
+[emcasacomcecilia.com_AIPageStatsReport_11_29_2026_1.csv] (11 linhas Hostinger; colunas=['Page', 'Citations'])
+  https://emcasacomcecilia.com/reviews/hostinger-ou-hostgator | 13
+  https://emcasacomcecilia.com/en/reviews/wordpress-on-hostinger | 7
+  https://emcasacomcecilia.com/es/reviews/wordpress-en-hostinger | 5
+  https://emcasacomcecilia.com/en/reviews/is-hostinger-legit | 3
+  https://emcasacomcecilia.com/de/reviews/hostinger-black-friday-angebote | 2
+  https://emcasacomcecilia.com/es/reviews/como-elegir-hosting-hostinger | 2
+  https://emcasacomcecilia.com/zh-hans/reviews/hostinger-trust-guide-zh-hans | 1
+  https://emcasacomcecilia.com/it/reviews/dominio-hostinger-comprare-o-trasferire | 1
+  https://emcasacomcecilia.com/es/reviews/dominio-hostinger-comprar-o-transferir | 1
+  https://emcasacomcecilia.com/en/reviews/hostinger-domain-buy-transfer-or-elsewhere | 1
+  https://emcasacomcecilia.com/es/reviews/hostinger-es-confiable | 1
+
+[emcasacomcecilia.com_KeywordReport_11_29_2026.csv] (54 linhas Hostinger; colunas=['Keyword', 'Impressions', 'Clicks', 'CTR', 'Avg. Position'])
+  reclame aqui hostinger | 3 | 0 | 0% | 7
+  hostinger卖自己域名 | 2 | 0 | 0% | 9
+  hostinger prélevé avant la fin du renouvellement | 2 | 0 | 0% | 5.5
+  hostinger hébergement renouvellement prélevé avant échéance remboursement conditions | 2 | 0 | 0% | 3.5
+  what is hostinger money come out of my account and it showed hostinger | 2 | 0 | 0% | 6
+  hostinger reembolso 30 dias boleto créditos ia 2026 | 2 | 0 | 0% | 6
+  买域名hostinger | 2 | 0 | 0% | 8
+  acheter un hebergement chez hostinger | 1 | 0 | 0% | 3
+  在190ms以上。#R##N##R##N#其实速度还不是最大问题，hostinger退款才是最麻烦的。 | 1 | 0 | 0% | 10
+  impossible de tranférer domaine hostinger | 1 | 0 | 0% | 4
+  hostinger no reembolso | 1 | 0 | 0% | 3
+  hostinger usare dominio registrato altrove | 1 | 0 | 0% | 3
+  welche „schnitstellen“ haben openclaw und hermes agent? | 1 | 0 | 0% | 5
+  trasferire a hostinger | 1 | 0 | 0% | 6
+  trustpilot hostinger customer service reviews themes | 1 | 0 | 0% | 5
+  hostinger hébergement web prix renouvellement 2026 | 1 | 0 | 0% | 7
+  wie lange gelten die hostinger balck friday angebote noch? | 1 | 0 | 0% | 6
+  hostinger reach mailchimp forms popups landing pages comparison -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org | 1 | 0 | 0% | 3
+  hostinger 黑五续费 | 1 | 0 | 0% | 7
+  hostinger vps 续费 | 1 | 0 | 0% | 10
+  hostinger怎么注册0.01$的域名 | 1 | 0 | 0% | 10
+  hostinger域名能卖嘛 | 1 | 0 | 0% | 7
+  black friday deals wie lange hostinger | 1 | 0 | 0% | 4
+  hostinger　ドメイン　1年 | 1 | 0 | 0% | 9
+  hostinger es hosting o comprar dominios | 1 | 0 | 0% | 4
+  is it legal to buy a new hosting under an already runing hosting in rhe same account in hostinger | 1 | 0 | 0% | 4
+  hostinger money back guarantee: what it covers a decision-framework brief cannot contain named recommendations without live evidence. official source | 1 | 0 | 0% | 10
+  hostinger reach ai features vs mailchimp ai -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org | 1 | 0 | 0% | 5
+  hostinger refund policy details and exceptions | 1 | 0 | 0% | 8
+  hostinger kvm 2 7,99 verlängerung mwst deutschland | 1 | 0 | 0% | 4
+  hostinger es hosting o tienda dominios | 1 | 0 | 0% | 7
+  hostinger black friday 2026 cupom desconto hospedagem | 1 | 0 | 0% | 4
+  wann bekommst man bei hostinger neue credits | 1 | 0 | 0% | 5
+  su hostinger posso metterci il mio sito wordpress? il piano website è gestito? tipo aggiornamenti ecc | 1 | 0 | 0% | 2
+  black friday angebote hostinger | 1 | 0 | 0% | 8
+  how does the process differ for a domain registered elsewhere versus one registered or transferred to hostinger? | 1 | 0 | 0% | 2
+  hostinger退款协议 | 1 | 0 | 0% | 8
+  does hostinger still offer refunds | 1 | 0 | 0% | 7
+  merece la pena la ia de hostinger | 1 | 0 | 0% | 6
+  welches ist besser rakazo, hermes oder openclaw | 1 | 0 | 0% | 7
+
+[emcasacomcecilia.com_KeywordReport_11_29_2026_1.csv] (54 linhas Hostinger; colunas=['Keyword', 'Impressions', 'Clicks', 'CTR', 'Avg. Position'])
+  reclame aqui hostinger | 3 | 0 | 0% | 7
+  hostinger卖自己域名 | 2 | 0 | 0% | 9
+  hostinger prélevé avant la fin du renouvellement | 2 | 0 | 0% | 5.5
+  hostinger hébergement renouvellement prélevé avant échéance remboursement conditions | 2 | 0 | 0% | 3.5
+  what is hostinger money come out of my account and it showed hostinger | 2 | 0 | 0% | 6
+  hostinger reembolso 30 dias boleto créditos ia 2026 | 2 | 0 | 0% | 6
+  买域名hostinger | 2 | 0 | 0% | 8
+  acheter un hebergement chez hostinger | 1 | 0 | 0% | 3
+  在190ms以上。#R##N##R##N#其实速度还不是最大问题，hostinger退款才是最麻烦的。 | 1 | 0 | 0% | 10
+  impossible de tranférer domaine hostinger | 1 | 0 | 0% | 4
+  hostinger no reembolso | 1 | 0 | 0% | 3
+  hostinger usare dominio registrato altrove | 1 | 0 | 0% | 3
+  welche „schnitstellen“ haben openclaw und hermes agent? | 1 | 0 | 0% | 5
+  trasferire a hostinger | 1 | 0 | 0% | 6
+  trustpilot hostinger customer service reviews themes | 1 | 0 | 0% | 5
+  hostinger hébergement web prix renouvellement 2026 | 1 | 0 | 0% | 7
+  wie lange gelten die hostinger balck friday angebote noch? | 1 | 0 | 0% | 6
+  hostinger reach mailchimp forms popups landing pages comparison -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org | 1 | 0 | 0% | 3
+  hostinger 黑五续费 | 1 | 0 | 0% | 7
+  hostinger vps 续费 | 1 | 0 | 0% | 10
+  hostinger怎么注册0.01$的域名 | 1 | 0 | 0% | 10
+  hostinger域名能卖嘛 | 1 | 0 | 0% | 7
+  black friday deals wie lange hostinger | 1 | 0 | 0% | 4
+  hostinger　ドメイン　1年 | 1 | 0 | 0% | 9
+  hostinger es hosting o comprar dominios | 1 | 0 | 0% | 4
+  is it legal to buy a new hosting under an already runing hosting in rhe same account in hostinger | 1 | 0 | 0% | 4
+  hostinger money back guarantee: what it covers a decision-framework brief cannot contain named recommendations without live evidence. official source | 1 | 0 | 0% | 10
+  hostinger reach ai features vs mailchimp ai -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org | 1 | 0 | 0% | 5
+  hostinger refund policy details and exceptions | 1 | 0 | 0% | 8
+  hostinger kvm 2 7,99 verlängerung mwst deutschland | 1 | 0 | 0% | 4
+  hostinger es hosting o tienda dominios | 1 | 0 | 0% | 7
+  hostinger black friday 2026 cupom desconto hospedagem | 1 | 0 | 0% | 4
+  wann bekommst man bei hostinger neue credits | 1 | 0 | 0% | 5
+  su hostinger posso metterci il mio sito wordpress? il piano website è gestito? tipo aggiornamenti ecc | 1 | 0 | 0% | 2
+  black friday angebote hostinger | 1 | 0 | 0% | 8
+  how does the process differ for a domain registered elsewhere versus one registered or transferred to hostinger? | 1 | 0 | 0% | 2
+  hostinger退款协议 | 1 | 0 | 0% | 8
+  does hostinger still offer refunds | 1 | 0 | 0% | 7
+  merece la pena la ia de hostinger | 1 | 0 | 0% | 6
+  welches ist besser rakazo, hermes oder openclaw | 1 | 0 | 0% | 7
+
+[emcasacomcecilia.com_PageTrafficReport_11_29_2026.csv] (27 linhas Hostinger; colunas=['Page', 'Impressions', 'Clicks', 'CTR', 'Avg. Position'])
+  https://emcasacomcecilia.com/en/reviews/is-hostinger-legit | 12 | 0 | 0% | 7.000008333333334
+  https://emcasacomcecilia.com/zh-hans/reviews/hostinger-domain-zh-hans | 6 | 0 | 0% | 8.5
+  https://emcasacomcecilia.com/it/reviews/paperclip-ai-hostinger-guida | 4 | 0 | 0% | 3.750025
+  https://emcasacomcecilia.com/it/reviews/dominio-hostinger-comprare-o-trasferire | 3 | 0 | 0% | 4
+  https://emcasacomcecilia.com/reviews/black-friday-hostinger | 3 | 0 | 0% | 6.666666666666667
+  https://emcasacomcecilia.com/de/reviews/openclaw-oder-hermes-agent | 3 | 0 | 0% | 6.666666666666667
+  https://emcasacomcecilia.com/zh-hans/reviews/hostinger-black-friday-zh-hans | 3 | 0 | 0% | 7.333333333333333
+  https://emcasacomcecilia.com/zh-hans/reviews/hostinger-trust-guide-zh-hans | 2 | 0 | 0% | 9
+  https://emcasacomcecilia.com/de/reviews/hostinger-black-friday-angebote | 2 | 0 | 0% | 5
+  https://emcasacomcecilia.com/it/reviews/wordpress-su-hostinger | 2 | 0 | 0% | 4.5
+  https://emcasacomcecilia.com/fr/reviews/hostinger-est-il-fiable | 2 | 0 | 0% | 5
+  https://emcasacomcecilia.com/de/reviews/hostinger-verlaengerung-code-sonar20 | 2 | 0 | 0% | 4.5
+  https://emcasacomcecilia.com/es/reviews/dominio-hostinger-comprar-o-transferir | 2 | 0 | 0% | 5.5
+  https://emcasacomcecilia.com/en/reviews/hostinger-reach-vs-mailchimp-brevo | 2 | 0 | 0% | 4
+  https://emcasacomcecilia.com/fr/reviews/choisir-hebergeur-hostinger | 2 | 0 | 0% | 7
+  https://emcasacomcecilia.com/en/reviews/hostinger-trustpilot-reviews | 2 | 0 | 0% | 7.5
+  https://emcasacomcecilia.com/reviews/hostinger-e-confiavel | 2 | 0 | 0% | 6.5
+  https://emcasacomcecilia.com/fr/reviews/hostinger-renouvellement-code-sonar20 | 2 | 0 | 0% | 4
+  https://emcasacomcecilia.com/fr/reviews/domaine-hostinger-acheter-ou-transferer | 2 | 0 | 0% | 3.5
+  https://emcasacomcecilia.com/en/reviews/paperclip-ai-hostinger-guide | 1 | 0 | 0% | 7
+  https://emcasacomcecilia.com/ja/reviews/hostinger-trust-guide-ja | 1 | 0 | 0% | 6
+  https://emcasacomcecilia.com/reviews/openclaw-ou-hermes-agent | 1 | 0 | 0% | 6
+  https://emcasacomcecilia.com/en/reviews/hostinger-domain-buy-transfer-or-elsewhere | 1 | 0 | 0% | 2
+  https://emcasacomcecilia.com/ja/reviews/hostinger-domain-ja | 1 | 0 | 0% | 9
+  https://emcasacomcecilia.com/fr/reviews/hostinger-avis-trustpilot | 1 | 0 | 0% | 8
+  https://emcasacomcecilia.com/es/reviews/hostinger-es-confiable | 1 | 0 | 0% | 3
+  https://emcasacomcecilia.com/zh-hant/reviews/hostinger-trustpilot-reviews-zh-hant | 1 | 0 | 0% | 8
+
+[emcasacomcecilia.com_PageTrafficReport_11_29_2026_1.csv] (27 linhas Hostinger; colunas=['Page', 'Impressions', 'Clicks', 'CTR', 'Avg. Position'])
+  https://emcasacomcecilia.com/en/reviews/is-hostinger-legit | 12 | 0 | 0% | 7.000008333333334
+  https://emcasacomcecilia.com/zh-hans/reviews/hostinger-domain-zh-hans | 6 | 0 | 0% | 8.5
+  https://emcasacomcecilia.com/it/reviews/paperclip-ai-hostinger-guida | 4 | 0 | 0% | 3.750025
+  https://emcasacomcecilia.com/it/reviews/dominio-hostinger-comprare-o-trasferire | 3 | 0 | 0% | 4
+  https://emcasacomcecilia.com/reviews/black-friday-hostinger | 3 | 0 | 0% | 6.666666666666667
+  https://emcasacomcecilia.com/de/reviews/openclaw-oder-hermes-agent | 3 | 0 | 0% | 6.666666666666667
+  https://emcasacomcecilia.com/zh-hans/reviews/hostinger-black-friday-zh-hans | 3 | 0 | 0% | 7.333333333333333
+  https://emcasacomcecilia.com/zh-hans/reviews/hostinger-trust-guide-zh-hans | 2 | 0 | 0% | 9
+  https://emcasacomcecilia.com/de/reviews/hostinger-black-friday-angebote | 2 | 0 | 0% | 5
+  https://emcasacomcecilia.com/it/reviews/wordpress-su-hostinger | 2 | 0 | 0% | 4.5
+  https://emcasacomcecilia.com/fr/reviews/hostinger-est-il-fiable | 2 | 0 | 0% | 5
+  https://emcasacomcecilia.com/de/reviews/hostinger-verlaengerung-code-sonar20 | 2 | 0 | 0% | 4.5
+  https://emcasacomcecilia.com/es/reviews/dominio-hostinger-comprar-o-transferir | 2 | 0 | 0% | 5.5
+  https://emcasacomcecilia.com/en/reviews/hostinger-reach-vs-mailchimp-brevo | 2 | 0 | 0% | 4
+  https://emcasacomcecilia.com/fr/reviews/choisir-hebergeur-hostinger | 2 | 0 | 0% | 7
+  https://emcasacomcecilia.com/en/reviews/hostinger-trustpilot-reviews | 2 | 0 | 0% | 7.5
+  https://emcasacomcecilia.com/reviews/hostinger-e-confiavel | 2 | 0 | 0% | 6.5
+  https://emcasacomcecilia.com/fr/reviews/hostinger-renouvellement-code-sonar20 | 2 | 0 | 0% | 4
+  https://emcasacomcecilia.com/fr/reviews/domaine-hostinger-acheter-ou-transferer | 2 | 0 | 0% | 3.5
+  https://emcasacomcecilia.com/en/reviews/paperclip-ai-hostinger-guide | 1 | 0 | 0% | 7
+  https://emcasacomcecilia.com/ja/reviews/hostinger-trust-guide-ja | 1 | 0 | 0% | 6
+  https://emcasacomcecilia.com/reviews/openclaw-ou-hermes-agent | 1 | 0 | 0% | 6
+  https://emcasacomcecilia.com/en/reviews/hostinger-domain-buy-transfer-or-elsewhere | 1 | 0 | 0% | 2
+  https://emcasacomcecilia.com/ja/reviews/hostinger-domain-ja | 1 | 0 | 0% | 9
+  https://emcasacomcecilia.com/fr/reviews/hostinger-avis-trustpilot | 1 | 0 | 0% | 8
+  https://emcasacomcecilia.com/es/reviews/hostinger-es-confiable | 1 | 0 | 0% | 3
+  https://emcasacomcecilia.com/zh-hant/reviews/hostinger-trustpilot-reviews-zh-hant | 1 | 0 | 0% | 8
+
+PARTE 4 — AUTOCOMPLETE (8 IDIOMAS), GOOGLE TRENDS (ÂNCORA FIXA), SERP/AIO E META ADS LIBRARY (BR/US)
+
+COMPLETED / TASK_COMPLETED
+
+Completed Etapa 3 (Interesse Externo — Multilingual Autocomplete, Google Trends com Âncora Fixa, Live SERP & AI Overview, and Meta Ads Library) for **Hostinger** (`slug: hostinger`, coupon `SONAR20` 20% OFF) exclusively in dedicated tab `agent-tab-d330d650` (never touched user tab `browser__1795908414992_1` or any `?REFERRALCODE=` URL).
+
+---
+
+## 1. Multilingual Google Autocomplete (4 Batteries, 8 Languages)
+Source: `https://suggestqueries.google.com/complete/search?client=firefox&hl=...&gl=...&q=...` (raw outputs in `browser_sandbox/outputs/step_4.json`, `step_6.json`, `step_8.json`, `step_10.json`).
+
+### Battery 1 — Identity, Coupon, Black Friday & Cyber Monday
+- **`pt-BR` (`BR`)**:
+  - `hostinger `: `hostinger email`, `hostinger login`, `hostinger webmail`, `hostinger vps`, `hostinger mail`, `hostinger dominio`, `hostinger horizons`, `hostinger brasil`, `hostinger planos`, `hostinger email login`
+  - `cupom hostinger `: `cupom hostinger vps`, `cupom hostinger 2026`, `cupom hostinger hospedagem`, `cupom hostinger renovação`, `cupom hostinger email`, **`cupom hostinger 20`**, `cupom hostinger vps 2026`, `cupom hostinger 15`, `cupom hostinger black friday`, `cupom hostinger 30`
+  - `hostinger cyber monday`: `cyber monday hostinger`, `hostinger cyber monday coupon code`, `hostinger cyber monday sale`, `hostinger cyber monday referral`
+  - `hostinger black friday`: `hostinger black friday`, `hostinger black friday sale 2026`, `hostinger black friday sale`, `hostinger black friday 2025`, `hostinger black friday vps`, `hostinger black friday 2026`, `hostinger black friday coupon code`, `hostinger black friday sale 2025 date`, `hostinger black friday sale 2026 date`, `hostinger black friday sale coupon`
+  - `hostinger renovação `: `hostinger renovação`, `hostinger renovação automatica`, `cupom hostinger renovação`, `cupom hostinger renovação vps`, `desconto hostinger renovação`, `hostinger cancelar renovação automatica`, `cupom desconto hostinger renovação`, `cancelar renovação hostinger`
+  - `hostinger é `: `hostinger é confiavel`, `hostinger é bom`, `hostinger é bom para criar site`, `hostinger é brasileira`, `hostinger é gratuito`, `hostinger é pago`, `hostinger é o que`, `hostinger é de qual pais`, `hostinger é boa hospedagem`, `hostinger é vps`
+- **`en-US` (`US`)**:
+  - `hostinger `: `hostinger login`, `hostinger email login`, `hostinger mail`, `hostinger webmail`, `hostinger email`, `hostinger website builder`, `hostinger coupon code`, `hostinger vps`, `hostinger mail login`, `hostinger domain`
+  - `hostinger coupon `: `hostinger coupon code`, `hostinger coupon code 2026`, `hostinger coupon code for first time user`, `hostinger coupon code for domain`, **`hostinger coupon code for ai credits`**, `hostinger coupon code vps`, `hostinger coupon code reddit`, `hostinger coupon code for email plan`, `hostinger coupon code black friday`, `hostinger coupon code for domain renewal`
+  - `hostinger cyber monday`: `hostinger cyber monday`, `hostinger cyber monday coupon code`, `hostinger cyber monday sale`, `hostinger cyber monday referral`, **`hostinger cyber week`**, `hostinger cyber week sale`, `hostinger plans comparison`, `is hostinger worth it`, `is hostinger good for ecommerce`
+  - `hostinger black friday`: `hostinger black friday sale 2026`, `hostinger black friday sale`, `hostinger black friday`, `hostinger black friday coupon code`, `hostinger black friday sale 2026 date`, `hostinger black friday sale last date`, `hostinger black friday deal`, `hostinger black friday sale end date`, `hostinger black friday sale 2025`, `hostinger black friday sale vps`
+  - `hostinger renewal `: `hostinger renewal coupon`, `hostinger renewal price`, `hostinger renewal coupon code`, `hostinger renewal coupon code 2026`, `hostinger renewal discount`, `hostinger renewal code`, `hostinger renewal discount code`, `hostinger renewal coupon domain`, `hostinger renewal cost`, `hostinger domain renewal cost`
+  - `is hostinger `: `is hostinger a good website builder`, `is hostinger legit`, `is hostinger down`, `is hostinger good`, `is hostinger a good web host`, `is hostinger a good domain registrar`, `is hostinger free`, `is hostinger down right now`, `is hostinger a good hosting company`, `is hostinger safe`
+- **`es` (`ES` & `MX` returned identical lists)**:
+  - `hostinger black friday`: `hostinger black friday`, `hostinger black friday sale 2026`, `hostinger black friday sale`, `hostinger black friday sale 2026 date`, `hostinger black friday 2025`, `black friday hostinger vps`, `hostinger black friday 2024`, `hostinger black friday sale 2025`, `hostinger black friday coupon code`, `hostinger coupon black friday`
+  - `hostinger cyber monday`: `hostinger cyber monday`, `hostinger cyber monday coupon code`, `hostinger cyber monday sale`, `hostinger cyber monday referral`
+  - `hostinger codigo `: `hostinger codigo promocional`, `hostinger codigo`, `hostinger codigo promocional vps`, `hostinger codigo promo`, `hostinger codigo fonte tv`, `codigo hostinger dominio`, `codigo hostinger vps`, `codigo hostinger desconto`, `cupom hostinger codigo fonte`
+- **`fr` (`FR`)**:
+  - `code promo hostinger`: `code promo hostinger`, `code promo hostinger 2026`, `code promo hostinger vps`, `code promo hostinger renouvellement`, `code promo hostinger pour nom de domaine`, `code promo hostinger domain name`, `code promo hostinger 2025`, **`code promo hostinger n8n`**, `code promo hostinger youtube`, **`code promo hostinger horizon`**
+  - `hostinger cyber monday`: `hostinger cyber monday`, `hostinger cyber monday sale`, `hostinger cyber monday coupon code`, `hostinger cyber monday deals`, `hostinger cyber monday referral`
+  - `hostinger black friday`: `hostinger black friday`, `hostinger black friday sale`, `hostinger black friday sale 2026`, `hostinger black friday 2025`, `hostinger black friday code`, `hostinger black friday vps`, `hostinger black friday promo code`, `hostinger discount black friday`
+- **`de` (`DE`)**:
+  - `hostinger gutschein`: `hostinger gutscheincode`, `hostinger gutschein`, `hostinger vps gutschein`
+  - `hostinger cyber monday`: `hostinger cyber monday`, `hostinger cyber monday coupon code`, `hostinger cyber monday sale`, `hostinger cyber monday referral`
+  - `hostinger black friday`: `hostinger black friday`, `hostinger black friday sale 2026`, `hostinger black friday sale`, `hostinger black friday 2025`, `hostinger black friday code`, `hostinger black friday reddit`
+- **`it` (`IT`)**:
+  - `hostinger codice sconto`: `hostinger codice sconto`
+  - `hostinger cyber monday`: `hostinger cyber monday`, `hostinger cyber monday coupon code`, `hostinger cyber monday sale`, `hostinger cyber monday referral`
+  - `hostinger black friday`: `hostinger black friday sale 2026 date`, `hostinger black friday sale`, `hostinger black friday sale 2026`, `hostinger black friday sale vps`, `hostinger black friday coupon code`
+- **`ja` (`JP`)**:
+  - `hostinger クーポン`: `hostinger クーポンコード`, `hostinger クーポン`
+  - `hostinger cyber monday`: `hostinger cyber monday coupon code`, `hostinger cyber monday`, `hostinger cyber monday sale`, `hostinger cyber monday referral`
+  - `hostinger black friday`: `hostinger black friday sale 2026 date`, `hostinger black friday sale`, `hostinger black friday sale 2026`, `hostinger black friday sale vps`
+- **`ko` (`KR`)**:
+  - `hostinger 쿠폰`: `hostinger 쿠폰`, `hostinger 쿠폰코드`
+  - `hostinger cyber monday`: `hostinger cyber monday coupon code`, `hostinger cyber monday`, `hostinger cyber monday sale`, `hostinger cyber monday referral`
+  - `hostinger black friday`: `hostinger black friday sale 2026`, `hostinger black friday sale 2025`, `hostinger black friday coupon code`, `hostinger black friday coupon`
+
+### Battery 2 — Products, VPS, AI & Self-Hosting (`PT-BR` & `EN-US`)
+- **`hostinger vps `**:
+  - `PT-BR`: `hostinger vps preços`, `hostinger vps planos`, `hostinger vps brasil`, `hostinger vps kvm 2`, `hostinger vps login`, `hostinger vps kvm 1`, `hostinger vps windows`, **`hostinger vps n8n`**, `hostinger vps pricing`, `hostinger vps kvm`
+  - `EN-US`: `hostinger vps pricing`, `hostinger vps plans`, `hostinger vps coupon code`, `hostinger vps hosting`, `hostinger vps login`, `hostinger vps cost`, **`hostinger vps hermes`**, `hostinger vps reddit`, `hostinger vps deals`, `hostinger vps coupon`
+- **`hostinger n8n `**:
+  - `PT-BR`: `hostinger n8n vps`, **`hostinger n8n auto hospedado`**, `hostinger n8n pricing`, `hostinger n8n`, `hostinger n8n login`, **`hostinger n8n 100 workflows`**, `hostinger n8n preço`, **`hostinger n8n queue mode`**, `hostinger n8n docker`, **`hostinger n8n black friday`**
+  - `EN-US`: `hostinger n8n pricing`, `hostinger n8n hosting`, `hostinger n8n login`, `hostinger n8n vps`, `hostinger n8n plan`, `hostinger n8n hosting price`, **`hostinger n8n coupon code`**, `hostinger n8n vps pricing`, `hostinger n8n self host`, `hostinger n8n server`
+- **`hostinger horizons `**:
+  - `PT-BR`: `hostinger horizons ai`, `hostinger horizons preço`, `hostinger horizons gratis`, `hostinger horizons`, `hostinger horizons login`, `hostinger horizons app`, `hostinger horizons starter`, `hostinger horizons logo`, `hostinger horizons é bom`, `hostinger horizons explorer`
+  - `EN-US`: `hostinger horizons ai`, `hostinger horizons pricing`, `hostinger horizons login`, `hostinger horizons ai website builder`, `hostinger horizons review`, **`hostinger horizons vs hostinger website builder`**, `hostinger horizons plans`, `hostinger horizons website builder`, `hostinger horizons free`, **`hostinger horizons coupon code 2026`**
+- **`hostinger reach `** (identical top signals in `PT-BR` & `EN-US`): `hostinger reach pricing`, `hostinger reach login`, `hostinger reach review`, `hostinger reach 500 plan`, `hostinger reach 100`, `hostinger reach coupon code`, `hostinger reach email marketing`, **`hostinger reach vs mailchimp`**, **`hostinger reach vs mailerlite`**
+- **`hostinger wordpress `**: `PT-BR` highlights `starter`, `templates`, `woocommerce wordpress hostinger`, `elementor`, `business`, `premium`, `backup`; `EN-US` highlights `hosting`, `login`, `tutorial`, `templates`, `admin login`, `plans`, `pricing`, `themes`, `login wp admin`
+- **`hostinger email `**: `PT-BR` highlights `login`, `entrar`, `profissional`, `corporativo`, `app`, `marketing`, `gratuito`, `webmail`, `outlook`, `tem app`; `EN-US` highlights `login`, `plans`, `pricing`, `app`, `hosting`, `settings`, `setup`, `coupon code`, `review`, `marketing`
+- **`hostinger domain ` / `hostinger dominio `**: `EN-US` highlights `search`, `coupon code`, `checker`, `pricing`, `price after 1 year`, `transfer`, `renewal coupon code`; `PT-BR` `hostinger dominio ` surfaces mixed ES/PT queries (`precio`, `y hosting`, `gratis`, `comprar`, `disponivel`, `cupom`)
+- **`hostinger docker`**: `PT-BR` & `EN-US` both surface `docker manager`, `docker catalog` / `docker manager catalog`, `docker compose`, **`hostinger docker n8n`**, `docker vps`, `docker container`
+- **`hostinger ollama`**: `hostinger ollama`, `hostinger ollama vps`, **`hostinger ollama openclaw`**, `hostinger ollama hosting`, `hostinger ollama n8n`, `hostinger ollama docker`, `hostinger install ollama`, **`hostinger hermes ollama`**
+- **`hostinger coolify`**: `hostinger coolify`, `hostinger coolify vps`, **`hostinger coolify n8n`**, `hostinger coolify https`, `hostinger vs coolify` (`PT-BR`) / `coolify and hostinger` (`EN-US`)
+- **`hostinger woocommerce`** & **`loja virtual hostinger`**: `hostinger woocommerce vs shopify`, `templates`, `plan`, `pricing`, `reddit`, `tutorial`; `criar loja virtual hostinger`, `loja virtual integrada hostinger`
+
+### Battery 3 — Open Problem / Self-Hosting Intent (`PT-BR` & `EN-US`)
+- **`PT-BR`**:
+  - `hospedar n8n `: `hospedar n8n`, `hospedar n8n gratuito`, **`hospedar n8n hostinger`**, `auto hospedar n8n`, `como hospedar n8n local`, `servidor para hospedar n8n`, `vps para hospedar n8n`
+  - `vps para n8n`: `[]` (no autocomplete completions); `melhor vps barato `: `melhor vps barato`
+  - `migrar site para hostinger`: `migrar site para hostinger`, `migrar site hostinger para wordpress`, `migrar site hostinger para hostgator`, `migrar site wix para hostinger`, **`migrar site canva para hostinger`**, `migrar site da locaweb para hostinger`, `migrar site wordpress hostinger`
+  - `criar loja virtual hostinger`: `criar loja virtual hostinger`
+- **`EN-US`**:
+  - `self host n8n `: `self host n8n free`, `self host n8n docker`, `self host n8n`, `self host n8n locally`, `self host n8n on windows`, `self host n8n docker compose`, `self host n8n on a vps`, `self host n8n aws`, `self host n8n google cloud`, `self host n8n github`
+  - `best cheap vps for `: **`best cheap vps for openclaw` (#1)**, `forex`, `minecraft`, `trading`, **`best cheap vps for n8n` (#5)**, `vpn`, `mt5`, **`hermes agent`**, `ai`, `hermes`
+  - `hostinger vps for `: **`hostinger vps for n8n` (#1)**, `ai`, **`openclaw` (#3)**, `forex`, `windows`, `mt5`, `llm`, `gaming`, `wordpress`, **`hermes agent`**
+  - `migrate wordpress to hostinger`: `migrate wordpress to hostinger`, `migrate local wordpress to hostinger`, `migrate wordpress from godaddy to hostinger`, `transfer wordpress domain to hostinger`, `how to migrate website to hostinger`
+
+### Battery 4 — Competitor Duels (`PT-BR`, `EN-US`, `ES`, `DE`, `FR`)
+- **`PT-BR`**:
+  - `hostinger ou `: `hostgator`, `locaweb`, `godaddy`, `vercel`, `wix`, `nuvemshop`, `registro br`, `lovable`, `cloudflare`
+  - `vps hostinger ou `: `vps hostinger ou hostgator`, `vps hostinger ou aws`, `qual melhor vps hostinger ou hostgator`
+  - Exact probes returning completions: `hostinger ou kinghost`, `hostinger ou nuvemshop` (`qual é melhor hostinger ou nuvemshop`), `hostinger ou shopify`, `hostinger ou cloudflare`, `hostinger ou hetzner`, `hostinger ou contabo`, `hostinger ou digitalocean` (only `hostinger ou umbler` returned `[]`).
+- **`EN-US`**:
+  - `hostinger vs `: `bluehost`, `godaddy`, `wix`, `squarespace`, `siteground`, `shopify`, `wordpress`, `ionos`, `vercel`, `cloudflare`
+  - `hostinger vps vs `: `cloud hosting`, `shared hosting`, **`hetzner`**, **`contabo vps`**, `aws lightsail`, `web hosting`, `railway`, `vercel`, `google cloud`
+  - **`hostinger horizons vs `**: `hostinger website builder`, `wordpress`, **`base44`**, **`replit`**, **`v0`**, **`claude code`**, **`bolt new`**, **`google ai studio`**, `wix` (clear AI-builder/vibe-coding battleground!)
+  - Specific duels: `bluehost` (`for wordpress`, `vps`, `2026`, `speed`), `siteground` (`reddit`, `speed test`), `namecheap` (`vps`, `for domain`), `ionos` (`reddit`, `vps`, `website builder`), `hetzner` (`vps`, `digitalocean`, `reddit`, `for openclaw`, `hermes`), `contabo` (`contabo vps`, `vs hetzner`), `digitalocean` (`reddit`, **`openclaw`**, **`n8n`**, `droplet`, `linode`), `cloudways` (`reddit`, `hostinger cloud vs cloudways`).
+- **`ES` (`ES` & `MX`)**:
+  - `ES` `hostinger vs `: `ionos`, `shopify`, `hetzner`, `hostgator`, `godaddy`, `vercel`, `donweb`, `siteground`, `cloudflare`, `aws`
+  - `MX` `hostinger vs `: `hostgator`, `godaddy`, `vercel`, `shopify`, `wix`, `ionos`, `siteground`, `wordpress`, `donweb`, `cloudflare`
+- **`DE`**:
+  - `hostinger oder `: `hetzner`, `ionos`, `wix`, `strato`, `all inkl`, `shopify`, `vercel`, `netcup`
+  - `hostinger vs `: `hetzner`, `netcup`, `strato`, `vercel`, `all inkl`, `cloudflare`, `azure`, `ionos reddit`, `godaddy`, `bluehost`
+  - `hetzner` (`for openclaw`, `hermes`, `vs contabo vs hetzner`), `ionos` (`vps`, `website builder`, `wordpress`), `netcup` (`reddit`), `strato` (`hostinger vs strato`)
+- **`FR`**:
+  - `hostinger ou `: `ovh`, `o2switch`, `ionos`, `shopify`, `squarespace`, `infomaniak`, `hostinger ou sont les serveurs`, `webador`, `hostgator`, `wix`
+  - `hostinger vs `: `ovh`, `ionos`, `hetzner`, `wix`, `infomaniak`, `vercel`, `lws`, `ovhcloud`, `godaddy`, `bluehost`
+  - `hostinger vs ovh` returns `hostinger vs ovhcloud`, `ovhcloud vps`, `ovh reddit`; `hostinger vs o2switch` returned `[]` (French users search `hostinger ou o2switch`).
+
+---
+
+## 2. Google Trends (Com Âncora Fixa, Exact CSV Means & Peaks)
+CSV downloads saved in `[export local]` & `relatedQueries_43..45.csv`.
+
+### Check A — Black Friday vs. Cyber Monday (`Past 7 days`: `2026-11-22T00` – `2026-11-28T23`/`29T00`)
+Terms in same group: `hostinger black friday`, `hostinger cyber monday`, `hostinger coupon`, `hostinger vps`, `hostinger n8n`.
+
+| Term | Worldwide (169h) Mean / Peak | US (168h) Mean / Peak | BR (168h) Mean / Peak |
+|---|---|---|---|
+| `hostinger coupon` | **32.99** / **100** (`22T04`) | **6.61** / **100** (`22T07`) | **3.73** / **100** (`22T05`) |
+| `hostinger vps` | **16.34** / **30** (`27T15`) | **0.35** / **18** (`27T11`) | **3.26** / **15** (`26T00`) |
+| `hostinger black friday` | **3.01** / **13** (`27T02`) | **0.16** / **15** (`25T01`) | **0.08** / **14** (`26T00`) |
+| `hostinger n8n` | **0.37** / **8** (`27T03`) | **0.07** / **11** (`22T17`) | **0.00** / **0** |
+| `hostinger cyber monday` | **0.06** / **5** (`24T21`, `28T15`) | **0.00** / **0** | **0.00** / **0** |
+
+**Trajectory on `27/11`, `28/11`, `29/11`:**
+- **Worldwide**:
+  - `27/11` (Black Friday): **`hostinger vps` overtook `hostinger coupon`** — `hostinger vps` averaged **20.50** (peak **30** at `27T15`, steady 20–30 during `T11–T22`), vs `hostinger coupon` **19.21** (peak **34** at `27T06`, `13–23` later). `hostinger black friday` hit its 7d peak of **13** (`27T02`) and averaged **8.38** (sustained `6–12` all day). `hostinger n8n` peaked at **8** (`27T03`, plus `6` at `T02`, `4` at `T14`). `hostinger cyber monday` = **0**.
+  - `28/11` (Saturday): `hostinger coupon` **16.96** (peak **25** at `28T01`), `hostinger vps` **15.50** (peak **21** at `28T01, T08`), `hostinger black friday` **4.54** (peak **12** at `28T01`, tapering to `0` after `T17`), `hostinger n8n` active (`6` at `T03`, `4` at `T07, T13`, `5` at `T19`), and `hostinger cyber monday` made only its second blip (`5` at `28T15`).
+  - `29/11T00` (early Sunday): all 5 terms at **0** in the partial hour (`00:00`).
+- **US**: `hostinger coupon` had `0` on `27/11` and rebounded on `28/11` (`13` at `T12`, `9` at `T14`, `10` at `T17`, day mean `1.33`); `hostinger vps` spiked only on `27/11` (`18` at `T11`, `13` at `T12`); `hostinger cyber monday` = `0` across all 7 days.
+- **BR**: `hostinger vps` led both `27/11` (mean **4.17**, peak **12** at `27T17`, sustained `6–12` from `T08–T22`) and `28/11` (mean **2.08**, peak **9** at `28T16`); `hostinger coupon` had `0` on `27/11` and `8` at `28T09`; `hostinger cyber monday` = `0` across all 7 days.
+
+### Check B — Hostinger Product Ecosystem & Competitors (`Past 90 days`: `2026-08-29` – `2026-11-29`, 93 days)
+
+- **Group 1 — Hostinger Product Ecosystem (Anchor: `hostinger vps`)**:
+  - **Worldwide (`multiTimeline_48.csv`)**: `hostinger email` (**mean 24.59**, peak **100** on `2026-09-20` outage/email spike `83/100/85` Sep 19–21) > `hostinger vps` (**mean 16.78**, peak **24** on `09-03, 09-19`, very steady `11–24`) > `hostinger wordpress` (**mean 6.51**, peak **13** on `09-02`) > `hostinger horizons` (**mean 1.17**, peak **16** on `09-20`, plus `1` daily Nov 15–27) > `hostinger n8n` (**mean 0.49**, peak **4** on `09-07, 10-13, 11-08`, steady `1–2` daily Nov 15–29).
+  - **Brazil (`multiTimeline_49.csv`)**: `hostinger email` (**mean 11.55**, peak **100** on `2026-09-20`) > `hostinger vps` (**mean 4.71**, peak **12** on `09-30`) > `hostinger n8n` (**mean 0.15** counting `<1` as `0.5`, peak **6** on `10-02`) ≈ `hostinger wordpress` (**mean 0.14**, peak **1** Nov 15–27) > `hostinger horizons` (**mean ~0.01**, `<1` only on `11-19`).
+
+- **Group 2 — VPS / Self-Hosting Competitors (Anchor: `hostinger vps`)**:
+  - **Worldwide (`multiTimeline_50.csv`)**: `ovh` (**mean 68.68**, peak **100** on `09-21`) > `hetzner` (**mean 34.46**, peak **60** on `10-21`) > `digitalocean` (**mean 16.70**, peak **66** on `09-20`) > `contabo` (**mean 14.11**, peak **23** on `10-19`) > `hostinger vps` (**mean 7.31**, peak **10**). *(Ambiguity note: `ovh` includes French/European enterprise cloud & OVHcloud generalist searches; `hetzner`/`ovh` dip sharply every weekend while `hostinger vps` stays flatter.)*
+  - **Brazil (`multiTimeline_51.csv`)**: **`hostinger vps` dominates Brazil** (**mean 37.80**, peak **100** on `09-30`; Nov 15–29 mean **51.67**) > `contabo` (**mean 21.67**, peak **94** on `10-16`) > `hetzner` (**mean 15.05**, peak **69** on `11-08`) > `digitalocean` (**mean 6.25**, peak **69** on `09-04`) > `ovh` (**mean 2.87**, peak **46** on `10-20`).
+
+- **Group 3 — Web Hosting Competitors (Anchor: `hostinger vps`)**:
+  - **Worldwide (`multiTimeline_52.csv`)**: `ionos` (**mean 45.40**, peak **100** on `11-02`, heavily DE/UK/FR/ES brand/login traffic) > `namecheap` (**mean 21.09**, peak **34** on `09-20`) > `siteground` (**mean 5.95**, peak **21** on `09-20`) ≈ `bluehost` (**mean 5.88**, peak **14** on `09-20`) > `hostinger vps` (**mean 3.00**, peak **4**).
+  - **Brazil (`multiTimeline_53.csv`)**: **`hostinger vps` crushes international shared hosts in BR** (**mean 37.81**, peak **100** on `09-30`) > `namecheap` (**mean 5.30**, peak **73**) > `bluehost` (**mean 4.75**, peak **59** on `11-07`) > `ionos` (**mean 1.19**, peak **43**) > `siteground` (**mean 0.85**, peak **43**).
+
+- **Group 4 — Brazil Local Competitors (`geo=BR`, Anchor: `hostinger`) (`multiTimeline_54.csv`)**:
+  - `hostinger`: **mean 10.42**, peak **100** (`2026-09-20`) — **3.3x Locaweb, 3.6x Nuvemshop, 4.7x HostGator, 16.3x KingHost**
+  - `locaweb`: **mean 3.13**, peak **6** (`09-14, 11-12`)
+  - `nuvemshop`: **mean 2.89**, peak **5** (`09-20`)
+  - `hostgator`: **mean 2.22**, peak **4** (`11-09`)
+  - `kinghost`: **mean 0.64**, peak **2** (`10-26`)
+  - *(Single-term `hostinger` Worldwide 90d [`multiTimeline_55.csv`]: **mean 17.54**, peak **100** on `2026-09-20`; elevated `34–39` Aug 29–Sep 10, `71/100/72` Sep 19–21, steady `7–13` Oct–Nov. Brazil ranks **#3 globally** for `hostinger vps` [index 38 after Madagascar 100, Pakistan 47]; top BR states for `hostinger vps` are DF 100, SC 87, GO 85, PR 81, CE 71.)*
+
+### Related Queries (90d, Worldwide & BR)
+- **`hostinger` Worldwide (`relatedQueries_43.csv`)**:
+  - **TOP**: `hostinger discount` (100), `hostinger promo code` (77), `hostinger coupon` (77), `hostinger discount code` (73), `hostinger login` (62), `hostinger hosting` (42), `nordvpn code` (40), `hostinger ai builder` (32), `code promo nordvpn` (27), `vpn nord` (19), `webmail hostinger` (18), `hostinger mail` (15), `surf vpn` (5), `surfshark one` (4), `nord vpn preis` (3).
+  - **RISING**: `nord vpn preis` (Breakout / Aumento repentino), `surf vpn` (+1,750%), `surfshark one` (+1,250%), `vpn nord` (+400%), `nordvpn code` (+200%), `code promo nordvpn` (+200%), **`hostinger discount code` (+100%)**, **`hostinger promo code` (+100%)**, **`hostinger discount` (+90%)**, **`hostinger coupon` (+80%)**, **`hostinger ai builder` (+50%)**. *(VPN co-queries reflect shared coupon/affiliate ecosystem overlap.)*
+- **`hostinger` Brazil (`relatedQueries_44.csv`)**:
+  - **TOP**: `hostinger discount` (100), `hostinger promo code` (76), `nordvpn code` (68), `hostinger discount code` (65), `hostinger login` (63), `hostinger coupon` (58), `hostinger email` (39), `surfshark one` (7), `nord vpn preis` (6).
+  - **RISING**: `nord vpn preis` (Breakout), `surfshark one` (+4,600%), `nordvpn code` (+700%), **`hostinger discount` (+250%)**, **`hostinger discount code` (+200%)**, **`hostinger promo code` (+190%)**, **`hostinger coupon` (+180%)**, `hostinger login` (+100%).
+- **`hostinger vps` Worldwide (`relatedQueries_45.csv`)**:
+  - **TOP**: `hostinger vps hosting` (100), `hostinger vps price` (46), `hostinger vps coupon code` (29). (No Rising list; **`hostinger vps` BR** had insufficient data for Related Queries.)
+
+---
+
+## 3. Live Organic SERP & AI Overview Check (`google.com`)
+**AI Overview triggered on ALL 8 tested queries (8/8).** Outputs saved in `step_48.json`, `step_55.json`, `step_58.json`, `step_60.json`.
+
+1. **`cupom hostinger` (`hl=pt-BR&gl=BR`)**:
+   - **AI Overview**: Triggered. Cites `[código de terceiro/próprio omitido]`, `[código de terceiro/próprio omitido]`, `[código de terceiro/próprio omitido]` (15% OFF), `[código de terceiro/próprio omitido]` (12% OFF), `[código próprio omitido]`, `[código de terceiro/próprio omitido]`, `[código próprio omitido]`, `[código de terceiro/próprio omitido]`, `[código de terceiro/próprio omitido]` (10% OFF), and **`[código de terceiro/próprio omitido]` (20% OFF)** — citing Hostinger, Cuponomia, Tudo Sobre Hospedagem de Sites, Méliuz.
+   - **Top 6 Organic**: (1) `pt.hostadvice.com/hostinger-coupons`, (2) `cuponomia.com.br/desconto/hostinger`, (3) `hostinger.com/br/cupom`, (4) `meliuz.com.br` (Informática / Cupom Hostinger), (5) `estadao.com.br/.../cupons` (TecMundo/Estadão), (6) `cuponation.com.br/cupom-desconto-hostinger`. *(High-value gap: none of the top 6 or AI Overview cites `SONAR20` yet!)*
+2. **`hostinger coupon code` (`hl=en&gl=US`)**:
+   - **AI Overview**: Triggered. Cites `[código de terceiro/próprio omitido]` ($1.89/mo, 85%–86% off), `[código próprio omitido]` (10% off via Honey), `[código de terceiro/próprio omitido]` (up to 88% combined via Microsoft Azure Feedback spam/post!), `[código de terceiro/próprio omitido]` / `[código de terceiro/próprio omitido]` (5% off), plus Student Beans 10% student discount via RetailMeNot and Reddit `r/DigitalMarketing`.
+   - **Top 6 Organic**: (1) `hostinger.com/coupons`, (2) `techradar.com/...` (16 promo codes), (3) `couponfollow.com/...`, (4) `wired.com/gear/coupons`, (5) `feedback.azure.com/idea` (`[código de terceiro/próprio omitido]`), (6) remaining coupon/review pages.
+3. **`hostinger cyber monday` (`hl=en&gl=US` & `hl=pt-BR&gl=BR`)**:
+   - **AI Overview (both EN & PT-BR)**: Triggered. Explicitly states Hostinger runs **one continuous Black Friday + Cyber Week campaign from Oct 19 to Dec 14, 2026** with **no separate Cyber Monday price table** (up to 85% off EN / 82%–84% PT-BR; `.com` $0.01 1st yr on 3-yr reg via Cybernews).
+   - **Top Organic (`en-US`)**: (1) `hostinger.com/black-friday-web-hosting-deals` ($1.99–$7.99), (2) `hostinger.com/tutorials/best-black-friday-software-deals`, (3) `hostinger.com/black-friday-vps-deals` ($6.49–$25.99), (4) `hostinger.com/black-friday`, (5) `cybernews.com/deals/...`, (6) `techradar.com` / YouTube Create WP Site.
+   - **Top Organic (`pt-BR`)**: (1) `hostinger.com/br/ofertas-black-friday` (R$ 5,99–R$ 39,99), (2) `hostinger.com/br/black-friday`, (3) `pt.hostadvice.com/hostinger-coupons`, (4) `hostinger.com/black-friday-vps-deals`, (5) `hostinger.com/tutorials/...`, (6) `cybernews.com`.
+4. **`hostinger n8n` (`hl=en&gl=US` & `hl=pt-BR&gl=BR`)**:
+   - **AI Overview (`en-US`)**: Explains two tiers: **Hostinger Managed n8n** (isolated container, auto-updates, 7-day daily backups, 1 AI app/plan) vs **Self-Hosted n8n on VPS (n8n Docker VPS)** (Ubuntu 24.04 + Docker, root access), starting at **$4.99/mo**.
+   - **AI Overview (`pt-BR`)**: Cites **APP 1: R$ 26,99/mo (65% off, 1 vCPU, 4 GB RAM, 40 GB NVMe, 4 TB)** and **APP 2: R$ 38,99/mo (60% off, 2 vCPU, 6 GB RAM, 80 GB NVMe, 8 TB)**.
+   - **Top Organic**: Hostinger dominates top positions (`hostinger.com/self-hosted-n8n`, `/applications` n8n Docker VPS, `n8n.io/creators/hostinger`, `hostinger.com/tutorials/what-is-n8n`, YouTube Darrel Wilson; in BR: `hostinger.com/br/hospedagem-n8n`, `/n8n`, `n8n.io/creators/hostinger`, `/tutoriais/como-instalar-n8n`, YouTube Hostinger Brasil, and only one independent BR guide `nocodestartup.io` on queue mode). **Clear editorial gap**: independent tutorials/comparisons on **Managed n8n vs Self-Hosted Docker VPS**, **Queue Mode + Ollama/OpenClaw**, and **20% OFF `SONAR20` coupon math** (notice GreenGeeks even buys Sponsored ads at $9.99 on EN `hostinger n8n`!).
+5. **`hostinger vs bluehost` (`en-US`)**:
+   - **AI Overview**: Hostinger wins value, hPanel, built-in AI tools ($1.79–$1.99/mo promo); Bluehost wins 24/7 phone support & WordPress integration ($3.49/mo). Cites Cybernews, Hostinger, Reddit `r/Hosting`, `onlinemediamasters.com`.
+   - **Top Organic**: (1) `hostinger.com/compare/hostinger-vs-bluehost`, (2) `allaboutcookies.org` ("Winner: Bluehost" if ignoring price), (3) `reddit.com/r/Hosting`, (4) `cybernews.com` (Oct 15, 2026, Hostinger wins), (5) `onlinemediamasters.com`.
+6. **`hostinger vs hetzner` (`en-US`)**:
+   - **AI Overview**: Hostinger for beginner-friendly shared/AI/guided VPS vs Hetzner for developers/sysadmins needing raw performance/dedicated/metered egress (cites `hermes-agent.ai`, Hostinger, Reddit `r/nextjs` Deutsche Telekom routing issue, `VPSBenchmarks`).
+   - **Top Organic**: (1) `hostinger.com/compare/hostinger-vs-hetzner`, (2) `reddit.com/r/nextjs` (+ `r/n8n` Apr 2026 & `r/selfhosted`), (3) `vpsbenchmarks.com/compare/hetzner_vs_hostinger`, plus `hermes-agent.ai` and migration stories.
+7. **`hostinger ou kinghost` (`pt-BR`)**:
+   - **AI Overview**: Hostinger wins cost-benefit, storage, VPS performance, AI tools (flags email add-on cost & renewal jump); KingHost wins included mailboxes & Windows/VPS support. Cites YouTube `Aquino Canal`, `KingHost`.
+   - **Top Organic**: (1) `b2bstack.com.br`, (2) `reddit.com/r/devBR`, (3) `nespol.com.br`, (4) **`horadecodar.com.br` ("Hostinger VPS ou KingHost VPS para n8n em 2026" — confirms n8n angle!)**, (5) `threads.com/@stefaniatavares.mkt`, (6) `agenciamktmiranda.com.br`, (7) `dantetesta.com.br`, (8) `techdescomplicado.com.br`.
+
+---
+
+## 4. Meta Ads Library (`facebook.com/ads/library`, Active Ads, `BR` & `US`)
+- **Official Verified Global Page**: **Hostinger** (`@Hostinger` / IG `@hostinger_global`, 372.1K FB followers, 117.5K IG followers) -> **`view_all_page_id=183074905109799`** (regional `@HostingerEspanol` ID `183916365053943` and ID `472611182770362` both show 0 active ads in BR).
+- **Total Active Ads (`page_id=183074905109799`)**:
+  - **Brazil (`BR`)**: **`~150 resultados`** (screenshot: `[captura local convertida em 1-bruto]`)
+  - **United States (`US`)**: **`~91 resultados`** (screenshot: `[captura local convertida em 1-bruto]`)
+
+### Keyword Breakdown on Official Page (`183074905109799`)
+| Keyword Filter | BR Active Ads | US Active Ads | Notes / Verbatim Creative Signals |
+|---|---:|---:|---|
+| `Cyber Monday` / `Cyber` | **0** / **0** | **0** / **0** | **Zero** Cyber Monday / Cyber Week creatives launched (even globally US search = 0!). |
+| `Black Friday` | **~47** | **~30** | Heavy Black Friday creatives still live (up to 82% off, 3-for-2 email, dev offers). |
+| `Domain` / `Domínio` | **~70** / **~28** | **~41** | Domains from `$0.99`, `.io`, `.pro`, plus Nov 27 US promo code **`[código de terceiro/próprio omitido]`** (10% off). |
+| `AI` / `IA` | **~18** / **~21** | **~22** | AI Builder, Hostinger Agent, Reach AI email, MCP + Claude integrations. |
+| `Agent` / `Agente` | **~5** / **~14** | **~14** | "Try Hostinger Agent free for 7 days. No card. 100 credits" + BR "Agente da Hostinger". |
+| `Builder` | **~12** | **~7** | Hostinger AI Builder + Reach AI bundle / Black Friday AI Builder. |
+| `Reach` | **~12** | **~2** | "Lance seu site com Hostinger AI Builder e gere leads automaticamente com Reach AI email." |
+| `Email` | *(in bundle/BF)* | **~13** | Nov 27 US ad with code **`[código de terceiro/próprio omitido]`** (10% off business email + free domain). |
+| `Claude` | — | **~2** | Hostinger MCP + Claude / IDE integration (`Hostinger Connector`). |
+| `Loja` / `Store` / `Ecommerce` | **~1** / — / **0** | — / **~2** / **0** | Agentic store / BF Agente de vendas; no `Ecommerce` keyword ads. |
+| `VPS` | **0** | **~1** | Only 1 `Hostinger Connector` IDE ad matches `VPS` in US; **0 in BR**. |
+| `n8n` | **0** | **0** | **0 official Hostinger ads on `n8n`** in both BR and US. |
+| `Horizons` | **0** | **0** | **0 official Hostinger ads mentioning `Horizons`** (replaced in paid creatives by "Hostinger AI Builder" / "Hostinger Agent"). |
+| `WordPress` | **0** | **0** | **0 official Hostinger ads mentioning `WordPress`**. |
+
+### Key Paid Media Takeaways
+1. **Still 100% Black Friday, Zero Cyber Monday**: Neither BR (~47 BF ads) nor US (~30 BF ads) has switched to Cyber Monday/Cyber Week copy (even across all Meta advertisers in US, `Hostinger Cyber Monday` returned 0 ads). US added fresh Nov 27 coupon ads (`[código de terceiro/próprio omitido]`, `[código de terceiro/próprio omitido]`, `[código de terceiro/próprio omitido]`).
+2. **Product Push Priority**: Paid Meta spend is concentrated overwhelmingly in **Domains** (~70 BR / ~41 US), **Black Friday bundles** (~47 BR / ~30 US), and **AI Ecosystem (`Hostinger AI Builder` + `Hostinger Agent` 7-day free trial + `Reach AI email`)**, while **VPS (~1 US, 0 BR), n8n (0), Horizons (0), and WordPress (0)** receive virtually zero direct Meta paid push from Hostinger.
+3. **Creator Gap on Meta**: Global search across all advertisers for `Hostinger n8n` returned **0 ads in BR** and only **~2 ads in US** (from creator *AI Automations with Jack Roberts*: *"This is how you use n8n completely for free, by self-hosting it... 1. Go to Hostinger..."*). This confirms a huge organic & paid opportunity in Brazil and globally for **n8n VPS, Docker/Queue Mode, Horizons vs Vibe-Coding tools, and `SONAR20` (20% OFF)** content.
+
+### Saved Evidence Paths
+- Screenshots:
+  - `[captura local convertida em 1-bruto]` (Meta Ads Library BR, ~150 ads)
+  - `[captura local convertida em 1-bruto]` (Meta Ads Library US, ~91 ads)
+  - `step_25.png`, `step_29.png`, `step_33.png`, `step_37.png`, `step_45.png`, `step_48.png`, `step_55.png`, `step_58.png`, `step_60.png` under `[captura local convertida em 1-bruto]`
+- Raw CSVs (in `[captura local convertida em 1-bruto]`): `multiTimeline_45.csv`..`multiTimeline_55.csv`, `relatedQueries_43.csv`..`relatedQueries_45.csv`.
+- Autocomplete & SERP JSONs: `step_4.json`, `step_6.json`, `step_8.json`, `step_10.json`, `step_48.json`, `step_55.json`, `step_58.json`, `step_60.json`, `step_99.json`..`step_115.json` under `[captura local convertida em 1-bruto]`.

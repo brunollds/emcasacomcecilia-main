@@ -34,7 +34,7 @@
   "metaDescription": "Hostinger su Trustpilot (novembre 2026): TrustScore 4,6 su 74.384 recensioni, 99% delle negative con risposta, fatturazione e rinnovo tra i reclami principali. Scopri come disattivare il rinnovo.",
   "publishedAt": "19 ottobre 2026",
   "publishedAtISO": "2026-10-19",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -201,17 +201,17 @@
     {
       "heading": "Come disattivare il rinnovo automatico",
       "paragraphs": [
-        "Secondo il centro assistenza della Hostinger, il percorso è questo:"
+        "Il centro assistenza di Hostinger, in inglese, descrive questo percorso:"
       ],
       "bullets": [
         "In hPanel, apri il tuo profilo ed entra in Fatturazione (Billing).",
         "Scegli Abbonamenti (Subscriptions).",
-        "Trova il servizio che vuoi modificare.",
-        "Clicca l’interruttore accanto al servizio: si apre una pagina con i rischi e gli avvisi per quel tipo di prodotto.",
-        "Leggi le informazioni e conferma la scelta."
+        "Trova il servizio che vuoi modificare e clicca su Gestisci (Manage).",
+        "In fondo ai dettagli dell’abbonamento, clicca su Annulla abbonamento (Cancel subscription).",
+        "Leggi gli avvisi relativi al prodotto e conferma."
       ],
       "postParagraphs": [
-        "Con l’opzione disattivata, il prodotto resta attivo fino alla data di scadenza. Per riattivarla, clicca di nuovo sullo stesso interruttore. Disattivarla non rimborsa gli addebiti già elaborati. I nomi dei menu possono cambiare; in quel caso, cerca «rinnovo automatico» nell’area di fatturazione."
+        "Una volta annullato il rinnovo automatico, il prodotto resta attivo fino alla data di scadenza senza nuovi addebiti. Questa operazione non rimborsa i pagamenti già elaborati. I nomi dei menu possono cambiare; in quel caso cerca la gestione degli abbonamenti nell’area di fatturazione."
       ]
     },
     {
@@ -252,7 +252,7 @@
         "Le recensioni Hostinger su Trustpilot sono affidabili? Il profilo è rivendicato e gestito dall’azienda, che invita i clienti a recensire. Nel nostro campione, 78 delle 100 recensioni a cinque stelle più recenti erano invitate, e 92 delle 100 recensioni a una stella più recenti erano spontanee. Trustpilot dice che non verifica le recensioni una per una.",
         "Di cosa si lamentano i clienti Hostinger su Trustpilot? Tra gli 86 reclami delle 100 recensioni a una stella più recenti, i temi principali erano il supporto con l’IA e l’impossibilità di parlare con una persona (circa 45), la fatturazione e il rinnovo (circa 38) e i domini (circa 27).",
         "La Hostinger risponde alle recensioni negative? Sì. La pagina dice che l’azienda risponde al 99% delle recensioni negative, in media in meno di 1 giorno, e che può usare l’IA nelle risposte. Nel nostro campione, 80 degli 86 reclami avevano una risposta.",
-        "Come disattivo il rinnovo automatico della Hostinger? In hPanel, apri il tuo profilo, vai su Fatturazione e poi su Abbonamenti, trova il servizio e clicca l’interruttore accanto. Leggi gli avvisi e conferma. Il prodotto resta attivo fino alla scadenza.",
+        "Come disattivo il rinnovo automatico della Hostinger? Come descrive la guida in inglese di Hostinger, in hPanel apri il profilo, vai su Fatturazione e poi su Abbonamenti, clicca su Gestisci accanto al servizio e scegli Annulla abbonamento. Il prodotto resta attivo fino alla scadenza.",
         "SONAR20 vale per chi è già cliente di Hostinger? Sì, sugli acquisti nuovi: chi ha già un account e sottoscrive un piano o un prodotto nuovo ottiene comunque il 20%, tranne sulla registrazione di domini. Il rinnovo di un piano che hai già si paga al prezzo di listino, senza sconto."
       ]
     }
@@ -282,7 +282,7 @@
   "decision": {
     "takeIf": [
       "userai Trustpilot solo come punto di partenza e leggerai le risposte e i reclami più citati del profilo prima di comprare",
-      "terrai sotto controllo il rinnovo automatico, con la data di scadenza segnata e l’interruttore di Abbonamenti a portata di mano"
+      "terrai sotto controllo il rinnovo automatico, con la data di scadenza segnata e il menu Abbonamenti a portata di mano"
     ],
     "skipIf": [
       "vuoi decidere solo dal punteggio, senza guardare il tipo di reclami né come si costruisce il punteggio",

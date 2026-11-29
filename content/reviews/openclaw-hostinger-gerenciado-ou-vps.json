@@ -30,11 +30,11 @@
       "initials": "BL"
     }
   ],
-  "description": "OpenClaw na Hostinger: o gerenciado sai mais barato no primeiro período, e o VPS dá root e Docker. Preços de 21/10/2026 e para quem é cada um.",
-  "metaDescription": "OpenClaw na Hostinger com o SONAR20 e 20% OFF: gerenciado ou VPS, o preço com e sem o código, a renovação, os créditos de IA e quem cuida do servidor.",
+  "description": "OpenClaw na Hostinger: com o SONAR20, o VPS sai mais barato nos primeiros 24 meses; o gerenciado renova por menos e deixa o servidor com a Hostinger. Para quem é cada um.",
+  "metaDescription": "OpenClaw na Hostinger com o SONAR20 e 20% OFF no VPS: gerenciado ou VPS, o preço, a renovação, os créditos de IA e quem cuida do servidor.",
   "publishedAt": "21 de outubro de 2026",
   "publishedAtISO": "2026-10-21",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/hostinger/openclaw-hostinger-gerenciado-ou-vps-capa-pt-v2.webp",
@@ -45,7 +45,7 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "Escolha o gerenciado se quer o assistente funcionando sem cuidar de servidor, e o VPS se quer acesso root e rodar outros programas na mesma máquina. As duas opções aceitam os créditos de IA ou a sua chave de API; o SONAR20 dá 20% em compra nova de qualquer uma, não na renovação. Pesa a manutenção que você aceita."
+        "Escolha o gerenciado para não cuidar de servidor; escolha o VPS se quer instalar outros programas no mesmo servidor e cuidar da configuração por conta própria. Com o SONAR20, o KVM 1 sai R$ 71,95 abaixo do gerenciado nos primeiros 24 meses, no nosso teste, em que o código foi recusado no gerenciado. Na renovação, o gerenciado custa menos."
       ]
     },
     {
@@ -62,7 +62,7 @@
     {
       "heading": "Gerenciado ou VPS: a tabela",
       "paragraphs": [
-        "O gerenciado é o plano \"Apps de automação com IA\", o mesmo do Hermes Agent e do Paperclip, pelo mesmo preço, e sai mais barato que o VPS no primeiro período. Os valores são de plano de 24 meses."
+        "O gerenciado é o plano de aplicativos gerenciados da Hostinger (APP 1 a APP 4), o mesmo do Hermes Agent, do Paperclip e do n8n, pelo mesmo preço, um app por plano. Os valores são do APP 1 e do KVM 1, em plano de 24 meses, com o preço de Black Friday."
       ],
       "image": {
         "src": "/images/reviews/hostinger/openclaw-hostinger-gerenciado-ou-vps-quem-cuida-pt.webp",
@@ -78,12 +78,12 @@
         "rows": [
           [
             "Preço com o SONAR20",
-            "R$ 19,99/mês",
+            "R$ 26,99/mês (o cupom foi recusado)",
             "R$ 23,99/mês"
           ],
           [
             "Renovação",
-            "R$ 59,99/mês",
+            "R$ 49,99/mês",
             "R$ 59,99/mês"
           ],
           [
@@ -98,8 +98,8 @@
           ],
           [
             "Acesso root",
-            "Não",
-            "Sim"
+            "Pelo console web e por SSH",
+            "Completo"
           ],
           [
             "Quem atualiza",
@@ -128,12 +128,12 @@
         "O preço da página é por mês, mas o plano de 24 meses é pago de uma vez, ou parcelado em até 12 vezes:"
       ],
       "bullets": [
-        "**Gerenciado, com o SONAR20:** 24 × R$ 19,99 = **R$ 479,76**. Sem o SONAR20: 24 × R$ 24,99 = R$ 599,76.",
-        "**VPS KVM 1, com o SONAR20:** 24 × R$ 23,99 = **R$ 575,76**. Sem o SONAR20: 24 × R$ 29,99 = R$ 719,76.",
-        "**Renovação, nos 24 meses seguintes (igual nos dois):** 24 × R$ 59,99 = R$ 1.439,76."
+        "**Gerenciado (APP 1):** **R$ 647,76** pelos 24 meses, ou R$ 26,99/mês. O SONAR20 foi recusado no carrinho.",
+        "**VPS KVM 1, com o SONAR20:** **R$ 575,81** pelos 24 meses, ou R$ 23,99/mês. Sem o SONAR20: R$ 719,76.",
+        "**Renovação, nos 24 meses seguintes:** R$ 49,99/mês no gerenciado e R$ 59,99/mês no KVM 1, sem o SONAR20."
       ],
       "postParagraphs": [
-        "Com o SONAR20, o gerenciado sai R$ 96 mais barato que o KVM 1 nos primeiros 24 meses. Depois, os dois custam o mesmo. A renovação vem ligada por padrão; veja [como a Hostinger cobra e renova](/reviews/hostinger-e-confiavel).",
+        "Com o SONAR20, o KVM 1 sai R$ 71,95 mais barato que o gerenciado nos primeiros 24 meses. Na renovação, a ordem vira: o gerenciado custa R$ 10 a menos por mês. A renovação vem ligada por padrão; veja [como a Hostinger cobra e renova](/reviews/hostinger-e-confiavel).",
         "O plano não é tudo: o uso da IA entra à parte. Com os créditos da Hostinger, o gerenciado traz um saldo inicial, e o que passar dele é cobrado conforme o consumo. O preço da recarga não aparece em nenhuma página pública, então confira no painel antes de contar com ele. Com a sua chave, o provedor (OpenAI, Anthropic ou outro) cobra direto de você, conforme o modelo e o volume de conversas.",
         "O gerenciado tem 30 dias para pedir reembolso, com condições que variam por produto. No VPS, há restrições para novos reembolsos; confira as exceções na política de reembolso da Hostinger. VPS de 12 meses ou mais leva um domínio .cloud ou .tech grátis no primeiro ano; confirme a oferta atual antes de contratar."
       ]
@@ -177,21 +177,21 @@
       ],
       "bullets": [
         "você quer o assistente no ar sem instalar nem configurar servidor;",
-        "prefere que a Hostinger cuide das atualizações, dos backups e da segurança;",
+        "prefere que a Hostinger cuide das atualizações e da segurança (o backup dos planos gerenciados aparece como \"em breve\" na central de ajuda);",
         "não sabe o que é root nem Docker;",
-        "quer o OpenClaw, ou trocar para o Hermes Agent ou o Paperclip no mesmo plano."
+        "quer o OpenClaw, o Hermes Agent, o Paperclip ou o n8n, um por plano."
       ],
       "postParagraphs": [
-        "**Escolha o VPS se:** você quer acesso root e rodar outros programas no mesmo servidor, como um site ou o n8n; sabe mexer em servidor, ou quer aprender, e aceita atualizar e proteger o sistema; ou precisa de mais memória e disco: os planos KVM vão de 4 GB a 32 GB de RAM.",
-        "**Na dúvida, comece pelo gerenciado.** Ele custa menos no primeiro período e não pede conhecimento de servidor."
+        "**Escolha o VPS se:** você quer root completo e rodar outros programas no mesmo servidor, como um site ou o n8n; sabe mexer em servidor, ou quer aprender, e aceita atualizar e proteger o sistema; ou precisa de mais memória e disco: os planos KVM vão de 4 GB a 32 GB de RAM.",
+        "**Na dúvida, comece pelo gerenciado.** Ele não pede conhecimento de servidor e renova por menos; o VPS só sai mais barato nos primeiros 24 meses, com o SONAR20."
       ],
-      "emphasis": "Pelos números da tabela, para quem quer o OpenClaw no ar sem cuidar de servidor, a escolha é o gerenciado, porque sai R$ 96 mais barato que o KVM 1 nos primeiros 24 meses, com o SONAR20, e a Hostinger cuida das atualizações e da segurança."
+      "emphasis": "Pelos números da tabela, para quem quer o OpenClaw no ar sem cuidar de servidor, a escolha é o gerenciado: o KVM 1 com o SONAR20 sai R$ 71,95 mais barato nos primeiros 24 meses, mas o gerenciado renova por R$ 10 a menos por mês, e a Hostinger cuida das atualizações e da segurança."
     },
     {
       "heading": "Cupom SONAR20 e preço",
       "paragraphs": [
-        "Use **SONAR20** no carrinho para 20% no primeiro período de uma compra nova elegível, inclusive com conta existente. Nos ciclos de 12, 24 e 48 meses, os 20% entram; no ciclo de 1 mês, a aceitação depende do plano, então confira a linha \"Cupom aplicado\" no carrinho antes de pagar. Registro de domínio e renovação ficam fora do desconto; a renovação sai pelo preço de tabela. Confira as condições em [como usar o SONAR20](/reviews/cupom-hostinger-indicacao) e na [página da Hostinger](/cupons/hostinger).",
-        "Preços de planos de 24 meses, em 21/10/2026:"
+        "Use **SONAR20** no carrinho para 20% no primeiro período de uma compra nova elegível, inclusive com conta existente. Nos ciclos de 12, 24 e 48 meses, os 20% entram; no ciclo de 1 mês, a aceitação depende do plano, então confira a linha \"Cupom aplicado\" no carrinho antes de pagar. Registro de domínio e renovação ficam fora do desconto; a renovação sai pelo preço de tabela. No gerenciado, o código foi recusado no nosso teste no carrinho do APP 1 de 24 meses. Confira as condições em [como usar o SONAR20](/reviews/cupom-hostinger-indicacao) e na [página da Hostinger](/cupons/hostinger).",
+        "Preços de planos de 24 meses, em 29/11/2026, com a Black Friday:"
       ],
       "comparisonTable": {
         "headers": [
@@ -202,10 +202,10 @@
         ],
         "rows": [
           [
-            "Gerenciado (Apps de automação com IA)",
-            "R$ 24,99/mês",
-            "R$ 19,99/mês",
-            "R$ 59,99/mês"
+            "Gerenciado (APP 1)",
+            "R$ 26,99/mês",
+            "Recusado",
+            "R$ 49,99/mês"
           ],
           [
             "VPS KVM 1 (4 GB de RAM)",
@@ -241,22 +241,23 @@
       "heading": "Perguntas frequentes",
       "bullets": [
         "Qual é o cupom da Hostinger? O cupom da Hostinger é o SONAR20, com 20% OFF no primeiro período de uma compra nova elegível: digite o código no campo \"Tem um cupom de desconto?\" do carrinho e confira a linha \"Cupom aplicado\" antes de pagar. A renovação sai pelo preço de tabela, sem desconto.",
-        "Vale a pena o OpenClaw gerenciado da Hostinger? Vale para quem quer o assistente sem cuidar de servidor: ele sai mais barato que o VPS no primeiro período e renova pelo mesmo preço. Quem quer root e outros programas no servidor fica melhor com o VPS.",
+        "Vale a pena o OpenClaw gerenciado da Hostinger? Vale para quem quer o assistente sem cuidar de servidor: ele renova por menos que o KVM 1, embora o VPS com o SONAR20 saia mais barato nos primeiros 24 meses. Quem quer root completo e outros programas no servidor fica melhor com o VPS.",
         "Precisa de conta na OpenAI ou na Anthropic? Não. Nas duas opções dá para usar os créditos de IA da Hostinger. A conta no provedor só é preciso se você preferir a sua própria chave.",
-        "Quanto custa depois do primeiro período? Na renovação, o SONAR20 não se aplica: a tabela traz R$ 59,99/mês no gerenciado e no KVM 1, e R$ 77,99/mês no KVM 2. Confirme a cobrança atual antes de renovar.",
-        "O plano gerenciado serve para o Hermes Agent ou o Paperclip? Sim. Os três estão no mesmo plano, \"Apps de automação com IA\", pelo mesmo preço. A página do Paperclip não lista créditos de IA, então leve a sua chave.",
+        "Quanto custa depois do primeiro período? Na renovação, o SONAR20 não se aplica: a tabela traz R$ 49,99/mês no gerenciado, R$ 59,99/mês no KVM 1 e R$ 77,99/mês no KVM 2. Confirme a cobrança atual antes de renovar.",
+        "O SONAR20 vale no gerenciado? Não no nosso teste: no carrinho do APP 1 de 24 meses, o código voltou como inválido. No VPS, os 20% entraram.",
+        "O plano gerenciado serve para o Hermes Agent ou o Paperclip? Sim. O OpenClaw, os dois e o n8n usam os mesmos planos gerenciados, pelo mesmo preço, um app por plano. A página do Paperclip não lista créditos de IA, então leve a sua chave.",
         "O SONAR20 vale para quem já é cliente da Hostinger? Sim, numa compra nova elegível com a mesma conta; a renovação do serviço atual fica fora. São 20% no primeiro período, e o registro de domínio também fica fora. Confira o total no carrinho."
       ]
     }
   ],
   "decision": {
     "takeIf": [
-      "quer o assistente no ar sem instalar nem configurar servidor e deixar as atualizações, os backups e a segurança com a Hostinger (gerenciado).",
-      "quer acesso root e rodar outros programas no mesmo servidor, como um site ou o n8n (VPS)."
+      "quer o assistente no ar sem instalar nem configurar servidor e deixar as atualizações e a segurança com a Hostinger, sabendo que o backup do gerenciado ainda aparece como \"em breve\" (gerenciado).",
+      "quer root completo e rodar outros programas no mesmo servidor, como um site ou o n8n (VPS)."
     ],
     "skipIf": [
       "não sabe o que é root nem Docker e pensa no VPS: atualizar e proteger o sistema fica com você.",
-      "precisa de acesso root ou de mais memória e disco, que o gerenciado não oferece.",
+      "precisa de mais de um programa no mesmo servidor ou de mais memória e disco: o gerenciado roda um app por plano, com até 10 GB de RAM.",
       "o mesmo assistente vai atender pessoas que não confiam umas nas outras: elas não devem dividir um gateway."
     ]
   },
