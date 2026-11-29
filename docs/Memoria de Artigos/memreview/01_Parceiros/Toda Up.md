@@ -76,3 +76,13 @@ conforme `docs/GUIA-MIDIA-EDITORIAL.md`.
 Teste de checkout de 17/11/2026 (sessão Adicionar Cupons, sem finalizar): Fita Up em promoção, de R$ 179,90 por R$ 116,90; o MAUAD tirou R$ 11,69, total R$ 105,21 (10% sobre o preço promocional). O código deu 15% em 11 e 12/11 e voltou a 10% em 16/11; pode mudar de novo, então o texto não crava o percentual como permanente e manda conferir a linha de desconto. Black VIP: com uma peça dela no carrinho, o checkout não aplica cupom de influenciadora em nenhum item (aviso: "Na Black VIP o cupom de influenciadora não soma com a escada de desconto").
 
 MARESSA e BEARAMOS (códigos de outras criadoras, anunciados com 25% e 15%) deram 10% nos dois carrinhos testados: R$ 11,69 na Fita Up de R$ 116,90 e R$ 37,98 num carrinho de R$ 379,80. Exceção do Bruno: citar os dois só para corrigir o dado, na página de cupom e no `cupom-toda-up-como-usar`. Os 22 artigos em português da loja foram corrigidos para 10% em 17/11, com as contas refeitas (preço × 0,90).
+
+## Leitura de 28/11/2026: Black Friday sem data final
+
+Coleta de 28/11 em todaup.com, passada pelo Bruno (sem finalizar compra):
+
+- A campanha segue no ar, com contador diário até a meia-noite e sem data de término na página de regras (`/pages/regras-black-week-todos-os-produtos`). Escada desde 26/11: 30% em 1 ou 2 produtos, 35% em 3 ou 4 e 40% em 5 ou mais; frete grátis em todo o site e 10% de cashback. O banner ficou sem `endsAt`.
+- Sutiã Comfort Up (R$ 189,90): escada −R$ 56,97 → R$ 132,93; MAUAD −R$ 13,29 → R$ 119,64, frete grátis nos CEPs 01310-100 e 40020-000.
+- Kit Comfort Up + Calcinha Biquíni Segunda Pele: R$ 167,86 depois da escada; MAUAD −R$ 16,78 → R$ 151,08.
+- 2 × Sutiã Comfort Up: R$ 265,86 depois da escada, com o Protetor de Silicone Ultrafino de brinde (acima de R$ 249,90); com o MAUAD (−R$ 26,58 → R$ 239,28) o brinde saiu: o mínimo conta depois do cupom.
+- Página: `lastVerified` 28/11, nota do teste com os três carrinhos, FAQ da Black Friday com 30%, 35% e 40%, FAQ "O cupom MAUAD vale na Fita Up?" e frete grátis na campanha. Artigos não foram tocados.
