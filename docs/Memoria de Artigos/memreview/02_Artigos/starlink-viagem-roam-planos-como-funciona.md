@@ -8,6 +8,7 @@ parceiro_slug: "starlink"
 category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Guia Prático"
+anexo_tipo: "Anexo-Tecnologia"
 status: "pronto-para-redacao"
 responsavel: "Job-2"
 proxima_acao: "reler preços, regras de pausa/modo de espera e termos de uso em movimento por país fora da Cyber Monday (a partir de 01/12/2026) antes de redigir os 11 idiomas"
@@ -92,12 +93,12 @@ coupon: null
 
 ## 4. Estrutura Sugerida de Seções (Paridade nos 11 Idiomas)
 
-1. **`Resposta rápida`** (1–2 parágrafos curtos + botão patrocinado `referral` + link para `/cupons/starlink`): para quem é o `Viagem / Roam` (motorhome, carro em deslocamento onde permitido, sítios alternados, backup móvel), diferença central entre franquia (`100 GB` / `300 GB`) e `Ilimitado`, e como destravar o crédito de indicação após 2 ciclos pagos pedindo direto em `starlink.com`.
-2. **`Planos Viagem (100 GB, 300 GB e Ilimitado): preços e o que muda entre eles`** + `comparisonTable` com dados reais lidos no país de referência do idioma (franquia, o que ocorre ao atingir 100 GB / opção de dados extras por GB segundo a loja, uso em movimento, uso internacional temporário e elegibilidade à indicação).
+1. **`Resposta rápida`** (2 ou 3 frases, de 40 a 60 palavras, num parágrafo só; o link para `/cupons/starlink` vai em `section.links[]` e o botão da loja é o do template): para quem é o `Viagem / Roam` (motorhome, carro em deslocamento onde permitido, sítios alternados, backup móvel), diferença central entre franquia (`100 GB` / `300 GB`) e `Ilimitado`, e como destravar o crédito de indicação após 2 ciclos pagos pedindo direto em `starlink.com`.
+2. **`Planos Viagem (100 GB, 300 GB e Ilimitado): preços e o que muda entre eles`** + `comparisonTable` com dados reais lidos no país de referência do idioma (franquia, o que ocorre ao atingir 100 GB (no Brasil, a página diz: dados ilimitados de baixa velocidade), uso em movimento, uso internacional temporário e elegibilidade à indicação).
 3. **`Uso no carro e em movimento: o que os termos oficiais permitem (e por que o Residencial é diferente)`**: contraste objetivo e 100% baseado nos termos oficiais entre `Residencial` (endereço fixo, sem uso em movimento, contratos/aluguel conforme o país) e `Viagem / Roam` (mobilidade, limite oficial de velocidade em movimento declarado pela Starlink, regras de viagem internacional e segurança de fixação).
-4. **`Como funciona pausar ou deixar em espera, e como entra o crédito de indicação no 3º mês`**: explicação clara da regra de pausa/standby vigente no país + `simulator` ou conta transparente dos 2 primeiros ciclos pagos necessários antes de pausar caso o comprador queira receber o crédito da indicação (`eee7e99e` exige manter a assinatura elegível ativa e em dia por dois ciclos completos!). *Atenção comercial valiosa:* alertar com transparência que pausar ou cancelar antes de completar os 2 primeiros ciclos pagos invalida ou atrasa o crédito de indicação segundo as regras do programa!
+4. **`Como funciona pausar ou deixar em espera, e como entra o crédito de indicação no 3º mês`**: explicação clara da regra de pausa/standby vigente no país + conta em parágrafos (o template não tem bloco `simulator`) dos 2 primeiros ciclos pagos necessários antes de pausar caso o comprador queira receber o crédito da indicação (`eee7e99e` exige manter a assinatura elegível ativa e em dia por dois ciclos completos!). *Atenção:* o que acontece com o crédito de quem pausa antes dos dois meses **não está no artigo `eee7e99e`** (ver a conferência do Job 1, no fim). Só entra no texto depois de lido nos termos completos do programa.
 5. **`Starlink Mini ou Padrão para viajar e ligar em bateria 12V / USB-C 100 W`**: resumo prático de consumo (`25–40 W` vs `75–100 W`), cabo oficial `USB-C PD` / `12V` automotivo, vedação `IP67` e links internos para a `SL8` (`starlink-mini-ou-padrao`) e para o nosso teste em casa `SL10` (`starlink-mini-x-primeiras-impressoes`).
-6. **`Checklist antes de assinar o Starlink Viagem`** (`checklist` com 5 itens práticos).
+6. **`Checklist antes de assinar o Starlink Viagem`** (`bullets` com 5 itens práticos; o template não tem bloco `checklist`).
 7. **`Perguntas frequentes`** (`bullets` em formato `Pergunta? Resposta.` — 5 perguntas reais do autocompletar/GSC, sem datas nas perguntas/respostas).
 
 ---
@@ -110,3 +111,85 @@ No mesmo idioma de cada arquivo:
 3. `SL9` (`starlink-planos-residenciais`)
 4. `SL1` (`starlink-indicacao`)
 5. `SL4` (`starlink-fidelidade`)
+
+---
+
+## Conferência do Job 1 (28/11/2026)
+
+Feita pela sessão de pauta sobre o PR #1548. Li no Chrome, sem login e sem abrir link de indicação, `starlink.com/br/roam` e o artigo `eee7e99e` da Central de Ajuda.
+
+### O que a leitura confirmou
+
+- **Preços no Brasil:** "Viagem - 100 GB", serviço a partir de R$ 339/mês; "Viagem - Ilimitado", a partir de R$ 619/mês. A página brasileira mostra só esses dois planos.
+- **Planos elegíveis à indicação** (`eee7e99e`): "Residencial Lite, Residencial, Residencial 100 Mbps, Residencial 200 Mbps, Residencial Máx, Viagem 100 GB, Viagem 300 GB e Viagem Ilimitado". Só cliente novo, só em `starlink.com`; "kits de revendedores, revendedores ou transferências de conta não são elegíveis".
+
+### Fatos novos da página brasileira (entram no briefing)
+
+- **Depois dos 100 GB:** "Receba dados de baixa velocidade ilimitados após usar os dados de Viagem". A página não fala em comprar dados extras por GB.
+- **Viagem internacional:** só o Ilimitado inclui "viagens internacionais em mais de 160 países e territórios". O 100 GB é para viajar "para qualquer lugar do seu país". É a diferença que mais pesa na escolha e não estava no briefing.
+- **Pausa no Brasil:** é modo de espera pago. "Por uma pequena taxa mensal, pause e reative o serviço a qualquer momento com o Modo de Espera, que permite o envio de mensagens de emergência". A página não dá o valor da taxa: `[PENDENTE: navegador]`.
+- **Uso em movimento:** "possível com os planos Viagem em áreas selecionadas". A página não dá velocidade máxima nem lista de áreas; o detalhe fica nas Perguntas Frequentes: `[PENDENTE: navegador]`.
+- **Na água:** "qualquer plano Starlink Viagem em águas costeiras e continentais"; para alto-mar a página aponta a Starlink Marítima.
+- **Teste:** a página anuncia "30 dias de teste". As condições não estão nela: `[PENDENTE: navegador]`.
+- **Velocidade:** "até 300+ Mbps", com o aviso de que as velocidades "não são garantidas e serão mais lentas em momentos de congestionamento".
+- **Prazo da indicação**, nas palavras do artigo: os dois recebem "após ela ter assinado por dois meses", e o valor "é emitido assim que 60 dias após a ativação".
+
+### Ajustes feitos neste commit
+
+- `anexo_tipo: "Anexo-Tecnologia"` no frontmatter.
+- Resposta rápida no padrão da casa: 2 ou 3 frases, de 40 a 60 palavras. Pode levar o preço com R$ (regra de 26/11).
+- Os blocos `simulator` e `checklist` não existem no template (`ContentSection`, em `src/lib/content/types.ts`): a conta vai em parágrafos e o checklist em `bullets`.
+- Saiu a instrução de avisar que pausar antes dos dois ciclos "invalida ou atrasa" o crédito: o artigo `eee7e99e` não diz isso.
+- Saiu a "opção de dados extras por GB", que a página brasileira não mostra.
+
+### Estrutura prevista (o que faltava)
+
+- **`decision` (Leve se / Passe se),** obrigatório em guia, sem R$:
+  - Leve o 100 GB se: viaja dentro do país algumas vezes por ano; aceita velocidade baixa depois da franquia.
+  - Leve o Ilimitado se: vai cruzar fronteira; trabalha da estrada o mês inteiro.
+  - Passe se: a antena vai ficar num endereço só (aí é Residencial, [[planos-starlink-100-200-mbps-ou-max]]); precisa de internet em alto-mar.
+- **`emphasis`** no capítulo dos planos: o 100 GB não inclui viagem internacional.
+- **`section.links[]`:** `/cupons/starlink` na resposta rápida; SL8 e SL10 no capítulo da antena; SL1 no capítulo da indicação.
+- **Mídia:** ao menos uma imagem no corpo além da capa. As fotos da Mini X da SL10 servem, com a legenda dizendo que é o nosso uso em casa.
+- **`comparisonTable`:** linhas com o que foi lido: preço, franquia, depois da franquia, viagem internacional, em movimento, na água, indicação.
+
+### Matriz de claims
+
+| Afirmação | Como escrever | Fonte | Estado |
+|---|---|---|---|
+| Preços do 100 GB e do Ilimitado no Brasil | "A partir de", com o país | `starlink.com/br/roam` | Lido em 28/11; reler a partir de 01/12 |
+| Depois dos 100 GB a internet segue, mais lenta | "A página informa" | `starlink.com/br/roam` | Lido em 28/11 |
+| Só o Ilimitado vale fora do país | "A página informa" | `starlink.com/br/roam` | Lido em 28/11 |
+| Pausar tem taxa mensal (modo de espera) | "A Starlink cobra uma taxa mensal"; sem valor nosso | `starlink.com/br/roam` | Lido; valor pendente |
+| Uso em movimento | "Em áreas selecionadas, segundo a Starlink"; sem velocidade nossa | `starlink.com/br/roam` e as Perguntas Frequentes | Detalhe pendente |
+| Viagem 300 GB | Só como plano elegível à indicação; sem preço no Brasil | `eee7e99e` | A página brasileira não o vende |
+| Crédito depois de dois meses | Com as palavras do artigo | `eee7e99e` | Lido em 28/11 |
+| Pausar antes dos dois meses e o crédito | Não escrever até ler os termos | Termos completos do programa | `[PENDENTE: navegador]` |
+| Consumo e alimentação da Mini | "A ficha informa" | `starlink.com/specifications`, pela SL8 | Não reli nesta conferência |
+| Preços e regras dos outros países | Um país por valor | Página de cada país | `[PENDENTE: navegador]`, todos |
+| Bônus por país (MX$ 700, ₩65.000, RM 180, 160 QAR, 15 OMR) | Só o que aparecer na tela do pedido | Tela do pedido de cada país | "A confirmar" no próprio briefing |
+
+### O que só o site dá
+
+- A diferença que decide a compra dita na primeira tela: o 100 GB só vale dentro do país.
+- A conta dos dois primeiros meses com o kit, até o crédito da indicação entrar.
+- Pausa explicada como ela é no Brasil: modo de espera pago, não cobrança zerada.
+- A antena Mini X medida por nós em casa (SL10), com a ressalva de que não testamos em carro.
+
+### Campanha × banner
+
+O único banner da Starlink em `content/campanhas/` é o `starlink-black-friday-2026`, que termina em 30/11 às 23h59. A campanha de 50% é do Residencial e não vale para o Viagem. Como a SL11 só é redigida a partir de 01/12, ela sai sem banner e sem citar a campanha.
+
+### Pendências antes da redação (a partir de 01/12)
+
+1. Reler os preços do Brasil e ler os dos outros dez mercados, cada um na página do país.
+2. Valor da taxa do modo de espera, por país.
+3. Perguntas Frequentes de uso em movimento, cobertura costeira e viagem internacional (a página brasileira aponta para elas).
+4. Condições dos 30 dias de teste.
+5. Termos completos do programa de indicação: pausa e cancelamento antes dos dois meses.
+6. Preço do kit Mini X no Viagem fora da campanha (R$ 299 em 28/11).
+7. Quem já ocupa a busca "starlink viagem" e "starlink para carro" no Brasil, para não repetir o que a primeira página já responde.
+
+### Pergunta para o Bruno
+
+A aprovação registrada é o "GO da coordenação (Claude e ChatGPT)". Não há decisão do Bruno no arquivo. Pelo Job 1, pauta só passa a redação com o GO dele. O `status` ficou como estava; se o GO já foi dado em conversa, registrar aqui com a data.
