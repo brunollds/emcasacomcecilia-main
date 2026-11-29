@@ -26,7 +26,7 @@
   "metaDescription": "Starlink Mini vs Standard V4: compare Wi-Fi 5 vs Wi-Fi 6 range, 25-40 W vs 75-100 W backup power draw, US/UK $0 rental kits and referral credit.",
   "publishedAt": "November 24, 2026",
   "publishedAtISO": "2026-11-24",
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-11-28",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -102,7 +102,7 @@
       "heading": "Official technical specs: Mini vs Standard V4 + Router 3",
       "paragraphs": [
         "The store states: the biggest hardware difference is whether the primary router lives inside the outdoor dish or sits separately inside your home, alongside power draw and dish footprint.",
-        "Starlink Mini puts an integrated Wi-Fi 5 router inside the compact dish and runs on just 25 to 40 W on average. Starlink Standard (V4) connects its larger dish to an indoor Router 3 via a 15 m cable, bringing tri-band Wi-Fi 6 coverage and higher wattage. Where orders also include or offer the compact Router Mini (83.6 × 138 × 27 mm, 112 g, indoor only), that unit adds dual-band Wi-Fi 6 (802.11ax 2×2 MU-MIMO) for up to 204 m², up to 235 devices, and two 1 Gbps Ethernet RJ-45 ports."
+        "Starlink Mini puts an integrated Wi-Fi 5 router inside the compact dish and runs on just 25 to 40 W on average. Starlink Standard (V4) connects its larger dish to an indoor Router 3 via a 15 m cable, bringing tri-band Wi-Fi 6 coverage and higher wattage. Where orders also include or offer the compact Router Mini (83.6 × 138 × 27 mm, 112 g, indoor only), that unit adds dual-band Wi-Fi 6 (802.11ax 2×2 MU-MIMO) for up to 204 m², up to 235 devices, and two 1 Gbps Ethernet RJ-45 ports. On our own residential order in Brazil—where checkout displays Mini X—the physical dish label identifies model UTA-231 (Anatel 01537-25-13890), the same model code listed in [Starlink's public UTA-231 regulatory declaration](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf); because Starlink publishes no separate spec sheet distinguishing Mini from Mini X, we report strictly what the order screen and hardware label show."
       ],
       "comparisonTable": {
         "caption": "Official public hardware specifications published by Starlink for Mini, Router Mini and Standard V4 with Router 3.",
@@ -172,7 +172,7 @@
       "heading": "Wi-Fi in a large home, UPS battery runtime and Ethernet wiring",
       "paragraphs": [
         "When the dish sits outside behind concrete or brick walls, bringing a separate Wi-Fi 6 router indoors beats relying solely on a dish-integrated radio.",
-        "Practical rule, untested by us: the Mini's built-in Wi-Fi 5 is rated up to 112 m² and 128 devices, so roof tiles and thick interior walls reduce indoor signal speed in multi-room homes. Standard solves that by running a 15 m cable indoors to the Router 3 (up to 297 m² and 235 devices on tri-band Wi-Fi 6). That is also why current US and UK 100 Mbps orders pair the compact dish with an indoor Router Mini (up to 204 m² and 235 devices), and both kits support Starlink mesh up to 3 nodes (third-party mesh systems are not supported).",
+        "As seen in our [hands-on Starlink Mini X and Router Mini home test](/en/reviews/starlink-mini-x-home-test-first-impressions), because the Mini's built-in Wi-Fi 5 (rated up to 112 m² and 128 devices) broadcasts from outdoors, roof tiles and thick masonry walls weaken indoor reach: repositioning one Router Mini to an intermediate indoor spot between the balcony dish and the main living room resolved the living-room signal, though covering every corner of a large divided house may still take another mesh node (our initial test did not measure room-by-room speeds). Standard solves that by running a 15 m cable indoors to the Router 3 (up to 297 m² and 235 devices on tri-band Wi-Fi 6). That is also why current US and UK 100 Mbps orders pair the compact dish with an indoor Router Mini (up to 204 m² and 235 devices), and both kits support Starlink mesh up to 3 nodes (third-party mesh systems are not supported).",
         "For backup power on a UPS or portable power station, the Mini has a decisive advantage: it averages 25 to 40 W versus 75 to 100 W on Standard. Based on those official power ratings, the Mini consumes less power and tends to last noticeably longer on the same battery capacity, and it can run from 12 to 48 V DC or USB-C PD (at least 100 W 20 V/5 A using the official cable).",
         "If you plan to run Ethernet cables or a Dual-WAN failover router, check the ports before wiring. The Mini has 1 locking Ethernet LAN port and the Ethernet cable is sold separately; using a regular unsealed RJ45 plug voids its IP67 Type 4 weather seal. Standard's indoor Router 3 gives you two protected LAN ports. Both support Bypass mode to pass the connection over Ethernet to your own router or mesh system, though exiting Bypass on the Mini requires a factory reset. For official Starlink mesh (compatible with Router Mini, Router 3, and Gen 2 routers up to 3 nodes; incompatible with third-party mesh), both kits stay within the Starlink ecosystem."
       ],
@@ -298,7 +298,8 @@
         "Can Starlink Mini cover a large house without another router? By itself, the dish's integrated Wi-Fi 5 reaches up to 112 m² and loses strength through roofs and thick walls. US and UK 100 Mbps rental kits include a Router Mini indoors (up to 204 m²), and you can add up to 3 Starlink mesh nodes.",
         "Which kit uses less power on a UPS or backup battery? Starlink Mini averages 25 to 40 W (and supports 100 W 20 V/5 A USB-C PD with the official cable), whereas Standard averages 75 to 100 W. With lower draw, the Mini consumes less power and tends to last longer on the same battery.",
         "Can I connect an Ethernet cable and use Bypass mode on both? Yes. Mini has 1 locking Ethernet LAN port (Ethernet cable sold separately; a regular RJ45 cable voids IP67) and Router 3 has 2 locking LAN ports. Both support Bypass mode to pass the connection over Ethernet to your own router or mesh (exiting Bypass on Mini requires a factory reset) and official Starlink mesh (compatible with Router Mini, Router 3, and Gen 2 routers up to 3 nodes; incompatible with third-party mesh).",
-        "Does the referral credit work on both Starlink Mini and Standard? Yes. Ordering either kit directly on starlink.com via the referral link applies the US$ 100 (US) or £40 (UK) bill credit after two paid monthly cycles."
+        "Does the referral credit work on both Starlink Mini and Standard? Yes. Ordering either kit directly on starlink.com via the referral link applies the US$ 100 (US) or £40 (UK) bill credit after two paid monthly cycles.",
+        "What is the difference between Starlink Mini and Starlink Mini X? Starlink's official specifications page lists the compact dish as Starlink Mini, while residential order screens in markets such as Brazil, Portugal, and Malaysia display the name Mini X (and US 100 Mbps rental checkouts list Starlink V5). On the residential unit delivered in our Brazilian order—shown as Mini X at checkout—the physical label identifies model UTA-231 (Anatel 01537-25-13890), matching the UTA-231 model code in Starlink's public regulatory filings. Because Starlink does not publish a separate spec sheet contrasting Mini and Mini X, we report strictly what the checkout screen and hardware label show without assuming every market or batch is identical."
       ]
     }
   ],
@@ -317,6 +318,9 @@
   "affiliate": "starlink",
   "editorialNote": "Written by Bruno Luiz using Starlink's public specs, help center and order pages. We take part in the referral program and may earn a reward via the link.",
   "relatedArticles": [
+    {
+      "slug": "starlink-mini-x-home-test-first-impressions"
+    },
     {
       "slug": "starlink-contract-cancel-refund"
     },

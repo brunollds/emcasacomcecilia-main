@@ -6185,18 +6185,18 @@ const STORE_COUPONS: Coupon[] = [
     eligibleCategories: 'Produtos do site oficial da Cola e Decora, inclusive os que estão em promoção',
     validity: 'Cupom ativo enquanto a parceria estiver vigente',
     reusable: 'Pode ser usado por clientes novos e antigos',
-    shipping: 'Frete grátis em compras a partir de R$ 599 em produtos, segundo a loja; abaixo disso, o valor e o prazo saem no checkout pelo CEP',
+    shipping: 'Frete grátis a partir de R$ 599, valor que o carrinho conta depois do cupom; abaixo disso, o valor e o prazo saem no checkout pelo CEP',
     combinable: 'Soma com as promoções vigentes do site e vale com todas as formas de pagamento',
     stacking: [
       { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço promocional: no teste, a prateleira de R$ 199,90 por R$ 59,90 também ganhou os 10%' },
       { benefit: 'pix', stacks: 'sim', condition: 'No teste, o código seguiu aplicado com o Pix escolhido no pagamento; a loja não dá desconto próprio no Pix' },
-      { benefit: 'frete', stacks: 'depende', condition: 'Grátis a partir de R$ 599 em produtos, segundo a loja; abaixo disso, o frete sai pelo CEP no checkout' },
+      { benefit: 'frete', stacks: 'depende', condition: 'Grátis a partir de R$ 599 já com o desconto do cupom: no teste, um carrinho de R$ 609,80 caiu para R$ 548,82 e perdeu o frete grátis' },
     ],
     paymentPerks: ['Até 10x sem juros no cartão de crédito, conforme o valor do pedido'],
-    lastVerified: '2026-11-19',
-    testedAt: '2026-11-19',
+    lastVerified: '2026-11-28',
+    testedAt: '2026-11-28',
     testNote:
-      'Num carrinho com o Quadro Infantil Oração Santo Anjo, de R$ 99,90 por R$ 79,90, e a Prateleira de Livros 50cm Rosa - Theo, de R$ 199,90 por R$ 59,90, os dois com o preço de Black Friday, o EMCASACOMCECILIA tirou R$ 13,98 dos R$ 139,80, 10%, e o subtotal caiu para R$ 125,82. No checkout, o resumo do pedido manteve o cupom ativo de R$ 13,98. Num segundo carrinho do mesmo dia, com 5 Cadeiras Infantis Brancas - Theo a R$ 159,90 cada, os R$ 799,50 caíram para R$ 719,55 com o cupom, com frete grátis, e o Pix escolhido no pagamento manteve os R$ 719,55.',
+      'Num carrinho com o Quadro Infantil Oração Santo Anjo, de R$ 99,90 por R$ 79,90, e a Prateleira de Livros 50cm Rosa - Theo, de R$ 199,90 por R$ 59,90, os dois com o preço de Black Friday, o EMCASACOMCECILIA tirou R$ 13,98 dos R$ 139,80, 10%, e o subtotal caiu para R$ 125,82. No checkout, o resumo do pedido manteve o cupom ativo de R$ 13,98. Num segundo carrinho do mesmo dia, com 5 Cadeiras Infantis Brancas - Theo a R$ 159,90 cada, os R$ 799,50 caíram para R$ 719,55 com o cupom, com frete grátis, e o Pix escolhido no pagamento manteve os R$ 719,55. No teste mais recente, uma Estante Montessori Nichos e uma Prateleira Dupla somavam R$ 609,80, com frete grátis; com o cupom, o subtotal caiu para R$ 548,82, abaixo dos R$ 599 do frete grátis, e o carrinho passou a mostrar Faltam R$ 50,18 para o frete grátis.',
     codeInstructions: [
       'Copie o código EMCASACOMCECILIA no card acima.',
       'Acesse o site oficial da Cola e Decora pelo botão indicado e clique em Comprar nos produtos: o carrinho abre ao lado.',
@@ -6262,7 +6262,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom dá frete grátis?',
         answer:
-          'O cupom não mexe no frete. Pela página de frete da loja, o frete é grátis em compras a partir de R$ 599 em produtos, e no nosso teste um pedido de R$ 799,50 saiu com frete grátis, já com o cupom aplicado. Abaixo disso, o valor e o prazo aparecem no checkout depois do CEP, e em qualquer valor vale conferir a opção de frete grátis na cotação do checkout.',
+          'Não, e num pedido perto do mínimo ele pode tirar o frete grátis. A loja dá frete grátis a partir de R$ 599, e o carrinho conta esse valor depois do cupom: no nosso teste, um carrinho de R$ 609,80 tinha frete grátis, caiu para R$ 548,82 com o código e o frete voltou a ser cobrado, R$ 34,12 para São Paulo e R$ 59,92 para Salvador. Para manter o frete grátis com os 10%, o pedido precisa somar cerca de R$ 666 em produtos antes do cupom. Testamos com um CEP de São Paulo e um de Salvador; confira a cotação com o seu antes de finalizar.',
       },
       {
         question: 'Como funciona a troca na Cola e Decora?',

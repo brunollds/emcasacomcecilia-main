@@ -13,6 +13,7 @@
   },
   "publishedAt": "19 de novembro de 2026",
   "publishedAtISO": "2026-11-19",
+  "updatedAt": "2026-11-28",
   "draft": false,
   "isNew": true,
   "imageFit": "contain",
@@ -37,13 +38,22 @@
   "editorialNote": "Não usamos as camas: o texto segue as fichas da loja. Somos parceiros da Cola e Decora e podemos receber comissão pelo cupom.",
   "relatedArticles": [
     {
+      "slug": "bicama-infantil-colaedecora-theo-nina"
+    },
+    {
+      "slug": "colaedecora-e-boa"
+    },
+    {
       "slug": "cupom-colaedecora-como-usar"
     },
     {
       "slug": "colaedecora-e-confiavel"
     },
     {
-      "slug": "black-friday-colaedecora"
+      "slug": "mesa-cadeira-escrivaninha-infantil-colaedecora"
+    },
+    {
+      "slug": "colaedecora-reclame-aqui-nota-reputacao"
     }
   ],
   "decision": {
@@ -211,7 +221,7 @@
       "heading": "Garantia, troca, frete e prazo",
       "paragraphs": [
         "As fichas das camas anunciam 30 dias de garantia para defeitos de fabricação. Se a cama não servir, a loja aceita troca ou devolução em até sete dias corridos do recebimento, com o produto sem uso, na embalagem original e com a nota fiscal. A primeira devolução sai sem custo, segundo o carrinho.",
-        "A loja anuncia frete grátis em compras acima de R$ 599 em produtos, para todo o Brasil. Com o cupom aplicado, informe o CEP no carrinho e veja a opção de frete grátis e o prazo de entrega antes de pagar. Se o quarto precisa ficar pronto numa data marcada, some a esse prazo o tempo da montagem."
+        "A loja anuncia frete grátis em compras acima de R$ 599 para todo o Brasil, e nos testes de carrinho em 28/11 (em São Paulo e em Salvador) o piso contou depois do desconto — exigindo pelo menos R$ 665,56 (cerca de R$ 666) em produtos antes dos 10% do EMCASACOMCECILIA. Todas as sete camas desta comparação superam esse valor nos preços de vitrine mesmo após o cupom; em pedidos menores do catálogo (veja [Cola e Decora é boa?](/reviews/colaedecora-e-boa) ou compare dois leitos em [bicamas Theo e Nina](/reviews/bicama-infantil-colaedecora-theo-nina)), confira o total entregue pelo CEP. Se o quarto precisa ficar pronto numa data marcada, some ao prazo a folga da montagem."
       ]
     },
     {
@@ -304,7 +314,8 @@
         "Qual é a altura das camas montessorianas da Cola e Decora? A loja informa 25,5 cm do chão para Baixa e Bella e 5 cm do chão para Noah. A Nina tem 50 cm de altura total. A Casinha mede 120 cm até o telhado.",
         "Que colchão usar na cama da Cola e Decora? Nos modelos de solteiro, o colchão padrão de 88 × 188 cm. No Cercadinho Casal, o de casal, de 138 × 188 cm.",
         "Quanto peso a cama da Cola e Decora aguenta? As fichas da Baixa, Bella, Cercadinho solteiro, Noah e Casinha informam até 100 kg. A Nina informa até 90 kg. Confirme a carga do Cercadinho Casal com a loja, pois a página traz dois valores.",
-        "Como é a montagem da cama da Cola e Decora? A cama vai desmontada, com manual e ferragens. A loja diz que a montagem usa ferramentas básicas e recomenda um profissional se for necessário."
+        "Como é a montagem da cama da Cola e Decora? A cama vai desmontada, com manual e ferragens. A loja diz que a montagem usa ferramentas básicas e recomenda um profissional se for necessário.",
+        "Tem frete grátis ao usar o cupom nas camas da Cola e Decora? A página de frete anuncia entrega grátis acima de R$ 599 para o Brasil, calculado no carrinho depois do desconto — o que pede ao menos R$ 665,56 (cerca de R$ 666) antes dos 10% do EMCASACOMCECILIA. Nos preços de vitrine comparados neste guia, todas as camas continuam acima desse piso mesmo após o código; confira sempre a cotação e o prazo pelo seu CEP."
       ]
     }
   ]

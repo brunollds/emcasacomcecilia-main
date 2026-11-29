@@ -1,0 +1,38 @@
+{
+  "op-colaedecora-0001": {
+    "decisao": "aprovada: Frente A nos 7 artigos no ar. Regra do frete grátis pós-cupom (R$ 665,56 antes dos 10%, testada só em SP e Salvador), ajustes do colaedecora-e-boa (decision, FAQ da torre, Bicama Theo) e CD8, CD9 e CD10 nos relacionados, sem mexer em seoTitle nem metaDescription",
+    "data": "2026-11-28",
+    "execucao": "na main em 2026-11-28: PR #1541 (merge 45a763b46), à espera do deploy. Os dois pedidos da revisão não entraram antes do merge: a coordenação limpou a Fila e o alinhamento do aviso \"Sul e Sudeste\" ficou na seção 4 (op-colaedecora-0004)",
+    "evidencia": "1-bruto/20261128-1504-reforco-enxuto (leituras.txt e capturas do carrinho em SP e Salvador); revisão da coordenação repassada pelo Bruno ao Gemini em 28/11; PR #1541"
+  },
+  "op-colaedecora-0002": {
+    "decisao": "aprovada: CD9 (mesa, cadeira e escrivaninha), CD8 (bicama Theo e Nina e Cama Theo) e CD10 (cozinha infantil e mercadinho), os produtos com busca pela marca e sem URL própria",
+    "data": "2026-11-28",
+    "execucao": "concluída em 2026-11-28: mesa-cadeira-escrivaninha-infantil-colaedecora, bicama-infantil-colaedecora-theo-nina e cozinha-infantil-madeira-colaedecora no ar (PR #1546, merge 817e9ad95), conferidos com HTTP 200",
+    "evidencia": "autocompletar de 28/11 (\"cola e decora bicama\", \"cola e decora theo\", \"cola e decora mesa\", \"cola e decora cozinha\"); Trends com cozinha infantil (+90%) e mesa infantil (77,42 contra 83,57 da âncora); Bicama Theo em 4 ou mais dos 21 criativos ativos da Meta; PR #1546"
+  },
+  "op-colaedecora-0003": {
+    "decisao": "aprovada pelo Bruno: corrigir em /cupons/colaedecora o FAQ \"O cupom não mexe no frete\", o shipping e a linha de frete do stacking, porque o piso de R$ 599 conta depois do cupom",
+    "data": "2026-11-28",
+    "execucao": "na main em 2026-11-28: PR #1549 da sessão de cupons (squash 8c75dc994), aprovado pela revisão do Redesenho, com os números conferidos pela coordenação; lastVerified e testedAt em 2026-11-28; à espera do deploy",
+    "evidencia": "carrinho-piso-frete-sp-54882.webp e carrinho-piso-frete-ba-54882.webp (R$ 609,80 para R$ 548,82, \"Faltam R$ 50,18 para o frete grátis\", frete de R$ 34,12 e de R$ 59,92); PR #1549"
+  },
+  "op-colaedecora-0004": {
+    "decisao": "aprovada: alinhar o frete dos 7 artigos de 19 a 25/11 ao que CD8, CD9 e CD10 dizem (o carrinho mostra \"* Para as regiões Sul e Sudeste.\" antes do CEP, a página de frete diz \"todo o Brasil\" e o frete grátis saiu em Salvador), sem mexer em seoTitle nem metaDescription",
+    "data": "2026-11-28",
+    "execucao": "pendente: na Fila, seção 4, para a próxima releitura dos artigos",
+    "evidencia": "leituras.txt, simulação 1, bloco A; revisão do #1541"
+  },
+  "op-colaedecora-0005": {
+    "decisao": "aprovada: a NT9 (Natal, 1 a 3 anos, brinquedos de madeira) segue com a Cola e Decora, porque o código valeu na Mesa Musical",
+    "data": "2026-11-28",
+    "execucao": "pendente: no ar até 10/12 (Fila, seção 1), com link recíproco com cozinha-infantil-madeira-colaedecora e os preços de tabela relidos no dia da redação",
+    "evidencia": "carrinho-mesa-musical-33291.webp (R$ 369,90 para R$ 332,91, menos R$ 36,99); GO de 27/11 registrado na Fila"
+  },
+  "op-colaedecora-0006": {
+    "decisao": "adiada: CD11 (estantes montessorianas, baú organizador e prateleiras de livros) para a próxima rodada; a CD12, de penteadeiras, segue como capítulo da CD7",
+    "data": "2026-11-28",
+    "execucao": "pendente: no estoque da Fila",
+    "evidencia": "Trends de 28/11 (prateleira infantil 7,64 e estante montessoriana abaixo de 1 contra a âncora cama montessoriana; penteadeira infantil 14,74); FONTE.md da coleta"
+  }
+}

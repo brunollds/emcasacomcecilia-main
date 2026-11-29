@@ -13,6 +13,7 @@
   },
   "publishedAt": "19 de novembro de 2026",
   "publishedAtISO": "2026-11-19",
+  "updatedAt": "2026-11-28",
   "draft": false,
   "isNew": true,
   "imageFit": "contain",
@@ -36,6 +37,9 @@
   },
   "editorialNote": "Cupom testado no carrinho do site oficial. Somos parceiros da Cola e Decora e podemos receber comissão pelo cupom.",
   "relatedArticles": [
+    {
+      "slug": "colaedecora-e-boa"
+    },
     {
       "slug": "black-friday-colaedecora"
     },
@@ -139,9 +143,9 @@
     {
       "heading": "Frete e prazo de entrega",
       "paragraphs": [
-        "A página de frete da loja anuncia frete grátis em compras acima de R$ 599 em produtos, para todo o Brasil. O prazo e a opção de frete grátis aparecem na cotação pelo CEP, então informe o CEP com o cupom já aplicado e confira o valor antes de pagar.",
-        "Num segundo teste, cinco [Cadeiras Infantis Brancas - Theo](https://www.lojacolaedecora.com.br/cadeira-infantil-branca-theo) somaram R$ 799,50 e, com o cupom, ficaram em R$ 719,55 com frete grátis. Para um móvel com data marcada, guarde a previsão exibida no checkout.",
-        "O passo a passo de quem nunca comprou na loja está em [cupom Cola e Decora na primeira compra](/reviews/cupom-colaedecora-primeira-compra). Para escolher uma cama, compare os sete modelos em [camas montessorianas da Cola e Decora](/reviews/cama-montessoriana-colaedecora)."
+        "A página de frete da loja anuncia entrega grátis em compras acima de R$ 599 para todo o Brasil, mas nos testes de carrinho em 28/11 — tanto em São Paulo quanto em Salvador — o carrinho considerou o subtotal depois do desconto. Para somar os 10% do EMCASACOMCECILIA sem perder o frete grátis, o pedido precisa ter pelo menos R$ 665,56 (cerca de R$ 666) em produtos antes do código.",
+        "Na prática, cinco [Cadeiras Infantis Brancas - Theo](https://www.lojacolaedecora.com.br/cadeira-infantil-branca-theo) (R$ 799,50 → R$ 719,55) continuaram acima do piso e mantiveram o frete grátis; já num carrinho de R$ 609,80, aplicar o cupom baixou os produtos para R$ 548,82 e fez o frete voltar, deixando o total entregue em R$ 582,94 em São Paulo (economia de R$ 26,86) e R$ 608,74 em Salvador (economia de R$ 1,06). Confira sempre o total pelo CEP no carrinho.",
+        "O passo a passo de quem nunca comprou na loja está em [cupom Cola e Decora na primeira compra](/reviews/cupom-colaedecora-primeira-compra). Para ver o panorama do catálogo, leia [Cola e Decora é boa?](/reviews/colaedecora-e-boa), ou compare os sete modelos em [camas montessorianas da Cola e Decora](/reviews/cama-montessoriana-colaedecora)."
       ]
     },
     {
@@ -169,7 +173,7 @@
         "O cupom soma com as Ofertas da Live? No nosso teste, EMCASACOMCECILIA tirou mais 10% do quadro e da prateleira, que já estavam em oferta. Confira se o aviso de cupom aplicado aparece no seu carrinho.",
         "O cupom vale para quem já comprou? Vale. O EMCASACOMCECILIA serve para cliente novo e antigo.",
         "O cupom vale no Pix? Vale. Nas cinco cadeiras Theo, o total foi R$ 719,55 no cartão e no Pix, sem desconto extra de Pix.",
-        "Qual é o frete grátis da Cola e Decora? Compras acima de R$ 599 em produtos, para todo o Brasil, segundo a página de frete da loja. Confira a opção na cotação pelo seu CEP, com o cupom aplicado.",
+        "Qual é o frete grátis da Cola e Decora? A página de frete anuncia entrega grátis acima de R$ 599 para o Brasil, e nos nossos testes em São Paulo e em Salvador o carrinho calculou esse piso sobre o subtotal depois do cupom — pedindo ao menos R$ 665,56 (cerca de R$ 666) em produtos antes dos 10% OFF para manter a entrega gratuita. Confira sempre o total entregue pelo seu CEP.",
         "O cupom vale no Mercado Livre? O código é do site oficial da Cola e Decora, lojacolaedecora.com.br, e é lá que ele entra."
       ]
     }

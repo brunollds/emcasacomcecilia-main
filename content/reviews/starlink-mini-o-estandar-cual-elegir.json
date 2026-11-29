@@ -26,7 +26,7 @@
   "metaDescription": "Starlink Mini o Estándar (Standard 4): router, cobertura Wi-Fi, consumo de 25-40 W vs 75-100 W, alquiler en España, compra en México y bono oficial.",
   "publishedAt": "24 de noviembre de 2026",
   "publishedAtISO": "2026-11-24",
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-11-28",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -102,7 +102,7 @@
       "heading": "Diferencias técnicas oficiales: Mini vs Standard V4 + Router 3",
       "paragraphs": [
         "La tienda informa: la diferencia de arquitectura está en integrar el router Wi-Fi dentro de la antena compacta o separarlo en el interior de la vivienda, además del consumo eléctrico.",
-        "Starlink Mini integra Wi-Fi 5 en el plato exterior y consume una media de 25 a 40 W. El kit Standard (V4) conecta la antena exterior por un cable de 15 m al Router 3 interior con Wi-Fi 6 tribanda. Donde esté disponible como accesorio o en malla, el Router Mini opcional (83,6 × 138 × 27 mm, 112 g, uso interior) aporta Wi-Fi 6 Dual Band 2×2 MU-MIMO hasta 204 m², 235 dispositivos y 2 puertos Ethernet RJ-45 de 1 Gbps."
+        "Starlink Mini integra Wi-Fi 5 en el plato exterior y consume una media de 25 a 40 W. El kit Standard (V4) conecta la antena exterior por un cable de 15 m al Router 3 interior con Wi-Fi 6 tribanda. Donde esté disponible como accesorio o en malla, el Router Mini opcional (83,6 × 138 × 27 mm, 112 g, uso interior) aporta Wi-Fi 6 Dual Band 2×2 MU-MIMO hasta 204 m², 235 dispositivos y 2 puertos Ethernet RJ-45 de 1 Gbps. En el pedido residencial que recibimos en Brasil (donde la pantalla mostraba Mini X), la etiqueta física de la antena identifica el modelo UTA-231 (Anatel 01537-25-13890), el mismo código que figura en la [documentación regulatoria pública del modelo UTA-231](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf); como Starlink no publica una ficha separada entre Mini y Mini X, consignamos solo lo que muestran la pantalla y la etiqueta."
       ],
       "comparisonTable": {
         "caption": "Especificaciones públicas de hardware publicadas por Starlink para Mini, Router Mini y Standard V4 con Router 3.",
@@ -172,7 +172,7 @@
       "heading": "Señal Wi-Fi en casa grande, SAI (no-break) y red cableada",
       "paragraphs": [
         "Si la antena queda en el tejado lejos de las habitaciones o tras muros gruesos, el router separado dentro de la vivienda ofrece una cobertura mucho más sólida.",
-        "Regla práctica, sin prueba nuestra: como el Wi-Fi 5 de la Mini sale desde la propia antena exterior (hasta 112 m² y 128 equipos), los forjados y muros de ladrillo u hormigón reducen la señal al entrar en casa. Con el Standard, el cable de 15 m lleva la conexión directo al Router 3 en el salón (hasta 297 m² y 235 dispositivos en Wi-Fi 6 tribanda). Si eliges la Mini en vivienda grande, conviene añadir un Router Mini interior (hasta 204 m²) o un sistema mesh oficial Starlink de hasta 3 nodos, ya que no admite mallas de terceros.",
+        "Como comprobamos en [nuestra prueba en casa de la Starlink Mini X con Router Mini](/es/reviews/starlink-mini-x-prueba-en-casa-primeras-impresiones), al salir el Wi-Fi 5 desde la antena exterior (hasta 112 m² y 128 equipos), los forjados y muros gruesos reducen el alcance interior: reubicar el Router Mini en un punto intermedio entre el balcón y el salón resolvió la señal en la sala principal, aunque cubrir todos los rincones de una vivienda grande y compartimentada puede requerir otro nodo Mesh (esa primera prueba no midió habitación por habitación). Con el Standard, el cable de 15 m lleva la conexión directo al Router 3 en el salón (hasta 297 m² y 235 dispositivos en Wi-Fi 6 tribanda). Si eliges la Mini en vivienda grande, conviene añadir un Router Mini interior (hasta 204 m²) o un sistema mesh oficial Starlink de hasta 3 nodos, ya que no admite mallas de terceros.",
         "Para respaldo eléctrico con SAI, no-break, batería portátil o energía solar, la Mini marca la diferencia: gasta de 25 a 40 W de media frente a 75 a 100 W del Standard. Cuenta nuestra sobre las cifras oficiales: la Mini consume menos energía (25 a 40 W frente a 75 a 100 W) y tiende a durar más con la misma batería, además de que admite alimentación directa de 12 a 48 V o USB-C PD de al menos 100 W (20 V/5 A) con el cable oficial.",
         "En conexiones por cable o routers Dual-WAN, ten en cuenta las diferencias físicas. La Mini incorpora 1 puerto Ethernet LAN con bloqueo y el cable Ethernet se vende aparte; si colocas un cable RJ45 común sin sellado oficial, pierde la protección IP67 Tipo 4 frente a lluvia y polvo. El Router 3 del kit Standard ya trae dos puertos LAN protegidos dentro de casa. Ambos admiten Modo Bypass para pasar la conexión por cable a un router o sistema propio, aunque en la Mini salir del Bypass exige restablecimiento de fábrica; además, admite mesh oficial Starlink (compatible con Router Mini, Router 3 y router de 2.ª generación, hasta 3 nodos; incompatible con mesh de terceros)."
       ],
@@ -298,7 +298,8 @@
         "¿Funciona la Starlink Mini en una casa grande sin otro router? El Wi-Fi 5 integrado cubre hasta 112 m² desde la propia antena y pierde intensidad tras muros o tejados. Para casas grandes conviene añadir un Router Mini interior (hasta 204 m²) o malla Starlink.",
         "¿Cuál consume menos electricidad en un SAI o no-break? La Starlink Mini consume una media de 25 a 40 W (y acepta USB-C PD mínimo de 100 W 20 V/5 A con cable oficial), frente a 75 a 100 W del kit Standard, por lo que consume menos y tiende a durar más con la misma batería.",
         "¿Puedo conectar cable Ethernet y activar Modo Bypass en ambas? Sí. La Mini tiene 1 puerto Ethernet LAN con bloqueo (cable Ethernet vendido aparte; un RJ45 común anula el IP67) y el Router 3 del kit Standard trae 2 puertos. Ambas admiten Modo Bypass para conectar un router o sistema propio por cable (salir en la Mini exige restablecimiento de fábrica) y mesh oficial Starlink (compatible con Router Mini, Router 3 y router de 2.ª generación, hasta 3 nodos; incompatible con mesh de terceros).",
-        "¿El enlace de referido funciona tanto con Mini como con Estándar? Sí. Todo pedido residencial nuevo realizado en starlink.com desde el enlace recibe el crédito de factura tras dos ciclos pagados (45 € en España; confirma en pantalla el importe en México)."
+        "¿El enlace de referido funciona tanto con Mini como con Estándar? Sí. Todo pedido residencial nuevo realizado en starlink.com desde el enlace recibe el crédito de factura tras dos ciclos pagados (45 € en España; confirma en pantalla el importe en México).",
+        "¿Cuál es la diferencia entre Starlink Mini y Starlink Mini X? En la página oficial de especificaciones el equipo figura como Starlink Mini, mientras que la pantalla de pedido en mercados como España, Portugal, Brasil o Malasia muestra el nombre Mini X (y en Estados Unidos el alquiler de 100 Mbps lista Starlink V5). En la unidad residencial que recibimos en Brasil bajo el nombre Mini X, la etiqueta física indica el modelo UTA-231 (Anatel 01537-25-13890), el mismo código UTA-231 de la documentación regulatoria pública de Starlink. Como la marca no publica una ficha que separe Mini y Mini X, describimos únicamente lo que muestran el pedido y la caja, sin extraer conclusiones más allá de eso."
       ]
     }
   ],
@@ -317,6 +318,9 @@
   "affiliate": "starlink",
   "editorialNote": "Redactado por Bruno Luiz con especificaciones públicas, centro de ayuda y pantallas de pedido de Starlink. Participamos en referidos y podemos recibir recompensa.",
   "relatedArticles": [
+    {
+      "slug": "starlink-mini-x-prueba-en-casa-primeras-impresiones"
+    },
     {
       "slug": "starlink-permanencia-cancelar"
     },
