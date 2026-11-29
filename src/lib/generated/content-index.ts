@@ -133032,7 +133032,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "OpenClaw に最適な VPS（公式の最小 RAM なし）：AI モデルをクラウドに置く場合とローカルで動かす場合の、シナリオ別の KVM プラン。",
     "publishedAt": "2026年10月21日",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -133149,6 +133149,22 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "SONAR20：既存アカウントでも対象となる新規購入の最初の期間が20%割引。ドメイン登録と更新は対象外です。カートでプランを確認してください。手順は[SONAR20 クーポンの使い方を見る](/ja/reviews/hostinger-referral-code-ja)、キャンペーンの詳細は[キャンペーンを見る](/ja/reviews/hostinger-black-friday-ja)をご覧ください。"
+        ]
+      },
+      {
+        "heading": "VPS 上の Ollama：グラフィックボードなし",
+        "paragraphs": [
+          "Ollama は、AI モデルをサーバー自身で動かすプログラムで、Hostinger の VPS のカートにはそれが入ったテンプレートがあります。KVM プランにはグラフィックボード（GPU）がありません。モデルはサーバーのプロセッサとメモリで動き、`ollama ps` コマンドはそれを「100% CPU」と表示します。OpenClaw と Hermes Agent は、このローカルモデルを次のように使います："
+        ],
+        "bullets": [
+          "**メモリ：** Ollama のドキュメントは、コンテキストが大きいほどメモリが必要になり、同時リクエストはコンテキストを足し合わせると述べています。モデルの大きさ別のメモリ表は載っていません。",
+          "**コンテキスト：** GPU がないと、Ollama は 4,000 トークンから始まります。アシスタントには少なすぎます。OpenClaw 向けの Ollama のページは、ローカルモデルなら少なくとも 64,000 トークンを勧めています。Ollama のローカルモデルでは、OpenClaw はコンテキストの上限を 32,768 トークンにしています。",
+          "**OpenClaw：** Ollama のネイティブのアドレス `http://host:11434` で接続します。`/v1` は付けません。",
+          "**Hermes Agent：** カスタムエンドポイントとして追加し、OpenAI 互換のアドレス `http://127.0.0.1:11434/v1` を使います。Hermes のドキュメントは、コンテキストが大きいとローカルモデルは応答が始まるまで数分かかることがあると注意しています。"
+        ],
+        "postParagraphs": [
+          "どのドキュメントも GPU なしの速度を測っておらず、私たちもテストしていません。グラフィックボードがないと、応答は毎回プロセッサ頼みになり、長いコンテキストのアシスタントは遅くなります。速い応答が欲しいなら、プロバイダー側のモデル（API キーかクレジット）が引き続き王道です。ローカルモデルは、プライバシーのためか試すために、選んだモデルに対してメモリに余裕のあるプランで使うものです。OpenClaw のドキュメントは、必要なメモリはモデル、コンテキスト、モデルを動かすプログラム、サーバー上のほかのものによって変わると述べています。",
+          "マネージドのプランについて、Hostinger のヘルプセンターは、Ollama を動かすことはできるが勧めない、と述べています。"
         ]
       },
       {
@@ -133312,7 +133328,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "공식 최소 RAM이 없는 OpenClaw의 최적 VPS: 클라우드 모델이냐 로컬 모델이냐에 따른 시나리오별 KVM 플랜.",
     "publishedAt": "2026년 10월 21일",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/hostinger/melhor-vps-para-openclaw-capa-ko-v2.webp",
@@ -133428,6 +133444,22 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "SONAR20: 기존 계정도 대상 신규 구매의 첫 번째 기간에 20% 할인. 도메인 등록과 갱신은 제외됩니다. 장바구니에서 플랜을 확인하세요. 절차는 [SONAR20 쿠폰 사용법 보기](/ko/reviews/hostinger-referral-code-ko), 캠페인 내용은 [캠페인 보기](/ko/reviews/hostinger-black-friday-ko)에서 확인하세요."
+        ]
+      },
+      {
+        "heading": "VPS의 Ollama: 그래픽카드 없이",
+        "paragraphs": [
+          "Ollama는 AI 모델을 서버에서 직접 돌리는 프로그램이며, 호스팅어 VPS 장바구니에는 이것이 설치된 템플릿이 있습니다. KVM 플랜에는 그래픽카드(GPU)가 없습니다. 모델은 서버의 프로세서와 메모리에서 돌아가고, `ollama ps` 명령은 이를 \"100% CPU\"로 보여 줍니다. OpenClaw와 Hermes Agent는 이 로컬 모델을 이렇게 씁니다:"
+        ],
+        "bullets": [
+          "**메모리:** Ollama 문서는 컨텍스트가 클수록 메모리가 더 필요하고, 동시 요청은 컨텍스트를 합산한다고 말합니다. 모델 크기별 메모리 표는 없습니다.",
+          "**컨텍스트:** GPU가 없으면 Ollama는 4,000토큰으로 시작하는데, 어시스턴트에는 부족합니다. OpenClaw용 Ollama 페이지는 로컬 모델이라면 최소 64,000토큰을 권합니다. Ollama의 로컬 모델에는 OpenClaw가 컨텍스트 상한을 32,768토큰으로 둡니다.",
+          "**OpenClaw:** Ollama의 기본 주소 `http://host:11434`로 연결하며 `/v1`은 붙이지 않습니다.",
+          "**Hermes Agent:** 커스텀 엔드포인트로 추가하고 OpenAI 호환 주소 `http://127.0.0.1:11434/v1`을 씁니다. Hermes 문서는 컨텍스트가 크면 로컬 모델이 응답을 시작하기까지 몇 분이 걸릴 수 있다고 알립니다."
+        ],
+        "postParagraphs": [
+          "어느 문서도 GPU 없는 속도를 측정하지 않았고, 우리도 테스트하지 않았습니다. 그래픽카드가 없으면 응답이 매번 프로세서에 달려 있고, 컨텍스트가 긴 어시스턴트는 느려집니다. 빠른 응답이 필요하다면 제공업체의 모델(API 키나 크레딧)이 여전히 정석입니다. 로컬 모델은 프라이버시를 위해서나 시험 삼아, 고른 모델에 비해 메모리가 넉넉한 플랜에서 쓰는 것입니다. OpenClaw 문서는 필요한 메모리가 모델, 컨텍스트, 모델을 돌리는 프로그램, 서버에 함께 있는 다른 것에 따라 달라진다고 말합니다.",
+          "관리형 플랜에 대해 호스팅어 고객센터는 Ollama를 돌릴 수는 있지만 권하지 않는다고 말합니다."
         ]
       },
       {
@@ -133592,7 +133624,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "没有官方最低 RAM 的 OpenClaw，最适合的 VPS：按模型在云端还是本地，给出各场景的 KVM 套餐。",
     "publishedAt": "2026年10月21日",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -133709,6 +133741,22 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "SONAR20：符合条件的新购首个周期享 20% 折扣，已有账户也可适用。域名注册和续费除外，请在购物车确认套餐。操作步骤见[查看如何使用 SONAR20 优惠码](/zh-hans/reviews/hostinger-referral-code-zh-hans)，活动详情见[查看活动](/zh-hans/reviews/hostinger-black-friday-zh-hans)。"
+        ]
+      },
+      {
+        "heading": "Ollama 在 VPS 上：没有显卡",
+        "paragraphs": [
+          "Ollama 是在服务器本机运行 AI 模型的程序，Hostinger 的 VPS 购物车有装好它的模板。KVM 套餐没有显卡（GPU）：模型跑在服务器的处理器和内存上，命令 `ollama ps` 会显示“100% CPU”。OpenClaw 与 Hermes Agent 这样使用本机模型："
+        ],
+        "bullets": [
+          "**内存：** Ollama 文件说，较大的上下文需要更多内存，同时进行的请求会把上下文加总。文件没有给出各模型大小对应的内存表。",
+          "**上下文：** 没有 GPU 时，Ollama 默认从 4,000 个 token 开始，对助理来说太少。Ollama 的 OpenClaw 页面建议使用本机模型时至少 64,000 个 token；对 Ollama 的本机模型，OpenClaw 把上下文上限定为 32,768 个 token。",
+          "**OpenClaw：** 用原生地址 `http://host:11434` 连到 Ollama，不加 `/v1`。",
+          "**Hermes Agent：** 以自订端点加入，用与 OpenAI 兼容的地址 `http://127.0.0.1:11434/v1`。Hermes 文件提醒，上下文很大时，本机模型可能要几分钟才开始回应。"
+        ],
+        "postParagraphs": [
+          "两份文件都没有测量没有 GPU 时的速度，我们也没有测试。没有显卡时，每次回复都靠处理器，上下文很长的助理会变慢。要快速回复，仍以供应商的模型（API 密钥或额度）为准。本机模型适合重视隐私或用来测试，并搭配对所选模型而言内存充裕的套餐：OpenClaw 文档指出，需要多少内存取决于模型、上下文、运行模型的程序，以及服务器上的其他东西。",
+          "在托管套餐上，Hostinger 说明中心说可以跑 Ollama，但不建议。"
         ]
       },
       {
@@ -133872,7 +133920,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "沒有官方最低 RAM 的 OpenClaw，最適合的 VPS：依模型在雲端或本機，列出各情境的 KVM 方案。",
     "publishedAt": "2026年10月21日",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -133989,6 +134037,22 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "SONAR20：符合條件的新購首期享 20% 折扣，已有帳號也可適用。網域註冊和續訂除外，請在購物車確認方案。操作步驟見[查看如何使用 SONAR20 優惠碼](/zh-hant/reviews/hostinger-referral-code-zh-hant)，活動細節見[查看活動](/zh-hant/reviews/hostinger-black-friday-zh-hant)。"
+        ]
+      },
+      {
+        "heading": "Ollama 在 VPS 上：沒有顯示卡",
+        "paragraphs": [
+          "Ollama 是在伺服器本機運行 AI 模型的程式，Hostinger 的 VPS 購物車有裝好它的範本。KVM 方案沒有顯示卡（GPU）：模型跑在伺服器的處理器和記憶體上，指令 `ollama ps` 會顯示「100% CPU」。OpenClaw 與 Hermes Agent 這樣使用本機模型："
+        ],
+        "bullets": [
+          "**記憶體：** Ollama 文件說，較大的上下文需要更多記憶體，同時進行的請求會把上下文加總。文件沒有給出各模型大小對應的記憶體表。",
+          "**上下文：** 沒有 GPU 時，Ollama 預設從 4,000 個 token 開始，對助理來說太少。Ollama 的 OpenClaw 頁面建議使用本機模型時至少 64,000 個 token；對 Ollama 的本機模型，OpenClaw 把上下文上限定為 32,768 個 token。",
+          "**OpenClaw：** 用原生位址 `http://host:11434` 連到 Ollama，不加 `/v1`。",
+          "**Hermes Agent：** 以自訂端點加入，用與 OpenAI 相容的位址 `http://127.0.0.1:11434/v1`。Hermes 文件提醒，上下文很大時，本機模型可能要幾分鐘才開始回應。"
+        ],
+        "postParagraphs": [
+          "兩份文件都沒有量測沒有 GPU 時的速度，我們也沒有測試。沒有顯示卡時，每次回覆都靠處理器，上下文很長的助理會變慢。要快速回覆，仍以供應商的模型（API 金鑰或額度）為準。本機模型適合重視隱私或用來測試，並搭配對所選模型而言記憶體充裕的方案：OpenClaw 文件指出，需要多少記憶體取決於模型、上下文、執行模型的程式，以及伺服器上的其他東西。",
+          "在託管方案上，Hostinger 說明中心說可以跑 Ollama，但不建議。"
         ]
       },
       {
@@ -134152,7 +134216,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Best VPS for OpenClaw with no official minimum RAM: the KVM plan for each scenario, with a cloud or local model.",
     "publishedAt": "October 21, 2026",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -134269,6 +134333,22 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "SONAR20: 20% off the first period of an eligible new purchase, including with an existing account. Domain registration and renewal are excluded; check your plan at checkout. [See how to use the SONAR20 coupon](/en/reviews/hostinger-coupon-code-referral) and [see the campaign](/en/reviews/hostinger-black-friday)."
+        ]
+      },
+      {
+        "heading": "Ollama on the VPS, without a graphics card",
+        "paragraphs": [
+          "Ollama is the program that runs the AI model on the server itself, and Hostinger's VPS cart has a ready-made template with it. KVM plans have no graphics card (GPU): the model runs on the server's processor and memory, and the `ollama ps` command shows this as \"100% CPU\". OpenClaw and Hermes Agent use that local model like this:"
+        ],
+        "bullets": [
+          "**Memory:** Ollama's documentation says a larger context needs more memory and that simultaneous requests add up context. It gives no memory table by model size.",
+          "**Context:** without a GPU, Ollama starts at 4 thousand tokens, little for an assistant. Ollama's page for OpenClaw recommends at least 64 thousand tokens with a local model; for Ollama's local models, OpenClaw uses a ceiling of 32,768 tokens of context.",
+          "**OpenClaw:** connects to Ollama through the native address, `http://host:11434`, without the `/v1`.",
+          "**Hermes Agent:** goes in as a custom endpoint, through the OpenAI-compatible address, `http://127.0.0.1:11434/v1`. Hermes' documentation warns that a local model can take minutes to start answering when the context is large."
+        ],
+        "postParagraphs": [
+          "None of the documentation measures speed without a GPU, and we did not test it. Without a graphics card, every answer depends on the processor, and an assistant with a long context gets slow. For fast answers, the model at the provider (API key or credits) remains the path. The local model suits privacy or testing, on a plan with memory to spare for the chosen model: OpenClaw's documentation says memory depends on the model, the context, the program that runs the model and what else is on the server.",
+          "On the managed plan, Hostinger's help center says Ollama can run, but does not recommend it."
         ]
       },
       {
@@ -134432,7 +134512,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Bester VPS für OpenClaw ohne offiziellen RAM-Mindestwert: der KVM-Tarif je Szenario, mit Cloud- oder lokalem Modell.",
     "publishedAt": "21. Oktober 2026",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/hostinger/melhor-vps-para-openclaw-capa-de-v2.webp",
@@ -134548,6 +134628,22 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "SONAR20: 20 % im ersten Zeitraum eines berechtigten Neukaufs, auch mit bestehendem Konto. Domainregistrierung und Verlängerung sind ausgeschlossen; Tarif im Warenkorb prüfen. Die Schritte stehen unter [So nutzen Sie den Gutschein SONAR20](/de/reviews/hostinger-gutschein-empfehlungscode), die Aktionsdetails unter [Hostinger Black Friday](/de/reviews/hostinger-black-friday-angebote)."
+        ]
+      },
+      {
+        "heading": "Ollama auf dem VPS, ohne Grafikkarte",
+        "paragraphs": [
+          "Ollama ist das Programm, das das KI-Modell auf dem Server selbst ausführt, und der VPS-Warenkorb von Hostinger bietet eine fertige Vorlage mit ihm. Die KVM-Tarife haben keine Grafikkarte (GPU): Das Modell läuft auf Prozessor und Speicher des Servers, und der Befehl `ollama ps` zeigt das als „100% CPU“. OpenClaw und Hermes Agent nutzen dieses lokale Modell so:"
+        ],
+        "bullets": [
+          "**Speicher:** Die Dokumentation von Ollama sagt, dass ein größerer Kontext mehr Speicher braucht und gleichzeitige Anfragen ihren Kontext addieren. Eine Tabelle mit Speicher pro Modellgröße gibt sie nicht.",
+          "**Kontext:** Ohne GPU startet Ollama mit 4.000 Tokens, wenig für einen Assistenten. Die Ollama-Seite zu OpenClaw empfiehlt mit einem lokalen Modell mindestens 64.000 Tokens; für die lokalen Modelle von Ollama setzt OpenClaw eine Obergrenze von 32.768 Tokens Kontext.",
+          "**OpenClaw:** verbindet sich mit Ollama über die native Adresse `http://host:11434`, ohne das `/v1`.",
+          "**Hermes Agent:** kommt als benutzerdefinierter Endpunkt über die OpenAI-kompatible Adresse `http://127.0.0.1:11434/v1`. Die Dokumentation von Hermes warnt, dass ein lokales Modell bei großem Kontext Minuten brauchen kann, bis es zu antworten beginnt."
+        ],
+        "postParagraphs": [
+          "Keine der Dokumentationen misst die Geschwindigkeit ohne GPU, und wir haben nicht getestet. Ohne Grafikkarte hängt jede Antwort vom Prozessor ab, und ein Assistent mit langem Kontext wird langsam. Für schnelle Antworten bleibt das Modell beim Anbieter (API-Schlüssel oder Guthaben) der Weg. Das lokale Modell dient dem Datenschutz oder zum Testen, auf einem Tarif mit reichlich Speicher für das gewählte Modell: Die Dokumentation von OpenClaw sagt, dass der Speicher vom Modell, vom Kontext, vom Programm, das das Modell ausführt, und von allem anderen auf dem Server abhängt.",
+          "Beim verwalteten Tarif sagt das Hilfecenter von Hostinger, dass sich Ollama ausführen lässt, rät aber davon ab."
         ]
       },
       {
@@ -134712,7 +134808,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Meilleur VPS pour OpenClaw sans RAM minimale officielle : le KVM selon le scénario, avec un modèle dans le cloud ou en local.",
     "publishedAt": "21 octobre 2026",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -134829,6 +134925,22 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "SONAR20 : 20 % sur la première période d'un nouvel achat éligible, même avec un compte existant. L'enregistrement de domaine et le renouvellement sont exclus ; vérifiez le forfait au panier. [Voyez comment utiliser le code promo SONAR20](/fr/reviews/code-promo-hostinger-parrainage) et [voyez la campagne](/fr/reviews/black-friday-hostinger-offres)."
+        ]
+      },
+      {
+        "heading": "Ollama sur le VPS, sans carte graphique",
+        "paragraphs": [
+          "Ollama est le programme qui fait tourner le modèle d'IA sur le serveur lui-même, et le panier du VPS de Hostinger propose un modèle prêt avec lui. Les forfaits KVM n'ont pas de carte graphique (GPU) : le modèle tourne sur le processeur et la mémoire du serveur, et la commande `ollama ps` l'affiche comme « 100 % CPU ». OpenClaw et Hermes Agent utilisent ce modèle local ainsi :"
+        ],
+        "bullets": [
+          "**Mémoire :** la documentation d'Ollama dit qu'un contexte plus grand demande plus de mémoire et que des demandes simultanées additionnent leur contexte. Elle ne donne pas de tableau de mémoire par taille de modèle.",
+          "**Contexte :** sans GPU, Ollama démarre avec 4 000 jetons, peu pour un assistant. La page d'Ollama pour OpenClaw recommande au moins 64 000 jetons avec un modèle local ; pour les modèles locaux d'Ollama, OpenClaw utilise un plafond de 32 768 jetons de contexte.",
+          "**OpenClaw :** se relie à Ollama par l'adresse native, `http://host:11434`, sans le `/v1`.",
+          "**Hermes Agent :** entre comme point d'accès personnalisé, par l'adresse compatible avec OpenAI, `http://127.0.0.1:11434/v1`. La documentation de Hermes prévient qu'un modèle local peut mettre des minutes à commencer à répondre quand le contexte est grand."
+        ],
+        "postParagraphs": [
+          "Aucune des documentations ne mesure la vitesse sans GPU, et nous n'avons pas testé. Sans carte graphique, chaque réponse dépend du processeur, et un assistant avec un long contexte devient lent. Pour une réponse rapide, le modèle chez le fournisseur (clé d'API ou crédits) reste la voie. Le modèle local sert à la confidentialité ou aux essais, sur un forfait avec de la mémoire à revendre pour le modèle choisi : la documentation d'OpenClaw dit que la mémoire dépend du modèle, du contexte, du programme qui fait tourner le modèle et de ce qui tourne d'autre sur le serveur.",
+          "Sur le forfait géré, le centre d'aide de Hostinger dit qu'on peut faire tourner Ollama, mais ne le recommande pas."
         ]
       },
       {
@@ -134992,7 +135104,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Mejor VPS para OpenClaw sin RAM mínima oficial: el KVM para cada escenario, con modelo en la nube o local.",
     "publishedAt": "21 de octubre de 2026",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -135109,6 +135221,22 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "SONAR20: 20% en el primer período de una compra nueva elegible, incluso con cuenta existente. Registro de dominio y renovación quedan fuera; revisa el plan en el carrito. [Mira cómo usar el cupón SONAR20](/es/reviews/cupon-hostinger-codigo-de-referido) y [mira la campaña](/es/reviews/black-friday-hostinger-ofertas)."
+        ]
+      },
+      {
+        "heading": "Ollama en el VPS, sin tarjeta gráfica",
+        "paragraphs": [
+          "Ollama es el programa que ejecuta el modelo de IA en el propio servidor, y el carrito del VPS de Hostinger tiene una plantilla lista con él. Los planes KVM no tienen tarjeta gráfica (GPU): el modelo corre en el procesador y la memoria del servidor, y el comando `ollama ps` lo muestra como «100% CPU». OpenClaw y Hermes Agent usan ese modelo local así:"
+        ],
+        "bullets": [
+          "**Memoria:** la documentación de Ollama dice que un contexto mayor pide más memoria y que las peticiones simultáneas suman contexto. No trae una tabla de memoria por tamaño de modelo.",
+          "**Contexto:** sin GPU, Ollama empieza con 4 mil tokens, poco para un asistente. La página de Ollama para OpenClaw recomienda al menos 64 mil tokens con modelo local; para los modelos locales de Ollama, OpenClaw usa un tope de 32.768 tokens de contexto.",
+          "**OpenClaw:** se conecta a Ollama por la dirección nativa, `http://host:11434`, sin el `/v1`.",
+          "**Hermes Agent:** entra como endpoint personalizado, por la dirección compatible con OpenAI, `http://127.0.0.1:11434/v1`. La documentación de Hermes avisa de que un modelo local puede tardar minutos en empezar a responder cuando el contexto es grande."
+        ],
+        "postParagraphs": [
+          "Ninguna de las documentaciones mide la velocidad sin GPU, y nosotros no lo probamos. Sin tarjeta gráfica, cada respuesta depende del procesador, y un asistente con contexto largo se vuelve lento. Para respuestas rápidas, el modelo en el proveedor (clave de API o créditos) sigue siendo el camino. El modelo local sirve para privacidad o para probar, en un plan con memoria de sobra para el modelo elegido: la documentación de OpenClaw dice que la memoria depende del modelo, del contexto, del programa que ejecuta el modelo y de lo que más haya en el servidor.",
+          "En el plan gestionado, el centro de ayuda de Hostinger dice que se puede ejecutar Ollama, pero no lo recomienda."
         ]
       },
       {
@@ -135272,7 +135400,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "O cupom SONAR20 dá 20% OFF nos VPS da Hostinger. Melhor VPS para OpenClaw sem RAM mínima oficial: KVM por cenário, modelo na nuvem ou local.",
     "publishedAt": "21 de outubro de 2026",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/hostinger/melhor-vps-para-openclaw-capa-pt-v2.webp",
@@ -135403,6 +135531,22 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "SONAR20: 20% no primeiro período de compra nova elegível, inclusive com conta existente. Registro de domínio e renovação ficam fora; confira o plano no carrinho. [Veja como usar o cupom SONAR20](/reviews/cupom-hostinger-indicacao) e [veja a campanha](/reviews/black-friday-hostinger)."
+        ]
+      },
+      {
+        "heading": "Ollama no VPS, sem placa de vídeo",
+        "paragraphs": [
+          "O Ollama é o programa que roda o modelo de IA no próprio servidor, e o carrinho do VPS da Hostinger tem um modelo pronto com ele. Os planos KVM não têm placa de vídeo (GPU): o modelo roda no processador e na memória do servidor, e o comando `ollama ps` mostra isso como \"100% CPU\". O OpenClaw e o Hermes Agent usam esse modelo local assim:"
+        ],
+        "bullets": [
+          "**Memória:** a documentação do Ollama diz que um contexto maior pede mais memória e que pedidos ao mesmo tempo somam contexto. Ela não traz uma tabela de memória por tamanho de modelo.",
+          "**Contexto:** sem GPU, o Ollama começa com 4 mil tokens, pouco para um assistente. A página do Ollama para o OpenClaw recomenda pelo menos 64 mil tokens com modelo local; para os modelos locais do Ollama, o OpenClaw usa um teto de 32.768 tokens de contexto.",
+          "**OpenClaw:** liga ao Ollama pelo endereço nativo, `http://host:11434`, sem o `/v1`.",
+          "**Hermes Agent:** entra como endpoint personalizado, pelo endereço compatível com a OpenAI, `http://127.0.0.1:11434/v1`. A documentação do Hermes avisa que um modelo local pode levar minutos para começar a responder quando o contexto é grande."
+        ],
+        "postParagraphs": [
+          "Nenhuma das documentações mede a velocidade sem GPU, e nós não testamos. Sem placa de vídeo, cada resposta depende do processador, e um assistente com contexto longo fica lento. Para resposta rápida, o modelo no provedor (chave de API ou créditos) segue como o caminho. O modelo local serve para privacidade ou para testar, num plano com memória de sobra para o modelo escolhido: a documentação do OpenClaw diz que a memória depende do modelo, do contexto, do programa que roda o modelo e do que mais está no servidor.",
+          "No plano gerenciado, a central da Hostinger diz que dá para rodar o Ollama, mas não recomenda."
         ]
       },
       {
@@ -135568,7 +135712,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Miglior VPS per OpenClaw senza RAM minima ufficiale: il KVM per ogni scenario, con modello nel cloud o in locale.",
     "publishedAt": "21 ottobre 2026",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/hostinger/melhor-vps-para-openclaw-capa-it-v2.webp",
@@ -135684,6 +135828,22 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "SONAR20: 20% sul primo periodo di un nuovo acquisto idoneo, anche con account esistente. Registrazione di dominio e rinnovo sono esclusi; controlla il piano nel carrello. [Vedi come usare il coupon SONAR20](/it/reviews/coupon-hostinger-codice-invito) e [vedi la campagna](/it/reviews/black-friday-hostinger-offerte)."
+        ]
+      },
+      {
+        "heading": "Ollama sul VPS, senza scheda video",
+        "paragraphs": [
+          "Ollama è il programma che fa girare il modello di IA sul server stesso, e il carrello del VPS di Hostinger ha un modello pronto con Ollama. I piani KVM non hanno scheda video (GPU): il modello gira sul processore e sulla memoria del server, e il comando `ollama ps` lo mostra come «100% CPU». OpenClaw e Hermes Agent usano questo modello locale così:"
+        ],
+        "bullets": [
+          "**Memoria:** la documentazione di Ollama dice che un contesto più grande richiede più memoria e che le richieste simultanee sommano il contesto. Non offre una tabella di memoria per dimensione del modello.",
+          "**Contesto:** senza GPU, Ollama parte con 4 mila token, pochi per un assistente. La pagina di Ollama per OpenClaw raccomanda almeno 64 mila token con un modello locale; per i modelli locali di Ollama, OpenClaw usa un tetto di 32.768 token di contesto.",
+          "**OpenClaw:** si collega a Ollama con l'indirizzo nativo, `http://host:11434`, senza `/v1`.",
+          "**Hermes Agent:** entra come endpoint personalizzato, con l'indirizzo compatibile con OpenAI, `http://127.0.0.1:11434/v1`. La documentazione di Hermes avvisa che un modello locale può impiegare minuti per iniziare a rispondere quando il contesto è grande."
+        ],
+        "postParagraphs": [
+          "Nessuna delle documentazioni misura la velocità senza GPU, e noi non l'abbiamo testata. Senza scheda video, ogni risposta dipende dal processore, e un assistente con contesto lungo diventa lento. Per risposte rapide, il modello presso il fornitore (chiave API o crediti) resta la strada. Il modello locale serve per la privacy o per provare, su un piano con memoria in abbondanza per il modello scelto: la documentazione di OpenClaw dice che la memoria dipende dal modello, dal contesto, dal programma che fa girare il modello e da cos'altro c'è sul server.",
+          "Sul piano gestito, il centro assistenza di Hostinger dice che si può far girare Ollama, ma non lo raccomanda."
         ]
       },
       {
@@ -168326,7 +168486,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "O cupom SONAR20 dá 20% OFF no Criador com IA da Hostinger. Vale a pena ou WordPress? Quadro por projeto, Wix, Lovable e créditos de IA.",
     "publishedAt": "28 de outubro de 2026",
     "publishedAtISO": "2026-10-28",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/hostinger/hostinger-horizons-vale-a-pena-capa-pt-v2.webp",
@@ -168465,10 +168625,72 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "Criador com IA ou Wix (e Lovable)",
+        "heading": "Criador com IA ou Wix",
         "paragraphs": [
-          "O Wix é o construtor de arrastar e soltar tradicional, com hospedagem própria. Ele tem plano grátis num endereço da Wix, e domínio próprio pede plano pago. Se você quer um editor visual puro, o Wix cumpre. Se o que pesa é poder levar o projeto embora depois, compare pelo que cada página garante: a do Criador com IA diz que o código pode ser exportado, e o WordPress é software livre e vai para qualquer hospedagem.",
-          "O Lovable é outra ferramenta de vibe coding, a mesma ideia do modo com IA do Criador: você descreve, a IA programa. A diferença está no pacote. O Lovable cobra por créditos, por mensagem, e tem plano grátis com poucos créditos por dia; é a ferramenta de criar, e domínio e e-mail você resolve à parte. Na Hostinger, hospedagem, domínio e e-mail vêm no mesmo plano, e o modo sem IA não gasta crédito. Para quem já programa e quer só a IA, o Lovable é comparável; para quem quer tudo num lugar só, a Hostinger."
+          "O Wix é o construtor de arrastar e soltar tradicional, com hospedagem própria. Ele tem plano grátis num endereço da Wix, e domínio próprio pede plano pago. Se você quer um editor visual puro, o Wix cumpre. Se o que pesa é poder levar o projeto embora depois, compare pelo que cada página garante: a do Criador com IA diz que o código pode ser exportado, e o WordPress é software livre e vai para qualquer hospedagem."
+        ]
+      },
+      {
+        "heading": "Criador com IA, Lovable, Bolt ou Replit",
+        "paragraphs": [
+          "Lovable, Bolt e Replit são ferramentas de vibe coding, como o modo com IA do Criador: você descreve o app, e a IA escreve o código. A diferença está no que vem no pacote e em como cada uma cobra o uso da IA. Pelas páginas de preço oficiais, lidas no fim de novembro de 2026:"
+        ],
+        "comparisonTable": {
+          "headers": [
+            "",
+            "Criador com IA (Hostinger)",
+            "Lovable",
+            "Bolt",
+            "Replit"
+          ],
+          "rows": [
+            [
+              "Plano pago de entrada",
+              "Premium: R$ 9,99/mês, em plano de 48 meses pago de uma vez",
+              "Pro: R$ 129/mês",
+              "Pro: US$ 25/mês",
+              "Core: US$ 20/mês (US$ 18 no plano anual)"
+            ],
+            [
+              "Como a IA é cobrada",
+              "Créditos de presente, uma vez só: 250 no Premium",
+              "100 créditos por mês, mais 5 por dia",
+              "10 milhões de tokens por mês",
+              "US$ 20 em créditos por mês, que pagam a IA, a publicação e o banco de dados"
+            ],
+            [
+              "Plano grátis",
+              "Não aparece na página",
+              "Sim: 5 créditos por dia, até 30 por mês",
+              "Sim: 1 milhão de tokens por mês, até 300 mil por dia",
+              "Starter fechado a novos cadastros; Core com teste de 3 dias para novos usuários elegíveis"
+            ],
+            [
+              "Domínio próprio",
+              "Grátis por 1 ano",
+              "No Pro",
+              "No Pro",
+              "Não aparece na página de preços"
+            ],
+            [
+              "E-mail",
+              "2 contas por site no Premium, grátis por 1 ano",
+              "Não aparece na página de preços",
+              "Não aparece na página de preços",
+              "Não aparece na página de preços"
+            ],
+            [
+              "Código",
+              "Editor e exportação incluídos",
+              "A página diz que o código é seu",
+              "Não aparece na página de preços",
+              "Não aparece na página de preços"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "A forma de cobrar muda a escolha. O Criador com IA cobra hospedagem, domínio e e-mail adiantados e traz um saldo de créditos de IA que a página chama de presente único, sem dizer quanto custa a recarga. Lovable, Bolt e Replit cobram por mês e renovam a cota de IA todo mês, em real no Lovable e em dólar no Bolt e no Replit, que avisa que o imposto depende do país.",
+          "Quem vai pedir mudanças à IA toda semana gasta a cota das ferramentas mensais com proveito. Quem quer publicar um site, ajustar pouco depois e ter domínio e e-mail no mesmo lugar paga menos na Hostinger. Para quem já programa e quer só a IA, Lovable, Bolt e Replit se comparam entre si, pelo jeito de cobrar que combina com o seu uso."
         ]
       },
       {
@@ -168632,7 +168854,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "Hostinger Horizons is now the AI Builder. Is it worth it, or should you use WordPress? A table by project type, a comparison with Wix and Lovable, and AI credits.",
     "publishedAt": "October 28, 2026",
     "publishedAtISO": "2026-10-28",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -168772,10 +168994,72 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "AI Builder or Wix (and Lovable)",
+        "heading": "AI Builder or Wix",
         "paragraphs": [
-          "Wix is the traditional drag-and-drop builder, with its own hosting. It has a free plan on a Wix address, and a custom domain needs a paid plan. If you want a pure visual editor, Wix does the job. If what matters is being able to take the project away later, compare by what each page guarantees: the AI Builder's page says the code can be exported, and WordPress is free software that moves to any host.",
-          "Lovable is another vibe-coding tool, the same idea as the AI Builder's AI mode: you describe, the AI codes. The difference is in the package. Lovable charges by credits, per message, and has a free plan with a few credits a day; it is the tool for building, and you sort out domain and email separately. At Hostinger, hosting, domain and email come in the same plan, and the mode without AI uses no credits. For someone who already codes and wants only the AI, Lovable is comparable; for someone who wants everything in one place, Hostinger."
+          "Wix is the traditional drag-and-drop builder, with its own hosting. It has a free plan on a Wix address, and a custom domain needs a paid plan. If you want a pure visual editor, Wix does the job. If what matters is being able to take the project away later, compare by what each page guarantees: the AI Builder's page says the code can be exported, and WordPress is free software that moves to any host."
+        ]
+      },
+      {
+        "heading": "AI Builder, Lovable, Bolt or Replit",
+        "paragraphs": [
+          "Lovable, Bolt and Replit are vibe-coding tools, like the AI Builder's AI mode: you describe the app, and the AI writes the code. The difference is in what comes in the package and how each one charges for AI use. From the official pricing pages, read at the end of November 2026:"
+        ],
+        "comparisonTable": {
+          "headers": [
+            "",
+            "AI Builder (Hostinger)",
+            "Lovable",
+            "Bolt",
+            "Replit"
+          ],
+          "rows": [
+            [
+              "Entry paid plan",
+              "Premium: $1.99/mo, on a 48-month plan paid upfront",
+              "Pro: from 100 credits a month; price in your region's currency on Lovable's page",
+              "Pro: $25/mo",
+              "Core: $20/mo ($18 on the annual plan)"
+            ],
+            [
+              "How AI is charged",
+              "Gift credits, one time only: 250 on Premium",
+              "100 credits a month, plus 5 a day",
+              "10 million tokens a month",
+              "$20 in credits a month, which pay for the AI, publishing and the database"
+            ],
+            [
+              "Free plan",
+              "Not on the page",
+              "Yes: 5 credits a day, up to 30 a month",
+              "Yes: 1 million tokens a month, up to 300 thousand a day",
+              "Starter closed to new sign-ups; Core with a 3-day trial for eligible new users"
+            ],
+            [
+              "Custom domain",
+              "Free for 1 year",
+              "On Pro",
+              "On Pro",
+              "Not on the pricing page"
+            ],
+            [
+              "Email",
+              "2 mailboxes per site on Premium, free for 1 year",
+              "Not on the pricing page",
+              "Not on the pricing page",
+              "Not on the pricing page"
+            ],
+            [
+              "Code",
+              "Editor and export included",
+              "The page says the code is yours",
+              "Not on the pricing page",
+              "Not on the pricing page"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "How each one charges changes the choice. The AI Builder charges hosting, domain and email upfront and brings a balance of AI credits that the page calls a one-time gift, without saying what a top-up costs. Lovable, Bolt and Replit charge monthly and renew the AI allowance every month, in your local currency on Lovable and in dollars on Bolt and Replit, which warns that tax depends on the country.",
+          "Anyone who will ask the AI for changes every week uses the monthly tools' allowance well. Anyone who wants to publish a site, tweak it little afterwards and keep domain and email in one place pays less at Hostinger. For someone who already codes and wants only the AI, Lovable, Bolt and Replit compare among themselves, by the way of charging that fits your use."
         ]
       },
       {
@@ -168891,7 +169175,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "Hostinger Horizons ahora es el creador con IA. ¿Vale la pena o WordPress? Cuadro por tipo de proyecto, comparación con Wix y Lovable y créditos de IA.",
     "publishedAt": "28 de octubre de 2026",
     "publishedAtISO": "2026-10-28",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -169031,10 +169315,72 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "Creador con IA o Wix (y Lovable)",
+        "heading": "Creador con IA o Wix",
         "paragraphs": [
-          "Wix es el constructor tradicional de arrastrar y soltar, con hosting propio. Tiene plan gratis en una dirección de Wix, y un dominio propio pide plan de pago. Si quieres un editor visual puro, Wix cumple. Si lo que pesa es poder llevarte el proyecto después, compara por lo que garantiza cada página: la del creador con IA dice que el código se puede exportar, y WordPress es software libre y se va a cualquier hosting.",
-          "Lovable es otra herramienta de vibe coding, la misma idea que el modo con IA del creador: describes, la IA programa. La diferencia está en el paquete. Lovable cobra por créditos, por mensaje, y tiene plan gratis con pocos créditos al día; es la herramienta para crear, y el dominio y el correo los resuelves aparte. En Hostinger, hosting, dominio y correo vienen en el mismo plan, y el modo sin IA no gasta créditos. Para quien ya programa y solo quiere la IA, Lovable es comparable; para quien lo quiere todo en un solo sitio, Hostinger."
+          "Wix es el constructor tradicional de arrastrar y soltar, con hosting propio. Tiene plan gratis en una dirección de Wix, y un dominio propio pide plan de pago. Si quieres un editor visual puro, Wix cumple. Si lo que pesa es poder llevarte el proyecto después, compara por lo que garantiza cada página: la del creador con IA dice que el código se puede exportar, y WordPress es software libre y se va a cualquier hosting."
+        ]
+      },
+      {
+        "heading": "Creador con IA, Lovable, Bolt o Replit",
+        "paragraphs": [
+          "Lovable, Bolt y Replit son herramientas de vibe coding, como el modo con IA del creador: describes la app y la IA escribe el código. La diferencia está en lo que viene en el paquete y en cómo cada una cobra el uso de la IA. Según las páginas de precios oficiales, leídas a finales de noviembre de 2026:"
+        ],
+        "comparisonTable": {
+          "headers": [
+            "",
+            "Creador con IA (Hostinger)",
+            "Lovable",
+            "Bolt",
+            "Replit"
+          ],
+          "rows": [
+            [
+              "Plan de pago de entrada",
+              "Premium: 1,99 US$/mes, en plan de 48 meses pagado de una vez",
+              "Pro: desde 100 créditos al mes; precio en la moneda de tu región en la página de Lovable",
+              "Pro: 25 US$/mes",
+              "Core: 20 US$/mes (18 US$ en el plan anual)"
+            ],
+            [
+              "Cómo se cobra la IA",
+              "Créditos de regalo, una sola vez: 250 en el Premium",
+              "100 créditos al mes, más 5 al día",
+              "10 millones de tokens al mes",
+              "20 US$ en créditos al mes, que pagan la IA, la publicación y la base de datos"
+            ],
+            [
+              "Plan gratis",
+              "No aparece en la página",
+              "Sí: 5 créditos al día, hasta 30 al mes",
+              "Sí: 1 millón de tokens al mes, hasta 300 mil al día",
+              "Starter cerrado a nuevos registros; Core con prueba de 3 días para usuarios nuevos elegibles"
+            ],
+            [
+              "Dominio propio",
+              "Gratis por 1 año",
+              "En el Pro",
+              "En el Pro",
+              "No aparece en la página de precios"
+            ],
+            [
+              "Correo",
+              "2 cuentas por sitio en el Premium, gratis por 1 año",
+              "No aparece en la página de precios",
+              "No aparece en la página de precios",
+              "No aparece en la página de precios"
+            ],
+            [
+              "Código",
+              "Editor y exportación incluidos",
+              "La página dice que el código es tuyo",
+              "No aparece en la página de precios",
+              "No aparece en la página de precios"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "La forma de cobrar cambia la elección. El creador con IA cobra por adelantado hosting, dominio y correo y trae un saldo de créditos de IA que la página llama regalo de una sola vez, sin decir cuánto cuesta la recarga. Lovable, Bolt y Replit cobran por mes y renuevan la cuota de IA cada mes, en la moneda de tu región en Lovable y en dólares en Bolt y Replit, que avisa de que el impuesto depende del país.",
+          "Quien va a pedirle cambios a la IA cada semana aprovecha bien la cuota de las herramientas mensuales. Quien quiere publicar una web, ajustar poco después y tener dominio y correo en el mismo sitio paga menos en Hostinger. Para quien ya programa y solo quiere la IA, Lovable, Bolt y Replit se comparan entre sí, por la forma de cobrar que encaje con tu uso."
         ]
       },
       {
@@ -169150,7 +169496,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "Hostinger Horizons est devenu le créateur IA. Vaut-il le coup, ou WordPress ? Tableau par type de projet, comparaison avec Wix et Lovable, et crédits d'IA.",
     "publishedAt": "28 octobre 2026",
     "publishedAtISO": "2026-10-28",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -169290,10 +169636,72 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "Créateur IA ou Wix (et Lovable)",
+        "heading": "Créateur IA ou Wix",
         "paragraphs": [
-          "Wix est le créateur classique par glisser-déposer, avec son propre hébergement. Il a une offre gratuite sur une adresse Wix, et un domaine personnalisé demande une offre payante. Si vous voulez un pur éditeur visuel, Wix fait l'affaire. Si ce qui compte, c'est de pouvoir emporter le projet ensuite, comparez selon ce que garantit chaque page : celle du créateur IA dit que le code peut être exporté, et WordPress est un logiciel libre qui part vers n'importe quel hébergeur.",
-          "Lovable est un autre outil de vibe coding, la même idée que le mode IA du créateur : vous décrivez, l'IA code. La différence tient au package. Lovable facture en crédits, par message, et a une offre gratuite avec quelques crédits par jour ; c'est l'outil pour créer, et le domaine et l'e-mail se règlent à part. Chez Hostinger, l'hébergement, le domaine et l'e-mail sont dans la même offre, et le mode sans IA ne consomme pas de crédits. Pour qui code déjà et ne veut que l'IA, Lovable est comparable ; pour qui veut tout au même endroit, Hostinger."
+          "Wix est le créateur classique par glisser-déposer, avec son propre hébergement. Il a une offre gratuite sur une adresse Wix, et un domaine personnalisé demande une offre payante. Si vous voulez un pur éditeur visuel, Wix fait l'affaire. Si ce qui compte, c'est de pouvoir emporter le projet ensuite, comparez selon ce que garantit chaque page : celle du créateur IA dit que le code peut être exporté, et WordPress est un logiciel libre qui part vers n'importe quel hébergeur."
+        ]
+      },
+      {
+        "heading": "Créateur IA, Lovable, Bolt ou Replit",
+        "paragraphs": [
+          "Lovable, Bolt et Replit sont des outils de vibe coding, comme le mode IA du créateur : vous décrivez l'appli, et l'IA écrit le code. La différence tient à ce que contient le package et à la façon dont chacun facture l'usage de l'IA. D'après les pages de prix officielles, lues fin novembre 2026 :"
+        ],
+        "comparisonTable": {
+          "headers": [
+            "",
+            "Créateur IA (Hostinger)",
+            "Lovable",
+            "Bolt",
+            "Replit"
+          ],
+          "rows": [
+            [
+              "Offre payante d'entrée",
+              "Premium : 1,99 US$/mois, sur une offre de 48 mois payée d'un coup",
+              "Pro : à partir de 100 crédits par mois ; prix dans la devise de votre région sur la page de Lovable",
+              "Pro : 25 US$/mois",
+              "Core : 20 US$/mois (18 US$ en formule annuelle)"
+            ],
+            [
+              "Comment l'IA est facturée",
+              "Crédits offerts, une seule fois : 250 dans le Premium",
+              "100 crédits par mois, plus 5 par jour",
+              "10 millions de jetons par mois",
+              "20 US$ de crédits par mois, qui paient l'IA, la publication et la base de données"
+            ],
+            [
+              "Offre gratuite",
+              "Absente de la page",
+              "Oui : 5 crédits par jour, jusqu'à 30 par mois",
+              "Oui : 1 million de jetons par mois, jusqu'à 300 000 par jour",
+              "Starter fermé aux nouvelles inscriptions ; Core avec un essai de 3 jours pour les nouveaux utilisateurs éligibles"
+            ],
+            [
+              "Domaine personnalisé",
+              "Gratuit pendant 1 an",
+              "Dans le Pro",
+              "Dans le Pro",
+              "Non indiqué sur la page de prix"
+            ],
+            [
+              "E-mail",
+              "2 comptes par site dans le Premium, gratuits pendant 1 an",
+              "Non indiqué sur la page de prix",
+              "Non indiqué sur la page de prix",
+              "Non indiqué sur la page de prix"
+            ],
+            [
+              "Code",
+              "Éditeur et export inclus",
+              "La page dit que le code est à vous",
+              "Non indiqué sur la page de prix",
+              "Non indiqué sur la page de prix"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "La façon de facturer change le choix. Le Créateur IA facture l'hébergement, le domaine et l'e-mail d'avance et apporte un solde de crédits d'IA que la page appelle un cadeau unique, sans dire combien coûte une recharge. Lovable, Bolt et Replit facturent au mois et renouvellent le quota d'IA chaque mois, dans la devise de votre région chez Lovable et en dollars chez Bolt et Replit, ce dernier prévenant que la taxe dépend du pays.",
+          "Qui demandera des changements à l'IA chaque semaine use avec profit le quota des outils mensuels. Qui veut publier un site, peu l'ajuster ensuite et avoir domaine et e-mail au même endroit paie moins chez Hostinger. Pour qui code déjà et ne veut que l'IA, Lovable, Bolt et Replit se comparent entre eux, selon la façon de facturer qui convient à votre usage."
         ]
       },
       {
@@ -169410,7 +169818,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "Hostinger Horizons è diventato l'AI Builder. Conviene o meglio WordPress? Tabella per tipo di progetto, confronto con Wix e Lovable e crediti IA.",
     "publishedAt": "28 ottobre 2026",
     "publishedAtISO": "2026-10-28",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/hostinger/hostinger-horizons-vale-a-pena-capa-it-v2.webp",
@@ -169549,10 +169957,72 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "AI Builder o Wix (e Lovable)",
+        "heading": "AI Builder o Wix",
         "paragraphs": [
-          "Wix è il costruttore tradizionale con trascinamento, con hosting proprio. Ha un piano gratuito su un indirizzo Wix, e un dominio personalizzato richiede un piano a pagamento. Se vuoi un editor visuale puro, Wix fa il suo lavoro. Se conta poter portare via il progetto in seguito, confronta in base a ciò che garantisce ogni pagina: quella dell'AI Builder dice che il codice si può esportare, e WordPress è software libero e va su qualsiasi hosting.",
-          "Lovable è un altro strumento di vibe coding, la stessa idea della modalità IA dell'AI Builder: descrivi, l'IA programma. La differenza sta nel pacchetto. Lovable fa pagare a crediti, per messaggio, e ha un piano gratuito con pochi crediti al giorno; è lo strumento per creare, e dominio ed e-mail li risolvi a parte. Su Hostinger, hosting, dominio ed e-mail sono nello stesso piano, e la modalità senza IA non consuma crediti. Per chi programma già e vuole solo l'IA, Lovable è paragonabile; per chi vuole tutto in un posto solo, Hostinger."
+          "Wix è il costruttore tradizionale con trascinamento, con hosting proprio. Ha un piano gratuito su un indirizzo Wix, e un dominio personalizzato richiede un piano a pagamento. Se vuoi un editor visuale puro, Wix fa il suo lavoro. Se conta poter portare via il progetto in seguito, confronta in base a ciò che garantisce ogni pagina: quella dell'AI Builder dice che il codice si può esportare, e WordPress è software libero e va su qualsiasi hosting."
+        ]
+      },
+      {
+        "heading": "AI Builder, Lovable, Bolt o Replit",
+        "paragraphs": [
+          "Lovable, Bolt e Replit sono strumenti di vibe coding, come la modalità IA dell'AI Builder: descrivi l'app e l'IA scrive il codice. La differenza sta in cosa c'è nel pacchetto e in come ognuno fa pagare l'uso dell'IA. Dalle pagine dei prezzi ufficiali, lette a fine novembre 2026:"
+        ],
+        "comparisonTable": {
+          "headers": [
+            "",
+            "AI Builder (Hostinger)",
+            "Lovable",
+            "Bolt",
+            "Replit"
+          ],
+          "rows": [
+            [
+              "Piano a pagamento d'ingresso",
+              "Premium: $1,99/mese, in un piano di 48 mesi pagato in una volta",
+              "Pro: a partire da 100 crediti al mese; prezzo nella valuta della tua regione sulla pagina di Lovable",
+              "Pro: $25/mese",
+              "Core: $20/mese ($18 nel piano annuale)"
+            ],
+            [
+              "Come si paga l'IA",
+              "Crediti in regalo, una volta sola: 250 nel Premium",
+              "100 crediti al mese, più 5 al giorno",
+              "10 milioni di token al mese",
+              "$20 di crediti al mese, che pagano l'IA, la pubblicazione e il database"
+            ],
+            [
+              "Piano gratuito",
+              "Non compare nella pagina",
+              "Sì: 5 crediti al giorno, fino a 30 al mese",
+              "Sì: 1 milione di token al mese, fino a 300 mila al giorno",
+              "Starter chiuso a nuove iscrizioni; Core con prova di 3 giorni per i nuovi utenti idonei"
+            ],
+            [
+              "Dominio personalizzato",
+              "Gratis per 1 anno",
+              "Nel Pro",
+              "Nel Pro",
+              "Non compare nella pagina dei prezzi"
+            ],
+            [
+              "E-mail",
+              "2 account per sito nel Premium, gratis per 1 anno",
+              "Non compare nella pagina dei prezzi",
+              "Non compare nella pagina dei prezzi",
+              "Non compare nella pagina dei prezzi"
+            ],
+            [
+              "Codice",
+              "Editor ed esportazione inclusi",
+              "La pagina dice che il codice è tuo",
+              "Non compare nella pagina dei prezzi",
+              "Non compare nella pagina dei prezzi"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Il modo di far pagare cambia la scelta. L'AI Builder fa pagare hosting, dominio ed e-mail in anticipo e porta un saldo di crediti IA che la pagina chiama regalo unico, senza dire quanto costa la ricarica. Lovable, Bolt e Replit fanno pagare ogni mese e rinnovano la quota di IA ogni mese: Lovable nella valuta del visitatore, Bolt e Replit in dollari, e Replit avvisa che l'imposta dipende dal paese.",
+          "Chi chiederà modifiche all'IA ogni settimana consuma con profitto la quota degli strumenti mensili. Chi vuole pubblicare un sito, ritoccarlo poco e avere dominio ed e-mail nello stesso posto paga meno su Hostinger. Per chi programma già e vuole solo l'IA, Lovable, Bolt e Replit si confrontano tra loro, in base al modo di pagare che si adatta al tuo uso."
         ]
       },
       {
@@ -169669,7 +170139,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "Hostinger Horizons heißt jetzt KI-Builder. Lohnt er sich, oder lieber WordPress? Tabelle nach Projektart, Vergleich mit Wix und Lovable und KI-Guthaben.",
     "publishedAt": "28. Oktober 2026",
     "publishedAtISO": "2026-10-28",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/hostinger/hostinger-horizons-vale-a-pena-capa-de-v2.webp",
@@ -169808,10 +170278,72 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "KI-Builder oder Wix (und Lovable)",
+        "heading": "KI-Builder oder Wix",
         "paragraphs": [
-          "Wix ist der klassische Drag-and-drop-Baukasten mit eigenem Hosting. Es gibt einen kostenlosen Tarif unter einer Wix-Adresse, und eine eigene Domain erfordert einen kostenpflichtigen Tarif. Wenn Sie einen rein visuellen Editor wollen, erfüllt Wix den Zweck. Wenn es darauf ankommt, das Projekt später mitnehmen zu können, vergleichen Sie danach, was jede Seite zusichert: Die Seite des KI-Builders sagt, dass sich der Code exportieren lässt, und WordPress ist freie Software und zieht zu jedem Hoster um.",
-          "Lovable ist ein weiteres Vibe-Coding-Tool, dieselbe Idee wie der KI-Modus des KI-Builders: Sie beschreiben, die KI programmiert. Der Unterschied liegt im Paket. Lovable rechnet über Guthaben ab, pro Nachricht, und hat einen kostenlosen Tarif mit wenigen Guthaben pro Tag; es ist das Werkzeug zum Erstellen, Domain und E-Mail regeln Sie separat. Bei Hostinger sind Hosting, Domain und E-Mail im selben Tarif, und der Modus ohne KI verbraucht kein Guthaben. Für alle, die schon programmieren und nur die KI wollen, ist Lovable vergleichbar; für alle, die alles an einem Ort wollen, Hostinger."
+          "Wix ist der klassische Drag-and-drop-Baukasten mit eigenem Hosting. Es gibt einen kostenlosen Tarif unter einer Wix-Adresse, und eine eigene Domain erfordert einen kostenpflichtigen Tarif. Wenn Sie einen rein visuellen Editor wollen, erfüllt Wix den Zweck. Wenn es darauf ankommt, das Projekt später mitnehmen zu können, vergleichen Sie danach, was jede Seite zusichert: Die Seite des KI-Builders sagt, dass sich der Code exportieren lässt, und WordPress ist freie Software und zieht zu jedem Hoster um."
+        ]
+      },
+      {
+        "heading": "KI-Builder, Lovable, Bolt oder Replit",
+        "paragraphs": [
+          "Lovable, Bolt und Replit sind Vibe-Coding-Tools, wie der KI-Modus des Builders: Sie beschreiben die App, und die KI schreibt den Code. Der Unterschied liegt darin, was im Paket steckt und wie jedes die KI-Nutzung abrechnet. Nach den offiziellen Preisseiten, abgelesen Ende November 2026:"
+        ],
+        "comparisonTable": {
+          "headers": [
+            "",
+            "KI-Builder (Hostinger)",
+            "Lovable",
+            "Bolt",
+            "Replit"
+          ],
+          "rows": [
+            [
+              "Bezahltarif zum Einstieg",
+              "Premium: 1,99 US$/Monat, im 48-Monats-Tarif in einer Zahlung",
+              "Pro: ab 100 Guthaben pro Monat; Preis in der Währung Ihrer Region auf der Seite von Lovable",
+              "Pro: 25 US$/Monat",
+              "Core: 20 US$/Monat (18 US$ im Jahrestarif)"
+            ],
+            [
+              "Wie die KI abgerechnet wird",
+              "Geschenktes Guthaben, nur einmal: 250 im Premium",
+              "100 Guthaben pro Monat, dazu 5 pro Tag",
+              "10 Millionen Tokens pro Monat",
+              "20 US$ Guthaben pro Monat, das die KI, die Veröffentlichung und die Datenbank bezahlt"
+            ],
+            [
+              "Kostenloser Tarif",
+              "Nicht auf der Seite",
+              "Ja: 5 Guthaben pro Tag, bis zu 30 pro Monat",
+              "Ja: 1 Million Tokens pro Monat, bis zu 300.000 pro Tag",
+              "Starter für Neuanmeldungen geschlossen; Core mit 3 Tagen Test für berechtigte neue Nutzer"
+            ],
+            [
+              "Eigene Domain",
+              "Gratis für 1 Jahr",
+              "Im Pro",
+              "Im Pro",
+              "Nicht auf der Preisseite angegeben"
+            ],
+            [
+              "E-Mail",
+              "2 Konten pro Website im Premium, gratis für 1 Jahr",
+              "Nicht auf der Preisseite angegeben",
+              "Nicht auf der Preisseite angegeben",
+              "Nicht auf der Preisseite angegeben"
+            ],
+            [
+              "Code",
+              "Editor und Export inbegriffen",
+              "Die Seite sagt, der Code gehört Ihnen",
+              "Nicht auf der Preisseite angegeben",
+              "Nicht auf der Preisseite angegeben"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Die Art der Abrechnung ändert die Wahl. Der KI-Builder berechnet Hosting, Domain und E-Mail im Voraus und bringt ein Guthaben an KI mit, das die Seite ein einmaliges Geschenk nennt, ohne zu sagen, was eine Aufladung kostet. Lovable, Bolt und Replit rechnen monatlich ab und erneuern das KI-Kontingent jeden Monat, in der Währung Ihrer Region bei Lovable und in Dollar bei Bolt und Replit, das darauf hinweist, dass die Steuer vom Land abhängt.",
+          "Wer die KI jede Woche um Änderungen bittet, nutzt das Kontingent der Monatstools sinnvoll aus. Wer eine Website veröffentlichen, danach wenig anpassen und Domain und E-Mail an einem Ort haben will, zahlt bei Hostinger weniger. Für alle, die schon programmieren und nur die KI wollen, vergleichen sich Lovable, Bolt und Replit untereinander, nach der Abrechnungsart, die zu Ihrer Nutzung passt."
         ]
       },
       {
@@ -169928,7 +170460,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "Hostinger Horizons は AI Builder になりました。使う価値はある？それとも WordPress？ プロジェクト別の早見表、Wix・Lovable との比較、AI クレジットまで。",
     "publishedAt": "2026年10月28日",
     "publishedAtISO": "2026-10-28",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/hostinger/hostinger-horizons-vale-a-pena-capa-ja-v2.webp",
@@ -170067,10 +170599,72 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "AI Builder と Wix（と Lovable）",
+        "heading": "AI Builder と Wix",
         "paragraphs": [
-          "Wix は昔ながらのドラッグ＆ドロップ型ビルダーで、自前のホスティングを持っています。無料プランは Wix のアドレスで公開され、独自ドメインには有料プランが必要です。純粋なビジュアルエディタがほしいなら、Wix で十分です。あとでプロジェクトを持ち出せるかが重要なら、各ページが保証していることで比べてください。AI Builder のページはコードをエクスポートできるとしており、WordPress はオープンソースでどのホスティングにも移せます。",
-          "Lovable も、AI に説明してプログラミングしてもらう「バイブコーディング」のツールで、AI Builder の AI を使うモードと同じ発想です。違いはパッケージにあります。Lovable はメッセージごとのクレジット制で、無料プランでは 1 日に使えるクレジットが少なく、作るためのツールなので、ドメインとメールは別に用意します。Hostinger はホスティング、ドメイン、メールが同じプランに含まれ、AI なしのモードならクレジットを使いません。すでにプログラミングができて AI だけがほしい人には Lovable も比較対象になります。すべてを一か所にまとめたい人には Hostinger です。"
+          "Wix は昔ながらのドラッグ＆ドロップ型ビルダーで、自前のホスティングを持っています。無料プランは Wix のアドレスで公開され、独自ドメインには有料プランが必要です。純粋なビジュアルエディタがほしいなら、Wix で十分です。あとでプロジェクトを持ち出せるかが重要なら、各ページが保証していることで比べてください。AI Builder のページはコードをエクスポートできるとしており、WordPress はオープンソースでどのホスティングにも移せます。"
+        ]
+      },
+      {
+        "heading": "AI Builder、Lovable、Bolt、Replit",
+        "paragraphs": [
+          "Lovable、Bolt、Replit は、AI Builder の AI を使うモードと同じく「バイブコーディング」のツールです。アプリを説明すると、AI がコードを書きます。違いは、パッケージに何が含まれるかと、AI の利用をどう課金するかです。2026年11月末に読んだ公式の料金ページによると："
+        ],
+        "comparisonTable": {
+          "headers": [
+            "",
+            "AI Builder（Hostinger）",
+            "Lovable",
+            "Bolt",
+            "Replit"
+          ],
+          "rows": [
+            [
+              "有料の入門プラン",
+              "Premium：US$1.99/月、48か月プランの一括払い",
+              "Pro：月100クレジットから。価格は Lovable のページに地域の通貨で表示",
+              "Pro：US$25/月",
+              "Core：US$20/月（年払いは US$18）"
+            ],
+            [
+              "AI の課金方法",
+              "1回だけのギフトクレジット：Premium は250",
+              "月100クレジットに加え、1日5クレジット",
+              "月1,000万トークン",
+              "月 US$20 ぶんのクレジット。AI、公開、データベースの費用に充てられる"
+            ],
+            [
+              "無料プラン",
+              "ページには載っていない",
+              "あり：1日5クレジット、月30まで",
+              "あり：月100万トークン、1日30万まで",
+              "Starter は新規受付を終了。Core は対象の新規ユーザーに3日間の無料トライアル"
+            ],
+            [
+              "独自ドメイン",
+              "1年間無料",
+              "Pro に含まれる",
+              "Pro に含まれる",
+              "料金ページには載っていない"
+            ],
+            [
+              "メール",
+              "Premium はサイトごとに2アカウント、1年間無料",
+              "料金ページには載っていない",
+              "料金ページには載っていない",
+              "料金ページには載っていない"
+            ],
+            [
+              "コード",
+              "エディタとエクスポートを含む",
+              "ページはコードが自分のものだと明記",
+              "料金ページには載っていない",
+              "料金ページには載っていない"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "課金の仕方が選択を変えます。AI Builder はホスティング、ドメイン、メールを前払いで取り、ページが「1回だけのギフト」と呼ぶ AI クレジットの残高が付きますが、追加チャージの料金は書かれていません。Lovable、Bolt、Replit は月払いで、AI の枠を毎月更新します。Lovable は訪問者の地域の通貨で価格を表示し、Bolt と Replit はドル建てで、Replit は税が所在地によると断っています。",
+          "毎週のように AI に変更を頼む人は、月払いのツールの枠を有効に使えます。サイトを公開して、あとは少し直す程度で、ドメインとメールも同じ場所に置きたい人は、Hostinger のほうが安く済みます。すでにプログラミングができて AI だけが欲しい人は、Lovable、Bolt、Replit を互いに比べ、自分の使い方に合う課金方式を選んでください。"
         ]
       },
       {
@@ -170186,7 +170780,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "Hostinger Horizons는 AI Builder가 되었습니다. 쓸 만한가, 아니면 WordPress인가? 프로젝트 유형별 표, Wix·Lovable과의 비교, AI 크레딧까지 다룹니다.",
     "publishedAt": "2026년 10월 28일",
     "publishedAtISO": "2026-10-28",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/hostinger/hostinger-horizons-vale-a-pena-capa-ko-v2.webp",
@@ -170325,10 +170919,72 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "AI Builder인가, Wix(그리고 Lovable)인가",
+        "heading": "AI Builder인가, Wix인가",
         "paragraphs": [
-          "Wix는 전통적인 드래그 앤 드롭 빌더이고 자체 호스팅이 있습니다. 무료 플랜은 Wix 주소로 제공되며, 자기 도메인을 쓰려면 유료 플랜이 필요합니다. 순수한 비주얼 에디터를 원한다면 Wix로 충분합니다. 나중에 프로젝트를 가져갈 수 있는지가 중요하다면 각 페이지가 보장하는 내용으로 비교하세요. AI Builder 페이지는 코드를 내보낼 수 있다고 밝히고 있고, WordPress는 오픈 소스여서 어떤 호스팅으로도 옮길 수 있습니다.",
-          "Lovable은 또 다른 바이브 코딩 도구로, AI Builder의 AI 모드와 같은 발상입니다. 설명하면 AI가 코딩합니다. 차이는 구성에 있습니다. Lovable은 메시지당 크레딧으로 요금을 받고, 하루에 쓸 수 있는 크레딧이 적은 무료 플랜이 있습니다. 만드는 도구일 뿐이라 도메인과 이메일은 따로 해결해야 합니다. Hostinger는 호스팅, 도메인, 이메일이 같은 플랜에 들어 있고, AI 없는 모드는 크레딧을 쓰지 않습니다. 이미 코딩을 할 줄 알고 AI만 필요한 사람에게는 Lovable도 비교 대상이 되고, 모든 것을 한곳에 두고 싶은 사람에게는 Hostinger입니다."
+          "Wix는 전통적인 드래그 앤 드롭 빌더이고 자체 호스팅이 있습니다. 무료 플랜은 Wix 주소로 제공되며, 자기 도메인을 쓰려면 유료 플랜이 필요합니다. 순수한 비주얼 에디터를 원한다면 Wix로 충분합니다. 나중에 프로젝트를 가져갈 수 있는지가 중요하다면 각 페이지가 보장하는 내용으로 비교하세요. AI Builder 페이지는 코드를 내보낼 수 있다고 밝히고 있고, WordPress는 오픈 소스여서 어떤 호스팅으로도 옮길 수 있습니다."
+        ]
+      },
+      {
+        "heading": "AI Builder인가, Lovable, Bolt, Replit인가",
+        "paragraphs": [
+          "Lovable, Bolt, Replit은 AI Builder의 AI 모드와 같은 바이브 코딩 도구입니다. 앱을 설명하면 AI가 코드를 씁니다. 차이는 패키지에 무엇이 들어 있는지, 그리고 AI 사용량을 어떻게 과금하는지에 있습니다. 2026년 11월 말에 읽은 공식 가격 페이지 기준입니다:"
+        ],
+        "comparisonTable": {
+          "headers": [
+            "",
+            "AI Builder(Hostinger)",
+            "Lovable",
+            "Bolt",
+            "Replit"
+          ],
+          "rows": [
+            [
+              "유료 입문 플랜",
+              "Premium: US$1.99/월, 48개월 플랜 일시불",
+              "Pro: 월 100크레딧부터. 가격은 Lovable 페이지에 지역 통화로 표시",
+              "Pro: US$25/월",
+              "Core: US$20/월(연간 결제는 US$18)"
+            ],
+            [
+              "AI 과금 방식",
+              "한 번만 주는 선물 크레딧: Premium은 250",
+              "월 100크레딧에 더해 하루 5크레딧",
+              "월 1,000만 토큰",
+              "월 US$20어치 크레딧으로 AI, 배포, 데이터베이스 비용을 냄"
+            ],
+            [
+              "무료 플랜",
+              "페이지에 나와 있지 않음",
+              "있음: 하루 5크레딧, 월 최대 30",
+              "있음: 월 100만 토큰, 하루 최대 30만",
+              "Starter는 신규 가입 마감. Core는 자격이 되는 신규 사용자에게 3일 무료 체험"
+            ],
+            [
+              "자기 도메인",
+              "1년 무료",
+              "Pro에 포함",
+              "Pro에 포함",
+              "가격 페이지에 나와 있지 않음"
+            ],
+            [
+              "이메일",
+              "Premium은 사이트당 2개 계정, 1년 무료",
+              "가격 페이지에 나와 있지 않음",
+              "가격 페이지에 나와 있지 않음",
+              "가격 페이지에 나와 있지 않음"
+            ],
+            [
+              "코드",
+              "에디터와 내보내기 포함",
+              "페이지에 코드는 내 것이라고 명시",
+              "가격 페이지에 나와 있지 않음",
+              "가격 페이지에 나와 있지 않음"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "과금 방식이 선택을 바꿉니다. AI Builder는 호스팅, 도메인, 이메일을 선불로 받고 페이지가 \"한 번만 주는 선물\"이라고 부르는 AI 크레딧 잔액이 붙지만, 충전 가격은 나와 있지 않습니다. Lovable, Bolt, Replit은 월 단위로 받고 AI 한도를 매달 갱신합니다. Lovable은 방문자 지역의 통화로 가격을 보여 주고, Bolt와 Replit은 달러 기준이며 Replit은 세금이 소재지에 따라 달라진다고 밝힙니다.",
+          "매주 AI에게 수정을 요청하는 사람은 월 단위 도구의 한도를 알차게 씁니다. 사이트를 공개하고 이후에는 조금만 손보며 도메인과 이메일도 한곳에 두고 싶은 사람은 호스팅어에서 덜 냅니다. 이미 코딩을 할 줄 알고 AI만 필요한 사람은 Lovable, Bolt, Replit을 서로 비교하고, 자신의 사용 방식에 맞는 과금 방식을 고르세요."
         ]
       },
       {
@@ -170445,7 +171101,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "Hostinger Horizons 已变成 AI Builder。值得用，还是选 WordPress？按项目类型整理的对照表，与 Wix、Lovable 的比较，以及 AI 额度。",
     "publishedAt": "2026年10月28日",
     "publishedAtISO": "2026-10-28",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/hostinger/hostinger-horizons-vale-a-pena-capa-zh-hans-v2.webp",
@@ -170584,10 +171240,72 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "AI Builder 还是 Wix（以及 Lovable）",
+        "heading": "AI Builder 还是 Wix",
         "paragraphs": [
-          "Wix 是传统的拖放式建站工具，有自己的托管。它有免费套餐，用的是 Wix 的网址，绑定自己的域名需要付费套餐。如果你只要纯粹的可视化编辑器，Wix 就够了。如果你在意之后能不能把项目带走，就按各页面的保证来比：AI Builder 的页面说代码可以导出，WordPress 是开源软件，可以搬到任何主机。",
-          "Lovable 是另一种“氛围编程”（vibe coding）工具，思路和 AI Builder 的 AI 模式一样：你描述，AI 来写代码。差别在于整体方案。Lovable 按额度、按消息收费，有每天额度很少的免费套餐；它只是做东西的工具，域名和邮箱要另外解决。在 Hostinger，托管、域名和邮箱在同一个套餐里，无 AI 模式不消耗额度。对已经会编程、只想要 AI 的人，Lovable 可以比较；想把所有东西放在一处的人，选 Hostinger。"
+          "Wix 是传统的拖放式建站工具，有自己的托管。它有免费套餐，用的是 Wix 的网址，绑定自己的域名需要付费套餐。如果你只要纯粹的可视化编辑器，Wix 就够了。如果你在意之后能不能把项目带走，就按各页面的保证来比：AI Builder 的页面说代码可以导出，WordPress 是开源软件，可以搬到任何主机。"
+        ]
+      },
+      {
+        "heading": "AI Builder、Lovable、Bolt 还是 Replit",
+        "paragraphs": [
+          "Lovable、Bolt 和 Replit 都是“氛围编程”（vibe coding）工具，和 AI Builder 的 AI 模式一样：你描述应用，AI 来写程序。差别在于套餐里有什么，以及各家怎么为 AI 的使用收费。依官方价格页，于 11 月底读取："
+        ],
+        "comparisonTable": {
+          "headers": [
+            "",
+            "AI Builder（Hostinger）",
+            "Lovable",
+            "Bolt",
+            "Replit"
+          ],
+          "rows": [
+            [
+              "入门付费套餐",
+              "Premium：每月 $1.99，48 个月套餐一次付清",
+              "Pro：每月 100 额度起；价格以你所在地区的货币显示在 Lovable 页面",
+              "Pro：$25/月",
+              "Core：$20/月（年付 $18）"
+            ],
+            [
+              "AI 如何计费",
+              "赠送额度，只有一次：Premium 为 250",
+              "每月 100 额度，另每天 5 额度",
+              "每月 1,000 万 token",
+              "每月 $20 的额度，用来支付 AI、发布与数据库"
+            ],
+            [
+              "免费套餐",
+              "页面上没有",
+              "有：每天 5 额度，每月最多 30",
+              "有：每月 100 万 token，每天最多 30 万",
+              "Starter 已不再接受新注册；Core 对符合资格的新用户提供 3 天试用"
+            ],
+            [
+              "自订域名",
+              "第一年免费",
+              "Pro 有",
+              "Pro 有",
+              "价格页没有写"
+            ],
+            [
+              "邮箱",
+              "Premium 每个网站 2 个账户，第一年免费",
+              "价格页没有写",
+              "价格页没有写",
+              "价格页没有写"
+            ],
+            [
+              "代码",
+              "含编辑器与导出",
+              "页面说代码是你的",
+              "价格页没有写",
+              "价格页没有写"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "收费方式会改变选择。AI Builder 预先收取主机、域名和邮箱的费用，并附一笔 AI 额度，页面称它为一次性的赠送，没有说明储值要多少钱。Lovable、Bolt 和 Replit 按月收费，每月重新发放 AI 用量；Lovable 的页面以访客所在地区的货币显示，Bolt 与 Replit 以美元计，Replit 提醒税额依所在国家而定。",
+          "每周都要请 AI 改好几次的人，会把每月工具的用量用得很值。想发布网站、之后少改，并把域名和邮箱放在同一处的人，在 Hostinger 付得比较少。已经会写程序、只想要 AI 的人，Lovable、Bolt 和 Replit 彼此比较，挑收费方式和自己用法合得来的那一个。"
         ]
       },
       {
@@ -170704,7 +171422,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "Hostinger Horizons 已變成 AI Builder。值得用，還是選 WordPress？依專案類型整理的對照表，與 Wix、Lovable 的比較，以及 AI 額度。",
     "publishedAt": "2026年10月28日",
     "publishedAtISO": "2026-10-28",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/hostinger/hostinger-horizons-vale-a-pena-capa-zh-hant-v2.webp",
@@ -170843,10 +171561,72 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "AI Builder 還是 Wix（以及 Lovable）",
+        "heading": "AI Builder 還是 Wix",
         "paragraphs": [
-          "Wix 是傳統的拖曳式建站工具，有自己的主機。它有免費方案，用的是 Wix 的網址，綁定自己的網域需要付費方案。如果你只要純粹的視覺化編輯器，Wix 就夠了。如果你在意之後能不能把專案帶走，就依各頁面的保證來比：AI Builder 的頁面說程式碼可以匯出，WordPress 是開源軟體，可以搬到任何主機。",
-          "Lovable 是另一種「氛圍編程」（vibe coding）工具，想法和 AI Builder 的 AI 模式一樣：你描述，AI 來寫程式。差別在整體方案。Lovable 依額度、按訊息收費，有每天額度很少的免費方案；它只是做東西的工具，網域和電子郵件要另外解決。在 Hostinger，主機、網域和電子郵件在同一個方案裡，無 AI 模式不消耗額度。對已經會寫程式、只想要 AI 的人，Lovable 可以比較；想把所有東西放在一處的人，選 Hostinger。"
+          "Wix 是傳統的拖曳式建站工具，有自己的主機。它有免費方案，用的是 Wix 的網址，綁定自己的網域需要付費方案。如果你只要純粹的視覺化編輯器，Wix 就夠了。如果你在意之後能不能把專案帶走，就依各頁面的保證來比：AI Builder 的頁面說程式碼可以匯出，WordPress 是開源軟體，可以搬到任何主機。"
+        ]
+      },
+      {
+        "heading": "AI Builder、Lovable、Bolt 還是 Replit",
+        "paragraphs": [
+          "Lovable、Bolt 和 Replit 都是「氛圍編程」（vibe coding）工具，和 AI Builder 的 AI 模式一樣：你描述應用，AI 來寫程式。差別在於方案裡有什麼，以及各家怎麼為 AI 的使用收費。依官方價格頁，於 11 月底讀取："
+        ],
+        "comparisonTable": {
+          "headers": [
+            "",
+            "AI Builder（Hostinger）",
+            "Lovable",
+            "Bolt",
+            "Replit"
+          ],
+          "rows": [
+            [
+              "入門付費方案",
+              "Premium：每月 $1.99，48 個月方案一次付清",
+              "Pro：每月 100 額度起；價格以你所在地區的貨幣顯示在 Lovable 頁面",
+              "Pro：$25/月",
+              "Core：$20/月（年付 $18）"
+            ],
+            [
+              "AI 如何計費",
+              "贈送額度，只有一次：Premium 為 250",
+              "每月 100 額度，另每天 5 額度",
+              "每月 1,000 萬 token",
+              "每月 $20 的額度，用來支付 AI、發佈與資料庫"
+            ],
+            [
+              "免費方案",
+              "頁面上沒有",
+              "有：每天 5 額度，每月最多 30",
+              "有：每月 100 萬 token，每天最多 30 萬",
+              "Starter 已不再接受新註冊；Core 對符合資格的新使用者提供 3 天試用"
+            ],
+            [
+              "自訂網域",
+              "第一年免費",
+              "Pro 有",
+              "Pro 有",
+              "價格頁沒有寫"
+            ],
+            [
+              "電子郵件",
+              "Premium 每個網站 2 個帳戶，第一年免費",
+              "價格頁沒有寫",
+              "價格頁沒有寫",
+              "價格頁沒有寫"
+            ],
+            [
+              "程式碼",
+              "含編輯器與匯出",
+              "頁面說程式碼是你的",
+              "價格頁沒有寫",
+              "價格頁沒有寫"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "收費方式會改變選擇。AI Builder 預先收取主機、網域和電子郵件的費用，並附一筆 AI 額度，頁面稱它為一次性的贈送，沒有說明儲值要多少錢。Lovable、Bolt 和 Replit 按月收費，每月重新發放 AI 用量；Lovable 的頁面以訪客所在地區的貨幣顯示，Bolt 與 Replit 以美元計，Replit 提醒稅額依所在國家而定。",
+          "每週都要請 AI 改好幾次的人，會把每月工具的用量用得很值。想發布網站、之後少改，並把網域和電子郵件放在同一處的人，在 Hostinger 付得比較少。已經會寫程式、只想要 AI 的人，Lovable、Bolt 和 Replit 彼此比較，挑收費方式和自己用法合得來的那一個。"
         ]
       },
       {
@@ -316066,7 +316846,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "أصبح Hostinger Horizons اليوم منشئ الذكاء الاصطناعي. هل يستحق الشراء أم تختار WordPress؟ جدول حسب نوع المشروع، ومقارنة مع Wix وLovable، وأرصدة الذكاء الاصطناعي.",
     "publishedAt": "21 نوفمبر 2026",
     "publishedAtISO": "2026-11-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -316206,10 +316986,72 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "منشئ الذكاء الاصطناعي أم Wix (وLovable)",
+        "heading": "منشئ الذكاء الاصطناعي أم Wix",
         "paragraphs": [
-          "Wix هو منشئ السحب والإفلات التقليدي، باستضافته الخاصة. له خطة مجانية على عنوان من Wix، ولنطاق مخصص تحتاج إلى خطة مدفوعة. إن أردت محررًا مرئيًا خالصًا فـ Wix يؤدي الغرض. وإن كان المهم أن تستطيع أخذ المشروع معك لاحقًا، فقارن بما تضمنه كل صفحة: تقول صفحة منشئ الذكاء الاصطناعي إن الشيفرة قابلة للتصدير، وWordPress برنامج حر ينتقل إلى أي استضافة.",
-          "Lovable أداة أخرى للبرمجة بالحدس (vibe coding)، وهي الفكرة نفسها كوضع الذكاء الاصطناعي في المنشئ: تصف فيبرمج الذكاء الاصطناعي. الفرق في الحزمة. تحتسب Lovable الأرصدة لكل رسالة، ولها خطة مجانية بعدد قليل من الأرصدة يوميًا؛ هي أداة للبناء، وتتدبر النطاق والبريد على حدة. أما في Hostinger فتأتي الاستضافة والنطاق والبريد في الخطة نفسها، والوضع دون ذكاء اصطناعي لا يستهلك أرصدة. لمن يبرمج أصلًا ويريد الذكاء الاصطناعي فقط، فـ Lovable قابلة للمقارنة؛ ولمن يريد كل شيء في مكان واحد، فـ Hostinger."
+          "Wix هو منشئ السحب والإفلات التقليدي، باستضافته الخاصة. له خطة مجانية على عنوان من Wix، ولنطاق مخصص تحتاج إلى خطة مدفوعة. إن أردت محررًا مرئيًا خالصًا فـ Wix يؤدي الغرض. وإن كان المهم أن تستطيع أخذ المشروع معك لاحقًا، فقارن بما تضمنه كل صفحة: تقول صفحة منشئ الذكاء الاصطناعي إن الشيفرة قابلة للتصدير، وWordPress برنامج حر ينتقل إلى أي استضافة."
+        ]
+      },
+      {
+        "heading": "منشئ الذكاء الاصطناعي وLovable وBolt وReplit",
+        "paragraphs": [
+          "Lovable وBolt وReplit أدوات برمجة بالحدس (vibe coding)، مثل وضع الذكاء الاصطناعي في المنشئ: تصف التطبيق فيكتب الذكاء الاصطناعي الشيفرة. الفرق في ما تحتويه الحزمة وفي طريقة احتساب استخدام الذكاء الاصطناعي. بحسب صفحات الأسعار الرسمية، قُرئت في نهاية نوفمبر 2026:"
+        ],
+        "comparisonTable": {
+          "headers": [
+            "",
+            "منشئ الذكاء الاصطناعي (Hostinger)",
+            "Lovable",
+            "Bolt",
+            "Replit"
+          ],
+          "rows": [
+            [
+              "خطة الدخول المدفوعة",
+              "Premium: 1.99 دولارًا/شهر، في خطة مدتها 48 شهرًا تُدفع دفعة واحدة",
+              "Pro: ابتداءً من 100 رصيد شهريًا؛ والسعر بعملة منطقتك في صفحة Lovable",
+              "Pro: 25 دولارًا/شهر",
+              "Core: 20 دولارًا/شهر (18 دولارًا في الخطة السنوية)"
+            ],
+            [
+              "كيف يُحتسب الذكاء الاصطناعي",
+              "أرصدة هدية، مرة واحدة فقط: 250 في Premium",
+              "100 رصيد شهريًا، إضافة إلى 5 يوميًا",
+              "10 ملايين رمز (token) شهريًا",
+              "20 دولارًا أرصدة شهريًا، تغطي الذكاء الاصطناعي والنشر وقاعدة البيانات"
+            ],
+            [
+              "خطة مجانية",
+              "لا تظهر في الصفحة",
+              "نعم: 5 أرصدة يوميًا، حتى 30 شهريًا",
+              "نعم: مليون رمز شهريًا، حتى 300 ألف يوميًا",
+              "Starter مغلقة أمام التسجيلات الجديدة؛ وCore بتجربة مجانية 3 أيام للمستخدمين الجدد المؤهلين"
+            ],
+            [
+              "نطاق خاص",
+              "مجاني لمدة سنة",
+              "في Pro",
+              "في Pro",
+              "لا يظهر في صفحة الأسعار"
+            ],
+            [
+              "البريد الإلكتروني",
+              "حسابان لكل موقع في Premium، مجانًا لمدة سنة",
+              "لا يظهر في صفحة الأسعار",
+              "لا يظهر في صفحة الأسعار",
+              "لا يظهر في صفحة الأسعار"
+            ],
+            [
+              "الشيفرة",
+              "المحرر والتصدير مشمولان",
+              "تقول الصفحة إن الشيفرة لك",
+              "لا يظهر في صفحة الأسعار",
+              "لا يظهر في صفحة الأسعار"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "طريقة الاحتساب تغيّر الاختيار. يحصّل منشئ الذكاء الاصطناعي الاستضافة والنطاق والبريد مقدّمًا ويضيف رصيدًا من أرصدة الذكاء الاصطناعي تسميه الصفحة هدية لمرة واحدة، دون أن تذكر كم تكلّف إعادة الشحن. أما Lovable وBolt وReplit فتحاسب شهريًا وتجدد حصة الذكاء الاصطناعي كل شهر: Lovable بعملة الزائر، وBolt وReplit بالدولار، وReplit تنبّه إلى أن الضريبة تتبع البلد.",
+          "من سيطلب تعديلات من الذكاء الاصطناعي كل أسبوع يستهلك حصة الأدوات الشهرية بفائدة. ومن يريد نشر موقع وتعديله قليلًا مع النطاق والبريد في مكان واحد يدفع أقل في Hostinger. ولمن يبرمج أصلًا ويريد الذكاء الاصطناعي فقط، تُقارَن Lovable وBolt وReplit فيما بينها، بحسب طريقة الاحتساب التي تناسب استخدامك."
         ]
       },
       {
@@ -317552,7 +318394,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "أفضل VPS لـ OpenClaw دون حد أدنى رسمي للذاكرة: خطة KVM لكل سيناريو، مع نموذج سحابي أو محلي.",
     "publishedAt": "21 نوفمبر 2026",
     "publishedAtISO": "2026-11-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -317669,6 +318511,22 @@ const reviewsChunk2: unknown[] = [
         ],
         "postParagraphs": [
           "SONAR20: خصم 20% على الفترة الأولى من عملية شراء جديدة مؤهلة، حتى مع حساب قائم. يُستثنى تسجيل النطاقات والتجديد؛ تحقق من خطتك عند الدفع. [اعرف كيف تستخدم كوبون SONAR20](/ar/reviews/hostinger-referral-code-ar) و[اطلع على الحملة](/ar/reviews/hostinger-black-friday-ar)."
+        ]
+      },
+      {
+        "heading": "Ollama على VPS، دون بطاقة رسوميات",
+        "paragraphs": [
+          "Ollama هو البرنامج الذي يشغّل نموذج الذكاء الاصطناعي على الخادم نفسه، وفي سلة VPS لدى Hostinger قالب جاهز يضم Ollama. وخطط KVM لا تحتوي بطاقة رسوميات (GPU): يعمل النموذج على معالج الخادم وذاكرته، ويعرض الأمر `ollama ps` ذلك بعبارة «100% CPU». ويستخدم OpenClaw وHermes Agent هذا النموذج المحلي هكذا:"
+        ],
+        "bullets": [
+          "**الذاكرة:** تقول وثائق Ollama إن السياق الأكبر يحتاج ذاكرة أكثر وإن الطلبات المتزامنة تجمع سياقاتها. ولا تقدّم جدول ذاكرة بحسب حجم النموذج.",
+          "**السياق:** دون GPU يبدأ Ollama بـ 4 آلاف رمز، وهذا قليل لمساعد. وتوصي صفحة Ollama الخاصة بـ OpenClaw بما لا يقل عن 64 ألف رمز مع نموذج محلي؛ ولنماذج Ollama المحلية يضع OpenClaw سقفًا للسياق قدره 32,768 رمزًا.",
+          "**OpenClaw:** يتصل بـ Ollama بالعنوان الأصلي `http://host:11434`، دون `/v1`.",
+          "**Hermes Agent:** يدخل كنقطة وصول مخصصة، بالعنوان المتوافق مع OpenAI، `http://127.0.0.1:11434/v1`. وتنبّه وثائق Hermes إلى أن النموذج المحلي قد يستغرق دقائق ليبدأ الرد حين يكون السياق كبيرًا."
+        ],
+        "postParagraphs": [
+          "لا تقيس أي من الوثائق السرعة دون GPU، ونحن لم نختبرها. ودون بطاقة رسوميات يعتمد كل رد على المعالج، ويصبح المساعد ذو السياق الطويل بطيئًا. وللرد السريع يبقى النموذج لدى المزوّد (مفتاح API أو أرصدة) هو الطريق. أما النموذج المحلي فيصلح للخصوصية أو للتجربة، على خطة ذات ذاكرة وافرة للنموذج الذي اخترته: تقول وثائق OpenClaw إن الذاكرة المطلوبة تتوقف على النموذج والسياق والبرنامج الذي يشغّل النموذج وما يوجد أيضًا على الخادم.",
+          "وفي الخطة المُدارة، يقول مركز المساعدة في Hostinger إنه يمكن تشغيل Ollama، لكنه لا يوصي بذلك."
         ]
       },
       {
@@ -372429,6 +373287,5044 @@ const reviewsChunk3: unknown[] = [
       "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
       "sponsored": true
     }
+  },
+  {
+    "id": 1571,
+    "slug": "n8n-hostinger-gerenciado-ou-vps",
+    "locale": "pt",
+    "translationKey": "hostinger-n8n-gerenciado-ou-vps",
+    "title": "n8n na Hostinger: gerenciado ou VPS? Preço, backup e o que cada um exige",
+    "seoTitle": "n8n na Hostinger: gerenciado ou VPS? Preço e escolha",
+    "type": "Guia de Hospedagem",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "Edição e análise",
+      "initials": "BL"
+    },
+    "authors": [
+      {
+        "name": "Bruno Luiz",
+        "slug": "bruno-luiz",
+        "role": "Edição e análise",
+        "initials": "BL"
+      }
+    ],
+    "description": "O n8n gerenciado roda um app só e renova mais barato; o VPS aceita o SONAR20, traz backup no painel e o queue mode pronto. Preços de 24 meses e para quem é cada um.",
+    "metaDescription": "n8n na Hostinger com o SONAR20: o cupom deu 20% OFF no VPS e foi recusado no gerenciado. Preço de 24 meses, renovação, backup e qual plano escolher.",
+    "publishedAt": "29 de novembro de 2026",
+    "publishedAtISO": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "draft": false,
+    "isNew": true,
+    "image": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-pt.webp",
+    "imageAlt": "Capa com o logo da Hostinger e os textos «n8n: gerenciado ou VPS?» e SONAR20.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "Escolha o n8n gerenciado se vai rodar só o n8n; escolha o VPS se quer backup pelo painel, o queue mode pronto ou outros programas no mesmo servidor. Com o SONAR20, o KVM 2 ficou R$ 110,35 abaixo do APP 2 nos primeiros 24 meses, no nosso teste; na renovação, o APP 2 custa menos."
+        ]
+      },
+      {
+        "heading": "Gerenciado ou VPS: o que muda",
+        "paragraphs": [
+          "A Hostinger vende o n8n de dois jeitos. O gerenciado é o plano \"Aplicativos gerenciados\": cada plano roda um app só (n8n, OpenClaw, Hermes Agent ou Paperclip) numa máquina virtual dedicada, e a instalação leva de 5 a 10 minutos. O VPS é um servidor virtual seu, em que o n8n entra por um modelo pronto na hora da compra, com opções como \"n8n\", \"n8n (queue mode)\" e \"n8n with AI Assistant\".",
+          "As diferenças que pesam, pela central de ajuda da Hostinger e pelo carrinho:"
+        ],
+        "comparisonTable": {
+          "headers": [
+            "",
+            "Gerenciado (Aplicativos gerenciados)",
+            "VPS (KVM)"
+          ],
+          "rows": [
+            [
+              "Quantos apps",
+              "Um por plano",
+              "Quantos couberem no servidor"
+            ],
+            [
+              "Backup",
+              "Ainda não disponível",
+              "Semanal grátis; diário por R$ 32,99/mês"
+            ],
+            [
+              "SONAR20 no nosso teste",
+              "Recusado",
+              "Aceito no KVM 2"
+            ],
+            [
+              "Acesso root (controle total do sistema)",
+              "Sim, por SSH ou console web",
+              "Sim"
+            ],
+            [
+              "Vira VPS depois",
+              "Não",
+              "—"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Um plano de Aplicativos gerenciados não pode ser trocado por um plano VPS. Quem começa no gerenciado e depois quer o VPS precisa contratar o VPS e levar os fluxos pelo export do n8n."
+        ],
+        "image": {
+          "src": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-pt.webp",
+          "alt": "Quadro com duas colunas, Gerenciado e VPS: um app por plano ou vários; backup ainda não disponível ou semanal grátis; SONAR20 recusado ou aceito no KVM 2; o gerenciado não vira VPS depois.",
+          "caption": "Pela central de ajuda da Hostinger e pelo nosso teste no carrinho."
+        }
+      },
+      {
+        "heading": "Quanto custa de verdade",
+        "paragraphs": [
+          "Os preços são de planos de 24 meses, pagos de uma vez (ou parcelados em até 12 vezes), lidos em 29/11/2026, durante a Black Friday da Hostinger. vCPU é o núcleo de processador virtual do plano. Compare o total do período, não a mensalidade solta:"
+        ],
+        "comparisonTable": {
+          "headers": [
+            "Plano",
+            "Recursos",
+            "Preço de entrada",
+            "Total de 24 meses",
+            "Renovação"
+          ],
+          "rows": [
+            [
+              "Gerenciado APP 1",
+              "1 vCPU, 4 GB de RAM, 40 GB",
+              "R$ 26,99/mês",
+              "R$ 647,76",
+              "R$ 49,99/mês"
+            ],
+            [
+              "Gerenciado APP 2",
+              "2 vCPU, 6 GB, 80 GB",
+              "R$ 38,99/mês",
+              "R$ 935,76",
+              "R$ 65,99/mês"
+            ],
+            [
+              "Gerenciado APP 3",
+              "3 vCPU, 8 GB, 120 GB",
+              "R$ 49,99/mês",
+              "R$ 1.199,76",
+              "R$ 84,99/mês"
+            ],
+            [
+              "Gerenciado APP 4",
+              "4 vCPU, 10 GB, 160 GB",
+              "R$ 57,99/mês",
+              "R$ 1.391,76",
+              "R$ 99,99/mês"
+            ],
+            [
+              "VPS KVM 1",
+              "1 vCPU, 4 GB, 50 GB",
+              "R$ 29,99/mês",
+              "R$ 719,76",
+              "R$ 59,99/mês"
+            ],
+            [
+              "VPS KVM 2, sem cupom",
+              "2 vCPU, 8 GB, 100 GB",
+              "R$ 42,99/mês",
+              "R$ 1.031,76",
+              "R$ 77,99/mês"
+            ],
+            [
+              "VPS KVM 2, com o SONAR20",
+              "2 vCPU, 8 GB, 100 GB",
+              "R$ 34,39/mês",
+              "R$ 825,41",
+              "R$ 77,99/mês"
+            ],
+            [
+              "VPS KVM 4",
+              "4 vCPU, 16 GB, 200 GB",
+              "R$ 59,99/mês",
+              "R$ 1.439,76",
+              "R$ 149,99/mês"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Com os mesmos 2 vCPU, o KVM 2 com o SONAR20 custa R$ 110,35 menos que o APP 2 nos primeiros 24 meses e traz 2 GB de RAM e 20 GB de disco a mais. Na renovação, a conta vira: o APP 2 renova por R$ 65,99/mês, e o KVM 2, por R$ 77,99/mês, sem o cupom.",
+          "Nos planos maiores, o gerenciado também renova mais barato que o VPS. Na Black Friday, a página do n8n gerenciado anuncia 1.000 créditos Hostinger grátis."
+        ]
+      },
+      {
+        "heading": "Backup e o que levar se mudar",
+        "paragraphs": [
+          "No VPS, a Hostinger faz um backup semanal grátis, que você restaura pelo painel; o backup diário custa R$ 32,99/mês à parte. No gerenciado, a tabela de comparação da própria Hostinger diz que os backups ainda não estão disponíveis.",
+          "Em qualquer um, a cópia que é sua vem do n8n. A documentação oficial manda guardar três coisas:"
+        ],
+        "bullets": [
+          "**Os fluxos:** `n8n export:workflow --backup --output=backups/latest/` grava todos num diretório.",
+          "**As credenciais:** `n8n export:credentials --all`.",
+          "**A chave de criptografia:** o n8n cria a chave no primeiro início e a guarda na pasta `~/.n8n`. Sem ela, as credenciais restauradas não abrem."
+        ],
+        "postParagraphs": [
+          "O export do terminal não leva usuários, histórico de execuções, variáveis nem configurações. Para uma cópia completa, a documentação indica a pasta `.n8n` mais o banco de dados. Os fluxos importados chegam desativados no servidor novo."
+        ]
+      },
+      {
+        "heading": "Quando o VPS passa a valer",
+        "paragraphs": [
+          "O VPS passa a valer quando o n8n cresce: muitas execuções ao mesmo tempo ou outros programas na mesma máquina. O banco não decide: o n8n gerenciado já usa o PostgreSQL, segundo a documentação da Hostinger, e a documentação do n8n recomenda o PostgreSQL para produção. O que o VPS acrescenta é o queue mode, o jeito de rodar o n8n em escala: a instância principal recebe os gatilhos, o Redis, um programa de fila, põe as execuções em ordem, e os workers, processos auxiliares, as executam."
+        ],
+        "bullets": [
+          "muitas execuções ao mesmo tempo, que pedem o queue mode (o VPS tem o modelo \"n8n (queue mode)\");",
+          "outros programas no mesmo servidor, como um site ou o OpenClaw: no gerenciado, cada plano roda um app só;",
+          "o backup do painel, enquanto o gerenciado não tem."
+        ],
+        "postParagraphs": [
+          "A documentação do n8n não fixa um mínimo de CPU e memória para produção. A instalação oficial por Docker Compose pede pelo menos 4 GB de RAM e 2 vCPU: o KVM 2 e o APP 2 cumprem os dois; o KVM 1 e o APP 1 têm os 4 GB, com 1 vCPU."
+        ]
+      },
+      {
+        "heading": "Quem deve escolher cada um",
+        "paragraphs": [
+          "**Escolha o gerenciado se:**"
+        ],
+        "bullets": [
+          "vai rodar só o n8n e não quer instalar nada: a Hostinger monta o app em 5 a 10 minutos;",
+          "olha o custo a longo prazo: ele renova mais barato que o VPS do mesmo tamanho."
+        ],
+        "postParagraphs": [
+          "**Escolha o VPS se:** quer o backup do painel, o queue mode pronto ou outros programas na mesma máquina; ou quer 2 vCPU pelo menor preço nos primeiros 24 meses, com o SONAR20. Atualizar e proteger o sistema fica com você.",
+          "Na dúvida, pense no que você guarda no n8n. Se há credenciais de clientes ou fluxos que não podem parar, o backup do VPS pesa mais que a diferença de preço."
+        ],
+        "emphasis": "Pelos números da tabela, quem quer o n8n com backup e espaço para crescer fica com o VPS KVM 2: com o SONAR20, ele custa R$ 110,35 menos que o APP 2 nos primeiros 24 meses e traz mais memória e disco."
+      },
+      {
+        "heading": "Cupom SONAR20 e renovação",
+        "paragraphs": [
+          "Digite **SONAR20** no campo \"Tem um cupom de desconto?\" do carrinho e confira a linha \"Cupom aplicado\" antes de pagar. No nosso teste de 29/11/2026, ele tirou R$ 206,35 do KVM 2 de 24 meses e foi recusado (\"O cupom é inválido\") no APP 1, nos períodos de 1, 12 e 24 meses, e no APP 2 de 24 meses, com a Black Friday no ar. A renovação sai pelo preço de tabela, sem o cupom. Veja [como usar o SONAR20](/reviews/cupom-hostinger-indicacao) e a [página da Hostinger](/cupons/hostinger)."
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Qual é o cupom da Hostinger? É o SONAR20: 20% no primeiro período de uma compra nova, digitado no carrinho do VPS. A renovação sai pelo preço da tabela.",
+          "O SONAR20 vale no n8n gerenciado? No nosso teste, não: o carrinho recusou o código nos planos APP 1 e APP 2. No VPS KVM 2, ele deu 20% no primeiro período.",
+          "Dá para mudar do n8n gerenciado para o VPS? Não direto: o plano gerenciado não vira VPS. O caminho é contratar o VPS, exportar os fluxos e as credenciais e importar no servidor novo, com a mesma chave de criptografia.",
+          "Quanto de memória o n8n precisa? A documentação não fixa um mínimo para produção. A instalação por Docker Compose pede 4 GB de RAM e 2 vCPU, o que o APP 2 e o KVM 2 cumprem.",
+          "O n8n gerenciado tem backup? Na nossa leitura, a tabela de comparação da Hostinger dizia que os backups do gerenciado ainda não estavam disponíveis. Guarde o export dos fluxos e das credenciais e a chave de criptografia.",
+          "O n8n da Hostinger é pago? O n8n Community, a edição que se instala no servidor, é gratuito. O que se paga é o plano da Hostinger e, se usar, o modelo de IA."
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "vai rodar só o n8n, quer ele no ar em minutos e prefere a renovação mais barata (gerenciado).",
+        "quer o backup do painel, o queue mode pronto ou outros programas no mesmo servidor (VPS)."
+      ],
+      "skipIf": [
+        "guarda credenciais de clientes no n8n e conta com o backup da Hostinger: no gerenciado, ele ainda não existe.",
+        "não quer atualizar nem proteger o sistema do servidor: no VPS, isso fica com você."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "Use SONAR20 no carrinho do VPS: 20% no primeiro período de uma compra nova. No nosso teste, o código não entrou no gerenciado; a renovação sai pelo preço de tabela.",
+      "label": "Ver os planos VPS com o SONAR20",
+      "url": "https://www.hostinger.com/br?REFERRALCODE=SONAR20",
+      "sponsored": true
+    },
+    "coupon": "SONAR20",
+    "affiliate": "hostinger",
+    "editorialNote": "Posso receber comissão pelo SONAR20 e pelo link. Não uso o n8n na Hostinger.",
+    "relatedArticles": [
+      {
+        "slug": "cupom-hostinger-indicacao"
+      },
+      {
+        "slug": "melhor-vps-para-openclaw"
+      },
+      {
+        "slug": "hostinger-renovacao-cupom-sonar20"
+      },
+      {
+        "slug": "vps-ou-hospedagem-compartilhada-qual-escolher"
+      },
+      {
+        "slug": "hostinger-ou-hetzner-vps"
+      }
+    ]
+  },
+  {
+    "id": 1572,
+    "slug": "hostinger-ou-hetzner-vps",
+    "locale": "pt",
+    "translationKey": "hostinger-ou-hetzner-vps",
+    "title": "VPS da Hostinger ou Hetzner: preço, região e o que vem pronto",
+    "seoTitle": "Hostinger ou Hetzner: qual VPS compensa",
+    "type": "Comparativo",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "Edição e análise",
+      "initials": "BL"
+    },
+    "authors": [
+      {
+        "name": "Bruno Luiz",
+        "slug": "bruno-luiz",
+        "role": "Edição e análise",
+        "initials": "BL"
+      }
+    ],
+    "description": "A Hostinger tem servidor no Brasil, n8n e OpenClaw em um clique e o menor preço em 24 meses; a Hetzner cobra por hora, sem fidelidade, com mais vCPU e tráfego na Europa.",
+    "metaDescription": "Hostinger ou Hetzner? O SONAR20 dá 20% OFF no VPS da Hostinger. Pares pelo mesmo tamanho de memória, preço de 24 meses, renovação e região.",
+    "publishedAt": "29 de novembro de 2026",
+    "publishedAtISO": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "draft": false,
+    "isNew": true,
+    "image": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-pt.webp",
+    "imageAlt": "Capa com o logo da Hostinger e os textos «Hostinger ou Hetzner?» e SONAR20.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "Para quem está no Brasil, a Hostinger leva: tem servidor no país, instala o n8n e o OpenClaw em um clique e, na oferta de 24 meses, cobra menos que os pares CPX comparados. A Hetzner compensa para quem quer pagar por hora, sem período mínimo. O SONAR20 dá 20% no primeiro período do VPS da Hostinger."
+        ]
+      },
+      {
+        "heading": "Os pares pelo mesmo tamanho de memória",
+        "paragraphs": [
+          "A Hostinger vende os planos KVM; a Hetzner, o plano de nuvem Regular Performance (CPX). Juntamos os dois pela memória, para comparar planos do mesmo tamanho; vCPU é o núcleo de processador virtual. Os preços da Hostinger são os do Brasil na Black Friday, em plano de 24 meses (confira o do dia); os da Hetzner, em euro, sem IVA europeu, com IPv4 (o endereço de internet do servidor), lidos no site oficial em 29/11/2026:"
+        ],
+        "comparisonTable": {
+          "headers": [
+            "Memória",
+            "Hostinger (Brasil, 24 meses)",
+            "Hetzner Europa (por mês)",
+            "Hetzner EUA (por mês)"
+          ],
+          "rows": [
+            [
+              "4 GB",
+              "KVM 1: 1 vCPU, 50 GB, 4 TB. R$ 29,99/mês (R$ 719,76 no período); renova por R$ 59,99/mês",
+              "CPX22: 2 vCPU, 80 GB, 20 TB. € 16,99 (Helsinque) a € 19,99 (Nuremberg)",
+              "CPX21: 3 vCPU, 80 GB, 2 TB. € 32,49"
+            ],
+            [
+              "8 GB",
+              "KVM 2: 2 vCPU, 100 GB, 8 TB. R$ 42,99/mês (R$ 1.031,76); com o SONAR20, R$ 825,41; renova por R$ 77,99/mês",
+              "CPX32: 4 vCPU, 160 GB, 20 TB. € 30,49 a € 35,99",
+              "CPX31: 4 vCPU, 160 GB, 3 TB. € 62,99"
+            ],
+            [
+              "16 GB",
+              "KVM 4: 4 vCPU, 200 GB, 16 TB. R$ 59,99/mês (R$ 1.439,76); renova por R$ 149,99/mês",
+              "CPX42: 8 vCPU, 320 GB, 20 TB. A partir de € 59,49",
+              "CPX41: 8 vCPU, 240 GB, 4 TB. € 120,99"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Os pares têm a mesma RAM; os CPX trazem mais vCPU compartilhada, mais disco e, na Europa, 20 TB de tráfego. A Hostinger cobra menos, com o preço de entrada preso a 24 meses e uma renovação mais cara. Para comparar sem câmbio, use o site europeu da Hostinger: lá, o KVM 2 sai por € 7,79/mês nos 24 meses e renova por € 14,99/mês, também sem IVA, contra € 30,49 a € 35,99 do CPX32."
+        ]
+      },
+      {
+        "heading": "Quanto custa de verdade",
+        "paragraphs": [
+          "A Hostinger cobra o período inteiro adiantado; a Hetzner, por hora, sem período. Na Hostinger, o pagamento é de uma vez, ou em até 12 parcelas: o preço de entrada vale para os 24 meses, e depois o plano renova pela tabela, mais cara. A Hetzner cobra por hora, até um teto mensal, e manda a fatura no mês seguinte ao uso. Ela não aceita pagamento adiantado e cobra o servidor enquanto ele existir, ligado ou não.",
+          "Quem fica 24 meses paga o período de uma vez na Hostinger e trava o preço de entrada. Na Hetzner, a conta vem todo mês, em euro ou dólar, pelo preço da tabela. Para quem quer um servidor por algumas semanas, para testar, a Hetzner faz mais sentido: apagou o servidor, parou de pagar."
+        ],
+        "bullets": [
+          "**Pagamento na Hostinger:** em real, com Pix entre as opções do Brasil.",
+          "**Pagamento na Hetzner:** cartão de crédito (Visa, Mastercard, Amex e UnionPay), PayPal, débito SEPA (débito bancário europeu, só em conta em euro) e transferência bancária. A documentação avisa que nem toda forma vale em todo país. A conta é em euro ou em dólar, escolhida no cadastro e sem troca depois."
+        ]
+      },
+      {
+        "heading": "Região e tráfego",
+        "paragraphs": [
+          "Só a Hostinger tem servidor no Brasil. No carrinho dela, o Brasil é a primeira opção de localização, ao lado de EUA, França, Reino Unido, Alemanha, Lituânia, Índia, Indonésia e Malásia. A Hetzner tem servidores na Alemanha, na Finlândia, nos EUA (Oregon e Virgínia) e em Singapura, e nenhum na América do Sul.",
+          "O tráfego incluso da Hetzner também muda com a região: 20 TB por mês na Europa, de 1 a 5 TB nos EUA e de 0,5 a 5 TB em Singapura, conforme o plano. Na Hostinger, o tráfego vai de 4 TB no KVM 1 a 32 TB no KVM 8."
+        ],
+        "image": {
+          "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-pt.webp",
+          "alt": "Quadro com as localizações dos servidores: Hostinger no Brasil, nos EUA, na França, no Reino Unido, na Alemanha, na Lituânia, na Índia, na Indonésia e na Malásia; Hetzner na Alemanha, na Finlândia, nos EUA e em Singapura.",
+          "caption": "Pelo carrinho da Hostinger e pelo site oficial da Hetzner."
+        }
+      },
+      {
+        "heading": "O que vem pronto",
+        "paragraphs": [
+          "Na Hostinger, o VPS sai com o programa escolhido na compra. A lista do carrinho tem o n8n (com versões queue mode, o modo de fila para muitas execuções ao mesmo tempo, e com assistente de IA), o OpenClaw, o Hermes Agent, o Ollama, o PostgreSQL e o Docker com Traefik, entre outros.",
+          "A Hetzner tem uma lista menor de apps em um clique: Docker CE, Coolify, WordPress, Nextcloud, GitLab, Jitsi, WireGuard e mais alguns. O n8n, o OpenClaw e o Ollama não estão nela. Para ter o n8n na Hetzner, a instalação é sua, num servidor com o Docker ou o Coolify."
+        ],
+        "bullets": [
+          "**Backup na Hostinger:** semanal grátis, restaurado pelo painel; o diário custa R$ 32,99/mês.",
+          "**Backup na Hetzner:** extra pago, diário, com 7 cópias por servidor, a partir de € 1,098 por mês, sem IVA, conforme o servidor.",
+          "**Suporte na Hetzner:** por e-mail, todos os dias, 24 horas, com SLA (compromisso de tempo no ar) de 99,9%. Ela não dá suporte a Windows."
+        ]
+      },
+      {
+        "heading": "Para quem cada uma compensa",
+        "paragraphs": [
+          "**Escolha a Hostinger se:**"
+        ],
+        "bullets": [
+          "seu público está no Brasil e você quer o servidor perto dele;",
+          "quer o n8n, o OpenClaw ou o Ollama instalados na compra;",
+          "vai ficar 24 meses e quer o menor total, em real e com Pix."
+        ],
+        "postParagraphs": [
+          "**Escolha a Hetzner se:** quer pagar por hora, sem período mínimo, ou precisa de mais vCPU ou de 20 TB de tráfego num servidor europeu. A conta é em euro ou em dólar, e a instalação dos programas fica com você."
+        ],
+        "emphasis": "Pelos preços da tabela, para um VPS no Brasil com o n8n ou o OpenClaw, a escolha é a Hostinger: o KVM 2 com o SONAR20 sai por R$ 825,41 em 24 meses, com o programa instalado e o servidor no Brasil, onde a Hetzner não tem data center."
+      },
+      {
+        "heading": "Cupom SONAR20 e renovação",
+        "paragraphs": [
+          "Digite **SONAR20** no campo \"Tem um cupom de desconto?\" do carrinho do VPS e confira a linha \"Cupom aplicado\" antes de pagar. No nosso teste de 29/11/2026, ele tirou R$ 206,35 do KVM 2 de 24 meses. A renovação sai pelo preço de tabela, sem o cupom. Veja [como usar o SONAR20](/reviews/cupom-hostinger-indicacao) e a [página da Hostinger](/cupons/hostinger).",
+          "Para escolher entre o plano gerenciado e o VPS para o n8n, veja [n8n na Hostinger: gerenciado ou VPS](/reviews/n8n-hostinger-gerenciado-ou-vps)."
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Qual é o cupom da Hostinger? É o SONAR20: 20% no primeiro período de uma compra nova, digitado no carrinho do VPS. A renovação sai pelo preço da tabela.",
+          "A Hetzner tem servidor no Brasil? Não. A Hetzner lista servidores na Alemanha, na Finlândia, nos EUA e em Singapura, e nenhum na América do Sul.",
+          "A Hetzner tem preço de renovação? Não. Ela cobra por hora até um teto mensal, sem período nem preço promocional, e o valor só muda se a tabela da Hetzner mudar.",
+          "Dá para rodar o n8n na Hetzner? Dá, mas a instalação é sua: o n8n não está na lista de apps em um clique da Hetzner, e o caminho é o Docker ou o Coolify. Na Hostinger, o n8n vem instalado na compra do VPS.",
+          "Qual sai mais barato em 24 meses? Nos pares comparados, a Hostinger, na oferta de 24 meses. Na renovação, o exemplo em euro é o KVM 2 contra o CPX32: o KVM 2 renova por € 14,99/mês, abaixo do CPX32.",
+          "Os preços da Hetzner têm imposto? Os da página são sem IVA europeu. O imposto da sua fatura depende do país da conta."
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "seu público está no Brasil e você quer o n8n ou o OpenClaw instalados na compra (Hostinger).",
+        "quer pagar por hora, sem período mínimo, e precisa de mais vCPU e tráfego na Europa (Hetzner)."
+      ],
+      "skipIf": [
+        "não quer pagar o período adiantado nem a renovação mais cara: o preço de entrada da Hostinger é o do plano de 24 meses.",
+        "precisa de servidor na América do Sul ou de pagar em real: a Hetzner não oferece."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "Use SONAR20 no carrinho do VPS: 20% no primeiro período de uma compra nova. A renovação sai pelo preço de tabela; confira o total antes de pagar.",
+      "label": "Ver os planos VPS com o SONAR20",
+      "url": "https://www.hostinger.com/br?REFERRALCODE=SONAR20",
+      "sponsored": true
+    },
+    "coupon": "SONAR20",
+    "affiliate": "hostinger",
+    "editorialNote": "Posso receber comissão pelo SONAR20 e pelo link da Hostinger. A Hetzner não tem link nosso.",
+    "relatedArticles": [
+      {
+        "slug": "n8n-hostinger-gerenciado-ou-vps"
+      },
+      {
+        "slug": "melhor-vps-para-openclaw"
+      },
+      {
+        "slug": "cupom-hostinger-indicacao"
+      },
+      {
+        "slug": "vps-ou-hospedagem-compartilhada-qual-escolher"
+      },
+      {
+        "slug": "hostinger-e-boa"
+      }
+    ]
+  },
+  {
+    "id": 1573,
+    "slug": "n8n-hostinger-managed-or-vps",
+    "locale": "en",
+    "translationKey": "hostinger-n8n-gerenciado-ou-vps",
+    "title": "n8n on Hostinger: managed or VPS? Price, backup and what each one requires",
+    "seoTitle": "n8n on Hostinger: managed or VPS? Price and choice",
+    "type": "Hosting Guide",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "Editing and analysis",
+      "initials": "BL"
+    },
+    "authors": [
+      {
+        "name": "Bruno Luiz",
+        "slug": "bruno-luiz",
+        "role": "Editing and analysis",
+        "initials": "BL"
+      }
+    ],
+    "description": "Managed n8n runs one app and renews cheaper; the VPS takes SONAR20 and adds panel backups and ready-made queue mode. 24-month prices and who each one suits.",
+    "metaDescription": "n8n on Hostinger: SONAR20 gives 20% OFF the VPS but not managed. 24-month price, renewal, backup and which plan to choose.",
+    "publishedAt": "November 29, 2026",
+    "publishedAtISO": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-en.webp",
+    "imageAlt": "Cover with the Hostinger logo and the texts «n8n: managed or VPS?» and SONAR20.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "Quick answer",
+        "paragraphs": [
+          "Choose managed n8n if you want the automation up in minutes and will run only n8n. Choose the VPS if you want panel backups, ready-made queue mode or other programs on the same server. SONAR20 took 20% off the VPS and was rejected on managed in our test on the Brazilian cart; at that rate, the 24-month KVM 2 would come to about $1.01 more than the APP 2 and bring 2 GB more RAM and 20 GB more disk."
+        ]
+      },
+      {
+        "heading": "Managed or VPS: what changes",
+        "paragraphs": [
+          "Hostinger sells n8n in two ways. Managed is the \"Managed apps\" plan: each plan runs a single app (n8n, OpenClaw, Hermes Agent or Paperclip) on a dedicated virtual machine, and setup takes 5 to 10 minutes. The VPS is a virtual server of your own, where n8n goes in through a ready-made template at purchase, with options such as \"n8n\", \"n8n (queue mode)\" and \"n8n with AI Assistant\".",
+          "The differences that matter, from Hostinger's help center and the cart:"
+        ],
+        "comparisonTable": {
+          "headers": [
+            "",
+            "Managed (Managed apps)",
+            "VPS (KVM)"
+          ],
+          "rows": [
+            [
+              "How many apps",
+              "One per plan",
+              "As many as fit on the server"
+            ],
+            [
+              "Backup",
+              "Not available yet",
+              "Weekly, free; daily is a paid add-on"
+            ],
+            [
+              "SONAR20 in our test",
+              "Rejected",
+              "Accepted on the KVM 2"
+            ],
+            [
+              "Root access (full control of the system)",
+              "Yes, by SSH or web console",
+              "Yes"
+            ],
+            [
+              "Becomes a VPS later",
+              "No",
+              "—"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "A Managed apps plan cannot be switched to a VPS plan. Anyone who starts on managed and later wants the VPS has to buy the VPS and move the workflows with n8n's export."
+        ],
+        "image": {
+          "src": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-en.webp",
+          "alt": "Chart with two columns, Managed and VPS: one app per plan or several; backup not yet available or free weekly; SONAR20 rejected or accepted on the KVM 2; managed does not become a VPS later.",
+          "caption": "From Hostinger's help center and our cart test."
+        }
+      },
+      {
+        "heading": "What it really costs",
+        "paragraphs": [
+          "Prices are for 24-month plans, paid in one go, read on November 29, 2026, during Hostinger's Black Friday, in US dollars on the global site. vCPU is the plan's virtual processor core. Compare the total for the period, not the monthly price alone:"
+        ],
+        "comparisonTable": {
+          "headers": [
+            "Plan",
+            "Resources",
+            "Entry price",
+            "24-month total",
+            "Renewal"
+          ],
+          "rows": [
+            [
+              "Managed APP 1",
+              "1 vCPU, 4 GB RAM, 40 GB",
+              "$4.99/mo",
+              "$119.76",
+              "$9.99/mo"
+            ],
+            [
+              "Managed APP 2",
+              "2 vCPU, 6 GB, 80 GB",
+              "$6.99/mo",
+              "$167.76",
+              "$12.99/mo"
+            ],
+            [
+              "Managed APP 3",
+              "3 vCPU, 8 GB, 120 GB",
+              "$9.99/mo",
+              "$239.76",
+              "$15.99/mo"
+            ],
+            [
+              "Managed APP 4",
+              "4 vCPU, 10 GB, 160 GB",
+              "$11.99/mo",
+              "$287.76",
+              "$18.99/mo"
+            ],
+            [
+              "VPS KVM 1",
+              "1 vCPU, 4 GB, 50 GB",
+              "$6.49/mo",
+              "$155.76",
+              "$11.99/mo"
+            ],
+            [
+              "VPS KVM 2, without coupon",
+              "2 vCPU, 8 GB, 100 GB",
+              "$8.79/mo",
+              "$210.96",
+              "$14.99/mo"
+            ],
+            [
+              "VPS KVM 2, with SONAR20 (estimate)",
+              "2 vCPU, 8 GB, 100 GB",
+              "≈ $7.03/mo",
+              "$168.77",
+              "$14.99/mo"
+            ],
+            [
+              "VPS KVM 4",
+              "4 vCPU, 16 GB, 200 GB",
+              "$12.99/mo",
+              "$311.76",
+              "$28.99/mo"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "SONAR20 took 20% off the KVM 2 in our test on the Brazilian cart; applied to the global price, the 24-month total would be about $168.77, an estimate. With the same 2 vCPU, the KVM 2 would then cost about $1.01 more than the APP 2 over the first 24 months and bring 2 GB more RAM and 20 GB more disk. At renewal the APP 2 is also cheaper: $12.99/mo against $14.99/mo for the KVM 2, without the coupon.",
+          "On the larger plans, managed also renews cheaper than the VPS. For Black Friday, the managed n8n page advertises 1,000 free Hostinger Credits."
+        ]
+      },
+      {
+        "heading": "Backup and what to take if you move",
+        "paragraphs": [
+          "On the VPS, Hostinger makes a free weekly backup that you restore from the panel; daily backup is a paid add-on. On managed, Hostinger's own comparison table says backups are not available yet.",
+          "On either one, the copy that is yours comes from n8n. The official documentation says to keep three things:"
+        ],
+        "bullets": [
+          "**The workflows:** `n8n export:workflow --backup --output=backups/latest/` writes them all to a directory.",
+          "**The credentials:** `n8n export:credentials --all`.",
+          "**The encryption key:** n8n creates the key on first start and keeps it in the `~/.n8n` folder. Without it, restored credentials will not open."
+        ],
+        "postParagraphs": [
+          "The terminal export does not carry users, execution history, variables or settings. For a full copy, the documentation points to the `.n8n` folder plus the database. Imported workflows arrive deactivated on the new server."
+        ]
+      },
+      {
+        "heading": "When the VPS starts to pay off",
+        "paragraphs": [
+          "The VPS pays off when n8n grows: many executions at the same time or other programs on the same machine. The database does not decide it: managed n8n already uses PostgreSQL, according to Hostinger's documentation, and n8n's documentation recommends PostgreSQL for production. What the VPS adds is queue mode, the way of running n8n at scale: the main instance receives the triggers, Redis, a queue program, puts the executions in order, and the workers, helper processes, run them."
+        ],
+        "bullets": [
+          "many executions at once, which call for queue mode (the VPS has the \"n8n (queue mode)\" template);",
+          "other programs on the same server, such as a website or OpenClaw: on managed, each plan runs a single app;",
+          "the panel backup, which managed does not have."
+        ],
+        "postParagraphs": [
+          "n8n's documentation does not set a minimum CPU and memory for production. The official Docker Compose install asks for at least 4 GB of RAM and 2 vCPU: the KVM 2 and the APP 2 meet both; the KVM 1 and the APP 1 have the 4 GB, with 1 vCPU."
+        ]
+      },
+      {
+        "heading": "Who should choose which",
+        "paragraphs": [
+          "**Choose managed if:**"
+        ],
+        "bullets": [
+          "you will run only n8n and do not want to install anything: Hostinger builds the app in 5 to 10 minutes;",
+          "you look at long-term cost: it renews cheaper than the VPS of the same size."
+        ],
+        "postParagraphs": [
+          "**Choose the VPS if:** you want the panel backup, ready-made queue mode or other programs on the same machine; or you want 2 vCPU at the lowest price over the first 24 months, with SONAR20. Updating and securing the system is up to you.",
+          "If in doubt, think about what you keep in n8n. If there are client credentials or workflows that cannot stop, the VPS backup weighs more than the price difference."
+        ],
+        "emphasis": "By the numbers in the table, for anyone who wants n8n with backup and room to grow, the choice is the VPS KVM 2: with SONAR20, the estimate is about $1.01 more than the APP 2 over the first 24 months, with more memory and disk."
+      },
+      {
+        "heading": "SONAR20 coupon and renewal",
+        "paragraphs": [
+          "Enter **SONAR20** in the \"Have a coupon code?\" field in the cart and check the \"Coupon applied\" line before paying. In our test on November 29, 2026, on the Brazilian cart, it took 20% off the 24-month KVM 2 (in US dollars, about $42.19 off, an estimate) and was rejected as invalid on the APP 1, for 1, 12 and 24 months, and on the 24-month APP 2, with Black Friday running. Renewal is charged at the list price, without the coupon. See [how to use SONAR20](/en/reviews/hostinger-coupon-code-referral) and the [Hostinger page](/en/coupons/hostinger)."
+        ]
+      },
+      {
+        "heading": "Frequently asked questions",
+        "bullets": [
+          "What is the Hostinger coupon code? It is SONAR20: 20% off the first period of a new purchase, entered in the VPS cart. Renewal is charged at the list price.",
+          "Does SONAR20 work on managed n8n? Not in our test on the Brazilian cart: it rejected the code on the APP 1 and APP 2 plans. On the VPS KVM 2, it gave 20% off the first period; the total in your currency is an estimate.",
+          "Can I move from managed n8n to the VPS? Not directly: a managed plan does not become a VPS. The way is to buy the VPS, export the workflows and credentials and import them on the new server, with the same encryption key.",
+          "How much memory does n8n need? The documentation sets no minimum for production. The Docker Compose install asks for 4 GB of RAM and 2 vCPU, which the APP 2 and the KVM 2 meet.",
+          "Does managed n8n have backup? In our reading, Hostinger's comparison table said managed backups were not yet available. Keep the export of the workflows and credentials and the encryption key.",
+          "Is Hostinger's n8n paid? n8n Community, the edition you install on a server, is free. What you pay for is the Hostinger plan and, if you use one, the AI model."
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "you will run only n8n, want it up in minutes and prefer the cheaper renewal (managed).",
+        "you want panel backups, ready-made queue mode or other programs on the same server (VPS)."
+      ],
+      "skipIf": [
+        "you keep client credentials in n8n and count on Hostinger backups: on managed, they do not exist yet.",
+        "you do not want to update or secure the server system: on the VPS, that is up to you."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "Use SONAR20 in the VPS cart: 20% off the first period of a new purchase. In our test the code was not accepted on managed; renewal is charged at the list price.",
+      "label": "See the VPS plans with SONAR20",
+      "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
+      "sponsored": true
+    },
+    "coupon": "SONAR20",
+    "affiliate": "hostinger",
+    "editorialNote": "I may earn a commission from SONAR20 and the link. I do not use n8n on Hostinger.",
+    "relatedArticles": [
+      {
+        "slug": "hostinger-coupon-code-referral"
+      },
+      {
+        "slug": "best-vps-for-openclaw"
+      },
+      {
+        "slug": "hostinger-renewal-price-coupon-sonar20"
+      },
+      {
+        "slug": "vps-or-shared-hosting-which-to-choose"
+      },
+      {
+        "slug": "hostinger-vs-hetzner-vps"
+      }
+    ]
+  },
+  {
+    "id": 1574,
+    "slug": "n8n-hostinger-gestionado-o-vps",
+    "locale": "es",
+    "translationKey": "hostinger-n8n-gerenciado-ou-vps",
+    "title": "n8n en Hostinger: ¿gestionado o VPS? Precio, copia de seguridad y qué exige cada uno",
+    "seoTitle": "n8n en Hostinger: ¿gestionado o VPS? Precio y elección",
+    "type": "Guía de hosting",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "Edición y análisis",
+      "initials": "BL"
+    },
+    "authors": [
+      {
+        "name": "Bruno Luiz",
+        "slug": "bruno-luiz",
+        "role": "Edición y análisis",
+        "initials": "BL"
+      }
+    ],
+    "description": "El n8n gestionado ejecuta una sola app y renueva más barato; el VPS acepta SONAR20 y trae copia de seguridad en el panel y el queue mode listo. Precios a 24 meses.",
+    "metaDescription": "n8n en Hostinger: SONAR20 da 20% OFF en el VPS, pero no en el gestionado. Precio a 24 meses, renovación, copia de seguridad y qué plan elegir.",
+    "publishedAt": "29 de noviembre de 2026",
+    "publishedAtISO": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-es.webp",
+    "imageAlt": "Portada con el logo de Hostinger y los textos «n8n: ¿gestionado o VPS?» y SONAR20.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "Respuesta rápida",
+        "paragraphs": [
+          "Elige el n8n gestionado si quieres la automatización en marcha en minutos y vas a ejecutar solo el n8n. Elige el VPS si quieres copia de seguridad en el panel, el queue mode listo u otros programas en el mismo servidor. En nuestra prueba en el carrito de Brasil, SONAR20 dio 20% en el VPS y fue rechazado en el gestionado; a ese ritmo, el KVM 2 costaría unos 5,81 € más que el APP 2 en 24 meses (estimación) y trae 2 GB más de RAM y 20 GB más de disco."
+        ]
+      },
+      {
+        "heading": "Gestionado o VPS: qué cambia",
+        "paragraphs": [
+          "Hostinger vende el n8n de dos maneras. El gestionado es el plan «Managed apps»: cada plan ejecuta una sola app (n8n, OpenClaw, Hermes Agent o Paperclip) en una máquina virtual dedicada, y la instalación tarda de 5 a 10 minutos. El VPS es un servidor virtual tuyo, en el que el n8n entra con una plantilla lista al comprar, con opciones como «n8n», «n8n (queue mode)» y «n8n with AI Assistant».",
+          "Las diferencias que pesan, según el centro de ayuda de Hostinger y el carrito:"
+        ],
+        "comparisonTable": {
+          "headers": [
+            "",
+            "Gestionado (Managed apps)",
+            "VPS (KVM)"
+          ],
+          "rows": [
+            [
+              "Cuántas apps",
+              "Una por plan",
+              "Las que quepan en el servidor"
+            ],
+            [
+              "Copia de seguridad",
+              "Todavía no disponible",
+              "Semanal gratis; la diaria es un complemento de pago"
+            ],
+            [
+              "SONAR20 en nuestra prueba",
+              "Rechazado",
+              "Aceptado en el KVM 2"
+            ],
+            [
+              "Acceso root (control total del sistema)",
+              "Sí, por SSH o consola web",
+              "Sí"
+            ],
+            [
+              "Pasa a VPS después",
+              "No",
+              "—"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Un plan Managed apps no se puede cambiar por un plan VPS. Quien empieza en el gestionado y luego quiere el VPS tiene que contratar el VPS y llevarse los flujos con la exportación del n8n."
+        ],
+        "image": {
+          "src": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-es.webp",
+          "alt": "Cuadro de dos columnas, Gestionado y VPS: una app por plan o varias; copia de seguridad todavía no disponible o semanal gratis; SONAR20 rechazado o aceptado en el KVM 2; el gestionado no pasa a VPS después.",
+          "caption": "Según el centro de ayuda de Hostinger y nuestra prueba en el carrito."
+        }
+      },
+      {
+        "heading": "Cuánto cuesta de verdad",
+        "paragraphs": [
+          "Los precios son de planes de 24 meses, pagados de una vez, leídos el 29 de noviembre de 2026, durante el Black Friday de Hostinger, en euros y sin IVA. vCPU es el núcleo de procesador virtual del plan. Compara el total del período, no la mensualidad suelta:"
+        ],
+        "comparisonTable": {
+          "headers": [
+            "Plan",
+            "Recursos",
+            "Precio de entrada",
+            "Total de 24 meses",
+            "Renovación"
+          ],
+          "rows": [
+            [
+              "Gestionado APP 1",
+              "1 vCPU, 4 GB de RAM, 40 GB",
+              "3,99 €/mes",
+              "95,76 €",
+              "9,99 €/mes"
+            ],
+            [
+              "Gestionado APP 2",
+              "2 vCPU, 6 GB, 80 GB",
+              "5,99 €/mes",
+              "143,76 €",
+              "12,99 €/mes"
+            ],
+            [
+              "Gestionado APP 3",
+              "3 vCPU, 8 GB, 120 GB",
+              "8,49 €/mes",
+              "203,76 €",
+              "15,99 €/mes"
+            ],
+            [
+              "Gestionado APP 4",
+              "4 vCPU, 10 GB, 160 GB",
+              "9,99 €/mes",
+              "239,76 €",
+              "17,99 €/mes"
+            ],
+            [
+              "VPS KVM 1",
+              "1 vCPU, 4 GB, 50 GB",
+              "5,49 €/mes",
+              "131,76 €",
+              "11,99 €/mes"
+            ],
+            [
+              "VPS KVM 2, sin cupón",
+              "2 vCPU, 8 GB, 100 GB",
+              "7,79 €/mes",
+              "186,96 €",
+              "14,99 €/mes"
+            ],
+            [
+              "VPS KVM 2, con SONAR20 (estimación)",
+              "2 vCPU, 8 GB, 100 GB",
+              "≈ 6,23 €/mes",
+              "149,57 €",
+              "14,99 €/mes"
+            ],
+            [
+              "VPS KVM 4",
+              "4 vCPU, 16 GB, 200 GB",
+              "10,99 €/mes",
+              "263,76 €",
+              "27,99 €/mes"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Los 20% de SONAR20 los observamos en nuestra prueba en el carrito de Brasil; el total en euros, unos 149,57 € a 24 meses, es una estimación. Con los mismos 2 vCPU, el KVM 2 costaría entonces unos 5,81 € más que el APP 2 en los primeros 24 meses y trae 2 GB más de RAM y 20 GB más de disco. En la renovación, el APP 2 también sale más barato: 12,99 €/mes frente a 14,99 €/mes del KVM 2, sin el cupón.",
+          "En los planes mayores, el gestionado también renueva más barato que el VPS. En el Black Friday, la página del n8n gestionado anuncia 1.000 créditos de Hostinger gratis."
+        ]
+      },
+      {
+        "heading": "Copia de seguridad y qué llevarte si cambias",
+        "paragraphs": [
+          "En el VPS, Hostinger hace una copia de seguridad semanal gratis, que restauras desde el panel; la copia diaria es un complemento de pago. En el gestionado, la tabla comparativa de la propia Hostinger dice que las copias de seguridad todavía no están disponibles.",
+          "En cualquiera de los dos, la copia que es tuya sale del n8n. La documentación oficial manda guardar tres cosas:"
+        ],
+        "bullets": [
+          "**Los flujos:** `n8n export:workflow --backup --output=backups/latest/` los guarda todos en un directorio.",
+          "**Las credenciales:** `n8n export:credentials --all`.",
+          "**La clave de cifrado:** el n8n crea la clave en el primer inicio y la guarda en la carpeta `~/.n8n`. Sin ella, las credenciales restauradas no se abren."
+        ],
+        "postParagraphs": [
+          "La exportación por terminal no incluye usuarios, historial de ejecuciones, variables ni ajustes. Para una copia completa, la documentación indica la carpeta `.n8n` más la base de datos. Los flujos importados llegan desactivados al servidor nuevo."
+        ]
+      },
+      {
+        "heading": "Cuándo compensa el VPS",
+        "paragraphs": [
+          "El VPS compensa cuando el n8n crece: muchas ejecuciones a la vez u otros programas en la misma máquina. La base de datos no decide: el n8n gestionado ya usa PostgreSQL, según la documentación de Hostinger, y la documentación del n8n recomienda PostgreSQL para producción. Lo que el VPS añade es el queue mode, la forma de ejecutar el n8n a escala: la instancia principal recibe los disparadores, Redis, un programa de colas, ordena las ejecuciones, y los workers, procesos auxiliares, las ejecutan."
+        ],
+        "bullets": [
+          "muchas ejecuciones a la vez, que piden el queue mode (el VPS tiene la plantilla «n8n (queue mode)»);",
+          "otros programas en el mismo servidor, como una web o el OpenClaw: en el gestionado, cada plan ejecuta una sola app;",
+          "la copia de seguridad del panel, que el gestionado no tiene."
+        ],
+        "postParagraphs": [
+          "La documentación del n8n no fija un mínimo de CPU y memoria para producción. La instalación oficial con Docker Compose pide al menos 4 GB de RAM y 2 vCPU: el KVM 2 y el APP 2 cumplen los dos; el KVM 1 y el APP 1 tienen los 4 GB, con 1 vCPU."
+        ]
+      },
+      {
+        "heading": "Quién debe elegir cada uno",
+        "paragraphs": [
+          "**Elige el gestionado si:**"
+        ],
+        "bullets": [
+          "vas a ejecutar solo el n8n y no quieres instalar nada: Hostinger monta la app en 5 a 10 minutos;",
+          "miras el coste a largo plazo: renueva más barato que el VPS del mismo tamaño."
+        ],
+        "postParagraphs": [
+          "**Elige el VPS si:** quieres la copia de seguridad del panel, el queue mode listo u otros programas en la misma máquina; o quieres 2 vCPU al menor precio en los primeros 24 meses, con SONAR20. Actualizar y proteger el sistema queda de tu parte.",
+          "Si dudas, piensa en lo que guardas en el n8n. Si hay credenciales de clientes o flujos que no pueden parar, la copia de seguridad del VPS pesa más que la diferencia de precio."
+        ],
+        "emphasis": "Por los números de la tabla, quien quiere el n8n con copia de seguridad y espacio para crecer se queda con el VPS KVM 2: con SONAR20, la estimación es de unos 5,81 € más que el APP 2 en los primeros 24 meses, con más memoria y disco."
+      },
+      {
+        "heading": "Cupón SONAR20 y renovación",
+        "paragraphs": [
+          "Escribe **SONAR20** en el campo «Have a coupon code?» del carrito y comprueba la línea «Coupon applied» antes de pagar. En nuestra prueba del 29 de noviembre de 2026 en el carrito de Brasil, descontó 20% del KVM 2 de 24 meses (en euros, unos 37,39 €, una estimación) y fue rechazado como no válido en el APP 1, en los períodos de 1, 12 y 24 meses, y en el APP 2 de 24 meses, con el Black Friday en marcha. La renovación se cobra al precio de lista, sin el cupón. Mira [cómo usar SONAR20](/es/reviews/cupon-hostinger-codigo-de-referido) y la [página de Hostinger](/es/coupons/hostinger)."
+        ]
+      },
+      {
+        "heading": "Preguntas frecuentes",
+        "bullets": [
+          "¿Cuál es el cupón de Hostinger? Es SONAR20: 20% en el primer período de una compra nueva, escrito en el carrito del VPS. La renovación se cobra al precio de lista.",
+          "¿SONAR20 vale en el n8n gestionado? En nuestra prueba en el carrito de Brasil, no: rechazó el código en los planes APP 1 y APP 2. En el VPS KVM 2, dio 20% en el primer período; el total en tu moneda es una estimación.",
+          "¿Se puede pasar del n8n gestionado al VPS? No directamente: el plan gestionado no pasa a VPS. El camino es contratar el VPS, exportar los flujos y las credenciales e importarlos en el servidor nuevo, con la misma clave de cifrado.",
+          "¿Cuánta memoria necesita el n8n? La documentación no fija un mínimo para producción. La instalación con Docker Compose pide 4 GB de RAM y 2 vCPU, que el APP 2 y el KVM 2 cumplen.",
+          "¿El n8n gestionado tiene copia de seguridad? En nuestra lectura, la tabla comparativa de Hostinger decía que las copias del gestionado todavía no estaban disponibles. Guarda la exportación de los flujos y de las credenciales y la clave de cifrado.",
+          "¿El n8n de Hostinger es de pago? El n8n Community, la edición que se instala en el servidor, es gratis. Lo que se paga es el plan de Hostinger y, si lo usas, el modelo de IA."
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "vas a ejecutar solo el n8n, lo quieres en marcha en minutos y prefieres la renovación más barata (gestionado).",
+        "quieres la copia de seguridad del panel, el queue mode listo u otros programas en el mismo servidor (VPS)."
+      ],
+      "skipIf": [
+        "guardas credenciales de clientes en el n8n y cuentas con la copia de seguridad de Hostinger: en el gestionado, todavía no existe.",
+        "no quieres actualizar ni proteger el sistema del servidor: en el VPS, eso queda de tu parte."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "Usa SONAR20 en el carrito del VPS: 20% en el primer período de una compra nueva. En nuestra prueba, el código no entró en el gestionado; la renovación se cobra al precio de lista.",
+      "label": "Ver los planes VPS con SONAR20",
+      "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
+      "sponsored": true
+    },
+    "coupon": "SONAR20",
+    "affiliate": "hostinger",
+    "editorialNote": "Puedo recibir comisión por SONAR20 y por el enlace. No uso el n8n en Hostinger.",
+    "relatedArticles": [
+      {
+        "slug": "cupon-hostinger-codigo-de-referido"
+      },
+      {
+        "slug": "mejor-vps-para-openclaw"
+      },
+      {
+        "slug": "hostinger-renovacion-cupon-sonar20"
+      },
+      {
+        "slug": "vps-o-hosting-compartido-cual-elegir"
+      },
+      {
+        "slug": "hostinger-o-hetzner-vps"
+      }
+    ]
+  },
+  {
+    "id": 1575,
+    "slug": "n8n-hostinger-gere-ou-vps",
+    "locale": "fr",
+    "translationKey": "hostinger-n8n-gerenciado-ou-vps",
+    "hideFromPortugueseListings": true,
+    "title": "n8n chez Hostinger : géré ou VPS ? Prix, sauvegarde et ce qu'exige chaque option",
+    "seoTitle": "n8n chez Hostinger : géré ou VPS ? Prix et choix",
+    "type": "Guide d'hébergement",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "Édition et analyse",
+      "initials": "BL"
+    },
+    "authors": [
+      {
+        "name": "Bruno Luiz",
+        "slug": "bruno-luiz",
+        "role": "Édition et analyse",
+        "initials": "BL"
+      }
+    ],
+    "description": "Le n8n géré ne fait tourner qu'une appli et renouvelle moins cher ; le VPS accepte SONAR20 et offre la sauvegarde du panneau et le queue mode prêt. Prix sur 24 mois.",
+    "metaDescription": "n8n chez Hostinger avec SONAR20 : 20 % sur le VPS, refusé sur le géré. Prix sur 24 mois, renouvellement, sauvegarde et quel forfait choisir.",
+    "publishedAt": "29 novembre 2026",
+    "publishedAtISO": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "draft": false,
+    "isNew": true,
+    "image": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-fr.webp",
+    "imageAlt": "Couverture avec le logo de Hostinger et les textes «n8n : géré ou VPS ?» et SONAR20.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "Réponse rapide",
+        "paragraphs": [
+          "Choisissez le n8n géré si vous voulez l'automatisation en marche en quelques minutes et ne ferez tourner que n8n. Choisissez le VPS si vous voulez la sauvegarde du panneau, le queue mode prêt ou d'autres programmes sur le même serveur. Dans notre test sur le panier brésilien, SONAR20 a donné 20 % sur le VPS et a été refusé sur le géré : à ce taux, le KVM 2 coûterait environ 5,81 € de plus que l'APP 2 sur 24 mois (estimation), et le tableau des prix montre le détail."
+        ]
+      },
+      {
+        "heading": "Géré ou VPS : ce qui change",
+        "paragraphs": [
+          "Hostinger vend n8n de deux façons. Le géré est l'offre « Applications gérées » : chaque forfait fait tourner une seule appli (n8n, OpenClaw, Hermes Agent ou Paperclip) sur une machine virtuelle dédiée, et l'installation prend de 5 à 10 minutes. Le VPS est un serveur virtuel à vous, où n8n s'installe par un modèle prêt au moment de l'achat, avec des options comme « n8n », « n8n (queue mode) » et « n8n with AI Assistant ».",
+          "Les différences qui comptent, d'après le centre d'aide de Hostinger et le panier :"
+        ],
+        "comparisonTable": {
+          "headers": [
+            "",
+            "Géré (Applications gérées)",
+            "VPS (KVM)"
+          ],
+          "rows": [
+            [
+              "Combien d'applis",
+              "Une par forfait",
+              "Autant que le serveur peut en porter"
+            ],
+            [
+              "Sauvegarde",
+              "Pas encore disponible",
+              "Hebdomadaire gratuite ; quotidienne en supplément payant"
+            ],
+            [
+              "SONAR20 dans notre test",
+              "Refusé",
+              "Accepté sur le KVM 2"
+            ],
+            [
+              "Accès root (contrôle total du système)",
+              "Oui, par SSH ou console web",
+              "Oui"
+            ],
+            [
+              "Devient VPS ensuite",
+              "Non",
+              "—"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Un forfait d'Applications gérées ne peut pas être converti en forfait VPS. Qui commence sur le géré et veut ensuite le VPS doit souscrire le VPS et y porter les flux par l'export de n8n."
+        ],
+        "image": {
+          "src": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-fr.webp",
+          "alt": "Tableau à deux colonnes, Géré et VPS : une appli par forfait ou plusieurs ; sauvegarde pas encore disponible ou hebdomadaire gratuite ; SONAR20 refusé ou accepté sur le KVM 2 ; le géré ne devient pas un VPS ensuite.",
+          "caption": "D'après le centre d'aide de Hostinger et notre test au panier."
+        }
+      },
+      {
+        "heading": "Combien ça coûte vraiment",
+        "paragraphs": [
+          "Les prix sont ceux de forfaits de 24 mois payés d'un coup, en euros et hors TVA, lus le 29/11/2026, pendant le Black Friday de Hostinger. Le vCPU est le cœur de processeur virtuel du forfait. Comparez le total de la période, pas la mensualité seule :"
+        ],
+        "comparisonTable": {
+          "headers": [
+            "Forfait",
+            "Ressources",
+            "Prix d'entrée",
+            "Total sur 24 mois",
+            "Renouvellement"
+          ],
+          "rows": [
+            [
+              "Géré APP 1",
+              "1 vCPU, 4 Go de RAM, 40 Go",
+              "3,99 €/mois",
+              "95,76 €",
+              "9,99 €/mois"
+            ],
+            [
+              "Géré APP 2",
+              "2 vCPU, 6 Go, 80 Go",
+              "5,99 €/mois",
+              "143,76 €",
+              "12,99 €/mois"
+            ],
+            [
+              "Géré APP 3",
+              "3 vCPU, 8 Go, 120 Go",
+              "8,49 €/mois",
+              "203,76 €",
+              "15,99 €/mois"
+            ],
+            [
+              "Géré APP 4",
+              "4 vCPU, 10 Go, 160 Go",
+              "9,99 €/mois",
+              "239,76 €",
+              "17,99 €/mois"
+            ],
+            [
+              "VPS KVM 1",
+              "1 vCPU, 4 Go, 50 Go",
+              "5,49 €/mois",
+              "131,76 €",
+              "11,99 €/mois"
+            ],
+            [
+              "VPS KVM 2, sans code",
+              "2 vCPU, 8 Go, 100 Go",
+              "7,79 €/mois",
+              "186,96 €",
+              "14,99 €/mois"
+            ],
+            [
+              "VPS KVM 2, avec SONAR20 (estimation)",
+              "2 vCPU, 8 Go, 100 Go",
+              "≈ 6,23 €/mois",
+              "149,57 €",
+              "14,99 €/mois"
+            ],
+            [
+              "VPS KVM 4",
+              "4 vCPU, 16 Go, 200 Go",
+              "10,99 €/mois",
+              "263,76 €",
+              "27,99 €/mois"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Les 20 % de SONAR20 ont été observés dans notre test sur le panier brésilien ; le total en euros, environ 149,57 € sur 24 mois, est une estimation. Avec les mêmes 2 vCPU, le KVM 2 coûterait alors environ 5,81 € de plus que l'APP 2 sur les 24 premiers mois, et apporte 2 Go de RAM et 20 Go de disque en plus. Au renouvellement, l'APP 2 reste aussi moins cher : 12,99 €/mois, contre 14,99 €/mois pour le KVM 2, sans le code.",
+          "Sur les forfaits plus grands, le géré renouvelle aussi moins cher que le VPS. Pendant le Black Friday, la page du n8n géré annonce 1 000 crédits Hostinger offerts."
+        ]
+      },
+      {
+        "heading": "Sauvegarde, et quoi emporter si vous changez",
+        "paragraphs": [
+          "Sur le VPS, Hostinger fait une sauvegarde hebdomadaire gratuite, que vous restaurez par le panneau ; la sauvegarde quotidienne est un supplément payant. Sur le géré, le tableau comparatif de Hostinger lui-même dit que les sauvegardes ne sont pas encore disponibles.",
+          "Dans les deux cas, la copie qui est à vous vient de n8n. La documentation officielle demande de garder trois choses :"
+        ],
+        "bullets": [
+          "**Les flux :** `n8n export:workflow --backup --output=backups/latest/` les écrit tous dans un répertoire.",
+          "**Les identifiants :** `n8n export:credentials --all`.",
+          "**La clé de chiffrement :** n8n crée la clé au premier démarrage et la garde dans le dossier `~/.n8n`. Sans elle, les identifiants restaurés ne s'ouvrent pas."
+        ],
+        "postParagraphs": [
+          "L'export du terminal n'emporte ni les utilisateurs, ni l'historique des exécutions, ni les variables, ni les réglages. Pour une copie complète, la documentation indique le dossier `.n8n` plus la base de données. Les flux importés arrivent désactivés sur le nouveau serveur."
+        ]
+      },
+      {
+        "heading": "Quand le VPS devient intéressant",
+        "paragraphs": [
+          "Le VPS devient intéressant quand n8n grandit : beaucoup d'exécutions en même temps ou d'autres programmes sur la même machine. La base de données ne tranche pas : le n8n géré utilise déjà PostgreSQL, selon la documentation de Hostinger, et la documentation de n8n recommande PostgreSQL pour la production. Ce que le VPS apporte en plus, c'est le queue mode, la façon de faire tourner n8n à grande échelle : l'instance principale reçoit les déclencheurs, Redis, un programme de file d'attente, met les exécutions en ordre, et les workers, des processus auxiliaires, les exécutent."
+        ],
+        "bullets": [
+          "beaucoup d'exécutions en même temps, qui demandent le queue mode (le VPS a le modèle « n8n (queue mode) ») ;",
+          "d'autres programmes sur le même serveur, comme un site ou OpenClaw : sur le géré, chaque forfait ne fait tourner qu'une appli ;",
+          "la sauvegarde du panneau, que le géré n'a pas."
+        ],
+        "postParagraphs": [
+          "La documentation de n8n ne fixe pas de minimum de processeur et de mémoire pour la production. L'installation officielle par Docker Compose demande au moins 4 Go de RAM et 2 vCPU : le KVM 2 et l'APP 2 remplissent les deux ; le KVM 1 et l'APP 1 ont les 4 Go, avec 1 vCPU."
+        ]
+      },
+      {
+        "heading": "Qui doit choisir quoi",
+        "paragraphs": [
+          "**Choisissez le géré si :**"
+        ],
+        "bullets": [
+          "vous ne ferez tourner que n8n et ne voulez rien installer : Hostinger monte l'appli en 5 à 10 minutes ;",
+          "vous regardez le coût à long terme : il renouvelle moins cher que le VPS de même taille."
+        ],
+        "postParagraphs": [
+          "**Choisissez le VPS si :** vous voulez la sauvegarde du panneau, le queue mode prêt ou d'autres programmes sur la même machine ; ou si vous voulez 2 vCPU au plus petit écart de prix sur les 24 premiers mois, avec SONAR20. Mettre à jour et protéger le système reste à votre charge.",
+          "Dans le doute, pensez à ce que vous gardez dans n8n. S'il y a des identifiants de clients ou des flux qui ne doivent pas s'arrêter, la sauvegarde du VPS pèse plus que la différence de prix."
+        ],
+        "emphasis": "D'après les chiffres du tableau, qui veut n8n avec sauvegarde et de la place pour grandir prend le VPS KVM 2 : avec SONAR20, l'estimation est d'environ 5,81 € de plus que l'APP 2 sur 24 mois, avec plus de mémoire et de disque."
+      },
+      {
+        "heading": "Code SONAR20 et renouvellement",
+        "paragraphs": [
+          "Saisissez **SONAR20** dans le champ « Have a coupon code? » du panier et vérifiez la ligne « Coupon applied » avant de payer. Dans notre test du 29/11/2026 sur le panier brésilien, il a retiré 20 % du KVM 2 de 24 mois (en euros, environ 37,39 €, une estimation) et a été refusé sur l'APP 1, pour les périodes de 1, 12 et 24 mois, et sur l'APP 2 de 24 mois, avec le Black Friday en cours. Le renouvellement est facturé au tarif catalogue, sans le code. Voyez [comment utiliser SONAR20](/fr/reviews/code-promo-hostinger-parrainage) et la [page Hostinger](/fr/coupons/hostinger)."
+        ]
+      },
+      {
+        "heading": "Questions fréquentes",
+        "bullets": [
+          "Quel est le code promo de Hostinger ? C'est SONAR20 : 20 % sur la première période d'un nouvel achat, saisi dans le panier du VPS. Le renouvellement est facturé au tarif catalogue.",
+          "SONAR20 fonctionne-t-il sur le n8n géré ? Dans notre test sur le panier brésilien, non : il a refusé le code sur les forfaits APP 1 et APP 2. Sur le VPS KVM 2, il a donné 20 % sur la première période ; le total dans votre devise est une estimation.",
+          "Peut-on passer du n8n géré au VPS ? Pas directement : le forfait géré ne devient pas un VPS. Il faut souscrire le VPS, exporter les flux et les identifiants et les importer sur le nouveau serveur, avec la même clé de chiffrement.",
+          "De combien de mémoire n8n a-t-il besoin ? La documentation ne fixe pas de minimum pour la production. L'installation par Docker Compose demande 4 Go de RAM et 2 vCPU, ce que l'APP 2 et le KVM 2 remplissent.",
+          "Le n8n géré a-t-il une sauvegarde ? Dans notre lecture, le tableau comparatif de Hostinger disait que les sauvegardes du géré n'étaient pas encore disponibles. Gardez l'export des flux et des identifiants et la clé de chiffrement.",
+          "Le n8n de Hostinger est-il payant ? n8n Community, l'édition qui s'installe sur le serveur, est gratuit. Ce qu'on paie, c'est le forfait Hostinger et, si vous l'utilisez, le modèle d'IA."
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "vous ne ferez tourner que n8n, le voulez en marche en quelques minutes et préférez le renouvellement le moins cher (géré).",
+        "vous voulez la sauvegarde du panneau, le queue mode prêt ou d'autres programmes sur le même serveur (VPS)."
+      ],
+      "skipIf": [
+        "vous gardez des identifiants de clients dans n8n et comptez sur la sauvegarde de Hostinger : sur le géré, elle n'existe pas encore.",
+        "vous ne voulez ni mettre à jour ni protéger le système du serveur : sur le VPS, cela reste à votre charge."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "Saisissez SONAR20 dans le panier du VPS : 20 % sur la première période d'un nouvel achat. Dans notre test, le code n'est pas passé sur le géré ; le renouvellement est facturé au tarif catalogue.",
+      "label": "Voir les forfaits VPS avec SONAR20",
+      "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
+      "sponsored": true
+    },
+    "coupon": "SONAR20",
+    "affiliate": "hostinger",
+    "editorialNote": "Je peux toucher une commission sur SONAR20 et sur le lien. Je n'utilise pas n8n chez Hostinger.",
+    "relatedArticles": [
+      {
+        "slug": "code-promo-hostinger-parrainage"
+      },
+      {
+        "slug": "meilleur-vps-pour-openclaw"
+      },
+      {
+        "slug": "hostinger-renouvellement-code-sonar20"
+      },
+      {
+        "slug": "vps-ou-hebergement-mutualise"
+      },
+      {
+        "slug": "hostinger-ou-hetzner-vps-comparatif"
+      }
+    ]
+  },
+  {
+    "id": 1576,
+    "slug": "n8n-hostinger-verwaltet-oder-vps",
+    "locale": "de",
+    "translationKey": "hostinger-n8n-gerenciado-ou-vps",
+    "hideFromPortugueseListings": true,
+    "title": "n8n bei Hostinger: verwaltet oder VPS? Preis, Backup und was jede Variante verlangt",
+    "seoTitle": "n8n bei Hostinger: verwaltet oder VPS? Preis und Wahl",
+    "type": "Hosting-Ratgeber",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "Redaktion und Analyse",
+      "initials": "BL"
+    },
+    "authors": [
+      {
+        "name": "Bruno Luiz",
+        "slug": "bruno-luiz",
+        "role": "Redaktion und Analyse",
+        "initials": "BL"
+      }
+    ],
+    "description": "Das verwaltete n8n betreibt nur eine App und verlängert günstiger; der VPS akzeptiert SONAR20 und bietet Backup im Panel sowie den Queue-Modus fertig. Preise für 24 Monate.",
+    "metaDescription": "n8n bei Hostinger mit SONAR20: 20 % Rabatt auf den VPS, beim verwalteten Tarif abgelehnt. Preis für 24 Monate, Verlängerung, Backup und Tarifwahl.",
+    "publishedAt": "29. November 2026",
+    "publishedAtISO": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "draft": false,
+    "isNew": true,
+    "image": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-de.webp",
+    "imageAlt": "Titelbild mit dem Hostinger-Logo und den Texten «n8n: verwaltet oder VPS?» und SONAR20.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "Kurze Antwort",
+        "paragraphs": [
+          "Wählen Sie das verwaltete n8n, wenn die Automatisierung in wenigen Minuten laufen soll und Sie nur n8n betreiben. Wählen Sie den VPS, wenn Sie das Backup im Panel, den fertigen Queue-Modus oder weitere Programme auf demselben Server wollen. In unserem Test im brasilianischen Warenkorb gab SONAR20 20 % auf den VPS und wurde beim verwalteten Tarif abgelehnt: Mit diesem Satz würde der KVM 2 über 24 Monate nur etwa 5,81 € mehr kosten als der APP 2 (Schätzung), die Details zeigt die Preistabelle."
+        ]
+      },
+      {
+        "heading": "Verwaltet oder VPS: was sich unterscheidet",
+        "paragraphs": [
+          "Hostinger verkauft n8n auf zwei Wegen. Die verwaltete Variante ist der Tarif „Verwaltete Apps“: Jeder Tarif betreibt nur eine App (n8n, OpenClaw, Hermes Agent oder Paperclip) auf einer eigenen virtuellen Maschine, und die Installation dauert 5 bis 10 Minuten. Der VPS ist ein eigener virtueller Server, auf dem n8n beim Kauf über eine fertige Vorlage installiert wird, mit Optionen wie „n8n“, „n8n (queue mode)“ und „n8n with AI Assistant“.",
+          "Die Unterschiede, die zählen, laut Hilfecenter von Hostinger und Warenkorb:"
+        ],
+        "comparisonTable": {
+          "headers": [
+            "",
+            "Verwaltet (Verwaltete Apps)",
+            "VPS (KVM)"
+          ],
+          "rows": [
+            [
+              "Wie viele Apps",
+              "Eine pro Tarif",
+              "So viele, wie auf den Server passen"
+            ],
+            [
+              "Backup",
+              "Noch nicht verfügbar",
+              "Wöchentlich gratis; tägliches Backup gegen Aufpreis"
+            ],
+            [
+              "SONAR20 in unserem Test",
+              "Abgelehnt",
+              "Angenommen beim KVM 2"
+            ],
+            [
+              "Root-Zugriff (volle Kontrolle über das System)",
+              "Ja, per SSH oder Web-Konsole",
+              "Ja"
+            ],
+            [
+              "Später zum VPS",
+              "Nein",
+              "—"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Ein Tarif der Verwalteten Apps lässt sich nicht in einen VPS-Tarif umwandeln. Wer mit der verwalteten Variante beginnt und später den VPS will, muss den VPS buchen und die Workflows über den n8n-Export mitnehmen."
+        ],
+        "image": {
+          "src": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-de.webp",
+          "alt": "Tafel mit zwei Spalten, Verwaltet und VPS: eine App pro Tarif oder mehrere; Backup noch nicht verfügbar oder wöchentlich gratis; SONAR20 abgelehnt oder angenommen beim KVM 2; der verwaltete Tarif wird später nicht zum VPS.",
+          "caption": "Laut Hilfecenter von Hostinger und unserem Test im Warenkorb."
+        }
+      },
+      {
+        "heading": "Was es wirklich kostet",
+        "paragraphs": [
+          "Die Preise gelten für Tarife mit 24 Monaten Laufzeit, in einer Zahlung, in Euro und ohne Mehrwertsteuer, abgelesen am 29.11.2026 während des Black Friday von Hostinger. vCPU ist der virtuelle Prozessorkern des Tarifs. Vergleichen Sie die Summe des Zeitraums, nicht den einzelnen Monatspreis:"
+        ],
+        "comparisonTable": {
+          "headers": [
+            "Tarif",
+            "Ausstattung",
+            "Einstiegspreis",
+            "Summe für 24 Monate",
+            "Verlängerung"
+          ],
+          "rows": [
+            [
+              "Verwaltet APP 1",
+              "1 vCPU, 4 GB RAM, 40 GB",
+              "3,99 €/Monat",
+              "95,76 €",
+              "9,99 €/Monat"
+            ],
+            [
+              "Verwaltet APP 2",
+              "2 vCPU, 6 GB, 80 GB",
+              "5,99 €/Monat",
+              "143,76 €",
+              "12,99 €/Monat"
+            ],
+            [
+              "Verwaltet APP 3",
+              "3 vCPU, 8 GB, 120 GB",
+              "8,49 €/Monat",
+              "203,76 €",
+              "15,99 €/Monat"
+            ],
+            [
+              "Verwaltet APP 4",
+              "4 vCPU, 10 GB, 160 GB",
+              "9,99 €/Monat",
+              "239,76 €",
+              "17,99 €/Monat"
+            ],
+            [
+              "VPS KVM 1",
+              "1 vCPU, 4 GB, 50 GB",
+              "5,49 €/Monat",
+              "131,76 €",
+              "11,99 €/Monat"
+            ],
+            [
+              "VPS KVM 2, ohne Code",
+              "2 vCPU, 8 GB, 100 GB",
+              "7,79 €/Monat",
+              "186,96 €",
+              "14,99 €/Monat"
+            ],
+            [
+              "VPS KVM 2, mit SONAR20 (Schätzung)",
+              "2 vCPU, 8 GB, 100 GB",
+              "≈ 6,23 €/Monat",
+              "149,57 €",
+              "14,99 €/Monat"
+            ],
+            [
+              "VPS KVM 4",
+              "4 vCPU, 16 GB, 200 GB",
+              "10,99 €/Monat",
+              "263,76 €",
+              "27,99 €/Monat"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Die 20 % von SONAR20 haben wir in unserem Test im brasilianischen Warenkorb beobachtet; die Summe in Euro, etwa 149,57 € für 24 Monate, ist eine Schätzung. Bei gleichen 2 vCPU würde der KVM 2 dann in den ersten 24 Monaten nur etwa 5,81 € mehr kosten als der APP 2 und bringt 2 GB RAM und 20 GB Speicher mehr. Bei der Verlängerung bleibt der APP 2 ebenfalls günstiger: 12,99 €/Monat gegenüber 14,99 €/Monat für den KVM 2, ohne den Code.",
+          "Bei den größeren Tarifen verlängert die verwaltete Variante ebenfalls günstiger als der VPS. Im Black Friday wirbt die Seite des verwalteten n8n mit 1.000 geschenkten Hostinger-Guthaben."
+        ]
+      },
+      {
+        "heading": "Backup und was Sie bei einem Wechsel mitnehmen",
+        "paragraphs": [
+          "Beim VPS macht Hostinger ein wöchentliches Gratis-Backup, das Sie über das Panel wiederherstellen; das tägliche Backup ist ein kostenpflichtiger Zusatz. Bei der verwalteten Variante sagt die Vergleichstabelle von Hostinger selbst, dass Backups noch nicht verfügbar sind.",
+          "In beiden Fällen kommt die Kopie, die Ihnen gehört, von n8n. Die offizielle Dokumentation verlangt, drei Dinge zu sichern:"
+        ],
+        "bullets": [
+          "**Die Workflows:** `n8n export:workflow --backup --output=backups/latest/` schreibt alle in ein Verzeichnis.",
+          "**Die Zugangsdaten:** `n8n export:credentials --all`.",
+          "**Der Verschlüsselungsschlüssel:** n8n erzeugt den Schlüssel beim ersten Start und legt ihn im Ordner `~/.n8n` ab. Ohne ihn lassen sich wiederhergestellte Zugangsdaten nicht öffnen."
+        ],
+        "postParagraphs": [
+          "Der Export im Terminal enthält weder Benutzer noch Ausführungsverlauf, Variablen oder Einstellungen. Für eine vollständige Kopie nennt die Dokumentation den Ordner `.n8n` plus die Datenbank. Importierte Workflows kommen auf dem neuen Server deaktiviert an."
+        ]
+      },
+      {
+        "heading": "Wann sich der VPS lohnt",
+        "paragraphs": [
+          "Der VPS lohnt sich, wenn n8n wächst: viele gleichzeitige Ausführungen oder weitere Programme auf derselben Maschine. Die Datenbank entscheidet nicht: Das verwaltete n8n nutzt laut Dokumentation von Hostinger bereits PostgreSQL, und die n8n-Dokumentation empfiehlt PostgreSQL für die Produktion. Was der VPS zusätzlich bringt, ist der Queue-Modus, die Art, n8n in großem Maßstab zu betreiben: Die Haupt-Instanz nimmt die Auslöser entgegen, Redis, ein Warteschlangen-Programm, ordnet die Ausführungen, und die Worker, Hilfsprozesse, führen sie aus."
+        ],
+        "bullets": [
+          "viele gleichzeitige Ausführungen, die den Queue-Modus verlangen (der VPS hat die Vorlage „n8n (queue mode)“);",
+          "weitere Programme auf demselben Server, etwa eine Website oder OpenClaw: Bei der verwalteten Variante betreibt jeder Tarif nur eine App;",
+          "das Backup im Panel, das die verwaltete Variante nicht hat."
+        ],
+        "postParagraphs": [
+          "Die n8n-Dokumentation legt kein Minimum an CPU und Speicher für die Produktion fest. Die offizielle Installation mit Docker Compose verlangt mindestens 4 GB RAM und 2 vCPU: Der KVM 2 und der APP 2 erfüllen beides; der KVM 1 und der APP 1 haben die 4 GB, aber 1 vCPU."
+        ]
+      },
+      {
+        "heading": "Wer was wählen sollte",
+        "paragraphs": [
+          "**Wählen Sie die verwaltete Variante, wenn:**"
+        ],
+        "bullets": [
+          "Sie nur n8n betreiben und nichts installieren wollen: Hostinger baut die App in 5 bis 10 Minuten auf;",
+          "Sie auf die langfristigen Kosten schauen: Sie verlängert günstiger als der gleich große VPS."
+        ],
+        "postParagraphs": [
+          "**Wählen Sie den VPS, wenn:** Sie das Backup im Panel, den fertigen Queue-Modus oder weitere Programme auf derselben Maschine wollen; oder wenn Sie 2 vCPU mit dem geringsten Aufpreis in den ersten 24 Monaten wollen, mit SONAR20. Das System zu aktualisieren und zu schützen bleibt bei Ihnen.",
+          "Im Zweifel denken Sie daran, was Sie in n8n ablegen. Wenn dort Zugangsdaten von Kunden liegen oder Workflows, die nicht stehen dürfen, wiegt das Backup des VPS schwerer als der Preisunterschied."
+        ],
+        "emphasis": "Nach den Zahlen der Tabelle nimmt, wer n8n mit Backup und Platz zum Wachsen will, den VPS KVM 2: Mit SONAR20 liegt die Schätzung bei etwa 5,81 € mehr als beim APP 2 über 24 Monate, mit mehr Speicher und Festplatte."
+      },
+      {
+        "heading": "Gutschein SONAR20 und Verlängerung",
+        "paragraphs": [
+          "Geben Sie **SONAR20** im Feld „Have a coupon code?“ des Warenkorbs ein und prüfen Sie vor der Zahlung die Zeile „Coupon applied“. In unserem Test vom 29.11.2026 im brasilianischen Warenkorb nahm er 20 % vom KVM 2 mit 24 Monaten ab (in Euro etwa 37,39 €, eine Schätzung) und wurde beim APP 1 für die Laufzeiten 1, 12 und 24 Monate sowie beim APP 2 mit 24 Monaten abgelehnt, bei laufendem Black Friday. Die Verlängerung wird zum Listenpreis berechnet, ohne den Code. Lesen Sie [wie Sie SONAR20 verwenden](/de/reviews/hostinger-gutschein-empfehlungscode) und die [Hostinger-Seite](/de/coupons/hostinger)."
+        ]
+      },
+      {
+        "heading": "Häufige Fragen",
+        "bullets": [
+          "Wie lautet der Hostinger-Gutschein? Es ist SONAR20: 20 % im ersten Zeitraum eines Neukaufs, im Warenkorb des VPS eingegeben. Die Verlängerung wird zum Listenpreis berechnet.",
+          "Gilt SONAR20 für das verwaltete n8n? In unserem Test im brasilianischen Warenkorb nicht: Er lehnte den Code bei den Tarifen APP 1 und APP 2 ab. Beim VPS KVM 2 gab er 20 % im ersten Zeitraum; die Summe in Ihrer Währung ist eine Schätzung.",
+          "Kann man vom verwalteten n8n zum VPS wechseln? Nicht direkt: Der verwaltete Tarif wird nicht zum VPS. Der Weg ist, den VPS zu buchen, Workflows und Zugangsdaten zu exportieren und auf dem neuen Server mit demselben Verschlüsselungsschlüssel zu importieren.",
+          "Wie viel Speicher braucht n8n? Die Dokumentation legt für die Produktion kein Minimum fest. Die Installation mit Docker Compose verlangt 4 GB RAM und 2 vCPU, was der APP 2 und der KVM 2 erfüllen.",
+          "Hat das verwaltete n8n ein Backup? Nach unserer Lesart sagte die Vergleichstabelle von Hostinger, dass Backups der verwalteten Variante noch nicht verfügbar waren. Sichern Sie den Export der Workflows und Zugangsdaten sowie den Verschlüsselungsschlüssel.",
+          "Kostet das n8n von Hostinger etwas? n8n Community, die Edition zur Installation auf dem Server, ist kostenlos. Bezahlt wird der Hostinger-Tarif und, wenn Sie es nutzen, das KI-Modell."
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "Sie nur n8n betreiben, es in wenigen Minuten laufen haben wollen und die günstigste Verlängerung bevorzugen (verwaltet).",
+        "Sie das Backup im Panel, den fertigen Queue-Modus oder weitere Programme auf demselben Server wollen (VPS)."
+      ],
+      "skipIf": [
+        "Sie Zugangsdaten von Kunden in n8n ablegen und auf das Backup von Hostinger zählen: Bei der verwalteten Variante gibt es das noch nicht.",
+        "Sie das System des Servers weder aktualisieren noch schützen wollen: Beim VPS bleibt das bei Ihnen."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "Geben Sie SONAR20 im Warenkorb des VPS ein: 20 % im ersten Zeitraum eines Neukaufs. In unserem Test wurde der Code beim verwalteten Tarif nicht angenommen; die Verlängerung wird zum Listenpreis berechnet.",
+      "label": "VPS-Tarife mit SONAR20 ansehen",
+      "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
+      "sponsored": true
+    },
+    "coupon": "SONAR20",
+    "affiliate": "hostinger",
+    "editorialNote": "Ich kann für SONAR20 und den Link eine Provision erhalten. Ich nutze n8n bei Hostinger nicht.",
+    "relatedArticles": [
+      {
+        "slug": "hostinger-gutschein-empfehlungscode"
+      },
+      {
+        "slug": "bester-vps-fuer-openclaw"
+      },
+      {
+        "slug": "hostinger-verlaengerung-code-sonar20"
+      },
+      {
+        "slug": "vps-oder-shared-hosting"
+      },
+      {
+        "slug": "hostinger-oder-hetzner-vps"
+      }
+    ]
+  },
+  {
+    "id": 1577,
+    "slug": "n8n-hostinger-gestito-o-vps",
+    "locale": "it",
+    "translationKey": "hostinger-n8n-gerenciado-ou-vps",
+    "title": "n8n su Hostinger: gestito o VPS? Prezzo, backup e cosa richiede ciascuno",
+    "seoTitle": "n8n su Hostinger: gestito o VPS? Prezzo e scelta",
+    "type": "Guida all'hosting",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "Redazione e analisi",
+      "initials": "BL"
+    },
+    "authors": [
+      {
+        "name": "Bruno Luiz",
+        "slug": "bruno-luiz",
+        "role": "Redazione e analisi",
+        "initials": "BL"
+      }
+    ],
+    "description": "L'n8n gestito fa girare una sola app e rinnova a meno; il VPS accetta SONAR20, ha il backup nel pannello e il queue mode pronto. Prezzi a 24 mesi e a chi serve ciascuno.",
+    "metaDescription": "SONAR20 dà il 20% sul VPS di Hostinger per n8n e non vale sul gestito. Prezzo a 24 mesi, rinnovo, backup e quale piano scegliere.",
+    "publishedAt": "29 novembre 2026",
+    "publishedAtISO": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-it.webp",
+    "imageAlt": "Copertina con il logo Hostinger e i testi «n8n: gestito o VPS?» e SONAR20.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "Risposta rapida",
+        "paragraphs": [
+          "Scegli l'n8n gestito se vuoi l'automazione attiva in pochi minuti e farai girare solo n8n. Scegli il VPS se vuoi il backup nel pannello, il queue mode pronto o altri programmi sullo stesso server. Nel nostro test nel carrello brasiliano, SONAR20 ha dato il 20% sul VPS ed è stato rifiutato sul gestito; a quel tasso, il KVM 2 costerebbe circa 5,81 € in più dell'APP 2 su 24 mesi (stima), e la tabella dei prezzi mostra il conto."
+        ]
+      },
+      {
+        "heading": "Gestito o VPS: cosa cambia",
+        "paragraphs": [
+          "Hostinger vende n8n in due modi. Il gestito è il piano «Managed apps» (app gestite): ogni piano fa girare una sola app (n8n, OpenClaw, Hermes Agent o Paperclip) su una macchina virtuale dedicata, e l'installazione richiede da 5 a 10 minuti. Il VPS è un server virtuale tutto tuo, in cui n8n entra con un modello pronto al momento dell'acquisto, con opzioni come «n8n», «n8n (queue mode)» e «n8n with AI Assistant».",
+          "Le differenze che pesano, dal centro assistenza di Hostinger e dal carrello:"
+        ],
+        "comparisonTable": {
+          "headers": [
+            "",
+            "Gestito (Managed apps)",
+            "VPS (KVM)"
+          ],
+          "rows": [
+            [
+              "Quante app",
+              "Una per piano",
+              "Quante ne entrano nel server"
+            ],
+            [
+              "Backup",
+              "Non ancora disponibile",
+              "Settimanale gratis; quello giornaliero è un extra a pagamento"
+            ],
+            [
+              "SONAR20 nel nostro test",
+              "Rifiutato",
+              "Accettato sul KVM 2"
+            ],
+            [
+              "Accesso root (controllo totale del sistema)",
+              "Sì, via SSH o console web",
+              "Sì"
+            ],
+            [
+              "Diventa VPS dopo",
+              "No",
+              "—"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Un piano Managed apps non si può trasformare in un piano VPS. Chi parte dal gestito e poi vuole il VPS deve acquistare il VPS e portare i flussi con l'export di n8n."
+        ],
+        "image": {
+          "src": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-it.webp",
+          "alt": "Tabella con due colonne, Gestito e VPS: un'app per piano o più di una; backup non ancora disponibile o settimanale gratis; SONAR20 rifiutato o accettato sul KVM 2; il gestito non diventa VPS dopo.",
+          "caption": "Dal centro assistenza di Hostinger e dal nostro test nel carrello."
+        }
+      },
+      {
+        "heading": "Quanto costa davvero",
+        "paragraphs": [
+          "I prezzi sono di piani di 24 mesi, pagati in una volta, letti il 29 novembre 2026, durante il Black Friday di Hostinger, in euro e senza IVA. vCPU è il core di processore virtuale del piano. Confronta il totale del periodo, non la mensilità isolata:"
+        ],
+        "comparisonTable": {
+          "headers": [
+            "Piano",
+            "Risorse",
+            "Prezzo d'ingresso",
+            "Totale 24 mesi",
+            "Rinnovo"
+          ],
+          "rows": [
+            [
+              "Gestito APP 1",
+              "1 vCPU, 4 GB di RAM, 40 GB",
+              "3,99 €/mese",
+              "95,76 €",
+              "9,99 €/mese"
+            ],
+            [
+              "Gestito APP 2",
+              "2 vCPU, 6 GB, 80 GB",
+              "5,99 €/mese",
+              "143,76 €",
+              "12,99 €/mese"
+            ],
+            [
+              "Gestito APP 3",
+              "3 vCPU, 8 GB, 120 GB",
+              "8,49 €/mese",
+              "203,76 €",
+              "15,99 €/mese"
+            ],
+            [
+              "Gestito APP 4",
+              "4 vCPU, 10 GB, 160 GB",
+              "9,99 €/mese",
+              "239,76 €",
+              "17,99 €/mese"
+            ],
+            [
+              "VPS KVM 1",
+              "1 vCPU, 4 GB, 50 GB",
+              "5,49 €/mese",
+              "131,76 €",
+              "11,99 €/mese"
+            ],
+            [
+              "VPS KVM 2, senza coupon",
+              "2 vCPU, 8 GB, 100 GB",
+              "7,79 €/mese",
+              "186,96 €",
+              "14,99 €/mese"
+            ],
+            [
+              "VPS KVM 2, con SONAR20 (stima)",
+              "2 vCPU, 8 GB, 100 GB",
+              "≈ 6,23 €/mese",
+              "149,57 €",
+              "14,99 €/mese"
+            ],
+            [
+              "VPS KVM 4",
+              "4 vCPU, 16 GB, 200 GB",
+              "10,99 €/mese",
+              "263,76 €",
+              "27,99 €/mese"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Il 20% di SONAR20 l'abbiamo osservato nel nostro test nel carrello brasiliano; il totale in euro, circa 149,57 € su 24 mesi, è una stima. Con quel totale, il KVM 2 costerebbe circa 5,81 € in più dell'APP 2 nei primi 24 mesi e porta 2 GB di RAM e 20 GB di disco in più. Al rinnovo l'APP 2 resta più conveniente anche qui: 12,99 €/mese contro 14,99 €/mese del KVM 2, senza coupon.",
+          "Nei piani più grandi, il gestito rinnova a meno del VPS anche in questo mercato. Nel Black Friday, la pagina dell'n8n gestito annuncia 1.000 crediti Hostinger gratis."
+        ]
+      },
+      {
+        "heading": "Backup e cosa portare se cambi",
+        "paragraphs": [
+          "Sul VPS, Hostinger fa un backup settimanale gratis, che ripristini dal pannello; il backup giornaliero è un extra a pagamento. Sul gestito, la tabella di confronto di Hostinger stessa dice che i backup non sono ancora disponibili.",
+          "In entrambi, la copia che è tua viene da n8n. La documentazione ufficiale dice di conservare tre cose:"
+        ],
+        "bullets": [
+          "**I flussi:** `n8n export:workflow --backup --output=backups/latest/` li salva tutti in una cartella.",
+          "**Le credenziali:** `n8n export:credentials --all`.",
+          "**La chiave di crittografia:** n8n crea la chiave al primo avvio e la conserva nella cartella `~/.n8n`. Senza di essa, le credenziali ripristinate non si aprono."
+        ],
+        "postParagraphs": [
+          "L'export da terminale non include utenti, cronologia delle esecuzioni, variabili né impostazioni. Per una copia completa, la documentazione indica la cartella `.n8n` più il database. I flussi importati arrivano disattivati nel server nuovo."
+        ]
+      },
+      {
+        "heading": "Quando il VPS comincia a convenire",
+        "paragraphs": [
+          "Il VPS comincia a convenire quando n8n cresce: molte esecuzioni contemporanee o altri programmi sulla stessa macchina. Il database non decide: l'n8n gestito usa già PostgreSQL, secondo la documentazione di Hostinger, e la documentazione di n8n raccomanda PostgreSQL per la produzione. Quello che il VPS aggiunge è il queue mode, il modo di far girare n8n su larga scala: l'istanza principale riceve i trigger, Redis, un programma di coda, mette in ordine le esecuzioni, e i worker, processi ausiliari, le eseguono."
+        ],
+        "bullets": [
+          "molte esecuzioni contemporanee, che richiedono il queue mode (il VPS ha il modello «n8n (queue mode)»);",
+          "altri programmi sullo stesso server, come un sito o OpenClaw: sul gestito, ogni piano fa girare una sola app;",
+          "il backup del pannello, che il gestito non ha."
+        ],
+        "postParagraphs": [
+          "La documentazione di n8n non fissa un minimo di CPU e memoria per la produzione. L'installazione ufficiale con Docker Compose chiede almeno 4 GB di RAM e 2 vCPU: KVM 2 e APP 2 li soddisfano; KVM 1 e APP 1 hanno i 4 GB, con 1 vCPU."
+        ]
+      },
+      {
+        "heading": "Chi dovrebbe scegliere cosa",
+        "paragraphs": [
+          "**Scegli il gestito se:**"
+        ],
+        "bullets": [
+          "vuoi far girare solo n8n e non vuoi installare nulla: Hostinger monta l'app in 5-10 minuti;",
+          "guardi al costo a lungo termine: rinnova a meno del VPS della stessa taglia."
+        ],
+        "postParagraphs": [
+          "**Scegli il VPS se:** vuoi il backup del pannello, il queue mode pronto o altri programmi sulla stessa macchina; oppure vuoi 8 GB di RAM e 100 GB di disco a un prezzo vicino a quello dell'APP 2, con SONAR20. Aggiornare e proteggere il sistema resta a te.",
+          "Nel dubbio, pensa a cosa conservi in n8n. Se ci sono credenziali di clienti o flussi che non possono fermarsi, il backup del VPS pesa più della differenza di prezzo."
+        ],
+        "emphasis": "Dai numeri della tabella, chi vuole n8n con backup e spazio per crescere sta meglio con il VPS KVM 2: con SONAR20 la stima è di circa 5,81 € in più dell'APP 2 nei primi 24 mesi, con più memoria e disco."
+      },
+      {
+        "heading": "Coupon SONAR20 e rinnovo",
+        "paragraphs": [
+          "Inserisci **SONAR20** nel campo «Have a coupon code?» del carrello e controlla la riga «Coupon applied» prima di pagare. Nel nostro test del 29 novembre 2026 nel carrello brasiliano, ha tolto il 20% al KVM 2 di 24 mesi (in euro, circa 37,39 € in meno, una stima) ed è stato rifiutato (coupon non valido) sull'APP 1, nei periodi di 1, 12 e 24 mesi, e sull'APP 2 di 24 mesi, con il Black Friday attivo. Il rinnovo si paga a prezzo di listino, senza coupon. Vedi [come usare SONAR20](/it/reviews/coupon-hostinger-codice-invito) e la [pagina di Hostinger](/it/coupons/hostinger)."
+        ]
+      },
+      {
+        "heading": "Domande frequenti",
+        "bullets": [
+          "Qual è il coupon di Hostinger? È SONAR20: 20% sul primo periodo di un nuovo acquisto, inserito nel carrello del VPS. Il rinnovo si paga a prezzo di listino.",
+          "SONAR20 vale sull'n8n gestito? Nel nostro test nel carrello brasiliano no: ha rifiutato il codice sui piani APP 1 e APP 2. Sul VPS KVM 2 ha dato il 20% sul primo periodo; il totale nella tua valuta è una stima.",
+          "Si può passare dall'n8n gestito al VPS? Non direttamente: il piano gestito non diventa VPS. La strada è acquistare il VPS, esportare i flussi e le credenziali e importarli nel server nuovo, con la stessa chiave di crittografia.",
+          "Quanta memoria serve a n8n? La documentazione non fissa un minimo per la produzione. L'installazione con Docker Compose chiede 4 GB di RAM e 2 vCPU, che APP 2 e KVM 2 soddisfano.",
+          "L'n8n gestito ha il backup? Nella nostra lettura, la tabella di confronto di Hostinger diceva che i backup del gestito non erano ancora disponibili. Conserva l'export dei flussi e delle credenziali e la chiave di crittografia.",
+          "L'n8n di Hostinger è a pagamento? n8n Community, l'edizione che si installa sul server, è gratuita. Si paga il piano di Hostinger e, se la usi, l'IA."
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "farai girare solo n8n, lo vuoi attivo in pochi minuti e preferisci il rinnovo più basso (gestito).",
+        "vuoi il backup del pannello, il queue mode pronto o altri programmi sullo stesso server (VPS)."
+      ],
+      "skipIf": [
+        "conservi in n8n credenziali di clienti e conti sul backup di Hostinger: sul gestito non esiste ancora.",
+        "non vuoi aggiornare né proteggere il sistema del server: sul VPS tocca a te."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "Usa SONAR20 nel carrello del VPS: 20% sul primo periodo di un nuovo acquisto. Nel nostro test il codice non è entrato sul gestito; il rinnovo si paga a prezzo di listino.",
+      "label": "Vedi i piani VPS con SONAR20",
+      "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
+      "sponsored": true
+    },
+    "coupon": "SONAR20",
+    "affiliate": "hostinger",
+    "editorialNote": "Posso ricevere una commissione da SONAR20 e dal link. Non uso n8n su Hostinger.",
+    "relatedArticles": [
+      {
+        "slug": "coupon-hostinger-codice-invito"
+      },
+      {
+        "slug": "miglior-vps-per-openclaw"
+      },
+      {
+        "slug": "hostinger-rinnovo-codice-sonar20"
+      },
+      {
+        "slug": "vps-o-hosting-condiviso"
+      },
+      {
+        "slug": "hostinger-o-hetzner-vps-confronto"
+      }
+    ]
+  },
+  {
+    "id": 1578,
+    "slug": "n8n-hostinger-managed-or-vps-ja",
+    "locale": "ja",
+    "translationKey": "hostinger-n8n-gerenciado-ou-vps",
+    "title": "Hostinger の n8n：マネージドか VPS か？料金、バックアップ、それぞれに必要なこと",
+    "seoTitle": "Hostinger の n8n：マネージドか VPS か？料金と選び方",
+    "type": "ホスティングガイド",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "編集・分析",
+      "initials": "BL"
+    },
+    "authors": [
+      {
+        "name": "Bruno Luiz",
+        "slug": "bruno-luiz",
+        "role": "編集・分析",
+        "initials": "BL"
+      }
+    ],
+    "description": "n8n のマネージドは入口がいちばん安く、動かせるアプリは1つだけです。VPS は SONAR20 が使え、パネルのバックアップとキューモードがあります。料金と向き不向きを比べます。",
+    "metaDescription": "Hostinger の n8n に SONAR20：VPS は20%オフ、マネージドは対象外でした。24か月の料金、更新料、バックアップと選び方を比べます。",
+    "publishedAt": "2026年11月29日",
+    "publishedAtISO": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-ja.webp",
+    "imageAlt": "Hostinger のロゴと「n8n：マネージドか VPS か？」の文字、SONAR20 を載せた表紙。",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "クイックアンサー",
+        "paragraphs": [
+          "数分で自動化を動かしたく、動かすのが n8n だけならマネージドを選んでください。パネルのバックアップ、すぐ使えるキューモード、または同じサーバーで他のプログラムも動かしたいなら VPS です。SONAR20 の20%は、私たちのブラジルのカートのテストで VPS に効き、マネージドでは拒否されました。日本円の合計は試算です。料金表で、これが計算をどう変えるかを確認してください。"
+        ]
+      },
+      {
+        "heading": "マネージドか VPS か：何が違うか",
+        "paragraphs": [
+          "Hostinger は n8n を二つの方法で売っています。マネージドは「AI 自動化アプリ」プランで、1プランにつきアプリは1つだけ（n8n、OpenClaw、Hermes Agent、Paperclip のどれか）、専用の仮想マシンで動き、インストールは5〜10分で終わります。VPS はあなた専用の仮想サーバーで、n8n は購入時に用意されたテンプレートから入ります。選択肢には「n8n」「n8n (queue mode)」「n8n with AI Assistant」などがあります。",
+          "違いのうち効くものを、Hostinger のヘルプセンターとカートから挙げます："
+        ],
+        "comparisonTable": {
+          "headers": [
+            "",
+            "マネージド（AI 自動化アプリ）",
+            "VPS（KVM）"
+          ],
+          "rows": [
+            [
+              "アプリの数",
+              "1プランにつき1つ",
+              "サーバーに収まる分だけ"
+            ],
+            [
+              "バックアップ",
+              "まだ提供なし",
+              "毎週無料。毎日は有料オプション"
+            ],
+            [
+              "ブラジルのカートテストでの SONAR20",
+              "拒否された",
+              "KVM 2 で適用された"
+            ],
+            [
+              "root アクセス（システムの完全な管理権限）",
+              "あり。SSH かウェブコンソール",
+              "あり"
+            ],
+            [
+              "あとで VPS にできるか",
+              "できない",
+              "—"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "マネージドのプランを VPS のプランに切り替えることはできません。マネージドで始めてあとから VPS が欲しくなったら、VPS を新しく契約し、n8n のエクスポートでフローを移すことになります。"
+        ],
+        "image": {
+          "src": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-ja.webp",
+          "alt": "マネージドと VPS の二列の表：アプリは1プランに1つか複数、バックアップはまだ提供なしか毎週無料、SONAR20 は拒否か KVM 2 で適用、マネージドはあとから VPS にできない。",
+          "caption": "Hostinger のヘルプセンターと、私たちのカートテストによる。"
+        }
+      },
+      {
+        "heading": "実際の料金",
+        "paragraphs": [
+          "料金は24か月プランを一括で払う場合で、Hostinger のブラックフライデー中の2026年11月29日に日本円のサイトで確認したものです。vCPU は仮想プロセッサのコア数です。月額だけでなく、期間の合計で比べてください："
+        ],
+        "comparisonTable": {
+          "headers": [
+            "プラン",
+            "スペック",
+            "入口価格",
+            "24か月の合計",
+            "更新"
+          ],
+          "rows": [
+            [
+              "マネージド APP 1",
+              "1 vCPU、RAM 4 GB、40 GB",
+              "789円/月",
+              "18,936円",
+              "1,449円/月"
+            ],
+            [
+              "マネージド APP 2",
+              "2 vCPU、6 GB、80 GB",
+              "1,129円/月",
+              "27,096円",
+              "1,919円/月"
+            ],
+            [
+              "マネージド APP 3",
+              "3 vCPU、8 GB、120 GB",
+              "1,449円/月",
+              "34,776円",
+              "2,469円/月"
+            ],
+            [
+              "マネージド APP 4",
+              "4 vCPU、10 GB、160 GB",
+              "1,679円/月",
+              "40,296円",
+              "2,899円/月"
+            ],
+            [
+              "VPS KVM 1",
+              "1 vCPU、4 GB、50 GB",
+              "1,019円/月",
+              "24,456円",
+              "1,879円/月"
+            ],
+            [
+              "VPS KVM 2、クーポンなし",
+              "2 vCPU、8 GB、100 GB",
+              "1,379円/月",
+              "33,096円",
+              "2,349円/月"
+            ],
+            [
+              "VPS KVM 2、SONAR20 あり（試算）",
+              "2 vCPU、8 GB、100 GB",
+              "約1,103円/月",
+              "26,477円",
+              "2,349円/月"
+            ],
+            [
+              "VPS KVM 4",
+              "4 vCPU、16 GB、200 GB",
+              "2,039円/月",
+              "48,936円",
+              "4,539円/月"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "同じ 2 vCPU で比べると、SONAR20 の20%を計算に入れた KVM 2（試算）は最初の24か月で APP 2 より619円安く、RAM は 2 GB、ディスクは 20 GB 多くなります。更新では逆転します。APP 2 は月1,919円、KVM 2 はクーポンなしで月2,349円です。",
+          "大きいプランでも更新はマネージドのほうが安く、APP 4 は月2,899円、KVM 4 は月4,539円です。ブラックフライデー中、n8n マネージドのページは 1,000 Hostinger クレジットの無料プレゼントを案内しています。"
+        ]
+      },
+      {
+        "heading": "バックアップと、乗り換えるときに持っていくもの",
+        "paragraphs": [
+          "VPS では、Hostinger が毎週のバックアップを無料で取り、パネルから復元できます。毎日のバックアップは有料オプションです。マネージドについては、Hostinger 自身の比較表に、バックアップはまだ提供されていないと書かれています。",
+          "どちらを使っても、自分の手元に置く控えは n8n から取ります。公式ドキュメントは三つを保管するよう求めています："
+        ],
+        "bullets": [
+          "**フロー：** `n8n export:workflow --backup --output=backups/latest/` で、すべてを一つのディレクトリに書き出します。",
+          "**認証情報：** `n8n export:credentials --all`。",
+          "**暗号化キー：** n8n は初回起動時にキーを作り、`~/.n8n` フォルダに保存します。これがないと、復元した認証情報は開けません。"
+        ],
+        "postParagraphs": [
+          "ターミナルのエクスポートには、ユーザー、実行履歴、変数、設定は含まれません。完全な控えが欲しいなら、ドキュメントは `.n8n` フォルダとデータベースを丸ごと保存するよう案内しています。インポートしたフローは、新しいサーバーでは無効の状態で届きます。"
+        ]
+      },
+      {
+        "heading": "VPS が向くようになるとき",
+        "paragraphs": [
+          "VPS が向くようになるのは、n8n が大きくなったときです。同時に多くの実行がある、同じマシンで他のプログラムも動かしたい、といった場合です。データベースは決め手になりません。マネージドの n8n も Hostinger のドキュメントによれば PostgreSQL を使っており、n8n のドキュメントも本番には PostgreSQL を勧めています。VPS が加えるのはキューモードで、n8n を大規模に動かす方式です。メインのインスタンスがトリガーを受け取り、キュー用のプログラムである Redis が実行を順番に並べ、補助のプロセスであるワーカーがそれを実行します。"
+        ],
+        "bullets": [
+          "同時に多くの実行があり、キューモードが必要な場合（VPS には「n8n (queue mode)」のテンプレートがあります）。",
+          "ウェブサイトや OpenClaw など、同じサーバーで他のプログラムも動かしたい場合。マネージドは1プランにつきアプリが1つだけです。",
+          "パネルのバックアップが欲しい場合（マネージドにはまだありません）。"
+        ],
+        "postParagraphs": [
+          "n8n のドキュメントは、本番に必要な CPU とメモリの下限を決めていません。公式の Docker Compose でのインストールは、少なくとも RAM 4 GB と 2 vCPU を求めています。KVM 2 と APP 2 は両方を満たし、KVM 1 と APP 1 は 4 GB はあるものの 1 vCPU です。"
+        ]
+      },
+      {
+        "heading": "どちらを選ぶか",
+        "paragraphs": [
+          "**マネージドを選ぶのは次の場合です：**"
+        ],
+        "bullets": [
+          "n8n だけを動かし、何もインストールしたくない。Hostinger が 5〜10分でアプリを用意します。",
+          "長い目で見た費用を重視する。同じ大きさの VPS より更新が安い。"
+        ],
+        "postParagraphs": [
+          "**VPS を選ぶのは次の場合です：** パネルのバックアップ、すぐ使えるキューモード、または同じマシンでの他のプログラムが欲しい場合。あるいは、SONAR20 を使って、最初の24か月で 2 vCPU をいちばん安く使いたい場合です。システムの更新と保護は自分の担当になります。",
+          "迷ったら、n8n に何を置くかを考えてください。顧客の認証情報や止められないフローがあるなら、VPS のバックアップは価格差より重みがあります。"
+        ],
+        "emphasis": "表の数字を見ると、バックアップと拡張の余地が欲しい人には VPS KVM 2 が向いています。SONAR20 の20%を計算に入れると（試算）、最初の24か月で APP 2 より619円安く、メモリもディスクも多くなります。"
+      },
+      {
+        "heading": "クーポン SONAR20 と更新",
+        "paragraphs": [
+          "カートの「Have a coupon code?」欄に **SONAR20** を入力し、支払う前に「Coupon applied」の行を確認してください。SONAR20 の20%は、2026年11月29日のブラジルのカートのテストで KVM 2 の24か月から引かれました。日本円の合計は、その率で計算した試算です。一方、ブラックフライデー中の APP 1（1か月、12か月、24か月）と APP 2（24か月）では、カートがコードを無効として拒否しました。更新はクーポンなしの通常料金です。[SONAR20 の使い方](/ja/reviews/hostinger-referral-code-ja) と [Hostinger のページ](/ja/coupons/hostinger) を見てください。"
+        ]
+      },
+      {
+        "heading": "よくある質問",
+        "bullets": [
+          "Hostinger のクーポンコードは何ですか？ SONAR20 です。新規購入の最初の期間が20%割引になり、VPS のカートで入力します。更新は通常料金です。",
+          "n8n のマネージドで SONAR20 は使えますか？ 私たちのテストでは使えませんでした。カートは APP 1 と APP 2 でコードを拒否しました。VPS の KVM 2 では、ブラジルのカートのテストで最初の期間が20%割引になりました。",
+          "n8n のマネージドから VPS に変えられますか？ 直接はできません。マネージドのプランは VPS になりません。VPS を契約し、フローと認証情報をエクスポートして、同じ暗号化キーで新しいサーバーにインポートします。",
+          "n8n にはどれだけのメモリが必要ですか？ ドキュメントは本番の下限を決めていません。Docker Compose でのインストールは RAM 4 GB と 2 vCPU を求めており、APP 2 と KVM 2 は満たしています。",
+          "n8n のマネージドにバックアップはありますか？ 私たちが読んだ時点では、Hostinger の比較表にマネージドのバックアップはまだ提供されていないとありました。フローと認証情報のエクスポート、暗号化キーを自分で保管してください。",
+          "Hostinger の n8n は有料ですか？ サーバーにインストールする n8n Community 版は無料です。支払うのは Hostinger のプランと、使う場合の AI モデルの利用料です。"
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "n8n だけを動かし、数分で使い始めたく、更新料が安いほうがいい（マネージド）。",
+        "パネルのバックアップ、すぐ使えるキューモード、または同じサーバーでの他のプログラムが欲しい（VPS）。"
+      ],
+      "skipIf": [
+        "顧客の認証情報を n8n に置き、Hostinger のバックアップをあてにしている人は、マネージドを見送ってください。まだ提供されていません。",
+        "サーバーのシステムを更新したり保護したりしたくない人は、VPS を見送ってください。それは自分の担当になります。"
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "VPS のカートで SONAR20 を使うと、新規購入の最初の期間が20%割引になります。私たちのテストでは、コードはマネージドでは使えませんでした。更新は通常料金です。",
+      "label": "SONAR20 で VPS プランを見る",
+      "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
+      "sponsored": true
+    },
+    "coupon": "SONAR20",
+    "affiliate": "hostinger",
+    "editorialNote": "SONAR20 のコードまたはリンクからの購入で、Bruno に紹介手数料が入る場合があります。Bruno は Hostinger の n8n を使っていません。",
+    "relatedArticles": [
+      {
+        "slug": "hostinger-referral-code-ja"
+      },
+      {
+        "slug": "best-vps-for-openclaw-ja"
+      },
+      {
+        "slug": "hostinger-renewal-sonar20-ja"
+      },
+      {
+        "slug": "vps-or-shared-hosting-ja"
+      },
+      {
+        "slug": "hostinger-vs-hetzner-vps-ja"
+      }
+    ]
+  },
+  {
+    "id": 1579,
+    "slug": "n8n-hostinger-managed-or-vps-ko",
+    "locale": "ko",
+    "translationKey": "hostinger-n8n-gerenciado-ou-vps",
+    "title": "호스팅어의 n8n: 관리형인가 VPS인가? 가격, 백업, 각각에 필요한 것",
+    "seoTitle": "호스팅어 n8n: 관리형 또는 VPS? 가격과 선택",
+    "type": "호스팅 가이드",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "편집 및 분석",
+      "initials": "BL"
+    },
+    "authors": [
+      {
+        "name": "Bruno Luiz",
+        "slug": "bruno-luiz",
+        "role": "편집 및 분석",
+        "initials": "BL"
+      }
+    ],
+    "description": "n8n 관리형은 시작 가격이 가장 낮고 앱을 하나만 돌립니다. VPS는 SONAR20이 적용되고 패널 백업과 큐 모드가 있습니다. 가격과 맞는 사람을 비교합니다.",
+    "metaDescription": "호스팅어 n8n에 SONAR20: VPS는 20% 할인, 관리형은 적용되지 않았습니다. 24개월 가격, 갱신가, 백업과 선택 기준을 비교합니다.",
+    "publishedAt": "2026년 11월 29일",
+    "publishedAtISO": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-ko.webp",
+    "imageAlt": "Hostinger 로고와 ‘n8n: 관리형 또는 VPS?’ 문구, SONAR20이 들어간 표지.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "빠른 답변",
+        "paragraphs": [
+          "자동화를 몇 분 만에 띄우고 싶고 돌릴 것이 n8n뿐이라면 관리형을 고르세요. 패널 백업, 바로 쓸 수 있는 큐 모드, 또는 같은 서버에서 다른 프로그램도 돌리고 싶다면 VPS입니다. SONAR20의 20%는 브라질 장바구니 테스트에서 VPS에 적용되었고 관리형에서는 거부되었습니다. 원화 합계는 추정치입니다. 가격표에서 이것이 계산을 어떻게 바꾸는지 확인하세요."
+        ]
+      },
+      {
+        "heading": "관리형 또는 VPS: 무엇이 다른가",
+        "paragraphs": [
+          "호스팅어는 n8n을 두 가지 방식으로 팝니다. 관리형은 \"AI 자동화 앱\" 플랜으로, 플랜 하나에 앱은 하나만(n8n, OpenClaw, Hermes Agent, Paperclip 중 하나) 전용 가상 머신에서 돌아가며 설치는 5~10분이면 끝납니다. VPS는 내 전용 가상 서버이고, n8n은 구매할 때 준비된 템플릿으로 들어갑니다. \"n8n\", \"n8n (queue mode)\", \"n8n with AI Assistant\" 같은 선택지가 있습니다.",
+          "호스팅어 고객센터와 장바구니를 기준으로, 결정에 영향을 주는 차이는 이렇습니다:"
+        ],
+        "comparisonTable": {
+          "headers": [
+            "",
+            "관리형(AI 자동화 앱)",
+            "VPS(KVM)"
+          ],
+          "rows": [
+            [
+              "앱 수",
+              "플랜당 하나",
+              "서버에 들어가는 만큼"
+            ],
+            [
+              "백업",
+              "아직 제공되지 않음",
+              "주간 무료, 일간은 유료 옵션"
+            ],
+            [
+              "브라질 장바구니 테스트의 SONAR20",
+              "거부됨",
+              "KVM 2에서 적용됨"
+            ],
+            [
+              "root 접근(시스템 전체 제어 권한)",
+              "예, SSH 또는 웹 콘솔",
+              "예"
+            ],
+            [
+              "나중에 VPS로 전환",
+              "불가",
+              "—"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "관리형 플랜은 VPS 플랜으로 바꿀 수 없습니다. 관리형으로 시작했다가 나중에 VPS가 필요해지면 VPS를 새로 계약하고, n8n 내보내기로 플로우를 옮겨야 합니다."
+        ],
+        "image": {
+          "src": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-ko.webp",
+          "alt": "관리형과 VPS 두 열로 된 표: 앱은 플랜당 하나 또는 여러 개, 백업은 아직 없음 또는 주간 무료, SONAR20은 거부됨 또는 KVM 2에서 적용, 관리형은 나중에 VPS로 바꿀 수 없음.",
+          "caption": "호스팅어 고객센터와 우리 장바구니 테스트 기준."
+        }
+      },
+      {
+        "heading": "실제 비용",
+        "paragraphs": [
+          "가격은 24개월 플랜을 한 번에 결제하는 경우이며, 호스팅어 블랙프라이데이 기간인 2026년 11월 29일에 원화 사이트에서 확인했습니다. vCPU는 가상 프로세서 코어입니다. 월 요금만이 아니라 기간 총액으로 비교하세요:"
+        ],
+        "comparisonTable": {
+          "headers": [
+            "플랜",
+            "사양",
+            "시작 가격",
+            "24개월 총액",
+            "갱신"
+          ],
+          "rows": [
+            [
+              "관리형 APP 1",
+              "1 vCPU, RAM 4 GB, 40 GB",
+              "₩6,609/월",
+              "₩158,616",
+              "₩13,229/월"
+            ],
+            [
+              "관리형 APP 2",
+              "2 vCPU, 6 GB, 80 GB",
+              "₩9,259/월",
+              "₩222,216",
+              "₩17,199/월"
+            ],
+            [
+              "관리형 APP 3",
+              "3 vCPU, 8 GB, 120 GB",
+              "₩13,229/월",
+              "₩317,496",
+              "₩21,169/월"
+            ],
+            [
+              "관리형 APP 4",
+              "4 vCPU, 10 GB, 160 GB",
+              "₩15,869/월",
+              "₩380,856",
+              "₩25,139/월"
+            ],
+            [
+              "VPS KVM 1",
+              "1 vCPU, 4 GB, 50 GB",
+              "₩10,059/월",
+              "₩241,416",
+              "₩18,579/월"
+            ],
+            [
+              "VPS KVM 2, 쿠폰 없음",
+              "2 vCPU, 8 GB, 100 GB",
+              "₩13,619/월",
+              "₩326,856",
+              "₩23,219/월"
+            ],
+            [
+              "VPS KVM 2, SONAR20 적용(추정)",
+              "2 vCPU, 8 GB, 100 GB",
+              "약 ₩10,895/월",
+              "₩261,485",
+              "₩23,219/월"
+            ],
+            [
+              "VPS KVM 4",
+              "4 vCPU, 16 GB, 200 GB",
+              "₩20,119/월",
+              "₩482,856",
+              "₩44,909/월"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "같은 2 vCPU로 비교하면, SONAR20의 20%를 계산에 넣은 KVM 2(추정)는 첫 24개월 동안 APP 2보다 ₩39,269만 더 내고 RAM은 2 GB, 디스크는 20 GB가 더 많습니다. APP 2는 갱신에서도 더 저렴해서 월 ₩17,199이고, KVM 2는 쿠폰 없이 월 ₩23,219입니다.",
+          "더 큰 플랜에서도 관리형의 갱신이 더 저렴해서, APP 4는 월 ₩25,139, KVM 4는 월 ₩44,909입니다. 블랙프라이데이 기간에 n8n 관리형 페이지는 호스팅어 크레딧 1,000을 무료로 준다고 안내합니다."
+        ]
+      },
+      {
+        "heading": "백업, 그리고 옮길 때 챙길 것",
+        "paragraphs": [
+          "VPS에서는 호스팅어가 주간 백업을 무료로 만들고, 패널에서 복원할 수 있습니다. 일간 백업은 유료 옵션입니다. 관리형은 호스팅어 자체 비교표에 백업이 아직 제공되지 않는다고 나와 있습니다.",
+          "어느 쪽이든 내 손에 남는 사본은 n8n에서 받습니다. 공식 문서는 세 가지를 보관하라고 합니다:"
+        ],
+        "bullets": [
+          "**플로우:** `n8n export:workflow --backup --output=backups/latest/`가 전부를 한 디렉터리에 저장합니다.",
+          "**자격 증명:** `n8n export:credentials --all`.",
+          "**암호화 키:** n8n은 처음 시작할 때 키를 만들고 `~/.n8n` 폴더에 보관합니다. 이 키가 없으면 복원한 자격 증명을 열 수 없습니다."
+        ],
+        "postParagraphs": [
+          "터미널 내보내기에는 사용자, 실행 기록, 변수, 설정이 들어가지 않습니다. 완전한 사본이 필요하면 문서는 `.n8n` 폴더와 데이터베이스를 통째로 보관하라고 안내합니다. 가져온 플로우는 새 서버에 비활성 상태로 도착합니다."
+        ]
+      },
+      {
+        "heading": "VPS가 맞아지는 때",
+        "paragraphs": [
+          "n8n이 커지면 VPS가 맞아집니다. 동시에 많은 실행이 있거나 같은 머신에서 다른 프로그램도 돌릴 때입니다. 데이터베이스는 기준이 되지 않습니다. 관리형 n8n도 호스팅어 문서에 따르면 PostgreSQL을 쓰고, n8n 문서도 운영 환경에는 PostgreSQL을 권합니다. VPS가 더하는 것은 큐 모드로, n8n을 대규모로 돌리는 방식입니다. 메인 인스턴스가 트리거를 받고, 큐 프로그램인 Redis가 실행을 순서대로 세우며, 보조 프로세스인 워커가 그것을 실행합니다."
+        ],
+        "bullets": [
+          "동시에 많은 실행이 있어 큐 모드가 필요할 때(VPS에는 \"n8n (queue mode)\" 템플릿이 있습니다).",
+          "웹사이트나 OpenClaw 같은 다른 프로그램을 같은 서버에서 돌릴 때. 관리형은 플랜 하나에 앱이 하나뿐입니다.",
+          "패널의 백업이 필요할 때(관리형에는 아직 없습니다)."
+        ],
+        "postParagraphs": [
+          "n8n 문서는 운영 환경의 CPU와 메모리 최소치를 정해 두지 않았습니다. 공식 Docker Compose 설치는 최소 RAM 4 GB와 2 vCPU를 요구합니다. KVM 2와 APP 2는 둘 다 충족하고, KVM 1과 APP 1은 4 GB는 있지만 1 vCPU입니다."
+        ]
+      },
+      {
+        "heading": "누가 무엇을 고를까",
+        "paragraphs": [
+          "**관리형을 고르는 경우:**"
+        ],
+        "bullets": [
+          "n8n만 돌리고 아무것도 설치하고 싶지 않다. 호스팅어가 5~10분 안에 앱을 세워 줍니다.",
+          "장기 비용을 본다. 같은 크기의 VPS보다 갱신이 저렴합니다."
+        ],
+        "postParagraphs": [
+          "**VPS를 고르는 경우:** 패널 백업, 바로 쓸 수 있는 큐 모드 또는 같은 머신의 다른 프로그램이 필요할 때. 또는 같은 2 vCPU에 메모리와 디스크를 더 원하고, SONAR20(추정)을 써서 첫 24개월에 APP 2보다 ₩39,269만 더 내도 괜찮을 때입니다. 시스템 업데이트와 보호는 본인 몫입니다.",
+          "고민된다면 n8n에 무엇을 두는지 생각해 보세요. 고객의 자격 증명이나 멈추면 안 되는 플로우가 있다면, VPS의 백업은 가격 차이보다 무겁습니다."
+        ],
+        "emphasis": "표의 숫자로 보면, 백업과 성장 여지를 원하는 사람에게는 VPS KVM 2가 맞습니다. SONAR20의 20%를 계산에 넣으면(추정) 24개월 동안 APP 2보다 ₩39,269만 더 내고 메모리와 디스크가 더 많습니다."
+      },
+      {
+        "heading": "쿠폰 SONAR20과 갱신",
+        "paragraphs": [
+          "장바구니의 \"Have a coupon code?\" 입력란에 **SONAR20**을 넣고 결제 전에 \"Coupon applied\" 줄을 확인하세요. SONAR20의 20%는 2026년 11월 29일 브라질 장바구니 테스트에서 24개월 KVM 2에 적용되었습니다. 원화 합계는 그 비율로 계산한 추정치입니다. 반면 블랙프라이데이 기간의 APP 1(1개월, 12개월, 24개월)과 APP 2(24개월)에서는 장바구니가 코드를 유효하지 않다며 거부했습니다. 갱신은 쿠폰 없는 정가입니다. [SONAR20 사용법](/ko/reviews/hostinger-referral-code-ko)과 [호스팅어 페이지](/ko/coupons/hostinger)를 확인하세요."
+        ]
+      },
+      {
+        "heading": "자주 묻는 질문",
+        "bullets": [
+          "호스팅어 쿠폰 코드는 무엇인가요? SONAR20입니다. 신규 구매의 첫 기간에 20% 할인되며 VPS 장바구니에서 입력합니다. 갱신은 정가입니다.",
+          "n8n 관리형에서 SONAR20이 되나요? 우리 테스트에서는 되지 않았습니다. 장바구니가 APP 1과 APP 2에서 코드를 거부했습니다. VPS KVM 2에서는 브라질 장바구니 테스트에서 첫 기간에 20% 할인이 적용되었습니다.",
+          "n8n 관리형에서 VPS로 바꿀 수 있나요? 바로는 안 됩니다. 관리형 플랜은 VPS가 되지 않습니다. VPS를 계약하고, 플로우와 자격 증명을 내보내 같은 암호화 키로 새 서버에 가져오는 방법입니다.",
+          "n8n에는 메모리가 얼마나 필요한가요? 문서는 운영 환경의 최소치를 정하지 않았습니다. Docker Compose 설치는 RAM 4 GB와 2 vCPU를 요구하며, APP 2와 KVM 2가 이를 충족합니다.",
+          "n8n 관리형에 백업이 있나요? 우리가 읽은 시점에는 호스팅어 비교표에 관리형 백업이 아직 제공되지 않는다고 되어 있었습니다. 플로우와 자격 증명의 내보내기본, 암호화 키를 직접 보관하세요.",
+          "호스팅어의 n8n은 유료인가요? 서버에 설치하는 n8n Community 버전은 무료입니다. 돈이 드는 것은 호스팅어 플랜과, 쓴다면 AI 모델 사용료입니다."
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "n8n만 돌리고 몇 분 안에 쓰고 싶고, 갱신이 더 저렴한 쪽이 좋다(관리형).",
+        "패널 백업, 바로 쓸 수 있는 큐 모드 또는 같은 서버의 다른 프로그램이 필요하다(VPS)."
+      ],
+      "skipIf": [
+        "고객 자격 증명을 n8n에 두고 호스팅어의 백업을 기대하는 사람은 관리형을 피하세요. 아직 제공되지 않습니다.",
+        "서버 시스템을 업데이트하고 보호하고 싶지 않은 사람은 VPS를 피하세요. 그것은 본인 몫입니다."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "VPS 장바구니에서 SONAR20을 쓰면 신규 구매의 첫 기간에 20% 할인됩니다. 우리 테스트에서 이 코드는 관리형에는 적용되지 않았습니다. 갱신은 정가입니다.",
+      "label": "SONAR20으로 VPS 플랜 보기",
+      "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
+      "sponsored": true
+    },
+    "coupon": "SONAR20",
+    "affiliate": "hostinger",
+    "editorialNote": "SONAR20 코드나 링크로 구매하면 Bruno에게 수수료가 생길 수 있습니다. Bruno는 호스팅어에서 n8n을 쓰지 않습니다.",
+    "relatedArticles": [
+      {
+        "slug": "hostinger-referral-code-ko"
+      },
+      {
+        "slug": "best-vps-for-openclaw-ko"
+      },
+      {
+        "slug": "hostinger-renewal-sonar20-ko"
+      },
+      {
+        "slug": "vps-or-shared-hosting-ko"
+      },
+      {
+        "slug": "hostinger-vs-hetzner-vps-ko"
+      }
+    ]
+  },
+  {
+    "id": 1580,
+    "slug": "n8n-hostinger-managed-or-vps-zh-hant",
+    "locale": "zh-hant",
+    "translationKey": "hostinger-n8n-gerenciado-ou-vps",
+    "title": "Hostinger 上的 n8n：託管還是 VPS？價格、備份與各自的要求",
+    "seoTitle": "Hostinger n8n：託管還是 VPS？價格與選擇",
+    "type": "主機指南",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "編輯與分析",
+      "initials": "BL"
+    },
+    "authors": [
+      {
+        "name": "Bruno Luiz",
+        "slug": "bruno-luiz",
+        "role": "編輯與分析",
+        "initials": "BL"
+      }
+    ],
+    "description": "託管版 n8n 入門價最低，但一個方案只跑一個應用；VPS 接受 SONAR20，面板有備份，也有現成的 queue mode。價格與各自適合誰。",
+    "metaDescription": "Hostinger 的 n8n 用 SONAR20 享 20% 折扣：VPS 可用，託管版被拒絕。24 個月價格、續訂、備份，以及該選哪個方案。",
+    "publishedAt": "2026年11月29日",
+    "publishedAtISO": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-zh-hant.webp",
+    "imageAlt": "封面有 Hostinger 標誌，文字「n8n：託管還是 VPS？」和 SONAR20。",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "快速回答",
+        "paragraphs": [
+          "想在幾分鐘內讓自動化上線、只跑 n8n，選託管；想要面板備份、現成的 queue mode，或想在同一台伺服器上跑其他程式，選 VPS。SONAR20 的 20% 是在我們的巴西購物車測試中觀察到的：VPS 可用，託管版卻拒絕了它；以這個比率估算，KVM 2 在 24 個月內只比 APP 2 貴 $1.01，詳見價格表。"
+        ]
+      },
+      {
+        "heading": "託管還是 VPS：差在哪",
+        "paragraphs": [
+          "Hostinger 賣 n8n 有兩種方式。託管是「託管應用」方案：每個方案只跑一個應用（n8n、OpenClaw、Hermes Agent 或 Paperclip），在專屬的虛擬機上，安裝約需 5 到 10 分鐘。VPS 是屬於你的虛擬伺服器，購買時透過現成範本安裝 n8n，選項有「n8n」、「n8n (queue mode)」和「n8n with AI Assistant」。",
+          "依 Hostinger 說明中心與購物車，影響較大的差異如下："
+        ],
+        "comparisonTable": {
+          "headers": [
+            "",
+            "託管（託管應用）",
+            "VPS（KVM）"
+          ],
+          "rows": [
+            [
+              "應用數量",
+              "每個方案一個",
+              "伺服器容納多少就裝多少"
+            ],
+            [
+              "備份",
+              "尚未提供",
+              "每週免費；每日備份為付費加購"
+            ],
+            [
+              "巴西購物車測試中的 SONAR20",
+              "被拒絕",
+              "KVM 2 可用"
+            ],
+            [
+              "root 存取（對系統的完整控制）",
+              "有，透過 SSH 或網頁主控台",
+              "有"
+            ],
+            [
+              "之後轉成 VPS",
+              "不行",
+              "—"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "託管應用方案不能換成 VPS 方案。從託管開始、之後想改用 VPS 的人，得另外購買 VPS，再用 n8n 的匯出功能把工作流程帶過去。"
+        ],
+        "image": {
+          "src": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-zh-hant.webp",
+          "alt": "兩欄對照圖，託管與 VPS：應用數量為每個方案一個或多個；備份尚未提供或每週免費；SONAR20 被拒絕或在 KVM 2 可用；託管之後不能轉成 VPS。",
+          "caption": "依 Hostinger 說明中心與我們在購物車的測試。"
+        }
+      },
+      {
+        "heading": "實際要花多少",
+        "paragraphs": [
+          "價格為 24 個月方案，一次付清，於 2026年11月29日 黑五期間讀取。vCPU 是方案的虛擬處理器核心。請比較整個期間的總額，而不是單看月費："
+        ],
+        "comparisonTable": {
+          "headers": [
+            "方案",
+            "規格",
+            "入門價",
+            "24 個月總額",
+            "續訂"
+          ],
+          "rows": [
+            [
+              "託管 APP 1",
+              "1 vCPU、4 GB RAM、40 GB",
+              "$4.99/月",
+              "$119.76",
+              "$9.99/月"
+            ],
+            [
+              "託管 APP 2",
+              "2 vCPU、6 GB、80 GB",
+              "$6.99/月",
+              "$167.76",
+              "$12.99/月"
+            ],
+            [
+              "託管 APP 3",
+              "3 vCPU、8 GB、120 GB",
+              "$9.99/月",
+              "$239.76",
+              "$15.99/月"
+            ],
+            [
+              "託管 APP 4",
+              "4 vCPU、10 GB、160 GB",
+              "$11.99/月",
+              "$287.76",
+              "$18.99/月"
+            ],
+            [
+              "VPS KVM 1",
+              "1 vCPU、4 GB、50 GB",
+              "$6.49/月",
+              "$155.76",
+              "$11.99/月"
+            ],
+            [
+              "VPS KVM 2，不含優惠碼",
+              "2 vCPU、8 GB、100 GB",
+              "$8.79/月",
+              "$210.96",
+              "$14.99/月"
+            ],
+            [
+              "VPS KVM 2，使用 SONAR20（估算）",
+              "2 vCPU、8 GB、100 GB",
+              "≈ $7.03/月",
+              "$168.77",
+              "$14.99/月"
+            ],
+            [
+              "VPS KVM 4",
+              "4 vCPU、16 GB、200 GB",
+              "$12.99/月",
+              "$311.76",
+              "$28.99/月"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "同樣是 2 vCPU，KVM 2 套用 SONAR20 的 20%（估算）時，24 個月內只比 APP 2 貴 $1.01，卻多 2 GB 記憶體和 20 GB 硬碟。續訂時 APP 2 同樣更便宜，差距還會拉大：APP 2 每月 $12.99，KVM 2 每月 $14.99，不含優惠碼。",
+          "在較大的方案上，託管版的續訂也比 VPS 便宜。黑五期間，n8n 託管頁面標示送 1,000 Hostinger 額度。"
+        ]
+      },
+      {
+        "heading": "備份，以及搬家要帶什麼",
+        "paragraphs": [
+          "VPS 上，Hostinger 每週做一次免費備份，你可以從面板還原；每日備份為付費加購。託管版方面，Hostinger 自己的比較表寫著備份尚未提供。",
+          "不論哪一種，真正屬於你的備份來自 n8n。官方文件要求保存三樣東西："
+        ],
+        "bullets": [
+          "**工作流程：** `n8n export:workflow --backup --output=backups/latest/` 會把全部工作流程寫進一個目錄。",
+          "**憑證：** `n8n export:credentials --all`。",
+          "**加密金鑰：** n8n 第一次啟動時建立金鑰，存在 `~/.n8n` 資料夾。沒有它，還原後的憑證打不開。"
+        ],
+        "postParagraphs": [
+          "終端機的匯出不含使用者、執行紀錄、變數和設定。要完整備份，文件建議複製 `.n8n` 資料夾加上資料庫。匯入的工作流程在新伺服器上是停用狀態。"
+        ]
+      },
+      {
+        "heading": "什麼時候 VPS 才划算",
+        "paragraphs": [
+          "當 n8n 變大時，VPS 就划算了：很多執行同時進行，或同一台機器上還有其他程式。資料庫不是判斷標準：託管版 n8n 依 Hostinger 的文件已經在用 PostgreSQL，n8n 文件也建議正式環境用 PostgreSQL。VPS 多出來的是 queue mode，也就是擴大規模的 n8n 運作方式：主要實例接收觸發，佇列程式 Redis 把執行排好順序，worker（輔助程序）再去執行。"
+        ],
+        "bullets": [
+          "很多執行同時進行，需要 queue mode（VPS 有「n8n (queue mode)」範本）；",
+          "同一台伺服器上的其他程式，例如網站或 OpenClaw：託管版每個方案只跑一個應用；",
+          "面板備份，而託管版目前沒有。"
+        ],
+        "postParagraphs": [
+          "n8n 文件沒有訂出正式環境的最低 CPU 與記憶體。官方的 Docker Compose 安裝至少要 4 GB RAM 和 2 vCPU：KVM 2 和 APP 2 兩項都達標；KVM 1 和 APP 1 有 4 GB，但只有 1 vCPU。"
+        ]
+      },
+      {
+        "heading": "該選哪一個",
+        "paragraphs": [
+          "**選託管，如果：**"
+        ],
+        "bullets": [
+          "只跑 n8n，不想安裝任何東西：Hostinger 在 5 到 10 分鐘內架好應用；",
+          "看重長期成本：同樣大小的方案，託管版續訂比 VPS 便宜。"
+        ],
+        "postParagraphs": [
+          "**選 VPS，如果：** 想要面板備份、現成的 queue mode，或在同一台機器上跑其他程式；或想用 SONAR20，以相差不多的價格拿到 2 vCPU 和更多記憶體、硬碟。系統的更新與防護由你負責。",
+          "拿不定主意，就想想你把什麼放在 n8n 裡。如果裡面有客戶的憑證，或不能停的工作流程，VPS 的備份比價差更重要。"
+        ],
+        "emphasis": "從價格表來看，想要有備份、又有成長空間的 n8n，選 VPS KVM 2：以 SONAR20 的 20% 估算，24 個月只比 APP 2 貴 $1.01，記憶體和硬碟卻更多。"
+      },
+      {
+        "heading": "SONAR20 優惠碼與續訂",
+        "paragraphs": [
+          "在購物車的「Have a coupon code?」欄輸入 **SONAR20**，付款前確認「Coupon applied」那一行。SONAR20 的 20% 是在我們 2026年11月29日 的巴西購物車測試中，從 24 個月的 KVM 2 扣除的；表中的美元總額 $168.77（少 $42.19）是依這個比率估算的。黑五期間，購物車拒絕了它（提示代碼無效），包括 APP 1 的 1、12 和 24 個月，以及 24 個月的 APP 2。續訂按定價計算，不含優惠碼。見[SONAR20 使用說明](/zh-hant/reviews/hostinger-referral-code-zh-hant)與 [Hostinger 頁面](/zh-hant/coupons/hostinger)。"
+        ]
+      },
+      {
+        "heading": "常見問題",
+        "bullets": [
+          "Hostinger 的優惠碼是什麼？是 SONAR20：新購首期享 20% 折扣，在 VPS 的購物車輸入。續訂按定價計算。",
+          "SONAR20 能用在託管版 n8n 嗎？在我們的測試中不行：購物車在 APP 1 和 APP 2 方案拒絕了這個代碼。在 VPS KVM 2 上，巴西購物車測試中它為首期減了 20%。",
+          "能從託管版 n8n 改成 VPS 嗎？不能直接改：託管方案不會變成 VPS。做法是購買 VPS，匯出工作流程和憑證，再以同一把加密金鑰匯入新伺服器。",
+          "n8n 需要多少記憶體？文件沒有訂出正式環境的最低值。用 Docker Compose 安裝要 4 GB RAM 和 2 vCPU，APP 2 和 KVM 2 都達標。",
+          "託管版 n8n 有備份嗎？依我們的閱讀，Hostinger 的比較表寫著託管版的備份尚未提供。請自行保存工作流程與憑證的匯出檔，以及加密金鑰。",
+          "Hostinger 的 n8n 要付費嗎？n8n Community 是裝在伺服器上的版本，免費。要付的是 Hostinger 的方案，以及（如果用的話）AI 模型的費用。"
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "只跑 n8n，想幾分鐘內上線，也偏好較便宜的續訂（託管）。",
+        "想要面板備份、現成的 queue mode，或在同一台伺服器上跑其他程式（VPS）。"
+      ],
+      "skipIf": [
+        "n8n 裡存有客戶憑證，又指望 Hostinger 的備份：託管版目前還沒有。",
+        "不想自己更新或防護伺服器系統：VPS 上這些由你負責。"
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "在 VPS 購物車使用 SONAR20：符合資格的新購首期享 20% 折扣。在我們的測試中，這個代碼在託管版沒有生效；續訂按定價計算。",
+      "label": "用 SONAR20 查看 VPS 方案",
+      "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
+      "sponsored": true
+    },
+    "coupon": "SONAR20",
+    "affiliate": "hostinger",
+    "editorialNote": "使用 SONAR20 或本文連結購買，Bruno 可能獲得佣金。Bruno 沒有在 Hostinger 上使用 n8n。",
+    "relatedArticles": [
+      {
+        "slug": "hostinger-referral-code-zh-hant"
+      },
+      {
+        "slug": "best-vps-for-openclaw-zh-hant"
+      },
+      {
+        "slug": "hostinger-renewal-sonar20-zh-hant"
+      },
+      {
+        "slug": "vps-or-shared-hosting-zh-hant"
+      },
+      {
+        "slug": "hostinger-vs-hetzner-vps-zh-hant"
+      }
+    ]
+  },
+  {
+    "id": 1581,
+    "slug": "n8n-hostinger-managed-or-vps-zh-hans",
+    "locale": "zh-hans",
+    "translationKey": "hostinger-n8n-gerenciado-ou-vps",
+    "title": "Hostinger 上的 n8n：托管还是 VPS？价格、备份与各自的要求",
+    "seoTitle": "Hostinger n8n：托管还是 VPS？价格与选择",
+    "type": "主机指南",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "编辑与分析",
+      "initials": "BL"
+    },
+    "authors": [
+      {
+        "name": "Bruno Luiz",
+        "slug": "bruno-luiz",
+        "role": "编辑与分析",
+        "initials": "BL"
+      }
+    ],
+    "description": "托管版 n8n 入门价最低，但一个套餐只跑一个应用；VPS 接受 SONAR20，面板有备份，也有现成的 queue mode。价格与各自适合谁。",
+    "metaDescription": "Hostinger 的 n8n 用 SONAR20 享 20% 折扣：VPS 可用，托管版被拒绝。24 个月价格、续费、备份，以及该选哪个套餐。",
+    "publishedAt": "2026年11月29日",
+    "publishedAtISO": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-zh-hans.webp",
+    "imageAlt": "封面有 Hostinger 标志，文字“n8n：托管还是 VPS？”和 SONAR20。",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "快速回答",
+        "paragraphs": [
+          "想在几分钟内让自动化上线、只跑 n8n，选托管；想要面板备份、现成的 queue mode，或想在同一台服务器上跑其他程序，选 VPS。SONAR20 的 20% 是在我们的巴西购物车测试中观察到的：VPS 可用，托管版却拒绝了它；按这个比率估算，KVM 2 在 24 个月内只比 APP 2 贵 ¥72.05，详见价格表。"
+        ]
+      },
+      {
+        "heading": "托管还是 VPS：差在哪",
+        "paragraphs": [
+          "Hostinger 卖 n8n 有两种方式。托管是“托管应用”套餐：每个套餐只跑一个应用（n8n、OpenClaw、Hermes Agent 或 Paperclip），在专属的虚拟机上，安装约需 5 到 10 分钟。VPS 是属于你的虚拟服务器，购买时通过现成模板安装 n8n，选项有“n8n”、“n8n (queue mode)”和“n8n with AI Assistant”。",
+          "依 Hostinger 说明中心与购物车，影响较大的差异如下："
+        ],
+        "comparisonTable": {
+          "headers": [
+            "",
+            "托管（托管应用）",
+            "VPS（KVM）"
+          ],
+          "rows": [
+            [
+              "应用数量",
+              "每个套餐一个",
+              "服务器容纳多少就装多少"
+            ],
+            [
+              "备份",
+              "尚未提供",
+              "每周免费；每日备份为付费加购"
+            ],
+            [
+              "巴西购物车测试中的 SONAR20",
+              "被拒绝",
+              "KVM 2 可用"
+            ],
+            [
+              "root 访问（对系统的完整控制）",
+              "有，通过 SSH 或网页控制台",
+              "有"
+            ],
+            [
+              "之后转成 VPS",
+              "不行",
+              "—"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "托管应用套餐不能换成 VPS 套餐。从托管开始、之后想改用 VPS 的人，得另外购买 VPS，再用 n8n 的导出功能把工作流带过去。"
+        ],
+        "image": {
+          "src": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-zh-hans.webp",
+          "alt": "两栏对照图，托管与 VPS：应用数量为每个套餐一个或多个；备份尚未提供或每周免费；SONAR20 被拒绝或在 KVM 2 可用；托管之后不能转成 VPS。",
+          "caption": "依 Hostinger 说明中心与我们在购物车的测试。"
+        }
+      },
+      {
+        "heading": "实际要花多少",
+        "paragraphs": [
+          "价格为 24 个月套餐，一次付清，于 2026年11月29日 黑五期间读取。vCPU 是套餐的虚拟处理器核心。请比较整个期间的总额，而不是单看月费："
+        ],
+        "comparisonTable": {
+          "headers": [
+            "套餐",
+            "规格",
+            "入门价",
+            "24 个月总额",
+            "续费"
+          ],
+          "rows": [
+            [
+              "托管 APP 1",
+              "1 vCPU、4 GB RAM、40 GB",
+              "¥34.99/月",
+              "¥839.76",
+              "¥69.99/月"
+            ],
+            [
+              "托管 APP 2",
+              "2 vCPU、6 GB、80 GB",
+              "¥48.99/月",
+              "¥1,175.76",
+              "¥90.99/月"
+            ],
+            [
+              "托管 APP 3",
+              "3 vCPU、8 GB、120 GB",
+              "¥69.99/月",
+              "¥1,679.76",
+              "¥110.99/月"
+            ],
+            [
+              "托管 APP 4",
+              "4 vCPU、10 GB、160 GB",
+              "¥83.99/月",
+              "¥2,015.76",
+              "¥131.99/月"
+            ],
+            [
+              "VPS KVM 1",
+              "1 vCPU、4 GB、50 GB",
+              "¥47.99/月",
+              "¥1,151.76",
+              "¥87.99/月"
+            ],
+            [
+              "VPS KVM 2，不含优惠码",
+              "2 vCPU、8 GB、100 GB",
+              "¥64.99/月",
+              "¥1,559.76",
+              "¥109.99/月"
+            ],
+            [
+              "VPS KVM 2，使用 SONAR20（估算）",
+              "2 vCPU、8 GB、100 GB",
+              "≈ ¥51.99/月",
+              "¥1,247.81",
+              "¥109.99/月"
+            ],
+            [
+              "VPS KVM 4",
+              "4 vCPU、16 GB、200 GB",
+              "¥94.99/月",
+              "¥2,279.76",
+              "¥211.99/月"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "同样是 2 vCPU，KVM 2 套用 SONAR20 的 20%（估算）时，24 个月内只比 APP 2 贵 ¥72.05，却多 2 GB 内存和 20 GB 硬盘。续费时 APP 2 同样更便宜，差距还会拉大：APP 2 每月 ¥90.99，KVM 2 每月 ¥109.99，不含优惠码。",
+          "在较大的套餐上，托管版的续费也比 VPS 便宜。黑五期间，n8n 托管页面标示送 1,000 Hostinger 额度。"
+        ]
+      },
+      {
+        "heading": "备份，以及搬家要带什么",
+        "paragraphs": [
+          "VPS 上，Hostinger 每周做一次免费备份，你可以从面板还原；每日备份为付费加购。托管版方面，Hostinger 自己的比较表写著备份尚未提供。",
+          "不论哪一种，真正属于你的备份来自 n8n。官方文件要求保存三样东西："
+        ],
+        "bullets": [
+          "**工作流：** `n8n export:workflow --backup --output=backups/latest/` 会把全部工作流写进一个目录。",
+          "**凭据：** `n8n export:credentials --all`。",
+          "**加密密钥：** n8n 第一次启动时建立密钥，存在 `~/.n8n` 数据夹。没有它，还原后的凭据打不开。"
+        ],
+        "postParagraphs": [
+          "终端的导出不含使用者、运行纪录、变数和设置。要完整备份，文件建议复制 `.n8n` 数据夹加上数据库。导入的工作流在新服务器上是停用状态。"
+        ]
+      },
+      {
+        "heading": "什么时候 VPS 才划算",
+        "paragraphs": [
+          "当 n8n 变大时，VPS 就划算了：很多运行同时进行，或同一台机器上还有其他程序。数据库不是判断标准：托管版 n8n 按 Hostinger 的文档已经在用 PostgreSQL，n8n 文档也建议正式环境用 PostgreSQL。VPS 多出来的是 queue mode，也就是扩大规模的 n8n 运作方式：主要实例接收触发，队列程序 Redis 把运行排好顺序，worker（辅助程序）再去运行。"
+        ],
+        "bullets": [
+          "很多运行同时进行，需要 queue mode（VPS 有“n8n (queue mode)”模板）；",
+          "同一台服务器上的其他程序，例如网站或 OpenClaw：托管版每个套餐只跑一个应用；",
+          "面板备份，而托管版目前没有。"
+        ],
+        "postParagraphs": [
+          "n8n 文件没有订出正式环境的最低 CPU 与内存。官方的 Docker Compose 安装至少要 4 GB RAM 和 2 vCPU：KVM 2 和 APP 2 两项都达标；KVM 1 和 APP 1 有 4 GB，但只有 1 vCPU。"
+        ]
+      },
+      {
+        "heading": "该选哪一个",
+        "paragraphs": [
+          "**选托管，如果：**"
+        ],
+        "bullets": [
+          "只跑 n8n，不想安装任何东西：Hostinger 在 5 到 10 分钟内架好应用；",
+          "看重长期成本：同样大小的套餐，托管版续费比 VPS 便宜。"
+        ],
+        "postParagraphs": [
+          "**选 VPS，如果：** 想要面板备份、现成的 queue mode，或在同一台机器上跑其他程序；或想用 SONAR20，以相差不多的价格拿到 2 vCPU 和更多内存、硬盘。系统的更新与防护由你负责。",
+          "拿不定主意，就想想你把什么放在 n8n 里。如果里面有客户的凭据，或不能停的工作流，VPS 的备份比价差更重要。"
+        ],
+        "emphasis": "从价格表来看，想要有备份、又有成长空间的 n8n，选 VPS KVM 2：按 SONAR20 的 20% 估算，24 个月只比 APP 2 贵 ¥72.05，内存和硬盘却更多。"
+      },
+      {
+        "heading": "SONAR20 优惠码与续费",
+        "paragraphs": [
+          "在购物车的“Have a coupon code?”栏输入 **SONAR20**，付款前确认“Coupon applied”那一行。SONAR20 的 20% 是在我们 2026年11月29日 的巴西购物车测试中，从 24 个月的 KVM 2 扣除的；表中的人民币总额 ¥1,247.81（少 ¥311.95）是按这个比率估算的。黑五期间，购物车拒绝了它（提示代码无效），包括 APP 1 的 1、12 和 24 个月，以及 24 个月的 APP 2。续费按定价计算，不含优惠码。见[SONAR20 使用说明](/zh-hans/reviews/hostinger-referral-code-zh-hans)与 [Hostinger 页面](/zh-hans/coupons/hostinger)。"
+        ]
+      },
+      {
+        "heading": "常见问题",
+        "bullets": [
+          "Hostinger 的优惠码是什么？是 SONAR20：新购首期享 20% 折扣，在 VPS 的购物车输入。续费按定价计算。",
+          "SONAR20 能用在托管版 n8n 吗？在我们的测试中不行：购物车在 APP 1 和 APP 2 套餐拒绝了这个代码。在 VPS KVM 2 上，巴西购物车测试中它为首期减了 20%。",
+          "能从托管版 n8n 改成 VPS 吗？不能直接改：托管套餐不会变成 VPS。做法是购买 VPS，导出工作流和凭据，再以同一把加密密钥导入新服务器。",
+          "n8n 需要多少内存？文件没有订出正式环境的最低值。用 Docker Compose 安装要 4 GB RAM 和 2 vCPU，APP 2 和 KVM 2 都达标。",
+          "托管版 n8n 有备份吗？依我们的阅读，Hostinger 的比较表写著托管版的备份尚未提供。请自行保存工作流与凭据的导出档，以及加密密钥。",
+          "Hostinger 的 n8n 要付费吗？n8n Community 是装在服务器上的版本，免费。要付的是 Hostinger 的套餐，以及（如果用的话）AI 模型的费用。"
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "只跑 n8n，想几分钟内上线，也偏好较便宜的续费（托管）。",
+        "想要面板备份、现成的 queue mode，或在同一台服务器上跑其他程序（VPS）。"
+      ],
+      "skipIf": [
+        "n8n 里存有客户凭据，又指望 Hostinger 的备份：托管版目前还没有。",
+        "不想自己更新或防护服务器系统：VPS 上这些由你负责。"
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "在 VPS 购物车使用 SONAR20：符合资格的新购首期享 20% 折扣。在我们的测试中，这个代码在托管版没有生效；续费按定价计算。",
+      "label": "用 SONAR20 查看 VPS 套餐",
+      "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
+      "sponsored": true
+    },
+    "coupon": "SONAR20",
+    "affiliate": "hostinger",
+    "editorialNote": "使用 SONAR20 或本文链接购买，Bruno 可能获得佣金。Bruno 没有在 Hostinger 上使用 n8n。",
+    "relatedArticles": [
+      {
+        "slug": "hostinger-referral-code-zh-hans"
+      },
+      {
+        "slug": "best-vps-for-openclaw-zh-hans"
+      },
+      {
+        "slug": "hostinger-renewal-sonar20-zh-hans"
+      },
+      {
+        "slug": "vps-or-shared-hosting-zh-hans"
+      },
+      {
+        "slug": "hostinger-vs-hetzner-vps-zh-hans"
+      }
+    ]
+  },
+  {
+    "id": 1582,
+    "slug": "n8n-hostinger-managed-or-vps-ar",
+    "locale": "ar",
+    "translationKey": "hostinger-n8n-gerenciado-ou-vps",
+    "title": "n8n على Hostinger: مُدار أم VPS؟ السعر والنسخ الاحتياطي وما يتطلبه كل منهما",
+    "seoTitle": "n8n على Hostinger: مُدار أم VPS؟ السعر والاختيار",
+    "type": "دليل الاستضافة",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "تحرير وتحليل",
+      "initials": "BL"
+    },
+    "authors": [
+      {
+        "name": "Bruno Luiz",
+        "slug": "bruno-luiz",
+        "role": "تحرير وتحليل",
+        "initials": "BL"
+      }
+    ],
+    "description": "n8n المُدار أقل سعر دخول ويشغّل تطبيقًا واحدًا فقط؛ أما VPS فيقبل SONAR20 ويوفّر نسخًا احتياطية من اللوحة ووضع الطابور الجاهز. الأسعار ولمن يناسب كل منهما.",
+    "metaDescription": "الرمز SONAR20 يمنح خصم 20% على VPS في Hostinger لتشغيل n8n ولا يعمل على المُدار. أسعار 24 شهرًا والتجديد والنسخ الاحتياطي وأي خطة تختار.",
+    "publishedAt": "29 نوفمبر 2026",
+    "publishedAtISO": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-ar.webp",
+    "imageAlt": "غلاف بشعار Hostinger والنصين «n8n: مُدار أم VPS؟» وSONAR20.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "الإجابة السريعة",
+        "paragraphs": [
+          "اختر n8n المُدار إن أردت الأتمتة تعمل خلال دقائق وستشغّل n8n وحده. واختر VPS إن أردت نسخًا احتياطية من اللوحة أو وضع الطابور الجاهز أو برامج أخرى على الخادم نفسه. لوحظ خصم SONAR20 بنسبة 20% في اختبارنا على سلة البرازيل: منحه على VPS ورُفض على المُدار؛ والإجمالي بعملتك تقدير بهذه النسبة، ويبيّن جدول الأسعار كيف يغيّر ذلك الحساب."
+        ]
+      },
+      {
+        "heading": "المُدار أم VPS: ما الذي يتغير",
+        "paragraphs": [
+          "تبيع Hostinger برنامج n8n بطريقتين. المُدار هو خطة «التطبيقات المُدارة» (Managed apps): تشغّل كل خطة تطبيقًا واحدًا (n8n أو OpenClaw أو Hermes Agent أو Paperclip) على آلة افتراضية مخصصة، ويستغرق التثبيت من 5 إلى 10 دقائق. أما VPS فهو خادم افتراضي خاص بك، يدخل n8n إليه بقالب جاهز عند الشراء، بخيارات مثل «n8n» و«n8n (queue mode)» و«n8n with AI Assistant».",
+          "الفروق المؤثرة، بحسب مركز المساعدة في Hostinger والسلة:"
+        ],
+        "comparisonTable": {
+          "headers": [
+            "",
+            "المُدار (Managed apps)",
+            "VPS (KVM)"
+          ],
+          "rows": [
+            [
+              "عدد التطبيقات",
+              "تطبيق واحد لكل خطة",
+              "بقدر ما يتسع الخادم"
+            ],
+            [
+              "النسخ الاحتياطي",
+              "غير متاح بعد",
+              "أسبوعي مجاني؛ واليومي إضافة مدفوعة"
+            ],
+            [
+              "SONAR20 في اختبار سلة البرازيل",
+              "مرفوض",
+              "مقبول على KVM 2"
+            ],
+            [
+              "صلاحية root (تحكم كامل بالنظام)",
+              "نعم، عبر SSH أو وحدة التحكم على الويب",
+              "نعم"
+            ],
+            [
+              "يتحول إلى VPS لاحقًا",
+              "لا",
+              "—"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "لا يمكن تحويل خطة Managed apps إلى خطة VPS. ومن يبدأ بالمُدار ثم يريد VPS عليه أن يشتري VPS وينقل سير العمل (workflows) عبر التصدير من n8n."
+        ],
+        "image": {
+          "src": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-ar.webp",
+          "alt": "جدول بعمودين، المُدار وVPS: تطبيق واحد لكل خطة أو عدة تطبيقات؛ النسخ الاحتياطي غير متاح بعد أو أسبوعي مجاني؛ SONAR20 مرفوض أو مقبول على KVM 2؛ والمُدار لا يتحول إلى VPS لاحقًا.",
+          "caption": "من مركز المساعدة في Hostinger ومن اختبارنا على السلة."
+        }
+      },
+      {
+        "heading": "كم يكلّف فعلًا",
+        "paragraphs": [
+          "الأسعار لخطط مدتها 24 شهرًا تُدفع دفعة واحدة، قُرئت في 29 نوفمبر 2026 خلال الجمعة البيضاء في Hostinger، بالدولار الأمريكي. vCPU هو نواة المعالج الافتراضي في الخطة. قارن إجمالي الفترة، لا القسط الشهري وحده:"
+        ],
+        "comparisonTable": {
+          "headers": [
+            "الخطة",
+            "الموارد",
+            "سعر الدخول",
+            "إجمالي 24 شهرًا",
+            "التجديد"
+          ],
+          "rows": [
+            [
+              "المُدار APP 1",
+              "1 vCPU، 4 GB ذاكرة، 40 GB",
+              "4.99 دولارًا/شهر",
+              "119.76 دولارًا",
+              "9.99 دولارًا/شهر"
+            ],
+            [
+              "المُدار APP 2",
+              "2 vCPU، 6 GB، 80 GB",
+              "6.99 دولارًا/شهر",
+              "167.76 دولارًا",
+              "12.99 دولارًا/شهر"
+            ],
+            [
+              "المُدار APP 3",
+              "3 vCPU، 8 GB، 120 GB",
+              "9.99 دولارًا/شهر",
+              "239.76 دولارًا",
+              "15.99 دولارًا/شهر"
+            ],
+            [
+              "المُدار APP 4",
+              "4 vCPU، 10 GB، 160 GB",
+              "11.99 دولارًا/شهر",
+              "287.76 دولارًا",
+              "18.99 دولارًا/شهر"
+            ],
+            [
+              "VPS KVM 1",
+              "1 vCPU، 4 GB، 50 GB",
+              "6.49 دولارًا/شهر",
+              "155.76 دولارًا",
+              "11.99 دولارًا/شهر"
+            ],
+            [
+              "VPS KVM 2، بلا كوبون",
+              "2 vCPU، 8 GB، 100 GB",
+              "8.79 دولارًا/شهر",
+              "210.96 دولارًا",
+              "14.99 دولارًا/شهر"
+            ],
+            [
+              "VPS KVM 2، مع SONAR20 (تقدير)",
+              "2 vCPU، 8 GB، 100 GB",
+              "≈ 7.03 دولارًا/شهر",
+              "168.77 دولارًا",
+              "14.99 دولارًا/شهر"
+            ],
+            [
+              "VPS KVM 4",
+              "4 vCPU، 16 GB، 200 GB",
+              "12.99 دولارًا/شهر",
+              "311.76 دولارًا",
+              "28.99 دولارًا/شهر"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "مع خصم SONAR20 بنسبة 20% (تقدير)، يكلّف KVM 2 أكثر من APP 2 بدولار واحد فقط (1.01 دولارًا) في أول 24 شهرًا، ويقدّم 2 GB ذاكرة و20 GB قرصًا زيادة. ويبقى APP 2 أرخص عند التجديد أيضًا، بفارق أكبر: يتجدد APP 2 بـ 12.99 دولارًا/شهر، ويتجدد KVM 2 بـ 14.99 دولارًا/شهر، دون الكوبون.",
+          "وفي الخطط الأكبر، يتجدد المُدار بأقل من VPS أيضًا في هذا السوق. وفي الجمعة البيضاء، تعلن صفحة n8n المُدار عن 1,000 رصيد Hostinger مجاني."
+        ]
+      },
+      {
+        "heading": "النسخ الاحتياطي وما تأخذه معك إن انتقلت",
+        "paragraphs": [
+          "في VPS، تجري Hostinger نسخًا احتياطيًا أسبوعيًا مجانيًا تستعيده من اللوحة؛ أما النسخ اليومي فإضافة مدفوعة. وفي المُدار، يقول جدول المقارنة نفسه عند Hostinger إن النسخ الاحتياطية غير متاحة بعد.",
+          "وفي كليهما، النسخة التي تملكها تأتي من n8n. وتطلب الوثائق الرسمية حفظ ثلاثة أشياء:"
+        ],
+        "bullets": [
+          "**سير العمل:** الأمر `n8n export:workflow --backup --output=backups/latest/` يحفظها كلها في مجلد.",
+          "**بيانات الاعتماد:** `n8n export:credentials --all`.",
+          "**مفتاح التشفير:** ينشئ n8n المفتاح عند أول تشغيل ويحفظه في المجلد `~/.n8n`. وبدونه لا تُفتح بيانات الاعتماد المستعادة."
+        ],
+        "postParagraphs": [
+          "لا يشمل التصدير من الطرفية المستخدمين ولا سجل التنفيذات ولا المتغيرات ولا الإعدادات. ولنسخة كاملة، تشير الوثائق إلى المجلد `.n8n` مع قاعدة البيانات. وتصل سير العمل المستوردة معطّلة في الخادم الجديد."
+        ]
+      },
+      {
+        "heading": "متى يصبح VPS هو الأنسب",
+        "paragraphs": [
+          "يصبح VPS هو الأنسب حين ينمو n8n: تنفيذات كثيرة في وقت واحد، أو برامج أخرى على الجهاز نفسه. قاعدة البيانات ليست هي الفيصل: فـ n8n المُدار يستخدم PostgreSQL أصلًا بحسب وثائق Hostinger، وتوصي وثائق n8n بـ PostgreSQL للإنتاج. ما يضيفه VPS هو وضع الطابور (queue mode)، وهو طريقة تشغيل n8n على نطاق واسع: تستقبل النسخة الرئيسية المحفّزات، ويرتّب Redis، وهو برنامج طوابير، التنفيذات، وتنفّذها العمليات المساعدة (workers)."
+        ],
+        "bullets": [
+          "تنفيذات كثيرة في وقت واحد، تحتاج وضع الطابور (لدى VPS قالب «n8n (queue mode)»)؛",
+          "برامج أخرى على الخادم نفسه، مثل موقع أو OpenClaw: في المُدار تشغّل كل خطة تطبيقًا واحدًا؛",
+          "النسخ الاحتياطي من اللوحة، وهو غير موجود في المُدار."
+        ],
+        "postParagraphs": [
+          "لا تحدد وثائق n8n حدًّا أدنى للمعالج والذاكرة في الإنتاج. ويطلب التثبيت الرسمي بـ Docker Compose ما لا يقل عن 4 GB ذاكرة و2 vCPU: يستوفيها KVM 2 وAPP 2؛ أما KVM 1 وAPP 1 ففيهما الـ 4 GB مع 1 vCPU."
+        ]
+      },
+      {
+        "heading": "من يختار ماذا",
+        "paragraphs": [
+          "**اختر المُدار إن:**"
+        ],
+        "bullets": [
+          "كنت ستشغّل n8n وحده ولا تريد تثبيت شيء: تركّب Hostinger التطبيق في 5 إلى 10 دقائق؛",
+          "كنت تنظر إلى التكلفة على المدى الطويل: يتجدد بأقل من VPS بالحجم نفسه."
+        ],
+        "postParagraphs": [
+          "**اختر VPS إن:** أردت النسخ الاحتياطي من اللوحة أو وضع الطابور الجاهز أو برامج أخرى على الجهاز نفسه؛ أو أردت 8 GB ذاكرة و100 GB قرصًا بسعر قريب من APP 2، مع SONAR20. أما تحديث النظام وتأمينه فعليك.",
+          "وإن ترددت، فكّر فيما تحفظه في n8n. فإن كانت فيه بيانات اعتماد لعملاء أو سير عمل لا يجوز أن يتوقف، فنسخ VPS الاحتياطي أثقل من فرق السعر."
+        ],
+        "emphasis": "بحسب أرقام الجدول، من يريد n8n مع نسخ احتياطي ومساحة للنمو فـ VPS KVM 2 أنسب له: فبخصم SONAR20 بنسبة 20% (تقدير) يزيد على APP 2 بـ 1.01 دولارًا فقط في أول 24 شهرًا ويقدّم ذاكرة وقرصًا أكبر."
+      },
+      {
+        "heading": "كوبون SONAR20 والتجديد",
+        "paragraphs": [
+          "أدخل **SONAR20** في حقل «Have a coupon code?» في السلة وتحقق من سطر «Coupon applied» قبل أن تدفع. لوحظ خصم 20% من KVM 2 لمدة 24 شهرًا في اختبارنا على سلة البرازيل بتاريخ 29 نوفمبر 2026؛ والإجمالي بالدولار، 168.77 دولارًا (أقل بـ 42.19 دولارًا)، تقدير بهذه النسبة. ورُفض الكود (كوبون غير صالح) على APP 1 في الفترات 1 و12 و24 شهرًا، وعلى APP 2 لمدة 24 شهرًا، مع بقاء الجمعة البيضاء قائمة. ويُحاسَب التجديد بسعر القائمة، دون كوبون. راجع [كيف تستخدم SONAR20](/ar/reviews/hostinger-referral-code-ar) و[صفحة Hostinger](/ar/coupons/hostinger)."
+        ]
+      },
+      {
+        "heading": "الأسئلة الشائعة",
+        "bullets": [
+          "ما هو كوبون Hostinger؟ هو SONAR20: خصم 20% على الفترة الأولى من عملية شراء جديدة، يُدخل في سلة VPS. ويُحاسَب التجديد بسعر القائمة.",
+          "هل يعمل SONAR20 على n8n المُدار؟ في اختبارنا لا: رفضت السلة الكود على خطتي APP 1 وAPP 2. وعلى VPS KVM 2 منح خصم 20% على الفترة الأولى في اختبار سلة البرازيل.",
+          "هل يمكن الانتقال من n8n المُدار إلى VPS؟ ليس مباشرة: الخطة المُدارة لا تتحول إلى VPS. الطريق أن تشتري VPS وتصدّر سير العمل وبيانات الاعتماد وتستوردها في الخادم الجديد، بمفتاح التشفير نفسه.",
+          "كم ذاكرة يحتاج n8n؟ لا تحدد الوثائق حدًّا أدنى للإنتاج. ويطلب التثبيت بـ Docker Compose ذاكرة 4 GB و2 vCPU، وهو ما يستوفيه APP 2 وKVM 2.",
+          "هل لدى n8n المُدار نسخ احتياطي؟ في قراءتنا، كان جدول المقارنة عند Hostinger يقول إن النسخ الاحتياطية في المُدار غير متاحة بعد. احفظ تصدير سير العمل وبيانات الاعتماد ومفتاح التشفير.",
+          "هل n8n على Hostinger مدفوع؟ إصدار n8n Community، وهو الذي يُثبَّت على الخادم، مجاني. ما تدفعه هو خطة Hostinger، ونموذج الذكاء الاصطناعي إن استخدمته."
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "كنت ستشغّل n8n وحده، وتريده يعمل خلال دقائق، وتفضّل التجديد الأرخص (المُدار).",
+        "أردت النسخ الاحتياطي من اللوحة أو وضع الطابور الجاهز أو برامج أخرى على الخادم نفسه (VPS)."
+      ],
+      "skipIf": [
+        "كنت تحفظ في n8n بيانات اعتماد لعملاء وتعتمد على نسخ Hostinger الاحتياطي: فهو غير موجود بعد في المُدار.",
+        "كنت لا تريد تحديث نظام الخادم ولا تأمينه: ففي VPS هذا عليك."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "استخدم SONAR20 في سلة VPS: خصم 20% على الفترة الأولى من عملية شراء جديدة. في اختبارنا لم يدخل الكود على المُدار؛ ويُحاسَب التجديد بسعر القائمة.",
+      "label": "شاهد خطط VPS مع SONAR20",
+      "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
+      "sponsored": true
+    },
+    "coupon": "SONAR20",
+    "affiliate": "hostinger",
+    "editorialNote": "قد أتلقى عمولة من SONAR20 ومن الرابط. لا أستخدم n8n على Hostinger.",
+    "relatedArticles": [
+      {
+        "slug": "hostinger-referral-code-ar"
+      },
+      {
+        "slug": "best-vps-for-openclaw-ar"
+      },
+      {
+        "slug": "hostinger-renewal-sonar20-ar"
+      },
+      {
+        "slug": "vps-or-shared-hosting-ar"
+      },
+      {
+        "slug": "hostinger-vs-hetzner-vps-ar"
+      }
+    ]
+  },
+  {
+    "id": 1583,
+    "slug": "hostinger-vs-hetzner-vps",
+    "locale": "en",
+    "translationKey": "hostinger-ou-hetzner-vps",
+    "title": "Hostinger or Hetzner VPS: price, region and what comes ready",
+    "seoTitle": "Hostinger or Hetzner: which VPS is worth it",
+    "type": "Comparison Guide",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "Editing and analysis",
+      "initials": "BL"
+    },
+    "authors": [
+      {
+        "name": "Bruno Luiz",
+        "slug": "bruno-luiz",
+        "role": "Editing and analysis",
+        "initials": "BL"
+      }
+    ],
+    "description": "Hostinger has n8n and OpenClaw in one click and costs less in the CPX pairs on the 24-month offer; Hetzner bills by the hour, with no term, and has more vCPU and traffic.",
+    "metaDescription": "Hostinger or Hetzner? SONAR20 gives 20% OFF Hostinger VPS. Pairs by the same memory size, 24-month price, renewal and region.",
+    "publishedAt": "November 29, 2026",
+    "publishedAtISO": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-en.webp",
+    "imageAlt": "Cover with the Hostinger logo and the texts «Hostinger or Hetzner?» and SONAR20.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "Quick answer",
+        "paragraphs": [
+          "In the pairs compared, at the same memory size, Hostinger wins: it installs n8n and OpenClaw in one click and charges less than the CPX pairs on the 24-month offer; at renewal, the euro example (KVM 2 against CPX32) still favors Hostinger. Hetzner pays off if you want to pay by the hour, with no minimum term. Both have servers in the US, but Hetzner includes only 1 to 5 TB of traffic there. SONAR20 gives 20% off the first period of Hostinger's VPS."
+        ]
+      },
+      {
+        "heading": "The pairs by the same memory size",
+        "paragraphs": [
+          "Hostinger sells KVM plans; Hetzner, the Regular Performance cloud plan (CPX). We matched the two by memory, to compare plans of the same size; vCPU is the virtual processor core. Hostinger's prices are from its global site in US dollars during Black Friday, on 24-month plans (check the price of the day); Hetzner's are in euros, excluding European VAT, with IPv4 (the server's internet address), read on the official site on November 29, 2026:"
+        ],
+        "comparisonTable": {
+          "headers": [
+            "Memory",
+            "Hostinger (global site, 24 months)",
+            "Hetzner Europe (per month)",
+            "Hetzner USA (per month)"
+          ],
+          "rows": [
+            [
+              "4 GB",
+              "KVM 1: 1 vCPU, 50 GB, 4 TB. $6.49/mo ($155.76 for the term); renews at $11.99/mo",
+              "CPX22: 2 vCPU, 80 GB, 20 TB. €16.99 (Helsinki) to €19.99 (Nuremberg)",
+              "CPX21: 3 vCPU, 80 GB, 2 TB. €32.49"
+            ],
+            [
+              "8 GB",
+              "KVM 2: 2 vCPU, 100 GB, 8 TB. $8.79/mo ($210.96); with SONAR20, $168.77; renews at $14.99/mo",
+              "CPX32: 4 vCPU, 160 GB, 20 TB. €30.49 to €35.99",
+              "CPX31: 4 vCPU, 160 GB, 3 TB. €62.99"
+            ],
+            [
+              "16 GB",
+              "KVM 4: 4 vCPU, 200 GB, 16 TB. $12.99/mo ($311.76); renews at $28.99/mo",
+              "CPX42: 8 vCPU, 320 GB, 20 TB. From €59.49",
+              "CPX41: 8 vCPU, 240 GB, 4 TB. €120.99"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "The pairs have the same RAM; the CPX plans bring more shared vCPU, more disk and, in Europe, 20 TB of traffic. Hostinger charges less on the 24-month offer, with the entry price tied to 24 months and a pricier renewal. To compare without exchange rates, use Hostinger's European site: there, the KVM 2 is €7.79/mo over 24 months and renews at €14.99/mo, also excluding VAT, against €30.49 to €35.99 for the CPX32."
+        ]
+      },
+      {
+        "heading": "What it really costs",
+        "paragraphs": [
+          "Hostinger charges the whole period upfront; Hetzner, by the hour, with no term. At Hostinger, you pay in one go, in your local currency: the entry price holds for the 24 months, and then the plan renews at the list price, which is higher. Hetzner bills by the hour, up to a monthly cap, and sends the invoice the month after use. It does not accept prepayment and charges for the server for as long as it exists, on or off.",
+          "Anyone who stays 24 months pays the term in one go at Hostinger and locks in the entry price. At Hetzner, the bill comes every month, in euros or dollars, at the list price. For someone who wants a server for a few weeks, to test, Hetzner makes more sense: delete the server, stop paying."
+        ],
+        "bullets": [
+          "**Payment at Hostinger:** in your local currency.",
+          "**Payment at Hetzner:** credit card (Visa, Mastercard, Amex and UnionPay), PayPal, SEPA debit (European bank debit, only on a euro account) and bank transfer. The documentation warns that not every method works in every country. The account is in euros or dollars, chosen at sign-up and not changeable afterwards."
+        ]
+      },
+      {
+        "heading": "Region and traffic",
+        "paragraphs": [
+          "Both have servers in the US. In Hostinger's cart, the list is the USA, France, the UK, Germany, Lithuania, India, Indonesia, Malaysia and Brazil. Hetzner has servers in Germany, Finland, the USA (Oregon and Virginia) and Singapore.",
+          "Hetzner's included traffic also changes with the region: 20 TB a month in Europe, 1 to 5 TB in the US and 0.5 to 5 TB in Singapore, depending on the plan. In the US, that means 3 TB on the CPX31, where Hostinger's KVM 2 includes 8 TB. At Hostinger, traffic runs from 4 TB on the KVM 1 to 32 TB on the KVM 8."
+        ],
+        "image": {
+          "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-en.webp",
+          "alt": "Chart with the server locations: Hostinger in the USA, France, the UK, Germany, Lithuania, India, Indonesia, Malaysia and Brazil; Hetzner in Germany, Finland, the USA and Singapore.",
+          "caption": "From Hostinger's cart and Hetzner's official site."
+        }
+      },
+      {
+        "heading": "What comes ready",
+        "paragraphs": [
+          "At Hostinger, the VPS ships with the program you pick at purchase. The cart list has n8n (with queue mode versions, the queue mode for many executions at once, and with an AI assistant), OpenClaw, Hermes Agent, Ollama, PostgreSQL and Docker with Traefik, among others.",
+          "Hetzner has a shorter list of one-click apps: Docker CE, Coolify, WordPress, Nextcloud, GitLab, Jitsi, WireGuard and a few more. n8n, OpenClaw and Ollama are not on it. To have n8n on Hetzner, the installation is yours, on a server with Docker or Coolify."
+        ],
+        "bullets": [
+          "**Backup at Hostinger:** weekly and free, restored from the panel; daily is a paid add-on.",
+          "**Backup at Hetzner:** a paid extra, daily, with 7 copies per server, from €1.098 a month, excluding VAT, depending on the server.",
+          "**Support at Hetzner:** by email, every day, 24 hours, with a 99.9% SLA (uptime commitment). It does not support Windows."
+        ]
+      },
+      {
+        "heading": "Who each one suits",
+        "paragraphs": [
+          "**Choose Hostinger if:**"
+        ],
+        "bullets": [
+          "you want n8n, OpenClaw or Ollama installed at purchase;",
+          "you will stay 24 months and want the lowest total, paid in your local currency;",
+          "you want the server near your audience in one of Hostinger's locations, such as the US, Germany or France."
+        ],
+        "postParagraphs": [
+          "**Choose Hetzner if:** you want to pay by the hour, with no minimum term, or need more vCPU or 20 TB of traffic on a European server. Billing is in euros or dollars, and installing the programs is up to you."
+        ],
+        "emphasis": "By the table prices, for a VPS with n8n or OpenClaw ready at purchase, the choice is Hostinger: the KVM 2 with SONAR20 comes to an estimated $168.77 over 24 months, with the program installed; Hetzner makes sense if you want to pay by the hour with no term."
+      },
+      {
+        "heading": "SONAR20 coupon and renewal",
+        "paragraphs": [
+          "Enter **SONAR20** in the \"Have a coupon code?\" field in the VPS cart and check the \"Coupon applied\" line before paying. In our test on November 29, 2026, on the Brazilian cart, it took 20% off the 24-month KVM 2; the total in your currency (about $42.19 off) is an estimate. Renewal is charged at the list price, without the coupon. See [how to use SONAR20](/en/reviews/hostinger-coupon-code-referral) and the [Hostinger page](/en/coupons/hostinger).",
+          "To choose between the managed plan and the VPS for n8n, see [n8n on Hostinger: managed or VPS](/en/reviews/n8n-hostinger-managed-or-vps)."
+        ]
+      },
+      {
+        "heading": "Frequently asked questions",
+        "bullets": [
+          "What is the Hostinger coupon code? It is SONAR20: 20% off the first period of a new purchase, entered in the VPS cart. Renewal is charged at the list price.",
+          "Does Hetzner have a server in the US? Yes, in Oregon and Virginia, but the included traffic there is 1 to 5 TB, against 20 TB in Europe. Hetzner also lists Germany, Finland and Singapore.",
+          "Does Hetzner have a renewal price? No. It bills by the hour up to a monthly cap, with no term or promotional price, and the amount only changes if Hetzner's list changes.",
+          "Can I run n8n on Hetzner? Yes, but the installation is yours: n8n is not on Hetzner's one-click app list, and the way is Docker or Coolify. At Hostinger, n8n comes installed when you buy the VPS.",
+          "Which costs less over 24 months? In the pairs compared, Hostinger, on the 24-month offer. At renewal, the euro example is the KVM 2 against the CPX32: the KVM 2 renews at €14.99/mo, below the CPX32.",
+          "Do Hetzner's prices include tax? The ones on the page exclude European VAT. The tax on your invoice depends on the country of the account."
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "you want n8n or OpenClaw installed at purchase and the lowest 24-month total among the compared pairs (Hostinger).",
+        "you want to pay by the hour, with no minimum term, and need more vCPU and traffic in Europe (Hetzner)."
+      ],
+      "skipIf": [
+        "you do not want to pay the term upfront or the pricier renewal: Hostinger's entry price is the 24-month plan price.",
+        "you need to pay in a currency other than euros or dollars: Hetzner bills in only those two."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "Use SONAR20 in the VPS cart: 20% off the first period of a new purchase. Renewal is charged at the list price; check the total before paying.",
+      "label": "See the VPS plans with SONAR20",
+      "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
+      "sponsored": true
+    },
+    "coupon": "SONAR20",
+    "affiliate": "hostinger",
+    "editorialNote": "I may earn a commission from SONAR20 and the Hostinger link. Hetzner has no link from us.",
+    "relatedArticles": [
+      {
+        "slug": "n8n-hostinger-managed-or-vps"
+      },
+      {
+        "slug": "best-vps-for-openclaw"
+      },
+      {
+        "slug": "hostinger-coupon-code-referral"
+      },
+      {
+        "slug": "vps-or-shared-hosting-which-to-choose"
+      },
+      {
+        "slug": "is-hostinger-good"
+      }
+    ]
+  },
+  {
+    "id": 1584,
+    "slug": "hostinger-o-hetzner-vps",
+    "locale": "es",
+    "translationKey": "hostinger-ou-hetzner-vps",
+    "title": "VPS de Hostinger o Hetzner: precio, región y qué viene listo",
+    "seoTitle": "Hostinger o Hetzner: qué VPS compensa",
+    "type": "Guía comparativa",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "Edición y análisis",
+      "initials": "BL"
+    },
+    "authors": [
+      {
+        "name": "Bruno Luiz",
+        "slug": "bruno-luiz",
+        "role": "Edición y análisis",
+        "initials": "BL"
+      }
+    ],
+    "description": "Hostinger trae n8n y OpenClaw en un clic y cuesta menos en los pares CPX con la oferta de 24 meses; Hetzner cobra por hora, sin permanencia, con más vCPU y tráfico en Europa.",
+    "metaDescription": "¿Hostinger o Hetzner? SONAR20 da 20% OFF en el VPS de Hostinger. Pares por el mismo tamaño de memoria, precio a 24 meses, renovación y región.",
+    "publishedAt": "29 de noviembre de 2026",
+    "publishedAtISO": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-es.webp",
+    "imageAlt": "Portada con el logo de Hostinger y los textos «¿Hostinger o Hetzner?» y SONAR20.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "Respuesta rápida",
+        "paragraphs": [
+          "En los pares comparados, con el mismo tamaño de memoria, gana Hostinger: instala el n8n y el OpenClaw en un clic y cobra menos que los CPX con la oferta de 24 meses; en la renovación, el ejemplo en euros (KVM 2 contra CPX32) también la favorece. Hetzner compensa si quieres pagar por hora, sin período mínimo. Las dos tienen Alemania; Hostinger suma Francia, Reino Unido y Lituania, y Hetzner, Finlandia y 20 TB de tráfico en Europa. SONAR20 da 20% en el primer período del VPS de Hostinger."
+        ]
+      },
+      {
+        "heading": "Los pares por el mismo tamaño de memoria",
+        "paragraphs": [
+          "Hostinger vende los planes KVM; Hetzner, el plan de nube Regular Performance (CPX). Juntamos los dos por la memoria, para comparar planes del mismo tamaño; vCPU es el núcleo de procesador virtual. Los precios de Hostinger son los de su sitio en euros durante el Black Friday, en plan de 24 meses (comprueba el del día), sin IVA; los de Hetzner, en euros, sin IVA europeo, con IPv4 (la dirección de internet del servidor), leídos en el sitio oficial el 29 de noviembre de 2026:"
+        ],
+        "comparisonTable": {
+          "headers": [
+            "Memoria",
+            "Hostinger (euros, 24 meses)",
+            "Hetzner Europa (por mes)",
+            "Hetzner EE. UU. (por mes)"
+          ],
+          "rows": [
+            [
+              "4 GB",
+              "KVM 1: 1 vCPU, 50 GB, 4 TB. 5,49 €/mes (131,76 € en el período); renueva a 11,99 €/mes",
+              "CPX22: 2 vCPU, 80 GB, 20 TB. 16,99 € (Helsinki) a 19,99 € (Núremberg)",
+              "CPX21: 3 vCPU, 80 GB, 2 TB. 32,49 €"
+            ],
+            [
+              "8 GB",
+              "KVM 2: 2 vCPU, 100 GB, 8 TB. 7,79 €/mes (186,96 €); con SONAR20, 149,57 €; renueva a 14,99 €/mes",
+              "CPX32: 4 vCPU, 160 GB, 20 TB. 30,49 € a 35,99 €",
+              "CPX31: 4 vCPU, 160 GB, 3 TB. 62,99 €"
+            ],
+            [
+              "16 GB",
+              "KVM 4: 4 vCPU, 200 GB, 16 TB. 10,99 €/mes (263,76 €); renueva a 27,99 €/mes",
+              "CPX42: 8 vCPU, 320 GB, 20 TB. Desde 59,49 €",
+              "CPX41: 8 vCPU, 240 GB, 4 TB. 120,99 €"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Los pares tienen la misma RAM; los CPX traen más vCPU compartida, más disco y, en Europa, 20 TB de tráfico. Hostinger cobra menos con la oferta de 24 meses, con el precio de entrada atado a 24 meses y una renovación más cara. En la comparación en euros, el KVM 2 sale a 7,79 €/mes en los 24 meses y renueva a 14,99 €/mes, contra 30,49 € a 35,99 € del CPX32, con los dos lados sin IVA."
+        ]
+      },
+      {
+        "heading": "Cuánto cuesta de verdad",
+        "paragraphs": [
+          "Hostinger cobra el período entero por adelantado; Hetzner, por hora, sin período. En Hostinger, pagas de una vez, en tu moneda local: el precio de entrada vale para los 24 meses, y después el plan renueva al precio de lista, más caro. Hetzner cobra por hora, hasta un tope mensual, y manda la factura el mes siguiente al uso. No acepta pago por adelantado y cobra el servidor mientras exista, encendido o no.",
+          "Quien se queda 24 meses paga el período de una vez en Hostinger y fija el precio de entrada. En Hetzner, la cuenta llega cada mes, en euros o dólares, al precio de lista. Para quien quiere un servidor unas semanas, para probar, Hetzner tiene más sentido: borras el servidor y dejas de pagar."
+        ],
+        "bullets": [
+          "**Pago en Hostinger:** en tu moneda local.",
+          "**Pago en Hetzner:** tarjeta de crédito (Visa, Mastercard, Amex y UnionPay), PayPal, adeudo SEPA (débito bancario europeo, solo en cuenta en euros) y transferencia bancaria. La documentación avisa de que no todos los métodos valen en todos los países. La cuenta es en euros o en dólares, se elige al registrarse y no se cambia después."
+        ]
+      },
+      {
+        "heading": "Región y tráfico",
+        "paragraphs": [
+          "Las dos tienen servidores en Alemania. En el carrito de Hostinger, la lista es EE. UU., Francia, Reino Unido, Alemania, Lituania, India, Indonesia, Malasia y Brasil. Hetzner tiene servidores en Alemania, Finlandia, EE. UU. (Oregón y Virginia) y Singapur.",
+          "El tráfico incluido de Hetzner también cambia con la región: 20 TB al mes en Europa, de 1 a 5 TB en EE. UU. y de 0,5 a 5 TB en Singapur, según el plan. En Hostinger, el tráfico va de 4 TB en el KVM 1 a 32 TB en el KVM 8."
+        ],
+        "image": {
+          "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-es.webp",
+          "alt": "Cuadro con las ubicaciones de los servidores: Hostinger en EE. UU., Francia, Reino Unido, Alemania, Lituania, India, Indonesia, Malasia y Brasil; Hetzner en Alemania, Finlandia, EE. UU. y Singapur.",
+          "caption": "Según el carrito de Hostinger y el sitio oficial de Hetzner."
+        }
+      },
+      {
+        "heading": "Qué viene listo",
+        "paragraphs": [
+          "En Hostinger, el VPS sale con el programa elegido al comprar. La lista del carrito tiene el n8n (con versiones queue mode, el modo de colas para muchas ejecuciones a la vez, y con asistente de IA), el OpenClaw, el Hermes Agent, el Ollama, PostgreSQL y Docker con Traefik, entre otros.",
+          "Hetzner tiene una lista menor de apps en un clic: Docker CE, Coolify, WordPress, Nextcloud, GitLab, Jitsi, WireGuard y alguna más. El n8n, el OpenClaw y el Ollama no están en ella. Para tener el n8n en Hetzner, la instalación es tuya, en un servidor con Docker o Coolify."
+        ],
+        "bullets": [
+          "**Copia de seguridad en Hostinger:** semanal gratis, restaurada desde el panel; la diaria es un complemento de pago.",
+          "**Copia de seguridad en Hetzner:** extra de pago, diaria, con 7 copias por servidor, desde 1,098 € al mes, sin IVA, según el servidor.",
+          "**Soporte en Hetzner:** por correo, todos los días, 24 horas, con SLA (compromiso de tiempo en línea) del 99,9%. No da soporte a Windows."
+        ]
+      },
+      {
+        "heading": "Para quién compensa cada una",
+        "paragraphs": [
+          "**Elige Hostinger si:**"
+        ],
+        "bullets": [
+          "quieres el n8n, el OpenClaw o el Ollama instalados al comprar;",
+          "te vas a quedar 24 meses y quieres el menor total, pagado en tu moneda local;",
+          "tu público está en Europa y quieres el servidor cerca, en Alemania, Francia, Reino Unido o Lituania."
+        ],
+        "postParagraphs": [
+          "**Elige Hetzner si:** quieres pagar por hora, sin período mínimo, o necesitas más vCPU o 20 TB de tráfico en un servidor europeo. La cuenta es en euros o en dólares, y la instalación de los programas queda de tu parte."
+        ],
+        "emphasis": "Por los precios de la tabla, para un VPS con el n8n o el OpenClaw listos al comprar, la elección es Hostinger: el KVM 2 con SONAR20 saldría por unos 149,57 € en 24 meses (estimación), con el programa instalado; Hetzner tiene sentido si quieres pagar por hora y sin período."
+      },
+      {
+        "heading": "Cupón SONAR20 y renovación",
+        "paragraphs": [
+          "Escribe **SONAR20** en el campo «Have a coupon code?» del carrito del VPS y comprueba la línea «Coupon applied» antes de pagar. En nuestra prueba del 29 de noviembre de 2026 en el carrito de Brasil, descontó 20% del KVM 2 de 24 meses; el total en euros (unos 37,39 € menos) es una estimación. La renovación se cobra al precio de lista, sin el cupón. Mira [cómo usar SONAR20](/es/reviews/cupon-hostinger-codigo-de-referido) y la [página de Hostinger](/es/coupons/hostinger).",
+          "Para elegir entre el plan gestionado y el VPS para el n8n, mira [n8n en Hostinger: gestionado o VPS](/es/reviews/n8n-hostinger-gestionado-o-vps)."
+        ]
+      },
+      {
+        "heading": "Preguntas frecuentes",
+        "bullets": [
+          "¿Cuál es el cupón de Hostinger? Es SONAR20: 20% en el primer período de una compra nueva, escrito en el carrito del VPS. La renovación se cobra al precio de lista.",
+          "¿Dónde están los servidores de Hetzner? En Alemania, Finlandia, EE. UU. y Singapur. En Europa, el tráfico incluido es de 20 TB; en EE. UU., de 1 a 5 TB.",
+          "¿Hetzner tiene precio de renovación? No. Cobra por hora hasta un tope mensual, sin período ni precio promocional, y el importe solo cambia si cambia la tabla de Hetzner.",
+          "¿Se puede ejecutar el n8n en Hetzner? Se puede, pero la instalación es tuya: el n8n no está en la lista de apps en un clic de Hetzner, y el camino es Docker o Coolify. En Hostinger, el n8n viene instalado al comprar el VPS.",
+          "¿Cuál sale más barato en 24 meses? En los pares comparados, Hostinger, con la oferta de 24 meses. En la renovación, el ejemplo en euros es el KVM 2 contra el CPX32: el KVM 2 renueva a 14,99 €/mes, por debajo del CPX32.",
+          "¿Los precios de Hetzner llevan impuestos? Los de la página son sin IVA europeo. El impuesto de tu factura depende del país de la cuenta."
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "quieres el n8n o el OpenClaw instalados al comprar y el menor total en 24 meses entre los pares comparados (Hostinger).",
+        "quieres pagar por hora, sin período mínimo, y necesitas más vCPU y tráfico en Europa (Hetzner)."
+      ],
+      "skipIf": [
+        "no quieres pagar el período por adelantado ni una renovación más cara: el precio de entrada de Hostinger es el del plan de 24 meses.",
+        "necesitas pagar en una moneda que no sea euro o dólar: Hetzner solo cobra en esas dos."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "Usa SONAR20 en el carrito del VPS: 20% en el primer período de una compra nueva. La renovación se cobra al precio de lista; comprueba el total antes de pagar.",
+      "label": "Ver los planes VPS con SONAR20",
+      "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
+      "sponsored": true
+    },
+    "coupon": "SONAR20",
+    "affiliate": "hostinger",
+    "editorialNote": "Puedo recibir comisión por SONAR20 y por el enlace de Hostinger. Hetzner no tiene enlace nuestro.",
+    "relatedArticles": [
+      {
+        "slug": "n8n-hostinger-gestionado-o-vps"
+      },
+      {
+        "slug": "mejor-vps-para-openclaw"
+      },
+      {
+        "slug": "cupon-hostinger-codigo-de-referido"
+      },
+      {
+        "slug": "vps-o-hosting-compartido-cual-elegir"
+      },
+      {
+        "slug": "hostinger-es-bueno"
+      }
+    ]
+  },
+  {
+    "id": 1585,
+    "slug": "hostinger-ou-hetzner-vps-comparatif",
+    "locale": "fr",
+    "translationKey": "hostinger-ou-hetzner-vps",
+    "hideFromPortugueseListings": true,
+    "title": "VPS Hostinger ou Hetzner : prix, région et ce qui est prêt à l'emploi",
+    "seoTitle": "Hostinger ou Hetzner : quel VPS choisir",
+    "type": "Guide comparatif",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "Édition et analyse",
+      "initials": "BL"
+    },
+    "authors": [
+      {
+        "name": "Bruno Luiz",
+        "slug": "bruno-luiz",
+        "role": "Édition et analyse",
+        "initials": "BL"
+      }
+    ],
+    "description": "Hostinger installe n8n et OpenClaw en un clic et coûte moins cher dans les paires CPX en offre 24 mois ; Hetzner facture à l'heure, sans engagement, avec plus de vCPU.",
+    "metaDescription": "Hostinger ou Hetzner ? SONAR20 donne 20 % sur le VPS Hostinger. Paires à mémoire égale, prix sur 24 mois, renouvellement et région.",
+    "publishedAt": "29 novembre 2026",
+    "publishedAtISO": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "draft": false,
+    "isNew": true,
+    "image": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-fr.webp",
+    "imageAlt": "Couverture avec le logo de Hostinger et les textes «Hostinger ou Hetzner ?» et SONAR20.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "Réponse rapide",
+        "paragraphs": [
+          "Dans les paires comparées, Hostinger l'emporte le plus souvent : elle installe n8n et OpenClaw en un clic et coûte moins cher que les CPX à mémoire égale avec l'offre de 24 mois ; au renouvellement, l'exemple en euro (KVM 2 contre CPX32) la favorise aussi. Les deux ont des serveurs en Allemagne ; Hostinger ajoute la France, le Royaume-Uni et la Lituanie, et Hetzner la Finlande, avec 20 To de trafic. Hetzner convient à qui veut payer à l'heure, sans période minimale. SONAR20 donne 20 % sur la première période du VPS Hostinger."
+        ]
+      },
+      {
+        "heading": "Les paires à mémoire égale",
+        "paragraphs": [
+          "Hostinger vend les forfaits KVM ; Hetzner, le forfait cloud Regular Performance (CPX). Nous les avons réunis par la mémoire, pour comparer des forfaits de même taille ; le vCPU est le cœur de processeur virtuel. Les prix de Hostinger sont ceux de la page en euros pendant le Black Friday, sur un forfait de 24 mois (vérifiez celui du jour), hors TVA ; ceux de Hetzner, en euros, hors TVA européenne, avec IPv4 (l'adresse internet du serveur), lus sur le site officiel le 29/11/2026 :"
+        ],
+        "comparisonTable": {
+          "headers": [
+            "Mémoire",
+            "Hostinger (en euros, 24 mois)",
+            "Hetzner Europe (par mois)",
+            "Hetzner États-Unis (par mois)"
+          ],
+          "rows": [
+            [
+              "4 Go",
+              "KVM 1 : 1 vCPU, 50 Go, 4 To. 5,49 €/mois (131,76 € sur la période) ; renouvelle à 11,99 €/mois",
+              "CPX22 : 2 vCPU, 80 Go, 20 To. 16,99 € (Helsinki) à 19,99 € (Nuremberg)",
+              "CPX21 : 3 vCPU, 80 Go, 2 To. 32,49 €"
+            ],
+            [
+              "8 Go",
+              "KVM 2 : 2 vCPU, 100 Go, 8 To. 7,79 €/mois (186,96 €) ; avec SONAR20, 149,57 € ; renouvelle à 14,99 €/mois",
+              "CPX32 : 4 vCPU, 160 Go, 20 To. 30,49 € à 35,99 €",
+              "CPX31 : 4 vCPU, 160 Go, 3 To. 62,99 €"
+            ],
+            [
+              "16 Go",
+              "KVM 4 : 4 vCPU, 200 Go, 16 To. 10,99 €/mois (263,76 €) ; renouvelle à 27,99 €/mois",
+              "CPX42 : 8 vCPU, 320 Go, 20 To. À partir de 59,49 €",
+              "CPX41 : 8 vCPU, 240 Go, 4 To. 120,99 €"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Les paires ont la même RAM ; les CPX apportent plus de vCPU partagés, plus de disque et, en Europe, 20 To de trafic. Hostinger coûte moins cher avec l'offre de 24 mois, avec le prix d'entrée lié à 24 mois et un renouvellement plus cher. Dans la comparaison en euro, le KVM 2 est à 7,79 €/mois sur 24 mois et renouvelle à 14,99 €/mois, hors TVA aussi, contre 30,49 € à 35,99 € pour le CPX32."
+        ]
+      },
+      {
+        "heading": "Combien ça coûte vraiment",
+        "paragraphs": [
+          "Hostinger facture la période entière d'avance ; Hetzner, à l'heure, sans période. Chez Hostinger, le paiement se fait d'un coup : le prix d'entrée vaut pour les 24 mois, puis le forfait se renouvelle au tarif catalogue, plus élevé. Hetzner facture à l'heure, jusqu'à un plafond mensuel, et envoie la facture le mois suivant l'usage. Elle n'accepte pas de paiement d'avance et facture le serveur tant qu'il existe, allumé ou non.",
+          "Qui reste 24 mois paie la période d'un coup chez Hostinger et verrouille le prix d'entrée. Chez Hetzner, la facture arrive chaque mois, en euros ou en dollars, au prix du tarif. Pour qui veut un serveur quelques semaines, pour tester, Hetzner a plus de sens : le serveur supprimé, le paiement s'arrête."
+        ],
+        "bullets": [
+          "**Paiement chez Hostinger :** dans votre devise locale.",
+          "**Paiement chez Hetzner :** carte de crédit (Visa, Mastercard, Amex et UnionPay), PayPal, prélèvement SEPA (prélèvement bancaire européen, uniquement sur un compte en euros) et virement bancaire. La documentation prévient que tous les moyens ne valent pas dans tous les pays. Le compte est en euros ou en dollars, choisi à l'inscription et sans changement ensuite."
+        ]
+      },
+      {
+        "heading": "Région et trafic",
+        "paragraphs": [
+          "Les deux ont des serveurs en Allemagne. Dans son panier, Hostinger propose la France, le Royaume-Uni, l'Allemagne, la Lituanie, les États-Unis, l'Inde, l'Indonésie, la Malaisie et le Brésil. Hetzner a des serveurs en Allemagne, en Finlande, aux États-Unis (Oregon et Virginie) et à Singapour.",
+          "Le trafic inclus de Hetzner change aussi avec la région : 20 To par mois en Europe, de 1 à 5 To aux États-Unis et de 0,5 à 5 To à Singapour, selon le forfait. Chez Hostinger, le trafic va de 4 To sur le KVM 1 à 32 To sur le KVM 8."
+        ],
+        "image": {
+          "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-fr.webp",
+          "alt": "Tableau des emplacements des serveurs : Hostinger en France, en Allemagne, au Royaume-Uni, en Lituanie, aux États-Unis, en Inde, en Indonésie, en Malaisie et au Brésil ; Hetzner en Allemagne, en Finlande, aux États-Unis et à Singapour.",
+          "caption": "Selon le panier de Hostinger et le site officiel de Hetzner."
+        }
+      },
+      {
+        "heading": "Ce qui est prêt à l'emploi",
+        "paragraphs": [
+          "Chez Hostinger, le VPS sort avec le programme choisi à l'achat. La liste du panier comprend n8n (avec des versions queue mode, le mode de file d'attente pour beaucoup d'exécutions en même temps, et avec assistant d'IA), OpenClaw, Hermes Agent, Ollama, PostgreSQL et Docker avec Traefik, entre autres.",
+          "Hetzner a une liste plus courte d'applis en un clic : Docker CE, Coolify, WordPress, Nextcloud, GitLab, Jitsi, WireGuard et quelques autres. n8n, OpenClaw et Ollama n'y sont pas. Pour avoir n8n chez Hetzner, l'installation est à vous, sur un serveur avec Docker ou Coolify."
+        ],
+        "bullets": [
+          "**Sauvegarde chez Hostinger :** hebdomadaire gratuite, restaurée par le panneau ; la quotidienne est un supplément payant.",
+          "**Sauvegarde chez Hetzner :** supplément payant, quotidien, avec 7 copies par serveur, à partir de 1,098 € par mois, hors TVA, selon le serveur.",
+          "**Support chez Hetzner :** par e-mail, tous les jours, 24 heures sur 24, avec un SLA (engagement de disponibilité) de 99,9 %. Il ne couvre pas Windows."
+        ]
+      },
+      {
+        "heading": "Pour qui chacun convient",
+        "paragraphs": [
+          "**Choisissez Hostinger si :**"
+        ],
+        "bullets": [
+          "vous voulez le serveur en France, au Royaume-Uni ou en Lituanie, où Hetzner n'en a pas ;",
+          "vous voulez n8n, OpenClaw ou Ollama installés à l'achat ;",
+          "vous resterez 24 mois et voulez le plus petit total, payé dans votre devise locale."
+        ],
+        "postParagraphs": [
+          "**Choisissez Hetzner si :** vous voulez payer à l'heure, sans période minimale, ou avez besoin de plus de vCPU ou de 20 To de trafic sur un serveur européen. Le compte est en euros ou en dollars, et l'installation des programmes est à votre charge."
+        ],
+        "emphasis": "D'après les prix du tableau, pour un VPS avec n8n ou OpenClaw installé et le plus petit total sur 24 mois, le choix est Hostinger : le KVM 2 avec SONAR20 reviendrait à environ 149,57 € sur 24 mois (estimation), avec le programme installé à l'achat. Hetzner convient quand le critère est de payer à l'heure ou d'avoir plus de vCPU et de trafic."
+      },
+      {
+        "heading": "Code SONAR20 et renouvellement",
+        "paragraphs": [
+          "Saisissez **SONAR20** dans le champ « Have a coupon code? » du panier du VPS et vérifiez la ligne « Coupon applied » avant de payer. Dans notre test du 29/11/2026 sur le panier brésilien, il a retiré 20 % du KVM 2 de 24 mois ; le total en euro (environ 37,39 € de moins) est une estimation. Le renouvellement est facturé au tarif catalogue, sans le code. Voyez [comment utiliser SONAR20](/fr/reviews/code-promo-hostinger-parrainage) et la [page Hostinger](/fr/coupons/hostinger).",
+          "Pour choisir entre le forfait géré et le VPS pour n8n, voyez [n8n chez Hostinger : géré ou VPS](/fr/reviews/n8n-hostinger-gere-ou-vps)."
+        ]
+      },
+      {
+        "heading": "Questions fréquentes",
+        "bullets": [
+          "Quel est le code promo de Hostinger ? C'est SONAR20 : 20 % sur la première période d'un nouvel achat, saisi dans le panier du VPS. Le renouvellement est facturé au tarif catalogue.",
+          "Dans quels pays sont les serveurs de Hetzner ? En Allemagne, en Finlande, aux États-Unis et à Singapour. Hostinger a aussi l'Allemagne, et en plus la France, le Royaume-Uni et la Lituanie.",
+          "Hetzner a-t-elle un prix de renouvellement ? Non. Elle facture à l'heure jusqu'à un plafond mensuel, sans période ni prix promotionnel, et le montant ne change que si le tarif de Hetzner change.",
+          "Peut-on faire tourner n8n chez Hetzner ? Oui, mais l'installation est à vous : n8n n'est pas dans la liste des applis en un clic de Hetzner, et le chemin passe par Docker ou Coolify. Chez Hostinger, n8n arrive installé à l'achat du VPS.",
+          "Lequel coûte le moins sur 24 mois ? Dans les paires comparées, Hostinger, avec l'offre de 24 mois. Au renouvellement, l'exemple en euro est le KVM 2 contre le CPX32 : le KVM 2 renouvelle à 14,99 €/mois, sous le CPX32.",
+          "Les prix de Hetzner incluent-ils les taxes ? Ceux de la page sont hors TVA européenne. La taxe de votre facture dépend du pays du compte."
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "vous voulez n8n ou OpenClaw installés à l'achat, au plus petit total sur 24 mois dans les paires comparées (Hostinger).",
+        "vous voulez payer à l'heure, sans période minimale, et avez besoin de plus de vCPU et de trafic en Europe (Hetzner)."
+      ],
+      "skipIf": [
+        "vous ne voulez ni payer la période d'avance ni le renouvellement plus cher : le prix d'entrée de Hostinger est celui du forfait de 24 mois.",
+        "vous ne voulez pas installer vous-même n8n ou OpenClaw : chez Hetzner, l'installation est à votre charge."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "Saisissez SONAR20 dans le panier du VPS : 20 % sur la première période d'un nouvel achat. Le renouvellement est facturé au tarif catalogue ; vérifiez le total avant de payer.",
+      "label": "Voir les forfaits VPS avec SONAR20",
+      "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
+      "sponsored": true
+    },
+    "coupon": "SONAR20",
+    "affiliate": "hostinger",
+    "editorialNote": "Je peux toucher une commission sur SONAR20 et sur le lien Hostinger. Hetzner n'a pas de lien de notre part.",
+    "relatedArticles": [
+      {
+        "slug": "n8n-hostinger-gere-ou-vps"
+      },
+      {
+        "slug": "meilleur-vps-pour-openclaw"
+      },
+      {
+        "slug": "code-promo-hostinger-parrainage"
+      },
+      {
+        "slug": "vps-ou-hebergement-mutualise"
+      },
+      {
+        "slug": "hostinger-est-il-un-bon-hebergeur"
+      }
+    ]
+  },
+  {
+    "id": 1586,
+    "slug": "hostinger-oder-hetzner-vps",
+    "locale": "de",
+    "translationKey": "hostinger-ou-hetzner-vps",
+    "hideFromPortugueseListings": true,
+    "title": "VPS von Hostinger oder Hetzner: Preis, Region und was fertig mitkommt",
+    "seoTitle": "Hostinger oder Hetzner: welcher VPS lohnt sich",
+    "type": "Vergleich",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "Redaktion und Analyse",
+      "initials": "BL"
+    },
+    "authors": [
+      {
+        "name": "Bruno Luiz",
+        "slug": "bruno-luiz",
+        "role": "Redaktion und Analyse",
+        "initials": "BL"
+      }
+    ],
+    "description": "Hostinger installiert n8n und OpenClaw mit einem Klick und ist in den CPX-Paaren mit 24-Monats-Angebot günstiger; Hetzner rechnet stündlich ab, ohne Bindung, mit mehr vCPU.",
+    "metaDescription": "Hostinger oder Hetzner? SONAR20 gibt 20 % Rabatt auf den Hostinger-VPS. Paare nach gleicher Speichergröße, Preis für 24 Monate, Verlängerung, Region.",
+    "publishedAt": "29. November 2026",
+    "publishedAtISO": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "draft": false,
+    "isNew": true,
+    "image": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-de.webp",
+    "imageAlt": "Titelbild mit dem Hostinger-Logo und den Texten «Hostinger oder Hetzner?» und SONAR20.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "Kurze Antwort",
+        "paragraphs": [
+          "In den verglichenen Paaren gewinnt Hostinger meistens: Es installiert n8n und OpenClaw mit einem Klick und kostet bei gleicher Speichergröße mit dem 24-Monats-Angebot weniger als die CPX; bei der Verlängerung liegt im Euro-Beispiel (KVM 2 gegen CPX32) ebenfalls Hostinger vorn. Beide haben Server in Deutschland; Hostinger bietet zusätzlich Frankreich, Großbritannien und Litauen, Hetzner Finnland, mit 20 TB Traffic. Hetzner passt, wenn Sie stundenweise zahlen wollen, ohne Mindestlaufzeit. SONAR20 gibt 20 % im ersten Zeitraum des Hostinger-VPS."
+        ]
+      },
+      {
+        "heading": "Die Paare nach gleicher Speichergröße",
+        "paragraphs": [
+          "Hostinger verkauft die KVM-Tarife; Hetzner den Cloud-Tarif Regular Performance (CPX). Wir haben beide nach Speicher zusammengestellt, um gleich große Tarife zu vergleichen; vCPU ist der virtuelle Prozessorkern. Die Preise von Hostinger stammen von der Seite in Euro im Black Friday, für einen Tarif mit 24 Monaten (prüfen Sie den aktuellen), ohne Mehrwertsteuer; die von Hetzner in Euro, ohne europäische Mehrwertsteuer, mit IPv4 (der Internetadresse des Servers), abgelesen auf der offiziellen Seite am 29.11.2026:"
+        ],
+        "comparisonTable": {
+          "headers": [
+            "Speicher",
+            "Hostinger (in Euro, 24 Monate)",
+            "Hetzner Europa (pro Monat)",
+            "Hetzner USA (pro Monat)"
+          ],
+          "rows": [
+            [
+              "4 GB",
+              "KVM 1: 1 vCPU, 50 GB, 4 TB. 5,49 €/Monat (131,76 € für den Zeitraum); verlängert zu 11,99 €/Monat",
+              "CPX22: 2 vCPU, 80 GB, 20 TB. 16,99 € (Helsinki) bis 19,99 € (Nürnberg)",
+              "CPX21: 3 vCPU, 80 GB, 2 TB. 32,49 €"
+            ],
+            [
+              "8 GB",
+              "KVM 2: 2 vCPU, 100 GB, 8 TB. 7,79 €/Monat (186,96 €); mit SONAR20 149,57 €; verlängert zu 14,99 €/Monat",
+              "CPX32: 4 vCPU, 160 GB, 20 TB. 30,49 € bis 35,99 €",
+              "CPX31: 4 vCPU, 160 GB, 3 TB. 62,99 €"
+            ],
+            [
+              "16 GB",
+              "KVM 4: 4 vCPU, 200 GB, 16 TB. 10,99 €/Monat (263,76 €); verlängert zu 27,99 €/Monat",
+              "CPX42: 8 vCPU, 320 GB, 20 TB. Ab 59,49 €",
+              "CPX41: 8 vCPU, 240 GB, 4 TB. 120,99 €"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Die Paare haben gleich viel RAM; die CPX bringen mehr geteilte vCPU, mehr Speicherplatz und in Europa 20 TB Traffic. Hostinger kostet mit dem 24-Monats-Angebot weniger, mit einem an 24 Monate gebundenen Einstiegspreis und einer teureren Verlängerung. Im Euro-Vergleich liegt der KVM 2 bei 7,79 €/Monat über 24 Monate und verlängert zu 14,99 €/Monat, ebenfalls ohne Mehrwertsteuer, gegenüber 30,49 € bis 35,99 € für den CPX32."
+        ]
+      },
+      {
+        "heading": "Was es wirklich kostet",
+        "paragraphs": [
+          "Hostinger berechnet den ganzen Zeitraum im Voraus; Hetzner stundenweise, ohne Zeitraum. Bei Hostinger zahlen Sie in einer Zahlung: Der Einstiegspreis gilt für die 24 Monate, danach verlängert sich der Tarif zum teureren Listenpreis. Hetzner rechnet stundenweise bis zu einer Monatsobergrenze ab und schickt die Rechnung im Monat nach der Nutzung. Es nimmt keine Vorauszahlung an und berechnet den Server, solange er existiert, ob eingeschaltet oder nicht.",
+          "Wer 24 Monate bleibt, zahlt bei Hostinger den Zeitraum auf einmal und sichert sich den Einstiegspreis. Bei Hetzner kommt die Rechnung jeden Monat, in Euro oder Dollar, zum Listenpreis. Für alle, die einen Server nur einige Wochen zum Testen wollen, ist Hetzner sinnvoller: Server gelöscht, Zahlung beendet."
+        ],
+        "bullets": [
+          "**Zahlung bei Hostinger:** in Ihrer lokalen Währung.",
+          "**Zahlung bei Hetzner:** Kreditkarte (Visa, Mastercard, Amex und UnionPay), PayPal, SEPA-Lastschrift (europäische Bankabbuchung, nur bei einem Konto in Euro) und Banküberweisung. Die Dokumentation weist darauf hin, dass nicht jede Zahlungsart in jedem Land gilt. Das Konto läuft in Euro oder Dollar, bei der Anmeldung gewählt und später nicht änderbar."
+        ]
+      },
+      {
+        "heading": "Region und Traffic",
+        "paragraphs": [
+          "Beide haben Server in Deutschland. Im Warenkorb bietet Hostinger Frankreich, Großbritannien, Deutschland, Litauen, die USA, Indien, Indonesien, Malaysia und Brasilien. Hetzner hat Server in Deutschland, Finnland, den USA (Oregon und Virginia) und Singapur.",
+          "Auch der inklusive Traffic von Hetzner hängt von der Region ab: 20 TB pro Monat in Europa, 1 bis 5 TB in den USA und 0,5 bis 5 TB in Singapur, je nach Tarif. Bei Hostinger reicht der Traffic von 4 TB beim KVM 1 bis 32 TB beim KVM 8."
+        ],
+        "image": {
+          "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-de.webp",
+          "alt": "Tafel mit den Serverstandorten: Hostinger in Frankreich, Deutschland, Großbritannien, Litauen, den USA, Indien, Indonesien, Malaysia und Brasilien; Hetzner in Deutschland, Finnland, den USA und Singapur.",
+          "caption": "Laut Warenkorb von Hostinger und der offiziellen Seite von Hetzner."
+        }
+      },
+      {
+        "heading": "Was fertig mitkommt",
+        "paragraphs": [
+          "Bei Hostinger kommt der VPS mit dem beim Kauf gewählten Programm. Die Liste im Warenkorb enthält unter anderem n8n (mit Versionen im Queue-Modus, dem Warteschlangen-Modus für viele gleichzeitige Ausführungen, und mit KI-Assistent), OpenClaw, Hermes Agent, Ollama, PostgreSQL und Docker mit Traefik.",
+          "Hetzner hat eine kürzere Liste von Apps mit einem Klick: Docker CE, Coolify, WordPress, Nextcloud, GitLab, Jitsi, WireGuard und einige weitere. n8n, OpenClaw und Ollama stehen nicht darauf. Für n8n bei Hetzner installieren Sie selbst, auf einem Server mit Docker oder Coolify."
+        ],
+        "bullets": [
+          "**Backup bei Hostinger:** wöchentlich gratis, über das Panel wiederhergestellt; das tägliche ist ein kostenpflichtiger Zusatz.",
+          "**Backup bei Hetzner:** kostenpflichtiger Zusatz, täglich, mit 7 Kopien pro Server, ab 1,098 € pro Monat, ohne Mehrwertsteuer, je nach Server.",
+          "**Support bei Hetzner:** per E-Mail, täglich, 24 Stunden, mit einem SLA (Zusage zur Verfügbarkeit) von 99,9 %. Windows wird nicht unterstützt."
+        ]
+      },
+      {
+        "heading": "Für wen sich was lohnt",
+        "paragraphs": [
+          "**Wählen Sie Hostinger, wenn:**"
+        ],
+        "bullets": [
+          "Sie den Server in Frankreich, Großbritannien oder Litauen wollen, wo Hetzner keinen hat;",
+          "Sie n8n, OpenClaw oder Ollama beim Kauf installiert haben wollen;",
+          "Sie 24 Monate bleiben und die kleinste Summe wollen, bezahlt in Ihrer lokalen Währung."
+        ],
+        "postParagraphs": [
+          "**Wählen Sie Hetzner, wenn:** Sie stundenweise zahlen wollen, ohne Mindestlaufzeit, oder mehr vCPU oder 20 TB Traffic auf einem europäischen Server brauchen. Das Konto läuft in Euro oder Dollar, und die Installation der Programme übernehmen Sie."
+        ],
+        "emphasis": "Nach den Preisen der Tabelle ist für einen VPS mit installiertem n8n oder OpenClaw und der kleinsten Summe über 24 Monate Hostinger die Wahl: Der KVM 2 mit SONAR20 käme auf etwa 149,57 € über 24 Monate (Schätzung), mit dem Programm beim Kauf installiert. Hetzner passt, wenn das Kriterium stundenweise Zahlung oder mehr vCPU und Traffic ist."
+      },
+      {
+        "heading": "Gutschein SONAR20 und Verlängerung",
+        "paragraphs": [
+          "Geben Sie **SONAR20** im Feld „Have a coupon code?“ des VPS-Warenkorbs ein und prüfen Sie vor der Zahlung die Zeile „Coupon applied“. In unserem Test vom 29.11.2026 im brasilianischen Warenkorb nahm er 20 % vom KVM 2 mit 24 Monaten ab; die Summe in Euro (etwa 37,39 € weniger) ist eine Schätzung. Die Verlängerung wird zum Listenpreis berechnet, ohne den Code. Lesen Sie [wie Sie SONAR20 verwenden](/de/reviews/hostinger-gutschein-empfehlungscode) und die [Hostinger-Seite](/de/coupons/hostinger).",
+          "Für die Wahl zwischen verwaltetem Tarif und VPS für n8n lesen Sie [n8n bei Hostinger: verwaltet oder VPS](/de/reviews/n8n-hostinger-verwaltet-oder-vps)."
+        ]
+      },
+      {
+        "heading": "Häufige Fragen",
+        "bullets": [
+          "Wie lautet der Hostinger-Gutschein? Es ist SONAR20: 20 % im ersten Zeitraum eines Neukaufs, im Warenkorb des VPS eingegeben. Die Verlängerung wird zum Listenpreis berechnet.",
+          "In welchen Ländern stehen die Server von Hetzner? In Deutschland, Finnland, den USA und Singapur. Hostinger hat ebenfalls Deutschland und zusätzlich Frankreich, Großbritannien und Litauen.",
+          "Hat Hetzner einen Verlängerungspreis? Nein. Es rechnet stundenweise bis zu einer Monatsobergrenze ab, ohne Zeitraum und ohne Aktionspreis, und der Betrag ändert sich nur, wenn sich die Preisliste von Hetzner ändert.",
+          "Kann man n8n bei Hetzner betreiben? Ja, aber die Installation übernehmen Sie: n8n steht nicht auf der Liste der Apps mit einem Klick bei Hetzner, der Weg führt über Docker oder Coolify. Bei Hostinger kommt n8n beim Kauf des VPS installiert.",
+          "Was ist über 24 Monate günstiger? In den verglichenen Paaren Hostinger, mit dem 24-Monats-Angebot. Bei der Verlängerung ist das Euro-Beispiel der KVM 2 gegen den CPX32: Der KVM 2 verlängert zu 14,99 €/Monat, unter dem CPX32.",
+          "Enthalten die Preise von Hetzner Steuern? Die der Seite verstehen sich ohne europäische Mehrwertsteuer. Die Steuer auf Ihrer Rechnung hängt vom Land des Kontos ab."
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "Sie n8n oder OpenClaw beim Kauf installiert haben wollen, mit der kleinsten Summe über 24 Monate in den verglichenen Paaren (Hostinger).",
+        "Sie stundenweise zahlen wollen, ohne Mindestlaufzeit, und mehr vCPU und Traffic in Europa brauchen (Hetzner)."
+      ],
+      "skipIf": [
+        "Sie weder den Zeitraum im Voraus zahlen noch die teurere Verlängerung wollen: Der Einstiegspreis von Hostinger ist der des 24-Monats-Tarifs.",
+        "Sie n8n oder OpenClaw nicht selbst installieren wollen: Bei Hetzner übernehmen Sie die Installation."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "Geben Sie SONAR20 im Warenkorb des VPS ein: 20 % im ersten Zeitraum eines Neukaufs. Die Verlängerung wird zum Listenpreis berechnet; prüfen Sie die Summe vor der Zahlung.",
+      "label": "VPS-Tarife mit SONAR20 ansehen",
+      "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
+      "sponsored": true
+    },
+    "coupon": "SONAR20",
+    "affiliate": "hostinger",
+    "editorialNote": "Ich kann für SONAR20 und den Hostinger-Link eine Provision erhalten. Hetzner hat keinen Link von uns.",
+    "relatedArticles": [
+      {
+        "slug": "n8n-hostinger-verwaltet-oder-vps"
+      },
+      {
+        "slug": "bester-vps-fuer-openclaw"
+      },
+      {
+        "slug": "hostinger-gutschein-empfehlungscode"
+      },
+      {
+        "slug": "vps-oder-shared-hosting"
+      },
+      {
+        "slug": "ist-hostinger-gut"
+      }
+    ]
+  },
+  {
+    "id": 1587,
+    "slug": "hostinger-o-hetzner-vps-confronto",
+    "locale": "it",
+    "translationKey": "hostinger-ou-hetzner-vps",
+    "title": "VPS di Hostinger o Hetzner: prezzo, località e cosa arriva già pronto",
+    "seoTitle": "Hostinger o Hetzner: quale VPS conviene",
+    "type": "Guida comparativa",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "Redazione e analisi",
+      "initials": "BL"
+    },
+    "authors": [
+      {
+        "name": "Bruno Luiz",
+        "slug": "bruno-luiz",
+        "role": "Redazione e analisi",
+        "initials": "BL"
+      }
+    ],
+    "description": "Hostinger ha n8n e OpenClaw con un clic e costa meno nelle coppie CPX con l'offerta da 24 mesi; Hetzner fattura a ore, senza vincolo, con più vCPU e 20 TB di traffico in Europa.",
+    "metaDescription": "Hostinger o Hetzner? SONAR20 dà il 20% sul VPS di Hostinger. Coppie per taglia di memoria, prezzo a 24 mesi, rinnovo e località dei server.",
+    "publishedAt": "29 novembre 2026",
+    "publishedAtISO": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-it.webp",
+    "imageAlt": "Copertina con il logo Hostinger e i testi «Hostinger o Hetzner?» e SONAR20.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "Risposta rapida",
+        "paragraphs": [
+          "Nelle coppie confrontate, a parità di memoria, Hostinger costa meno con l'offerta da 24 mesi e installa n8n e OpenClaw con un clic; al rinnovo, l'esempio in euro (KVM 2 contro CPX32) la favorisce ancora. Hetzner conviene a chi vuole pagare a ore, senza periodo minimo, o ha bisogno di più vCPU e di 20 TB di traffico in Europa. SONAR20 dà il 20% sul primo periodo del VPS di Hostinger."
+        ]
+      },
+      {
+        "heading": "Le coppie per taglia di memoria",
+        "paragraphs": [
+          "Hostinger vende i piani KVM; Hetzner, il piano cloud Regular Performance (CPX). Li abbiamo accoppiati per memoria, per confrontare piani della stessa taglia; vCPU è il core di processore virtuale. I prezzi di Hostinger sono quelli del sito europeo durante il Black Friday, in piano di 24 mesi, senza IVA (controlla quello del giorno); quelli di Hetzner, in euro, senza IVA europea, con IPv4 (l'indirizzo internet del server), letti sul sito ufficiale il 29 novembre 2026:"
+        ],
+        "comparisonTable": {
+          "headers": [
+            "Memoria",
+            "Hostinger (Europa, 24 mesi)",
+            "Hetzner Europa (al mese)",
+            "Hetzner USA (al mese)"
+          ],
+          "rows": [
+            [
+              "4 GB",
+              "KVM 1: 1 vCPU, 50 GB, 4 TB. 5,49 €/mese (131,76 € nel periodo); rinnova a 11,99 €/mese",
+              "CPX22: 2 vCPU, 80 GB, 20 TB. 16,99 € (Helsinki) a 19,99 € (Norimberga)",
+              "CPX21: 3 vCPU, 80 GB, 2 TB. 32,49 €"
+            ],
+            [
+              "8 GB",
+              "KVM 2: 2 vCPU, 100 GB, 8 TB. 7,79 €/mese (186,96 €); con SONAR20, 149,57 €; rinnova a 14,99 €/mese",
+              "CPX32: 4 vCPU, 160 GB, 20 TB. 30,49 € a 35,99 €",
+              "CPX31: 4 vCPU, 160 GB, 3 TB. 62,99 €"
+            ],
+            [
+              "16 GB",
+              "KVM 4: 4 vCPU, 200 GB, 16 TB. 10,99 €/mese (263,76 €); rinnova a 27,99 €/mese",
+              "CPX42: 8 vCPU, 320 GB, 20 TB. Da 59,49 €",
+              "CPX41: 8 vCPU, 240 GB, 4 TB. 120,99 €"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Le coppie hanno la stessa RAM; i CPX portano più vCPU condivise, più disco e, in Europa, 20 TB di traffico. Hostinger costa meno con l'offerta da 24 mesi, con il prezzo d'ingresso legato a 24 mesi e un rinnovo più caro. Nella comparazione in euro, il KVM 2 costa 7,79 €/mese nei 24 mesi e rinnova a 14,99 €/mese, anch'esso senza IVA, contro 30,49 € a 35,99 € del CPX32."
+        ]
+      },
+      {
+        "heading": "Quanto costa davvero",
+        "paragraphs": [
+          "Hostinger fa pagare l'intero periodo in anticipo; Hetzner, a ore, senza periodo. Su Hostinger il pagamento è in una volta: il prezzo d'ingresso vale per i 24 mesi, e poi il piano rinnova a listino, più caro. Hetzner addebita a ore, fino a un tetto mensile, e manda la fattura il mese dopo l'uso. Non accetta pagamenti anticipati e fa pagare il server finché esiste, acceso o no.",
+          "Chi resta 24 mesi paga il periodo in una volta su Hostinger e blocca il prezzo d'ingresso. Su Hetzner il conto arriva ogni mese, in euro o in dollari, a prezzo di listino. Per chi vuole un server per qualche settimana, per provare, Hetzner ha più senso: cancelli il server e smetti di pagare."
+        ],
+        "bullets": [
+          "**Pagamento su Hostinger:** nella tua valuta locale.",
+          "**Pagamento su Hetzner:** carta di credito (Visa, Mastercard, Amex e UnionPay), PayPal, addebito SEPA (addebito bancario europeo, solo su conto in euro) e bonifico. La documentazione avvisa che non ogni metodo vale in ogni paese. Il conto è in euro o in dollari, scelto alla registrazione e non modificabile dopo."
+        ]
+      },
+      {
+        "heading": "Località e traffico",
+        "paragraphs": [
+          "Le due hanno server in Germania. Nel carrello di Hostinger trovi anche Francia, Regno Unito e Lituania in Europa, più Stati Uniti, Brasile, India, Indonesia e Malesia. Hetzner ha server in Germania, in Finlandia, negli USA (Oregon e Virginia) e a Singapore.",
+          "Anche il traffico incluso di Hetzner cambia con la località: 20 TB al mese in Europa, da 1 a 5 TB negli USA e da 0,5 a 5 TB a Singapore, secondo il piano. Su Hostinger il traffico va da 4 TB sul KVM 1 a 32 TB sul KVM 8."
+        ],
+        "image": {
+          "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-it.webp",
+          "alt": "Tabella con le località dei server: Hostinger in Brasile, USA, Francia, Regno Unito, Germania, Lituania, India, Indonesia e Malesia; Hetzner in Germania, Finlandia, USA e Singapore.",
+          "caption": "Dal carrello di Hostinger e dal sito ufficiale di Hetzner."
+        }
+      },
+      {
+        "heading": "Cosa arriva già pronto",
+        "paragraphs": [
+          "Su Hostinger, il VPS esce con il programma scelto all'acquisto. L'elenco del carrello comprende n8n (con le versioni queue mode, la modalità a coda per molte esecuzioni contemporanee, e con assistente IA), OpenClaw, Hermes Agent, Ollama, PostgreSQL e Docker con Traefik, tra gli altri.",
+          "Hetzner ha un elenco più corto di app con un clic: Docker CE, Coolify, WordPress, Nextcloud, GitLab, Jitsi, WireGuard e qualche altra. n8n, OpenClaw e Ollama non ci sono. Per avere n8n su Hetzner, l'installazione è tua, su un server con Docker o Coolify."
+        ],
+        "bullets": [
+          "**Backup su Hostinger:** settimanale gratis, ripristinato dal pannello; quello giornaliero è un extra a pagamento.",
+          "**Backup su Hetzner:** extra a pagamento, giornaliero, con 7 copie per server, da 1,098 € al mese, senza IVA, secondo il server.",
+          "**Supporto su Hetzner:** via e-mail, tutti i giorni, 24 ore, con SLA (impegno di tempo online) del 99,9%. Non offre supporto per Windows."
+        ]
+      },
+      {
+        "heading": "A chi conviene ciascuna",
+        "paragraphs": [
+          "**Scegli Hostinger se:**"
+        ],
+        "bullets": [
+          "il tuo pubblico è in Europa e vuoi il server vicino a lui (Germania, Francia, Regno Unito o Lituania);",
+          "vuoi n8n, OpenClaw o Ollama installati all'acquisto;",
+          "resterai 24 mesi e vuoi il totale più basso, pagando nella tua valuta locale."
+        ],
+        "postParagraphs": [
+          "**Scegli Hetzner se:** vuoi pagare a ore, senza periodo minimo, o ti servono più vCPU o 20 TB di traffico su un server europeo. Il conto è in euro o in dollari, e l'installazione dei programmi è a tuo carico."
+        ],
+        "emphasis": "Dai prezzi della tabella, per un VPS con n8n o OpenClaw già installati la scelta è Hostinger: nella comparazione in euro, il KVM 2 costa 7,79 €/mese nei 24 mesi (circa 149,57 € con SONAR20, una stima) e rinnova a 14,99 €, contro 30,49 € a 35,99 € del CPX32 di Hetzner, che non ha quei programmi in un clic."
+      },
+      {
+        "heading": "Coupon SONAR20 e rinnovo",
+        "paragraphs": [
+          "Inserisci **SONAR20** nel campo «Have a coupon code?» del carrello del VPS e controlla la riga «Coupon applied» prima di pagare. Nel nostro test del 29 novembre 2026 nel carrello brasiliano, ha tolto il 20% al KVM 2 di 24 mesi; il totale in euro (circa 37,39 € in meno) è una stima. Il rinnovo si paga a prezzo di listino, senza coupon. Vedi [come usare SONAR20](/it/reviews/coupon-hostinger-codice-invito) e la [pagina di Hostinger](/it/coupons/hostinger).",
+          "Per scegliere tra il piano gestito e il VPS per n8n, vedi [n8n su Hostinger: gestito o VPS](/it/reviews/n8n-hostinger-gestito-o-vps)."
+        ]
+      },
+      {
+        "heading": "Domande frequenti",
+        "bullets": [
+          "Qual è il coupon di Hostinger? È SONAR20: 20% sul primo periodo di un nuovo acquisto, inserito nel carrello del VPS. Il rinnovo si paga a prezzo di listino.",
+          "Hostinger e Hetzner hanno server in Germania? Sì, entrambe. Hostinger aggiunge Francia, Regno Unito e Lituania; Hetzner, la Finlandia, con 20 TB di traffico in Europa.",
+          "Hetzner ha un prezzo di rinnovo? No. Fattura a ore fino a un tetto mensile, senza periodo né prezzo promozionale, e il valore cambia solo se cambia il listino di Hetzner.",
+          "Si può far girare n8n su Hetzner? Si può, ma l'installazione è tua: n8n non è nell'elenco di app con un clic di Hetzner, e la strada è Docker o Coolify. Su Hostinger, n8n arriva già installato con l'acquisto del VPS.",
+          "Quale costa meno in 24 mesi? Nelle coppie confrontate, Hostinger, con l'offerta da 24 mesi. Al rinnovo, l'esempio in euro è il KVM 2 contro il CPX32: il KVM 2 rinnova a 14,99 €/mese, sotto il CPX32.",
+          "I prezzi di Hetzner includono le tasse? Quelli della pagina sono senza IVA europea. L'imposta in fattura dipende dal paese dell'account."
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "il tuo pubblico è in Europa e vuoi n8n o OpenClaw installati all'acquisto, con l'offerta da 24 mesi (Hostinger).",
+        "vuoi pagare a ore, senza periodo minimo, e ti servono più vCPU e più traffico in Europa (Hetzner)."
+      ],
+      "skipIf": [
+        "non vuoi pagare il periodo in anticipo né il rinnovo più caro: il prezzo d'ingresso di Hostinger è quello del piano di 24 mesi.",
+        "vuoi pagare nella tua valuta locale o scegliere tra più paesi: Hetzner fattura in euro o in dollari e ha server in 4 paesi."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "Usa SONAR20 nel carrello del VPS: 20% sul primo periodo di un nuovo acquisto. Il rinnovo si paga a prezzo di listino; controlla il totale prima di pagare.",
+      "label": "Vedi i piani VPS con SONAR20",
+      "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
+      "sponsored": true
+    },
+    "coupon": "SONAR20",
+    "affiliate": "hostinger",
+    "editorialNote": "Posso ricevere una commissione da SONAR20 e dal link di Hostinger. Hetzner non ha un nostro link.",
+    "relatedArticles": [
+      {
+        "slug": "n8n-hostinger-gestito-o-vps"
+      },
+      {
+        "slug": "miglior-vps-per-openclaw"
+      },
+      {
+        "slug": "coupon-hostinger-codice-invito"
+      },
+      {
+        "slug": "vps-o-hosting-condiviso"
+      },
+      {
+        "slug": "hostinger-opinioni"
+      }
+    ]
+  },
+  {
+    "id": 1588,
+    "slug": "hostinger-vs-hetzner-vps-ja",
+    "locale": "ja",
+    "translationKey": "hostinger-ou-hetzner-vps",
+    "title": "Hostinger と Hetzner の VPS：料金、地域、最初から入っているもの",
+    "seoTitle": "Hostinger と Hetzner：どちらの VPS が得か",
+    "type": "比較ガイド",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "編集・分析",
+      "initials": "BL"
+    },
+    "authors": [
+      {
+        "name": "Bruno Luiz",
+        "slug": "bruno-luiz",
+        "role": "編集・分析",
+        "initials": "BL"
+      }
+    ],
+    "description": "Hostinger は n8n と OpenClaw をワンクリックで入れられ、24か月の特典価格が、比べた CPX より安くなります。Hetzner は時間単位払いで最低期間がなく、欧州では vCPU とトラフィックが多くなります。",
+    "metaDescription": "SONAR20 で Hostinger の VPS が20%オフ。Hostinger と Hetzner を同じメモリ量で比べ、24か月の料金、更新料、地域を整理します。",
+    "publishedAt": "2026年11月29日",
+    "publishedAtISO": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-ja.webp",
+    "imageAlt": "Hostinger のロゴと「Hostinger vs Hetzner？」の文字、SONAR20 を載せた表紙。",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "クイックアンサー",
+        "paragraphs": [
+          "n8n と OpenClaw を購入時に入れてほしく、比べた CPX プランより24か月の特典価格で安く済ませたいなら Hostinger です。時間単位で払い、最低期間をなくしたいなら Hetzner が向いています。どちらにも日本のサーバーはありません。Hetzner の拠点はシンガポール、Hostinger はインド、インドネシア、マレーシアにあります。SONAR20 は Hostinger の VPS の最初の期間が20%割引になります。"
+        ]
+      },
+      {
+        "heading": "同じメモリ量で組んだ比較",
+        "paragraphs": [
+          "Hostinger が売るのは KVM プラン、Hetzner が売るのはクラウドの Regular Performance（CPX）プランです。メモリ量で組み合わせたので、同じ大きさのプラン同士を比べられます。vCPU は仮想プロセッサのコア数です。Hostinger の価格は日本円のサイトのブラックフライデー中の24か月プラン（当日の価格を確認してください）。Hetzner の価格は、欧州の付加価値税（IVA、VAT）抜きで、IPv4（サーバーのインターネット上の住所）込み、2026年11月29日に公式サイトで読んだユーロ建てです："
+        ],
+        "comparisonTable": {
+          "headers": [
+            "メモリ",
+            "Hostinger（日本円、24か月）",
+            "Hetzner 欧州（月額）",
+            "Hetzner 米国（月額）"
+          ],
+          "rows": [
+            [
+              "4 GB",
+              "KVM 1：1 vCPU、50 GB、4 TB。1,019円/月（期間で24,456円）、更新は1,879円/月",
+              "CPX22：2 vCPU、80 GB、20 TB。€16.99（ヘルシンキ）〜 €19.99（ニュルンベルク）",
+              "CPX21：3 vCPU、80 GB、2 TB。€32.49"
+            ],
+            [
+              "8 GB",
+              "KVM 2：2 vCPU、100 GB、8 TB。1,379円/月（33,096円）、SONAR20 ありで約26,477円（試算）、更新は2,349円/月",
+              "CPX32：4 vCPU、160 GB、20 TB。€30.49〜 €35.99",
+              "CPX31：4 vCPU、160 GB、3 TB。€62.99"
+            ],
+            [
+              "16 GB",
+              "KVM 4：4 vCPU、200 GB、16 TB。2,039円/月（48,936円）、更新は4,539円/月",
+              "CPX42：8 vCPU、320 GB、20 TB。€59.49から",
+              "CPX41：8 vCPU、240 GB、4 TB。€120.99"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "組んだ各ペアはメモリ量が同じです。CPX には、共有 vCPU が多く、ディスクも多く、欧州では 20 TB のトラフィックが付きます。Hostinger は安いものの、入口価格は24か月に縛られ、更新は高くなります。為替を挟まずに比べるなら、Hostinger の欧州サイトを使ってください。そこでは KVM 2 が24か月で月 €7.79、更新は月 €14.99（いずれも VAT 抜き）で、CPX32 の €30.49〜 €35.99 と比べられます。"
+        ]
+      },
+      {
+        "heading": "実際の料金",
+        "paragraphs": [
+          "Hostinger は期間全体を前払いで取り、Hetzner は時間単位で、期間はありません。Hostinger では一括払いで、入口価格は24か月ぶんに効き、その後は定価の高い更新料に変わります。Hetzner は月の上限までの時間単位で請求し、請求書は使った月の翌月に届きます。前払いはできず、サーバーが存在するかぎり、電源が入っているかどうかにかかわらず課金されます。",
+          "24か月使うなら、Hostinger では期間を一括で払って入口価格を固定できます。Hetzner では毎月、定価の請求がユーロかドルで届きます。数週間だけテストでサーバーが欲しい人には、Hetzner のほうが向いています。サーバーを削除すれば、支払いも止まります。"
+        ],
+        "bullets": [
+          "**Hostinger の支払い：** 自分の現地通貨（日本円）で。",
+          "**Hetzner の支払い：** クレジットカード（Visa、Mastercard、Amex、UnionPay）、PayPal、SEPA 口座引き落とし（欧州の銀行引き落とし、ユーロ口座のみ）、銀行振込。すべての支払い方法がすべての国で使えるわけではないと、ドキュメントに書かれています。アカウントの通貨はユーロかドルで、登録時に選び、あとから変えられません。"
+        ]
+      },
+      {
+        "heading": "地域とトラフィック",
+        "paragraphs": [
+          "どちらにも日本のサーバーはありません。Hostinger のカートでは、米国、フランス、英国、ドイツ、リトアニア、インド、インドネシア、マレーシア、ブラジルから場所を選べます。Hetzner のサーバーはドイツ、フィンランド、米国（オレゴンとバージニア）、シンガポールにあります。アジアで選べるのは、Hostinger がインド、インドネシア、マレーシア、Hetzner がシンガポールです。",
+          "Hetzner の含まれるトラフィックも地域で変わります。欧州は月 20 TB、米国はプランにより 1〜5 TB、シンガポールは 0.5〜5 TB です。Hostinger は KVM 1 の 4 TB から KVM 8 の 32 TB までです。"
+        ],
+        "image": {
+          "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-ja.webp",
+          "alt": "サーバーの場所の表：Hostinger はブラジル、米国、フランス、英国、ドイツ、リトアニア、インド、インドネシア、マレーシア。Hetzner はドイツ、フィンランド、米国、シンガポール。",
+          "caption": "Hostinger のカートと、Hetzner の公式サイトによる。"
+        }
+      },
+      {
+        "heading": "最初から入っているもの",
+        "paragraphs": [
+          "Hostinger の VPS は、購入時に選んだプログラムが入った状態で届きます。カートの一覧には、n8n（大量の実行を同時にさばくキューモード版や、AI アシスタント付き）、OpenClaw、Hermes Agent、Ollama、PostgreSQL、Docker と Traefik などがあります。",
+          "Hetzner のワンクリックアプリの一覧はもっと短く、Docker CE、Coolify、WordPress、Nextcloud、GitLab、Jitsi、WireGuard などです。n8n、OpenClaw、Ollama は含まれません。Hetzner で n8n を動かすなら、Docker か Coolify を入れたサーバーに自分でインストールします。"
+        ],
+        "bullets": [
+          "**Hostinger のバックアップ：** 毎週無料で、パネルから復元できます。毎日は有料オプションです。",
+          "**Hetzner のバックアップ：** 有料の追加オプションで、毎日、1サーバーにつき7世代。VAT 抜きでサーバーにより月 €1.098 から。",
+          "**Hetzner のサポート：** メールで、毎日24時間、SLA（稼働時間の約束）は99.9%。Windows はサポートされません。"
+        ]
+      },
+      {
+        "heading": "どちらが向くか",
+        "paragraphs": [
+          "**Hostinger を選ぶのは次の場合です：**"
+        ],
+        "bullets": [
+          "n8n、OpenClaw、Ollama を購入時にインストールしてほしい。",
+          "24か月使い、現地通貨で合計をいちばん安く抑えたい。",
+          "アジアの拠点（インド、インドネシア、マレーシア）を含め、サーバーの場所を多くの中から選びたい。"
+        ],
+        "postParagraphs": [
+          "**Hetzner を選ぶのは次の場合です：** 時間単位で払って最低期間をなくしたい、または欧州のサーバーでより多くの vCPU と 20 TB のトラフィックが必要な場合です。アカウントはユーロかドルで、プログラムのインストールは自分で行います。"
+        ],
+        "emphasis": "表の価格を見ると、n8n や OpenClaw 入りの VPS なら Hostinger が向いています。KVM 2 は SONAR20 で24か月26,477円、プログラムは購入時にインストール済みです。比べたペアでは、24か月の特典価格なら Hostinger のほうが安くなります。"
+      },
+      {
+        "heading": "クーポン SONAR20 と更新",
+        "paragraphs": [
+          "VPS のカートの「Have a coupon code?」欄に **SONAR20** を入力し、支払う前に「Coupon applied」の行を確認してください。SONAR20 の20%は、2026年11月29日のブラジルのカートのテストで KVM 2 の24か月から引かれました。表の日本円の合計は、その率で計算した試算です。更新はクーポンなしの通常料金です。[SONAR20 の使い方](/ja/reviews/hostinger-referral-code-ja) と [Hostinger のページ](/ja/coupons/hostinger) を見てください。",
+          "n8n でマネージドと VPS のどちらにするか迷うなら、[Hostinger の n8n：マネージドか VPS か](/ja/reviews/n8n-hostinger-managed-or-vps-ja) を見てください。"
+        ]
+      },
+      {
+        "heading": "よくある質問",
+        "bullets": [
+          "Hostinger のクーポンコードは何ですか？ SONAR20 です。新規購入の最初の期間が20%割引になり、VPS のカートで入力します。更新は通常料金です。",
+          "Hetzner は日本にサーバーがありますか？ いいえ。Hetzner の拠点はドイツ、フィンランド、米国、シンガポールで、日本にはありません。私たちが見た Hostinger のカートの一覧にも日本はありませんでした。",
+          "Hetzner に更新価格はありますか？ ありません。月の上限までの時間単位で請求し、期間も特別価格もなく、金額は Hetzner の料金表が変わったときだけ変わります。",
+          "Hetzner で n8n を動かせますか？ 動かせますが、インストールは自分で行います。n8n は Hetzner のワンクリックアプリの一覧になく、手段は Docker か Coolify です。Hostinger では、VPS の購入時に n8n が入った状態で届きます。",
+          "24か月ではどちらが安いですか？ 比べたペアでは、24か月の特典価格なら Hostinger です。更新は、ユーロの例で KVM 2 と CPX32 を比べると、KVM 2 は月 €14.99 で CPX32 より低くなります。",
+          "Hetzner の価格に税は含まれますか？ ページの価格は欧州の VAT 抜きです。請求書の税は、アカウントの国によって決まります。"
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "n8n や OpenClaw を購入時にインストールしてほしく、24か月の合計をいちばん安く抑えたい（Hostinger）。",
+        "時間単位で払い、最低期間をなくしたい。欧州でより多くの vCPU とトラフィックが必要（Hetzner）。"
+      ],
+      "skipIf": [
+        "期間の前払いも、高い更新料も避けたい人は、Hostinger を見送ってください。入口価格は24か月プランのものです。",
+        "アジアでサーバーの場所を多く選びたい人は、Hetzner を見送ってください。アジアの拠点はシンガポールだけです。"
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "VPS のカートで SONAR20 を使うと、新規購入の最初の期間が20%割引になります。更新は通常料金です。支払う前に合計を確認してください。",
+      "label": "SONAR20 で VPS プランを見る",
+      "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
+      "sponsored": true
+    },
+    "coupon": "SONAR20",
+    "affiliate": "hostinger",
+    "editorialNote": "SONAR20 のコードまたは Hostinger のリンクからの購入で、Bruno に紹介手数料が入る場合があります。Hetzner に私たちのリンクはありません。",
+    "relatedArticles": [
+      {
+        "slug": "n8n-hostinger-managed-or-vps-ja"
+      },
+      {
+        "slug": "best-vps-for-openclaw-ja"
+      },
+      {
+        "slug": "hostinger-referral-code-ja"
+      },
+      {
+        "slug": "vps-or-shared-hosting-ja"
+      },
+      {
+        "slug": "is-hostinger-good-ja"
+      }
+    ]
+  },
+  {
+    "id": 1589,
+    "slug": "hostinger-vs-hetzner-vps-ko",
+    "locale": "ko",
+    "translationKey": "hostinger-ou-hetzner-vps",
+    "title": "호스팅어와 Hetzner VPS: 가격, 지역, 기본으로 들어 있는 것",
+    "seoTitle": "호스팅어 vs Hetzner: 어느 VPS가 나을까",
+    "type": "비교 가이드",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "편집 및 분석",
+      "initials": "BL"
+    },
+    "authors": [
+      {
+        "name": "Bruno Luiz",
+        "slug": "bruno-luiz",
+        "role": "편집 및 분석",
+        "initials": "BL"
+      }
+    ],
+    "description": "호스팅어는 n8n과 OpenClaw를 원클릭으로 설치하고 24개월 특가가 비교한 CPX보다 저렴합니다. Hetzner는 시간 단위 과금에 최소 기간이 없고, 유럽에서는 vCPU와 트래픽이 더 많습니다.",
+    "metaDescription": "SONAR20으로 호스팅어 VPS가 20% 할인됩니다. 호스팅어와 Hetzner를 같은 메모리 크기로 묶어 24개월 가격, 갱신가, 지역을 비교합니다.",
+    "publishedAt": "2026년 11월 29일",
+    "publishedAtISO": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-ko.webp",
+    "imageAlt": "Hostinger 로고와 ‘Hostinger vs Hetzner?’ 문구, SONAR20이 들어간 표지.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "빠른 답변",
+        "paragraphs": [
+          "n8n과 OpenClaw를 구매할 때 설치해 주길 원하고 비교한 CPX 플랜보다 24개월 특가로 더 저렴하게 쓰고 싶다면 호스팅어입니다. 시간 단위로 내고 최소 기간을 없애고 싶다면 Hetzner가 맞습니다. 두 곳 모두 한국에는 서버가 없습니다. Hetzner의 아시아 거점은 싱가포르이고, 호스팅어는 인도, 인도네시아, 말레이시아입니다. SONAR20은 호스팅어 VPS의 첫 기간에 20% 할인을 줍니다."
+        ]
+      },
+      {
+        "heading": "같은 메모리 크기로 묶은 비교",
+        "paragraphs": [
+          "호스팅어는 KVM 플랜을, Hetzner는 클라우드 Regular Performance(CPX) 플랜을 팝니다. 메모리 크기로 짝을 맞춰 같은 규모의 플랜끼리 비교했습니다. vCPU는 가상 프로세서 코어입니다. 호스팅어 가격은 원화 사이트의 블랙프라이데이 24개월 플랜 기준이며(당일 가격을 확인하세요), Hetzner 가격은 유럽 부가가치세(VAT) 제외, IPv4(서버의 인터넷 주소) 포함, 2026년 11월 29일에 공식 사이트에서 읽은 유로 금액입니다:"
+        ],
+        "comparisonTable": {
+          "headers": [
+            "메모리",
+            "호스팅어(원화, 24개월)",
+            "Hetzner 유럽(월)",
+            "Hetzner 미국(월)"
+          ],
+          "rows": [
+            [
+              "4 GB",
+              "KVM 1: 1 vCPU, 50 GB, 4 TB. ₩10,059/월(기간 총액 ₩241,416), 갱신 ₩18,579/월",
+              "CPX22: 2 vCPU, 80 GB, 20 TB. €16.99(헬싱키) ~ €19.99(뉘른베르크)",
+              "CPX21: 3 vCPU, 80 GB, 2 TB. €32.49"
+            ],
+            [
+              "8 GB",
+              "KVM 2: 2 vCPU, 100 GB, 8 TB. ₩13,619/월(₩326,856), SONAR20 적용 시 약 ₩261,485(추정), 갱신 ₩23,219/월",
+              "CPX32: 4 vCPU, 160 GB, 20 TB. €30.49 ~ €35.99",
+              "CPX31: 4 vCPU, 160 GB, 3 TB. €62.99"
+            ],
+            [
+              "16 GB",
+              "KVM 4: 4 vCPU, 200 GB, 16 TB. ₩20,119/월(₩482,856), 갱신 ₩44,909/월",
+              "CPX42: 8 vCPU, 320 GB, 20 TB. €59.49부터",
+              "CPX41: 8 vCPU, 240 GB, 4 TB. €120.99"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "짝을 맞춘 플랜은 메모리가 같습니다. CPX는 공유 vCPU가 더 많고 디스크도 더 크며, 유럽에서는 트래픽 20 TB가 포함됩니다. 호스팅어는 더 저렴하지만 시작 가격이 24개월에 묶이고 갱신은 더 비쌉니다. 환율 없이 비교하려면 호스팅어 유럽 사이트를 보세요. 그곳에서 KVM 2는 24개월 기준 월 €7.79, 갱신은 월 €14.99(모두 VAT 제외)로, CPX32의 €30.49 ~ €35.99와 비교됩니다."
+        ]
+      },
+      {
+        "heading": "실제 비용",
+        "paragraphs": [
+          "호스팅어는 기간 전체를 선불로 받고, Hetzner는 기간 없이 시간 단위로 받습니다. 호스팅어에서는 한 번에 결제하고 시작 가격은 24개월에 적용되며, 이후에는 더 비싼 정가로 갱신됩니다. Hetzner는 월 상한까지 시간 단위로 청구하고, 청구서는 사용한 달의 다음 달에 옵니다. 선불은 받지 않고, 서버가 존재하는 한 켜 두었는지와 상관없이 과금합니다.",
+          "24개월을 쓰는 사람은 호스팅어에서 기간을 한 번에 내고 시작 가격을 고정합니다. Hetzner에서는 매달 정가 청구서가 유로나 달러로 옵니다. 몇 주만 테스트용 서버가 필요하다면 Hetzner가 더 맞습니다. 서버를 지우면 결제도 멈춥니다."
+        ],
+        "bullets": [
+          "**호스팅어 결제:** 본인의 현지 통화(원화)로.",
+          "**Hetzner 결제:** 신용카드(Visa, Mastercard, Amex, UnionPay), PayPal, SEPA 자동이체(유럽 은행 자동이체, 유로 계좌만), 계좌 이체. 모든 결제 수단이 모든 나라에서 되는 것은 아니라고 문서가 알립니다. 계정 통화는 유로나 달러이며 가입할 때 고르고 나중에 바꿀 수 없습니다."
+        ]
+      },
+      {
+        "heading": "지역과 트래픽",
+        "paragraphs": [
+          "두 곳 모두 한국에는 서버가 없습니다. 호스팅어 장바구니에서는 미국, 프랑스, 영국, 독일, 리투아니아, 인도, 인도네시아, 말레이시아, 브라질 중에서 위치를 고를 수 있습니다. Hetzner의 서버는 독일, 핀란드, 미국(오리건과 버지니아), 싱가포르에 있습니다. 아시아에서 고를 수 있는 곳은 호스팅어가 인도, 인도네시아, 말레이시아, Hetzner가 싱가포르입니다.",
+          "Hetzner의 포함 트래픽도 지역에 따라 달라집니다. 유럽은 월 20 TB, 미국은 플랜에 따라 1~5 TB, 싱가포르는 0.5~5 TB입니다. 호스팅어는 KVM 1의 4 TB에서 KVM 8의 32 TB까지입니다."
+        ],
+        "image": {
+          "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-ko.webp",
+          "alt": "서버 위치 표: 호스팅어는 브라질, 미국, 프랑스, 영국, 독일, 리투아니아, 인도, 인도네시아, 말레이시아. Hetzner는 독일, 핀란드, 미국, 싱가포르.",
+          "caption": "호스팅어 장바구니와 Hetzner 공식 사이트 기준."
+        }
+      },
+      {
+        "heading": "기본으로 들어 있는 것",
+        "paragraphs": [
+          "호스팅어 VPS는 구매할 때 고른 프로그램이 설치된 채로 나옵니다. 장바구니 목록에는 n8n(많은 실행을 동시에 처리하는 큐 모드 버전과 AI 어시스턴트 버전 포함), OpenClaw, Hermes Agent, Ollama, PostgreSQL, Docker와 Traefik 등이 있습니다.",
+          "Hetzner의 원클릭 앱 목록은 더 짧아서 Docker CE, Coolify, WordPress, Nextcloud, GitLab, Jitsi, WireGuard 등입니다. n8n, OpenClaw, Ollama는 없습니다. Hetzner에서 n8n을 쓰려면 Docker나 Coolify가 있는 서버에 직접 설치해야 합니다."
+        ],
+        "bullets": [
+          "**호스팅어 백업:** 주간 무료, 패널에서 복원합니다. 일간은 유료 옵션입니다.",
+          "**Hetzner 백업:** 유료 추가 옵션으로 매일, 서버당 7개 사본. VAT 제외, 서버에 따라 월 €1.098부터.",
+          "**Hetzner 지원:** 이메일로 매일 24시간, SLA(가동 시간 약속) 99.9%. Windows는 지원하지 않습니다."
+        ]
+      },
+      {
+        "heading": "누구에게 무엇이 맞을까",
+        "paragraphs": [
+          "**호스팅어를 고르는 경우:**"
+        ],
+        "bullets": [
+          "n8n, OpenClaw, Ollama를 구매할 때 설치해 주길 원한다.",
+          "24개월을 쓰고 현지 통화로 합계를 가장 낮추고 싶다.",
+          "아시아 거점(인도, 인도네시아, 말레이시아)을 포함해 서버 위치를 폭넓게 고르고 싶다."
+        ],
+        "postParagraphs": [
+          "**Hetzner를 고르는 경우:** 시간 단위로 내고 최소 기간을 없애고 싶거나, 유럽 서버에서 더 많은 vCPU와 20 TB 트래픽이 필요할 때입니다. 계정은 유로나 달러이고 프로그램 설치는 직접 합니다."
+        ],
+        "emphasis": "표의 가격으로 보면, n8n이나 OpenClaw가 설치된 VPS에는 호스팅어가 맞습니다. KVM 2는 SONAR20을 적용하면 24개월에 ₩261,485이고 프로그램이 설치된 채로 나옵니다. 비교한 짝에서는 24개월 특가 기준으로 호스팅어가 더 저렴합니다."
+      },
+      {
+        "heading": "쿠폰 SONAR20과 갱신",
+        "paragraphs": [
+          "VPS 장바구니의 \"Have a coupon code?\" 입력란에 **SONAR20**을 넣고 결제 전에 \"Coupon applied\" 줄을 확인하세요. SONAR20의 20%는 2026년 11월 29일 브라질 장바구니 테스트에서 24개월 KVM 2에 적용되었습니다. 표의 원화 합계는 그 비율로 계산한 추정치입니다. 갱신은 쿠폰 없는 정가입니다. [SONAR20 사용법](/ko/reviews/hostinger-referral-code-ko)과 [호스팅어 페이지](/ko/coupons/hostinger)를 확인하세요.",
+          "n8n에서 관리형과 VPS 중 무엇을 고를지는 [호스팅어의 n8n: 관리형인가 VPS인가](/ko/reviews/n8n-hostinger-managed-or-vps-ko)를 보세요."
+        ]
+      },
+      {
+        "heading": "자주 묻는 질문",
+        "bullets": [
+          "호스팅어 쿠폰 코드는 무엇인가요? SONAR20입니다. 신규 구매의 첫 기간에 20% 할인되며 VPS 장바구니에서 입력합니다. 갱신은 정가입니다.",
+          "Hetzner는 한국에 서버가 있나요? 아니요. Hetzner의 거점은 독일, 핀란드, 미국, 싱가포르이며 한국에는 없습니다. 우리가 본 호스팅어 장바구니 목록에도 한국은 없었습니다.",
+          "Hetzner에 갱신 가격이 있나요? 없습니다. 월 상한까지 시간 단위로 청구하며 기간도 프로모션 가격도 없고, 금액은 Hetzner의 요금표가 바뀔 때만 달라집니다.",
+          "Hetzner에서 n8n을 돌릴 수 있나요? 가능하지만 설치는 직접 합니다. n8n은 Hetzner의 원클릭 앱 목록에 없고, 방법은 Docker나 Coolify입니다. 호스팅어에서는 VPS를 살 때 n8n이 설치된 채로 나옵니다.",
+          "24개월 기준으로 어디가 더 저렴한가요? 비교한 짝에서는 24개월 특가 기준으로 호스팅어입니다. 갱신은 유로 예시인 KVM 2와 CPX32를 비교하면, KVM 2가 월 €14.99로 CPX32보다 낮습니다.",
+          "Hetzner 가격에 세금이 포함되나요? 페이지의 가격은 유럽 VAT 제외입니다. 청구서의 세금은 계정의 국가에 따라 정해집니다."
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "n8n이나 OpenClaw를 구매할 때 설치해 주길 원하고 24개월 합계를 가장 낮추고 싶다(호스팅어).",
+        "시간 단위로 내고 최소 기간을 없애고 싶다. 유럽에서 더 많은 vCPU와 트래픽이 필요하다(Hetzner)."
+      ],
+      "skipIf": [
+        "기간 선불도, 더 비싼 갱신도 피하고 싶은 사람은 호스팅어를 피하세요. 시작 가격은 24개월 플랜의 가격입니다.",
+        "아시아에서 서버 위치를 폭넓게 고르고 싶은 사람은 Hetzner를 피하세요. 아시아 거점은 싱가포르뿐입니다."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "VPS 장바구니에서 SONAR20을 쓰면 신규 구매의 첫 기간에 20% 할인됩니다. 갱신은 정가입니다. 결제 전에 총액을 확인하세요.",
+      "label": "SONAR20으로 VPS 플랜 보기",
+      "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
+      "sponsored": true
+    },
+    "coupon": "SONAR20",
+    "affiliate": "hostinger",
+    "editorialNote": "SONAR20 코드나 호스팅어 링크로 구매하면 Bruno에게 수수료가 생길 수 있습니다. Hetzner에는 우리 링크가 없습니다.",
+    "relatedArticles": [
+      {
+        "slug": "n8n-hostinger-managed-or-vps-ko"
+      },
+      {
+        "slug": "best-vps-for-openclaw-ko"
+      },
+      {
+        "slug": "hostinger-referral-code-ko"
+      },
+      {
+        "slug": "vps-or-shared-hosting-ko"
+      },
+      {
+        "slug": "is-hostinger-good-ko"
+      }
+    ]
+  },
+  {
+    "id": 1590,
+    "slug": "hostinger-vs-hetzner-vps-zh-hant",
+    "locale": "zh-hant",
+    "translationKey": "hostinger-ou-hetzner-vps",
+    "title": "Hostinger 還是 Hetzner VPS：價格、地區與預裝內容",
+    "seoTitle": "Hostinger 還是 Hetzner：哪個 VPS 划算",
+    "type": "比較指南",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "編輯與分析",
+      "initials": "BL"
+    },
+    "authors": [
+      {
+        "name": "Bruno Luiz",
+        "slug": "bruno-luiz",
+        "role": "編輯與分析",
+        "initials": "BL"
+      }
+    ],
+    "description": "Hostinger 的 24 個月優惠價比所比較的 CPX 低，一鍵安裝 n8n 與 OpenClaw；Hetzner 按小時計費、沒有合約期，vCPU 較多，歐洲的流量也更大。",
+    "metaDescription": "Hostinger 還是 Hetzner？SONAR20 為 Hostinger VPS 首期減 20%。依相同記憶體配對，比較 24 個月價格、續訂與地區。",
+    "publishedAt": "2026年11月29日",
+    "publishedAtISO": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-zh-hant.webp",
+    "imageAlt": "封面有 Hostinger 標誌，文字「Hostinger 還是 Hetzner？」和 SONAR20。",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "快速回答",
+        "paragraphs": [
+          "Hostinger 在 24 個月優惠價下比所比較的 CPX 方案便宜，並能一鍵安裝 n8n 與 OpenClaw；Hetzner 則適合想按小時付費、沒有最低合約期的人。兩家在台灣或香港都沒有伺服器；亞洲方面，Hostinger 有印度、印尼與馬來西亞，Hetzner 只有新加坡。SONAR20 為 Hostinger VPS 首期減 20%。"
+        ]
+      },
+      {
+        "heading": "依相同記憶體配成的方案",
+        "paragraphs": [
+          "Hostinger 賣 KVM 方案；Hetzner 賣 Regular Performance（CPX）雲端方案。我們依記憶體把兩家配成對，比較同等大小的方案；vCPU 是虛擬處理器核心。Hostinger 的價格為國際站的美元價，黑五期間的 24 個月方案（請確認當天價格）；Hetzner 的價格為歐元價，不含歐洲增值稅，含 IPv4（伺服器的網路位址），於 2026年11月29日 從官網讀取："
+        ],
+        "comparisonTable": {
+          "headers": [
+            "記憶體",
+            "Hostinger（24 個月，美元）",
+            "Hetzner 歐洲（每月）",
+            "Hetzner 美國（每月）"
+          ],
+          "rows": [
+            [
+              "4 GB",
+              "KVM 1：1 vCPU、50 GB、4 TB。$6.49/月（期間總額 $155.76）；續訂 $11.99/月",
+              "CPX22：2 vCPU、80 GB、20 TB。€16.99（赫爾辛基）至 €19.99（紐倫堡）",
+              "CPX21：3 vCPU、80 GB、2 TB。€32.49"
+            ],
+            [
+              "8 GB",
+              "KVM 2：2 vCPU、100 GB、8 TB。$8.79/月（期間總額 $210.96）；使用 SONAR20 約 $168.77（估算）；續訂 $14.99/月",
+              "CPX32：4 vCPU、160 GB、20 TB。€30.49 至 €35.99",
+              "CPX31：4 vCPU、160 GB、3 TB。€62.99"
+            ],
+            [
+              "16 GB",
+              "KVM 4：4 vCPU、200 GB、16 TB。$12.99/月（期間總額 $311.76）；續訂 $28.99/月",
+              "CPX42：8 vCPU、320 GB、20 TB。€59.49 起",
+              "CPX41：8 vCPU、240 GB、4 TB。€120.99"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "配對的方案記憶體相同；CPX 的共用 vCPU 更多、硬碟更大，在歐洲還有 20 TB 流量。Hostinger 價格較低，但入門價綁定 24 個月，續訂較貴。若要避開匯率，可以看 Hostinger 的歐洲站：在歐元比較中，KVM 2 的 24 個月價為 €7.79/月，續訂 €14.99/月，同樣不含增值稅，而 Hetzner 的 CPX32 為 €30.49 至 €35.99。"
+        ]
+      },
+      {
+        "heading": "實際要花多少",
+        "paragraphs": [
+          "Hostinger 預先收取整個期間的費用；Hetzner 按小時計費，沒有合約期。Hostinger 一次付清：入門價適用 24 個月，之後按較高的定價續訂。Hetzner 按小時計費，每月有上限，並在使用的下個月寄出帳單。它不接受預付，伺服器只要還在，不論開機與否都計費。",
+          "要用滿 24 個月的人，在 Hostinger 一次付清並鎖定入門價；在 Hetzner 則是每個月按定價結帳，以歐元或美元計。只想用幾週來測試的人，Hetzner 更合適：刪掉伺服器，就不再付費。"
+        ],
+        "bullets": [
+          "**Hostinger 的付款：** 以你當地的貨幣。",
+          "**Hetzner 的付款：** 信用卡（Visa、Mastercard、Amex 與 UnionPay）、PayPal、SEPA 直接扣款（歐洲銀行的直接扣款，僅限歐元帳戶）與銀行轉帳。文件提醒，並非每種方式在每個國家都適用。帳戶幣別為歐元或美元，註冊時選定，之後不能更改。"
+        ]
+      },
+      {
+        "heading": "地區與流量",
+        "paragraphs": [
+          "在 Hostinger 的購物車裡，可選的地點有巴西、美國、法國、英國、德國、立陶宛、印度、印尼與馬來西亞。Hetzner 的伺服器在德國、芬蘭、美國（奧勒岡與維吉尼亞）和新加坡。",
+          "兩家在台灣或香港都沒有伺服器。亞洲方面，Hetzner 有新加坡，Hostinger 有印度、印尼與馬來西亞。這裡不比較延遲，我們沒有量測。",
+          "Hetzner 的內含流量也隨地區而異：歐洲每月 20 TB，美國 1 到 5 TB，新加坡 0.5 到 5 TB，依方案而定。Hostinger 的流量從 KVM 1 的 4 TB 到 KVM 8 的 32 TB。"
+        ],
+        "image": {
+          "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-zh-hant.webp",
+          "alt": "伺服器位置對照圖：Hostinger 在巴西、美國、法國、英國、德國、立陶宛、印度、印尼與馬來西亞；Hetzner 在德國、芬蘭、美國與新加坡。",
+          "caption": "依 Hostinger 購物車與 Hetzner 官網。"
+        }
+      },
+      {
+        "heading": "預裝了什麼",
+        "paragraphs": [
+          "在 Hostinger，VPS 出貨時就裝好你在購買時選的程式。購物車的清單有 n8n（含 queue mode 版本，也就是讓很多執行同時進行的佇列模式，以及帶 AI 助理的版本）、OpenClaw、Hermes Agent、Ollama、PostgreSQL，以及 Docker 加 Traefik 等。",
+          "Hetzner 一鍵安裝的應用清單較短：Docker CE、Coolify、WordPress、Nextcloud、GitLab、Jitsi、WireGuard 等。n8n、OpenClaw 和 Ollama 不在其中。要在 Hetzner 用 n8n，得自己安裝，在裝了 Docker 或 Coolify 的伺服器上。"
+        ],
+        "bullets": [
+          "**Hostinger 的備份：** 每週免費，從面板還原；每日備份為付費加購。",
+          "**Hetzner 的備份：** 付費加購，每日一次，每台伺服器保留 7 份，依伺服器每月 €1.098 起，不含增值稅。",
+          "**Hetzner 的支援：** 透過電子郵件，每天 24 小時，SLA（正常運行時間的承諾）為 99.9%。不支援 Windows。"
+        ]
+      },
+      {
+        "heading": "各自適合誰",
+        "paragraphs": [
+          "**選 Hostinger，如果：**"
+        ],
+        "bullets": [
+          "想在購買時就裝好 n8n、OpenClaw 或 Ollama；",
+          "想選印度、印尼或馬來西亞的伺服器，而不是新加坡；",
+          "要用滿 24 個月，想要最低的總額，並以你當地的貨幣付款。"
+        ],
+        "postParagraphs": [
+          "**選 Hetzner，如果：** 想按小時付費、沒有最低合約期，或在歐洲伺服器上需要更多 vCPU 或 20 TB 流量。帳戶以歐元或美元計，程式的安裝由你負責。"
+        ],
+        "emphasis": "依價格表，要一台預裝 n8n 或 OpenClaw 的 VPS，選擇是 Hostinger：KVM 2 以 SONAR20 估算，24 個月約 $168.77，程式已經裝好；Hetzner 沒有一鍵安裝它們。"
+      },
+      {
+        "heading": "SONAR20 優惠碼與續訂",
+        "paragraphs": [
+          "在 VPS 購物車的「Have a coupon code?」欄輸入 **SONAR20**，付款前確認「Coupon applied」那一行。SONAR20 的 20% 是在我們 2026年11月29日 的巴西購物車測試中，從 24 個月的 KVM 2 扣除的；表中的美元總額是依這個比率估算的。續訂按定價計算，不含優惠碼。見[SONAR20 使用說明](/zh-hant/reviews/hostinger-referral-code-zh-hant)與 [Hostinger 頁面](/zh-hant/coupons/hostinger)。",
+          "要在託管與 VPS 之間為 n8n 做選擇，見[Hostinger 上的 n8n：託管還是 VPS](/zh-hant/reviews/n8n-hostinger-managed-or-vps-zh-hant)。"
+        ]
+      },
+      {
+        "heading": "常見問題",
+        "bullets": [
+          "Hostinger 的優惠碼是什麼？是 SONAR20：新購首期享 20% 折扣，在 VPS 的購物車輸入。續訂按定價計算。",
+          "Hetzner 有亞洲的伺服器嗎？只有新加坡。Hetzner 列出德國、芬蘭、美國與新加坡的伺服器；Hostinger 在亞洲有印度、印尼與馬來西亞。",
+          "Hetzner 有續訂價嗎？沒有。它按小時計費，每月有上限，沒有合約期，也沒有促銷價，金額只有在 Hetzner 調整價格表時才會變。",
+          "能在 Hetzner 跑 n8n 嗎？可以，但要自己安裝：n8n 不在 Hetzner 一鍵安裝的清單裡，路線是 Docker 或 Coolify。在 Hostinger，n8n 在購買 VPS 時就已裝好。",
+          "24 個月哪個比較便宜？在比較的配對中，以 24 個月優惠價來看是 Hostinger。續訂方面，歐元的例子是 KVM 2 對 CPX32：KVM 2 續訂 €14.99/月，低於 CPX32。",
+          "Hetzner 的價格含稅嗎？頁面上的價格不含歐洲增值稅。帳單上的稅額取決於帳戶所在的國家。"
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "想在購買時就裝好 n8n 或 OpenClaw，並選印度、印尼或馬來西亞的伺服器（Hostinger）。",
+        "想按小時付費、沒有最低合約期，並需要歐洲的更多 vCPU 與流量（Hetzner）。"
+      ],
+      "skipIf": [
+        "不想預付整個期間，也不想接受較貴的續訂：Hostinger 的入門價是 24 個月方案的價格。",
+        "想用你當地的貨幣付款：Hetzner 只收歐元或美元。"
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "在 VPS 購物車使用 SONAR20：符合資格的新購首期享 20% 折扣。續訂按定價計算；付款前請確認總額。",
+      "label": "用 SONAR20 查看 VPS 方案",
+      "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
+      "sponsored": true
+    },
+    "coupon": "SONAR20",
+    "affiliate": "hostinger",
+    "editorialNote": "使用 SONAR20 或 Hostinger 連結購買，Bruno 可能獲得佣金。Hetzner 沒有我們的連結。",
+    "relatedArticles": [
+      {
+        "slug": "n8n-hostinger-managed-or-vps-zh-hant"
+      },
+      {
+        "slug": "best-vps-for-openclaw-zh-hant"
+      },
+      {
+        "slug": "hostinger-referral-code-zh-hant"
+      },
+      {
+        "slug": "vps-or-shared-hosting-zh-hant"
+      },
+      {
+        "slug": "is-hostinger-good-zh-hant"
+      }
+    ]
+  },
+  {
+    "id": 1591,
+    "slug": "hostinger-vs-hetzner-vps-zh-hans",
+    "locale": "zh-hans",
+    "translationKey": "hostinger-ou-hetzner-vps",
+    "title": "Hostinger 还是 Hetzner VPS：价格、地区与预装内容",
+    "seoTitle": "Hostinger 还是 Hetzner：哪个 VPS 划算",
+    "type": "比较指南",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "编辑与分析",
+      "initials": "BL"
+    },
+    "authors": [
+      {
+        "name": "Bruno Luiz",
+        "slug": "bruno-luiz",
+        "role": "编辑与分析",
+        "initials": "BL"
+      }
+    ],
+    "description": "Hostinger 的 24 个月优惠价比所比较的 CPX 低，一键安装 n8n 与 OpenClaw；Hetzner 按小时计费、没有合约期，vCPU 较多，欧洲的流量也更大。",
+    "metaDescription": "Hostinger 还是 Hetzner？SONAR20 为 Hostinger VPS 首期减 20%。依相同内存配对，比较 24 个月价格、续费与地区。",
+    "publishedAt": "2026年11月29日",
+    "publishedAtISO": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-zh-hans.webp",
+    "imageAlt": "封面有 Hostinger 标志，文字“Hostinger 还是 Hetzner？”和 SONAR20。",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "快速回答",
+        "paragraphs": [
+          "Hostinger 在 24 个月优惠价下比所比较的 CPX 套餐便宜，并能一键安装 n8n 与 OpenClaw；Hetzner 则适合想按小时付费、没有最低合约期的人。两家在中国大陆或香港都没有服务器；亚洲方面，Hostinger 有印度、印尼与马来西亚，Hetzner 只有新加坡。SONAR20 为 Hostinger VPS 首期减 20%。"
+        ]
+      },
+      {
+        "heading": "依相同内存配成的套餐",
+        "paragraphs": [
+          "Hostinger 卖 KVM 套餐；Hetzner 卖 Regular Performance（CPX）云套餐。我们依内存把两家配成对，比较同等大小的套餐；vCPU 是虚拟处理器核心。Hostinger 的价格为简体中文页面显示的人民币价，黑五期间的 24 个月套餐（请确认当天价格）；Hetzner 的价格为欧元价，不含欧洲增值税，含 IPv4（服务器的网络地址），于 2026年11月29日 从官网读取："
+        ],
+        "comparisonTable": {
+          "headers": [
+            "内存",
+            "Hostinger（24 个月，人民币）",
+            "Hetzner 欧洲（每月）",
+            "Hetzner 美国（每月）"
+          ],
+          "rows": [
+            [
+              "4 GB",
+              "KVM 1：1 vCPU、50 GB、4 TB。¥47.99/月（期间总额 ¥1,151.76）；续费 ¥87.99/月",
+              "CPX22：2 vCPU、80 GB、20 TB。€16.99（赫尔辛基）至 €19.99（纽伦堡）",
+              "CPX21：3 vCPU、80 GB、2 TB。€32.49"
+            ],
+            [
+              "8 GB",
+              "KVM 2：2 vCPU、100 GB、8 TB。¥64.99/月（期间总额 ¥1,559.76）；使用 SONAR20 约 ¥1,247.81（估算）；续费 ¥109.99/月",
+              "CPX32：4 vCPU、160 GB、20 TB。€30.49 至 €35.99",
+              "CPX31：4 vCPU、160 GB、3 TB。€62.99"
+            ],
+            [
+              "16 GB",
+              "KVM 4：4 vCPU、200 GB、16 TB。¥94.99/月（期间总额 ¥2,279.76）；续费 ¥211.99/月",
+              "CPX42：8 vCPU、320 GB、20 TB。€59.49 起",
+              "CPX41：8 vCPU、240 GB、4 TB。€120.99"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "配对的套餐内存相同；CPX 的共享 vCPU 更多、硬盘更大，在欧洲还有 20 TB 流量。Hostinger 价格较低，但入门价绑定 24 个月，续费较贵。若要避开汇率，可以看 Hostinger 的欧洲站：在欧元比较中，KVM 2 的 24 个月价为 €7.79/月，续费 €14.99/月，同样不含增值税，而 Hetzner 的 CPX32 为 €30.49 至 €35.99。"
+        ]
+      },
+      {
+        "heading": "实际要花多少",
+        "paragraphs": [
+          "Hostinger 预先收取整个期间的费用；Hetzner 按小时计费，没有合约期。Hostinger 一次付清：入门价适用 24 个月，之后按较高的定价续费。Hetzner 按小时计费，每月有上限，并在使用的下个月寄出账单。它不接受预付，服务器只要还在，不论开机与否都计费。",
+          "要用满 24 个月的人，在 Hostinger 一次付清并锁定入门价；在 Hetzner 则是每个月按定价结账，以欧元或美元计。只想用几周来测试的人，Hetzner 更合适：删掉服务器，就不再付费。"
+        ],
+        "bullets": [
+          "**Hostinger 的付款：** 以你当地的货币。",
+          "**Hetzner 的付款：** 信用卡（Visa、Mastercard、Amex 与 UnionPay）、PayPal、SEPA 直接扣款（欧洲银行的直接扣款，仅限欧元账户）与银行转账。文件提醒，并非每种方式在每个国家都适用。账户币别为欧元或美元，注册时选定，之后不能更改。"
+        ]
+      },
+      {
+        "heading": "地区与流量",
+        "paragraphs": [
+          "在 Hostinger 的购物车里，可选的地点有巴西、美国、法国、英国、德国、立陶宛、印度、印尼与马来西亚。Hetzner 的服务器在德国、芬兰、美国（俄勒冈与弗吉尼亚）和新加坡。",
+          "两家在中国大陆或香港都没有服务器。亚洲方面，Hetzner 有新加坡，Hostinger 有印度、印尼与马来西亚。这里不比较延迟，我们没有测量。",
+          "Hetzner 的内含流量也随地区而异：欧洲每月 20 TB，美国 1 到 5 TB，新加坡 0.5 到 5 TB，依套餐而定。Hostinger 的流量从 KVM 1 的 4 TB 到 KVM 8 的 32 TB。"
+        ],
+        "image": {
+          "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-zh-hans.webp",
+          "alt": "服务器位置对照图：Hostinger 在巴西、美国、法国、英国、德国、立陶宛、印度、印尼与马来西亚；Hetzner 在德国、芬兰、美国与新加坡。",
+          "caption": "依 Hostinger 购物车与 Hetzner 官网。"
+        }
+      },
+      {
+        "heading": "预装了什么",
+        "paragraphs": [
+          "在 Hostinger，VPS 出货时就装好你在购买时选的程序。购物车的清单有 n8n（含 queue mode 版本，也就是让很多运行同时进行的队列模式，以及带 AI 助理的版本）、OpenClaw、Hermes Agent、Ollama、PostgreSQL，以及 Docker 加 Traefik 等。",
+          "Hetzner 一键安装的应用清单较短：Docker CE、Coolify、WordPress、Nextcloud、GitLab、Jitsi、WireGuard 等。n8n、OpenClaw 和 Ollama 不在其中。要在 Hetzner 用 n8n，得自己安装，在装了 Docker 或 Coolify 的服务器上。"
+        ],
+        "bullets": [
+          "**Hostinger 的备份：** 每周免费，从面板还原；每日备份为付费加购。",
+          "**Hetzner 的备份：** 付费加购，每日一次，每台服务器保留 7 份，依服务器每月 €1.098 起，不含增值税。",
+          "**Hetzner 的支援：** 通过邮箱，每天 24 小时，SLA（正常运行时间的承诺）为 99.9%。不支援 Windows。"
+        ]
+      },
+      {
+        "heading": "各自适合谁",
+        "paragraphs": [
+          "**选 Hostinger，如果：**"
+        ],
+        "bullets": [
+          "想在购买时就装好 n8n、OpenClaw 或 Ollama；",
+          "想选印度、印尼或马来西亚的服务器，而不是新加坡；",
+          "要用满 24 个月，想要最低的总额，并以你当地的货币付款。"
+        ],
+        "postParagraphs": [
+          "**选 Hetzner，如果：** 想按小时付费、没有最低合约期，或在欧洲服务器上需要更多 vCPU 或 20 TB 流量。账户以欧元或美元计，程序的安装由你负责。"
+        ],
+        "emphasis": "依价格表，要一台预装 n8n 或 OpenClaw 的 VPS，选择是 Hostinger：KVM 2 按 SONAR20 估算，24 个月约 ¥1,247.81，程序已经装好；Hetzner 没有一键安装它们。"
+      },
+      {
+        "heading": "SONAR20 优惠码与续费",
+        "paragraphs": [
+          "在 VPS 购物车的“Have a coupon code?”栏输入 **SONAR20**，付款前确认“Coupon applied”那一行。SONAR20 的 20% 是在我们 2026年11月29日 的巴西购物车测试中，从 24 个月的 KVM 2 扣除的；表中的人民币总额是按这个比率估算的。续费按定价计算，不含优惠码。见[SONAR20 使用说明](/zh-hans/reviews/hostinger-referral-code-zh-hans)与 [Hostinger 页面](/zh-hans/coupons/hostinger)。",
+          "要在托管与 VPS 之间为 n8n 做选择，见[Hostinger 上的 n8n：托管还是 VPS](/zh-hans/reviews/n8n-hostinger-managed-or-vps-zh-hans)。"
+        ]
+      },
+      {
+        "heading": "常见问题",
+        "bullets": [
+          "Hostinger 的优惠码是什么？是 SONAR20：新购首期享 20% 折扣，在 VPS 的购物车输入。续费按定价计算。",
+          "Hetzner 有亚洲的服务器吗？只有新加坡。Hetzner 列出德国、芬兰、美国与新加坡的服务器；Hostinger 在亚洲有印度、印尼与马来西亚。",
+          "Hetzner 有续费价吗？没有。它按小时计费，每月有上限，没有合约期，也没有促销价，金额只有在 Hetzner 调整价格表时才会变。",
+          "能在 Hetzner 跑 n8n 吗？可以，但要自己安装：n8n 不在 Hetzner 一键安装的清单里，路线是 Docker 或 Coolify。在 Hostinger，n8n 在购买 VPS 时就已装好。",
+          "24 个月哪个比较便宜？在比较的配对中，以 24 个月优惠价来看是 Hostinger。续费方面，欧元的例子是 KVM 2 对 CPX32：KVM 2 续费 €14.99/月，低于 CPX32。",
+          "Hetzner 的价格含税吗？页面上的价格不含欧洲增值税。账单上的税额取决于账户所在的国家。"
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "想在购买时就装好 n8n 或 OpenClaw，并选印度、印尼或马来西亚的服务器（Hostinger）。",
+        "想按小时付费、没有最低合约期，并需要欧洲的更多 vCPU 与流量（Hetzner）。"
+      ],
+      "skipIf": [
+        "不想预付整个期间，也不想接受较贵的续费：Hostinger 的入门价是 24 个月套餐的价格。",
+        "想用你当地的货币付款：Hetzner 只收欧元或美元。"
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "在 VPS 购物车使用 SONAR20：符合资格的新购首期享 20% 折扣。续费按定价计算；付款前请确认总额。",
+      "label": "用 SONAR20 查看 VPS 套餐",
+      "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
+      "sponsored": true
+    },
+    "coupon": "SONAR20",
+    "affiliate": "hostinger",
+    "editorialNote": "使用 SONAR20 或 Hostinger 链接购买，Bruno 可能获得佣金。Hetzner 没有我们的链接。",
+    "relatedArticles": [
+      {
+        "slug": "n8n-hostinger-managed-or-vps-zh-hans"
+      },
+      {
+        "slug": "best-vps-for-openclaw-zh-hans"
+      },
+      {
+        "slug": "hostinger-referral-code-zh-hans"
+      },
+      {
+        "slug": "vps-or-shared-hosting-zh-hans"
+      },
+      {
+        "slug": "is-hostinger-good-zh-hans"
+      }
+    ]
+  },
+  {
+    "id": 1592,
+    "slug": "hostinger-vs-hetzner-vps-ar",
+    "locale": "ar",
+    "translationKey": "hostinger-ou-hetzner-vps",
+    "title": "VPS من Hostinger أم Hetzner: السعر والموقع وما يأتي جاهزًا",
+    "seoTitle": "Hostinger أم Hetzner: أي VPS يستحق",
+    "type": "مقارنة",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "تحرير وتحليل",
+      "initials": "BL"
+    },
+    "authors": [
+      {
+        "name": "Bruno Luiz",
+        "slug": "bruno-luiz",
+        "role": "تحرير وتحليل",
+        "initials": "BL"
+      }
+    ],
+    "description": "لدى Hostinger تثبيت n8n وOpenClaw بنقرة وسعر 24 شهرًا أقل من CPX المقارَنة؛ وHetzner تحاسب بالساعة دون التزام، بمعالجات أكثر و20 TB في أوروبا. الأسعار والمواقع.",
+    "metaDescription": "Hostinger أم Hetzner؟ الرمز SONAR20 يمنح خصم 20% على VPS في Hostinger. أزواج بحسب حجم الذاكرة وسعر 24 شهرًا والتجديد ومواقع الخوادم.",
+    "publishedAt": "29 نوفمبر 2026",
+    "publishedAtISO": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-ar.webp",
+    "imageAlt": "غلاف بشعار Hostinger والنصين «Hostinger أم Hetzner؟» وSONAR20.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "الإجابة السريعة",
+        "paragraphs": [
+          "في الأزواج المقارَنة وبعرض الـ 24 شهرًا، تكلّف Hostinger أقل من خطط CPX وتثبّت n8n وOpenClaw بنقرة واحدة. وتناسب Hetzner من يريد الدفع بالساعة دون فترة دنيا، أو يحتاج إلى معالجات أكثر و20 TB من البيانات في أوروبا. ويمنح SONAR20 خصم 20% على الفترة الأولى من VPS في Hostinger."
+        ]
+      },
+      {
+        "heading": "الأزواج بحسب حجم الذاكرة",
+        "paragraphs": [
+          "تبيع Hostinger خطط KVM؛ وتبيع Hetzner خطة السحابة Regular Performance (CPX). جمعنا الاثنتين بحسب الذاكرة لنقارن خططًا بالحجم نفسه؛ وvCPU هو نواة المعالج الافتراضي. أسعار Hostinger بالدولار الأمريكي في الجمعة البيضاء، لخطة مدتها 24 شهرًا (تحقق من سعر يومك)؛ وأسعار Hetzner باليورو، دون ضريبة القيمة المضافة الأوروبية، مع IPv4 (عنوان الخادم على الإنترنت)، قُرئت من الموقع الرسمي في 29 نوفمبر 2026:"
+        ],
+        "comparisonTable": {
+          "headers": [
+            "الذاكرة",
+            "Hostinger (24 شهرًا، بالدولار)",
+            "Hetzner أوروبا (شهريًا)",
+            "Hetzner الولايات المتحدة (شهريًا)"
+          ],
+          "rows": [
+            [
+              "4 GB",
+              "KVM 1: 1 vCPU، 50 GB، 4 TB. 6.49 دولارًا/شهر (155.76 دولارًا للفترة)؛ يتجدد بـ 11.99 دولارًا/شهر",
+              "CPX22: 2 vCPU، 80 GB، 20 TB. 16.99 يورو (هلسنكي) إلى 19.99 يورو (نورمبرغ)",
+              "CPX21: 3 vCPU، 80 GB، 2 TB. 32.49 يورو"
+            ],
+            [
+              "8 GB",
+              "KVM 2: 2 vCPU، 100 GB، 8 TB. 8.79 دولارًا/شهر (210.96 دولارًا)؛ مع SONAR20، نحو 168.77 دولارًا (تقدير)؛ يتجدد بـ 14.99 دولارًا/شهر",
+              "CPX32: 4 vCPU، 160 GB، 20 TB. 30.49 إلى 35.99 يورو",
+              "CPX31: 4 vCPU، 160 GB، 3 TB. 62.99 يورو"
+            ],
+            [
+              "16 GB",
+              "KVM 4: 4 vCPU، 200 GB، 16 TB. 12.99 دولارًا/شهر (311.76 دولارًا)؛ يتجدد بـ 28.99 دولارًا/شهر",
+              "CPX42: 8 vCPU، 320 GB، 20 TB. من 59.49 يورو",
+              "CPX41: 8 vCPU، 240 GB، 4 TB. 120.99 يورو"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "الأزواج لها الذاكرة نفسها؛ وتمنح خطط CPX مزيدًا من vCPU المشتركة وقرصًا أكبر، و20 TB من البيانات في أوروبا. وتكلّف Hostinger أقل، لكن سعر الدخول مرتبط بـ 24 شهرًا والتجديد أغلى. وفي المقارنة باليورو، يكلّف KVM 2 على موقع Hostinger الأوروبي 7.79 يورو/شهر في الـ 24 شهرًا ويتجدد بـ 14.99 يورو/شهر، أيضًا دون ضريبة القيمة المضافة، مقابل 30.49 إلى 35.99 يورو لـ CPX32."
+        ]
+      },
+      {
+        "heading": "كم يكلّف فعلًا",
+        "paragraphs": [
+          "تحصّل Hostinger الفترة كاملة مقدّمًا؛ وHetzner بالساعة دون فترة. في Hostinger الدفع دفعة واحدة: سعر الدخول يسري على الـ 24 شهرًا، ثم تتجدد الخطة بسعر القائمة الأغلى. وتحاسب Hetzner بالساعة حتى سقف شهري، وترسل الفاتورة في الشهر التالي للاستخدام. ولا تقبل دفعًا مقدّمًا، وتحاسب على الخادم ما دام موجودًا، شغّالًا أو متوقفًا.",
+          "من يبقى 24 شهرًا يدفع الفترة دفعة واحدة في Hostinger ويثبّت سعر الدخول. وفي Hetzner تصل الفاتورة كل شهر، باليورو أو الدولار، بسعر القائمة. ولمن يريد خادمًا لبضعة أسابيع، للتجربة، تكون Hetzner أنسب: تحذف الخادم فتتوقف عن الدفع."
+        ],
+        "bullets": [
+          "**الدفع في Hostinger:** بعملتك المحلية، حيثما يتوفر ذلك.",
+          "**الدفع في Hetzner:** بطاقة ائتمان (Visa وMastercard وAmex وUnionPay) وPayPal وخصم SEPA المباشر (خصم مصرفي أوروبي، لحساب باليورو فقط) والتحويل المصرفي. وتنبّه الوثائق إلى أن كل طريقة لا تصلح في كل بلد. والحساب باليورو أو بالدولار، يُختار عند التسجيل ولا يتغير بعده."
+        ]
+      },
+      {
+        "heading": "الموقع وحجم البيانات",
+        "paragraphs": [
+          "لا توجد في قائمة أي من الشركتين خوادم في الشرق الأوسط، بحسب ما قرأنا. تعرض سلة Hostinger مواقع في الهند وإندونيسيا وماليزيا في آسيا، إضافة إلى الولايات المتحدة وفرنسا والمملكة المتحدة وألمانيا وليتوانيا والبرازيل. ولدى Hetzner خوادم في ألمانيا وفنلندا والولايات المتحدة (أوريغون وفيرجينيا) وسنغافورة.",
+          "وحجم البيانات المشمول في Hetzner يتغير أيضًا بحسب الموقع: 20 TB شهريًا في أوروبا، ومن 1 إلى 5 TB في الولايات المتحدة، ومن 0.5 إلى 5 TB في سنغافورة، بحسب الخطة. أما في Hostinger فيتراوح من 4 TB في KVM 1 إلى 32 TB في KVM 8."
+        ],
+        "image": {
+          "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-ar.webp",
+          "alt": "جدول بمواقع الخوادم: Hostinger في البرازيل والولايات المتحدة وفرنسا والمملكة المتحدة وألمانيا وليتوانيا والهند وإندونيسيا وماليزيا؛ وHetzner في ألمانيا وفنلندا والولايات المتحدة وسنغافورة.",
+          "caption": "من سلة Hostinger ومن الموقع الرسمي لـ Hetzner."
+        }
+      },
+      {
+        "heading": "ما يأتي جاهزًا",
+        "paragraphs": [
+          "في Hostinger، يخرج VPS بالبرنامج الذي اخترته عند الشراء. وتضم قائمة السلة n8n (بإصدارات queue mode، وهو وضع الطابور لتنفيذات كثيرة في وقت واحد، وبمساعد ذكاء اصطناعي) وOpenClaw وHermes Agent وOllama وPostgreSQL وDocker مع Traefik، وغيرها.",
+          "ولدى Hetzner قائمة أقصر من التطبيقات بنقرة واحدة: Docker CE وCoolify وWordPress وNextcloud وGitLab وJitsi وWireGuard وبضعة أخرى. ولا يوجد فيها n8n ولا OpenClaw ولا Ollama. ولتشغيل n8n على Hetzner يكون التثبيت عليك، على خادم فيه Docker أو Coolify."
+        ],
+        "bullets": [
+          "**النسخ الاحتياطي في Hostinger:** أسبوعي مجاني، يُستعاد من اللوحة؛ واليومي إضافة مدفوعة.",
+          "**النسخ الاحتياطي في Hetzner:** إضافة مدفوعة، يومي، بـ 7 نسخ لكل خادم، ابتداءً من 1.098 يورو شهريًا، دون ضريبة القيمة المضافة، بحسب الخادم.",
+          "**الدعم في Hetzner:** بالبريد الإلكتروني، كل يوم، على مدار 24 ساعة، مع SLA (التزام بوقت التشغيل) بنسبة 99.9%. ولا تقدّم دعمًا لنظام Windows."
+        ]
+      },
+      {
+        "heading": "لمن تناسب كل منهما",
+        "paragraphs": [
+          "**اختر Hostinger إن:**"
+        ],
+        "bullets": [
+          "أردت موقعًا في آسيا (الهند أو إندونيسيا أو ماليزيا) بين خيارات الخادم؛",
+          "أردت n8n أو OpenClaw أو Ollama مثبّتة عند الشراء؛",
+          "ستبقى 24 شهرًا وتريد أقل إجمالي، مع الدفع بعملتك المحلية."
+        ],
+        "postParagraphs": [
+          "**اختر Hetzner إن:** أردت الدفع بالساعة دون فترة دنيا، أو احتجت إلى معالجات أكثر أو 20 TB من البيانات على خادم أوروبي. والحساب باليورو أو بالدولار، وتثبيت البرامج عليك."
+        ],
+        "emphasis": "بحسب أسعار الجدول، لخادم VPS فيه n8n أو OpenClaw مثبّتان تكون Hostinger هي الاختيار: ففي الأزواج المقارَنة وعرض الـ 24 شهرًا، وبحسب المقارنة باليورو، يكلّف KVM 2 مبلغ 7.79 يورو/شهر في الـ 24 شهرًا ويتجدد بـ 14.99 يورو، مقابل 30.49 إلى 35.99 يورو لـ CPX32 من Hetzner، التي لا تثبّت هذه البرامج بنقرة."
+      },
+      {
+        "heading": "كوبون SONAR20 والتجديد",
+        "paragraphs": [
+          "أدخل **SONAR20** في حقل «Have a coupon code?» في سلة VPS وتحقق من سطر «Coupon applied» قبل أن تدفع. لوحظ خصم 20% من KVM 2 لمدة 24 شهرًا في اختبارنا على سلة البرازيل بتاريخ 29 نوفمبر 2026؛ والإجمالي بالدولار في الجدول تقدير بهذه النسبة. ويُحاسَب التجديد بسعر القائمة، دون كوبون. راجع [كيف تستخدم SONAR20](/ar/reviews/hostinger-referral-code-ar) و[صفحة Hostinger](/ar/coupons/hostinger).",
+          "وللاختيار بين الخطة المُدارة وVPS لتشغيل n8n، راجع [n8n على Hostinger: مُدار أم VPS](/ar/reviews/n8n-hostinger-managed-or-vps-ar)."
+        ]
+      },
+      {
+        "heading": "الأسئلة الشائعة",
+        "bullets": [
+          "ما هو كوبون Hostinger؟ هو SONAR20: خصم 20% على الفترة الأولى من عملية شراء جديدة، يُدخل في سلة VPS. ويُحاسَب التجديد بسعر القائمة.",
+          "هل لدى Hostinger أو Hetzner خوادم في الشرق الأوسط؟ ليس في القوائم التي قرأناها. تذكر Hetzner ألمانيا وفنلندا والولايات المتحدة وسنغافورة؛ وتعرض Hostinger في آسيا الهند وإندونيسيا وماليزيا.",
+          "هل لدى Hetzner سعر تجديد؟ لا. هي تحاسب بالساعة حتى سقف شهري، دون فترة ولا سعر ترويجي، ولا تتغير القيمة إلا إذا تغيّرت قائمة Hetzner.",
+          "هل يمكن تشغيل n8n على Hetzner؟ يمكن، لكن التثبيت عليك: فـ n8n ليس في قائمة تطبيقات Hetzner بنقرة واحدة، والطريق هو Docker أو Coolify. أما في Hostinger فيأتي n8n مثبّتًا عند شراء VPS.",
+          "أيهما أقل تكلفة في 24 شهرًا؟ في الأزواج المقارَنة، Hostinger في عرض الـ 24 شهرًا. وعند التجديد، المثال باليورو هو KVM 2 مقابل CPX32: يتجدد KVM 2 بـ 14.99 يورو/شهر، أقل من CPX32.",
+          "هل أسعار Hetzner تشمل الضريبة؟ أسعار الصفحة دون ضريبة القيمة المضافة الأوروبية. والضريبة في فاتورتك تتبع بلد الحساب."
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "أردت n8n أو OpenClaw مثبّتين عند الشراء، مع مواقع في آسيا بين خيارات الخادم (Hostinger).",
+        "أردت الدفع بالساعة دون فترة دنيا، وتحتاج إلى معالجات أكثر وبيانات أكثر في أوروبا (Hetzner)."
+      ],
+      "skipIf": [
+        "كنت لا تريد دفع الفترة مقدّمًا ولا التجديد الأغلى: فسعر الدخول في Hostinger هو سعر خطة 24 شهرًا.",
+        "أردت الدفع بعملتك المحلية أو الاختيار بين بلدان أكثر: فـ Hetzner تحاسب باليورو أو الدولار ولها خوادم في 4 بلدان."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "استخدم SONAR20 في سلة VPS: خصم 20% على الفترة الأولى من عملية شراء جديدة. ويُحاسَب التجديد بسعر القائمة؛ تحقق من الإجمالي قبل الدفع.",
+      "label": "شاهد خطط VPS مع SONAR20",
+      "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
+      "sponsored": true
+    },
+    "coupon": "SONAR20",
+    "affiliate": "hostinger",
+    "editorialNote": "قد أتلقى عمولة من SONAR20 ومن رابط Hostinger. ليس لدى Hetzner رابط خاص بنا.",
+    "relatedArticles": [
+      {
+        "slug": "n8n-hostinger-managed-or-vps-ar"
+      },
+      {
+        "slug": "best-vps-for-openclaw-ar"
+      },
+      {
+        "slug": "hostinger-referral-code-ar"
+      },
+      {
+        "slug": "vps-or-shared-hosting-ar"
+      },
+      {
+        "slug": "is-hostinger-good-ar"
+      }
+    ]
   }
 ];
 

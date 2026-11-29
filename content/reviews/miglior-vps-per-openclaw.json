@@ -34,7 +34,7 @@
   "metaDescription": "Miglior VPS per OpenClaw senza RAM minima ufficiale: il KVM per ogni scenario, con modello nel cloud o in locale.",
   "publishedAt": "21 ottobre 2026",
   "publishedAtISO": "2026-10-21",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/hostinger/melhor-vps-para-openclaw-capa-it-v2.webp",
@@ -150,6 +150,22 @@
       ],
       "postParagraphs": [
         "SONAR20: 20% sul primo periodo di un nuovo acquisto idoneo, anche con account esistente. Registrazione di dominio e rinnovo sono esclusi; controlla il piano nel carrello. [Vedi come usare il coupon SONAR20](/it/reviews/coupon-hostinger-codice-invito) e [vedi la campagna](/it/reviews/black-friday-hostinger-offerte)."
+      ]
+    },
+    {
+      "heading": "Ollama sul VPS, senza scheda video",
+      "paragraphs": [
+        "Ollama è il programma che fa girare il modello di IA sul server stesso, e il carrello del VPS di Hostinger ha un modello pronto con Ollama. I piani KVM non hanno scheda video (GPU): il modello gira sul processore e sulla memoria del server, e il comando `ollama ps` lo mostra come «100% CPU». OpenClaw e Hermes Agent usano questo modello locale così:"
+      ],
+      "bullets": [
+        "**Memoria:** la documentazione di Ollama dice che un contesto più grande richiede più memoria e che le richieste simultanee sommano il contesto. Non offre una tabella di memoria per dimensione del modello.",
+        "**Contesto:** senza GPU, Ollama parte con 4 mila token, pochi per un assistente. La pagina di Ollama per OpenClaw raccomanda almeno 64 mila token con un modello locale; per i modelli locali di Ollama, OpenClaw usa un tetto di 32.768 token di contesto.",
+        "**OpenClaw:** si collega a Ollama con l'indirizzo nativo, `http://host:11434`, senza `/v1`.",
+        "**Hermes Agent:** entra come endpoint personalizzato, con l'indirizzo compatibile con OpenAI, `http://127.0.0.1:11434/v1`. La documentazione di Hermes avvisa che un modello locale può impiegare minuti per iniziare a rispondere quando il contesto è grande."
+      ],
+      "postParagraphs": [
+        "Nessuna delle documentazioni misura la velocità senza GPU, e noi non l'abbiamo testata. Senza scheda video, ogni risposta dipende dal processore, e un assistente con contesto lungo diventa lento. Per risposte rapide, il modello presso il fornitore (chiave API o crediti) resta la strada. Il modello locale serve per la privacy o per provare, su un piano con memoria in abbondanza per il modello scelto: la documentazione di OpenClaw dice che la memoria dipende dal modello, dal contesto, dal programma che fa girare il modello e da cos'altro c'è sul server.",
+        "Sul piano gestito, il centro assistenza di Hostinger dice che si può far girare Ollama, ma non lo raccomanda."
       ]
     },
     {

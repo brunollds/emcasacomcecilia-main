@@ -1,0 +1,188 @@
+{
+  "id": 1589,
+  "slug": "hostinger-vs-hetzner-vps-ko",
+  "locale": "ko",
+  "translationKey": "hostinger-ou-hetzner-vps",
+  "title": "호스팅어와 Hetzner VPS: 가격, 지역, 기본으로 들어 있는 것",
+  "seoTitle": "호스팅어 vs Hetzner: 어느 VPS가 나을까",
+  "type": "비교 가이드",
+  "category": "guias-praticos-utilidade",
+  "reviewKind": "guia",
+  "author": {
+    "name": "Bruno Luiz",
+    "slug": "bruno-luiz",
+    "role": "편집 및 분석",
+    "initials": "BL"
+  },
+  "authors": [
+    {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "편집 및 분석",
+      "initials": "BL"
+    }
+  ],
+  "description": "호스팅어는 n8n과 OpenClaw를 원클릭으로 설치하고 24개월 특가가 비교한 CPX보다 저렴합니다. Hetzner는 시간 단위 과금에 최소 기간이 없고, 유럽에서는 vCPU와 트래픽이 더 많습니다.",
+  "metaDescription": "SONAR20으로 호스팅어 VPS가 20% 할인됩니다. 호스팅어와 Hetzner를 같은 메모리 크기로 묶어 24개월 가격, 갱신가, 지역을 비교합니다.",
+  "publishedAt": "2026년 11월 29일",
+  "publishedAtISO": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "draft": false,
+  "isNew": true,
+  "hideFromPortugueseListings": true,
+  "image": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-ko.webp",
+  "imageAlt": "Hostinger 로고와 ‘Hostinger vs Hetzner?’ 문구, SONAR20이 들어간 표지.",
+  "imageFit": "contain",
+  "imageAspect": "landscape",
+  "contentSections": [
+    {
+      "heading": "빠른 답변",
+      "paragraphs": [
+        "n8n과 OpenClaw를 구매할 때 설치해 주길 원하고 비교한 CPX 플랜보다 24개월 특가로 더 저렴하게 쓰고 싶다면 호스팅어입니다. 시간 단위로 내고 최소 기간을 없애고 싶다면 Hetzner가 맞습니다. 두 곳 모두 한국에는 서버가 없습니다. Hetzner의 아시아 거점은 싱가포르이고, 호스팅어는 인도, 인도네시아, 말레이시아입니다. SONAR20은 호스팅어 VPS의 첫 기간에 20% 할인을 줍니다."
+      ]
+    },
+    {
+      "heading": "같은 메모리 크기로 묶은 비교",
+      "paragraphs": [
+        "호스팅어는 KVM 플랜을, Hetzner는 클라우드 Regular Performance(CPX) 플랜을 팝니다. 메모리 크기로 짝을 맞춰 같은 규모의 플랜끼리 비교했습니다. vCPU는 가상 프로세서 코어입니다. 호스팅어 가격은 원화 사이트의 블랙프라이데이 24개월 플랜 기준이며(당일 가격을 확인하세요), Hetzner 가격은 유럽 부가가치세(VAT) 제외, IPv4(서버의 인터넷 주소) 포함, 2026년 11월 29일에 공식 사이트에서 읽은 유로 금액입니다:"
+      ],
+      "comparisonTable": {
+        "headers": [
+          "메모리",
+          "호스팅어(원화, 24개월)",
+          "Hetzner 유럽(월)",
+          "Hetzner 미국(월)"
+        ],
+        "rows": [
+          [
+            "4 GB",
+            "KVM 1: 1 vCPU, 50 GB, 4 TB. ₩10,059/월(기간 총액 ₩241,416), 갱신 ₩18,579/월",
+            "CPX22: 2 vCPU, 80 GB, 20 TB. €16.99(헬싱키) ~ €19.99(뉘른베르크)",
+            "CPX21: 3 vCPU, 80 GB, 2 TB. €32.49"
+          ],
+          [
+            "8 GB",
+            "KVM 2: 2 vCPU, 100 GB, 8 TB. ₩13,619/월(₩326,856), SONAR20 적용 시 약 ₩261,485(추정), 갱신 ₩23,219/월",
+            "CPX32: 4 vCPU, 160 GB, 20 TB. €30.49 ~ €35.99",
+            "CPX31: 4 vCPU, 160 GB, 3 TB. €62.99"
+          ],
+          [
+            "16 GB",
+            "KVM 4: 4 vCPU, 200 GB, 16 TB. ₩20,119/월(₩482,856), 갱신 ₩44,909/월",
+            "CPX42: 8 vCPU, 320 GB, 20 TB. €59.49부터",
+            "CPX41: 8 vCPU, 240 GB, 4 TB. €120.99"
+          ]
+        ]
+      },
+      "postParagraphs": [
+        "짝을 맞춘 플랜은 메모리가 같습니다. CPX는 공유 vCPU가 더 많고 디스크도 더 크며, 유럽에서는 트래픽 20 TB가 포함됩니다. 호스팅어는 더 저렴하지만 시작 가격이 24개월에 묶이고 갱신은 더 비쌉니다. 환율 없이 비교하려면 호스팅어 유럽 사이트를 보세요. 그곳에서 KVM 2는 24개월 기준 월 €7.79, 갱신은 월 €14.99(모두 VAT 제외)로, CPX32의 €30.49 ~ €35.99와 비교됩니다."
+      ]
+    },
+    {
+      "heading": "실제 비용",
+      "paragraphs": [
+        "호스팅어는 기간 전체를 선불로 받고, Hetzner는 기간 없이 시간 단위로 받습니다. 호스팅어에서는 한 번에 결제하고 시작 가격은 24개월에 적용되며, 이후에는 더 비싼 정가로 갱신됩니다. Hetzner는 월 상한까지 시간 단위로 청구하고, 청구서는 사용한 달의 다음 달에 옵니다. 선불은 받지 않고, 서버가 존재하는 한 켜 두었는지와 상관없이 과금합니다.",
+        "24개월을 쓰는 사람은 호스팅어에서 기간을 한 번에 내고 시작 가격을 고정합니다. Hetzner에서는 매달 정가 청구서가 유로나 달러로 옵니다. 몇 주만 테스트용 서버가 필요하다면 Hetzner가 더 맞습니다. 서버를 지우면 결제도 멈춥니다."
+      ],
+      "bullets": [
+        "**호스팅어 결제:** 본인의 현지 통화(원화)로.",
+        "**Hetzner 결제:** 신용카드(Visa, Mastercard, Amex, UnionPay), PayPal, SEPA 자동이체(유럽 은행 자동이체, 유로 계좌만), 계좌 이체. 모든 결제 수단이 모든 나라에서 되는 것은 아니라고 문서가 알립니다. 계정 통화는 유로나 달러이며 가입할 때 고르고 나중에 바꿀 수 없습니다."
+      ]
+    },
+    {
+      "heading": "지역과 트래픽",
+      "paragraphs": [
+        "두 곳 모두 한국에는 서버가 없습니다. 호스팅어 장바구니에서는 미국, 프랑스, 영국, 독일, 리투아니아, 인도, 인도네시아, 말레이시아, 브라질 중에서 위치를 고를 수 있습니다. Hetzner의 서버는 독일, 핀란드, 미국(오리건과 버지니아), 싱가포르에 있습니다. 아시아에서 고를 수 있는 곳은 호스팅어가 인도, 인도네시아, 말레이시아, Hetzner가 싱가포르입니다.",
+        "Hetzner의 포함 트래픽도 지역에 따라 달라집니다. 유럽은 월 20 TB, 미국은 플랜에 따라 1~5 TB, 싱가포르는 0.5~5 TB입니다. 호스팅어는 KVM 1의 4 TB에서 KVM 8의 32 TB까지입니다."
+      ],
+      "image": {
+        "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-ko.webp",
+        "alt": "서버 위치 표: 호스팅어는 브라질, 미국, 프랑스, 영국, 독일, 리투아니아, 인도, 인도네시아, 말레이시아. Hetzner는 독일, 핀란드, 미국, 싱가포르.",
+        "caption": "호스팅어 장바구니와 Hetzner 공식 사이트 기준."
+      }
+    },
+    {
+      "heading": "기본으로 들어 있는 것",
+      "paragraphs": [
+        "호스팅어 VPS는 구매할 때 고른 프로그램이 설치된 채로 나옵니다. 장바구니 목록에는 n8n(많은 실행을 동시에 처리하는 큐 모드 버전과 AI 어시스턴트 버전 포함), OpenClaw, Hermes Agent, Ollama, PostgreSQL, Docker와 Traefik 등이 있습니다.",
+        "Hetzner의 원클릭 앱 목록은 더 짧아서 Docker CE, Coolify, WordPress, Nextcloud, GitLab, Jitsi, WireGuard 등입니다. n8n, OpenClaw, Ollama는 없습니다. Hetzner에서 n8n을 쓰려면 Docker나 Coolify가 있는 서버에 직접 설치해야 합니다."
+      ],
+      "bullets": [
+        "**호스팅어 백업:** 주간 무료, 패널에서 복원합니다. 일간은 유료 옵션입니다.",
+        "**Hetzner 백업:** 유료 추가 옵션으로 매일, 서버당 7개 사본. VAT 제외, 서버에 따라 월 €1.098부터.",
+        "**Hetzner 지원:** 이메일로 매일 24시간, SLA(가동 시간 약속) 99.9%. Windows는 지원하지 않습니다."
+      ]
+    },
+    {
+      "heading": "누구에게 무엇이 맞을까",
+      "paragraphs": [
+        "**호스팅어를 고르는 경우:**"
+      ],
+      "bullets": [
+        "n8n, OpenClaw, Ollama를 구매할 때 설치해 주길 원한다.",
+        "24개월을 쓰고 현지 통화로 합계를 가장 낮추고 싶다.",
+        "아시아 거점(인도, 인도네시아, 말레이시아)을 포함해 서버 위치를 폭넓게 고르고 싶다."
+      ],
+      "postParagraphs": [
+        "**Hetzner를 고르는 경우:** 시간 단위로 내고 최소 기간을 없애고 싶거나, 유럽 서버에서 더 많은 vCPU와 20 TB 트래픽이 필요할 때입니다. 계정은 유로나 달러이고 프로그램 설치는 직접 합니다."
+      ],
+      "emphasis": "표의 가격으로 보면, n8n이나 OpenClaw가 설치된 VPS에는 호스팅어가 맞습니다. KVM 2는 SONAR20을 적용하면 24개월에 ₩261,485이고 프로그램이 설치된 채로 나옵니다. 비교한 짝에서는 24개월 특가 기준으로 호스팅어가 더 저렴합니다."
+    },
+    {
+      "heading": "쿠폰 SONAR20과 갱신",
+      "paragraphs": [
+        "VPS 장바구니의 \"Have a coupon code?\" 입력란에 **SONAR20**을 넣고 결제 전에 \"Coupon applied\" 줄을 확인하세요. SONAR20의 20%는 2026년 11월 29일 브라질 장바구니 테스트에서 24개월 KVM 2에 적용되었습니다. 표의 원화 합계는 그 비율로 계산한 추정치입니다. 갱신은 쿠폰 없는 정가입니다. [SONAR20 사용법](/ko/reviews/hostinger-referral-code-ko)과 [호스팅어 페이지](/ko/coupons/hostinger)를 확인하세요.",
+        "n8n에서 관리형과 VPS 중 무엇을 고를지는 [호스팅어의 n8n: 관리형인가 VPS인가](/ko/reviews/n8n-hostinger-managed-or-vps-ko)를 보세요."
+      ]
+    },
+    {
+      "heading": "자주 묻는 질문",
+      "bullets": [
+        "호스팅어 쿠폰 코드는 무엇인가요? SONAR20입니다. 신규 구매의 첫 기간에 20% 할인되며 VPS 장바구니에서 입력합니다. 갱신은 정가입니다.",
+        "Hetzner는 한국에 서버가 있나요? 아니요. Hetzner의 거점은 독일, 핀란드, 미국, 싱가포르이며 한국에는 없습니다. 우리가 본 호스팅어 장바구니 목록에도 한국은 없었습니다.",
+        "Hetzner에 갱신 가격이 있나요? 없습니다. 월 상한까지 시간 단위로 청구하며 기간도 프로모션 가격도 없고, 금액은 Hetzner의 요금표가 바뀔 때만 달라집니다.",
+        "Hetzner에서 n8n을 돌릴 수 있나요? 가능하지만 설치는 직접 합니다. n8n은 Hetzner의 원클릭 앱 목록에 없고, 방법은 Docker나 Coolify입니다. 호스팅어에서는 VPS를 살 때 n8n이 설치된 채로 나옵니다.",
+        "24개월 기준으로 어디가 더 저렴한가요? 비교한 짝에서는 24개월 특가 기준으로 호스팅어입니다. 갱신은 유로 예시인 KVM 2와 CPX32를 비교하면, KVM 2가 월 €14.99로 CPX32보다 낮습니다.",
+        "Hetzner 가격에 세금이 포함되나요? 페이지의 가격은 유럽 VAT 제외입니다. 청구서의 세금은 계정의 국가에 따라 정해집니다."
+      ]
+    }
+  ],
+  "decision": {
+    "takeIf": [
+      "n8n이나 OpenClaw를 구매할 때 설치해 주길 원하고 24개월 합계를 가장 낮추고 싶다(호스팅어).",
+      "시간 단위로 내고 최소 기간을 없애고 싶다. 유럽에서 더 많은 vCPU와 트래픽이 필요하다(Hetzner)."
+    ],
+    "skipIf": [
+      "기간 선불도, 더 비싼 갱신도 피하고 싶은 사람은 호스팅어를 피하세요. 시작 가격은 24개월 플랜의 가격입니다.",
+      "아시아에서 서버 위치를 폭넓게 고르고 싶은 사람은 Hetzner를 피하세요. 아시아 거점은 싱가포르뿐입니다."
+    ]
+  },
+  "pros": [],
+  "cons": [],
+  "cta": {
+    "text": "VPS 장바구니에서 SONAR20을 쓰면 신규 구매의 첫 기간에 20% 할인됩니다. 갱신은 정가입니다. 결제 전에 총액을 확인하세요.",
+    "label": "SONAR20으로 VPS 플랜 보기",
+    "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
+    "sponsored": true
+  },
+  "coupon": "SONAR20",
+  "affiliate": "hostinger",
+  "editorialNote": "SONAR20 코드나 호스팅어 링크로 구매하면 Bruno에게 수수료가 생길 수 있습니다. Hetzner에는 우리 링크가 없습니다.",
+  "relatedArticles": [
+    {
+      "slug": "n8n-hostinger-managed-or-vps-ko"
+    },
+    {
+      "slug": "best-vps-for-openclaw-ko"
+    },
+    {
+      "slug": "hostinger-referral-code-ko"
+    },
+    {
+      "slug": "vps-or-shared-hosting-ko"
+    },
+    {
+      "slug": "is-hostinger-good-ko"
+    }
+  ]
+}

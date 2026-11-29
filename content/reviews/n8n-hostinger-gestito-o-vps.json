@@ -1,0 +1,270 @@
+{
+  "id": 1577,
+  "slug": "n8n-hostinger-gestito-o-vps",
+  "locale": "it",
+  "translationKey": "hostinger-n8n-gerenciado-ou-vps",
+  "title": "n8n su Hostinger: gestito o VPS? Prezzo, backup e cosa richiede ciascuno",
+  "seoTitle": "n8n su Hostinger: gestito o VPS? Prezzo e scelta",
+  "type": "Guida all'hosting",
+  "category": "guias-praticos-utilidade",
+  "reviewKind": "guia",
+  "author": {
+    "name": "Bruno Luiz",
+    "slug": "bruno-luiz",
+    "role": "Redazione e analisi",
+    "initials": "BL"
+  },
+  "authors": [
+    {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "Redazione e analisi",
+      "initials": "BL"
+    }
+  ],
+  "description": "L'n8n gestito fa girare una sola app e rinnova a meno; il VPS accetta SONAR20, ha il backup nel pannello e il queue mode pronto. Prezzi a 24 mesi e a chi serve ciascuno.",
+  "metaDescription": "SONAR20 dà il 20% sul VPS di Hostinger per n8n e non vale sul gestito. Prezzo a 24 mesi, rinnovo, backup e quale piano scegliere.",
+  "publishedAt": "29 novembre 2026",
+  "publishedAtISO": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "draft": false,
+  "isNew": true,
+  "hideFromPortugueseListings": true,
+  "image": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-hero-it.webp",
+  "imageAlt": "Copertina con il logo Hostinger e i testi «n8n: gestito o VPS?» e SONAR20.",
+  "imageFit": "contain",
+  "imageAspect": "landscape",
+  "contentSections": [
+    {
+      "heading": "Risposta rapida",
+      "paragraphs": [
+        "Scegli l'n8n gestito se vuoi l'automazione attiva in pochi minuti e farai girare solo n8n. Scegli il VPS se vuoi il backup nel pannello, il queue mode pronto o altri programmi sullo stesso server. Nel nostro test nel carrello brasiliano, SONAR20 ha dato il 20% sul VPS ed è stato rifiutato sul gestito; a quel tasso, il KVM 2 costerebbe circa 5,81 € in più dell'APP 2 su 24 mesi (stima), e la tabella dei prezzi mostra il conto."
+      ]
+    },
+    {
+      "heading": "Gestito o VPS: cosa cambia",
+      "paragraphs": [
+        "Hostinger vende n8n in due modi. Il gestito è il piano «Managed apps» (app gestite): ogni piano fa girare una sola app (n8n, OpenClaw, Hermes Agent o Paperclip) su una macchina virtuale dedicata, e l'installazione richiede da 5 a 10 minuti. Il VPS è un server virtuale tutto tuo, in cui n8n entra con un modello pronto al momento dell'acquisto, con opzioni come «n8n», «n8n (queue mode)» e «n8n with AI Assistant».",
+        "Le differenze che pesano, dal centro assistenza di Hostinger e dal carrello:"
+      ],
+      "comparisonTable": {
+        "headers": [
+          "",
+          "Gestito (Managed apps)",
+          "VPS (KVM)"
+        ],
+        "rows": [
+          [
+            "Quante app",
+            "Una per piano",
+            "Quante ne entrano nel server"
+          ],
+          [
+            "Backup",
+            "Non ancora disponibile",
+            "Settimanale gratis; quello giornaliero è un extra a pagamento"
+          ],
+          [
+            "SONAR20 nel nostro test",
+            "Rifiutato",
+            "Accettato sul KVM 2"
+          ],
+          [
+            "Accesso root (controllo totale del sistema)",
+            "Sì, via SSH o console web",
+            "Sì"
+          ],
+          [
+            "Diventa VPS dopo",
+            "No",
+            "—"
+          ]
+        ]
+      },
+      "postParagraphs": [
+        "Un piano Managed apps non si può trasformare in un piano VPS. Chi parte dal gestito e poi vuole il VPS deve acquistare il VPS e portare i flussi con l'export di n8n."
+      ],
+      "image": {
+        "src": "/images/reviews/hostinger/n8n-hostinger-gerenciado-ou-vps-quadro-it.webp",
+        "alt": "Tabella con due colonne, Gestito e VPS: un'app per piano o più di una; backup non ancora disponibile o settimanale gratis; SONAR20 rifiutato o accettato sul KVM 2; il gestito non diventa VPS dopo.",
+        "caption": "Dal centro assistenza di Hostinger e dal nostro test nel carrello."
+      }
+    },
+    {
+      "heading": "Quanto costa davvero",
+      "paragraphs": [
+        "I prezzi sono di piani di 24 mesi, pagati in una volta, letti il 29 novembre 2026, durante il Black Friday di Hostinger, in euro e senza IVA. vCPU è il core di processore virtuale del piano. Confronta il totale del periodo, non la mensilità isolata:"
+      ],
+      "comparisonTable": {
+        "headers": [
+          "Piano",
+          "Risorse",
+          "Prezzo d'ingresso",
+          "Totale 24 mesi",
+          "Rinnovo"
+        ],
+        "rows": [
+          [
+            "Gestito APP 1",
+            "1 vCPU, 4 GB di RAM, 40 GB",
+            "3,99 €/mese",
+            "95,76 €",
+            "9,99 €/mese"
+          ],
+          [
+            "Gestito APP 2",
+            "2 vCPU, 6 GB, 80 GB",
+            "5,99 €/mese",
+            "143,76 €",
+            "12,99 €/mese"
+          ],
+          [
+            "Gestito APP 3",
+            "3 vCPU, 8 GB, 120 GB",
+            "8,49 €/mese",
+            "203,76 €",
+            "15,99 €/mese"
+          ],
+          [
+            "Gestito APP 4",
+            "4 vCPU, 10 GB, 160 GB",
+            "9,99 €/mese",
+            "239,76 €",
+            "17,99 €/mese"
+          ],
+          [
+            "VPS KVM 1",
+            "1 vCPU, 4 GB, 50 GB",
+            "5,49 €/mese",
+            "131,76 €",
+            "11,99 €/mese"
+          ],
+          [
+            "VPS KVM 2, senza coupon",
+            "2 vCPU, 8 GB, 100 GB",
+            "7,79 €/mese",
+            "186,96 €",
+            "14,99 €/mese"
+          ],
+          [
+            "VPS KVM 2, con SONAR20 (stima)",
+            "2 vCPU, 8 GB, 100 GB",
+            "≈ 6,23 €/mese",
+            "149,57 €",
+            "14,99 €/mese"
+          ],
+          [
+            "VPS KVM 4",
+            "4 vCPU, 16 GB, 200 GB",
+            "10,99 €/mese",
+            "263,76 €",
+            "27,99 €/mese"
+          ]
+        ]
+      },
+      "postParagraphs": [
+        "Il 20% di SONAR20 l'abbiamo osservato nel nostro test nel carrello brasiliano; il totale in euro, circa 149,57 € su 24 mesi, è una stima. Con quel totale, il KVM 2 costerebbe circa 5,81 € in più dell'APP 2 nei primi 24 mesi e porta 2 GB di RAM e 20 GB di disco in più. Al rinnovo l'APP 2 resta più conveniente anche qui: 12,99 €/mese contro 14,99 €/mese del KVM 2, senza coupon.",
+        "Nei piani più grandi, il gestito rinnova a meno del VPS anche in questo mercato. Nel Black Friday, la pagina dell'n8n gestito annuncia 1.000 crediti Hostinger gratis."
+      ]
+    },
+    {
+      "heading": "Backup e cosa portare se cambi",
+      "paragraphs": [
+        "Sul VPS, Hostinger fa un backup settimanale gratis, che ripristini dal pannello; il backup giornaliero è un extra a pagamento. Sul gestito, la tabella di confronto di Hostinger stessa dice che i backup non sono ancora disponibili.",
+        "In entrambi, la copia che è tua viene da n8n. La documentazione ufficiale dice di conservare tre cose:"
+      ],
+      "bullets": [
+        "**I flussi:** `n8n export:workflow --backup --output=backups/latest/` li salva tutti in una cartella.",
+        "**Le credenziali:** `n8n export:credentials --all`.",
+        "**La chiave di crittografia:** n8n crea la chiave al primo avvio e la conserva nella cartella `~/.n8n`. Senza di essa, le credenziali ripristinate non si aprono."
+      ],
+      "postParagraphs": [
+        "L'export da terminale non include utenti, cronologia delle esecuzioni, variabili né impostazioni. Per una copia completa, la documentazione indica la cartella `.n8n` più il database. I flussi importati arrivano disattivati nel server nuovo."
+      ]
+    },
+    {
+      "heading": "Quando il VPS comincia a convenire",
+      "paragraphs": [
+        "Il VPS comincia a convenire quando n8n cresce: molte esecuzioni contemporanee o altri programmi sulla stessa macchina. Il database non decide: l'n8n gestito usa già PostgreSQL, secondo la documentazione di Hostinger, e la documentazione di n8n raccomanda PostgreSQL per la produzione. Quello che il VPS aggiunge è il queue mode, il modo di far girare n8n su larga scala: l'istanza principale riceve i trigger, Redis, un programma di coda, mette in ordine le esecuzioni, e i worker, processi ausiliari, le eseguono."
+      ],
+      "bullets": [
+        "molte esecuzioni contemporanee, che richiedono il queue mode (il VPS ha il modello «n8n (queue mode)»);",
+        "altri programmi sullo stesso server, come un sito o OpenClaw: sul gestito, ogni piano fa girare una sola app;",
+        "il backup del pannello, che il gestito non ha."
+      ],
+      "postParagraphs": [
+        "La documentazione di n8n non fissa un minimo di CPU e memoria per la produzione. L'installazione ufficiale con Docker Compose chiede almeno 4 GB di RAM e 2 vCPU: KVM 2 e APP 2 li soddisfano; KVM 1 e APP 1 hanno i 4 GB, con 1 vCPU."
+      ]
+    },
+    {
+      "heading": "Chi dovrebbe scegliere cosa",
+      "paragraphs": [
+        "**Scegli il gestito se:**"
+      ],
+      "bullets": [
+        "vuoi far girare solo n8n e non vuoi installare nulla: Hostinger monta l'app in 5-10 minuti;",
+        "guardi al costo a lungo termine: rinnova a meno del VPS della stessa taglia."
+      ],
+      "postParagraphs": [
+        "**Scegli il VPS se:** vuoi il backup del pannello, il queue mode pronto o altri programmi sulla stessa macchina; oppure vuoi 8 GB di RAM e 100 GB di disco a un prezzo vicino a quello dell'APP 2, con SONAR20. Aggiornare e proteggere il sistema resta a te.",
+        "Nel dubbio, pensa a cosa conservi in n8n. Se ci sono credenziali di clienti o flussi che non possono fermarsi, il backup del VPS pesa più della differenza di prezzo."
+      ],
+      "emphasis": "Dai numeri della tabella, chi vuole n8n con backup e spazio per crescere sta meglio con il VPS KVM 2: con SONAR20 la stima è di circa 5,81 € in più dell'APP 2 nei primi 24 mesi, con più memoria e disco."
+    },
+    {
+      "heading": "Coupon SONAR20 e rinnovo",
+      "paragraphs": [
+        "Inserisci **SONAR20** nel campo «Have a coupon code?» del carrello e controlla la riga «Coupon applied» prima di pagare. Nel nostro test del 29 novembre 2026 nel carrello brasiliano, ha tolto il 20% al KVM 2 di 24 mesi (in euro, circa 37,39 € in meno, una stima) ed è stato rifiutato (coupon non valido) sull'APP 1, nei periodi di 1, 12 e 24 mesi, e sull'APP 2 di 24 mesi, con il Black Friday attivo. Il rinnovo si paga a prezzo di listino, senza coupon. Vedi [come usare SONAR20](/it/reviews/coupon-hostinger-codice-invito) e la [pagina di Hostinger](/it/coupons/hostinger)."
+      ]
+    },
+    {
+      "heading": "Domande frequenti",
+      "bullets": [
+        "Qual è il coupon di Hostinger? È SONAR20: 20% sul primo periodo di un nuovo acquisto, inserito nel carrello del VPS. Il rinnovo si paga a prezzo di listino.",
+        "SONAR20 vale sull'n8n gestito? Nel nostro test nel carrello brasiliano no: ha rifiutato il codice sui piani APP 1 e APP 2. Sul VPS KVM 2 ha dato il 20% sul primo periodo; il totale nella tua valuta è una stima.",
+        "Si può passare dall'n8n gestito al VPS? Non direttamente: il piano gestito non diventa VPS. La strada è acquistare il VPS, esportare i flussi e le credenziali e importarli nel server nuovo, con la stessa chiave di crittografia.",
+        "Quanta memoria serve a n8n? La documentazione non fissa un minimo per la produzione. L'installazione con Docker Compose chiede 4 GB di RAM e 2 vCPU, che APP 2 e KVM 2 soddisfano.",
+        "L'n8n gestito ha il backup? Nella nostra lettura, la tabella di confronto di Hostinger diceva che i backup del gestito non erano ancora disponibili. Conserva l'export dei flussi e delle credenziali e la chiave di crittografia.",
+        "L'n8n di Hostinger è a pagamento? n8n Community, l'edizione che si installa sul server, è gratuita. Si paga il piano di Hostinger e, se la usi, l'IA."
+      ]
+    }
+  ],
+  "decision": {
+    "takeIf": [
+      "farai girare solo n8n, lo vuoi attivo in pochi minuti e preferisci il rinnovo più basso (gestito).",
+      "vuoi il backup del pannello, il queue mode pronto o altri programmi sullo stesso server (VPS)."
+    ],
+    "skipIf": [
+      "conservi in n8n credenziali di clienti e conti sul backup di Hostinger: sul gestito non esiste ancora.",
+      "non vuoi aggiornare né proteggere il sistema del server: sul VPS tocca a te."
+    ]
+  },
+  "pros": [],
+  "cons": [],
+  "cta": {
+    "text": "Usa SONAR20 nel carrello del VPS: 20% sul primo periodo di un nuovo acquisto. Nel nostro test il codice non è entrato sul gestito; il rinnovo si paga a prezzo di listino.",
+    "label": "Vedi i piani VPS con SONAR20",
+    "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
+    "sponsored": true
+  },
+  "coupon": "SONAR20",
+  "affiliate": "hostinger",
+  "editorialNote": "Posso ricevere una commissione da SONAR20 e dal link. Non uso n8n su Hostinger.",
+  "relatedArticles": [
+    {
+      "slug": "coupon-hostinger-codice-invito"
+    },
+    {
+      "slug": "miglior-vps-per-openclaw"
+    },
+    {
+      "slug": "hostinger-rinnovo-codice-sonar20"
+    },
+    {
+      "slug": "vps-o-hosting-condiviso"
+    },
+    {
+      "slug": "hostinger-o-hetzner-vps-confronto"
+    }
+  ]
+}
