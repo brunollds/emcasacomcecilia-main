@@ -56,13 +56,13 @@
     {
       "heading": "Respuesta rápida",
       "paragraphs": [
-        "Sí, para quien quiere correo cifrado fuera de Google: Proton Mail gratis da 1 GB y una dirección, y Bruno lo usa desde hace casi diez años como correo principal. Mail Plus compensa con dominio propio, más direcciones o un programa de correo en el ordenador. Quien depende de Google se queda en Gmail o usa los dos, como muestra el capítulo de Gmail."
+        "Sí, para quien quiere correo cifrado fuera de Google: Proton Mail gratis da hasta 1 GB y una dirección, y Bruno lo usa desde hace casi diez años como correo principal. Mail Plus compensa con dominio propio, más direcciones o un programa de correo en el ordenador. Quien depende de Google se queda en Gmail o usa los dos, como muestra el capítulo de Gmail."
       ]
     },
     {
       "heading": "Qué da el plan gratis y dónde se queda corto",
       "paragraphs": [
-        "Proton Mail gratis no es una prueba con plazo: Proton dice que siempre ofrecerá el plan gratis, con límite de espacio y de funciones. Se queda corto primero en la dirección única, en el límite de mensajes por día y en la falta de un programa de correo en el ordenador. El espacio, por el uso de Bruno, es lo último que aprieta; el capítulo siguiente lo muestra.",
+        "Proton Mail gratis no es una prueba con plazo: Proton dice que siempre ofrecerá el plan gratis, con límite de espacio y de funciones. Se queda corto primero en la dirección única, en el límite de envíos por día y en la falta de un programa de correo en el ordenador. El espacio, por el uso de Bruno, es lo último que aprieta; el capítulo siguiente lo muestra.",
         "La tabla pone el plan gratis junto a Mail Plus, el plan de pago solo de correo."
       ],
       "comparisonTable": {
@@ -89,9 +89,9 @@
             "1"
           ],
           [
-            "Mensajes por día",
-            "150",
-            "Sin límite"
+            "Límites de envío",
+            "50 por hora y 150 por día",
+            "Varían según la reputación de la cuenta"
           ],
           [
             "Carpetas, etiquetas y filtros",
@@ -137,7 +137,7 @@
       },
       "postParagraphs": [
         "Proton informa que la cuenta gratis empieza con 500 MB y llega a 1 GB cuando completas una lista corta de tareas en los primeros días, como conocer las funciones de privacidad y descargar la app. La regla vale para cuenta nueva: haz las tareas en la primera semana.",
-        "El límite de 150 mensajes por día sobra para quien escribe a personas. Quien manda invitaciones o avisos a una lista grande choca con él y necesita otro servicio para eso."
+        "El plan gratis permite 50 envíos por hora y 150 por día, y cada destinatario cuenta como un envío: un correo a 10 personas gasta 10. Para quien escribe a personas, sobra. Quien manda invitaciones o avisos a una lista grande choca con el límite y necesita otro servicio para eso. En Mail Plus, Proton dice que el límite varía con la reputación de la cuenta."
       ]
     },
     {
@@ -190,8 +190,15 @@
         ]
       },
       "postParagraphs": [
-        "El plan de 12 meses se cobra de una vez y la renovación es automática. Cuenta nuestra, con los precios de la tabla: dos años en el plan de 12 meses suman $77.76; mes a mes, los mismos dos años suman $119.76. En la lectura del 29/11/2026, el selector de Proton mostraba los mismos valores en euros (por ejemplo, 29,88 € en el primer año de Mail Plus y 47,88 € en la renovación).",
+        "El plan de 12 meses se cobra de una vez y la renovación es automática. Cuenta nuestra, con los precios de la tabla: dos años en el plan de 12 meses suman $77.76; mes a mes, los mismos dos años suman $119.76, si la mensualidad no cambia. En la lectura del 29/11/2026, el selector de Proton mostraba los mismos valores en euros (por ejemplo, 29,88 € en el primer año de Mail Plus y 47,88 € en la renovación).",
         "Quien también quiere la VPN, el gestor de contraseñas o la nube de pago de Proton mira el Unlimited, porque Proton no junta dos planes Plus en la misma cuenta. La cuenta completa está en [¿Vale la pena Proton Unlimited?](/es/reviews/proton-unlimited-vale-la-pena)."
+      ],
+      "links": [
+        {
+          "label": "Ver el precio de Mail Plus y de la renovación",
+          "href": "https://go.getproton.me/SH39L",
+          "sponsored": true
+        }
       ]
     },
     {
@@ -203,15 +210,15 @@
       ],
       "postParagraphs": [
         "Para cambiar poco a poco, Proton tiene Easy Switch, incluido en el plan gratis: importa los mensajes, los contactos y los calendarios de Gmail y conecta la cuenta, para que recibas y respondas desde la dirección de Gmail dentro de Proton Mail. En la importación, trae los mensajes más recientes hasta ocupar el 80 % del espacio libre de la cuenta Proton.",
-        "Con la regla del 80 %, la cuenta gratis ya en 1 GB y vacía recibe cerca de 800 MB de mensajes; recién creada, con 500 MB, cerca de 400 MB. Quien tiene un Gmail lleno trae solo la parte reciente. En Mail Plus, la misma regla da cerca de 12 GB."
+        "Con la regla del 80 %, la cuenta gratis ya en 1 GB y vacía recibe cerca de 800 MB de mensajes; recién creada, con 500 MB, cerca de 400 MB. Quien tiene un Gmail lleno trae primero la parte reciente; después de la primera importación, las otras opciones de importación traen el resto, siempre que quepa en el espacio. En Mail Plus, la misma regla da cerca de 12 GB."
       ]
     },
     {
       "heading": "¿Es seguro Proton Mail?",
       "paragraphs": [
         "Para conversar entre cuentas Proton, Proton informa que sí: los mensajes van cifrados de extremo a extremo, y los guardados en la cuenta quedan con lo que Proton llama cifrado de acceso cero: la empresa dice que no puede leerlos. Proton tiene sede en Suiza y dice que las apps de Mail son de código abierto, auditado por especialistas externos.",
-        "El límite está en el correo a quien no usa Proton. Ahí, el mensaje solo va cifrado de extremo a extremo si pones una contraseña: al escribir, haz clic en el candado, define la contraseña y envíasela a la persona por otro camino, como un mensaje al móvil. El mensaje vence en hasta 28 días, y quien lo recibe puede responder hasta cinco veces. La función existe en el plan gratis.",
-        "Sin la contraseña, el correo al Gmail o al Outlook de alguien sale como un correo común. Para un documento sensible, usa la contraseña."
+        "El límite está en el correo a quien no usa Proton. Ahí, el camino más sencillo para que el mensaje vaya cifrado de extremo a extremo es la contraseña: al escribir, haz clic en el candado, define la contraseña y envíasela a la persona por otro camino, como un mensaje al móvil. El mensaje vence en hasta 28 días, y quien lo recibe puede responder hasta cinco veces. La función existe en el plan gratis.",
+        "Proton también admite PGP con quien ya usa PGP fuera de Proton, siempre que tengas la clave pública de la persona. Sin contraseña ni PGP, el correo al Gmail o al Outlook de alguien sale como un correo común. Para un documento sensible, usa la contraseña."
       ],
       "image": {
         "src": "/images/reviews/proton/proton-mail-vale-a-pena-cadeado-senha.webp",
@@ -247,7 +254,7 @@
     {
       "heading": "Preguntas frecuentes",
       "bullets": [
-        "¿Proton Mail es gratis? Sí. El plan gratis no tiene plazo de prueba y da 1 GB y una dirección; lo que limita está en el capítulo del plan gratis.",
+        "¿Proton Mail es gratis? Sí. El plan gratis no tiene plazo de prueba y da hasta 1 GB y una dirección; lo que limita está en el capítulo del plan gratis.",
         "¿Proton Mail es mejor que Gmail? Depende de lo que pese para ti. Proton tiene cifrado de extremo a extremo entre cuentas Proton; Gmail da 15 GB gratis y queda en la misma cuenta que los documentos y las fotos. Se pueden usar los dos, como muestra el capítulo de Gmail.",
         "¿Proton Mail funciona con Outlook o Thunderbird? Solo en los planes de pago, por Proton Mail Bridge. En el plan gratis, la app de escritorio de Proton está 14 días a prueba; después, en el ordenador, el acceso es por el navegador.",
         "¿Se puede usar Proton Mail con dominio propio? Sí, desde Mail Plus, que acepta un dominio; el plan gratis no lo acepta.",

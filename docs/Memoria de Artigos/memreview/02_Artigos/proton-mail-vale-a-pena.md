@@ -212,3 +212,16 @@ O termo dos aliases ficou "hide-my-email", como na família do Unlimited.
 O `test:review-i18n` e o `validate:content` passaram.
 
 **Mídia:** as 13 imagens entraram no manifesto (só inserções), subiram ao CDN com o OK do Bruno e ficaram `verified`. O `prepare-delivery --append` e o `phase5-export` passaram, e o `.env.local` foi apagado.
+
+## Revisão externa (ChatGPT, colada pelo Bruno em 29/11/2026)
+
+Os quatro pontos foram conferidos nas páginas da Proton antes de entrar, nos 11 idiomas:
+
+1. **Limites de envio** (`proton.me/support/email-sending-limits`): o grátis tem 50 envios por hora e 150 por dia, e cada destinatário conta como um envio. Nos planos pagos, o limite "will change based on the reputation of your Proton Mail account". A linha da tabela virou "Limites de envio", e o "Sem limite" do Mail Plus saiu.
+2. **"Até 1 GB"** na resposta rápida e no FAQ: a conta nova começa com 500 MB (`proton.me/support/get-started-mail`).
+3. **Easy Switch** (`proton.me/support/switch-from-gmail-to-proton`): os 80% valem só para a importação inicial ("You can't change this setting during the initial setup"). Depois, "More import options" traz o resto, e o texto passou a dizer isso.
+4. **PGP** (`proton.me/support/how-to-use-pgp`): para quem não usa Proton, também dá para mandar com PGP, desde que você tenha a chave pública da pessoa. O "só" da senha saiu.
+
+Também entraram:
+- a conta mês a mês, que antes dizia "passam de R$ 400" e agora diz R$ 419,76, "se a mensalidade não mudar";
+- o botão "Ver o preço do Mail Plus e da renovação" (`SH39L`, sponsored) no capítulo do preço.

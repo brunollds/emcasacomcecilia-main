@@ -56,13 +56,13 @@
     {
       "heading": "Kurze Antwort",
       "paragraphs": [
-        "Ja, wenn Sie verschlüsselte E-Mails außerhalb von Google wollen: Proton Mail gratis bietet 1 GB und eine Adresse, und Bruno nutzt es seit fast zehn Jahren als wichtigste E-Mail-Adresse. Mail Plus lohnt sich mit eigener Domain, mehr Adressen oder einem E-Mail-Programm auf dem Computer. Wer auf Google angewiesen ist, bleibt bei Gmail oder nutzt beide, wie das Gmail-Kapitel zeigt."
+        "Ja, wenn Sie verschlüsselte E-Mails außerhalb von Google wollen: Proton Mail gratis bietet bis zu 1 GB und eine Adresse, und Bruno nutzt es seit fast zehn Jahren als wichtigste E-Mail-Adresse. Mail Plus lohnt sich mit eigener Domain, mehr Adressen oder einem E-Mail-Programm auf dem Computer. Wer auf Google angewiesen ist, bleibt bei Gmail oder nutzt beide, wie das Gmail-Kapitel zeigt."
       ]
     },
     {
       "heading": "Was der Gratis-Tarif bietet und wo er an Grenzen stößt",
       "paragraphs": [
-        "Proton Mail gratis ist keine Testphase mit Ablaufdatum: Proton sagt, dass es den Gratis-Tarif immer anbieten wird, mit Grenzen bei Speicher und Funktionen. An Grenzen stößt er zuerst bei der einzigen Adresse, beim Tageslimit für Nachrichten und beim fehlenden E-Mail-Programm auf dem Computer. Der Speicherplatz wird nach Brunos Nutzung zuletzt knapp; das nächste Kapitel zeigt es.",
+        "Proton Mail gratis ist keine Testphase mit Ablaufdatum: Proton sagt, dass es den Gratis-Tarif immer anbieten wird, mit Grenzen bei Speicher und Funktionen. An Grenzen stößt er zuerst bei der einzigen Adresse, beim Tageslimit für den Versand und beim fehlenden E-Mail-Programm auf dem Computer. Der Speicherplatz wird nach Brunos Nutzung zuletzt knapp; das nächste Kapitel zeigt es.",
         "Die Tabelle stellt den Gratis-Tarif neben Mail Plus, den bezahlten Tarif nur für E-Mail."
       ],
       "comparisonTable": {
@@ -89,9 +89,9 @@
             "1"
           ],
           [
-            "Nachrichten pro Tag",
-            "150",
-            "Unbegrenzt"
+            "Sendelimits",
+            "50 pro Stunde und 150 pro Tag",
+            "Abhängig vom Ruf des Kontos"
           ],
           [
             "Ordner, Labels und Filter",
@@ -137,7 +137,7 @@
       },
       "postParagraphs": [
         "Proton gibt an, dass ein Gratis-Konto mit 500 MB startet und 1 GB erreicht, wenn Sie in den ersten Tagen eine kurze Aufgabenliste abschließen, etwa die Datenschutzfunktionen kennenlernen und die App herunterladen. Die Regel gilt für neue Konten: Erledigen Sie die Aufgaben gleich in der ersten Woche.",
-        "Das Limit von 150 Nachrichten pro Tag reicht locker für alle, die an Personen schreiben. Wer Einladungen oder Mitteilungen an eine große Liste verschickt, stößt an dieses Limit und braucht dafür einen anderen Dienst."
+        "Der Gratis-Tarif erlaubt 50 Sendungen pro Stunde und 150 pro Tag, und jeder Empfänger zählt als eine Sendung: Eine E-Mail an 10 Personen verbraucht 10. Für alle, die an Personen schreiben, reicht das locker. Wer Einladungen oder Mitteilungen an eine große Liste verschickt, stößt an das Limit und braucht dafür einen anderen Dienst. Bei Mail Plus sagt Proton, dass das Limit von der Reputation des Kontos abhängt."
       ]
     },
     {
@@ -190,8 +190,15 @@
         ]
       },
       "postParagraphs": [
-        "Der 12-Monats-Tarif wird auf einmal berechnet, und die Verlängerung erfolgt automatisch. Unsere Rechnung mit den Preisen der Tabelle: Zwei Jahre im 12-Monats-Tarif ergeben 77,76 $; monatlich ergeben dieselben zwei Jahre 119,76 $. Bei der Abfrage am 29.11.2026 zeigte die Währungsauswahl von Proton dieselben Beträge in Euro und Schweizer Franken (etwa 29,88 € bzw. CHF 29.88 im ersten Jahr von Mail Plus und 47,88 € bzw. CHF 47.88 bei der Verlängerung).",
+        "Der 12-Monats-Tarif wird auf einmal berechnet, und die Verlängerung erfolgt automatisch. Unsere Rechnung mit den Preisen der Tabelle: Zwei Jahre im 12-Monats-Tarif ergeben 77,76 $; monatlich ergeben dieselben zwei Jahre 119,76 $, sofern sich der Monatspreis nicht ändert. Bei der Abfrage am 29.11.2026 zeigte die Währungsauswahl von Proton dieselben Beträge in Euro und Schweizer Franken (etwa 29,88 € bzw. CHF 29.88 im ersten Jahr von Mail Plus und 47,88 € bzw. CHF 47.88 bei der Verlängerung).",
         "Wer auch das bezahlte VPN, den Passwortmanager oder den Cloud-Speicher von Proton möchte, schaut auf Unlimited, denn Proton kombiniert keine zwei Plus-Tarife im selben Konto. Die vollständige Rechnung steht in [Lohnt sich Proton Unlimited?](/de/reviews/lohnt-sich-proton-unlimited)."
+      ],
+      "links": [
+        {
+          "label": "Preis für Mail Plus und Verlängerung ansehen",
+          "href": "https://go.getproton.me/SH39L",
+          "sponsored": true
+        }
       ]
     },
     {
@@ -203,15 +210,15 @@
       ],
       "postParagraphs": [
         "Für einen schrittweisen Wechsel hat Proton Easy Switch, im Gratis-Tarif enthalten: Es importiert die Nachrichten, Kontakte und Kalender aus Gmail und verbindet das Konto, damit Sie in Proton Mail über die Gmail-Adresse empfangen und antworten. Beim Import holt es die neuesten Nachrichten, bis 80 % des freien Speichers im Proton-Konto belegt sind.",
-        "Nach der 80-%-Regel nimmt ein Gratis-Konto, das schon 1 GB hat und leer ist, etwa 800 MB an Nachrichten auf; ein frisch erstelltes mit 500 MB etwa 400 MB. Wer ein volles Gmail hat, holt nur den neueren Teil. Bei Mail Plus ergibt dieselbe Regel etwa 12 GB."
+        "Nach der 80-%-Regel nimmt ein Gratis-Konto, das schon 1 GB hat und leer ist, etwa 800 MB an Nachrichten auf; ein frisch erstelltes mit 500 MB etwa 400 MB. Wer ein volles Gmail hat, holt zuerst den neueren Teil; nach dem ersten Import holen die anderen Importoptionen den Rest, sofern er in den Speicherplatz passt. Bei Mail Plus ergibt dieselbe Regel etwa 12 GB."
       ]
     },
     {
       "heading": "Ist Proton Mail sicher?",
       "paragraphs": [
         "Für Unterhaltungen zwischen Proton-Konten ja, sagt Proton: Die Nachrichten sind Ende-zu-Ende-verschlüsselt, und die im Konto gespeicherten erhalten das, was Proton Zero-Access-Verschlüsselung nennt: Das Unternehmen sagt, es könne sie nicht lesen. Proton hat seinen Sitz in der Schweiz und sagt, die Mail-Apps seien Open Source und von externen Fachleuten geprüft.",
-        "Die Grenze liegt bei E-Mails an Personen, die Proton nicht nutzen. Dort ist die Nachricht nur Ende-zu-Ende-verschlüsselt, wenn Sie ein Passwort setzen: Klicken Sie beim Schreiben auf das Schloss, legen Sie das Passwort fest und schicken Sie es der Person auf einem anderen Weg, etwa per Handynachricht. Die Nachricht läuft nach höchstens 28 Tagen ab, und der Empfänger kann bis zu fünfmal antworten. Die Funktion gibt es im Gratis-Tarif.",
-        "Ohne das Passwort geht die E-Mail an das Gmail oder Outlook einer Person als gewöhnliche E-Mail raus. Für ein sensibles Dokument nutzen Sie das Passwort."
+        "Die Grenze liegt bei E-Mails an Personen, die Proton nicht nutzen. Dort ist der einfachste Weg zu einer Ende-zu-Ende-verschlüsselten Nachricht das Passwort: Klicken Sie beim Schreiben auf das Schloss, legen Sie das Passwort fest und schicken Sie es der Person auf einem anderen Weg, etwa per Handynachricht. Die Nachricht läuft nach höchstens 28 Tagen ab, und der Empfänger kann bis zu fünfmal antworten. Die Funktion gibt es im Gratis-Tarif.",
+        "Proton unterstützt auch PGP mit Personen, die PGP bereits außerhalb von Proton nutzen, sofern Sie den öffentlichen Schlüssel der Person haben. Ohne Passwort und ohne PGP geht die E-Mail an das Gmail oder Outlook einer Person als gewöhnliche E-Mail raus. Für ein sensibles Dokument nutzen Sie das Passwort."
       ],
       "image": {
         "src": "/images/reviews/proton/proton-mail-vale-a-pena-cadeado-senha.webp",
@@ -247,7 +254,7 @@
     {
       "heading": "Häufige Fragen",
       "bullets": [
-        "Ist Proton Mail kostenlos? Ja. Der Gratis-Tarif hat keine Testfrist und bietet 1 GB und eine Adresse; was er begrenzt, steht im Kapitel zum Gratis-Tarif.",
+        "Ist Proton Mail kostenlos? Ja. Der Gratis-Tarif hat keine Testfrist und bietet bis zu 1 GB und eine Adresse; was er begrenzt, steht im Kapitel zum Gratis-Tarif.",
         "Ist Proton Mail besser als Gmail? Das hängt davon ab, was Ihnen wichtig ist. Proton hat Ende-zu-Ende-Verschlüsselung zwischen Proton-Konten; Gmail bietet 15 GB gratis und liegt im selben Konto wie die Dokumente und Fotos. Man kann beide nutzen, wie das Gmail-Kapitel zeigt.",
         "Funktioniert Proton Mail mit Outlook oder Thunderbird? Nur in den bezahlten Tarifen, über Proton Mail Bridge. Im Gratis-Tarif ist die Desktop-App von Proton 14 Tage zum Testen da; danach erfolgt der Zugriff am Computer über den Browser.",
         "Kann ich Proton Mail mit eigener Domain nutzen? Ja, ab Mail Plus, das eine eigene Domain erlaubt; der Gratis-Tarif nicht.",
