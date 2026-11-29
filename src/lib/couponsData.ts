@@ -6467,10 +6467,10 @@ const STORE_COUPONS: Coupon[] = [
     paymentPerks: [
       'O total do plano pode ser dividido em até 12 parcelas no cartão',
     ],
-    lastVerified: '2026-11-23',
-    testedAt: '2026-11-23',
+    lastVerified: '2026-11-29',
+    testedAt: '2026-11-29',
     testNote:
-      'Aplicamos o SONAR20 no campo "Tem um cupom de desconto?" do carrinho da Hostinger em 23/11/2026, já com os preços de Black Friday. No plano Single de 12 meses, o total foi de R$ 143,88 para R$ 115,10. No Cloud Startup de 1 mês, de R$ 139,99 para R$ 111,99. Nos planos Single e Premium de 1 mês, o carrinho respondeu "O cupom é inválido". No site global, em dólar, no teste de 14/11/2026, o Startup de 48 meses caiu de US$ 383,52 para US$ 306,82.',
+      'Digitamos o SONAR20 no campo "Tem um cupom de desconto?" do carrinho da Hostinger em 29/11/2026, sem o link e sem login, já com os preços de Black Friday. No plano Single, o total foi de R$ 287,52 para R$ 230,02 em 48 meses e de R$ 143,88 para R$ 115,10 em 12 meses. No Premium de 48 meses, de R$ 479,52 para R$ 383,62. No VPS KVM 2, de R$ 1.031,76 para R$ 825,41 em 24 meses e de R$ 56,99 para R$ 45,59 em 1 mês. No Cloud Startup de 1 mês, de R$ 139,99 para R$ 111,99; nos planos Single e Premium de 1 mês, o carrinho respondeu "O cupom é inválido". No site global, em dólar, no mesmo dia, o Premium de 48 meses caiu de US$ 95,52 para US$ 76,42.',
     codeFieldLabel: 'Tem um cupom de desconto?',
     codeInstructions: [
       'Copie o código SONAR20 no card acima.',
@@ -6484,7 +6484,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Qual é o cupom de desconto da Hostinger?',
         answer:
-          'O cupom e código de indicação da Hostinger é o SONAR20, com 20% OFF no primeiro período de uma compra nova elegível, para clientes novos e antigos. No teste de 23/11/2026, o Single de 12 meses caiu de R$ 143,88 para R$ 115,10 no campo "Tem um cupom de desconto?" do carrinho. A renovação sai pelo preço de tabela, sem desconto.',
+          'O cupom e código de indicação da Hostinger é o SONAR20, com 20% OFF no primeiro período de uma compra nova elegível, para clientes novos e antigos. No teste de 29/11/2026, o Single de 12 meses caiu de R$ 143,88 para R$ 115,10 no campo "Tem um cupom de desconto?" do carrinho. A renovação sai pelo preço de tabela, sem desconto.',
       },
       {
         question: 'O cupom SONAR20 da Hostinger está funcionando hoje?',
@@ -6508,7 +6508,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom vale no plano mensal?',
         answer:
-          'Depende do plano. No nosso teste de 23/11/2026, o Cloud Startup de 1 mês caiu de R$ 139,99 para R$ 111,99, mas o carrinho recusou o código no Single e no Premium de 1 mês. Nos ciclos de 12, 24 e 48 meses, os 20% entraram. Confira a linha "Cupom aplicado" antes de pagar.',
+          'Depende do plano. No nosso teste de 29/11/2026, o Cloud Startup de 1 mês caiu de R$ 139,99 para R$ 111,99 e o VPS KVM 2 de 1 mês, de R$ 56,99 para R$ 45,59, mas o carrinho recusou o código no Single e no Premium de 1 mês. Nos ciclos de 12, 24 e 48 meses, os 20% entraram. Confira a linha "Cupom aplicado" antes de pagar.',
       },
       {
         question: 'Onde coloco o cupom na Hostinger?',
