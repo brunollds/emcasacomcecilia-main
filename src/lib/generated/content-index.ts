@@ -376579,7 +376579,7 @@ const reviewsChunk3: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "you want n8n or OpenClaw installed at purchase and the lowest total over 24 months (Hostinger).",
+        "you want n8n or OpenClaw installed at purchase and the lowest 24-month total among the compared pairs (Hostinger).",
         "you want to pay by the hour, with no minimum term, and need more vCPU and traffic in Europe (Hetzner)."
       ],
       "skipIf": [
