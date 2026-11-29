@@ -34,7 +34,7 @@
   "metaDescription": "Il codice SONAR20 dà il 20% su un piano nuovo di Hostinger; il rinnovo costa il prezzo di listino. Quanto costa rinnovare ogni piano e il rimborso.",
   "publishedAt": "5 novembre 2026",
   "publishedAtISO": "2026-11-05",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -84,21 +84,21 @@
     {
       "heading": "Quanto costa rinnovare ogni piano",
       "paragraphs": [
-        "Il prezzo d'ingresso vale solo per il primo periodo; dopo, il conto che resta è quello del rinnovo. Il prezzo basso in vetrina copre la durata sottoscritta, 48 mesi per l'hosting e 24 per il VPS. Alla scadenza, Hostinger rinnova per la stessa durata, al prezzo dell'ultima colonna."
+        "Il prezzo d'ingresso vale solo per il primo periodo; dopo, il conto che resta è quello del rinnovo. Il prezzo basso in vetrina copre la durata sottoscritta, 48 mesi per l'hosting e 24 per il VPS. Anche se la scheda del piano parla di rinnovo «per lo stesso periodo», il carrello mostra quanti mesi vengono davvero addebitati a ogni ciclo — e quando i due dati divergono, vale ciò che mostra il carrello."
       ],
       "postParagraphs": [
-        "Il nostro calcolo, sui prezzi della tabella: rinnovare il Premium per altri 48 mesi costa 527,52 US$, più di cinque volte i 95,52 US$ pagati nel primo periodo.",
-        "Confronta il costo totale del primo periodo con quello del rinnovo per la durata che vuoi mantenere, oltre alle funzioni necessarie. La tabella mostra quanto può cambiare il budget; prima di decidere, verifica nel tuo account l'importo e i metodi di pagamento del rinnovo."
+        "Nella verifica del carrello del 29 novembre 2026 sul sito italiano, il Piano Premium da 48 mesi mostrava la dicitura «Si rinnova dopo 48 mesi al costo di 9,99 €/mese per 12 mesi. Annulla in qualsiasi momento.» (e sul sito globale in dollari «Renews after 48 months at $10.99/mo for 12 months»). Al contrario, Unlimited da 48 mesi mostrava rinnovo per 48 mesi e il VPS KVM 2 da 24 mesi per 24 mesi. Poiché il rinnovo annuale su Hostinger non si ottiene moltiplicando la tariffa mensile di un altro ciclo, controlla sempre durata e importo nel tuo carrello.",
+        "Confronta il totale del primo periodo con il canone mensile e il ciclo di rinnovo per il tempo in cui intendi mantenere il progetto, oltre alle funzioni necessarie. Verifica nel tuo account l'importo e i metodi di pagamento del rinnovo prima della scadenza."
       ],
       "image": {
-        "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-it.webp",
-        "alt": "Grafico a barre con il prezzo al mese dei piani Hostinger nel primo periodo e nel rinnovo: Premium, Unlimited e Cloud Startup per l'hosting, KVM 1, 2, 4 e 8 per il VPS; in tutti il rinnovo costa di più",
-        "caption": "Ogni piano in due barre: il prezzo al mese nel primo periodo e nel rinnovo. Grafico di Em Casa com Cecília, sui prezzi della pagina di Hostinger.",
+        "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-it-v2.webp",
+        "alt": "Grafico a barre con il prezzo mensile dei piani Hostinger Italia in euro nel primo periodo e al rinnovo (Premium, Unlimited, Cloud Startup e VPS KVM 1-8), con invito a verificare nel carrello quanti mesi vengono addebitati per ciclo",
+        "caption": "Ogni piano in due barre: il prezzo mensile nel primo periodo e al rinnovo su Hostinger Italia (EUR), senza coupon. Grafico di Em Casa com Cecília.",
         "objectFit": "contain",
         "aspectRatio": 1
       },
       "comparisonTable": {
-        "caption": "Prezzi di Hostinger al 4 novembre, in dollari statunitensi, senza coupon.",
+        "caption": "Prezzi su Hostinger Italia (hostinger.com/it/hosting e /it/vps) al 29 novembre 2026, in euro prima delle tasse, senza coupon.",
         "headers": [
           "Piano",
           "Primo periodo (al mese)",
@@ -109,52 +109,52 @@
         "rows": [
           [
             "[Premium](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)",
-            "1,99 US$",
+            "1,99 €",
             "48 mesi",
-            "95,52 US$",
-            "10,99 US$"
+            "95,52 €",
+            "9,99 €"
           ],
           [
             "[Unlimited](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)",
-            "2,79 US$",
+            "2,79 €",
             "48 mesi",
-            "133,92 US$",
-            "16,99 US$"
+            "133,92 €",
+            "16,99 €"
           ],
           [
             "[Cloud Startup](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)",
-            "7,99 US$",
+            "7,99 €",
             "48 mesi",
-            "383,52 US$",
-            "25,99 US$"
+            "383,52 €",
+            "23,99 €"
           ],
           [
             "[VPS KVM 1](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-            "6,49 US$",
+            "5,49 €",
             "24 mesi",
-            "155,76 US$",
-            "11,99 US$"
+            "131,76 €",
+            "11,99 €"
           ],
           [
             "[VPS KVM 2](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-            "8,79 US$",
+            "7,79 €",
             "24 mesi",
-            "210,96 US$",
-            "14,99 US$"
+            "186,96 €",
+            "14,99 €"
           ],
           [
             "[VPS KVM 4](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-            "12,99 US$",
+            "10,99 €",
             "24 mesi",
-            "311,76 US$",
-            "28,99 US$"
+            "263,76 €",
+            "27,99 €"
           ],
           [
             "[VPS KVM 8](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-            "25,99 US$",
+            "21,99 €",
             "24 mesi",
-            "623,76 US$",
-            "49,99 US$"
+            "527,76 €",
+            "49,99 €"
           ]
         ]
       }
@@ -191,13 +191,13 @@
     {
       "heading": "Come spegnere il rinnovo automatico",
       "paragraphs": [
-        "Il rinnovo automatico si spegne servizio per servizio, e il piano resta attivo fino alla scadenza. Il percorso:"
+        "Il rinnovo automatico si disattiva servizio per servizio e il piano resta online fino alla scadenza. Il centro assistenza di Hostinger, in inglese, descrive questo percorso:"
       ],
       "bullets": [
-        "Nel pannello di Hostinger, apri il profilo ed entra in Fatturazione.",
-        "Apri Abbonamenti.",
-        "Trova il servizio e spegni l'interruttore accanto.",
-        "Leggi la pagina di avvisi che Hostinger apre per quel prodotto e conferma. Per riattivarlo, basta cliccare di nuovo sull'interruttore."
+        "Nel pannello di Hostinger, apri il profilo ed entra in Fatturazione (Billing).",
+        "Apri Abbonamenti (Subscriptions).",
+        "Trova il servizio e clicca su Gestisci (Manage).",
+        "In fondo ai dettagli dell'abbonamento, clicca su Annulla abbonamento (Cancel subscription), leggi gli avvisi e conferma."
       ],
       "postParagraphs": [
         "Spegnerlo non cambia lo stato del servizio: resta attivo fino alla scadenza e non viene addebitato di nuovo. Quello che è già stato addebitato non torna indietro per questa strada; il rimborso ha una regola propria, nel capitolo seguente. Nel piano mensile con fattura in sospeso, la fattura viene annullata e l'abbonamento scade a fine ciclo. Con fattura pagata in parte, con crediti applicati o con ciclo di un anno o più, può servire parlare con l'assistenza, tramite l'assistente IA di Hostinger.",
@@ -254,7 +254,7 @@
       "bullets": [
         "Qual è il codice sconto di Hostinger? Il codice sconto di Hostinger è SONAR20, con il 20% di sconto sul primo periodo di un nuovo acquisto idoneo: inserisci il codice nel campo «Have a coupon code?» del carrello e controlla la riga «Coupon applied» prima di pagare. Il rinnovo costa il prezzo di listino, senza sconto.",
         "Il coupon di Hostinger vale sul rinnovo? No: il SONAR20 dà il 20% su un acquisto nuovo, e il rinnovo costa il prezzo di listino. Il capitolo sul SONAR20 spiega dove entra il codice.",
-        "Come annullare il rinnovo automatico di Hostinger? In Fatturazione, Abbonamenti, spegni l'interruttore del servizio; resta attivo fino alla scadenza. Il passo per passo è nel capitolo su come spegnerlo.",
+        "Come annullare il rinnovo automatico di Hostinger? Come descrive la guida in inglese di Hostinger, apri Fatturazione, poi Abbonamenti, clicca su Gestisci accanto al servizio e scegli Annulla abbonamento; il piano resta attivo fino alla scadenza. I passaggi sono nel capitolo dedicato.",
         "Hostinger rimborsa il rinnovo? Sì, entro 30 giorni dall'addebito, per l'hosting e il VPS KVM idonei; il rinnovo del dominio non è rimborsabile. Le eccezioni sono nel capitolo sul rimborso.",
         "Quando Hostinger addebita il rinnovo automatico? Nel piano annuale, 14 giorni prima della scadenza; nel mensile, il giorno della scadenza. Il dominio ha un termine proprio, nel capitolo su quando Hostinger addebita.",
         "Cosa succede se il piano di Hostinger scade? I siti vanno offline, come avverte la scheda del piano. Per non arrivarci, rinnova prima della scadenza o lascia attivo il rinnovo automatico."

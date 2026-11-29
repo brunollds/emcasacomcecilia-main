@@ -87719,6 +87719,335 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-de.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-de.webp",
+      "staged": true,
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 62242,
+      "sha256": "adbc6ab006fbf49efbfd7a4525fc05fed92b0e607b8b6a069d035edb1e147375",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-godaddy-sonar20-barras-de.webp",
+      "storage_filename": "hostinger-ou-godaddy-sonar20-barras-de.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-oder-godaddy.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-oder-godaddy.json",
+          "line": 183,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-de.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 219259,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-de.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/adbc6ab006fbf49efbfd7a4525fc05fed92b0e607b8b6a069d035edb1e147375/hostinger-ou-godaddy-sonar20-barras-de.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/adbc6ab006fbf49efbfd7a4525fc05fed92b0e607b8b6a069d035edb1e147375/hostinger-ou-godaddy-sonar20-barras-de.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:21:15.415Z",
+      "verification_etag_or_digest": "adbc6ab006fbf49efbfd7a4525fc05fed92b0e607b8b6a069d035edb1e147375",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-es.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-es.webp",
+      "staged": true,
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 56722,
+      "sha256": "c62e04a480636c56991caabfc429dd4d3314d40453f41225b2dd81d2537d3f3a",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-godaddy-sonar20-barras-es.webp",
+      "storage_filename": "hostinger-ou-godaddy-sonar20-barras-es.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-o-godaddy.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-o-godaddy.json",
+          "line": 183,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-es.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 218284,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-es.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/c62e04a480636c56991caabfc429dd4d3314d40453f41225b2dd81d2537d3f3a/hostinger-ou-godaddy-sonar20-barras-es.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/c62e04a480636c56991caabfc429dd4d3314d40453f41225b2dd81d2537d3f3a/hostinger-ou-godaddy-sonar20-barras-es.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:21:15.416Z",
+      "verification_etag_or_digest": "c62e04a480636c56991caabfc429dd4d3314d40453f41225b2dd81d2537d3f3a",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-fr.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-fr.webp",
+      "staged": true,
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 60188,
+      "sha256": "2d6983ab3b9c3c735edcb54af14fc3843b2b42b896e696ffa2f0951fa5fa57d7",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-godaddy-sonar20-barras-fr.webp",
+      "storage_filename": "hostinger-ou-godaddy-sonar20-barras-fr.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-ou-godaddy-comparatif.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-ou-godaddy-comparatif.json",
+          "line": 183,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-fr.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 218609,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-fr.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/2d6983ab3b9c3c735edcb54af14fc3843b2b42b896e696ffa2f0951fa5fa57d7/hostinger-ou-godaddy-sonar20-barras-fr.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/2d6983ab3b9c3c735edcb54af14fc3843b2b42b896e696ffa2f0951fa5fa57d7/hostinger-ou-godaddy-sonar20-barras-fr.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:21:15.416Z",
+      "verification_etag_or_digest": "2d6983ab3b9c3c735edcb54af14fc3843b2b42b896e696ffa2f0951fa5fa57d7",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-it.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-it.webp",
+      "staged": true,
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 55700,
+      "sha256": "fffe2b878f916778cf1e64e91972b08e4ebbd299efa043342e8c5a25d2ad9582",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-godaddy-sonar20-barras-it.webp",
+      "storage_filename": "hostinger-ou-godaddy-sonar20-barras-it.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-o-godaddy-confronto.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-o-godaddy-confronto.json",
+          "line": 183,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-it.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 218934,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-it.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/fffe2b878f916778cf1e64e91972b08e4ebbd299efa043342e8c5a25d2ad9582/hostinger-ou-godaddy-sonar20-barras-it.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/fffe2b878f916778cf1e64e91972b08e4ebbd299efa043342e8c5a25d2ad9582/hostinger-ou-godaddy-sonar20-barras-it.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:21:15.416Z",
+      "verification_etag_or_digest": "fffe2b878f916778cf1e64e91972b08e4ebbd299efa043342e8c5a25d2ad9582",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-ja.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-ja.webp",
+      "staged": true,
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 57492,
+      "sha256": "c35d060283c621bb198a25a72618a6cc0fc7aafe9c74da94182c6fb3ef1d1551",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-godaddy-sonar20-barras-ja.webp",
+      "storage_filename": "hostinger-ou-godaddy-sonar20-barras-ja.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-or-godaddy-ja.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-or-godaddy-ja.json",
+          "line": 182,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-ja.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 219583,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-ja.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/c35d060283c621bb198a25a72618a6cc0fc7aafe9c74da94182c6fb3ef1d1551/hostinger-ou-godaddy-sonar20-barras-ja.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/c35d060283c621bb198a25a72618a6cc0fc7aafe9c74da94182c6fb3ef1d1551/hostinger-ou-godaddy-sonar20-barras-ja.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:21:15.416Z",
+      "verification_etag_or_digest": "c35d060283c621bb198a25a72618a6cc0fc7aafe9c74da94182c6fb3ef1d1551",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-ko.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-ko.webp",
+      "staged": true,
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 52116,
+      "sha256": "67b447e64f13425aa6f071da6d34f74dd64f52d84f594aa01d29c7db6e7b1f2c",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-godaddy-sonar20-barras-ko.webp",
+      "storage_filename": "hostinger-ou-godaddy-sonar20-barras-ko.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-or-godaddy-ko.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-or-godaddy-ko.json",
+          "line": 183,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-ko.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 219908,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-ko.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/67b447e64f13425aa6f071da6d34f74dd64f52d84f594aa01d29c7db6e7b1f2c/hostinger-ou-godaddy-sonar20-barras-ko.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/67b447e64f13425aa6f071da6d34f74dd64f52d84f594aa01d29c7db6e7b1f2c/hostinger-ou-godaddy-sonar20-barras-ko.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:21:15.416Z",
+      "verification_etag_or_digest": "67b447e64f13425aa6f071da6d34f74dd64f52d84f594aa01d29c7db6e7b1f2c",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-zh-hans.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-zh-hans.webp",
+      "staged": true,
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 59220,
+      "sha256": "e57c3a0d09a883c8516c41efabc2fb103ad2e4829ef523afc7ad63f06615352c",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-ou-godaddy-sonar20-barras-zh-hans.webp",
+      "storage_filename": "hostinger-ou-godaddy-sonar20-barras-zh-hans.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-or-godaddy-zh-hans.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-or-godaddy-zh-hans.json",
+          "line": 183,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-zh-hans.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 220233,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-zh-hans.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/e57c3a0d09a883c8516c41efabc2fb103ad2e4829ef523afc7ad63f06615352c/hostinger-ou-godaddy-sonar20-barras-zh-hans.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/e57c3a0d09a883c8516c41efabc2fb103ad2e4829ef523afc7ad63f06615352c/hostinger-ou-godaddy-sonar20-barras-zh-hans.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:21:15.416Z",
+      "verification_etag_or_digest": "e57c3a0d09a883c8516c41efabc2fb103ad2e4829ef523afc7ad63f06615352c",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/hostinger/hostinger-ou-hostgator-capa-v2.webp",
       "local_url": "/images/reviews/hostinger/hostinger-ou-hostgator-capa-v2.webp",
       "media_kind": "image",
@@ -91230,6 +91559,68 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-de-v2.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-de-v2.webp",
+      "staged": true,
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 57208,
+      "sha256": "5e16153310ae8d95195f2008ddca1a8b251cdd00fa3d4fb0e7a70f9b52445060",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-renovacao-cupom-sonar20-barras-de-v2.webp",
+      "storage_filename": "hostinger-renovacao-cupom-sonar20-barras-de-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-black-friday-angebote.json",
+        "content/reviews/hostinger-verlaengerung-code-sonar20.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-black-friday-angebote.json",
+          "line": 205,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-de-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/hostinger-verlaengerung-code-sonar20.json",
+          "line": 94,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-de-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 119063,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-de-v2.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 210849,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-de-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/5e16153310ae8d95195f2008ddca1a8b251cdd00fa3d4fb0e7a70f9b52445060/hostinger-renovacao-cupom-sonar20-barras-de-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/5e16153310ae8d95195f2008ddca1a8b251cdd00fa3d4fb0e7a70f9b52445060/hostinger-renovacao-cupom-sonar20-barras-de-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:21:15.416Z",
+      "verification_etag_or_digest": "5e16153310ae8d95195f2008ddca1a8b251cdd00fa3d4fb0e7a70f9b52445060",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-de.webp",
       "local_url": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-de.webp",
       "media_kind": "image",
@@ -91311,6 +91702,128 @@
       "uploaded_at": null,
       "verified_at": "2026-11-05T01:52:39.587Z",
       "verification_etag_or_digest": "a9c4e5fef9cadfd678ce968ef4afbdb18d5bfcabd0830b49485e6dd4f068b88b",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+      "staged": true,
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 54072,
+      "sha256": "c0dd912029f3a2488e096d576f3c61f8855818b5f259ece2a7c877a9f9767974",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+      "storage_filename": "hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-black-friday-ar.json",
+        "content/reviews/hostinger-black-friday.json",
+        "content/reviews/hostinger-or-godaddy-ar.json",
+        "content/reviews/hostinger-or-godaddy.json",
+        "content/reviews/hostinger-renewal-price-coupon-sonar20.json",
+        "content/reviews/hostinger-renewal-sonar20-ar.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-black-friday-ar.json",
+          "line": 205,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/hostinger-black-friday.json",
+          "line": 205,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/hostinger-or-godaddy-ar.json",
+          "line": 183,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/hostinger-or-godaddy.json",
+          "line": 183,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/hostinger-renewal-price-coupon-sonar20.json",
+          "line": 155,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/hostinger-renewal-sonar20-ar.json",
+          "line": 155,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 118035,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 210111,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 217959,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 316496,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 318259,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 319461,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/c0dd912029f3a2488e096d576f3c61f8855818b5f259ece2a7c877a9f9767974/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/c0dd912029f3a2488e096d576f3c61f8855818b5f259ece2a7c877a9f9767974/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:21:15.416Z",
+      "verification_etag_or_digest": "c0dd912029f3a2488e096d576f3c61f8855818b5f259ece2a7c877a9f9767974",
       "verification_status": "verified"
     },
     {
@@ -91443,6 +91956,68 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-es-v2.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-es-v2.webp",
+      "staged": true,
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 53512,
+      "sha256": "b099613fe8b65411800dd33cb274a38a87b869d07fb8628fc53004ccf5a6e744",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-renovacao-cupom-sonar20-barras-es-v2.webp",
+      "storage_filename": "hostinger-renovacao-cupom-sonar20-barras-es-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/black-friday-hostinger-ofertas.json",
+        "content/reviews/hostinger-renovacion-cupon-sonar20.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/black-friday-hostinger-ofertas.json",
+          "line": 215,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-es-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/hostinger-renovacion-cupon-sonar20.json",
+          "line": 162,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-es-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 118384,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-es-v2.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 210382,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-es-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/b099613fe8b65411800dd33cb274a38a87b869d07fb8628fc53004ccf5a6e744/hostinger-renovacao-cupom-sonar20-barras-es-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/b099613fe8b65411800dd33cb274a38a87b869d07fb8628fc53004ccf5a6e744/hostinger-renovacao-cupom-sonar20-barras-es-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:21:15.416Z",
+      "verification_etag_or_digest": "b099613fe8b65411800dd33cb274a38a87b869d07fb8628fc53004ccf5a6e744",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-es.webp",
       "local_url": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-es.webp",
       "media_kind": "image",
@@ -91524,6 +92099,68 @@
       "uploaded_at": null,
       "verified_at": "2026-11-05T01:52:39.588Z",
       "verification_etag_or_digest": "081e391ba4a6af4b9c3b88ba53f138c68766a374ffb531c404c494b7060149ae",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-fr-v2.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-fr-v2.webp",
+      "staged": true,
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 54578,
+      "sha256": "78372e7ba2efe09fc2b2a4fc1e30c90d3499a2de8ea36e84bbd766bf0eea2e8d",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-renovacao-cupom-sonar20-barras-fr-v2.webp",
+      "storage_filename": "hostinger-renovacao-cupom-sonar20-barras-fr-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/black-friday-hostinger-offres.json",
+        "content/reviews/hostinger-renouvellement-code-sonar20.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/black-friday-hostinger-offres.json",
+          "line": 204,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-fr-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/hostinger-renouvellement-code-sonar20.json",
+          "line": 155,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-fr-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 118723,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-fr-v2.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 210646,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-fr-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/78372e7ba2efe09fc2b2a4fc1e30c90d3499a2de8ea36e84bbd766bf0eea2e8d/hostinger-renovacao-cupom-sonar20-barras-fr-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/78372e7ba2efe09fc2b2a4fc1e30c90d3499a2de8ea36e84bbd766bf0eea2e8d/hostinger-renovacao-cupom-sonar20-barras-fr-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:21:15.416Z",
+      "verification_etag_or_digest": "78372e7ba2efe09fc2b2a4fc1e30c90d3499a2de8ea36e84bbd766bf0eea2e8d",
       "verification_status": "verified"
     },
     {
@@ -91611,6 +92248,68 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-it-v2.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-it-v2.webp",
+      "staged": true,
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 50304,
+      "sha256": "4208ce428c13fb70646c9a7fd4ad92fb692f4c29f7bbc8c97a93fe785d087094",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-renovacao-cupom-sonar20-barras-it-v2.webp",
+      "storage_filename": "hostinger-renovacao-cupom-sonar20-barras-it-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/black-friday-hostinger-offerte.json",
+        "content/reviews/hostinger-rinnovo-codice-sonar20.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/black-friday-hostinger-offerte.json",
+          "line": 205,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-it-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/hostinger-rinnovo-codice-sonar20.json",
+          "line": 94,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-it-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 119402,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-it-v2.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 211113,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-it-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/4208ce428c13fb70646c9a7fd4ad92fb692f4c29f7bbc8c97a93fe785d087094/hostinger-renovacao-cupom-sonar20-barras-it-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/4208ce428c13fb70646c9a7fd4ad92fb692f4c29f7bbc8c97a93fe785d087094/hostinger-renovacao-cupom-sonar20-barras-it-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:21:15.416Z",
+      "verification_etag_or_digest": "4208ce428c13fb70646c9a7fd4ad92fb692f4c29f7bbc8c97a93fe785d087094",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-it.webp",
       "local_url": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-it.webp",
       "media_kind": "image",
@@ -91692,6 +92391,68 @@
       "uploaded_at": null,
       "verified_at": "2026-11-05T01:52:39.588Z",
       "verification_etag_or_digest": "4efc90d22594ed352fbd2331e021e0d5bea555d57c997f23a5cf788d22d0e2eb",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ja-v2.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ja-v2.webp",
+      "staged": true,
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 53518,
+      "sha256": "e9d58f04d104fed77da50356ef01c9c6c541a325b432c4e6b544b5b7795c23ed",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-renovacao-cupom-sonar20-barras-ja-v2.webp",
+      "storage_filename": "hostinger-renovacao-cupom-sonar20-barras-ja-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-black-friday-ja.json",
+        "content/reviews/hostinger-renewal-sonar20-ja.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-black-friday-ja.json",
+          "line": 205,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ja-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/hostinger-renewal-sonar20-ja.json",
+          "line": 94,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ja-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 120078,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ja-v2.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 211641,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ja-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/e9d58f04d104fed77da50356ef01c9c6c541a325b432c4e6b544b5b7795c23ed/hostinger-renovacao-cupom-sonar20-barras-ja-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/e9d58f04d104fed77da50356ef01c9c6c541a325b432c4e6b544b5b7795c23ed/hostinger-renovacao-cupom-sonar20-barras-ja-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:21:15.416Z",
+      "verification_etag_or_digest": "e9d58f04d104fed77da50356ef01c9c6c541a325b432c4e6b544b5b7795c23ed",
       "verification_status": "verified"
     },
     {
@@ -91779,6 +92540,68 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ko-v2.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ko-v2.webp",
+      "staged": true,
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 50794,
+      "sha256": "523eb050d7d6e10b1579d42ef3858d58e236c553e9fc1ad5c568313483719a8e",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-renovacao-cupom-sonar20-barras-ko-v2.webp",
+      "storage_filename": "hostinger-renovacao-cupom-sonar20-barras-ko-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-black-friday-ko.json",
+        "content/reviews/hostinger-renewal-sonar20-ko.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-black-friday-ko.json",
+          "line": 204,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ko-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/hostinger-renewal-sonar20-ko.json",
+          "line": 155,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ko-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 119740,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ko-v2.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 211438,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ko-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/523eb050d7d6e10b1579d42ef3858d58e236c553e9fc1ad5c568313483719a8e/hostinger-renovacao-cupom-sonar20-barras-ko-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/523eb050d7d6e10b1579d42ef3858d58e236c553e9fc1ad5c568313483719a8e/hostinger-renovacao-cupom-sonar20-barras-ko-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:21:15.416Z",
+      "verification_etag_or_digest": "523eb050d7d6e10b1579d42ef3858d58e236c553e9fc1ad5c568313483719a8e",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ko.webp",
       "local_url": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ko.webp",
       "media_kind": "image",
@@ -91860,6 +92683,83 @@
       "uploaded_at": null,
       "verified_at": "2026-11-05T01:52:39.588Z",
       "verification_etag_or_digest": "8f0694922ddfa4e1d8e84609bcff4aea3ccc6d1d6c4dc9f048ebae06818545c6",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-pt-v2.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-pt-v2.webp",
+      "staged": true,
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 61452,
+      "sha256": "5be747ca9981cc14999ecc0e6b65df3531a341f66d7536fbd040f3160f7376af",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-renovacao-cupom-sonar20-barras-pt-v2.webp",
+      "storage_filename": "hostinger-renovacao-cupom-sonar20-barras-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/black-friday-hostinger.json",
+        "content/reviews/hostinger-ou-godaddy.json",
+        "content/reviews/hostinger-renovacao-cupom-sonar20.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/black-friday-hostinger.json",
+          "line": 221,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-pt-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/hostinger-ou-godaddy.json",
+          "line": 229,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-pt-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/hostinger-renovacao-cupom-sonar20.json",
+          "line": 161,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-pt-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 117690,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-pt-v2.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 209847,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-pt-v2.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 217674,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-pt-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/5be747ca9981cc14999ecc0e6b65df3531a341f66d7536fbd040f3160f7376af/hostinger-renovacao-cupom-sonar20-barras-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/5be747ca9981cc14999ecc0e6b65df3531a341f66d7536fbd040f3160f7376af/hostinger-renovacao-cupom-sonar20-barras-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:21:15.416Z",
+      "verification_etag_or_digest": "5be747ca9981cc14999ecc0e6b65df3531a341f66d7536fbd040f3160f7376af",
       "verification_status": "verified"
     },
     {
@@ -91947,6 +92847,68 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hans-v2.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hans-v2.webp",
+      "staged": true,
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 56462,
+      "sha256": "259dd867bbdda958e49b8ceeb24c205028106165717690bab7f1d876a6295eb5",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-renovacao-cupom-sonar20-barras-zh-hans-v2.webp",
+      "storage_filename": "hostinger-renovacao-cupom-sonar20-barras-zh-hans-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-black-friday-zh-hans.json",
+        "content/reviews/hostinger-renewal-sonar20-zh-hans.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-black-friday-zh-hans.json",
+          "line": 205,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hans-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/hostinger-renewal-sonar20-zh-hans.json",
+          "line": 155,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hans-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 120755,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hans-v2.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 212230,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hans-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/259dd867bbdda958e49b8ceeb24c205028106165717690bab7f1d876a6295eb5/hostinger-renovacao-cupom-sonar20-barras-zh-hans-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/259dd867bbdda958e49b8ceeb24c205028106165717690bab7f1d876a6295eb5/hostinger-renovacao-cupom-sonar20-barras-zh-hans-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:21:15.416Z",
+      "verification_etag_or_digest": "259dd867bbdda958e49b8ceeb24c205028106165717690bab7f1d876a6295eb5",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hans.webp",
       "local_url": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hans.webp",
       "media_kind": "image",
@@ -92028,6 +92990,83 @@
       "uploaded_at": null,
       "verified_at": "2026-11-05T01:52:39.588Z",
       "verification_etag_or_digest": "1489b6312d20ab4dc02926f03d31beefd6b08f37126266bba841fb3e6e7779b9",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hant-v2.webp",
+      "local_url": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hant-v2.webp",
+      "staged": true,
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 56992,
+      "sha256": "a9fd03c8947820ebd7117f1f86579b9393d779978424dc20dd09c393f95e24bb",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hostinger-renovacao-cupom-sonar20-barras-zh-hant-v2.webp",
+      "storage_filename": "hostinger-renovacao-cupom-sonar20-barras-zh-hant-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hostinger-black-friday-zh-hant.json",
+        "content/reviews/hostinger-or-godaddy-zh-hant.json",
+        "content/reviews/hostinger-renewal-sonar20-zh-hant.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hostinger-black-friday-zh-hant.json",
+          "line": 205,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hant-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/hostinger-or-godaddy-zh-hant.json",
+          "line": 183,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hant-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/hostinger-renewal-sonar20-zh-hant.json",
+          "line": 155,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hant-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 120417,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hant-v2.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 211966,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hant-v2.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 220558,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hant-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/a9fd03c8947820ebd7117f1f86579b9393d779978424dc20dd09c393f95e24bb/hostinger-renovacao-cupom-sonar20-barras-zh-hant-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/a9fd03c8947820ebd7117f1f86579b9393d779978424dc20dd09c393f95e24bb/hostinger-renovacao-cupom-sonar20-barras-zh-hant-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T05:21:15.416Z",
+      "verification_etag_or_digest": "a9fd03c8947820ebd7117f1f86579b9393d779978424dc20dd09c393f95e24bb",
       "verification_status": "verified"
     },
     {

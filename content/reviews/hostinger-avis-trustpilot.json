@@ -34,7 +34,7 @@
   "metaDescription": "Hostinger sur Trustpilot (novembre 2026) : TrustScore 4,6 pour 74 384 avis, 99 % des avis négatifs traités, facturation et renouvellement parmi les plaintes principales. Voyez comment désactiver le renouvellement.",
   "publishedAt": "19 octobre 2026",
   "publishedAtISO": "2026-10-19",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -201,17 +201,17 @@
     {
       "heading": "Comment désactiver le renouvellement automatique",
       "paragraphs": [
-        "Selon le centre d’aide de Hostinger, le chemin est le suivant :"
+        "Le centre d’aide de Hostinger, en anglais, décrit le parcours suivant :"
       ],
       "bullets": [
         "Dans hPanel, ouvrez votre profil, puis la section Facturation (Billing).",
         "Choisissez Abonnements (Subscriptions).",
-        "Repérez le service à modifier.",
-        "Cliquez sur le bouton à bascule à côté du service : une page présente les risques et avertissements pour ce type de produit.",
-        "Lisez les informations, puis confirmez votre choix."
+        "Repérez le service concerné et cliquez sur Gérer (Manage).",
+        "En bas des détails de l’abonnement, cliquez sur Annuler l’abonnement (Cancel subscription).",
+        "Lisez les avertissements affichés pour ce produit, puis confirmez."
       ],
       "postParagraphs": [
-        "Option désactivée, le produit reste actif jusqu’à la date d’échéance. Pour la réactiver, cliquez de nouveau sur le même bouton à bascule. Désactiver l’option ne rembourse pas les paiements déjà traités. Les noms des menus peuvent changer ; si c’est le cas, cherchez l’option de renouvellement automatique dans la section de facturation."
+        "Une fois le renouvellement automatique annulé, le produit reste actif jusqu’à la date d’échéance sans nouveau prélèvement. Cette démarche ne rembourse pas les paiements déjà traités. Les intitulés pouvant évoluer, cherchez la gestion des abonnements dans la section de facturation."
       ]
     },
     {
@@ -252,7 +252,7 @@
         "Les avis Hostinger sur Trustpilot sont-ils fiables ? Le profil est revendiqué et géré par l’entreprise, qui invite ses clients à noter. Dans notre échantillon, 78 des 100 avis à cinq étoiles les plus récents étaient invités, et 92 des 100 avis à une étoile les plus récents étaient spontanés. Trustpilot dit qu’il ne vérifie pas les avis un par un.",
         "De quoi se plaignent les clients de Hostinger sur Trustpilot ? Parmi les 86 plaintes des 100 avis à une étoile les plus récents, les principaux thèmes étaient le support par IA et l’impossibilité de joindre une personne (environ 45), la facturation et le renouvellement (environ 38) et les domaines (environ 27).",
         "Hostinger répond-il aux avis négatifs ? Oui. La page indique que l’entreprise répond à 99 % des avis négatifs, en moyenne en moins d’1 jour, et qu’elle peut utiliser l’IA dans ses réponses. Dans notre échantillon, 80 des 86 plaintes avaient une réponse.",
-        "Comment désactiver le renouvellement automatique de Hostinger ? Dans hPanel, ouvrez votre profil, puis Facturation et Abonnements, repérez le service et cliquez sur le bouton à bascule à côté. Lisez les avertissements et confirmez. Le produit reste actif jusqu’à l’échéance.",
+        "Comment désactiver le renouvellement automatique de Hostinger ? Comme le décrit l’aide en anglais de Hostinger, ouvrez votre profil dans hPanel, puis Facturation et Abonnements, cliquez sur Gérer à côté du service et choisissez Annuler l’abonnement. Le produit reste actif jusqu’à l’échéance.",
         "Le SONAR20 vaut-il pour qui est déjà client de Hostinger ? Oui, sur un nouvel achat : qui a déjà un compte et souscrit un forfait ou un produit nouveau obtient aussi les 20 %, sauf sur l’enregistrement d’un domaine. Le renouvellement du forfait que vous avez déjà est facturé au prix catalogue, sans réduction."
       ]
     }
@@ -282,7 +282,7 @@
   "decision": {
     "takeIf": [
       "vous utilisez Trustpilot seulement comme point de départ et lisez les réponses et les plaintes les plus citées du profil avant d’acheter",
-      "vous gardez le renouvellement automatique sous contrôle, avec la date d’échéance notée et le bouton Abonnements à portée de main"
+      "vous gardez le renouvellement automatique sous contrôle, avec la date d’échéance notée et le menu Abonnements à portée de main"
     ],
     "skipIf": [
       "vous voulez décider sur la seule note, sans regarder le type de plainte ni la façon dont la note est construite",

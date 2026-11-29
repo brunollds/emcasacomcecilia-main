@@ -34,7 +34,7 @@
   "metaDescription": "Hostinger 블랙프라이데이: SONAR20은 대상 플랜에 20% 추가 할인. 첫 합계와 갱신 가격을 비교하고, 월 결제는 적용 여부를 확인하세요.",
   "publishedAt": "2026년 10월 19일",
   "publishedAtISO": "2026-10-19",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -46,14 +46,14 @@
     {
       "heading": "빠른 답",
       "paragraphs": [
-        "[Hostinger](/ko/coupons/hostinger) 블랙프라이데이는 2026년 12월 14일까지 이어집니다. 캠페인 가격은 자동으로 적용되고, **SONAR20**은 새로 계약하는 대상 플랜에 20%를 더 빼 줍니다. 48개월 Cloud Startup의 합계는 US$ 383.52에서 US$ 306.82로 내려갔습니다. 1개월 플랜은 코드가 들어가는지가 플랜마다 달라서, 결제 전에 장바구니의 \"Coupon applied\" 줄을 확인해야 합니다. 기간을 고르기 전에 첫 합계와 갱신 가격을 비교하세요."
+        "[Hostinger](/ko/coupons/hostinger) 블랙프라이데이는 2026년 12월 14일까지 이어집니다. 프로모션 가격은 자동 반영되며 **SONAR20** 코드를 입력하면 대상 신규 플랜에서 20%가 추가 할인됩니다(한국 사이트 48개월 Premium 기준 ₩133,392에서 ₩106,714로 인하). 1개월 플랜은 상품별로 적용 여부가 다르므로 결제 전 장바구니의 쿠폰 적용 문구를 꼭 확인하세요."
       ]
     },
     {
       "heading": "Hostinger 블랙프라이데이는 이미 시작되었나요?",
       "paragraphs": [
-        "이미 시작되었습니다. Hostinger 공식 FAQ에는 “Hostinger 블랙프라이데이 세일은 2026년 10월 19일부터 12월 14일까지 진행됩니다.”라고 나와 있습니다. 영어 글로벌 페이지도 같은 날짜를 알려 줍니다.",
-        "2026년 11월 23일 기준 글로벌 영어 페이지의 배너에는 웹 호스팅 최대 85%, VPS 최대 67% 할인이라고 나와 있습니다. 각 플랜의 정가를 기준으로 계산한 배너 수치이므로, 실제로 내는 금액은 아래 표들에서 플랜별로 확인하세요."
+        "이미 시작되었습니다. 공식 FAQ는 Hostinger 블랙프라이데이 세일이 2026년 10월 19일부터 12월 14일까지 진행된다고 안내하며, 2026년 11월 29일 기준으로도 사이버 먼데이 전용 별도 요금표 없이 동일한 캠페인이 12월 14일까지 계속됩니다.",
+        "11월 29일 한국 사이트(hostinger.com/kr) 배너는 최대 85% 할인과 2배 Hostinger 크레딧 보너스를 안내하고 있습니다. 배너 수치는 정가 대비 기준이므로 실제 결제 금액은 아래 표에서 플랜별로 확인하세요."
       ]
     },
     {
@@ -62,7 +62,7 @@
         "Hostinger는 기간 전체를 한 번에 청구하고 그 금액을 월 단위로 나눠 보여 줍니다. 계약할 때 실제로 나가는 돈은 합계이고, 월 환산 금액은 플랜을 비교하는 용도일 뿐입니다."
       ],
       "comparisonTable": {
-        "caption": "Hostinger 글로벌 영어 사이트, 달러 기준, 11월 중순에 읽었으며 48개월 플랜입니다. Cloud Startup은 장바구니에서 확인했고, 나머지는 SONAR20 적용 합계가 합계에 20%를 적용한 같은 계산입니다.",
+        "caption": "Hostinger 한국 사이트(hostinger.com/kr/web-hosting), 원화(세금 별도), 2026년 11월 29일 확인 48개월 플랜 기준. Premium을 장바구니에서 직접 확인했으며 나머지도 동일한 20% 계산입니다.",
         "headers": [
           "플랜",
           "SONAR20 없는 합계",
@@ -72,29 +72,27 @@
         "rows": [
           [
             "[Premium](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48개월",
-            "US$ 95.52",
-            "US$ 76.42",
-            "US$ 1.59"
+            "₩133,392",
+            "₩106,714",
+            "₩2,223"
           ],
           [
             "[Unlimited](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48개월",
-            "US$ 133.92",
-            "US$ 107.14",
-            "US$ 2.23"
+            "₩186,672",
+            "₩149,338",
+            "₩3,111"
           ],
           [
             "[Cloud Startup](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48개월",
-            "US$ 383.52",
-            "US$ 306.82",
-            "US$ 6.39"
+            "₩594,192",
+            "₩475,354",
+            "₩9,903"
           ]
         ]
       },
       "postParagraphs": [
-        "가격은 2026년 11월 16일 hostinger.com 글로벌 영어 사이트에서 읽은 것이며 미국 달러 기준입니다. 장바구니는 청구지 주소를 입력하기 전에는 예상 세금을 0%로 표시했으므로, 주소를 넣은 뒤 현지 세금이 붙을 수 있습니다. 다른 통화로 환산한 금액은 추정일 뿐입니다.",
-        "Single 요금제(사이트 1개, 10GB)는 일부 지역 페이지에서 판매되지만, 2026년 11월 16일 기준 글로벌 영어 페이지에는 보이지 않았습니다. 그래서 표에는 Single을 넣지 않았습니다.",
-        "SONAR20 적용 합계는 기간 합계에서 20%를 뺀 값을 센트 단위로 반올림한 것입니다. 반올림된 월 가격으로 계산하면 몇 센트 차이가 나서 청구 금액과 맞지 않습니다.",
-        "로그인 없이 장바구니에서 48개월 Cloud Startup을 확인했습니다. 합계가 US$ 383.52에서 US$ 306.82가 되었고, \"Coupon savings applied: US$ 76.70\" 줄이 나타났습니다. 나머지 플랜은 페이지에 나온 합계에 같은 20%를 적용한 계산입니다. 장바구니는 결제 전에 할인을 보여 주니 직접 확인하세요."
+        "표의 가격은 2026년 11월 29일 Hostinger 한국 사이트에서 읽은 원화 금액입니다(청구지 입력 전 세금 ₩0 표시). 로그인 없이 장바구니에 SONAR20을 입력하자 48개월 Premium 합계가 ₩133,392에서 ₩106,714(-₩26,678, '쿠폰 적용됨: SONAR20')로 내려갔습니다(글로벌 달러 사이트에서는 US$ 95.52 → US$ 76.42).",
+        "Single 요금제(사이트 1개, 10GB)는 한국 사이트 목록에는 표시되지 않습니다. 결제 전에 본인 장바구니에서 할인 적용 금액을 확인하세요."
       ],
       "links": [
         {
@@ -110,7 +108,7 @@
         "VPS에서 우리가 읽은 캠페인 기간은 24개월이며, 이것도 한 번에 청구됩니다."
       ],
       "comparisonTable": {
-        "caption": "Hostinger 글로벌 영어 사이트, 달러 기준, 11월 중순에 읽었으며 24개월 플랜입니다. 모든 플랜에서 SONAR20 적용 합계는 페이지 합계에 20%를 적용한 계산입니다.",
+        "caption": "Hostinger 한국 사이트(hostinger.com/kr/vps-hosting), 원화(세금 별도), 2026년 11월 29일 확인 24개월 플랜 기준.",
         "headers": [
           "플랜",
           "SONAR20 없는 합계",
@@ -120,32 +118,32 @@
         "rows": [
           [
             "[VPS KVM 1](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24개월",
-            "US$ 155.76",
-            "US$ 124.61",
-            "US$ 5.19"
+            "₩241,416",
+            "₩193,133",
+            "₩8,047"
           ],
           [
             "[VPS KVM 2](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24개월",
-            "US$ 210.96",
-            "US$ 168.77",
-            "US$ 7.03"
+            "₩326,856",
+            "₩261,485",
+            "₩10,895"
           ],
           [
             "[VPS KVM 4](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24개월",
-            "US$ 311.76",
-            "US$ 249.41",
-            "US$ 10.39"
+            "₩482,856",
+            "₩386,285",
+            "₩16,095"
           ],
           [
             "[VPS KVM 8](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24개월",
-            "US$ 623.76",
-            "US$ 499.01",
-            "US$ 20.79"
+            "₩966,216",
+            "₩772,973",
+            "₩32,207"
           ]
         ]
       },
       "postParagraphs": [
-        "**짧은 기간.** 기간이 짧을수록 월 가격이 비싸고 갱신도 비쌉니다. 월 가격과 갱신 가격은 아래 갱신 표에서 비교하세요. 12, 24, 48개월에는 20%가 적용됩니다. 1개월 플랜은 코드가 들어가는지가 플랜마다 달라서, 결제 전에 장바구니의 \"Coupon applied\" 줄을 확인해야 합니다."
+        "**짧은 주기와 1개월 플랜 확인.** 12·24·48개월에는 20% 할인이 들어가며, 1개월 주기는 플랜에 따라 다릅니다(11월 29일 글로벌 장바구니 테스트에서 VPS KVM 2는 24개월 US$ 210.96→US$ 168.77뿐 아니라 1개월에서도 US$ 13.99→US$ 11.19로 20%가 적용된 반면, 기본 웹 호스팅 1개월 상품은 코드가 거절될 수 있습니다). 결제 전 장바구니에서 쿠폰 적용 줄을 확인하세요."
       ]
     },
     {
@@ -154,7 +152,7 @@
         "갱신에는 캠페인 할인도 코드 할인도 없습니다. 고르기 전에 두 열을 비교하세요. 지금 내는 금액과 계속 쓰려면 내야 할 금액의 차이입니다."
       ],
       "comparisonTable": {
-        "caption": "11월 중순 Hostinger 글로벌 사이트에 표시된 월 가격입니다. 코드 없는 캠페인 가격과 갱신 가격입니다.",
+        "caption": "2026년 11월 29일 Hostinger 한국 사이트에 표시된 월 요금(코드 없는 프로모션 월 요금과 갱신 월 요금).",
         "headers": [
           "플랜",
           "코드 없는 캠페인 월 환산",
@@ -163,49 +161,49 @@
         "rows": [
           [
             "[Premium](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48개월",
-            "US$ 1.99",
-            "US$ 10.99"
+            "₩2,779",
+            "₩15,319"
           ],
           [
             "[Unlimited](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48개월",
-            "US$ 2.79",
-            "US$ 16.99"
+            "₩3,889",
+            "₩23,679"
           ],
           [
             "[Cloud Startup](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48개월",
-            "US$ 7.99",
-            "US$ 25.99"
+            "₩12,379",
+            "₩40,259"
           ],
           [
             "[VPS KVM 1](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24개월",
-            "US$ 6.49",
-            "US$ 11.99"
+            "₩10,059",
+            "₩18,579"
           ],
           [
             "[VPS KVM 2](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24개월",
-            "US$ 8.79",
-            "US$ 14.99"
+            "₩13,619",
+            "₩23,219"
           ],
           [
             "[VPS KVM 4](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24개월",
-            "US$ 12.99",
-            "US$ 28.99"
+            "₩20,119",
+            "₩44,909"
           ],
           [
             "[VPS KVM 8](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24개월",
-            "US$ 25.99",
-            "US$ 49.99"
+            "₩40,259",
+            "₩77,429"
           ]
         ]
       },
       "postParagraphs": [
-        "**갱신.** SONAR20의 20%는 새로 계약하는 대상 플랜에 적용되고, 이미 고객이어도 새 플랜을 계약하면 받습니다. 이미 쓰고 있는 플랜의 갱신과 도메인 단독 등록에는 할인이 없습니다. 예를 들어 24개월 KVM 1은 같은 기간으로 월 US$ 11.99에 갱신됩니다. 다른 플랜의 갱신 주기는 읽지 않았습니다. 갱신 계산은 [Hostinger 갱신과 SONAR20](/ko/reviews/hostinger-renewal-sonar20-ko)에 있습니다.",
+        "**갱신.** SONAR20의 20% 할인은 신규 대상 플랜에만 적용되며(기존 고객의 신규 플랜 추가 포함), 기존 플랜 갱신과 도메인 단독 등록에는 적용되지 않습니다. 11월 29일 한국 장바구니에서 48개월 Premium은 '48개월 후 ₩15,319/월에서 12개월 동안 갱신'으로 표시된 반면, 48개월 Unlimited는 48개월, 24개월 VPS KVM 2는 24개월 주기로 갱신되었습니다. 자세한 내용은 [Hostinger 갱신과 SONAR20](/ko/reviews/hostinger-renewal-sonar20-ko)에서 확인하세요.",
         "코드를 붙여 넣는 위치는 [Hostinger 쿠폰 SONAR20](/ko/reviews/hostinger-referral-code-ko)에 단계별로 나와 있습니다."
       ],
       "image": {
-        "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ko.webp",
-        "alt": "호스팅어 플랜의 월 가격을 첫 기간과 갱신으로 비교한 막대그래프: 호스팅은 Premium, Unlimited, Cloud Startup, VPS는 KVM 1, 2, 4, 8이며 모든 플랜에서 갱신이 더 비쌉니다",
-        "caption": "플랜마다 막대 두 개: 첫 기간과 갱신의 월 가격. 호스팅어 페이지의 가격을 바탕으로 Em Casa com Cecília가 만든 표입니다.",
+        "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ko-v2.webp",
+        "alt": "Hostinger 한국 사이트 플랜의 월 요금(원화)을 첫 기간과 갱신 시점으로 비교한 막대그래프(Premium, Unlimited, Cloud Startup, VPS KVM 1~8). 주기당 청구 개월 수는 장바구니에서 확인하도록 안내",
+        "caption": "플랜별 막대 두 개: Hostinger 한국 사이트(원화, 쿠폰 미적용)의 첫 기간 및 갱신 월 요금. Em Casa com Cecília 제작.",
         "objectFit": "contain",
         "aspectRatio": 1
       }
@@ -263,7 +261,7 @@
         "기다릴 수 있다 해도, 캠페인은 12월 중순까지 이어지지만 그때까지 가격이 보장되지는 않습니다. SONAR20의 20%는 캠페인 가격에서 빠지므로, 캠페인이 바뀌면 합계도 함께 바뀝니다.",
         "이미 고객이라면 계정에서 업그레이드 혜택을 확인하세요. FAQ에 따르면 기존 고객에게는 별도 혜택이 제공될 수 있습니다. SONAR20은 새 플랜에도 적용됩니다."
       ],
-      "emphasis": "표의 숫자로 보면, 사이트를 48개월 유지할 사람에게 맞는 선택은 SONAR20 적용 합계가 가장 낮으면서 프로젝트에 필요한 기능이 이미 들어 있는 플랜입니다. 갱신은 월 US$ 10.99에서 US$ 25.99로, 할인 없이 청구되기 때문입니다."
+      "emphasis": "표의 숫자로 보면, 사이트를 48개월 유지할 사람에게 맞는 선택은 SONAR20 적용 합계가 가장 낮으면서 프로젝트에 필요한 기능이 이미 들어 있는 플랜입니다. 갱신은 월 ₩15,319에서 ₩40,259로 할인 없이 청구되기 때문입니다."
     },
     {
       "heading": "결제 전에 확인하는 방법",

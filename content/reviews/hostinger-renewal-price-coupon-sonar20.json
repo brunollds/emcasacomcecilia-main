@@ -34,7 +34,7 @@
   "metaDescription": "The SONAR20 code gives 20% off a new Hostinger plan; renewal is charged at the list price. See what each plan costs to renew, plus the refund rules.",
   "publishedAt": "November 5, 2026",
   "publishedAtISO": "2026-11-05",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -84,10 +84,10 @@
     {
       "heading": "What each plan costs to renew",
       "paragraphs": [
-        "The entry price holds only for the first period; after that, the renewal price is the bill that stays. The low sticker price covers the term you buy, 48 months on hosting and 24 on VPS. When it ends, Hostinger renews for the same term at the price in the last column."
+        "The entry price holds only for the first period; after that, the renewal rate is the bill that stays. The low sticker price covers the term you buy, 48 months on hosting and 24 on VPS. While the plan card on the landing page speaks of renewing \"for the same term\", the cart displays the actual billing cycle for each plan — and when the two diverge, what the cart shows governs."
       ],
       "comparisonTable": {
-        "caption": "Hostinger prices on November 4, in US dollars, without a coupon.",
+        "caption": "Hostinger global prices on November 29, 2026, in US dollars, without a coupon.",
         "headers": [
           "Plan",
           "First period (per month)",
@@ -148,13 +148,13 @@
         ]
       },
       "postParagraphs": [
-        "Our math: from the table prices, renewing Premium for another 48 months costs US$ 527.52 (48 × 10.99), more than five times the US$ 95.52 of the first period.",
-        "Compare the total cost of the first term with renewal for the term you expect to keep, alongside the features you need. The table shows how much the ongoing budget can change; check the renewal amount and payment options in your account before deciding."
+        "In our November 29, 2026 cart check, the 48-month Premium plan showed the line \"Renews after 48 months at $10.99/mo for 12 months. Cancel anytime.\", whereas 48-month Unlimited showed \"Renews after 48 months at $16.99/mo for 48 months. Cancel anytime.\" and 24-month VPS KVM 2 showed \"Renews after 24 months at $14.99/mo for 24 months. Cancel anytime.\". Because Hostinger's annual billing is not a fixed multiple of another term's monthly rate, always read the exact cycle and rate shown in your cart.",
+        "Compare the first-period total with the renewal monthly rate and billing cycle for the time you expect to keep the project, alongside the features you need. Check the renewal amount and payment options under Subscriptions in your account before the charge date."
       ],
       "image": {
-        "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en.webp",
-        "alt": "Bar chart with the monthly price of Hostinger plans in the first period and on renewal: Premium, Unlimited and Cloud Startup on hosting, and KVM 1, 2, 4 and 8 on VPS; on every one, renewal costs more",
-        "caption": "Each plan in two bars: the monthly price in the first period and on renewal. Chart by Em Casa com Cecília, from the prices on Hostinger's page.",
+        "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+        "alt": "Bar chart comparing the monthly price of Hostinger global plans in the first period and at renewal (Premium, Unlimited, Cloud Startup, and VPS KVM 1 to 8), noting to check in the cart how many months each cycle bills",
+        "caption": "Each plan in two bars: the monthly price in the first period and at renewal on Hostinger's global site, without a coupon. Chart by Em Casa com Cecília.",
         "objectFit": "contain",
         "aspectRatio": 1
       }
@@ -191,13 +191,13 @@
     {
       "heading": "How to turn off auto-renewal",
       "paragraphs": [
-        "Auto-renewal is switched off service by service, and the plan stays up until the due date. The path:"
+        "Auto-renewal is turned off service by service, and the plan stays active until the due date. Hostinger's help center, in English, describes this path:"
       ],
       "bullets": [
         "In the Hostinger panel, open your profile and go to Billing.",
         "Open Subscriptions.",
-        "Find the service and switch off the toggle next to it.",
-        "Read the notice page Hostinger opens for that product and confirm. To turn it back on, just click the toggle again."
+        "Find the service and click Manage.",
+        "At the bottom of the subscription details, click Cancel subscription, read the notice for that product and confirm."
       ],
       "postParagraphs": [
         "Switching it off does not change the service's state: it stays active until the due date and is not charged again. What has already been charged does not come back this way; refunds have their own rule, in the next section. On a monthly plan with an unpaid invoice, the invoice is cancelled and the subscription ends at the close of the cycle. With a partly paid invoice, applied credits or a cycle of a year or more, you may need to talk to support, through Hostinger's AI assistant.",
@@ -254,7 +254,7 @@
       "bullets": [
         "What is the Hostinger coupon code? The Hostinger coupon code is SONAR20, with 20% off the first period of an eligible new purchase: enter the code in the “Have a coupon code?” field in the cart and check the “Coupon applied” line before paying. Renewal is charged at the list price, with no discount.",
         "Does the Hostinger coupon work on renewal? No: SONAR20 gives 20% off a new purchase, and renewal is charged at the list price. The SONAR20 section explains where the code comes in.",
-        "How do I cancel Hostinger auto-renewal? Under Billing, then Subscriptions, switch off the service's toggle; it stays active until the due date. The steps are in the section on how to turn it off.",
+        "How do I cancel Hostinger auto-renewal? As Hostinger's English help center describes, open Billing, then Subscriptions, click Manage on the service and choose Cancel subscription; it stays active until the due date. The steps are in the section on how to turn it off.",
         "Does Hostinger refund a renewal? Yes, within 30 days of the charge, on eligible hosting and VPS KVM; domain renewal has no refund. The exceptions are in the refund section.",
         "When does Hostinger charge the automatic renewal? On an annual plan, 14 days before the due date; on a monthly one, on the due date. The domain has its own deadline, in the section on when Hostinger charges.",
         "What happens if my Hostinger plan expires? The sites go offline, as the plan's card warns. To avoid that, renew before the due date or leave auto-renewal on."

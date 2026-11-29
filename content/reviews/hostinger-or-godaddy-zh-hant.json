@@ -180,9 +180,9 @@
         "GoDaddy 的 12 個月 Economy 購物車列出的下一期年度續訂價為 US$ 143.88，比 Premium 的年度續訂價多 US$ 12。"
       ],
       "image": {
-        "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hant.webp",
-        "alt": "Hostinger 各方案每月價格的長條圖，比較首期與續訂：主機有 Premium、Unlimited、Cloud Startup，VPS 有 KVM 1、2、4、8；每個方案的續訂價都更高",
-        "caption": "每個方案兩根長條：首期與續訂的每月價格。由 Em Casa com Cecília 依 Hostinger 頁面上的價格製作的圖表。",
+        "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hant-v2.webp",
+        "alt": "Hostinger 全球站各方案首期與續約每月價格（美元）長條圖：包含主機 Premium、Unlimited、Cloud Startup 與 VPS KVM 1 至 8，並提示在購物車確認每次續約收取幾個月費用",
+        "caption": "每個方案兩根長條：Hostinger 全球站（美元）首期與續訂的每月價格。由 Em Casa com Cecília 製作的圖表。",
         "objectFit": "contain",
         "aspectRatio": 1
       }
