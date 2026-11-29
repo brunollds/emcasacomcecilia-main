@@ -1552,10 +1552,10 @@ const STORE_COUPONS: Coupon[] = [
       { benefit: 'outro-cupom', stacks: 'nao', condition: 'A loja aceita um cupom por pedido' },
       { benefit: 'frete', stacks: 'depende', condition: 'Grátis em compras acima de R$ 399; o valor conta depois do cupom' },
     ],
-    lastVerified: '2026-11-23',
-    testedAt: '2026-11-23',
+    lastVerified: '2026-11-29',
+    testedAt: '2026-11-29',
     testNote:
-      'Em 23/11/2026, na Black Week, o EMCASACOMCECILIA deu os 15% em cada item do carrinho: a Tech T-Shirt, de R$ 135,00, saiu por R$ 114,75; a Camiseta Básica Tech Daily, de R$ 104,00, por R$ 88,40; e a Undershirt Antissuor Moderado, de R$ 159,00, por R$ 135,15. O carrinho caiu de R$ 398,00 para R$ 338,30, abaixo dos R$ 399 do frete grátis. Em 11/11, no kit "Compre 1 Daily T-shirt e ganhe 1 Cueca Boxer Comfort", o carrinho sem cupom deu R$ 139,00, com a cueca grátis. Com o EMCASACOMCECILIA, o kit saiu por R$ 118,15: os 15% entraram e a cueca continuou grátis. No mesmo kit, o cupom da campanha da loja deu 5%, R$ 132,05. Em 31/10/2026, no esquenta de Black Friday da Insider, o EMCASACOMCECILIA deu os 15% sobre o preço já reduzido: a Tech T-Shirt, de R$ 169,00 por R$ 129,00, saiu por R$ 109,65, e uma Calça Pantalona InLounge do Outlet, de R$ 299,00 por R$ 179,00, saiu por R$ 152,15. O checkout fechou em R$ 261,80 com o cupom aplicado. Em 26/10, o cupom também valeu numa cueca em promoção e, nos testes de outubro, numa meia sozinha no carrinho, sem valor mínimo.',
+      'Em 29/11/2026, na Black Week, o EMCASACOMCECILIA deu os 15% nos itens que testamos no carrinho: a Tech T-Shirt, de R$ 114,00, saiu por R$ 96,90, e a Daily T-Shirt, masculina e feminina, de R$ 104,00, por R$ 88,40. No Compre e Ganhe, o Casaco Wingsuit, de R$ 499,00, saiu por R$ 424,15, e o The Perfect Top de brinde continuou a R$ 0,00.',
     codeInstructions: [
       'Copie o código EMCASACOMCECILIA no card acima.',
       'Acesse a loja online da Insider pelo botão indicado: o link já leva o cupom para o carrinho.',
