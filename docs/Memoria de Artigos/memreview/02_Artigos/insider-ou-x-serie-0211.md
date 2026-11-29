@@ -1,6 +1,10 @@
 # Série "Insider ou X" (planejamento, 02/11/2026)
 
 > **Estoque (Bruno, 02/11/2026):** a série espera; a vez é da linha "<Marca> é boa? Vale a pena?".
+>
+> **GO do Bruno em 29/11/2026:** a série sai da espera com dois briefings: [[insider-ou-mirante]] (I17, o nº 3 da
+> ordem abaixo) e [[cueca-insider-ou-lupo]] (I18, o primeiro da segunda leva). Leituras em
+> [[insider-frente-b-fatos-2911]]. Hering, Aramis e as outras linhas seguem em espera.
 
 Decisão do Bruno (02/11/2026): a comparação que sai da reforma do `insider-vale-a-pena` vira uma série própria, um artigo por concorrente, por linha e por gênero (camiseta masculina, camiseta feminina, cueca, regata, camisa...). Uma comparação de seis marcas e várias linhas não cabe num artigo só. Esta página é o plano; os briefings saem depois da reforma.
 
@@ -14,7 +18,7 @@ Junto com "insider" aparecem "minimal" e "minimal club" (o concorrente mais busc
 |---|---|---|
 | 1 | Insider ou Minimal Club: camiseta básica masculina | base no texto atual |
 | 2 | Insider ou Hering: camiseta básica masculina | base no texto atual |
-| 3 | Insider ou Mirante: camiseta básica masculina | base no texto atual |
+| 3 | Insider ou Mirante: camiseta básica masculina | **briefing em 29/11:** [[insider-ou-mirante]] (I17) |
 | 4 | Insider ou Aramis | pesquisa nova (a Aramis não está no texto atual) |
 | 5 | Basicamente e Alpha Co | só se uma busca aparecer |
 
