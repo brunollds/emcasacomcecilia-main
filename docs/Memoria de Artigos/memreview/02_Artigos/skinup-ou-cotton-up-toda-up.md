@@ -254,3 +254,85 @@ O Bruno aprovou a pauta com as recomendações do Claude como padrão.
 - **Alt:** Modelo adulta vestindo Cotton Up preto da Toda Up em foto oficial, ao lado da pergunta SkinUp ou Cotton Up?
 - **Origem:** foto oficial da Toda Up com o Cotton Up preto, não variante recolorida de foto já usada. Sem geração por IA.
 - **Lote 27 do piloto de capas (sequência 8 do Codex, revisão visual e dos alts traduzidos do GPT-6.1 Terra):** aprovado pelo Bruno em 11/11/2026 e entregue em `docs/auditoria-capas/ENTREGA-24-HEROES-SEQUENCIA-8-CLAUDE.zip` no checkout principal: painel verde à esquerda, Sharp e Segoe UI, sem a faixa de baixo do Job 6. A regra geral do Job 6 não muda por este piloto. A capa anterior (`/images/reviews/toda-up/skinup-ou-cotton-up-toda-up-capa.webp`) fica no CDN, sem uso como capa.
+
+---
+
+## Plano de ampliação TU24: o capítulo das calcinhas (Job 1, 28/11/2026)
+
+Pedido do Bruno em 28/11, a partir do reforço de demanda da Toda Up. Não abre URL nova: as cinco calcinhas ganham mais espaço dentro deste artigo.
+
+### Por que capítulo e não artigo
+
+O autocompletar do Google (pt-BR, 28/11) voltou vazio para "calcinha toda up", "toda up calcinha", "calcinha skinup", "calcinha segunda pele toda up" e "calcinha sem costura toda up". Sem busca própria, um artigo novo dividiria a intenção com este e com [[calcinha-para-academia]].
+
+### O que o artigo já tem
+
+O capítulo "As calcinhas: quatro SkinUp e uma Cotton Up" existe, com quatro parágrafos e uma foto. Ele já dá a composição das cinco, o preço igual das quatro SkinUp e o cós de elástico da Cotton Up. A TU24 amplia esse capítulo; não cria outro.
+
+### Leitura de 28/11 (Chrome, sem login e sem carrinho; a loja devolve 429 ao curl)
+
+| Modelo | Cintura e corte, pela ficha | Tecido | Forro | Preço normal | Na campanha de 28/11 |
+|---|---|---|---|---|---|
+| Biquíni Segunda Pele | "modelo Biquíni" | 95% fibra de celulose regenerada (com 23,7% de grafeno) e 5% elastano | A ficha não separa tecido e forro | R$ 49,90 | R$ 34,93 |
+| Cós Alto Segunda Pele | "modelo Cós Alto" | A mesma da Biquíni | A ficha não separa | R$ 49,90 | R$ 34,93 |
+| Fio Dental Segunda Pele | "Modelagem fio dental, de cós baixo" | 76,5% poliamida e 23,5% elastano | 95% fibra de celulose regenerada (com 23,7% de grafeno) e 5% elastano | R$ 49,90 | não lido |
+| Fio Dental Cós Alto Segunda Pele | "Modelagem fio dental, de cós alto" | A mesma da Fio Dental | O mesmo da Fio Dental | R$ 49,90 | não lido |
+| Biquíni Cotton Up | "modelo biquíni" | 95% algodão e 5% elastano | A ficha não descreve | R$ 39,90 | R$ 27,93 |
+
+- As cinco vão do P ao G1. As quatro SkinUp têm corte a laser e são sem costura, pela ficha.
+- **Correção ao plano recebido:** ele dava "95% fibra de celulose regenerada" para as quatro SkinUp. Nas duas Fio Dental essa é a composição só do forro; o tecido é poliamida com elastano. O artigo no ar já está certo nesse ponto.
+- **Fatos novos, que o artigo ainda não tem:**
+  - Cotton Up: a ficha fala em "tratamento têxtil Polygiene" e em "Certificação OEKO-TEX" ("o tecido não possui substâncias químicas nocivas").
+  - Fio Dental e Fio Dental Cós Alto: a ficha promete "+200 lavagens". As outras três não trazem esse número.
+  - Lavagem das SkinUp: "água fria no modo delicado da sua máquina".
+  - Fio Dental: a ficha diz "cós baixo". É o que a separa da Fio Dental Cós Alto.
+- **Medidas de cintura e quadril:** a tabela abre num botão ("Tabela de tamanhos" ou "Guia de medidas") e não está no texto da página. `[PENDENTE: navegador]`: abrir a tabela das cinco. O [[tamanho-toda-up-como-escolher]] já registra que os guias das calcinhas não dizem qual das duas medidas manda.
+
+### Troca (`todaup.com/policies/refund-policy`, "atualização em 17/11/2026")
+
+- Troca por modelo, tamanho ou cor e devolução por arrependimento: "até 30 dias corridos após o recebimento do pedido".
+- A peça precisa estar "com as etiquetas originais afixadas e sem sinais de uso ou alterações".
+- A loja recusa a troca por preferência com, entre outros: "indícios de lavagem ou higienização", "odor de perfume, suor ou outros sinais de utilização" e "adesivo íntimo violado, quando aplicável".
+- "Primeira troca — o frete é gratuito. Segunda troca — o frete fica por conta da cliente."
+- No capítulo: uma ou duas frases, dizendo que calcinha se prova sem tirar o adesivo e sem lavar.
+
+### Campanha e kits (o que a ficha diz hoje)
+
+- Black Friday da loja em 28/11: 30% com 1 ou 2 produtos, 35% com 3 ou 4, 40% com 5 ou mais, frete grátis e brinde acima de R$ 249,90. Fora da campanha a ficha fala em frete grátis acima de R$ 199.
+- Na ficha da Biquíni SkinUp: "Compre 1", "Compre 3 e Leve 5" e "Kit 10 Calcinhas - 50% OFF".
+- **"Entre cupom e kit, também vale o maior desconto."** O plano pedia a conta do kit "com o MAUAD". Pela frase da loja, o código não soma com o kit: a conta certa é peça avulsa com o MAUAD contra o kit sem ele. Vale para a campanha; `[PENDENTE: navegador]` reler fora dela, com o [[kit-toda-up-quando-compensa]] como base.
+- A ficha mostra um cupom da própria loja. Não entra no texto (regra da casa).
+
+### Como o capítulo fica
+
+1. **Tabela das cinco** (`comparisonTable`): modelo, cintura, cobertura atrás, tecido, forro e preço de tabela. Substitui o que hoje está espalhado em três parágrafos.
+2. **Um parágrafo por decisão**, curto: cintura (baixa ou alta), cobertura (biquíni ou fio dental) e fibra (celulose com grafeno, poliamida ou algodão).
+3. **Com que roupa:** o artigo já tem três cards de estilo. Conferir se algum é de calcinha; se não for, a calcinha entra num deles ou num card novo, até o limite de três por seção. Quem quer treino e legging segue para [[calcinha-para-academia]].
+4. **Troca**, como acima.
+5. **Conta:** avulsa com o MAUAD (R$ 44,91 nas SkinUp e R$ 35,91 na Cotton Up, pelo preço normal) contra o kit, pelos preços do dia e sem somar percentuais. Fora da resposta rápida.
+6. **FAQ:** uma pergunta nova sobre a troca de calcinha, sem data.
+
+### Regras de texto
+
+- Composição e tecnologia sempre como declaração da loja ("a ficha informa", "a loja diz").
+- **Nada de saúde.** A ficha usa "região íntima mais saudável", "seguro para a saúde feminina" e "ação antibacteriana vitalícia". O artigo diz só que a loja declara forro antibacteriano; não repete essas frases nem promete nada sobre odor ou saúde íntima.
+- OEKO-TEX: citar como a ficha cita, sem explicar o selo por conta própria.
+- Sem números de estoque. Em 28/11 a Cotton Up não tinha P, M e G; o artigo no ar já diz isso e o Job 2 confere a frase no dia.
+- "+200 lavagens" só nas duas Fio Dental, como promessa da ficha.
+
+### Matriz de claims
+
+| Afirmação | Como escrever | Fonte | Estado |
+|---|---|---|---|
+| Composição das cinco | "A ficha informa" | página de cada produto | Lido em 28/11 |
+| Polygiene e OEKO-TEX na Cotton Up | "A ficha cita" | página da Calcinha Biquíni Cotton Up | Lido em 28/11 |
+| +200 lavagens | "A loja promete", só nas Fio Dental | páginas das duas Fio Dental | Lido em 28/11 |
+| Cintura e quadril por tamanho | Números da tabela da loja | botão da tabela em cada ficha | `[PENDENTE: navegador]` |
+| Troca em 30 dias, etiqueta e adesivo | Com as palavras da política | `/policies/refund-policy` | Lido em 28/11 |
+| Cupom não soma com kit | "Vale o maior desconto", regra da loja | ficha, bloco da Black Friday | Lido na campanha; reler fora dela |
+| Preço normal e preço da campanha | Preço normal no texto; o da campanha não | fichas | Reler no dia |
+| Preço promocional das duas Fio Dental | Não escrever | não lido | `[PENDENTE: navegador]` |
+
+### Quando redigir
+
+Junto com a TU25 ([[sutia-sem-costura-toda-up-ou-lupo]]), por decisão do Bruno em 28/11, sem esperar o fim da Black Friday da loja. O texto usa o preço normal; o preço da campanha não entra. É mudança em artigo no ar: sem Job 3 completo, `updatedAt` novo, título e snippet intocados.
