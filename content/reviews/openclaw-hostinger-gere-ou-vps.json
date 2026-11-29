@@ -30,11 +30,11 @@
       "initials": "BL"
     }
   ],
-  "description": "OpenClaw chez Hostinger : le géré coûte moins cher la première période, et le VPS donne root et Docker, et à qui convient chacun.",
-  "metaDescription": "Géré ou VPS pour OpenClaw chez Hostinger : crédits d'IA, Telegram et WhatsApp, et qui s'occupe du serveur.",
+  "description": "OpenClaw chez Hostinger : avec SONAR20, le VPS coûte moins cher sur les 24 premiers mois ; le géré se renouvelle moins cher et laisse le serveur à Hostinger. À qui convient chacun.",
+  "metaDescription": "OpenClaw chez Hostinger avec SONAR20 et 20 % de réduction sur le VPS : géré ou VPS, le prix, le renouvellement, les crédits d'IA et qui s'occupe du serveur.",
   "publishedAt": "21 octobre 2026",
   "publishedAtISO": "2026-10-21",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -46,7 +46,7 @@
     {
       "heading": "Réponse rapide",
       "paragraphs": [
-        "Choisissez le géré si vous voulez l'assistant en marche sans serveur à gérer, et le VPS si vous voulez un accès root et d'autres programmes sur la même machine. Les deux acceptent les crédits d'IA de [Hostinger](/fr/coupons/hostinger) ou votre clé d'API ; SONAR20 donne 20 % sur un nouvel achat des deux, pas au renouvellement. Reste la maintenance à assumer."
+        "Choisissez le géré pour ne pas gérer de serveur, et le VPS si vous voulez installer d'autres programmes sur le même serveur et vous occuper vous-même de la configuration. Dans notre test sur le panier brésilien, SONAR20 a donné 20 % sur le VPS de [Hostinger](/fr/coupons/hostinger) et a été refusé sur le géré : avec lui, le KVM 1 coûte moins cher sur les 24 premiers mois. Au renouvellement, le géré coûte moins."
       ]
     },
     {
@@ -63,7 +63,7 @@
     {
       "heading": "Géré ou VPS : le tableau",
       "paragraphs": [
-        "Le géré est l'offre « Applications d'automatisation IA », la même que pour Hermes Agent et Paperclip, au même prix, et il coûte moins cher que le VPS la première période."
+        "Le géré correspond aux offres d'applications gérées de Hostinger (APP 1 à APP 4), les mêmes que pour Hermes Agent, Paperclip et n8n, au même prix, une application par offre."
       ],
       "image": {
         "src": "/images/reviews/hostinger/openclaw-hostinger-gerenciado-ou-vps-quem-cuida-pt.webp",
@@ -89,8 +89,8 @@
           ],
           [
             "Accès root",
-            "Non",
-            "Oui"
+            "Par la console web et en SSH",
+            "Complet"
           ],
           [
             "Qui met à jour",
@@ -161,20 +161,20 @@
       ],
       "bullets": [
         "vous voulez l'assistant en ligne sans installer ni configurer de serveur ;",
-        "vous préférez que Hostinger s'occupe des mises à jour, des sauvegardes et de la sécurité ;",
+        "vous préférez que Hostinger s'occupe des mises à jour et de la sécurité (la sauvegarde des offres gérées apparaît comme « bientôt disponible » dans le centre d'aide) ;",
         "vous ne savez pas ce que sont root et Docker ;",
-        "vous voulez OpenClaw, ou passer à Hermes Agent ou à Paperclip dans la même offre."
+        "vous voulez OpenClaw, Hermes Agent, Paperclip ou n8n, un par offre."
       ],
       "postParagraphs": [
-        "**Choisissez le VPS si :** vous voulez un accès root et faire tourner d'autres programmes sur le même serveur, comme un site ou n8n ; vous savez manier un serveur, ou voulez apprendre, et acceptez de mettre à jour et de protéger le système ; ou il vous faut plus de mémoire et de disque : les forfaits KVM vont de 4 Go à 32 Go de RAM.",
-        "**Dans le doute, commencez par le géré.** Il coûte moins cher la première période et ne demande aucune connaissance en serveurs."
+        "**Choisissez le VPS si :** vous voulez un accès root complet et faire tourner d'autres programmes sur le même serveur, comme un site ou n8n ; vous savez manier un serveur, ou voulez apprendre, et acceptez de mettre à jour et de protéger le système ; ou il vous faut plus de mémoire et de disque : les forfaits KVM vont de 4 Go à 32 Go de RAM.",
+        "**Dans le doute, commencez par le géré.** Il ne demande aucune connaissance en serveurs et se renouvelle moins cher ; le VPS ne coûte moins que sur les 24 premiers mois, avec SONAR20."
       ],
-      "emphasis": "D'après le tableau, pour qui veut OpenClaw en ligne sans gérer de serveur, le bon choix est le géré, car Hostinger s'occupe des mises à jour et de la sécurité, alors que sur le VPS les deux vous incombent."
+      "emphasis": "D'après le tableau, pour qui veut OpenClaw en ligne sans gérer de serveur, le bon choix est le géré : le KVM 1 avec SONAR20 coûte moins cher sur les 24 premiers mois, mais le géré se renouvelle moins cher, et Hostinger s'occupe des mises à jour et de la sécurité, alors que sur le VPS les deux vous incombent."
     },
     {
       "heading": "Code promo SONAR20",
       "paragraphs": [
-        "Saisissez **SONAR20** dans le panier : 20 % sur la première période d'un nouvel achat éligible, y compris avec un compte existant. Sur les durées de 12, 24 et 48 mois, les 20 % s'appliquent ; sur les forfaits d'1 mois, l'acceptation dépend du forfait, alors vérifiez la ligne « Coupon applied » du panier avant de payer. L'enregistrement de domaines et le renouvellement sont exclus ; le renouvellement est facturé au prix catalogue. Consultez le [guide SONAR20](/fr/reviews/code-promo-hostinger-parrainage) et la [page Hostinger](/fr/coupons/hostinger)."
+        "Saisissez **SONAR20** dans le panier : 20 % sur la première période d'un nouvel achat éligible, y compris avec un compte existant. Sur les durées de 12, 24 et 48 mois, les 20 % s'appliquent ; sur les forfaits d'1 mois, l'acceptation dépend du forfait, alors vérifiez la ligne « Coupon applied » du panier avant de payer. L'enregistrement de domaines et le renouvellement sont exclus ; le renouvellement est facturé au prix catalogue. En géré, le code a été refusé dans notre test sur le panier brésilien de l'APP 1 sur 24 mois. Consultez le [guide SONAR20](/fr/reviews/code-promo-hostinger-parrainage) et la [page Hostinger](/fr/coupons/hostinger)."
       ],
       "postParagraphs": [
         "Hostinger est en pleine campagne de Black Friday, et les prix changent. Consultez [le Black Friday de Hostinger](/fr/reviews/black-friday-hostinger-offres) et vérifiez le montant dans le panier avant de payer."
@@ -184,9 +184,10 @@
       "heading": "Questions fréquentes",
       "bullets": [
         "Quel est le code promo Hostinger ? Le code promo Hostinger est SONAR20, avec 20 % de réduction sur la première période d'un nouvel achat éligible : saisissez le code dans le champ « Have a coupon code? » du panier et vérifiez la ligne « Coupon applied » avant de payer. Le renouvellement est facturé au prix catalogue, sans réduction.",
-        "L'offre OpenClaw gérée de Hostinger vaut-elle le coup ? Elle s'adresse à ceux qui veulent l'assistant sans s'occuper d'un serveur : elle coûte moins cher que le VPS la première période et se renouvelle au même prix. Qui veut un accès root et d'autres programmes sur le serveur a intérêt à prendre le VPS.",
+        "L'offre OpenClaw gérée de Hostinger vaut-elle le coup ? Elle s'adresse à ceux qui veulent l'assistant sans s'occuper d'un serveur : elle se renouvelle moins cher que le KVM 1, même si, sur le panier brésilien, le VPS avec SONAR20 coûte moins cher sur les 24 premiers mois. Qui veut un accès root complet et d'autres programmes sur le serveur a intérêt à prendre le VPS.",
         "Faut-il un compte OpenAI ou Anthropic ? Non. Dans les deux cas, vous pouvez utiliser les crédits d'IA de Hostinger. Un compte chez le fournisseur n'est nécessaire que si vous préférez votre propre clé.",
-        "L'offre gérée convient-elle à Hermes Agent ou à Paperclip ? Oui. Les trois sont dans la même offre, « Applications d'automatisation IA », au même prix. La page de Paperclip ne mentionne pas de crédits d'IA, alors apportez votre propre clé.",
+        "SONAR20 fonctionne-t-il en géré ? Pas dans notre test : sur le panier brésilien de l'APP 1 sur 24 mois, le code est revenu comme invalide. Sur le VPS, les 20 % ont été appliqués.",
+        "L'offre gérée convient-elle à Hermes Agent ou à Paperclip ? Oui. OpenClaw, les deux autres et n8n utilisent les mêmes offres gérées, au même prix, une application par offre. La page de Paperclip ne mentionne pas de crédits d'IA, alors apportez votre propre clé.",
         "Un client Hostinger existant peut-il utiliser SONAR20 ? Il peut s'appliquer à un nouvel achat éligible avec le même compte, pas au renouvellement du service actuel. La réduction est de 20 % sur la première période ; l'enregistrement de domaine est également exclu. Vérifiez le total du panier."
       ]
     }
@@ -215,12 +216,12 @@
   ],
   "decision": {
     "takeIf": [
-      "vous voulez l'assistant en ligne sans installer ni configurer de serveur, Hostinger s'occupant des mises à jour, des sauvegardes et de la sécurité (géré).",
-      "vous voulez un accès root et faire tourner d'autres programmes sur le même serveur, comme un site ou n8n (VPS)."
+      "vous voulez l'assistant en ligne sans installer ni configurer de serveur, Hostinger s'occupant des mises à jour et de la sécurité, en sachant que la sauvegarde du géré apparaît encore comme « bientôt disponible » (géré).",
+      "vous voulez un accès root complet et faire tourner d'autres programmes sur le même serveur, comme un site ou n8n (VPS)."
     ],
     "skipIf": [
       "vous ne savez pas ce que sont root et Docker et pensez au VPS : mettre à jour et protéger le système vous incombe.",
-      "il vous faut un accès root ou plus de mémoire et de disque, ce que le géré ne propose pas.",
+      "il vous faut plus d'un programme sur le même serveur ou plus de mémoire et de disque : le géré fait tourner une application par offre, avec jusqu'à 10 Go de RAM.",
       "le même assistant doit servir des personnes qui ne se font pas confiance : elles ne doivent pas partager une passerelle."
     ]
   }
