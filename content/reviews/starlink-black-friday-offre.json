@@ -262,7 +262,7 @@
       ],
       "links": [
         {
-          "label": "Ouvrir starlink.com avec le parrainage de 45 € appliqué",
+          "label": "Ouvrir starlink.com via le lien officiel de parrainage",
           "href": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
           "sponsored": true
         }
@@ -271,9 +271,9 @@
     {
       "heading": "Questions fréquentes",
       "bullets": [
-        "Starlink propose-t-il un code promo ? Non. Starlink fonctionne uniquement par lien de parrainage : un nouvel abonné qui commande via le lien de Cecília reçoit un crédit sur facture après deux cycles mensuels payés (45 € en France selon l'écran de commande), et le parrain reçoit la même somme.",
+        "Starlink propose-t-il un code promo ? Non. Starlink fonctionne uniquement par lien de parrainage : un nouvel abonné qui commande via le lien de Cecília reçoit un crédit sur facture après deux cycles mensuels payés (45 € en France, sous réserve du montant affiché sur la commande ouverte depuis le lien avant paiement), et le parrain reçoit la même somme.",
         "Quelle est l'offre du Black Friday au Cyber Monday chez Starlink ? Dans les zones éligibles en France et au Canada, les nouveaux clients Résidentiel bénéficient de 50 % de réduction pendant les 6 premiers mois, avec un kit loué à 0 € en France.",
-        "Le parrainage se cumule-t-il avec les 50 % ? Ce sont deux lignes distinctes sur la commande : les 50 % réduisent les six premières mensualités tandis que le crédit de parrainage est versé après deux cycles complets payés.",
+        "Le parrainage se cumule-t-il avec les 50 % ? Ce sont deux mécanismes distincts : les 50 % réduisent les six premières mensualités tandis que le crédit de parrainage est versé après deux cycles complets payés. Notre relevé tarifaire du 28 novembre ayant été effectué sans ouvrir le lien de parrainage, vérifiez que la remise et l'avis vert de parrainage apparaissent tous deux sur votre commande avant de payer.",
         "Combien paie-t-on avant le crédit et sur 12 mois en France ? Sur le 100 Mbit/s relevé à Guéret, la livraison (19 €) et les deux premiers mois (17,50 € × 2) représentent 54 € avant l'arrivée des 45 € de crédit ; sur 12 mois (6 mois à 17,50 € + 6 mois à 35 €), le coût net ressort à 289 € avec parrainage (334 € sans lien).",
         "Y a-t-il un engagement de 12 mois en France ? Non sur la formule en location relevée, mais le matériel doit être renvoyé en bon état si vous résiliez.",
         "Puis-je tester Starlink pendant 30 jours ? Oui. Une résiliation accompagnée du retour du kit intact dans les 30 jours donne droit au remboursement.",
@@ -284,7 +284,7 @@
   "pros": [],
   "cons": [],
   "cta": {
-    "text": "Cumulez l'offre du Black Friday au Cyber Monday dans les zones éligibles avec le crédit de parrainage sur facture en France (45 €, montant confirmé sur votre commande) après deux cycles mensuels complets réglés à temps. Tester votre adresse est gratuit et sans carte bancaire.",
+    "text": "Cumulez l'offre du Black Friday au Cyber Monday dans les zones éligibles avec le crédit de parrainage sur facture en France (45 €, sous réserve du montant affiché sur votre commande ouverte depuis le lien) après deux cycles mensuels complets réglés à temps. Tester votre adresse est gratuit et sans carte bancaire.",
     "label": "Vérifier mon adresse via le lien officiel de parrainage",
     "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
     "sponsored": true

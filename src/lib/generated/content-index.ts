@@ -290153,9 +290153,9 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "A Starlink tem cupom de desconto? Não. A Starlink não usa código digitável: abrindo o pedido pelo link de indicação da Cecília, novos clientes elegíveis recebem crédito na fatura (R$ 200 no Brasil ou 45 € em Portugal, conforme exibido no pedido) após dois ciclos mensais pagos, e quem indicou recebe o mesmo valor.",
+          "A Starlink tem cupom de desconto? Não. A Starlink não usa código digitável: abrindo o pedido pelo link de indicação da Cecília, novos clientes elegíveis recebem crédito na fatura (R$ 200 no Brasil ou 45 € em Portugal, condicionado ao valor exibido no pedido aberto pelo link antes de pagar) após dois ciclos mensais pagos, e quem indicou recebe o mesmo valor.",
           "Qual é a oferta da Black Friday até a Cyber Monday na Starlink? Para novos clientes residenciais em mercados e endereços elegíveis, o regulamento oficial concede 50% de desconto na mensalidade pelos primeiros seis meses. Nos exemplos que lemos no Brasil, o Max manteve kit a R$ 49 com contrato de 12 meses e o 100 Mbps trouxe Mini X a R$ 299.",
-          "A indicação soma com os 50% da campanha? São linhas separadas do pedido: o desconto reduz as seis primeiras mensalidades elegíveis, enquanto a recompensa de indicação entra após dois ciclos mensais completos pagos pelo link oficial. Confirme os dois avisos na tela do seu endereço antes de pagar.",
+          "A indicação soma com os 50% da campanha? São mecanismos separados: o desconto reduz as seis primeiras mensalidades elegíveis, enquanto a recompensa de indicação entra após dois ciclos mensais completos pagos. Como as simulações recentes de preço foram feitas sem abrir o link de indicação, confirme na tela do seu pedido aberto pelo link se o desconto e o aviso verde da recompensa aparecem antes de pagar.",
           "Quanto desembolso antes de cair o crédito da indicação? Depende da cidade e do plano. No exemplo lido em Alto Paraíso de Goiás, kit mais os dois primeiros ciclos somaram R$ 298,00 no Max e R$ 488,00 no 100 Mbps (antes de eventuais taxas), e no primeiro ano completo com seis meses cheios o total ficou em R$ 2.090,00 no Max e R$ 1.800,00 no 100 Mbps já descontando os R$ 200.",
           "O plano de 100 Mbps tem fidelidade? No resumo do pedido consultado com o Mini X a R$ 299, não havia cláusula de 12 meses no equipamento, ao contrário do Max com kit a R$ 49, que exige 12 meses e prevê multa de até R$ 1.099.",
           "Posso testar a Starlink antes de decidir ficar? Sim. Cancelar o serviço e devolver o kit sem danos dentro dos 30 dias iniciais dá reembolso integral do equipamento e da primeira mensalidade.",
@@ -290164,7 +290164,7 @@ const reviewsChunk2: unknown[] = [
       }
     ],
     "cta": {
-      "text": "Ao abrir starlink.com pelo nosso link de indicação, novos clientes elegíveis recebem crédito na fatura (R$ 200 no Brasil ou 45 € em Portugal, conforme exibido no pedido) após dois ciclos mensais completos pagos em dia. Consultar o endereço não cobra nada nem exige cartão.",
+      "text": "Ao abrir starlink.com pelo nosso link de indicação, novos clientes elegíveis recebem crédito na fatura (R$ 200 no Brasil ou 45 € em Portugal, condicionado ao valor exibido no pedido aberto pelo link) após dois ciclos mensais completos pagos em dia. Consultar o endereço não cobra nada nem exige cartão.",
       "label": "Consultar meu endereço pelo link oficial de indicação",
       "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
       "sponsored": true
@@ -291844,9 +291844,9 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Frequently asked questions",
         "bullets": [
-          "Does Starlink have a promo code? No. Starlink uses referral links rather than checkout codes: new customers ordering through Cecília's link earn a bill credit after two paid monthly cycles ($100 in the US or £40 in the UK on eligible orders), and the referrer receives the same amount.",
+          "Does Starlink have a promo code? No. Starlink uses referral links rather than checkout codes: new customers ordering through Cecília's link earn a bill credit after two paid monthly cycles ($100 in the US or £40 in the UK, subject to the reward amount shown on your order opened through the link before payment), and the referrer receives the same amount.",
           "What is Starlink's Black Friday and Cyber Monday deal? In eligible areas of the US (excluding Alaska), UK, Canada, Australia, New Zealand and select European and Latin American countries, new Residential customers get 50% off monthly service for the first 6 months, alongside a $0 / £0 rental kit in rental markets (and a $99 Starlink Mini kit on US Roam).",
-          "Does the referral credit stack with the 50% Residential promo? They appear as separate items: the 50% discount lowers your first six monthly bills, while the referral credit posts after two full paid billing cycles when you start your order from the referral link.",
+          "Does the referral credit stack with the 50% Residential promo? They operate as separate items: the 50% discount lowers your first six monthly bills, while the referral credit posts after two full paid billing cycles. Because our November 28 price check was run without opening the referral link, confirm both the 50% discount and the green referral notice on your own order screen before paying.",
           "How much do I pay before the referral credit arrives, and over 12 months? In our Carson City, NV quote for 100 Mbps, shipping ($21.52) plus the first two discounted bills ($27.50 × 2) totaled $76.52 before the $100 credit arrived; across 12 months (6 promo + 6 standard at $55), the net cost is $416.52 with the referral ($516.52 without).",
           "Is the Starlink kit free? On US and UK Residential orders we checked, the kit is a $0 / £0 rental with no monthly fee, meaning you must return it undamaged if you cancel service.",
           "Can I try Starlink risk-free? Yes. Cancelling service and returning the undamaged kit within 30 days of the payment due date qualifies for a full refund of hardware and first-month service fees.",
@@ -291855,13 +291855,13 @@ const reviewsChunk2: unknown[] = [
       }
     ],
     "cta": {
-      "text": "Combine Starlink's Black Friday through Cyber Monday Residential promotion in eligible areas with a referral bill credit ($100 in the US or £40 in the UK, confirmed on your order screen) after two full monthly cycles paid on time. Checking your address requires no card.",
+      "text": "Combine Starlink's Black Friday through Cyber Monday Residential promotion in eligible areas with a referral bill credit ($100 in the US or £40 in the UK, subject to the amount shown on your order opened through the link) after two full monthly cycles paid on time. Checking your address requires no card.",
       "label": "Check my address with the official referral link",
       "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
       "sponsored": true
     },
     "affiliate": "starlink",
-    "editorialNote": "Prices read on the official order pages on November 23, 2026, without completing a purchase. We take part in the Starlink referral program and may receive a reward if you subscribe through our link and meet the rules.",
+    "editorialNote": "Prices read on the official public order pages on November 23 and November 28, 2026, without opening the referral link or completing a purchase. We take part in the Starlink referral program and may receive a reward if you subscribe through our link and meet the rules.",
     "relatedArticles": [
       {
         "slug": "starlink-mini-x-home-test-first-impressions"
@@ -293549,9 +293549,9 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Preguntas frecuentes",
         "bullets": [
-          "¿Tiene Starlink cupón de descuento? No. Starlink funciona mediante enlaces de referido: al contratar como cliente nuevo desde el enlace de Cecília, recibes un crédito en factura tras dos ciclos mensuales pagados (45 € en España o referencia de 700 MXN en México, según aparezca en tu pedido), y quien invita recibe lo mismo.",
+          "¿Tiene Starlink cupón de descuento? No. Starlink funciona mediante enlaces de referido: al contratar como cliente nuevo desde el enlace de Cecília, recibes un crédito en factura tras dos ciclos mensuales pagados (45 € en España o referencia de 700 MXN en México, condicionado al importe que muestre tu pedido abierto desde el enlace antes de pagar), y quien invita recibe lo mismo.",
           "¿Cuál es la oferta del Black Friday al Cyber Monday en Starlink? En zonas seleccionadas de España, México, Chile y otros mercados incluidos en las bases oficiales, los nuevos clientes de planes Residencial obtienen un 50 % de descuento mensual durante los primeros 6 meses.",
-          "¿Se suma el referido al 50 % de descuento? Son dos líneas independientes en el pedido: el 50 % rebaja los seis primeros meses y el crédito por referido se abona tras pagar dos ciclos completos. Verifica que ambos avisos salgan en tu pantalla antes de pagar.",
+          "¿Se suma el referido al 50 % de descuento? Funcionan como mecanismos separados: el 50 % rebaja los seis primeros meses y el crédito por referido se abona tras pagar dos ciclos completos. Como la lectura de precios del 28 de noviembre se hizo sin abrir el enlace de referido, verifica que tanto el descuento como el aviso verde del bono aparezcan en tu pedido antes de pagar.",
           "¿Cuánto pago antes del crédito y cuánto suma el primer año en España? En la cotización de Teruel para 100 Mbps, el envío (19 €) y las dos primeras cuotas (17,50 € × 2) suman 54 € antes de recibir los 45 € de crédito; el año completo (6 meses al 50 % + 6 meses a 35 €) queda en 289 € netos con el referido (334 € sin enlace).",
           "¿Tiene permanencia el kit en alquiler en España? No fija compromiso de 12 meses, pero exige devolver el equipo si cancelas el servicio; en México, cuando el equipo se compra con subsidio, revisa en el resumen si aplica plazo forzoso.",
           "¿Puedo probar Starlink durante 30 días? Sí. Si cancelas y devuelves el equipo sin daños dentro de los primeros 30 días, Starlink reembolsa el importe inicial.",
@@ -295226,7 +295226,7 @@ const reviewsChunk2: unknown[] = [
         ],
         "links": [
           {
-            "label": "Ouvrir starlink.com avec le parrainage de 45 € appliqué",
+            "label": "Ouvrir starlink.com via le lien officiel de parrainage",
             "href": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
             "sponsored": true
           }
@@ -295235,9 +295235,9 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Questions fréquentes",
         "bullets": [
-          "Starlink propose-t-il un code promo ? Non. Starlink fonctionne uniquement par lien de parrainage : un nouvel abonné qui commande via le lien de Cecília reçoit un crédit sur facture après deux cycles mensuels payés (45 € en France selon l'écran de commande), et le parrain reçoit la même somme.",
+          "Starlink propose-t-il un code promo ? Non. Starlink fonctionne uniquement par lien de parrainage : un nouvel abonné qui commande via le lien de Cecília reçoit un crédit sur facture après deux cycles mensuels payés (45 € en France, sous réserve du montant affiché sur la commande ouverte depuis le lien avant paiement), et le parrain reçoit la même somme.",
           "Quelle est l'offre du Black Friday au Cyber Monday chez Starlink ? Dans les zones éligibles en France et au Canada, les nouveaux clients Résidentiel bénéficient de 50 % de réduction pendant les 6 premiers mois, avec un kit loué à 0 € en France.",
-          "Le parrainage se cumule-t-il avec les 50 % ? Ce sont deux lignes distinctes sur la commande : les 50 % réduisent les six premières mensualités tandis que le crédit de parrainage est versé après deux cycles complets payés.",
+          "Le parrainage se cumule-t-il avec les 50 % ? Ce sont deux mécanismes distincts : les 50 % réduisent les six premières mensualités tandis que le crédit de parrainage est versé après deux cycles complets payés. Notre relevé tarifaire du 28 novembre ayant été effectué sans ouvrir le lien de parrainage, vérifiez que la remise et l'avis vert de parrainage apparaissent tous deux sur votre commande avant de payer.",
           "Combien paie-t-on avant le crédit et sur 12 mois en France ? Sur le 100 Mbit/s relevé à Guéret, la livraison (19 €) et les deux premiers mois (17,50 € × 2) représentent 54 € avant l'arrivée des 45 € de crédit ; sur 12 mois (6 mois à 17,50 € + 6 mois à 35 €), le coût net ressort à 289 € avec parrainage (334 € sans lien).",
           "Y a-t-il un engagement de 12 mois en France ? Non sur la formule en location relevée, mais le matériel doit être renvoyé en bon état si vous résiliez.",
           "Puis-je tester Starlink pendant 30 jours ? Oui. Une résiliation accompagnée du retour du kit intact dans les 30 jours donne droit au remboursement.",
@@ -295248,7 +295248,7 @@ const reviewsChunk2: unknown[] = [
     "pros": [],
     "cons": [],
     "cta": {
-      "text": "Cumulez l'offre du Black Friday au Cyber Monday dans les zones éligibles avec le crédit de parrainage sur facture en France (45 €, montant confirmé sur votre commande) après deux cycles mensuels complets réglés à temps. Tester votre adresse est gratuit et sans carte bancaire.",
+      "text": "Cumulez l'offre du Black Friday au Cyber Monday dans les zones éligibles avec le crédit de parrainage sur facture en France (45 €, sous réserve du montant affiché sur votre commande ouverte depuis le lien) après deux cycles mensuels complets réglés à temps. Tester votre adresse est gratuit et sans carte bancaire.",
       "label": "Vérifier mon adresse via le lien officiel de parrainage",
       "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
       "sponsored": true
@@ -296665,8 +296665,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Schnelle Antwort",
         "paragraphs": [
-          "Von Black Friday bis Cyber Monday (geprüft am 28. November 2026; offizielles Aktionsende am 1. Dezember 2026 um 08:00 UTC, auf dem Banner als 30. November ausgewiesen) gewährt [Starlink](/de/coupons/starlink) Neukunden in ausgewählten Gebieten Deutschlands laut offiziellem Aktionsartikel 50 % Rabatt für die ersten 6 Monate auf Privathaushalt-Tarife — ab 17,50 €/Monat für 100 Mbit/s bei 0 € Miet-Kit und 19 € Versand am Bestelltag.",
-          "Wer die Bestellung über unseren Empfehlungslink startet, sichert sich zusätzlich 45 € Rechnungsguthaben in Deutschland (Betrag vor Zahlung in der Bestellung prüfen) nach zwei vollständig bezahlten Monatszyklen. Prüfen Sie Ihre Adresse unten unverbindlich und lesen Sie auch unseren [Praxistest zu Hause mit Starlink Mini X und Router Mini](/de/reviews/starlink-mini-x-test-zuhause-erste-eindruecke)."
+          "Von Black Friday bis Cyber Monday (offizielles Aktionsende am 1. Dezember 2026 um 08:00 UTC, auf dem Banner als 30. November ausgewiesen) gewährt [Starlink](/de/coupons/starlink) Neukunden in ausgewählten Gebieten Deutschlands laut dem am 28. November 2026 geprüften offiziellen Aktionsartikel 50 % Rabatt für die ersten 6 Monate auf Privathaushalt-Tarife — in unserer Berliner Bestellabfrage vom 23. November ab 17,50 €/Monat für 100 Mbit/s bei 0 € Miet-Kit und 19 € Versand am Bestelltag.",
+          "Wer die Bestellung über unseren Empfehlungslink startet, erhält nach zwei vollständig bezahlten Monatszyklen zusätzlich eine Rechnungsgutschrift (45 € Referenzwert in Deutschland, maßgeblich ist der in Ihrer über den Link geöffneten Bestellung vor Zahlung angezeigte Betrag). Prüfen Sie Ihre Adresse unten unverbindlich und lesen Sie auch unseren [Praxistest zu Hause mit Starlink Mini X und Router Mini](/de/reviews/starlink-mini-x-test-zuhause-erste-eindruecke)."
         ],
         "links": [
           {
@@ -296679,7 +296679,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Die drei Tarife in Deutschland: 6 Monate mit 50 % und 12-Monats-Rechnung",
         "paragraphs": [
-          "Am 28. November 2026 bestätigten die offiziellen Starlink-Aktionsbedingungen („Black Friday Residential Service Promotion“) für Deutschland 50 % Rabatt auf die ersten 6 Monate (von Black Friday bis Cyber Monday) für Neukunden in den Tarifen Privathaushalt 100 Mbit/s, 200 Mbit/s und Max inklusive Mietoptionen. Für Berlin (Alexanderplatz) lagen die Monatspreise bei 17,50 € statt 35 € (100 Mbit/s), 27,50 € statt 55 € (200 Mbit/s) und 37,50 € statt 75 € (Max), jeweils mit Miet-Kit zu 0 € vorab / 0 € monatlich und 19 € Versand am Bestelltag.",
+          "Am 28. November 2026 bestätigten die aktualisierten offiziellen Starlink-Aktionsbedingungen („Black Friday Residential Service Promotion“) für Deutschland 50 % Rabatt auf die ersten 6 Monate (von Black Friday bis Cyber Monday) für Neukunden in den Tarifen Privathaushalt 100 Mbit/s, 200 Mbit/s und Max inklusive Mietoptionen. In unserer Berliner Bestellabfrage vom 23. November 2026 (Alexanderplatz) lagen die Monatspreise bei 17,50 € statt 35 € (100 Mbit/s), 27,50 € statt 55 € (200 Mbit/s) und 37,50 € statt 75 € (Max), jeweils mit Miet-Kit zu 0 € vorab / 0 € monatlich und 19 € Versand am Bestelltag.",
           "Da die 45 € Empfehlungsgutschrift nach zwei bezahlten Monatszyklen auf der Rechnung landet und ab Monat 7 der Normalpreis gilt, sehen die beiden Summen beim 100-Mbit/s-Tarif so aus: Versand (19 €) plus die ersten zwei Monatsrechnungen (2 × 17,50 €) ergeben 54 € Vorleistung vor der 45-€-Gutschrift; auf 12 Monate gerechnet (19 € + 105 € für 6 Aktionsmonate + 210 € für 6 Normalmonate) zahlen Sie 334 € ohne Link bzw. 289 € netto mit der 45-€-Prämie."
         ],
         "comparisonTable": {
@@ -296720,7 +296720,7 @@ const reviewsChunk2: unknown[] = [
               "-"
             ]
           ],
-          "caption": "Tarife für Berlin plus offizielle 6-Monats-Regel der Black-Friday-/Cyber-Monday-Aktion in Deutschland (geprüft am 28.11.2026)."
+          "caption": "Berliner Bestellabfrage vom 23.11.2026 kombiniert mit der am 28.11.2026 im offiziellen Regelwerk bestätigten 6-Monats-Aktionsdauer in Deutschland."
         },
         "simulator": {
           "title": "Schneller Rechner: 2 Zyklen und 12 Monate (100 Mbit/s)",
@@ -296793,7 +296793,7 @@ const reviewsChunk2: unknown[] = [
         "postParagraphs": [
           "Auf sechs Monate gerechnet kostet der 100-Mbit/s-Tarif 105 €, der 200-Mbit/s-Tarif 165 € und der Max 225 €, bevor ab Monat 7 der reguläre Tarif greift. Wie schnell die kompakte Antenne samt Router Mini im Alltag eingerichtet ist, zeigt unser [Testbericht zu Hause mit der Starlink Mini X](/de/reviews/starlink-mini-x-test-zuhause-erste-eindruecke)."
         ],
-        "emphasis": "Bei 100 Mbit/s in Berlin fallen 19 € am Bestelltag und 17,50 €/Monat in den ersten sechs Monaten an (54 € bis zum Ende des zweiten Zyklus vor der 45-€-Gutschrift, und 289 € netto über volle 12 Monate).",
+        "emphasis": "Auf Basis der Berliner Abfrage vom 23. November und der bestätigten 6-Monats-Regel fallen beim 100-Mbit/s-Tarif 19 € am Bestelltag und 17,50 €/Monat in den ersten sechs Monaten an (54 € bis zum Ende des zweiten Zyklus vor der Gutschrift, und 289 € netto über 12 Monate bei 45 € Empfehlungsprämie).",
         "links": [
           {
             "label": "Rabatt und Empfehlungsprämie für meine Adresse prüfen",
@@ -296888,7 +296888,7 @@ const reviewsChunk2: unknown[] = [
         ],
         "links": [
           {
-            "label": "starlink.com mit aktiviertem 45-€-Empfehlungslink öffnen",
+            "label": "starlink.com über den offiziellen Empfehlungslink öffnen",
             "href": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
             "sponsored": true
           }
@@ -296897,10 +296897,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Häufige Fragen",
         "bullets": [
-          "Hat Starlink einen Gutscheincode? Nein. Statt eines Codes nutzt Starlink Empfehlungslinks: Neukunden über Cecílias Link erhalten in Deutschland 45 € Rechnungsgutschrift nach zwei bezahlten Monatszyklen, und die empfehlende Person bekommt denselben Betrag.",
+          "Hat Starlink einen Gutscheincode? Nein. Statt eines Codes nutzt Starlink Empfehlungslinks: Neukunden über Cecílias Link erhalten nach zwei bezahlten Monatszyklen eine Rechnungsgutschrift (45 € in Deutschland, sofern dieser Betrag in der über den Link geöffneten Bestellung vor Zahlung angezeigt wird), und die empfehlende Person bekommt denselben Betrag.",
           "Was bietet Starlink von Black Friday bis Cyber Monday in Deutschland? Laut offiziellem Aktionsartikel erhalten Neukunden in ausgewählten Gebieten Deutschlands 50 % Rabatt für die ersten 6 Monate auf Privathaushalt 100 Mbit/s, 200 Mbit/s und Max inklusive Mietoptionen.",
-          "Lässt sich der Empfehlungslink mit den 50 % kombinieren? Beide Vorteile stehen als getrennte Posten in der Bestellung: Die 50 % halbieren die ersten sechs Monatsraten, während die 45-€-Prämie nach zwei bezahlten Zyklen gutgeschrieben wird.",
-          "Was zahle ich vor der Prämie und über 12 Monate? Beim 100-Mbit/s-Beispiel in Berlin summieren sich Versand (19 €) und die ersten zwei Monatsraten (17,50 € × 2) auf 54 € vor Eingang der 45 € Gutschrift; über 12 Monate (6 Monate zu 17,50 € + 6 Monate zu 35 €) liegen die Nettokosten mit Link bei 289 € statt 334 €.",
+          "Lässt sich der Empfehlungslink mit den 50 % kombinieren? Beide Vorteile laufen über getrennte Posten: Die 50 % reduzieren die ersten sechs Monatsraten, während die Empfehlungsgutschrift nach zwei bezahlten Zyklen gutgeschrieben wird. Da unsere Prüfung vom 28. November ohne Öffnen des Empfehlungslinks erfolgte, prüfen Sie vor dem Bezahlen den grünen Empfehlungshinweis und den Betrag direkt in Ihrer Bestellung.",
+          "Was zahle ich vor der Prämie und über 12 Monate? Auf Basis der Berliner Abfrage vom 23. November (100 Mbit/s) und der 6-Monats-Regel summieren sich Versand (19 €) und die ersten zwei Monatsraten (17,50 € × 2) auf 54 € vor Eingang der Gutschrift; über 12 Monate (6 Monate zu 17,50 € + 6 Monate zu 35 €) liegen die Nettokosten bei angezeigter 45-€-Prämie bei 289 € statt 334 €.",
           "Gibt es beim Miet-Kit eine Mindestvertragslaufzeit? Nein, der Vertrag verlängert sich monatlich und ist gebührenfrei kündbar, das Miet-Kit muss bei Kündigung aber zurückgesendet werden.",
           "Kann ich Starlink 30 Tage testen? Ja. Bei Kündigung und unbeschädigter Rücksendung innerhalb von 30 Tagen erstattet Starlink die Zahlung.",
           "Wann endet die Aktion? Der 50-%-Rabatt über sechs Monate endet direkt nach dem Cyber Monday (frühmorgens UTC beim Übergang in den Dezember; Japan und Südkorea haben eigene 50-%-Angebote auf Tarif und Hardware), während unser Empfehlungslink dauerhaft gültig bleibt, solange Starlinks Empfehlungsprogramm läuft."
@@ -296908,13 +296908,13 @@ const reviewsChunk2: unknown[] = [
       }
     ],
     "cta": {
-      "text": "Kombinieren Sie die Aktion von Black Friday bis Cyber Monday in ausgewählten Gebieten Deutschlands mit der Empfehlungsgutschrift auf die Rechnung (45 € in Deutschland laut Bestellanzeige) nach zwei pünktlich bezahlten Monatszyklen. Die Adressprüfung ist kostenlos und ohne Karte möglich.",
+      "text": "Kombinieren Sie die Aktion von Black Friday bis Cyber Monday in ausgewählten Gebieten Deutschlands mit der Empfehlungsgutschrift nach zwei pünktlich bezahlten Monatszyklen (45 € in Deutschland, maßgeblich ist der in Ihrer über den Link geöffneten Bestellung angezeigte Betrag). Die Adressprüfung ist kostenlos und ohne Karte möglich.",
       "label": "Adresse kostenlos über den offiziellen Empfehlungslink prüfen",
       "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
       "sponsored": true
     },
     "affiliate": "starlink",
-    "editorialNote": "Preise von den Bestellseiten der offiziellen Website gelesen, ohne den Kauf abzuschließen. Die Summen über 3 Monate sind Rechnungen von uns. Wir nehmen am Empfehlungsprogramm teil und erhalten möglicherweise eine Prämie, wenn Sie über unseren Link abonnieren und die Regeln erfüllen.",
+    "editorialNote": "Berliner Bestellpreise am 23. November 2026 gelesen und 6-Monats-Aktionsdauer am 28. November 2026 im offiziellen Regelwerk geprüft, jeweils ohne Kaufabschluss und ohne Öffnen des Empfehlungslinks. Die 2-Zyklen- und 12-Monats-Summen sind eigene Beispielrechnungen. Wir nehmen am Empfehlungsprogramm teil und erhalten möglicherweise eine Prämie, wenn Sie über unseren Link abonnieren und die Regeln erfüllen.",
     "relatedArticles": [
       {
         "slug": "starlink-mini-x-test-zuhause-erste-eindruecke"
@@ -298329,8 +298329,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Risposta rapida",
         "paragraphs": [
-          "Dal Black Friday al Cyber Monday (verifica del 28 novembre 2026; chiusura ufficiale il 1° dicembre 2026 alle 08:00 UTC, indicata come 30 novembre sul banner), [Starlink](/it/coupons/starlink) offre ai nuovi clienti Residenziale in aree selezionate d'Italia il 50% di sconto sul canone per i primi 6 mesi — a partire da 17,50 €/mese per il 100 Mbps con kit a noleggio a 0 € e 19 € di spedizione oggi.",
-          "Aprendo l'ordine dal nostro link di invito, i nuovi abbonati idonei aggiungono 45 € di credito in fattura in Italia (secondo l'importo mostrato nell'ordine) dopo due cicli mensili completi pagati in regola, senza scontare la spedizione iniziale. Controlla il tuo indirizzo qui sotto e leggi anche la nostra [prova a casa di Starlink Mini X con Router Mini](/it/reviews/starlink-mini-x-prova-a-casa-prime-impressioni)."
+          "Dal Black Friday al Cyber Monday (chiusura ufficiale il 1° dicembre 2026 alle 08:00 UTC, indicata come 30 novembre sul banner), il regolamento ufficiale [Starlink](/it/coupons/starlink) verificato il 28 novembre 2026 conferma per i nuovi clienti Residenziale in aree selezionate d'Italia il 50% di sconto per i primi 6 mesi — sulla quotazione di Milano rilevata il 23 novembre, da 17,50 €/mese per il 100 Mbps con kit a noleggio a 0 € e 19 € di spedizione oggi.",
+          "Aprendo l'ordine dal nostro link di invito, i nuovi abbonati idonei aggiungono un credito in fattura dopo due cicli mensili completi pagati in regola (45 € in Italia, subordinato all'importo effettivamente mostrato nell'ordine aperto dal link prima del pagamento), senza scontare la spedizione iniziale. Controlla il tuo indirizzo qui sotto e leggi anche la nostra [prova a casa di Starlink Mini X con Router Mini](/it/reviews/starlink-mini-x-prova-a-casa-prime-impressioni)."
         ],
         "links": [
           {
@@ -298343,7 +298343,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "I tre piani in Italia: 6 mesi al 50% e conto sui 12 mesi",
         "paragraphs": [
-          "Il 28 novembre 2026 il regolamento ufficiale Starlink („Black Friday Residential Service Promotion“) ha confermato anche per l'Italia lo sconto del 50% per i primi 6 mesi (dal Black Friday al Cyber Monday) sui piani Residenziale 100 Mbps, 200 Mbps e Max incluse le opzioni a noleggio. Sui prezzi rilevati per Milano (Piazza del Duomo), il 100 Mbps scende a 17,50 €/mese invece di 35 €, il 200 Mbps a 22,50 € invece di 45 € e il Max a 32,50 € invece di 65 € (con installazione professionale a 0 €), tutti con kit a noleggio a 0 € e 19 € di spedizione oggi.",
+          "Il 28 novembre 2026 il regolamento ufficiale aggiornato di Starlink („Black Friday Residential Service Promotion“) ha confermato per l'Italia la durata di 6 mesi dello sconto del 50% (dal Black Friday al Cyber Monday) sui piani Residenziale 100 Mbps, 200 Mbps e Max incluse le opzioni a noleggio. Sui prezzi rilevati il 23 novembre 2026 per Milano (Piazza del Duomo), il 100 Mbps scende a 17,50 €/mese invece di 35 €, il 200 Mbps a 22,50 € invece di 45 € e il Max a 32,50 € invece di 65 € (con installazione professionale a 0 €), tutti con kit a noleggio a 0 € e 19 € di spedizione oggi.",
           "Poiché i 45 € di bonus invito arrivano dopo due cicli mensili pagati e dal settimo mese torna il canone standard, sul 100 Mbps vale guardare entrambi i totali: spedizione (19 €) più i primi due cicli (17,50 € × 2) sommano 54 € anticipati prima del credito di 45 €; sull'intero primo anno (19 € + 105 € per 6 mesi scontati + 210 € per 6 mesi a tariffa piena) si spendono 334 € senza link oppure 289 € netti con i 45 € di invito."
         ],
         "comparisonTable": {
@@ -298384,7 +298384,7 @@ const reviewsChunk2: unknown[] = [
               "-"
             ]
           ],
-          "caption": "Tariffe lette per Milano unite alla durata ufficiale di 6 mesi prevista dal regolamento Black Friday / Cyber Monday in Italia."
+          "caption": "Tariffe rilevate a Milano il 23 novembre 2026 unite alla durata ufficiale di 6 mesi confermata nel regolamento aggiornato il 28 novembre 2026."
         },
         "simulator": {
           "title": "Simulatore rapido: 2 cicli e 12 mesi (100 Mbps)",
@@ -298457,7 +298457,7 @@ const reviewsChunk2: unknown[] = [
         "postParagraphs": [
           "Dopo i primi 6 mesi il canone torna a 35 €, 45 € o 65 € al mese. Se vuoi vedere come si comporta sul campo l'antenna compatta abbinata al Router Mini attraverso muri spessi, leggi la nostra [prova reale a casa di Starlink Mini X](/it/reviews/starlink-mini-x-prova-a-casa-prime-impressioni)."
         ],
-        "emphasis": "A Milano il 100 Mbps richiede 19 € oggi e 17,50 €/mese per i primi sei mesi: sono 54 € versati prima dell'accredito dei 45 €, e 289 € netti sull'intero arco di 12 mesi.",
+        "emphasis": "Sulla quotazione di Milano del 23 novembre con i 6 mesi confermati dal regolamento aggiornato, il 100 Mbps richiede 19 € oggi e 17,50 €/mese per sei mesi: sono 54 € versati prima del credito, e 289 € netti su 12 mesi se l'ordine col link mostra il bonus da 45 €.",
         "links": [
           {
             "label": "Controlla sconto e bonus di invito al tuo indirizzo",
@@ -298475,7 +298475,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-order-referral-applied-en.webp",
           "alt": "Schermata d'ordine del sito ufficiale Starlink con il messaggio Referral Code Applied, che indica che iscrivendoti con questo codice tu e il tuo amico ricevete 100 dollari a testa, in denaro o credito di servizio",
-          "caption": "Ordine sul sito ufficiale con il link di invito applicato (esempio statunitense; in Italia il bonus è di 45 €).",
+          "caption": "Ordine sul sito ufficiale con il link di invito applicato (esempio statunitense; in Italia controlla l'importo mostrato nel tuo ordine aperto dal link).",
           "aspectRatio": 0.8747,
           "objectFit": "contain"
         }
@@ -298552,7 +298552,7 @@ const reviewsChunk2: unknown[] = [
         ],
         "links": [
           {
-            "label": "Apri starlink.com con il link di invito da 45 € applicato",
+            "label": "Apri starlink.com tramite il link ufficiale di invito",
             "href": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
             "sponsored": true
           }
@@ -298561,10 +298561,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Domande frequenti",
         "bullets": [
-          "Starlink ha un codice sconto? No. Starlink utilizza link di invito anziché codici: con il link di Cecília, i nuovi clienti idonei in Italia ricevono 45 € di credito in fattura dopo due cicli mensili pagati, e chi invita riceve lo stesso importo.",
+          "Starlink ha un codice sconto? No. Starlink utilizza link di invito anziché codici: con il link di Cecília, i nuovi clienti idonei ricevono un credito in fattura dopo due cicli mensili pagati (45 € in Italia, subordinato al valore mostrato nell'ordine aperto dal link prima di pagare), e chi invita riceve lo stesso importo.",
           "Qual è l'offerta Starlink dal Black Friday al Cyber Monday in Italia? Nelle aree selezionate d'Italia, il regolamento ufficiale prevede il 50% di sconto sul canone Residenziale per i primi 6 mesi, abbinato al kit a noleggio a 0 €.",
-          "Il bonus di invito si somma al 50%? Compaiono come voci distinte: il 50% dimezza le prime sei mensilità, mentre il credito di 45 € matura dopo due cicli mensili completi pagati in regola.",
-          "Quanto si spende prima del bonus e in 12 mesi? Sulla quotazione di Milano per il 100 Mbps, spedizione (19 €) e prime due mensilità (17,50 € × 2) sommano 54 € prima dell'accredito dei 45 €; sui 12 mesi completi (6 mesi a 17,50 € + 6 mesi a 35 €) il costo netto è di 289 € con l'invito (334 € senza link).",
+          "Il bonus di invito si somma al 50%? Sono voci distinte: il 50% dimezza le prime sei mensilità, mentre il credito matura dopo due cicli completi pagati. Poiché la verifica del 28 novembre è stata eseguita senza aprire il link di invito, controlla l'avviso verde e l'importo direttamente nel riepilogo del tuo ordine prima del pagamento.",
+          "Quanto si spende prima del bonus e in 12 mesi? Sulla quotazione di Milano letta il 23 novembre per il 100 Mbps, con i 6 mesi confermati dal regolamento aggiornato, spedizione (19 €) e prime due mensilità (17,50 € × 2) sommano 54 € prima del credito; sui 12 mesi completi (6 mesi a 17,50 € + 6 mesi a 35 €) il costo netto è di 289 € se l'ordine tramite link conferma i 45 € (334 € senza link).",
           "C'è un vincolo contrattuale sul noleggio? No, l'abbonamento è senza vincolo annuale e con 30 giorni di prova, ma l'antenna va restituita integra in caso di disdetta.",
           "Posso aggiungere l'invito dopo aver pagato? No. Vale esclusivamente aprendo l'ordine dal link prima del pagamento.",
           "Fino a quando dura la promozione? Lo sconto del 50% per sei mesi chiude subito dopo il Cyber Monday (mattina UTC all'inizio di dicembre; Giappone e Corea del Sud seguono una promo locale separata del 50% su piano e kit), mentre il nostro link di invito resta valido tutto l'anno finché esiste il programma ufficiale Starlink."
@@ -298574,13 +298574,13 @@ const reviewsChunk2: unknown[] = [
     "pros": [],
     "cons": [],
     "cta": {
-      "text": "Combina la promozione dal Black Friday al Cyber Monday nelle aree idonee in Italia con il credito di invito in fattura (45 € in Italia, confermato nella schermata d'ordine) dopo due cicli mensili completi pagati puntualmente. Verificare l'indirizzo è gratis e non chiede carta.",
+      "text": "Combina la promozione dal Black Friday al Cyber Monday nelle aree idonee in Italia con il credito di invito in fattura dopo due cicli mensili completi pagati puntualmente (45 € in Italia, subordinato all'importo mostrato nel tuo ordine aperto dal link). Verificare l'indirizzo è gratis e non chiede carta.",
       "label": "Verifica gratis l'indirizzo col link ufficiale di invito",
       "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
       "sponsored": true
     },
     "affiliate": "starlink",
-    "editorialNote": "Prezzi letti nelle pagine d'ordine del sito ufficiale, senza completare l'acquisto. Partecipiamo al programma di invito di Starlink e possiamo ricevere una ricompensa se ti abboni tramite il nostro link e rispetti le regole.",
+    "editorialNote": "Prezzi di Milano letti nella schermata d'ordine del 23 novembre 2026 e durata dei 6 mesi verificata nel regolamento ufficiale aggiornato il 28 novembre 2026, senza completare acquisti né aprire il link di invito. Partecipiamo al programma di invito di Starlink e possiamo ricevere una ricompensa se ti abboni tramite il nostro link e rispetti le regole.",
     "relatedArticles": [
       {
         "slug": "starlink-mini-x-prova-a-casa-prime-impressioni"
@@ -299987,8 +299987,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "クイックアンサー",
         "paragraphs": [
-          "11月28日時点の日本公式サイト（starlink.com/jp）では、欧米の「6か月間50%オフ（ブラックフライデー〜サイバーマンデー）」とは別枠の日本独自オファーとして、サービスプランとキット本体の50%オフが11月30日まで案内されています。東京駅の住所ではホームプランが月3,550円（通常7,100円）、ミニキットレンタル0円（当日配送3,000円）でした。",
-          "さらに私たちの紹介リンク経由で新規契約し、請求サイクル2回分を完了すると、7,000円分の請求額クレジットを受け取れます（配送3,000円＋最初の2か月分7,100円＝計10,100円の支払い後に付与され、キット初期費用は下がりません）。[Starlink](/ja/coupons/starlink)の紹介ルールとあわせ、実機の設置・速度を検証した[Starlink Mini Xと小型ルーターの自宅テスト](/ja/reviews/starlink-mini-x-home-test-ja)もご覧ください。"
+          "11月28日時点の日本公式サイト（starlink.com/jp）では、欧米の「6か月間50%オフ（ブラックフライデー〜サイバーマンデー）」とは別枠の日本独自オファーとして、サービスプランとキット本体の50%オフが11月30日まで案内されています。11月23日に東京駅の住所で読んだ注文画面では、ホームプランが月3,550円（通常7,100円）、ミニキットレンタル0円（当日配送3,000円）でした。",
+          "さらに私たちの紹介リンクから開いた注文に特典表示が出ていることを確認して新規契約し、請求サイクル2回分を期日どおり支払うと、請求額へのクレジット（日本では7,000円が目安。支払い前にリンク経由の注文画面に表示される金額が条件で、当日配送料やキット初期費用は下がりません）を受け取れます。[Starlink](/ja/coupons/starlink)の紹介ルールとあわせ、実機の設置・速度を検証した[Starlink Mini Xと小型ルーターの自宅テスト](/ja/reviews/starlink-mini-x-home-test-ja)もご覧ください。"
         ],
         "links": [
           {
@@ -300002,7 +300002,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "東京の注文画面：割引価格と通常価格",
         "paragraphs": [
           "11月23日に、東京駅の住所で注文画面を読みました。購入は完了していません。日本ではホームプランのみで、月額は通常7,100円のところ、50%オフで3,550円でした。ミニキットと小型ルーターのレンタルはどちらも0円、月額のキット料金も0円で、本日のお支払いは配送料の3,000円でした。",
-          "紹介リンクから開いた注文で、日本の紹介特典は7,000円です。請求サイクルを2回支払い終えたあとに請求へのクレジットとして付与され、割引後の月額3,550円なら約2か月分、通常月額7,100円でも約1か月分をまかなえます（キットの価格は下がりません）。注文前の段階でリンクを開いて住所を入力するだけなら請求もカード登録も発生せず、支払い前に紹介の適用を先に固定できます。"
+          "紹介リンクから開いた注文画面に日本の紹介特典（7,000円）が表示されている場合、請求サイクルを2回支払い終えたあとに請求へのクレジットとして付与されます。仮に割引後の月額3,550円が最初の2サイクルとも適用される条件なら、配送3,000円＋2か月分7,100円＝計10,100円の支払い後に7,000円分のクレジットが入る計算になり、通常月額7,100円で推移する場合でも約1か月分をまかなえます（キットや配送の初期費用は下がりません）。リンクを開いて住所を入力するだけなら請求もカード登録も発生せず、支払い前に紹介の適用表示と割引条件を確認できます。"
         ],
         "comparisonTable": {
           "headers": [
@@ -300105,7 +300105,7 @@ const reviewsChunk2: unknown[] = [
         "postParagraphs": [
           "注文画面の説明では、11月30日までに注文すれば割引後の月額料金が続くとされています。ただし将来の料金は変わることがあるので、長く使う予定なら通常価格の7,100円でも計算してください。なお、紹介リンクから画面を開いて住所を調べるだけでは料金は発生しないため、まずはご自身の住所で適用状況を見比べてから判断できます。"
         ],
-        "emphasis": "表の数字では、東京駅の住所の注文は本日の支払いが3,000円で、ホームプランは月3,550円です。紹介特典の7,000円（割引後約2か月分相当）は請求サイクルが2回完了したあとに付与されるため、それまでの請求は自己負担になります。",
+        "emphasis": "11月23日に東京駅の住所で読んだ注文画面では本日の支払いが配送3,000円、ホームプランが月3,550円でした。紹介クレジット（日本は7,000円目安、リンク経由の注文画面での表示が条件）は2回の請求サイクル完了後に付与されるため、それまでの請求（割引月額が2サイクル続く条件なら配送込み計10,100円）は自己負担になります。",
         "links": [
           {
             "label": "紹介リンクで住所の支払額と特典を確認する",
@@ -300209,25 +300209,25 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "よくある質問",
         "bullets": [
-          "Starlinkに割引コードはありますか？ ありません。Starlinkにクーポンはありません。Ceciliaの紹介リンクから登録した人は、日本では2か月の利用後に7,000円が請求へのクレジットとして付与され、紹介した人も同じ額を受け取ります。",
+          "Starlinkに割引コードはありますか？ ありません。Starlinkにクーポンはなく、Ceciliaの紹介リンクから注文を開いて支払い前に特典表示を確認した新規契約者が、2回の請求サイクル完了後に請求クレジット（日本では7,000円目安、注文画面に表示される金額が条件）を受け取れます。紹介した側にも同額が入ります。",
           "Starlinkにブラックフライデーのセールはありますか？ はい。東京の注文画面では、ホームプランが50%オフの月3,550円で、ミニキットはレンタル0円でした。11月30日までに注文した場合の案内です。",
-          "紹介はオファーと併用できますか？ 注文画面では別の行として表示されます。両方が出るかは、あなたの注文画面で確認してください。特典は、資格を満たし、請求サイクルが2回完了したあとに付与されます。",
+          "紹介はオファーと併用できますか？ 注文画面では別の項目として扱われます。11月28日の公開調査では紹介リンクを開かずにキャンペーン条件を確認しているため、必ずご自身で紹介リンクから注文画面を開き、50%オフと紹介特典の両方が支払い前に表示されるか確認してください。",
           "注文時にいくら請求されますか？ 東京駅の住所で読んだ画面では、本日のお支払いは配送料の3,000円でした。",
           "キットはレンタルですか？ はい。初期費用0円、月額0円のレンタルで、キャンセル時に返却する条件です。",
           "契約の前に試せますか？ はい。キャンセルしてキットを破損のない状態で30日以内に返却すると、キットと最初の月の料金が返金されます。",
           "支払いのあとで紹介を追加できますか？ できません。紹介リンクから開いた注文で、支払いの前に適用されたものだけが対象です。",
-          "申込期限はいつですか？ 2つの期限が分かれています。ホーム50%オフとレンタル0円のブラックフライデー割引は11月30日までの注文が対象です。一方、紹介リンクによる7,000円特典は11月末で終わるものではなく、Starlink公式の紹介プログラムが続く限り利用できます（支払い前の適用と2回の請求サイクル完了が条件）。"
+          "申込期限はいつですか？ 2つの期限が分かれています。日本のホーム50%オフとレンタル0円の案内は11月30日までの注文が対象です。一方、紹介リンクによる請求クレジット（注文画面での表示と2回の請求サイクル完了が条件）はStarlink公式の紹介プログラムが続く限り利用できます。"
         ]
       }
     ],
     "cta": {
-      "text": "日本の新規契約では期間限定のキャンペーン価格に加え、紹介リンク経由で2回の請求サイクル完了後に7,000円分のクレジットが付与されます。紹介プログラムが続く限り有効で、住所の確認だけなら請求もカード登録も不要です。",
+      "text": "日本の期間限定キャンペーンに加え、紹介リンクから開いた注文画面で特典適用を確認して2回の請求サイクルを完了すると、請求クレジット（日本は7,000円目安、注文画面の表示額が条件）が付与されます。住所の確認だけなら請求もカード登録も不要です。",
       "label": "紹介リンクで住所の条件と紹介クレジットを確認する",
       "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
       "sponsored": true
     },
     "affiliate": "starlink",
-    "editorialNote": "公式サイトの注文画面で価格を確認しました。購入は完了していません。紹介プログラムに参加しており、私たちのリンクから登録して条件を満たすと、報酬を受け取る場合があります。",
+    "editorialNote": "東京の注文画面数値は2026年11月23日、11月30日までのキャンペーン案内は11月28日に紹介リンクを開かずに公式サイトで確認しました（購入は未完了）。紹介プログラムに参加しており、リンク経由で条件を満たすと報酬を受け取る場合があります。",
     "relatedArticles": [
       {
         "slug": "starlink-mini-x-home-test-ja"
@@ -301602,8 +301602,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "빠른 답변",
         "paragraphs": [
-          "11월 28일 기준 한국 공식 사이트(starlink.com/kr)는 북미·유럽의 6개월 주거용 프로모션과 별도로, 한국 자체 오퍼로서 서비스 요금제와 하드웨어 모두 50% 할인을 11월 30일까지 안내하고 있습니다(서울시청 주소 기준 100Mbps 월 ₩34,000·정가 ₩68,000, 미니 키트 구매 ₩160,000, 배송·세금 포함 오늘 결제액 ₩192,000).",
-          "여기에 저희 추천 링크로 처음 가입해 두 번의 전체 청구 주기를 정상 납부하면 청구서 크레딧(한국 65,000원, 결제 전 주문 화면에서 최종 금액 확인; 초기 결제 ₩192,000 및 두 달치 요금 ₩68,000 납부 뒤 반영)을 추가로 받습니다. [스타링크 추천 안내](/ko/coupons/starlink)와 함께 실제 속도·메시 연결을 검증한 [Starlink Mini X 및 미니 라우터 자택 테스트](/ko/reviews/starlink-mini-x-home-test-ko)도 참고하세요."
+          "11월 28일 기준 한국 공식 사이트(starlink.com/kr)는 북미·유럽의 6개월 주거용 프로모션과 별도로, 한국 자체 오퍼로서 서비스 요금제와 하드웨어 모두 50% 할인을 11월 30일까지 안내하고 있습니다(11월 23일 서울시청 주소 조회 기준 100Mbps 월 ₩34,000·정가 ₩68,000, 미니 키트 구매 ₩160,000, 배송·세금 포함 첫날 결제액 ₩192,000).",
+          "여기에 저희 추천 링크로 주문을 열어 결제 전 혜택 표시를 확인하고 두 번의 전체 청구 주기를 정상 납부하면 청구서 크레딧(한국 65,000원 기준, 추천 링크로 연 주문 화면에 표시되는 금액에 따르며 초기 키트·배송 결제액은 깎이지 않음)을 추가로 받습니다. [스타링크 추천 안내](/ko/coupons/starlink)와 함께 실제 속도·메시 연결을 검증한 [Starlink Mini X 및 미니 라우터 자택 테스트](/ko/reviews/starlink-mini-x-home-test-ko)도 참고하세요."
         ],
         "links": [
           {
@@ -301617,7 +301617,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "서울 주문 화면: 할인가와 정가",
         "paragraphs": [
           "11월 23일에 서울시청 주소로 주문 화면을 읽었습니다. 결제는 완료하지 않았습니다. 주거용 100Mbps는 정가 월 ₩68,000이 50% 할인된 ₩34,000이었고, 맥스는 정가 ₩93,000이 ₩46,500이었습니다. 한국에서는 키트를 임대하지 않고 구매합니다. 미니 키트는 ₩160,000(정가 약 ₩290,909에서 50% 할인, 세금 별도), 스탠다드 4 X는 ₩275,000이었습니다.",
-          "미니 키트와 100Mbps를 고르면 오늘 결제액은 배송비 ₩29,091과 세금 ₩17,455를 포함해 ₩192,000이었고, 맥스와 스탠다드 4 X는 ₩307,000이었습니다. 추천 크레딧은 국가마다 다르며 한국은 65,000원입니다(추천 링크로 연 주문 화면에 표시됩니다). 이 65,000원은 50% 할인된 100Mbps 월 34,000원 기준으로 거의 2개월분 요금에 해당합니다. 보상은 두 번의 결제 주기를 모두 납부한 뒤 청구서 크레딧으로 들어오며, 키트 구매 가격을 낮추지는 않습니다. 스타링크가 현금 지급을 제공하는 지역에서는 그 옵션이 계정에 표시됩니다."
+          "11월 23일 조회 기준 미니 키트와 100Mbps를 고르면 첫날 결제액은 배송비 ₩29,091과 세금 ₩17,455를 포함해 ₩192,000이었고, 맥스와 스탠다드 4 X는 ₩307,000이었습니다. 추천 크레딧은 국가마다 다르며 한국 기준 금액은 65,000원입니다(반드시 추천 링크로 연 본인 주문 화면에서 결제 전 표시 금액을 확인해야 합니다). 만약 100Mbps의 50% 할인가(월 ₩34,000)가 첫 두 청구 주기 모두에 그대로 적용되는 조건이라면, 첫날 결제액과 두 달치 요금을 정상 납부한 뒤 들어오는 65,000원 크레딧은 할인 월 요금 거의 2개월분에 해당합니다(키트 구매가는 낮추지 않음)."
         ],
         "comparisonTable": {
           "headers": [
@@ -301829,9 +301829,9 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "자주 묻는 질문",
         "bullets": [
-          "스타링크에 할인 코드가 있나요? 없습니다. 스타링크에는 쿠폰이 없습니다. 세실리아의 추천 링크로 가입하면 두 달 이용 뒤 청구서 크레딧으로 보상을 받고, 추천한 사람도 같은 금액을 받습니다. 금액은 국가마다 다르며, 예를 들어 한국에서는 65,000원입니다.",
+          "스타링크에 할인 코드가 있나요? 없습니다. 쿠폰 코드 대신 추천 링크로 작동하며, 세실리아의 추천 링크로 주문을 열어 결제 전 적용 안내를 확인한 신규 고객은 두 청구 주기 완납 후 청구서 크레딧(한국 65,000원 기준, 주문 화면 표시 금액에 따름)을 받고 추천인도 같은 금액을 받습니다.",
           "스타링크 블랙프라이데이 할인이 있나요? 네. 한국 주문 화면에서 주거용 100Mbps는 50% 할인된 월 34,000원이었고, 하드웨어에도 50% 할인이 적용되었습니다. 신청 기한은 본인 주소와 요금제를 선택한 뒤 확인하세요.",
-          "추천 보상은 할인과 함께 쓸 수 있나요? 주문에서 별도의 줄로 나옵니다. 보상은 추천 조건을 채우면 받고, 금액은 주문 화면에서 확인합니다. 한국 주문에서 두 혜택이 함께 표시되는지는 본인 주소로 확인하세요.",
+          "추천 보상은 할인과 함께 쓸 수 있나요? 주문 화면에서 별도 항목으로 처리됩니다. 11월 28일 공개 점검에서는 추천 링크를 열지 않고 프로모션 문구만 확인했으므로, 반드시 추천 링크로 본인 주소의 주문 화면을 열어 50% 할인과 추천 크레딧 안내가 함께 표시되는지 결제 전에 확인하세요.",
           "주문할 때 얼마를 내나요? 서울시청 주소로 미니 키트와 100Mbps를 고른 주문의 결제 금액은 ₩192,000이었습니다.",
           "키트는 임대인가요, 구매인가요? 한국 주문 화면에서는 키트를 구매하는 방식이었고, 옵션은 미니와 스탠다드였습니다. 한국에서 발행한 카드로만 결제할 수 있습니다.",
           "결정 전에 써 볼 수 있나요? 네. 서비스를 취소하고 키트를 손상 없이 결제일로부터 30일 안에 반납하면 키트와 첫 달 요금이 환불됩니다.",
@@ -301841,13 +301841,13 @@ const reviewsChunk2: unknown[] = [
       }
     ],
     "cta": {
-      "text": "한국의 기간 한정 프로모션과 별도로, 스타링크 공식 추천 프로그램이 운영되는 동안 신규 고객은 추천 링크로 2회 청구 주기를 완납하면 청구서 크레딧(한국 65,000원, 결제 전 주문 화면 확인)을 받을 수 있습니다. 주소 조회만으로는 결제나 카드 입력이 필요 없습니다.",
+      "text": "한국의 기간 한정 프로모션과 별도로, 공식 추천 프로그램이 운영되는 동안 추천 링크로 연 주문 화면에서 혜택 표시를 확인하고 2회 청구 주기를 완납하면 청구서 크레딧(한국 65,000원 기준, 주문 화면 표시 금액 조건)을 받을 수 있습니다. 주소 조회만으로는 결제나 카드 입력이 필요 없습니다.",
       "label": "추천 링크로 내 주소 조건과 크레딧 확인하기",
       "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
       "sponsored": true
     },
     "affiliate": "starlink",
-    "editorialNote": "주문 화면에서 읽은 가격이며, 결제는 완료하지 않았습니다. 저희는 스타링크 추천 프로그램에 참여하고 있어, 저희 링크로 가입하고 규정을 충족하시면 보상을 받을 수 있습니다.",
+    "editorialNote": "서울 주문 화면 수치는 2026년 11월 23일에, 11월 30일까지의 한국 프로모션 안내는 11월 28일에 추천 링크를 열지 않은 공개 화면에서 확인했습니다(결제 미완료). 저희 링크로 가입해 조건을 충족하면 추천 보상을 받을 수 있습니다.",
     "relatedArticles": [
       {
         "slug": "starlink-mini-x-home-test-ko"
@@ -303233,7 +303233,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "Starlink 官網雖無中文介面，但 2026 年 11 月 28 日我們在各國訂購頁核實了最新活動與新客戶推薦抵扣（按時付滿兩個完整計費週期後入帳，不折抵首日運費或設備款）：美國（內華達州卡森城，黑五至網路星期一活動截至 2026 年 12 月 1 日 08:00 UTC／美西 11 月 30 日午夜）住宅前 6 個月享 50% 折扣，100 Mbps 月費降至 US$27.50＋設備租用 US$0（當日運費稅費 US$21.52）＋US$100 推薦抵扣（另美國 Roam 頁面 Mini 套件特價 US$99）；日本（東京，獨立活動截至 11 月 30 日）ホーム方案與設備 50% 折扣，月費 ¥3,550＋租用 ¥0（當日運費 ¥3,000）＋¥7,000 推薦抵扣；馬來西亞（吉隆坡，未記錄黑五折扣）Max 月費 RM 235（租用 RM 0，當日運費 RM 89），100 Mbps 月費 RM 135＋購買 Mini X RM 900（推薦獎勵參考值 RM180，付款前請在訂單頁確認）。",
+          "Starlink 官網雖無中文介面，但我們在 2026 年 11 月 28 日未開啟推薦連結的公開頁面上核實了最新活動規則：美國（內華達州卡森城，11 月 28 日讀取，黑五至網路星期一活動截至 2026 年 12 月 1 日 08:00 UTC／美西 11 月 30 日午夜）住宅前 6 個月享 50% 折扣，100 Mbps 月費 US$27.50＋設備租用 US$0（當日運費稅費 US$21.52，另美國 Roam 頁面 Mini 套件特價 US$99）；日本（東京站地址價格於 11 月 23 日讀取，官網獨立 50% 活動截至 11 月 30 日於 11 月 28 日確認）ホーム月費 ¥3,550＋租用 ¥0（當日運費 ¥3,000）；馬來西亞（吉隆坡，11 月 23 日讀取，無黑五折扣）Max 月費 RM 235（租用 RM 0，當日運費 RM 89），100 Mbps 月費 RM 135＋購買 Mini X RM 900。若透過推薦連結下單並按時付滿兩個完整計費週期，還可疊加新客戶帳單抵扣（如美國 US$100、日本 ¥7,000、馬來西亞參考值 RM180，均以透過推薦連結開啟的訂購頁在付款前實際顯示的金額為準，且不折抵首日運費或設備款）。",
           "請務必區分所在國家的促銷截止時間與長期有效的 [Starlink 推薦計畫](/zh-hant/coupons/starlink)。點擊下方連結輸入安裝地址即可免費查看當地價格，無須填寫付款卡；也可先閱讀我們的 [Starlink Mini X 與 Mini 路由器實測](/zh-hant/reviews/starlink-mini-x-home-test-zh-hant)。"
         ],
         "links": [
@@ -303248,7 +303248,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "三個市場的訂單：月費、設備與當天應付",
         "paragraphs": [
           "比較三個國家時，必須把每個價格與對應國家、期限綁在一起看：在馬來西亞（吉隆坡，11 月 23 日讀取，無黑五折扣），100 Mbps 月費 RM 135、需花 RM 900 購買 Mini X（當天應付 RM 989），而 Max 月費 RM 235、設備 RM 0 租用（當天僅付運費 RM 89）。",
-          "在美國（內華達州卡森城，11 月 28 日讀取，黑五至網路星期一前 6 個月 50% 折扣，截至 12 月 1 日 08:00 UTC），100 Mbps 前 6 個月為 US$27.50/月（第 7 個月起恢復標準價 US$55/月），200 Mbps 為 US$42.50/月（標準價 US$85），Max 為 US$65/月（標準價 US$130，含免費安裝與可選 US$0 Mini 路由器），設備租用 US$0，當天應付 US$21.52：首日加前兩期帳單共先付 US$76.52 後獲 US$100 抵扣，首年 12 個月總計 US$516.52（扣抵 US$100 後淨支出 US$416.52）。在日本（東京，獨立活動截至 11 月 30 日），ホーム月費 ¥3,550（原價 ¥7,100），租用 ¥0，當天付運費 ¥3,000，滿兩期後獲 ¥7,000 帳單抵扣。"
+          "在美國（內華達州卡森城，11 月 28 日讀取，黑五至網路星期一前 6 個月 50% 折扣，截至 12 月 1 日 08:00 UTC），100 Mbps 前 6 個月為 US$27.50/月（第 7 個月起恢復標準價 US$55/月），200 Mbps 為 US$42.50/月（標準價 US$85），Max 為 US$65/月（標準價 US$130，含免費安裝與可選 US$0 Mini 路由器），設備租用 US$0，當天應付 US$21.52：首日加前兩期帳單共先付 US$76.52；若透過推薦連結開啟的訂購頁顯示 US$100 抵扣，首年 12 個月淨支出為 US$416.52（不用連結為 US$516.52）。在日本（東京，11 月 23 日讀取訂單價，本地活動截至 11 月 30 日），ホーム月費 ¥3,550（原價 ¥7,100），租用 ¥0，當天付運費 ¥3,000；若連結訂購頁顯示 ¥7,000 獎勵，則於付滿兩期後入帳。"
         ],
         "comparisonTable": {
           "headers": [
@@ -303283,7 +303283,7 @@ const reviewsChunk2: unknown[] = [
               "當天 ¥3,000（滿兩期抵 ¥7,000）"
             ]
           ],
-          "caption": "各國訂購頁實測數據（美國更新至 11 月 28 日黑五至網一規則；日本與馬來西亞依當地規則列示）。"
+          "caption": "公開訂購頁數據（美國為 11 月 28 日黑五至網一實測；日本與馬來西亞價格為 11 月 23 日讀取，日本 11/30 活動於 11 月 28 日確認；推薦抵扣金額均以透過連結開啟的訂購頁顯示為準）。"
         },
         "simulator": {
           "title": "快速試算",
@@ -303466,10 +303466,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "常見問題",
         "bullets": [
-          "Starlink 有優惠碼嗎？沒有。Starlink 不使用優惠碼，新客戶透過 Cecília 的推薦連結下單並付滿兩個完整計費週期後可獲帳單抵扣（例如美國 US$100、日本 ¥7,000、馬來西亞 RM180，以訂購頁顯示為準），推薦人亦獲同等金額。",
+          "Starlink 有優惠碼嗎？沒有。Starlink 不使用優惠碼，新客戶透過 Cecília 的推薦連結開啟訂單並在付款前看到綠色推薦提示後，按時付滿兩個完整計費週期可獲帳單抵扣（參考值：美國 US$100、日本 ¥7,000、馬來西亞 RM180，概以透過連結開啟的訂購頁實際顯示金額為準），推薦人亦獲同等金額。",
           "黑色星期五到網路星期一各國有什麼折扣？在美國、英國、加拿大、澳洲、歐洲及拉美等 12 個指定市場的選定地區，住宅新客戶前 6 個月享 50% 月費折扣（美國內華達州 100 Mbps 為 US$27.50/月）；日本與韓國提供本地獨立的方案與硬體 50% 折扣；馬來西亞本次未記錄黑五折扣。",
-          "推薦獎勵能與 50% 折扣一起拿嗎？兩者在訂購頁分屬不同項目：促銷折扣降低前幾期月費，推薦抵扣則在按時付滿兩個完整計費週期後記入帳單。",
-          "美國首年和抵扣前一共要付多少？以美國內華達州 100 Mbps 為例，首日 US$21.52 加前兩期月費共先付 US$76.52 才會收到 US$100 抵扣；算上後 6 個月恢復 US$55 標準價，首年 12 個月淨支出為 US$416.52（無推薦連結為 US$516.52）。",
+          "推薦獎勵能與 50% 折扣一起拿嗎？兩者分屬不同機制：促銷折扣降低前幾期月費，推薦抵扣則在付滿兩個完整計費週期後記入帳單。由於我們 11 月 28 日的公開核查未開啟推薦連結，請務必親自從推薦連結進入並在付款前確認兩項提示同時顯示。",
+          "美國首年和抵扣前一共要付多少？以 11 月 28 日美國內華達州 100 Mbps 報價為例，首日 US$21.52 加前兩期月費共先付 US$76.52；算上後 6 個月恢復 US$55 標準價，首年總計 US$516.52，若透過連結開啟的訂購頁確認顯示 US$100 抵扣，則首年淨支出為 US$416.52。",
           "設備是租還是買？依國家與方案而異：美國和日本住宅訂單為 0 元租用（取消須歸還），馬來西亞 100 Mbps 為購買 Mini X、Max 為租用。",
           "訂購前能試用 30 天嗎？可以。在付款到期日起 30 天內取消並完好退回設備，可獲設備與首月費用退款。",
           "優惠什麼時候截止？歐美等市場的黑五至網路星期一前 6 個月 50% 折扣在網路星期一結束時截止（UTC 時間進入 12 月初的清晨），日本與韓國本地 50% 優惠截至 11 月底；而我們的推薦連結只要官方推薦計畫存在就長期有效。"
@@ -303477,13 +303477,13 @@ const reviewsChunk2: unknown[] = [
       }
     ],
     "cta": {
-      "text": "透過我們的官方推薦連結下單，新客戶在按時付滿兩個完整計費週期後可獲帳單抵扣（例如美國 US$100、日本 ¥7,000、馬來西亞 RM180，均以付款前訂單頁顯示金額為準）。查地址完全免費且無須綁卡。",
+      "text": "透過我們的官方推薦連結開啟訂單，新客戶在付款前確認頁面顯示推薦金額並按時付滿兩個完整計費週期後可獲帳單抵扣（如美國 US$100、日本 ¥7,000、馬來西亞 RM180，均以連結訂購頁顯示為準）。查地址免費且無須綁卡。",
       "label": "透過官方推薦連結查詢地址條件與推薦獎勵",
       "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
       "sponsored": true
     },
     "affiliate": "starlink",
-    "editorialNote": "價格與規則取自官方訂購頁面，未完成購買。本站參與 Starlink 推薦計畫，若你透過我們的連結訂購並符合規則，我們可能獲得獎勵。",
+    "editorialNote": "價格讀取自官方公開訂購頁面（美國更新至 11 月 28 日，日本與馬來西亞訂單價讀取於 11 月 23 日；11 月 28 日核查未開啟推薦連結且未完成購買）。本站參與 Starlink 推薦計畫，若你透過連結訂購並符合規則，我們可能獲得獎勵。",
     "relatedArticles": [
       {
         "slug": "starlink-mini-x-home-test-zh-hant"
@@ -304897,7 +304897,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "Starlink 官网虽无中文界面，但 2026 年 11 月 28 日我们在各国订购页核实了最新活动与新客户推荐抵扣（按时付满两个完整计费周期后入账，不抵扣首日运费或设备款）：美国（内华达州卡森城，黑五至网络星期一活动截至 2026 年 12 月 1 日 08:00 UTC／美西 11 月 30 日午夜）住宅前 6 个月享 50% 折扣，100 Mbps 月费降至 US$27.50＋套件租用 US$0（当日运费税费 US$21.52）＋US$100 推荐抵扣（另美国 Roam 页面 Mini 套件特价 US$99）；日本（东京，独立活动截至 11 月 30 日）ホーム方案与设备 50% 折扣，月费 ¥3,550＋租用 ¥0（当日运费 ¥3,000）＋¥7,000 推荐抵扣；马来西亚（吉隆坡，未记录黑五折扣）Max 月费 RM 235（租用 RM 0，当日运费 RM 89），100 Mbps 月费 RM 135＋购买 Mini X RM 900（推荐奖励参考值 RM180，付款前以订单页为准）。",
+          "Starlink 官网虽无中文界面，但我们在 2026 年 11 月 28 日未打开推荐链接的公开页面上核实了最新活动规则：美国（内华达州卡森城，11 月 28 日读取，黑五至网络星期一活动截至 2026 年 12 月 1 日 08:00 UTC／美西 11 月 30 日午夜）住宅前 6 个月享 50% 折扣，100 Mbps 月费 US$27.50＋套件租用 US$0（当日运费税费 US$21.52，另美国 Roam 页面 Mini 套件特价 US$99）；日本（东京站地址价格于 11 月 23 日读取，官网独立 50% 活动截至 11 月 30 日于 11 月 28 日确认）ホーム月费 ¥3,550＋租用 ¥0（当日运费 ¥3,000）；马来西亚（吉隆坡，11 月 23 日读取，无黑五折扣）Max 月费 RM 235（租用 RM 0，当日运费 RM 89），100 Mbps 月费 RM 135＋购买 Mini X RM 900。若通过推荐链接下单并按时付满两个完整计费周期，还可叠加新客户账单抵扣（如美国 US$100、日本 ¥7,000、马来西亚参考值 RM180，均以通过推荐链接打开的订单页在付款前实际显示的金额为准，且不抵扣首日运费或设备款）。",
           "请务必区分所在国家的促销截止时间与长期有效的 [Starlink 推荐计划](/zh-hans/coupons/starlink)。点击下方链接输入安装地址即可免费查看当地价格，无需填写银行卡；也可先阅读我们的 [Starlink Mini X 与 Mini 路由器实测](/zh-hans/reviews/starlink-mini-x-home-test-zh-hans)。"
         ],
         "links": [
@@ -304912,7 +304912,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "三个市场的订单：月费、套件和当天应付",
         "paragraphs": [
           "对比三个国家时，必须把每个价格与对应国家、期限绑在一起看：在马来西亚（吉隆坡，11 月 23 日读取，无黑五折扣），100 Mbps 月费 RM 135、需花 RM 900 购买 Mini X（当天应付 RM 989），而 Max 月费 RM 235、套件 RM 0 租用（当天仅付运费 RM 89）。",
-          "在美国（内华达州卡森城，11 月 28 日读取，黑五至网络星期一前 6 个月 50% 折扣，截至 12 月 1 日 08:00 UTC），100 Mbps 前 6 个月为 US$27.50/月（第 7 个月起恢复标准价 US$55/月），200 Mbps 为 US$42.50/月（标准价 US$85），Max 为 US$65/月（标准价 US$130，含免费安装与可选 US$0 Mini 路由器），套件租用 US$0，当天应付 US$21.52：首日加前两期账单共先付 US$76.52 后获 US$100 抵扣，首年 12 个月总计 US$516.52（扣抵 US$100 后净支出 US$416.52）。在日本（东京，独立活动截至 11 月 30 日），ホーム月费 ¥3,550（原价 ¥7,100），租用 ¥0，当天付运费 ¥3,000，满两期后获 ¥7,000 账单抵扣。"
+          "在美国（内华达州卡森城，11 月 28 日读取，黑五至网络星期一前 6 个月 50% 折扣，截至 12 月 1 日 08:00 UTC），100 Mbps 前 6 个月为 US$27.50/月（第 7 个月起恢复标准价 US$55/月），200 Mbps 为 US$42.50/月（标准价 US$85），Max 为 US$65/月（标准价 US$130，含免费安装与可选 US$0 Mini 路由器），套件租用 US$0，当天应付 US$21.52：首日加前两期账单共先付 US$76.52；若通过推荐链接打开的订单页显示 US$100 抵扣，首年 12 个月净支出为 US$416.52（不用链接为 US$516.52）。在日本（东京，11 月 23 日读取订单价，本地活动截至 11 月 30 日），ホーム月费 ¥3,550（原价 ¥7,100），租用 ¥0，当天付运费 ¥3,000；若链接订单页显示 ¥7,000 奖励，则在付满两期后入账。"
         ],
         "comparisonTable": {
           "headers": [
@@ -304947,7 +304947,7 @@ const reviewsChunk2: unknown[] = [
               "当天 ¥3,000（满两期抵 ¥7,000）"
             ]
           ],
-          "caption": "各国订单页实测数据（美国更新至 11 月 28 日黑五至网一规则；日本与马来西亚按当地规则列示）。"
+          "caption": "公开订购页数据（美国为 11 月 28 日黑五至网一实测；日本与马来西亚价格为 11 月 23 日读取，日本 11/30 活动于 11 月 28 日确认；推荐抵扣金额均以通过链接打开的订单页显示为准）。"
         },
         "simulator": {
           "title": "快速模拟",
@@ -305124,10 +305124,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "常见问题",
         "bullets": [
-          "Starlink 有优惠码吗？没有。Starlink 不使用优惠码，新客户通过 Cecília 的推荐链接下单并付满两个完整计费周期后可获账单抵扣（例如美国 US$100、日本 ¥7,000、马来西亚 RM180，以订单页显示为准），推荐人亦获同等金额。",
+          "Starlink 有优惠码吗？没有。Starlink 不使用优惠码，新客户通过 Cecília 的推荐链接打开订单并在付款前看到绿色推荐提示后，按时付满两个完整计费周期可获账单抵扣（参考值：美国 US$100、日本 ¥7,000、马来西亚 RM180，概以通过链接打开的订单页实际显示金额为准），推荐人亦获同等金额。",
           "黑色星期五到网络星期一各国有什么折扣？在美国、英国、加拿大、澳大利亚、欧洲及拉美等 12 个指定市场的选定地区，住宅新客户前 6 个月享 50% 月费折扣（美国内华达州 100 Mbps 为 US$27.50/月）；日本与韩国提供本地独立的方案与硬件 50% 折扣；马来西亚本次未记录黑五折扣。",
-          "推荐奖励能与 50% 折扣叠加吗？两者在订单页分属不同项目：促销折扣降低前几期月费，推荐抵扣则在按时付满两个完整计费周期后记入账单。",
-          "美国首年和抵扣前一共要付多少？以美国内华达州 100 Mbps 为例，首日 US$21.52 加前两期月费共先付 US$76.52 才会收到 US$100 抵扣；算上后 6 个月恢复 US$55 标准价，首年 12 个月净支出为 US$416.52（无推荐链接为 US$516.52）。",
+          "推荐奖励能与 50% 折扣叠加吗？两者分属不同机制：促销折扣降低前几期月费，推荐抵扣则在付满两个完整计费周期后记入账单。由于我们 11 月 28 日的公开核查未打开推荐链接，请务必亲自从推荐链接进入并在付款前确认两项提示同时显示。",
+          "美国首年和抵扣前一共要付多少？以 11 月 28 日美国内华达州 100 Mbps 报价为例，首日 US$21.52 加前两期月费共先付 US$76.52；算上后 6 个月恢复 US$55 标准价，首年总计 US$516.52，若通过链接打开的订单页确认显示 US$100 抵扣，则首年净支出为 US$416.52。",
           "套件是租还是买？因国家和套餐而异：美国和日本住宅订单为 0 元租用（取消须退回），马来西亚 100 Mbps 为购买 Mini X、Max 为租用。",
           "订购前能试用 30 天吗？可以。在付款到期日起 30 天内取消并完好退回设备，可获设备与首月费用退款。",
           "优惠什么时候截止？欧美等市场的黑五至网络星期一前 6 个月 50% 折扣在网络星期一结束时截止（UTC 时间进入 12 月初的清晨），日本与韩国本地 50% 优惠截至 11 月底；而我们的推荐链接只要官方推荐计划存在就长期有效。"
@@ -305137,13 +305137,13 @@ const reviewsChunk2: unknown[] = [
     "pros": [],
     "cons": [],
     "cta": {
-      "text": "通过我们的官方推荐链接下单，新客户在按时付满两个完整计费周期后可获账单抵扣（例如美国 US$100、日本 ¥7,000、马来西亚 RM180，均以付款前订单页所显示金额为准）。查地址完全免费且无需绑卡。",
+      "text": "通过我们的官方推荐链接打开订单，新客户在付款前确认页面显示推荐金额并按时付满两个完整计费周期后可获账单抵扣（如美国 US$100、日本 ¥7,000、马来西亚 RM180，均以链接订单页显示为准）。查地址免费且无需绑卡。",
       "label": "通过官方推荐链接查询地址条件与推荐奖励",
       "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
       "sponsored": true
     },
     "affiliate": "starlink",
-    "editorialNote": "价格读取自官方订购页，没有完成购买。我们参加 Starlink 推荐计划，如果你通过我们的链接订购并符合规则，我们可能获得奖励。",
+    "editorialNote": "价格读取自官方公开订购页（美国更新至 11 月 28 日，日本与马来西亚订单价读取于 11 月 23 日；11 月 28 日核查未打开推荐链接且未完成购买）。我们参加 Starlink 推荐计划，若你通过链接订购并符合规则，我们可能获得奖励。",
     "relatedArticles": [
       {
         "slug": "starlink-mini-x-home-test-zh-hans"
@@ -325501,7 +325501,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "كم تساوي إحالة شخص ما؟",
         "paragraphs": [
-          "بعد اشتراكك يمكنك إحالة آخرين، وينال المحيل المبلغ نفسه، نقدًا أو رصيد خدمة. وقيمة المكافأة هي ر.ق. 160 في قطر، ود.إ. 150 في الإمارات، ود.أ. 30 في الأردن، ور.ع. 15 في عُمان، ود.ب. 15 في البحرين، ود.ك. 15 في الكويت. وعلى الشخص الذي تحيله أن يُكمل الدورات المطلوبة قبل دفع المكافأة.",
+          "بعد اشتراكك يمكنك إحالة آخرين، وينال المحيل المبلغ نفسه، نقدًا أو رصيد خدمة. وتبلغ القيم المرجعية للمكافأة 160 ر.ق. في قطر، و150 د.إ. في الإمارات، و30 د.أ. في الأردن، و15 ر.ع. في عُمان، و15 د.ب. في البحرين، و15 د.ك. في الكويت (رهنًا بالقيمة المعروضة فعليًا في الطلب المفتوح عبر الرابط أو في حسابك). وعلى الشخص الذي تحيله أن يُكمل الدورات المطلوبة قبل دفع المكافأة.",
           "اطّلع على [كيف يعمل برنامج الإحالة](/ar/reviews/starlink-referral-ar) وتحقق في حسابك من قيمة كل إحالة."
         ]
       },
@@ -325537,9 +325537,9 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "الأسئلة الشائعة",
         "bullets": [
-          "هل لدى Starlink كود خصم؟ لا. لا توجد قسيمة نصية: عبر رابط الإحالة الخاص بـ Cecília يحصل المشترك الجديد المؤهل بعد دورتين شهريتين مدفوعتين على رصيد فاتورة بحسب البلد (مثل 160 ر.ق. في قطر و150 د.إ. في الإمارات و15 ر.ع. في عُمان و100$ في أمريكا و45 يورو في إسبانيا وفرنسا)، وينال المُحيل القيمة نفسها.",
+          "هل لدى Starlink كود خصم؟ لا. لا توجد قسيمة نصية: عبر رابط الإحالة الخاص بـ Cecília يحصل المشترك الجديد المؤهل بعد دورتين شهريتين مدفوعتين على رصيد فاتورة بحسب البلد (مثل 160 ر.ق. في قطر و150 د.إ. في الإمارات و15 ر.ع. في عُمان و100$ في أمريكا و45 يورو في إسبانيا وفرنسا، شريطة ظهور القيمة في الطلب المفتوح عبر الرابط قبل الدفع)، وينال المُحيل القيمة نفسها.",
           "ما عرض الجمعة البيضاء وإثنين السايبر حسب البلد؟ في المناطق المختارة بأمريكا وأوروبا (إسبانيا وفرنسا وإيطاليا وألمانيا وبريطانيا) تحصل الباقات المنزلية الجديدة على خصم 50% لأول 6 أشهر مع جهاز مستأجر بـ 0، بينما لم نسجّل خصمًا موسميًا في عُمان وقطر حيث يُشترى الجهاز بالسعر العادي.",
-          "هل تجتمع الإحالة مع خصم 50%؟ يظهران كبندين مستقلين في الطلب: الخصم يخفض أول ست فواتير شهرية، ورصيد الإحالة يُضاف بعد سداد دورتين كاملتين عبر الرابط.",
+          "هل تجتمع الإحالة مع خصم 50%؟ يعملان كبندين مستقلين: الخصم يخفض أول ست فواتير شهرية، ورصيد الإحالة يُضاف بعد سداد دورتين كاملتين عبر الرابط. وبما أن قراءتنا السعرية بتاريخ 28 نوفمبر أُجريت دون فتح رابط الإحالة، تحقّق بنفسك من ظهور الخصم والإشعار الأخضر للمكافأة في طلبك المفتوح من الرابط قبل السداد.",
           "كم أدفع قبل وصول الرصيد وخلال 12 شهرًا؟ في نيفادا بأمريكا لباقة 100 ميغابت يُدفع 76.52$ خلال الشحن وأول شهرين قبل نزول رصيد 100$، ويبلغ صافي السنة الأولى 416.52$ بعد عودة السعر العادي 55$ في النصف الثاني؛ وفي إسبانيا وفرنسا يُدفع 54 يورو قبل رصيد 45 يورو ويبلغ صافي السنة 289 يورو.",
           "هل الجهاز مجاني؟ في عُمان وقطر يُشترى الجهاز فيبقى ملكك، أما في أمريكا وغرب أوروبا فهو إيجار بـ 0 مقدمًا و0 شهريًا تجب إعادته سليمًا عند الإلغاء.",
           "هل تتوفر تجربة 30 يومًا؟ نعم، إلغاء الخدمة وإعادة الجهاز سليمًا خلال 30 يومًا يتيح استرداد المبلغ المدفوع.",
@@ -325548,7 +325548,7 @@ const reviewsChunk2: unknown[] = [
       }
     ],
     "cta": {
-      "text": "سواء كنت تطلب في عُمان أو قطر أو في أسواق أمريكا وأوروبا المشمولة بعرض الجمعة البيضاء إلى إثنين السايبر، يحصل العملاء الجدد المؤهلون عبر رابط الإحالة بعد سداد دورتَي فوترة كاملتين على رصيد فاتورة بحسب البلد المعروض في صفحة الطلب. فحص العنوان مجاني ولا يطلب بطاقة دفع.",
+      "text": "سواء كنت تطلب في عُمان أو قطر أو في أسواق أمريكا وأوروبا المشمولة بعرض الجمعة البيضاء إلى إثنين السايبر، يحصل العملاء الجدد المؤهلون عبر رابط الإحالة بعد سداد دورتَي فوترة كاملتين على رصيد فاتورة رهنًا بالقيمة المعروضة في الطلب المفتوح عبر الرابط قبل الدفع. فحص العنوان مجاني ولا يطلب بطاقة دفع.",
       "label": "افتح رابط الإحالة الرسمي وتحقّق من سعر عنوانك",
       "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
       "sponsored": true

@@ -276,9 +276,9 @@
     {
       "heading": "Frequently asked questions",
       "bullets": [
-        "Does Starlink have a promo code? No. Starlink uses referral links rather than checkout codes: new customers ordering through Cecília's link earn a bill credit after two paid monthly cycles ($100 in the US or £40 in the UK on eligible orders), and the referrer receives the same amount.",
+        "Does Starlink have a promo code? No. Starlink uses referral links rather than checkout codes: new customers ordering through Cecília's link earn a bill credit after two paid monthly cycles ($100 in the US or £40 in the UK, subject to the reward amount shown on your order opened through the link before payment), and the referrer receives the same amount.",
         "What is Starlink's Black Friday and Cyber Monday deal? In eligible areas of the US (excluding Alaska), UK, Canada, Australia, New Zealand and select European and Latin American countries, new Residential customers get 50% off monthly service for the first 6 months, alongside a $0 / £0 rental kit in rental markets (and a $99 Starlink Mini kit on US Roam).",
-        "Does the referral credit stack with the 50% Residential promo? They appear as separate items: the 50% discount lowers your first six monthly bills, while the referral credit posts after two full paid billing cycles when you start your order from the referral link.",
+        "Does the referral credit stack with the 50% Residential promo? They operate as separate items: the 50% discount lowers your first six monthly bills, while the referral credit posts after two full paid billing cycles. Because our November 28 price check was run without opening the referral link, confirm both the 50% discount and the green referral notice on your own order screen before paying.",
         "How much do I pay before the referral credit arrives, and over 12 months? In our Carson City, NV quote for 100 Mbps, shipping ($21.52) plus the first two discounted bills ($27.50 × 2) totaled $76.52 before the $100 credit arrived; across 12 months (6 promo + 6 standard at $55), the net cost is $416.52 with the referral ($516.52 without).",
         "Is the Starlink kit free? On US and UK Residential orders we checked, the kit is a $0 / £0 rental with no monthly fee, meaning you must return it undamaged if you cancel service.",
         "Can I try Starlink risk-free? Yes. Cancelling service and returning the undamaged kit within 30 days of the payment due date qualifies for a full refund of hardware and first-month service fees.",
@@ -287,13 +287,13 @@
     }
   ],
   "cta": {
-    "text": "Combine Starlink's Black Friday through Cyber Monday Residential promotion in eligible areas with a referral bill credit ($100 in the US or £40 in the UK, confirmed on your order screen) after two full monthly cycles paid on time. Checking your address requires no card.",
+    "text": "Combine Starlink's Black Friday through Cyber Monday Residential promotion in eligible areas with a referral bill credit ($100 in the US or £40 in the UK, subject to the amount shown on your order opened through the link) after two full monthly cycles paid on time. Checking your address requires no card.",
     "label": "Check my address with the official referral link",
     "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
     "sponsored": true
   },
   "affiliate": "starlink",
-  "editorialNote": "Prices read on the official order pages on November 23, 2026, without completing a purchase. We take part in the Starlink referral program and may receive a reward if you subscribe through our link and meet the rules.",
+  "editorialNote": "Prices read on the official public order pages on November 23 and November 28, 2026, without opening the referral link or completing a purchase. We take part in the Starlink referral program and may receive a reward if you subscribe through our link and meet the rules.",
   "relatedArticles": [
     {
       "slug": "starlink-mini-x-home-test-first-impressions"

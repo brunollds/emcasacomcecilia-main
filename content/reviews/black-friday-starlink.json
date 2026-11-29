@@ -272,9 +272,9 @@
     {
       "heading": "Perguntas frequentes",
       "bullets": [
-        "A Starlink tem cupom de desconto? Não. A Starlink não usa código digitável: abrindo o pedido pelo link de indicação da Cecília, novos clientes elegíveis recebem crédito na fatura (R$ 200 no Brasil ou 45 € em Portugal, conforme exibido no pedido) após dois ciclos mensais pagos, e quem indicou recebe o mesmo valor.",
+        "A Starlink tem cupom de desconto? Não. A Starlink não usa código digitável: abrindo o pedido pelo link de indicação da Cecília, novos clientes elegíveis recebem crédito na fatura (R$ 200 no Brasil ou 45 € em Portugal, condicionado ao valor exibido no pedido aberto pelo link antes de pagar) após dois ciclos mensais pagos, e quem indicou recebe o mesmo valor.",
         "Qual é a oferta da Black Friday até a Cyber Monday na Starlink? Para novos clientes residenciais em mercados e endereços elegíveis, o regulamento oficial concede 50% de desconto na mensalidade pelos primeiros seis meses. Nos exemplos que lemos no Brasil, o Max manteve kit a R$ 49 com contrato de 12 meses e o 100 Mbps trouxe Mini X a R$ 299.",
-        "A indicação soma com os 50% da campanha? São linhas separadas do pedido: o desconto reduz as seis primeiras mensalidades elegíveis, enquanto a recompensa de indicação entra após dois ciclos mensais completos pagos pelo link oficial. Confirme os dois avisos na tela do seu endereço antes de pagar.",
+        "A indicação soma com os 50% da campanha? São mecanismos separados: o desconto reduz as seis primeiras mensalidades elegíveis, enquanto a recompensa de indicação entra após dois ciclos mensais completos pagos. Como as simulações recentes de preço foram feitas sem abrir o link de indicação, confirme na tela do seu pedido aberto pelo link se o desconto e o aviso verde da recompensa aparecem antes de pagar.",
         "Quanto desembolso antes de cair o crédito da indicação? Depende da cidade e do plano. No exemplo lido em Alto Paraíso de Goiás, kit mais os dois primeiros ciclos somaram R$ 298,00 no Max e R$ 488,00 no 100 Mbps (antes de eventuais taxas), e no primeiro ano completo com seis meses cheios o total ficou em R$ 2.090,00 no Max e R$ 1.800,00 no 100 Mbps já descontando os R$ 200.",
         "O plano de 100 Mbps tem fidelidade? No resumo do pedido consultado com o Mini X a R$ 299, não havia cláusula de 12 meses no equipamento, ao contrário do Max com kit a R$ 49, que exige 12 meses e prevê multa de até R$ 1.099.",
         "Posso testar a Starlink antes de decidir ficar? Sim. Cancelar o serviço e devolver o kit sem danos dentro dos 30 dias iniciais dá reembolso integral do equipamento e da primeira mensalidade.",
@@ -283,7 +283,7 @@
     }
   ],
   "cta": {
-    "text": "Ao abrir starlink.com pelo nosso link de indicação, novos clientes elegíveis recebem crédito na fatura (R$ 200 no Brasil ou 45 € em Portugal, conforme exibido no pedido) após dois ciclos mensais completos pagos em dia. Consultar o endereço não cobra nada nem exige cartão.",
+    "text": "Ao abrir starlink.com pelo nosso link de indicação, novos clientes elegíveis recebem crédito na fatura (R$ 200 no Brasil ou 45 € em Portugal, condicionado ao valor exibido no pedido aberto pelo link) após dois ciclos mensais completos pagos em dia. Consultar o endereço não cobra nada nem exige cartão.",
     "label": "Consultar meu endereço pelo link oficial de indicação",
     "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
     "sponsored": true
