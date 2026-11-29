@@ -298,6 +298,9 @@
   "editorialNote": "We subscribed to Starlink ourselves as an alternative and backup to our unstable fiber. Plan prices and hardware terms in this guide were read directly from the official public order pages for the reference addresses. We take part in the Starlink referral program and may receive a reward if you subscribe through our link and meet the rules.",
   "relatedArticles": [
     {
+      "slug": "starlink-mini-x-home-test-first-impressions"
+    },
+    {
       "slug": "starlink-contract-cancel-refund"
     },
     {

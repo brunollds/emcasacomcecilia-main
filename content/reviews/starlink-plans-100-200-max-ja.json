@@ -299,6 +299,9 @@
   "editorialNote": "本ガイドの料金・ハードウェア条件・仕様データはStarlinkの公開注文画面、公式仕様文書（DOC-1470-99699-90およびDOC-1414-37800-64）、ヘルプセンター（886607c4ほか）に基づいて作成しています。当サイトはStarlink紹介プログラムに参加しており、リンク経由の登録が条件を満たした場合に報酬を受け取る場合があります。",
   "relatedArticles": [
     {
+      "slug": "starlink-mini-x-home-test-ja"
+    },
+    {
       "slug": "starlink-cancel-ja"
     },
     {

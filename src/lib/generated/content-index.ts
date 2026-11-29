@@ -289857,6 +289857,9 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Consultamos a central de ajuda e a tela de pedido da Starlink. Participamos do programa de indicação. Podemos receber uma recompensa se você assinar pelo nosso link e cumprir as regras.",
     "relatedArticles": [
       {
+        "slug": "starlink-mini-x-teste-em-casa-primeiras-impressoes"
+      },
+      {
         "slug": "black-friday-starlink"
       },
       {
@@ -290489,6 +290492,9 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Contratamos a Starlink como alternativa e backup à nossa fibra instável. Os preços, as regras de fidelidade e os cenários de endereço deste guia foram lidos nas telas públicas de pedido do site oficial. Participamos do programa de indicação e podemos receber uma recompensa se você assinar pelo nosso link e cumprir as regras.",
     "relatedArticles": [
       {
+        "slug": "starlink-mini-x-teste-em-casa-primeiras-impressoes"
+      },
+      {
         "slug": "starlink-fidelidade-como-cancelar"
       },
       {
@@ -290734,6 +290740,9 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Feito com a tela de pedido e a central de ajuda da Starlink. Participamos do programa de indicação. Podemos receber uma recompensa se você assinar pelo nosso link e cumprir as regras.",
     "relatedArticles": [
       {
+        "slug": "starlink-mini-x-teste-em-casa-primeiras-impressoes"
+      },
+      {
         "slug": "starlink-vale-a-pena"
       },
       {
@@ -290929,6 +290938,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "Feito com o site oficial, a central de ajuda e os perfis públicos no Reclame Aqui. Contratamos a Starlink como alternativa e backup à fibra instável. Participamos do programa de indicação e podemos receber uma recompensa se você assinar pelo nosso link e cumprir as regras.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-teste-em-casa-primeiras-impressoes"
+      },
       {
         "slug": "starlink-reclame-aqui-nota-reputacao"
       },
@@ -291201,6 +291213,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "Dados dos perfis públicos no Reclame Aqui. Participamos do programa de indicação. Podemos receber uma recompensa se você assinar pelo nosso link e cumprir as regras.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-teste-em-casa-primeiras-impressoes"
+      },
       {
         "slug": "starlink-e-confiavel"
       },
@@ -291543,6 +291558,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "We read the help center and the Starlink order page without completing a purchase. We take part in the Starlink referral program and may receive a reward if you subscribe through our link and meet the rules.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-home-test-first-impressions"
+      },
       {
         "slug": "starlink-black-friday-deal"
       },
@@ -292189,6 +292207,9 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "We subscribed to Starlink ourselves as an alternative and backup to our unstable fiber. Plan prices and hardware terms in this guide were read directly from the official public order pages for the reference addresses. We take part in the Starlink referral program and may receive a reward if you subscribe through our link and meet the rules.",
     "relatedArticles": [
       {
+        "slug": "starlink-mini-x-home-test-first-impressions"
+      },
+      {
         "slug": "starlink-contract-cancel-refund"
       },
       {
@@ -292435,6 +292456,9 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Based on the Starlink order page and help center. We take part in the Starlink referral program and may receive a reward if you subscribe through our link and meet the rules.",
     "relatedArticles": [
       {
+        "slug": "starlink-mini-x-home-test-first-impressions"
+      },
+      {
         "slug": "is-starlink-worth-it"
       },
       {
@@ -292632,6 +292656,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "Based on the official site, the help center and the public Trustpilot profile. We subscribed to Starlink ourselves as an alternative and backup to unstable local fiber. We take part in the Starlink referral program and may receive a reward if you subscribe through our link and meet the rules.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-home-test-first-impressions"
+      },
       {
         "slug": "starlink-trustpilot-reviews"
       },
@@ -292916,6 +292943,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "Data from the public Trustpilot profile and our own reading of recent reviews. We take part in the Starlink referral program and may receive a reward if you subscribe through our link and meet the rules.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-home-test-first-impressions"
+      },
       {
         "slug": "is-starlink-legit"
       },
@@ -293253,6 +293283,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "Consultamos el centro de ayuda y la pantalla de pedido de Starlink. Participamos en el programa de referidos y podemos recibir una recompensa si te suscribes con nuestro enlace y cumples las reglas.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-prueba-en-casa-primeras-impresiones"
+      },
       {
         "slug": "starlink-black-friday-oferta"
       },
@@ -293887,6 +293920,9 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Contratamos Starlink como alternativa y conexión de respaldo ante la inestabilidad de nuestra fibra. Los precios y las condiciones del equipo de esta guía se leyeron en las pantallas públicas de pedido del sitio oficial. Participamos en el programa de referidos y podemos recibir una recompensa si te suscribes con nuestro enlace y cumples las reglas.",
     "relatedArticles": [
       {
+        "slug": "starlink-mini-x-prueba-en-casa-primeras-impresiones"
+      },
+      {
         "slug": "starlink-permanencia-cancelar"
       },
       {
@@ -294129,6 +294165,9 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Basado en la pantalla de pedido y el centro de ayuda de Starlink. Participamos en el programa de referidos y podemos recibir una recompensa si te suscribes con nuestro enlace y cumples las reglas.",
     "relatedArticles": [
       {
+        "slug": "starlink-mini-x-prueba-en-casa-primeras-impresiones"
+      },
+      {
         "slug": "starlink-vale-la-pena"
       },
       {
@@ -294326,6 +294365,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "Elaborado con el sitio oficial, el centro de ayuda y el perfil público de Trustpilot. Contratamos Starlink como alternativa y respaldo ante una fibra local inestable. Participamos en el programa de referidos y podemos recibir una recompensa si te suscribes con nuestro enlace y cumples las reglas.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-prueba-en-casa-primeras-impresiones"
+      },
       {
         "slug": "starlink-trustpilot-opiniones"
       },
@@ -294610,6 +294652,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "Datos del perfil público de Trustpilot y de nuestra propia lectura de opiniones recientes. Participamos en el programa de indicación de Starlink y podemos recibir una recompensa si te suscribes con nuestro enlace y cumples las reglas.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-prueba-en-casa-primeras-impresiones"
+      },
       {
         "slug": "starlink-es-fiable"
       },
@@ -294941,6 +294986,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "Nous avons consulté le centre d'aide et la page de commande de Starlink. Nous participons au programme de parrainage Starlink et pouvons recevoir une récompense si vous souscrivez via notre lien et respectez les règles.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-test-maison-premieres-impressions"
+      },
       {
         "slug": "starlink-black-friday-offre"
       },
@@ -295573,6 +295621,9 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Nous avons souscrit Starlink comme alternative et connexion de secours face à l’instabilité de notre fibre. Les prix et les conditions du matériel de ce guide ont été relevés sur les pages de commande publiques du site officiel. Nous participons au programme de parrainage Starlink et pouvons recevoir une récompense si vous souscrivez via notre lien et respectez les règles.",
     "relatedArticles": [
       {
+        "slug": "starlink-mini-x-test-maison-premieres-impressions"
+      },
+      {
         "slug": "starlink-engagement-resilier"
       },
       {
@@ -295790,6 +295841,9 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Rédigé d'après la page de commande et le centre d'aide de Starlink. Nous participons au programme de parrainage Starlink et pouvons recevoir une récompense si vous souscrivez via notre lien et respectez les règles.",
     "relatedArticles": [
       {
+        "slug": "starlink-mini-x-test-maison-premieres-impressions"
+      },
+      {
         "slug": "starlink-vaut-il-le-coup"
       },
       {
@@ -295987,6 +296041,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "Rédigé à partir du site officiel, du centre d'aide et du profil public Trustpilot. Nous avons souscrit Starlink comme alternative et secours face à une fibre locale instable. Nous participons au programme de parrainage Starlink et pouvons recevoir une récompense si vous souscrivez via notre lien et respectez les règles.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-test-maison-premieres-impressions"
+      },
       {
         "slug": "starlink-trustpilot-avis"
       },
@@ -296271,6 +296328,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "Données du profil public de Trustpilot et de notre propre lecture d’avis récents. Nous participons au programme de parrainage Starlink et pouvons recevoir une récompense si vous souscrivez via notre lien et respectez les règles.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-test-maison-premieres-impressions"
+      },
       {
         "slug": "starlink-est-il-fiable"
       },
@@ -296601,6 +296661,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "Wir haben das Hilfecenter und die Bestellseite von Starlink gelesen. Wir nehmen am Empfehlungsprogramm teil und erhalten möglicherweise eine Prämie, wenn Sie über unseren Link abonnieren und die Regeln erfüllen.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-test-zuhause-erste-eindruecke"
+      },
       {
         "slug": "starlink-black-friday-angebot"
       },
@@ -297235,6 +297298,9 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Wir haben Starlink selbst als Alternative und Backup zu unserer instabilen Glasfaser gebucht. Preise und Hardware-Bedingungen in diesem Ratgeber wurden auf den öffentlichen Bestellseiten der offiziellen Website gelesen. Wir nehmen am Empfehlungsprogramm teil und erhalten möglicherweise eine Prämie, wenn Sie über unseren Link abonnieren und die Regeln erfüllen.",
     "relatedArticles": [
       {
+        "slug": "starlink-mini-x-test-zuhause-erste-eindruecke"
+      },
+      {
         "slug": "starlink-vertrag-kuendigen"
       },
       {
@@ -297457,6 +297523,9 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Mit der Bestellseite und dem Hilfecenter von Starlink erstellt. Wir nehmen am Empfehlungsprogramm teil und erhalten möglicherweise eine Prämie, wenn Sie über unseren Link abonnieren und die Regeln erfüllen.",
     "relatedArticles": [
       {
+        "slug": "starlink-mini-x-test-zuhause-erste-eindruecke"
+      },
+      {
         "slug": "lohnt-sich-starlink"
       },
       {
@@ -297654,6 +297723,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "Erstellt anhand der offiziellen Seite, des Hilfecenters und des öffentlichen Trustpilot-Profils. Wir haben Starlink selbst als Alternative und Backup zu instabilem Glasfaser-Internet gebucht. Wir nehmen am Empfehlungsprogramm teil und können eine Belohnung erhalten, wenn Sie über unseren Link abschließen und die Regeln erfüllen.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-test-zuhause-erste-eindruecke"
+      },
       {
         "slug": "starlink-trustpilot-bewertungen"
       },
@@ -297938,6 +298010,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "Daten aus dem öffentlichen Trustpilot-Profil und aus unserer eigenen Lektüre aktueller Bewertungen. Wir nehmen am Starlink-Empfehlungsprogramm teil und können eine Prämie erhalten, wenn Sie über unseren Link abschließen und die Regeln erfüllen.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-test-zuhause-erste-eindruecke"
+      },
       {
         "slug": "ist-starlink-serioes"
       },
@@ -298267,6 +298342,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "Prezzi letti nella pagina d'ordine del sito ufficiale, senza completare l'acquisto. Partecipiamo al programma di invito di Starlink e possiamo ricevere una ricompensa se ti abboni tramite il nostro link e rispetti le regole.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-prova-a-casa-prime-impressioni"
+      },
       {
         "slug": "starlink-black-friday-offerta"
       },
@@ -298899,6 +298977,9 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Abbiamo attivato Starlink come alternativa e connessione di backup alla nostra fibra instabile. I prezzi e le condizioni dell’hardware di questa guida sono stati letti nelle pagine d’ordine pubbliche del sito ufficiale. Partecipiamo al programma di invito di Starlink e possiamo ricevere una ricompensa se ti abboni tramite il nostro link e rispetti le regole.",
     "relatedArticles": [
       {
+        "slug": "starlink-mini-x-prova-a-casa-prime-impressioni"
+      },
+      {
         "slug": "starlink-contratto-disdetta"
       },
       {
@@ -299118,6 +299199,9 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Prezzi letti nella pagina d'ordine del sito ufficiale, senza completare l'acquisto. Partecipiamo al programma di invito di Starlink e possiamo ricevere una ricompensa se ti abboni tramite il nostro link e rispetti le regole.",
     "relatedArticles": [
       {
+        "slug": "starlink-mini-x-prova-a-casa-prime-impressioni"
+      },
+      {
         "slug": "starlink-conviene"
       },
       {
@@ -299315,6 +299399,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "Realizzato con il sito ufficiale, il centro assistenza e il profilo pubblico su Trustpilot. Abbiamo attivato Starlink come alternativa e backup a una fibra locale instabile. Partecipiamo al programma di invito di Starlink e possiamo ricevere un premio se ti abboni tramite il nostro link e rispetti le regole.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-prova-a-casa-prime-impressioni"
+      },
       {
         "slug": "starlink-trustpilot-recensioni"
       },
@@ -299599,6 +299686,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "Dati dal profilo pubblico di Trustpilot e dalla nostra lettura di recensioni recenti. Partecipiamo al programma di invito di Starlink e possiamo ricevere un premio se ti abboni con il nostro link e rispetti le regole.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-prova-a-casa-prime-impressioni"
+      },
       {
         "slug": "starlink-e-affidabile"
       },
@@ -299923,6 +300013,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "Starlinkのヘルプセンターと注文画面を確認しました。紹介プログラムに参加しており、私たちのリンクから登録して条件を満たすと、報酬を受け取る場合があります。",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-home-test-ja"
+      },
       {
         "slug": "starlink-black-friday-ja"
       },
@@ -300544,6 +300637,9 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "不安定な光回線の代替・バックアップとして、私たち自身がStarlinkを契約しています。このガイドの価格とハードウェアの条件は、公式サイトの公開の注文画面で確認しました。紹介プログラムに参加しており、私たちのリンクから登録して条件を満たすと、報酬を受け取る場合があります。",
     "relatedArticles": [
       {
+        "slug": "starlink-mini-x-home-test-ja"
+      },
+      {
         "slug": "starlink-cancel-ja"
       },
       {
@@ -300725,6 +300821,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "Starlinkの注文画面とヘルプセンターで確認しました。紹介プログラムに参加しており、私たちのリンクから登録して条件を満たすと、報酬を受け取る場合があります。",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-home-test-ja"
+      },
       {
         "slug": "starlink-worth-it-ja"
       },
@@ -300923,6 +301022,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "公式サイト、ヘルプセンター、Trustpilotの公開ページをもとに作成しています。当サイトは不安定な光回線の代わり・バックアップの回線として Starlink を契約しています。Starlinkの紹介プログラムに参加しており、リンクから申し込んで条件を満たすと報酬を受け取ることがあります。",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-home-test-ja"
+      },
       {
         "slug": "starlink-trustpilot-ja"
       },
@@ -301207,6 +301309,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "Trustpilotの公開ページと、最近のレビューを私たちが直接読んだ内容に基づきます。Starlinkの紹介プログラムに参加しており、私たちのリンクから登録して条件を満たすと、報酬を受け取る場合があります。",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-home-test-ja"
+      },
       {
         "slug": "starlink-trust-ja"
       },
@@ -301538,6 +301643,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "주문 화면에서 읽은 가격이며, 결제는 완료하지 않았습니다. 저희는 스타링크 추천 프로그램에 참여하고 있어, 저희 링크로 가입하고 규정을 충족하시면 보상을 받을 수 있습니다.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-home-test-ko"
+      },
       {
         "slug": "starlink-black-friday-ko"
       },
@@ -302168,6 +302276,9 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "저희는 불안정한 광랜의 대안이자 백업 회선으로 스타링크를 계약했습니다. 이 가이드의 가격과 장비 조건은 공식 사이트의 공개 주문 화면에서 읽었습니다. 저희는 스타링크 추천 프로그램에 참여하고 있어, 저희 링크로 가입하고 규정을 충족하시면 보상을 받을 수 있습니다.",
     "relatedArticles": [
       {
+        "slug": "starlink-mini-x-home-test-ko"
+      },
+      {
         "slug": "starlink-cancel-ko"
       },
       {
@@ -302348,6 +302459,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "주문 화면에서 읽은 가격이며, 결제는 완료하지 않았습니다. 저희는 스타링크 추천 프로그램에 참여하고 있어, 저희 링크로 가입하고 규정을 충족하시면 보상을 받을 수 있습니다.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-home-test-ko"
+      },
       {
         "slug": "starlink-worth-it-ko"
       },
@@ -302546,6 +302660,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "공식 사이트, 고객센터, 트러스트파일럿 공개 프로필을 바탕으로 작성했습니다. 저희는 불안정한 지역 광랜의 대안·백업으로 스타링크에 직접 가입했습니다. 스타링크 추천 프로그램에 참여하고 있으며, 링크로 가입하고 조건을 충족하면 보상을 받을 수 있습니다.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-home-test-ko"
+      },
       {
         "slug": "starlink-trustpilot-ko"
       },
@@ -302830,6 +302947,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "트러스트파일럿 공개 프로필과 최근 리뷰를 직접 읽은 내용을 바탕으로 했습니다. 저희는 스타링크 추천 프로그램에 참여하고 있어, 저희 링크로 가입하고 규정을 충족하시면 보상을 받을 수 있습니다.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-home-test-ko"
+      },
       {
         "slug": "starlink-trust-ko"
       },
@@ -303169,6 +303289,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "價格與規則取自官方訂購頁面，未完成購買。本站參與 Starlink 推薦計畫，若你透過我們的連結訂購並符合規則，我們可能獲得獎勵。",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-home-test-zh-hant"
+      },
       {
         "slug": "starlink-black-friday-zh-hant"
       },
@@ -303805,6 +303928,9 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "我們為了替代並備援不穩定的光纖而申裝了 Starlink。本指南的價格與硬體條件取自官方公開的訂購頁面。本站參與 Starlink 推薦計畫，若你透過我們的連結訂購並符合規則，我們可能獲得獎勵。",
     "relatedArticles": [
       {
+        "slug": "starlink-mini-x-home-test-zh-hant"
+      },
+      {
         "slug": "starlink-cancel-zh-hant"
       },
       {
@@ -304015,6 +304141,9 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "價格與規則取自官方訂購頁面，未完成購買。本站參與 Starlink 推薦計畫，若你透過我們的連結訂購並符合規則，我們可能獲得獎勵。",
     "relatedArticles": [
       {
+        "slug": "starlink-mini-x-home-test-zh-hant"
+      },
+      {
         "slug": "starlink-worth-it-zh-hant"
       },
       {
@@ -304218,6 +304347,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "依據官方網站、說明中心與 Trustpilot 公開頁面整理。我們因當地光纖不穩而申裝 Starlink，作為替代與備援網路。我們參加 Starlink 推薦計畫；若你透過我們的連結訂閱並符合規則，我們可能獲得獎勵。",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-home-test-zh-hant"
+      },
       {
         "slug": "starlink-trustpilot-zh-hant"
       },
@@ -304502,6 +304634,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "資料來自 Trustpilot 公開檔案，以及我們對近期評論的自行閱讀。我們參加 Starlink 推薦計畫，若你透過我們的連結訂閱並符合規則，我們可能獲得獎勵。",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-home-test-zh-hant"
+      },
       {
         "slug": "starlink-trust-zh-hant"
       },
@@ -304835,6 +304970,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "价格读取自官方订购页，没有完成购买。我们参加 Starlink 推荐计划，如果你通过我们的链接订购并符合规则，我们可能获得奖励。",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-home-test-zh-hans"
+      },
       {
         "slug": "starlink-black-friday-zh-hans"
       },
@@ -305457,6 +305595,9 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "我们为了替代并备用不稳定的光纤而办理了 Starlink。本指南的价格和硬件条件取自官方公开的订购页面。我们参加 Starlink 推荐计划，如果你通过我们的链接订购并符合规则，我们可能获得奖励。",
     "relatedArticles": [
       {
+        "slug": "starlink-mini-x-home-test-zh-hans"
+      },
+      {
         "slug": "starlink-cancel-zh-hans"
       },
       {
@@ -305665,6 +305806,9 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "价格读取自官方订购页，没有完成购买。我们参加 Starlink 推荐计划，如果你通过我们的链接订购并符合规则，我们可能获得奖励。",
     "relatedArticles": [
       {
+        "slug": "starlink-mini-x-home-test-zh-hans"
+      },
+      {
         "slug": "starlink-worth-it-zh-hans"
       },
       {
@@ -305862,6 +306006,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "依据官网、帮助中心和 Trustpilot 公开页面整理。我们因当地光纤不稳定而申装 Starlink，作为替代与备用网络。我们参加了 Starlink 推荐计划；如果你通过我们的链接订阅并符合规则，我们可能获得奖励。",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-home-test-zh-hans"
+      },
       {
         "slug": "starlink-trustpilot-zh-hans"
       },
@@ -306146,6 +306293,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "数据来自 Trustpilot 公开主页，以及我们对近期评价的自行阅读。我们参加 Starlink 推荐计划，如果你通过我们的链接订阅并符合规则，我们可能获得奖励。",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-home-test-zh-hans"
+      },
       {
         "slug": "starlink-trust-zh-hans"
       },
@@ -325754,6 +325904,9 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "مبني على صفحة الطلب في Starlink ومركز المساعدة. نشارك في برنامج إحالة Starlink وقد نحصل على مكافأة إذا اشتركت عبر رابطنا واستوفيت الشروط.",
     "relatedArticles": [
       {
+        "slug": "starlink-mini-x-home-test-ar"
+      },
+      {
         "slug": "starlink-worth-it-ar"
       },
       {
@@ -326079,6 +326232,9 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "قرأنا مركز المساعدة وصفحة الطلب في Starlink دون إتمام عملية شراء. نشارك في برنامج إحالة Starlink وقد نحصل على مكافأة إذا اشتركت عبر رابطنا واستوفيت الشروط.",
     "relatedArticles": [
       {
+        "slug": "starlink-mini-x-home-test-ar"
+      },
+      {
         "slug": "starlink-black-friday-ar"
       },
       {
@@ -326359,6 +326515,9 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "بيانات من صفحة Trustpilot العامة ومن قراءتنا الخاصة للمراجعات الحديثة. نشارك في برنامج إحالة Starlink وقد نحصل على مكافأة إذا اشتركت عبر رابطنا واستوفيت الشروط.",
     "relatedArticles": [
       {
+        "slug": "starlink-mini-x-home-test-ar"
+      },
+      {
         "slug": "starlink-trust-ar"
       },
       {
@@ -326556,6 +326715,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "أُعدّ المقال بالاعتماد على الموقع الرسمي ومركز المساعدة وصفحة Trustpilot العامة. اشتركنا في Starlink بأنفسنا كبديل وخط احتياطي بسبب عدم استقرار الألياف المحلية. نشارك في برنامج الإحالة من Starlink، وقد نحصل على مكافأة إذا اشتركت عبر رابطنا والتزمت بالشروط.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-home-test-ar"
+      },
       {
         "slug": "starlink-trustpilot-ar"
       },
@@ -326875,6 +327037,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "اشتركنا في Starlink كبديل وخط احتياطي لألياف غير مستقرة. الأسعار وشروط الجهاز في هذا الدليل قرأناها في صفحات الطلب العامة الرسمية. نشارك في برنامج إحالة Starlink وقد نحصل على مكافأة إذا اشتركت عبر رابطنا واستوفيت الشروط.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-home-test-ar"
+      },
       {
         "slug": "starlink-cancel-ar"
       },
@@ -339659,6 +339824,9 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Elaborado com a central de ajuda da Starlink, a lista oficial de varejistas autorizados e as telas públicas de pedido. Participamos do programa de indicação da Starlink e podemos receber o mesmo crédito caso você faça sua primeira assinatura pelo nosso link e cumpra os dois ciclos pagos.",
     "relatedArticles": [
       {
+        "slug": "starlink-mini-x-teste-em-casa-primeiras-impressoes"
+      },
+      {
         "slug": "starlink-indicacao-como-usar"
       },
       {
@@ -339941,6 +340109,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "Prepared using Starlink's official help center, authorized retailer directory and public order screens. We participate in the Starlink referral program and may receive the same referral credit if you place your first eligible order through our link and keep two monthly cycles paid.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-home-test-first-impressions"
+      },
       {
         "slug": "starlink-referral-link-how-it-works"
       },
@@ -340225,6 +340396,9 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Elaborado con el centro de ayuda oficial, el directorio de distribuidores autorizados y pantallas públicas de pedido de starlink.com. Participamos en el programa de referidos de Starlink y podemos recibir la misma recompensa si te das de alta por primera vez con nuestro enlace y mantienes dos ciclos pagados.",
     "relatedArticles": [
       {
+        "slug": "starlink-mini-x-prueba-en-casa-primeras-impresiones"
+      },
+      {
         "slug": "starlink-enlace-referido-como-funciona"
       },
       {
@@ -340507,6 +340681,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "Rédigé à partir du centre d'aide officiel Starlink, de la liste publique des revendeurs agréés et des pages de commande consultées en ligne. Nous participons au programme de parrainage Starlink et pouvons recevoir la même récompense si vous souscrivez pour la première fois via notre lien et réglez deux cycles complets.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-test-maison-premieres-impressions"
+      },
       {
         "slug": "starlink-lien-parrainage"
       },
@@ -340791,6 +340968,9 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Erstellt auf Basis des offiziellen Starlink-Hilfecenters, der autorisierten Händlerliste und öffentlicher Bestellseiten. Wir nehmen am Starlink-Empfehlungsprogramm teil und können dieselbe Gutschrift erhalten, wenn Sie erstmals über unseren Link buchen und zwei Zyklen bezahlen.",
     "relatedArticles": [
       {
+        "slug": "starlink-mini-x-test-zuhause-erste-eindruecke"
+      },
+      {
         "slug": "starlink-empfehlungslink"
       },
       {
@@ -341073,6 +341253,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "Realizzato consultando il centro assistenza ufficiale Starlink, l'elenco dei rivenditori autorizzati e le schermate pubbliche d'ordine. Partecipiamo al programma d'invito Starlink e possiamo ricevere lo stesso credito se sottoscrivi il tuo primo piano tramite il nostro link completando due cicli mensili.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-prova-a-casa-prime-impressioni"
+      },
       {
         "slug": "starlink-link-invito"
       },
@@ -341370,6 +341553,9 @@ const reviewsChunk2: unknown[] = [
     },
     "relatedArticles": [
       {
+        "slug": "starlink-mini-x-home-test-ja"
+      },
+      {
         "slug": "starlink-referral-ja"
       },
       {
@@ -341649,6 +341835,9 @@ const reviewsChunk2: unknown[] = [
       ]
     },
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-home-test-ko"
+      },
       {
         "slug": "starlink-referral-ko"
       },
@@ -341930,6 +342119,9 @@ const reviewsChunk2: unknown[] = [
     },
     "relatedArticles": [
       {
+        "slug": "starlink-mini-x-home-test-zh-hant"
+      },
+      {
         "slug": "starlink-referral-zh-hant"
       },
       {
@@ -342209,6 +342401,9 @@ const reviewsChunk2: unknown[] = [
       ]
     },
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-home-test-zh-hans"
+      },
       {
         "slug": "starlink-referral-zh-hans"
       },
@@ -342490,6 +342685,9 @@ const reviewsChunk2: unknown[] = [
     },
     "relatedArticles": [
       {
+        "slug": "starlink-mini-x-home-test-ar"
+      },
+      {
         "slug": "starlink-referral-ar"
       },
       {
@@ -342531,7 +342729,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink Mini (Mini X) ou Padrão (Standard 4 X)? Compare roteador, alcance Wi-Fi, consumo em watts, planos sem fidelidade e bônus de R$ 200.",
     "publishedAt": "24 de novembro de 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-11-28",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/starlink/starlink-mini-ou-padrao-qual-escolher-hero-pt-v2.webp",
@@ -342606,7 +342804,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Diferenças técnicas oficiais: Mini vs Standard V4 + Router 3",
         "paragraphs": [
           "A loja informa: a diferença central entre os dois kits está em integrar o roteador na própria antena ou deixá-lo separado dentro de casa, além do consumo elétrico e do tamanho do prato.",
-          "Na Starlink Mini, o roteador Wi-Fi 5 fica embutido na antena, o que reduz cabos e derruba o consumo para a faixa de 25 a 40 W. Já na Starlink Padrão (Standard V4), a antena vai para o telhado ligada por um cabo de 15 metros ao Router 3 dentro da casa, com Wi-Fi 6 tri-band e cobertura maior. Para quem compra o Mini X e precisa reforçar o sinal interno, a Starlink também vende o Router Mini separado (83,6 × 138 × 27 mm, 112 g, uso interno), com Wi-Fi 6 Dual Band 2×2 MU-MIMO para até 204 m², até 235 dispositivos e 2 portas Ethernet RJ-45 de 1 Gbps."
+          "Na Starlink Mini, o roteador Wi-Fi 5 fica embutido na antena, o que reduz cabos e derruba o consumo para a faixa de 25 a 40 W. Já na Starlink Padrão (Standard V4), a antena vai para o telhado ligada por um cabo de 15 metros ao Router 3 dentro da casa, com Wi-Fi 6 tri-band e cobertura maior. Para quem compra o Mini X e precisa reforçar o sinal interno, a Starlink também vende o Router Mini separado (83,6 × 138 × 27 mm, 112 g, uso interno), com Wi-Fi 6 Dual Band 2×2 MU-MIMO para até 204 m², até 235 dispositivos e 2 portas Ethernet RJ-45 de 1 Gbps. No pedido residencial que recebemos no Brasil com o nome Mini X na tela, a etiqueta física da antena traz o modelo UTA-231 (Anatel 01537-25-13890), mesmo código listado na [documentação regulatória pública do modelo UTA-231](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf); como a Starlink não publica ficha separada para Mini X, registramos apenas o que a tela e a etiqueta mostram."
         ],
         "comparisonTable": {
           "caption": "Especificações públicas de hardware publicadas pela Starlink para Mini, Router Mini e Standard V4 com Router 3.",
@@ -342676,7 +342874,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Sinal Wi-Fi em casa grande, nobreak e rede cabeada",
         "paragraphs": [
           "Se a antena ficar longe dos quartos ou atrás de laje e paredes de alvenaria, o roteador separado da Padrão resolve melhor direto da caixa do que o Wi-Fi embutido na Mini.",
-          "Regra prática, sem teste nosso: quando o roteador fica dentro da antena (caso da Mini no telhado ou na varanda), a cobertura declarada de até 112 m² perde força ao atravessar telhas, concreto e paredes até o outro lado da casa. Na Padrão, o Router 3 entra por um cabo de 15 metros até a sala e entrega até 297 m² em Wi-Fi 6 tri-band para até 235 dispositivos. Na Mini, a saída limpa para casa grande é somar um Router Mini interno (até 204 m², R$ 290 no pedido brasileiro) ou montar mesh Starlink com até 3 nós, já que os kits não funcionam com sistemas mesh de terceiros.",
+          "Como vimos na prática no [nosso teste em casa da Starlink Mini X com Mini Roteador](/reviews/starlink-mini-x-teste-em-casa-primeiras-impressoes), quando o roteador Wi-Fi 5 fica dentro da antena externa (cobertura declarada de até 112 m²), o sinal perde força ao atravessar laje e paredes grossas: posicionar o Mini Roteador em um ponto intermediário entre a varanda e a sala resolveu o sinal na sala principal, embora cobrir todos os cantos de uma casa grande e dividida ainda possa pedir outro nó Mesh (aquele primeiro teste não mediu cômodo a cômodo). Na Padrão, o Router 3 entra por um cabo de 15 metros até a sala e entrega até 297 m² em Wi-Fi 6 tri-band para até 235 dispositivos. Na Mini, a saída limpa para casa grande é somar um Router Mini interno (até 204 m², R$ 290 no pedido brasileiro) ou montar mesh Starlink com até 3 nós, já que os kits não funcionam com sistemas mesh de terceiros.",
           "Para backup de energia em nobreak ou estação portátil, a Mini leva vantagem clara: a Mini consome menos (25 a 40 W contra 75 a 100 W da Padrão). Conta nossa, pelos números oficiais de consumo: a Mini consome menos e tende a durar mais na mesma bateria de nobreak e ainda aceita alimentação USB-C PD de no mínimo 100 W (20 V/5 A) com o cabo oficial ou entrada CC de 12 a 48 V.",
           "Na rede cabeada e no uso com roteador próprio ou Dual-WAN, repare em três detalhes práticos antes de passar o cabo. A Mini traz 1 porta Ethernet LAN com travamento (cabo Ethernet vendido à parte); se você plugar um RJ45 comum sem o cabo vedado oficial, a antena perde a vedação IP67 Tipo 4 contra chuva e poeira. O Router 3 da Padrão já traz duas portas Ethernet LAN protegidas dentro de casa. Ambas aceitam Modo Bypass para passar a conexão a um roteador ou sistema próprio via cabo, mas na Mini sair do Bypass exige redefinição de fábrica. Para expandir sem mesh de terceiros (incompatível), a Mini aceita mesh oficial Starlink com Router Mini, Router 3 e Router 2ª geração em até 3 nós."
         ],
@@ -342802,7 +343000,8 @@ const reviewsChunk2: unknown[] = [
           "A Starlink Mini funciona em casa grande sem outro roteador? Em casas maiores que 112 m² ou com paredes grossas entre a antena externa e os quartos, o sinal integrado pode perder força. Nesse caso, vale adicionar o Router Mini interno (até 204 m²) ou ligar outro roteador compatível.",
           "Qual gasta menos energia no nobreak durante quedas de luz? A Starlink Mini consome em média de 25 a 40 W (e aceita USB-C PD de pelo menos 100 W com cabo oficial), enquanto a Starlink Padrão consome de 75 a 100 W. Na prática, a Mini consome menos e tende a durar mais na mesma bateria.",
           "Posso ligar cabo Ethernet e roteador próprio nas duas? Sim. A Mini tem 1 porta Ethernet LAN com travamento (cabo Ethernet vendido à parte; usar RJ45 comum remove a proteção IP67), e o Router 3 da Padrão traz duas portas LAN. Ambas aceitam Modo Bypass para usar roteador próprio via cabo (na Mini, sair do Bypass exige redefinição de fábrica) e suportam o mesh oficial Starlink (compatível com Router Mini, Router 3 e Router 2ª geração, até 3 nós; incompatível com mesh de terceiros).",
-          "O link de indicação vale tanto na Starlink Mini quanto na Padrão? Sim. O crédito de R$ 200 no Brasil (45 € em Portugal) vale para assinaturas residenciais pedidas direto em starlink.com pelo link oficial, independente do kit exibido no seu endereço, e entra na fatura após dois ciclos mensais pagos."
+          "O link de indicação vale tanto na Starlink Mini quanto na Padrão? Sim. O crédito de R$ 200 no Brasil (45 € em Portugal) vale para assinaturas residenciais pedidas direto em starlink.com pelo link oficial, independente do kit exibido no seu endereço, e entra na fatura após dois ciclos mensais pagos.",
+          "Qual a diferença entre Starlink Mini e Starlink Mini X? Na página oficial de especificações da marca o equipamento aparece como Starlink Mini, enquanto a tela de pedido em mercados como Brasil, Portugal e Malásia exibe o nome Mini X (e nos Estados Unidos o aluguel residencial de entrada lista Starlink V5). No pedido residencial que recebemos no Brasil com o nome Mini X na tela, a etiqueta física da unidade traz o modelo UTA-231 (Anatel 01537-25-13890), o mesmo código UTA-231 da documentação regulatória pública da Starlink. Como a empresa não publica uma ficha separando Mini e Mini X, descrevemos apenas o que a tela de pedido e a caixa mostram, sem concluir que todo lote ou país siga a mesma revisão."
         ]
       }
     ],
@@ -342821,6 +343020,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "Feito por Bruno Luiz com as especificações públicas, central de ajuda e telas de pedido da Starlink. Participamos da indicação e podemos receber recompensa pelo link.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-teste-em-casa-primeiras-impressoes"
+      },
       {
         "slug": "starlink-fidelidade-como-cancelar"
       },
@@ -342869,7 +343071,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink Mini vs Standard V4: compare Wi-Fi 5 vs Wi-Fi 6 range, 25-40 W vs 75-100 W backup power draw, US/UK $0 rental kits and referral credit.",
     "publishedAt": "November 24, 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-11-28",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -342945,7 +343147,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Official technical specs: Mini vs Standard V4 + Router 3",
         "paragraphs": [
           "The store states: the biggest hardware difference is whether the primary router lives inside the outdoor dish or sits separately inside your home, alongside power draw and dish footprint.",
-          "Starlink Mini puts an integrated Wi-Fi 5 router inside the compact dish and runs on just 25 to 40 W on average. Starlink Standard (V4) connects its larger dish to an indoor Router 3 via a 15 m cable, bringing tri-band Wi-Fi 6 coverage and higher wattage. Where orders also include or offer the compact Router Mini (83.6 × 138 × 27 mm, 112 g, indoor only), that unit adds dual-band Wi-Fi 6 (802.11ax 2×2 MU-MIMO) for up to 204 m², up to 235 devices, and two 1 Gbps Ethernet RJ-45 ports."
+          "Starlink Mini puts an integrated Wi-Fi 5 router inside the compact dish and runs on just 25 to 40 W on average. Starlink Standard (V4) connects its larger dish to an indoor Router 3 via a 15 m cable, bringing tri-band Wi-Fi 6 coverage and higher wattage. Where orders also include or offer the compact Router Mini (83.6 × 138 × 27 mm, 112 g, indoor only), that unit adds dual-band Wi-Fi 6 (802.11ax 2×2 MU-MIMO) for up to 204 m², up to 235 devices, and two 1 Gbps Ethernet RJ-45 ports. On our own residential order in Brazil—where checkout displays Mini X—the physical dish label identifies model UTA-231 (Anatel 01537-25-13890), the same model code listed in [Starlink's public UTA-231 regulatory declaration](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf); because Starlink publishes no separate spec sheet distinguishing Mini from Mini X, we report strictly what the order screen and hardware label show."
         ],
         "comparisonTable": {
           "caption": "Official public hardware specifications published by Starlink for Mini, Router Mini and Standard V4 with Router 3.",
@@ -343015,7 +343217,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Wi-Fi in a large home, UPS battery runtime and Ethernet wiring",
         "paragraphs": [
           "When the dish sits outside behind concrete or brick walls, bringing a separate Wi-Fi 6 router indoors beats relying solely on a dish-integrated radio.",
-          "Practical rule, untested by us: the Mini's built-in Wi-Fi 5 is rated up to 112 m² and 128 devices, so roof tiles and thick interior walls reduce indoor signal speed in multi-room homes. Standard solves that by running a 15 m cable indoors to the Router 3 (up to 297 m² and 235 devices on tri-band Wi-Fi 6). That is also why current US and UK 100 Mbps orders pair the compact dish with an indoor Router Mini (up to 204 m² and 235 devices), and both kits support Starlink mesh up to 3 nodes (third-party mesh systems are not supported).",
+          "As seen in our [hands-on Starlink Mini X and Router Mini home test](/en/reviews/starlink-mini-x-home-test-first-impressions), because the Mini's built-in Wi-Fi 5 (rated up to 112 m² and 128 devices) broadcasts from outdoors, roof tiles and thick masonry walls weaken indoor reach: repositioning one Router Mini to an intermediate indoor spot between the balcony dish and the main living room resolved the living-room signal, though covering every corner of a large divided house may still take another mesh node (our initial test did not measure room-by-room speeds). Standard solves that by running a 15 m cable indoors to the Router 3 (up to 297 m² and 235 devices on tri-band Wi-Fi 6). That is also why current US and UK 100 Mbps orders pair the compact dish with an indoor Router Mini (up to 204 m² and 235 devices), and both kits support Starlink mesh up to 3 nodes (third-party mesh systems are not supported).",
           "For backup power on a UPS or portable power station, the Mini has a decisive advantage: it averages 25 to 40 W versus 75 to 100 W on Standard. Based on those official power ratings, the Mini consumes less power and tends to last noticeably longer on the same battery capacity, and it can run from 12 to 48 V DC or USB-C PD (at least 100 W 20 V/5 A using the official cable).",
           "If you plan to run Ethernet cables or a Dual-WAN failover router, check the ports before wiring. The Mini has 1 locking Ethernet LAN port and the Ethernet cable is sold separately; using a regular unsealed RJ45 plug voids its IP67 Type 4 weather seal. Standard's indoor Router 3 gives you two protected LAN ports. Both support Bypass mode to pass the connection over Ethernet to your own router or mesh system, though exiting Bypass on the Mini requires a factory reset. For official Starlink mesh (compatible with Router Mini, Router 3, and Gen 2 routers up to 3 nodes; incompatible with third-party mesh), both kits stay within the Starlink ecosystem."
         ],
@@ -343141,7 +343343,8 @@ const reviewsChunk2: unknown[] = [
           "Can Starlink Mini cover a large house without another router? By itself, the dish's integrated Wi-Fi 5 reaches up to 112 m² and loses strength through roofs and thick walls. US and UK 100 Mbps rental kits include a Router Mini indoors (up to 204 m²), and you can add up to 3 Starlink mesh nodes.",
           "Which kit uses less power on a UPS or backup battery? Starlink Mini averages 25 to 40 W (and supports 100 W 20 V/5 A USB-C PD with the official cable), whereas Standard averages 75 to 100 W. With lower draw, the Mini consumes less power and tends to last longer on the same battery.",
           "Can I connect an Ethernet cable and use Bypass mode on both? Yes. Mini has 1 locking Ethernet LAN port (Ethernet cable sold separately; a regular RJ45 cable voids IP67) and Router 3 has 2 locking LAN ports. Both support Bypass mode to pass the connection over Ethernet to your own router or mesh (exiting Bypass on Mini requires a factory reset) and official Starlink mesh (compatible with Router Mini, Router 3, and Gen 2 routers up to 3 nodes; incompatible with third-party mesh).",
-          "Does the referral credit work on both Starlink Mini and Standard? Yes. Ordering either kit directly on starlink.com via the referral link applies the US$ 100 (US) or £40 (UK) bill credit after two paid monthly cycles."
+          "Does the referral credit work on both Starlink Mini and Standard? Yes. Ordering either kit directly on starlink.com via the referral link applies the US$ 100 (US) or £40 (UK) bill credit after two paid monthly cycles.",
+          "What is the difference between Starlink Mini and Starlink Mini X? Starlink's official specifications page lists the compact dish as Starlink Mini, while residential order screens in markets such as Brazil, Portugal, and Malaysia display the name Mini X (and US 100 Mbps rental checkouts list Starlink V5). On the residential unit delivered in our Brazilian order—shown as Mini X at checkout—the physical label identifies model UTA-231 (Anatel 01537-25-13890), matching the UTA-231 model code in Starlink's public regulatory filings. Because Starlink does not publish a separate spec sheet contrasting Mini and Mini X, we report strictly what the checkout screen and hardware label show without assuming every market or batch is identical."
         ]
       }
     ],
@@ -343160,6 +343363,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "Written by Bruno Luiz using Starlink's public specs, help center and order pages. We take part in the referral program and may earn a reward via the link.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-home-test-first-impressions"
+      },
       {
         "slug": "starlink-contract-cancel-refund"
       },
@@ -343208,7 +343414,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink Mini o Estándar (Standard 4): router, cobertura Wi-Fi, consumo de 25-40 W vs 75-100 W, alquiler en España, compra en México y bono oficial.",
     "publishedAt": "24 de noviembre de 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-11-28",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -343284,7 +343490,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Diferencias técnicas oficiales: Mini vs Standard V4 + Router 3",
         "paragraphs": [
           "La tienda informa: la diferencia de arquitectura está en integrar el router Wi-Fi dentro de la antena compacta o separarlo en el interior de la vivienda, además del consumo eléctrico.",
-          "Starlink Mini integra Wi-Fi 5 en el plato exterior y consume una media de 25 a 40 W. El kit Standard (V4) conecta la antena exterior por un cable de 15 m al Router 3 interior con Wi-Fi 6 tribanda. Donde esté disponible como accesorio o en malla, el Router Mini opcional (83,6 × 138 × 27 mm, 112 g, uso interior) aporta Wi-Fi 6 Dual Band 2×2 MU-MIMO hasta 204 m², 235 dispositivos y 2 puertos Ethernet RJ-45 de 1 Gbps."
+          "Starlink Mini integra Wi-Fi 5 en el plato exterior y consume una media de 25 a 40 W. El kit Standard (V4) conecta la antena exterior por un cable de 15 m al Router 3 interior con Wi-Fi 6 tribanda. Donde esté disponible como accesorio o en malla, el Router Mini opcional (83,6 × 138 × 27 mm, 112 g, uso interior) aporta Wi-Fi 6 Dual Band 2×2 MU-MIMO hasta 204 m², 235 dispositivos y 2 puertos Ethernet RJ-45 de 1 Gbps. En el pedido residencial que recibimos en Brasil (donde la pantalla mostraba Mini X), la etiqueta física de la antena identifica el modelo UTA-231 (Anatel 01537-25-13890), el mismo código que figura en la [documentación regulatoria pública del modelo UTA-231](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf); como Starlink no publica una ficha separada entre Mini y Mini X, consignamos solo lo que muestran la pantalla y la etiqueta."
         ],
         "comparisonTable": {
           "caption": "Especificaciones públicas de hardware publicadas por Starlink para Mini, Router Mini y Standard V4 con Router 3.",
@@ -343354,7 +343560,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Señal Wi-Fi en casa grande, SAI (no-break) y red cableada",
         "paragraphs": [
           "Si la antena queda en el tejado lejos de las habitaciones o tras muros gruesos, el router separado dentro de la vivienda ofrece una cobertura mucho más sólida.",
-          "Regla práctica, sin prueba nuestra: como el Wi-Fi 5 de la Mini sale desde la propia antena exterior (hasta 112 m² y 128 equipos), los forjados y muros de ladrillo u hormigón reducen la señal al entrar en casa. Con el Standard, el cable de 15 m lleva la conexión directo al Router 3 en el salón (hasta 297 m² y 235 dispositivos en Wi-Fi 6 tribanda). Si eliges la Mini en vivienda grande, conviene añadir un Router Mini interior (hasta 204 m²) o un sistema mesh oficial Starlink de hasta 3 nodos, ya que no admite mallas de terceros.",
+          "Como comprobamos en [nuestra prueba en casa de la Starlink Mini X con Router Mini](/es/reviews/starlink-mini-x-prueba-en-casa-primeras-impresiones), al salir el Wi-Fi 5 desde la antena exterior (hasta 112 m² y 128 equipos), los forjados y muros gruesos reducen el alcance interior: reubicar el Router Mini en un punto intermedio entre el balcón y el salón resolvió la señal en la sala principal, aunque cubrir todos los rincones de una vivienda grande y compartimentada puede requerir otro nodo Mesh (esa primera prueba no midió habitación por habitación). Con el Standard, el cable de 15 m lleva la conexión directo al Router 3 en el salón (hasta 297 m² y 235 dispositivos en Wi-Fi 6 tribanda). Si eliges la Mini en vivienda grande, conviene añadir un Router Mini interior (hasta 204 m²) o un sistema mesh oficial Starlink de hasta 3 nodos, ya que no admite mallas de terceros.",
           "Para respaldo eléctrico con SAI, no-break, batería portátil o energía solar, la Mini marca la diferencia: gasta de 25 a 40 W de media frente a 75 a 100 W del Standard. Cuenta nuestra sobre las cifras oficiales: la Mini consume menos energía (25 a 40 W frente a 75 a 100 W) y tiende a durar más con la misma batería, además de que admite alimentación directa de 12 a 48 V o USB-C PD de al menos 100 W (20 V/5 A) con el cable oficial.",
           "En conexiones por cable o routers Dual-WAN, ten en cuenta las diferencias físicas. La Mini incorpora 1 puerto Ethernet LAN con bloqueo y el cable Ethernet se vende aparte; si colocas un cable RJ45 común sin sellado oficial, pierde la protección IP67 Tipo 4 frente a lluvia y polvo. El Router 3 del kit Standard ya trae dos puertos LAN protegidos dentro de casa. Ambos admiten Modo Bypass para pasar la conexión por cable a un router o sistema propio, aunque en la Mini salir del Bypass exige restablecimiento de fábrica; además, admite mesh oficial Starlink (compatible con Router Mini, Router 3 y router de 2.ª generación, hasta 3 nodos; incompatible con mesh de terceros)."
         ],
@@ -343480,7 +343686,8 @@ const reviewsChunk2: unknown[] = [
           "¿Funciona la Starlink Mini en una casa grande sin otro router? El Wi-Fi 5 integrado cubre hasta 112 m² desde la propia antena y pierde intensidad tras muros o tejados. Para casas grandes conviene añadir un Router Mini interior (hasta 204 m²) o malla Starlink.",
           "¿Cuál consume menos electricidad en un SAI o no-break? La Starlink Mini consume una media de 25 a 40 W (y acepta USB-C PD mínimo de 100 W 20 V/5 A con cable oficial), frente a 75 a 100 W del kit Standard, por lo que consume menos y tiende a durar más con la misma batería.",
           "¿Puedo conectar cable Ethernet y activar Modo Bypass en ambas? Sí. La Mini tiene 1 puerto Ethernet LAN con bloqueo (cable Ethernet vendido aparte; un RJ45 común anula el IP67) y el Router 3 del kit Standard trae 2 puertos. Ambas admiten Modo Bypass para conectar un router o sistema propio por cable (salir en la Mini exige restablecimiento de fábrica) y mesh oficial Starlink (compatible con Router Mini, Router 3 y router de 2.ª generación, hasta 3 nodos; incompatible con mesh de terceros).",
-          "¿El enlace de referido funciona tanto con Mini como con Estándar? Sí. Todo pedido residencial nuevo realizado en starlink.com desde el enlace recibe el crédito de factura tras dos ciclos pagados (45 € en España; confirma en pantalla el importe en México)."
+          "¿El enlace de referido funciona tanto con Mini como con Estándar? Sí. Todo pedido residencial nuevo realizado en starlink.com desde el enlace recibe el crédito de factura tras dos ciclos pagados (45 € en España; confirma en pantalla el importe en México).",
+          "¿Cuál es la diferencia entre Starlink Mini y Starlink Mini X? En la página oficial de especificaciones el equipo figura como Starlink Mini, mientras que la pantalla de pedido en mercados como España, Portugal, Brasil o Malasia muestra el nombre Mini X (y en Estados Unidos el alquiler de 100 Mbps lista Starlink V5). En la unidad residencial que recibimos en Brasil bajo el nombre Mini X, la etiqueta física indica el modelo UTA-231 (Anatel 01537-25-13890), el mismo código UTA-231 de la documentación regulatoria pública de Starlink. Como la marca no publica una ficha que separe Mini y Mini X, describimos únicamente lo que muestran el pedido y la caja, sin extraer conclusiones más allá de eso."
         ]
       }
     ],
@@ -343499,6 +343706,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "Redactado por Bruno Luiz con especificaciones públicas, centro de ayuda y pantallas de pedido de Starlink. Participamos en referidos y podemos recibir recompensa.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-prueba-en-casa-primeras-impresiones"
+      },
       {
         "slug": "starlink-permanencia-cancelar"
       },
@@ -343547,7 +343757,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink Mini ou Standard V4 : comparez Wi-Fi 5 vs Wi-Fi 6, 25-40 W vs 75-100 W sur onduleur, location à 0 € selon le forfait et parrainage de 45 €.",
     "publishedAt": "24 novembre 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-11-28",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -343617,7 +343827,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Différences techniques officielles : Mini vs Standard V4 + Router 3",
         "paragraphs": [
           "La boutique indique : l'écart principal tient à l'emplacement du routeur Wi-Fi (intégré dans l'antenne sur la Mini, séparé à l'intérieur sur la Standard), au gabarit et à la puissance électrique requise.",
-          "Starlink Mini réunit antenne et routeur Wi-Fi 5 dans un boîtier de 1,10 kg pour 25 à 40 W en moyenne. Starlink Standard (V4) déporte un Router 3 tri-bande Wi-Fi 6 à l'intérieur via un câble de 15 m, pour 75 à 100 W. En complément optionnel, le Router Mini (83,6 × 138 × 27 mm, 112 g, usage intérieur uniquement) offre du Wi-Fi 6 Dual Band 2×2 MU-MIMO jusqu'à 204 m², 235 appareils et 2 ports Ethernet RJ-45 1 Gbit/s."
+          "Starlink Mini réunit antenne et routeur Wi-Fi 5 dans un boîtier de 1,10 kg pour 25 à 40 W en moyenne. Starlink Standard (V4) déporte un Router 3 tri-bande Wi-Fi 6 à l'intérieur via un câble de 15 m, pour 75 à 100 W. En complément optionnel, le Router Mini (83,6 × 138 × 27 mm, 112 g, usage intérieur uniquement) offre du Wi-Fi 6 Dual Band 2×2 MU-MIMO jusqu'à 204 m², 235 appareils et 2 ports Ethernet RJ-45 1 Gbit/s. Sur notre commande résidentielle reçue au Brésil (affichée sous le nom Mini X au paiement), l'étiquette physique de l'antenne indique le modèle UTA-231 (Anatel 01537-25-13890), le même code que dans la [documentation réglementaire publique du modèle UTA-231](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf) ; Starlink ne publiant pas de fiche distincte entre Mini et Mini X, nous nous tenons strictement à ce qu'affichent l'écran de commande et l'étiquette."
         ],
         "comparisonTable": {
           "caption": "Caractéristiques matérielles officielles publiées par Starlink pour Mini, Router Mini et Standard V4 avec Router 3.",
@@ -343687,7 +343897,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Signal Wi-Fi dans une grande maison, onduleur et réseau filaire",
         "paragraphs": [
           "Si l'antenne est posée sur le toit derrière des murs porteurs ou une dalle béton, le routeur intérieur du kit Standard assure une couverture bien plus régulière que le Wi-Fi logé dans la Mini.",
-          "Règle pratique, sans test de notre part : avec le Wi-Fi 5 intégré à la Mini (jusqu'à 112 m² et 128 appareils), le signal doit d'abord traverser la toiture et la façade avant d'atteindre les pièces opposées. Sur la Standard, le câble de 15 m amène la connexion directement au Router 3 au centre du salon (jusqu'à 297 m² et 235 appareils en Wi-Fi 6 tri-bande). Si vous prenez la Mini pour une grande maison, prévoyez d'ajouter un Router Mini en intérieur (jusqu'à 204 m²) ou des nœuds Mesh Starlink (jusqu'à 3 unités ; les systèmes mesh tiers ne sont pas compatibles).",
+          "Comme constaté lors de [notre test à la maison de la Starlink Mini X avec Router Mini](/fr/reviews/starlink-mini-x-test-maison-premieres-impressions), le Wi-Fi 5 intégré à l'antenne extérieure (jusqu'à 112 m² et 128 appareils) perd en intensité derrière des murs porteurs épais : placer le Router Mini à un point intermédiaire entre le balcon et le séjour a rétabli un signal fort dans la pièce principale, même si couvrir chaque recoin d'une grande maison cloisonnée peut demander un nœud Mesh supplémentaire (ce premier essai n'a pas mesuré chaque pièce séparément). Sur la Standard, le câble de 15 m amène la connexion directement au Router 3 au centre du salon (jusqu'à 297 m² et 235 appareils en Wi-Fi 6 tri-bande). Si vous prenez la Mini pour une grande maison, prévoyez d'ajouter un Router Mini en intérieur (jusqu'à 204 m²) ou des nœuds Mesh Starlink (jusqu'à 3 unités ; les systèmes mesh tiers ne sont pas compatibles).",
           "Sur onduleur ou station d'énergie portable en cas de coupure de courant, la Mini prend nettement l'avantage avec 25 à 40 W en moyenne contre 75 à 100 W pour la Standard. Notre calcul d'après les puissances publiées : la Mini consomme moins d'énergie et tend à tenir plus longtemps sur une même batterie, tout en acceptant une alimentation 12 à 48 V CC ou USB-C PD d'au moins 100 W (20 V/5 A) avec le câble officiel.",
           "Côté câblage Ethernet et routeur Dual-WAN, vérifiez les connecteurs avant d'installer. La Mini possède 1 port Ethernet LAN verrouillable et le câble Ethernet est vendu séparément ; y brancher un câble RJ45 classique retire l'étanchéité IP67 Type 4. Le Router 3 du kit Standard offre deux ports Ethernet protégés à l'abri dans le salon. Les deux modèles acceptent le mode Bypass pour relier votre propre routeur ou système par câble, sachant que sortir du mode Bypass sur la Mini exige une réinitialisation d'usine ; la Mini est compatible avec le mesh officiel Starlink (Router Mini, Router 3 et routeur 2ᵉ génération jusqu'à 3 nœuds, mais incompatible avec les systèmes mesh tiers)."
         ],
@@ -343813,7 +344023,8 @@ const reviewsChunk2: unknown[] = [
           "Starlink Mini suffit-elle dans une grande maison sans autre routeur ? Au-delà de 112 m² ou derrière des murs épais, le signal du Wi-Fi intégré faiblit. Il est alors conseillé d'ajouter un Router Mini en intérieur (jusqu'à 204 m²) ou un répéteur Mesh Starlink.",
           "Quel kit consomme le moins sur un onduleur lors d'une coupure ? Starlink Mini consomme en moyenne 25 à 40 W (et accepte l'USB-C PD 100 W 20 V/5 A avec câble officiel), contre 75 à 100 W pour la Standard, si bien qu'elle consomme moins et tend à durer plus longtemps sur la même batterie.",
           "Peut-on brancher un câble Ethernet et activer le mode Bypass sur les deux ? Oui. La Mini intègre 1 port Ethernet LAN verrouillable (câble Ethernet vendu séparément ; un RJ45 standard fait perdre l'IP67) et le Router 3 offre 2 ports. Les deux acceptent le mode Bypass pour relier votre propre routeur ou système par câble (sortir du Bypass sur la Mini exige une réinitialisation d'usine) ainsi que le mesh officiel Starlink (compatible avec Router Mini, Router 3 et routeur 2ᵉ génération jusqu'à 3 nœuds ; incompatible avec le mesh tiers).",
-          "Le lien de parrainage de 45 € fonctionne-t-il sur Mini et Standard ? Oui. Toute nouvelle souscription résidentielle passée directement sur starlink.com via le lien officiel reçoit 45 € en crédit sur facture après deux cycles payés, quel que soit le kit associé au forfait."
+          "Le lien de parrainage de 45 € fonctionne-t-il sur Mini et Standard ? Oui. Toute nouvelle souscription résidentielle passée directement sur starlink.com via le lien officiel reçoit 45 € en crédit sur facture après deux cycles payés, quel que soit le kit associé au forfait.",
+          "Quelle est la différence entre Starlink Mini et Starlink Mini X ? La page officielle des caractéristiques nomme l'antenne compacte Starlink Mini, tandis que l'écran de commande affiche Mini X sur plusieurs marchés comme la France, le Portugal, le Brésil ou la Malaisie (et Starlink V5 en location 100 Mbit/s aux États-Unis). Sur l'unité résidentielle reçue lors de notre commande au Brésil sous le nom Mini X, l'étiquette du matériel porte le modèle UTA-231 (Anatel 01537-25-13890), identique au code UTA-231 de la documentation réglementaire publique de Starlink. Faute de fiche officielle distinguant Mini et Mini X, nous décrivons uniquement ce qu'indiquent la commande et le boîtier, sans conclure au-delà."
         ]
       }
     ],
@@ -343832,6 +344043,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "Rédigé par Bruno Luiz d'après les spécifications publiques, l'aide et les pages de commande Starlink. Nous participons au parrainage et pouvons recevoir une récompense.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-test-maison-premieres-impressions"
+      },
       {
         "slug": "starlink-engagement-resilier"
       },
@@ -343880,7 +344094,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink Mini oder Standard V4: WLAN-Reichweite, 25-40 W vs. 75-100 W Stromverbrauch, Mietmodell nach Tarif in Deutschland und 45 € Gutschrift.",
     "publishedAt": "24. November 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-11-28",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -343950,7 +344164,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Offizielle technische Unterschiede: Mini vs. Standard V4 + Router 3",
         "paragraphs": [
           "Laut Herstellerseite liegt der architektonische Unterschied darin, ob der Router direkt in der Außenantenne sitzt oder über ein 15-m-Kabel getrennt im Haus steht.",
-          "Die Starlink Mini integriert Wi-Fi 5 direkt in die kompakte Schüssel und begnügt sich mit durchschnittlich 25 bis 40 W. Starlink Standard (V4) schickt das Signal per 15-m-Kabel an den separaten Router 3 mit Tri-Band-Wi-Fi 6 im Wohnraum und benötigt 75 bis 100 W. Als separates Zubehör erweitert zudem der Router Mini (83,6 × 138 × 27 mm, 112 g, nur Innenbereich) Netze um Dual-Band-Wi-Fi 6 (2×2 MU-MIMO) bis 204 m², 235 Geräte und zwei 1-Gbit/s-RJ45-Ports."
+          "Die Starlink Mini integriert Wi-Fi 5 direkt in die kompakte Schüssel und begnügt sich mit durchschnittlich 25 bis 40 W. Starlink Standard (V4) schickt das Signal per 15-m-Kabel an den separaten Router 3 mit Tri-Band-Wi-Fi 6 im Wohnraum und benötigt 75 bis 100 W. Als separates Zubehör erweitert zudem der Router Mini (83,6 × 138 × 27 mm, 112 g, nur Innenbereich) Netze um Dual-Band-Wi-Fi 6 (2×2 MU-MIMO) bis 204 m², 235 Geräte und zwei 1-Gbit/s-RJ45-Ports. Bei unserer eigenen Privatkunden-Bestellung in Brasilien (im Checkout als Mini X bezeichnet) weist das Typenschild der gelieferten Antenne das Modell UTA-231 aus (Anatel 01537-25-13890) — derselbe Modellcode wie in [Starlinks öffentlicher Konformitätsdokumentation zu UTA-231](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf); da Starlink kein separates Datenblatt für Mini X führt, dokumentieren wir ausschließlich Bestellbildschirm und Geräteetikett."
         ],
         "comparisonTable": {
           "caption": "Offizielle Hardware-Spezifikationen von Starlink für Mini, Router Mini und Standard V4 mit Router 3.",
@@ -344020,7 +344234,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "WLAN im großen Haus, USV-Laufzeit und LAN-Verkabelung",
         "paragraphs": [
           "Wenn die Antenne auf dem Dach hinter dicken Ziegel- oder Betonwänden sitzt, verteilt der getrennte Router im Wohnzimmer das Signal deutlich verlässlicher als die integrierte Antennen-Einheit.",
-          "Faustregel ohne eigenen Praxistest: Da das Wi-Fi 5 der Mini bis 112 m² direkt vom Außenmodul abstrahlt, dämpfen Dachziegel und Massivwände die Reichweite auf dem Weg in entfernte Räume. Beim Standard-Kit führt das 15-m-Kabel bis in den Wohnbereich, wo der Router 3 Tri-Band-Wi-Fi 6 für bis zu 297 m² und 235 Geräte bereitstellt. Wer bei der Mini mehr Innenraum-Abdeckung braucht, kombiniert sie mit einem Router Mini (bis 204 m²) oder bis zu 3 Starlink-Mesh-Knoten, da fremde Mesh-Systeme nicht unterstützt werden.",
+          "Wie unser [Praxistest der Starlink Mini X mit Router Mini zu Hause](/de/reviews/starlink-mini-x-test-zuhause-erste-eindruecke) zeigte, dämpfen Massivwände das direkt von außen abstrahlende Wi-Fi 5 der Mini (bis 112 m²): Ein auf halber Strecke zwischen Balkon und Wohnbereich platzierter Router Mini sorgte im Hauptwohnzimmer sofort für starkes Signal, wobei für alle Ecken eines großen Hauses ein weiterer Mesh-Knoten nötig sein kann (Raum-für-Raum-Messungen standen in diesem ersten Test noch aus). Beim Standard-Kit führt das 15-m-Kabel bis in den Wohnbereich, wo der Router 3 Tri-Band-Wi-Fi 6 für bis zu 297 m² und 235 Geräte bereitstellt. Wer bei der Mini mehr Innenraum-Abdeckung braucht, kombiniert sie mit einem Router Mini (bis 204 m²) oder bis zu 3 Starlink-Mesh-Knoten, da fremde Mesh-Systeme nicht unterstützt werden.",
           "Bei Stromausfall über eine USV oder mobile Powerstation spielt die Mini ihre Stärke aus: 25 bis 40 W durchschnittlicher Bedarf liegen deutlich unter den 75 bis 100 W des Standard-Kits. Unsere Einordnung aus den Herstellerwerten: Die Mini verbraucht weniger Strom und hält am gleichen Akku tendenziell länger durch, und mit dem offiziellen USB-C-Kabel reicht eine Powerbank oder ein Netzteil mit mindestens 100 W PD (20 V/5 A) sowie 12 bis 48 V Gleichstrom.",
           "Für LAN-Kabel oder einen eigenen Dual-WAN-Router zählen die Anschlüsse: Die Mini besitzt 1 verriegelbaren Ethernet-LAN-Port (Ethernet-Kabel separat erhältlich); ein normales RJ45-Kabel hebt die IP67-Wetterabdichtung auf. Der Router 3 des Standard-Kits bietet geschützt im Haus zwei verriegelbare LAN-Buchsen. Beide unterstützen den Bypass-Modus zur Kabelweitergabe an einen eigenen Router, wobei bei der Mini zum Beenden ein Zurücksetzen auf Werkseinstellungen nötig ist; zudem unterstützt sie offizielles Starlink-Mesh (kompatibel mit Router Mini, Router 3 und Router der 2. Generation bis zu 3 Knoten; kein Drittanbieter-Mesh)."
         ],
@@ -344146,7 +344360,8 @@ const reviewsChunk2: unknown[] = [
           "Reicht Starlink Mini in einem großen Haus ohne weiteren Router? Die integrierte Wi-Fi-5-Einheit deckt bis zu 112 m² ab und verliert durch Dach und Massivwände an Stärke. Für größere Häuser empfiehlt sich der zusätzliche Router Mini (bis 204 m²) oder Starlink-Mesh.",
           "Welches Kit braucht weniger Strom an einer USV bei Stromausfall? Starlink Mini benötigt im Schnitt 25 bis 40 W (und läuft per offiziellem Kabel auch an 100 W USB-C PD 20 V/5 A), während Standard 75 bis 100 W zieht. Dadurch verbraucht die Mini weniger Strom und hält am gleichen Akku tendenziell länger durch.",
           "Kann man bei beiden ein LAN-Kabel anschließen und den Bypass-Modus nutzen? Ja. Die Mini hat 1 verriegelbaren Ethernet-LAN-Port (Ethernet-Kabel separat erhältlich; ein normales RJ45-Kabel hebt IP67 auf) und der Router 3 hat 2 Ports. Beide unterstützen den Bypass-Modus zur Kabelweitergabe an einen eigenen Router (bei der Mini ist zum Beenden ein Werksreset nötig) sowie offizielles Starlink-Mesh (kompatibel mit Router Mini, Router 3 und Router der 2. Generation bis zu 3 Knoten; kein Drittanbieter-Mesh).",
-          "Gilt der 45-€-Empfehlungslink für Mini und Standard? Ja. Sowohl Bestellungen mit Mini X (100 Mbit/s) als auch mit Standard 4 (200 Mbit/s und Max) direkt auf starlink.com über den Empfehlungslink erhalten nach zwei bezahlten Zyklen 45 € Gutschrift auf der Rechnung."
+          "Gilt der 45-€-Empfehlungslink für Mini und Standard? Ja. Sowohl Bestellungen mit Mini X (100 Mbit/s) als auch mit Standard 4 (200 Mbit/s und Max) direkt auf starlink.com über den Empfehlungslink erhalten nach zwei bezahlten Zyklen 45 € Gutschrift auf der Rechnung.",
+          "Was ist der Unterschied zwischen Starlink Mini und Starlink Mini X? Auf Starlinks offizieller Spezifikationsseite heißt die kompakte Antenne Starlink Mini, während der Bestellbildschirm in Märkten wie Deutschland, Portugal, Brasilien oder Malaysia Mini X anzeigt (und in den USA beim 100-Mbit/s-Miettarif Starlink V5). Auf dem Gerät aus unserer brasilianischen Bestellung mit der Anzeige Mini X nennt das Typenschild das Modell UTA-231 (Anatel 01537-25-13890), denselben Modellcode wie in Starlinks öffentlichen Konformitätsdokumenten. Da Starlink kein eigenes Dokument veröffentlicht, das Mini und Mini X abgrenzt, geben wir ausschließlich wieder, was Bestellseite und Etikett zeigen."
         ]
       }
     ],
@@ -344165,6 +344380,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "Erstellt von Bruno Luiz anhand öffentlicher Starlink-Spezifikationen, Hilfeseiten und Bestellseiten. Bei Bestellung über den Empfehlungslink erhalten wir ggf. eine Prämie.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-test-zuhause-erste-eindruecke"
+      },
       {
         "slug": "starlink-vertrag-kuendigen"
       },
@@ -344213,7 +344431,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink Mini o Standard V4: confronta Wi-Fi 5 e Wi-Fi 6, consumi 25-40 W vs 75-100 W su gruppo di continuità, noleggio 0 € e credito da 45 €.",
     "publishedAt": "24 novembre 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-11-28",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -344283,7 +344501,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Differenze tecniche ufficiali: Mini vs Standard V4 + Router 3",
         "paragraphs": [
           "Il sito ufficiale segnala che il vero divario sta tra integrare il router Wi-Fi dentro l'antenna esterna o portarlo all'interno dell'abitazione, oltre ai consumi elettrici.",
-          "Starlink Mini integra il Wi-Fi 5 direttamente nel piatto compatto da 1,10 kg e richiede in media da 25 a 40 W. Starlink Standard (V4) collega invece l'antenna al Router 3 interno tramite un cavo da 15 m, portando il Wi-Fi 6 tri-band dentro casa con un consumo da 75 a 100 W. Come accessorio opzionale da interno esiste anche il Router Mini (83,6 × 138 × 27 mm, 112 g), dotato di Wi-Fi 6 Dual Band 2×2 MU-MIMO fino a 204 m², 235 dispositivi e 2 porte Ethernet RJ-45 da 1 Gbps."
+          "Starlink Mini integra il Wi-Fi 5 direttamente nel piatto compatto da 1,10 kg e richiede in media da 25 a 40 W. Starlink Standard (V4) collega invece l'antenna al Router 3 interno tramite un cavo da 15 m, portando il Wi-Fi 6 tri-band dentro casa con un consumo da 75 a 100 W. Come accessorio opzionale da interno esiste anche il Router Mini (83,6 × 138 × 27 mm, 112 g), dotato di Wi-Fi 6 Dual Band 2×2 MU-MIMO fino a 204 m², 235 dispositivi e 2 porte Ethernet RJ-45 da 1 Gbps. Nel nostro ordine residenziale ricevuto in Brasile (mostrato come Mini X al checkout), l'etichetta fisica dell'antenna riporta il modello UTA-231 (Anatel 01537-25-13890), lo stesso codice presente nella [documentazione normativa pubblica del modello UTA-231](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf); poiché Starlink non pubblica una scheda separata tra Mini e Mini X, riportiamo solo ciò che mostrano schermata d'ordine ed etichetta."
         ],
         "comparisonTable": {
           "caption": "Specifiche pubbliche ufficiali pubblicate da Starlink per Mini, Router Mini e Standard V4 con Router 3.",
@@ -344353,7 +344571,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Segnale Wi-Fi in casa grande, gruppo di continuità (UPS) e rete cablata",
         "paragraphs": [
           "Quando l'antenna resta sul tetto dietro muri portanti o solai spessi, avere il router separato dentro casa garantisce una copertura molto più stabile rispetto al Wi-Fi integrato nella Mini.",
-          "Regola pratica, senza nostro test diretto: sulla Mini, il segnale Wi-Fi 5 (fino a 112 m² e 128 dispositivi) parte dall'esterno e perde potenza attraversando tegole e pareti in muratura. Con lo Standard, il cavo da 15 m entra in salotto fino al Router 3 (fino a 297 m² e 235 dispositivi in Wi-Fi 6 tri-band). Se scegli la Mini in un'abitazione ampia, conviene affiancarle un Router Mini interno (fino a 204 m²) o una rete Mesh Starlink fino a 3 nodi, poiché i sistemi mesh di altri marchi non sono compatibili.",
+          "Come verificato nella [nostra prova a casa di Starlink Mini X con Router Mini](/it/reviews/starlink-mini-x-prova-a-casa-prime-impressioni), il segnale Wi-Fi 5 integrato nell'antenna esterna (fino a 112 m² e 128 dispositivi) perde forza oltre i muri spessi: spostare il Router Mini in un punto intermedio tra balcone e soggiorno ha risolto il segnale nella sala principale, anche se coprire ogni angolo di una casa grande può richiedere un ulteriore nodo Mesh (il primo test non ha misurato stanza per stanza). Con lo Standard, il cavo da 15 m entra in salotto fino al Router 3 (fino a 297 m² e 235 dispositivi in Wi-Fi 6 tri-band). Se scegli la Mini in un'abitazione ampia, conviene affiancarle un Router Mini interno (fino a 204 m²) o una rete Mesh Starlink fino a 3 nodi, poiché i sistemi mesh di altri marchi non sono compatibili.",
           "Per l'alimentazione di emergenza su gruppo di continuità (UPS) o stazione portatile, la Mini fa la differenza: assorbe in media da 25 a 40 W contro un consumo da 75 a 100 W dello Standard. Nostro calcolo dai dati ufficiali: la Mini assorbe meno energia e tende a durare di più sulla stessa batteria e supporta inoltre ingressi da 12 a 48 V CC o USB-C PD da almeno 100 W (20 V/5 A) con il cavo ufficiale.",
           "Sul fronte cablaggio Ethernet e router personali o Dual-WAN vanno ricordati tre aspetti tecnici. La Mini offre 1 porta Ethernet LAN con blocco (cavo Ethernet venduto a parte); inserire un comune RJ45 senza guarnizione annulla la protezione IP67 Tipo 4. Il Router 3 dello Standard mette già a disposizione 2 porte LAN al riparo dentro casa. Entrambe supportano la modalità Bypass per passare la connessione via cavo a un router o sistema proprio (sulla Mini l'uscita richiede il ripristino alle impostazioni di fabbrica) e il mesh ufficiale Starlink (compatibile con Router Mini, Router 3 e router di 2ª generazione fino a 3 nodi; incompatibile con mesh di terzi)."
         ],
@@ -344479,7 +344697,8 @@ const reviewsChunk2: unknown[] = [
           "La Starlink Mini basta in una casa grande senza un altro router? Il Wi-Fi 5 integrato arriva fino a 112 m² dall'antenna esterna e si attenua attraversando tetto e pareti spesse; in case grandi conviene aggiungere un Router Mini interno (fino a 204 m²) o nodi Mesh Starlink.",
           "Quale kit consuma meno su un gruppo di continuità in caso di blackout? Starlink Mini assorbe in media 25–40 W (e supporta USB-C PD da almeno 100 W 20 V/5 A con cavo ufficiale), contro 75–100 W dello Standard, consumando quindi meno e tendendo a durare di più a parità di batteria.",
           "Posso collegare il cavo Ethernet e attivare la modalità Bypass su entrambi? Sì. La Mini ha 1 porta Ethernet LAN con blocco (cavo Ethernet venduto a parte; un normale RJ45 rimuove la tenuta IP67) e il Router 3 dello Standard ne ha 2. Entrambe supportano il Bypass per collegare via cavo un router o sistema proprio (sulla Mini per uscire dal Bypass serve il reset di fabbrica) e il mesh ufficiale Starlink (compatibile con Router Mini, Router 3 e router di 2ª generazione fino a 3 nodi; incompatibile con mesh di terzi).",
-          "Il credito invito da 45 € vale sia sulla Mini sia sullo Standard? Sì. Qualsiasi nuovo abbonamento residenziale ordinato direttamente su starlink.com dal link ufficiale riceve i 45 € in fattura dopo due cicli mensili pagati, indipendentemente dal kit del piano."
+          "Il credito invito da 45 € vale sia sulla Mini sia sullo Standard? Sì. Qualsiasi nuovo abbonamento residenziale ordinato direttamente su starlink.com dal link ufficiale riceve i 45 € in fattura dopo due cicli mensili pagati, indipendentemente dal kit del piano.",
+          "Qual è la differenza tra Starlink Mini e Starlink Mini X? Nella pagina ufficiale delle specifiche il kit compatto è chiamato Starlink Mini, mentre la schermata d'ordine in mercati come Italia, Portogallo, Brasile e Malesia mostra la dicitura Mini X (e negli Stati Uniti il noleggio da 100 Mbps indica Starlink V5). Sull'unità ricevuta nel nostro ordine in Brasile con dicitura Mini X, l'etichetta fisica riporta il modello UTA-231 (Anatel 01537-25-13890), lo stesso codice UTA-231 della documentazione normativa pubblica di Starlink. Poiché l'azienda non pubblica una scheda che distingua Mini e Mini X, descriviamo solo ciò che mostrano ordine e confezione, senza trarre conclusioni ulteriori."
         ]
       }
     ],
@@ -344498,6 +344717,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "Realizzato da Bruno Luiz su specifiche pubbliche, centro assistenza e pagine d'ordine Starlink. Partecipiamo al programma invito e possiamo ricevere una ricompensa.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-prova-a-casa-prime-impressioni"
+      },
       {
         "slug": "starlink-contratto-disdetta"
       },
@@ -344546,7 +344768,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink MiniとStandard（V4）の違いを公式仕様で比較。消費電力25〜40Wと75〜100W、Wi-Fi 5とWi-Fi 6、LANポート数、日本のホームプランでの提供形態と7,000円特典の条件を確認。",
     "publishedAt": "2026年11月24日",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-11-28",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -344620,7 +344842,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "公式仕様で比べるStarlink MiniとStandard V4の違い",
         "paragraphs": [
-          "見た目の大きさだけでなく、消費電力、Wi-Fi規格、ルーター一体型か分離型か、LANポートの数と防水仕様まで設計が大きく異なります。以下は[Starlink公式仕様ページ](https://www.starlink.com/specifications)で確認したMiniとStandard V4（第3世代・Router 3付属）の数値比較です。"
+          "見た目の大きさだけでなく、消費電力、Wi-Fi規格、ルーター一体型か分離型か、LANポートの数と防水仕様まで設計が大きく異なります。以下は[Starlink公式仕様ページ](https://www.starlink.com/specifications)で確認したMiniとStandard V4（第3世代・Router 3付属）の数値比較です。 なお、ブラジルの住宅プラン注文画面で「Mini X」と表示された当サイトの購入実機では、本体ラベルにモデル「UTA-231」（Anatel認証 01537-25-13890）と記載されており、[Starlink公開のUTA-231規制適合文書](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)と同じ型番でした（公式にMiniとMini Xを分ける仕様表はないため、画面表示と実機ラベルの事実のみを記載しています）。"
         ],
         "comparisonTable": {
           "caption": "Starlink公式仕様に基づくStarlink MiniとStarlink Standard V4（Router 3セット）の比較。実測値ではなく公式スペック表の数値です。",
@@ -344689,7 +344911,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "室内のWi-Fi強度・消費電力・Ethernetとメッシュの考え方",
         "paragraphs": [
-          "実用上の目安（当サイトによる自宅測定ではなく公式仕様からの整理）として、Mini単体を屋外の屋根やベランダに置く場合、内蔵Wi-Fi 5（最大112 m²）の電波は外壁や断熱材を挟むと室内奥まで届きにくくなります。日本の「ホーム」レンタルで小型ルーター（Router Mini）が同梱されるのはこの弱点を補うためで、Router Miniは本体83.6 × 138 × 27 mm・112 gの屋内用ながらWi-Fi 6（Dual Band 2×2 MU-MIMO）で最大204 m²・235台までカバーし、1 GbpsのRJ-45 Ethernetポートを2口備えています。",
+          "[当サイトのStarlink Mini X＋Router Mini自宅実測レビュー](/ja/reviews/starlink-mini-x-home-test-ja)でも確認したとおり、屋外のベランダに置いたMini単体の内蔵Wi-Fi 5（最大112 m²）は厚い壁を挟むと室内奥で減衰しますが、Router Miniをベランダとリビングの中間地点に配置し直すことでメインリビングの電波は十分に改善しました（ただし部屋ごとの細かな網羅測定は行っておらず、広い住宅の隅々まで届かせるには追加のMeshノードが必要になる場合があります）。日本の「ホーム」レンタルで小型ルーター（Router Mini）が同梱されるのはこの弱点を補うためで、Router Miniは本体83.6 × 138 × 27 mm・112 gの屋内用ながらWi-Fi 6（Dual Band 2×2 MU-MIMO）で最大204 m²・235台までカバーし、1 GbpsのRJ-45 Ethernetポートを2口備えています。",
           "停電時のバックアップ回線や車中泊・ポータブル電源運用を重視するなら、平均消費電力の差が決定打になります。Miniは25〜40 Wで済み、公式USB PDケーブルを使えば100 W（20 V/5 A）出力のUSB PD電源や12〜48 VのDC電源から直接動かせるため、Standard（75〜100 W）より消費電力が少なく、同じ容量のUPSやポータブル電源でもより長く稼働させやすい設計です。",
           "一方、既存の自宅ルーターとDual-WANで自動フェイルオーバーを組んだり、防水を維持したまま有線LANを引き回したりする場面では注意が必要です。Miniにはロック付Ethernet LANポートが1口ありますが、Ethernetケーブルは別売りのため純正ケーブルを使わず一般的なRJ45ケーブルを挿すとIP67 Type 4の防水性能が失われます。Standard（V4）なら最初から屋内にRouter 3を置いて2口のEthernet LANを使えるため、有線接続が多い環境では配線がシンプルです。なお、どちらもアプリでバイパスモードに切り替えて手持ちのルーターやメッシュ機器へ有線接続できますが（Miniのバイパス解除には工場出荷時リセットが必要）、公式メッシュはStarlink製機器（Router Mini、Router 3、第2世代ルーターで最大3ノードまで）のみ対応し、他社製メッシュとは非互換です。各速度プランの詳細は[Starlink住宅向けプラン比較](/ja/reviews/starlink-plans-100-200-max-ja)もご覧ください。"
         ],
@@ -344813,7 +345035,8 @@ const reviewsChunk2: unknown[] = [
           "Starlink Miniだけで広い家の中までWi-Fiが届きますか？ Mini単体の内蔵Wi-FiはWi-Fi 5（最大112 m²）で屋外設置時に壁で減衰しやすいですが、日本のオンラインレンタルでは屋内用の小型ルーター（Router Mini・Wi-Fi 6・最大204 m²）がセットで提供されるため、屋内のカバー範囲を広げられます。",
           "7,000円の紹介クレジットはMiniとStandardのどちらでも受け取れますか？ はい。starlink.comの専用紹介リンクから新規で住宅または旅行プランを申し込めば、使用するキットの種類に関わらず対象になります。2請求サイクルの継続・支払い後に請求クレジットとして反映されます。",
           "停電時にポータブル電源やUPSで動かすならどちらが有利ですか？ 消費電力が平均25〜40 WのStarlink Miniが圧倒的に有利です。Standard（75〜100 W）に比べて消費電力が大幅に少ないため、同じバッテリーでも長く稼働させやすいうえ、MiniはDC電源入力や100 W以上のUSB PD出力にも対応するため長時間運用に向いています。",
-          "どちらのキットでも手持ちのWi-Fiルーターを有線で接続できますか？ はい。Miniはロック付Ethernet LANポートを1口備えており（Ethernetケーブルは別売、通常のRJ45ケーブルを挿すとIP67防水が失われます）、StandardのRouter 3は2口を備えます。どちらも有線接続向けにバイパスモードへ切り替え可能ですが、Miniでバイパスを解除するには工場出荷時リセットが必要です。また、公式メッシュはStarlink製機器（Router Mini、Router 3、第2世代ルーターで最大3ノードまで）のみ対応し、他社製メッシュとは非互換です。"
+          "どちらのキットでも手持ちのWi-Fiルーターを有線で接続できますか？ はい。Miniはロック付Ethernet LANポートを1口備えており（Ethernetケーブルは別売、通常のRJ45ケーブルを挿すとIP67防水が失われます）、StandardのRouter 3は2口を備えます。どちらも有線接続向けにバイパスモードへ切り替え可能ですが、Miniでバイパスを解除するには工場出荷時リセットが必要です。また、公式メッシュはStarlink製機器（Router Mini、Router 3、第2世代ルーターで最大3ノードまで）のみ対応し、他社製メッシュとは非互換です。",
+          "Starlink MiniとStarlink Mini Xの違いは何ですか？Starlink公式仕様ページでは小型アンテナは「Starlink Mini」と表記されていますが、ブラジル・ポルトガル・マレーシアなどの注文画面では「Mini X」（米国の100 Mbpsレンタル画面では「Starlink V5」）と表示されます。当サイトがブラジルで「Mini X」表示の住宅プランを注文して受け取った実機ラベルの型番は「UTA-231」（Anatel 01537-25-13890）で、Starlink公開の規制適合文書のUTA-231と同一コードでした。公式にMiniとMini Xを区別する説明ページはないため、注文画面と実機ラベルの表示事実のみをお伝えしています。"
         ]
       }
     ],
@@ -344838,6 +345061,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "本ガイドはStarlink公式のハードウェア仕様ページ、ヘルプセンター、および公開注文画面の確認内容をもとに作成しました。当サイトはStarlinkの紹介プログラムに参加しており、専用リンク経由で条件を満たす契約が行われた場合、紹介報酬を受け取ることがあります。",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-home-test-ja"
+      },
       {
         "slug": "starlink-cancel-ja"
       },
@@ -344880,7 +345106,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "스타링크 Mini(₩160,000) vs 스탠다드 4 X(₩275,000) 비교. 소비전력 25~40W와 75~100W, Wi-Fi 5·6, LAN 포트, 바이패스 모드 및 30일 반납 조건을 정리했습니다.",
     "publishedAt": "2026년 11월 24일",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-11-28",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -344954,7 +345180,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "공식 사양 비교: Mini vs 스탠다드 V4(Router 3 포함)",
         "paragraphs": [
-          "스탠다드 4 X는 Mini보다 ₩115,000 더 비싼 만큼 안테나 면적이 두 배 이상 넓고, 실내용 독립 공유기(Router 3)가 기본 포함됩니다. 아래 수치는 임의 추정치가 아니라 [스타링크 공식 사양 페이지](https://www.starlink.com/specifications)에 등재된 값입니다."
+          "스탠다드 4 X는 Mini보다 ₩115,000 더 비싼 만큼 안테나 면적이 두 배 이상 넓고, 실내용 독립 공유기(Router 3)가 기본 포함됩니다. 아래 수치는 임의 추정치가 아니라 [스타링크 공식 사양 페이지](https://www.starlink.com/specifications)에 등재된 값입니다. 참고로 브라질 주거용 주문 화면에서 'Mini X'로 표시된 당사 수령 실물 안테나 라벨에는 모델명 'UTA-231'(브라질 Anatel 인증 01537-25-13890)이 기재되어 있었으며, 이는 [스타링크 공개 UTA-231 규제 적합성 문서](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)의 모델 코드와 동일합니다(스타링크가 Mini와 Mini X를 구분하는 별도 사양표를 공개하지 않으므로 주문 화면과 실물 라벨에서 확인된 사실만 기록합니다)."
         ],
         "comparisonTable": {
           "caption": "스타링크 공식 사양표 기준 Mini와 Standard V4(Gen 3 + Router 3) 비교.",
@@ -345023,7 +345249,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "실내 와이파이, 정전 백업 전력, 유선 LAN·바이패스 차이",
         "paragraphs": [
-          "실내 환경 기준(저희 측 실측이 아닌 공식 사양 바탕의 실용 가이드)으로 보면, Mini는 Wi-Fi 5 라우터가 안테나 내부에 통합되어 있습니다. 따라서 마당이나 옥상처럼 두꺼운 콘크리트 벽과 단열재 바깥에 Mini를 설치하면 집 안 깊숙한 방까지 무선 신호가 약해질 수 있습니다. 반대로 창문 밖 베란다·단층 소형 공간·캠핑처럼 안테나와 기기 사이 거리가 짧거나, 별도의 실내 공유기 또는 스타링크 Router Mini(83.6 × 138 × 27 mm, 112 g, 실내 전용, Wi-Fi 6 최대 204 m²·235대, 1 Gbps RJ-45 2포트)를 메시로 연결할 계획이라면 문제없이 쓸 수 있습니다.",
+          "[스타링크 Mini X 및 Router Mini 자택 실사용 첫인상 테스트](/ko/reviews/starlink-mini-x-home-test-ko)에서 확인했듯, Wi-Fi 5 공유기가 실외 안테나에 내장된 Mini 단독으로는 두꺼운 벽 너머 실내 깊은 곳까지 신호가 약해지지만, 베란다와 거실 사이 중간 지점에 Router Mini를 배치하자 거실 메인 공간의 와이파이 신호가 해결되었습니다(단, 첫 테스트에서는 방별 전수 측정을 하지 않았으며 넓은 다실 주택 전체를 덮으려면 메시 노드가 더 필요할 수 있습니다). 반대로 창문 밖 베란다·단층 소형 공간·캠핑처럼 안테나와 기기 사이 거리가 짧거나, 별도의 실내 공유기 또는 스타링크 Router Mini(83.6 × 138 × 27 mm, 112 g, 실내 전용, Wi-Fi 6 최대 204 m²·235대, 1 Gbps RJ-45 2포트)를 메시로 연결할 계획이라면 문제없이 쓸 수 있습니다.",
           "정전 시 UPS나 휴대용 파워뱅크에 물려 광랜 백업으로 쓰는 용도에서는 Mini가 압도적으로 유리합니다. 평균 소비전력이 25~40 W로 스탠다드 V4(75~100 W)의 절반 수준이라 같은 배터리 용량으로 훨씬 오래 버팁니다. 또한 Mini는 정식 케이블을 쓰면 12~48 V DC 입력이나 최소 100 W(20 V/5 A) USB PD 출력 파워뱅크로 직접 구동할 수 있어 전원 유연성이 뛰어납니다.",
           "유선 연결과 듀얼 WAN 공유기 연동을 염두에 둔다면 포트 구성을 꼭 확인해야 합니다. Mini는 본체 하단에 잠금식 Ethernet LAN 포트가 1개 있지만 전용 Ethernet 케이블은 별매이므로, 비정품 일반 RJ45 케이블을 꽂으면 IP67 Type 4 방수 밀폐가 깨집니다. 스탠다드 V4는 실내에 두는 Router 3에 2개의 LAN 포트가 바로 있어 NAS나 기존 공유기 연결이 수월합니다. 두 모델 모두 스타링크 앱에서 바이패스 모드를 지원해 유선으로 개인 라우터나 메시에 연결할 수 있으며(Mini에서 바이패스 모드를 해제하려면 공장 초기화가 필요), 공식 스타링크 메시(Router Mini, Router 3, 2세대 라우터 최대 3노드)만 호환되고 타사 메시 시스템과는 호환되지 않습니다. 요금제별 속도 차이는 [스타링크 100Mbps·맥스 요금제 비교](/ko/reviews/starlink-plans-100-200-max-ko)를 참고하세요."
         ],
@@ -345148,7 +345374,8 @@ const reviewsChunk2: unknown[] = [
           "Mini만 사면 집 안 전체에서 와이파이가 잘 터질까요? Mini는 안테나 내부에 Wi-Fi 5(최대 112 m²)가 들어 있어 안테나를 야외에 두면 두꺼운 벽 너머 방에서는 신호가 약해질 수 있습니다. 집이 넓다면 스탠다드 4 X를 고르거나 실내에 별도 공유기(바이패스 모드) 또는 스타링크 메시 노드를 두는 편이 안전합니다.",
           "추천 크레딧은 두 키트 중 무엇을 사도 받을 수 있나요? 네. starlink.com의 추천 링크로 처음 주문하고 두 번의 청구 주기를 유지·납부하면 Mini와 스탠다드 4 X 모두 대상에 포함됩니다. 한국 보상 금액은 65,000원(주문 화면에서 확인)입니다.",
           "정전 대비 UPS나 휴대용 파워뱅크에 연결하기에는 어느 쪽이 좋나요? 평균 소비전력이 25~40 W인 Mini가 훨씬 유리합니다. 스탠다드 V4(75~100 W)보다 소비전력이 훨씬 적어 같은 배터리에서도 더 오래 버티는 편이며 100 W USB PD 전원도 공식 지원합니다.",
-          "Mini에도 일반 LAN선(RJ45)을 꽂거나 바이패스 모드를 쓸 수 있나요? Mini에는 잠금식 Ethernet LAN 포트 1개가 있으며 전용 Ethernet 케이블은 별매입니다(일반 RJ45 케이블을 쓰면 IP67 Type 4 방수 성능이 유지되지 않습니다). 유선으로 개인 라우터를 연결하는 바이패스 모드를 지원하며(Mini에서 바이패스 해제 시 공장 초기화 필요), 공식 스타링크 메시(Router Mini, Router 3, 2세대 라우터 최대 3노드)만 호환되고 타사 메시는 지원하지 않습니다."
+          "Mini에도 일반 LAN선(RJ45)을 꽂거나 바이패스 모드를 쓸 수 있나요? Mini에는 잠금식 Ethernet LAN 포트 1개가 있으며 전용 Ethernet 케이블은 별매입니다(일반 RJ45 케이블을 쓰면 IP67 Type 4 방수 성능이 유지되지 않습니다). 유선으로 개인 라우터를 연결하는 바이패스 모드를 지원하며(Mini에서 바이패스 해제 시 공장 초기화 필요), 공식 스타링크 메시(Router Mini, Router 3, 2세대 라우터 최대 3노드)만 호환되고 타사 메시는 지원하지 않습니다.",
+          "Starlink Mini와 Starlink Mini X의 차이는 무엇인가요? 스타링크 공식 사양 페이지에는 소형 안테나가 'Starlink Mini'로 표기되지만, 브라질·포르투갈·말레이시아 등의 주문 화면에서는 'Mini X'(미국 100Mbps 임대 화면에서는 'Starlink V5')라는 이름으로 표시됩니다. 당사가 브라질에서 'Mini X' 표시로 주문해 수령한 실물 기기 라벨의 모델명은 'UTA-231'(Anatel 01537-25-13890)로, 스타링크 공개 규제 문서의 UTA-231 코드와 같았습니다. 제조사가 Mini와 Mini X를 별도로 구분한 공식 문서를 두지 않으므로 주문 화면과 박스·기기 라벨에 나타난 사실만 안내합니다."
         ]
       }
     ],
@@ -345173,6 +345400,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "스타링크 공식 하드웨어 사양 페이지, 고객지원 문서, 그리고 공개 주문 화면에서 확인한 정보로 작성했습니다. 추천 링크를 통해 규정을 충족하는 신규 구독이 이루어지면 저희가 보상을 받을 수 있습니다.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-home-test-ko"
+      },
       {
         "slug": "starlink-cancel-ko"
       },
@@ -345215,7 +345445,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink Mini 還是 Standard（V4＋Router 3）？比較 25–40 W 與 75–100 W 耗電、Wi-Fi 5 與 Wi-Fi 6、網口數與 Router Mini 差異，並整理台港澳現況與海外訂購實例。",
     "publishedAt": "2026年11月24日",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-11-28",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -345289,7 +345519,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "官方規格對比：Starlink Mini vs Standard（V4＋Router 3）",
         "paragraphs": [
-          "不要只看外觀大小：兩代硬體在路由器架構、供電功耗、Wi-Fi 世代、網路埠數量與防水設計上完全不同。以下數據全數取自 [Starlink 官方硬體規格頁面](https://www.starlink.com/specifications)，沒有自行估算數字。"
+          "不要只看外觀大小：兩代硬體在路由器架構、供電功耗、Wi-Fi 世代、網路埠數量與防水設計上完全不同。以下數據全數取自 [Starlink 官方硬體規格頁面](https://www.starlink.com/specifications)，沒有自行估算數字。 此外，我們在巴西下單（結帳頁顯示為 Mini X）並實際收到的家用天線，機身標籤型號為 UTA-231（巴西 Anatel 認證號 01537-25-13890），與 [Starlink 公開的 UTA-231 法規符合性文件](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)中的型號代碼相同；由於官方並未單獨發布區分 Mini 與 Mini X 的規格頁，這裡僅如實記錄訂購頁名稱與實物標籤資訊。"
         ],
         "comparisonTable": {
           "caption": "Starlink Mini 與 Starlink Standard V4（含 Router 3）官方規格比較。",
@@ -345358,7 +345588,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "室內訊號穿透、不斷電系統（UPS）與有線佈線實務",
         "paragraphs": [
-          "依實務經驗整理（依據官方規格推導，非本站現場實測）：在鋼筋混凝土隔間較多的住宅裡，Starlink Mini 把 Wi-Fi 5 路由器藏在戶外的天線內部，無線訊號得先穿過外牆才能進到客廳，標稱 112 m² 在穿牆後會再縮水。如果你的用途是在大房子穩定連線，要嘛把外接天線透過纜線拉進室內獨立路由器，要嘛在美國或支援套件上加裝官方 Router Mini（83.6 × 138 × 27 mm、僅 112 g、室內專用，支援 Wi-Fi 6 最高 204 m² 與 235 台裝置，並帶 2 個 1 Gbps RJ-45 埠）組成 Starlink Mesh。",
+          "正如我們在[Starlink Mini X 搭配 Router Mini 居家實測初體驗](/zh-hant/reviews/starlink-mini-x-home-test-zh-hant)中所驗證的：在厚牆住宅中，僅靠陽台戶外天線內建的 Wi-Fi 5（標稱 112 m²）穿牆後訊號會減弱，但將 Router Mini 移至陽台與客廳之間的中繼位置後，主客廳訊號隨即恢復穩定（首次測試未逐間測速，大坪數邊角可能仍需加裝 Mesh 節點）。如果你的用途是在大房子穩定連線，要嘛把外接天線透過纜線拉進室內獨立路由器，要嘛在美國或支援套件上加裝官方 Router Mini（83.6 × 138 × 27 mm、僅 112 g、室內專用，支援 Wi-Fi 6 最高 204 m² 與 235 台裝置，並帶 2 個 1 Gbps RJ-45 埠）組成 Starlink Mesh。",
           "反過來看，如果你主要想把 Starlink 當作光纖不穩時的備援網路、或在停電時靠行動電源站與 UPS 撐過斷電期，Mini 的低功耗就非常關鍵：平均 25–40 W 只有 Standard（75–100 W）的一半左右，加上 Mini 原生接受 12–48 V DC 輸入與 100 W USB PD 供電（搭配官方線材），同一顆電站能撐的時間明顯拉長。",
           "另外要注意有線連接與雙 WAN（Dual-WAN）故障轉移：Mini 機身帶 1 個帶鎖 Ethernet LAN 埠，原廠網線須另購，一旦在戶外直接插入市面一般 RJ45 水晶頭就會破壞 IP67 Type 4 防水密封；Standard V4 的 Router 3 本身就放在室內且內建 2 個 LAN 埠，需要拉有線接 NAS、監視器主機或切換至 Bypass 模式接自備路由器時更省事。兩者皆支援透過有線使用 Bypass 模式（注意 Mini 退出 Bypass 須恢復原廠設定），官方 Mesh 最多僅能串接 3 個 Starlink 官方節點（相容 Router Mini、Router 3 與第 2 代路由器，不相容第三方品牌無線 Mesh）。不同速率方案的比較請見[Starlink 住宅方案 100 Mbps、200 Mbps 與 Max 比較](/zh-hant/reviews/starlink-plans-100-200-max-zh-hant)。"
         ],
@@ -345483,7 +345713,8 @@ const reviewsChunk2: unknown[] = [
           "Starlink Mini 的網速會比 Standard 慢很多嗎？兩者在住宅方案中都能連線衛星網路，但 Standard 天線面積較大，在惡劣天氣或高負載下通常較有餘裕；實際下載與上傳表現仍取決於所在地區容量、遮蔽情況與所選方案上限。",
           "只有 Mini 的內建 Wi-Fi 夠用嗎？Mini 內建 Wi-Fi 5（標稱最大 112 m²），如果天線裝在室外穿過厚實水泥牆，屋內角落訊號可能會變弱。大屋建議改選 Standard V4＋Router 3，或透過有線／Starlink Router Mini 延伸訊號。",
           "買 Mini 或 Standard 都能拿到推薦獎勵嗎？可以，只要是在 starlink.com 透過推薦連結建立的新住宅或旅行方案訂單都符合資格，並於付清兩個完整計費週期後發放。金額依註冊國家而定，例如馬來西亞為 RM180，實際金額皆以你付款前訂購頁實際顯示為準。",
-          "Mini 可以直接插家裡一般的網路線連接路由器嗎？Mini 附有 1 個帶鎖 Ethernet LAN 埠（原廠網線須另購），在戶外改插一般 RJ45 接頭會失去 IP67 防水保護。兩者皆支援以有線方式啟用 Bypass 模式連接自備路由器或 Mesh（Mini 退出 Bypass 須恢復原廠設定），官方 Mesh 相容 Router Mini、Router 3 與第 2 代路由器（最多 3 節點，不相容第三方 Mesh）。"
+          "Mini 可以直接插家裡一般的網路線連接路由器嗎？Mini 附有 1 個帶鎖 Ethernet LAN 埠（原廠網線須另購），在戶外改插一般 RJ45 接頭會失去 IP67 防水保護。兩者皆支援以有線方式啟用 Bypass 模式連接自備路由器或 Mesh（Mini 退出 Bypass 須恢復原廠設定），官方 Mesh 相容 Router Mini、Router 3 與第 2 代路由器（最多 3 節點，不相容第三方 Mesh）。",
+          "Starlink Mini 和 Starlink Mini X 有什麼差別？在 Starlink 官方規格頁上該小型天線統一稱為 Starlink Mini，而在巴西、葡萄牙、馬來西亞等市場的訂購頁上則顯示為 Mini X（美國 100 Mbps 租賃頁顯示為 Starlink V5）。我們在巴西依頁面顯示的 Mini X 下單收貨後，機身實物標籤印製的型號為 UTA-231（Anatel 01537-25-13890），與 Starlink 公開法規文件中的 UTA-231 型號一致。由於官方並未發布區分 Mini 與 Mini X 的專門說明，這裡僅陳述結帳頁與機身標籤所顯示的事實，不做額外推論。"
         ]
       }
     ],
@@ -345508,6 +345739,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "本比較依 Starlink 官方硬體規格頁面、說明中心與公開訂購頁面整理而成。本站參與 Starlink 推薦計畫，若你經由推薦連結完成符合條件的訂閱，我們可能獲得獎勵。",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-home-test-zh-hant"
+      },
       {
         "slug": "starlink-cancel-zh-hant"
       },
@@ -345550,7 +345784,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink Mini 还是 Standard（V4＋Router 3）？对比 25–40 W 与 75–100 W 功耗、Wi-Fi 5 与 Wi-Fi 6、网口数与 Router Mini 差异，并说明中国大陆及港澳台现状与海外实操。",
     "publishedAt": "2026年11月24日",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-11-28",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -345624,7 +345858,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "官方规格对比：Starlink Mini vs Standard（V4＋Router 3）",
         "paragraphs": [
-          "两款硬件的差异不只是尺寸大小，它们在路由器是否独立、功耗、Wi-Fi 世代、网口数量以及防水接口设计上截然不同。以下参数全部读取自 [Starlink 官方规格页面](https://www.starlink.com/specifications)，未做估算或删改。"
+          "两款硬件的差异不只是尺寸大小，它们在路由器是否独立、功耗、Wi-Fi 世代、网口数量以及防水接口设计上截然不同。以下参数全部读取自 [Starlink 官方规格页面](https://www.starlink.com/specifications)，未做估算或删改。 此外，我们在巴西下单（结账页显示为 Mini X）并实际收到的家用天线，机身标签型号为 UTA-231（巴西 Anatel 认证号 01537-25-13890），与 [Starlink 公开的 UTA-231 法规符合性文件](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)中的型号代码相同；由于官方并未单独发布区分 Mini 与 Mini X 的规格页，这里仅如实记录订单页名称与实物标签信息。"
         ],
         "comparisonTable": {
           "caption": "Starlink Mini 与 Starlink Standard V4（配 Router 3）官方硬件参数对比。",
@@ -345693,7 +345927,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "室内穿墙信号、UPS 功耗与 Bypass・Mesh 接线注意",
         "paragraphs": [
-          "按实用规则整理（基于官方规格分析，非本站实测）：在砖墙或混凝土墙较多的住宅里，Starlink Mini 将 Wi-Fi 5 路由器集成在户外天线上，信号得先穿过外墙玻璃才能进入室内，官方标称的 112 m² 覆盖在隔墙后会进一步缩小。如果你家面积较大，要么通过网线把信号拉回室内自有路由器，要么搭配官方的 Router Mini（83.6 × 138 × 27 mm、重 112 g、限室内使用，支持 Wi-Fi 6 最高 204 m² 与 235 台设备，自带 2 个 1 Gbps RJ-45 接口）做无线或有线节点。",
+          "正如我们在[Starlink Mini X 搭配 Router Mini 居家实测初体验](/zh-hans/reviews/starlink-mini-x-home-test-zh-hans)中所验证的：在厚墙住宅中，仅靠阳台户外天线内置的 Wi-Fi 5（标称 112 m²）穿墙进入室内深处会明显衰减，但把 Router Mini 改放在阳台与客厅之间的过渡位置后，主客厅信号即恢复满格（首次实测未逐间测速，大户型边角可能仍需增加 Mesh 节点）。如果你家面积较大，要么通过网线把信号拉回室内自有路由器，要么搭配官方的 Router Mini（83.6 × 138 × 27 mm、重 112 g、限室内使用，支持 Wi-Fi 6 最高 204 m² 与 235 台设备，自带 2 个 1 Gbps RJ-45 接口）做无线或有线节点。",
           "如果买 Starlink 主要是为了给不稳定光纤做备援，或考虑停电时接入 UPS・便携储能电源维持上网，Mini 的低功耗优势非常明显：25–40 W 的平均功耗大约只有 Standard（75–100 W）的一半，而且 Mini 能用官方线缆直接接入 12–48 V 直流或 100 W USB PD 电源，功耗更低，在同样容量的电池或 UPS 上往往能维持更长时间。",
           "需要有线连接 NAS、交换机或开启 Bypass 模式接入双 WAN 路由器的用户，还得留意接口细节：Mini 机身带 1 个锁紧式 Ethernet LAN 口，盒内不标配网线（专用网线需另购），若直接插普通 RJ45 水晶头会破坏机身的 IP67 防水密封；Standard V4 把两个 LAN 口做在室内的 Router 3 上，接网线省心得多。两款均支持 Bypass 模式以有线连接自备路由器或 Mesh（注意 Mini 退出 Bypass 须恢复出厂设置），官方 Mesh 最多支持 3 个 Starlink 节点（兼容 Router Mini、Router 3 与第 2 代路由器，不兼容第三方 Mesh）。各档套餐对比见[Starlink 100 Mbps、200 Mbps 与 Max 套餐对比](/zh-hans/reviews/starlink-plans-100-200-max-zh-hans)。"
         ],
@@ -345818,7 +346052,8 @@ const reviewsChunk2: unknown[] = [
           "Starlink Mini 的网速比 Standard 慢很多吗？两款天线都可用于住宅联网，但 Standard 的接收面积更大，在暴雨等恶劣天气或高负载场景下通常更有余量；实际网速仍受当地网络容量、天空遮挡和所选套餐上限影响。",
           "只靠 Mini 内置的 Wi-Fi 够覆盖整套房子吗？Mini 内置 Wi-Fi 5（标称最大 112 m²），当机身装在室外且房屋墙体较厚时，室内信号容易衰减。大房子建议选用 Standard V4＋Router 3，或把网线拉进室内接独立路由器。",
           "选 Mini 或 Standard 都能拿到推荐奖励吗？可以，只要是在 starlink.com 通过推荐链接发起的符合条件的家用或旅行新订单都能参与，并于付清两个完整账单周期后入账。在马来西亚是 RM180，各地实际金额均以你付款前订单页实际显示为准。",
-          "Mini 能直接插家里普通的网线接路由器吗？Mini 有 1 个锁紧式 Ethernet LAN 口，专用网线需另购，且在户外插普通 RJ45 插头会破坏 IP67 防水等级。两款均支持 Bypass 模式以有线连接自备路由器或 Mesh（Mini 退出 Bypass 须恢复出厂设置），官方 Mesh 兼容 Router Mini、Router 3 与第 2 代路由器（最多 3 节点，不兼容第三方 Mesh）。"
+          "Mini 能直接插家里普通的网线接路由器吗？Mini 有 1 个锁紧式 Ethernet LAN 口，专用网线需另购，且在户外插普通 RJ45 插头会破坏 IP67 防水等级。两款均支持 Bypass 模式以有线连接自备路由器或 Mesh（Mini 退出 Bypass 须恢复出厂设置），官方 Mesh 兼容 Router Mini、Router 3 与第 2 代路由器（最多 3 节点，不兼容第三方 Mesh）。",
+          "Starlink Mini 和 Starlink Mini X 有什么区别？在 Starlink 官方规格页上该便携天线统一称为 Starlink Mini，而在巴西、葡萄牙、马来西亚等市场的订购页上则显示为 Mini X（美国 100 Mbps 租用页显示为 Starlink V5）。我们在巴西按页面显示的 Mini X 下单收货后，机身实物标签印制的型号为 UTA-231（Anatel 01537-25-13890），与 Starlink 公开法规文件中的 UTA-231 型号一致。由于官方没有发布区分 Mini 与 Mini X 的专门说明，这里仅陈述结账页与机身标签所显示的事实，不做额外推断。"
         ]
       }
     ],
@@ -345843,6 +346078,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "本文根据 Starlink 官方硬件规格页、帮助中心文档与公开订购页面整理。我们参与 Starlink 推荐计划，若你通过推荐链接下单并满足条件，我们可能获得奖励。",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-home-test-zh-hans"
+      },
       {
         "slug": "starlink-cancel-zh-hans"
       },
@@ -345885,7 +346123,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "الفرق الرسمي بين Starlink Mini وStandard V4: استهلاك 25–40 واط مقابل 75–100 واط، Wi-Fi 5 وWi-Fi 6، وخيار الشراء المباشر في عُمان وقطر قبل الدفع.",
     "publishedAt": "24 نوفمبر 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-11-28",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -345953,7 +346191,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "المقارنة التقنية الرسمية: Starlink Mini مقابل Standard V4",
         "paragraphs": [
-          "الفارق بين الطبقين لا يقتصر على الحجم والسعر في عُمان أو قطر، بل يشمل مكان الراوتر (مدمج أم منفصل)، استهلاك الكهرباء، جيل الواي فاي، وعدد منافذ الشبكة السلكية. البيانات التالية مأخوذة حرفيًا من [صفحة المواصفات الرسمية لـ Starlink](https://www.starlink.com/specifications)."
+          "الفارق بين الطبقين لا يقتصر على الحجم والسعر في عُمان أو قطر، بل يشمل مكان الراوتر (مدمج أم منفصل)، استهلاك الكهرباء، جيل الواي فاي، وعدد منافذ الشبكة السلكية. البيانات التالية مأخوذة حرفيًا من [صفحة المواصفات الرسمية لـ Starlink](https://www.starlink.com/specifications). وفي الطلب المنزلي الذي استلمناه فعليًا في البرازيل (حيث ظهرت التسمية Mini X في شاشة الطلب)، يحمل ملصق الطبق الفعلي طراز UTA-231 (اعتماد Anatel رقم 01537-25-13890)، وهو رمز الطراز نفسه الوارد في [وثيقة المطابقة التنظيمية العامة لطراز UTA-231 من Starlink](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)؛ وبما أن Starlink لا تنشر صفحة مواصفات تفصل بين Mini وMini X، نكتفي بتوثيق ما ظهر في شاشة الطلب وملصق الجهاز دون استنتاج إضافي."
         ],
         "comparisonTable": {
           "caption": "مواصفات المصنع الرسمية لطقم Starlink Mini مقابل Starlink Standard V4 مع Router 3.",
@@ -346022,7 +346260,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "إشارة الواي فاي في المنازل، استهلاك UPS ومنافذ الشبكة",
         "paragraphs": [
-          "كقاعدة عملية (مستخلصة من المواصفات الرسمية وليست قياسًا ميدانيًا منا): في البيوت المبنية من الخرسانة والطوب في الخليج، وضع طبق Mini فوق السطح يعني أن راوتر Wi-Fi 5 المدمج بداخله سيتأثر بالسقف والجدران قبل وصول الإشارة إلى الغرف السفلية، فتتقلص التغطية العملية عن الـ 112 م² النظرية. إذا أردت تقوية الإشارة في البيت مع Mini أو إذا حصلت في أسواق أخرى على Router Mini (أبعاده 83.6 × 138 × 27 مم، وزنه 112 جم، للاستخدام الداخلي فقط، يدعم Wi-Fi 6 حتى 204 م² و235 جهازًا بمنفذي Ethernet بسرعة 1 جيجابت)، فالحل يكون بوضع راوتر داخلي موصول سلكيًا.",
+          "كما تحققنا عمليًا في [تجربتنا المنزلية لطبق Starlink Mini X مع Router Mini](/ar/reviews/starlink-mini-x-home-test-ar)، فإن وجود راوتر Wi-Fi 5 مدمجًا داخل الطبق الخارجي (تغطية نظرية حتى 112 م²) يضعف الإشارة خلف الجدران السميكة؛ وقد أدى وضع Router Mini في نقطة وسطية بين الشرفة وغرفة المعيشة إلى حل الإشارة في الصالة الرئيسية، مع أن تغطية جميع زوايا منزل كبير مقسم قد تتطلب عقدة Mesh إضافية (ولم تقس التجربة الأولى كل غرفة على حدة). إذا أردت تقوية الإشارة في البيت مع Mini أو إذا حصلت في أسواق أخرى على Router Mini (أبعاده 83.6 × 138 × 27 مم، وزنه 112 جم، للاستخدام الداخلي فقط، يدعم Wi-Fi 6 حتى 204 م² و235 جهازًا بمنفذي Ethernet بسرعة 1 جيجابت)، فالحل يكون بوضع راوتر داخلي موصول سلكيًا.",
           "أما في التشغيل كخط احتياطي للألياف أو مع جهاز UPS ومحطة طاقة محمولة أثناء انقطاع الكهرباء أو في التخييم والبر، فيتفوّق Mini بقوة: متوسط استهلاكه 25–40 واط فقط مقارنة بـ 75–100 واط في Standard V4، ويمكن تشغيله مباشرة عبر مدخل تيار مستمر 12–48 فولت أو شاحن USB PD بقدرة لا تقل عن 100 واط (20 فولت / 5 أمبير) مع الكابل الرسمي، فتستهلك طاقة أقل وتمتد فترة تشغيلها على البطارية نفسها.",
           "وبالنسبة للربط السلكي مع راوتر Dual-WAN أو السيرفر المنزلي، تذكّر أن لدى Mini منفذ Ethernet LAN واحدًا بقفل وأن كابل Mini Ethernet الرسمي يُباع منفصلًا (لا تتضمنه العلبة)، وأن تركيب كابل RJ45 عادي يفقد الطبق عزل IP67 Type 4 ضد الغبار والمطر. في المقابل، يمنحك Standard V4 راوتر Router 3 داخل المنزل بمنفذي LAN جاهزين للربط المباشر. وكلا الطبقين يتيح وضع Bypass عبر التطبيق لتمرير الاتصال سلكيًا إلى راوتر خاص (يتطلب الخروج من Bypass على Mini إعادة ضبط المصنع)، كما يدعمان شبكة Mesh الرسمية من Starlink (المتوافقة مع Router Mini وRouter 3 وراوتر الجيل الثاني حتى 3 عقد؛ ولا تدعم أجهزة Mesh من شركات أخرى). لمقارنة الباقات والسرعات راجع [مقارنة باقات Starlink السكنية](/ar/reviews/starlink-plans-100-200-max-ar)."
         ],
@@ -346147,7 +346385,8 @@ const reviewsChunk2: unknown[] = [
           "هل تكفي Starlink Mini لتغطية بيت كبير دون راوتر إضافي؟ راوتر Mini المدمج هو Wi-Fi 5 بتغطية نظرية حتى 112 م²، وعند وضعه على السطح تضعف الإشارة عبر الجدران الخرسانية. للبيوت الكبيرة يُفضّل اختيار Standard 4 X مع Router 3 الداخلي أو تمديد كابل لراوتر إضافي.",
           "أيهما أفضل للعمل على بطارية أو UPS عند انقطاع الكهرباء؟ يتفوّق Mini بفارق كبير لأن متوسط استهلاكه 25–40 واط فقط مقارنة بـ 75–100 واط في Standard V4، كما يدعم التشغيل عبر كابل USB PD بقدرة 100 واط أو تيار مستمر 12–48 فولت.",
           "هل يحصل المشتري على مكافأة الإحالة مع كل من Mini وStandard؟ نعم، كلا الجهازين مؤهل عند فتح الطلب الجديد عبر رابط الإحالة على starlink.com ودفع دورتي فوترة كاملتين. وتختلف قيمة المكافأة من بلد لآخر (مثلًا ر.ق. 160 في قطر ود.إ. 150 في الإمارات)، لذلك اعتمد المبلغ الذي يظهر في طلبك قبل الدفع.",
-          "هل يمكن توصيل كابل شبكة عادي بمنفذ Starlink Mini أو تفعيل وضع Bypass؟ تحتوي Mini على منفذ Ethernet LAN واحد بقفل ويُباع كابل Ethernet الخاص بها منفصلًا، كما أن استخدام كابل RJ45 عادي يفقد الطبق عزل IP67 Type 4. وتدعم وضع Bypass لتمرير الاتصال سلكيًا إلى راوتر أو نظام خاص (يتطلب الخروج من Bypass إعادة ضبط المصنع) وتدعم شبكة Mesh الرسمية من Starlink (المتوافقة مع Router Mini وRouter 3 وراوتر الجيل الثاني حتى 3 عقد؛ ولا تدعم Mesh من شركات أخرى)."
+          "هل يمكن توصيل كابل شبكة عادي بمنفذ Starlink Mini أو تفعيل وضع Bypass؟ تحتوي Mini على منفذ Ethernet LAN واحد بقفل ويُباع كابل Ethernet الخاص بها منفصلًا، كما أن استخدام كابل RJ45 عادي يفقد الطبق عزل IP67 Type 4. وتدعم وضع Bypass لتمرير الاتصال سلكيًا إلى راوتر أو نظام خاص (يتطلب الخروج من Bypass إعادة ضبط المصنع) وتدعم شبكة Mesh الرسمية من Starlink (المتوافقة مع Router Mini وRouter 3 وراوتر الجيل الثاني حتى 3 عقد؛ ولا تدعم Mesh من شركات أخرى).",
+          "ما الفرق بين Starlink Mini وStarlink Mini X؟ في صفحة المواصفات الرسمية من Starlink يُدرج الطبق المدمج باسم Starlink Mini، بينما تعرض شاشة الطلب في أسواق مثل البرازيل والبرتغال وماليزيا اسم Mini X (وتعرض شاشة إيجار 100 Mbps في الولايات المتحدة اسم Starlink V5). وفي الوحدة التي استلمناها فعليًا في البرازيل تحت اسم Mini X، يحمل ملصق الجهاز طراز UTA-231 (اعتماد Anatel رقم 01537-25-13890)، وهو نفس الرمز الوارد في وثائق المطابقة التنظيمية العامة لـ Starlink. ولأن الشركة لا تنشر وثيقة تفصل بين التسميتين، نذكر فقط ما ظهر على شاشة الطلب وملصق الصندوق دون استنتاج يتجاوز ذلك."
         ]
       }
     ],
@@ -346172,6 +346411,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "أُعدّت هذه المقارنة من مواصفات Starlink الرسمية ومركز المساعدة وصفحات الطلب العامة. نشارك في برنامج إحالة Starlink وقد نحصل على مكافأة عبر رابطنا.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-home-test-ar"
+      },
       {
         "slug": "starlink-cancel-ar"
       },
@@ -346478,6 +346720,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "Apuramos os preços, termos contratuais e documentos técnicos diretamente nas páginas públicas e no fluxo de pedido da Starlink. Participamos do programa oficial de indicação e podemos receber recompensa sem custo adicional ao leitor.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-teste-em-casa-primeiras-impressoes"
+      },
       {
         "slug": "starlink-fidelidade-como-cancelar"
       },
@@ -346798,6 +347043,9 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Pricing, hardware pairings, contract clauses, and speed documents were checked directly on Starlink public pages and checkout flows. We participate in the official referral program and may earn a reward at no extra cost to you.",
     "relatedArticles": [
       {
+        "slug": "starlink-mini-x-home-test-first-impressions"
+      },
+      {
         "slug": "starlink-contract-cancel-refund"
       },
       {
@@ -347110,6 +347358,9 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Verificamos tarifas, hardware, cláusulas de permanencia y fichas técnicas oficiales directamente en el sitio público y el flujo de pedido de Starlink. Participamos en el programa oficial de referidos sin coste adicional para el lector.",
     "relatedArticles": [
       {
+        "slug": "starlink-mini-x-prueba-en-casa-primeras-impresiones"
+      },
+      {
         "slug": "starlink-permanencia-cancelar"
       },
       {
@@ -347409,6 +347660,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "Tarifs, équipements attribués, clauses de location et documents techniques ont été vérifiés directement sur les pages publiques et le tunnel de commande Starlink. Nous participons au programme officiel de parrainage sans surcoût pour le lecteur.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-test-maison-premieres-impressions"
+      },
       {
         "slug": "starlink-engagement-resilier"
       },
@@ -347710,6 +347964,9 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Preise, Hardware-Zuordnungen, Mietbedingungen und offizielle Leistungsdaten wurden direkt auf den öffentlichen Seiten und im Bestellfluss von Starlink geprüft. Wir nehmen ohne Mehrkosten für Leser am offiziellen Empfehlungsprogramm teil.",
     "relatedArticles": [
       {
+        "slug": "starlink-mini-x-test-zuhause-erste-eindruecke"
+      },
+      {
         "slug": "starlink-vertrag-kuendigen"
       },
       {
@@ -348009,6 +348266,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "Prezzi, abbinamenti hardware, condizioni di noleggio e schede tecniche ufficiali sono stati verificati direttamente sulle pagine pubbliche e nel checkout Starlink. Partecipiamo al programma ufficiale di invito senza costi aggiuntivi per il lettore.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-prova-a-casa-prime-impressioni"
+      },
       {
         "slug": "starlink-contratto-disdetta"
       },
@@ -348336,6 +348596,9 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "本ガイドの料金・ハードウェア条件・仕様データはStarlinkの公開注文画面、公式仕様文書（DOC-1470-99699-90およびDOC-1414-37800-64）、ヘルプセンター（886607c4ほか）に基づいて作成しています。当サイトはStarlink紹介プログラムに参加しており、リンク経由の登録が条件を満たした場合に報酬を受け取る場合があります。",
     "relatedArticles": [
       {
+        "slug": "starlink-mini-x-home-test-ja"
+      },
+      {
         "slug": "starlink-cancel-ja"
       },
       {
@@ -348649,6 +348912,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "이 가이드는 스타링크 공식 공개 주문 화면, 공식 성능 사양 문서(DOC-1470-99699-90 및 DOC-1414-37800-64), 고객센터 안내(886607c4 등)를 확인해 작성했습니다. 당사는 스타링크 추천 프로그램에 참여하고 있으며, 링크를 통해 조건을 충족해 가입하는 경우 보상을 받을 수 있습니다.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-home-test-ko"
+      },
       {
         "slug": "starlink-cancel-ko"
       },
@@ -348964,6 +349230,9 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "本指南依據 Starlink 公開訂購頁、官方性能規格（DOC-1470-99699-90 與 DOC-1414-37800-64）及說明中心文件（886607c4 等）編寫。我們參與 Starlink 推薦計畫，透過本頁連結註冊並符合規則時可能獲得獎勵。",
     "relatedArticles": [
       {
+        "slug": "starlink-mini-x-home-test-zh-hant"
+      },
+      {
         "slug": "starlink-cancel-zh-hant"
       },
       {
@@ -349278,6 +349547,9 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "本指南基于 Starlink 公开订购页、官方性能规格文件（DOC-1470-99699-90 与 DOC-1414-37800-64）及帮助中心说明（886607c4 等）编写。我们参与 Starlink 推荐计划，若你通过本页链接订阅并满足规则，我们可能获得奖励。",
     "relatedArticles": [
       {
+        "slug": "starlink-mini-x-home-test-zh-hans"
+      },
+      {
         "slug": "starlink-cancel-zh-hans"
       },
       {
@@ -349591,6 +349863,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "starlink",
     "editorialNote": "أُعدّ هذا الدليل استنادًا إلى صفحات الطلب الرسمية ووثائق المواصفات (DOC-1470-99699-90 و886607c4). نشارك في برنامج إحالة Starlink وقد نحصل على مكافأة دون تكلفة عليك.",
     "relatedArticles": [
+      {
+        "slug": "starlink-mini-x-home-test-ar"
+      },
       {
         "slug": "starlink-cancel-ar"
       },

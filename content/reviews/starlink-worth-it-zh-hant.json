@@ -292,6 +292,9 @@
   "editorialNote": "我們為了替代並備援不穩定的光纖而申裝了 Starlink。本指南的價格與硬體條件取自官方公開的訂購頁面。本站參與 Starlink 推薦計畫，若你透過我們的連結訂購並符合規則，我們可能獲得獎勵。",
   "relatedArticles": [
     {
+      "slug": "starlink-mini-x-home-test-zh-hant"
+    },
+    {
       "slug": "starlink-cancel-zh-hant"
     },
     {
