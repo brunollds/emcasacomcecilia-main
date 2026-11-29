@@ -335,4 +335,4 @@ O capítulo "As calcinhas: quatro SkinUp e uma Cotton Up" existe, com quatro par
 
 ### Quando redigir
 
-Depois do fim da Black Friday da loja, como o Bruno pediu. A ficha não dá a data do fim (o contador estava zerado em 28/11): conferir no dia. É mudança em artigo no ar: sem Job 3 completo, `updatedAt` novo, título e snippet intocados.
+Junto com a TU25 ([[sutia-sem-costura-toda-up-ou-lupo]]), por decisão do Bruno em 28/11, sem esperar o fim da Black Friday da loja. O texto usa o preço normal; o preço da campanha não entra. É mudança em artigo no ar: sem Job 3 completo, `updatedAt` novo, título e snippet intocados.
