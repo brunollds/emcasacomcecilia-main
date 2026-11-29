@@ -299,6 +299,9 @@
   "editorialNote": "本指南基于 Starlink 公开订购页、官方性能规格文件（DOC-1470-99699-90 与 DOC-1414-37800-64）及帮助中心说明（886607c4 等）编写。我们参与 Starlink 推荐计划，若你通过本页链接订阅并满足规则，我们可能获得奖励。",
   "relatedArticles": [
     {
+      "slug": "starlink-mini-x-home-test-zh-hans"
+    },
+    {
       "slug": "starlink-cancel-zh-hans"
     },
     {
