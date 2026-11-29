@@ -238511,6 +238511,171 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/toda-up/sutia-sem-costura-toda-up-comfort-slim-costas.webp",
+      "local_url": "/images/reviews/toda-up/sutia-sem-costura-toda-up-comfort-slim-costas.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 87332,
+      "sha256": "e63eb5512e73cd7f5381ce1b22bf4f5c36859ec8dd65539a353e2d9457520464",
+      "width": 1080,
+      "height": 1080,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "sutia-sem-costura-toda-up-comfort-slim-costas.webp",
+      "storage_filename": "sutia-sem-costura-toda-up-comfort-slim-costas.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/sutia-sem-costura-toda-up-ou-lupo.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/sutia-sem-costura-toda-up-ou-lupo.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/sutia-sem-costura-toda-up-ou-lupo.json",
+          "line": 151,
+          "column": 19,
+          "literal": "/images/reviews/toda-up/sutia-sem-costura-toda-up-comfort-slim-costas.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/sutia-sem-costura-toda-up-ou-lupo.md",
+          "line": 176,
+          "column": 43,
+          "literal": "/images/reviews/toda-up/sutia-sem-costura-toda-up-comfort-slim-costas.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 378554,
+          "column": 21,
+          "literal": "/images/reviews/toda-up/sutia-sem-costura-toda-up-comfort-slim-costas.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/e63eb5512e73cd7f5381ce1b22bf4f5c36859ec8dd65539a353e2d9457520464/sutia-sem-costura-toda-up-comfort-slim-costas.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/e63eb5512e73cd7f5381ce1b22bf4f5c36859ec8dd65539a353e2d9457520464/sutia-sem-costura-toda-up-comfort-slim-costas.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T06:07:14.139Z",
+      "verification_etag_or_digest": "e63eb5512e73cd7f5381ce1b22bf4f5c36859ec8dd65539a353e2d9457520464",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
+      "source_path": "public/images/reviews/toda-up/sutia-sem-costura-toda-up-comfort-up-preto.webp",
+      "local_url": "/images/reviews/toda-up/sutia-sem-costura-toda-up-comfort-up-preto.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 43154,
+      "sha256": "fbda7c456bc6fffbe3ae2850dbd5882f171ac5988dbb8b1eda4a5084c0d484a1",
+      "width": 1080,
+      "height": 1080,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "sutia-sem-costura-toda-up-comfort-up-preto.webp",
+      "storage_filename": "sutia-sem-costura-toda-up-comfort-up-preto.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/sutia-sem-costura-toda-up-ou-lupo.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/sutia-sem-costura-toda-up-ou-lupo.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/sutia-sem-costura-toda-up-ou-lupo.json",
+          "line": 159,
+          "column": 19,
+          "literal": "/images/reviews/toda-up/sutia-sem-costura-toda-up-comfort-up-preto.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/sutia-sem-costura-toda-up-ou-lupo.md",
+          "line": 177,
+          "column": 40,
+          "literal": "/images/reviews/toda-up/sutia-sem-costura-toda-up-comfort-up-preto.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 378562,
+          "column": 21,
+          "literal": "/images/reviews/toda-up/sutia-sem-costura-toda-up-comfort-up-preto.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/fbda7c456bc6fffbe3ae2850dbd5882f171ac5988dbb8b1eda4a5084c0d484a1/sutia-sem-costura-toda-up-comfort-up-preto.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/fbda7c456bc6fffbe3ae2850dbd5882f171ac5988dbb8b1eda4a5084c0d484a1/sutia-sem-costura-toda-up-comfort-up-preto.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T06:07:14.140Z",
+      "verification_etag_or_digest": "fbda7c456bc6fffbe3ae2850dbd5882f171ac5988dbb8b1eda4a5084c0d484a1",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
+      "source_path": "public/images/reviews/toda-up/sutia-sem-costura-toda-up-ou-lupo-hero-pt.webp",
+      "local_url": "/images/reviews/toda-up/sutia-sem-costura-toda-up-ou-lupo-hero-pt.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 64368,
+      "sha256": "87310d11ce592898576181e0fb6a483069df397de8fba4dc0ecc459e142fd56f",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "sutia-sem-costura-toda-up-ou-lupo-hero-pt.webp",
+      "storage_filename": "sutia-sem-costura-toda-up-ou-lupo-hero-pt.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/sutia-sem-costura-toda-up-ou-lupo.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/sutia-sem-costura-toda-up-ou-lupo.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/sutia-sem-costura-toda-up-ou-lupo.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/toda-up/sutia-sem-costura-toda-up-ou-lupo-hero-pt.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/sutia-sem-costura-toda-up-ou-lupo.md",
+          "line": 175,
+          "column": 18,
+          "literal": "/images/reviews/toda-up/sutia-sem-costura-toda-up-ou-lupo-hero-pt.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 378427,
+          "column": 15,
+          "literal": "/images/reviews/toda-up/sutia-sem-costura-toda-up-ou-lupo-hero-pt.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/87310d11ce592898576181e0fb6a483069df397de8fba4dc0ecc459e142fd56f/sutia-sem-costura-toda-up-ou-lupo-hero-pt.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/87310d11ce592898576181e0fb6a483069df397de8fba4dc0ecc459e142fd56f/sutia-sem-costura-toda-up-ou-lupo-hero-pt.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T06:07:14.140Z",
+      "verification_etag_or_digest": "87310d11ce592898576181e0fb6a483069df397de8fba4dc0ecc459e142fd56f",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
       "source_path": "public/images/reviews/toda-up/sutia-toda-up-qual-escolher-capa-discover.webp",
       "local_url": "/images/reviews/toda-up/sutia-toda-up-qual-escolher-capa-discover.webp",
       "media_kind": "image",
