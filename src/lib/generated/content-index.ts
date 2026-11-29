@@ -260715,13 +260715,19 @@ const reviewsChunk1: unknown[] = [
     "editorialNote": "Feito com as páginas de preços e os termos da Proton. Não há cupom nosso. O link é de afiliado e pode gerar comissão.",
     "relatedArticles": [
       {
+        "slug": "proton-unlimited-vale-a-pena"
+      },
+      {
+        "slug": "proton-vpn-vale-a-pena"
+      },
+      {
+        "slug": "proton-vpn-ou-nordvpn"
+      },
+      {
         "slug": "proton-vpn-e-confiavel"
       },
       {
         "slug": "proton-vpn-reembolso-como-cancelar"
-      },
-      {
-        "slug": "proton-vpn-vale-a-pena"
       }
     ],
     "decision": {
@@ -260981,13 +260987,19 @@ const reviewsChunk1: unknown[] = [
     "editorialNote": "Written from Proton's pricing pages and terms. We have no coupon of our own. The link is an affiliate link and may earn a commission.",
     "relatedArticles": [
       {
+        "slug": "is-proton-unlimited-worth-it"
+      },
+      {
+        "slug": "is-proton-vpn-worth-it"
+      },
+      {
+        "slug": "proton-vpn-vs-nordvpn"
+      },
+      {
         "slug": "is-proton-vpn-safe"
       },
       {
         "slug": "proton-vpn-refund-how-to-cancel"
-      },
-      {
-        "slug": "is-proton-vpn-worth-it"
       }
     ],
     "decision": {
@@ -261022,7 +261034,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "Con nuestro enlace, VPN Plus cuesta $59.76 los primeros 24 meses. Compáralo con $71.76 en la página de ofertas de Proton y revisa la renovación anunciada.",
     "publishedAt": "17 de noviembre de 2026",
     "publishedAtISO": "2026-11-17",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -261186,7 +261198,8 @@ const reviewsChunk1: unknown[] = [
         "postParagraphs": [
           "El plan de 1 año pide menos dinero hoy y encaja con quien quiere probar el servicio de pago y quizá cancelar antes de la renovación. Si la suscripción llega a un segundo año, la renovación sola cuesta más que todo el plan de 2 años de la página de socios.",
           "El plan de dos años encaja con quien quiere las funciones de pago de Plus y prevé usarlos todo el periodo. Para ese perfil, nuestro enlace tenía el menor total entre las opciones comparadas; el plan gratuito sigue siendo una opción para quien no necesita esas funciones.",
-          "Para Proton Unlimited, la página de socios ofrecía el plan de 1 año a $77.88, con renovación a $119.88 cada 12 meses."
+          "Para Proton Unlimited, la página de socios ofrecía el plan de 1 año a $77.88, con renovación a $119.88 cada 12 meses.",
+          "En la lectura del 29/11/2026, el selector de las páginas públicas de Proton también mostraba precios en euros con las mismas cifras de tabla que los planes públicos en dólares (por ejemplo, 35,88 € en el primer año de VPN Plus y 83,88 € en su renovación anual); el precio de 2 años de la página de socios solo se leyó en dólares y reales."
         ],
         "emphasis": "Según los números de la tabla, para quien quiere VPN Plus durante los dos años, la opción es el plan de 2 años con nuestro enlace, porque suma $59.76 en 24 meses, frente a $119.76 del plan de 1 año con una renovación."
       },
@@ -261247,13 +261260,19 @@ const reviewsChunk1: unknown[] = [
     "editorialNote": "Escrito a partir de las páginas de precios y los términos de Proton. No tenemos un cupón propio. El enlace es de afiliado y puede generar una comisión.",
     "relatedArticles": [
       {
+        "slug": "proton-unlimited-vale-la-pena"
+      },
+      {
+        "slug": "proton-vpn-vale-la-pena"
+      },
+      {
+        "slug": "proton-vpn-o-nordvpn"
+      },
+      {
         "slug": "proton-vpn-es-confiable"
       },
       {
         "slug": "proton-vpn-reembolso-cancelar-suscripcion"
-      },
-      {
-        "slug": "proton-vpn-vale-la-pena"
       }
     ],
     "decision": {
@@ -261288,7 +261307,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "Via notre lien, VPN Plus coûte 59,76 $ les 24 premiers mois. Comparez avec 71,76 $ sur la page d'offres de Proton et vérifiez le renouvellement annoncé.",
     "publishedAt": "17 novembre 2026",
     "publishedAtISO": "2026-11-17",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -261452,7 +261471,8 @@ const reviewsChunk1: unknown[] = [
         "postParagraphs": [
           "L'offre d'un an demande le moins d'argent aujourd'hui et convient à qui veut essayer le service payant et peut résilier avant le renouvellement. Si l'abonnement se poursuit une seconde année, le renouvellement seul coûte plus cher que toute l'offre de 2 ans de la page partenaires.",
           "L'offre de deux ans convient aux personnes qui veulent les fonctions payantes de Plus et comptent les utiliser pendant toute la durée. Pour ce profil, notre lien affichait le total le plus bas des options comparées ; l'offre gratuite reste une option pour les personnes qui n'ont pas besoin de ces fonctions.",
-          "Pour Proton Unlimited, la page partenaires proposait l'offre d'un an à 77,88 $, renouvelée à 119,88 $ tous les 12 mois."
+          "Pour Proton Unlimited, la page partenaires proposait l'offre d'un an à 77,88 $, renouvelée à 119,88 $ tous les 12 mois.",
+          "Lors de la lecture du 29/11/2026, le sélecteur des pages publiques de Proton affichait aussi les tarifs en euros avec les mêmes montants catalogue que les offres publiques en dollars (par exemple 35,88 € la première année de VPN Plus et 83,88 € au renouvellement annuel) ; le tarif de 2 ans de la page partenaires n'a été lu qu'en dollars et en réaux."
         ],
         "emphasis": "D'après les chiffres du tableau, pour qui veut VPN Plus pendant les deux ans, le bon choix est l'offre de 2 ans via notre lien, car elle totalise 59,76 $ sur 24 mois, contre 119,76 $ pour l'offre d'1 an avec un renouvellement."
       },
@@ -261513,13 +261533,19 @@ const reviewsChunk1: unknown[] = [
     "editorialNote": "Rédigé à partir des pages de tarifs et des conditions de Proton. Nous n'avons pas de coupon à nous. Le lien est un lien d'affiliation et peut générer une commission.",
     "relatedArticles": [
       {
+        "slug": "proton-unlimited-vaut-il-le-coup"
+      },
+      {
+        "slug": "proton-vpn-vaut-il-le-coup"
+      },
+      {
+        "slug": "proton-vpn-ou-nordvpn-comparatif"
+      },
+      {
         "slug": "proton-vpn-est-il-fiable"
       },
       {
         "slug": "proton-vpn-remboursement-resilier"
-      },
-      {
-        "slug": "proton-vpn-vaut-il-le-coup"
       }
     ],
     "decision": {
@@ -261554,7 +261580,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "Über unseren Link kostet VPN Plus 59,76 $ für die ersten 24 Monate. Vergleichen Sie mit 71,76 $ auf Protons Angebotsseite und prüfen Sie die Verlängerung.",
     "publishedAt": "17. November 2026",
     "publishedAtISO": "2026-11-17",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -261718,7 +261744,8 @@ const reviewsChunk1: unknown[] = [
         "postParagraphs": [
           "Der 1-Jahres-Tarif verlangt heute am wenigsten Geld und passt zu jemandem, der den bezahlten Dienst ausprobieren möchte und vor der Verlängerung kündigen kann. Läuft das Abonnement in ein zweites Jahr, kostet allein die Verlängerung mehr als der gesamte 2-Jahres-Tarif auf der Partnerseite.",
           "Der Zweijahrestarif passt zu Personen, die die kostenpflichtigen Plus-Funktionen über die gesamte Laufzeit nutzen möchten. Für diese Käufer zeigte unser Link den niedrigeren Gesamtpreis der verglichenen Optionen; wer diese Funktionen nicht braucht, kann beim kostenlosen Tarif bleiben.",
-          "Für Proton Unlimited bot die Partnerseite den 1-Jahres-Tarif zu 77,88 $ an, mit Verlängerung zu 119,88 $ alle 12 Monate."
+          "Für Proton Unlimited bot die Partnerseite den 1-Jahres-Tarif zu 77,88 $ an, mit Verlängerung zu 119,88 $ alle 12 Monate.",
+          "Bei der Abfrage am 29.11.2026 zeigte die Währungsauswahl auf Protons öffentlichen Seiten die öffentlichen Tarife auch in Euro und Schweizer Franken mit denselben Listenbeträgen wie in US-Dollar (etwa 35,88 € bzw. CHF 35.88 im ersten Jahr von VPN Plus und 83,88 € bzw. CHF 83.88 bei der jährlichen Verlängerung); der 2-Jahres-Preis der Partnerseite wurde nur in US-Dollar und Real gelesen."
         ],
         "emphasis": "Nach den Zahlen der Tabelle ist für alle, die VPN Plus die vollen zwei Jahre nutzen wollen, der 2-Jahres-Tarif über unseren Link die richtige Wahl, weil er in 24 Monaten 59,76 $ kostet, gegenüber 119,76 $ für den 1-Jahres-Tarif mit einer Verlängerung."
       },
@@ -261779,13 +261806,19 @@ const reviewsChunk1: unknown[] = [
     "editorialNote": "Verfasst auf Grundlage der Preisseiten und Bedingungen von Proton. Wir haben keinen eigenen Gutschein. Der Link ist ein Affiliate-Link und kann uns eine Provision einbringen.",
     "relatedArticles": [
       {
+        "slug": "lohnt-sich-proton-unlimited"
+      },
+      {
+        "slug": "lohnt-sich-proton-vpn"
+      },
+      {
+        "slug": "proton-vpn-oder-nordvpn"
+      },
+      {
         "slug": "ist-proton-vpn-serioes"
       },
       {
         "slug": "proton-vpn-kuendigen-rueckerstattung"
-      },
-      {
-        "slug": "lohnt-sich-proton-vpn"
       }
     ],
     "decision": {
@@ -261820,7 +261853,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "Con il nostro link, VPN Plus costa $59.76 per i primi 24 mesi. Confrontalo con $71.76 nella pagina offerte di Proton e controlla il rinnovo annunciato.",
     "publishedAt": "17 novembre 2026",
     "publishedAtISO": "2026-11-17",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -261984,7 +262017,8 @@ const reviewsChunk1: unknown[] = [
         "postParagraphs": [
           "Il piano da 1 anno chiede meno soldi oggi e va bene per chi vuole provare il servizio a pagamento e magari annullare prima del rinnovo. Se l'abbonamento arriva a un secondo anno, il solo rinnovo costa più dell'intero piano da 2 anni della pagina partner.",
           "Il piano da due anni è adatto a chi vuole le funzioni a pagamento di Plus e prevede di usarle per tutta la durata. Per questo profilo, il nostro link aveva il totale più basso fra le opzioni confrontate; il piano gratuito resta un'opzione per chi non ha bisogno di quelle funzioni.",
-          "Per Proton Unlimited, la pagina partner offriva il piano da 1 anno a $77.88, con rinnovo a $119.88 ogni 12 mesi."
+          "Per Proton Unlimited, la pagina partner offriva il piano da 1 anno a $77.88, con rinnovo a $119.88 ogni 12 mesi.",
+          "Nella lettura del 29/11/2026, il selettore delle pagine pubbliche di Proton mostrava anche i prezzi in euro con le stesse cifre di listino dei piani pubblici in dollari (ad esempio 35,88 € nel primo anno di VPN Plus e 83,88 € al rinnovo annuale); il prezzo da 2 anni della pagina partner è stato letto solo in dollari e real."
         ],
         "emphasis": "Dai numeri della tabella, per chi vuole VPN Plus per i due anni interi, la scelta è il piano da 2 anni dal nostro link, perché somma $59.76 in 24 mesi, contro $119.76 del piano da 1 anno con un rinnovo."
       },
@@ -262045,13 +262079,19 @@ const reviewsChunk1: unknown[] = [
     "editorialNote": "Scritto a partire dalle pagine dei prezzi e dai termini di Proton. Non abbiamo un coupon nostro. Il link è di affiliazione e può generare una commissione.",
     "relatedArticles": [
       {
+        "slug": "proton-unlimited-conviene"
+      },
+      {
+        "slug": "proton-vpn-conviene"
+      },
+      {
+        "slug": "proton-vpn-o-nordvpn-confronto"
+      },
+      {
         "slug": "proton-vpn-e-affidabile"
       },
       {
         "slug": "proton-vpn-rimborso-come-disdire"
-      },
-      {
-        "slug": "proton-vpn-conviene"
       }
     ],
     "decision": {
@@ -262311,13 +262351,19 @@ const reviewsChunk1: unknown[] = [
     "editorialNote": "Proton의 요금 페이지와 약관을 바탕으로 작성했습니다. 저희만의 쿠폰은 없습니다. 이 링크는 제휴 링크이며 수수료를 받을 수 있습니다.",
     "relatedArticles": [
       {
+        "slug": "proton-unlimited-worth-it-ko"
+      },
+      {
+        "slug": "proton-vpn-worth-it-ko"
+      },
+      {
+        "slug": "proton-vpn-vs-nordvpn-ko"
+      },
+      {
         "slug": "proton-vpn-trust-ko"
       },
       {
         "slug": "proton-vpn-refund-ko"
-      },
-      {
-        "slug": "proton-vpn-worth-it-ko"
       }
     ],
     "decision": {
@@ -262577,13 +262623,19 @@ const reviewsChunk1: unknown[] = [
     "editorialNote": "Protonの料金ページと利用規約をもとに作成しました。当サイト独自のクーポンはありません。このリンクはアフィリエイトリンクで、紹介料を受け取る場合があります。",
     "relatedArticles": [
       {
+        "slug": "proton-unlimited-worth-it-ja"
+      },
+      {
+        "slug": "proton-vpn-worth-it-ja"
+      },
+      {
+        "slug": "proton-vpn-vs-nordvpn-ja"
+      },
+      {
         "slug": "proton-vpn-trust-ja"
       },
       {
         "slug": "proton-vpn-refund-ja"
-      },
-      {
-        "slug": "proton-vpn-worth-it-ja"
       }
     ],
     "decision": {
@@ -262843,13 +262895,19 @@ const reviewsChunk1: unknown[] = [
     "editorialNote": "本文依據 Proton 的價格頁面與條款撰寫。我們沒有自己的優惠碼。這個連結是聯盟連結，可能為我們帶來佣金。",
     "relatedArticles": [
       {
+        "slug": "proton-unlimited-worth-it-zh-hant"
+      },
+      {
+        "slug": "proton-vpn-worth-it-zh-hant"
+      },
+      {
+        "slug": "proton-vpn-vs-nordvpn-zh-hant"
+      },
+      {
         "slug": "proton-vpn-trust-zh-hant"
       },
       {
         "slug": "proton-vpn-refund-zh-hant"
-      },
-      {
-        "slug": "proton-vpn-worth-it-zh-hant"
       }
     ],
     "decision": {
@@ -263109,13 +263167,19 @@ const reviewsChunk1: unknown[] = [
     "editorialNote": "本文依据 Proton 的价格页面与条款撰写。我们没有自己的优惠码。这个链接是联盟链接，可能为我们带来佣金。",
     "relatedArticles": [
       {
+        "slug": "proton-unlimited-worth-it-zh-hans"
+      },
+      {
+        "slug": "proton-vpn-worth-it-zh-hans"
+      },
+      {
+        "slug": "proton-vpn-vs-nordvpn-zh-hans"
+      },
+      {
         "slug": "proton-vpn-trust-zh-hans"
       },
       {
         "slug": "proton-vpn-refund-zh-hans"
-      },
-      {
-        "slug": "proton-vpn-worth-it-zh-hans"
       }
     ],
     "decision": {
@@ -263329,10 +263393,13 @@ const reviewsChunk1: unknown[] = [
         "slug": "proton-vpn-e-confiavel"
       },
       {
-        "slug": "black-friday-proton"
+        "slug": "proton-unlimited-vale-a-pena"
       },
       {
         "slug": "proton-vpn-vale-a-pena"
+      },
+      {
+        "slug": "black-friday-proton"
       }
     ]
   }
@@ -263539,10 +263606,13 @@ const reviewsChunk2: unknown[] = [
         "slug": "is-proton-vpn-safe"
       },
       {
-        "slug": "proton-black-friday"
+        "slug": "is-proton-unlimited-worth-it"
       },
       {
         "slug": "is-proton-vpn-worth-it"
+      },
+      {
+        "slug": "proton-black-friday"
       }
     ]
   },
@@ -263746,10 +263816,13 @@ const reviewsChunk2: unknown[] = [
         "slug": "proton-vpn-es-confiable"
       },
       {
-        "slug": "black-friday-proton-ofertas"
+        "slug": "proton-unlimited-vale-la-pena"
       },
       {
         "slug": "proton-vpn-vale-la-pena"
+      },
+      {
+        "slug": "black-friday-proton-ofertas"
       }
     ]
   },
@@ -263953,10 +264026,13 @@ const reviewsChunk2: unknown[] = [
         "slug": "proton-vpn-est-il-fiable"
       },
       {
-        "slug": "black-friday-proton-offres"
+        "slug": "proton-unlimited-vaut-il-le-coup"
       },
       {
         "slug": "proton-vpn-vaut-il-le-coup"
+      },
+      {
+        "slug": "black-friday-proton-offres"
       }
     ]
   },
@@ -264160,10 +264236,13 @@ const reviewsChunk2: unknown[] = [
         "slug": "ist-proton-vpn-serioes"
       },
       {
-        "slug": "proton-black-friday-angebote"
+        "slug": "lohnt-sich-proton-unlimited"
       },
       {
         "slug": "lohnt-sich-proton-vpn"
+      },
+      {
+        "slug": "proton-black-friday-angebote"
       }
     ]
   },
@@ -264367,10 +264446,13 @@ const reviewsChunk2: unknown[] = [
         "slug": "proton-vpn-e-affidabile"
       },
       {
-        "slug": "black-friday-proton-offerte"
+        "slug": "proton-unlimited-conviene"
       },
       {
         "slug": "proton-vpn-conviene"
+      },
+      {
+        "slug": "black-friday-proton-offerte"
       }
     ]
   },
@@ -264574,10 +264656,13 @@ const reviewsChunk2: unknown[] = [
         "slug": "proton-vpn-trust-ko"
       },
       {
-        "slug": "proton-black-friday-ko"
+        "slug": "proton-unlimited-worth-it-ko"
       },
       {
         "slug": "proton-vpn-worth-it-ko"
+      },
+      {
+        "slug": "proton-black-friday-ko"
       }
     ]
   },
@@ -264781,10 +264866,13 @@ const reviewsChunk2: unknown[] = [
         "slug": "proton-vpn-trust-ja"
       },
       {
-        "slug": "proton-black-friday-ja"
+        "slug": "proton-unlimited-worth-it-ja"
       },
       {
         "slug": "proton-vpn-worth-it-ja"
+      },
+      {
+        "slug": "proton-black-friday-ja"
       }
     ]
   },
@@ -264988,10 +265076,13 @@ const reviewsChunk2: unknown[] = [
         "slug": "proton-vpn-trust-zh-hant"
       },
       {
-        "slug": "proton-black-friday-zh-hant"
+        "slug": "proton-unlimited-worth-it-zh-hant"
       },
       {
         "slug": "proton-vpn-worth-it-zh-hant"
+      },
+      {
+        "slug": "proton-black-friday-zh-hant"
       }
     ]
   },
@@ -265195,10 +265286,13 @@ const reviewsChunk2: unknown[] = [
         "slug": "proton-vpn-trust-zh-hans"
       },
       {
-        "slug": "proton-black-friday-zh-hans"
+        "slug": "proton-unlimited-worth-it-zh-hans"
       },
       {
         "slug": "proton-vpn-worth-it-zh-hans"
+      },
+      {
+        "slug": "proton-black-friday-zh-hans"
       }
     ]
   },
@@ -265378,13 +265472,19 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Feito com as páginas e os relatórios publicados pela Proton e os dados do Reclame Aqui. Nosso uso próprio é só do Proton Mail. O link é de afiliado e pode gerar comissão.",
     "relatedArticles": [
       {
+        "slug": "proton-vpn-vale-a-pena"
+      },
+      {
+        "slug": "proton-vpn-ou-mullvad"
+      },
+      {
+        "slug": "proton-vpn-ou-nordvpn"
+      },
+      {
         "slug": "proton-vpn-reembolso-como-cancelar"
       },
       {
         "slug": "black-friday-proton"
-      },
-      {
-        "slug": "proton-vpn-vale-a-pena"
       }
     ]
   },
@@ -265409,7 +265509,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Is Proton VPN safe? See who the company is, what the audits checked, whether the free plan can be trusted and what a VPN does not protect you from.",
     "publishedAt": "November 17, 2026",
     "publishedAtISO": "2026-11-17",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -265510,7 +265610,8 @@ const reviewsChunk2: unknown[] = [
         "heading": "How to reach Proton support",
         "paragraphs": [
           "Proton handles support through the [support form](https://protonvpn.com/support/contact) on its website. The help center says paid plans include priority support and chat.",
-          "For billing questions, write from the email address of the account that holds the subscription and keep the proof of purchase. If you subscribed inside the phone app, the store that billed you is the one that handles the cancellation."
+          "For billing questions, write from the email address of the account that holds the subscription and keep the proof of purchase. If you subscribed inside the phone app, the store that billed you is the one that handles the cancellation.",
+          "On Trustpilot, the protonvpn.com profile read on November 29, 2026 showed a score of 2.0 out of 5 across about a thousand reviews. It is a claimed profile (since July 2019) that invites customers to leave reviews and replied to 98% of negative reviews, typically within 24 hours; that rate counts replies posted on the platform rather than resolved cases, and reflects support, app and billing complaints separate from the technical no-logs audit."
         ]
       },
       {
@@ -265555,16 +265656,22 @@ const reviewsChunk2: unknown[] = [
       "sponsored": true
     },
     "affiliate": "proton",
-    "editorialNote": "Written from the pages and reports published by Proton. Our own use is limited to Proton Mail. The link is an affiliate link and may earn a commission.",
+    "editorialNote": "Written from the pages and reports published by Proton and data from Trustpilot. Our own use is limited to Proton Mail. The link is an affiliate link and may earn a commission.",
     "relatedArticles": [
+      {
+        "slug": "is-proton-vpn-worth-it"
+      },
+      {
+        "slug": "proton-vpn-or-mullvad"
+      },
+      {
+        "slug": "proton-vpn-vs-nordvpn"
+      },
       {
         "slug": "proton-vpn-refund-how-to-cancel"
       },
       {
         "slug": "proton-black-friday"
-      },
-      {
-        "slug": "is-proton-vpn-worth-it"
       }
     ]
   },
@@ -265589,7 +265696,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "¿Es seguro Proton VPN? Quién es la empresa, qué revisaron las auditorías, si el plan gratuito es fiable y de qué no te protege una VPN.",
     "publishedAt": "17 de noviembre de 2026",
     "publishedAtISO": "2026-11-17",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -265690,7 +265797,8 @@ const reviewsChunk2: unknown[] = [
         "heading": "Cómo contactar con el soporte de Proton",
         "paragraphs": [
           "Proton atiende el soporte a través del [formulario de soporte](https://protonvpn.com/support/contact) de su sitio web. El centro de ayuda dice que los planes de pago incluyen soporte prioritario y chat.",
-          "Para dudas de facturación, escribe desde la dirección de correo de la cuenta que tiene la suscripción y guarda el comprobante de compra. Si te suscribiste dentro de la app del teléfono, la tienda que te cobró es la que gestiona la cancelación."
+          "Para dudas de facturación, escribe desde la dirección de correo de la cuenta que tiene la suscripción y guarda el comprobante de compra. Si te suscribiste dentro de la app del teléfono, la tienda que te cobró es la que gestiona la cancelación.",
+          "En Trustpilot, el perfil de protonvpn.com consultado el 29/11/2026 mostraba una nota de 2,0 sobre 5 en cerca de mil opiniones. Es un perfil reclamado (desde julio de 2019) que invita a los clientes a opinar y respondió al 98% de las reseñas negativas, normalmente en hasta 24 horas; ese porcentaje mide las respuestas publicadas allí, no los casos resueltos, y recoge quejas de soporte, aplicación y cobro distintas de la auditoría técnica de registros."
         ]
       },
       {
@@ -265735,16 +265843,22 @@ const reviewsChunk2: unknown[] = [
       "sponsored": true
     },
     "affiliate": "proton",
-    "editorialNote": "Escrito a partir de las páginas y los informes publicados por Proton. Nuestro uso propio se limita a Proton Mail. El enlace es de afiliado y puede generar una comisión.",
+    "editorialNote": "Escrito a partir de las páginas y los informes publicados por Proton y los datos de Trustpilot. Nuestro uso propio se limita a Proton Mail. El enlace es de afiliado y puede generar una comisión.",
     "relatedArticles": [
+      {
+        "slug": "proton-vpn-vale-la-pena"
+      },
+      {
+        "slug": "proton-vpn-o-mullvad"
+      },
+      {
+        "slug": "proton-vpn-o-nordvpn"
+      },
       {
         "slug": "proton-vpn-reembolso-cancelar-suscripcion"
       },
       {
         "slug": "black-friday-proton-ofertas"
-      },
-      {
-        "slug": "proton-vpn-vale-la-pena"
       }
     ]
   },
@@ -265769,7 +265883,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Proton VPN est-il fiable ? Qui est la société, ce que les audits ont vérifié, si l'offre gratuite inspire confiance et ce dont un VPN ne protège pas.",
     "publishedAt": "17 novembre 2026",
     "publishedAtISO": "2026-11-17",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -265870,7 +265984,8 @@ const reviewsChunk2: unknown[] = [
         "heading": "Comment joindre l'assistance de Proton",
         "paragraphs": [
           "Proton gère l'assistance via le [formulaire d'assistance](https://protonvpn.com/support/contact) de son site. Le centre d'aide indique que les offres payantes incluent une assistance prioritaire et le chat.",
-          "Pour les questions de facturation, écrivez depuis l'adresse e-mail du compte qui détient l'abonnement et conservez la preuve d'achat. Si vous vous êtes abonné dans l'application du téléphone, c'est la boutique qui vous a facturé qui gère la résiliation."
+          "Pour les questions de facturation, écrivez depuis l'adresse e-mail du compte qui détient l'abonnement et conservez la preuve d'achat. Si vous vous êtes abonné dans l'application du téléphone, c'est la boutique qui vous a facturé qui gère la résiliation.",
+          "Sur Trustpilot, le profil protonvpn.com consulté le 29/11/2026 affichait une note de 2,0 sur 5 pour environ un millier d'avis. C'est un profil revendiqué (depuis juillet 2019) qui invite les clients à laisser un avis et a répondu à 98 % des avis négatifs, généralement en moins de 24 heures ; ce taux mesure les réponses publiées sur la plateforme, et non les dossiers résolus, et reflète des plaintes d'assistance, d'application et de facturation distinctes de l'audit technique des journaux."
         ]
       },
       {
@@ -265915,16 +266030,22 @@ const reviewsChunk2: unknown[] = [
       "sponsored": true
     },
     "affiliate": "proton",
-    "editorialNote": "Rédigé à partir des pages et des rapports publiés par Proton. Notre usage personnel se limite à Proton Mail. Le lien est un lien d'affiliation et peut générer une commission.",
+    "editorialNote": "Rédigé à partir des pages et des rapports publiés par Proton et des données de Trustpilot. Notre usage personnel se limite à Proton Mail. Le lien est un lien d'affiliation et peut générer une commission.",
     "relatedArticles": [
+      {
+        "slug": "proton-vpn-vaut-il-le-coup"
+      },
+      {
+        "slug": "proton-vpn-ou-mullvad-fr"
+      },
+      {
+        "slug": "proton-vpn-ou-nordvpn-comparatif"
+      },
       {
         "slug": "proton-vpn-remboursement-resilier"
       },
       {
         "slug": "black-friday-proton-offres"
-      },
-      {
-        "slug": "proton-vpn-vaut-il-le-coup"
       }
     ]
   },
@@ -265949,7 +266070,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Ist Proton VPN seriös? Wer die Firma ist, was die Audits geprüft haben, ob dem kostenlosen Tarif zu trauen ist und wovor ein VPN nicht schützt.",
     "publishedAt": "17. November 2026",
     "publishedAtISO": "2026-11-17",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -266050,7 +266171,8 @@ const reviewsChunk2: unknown[] = [
         "heading": "So erreichen Sie den Proton-Support",
         "paragraphs": [
           "Proton wickelt den Support über das [Support-Formular](https://protonvpn.com/support/contact) auf seiner Website ab. Das Hilfe-Center sagt, dass kostenpflichtige Tarife Prioritäts-Support und Chat enthalten.",
-          "Schreiben Sie bei Fragen zur Abrechnung von der E-Mail-Adresse des Kontos, das das Abonnement hält, und bewahren Sie den Kaufbeleg auf. Wenn Sie in der Telefon-App abonniert haben, kümmert sich der Store, der Ihnen die Rechnung gestellt hat, um die Kündigung."
+          "Schreiben Sie bei Fragen zur Abrechnung von der E-Mail-Adresse des Kontos, das das Abonnement hält, und bewahren Sie den Kaufbeleg auf. Wenn Sie in der Telefon-App abonniert haben, kümmert sich der Store, der Ihnen die Rechnung gestellt hat, um die Kündigung.",
+          "Auf Trustpilot zeigte das am 29.11.2026 gelesene Profil protonvpn.com eine Bewertung von 2,0 von 5 bei rund tausend Bewertungen. Es handelt sich um ein beanspruchtes Profil (seit Juli 2019), das Kunden um Bewertungen bittet und auf 98 % der negativen Bewertungen geantwortet hat, meist innerhalb von 24 Stunden; diese Quote misst die dort veröffentlichten Antworten, nicht die gelösten Fälle, und spiegelt Beschwerden zu Support, App und Abrechnung wider, getrennt vom technischen No-Logs-Audit."
         ]
       },
       {
@@ -266095,16 +266217,22 @@ const reviewsChunk2: unknown[] = [
       "sponsored": true
     },
     "affiliate": "proton",
-    "editorialNote": "Verfasst auf Grundlage der von Proton veröffentlichten Seiten und Berichte. Unsere eigene Nutzung beschränkt sich auf Proton Mail. Der Link ist ein Affiliate-Link und kann uns eine Provision einbringen.",
+    "editorialNote": "Verfasst auf Grundlage der von Proton veröffentlichten Seiten und Berichte sowie der Daten auf Trustpilot. Unsere eigene Nutzung beschränkt sich auf Proton Mail. Der Link ist ein Affiliate-Link und kann uns eine Provision einbringen.",
     "relatedArticles": [
+      {
+        "slug": "lohnt-sich-proton-vpn"
+      },
+      {
+        "slug": "proton-vpn-oder-mullvad"
+      },
+      {
+        "slug": "proton-vpn-oder-nordvpn"
+      },
       {
         "slug": "proton-vpn-kuendigen-rueckerstattung"
       },
       {
         "slug": "proton-black-friday-angebote"
-      },
-      {
-        "slug": "lohnt-sich-proton-vpn"
       }
     ]
   },
@@ -266129,7 +266257,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Proton VPN è affidabile? Chi è l'azienda, cosa hanno controllato gli audit, se il piano gratuito è credibile e da cosa una VPN non ti protegge.",
     "publishedAt": "17 novembre 2026",
     "publishedAtISO": "2026-11-17",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -266230,7 +266358,8 @@ const reviewsChunk2: unknown[] = [
         "heading": "Come contattare l'assistenza di Proton",
         "paragraphs": [
           "Proton gestisce l'assistenza tramite il [modulo di assistenza](https://protonvpn.com/support/contact) sul suo sito. Il centro assistenza dice che i piani a pagamento includono assistenza prioritaria e chat.",
-          "Per le questioni di fatturazione, scrivi dall'indirizzo email dell'account che ha l'abbonamento e conserva la prova d'acquisto. Se ti sei abbonato dentro l'app del telefono, lo store che ha effettuato l'addebito è quello che gestisce la disdetta."
+          "Per le questioni di fatturazione, scrivi dall'indirizzo email dell'account che ha l'abbonamento e conserva la prova d'acquisto. Se ti sei abbonato dentro l'app del telefono, lo store che ha effettuato l'addebito è quello che gestisce la disdetta.",
+          "Su Trustpilot, il profilo protonvpn.com consultato il 29/11/2026 mostrava un punteggio di 2,0 su 5 su circa mille recensioni. È un profilo rivendicato (da luglio 2019) che invita i clienti a lasciare recensioni e ha risposto al 98% di quelle negative, di solito entro 24 ore; questa percentuale misura le risposte pubblicate sulla piattaforma, non i casi risolti, e riflette segnalazioni su assistenza, app e addebiti distinte dall'audit tecnico dei log."
         ]
       },
       {
@@ -266275,16 +266404,22 @@ const reviewsChunk2: unknown[] = [
       "sponsored": true
     },
     "affiliate": "proton",
-    "editorialNote": "Scritto a partire dalle pagine e dai report pubblicati da Proton. Il nostro uso personale è limitato a Proton Mail. Il link è di affiliazione e può generare una commissione.",
+    "editorialNote": "Scritto a partire dalle pagine e dai report pubblicati da Proton e dai dati di Trustpilot. Il nostro uso personale è limitato a Proton Mail. Il link è di affiliazione e può generare una commissione.",
     "relatedArticles": [
+      {
+        "slug": "proton-vpn-conviene"
+      },
+      {
+        "slug": "proton-vpn-o-mullvad-it"
+      },
+      {
+        "slug": "proton-vpn-o-nordvpn-confronto"
+      },
       {
         "slug": "proton-vpn-rimborso-come-disdire"
       },
       {
         "slug": "black-friday-proton-offerte"
-      },
-      {
-        "slug": "proton-vpn-conviene"
       }
     ]
   },
@@ -266309,7 +266444,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Proton VPN은 안전할까요? 운영 회사, 감사에서 확인된 내용, 무료 플랜을 믿어도 되는지, VPN이 막아 주지 못하는 것을 정리했습니다.",
     "publishedAt": "2026년 11월 17일",
     "publishedAtISO": "2026-11-17",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -266410,7 +266545,8 @@ const reviewsChunk2: unknown[] = [
         "heading": "Proton 지원팀에 연락하는 방법",
         "paragraphs": [
           "Proton은 웹사이트의 [지원 양식](https://protonvpn.com/support/contact)으로 지원을 처리합니다. 고객센터에 따르면 유료 플랜에는 우선 지원과 채팅이 포함됩니다.",
-          "결제 관련 문의는 구독이 걸려 있는 계정의 이메일 주소로 보내고 구매 증빙을 보관하세요. 휴대폰 앱 안에서 가입했다면 결제를 처리한 스토어가 해지를 맡습니다."
+          "결제 관련 문의는 구독이 걸려 있는 계정의 이메일 주소로 보내고 구매 증빙을 보관하세요. 휴대폰 앱 안에서 가입했다면 결제를 처리한 스토어가 해지를 맡습니다.",
+          "Trustpilot에서 2026년 11월 29일에 확인한 protonvpn.com 프로필은 약 천 건의 리뷰 기준 5점 만점에 2.0점이었습니다. 2019년 7월부터 기업이 직접 관리하는 프로필로 고객에게 리뷰 작성을 요청하며, 부정적인 리뷰의 98%에 보통 24시간 이내로 답변했습니다. 이 수치는 해결된 건수가 아니라 플랫폼에 등록된 답변 비율을 뜻하며, 노로그 기술 감사와는 별개로 고객지원·앱·결제 관련 불만을 보여 줍니다."
         ]
       },
       {
@@ -266455,16 +266591,22 @@ const reviewsChunk2: unknown[] = [
       "sponsored": true
     },
     "affiliate": "proton",
-    "editorialNote": "Proton이 공개한 페이지와 보고서를 바탕으로 작성했습니다. 저희가 직접 쓰는 것은 Proton Mail뿐입니다. 이 링크는 제휴 링크이며 수수료를 받을 수 있습니다.",
+    "editorialNote": "Proton이 공개한 페이지와 보고서 및 Trustpilot 데이터를 바탕으로 작성했습니다. 저희가 직접 쓰는 것은 Proton Mail뿐입니다. 이 링크는 제휴 링크이며 수수료를 받을 수 있습니다.",
     "relatedArticles": [
+      {
+        "slug": "proton-vpn-worth-it-ko"
+      },
+      {
+        "slug": "proton-vpn-or-mullvad-ko"
+      },
+      {
+        "slug": "proton-vpn-vs-nordvpn-ko"
+      },
       {
         "slug": "proton-vpn-refund-ko"
       },
       {
         "slug": "proton-black-friday-ko"
-      },
-      {
-        "slug": "proton-vpn-worth-it-ko"
       }
     ]
   },
@@ -266489,7 +266631,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Proton VPNは安全？運営会社、監査で確認された内容、無料プランを信頼できるか、VPNでは防げないことをまとめました。",
     "publishedAt": "2026年11月17日",
     "publishedAtISO": "2026-11-17",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -266590,7 +266732,8 @@ const reviewsChunk2: unknown[] = [
         "heading": "Protonサポートへの連絡方法",
         "paragraphs": [
           "Protonのサポートは、ウェブサイトの[サポートフォーム](https://protonvpn.com/support/contact)で対応しています。ヘルプセンターによると、有料プランには優先サポートとチャットが含まれています。",
-          "請求に関する問い合わせは、サブスクリプションを持つアカウントのメールアドレスから送り、購入の証明を保管しておいてください。スマートフォンのアプリ内で申し込んだ場合は、請求したストアが解約を扱います。"
+          "請求に関する問い合わせは、サブスクリプションを持つアカウントのメールアドレスから送り、購入の証明を保管しておいてください。スマートフォンのアプリ内で申し込んだ場合は、請求したストアが解約を扱います。",
+          "Trustpilotでは、2026年11月29日に確認したprotonvpn.comのプロフィールが約1,000件のレビューで5点満点中2.0点でした。2019年7月から企業が管理する認証済みプロフィールで、利用者にレビュー投稿を案内しており、低評価レビューの98%に通常24時間以内で返信しています。この割合はプラットフォーム上の返信率を示すもので解決件数ではなく、ログなし方針の技術監査とは別に、サポートやアプリ、請求に関する不満を反映しています。"
         ]
       },
       {
@@ -266635,16 +266778,22 @@ const reviewsChunk2: unknown[] = [
       "sponsored": true
     },
     "affiliate": "proton",
-    "editorialNote": "Protonが公開しているページとレポートをもとに作成しました。当サイト自身が使っているのはProton Mailだけです。このリンクはアフィリエイトリンクで、紹介料を受け取る場合があります。",
+    "editorialNote": "Protonが公開しているページとレポート、およびTrustpilotのデータをもとに作成しました。当サイト自身が使っているのはProton Mailだけです。このリンクはアフィリエイトリンクで、紹介料を受け取る場合があります。",
     "relatedArticles": [
+      {
+        "slug": "proton-vpn-worth-it-ja"
+      },
+      {
+        "slug": "proton-vpn-or-mullvad-ja"
+      },
+      {
+        "slug": "proton-vpn-vs-nordvpn-ja"
+      },
       {
         "slug": "proton-vpn-refund-ja"
       },
       {
         "slug": "proton-black-friday-ja"
-      },
-      {
-        "slug": "proton-vpn-worth-it-ja"
       }
     ]
   },
@@ -266669,7 +266818,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Proton VPN 安全嗎？看公司是誰、稽核檢查了什麼、免費方案能不能信任，以及 VPN 無法防範哪些風險。",
     "publishedAt": "2026年11月17日",
     "publishedAtISO": "2026-11-17",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -266770,7 +266919,8 @@ const reviewsChunk2: unknown[] = [
         "heading": "如何聯絡 Proton 客服",
         "paragraphs": [
           "Proton 透過其網站上的[支援表單](https://protonvpn.com/support/contact)處理客服。說明中心表示付費方案包含優先支援和聊天。",
-          "遇到帳務問題，請用持有該訂閱的帳戶所使用的電子郵件地址寫信，並保留購買證明。如果你是在手機應用程式內訂閱，取消要由向你收款的商店處理。"
+          "遇到帳務問題，請用持有該訂閱的帳戶所使用的電子郵件地址寫信，並保留購買證明。如果你是在手機應用程式內訂閱，取消要由向你收款的商店處理。",
+          "在 Trustpilot 上，2026 年 11 月 29 日查閱的 protonvpn.com 主頁在約一千則評價中得分為 2.0/5。該主頁自 2019 年 7 月起已由企業認領，會邀請客戶評價，並對 98% 的負評作出了回覆（通常在 24 小時內）；這一比例統計的是平台上的回覆率而非問題解決率，反映的是客服、應用程式與扣款方面的投訴，與無日誌技術稽核分屬不同層面。"
         ]
       },
       {
@@ -266815,16 +266965,22 @@ const reviewsChunk2: unknown[] = [
       "sponsored": true
     },
     "affiliate": "proton",
-    "editorialNote": "本文依據 Proton 公布的頁面與報告撰寫。我們自己只使用過 Proton Mail。這個連結是聯盟連結，可能為我們帶來佣金。",
+    "editorialNote": "本文依據 Proton 公布的頁面與報告以及 Trustpilot 的資料撰寫。我們自己只使用過 Proton Mail。這個連結是聯盟連結，可能為我們帶來佣金。",
     "relatedArticles": [
+      {
+        "slug": "proton-vpn-worth-it-zh-hant"
+      },
+      {
+        "slug": "proton-vpn-or-mullvad-zh-hant"
+      },
+      {
+        "slug": "proton-vpn-vs-nordvpn-zh-hant"
+      },
       {
         "slug": "proton-vpn-refund-zh-hant"
       },
       {
         "slug": "proton-black-friday-zh-hant"
-      },
-      {
-        "slug": "proton-vpn-worth-it-zh-hant"
       }
     ]
   },
@@ -266849,7 +267005,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Proton VPN 安全吗？看公司是谁、审计检查了什么、免费套餐能不能信任，以及 VPN 无法防范哪些风险。",
     "publishedAt": "2026年11月17日",
     "publishedAtISO": "2026-11-17",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -266950,7 +267106,8 @@ const reviewsChunk2: unknown[] = [
         "heading": "如何联系 Proton 客服",
         "paragraphs": [
           "Proton 通过其网站上的[支持表单](https://protonvpn.com/support/contact)处理客服。帮助中心表示付费套餐包含优先支持和聊天。",
-          "遇到账单问题，请用持有该订阅的账户所使用的电子邮件地址写信，并保留购买凭证。如果你是在手机应用内订阅的，取消要由向你收款的应用商店处理。"
+          "遇到账单问题，请用持有该订阅的账户所使用的电子邮件地址写信，并保留购买凭证。如果你是在手机应用内订阅的，取消要由向你收款的应用商店处理。",
+          "在 Trustpilot 上，2026 年 11 月 29 日查阅的 protonvpn.com 主页在约一千条评价中得分为 2.0/5。该主页自 2019 年 7 月起已由企业认领，会邀请客户评价，并对 98% 的差评作出了回复（通常在 24 小时内）；这一比例统计的是平台上的回复率而非问题解决率，反映的是客服、应用和扣费方面的投诉，与无日志技术审计分属不同维度。"
         ]
       },
       {
@@ -266995,16 +267152,22 @@ const reviewsChunk2: unknown[] = [
       "sponsored": true
     },
     "affiliate": "proton",
-    "editorialNote": "本文依据 Proton 公布的页面与报告撰写。我们自己只使用过 Proton Mail。这个链接是联盟链接，可能为我们带来佣金。",
+    "editorialNote": "本文依据 Proton 公布的页面与报告以及 Trustpilot 的数据撰写。我们自己只使用过 Proton Mail。这个链接是联盟链接，可能为我们带来佣金。",
     "relatedArticles": [
+      {
+        "slug": "proton-vpn-worth-it-zh-hans"
+      },
+      {
+        "slug": "proton-vpn-or-mullvad-zh-hans"
+      },
+      {
+        "slug": "proton-vpn-vs-nordvpn-zh-hans"
+      },
       {
         "slug": "proton-vpn-refund-zh-hans"
       },
       {
         "slug": "proton-black-friday-zh-hans"
-      },
-      {
-        "slug": "proton-vpn-worth-it-zh-hans"
       }
     ]
   },
@@ -271185,13 +271348,19 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Feito com as páginas de planos e os termos da Proton, sem teste de uso. O link é de afiliado e pode gerar comissão.",
     "relatedArticles": [
       {
-        "slug": "proton-vpn-e-confiavel"
+        "slug": "proton-unlimited-vale-a-pena"
+      },
+      {
+        "slug": "proton-vpn-ou-nordvpn"
+      },
+      {
+        "slug": "proton-vpn-ou-mullvad"
       },
       {
         "slug": "black-friday-proton"
       },
       {
-        "slug": "proton-vpn-reembolso-como-cancelar"
+        "slug": "proton-vpn-e-confiavel"
       }
     ],
     "decision": {
@@ -271432,13 +271601,19 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Written from Proton's plan pages and terms, with no hands-on test. The link is an affiliate link and may earn a commission.",
     "relatedArticles": [
       {
-        "slug": "is-proton-vpn-safe"
+        "slug": "is-proton-unlimited-worth-it"
+      },
+      {
+        "slug": "proton-vpn-vs-nordvpn"
+      },
+      {
+        "slug": "proton-vpn-or-mullvad"
       },
       {
         "slug": "proton-black-friday"
       },
       {
-        "slug": "proton-vpn-refund-how-to-cancel"
+        "slug": "is-proton-vpn-safe"
       }
     ],
     "decision": {
@@ -271473,7 +271648,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "¿Vale la pena Proton VPN? Gratis o Plus: nuestro enlace ofrece 24 meses por $59.76; después, $83.88 al año. Compara funciones y condiciones.",
     "publishedAt": "17 de noviembre de 2026",
     "publishedAtISO": "2026-11-17",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -271567,7 +271742,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Cuánto cuesta VPN Plus",
         "paragraphs": [
-          "Estos eran los precios de las páginas de Proton el 17 de noviembre de 2026, con la moneda en dólares estadounidenses. La cifra destacada es la \"por mes\", pero el cobro es por todo el periodo, por adelantado. El plan de 1 año estaba al precio de la campaña de Black Friday."
+          "Estos eran los precios de las páginas de Proton el 17 de noviembre de 2026, con la moneda en dólares estadounidenses. La cifra destacada es la \"por mes\", pero el cobro es por todo el periodo, por adelantado. El plan de 1 año estaba al precio de la campaña de Black Friday.",
+          "En la lectura del 29/11/2026, el selector de las páginas públicas de Proton también mostraba precios en euros con las mismas cifras de tabla que los planes públicos en dólares (por ejemplo, 35,88 € en el primer año de VPN Plus y 83,88 € en su renovación anual); el precio de 2 años de la página de socios solo se leyó en dólares y reales."
         ],
         "comparisonTable": {
           "caption": "VPN Plus en las páginas de precios, ofertas públicas y socios de Proton, en dólares estadounidenses. Confirma moneda e importes al pagar.",
@@ -271679,13 +271855,19 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Escrito a partir de las páginas de planes y los términos de Proton, sin prueba práctica. El enlace es de afiliado y puede generar una comisión.",
     "relatedArticles": [
       {
-        "slug": "proton-vpn-es-confiable"
+        "slug": "proton-unlimited-vale-la-pena"
+      },
+      {
+        "slug": "proton-vpn-o-nordvpn"
+      },
+      {
+        "slug": "proton-vpn-o-mullvad"
       },
       {
         "slug": "black-friday-proton-ofertas"
       },
       {
-        "slug": "proton-vpn-reembolso-cancelar-suscripcion"
+        "slug": "proton-vpn-es-confiable"
       }
     ],
     "decision": {
@@ -271720,7 +271902,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Proton VPN vaut-il le coup ? Gratuit ou Plus : notre lien propose 24 mois à 59,76 $, puis 83,88 $ par an. Comparez fonctions et conditions.",
     "publishedAt": "17 novembre 2026",
     "publishedAtISO": "2026-11-17",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -271814,7 +271996,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Ce que coûte VPN Plus",
         "paragraphs": [
-          "Voici les prix affichés sur les pages de Proton le 17 novembre 2026, avec la devise réglée sur le dollar américain. Le chiffre mis en avant est celui « par mois », mais le prélèvement porte sur toute la période, payée d'avance. L'offre d'un an était au prix de la campagne Black Friday."
+          "Voici les prix affichés sur les pages de Proton le 17 novembre 2026, avec la devise réglée sur le dollar américain. Le chiffre mis en avant est celui « par mois », mais le prélèvement porte sur toute la période, payée d'avance. L'offre d'un an était au prix de la campagne Black Friday.",
+          "Lors de la lecture du 29/11/2026, le sélecteur des pages publiques de Proton affichait aussi les tarifs en euros avec les mêmes montants catalogue que les offres publiques en dollars (par exemple 35,88 € la première année de VPN Plus et 83,88 € au renouvellement annuel) ; le tarif de 2 ans de la page partenaires n'a été lu qu'en dollars et en réaux."
         ],
         "comparisonTable": {
           "caption": "VPN Plus sur les pages des tarifs, des offres publiques et des partenaires de Proton, en dollars américains. Vérifiez devise et montants au paiement.",
@@ -271926,13 +272109,19 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Rédigé à partir des pages des offres et des conditions de Proton, sans test pratique. Le lien est un lien d'affiliation et peut générer une commission.",
     "relatedArticles": [
       {
-        "slug": "proton-vpn-est-il-fiable"
+        "slug": "proton-unlimited-vaut-il-le-coup"
+      },
+      {
+        "slug": "proton-vpn-ou-nordvpn-comparatif"
+      },
+      {
+        "slug": "proton-vpn-ou-mullvad-fr"
       },
       {
         "slug": "black-friday-proton-offres"
       },
       {
-        "slug": "proton-vpn-remboursement-resilier"
+        "slug": "proton-vpn-est-il-fiable"
       }
     ],
     "decision": {
@@ -271967,7 +272156,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Lohnt sich Proton VPN? Free oder Plus: Unser Link bietet 24 Monate für 59,76 $, danach 83,88 $ jährlich. Funktionen und Bedingungen vergleichen.",
     "publishedAt": "17. November 2026",
     "publishedAtISO": "2026-11-17",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -272061,7 +272250,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Was VPN Plus kostet",
         "paragraphs": [
-          "Das waren die Preise auf den Seiten von Proton am 17. November 2026, mit der Währung auf US-Dollar eingestellt. Die große Zahl ist die „pro Monat“, abgebucht wird aber der ganze Zeitraum im Voraus. Der 1-Jahres-Tarif galt zum Preis der Black-Friday-Aktion."
+          "Das waren die Preise auf den Seiten von Proton am 17. November 2026, mit der Währung auf US-Dollar eingestellt. Die große Zahl ist die „pro Monat“, abgebucht wird aber der ganze Zeitraum im Voraus. Der 1-Jahres-Tarif galt zum Preis der Black-Friday-Aktion.",
+          "Bei der Abfrage am 29.11.2026 zeigte die Währungsauswahl auf Protons öffentlichen Seiten die öffentlichen Tarife auch in Euro und Schweizer Franken mit denselben Listenbeträgen wie in US-Dollar (etwa 35,88 € bzw. CHF 35.88 im ersten Jahr von VPN Plus und 83,88 € bzw. CHF 83.88 bei der jährlichen Verlängerung); der 2-Jahres-Preis der Partnerseite wurde nur in US-Dollar und Real gelesen."
         ],
         "comparisonTable": {
           "caption": "VPN Plus auf Protons Preis-, öffentlicher Angebots- und Partnerseite, in US-Dollar. Prüfen Sie Währung und Beträge an der Kasse.",
@@ -272173,13 +272363,19 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Verfasst auf Grundlage von Protons Tarifseiten und Bedingungen, ohne eigenen Test. Der Link ist ein Affiliate-Link und kann uns eine Provision einbringen.",
     "relatedArticles": [
       {
-        "slug": "ist-proton-vpn-serioes"
+        "slug": "lohnt-sich-proton-unlimited"
+      },
+      {
+        "slug": "proton-vpn-oder-nordvpn"
+      },
+      {
+        "slug": "proton-vpn-oder-mullvad"
       },
       {
         "slug": "proton-black-friday-angebote"
       },
       {
-        "slug": "proton-vpn-kuendigen-rueckerstattung"
+        "slug": "ist-proton-vpn-serioes"
       }
     ],
     "decision": {
@@ -272214,7 +272410,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Proton VPN conviene? Gratis o Plus: il nostro link offre 24 mesi a $59.76, poi $83.88 all'anno. Confronta funzioni e condizioni.",
     "publishedAt": "17 novembre 2026",
     "publishedAtISO": "2026-11-17",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -272308,7 +272504,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto costa VPN Plus",
         "paragraphs": [
-          "Questi erano i prezzi sulle pagine di Proton il 17 novembre 2026, con la valuta impostata in dollari statunitensi. La cifra in evidenza è quella \"al mese\", ma l'addebito riguarda l'intero periodo, in anticipo. Il piano da 1 anno era al prezzo della campagna Black Friday."
+          "Questi erano i prezzi sulle pagine di Proton il 17 novembre 2026, con la valuta impostata in dollari statunitensi. La cifra in evidenza è quella \"al mese\", ma l'addebito riguarda l'intero periodo, in anticipo. Il piano da 1 anno era al prezzo della campagna Black Friday.",
+          "Nella lettura del 29/11/2026, il selettore delle pagine pubbliche di Proton mostrava anche i prezzi in euro con le stesse cifre di listino dei piani pubblici in dollari (ad esempio 35,88 € nel primo anno di VPN Plus e 83,88 € al rinnovo annuale); il prezzo da 2 anni della pagina partner è stato letto solo in dollari e real."
         ],
         "comparisonTable": {
           "caption": "VPN Plus nelle pagine dei prezzi, delle offerte pubbliche e partner di Proton, in dollari statunitensi. Conferma valuta e importi al pagamento.",
@@ -272420,13 +272617,19 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Scritto a partire dalle pagine dei piani e dai termini di Proton, senza prova diretta. Il link è di affiliazione e può generare una commissione.",
     "relatedArticles": [
       {
-        "slug": "proton-vpn-e-affidabile"
+        "slug": "proton-unlimited-conviene"
+      },
+      {
+        "slug": "proton-vpn-o-nordvpn-confronto"
+      },
+      {
+        "slug": "proton-vpn-o-mullvad-it"
       },
       {
         "slug": "black-friday-proton-offerte"
       },
       {
-        "slug": "proton-vpn-rimborso-come-disdire"
+        "slug": "proton-vpn-e-affidabile"
       }
     ],
     "decision": {
@@ -272667,13 +272870,19 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Proton의 플랜 페이지와 약관을 바탕으로 작성했으며, 직접 써 보고 검증한 것은 아닙니다. 이 링크는 제휴 링크이며 수수료를 받을 수 있습니다.",
     "relatedArticles": [
       {
-        "slug": "proton-vpn-trust-ko"
+        "slug": "proton-unlimited-worth-it-ko"
+      },
+      {
+        "slug": "proton-vpn-vs-nordvpn-ko"
+      },
+      {
+        "slug": "proton-vpn-or-mullvad-ko"
       },
       {
         "slug": "proton-black-friday-ko"
       },
       {
-        "slug": "proton-vpn-refund-ko"
+        "slug": "proton-vpn-trust-ko"
       }
     ],
     "decision": {
@@ -272914,13 +273123,19 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Protonのプランページと利用規約をもとに作成しました。実際に使った検証はしていません。このリンクはアフィリエイトリンクで、紹介料を受け取る場合があります。",
     "relatedArticles": [
       {
-        "slug": "proton-vpn-trust-ja"
+        "slug": "proton-unlimited-worth-it-ja"
+      },
+      {
+        "slug": "proton-vpn-vs-nordvpn-ja"
+      },
+      {
+        "slug": "proton-vpn-or-mullvad-ja"
       },
       {
         "slug": "proton-black-friday-ja"
       },
       {
-        "slug": "proton-vpn-refund-ja"
+        "slug": "proton-vpn-trust-ja"
       }
     ],
     "decision": {
@@ -273161,13 +273376,19 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "本文依據 Proton 的方案頁面與條款撰寫，沒有實際測試。這個連結是聯盟連結，可能為我們帶來佣金。",
     "relatedArticles": [
       {
-        "slug": "proton-vpn-trust-zh-hant"
+        "slug": "proton-unlimited-worth-it-zh-hant"
+      },
+      {
+        "slug": "proton-vpn-vs-nordvpn-zh-hant"
+      },
+      {
+        "slug": "proton-vpn-or-mullvad-zh-hant"
       },
       {
         "slug": "proton-black-friday-zh-hant"
       },
       {
-        "slug": "proton-vpn-refund-zh-hant"
+        "slug": "proton-vpn-trust-zh-hant"
       }
     ],
     "decision": {
@@ -273408,13 +273629,19 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "本文依据 Proton 的套餐页面与条款撰写，没有实际测试。这个链接是联盟链接，可能为我们带来佣金。",
     "relatedArticles": [
       {
-        "slug": "proton-vpn-trust-zh-hans"
+        "slug": "proton-unlimited-worth-it-zh-hans"
+      },
+      {
+        "slug": "proton-vpn-vs-nordvpn-zh-hans"
+      },
+      {
+        "slug": "proton-vpn-or-mullvad-zh-hans"
       },
       {
         "slug": "proton-black-friday-zh-hans"
       },
       {
-        "slug": "proton-vpn-refund-zh-hans"
+        "slug": "proton-vpn-trust-zh-hans"
       }
     ],
     "decision": {
@@ -321764,13 +321991,19 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "كُتب من صفحات الأسعار وشروط Proton. ليس لدينا كوبون خاص بنا. الرابط رابط تسويق بالعمولة وقد نحصل منه على عمولة.",
     "relatedArticles": [
       {
+        "slug": "proton-unlimited-worth-it-ar"
+      },
+      {
+        "slug": "proton-vpn-worth-it-ar"
+      },
+      {
+        "slug": "proton-vpn-vs-nordvpn-ar"
+      },
+      {
         "slug": "proton-vpn-trust-ar"
       },
       {
         "slug": "proton-vpn-refund-ar"
-      },
-      {
-        "slug": "proton-vpn-worth-it-ar"
       }
     ],
     "decision": {
@@ -321805,7 +322038,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "هل Proton VPN آمنة؟ تعرّف على الشركة وما فحصته عمليات التدقيق وهل يمكن الوثوق بالخطة المجانية وما الذي لا تحميك منه الـ VPN.",
     "publishedAt": "21 نوفمبر 2026",
     "publishedAtISO": "2026-11-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -321906,7 +322139,8 @@ const reviewsChunk2: unknown[] = [
         "heading": "كيف تتواصل مع دعم Proton",
         "paragraphs": [
           "تتولى Proton الدعم عبر [نموذج الدعم](https://protonvpn.com/support/contact) في موقعها. ويقول مركز المساعدة إن الخطط المدفوعة تشمل دعمًا ذا أولوية ودردشة.",
-          "في أسئلة الفوترة، اكتب من عنوان البريد الإلكتروني للحساب الذي يحمل الاشتراك واحتفظ بإثبات الشراء. وإذا اشتركت داخل تطبيق الهاتف، فالمتجر الذي حاسبك هو الذي يتولى الإلغاء."
+          "في أسئلة الفوترة، اكتب من عنوان البريد الإلكتروني للحساب الذي يحمل الاشتراك واحتفظ بإثبات الشراء. وإذا اشتركت داخل تطبيق الهاتف، فالمتجر الذي حاسبك هو الذي يتولى الإلغاء.",
+          "وعلى منصة Trustpilot، أظهر ملف protonvpn.com المقروء بتاريخ 29/11/2026 تقييمًا قدره 2.0 من 5 عبر نحو ألف مراجعة. وهو ملف مُطالَب به رسميًا (منذ يوليو 2019) يدعو العملاء إلى التقييم وردّت الشركة فيه على 98% من التقييمات السلبية، غالبًا خلال 24 ساعة؛ وتقيس هذه النسبة الردود المنشورة على المنصة لا الحالات المحلولة، وتعكس شكاوى الدعم والتطبيق والفوترة بمعزل عن التدقيق التقني لسياسة عدم الاحتفاظ بالسجلات."
         ]
       },
       {
@@ -321951,16 +322185,22 @@ const reviewsChunk2: unknown[] = [
       "sponsored": true
     },
     "affiliate": "proton",
-    "editorialNote": "كُتب من الصفحات والتقارير التي نشرتها Proton. استخدامنا الشخصي مقتصر على Proton Mail. الرابط رابط تسويق بالعمولة وقد نحصل منه على عمولة.",
+    "editorialNote": "كُتب من الصفحات والتقارير التي نشرتها Proton وبيانات Trustpilot. استخدامنا الشخصي مقتصر على Proton Mail. الرابط رابط تسويق بالعمولة وقد نحصل منه على عمولة.",
     "relatedArticles": [
+      {
+        "slug": "proton-vpn-worth-it-ar"
+      },
+      {
+        "slug": "proton-vpn-or-mullvad-ar"
+      },
+      {
+        "slug": "proton-vpn-vs-nordvpn-ar"
+      },
       {
         "slug": "proton-vpn-refund-ar"
       },
       {
         "slug": "proton-black-friday-ar"
-      },
-      {
-        "slug": "proton-vpn-worth-it-ar"
       }
     ]
   },
@@ -322164,10 +322404,13 @@ const reviewsChunk2: unknown[] = [
         "slug": "proton-vpn-trust-ar"
       },
       {
-        "slug": "proton-black-friday-ar"
+        "slug": "proton-unlimited-worth-it-ar"
       },
       {
         "slug": "proton-vpn-worth-it-ar"
+      },
+      {
+        "slug": "proton-black-friday-ar"
       }
     ]
   },
@@ -322398,13 +322641,19 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "كُتب من صفحات خطط Proton وشروطها، دون اختبار عملي. الرابط رابط تسويق بالعمولة وقد نحصل منه على عمولة.",
     "relatedArticles": [
       {
-        "slug": "proton-vpn-trust-ar"
+        "slug": "proton-unlimited-worth-it-ar"
+      },
+      {
+        "slug": "proton-vpn-vs-nordvpn-ar"
+      },
+      {
+        "slug": "proton-vpn-or-mullvad-ar"
       },
       {
         "slug": "proton-black-friday-ar"
       },
       {
-        "slug": "proton-vpn-refund-ar"
+        "slug": "proton-vpn-trust-ar"
       }
     ],
     "decision": {
@@ -359835,7 +360084,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Proton Unlimited vale a pena? O que inclui, por que a Proton não junta dois planos Plus na mesma conta e quanto o pacote custa na renovação.",
     "publishedAt": "27 de novembro de 2026",
     "publishedAtISO": "2026-11-27",
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/proton/proton-unlimited-vale-a-pena-hero-pt.webp",
@@ -359916,6 +360165,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
+          "Na comparação de planos da Proton, o assistente de IA Lumo Plus é vendido à parte; o Proton Unlimited e o Duo trazem só o acesso gratuito limitado.",
           "Nossa referência de uso é pequena: usamos o Proton Mail, no plano gratuito, há quase dez anos."
         ]
       },
@@ -360030,7 +360280,7 @@ const reviewsChunk2: unknown[] = [
         },
         "postParagraphs": [
           "Pagar 12 meses seguidos no mensal custaria R$ 545,88. O ano cobrado de uma vez sai por R$ 273,48, mas a renovação sobe R$ 146,40, para R$ 419,88. Já o plano de 2 anos custa R$ 671,76; um ano mais uma renovação somaria R$ 693,36, ou seja, R$ 21,60 a mais. O de 2 anos prende o dinheiro por mais tempo.",
-          "A renovação é automática, segundo o site da Proton. Anote a data da cobrança no dia da compra. Para quem quer só testar a VPN, a página de preços anuncia R$ 5,00 no primeiro mês do VPN Plus, que depois renova por R$ 34,99."
+          "A renovação é automática, segundo o site da Proton. Anote a data da cobrança no dia da compra. Na leitura de 29/11/2026, em protonvpn.com/pt-br/pricing o ciclo de 1 mês saía sem desconto (R$ 34,99 no VPN Plus e R$ 45,49 no Unlimited), enquanto as páginas de Black Friday da Proton em reais exibiam a oferta de boas-vindas do Proton Unlimited a R$ 5,00 no primeiro mês, com renovação de R$ 45,49 todo mês."
         ]
       },
       {
@@ -360039,7 +360289,7 @@ const reviewsChunk2: unknown[] = [
           "Para dividir com mais uma pessoa, o Duo sai mais barato por pessoa que o Unlimited na renovação.",
           "O Duo e o Family aparecem na página de planos para famílias. O Duo atende até 2 usuários, tem 2 TB e custa R$ 69,99 por mês ou R$ 629,88 cobrados a cada 12 meses. O Family atende até 6 pessoas que moram juntas, tem 3 TB e custa R$ 94,99 por mês ou R$ 851,88 a cada 12 meses.",
           "O Unlimited é uma conta individual de 1 usuário. O Duo faz sentido para dividir o pacote com mais uma pessoa: por pessoa, ele sai R$ 314,94 ao ano, abaixo dos R$ 419,88 do Unlimited na renovação e acima dos R$ 273,48 do primeiro ano (conta nossa). Não comparamos o que cada serviço entrega no Duo e no Family com o Unlimited, só o preço e o espaço; confira na página antes de trocar.",
-          "Plano vitalício do Unlimited a Proton não vende. Em um texto do blog dela sobre a conta vitalícia, a empresa diz que a conta fica indisponível para compra e só sai na rifa beneficente de fim de ano. O que existe à venda é o Proton Pass + SimpleLogin Lifetime, a US$ 199, que cobre o Pass e o SimpleLogin, e não o Unlimited."
+          "Plano vitalício do Unlimited a Proton não vende. Em um texto do blog dela sobre a conta vitalícia, a empresa diz que a conta fica indisponível para compra e só sai na rifa beneficente de fim de ano. Na leitura de 29/11/2026, a página de suporte da Proton oferecia o pacote Proton Pass + SimpleLogin Lifetime por pagamento único de US$ 199 (disponível em dólar, euro ou franco suíço, para contas individuais), que cobre só o Pass e o SimpleLogin, e não o Unlimited."
         ]
       },
       {
@@ -360084,7 +360334,7 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "Dá para assinar o VPN Plus e o Mail Plus na mesma conta? Não. A Proton diz que uma conta não pode ter dois planos Plus; para ter os dois pagos, o caminho é o Unlimited, que inclui a VPN paga com até 10 dispositivos.",
           "Existe cupom de desconto para o Proton Unlimited? Não há cupom. O desconto aparece direto no preço do plano, calculado sobre o mensal, e o valor da renovação vem ao lado.",
-          "Existe Proton Unlimited vitalício? A Proton diz que não vende. A conta vitalícia só sai na rifa beneficente de fim de ano, e o Lifetime à venda é só do Pass e do SimpleLogin.",
+          "Existe Proton Unlimited vitalício? A Proton diz que não vende. A conta vitalícia só sai na rifa beneficente de fim de ano; na página de suporte da empresa, a oferta vitalícia descrita por US$ 199 cobre apenas o Pass e o SimpleLogin.",
           "O que acontece com meus arquivos se eu cancelar? Pelo FAQ da Proton, cancelar é fazer downgrade no painel. Você mantém o acesso, mas precisa apagar o que excede o limite do plano novo; com o limite cheio, a conta não recebe e-mail nem sobe arquivo.",
           "Como funciona o reembolso de 30 dias? Pelos termos, vale para a compra inicial, uma vez por usuário, e o pedido e o cancelamento têm de acontecer dentro do prazo; o pedido vai pelo formulário de suporte e só vale para assinatura feita direto com a Proton."
         ]
@@ -360108,6 +360358,9 @@ const reviewsChunk2: unknown[] = [
         "slug": "black-friday-proton"
       },
       {
+        "slug": "proton-vpn-ou-nordvpn"
+      },
+      {
         "slug": "proton-vpn-reembolso-como-cancelar"
       },
       {
@@ -360123,7 +360376,8 @@ const reviewsChunk2: unknown[] = [
         "você só quer a VPN, ou VPN e senhas: o VPN Plus e o pacote VPN x Pass Plus custam menos.",
         "o plano grátis do Mail resolve o seu uso ou o valor da renovação não cabe no orçamento."
       ]
-    }
+    },
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 1496,
@@ -360146,7 +360400,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Is Proton Unlimited worth it? What it includes, why Proton won't combine two Plus plans on one account, and what the bundle costs at renewal.",
     "publishedAt": "November 27, 2026",
     "publishedAtISO": "2026-11-27",
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -360228,6 +360482,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
+          "In Proton's plan comparison, the Lumo Plus AI assistant is sold separately; Proton Unlimited and Duo include only the limited free access.",
           "Our own usage is small: we have used Proton Mail, on the free plan, for almost ten years."
         ]
       },
@@ -360351,7 +360606,7 @@ const reviewsChunk2: unknown[] = [
           "To share with one more person, Duo costs less per person than Unlimited at renewal.",
           "Duo and Family appear on the plans page for families. Duo serves up to 2 users, has 2 TB and costs $14.99 a month, billed at $179.88 every 12 months. Family serves up to 6 people who live together, has 3 TB and costs $23.99 a month, billed at $287.88 every 12 months.",
           "Unlimited is an individual account for 1 user. Duo makes sense for sharing the bundle with one more person: per person, it comes to $89.94 a year, below Unlimited's $119.88 at renewal and above its $77.88 in the first year (our calculation). We did not compare what each service delivers in Duo and Family against Unlimited, only the price and the space; check the page before switching.",
-          "Proton does not sell a lifetime Unlimited plan. In a post on its blog about the lifetime account, the company says the account is unavailable for purchase and only comes out in the year-end charity raffle. What is on sale is Proton Pass + SimpleLogin Lifetime, at $199, which covers Pass and SimpleLogin, not Unlimited."
+          "Proton does not sell a lifetime Unlimited plan. In a post on its blog about the lifetime account, the company says the account is unavailable for purchase and only comes out in the year-end charity raffle. When checked on November 29, 2026, Proton's support page offered the Proton Pass + SimpleLogin Lifetime bundle for a one-time payment of $199 (available in US dollars, euros or Swiss francs for individual accounts), which covers only Pass and SimpleLogin, not Unlimited."
         ]
       },
       {
@@ -360396,7 +360651,7 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "Can I subscribe to VPN Plus and Mail Plus on the same account? No. Proton says an account cannot hold two Plus plans; to have both paid, the way is Unlimited, which includes the paid VPN with up to 10 devices.",
           "Is there a discount coupon for Proton Unlimited? There is no coupon. The discount appears directly in the plan's price, calculated on the monthly price, with the renewal amount next to it.",
-          "Is there a lifetime Proton Unlimited? Proton says it does not sell one. The lifetime account only comes out in the year-end charity raffle, and the Lifetime on sale covers only Pass and SimpleLogin.",
+          "Is there a lifetime Proton Unlimited? Proton says it does not sell one. The lifetime account only comes out in the year-end charity raffle; on the company's support page, the $199 lifetime bundle described covers only Pass and SimpleLogin.",
           "What happens to my files if I cancel? According to Proton's FAQ, canceling means downgrading in the dashboard. You keep access, but you have to delete whatever exceeds the new plan's limit; with the limit full, the account cannot receive email or upload files.",
           "How does the 30-day refund work? Under the terms, it applies to the initial purchase, once per user, and both the request and the cancellation must happen within the window; the request goes through the support form and only covers a subscription made directly with Proton."
         ]
@@ -360418,6 +360673,9 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "proton-black-friday"
+      },
+      {
+        "slug": "proton-vpn-vs-nordvpn"
       },
       {
         "slug": "proton-vpn-refund-how-to-cancel"
@@ -360458,7 +360716,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "¿Vale la pena Proton Unlimited? Qué incluye, por qué Proton no junta dos planes Plus en una cuenta y cuánto cuesta el paquete en la renovación.",
     "publishedAt": "27 de noviembre de 2026",
     "publishedAtISO": "2026-11-27",
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -360540,6 +360798,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
+          "En la comparativa de planes de Proton, el asistente de IA Lumo Plus se vende por separado; Proton Unlimited y Duo traen solo el acceso gratuito limitado.",
           "Nuestra referencia de uso es pequeña: usamos Proton Mail, en el plan gratuito, desde hace casi diez años."
         ]
       },
@@ -360547,7 +360806,8 @@ const reviewsChunk2: unknown[] = [
         "heading": "La cuenta: un plan Plus, el paquete VPN y Pass o Unlimited",
         "paragraphs": [
           "Antes de la cuenta, la regla: Proton no permite tener dos planes Plus en la misma cuenta. El centro de ayuda de Proton VPN pone el ejemplo de VPN Plus con Mail Plus y señala Unlimited para quien quiere las funciones de pago de varios servicios. En una sola cuenta, la elección es entre un Plus, el paquete VPN x Pass Plus de la página de ofertas y Unlimited.",
-          "Los precios de abajo son los de las páginas de Proton, en dólares estadounidenses, con el precio de Black Friday del primer año y el valor de la renovación al lado. Cada plan se cobra por el periodo completo, de una vez, y el descuento se calcula sobre el precio mensual."
+          "Los precios de abajo son los de las páginas de Proton, en dólares estadounidenses, con el precio de Black Friday del primer año y el valor de la renovación al lado. Cada plan se cobra por el periodo completo, de una vez, y el descuento se calcula sobre el precio mensual.",
+          "En la lectura del 29/11/2026, el selector de las páginas públicas de Proton también mostraba precios en euros con las mismas cifras de tabla que los planes públicos en dólares (por ejemplo, 77,88 € en el primer año de Unlimited y 119,88 € en su renovación anual); el precio de 2 años de VPN Plus de la página de socios solo se leyó en dólares y reales."
         ],
         "comparisonTable": {
           "caption": "Precios del 27/11/2026, de Black Friday, con la renovación al lado. Las sumas de planes sueltos son cuenta nuestra y requieren cuentas separadas.",
@@ -360663,7 +360923,7 @@ const reviewsChunk2: unknown[] = [
           "Para compartir con una persona más, Duo sale más barato por persona que Unlimited en la renovación.",
           "Duo y Family aparecen en la página de planes para familias. Duo atiende hasta 2 usuarios, tiene 2 TB y cuesta $14.99 al mes, o $179.88 cobrados cada 12 meses. Family atiende hasta 6 personas que viven juntas, tiene 3 TB y cuesta $23.99 al mes, o $287.88 cada 12 meses.",
           "Unlimited es una cuenta individual de 1 usuario. Duo tiene sentido para compartir el paquete con una persona más: por persona, sale a $89.94 al año, por debajo de los $119.88 de Unlimited en la renovación y por encima de los $77.88 del primer año (cuenta nuestra). No comparamos lo que cada servicio entrega en Duo y en Family con Unlimited, solo el precio y el espacio; confírmalo en la página antes de cambiar.",
-          "Proton no vende un plan vitalicio de Unlimited. En un texto de su blog sobre la cuenta vitalicia, la empresa dice que la cuenta no está disponible para comprar y solo sale en la rifa benéfica de fin de año. Lo que se vende es Proton Pass + SimpleLogin Lifetime, a $199, que cubre Pass y SimpleLogin, y no Unlimited."
+          "Proton no vende un plan vitalicio de Unlimited. En un texto de su blog sobre la cuenta vitalicia, la empresa dice que la cuenta no está disponible para comprar y solo sale en la rifa benéfica de fin de año. En la consulta del 29/11/2026, la página de soporte de Proton ofrecía el paquete Proton Pass + SimpleLogin Lifetime por un pago único de $199 (disponible en dólares, euros o francos suizos para cuentas individuales), que cubre solo Pass y SimpleLogin, y no Unlimited."
         ]
       },
       {
@@ -360708,7 +360968,7 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "¿Se puede contratar VPN Plus y Mail Plus en la misma cuenta? No. Proton dice que una cuenta no puede tener dos planes Plus; para tener los dos de pago, el camino es Unlimited, que incluye la VPN de pago con hasta 10 dispositivos.",
           "¿Existe cupón de descuento para Proton Unlimited? No hay cupón. El descuento aparece directamente en el precio del plan, calculado sobre el mensual, y el valor de la renovación viene al lado.",
-          "¿Existe un Proton Unlimited vitalicio? Proton dice que no lo vende. La cuenta vitalicia solo sale en la rifa benéfica de fin de año, y el Lifetime a la venta es solo de Pass y SimpleLogin.",
+          "¿Existe un Proton Unlimited vitalicio? Proton dice que no lo vende. La cuenta vitalicia solo sale en la rifa benéfica de fin de año; en la página de soporte de la empresa, el paquete vitalicio descrito por $199 cubre únicamente Pass y SimpleLogin.",
           "¿Qué pasa con mis archivos si cancelo? Según las preguntas frecuentes de Proton, cancelar es hacer un downgrade en el panel. Mantienes el acceso, pero tienes que borrar lo que exceda el límite del plan nuevo; con el límite lleno, la cuenta no recibe correo ni sube archivos.",
           "¿Cómo funciona el reembolso de 30 días? Según los términos, vale para la compra inicial, una vez por usuario, y la solicitud y la cancelación tienen que hacerse dentro del plazo; la solicitud se hace por el formulario de soporte y solo vale para una suscripción hecha directamente con Proton."
         ]
@@ -360730,6 +360990,9 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "black-friday-proton-ofertas"
+      },
+      {
+        "slug": "proton-vpn-o-nordvpn"
       },
       {
         "slug": "proton-vpn-reembolso-cancelar-suscripcion"
@@ -360770,7 +361033,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Proton Unlimited vaut-il le coup ? Contenu, pourquoi Proton ne cumule pas deux offres Plus sur un compte, et coût de l'offre au renouvellement.",
     "publishedAt": "27 novembre 2026",
     "publishedAtISO": "2026-11-27",
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -360852,6 +361115,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
+          "Dans le comparatif des offres de Proton, l'assistant d'IA Lumo Plus est vendu à part ; Proton Unlimited et Duo n'incluent que l'accès gratuit limité.",
           "Notre référence d'usage est modeste : nous utilisons Proton Mail, en offre gratuite, depuis presque dix ans."
         ]
       },
@@ -360859,7 +361123,8 @@ const reviewsChunk2: unknown[] = [
         "heading": "Le calcul : une offre Plus, le pack VPN et Pass ou Unlimited",
         "paragraphs": [
           "Avant le calcul, la règle : Proton n'autorise pas deux offres Plus sur le même compte. Le centre d'aide de Proton VPN donne l'exemple de VPN Plus avec Mail Plus et oriente vers Unlimited ceux qui veulent les fonctions payantes de plusieurs services. Sur un seul compte, le choix se fait entre un Plus, le pack VPN x Pass Plus de la page des promotions et Unlimited.",
-          "Les prix ci-dessous sont ceux des pages de Proton, en dollars américains, avec le prix Black Friday de la première année et le montant du renouvellement à côté. Chaque offre est facturée pour toute la période, en une fois, et la réduction est calculée sur le prix mensuel."
+          "Les prix ci-dessous sont ceux des pages de Proton, en dollars américains, avec le prix Black Friday de la première année et le montant du renouvellement à côté. Chaque offre est facturée pour toute la période, en une fois, et la réduction est calculée sur le prix mensuel.",
+          "Lors de la lecture du 29/11/2026, le sélecteur des pages publiques de Proton affichait aussi les tarifs en euros avec les mêmes montants catalogue que les offres publiques en dollars (par exemple 77,88 € la première année d'Unlimited et 119,88 € au renouvellement annuel) ; le tarif de 2 ans de VPN Plus sur la page partenaires n'a été lu qu'en dollars et en réaux."
         ],
         "comparisonTable": {
           "caption": "Prix du 27/11/2026, Black Friday, avec le renouvellement à côté. Les sommes d'offres à l'unité sont notre calcul et supposent des comptes séparés.",
@@ -360975,7 +361240,7 @@ const reviewsChunk2: unknown[] = [
           "Pour partager avec une personne de plus, Duo revient moins cher par personne qu'Unlimited au renouvellement.",
           "Duo et Family figurent sur la page des offres pour les familles. Duo accueille jusqu'à 2 utilisateurs, offre 2 To et coûte 14,99 $ par mois, ou 179,88 $ facturés tous les 12 mois. Family accueille jusqu'à 6 personnes vivant ensemble, offre 3 To et coûte 23,99 $ par mois, ou 287,88 $ tous les 12 mois.",
           "Unlimited est un compte individuel pour 1 utilisateur. Duo a du sens pour partager l'offre avec une personne de plus : par personne, il revient à 89,94 $ par an, sous les 119,88 $ d'Unlimited au renouvellement et au-dessus des 77,88 $ de la première année (calcul de notre fait). Nous n'avons pas comparé ce que chaque service apporte dans Duo et Family par rapport à Unlimited, seulement le prix et l'espace ; vérifiez sur la page avant de changer.",
-          "Proton ne vend pas de formule à vie d'Unlimited. Dans un article de son blog sur le compte à vie, l'entreprise dit que le compte n'est pas disponible à l'achat et ne sort que lors de la tombola caritative de fin d'année. Ce qui est en vente, c'est Proton Pass + SimpleLogin Lifetime, à 199 $, qui couvre Pass et SimpleLogin, et non Unlimited."
+          "Proton ne vend pas de formule à vie d'Unlimited. Dans un article de son blog sur le compte à vie, l'entreprise dit que le compte n'est pas disponible à l'achat et ne sort que lors de la tombola caritative de fin d'année. Lors de la consultation du 29/11/2026, la page d'assistance de Proton proposait l'offre Proton Pass + SimpleLogin Lifetime pour un paiement unique de 199 $ (disponible en dollars, en euros ou en francs suisses pour les comptes individuels), qui couvre uniquement Pass et SimpleLogin, et non Unlimited."
         ]
       },
       {
@@ -361020,7 +361285,7 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "Peut-on souscrire VPN Plus et Mail Plus sur le même compte ? Non. Proton indique qu'un compte ne peut pas avoir deux offres Plus ; pour avoir les deux payants, la voie est Unlimited, qui inclut le VPN payant avec jusqu'à 10 appareils.",
           "Existe-t-il un coupon de réduction pour Proton Unlimited ? Il n'y a pas de coupon. La réduction apparaît directement dans le prix de l'offre, calculée sur le mensuel, et le montant du renouvellement figure à côté.",
-          "Existe-t-il un Proton Unlimited à vie ? Proton dit ne pas en vendre. Le compte à vie ne sort que lors de la tombola caritative de fin d'année, et le Lifetime en vente ne concerne que Pass et SimpleLogin.",
+          "Existe-t-il un Proton Unlimited à vie ? Proton dit ne pas en vendre. Le compte à vie ne sort que lors de la tombola caritative de fin d'année ; sur la page d'assistance de l'entreprise, l'offre à vie décrite à 199 $ ne couvre que Pass et SimpleLogin.",
           "Que deviennent mes fichiers si je résilie ? Selon la FAQ de Proton, résilier revient à faire un downgrade dans le tableau de bord. Vous gardez l'accès, mais devez supprimer ce qui dépasse la limite de la nouvelle offre ; avec la limite atteinte, le compte ne reçoit plus d'e-mails ni ne téléverse de fichiers.",
           "Comment fonctionne le remboursement sous 30 jours ? Selon les conditions, il vaut pour l'achat initial, une fois par utilisateur, et la demande comme la résiliation doivent avoir lieu dans le délai ; la demande passe par le formulaire d'assistance et ne vaut que pour un abonnement souscrit directement auprès de Proton."
         ]
@@ -361042,6 +361307,9 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "black-friday-proton-offres"
+      },
+      {
+        "slug": "proton-vpn-ou-nordvpn-comparatif"
       },
       {
         "slug": "proton-vpn-remboursement-resilier"
@@ -361082,7 +361350,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Lohnt sich Proton Unlimited? Was enthalten ist, warum Proton zwei Plus-Tarife nicht in einem Konto zulässt und was das Paket bei der Verlängerung kostet.",
     "publishedAt": "27. November 2026",
     "publishedAtISO": "2026-11-27",
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -361164,6 +361432,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
+          "Im Tarifvergleich von Proton wird der KI-Assistent Lumo Plus separat verkauft; Proton Unlimited und Duo enthalten nur den begrenzten kostenlosen Zugang.",
           "Unsere eigene Nutzung ist klein: Wir verwenden Proton Mail im kostenlosen Tarif seit fast zehn Jahren."
         ]
       },
@@ -361171,7 +361440,8 @@ const reviewsChunk2: unknown[] = [
         "heading": "Die Rechnung: ein Plus-Tarif, das Paket VPN und Pass oder Unlimited",
         "paragraphs": [
           "Vor der Rechnung die Regel: Proton erlaubt nicht zwei Plus-Tarife im selben Konto. Das Hilfecenter von Proton VPN nennt das Beispiel VPN Plus mit Mail Plus und verweist auf Unlimited für alle, die die bezahlten Funktionen mehrerer Dienste wollen. In einem einzigen Konto fällt die Wahl zwischen einem Plus, dem Paket VPN x Pass Plus von der Angebotsseite und Unlimited.",
-          "Die Preise unten stammen von den Seiten von Proton, in US-Dollar, mit dem Black-Friday-Preis des ersten Jahres und dem Verlängerungsbetrag daneben. Jeder Tarif wird für den gesamten Zeitraum auf einmal abgerechnet, und der Rabatt wird auf den Monatspreis berechnet."
+          "Die Preise unten stammen von den Seiten von Proton, in US-Dollar, mit dem Black-Friday-Preis des ersten Jahres und dem Verlängerungsbetrag daneben. Jeder Tarif wird für den gesamten Zeitraum auf einmal abgerechnet, und der Rabatt wird auf den Monatspreis berechnet.",
+          "Bei der Abfrage am 29.11.2026 zeigte die Währungsauswahl auf Protons öffentlichen Seiten die öffentlichen Tarife auch in Euro und Schweizer Franken mit denselben Listenbeträgen wie in US-Dollar (etwa 77,88 € bzw. CHF 77.88 im ersten Jahr von Unlimited und 119,88 € bzw. CHF 119.88 bei der jährlichen Verlängerung); der 2-Jahres-Preis für VPN Plus auf der Partnerseite wurde nur in US-Dollar und Real gelesen."
         ],
         "comparisonTable": {
           "caption": "Preise vom 27.11.2026, Black Friday, mit der Verlängerung daneben. Summen von Einzeltarifen sind unsere Rechnung und setzen getrennte Konten voraus.",
@@ -361287,7 +361557,7 @@ const reviewsChunk2: unknown[] = [
           "Wer mit einer weiteren Person teilen will: Duo kostet pro Person bei der Verlängerung weniger als Unlimited.",
           "Duo und Family stehen auf der Tarifseite für Familien. Duo ist für bis zu 2 Nutzer, hat 2 TB und kostet 14,99 $ im Monat oder 179,88 $, alle 12 Monate abgerechnet. Family ist für bis zu 6 Personen, die zusammenwohnen, hat 3 TB und kostet 23,99 $ im Monat oder 287,88 $ alle 12 Monate.",
           "Unlimited ist ein Einzelkonto für 1 Nutzer. Duo ist sinnvoll, um das Paket mit einer weiteren Person zu teilen: Pro Person kommt es auf 89,94 $ im Jahr, unter den 119,88 $ von Unlimited bei der Verlängerung und über den 77,88 $ des ersten Jahres (unsere Rechnung). Wir haben nicht verglichen, was jeder Dienst in Duo und Family gegenüber Unlimited leistet, nur Preis und Speicherplatz; prüfen Sie die Seite vor dem Wechsel.",
-          "Einen Lifetime-Tarif für Unlimited verkauft Proton nicht. In einem Blogbeitrag zum Lifetime-Konto sagt das Unternehmen, das Konto sei nicht käuflich und werde nur bei der Wohltätigkeitsverlosung zum Jahresende vergeben. Im Verkauf ist Proton Pass + SimpleLogin Lifetime für 199 $, das Pass und SimpleLogin abdeckt, nicht Unlimited."
+          "Einen Lifetime-Tarif für Unlimited verkauft Proton nicht. In einem Blogbeitrag zum Lifetime-Konto sagt das Unternehmen, das Konto sei nicht käuflich und werde nur bei der Wohltätigkeitsverlosung zum Jahresende vergeben. Bei der Prüfung am 29.11.2026 bot Protons Support-Seite das Paket Proton Pass + SimpleLogin Lifetime gegen eine Einmalzahlung von 199 $ an (verfügbar in US-Dollar, Euro oder Schweizer Franken für Einzelkonten); es deckt nur Pass und SimpleLogin ab, nicht Unlimited."
         ]
       },
       {
@@ -361332,7 +361602,7 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "Kann ich VPN Plus und Mail Plus im selben Konto abonnieren? Nein. Proton sagt, ein Konto könne nicht zwei Plus-Tarife haben; um beide bezahlt zu haben, ist der Weg Unlimited, das das bezahlte VPN mit bis zu 10 Geräten enthält.",
           "Gibt es einen Rabattgutschein für Proton Unlimited? Es gibt keinen Gutschein. Der Rabatt erscheint direkt im Preis des Tarifs, berechnet auf den Monatspreis, mit dem Verlängerungsbetrag daneben.",
-          "Gibt es ein Proton Unlimited auf Lebenszeit? Proton sagt, es verkaufe keines. Das Lifetime-Konto wird nur bei der Wohltätigkeitsverlosung zum Jahresende vergeben, und das verkaufte Lifetime gilt nur für Pass und SimpleLogin.",
+          "Gibt es ein Proton Unlimited auf Lebenszeit? Proton sagt, es verkaufe keines. Das Lifetime-Konto wird nur bei der Wohltätigkeitsverlosung zum Jahresende vergeben; auf der Support-Seite des Unternehmens deckt das dort beschriebene Lifetime-Paket für 199 $ nur Pass und SimpleLogin ab.",
           "Was passiert mit meinen Dateien, wenn ich kündige? Laut der FAQ von Proton ist Kündigen ein Downgrade im Dashboard. Sie behalten den Zugang, müssen aber löschen, was das Limit des neuen Tarifs übersteigt; bei vollem Limit empfängt das Konto keine E-Mails und lädt keine Dateien hoch.",
           "Wie funktioniert die Erstattung innerhalb von 30 Tagen? Nach den Bedingungen gilt sie für den Erstkauf, einmal pro Nutzer, und sowohl der Antrag als auch die Kündigung müssen innerhalb der Frist erfolgen; der Antrag läuft über das Support-Formular und gilt nur für ein direkt bei Proton abgeschlossenes Abonnement."
         ]
@@ -361354,6 +361624,9 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "proton-black-friday-angebote"
+      },
+      {
+        "slug": "proton-vpn-oder-nordvpn"
       },
       {
         "slug": "proton-vpn-kuendigen-rueckerstattung"
@@ -361394,7 +361667,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Proton Unlimited conviene? Cosa include, perché Proton non unisce due piani Plus sullo stesso account e quanto costa il pacchetto al rinnovo.",
     "publishedAt": "27 novembre 2026",
     "publishedAtISO": "2026-11-27",
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -361476,6 +361749,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
+          "Nel confronto dei piani di Proton, l'assistente IA Lumo Plus è venduto a parte; Proton Unlimited e Duo includono solo l'accesso gratuito limitato.",
           "Il nostro riferimento d'uso è piccolo: usiamo Proton Mail, nel piano gratuito, da quasi dieci anni."
         ]
       },
@@ -361483,7 +361757,8 @@ const reviewsChunk2: unknown[] = [
         "heading": "Il conto: un piano Plus, il pacchetto VPN e Pass o Unlimited",
         "paragraphs": [
           "Prima del conto, la regola: Proton non permette di avere due piani Plus sullo stesso account. Il centro assistenza di Proton VPN fa l'esempio di VPN Plus con Mail Plus e indica Unlimited a chi vuole le funzioni a pagamento di più servizi. Su un solo account, la scelta è tra un Plus, il pacchetto VPN x Pass Plus della pagina delle offerte e Unlimited.",
-          "I prezzi qui sotto sono quelli delle pagine di Proton, in dollari statunitensi, con il prezzo del Black Friday del primo anno e l'importo del rinnovo accanto. Ogni piano viene addebitato per l'intero periodo, in un'unica soluzione, e lo sconto è calcolato sul prezzo mensile."
+          "I prezzi qui sotto sono quelli delle pagine di Proton, in dollari statunitensi, con il prezzo del Black Friday del primo anno e l'importo del rinnovo accanto. Ogni piano viene addebitato per l'intero periodo, in un'unica soluzione, e lo sconto è calcolato sul prezzo mensile.",
+          "Nella lettura del 29/11/2026, il selettore delle pagine pubbliche di Proton mostrava anche i prezzi in euro con le stesse cifre di listino dei piani pubblici in dollari (ad esempio 77,88 € nel primo anno di Unlimited e 119,88 € al rinnovo annuale); il prezzo da 2 anni di VPN Plus della pagina partner è stato letto solo in dollari e real."
         ],
         "comparisonTable": {
           "caption": "Prezzi del 27/11/2026, di Black Friday, con il rinnovo accanto. Le somme di piani singoli sono un nostro calcolo e richiedono account separati.",
@@ -361599,7 +361874,7 @@ const reviewsChunk2: unknown[] = [
           "Per condividere con un'altra persona, Duo costa meno a persona di Unlimited al rinnovo.",
           "Duo e Family compaiono nella pagina dei piani per le famiglie. Duo è per fino a 2 utenti, ha 2 TB e costa $14.99 al mese, ovvero $179.88 addebitati ogni 12 mesi. Family è per fino a 6 persone che vivono insieme, ha 3 TB e costa $23.99 al mese, ovvero $287.88 ogni 12 mesi.",
           "Unlimited è un account individuale per 1 utente. Duo ha senso per condividere il pacchetto con un'altra persona: a persona costa $89.94 all'anno, sotto i $119.88 di Unlimited al rinnovo e sopra i $77.88 del primo anno (calcolo nostro). Non abbiamo confrontato ciò che ogni servizio offre in Duo e Family rispetto a Unlimited, solo prezzo e spazio; controlla la pagina prima di cambiare.",
-          "Proton non vende un piano a vita di Unlimited. In un testo del suo blog sull'account a vita, l'azienda dice che l'account non è disponibile all'acquisto e esce solo nella lotteria benefica di fine anno. Ciò che si vende è Proton Pass + SimpleLogin Lifetime, a $199, che copre Pass e SimpleLogin, non Unlimited."
+          "Proton non vende un piano a vita di Unlimited. In un testo del suo blog sull'account a vita, l'azienda dice che l'account non è disponibile all'acquisto ed esce solo nella lotteria benefica di fine anno. Nella verifica del 29/11/2026, la pagina di supporto di Proton offriva il pacchetto Proton Pass + SimpleLogin Lifetime con un pagamento unico di $199 (disponibile in dollari, euro o franchi svizzeri per account individuali), che copre solo Pass e SimpleLogin, non Unlimited."
         ]
       },
       {
@@ -361644,7 +361919,7 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "Posso abbonarmi a VPN Plus e Mail Plus sullo stesso account? No. Proton dice che un account non può avere due piani Plus; per avere entrambi a pagamento, la strada è Unlimited, che include la VPN a pagamento con fino a 10 dispositivi.",
           "Esiste un coupon di sconto per Proton Unlimited? Non c'è nessun coupon. Lo sconto compare direttamente nel prezzo del piano, calcolato sul mensile, e l'importo del rinnovo è accanto.",
-          "Esiste un Proton Unlimited a vita? Proton dice di non venderlo. L'account a vita esce solo nella lotteria benefica di fine anno, e il Lifetime in vendita è solo di Pass e SimpleLogin.",
+          "Esiste un Proton Unlimited a vita? Proton dice di non venderlo. L'account a vita esce solo nella lotteria benefica di fine anno; nella pagina di supporto dell'azienda, il pacchetto a vita descritto a $199 copre soltanto Pass e SimpleLogin.",
           "Cosa succede ai miei file se disdico? Secondo le FAQ di Proton, disdire è fare un downgrade nel pannello. Mantieni l'accesso, ma devi cancellare ciò che supera il limite del nuovo piano; con il limite pieno, l'account non riceve email né carica file.",
           "Come funziona il rimborso di 30 giorni? Secondo i termini, vale per l'acquisto iniziale, una volta per utente, e sia la richiesta sia la disdetta devono avvenire entro il termine; la richiesta passa dal modulo di assistenza e vale solo per un abbonamento fatto direttamente con Proton."
         ]
@@ -361666,6 +361941,9 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "black-friday-proton-offerte"
+      },
+      {
+        "slug": "proton-vpn-o-nordvpn-confronto"
       },
       {
         "slug": "proton-vpn-rimborso-come-disdire"
@@ -361706,7 +361984,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Proton Unlimited 가치가 있을까요? 포함 내용, Plus 두 개를 한 계정에 못 묶는 이유, 갱신 가격을 정리했습니다.",
     "publishedAt": "2026년 11월 27일",
     "publishedAtISO": "2026-11-27",
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -361788,6 +362066,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
+          "Proton 요금제 비교표에서 AI 비서 Lumo Plus는 별도 판매 상품이며, Proton Unlimited와 Duo에는 제한된 무료 이용만 포함됩니다.",
           "저희 사용 경험은 크지 않습니다. Proton Mail을 무료 플랜으로 거의 10년째 쓰고 있습니다."
         ]
       },
@@ -361911,7 +362190,7 @@ const reviewsChunk2: unknown[] = [
           "한 사람과 더 나눠 쓴다면 갱신 시 1인당 비용은 Duo가 Unlimited보다 쌉니다.",
           "Duo와 Family는 가족용 플랜 페이지에 있습니다. Duo는 최대 2명, 2TB이며 월 $14.99, 12개월마다 $179.88이 결제됩니다. Family는 함께 사는 최대 6명, 3TB이며 월 $23.99, 12개월마다 $287.88입니다.",
           "Unlimited는 사용자 1명의 개인 계정입니다. Duo는 한 사람과 패키지를 나눌 때 의미가 있습니다. 1인당 연 $89.94로, 갱신 때 Unlimited의 $119.88보다 낮고 첫해 $77.88보다는 높습니다(저희 계산). Duo와 Family에서 각 서비스가 무엇을 제공하는지는 Unlimited와 비교하지 않았고 가격과 공간만 보았습니다. 바꾸기 전에 페이지에서 확인하세요.",
-          "Proton은 Unlimited 평생 플랜을 팔지 않습니다. 평생 계정을 다룬 블로그 글에서 회사는 이 계정을 구매할 수 없고 연말 자선 추첨으로만 나온다고 밝힙니다. 판매 중인 것은 Pass와 SimpleLogin만 포함하는 Proton Pass + SimpleLogin Lifetime($199)이며 Unlimited가 아닙니다."
+          "Proton은 Unlimited 평생 플랜을 팔지 않습니다. 평생 계정을 다룬 블로그 글에서 회사는 이 계정을 구매할 수 없고 연말 자선 추첨으로만 나온다고 밝힙니다. 2026년 11월 29일 확인 기준으로는 Proton 고객지원 페이지에서 개인 계정용 Proton Pass + SimpleLogin Lifetime을 일시불 $199(달러·유로·스위스프랑 결제 지원)에 안내하고 있었으며, Pass와 SimpleLogin만 포함하고 Unlimited는 해당하지 않습니다."
         ]
       },
       {
@@ -361956,7 +362235,7 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "VPN Plus와 Mail Plus를 한 계정에서 구독할 수 있나요? 아니요. Proton은 한 계정에 Plus 플랜 두 개를 둘 수 없다고 합니다. 둘 다 유료로 쓰려면 최대 10대 기기의 유료 VPN을 포함한 Unlimited가 길입니다.",
           "Proton Unlimited 할인 쿠폰이 있나요? 쿠폰은 없습니다. 할인은 월 가격 기준으로 계산되어 플랜 가격에 바로 반영되고, 갱신 금액이 옆에 함께 표시됩니다.",
-          "Proton Unlimited 평생 플랜이 있나요? Proton은 팔지 않는다고 합니다. 평생 계정은 연말 자선 추첨으로만 나오고, 판매 중인 Lifetime은 Pass와 SimpleLogin 전용입니다.",
+          "Proton Unlimited 평생 플랜이 있나요? Proton은 팔지 않는다고 합니다. 평생 계정은 연말 자선 추첨으로만 나오고, 고객지원 페이지에서 안내하는 $199 Lifetime은 Pass와 SimpleLogin 전용입니다.",
           "해지하면 파일은 어떻게 되나요? Proton FAQ에 따르면 해지는 대시보드에서 다운그레이드하는 것입니다. 접속은 유지되지만 새 플랜 한도를 넘는 것은 삭제해야 하며, 한도가 가득 차면 계정은 이메일을 받지도 파일을 올리지도 못합니다.",
           "30일 환불은 어떻게 되나요? 약관상 최초 구매에 한해 사용자당 한 번이고, 요청과 해지 모두 기간 안에 해야 합니다. 요청은 지원 양식으로 하며 Proton과 직접 한 구독에만 해당합니다."
         ]
@@ -361978,6 +362257,9 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "proton-black-friday-ko"
+      },
+      {
+        "slug": "proton-vpn-vs-nordvpn-ko"
       },
       {
         "slug": "proton-vpn-refund-ko"
@@ -362018,7 +362300,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Proton Unlimitedは価値がある？含まれるもの、Plusを2つ1アカウントにできない理由、更新時の料金を解説します。",
     "publishedAt": "2026年11月27日",
     "publishedAtISO": "2026-11-27",
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -362100,6 +362382,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
+          "Protonのプラン比較では、AIアシスタントのLumo Plusは別売りで、Proton UnlimitedとDuoに含まれるのは制限付きの無料アクセスのみです。",
           "私たち自身の利用規模は小さく、Proton Mailを無料プランで10年近く使っています。"
         ]
       },
@@ -362223,7 +362506,7 @@ const reviewsChunk2: unknown[] = [
           "もう1人と分け合うなら、更新時の1人あたりはDuoのほうがUnlimitedより安くなります。",
           "DuoとFamilyは家族向けのプランのページにあります。Duoは最大2ユーザー、2TBで、月$14.99、12か月ごとに$179.88を請求されます。Familyは同居する最大6人、3TBで、月$23.99、12か月ごとに$287.88です。",
           "Unlimitedは1ユーザーの個人アカウントです。Duoはもう1人とパッケージを分け合う場合に意味があります。1人あたり年$89.94で、更新時のUnlimitedの$119.88より低く、1年目の$77.88より高くなります（当サイトの計算）。DuoとFamilyで各サービスが何を提供するかはUnlimitedと比較しておらず、価格と容量だけを見ています。切り替える前にページで確認してください。",
-          "ProtonはUnlimitedの永久プランを販売していません。永久アカウントについてのブログ記事で、同社はこのアカウントは購入できず、年末のチャリティー抽選でのみ出ると述べています。販売されているのはProton Pass + SimpleLogin Lifetime（$199）で、PassとSimpleLoginが対象であり、Unlimitedではありません。"
+          "ProtonはUnlimitedの永久プランを販売していません。永久アカウントについてのブログ記事で、同社はこのアカウントは購入できず、年末のチャリティー抽選でのみ出ると述べています。2026年11月29日に確認した時点では、ProtonのサポートページでProton Pass + SimpleLogin Lifetimeが買い切り$199（個人アカウント向け、米ドル・ユーロ・スイスフランに対応）として案内されており、対象はPassとSimpleLoginのみで、Unlimitedではありません。"
         ]
       },
       {
@@ -362268,7 +362551,7 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "VPN PlusとMail Plusを同じアカウントで契約できますか？ できません。Protonは、1つのアカウントにPlusプランを2つ持てないとしています。両方を有料で使うには、最大10台のデバイスで使える有料VPNを含むUnlimitedが道です。",
           "Proton Unlimitedに割引クーポンはありますか？ クーポンはありません。割引は月額価格を基準に計算され、プランの価格にそのまま表示され、隣に更新時の金額も載っています。",
-          "Proton Unlimitedの永久プランはありますか？ Protonは販売していないとしています。永久アカウントは年末のチャリティー抽選でのみ出ており、販売中のLifetimeはPassとSimpleLogin専用です。",
+          "Proton Unlimitedの永久プランはありますか？ Protonは販売していないとしています。永久アカウントは年末のチャリティー抽選でのみ出ており、同社のサポートページで案内されている$199のLifetimeはPassとSimpleLogin専用です。",
           "解約するとファイルはどうなりますか？ ProtonのFAQによると、解約はダッシュボードでのダウングレードです。アクセスは保たれますが、新しいプランの上限を超えた分は削除が必要で、上限がいっぱいだとアカウントはメールを受信できず、ファイルもアップロードできません。",
           "30日間の返金はどう機能しますか？ 規約では、最初の購入が対象で1ユーザーにつき1回、申請と解約の両方が期間内に必要です。申請はサポートのフォームから行い、Protonと直接契約した購読にのみ有効です。"
         ]
@@ -362290,6 +362573,9 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "proton-black-friday-ja"
+      },
+      {
+        "slug": "proton-vpn-vs-nordvpn-ja"
       },
       {
         "slug": "proton-vpn-refund-ja"
@@ -362330,7 +362616,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Proton Unlimited 值得買嗎？包含內容、為何 Proton 不讓兩個 Plus 方案放在同一帳號，以及續訂價格。",
     "publishedAt": "2026年11月27日",
     "publishedAtISO": "2026-11-27",
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -362412,6 +362698,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
+          "在 Proton 的方案對比表中，AI 助手 Lumo Plus 單獨銷售；Proton Unlimited 與 Duo 僅包含受限的免費額度。",
           "我們自己的使用量不大：Proton Mail 用免費方案，已經將近十年。"
         ]
       },
@@ -362535,7 +362822,7 @@ const reviewsChunk2: unknown[] = [
           "想與另一個人分攤，續訂時 Duo 的每人費用比 Unlimited 低。",
           "Duo 和 Family 在家庭方案頁面。Duo 最多 2 位使用者，2 TB，每月 14.99 美元，每 12 個月收 179.88 美元。Family 最多 6 位同住的人，3 TB，每月 23.99 美元，每 12 個月 287.88 美元。",
           "Unlimited 是 1 位使用者的個人帳號。Duo 適合與另一個人分攤方案：每人每年 89.94 美元，低於 Unlimited 續訂時的 119.88 美元，高於第一年的 77.88 美元（我們的計算）。我們沒有比較 Duo 和 Family 各項服務與 Unlimited 的差異，只比了價格和空間；切換前請先在頁面上確認。",
-          "Proton 不賣 Unlimited 的終身方案。在一篇談終身帳號的部落格文章中，該公司表示這種帳號不開放購買，只在年底慈善抽獎中送出。在售的是 Proton Pass + SimpleLogin Lifetime（199 美元），涵蓋 Pass 和 SimpleLogin，不是 Unlimited。"
+          "Proton 不賣 Unlimited 的終身方案。在一篇談終身帳號的部落格文章中，該公司表示這種帳號不開放購買，只在年底慈善抽獎中送出。依 2026 年 11 月 29 日查閱的 Proton 支援頁面，當時提供的是面向個人帳戶的 Proton Pass + SimpleLogin Lifetime，一次性付款 199 美元（支援美元、歐元或瑞士法郎），僅涵蓋 Pass 與 SimpleLogin，不包括 Unlimited。"
         ]
       },
       {
@@ -362580,7 +362867,7 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "可以在同一帳號訂閱 VPN Plus 和 Mail Plus 嗎？不行。Proton 表示一個帳號不能有兩個 Plus 方案；想兩者都付費，做法是 Unlimited，它包含最多 10 台裝置的付費 VPN。",
           "Proton Unlimited 有折扣優惠碼嗎？沒有優惠碼。折扣直接顯示在方案價格上，以月費為基準計算，續訂金額就在旁邊。",
-          "Proton Unlimited 有終身方案嗎？Proton 表示不販售。終身帳號只在年底慈善抽獎中送出，在售的 Lifetime 僅限 Pass 和 SimpleLogin。",
+          "Proton Unlimited 有終身方案嗎？Proton 表示不販售。終身帳號只在年底慈善抽獎中送出；該公司支援頁面介紹的 199 美元 Lifetime 僅限 Pass 與 SimpleLogin。",
           "取消後我的檔案會怎樣？依 Proton 的常見問題，取消就是在控制台降級。你仍可存取，但超出新方案上限的內容必須刪除；額度滿了，帳號就收不到郵件，也無法上傳檔案。",
           "30 天退款如何運作？依條款，僅適用於首次購買、每位使用者一次，申請與取消都必須在期限內；申請透過支援表單，且只適用於直接向 Proton 訂閱的方案。"
         ]
@@ -362602,6 +362889,9 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "proton-black-friday-zh-hant"
+      },
+      {
+        "slug": "proton-vpn-vs-nordvpn-zh-hant"
       },
       {
         "slug": "proton-vpn-refund-zh-hant"
@@ -362642,7 +362932,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Proton Unlimited 值得买吗？包含内容、为何 Proton 不让两个 Plus 套餐放在同一账号，以及续订价格。",
     "publishedAt": "2026年11月27日",
     "publishedAtISO": "2026-11-27",
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -362724,6 +363014,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
+          "在 Proton 的套餐对比表中，AI 助手 Lumo Plus 单独销售；Proton Unlimited 和 Duo 仅包含受限的免费额度。",
           "我们自己的使用量不大：Proton Mail 用免费套餐，已经将近十年。"
         ]
       },
@@ -362847,7 +363138,7 @@ const reviewsChunk2: unknown[] = [
           "想与另一个人分摊，续订时 Duo 的每人费用比 Unlimited 低。",
           "Duo 和 Family 在家庭套餐页面。Duo 最多 2 位用户，2 TB，每月 14.99 美元，每 12 个月收 179.88 美元。Family 最多 6 位同住的人，3 TB，每月 23.99 美元，每 12 个月 287.88 美元。",
           "Unlimited 是 1 位用户的个人账号。Duo 适合与另一个人分摊套餐：每人每年 89.94 美元，低于 Unlimited 续订时的 119.88 美元，高于第一年的 77.88 美元（我们的计算）。我们没有比较 Duo 和 Family 各项服务与 Unlimited 的差异，只比了价格和空间；切换前请先在页面上确认。",
-          "Proton 不卖 Unlimited 的终身套餐。在一篇谈终身账号的博客文章中，该公司表示这种账号不开放购买，只在年底慈善抽奖中送出。在售的是 Proton Pass + SimpleLogin Lifetime（199 美元），涵盖 Pass 和 SimpleLogin，不是 Unlimited。"
+          "Proton 不卖 Unlimited 的终身套餐。在一篇谈终身账号的博客文章中，该公司表示这种账号不开放购买，只在年底慈善抽奖中送出。按 2026 年 11 月 29 日查阅的 Proton 支持页面，当时提供的是面向个人账户的 Proton Pass + SimpleLogin Lifetime，一次性付款 199 美元（支持美元、欧元或瑞士法郎），仅涵盖 Pass 和 SimpleLogin，不包括 Unlimited。"
         ]
       },
       {
@@ -362892,7 +363183,7 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "可以在同一账号订阅 VPN Plus 和 Mail Plus 吗？不行。Proton 表示一个账号不能有两个 Plus 套餐；想两者都付费，做法是 Unlimited，它包含最多 10 台设备的付费 VPN。",
           "Proton Unlimited 有折扣优惠码吗？没有优惠码。折扣直接显示在套餐价格上，以月费为基准计算，续订金额就在旁边。",
-          "Proton Unlimited 有终身套餐吗？Proton 表示不销售。终身账号只在年底慈善抽奖中送出，在售的 Lifetime 仅限 Pass 和 SimpleLogin。",
+          "Proton Unlimited 有终身套餐吗？Proton 表示不销售。终身账号只在年底慈善抽奖中送出；该公司支持页面介绍的 199 美元 Lifetime 仅限 Pass 和 SimpleLogin。",
           "取消后我的文件会怎样？据 Proton 的常见问题，取消就是在控制台降级。你仍可访问，但超出新套餐上限的内容必须删除；额度满了，账号就收不到邮件，也无法上传文件。",
           "30 天退款如何运作？依条款，仅适用于首次购买、每位用户一次，申请与取消都必须在期限内；申请通过支持表单，且只适用于直接向 Proton 订阅的套餐。"
         ]
@@ -362914,6 +363205,9 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "proton-black-friday-zh-hans"
+      },
+      {
+        "slug": "proton-vpn-vs-nordvpn-zh-hans"
       },
       {
         "slug": "proton-vpn-refund-zh-hans"
@@ -362954,7 +363248,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "هل يستحق Proton Unlimited؟ ما يتضمنه، ولماذا لا تجمع Proton خطتي Plus في حساب واحد، وكم تكلّف الحزمة عند التجديد.",
     "publishedAt": "27 نوفمبر 2026",
     "publishedAtISO": "2026-11-27",
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -363036,6 +363330,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
+          "في مقارنة خطط Proton، يُباع مساعد الذكاء الاصطناعي Lumo Plus بشكل منفصل؛ ولا تتضمن خطتا Proton Unlimited وDuo سوى الوصول المجاني المحدود.",
           "استخدامنا الشخصي مرجع صغير: نستخدم Proton Mail، في الخطة المجانية، منذ نحو عشر سنوات."
         ]
       },
@@ -363159,7 +363454,7 @@ const reviewsChunk2: unknown[] = [
           "للمشاركة مع شخص إضافي، تكلّف Duo للفرد أقل من Unlimited عند التجديد.",
           "تظهر Duo وFamily في صفحة الخطط العائلية. تخدم Duo حتى مستخدمين اثنين، وفيها 2 تيرابايت وتكلّف $14.99 في الشهر أو $179.88 تُحاسَب كل 12 شهرًا. وتخدم Family حتى 6 أشخاص يعيشون معًا، وفيها 3 تيرابايت وتكلّف $23.99 في الشهر أو $287.88 كل 12 شهرًا.",
           "Unlimited حساب فردي لمستخدم واحد. وتناسب Duo مشاركة الحزمة مع شخص إضافي: للفرد تبلغ $89.94 في السنة، أقل من $119.88 لـ Unlimited عند التجديد وأعلى من $77.88 في السنة الأولى (حساب منا). لم نقارن ما تقدّمه كل خدمة في Duo وFamily بما في Unlimited، بل السعر والمساحة فقط؛ تحقق من الصفحة قبل التبديل.",
-          "لا تبيع Proton خطة Unlimited مدى الحياة. وفي مقال على مدونتها عن الحساب مدى الحياة، تقول الشركة إن الحساب غير متاح للشراء ولا يخرج إلا في سحب خيري نهاية العام. أما المعروض للبيع فهو Proton Pass + SimpleLogin Lifetime بسعر $199، ويغطي Pass وSimpleLogin، لا Unlimited."
+          "لا تبيع Proton خطة Unlimited مدى الحياة. وفي مقال على مدونتها عن الحساب مدى الحياة، تقول الشركة إن الحساب غير متاح للشراء ولا يخرج إلا في سحب خيري نهاية العام. وفي القراءة المؤرخة في 29/11/2026، كانت صفحة دعم Proton تعرض باقة Proton Pass + SimpleLogin Lifetime بدفعة واحدة قدرها $199 (متاحة بالدولار أو اليورو أو الفرنك السويسري للحسابات الفردية)، وهي تغطي Pass وSimpleLogin فقط، لا Unlimited."
         ]
       },
       {
@@ -363204,7 +363499,7 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "هل يمكن الاشتراك في VPN Plus وMail Plus في الحساب نفسه؟ لا. تقول Proton إن الحساب لا يمكن أن يحوي خطتي Plus؛ ولامتلاك الاثنتين مدفوعتين فالطريق هو Unlimited، الذي يشمل الـ VPN المدفوعة بما يصل إلى 10 أجهزة.",
           "هل يوجد كوبون خصم لـ Proton Unlimited؟ لا يوجد كوبون. يظهر الخصم مباشرة في سعر الخطة، محسوبًا على السعر الشهري، ومبلغ التجديد بجانبه.",
-          "هل يوجد Proton Unlimited مدى الحياة؟ تقول Proton إنها لا تبيعه. والحساب مدى الحياة لا يخرج إلا في السحب الخيري نهاية العام، وخطة Lifetime المعروضة للبيع تخص Pass وSimpleLogin فقط.",
+          "هل يوجد Proton Unlimited مدى الحياة؟ تقول Proton إنها لا تبيعه. والحساب مدى الحياة لا يخرج إلا في السحب الخيري نهاية العام؛ وفي صفحة دعم الشركة تقتصر باقة Lifetime الموصوفة بسعر $199 على Pass وSimpleLogin فقط.",
           "ماذا يحدث لملفاتي إذا ألغيت؟ بحسب الأسئلة الشائعة لدى Proton، الإلغاء هو تخفيض للخطة من لوحة التحكم. تحتفظ بالوصول، لكن عليك حذف ما يتجاوز حد الخطة الجديدة؛ ومع امتلاء الحد لا يستقبل الحساب بريدًا ولا يرفع ملفات.",
           "كيف يعمل الاسترداد خلال 30 يومًا؟ بحسب الشروط، يسري على الشراء الأول، مرة لكل مستخدم، ويجب أن يتم الطلب والإلغاء كلاهما داخل المدة؛ ويُقدَّم الطلب عبر نموذج الدعم ولا يسري إلا على اشتراك تم مباشرة مع Proton."
         ]
@@ -363226,6 +363521,9 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "proton-black-friday-ar"
+      },
+      {
+        "slug": "proton-vpn-vs-nordvpn-ar"
       },
       {
         "slug": "proton-vpn-refund-ar"
@@ -363488,13 +363786,16 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Feito com as páginas de planos e de ajuda das duas empresas, sem teste de velocidade. O link da Proton é de afiliado e pode gerar comissão.",
     "relatedArticles": [
       {
+        "slug": "proton-vpn-ou-mullvad"
+      },
+      {
         "slug": "proton-vpn-vale-a-pena"
       },
       {
-        "slug": "proton-vpn-e-confiavel"
+        "slug": "proton-unlimited-vale-a-pena"
       },
       {
-        "slug": "proton-vpn-reembolso-como-cancelar"
+        "slug": "proton-vpn-e-confiavel"
       },
       {
         "slug": "black-friday-proton"
@@ -363748,13 +364049,16 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Made from both companies’ plan and help pages, with no speed test. Proton’s link is an affiliate link and may earn a commission.",
     "relatedArticles": [
       {
+        "slug": "proton-vpn-or-mullvad"
+      },
+      {
         "slug": "is-proton-vpn-worth-it"
       },
       {
-        "slug": "is-proton-vpn-safe"
+        "slug": "is-proton-unlimited-worth-it"
       },
       {
-        "slug": "proton-vpn-refund-how-to-cancel"
+        "slug": "is-proton-vpn-safe"
       },
       {
         "slug": "proton-black-friday"
@@ -363792,7 +364096,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "¿Proton VPN o NordVPN? Compara plan gratuito, total por adelantado, renovación anual, jurisdicción y reembolso de 30 días antes de suscribirte.",
     "publishedAt": "27 de noviembre de 2026",
     "publishedAtISO": "2026-11-27",
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -363871,7 +364175,8 @@ const reviewsChunk2: unknown[] = [
         "postParagraphs": [
           "En el plan de 2 años, Basic de NordVPN cobra $20.97 más que Proton con nuestro enlace, pero cubre 3 meses más. Esos meses extra son una ventaja real y entran en la columna del valor por mes. Aun así, con nuestro enlace, VPN Plus sale más barato por mes ($2.49 frente a $2.99). El plan de 1 año de NordVPN anuncia $4.99 al mes con 3 meses extra, pero no pudimos confirmar su total, así que no está en la tabla.",
           "La renovación pesa más. Después del primer período, Proton anuncia $83.88 por 12 meses, el equivalente a $6.99 al mes, y NordVPN, $139.08 por 12 meses, u $11.59 al mes. Son $55.20 de diferencia al año, con los valores anunciados. El precio puede cambiar hasta entonces, y las dos páginas ya anuncian el valor de renovación.",
-          "Los $59.76 de la tabla vienen de la página de socios de Proton, la que abre nuestro botón: son $24.00 menos que los $83.76 del mismo plan de 2 años en su página pública, con la misma renovación anunciada de $83.88 al año. Con los precios de la página pública, el plan de 2 años de NordVPN saldría más barato ($80.73), y el de 1 año de Proton ($35.88) seguiría siendo el total más bajo de la tabla. Más sobre las ofertas de la campaña en [Black Friday de Proton](/es/reviews/black-friday-proton-ofertas)."
+          "Los $59.76 de la tabla vienen de la página de socios de Proton, la que abre nuestro botón: son $24.00 menos que los $83.76 del mismo plan de 2 años en su página pública, con la misma renovación anunciada de $83.88 al año. Con los precios de la página pública, el plan de 2 años de NordVPN saldría más barato ($80.73), y el de 1 año de Proton ($35.88) seguiría siendo el total más bajo de la tabla. Más sobre las ofertas de la campaña en [Black Friday de Proton](/es/reviews/black-friday-proton-ofertas).",
+          "En la lectura del 29/11/2026, el selector de las páginas públicas de Proton también mostraba precios en euros con las mismas cifras de tabla que los planes públicos en dólares (por ejemplo, 35,88 € en el primer año de VPN Plus y 83,88 € en su renovación anual); el precio de 2 años de la página de socios solo se leyó en dólares y reales."
         ],
         "image": {
           "src": "/images/reviews/proton/proton-vpn-ou-nordvpn-precos-usd.webp",
@@ -364008,13 +364313,16 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Hecho con las páginas de planes y de ayuda de las dos empresas, sin prueba de velocidad. El enlace de Proton es de afiliado y puede generar una comisión.",
     "relatedArticles": [
       {
+        "slug": "proton-vpn-o-mullvad"
+      },
+      {
         "slug": "proton-vpn-vale-la-pena"
       },
       {
-        "slug": "proton-vpn-es-confiable"
+        "slug": "proton-unlimited-vale-la-pena"
       },
       {
-        "slug": "proton-vpn-reembolso-cancelar-suscripcion"
+        "slug": "proton-vpn-es-confiable"
       },
       {
         "slug": "black-friday-proton-ofertas"
@@ -364052,7 +364360,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Proton VPN ou NordVPN ? Comparez offre gratuite, total payé d’avance, renouvellement, juridiction et remboursement sous 30 jours avant de vous abonner.",
     "publishedAt": "27 novembre 2026",
     "publishedAtISO": "2026-11-27",
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -364131,7 +364439,8 @@ const reviewsChunk2: unknown[] = [
         "postParagraphs": [
           "Sur la formule 2 ans, Basic de NordVPN coûte 20,97 $ de plus que Proton via notre lien, mais couvre 3 mois de plus. Ces mois offerts sont un vrai avantage et entrent dans la colonne du prix par mois. Malgré cela, via notre lien, VPN Plus revient moins cher par mois (2,49 $ contre 2,99 $). La formule 1 an de NordVPN annonce 4,99 $ par mois avec 3 mois offerts, mais nous n’avons pas pu confirmer son total ; elle ne figure donc pas dans le tableau.",
           "Le renouvellement pèse plus lourd. Après la première période, Proton annonce 83,88 $ pour 12 mois, soit l’équivalent de 6,99 $ par mois, et NordVPN 139,08 $ pour 12 mois, soit 11,59 $ par mois. Cela fait 55,20 $ d’écart par an, aux prix annoncés. Le prix peut changer d’ici là, et les deux pages annoncent déjà le montant du renouvellement.",
-          "Les 59,76 $ du tableau viennent de la page partenaires de Proton, celle qu’ouvre notre bouton : cela fait 24,00 $ de moins que les 83,76 $ de la même formule 2 ans sur sa page publique, avec le même renouvellement annoncé de 83,88 $ par an. Aux prix de la page publique, la formule 2 ans de NordVPN reviendrait moins cher (80,73 $), et la formule 1 an de Proton (35,88 $) resterait le total le plus bas du tableau. Plus d’infos sur les offres de la campagne dans [Black Friday de Proton](/fr/reviews/black-friday-proton-offres)."
+          "Les 59,76 $ du tableau viennent de la page partenaires de Proton, celle qu’ouvre notre bouton : cela fait 24,00 $ de moins que les 83,76 $ de la même formule 2 ans sur sa page publique, avec le même renouvellement annoncé de 83,88 $ par an. Aux prix de la page publique, la formule 2 ans de NordVPN reviendrait moins cher (80,73 $), et la formule 1 an de Proton (35,88 $) resterait le total le plus bas du tableau. Plus d’infos sur les offres de la campagne dans [Black Friday de Proton](/fr/reviews/black-friday-proton-offres).",
+          "Lors de la lecture du 29/11/2026, le sélecteur des pages publiques de Proton affichait aussi les tarifs en euros avec les mêmes montants catalogue que les offres publiques en dollars (par exemple 35,88 € la première année de VPN Plus et 83,88 € au renouvellement annuel) ; le tarif de 2 ans de la page partenaires n'a été lu qu'en dollars et en réaux."
         ],
         "image": {
           "src": "/images/reviews/proton/proton-vpn-ou-nordvpn-precos-usd.webp",
@@ -364268,13 +364577,16 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Rédigé à partir des pages de tarifs et d’aide des deux entreprises, sans test de vitesse. Le lien de Proton est un lien d’affiliation et peut générer une commission.",
     "relatedArticles": [
       {
+        "slug": "proton-vpn-ou-mullvad-fr"
+      },
+      {
         "slug": "proton-vpn-vaut-il-le-coup"
       },
       {
-        "slug": "proton-vpn-est-il-fiable"
+        "slug": "proton-unlimited-vaut-il-le-coup"
       },
       {
-        "slug": "proton-vpn-remboursement-resilier"
+        "slug": "proton-vpn-est-il-fiable"
       },
       {
         "slug": "black-friday-proton-offres"
@@ -364312,7 +364624,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Proton VPN oder NordVPN? Vergleichen Sie Gratis-Tarif, Gesamtbetrag im Voraus, Verlängerung, Gerichtsstand und 30 Tage Rückerstattung vor dem Abschluss.",
     "publishedAt": "27. November 2026",
     "publishedAtISO": "2026-11-27",
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -364391,7 +364703,8 @@ const reviewsChunk2: unknown[] = [
         "postParagraphs": [
           "Im 2-Jahres-Tarif kostet NordVPNs Basic 20,97 $ mehr als Proton über unseren Link, deckt aber 3 Monate mehr ab. Diese Zusatzmonate sind ein echter Vorteil und fließen in die Spalte pro Monat ein. Trotzdem ist VPN Plus über unseren Link pro Monat günstiger (2,49 $ gegenüber 2,99 $). NordVPNs 1-Jahres-Tarif wirbt mit 4,99 $ im Monat plus 3 Zusatzmonaten, den Gesamtbetrag konnten wir aber nicht bestätigen; deshalb steht er nicht in der Tabelle.",
           "Die Verlängerung wiegt schwerer. Nach der ersten Laufzeit nennt Proton 83,88 $ für 12 Monate, umgerechnet 6,99 $ im Monat, und NordVPN 139,08 $ für 12 Monate, also 11,59 $ im Monat. Das sind 55,20 $ Unterschied pro Jahr, nach den genannten Preisen. Der Preis kann sich bis dahin ändern, und beide Seiten nennen den Verlängerungspreis schon heute.",
-          "Die 59,76 $ der Tabelle stammen von Protons Partnerseite, die unser Button öffnet: Das sind 24,00 $ weniger als die 83,76 $ für denselben 2-Jahres-Tarif auf der öffentlichen Seite, bei gleicher angekündigter Verlängerung von 83,88 $ pro Jahr. Zu den Preisen der öffentlichen Seite wäre NordVPNs 2-Jahres-Tarif günstiger (80,73 $), und Protons 1-Jahres-Tarif (35,88 $) bliebe der niedrigste Gesamtbetrag der Tabelle. Mehr zu den Aktionsangeboten in [Proton Black Friday](/de/reviews/proton-black-friday-angebote)."
+          "Die 59,76 $ der Tabelle stammen von Protons Partnerseite, die unser Button öffnet: Das sind 24,00 $ weniger als die 83,76 $ für denselben 2-Jahres-Tarif auf der öffentlichen Seite, bei gleicher angekündigter Verlängerung von 83,88 $ pro Jahr. Zu den Preisen der öffentlichen Seite wäre NordVPNs 2-Jahres-Tarif günstiger (80,73 $), und Protons 1-Jahres-Tarif (35,88 $) bliebe der niedrigste Gesamtbetrag der Tabelle. Mehr zu den Aktionsangeboten in [Proton Black Friday](/de/reviews/proton-black-friday-angebote).",
+          "Bei der Abfrage am 29.11.2026 zeigte die Währungsauswahl auf Protons öffentlichen Seiten die öffentlichen Tarife auch in Euro und Schweizer Franken mit denselben Listenbeträgen wie in US-Dollar (etwa 35,88 € bzw. CHF 35.88 im ersten Jahr von VPN Plus und 83,88 € bzw. CHF 83.88 bei der jährlichen Verlängerung); der 2-Jahres-Preis der Partnerseite wurde nur in US-Dollar und Real gelesen."
         ],
         "image": {
           "src": "/images/reviews/proton/proton-vpn-ou-nordvpn-precos-usd.webp",
@@ -364528,13 +364841,16 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Verfasst auf Grundlage der Tarif- und Hilfeseiten beider Firmen, ohne Geschwindigkeitstest. Protons Link ist ein Affiliate-Link und kann uns eine Provision einbringen.",
     "relatedArticles": [
       {
+        "slug": "proton-vpn-oder-mullvad"
+      },
+      {
         "slug": "lohnt-sich-proton-vpn"
       },
       {
-        "slug": "ist-proton-vpn-serioes"
+        "slug": "lohnt-sich-proton-unlimited"
       },
       {
-        "slug": "proton-vpn-kuendigen-rueckerstattung"
+        "slug": "ist-proton-vpn-serioes"
       },
       {
         "slug": "proton-black-friday-angebote"
@@ -364572,7 +364888,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Proton VPN o NordVPN? Confronta piano gratuito, totale anticipato, rinnovo annuale, giurisdizione e rimborso di 30 giorni prima di abbonarti.",
     "publishedAt": "27 novembre 2026",
     "publishedAtISO": "2026-11-27",
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -364651,7 +364967,8 @@ const reviewsChunk2: unknown[] = [
         "postParagraphs": [
           "Sul piano da 2 anni, Basic di NordVPN costa $20.97 in più di Proton con il nostro link, ma copre 3 mesi in più. Quei mesi extra sono un vantaggio reale ed entrano nella colonna del valore al mese. Comunque, con il nostro link, VPN Plus costa meno al mese ($2.49 contro $2.99). Il piano da 1 anno di NordVPN indica $4.99 al mese con 3 mesi extra, ma non siamo riusciti a confermarne il totale, quindi non è nella tabella.",
           "Il rinnovo pesa di più. Dopo il primo periodo, Proton indica $83.88 per 12 mesi, pari a $6.99 al mese, e NordVPN $139.08 per 12 mesi, cioè $11.59 al mese. Sono $55.20 di differenza all’anno, ai prezzi indicati. Il prezzo può cambiare nel frattempo, e le due pagine già indicano il valore del rinnovo.",
-          "I $59.76 della tabella vengono dalla pagina dei partner di Proton, quella che apre il nostro pulsante: sono $24.00 in meno dei $83.76 dello stesso piano da 2 anni sulla pagina pubblica, con lo stesso rinnovo annunciato di $83.88 all'anno. Con i prezzi della pagina pubblica, il piano da 2 anni di NordVPN costerebbe meno ($80.73), e quello da 1 anno di Proton ($35.88) resterebbe il totale più basso della tabella. Altro sulle offerte della campagna in [Black Friday di Proton](/it/reviews/black-friday-proton-offerte)."
+          "I $59.76 della tabella vengono dalla pagina dei partner di Proton, quella che apre il nostro pulsante: sono $24.00 in meno dei $83.76 dello stesso piano da 2 anni sulla pagina pubblica, con lo stesso rinnovo annunciato di $83.88 all'anno. Con i prezzi della pagina pubblica, il piano da 2 anni di NordVPN costerebbe meno ($80.73), e quello da 1 anno di Proton ($35.88) resterebbe il totale più basso della tabella. Altro sulle offerte della campagna in [Black Friday di Proton](/it/reviews/black-friday-proton-offerte).",
+          "Nella lettura del 29/11/2026, il selettore delle pagine pubbliche di Proton mostrava anche i prezzi in euro con le stesse cifre di listino dei piani pubblici in dollari (ad esempio 35,88 € nel primo anno di VPN Plus e 83,88 € al rinnovo annuale); il prezzo da 2 anni della pagina partner è stato letto solo in dollari e real."
         ],
         "image": {
           "src": "/images/reviews/proton/proton-vpn-ou-nordvpn-precos-usd.webp",
@@ -364788,13 +365105,16 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Realizzato con le pagine dei piani e di assistenza delle due aziende, senza test di velocità. Il link di Proton è di affiliazione e può generare una commissione.",
     "relatedArticles": [
       {
+        "slug": "proton-vpn-o-mullvad-it"
+      },
+      {
         "slug": "proton-vpn-conviene"
       },
       {
-        "slug": "proton-vpn-e-affidabile"
+        "slug": "proton-unlimited-conviene"
       },
       {
-        "slug": "proton-vpn-rimborso-come-disdire"
+        "slug": "proton-vpn-e-affidabile"
       },
       {
         "slug": "black-friday-proton-offerte"
@@ -365048,13 +365368,16 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "두 회사의 플랜 및 도움말 페이지를 바탕으로 작성했으며 속도 테스트는 하지 않았습니다. Proton 링크는 제휴 링크이며 수수료를 받을 수 있습니다.",
     "relatedArticles": [
       {
+        "slug": "proton-vpn-or-mullvad-ko"
+      },
+      {
         "slug": "proton-vpn-worth-it-ko"
       },
       {
-        "slug": "proton-vpn-trust-ko"
+        "slug": "proton-unlimited-worth-it-ko"
       },
       {
-        "slug": "proton-vpn-refund-ko"
+        "slug": "proton-vpn-trust-ko"
       },
       {
         "slug": "proton-black-friday-ko"
@@ -365308,13 +365631,16 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "両社のプランページとヘルプページをもとに作成しました。速度テストは行っていません。Protonのリンクはアフィリエイトリンクで、紹介料を受け取る場合があります。",
     "relatedArticles": [
       {
+        "slug": "proton-vpn-or-mullvad-ja"
+      },
+      {
         "slug": "proton-vpn-worth-it-ja"
       },
       {
-        "slug": "proton-vpn-trust-ja"
+        "slug": "proton-unlimited-worth-it-ja"
       },
       {
-        "slug": "proton-vpn-refund-ja"
+        "slug": "proton-vpn-trust-ja"
       },
       {
         "slug": "proton-black-friday-ja"
@@ -365568,13 +365894,16 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "依兩家公司的方案與說明頁面撰寫，沒有做速度測試。Proton 的連結是聯盟連結，可能為我們帶來佣金。",
     "relatedArticles": [
       {
+        "slug": "proton-vpn-or-mullvad-zh-hant"
+      },
+      {
         "slug": "proton-vpn-worth-it-zh-hant"
       },
       {
-        "slug": "proton-vpn-trust-zh-hant"
+        "slug": "proton-unlimited-worth-it-zh-hant"
       },
       {
-        "slug": "proton-vpn-refund-zh-hant"
+        "slug": "proton-vpn-trust-zh-hant"
       },
       {
         "slug": "proton-black-friday-zh-hant"
@@ -365828,13 +366157,16 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "依据两家公司的套餐和帮助页面撰写，没有做速度测试。Proton 的链接是联盟链接，可能为我们带来佣金。",
     "relatedArticles": [
       {
+        "slug": "proton-vpn-or-mullvad-zh-hans"
+      },
+      {
         "slug": "proton-vpn-worth-it-zh-hans"
       },
       {
-        "slug": "proton-vpn-trust-zh-hans"
+        "slug": "proton-unlimited-worth-it-zh-hans"
       },
       {
-        "slug": "proton-vpn-refund-zh-hans"
+        "slug": "proton-vpn-trust-zh-hans"
       },
       {
         "slug": "proton-black-friday-zh-hans"
@@ -366088,13 +366420,16 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "أُعد المقال من صفحات الخطط والمساعدة لدى الشركتين، دون اختبار سرعة. رابط Proton رابط تسويق بالعمولة وقد نحصل منه على عمولة.",
     "relatedArticles": [
       {
+        "slug": "proton-vpn-or-mullvad-ar"
+      },
+      {
         "slug": "proton-vpn-worth-it-ar"
       },
       {
-        "slug": "proton-vpn-trust-ar"
+        "slug": "proton-unlimited-worth-it-ar"
       },
       {
-        "slug": "proton-vpn-refund-ar"
+        "slug": "proton-vpn-trust-ar"
       },
       {
         "slug": "proton-black-friday-ar"
@@ -366132,7 +366467,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Proton VPN ou Mullvad? Compare a tarifa fixa de 5 € com os planos da Proton, aparelhos, port forwarding, plano grátis e reembolso.",
     "publishedAt": "27 de novembro de 2026",
     "publishedAtISO": "2026-11-27",
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/proton/proton-vpn-ou-mullvad-hero-pt.webp",
@@ -366210,7 +366545,7 @@ const reviewsChunk2: unknown[] = [
           "Quem paga em reais vê outra tabela. Estes são os valores das páginas em português da Proton, todos cobrados de uma vez e com a renovação ao lado. O \"por mês\" em destaque na página é só a divisão do total."
         ],
         "comparisonTable": {
-          "caption": "VPN Plus nas páginas em português da Proton, preços de 26/11. Confira a moeda e o total no checkout.",
+          "caption": "VPN Plus nas páginas em português da Proton, preços lidos em 29/11/2026. Confira a moeda e o total no checkout.",
           "headers": [
             "Plano",
             "Cobrado de uma vez",
@@ -366219,7 +366554,7 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "1 mês",
-              "R$ 5,00 no primeiro mês (campanha)",
+              "R$ 34,99",
               "R$ 34,99 todo mês"
             ],
             [
@@ -366240,7 +366575,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Na campanha, o primeiro mês do mensal sai por R$ 5,00 e depois renova por R$ 34,99. Na página pública, o plano de 1 ano sai mais barato por mês (R$ 10,49) que o de 2 anos (R$ 12,29). É a oferta de parceiros que deixa os 2 anos mais baratos (R$ 8,79). A Mullvad não tem tabela em reais, e este artigo não converte euro em real: a cotação do dia e o IOF mudam o valor que chega ao seu cartão."
+          "Em 29/11/2026, em protonvpn.com/pt-br/pricing, o ciclo de 1 mês do VPN Plus saía por R$ 34,99 já na primeira cobrança e renovava pelo mesmo valor; nas páginas de Black Friday da Proton em reais, a oferta de boas-vindas de R$ 5,00 no primeiro mês aparecia no Proton Unlimited, com renovação mensal de R$ 45,49. Na página pública de preços, o plano de 1 ano do VPN Plus sai mais barato por mês (R$ 10,49) que o de 2 anos (R$ 12,29). É a oferta de parceiros que deixa os 2 anos mais baratos (R$ 8,79). A Mullvad não tem tabela em reais, e este artigo não converte euro em real: a cotação do dia e o IOF mudam o valor que chega ao seu cartão."
         ]
       },
       {
@@ -366344,13 +366679,16 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Feito com as páginas de preços e de recursos da Proton e da Mullvad, sem teste de uso das duas VPNs. O link é de afiliado e pode gerar comissão.",
     "relatedArticles": [
       {
+        "slug": "proton-vpn-ou-nordvpn"
+      },
+      {
         "slug": "proton-vpn-vale-a-pena"
       },
       {
-        "slug": "proton-vpn-e-confiavel"
+        "slug": "proton-unlimited-vale-a-pena"
       },
       {
-        "slug": "proton-vpn-reembolso-como-cancelar"
+        "slug": "proton-vpn-e-confiavel"
       },
       {
         "slug": "black-friday-proton"
@@ -366562,13 +366900,16 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Based on Proton's and Mullvad's pricing and feature pages, with no hands-on test of either VPN. The link is an affiliate link and may earn a commission.",
     "relatedArticles": [
       {
+        "slug": "proton-vpn-vs-nordvpn"
+      },
+      {
         "slug": "is-proton-vpn-worth-it"
       },
       {
-        "slug": "is-proton-vpn-safe"
+        "slug": "is-proton-unlimited-worth-it"
       },
       {
-        "slug": "proton-vpn-refund-how-to-cancel"
+        "slug": "is-proton-vpn-safe"
       },
       {
         "slug": "proton-black-friday"
@@ -366606,7 +366947,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "¿Proton VPN o Mullvad? Compara la tarifa fija de 5 € con los planes de Proton, dispositivos, port forwarding, plan gratis y reembolso.",
     "publishedAt": "27 de noviembre de 2026",
     "publishedAtISO": "2026-11-27",
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -366665,7 +367006,8 @@ const reviewsChunk2: unknown[] = [
         "postParagraphs": [
           "Hay dos giros. En el mes suelto, Mullvad cuesta casi la mitad. En el primer ciclo la cuenta se invierte: los 24 meses de Proton salen por menos de la mitad de los 24 meses de Mullvad. En la renovación se invierte otra vez: US$ 83,88 al año en Proton contra US$ 65,64 en Mullvad.",
           "El precio de Proton es de campaña. El descuento se calcula sobre el mensual, y cada renovación sale al precio vigente en esa fecha. Mullvad cobra en euros (5 € al mes, IVA incluido), así que la cifra en dólares es solo la conversión de su página: lo que llega a tu tarjeta depende del tipo de cambio y de las comisiones de tu banco.",
-          "En la página pública de ofertas de Proton, el plan de 1 año sale más barato por mes (US$ 2,99) que el de 2 años (US$ 3,49). Es la oferta de socios la que deja los 2 años más baratos (US$ 2,49 al mes)."
+          "En la página pública de ofertas de Proton, el plan de 1 año sale más barato por mes (US$ 2,99) que el de 2 años (US$ 3,49). Es la oferta de socios la que deja los 2 años más baratos (US$ 2,49 al mes).",
+          "En la lectura del 29/11/2026, el selector de las páginas públicas de Proton también mostraba precios en euros con las mismas cifras de tabla que los planes públicos en dólares (por ejemplo, 35,88 € en el primer año de VPN Plus y 83,88 € en su renovación anual); el precio de 2 años de la página de socios solo se leyó en dólares y reales."
         ],
         "image": "/images/reviews/proton/proton-vpn-ou-mullvad-precos-usd.webp",
         "imageAlt": "Página de precios de Proton en inglés y en dólares, con el plan mensual de VPN Plus: $9.99 al mes, cobrados por el primer mes y renovación a $9.99 cada mes, sin descuento.",
@@ -366780,13 +367122,16 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Hecho con las páginas de precios y de funciones de Proton y Mullvad, sin prueba de uso de las dos VPN. El enlace es de afiliado y puede generar una comisión.",
     "relatedArticles": [
       {
+        "slug": "proton-vpn-o-nordvpn"
+      },
+      {
         "slug": "proton-vpn-vale-la-pena"
       },
       {
-        "slug": "proton-vpn-es-confiable"
+        "slug": "proton-unlimited-vale-la-pena"
       },
       {
-        "slug": "proton-vpn-reembolso-cancelar-suscripcion"
+        "slug": "proton-vpn-es-confiable"
       },
       {
         "slug": "black-friday-proton-ofertas"
@@ -366824,7 +367169,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Proton VPN ou Mullvad ? Comparez le tarif fixe de 5 € aux offres de Proton, appareils, redirection de port, offre gratuite et remboursement.",
     "publishedAt": "27 novembre 2026",
     "publishedAtISO": "2026-11-27",
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -366883,7 +367228,8 @@ const reviewsChunk2: unknown[] = [
         "postParagraphs": [
           "Il y a deux retournements. Sur un mois seul, Mullvad coûte presque deux fois moins. Sur le premier cycle, le calcul s'inverse : les 24 mois de Proton coûtent moins de la moitié des 24 mois de Mullvad. Au renouvellement, il s'inverse de nouveau : 83,88 $US par an chez Proton contre 65,64 $US chez Mullvad.",
           "Le prix de Proton est un prix de campagne. La réduction se calcule sur le mensuel, et chaque renouvellement est facturé au prix en vigueur à la date. Mullvad facture en euros (5 € par mois, TVA incluse) : le chiffre en dollars n'est que la conversion de sa page, et ce qui arrive sur votre carte dépend du taux de change et des frais éventuels de votre banque.",
-          "Sur la page publique des offres de Proton, le plan de 1 an revient moins cher par mois (2,99 $US) que celui de 2 ans (3,49 $US). C'est l'offre des partenaires qui rend les 2 ans les moins chers (2,49 $US par mois)."
+          "Sur la page publique des offres de Proton, le plan de 1 an revient moins cher par mois (2,99 $US) que celui de 2 ans (3,49 $US). C'est l'offre des partenaires qui rend les 2 ans les moins chers (2,49 $US par mois).",
+          "Lors de la lecture du 29/11/2026, le sélecteur des pages publiques de Proton affichait aussi les tarifs en euros avec les mêmes montants catalogue que les offres publiques en dollars (par exemple 35,88 € la première année de VPN Plus et 83,88 € au renouvellement annuel) ; le tarif de 2 ans de la page partenaires n'a été lu qu'en dollars et en réaux."
         ],
         "image": "/images/reviews/proton/proton-vpn-ou-mullvad-precos-usd.webp",
         "imageAlt": "Page des tarifs de Proton en anglais et en dollars, avec le plan mensuel VPN Plus : 9,99 $ par mois, facturés pour le premier mois, puis renouvelés à 9,99 $ chaque mois, sans réduction.",
@@ -366998,13 +367344,16 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Rédigé à partir des pages de tarifs et de fonctions de Proton et de Mullvad, sans test pratique des deux VPN. Le lien est un lien d'affiliation et peut générer une commission.",
     "relatedArticles": [
       {
+        "slug": "proton-vpn-ou-nordvpn-comparatif"
+      },
+      {
         "slug": "proton-vpn-vaut-il-le-coup"
       },
       {
-        "slug": "proton-vpn-est-il-fiable"
+        "slug": "proton-unlimited-vaut-il-le-coup"
       },
       {
-        "slug": "proton-vpn-remboursement-resilier"
+        "slug": "proton-vpn-est-il-fiable"
       },
       {
         "slug": "black-friday-proton-offres"
@@ -367042,7 +367391,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Proton VPN oder Mullvad? Vergleich des festen Preises von 5 € mit Protons Tarifen, Geräten, Port-Weiterleitung, kostenlosem Tarif und Rückerstattung.",
     "publishedAt": "27. November 2026",
     "publishedAtISO": "2026-11-27",
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -367101,7 +367450,8 @@ const reviewsChunk2: unknown[] = [
         "postParagraphs": [
           "Es gibt zwei Wendepunkte. Beim einzelnen Monat kostet Mullvad fast nur die Hälfte. Im ersten Zyklus dreht sich die Rechnung um: Protons 24 Monate kosten weniger als die Hälfte von Mullvads 24 Monaten. Bei der Verlängerung dreht sie sich wieder um: 83,88 $ pro Jahr bei Proton gegenüber 65,64 $ bei Mullvad.",
           "Protons Preis ist ein Aktionspreis. Der Rabatt wird auf den Monatspreis berechnet, und jede Verlängerung kostet den an diesem Tag geltenden Preis. Mullvad rechnet in Euro ab (5 € im Monat, inklusive Mehrwertsteuer); der Dollarbetrag ist also nur die Umrechnung auf seiner Seite: Was auf Ihrer Karte landet, hängt vom Wechselkurs und von möglichen Gebühren Ihrer Bank ab.",
-          "Auf Protons öffentlicher Angebotsseite ist das 1-Jahres-Paket pro Monat günstiger (2,99 $) als das 2-Jahres-Paket (3,49 $). Erst das Partnerangebot macht die 2 Jahre am günstigsten (2,49 $ im Monat)."
+          "Auf Protons öffentlicher Angebotsseite ist das 1-Jahres-Paket pro Monat günstiger (2,99 $) als das 2-Jahres-Paket (3,49 $). Erst das Partnerangebot macht die 2 Jahre am günstigsten (2,49 $ im Monat).",
+          "Bei der Abfrage am 29.11.2026 zeigte die Währungsauswahl auf Protons öffentlichen Seiten die öffentlichen Tarife auch in Euro und Schweizer Franken mit denselben Listenbeträgen wie in US-Dollar (etwa 35,88 € bzw. CHF 35.88 im ersten Jahr von VPN Plus und 83,88 € bzw. CHF 83.88 bei der jährlichen Verlängerung); der 2-Jahres-Preis der Partnerseite wurde nur in US-Dollar und Real gelesen."
         ],
         "image": "/images/reviews/proton/proton-vpn-ou-mullvad-precos-usd.webp",
         "imageAlt": "Protons Preisseite auf Englisch und in Dollar mit dem monatlichen VPN-Plus-Tarif: 9,99 $ pro Monat, für den ersten Monat berechnet, danach Verlängerung zu 9,99 $ jeden Monat, ohne Rabatt.",
@@ -367216,13 +367566,16 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Verfasst auf Grundlage der Preis- und Funktionsseiten von Proton und Mullvad, ohne eigenen Test beider VPNs. Der Link ist ein Affiliate-Link und kann uns eine Provision einbringen.",
     "relatedArticles": [
       {
+        "slug": "proton-vpn-oder-nordvpn"
+      },
+      {
         "slug": "lohnt-sich-proton-vpn"
       },
       {
-        "slug": "ist-proton-vpn-serioes"
+        "slug": "lohnt-sich-proton-unlimited"
       },
       {
-        "slug": "proton-vpn-kuendigen-rueckerstattung"
+        "slug": "ist-proton-vpn-serioes"
       },
       {
         "slug": "proton-black-friday-angebote"
@@ -367260,7 +367613,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Proton VPN o Mullvad? Confronta la tariffa fissa di 5 € con i piani di Proton, dispositivi, port forwarding, piano gratuito e rimborso.",
     "publishedAt": "27 novembre 2026",
     "publishedAtISO": "2026-11-27",
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -367319,7 +367672,8 @@ const reviewsChunk2: unknown[] = [
         "postParagraphs": [
           "Ci sono due ribaltamenti. Sul mese singolo, Mullvad costa quasi la metà. Nel primo ciclo il conto si inverte: i 24 mesi di Proton costano meno della metà dei 24 mesi di Mullvad. Al rinnovo si inverte di nuovo: 83,88 $ all'anno con Proton contro 65,64 $ con Mullvad.",
           "Il prezzo di Proton è di campagna. Lo sconto è calcolato sul mensile e ogni rinnovo costa il prezzo in vigore in quella data. Mullvad addebita in euro (5 € al mese, IVA inclusa), quindi la cifra in dollari è solo la conversione della sua pagina: ciò che arriva sulla tua carta dipende dal cambio e dalle eventuali commissioni della tua banca.",
-          "Sulla pagina pubblica delle offerte di Proton, il piano di 1 anno costa meno al mese (2,99 $) di quello di 2 anni (3,49 $). È l'offerta dei partner a rendere i 2 anni i più economici (2,49 $ al mese)."
+          "Sulla pagina pubblica delle offerte di Proton, il piano di 1 anno costa meno al mese (2,99 $) di quello di 2 anni (3,49 $). È l'offerta dei partner a rendere i 2 anni i più economici (2,49 $ al mese).",
+          "Nella lettura del 29/11/2026, il selettore delle pagine pubbliche di Proton mostrava anche i prezzi in euro con le stesse cifre di listino dei piani pubblici in dollari (ad esempio 35,88 € nel primo anno di VPN Plus e 83,88 € al rinnovo annuale); il prezzo da 2 anni della pagina partner è stato letto solo in dollari e real."
         ],
         "image": "/images/reviews/proton/proton-vpn-ou-mullvad-precos-usd.webp",
         "imageAlt": "Pagina dei prezzi di Proton in inglese e in dollari, con il piano mensile VPN Plus: 9,99 $ al mese, addebitati per il primo mese, poi rinnovo a 9,99 $ ogni mese, senza sconto.",
@@ -367434,13 +367788,16 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Scritto a partire dalle pagine dei prezzi e delle funzioni di Proton e Mullvad, senza prova d'uso delle due VPN. Il link è di affiliazione e può generare una commissione.",
     "relatedArticles": [
       {
+        "slug": "proton-vpn-o-nordvpn-confronto"
+      },
+      {
         "slug": "proton-vpn-conviene"
       },
       {
-        "slug": "proton-vpn-e-affidabile"
+        "slug": "proton-unlimited-conviene"
       },
       {
-        "slug": "proton-vpn-rimborso-come-disdire"
+        "slug": "proton-vpn-e-affidabile"
       },
       {
         "slug": "black-friday-proton-offerte"
@@ -367652,13 +368009,16 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "Proton과 Mullvad의 가격 페이지와 기능 페이지를 바탕으로 작성했으며, 두 VPN을 직접 써 보고 검증한 것은 아닙니다. 이 링크는 제휴 링크이며 수수료를 받을 수 있습니다.",
     "relatedArticles": [
       {
+        "slug": "proton-vpn-vs-nordvpn-ko"
+      },
+      {
         "slug": "proton-vpn-worth-it-ko"
       },
       {
-        "slug": "proton-vpn-trust-ko"
+        "slug": "proton-unlimited-worth-it-ko"
       },
       {
-        "slug": "proton-vpn-refund-ko"
+        "slug": "proton-vpn-trust-ko"
       },
       {
         "slug": "proton-black-friday-ko"
@@ -367870,13 +368230,16 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "ProtonとMullvadの料金ページと機能ページをもとに作成しました。2つのVPNを実際に使った検証はしていません。このリンクはアフィリエイトリンクで、紹介料を受け取る場合があります。",
     "relatedArticles": [
       {
+        "slug": "proton-vpn-vs-nordvpn-ja"
+      },
+      {
         "slug": "proton-vpn-worth-it-ja"
       },
       {
-        "slug": "proton-vpn-trust-ja"
+        "slug": "proton-unlimited-worth-it-ja"
       },
       {
-        "slug": "proton-vpn-refund-ja"
+        "slug": "proton-vpn-trust-ja"
       },
       {
         "slug": "proton-black-friday-ja"
@@ -368088,13 +368451,16 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "依據 Proton 和 Mullvad 的價格頁與功能頁撰寫，沒有實際測試這兩款 VPN。這個連結是聯盟連結，可能為我們帶來佣金。",
     "relatedArticles": [
       {
+        "slug": "proton-vpn-vs-nordvpn-zh-hant"
+      },
+      {
         "slug": "proton-vpn-worth-it-zh-hant"
       },
       {
-        "slug": "proton-vpn-trust-zh-hant"
+        "slug": "proton-unlimited-worth-it-zh-hant"
       },
       {
-        "slug": "proton-vpn-refund-zh-hant"
+        "slug": "proton-vpn-trust-zh-hant"
       },
       {
         "slug": "proton-black-friday-zh-hant"
@@ -368306,13 +368672,16 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "依据 Proton 和 Mullvad 的价格页与功能页撰写，没有实际测试这两款 VPN。这个链接是联盟链接，可能为我们带来佣金。",
     "relatedArticles": [
       {
+        "slug": "proton-vpn-vs-nordvpn-zh-hans"
+      },
+      {
         "slug": "proton-vpn-worth-it-zh-hans"
       },
       {
-        "slug": "proton-vpn-trust-zh-hans"
+        "slug": "proton-unlimited-worth-it-zh-hans"
       },
       {
-        "slug": "proton-vpn-refund-zh-hans"
+        "slug": "proton-vpn-trust-zh-hans"
       },
       {
         "slug": "proton-black-friday-zh-hans"
@@ -368524,13 +368893,16 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "أُعدّ هذا المقال من صفحات الأسعار والميزات لدى Proton وMullvad، دون اختبار عملي للخدمتين. الرابط رابط تسويق بالعمولة وقد نحصل منه على عمولة.",
     "relatedArticles": [
       {
+        "slug": "proton-vpn-vs-nordvpn-ar"
+      },
+      {
         "slug": "proton-vpn-worth-it-ar"
       },
       {
-        "slug": "proton-vpn-trust-ar"
+        "slug": "proton-unlimited-worth-it-ar"
       },
       {
-        "slug": "proton-vpn-refund-ar"
+        "slug": "proton-vpn-trust-ar"
       },
       {
         "slug": "proton-black-friday-ar"

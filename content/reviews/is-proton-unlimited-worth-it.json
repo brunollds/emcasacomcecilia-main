@@ -101,7 +101,7 @@
         ]
       },
       "postParagraphs": [
-        "In Proton's plan comparison read on November 29, 2026, the Lumo Plus AI assistant is sold separately; Proton Unlimited and Duo include only the limited free access.",
+        "In Proton's plan comparison, the Lumo Plus AI assistant is sold separately; Proton Unlimited and Duo include only the limited free access.",
         "Our own usage is small: we have used Proton Mail, on the free plan, for almost ten years."
       ]
     },
@@ -270,7 +270,7 @@
       "bullets": [
         "Can I subscribe to VPN Plus and Mail Plus on the same account? No. Proton says an account cannot hold two Plus plans; to have both paid, the way is Unlimited, which includes the paid VPN with up to 10 devices.",
         "Is there a discount coupon for Proton Unlimited? There is no coupon. The discount appears directly in the plan's price, calculated on the monthly price, with the renewal amount next to it.",
-        "Is there a lifetime Proton Unlimited? Proton says it does not sell one. The lifetime account only comes out in the year-end charity raffle; when checked on November 29, 2026, Proton's support page offered only Proton Pass + SimpleLogin Lifetime at $199.",
+        "Is there a lifetime Proton Unlimited? Proton says it does not sell one. The lifetime account only comes out in the year-end charity raffle; on the company's support page, the $199 lifetime bundle described covers only Pass and SimpleLogin.",
         "What happens to my files if I cancel? According to Proton's FAQ, canceling means downgrading in the dashboard. You keep access, but you have to delete whatever exceeds the new plan's limit; with the limit full, the account cannot receive email or upload files.",
         "How does the 30-day refund work? Under the terms, it applies to the initial purchase, once per user, and both the request and the cancellation must happen within the window; the request goes through the support form and only covers a subscription made directly with Proton."
       ]

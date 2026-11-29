@@ -101,7 +101,7 @@
         ]
       },
       "postParagraphs": [
-        "根據 2026 年 11 月 29 日查閱的 Proton 方案對比表，AI 助手 Lumo Plus 單獨銷售；Proton Unlimited 與 Duo 僅包含受限的免費額度。",
+        "在 Proton 的方案對比表中，AI 助手 Lumo Plus 單獨銷售；Proton Unlimited 與 Duo 僅包含受限的免費額度。",
         "我們自己的使用量不大：Proton Mail 用免費方案，已經將近十年。"
       ]
     },
@@ -270,7 +270,7 @@
       "bullets": [
         "可以在同一帳號訂閱 VPN Plus 和 Mail Plus 嗎？不行。Proton 表示一個帳號不能有兩個 Plus 方案；想兩者都付費，做法是 Unlimited，它包含最多 10 台裝置的付費 VPN。",
         "Proton Unlimited 有折扣優惠碼嗎？沒有優惠碼。折扣直接顯示在方案價格上，以月費為基準計算，續訂金額就在旁邊。",
-        "Proton Unlimited 有終身方案嗎？Proton 表示不販售。終身帳號只在年底慈善抽獎中送出；依 2026 年 11 月 29 日查閱的支援頁面，當時提供的 Lifetime 僅限 Pass 與 SimpleLogin（199 美元）。",
+        "Proton Unlimited 有終身方案嗎？Proton 表示不販售。終身帳號只在年底慈善抽獎中送出；該公司支援頁面介紹的 199 美元 Lifetime 僅限 Pass 與 SimpleLogin。",
         "取消後我的檔案會怎樣？依 Proton 的常見問題，取消就是在控制台降級。你仍可存取，但超出新方案上限的內容必須刪除；額度滿了，帳號就收不到郵件，也無法上傳檔案。",
         "30 天退款如何運作？依條款，僅適用於首次購買、每位使用者一次，申請與取消都必須在期限內；申請透過支援表單，且只適用於直接向 Proton 訂閱的方案。"
       ]

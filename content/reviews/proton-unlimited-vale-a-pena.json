@@ -100,7 +100,7 @@
         ]
       },
       "postParagraphs": [
-        "Na comparação de planos da Proton lida em 29/11/2026, o assistente de IA Lumo Plus é vendido à parte; o Proton Unlimited e o Duo trazem só o acesso gratuito limitado.",
+        "Na comparação de planos da Proton, o assistente de IA Lumo Plus é vendido à parte; o Proton Unlimited e o Duo trazem só o acesso gratuito limitado.",
         "Nossa referência de uso é pequena: usamos o Proton Mail, no plano gratuito, há quase dez anos."
       ]
     },
@@ -269,7 +269,7 @@
       "bullets": [
         "Dá para assinar o VPN Plus e o Mail Plus na mesma conta? Não. A Proton diz que uma conta não pode ter dois planos Plus; para ter os dois pagos, o caminho é o Unlimited, que inclui a VPN paga com até 10 dispositivos.",
         "Existe cupom de desconto para o Proton Unlimited? Não há cupom. O desconto aparece direto no preço do plano, calculado sobre o mensal, e o valor da renovação vem ao lado.",
-        "Existe Proton Unlimited vitalício? A Proton diz que não vende. A conta vitalícia só sai na rifa beneficente de fim de ano; em 29/11/2026, a página de suporte oferecia apenas o Proton Pass + SimpleLogin Lifetime por US$ 199.",
+        "Existe Proton Unlimited vitalício? A Proton diz que não vende. A conta vitalícia só sai na rifa beneficente de fim de ano; na página de suporte da empresa, a oferta vitalícia descrita por US$ 199 cobre apenas o Pass e o SimpleLogin.",
         "O que acontece com meus arquivos se eu cancelar? Pelo FAQ da Proton, cancelar é fazer downgrade no painel. Você mantém o acesso, mas precisa apagar o que excede o limite do plano novo; com o limite cheio, a conta não recebe e-mail nem sobe arquivo.",
         "Como funciona o reembolso de 30 dias? Pelos termos, vale para a compra inicial, uma vez por usuário, e o pedido e o cancelamento têm de acontecer dentro do prazo; o pedido vai pelo formulário de suporte e só vale para assinatura feita direto com a Proton."
       ]
@@ -311,5 +311,6 @@
       "você só quer a VPN, ou VPN e senhas: o VPN Plus e o pacote VPN x Pass Plus custam menos.",
       "o plano grátis do Mail resolve o seu uso ou o valor da renovação não cabe no orçamento."
     ]
-  }
+  },
+  "bodyDatesReason": "campanha"
 }
