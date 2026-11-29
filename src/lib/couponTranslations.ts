@@ -3139,7 +3139,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     reusable: 'Works on new purchases, for new customers and for those who already have a Hostinger account; renewals are not discounted',
     shipping: 'Does not apply',
     combinable:
-      "Works on top of Hostinger's Black Friday price (in our November 14, 2026 test, the 20% came off the sale price); stacking with other coupons has not been tested",
+      "Works on top of Hostinger's Black Friday price (in our November 29, 2026 test, the 20% came off the sale price); stacking with other coupons has not been tested",
     aboutBrand:
       'Hostinger is a web hosting company offering hosting plans, a website builder, VPS, domains and email. Em Casa com Cecília has run on Hostinger since 2024, as a Node.js app. SONAR20 is the partnership coupon: 20% off the first period of a new purchase, for new and existing customers.',
     brandLogoAlt: 'Hostinger logo',
@@ -3147,12 +3147,12 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'What is the Hostinger 20% off referral and coupon code?',
         answer:
-          'The Hostinger coupon and referral code is SONAR20, taking 20% off the first period of an eligible new purchase for new and existing customers (in our November 14, 2026 test, 48-month Startup dropped from $383.52 to $306.82). Enter SONAR20 in "Have a coupon code?" in the cart and check "Coupon applied" before paying; renewals charge the list price.',
+          'The Hostinger coupon and referral code is SONAR20, taking 20% off the first period of an eligible new purchase for new and existing customers (in our November 29, 2026 test, 48-month Premium dropped from $95.52 to $76.42). Enter SONAR20 in "Have a coupon code?" in the cart and check "Coupon applied" before paying; renewals charge the list price.',
       },
       {
         question: 'Does the Hostinger coupon SONAR20 work today?',
         answer:
-          'Yes. In our November 14, 2026 test, SONAR20 took 20% off the 48-month Startup plan on Hostinger\'s global site. The date and the amounts of the test are in "How we tested the coupon", on this page.',
+          'Yes. In our November 29, 2026 test, SONAR20 took 20% off the 48-month Premium plan on Hostinger\'s global site. The date and the amounts of the test are in "How we tested the coupon", on this page.',
       },
       {
         question: 'Does SONAR20 work for existing Hostinger customers?',
@@ -3187,7 +3187,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Does the coupon work during Hostinger\'s Black Friday?',
         answer:
-          'Yes. In our November 14, 2026 test, the 20% from SONAR20 came off the Black Friday price Hostinger was already showing in the cart.',
+          'Yes. In our November 29, 2026 test, the 20% from SONAR20 came off the Black Friday price Hostinger was already showing in the cart.',
       },
       {
         question: 'Does the discount apply to renewals?',
@@ -3207,9 +3207,9 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     ],
     stacking: [{ benefit: 'promocoes', stacks: 'sim', condition: 'The 20% applies on top of the promotional price Hostinger already shows in the cart' }],
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'hostinger-coupon-code-referral', alt: 'Order summary in the Hostinger cart with the Coupon applied line and the SONAR20 tag' },
-    testedAt: '2026-11-14',
+    testedAt: '2026-11-29',
     testNote:
-      'We applied SONAR20 in the "Have a coupon code?" field of Hostinger\'s cart with the Startup plan, which the referral link does not cover. On the 48-month term, the total went from $383.52 to $306.82, $76.70 less: 20% on top of the Black Friday price Hostinger was already showing.',
+      'We typed SONAR20 in the "Have a coupon code?" field of Hostinger\'s cart on the global site, in US dollars, without the referral link and without logging in. On the 48-month Premium plan the total went from $95.52 to $76.42, $19.10 less: 20% on top of the Black Friday price Hostinger was already showing. On the 48-month Unlimited plan, from $133.92 to $107.14. On VPS KVM 2, from $210.96 to $168.77 on 24 months and from $13.99 to $11.19 on 1 month.',
     codeFieldLabel: 'Have a coupon code?',
     codeInstructions: [
       'Copy the code SONAR20 from the card above.',
@@ -3238,7 +3238,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     reusable: 'Funciona en compras nuevas, para clientes nuevos y para quienes ya tienen cuenta en Hostinger; la renovación no tiene descuento',
     shipping: 'No aplica',
     combinable:
-      'Funciona sobre el precio de Black Friday de Hostinger (en nuestra prueba del 14 de noviembre de 2026, el 20% se aplicó sobre el precio de oferta); no se ha probado combinarlo con otros cupones',
+      'Funciona sobre el precio de Black Friday de Hostinger (en nuestra prueba del 29 de noviembre de 2026, el 20% se aplicó sobre el precio de oferta); no se ha probado combinarlo con otros cupones',
     aboutBrand:
       'Hostinger es una empresa de hosting web que ofrece planes de hosting, creador de sitios web, VPS, dominios y correo electrónico. Em Casa com Cecília funciona en Hostinger desde 2024, como aplicación Node.js. SONAR20 es el cupón de la colaboración: 20% de descuento en el primer período de una compra nueva, para clientes nuevos y actuales.',
     brandLogoAlt: 'Logotipo de Hostinger',
@@ -3251,7 +3251,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: '¿El cupón de Hostinger SONAR20 funciona hoy?',
         answer:
-          'Sí. En nuestra prueba del 14 de noviembre de 2026, SONAR20 dio un 20% de descuento en el plan Startup de 48 meses en el sitio global de Hostinger. La fecha y los importes de la prueba están en "Cómo probamos el cupón", en esta página.',
+          'Sí. En nuestra prueba del 29 de noviembre de 2026, SONAR20 dio un 20% de descuento en el plan Premium de 48 meses en el sitio de Hostinger para España y en el sitio global. La fecha y los importes de la prueba están en "Cómo probamos el cupón", en esta página.',
       },
       {
         question: '¿SONAR20 funciona para clientes actuales de Hostinger?',
@@ -3286,7 +3286,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: '¿El cupón funciona durante el Black Friday de Hostinger?',
         answer:
-          'Sí. En nuestra prueba del 14 de noviembre de 2026, el 20% de SONAR20 se aplicó sobre el precio de Black Friday que Hostinger ya mostraba en el carrito.',
+          'Sí. En nuestra prueba del 29 de noviembre de 2026, el 20% de SONAR20 se aplicó sobre el precio de Black Friday que Hostinger ya mostraba en el carrito.',
       },
       {
         question: '¿El descuento se aplica a las renovaciones?',
@@ -3306,9 +3306,9 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     ],
     stacking: [{ benefit: 'promocoes', stacks: 'sim', condition: 'El 20% se aplica sobre el precio promocional que Hostinger ya muestra en el carrito' }],
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'cupon-hostinger-codigo-de-referido', alt: 'Resumen del pedido en el carrito de Hostinger con la línea Coupon applied y la etiqueta SONAR20' },
-    testedAt: '2026-11-14',
+    testedAt: '2026-11-29',
     testNote:
-      'Aplicamos SONAR20 en el campo "Have a coupon code?" del carrito de Hostinger con el plan Startup, que el enlace de referido no cubre. En el período de 48 meses, el total pasó de $383.52 a $306.82, $76.70 menos: el 20% sobre el precio de Black Friday que Hostinger ya mostraba.',
+      'Escribimos SONAR20 en el campo del cupón del carrito de Hostinger, sin el enlace de referido y sin iniciar sesión. En el sitio de Hostinger para España, en euros, el plan Premium de 48 meses pasó de 85,92 € a 68,74 € antes de impuestos (17,18 € menos): el 20% sobre el precio de Black Friday que Hostinger ya mostraba. En el sitio global, en dólares, el mismo plan pasó de $95.52 a $76.42, y el VPS KVM 2 pasó de $210.96 a $168.77 en 24 meses y de $13.99 a $11.19 en 1 mes. Los precios en otros países de habla hispana son distintos.',
     codeFieldLabel: 'Have a coupon code?',
     codeInstructions: [
       'Copia el código SONAR20 de la tarjeta de arriba.',
@@ -3336,7 +3336,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     validity: 'Code promo valable pendant toute la durée du partenariat',
     reusable: `Valable sur les nouveaux achats, pour les nouveaux clients et pour ceux qui ont déjà un compte Hostinger${NBSP}; pas de réduction sur le renouvellement`,
     shipping: 'Sans objet',
-    combinable: `S’applique en plus du prix Black Friday de Hostinger (lors de notre test du 14 novembre 2026, les 20${NBSP}% ont été appliqués au prix soldé)${NBSP}; le cumul avec d’autres codes promo n’a pas été testé`,
+    combinable: `S’applique en plus du prix Black Friday de Hostinger (lors de notre test du 29 novembre 2026, les 20${NBSP}% ont été appliqués au prix soldé)${NBSP}; le cumul avec d’autres codes promo n’a pas été testé`,
     aboutBrand: `Hostinger est un hébergeur web qui propose des offres d’hébergement, un créateur de site, des VPS, des noms de domaine et des e-mails. Em Casa com Cecília est hébergé chez Hostinger depuis 2024, en tant qu’application Node.js. SONAR20 est le code promo du partenariat${NBSP}: 20${NBSP}% de réduction sur la première période d’un nouvel achat, pour les nouveaux clients et les clients existants.`,
     brandLogoAlt: 'Logo Hostinger',
     faqs: [
@@ -3347,7 +3347,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       },
       {
         question: `Le code promo Hostinger SONAR20 fonctionne-t-il aujourd’hui${NBSP}?`,
-        answer: `Oui. Lors de notre test du 14 novembre 2026, SONAR20 a donné 20${NBSP}% de réduction sur l’offre Startup de 48 mois sur le site international de Hostinger. La date et les montants du test figurent dans «${NBSP}Comment nous avons testé le code promo${NBSP}», sur cette page.`,
+        answer: `Oui. Lors de notre test du 29 novembre 2026, SONAR20 a donné 20${NBSP}% de réduction sur l’offre Premium de 48 mois sur le site français de Hostinger et sur le site international. La date et les montants du test figurent dans «${NBSP}Comment nous avons testé le code promo${NBSP}», sur cette page.`,
       },
       {
         question: `SONAR20 fonctionne-t-il pour les clients existants de Hostinger${NBSP}?`,
@@ -3378,7 +3378,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       },
       {
         question: `Le code fonctionne-t-il pendant le Black Friday de Hostinger${NBSP}?`,
-        answer: `Oui. Lors de notre test du 14 novembre 2026, les 20${NBSP}% de SONAR20 se sont appliqués au prix Black Friday que Hostinger affichait déjà dans le panier.`,
+        answer: `Oui. Lors de notre test du 29 novembre 2026, les 20${NBSP}% de SONAR20 se sont appliqués au prix Black Friday que Hostinger affichait déjà dans le panier.`,
       },
       {
         question: `La réduction s’applique-t-elle aux renouvellements${NBSP}?`,
@@ -3395,8 +3395,8 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     ],
     stacking: [{ benefit: 'promocoes', stacks: 'sim', condition: 'Les 20 % s’appliquent sur le prix promotionnel que Hostinger affiche déjà dans le panier' }],
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'code-promo-hostinger-parrainage', alt: 'Récapitulatif de commande dans le panier Hostinger avec la ligne Coupon applied et l’étiquette SONAR20' },
-    testedAt: '2026-11-14',
-    testNote: `Nous avons appliqué SONAR20 dans le champ "Have a coupon code${NBSP}?" du panier de Hostinger, avec l’offre Startup, que le lien de parrainage ne couvre pas. Sur la période de 48 mois, le total est passé de $383.52 à $306.82, soit $76.70 de moins${NBSP}: 20${NBSP}% sur le prix Black Friday que Hostinger affichait déjà.`,
+    testedAt: '2026-11-29',
+    testNote: `Nous avons saisi SONAR20 dans le champ du code promo du panier de Hostinger, sans le lien de parrainage et sans être connecté. Sur le site français de Hostinger, en euros, l’offre Premium de 48 mois est passée de 95,52${NBSP}€ à 76,42${NBSP}€ avant taxes (19,10${NBSP}€ de moins)${NBSP}: 20${NBSP}% sur le prix Black Friday que Hostinger affichait déjà. Sur le site international, en dollars, la même offre est passée de $95.52 à $76.42, et le VPS KVM 2 de $210.96 à $168.77 sur 24 mois et de $13.99 à $11.19 sur 1 mois.`,
     codeFieldLabel: 'Have a coupon code?',
     codeInstructions: [
       'Copiez le code SONAR20 depuis la carte ci-dessus.',
@@ -3423,7 +3423,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     validity: 'Gutschein gültig, solange die Partnerschaft läuft',
     reusable: 'Gilt bei Neukäufen, für Neukunden und für alle, die bereits ein Hostinger-Konto haben; Verlängerungen sind nicht rabattiert',
     shipping: 'Entfällt',
-    combinable: `Gilt zusätzlich zum Black-Friday-Preis von Hostinger (beim Test am 14. November 2026 wurden die 20${NBSP}% vom Aktionspreis abgezogen); die Kombination mit anderen Gutscheinen wurde nicht getestet`,
+    combinable: `Gilt zusätzlich zum Black-Friday-Preis von Hostinger (beim Test am 29. November 2026 wurden die 20${NBSP}% vom Aktionspreis abgezogen); die Kombination mit anderen Gutscheinen wurde nicht getestet`,
     aboutBrand: `Hostinger ist ein Webhosting-Anbieter mit Hosting-Tarifen, Website-Baukasten, VPS, Domains und E-Mail. Em Casa com Cecília läuft seit 2024 bei Hostinger als Node.js-Anwendung. SONAR20 ist der Partnergutschein: 20${NBSP}% Rabatt auf die erste Laufzeit eines Neukaufs, für Neu- und Bestandskunden.`,
     brandLogoAlt: 'Hostinger-Logo',
     faqs: [
@@ -3434,7 +3434,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       },
       {
         question: `Funktioniert der Gutschein SONAR20 heute?`,
-        answer: `Ja. Beim Test am 14. November 2026 hat SONAR20 auf der globalen Hostinger-Seite 20${NBSP}% vom Tarif Startup mit 48 Monaten Laufzeit abgezogen. Das Datum und die Beträge des Tests stehen auf dieser Seite unter „So haben wir den Gutschein getestet“.`,
+        answer: `Ja. Beim Test am 29. November 2026 hat SONAR20 auf der deutschen und der globalen Hostinger-Seite 20${NBSP}% vom Tarif Premium mit 48 Monaten Laufzeit abgezogen. Das Datum und die Beträge des Tests stehen auf dieser Seite unter „So haben wir den Gutschein getestet“.`,
       },
       {
         question: `Gilt SONAR20 auch für bestehende Hostinger-Kunden?`,
@@ -3465,7 +3465,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       },
       {
         question: `Gilt der Gutschein während des Black Friday von Hostinger?`,
-        answer: `Ja. Beim Test am 14. November 2026 wurden die 20${NBSP}% von SONAR20 auf den Black-Friday-Preis abgezogen, den Hostinger im Warenkorb schon anzeigte.`,
+        answer: `Ja. Beim Test am 29. November 2026 wurden die 20${NBSP}% von SONAR20 auf den Black-Friday-Preis abgezogen, den Hostinger im Warenkorb schon anzeigte.`,
       },
       {
         question: `Gilt der Rabatt auch bei Verlängerungen?`,
@@ -3482,8 +3482,8 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     ],
     stacking: [{ benefit: 'promocoes', stacks: 'sim', condition: 'Die 20 % gelten auf den Aktionspreis, den Hostinger bereits im Warenkorb anzeigt' }],
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'hostinger-gutschein-empfehlungscode', alt: 'Bestellübersicht im Hostinger-Warenkorb mit der Zeile Coupon applied und dem Etikett SONAR20' },
-    testedAt: '2026-11-14',
-    testNote: `Wir haben SONAR20 im Feld „Have a coupon code?“ im Warenkorb von Hostinger mit dem Tarif Startup angewendet, den der Empfehlungslink nicht abdeckt. Bei 48 Monaten Laufzeit sank die Summe von $383.52 auf $306.82, also $76.70 weniger: 20${NBSP}% auf den Black-Friday-Preis, den Hostinger schon anzeigte.`,
+    testedAt: '2026-11-29',
+    testNote: `Wir haben SONAR20 im Gutscheinfeld im Warenkorb von Hostinger eingegeben, ohne den Empfehlungslink und ohne Anmeldung. Auf der deutschen Hostinger-Seite, in Euro, sank der Tarif Premium mit 48 Monaten Laufzeit vor Steuern von 95,52${NBSP}€ auf 76,42${NBSP}€, also 19,10${NBSP}€ weniger: 20${NBSP}% auf den Black-Friday-Preis, den Hostinger schon anzeigte. Auf der globalen Seite, in US-Dollar, sank derselbe Tarif von $95.52 auf $76.42, und VPS KVM 2 von $210.96 auf $168.77 bei 24 Monaten und von $13.99 auf $11.19 bei 1 Monat.`,
     codeFieldLabel: 'Have a coupon code?',
     codeInstructions: [
       'Kopieren Sie den Code SONAR20 aus der Karte oben.',
@@ -3511,7 +3511,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     reusable: 'Vale sui nuovi acquisti, per i nuovi clienti e per chi ha già un account Hostinger; il rinnovo non è scontato',
     shipping: 'Non applicabile',
     combinable:
-      'Vale in aggiunta al prezzo Black Friday di Hostinger (nel nostro test del 14 novembre 2026 il 20% è stato applicato sul prezzo scontato); la combinazione con altri coupon non è stata testata',
+      'Vale in aggiunta al prezzo Black Friday di Hostinger (nel nostro test del 29 novembre 2026 il 20% è stato applicato sul prezzo scontato); la combinazione con altri coupon non è stata testata',
     aboutBrand:
       'Hostinger è un’azienda di web hosting che offre piani di hosting, website builder, VPS, domini ed e-mail. Em Casa com Cecília è ospitato su Hostinger dal 2024, come applicazione Node.js. SONAR20 è il coupon della partnership: 20% di sconto sul primo periodo di un nuovo acquisto, per clienti nuovi ed esistenti.',
     brandLogoAlt: 'Logo di Hostinger',
@@ -3524,7 +3524,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Il coupon Hostinger SONAR20 funziona oggi?',
         answer:
-          'Sì. Nel nostro test del 14 novembre 2026, SONAR20 ha dato il 20% di sconto sul piano Startup da 48 mesi sul sito globale di Hostinger. La data e gli importi del test sono in "Come abbiamo testato il coupon", su questa pagina.',
+          'Sì. Nel nostro test del 29 novembre 2026, SONAR20 ha dato il 20% di sconto sul piano Premium da 48 mesi sul sito italiano di Hostinger e sul sito globale. La data e gli importi del test sono in "Come abbiamo testato il coupon", su questa pagina.',
       },
       {
         question: 'SONAR20 vale per i clienti Hostinger già esistenti?',
@@ -3559,7 +3559,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Il coupon funziona durante il Black Friday di Hostinger?',
         answer:
-          'Sì. Nel nostro test del 14 novembre 2026, il 20% di SONAR20 è stato applicato sul prezzo Black Friday che Hostinger già mostrava nel carrello.',
+          'Sì. Nel nostro test del 29 novembre 2026, il 20% di SONAR20 è stato applicato sul prezzo Black Friday che Hostinger già mostrava nel carrello.',
       },
       {
         question: 'Lo sconto vale anche per i rinnovi?',
@@ -3579,9 +3579,9 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     ],
     stacking: [{ benefit: 'promocoes', stacks: 'sim', condition: 'Il 20% si applica sul prezzo promozionale che Hostinger mostra già nel carrello' }],
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'coupon-hostinger-codice-invito', alt: 'Riepilogo dell’ordine nel carrello Hostinger con la riga Coupon applied e l’etichetta SONAR20' },
-    testedAt: '2026-11-14',
+    testedAt: '2026-11-29',
     testNote:
-      'Abbiamo applicato SONAR20 nel campo "Have a coupon code?" del carrello di Hostinger con il piano Startup, che il link di referral non copre. Con la durata di 48 mesi il totale è passato da $383.52 a $306.82, $76.70 in meno: il 20% sul prezzo Black Friday che Hostinger mostrava già.',
+      'Abbiamo inserito SONAR20 nel campo del coupon del carrello di Hostinger, senza il link di referral e senza fare il login. Sul sito italiano di Hostinger, in euro, il piano Premium da 48 mesi è passato da 95,52 € a 76,42 € prima delle tasse, 19,10 € in meno: il 20% sul prezzo Black Friday che Hostinger mostrava già. Sul sito globale, in dollari, lo stesso piano è passato da $95.52 a $76.42, e il VPS KVM 2 da $210.96 a $168.77 con 24 mesi e da $13.99 a $11.19 con 1 mese.',
     codeFieldLabel: 'Have a coupon code?',
     codeInstructions: [
       'Copia il codice SONAR20 dalla scheda qui sopra.',
@@ -3609,7 +3609,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     reusable: '신규 구매 시 신규 고객과 이미 Hostinger 계정이 있는 고객 모두 사용 가능(갱신은 할인 없음)',
     shipping: '해당 없음',
     combinable:
-      'Hostinger의 블랙 프라이데이 가격에 추가로 적용됩니다(2026년 11월 14일 테스트에서 20%는 할인가에 적용됨). 다른 쿠폰과의 중복 사용은 테스트하지 않았습니다',
+      'Hostinger의 블랙 프라이데이 가격에 추가로 적용됩니다(2026년 11월 29일 테스트에서 20%는 할인가에 적용됨). 다른 쿠폰과의 중복 사용은 테스트하지 않았습니다',
     aboutBrand:
       'Hostinger는 웹 호스팅 회사로, 호스팅 요금제, 웹사이트 빌더, VPS, 도메인, 이메일을 제공합니다. Em Casa com Cecília는 2024년부터 Node.js 애플리케이션으로 Hostinger에서 운영 중입니다. SONAR20은 파트너십 쿠폰으로, 신규 구매의 첫 결제 기간에 20% 할인되며 신규 및 기존 고객이 사용할 수 있습니다.',
     brandLogoAlt: 'Hostinger 로고',
@@ -3622,7 +3622,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Hostinger 쿠폰 SONAR20은 지금도 작동하나요?',
         answer:
-          '네. 2026년 11월 14일 테스트에서 SONAR20은 Hostinger 글로벌 사이트의 48개월 Startup 요금제에 20% 할인을 적용했습니다. 테스트 날짜와 금액은 이 페이지의 "쿠폰 테스트 방법"에 있습니다.',
+          '네. 2026년 11월 29일 테스트에서 SONAR20은 Hostinger 한국 사이트와 글로벌 사이트의 48개월 Premium 요금제에 20% 할인을 적용했습니다. 테스트 날짜와 금액은 이 페이지의 "쿠폰 테스트 방법"에 있습니다.',
       },
       {
         question: 'SONAR20은 기존 Hostinger 고객도 쓸 수 있나요?',
@@ -3657,7 +3657,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: '쿠폰은 Hostinger 블랙 프라이데이 기간에도 적용되나요?',
         answer:
-          '네. 2026년 11월 14일 테스트에서 SONAR20의 20%는 장바구니에 이미 표시된 블랙 프라이데이 가격에 적용되었습니다.',
+          '네. 2026년 11월 29일 테스트에서 SONAR20의 20%는 장바구니에 이미 표시된 블랙 프라이데이 가격에 적용되었습니다.',
       },
       {
         question: '할인은 갱신에도 적용되나요?',
@@ -3677,9 +3677,9 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     ],
     stacking: [{ benefit: 'promocoes', stacks: 'sim', condition: 'Hostinger가 장바구니에 이미 보여 주는 프로모션 가격에 20%가 적용됩니다' }],
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'hostinger-referral-code-ko', alt: 'Hostinger 장바구니의 주문 요약. Coupon applied 줄과 SONAR20 라벨이 보입니다' },
-    testedAt: '2026-11-14',
+    testedAt: '2026-11-29',
     testNote:
-      '장바구니에서 Hostinger의 Startup 요금제에 SONAR20을 "Have a coupon code?" 입력란에 적용했습니다. 추천 링크로는 적용되지 않는 요금제입니다. 48개월 기간에서 총액은 $383.52에서 $306.82로, $76.70 줄었습니다. Hostinger가 이미 보여 주던 블랙 프라이데이 가격에 20%가 추가로 적용된 금액입니다.',
+      '추천 링크 없이, 로그인하지 않은 상태로 Hostinger 장바구니의 쿠폰 입력란에 SONAR20을 입력했습니다. Hostinger 한국 사이트에서 원화 기준으로 48개월 Premium 요금제의 세금 전 금액은 ₩133,392에서 ₩106,714로, ₩26,678 줄었습니다. Hostinger가 이미 보여 주던 블랙 프라이데이 가격에 20%가 추가로 적용된 금액입니다. 글로벌 사이트에서 미국 달러 기준으로는 같은 요금제가 $95.52에서 $76.42로 내려갔고, VPS KVM 2는 24개월 기준 $210.96에서 $168.77로, 1개월 기준 $13.99에서 $11.19로 내려갔습니다.',
     codeFieldLabel: 'Have a coupon code?',
     codeInstructions: [
       '위 카드에서 코드 SONAR20을 복사하세요.',
@@ -3707,7 +3707,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     reusable: '新規購入なら、新規のお客様にも、すでにHostingerのアカウントをお持ちの方にも使えます（更新は割引なし）',
     shipping: '該当なし',
     combinable:
-      'Hostingerのブラックフライデー価格にさらに適用されます（2026年11月14日のテストでは、20%はセール価格から割り引かれました）。他のクーポンとの併用はテストしていません',
+      'Hostingerのブラックフライデー価格にさらに適用されます（2026年11月29日のテストでは、20%はセール価格から割り引かれました）。他のクーポンとの併用はテストしていません',
     aboutBrand:
       'Hostingerは、ホスティングプラン、Webサイトビルダー、VPS、ドメイン、メールを提供するWebホスティング会社です。Em Casa com CecíliaはNode.jsアプリとして2024年からHostingerで運営しています。SONAR20はパートナーシップのクーポンで、新規購入の最初の期間が20%オフになり、新規・既存の顧客が利用できます。',
     brandLogoAlt: 'Hostingerのロゴ',
@@ -3720,7 +3720,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Hostingerのクーポン SONAR20 は今も使えますか？',
         answer:
-          'はい。2026年11月14日のテストでは、SONAR20はHostingerのグローバルサイトで48か月のStartupプランを20%オフにしました。テストの日付と金額は、このページの「クーポンのテスト方法」に載っています。',
+          'はい。2026年11月29日のテストでは、SONAR20はHostingerの日本サイトとグローバルサイトで、48か月のPremiumプランを20%オフにしました。テストの日付と金額は、このページの「クーポンのテスト方法」に載っています。',
       },
       {
         question: 'SONAR20は既存のHostinger顧客も使えますか？',
@@ -3755,7 +3755,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Hostingerのブラックフライデー期間中もクーポンは使えますか？',
         answer:
-          'はい。2026年11月14日のテストでは、SONAR20の20%は、カートにすでに表示されていたブラックフライデー価格から割り引かれました。',
+          'はい。2026年11月29日のテストでは、SONAR20の20%は、カートにすでに表示されていたブラックフライデー価格から割り引かれました。',
       },
       {
         question: '更新時の料金にも割引は適用されますか？',
@@ -3775,9 +3775,9 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     ],
     stacking: [{ benefit: 'promocoes', stacks: 'sim', condition: 'Hostingerがカートにすでに表示しているプロモーション価格に、20%が適用されます' }],
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'hostinger-referral-code-ja', alt: 'HostingerのカートにあるCoupon applied行とSONAR20のラベルが表示された注文概要' },
-    testedAt: '2026-11-14',
+    testedAt: '2026-11-29',
     testNote:
-      '「Have a coupon code?」欄にSONAR20を入力し、Hostingerのカートで Startup プランに適用しました。このプランは紹介リンクの対象外です。48か月の期間で合計は$383.52から$306.82になり、$76.70安くなりました。Hostingerがすでに表示していたブラックフライデー価格からさらに20%割り引かれています。',
+      '紹介リンクを使わず、ログインもせずに、Hostingerのカートのクーポン入力欄にSONAR20を入力しました。Hostingerの日本サイトでは、日本円で、48か月のPremiumプランの合計（税別）が14,352円から11,482円になり、2,870円安くなりました。Hostingerがすでに表示していたブラックフライデー価格からさらに20%割り引かれています。グローバルサイトでは、米ドルで同じプランが$95.52から$76.42に、VPS KVM 2は24か月で$210.96から$168.77に、1か月で$13.99から$11.19になりました。',
     codeFieldLabel: 'Have a coupon code?',
     codeInstructions: [
       '上のカードからコード SONAR20 をコピーします。',
@@ -3803,7 +3803,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     reusable: '新購買時，新客與已有 Hostinger 帳戶的客戶皆適用（續約不打折）',
     shipping: '不適用',
     combinable:
-      '可疊加在 Hostinger 的黑色星期五價格上（在 2026 年 11 月 14 日的測試中，20% 是在特價上再打折）；與其他優惠碼併用尚未測試',
+      '可疊加在 Hostinger 的黑色星期五價格上（在 2026 年 11 月 29 日的測試中，20% 是在特價上再打折）；與其他優惠碼併用尚未測試',
     aboutBrand:
       'Hostinger 是一家網站主機公司，提供主機方案、網站建置工具、VPS、網域與電子郵件。Em Casa com Cecília 自 2024 年起以 Node.js 應用程式架設在 Hostinger 上。SONAR20 是合作優惠碼：新購買第一個計費期間享 20% 折扣，新客與既有客戶皆可使用。',
     brandLogoAlt: 'Hostinger 標誌',
@@ -3816,7 +3816,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Hostinger 優惠碼 SONAR20 現在還能用嗎？',
         answer:
-          '可以。在 2026 年 11 月 14 日的測試中，SONAR20 在 Hostinger 全球網站為 48 個月期的 Startup 方案打了 20% 折扣。測試日期與金額請見本頁的「我們如何測試優惠碼」。',
+          '可以。在 2026 年 11 月 29 日的測試中，SONAR20 在 Hostinger 全球網站為 48 個月期的 Premium 方案打了 20% 折扣。測試日期與金額請見本頁的「我們如何測試優惠碼」。',
       },
       {
         question: 'SONAR20 適用於既有的 Hostinger 客戶嗎？',
@@ -3851,7 +3851,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Hostinger 黑色星期五期間也能用嗎？',
         answer:
-          '可以。在 2026 年 11 月 14 日的測試中，SONAR20 的 20% 是疊加在購物車裡已顯示的黑色星期五價格上。',
+          '可以。在 2026 年 11 月 29 日的測試中，SONAR20 的 20% 是疊加在購物車裡已顯示的黑色星期五價格上。',
       },
       {
         question: '折扣也適用於續約嗎？',
@@ -3871,9 +3871,9 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     ],
     stacking: [{ benefit: 'promocoes', stacks: 'sim', condition: '20% 折扣會套用在 Hostinger 購物車已顯示的促銷價上' }],
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'hostinger-referral-code-zh-hant', alt: 'Hostinger 購物車中的訂單摘要，顯示 Coupon applied 一行和 SONAR20 標籤' },
-    testedAt: '2026-11-14',
+    testedAt: '2026-11-29',
     testNote:
-      '我們在 Hostinger 購物車的「Have a coupon code?」欄位套用 SONAR20，方案為 Startup，推薦連結並不涵蓋此方案。48 個月期的總額從 $383.52 降到 $306.82，少了 $76.70：也就是在 Hostinger 已顯示的黑色星期五價格上再打 20%。',
+      '我們在 Hostinger 全球站的購物車「Have a coupon code?」欄位輸入 SONAR20，以美元計價，未使用推薦連結，也沒有登入。48 個月期 Premium 方案的總額從 $95.52 降到 $76.42，少了 $19.10：也就是在 Hostinger 已顯示的黑色星期五價格上再打 20%。48 個月期 Unlimited 方案從 $133.92 降到 $107.14。VPS KVM 2 在 24 個月期從 $210.96 降到 $168.77，在 1 個月期從 $13.99 降到 $11.19。',
     codeFieldLabel: 'Have a coupon code?',
     codeInstructions: [
       '從上方的卡片複製代碼 SONAR20。',
@@ -3900,7 +3900,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     reusable: '新购买时，新客户和已拥有 Hostinger 账户的客户均可使用（续费不打折）',
     shipping: '不适用',
     combinable:
-      '可叠加在 Hostinger 的黑色星期五价格上（在 2026 年 11 月 14 日的测试中，20% 是在促销价基础上再打折）；与其他优惠码叠加尚未测试',
+      '可叠加在 Hostinger 的黑色星期五价格上（在 2026 年 11 月 29 日的测试中，20% 是在促销价基础上再打折）；与其他优惠码叠加尚未测试',
     aboutBrand:
       'Hostinger 是一家网站主机公司，提供主机套餐、建站工具、VPS、域名和电子邮箱。Em Casa com Cecília 自 2024 年起以 Node.js 应用运行在 Hostinger 上。SONAR20 是合作优惠码：新购买第一个计费周期享 20% 折扣，新客户和现有客户均可使用。',
     brandLogoAlt: 'Hostinger 标志',
@@ -3913,7 +3913,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Hostinger 优惠码 SONAR20 现在还能用吗？',
         answer:
-          '可以。在 2026 年 11 月 14 日的测试中，SONAR20 在 Hostinger 全球网站为 48 个月期的 Startup 套餐打了 20% 折扣。测试日期与金额请见本页的“我们如何测试优惠码”。',
+          '可以。在 2026 年 11 月 29 日的测试中，SONAR20 在 Hostinger 全球网站为 48 个月期的 Premium 套餐打了 20% 折扣。测试日期与金额请见本页的“我们如何测试优惠码”。',
       },
       {
         question: 'SONAR20 适用于现有的 Hostinger 客户吗？',
@@ -3948,7 +3948,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Hostinger 黑色星期五期间也能用吗？',
         answer:
-          '可以。在 2026 年 11 月 14 日的测试中，SONAR20 的 20% 是叠加在购物车里已显示的黑色星期五价格上。',
+          '可以。在 2026 年 11 月 29 日的测试中，SONAR20 的 20% 是叠加在购物车里已显示的黑色星期五价格上。',
       },
       {
         question: '折扣也适用于续费吗？',
@@ -3968,9 +3968,9 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     ],
     stacking: [{ benefit: 'promocoes', stacks: 'sim', condition: '20% 折扣会应用在 Hostinger 购物车已显示的促销价上' }],
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'hostinger-referral-code-zh-hans', alt: 'Hostinger 购物车中的订单摘要，显示 Coupon applied 一行和 SONAR20 标签' },
-    testedAt: '2026-11-14',
+    testedAt: '2026-11-29',
     testNote:
-      '我们在 Hostinger 购物车的「Have a coupon code?」栏应用了 SONAR20，套餐为 Startup，推荐链接并不涵盖该套餐。48 个月期的总额从 $383.52 降到 $306.82，少了 $76.70：也就是在 Hostinger 已显示的黑色星期五价格上再打 20%。',
+      '我们在 Hostinger 全球站的购物车「Have a coupon code?」栏输入了 SONAR20，以美元计价，未使用推荐链接，也没有登录。48 个月期 Premium 套餐的总额从 $95.52 降到 $76.42，少了 $19.10：也就是在 Hostinger 已显示的黑色星期五价格上再打 20%。48 个月期 Unlimited 套餐从 $133.92 降到 $107.14。VPS KVM 2 在 24 个月期从 $210.96 降到 $168.77，在 1 个月期从 $13.99 降到 $11.19。',
     codeFieldLabel: 'Have a coupon code?',
     codeInstructions: [
       '从上方卡片复制代码 SONAR20。',
@@ -3998,7 +3998,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     reusable: 'يعمل على المشتريات الجديدة، للعملاء الجدد ولمن لديهم حساب على Hostinger بالفعل؛ لا خصم على التجديد',
     shipping: 'لا ينطبق',
     combinable:
-      'يعمل فوق سعر الجمعة البيضاء في Hostinger (في اختبارنا بتاريخ 14 نوفمبر 2026 طُبّق الخصم البالغ 20% على سعر العرض)؛ لم نختبر الجمع مع كوبونات أخرى',
+      'يعمل فوق سعر الجمعة البيضاء في Hostinger (في اختبارنا بتاريخ 29 نوفمبر 2026 طُبّق الخصم البالغ 20% على سعر العرض)؛ لم نختبر الجمع مع كوبونات أخرى',
     aboutBrand:
       'Hostinger شركة استضافة مواقع تقدم باقات استضافة ومنشئ مواقع وخوادم VPS ونطاقات وبريدًا إلكترونيًا. يعمل موقع Em Casa com Cecília على Hostinger منذ عام 2024 كتطبيق Node.js. الرمز SONAR20 هو كوبون الشراكة: خصم 20% على الفترة الأولى من الشراء الجديد للعملاء الجدد والحاليين.',
     brandLogoAlt: 'شعار Hostinger',
@@ -4011,7 +4011,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'هل يعمل كوبون Hostinger SONAR20 اليوم؟',
         answer:
-          'نعم. في اختبارنا بتاريخ 14 نوفمبر 2026 خصم SONAR20 نسبة 20% من باقة Startup لمدة 48 شهرًا على موقع Hostinger العالمي. تجد تاريخ الاختبار ومبالغه في قسم «كيف اختبرنا الكوبون» في هذه الصفحة.',
+          'نعم. في اختبارنا بتاريخ 29 نوفمبر 2026 خصم SONAR20 نسبة 20% من باقة Premium لمدة 48 شهرًا على موقع Hostinger العالمي. تجد تاريخ الاختبار ومبالغه في قسم «كيف اختبرنا الكوبون» في هذه الصفحة.',
       },
       {
         question: 'هل يعمل SONAR20 للعملاء الحاليين في Hostinger؟',
@@ -4046,7 +4046,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'هل يعمل الكوبون خلال الجمعة البيضاء في Hostinger؟',
         answer:
-          'نعم. في اختبارنا بتاريخ 14 نوفمبر 2026 طُبّق خصم SONAR20 البالغ 20% على سعر الجمعة البيضاء الذي كانت Hostinger تعرضه بالفعل في السلة.',
+          'نعم. في اختبارنا بتاريخ 29 نوفمبر 2026 طُبّق خصم SONAR20 البالغ 20% على سعر الجمعة البيضاء الذي كانت Hostinger تعرضه بالفعل في السلة.',
       },
       {
         question: 'هل ينطبق الخصم على التجديدات؟',
@@ -4066,9 +4066,9 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     ],
     stacking: [{ benefit: 'promocoes', stacks: 'sim', condition: 'يُطبَّق الخصم البالغ 20% فوق السعر الترويجي الذي تعرضه Hostinger بالفعل في السلة' }],
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'hostinger-referral-code-ar', alt: 'ملخص الطلب في سلة Hostinger مع سطر Coupon applied وعلامة SONAR20' },
-    testedAt: '2026-11-14',
+    testedAt: '2026-11-29',
     testNote:
-      'طبّقنا SONAR20 في خانة "Have a coupon code?" في سلة Hostinger مع باقة Startup، وهي باقة لا يغطيها رابط الإحالة. في مدة 48 شهرًا انخفض الإجمالي من $383.52 إلى $306.82، أي بفارق $76.70: خصم 20% فوق سعر الجمعة البيضاء الذي كانت Hostinger تعرضه بالفعل.',
+      'كتبنا SONAR20 في خانة "Have a coupon code?" في سلة Hostinger على الموقع العالمي، بالدولار الأمريكي، دون رابط الإحالة ودون تسجيل الدخول. في باقة Premium لمدة 48 شهرًا انخفض الإجمالي من $95.52 إلى $76.42، أي بفارق $19.10: خصم 20% فوق سعر الجمعة البيضاء الذي كانت Hostinger تعرضه بالفعل. وفي باقة Unlimited لمدة 48 شهرًا من $133.92 إلى $107.14. وفي VPS KVM 2 من $210.96 إلى $168.77 لمدة 24 شهرًا ومن $13.99 إلى $11.19 لمدة شهر واحد.',
     codeFieldLabel: 'Have a coupon code?',
     codeInstructions: [
       'انسخ الرمز SONAR20 من البطاقة أعلاه.',

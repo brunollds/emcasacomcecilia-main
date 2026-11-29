@@ -89,3 +89,30 @@ conforme `docs/GUIA-MIDIA-EDITORIAL.md`.
 - **Tela de pagamento:** cartão, Google Pay, PayPal, Apple Pay, Pix por QR Code, boleto, NuPay e Coingate.
 - **Uso real:** usamos a hospedagem, o e-mail e o VPS da Hostinger, e este site roda lá. Não precisa perguntar de novo nos briefings. Sem números de velocidade ou tempo no ar, que não medimos.
 - **Nota fiscal (ajuda da Hostinger, 10/11):** "tax-compliant invoices" só na UE e Irlanda do Norte, na Índia e na Indonésia.
+
+## Testes de 29/11/2026 (SONAR20 digitado no carrinho, sem link e sem login)
+
+Preços de Black Friday; os 20% saíram do preço que o carrinho já mostrava.
+
+| Site | Plano | Antes | Depois |
+|---|---|---|---|
+| /br (coleta passada pelo Bruno) | Single 48 meses | R$ 287,52 | R$ 230,02 |
+| /br | Single 12 meses | R$ 143,88 | R$ 115,10 |
+| /br | Premium 48 meses | R$ 479,52 | R$ 383,62 |
+| /br | VPS KVM 2, 24 meses | R$ 1.031,76 | R$ 825,41 |
+| /br | VPS KVM 2, 12 meses | R$ 599,88 | R$ 479,90 |
+| /br | VPS KVM 2, 1 mês | R$ 56,99 | R$ 45,59 |
+| /br | Cloud Startup 1 mês | R$ 139,99 | R$ 111,99 |
+| /br | Single e Premium 1 mês | R$ 29,99 e R$ 48,99 | "O cupom é inválido" |
+| global, USD (coleta passada pelo Bruno) | Premium 48 meses | $95.52 | $76.42 |
+| global, USD | Unlimited 48 meses | $133.92 | $107.14 |
+| global, USD | VPS KVM 2, 24 meses | $210.96 | $168.77 |
+| global, USD | VPS KVM 2, 1 mês | $13.99 | $11.19 |
+| /es, EUR (sessão de cupons, Chrome) | Premium 48 meses | 85,92 € | 68,74 € |
+| /fr, /de e /it, EUR | Premium 48 meses | 95,52 € | 76,42 € |
+| /jp, JPY | Premium 48 meses | 14.352 ienes | 11.482 ienes |
+| /kr, KRW | Premium 48 meses | ₩133.392 | ₩106.714 |
+
+- Regionais: a moeda sai do cookie `currency_code` (o seletor "Moneda" do /es oferece EUR e USD); visto do Brasil, a linha de impostos ficou em zero. O /es em dólar mostrava o Premium a US$ 100,32, acima do global.
+- Sem site regional para chinês tradicional nem árabe (/tw, /cn e /ae-ar não existem; /ar é a Argentina, em espanhol; /hk existe em chinês simplificado): essas páginas seguem com o dólar do global.
+- `metaTitle` e `metaDescription` não mudam (pedido do Bruno: /en/coupons/hostinger subiu em "hostinger 20% off referral").

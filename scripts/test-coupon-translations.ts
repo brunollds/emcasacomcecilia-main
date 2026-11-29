@@ -216,8 +216,8 @@ for (const locale of TRANSLATED_LOCALES) {
   assert.equal(hostinger.offerUrl, HOSTINGER_GLOBAL_LINK, `hostinger/${locale}: link principal não é o global`);
   assert.equal(hostinger.referral, undefined, `hostinger/${locale}: loja de código sem código de indicação na página`);
   assert.equal(hostinger.codeFieldLabel, 'Have a coupon code?', `hostinger/${locale}: o campo é o do carrinho global, em inglês`);
-  assert.match(hostinger.testNote ?? '', /383[.,]52/, `hostinger/${locale}: testNote sem o teste do site global`);
-  assert.match(hostinger.testNote ?? '', /306[.,]82/, `hostinger/${locale}: testNote sem o total com o cupom`);
+  assert.match(hostinger.testNote ?? '', /95[.,]52/, `hostinger/${locale}: testNote sem o teste do site global`);
+  assert.match(hostinger.testNote ?? '', /76[.,]42/, `hostinger/${locale}: testNote sem o total com o cupom`);
   // "O que acumula" fora do PT só leva o que o teste do site global mostrou: os 20% sobre o preço promocional.
   assert.deepEqual(hostinger.stacking?.map((row) => [row.benefit, row.stacks]), [['promocoes', 'sim']], `hostinger/${locale}: "O que acumula" além do teste do site global`);
   assert.equal(hostinger.paymentPerks, undefined, `hostinger/${locale}: as vantagens de pagamento são do site brasileiro`);
