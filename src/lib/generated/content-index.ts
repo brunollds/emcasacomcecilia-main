@@ -55805,7 +55805,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "O cupom EMCASACOMCECILIA dá 15% OFF no site da Insider. A loja é confiável? CNPJ, loja física em São Paulo, trocas, garantia, frete e Reclame Aqui.",
     "publishedAt": "5 de outubro de 2026",
     "publishedAtISO": "2026-10-05",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/insider/insider-store-e-confiavel-capa-v2.webp",
@@ -55900,7 +55900,7 @@ const reviewsChunk0: unknown[] = [
           "A política de trocas e a central de ajuda da Insider publicam prazos diferentes por motivo:"
         ],
         "bullets": [
-          "Arrependimento: até 7 dias úteis após o recebimento, com o produto sem uso e etiqueta intacta.",
+          "Arrependimento: até 7 dias corridos após o recebimento, com o produto sem uso e etiqueta intacta.",
           "Insatisfação com tamanho, cor ou modelo: até 21 dias corridos após o recebimento, sem uso, com etiqueta e sem sinais de lavagem.",
           "Defeito: até 180 dias corridos após o recebimento, com fotos que mostrem o problema.",
           "Underwear, beachwear e as três undershirts: pela política comercial da loja, só trocam por defeito de fabricação, por questão de higiene. Isso convive com o direito de arrependimento da compra online; se a loja recusar, peça a justificativa por escrito.",
@@ -55922,9 +55922,9 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "A Insider tem loja física?",
         "paragraphs": [
-          "Tem. A loja fica no **MorumbiShopping**, em São Paulo (Av. Roque Petroni Júnior, 1089, lojas 108/109-S, piso superior). A provisória que funcionava ali encerrou, diz a central de ajuda, e a nova Concept Store abre de segunda a sábado, das 10h às 22h, e aos domingos e feriados, das 14h às 20h.",
-          "A loja física permite provar as peças antes de comprar, o que pode ajudar na escolha do tamanho. A central informa que aceita Pix, dinheiro e cartão de débito ou crédito, com parcelamento em até 3 vezes sem juros, e emite nota fiscal na hora.",
-          "Alguns detalhes funcionam de outro jeito na loja física. Os cupons de desconto e o cashback são exclusivos do site, então o EMCASACOMCECILIA não vale lá; as compras presenciais acumulam pontos no programa de fidelidade da marca, mas o resgate é feito pelo site. Não dá para retirar na loja um pedido feito online, e a troca precisa ser feita no mesmo canal da compra. Para quem compra na loja, a central informa 7 dias para devolução por arrependimento e 30 dias para troca por insatisfação."
+          "Tem, em duas capitais segundo a central de ajuda: no **MorumbiShopping**, em São Paulo (Av. Roque Petroni Júnior, 1089, lojas 108/109-S, piso superior, de segunda a sábado das 10h às 22h e aos domingos e feriados das 14h às 20h), e no **Shopping Leblon**, no Rio de Janeiro (Av. Afrânio de Melo Franco, 290, loja SLB1106G, 1º piso, de segunda a sábado das 10h às 22h e aos domingos e feriados das 13h às 21h).",
+          "As lojas físicas permitem provar as peças antes de comprar, o que ajuda na escolha do tamanho. A central informa que aceitam Pix, dinheiro e cartão de débito ou crédito, com parcelamento em até 3 vezes sem juros.",
+          "Alguns detalhes funcionam de outro jeito nas lojas físicas. Os cupons de desconto e o cashback são exclusivos do site, então o EMCASACOMCECILIA não vale lá; as compras presenciais acumulam pontos no programa de fidelidade da marca, com resgate pelo site. Pedidos feitos na loja online continuam sem retirada nem troca nas lojas físicas. Já quem compra em loja física abre a solicitação pelo Portal de Trocas online, com os mesmos prazos contados da data da compra."
         ]
       },
       {
@@ -55994,8 +55994,8 @@ const reviewsChunk0: unknown[] = [
           "A Insider Store é confiável? Sim. A empresa tem CNPJ ativo desde 2016, políticas publicadas e troca e devolução gratuitas, com condições por produto e motivo; no recorte de maio a outubro, tinha reputação RA1000 no Reclame Aqui. O ponto de atenção é a entrega, no capítulo sobre a reputação.",
           "Qual é o cupom da Insider? É o EMCASACOMCECILIA, com 15% OFF no site oficial da Insider, sem valor mínimo e em todas as formas de pagamento. Não vale em lançamentos, na loja física, no Mercado Livre nem em pedido pago com saldo de gift card, e a loja aceita um cupom por pedido.",
           "Qual é o CNPJ e o site oficial da Insider? O CNPJ é 26.520.188/0001-92, da Insider Comércio e Confecção de Peças do Vestuário Ltda., com sede em São Paulo. O site oficial é insiderstore.com.br, e a central de ajuda fica em suporte.insiderstore.com.br.",
-          "A Insider tem loja física? Sim, no MorumbiShopping, em São Paulo. A Concept Store abre de segunda a sábado, das 10h às 22h, e aos domingos e feriados, das 14h às 20h. O cupom não vale lá.",
-          "A troca na Insider é grátis e qual é o prazo? Sim, a troca e a devolução são gratuitas: 7 dias úteis para arrependimento, 21 dias corridos para insatisfação e 180 dias para defeito, contados do recebimento. Underwear, beachwear e undershirts só trocam por defeito; o capítulo de trocas traz o passo a passo.",
+          "A Insider tem loja física? Sim, no MorumbiShopping, em São Paulo, e no Shopping Leblon, no Rio de Janeiro, segundo a central de ajuda. O cupom não vale nas lojas físicas, e pedidos feitos no site não podem ser retirados nem trocados lá.",
+          "A troca na Insider é grátis e qual é o prazo? Sim, a troca e a devolução são gratuitas: 7 dias corridos para arrependimento, 21 dias corridos para insatisfação e 180 dias para defeito, contados do recebimento. Underwear, beachwear e undershirts só trocam por defeito; o capítulo de trocas traz o passo a passo.",
           "Como falar com a Insider? Pelo WhatsApp, o canal oficial de atendimento, de segunda a sexta, das 9h às 18h. Tenha o número do pedido, no formato IN-XXXXX, em mãos; o link fica na central de ajuda do site.",
           "Como lavar a Tech T-Shirt para manter a garantia? Siga a etiqueta: ciclo delicado em até 30 °C, com sabão neutro, sem alvejante nem amaciante, secando à sombra e sem secadora. É a condição da garantia de 2 anos contra desbotamento."
         ]
@@ -56055,7 +56055,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "EMCASACOMCECILIA dá 15% OFF na Insider. No Reclame Aqui: nota 8,9 e 90,4% de solução entre as avaliadas, de maio a outubro.",
     "publishedAt": "5 de outubro de 2026",
     "publishedAtISO": "2026-10-05",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/insider/insider-store-reclame-aqui-nota-reputacao-capa-v2.webp",
@@ -56267,7 +56267,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "Fale primeiro com a Insider pelo WhatsApp, o canal oficial de atendimento, de segunda a sexta, das 9h às 18h. Tenha em mãos o número do pedido, no formato IN-XXXXX.",
-          "Para troca ou devolução, consulte o Portal de Trocas. A central de ajuda informa 7 dias úteis para arrependimento, 21 dias corridos por insatisfação e 180 dias por defeito. Underwear, beachwear e as três undershirts só trocam por defeito pela política comercial da loja, o que convive com o direito de arrependimento da compra online.",
+          "Para troca ou devolução, consulte o Portal de Trocas. A central de ajuda informa 7 dias corridos para arrependimento, 21 dias corridos por insatisfação e 180 dias por defeito. Underwear, beachwear e as três undershirts só trocam por defeito pela política comercial da loja, o que convive com o direito de arrependimento da compra online.",
           "Em caso de defeito, fotografe a peça e a etiqueta. O portal pede pelo menos duas imagens.",
           "Se o pedido não chegar, acompanhe o rastreio e acione o atendimento assim que o prazo vencer, sem esperar semanas.",
           "Se o primeiro contato não resolver, responda no mesmo WhatsApp com o número do pedido e as fotos, e acompanhe a resposta também pelo e-mail de cadastro."
@@ -56376,7 +56376,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "O EMCASACOMCECILIA dá 15% OFF sem valor mínimo na Insider Store, testado no checkout. Veja como aplicar e onde vale: Outlet, kits e preços de Black Friday.",
     "publishedAt": "5 de outubro de 2026",
     "publishedAtISO": "2026-10-05",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "bodyDatesReason": "campanha",
     "draft": false,
     "isNew": false,
@@ -56535,7 +56535,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Se precisar trocar uma peça comprada com cupom",
         "paragraphs": [
-          "O cupom não altera os direitos de troca e devolução. A central da Insider informa 7 dias úteis para arrependimento, 21 dias corridos para insatisfação e 180 dias corridos para defeito, contados do recebimento. Nas duas primeiras, a peça precisa estar nova, sem marcas de uso e com a etiqueta. A solicitação é feita pelo titular da compra, no portal de trocas da loja. Underwear, beachwear e as três undershirts só trocam por defeito, pela política comercial da loja.",
+          "O cupom não altera os direitos de troca e devolução. A central da Insider informa 7 dias corridos para arrependimento, 21 dias corridos para insatisfação e 180 dias corridos para defeito, contados do recebimento. Nas duas primeiras, a peça precisa estar nova, sem marcas de uso e com a etiqueta. A solicitação é feita pelo titular da compra, no portal de trocas da loja. Underwear, beachwear e as três undershirts só trocam por defeito, pela política comercial da loja.",
           "Na devolução, a Insider pode oferecer um cupom no lugar do estorno. Se você aceitar essa opção, ela não pode ser desfeita depois: o cupom vale por 6 meses, é de uso único e não se soma a outros descontos. Se preferir o dinheiro de volta, escolha o estorno no fluxo da devolução."
         ],
         "links": [
@@ -59172,7 +59172,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Black Friday Insider 2026: EMCASACOMCECILIA dá 15% OFF e soma com as ofertas. No carrinho, o cupom divulgado pela própria loja deu só 5%.",
     "publishedAt": "10 de outubro de 2026",
     "publishedAtISO": "2026-10-10",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/insider/black-friday-insider-capa-v2.webp",
@@ -59194,7 +59194,7 @@ const reviewsChunk0: unknown[] = [
           "A linha feminina está em [Black Friday Insider feminino](/reviews/black-friday-insider-feminino), com as camisetas, as calcinhas e o Outlet feminino. Aqui ficam as peças masculinas.",
           "A Black Friday de 2026 é em 27 de novembro, e a Cyber Monday, em 30 de novembro. A Insider abriu a coleção Black Friday Insider 2026 ainda em outubro, com 129 produtos e uma chamada de \"até 40% OFF\". Na Black Week, a loja anuncia até 60% OFF em itens selecionados, kits com até 40% OFF, best-sellers por R$ 99 e o Compre e Ganhe, em que um best-seller leva outra peça de presente, sem data de fim publicada.",
           "A campanha anda em janelas curtas, cada uma com regra própria. Uma delas dava R$ 100 OFF em itens selecionados, aplicados automaticamente, e avisava na página do produto que esse desconto não somava com cupons; nos outros produtos do carrinho, o cupom continuava valendo.",
-          "A janela de fim de outubro trouxe frete grátis em qualquer pedido e brindes cumulativos: meias a partir de R$ 399, underwear a partir de R$ 599 e boné ou sutiã a partir de R$ 799. As condições mudam de uma janela para a outra; confira a home da loja no dia da compra.",
+          "Na leitura de 29/11/2026, a vitrine da marca rodava a janela BLACK x7, sem data de término publicada, com frete grátis anunciado em qualquer pedido e régua de brindes cumulativos contada pelo total após o cupom: meia a partir de R$ 400, underwear a partir de R$ 600 e álbum de figurinhas da marca a partir de R$ 999 segundo o regulamento. As condições mudam de uma janela para a outra; confira a home da loja no dia da compra.",
           "Nos anos anteriores, a campanha mudou de nome. Em 2024, foi a \"Loucos por conforto\", com a Narcisa Tamborindeguy, segundo reportagem do site Nosso Meio, com declarações do CEO da marca. Percentuais de anos anteriores publicados por sites de cupom ficam fora deste guia, porque a loja não os confirma."
         ],
         "image": {
@@ -59260,7 +59260,7 @@ const reviewsChunk0: unknown[] = [
         },
         "postParagraphs": [
           "Compare o kit com a peça avulsa: no preço de outubro, três Tech T-Shirts avulsas saíam por R$ 387, menos que o kit de três, a R$ 456. No fim de outubro, o kit de três mais barato estava a R$ 356, abaixo das três avulsas, e a Tech T-Shirt Gola V saía a R$ 119 na promoção do dia; a conta de cada kit está no [guia do kit Insider](/reviews/kit-insider-quando-compensa). Na Core T-Shirt foi o contrário: no kit de cinco, cada camiseta saía por R$ 161,10, abaixo do preço da avulsa.",
-          "No preço da Black Week, a Tech T-Shirt está a R$ 135 na gola U e na gola V, R$ 6 acima dos R$ 129 de outubro, e a gola V em cores selecionadas cai a R$ 99. Nos kits, o de três Tech está a R$ 375,64, contra R$ 405 de três avulsas a R$ 135. Existe outro \"Kit 3 Tech\", o Leve 3 Pague 2, de manga longa, a R$ 507, o preço riscado: confira qual dos dois você abriu.",
+          "Na leitura da campanha, a Tech T-Shirt baixou para R$ 114 na gola U (R$ 96,90 com o cupom), abaixo dos R$ 129 de outubro, e a gola V em cores selecionadas do Outlet seguia a R$ 99 (R$ 84,15 com o cupom). Nos kits, o de três Tech estava a R$ 312,62 (R$ 265,73 com o cupom, ou R$ 88,58 por peça) e o de cinco a R$ 517,67 (R$ 440,02 com o cupom, ou R$ 88,00 por peça). Existe outro \"Kit 3 Tech\", o Leve 3 Pague 2, de manga longa, a R$ 507: confira qual dos dois você abriu.",
           "Use a tabela como referência histórica e compare a mesma peça, cor, tamanho e quantidade. Depois, confira o total com os descontos aplicáveis e o frete, porque o selo de promoção, sozinho, não mostra se a compra ficou mais barata. Os preços mudam ao longo da campanha: confira no site no dia.",
           "Para saber o que comprar agora, peça por peça, veja [O que comprar na Insider na Black Friday](/reviews/promocao-insider-selecao-com-cupom): a seleção traz o preço conferido na sacola, o total com o cupom EMCASACOMCECILIA e a conta dos kits e do frete."
         ]
@@ -59316,13 +59316,13 @@ const reviewsChunk0: unknown[] = [
         "bullets": [
           "**Cupom:** o EMCASACOMCECILIA dá 15% OFF na loja online, sem valor mínimo, com todas as formas de pagamento, e soma com os preços da Black Friday, salvo quando a promoção disser o contrário. A loja aceita um cupom por pedido. Não vale na loja física, no Mercado Livre nem em pedido pago com saldo de gift card. O botão da parceria já leva o cupom ao carrinho; se entrar por outro caminho, cole o código no campo \"Cupom de desconto ou Gift Card\" e confira a linha do código em cada item.",
           "**Esquenta (teste no carrinho):** o cupom entrou por cima dos preços da campanha. A [Tech T-Shirt](https://creators.insiderstore.com.br/axB7p3y), de R$ 169 por R$ 129 no site, saiu por R$ 109,65, e no Outlet o desconto também entrou por cima do preço riscado. A loja aceita um cupom por pedido: compare o resultado dos 15% com as condições da campanha da própria Insider antes de pagar.",
-          "**Compre 1, Ganhe 1 (teste no carrinho):** o banner da loja manda usar o cupom da campanha, que deu 5%. No kit Daily T-shirt + Cueca Boxer Comfort, de R$ 139 com a cueca grátis, esse cupom deixou o total em R$ 132,05; o EMCASACOMCECILIA deixou em R$ 118,15, com a cueca grátis mantida. Como a loja aceita um cupom por pedido, fique com o EMCASACOMCECILIA.",
+          "**Compre e Ganhe (teste no carrinho):** nos combos em que um best-seller leva outra peça de presente, o EMCASACOMCECILIA tirou 15% do item pago e manteve o brinde a R$ 0: o Casaco Feminino Wingsuit com a blusa The Perfect Top grátis caiu de R$ 499,00 para R$ 424,15, e o kit Daily T-shirt + Cueca Boxer Comfort caiu de R$ 139,00 para R$ 118,15. Como a loja aceita um cupom por pedido, fique com o EMCASACOMCECILIA.",
           "**Promoção com regra própria:** quando a página do produto avisa que o desconto não acumula com cupons, como na promoção de R$ 100 OFF, o cupom não entra naquele item, mas continua valendo nos outros do carrinho.",
           "**Lançamentos:** nos primeiros dias, o lançamento pode ficar fora do cupom. Depois, mesmo com a etiqueta de lançamento, o desconto entra: no nosso teste, a Tech T-Shirt recebeu os 15%. O resumo do pedido mostra a linha do cupom em cada item que entrou nele.",
-          "**Daily:** em outubro a camiseta Daily ficava de fora do cupom; no teste de novembro o cupom entrou nela, e a Daily, de R$ 104, saiu por R$ 88,40. Com a Tech T-Shirt e a Undershirt Antissuor Moderado, o pedido de R$ 398 caiu para R$ 338,30, abaixo de R$ 399, sem frete grátis. Confira a linha do código em cada item no resumo.",
+          "**Daily e Cueca Slip:** em outubro a camiseta Daily ficava de fora do cupom; no teste da campanha o cupom entrou nas duas versões da Daily (de R$ 104,00 por R$ 88,40 cada) e na Cueca Slip (de R$ 75,00 por R$ 63,75). Confira sempre a linha do código e o desconto em cada item no resumo.",
           "**Pix:** o desconto do Pix aparece no checkout e soma com o cupom. Os termos de uso trazem ainda o Pix parcelado em até 4 vezes sem juros; o checkout mostra se o desconto vale nessa opção. O desconto do Pix não vale na compra de gift card.",
           "**Cartão e boleto:** cartão em até 3 vezes sem juros, ou de 4 a 10 vezes com juros, e boleto à vista.",
-          "**Frete grátis:** a partir de R$ 399, valor contado depois do desconto do cupom. Em algumas janelas da campanha, como a de fim de outubro, o frete foi grátis em qualquer pedido.",
+          "**Frete grátis e régua de brindes:** pela política regular da loja, o frete grátis começa em R$ 399, contados depois do cupom. Na janela BLACK x7 testada na sacola, uma modalidade padrão apareceu grátis mesmo em R$ 363 pós-cupom no CEP simulado (enquanto a expressa custava R$ 20), e a régua de brindes cumulativos contava o valor pós-cupom.",
           "**Exemplo:** quatro Tech T-Shirts e duas [cuecas Comfort](https://creators.insiderstore.com.br/ptFyZqS) somavam R$ 674 em outubro. O cupom tira R$ 101,10, e o pedido fica em R$ 572,90, ainda acima dos R$ 399 do frete grátis. No Pix, entra também o desconto da loja, que o resumo do checkout mostra antes de pagar."
         ],
         "links": [
@@ -59341,19 +59341,19 @@ const reviewsChunk0: unknown[] = [
         "image": {
           "src": "/images/reviews/insider/insider-troca-devolucao-prazos.webp",
           "alt": "Três cartões com os prazos da Insider: 7 para desistir da compra, 21 para trocar por insatisfação e 180 para defeito",
-          "caption": "Na compra online: 7 dias úteis para desistir, 21 dias corridos para trocar ou devolver por insatisfação e 180 dias para defeito de fabricação.",
+          "caption": "Na compra online: 7 dias corridos para desistir, 21 dias corridos para trocar ou devolver por insatisfação e 180 dias para defeito de fabricação.",
           "objectFit": "contain",
           "aspectRatio": 1.7778
         },
         "bullets": [
-          "**Arrependimento:** até 7 dias úteis depois do recebimento, com a peça sem uso e com a etiqueta.",
+          "**Arrependimento:** até 7 dias corridos depois do recebimento, com a peça sem uso e com a etiqueta.",
           "**Insatisfação (tamanho, cor ou modelo):** até 21 dias corridos depois do recebimento, com a peça sem uso, com a etiqueta e sem sinal de lavagem.",
           "**Defeito:** até 180 dias corridos depois do recebimento, com fotos do defeito.",
           "**Como pedir:** pelo portal de trocas do site, feito pelo titular da compra. A troca é grátis.",
           "**Underwear, moda praia e undershirts:** pela política comercial da loja, a troca é só por defeito, e tamanho, cor ou modelo não entram. Isso convive com o direito de arrependimento da compra online, no prazo acima.",
           "**Brinde:** se o pedido veio com brinde e você devolve o produto, o brinde volta junto.",
-          "**Troca de presente:** quem ganhou pede a troca, sem nota fiscal e sem a embalagem original, e recebe um vale-troca no valor do item para usar no site. O prazo é de 21 dias corridos depois da entrega, com a peça sem uso, sem sinal de lavagem e com a etiqueta.",
-          "**Atenção ao prazo:** os 21 dias contam da entrega, não do Natal. Um presente entregue em 1º de dezembro tem troca até 22 de dezembro."
+          "**Troca de presente:** é obrigatório marcar a opção de presente no checkout ao fechar a compra. Quem ganhou abre o pedido pelo Formulário de Troca de Presente, sem nota fiscal nem embalagem original, e recebe um vale-troca no valor da peça, válido só no site (não nas lojas físicas), com a peça sem uso, sem sinal de lavagem e com a etiqueta.",
+          "**Prazo de Natal:** o prazo padrão é de 21 dias corridos depois da entrega; para compras elegíveis à campanha de Natal segundo a Insider, a solicitação vai até 1º de janeiro de 2027."
         ],
         "links": [
           {
@@ -59365,8 +59365,8 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Loja física: o cupom não vale lá",
         "paragraphs": [
-          "A Insider tem uma Concept Store no MorumbiShopping, em São Paulo, onde dá para ver e provar as peças. A central de ajuda da loja informa que cupons e cashback valem só no site, então o EMCASACOMCECILIA não entra nas compras feitas ali.",
-          "Pedidos feitos no site também não podem ser retirados nem trocados na loja física: a troca segue pelo portal online."
+          "A Insider tem lojas físicas no MorumbiShopping, em São Paulo, e no Shopping Leblon, no Rio de Janeiro, onde dá para ver e provar as peças. A central de ajuda da loja informa que cupons e cashback valem só no site, então o EMCASACOMCECILIA não entra nas compras feitas ali.",
+          "Pedidos feitos no site continuam sem retirada nem troca nas lojas físicas; já compras presenciais abrem solicitação pelo Portal de Trocas online, com os prazos contados da data da compra."
         ]
       },
       {
@@ -59444,9 +59444,9 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Vale comprar na Black Week da Insider?",
         "paragraphs": [
-          "Vale para quem já ia comprar e deixou a Black Week definir só o momento. A Tech T-Shirt está a R$ 135 no preço cheio da campanha e a R$ 99 na gola V de cores selecionadas; a cueca, a R$ 79, e os kits dão poucos reais por peça. Com o cupom, o total cai mais 15%, e o frete grátis começa em R$ 399 depois do desconto."
+          "Vale para quem já ia comprar e aproveita a queda das peças principais somada ao cupom: a Tech T-Shirt baixou para R$ 114 (R$ 96,90 com o EMCASACOMCECILIA), abaixo dos R$ 129 de outubro, e os kits de três e cinco derrubam ainda mais a conta por unidade. Na cueca, a avulsa segue a R$ 79 e os kits tiram poucos reais por peça."
         ],
-        "emphasis": "Compare a Black Week com o preço de outubro antes de pagar: a Tech T-Shirt custava R$ 129 e hoje está a R$ 135, e só a gola V de cores selecionadas fica abaixo disso.",
+        "emphasis": "Compare a campanha com o preço de outubro antes de pagar: na gola U, os R$ 114 já batem os R$ 129 de outubro, e o kit de cinco leva cada peça a R$ 88,00 com o cupom.",
         "links": [
           {
             "label": "Ver Tech T-Shirt na Insider",
@@ -59465,9 +59465,9 @@ const reviewsChunk0: unknown[] = [
           "Quando começa e quanto dura a Black Friday da Insider? Já começou, com a Black Week em até 60% OFF em itens selecionados e kits com até 40% OFF, em janelas curtas que mudam ao longo de novembro, até a última sexta-feira do mês, dia 27, e a Cyber Monday, na segunda seguinte. A loja não publicou data de fim.",
           "Qual é o cupom da Insider? É o EMCASACOMCECILIA, com 15% OFF no site oficial da Insider, sem valor mínimo e em todas as formas de pagamento. Não vale em lançamentos, na loja física, no Mercado Livre nem em pedido pago com saldo de gift card, e a loja aceita um cupom por pedido.",
           "O cupom soma com os preços da Black Friday da Insider? Soma, salvo quando a promoção disser o contrário, e o desconto do Pix aparece no checkout e soma com o cupom. O capítulo \"Cupom, Pix e frete grátis: o que soma\" traz os testes, inclusive o do Compre e Ganhe, em que o cupom da campanha deu menos que o EMCASACOMCECILIA.",
-          "Quanto custa a Tech T-Shirt na Black Friday? Na Black Week, R$ 135, e R$ 99 na gola V de cores selecionadas; em outubro, R$ 129. Os preços mudam durante a campanha, então confira a peça e a linha do cupom no carrinho de hoje.",
-          "O kit de Tech T-Shirt compensa? Contra a avulsa de R$ 135, sim: o kit de três sai mais barato por peça. Cuidado com o outro \"Kit 3 Tech\", o Leve 3 Pague 2, que custa bem mais. A conta está no capítulo \"Tech T-Shirt e kits: Black Week e outubro\".",
-          "Dá para trocar presente da Insider? Dá. Quem ganhou pede a troca, sem nota fiscal, e recebe um vale-troca no valor do item, em até 21 dias corridos depois da entrega. Underwear, moda praia e undershirts só trocam por defeito, pela política comercial da loja; o arrependimento da compra online segue valendo.",
+          "Quanto custa a Tech T-Shirt na Black Friday? Na janela atual da campanha, R$ 114 na gola U (R$ 96,90 com o cupom) e R$ 99 em cores selecionadas do Outlet; em outubro, custava R$ 129. Os preços mudam durante a campanha, então confira a peça e a linha do cupom no carrinho de hoje.",
+          "O kit de Tech T-Shirt compensa? Contra a avulsa de R$ 114, sim: os kits de três e de cinco saem mais baratos por peça. Cuidado com o outro \"Kit 3 Tech\", o Leve 3 Pague 2 de manga longa, que custa bem mais. A conta está no capítulo \"Tech T-Shirt e kits: Black Week e outubro\".",
+          "Dá para trocar presente da Insider? Dá, desde que quem comprou marque a opção de presente no checkout. Quem ganhou pede pelo Formulário de Troca de Presente, sem nota fiscal, e recebe um vale-troca válido só no site: o prazo padrão é de 21 dias corridos da entrega, com prazo estendido pós-Natal nas compras elegíveis segundo a loja. Underwear, moda praia e undershirts só trocam por defeito, pela política comercial da loja; o arrependimento da compra online segue valendo.",
           "Até quando comprar para chegar antes do Natal? Pela nossa conta com os prazos do frete grátis que o carrinho mostrou em outubro e um dia útil de folga, a data limite varia por capital: a tabela do capítulo \"Entrega e prazo para o Natal\" traz o dia de cada uma, de meados de dezembro em São Paulo ao fim de novembro em Manaus."
         ]
       }
@@ -59507,7 +59507,7 @@ const reviewsChunk0: unknown[] = [
         "Você compra cueca em kit, onde o preço por peça fica abaixo da avulsa."
       ],
       "skipIf": [
-        "Você só quer o selo de campanha: a Tech T-Shirt custava menos em outubro do que o preço cheio de hoje.",
+        "Você só olha o selo de campanha sem conferir cor e tamanho na sacola: os preços variam dentro da mesma linha.",
         "Você precisa do pedido antes do Natal e não tem folga: a entrega pode esticar na Black Friday."
       ]
     }
@@ -59532,7 +59532,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Black Friday Insider 2026 feminino: EMCASACOMCECILIA dá 15% OFF e soma com as ofertas. No carrinho, o cupom divulgado pela loja deu só 5%.",
     "publishedAt": "3 de novembro de 2026",
     "publishedAtISO": "2026-11-03",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/insider/black-friday-insider-feminino-capa-v2.webp",
@@ -59552,7 +59552,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Quando começa e até quando vai a Black Friday da Insider?",
         "paragraphs": [
           "A Black Friday de 2026 cai em 27 de novembro, e a Cyber Monday, em 30 de novembro. A Insider abriu a coleção Black Friday Insider 2026 ainda em outubro, com 129 produtos e a chamada de \"até 40% OFF\". Na Black Week, a loja anuncia até 60% OFF em itens selecionados, kits com até 40% OFF, best-sellers por R$ 99 e o Compre e Ganhe, em que um best-seller leva outra peça de presente, sem data de fim publicada.",
-          "A campanha anda em janelas curtas, cada uma com regra própria. Uma delas dava R$ 100 OFF em itens selecionados, aplicados sozinhos no carrinho, e avisava na página do produto que esse desconto não somava com cupons; nos outros itens do pedido, o cupom seguia valendo. A janela de fim de outubro trouxe frete grátis em qualquer pedido e brindes por faixa de valor: meias a partir de R$ 399, underwear a partir de R$ 599 e boné ou sutiã a partir de R$ 799. Confira a home da loja no dia da compra, porque as condições trocam de uma janela para a outra.",
+          "A campanha anda em janelas curtas, cada uma com regra própria. Uma delas dava R$ 100 OFF em itens selecionados, aplicados sozinhos no carrinho, e avisava na página do produto que esse desconto não somava com cupons; nos outros itens do pedido, o cupom seguia valendo. Na leitura de 29/11/2026, a vitrine rodava a janela BLACK x7, sem data de término publicada, com frete grátis anunciado em qualquer pedido e régua de brindes cumulativos contada pelo total após o cupom: meia a partir de R$ 400, underwear a partir de R$ 600 e álbum de figurinhas a partir de R$ 999 segundo o regulamento. Confira a home da loja no dia da compra, porque as condições trocam de uma janela para a outra.",
           "As peças masculinas, com a Tech T-Shirt gola U, os kits e as cuecas, estão em [Black Friday Insider masculino](/reviews/black-friday-insider)."
         ]
       },
@@ -59631,8 +59631,8 @@ const reviewsChunk0: unknown[] = [
         },
         "postParagraphs": [
           "O kit de três Tech femininas saía a R$ 118,50 por camiseta, contra R$ 129 da avulsa: economia de R$ 31,50 no kit. No de cinco, cada uma saía por R$ 108,88. O Kit 3 Daily quase empata com as avulsas, R$ 290,76 contra R$ 297. A conta de cada kit está no [guia do kit Insider](/reviews/kit-insider-quando-compensa); as diferenças de tecido e caimento entre as linhas, em [Camiseta feminina Insider: qual escolher](/reviews/camiseta-feminina-insider-qual-escolher).",
-          "No preço da Black Week, a Tech T-Shirt feminina de cores selecionadas está a R$ 99, abaixo dos R$ 129 de outubro; a gola V, a R$ 104, e a manga longa, a R$ 143. O Kit 3 Tech feminina está a R$ 375,64 e o de cinco, a R$ 520,76: R$ 125,21 e R$ 104,15 por peça. Com a avulsa de cores selecionadas a R$ 99, o kit fica mais caro por peça; veja se a sua cor está na seleção antes de fechar o kit.",
-          "Com o cupom, a Gola V de R$ 129 sai por R$ 109,65 e a Manga Longa de R$ 199, por R$ 169,15. A Tech feminina, a NEXTECH, a [The Perfect Top T-Shirt](https://creators.insiderstore.com.br/ZxySZ23) e as Skin Cropped aparecem na loja com a etiqueta de lançamento, e o cupom pode ficar de fora delas nos primeiros dias: o resumo do carrinho mostra a linha do cupom em cada item que entrou. A [Daily masculina](https://creators.insiderstore.com.br/bRopqTz) ficava de fora do cupom em outubro; no teste de novembro o cupom entrou na Daily, e a camiseta de R$ 104 saiu por R$ 88,40. Confira a linha do código no resumo, na masculina e na feminina. Os preços mudam ao longo da campanha: confira no site no dia.",
+          "Na leitura da campanha, a Tech T-Shirt feminina baixou para R$ 114 (R$ 96,90 com o cupom), abaixo dos R$ 129 de outubro, e a seleção do Outlet segue a R$ 99 (R$ 84,15 com o cupom); a Gola V feminina está a R$ 135 (R$ 114,75 com o cupom). O Kit 3 Tech feminina baixou para R$ 312,62 (R$ 265,73 com o cupom, ou R$ 88,58 por peça) e o de cinco para R$ 517,67 (R$ 440,02 com o cupom, ou R$ 88,00 por peça). Se a sua cor estiver na seleção a R$ 99, a avulsa ainda ganha do kit por alguns reais; nas cores regulares a R$ 114, o kit sai mais em conta.",
+          "A Tech feminina, a NEXTECH, a [The Perfect Top T-Shirt](https://creators.insiderstore.com.br/ZxySZ23) e as Skin Cropped aparecem na loja com a etiqueta de lançamento, e o cupom pode ficar de fora delas nos primeiros dias: o resumo do carrinho mostra a linha do cupom em cada item que entrou. Na Daily, que ficava de fora do cupom em outubro, o EMCASACOMCECILIA entrou no teste da campanha tanto na [Daily feminina](https://creators.insiderstore.com.br/tEKRhLY) quanto na [Daily masculina](https://creators.insiderstore.com.br/bRopqTz), baixando cada uma de R$ 104,00 para R$ 88,40. Confira a linha do código no resumo antes de pagar.",
           "Para saber o que comprar agora, peça por peça, veja [O que comprar na Insider na Black Friday](/reviews/promocao-insider-selecao-com-cupom): a seleção traz calcinhas, blusas, vestidos e o casaco com o preço conferido na sacola e o total com o cupom EMCASACOMCECILIA."
         ]
       },
@@ -59718,14 +59718,14 @@ const reviewsChunk0: unknown[] = [
         "heading": "Cupom, Pix e frete grátis: o que soma",
         "bullets": [
           "**Cupom:** o EMCASACOMCECILIA dá 15% OFF na loja online, sem valor mínimo, com todas as formas de pagamento, e soma com os preços da Black Friday, salvo quando a promoção disser o contrário. A loja aceita um cupom por pedido. Não vale na loja física, no Mercado Livre nem em pedido pago com saldo de gift card. O botão da parceria já leva o cupom ao carrinho; se entrar por outro caminho, cole o código no campo \"Cupom de desconto ou Gift Card\" e confira a linha do código em cada item.",
-          "**Compre 1, Ganhe 1 (teste no carrinho):** o banner da loja manda usar o cupom da campanha, que deu 5%. No kit Daily T-shirt + Cueca Boxer Comfort, de R$ 139 com a cueca grátis, esse cupom deixou o total em R$ 132,05; o EMCASACOMCECILIA deixou em R$ 118,15, com a cueca grátis mantida. Como a loja aceita um cupom por pedido, fique com o EMCASACOMCECILIA.",
+          "**Compre e Ganhe (teste no carrinho):** nos combos em que um best-seller leva outra peça de presente, o EMCASACOMCECILIA tirou 15% da peça paga e manteve o brinde a R$ 0: o Casaco Feminino Wingsuit com a blusa The Perfect Top grátis caiu de R$ 499,00 para R$ 424,15, e o kit Daily T-shirt + Cueca Boxer Comfort caiu de R$ 139,00 para R$ 118,15. Como a loja aceita um cupom por pedido, fique com o EMCASACOMCECILIA.",
           "**Teste no carrinho:** no fim de outubro, a [Calça Pantalona InLounge](https://creators.insiderstore.com.br/n8gNau3), de R$ 299 por R$ 179 no Outlet, saiu por R$ 152,15 com o cupom. Ele também entrou em peças com etiqueta de lançamento, como os [sutiãs Nakedfeel](https://creators.insiderstore.com.br/eh8ym4n) e o [Perfect Body Manga Longa](https://creators.insiderstore.com.br/nn8AbUa).",
           "**Promoção com regra própria:** quando a página do produto avisa que o desconto não acumula com cupons, como na janela de R$ 100 OFF, o cupom não entra naquele item, mas continua valendo nos outros do carrinho.",
           "**Pix:** o desconto do Pix aparece no checkout e soma com o cupom, também na coleção da Black Friday. O desconto do Pix não vale em gift card.",
           "**Cartão e boleto:** cartão em até 3 vezes sem juros, ou de 4 a 10 vezes com juros, e boleto à vista.",
-          "**Frete grátis:** a partir de R$ 399, valor contado depois do desconto do cupom. Em algumas janelas da campanha, como a de fim de outubro, o frete foi grátis em qualquer pedido.",
+          "**Frete grátis e régua de brindes:** pela política regular da loja, o frete grátis começa em R$ 399, contados depois do cupom. Na janela BLACK x7 testada na sacola, uma modalidade padrão apareceu grátis mesmo em R$ 363 pós-cupom no CEP simulado (enquanto a expressa custava R$ 20), e a régua de brindes cumulativos contava o valor pós-cupom.",
           "**Exemplo:** três [Tech femininas](https://creators.insiderstore.com.br/52ZMYx2) avulsas e o [Kit 3 Calcinhas Brief](https://creators.insiderstore.com.br/x4Qv8HF), nos preços de outubro, somam R$ 526,90. O cupom tira R$ 79,04, e o pedido fica em R$ 447,86, ainda acima dos R$ 399 do frete grátis. No Pix, entra também o desconto da loja, que o resumo do checkout mostra antes de pagar.",
-          "**Loja física:** o cupom não vale na Concept Store do MorumbiShopping, em São Paulo. Cupons e cashback são só do site, e pedidos do site não são retirados nem trocados lá."
+          "**Lojas físicas:** o cupom não vale nas lojas do MorumbiShopping, em São Paulo, nem do Shopping Leblon, no Rio de Janeiro. Cupons e cashback são só do site, pedidos do site não são retirados nem trocados nas lojas físicas, e compras presenciais abrem troca pelo Portal de Trocas online."
         ],
         "links": [
           {
@@ -59741,8 +59741,8 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Trocas e presente",
         "paragraphs": [
-          "A troca é grátis e sai pelo portal de trocas do site, pelo titular da compra. Por arrependimento, o prazo é de 7 dias úteis depois do recebimento; por tamanho, cor ou modelo, 21 dias corridos, com a peça sem uso, com etiqueta e sem sinal de lavagem; por defeito, 180 dias, com fotos. Calcinhas, sutiãs e moda praia não têm troca voluntária, só por defeito: é a política comercial da loja, e vale para cada peça de um kit; o arrependimento da compra online segue valendo no prazo acima.",
-          "Para presente, quem ganhou pede a troca sem nota fiscal e sem a embalagem, e recebe um vale-troca no valor do item para usar no site, em até 21 dias corridos depois da entrega. O prazo conta da entrega, não do Natal. Se o pedido veio com brinde e a peça volta, o brinde volta junto.",
+          "A troca é grátis e sai pelo portal de trocas do site, pelo titular da compra. Por arrependimento, o prazo é de 7 dias corridos depois do recebimento; por tamanho, cor ou modelo, 21 dias corridos, com a peça sem uso, com etiqueta e sem sinal de lavagem; por defeito, 180 dias, com fotos. Calcinhas, sutiãs e moda praia não têm troca voluntária, só por defeito: é a política comercial da loja, e vale para cada peça de um kit; o arrependimento da compra online segue valendo no prazo acima.",
+          "Para presente, é obrigatório marcar a opção de presente no checkout ao fechar a compra. Quem ganhou abre o pedido pelo Formulário de Troca de Presente, sem nota fiscal nem embalagem original, e recebe um vale-troca no valor do item válido só no site (não nas lojas físicas): o prazo padrão é de 21 dias corridos depois da entrega, e para compras elegíveis à campanha de Natal segundo a Insider a solicitação vai até 1º de janeiro de 2027. Se o pedido veio com brinde e a peça volta, o brinde volta junto.",
           "Antes de escolher o tamanho, use a [tabela de medidas Insider](/reviews/tabela-de-medidas-insider): a [Tech feminina](https://creators.insiderstore.com.br/52ZMYx2) vai do PP ao XGG, com caimento levemente ajustado, sem comprimir, e a tabela mede o busto e a largura da peça deitada. A [Gola V feminina](https://creators.insiderstore.com.br/hwvgusR) vai do PP ao GG."
         ],
         "image": {
@@ -59796,10 +59796,10 @@ const reviewsChunk0: unknown[] = [
           "Quando começa e quanto dura a Black Friday da Insider? Já começou, com a Black Week em até 60% OFF em itens selecionados e kits com até 40% OFF, em janelas curtas que mudam ao longo de novembro, até a última sexta-feira do mês, dia 27, e a Cyber Monday, na segunda seguinte. A loja não publicou data de fim.",
           "Qual é o cupom da Insider? É o EMCASACOMCECILIA, com 15% OFF no site oficial da Insider, sem valor mínimo e em todas as formas de pagamento. Não vale em lançamentos, na loja física, no Mercado Livre nem em pedido pago com saldo de gift card, e a loja aceita um cupom por pedido.",
           "O cupom soma com o Outlet e com os preços da Black Friday? Soma, salvo quando a promoção disser o contrário, e o desconto do Pix aparece no checkout e soma com o cupom. O teste com a Calça Pantalona InLounge no Outlet e o do Compre e Ganhe estão no capítulo \"Cupom, Pix e frete grátis: o que soma\".",
-          "Quanto custa a Tech T-Shirt feminina na Black Friday? Na Black Week, a de cores selecionadas está a R$ 99; em outubro, custava R$ 129. Algumas peças aparecem com a etiqueta de lançamento, e o carrinho mostra se o desconto entrou: confira a linha do cupom em cada item.",
+          "Quanto custa a Tech T-Shirt feminina na Black Friday? Na janela atual da campanha, a regular está a R$ 114 (R$ 96,90 com o cupom) e a de cores selecionadas no Outlet a R$ 99 (R$ 84,15 com o cupom); em outubro, a regular custava R$ 129. Algumas peças aparecem com a etiqueta de lançamento, e o carrinho mostra se o desconto entrou: confira a linha do cupom em cada item.",
           "Qual tamanho da Tech T-Shirt feminina escolher? A loja descreve o caimento como levemente ajustado, sem comprimir, do PP ao XGG. Meça uma camiseta sua deitada e compare o busto e a largura com a tabela oficial, que está no [guia de medidas Insider](/reviews/tabela-de-medidas-insider). Camiseta troca por tamanho em 21 dias corridos; calcinha e sutiã, não.",
           "O kit de calcinhas compensa? Nem sempre: na Black Week, os kits de Brief ficaram mais caros por peça que a avulsa de outubro, e os de Minimal, String e Safe seguem mais baratos. O kit é fechado, sem escolha de tamanho e com no máximo duas cores no de cinco, e só troca por defeito. A conta está em \"Calcinhas, sutiãs e underwear feminino\".",
-          "Dá para trocar presente da Insider? Dá. Quem ganhou pede a troca, sem nota fiscal, e recebe um vale-troca no valor do item, em até 21 dias corridos depois da entrega. Calcinhas, sutiãs e moda praia não têm troca voluntária, só por defeito, pela política comercial da loja."
+          "Dá para trocar presente da Insider? Dá, desde que quem comprou marque a opção de presente no checkout. Quem ganhou pede pelo Formulário de Troca de Presente, sem nota fiscal, e recebe um vale-troca válido só no site: o prazo padrão é de 21 dias corridos da entrega, com prazo estendido pós-Natal nas compras elegíveis segundo a loja. Calcinhas, sutiãs e moda praia não têm troca voluntária, só por defeito, pela política comercial da loja."
         ]
       }
     ],
@@ -77289,7 +77289,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Tabela de medidas Insider em texto, com o cupom EMCASACOMCECILIA de 15% OFF: Tech T-Shirt, Daily, Core, feminina, cueca e calcinha, e como medir.",
     "publishedAt": "12 de outubro de 2026",
     "publishedAtISO": "2026-10-12",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/insider/tabela-de-medidas-insider-capa-v2.webp",
@@ -78292,7 +78292,8 @@ const reviewsChunk0: unknown[] = [
           "Qual é a tabela de medidas das camisetas da Insider? Na Tech T-Shirt masculina, o M tem 70,5 cm de altura, 52 cm de largura e 22 cm de manga, e o G tem 72, 54 e 23,5 cm; a feminina acrescenta o busto. As tabelas de cada linha estão neste guia.",
           "Qual a tabela de medidas da cueca Insider? As cuecas Comfort e Performance usam a mesma tabela, com cintura, quadril e barra do PP ao XXGG, e a cintura vai de 31 a 43 cm, medida de lateral a lateral.",
           "A roupa da Insider encolhe? Segundo a central de ajuda, a Tech T-Shirt e a Core podem encolher até 8%, a Daily até 4% e a cueca Comfort até 7%; o capítulo de encolhimento explica o que isso pesa na troca.",
-          "Posso trocar se errar o tamanho? Camiseta troca em até 21 dias corridos depois do recebimento, sem uso, com etiqueta e sem sinais de lavagem, e a troca é gratuita. Cueca, calcinha e undershirt só trocam por defeito."
+          "Posso trocar se errar o tamanho? Camiseta troca em até 21 dias corridos depois do recebimento, sem uso, com etiqueta e sem sinais de lavagem, e a troca é gratuita. Cueca, calcinha e undershirt só trocam por defeito.",
+          "Como funciona o Provador Virtual da Insider? Na página da peça, a ferramenta pede altura, peso e as medidas de busto, cintura e quadril para sugerir um tamanho. A própria Insider recomenda conferir também a tabela de medidas da peça antes de fechar, porque o caimento muda de uma linha para outra."
         ]
       }
     ],
@@ -78355,7 +78356,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "O cupom EMCASACOMCECILIA dá 15% OFF na Insider. Vale a pena? O que a marca vende, a garantia da Tech T-Shirt, onde comprar e as regras de troca.",
     "publishedAt": "12 de outubro de 2026",
     "publishedAtISO": "2026-10-12",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/insider/insider-vale-a-pena-capa-v2.webp",
@@ -78474,7 +78475,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Onde comprar: site, loja física ou Mercado Livre",
         "paragraphs": [
-          "O site é o único lugar onde o cupom vale, e é onde a troca é mais simples. Para quem quer ver a peça antes, a Concept Store fica no MorumbiShopping, em São Paulo. Lá o cupom e o cashback não valem, a compra acumula pontos de fidelidade para resgatar no site, e a troca é feita no mesmo canal da compra.",
+          "O site é o único lugar onde o cupom vale, e é onde a troca é mais simples. Para quem quer ver a peça antes, a Insider tem lojas físicas no MorumbiShopping, em São Paulo, e no Shopping Leblon, no Rio de Janeiro. Lá o cupom e o cashback não valem, pedidos feitos no site não podem ser retirados nem trocados, e compras presenciais abrem troca pelo Portal de Trocas com os prazos contados da compra.",
           "No Mercado Livre, a Insider tem [loja oficial](https://meli.la/12dWwH8), com o preço do anúncio e sem o cupom. Compare o total com frete nos dois canais; o guia [Insider no Mercado Livre ou no site](/reviews/insider-mercado-livre-ou-site) mostra os critérios dessa escolha.",
           "O Outlet tem peças com desconto e grade curta: veja o [Outlet masculino](/reviews/outlet-insider-masculino-vale-a-pena) e o [Outlet feminino](/reviews/outlet-insider-feminino-vale-a-pena)."
         ]
@@ -78482,13 +78483,13 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Troca, devolução e garantia",
         "paragraphs": [
-          "Na compra online, a Insider aceita o arrependimento em até 7 dias úteis e a troca por insatisfação em até 21 dias corridos, pelo mesmo modelo em outra cor ou tamanho (se houver estoque) ou com estorno, com a peça sem uso, com etiqueta e sem sinais de lavagem. Defeito tem 180 dias, com fotos. Toda troca e devolução é gratuita.",
+          "Na compra online, a Insider aceita o arrependimento em até 7 dias corridos e a troca por insatisfação em até 21 dias corridos, pelo mesmo modelo em outra cor ou tamanho (se houver estoque) ou com estorno, com a peça sem uso, com etiqueta e sem sinais de lavagem. Defeito tem 180 dias, com fotos. Toda troca e devolução é gratuita.",
           "Na política comercial da Insider, underwear, moda praia e as três undershirts antissuor têm troca só por defeito de fabricação, e isso convive com o direito de arrependimento da compra online. Antes de escolher o tamanho, compare as medidas da peça."
         ],
         "image": {
           "src": "/images/reviews/insider/insider-troca-devolucao-prazos.webp",
           "alt": "Três cartões com os prazos da Insider: 7 para desistir da compra, 21 para trocar por insatisfação e 180 para defeito",
-          "caption": "Na compra online: 7 dias úteis para desistir, 21 dias corridos para trocar ou devolver por insatisfação e 180 dias para defeito de fabricação.",
+          "caption": "Na compra online: 7 dias corridos para desistir, 21 dias corridos para trocar ou devolver por insatisfação e 180 dias para defeito de fabricação.",
           "objectFit": "contain",
           "aspectRatio": 1.7778
         }
@@ -78568,6 +78569,9 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "kit-insider-quando-compensa"
+      },
+      {
+        "slug": "insider-ou-minimal-club"
       }
     ]
   },
@@ -99734,7 +99738,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "EMCASACOMCECILIA dá 15% OFF na Insider. O que comprar na Black Friday: 16 peças e os kits com o preço conferido na sacola e a conta do frete.",
     "publishedAt": "15 de outubro de 2026",
     "publishedAtISO": "2026-10-15",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/insider/promocao-insider-selecao-com-cupom-capa-v2.webp",
@@ -99772,13 +99776,13 @@ const reviewsChunk0: unknown[] = [
         "heading": "Kits: quando a conta por peça ganha",
         "paragraphs": [
           "Em camiseta e cueca, o kit baixa o preço de cada peça e ainda pode levar o pedido ao frete grátis; na calcinha Brief, a conta já não fecha, como a tabela mostra. O nome de cada kit abre a página dele pela parceria, com o cupom já no carrinho. A coluna com o cupom é a conta de 15% sobre o preço de hoje, e a linha do código no resumo confirma.",
-          "Nos kits do Compre e Ganhe, em que um best-seller leva outra peça de presente, o cupom somou no teste de novembro: o kit com a Daily e a cueca grátis saiu de R$ 139,00 por R$ 118,15, com a cueca mantida. Confira a oferta específica e a linha do código no carrinho antes de pagar. A comparação entre kits e avulsas está em [Kit Insider: quando compensa](/reviews/kit-insider-quando-compensa)."
+          "Nos kits do Compre e Ganhe, em que um best-seller leva outra peça de presente, o cupom somou nos dois testes: o Casaco Feminino Wingsuit com a blusa The Perfect Top grátis saiu de R$ 499,00 por R$ 424,15, e o kit com a Daily e a cueca grátis saiu de R$ 139,00 por R$ 118,15, mantendo os brindes a R$ 0. Confira a oferta específica e a linha do código no carrinho antes de pagar. A comparação entre kits e avulsas está em [Kit Insider: quando compensa](/reviews/kit-insider-quando-compensa)."
         ]
       },
       {
         "heading": "Kits de camisetas",
         "comparisonTable": {
-          "caption": "Kits na sacola da Insider em 23/11/2026, sem código e com o EMCASACOMCECILIA; a conta por peça é nossa",
+          "caption": "Kits na sacola da Insider em 29/11/2026, sem código e com o EMCASACOMCECILIA; a conta por peça é nossa",
           "headers": [
             "Kit",
             "Na sacola",
@@ -99788,26 +99792,26 @@ const reviewsChunk0: unknown[] = [
           "rows": [
             [
               "[Kit 5 Tech T-Shirt®](https://www.insiderstore.com.br/discount/EMCASACOMCECILIA?redirect=/products/kit-5-tech-t-shirt-1?utm_source=influmkt&utm_medium=3c994aaa&utm_campaign=EMCASACOMCECILIA&cupom=EMCASACOMCECILIA)",
-              "R$ 520,76",
-              "R$ 442,65",
-              "R$ 88,53"
+              "R$ 517,67",
+              "R$ 440,02",
+              "R$ 88,00"
             ],
             [
               "[Kit 5 Tech T-Shirt® Feminina](https://www.insiderstore.com.br/discount/EMCASACOMCECILIA?redirect=/products/kit-5-tech-t-shirt-feminina-1?utm_source=influmkt&utm_medium=3c994aaa&utm_campaign=EMCASACOMCECILIA&cupom=EMCASACOMCECILIA)",
-              "R$ 520,76",
-              "R$ 442,65",
-              "R$ 88,53"
+              "R$ 517,67",
+              "R$ 440,02",
+              "R$ 88,00"
             ],
             [
               "[Kit 5 Camisetas Core T-Shirt](https://www.insiderstore.com.br/discount/EMCASACOMCECILIA?redirect=/products/kit-5-camisetas-premium-encorpada-core-t-shirt?utm_source=influmkt&utm_medium=3c994aaa&utm_campaign=EMCASACOMCECILIA&cupom=EMCASACOMCECILIA)",
-              "R$ 815,12",
-              "R$ 692,85",
-              "R$ 138,57"
+              "R$ 731,56",
+              "R$ 621,83",
+              "R$ 124,37"
             ]
           ]
         },
         "postParagraphs": [
-          "É onde o kit mais muda a conta: a Tech T-Shirt® avulsa sai a R$ 114,75 com o cupom, e no kit de cinco, a R$ 88,53 cada. O Kit 5 Core também ganha da avulsa, de R$ 152,15 com o cupom, mas por menos: R$ 138,57 por camiseta. Os três kits passam do mínimo do frete grátis."
+          "É onde o kit mais muda a conta: a Tech T-Shirt® avulsa baixou para R$ 96,90 com o cupom, e no kit de cinco cai para R$ 88,00 cada. O Kit 5 Core também ganha da avulsa, de R$ 138,68 com o cupom: sai a R$ 124,37 por camiseta. Os três kits passam do mínimo regular do frete grátis."
         ]
       },
       {
@@ -99883,7 +99887,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "O Kit 3 Hot Pant Safe segue abaixo da avulsa mais barata. Nos kits de Brief, a conta virou: R$ 49,35 e R$ 47,64 por peça com o cupom, acima dos R$ 35,19 do menor preço da avulsa, e só abaixo dos R$ 50,15 dos tamanhos mais caros. Underwear tem regra própria de troca: veja o capítulo de troca antes de fechar o tamanho."
+          "O Kit 3 Hot Pant Safe segue abaixo da avulsa mais barata. Nos kits de Brief, a conta fica em R$ 49,35 e R$ 47,64 por peça com o cupom — um pouco abaixo da avulsa atual (R$ 51,85 com o cupom), mas acima dos R$ 35,19 que a avulsa custava em outubro. Underwear tem regra própria de troca: veja o capítulo de troca antes de fechar o tamanho."
         ]
       },
       {
@@ -99892,7 +99896,7 @@ const reviewsChunk0: unknown[] = [
           "Duas calcinhas e duas cuecas, as quatro na coleção Mais vendidos da loja. A política da Insider trata underwear de um jeito próprio na troca, e isso muda a compra: veja o capítulo de troca antes de escolher o tamanho."
         ],
         "comparisonTable": {
-          "caption": "Menor preço de cada peça na sacola da Insider em 15 de novembro, sem código e com o EMCASACOMCECILIA; a última coluna é o preço com o cupom na seleção de outubro",
+          "caption": "Menor preço em estoque de cada peça na mesma leitura da sacola, sem código e com o EMCASACOMCECILIA; a última coluna é o preço com o cupom na seleção de outubro",
           "headers": [
             "Peça",
             "Na sacola",
@@ -99908,8 +99912,8 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "Calcinha Biquíni Brief",
-              "R$ 41,40",
-              "R$ 35,19",
+              "R$ 61,00",
+              "R$ 51,85",
               "R$ 35,19"
             ],
             [
@@ -99954,8 +99958,8 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Calcinha Biquíni Brief",
         "paragraphs": [
-          "A biquíni tradicional da marca, com corte que, segundo a página, não marca na pele. Vale para quem veste XGG; nos outros tamanhos, o preço subiu em relação a outubro, e o kit já não compensa como em outubro.",
-          "Os R$ 41,40 da sacola, **R$ 35,19** com o cupom, hoje são do XGG em várias cores e do G na Branca. Na Preta, o P, o G e o GG custam R$ 59,00, ou R$ 50,15 com o cupom. No kit de cinco, cada uma sai a R$ 47,64 com o cupom, em até duas cores: mais que o menor preço da avulsa, menos que os R$ 50,15 dos outros tamanhos."
+          "A biquíni tradicional da marca, com corte que, segundo a página, não marca na pele. Na leitura atual da campanha, o preço subiu em relação a outubro nas cores e tamanhos em estoque.",
+          "Sai por R$ 61,00 na sacola e **R$ 51,85** com o cupom. Com a avulsa nesse patamar, o kit de cinco tira alguns reais por unidade (R$ 47,64 com o cupom, em até duas cores), mas segue acima dos R$ 35,19 que a avulsa custava em outubro."
         ],
         "links": [
           {
@@ -100030,8 +100034,8 @@ const reviewsChunk0: unknown[] = [
           "rows": [
             [
               "Tech T-Shirt®",
-              "R$ 135,00",
-              "R$ 114,75",
+              "R$ 114,00",
+              "R$ 96,90",
               "R$ 118,15"
             ],
             [
@@ -100042,26 +100046,26 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "Blusa de Alça Feminina The Perfect Top",
-              "R$ 121,00",
-              "R$ 102,85",
+              "R$ 114,70",
+              "R$ 97,50",
               "R$ 114,75"
             ],
             [
               "Cropped Regata Structure",
-              "R$ 99,00",
-              "R$ 84,15",
+              "R$ 104,00",
+              "R$ 88,40",
               "R$ 92,65"
             ],
             [
               "Blusa Skin Cropped",
-              "R$ 99,00",
-              "R$ 84,15",
+              "R$ 104,00",
+              "R$ 88,40",
               "R$ 84,15"
             ],
             [
               "Camiseta Premium Encorpada Core T-Shirt",
-              "R$ 179,00",
-              "R$ 152,15",
+              "R$ 163,15",
+              "R$ 138,68",
               "R$ 152,15"
             ]
           ]
@@ -100071,7 +100075,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Tech T-Shirt®",
         "paragraphs": [
           "Está na coleção Mais vendidos da loja e é a camiseta básica da marca: tecido INTECH®, com modal, e garantia de 2 anos contra desbotamento para peças lavadas conforme a etiqueta, segundo a página. Entre ela, a Heavy e a Core, a diferença está em [Camiseta Insider: qual escolher](/reviews/camiseta-insider-qual-escolher).",
-          "Sai por R$ 135,00 na sacola e **R$ 114,75** com o cupom nas nove cores; Preta, Azul e Mescla vão do PP ao XXGG. Quem quer várias leva o Kit 5: R$ 442,65 com o cupom, R$ 88,53 por camiseta, e o pedido passa do mínimo do frete grátis."
+          "Baixou para R$ 114,00 na sacola e **R$ 96,90** com o cupom na grade ativa. Quem quer várias leva o Kit 5: R$ 440,02 com o cupom, R$ 88,00 por camiseta, e o pedido passa do mínimo regular do frete grátis."
         ],
         "links": [
           {
@@ -100092,7 +100096,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Tech T-Shirt® Gola V Feminina",
         "paragraphs": [
           "A versão feminina da Tech T-Shirt®, com gola V levemente alongada e o mesmo tecido INTECH®. Para comparar com a gola redonda e as outras femininas, veja [Camiseta feminina Insider: qual escolher](/reviews/camiseta-feminina-insider-qual-escolher).",
-          "Sai por R$ 135,00 na sacola e **R$ 114,75** com o cupom. Azul, Carmenere, Preta e Off White têm do P ao GG; a Evergreen começa no PP. No kit, a conta fica parecida: o Kit 5 Tech T-Shirt® Feminina sai a R$ 88,53 por peça com o cupom, e o Kit 3 de gola V, a R$ 88,04."
+          "Sai por R$ 135,00 na sacola e **R$ 114,75** com o cupom nas cores em estoque. No kit da linha regular feminina, a conta cai bastante: o Kit 5 Tech T-Shirt® Feminina sai a R$ 88,00 por peça com o cupom, e o Kit 3 Tech Feminina, a R$ 88,58."
         ],
         "links": [
           {
@@ -100113,7 +100117,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Blusa de Alça Feminina The Perfect Top",
         "paragraphs": [
           "Blusa de alça ajustada ao corpo, com forro duplo no busto e bojo removível, de sustentação leve a média segundo a loja. Serve para quem quer uma peça só para usar sozinha ou por baixo do casaco.",
-          "Baixou desde outubro: R$ 121,00 na sacola e **R$ 102,85** com o cupom, do P ao GG na Rust Brown, na Branca, na Azul, na Preta e na Latte. A Merlot Red segue a R$ 139,00."
+          "Baixou ainda mais desde outubro: de R$ 114,70 a R$ 115,00 na sacola e **R$ 97,50** a R$ 97,75 com o cupom nas cores e tamanhos em estoque."
         ],
         "links": [
           {
@@ -100134,7 +100138,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Cropped Regata Structure",
         "paragraphs": [
           "Cropped regata de caimento estruturado, para usar sozinho ou em sobreposição. A loja avisa que a modelagem é justa: para o caimento da foto, o ideal é um número maior.",
-          "Também baixou: R$ 99,00 na sacola e **R$ 84,15** com o cupom, em seis cores, quase todas do PP ao GG."
+          "Continua abaixo de outubro: R$ 104,00 na sacola e **R$ 88,40** com o cupom nas cores e tamanhos em estoque."
         ],
         "links": [
           {
@@ -100155,7 +100159,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Blusa Skin Cropped",
         "paragraphs": [
           "Cropped de segunda pele, para o treino ou como peça principal, de tecido que a página descreve como macio, respirável e de secagem rápida. A modelagem também é justa, e a loja sugere um número maior.",
-          "Mesmo preço de outubro: R$ 99,00 na sacola e **R$ 84,15** com o cupom. Grade inteira só na Preta, do P ao XGG; as outras três cores têm poucos tamanhos."
+          "Sai por R$ 104,00 na sacola e **R$ 88,40** com o cupom nas variantes em estoque, poucos reais acima de outubro."
         ],
         "links": [
           {
@@ -100176,7 +100180,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Camiseta Premium Encorpada Core T-Shirt",
         "paragraphs": [
           "A camiseta masculina mais encorpada, de modelagem regular e leve textura, para quem acha a Tech T-Shirt® fina. A loja diz que o tamanho já considera 2 cm a mais no comprimento, pelo encolhimento que pode haver na primeira lavagem.",
-          "A avulsa não mudou: R$ 179,00 na sacola e **R$ 152,15** com o cupom, em sete cores do PP ao XGG. O Kit 5 sai a R$ 692,85 com o cupom, R$ 138,57 por camiseta, abaixo da avulsa e com frete grátis; a economia é menor que na Tech."
+          "Baixou para R$ 163,15 na sacola e **R$ 138,68** com o cupom nas cores em estoque. O Kit 5 sai a R$ 621,83 com o cupom, R$ 124,37 por camiseta, abaixo da avulsa e acima do mínimo regular do frete grátis."
         ],
         "links": [
           {
@@ -100196,10 +100200,10 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Camisas, calça, vestidos e casaco",
         "paragraphs": [
-          "As peças mais caras da seleção, e onde o frete entra na conta: três delas ficam logo abaixo do mínimo do frete grátis depois do cupom."
+          "As peças mais caras da seleção, e onde o frete entra na conta: quatro delas ficam abaixo do piso regular de R$ 399 depois do cupom quando compradas avulsas."
         ],
         "comparisonTable": {
-          "caption": "Menor preço de cada peça na mesma leitura da sacola, sem código e com o EMCASACOMCECILIA",
+          "caption": "Menor preço em estoque de cada peça na mesma leitura da sacola, sem código e com o EMCASACOMCECILIA",
           "headers": [
             "Peça",
             "Na sacola",
@@ -100209,20 +100213,20 @@ const reviewsChunk0: unknown[] = [
           "rows": [
             [
               "Camisa Social Alfaiataria Tech FutureForm® Masculina",
-              "R$ 398,90",
-              "R$ 339,07",
+              "R$ 388,00",
+              "R$ 329,80",
               "R$ 352,75"
             ],
             [
               "Camisa Oversized Alfaiataria Tech FutureForm® Feminina",
-              "R$ 398,90",
-              "R$ 339,07",
+              "R$ 388,00",
+              "R$ 329,80",
               "R$ 381,65"
             ],
             [
               "Calça Tecnológica Masculina FutureForm®",
-              "R$ 449,00",
-              "R$ 381,65",
+              "R$ 398,90",
+              "R$ 339,07",
               "R$ 385,90"
             ],
             [
@@ -100233,14 +100237,14 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "Vestido Curto Rush",
-              "R$ 209,00",
-              "R$ 177,65",
+              "R$ 235,00",
+              "R$ 199,75",
               "R$ 177,65"
             ],
             [
               "Casaco Feminino Wingsuit",
-              "R$ 479,00",
-              "R$ 407,15",
+              "R$ 409,45",
+              "R$ 348,03",
               "R$ 407,15"
             ]
           ]
@@ -100250,7 +100254,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Camisa Social Alfaiataria Tech FutureForm® Masculina",
         "paragraphs": [
           "Camisa social de tecido tecnológico, de modelagem alongada. A Insider descreve acabamento resistente à água e tecido que desamassa no corpo; serve para quem usa camisa no trabalho e não quer passar.",
-          "Baixou para R$ 398,90 na sacola e **R$ 339,07** com o cupom, do P ao XGG na Off White, na Ocean Blue e na Urban Brown. Com o cupom, o pedido fica abaixo do mínimo do frete grátis: veja a conta no capítulo do frete."
+          "Baixou para R$ 388,00 na sacola e **R$ 329,80** com o cupom nas cores e tamanhos em estoque. Com o cupom, o pedido fica abaixo do mínimo regular do frete grátis: veja a conta no capítulo do frete."
         ],
         "links": [
           {
@@ -100270,8 +100274,8 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Camisa Oversized Alfaiataria Tech FutureForm® Feminina",
         "paragraphs": [
-          "A versão feminina, oversized, do mesmo tecido. É a maior redução em reais da seleção: em outubro, saía a R$ 381,65 com o cupom.",
-          "Agora, R$ 398,90 na sacola e **R$ 339,07** com o cupom, do PP ao GG na Preto e na Urban Brown. Sozinha, também paga frete."
+          "A versão feminina, oversized, do mesmo tecido. Está entre as maiores reduções em reais da seleção: em outubro, saía a R$ 381,65 com o cupom.",
+          "Agora, R$ 388,00 na sacola e **R$ 329,80** com o cupom nas variantes em estoque. Fora das janelas de frete liberado, sozinha também paga envio."
         ],
         "links": [
           {
@@ -100292,7 +100296,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Calça Tecnológica Masculina FutureForm®",
         "paragraphs": [
           "Calça de cintura alta e corte tapered, solta no quadril e afunilada até o tornozelo, com dois bolsos de zíper. A loja a indica para o uso diário e para eventos casuais.",
-          "Sai por R$ 449,00 na sacola e **R$ 381,65** com o cupom, do PP ao XGG na Preto, na Sahara e na Urban Brown. Faltam R$ 17,35 para o frete grátis: só complete o pedido com algo que você já ia comprar."
+          "Baixou para R$ 398,90 na sacola e **R$ 339,07** com o cupom na grade ativa. Faltam R$ 59,93 para os R$ 399 regulares do frete grátis: só complete o pedido com algo que você já ia comprar."
         ],
         "links": [
           {
@@ -100334,7 +100338,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Vestido Curto Rush",
         "paragraphs": [
           "Vestido curto que vai do casual ao esporte, com top interno integrado e alças com ajuste, segundo a Insider. Marca a cintura e fica solto no comprimento.",
-          "O preço depende da cor. Na Preto, do PP ao GG, R$ 235,00 na sacola e **R$ 199,75** com o cupom; no XGG, R$ 209,00 e R$ 177,65. Deep Blue, Earth Brown e Mist Green custam R$ 249,00, ou R$ 211,65 com o cupom. Ele está no outlet; para o que mais vale lá, veja [Outlet Insider feminino](/reviews/outlet-insider-feminino-vale-a-pena)."
+          "O preço em estoque começa em R$ 235,00 na sacola e **R$ 199,75** com o cupom, chegando a R$ 249,00 (R$ 211,65 com o cupom) conforme a cor; o valor menor de R$ 209,00 ficou apenas em variantes esgotadas. Ele está no outlet; para o que mais vale lá, veja [Outlet Insider feminino](/reviews/outlet-insider-feminino-vale-a-pena)."
         ],
         "links": [
           {
@@ -100355,7 +100359,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Casaco Feminino Wingsuit",
         "paragraphs": [
           "Blusa de frio de shape amplo, entre as mais vendidas da loja, que a marca posiciona entre o chique e o esportivo. É a peça com mais cores da seleção: nove.",
-          "Mesmo preço de outubro: R$ 479,00 na sacola e **R$ 407,15** com o cupom, com frete grátis. A grade vai do P ao G na maioria das cores e chega ao GG em quatro delas."
+          "Teve a maior queda em reais desde outubro: avulso, baixou para R$ 409,45 na sacola e **R$ 348,03** com o cupom nas cores em estoque. Já no combo do Compre e Ganhe com a blusa The Perfect Top grátis, o conjunto saiu de R$ 499,00 por **R$ 424,15** com o cupom — vale se você já ia levar as duas peças."
         ],
         "links": [
           {
@@ -100390,16 +100394,15 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Frete: compare o total entregue",
         "paragraphs": [
-          "O frete grátis da Insider começa em R$ 399,00, contados depois do cupom: a política de frete diz isso, e a sacola mostra quanto falta. Na simulação da sacola com um CEP da capital paulista, a entrega mais barata apareceu por R$ 13. O valor muda com o CEP.",
-          "Com a Camisa FutureForm® masculina, a conta fica assim: sozinha, R$ 339,07 com o cupom mais o frete, cerca de R$ 352 entregue. Com uma Boxer Comfort junto, o pedido vai a R$ 406,22 com frete grátis. São uns R$ 54 a mais para economizar R$ 13 de frete: só vale se a cueca já estava na lista.",
-          "No teste de novembro, a Tech T-Shirt, a Daily e a Undershirt Antissuor Moderado somavam R$ 398 e saíram por R$ 338,30 com o cupom: abaixo de R$ 399, o pedido pagou frete.",
-          "A regra serve para qualquer carrinho. Completar o pedido para ganhar o frete só é economia quando o gasto a mais é menor que o frete, ou quando a peça a mais já ia ser comprada. O Kit 5 Tech T-Shirt®, o Kit 5 Core e o Wingsuit passam do mínimo sozinhos."
+          "Pela política regular da Insider, o frete grátis começa em R$ 399,00, contados depois do cupom. Na janela BLACK x7 conferida na sacola, uma modalidade padrão apareceu grátis mesmo em R$ 363,00 pós-cupom no CEP simulado (enquanto a expressa custava R$ 20,00), e a régua de brindes cumulativos (meia a partir de R$ 400 e underwear a partir de R$ 600, além de álbum de figurinhas a partir de R$ 999 segundo o regulamento) também contava o valor pós-cupom.",
+          "Quando a regra regular de R$ 399 estiver valendo, faça a conta antes de completar sacola: a Calça FutureForm® sai a R$ 339,07 com o cupom; somada a uma Boxer Comfort (R$ 67,15), vai a R$ 406,22 e destrava o frete grátis, mas só compensa se a cueca já estava na lista.",
+          "O mesmo cuidado vale para qualquer carrinho: completar o pedido para ganhar frete ou brinde só é economia quando o gasto extra é menor que o envio, ou quando a peça extra já ia ser comprada. O Kit 5 Tech T-Shirt®, o Kit 5 Core e o combo do Wingsuit no Compre e Ganhe passam dos R$ 399 sozinhos."
         ]
       },
       {
         "heading": "Troca, devolução e arrependimento",
         "paragraphs": [
-          "A política de troca da Insider, na leitura de novembro, separa três casos. A troca por insatisfação pode ser pedida em até 21 dias corridos depois do recebimento, com a peça nova, sem marcas de uso e com a etiqueta. O defeito tem 180 dias. Para devolução por arrependimento, a política da Insider informa sete dias úteis; o prazo legal das compras pela internet é de sete dias corridos após o recebimento.",
+          "A política de troca da Insider separa três casos. A troca por insatisfação pode ser pedida em até 21 dias corridos depois do recebimento, com a peça nova, sem marcas de uso e com a etiqueta. O defeito tem 180 dias. Para devolução por arrependimento na compra online, a central da Insider informa sete dias corridos após o recebimento, o mesmo prazo legal das compras pela internet.",
           "Na política comercial de troca, a Insider restringe underwear, moda praia e as três undershirts antissuor a defeito comprovado. Essa regra é diferente do direito de arrependimento previsto para compras online. Confira a [tabela de medidas da Insider](/reviews/tabela-de-medidas-insider) antes de escolher calcinha ou cueca, especialmente em kit.",
           "O direito de arrependimento em compra pela internet vem do Código de Defesa do Consumidor e não depende da política da loja. Brinde que veio no pedido volta junto com a peça devolvida. Se o pedido atrasar ou vier com problema, chame o WhatsApp da loja com o número do pedido."
         ]
@@ -100419,7 +100422,7 @@ const reviewsChunk0: unknown[] = [
         "paragraphs": [
           "Leve o Kit 5 Tech T-Shirt® se você já ia comprar camiseta: é onde a conta por peça mais cai. Cueca em kit só se você compraria três ou mais de qualquer jeito, porque a diferença é de poucos reais. Nas peças caras, como a camisa FutureForm® e a calça, o frete pesa: complete o pedido só com o que já estava na sua lista."
         ],
-        "emphasis": "Leve o kit só do que você já ia comprar de qualquer jeito: a economia por peça é pequena na cueca e some na calcinha Brief.",
+        "emphasis": "Leve o kit só do que você já ia comprar de qualquer jeito: em camiseta a queda por peça é forte, e em cueca ou calcinha Brief a diferença é de poucos reais.",
         "links": [
           {
             "label": "Ver Kit 5 Tech T-Shirt® na Insider",
@@ -100435,10 +100438,10 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "O que vale a pena comprar na Insider na Black Friday? Pela conta por peça, o Kit 5 Tech T-Shirt®, com o cupom EMCASACOMCECILIA. Entre as avulsas, a Hot Pant Safe teve a maior queda percentual desde outubro; a Camisa FutureForm® feminina, a maior redução em reais. O Tube Dress também ficou mais barato. Os números estão no capítulo de cada peça.",
+          "O que vale a pena comprar na Insider na Black Friday? Pela conta por peça, o Kit 5 Tech T-Shirt®, com o cupom EMCASACOMCECILIA, além da Tech T-Shirt® avulsa quando estiver na promoção relâmpago. Entre as peças maiores, o Casaco Wingsuit avulso e a Camisa FutureForm® feminina tiveram as maiores reduções em reais desde outubro; na lingerie, a Hot Pant Safe teve a maior queda percentual. Os números estão no capítulo de cada peça.",
           "Qual é o cupom da Insider? É o EMCASACOMCECILIA, com 15% OFF no site oficial da Insider, sem valor mínimo e em todas as formas de pagamento. Não vale em lançamentos, na loja física, no Mercado Livre nem em pedido pago com saldo de gift card, e a loja aceita um cupom por pedido.",
-          "O cupom soma com o preço da Black Friday? Nos testes desta seleção, o EMCASACOMCECILIA deu 15% sobre os preços promocionais das peças e dos kits conferidos, e o desconto do Pix aparece no checkout e soma com o cupom. Nos kits com brinde, confira a oferta específica e a linha do código no carrinho.",
-          "Kit ou peça avulsa na Insider? Em camiseta, o kit ganha com folga: no Kit 5 Tech T-Shirt®, a conta por peça fica bem abaixo da avulsa, como mostra o capítulo de kits de camisetas. Em cueca, a diferença é de dois a três reais por peça, e na calcinha Brief o kit hoje perde para a avulsa mais barata.",
+          "O cupom soma com o preço da Black Friday? Nos testes desta seleção, o EMCASACOMCECILIA deu 15% sobre os preços promocionais das peças e dos kits conferidos, inclusive nos combos testados do Compre e Ganhe, e o desconto do Pix aparece no checkout e soma com o cupom.",
+          "Kit ou peça avulsa na Insider? Em camiseta, o kit ganha com folga: no Kit 5 Tech T-Shirt®, a conta por peça fica abaixo até da promoção da avulsa, como mostra o capítulo de kits de camisetas. Em cueca e na calcinha Brief, a diferença sobre a avulsa atual é de poucos reais por unidade.",
           "Qual é a peça mais barata da seleção? A Calcinha Hot Pant Safe na cor Woodsmoke, a menor da tabela de roupas íntimas.",
           "A Insider troca calcinha e cueca? A política comercial restringe a troca de underwear a defeito comprovado. Para compras pela internet, considere também o direito de arrependimento, com prazo legal de sete dias corridos após o recebimento. Confira as medidas antes de escolher o tamanho."
         ]
@@ -124657,7 +124660,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "O cupom EMCASACOMCECILIA dá 15% OFF nos kits da Insider. Presente de Natal: kits por preço, kits com cueca, gift card, sacola, troca e prazo de entrega.",
     "publishedAt": "20 de outubro de 2026",
     "publishedAtISO": "2026-10-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/insider/presente-de-natal-insider-kits-gift-card-capa-v2.webp",
@@ -125008,7 +125011,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Troca de presente: o que vale e o que não vale",
         "paragraphs": [
-          "A troca de presente segue a central de ajuda da loja. Quem ganhou o presente pode pedir a troca sem nota fiscal e sem a embalagem original. A troca sai em vale-troca, no valor da peça, para usar no site. O prazo é de 21 dias corridos depois da entrega, com a peça com etiqueta, sem uso e sem sinal de lavagem. Os 21 dias contam da entrega, não da compra.",
+          "A troca de presente segue a central de ajuda da loja. Na compra online, é obrigatório marcar a opção \"Esse produto é um presente\" no checkout para habilitar essa modalidade. Quem ganhou abre o pedido pelo Formulário de Troca de Presente, sem nota fiscal e sem a embalagem original, e recebe um vale-troca no valor da peça, válido só no site (não nas lojas físicas). O prazo padrão é de 21 dias corridos depois da entrega, com a peça com etiqueta, sem uso e sem sinal de lavagem; para compras elegíveis à campanha de Natal segundo a Insider, o pedido vai até 1º de janeiro de 2027.",
           "Pela política comercial da loja, cueca, calcinha e sutiã só trocam ou devolvem por defeito de fabricação. As undershirts seguem a mesma regra, e a troca de presente também. Ou seja, a troca de presente não serve para corrigir o tamanho de uma cueca: o caminho é acertar o tamanho antes de comprar, com o [guia de medidas da Insider](/reviews/tabela-de-medidas-insider). O arrependimento da compra online é outro pedido, feito por quem comprou.",
           "Para a tabela completa de prazo por capital, veja o [guia de Black Friday da Insider](/reviews/black-friday-insider)."
         ]
@@ -125133,7 +125136,7 @@ const reviewsChunk0: unknown[] = [
         "bullets": [
           "Qual é o cupom da Insider? É o EMCASACOMCECILIA, com 15% OFF no site oficial da Insider, sem valor mínimo e em todas as formas de pagamento. Não vale em lançamentos, na loja física, no Mercado Livre nem em pedido pago com saldo de gift card, e a loja aceita um cupom por pedido.",
           "A Insider tem vale-presente? Sim: o gift card virtual vai de R$ 50 a R$ 1.000, com validade de 12 meses após o recebimento por e-mail. Ele chega no e-mail de quem compra, para encaminhar à pessoa.",
-          "Dá para trocar presente na Insider? Dá, em até 21 dias corridos depois da entrega, em vale-troca para usar no site. Cueca, calcinha, sutiã e undershirts só trocam por defeito. O arrependimento de compra online é outro pedido, feito por quem comprou.",
+          "Dá para trocar presente na Insider? Dá, desde que quem comprou marque a opção de presente no checkout. Quem ganhou pede pelo Formulário de Troca de Presente, sem nota fiscal, e recebe um vale-troca válido só no site: o prazo padrão é de 21 dias corridos da entrega, com regra estendida pós-Natal nas compras elegíveis segundo a loja. Cueca, calcinha, sutiã e undershirts só trocam por defeito. O arrependimento de compra online é outro pedido, feito por quem comprou.",
           "Cupom vale no gift card? Vale na compra do cartão: o EMCASACOMCECILIA tirou 15% de um gift card de R$ 900. Já o pedido pago com o saldo do gift card não aceita cupom, segundo a página do cartão.",
           "Chega a tempo do Natal? Consulte o prazo atual do seu CEP e considere quando o pagamento será aprovado. A tabela deste guia é uma estimativa para 2026; a loja avisa que alta demanda pode alterar os prazos.",
           "A Insider tem kit de presente com cueca? Tem: o Kit Presente Performance Masculino e o Kit Presente Básico Masculino levam cueca, e há outros três kits com cueca fora do rótulo Kit Presente.",
@@ -154783,7 +154786,7 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "27 de outubro de 2026",
     "publishedAtISO": "2026-10-27",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "description": "Insider no Mercado Livre ou no site: 17 produtos comparados em outubro, com o cupom EMCASACOMCECILIA do site e o preço da loja oficial no Mercado Livre, peça a peça.",
@@ -154815,6 +154818,12 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "black-friday-insider"
+      },
+      {
+        "slug": "insider-ou-minimal-club"
+      },
+      {
+        "slug": "insider-vale-a-pena"
       }
     ],
     "contentSections": [
@@ -155035,7 +155044,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Frete e trocas no site",
         "paragraphs": [
           "O site informa frete grátis a partir de R$ 399, depois do cupom. Nenhum dos preços individuais desta seleção com cupom alcançava esse limite. Simule o frete para o seu CEP e compare o total entregue nos dois canais.",
-          "As trocas seguem estes prazos, sem custo: arrependimento em 7 dias úteis, troca por insatisfação em 21 dias corridos e troca por defeito em 180 dias corridos. Cueca, calcinha, beachwear e undershirt só são trocadas por defeito, pela política comercial da loja, o que convive com o direito de arrependimento da compra online. As regras completas estão em [se a Insider Store é confiável](/reviews/insider-store-e-confiavel)."
+          "As trocas seguem estes prazos, sem custo: arrependimento em 7 dias corridos, troca por insatisfação em 21 dias corridos e troca por defeito em 180 dias corridos. Cueca, calcinha, beachwear e undershirt só são trocadas por defeito, pela política comercial da loja, o que convive com o direito de arrependimento da compra online. As regras completas estão em [se a Insider Store é confiável](/reviews/insider-store-e-confiavel)."
         ]
       },
       {
@@ -191796,7 +191805,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "Camiseta masculina Insider com o EMCASACOMCECILIA e 15% OFF: Tech, Heavy, Core, Daily, Polo e Henley comparadas por tecido e preço, e a troca.",
     "publishedAt": "30 de outubro de 2026",
     "publishedAtISO": "2026-10-30",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/insider/camiseta-insider-qual-escolher-capa-v2.webp",
@@ -192025,7 +192034,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Core e Daily: viscose, gramatura e encolhimento",
         "paragraphs": [
-          "Core e Daily são de 94% viscose e 6% elastano. A [Core](https://creators.insiderstore.com.br/c5rL74B) tem modelagem regular e textura leve, segundo a loja. Na página do produto, o comprimento já considerava 2 cm a mais para o encolhimento da primeira lavagem.",
+          "Core e Daily são de 94% viscose e 6% elastano. A [Core](https://creators.insiderstore.com.br/c5rL74B) tem modelagem regular e textura leve, segundo a loja — diferente da Heavy, que mantém o modal liso (92% modal e 8% elastano) com 20% mais corpo que a Tech. Na página da Core, o comprimento já considera 2 cm a mais para o encolhimento da primeira lavagem.",
           "A [Daily](https://creators.insiderstore.com.br/bRopqTz) tem o menor preço da tabela. Na consulta de outubro, a página dizia que ela já estava com o desconto máximo e o cupom não entrava; no teste de novembro, o cupom entrou, então confira a linha do código no resumo. Ela pode encolher até 2 cm no comprimento; o limite de cada linha e como lavar estão em [camiseta Insider encolhe?](/reviews/camiseta-insider-encolhe-como-lavar)."
         ],
         "images": [
@@ -192215,7 +192224,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Tamanho, garantia e troca",
         "paragraphs": [
           "Os tamanhos de cada linha estão na tabela acima. Para escolher, use a [tabela de medidas Insider](/reviews/tabela-de-medidas-insider).",
-          "Segundo a central de ajuda da Insider, a troca é gratuita, a desistência vale em 7 dias úteis e a troca por insatisfação em 21 dias corridos, sem uso, com etiqueta e sem lavagem. Para defeito, o prazo informado é de 180 dias, com fotos. Confira as condições atuais no Portal de Trocas."
+          "Segundo a central de ajuda da Insider, a troca é gratuita, a desistência vale em 7 dias corridos e a troca por insatisfação em 21 dias corridos, sem uso, com etiqueta e sem lavagem. Para defeito, o prazo informado é de 180 dias, com fotos. Confira as condições atuais no Portal de Trocas."
         ]
       },
       {
@@ -192242,6 +192251,7 @@ const reviewsChunk1: unknown[] = [
           "Qual é o cupom da Insider? É o EMCASACOMCECILIA, com 15% OFF no site oficial da Insider, sem valor mínimo e em todas as formas de pagamento. Não vale em lançamentos, na loja física, no Mercado Livre nem em pedido pago com saldo de gift card, e a loja aceita um cupom por pedido.",
           "A camiseta Insider desbota ou encolhe? A Tech tem garantia de 2 anos contra desbotamento, seguindo a etiqueta e com uma lavagem por semana. A Core pode encolher: a página diz que o tamanho já considera 2 cm a mais no comprimento. O limite de cada linha está em [camiseta Insider encolhe?](/reviews/camiseta-insider-encolhe-como-lavar).",
           "Qual a diferença entre Tech e Heavy? Pela descrição da loja, a Heavy é 20% mais encorpada que a Tech e tem caimento mais liso. As duas são de 92% modal e 8% elastano.",
+          "Insider Core ou Heavy: qual a diferença? A Heavy é de 92% modal e 8% elastano, com toque liso, 20% mais corpo que a Tech segundo a marca e observação de até 5% de encolhimento no guia de lavagem. A Core é de 94% viscose e 6% elastano, com modelagem regular, leve textura e 2 cm extras já descontados no comprimento para a primeira lavagem.",
           "Qual camiseta usar por baixo do blazer ou com calça social? Uma lisa, de cor neutra e gola careca, ou a polo para um visual menos formal. A Heavy é mais encorpada que a Tech segundo a Insider; compare a modelagem e as medidas para escolher o caimento.",
           "O cupom vale na Daily? No teste de novembro, entrou. Em outubro a página dizia que ela estava com desconto máximo, então confira a linha do código no resumo do pedido.",
           "Kit de camiseta compensa? Depende do preço da peça avulsa no dia. A conta por peça está em [Kit Insider: quando compensa](/reviews/kit-insider-quando-compensa).",
@@ -192289,6 +192299,9 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "black-friday-insider"
+      },
+      {
+        "slug": "insider-ou-minimal-club"
       }
     ]
   },
@@ -193160,6 +193173,12 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "black-friday-insider"
+      },
+      {
+        "slug": "insider-ou-minimal-club"
+      },
+      {
+        "slug": "presente-amigo-secreto-masculino"
       }
     ]
   },
@@ -193713,7 +193732,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "Camiseta feminina Insider com o EMCASACOMCECILIA e 15% OFF: Tech, Gola V, Manga Longa, Daily, NEXTECH e Perfect Top por tecido e preço.",
     "publishedAt": "30 de outubro de 2026",
     "publishedAtISO": "2026-10-30",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/insider/camiseta-feminina-insider-qual-escolher-capa-v2.webp",
@@ -194112,7 +194131,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Tamanho, garantia e troca",
         "paragraphs": [
           "Os tamanhos de cada linha estão na tabela acima. Para escolher, use a [tabela de medidas Insider](/reviews/tabela-de-medidas-insider), que já traz as seções da Tech feminina, da Gola V, da Manga Longa e da Daily.",
-          "Pela central de ajuda, a troca é gratuita. O arrependimento vale por 7 dias úteis. A troca por insatisfação vale por 21 dias corridos, sem uso, com etiqueta e sem lavagem. Para defeito, o prazo é de 180 dias, com fotos. O pedido sai pelo Portal de Trocas."
+          "Pela central de ajuda, a troca é gratuita. O arrependimento vale por 7 dias corridos. A troca por insatisfação vale por 21 dias corridos, sem uso, com etiqueta e sem lavagem. Para defeito, o prazo é de 180 dias, com fotos. O pedido sai pelo Portal de Trocas."
         ]
       },
       {
@@ -194141,7 +194160,7 @@ const reviewsChunk1: unknown[] = [
           "Qual a diferença entre Tech e Gola V? O decote é a diferença mais visível. A composição da Gola V varia na índigo; a Tech redonda é descrita como INTECH, sem percentuais informados.",
           "A Daily encolhe? A página diz que pode encolher até 2 cm no comprimento depois da primeira lavagem. O limite de cada linha está em [camiseta Insider encolhe?](/reviews/camiseta-insider-encolhe-como-lavar).",
           "O cupom vale na Daily feminina? No teste de novembro, o cupom entrou na Daily; em outubro a página dizia que o item já tinha desconto máximo. Confira a linha do código no resumo do pedido.",
-          "Dá para devolver se não servir? Sim, dentro dos prazos: 7 dias úteis para desistir da compra e 21 dias corridos por insatisfação, sem uso, com etiqueta e sem lavagem."
+          "Dá para devolver se não servir? Sim, dentro dos prazos: 7 dias corridos para desistir da compra e 21 dias corridos por insatisfação, sem uso, com etiqueta e sem lavagem."
         ]
       }
     ],
@@ -216842,6 +216861,9 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "cupom-emcasacomcecilia-insider-store-como-usar"
+      },
+      {
+        "slug": "insider-ou-minimal-club"
       }
     ]
   },
@@ -222386,6 +222408,12 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "insider-vale-a-pena"
+      },
+      {
+        "slug": "looks-com-camiseta-basica-feminina"
+      },
+      {
+        "slug": "calca-insider-feminina-qual-escolher"
       }
     ]
   },
@@ -222756,6 +222784,12 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "insider-vale-a-pena"
+      },
+      {
+        "slug": "looks-com-camiseta-basica-feminina"
+      },
+      {
+        "slug": "sutia-insider-qual-escolher"
       }
     ]
   },
@@ -223600,6 +223634,12 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "insider-vale-a-pena"
+      },
+      {
+        "slug": "calcinha-insider-qual-escolher"
+      },
+      {
+        "slug": "calca-insider-feminina-qual-escolher"
       }
     ]
   },
@@ -224488,6 +224528,9 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "black-friday-insider-feminino"
+      },
+      {
+        "slug": "looks-com-camiseta-basica-feminina"
       }
     ]
   },
@@ -234237,7 +234280,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "O cupom EMCASACOMCECILIA dá 15% OFF na compra do gift card da Insider. Veja por que ele não vale no pedido pago com o saldo e quando o cartão compensa.",
     "publishedAt": "9 de novembro de 2026",
     "publishedAtISO": "2026-11-09",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/insider/gift-card-insider-como-funciona-cupom-capa-v2.webp",
@@ -234254,7 +234297,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Como funciona o gift card da Insider",
         "paragraphs": [
-          "O gift card da Insider chega no e-mail de quem compra, não no de quem vai ganhar, e só serve para comprar no site da loja. O [Gift Card Virtual](https://creators.insiderstore.com.br/C9yDnLB) tem estas regras:"
+          "O gift card da Insider — também buscado como vale-presente ou cartão-presente da marca — chega no e-mail de quem compra, não no de quem vai ganhar, e só serve para comprar no site da loja. O [Gift Card Virtual](https://creators.insiderstore.com.br/C9yDnLB) tem estas regras:"
         ],
         "comparisonTable": {
           "headers": [
@@ -234389,7 +234432,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da Insider? É o EMCASACOMCECILIA, com 15% OFF no site oficial da Insider, sem valor mínimo e em todas as formas de pagamento. Não vale em lançamentos, na loja física, no Mercado Livre nem em pedido pago com saldo de gift card, e a loja aceita um cupom por pedido.",
-          "Cupom vale no gift card da Insider? Vale na compra do cartão: no nosso teste, o EMCASACOMCECILIA tirou 15%. No pedido pago com o saldo, não vale: pelos termos da Insider, nenhum cupom entra, nem quando o saldo cobre só uma parte. O quadro das duas compras mostra a diferença.",
+          "Cupom vale no gift card (vale-presente) da Insider? Vale na compra do cartão-presente: no nosso teste, o EMCASACOMCECILIA tirou 15%. No pedido pago com o saldo, não vale: pelos termos da Insider, nenhum cupom entra, nem quando o saldo cobre só uma parte. O quadro das duas compras mostra a diferença.",
           "O desconto do Pix vale no gift card? Não na compra do cartão. Na parte de um pedido paga fora do saldo, confira no carrinho antes de pagar.",
           "Como mando o gift card para outra pessoa? O cartão chega no e-mail de quem compra, depois da confirmação do pagamento. É só encaminhar o e-mail à pessoa.",
           "Quanto tempo o gift card da Insider vale? 12 meses a partir do recebimento do e-mail. Dá para desistir em 7 dias, contados do recebimento, se o saldo não foi usado; depois disso, não há reembolso."
@@ -234429,6 +234472,9 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "kit-insider-quando-compensa"
+      },
+      {
+        "slug": "presente-amigo-secreto-masculino"
       }
     ]
   },
@@ -241287,7 +241333,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "Amigo secreto masculino: opções até R$ 50, R$ 100 e R$ 150 com desconto. Veja os totais para São Paulo e os preços da Insider antes do frete.",
     "publishedAt": "11 de novembro de 2026",
     "publishedAtISO": "2026-11-11",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/presentes/presente-amigo-secreto-masculino-capa-v2.webp",
@@ -241595,7 +241641,7 @@ const reviewsChunk1: unknown[] = [
           "rows": [
             [
               "Insider",
-              "Troca de presente por vale, sem nota nem embalagem original, em até 21 dias corridos da entrega, com etiqueta, sem uso e sem sinais de lavagem. Pela política comercial, underwear só troca por defeito de fabricação, o que convive com o direito de arrependimento da compra online."
+              "Na compra online, é obrigatório marcar a opção de presente no checkout. Quem ganhou pede pelo Formulário de Troca de Presente, sem nota nem embalagem original, e recebe vale-troca válido só no site: até 21 dias corridos da entrega (ou até 1º de janeiro de 2027 nas compras elegíveis à campanha de Natal, segundo a loja), com etiqueta, sem uso e sem sinais de lavagem. Pela política comercial, underwear só troca por defeito de fabricação, o que convive com o direito de arrependimento da compra online."
             ],
             [
               "Max Titanium",
@@ -242857,7 +242903,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "Para a primeira compra na Insider, use EMCASACOMCECILIA: 15% OFF nos produtos elegíveis da loja online, sem valor mínimo. Vale também para quem já comprou.",
     "publishedAt": "12 de novembro de 2026",
     "publishedAtISO": "2026-11-12",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/insider/cupom-insider-primeira-compra-capa-v2.webp",
@@ -242915,7 +242961,7 @@ const reviewsChunk1: unknown[] = [
         "bullets": [
           "**Lançamentos ficam de fora pela regra publicada.** A etiqueta sozinha não decide: o carrinho mostra, item a item, quais peças receberam os 15%.",
           "**Um cupom por pedido.** A loja aceita um só, e descontos de cupons diferentes não se somam.",
-          "**Só na loja online.** Loja física, Mercado Livre e pedido pago com saldo de gift card ficam de fora, e a Insider não tem aplicativo.",
+          "**Só na loja online.** Lojas físicas, Mercado Livre e pedido pago com saldo de gift card ficam de fora.",
           "**Frete grátis a partir de R$ 399, depois do desconto.** A loja informa: se o cupom deixar o pedido abaixo desse valor, o envio é cobrado."
         ]
       },
@@ -279236,7 +279282,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Alternativas à Donna Carioca: onde a legging custa menos, quem faz do PP ao XGG e quem dá 30 dias para trocar. E quando compensa ficar na própria marca.",
     "publishedAt": "19 de novembro de 2026",
     "publishedAtISO": "2026-11-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/insider/alternativas-a-donna-carioca-capa-v2.webp",
@@ -279464,7 +279510,7 @@ const reviewsChunk2: unknown[] = [
         ],
         "postParagraphs": [
           "No preço de tabela, a Insider custa cerca do dobro da Donna Carioca. Em novembro, a campanha leva a Easy e os tops para perto do preço dela. O motivo para escolher a Insider aqui é a grade e o prazo de troca; o preço perto do dela vale só durante a campanha.",
-          "A troca muda de uma loja para outra. A Toda Up dá 30 dias para trocar, com frete grátis na primeira troca. A Insider dá 7 dias úteis para arrependimento, 21 dias por insatisfação e 180 por defeito. Na Donna Carioca são 7 dias corridos. Numa peça só, o frete pesa: a Insider dá frete grátis acima de R$ 399, e a Toda Up, acima de R$ 199. A Toda Up não vende legging: dela entram o top e a calcinha, que estão em [calcinha para academia](/reviews/calcinha-para-academia)."
+          "A troca muda de uma loja para outra. A Toda Up dá 30 dias para trocar, com frete grátis na primeira troca. Na Donna Carioca e na Insider, o arrependimento vale por 7 dias corridos; a diferença da Insider é somar 21 dias corridos por insatisfação e 180 dias por defeito. Numa peça só, o frete pesa: a Insider dá frete grátis acima de R$ 399, e a Toda Up, acima de R$ 199. A Toda Up não vende legging: dela entram o top e a calcinha, que estão em [calcinha para academia](/reviews/calcinha-para-academia)."
         ],
         "styling": {
           "layout": "tabs",
@@ -279559,7 +279605,7 @@ const reviewsChunk2: unknown[] = [
           "Qual loja é parecida com a Donna Carioca e mais barata? A SHEIN tem legging por cerca de metade do preço de tabela dela. No top, a diferença é pequena quando a Donna Carioca está em promoção. Leia a composição de cada peça: entre as leggings da tabela, há poliamida e poliéster.",
           "Qual marca de moda fitness tem plus size? Na Insider, as peças de entrada vão do PP ao XGG. Na SHEIN, a Legging Easithlete tem grade plus de 1XL a 3XL. A Donna Carioca vai do P ao GG.",
           "A Insider é mais cara que a Donna Carioca? Na tabela, sim: cerca do dobro na legging e quase o dobro no top. Na campanha de novembro, a Legging Easy e os tops chegam perto do preço da Donna Carioca.",
-          "Dá para trocar legging se o tamanho não servir? Dá. Na Insider, há 7 dias úteis para arrependimento e 21 dias por insatisfação. Na Donna Carioca, 7 dias corridos. A Toda Up dá 30 dias, mas não vende legging.",
+          "Dá para trocar legging se o tamanho não servir? Dá. Na Donna Carioca e na Insider, o arrependimento vale por 7 dias corridos, e a Insider dá ainda 21 dias corridos por insatisfação. A Toda Up dá 30 dias, mas não vende legging.",
           "A Donna Carioca tem loja física? Não, segundo a central de ajuda dela: as vendas são pelo site."
         ]
       }
