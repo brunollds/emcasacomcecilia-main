@@ -11,7 +11,7 @@ type: "Guia de Compra"
 anexo_tipo: "Anexo-E-Boa-Vale-a-Pena (Trilha B) + Anexo-Tecnologia"
 status: "pauta-aprovada"
 responsavel: "Job-1"
-proxima_acao: "redacao (Job 2): reler os preços em reais no navegador e confirmar a assinatura com o Bruno"
+proxima_acao: "redacao (Job 2): reler os preços em reais no navegador"
 bloqueado_por: null
 score_autoridade: 84
 score_conversao: 70
@@ -115,5 +115,5 @@ Quase dez anos de uso do plano grátis, que os comparativos de afiliado não tê
 
 ### Pergunta para o Bruno (não trava a redação)
 
-- **Assinatura do artigo:** o pedido chegou com o autor em branco. Sugestão: Cecília e `bruno-luiz` em `review.authors`, com o relato de uso atribuído ao Bruno pelo nome no texto. Sem a confirmação, o Job 2 escreve "usamos" e deixa a caixa do Bruno para depois.
+- **Assinatura do artigo (respondida em 29/11):** assinam o Bruno e a Cecília. `review.authors` leva a Cecília e `bruno-luiz`, o relato de uso sai atribuído ao Bruno pelo nome no texto e o artigo leva a caixa do Bruno logo depois da da Cecília.
 - **Espaço da conta antiga:** quanto aparece em Configurações → Conta. Sem isso, o artigo não fala do espaço da conta dele.
