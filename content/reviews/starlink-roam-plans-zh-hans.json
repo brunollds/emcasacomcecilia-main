@@ -1,0 +1,237 @@
+{
+  "id": 1569,
+  "slug": "starlink-roam-plans-zh-hans",
+  "translationKey": "starlink-viagem-roam",
+  "locale": "zh-hans",
+  "title": "Starlink Roam 漫游方案：100 GB 还是 Unlimited？车上使用、暂停与推荐抵扣",
+  "seoTitle": "Starlink Roam 漫游方案：车上使用、暂停与推荐",
+  "type": "实用指南",
+  "category": "guias-praticos-utilidade",
+  "reviewKind": "guia",
+  "author": {
+    "name": "Bruno Luiz",
+    "slug": "bruno-luiz",
+    "role": "编辑与分析",
+    "initials": "BL"
+  },
+  "authors": [
+    {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "编辑与分析",
+      "initials": "BL"
+    }
+  ],
+  "description": "Roam 100 GB 只能在居住国使用，Unlimited 才能带出国。本文梳理车辆行驶中能不能用、哪些国家禁止，以及暂停服务如何影响推荐抵扣，附马来西亚和美国实例。",
+  "metaDescription": "Starlink Roam 漫游方案：100 GB 限居住国，Unlimited 覆盖 160 多个国家。行驶中最高 160 km/h，马来西亚陆上禁止；暂停要付月费，也会影响推荐抵扣。",
+  "publishedAt": "2026年11月28日",
+  "publishedAtISO": "2026-11-28",
+  "updatedAt": "2026-11-28",
+  "draft": false,
+  "isNew": true,
+  "hideFromPortugueseListings": true,
+  "image": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-zh-hans.webp",
+  "imageAlt": "车顶装有 Starlink 天线的厢式车行驶在岩石与山脉间的土路上。封面写着“Roam 漫游套餐：100GB 还是无限量？”。",
+  "imageFit": "contain",
+  "imageAspect": "landscape",
+  "contentSections": [
+    {
+      "heading": "快速回答",
+      "paragraphs": [
+        "Roam 漫游方案的 100 GB 在马来西亚每月 RM 235 起、在美国每月 US$ 55 起，适合只在居住国或同一个合并区域内出行的人；要带出国，只有 Unlimited（马来西亚 RM 455 起、美国 US$ 175 起）。马来西亚禁止在陆地上行驶中使用。新客户通过推荐链接下单，激活套件并连续 60 天订阅高速方案后，可获得马来西亚 RM 180、美国 US$ 100 的奖励（马来西亚请在订购页确认金额），期间暂停服务会中断推荐。"
+      ],
+      "links": [
+        {
+          "label": "查看 Roam 漫游方案和 RM 180 奖励（马来西亚）",
+          "href": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
+          "sponsored": true
+        }
+      ]
+    },
+    {
+      "heading": "Roam 100 GB 与 Unlimited：差在哪里",
+      "paragraphs": [
+        "两个方案的分界在于国界。100 GB 用在你注册所在的国家；Unlimited 是唯一能在国外使用的 Roam 方案，覆盖 160 多个国家和地区，每次最多连续 30 天。",
+        "两者都标示最高 300 Mbps 以上，但不保证速度。区别在 100 GB 用完之后：Starlink 说明连接会继续，只是变成低速，够收发邮件、消息和通话，流媒体视频、大文件下载和视频通话会受限。官方页面估计 100 GB 约等于一周的一般使用量。每个月只在郊外或路上待一个周末，100 GB 够用；按 Starlink 的估算，整个月都在路上工作的人会超出流量。",
+        "在美国与加拿大（或欧洲）这类合并区域内，规则更宽松：100 GB 方案可以在整个合并区域使用，Unlimited 在区域内也没有 30 天限制，不过长期待在别的国家时，Starlink 可能要求你把账号转到当地。马来西亚不属于任何合并区域，适用一般规则：100 GB 只能在马来西亚境内使用，Unlimited 要在国外（或账号所属国家／区域之外）使用前先完成旅行登记，连续待满 30 天后，可以回到原注册国（天数清零）、把账号转到新国家，或改用 Global Business 方案。美国页面另有 300 GB 方案（US$ 80 起），马来西亚页面只卖 100 GB 和 Unlimited。"
+      ],
+      "comparisonTable": {
+        "caption": "Starlink 马来西亚和美国的 Roam 方案页及帮助中心，2026 年 11 月 28 日读取。",
+        "headers": [
+          "差异项目",
+          "Roam 100 GB",
+          "Roam Unlimited"
+        ],
+        "rows": [
+          [
+            "每月费用",
+            "马来西亚 RM 235 起；美国 US$ 55 起（美国另有 300 GB：US$ 80 起）",
+            "马来西亚 RM 455 起；美国 US$ 175 起"
+          ],
+          [
+            "高速流量",
+            "每月 100 GB（Starlink 估计约一周的一般使用量）",
+            "无限量"
+          ],
+          [
+            "用完流量后",
+            "无限量低速网络（邮件、消息、通话）",
+            "没有流量上限"
+          ],
+          [
+            "出国使用",
+            "不能；仅在美国与加拿大（或欧洲）合并区域内可跨国使用",
+            "160 多个国家和地区，每次最多连续 30 天，须先做旅行登记；合并区域内没有 30 天限制"
+          ],
+          [
+            "车辆行驶中",
+            "可以，最高 160 km/h，仅限当地许可的地方；马来西亚陆上禁止",
+            "可以，最高 160 km/h，仅限当地许可的地方；马来西亚陆上禁止"
+          ],
+          [
+            "水上",
+            "河流、湖泊和离岸最多 12 海里",
+            "河流、湖泊和沿岸；远洋须另购海事模式"
+          ],
+          [
+            "暂停",
+            "待机模式，按月收小额月费",
+            "待机模式，按月收小额月费"
+          ],
+          [
+            "推荐抵扣",
+            "有，仅限新客户",
+            "有，仅限新客户"
+          ]
+        ]
+      },
+      "image": {
+        "src": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+        "alt": "航拍画面：一个人坐在木制独木舟上，漂在清澈的青绿色河水中，岸边有棕榈树",
+        "caption": "Roam 漫游方案覆盖河流、湖泊和沿岸水域。Starlink 官方照片。",
+        "objectFit": "contain",
+        "aspectRatio": 1.5429
+      }
+    },
+    {
+      "heading": "Starlink 用在车上：行驶中使用的规定",
+      "paragraphs": [
+        "要在车辆行驶时使用天线，方案必须是 Roam。按公平使用政策，Starlink 禁止任何住宅方案在行驶中使用，所以家用天线不换方案就不能带上路。",
+        "Roam 方案允许行驶中使用，最高 160 km/h，但仅限当地许可的地方。帮助中心指出，不少国家禁止在陆地上行驶中使用、只批准在海上使用，包括日本、韩国、西班牙、墨西哥、马来西亚、印尼、阿联酋和阿曼等，完整名单见下方链接；美国则列在至少一类行驶中使用的批准市场中。如果你人在马来西亚，这条规定直接适用：不论哪一种 Roam 方案，都不能在陆地上行驶时使用，被禁止的是行驶中使用这件事。",
+        "Starlink 公布的行驶中使用设备包括 Mini、Standard 4、Standard 4 X，以及 Performance 系列。Starlink 不建议使用会自行转向天空的电动马达机型，也提醒安装不当可能使保修失效。",
+        "Mini 在车上供电时，Starlink 商店有 Mini 专用的车载转接器，接 12 至 24 V 的车载插座，用 5 m 的 USB-C 线连到天线；价格请到你所在国家的商店确认。我们的建议：天线一定要固定牢靠，不要随手放在仪表台或座椅上。",
+        "服务在暂停（待机模式）期间，Starlink 表示天线不能在行驶中使用。"
+      ],
+      "image": {
+        "src": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+        "alt": "两个人围着篝火坐在一辆敞开的厢式车旁，前景地上放着一台 Starlink 天线",
+        "caption": "天线架在营地的地面上，厢式车停着。Starlink 官方照片。",
+        "objectFit": "contain",
+        "aspectRatio": 2.1419
+      },
+      "links": [
+        {
+          "label": "Starlink 清单：哪里可在行驶中使用",
+          "href": "https://starlink.com/support/article/4497c64e-d214-803a-bd8d-1f0c957b894d"
+        }
+      ]
+    },
+    {
+      "heading": "用待机模式暂停，以及推荐抵扣",
+      "paragraphs": [
+        "暂停 Roam 不会让账号清零。Starlink 把方案换成待机模式，按月收取小额月费，只留下一条低速网络，用来发送紧急消息，以及在没有覆盖的地方方便重新启用。",
+        "暂停和恢复都在 starlink.com 的账号里完成：订阅，再点“管理”。你可以只在出行的月份付完整方案的费用，其他月份只付待机模式的月费。",
+        "暂停会影响通过推荐加入的客户。推荐计划条款要求被推荐人激活套件并连续订阅高速方案至少 60 天，待机模式不算在内。按条款，在期满前暂停或取消，就中断了连续订阅，推荐不会完成。我们的试算，依官网价格：马来西亚连续两个月 100 GB 的月费合计 RM 470 起，Unlimited 合计 RM 910 起；美国则是 US$ 110 起和 US$ 350 起。推荐抵扣在这之后才会入账，马来西亚是 RM 180、美国是 US$ 100（付款前请以订购页显示的金额为准），入到账单里，不会抵减天线的价格。",
+        "推荐只适用新客户，且必须在 starlink.com 通过链接下单。在商店或电商平台买的天线，以及转让的账号，都不符合资格。下单步骤请看[Starlink 推荐链接说明页](/zh-hans/coupons/starlink)。"
+      ],
+      "links": [
+        {
+          "label": "Starlink 推荐链接怎么用",
+          "href": "/zh-hans/reviews/starlink-referral-zh-hans"
+        }
+      ]
+    },
+    {
+      "heading": "旅行用 Mini 还是 Standard",
+      "paragraphs": [
+        "开车旅行，合理的选择是 Mini：重 1.10 kg，功耗 25 至 40 W，可接 12 至 48 V 电源，或用原厂线接 100 W 的 USB-C。Standard 功耗 75 至 100 W，要接普通插座，就得搭配逆变器或容量大得多的便携储能电源。",
+        "天线套件的价格不在 Roam 方案页，下单时会按你的地址显示天线和金额。两款的完整对比请看[Starlink Mini 与 Standard 对比指南](/zh-hans/reviews/starlink-mini-or-standard-zh-hans)。",
+        "我们使用的 Mini X 一直放在家里，搭配住宅方案，没有带上车。它在信号、App 和路由器方面的表现，见[Mini X 居家测试](/zh-hans/reviews/starlink-mini-x-home-test-zh-hans)。"
+      ],
+      "image": {
+        "src": "/images/reviews/starlink/starlink-mini-x-conteudo-caixa.webp",
+        "alt": "拆出纸盒的 Starlink Mini X 天线，旁边放着电源适配器和电源线",
+        "caption": "我们在家使用的 Mini X（住宅方案）：盒内的天线、电源适配器和电源线。",
+        "objectFit": "contain",
+        "aspectRatio": 1.561
+      }
+    },
+    {
+      "heading": "订阅 Roam 前要确认的 4 件事",
+      "checklist": {
+        "title": "下单前的检查清单",
+        "items": [
+          "这趟旅行要出国吗？那就选 Unlimited；100 GB 不能在国外使用（美国与加拿大、欧洲的合并区域内除外）。",
+          "我会在路上连续一周以上、每月都看视频或视频通话吗？那样 100 GB 不够用。",
+          "我知道在 60 天期满前暂停或取消，就会中断推荐吗？",
+          "我是在 starlink.com 通过推荐链接下单，而不是在商店或电商平台买的吗？"
+        ]
+      }
+    },
+    {
+      "heading": "Roam 要选哪个方案",
+      "paragraphs": [
+        "如果一年只有几次在居住国内旅行，Roam 100 GB 就够，价格也比 Unlimited 低得多。要出国，或每天路上都要视频通话的人，选 Unlimited。",
+        "如果天线只会固定在同一个地址，Roam 就是白花钱：该选的是住宅方案，见[住宅 100、200 Mbps 或 Max 对比指南](/zh-hans/reviews/starlink-plans-100-200-max-zh-hans)。要在远洋使用，两个方案单独都不够，得用 Starlink 海事方案，或 Unlimited 的海事模式。"
+      ],
+      "emphasis": "多数在居住国内的旅行，100 GB 就够。Unlimited 只在出国或每天视频工作时才划算。"
+    },
+    {
+      "heading": "常见问题",
+      "bullets": [
+        "车上要用哪个 Starlink 方案？Roam 方案，不论 100 GB 还是 Unlimited，行驶中最高可用 160 km/h，但仅限当地许可的地方；日本、韩国、西班牙、墨西哥、马来西亚、印尼等国禁止在陆地上行驶中使用。住宅方案不允许。",
+        "100 GB 用完之后会怎样？网络继续，但降为低速，可收发邮件、消息和通话，视频和大文件下载会受限。",
+        "Roam 100 GB 能在国外用吗？不能。它只在账号所在国使用；在美国与加拿大或欧洲的合并区域内可跨国。要去其他国家须用 Unlimited，每次最多连续 30 天。",
+        "暂停 Roam 要多少钱？Starlink 对待机模式按月收一笔小额月费，保留一条紧急用的低速网络，方便之后重新启用。",
+        "Roam 有优惠码吗？没有优惠码。有的是推荐：通过链接下单的新客户，在连续两个月订阅高速方案后，账单会获得抵扣，马来西亚是 RM 180，美国是 US$ 100，付款前请在订购页确认金额。"
+      ]
+    }
+  ],
+  "decision": {
+    "takeIf": [
+      "你一年只有几次在居住国内旅行，也能接受流量用完后变慢：100 GB 就够。",
+      "你要出国，或每天在路上都要视频通话：那就是 Unlimited。"
+    ],
+    "skipIf": [
+      "天线只会固定在一个地址：该选的是住宅方案。",
+      "你要在远洋使用网络：Roam 覆盖河流、湖泊和沿岸，不含大洋。"
+    ]
+  },
+  "pros": [],
+  "cons": [],
+  "affiliate": "starlink",
+  "editorialNote": "Bruno Luiz 依据 Starlink Roam 方案页、帮助中心和推荐计划条款整理。我们没有在车上测试 Roam。本站参与 Starlink 推荐计划，可能获得奖励。",
+  "relatedArticles": [
+    {
+      "slug": "starlink-mini-or-standard-zh-hans"
+    },
+    {
+      "slug": "starlink-mini-x-home-test-zh-hans"
+    },
+    {
+      "slug": "starlink-plans-100-200-max-zh-hans"
+    },
+    {
+      "slug": "starlink-referral-zh-hans"
+    },
+    {
+      "slug": "starlink-cancel-zh-hans"
+    }
+  ],
+  "cta": {
+    "text": "通过推荐链接进入 starlink.com，可以看到 Roam 方案以及按你地址显示的天线。连续两个月订阅高速方案后，账单会获得推荐抵扣（马来西亚 RM 180、美国 US$ 100，付款前请在订购页确认）。",
+    "label": "查看 Roam 漫游方案和 RM 180 奖励（马来西亚）",
+    "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
+    "sponsored": true
+  }
+}
