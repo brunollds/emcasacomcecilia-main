@@ -34,7 +34,7 @@
   "metaDescription": "Bester VPS für OpenClaw ohne offiziellen RAM-Mindestwert: der KVM-Tarif je Szenario, mit Cloud- oder lokalem Modell.",
   "publishedAt": "21. Oktober 2026",
   "publishedAtISO": "2026-10-21",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/hostinger/melhor-vps-para-openclaw-capa-de-v2.webp",
@@ -150,6 +150,22 @@
       ],
       "postParagraphs": [
         "SONAR20: 20 % im ersten Zeitraum eines berechtigten Neukaufs, auch mit bestehendem Konto. Domainregistrierung und Verlängerung sind ausgeschlossen; Tarif im Warenkorb prüfen. Die Schritte stehen unter [So nutzen Sie den Gutschein SONAR20](/de/reviews/hostinger-gutschein-empfehlungscode), die Aktionsdetails unter [Hostinger Black Friday](/de/reviews/hostinger-black-friday-angebote)."
+      ]
+    },
+    {
+      "heading": "Ollama auf dem VPS, ohne Grafikkarte",
+      "paragraphs": [
+        "Ollama ist das Programm, das das KI-Modell auf dem Server selbst ausführt, und der VPS-Warenkorb von Hostinger bietet eine fertige Vorlage mit ihm. Die KVM-Tarife haben keine Grafikkarte (GPU): Das Modell läuft auf Prozessor und Speicher des Servers, und der Befehl `ollama ps` zeigt das als „100% CPU“. OpenClaw und Hermes Agent nutzen dieses lokale Modell so:"
+      ],
+      "bullets": [
+        "**Speicher:** Die Dokumentation von Ollama sagt, dass ein größerer Kontext mehr Speicher braucht und gleichzeitige Anfragen ihren Kontext addieren. Eine Tabelle mit Speicher pro Modellgröße gibt sie nicht.",
+        "**Kontext:** Ohne GPU startet Ollama mit 4.000 Tokens, wenig für einen Assistenten. Die Ollama-Seite zu OpenClaw empfiehlt mit einem lokalen Modell mindestens 64.000 Tokens; für die lokalen Modelle von Ollama setzt OpenClaw eine Obergrenze von 32.768 Tokens Kontext.",
+        "**OpenClaw:** verbindet sich mit Ollama über die native Adresse `http://host:11434`, ohne das `/v1`.",
+        "**Hermes Agent:** kommt als benutzerdefinierter Endpunkt über die OpenAI-kompatible Adresse `http://127.0.0.1:11434/v1`. Die Dokumentation von Hermes warnt, dass ein lokales Modell bei großem Kontext Minuten brauchen kann, bis es zu antworten beginnt."
+      ],
+      "postParagraphs": [
+        "Keine der Dokumentationen misst die Geschwindigkeit ohne GPU, und wir haben nicht getestet. Ohne Grafikkarte hängt jede Antwort vom Prozessor ab, und ein Assistent mit langem Kontext wird langsam. Für schnelle Antworten bleibt das Modell beim Anbieter (API-Schlüssel oder Guthaben) der Weg. Das lokale Modell dient dem Datenschutz oder zum Testen, auf einem Tarif mit reichlich Speicher für das gewählte Modell: Die Dokumentation von OpenClaw sagt, dass der Speicher vom Modell, vom Kontext, vom Programm, das das Modell ausführt, und von allem anderen auf dem Server abhängt.",
+        "Beim verwalteten Tarif sagt das Hilfecenter von Hostinger, dass sich Ollama ausführen lässt, rät aber davon ab."
       ]
     },
     {

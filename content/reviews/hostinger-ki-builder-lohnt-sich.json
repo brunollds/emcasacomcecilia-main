@@ -35,7 +35,7 @@
   "metaDescription": "Hostinger Horizons heißt jetzt KI-Builder. Lohnt er sich, oder lieber WordPress? Tabelle nach Projektart, Vergleich mit Wix und Lovable und KI-Guthaben.",
   "publishedAt": "28. Oktober 2026",
   "publishedAtISO": "2026-10-28",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/hostinger/hostinger-horizons-vale-a-pena-capa-de-v2.webp",
@@ -174,10 +174,72 @@
       ]
     },
     {
-      "heading": "KI-Builder oder Wix (und Lovable)",
+      "heading": "KI-Builder oder Wix",
       "paragraphs": [
-        "Wix ist der klassische Drag-and-drop-Baukasten mit eigenem Hosting. Es gibt einen kostenlosen Tarif unter einer Wix-Adresse, und eine eigene Domain erfordert einen kostenpflichtigen Tarif. Wenn Sie einen rein visuellen Editor wollen, erfüllt Wix den Zweck. Wenn es darauf ankommt, das Projekt später mitnehmen zu können, vergleichen Sie danach, was jede Seite zusichert: Die Seite des KI-Builders sagt, dass sich der Code exportieren lässt, und WordPress ist freie Software und zieht zu jedem Hoster um.",
-        "Lovable ist ein weiteres Vibe-Coding-Tool, dieselbe Idee wie der KI-Modus des KI-Builders: Sie beschreiben, die KI programmiert. Der Unterschied liegt im Paket. Lovable rechnet über Guthaben ab, pro Nachricht, und hat einen kostenlosen Tarif mit wenigen Guthaben pro Tag; es ist das Werkzeug zum Erstellen, Domain und E-Mail regeln Sie separat. Bei Hostinger sind Hosting, Domain und E-Mail im selben Tarif, und der Modus ohne KI verbraucht kein Guthaben. Für alle, die schon programmieren und nur die KI wollen, ist Lovable vergleichbar; für alle, die alles an einem Ort wollen, Hostinger."
+        "Wix ist der klassische Drag-and-drop-Baukasten mit eigenem Hosting. Es gibt einen kostenlosen Tarif unter einer Wix-Adresse, und eine eigene Domain erfordert einen kostenpflichtigen Tarif. Wenn Sie einen rein visuellen Editor wollen, erfüllt Wix den Zweck. Wenn es darauf ankommt, das Projekt später mitnehmen zu können, vergleichen Sie danach, was jede Seite zusichert: Die Seite des KI-Builders sagt, dass sich der Code exportieren lässt, und WordPress ist freie Software und zieht zu jedem Hoster um."
+      ]
+    },
+    {
+      "heading": "KI-Builder, Lovable, Bolt oder Replit",
+      "paragraphs": [
+        "Lovable, Bolt und Replit sind Vibe-Coding-Tools, wie der KI-Modus des Builders: Sie beschreiben die App, und die KI schreibt den Code. Der Unterschied liegt darin, was im Paket steckt und wie jedes die KI-Nutzung abrechnet. Nach den offiziellen Preisseiten, abgelesen Ende November 2026:"
+      ],
+      "comparisonTable": {
+        "headers": [
+          "",
+          "KI-Builder (Hostinger)",
+          "Lovable",
+          "Bolt",
+          "Replit"
+        ],
+        "rows": [
+          [
+            "Bezahltarif zum Einstieg",
+            "Premium: 1,99 US$/Monat, im 48-Monats-Tarif in einer Zahlung",
+            "Pro: ab 100 Guthaben pro Monat; Preis in der Währung Ihrer Region auf der Seite von Lovable",
+            "Pro: 25 US$/Monat",
+            "Core: 20 US$/Monat (18 US$ im Jahrestarif)"
+          ],
+          [
+            "Wie die KI abgerechnet wird",
+            "Geschenktes Guthaben, nur einmal: 250 im Premium",
+            "100 Guthaben pro Monat, dazu 5 pro Tag",
+            "10 Millionen Tokens pro Monat",
+            "20 US$ Guthaben pro Monat, das die KI, die Veröffentlichung und die Datenbank bezahlt"
+          ],
+          [
+            "Kostenloser Tarif",
+            "Nicht auf der Seite",
+            "Ja: 5 Guthaben pro Tag, bis zu 30 pro Monat",
+            "Ja: 1 Million Tokens pro Monat, bis zu 300.000 pro Tag",
+            "Starter für Neuanmeldungen geschlossen; Core mit 3 Tagen Test für berechtigte neue Nutzer"
+          ],
+          [
+            "Eigene Domain",
+            "Gratis für 1 Jahr",
+            "Im Pro",
+            "Im Pro",
+            "Nicht auf der Preisseite angegeben"
+          ],
+          [
+            "E-Mail",
+            "2 Konten pro Website im Premium, gratis für 1 Jahr",
+            "Nicht auf der Preisseite angegeben",
+            "Nicht auf der Preisseite angegeben",
+            "Nicht auf der Preisseite angegeben"
+          ],
+          [
+            "Code",
+            "Editor und Export inbegriffen",
+            "Die Seite sagt, der Code gehört Ihnen",
+            "Nicht auf der Preisseite angegeben",
+            "Nicht auf der Preisseite angegeben"
+          ]
+        ]
+      },
+      "postParagraphs": [
+        "Die Art der Abrechnung ändert die Wahl. Der KI-Builder berechnet Hosting, Domain und E-Mail im Voraus und bringt ein Guthaben an KI mit, das die Seite ein einmaliges Geschenk nennt, ohne zu sagen, was eine Aufladung kostet. Lovable, Bolt und Replit rechnen monatlich ab und erneuern das KI-Kontingent jeden Monat, in der Währung Ihrer Region bei Lovable und in Dollar bei Bolt und Replit, das darauf hinweist, dass die Steuer vom Land abhängt.",
+        "Wer die KI jede Woche um Änderungen bittet, nutzt das Kontingent der Monatstools sinnvoll aus. Wer eine Website veröffentlichen, danach wenig anpassen und Domain und E-Mail an einem Ort haben will, zahlt bei Hostinger weniger. Für alle, die schon programmieren und nur die KI wollen, vergleichen sich Lovable, Bolt und Replit untereinander, nach der Abrechnungsart, die zu Ihrer Nutzung passt."
       ]
     },
     {
