@@ -11,8 +11,8 @@ type: "Guia Prático"
 anexo_tipo: "Anexo-Tecnologia"
 status: "pronto-para-redacao"
 responsavel: "Job-2"
-proxima_acao: "reler preços, regras de pausa/modo de espera e termos de uso em movimento por país fora da Cyber Monday (a partir de 01/12/2026) antes de redigir os 11 idiomas"
-bloqueado_por: "virada da Cyber Monday em 01/12/2026 às 08:00 UTC (para ler preços perenes do kit sem a oferta temporária de US$ 99)"
+proxima_acao: "redacao (Job 2) liberada: GO do Bruno em 28/11; ler as pendências da conferência do Job 1 no dia da redação; kit com preço de campanha fica fora do texto até a releitura de 01/12"
+bloqueado_por: null
 data_criacao: "2026-11-28"
 atualizado: "2026-11-28"
 pauta_id: "SL11"
@@ -41,7 +41,7 @@ coupon: null
 
 1. **Ângulo 100% perene (proibido ancorar na oferta de Cyber Monday):**
    - Não estruturar título, snippet, resposta rápida nem argumento central em torno da promoção temporária do `Mini Kit` a `US$ 99` nos EUA (que se encerra com a Cyber Monday em `01/12/2026`).
-   - **Reler na tela pública de `starlink.com/roam` (por país) a partir de `01/12/2026`** os preços perenes dos planos e do kit `Mini` / `Standard` antes de fechar o texto nos 11 idiomas.
+   - **Ler na tela pública de `starlink.com/roam` (por país), no dia da redação,** os preços dos planos. A campanha de 50% é do Residencial e não mexe na mensalidade do Viagem, então a redação não espera a Cyber Monday. O que a campanha pode ter mudado é o preço do kit: ver "Decisão do Bruno", no fim.
 2. **Títulos e snippets blindados contra vencimento (`LICOES.md`):**
    - `title`, `seoTitle`, `description` e `metaDescription` **sem preços mensais nem valores de kit** que mudam em campanhas; destacar os planos (`100 GB` / `Ilimitado`), pausa, uso em movimento e a elegibilidade ao crédito de indicação (`R$ 200` no Brasil / `45 €` em Portugal, etc., apenas se couber sem engessar preço de plano).
 3. **"Residencial no carro" e uso em movimento (`in-motion`) SOMENTE com os termos oficiais de cada país:**
@@ -157,7 +157,7 @@ Feita pela sessão de pauta sobre o PR #1548. Li no Chrome, sem login e sem abri
 
 | Afirmação | Como escrever | Fonte | Estado |
 |---|---|---|---|
-| Preços do 100 GB e do Ilimitado no Brasil | "A partir de", com o país | `starlink.com/br/roam` | Lido em 28/11; reler a partir de 01/12 |
+| Preços do 100 GB e do Ilimitado no Brasil | "A partir de", com o país | `starlink.com/br/roam` | Lido em 28/11; reler no dia da redação |
 | Depois dos 100 GB a internet segue, mais lenta | "A página informa" | `starlink.com/br/roam` | Lido em 28/11 |
 | Só o Ilimitado vale fora do país | "A página informa" | `starlink.com/br/roam` | Lido em 28/11 |
 | Pausar tem taxa mensal (modo de espera) | "A Starlink cobra uma taxa mensal"; sem valor nosso | `starlink.com/br/roam` | Lido; valor pendente |
@@ -178,18 +178,22 @@ Feita pela sessão de pauta sobre o PR #1548. Li no Chrome, sem login e sem abri
 
 ### Campanha × banner
 
-O único banner da Starlink em `content/campanhas/` é o `starlink-black-friday-2026`, que termina em 30/11 às 23h59. A campanha de 50% é do Residencial e não vale para o Viagem. Como a SL11 só é redigida a partir de 01/12, ela sai sem banner e sem citar a campanha.
+O único banner da Starlink em `content/campanhas/` é o `starlink-black-friday-2026`, que termina em 30/11 às 23h59. A campanha de 50% é do Residencial e não vale para o Viagem. Se a SL11 for ao ar até 30/11, o banner entra sozinho, como em todo artigo da Starlink; o texto do artigo não cita a campanha.
 
-### Pendências antes da redação (a partir de 01/12)
+### Pendências para ler no dia da redação
 
 1. Reler os preços do Brasil e ler os dos outros dez mercados, cada um na página do país.
 2. Valor da taxa do modo de espera, por país.
 3. Perguntas Frequentes de uso em movimento, cobertura costeira e viagem internacional (a página brasileira aponta para elas).
 4. Condições dos 30 dias de teste.
 5. Termos completos do programa de indicação: pausa e cancelamento antes dos dois meses.
-6. Preço do kit Mini X no Viagem fora da campanha (R$ 299 em 28/11).
+6. Preço do kit no Viagem. Até 01/12 ele pode ser de campanha (Mini a US$ 99 nos EUA; Mini X a R$ 299 no Brasil, sem sabermos se é o preço de sempre): ver "Decisão do Bruno".
 7. Quem já ocupa a busca "starlink viagem" e "starlink para carro" no Brasil, para não repetir o que a primeira página já responde.
 
 ### Decisão do Bruno (28/11/2026)
 
-GO do Bruno para a SL11, dado na sessão de pauta depois desta conferência. A redação começa a partir de 01/12, com as pendências acima lidas antes.
+GO do Bruno para a SL11, dado na sessão de pauta depois desta conferência. **A redação está liberada desde já** (Bruno, 28/11): a trava de 01/12 era sugestão da coordenação só para a SL13 e foi estendida à SL11 por engano.
+
+O que justifica a liberação: a mensalidade do Viagem não está na campanha de 50%, que é do Residencial ([[starlink-reforco-fatos-2811]], seção 2.1), e título, subtítulo e snippet já saem sem preço. Só o kit pode estar em preço de campanha.
+
+Regra para o kit, enquanto a Cyber Monday durar: o artigo não crava o preço do kit. Diz qual antena o pedido oferece e manda ver o valor na tela do pedido. O preço entra na passada de 01/12 e 02/12, que já está na seção 4 da Fila para as outras famílias da Starlink.
