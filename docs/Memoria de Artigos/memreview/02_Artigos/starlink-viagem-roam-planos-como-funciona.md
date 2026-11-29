@@ -28,7 +28,7 @@ coupon: null
 
 # Briefing: Starlink Viagem / Roam — Planos, Pausa, Uso em Movimento e Indicação (`SL11`)
 
-**Origem e aprovação:** Proposta na rodada internacional de Demanda de `28/11/2026` (`05_Demanda/parceiros/starlink/1-bruto/20261128-2125-cyber-monday/` e [[starlink-reforco-fatos-2811]]), com **GO da coordenação (Claude e ChatGPT) em `28/11/2026`**.
+**Origem e aprovação:** Proposta na rodada internacional de Demanda de `28/11/2026` (`05_Demanda/parceiros/starlink/1-bruto/20261128-2125-cyber-monday/` e [[starlink-reforco-fatos-2811]]), com GO da coordenação (Claude e ChatGPT) e **GO do Bruno em `28/11/2026`**.
 
 **Sinal de demanda verificado:**
 - **Google Trends (`90 dias`, âncora `starlink mini`):** no Brasil, `starlink para carro` (`7,85`) + `starlink viagem` (`2,98`) formam o principal bloco temático ainda sem URL própria; nos EUA, `starlink roam` marca `6,68` com buscas perenes de motorhome, RV, camping e barco costeiro.
@@ -190,6 +190,6 @@ O único banner da Starlink em `content/campanhas/` é o `starlink-black-friday-
 6. Preço do kit Mini X no Viagem fora da campanha (R$ 299 em 28/11).
 7. Quem já ocupa a busca "starlink viagem" e "starlink para carro" no Brasil, para não repetir o que a primeira página já responde.
 
-### Pergunta para o Bruno
+### Decisão do Bruno (28/11/2026)
 
-A aprovação registrada é o "GO da coordenação (Claude e ChatGPT)". Não há decisão do Bruno no arquivo. Pelo Job 1, pauta só passa a redação com o GO dele. O `status` ficou como estava; se o GO já foi dado em conversa, registrar aqui com a data.
+GO do Bruno para a SL11, dado na sessão de pauta depois desta conferência. A redação começa a partir de 01/12, com as pendências acima lidas antes.
