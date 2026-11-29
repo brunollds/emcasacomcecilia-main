@@ -154,6 +154,22 @@
       ]
     },
     {
+      "heading": "Ollama on the VPS, without a graphics card",
+      "paragraphs": [
+        "Ollama is the program that runs the AI model on the server itself, and Hostinger's VPS cart has a ready-made template with it. KVM plans have no graphics card (GPU): the model runs on the server's processor and memory, and the `ollama ps` command shows this as \"100% CPU\". OpenClaw and Hermes Agent use that local model like this:"
+      ],
+      "bullets": [
+        "**Memory:** Ollama's documentation says a larger context needs more memory and that simultaneous requests add up context. It gives no memory table by model size.",
+        "**Context:** without a GPU, Ollama starts at 4 thousand tokens, little for an assistant. Ollama's page for OpenClaw recommends at least 64 thousand tokens with a local model; for Ollama's local models, OpenClaw uses a ceiling of 32,768 tokens of context.",
+        "**OpenClaw:** connects to Ollama through the native address, `http://host:11434`, without the `/v1`.",
+        "**Hermes Agent:** goes in as a custom endpoint, through the OpenAI-compatible address, `http://127.0.0.1:11434/v1`. Hermes' documentation warns that a local model can take minutes to start answering when the context is large."
+      ],
+      "postParagraphs": [
+        "None of the documentation measures speed without a GPU, and we did not test it. Without a graphics card, every answer depends on the processor, and an assistant with a long context gets slow. For fast answers, the model at the provider (API key or credits) remains the path. The local model suits privacy or testing, on a plan with memory to spare for the chosen model: OpenClaw's documentation says memory depends on the model, the context, the program that runs the model and what else is on the server.",
+        "On the managed plan, Hostinger's help center says Ollama can run, but does not recommend it."
+      ]
+    },
+    {
       "heading": "VPS, running at home or managed: which scenario needs what",
       "paragraphs": [
         "The three paths run the same program, OpenClaw, with different costs and workloads. The choice depends on three things: whether you want to work on a server, whether your computer can stay on 24 hours, and whether the AI model is in the cloud or runs on your own hardware."

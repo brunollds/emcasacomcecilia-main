@@ -154,6 +154,22 @@
       ]
     },
     {
+      "heading": "Ollama en el VPS, sin tarjeta gráfica",
+      "paragraphs": [
+        "Ollama es el programa que ejecuta el modelo de IA en el propio servidor, y el carrito del VPS de Hostinger tiene una plantilla lista con él. Los planes KVM no tienen tarjeta gráfica (GPU): el modelo corre en el procesador y la memoria del servidor, y el comando `ollama ps` lo muestra como «100% CPU». OpenClaw y Hermes Agent usan ese modelo local así:"
+      ],
+      "bullets": [
+        "**Memoria:** la documentación de Ollama dice que un contexto mayor pide más memoria y que las peticiones simultáneas suman contexto. No trae una tabla de memoria por tamaño de modelo.",
+        "**Contexto:** sin GPU, Ollama empieza con 4 mil tokens, poco para un asistente. La página de Ollama para OpenClaw recomienda al menos 64 mil tokens con modelo local; para los modelos locales de Ollama, OpenClaw usa un tope de 32.768 tokens de contexto.",
+        "**OpenClaw:** se conecta a Ollama por la dirección nativa, `http://host:11434`, sin el `/v1`.",
+        "**Hermes Agent:** entra como endpoint personalizado, por la dirección compatible con OpenAI, `http://127.0.0.1:11434/v1`. La documentación de Hermes avisa de que un modelo local puede tardar minutos en empezar a responder cuando el contexto es grande."
+      ],
+      "postParagraphs": [
+        "Ninguna de las documentaciones mide la velocidad sin GPU, y nosotros no lo probamos. Sin tarjeta gráfica, cada respuesta depende del procesador, y un asistente con contexto largo se vuelve lento. Para respuestas rápidas, el modelo en el proveedor (clave de API o créditos) sigue siendo el camino. El modelo local sirve para privacidad o para probar, en un plan con memoria de sobra para el modelo elegido: la documentación de OpenClaw dice que la memoria depende del modelo, del contexto, del programa que ejecuta el modelo y de lo que más haya en el servidor.",
+        "En el plan gestionado, el centro de ayuda de Hostinger dice que se puede ejecutar Ollama, pero no lo recomienda."
+      ]
+    },
+    {
       "heading": "VPS, correr en casa o gestionado: qué escenario pide qué",
       "paragraphs": [
         "Los tres caminos ejecutan el mismo programa, OpenClaw, con costos y trabajos distintos. La elección depende de tres cosas: si quieres tocar un servidor, si tu computadora puede quedar encendida las 24 horas y si el modelo de IA está en la nube o corre en tu equipo."

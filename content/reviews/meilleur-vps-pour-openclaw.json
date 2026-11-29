@@ -154,6 +154,22 @@
       ]
     },
     {
+      "heading": "Ollama sur le VPS, sans carte graphique",
+      "paragraphs": [
+        "Ollama est le programme qui fait tourner le modèle d'IA sur le serveur lui-même, et le panier du VPS de Hostinger propose un modèle prêt avec lui. Les forfaits KVM n'ont pas de carte graphique (GPU) : le modèle tourne sur le processeur et la mémoire du serveur, et la commande `ollama ps` l'affiche comme « 100 % CPU ». OpenClaw et Hermes Agent utilisent ce modèle local ainsi :"
+      ],
+      "bullets": [
+        "**Mémoire :** la documentation d'Ollama dit qu'un contexte plus grand demande plus de mémoire et que des demandes simultanées additionnent leur contexte. Elle ne donne pas de tableau de mémoire par taille de modèle.",
+        "**Contexte :** sans GPU, Ollama démarre avec 4 000 jetons, peu pour un assistant. La page d'Ollama pour OpenClaw recommande au moins 64 000 jetons avec un modèle local ; pour les modèles locaux d'Ollama, OpenClaw utilise un plafond de 32 768 jetons de contexte.",
+        "**OpenClaw :** se relie à Ollama par l'adresse native, `http://host:11434`, sans le `/v1`.",
+        "**Hermes Agent :** entre comme point d'accès personnalisé, par l'adresse compatible avec OpenAI, `http://127.0.0.1:11434/v1`. La documentation de Hermes prévient qu'un modèle local peut mettre des minutes à commencer à répondre quand le contexte est grand."
+      ],
+      "postParagraphs": [
+        "Aucune des documentations ne mesure la vitesse sans GPU, et nous n'avons pas testé. Sans carte graphique, chaque réponse dépend du processeur, et un assistant avec un long contexte devient lent. Pour une réponse rapide, le modèle chez le fournisseur (clé d'API ou crédits) reste la voie. Le modèle local sert à la confidentialité ou aux essais, sur un forfait avec de la mémoire à revendre pour le modèle choisi : la documentation d'OpenClaw dit que la mémoire dépend du modèle, du contexte, du programme qui fait tourner le modèle et de ce qui tourne d'autre sur le serveur.",
+        "Sur le forfait géré, le centre d'aide de Hostinger dit qu'on peut faire tourner Ollama, mais ne le recommande pas."
+      ]
+    },
+    {
       "heading": "VPS, faire tourner chez soi ou géré : quel scénario demande quoi",
       "paragraphs": [
         "Les trois voies font tourner le même programme, OpenClaw, avec des coûts et un travail différents. Le choix dépend de trois choses : si vous voulez toucher à un serveur, si l'ordinateur peut rester allumé 24 heures sur 24 et si le modèle d'IA est dans le cloud ou tourne sur votre matériel."

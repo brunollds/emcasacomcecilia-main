@@ -34,7 +34,7 @@
   "metaDescription": "Hostinger Horizons 已变成 AI Builder。值得用，还是选 WordPress？按项目类型整理的对照表，与 Wix、Lovable 的比较，以及 AI 额度。",
   "publishedAt": "2026年10月28日",
   "publishedAtISO": "2026-10-28",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/hostinger/hostinger-horizons-vale-a-pena-capa-zh-hans-v2.webp",
@@ -173,10 +173,72 @@
       ]
     },
     {
-      "heading": "AI Builder 还是 Wix（以及 Lovable）",
+      "heading": "AI Builder 还是 Wix",
       "paragraphs": [
-        "Wix 是传统的拖放式建站工具，有自己的托管。它有免费套餐，用的是 Wix 的网址，绑定自己的域名需要付费套餐。如果你只要纯粹的可视化编辑器，Wix 就够了。如果你在意之后能不能把项目带走，就按各页面的保证来比：AI Builder 的页面说代码可以导出，WordPress 是开源软件，可以搬到任何主机。",
-        "Lovable 是另一种“氛围编程”（vibe coding）工具，思路和 AI Builder 的 AI 模式一样：你描述，AI 来写代码。差别在于整体方案。Lovable 按额度、按消息收费，有每天额度很少的免费套餐；它只是做东西的工具，域名和邮箱要另外解决。在 Hostinger，托管、域名和邮箱在同一个套餐里，无 AI 模式不消耗额度。对已经会编程、只想要 AI 的人，Lovable 可以比较；想把所有东西放在一处的人，选 Hostinger。"
+        "Wix 是传统的拖放式建站工具，有自己的托管。它有免费套餐，用的是 Wix 的网址，绑定自己的域名需要付费套餐。如果你只要纯粹的可视化编辑器，Wix 就够了。如果你在意之后能不能把项目带走，就按各页面的保证来比：AI Builder 的页面说代码可以导出，WordPress 是开源软件，可以搬到任何主机。"
+      ]
+    },
+    {
+      "heading": "AI Builder、Lovable、Bolt 还是 Replit",
+      "paragraphs": [
+        "Lovable、Bolt 和 Replit 都是“氛围编程”（vibe coding）工具，和 AI Builder 的 AI 模式一样：你描述应用，AI 来写程序。差别在于套餐里有什么，以及各家怎么为 AI 的使用收费。依官方价格页，于 11 月底读取："
+      ],
+      "comparisonTable": {
+        "headers": [
+          "",
+          "AI Builder（Hostinger）",
+          "Lovable",
+          "Bolt",
+          "Replit"
+        ],
+        "rows": [
+          [
+            "入门付费套餐",
+            "Premium：每月 $1.99，48 个月套餐一次付清",
+            "Pro：每月 100 额度起；价格以你所在地区的货币显示在 Lovable 页面",
+            "Pro：$25/月",
+            "Core：$20/月（年付 $18）"
+          ],
+          [
+            "AI 如何计费",
+            "赠送额度，只有一次：Premium 为 250",
+            "每月 100 额度，另每天 5 额度",
+            "每月 1,000 万 token",
+            "每月 $20 的额度，用来支付 AI、发布与数据库"
+          ],
+          [
+            "免费套餐",
+            "页面上没有",
+            "有：每天 5 额度，每月最多 30",
+            "有：每月 100 万 token，每天最多 30 万",
+            "Starter 已不再接受新注册；Core 对符合资格的新用户提供 3 天试用"
+          ],
+          [
+            "自订域名",
+            "第一年免费",
+            "Pro 有",
+            "Pro 有",
+            "价格页没有写"
+          ],
+          [
+            "邮箱",
+            "Premium 每个网站 2 个账户，第一年免费",
+            "价格页没有写",
+            "价格页没有写",
+            "价格页没有写"
+          ],
+          [
+            "代码",
+            "含编辑器与导出",
+            "页面说代码是你的",
+            "价格页没有写",
+            "价格页没有写"
+          ]
+        ]
+      },
+      "postParagraphs": [
+        "收费方式会改变选择。AI Builder 预先收取主机、域名和邮箱的费用，并附一笔 AI 额度，页面称它为一次性的赠送，没有说明储值要多少钱。Lovable、Bolt 和 Replit 按月收费，每月重新发放 AI 用量；Lovable 的页面以访客所在地区的货币显示，Bolt 与 Replit 以美元计，Replit 提醒税额依所在国家而定。",
+        "每周都要请 AI 改好几次的人，会把每月工具的用量用得很值。想发布网站、之后少改，并把域名和邮箱放在同一处的人，在 Hostinger 付得比较少。已经会写程序、只想要 AI 的人，Lovable、Bolt 和 Replit 彼此比较，挑收费方式和自己用法合得来的那一个。"
       ]
     },
     {
