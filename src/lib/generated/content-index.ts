@@ -369807,4 +369807,2606 @@ const reviewsChunk2: unknown[] = [
   }
 ];
 
-export const reviewsData: unknown[] = ([] as unknown[]).concat(reviewsChunk0, reviewsChunk1, reviewsChunk2);
+const reviewsChunk3: unknown[] = [
+  {
+    "id": 1560,
+    "slug": "starlink-viagem-roam-planos-como-funciona",
+    "translationKey": "starlink-viagem-roam",
+    "locale": "pt",
+    "title": "Starlink Viagem (Roam): 100 GB ou Ilimitado, uso no carro, pausa e indicação",
+    "seoTitle": "Starlink Viagem (Roam): planos, uso no carro e pausa",
+    "type": "Guia Prático",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "Edição e análise",
+      "initials": "BL"
+    },
+    "authors": [
+      {
+        "name": "Bruno Luiz",
+        "slug": "bruno-luiz",
+        "role": "Edição e análise",
+        "initials": "BL"
+      }
+    ],
+    "description": "O 100 GB só vale dentro do país e o Ilimitado leva a antena para fora. Veja o que a Starlink permite no carro em movimento e como a pausa mexe no crédito da indicação.",
+    "metaDescription": "Starlink Viagem: o 100 GB só vale no Brasil, o Ilimitado vale em mais de 160 países. Uso em movimento até 160 km/h onde é autorizado e pausa paga.",
+    "publishedAt": "28 de novembro de 2026",
+    "publishedAtISO": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "draft": false,
+    "isNew": true,
+    "image": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-pt.webp",
+    "imageAlt": "Caminhonete com barraca no teto acampada à noite e antena Starlink no chão ao lado de uma pessoa trabalhando no notebook. A capa diz “Viagem: 100 GB ou Ilimitado?”.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "O Starlink Viagem 100 GB, a partir de R$ 339 por mês, serve para viagens pelo Brasil; para cruzar a fronteira, só o Ilimitado, a partir de R$ 619. O cliente novo que pede pelo link recebe R$ 200 de bônus depois de 60 dias seguidos num plano de alta velocidade, e pausar nesse período interrompe a indicação."
+        ],
+        "links": [
+          {
+            "label": "Ver planos Viagem e o bônus de R$ 200",
+            "href": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
+            "sponsored": true
+          }
+        ]
+      },
+      {
+        "heading": "Viagem 100 GB ou Ilimitado: o que muda entre os planos",
+        "paragraphs": [
+          "A fronteira decide entre os dois planos. O 100 GB é para rodar dentro do seu país; o Ilimitado é o único plano Viagem que funciona fora dele, em mais de 160 países e territórios, por até 30 dias de cada vez.",
+          "Os dois anunciam até 300 Mbps ou mais, sem garantia de velocidade. A diferença está no que acontece depois dos 100 GB: a Starlink informa que a conexão continua, em baixa velocidade, que dá para e-mail, mensagem e chamada e limita streaming, download grande e videochamada. A própria página calcula que os 100 GB duram cerca de uma semana de uso comum. Quem passa um fim de semana por mês no sítio ou na estrada cabe no 100 GB; pela conta da Starlink, quem trabalha da estrada o mês inteiro passa da franquia.",
+          "Para usar o Ilimitado no exterior, é preciso fazer o registro de viagem antes de usar a Starlink fora do país da conta. Passados os 30 dias fora, há três saídas: voltar ao Brasil (a contagem zera), transferir a conta para o novo país ou trocar por um plano empresarial global. O Viagem 300 GB aparece na lista de planos da indicação, mas a página brasileira vende só o 100 GB e o Ilimitado."
+        ],
+        "comparisonTable": {
+          "caption": "Página do Starlink Viagem no Brasil e central de ajuda, lidas em 28/11/2026.",
+          "headers": [
+            "O que muda",
+            "Viagem 100 GB",
+            "Viagem Ilimitado"
+          ],
+          "rows": [
+            [
+              "Mensalidade no Brasil",
+              "A partir de R$ 339",
+              "A partir de R$ 619"
+            ],
+            [
+              "Dados em alta velocidade",
+              "100 GB por mês (cerca de uma semana de uso comum, segundo a Starlink)",
+              "Ilimitados"
+            ],
+            [
+              "Depois da franquia",
+              "Internet ilimitada em baixa velocidade (e-mail, mensagem e chamada)",
+              "Não tem franquia"
+            ],
+            [
+              "Fora do Brasil",
+              "Não vale",
+              "Mais de 160 países, até 30 dias seguidos, com registro de viagem"
+            ],
+            [
+              "No carro em movimento",
+              "Sim, até 160 km/h, onde é permitido",
+              "Sim, até 160 km/h, onde é permitido"
+            ],
+            [
+              "Na água",
+              "Rios, lagos e até 12 milhas náuticas da costa",
+              "Rios, lagos e costa; alto-mar com o modo marítimo pago à parte"
+            ],
+            [
+              "Pausa",
+              "Modo de espera com taxa mensal",
+              "Modo de espera com taxa mensal"
+            ],
+            [
+              "Crédito de indicação",
+              "Sim, para cliente novo",
+              "Sim, para cliente novo"
+            ]
+          ]
+        },
+        "image": {
+          "src": "/images/reviews/starlink/starlink-br-planos-viagem.webp",
+          "alt": "Cartões dos planos Viagem 100 GB, a partir de R$ 339 por mês, e Viagem Ilimitado, a partir de R$ 619 por mês, na página da Starlink no Brasil",
+          "caption": "Os dois planos Viagem que a página brasileira vende. O Ilimitado é o único com viagem internacional.",
+          "objectFit": "contain",
+          "aspectRatio": 3.24
+        }
+      },
+      {
+        "heading": "Starlink no carro: o que a Starlink permite em movimento",
+        "paragraphs": [
+          "Para usar a antena com o carro andando, o plano tem de ser Viagem. A Starlink proíbe o uso em movimento em qualquer plano Residencial, pela política de uso justo, por isso a antena de casa não serve para a estrada sem trocar de plano.",
+          "Nos planos Viagem, a Starlink permite o uso em movimento até 160 km/h, nos lugares em que isso é autorizado. Em vários países o uso em movimento em terra é proibido e só vale no mar: a central de ajuda cita Japão, Coreia do Sul, Espanha, México, Malásia, Indonésia, Emirados Árabes Unidos e Omã, entre outros, e a lista completa está no link abaixo. Nas antenas, a lista da Starlink para uso em movimento tem a Mini, a Standard 4 e a Standard 4 X, além das Performance. A Starlink não recomenda os modelos com motor, que se viram sozinhos para o céu, e avisa que a instalação incorreta pode anular a garantia.",
+          "Para alimentar a Mini no carro, a loja brasileira da Starlink vende o Adaptador para carros, que liga na tomada de 12 a 24 V do acendedor e chega à antena por um cabo USB-C de 5 m; na página, ele sai por R$ 385, com o frete incluído. Recomendação nossa: a antena fica bem presa, nunca solta no painel ou no banco.",
+          "Com o plano pausado, a antena não pode ser usada em movimento, segundo a Starlink."
+        ],
+        "image": {
+          "src": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+          "alt": "Duas pessoas em volta de uma fogueira ao lado de uma van aberta, com a antena Starlink no chão em primeiro plano",
+          "caption": "Antena montada no chão do acampamento, com a van parada. Foto oficial da Starlink.",
+          "objectFit": "contain",
+          "aspectRatio": 2.1419
+        },
+        "links": [
+          {
+            "label": "Lista da Starlink: onde o uso em movimento é permitido",
+            "href": "https://starlink.com/br/support/article/4497c64e-d214-803a-bd8d-1f0c957b894d"
+          }
+        ]
+      },
+      {
+        "heading": "Pausar com o modo de espera e o crédito da indicação",
+        "paragraphs": [
+          "No Brasil, pausar o Viagem não zera a conta. A Starlink troca o plano pelo modo de espera, que custa uma pequena taxa mensal e deixa só uma internet lenta para mensagem de emergência e para reativar em áreas sem cobertura.",
+          "Pausar e voltar se faz pela conta em starlink.com, em Assinaturas, na opção Gerenciar. Dá para pagar o plano cheio só nos meses de viagem e a taxa do modo de espera nos outros.",
+          "A pausa pesa para quem entrou pela indicação. Os termos do programa pedem que o cliente indicado ative o kit e fique pelo menos 60 dias seguidos num plano de alta velocidade, e o modo de espera não conta. Pelos termos, quem pausa ou cancela antes disso interrompe a assinatura contínua, e a indicação não se completa. Conta nossa, pelos preços da página: dois meses seguidos no 100 GB somam a partir de R$ 678 de mensalidade, e no Ilimitado, a partir de R$ 1.238; o crédito de R$ 200 entra depois disso, na fatura, e não abate o preço do kit.",
+          "A indicação vale só para cliente novo, com o pedido feito em starlink.com pelo link. Antena comprada em loja ou marketplace, ou conta transferida, fica fora. O passo a passo do pedido está na página do [link de indicação da Starlink](/cupons/starlink)."
+        ],
+        "links": [
+          {
+            "label": "Como usar a indicação da Starlink",
+            "href": "/reviews/starlink-indicacao-como-usar"
+          }
+        ]
+      },
+      {
+        "heading": "Mini ou Padrão para viajar",
+        "paragraphs": [
+          "Para viajar de carro, a Mini é a antena que faz sentido: pesa 1,10 kg, gasta de 25 a 40 W e liga em 12 a 48 V ou em USB-C de 100 W com o cabo oficial. A Padrão gasta de 75 a 100 W em tomada comum, o que pede um inversor ou uma estação de energia bem maior.",
+          "O preço do kit não aparece na página do Viagem; o pedido mostra a antena e o valor para o seu endereço. A comparação completa entre as duas está no guia [Starlink Mini ou Padrão](/reviews/starlink-mini-ou-padrao-qual-escolher).",
+          "A Mini X que usamos ficou em casa, no plano Residencial, e não foi para o carro. O que ela mostrou de sinal, aplicativo e roteador está no [teste em casa da Mini X](/reviews/starlink-mini-x-teste-em-casa-primeiras-impressoes)."
+        ],
+        "image": {
+          "src": "/images/reviews/starlink/starlink-mini-x-conteudo-caixa.webp",
+          "alt": "Antena Starlink Mini X fora da caixa, com a fonte e o cabo de alimentação ao lado",
+          "caption": "A Mini X que usamos em casa, no plano Residencial: antena, fonte e cabo da caixa.",
+          "objectFit": "contain",
+          "aspectRatio": 1.561
+        }
+      },
+      {
+        "heading": "Antes de assinar o Starlink Viagem",
+        "checklist": {
+          "title": "Antes de fechar o pedido",
+          "items": [
+            "A viagem passa da fronteira? Então é o Ilimitado; o 100 GB não funciona fora do Brasil.",
+            "Vou fazer videochamada ou streaming na estrada por mais de uma semana no mês? Então o 100 GB não basta.",
+            "Sei que pausar ou cancelar antes de 60 dias interrompe a indicação?",
+            "Abri o pedido em starlink.com pelo link de indicação, e não numa loja ou marketplace?"
+          ]
+        }
+      },
+      {
+        "heading": "Qual plano Viagem escolher",
+        "paragraphs": [
+          "Para viagem dentro do Brasil algumas vezes por ano, o Viagem 100 GB resolve e custa pouco mais da metade do Ilimitado. Quem vai cruzar a fronteira, ou precisa de vídeo todo dia na estrada, fica com o Ilimitado.",
+          "Se a antena vai ficar num endereço só, o Viagem é dinheiro jogado fora: o caminho é um plano Residencial, explicado no guia [Residencial 100, 200 Mbps ou Max](/reviews/planos-starlink-100-200-mbps-ou-max). Para alto-mar, nenhum dos dois basta sozinho; é a Starlink Marítima ou o modo marítimo do Ilimitado."
+        ],
+        "emphasis": "Para a maioria das viagens pelo Brasil, o 100 GB basta. O Ilimitado só se paga na fronteira ou no trabalho diário em vídeo."
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Qual plano da Starlink usar no carro? Um plano Viagem, o 100 GB ou o Ilimitado, com uso em movimento até 160 km/h onde é autorizado. Os planos Residenciais não permitem.",
+          "O que acontece depois dos 100 GB? A internet continua em baixa velocidade, que dá para e-mail, mensagem e chamada, mas limita vídeo e download grande.",
+          "O Starlink Viagem 100 GB funciona fora do Brasil? Não. Ele vale só no país da conta; para viajar ao exterior, é preciso o Ilimitado, por até 30 dias de cada vez.",
+          "Quanto custa pausar o Starlink Viagem? A Starlink cobra uma pequena taxa mensal pelo modo de espera, que mantém uma internet lenta para emergência e facilita reativar.",
+          "Existe cupom para o Starlink Viagem? Não há cupom. O que existe é a indicação: o cliente novo que pede pelo link recebe R$ 200 de crédito na fatura depois de dois meses seguidos num plano de alta velocidade."
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "você viaja dentro do Brasil algumas vezes por ano e aceita internet lenta depois da franquia: o 100 GB resolve.",
+        "você vai cruzar a fronteira ou precisa de vídeo todo dia na estrada: aí é o Ilimitado."
+      ],
+      "skipIf": [
+        "a antena vai ficar num endereço só: o plano certo é o Residencial.",
+        "você precisa de internet em alto-mar: o Viagem cobre rios, lagos e a costa, não o oceano."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "affiliate": "starlink",
+    "editorialNote": "Feito por Bruno Luiz com a página do Starlink Viagem, a central de ajuda e os termos da indicação. Não testamos o Viagem no carro. Participamos da indicação e podemos receber recompensa.",
+    "relatedArticles": [
+      {
+        "slug": "starlink-mini-ou-padrao-qual-escolher"
+      },
+      {
+        "slug": "starlink-mini-x-teste-em-casa-primeiras-impressoes"
+      },
+      {
+        "slug": "planos-starlink-100-200-mbps-ou-max"
+      },
+      {
+        "slug": "starlink-indicacao-como-usar"
+      },
+      {
+        "slug": "starlink-fidelidade-como-cancelar"
+      }
+    ],
+    "cta": {
+      "text": "O pedido abre em starlink.com pelo link de indicação, com os planos Viagem e a antena do seu endereço. O crédito de R$ 200 entra na fatura depois de dois meses seguidos num plano de alta velocidade.",
+      "label": "Ver planos Viagem e o bônus de R$ 200",
+      "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
+      "sponsored": true
+    }
+  },
+  {
+    "id": 1561,
+    "slug": "starlink-roam-plans-how-it-works",
+    "translationKey": "starlink-viagem-roam",
+    "locale": "en",
+    "title": "Starlink Roam: 100GB or Unlimited, Car Use, Pausing and the Referral Credit",
+    "seoTitle": "Starlink Roam: plans, car use and pausing",
+    "type": "Practical Guide",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "Edição e análise",
+      "initials": "BL"
+    },
+    "authors": [
+      {
+        "name": "Bruno Luiz",
+        "slug": "bruno-luiz",
+        "role": "Edição e análise",
+        "initials": "BL"
+      }
+    ],
+    "description": "The 100GB plan works in your home country or region, and Unlimited takes the dish further. See what Starlink allows in a moving car and how pausing affects the referral credit.",
+    "metaDescription": "Starlink Roam: the 100GB works in your home region, Unlimited in 160+ countries. In-motion use up to 160 km/h where allowed, and a paid standby mode.",
+    "publishedAt": "November 28, 2026",
+    "publishedAtISO": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-en.webp",
+    "imageAlt": "A van with a Starlink dish on the roof driving a dirt road between rocks and mountains. The cover asks “Roam: 100GB or Unlimited?”.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "Quick answer",
+        "paragraphs": [
+          "Starlink Roam 100GB, from $55 a month in the US, suits trips inside your home country or region; to go beyond it, only Unlimited works, from $175. A new customer who orders through the link gets a $100 bonus in the US (£40 in the UK) after activating the kit and staying 60 days in a row on a high-speed plan, and pausing in that period interrupts the referral."
+        ],
+        "links": [
+          {
+            "label": "See Roam plans and the $100 bonus (US)",
+            "href": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
+            "sponsored": true
+          }
+        ]
+      },
+      {
+        "heading": "Roam 100GB or Unlimited: what changes between the plans",
+        "paragraphs": [
+          "Your home region decides between the two plans. The 100GB is for use in your registered home country or its pooled region (US and Canada, or Europe); Unlimited is the only Roam plan that works beyond it, in more than 160 countries and territories, up to 30 days at a time.",
+          "Both advertise up to 300 Mbps or more, with no speed guarantee. The difference is what happens after the 100GB: Starlink says the connection continues at low speed, enough for email, messages and calls, while streaming, large downloads and video calls are limited. The page itself estimates that 100GB lasts about a week of typical use. A weekend a month at the cabin or on the road fits in the 100GB; by Starlink’s own math, anyone working from the road all month goes over.",
+          "Inside the pooled region, Unlimited has no 30-day limit, although Starlink may ask you to transfer the account if long-term use happens in another country. Outside the region, Unlimited needs you to complete the travel registration before using Starlink outside your account’s country or region, and after 30 days away there are three ways out: return to your home country or region (the count resets), transfer the account to the new country or switch to a global business plan. The US page also sells a Roam 300GB, from $80 a month, which sits between the two for anyone who goes past 100GB without leaving the region; the UK page sells only the 100GB and Unlimited."
+        ],
+        "comparisonTable": {
+          "caption": "Starlink Roam pages for the US and the UK and the help center, read on November 28, 2026.",
+          "headers": [
+            "What changes",
+            "Roam 100GB",
+            "Roam Unlimited"
+          ],
+          "rows": [
+            [
+              "Monthly price",
+              "From $55 in the US (a 300GB plan from $80 also exists there); from £55 in the UK",
+              "From $175 in the US; from £100 in the UK"
+            ],
+            [
+              "High-speed data",
+              "100GB a month (about a week of typical use, according to Starlink)",
+              "Unlimited"
+            ],
+            [
+              "After the allowance",
+              "Unlimited data at low speed (email, messages and calls)",
+              "No allowance"
+            ],
+            [
+              "Outside your country",
+              "Only in your registered home country or its pooled region (US and Canada, or Europe)",
+              "More than 160 countries, up to 30 days at a time outside the pooled region, with a travel registration"
+            ],
+            [
+              "In a moving car",
+              "Yes, up to 100 mph (160 km/h), where permitted",
+              "Yes, up to 100 mph (160 km/h), where permitted"
+            ],
+            [
+              "On the water",
+              "Rivers, lakes and up to 12 nautical miles from the coast",
+              "Rivers, lakes and coast; open sea with the maritime mode, paid separately"
+            ],
+            [
+              "Pausing",
+              "Standby mode with a monthly fee",
+              "Standby mode with a monthly fee"
+            ],
+            [
+              "Referral credit",
+              "Yes, for new customers only",
+              "Yes, for new customers only"
+            ]
+          ]
+        },
+        "image": {
+          "src": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+          "alt": "A canoe on a river with clear water, in an official Starlink photo",
+          "caption": "Roam plans cover rivers, lakes and the coast. Official Starlink photo.",
+          "objectFit": "contain",
+          "aspectRatio": 1.5429
+        }
+      },
+      {
+        "heading": "Starlink in the car: what Starlink allows in motion",
+        "paragraphs": [
+          "To use the dish while the car is moving, the plan has to be Roam. Starlink bans in-motion use on every Residential plan under its fair use policy, so the home dish cannot go on the road without changing plans.",
+          "On Roam plans, Starlink allows in-motion use up to 100 mph (160 km/h) wherever it is authorized. In several countries in-motion use on land is banned and only allowed at sea: the help center cites Japan, South Korea, Spain, Mexico, Malaysia, Indonesia, the United Arab Emirates and Oman, among others, and the full list is at the link below. In Europe the 100GB may cover the pooled region, but in Spain in-motion use on land is banned. For hardware, Starlink’s in-motion list has the Mini, the Standard 4 and the Standard 4 X, plus the Performance dishes. Starlink does not recommend the motorized models that aim themselves at the sky, and warns that a wrong installation can void the warranty.",
+          "To power the Mini in a car, Starlink’s store sells a car adapter for the Mini that plugs into the 12 to 24 V socket and reaches the dish through a 5 m USB-C cable; check the price in your country’s store. Our recommendation: mount the dish firmly, never loose on the dash or the seat.",
+          "With the plan paused, the dish cannot be used in motion, according to Starlink."
+        ],
+        "image": {
+          "src": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+          "alt": "Two people around a campfire next to an open van, with the Starlink dish on the ground in the foreground",
+          "caption": "Dish set up on the ground at the campsite, with the van parked. Official Starlink photo.",
+          "objectFit": "contain",
+          "aspectRatio": 2.1419
+        },
+        "links": [
+          {
+            "label": "Starlink list: where in-motion use is allowed",
+            "href": "https://starlink.com/support/article/4497c64e-d214-803a-bd8d-1f0c957b894d"
+          }
+        ]
+      },
+      {
+        "heading": "Pausing with standby mode and the referral credit",
+        "paragraphs": [
+          "Pausing Roam does not zero out the account. Starlink swaps the plan for standby mode, which costs a small monthly fee and leaves only slow internet for emergency messages and for reactivating in areas without coverage.",
+          "You pause and resume from your account on starlink.com, under Subscriptions, in the Manage option. You can pay the full plan only in the months you travel and the standby fee in the others.",
+          "Pausing matters if you came in through a referral. The program terms require the referred customer to activate the kit and stay at least 60 days in a row on a high-speed plan, and standby mode does not count. By the terms, pausing or cancelling before that interrupts the continuous subscription and the referral does not complete. Our math, with the prices on the US page: two months in a row on the 100GB add up to from $110 of subscription, and on Unlimited to from $350 (in the UK, from £110 and £200); the $100 credit (£40 in the UK) arrives afterwards, on the bill, and does not reduce the kit price.",
+          "The referral is only for new customers, with the order placed on starlink.com through the link. A dish bought in a store or on a marketplace, or an account transferred, is left out. The ordering steps are on the page for the [Starlink referral link](/en/coupons/starlink)."
+        ],
+        "links": [
+          {
+            "label": "How to use the Starlink referral link",
+            "href": "/en/reviews/starlink-referral-link-how-it-works"
+          }
+        ]
+      },
+      {
+        "heading": "Mini or Standard for travel",
+        "paragraphs": [
+          "For travelling by car, the Mini is the dish that makes sense: it weighs 1.10 kg, draws 25 to 40 W and runs on 12 to 48 V or on 100 W USB-C with the official cable. The Standard draws 75 to 100 W from a regular outlet, which calls for an inverter or a much bigger power station.",
+          "The kit price is not on the Roam page; the order shows the dish and the price for your address. The full comparison is in the guide [Starlink Mini vs Standard](/en/reviews/starlink-mini-vs-standard-which-to-choose).",
+          "The Mini X we used stayed at home, on a Residential plan, and did not go in a car. What it showed in signal, app and router is in the [Mini X home test](/en/reviews/starlink-mini-x-home-test-first-impressions)."
+        ],
+        "image": {
+          "src": "/images/reviews/starlink/starlink-mini-x-conteudo-caixa.webp",
+          "alt": "Starlink Mini X dish out of the box, with the power supply and cable beside it",
+          "caption": "The Mini X we used at home, on a Residential plan: dish, power supply and cable from the box.",
+          "objectFit": "contain",
+          "aspectRatio": 1.561
+        }
+      },
+      {
+        "heading": "Before you sign up for Starlink Roam",
+        "checklist": {
+          "title": "Before you place the order",
+          "items": [
+            "Does the trip leave your home country or pooled region? Then it is Unlimited; the 100GB does not work outside it.",
+            "Will I stream or video call on the road for more than a week a month? Then the 100GB is not enough.",
+            "Do I know that pausing or cancelling before 60 days interrupts the referral?",
+            "Did I open the order on starlink.com through the referral link, and not in a store or on a marketplace?"
+          ]
+        }
+      },
+      {
+        "heading": "Which Roam plan to choose",
+        "paragraphs": [
+          "For trips inside your own country or region a few times a year, Roam 100GB does the job and costs far less than Unlimited; in the US, anyone who goes past 100GB without leaving the region can look at the Roam 300GB, from $80, which sits between the two. Anyone who will leave the pooled region, or needs video every day on the road, should take Unlimited.",
+          "If the dish will stay at one address, Roam is wasted money: the way to go is a Residential plan, explained in the guide [Residential 100, 200 Mbps or Max](/en/reviews/starlink-residential-100-200-mbps-or-max). For the open sea, neither plan is enough alone; you need Starlink Maritime or the maritime mode of Unlimited."
+        ],
+        "emphasis": "For most trips inside your own country or region, the 100GB is enough. Unlimited only pays off beyond the region or for daily video work."
+      },
+      {
+        "heading": "Frequently asked questions",
+        "bullets": [
+          "Which Starlink plan should I use in a car? A Roam plan, the 100GB or Unlimited, with in-motion use up to 100 mph (160 km/h) where authorized. Residential plans do not allow it.",
+          "What happens after the 100GB? The internet continues at low speed, enough for email, messages and calls, but it limits video and large downloads.",
+          "Does Starlink Roam 100GB work abroad? Only inside your registered home country or its pooled region (US and Canada, or Europe). Beyond that you need Unlimited, up to 30 days at a time.",
+          "How much does it cost to pause Starlink Roam? Starlink charges a small monthly fee for standby mode, which keeps slow internet for emergencies and makes reactivating easier.",
+          "Is there a coupon for Starlink Roam? There is no coupon. What exists is the referral: a new customer who orders through the link gets a $100 credit in the US (£40 in the UK) on the bill after two months in a row on a high-speed plan."
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "you travel inside your own country or region a few times a year and accept slow internet after the allowance: the 100GB does it.",
+        "you will leave the pooled region or need video every day on the road: that is Unlimited."
+      ],
+      "skipIf": [
+        "the dish will stay at one address: the right plan is Residential.",
+        "you need internet on the open sea: Roam covers rivers, lakes and the coast, not the ocean."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "affiliate": "starlink",
+    "editorialNote": "Written by Bruno Luiz from the Starlink Roam page, the help center and the referral terms. We did not test Roam in a car. We take part in the referral program and may earn a reward.",
+    "relatedArticles": [
+      {
+        "slug": "starlink-mini-vs-standard-which-to-choose"
+      },
+      {
+        "slug": "starlink-mini-x-home-test-first-impressions"
+      },
+      {
+        "slug": "starlink-residential-100-200-mbps-or-max"
+      },
+      {
+        "slug": "starlink-referral-link-how-it-works"
+      },
+      {
+        "slug": "starlink-contract-cancel-refund"
+      }
+    ],
+    "cta": {
+      "text": "The order opens on starlink.com through the referral link, with the Roam plans and the dish for your address. The $100 credit (£40 in the UK) lands on your bill after two months in a row on a high-speed plan.",
+      "label": "See Roam plans and the $100 bonus (US)",
+      "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
+      "sponsored": true
+    }
+  },
+  {
+    "id": 1562,
+    "slug": "starlink-itinerante-roam-planes-como-funciona",
+    "translationKey": "starlink-viagem-roam",
+    "locale": "es",
+    "title": "Starlink Itinerante (Roam): 100 GB o ilimitado, uso en vehículo, pausa y referido",
+    "seoTitle": "Starlink Itinerante (Roam): planes, coche y pausa",
+    "type": "Guía práctica",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "Edição e análise",
+      "initials": "BL"
+    },
+    "authors": [
+      {
+        "name": "Bruno Luiz",
+        "slug": "bruno-luiz",
+        "role": "Edição e análise",
+        "initials": "BL"
+      }
+    ],
+    "description": "El 100 GB vale en tu país o región y el Ilimitado lleva la antena más lejos. Mira qué permite Starlink con el vehículo en marcha y cómo la pausa afecta al crédito del referido.",
+    "metaDescription": "Starlink Itinerante: el 100 GB vale en tu región, el Ilimitado en más de 160 países. Uso en movimiento hasta 160 km/h donde se permite; pausa de pago.",
+    "publishedAt": "28 de noviembre de 2026",
+    "publishedAtISO": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-es.webp",
+    "imageAlt": "Furgoneta con antena Starlink en el techo por un camino de tierra entre rocas y montañas. La portada pregunta «Itinerante: ¿100 GB o ilimitado?».",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "Respuesta rápida",
+        "paragraphs": [
+          "Starlink Itinerante 100 GB, desde 45 € al mes en España, sirve para viajar dentro de tu país o de la región europea; para ir más allá, solo el Ilimitado, desde 95 €. En España y en México la antena solo se puede usar con el vehículo parado en tierra. El cliente nuevo que pide por el enlace recibe 45 € de bonificación en la factura (en México, confírmalo en el pedido) tras activar el kit y pasar 60 días seguidos en un plan de alta velocidad, y pausar en ese plazo interrumpe el referido."
+        ],
+        "links": [
+          {
+            "label": "Ver los planes Itinerante y el bono de 45 € (España)",
+            "href": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
+            "sponsored": true
+          }
+        ]
+      },
+      {
+        "heading": "Itinerante 100 GB o Ilimitado: qué cambia entre los planes",
+        "paragraphs": [
+          "Tu región decide entre los dos planes. El 100 GB es para usar en tu país de origen registrado o en su región agrupada (en Europa, la lista de Starlink incluye España, Francia, Alemania, Italia, Portugal, Suiza y el Reino Unido, entre otros); el Ilimitado es el único plan Itinerante que sirve fuera de ella, en más de 160 países y territorios, hasta 30 días cada vez.",
+          "Los dos anuncian hasta 300 Mbps o más, sin garantía de velocidad. La diferencia está en lo que pasa después de los 100 GB: Starlink informa de que la conexión continúa a baja velocidad, suficiente para correo, mensajes y llamadas, y que limita el streaming, las descargas grandes y las videollamadas. La propia página calcula que los 100 GB duran cerca de una semana de uso normal. Un fin de semana al mes en el campo o en la carretera cabe en el 100 GB; según la cuenta de Starlink, quien trabaja desde la carretera todo el mes se pasa.",
+          "Dentro de la región agrupada, el Ilimitado no tiene el límite de 30 días, aunque Starlink puede pedir el traslado de la cuenta si el uso prolongado ocurre en otro país. Fuera de la región, el Ilimitado pide hacer el registro de viaje antes de usar la Starlink fuera del país o de la región de la cuenta y, pasados los 30 días fuera, hay tres salidas: volver a tu país o región (la cuenta se pone a cero), trasladar la cuenta al nuevo país o pasar a un plan empresarial global. El Itinerante 300 GB aparece en la lista de planes del referido, pero la página española vende solo el 100 GB y el Ilimitado."
+        ],
+        "comparisonTable": {
+          "caption": "Páginas de Starlink Itinerante de España y México y centro de ayuda, leídas el 28/11/2026.",
+          "headers": [
+            "Qué cambia",
+            "Itinerante 100 GB",
+            "Itinerante Ilimitado"
+          ],
+          "rows": [
+            [
+              "Mensualidad",
+              "Desde 45 € en España; desde MXN 950 en México",
+              "Desde 95 € en España; desde MXN 2,150 en México"
+            ],
+            [
+              "Datos de alta velocidad",
+              "100 GB al mes (cerca de una semana de uso normal, según Starlink)",
+              "Ilimitados"
+            ],
+            [
+              "Después de los 100 GB",
+              "Internet ilimitada a baja velocidad (correo, mensajes y llamadas)",
+              "No hay límite de datos"
+            ],
+            [
+              "Fuera de tu país",
+              "Solo en el país de origen registrado o en su región agrupada (en España, Europa; en México, solo el país)",
+              "Más de 160 países, hasta 30 días seguidos fuera de la región, con registro de viaje"
+            ],
+            [
+              "En el vehículo en movimiento",
+              "Sí, hasta 160 km/h, donde está permitido; en España y México, prohibido en tierra en movimiento",
+              "Sí, hasta 160 km/h, donde está permitido; en España y México, prohibido en tierra en movimiento"
+            ],
+            [
+              "En el agua",
+              "Ríos, lagos y hasta 12 millas náuticas de la costa",
+              "Ríos, lagos y costa; alta mar con el modo marítimo, de pago aparte"
+            ],
+            [
+              "Pausa",
+              "Modo de espera con cuota mensual",
+              "Modo de espera con cuota mensual"
+            ],
+            [
+              "Crédito de referido",
+              "Sí, solo para clientes nuevos",
+              "Sí, solo para clientes nuevos"
+            ]
+          ]
+        },
+        "image": {
+          "src": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+          "alt": "Una canoa en un río de agua clara, en una foto oficial de Starlink",
+          "caption": "Los planes Itinerante cubren ríos, lagos y la costa. Foto oficial de Starlink.",
+          "objectFit": "contain",
+          "aspectRatio": 1.5429
+        }
+      },
+      {
+        "heading": "Starlink en el coche: qué permite Starlink en movimiento",
+        "paragraphs": [
+          "Para usar la antena con el vehículo en marcha, el plan tiene que ser Itinerante. Starlink prohíbe el uso en movimiento en cualquier plan Residencial, por su política de uso justo, así que la antena de casa no sirve para la carretera sin cambiar de plan.",
+          "Atención en España y en México: el uso en movimiento en tierra está prohibido aunque el plan sea Itinerante, y la antena solo se puede usar con el vehículo parado; en movimiento, solo en el mar. El 100 GB sigue valiendo en la región europea, pero no con el coche en marcha en España. En varios países ocurre lo mismo: el centro de ayuda cita Japón, Corea del Sur, España, México, Malasia, Indonesia, Emiratos Árabes Unidos y Omán, entre otros, y la lista completa está en el enlace de abajo.",
+          "Donde está autorizado, los planes Itinerante permiten el uso en movimiento hasta 160 km/h donde está autorizado. En las antenas, la lista de Starlink para uso en movimiento incluye la Mini, la Standard 4 y la Standard 4 X, además de las Performance. Starlink no recomienda los modelos con motor, que se orientan solos hacia el cielo, y avisa de que una instalación incorrecta puede anular la garantía.",
+          "Para alimentar la Mini en el coche, la tienda de Starlink vende un adaptador para coche de la Mini, que se conecta a la toma de 12 a 24 V y llega a la antena por un cable USB-C de 5 m; consulta el precio en la tienda de tu país. Recomendación nuestra: la antena bien sujeta, nunca suelta en el salpicadero o el asiento.",
+          "Con el plan en pausa, la antena no se puede usar en movimiento, según Starlink."
+        ],
+        "image": {
+          "src": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+          "alt": "Dos personas alrededor de una hoguera junto a una furgoneta abierta, con la antena Starlink en el suelo en primer plano",
+          "caption": "Antena montada en el suelo del campamento, con la furgoneta parada. Foto oficial de Starlink.",
+          "objectFit": "contain",
+          "aspectRatio": 2.1419
+        },
+        "links": [
+          {
+            "label": "Lista de Starlink: dónde se permite el uso en movimiento",
+            "href": "https://starlink.com/support/article/4497c64e-d214-803a-bd8d-1f0c957b894d"
+          }
+        ]
+      },
+      {
+        "heading": "Pausar con el modo de espera y el crédito del referido",
+        "paragraphs": [
+          "Pausar el Itinerante no pone la cuenta a cero. Starlink cambia el plan por el modo de espera, que cuesta una pequeña cuota mensual y deja solo una internet lenta para mensajes de emergencia y para reactivar en zonas sin cobertura.",
+          "Pausar y volver se hace desde la cuenta en starlink.com, en Suscripciones, en la opción Gestionar. Puedes pagar el plan completo solo los meses de viaje y la cuota del modo de espera el resto.",
+          "La pausa pesa para quien entró por el referido. Los términos del programa piden que el cliente referido active el kit y se mantenga al menos 60 días seguidos en un plan de alta velocidad, y el modo de espera no cuenta. Según los términos, quien pausa o cancela antes interrumpe la suscripción continua y el referido no se completa. Cuenta nuestra, con los precios de la página española: dos meses seguidos en el 100 GB suman desde 90 € de mensualidad, y en el Ilimitado, desde 190 €; el crédito de 45 € entra después, en la factura, y no rebaja el precio del kit. En México el importe del crédito depende del país: confírmalo en el pedido antes de pagar.",
+          "El referido vale solo para clientes nuevos, con el pedido hecho en starlink.com por el enlace. Una antena comprada en tienda o marketplace, o una cuenta traspasada, queda fuera. El paso a paso del pedido está en la página del [enlace de referido de Starlink](/es/coupons/starlink)."
+        ],
+        "links": [
+          {
+            "label": "Cómo usar el referido de Starlink",
+            "href": "/es/reviews/starlink-enlace-referido-como-funciona"
+          }
+        ]
+      },
+      {
+        "heading": "Mini o Estándar para viajar",
+        "paragraphs": [
+          "Para viajar en coche, la Mini es la antena que tiene sentido: pesa 1,10 kg, consume de 25 a 40 W y funciona con 12 a 48 V o con USB-C de 100 W y el cable oficial. La Estándar consume de 75 a 100 W en un enchufe normal, lo que pide un inversor o una estación de energía bastante mayor.",
+          "El precio del kit no aparece en la página Itinerante; el pedido muestra la antena y el importe para tu dirección. La comparativa completa está en la guía [Starlink Mini o Estándar](/es/reviews/starlink-mini-o-estandar-cual-elegir).",
+          "La Mini X que usamos se quedó en casa, con el plan Residencial, y no fue al coche. Lo que mostró de señal, app y router está en la [prueba en casa de la Mini X](/es/reviews/starlink-mini-x-prueba-en-casa-primeras-impresiones)."
+        ],
+        "image": {
+          "src": "/images/reviews/starlink/starlink-mini-x-conteudo-caixa.webp",
+          "alt": "Antena Starlink Mini X fuera de la caja, con la fuente y el cable de alimentación al lado",
+          "caption": "La Mini X que usamos en casa, con el plan Residencial: antena, fuente y cable de la caja.",
+          "objectFit": "contain",
+          "aspectRatio": 1.561
+        }
+      },
+      {
+        "heading": "Antes de contratar Starlink Itinerante",
+        "checklist": {
+          "title": "Antes de cerrar el pedido",
+          "items": [
+            "¿El viaje sale de tu país o de la región agrupada? Entonces es el Ilimitado; el 100 GB no funciona fuera de ella. En España y México, la antena solo se usa con el vehículo parado en tierra.",
+            "¿Voy a hacer videollamadas o streaming en la carretera más de una semana al mes? Entonces el 100 GB no basta.",
+            "¿Sé que pausar o cancelar antes de 60 días interrumpe el referido?",
+            "¿Abrí el pedido en starlink.com por el enlace de referido, y no en una tienda o marketplace?"
+          ]
+        }
+      },
+      {
+        "heading": "Qué plan Itinerante elegir",
+        "paragraphs": [
+          "Para viajar unas veces al año dentro de tu país o de tu región, el Itinerante 100 GB resuelve y cuesta menos de la mitad que el Ilimitado. Quien vaya a salir de la región, o necesite vídeo a diario en la carretera, se queda con el Ilimitado.",
+          "Si la antena va a quedarse en una sola dirección, el Itinerante es dinero tirado: el camino es un plan Residencial, explicado en la guía [Residencial 100, 200 Mbps o Max](/es/reviews/planes-starlink-100-200-mbps-o-max). Para alta mar, ninguno de los dos basta solo; hace falta Starlink Marítimo o el modo marítimo del Ilimitado."
+        ],
+        "emphasis": "Para la mayoría de los viajes dentro de tu país o región, el 100 GB basta. El Ilimitado solo compensa fuera de la región o con trabajo diario en vídeo."
+      },
+      {
+        "heading": "Preguntas frecuentes",
+        "bullets": [
+          "¿Qué plan de Starlink usar en el coche? Un plan Itinerante, el 100 GB o el Ilimitado, con uso en movimiento hasta 160 km/h donde está autorizado. Los planes Residenciales no lo permiten, y en España y México está prohibido en tierra con cualquier plan: la antena solo funciona con el vehículo parado.",
+          "¿Qué pasa después de los 100 GB? La internet continúa a baja velocidad, suficiente para correo, mensajes y llamadas, pero limita el vídeo y las descargas grandes.",
+          "¿El Starlink Itinerante 100 GB funciona en el extranjero? Solo dentro de tu país de origen registrado o de su región agrupada (en Europa, toda la región). Para ir más allá hace falta el Ilimitado, hasta 30 días cada vez.",
+          "¿Cuánto cuesta pausar el Starlink Itinerante? Starlink cobra una pequeña cuota mensual por el modo de espera, que mantiene una internet lenta para emergencias y facilita la reactivación.",
+          "¿Hay cupón para el Starlink Itinerante? No hay cupón. Lo que existe es el referido: el cliente nuevo que pide por el enlace recibe 45 € de crédito en la factura en España tras dos meses seguidos en un plan de alta velocidad."
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "viajas unas veces al año dentro de tu país o región y aceptas internet lenta después de los 100 GB: el 100 GB lo resuelve.",
+        "vas a salir de la región agrupada o necesitas vídeo todos los días en la carretera: eso es el Ilimitado."
+      ],
+      "skipIf": [
+        "la antena va a quedarse en una sola dirección: el plan correcto es el Residencial.",
+        "necesitas internet en alta mar: el Itinerante cubre ríos, lagos y la costa, no el océano."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "affiliate": "starlink",
+    "editorialNote": "Hecho por Bruno Luiz con la página de Starlink Itinerante, el centro de ayuda y los términos del referido. No probamos el Itinerante en un coche. Participamos en el programa de referidos y podemos recibir una recompensa.",
+    "relatedArticles": [
+      {
+        "slug": "starlink-mini-o-estandar-cual-elegir"
+      },
+      {
+        "slug": "starlink-mini-x-prueba-en-casa-primeras-impresiones"
+      },
+      {
+        "slug": "planes-starlink-100-200-mbps-o-max"
+      },
+      {
+        "slug": "starlink-enlace-referido-como-funciona"
+      },
+      {
+        "slug": "starlink-permanencia-cancelar"
+      }
+    ],
+    "cta": {
+      "text": "El pedido se abre en starlink.com por el enlace de referido, con los planes Itinerante y la antena de tu dirección. El crédito de 45 € (España) entra en la factura tras dos meses seguidos en un plan de alta velocidad; en México, confirma el importe en el pedido.",
+      "label": "Ver los planes Itinerante y el bono de 45 € (España)",
+      "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
+      "sponsored": true
+    }
+  },
+  {
+    "id": 1563,
+    "slug": "starlink-itinerance-roam-forfaits",
+    "translationKey": "starlink-viagem-roam",
+    "locale": "fr",
+    "title": "Starlink Itinérance (Roam) : 100 Go ou illimité, usage en voiture, pause et parrainage",
+    "seoTitle": "Starlink Itinérance (Roam) : forfaits, voiture et pause",
+    "type": "Guide pratique",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "Edição e análise",
+      "initials": "BL"
+    },
+    "authors": [
+      {
+        "name": "Bruno Luiz",
+        "slug": "bruno-luiz",
+        "role": "Edição e análise",
+        "initials": "BL"
+      }
+    ],
+    "description": "Le 100 Go vaut dans votre pays ou votre région, l’Illimité va plus loin. Voyez ce que Starlink autorise en voiture et comment la pause touche le crédit de parrainage.",
+    "metaDescription": "Starlink Itinérance : 100 Go dans votre région, Illimité dans plus de 160 pays. Usage en mouvement jusqu’à 160 km/h là où c’est autorisé ; pause payante.",
+    "publishedAt": "28 novembre 2026",
+    "publishedAtISO": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-fr.webp",
+    "imageAlt": "Van avec une antenne Starlink sur le toit, sur une piste entre rochers et montagnes. La couverture demande « Itinérance : 100 Go ou illimité ? ».",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "Réponse rapide",
+        "paragraphs": [
+          "Le forfait Starlink Itinérance 100 Go, à partir de 45 € par mois en France, convient aux trajets dans votre pays ou dans la région européenne ; au-delà, seul l’Illimité fonctionne, à partir de 95 €. Le nouveau client qui commande par le lien reçoit 45 € de bonus en France (crédit sur la facture) après avoir activé le kit et passé 60 jours d’affilée sur un forfait haut débit, et la pause pendant cette période interrompt le parrainage."
+        ],
+        "links": [
+          {
+            "label": "Voir les forfaits Itinérance et le bonus de 45 € (France)",
+            "href": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
+            "sponsored": true
+          }
+        ]
+      },
+      {
+        "heading": "Itinérance 100 Go ou Illimité : ce qui change entre les forfaits",
+        "paragraphs": [
+          "Votre région tranche entre les deux forfaits. Le 100 Go sert dans votre pays d’origine enregistré ou dans sa région regroupée (en Europe, la liste de Starlink comprend notamment l’Espagne, la France, l’Allemagne, l’Italie, le Portugal, la Suisse et le Royaume-Uni) ; l’Illimité est le seul forfait Itinérance qui fonctionne au-delà, dans plus de 160 pays et territoires, jusqu’à 30 jours à la fois.",
+          "Les deux annoncent jusqu’à 300 Mbit/s ou plus, sans garantie de débit. La différence tient à ce qui se passe après les 100 Go : Starlink indique que la connexion continue à bas débit, suffisant pour les e-mails, les messages et les appels, tandis que le streaming, les gros téléchargements et la visioconférence sont limités. La page elle-même estime que les 100 Go durent environ une semaine d’usage courant. Un week-end par mois à la campagne ou sur la route tient dans les 100 Go ; selon le calcul de Starlink, qui travaille depuis la route tout le mois dépasse.",
+          "Dans la région regroupée, l’Illimité n’a pas la limite de 30 jours, mais Starlink peut demander le transfert du compte si l’usage prolongé a lieu dans un autre pays. Hors de la région, l’Illimité exige de faire l’enregistrement de voyage avant d’utiliser Starlink hors du pays ou de la région du compte et, passés 30 jours à l’étranger, il reste trois issues : revenir dans votre pays ou région (le compteur repart à zéro), transférer le compte vers le nouveau pays ou passer à un forfait professionnel mondial. L’Itinérance 300 Go figure dans la liste des forfaits du parrainage, mais la page française ne vend que le 100 Go et l’Illimité."
+        ],
+        "comparisonTable": {
+          "caption": "Page Starlink Itinérance de la France et centre d’aide, consultés le 28/11/2026.",
+          "headers": [
+            "Ce qui change",
+            "Itinérance 100 Go",
+            "Itinérance Illimité"
+          ],
+          "rows": [
+            [
+              "Mensualité en France",
+              "À partir de 45 €",
+              "À partir de 95 €"
+            ],
+            [
+              "Données haut débit",
+              "100 Go par mois (environ une semaine d’usage courant, selon Starlink)",
+              "Illimitées"
+            ],
+            [
+              "Après les 100 Go",
+              "Internet illimité à bas débit (e-mails, messages et appels)",
+              "Pas de limite de données"
+            ],
+            [
+              "Hors de votre pays",
+              "Seulement dans le pays d’origine enregistré ou sa région regroupée (en France, l’Europe)",
+              "Plus de 160 pays, jusqu’à 30 jours d’affilée hors de la région, avec enregistrement de voyage"
+            ],
+            [
+              "En voiture, en mouvement",
+              "Oui, jusqu’à 160 km/h, là où c’est permis",
+              "Oui, jusqu’à 160 km/h, là où c’est permis"
+            ],
+            [
+              "Sur l’eau",
+              "Rivières, lacs et jusqu’à 12 milles nautiques de la côte",
+              "Rivières, lacs et côte ; haute mer avec le mode maritime, payé à part"
+            ],
+            [
+              "Pause",
+              "Mode veille avec frais mensuels",
+              "Mode veille avec frais mensuels"
+            ],
+            [
+              "Crédit de parrainage",
+              "Oui, pour les nouveaux clients",
+              "Oui, pour les nouveaux clients"
+            ]
+          ]
+        },
+        "image": {
+          "src": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+          "alt": "Un canoë sur une rivière à l’eau claire, sur une photo officielle de Starlink",
+          "caption": "Les forfaits Itinérance couvrent les rivières, les lacs et la côte. Photo officielle de Starlink.",
+          "objectFit": "contain",
+          "aspectRatio": 1.5429
+        }
+      },
+      {
+        "heading": "Starlink en voiture : ce que Starlink autorise en mouvement",
+        "paragraphs": [
+          "Pour utiliser l’antenne voiture en marche, le forfait doit être Itinérance. Starlink interdit l’usage en mouvement sur tous les forfaits Résidentiels, au nom de sa politique d’utilisation équitable : l’antenne de la maison ne peut donc pas prendre la route sans changer de forfait.",
+          "Sur les forfaits Itinérance, Starlink autorise l’usage en mouvement jusqu’à 160 km/h, là où c’est autorisé. Dans plusieurs pays, l’usage en mouvement sur terre est interdit et ne vaut qu’en mer : le centre d’aide cite le Japon, la Corée du Sud, l’Espagne, le Mexique, la Malaisie, l’Indonésie, les Émirats arabes unis et Oman, entre autres, et la liste complète est au lien ci-dessous. En Europe, le 100 Go peut couvrir la région européenne, mais en Espagne l’usage en mouvement sur terre est interdit. Côté antennes, la liste de Starlink pour l’usage en mouvement comprend la Mini, la Standard 4 et la Standard 4 X, ainsi que les Performance. Starlink ne recommande pas les modèles motorisés qui s’orientent seuls vers le ciel, et prévient qu’une installation incorrecte peut annuler la garantie.",
+          "Pour alimenter la Mini en voiture, la boutique Starlink vend un adaptateur voiture pour la Mini, qui se branche sur la prise de 12 à 24 V et rejoint l’antenne par un câble USB-C de 5 m ; vérifiez le prix dans la boutique de votre pays. Notre recommandation : l’antenne bien fixée, jamais posée en vrac sur le tableau de bord ou le siège.",
+          "Avec le forfait en pause, l’antenne ne peut pas être utilisée en mouvement, selon Starlink."
+        ],
+        "image": {
+          "src": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+          "alt": "Deux personnes autour d’un feu de camp à côté d’un van ouvert, avec l’antenne Starlink posée au sol au premier plan",
+          "caption": "Antenne installée au sol du campement, van à l’arrêt. Photo officielle de Starlink.",
+          "objectFit": "contain",
+          "aspectRatio": 2.1419
+        },
+        "links": [
+          {
+            "label": "Liste Starlink : où l’usage en mouvement est autorisé",
+            "href": "https://starlink.com/support/article/4497c64e-d214-803a-bd8d-1f0c957b894d"
+          }
+        ]
+      },
+      {
+        "heading": "Mettre en pause avec le mode veille et le crédit de parrainage",
+        "paragraphs": [
+          "Mettre l’Itinérance en pause ne remet pas le compte à zéro. Starlink remplace le forfait par le mode veille, qui coûte de petits frais mensuels et ne laisse qu’un internet lent pour les messages d’urgence et la réactivation dans les zones sans couverture.",
+          "La pause et la reprise se font depuis le compte sur starlink.com, dans Abonnements, avec l’option Gérer. Vous pouvez payer le forfait complet seulement les mois de voyage et les frais du mode veille les autres mois.",
+          "La pause compte pour qui est arrivé par le parrainage. Les conditions du programme demandent que le client parrainé active le kit et reste au moins 60 jours d’affilée sur un forfait haut débit, et le mode veille ne compte pas. D’après ces conditions, qui met en pause ou résilie avant interrompt l’abonnement continu et le parrainage ne se conclut pas. Notre calcul, avec les prix de la page française : deux mois d’affilée sur le 100 Go font à partir de 90 € de mensualités, et sur l’Illimité, à partir de 190 € ; le crédit de 45 € arrive ensuite, sur la facture, et ne réduit pas le prix du kit.",
+          "Le parrainage ne vaut que pour les nouveaux clients, avec la commande passée sur starlink.com par le lien. Une antenne achetée en magasin ou sur une place de marché, ou un compte transféré, est exclue. Les étapes de la commande sont sur la page du [lien de parrainage Starlink](/fr/coupons/starlink)."
+        ],
+        "links": [
+          {
+            "label": "Comment utiliser le parrainage Starlink",
+            "href": "/fr/reviews/starlink-lien-parrainage"
+          }
+        ]
+      },
+      {
+        "heading": "Mini ou Standard pour voyager",
+        "paragraphs": [
+          "Pour voyager en voiture, la Mini est l’antenne logique : elle pèse 1,10 kg, consomme de 25 à 40 W et fonctionne en 12 à 48 V ou en USB-C 100 W avec le câble officiel. La Standard consomme de 75 à 100 W sur une prise ordinaire, ce qui demande un onduleur ou une station d’énergie bien plus grosse.",
+          "Le prix du kit n’apparaît pas sur la page Itinérance ; la commande montre l’antenne et le prix pour votre adresse. La comparaison complète est dans le guide [Starlink Mini ou Standard](/fr/reviews/starlink-mini-ou-standard-quel-kit-choisir).",
+          "La Mini X que nous avons utilisée est restée à la maison, sur un forfait Résidentiel, et n’est pas montée en voiture. Ce qu’elle a donné en signal, en appli et en routeur est dans le [test à la maison de la Mini X](/fr/reviews/starlink-mini-x-test-maison-premieres-impressions)."
+        ],
+        "image": {
+          "src": "/images/reviews/starlink/starlink-mini-x-conteudo-caixa.webp",
+          "alt": "Antenne Starlink Mini X sortie de sa boîte, avec l’alimentation et le câble à côté",
+          "caption": "La Mini X utilisée à la maison, sur un forfait Résidentiel : antenne, alimentation et câble de la boîte.",
+          "objectFit": "contain",
+          "aspectRatio": 1.561
+        }
+      },
+      {
+        "heading": "Avant de souscrire Starlink Itinérance",
+        "checklist": {
+          "title": "Avant de valider la commande",
+          "items": [
+            "Le voyage sort-il de votre pays ou de la région regroupée ? Alors c’est l’Illimité ; le 100 Go ne fonctionne pas au-delà.",
+            "Vais-je faire de la visio ou du streaming sur la route plus d’une semaine par mois ? Alors le 100 Go ne suffit pas.",
+            "Est-ce que je sais que mettre en pause ou résilier avant 60 jours interrompt le parrainage ?",
+            "Ai-je ouvert la commande sur starlink.com par le lien de parrainage, et non dans un magasin ou sur une place de marché ?"
+          ]
+        }
+      },
+      {
+        "heading": "Quel forfait Itinérance choisir",
+        "paragraphs": [
+          "Pour voyager quelques fois par an dans votre pays ou votre région, l’Itinérance 100 Go suffit et coûte moins de la moitié de l’Illimité. Qui doit sortir de la région, ou a besoin de vidéo tous les jours sur la route, prend l’Illimité.",
+          "Si l’antenne reste à une seule adresse, l’Itinérance est de l’argent perdu : la voie est un forfait Résidentiel, expliqué dans le guide [Résidentiel 100, 200 Mbit/s ou Max](/fr/reviews/forfaits-starlink-100-200-mbps-ou-max). Pour la haute mer, aucun des deux ne suffit seul ; il faut Starlink Maritime ou le mode maritime de l’Illimité."
+        ],
+        "emphasis": "Pour la plupart des voyages dans votre pays ou votre région, le 100 Go suffit. L’Illimité ne se justifie qu’au-delà de la région ou pour du travail vidéo quotidien."
+      },
+      {
+        "heading": "Questions fréquentes",
+        "bullets": [
+          "Quel forfait Starlink utiliser en voiture ? Un forfait Itinérance, le 100 Go ou l’Illimité, avec usage en mouvement jusqu’à 160 km/h là où c’est autorisé. Les forfaits Résidentiels ne le permettent pas.",
+          "Que se passe-t-il après les 100 Go ? Internet continue à bas débit, suffisant pour les e-mails, les messages et les appels, mais la vidéo et les gros téléchargements sont limités.",
+          "Le Starlink Itinérance 100 Go fonctionne-t-il à l’étranger ? Seulement dans votre pays d’origine enregistré ou sa région regroupée (en Europe, toute la région). Au-delà, il faut l’Illimité, jusqu’à 30 jours à la fois.",
+          "Combien coûte la mise en pause du Starlink Itinérance ? Starlink facture de petits frais mensuels pour le mode veille, qui garde un internet lent pour les urgences et facilite la réactivation.",
+          "Existe-t-il un code promo pour le Starlink Itinérance ? Il n’y a pas de code promo. Ce qui existe, c’est le parrainage : le nouveau client qui commande par le lien reçoit 45 € de crédit sur la facture en France après deux mois d’affilée sur un forfait haut débit."
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "vous voyagez quelques fois par an dans votre pays ou votre région et acceptez un internet lent après les 100 Go : le 100 Go suffit.",
+        "vous allez sortir de la région regroupée ou avez besoin de vidéo tous les jours sur la route : c’est l’Illimité."
+      ],
+      "skipIf": [
+        "l’antenne va rester à une seule adresse : le bon forfait est le Résidentiel.",
+        "vous avez besoin d’internet en haute mer : l’Itinérance couvre les rivières, les lacs et la côte, pas l’océan."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "affiliate": "starlink",
+    "editorialNote": "Rédigé par Bruno Luiz d’après la page Starlink Itinérance, le centre d’aide et les conditions du parrainage. Nous n’avons pas testé l’Itinérance en voiture. Nous participons au parrainage et pouvons recevoir une récompense.",
+    "relatedArticles": [
+      {
+        "slug": "starlink-mini-ou-standard-quel-kit-choisir"
+      },
+      {
+        "slug": "starlink-mini-x-test-maison-premieres-impressions"
+      },
+      {
+        "slug": "forfaits-starlink-100-200-mbps-ou-max"
+      },
+      {
+        "slug": "starlink-lien-parrainage"
+      },
+      {
+        "slug": "starlink-engagement-resilier"
+      }
+    ],
+    "cta": {
+      "text": "La commande s’ouvre sur starlink.com par le lien de parrainage, avec les forfaits Itinérance et l’antenne prévue à votre adresse. Les 45 € de crédit arrivent sur la facture après deux mois d’affilée sur un forfait haut débit.",
+      "label": "Voir les forfaits Itinérance et le bonus de 45 € (France)",
+      "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
+      "sponsored": true
+    }
+  },
+  {
+    "id": 1564,
+    "slug": "starlink-reise-roam-tarife",
+    "translationKey": "starlink-viagem-roam",
+    "locale": "de",
+    "title": "Starlink Reise-Tarif (Roam): 100 GB oder unbegrenzt, Nutzung im Auto, Pause und Empfehlung",
+    "seoTitle": "Starlink Reise-Tarif (Roam): Tarife, Auto und Pause",
+    "type": "Praxisratgeber",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "Edição e análise",
+      "initials": "BL"
+    },
+    "authors": [
+      {
+        "name": "Bruno Luiz",
+        "slug": "bruno-luiz",
+        "role": "Edição e análise",
+        "initials": "BL"
+      }
+    ],
+    "description": "Der 100-GB-Tarif gilt in Ihrem Land oder Ihrer Region, Unbegrenzt reicht weiter. Was Starlink im fahrenden Auto erlaubt und wie die Pause die Empfehlungsgutschrift trifft.",
+    "metaDescription": "Starlink Reise-Tarif: 100 GB gelten in Ihrer Region, Unbegrenzt in über 160 Ländern. Nutzung in Bewegung bis 160 km/h, wo erlaubt; Pause kostenpflichtig.",
+    "publishedAt": "28. November 2026",
+    "publishedAtISO": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-de.webp",
+    "imageAlt": "Ein Van mit Starlink-Antenne auf dem Dach auf einer Schotterpiste zwischen Felsen und Bergen. Auf dem Titelbild steht „Reise-Tarif: 100 GB oder unbegrenzt?“.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "Schnelle Antwort",
+        "paragraphs": [
+          "Der Starlink Reise-Tarif 100 GB, ab 45 € im Monat in Deutschland, passt zu Fahrten innerhalb Ihres Landes oder der europäischen Region; darüber hinaus geht nur Unbegrenzt, ab 95 €. Ein Neukunde, der über den Link bestellt, erhält in Deutschland 45 € Bonus (Gutschrift auf der Rechnung), nachdem er das Kit aktiviert und 60 Tage am Stück in einem Hochgeschwindigkeits-Tarif geblieben ist; eine Pause in dieser Zeit unterbricht die Empfehlung."
+        ],
+        "links": [
+          {
+            "label": "Reise-Tarife und den 45-€-Bonus (Deutschland) ansehen",
+            "href": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
+            "sponsored": true
+          }
+        ]
+      },
+      {
+        "heading": "Reise 100 GB oder Unbegrenzt: Was die Tarife unterscheidet",
+        "paragraphs": [
+          "Ihre Region entscheidet zwischen den beiden Tarifen. Der 100-GB-Tarif gilt im registrierten Heimatland oder in dessen zusammengefasster Region (in Europa nennt die Starlink-Liste unter anderem Spanien, Frankreich, Deutschland, Italien, Portugal, die Schweiz und das Vereinigte Königreich); Unbegrenzt ist der einzige Reise-Tarif, der darüber hinaus funktioniert, in mehr als 160 Ländern und Gebieten, jeweils bis zu 30 Tage.",
+          "Beide werben mit bis zu 300 Mbit/s oder mehr, ohne Geschwindigkeitsgarantie. Der Unterschied liegt in dem, was nach den 100 GB passiert: Laut Starlink läuft die Verbindung mit niedriger Geschwindigkeit weiter, genug für E-Mail, Nachrichten und Anrufe, während Streaming, große Downloads und Videoanrufe eingeschränkt sind. Die Seite selbst schätzt, dass 100 GB für etwa eine Woche normaler Nutzung reichen. Ein Wochenende im Monat auf dem Land oder unterwegs passt in die 100 GB; nach Starlinks eigener Rechnung kommt, wer den ganzen Monat von unterwegs arbeitet, nicht damit aus.",
+          "Innerhalb der zusammengefassten Region hat Unbegrenzt keine 30-Tage-Grenze, doch Starlink kann die Übertragung des Kontos verlangen, wenn die längere Nutzung in einem anderen Land stattfindet. Außerhalb der Region verlangt Unbegrenzt die Reiseregistrierung, bevor Sie Starlink außerhalb des Landes oder der Region des Kontos nutzen, und nach 30 Tagen im Ausland gibt es drei Auswege: ins Heimatland oder die Region zurückkehren (die Zählung beginnt neu), das Konto ins neue Land übertragen oder auf einen globalen Business-Tarif wechseln. Der Reise-Tarif 300 GB steht in der Liste der Empfehlungs-Tarife, doch die deutsche Seite verkauft nur 100 GB und Unbegrenzt."
+        ],
+        "comparisonTable": {
+          "caption": "Starlink-Reise-Tarif-Seite für Deutschland und Hilfecenter, gelesen am 28.11.2026.",
+          "headers": [
+            "Was sich ändert",
+            "Reise 100 GB",
+            "Reise Unbegrenzt"
+          ],
+          "rows": [
+            [
+              "Monatspreis in Deutschland",
+              "Ab 45 €",
+              "Ab 95 €"
+            ],
+            [
+              "Daten mit hoher Geschwindigkeit",
+              "100 GB pro Monat (etwa eine Woche normaler Nutzung, laut Starlink)",
+              "Unbegrenzt"
+            ],
+            [
+              "Nach dem Datenvolumen",
+              "Unbegrenztes Internet mit niedriger Geschwindigkeit (E-Mail, Nachrichten und Anrufe)",
+              "Kein Datenlimit"
+            ],
+            [
+              "Außerhalb Ihres Landes",
+              "Nur im registrierten Heimatland oder in dessen zusammengefasster Region (in Deutschland: Europa)",
+              "Über 160 Länder, bis zu 30 Tage am Stück außerhalb der Region, mit Reiseregistrierung"
+            ],
+            [
+              "Im fahrenden Auto",
+              "Ja, bis 160 km/h, wo erlaubt",
+              "Ja, bis 160 km/h, wo erlaubt"
+            ],
+            [
+              "Auf dem Wasser",
+              "Flüsse, Seen und bis 12 Seemeilen vor der Küste",
+              "Flüsse, Seen und Küste; hohe See mit dem Seemodus, separat kostenpflichtig"
+            ],
+            [
+              "Pause",
+              "Standby-Modus mit Monatsgebühr",
+              "Standby-Modus mit Monatsgebühr"
+            ],
+            [
+              "Empfehlungsgutschrift",
+              "Ja, nur für Neukunden",
+              "Ja, nur für Neukunden"
+            ]
+          ]
+        },
+        "image": {
+          "src": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+          "alt": "Ein Kanu auf einem Fluss mit klarem Wasser, auf einem offiziellen Starlink-Foto",
+          "caption": "Die Reise-Tarife decken Flüsse, Seen und die Küste ab. Offizielles Starlink-Foto.",
+          "objectFit": "contain",
+          "aspectRatio": 1.5429
+        }
+      },
+      {
+        "heading": "Starlink im Auto: Was Starlink in Bewegung erlaubt",
+        "paragraphs": [
+          "Um die Antenne bei fahrendem Auto zu nutzen, muss der Tarif ein Reise-Tarif sein. Starlink verbietet die Nutzung in Bewegung in jedem Wohnkunden-Tarif, nach seiner Fair-Use-Regel; die Antenne vom Haus darf also ohne Tarifwechsel nicht auf die Straße.",
+          "In den Reise-Tarifen erlaubt Starlink die Nutzung in Bewegung bis 160 km/h, wo sie genehmigt ist. In mehreren Ländern ist die Nutzung in Bewegung an Land verboten und nur auf See erlaubt: Das Hilfecenter nennt unter anderem Japan, Südkorea, Spanien, Mexiko, Malaysia, Indonesien, die Vereinigten Arabischen Emirate und Oman; die vollständige Liste steht unter dem Link unten. In Europa kann der 100-GB-Tarif die europäische Region abdecken, in Spanien ist die Nutzung in Bewegung an Land aber verboten. Bei den Antennen führt Starlinks Liste für die Nutzung in Bewegung die Mini, die Standard 4 und die Standard 4 X auf, dazu die Performance-Modelle. Starlink rät von den motorisierten Modellen ab, die sich selbst zum Himmel ausrichten, und warnt, dass eine falsche Montage die Garantie erlöschen lassen kann.",
+          "Zur Stromversorgung der Mini im Auto verkauft der Starlink-Shop einen Autoadapter für die Mini, der in die 12-bis-24-V-Buchse kommt und die Antenne über ein 5 m langes USB-C-Kabel erreicht; den Preis sehen Sie im Shop Ihres Landes. Unsere Empfehlung: die Antenne fest montieren, nie lose auf dem Armaturenbrett oder dem Sitz.",
+          "Bei pausiertem Tarif darf die Antenne laut Starlink nicht in Bewegung genutzt werden."
+        ],
+        "image": {
+          "src": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+          "alt": "Zwei Personen am Lagerfeuer neben einem geöffneten Van, im Vordergrund die Starlink-Antenne auf dem Boden",
+          "caption": "Antenne auf dem Boden des Lagerplatzes aufgestellt, der Van steht. Offizielles Starlink-Foto.",
+          "objectFit": "contain",
+          "aspectRatio": 2.1419
+        },
+        "links": [
+          {
+            "label": "Starlink-Liste: wo die Nutzung in Bewegung erlaubt ist",
+            "href": "https://starlink.com/support/article/4497c64e-d214-803a-bd8d-1f0c957b894d"
+          }
+        ]
+      },
+      {
+        "heading": "Pausieren mit dem Standby-Modus und die Empfehlungsgutschrift",
+        "paragraphs": [
+          "Das Pausieren des Reise-Tarifs setzt das Konto nicht zurück. Starlink ersetzt den Tarif durch den Standby-Modus, der eine kleine Monatsgebühr kostet und nur ein langsames Internet für Notfallnachrichten und für die Reaktivierung in Gebieten ohne Abdeckung lässt.",
+          "Pausieren und Fortsetzen erledigen Sie im Konto auf starlink.com, unter Abonnements, über die Option Verwalten. Sie können den vollen Tarif nur in den Reisemonaten zahlen und in den übrigen Monaten die Standby-Gebühr.",
+          "Die Pause fällt ins Gewicht, wenn Sie über eine Empfehlung gekommen sind. Die Programmbedingungen verlangen, dass der geworbene Kunde das Kit aktiviert und mindestens 60 Tage am Stück in einem Hochgeschwindigkeits-Tarif bleibt; der Standby-Modus zählt nicht. Nach den Bedingungen unterbricht, wer vorher pausiert oder kündigt, das durchgehende Abonnement, und die Empfehlung wird nicht abgeschlossen. Unsere Rechnung mit den Preisen der deutschen Seite: Zwei Monate am Stück im 100-GB-Tarif ergeben ab 90 € Monatsgebühren, im Unbegrenzt-Tarif ab 190 €; die 45 € Gutschrift kommen danach auf die Rechnung und senken den Kit-Preis nicht.",
+          "Die Empfehlung gilt nur für Neukunden, mit der Bestellung auf starlink.com über den Link. Eine im Laden oder auf einem Marktplatz gekaufte Antenne oder ein übertragenes Konto bleibt außen vor. Die Bestellschritte stehen auf der Seite zum [Starlink-Empfehlungslink](/de/coupons/starlink)."
+        ],
+        "links": [
+          {
+            "label": "So nutzen Sie den Starlink-Empfehlungslink",
+            "href": "/de/reviews/starlink-empfehlungslink"
+          }
+        ]
+      },
+      {
+        "heading": "Mini oder Standard für die Reise",
+        "paragraphs": [
+          "Für Reisen mit dem Auto ist die Mini die sinnvolle Antenne: Sie wiegt 1,10 kg, braucht 25 bis 40 W und läuft mit 12 bis 48 V oder mit 100-W-USB-C und dem Original-Kabel. Die Standard braucht 75 bis 100 W an einer normalen Steckdose, was einen Wechselrichter oder eine deutlich größere Powerstation verlangt.",
+          "Der Kit-Preis steht nicht auf der Reise-Tarif-Seite; die Bestellung zeigt die Antenne und den Preis für Ihre Adresse. Den ganzen Vergleich finden Sie im Ratgeber [Starlink Mini oder Standard](/de/reviews/starlink-mini-oder-standard-vergleich).",
+          "Die Mini X, die wir genutzt haben, blieb zu Hause, im Wohnkunden-Tarif, und kam nicht ins Auto. Was sie bei Signal, App und Router zeigte, steht im [Mini-X-Test zu Hause](/de/reviews/starlink-mini-x-test-zuhause-erste-eindruecke)."
+        ],
+        "image": {
+          "src": "/images/reviews/starlink/starlink-mini-x-conteudo-caixa.webp",
+          "alt": "Starlink-Mini-X-Antenne ausgepackt, daneben Netzteil und Stromkabel",
+          "caption": "Die Mini X, die wir zu Hause im Wohnkunden-Tarif genutzt haben: Antenne, Netzteil und Kabel aus dem Karton.",
+          "objectFit": "contain",
+          "aspectRatio": 1.561
+        }
+      },
+      {
+        "heading": "Bevor Sie den Starlink Reise-Tarif abschließen",
+        "checklist": {
+          "title": "Bevor Sie die Bestellung abschließen",
+          "items": [
+            "Verlässt die Reise Ihr Land oder die zusammengefasste Region? Dann ist es Unbegrenzt; die 100 GB funktionieren außerhalb nicht.",
+            "Werde ich unterwegs länger als eine Woche im Monat streamen oder Videoanrufe führen? Dann reichen die 100 GB nicht.",
+            "Weiß ich, dass Pausieren oder Kündigen vor 60 Tagen die Empfehlung unterbricht?",
+            "Habe ich die Bestellung auf starlink.com über den Empfehlungslink geöffnet und nicht im Laden oder auf einem Marktplatz?"
+          ]
+        }
+      },
+      {
+        "heading": "Welchen Reise-Tarif wählen",
+        "paragraphs": [
+          "Für Fahrten innerhalb Ihres Landes oder Ihrer Region einige Male im Jahr genügt der Reise-Tarif 100 GB und kostet weniger als die Hälfte von Unbegrenzt. Wer die Region verlässt oder täglich Video unterwegs braucht, nimmt Unbegrenzt.",
+          "Bleibt die Antenne an einer Adresse, ist der Reise-Tarif rausgeworfenes Geld: Der Weg ist ein Wohnkunden-Tarif, erklärt im Ratgeber [Starlink-Tarife 100, 200 Mbit/s oder Max](/de/reviews/starlink-tarife-100-200-mbits-oder-max). Für die hohe See reicht keiner der beiden allein; es braucht Starlink Maritime oder den Seemodus von Unbegrenzt."
+        ],
+        "emphasis": "Für die meisten Reisen innerhalb Ihres Landes oder Ihrer Region reichen die 100 GB. Unbegrenzt lohnt sich nur über die Region hinaus oder für tägliche Videoarbeit."
+      },
+      {
+        "heading": "Häufige Fragen",
+        "bullets": [
+          "Welchen Starlink-Tarif nutze ich im Auto? Einen Reise-Tarif, 100 GB oder Unbegrenzt, mit Nutzung in Bewegung bis 160 km/h, wo sie genehmigt ist. Die Wohnkunden-Tarife erlauben das nicht.",
+          "Was passiert nach den 100 GB? Das Internet läuft mit niedriger Geschwindigkeit weiter, genug für E-Mail, Nachrichten und Anrufe, schränkt aber Video und große Downloads ein.",
+          "Funktioniert der Starlink Reise-Tarif 100 GB im Ausland? Nur im registrierten Heimatland oder in dessen zusammengefasster Region (in Europa: die ganze Region). Darüber hinaus braucht es Unbegrenzt, jeweils bis zu 30 Tage.",
+          "Was kostet das Pausieren des Starlink Reise-Tarifs? Starlink berechnet eine kleine Monatsgebühr für den Standby-Modus, der ein langsames Internet für Notfälle behält und die Reaktivierung erleichtert.",
+          "Gibt es einen Gutscheincode für den Starlink Reise-Tarif? Es gibt keinen Gutscheincode. Es gibt die Empfehlung: Ein Neukunde, der über den Link bestellt, erhält in Deutschland 45 € Gutschrift auf der Rechnung, nachdem er zwei Monate am Stück in einem Hochgeschwindigkeits-Tarif war."
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "Sie einige Male im Jahr innerhalb Ihres Landes oder Ihrer Region reisen und nach den 100 GB ein langsames Internet in Kauf nehmen: Die 100 GB genügen.",
+        "Sie die zusammengefasste Region verlassen oder täglich Video unterwegs brauchen: Dann ist es Unbegrenzt."
+      ],
+      "skipIf": [
+        "die Antenne an einer Adresse bleibt: Der richtige Tarif ist der Wohnkunden-Tarif.",
+        "Sie Internet auf hoher See brauchen: Der Reise-Tarif deckt Flüsse, Seen und die Küste ab, nicht den Ozean."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "affiliate": "starlink",
+    "editorialNote": "Erstellt von Bruno Luiz anhand der Starlink-Reise-Tarif-Seite, des Hilfecenters und der Empfehlungsbedingungen. Den Reise-Tarif haben wir nicht im Auto getestet. Wir nehmen am Empfehlungsprogramm teil und erhalten ggf. eine Prämie.",
+    "relatedArticles": [
+      {
+        "slug": "starlink-mini-oder-standard-vergleich"
+      },
+      {
+        "slug": "starlink-mini-x-test-zuhause-erste-eindruecke"
+      },
+      {
+        "slug": "starlink-tarife-100-200-mbits-oder-max"
+      },
+      {
+        "slug": "starlink-empfehlungslink"
+      },
+      {
+        "slug": "starlink-vertrag-kuendigen"
+      }
+    ],
+    "cta": {
+      "text": "Die Bestellung öffnet sich auf starlink.com über den Empfehlungslink, mit den Reise-Tarifen und der Antenne für Ihre Adresse. Die 45 € Gutschrift kommen auf die Rechnung, nachdem Sie zwei Monate am Stück in einem Hochgeschwindigkeits-Tarif waren.",
+      "label": "Reise-Tarife und den 45-€-Bonus (Deutschland) ansehen",
+      "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
+      "sponsored": true
+    }
+  },
+  {
+    "id": 1565,
+    "slug": "starlink-roam-viaggio-piani",
+    "translationKey": "starlink-viagem-roam",
+    "locale": "it",
+    "title": "Starlink Roaming (Roam): 100 GB o Illimitato, uso in auto, pausa e invito",
+    "seoTitle": "Starlink Roaming (Roam): piani, uso in auto e pausa",
+    "type": "Guida pratica",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "Redazione e analisi",
+      "initials": "BL"
+    },
+    "authors": [
+      {
+        "name": "Bruno Luiz",
+        "slug": "bruno-luiz",
+        "role": "Redazione e analisi",
+        "initials": "BL"
+      }
+    ],
+    "description": "Il 100 GB vale solo nel tuo paese o in Europa, l'Illimitato porta l'antenna anche fuori. Cosa permette Starlink in auto in movimento e come la pausa tocca il credito invito.",
+    "metaDescription": "Starlink Roaming: il 100 GB vale in Italia ed Europa, l'Illimitato in oltre 160 paesi. Uso in movimento dove autorizzato; la pausa è a pagamento.",
+    "publishedAt": "28 novembre 2026",
+    "publishedAtISO": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-it.webp",
+    "imageAlt": "Furgone con antenna Starlink sul tetto su una strada sterrata tra rocce e montagne. La copertina chiede «Roaming: 100 GB o illimitato?».",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "Risposta rapida",
+        "paragraphs": [
+          "Lo Starlink Roaming 100 GB, da 45 € al mese in Italia, va bene se viaggi in Italia o nella regione europea raggruppata; per uscirne serve l'Illimitato, da 95 €, fino a 30 giorni per volta. Il nuovo cliente che ordina dal link riceve 45 € di bonus in Italia (credito in fattura) dopo aver attivato il kit e restato 60 giorni consecutivi su un piano ad alta velocità, e mettere in pausa in quel periodo interrompe l'invito."
+        ],
+        "links": [
+          {
+            "label": "Vedi i piani Roaming e il bonus da 45 € (Italia)",
+            "href": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
+            "sponsored": true
+          }
+        ]
+      },
+      {
+        "heading": "Roaming 100 GB o Illimitato: cosa cambia tra i piani",
+        "paragraphs": [
+          "A decidere tra i due piani è il confine. Il 100 GB è per muoversi nel proprio paese di origine e nella regione europea raggruppata, che comprende tra gli altri Austria, Francia, Germania, Italia, Portogallo, Spagna, Svizzera e Regno Unito; l'Illimitato è l'unico piano Roaming che funziona anche fuori da quella regione, in oltre 160 paesi e territori, fino a 30 giorni per volta.",
+          "Entrambi annunciano fino a 300 Mbps o più, senza velocità garantita. La differenza sta in cosa succede dopo i 100 GB: Starlink dice che la connessione continua a bassa velocità, sufficiente per e-mail, messaggi e chiamate, mentre streaming, download grandi e videochiamate vengono limitati. La stessa pagina calcola che i 100 GB durino circa una settimana di uso normale. Chi passa un weekend al mese in campagna o in giro rientra nei 100 GB; secondo il calcolo di Starlink, chi lavora dalla strada tutto il mese supera la soglia.",
+          "Per usare l'Illimitato fuori dalla regione, Starlink chiede di fare la registrazione di viaggio prima di usare Starlink fuori dal paese o dalla regione dell'account. Dentro la regione europea l'Illimitato non ha il limite dei 30 giorni, anche se Starlink può chiedere il trasferimento dell'account se l'uso prolungato avviene in un altro paese. Passati i 30 giorni fuori regione le strade sono tre: tornare nel paese di origine (il conteggio si azzera), trasferire l'account nel nuovo paese o passare a un piano business globale. Il Roaming 300 GB compare nell'elenco dei piani dell'invito, ma la pagina italiana vende solo il 100 GB e l'Illimitato."
+        ],
+        "comparisonTable": {
+          "caption": "Pagina Starlink Roaming per l'Italia e centro assistenza, consultati il 28/11/2026.",
+          "headers": [
+            "Cosa cambia",
+            "Roaming 100 GB",
+            "Roaming Illimitato"
+          ],
+          "rows": [
+            [
+              "Canone in Italia",
+              "Da 45 €",
+              "Da 95 €"
+            ],
+            [
+              "Dati ad alta velocità",
+              "100 GB al mese (circa una settimana di uso normale, secondo Starlink)",
+              "Illimitati"
+            ],
+            [
+              "Dopo la soglia",
+              "Internet illimitato a bassa velocità (e-mail, messaggi e chiamate)",
+              "Nessuna soglia"
+            ],
+            [
+              "Fuori dall'Italia",
+              "Vale in tutta la regione europea raggruppata, non fuori",
+              "Oltre 160 paesi, fino a 30 giorni di fila con registrazione di viaggio; nella regione europea senza il limite dei 30 giorni"
+            ],
+            [
+              "In auto in movimento",
+              "Sì, fino a 160 km/h, dove è consentito",
+              "Sì, fino a 160 km/h, dove è consentito"
+            ],
+            [
+              "In acqua",
+              "Fiumi, laghi e fino a 12 miglia nautiche dalla costa",
+              "Fiumi, laghi e costa; alto mare con la modalità marittima a pagamento a parte"
+            ],
+            [
+              "Pausa",
+              "Modalità standby con tariffa mensile",
+              "Modalità standby con tariffa mensile"
+            ],
+            [
+              "Credito invito",
+              "Sì, per i nuovi clienti",
+              "Sì, per i nuovi clienti"
+            ]
+          ]
+        },
+        "image": {
+          "src": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+          "alt": "Canoa su un fiume dall'acqua limpida, in una foto ufficiale Starlink",
+          "caption": "I piani Roaming coprono fiumi, laghi e coste. Foto ufficiale Starlink.",
+          "objectFit": "contain",
+          "aspectRatio": 1.5429
+        }
+      },
+      {
+        "heading": "Starlink in auto: cosa permette Starlink in movimento",
+        "paragraphs": [
+          "Per usare l'antenna con l'auto in marcia il piano deve essere Roaming. Starlink vieta l'uso in movimento su qualsiasi piano Residenziale, per la politica di uso corretto, quindi l'antenna di casa non va in viaggio senza cambiare piano.",
+          "Nei piani Roaming Starlink consente l'uso in movimento fino a 160 km/h, nei luoghi in cui è autorizzato. In diversi paesi l'uso in movimento a terra è vietato e vale solo in mare: il centro assistenza cita Giappone, Corea del Sud, Spagna, Messico, Malesia, Indonesia, Emirati Arabi Uniti e Oman, tra gli altri, e l'elenco completo è nel link qui sotto. In Europa il 100 GB può coprire la regione europea, ma in Spagna l'uso in movimento a terra è vietato. Tra le antenne, l'elenco di Starlink per l'uso in movimento comprende Mini, Standard 4 e Standard 4 X, oltre alle Performance. Starlink sconsiglia i modelli motorizzati, che si orientano da soli verso il cielo, e avverte che un'installazione scorretta può invalidare la garanzia.",
+          "Per alimentare la Mini in auto, lo store Starlink vende un adattatore per auto che si collega alla presa da 12 a 24 V dell'accendisigari e arriva all'antenna con un cavo USB-C da 5 m; il prezzo è sul sito del tuo paese. Consiglio nostro: l'antenna deve stare ben fissata, mai appoggiata sul cruscotto o sul sedile.",
+          "Con il piano in pausa l'antenna non può essere usata in movimento, secondo Starlink."
+        ],
+        "image": {
+          "src": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+          "alt": "Due persone intorno a un falò accanto a un furgone aperto, con l'antenna Starlink a terra in primo piano",
+          "caption": "Antenna montata a terra nel campeggio, con il furgone fermo. Foto ufficiale Starlink.",
+          "objectFit": "contain",
+          "aspectRatio": 2.1419
+        },
+        "links": [
+          {
+            "label": "Elenco Starlink: dove l'uso in movimento è consentito",
+            "href": "https://starlink.com/support/article/4497c64e-d214-803a-bd8d-1f0c957b894d"
+          }
+        ]
+      },
+      {
+        "heading": "Mettere in pausa con la modalità standby e il credito dell'invito",
+        "paragraphs": [
+          "Mettere in pausa il Roaming non azzera l'account. Starlink sostituisce il piano con la modalità standby, che costa una piccola tariffa mensile e lascia solo una connessione lenta per i messaggi di emergenza e per riattivare il servizio in zone senza copertura.",
+          "Per mettere in pausa e riprendere si usa l'account su starlink.com, nella sezione degli abbonamenti, con l'opzione di gestione. Si può pagare il piano intero solo nei mesi di viaggio e la tariffa standby negli altri.",
+          "La pausa pesa per chi è entrato con l'invito. I termini del programma chiedono che il cliente invitato attivi il kit e resti almeno 60 giorni consecutivi su un piano ad alta velocità, e la modalità standby non conta. Secondo i termini, chi mette in pausa o disdice prima interrompe l'abbonamento continuativo e l'invito non si completa. Conto nostro, sui prezzi della pagina: due mesi di fila sul 100 GB fanno da 90 € di canone, sull'Illimitato da 190 €; il credito da 45 € arriva dopo, in fattura, e non riduce il prezzo del kit.",
+          "L'invito vale solo per i nuovi clienti, con l'ordine fatto su starlink.com dal link. L'antenna comprata in negozio o su un marketplace, o l'account trasferito, ne resta fuori. I passaggi dell'ordine sono nella [pagina del link di invito Starlink](/it/coupons/starlink)."
+        ],
+        "links": [
+          {
+            "label": "Come usare l'invito Starlink",
+            "href": "/it/reviews/starlink-link-invito"
+          }
+        ]
+      },
+      {
+        "heading": "Mini o Standard per viaggiare",
+        "paragraphs": [
+          "Per viaggiare in auto ha senso la Mini: pesa 1,10 kg, assorbe da 25 a 40 W e si alimenta a 12-48 V o via USB-C da 100 W con il cavo ufficiale. La Standard assorbe da 75 a 100 W da una presa normale, e questo richiede un inverter o una power station molto più grandi.",
+          "Il prezzo del kit non compare nella pagina del Roaming: l'ordine mostra l'antenna e il costo per il tuo indirizzo. Il confronto completo tra le due è nella guida [Starlink Mini o Standard](/it/reviews/starlink-mini-o-standard-quale-scegliere).",
+          "La Mini X che abbiamo usato è rimasta a casa, sul piano Residenziale, e non è andata in auto. Cosa ha mostrato su segnale, app e router è nella [prova a casa della Mini X](/it/reviews/starlink-mini-x-prova-a-casa-prime-impressioni)."
+        ],
+        "image": {
+          "src": "/images/reviews/starlink/starlink-mini-x-conteudo-caixa.webp",
+          "alt": "Antenna Starlink Mini X fuori dalla scatola, con alimentatore e cavo di alimentazione accanto",
+          "caption": "La Mini X che abbiamo usato a casa, sul piano Residenziale: antenna, alimentatore e cavo della scatola.",
+          "objectFit": "contain",
+          "aspectRatio": 1.561
+        }
+      },
+      {
+        "heading": "Prima di abbonarti a Starlink Roaming",
+        "checklist": {
+          "title": "Prima di chiudere l'ordine",
+          "items": [
+            "Il viaggio esce dalla regione europea? Allora serve l'Illimitato; il 100 GB non funziona fuori da Italia e regione raggruppata.",
+            "Farò videochiamate o streaming in viaggio per più di una settimana al mese? Allora il 100 GB non basta.",
+            "So che mettere in pausa o disdire prima di 60 giorni interrompe l'invito?",
+            "Ho aperto l'ordine su starlink.com dal link di invito, e non in un negozio o su un marketplace?"
+          ]
+        }
+      },
+      {
+        "heading": "Quale piano Roaming scegliere",
+        "paragraphs": [
+          "Per viaggiare in Italia e in Europa qualche volta all'anno il Roaming 100 GB basta e costa poco più della metà dell'Illimitato. Chi esce dalla regione europea, o ha bisogno di video ogni giorno in viaggio, resta con l'Illimitato.",
+          "Se l'antenna resta a un indirizzo solo, il Roaming è denaro sprecato: la strada è un piano Residenziale, spiegato nella guida [Residenziale 100, 200 Mbps o Max](/it/reviews/piani-starlink-100-200-mbps-o-max). Per l'alto mare nessuno dei due basta da solo: serve Starlink Marittimo o la modalità marittima dell'Illimitato."
+        ],
+        "emphasis": "Per la maggior parte dei viaggi in Italia e in Europa il 100 GB basta. L'Illimitato si ripaga solo fuori regione o con il lavoro quotidiano in video."
+      },
+      {
+        "heading": "Domande frequenti",
+        "bullets": [
+          "Quale piano Starlink usare in auto? Un piano Roaming, il 100 GB o l'Illimitato, con uso in movimento fino a 160 km/h dove è autorizzato. I piani Residenziali non lo permettono.",
+          "Cosa succede dopo i 100 GB? La connessione continua a bassa velocità, sufficiente per e-mail, messaggi e chiamate, ma limita video e download grandi.",
+          "Lo Starlink Roaming 100 GB funziona fuori dall'Italia? Solo nella regione europea raggruppata, non oltre. Per viaggiare fuori da quella regione serve l'Illimitato, fino a 30 giorni per volta.",
+          "Quanto costa mettere in pausa lo Starlink Roaming? Starlink applica una piccola tariffa mensile per la modalità standby, che mantiene una connessione lenta per le emergenze e rende più facile riattivare.",
+          "Esiste un codice sconto per lo Starlink Roaming? No, non c'è. Esiste l'invito: il nuovo cliente che ordina dal link riceve 45 € di credito in fattura dopo due mesi di fila su un piano ad alta velocità."
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "viaggi in Italia e in Europa qualche volta all'anno e accetti internet lento dopo la soglia: il 100 GB basta.",
+        "esci dalla regione europea o ti serve video ogni giorno in viaggio: allora è l'Illimitato."
+      ],
+      "skipIf": [
+        "l'antenna resterà a un indirizzo solo: il piano giusto è il Residenziale.",
+        "ti serve internet in alto mare: il Roaming copre fiumi, laghi e costa, non l'oceano."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "affiliate": "starlink",
+    "editorialNote": "Realizzato da Bruno Luiz con la pagina Starlink Roaming, il centro assistenza e i termini dell'invito. Non abbiamo provato il Roaming in auto. Partecipiamo al programma invito e possiamo ricevere una ricompensa.",
+    "relatedArticles": [
+      {
+        "slug": "starlink-mini-o-standard-quale-scegliere"
+      },
+      {
+        "slug": "starlink-mini-x-prova-a-casa-prime-impressioni"
+      },
+      {
+        "slug": "piani-starlink-100-200-mbps-o-max"
+      },
+      {
+        "slug": "starlink-link-invito"
+      },
+      {
+        "slug": "starlink-contratto-disdetta"
+      }
+    ],
+    "cta": {
+      "text": "L'ordine si apre su starlink.com dal link di invito, con i piani Roaming e l'antenna per il tuo indirizzo. Il credito da 45 € arriva in fattura dopo due mesi di fila su un piano ad alta velocità.",
+      "label": "Vedi i piani Roaming e il bonus da 45 € (Italia)",
+      "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
+      "sponsored": true
+    }
+  },
+  {
+    "id": 1567,
+    "slug": "starlink-roam-plans-ko",
+    "translationKey": "starlink-viagem-roam",
+    "locale": "ko",
+    "title": "스타링크 로밍(Roam): 100GB vs 무제한, 차량 사용, 일시정지와 추천 크레딧",
+    "seoTitle": "스타링크 로밍(Roam) 플랜: 100GB와 무제한, 차량 사용",
+    "type": "실용 가이드",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "편집 및 분석",
+      "initials": "BL"
+    },
+    "authors": [
+      {
+        "name": "Bruno Luiz",
+        "slug": "bruno-luiz",
+        "role": "편집 및 분석",
+        "initials": "BL"
+      }
+    ],
+    "description": "로밍 100GB는 한국 안에서만, 해외에는 무제한 플랜만 가져갈 수 있습니다. 스타링크가 주행 중 사용을 허용하는 범위와 일시정지가 추천 크레딧에 미치는 영향을 정리했습니다.",
+    "metaDescription": "스타링크 로밍(Roam): 100GB는 국내용, 무제한은 160개 이상 국가에서 사용 가능. 허용된 곳에서 시속 160km까지 주행 중 사용, 일시정지는 유료이며 추천 크레딧에 영향을 줍니다.",
+    "publishedAt": "2026년 11월 28일",
+    "publishedAtISO": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-ko.webp",
+    "imageAlt": "지붕에 Starlink 안테나를 얹은 밴이 바위산 사이 비포장도로를 달리는 사진. 표지에는 “로밍 플랜, 100GB와 무제한 중 무엇?”이라고 적혀 있습니다.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "빠른 답변",
+        "paragraphs": [
+          "스타링크 로밍(Roam) 100GB는 한국 안에서 이동하는 사람에게 맞고, 국경을 넘으려면 무제한이 필요하며 한 번에 최대 30일까지 쓸 수 있습니다. 한국에서는 육상 주행 중 사용이 금지되어 있어 차량을 세운 상태에서 쓰고, 주행 중에는 바다에서만 쓸 수 있습니다. 링크로 주문한 신규 고객은 키트를 활성화하고 고속 플랜에 60일 연속 가입하면 ₩65,000 보너스(주문 화면에서 확인)를 받고, 그 사이 일시정지하면 추천이 끊깁니다."
+        ],
+        "links": [
+          {
+            "label": "로밍 플랜과 ₩65,000 보너스(한국) 확인하기",
+            "href": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
+            "sponsored": true
+          }
+        ]
+      },
+      {
+        "heading": "로밍 100GB vs 무제한: 플랜별 차이",
+        "paragraphs": [
+          "두 플랜을 가르는 것은 국경입니다. 100GB는 등록한 본국 안에서 쓰는 플랜이고, 무제한은 그 밖에서 쓸 수 있는 유일한 로밍 플랜으로 160개 이상의 국가와 지역에서 한 번에 최대 30일까지 사용할 수 있습니다.",
+          "두 플랜 모두 최대 300Mbps 이상을 내세우지만 속도는 보장되지 않습니다. 차이는 100GB를 다 쓴 뒤에 나타납니다. 스타링크에 따르면 연결은 저속으로 이어지며, 이메일과 메시지, 통화는 되고 스트리밍과 큰 다운로드, 화상통화는 제한됩니다. 같은 페이지는 100GB를 일반적인 사용으로 약 1주일 분량으로 계산합니다. 한 달에 한 번 주말 캠핑이나 차박을 가는 정도면 100GB 안에 들어오지만, 스타링크 계산대로라면 한 달 내내 이동하며 일하는 사람은 한도를 넘깁니다.",
+          "해외나 계정의 국가·지역 밖에서 무제한을 쓰려면 사용 전에 스타링크 여행 등록을 해야 합니다. 해외에서 30일이 지나면 선택지는 세 가지입니다. 한국으로 돌아오거나(카운트가 초기화됩니다), 계정을 새 국가로 이전하거나, 글로벌 비즈니스 플랜으로 바꾸는 것입니다. 로밍 300GB는 추천 프로그램 대상 플랜 목록에 있지만, 한국 페이지에서 판매하는 것은 100GB와 무제한입니다."
+        ],
+        "comparisonTable": {
+          "caption": "스타링크 한국 로밍 페이지와 고객센터. 2026년 11월 28일 확인.",
+          "headers": [
+            "차이점",
+            "로밍 100GB",
+            "로밍 무제한"
+          ],
+          "rows": [
+            [
+              "한국 월 요금",
+              "한국 페이지에서 확인(11월 말까지 캠페인 중)",
+              "한국 페이지에서 확인(11월 말까지 캠페인 중)"
+            ],
+            [
+              "고속 데이터",
+              "월 100GB(스타링크 기준 일반 사용 약 1주일)",
+              "무제한"
+            ],
+            [
+              "한도 초과 후",
+              "저속으로 무제한(이메일, 메시지, 통화)",
+              "한도 없음"
+            ],
+            [
+              "한국 밖",
+              "사용 불가",
+              "160개 이상 국가, 연속 30일까지, 여행 등록 필요"
+            ],
+            [
+              "차량 주행 중",
+              "정차 상태에서 사용(한국은 육상 주행 중 금지, 주행 중 사용은 바다에서만)",
+              "정차 상태에서 사용(한국은 육상 주행 중 금지, 주행 중 사용은 바다에서만)"
+            ],
+            [
+              "물 위",
+              "강, 호수, 해안에서 12해리까지",
+              "강, 호수, 연안. 원양은 별도 요금의 해상 모드"
+            ],
+            [
+              "일시정지",
+              "대기 모드(월 요금 있음)",
+              "대기 모드(월 요금 있음)"
+            ],
+            [
+              "추천 크레딧",
+              "신규 고객 대상",
+              "신규 고객 대상"
+            ]
+          ]
+        },
+        "image": {
+          "src": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+          "alt": "맑은 강물 위를 지나는 카누. 스타링크 공식 사진",
+          "caption": "로밍 플랜은 강, 호수, 해안을 포함합니다. 사진: 스타링크 공식",
+          "objectFit": "contain",
+          "aspectRatio": 1.5429
+        }
+      },
+      {
+        "heading": "차량에서 스타링크: 주행 중 사용에 대해 확인된 내용",
+        "paragraphs": [
+          "차가 움직이는 동안 안테나를 쓰려면 로밍 플랜이어야 합니다. 스타링크는 공정 사용 정책에 따라 모든 주거용 플랜에서 주행 중 사용을 금지합니다. 그래서 집에서 쓰던 안테나는 플랜을 바꾸지 않고는 여행에 가져갈 수 없습니다.",
+          "로밍 플랜에서는 허용된 곳에서 시속 160km까지 주행 중 사용이 가능합니다. 다만 한국을 포함해 여러 나라에서는 육상 주행 중 사용이 금지되어 바다에서만 허용되며, 고객센터는 일본, 한국, 스페인, 멕시코, 말레이시아, 인도네시아, 아랍에미리트, 오만 등을 꼽습니다. 한국에서는 차량을 세운 상태에서 쓰는 것이 전제이고, 전체 목록은 아래 링크에 있습니다. 주행 중 사용을 지원하는 안테나는 스타링크 목록 기준으로 Mini, 스탠다드 4, 스탠다드 4 X와 Performance입니다. 스타링크는 스스로 하늘을 향해 움직이는 모터식 모델을 권하지 않으며, 설치를 잘못하면 보증이 무효가 될 수 있다고 안내합니다.",
+          "Mini를 차에서 쓰려면, 스타링크 스토어에서 시거잭(12~24V)에 꽂아 5m USB-C 케이블로 안테나에 연결하는 차량용 어댑터를 판매합니다. 가격은 해당 국가의 스토어에서 확인하세요. 저희 권장 사항은, 안테나를 대시보드나 좌석 위에 그냥 얹어 두지 말고 단단히 고정하는 것입니다.",
+          "플랜을 일시정지한 동안에는 스타링크 안내에 따라 안테나를 주행 중에 쓸 수 없습니다."
+        ],
+        "image": {
+          "src": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+          "alt": "열린 밴 옆에서 모닥불을 둘러싼 두 사람과 앞쪽 바닥에 놓인 스타링크 안테나",
+          "caption": "캠핑장 바닥에 세운 안테나와 정차한 밴. 사진: 스타링크 공식",
+          "objectFit": "contain",
+          "aspectRatio": 2.1419
+        },
+        "links": [
+          {
+            "label": "스타링크 목록: 주행 중 사용이 허용되는 곳",
+            "href": "https://starlink.com/support/article/4497c64e-d214-803a-bd8d-1f0c957b894d"
+          }
+        ]
+      },
+      {
+        "heading": "대기 모드로 일시정지하기와 추천 크레딧",
+        "paragraphs": [
+          "로밍 플랜을 일시정지해도 계정이 사라지지는 않습니다. 스타링크는 플랜을 대기 모드로 바꾸는데, 소액의 월 요금이 붙고 긴급 메시지용 저속 인터넷과 서비스가 안 되는 지역에서의 간편한 재개만 남습니다.",
+          "일시정지와 재개는 starlink.com 계정의 구독 관리에서 합니다. 여행하는 달에만 정상 플랜 요금을 내고, 나머지 달에는 대기 모드 요금만 낼 수 있습니다.",
+          "추천으로 가입한 사람에게는 일시정지가 부담이 됩니다. 추천 프로그램 약관은 추천받은 고객이 키트를 활성화하고 고속 플랜에 최소 60일 연속으로 가입해 있을 것을 요구하며, 대기 모드는 여기에 포함되지 않습니다. 약관상 그 전에 일시정지나 해지를 하면 연속 가입이 끊겨 추천이 완료되지 않습니다. 저희 계산으로는 두 달 연속으로 월 요금을 낸 뒤에 한국 추천 크레딧 ₩65,000이 청구서에 들어오며, 이 크레딧은 키트 가격에서 빠지지 않습니다. 금액은 결제 전에 주문 화면에서 확인하세요.",
+          "추천은 신규 고객만 대상이고, 링크를 통해 starlink.com에서 주문해야 합니다. 매장이나 오픈마켓에서 산 안테나, 이전된 계정은 제외됩니다. 주문 순서는 [스타링크 추천 링크 페이지](/ko/coupons/starlink)에 정리해 두었습니다."
+        ],
+        "links": [
+          {
+            "label": "스타링크 추천 링크 사용법",
+            "href": "/ko/reviews/starlink-referral-ko"
+          }
+        ]
+      },
+      {
+        "heading": "여행에는 Mini와 스탠다드 중 무엇이 맞을까",
+        "paragraphs": [
+          "차로 여행한다면 Mini가 현실적입니다. 무게는 1.10kg, 소비전력은 25~40W이고, 12~48V 또는 공식 케이블을 쓴 100W USB-C로 동작합니다. 스탠다드는 일반 콘센트에서 75~100W를 쓰기 때문에 인버터나 훨씬 큰 포터블 파워뱅크가 필요합니다.",
+          "키트 가격은 로밍 페이지에 나오지 않습니다. 주문 화면에서 주소에 맞는 안테나와 금액이 표시됩니다. 두 키트의 전체 비교는 [스타링크 Mini와 스탠다드 비교 가이드](/ko/reviews/starlink-mini-or-standard-ko)에 있습니다.",
+          "저희가 써 본 Mini X는 차가 아니라 집의 주거용 플랜에서 사용했습니다. 신호와 앱, 라우터에서 확인한 내용은 [Mini X 집 테스트](/ko/reviews/starlink-mini-x-home-test-ko)에 정리했습니다."
+        ],
+        "image": {
+          "src": "/images/reviews/starlink/starlink-mini-x-conteudo-caixa.webp",
+          "alt": "상자에서 꺼낸 스타링크 Mini X 안테나와 옆에 놓인 전원 어댑터, 전원 케이블",
+          "caption": "집의 주거용 플랜에서 쓴 Mini X: 상자에 든 안테나, 전원 어댑터, 케이블.",
+          "objectFit": "contain",
+          "aspectRatio": 1.561
+        }
+      },
+      {
+        "heading": "로밍 플랜에 가입하기 전에",
+        "checklist": {
+          "title": "주문을 마치기 전에",
+          "items": [
+            "여행이 국경을 넘나요? 그렇다면 무제한이 필요합니다. 100GB는 한국 밖에서 작동하지 않습니다. 한국에서는 육상 주행 중 사용이 금지이니 차량을 세운 상태에서 쓰세요.",
+            "이동 중에 화상통화나 스트리밍을 한 달에 일주일 넘게 쓰나요? 그렇다면 100GB로는 부족합니다.",
+            "60일 전에 일시정지나 해지를 하면 추천이 끊긴다는 것을 알고 있나요?",
+            "주문을 매장이나 오픈마켓이 아니라 추천 링크를 통해 starlink.com에서 열었나요?"
+          ]
+        }
+      },
+      {
+        "heading": "어떤 로밍 플랜을 고를까",
+        "paragraphs": [
+          "한국 안에서 1년에 몇 번 여행하는 정도라면 로밍 100GB로 충분합니다. 국경을 넘거나 이동 중 매일 영상이 필요한 사람은 무제한을 써야 합니다.",
+          "안테나를 한 주소에 계속 둘 거라면 로밍은 돈 낭비입니다. 맞는 것은 주거용 플랜이고, [주거용 100, 200Mbps, 맥스 비교 가이드](/ko/reviews/starlink-plans-100-200-max-ko)에서 설명합니다. 원양에서는 둘 다 단독으로는 부족하고, 스타링크 해상 플랜이나 무제한의 해상 모드가 필요합니다."
+        ],
+        "emphasis": "한국 안 여행이라면 대부분 100GB로 충분합니다. 무제한은 국경을 넘을 때나 매일 영상으로 일할 때만 값을 합니다."
+      },
+      {
+        "heading": "자주 묻는 질문",
+        "bullets": [
+          "차에서 쓰려면 스타링크 어떤 플랜을 써야 하나요? 로밍 플랜인 100GB나 무제한입니다. 허용된 곳에서 시속 160km까지 주행 중 사용이 가능하고, 주거용 플랜은 허용되지 않습니다. 다만 한국에서는 육상 주행 중 사용이 금지되어 차량을 세운 상태에서만 쓸 수 있습니다.",
+          "100GB를 다 쓰면 어떻게 되나요? 연결은 저속으로 이어져 이메일과 메시지, 통화는 되지만 영상과 큰 다운로드는 제한됩니다.",
+          "스타링크 로밍 100GB는 해외에서도 되나요? 안 됩니다. 계정을 등록한 나라 안에서만 쓸 수 있습니다. 해외에 가려면 무제한이 필요하고, 한 번에 최대 30일까지입니다.",
+          "스타링크 일시정지에는 얼마가 드나요? 스타링크는 대기 모드에 소액의 월 요금을 받습니다. 긴급용 저속 인터넷이 유지되고, 다시 켜기도 쉬워집니다.",
+          "스타링크 로밍에 할인 쿠폰이 있나요? 없습니다. 있는 것은 추천입니다. 링크로 주문한 신규 고객이 고속 플랜에 두 달 연속 가입하면 청구서에 한국 기준 ₩65,000의 크레딧이 들어옵니다."
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "한국 안에서 1년에 몇 번 여행하고 한도 초과 뒤의 저속 인터넷을 받아들일 수 있다: 100GB로 충분합니다.",
+        "국경을 넘거나 이동 중 매일 영상이 필요하다: 그렇다면 무제한입니다."
+      ],
+      "skipIf": [
+        "안테나를 한 주소에 계속 둔다: 맞는 플랜은 주거용입니다.",
+        "원양에서 인터넷이 필요하다: 로밍은 강, 호수, 연안까지만 다루고 대양은 포함하지 않습니다."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "affiliate": "starlink",
+    "editorialNote": "Bruno Luiz가 스타링크 로밍 플랜 페이지, 고객센터, 추천 프로그램 약관을 바탕으로 작성했습니다. 차량에서의 로밍은 직접 테스트하지 않았습니다. 저희는 추천 프로그램에 참여하고 있으며 보상을 받을 수 있습니다.",
+    "relatedArticles": [
+      {
+        "slug": "starlink-mini-or-standard-ko"
+      },
+      {
+        "slug": "starlink-mini-x-home-test-ko"
+      },
+      {
+        "slug": "starlink-plans-100-200-max-ko"
+      },
+      {
+        "slug": "starlink-referral-ko"
+      },
+      {
+        "slug": "starlink-cancel-ko"
+      }
+    ],
+    "cta": {
+      "text": "주문은 추천 링크로 starlink.com에서 열리며, 로밍 플랜과 주소에 맞는 안테나가 표시됩니다. 추천 크레딧은 고속 플랜에 두 달 연속 가입한 뒤 청구서에 들어옵니다. 금액은 결제 전에 주문 화면에서 확인하세요.",
+      "label": "로밍 플랜과 ₩65,000 보너스(한국) 확인하기",
+      "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
+      "sponsored": true
+    }
+  },
+  {
+    "id": 1566,
+    "slug": "starlink-roam-plans-ja",
+    "translationKey": "starlink-viagem-roam",
+    "locale": "ja",
+    "title": "Starlinkポータブルプラン（Roam）：100GBか無制限か、車での利用・一時停止・紹介クレジット",
+    "seoTitle": "Starlinkポータブルプラン（Roam）：プランの違いと車での利用",
+    "type": "実用ガイド",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "編集・分析",
+      "initials": "BL"
+    },
+    "authors": [
+      {
+        "name": "Bruno Luiz",
+        "slug": "bruno-luiz",
+        "role": "編集・分析",
+        "initials": "BL"
+      }
+    ],
+    "description": "ポータブルプランの100GBは国内専用、国外に持ち出せるのは無制限だけです。日本では陸上の走行中は使えない点と、一時停止が7,000円の紹介クレジットに与える影響をまとめました。",
+    "metaDescription": "Starlinkポータブルプラン（Roam）：100GBは国内専用、無制限は160以上の国と地域で利用可。日本では陸上での走行中の利用は禁止。一時停止は有料で紹介クレジットに影響します。",
+    "publishedAt": "2026年11月28日",
+    "publishedAtISO": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-ja.webp",
+    "imageAlt": "屋根にStarlinkのアンテナを載せたバンが岩山の間の未舗装路を走る写真。表紙には「ポータブルプラン 100GBか無制限か？」とあります。",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "クイックアンサー",
+        "paragraphs": [
+          "ポータブルプラン（Roam）の100GBは日本国内で使うためのプランで、国外に持ち出すなら無制限が必要です。日本では陸上での走行中の利用が禁止されているため、車で使うときは停車して使います。紹介リンクから注文した新規のお客様は、キットを有効化して高速プランに60日連続で加入すると、日本では7,000円のボーナス（請求へのクレジット）を受け取れ、その期間に一時停止すると紹介が途切れます。"
+        ],
+        "links": [
+          {
+            "label": "ポータブルプランと7,000円のボーナス（日本）を確認する",
+            "href": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
+            "sponsored": true
+          }
+        ]
+      },
+      {
+        "heading": "ポータブル100GBと無制限：プランの違い",
+        "paragraphs": [
+          "2つのプランを分けるのは国境です。100GBは自国内で使うプランで、無制限は国外で使えるポータブルプラン唯一の選択肢です。160以上の国と地域に対応し、1回につき最大30日まで利用できます。",
+          "どちらも最大300Mbps以上をうたっていますが、速度は保証されていません。違いが出るのは100GBを使い切ったあとです。Starlinkによると通信は低速のまま続き、メール、メッセージ、通話はできる一方で、動画のストリーミング、大きなダウンロード、ビデオ通話は制限されます。同ページは、100GBが通常の使い方で約1週間分としています。月に1回、週末にキャンプや車中泊に行く程度なら100GBに収まりますが、Starlinkの目安では、1か月ずっと移動先で仕事をする人は上限を超えます。",
+          "無制限を国外や、アカウントの国・地域の外で使うには、使う前にStarlinkの旅行登録をする必要があります。国外で30日を過ぎたときの選択肢は3つあります。日本に戻る（カウントがリセットされます）、アカウントを新しい国に移す、グローバルのビジネスプランに切り替える、のいずれかです。ポータブル300GBは紹介プログラムの対象プランの一覧に載っていますが、日本のページで案内されているのは100GBと無制限です。"
+        ],
+        "comparisonTable": {
+          "caption": "Starlink日本のポータブルプランのページとヘルプセンター。2026年11月28日に確認。",
+          "headers": [
+            "違い",
+            "ポータブル100GB",
+            "ポータブル無制限"
+          ],
+          "rows": [
+            [
+              "日本での月額",
+              "日本のページで確認（11月末までキャンペーン中）",
+              "日本のページで確認（11月末までキャンペーン中）"
+            ],
+            [
+              "高速データ",
+              "月100GB（Starlinkによると通常の使い方で約1週間分）",
+              "無制限"
+            ],
+            [
+              "上限を超えたあと",
+              "低速で無制限（メール、メッセージ、通話）",
+              "上限なし"
+            ],
+            [
+              "日本国外",
+              "使えない",
+              "160以上の国と地域、連続30日まで、旅行登録が必要"
+            ],
+            [
+              "車での走行中",
+              "利用が認められている場所では時速160 kmまで（日本の陸上は禁止）",
+              "利用が認められている場所では時速160 kmまで（日本の陸上は禁止）"
+            ],
+            [
+              "水上",
+              "河川、湖、海岸から12海里まで",
+              "河川、湖、沿岸。外洋は別料金の海上モード"
+            ],
+            [
+              "一時停止",
+              "スタンバイモード（月額の手数料あり）",
+              "スタンバイモード（月額の手数料あり）"
+            ],
+            [
+              "紹介クレジット",
+              "対象（新規のお客様）",
+              "対象（新規のお客様）"
+            ]
+          ]
+        },
+        "image": {
+          "src": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+          "alt": "澄んだ川を進むカヌー。Starlink公式の写真",
+          "caption": "ポータブルプランは河川、湖、海岸をカバーします。写真：Starlink公式",
+          "objectFit": "contain",
+          "aspectRatio": 1.5429
+        }
+      },
+      {
+        "heading": "車でStarlink：走行中の利用でわかっていること",
+        "paragraphs": [
+          "車が動いている間にアンテナを使うには、ポータブルプランである必要があります。Starlinkは公正利用ポリシーにより、どのレジデンシャルプランでも走行中の利用を禁止しています。自宅用のアンテナは、プランを変えないと旅には持ち出せません。",
+          "ポータブルプランでは、利用が認められている場所で時速160 kmまでの走行中の利用ができます。ただし、多くの国では陸上での走行中の利用が禁止されており、認められているのは海上だけです。ヘルプセンターは日本、韓国、スペイン、メキシコ、マレーシア、インドネシア、アラブ首長国連邦、オマーンなどを挙げており、全リストは下のリンクにあります。つまり日本では、陸上で走行中に使うことはできません。日本の車中泊や旅行でこのプランを使う場合は、停車して使うことが前提になります。走行中の利用に対応するアンテナは、Starlinkの一覧ではMini、Standard 4、Standard 4 X、Performanceです。Starlinkは、自動で空に向きを合わせるモーター式のモデルを推奨しておらず、取り付けを誤ると保証が無効になることがあると案内しています。",
+          "Miniを車で使う場合、Starlinkのストアにはシガーソケット（12〜24 V）に差せる車載アダプターがあり、5 mのUSB-Cケーブルでアンテナにつなぎます。価格は各国のストアで確認してください。当サイトの推奨として、アンテナは確実に固定し、ダッシュボードやシートの上に置くだけにしないでください。",
+          "プランを一時停止している間は、Starlinkによると走行中にアンテナを使うことはできません。"
+        ],
+        "image": {
+          "src": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+          "alt": "開いたバンのそばでたき火を囲む二人と、手前の地面に置かれたStarlinkのアンテナ",
+          "caption": "キャンプ地の地面にアンテナを置き、バンは停車中。写真：Starlink公式",
+          "objectFit": "contain",
+          "aspectRatio": 2.1419
+        },
+        "links": [
+          {
+            "label": "Starlinkの一覧：走行中の利用が認められている国",
+            "href": "https://starlink.com/support/article/4497c64e-d214-803a-bd8d-1f0c957b894d"
+          }
+        ]
+      },
+      {
+        "heading": "スタンバイモードでの一時停止と紹介クレジット",
+        "paragraphs": [
+          "ポータブルプランを一時停止しても、アカウントは消えません。Starlinkはプランをスタンバイモードに切り替えます。月額の小さな手数料がかかり、緊急メッセージ用の低速通信と、電波の届かない場所でも簡単に再開できる状態だけが残ります。",
+          "一時停止と再開は、starlink.comのアカウントでサブスクリプションの管理から行います。旅行する月だけ通常のプラン料金を払い、ほかの月はスタンバイの手数料にする使い方ができます。",
+          "紹介で入った人にとって、一時停止は影響が大きくなります。紹介プログラムの規約では、紹介された人がキットを有効化し、高速プランに60日以上連続で加入していることが条件で、スタンバイモードは含まれません。規約によれば、それより前に一時停止や解約をすると連続した契約が途切れ、紹介は完了しません。当サイトの整理では、2か月続けて月額料金を支払ってから、7,000円のクレジットが請求に反映されます。このクレジットは、キットの価格からは引かれません。",
+          "紹介は新規のお客様が対象で、リンクからstarlink.comで注文した場合に限ります。店舗やマーケットプレイスで買ったアンテナや、移管されたアカウントは対象外です。注文の手順は[Starlink紹介リンクのページ](/ja/coupons/starlink)にまとめています。"
+        ],
+        "links": [
+          {
+            "label": "Starlink紹介リンクの使い方",
+            "href": "/ja/reviews/starlink-referral-ja"
+          }
+        ]
+      },
+      {
+        "heading": "旅行にはMiniとStandardのどちらか",
+        "paragraphs": [
+          "車で旅行するならMiniが現実的です。重さは1.10 kg、消費電力は25〜40 Wで、12〜48 Vまたは公式ケーブルを使ったUSB-C 100 Wで動きます。Standardは通常のコンセントで75〜100 Wを使うため、インバーターやかなり大きなポータブル電源が必要です。",
+          "キットの価格はポータブルプランのページには出ません。注文画面で、住所に合わせたアンテナと金額が表示されます。2つの比較は[Starlink MiniとStandardの比較ガイド](/ja/reviews/starlink-mini-or-standard-ja)にあります。",
+          "私たちが使ったMini Xは、車ではなく自宅のレジデンシャルプランで使いました。電波、アプリ、ルーターの様子は[Mini Xの自宅テスト](/ja/reviews/starlink-mini-x-home-test-ja)にまとめています。"
+        ],
+        "image": {
+          "src": "/images/reviews/starlink/starlink-mini-x-conteudo-caixa.webp",
+          "alt": "箱から出したStarlink Mini Xのアンテナと、並べた電源アダプターと電源ケーブル",
+          "caption": "自宅のレジデンシャルプランで使ったMini X：箱に入っていたアンテナ、電源、ケーブル。",
+          "objectFit": "contain",
+          "aspectRatio": 1.561
+        }
+      },
+      {
+        "heading": "ポータブルプランに申し込む前に",
+        "checklist": {
+          "title": "注文を確定する前に",
+          "items": [
+            "旅行は国境を越えるか。越えるなら無制限が必要で、100GBは日本国外では使えない。",
+            "移動先で、ビデオ通話やストリーミングを月に1週間以上使うか。使うなら100GBでは足りない。",
+            "日本では陸上での走行中の利用が禁止で、停車して使うことが前提だと理解している。",
+            "60日より前に一時停止や解約をすると紹介が途切れることを知っている。"
+          ]
+        }
+      },
+      {
+        "heading": "どのポータブルプランを選ぶか",
+        "paragraphs": [
+          "年に数回、日本国内を旅行する程度なら、100GBで足ります。国境を越える人や、移動先で毎日動画が必要な人は、無制限になります。",
+          "アンテナを1か所に据えるなら、ポータブルプランは割に合いません。選ぶのはレジデンシャルプランで、[レジデンシャル100、200 Mbps、Maxの比較ガイド](/ja/reviews/starlink-plans-100-200-max-ja)で説明しています。外洋ではどちらも単独では足りず、Starlinkのマリタイムプランか、無制限の海上モードが必要です。"
+        ],
+        "emphasis": "日本国内の旅行なら100GBで足ります。無制限が元を取れるのは、国境を越えるときか、毎日動画で仕事をするときだけです。"
+      },
+      {
+        "heading": "よくある質問",
+        "bullets": [
+          "車で使うにはStarlinkのどのプランですか？ ポータブルプランの100GBか無制限で、利用が認められている場所では時速160 kmまでの走行中の利用ができます。レジデンシャルプランでは使えません。ただし日本では、陸上での走行中の利用は禁止されています。",
+          "100GBを使い切るとどうなりますか？ 通信は低速のまま続き、メール、メッセージ、通話はできますが、動画や大きなダウンロードは制限されます。",
+          "ポータブル100GBは日本国外でも使えますか？ 使えません。アカウントを登録した国の中だけです。海外に行くには無制限が必要で、1回につき最大30日までです。",
+          "一時停止にはいくらかかりますか？ Starlinkはスタンバイモードに月額の小さな手数料を設定しています。緊急用の低速通信が残り、再開もしやすくなります。",
+          "ポータブルプランにクーポンはありますか？ ありません。あるのは紹介です。リンクから注文した新規のお客様は、高速プランに2か月続けて加入したあと、請求に7,000円のクレジットが入ります。"
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "日本国内を年に数回旅行する程度で、上限を超えたあとの低速通信を受け入れられる：100GBで足ります。",
+        "国境を越える予定がある、または移動先で毎日動画が必要：その場合は無制限です。"
+      ],
+      "skipIf": [
+        "アンテナを1か所に据える：合うのはレジデンシャルプランです。",
+        "外洋でインターネットが必要：ポータブルプランがカバーするのは河川、湖、沿岸で、外洋ではありません。"
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "affiliate": "starlink",
+    "editorialNote": "Bruno Luizが、Starlinkのポータブルプランのページ、ヘルプセンター、紹介プログラムの規約をもとに作成しました。車でのポータブルプランは試していません。当サイトは紹介プログラムに参加しており、報酬を受け取ることがあります。",
+    "relatedArticles": [
+      {
+        "slug": "starlink-mini-or-standard-ja"
+      },
+      {
+        "slug": "starlink-mini-x-home-test-ja"
+      },
+      {
+        "slug": "starlink-plans-100-200-max-ja"
+      },
+      {
+        "slug": "starlink-referral-ja"
+      },
+      {
+        "slug": "starlink-cancel-ja"
+      }
+    ],
+    "cta": {
+      "text": "注文は紹介リンクからstarlink.comで始まり、ポータブルプランと住所に合ったアンテナが表示されます。7,000円のクレジットは、高速プランに2か月続けて加入したあと、請求に入ります。",
+      "label": "ポータブルプランと7,000円のボーナス（日本）を確認する",
+      "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
+      "sponsored": true
+    }
+  },
+  {
+    "id": 1568,
+    "slug": "starlink-roam-plans-zh-hant",
+    "translationKey": "starlink-viagem-roam",
+    "locale": "zh-hant",
+    "title": "Starlink Roam 漫遊方案：100 GB 還是 Unlimited？車上使用、暫停與推薦抵扣",
+    "seoTitle": "Starlink Roam 漫遊方案：車上使用、暫停與推薦",
+    "type": "實用指南",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "編輯與分析",
+      "initials": "BL"
+    },
+    "authors": [
+      {
+        "name": "Bruno Luiz",
+        "slug": "bruno-luiz",
+        "role": "編輯與分析",
+        "initials": "BL"
+      }
+    ],
+    "description": "Roam 100 GB 只能在居住國使用，Unlimited 才能帶出國。本文整理車子行駛中能不能用、哪些國家禁止，以及暫停服務如何影響推薦抵扣，附馬來西亞與美國實例。",
+    "metaDescription": "Starlink Roam 漫遊方案：100 GB 限居住國，Unlimited 涵蓋 160 多個國家。行駛中最高 160 km/h，馬來西亞陸上禁止；暫停要付月費，也會影響推薦抵扣。",
+    "publishedAt": "2026年11月28日",
+    "publishedAtISO": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-zh-hant.webp",
+    "imageAlt": "車頂裝有 Starlink 天線的廂型車行駛在岩石與山脈間的泥土路上。封面寫著「Roam 漫遊方案：100GB 還是無限量？」。",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "快速回答",
+        "paragraphs": [
+          "Roam 漫遊方案的 100 GB 在馬來西亞每月 RM 235 起、在美國每月 US$ 55 起，適合只在居住國或同一個合併區域內移動的人；要帶出國，只有 Unlimited（馬來西亞 RM 455 起、美國 US$ 175 起）。馬來西亞禁止在陸地上行駛中使用。新客戶透過推薦連結下單，啟用套件並連續 60 天訂閱高速方案後，可獲得馬來西亞 RM 180、美國 US$ 100 的獎勵（馬來西亞請在訂購頁確認金額），期間暫停服務會中斷推薦。"
+        ],
+        "links": [
+          {
+            "label": "查看 Roam 漫遊方案與 RM 180 獎勵（馬來西亞）",
+            "href": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
+            "sponsored": true
+          }
+        ]
+      },
+      {
+        "heading": "Roam 100 GB 與 Unlimited：差在哪裡",
+        "paragraphs": [
+          "兩個方案的分界在於國界。100 GB 用在你註冊所在的國家；Unlimited 是唯一能在國外使用的 Roam 方案，涵蓋 160 多個國家與地區，每次最多連續 30 天。",
+          "兩者都標示最高 300 Mbps 以上，但不保證速度。差別在 100 GB 用完之後：Starlink 說明連線會繼續，只是變成低速，足夠收發電郵、訊息與通話，串流影片、大檔案下載和視訊通話會受限。官方頁面估計 100 GB 約等於一週的一般使用量。每個月只在郊外或路上待一個週末，100 GB 夠用；依 Starlink 的估算，整個月都在路上工作的人會超出流量。",
+          "在美國與加拿大（或歐洲）這類合併區域內，規則更寬鬆：100 GB 方案可以在整個合併區域使用，Unlimited 在區域內也沒有 30 天限制，不過長期待在別的國家時，Starlink 可能要求你把帳號轉到當地。馬來西亞不屬於任何合併區域，適用一般規則：100 GB 只能在馬來西亞境內使用，Unlimited 要在國外（或帳號所屬國家／區域之外）使用前先完成旅行登記，連續待滿 30 天後，可以回到原註冊國（天數歸零）、把帳號轉到新國家，或改用 Global Business 方案。美國頁面另有 300 GB 方案（US$ 80 起），馬來西亞頁面只賣 100 GB 與 Unlimited。"
+        ],
+        "comparisonTable": {
+          "caption": "Starlink 馬來西亞與美國的 Roam 方案頁及說明中心，2026 年 11 月 28 日讀取。",
+          "headers": [
+            "差異項目",
+            "Roam 100 GB",
+            "Roam Unlimited"
+          ],
+          "rows": [
+            [
+              "每月費用",
+              "馬來西亞 RM 235 起；美國 US$ 55 起（美國另有 300 GB：US$ 80 起）",
+              "馬來西亞 RM 455 起；美國 US$ 175 起"
+            ],
+            [
+              "高速流量",
+              "每月 100 GB（Starlink 估計約一週的一般使用量）",
+              "無限量"
+            ],
+            [
+              "用完流量後",
+              "無限量低速網路（電郵、訊息、通話）",
+              "沒有流量上限"
+            ],
+            [
+              "出國使用",
+              "不能；僅在美國與加拿大（或歐洲）合併區域內可跨國使用",
+              "160 多個國家與地區，每次最多連續 30 天，須先做旅行登記；合併區域內沒有 30 天限制"
+            ],
+            [
+              "車子行駛中",
+              "可以，最高 160 km/h，僅限當地許可的地方；馬來西亞陸上禁止",
+              "可以，最高 160 km/h，僅限當地許可的地方；馬來西亞陸上禁止"
+            ],
+            [
+              "水上",
+              "河流、湖泊與離岸最多 12 海里",
+              "河流、湖泊與沿岸；遠洋須另購海事模式"
+            ],
+            [
+              "暫停",
+              "待機模式，按月收小額月費",
+              "待機模式，按月收小額月費"
+            ],
+            [
+              "推薦抵扣",
+              "有，僅限新客戶",
+              "有，僅限新客戶"
+            ]
+          ]
+        },
+        "image": {
+          "src": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+          "alt": "空拍畫面：一個人坐在木製獨木舟上，漂在清澈的青綠色河水中，岸邊有棕櫚樹",
+          "caption": "Roam 漫遊方案涵蓋河流、湖泊與沿岸水域。Starlink 官方照片。",
+          "objectFit": "contain",
+          "aspectRatio": 1.5429
+        }
+      },
+      {
+        "heading": "Starlink 用在車上：行駛中使用的規定",
+        "paragraphs": [
+          "要在車子行駛時使用天線，方案必須是 Roam。依公平使用政策，Starlink 禁止任何住宅方案在行駛中使用，所以家用天線不換方案就不能帶上路。",
+          "Roam 方案允許行駛中使用，最高 160 km/h，但僅限當地許可的地方。說明中心指出，不少國家禁止在陸地上行駛中使用、只核准在海上使用，包括日本、南韓、西班牙、墨西哥、馬來西亞、印尼、阿聯酋與阿曼等，完整名單見下方連結；美國則列在至少一類行駛中使用的核准市場中。如果你人在馬來西亞，這條規定直接適用：不論哪一種 Roam 方案，都不能在陸地上行駛時使用，被禁止的是行駛中使用這件事。",
+          "Starlink 公布的行駛中使用設備包括 Mini、Standard 4、Standard 4 X，以及 Performance 系列。Starlink 不建議使用會自行轉向天空的電動馬達機型，也提醒安裝不當可能使保固失效。",
+          "Mini 在車上供電時，Starlink 商店有賣 Mini 專用的車用轉接器，接 12 至 24 V 的車上插座，以 5 m 的 USB-C 線連到天線；價格請到你所在國家的商店確認。我們的建議：天線一定要固定牢靠，不要隨手放在儀表板或座椅上。",
+          "服務在暫停（待機模式）期間，Starlink 表示天線不能在行駛中使用。"
+        ],
+        "image": {
+          "src": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+          "alt": "兩個人圍著營火坐在一輛敞開的廂型車旁，前景地上放著一支 Starlink 天線",
+          "caption": "天線架在營地的地面上，廂型車停著。Starlink 官方照片。",
+          "objectFit": "contain",
+          "aspectRatio": 2.1419
+        },
+        "links": [
+          {
+            "label": "Starlink 清單：哪裡可在行駛中使用",
+            "href": "https://starlink.com/support/article/4497c64e-d214-803a-bd8d-1f0c957b894d"
+          }
+        ]
+      },
+      {
+        "heading": "用待機模式暫停，以及推薦抵扣",
+        "paragraphs": [
+          "暫停 Roam 不會讓帳號歸零。Starlink 把方案換成待機模式，按月收取小額月費，只留下一條低速網路，用來傳送緊急訊息，以及在沒有覆蓋的地方方便重新啟用。",
+          "暫停與恢復都在 starlink.com 的帳號裡完成：訂閱，再點「管理」。你可以只在出遊的月份付完整方案的費用，其他月份只付待機模式的月費。",
+          "暫停會影響透過推薦加入的客戶。推薦計畫條款要求被推薦人啟用套件並連續訂閱高速方案至少 60 天，待機模式不算在內。依條款，在期滿前暫停或取消，就中斷了連續訂閱，推薦不會完成。我們的試算，依官網價格：馬來西亞連續兩個月 100 GB 的月費合計 RM 470 起，Unlimited 合計 RM 910 起；美國則是 US$ 110 起和 US$ 350 起。推薦抵扣在這之後才會入帳，馬來西亞是 RM 180、美國是 US$ 100（付款前請以訂購頁顯示的金額為準），入到帳單裡，不會折抵天線的價格。",
+          "推薦只適用新客戶，且必須在 starlink.com 透過連結下單。在商店或電商平台買的天線，以及轉讓的帳號，都不符合資格。下單步驟請看[Starlink 推薦連結說明頁](/zh-hant/coupons/starlink)。"
+        ],
+        "links": [
+          {
+            "label": "Starlink 推薦連結怎麼用",
+            "href": "/zh-hant/reviews/starlink-referral-zh-hant"
+          }
+        ]
+      },
+      {
+        "heading": "旅行用 Mini 還是 Standard",
+        "paragraphs": [
+          "開車旅行，合理的選擇是 Mini：重 1.10 kg，耗電 25 至 40 W，可接 12 至 48 V 電源，或用原廠線接 100 W 的 USB-C。Standard 耗電 75 至 100 W，要接一般插座，就得搭配逆變器或容量大得多的行動電源站。",
+          "天線套件的價格不在 Roam 方案頁，訂購時會依你的地址顯示天線與金額。兩款的完整比較請看[Starlink Mini 與 Standard 比較指南](/zh-hant/reviews/starlink-mini-or-standard-zh-hant)。",
+          "我們使用的 Mini X 一直放在家裡，搭配住宅方案，沒有帶上車。它在訊號、App 與路由器方面的表現，見[Mini X 居家測試](/zh-hant/reviews/starlink-mini-x-home-test-zh-hant)。"
+        ],
+        "image": {
+          "src": "/images/reviews/starlink/starlink-mini-x-conteudo-caixa.webp",
+          "alt": "拆出紙盒的 Starlink Mini X 天線，旁邊放著電源供應器與電源線",
+          "caption": "我們在家使用的 Mini X（住宅方案）：盒內的天線、電源供應器與電源線。",
+          "objectFit": "contain",
+          "aspectRatio": 1.561
+        }
+      },
+      {
+        "heading": "訂閱 Roam 前要確認的 4 件事",
+        "checklist": {
+          "title": "下單前的檢查清單",
+          "items": [
+            "這趟旅行要出國嗎？那就選 Unlimited；100 GB 不能在國外使用（美國與加拿大、歐洲的合併區域內除外）。",
+            "我會在路上連續一週以上、每月都看影片或視訊嗎？那樣 100 GB 不夠用。",
+            "我知道在 60 天期滿前暫停或取消，就會中斷推薦嗎？",
+            "我是在 starlink.com 透過推薦連結下單，而不是在商店或電商平台買的嗎？"
+          ]
+        }
+      },
+      {
+        "heading": "Roam 要選哪個方案",
+        "paragraphs": [
+          "如果一年只有幾次在居住國內旅行，Roam 100 GB 就夠，價格比 Unlimited 低得多。要出國，或每天路上都要視訊的人，選 Unlimited。",
+          "如果天線只會固定在同一個地址，Roam 就是白花錢：該選的是住宅方案，見[住宅 100、200 Mbps 或 Max 比較指南](/zh-hant/reviews/starlink-plans-100-200-max-zh-hant)。要在遠洋使用，兩個方案單獨都不夠，得用 Starlink 海事方案，或 Unlimited 的海事模式。"
+        ],
+        "emphasis": "多數在居住國內的旅行，100 GB 就夠。Unlimited 只在出國或每天視訊工作時才划算。"
+      },
+      {
+        "heading": "常見問題",
+        "bullets": [
+          "車上要用哪個 Starlink 方案？Roam 方案，不論 100 GB 或 Unlimited，行駛中最高可用 160 km/h，但僅限當地許可的地方；日本、南韓、西班牙、墨西哥、馬來西亞、印尼等國禁止在陸地上行駛中使用。住宅方案不允許。",
+          "100 GB 用完之後會怎樣？網路繼續，但降為低速，可收發電郵、訊息和通話，影片與大檔案下載會受限。",
+          "Roam 100 GB 能在國外用嗎？不能。它只在帳號所在國使用；在美國與加拿大或歐洲的合併區域內可跨國。要去其他國家須用 Unlimited，每次最多連續 30 天。",
+          "暫停 Roam 要多少錢？Starlink 對待機模式按月收一筆小額月費，保留一條緊急用的低速網路，方便之後重新啟用。",
+          "Roam 有優惠碼嗎？沒有優惠碼。有的是推薦：透過連結下單的新客戶，在連續兩個月訂閱高速方案後，帳單會獲得抵扣，馬來西亞是 RM 180，美國是 US$ 100，付款前請在訂購頁確認金額。"
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "你一年只有幾次在居住國內旅行，也能接受流量用完後變慢：100 GB 就夠。",
+        "你要出國，或每天在路上都要視訊：那就是 Unlimited。"
+      ],
+      "skipIf": [
+        "天線只會固定在一個地址：該選的是住宅方案。",
+        "你要在遠洋使用網路：Roam 涵蓋河流、湖泊與沿岸，不含大洋。"
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "affiliate": "starlink",
+    "editorialNote": "Bruno Luiz 依 Starlink Roam 方案頁、說明中心與推薦計畫條款整理。我們沒有在車上測試 Roam。本站參與 Starlink 推薦計畫，可能獲得獎勵。",
+    "relatedArticles": [
+      {
+        "slug": "starlink-mini-or-standard-zh-hant"
+      },
+      {
+        "slug": "starlink-mini-x-home-test-zh-hant"
+      },
+      {
+        "slug": "starlink-plans-100-200-max-zh-hant"
+      },
+      {
+        "slug": "starlink-referral-zh-hant"
+      },
+      {
+        "slug": "starlink-cancel-zh-hant"
+      }
+    ],
+    "cta": {
+      "text": "透過推薦連結進入 starlink.com，可看到 Roam 方案以及依你地址顯示的天線。連續兩個月訂閱高速方案後，帳單會獲得推薦抵扣（馬來西亞 RM 180、美國 US$ 100，付款前請在訂購頁確認）。",
+      "label": "查看 Roam 漫遊方案與 RM 180 獎勵（馬來西亞）",
+      "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
+      "sponsored": true
+    }
+  },
+  {
+    "id": 1569,
+    "slug": "starlink-roam-plans-zh-hans",
+    "translationKey": "starlink-viagem-roam",
+    "locale": "zh-hans",
+    "title": "Starlink Roam 漫游方案：100 GB 还是 Unlimited？车上使用、暂停与推荐抵扣",
+    "seoTitle": "Starlink Roam 漫游方案：车上使用、暂停与推荐",
+    "type": "实用指南",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "编辑与分析",
+      "initials": "BL"
+    },
+    "authors": [
+      {
+        "name": "Bruno Luiz",
+        "slug": "bruno-luiz",
+        "role": "编辑与分析",
+        "initials": "BL"
+      }
+    ],
+    "description": "Roam 100 GB 只能在居住国使用，Unlimited 才能带出国。本文梳理车辆行驶中能不能用、哪些国家禁止，以及暂停服务如何影响推荐抵扣，附马来西亚和美国实例。",
+    "metaDescription": "Starlink Roam 漫游方案：100 GB 限居住国，Unlimited 覆盖 160 多个国家。行驶中最高 160 km/h，马来西亚陆上禁止；暂停要付月费，也会影响推荐抵扣。",
+    "publishedAt": "2026年11月28日",
+    "publishedAtISO": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-zh-hans.webp",
+    "imageAlt": "车顶装有 Starlink 天线的厢式车行驶在岩石与山脉间的土路上。封面写着“Roam 漫游套餐：100GB 还是无限量？”。",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "快速回答",
+        "paragraphs": [
+          "Roam 漫游方案的 100 GB 在马来西亚每月 RM 235 起、在美国每月 US$ 55 起，适合只在居住国或同一个合并区域内出行的人；要带出国，只有 Unlimited（马来西亚 RM 455 起、美国 US$ 175 起）。马来西亚禁止在陆地上行驶中使用。新客户通过推荐链接下单，激活套件并连续 60 天订阅高速方案后，可获得马来西亚 RM 180、美国 US$ 100 的奖励（马来西亚请在订购页确认金额），期间暂停服务会中断推荐。"
+        ],
+        "links": [
+          {
+            "label": "查看 Roam 漫游方案和 RM 180 奖励（马来西亚）",
+            "href": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
+            "sponsored": true
+          }
+        ]
+      },
+      {
+        "heading": "Roam 100 GB 与 Unlimited：差在哪里",
+        "paragraphs": [
+          "两个方案的分界在于国界。100 GB 用在你注册所在的国家；Unlimited 是唯一能在国外使用的 Roam 方案，覆盖 160 多个国家和地区，每次最多连续 30 天。",
+          "两者都标示最高 300 Mbps 以上，但不保证速度。区别在 100 GB 用完之后：Starlink 说明连接会继续，只是变成低速，够收发邮件、消息和通话，流媒体视频、大文件下载和视频通话会受限。官方页面估计 100 GB 约等于一周的一般使用量。每个月只在郊外或路上待一个周末，100 GB 够用；按 Starlink 的估算，整个月都在路上工作的人会超出流量。",
+          "在美国与加拿大（或欧洲）这类合并区域内，规则更宽松：100 GB 方案可以在整个合并区域使用，Unlimited 在区域内也没有 30 天限制，不过长期待在别的国家时，Starlink 可能要求你把账号转到当地。马来西亚不属于任何合并区域，适用一般规则：100 GB 只能在马来西亚境内使用，Unlimited 要在国外（或账号所属国家／区域之外）使用前先完成旅行登记，连续待满 30 天后，可以回到原注册国（天数清零）、把账号转到新国家，或改用 Global Business 方案。美国页面另有 300 GB 方案（US$ 80 起），马来西亚页面只卖 100 GB 和 Unlimited。"
+        ],
+        "comparisonTable": {
+          "caption": "Starlink 马来西亚和美国的 Roam 方案页及帮助中心，2026 年 11 月 28 日读取。",
+          "headers": [
+            "差异项目",
+            "Roam 100 GB",
+            "Roam Unlimited"
+          ],
+          "rows": [
+            [
+              "每月费用",
+              "马来西亚 RM 235 起；美国 US$ 55 起（美国另有 300 GB：US$ 80 起）",
+              "马来西亚 RM 455 起；美国 US$ 175 起"
+            ],
+            [
+              "高速流量",
+              "每月 100 GB（Starlink 估计约一周的一般使用量）",
+              "无限量"
+            ],
+            [
+              "用完流量后",
+              "无限量低速网络（邮件、消息、通话）",
+              "没有流量上限"
+            ],
+            [
+              "出国使用",
+              "不能；仅在美国与加拿大（或欧洲）合并区域内可跨国使用",
+              "160 多个国家和地区，每次最多连续 30 天，须先做旅行登记；合并区域内没有 30 天限制"
+            ],
+            [
+              "车辆行驶中",
+              "可以，最高 160 km/h，仅限当地许可的地方；马来西亚陆上禁止",
+              "可以，最高 160 km/h，仅限当地许可的地方；马来西亚陆上禁止"
+            ],
+            [
+              "水上",
+              "河流、湖泊和离岸最多 12 海里",
+              "河流、湖泊和沿岸；远洋须另购海事模式"
+            ],
+            [
+              "暂停",
+              "待机模式，按月收小额月费",
+              "待机模式，按月收小额月费"
+            ],
+            [
+              "推荐抵扣",
+              "有，仅限新客户",
+              "有，仅限新客户"
+            ]
+          ]
+        },
+        "image": {
+          "src": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+          "alt": "航拍画面：一个人坐在木制独木舟上，漂在清澈的青绿色河水中，岸边有棕榈树",
+          "caption": "Roam 漫游方案覆盖河流、湖泊和沿岸水域。Starlink 官方照片。",
+          "objectFit": "contain",
+          "aspectRatio": 1.5429
+        }
+      },
+      {
+        "heading": "Starlink 用在车上：行驶中使用的规定",
+        "paragraphs": [
+          "要在车辆行驶时使用天线，方案必须是 Roam。按公平使用政策，Starlink 禁止任何住宅方案在行驶中使用，所以家用天线不换方案就不能带上路。",
+          "Roam 方案允许行驶中使用，最高 160 km/h，但仅限当地许可的地方。帮助中心指出，不少国家禁止在陆地上行驶中使用、只批准在海上使用，包括日本、韩国、西班牙、墨西哥、马来西亚、印尼、阿联酋和阿曼等，完整名单见下方链接；美国则列在至少一类行驶中使用的批准市场中。如果你人在马来西亚，这条规定直接适用：不论哪一种 Roam 方案，都不能在陆地上行驶时使用，被禁止的是行驶中使用这件事。",
+          "Starlink 公布的行驶中使用设备包括 Mini、Standard 4、Standard 4 X，以及 Performance 系列。Starlink 不建议使用会自行转向天空的电动马达机型，也提醒安装不当可能使保修失效。",
+          "Mini 在车上供电时，Starlink 商店有 Mini 专用的车载转接器，接 12 至 24 V 的车载插座，用 5 m 的 USB-C 线连到天线；价格请到你所在国家的商店确认。我们的建议：天线一定要固定牢靠，不要随手放在仪表台或座椅上。",
+          "服务在暂停（待机模式）期间，Starlink 表示天线不能在行驶中使用。"
+        ],
+        "image": {
+          "src": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+          "alt": "两个人围着篝火坐在一辆敞开的厢式车旁，前景地上放着一台 Starlink 天线",
+          "caption": "天线架在营地的地面上，厢式车停着。Starlink 官方照片。",
+          "objectFit": "contain",
+          "aspectRatio": 2.1419
+        },
+        "links": [
+          {
+            "label": "Starlink 清单：哪里可在行驶中使用",
+            "href": "https://starlink.com/support/article/4497c64e-d214-803a-bd8d-1f0c957b894d"
+          }
+        ]
+      },
+      {
+        "heading": "用待机模式暂停，以及推荐抵扣",
+        "paragraphs": [
+          "暂停 Roam 不会让账号清零。Starlink 把方案换成待机模式，按月收取小额月费，只留下一条低速网络，用来发送紧急消息，以及在没有覆盖的地方方便重新启用。",
+          "暂停和恢复都在 starlink.com 的账号里完成：订阅，再点“管理”。你可以只在出行的月份付完整方案的费用，其他月份只付待机模式的月费。",
+          "暂停会影响通过推荐加入的客户。推荐计划条款要求被推荐人激活套件并连续订阅高速方案至少 60 天，待机模式不算在内。按条款，在期满前暂停或取消，就中断了连续订阅，推荐不会完成。我们的试算，依官网价格：马来西亚连续两个月 100 GB 的月费合计 RM 470 起，Unlimited 合计 RM 910 起；美国则是 US$ 110 起和 US$ 350 起。推荐抵扣在这之后才会入账，马来西亚是 RM 180、美国是 US$ 100（付款前请以订购页显示的金额为准），入到账单里，不会抵减天线的价格。",
+          "推荐只适用新客户，且必须在 starlink.com 通过链接下单。在商店或电商平台买的天线，以及转让的账号，都不符合资格。下单步骤请看[Starlink 推荐链接说明页](/zh-hans/coupons/starlink)。"
+        ],
+        "links": [
+          {
+            "label": "Starlink 推荐链接怎么用",
+            "href": "/zh-hans/reviews/starlink-referral-zh-hans"
+          }
+        ]
+      },
+      {
+        "heading": "旅行用 Mini 还是 Standard",
+        "paragraphs": [
+          "开车旅行，合理的选择是 Mini：重 1.10 kg，功耗 25 至 40 W，可接 12 至 48 V 电源，或用原厂线接 100 W 的 USB-C。Standard 功耗 75 至 100 W，要接普通插座，就得搭配逆变器或容量大得多的便携储能电源。",
+          "天线套件的价格不在 Roam 方案页，下单时会按你的地址显示天线和金额。两款的完整对比请看[Starlink Mini 与 Standard 对比指南](/zh-hans/reviews/starlink-mini-or-standard-zh-hans)。",
+          "我们使用的 Mini X 一直放在家里，搭配住宅方案，没有带上车。它在信号、App 和路由器方面的表现，见[Mini X 居家测试](/zh-hans/reviews/starlink-mini-x-home-test-zh-hans)。"
+        ],
+        "image": {
+          "src": "/images/reviews/starlink/starlink-mini-x-conteudo-caixa.webp",
+          "alt": "拆出纸盒的 Starlink Mini X 天线，旁边放着电源适配器和电源线",
+          "caption": "我们在家使用的 Mini X（住宅方案）：盒内的天线、电源适配器和电源线。",
+          "objectFit": "contain",
+          "aspectRatio": 1.561
+        }
+      },
+      {
+        "heading": "订阅 Roam 前要确认的 4 件事",
+        "checklist": {
+          "title": "下单前的检查清单",
+          "items": [
+            "这趟旅行要出国吗？那就选 Unlimited；100 GB 不能在国外使用（美国与加拿大、欧洲的合并区域内除外）。",
+            "我会在路上连续一周以上、每月都看视频或视频通话吗？那样 100 GB 不够用。",
+            "我知道在 60 天期满前暂停或取消，就会中断推荐吗？",
+            "我是在 starlink.com 通过推荐链接下单，而不是在商店或电商平台买的吗？"
+          ]
+        }
+      },
+      {
+        "heading": "Roam 要选哪个方案",
+        "paragraphs": [
+          "如果一年只有几次在居住国内旅行，Roam 100 GB 就够，价格也比 Unlimited 低得多。要出国，或每天路上都要视频通话的人，选 Unlimited。",
+          "如果天线只会固定在同一个地址，Roam 就是白花钱：该选的是住宅方案，见[住宅 100、200 Mbps 或 Max 对比指南](/zh-hans/reviews/starlink-plans-100-200-max-zh-hans)。要在远洋使用，两个方案单独都不够，得用 Starlink 海事方案，或 Unlimited 的海事模式。"
+        ],
+        "emphasis": "多数在居住国内的旅行，100 GB 就够。Unlimited 只在出国或每天视频工作时才划算。"
+      },
+      {
+        "heading": "常见问题",
+        "bullets": [
+          "车上要用哪个 Starlink 方案？Roam 方案，不论 100 GB 还是 Unlimited，行驶中最高可用 160 km/h，但仅限当地许可的地方；日本、韩国、西班牙、墨西哥、马来西亚、印尼等国禁止在陆地上行驶中使用。住宅方案不允许。",
+          "100 GB 用完之后会怎样？网络继续，但降为低速，可收发邮件、消息和通话，视频和大文件下载会受限。",
+          "Roam 100 GB 能在国外用吗？不能。它只在账号所在国使用；在美国与加拿大或欧洲的合并区域内可跨国。要去其他国家须用 Unlimited，每次最多连续 30 天。",
+          "暂停 Roam 要多少钱？Starlink 对待机模式按月收一笔小额月费，保留一条紧急用的低速网络，方便之后重新启用。",
+          "Roam 有优惠码吗？没有优惠码。有的是推荐：通过链接下单的新客户，在连续两个月订阅高速方案后，账单会获得抵扣，马来西亚是 RM 180，美国是 US$ 100，付款前请在订购页确认金额。"
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "你一年只有几次在居住国内旅行，也能接受流量用完后变慢：100 GB 就够。",
+        "你要出国，或每天在路上都要视频通话：那就是 Unlimited。"
+      ],
+      "skipIf": [
+        "天线只会固定在一个地址：该选的是住宅方案。",
+        "你要在远洋使用网络：Roam 覆盖河流、湖泊和沿岸，不含大洋。"
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "affiliate": "starlink",
+    "editorialNote": "Bruno Luiz 依据 Starlink Roam 方案页、帮助中心和推荐计划条款整理。我们没有在车上测试 Roam。本站参与 Starlink 推荐计划，可能获得奖励。",
+    "relatedArticles": [
+      {
+        "slug": "starlink-mini-or-standard-zh-hans"
+      },
+      {
+        "slug": "starlink-mini-x-home-test-zh-hans"
+      },
+      {
+        "slug": "starlink-plans-100-200-max-zh-hans"
+      },
+      {
+        "slug": "starlink-referral-zh-hans"
+      },
+      {
+        "slug": "starlink-cancel-zh-hans"
+      }
+    ],
+    "cta": {
+      "text": "通过推荐链接进入 starlink.com，可以看到 Roam 方案以及按你地址显示的天线。连续两个月订阅高速方案后，账单会获得推荐抵扣（马来西亚 RM 180、美国 US$ 100，付款前请在订购页确认）。",
+      "label": "查看 Roam 漫游方案和 RM 180 奖励（马来西亚）",
+      "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
+      "sponsored": true
+    }
+  },
+  {
+    "id": 1570,
+    "slug": "starlink-roam-plans-ar",
+    "translationKey": "starlink-viagem-roam",
+    "locale": "ar",
+    "title": "Starlink التجوال (Roam): 100 غيغابايت أم غير محدود؟ الاستخدام في السيارة والإيقاف المؤقت ورصيد الإحالة",
+    "seoTitle": "Starlink التجوال (Roam): السيارة والإيقاف والإحالة",
+    "type": "دليل عملي",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "تحرير وتحليل",
+      "initials": "BL"
+    },
+    "authors": [
+      {
+        "name": "Bruno Luiz",
+        "slug": "bruno-luiz",
+        "role": "تحرير وتحليل",
+        "initials": "BL"
+      }
+    ],
+    "description": "باقة 100 غيغابايت تعمل داخل بلدك فقط، أما غير المحدود فيخرج بالطبق من البلاد. نبيّن ما تسمح به Starlink أثناء حركة السيارة، وأثر الإيقاف المؤقت على رصيد الإحالة.",
+    "metaDescription": "Starlink التجوال (Roam): 100 غيغابايت داخل بلد التسجيل وغير المحدود في أكثر من 160 بلدًا. الاستخدام أثناء الحركة حتى 160 كم/س، ويُمنع في الأردن.",
+    "publishedAt": "28 نوفمبر 2026",
+    "publishedAtISO": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "draft": false,
+    "isNew": true,
+    "hideFromPortugueseListings": true,
+    "image": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-ar.webp",
+    "imageAlt": "شاحنة صغيرة على سطحها هوائي Starlink تسير على طريق ترابي بين الصخور والجبال. يسأل الغلاف: «خطة التجوال: 100 غيغابايت أم غير محدود؟».",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "الإجابة السريعة",
+        "paragraphs": [
+          "باقة التجوال (Roam) بسعة 100 غيغابايت تبدأ في قطر من 190 QAR شهريًا وتناسب من يتنقل داخل بلده، أما الخروج بالطبق من البلاد فيتطلب باقة «غير محدود» التي تبدأ من 370 QAR. تظهر قطر ضمن الأسواق المعتمدة لفئة واحدة على الأقل من الاستخدام أثناء الحركة، فتأكد من السماح به على اليابسة في بلدك. العميل الجديد الذي يطلب عبر الرابط يحصل على مكافأة 160 QAR في قطر (أكّد المبلغ في طلبك) بعد تفعيل الطقم والبقاء 60 يومًا متتاليًا في باقة عالية السرعة، والإيقاف المؤقت خلال هذه المدة يقطع الإحالة."
+        ],
+        "links": [
+          {
+            "label": "اطّلع على باقات التجوال ومكافأة 160 QAR (قطر)",
+            "href": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
+            "sponsored": true
+          }
+        ]
+      },
+      {
+        "heading": "التجوال 100 غيغابايت أم غير محدود: ما الفرق بين الباقتين",
+        "paragraphs": [
+          "الحدود هي التي تفصل بين الباقتين. باقة 100 غيغابايت للتنقل داخل بلد تسجيل حسابك، أما «غير محدود» فهي باقة التجوال الوحيدة التي تعمل خارجه، في أكثر من 160 بلدًا وإقليمًا، لمدة تصل إلى 30 يومًا في المرة الواحدة.",
+          "تعلن الباقتان سرعات حتى 300 ميغابت في الثانية أو أكثر دون ضمان للسرعة. والفرق يظهر بعد انتهاء الـ 100 غيغابايت: تذكر Starlink أن الاتصال يستمر بسرعة منخفضة تكفي للبريد والرسائل والمكالمات، بينما يتقيّد بث الفيديو والتنزيلات الكبيرة ومكالمات الفيديو. وتقدّر صفحتها أن الـ 100 غيغابايت تكفي نحو أسبوع من الاستخدام المعتاد. من يقضي عطلة نهاية أسبوع في الشهر في البر أو على الطريق تكفيه 100 غيغابايت، أما من يعمل من الطريق الشهر كله فسيتجاوزها بحسب تقدير Starlink.",
+          "في قطر لا توجد منطقة مجمّعة تشمل بلدانًا أخرى، لذا تنطبق القاعدة العامة: باقة 100 غيغابايت داخل قطر فقط. وللعمل بـ «غير محدود» خارجها تطلب Starlink إجراء تسجيل السفر قبل استخدام Starlink خارج بلد الحساب أو منطقته. وبعد 30 يومًا في الخارج هناك ثلاثة خيارات: العودة إلى قطر فتبدأ العدّة من جديد، أو نقل الحساب إلى البلد الجديد، أو التحويل إلى باقة أعمال عالمية. وفي سلطنة عُمان لا تبيع صفحة Roam الرسمية الباقة (تحوّلك إلى صفحة المنازل)، ويذكر مركز المساعدة أن عُمان والإمارات فيهما نسخة 50 غيغابايت فقط من التجوال."
+        ],
+        "comparisonTable": {
+          "caption": "صفحة التجوال لـ Starlink في قطر ومركز المساعدة، قُرئا في 28 نوفمبر 2026.",
+          "headers": [
+            "ما الذي يتغير",
+            "التجوال 100 غيغابايت",
+            "التجوال غير محدود"
+          ],
+          "rows": [
+            [
+              "الاشتراك الشهري في قطر",
+              "من 190 QAR",
+              "من 370 QAR"
+            ],
+            [
+              "البيانات بسرعة عالية",
+              "100 غيغابايت شهريًا (نحو أسبوع من الاستخدام المعتاد بحسب Starlink)",
+              "غير محدودة"
+            ],
+            [
+              "بعد انتهاء الباقة",
+              "إنترنت غير محدود بسرعة منخفضة (بريد ورسائل ومكالمات)",
+              "لا توجد حصة"
+            ],
+            [
+              "خارج قطر",
+              "لا يعمل",
+              "أكثر من 160 بلدًا، حتى 30 يومًا متتاليًا مع تسجيل السفر"
+            ],
+            [
+              "في السيارة أثناء الحركة",
+              "نعم، حتى 160 كم/س حيث يُسمح؛ ممنوع على اليابسة في دول عدة منها الإمارات وعُمان",
+              "نعم، حتى 160 كم/س حيث يُسمح؛ ممنوع على اليابسة في دول عدة منها الإمارات وعُمان"
+            ],
+            [
+              "على الماء",
+              "الأنهار والبحيرات وحتى 12 ميلًا بحريًا من الساحل",
+              "الأنهار والبحيرات والساحل؛ وفي أعالي البحار بالوضع البحري المدفوع على حدة"
+            ],
+            [
+              "الإيقاف المؤقت",
+              "وضع الاستعداد برسم شهري صغير",
+              "وضع الاستعداد برسم شهري صغير"
+            ],
+            [
+              "رصيد الإحالة",
+              "نعم، للعميل الجديد",
+              "نعم، للعميل الجديد"
+            ]
+          ]
+        },
+        "image": {
+          "src": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+          "alt": "لقطة من الأعلى لشخص في قارب خشبي صغير على مياه نهر صافية بلون الفيروز، وبجانبه سعف نخيل",
+          "caption": "باقات التجوال تغطي الأنهار والبحيرات والمياه الساحلية. صورة رسمية من Starlink.",
+          "objectFit": "contain",
+          "aspectRatio": 1.5429
+        }
+      },
+      {
+        "heading": "Starlink في السيارة: ما تسمح به Starlink أثناء الحركة",
+        "paragraphs": [
+          "لاستخدام الطبق والسيارة تتحرك يجب أن تكون الباقة من باقات التجوال. فـ Starlink تمنع الاستخدام أثناء الحركة في أي باقة منزلية بموجب سياسة الاستخدام العادل، ولذلك لا يصلح طبق المنزل للطريق دون تغيير الباقة.",
+          "تسمح باقات التجوال بالاستخدام أثناء الحركة حتى 160 كم/س في الأماكن المسموح بها. وتمنعه دول كثيرة على اليابسة ولا تسمح به إلا في البحر، وقد ذكر مركز المساعدة اليابان وكوريا الجنوبية وإسبانيا والمكسيك وماليزيا وإندونيسيا والإمارات وعُمان والأردن وغيرها، والقائمة الكاملة في الرابط أدناه. فالاستخدام على اليابسة أثناء حركة السيارة ممنوع في عُمان والإمارات، وقطر تظهر ضمن الأسواق المعتمدة لفئة واحدة على الأقل من الاستخدام أثناء الحركة؛ لذا تأكد من السماح به على اليابسة في بلدك قبل التشغيل.",
+          "الأجهزة المدرجة لدى Starlink للاستخدام أثناء الحركة هي Mini وStandard 4 وStandard 4 X، إضافة إلى طُرز Performance. وتنصح Starlink بعدم استخدام الطُرز ذات المحرك التي تدير نفسها نحو السماء، وتنبّه إلى أن التركيب الخاطئ قد يُبطل الضمان.",
+          "لتشغيل Mini في السيارة يبيع متجر Starlink محوّلًا للسيارات خاصًا بها، يُوصل بمقبس 12 إلى 24 فولت ويصل إلى الطبق بكابل USB-C طوله 5 أمتار؛ تحقق من سعره في متجر بلدك. نصيحتنا: ثبّت الطبق جيدًا ولا تتركه حرًا على لوحة القيادة أو المقعد.",
+          "وأثناء إيقاف الخدمة مؤقتًا في وضع الاستعداد، تذكر Starlink أنه لا يجوز استخدام الطبق أثناء الحركة."
+        ],
+        "image": {
+          "src": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+          "alt": "شخصان يجلسان حول نار المخيم بجانب شاحنة صغيرة مفتوحة، وفي المقدمة هوائي Starlink موضوع على الأرض",
+          "caption": "الطبق مركّب على أرض المخيم والشاحنة واقفة. صورة رسمية من Starlink.",
+          "objectFit": "contain",
+          "aspectRatio": 2.1419
+        },
+        "links": [
+          {
+            "label": "قائمة Starlink: أين يُسمح بالاستخدام أثناء الحركة",
+            "href": "https://starlink.com/support/article/4497c64e-d214-803a-bd8d-1f0c957b894d"
+          }
+        ]
+      },
+      {
+        "heading": "الإيقاف المؤقت بوضع الاستعداد ورصيد الإحالة",
+        "paragraphs": [
+          "إيقاف التجوال مؤقتًا لا يُصفّر حسابك. تستبدل Starlink الباقة بوضع الاستعداد، وله رسم شهري صغير، ويبقي إنترنت بطيئًا فقط لإرسال رسائل الطوارئ ولإعادة التفعيل بسهولة في المناطق غير المغطاة.",
+          "يتم الإيقاف والاستئناف من الحساب على starlink.com، في «الاشتراكات» ثم «إدارة». ويمكنك دفع الباقة كاملة في أشهر السفر فقط، ودفع رسم وضع الاستعداد في الأشهر الأخرى.",
+          "الإيقاف يؤثر على من دخل عبر الإحالة. فشروط برنامج الإحالة تتطلب أن يفعّل العميل المُحال الطقم ويبقى مشتركًا في باقة عالية السرعة 60 يومًا متتالية على الأقل، ووضع الاستعداد لا يُحتسب. ووفق الشروط، من يوقف الخدمة أو يلغيها قبل ذلك يقطع الاشتراك المتواصل فلا تكتمل الإحالة. حسابنا الخاص بحسب أسعار الصفحة في قطر: شهران متتاليان على باقة 100 غيغابايت يعنيان اشتراكًا يبدأ من 380 QAR، وعلى «غير محدود» يبدأ من 740 QAR. ثم يُضاف رصيد الإحالة، وقيمته 160 QAR في قطر (أكّد المبلغ في طلبك قبل الدفع)، إلى الفاتورة، ولا يخصم من سعر الطقم.",
+          "الإحالة للعميل الجديد فقط، على أن يتم الطلب في starlink.com عبر الرابط. أما الطبق المشترى من متجر أو سوق إلكتروني، والحساب المنقول، فلا يؤهلان. خطوات الطلب في [صفحة رابط إحالة Starlink](/ar/coupons/starlink)."
+        ],
+        "links": [
+          {
+            "label": "كيف تستخدم إحالة Starlink",
+            "href": "/ar/reviews/starlink-referral-ar"
+          }
+        ]
+      },
+      {
+        "heading": "Mini أم Standard للسفر",
+        "paragraphs": [
+          "للسفر بالسيارة، Mini هو الطبق المنطقي: وزنه 1.10 كجم، واستهلاكه من 25 إلى 40 واط، ويعمل بجهد 12 إلى 48 فولت أو عبر USB-C بقدرة 100 واط مع الكابل الرسمي. أما Standard فيستهلك من 75 إلى 100 واط من مقبس عادي، وهذا يتطلب محوّلًا أو محطة طاقة أكبر بكثير.",
+          "سعر الطقم لا يظهر في صفحة التجوال؛ تعرض شاشة الطلب الطبق وسعره لعنوانك. المقارنة الكاملة بين الطبقين في [دليل Starlink Mini أم Standard](/ar/reviews/starlink-mini-or-standard-ar).",
+          "طبق Mini X الذي نستخدمه بقي في المنزل على باقة المنازل ولم يخرج إلى السيارة. وما أظهره من إشارة وتطبيق وراوتر في [تجربة Mini X في المنزل](/ar/reviews/starlink-mini-x-home-test-ar)."
+        ],
+        "image": {
+          "src": "/images/reviews/starlink/starlink-mini-x-conteudo-caixa.webp",
+          "alt": "طبق Starlink Mini X خارج العلبة، وبجانبه مزوّد الطاقة وكابل الكهرباء",
+          "caption": "طبق Mini X الذي نستخدمه في المنزل على باقة المنازل: الطبق ومزوّد الطاقة والكابل من العلبة.",
+          "objectFit": "contain",
+          "aspectRatio": 1.561
+        }
+      },
+      {
+        "heading": "قبل الاشتراك في التجوال: 4 نقاط",
+        "checklist": {
+          "title": "قبل إتمام الطلب",
+          "items": [
+            "هل ستعبر رحلتي الحدود؟ إذن «غير محدود»؛ فباقة 100 غيغابايت لا تعمل خارج البلد.",
+            "هل سأشاهد فيديو أو أجري مكالمات فيديو على الطريق أكثر من أسبوع في الشهر؟ إذن 100 غيغابايت لا تكفي.",
+            "هل أعلم أن الإيقاف أو الإلغاء قبل 60 يومًا يقطع الإحالة؟",
+            "هل فتحت الطلب في starlink.com عبر رابط الإحالة، لا في متجر أو سوق إلكتروني؟"
+          ]
+        }
+      },
+      {
+        "heading": "أي باقة تجوال تختار",
+        "paragraphs": [
+          "للتنقل داخل بلدك بضع مرات في السنة تكفي باقة التجوال 100 غيغابايت وسعرها أقل بكثير من «غير محدود». ومن سيعبر الحدود أو يحتاج الفيديو يوميًا على الطريق فعليه بـ «غير محدود».",
+          "وإذا كان الطبق سيبقى في عنوان واحد فالتجوال مال ضائع: الطريق هو باقة منزلية، وهي مشروحة في دليل [الباقات المنزلية 100 أو 200 ميغابت أو Max](/ar/reviews/starlink-plans-100-200-max-ar). وفي أعالي البحار لا تكفي أي من الباقتين وحدها؛ المطلوب Starlink البحرية أو الوضع البحري في «غير محدود»."
+        ],
+        "emphasis": "لمعظم الرحلات داخل البلد تكفي 100 غيغابايت. ولا يستحق «غير محدود» ثمنه إلا عند عبور الحدود أو العمل اليومي بالفيديو."
+      },
+      {
+        "heading": "الأسئلة الشائعة",
+        "bullets": [
+          "أي باقة Starlink أستخدم في السيارة؟ باقة تجوال، 100 غيغابايت أو غير محدود، مع استخدام أثناء الحركة حتى 160 كم/س حيث يُسمح؛ ويُمنع على اليابسة في دول عدة منها اليابان وكوريا الجنوبية وإسبانيا والمكسيك وماليزيا وإندونيسيا والإمارات وعُمان. والباقات المنزلية لا تسمح به.",
+          "ماذا يحدث بعد انتهاء الـ 100 غيغابايت؟ يستمر الإنترنت بسرعة منخفضة تكفي للبريد والرسائل والمكالمات، لكنها تقيّد الفيديو والتنزيلات الكبيرة.",
+          "هل يعمل التجوال 100 غيغابايت خارج بلد التسجيل؟ لا. فهو يعمل في بلد الحساب فقط؛ وللسفر إلى الخارج يلزم «غير محدود»، لمدة تصل إلى 30 يومًا في المرة.",
+          "كم تبلغ تكلفة الإيقاف المؤقت للتجوال؟ تفرض Starlink رسمًا شهريًا صغيرًا على وضع الاستعداد، يُبقي إنترنت بطيئًا للطوارئ ويسهّل إعادة التفعيل.",
+          "هل يوجد رمز خصم للتجوال؟ لا يوجد رمز خصم. المتاح هو الإحالة: العميل الجديد الذي يطلب عبر الرابط يحصل على رصيد 160 QAR في قطر على فاتورته بعد شهرين متتاليين في باقة عالية السرعة (أكّد المبلغ في طلبك قبل الدفع)."
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "تتنقل داخل بلدك بضع مرات في السنة وتقبل إنترنتًا بطيئًا بعد انتهاء الحصة: تكفيك 100 غيغابايت.",
+        "ستعبر الحدود أو تحتاج الفيديو يوميًا على الطريق: عندها «غير محدود»."
+      ],
+      "skipIf": [
+        "سيبقى الطبق في عنوان واحد: الباقة المناسبة هي المنزلية.",
+        "تحتاج إنترنت في أعالي البحار: التجوال يغطي الأنهار والبحيرات والساحل، لا المحيط."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "affiliate": "starlink",
+    "editorialNote": "أعدّه Bruno Luiz من صفحة التجوال لدى Starlink ومركز المساعدة وشروط الإحالة. لم نجرّب التجوال في السيارة. نشارك في برنامج إحالة Starlink وقد نحصل على مكافأة.",
+    "relatedArticles": [
+      {
+        "slug": "starlink-mini-or-standard-ar"
+      },
+      {
+        "slug": "starlink-mini-x-home-test-ar"
+      },
+      {
+        "slug": "starlink-plans-100-200-max-ar"
+      },
+      {
+        "slug": "starlink-referral-ar"
+      },
+      {
+        "slug": "starlink-cancel-ar"
+      }
+    ],
+    "cta": {
+      "text": "يُفتح الطلب في starlink.com عبر رابط الإحالة، مع باقات التجوال والطبق المناسب لعنوانك. يُضاف رصيد الإحالة (160 QAR في قطر، وأكّد المبلغ قبل الدفع) إلى الفاتورة بعد شهرين متتاليين في باقة عالية السرعة.",
+      "label": "اطّلع على باقات التجوال ومكافأة 160 QAR (قطر)",
+      "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
+      "sponsored": true
+    }
+  }
+];
+
+export const reviewsData: unknown[] = ([] as unknown[]).concat(reviewsChunk0, reviewsChunk1, reviewsChunk2, reviewsChunk3);

@@ -1,0 +1,236 @@
+{
+  "id": 1561,
+  "slug": "starlink-roam-plans-how-it-works",
+  "translationKey": "starlink-viagem-roam",
+  "locale": "en",
+  "title": "Starlink Roam: 100GB or Unlimited, Car Use, Pausing and the Referral Credit",
+  "seoTitle": "Starlink Roam: plans, car use and pausing",
+  "type": "Practical Guide",
+  "category": "guias-praticos-utilidade",
+  "reviewKind": "guia",
+  "author": {
+    "name": "Bruno Luiz",
+    "slug": "bruno-luiz",
+    "role": "Edição e análise",
+    "initials": "BL"
+  },
+  "authors": [
+    {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "Edição e análise",
+      "initials": "BL"
+    }
+  ],
+  "description": "The 100GB plan works in your home country or region, and Unlimited takes the dish further. See what Starlink allows in a moving car and how pausing affects the referral credit.",
+  "metaDescription": "Starlink Roam: the 100GB works in your home region, Unlimited in 160+ countries. In-motion use up to 160 km/h where allowed, and a paid standby mode.",
+  "publishedAt": "November 28, 2026",
+  "publishedAtISO": "2026-11-28",
+  "updatedAt": "2026-11-28",
+  "draft": false,
+  "isNew": true,
+  "hideFromPortugueseListings": true,
+  "image": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-en.webp",
+  "imageAlt": "A van with a Starlink dish on the roof driving a dirt road between rocks and mountains. The cover asks “Roam: 100GB or Unlimited?”.",
+  "imageFit": "contain",
+  "imageAspect": "landscape",
+  "contentSections": [
+    {
+      "heading": "Quick answer",
+      "paragraphs": [
+        "Starlink Roam 100GB, from $55 a month in the US, suits trips inside your home country or region; to go beyond it, only Unlimited works, from $175. A new customer who orders through the link gets a $100 bonus in the US (£40 in the UK) after activating the kit and staying 60 days in a row on a high-speed plan, and pausing in that period interrupts the referral."
+      ],
+      "links": [
+        {
+          "label": "See Roam plans and the $100 bonus (US)",
+          "href": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
+          "sponsored": true
+        }
+      ]
+    },
+    {
+      "heading": "Roam 100GB or Unlimited: what changes between the plans",
+      "paragraphs": [
+        "Your home region decides between the two plans. The 100GB is for use in your registered home country or its pooled region (US and Canada, or Europe); Unlimited is the only Roam plan that works beyond it, in more than 160 countries and territories, up to 30 days at a time.",
+        "Both advertise up to 300 Mbps or more, with no speed guarantee. The difference is what happens after the 100GB: Starlink says the connection continues at low speed, enough for email, messages and calls, while streaming, large downloads and video calls are limited. The page itself estimates that 100GB lasts about a week of typical use. A weekend a month at the cabin or on the road fits in the 100GB; by Starlink’s own math, anyone working from the road all month goes over.",
+        "Inside the pooled region, Unlimited has no 30-day limit, although Starlink may ask you to transfer the account if long-term use happens in another country. Outside the region, Unlimited needs you to complete the travel registration before using Starlink outside your account’s country or region, and after 30 days away there are three ways out: return to your home country or region (the count resets), transfer the account to the new country or switch to a global business plan. The US page also sells a Roam 300GB, from $80 a month, which sits between the two for anyone who goes past 100GB without leaving the region; the UK page sells only the 100GB and Unlimited."
+      ],
+      "comparisonTable": {
+        "caption": "Starlink Roam pages for the US and the UK and the help center, read on November 28, 2026.",
+        "headers": [
+          "What changes",
+          "Roam 100GB",
+          "Roam Unlimited"
+        ],
+        "rows": [
+          [
+            "Monthly price",
+            "From $55 in the US (a 300GB plan from $80 also exists there); from £55 in the UK",
+            "From $175 in the US; from £100 in the UK"
+          ],
+          [
+            "High-speed data",
+            "100GB a month (about a week of typical use, according to Starlink)",
+            "Unlimited"
+          ],
+          [
+            "After the allowance",
+            "Unlimited data at low speed (email, messages and calls)",
+            "No allowance"
+          ],
+          [
+            "Outside your country",
+            "Only in your registered home country or its pooled region (US and Canada, or Europe)",
+            "More than 160 countries, up to 30 days at a time outside the pooled region, with a travel registration"
+          ],
+          [
+            "In a moving car",
+            "Yes, up to 100 mph (160 km/h), where permitted",
+            "Yes, up to 100 mph (160 km/h), where permitted"
+          ],
+          [
+            "On the water",
+            "Rivers, lakes and up to 12 nautical miles from the coast",
+            "Rivers, lakes and coast; open sea with the maritime mode, paid separately"
+          ],
+          [
+            "Pausing",
+            "Standby mode with a monthly fee",
+            "Standby mode with a monthly fee"
+          ],
+          [
+            "Referral credit",
+            "Yes, for new customers only",
+            "Yes, for new customers only"
+          ]
+        ]
+      },
+      "image": {
+        "src": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+        "alt": "A canoe on a river with clear water, in an official Starlink photo",
+        "caption": "Roam plans cover rivers, lakes and the coast. Official Starlink photo.",
+        "objectFit": "contain",
+        "aspectRatio": 1.5429
+      }
+    },
+    {
+      "heading": "Starlink in the car: what Starlink allows in motion",
+      "paragraphs": [
+        "To use the dish while the car is moving, the plan has to be Roam. Starlink bans in-motion use on every Residential plan under its fair use policy, so the home dish cannot go on the road without changing plans.",
+        "On Roam plans, Starlink allows in-motion use up to 100 mph (160 km/h) wherever it is authorized. In several countries in-motion use on land is banned and only allowed at sea: the help center cites Japan, South Korea, Spain, Mexico, Malaysia, Indonesia, the United Arab Emirates and Oman, among others, and the full list is at the link below. In Europe the 100GB may cover the pooled region, but in Spain in-motion use on land is banned. For hardware, Starlink’s in-motion list has the Mini, the Standard 4 and the Standard 4 X, plus the Performance dishes. Starlink does not recommend the motorized models that aim themselves at the sky, and warns that a wrong installation can void the warranty.",
+        "To power the Mini in a car, Starlink’s store sells a car adapter for the Mini that plugs into the 12 to 24 V socket and reaches the dish through a 5 m USB-C cable; check the price in your country’s store. Our recommendation: mount the dish firmly, never loose on the dash or the seat.",
+        "With the plan paused, the dish cannot be used in motion, according to Starlink."
+      ],
+      "image": {
+        "src": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+        "alt": "Two people around a campfire next to an open van, with the Starlink dish on the ground in the foreground",
+        "caption": "Dish set up on the ground at the campsite, with the van parked. Official Starlink photo.",
+        "objectFit": "contain",
+        "aspectRatio": 2.1419
+      },
+      "links": [
+        {
+          "label": "Starlink list: where in-motion use is allowed",
+          "href": "https://starlink.com/support/article/4497c64e-d214-803a-bd8d-1f0c957b894d"
+        }
+      ]
+    },
+    {
+      "heading": "Pausing with standby mode and the referral credit",
+      "paragraphs": [
+        "Pausing Roam does not zero out the account. Starlink swaps the plan for standby mode, which costs a small monthly fee and leaves only slow internet for emergency messages and for reactivating in areas without coverage.",
+        "You pause and resume from your account on starlink.com, under Subscriptions, in the Manage option. You can pay the full plan only in the months you travel and the standby fee in the others.",
+        "Pausing matters if you came in through a referral. The program terms require the referred customer to activate the kit and stay at least 60 days in a row on a high-speed plan, and standby mode does not count. By the terms, pausing or cancelling before that interrupts the continuous subscription and the referral does not complete. Our math, with the prices on the US page: two months in a row on the 100GB add up to from $110 of subscription, and on Unlimited to from $350 (in the UK, from £110 and £200); the $100 credit (£40 in the UK) arrives afterwards, on the bill, and does not reduce the kit price.",
+        "The referral is only for new customers, with the order placed on starlink.com through the link. A dish bought in a store or on a marketplace, or an account transferred, is left out. The ordering steps are on the page for the [Starlink referral link](/en/coupons/starlink)."
+      ],
+      "links": [
+        {
+          "label": "How to use the Starlink referral link",
+          "href": "/en/reviews/starlink-referral-link-how-it-works"
+        }
+      ]
+    },
+    {
+      "heading": "Mini or Standard for travel",
+      "paragraphs": [
+        "For travelling by car, the Mini is the dish that makes sense: it weighs 1.10 kg, draws 25 to 40 W and runs on 12 to 48 V or on 100 W USB-C with the official cable. The Standard draws 75 to 100 W from a regular outlet, which calls for an inverter or a much bigger power station.",
+        "The kit price is not on the Roam page; the order shows the dish and the price for your address. The full comparison is in the guide [Starlink Mini vs Standard](/en/reviews/starlink-mini-vs-standard-which-to-choose).",
+        "The Mini X we used stayed at home, on a Residential plan, and did not go in a car. What it showed in signal, app and router is in the [Mini X home test](/en/reviews/starlink-mini-x-home-test-first-impressions)."
+      ],
+      "image": {
+        "src": "/images/reviews/starlink/starlink-mini-x-conteudo-caixa.webp",
+        "alt": "Starlink Mini X dish out of the box, with the power supply and cable beside it",
+        "caption": "The Mini X we used at home, on a Residential plan: dish, power supply and cable from the box.",
+        "objectFit": "contain",
+        "aspectRatio": 1.561
+      }
+    },
+    {
+      "heading": "Before you sign up for Starlink Roam",
+      "checklist": {
+        "title": "Before you place the order",
+        "items": [
+          "Does the trip leave your home country or pooled region? Then it is Unlimited; the 100GB does not work outside it.",
+          "Will I stream or video call on the road for more than a week a month? Then the 100GB is not enough.",
+          "Do I know that pausing or cancelling before 60 days interrupts the referral?",
+          "Did I open the order on starlink.com through the referral link, and not in a store or on a marketplace?"
+        ]
+      }
+    },
+    {
+      "heading": "Which Roam plan to choose",
+      "paragraphs": [
+        "For trips inside your own country or region a few times a year, Roam 100GB does the job and costs far less than Unlimited; in the US, anyone who goes past 100GB without leaving the region can look at the Roam 300GB, from $80, which sits between the two. Anyone who will leave the pooled region, or needs video every day on the road, should take Unlimited.",
+        "If the dish will stay at one address, Roam is wasted money: the way to go is a Residential plan, explained in the guide [Residential 100, 200 Mbps or Max](/en/reviews/starlink-residential-100-200-mbps-or-max). For the open sea, neither plan is enough alone; you need Starlink Maritime or the maritime mode of Unlimited."
+      ],
+      "emphasis": "For most trips inside your own country or region, the 100GB is enough. Unlimited only pays off beyond the region or for daily video work."
+    },
+    {
+      "heading": "Frequently asked questions",
+      "bullets": [
+        "Which Starlink plan should I use in a car? A Roam plan, the 100GB or Unlimited, with in-motion use up to 100 mph (160 km/h) where authorized. Residential plans do not allow it.",
+        "What happens after the 100GB? The internet continues at low speed, enough for email, messages and calls, but it limits video and large downloads.",
+        "Does Starlink Roam 100GB work abroad? Only inside your registered home country or its pooled region (US and Canada, or Europe). Beyond that you need Unlimited, up to 30 days at a time.",
+        "How much does it cost to pause Starlink Roam? Starlink charges a small monthly fee for standby mode, which keeps slow internet for emergencies and makes reactivating easier.",
+        "Is there a coupon for Starlink Roam? There is no coupon. What exists is the referral: a new customer who orders through the link gets a $100 credit in the US (£40 in the UK) on the bill after two months in a row on a high-speed plan."
+      ]
+    }
+  ],
+  "decision": {
+    "takeIf": [
+      "you travel inside your own country or region a few times a year and accept slow internet after the allowance: the 100GB does it.",
+      "you will leave the pooled region or need video every day on the road: that is Unlimited."
+    ],
+    "skipIf": [
+      "the dish will stay at one address: the right plan is Residential.",
+      "you need internet on the open sea: Roam covers rivers, lakes and the coast, not the ocean."
+    ]
+  },
+  "pros": [],
+  "cons": [],
+  "affiliate": "starlink",
+  "editorialNote": "Written by Bruno Luiz from the Starlink Roam page, the help center and the referral terms. We did not test Roam in a car. We take part in the referral program and may earn a reward.",
+  "relatedArticles": [
+    {
+      "slug": "starlink-mini-vs-standard-which-to-choose"
+    },
+    {
+      "slug": "starlink-mini-x-home-test-first-impressions"
+    },
+    {
+      "slug": "starlink-residential-100-200-mbps-or-max"
+    },
+    {
+      "slug": "starlink-referral-link-how-it-works"
+    },
+    {
+      "slug": "starlink-contract-cancel-refund"
+    }
+  ],
+  "cta": {
+    "text": "The order opens on starlink.com through the referral link, with the Roam plans and the dish for your address. The $100 credit (£40 in the UK) lands on your bill after two months in a row on a high-speed plan.",
+    "label": "See Roam plans and the $100 bonus (US)",
+    "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
+    "sponsored": true
+  }
+}

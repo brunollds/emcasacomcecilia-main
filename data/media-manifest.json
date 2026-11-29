@@ -216041,6 +216041,52 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/starlink/starlink-br-planos-viagem.webp",
+      "local_url": "/images/reviews/starlink/starlink-br-planos-viagem.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 24980,
+      "sha256": "f74df10c81a97cc8606cc469bd5abcaf07f6b126d07dfa45d31c7923e26a58f5",
+      "width": 1053,
+      "height": 325,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "starlink-br-planos-viagem.webp",
+      "storage_filename": "starlink-br-planos-viagem.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/starlink-viagem-roam-planos-como-funciona.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/starlink-viagem-roam-planos-como-funciona.json",
+          "line": 108,
+          "column": 17,
+          "literal": "/images/reviews/starlink/starlink-br-planos-viagem.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 369569,
+          "column": 19,
+          "literal": "/images/reviews/starlink/starlink-br-planos-viagem.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/f74df10c81a97cc8606cc469bd5abcaf07f6b126d07dfa45d31c7923e26a58f5/starlink-br-planos-viagem.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/f74df10c81a97cc8606cc469bd5abcaf07f6b126d07dfa45d31c7923e26a58f5/starlink-br-planos-viagem.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T02:37:22.898Z",
+      "verification_etag_or_digest": "f74df10c81a97cc8606cc469bd5abcaf07f6b126d07dfa45d31c7923e26a58f5",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/starlink/starlink-br-resumo-max-fidelidade.webp",
       "local_url": "/images/reviews/starlink/starlink-br-resumo-max-fidelidade.webp",
       "media_kind": "image",
@@ -230517,6 +230563,889 @@
       "uploaded_at": null,
       "verified_at": "2026-11-20T03:21:19.273Z",
       "verification_etag_or_digest": "9434a4331d35a7900b84d37fdee3d6647d1bd4497daf7ba388b9b5dc3c8c9746",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+      "local_url": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 180788,
+      "sha256": "fe763d9abd8be2d684207edde9f68b77e6eaa5ce5fe76f2aa5ef8aee05952c3e",
+      "width": 1600,
+      "height": 1037,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "starlink-viagem-canoa-rio-oficial.webp",
+      "storage_filename": "starlink-viagem-canoa-rio-oficial.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/starlink-itinerance-roam-forfaits.json",
+        "content/reviews/starlink-itinerante-roam-planes-como-funciona.json",
+        "content/reviews/starlink-reise-roam-tarife.json",
+        "content/reviews/starlink-roam-plans-ar.json",
+        "content/reviews/starlink-roam-plans-how-it-works.json",
+        "content/reviews/starlink-roam-plans-ja.json",
+        "content/reviews/starlink-roam-plans-ko.json",
+        "content/reviews/starlink-roam-plans-zh-hans.json",
+        "content/reviews/starlink-roam-plans-zh-hant.json",
+        "content/reviews/starlink-roam-viaggio-piani.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/starlink-itinerance-roam-forfaits.json",
+          "line": 109,
+          "column": 17,
+          "literal": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/starlink-itinerante-roam-planes-como-funciona.json",
+          "line": 109,
+          "column": 17,
+          "literal": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/starlink-reise-roam-tarife.json",
+          "line": 109,
+          "column": 17,
+          "literal": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/starlink-roam-plans-ar.json",
+          "line": 109,
+          "column": 17,
+          "literal": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/starlink-roam-plans-how-it-works.json",
+          "line": 109,
+          "column": 17,
+          "literal": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/starlink-roam-plans-ja.json",
+          "line": 109,
+          "column": 17,
+          "literal": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/starlink-roam-plans-ko.json",
+          "line": 109,
+          "column": 17,
+          "literal": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/starlink-roam-plans-zh-hans.json",
+          "line": 109,
+          "column": 17,
+          "literal": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/starlink-roam-plans-zh-hant.json",
+          "line": 109,
+          "column": 17,
+          "literal": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/starlink-roam-viaggio-piani.json",
+          "line": 109,
+          "column": 17,
+          "literal": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 369805,
+          "column": 19,
+          "literal": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 370041,
+          "column": 19,
+          "literal": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 370278,
+          "column": 19,
+          "literal": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 370514,
+          "column": 19,
+          "literal": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 370750,
+          "column": 19,
+          "literal": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 370986,
+          "column": 19,
+          "literal": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 371222,
+          "column": 19,
+          "literal": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 371458,
+          "column": 19,
+          "literal": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 371695,
+          "column": 19,
+          "literal": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 371932,
+          "column": 19,
+          "literal": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/fe763d9abd8be2d684207edde9f68b77e6eaa5ce5fe76f2aa5ef8aee05952c3e/starlink-viagem-canoa-rio-oficial.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/fe763d9abd8be2d684207edde9f68b77e6eaa5ce5fe76f2aa5ef8aee05952c3e/starlink-viagem-canoa-rio-oficial.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T02:37:23.321Z",
+      "verification_etag_or_digest": "fe763d9abd8be2d684207edde9f68b77e6eaa5ce5fe76f2aa5ef8aee05952c3e",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-ar.webp",
+      "local_url": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-ar.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 220680,
+      "sha256": "b08fa4ad5c9bb0ca39d598e320a8795788a9a1324ec7fc35db159a22723556a9",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "starlink-viagem-roam-planos-como-funciona-hero-ar.webp",
+      "storage_filename": "starlink-viagem-roam-planos-como-funciona-hero-ar.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/starlink-roam-plans-ar.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/starlink-roam-plans-ar.json",
+          "line": 33,
+          "column": 13,
+          "literal": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-ar.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 371856,
+          "column": 15,
+          "literal": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-ar.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/b08fa4ad5c9bb0ca39d598e320a8795788a9a1324ec7fc35db159a22723556a9/starlink-viagem-roam-planos-como-funciona-hero-ar.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/b08fa4ad5c9bb0ca39d598e320a8795788a9a1324ec7fc35db159a22723556a9/starlink-viagem-roam-planos-como-funciona-hero-ar.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T02:37:23.794Z",
+      "verification_etag_or_digest": "b08fa4ad5c9bb0ca39d598e320a8795788a9a1324ec7fc35db159a22723556a9",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-de.webp",
+      "local_url": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-de.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 221746,
+      "sha256": "1ee7bc2c4dfc9ca136e54585e496cb69f1bc0c8c0bd4343e84f8e96a6065ad1a",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "starlink-viagem-roam-planos-como-funciona-hero-de.webp",
+      "storage_filename": "starlink-viagem-roam-planos-como-funciona-hero-de.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/starlink-reise-roam-tarife.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/starlink-reise-roam-tarife.json",
+          "line": 33,
+          "column": 13,
+          "literal": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-de.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 370438,
+          "column": 15,
+          "literal": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-de.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/1ee7bc2c4dfc9ca136e54585e496cb69f1bc0c8c0bd4343e84f8e96a6065ad1a/starlink-viagem-roam-planos-como-funciona-hero-de.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/1ee7bc2c4dfc9ca136e54585e496cb69f1bc0c8c0bd4343e84f8e96a6065ad1a/starlink-viagem-roam-planos-como-funciona-hero-de.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T02:37:24.277Z",
+      "verification_etag_or_digest": "1ee7bc2c4dfc9ca136e54585e496cb69f1bc0c8c0bd4343e84f8e96a6065ad1a",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-en.webp",
+      "local_url": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-en.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 218616,
+      "sha256": "af5b5c807cfe56ce0cfbac5b1ff06276ab3dd085caf15a54dc5ed975da6a301b",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "starlink-viagem-roam-planos-como-funciona-hero-en.webp",
+      "storage_filename": "starlink-viagem-roam-planos-como-funciona-hero-en.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/starlink-roam-plans-how-it-works.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/starlink-roam-plans-how-it-works.json",
+          "line": 33,
+          "column": 13,
+          "literal": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-en.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 369729,
+          "column": 15,
+          "literal": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-en.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/af5b5c807cfe56ce0cfbac5b1ff06276ab3dd085caf15a54dc5ed975da6a301b/starlink-viagem-roam-planos-como-funciona-hero-en.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/af5b5c807cfe56ce0cfbac5b1ff06276ab3dd085caf15a54dc5ed975da6a301b/starlink-viagem-roam-planos-como-funciona-hero-en.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T02:37:24.700Z",
+      "verification_etag_or_digest": "af5b5c807cfe56ce0cfbac5b1ff06276ab3dd085caf15a54dc5ed975da6a301b",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-es.webp",
+      "local_url": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-es.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 219486,
+      "sha256": "ab7d00ca3cc61d218f3d3a27889d5177319534c2226fe86cb29e1c63ad6aa249",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "starlink-viagem-roam-planos-como-funciona-hero-es.webp",
+      "storage_filename": "starlink-viagem-roam-planos-como-funciona-hero-es.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/starlink-itinerante-roam-planes-como-funciona.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/starlink-itinerante-roam-planes-como-funciona.json",
+          "line": 33,
+          "column": 13,
+          "literal": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-es.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 369965,
+          "column": 15,
+          "literal": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-es.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/ab7d00ca3cc61d218f3d3a27889d5177319534c2226fe86cb29e1c63ad6aa249/starlink-viagem-roam-planos-como-funciona-hero-es.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/ab7d00ca3cc61d218f3d3a27889d5177319534c2226fe86cb29e1c63ad6aa249/starlink-viagem-roam-planos-como-funciona-hero-es.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T02:37:25.129Z",
+      "verification_etag_or_digest": "ab7d00ca3cc61d218f3d3a27889d5177319534c2226fe86cb29e1c63ad6aa249",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-fr.webp",
+      "local_url": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-fr.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 218910,
+      "sha256": "11791271892f97d92c44939bd3e63acb8a69626011f13496054e0873f816dd8f",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "starlink-viagem-roam-planos-como-funciona-hero-fr.webp",
+      "storage_filename": "starlink-viagem-roam-planos-como-funciona-hero-fr.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/starlink-itinerance-roam-forfaits.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/starlink-itinerance-roam-forfaits.json",
+          "line": 33,
+          "column": 13,
+          "literal": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-fr.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 370202,
+          "column": 15,
+          "literal": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-fr.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/11791271892f97d92c44939bd3e63acb8a69626011f13496054e0873f816dd8f/starlink-viagem-roam-planos-como-funciona-hero-fr.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/11791271892f97d92c44939bd3e63acb8a69626011f13496054e0873f816dd8f/starlink-viagem-roam-planos-como-funciona-hero-fr.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T02:37:25.560Z",
+      "verification_etag_or_digest": "11791271892f97d92c44939bd3e63acb8a69626011f13496054e0873f816dd8f",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-it.webp",
+      "local_url": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-it.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 219316,
+      "sha256": "a856511b9ab4c6161e048a6ca9e0f6e9383296feee0b1165f21a4aa63eead642",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "starlink-viagem-roam-planos-como-funciona-hero-it.webp",
+      "storage_filename": "starlink-viagem-roam-planos-como-funciona-hero-it.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/starlink-roam-viaggio-piani.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/starlink-roam-viaggio-piani.json",
+          "line": 33,
+          "column": 13,
+          "literal": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-it.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 370674,
+          "column": 15,
+          "literal": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-it.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/a856511b9ab4c6161e048a6ca9e0f6e9383296feee0b1165f21a4aa63eead642/starlink-viagem-roam-planos-como-funciona-hero-it.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/a856511b9ab4c6161e048a6ca9e0f6e9383296feee0b1165f21a4aa63eead642/starlink-viagem-roam-planos-como-funciona-hero-it.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T02:37:25.968Z",
+      "verification_etag_or_digest": "a856511b9ab4c6161e048a6ca9e0f6e9383296feee0b1165f21a4aa63eead642",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-ja.webp",
+      "local_url": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-ja.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 218998,
+      "sha256": "7170eb21241fe5fd0e4fae20f485909720971ecbfaa49b18b5477490eb443a94",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "starlink-viagem-roam-planos-como-funciona-hero-ja.webp",
+      "storage_filename": "starlink-viagem-roam-planos-como-funciona-hero-ja.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/starlink-roam-plans-ja.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/starlink-roam-plans-ja.json",
+          "line": 33,
+          "column": 13,
+          "literal": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-ja.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 371146,
+          "column": 15,
+          "literal": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-ja.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/7170eb21241fe5fd0e4fae20f485909720971ecbfaa49b18b5477490eb443a94/starlink-viagem-roam-planos-como-funciona-hero-ja.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/7170eb21241fe5fd0e4fae20f485909720971ecbfaa49b18b5477490eb443a94/starlink-viagem-roam-planos-como-funciona-hero-ja.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T02:37:26.434Z",
+      "verification_etag_or_digest": "7170eb21241fe5fd0e4fae20f485909720971ecbfaa49b18b5477490eb443a94",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-ko.webp",
+      "local_url": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-ko.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 217624,
+      "sha256": "66247b3f4cdf9d220adabed9e4d1ee2c18c6874fc9940a53f8025537d59c3f7c",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "starlink-viagem-roam-planos-como-funciona-hero-ko.webp",
+      "storage_filename": "starlink-viagem-roam-planos-como-funciona-hero-ko.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/starlink-roam-plans-ko.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/starlink-roam-plans-ko.json",
+          "line": 33,
+          "column": 13,
+          "literal": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-ko.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 370910,
+          "column": 15,
+          "literal": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-ko.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/66247b3f4cdf9d220adabed9e4d1ee2c18c6874fc9940a53f8025537d59c3f7c/starlink-viagem-roam-planos-como-funciona-hero-ko.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/66247b3f4cdf9d220adabed9e4d1ee2c18c6874fc9940a53f8025537d59c3f7c/starlink-viagem-roam-planos-como-funciona-hero-ko.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T02:37:26.849Z",
+      "verification_etag_or_digest": "66247b3f4cdf9d220adabed9e4d1ee2c18c6874fc9940a53f8025537d59c3f7c",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-pt.webp",
+      "local_url": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-pt.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 219140,
+      "sha256": "318755e1f2f5e80400a621b551d14a48506179ae9e006699383c323e88cdf104",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "starlink-viagem-roam-planos-como-funciona-hero-pt.webp",
+      "storage_filename": "starlink-viagem-roam-planos-como-funciona-hero-pt.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/starlink-viagem-roam-planos-como-funciona.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/starlink-viagem-roam-planos-como-funciona.json",
+          "line": 32,
+          "column": 13,
+          "literal": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-pt.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 369493,
+          "column": 15,
+          "literal": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-pt.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/318755e1f2f5e80400a621b551d14a48506179ae9e006699383c323e88cdf104/starlink-viagem-roam-planos-como-funciona-hero-pt.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/318755e1f2f5e80400a621b551d14a48506179ae9e006699383c323e88cdf104/starlink-viagem-roam-planos-como-funciona-hero-pt.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T02:37:27.299Z",
+      "verification_etag_or_digest": "318755e1f2f5e80400a621b551d14a48506179ae9e006699383c323e88cdf104",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-zh-hans.webp",
+      "local_url": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-zh-hans.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 222734,
+      "sha256": "c2f927778189fa722c679f442e1c5e54a6c84a111a423e6be0a47d07bb05124a",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "starlink-viagem-roam-planos-como-funciona-hero-zh-hans.webp",
+      "storage_filename": "starlink-viagem-roam-planos-como-funciona-hero-zh-hans.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/starlink-roam-plans-zh-hans.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/starlink-roam-plans-zh-hans.json",
+          "line": 33,
+          "column": 13,
+          "literal": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-zh-hans.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 371619,
+          "column": 15,
+          "literal": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-zh-hans.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/c2f927778189fa722c679f442e1c5e54a6c84a111a423e6be0a47d07bb05124a/starlink-viagem-roam-planos-como-funciona-hero-zh-hans.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/c2f927778189fa722c679f442e1c5e54a6c84a111a423e6be0a47d07bb05124a/starlink-viagem-roam-planos-como-funciona-hero-zh-hans.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T02:37:27.792Z",
+      "verification_etag_or_digest": "c2f927778189fa722c679f442e1c5e54a6c84a111a423e6be0a47d07bb05124a",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-zh-hant.webp",
+      "local_url": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-zh-hant.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 222758,
+      "sha256": "3ee8c73bc5fb2dd46cefe7ed5ab4a77773158d3272cd886406c31693bc2de3b6",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "starlink-viagem-roam-planos-como-funciona-hero-zh-hant.webp",
+      "storage_filename": "starlink-viagem-roam-planos-como-funciona-hero-zh-hant.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/starlink-roam-plans-zh-hant.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/starlink-roam-plans-zh-hant.json",
+          "line": 33,
+          "column": 13,
+          "literal": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-zh-hant.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 371382,
+          "column": 15,
+          "literal": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-zh-hant.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/3ee8c73bc5fb2dd46cefe7ed5ab4a77773158d3272cd886406c31693bc2de3b6/starlink-viagem-roam-planos-como-funciona-hero-zh-hant.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/3ee8c73bc5fb2dd46cefe7ed5ab4a77773158d3272cd886406c31693bc2de3b6/starlink-viagem-roam-planos-como-funciona-hero-zh-hant.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T02:37:28.209Z",
+      "verification_etag_or_digest": "3ee8c73bc5fb2dd46cefe7ed5ab4a77773158d3272cd886406c31693bc2de3b6",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+      "local_url": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 49804,
+      "sha256": "afa2420c85ae61ca96c5cf08fb3eb37d04a16946553111ed7a2e155270787826",
+      "width": 1600,
+      "height": 747,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "starlink-viagem-van-acampamento-oficial.webp",
+      "storage_filename": "starlink-viagem-van-acampamento-oficial.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/starlink-itinerance-roam-forfaits.json",
+        "content/reviews/starlink-itinerante-roam-planes-como-funciona.json",
+        "content/reviews/starlink-reise-roam-tarife.json",
+        "content/reviews/starlink-roam-plans-ar.json",
+        "content/reviews/starlink-roam-plans-how-it-works.json",
+        "content/reviews/starlink-roam-plans-ja.json",
+        "content/reviews/starlink-roam-plans-ko.json",
+        "content/reviews/starlink-roam-plans-zh-hans.json",
+        "content/reviews/starlink-roam-plans-zh-hant.json",
+        "content/reviews/starlink-roam-viaggio-piani.json",
+        "content/reviews/starlink-viagem-roam-planos-como-funciona.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/starlink-itinerance-roam-forfaits.json",
+          "line": 125,
+          "column": 17,
+          "literal": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/starlink-itinerante-roam-planes-como-funciona.json",
+          "line": 126,
+          "column": 17,
+          "literal": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/starlink-reise-roam-tarife.json",
+          "line": 125,
+          "column": 17,
+          "literal": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/starlink-roam-plans-ar.json",
+          "line": 126,
+          "column": 17,
+          "literal": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/starlink-roam-plans-how-it-works.json",
+          "line": 125,
+          "column": 17,
+          "literal": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/starlink-roam-plans-ja.json",
+          "line": 125,
+          "column": 17,
+          "literal": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/starlink-roam-plans-ko.json",
+          "line": 125,
+          "column": 17,
+          "literal": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/starlink-roam-plans-zh-hans.json",
+          "line": 126,
+          "column": 17,
+          "literal": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/starlink-roam-plans-zh-hant.json",
+          "line": 126,
+          "column": 17,
+          "literal": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/starlink-roam-viaggio-piani.json",
+          "line": 125,
+          "column": 17,
+          "literal": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+          "authority": "source"
+        },
+        {
+          "file": "content/reviews/starlink-viagem-roam-planos-como-funciona.json",
+          "line": 124,
+          "column": 17,
+          "literal": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 369585,
+          "column": 19,
+          "literal": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 369821,
+          "column": 19,
+          "literal": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 370058,
+          "column": 19,
+          "literal": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 370294,
+          "column": 19,
+          "literal": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 370530,
+          "column": 19,
+          "literal": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 370766,
+          "column": 19,
+          "literal": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 371002,
+          "column": 19,
+          "literal": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 371238,
+          "column": 19,
+          "literal": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 371475,
+          "column": 19,
+          "literal": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 371712,
+          "column": 19,
+          "literal": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 371949,
+          "column": 19,
+          "literal": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/afa2420c85ae61ca96c5cf08fb3eb37d04a16946553111ed7a2e155270787826/starlink-viagem-van-acampamento-oficial.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/afa2420c85ae61ca96c5cf08fb3eb37d04a16946553111ed7a2e155270787826/starlink-viagem-van-acampamento-oficial.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T02:37:28.573Z",
+      "verification_etag_or_digest": "afa2420c85ae61ca96c5cf08fb3eb37d04a16946553111ed7a2e155270787826",
       "verification_status": "verified"
     },
     {
