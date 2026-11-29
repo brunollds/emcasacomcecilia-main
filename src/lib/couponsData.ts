@@ -3857,10 +3857,10 @@ const STORE_COUPONS: Coupon[] = [
       { benefit: 'promocoes', stacks: 'depende', condition: 'Entra sobre o preço promocional e sobre a escada da Black Week; não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva' },
       { benefit: 'pix', stacks: 'sim', condition: 'Soma com o desconto do Pix, quando a loja oferece; o percentual aparece na hora do pagamento' },
     ],
-    lastVerified: '2026-11-23',
-    testedAt: '2026-11-23',
+    lastVerified: '2026-11-28',
+    testedAt: '2026-11-28',
     testNote:
-      'Montamos dois carrinhos no site oficial. Na Fita Up de R$ 116,90, posta pelo botão "Comprar agora", a Black Week tirou 25% e o total foi a R$ 87,68; o MAUAD tirou mais R$ 8,76, e o checkout fechou em R$ 78,92. Num carrinho de R$ 509,70 com o Sutiã Comfort Up, o Top Segunda Pele e o Sutiã de Silicone Invisível, o MAUAD tirou R$ 50,97, os 10%, e o total foi a R$ 458,73. Nos dois, o desconto apareceu na linha MAUAD do resumo do pedido.',
+      'Montamos três carrinhos no site oficial. Num Sutiã Comfort Up de R$ 189,90, a escada da campanha tirou 30% (R$ 56,97) e o total foi a R$ 132,93; o MAUAD tirou mais R$ 13,29, e o checkout fechou em R$ 119,64, com frete grátis para São Paulo e para Salvador. No Kit Comfort Up com a Calcinha Biquíni Segunda Pele, de R$ 167,86 depois da escada, o MAUAD tirou R$ 16,78 e o total foi a R$ 151,08. Com dois Sutiãs Comfort Up, a R$ 265,86 depois da escada, o Protetor de Silicone Ultrafino entrou de brinde; com o MAUAD, o total caiu para R$ 239,28 e o brinde saiu: o mínimo de R$ 249,90 do brinde conta depois do cupom.',
     codeInstructions: [
       'Copie o código MAUAD no card acima.',
       'Acesse o site oficial da Toda Up pelo botão indicado e coloque os produtos no carrinho.',
@@ -3868,7 +3868,7 @@ const STORE_COUPONS: Coupon[] = [
       'Confira o desconto no resumo do pedido antes de pagar.',
     ],
     aboutBrand:
-      'A Toda Up é uma marca brasileira de moda íntima feminina, de Biguaçu (SC). Começou com as fitas adesivas para decote e hoje vende sutiãs, tops e calcinhas segunda pele, sutiã de silicone, adesivos e acessórios. O cupom MAUAD é o benefício da parceria para quem acompanha o Em Casa com Cecília: dá 10% OFF no site e soma com as promoções, inclusive com a escada da Black Week. A recomendação é conferir o resumo do pedido antes de pagar.',
+      'A Toda Up é uma marca brasileira de moda íntima feminina, de Biguaçu (SC). É a antiga Fita Up (o endereço fitaup.com leva ao todaup.com): começou com as fitas adesivas para decote e hoje vende sutiãs, tops e calcinhas segunda pele, sutiã de silicone, adesivos e acessórios. O cupom MAUAD é o benefício da parceria para quem acompanha o Em Casa com Cecília: dá 10% OFF no site, inclusive na Fita Up comprada no site oficial, e soma com as promoções, inclusive com a escada da Black Week. A recomendação é conferir o resumo do pedido antes de pagar.',
     faqs: [
       {
         question: 'Qual é o cupom de desconto da Toda Up?',
@@ -3886,9 +3886,9 @@ const STORE_COUPONS: Coupon[] = [
           'O MAUAD. Ele dá 10% no site oficial da Toda Up para quem compra pela primeira vez e para quem já comprou.',
       },
       {
-        question: 'A Toda Up é a antiga Fita Up? O cupom vale no site todaup.com?',
+        question: 'O cupom MAUAD vale na Fita Up?',
         answer:
-          'Sim. A loja se chamava Fita Up e hoje é Toda Up, com o site oficial todaup.com. O cupom MAUAD dá 10% OFF em todo o site.',
+          'Vale. A Toda Up é a antiga Fita Up: o endereço fitaup.com leva ao site oficial todaup.com, e o MAUAD dá 10% OFF na Fita Up comprada lá, como no resto do site.',
       },
       {
         question: 'O cupom soma com produtos em promoção?',
@@ -3918,7 +3918,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Quanto custa o frete da Toda Up?',
         answer:
-          'Na Black Week, a faixa do site anuncia frete fixo de R$ 9,90. Fora da campanha, o frete é calculado pelo CEP no checkout, por Sedex, Loggi ou Jadlog, e o pedido sai em até 3 dias úteis depois da confirmação do pagamento.',
+          'Na Black Friday, a faixa do site anuncia frete grátis em todo o site. Fora da campanha, o frete é calculado pelo CEP no checkout, por Sedex, Loggi ou Jadlog, e o pedido sai em até 3 dias úteis depois da confirmação do pagamento.',
       },
       {
         question: 'O que fazer se o cupom MAUAD não funcionar?',
@@ -3933,7 +3933,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Tem cupom Toda Up na Black Friday?',
         answer:
-          'Tem. O MAUAD dá 10% OFF em todas as formas de pagamento e soma com a escada da Black Week da loja, que tira 25%, 30% ou 35% conforme o número de produtos.',
+          'Tem. O MAUAD dá 10% OFF em todas as formas de pagamento e soma com a escada da Black Week da loja, que tira 30%, 35% ou 40% conforme o número de produtos.',
       },
       {
         question: 'O cupom Toda Up vale na Black Friday?',
