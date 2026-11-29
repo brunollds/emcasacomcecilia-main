@@ -2,14 +2,14 @@
 titulo_provisorio: "Camiseta que não amassa: tecidos e modelos masculinos e femininos, com o preço"
 seo_title: "Camiseta que não amassa: masculina e feminina, por tecido"
 slug_sugerido: "camiseta-que-nao-amassa"
-parceiro: "[[Insider]]"
+parceiro: "[[Insider]] e [[Clea-Store]]"
 parceiro_slug: "insider"
 category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Guia"
 status: "pauta-aprovada"
 responsavel: "Job-1"
-proxima_acao: "leituras no navegador; redação"
+proxima_acao: "leituras no navegador (Insider e Cléa); redação"
 bloqueado_por: "-"
 data_criacao: "2026-11-11"
 pauta_id: "IL3"
@@ -19,13 +19,18 @@ modo_i18n: "somente-pt"
 idioma_fonte: "pt"
 idiomas_alvo: []
 status_i18n: "nao-aplicavel"
-affiliate: "insider"
+affiliate: ["insider", "clea-store"]
 coupon: "EMCASACOMCECILIA"
 ---
 
 # Briefing: Camiseta que não amassa (IL3)
 
 Série [[insider-pautas-laterais-1111]] (regras da série valem).
+
+> **Decisões do Bruno (29/11/2026):** a **Cléa Store entra** na tabela feminina, e o artigo passa a ser de duas lojas
+> (`affiliate` em lista; a Insider segue a principal, com o EMCASACOMCECILIA no topo, e a Cléa leva a linha do
+> CSEMCASACOMCECILIA, 10%). A **Daily entra com o cupom:** o carrinho de 29/11 deu 15% na Daily masculina e na
+> feminina (R$ 104 → R$ 88,40, PR #1568). O que este briefing dizia em contrário foi trocado abaixo.
 
 Quem busca quer vestir a camiseta que saiu da mala ou do varal sem passar. O artigo diz **que composição a ficha de
 cada camiseta traz, o que cada marca promete sobre amassar e quanto custa**, para homem e para mulher.
@@ -78,8 +83,12 @@ viscose amassa fácil.
 - Regras da série. **Nunca "não amassa" como afirmação do site:** é "a ficha promete" ou "a marca diz".
 - **Sem explicar ciência de fibra de cabeça.** O que cada tecido faz entra pelo que as fichas e as centrais de ajuda
   escrevem; sem fonte, a linha sai da tabela.
-- **Daily, Core, Polo e Henley** (viscose com elastano): só entram se a ficha falar de amassar. A Daily não aceita
-  o cupom ([[Insider]], teste de 12/10): se entrar, a tabela diz.
+- **Daily, Core, Polo e Henley** (viscose com elastano): só entram se a ficha falar de amassar. A **Daily aceita o
+  cupom** (carrinho de 29/11: R$ 104 → R$ 88,40, masculina e feminina); o teste de 12/10, que dizia o contrário, ficou
+  para trás.
+- **Cléa Store:** entra no capítulo 4, na tabela feminina, com a composição e a frase exata da ficha. Se a ficha não
+  falar de amassar, a linha diz "a ficha não promete" e fica na tabela mesmo assim (decisão do Bruno). Código e link
+  da Cléa conforme [[Clea-Store]]; nenhum outro cupom dela no texto.
 - **Card de estilo** nos capítulos 3 e 4 (como usar, ocasião, combina com); o Job 4 põe o slug em
   `scripts/styling-required.json`.
 
@@ -87,6 +96,7 @@ viscose amassa fácil.
 1. Insider, masculino: Tech T-Shirt (em 30/10: 92% modal e 8% elastano, "desamassa no corpo") e NEXTECH (92% liocel
    e 8% elastano, "desamassa no corpo"), com preço do dia. Conferir se Heavy, Core e Polo falam de amassar.
 2. Insider, feminino: as mesmas leituras nas fichas de [[camiseta-feminina-insider-qual-escolher-fatos-3010]].
+   Cléa Store: a ficha da t-shirt (composição, o que diz sobre amassar, preço) e o CSEMCASACOMCECILIA no carrinho.
 3. O código no carrinho com uma peça de cada tabela.
 4. Etiqueta de lavagem: ferro e secadora.
 5. Outras marcas no marketplace: a camiseta que a busca cita (Hering, Riachuelo), com composição, o que o anúncio do
@@ -113,11 +123,11 @@ Capa: Tech T-Shirt masculina e feminina (fotos oficiais) + o código. Corpo: fot
 | Tech T-Shirt masculina: 92% modal e 8% elastano; "desamassa no corpo" | [[camiseta-insider-qual-escolher-fatos-3010]] | verificado em 30/10; reler |
 | NEXTECH masculina: 92% liocel e 8% elastano; "desamassa no corpo" | [[camiseta-insider-qual-escolher]] | verificado em 30/10; reler |
 | Fichas femininas falam de amassar | [[camiseta-feminina-insider-qual-escolher-fatos-3010]] | a ler |
-| Daily fora do cupom | [[Insider]], teste de 12/10 | verificado; reler |
+| Daily aceita o EMCASACOMCECILIA: R$ 104 → R$ 88,40 | carrinho de 29/11 (PR #1568) | verificado em campanha; reler depois de 01/12 |
+| T-shirt da Cléa: composição e o que a ficha diz sobre amassar | site da Cléa | a ler |
+| CSEMCASACOMCECILIA 10% em todo o site | [[Clea-Store]] | verificado; refazer no dia |
 | Qual tecido amassa menos | fichas e centrais de ajuda das marcas | a ler; só entra atribuído |
 | Fichas de Hering e Riachuelo | marketplace | a ler |
 
-## Pergunta para o Bruno (não trava a redação; vale a sugestão)
-1. **Cléa Store:** a camiseta dela entra na tabela feminina? Só faz sentido se a ficha falar de amassar. Sugestão:
-   fica fora, e o artigo segue de uma loja só; se a leitura achar a promessa na ficha, eu aviso e o artigo vira de
-   duas lojas.
+## Pergunta para o Bruno
+Respondida em 29/11/2026: a Cléa entra (ver o quadro no topo). Sem perguntas abertas.

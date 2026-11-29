@@ -491,8 +491,8 @@ export const storeBannersData: StoreBanner[] = [
         "action": "Ver a campanha"
       }
     },
-    "source": "Página /collections/ate-99 (\"Produtos a R$ 99\", 19 produtos) e carrossel da coleção da Black Friday (\"Best-sellers por R$99\"), sem data de fim publicada, lidos no navegador em 23/11/2026",
-    "verifiedAt": "2026-11-23"
+    "source": "Página /collections/ate-99 (\"Produtos a R$ 99\", 19 produtos) e atalho da coleção da Black Friday (\"Best-sellers por R$99\"), sem data de fim publicada, lidos no navegador em 29/11/2026",
+    "verifiedAt": "2026-11-29"
   },
   {
     "id": "insider-black-friday-2026",
@@ -511,8 +511,8 @@ export const storeBannersData: StoreBanner[] = [
         "tag": "ATÉ"
       }
     },
-    "source": "Banner da home de insiderstore.com.br (\"Já começou\", \"Black Week até 60% OFF\") e carrossel de /collections/black-friday-insider (\"Última chance até 60% OFF\", \"Kits com até 40% OFF\"), sem data de fim publicada, lidos no navegador em 23/11/2026",
-    "verifiedAt": "2026-11-23"
+    "source": "Slide da home de insiderstore.com.br (\"BLACK x7\", \"Frete grátis + brindes cumulativos\") e atalhos de /collections/black-friday-insider (\"Até 60% OFF\", \"Kits com até 40% OFF\"), sem data de fim publicada, lidos no navegador em 29/11/2026",
+    "verifiedAt": "2026-11-29"
   },
   {
     "id": "insider-compre-e-ganhe-2026",
@@ -529,8 +529,8 @@ export const storeBannersData: StoreBanner[] = [
         "action": "Ver os kits"
       }
     },
-    "source": "Página /collections/compre-e-ganhe (\"Compre um best-seller e leve outra peça de presente ao montar seu pedido\", 23 kits), sem data de fim publicada, lida no navegador em 23/11/2026; o Combine e Ganhe de 04/11 está encerrado",
-    "verifiedAt": "2026-11-23"
+    "source": "Página /collections/compre-e-ganhe (\"Compre um best-seller e leve outra peça de presente ao montar seu pedido\", 23 kits), sem data de fim publicada, lida no navegador em 29/11/2026; o Combine e Ganhe de 04/11 está encerrado",
+    "verifiedAt": "2026-11-29"
   },
   {
     "id": "iws-black-november-2026",
