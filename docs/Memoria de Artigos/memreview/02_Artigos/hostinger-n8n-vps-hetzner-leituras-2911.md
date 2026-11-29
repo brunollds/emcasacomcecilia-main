@@ -123,3 +123,12 @@ Faixas: /kr e /hk com Black Friday e contagem; /jp sem faixa de campanha; /eg "�
 - Add-on "Backups automáticos diários": R$ 32,99/mês (o plano já traz backup semanal grátis).
 - Período padrão 24 meses; "Renova após 24 meses por R$ 77,99/mês a cada 24 meses".
 - Pagamento na BR: Pix por QR Code confirmado na tela de pagamento em 10/11 (Fila, H7); o resto não relido hoje.
+
+## Respostas do Bruno (29/11) e leituras finais
+- Decisões: ar em USD global; o resultado do SONAR20 "vale pro mundo" (inválido no gerenciado, válido no VPS, em todo idioma); redigir agora com os preços de Black Friday e a data; ler o IVA e o cadastro da Hetzner.
+- Hostinger /de/vps-server: "Preisangaben ohne Mehrwertsteuer" (preço sem IVA), como a Hetzner ("excl. VAT"): a comparação em euro é sem IVA nos dois lados.
+- Cadastro da Hetzner (accounts.hetzner.com/signUp): a primeira tela pede só e-mail e senha; não criamos conta.
+- docs.hetzner.com, "Payment Overview": cartão de crédito (VISA, Mastercard, AMEX, UnionPay), débito SEPA (só conta em euro), transferência bancária e PayPal (pagamento manual). "We do not offer all payment options in every country. Your user account lists the available payment methods." Moeda da conta: euro ou dólar, escolhida no cadastro e sem troca depois. Sem cripto. Cobrança retroativa: a fatura vem no mês seguinte ao uso; "You cannot pay in advance"; "We will never charge you more than the monthly price". Cloud sem taxa de setup. Cliente novo com fatura atrasada pode ter o servidor travado cedo.
+- Carrinho do KVM 2, aba "Aplicativos" de "Selecione o SO, painel de controle ou aplicativo": entre os modelos estão "n8n", "n8n (queue mode)", "n8n (+100 workflows)", "n8n with AI Assistant", "OpenClaw", "Hermes Agent", "Paperclip", "Ollama", "PostgreSQL", "Docker e Traefik" (e Dify, Agent Zero, Home Assistant, Immich, Nextcloud, entre outros).
+- Atenção para artigos no ar: o `openclaw-hostinger-gerenciado-ou-vps` (21/10) traz o SONAR20 entrando no gerenciado (R$ 19,99). No teste de hoje, na Black Friday, o SONAR20 foi recusado nos APP do n8n — e é o mesmo plano "Aplicativos gerenciados" do OpenClaw. Conferir no carrinho do OpenClaw gerenciado e corrigir a família se der o mesmo resultado.
+- Conferido em seguida: OpenClaw gerenciado (/br/managed-openclaw → APP 1, 24 meses, R$ 647,76): SONAR20 "O cupom é inválido". Logo, a família `openclaw-hostinger-gerenciado-ou-vps` (e as que dizem que o SONAR20 entra no gerenciado) está desatualizada, ao menos durante a Black Friday.

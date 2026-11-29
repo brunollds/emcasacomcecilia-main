@@ -165,7 +165,7 @@ que o plano pronto. "Coupon code" é a segunda intenção: a resposta é o SONAR
 | ko | /kr KRW | ₩9,259 · ₩17,199 | ₩13,619 · ₩23,219 |
 | zh-hans | /hk CNY (a página é em chinês simplificado) | ¥48.99 · ¥90.99 | ¥64.99 · ¥109.99 |
 | zh-hant | global USD (sem site em chinês tradicional) | $6.99 · $12.99 | $8.79 · $14.99 |
-| ar | /eg EGP (único site em árabe achado) ou USD | E£389 · E£649 | E£419 · E£639 |
+| ar | global USD (decisão do Bruno, 29/11) | $6.99 · $12.99 | $8.79 · $14.99 |
 
   Tabela completa (APP 1–4 e KVM 1–8, totais de 24 meses) nas leituras. Os 20% do SONAR20 só foram testados no
   carrinho BR: fora do PT, o texto diz que o cupom entra no VPS "no nosso teste no carrinho brasileiro" e manda
