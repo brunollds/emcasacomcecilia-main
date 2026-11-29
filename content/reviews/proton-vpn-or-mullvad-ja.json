@@ -193,13 +193,16 @@
   "editorialNote": "ProtonとMullvadの料金ページと機能ページをもとに作成しました。2つのVPNを実際に使った検証はしていません。このリンクはアフィリエイトリンクで、紹介料を受け取る場合があります。",
   "relatedArticles": [
     {
+      "slug": "proton-vpn-vs-nordvpn-ja"
+    },
+    {
       "slug": "proton-vpn-worth-it-ja"
     },
     {
-      "slug": "proton-vpn-trust-ja"
+      "slug": "proton-unlimited-worth-it-ja"
     },
     {
-      "slug": "proton-vpn-refund-ja"
+      "slug": "proton-vpn-trust-ja"
     },
     {
       "slug": "proton-black-friday-ja"

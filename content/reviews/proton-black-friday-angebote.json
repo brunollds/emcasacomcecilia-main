@@ -19,7 +19,7 @@
   "metaDescription": "Über unseren Link kostet VPN Plus 59,76 $ für die ersten 24 Monate. Vergleichen Sie mit 71,76 $ auf Protons Angebotsseite und prüfen Sie die Verlängerung.",
   "publishedAt": "17. November 2026",
   "publishedAtISO": "2026-11-17",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -183,7 +183,8 @@
       "postParagraphs": [
         "Der 1-Jahres-Tarif verlangt heute am wenigsten Geld und passt zu jemandem, der den bezahlten Dienst ausprobieren möchte und vor der Verlängerung kündigen kann. Läuft das Abonnement in ein zweites Jahr, kostet allein die Verlängerung mehr als der gesamte 2-Jahres-Tarif auf der Partnerseite.",
         "Der Zweijahrestarif passt zu Personen, die die kostenpflichtigen Plus-Funktionen über die gesamte Laufzeit nutzen möchten. Für diese Käufer zeigte unser Link den niedrigeren Gesamtpreis der verglichenen Optionen; wer diese Funktionen nicht braucht, kann beim kostenlosen Tarif bleiben.",
-        "Für Proton Unlimited bot die Partnerseite den 1-Jahres-Tarif zu 77,88 $ an, mit Verlängerung zu 119,88 $ alle 12 Monate."
+        "Für Proton Unlimited bot die Partnerseite den 1-Jahres-Tarif zu 77,88 $ an, mit Verlängerung zu 119,88 $ alle 12 Monate.",
+        "Bei der Abfrage am 29.11.2026 zeigte die Währungsauswahl auf Protons öffentlichen Seiten die öffentlichen Tarife auch in Euro und Schweizer Franken mit denselben Listenbeträgen wie in US-Dollar (etwa 35,88 € bzw. CHF 35.88 im ersten Jahr von VPN Plus und 83,88 € bzw. CHF 83.88 bei der jährlichen Verlängerung); der 2-Jahres-Preis der Partnerseite wurde nur in US-Dollar und Real gelesen."
       ],
       "emphasis": "Nach den Zahlen der Tabelle ist für alle, die VPN Plus die vollen zwei Jahre nutzen wollen, der 2-Jahres-Tarif über unseren Link die richtige Wahl, weil er in 24 Monaten 59,76 $ kostet, gegenüber 119,76 $ für den 1-Jahres-Tarif mit einer Verlängerung."
     },
@@ -244,13 +245,19 @@
   "editorialNote": "Verfasst auf Grundlage der Preisseiten und Bedingungen von Proton. Wir haben keinen eigenen Gutschein. Der Link ist ein Affiliate-Link und kann uns eine Provision einbringen.",
   "relatedArticles": [
     {
+      "slug": "lohnt-sich-proton-unlimited"
+    },
+    {
+      "slug": "lohnt-sich-proton-vpn"
+    },
+    {
+      "slug": "proton-vpn-oder-nordvpn"
+    },
+    {
       "slug": "ist-proton-vpn-serioes"
     },
     {
       "slug": "proton-vpn-kuendigen-rueckerstattung"
-    },
-    {
-      "slug": "lohnt-sich-proton-vpn"
     }
   ],
   "decision": {

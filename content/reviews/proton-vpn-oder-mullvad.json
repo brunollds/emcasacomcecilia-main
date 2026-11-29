@@ -19,7 +19,7 @@
   "metaDescription": "Proton VPN oder Mullvad? Vergleich des festen Preises von 5 € mit Protons Tarifen, Geräten, Port-Weiterleitung, kostenlosem Tarif und Rückerstattung.",
   "publishedAt": "27. November 2026",
   "publishedAtISO": "2026-11-27",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -78,7 +78,8 @@
       "postParagraphs": [
         "Es gibt zwei Wendepunkte. Beim einzelnen Monat kostet Mullvad fast nur die Hälfte. Im ersten Zyklus dreht sich die Rechnung um: Protons 24 Monate kosten weniger als die Hälfte von Mullvads 24 Monaten. Bei der Verlängerung dreht sie sich wieder um: 83,88 $ pro Jahr bei Proton gegenüber 65,64 $ bei Mullvad.",
         "Protons Preis ist ein Aktionspreis. Der Rabatt wird auf den Monatspreis berechnet, und jede Verlängerung kostet den an diesem Tag geltenden Preis. Mullvad rechnet in Euro ab (5 € im Monat, inklusive Mehrwertsteuer); der Dollarbetrag ist also nur die Umrechnung auf seiner Seite: Was auf Ihrer Karte landet, hängt vom Wechselkurs und von möglichen Gebühren Ihrer Bank ab.",
-        "Auf Protons öffentlicher Angebotsseite ist das 1-Jahres-Paket pro Monat günstiger (2,99 $) als das 2-Jahres-Paket (3,49 $). Erst das Partnerangebot macht die 2 Jahre am günstigsten (2,49 $ im Monat)."
+        "Auf Protons öffentlicher Angebotsseite ist das 1-Jahres-Paket pro Monat günstiger (2,99 $) als das 2-Jahres-Paket (3,49 $). Erst das Partnerangebot macht die 2 Jahre am günstigsten (2,49 $ im Monat).",
+        "Bei der Abfrage am 29.11.2026 zeigte die Währungsauswahl auf Protons öffentlichen Seiten die öffentlichen Tarife auch in Euro und Schweizer Franken mit denselben Listenbeträgen wie in US-Dollar (etwa 35,88 € bzw. CHF 35.88 im ersten Jahr von VPN Plus und 83,88 € bzw. CHF 83.88 bei der jährlichen Verlängerung); der 2-Jahres-Preis der Partnerseite wurde nur in US-Dollar und Real gelesen."
       ],
       "image": "/images/reviews/proton/proton-vpn-ou-mullvad-precos-usd.webp",
       "imageAlt": "Protons Preisseite auf Englisch und in Dollar mit dem monatlichen VPN-Plus-Tarif: 9,99 $ pro Monat, für den ersten Monat berechnet, danach Verlängerung zu 9,99 $ jeden Monat, ohne Rabatt.",
@@ -193,13 +194,16 @@
   "editorialNote": "Verfasst auf Grundlage der Preis- und Funktionsseiten von Proton und Mullvad, ohne eigenen Test beider VPNs. Der Link ist ein Affiliate-Link und kann uns eine Provision einbringen.",
   "relatedArticles": [
     {
+      "slug": "proton-vpn-oder-nordvpn"
+    },
+    {
       "slug": "lohnt-sich-proton-vpn"
     },
     {
-      "slug": "ist-proton-vpn-serioes"
+      "slug": "lohnt-sich-proton-unlimited"
     },
     {
-      "slug": "proton-vpn-kuendigen-rueckerstattung"
+      "slug": "ist-proton-vpn-serioes"
     },
     {
       "slug": "proton-black-friday-angebote"

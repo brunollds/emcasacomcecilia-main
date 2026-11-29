@@ -235,13 +235,16 @@
   "editorialNote": "أُعد المقال من صفحات الخطط والمساعدة لدى الشركتين، دون اختبار سرعة. رابط Proton رابط تسويق بالعمولة وقد نحصل منه على عمولة.",
   "relatedArticles": [
     {
+      "slug": "proton-vpn-or-mullvad-ar"
+    },
+    {
       "slug": "proton-vpn-worth-it-ar"
     },
     {
-      "slug": "proton-vpn-trust-ar"
+      "slug": "proton-unlimited-worth-it-ar"
     },
     {
-      "slug": "proton-vpn-refund-ar"
+      "slug": "proton-vpn-trust-ar"
     },
     {
       "slug": "proton-black-friday-ar"

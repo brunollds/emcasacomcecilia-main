@@ -19,7 +19,7 @@
   "metaDescription": "Proton VPN 安全吗？看公司是谁、审计检查了什么、免费套餐能不能信任，以及 VPN 无法防范哪些风险。",
   "publishedAt": "2026年11月17日",
   "publishedAtISO": "2026-11-17",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -120,7 +120,8 @@
       "heading": "如何联系 Proton 客服",
       "paragraphs": [
         "Proton 通过其网站上的[支持表单](https://protonvpn.com/support/contact)处理客服。帮助中心表示付费套餐包含优先支持和聊天。",
-        "遇到账单问题，请用持有该订阅的账户所使用的电子邮件地址写信，并保留购买凭证。如果你是在手机应用内订阅的，取消要由向你收款的应用商店处理。"
+        "遇到账单问题，请用持有该订阅的账户所使用的电子邮件地址写信，并保留购买凭证。如果你是在手机应用内订阅的，取消要由向你收款的应用商店处理。",
+        "在 Trustpilot 上，2026 年 11 月 29 日查阅的 protonvpn.com 主页在约一千条评价中得分为 2.0/5。该主页自 2019 年 7 月起已由企业认领，会邀请客户评价，并对 98% 的差评作出了回复（通常在 24 小时内）；这一比例统计的是平台上的回复率而非问题解决率，反映的是客服、应用和扣费方面的投诉，与无日志技术审计分属不同维度。"
       ]
     },
     {
@@ -165,16 +166,22 @@
     "sponsored": true
   },
   "affiliate": "proton",
-  "editorialNote": "本文依据 Proton 公布的页面与报告撰写。我们自己只使用过 Proton Mail。这个链接是联盟链接，可能为我们带来佣金。",
+  "editorialNote": "本文依据 Proton 公布的页面与报告以及 Trustpilot 的数据撰写。我们自己只使用过 Proton Mail。这个链接是联盟链接，可能为我们带来佣金。",
   "relatedArticles": [
+    {
+      "slug": "proton-vpn-worth-it-zh-hans"
+    },
+    {
+      "slug": "proton-vpn-or-mullvad-zh-hans"
+    },
+    {
+      "slug": "proton-vpn-vs-nordvpn-zh-hans"
+    },
     {
       "slug": "proton-vpn-refund-zh-hans"
     },
     {
       "slug": "proton-black-friday-zh-hans"
-    },
-    {
-      "slug": "proton-vpn-worth-it-zh-hans"
     }
   ]
 }

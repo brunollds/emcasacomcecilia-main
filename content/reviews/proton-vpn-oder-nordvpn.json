@@ -19,7 +19,7 @@
   "metaDescription": "Proton VPN oder NordVPN? Vergleichen Sie Gratis-Tarif, Gesamtbetrag im Voraus, Verlängerung, Gerichtsstand und 30 Tage Rückerstattung vor dem Abschluss.",
   "publishedAt": "27. November 2026",
   "publishedAtISO": "2026-11-27",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -98,7 +98,8 @@
       "postParagraphs": [
         "Im 2-Jahres-Tarif kostet NordVPNs Basic 20,97 $ mehr als Proton über unseren Link, deckt aber 3 Monate mehr ab. Diese Zusatzmonate sind ein echter Vorteil und fließen in die Spalte pro Monat ein. Trotzdem ist VPN Plus über unseren Link pro Monat günstiger (2,49 $ gegenüber 2,99 $). NordVPNs 1-Jahres-Tarif wirbt mit 4,99 $ im Monat plus 3 Zusatzmonaten, den Gesamtbetrag konnten wir aber nicht bestätigen; deshalb steht er nicht in der Tabelle.",
         "Die Verlängerung wiegt schwerer. Nach der ersten Laufzeit nennt Proton 83,88 $ für 12 Monate, umgerechnet 6,99 $ im Monat, und NordVPN 139,08 $ für 12 Monate, also 11,59 $ im Monat. Das sind 55,20 $ Unterschied pro Jahr, nach den genannten Preisen. Der Preis kann sich bis dahin ändern, und beide Seiten nennen den Verlängerungspreis schon heute.",
-        "Die 59,76 $ der Tabelle stammen von Protons Partnerseite, die unser Button öffnet: Das sind 24,00 $ weniger als die 83,76 $ für denselben 2-Jahres-Tarif auf der öffentlichen Seite, bei gleicher angekündigter Verlängerung von 83,88 $ pro Jahr. Zu den Preisen der öffentlichen Seite wäre NordVPNs 2-Jahres-Tarif günstiger (80,73 $), und Protons 1-Jahres-Tarif (35,88 $) bliebe der niedrigste Gesamtbetrag der Tabelle. Mehr zu den Aktionsangeboten in [Proton Black Friday](/de/reviews/proton-black-friday-angebote)."
+        "Die 59,76 $ der Tabelle stammen von Protons Partnerseite, die unser Button öffnet: Das sind 24,00 $ weniger als die 83,76 $ für denselben 2-Jahres-Tarif auf der öffentlichen Seite, bei gleicher angekündigter Verlängerung von 83,88 $ pro Jahr. Zu den Preisen der öffentlichen Seite wäre NordVPNs 2-Jahres-Tarif günstiger (80,73 $), und Protons 1-Jahres-Tarif (35,88 $) bliebe der niedrigste Gesamtbetrag der Tabelle. Mehr zu den Aktionsangeboten in [Proton Black Friday](/de/reviews/proton-black-friday-angebote).",
+        "Bei der Abfrage am 29.11.2026 zeigte die Währungsauswahl auf Protons öffentlichen Seiten die öffentlichen Tarife auch in Euro und Schweizer Franken mit denselben Listenbeträgen wie in US-Dollar (etwa 35,88 € bzw. CHF 35.88 im ersten Jahr von VPN Plus und 83,88 € bzw. CHF 83.88 bei der jährlichen Verlängerung); der 2-Jahres-Preis der Partnerseite wurde nur in US-Dollar und Real gelesen."
       ],
       "image": {
         "src": "/images/reviews/proton/proton-vpn-ou-nordvpn-precos-usd.webp",
@@ -235,13 +236,16 @@
   "editorialNote": "Verfasst auf Grundlage der Tarif- und Hilfeseiten beider Firmen, ohne Geschwindigkeitstest. Protons Link ist ein Affiliate-Link und kann uns eine Provision einbringen.",
   "relatedArticles": [
     {
+      "slug": "proton-vpn-oder-mullvad"
+    },
+    {
       "slug": "lohnt-sich-proton-vpn"
     },
     {
-      "slug": "ist-proton-vpn-serioes"
+      "slug": "lohnt-sich-proton-unlimited"
     },
     {
-      "slug": "proton-vpn-kuendigen-rueckerstattung"
+      "slug": "ist-proton-vpn-serioes"
     },
     {
       "slug": "proton-black-friday-angebote"

@@ -193,13 +193,16 @@
   "editorialNote": "依據 Proton 和 Mullvad 的價格頁與功能頁撰寫，沒有實際測試這兩款 VPN。這個連結是聯盟連結，可能為我們帶來佣金。",
   "relatedArticles": [
     {
+      "slug": "proton-vpn-vs-nordvpn-zh-hant"
+    },
+    {
       "slug": "proton-vpn-worth-it-zh-hant"
     },
     {
-      "slug": "proton-vpn-trust-zh-hant"
+      "slug": "proton-unlimited-worth-it-zh-hant"
     },
     {
-      "slug": "proton-vpn-refund-zh-hant"
+      "slug": "proton-vpn-trust-zh-hant"
     },
     {
       "slug": "proton-black-friday-zh-hant"

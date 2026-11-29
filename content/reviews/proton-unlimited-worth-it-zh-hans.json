@@ -19,7 +19,7 @@
   "metaDescription": "Proton Unlimited 值得买吗？包含内容、为何 Proton 不让两个 Plus 套餐放在同一账号，以及续订价格。",
   "publishedAt": "2026年11月27日",
   "publishedAtISO": "2026-11-27",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -101,6 +101,7 @@
         ]
       },
       "postParagraphs": [
+        "根据 2026 年 11 月 29 日查阅的 Proton 套餐对比表，AI 助手 Lumo Plus 单独销售；Proton Unlimited 和 Duo 仅包含受限的免费额度。",
         "我们自己的使用量不大：Proton Mail 用免费套餐，已经将近十年。"
       ]
     },
@@ -224,7 +225,7 @@
         "想与另一个人分摊，续订时 Duo 的每人费用比 Unlimited 低。",
         "Duo 和 Family 在家庭套餐页面。Duo 最多 2 位用户，2 TB，每月 14.99 美元，每 12 个月收 179.88 美元。Family 最多 6 位同住的人，3 TB，每月 23.99 美元，每 12 个月 287.88 美元。",
         "Unlimited 是 1 位用户的个人账号。Duo 适合与另一个人分摊套餐：每人每年 89.94 美元，低于 Unlimited 续订时的 119.88 美元，高于第一年的 77.88 美元（我们的计算）。我们没有比较 Duo 和 Family 各项服务与 Unlimited 的差异，只比了价格和空间；切换前请先在页面上确认。",
-        "Proton 不卖 Unlimited 的终身套餐。在一篇谈终身账号的博客文章中，该公司表示这种账号不开放购买，只在年底慈善抽奖中送出。在售的是 Proton Pass + SimpleLogin Lifetime（199 美元），涵盖 Pass 和 SimpleLogin，不是 Unlimited。"
+        "Proton 不卖 Unlimited 的终身套餐。在一篇谈终身账号的博客文章中，该公司表示这种账号不开放购买，只在年底慈善抽奖中送出。按 2026 年 11 月 29 日查阅的 Proton 支持页面，当时提供的是面向个人账户的 Proton Pass + SimpleLogin Lifetime，一次性付款 199 美元（支持美元、欧元或瑞士法郎），仅涵盖 Pass 和 SimpleLogin，不包括 Unlimited。"
       ]
     },
     {
@@ -269,7 +270,7 @@
       "bullets": [
         "可以在同一账号订阅 VPN Plus 和 Mail Plus 吗？不行。Proton 表示一个账号不能有两个 Plus 套餐；想两者都付费，做法是 Unlimited，它包含最多 10 台设备的付费 VPN。",
         "Proton Unlimited 有折扣优惠码吗？没有优惠码。折扣直接显示在套餐价格上，以月费为基准计算，续订金额就在旁边。",
-        "Proton Unlimited 有终身套餐吗？Proton 表示不销售。终身账号只在年底慈善抽奖中送出，在售的 Lifetime 仅限 Pass 和 SimpleLogin。",
+        "Proton Unlimited 有终身套餐吗？Proton 表示不销售。终身账号只在年底慈善抽奖中送出；按 2026 年 11 月 29 日查阅的支持页面，当时提供的 Lifetime 仅限 Pass 和 SimpleLogin（199 美元）。",
         "取消后我的文件会怎样？据 Proton 的常见问题，取消就是在控制台降级。你仍可访问，但超出新套餐上限的内容必须删除；额度满了，账号就收不到邮件，也无法上传文件。",
         "30 天退款如何运作？依条款，仅适用于首次购买、每位用户一次，申请与取消都必须在期限内；申请通过支持表单，且只适用于直接向 Proton 订阅的套餐。"
       ]
@@ -291,6 +292,9 @@
     },
     {
       "slug": "proton-black-friday-zh-hans"
+    },
+    {
+      "slug": "proton-vpn-vs-nordvpn-zh-hans"
     },
     {
       "slug": "proton-vpn-refund-zh-hans"

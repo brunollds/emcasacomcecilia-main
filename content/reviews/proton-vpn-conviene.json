@@ -19,7 +19,7 @@
   "metaDescription": "Proton VPN conviene? Gratis o Plus: il nostro link offre 24 mesi a $59.76, poi $83.88 all'anno. Confronta funzioni e condizioni.",
   "publishedAt": "17 novembre 2026",
   "publishedAtISO": "2026-11-17",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -113,7 +113,8 @@
     {
       "heading": "Quanto costa VPN Plus",
       "paragraphs": [
-        "Questi erano i prezzi sulle pagine di Proton il 17 novembre 2026, con la valuta impostata in dollari statunitensi. La cifra in evidenza è quella \"al mese\", ma l'addebito riguarda l'intero periodo, in anticipo. Il piano da 1 anno era al prezzo della campagna Black Friday."
+        "Questi erano i prezzi sulle pagine di Proton il 17 novembre 2026, con la valuta impostata in dollari statunitensi. La cifra in evidenza è quella \"al mese\", ma l'addebito riguarda l'intero periodo, in anticipo. Il piano da 1 anno era al prezzo della campagna Black Friday.",
+        "Nella lettura del 29/11/2026, il selettore delle pagine pubbliche di Proton mostrava anche i prezzi in euro con le stesse cifre di listino dei piani pubblici in dollari (ad esempio 35,88 € nel primo anno di VPN Plus e 83,88 € al rinnovo annuale); il prezzo da 2 anni della pagina partner è stato letto solo in dollari e real."
       ],
       "comparisonTable": {
         "caption": "VPN Plus nelle pagine dei prezzi, delle offerte pubbliche e partner di Proton, in dollari statunitensi. Conferma valuta e importi al pagamento.",
@@ -225,13 +226,19 @@
   "editorialNote": "Scritto a partire dalle pagine dei piani e dai termini di Proton, senza prova diretta. Il link è di affiliazione e può generare una commissione.",
   "relatedArticles": [
     {
-      "slug": "proton-vpn-e-affidabile"
+      "slug": "proton-unlimited-conviene"
+    },
+    {
+      "slug": "proton-vpn-o-nordvpn-confronto"
+    },
+    {
+      "slug": "proton-vpn-o-mullvad-it"
     },
     {
       "slug": "black-friday-proton-offerte"
     },
     {
-      "slug": "proton-vpn-rimborso-come-disdire"
+      "slug": "proton-vpn-e-affidabile"
     }
   ],
   "decision": {

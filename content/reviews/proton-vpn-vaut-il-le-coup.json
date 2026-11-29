@@ -19,7 +19,7 @@
   "metaDescription": "Proton VPN vaut-il le coup ? Gratuit ou Plus : notre lien propose 24 mois à 59,76 $, puis 83,88 $ par an. Comparez fonctions et conditions.",
   "publishedAt": "17 novembre 2026",
   "publishedAtISO": "2026-11-17",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -113,7 +113,8 @@
     {
       "heading": "Ce que coûte VPN Plus",
       "paragraphs": [
-        "Voici les prix affichés sur les pages de Proton le 17 novembre 2026, avec la devise réglée sur le dollar américain. Le chiffre mis en avant est celui « par mois », mais le prélèvement porte sur toute la période, payée d'avance. L'offre d'un an était au prix de la campagne Black Friday."
+        "Voici les prix affichés sur les pages de Proton le 17 novembre 2026, avec la devise réglée sur le dollar américain. Le chiffre mis en avant est celui « par mois », mais le prélèvement porte sur toute la période, payée d'avance. L'offre d'un an était au prix de la campagne Black Friday.",
+        "Lors de la lecture du 29/11/2026, le sélecteur des pages publiques de Proton affichait aussi les tarifs en euros avec les mêmes montants catalogue que les offres publiques en dollars (par exemple 35,88 € la première année de VPN Plus et 83,88 € au renouvellement annuel) ; le tarif de 2 ans de la page partenaires n'a été lu qu'en dollars et en réaux."
       ],
       "comparisonTable": {
         "caption": "VPN Plus sur les pages des tarifs, des offres publiques et des partenaires de Proton, en dollars américains. Vérifiez devise et montants au paiement.",
@@ -225,13 +226,19 @@
   "editorialNote": "Rédigé à partir des pages des offres et des conditions de Proton, sans test pratique. Le lien est un lien d'affiliation et peut générer une commission.",
   "relatedArticles": [
     {
-      "slug": "proton-vpn-est-il-fiable"
+      "slug": "proton-unlimited-vaut-il-le-coup"
+    },
+    {
+      "slug": "proton-vpn-ou-nordvpn-comparatif"
+    },
+    {
+      "slug": "proton-vpn-ou-mullvad-fr"
     },
     {
       "slug": "black-friday-proton-offres"
     },
     {
-      "slug": "proton-vpn-remboursement-resilier"
+      "slug": "proton-vpn-est-il-fiable"
     }
   ],
   "decision": {

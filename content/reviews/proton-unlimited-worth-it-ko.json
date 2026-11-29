@@ -19,7 +19,7 @@
   "metaDescription": "Proton Unlimited 가치가 있을까요? 포함 내용, Plus 두 개를 한 계정에 못 묶는 이유, 갱신 가격을 정리했습니다.",
   "publishedAt": "2026년 11월 27일",
   "publishedAtISO": "2026-11-27",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -101,6 +101,7 @@
         ]
       },
       "postParagraphs": [
+        "2026년 11월 29일에 확인한 Proton 요금제 비교표에서 AI 비서 Lumo Plus는 별도 판매 상품이며, Proton Unlimited와 Duo에는 제한된 무료 이용만 포함됩니다.",
         "저희 사용 경험은 크지 않습니다. Proton Mail을 무료 플랜으로 거의 10년째 쓰고 있습니다."
       ]
     },
@@ -224,7 +225,7 @@
         "한 사람과 더 나눠 쓴다면 갱신 시 1인당 비용은 Duo가 Unlimited보다 쌉니다.",
         "Duo와 Family는 가족용 플랜 페이지에 있습니다. Duo는 최대 2명, 2TB이며 월 $14.99, 12개월마다 $179.88이 결제됩니다. Family는 함께 사는 최대 6명, 3TB이며 월 $23.99, 12개월마다 $287.88입니다.",
         "Unlimited는 사용자 1명의 개인 계정입니다. Duo는 한 사람과 패키지를 나눌 때 의미가 있습니다. 1인당 연 $89.94로, 갱신 때 Unlimited의 $119.88보다 낮고 첫해 $77.88보다는 높습니다(저희 계산). Duo와 Family에서 각 서비스가 무엇을 제공하는지는 Unlimited와 비교하지 않았고 가격과 공간만 보았습니다. 바꾸기 전에 페이지에서 확인하세요.",
-        "Proton은 Unlimited 평생 플랜을 팔지 않습니다. 평생 계정을 다룬 블로그 글에서 회사는 이 계정을 구매할 수 없고 연말 자선 추첨으로만 나온다고 밝힙니다. 판매 중인 것은 Pass와 SimpleLogin만 포함하는 Proton Pass + SimpleLogin Lifetime($199)이며 Unlimited가 아닙니다."
+        "Proton은 Unlimited 평생 플랜을 팔지 않습니다. 평생 계정을 다룬 블로그 글에서 회사는 이 계정을 구매할 수 없고 연말 자선 추첨으로만 나온다고 밝힙니다. 2026년 11월 29일 확인 기준으로는 Proton 고객지원 페이지에서 개인 계정용 Proton Pass + SimpleLogin Lifetime을 일시불 $199(달러·유로·스위스프랑 결제 지원)에 안내하고 있었으며, Pass와 SimpleLogin만 포함하고 Unlimited는 해당하지 않습니다."
       ]
     },
     {
@@ -269,7 +270,7 @@
       "bullets": [
         "VPN Plus와 Mail Plus를 한 계정에서 구독할 수 있나요? 아니요. Proton은 한 계정에 Plus 플랜 두 개를 둘 수 없다고 합니다. 둘 다 유료로 쓰려면 최대 10대 기기의 유료 VPN을 포함한 Unlimited가 길입니다.",
         "Proton Unlimited 할인 쿠폰이 있나요? 쿠폰은 없습니다. 할인은 월 가격 기준으로 계산되어 플랜 가격에 바로 반영되고, 갱신 금액이 옆에 함께 표시됩니다.",
-        "Proton Unlimited 평생 플랜이 있나요? Proton은 팔지 않는다고 합니다. 평생 계정은 연말 자선 추첨으로만 나오고, 판매 중인 Lifetime은 Pass와 SimpleLogin 전용입니다.",
+        "Proton Unlimited 평생 플랜이 있나요? Proton은 팔지 않는다고 합니다. 평생 계정은 연말 자선 추첨으로만 나오고, 2026년 11월 29일 확인 시 고객지원 페이지에서 안내된 Lifetime은 Pass와 SimpleLogin 전용($199)이었습니다.",
         "해지하면 파일은 어떻게 되나요? Proton FAQ에 따르면 해지는 대시보드에서 다운그레이드하는 것입니다. 접속은 유지되지만 새 플랜 한도를 넘는 것은 삭제해야 하며, 한도가 가득 차면 계정은 이메일을 받지도 파일을 올리지도 못합니다.",
         "30일 환불은 어떻게 되나요? 약관상 최초 구매에 한해 사용자당 한 번이고, 요청과 해지 모두 기간 안에 해야 합니다. 요청은 지원 양식으로 하며 Proton과 직접 한 구독에만 해당합니다."
       ]
@@ -291,6 +292,9 @@
     },
     {
       "slug": "proton-black-friday-ko"
+    },
+    {
+      "slug": "proton-vpn-vs-nordvpn-ko"
     },
     {
       "slug": "proton-vpn-refund-ko"

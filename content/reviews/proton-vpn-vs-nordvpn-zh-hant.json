@@ -235,13 +235,16 @@
   "editorialNote": "依兩家公司的方案與說明頁面撰寫，沒有做速度測試。Proton 的連結是聯盟連結，可能為我們帶來佣金。",
   "relatedArticles": [
     {
+      "slug": "proton-vpn-or-mullvad-zh-hant"
+    },
+    {
       "slug": "proton-vpn-worth-it-zh-hant"
     },
     {
-      "slug": "proton-vpn-trust-zh-hant"
+      "slug": "proton-unlimited-worth-it-zh-hant"
     },
     {
-      "slug": "proton-vpn-refund-zh-hant"
+      "slug": "proton-vpn-trust-zh-hant"
     },
     {
       "slug": "proton-black-friday-zh-hant"

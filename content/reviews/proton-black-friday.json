@@ -244,13 +244,19 @@
   "editorialNote": "Written from Proton's pricing pages and terms. We have no coupon of our own. The link is an affiliate link and may earn a commission.",
   "relatedArticles": [
     {
+      "slug": "is-proton-unlimited-worth-it"
+    },
+    {
+      "slug": "is-proton-vpn-worth-it"
+    },
+    {
+      "slug": "proton-vpn-vs-nordvpn"
+    },
+    {
       "slug": "is-proton-vpn-safe"
     },
     {
       "slug": "proton-vpn-refund-how-to-cancel"
-    },
-    {
-      "slug": "is-proton-vpn-worth-it"
     }
   ],
   "decision": {

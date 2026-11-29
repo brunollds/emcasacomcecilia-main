@@ -19,7 +19,7 @@
   "metaDescription": "Con il nostro link, VPN Plus costa $59.76 per i primi 24 mesi. Confrontalo con $71.76 nella pagina offerte di Proton e controlla il rinnovo annunciato.",
   "publishedAt": "17 novembre 2026",
   "publishedAtISO": "2026-11-17",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -183,7 +183,8 @@
       "postParagraphs": [
         "Il piano da 1 anno chiede meno soldi oggi e va bene per chi vuole provare il servizio a pagamento e magari annullare prima del rinnovo. Se l'abbonamento arriva a un secondo anno, il solo rinnovo costa più dell'intero piano da 2 anni della pagina partner.",
         "Il piano da due anni è adatto a chi vuole le funzioni a pagamento di Plus e prevede di usarle per tutta la durata. Per questo profilo, il nostro link aveva il totale più basso fra le opzioni confrontate; il piano gratuito resta un'opzione per chi non ha bisogno di quelle funzioni.",
-        "Per Proton Unlimited, la pagina partner offriva il piano da 1 anno a $77.88, con rinnovo a $119.88 ogni 12 mesi."
+        "Per Proton Unlimited, la pagina partner offriva il piano da 1 anno a $77.88, con rinnovo a $119.88 ogni 12 mesi.",
+        "Nella lettura del 29/11/2026, il selettore delle pagine pubbliche di Proton mostrava anche i prezzi in euro con le stesse cifre di listino dei piani pubblici in dollari (ad esempio 35,88 € nel primo anno di VPN Plus e 83,88 € al rinnovo annuale); il prezzo da 2 anni della pagina partner è stato letto solo in dollari e real."
       ],
       "emphasis": "Dai numeri della tabella, per chi vuole VPN Plus per i due anni interi, la scelta è il piano da 2 anni dal nostro link, perché somma $59.76 in 24 mesi, contro $119.76 del piano da 1 anno con un rinnovo."
     },
@@ -244,13 +245,19 @@
   "editorialNote": "Scritto a partire dalle pagine dei prezzi e dai termini di Proton. Non abbiamo un coupon nostro. Il link è di affiliazione e può generare una commissione.",
   "relatedArticles": [
     {
+      "slug": "proton-unlimited-conviene"
+    },
+    {
+      "slug": "proton-vpn-conviene"
+    },
+    {
+      "slug": "proton-vpn-o-nordvpn-confronto"
+    },
+    {
       "slug": "proton-vpn-e-affidabile"
     },
     {
       "slug": "proton-vpn-rimborso-come-disdire"
-    },
-    {
-      "slug": "proton-vpn-conviene"
     }
   ],
   "decision": {

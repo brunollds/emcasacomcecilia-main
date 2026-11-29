@@ -19,7 +19,7 @@
   "metaDescription": "Ist Proton VPN seriös? Wer die Firma ist, was die Audits geprüft haben, ob dem kostenlosen Tarif zu trauen ist und wovor ein VPN nicht schützt.",
   "publishedAt": "17. November 2026",
   "publishedAtISO": "2026-11-17",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -120,7 +120,8 @@
       "heading": "So erreichen Sie den Proton-Support",
       "paragraphs": [
         "Proton wickelt den Support über das [Support-Formular](https://protonvpn.com/support/contact) auf seiner Website ab. Das Hilfe-Center sagt, dass kostenpflichtige Tarife Prioritäts-Support und Chat enthalten.",
-        "Schreiben Sie bei Fragen zur Abrechnung von der E-Mail-Adresse des Kontos, das das Abonnement hält, und bewahren Sie den Kaufbeleg auf. Wenn Sie in der Telefon-App abonniert haben, kümmert sich der Store, der Ihnen die Rechnung gestellt hat, um die Kündigung."
+        "Schreiben Sie bei Fragen zur Abrechnung von der E-Mail-Adresse des Kontos, das das Abonnement hält, und bewahren Sie den Kaufbeleg auf. Wenn Sie in der Telefon-App abonniert haben, kümmert sich der Store, der Ihnen die Rechnung gestellt hat, um die Kündigung.",
+        "Auf Trustpilot zeigte das am 29.11.2026 gelesene Profil protonvpn.com eine Bewertung von 2,0 von 5 bei rund tausend Bewertungen. Es handelt sich um ein beanspruchtes Profil (seit Juli 2019), das Kunden um Bewertungen bittet und auf 98 % der negativen Bewertungen geantwortet hat, meist innerhalb von 24 Stunden; diese Quote misst die dort veröffentlichten Antworten, nicht die gelösten Fälle, und spiegelt Beschwerden zu Support, App und Abrechnung wider, getrennt vom technischen No-Logs-Audit."
       ]
     },
     {
@@ -165,16 +166,22 @@
     "sponsored": true
   },
   "affiliate": "proton",
-  "editorialNote": "Verfasst auf Grundlage der von Proton veröffentlichten Seiten und Berichte. Unsere eigene Nutzung beschränkt sich auf Proton Mail. Der Link ist ein Affiliate-Link und kann uns eine Provision einbringen.",
+  "editorialNote": "Verfasst auf Grundlage der von Proton veröffentlichten Seiten und Berichte sowie der Daten auf Trustpilot. Unsere eigene Nutzung beschränkt sich auf Proton Mail. Der Link ist ein Affiliate-Link und kann uns eine Provision einbringen.",
   "relatedArticles": [
+    {
+      "slug": "lohnt-sich-proton-vpn"
+    },
+    {
+      "slug": "proton-vpn-oder-mullvad"
+    },
+    {
+      "slug": "proton-vpn-oder-nordvpn"
+    },
     {
       "slug": "proton-vpn-kuendigen-rueckerstattung"
     },
     {
       "slug": "proton-black-friday-angebote"
-    },
-    {
-      "slug": "lohnt-sich-proton-vpn"
     }
   ]
 }

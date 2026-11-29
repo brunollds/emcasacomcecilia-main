@@ -235,13 +235,16 @@
   "editorialNote": "両社のプランページとヘルプページをもとに作成しました。速度テストは行っていません。Protonのリンクはアフィリエイトリンクで、紹介料を受け取る場合があります。",
   "relatedArticles": [
     {
+      "slug": "proton-vpn-or-mullvad-ja"
+    },
+    {
       "slug": "proton-vpn-worth-it-ja"
     },
     {
-      "slug": "proton-vpn-trust-ja"
+      "slug": "proton-unlimited-worth-it-ja"
     },
     {
-      "slug": "proton-vpn-refund-ja"
+      "slug": "proton-vpn-trust-ja"
     },
     {
       "slug": "proton-black-friday-ja"

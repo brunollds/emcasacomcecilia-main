@@ -19,7 +19,7 @@
   "metaDescription": "Is Proton VPN safe? See who the company is, what the audits checked, whether the free plan can be trusted and what a VPN does not protect you from.",
   "publishedAt": "November 17, 2026",
   "publishedAtISO": "2026-11-17",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -120,7 +120,8 @@
       "heading": "How to reach Proton support",
       "paragraphs": [
         "Proton handles support through the [support form](https://protonvpn.com/support/contact) on its website. The help center says paid plans include priority support and chat.",
-        "For billing questions, write from the email address of the account that holds the subscription and keep the proof of purchase. If you subscribed inside the phone app, the store that billed you is the one that handles the cancellation."
+        "For billing questions, write from the email address of the account that holds the subscription and keep the proof of purchase. If you subscribed inside the phone app, the store that billed you is the one that handles the cancellation.",
+        "On Trustpilot, the protonvpn.com profile read on November 29, 2026 showed a score of 2.0 out of 5 across about a thousand reviews. It is a claimed profile (since July 2019) that invites customers to leave reviews and replied to 98% of negative reviews, typically within 24 hours; that rate counts replies posted on the platform rather than resolved cases, and reflects support, app and billing complaints separate from the technical no-logs audit."
       ]
     },
     {
@@ -165,16 +166,22 @@
     "sponsored": true
   },
   "affiliate": "proton",
-  "editorialNote": "Written from the pages and reports published by Proton. Our own use is limited to Proton Mail. The link is an affiliate link and may earn a commission.",
+  "editorialNote": "Written from the pages and reports published by Proton and data from Trustpilot. Our own use is limited to Proton Mail. The link is an affiliate link and may earn a commission.",
   "relatedArticles": [
+    {
+      "slug": "is-proton-vpn-worth-it"
+    },
+    {
+      "slug": "proton-vpn-or-mullvad"
+    },
+    {
+      "slug": "proton-vpn-vs-nordvpn"
+    },
     {
       "slug": "proton-vpn-refund-how-to-cancel"
     },
     {
       "slug": "proton-black-friday"
-    },
-    {
-      "slug": "is-proton-vpn-worth-it"
     }
   ]
 }

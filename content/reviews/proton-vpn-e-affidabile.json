@@ -19,7 +19,7 @@
   "metaDescription": "Proton VPN è affidabile? Chi è l'azienda, cosa hanno controllato gli audit, se il piano gratuito è credibile e da cosa una VPN non ti protegge.",
   "publishedAt": "17 novembre 2026",
   "publishedAtISO": "2026-11-17",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -120,7 +120,8 @@
       "heading": "Come contattare l'assistenza di Proton",
       "paragraphs": [
         "Proton gestisce l'assistenza tramite il [modulo di assistenza](https://protonvpn.com/support/contact) sul suo sito. Il centro assistenza dice che i piani a pagamento includono assistenza prioritaria e chat.",
-        "Per le questioni di fatturazione, scrivi dall'indirizzo email dell'account che ha l'abbonamento e conserva la prova d'acquisto. Se ti sei abbonato dentro l'app del telefono, lo store che ha effettuato l'addebito è quello che gestisce la disdetta."
+        "Per le questioni di fatturazione, scrivi dall'indirizzo email dell'account che ha l'abbonamento e conserva la prova d'acquisto. Se ti sei abbonato dentro l'app del telefono, lo store che ha effettuato l'addebito è quello che gestisce la disdetta.",
+        "Su Trustpilot, il profilo protonvpn.com consultato il 29/11/2026 mostrava un punteggio di 2,0 su 5 su circa mille recensioni. È un profilo rivendicato (da luglio 2019) che invita i clienti a lasciare recensioni e ha risposto al 98% di quelle negative, di solito entro 24 ore; questa percentuale misura le risposte pubblicate sulla piattaforma, non i casi risolti, e riflette segnalazioni su assistenza, app e addebiti distinte dall'audit tecnico dei log."
       ]
     },
     {
@@ -165,16 +166,22 @@
     "sponsored": true
   },
   "affiliate": "proton",
-  "editorialNote": "Scritto a partire dalle pagine e dai report pubblicati da Proton. Il nostro uso personale è limitato a Proton Mail. Il link è di affiliazione e può generare una commissione.",
+  "editorialNote": "Scritto a partire dalle pagine e dai report pubblicati da Proton e dai dati di Trustpilot. Il nostro uso personale è limitato a Proton Mail. Il link è di affiliazione e può generare una commissione.",
   "relatedArticles": [
+    {
+      "slug": "proton-vpn-conviene"
+    },
+    {
+      "slug": "proton-vpn-o-mullvad-it"
+    },
+    {
+      "slug": "proton-vpn-o-nordvpn-confronto"
+    },
     {
       "slug": "proton-vpn-rimborso-come-disdire"
     },
     {
       "slug": "black-friday-proton-offerte"
-    },
-    {
-      "slug": "proton-vpn-conviene"
     }
   ]
 }

@@ -19,7 +19,7 @@
   "metaDescription": "¿Vale la pena Proton Unlimited? Qué incluye, por qué Proton no junta dos planes Plus en una cuenta y cuánto cuesta el paquete en la renovación.",
   "publishedAt": "27 de noviembre de 2026",
   "publishedAtISO": "2026-11-27",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -101,6 +101,7 @@
         ]
       },
       "postParagraphs": [
+        "En la comparativa de planes de Proton leída el 29/11/2026, el asistente de IA Lumo Plus se vende por separado; Proton Unlimited y Duo traen solo el acceso gratuito limitado.",
         "Nuestra referencia de uso es pequeña: usamos Proton Mail, en el plan gratuito, desde hace casi diez años."
       ]
     },
@@ -108,7 +109,8 @@
       "heading": "La cuenta: un plan Plus, el paquete VPN y Pass o Unlimited",
       "paragraphs": [
         "Antes de la cuenta, la regla: Proton no permite tener dos planes Plus en la misma cuenta. El centro de ayuda de Proton VPN pone el ejemplo de VPN Plus con Mail Plus y señala Unlimited para quien quiere las funciones de pago de varios servicios. En una sola cuenta, la elección es entre un Plus, el paquete VPN x Pass Plus de la página de ofertas y Unlimited.",
-        "Los precios de abajo son los de las páginas de Proton, en dólares estadounidenses, con el precio de Black Friday del primer año y el valor de la renovación al lado. Cada plan se cobra por el periodo completo, de una vez, y el descuento se calcula sobre el precio mensual."
+        "Los precios de abajo son los de las páginas de Proton, en dólares estadounidenses, con el precio de Black Friday del primer año y el valor de la renovación al lado. Cada plan se cobra por el periodo completo, de una vez, y el descuento se calcula sobre el precio mensual.",
+        "En la lectura del 29/11/2026, el selector de las páginas públicas de Proton también mostraba precios en euros con las mismas cifras de tabla que los planes públicos en dólares (por ejemplo, 77,88 € en el primer año de Unlimited y 119,88 € en su renovación anual); el precio de 2 años de VPN Plus de la página de socios solo se leyó en dólares y reales."
       ],
       "comparisonTable": {
         "caption": "Precios del 27/11/2026, de Black Friday, con la renovación al lado. Las sumas de planes sueltos son cuenta nuestra y requieren cuentas separadas.",
@@ -224,7 +226,7 @@
         "Para compartir con una persona más, Duo sale más barato por persona que Unlimited en la renovación.",
         "Duo y Family aparecen en la página de planes para familias. Duo atiende hasta 2 usuarios, tiene 2 TB y cuesta $14.99 al mes, o $179.88 cobrados cada 12 meses. Family atiende hasta 6 personas que viven juntas, tiene 3 TB y cuesta $23.99 al mes, o $287.88 cada 12 meses.",
         "Unlimited es una cuenta individual de 1 usuario. Duo tiene sentido para compartir el paquete con una persona más: por persona, sale a $89.94 al año, por debajo de los $119.88 de Unlimited en la renovación y por encima de los $77.88 del primer año (cuenta nuestra). No comparamos lo que cada servicio entrega en Duo y en Family con Unlimited, solo el precio y el espacio; confírmalo en la página antes de cambiar.",
-        "Proton no vende un plan vitalicio de Unlimited. En un texto de su blog sobre la cuenta vitalicia, la empresa dice que la cuenta no está disponible para comprar y solo sale en la rifa benéfica de fin de año. Lo que se vende es Proton Pass + SimpleLogin Lifetime, a $199, que cubre Pass y SimpleLogin, y no Unlimited."
+        "Proton no vende un plan vitalicio de Unlimited. En un texto de su blog sobre la cuenta vitalicia, la empresa dice que la cuenta no está disponible para comprar y solo sale en la rifa benéfica de fin de año. En la consulta del 29/11/2026, la página de soporte de Proton ofrecía el paquete Proton Pass + SimpleLogin Lifetime por un pago único de $199 (disponible en dólares, euros o francos suizos para cuentas individuales), que cubre solo Pass y SimpleLogin, y no Unlimited."
       ]
     },
     {
@@ -269,7 +271,7 @@
       "bullets": [
         "¿Se puede contratar VPN Plus y Mail Plus en la misma cuenta? No. Proton dice que una cuenta no puede tener dos planes Plus; para tener los dos de pago, el camino es Unlimited, que incluye la VPN de pago con hasta 10 dispositivos.",
         "¿Existe cupón de descuento para Proton Unlimited? No hay cupón. El descuento aparece directamente en el precio del plan, calculado sobre el mensual, y el valor de la renovación viene al lado.",
-        "¿Existe un Proton Unlimited vitalicio? Proton dice que no lo vende. La cuenta vitalicia solo sale en la rifa benéfica de fin de año, y el Lifetime a la venta es solo de Pass y SimpleLogin.",
+        "¿Existe un Proton Unlimited vitalicio? Proton dice que no lo vende. La cuenta vitalicia solo sale en la rifa benéfica de fin de año; en la consulta del 29/11/2026, la página de soporte ofrecía únicamente Proton Pass + SimpleLogin Lifetime a $199.",
         "¿Qué pasa con mis archivos si cancelo? Según las preguntas frecuentes de Proton, cancelar es hacer un downgrade en el panel. Mantienes el acceso, pero tienes que borrar lo que exceda el límite del plan nuevo; con el límite lleno, la cuenta no recibe correo ni sube archivos.",
         "¿Cómo funciona el reembolso de 30 días? Según los términos, vale para la compra inicial, una vez por usuario, y la solicitud y la cancelación tienen que hacerse dentro del plazo; la solicitud se hace por el formulario de soporte y solo vale para una suscripción hecha directamente con Proton."
       ]
@@ -291,6 +293,9 @@
     },
     {
       "slug": "black-friday-proton-ofertas"
+    },
+    {
+      "slug": "proton-vpn-o-nordvpn"
     },
     {
       "slug": "proton-vpn-reembolso-cancelar-suscripcion"

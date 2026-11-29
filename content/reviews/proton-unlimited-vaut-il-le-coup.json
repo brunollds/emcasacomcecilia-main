@@ -19,7 +19,7 @@
   "metaDescription": "Proton Unlimited vaut-il le coup ? Contenu, pourquoi Proton ne cumule pas deux offres Plus sur un compte, et coût de l'offre au renouvellement.",
   "publishedAt": "27 novembre 2026",
   "publishedAtISO": "2026-11-27",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -101,6 +101,7 @@
         ]
       },
       "postParagraphs": [
+        "Dans le comparatif des offres de Proton lu le 29/11/2026, l'assistant d'IA Lumo Plus est vendu à part ; Proton Unlimited et Duo n'incluent que l'accès gratuit limité.",
         "Notre référence d'usage est modeste : nous utilisons Proton Mail, en offre gratuite, depuis presque dix ans."
       ]
     },
@@ -108,7 +109,8 @@
       "heading": "Le calcul : une offre Plus, le pack VPN et Pass ou Unlimited",
       "paragraphs": [
         "Avant le calcul, la règle : Proton n'autorise pas deux offres Plus sur le même compte. Le centre d'aide de Proton VPN donne l'exemple de VPN Plus avec Mail Plus et oriente vers Unlimited ceux qui veulent les fonctions payantes de plusieurs services. Sur un seul compte, le choix se fait entre un Plus, le pack VPN x Pass Plus de la page des promotions et Unlimited.",
-        "Les prix ci-dessous sont ceux des pages de Proton, en dollars américains, avec le prix Black Friday de la première année et le montant du renouvellement à côté. Chaque offre est facturée pour toute la période, en une fois, et la réduction est calculée sur le prix mensuel."
+        "Les prix ci-dessous sont ceux des pages de Proton, en dollars américains, avec le prix Black Friday de la première année et le montant du renouvellement à côté. Chaque offre est facturée pour toute la période, en une fois, et la réduction est calculée sur le prix mensuel.",
+        "Lors de la lecture du 29/11/2026, le sélecteur des pages publiques de Proton affichait aussi les tarifs en euros avec les mêmes montants catalogue que les offres publiques en dollars (par exemple 77,88 € la première année d'Unlimited et 119,88 € au renouvellement annuel) ; le tarif de 2 ans de VPN Plus sur la page partenaires n'a été lu qu'en dollars et en réaux."
       ],
       "comparisonTable": {
         "caption": "Prix du 27/11/2026, Black Friday, avec le renouvellement à côté. Les sommes d'offres à l'unité sont notre calcul et supposent des comptes séparés.",
@@ -224,7 +226,7 @@
         "Pour partager avec une personne de plus, Duo revient moins cher par personne qu'Unlimited au renouvellement.",
         "Duo et Family figurent sur la page des offres pour les familles. Duo accueille jusqu'à 2 utilisateurs, offre 2 To et coûte 14,99 $ par mois, ou 179,88 $ facturés tous les 12 mois. Family accueille jusqu'à 6 personnes vivant ensemble, offre 3 To et coûte 23,99 $ par mois, ou 287,88 $ tous les 12 mois.",
         "Unlimited est un compte individuel pour 1 utilisateur. Duo a du sens pour partager l'offre avec une personne de plus : par personne, il revient à 89,94 $ par an, sous les 119,88 $ d'Unlimited au renouvellement et au-dessus des 77,88 $ de la première année (calcul de notre fait). Nous n'avons pas comparé ce que chaque service apporte dans Duo et Family par rapport à Unlimited, seulement le prix et l'espace ; vérifiez sur la page avant de changer.",
-        "Proton ne vend pas de formule à vie d'Unlimited. Dans un article de son blog sur le compte à vie, l'entreprise dit que le compte n'est pas disponible à l'achat et ne sort que lors de la tombola caritative de fin d'année. Ce qui est en vente, c'est Proton Pass + SimpleLogin Lifetime, à 199 $, qui couvre Pass et SimpleLogin, et non Unlimited."
+        "Proton ne vend pas de formule à vie d'Unlimited. Dans un article de son blog sur le compte à vie, l'entreprise dit que le compte n'est pas disponible à l'achat et ne sort que lors de la tombola caritative de fin d'année. Lors de la consultation du 29/11/2026, la page d'assistance de Proton proposait l'offre Proton Pass + SimpleLogin Lifetime pour un paiement unique de 199 $ (disponible en dollars, en euros ou en francs suisses pour les comptes individuels), qui couvre uniquement Pass et SimpleLogin, et non Unlimited."
       ]
     },
     {
@@ -269,7 +271,7 @@
       "bullets": [
         "Peut-on souscrire VPN Plus et Mail Plus sur le même compte ? Non. Proton indique qu'un compte ne peut pas avoir deux offres Plus ; pour avoir les deux payants, la voie est Unlimited, qui inclut le VPN payant avec jusqu'à 10 appareils.",
         "Existe-t-il un coupon de réduction pour Proton Unlimited ? Il n'y a pas de coupon. La réduction apparaît directement dans le prix de l'offre, calculée sur le mensuel, et le montant du renouvellement figure à côté.",
-        "Existe-t-il un Proton Unlimited à vie ? Proton dit ne pas en vendre. Le compte à vie ne sort que lors de la tombola caritative de fin d'année, et le Lifetime en vente ne concerne que Pass et SimpleLogin.",
+        "Existe-t-il un Proton Unlimited à vie ? Proton dit ne pas en vendre. Le compte à vie ne sort que lors de la tombola caritative de fin d'année ; lors de la consultation du 29/11/2026, la page d'assistance ne proposait que Proton Pass + SimpleLogin Lifetime à 199 $.",
         "Que deviennent mes fichiers si je résilie ? Selon la FAQ de Proton, résilier revient à faire un downgrade dans le tableau de bord. Vous gardez l'accès, mais devez supprimer ce qui dépasse la limite de la nouvelle offre ; avec la limite atteinte, le compte ne reçoit plus d'e-mails ni ne téléverse de fichiers.",
         "Comment fonctionne le remboursement sous 30 jours ? Selon les conditions, il vaut pour l'achat initial, une fois par utilisateur, et la demande comme la résiliation doivent avoir lieu dans le délai ; la demande passe par le formulaire d'assistance et ne vaut que pour un abonnement souscrit directement auprès de Proton."
       ]
@@ -291,6 +293,9 @@
     },
     {
       "slug": "black-friday-proton-offres"
+    },
+    {
+      "slug": "proton-vpn-ou-nordvpn-comparatif"
     },
     {
       "slug": "proton-vpn-remboursement-resilier"
