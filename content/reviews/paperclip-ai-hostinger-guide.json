@@ -34,7 +34,7 @@
   "metaDescription": "Paperclip AI: what it is, who maintains it, what you can verify and how to run it on Hostinger, managed or VPS.",
   "publishedAt": "October 21, 2026",
   "publishedAtISO": "2026-10-21",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -46,7 +46,7 @@
     {
       "heading": "Quick answer",
       "paragraphs": [
-        "Paperclip organizes teams of AI agents with roles, goals, budgets and approvals, connected to models through your own accounts. On [Hostinger](/en/coupons/hostinger), the main choice is who manages the server: Hostinger on managed hosting, or you on a VPS. The code SONAR20 gives 20% off new purchases, not renewals or domains."
+        "Paperclip organizes teams of AI agents with roles, goals, budgets and approvals, connected to models through your own accounts. On [Hostinger](/en/coupons/hostinger), the main choice is who manages the server: Hostinger on managed hosting, or you on a VPS. In our test in the Brazilian cart, SONAR20 gave 20% on the VPS and was rejected on managed."
       ]
     },
     {
@@ -123,7 +123,7 @@
           ],
           [
             "Backups",
-            "Hostinger, according to the managed page",
+            "Shown as “coming soon” in the help center for managed apps",
             "Weekly, according to the VPS page"
           ],
           [
@@ -144,7 +144,7 @@
         ]
       },
       "postParagraphs": [
-        "**Managed is for you if** you want Paperclip running without installing anything, you do not know what root or Docker is, and you prefer Hostinger to look after the database, the updates and the backups.",
+        "**Managed is for you if** you want Paperclip running without installing anything, you do not know what root or Docker is, and you prefer Hostinger to look after the database and the updates (backup on managed shows as “coming soon” in the help center).",
         "**The VPS is for you if** you want to run other programs on the same server, such as a website or n8n (an automation tool), you know your way around a server or want to learn, and you want the database and the configuration under your control.",
         "On refunds, the 180-day rule for VPS is the same one in the [article on trusting Hostinger](/en/reviews/is-hostinger-legit), which reads the company’s policy. A 180-day interval applies to previous VPS refunds; check the conditions and exclusions in the [refund policy](https://www.hostinger.com/legal/refund-policy) before buying."
       ],
@@ -160,14 +160,14 @@
     {
       "heading": "SONAR20 coupon",
       "paragraphs": [
-        "Enter **SONAR20** in the \"Have a coupon code?\" field in the cart: 20% off the first period of an eligible new purchase, including with an existing account. On 12-, 24- and 48-month terms the 20% applies; on 1-month plans acceptance depends on the plan, so check the \"Coupon applied\" line in the cart before paying. Domain registration is excluded and renewal is charged at the list price, with no discount. See the [Hostinger coupon page](/en/coupons/hostinger) for conditions. Where to paste the code is covered in [how to use the SONAR20 coupon](/en/reviews/hostinger-coupon-code-referral)."
+        "Enter **SONAR20** in the \"Have a coupon code?\" field in the cart: 20% off the first period of an eligible new purchase, including with an existing account. On 12-, 24- and 48-month terms the 20% applies; on 1-month plans acceptance depends on the plan, so check the \"Coupon applied\" line in the cart before paying. Domain registration is excluded and renewal is charged at the list price, with no discount. On managed, the code was rejected in our test in the Brazilian cart for APP 1 on a 24-month term. See the [Hostinger coupon page](/en/coupons/hostinger) for conditions. Where to paste the code is covered in [how to use the SONAR20 coupon](/en/reviews/hostinger-coupon-code-referral)."
       ]
     },
     {
       "heading": "Three ways to get started: choose one",
       "bullets": [
         "**Run it on your computer.** The official README requires Node.js 24.11 or newer. Check the version with the command node -v in the terminal, then run npx paperclipai@latest onboard --yes. The interface opens at http://localhost:3100, and the Postgres database is created on its own. There is no server cost, but Paperclip only runs while your computer is on. If you subscribe to Claude or Codex, the README also lets you sign in through the subscription, without an API key, with Python 3 and the provider’s program installed.",
-        "**Subscribe to managed.** Sign up for the “AI automation apps” plan for 24 months, with the code SONAR20 in the cart. After the subscription, Hostinger prepares the instance and the database. You log into the panel, connect your agents and paste in an AI key (or use the ChatGPT subscription).",
+        "**Subscribe to managed.** Sign up for a managed apps plan (APP 1 is the smallest) for 24 months; SONAR20 was rejected on it in our test. After the subscription, Hostinger prepares the instance and the database. You log into the panel, connect your agents and paste in an AI key (or use the ChatGPT subscription).",
         "**Or get a VPS with Docker.** Pick a KVM plan (the KVM 1 is the cheapest) and, in the list of applications, Paperclip, which Hostinger installs with one click. Through the panel’s Docker Manager you open Paperclip, enter the keys and update the version with a button. The server’s security, the passwords and the system updates remain yours."
       ]
     },
@@ -185,6 +185,7 @@
         "Is Paperclip reliable? What you can verify is that the code is public, that the repository names the Paperclip team (Paperclip Labs, Inc. in the copyright notice) as responsible, and that security flaws are reported through an official channel on GitHub.",
         "Does it need an API key? In most cases, yes. On managed, Hostinger accepts an API key from OpenAI, Anthropic, Gemini or Cursor, or an active ChatGPT subscription. On the VPS, the page asks you to bring your own keys. On your computer, the README also accepts a Claude or Codex subscription, without an API key.",
         "Does it run with Ollama? It depends on the agent you connect. Paperclip’s README does not mention Ollama, a program for running an AI model on your own computer. OpenClaw, for example, documents local models; in Paperclip, the model stays with the agent you connect.",
+        "Does SONAR20 work on managed? Not in our test: in the Brazilian cart for APP 1 on a 24-month term, the code came back as invalid. On the VPS, the 20% applied.",
         "Does SONAR20 work for people who are already Hostinger customers? Yes, on a new purchase: if you already have an account and buy a new plan or product, you also get the 20%. The renewal of a plan you already have is charged at the list price, with no discount."
       ]
     }
@@ -192,7 +193,7 @@
   "pros": [],
   "cons": [],
   "cta": {
-    "text": "Use the code SONAR20 in the cart's coupon field, or come in through the link: 20% off the first period. The 20% applies to every new purchase; renewals are charged at the list price, with no discount.",
+    "text": "Use the code SONAR20 in the cart's coupon field, or come in through the link: 20% off the first period of an eligible new purchase, as on the VPS. On managed, the code was rejected in our test; renewals are charged at the list price, with no discount.",
     "label": "See the plans with SONAR20",
     "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
     "sponsored": true
@@ -213,7 +214,7 @@
   ],
   "decision": {
     "takeIf": [
-      "you want Paperclip running without installing anything and prefer Hostinger to look after the database, the updates and the backups: go with managed.",
+      "you want Paperclip running without installing anything and prefer Hostinger to look after the database and the updates, knowing that backup on managed still shows as “coming soon”: go with managed.",
       "you do not know what root or Docker is: managed covers that."
     ],
     "skipIf": [
