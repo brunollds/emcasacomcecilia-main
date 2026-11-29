@@ -94859,6 +94859,512 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-ar.webp",
+      "local_url": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-ar.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 21760,
+      "sha256": "6eaf5e06a59d5e8f0e63958c4cc7cd873262664e2de727c060f18ee4d4fb1afc",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "melhor-vps-para-openclaw-qual-kvm-v2-ar.webp",
+      "storage_filename": "melhor-vps-para-openclaw-qual-kvm-v2-ar.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/best-vps-for-openclaw-ar.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/best-vps-for-openclaw-ar.json",
+          "line": 108,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-ar.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 317621,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-ar.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/6eaf5e06a59d5e8f0e63958c4cc7cd873262664e2de727c060f18ee4d4fb1afc/melhor-vps-para-openclaw-qual-kvm-v2-ar.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/6eaf5e06a59d5e8f0e63958c4cc7cd873262664e2de727c060f18ee4d4fb1afc/melhor-vps-para-openclaw-qual-kvm-v2-ar.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T06:10:25.602Z",
+      "verification_etag_or_digest": "6eaf5e06a59d5e8f0e63958c4cc7cd873262664e2de727c060f18ee4d4fb1afc",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-de.webp",
+      "local_url": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-de.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 37752,
+      "sha256": "cb132db77ff6f633de718a0244c6621c8e061faf10b5740e4991244cfbd183c7",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "melhor-vps-para-openclaw-qual-kvm-v2-de.webp",
+      "storage_filename": "melhor-vps-para-openclaw-qual-kvm-v2-de.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/bester-vps-fuer-openclaw.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/bester-vps-fuer-openclaw.json",
+          "line": 107,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-de.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 134506,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-de.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/cb132db77ff6f633de718a0244c6621c8e061faf10b5740e4991244cfbd183c7/melhor-vps-para-openclaw-qual-kvm-v2-de.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/cb132db77ff6f633de718a0244c6621c8e061faf10b5740e4991244cfbd183c7/melhor-vps-para-openclaw-qual-kvm-v2-de.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T06:10:25.934Z",
+      "verification_etag_or_digest": "cb132db77ff6f633de718a0244c6621c8e061faf10b5740e4991244cfbd183c7",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-en.webp",
+      "local_url": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-en.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 31258,
+      "sha256": "dd071e3e3d9cdf9a8571485ad95013b55092b7f3869433ac23896c9c12af136c",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "melhor-vps-para-openclaw-qual-kvm-v2-en.webp",
+      "storage_filename": "melhor-vps-para-openclaw-qual-kvm-v2-en.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/best-vps-for-openclaw.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/best-vps-for-openclaw.json",
+          "line": 108,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-en.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 134227,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-en.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/dd071e3e3d9cdf9a8571485ad95013b55092b7f3869433ac23896c9c12af136c/melhor-vps-para-openclaw-qual-kvm-v2-en.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/dd071e3e3d9cdf9a8571485ad95013b55092b7f3869433ac23896c9c12af136c/melhor-vps-para-openclaw-qual-kvm-v2-en.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T06:10:26.264Z",
+      "verification_etag_or_digest": "dd071e3e3d9cdf9a8571485ad95013b55092b7f3869433ac23896c9c12af136c",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-es.webp",
+      "local_url": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-es.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 33940,
+      "sha256": "b793ab0e60c80e020d67f2e67405d27d1c89142642322a64b6e911478588f8d8",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "melhor-vps-para-openclaw-qual-kvm-v2-es.webp",
+      "storage_filename": "melhor-vps-para-openclaw-qual-kvm-v2-es.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/mejor-vps-para-openclaw.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/mejor-vps-para-openclaw.json",
+          "line": 108,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-es.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 135067,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-es.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/b793ab0e60c80e020d67f2e67405d27d1c89142642322a64b6e911478588f8d8/melhor-vps-para-openclaw-qual-kvm-v2-es.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/b793ab0e60c80e020d67f2e67405d27d1c89142642322a64b6e911478588f8d8/melhor-vps-para-openclaw-qual-kvm-v2-es.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T06:10:26.612Z",
+      "verification_etag_or_digest": "b793ab0e60c80e020d67f2e67405d27d1c89142642322a64b6e911478588f8d8",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-fr.webp",
+      "local_url": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-fr.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 36604,
+      "sha256": "1d03ad244781ebb105b698da2c413121705d8a0d0cdf9f0f0520a845a5963c79",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "melhor-vps-para-openclaw-qual-kvm-v2-fr.webp",
+      "storage_filename": "melhor-vps-para-openclaw-qual-kvm-v2-fr.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/meilleur-vps-pour-openclaw.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/meilleur-vps-pour-openclaw.json",
+          "line": 108,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-fr.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 134787,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-fr.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/1d03ad244781ebb105b698da2c413121705d8a0d0cdf9f0f0520a845a5963c79/melhor-vps-para-openclaw-qual-kvm-v2-fr.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/1d03ad244781ebb105b698da2c413121705d8a0d0cdf9f0f0520a845a5963c79/melhor-vps-para-openclaw-qual-kvm-v2-fr.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T06:10:26.935Z",
+      "verification_etag_or_digest": "1d03ad244781ebb105b698da2c413121705d8a0d0cdf9f0f0520a845a5963c79",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-it.webp",
+      "local_url": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-it.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 34684,
+      "sha256": "321b0ae2b6ca331a8d4522b5540e2b3282d3b653b1dc2b2448fe1e68153c721c",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "melhor-vps-para-openclaw-qual-kvm-v2-it.webp",
+      "storage_filename": "melhor-vps-para-openclaw-qual-kvm-v2-it.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/miglior-vps-per-openclaw.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/miglior-vps-per-openclaw.json",
+          "line": 107,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-it.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 135642,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-it.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/321b0ae2b6ca331a8d4522b5540e2b3282d3b653b1dc2b2448fe1e68153c721c/melhor-vps-para-openclaw-qual-kvm-v2-it.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/321b0ae2b6ca331a8d4522b5540e2b3282d3b653b1dc2b2448fe1e68153c721c/melhor-vps-para-openclaw-qual-kvm-v2-it.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T06:10:27.269Z",
+      "verification_etag_or_digest": "321b0ae2b6ca331a8d4522b5540e2b3282d3b653b1dc2b2448fe1e68153c721c",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-ja.webp",
+      "local_url": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-ja.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 31418,
+      "sha256": "357e9700da4790bfad698bd040aeab2a1a09b244e80273e951dcf1034b0a69fa",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "melhor-vps-para-openclaw-qual-kvm-v2-ja.webp",
+      "storage_filename": "melhor-vps-para-openclaw-qual-kvm-v2-ja.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/best-vps-for-openclaw-ja.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/best-vps-for-openclaw-ja.json",
+          "line": 108,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-ja.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 133107,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-ja.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/357e9700da4790bfad698bd040aeab2a1a09b244e80273e951dcf1034b0a69fa/melhor-vps-para-openclaw-qual-kvm-v2-ja.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/357e9700da4790bfad698bd040aeab2a1a09b244e80273e951dcf1034b0a69fa/melhor-vps-para-openclaw-qual-kvm-v2-ja.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T06:10:27.619Z",
+      "verification_etag_or_digest": "357e9700da4790bfad698bd040aeab2a1a09b244e80273e951dcf1034b0a69fa",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-ko.webp",
+      "local_url": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-ko.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 22444,
+      "sha256": "4b41003bf057e6f83582d16a83ad85f2b0a8355c0f664ec13ada985265a0ac5d",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "melhor-vps-para-openclaw-qual-kvm-v2-ko.webp",
+      "storage_filename": "melhor-vps-para-openclaw-qual-kvm-v2-ko.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/best-vps-for-openclaw-ko.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/best-vps-for-openclaw-ko.json",
+          "line": 107,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-ko.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 133386,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-ko.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/4b41003bf057e6f83582d16a83ad85f2b0a8355c0f664ec13ada985265a0ac5d/melhor-vps-para-openclaw-qual-kvm-v2-ko.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/4b41003bf057e6f83582d16a83ad85f2b0a8355c0f664ec13ada985265a0ac5d/melhor-vps-para-openclaw-qual-kvm-v2-ko.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T06:10:27.966Z",
+      "verification_etag_or_digest": "4b41003bf057e6f83582d16a83ad85f2b0a8355c0f664ec13ada985265a0ac5d",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-pt.webp",
+      "local_url": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-pt.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 33374,
+      "sha256": "c8e3e939569efc946d233817f717ad20b41d66701d7d6402bb29ceb01947f166",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "melhor-vps-para-openclaw-qual-kvm-v2-pt.webp",
+      "storage_filename": "melhor-vps-para-openclaw-qual-kvm-v2-pt.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/melhor-vps-para-openclaw.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/melhor-vps-para-openclaw.json",
+          "line": 107,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-pt.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 135346,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-pt.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/c8e3e939569efc946d233817f717ad20b41d66701d7d6402bb29ceb01947f166/melhor-vps-para-openclaw-qual-kvm-v2-pt.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/c8e3e939569efc946d233817f717ad20b41d66701d7d6402bb29ceb01947f166/melhor-vps-para-openclaw-qual-kvm-v2-pt.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T06:10:28.306Z",
+      "verification_etag_or_digest": "c8e3e939569efc946d233817f717ad20b41d66701d7d6402bb29ceb01947f166",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-zh-hans.webp",
+      "local_url": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-zh-hans.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 29678,
+      "sha256": "56f09b09d69b88114cb90ac97f43d525d12373518b3bc1451dc2062859a3613a",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "melhor-vps-para-openclaw-qual-kvm-v2-zh-hans.webp",
+      "storage_filename": "melhor-vps-para-openclaw-qual-kvm-v2-zh-hans.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/best-vps-for-openclaw-zh-hans.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/best-vps-for-openclaw-zh-hans.json",
+          "line": 108,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-zh-hans.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 133667,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-zh-hans.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/56f09b09d69b88114cb90ac97f43d525d12373518b3bc1451dc2062859a3613a/melhor-vps-para-openclaw-qual-kvm-v2-zh-hans.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/56f09b09d69b88114cb90ac97f43d525d12373518b3bc1451dc2062859a3613a/melhor-vps-para-openclaw-qual-kvm-v2-zh-hans.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T06:10:28.676Z",
+      "verification_etag_or_digest": "56f09b09d69b88114cb90ac97f43d525d12373518b3bc1451dc2062859a3613a",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-zh-hant.webp",
+      "local_url": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-zh-hant.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 30858,
+      "sha256": "660e025e6e2392a89cb045cb9de581eeba786b6c65595d84bfba0f3b3b144a38",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "melhor-vps-para-openclaw-qual-kvm-v2-zh-hant.webp",
+      "storage_filename": "melhor-vps-para-openclaw-qual-kvm-v2-zh-hant.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/best-vps-for-openclaw-zh-hant.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/best-vps-for-openclaw-zh-hant.json",
+          "line": 108,
+          "column": 17,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-zh-hant.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 133947,
+          "column": 19,
+          "literal": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-zh-hant.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/660e025e6e2392a89cb045cb9de581eeba786b6c65595d84bfba0f3b3b144a38/melhor-vps-para-openclaw-qual-kvm-v2-zh-hant.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/660e025e6e2392a89cb045cb9de581eeba786b6c65595d84bfba0f3b3b144a38/melhor-vps-para-openclaw-qual-kvm-v2-zh-hant.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-29T06:10:29.011Z",
+      "verification_etag_or_digest": "660e025e6e2392a89cb045cb9de581eeba786b6c65595d84bfba0f3b3b144a38",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-zh-hans.webp",
       "local_url": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-zh-hans.webp",
       "media_kind": "image",

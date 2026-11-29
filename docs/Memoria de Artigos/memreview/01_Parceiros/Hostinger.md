@@ -112,6 +112,11 @@ Preços de Black Friday; os 20% saíram do preço que o carrinho já mostrava.
 | /fr, /de e /it, EUR | Premium 48 meses | 95,52 € | 76,42 € |
 | /jp, JPY | Premium 48 meses | 14.352 ienes | 11.482 ienes |
 | /kr, KRW | Premium 48 meses | ₩133.392 | ₩106.714 |
+| /br (sessão H20/H21) | VPS KVM 1, 24 meses | R$ 719,76 | R$ 575,81 (R$ 23,99/mês); renova R$ 59,99/mês |
+| /br (sessão H20/H21) | Aplicativos gerenciados APP 1 (n8n e OpenClaw), 24 meses | R$ 647,76 (R$ 26,99/mês; renova R$ 49,99/mês) | "O cupom é inválido" |
+| /br (sessão H20/H21) | APP 1 12 meses e 1 mês; APP 2 24 meses | R$ 359,88, R$ 44,99 e R$ 935,76 | "O cupom é inválido" |
+
+- **Gerenciado sem o SONAR20:** os Aplicativos gerenciados (APP 1 a APP 4, os mesmos do OpenClaw, do Hermes Agent, do Paperclip e do n8n) recusaram o código em todo período testado. Corrigido nas famílias `openclaw-hostinger-gerenciado-ou-vps` e `melhor-vps-para-openclaw`, que diziam R$ 19,99/mês com o cupom (teste de 21/10). Reler fora da Black Friday.
 
 - Regionais: a moeda sai do cookie `currency_code` (o seletor "Moneda" do /es oferece EUR e USD); visto do Brasil, a linha de impostos ficou em zero. O /es em dólar mostrava o Premium a US$ 100,32, acima do global.
 - Sem site regional para chinês tradicional nem árabe (/tw, /cn e /ae-ar não existem; /ar é a Argentina, em espanhol; /hk existe em chinês simplificado): essas páginas seguem com o dólar do global.

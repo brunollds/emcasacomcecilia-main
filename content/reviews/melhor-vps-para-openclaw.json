@@ -30,11 +30,11 @@
       "initials": "BL"
     }
   ],
-  "description": "O OpenClaw não publica RAM mínima geral. Veja quanto cada cenário pede e qual plano KVM da Hostinger cabe, com preços de 21/10/2026.",
+  "description": "O OpenClaw não publica RAM mínima geral. Veja o que a documentação diz para cada cenário, com o modelo de IA no provedor ou local, e os planos KVM da Hostinger com o preço.",
   "metaDescription": "O cupom SONAR20 dá 20% OFF nos VPS da Hostinger. Melhor VPS para OpenClaw sem RAM mínima oficial: KVM por cenário, modelo na nuvem ou local.",
   "publishedAt": "21 de outubro de 2026",
   "publishedAtISO": "2026-10-21",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/hostinger/melhor-vps-para-openclaw-capa-pt-v2.webp",
@@ -45,7 +45,7 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "Com o modelo de IA no provedor, pela chave de API ou pelos créditos da [Hostinger](/cupons/hostinger), o KVM 1, com 4 GB, é o ponto de partida. Com modelo local, a menor receita pede 8 GiB, e o KVM 4, com 16 GB, é o primeiro com folga. O SONAR20 dá 20% no VPS em compra nova, não na renovação."
+        "Com o modelo de IA no provedor, pela chave de API ou pelos créditos da [Hostinger](/cupons/hostinger), o KVM 1, com 4 GB, é o ponto de partida. Com modelo local, a memória depende do modelo e do contexto, e a documentação não aponta um plano. O SONAR20 dá 20% no VPS em compra nova, não na renovação."
       ]
     },
     {
@@ -56,12 +56,12 @@
       ],
       "bullets": [
         "**Versão do Node.** A versão estável do OpenClaw pede Node 24.22.1 ou mais novo na linha 24, ou Node 26.12.1 ou mais novo; o Node 25 não é suportado. O Node é o programa que executa o OpenClaw, e a instalação por npm exige essa versão. A página recomenda o Node 26. Se o Node não estiver instalado, o instalador oficial traz a versão (Node 26 no macOS e Node 24 LTS no Linux).",
-        "**Modelo local.** Para a receita menor oferecida pela própria documentação, o piso é de 8 GiB de memória do host, com contexto de 64K. A página diz que esses pisos \"não garantem que o modelo caiba nem que rode com velocidade\".",
+        "**Modelo local.** A página do llama.cpp dá 8 GiB de memória do host como piso para rodar o Qwen3.5 4B (Q4_K_M) com contexto de 64K e diz que esses pisos \"não garantem que o modelo caiba nem que rode com velocidade\". A de modelos locais diz que a memória depende do modelo, do contexto, do programa que roda o modelo e do que mais está no servidor.",
         "**VPS da Hostinger.** A Hostinger instala o OpenClaw no VPS com Docker, um programa que roda cada aplicativo isolado dentro de um contêiner. O VPS é um servidor virtual alugado; com acesso root, você tem controle total dele."
       ],
       "postParagraphs": [
         "Ela não diz nenhum número de RAM, processador (vCPU) ou disco para o OpenClaw sem modelo local, nem um mínimo de servidor para o cenário de chave de API ou créditos.",
-        "Um detalhe de conta: 8 GiB equivalem a cerca de 8,6 GB. O KVM 2 é anunciado com 8 GB, ou seja, cerca de 7,5 GiB, um pouco abaixo do piso, e isso sem contar a memória que o sistema e o Docker ocupam. A documentação não diz se essa diferença de unidade conta para o piso."
+        "O piso de 8 GiB vale para aquele modelo, naquele programa e com aquele contexto. Com outro modelo, com o Ollama ou com outro contexto, a conta muda, e a documentação não dá número para esses casos."
       ]
     },
     {
@@ -82,14 +82,14 @@
             "Sem número oficial. O KVM 1 é o ponto de partida."
           ],
           [
-            "Modelo local, a menor receita oficial",
+            "Modelo local, Qwen3.5 4B (Q4_K_M) no llama.cpp",
             "Piso de 8 GiB de memória do host, com contexto de 64K. Não garante encaixe nem velocidade.",
-            "KVM 1 (4 GB) fica abaixo do piso. KVM 2 (8 GB) fica no limite. KVM 4 (16 GB) é o primeiro com folga."
+            "Vale só para esse modelo, nesse programa e com esse contexto. Não aponta um plano."
           ],
           [
-            "Modelo local, receitas maiores",
-            "A página diz que pedem mais memória, sem número.",
-            "Sem conta oficial. Escolha pelo tamanho do modelo que você quer rodar."
+            "Modelo local, outros modelos ou o Ollama",
+            "A memória depende do modelo, do contexto, do programa e do que mais roda no servidor, sem número.",
+            "Sem conta oficial. Escolha pela memória que o modelo pede, com folga para o sistema."
           ]
         ]
       },
@@ -101,11 +101,11 @@
     {
       "heading": "Qual plano KVM escolher",
       "paragraphs": [
-        "O plano certo segue onde o modelo roda. KVM é o nome dos servidores virtuais da Hostinger, e a tabela traz os quatro, com preços de 24 meses de 21/10/2026 e o SONAR20 já aplicado. Leia cada plano diante da documentação; é uma interpretação dela, não uma medição:"
+        "O plano certo segue onde o modelo roda. KVM é o nome dos servidores virtuais da Hostinger, e a tabela traz os quatro, com preços de 24 meses de 29/11/2026, na Black Friday, e o SONAR20 já aplicado. Leia cada plano diante da documentação; é uma interpretação dela, não uma medição:"
       ],
       "image": {
-        "src": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-pt.webp",
-        "alt": "Quadro com três linhas: modelo fora do servidor (chave de API ou créditos) leva ao KVM 1; modelo local pequeno leva ao KVM 2, no limite, ou ao KVM 4; modelo local com mais contexto ou outros programas leva ao KVM 4 ou ao KVM 8",
+        "src": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-pt.webp",
+        "alt": "Quadro com duas linhas: modelo no provedor (chave de API ou créditos) leva ao KVM 1 para começar; modelo local leva ao plano com a memória que o modelo pede, com folga",
         "caption": "Pela documentação do OpenClaw; sem medição de desempenho."
       },
       "comparisonTable": {
@@ -158,10 +158,10 @@
         ]
       },
       "bullets": [
-        "**KVM 1 (4 GB).** Ponto de partida para o cenário de chave de API ou créditos. Para modelo local, fica abaixo do piso de 8 GiB da menor receita.",
-        "**KVM 2 (8 GB).** Para chave de API, sobra folga. Para modelo local, fica no limite do piso, sem margem para o sistema.",
-        "**KVM 4 (16 GB).** É o primeiro plano com folga acima do piso de 8 GiB da menor receita local. A documentação não diz quanto ele rende com um modelo local.",
-        "**KVM 8 (32 GB).** Faz sentido só com um modelo local maior. A documentação não diz quanta memória cada receita grande pede."
+        "**KVM 1 (4 GB).** Ponto de partida para o cenário de chave de API ou créditos. Para modelo local, sobra pouca memória.",
+        "**KVM 2 (8 GB).** Para chave de API, sobra folga, inclusive para outros programas no mesmo servidor.",
+        "**KVM 4 (16 GB).** Mais memória para um modelo local. A documentação não diz quanto ele rende com um modelo local.",
+        "**KVM 8 (32 GB).** O plano com mais memória. Com modelo local, o critério é o mesmo: a memória que o modelo pede, com folga, que a documentação não fixa."
       ],
       "postParagraphs": [
         "SONAR20: 20% no primeiro período de compra nova elegível, inclusive com conta existente. Registro de domínio e renovação ficam fora; confira o plano no carrinho. [Veja como usar o cupom SONAR20](/reviews/cupom-hostinger-indicacao) e [veja a campanha](/reviews/black-friday-hostinger)."
@@ -182,16 +182,16 @@
           [
             "Quer o assistente no ar sem mexer em servidor, com chave de API ou créditos da Hostinger",
             "Gerenciado",
-            "A Hostinger instala e mantém o assistente. R$ 19,99/mês com o SONAR20, em plano de 24 meses"
+            "A Hostinger instala e mantém o assistente. R$ 26,99/mês em plano de 24 meses, na Black Friday; o SONAR20 foi recusado no nosso teste"
           ],
           [
-            "Quer acesso root e rodar outros programas no mesmo servidor, como um site ou o n8n",
+            "Quer instalar outros programas no mesmo servidor, como um site ou o n8n, e cuidar da configuração",
             "VPS",
             "Você tem controle total. Atualizações e segurança do servidor ficam com você"
           ],
           [
             "Quer rodar o modelo de IA no próprio servidor, sem chave de provedor",
-            "VPS com plano maior, ou computador de casa com memória de sobra",
+            "VPS com a memória que o modelo pede, com folga, ou computador de casa com memória de sobra",
             "A memória define tudo. Veja a conta de RAM do modelo local neste artigo"
           ],
           [
@@ -233,16 +233,16 @@
       ],
       "bullets": [
         "Modelo na nuvem, pela chave de API ou pelos créditos da Hostinger: KVM 1, com 4 GB, como ponto de partida.",
-        "Modelo local: KVM 4, com 16 GB, o primeiro plano com folga acima do piso de 8 GiB da menor receita local; o desempenho depende do modelo e do contexto. O KVM 8, com 32 GB, só faz sentido com um modelo local maior.",
+        "Modelo local: o plano com memória de sobra para o modelo escolhido; a memória e o desempenho dependem do modelo, do contexto e do programa que roda o modelo.",
         "Sem querer cuidar de servidor: o gerenciado, em que a Hostinger instala e atualiza o assistente.",
         "Para testar sem pagar: a Oracle Always Free, sabendo que a Oracle pode recuperar uma instância ociosa."
       ],
-      "emphasis": "Pelos números da tabela, para quem roda o modelo de IA no provedor, a escolha é o KVM 1, com 4 GB; para quem roda modelo local, é o KVM 4, com 16 GB, porque é o primeiro plano com folga acima do piso de 8 GiB da menor receita local."
+      "emphasis": "Pelos números da tabela, para quem roda o modelo de IA no provedor, a escolha é o KVM 1, com 4 GB; com modelo local, o plano sai da memória que o modelo pede, que a documentação não fixa."
     },
     {
       "heading": "Cupom SONAR20 e preço",
       "paragraphs": [
-        "Preços de 21/10/2026, em plano de 24 meses, já com os 20% do SONAR20: gerenciado R$ 19,99/mês; VPS KVM 1 R$ 23,99/mês; VPS KVM 2 R$ 34,39/mês. Na renovação, o gerenciado e o KVM 1 vão a R$ 59,99/mês, e o KVM 2 a R$ 77,99/mês, sem o desconto do SONAR20."
+        "Em plano de 24 meses, na Black Friday: VPS KVM 1 R$ 23,99/mês e VPS KVM 2 R$ 34,39/mês, já com os 20% do SONAR20; o gerenciado sai por R$ 26,99/mês, porque o SONAR20 foi recusado no nosso teste no carrinho dele. Na renovação, o gerenciado vai a R$ 49,99/mês, o KVM 1 a R$ 59,99/mês e o KVM 2 a R$ 77,99/mês, sem o desconto."
       ],
       "postParagraphs": [
         "**SONAR20**: **20% no primeiro período** de compra nova elegível, inclusive com conta existente. Registro de domínio e renovação ficam fora; Nos ciclos de 12, 24 e 48 meses, os 20% entram; no ciclo de 1 mês, a aceitação depende do plano, então confira a linha \"Cupom aplicado\" no carrinho antes de pagar. Veja o passo a passo em [como usar o cupom SONAR20](/reviews/cupom-hostinger-indicacao) e as condições em [a página da Hostinger no site](/cupons/hostinger)."
@@ -252,8 +252,8 @@
       "heading": "Perguntas frequentes",
       "bullets": [
         "Qual é o cupom da Hostinger? O cupom da Hostinger é o SONAR20, com 20% OFF no primeiro período de uma compra nova elegível: digite o código no campo \"Tem um cupom de desconto?\" do carrinho e confira a linha \"Cupom aplicado\" antes de pagar. A renovação sai pelo preço de tabela, sem desconto.",
-        "Qual é o mínimo de servidor para o OpenClaw? A documentação oficial não publica RAM, CPU nem disco mínimos; na versão estável, ela exige Node 24.22.1 ou mais recente (ou 26.12.1). Com chave de API ou créditos, o KVM 1 é o ponto de partida. Com modelo local, o piso de 8 GiB vale só para a menor receita, e o KVM 4 é o primeiro com folga para ela.",
-        "Dá para rodar sem chave de API? Dá, com modelo local, mas aí a memória vira o problema: a documentação dá 8 GiB como piso da menor receita local, com contexto de 64K, e avisa que isso não garante que o modelo caiba nem que rode bem. Com os créditos da Hostinger, você não precisa de conta num provedor de IA, mas paga pelo uso.",
+        "Qual é o mínimo de servidor para o OpenClaw? A documentação oficial não publica RAM, CPU nem disco mínimos; na versão estável, ela exige Node 24.22.1 ou mais recente (ou 26.12.1). Com chave de API ou créditos, o KVM 1 é o ponto de partida. Com modelo local, a documentação dá 8 GiB como piso só para o Qwen3.5 4B no llama.cpp, com contexto de 64K, e não aponta um plano.",
+        "Dá para rodar sem chave de API? Dá, com modelo local, mas aí a memória vira o problema: a documentação dá 8 GiB como piso para o Qwen3.5 4B no llama.cpp, com contexto de 64K, e avisa que isso não garante que o modelo caiba nem que rode bem. Com os créditos da Hostinger, você não precisa de conta num provedor de IA, mas paga pelo uso.",
         "Oracle é de graça mesmo? Pode ser, dentro dos limites do Always Free e da disponibilidade da região. A Oracle pode recuperar uma instância ociosa pelos critérios de uso de CPU, rede e, nas A1, memória que ela publica. Veja os recursos e as condições acima.",
         "Mac mini ou VPS? Depende de o computador poder ficar ligado 24 horas. Se pode, rodar em casa tira a mensalidade do servidor; se não pode, escolha VPS ou gerenciado.",
         "O SONAR20 vale para quem já é cliente da Hostinger? Sim, em compra nova: quem já tem conta e contrata um plano ou produto novo também ganha os 20%, salvo registro de domínio. A renovação de um plano que você já tem sai pelo preço de tabela, sem desconto."
@@ -263,12 +263,12 @@
   "decision": {
     "takeIf": [
       "o modelo de IA fica no provedor, pela chave de API ou pelos créditos da Hostinger: o KVM 1, com 4 GB, basta.",
-      "vai rodar modelo local: o KVM 4, com 16 GB, é o primeiro plano com folga acima do piso de 8 GiB da menor receita local."
+      "vai rodar modelo local e escolhe o plano pela memória que o modelo pede, com folga para o sistema."
     ],
     "skipIf": [
-      "vai rodar modelo local e pensa no KVM 1: 4 GB fica abaixo do piso de 8 GiB da menor receita local.",
+      "vai rodar modelo local e espera um plano indicado pela documentação: ela não aponta nenhum.",
       "não quer cuidar de servidor: veja o gerenciado, em que a Hostinger instala e atualiza o assistente.",
-      "não vai usar um modelo local maior, porque o KVM 8 só faz sentido com ele."
+      "pensa no KVM 8 para um modelo local sem saber quanta memória o modelo pede."
     ]
   },
   "pros": [],

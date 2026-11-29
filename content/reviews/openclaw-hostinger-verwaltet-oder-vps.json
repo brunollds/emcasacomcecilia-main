@@ -30,11 +30,11 @@
       "initials": "BL"
     }
   ],
-  "description": "OpenClaw bei Hostinger: Die verwaltete Option ist im ersten Zeitraum günstiger, der VPS bietet Root und Docker, und für wen welche passt.",
-  "metaDescription": "Verwaltet oder VPS für OpenClaw bei Hostinger: KI-Guthaben, Telegram und WhatsApp, und wer sich um den Server kümmert.",
+  "description": "OpenClaw bei Hostinger: Mit SONAR20 ist der VPS in den ersten 24 Monaten günstiger; die verwaltete Option verlängert sich günstiger und nimmt den Server ab. Für wen welche passt.",
+  "metaDescription": "OpenClaw bei Hostinger mit SONAR20 und 20 % Rabatt auf den VPS: verwaltet oder VPS, Preis, Verlängerung, KI-Guthaben und wer sich um den Server kümmert.",
   "publishedAt": "21. Oktober 2026",
   "publishedAtISO": "2026-10-21",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/hostinger/openclaw-hostinger-gerenciado-ou-vps-capa-de-v2.webp",
@@ -45,7 +45,7 @@
     {
       "heading": "Kurze Antwort",
       "paragraphs": [
-        "Wählen Sie die verwaltete Option, wenn der Assistent ohne Serverpflege laufen soll, und den VPS, wenn Sie Root-Zugriff und weitere Programme auf demselben Rechner wollen. Beide nehmen das KI-Guthaben von [Hostinger](/de/coupons/hostinger) oder Ihren API-Schlüssel an; SONAR20 gibt 20 % auf einen Neukauf beider, nicht auf die Verlängerung. Entscheidend ist die Wartung, die Sie übernehmen."
+        "Wählen Sie die verwaltete Option, um sich nicht um einen Server zu kümmern, und den VPS, wenn Sie weitere Programme auf demselben Server installieren und die Konfiguration selbst übernehmen wollen. In unserem Test im brasilianischen Warenkorb gab SONAR20 20 % auf den VPS von [Hostinger](/de/coupons/hostinger) und wurde bei der verwalteten Option abgelehnt: Mit ihm ist der KVM 1 in den ersten 24 Monaten günstiger. Bei der Verlängerung kostet die verwaltete Option weniger."
       ]
     },
     {
@@ -62,7 +62,7 @@
     {
       "heading": "Verwaltet oder VPS: die Tabelle",
       "paragraphs": [
-        "Die verwaltete Option ist der Tarif „AI automation apps“, derselbe wie bei Hermes Agent und Paperclip, zum gleichen Preis, und im ersten Zeitraum ist sie günstiger als der VPS."
+        "Die verwaltete Option sind die verwalteten App-Tarife von Hostinger (APP 1 bis APP 4), dieselben wie bei Hermes Agent, Paperclip und n8n, zum gleichen Preis, eine App pro Tarif."
       ],
       "image": {
         "src": "/images/reviews/hostinger/openclaw-hostinger-gerenciado-ou-vps-quem-cuida-pt.webp",
@@ -88,8 +88,8 @@
           ],
           [
             "Root-Zugriff",
-            "Nein",
-            "Ja"
+            "Über die Webkonsole und per SSH",
+            "Vollständig"
           ],
           [
             "Wer aktualisiert",
@@ -160,20 +160,20 @@
       ],
       "bullets": [
         "Sie den Assistenten online haben wollen, ohne einen Server zu installieren oder einzurichten;",
-        "Sie möchten, dass Hostinger sich um Updates, Backups und Sicherheit kümmert;",
+        "Sie möchten, dass Hostinger sich um Updates und Sicherheit kümmert (das Backup der verwalteten Tarife erscheint in der Hilfe als „demnächst“);",
         "Sie nicht wissen, was Root oder Docker ist;",
-        "Sie OpenClaw wollen oder im selben Tarif zu Hermes Agent oder Paperclip wechseln möchten."
+        "Sie OpenClaw, Hermes Agent, Paperclip oder n8n wollen, eines pro Tarif."
       ],
       "postParagraphs": [
-        "**Wählen Sie den VPS, wenn:** Sie Root-Zugriff wollen und weitere Programme auf demselben Server betreiben, etwa eine Website oder n8n; Sie sich mit Servern auskennen oder es lernen wollen und bereit sind, das System zu aktualisieren und abzusichern; oder Sie mehr Arbeitsspeicher und Speicherplatz brauchen: Die KVM-Tarife reichen von 4 GB bis 32 GB RAM.",
-        "**Im Zweifel beginnen Sie mit der verwalteten Option.** Sie kostet im ersten Zeitraum weniger und verlangt keine Serverkenntnisse."
+        "**Wählen Sie den VPS, wenn:** Sie vollständigen Root-Zugriff wollen und weitere Programme auf demselben Server betreiben, etwa eine Website oder n8n; Sie sich mit Servern auskennen oder es lernen wollen und bereit sind, das System zu aktualisieren und abzusichern; oder Sie mehr Arbeitsspeicher und Speicherplatz brauchen: Die KVM-Tarife reichen von 4 GB bis 32 GB RAM.",
+        "**Im Zweifel beginnen Sie mit der verwalteten Option.** Sie verlangt keine Serverkenntnisse und verlängert sich günstiger; der VPS ist nur in den ersten 24 Monaten günstiger, mit SONAR20."
       ],
-      "emphasis": "Laut Tabelle ist für alle, die OpenClaw ohne Serverpflege online haben wollen, die verwaltete Option die richtige Wahl, weil Hostinger Updates und Sicherheit übernimmt, während beides beim VPS bei Ihnen liegt."
+      "emphasis": "Laut Tabelle ist für alle, die OpenClaw ohne Serverpflege online haben wollen, die verwaltete Option die richtige Wahl: Der KVM 1 mit SONAR20 ist in den ersten 24 Monaten günstiger, aber die verwaltete Option verlängert sich günstiger, und Hostinger übernimmt Updates und Sicherheit, während beides beim VPS bei Ihnen liegt."
     },
     {
       "heading": "Gutschein SONAR20",
       "paragraphs": [
-        "Geben Sie **SONAR20** im Warenkorb ein: 20 % im ersten Zeitraum eines berechtigten Neukaufs, auch mit bestehendem Konto. Bei Laufzeiten von 12, 24 und 48 Monaten gelten die 20 %; bei 1-Monats-Tarifen hängt die Annahme vom Tarif ab, prüfen Sie also die Zeile „Coupon applied“ im Warenkorb, bevor Sie bezahlen. Domainregistrierungen und Verlängerungen sind ausgeschlossen; die Verlängerung wird zum Listenpreis berechnet. Einzelheiten stehen im [SONAR20-Ratgeber](/de/reviews/hostinger-gutschein-empfehlungscode) und auf der [Hostinger-Seite](/de/coupons/hostinger)."
+        "Geben Sie **SONAR20** im Warenkorb ein: 20 % im ersten Zeitraum eines berechtigten Neukaufs, auch mit bestehendem Konto. Bei Laufzeiten von 12, 24 und 48 Monaten gelten die 20 %; bei 1-Monats-Tarifen hängt die Annahme vom Tarif ab, prüfen Sie also die Zeile „Coupon applied“ im Warenkorb, bevor Sie bezahlen. Domainregistrierungen und Verlängerungen sind ausgeschlossen; die Verlängerung wird zum Listenpreis berechnet. Bei der verwalteten Option wurde der Code in unserem Test im brasilianischen Warenkorb für APP 1 mit 24 Monaten abgelehnt. Einzelheiten stehen im [SONAR20-Ratgeber](/de/reviews/hostinger-gutschein-empfehlungscode) und auf der [Hostinger-Seite](/de/coupons/hostinger)."
       ],
       "postParagraphs": [
         "Hostinger hat gerade eine Black-Friday-Aktion, und die Preise ändern sich. Sehen Sie sich [den Black Friday von Hostinger](/de/reviews/hostinger-black-friday-angebote) an und prüfen Sie den Betrag im Warenkorb, bevor Sie bezahlen."
@@ -183,9 +183,10 @@
       "heading": "Häufige Fragen",
       "bullets": [
         "Wie lautet der Hostinger-Gutschein? Der Hostinger-Gutschein ist SONAR20, mit 20 % Rabatt auf den ersten Zeitraum eines berechtigten Neukaufs: Geben Sie den Code im Feld „Have a coupon code?“ im Warenkorb ein und prüfen Sie vor der Zahlung die Zeile „Coupon applied“. Die Verlängerung wird zum Listenpreis berechnet, ohne Rabatt.",
-        "Lohnt sich das verwaltete OpenClaw von Hostinger? Ja, wenn Sie den Assistenten ohne Serverpflege wollen: Es ist im ersten Zeitraum günstiger als der VPS, und die Verlängerung kostet gleich viel. Wer Root-Zugriff und andere Programme auf dem Server braucht, ist mit dem VPS besser bedient.",
+        "Lohnt sich das verwaltete OpenClaw von Hostinger? Ja, wenn Sie den Assistenten ohne Serverpflege wollen: Die Verlängerung ist günstiger als beim KVM 1, auch wenn der VPS mit SONAR20 im brasilianischen Warenkorb in den ersten 24 Monaten günstiger ist. Wer vollständigen Root-Zugriff und andere Programme auf dem Server braucht, ist mit dem VPS besser bedient.",
         "Braucht man ein Konto bei OpenAI oder Anthropic? Nein. Bei beiden Optionen können Sie das KI-Guthaben von Hostinger nutzen. Ein Konto beim Anbieter brauchen Sie nur, wenn Sie lieber Ihren eigenen Schlüssel verwenden.",
-        "Passt der verwaltete Tarif auch für Hermes Agent oder Paperclip? Ja. Alle drei sind im selben Tarif, „AI automation apps“, zum gleichen Preis. Die Paperclip-Seite nennt kein KI-Guthaben, bringen Sie also Ihren eigenen Schlüssel mit.",
+        "Gilt SONAR20 bei der verwalteten Option? In unserem Test nicht: Im brasilianischen Warenkorb für APP 1 mit 24 Monaten kam der Code als ungültig zurück. Beim VPS wurden die 20 % angewendet.",
+        "Passt der verwaltete Tarif auch für Hermes Agent oder Paperclip? Ja. OpenClaw, die beiden anderen und n8n nutzen dieselben verwalteten Tarife, zum gleichen Preis, eine App pro Tarif. Die Paperclip-Seite nennt kein KI-Guthaben, bringen Sie also Ihren eigenen Schlüssel mit.",
         "Können Hostinger-Bestandskunden SONAR20 nutzen? Bei einem berechtigten Neukauf mit demselben Konto kann der Code gelten, nicht bei der Verlängerung des bestehenden Dienstes. Er gibt 20 % auf die erste Laufzeit; Domainregistrierungen sind ebenfalls ausgeschlossen. Prüfen Sie den Gesamtbetrag."
       ]
     }
@@ -215,12 +216,12 @@
   "hideFromPortugueseListings": true,
   "decision": {
     "takeIf": [
-      "Sie den Assistenten online haben wollen, ohne einen Server zu installieren oder einzurichten, und Hostinger Updates, Backups und Sicherheit übernimmt (verwaltet).",
-      "Sie Root-Zugriff wollen und weitere Programme auf demselben Server betreiben, etwa eine Website oder n8n (VPS)."
+      "Sie den Assistenten online haben wollen, ohne einen Server zu installieren oder einzurichten, und Updates und Sicherheit bei Hostinger lassen, im Wissen, dass das Backup der verwalteten Option noch als „demnächst“ erscheint (verwaltet).",
+      "Sie vollständigen Root-Zugriff wollen und weitere Programme auf demselben Server betreiben, etwa eine Website oder n8n (VPS)."
     ],
     "skipIf": [
       "Sie nicht wissen, was Root oder Docker ist, und an den VPS denken: Das System zu aktualisieren und abzusichern liegt bei Ihnen.",
-      "Sie Root-Zugriff oder mehr Arbeitsspeicher und Speicherplatz brauchen, was die verwaltete Option nicht bietet.",
+      "Sie mehr als ein Programm auf demselben Server oder mehr Arbeitsspeicher und Speicherplatz brauchen: Die verwaltete Option betreibt eine App pro Tarif, mit bis zu 10 GB RAM.",
       "derselbe Assistent Personen bedienen soll, die einander nicht vertrauen: Sie sollten kein Gateway teilen."
     ]
   }

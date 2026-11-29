@@ -130691,11 +130691,11 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "OpenClaw na Hostinger: o gerenciado sai mais barato no primeiro período, e o VPS dá root e Docker. Preços de 21/10/2026 e para quem é cada um.",
-    "metaDescription": "OpenClaw na Hostinger com o SONAR20 e 20% OFF: gerenciado ou VPS, o preço com e sem o código, a renovação, os créditos de IA e quem cuida do servidor.",
+    "description": "OpenClaw na Hostinger: com o SONAR20, o VPS sai mais barato nos primeiros 24 meses; o gerenciado renova por menos e deixa o servidor com a Hostinger. Para quem é cada um.",
+    "metaDescription": "OpenClaw na Hostinger com o SONAR20 e 20% OFF no VPS: gerenciado ou VPS, o preço, a renovação, os créditos de IA e quem cuida do servidor.",
     "publishedAt": "21 de outubro de 2026",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/hostinger/openclaw-hostinger-gerenciado-ou-vps-capa-pt-v2.webp",
@@ -130706,7 +130706,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Escolha o gerenciado se quer o assistente funcionando sem cuidar de servidor, e o VPS se quer acesso root e rodar outros programas na mesma máquina. As duas opções aceitam os créditos de IA ou a sua chave de API; o SONAR20 dá 20% em compra nova de qualquer uma, não na renovação. Pesa a manutenção que você aceita."
+          "Escolha o gerenciado para não cuidar de servidor; escolha o VPS se quer instalar outros programas no mesmo servidor e cuidar da configuração por conta própria. Com o SONAR20, o KVM 1 sai R$ 71,95 abaixo do gerenciado nos primeiros 24 meses, no nosso teste, em que o código foi recusado no gerenciado. Na renovação, o gerenciado custa menos."
         ]
       },
       {
@@ -130723,7 +130723,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Gerenciado ou VPS: a tabela",
         "paragraphs": [
-          "O gerenciado é o plano \"Apps de automação com IA\", o mesmo do Hermes Agent e do Paperclip, pelo mesmo preço, e sai mais barato que o VPS no primeiro período. Os valores são de plano de 24 meses."
+          "O gerenciado é o plano de aplicativos gerenciados da Hostinger (APP 1 a APP 4), o mesmo do Hermes Agent, do Paperclip e do n8n, pelo mesmo preço, um app por plano. Os valores são do APP 1 e do KVM 1, em plano de 24 meses, com o preço de Black Friday."
         ],
         "image": {
           "src": "/images/reviews/hostinger/openclaw-hostinger-gerenciado-ou-vps-quem-cuida-pt.webp",
@@ -130739,12 +130739,12 @@ const reviewsChunk0: unknown[] = [
           "rows": [
             [
               "Preço com o SONAR20",
-              "R$ 19,99/mês",
+              "R$ 26,99/mês (o cupom foi recusado)",
               "R$ 23,99/mês"
             ],
             [
               "Renovação",
-              "R$ 59,99/mês",
+              "R$ 49,99/mês",
               "R$ 59,99/mês"
             ],
             [
@@ -130759,8 +130759,8 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "Acesso root",
-              "Não",
-              "Sim"
+              "Pelo console web e por SSH",
+              "Completo"
             ],
             [
               "Quem atualiza",
@@ -130789,12 +130789,12 @@ const reviewsChunk0: unknown[] = [
           "O preço da página é por mês, mas o plano de 24 meses é pago de uma vez, ou parcelado em até 12 vezes:"
         ],
         "bullets": [
-          "**Gerenciado, com o SONAR20:** 24 × R$ 19,99 = **R$ 479,76**. Sem o SONAR20: 24 × R$ 24,99 = R$ 599,76.",
-          "**VPS KVM 1, com o SONAR20:** 24 × R$ 23,99 = **R$ 575,76**. Sem o SONAR20: 24 × R$ 29,99 = R$ 719,76.",
-          "**Renovação, nos 24 meses seguintes (igual nos dois):** 24 × R$ 59,99 = R$ 1.439,76."
+          "**Gerenciado (APP 1):** **R$ 647,76** pelos 24 meses, ou R$ 26,99/mês. O SONAR20 foi recusado no carrinho.",
+          "**VPS KVM 1, com o SONAR20:** **R$ 575,81** pelos 24 meses, ou R$ 23,99/mês. Sem o SONAR20: R$ 719,76.",
+          "**Renovação, nos 24 meses seguintes:** R$ 49,99/mês no gerenciado e R$ 59,99/mês no KVM 1, sem o SONAR20."
         ],
         "postParagraphs": [
-          "Com o SONAR20, o gerenciado sai R$ 96 mais barato que o KVM 1 nos primeiros 24 meses. Depois, os dois custam o mesmo. A renovação vem ligada por padrão; veja [como a Hostinger cobra e renova](/reviews/hostinger-e-confiavel).",
+          "Com o SONAR20, o KVM 1 sai R$ 71,95 mais barato que o gerenciado nos primeiros 24 meses. Na renovação, a ordem vira: o gerenciado custa R$ 10 a menos por mês. A renovação vem ligada por padrão; veja [como a Hostinger cobra e renova](/reviews/hostinger-e-confiavel).",
           "O plano não é tudo: o uso da IA entra à parte. Com os créditos da Hostinger, o gerenciado traz um saldo inicial, e o que passar dele é cobrado conforme o consumo. O preço da recarga não aparece em nenhuma página pública, então confira no painel antes de contar com ele. Com a sua chave, o provedor (OpenAI, Anthropic ou outro) cobra direto de você, conforme o modelo e o volume de conversas.",
           "O gerenciado tem 30 dias para pedir reembolso, com condições que variam por produto. No VPS, há restrições para novos reembolsos; confira as exceções na política de reembolso da Hostinger. VPS de 12 meses ou mais leva um domínio .cloud ou .tech grátis no primeiro ano; confirme a oferta atual antes de contratar."
         ]
@@ -130838,21 +130838,21 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "você quer o assistente no ar sem instalar nem configurar servidor;",
-          "prefere que a Hostinger cuide das atualizações, dos backups e da segurança;",
+          "prefere que a Hostinger cuide das atualizações e da segurança (o backup dos planos gerenciados aparece como \"em breve\" na central de ajuda);",
           "não sabe o que é root nem Docker;",
-          "quer o OpenClaw, ou trocar para o Hermes Agent ou o Paperclip no mesmo plano."
+          "quer o OpenClaw, o Hermes Agent, o Paperclip ou o n8n, um por plano."
         ],
         "postParagraphs": [
-          "**Escolha o VPS se:** você quer acesso root e rodar outros programas no mesmo servidor, como um site ou o n8n; sabe mexer em servidor, ou quer aprender, e aceita atualizar e proteger o sistema; ou precisa de mais memória e disco: os planos KVM vão de 4 GB a 32 GB de RAM.",
-          "**Na dúvida, comece pelo gerenciado.** Ele custa menos no primeiro período e não pede conhecimento de servidor."
+          "**Escolha o VPS se:** você quer root completo e rodar outros programas no mesmo servidor, como um site ou o n8n; sabe mexer em servidor, ou quer aprender, e aceita atualizar e proteger o sistema; ou precisa de mais memória e disco: os planos KVM vão de 4 GB a 32 GB de RAM.",
+          "**Na dúvida, comece pelo gerenciado.** Ele não pede conhecimento de servidor e renova por menos; o VPS só sai mais barato nos primeiros 24 meses, com o SONAR20."
         ],
-        "emphasis": "Pelos números da tabela, para quem quer o OpenClaw no ar sem cuidar de servidor, a escolha é o gerenciado, porque sai R$ 96 mais barato que o KVM 1 nos primeiros 24 meses, com o SONAR20, e a Hostinger cuida das atualizações e da segurança."
+        "emphasis": "Pelos números da tabela, para quem quer o OpenClaw no ar sem cuidar de servidor, a escolha é o gerenciado: o KVM 1 com o SONAR20 sai R$ 71,95 mais barato nos primeiros 24 meses, mas o gerenciado renova por R$ 10 a menos por mês, e a Hostinger cuida das atualizações e da segurança."
       },
       {
         "heading": "Cupom SONAR20 e preço",
         "paragraphs": [
-          "Use **SONAR20** no carrinho para 20% no primeiro período de uma compra nova elegível, inclusive com conta existente. Nos ciclos de 12, 24 e 48 meses, os 20% entram; no ciclo de 1 mês, a aceitação depende do plano, então confira a linha \"Cupom aplicado\" no carrinho antes de pagar. Registro de domínio e renovação ficam fora do desconto; a renovação sai pelo preço de tabela. Confira as condições em [como usar o SONAR20](/reviews/cupom-hostinger-indicacao) e na [página da Hostinger](/cupons/hostinger).",
-          "Preços de planos de 24 meses, em 21/10/2026:"
+          "Use **SONAR20** no carrinho para 20% no primeiro período de uma compra nova elegível, inclusive com conta existente. Nos ciclos de 12, 24 e 48 meses, os 20% entram; no ciclo de 1 mês, a aceitação depende do plano, então confira a linha \"Cupom aplicado\" no carrinho antes de pagar. Registro de domínio e renovação ficam fora do desconto; a renovação sai pelo preço de tabela. No gerenciado, o código foi recusado no nosso teste no carrinho do APP 1 de 24 meses. Confira as condições em [como usar o SONAR20](/reviews/cupom-hostinger-indicacao) e na [página da Hostinger](/cupons/hostinger).",
+          "Preços de planos de 24 meses, em 29/11/2026, com a Black Friday:"
         ],
         "comparisonTable": {
           "headers": [
@@ -130863,10 +130863,10 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
-              "Gerenciado (Apps de automação com IA)",
-              "R$ 24,99/mês",
-              "R$ 19,99/mês",
-              "R$ 59,99/mês"
+              "Gerenciado (APP 1)",
+              "R$ 26,99/mês",
+              "Recusado",
+              "R$ 49,99/mês"
             ],
             [
               "VPS KVM 1 (4 GB de RAM)",
@@ -130902,22 +130902,23 @@ const reviewsChunk0: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da Hostinger? O cupom da Hostinger é o SONAR20, com 20% OFF no primeiro período de uma compra nova elegível: digite o código no campo \"Tem um cupom de desconto?\" do carrinho e confira a linha \"Cupom aplicado\" antes de pagar. A renovação sai pelo preço de tabela, sem desconto.",
-          "Vale a pena o OpenClaw gerenciado da Hostinger? Vale para quem quer o assistente sem cuidar de servidor: ele sai mais barato que o VPS no primeiro período e renova pelo mesmo preço. Quem quer root e outros programas no servidor fica melhor com o VPS.",
+          "Vale a pena o OpenClaw gerenciado da Hostinger? Vale para quem quer o assistente sem cuidar de servidor: ele renova por menos que o KVM 1, embora o VPS com o SONAR20 saia mais barato nos primeiros 24 meses. Quem quer root completo e outros programas no servidor fica melhor com o VPS.",
           "Precisa de conta na OpenAI ou na Anthropic? Não. Nas duas opções dá para usar os créditos de IA da Hostinger. A conta no provedor só é preciso se você preferir a sua própria chave.",
-          "Quanto custa depois do primeiro período? Na renovação, o SONAR20 não se aplica: a tabela traz R$ 59,99/mês no gerenciado e no KVM 1, e R$ 77,99/mês no KVM 2. Confirme a cobrança atual antes de renovar.",
-          "O plano gerenciado serve para o Hermes Agent ou o Paperclip? Sim. Os três estão no mesmo plano, \"Apps de automação com IA\", pelo mesmo preço. A página do Paperclip não lista créditos de IA, então leve a sua chave.",
+          "Quanto custa depois do primeiro período? Na renovação, o SONAR20 não se aplica: a tabela traz R$ 49,99/mês no gerenciado, R$ 59,99/mês no KVM 1 e R$ 77,99/mês no KVM 2. Confirme a cobrança atual antes de renovar.",
+          "O SONAR20 vale no gerenciado? Não no nosso teste: no carrinho do APP 1 de 24 meses, o código voltou como inválido. No VPS, os 20% entraram.",
+          "O plano gerenciado serve para o Hermes Agent ou o Paperclip? Sim. O OpenClaw, os dois e o n8n usam os mesmos planos gerenciados, pelo mesmo preço, um app por plano. A página do Paperclip não lista créditos de IA, então leve a sua chave.",
           "O SONAR20 vale para quem já é cliente da Hostinger? Sim, numa compra nova elegível com a mesma conta; a renovação do serviço atual fica fora. São 20% no primeiro período, e o registro de domínio também fica fora. Confira o total no carrinho."
         ]
       }
     ],
     "decision": {
       "takeIf": [
-        "quer o assistente no ar sem instalar nem configurar servidor e deixar as atualizações, os backups e a segurança com a Hostinger (gerenciado).",
-        "quer acesso root e rodar outros programas no mesmo servidor, como um site ou o n8n (VPS)."
+        "quer o assistente no ar sem instalar nem configurar servidor e deixar as atualizações e a segurança com a Hostinger, sabendo que o backup do gerenciado ainda aparece como \"em breve\" (gerenciado).",
+        "quer root completo e rodar outros programas no mesmo servidor, como um site ou o n8n (VPS)."
       ],
       "skipIf": [
         "não sabe o que é root nem Docker e pensa no VPS: atualizar e proteger o sistema fica com você.",
-        "precisa de acesso root ou de mais memória e disco, que o gerenciado não oferece.",
+        "precisa de mais de um programa no mesmo servidor ou de mais memória e disco: o gerenciado roda um app por plano, com até 10 GB de RAM.",
         "o mesmo assistente vai atender pessoas que não confiam umas nas outras: elas não devem dividir um gateway."
       ]
     },
@@ -130976,11 +130977,11 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "OpenClaw on Hostinger: managed is cheaper in the first period, and the VPS gives you root and Docker, plus who each one suits.",
-    "metaDescription": "Managed or VPS for OpenClaw on Hostinger: AI credits, Telegram and WhatsApp, and who looks after the server.",
+    "description": "OpenClaw on Hostinger: with SONAR20, the VPS costs less over the first 24 months; managed renews for less and leaves the server to Hostinger. Who each one suits.",
+    "metaDescription": "OpenClaw on Hostinger with SONAR20 and 20% off the VPS: managed or VPS, the price, renewal, AI credits and who looks after the server.",
     "publishedAt": "October 21, 2026",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -130992,7 +130993,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Quick answer",
         "paragraphs": [
-          "Choose managed if you want the assistant running without looking after a server, and the VPS if you want root access and to run other programs on the same machine. Both accept [Hostinger](/en/coupons/hostinger)'s AI credits or your own API key; SONAR20 gives 20% on a new purchase of either, not on renewal. Maintenance is what matters."
+          "Choose managed if you want to avoid looking after a server, and the VPS if you want to install other programs on the same server and handle the configuration yourself. In our test in the Brazilian cart, SONAR20 gave 20% on the [Hostinger](/en/coupons/hostinger) VPS and was rejected on managed: with it, the KVM 1 costs less over the first 24 months. On renewal, managed costs less."
         ]
       },
       {
@@ -131009,7 +131010,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Managed or VPS: the table",
         "paragraphs": [
-          "Managed is the \"AI automation apps\" plan, the same one used for Hermes Agent and Paperclip, at the same price, and it is cheaper than the VPS in the first period."
+          "Managed is Hostinger's managed apps plan (APP 1 to APP 4), the same plans used for Hermes Agent, Paperclip and n8n, at the same price, one app per plan."
         ],
         "image": {
           "src": "/images/reviews/hostinger/openclaw-hostinger-gerenciado-ou-vps-quem-cuida-pt.webp",
@@ -131035,8 +131036,8 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "Root access",
-              "No",
-              "Yes"
+              "Through the web console and SSH",
+              "Full"
             ],
             [
               "Who updates",
@@ -131107,20 +131108,20 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "you want the assistant online without installing or configuring a server;",
-          "you prefer Hostinger to take care of updates, backups and security;",
+          "you prefer Hostinger to take care of updates and security (backup on managed plans shows as \"coming soon\" in the help center);",
           "you don't know what root or Docker is;",
-          "you want OpenClaw, or to switch to Hermes Agent or Paperclip on the same plan."
+          "you want OpenClaw, Hermes Agent, Paperclip or n8n, one per plan."
         ],
         "postParagraphs": [
-          "**Choose the VPS if:** you want root access and to run other programs on the same server, such as a website or n8n; you know your way around a server, or want to learn, and accept updating and securing the system; or you need more memory and disk: KVM plans range from 4 GB to 32 GB of RAM.",
-          "**If in doubt, start with managed.** It costs less in the first period and doesn't require server knowledge."
+          "**Choose the VPS if:** you want full root access and to run other programs on the same server, such as a website or n8n; you know your way around a server, or want to learn, and accept updating and securing the system; or you need more memory and disk: KVM plans range from 4 GB to 32 GB of RAM.",
+          "**If in doubt, start with managed.** It doesn't require server knowledge and renews for less; the VPS is only cheaper over the first 24 months, with SONAR20."
         ],
-        "emphasis": "By the table, for anyone who wants OpenClaw online without looking after a server, the choice is managed, because Hostinger handles updates and security, while on the VPS both fall to you."
+        "emphasis": "By the table, for anyone who wants OpenClaw online without looking after a server, the choice is managed: the KVM 1 with SONAR20 costs less over the first 24 months, but managed renews for less, and Hostinger handles updates and security, while on the VPS both fall to you."
       },
       {
         "heading": "SONAR20 coupon",
         "paragraphs": [
-          "Enter **SONAR20** in the cart for 20% off the first period of an eligible new purchase, including with an existing account. On 12, 24 and 48-month terms the 20% applies; on 1-month plans acceptance depends on the plan, so check the \"Coupon applied\" line in the cart before paying. Domain registration and renewal are excluded; renewal is charged at the list price. See the [SONAR20 guide](/en/reviews/hostinger-coupon-code-referral) and [Hostinger coupon page](/en/coupons/hostinger) for conditions."
+          "Enter **SONAR20** in the cart for 20% off the first period of an eligible new purchase, including with an existing account. On 12, 24 and 48-month terms the 20% applies; on 1-month plans acceptance depends on the plan, so check the \"Coupon applied\" line in the cart before paying. Domain registration and renewal are excluded; renewal is charged at the list price. On managed, the code was rejected in our test in the Brazilian cart for APP 1 on a 24-month term. See the [SONAR20 guide](/en/reviews/hostinger-coupon-code-referral) and [Hostinger coupon page](/en/coupons/hostinger) for conditions."
         ],
         "postParagraphs": [
           "Hostinger is running a Black Friday campaign, and prices change. See [Hostinger's Black Friday](/en/reviews/hostinger-black-friday) and check the amount in the cart before you pay."
@@ -131130,9 +131131,10 @@ const reviewsChunk0: unknown[] = [
         "heading": "Frequently asked questions",
         "bullets": [
           "What is the Hostinger coupon code? The Hostinger coupon code is SONAR20, with 20% off the first period of an eligible new purchase: enter the code in the \"Have a coupon code?\" field in the cart and check the \"Coupon applied\" line before paying. Renewal is charged at the list price, with no discount.",
-          "Is Hostinger's managed OpenClaw worth it? It is for people who want the assistant without looking after a server: it costs less than the VPS in the first period and renews at the same price. Anyone who wants root access and other programs on the server is better off with the VPS.",
+          "Is Hostinger's managed OpenClaw worth it? It is for people who want the assistant without looking after a server: it renews for less than the KVM 1, though in the Brazilian cart the VPS with SONAR20 costs less over the first 24 months. Anyone who wants full root access and other programs on the server is better off with the VPS.",
           "Do you need an OpenAI or Anthropic account? No. On both options you can use Hostinger's AI credits. You only need an account with a provider if you prefer your own key.",
-          "Does the managed plan work for Hermes Agent or Paperclip? Yes. All three are on the same plan, \"AI automation apps\", at the same price. The Paperclip page does not list AI credits, so bring your own key.",
+          "Does SONAR20 work on managed? Not in our test: in the Brazilian cart for APP 1 on a 24-month term, the code came back as invalid. On the VPS, the 20% applied.",
+          "Does the managed plan work for Hermes Agent or Paperclip? Yes. OpenClaw, the other two and n8n use the same managed plans, at the same price, one app per plan. The Paperclip page does not list AI credits, so bring your own key.",
           "Can existing Hostinger customers use SONAR20? Yes, on an eligible new purchase with the same account; renewal of the current service is excluded. It gives 20% off the first term, and domain registration is also excluded. Check the cart total."
         ]
       }
@@ -131161,12 +131163,12 @@ const reviewsChunk0: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "you want the assistant online without installing or configuring a server, with Hostinger handling updates, backups and security (managed).",
-        "you want root access and to run other programs on the same server, such as a website or n8n (VPS)."
+        "you want the assistant online without installing or configuring a server, with Hostinger handling updates and security, knowing that backup on managed still shows as \"coming soon\" (managed).",
+        "you want full root access and to run other programs on the same server, such as a website or n8n (VPS)."
       ],
       "skipIf": [
         "you don't know what root or Docker is and are eyeing the VPS: updating and securing the system falls to you.",
-        "you need root access or more memory and disk, which managed does not offer.",
+        "you need more than one program on the same server or more memory and disk: managed runs one app per plan, with up to 10 GB of RAM.",
         "the same assistant will serve people who do not trust each other: they should not share one gateway."
       ]
     }
@@ -131203,11 +131205,11 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "OpenClaw en Hostinger: el gestionado sale más barato en el primer período, y el VPS da root y Docker, y para quién sirve cada uno.",
-    "metaDescription": "Gestionado o VPS para OpenClaw en Hostinger: créditos de IA, Telegram y WhatsApp, y quién se encarga del servidor.",
+    "description": "OpenClaw en Hostinger: con SONAR20, el VPS sale más barato en los primeros 24 meses; el gestionado se renueva por menos y deja el servidor a Hostinger. Para quién sirve cada uno.",
+    "metaDescription": "OpenClaw en Hostinger con SONAR20 y 20 % de descuento en el VPS: gestionado o VPS, el precio, la renovación, los créditos de IA y quién cuida el servidor.",
     "publishedAt": "21 de octubre de 2026",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -131219,7 +131221,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Respuesta rápida",
         "paragraphs": [
-          "Elige el gestionado si quieres el asistente funcionando sin ocuparte de un servidor, y el VPS si quieres acceso root y ejecutar otros programas en la misma máquina. Ambos aceptan los créditos de IA de [Hostinger](/es/coupons/hostinger) o tu propia clave de API; SONAR20 da 20% en una compra nueva de cualquiera, no en la renovación. Pesa el mantenimiento que asumes."
+          "Elige el gestionado para no ocuparte de un servidor, y el VPS si quieres instalar otros programas en el mismo servidor y encargarte tú de la configuración. En nuestra prueba en el carrito brasileño, SONAR20 dio 20 % en el VPS de [Hostinger](/es/coupons/hostinger) y se rechazó en el gestionado: con él, el KVM 1 sale más barato en los primeros 24 meses. En la renovación, el gestionado cuesta menos."
         ]
       },
       {
@@ -131236,7 +131238,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Gestionado o VPS: la tabla",
         "paragraphs": [
-          "El gestionado es el plan «Aplicaciones de automatización con IA», el mismo de Hermes Agent y Paperclip, al mismo precio, y sale más barato que el VPS en el primer período."
+          "El gestionado son los planes de aplicaciones gestionadas de Hostinger (APP 1 a APP 4), los mismos de Hermes Agent, Paperclip y n8n, al mismo precio, una aplicación por plan."
         ],
         "image": {
           "src": "/images/reviews/hostinger/openclaw-hostinger-gerenciado-ou-vps-quem-cuida-pt.webp",
@@ -131262,8 +131264,8 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "Acceso root",
-              "No",
-              "Sí"
+              "Por la consola web y por SSH",
+              "Completo"
             ],
             [
               "Quién actualiza",
@@ -131334,20 +131336,20 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "quieres el asistente en marcha sin instalar ni configurar un servidor;",
-          "prefieres que Hostinger se encargue de las actualizaciones, las copias de seguridad y la seguridad;",
+          "prefieres que Hostinger se encargue de las actualizaciones y de la seguridad (la copia de seguridad de los planes gestionados aparece como «próximamente» en el centro de ayuda);",
           "no sabes qué es root ni Docker;",
-          "quieres OpenClaw, o cambiar a Hermes Agent o Paperclip en el mismo plan."
+          "quieres OpenClaw, Hermes Agent, Paperclip o n8n, uno por plan."
         ],
         "postParagraphs": [
-          "**Elige el VPS si:** quieres acceso root y ejecutar otros programas en el mismo servidor, como un sitio web o n8n; sabes manejar un servidor, o quieres aprender, y aceptas actualizar y proteger el sistema; o necesitas más memoria y disco: los planes KVM van de 4 GB a 32 GB de RAM.",
-          "**Si tienes dudas, empieza por el gestionado.** Cuesta menos en el primer período y no exige conocimientos de servidores."
+          "**Elige el VPS si:** quieres acceso root completo y ejecutar otros programas en el mismo servidor, como un sitio web o n8n; sabes manejar un servidor, o quieres aprender, y aceptas actualizar y proteger el sistema; o necesitas más memoria y disco: los planes KVM van de 4 GB a 32 GB de RAM.",
+          "**Si tienes dudas, empieza por el gestionado.** No exige conocimientos de servidores y se renueva por menos; el VPS solo sale más barato en los primeros 24 meses, con el SONAR20."
         ],
-        "emphasis": "Por la tabla, para quien quiere OpenClaw en marcha sin ocuparse de un servidor, la elección es el gestionado, porque Hostinger se encarga de las actualizaciones y de la seguridad, mientras que en el VPS ambas quedan de tu parte."
+        "emphasis": "Por la tabla, para quien quiere OpenClaw en marcha sin ocuparse de un servidor, la elección es el gestionado: el KVM 1 con SONAR20 sale más barato en los primeros 24 meses, pero el gestionado se renueva por menos, y Hostinger se encarga de las actualizaciones y de la seguridad, mientras que en el VPS ambas quedan de tu parte."
       },
       {
         "heading": "Cupón SONAR20",
         "paragraphs": [
-          "Introduce **SONAR20** en el carrito: 20 % en el primer período de una compra nueva elegible, también con cuenta existente. En los ciclos de 12, 24 y 48 meses se aplica el 20 %; en los planes de 1 mes la aceptación depende del plan, así que revisa la línea «Coupon applied» del carrito antes de pagar. El registro de dominios y la renovación quedan fuera; la renovación se cobra al precio de lista. Consulta la [guía SONAR20](/es/reviews/cupon-hostinger-codigo-de-referido) y la [página de Hostinger](/es/coupons/hostinger)."
+          "Introduce **SONAR20** en el carrito: 20 % en el primer período de una compra nueva elegible, también con cuenta existente. En los ciclos de 12, 24 y 48 meses se aplica el 20 %; en los planes de 1 mes la aceptación depende del plan, así que revisa la línea «Coupon applied» del carrito antes de pagar. El registro de dominios y la renovación quedan fuera; la renovación se cobra al precio de lista. En el gestionado, el código se rechazó en nuestra prueba en el carrito brasileño del APP 1 de 24 meses. Consulta la [guía SONAR20](/es/reviews/cupon-hostinger-codigo-de-referido) y la [página de Hostinger](/es/coupons/hostinger)."
         ],
         "postParagraphs": [
           "Hostinger está en campaña de Black Friday, y los precios cambian. Mira [el Black Friday de Hostinger](/es/reviews/black-friday-hostinger-ofertas) y revisa el importe en el carrito antes de pagar."
@@ -131357,9 +131359,10 @@ const reviewsChunk0: unknown[] = [
         "heading": "Preguntas frecuentes",
         "bullets": [
           "¿Cuál es el cupón de Hostinger? El cupón de Hostinger es SONAR20, con 20 % de descuento en el primer período de una compra nueva elegible: escribe el código en el campo «Have a coupon code?» del carrito y revisa la línea «Coupon applied» antes de pagar. La renovación se cobra al precio de lista, sin descuento.",
-          "¿Vale la pena el OpenClaw gestionado de Hostinger? Vale para quien quiere el asistente sin ocuparse de un servidor: sale más barato que el VPS en el primer período y se renueva al mismo precio. Quien quiera acceso root y otros programas en el servidor estará mejor con el VPS.",
+          "¿Vale la pena el OpenClaw gestionado de Hostinger? Vale para quien quiere el asistente sin ocuparse de un servidor: se renueva por menos que el KVM 1, aunque en el carrito brasileño el VPS con SONAR20 sale más barato en los primeros 24 meses. Quien quiera acceso root completo y otros programas en el servidor estará mejor con el VPS.",
           "¿Necesitas una cuenta en OpenAI o Anthropic? No. En las dos opciones puedes usar los créditos de IA de Hostinger. La cuenta con el proveedor solo hace falta si prefieres tu propia clave.",
-          "¿El plan gestionado sirve para Hermes Agent o Paperclip? Sí. Los tres están en el mismo plan, «Aplicaciones de automatización con IA», al mismo precio. La página de Paperclip no incluye créditos de IA, así que lleva tu propia clave.",
+          "¿SONAR20 vale en el gestionado? No en nuestra prueba: en el carrito brasileño del APP 1 de 24 meses, el código volvió como inválido. En el VPS, el 20 % se aplicó.",
+          "¿El plan gestionado sirve para Hermes Agent o Paperclip? Sí. OpenClaw, los otros dos y n8n usan los mismos planes gestionados, al mismo precio, una aplicación por plan. La página de Paperclip no incluye créditos de IA, así que lleva tu propia clave.",
           "¿Un cliente existente de Hostinger puede usar SONAR20? Puede aplicarse a una compra nueva elegible con la misma cuenta, no a renovar el servicio actual. Ofrece un 20 % en el primer período; el registro de dominio también queda fuera. Comprueba el total del carrito."
         ]
       }
@@ -131388,12 +131391,12 @@ const reviewsChunk0: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "quieres el asistente en marcha sin instalar ni configurar un servidor, con Hostinger a cargo de las actualizaciones, las copias de seguridad y la seguridad (gestionado).",
-        "quieres acceso root y ejecutar otros programas en el mismo servidor, como un sitio web o n8n (VPS)."
+        "quieres el asistente en marcha sin instalar ni configurar un servidor, con Hostinger a cargo de las actualizaciones y de la seguridad, sabiendo que la copia de seguridad del gestionado aún aparece como «próximamente» (gestionado).",
+        "quieres acceso root completo y ejecutar otros programas en el mismo servidor, como un sitio web o n8n (VPS)."
       ],
       "skipIf": [
         "no sabes qué es root ni Docker y estás pensando en el VPS: actualizar y proteger el sistema queda de tu parte.",
-        "necesitas acceso root o más memoria y disco, que el gestionado no ofrece.",
+        "necesitas más de un programa en el mismo servidor o más memoria y disco: el gestionado ejecuta una aplicación por plan, con hasta 10 GB de RAM.",
         "el mismo asistente va a atender a personas que no confían entre sí: no deben compartir una pasarela."
       ]
     }
@@ -131430,11 +131433,11 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "OpenClaw chez Hostinger : le géré coûte moins cher la première période, et le VPS donne root et Docker, et à qui convient chacun.",
-    "metaDescription": "Géré ou VPS pour OpenClaw chez Hostinger : crédits d'IA, Telegram et WhatsApp, et qui s'occupe du serveur.",
+    "description": "OpenClaw chez Hostinger : avec SONAR20, le VPS coûte moins cher sur les 24 premiers mois ; le géré se renouvelle moins cher et laisse le serveur à Hostinger. À qui convient chacun.",
+    "metaDescription": "OpenClaw chez Hostinger avec SONAR20 et 20 % de réduction sur le VPS : géré ou VPS, le prix, le renouvellement, les crédits d'IA et qui s'occupe du serveur.",
     "publishedAt": "21 octobre 2026",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -131446,7 +131449,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Réponse rapide",
         "paragraphs": [
-          "Choisissez le géré si vous voulez l'assistant en marche sans serveur à gérer, et le VPS si vous voulez un accès root et d'autres programmes sur la même machine. Les deux acceptent les crédits d'IA de [Hostinger](/fr/coupons/hostinger) ou votre clé d'API ; SONAR20 donne 20 % sur un nouvel achat des deux, pas au renouvellement. Reste la maintenance à assumer."
+          "Choisissez le géré pour ne pas gérer de serveur, et le VPS si vous voulez installer d'autres programmes sur le même serveur et vous occuper vous-même de la configuration. Dans notre test sur le panier brésilien, SONAR20 a donné 20 % sur le VPS de [Hostinger](/fr/coupons/hostinger) et a été refusé sur le géré : avec lui, le KVM 1 coûte moins cher sur les 24 premiers mois. Au renouvellement, le géré coûte moins."
         ]
       },
       {
@@ -131463,7 +131466,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Géré ou VPS : le tableau",
         "paragraphs": [
-          "Le géré est l'offre « Applications d'automatisation IA », la même que pour Hermes Agent et Paperclip, au même prix, et il coûte moins cher que le VPS la première période."
+          "Le géré correspond aux offres d'applications gérées de Hostinger (APP 1 à APP 4), les mêmes que pour Hermes Agent, Paperclip et n8n, au même prix, une application par offre."
         ],
         "image": {
           "src": "/images/reviews/hostinger/openclaw-hostinger-gerenciado-ou-vps-quem-cuida-pt.webp",
@@ -131489,8 +131492,8 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "Accès root",
-              "Non",
-              "Oui"
+              "Par la console web et en SSH",
+              "Complet"
             ],
             [
               "Qui met à jour",
@@ -131561,20 +131564,20 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "vous voulez l'assistant en ligne sans installer ni configurer de serveur ;",
-          "vous préférez que Hostinger s'occupe des mises à jour, des sauvegardes et de la sécurité ;",
+          "vous préférez que Hostinger s'occupe des mises à jour et de la sécurité (la sauvegarde des offres gérées apparaît comme « bientôt disponible » dans le centre d'aide) ;",
           "vous ne savez pas ce que sont root et Docker ;",
-          "vous voulez OpenClaw, ou passer à Hermes Agent ou à Paperclip dans la même offre."
+          "vous voulez OpenClaw, Hermes Agent, Paperclip ou n8n, un par offre."
         ],
         "postParagraphs": [
-          "**Choisissez le VPS si :** vous voulez un accès root et faire tourner d'autres programmes sur le même serveur, comme un site ou n8n ; vous savez manier un serveur, ou voulez apprendre, et acceptez de mettre à jour et de protéger le système ; ou il vous faut plus de mémoire et de disque : les forfaits KVM vont de 4 Go à 32 Go de RAM.",
-          "**Dans le doute, commencez par le géré.** Il coûte moins cher la première période et ne demande aucune connaissance en serveurs."
+          "**Choisissez le VPS si :** vous voulez un accès root complet et faire tourner d'autres programmes sur le même serveur, comme un site ou n8n ; vous savez manier un serveur, ou voulez apprendre, et acceptez de mettre à jour et de protéger le système ; ou il vous faut plus de mémoire et de disque : les forfaits KVM vont de 4 Go à 32 Go de RAM.",
+          "**Dans le doute, commencez par le géré.** Il ne demande aucune connaissance en serveurs et se renouvelle moins cher ; le VPS ne coûte moins que sur les 24 premiers mois, avec SONAR20."
         ],
-        "emphasis": "D'après le tableau, pour qui veut OpenClaw en ligne sans gérer de serveur, le bon choix est le géré, car Hostinger s'occupe des mises à jour et de la sécurité, alors que sur le VPS les deux vous incombent."
+        "emphasis": "D'après le tableau, pour qui veut OpenClaw en ligne sans gérer de serveur, le bon choix est le géré : le KVM 1 avec SONAR20 coûte moins cher sur les 24 premiers mois, mais le géré se renouvelle moins cher, et Hostinger s'occupe des mises à jour et de la sécurité, alors que sur le VPS les deux vous incombent."
       },
       {
         "heading": "Code promo SONAR20",
         "paragraphs": [
-          "Saisissez **SONAR20** dans le panier : 20 % sur la première période d'un nouvel achat éligible, y compris avec un compte existant. Sur les durées de 12, 24 et 48 mois, les 20 % s'appliquent ; sur les forfaits d'1 mois, l'acceptation dépend du forfait, alors vérifiez la ligne « Coupon applied » du panier avant de payer. L'enregistrement de domaines et le renouvellement sont exclus ; le renouvellement est facturé au prix catalogue. Consultez le [guide SONAR20](/fr/reviews/code-promo-hostinger-parrainage) et la [page Hostinger](/fr/coupons/hostinger)."
+          "Saisissez **SONAR20** dans le panier : 20 % sur la première période d'un nouvel achat éligible, y compris avec un compte existant. Sur les durées de 12, 24 et 48 mois, les 20 % s'appliquent ; sur les forfaits d'1 mois, l'acceptation dépend du forfait, alors vérifiez la ligne « Coupon applied » du panier avant de payer. L'enregistrement de domaines et le renouvellement sont exclus ; le renouvellement est facturé au prix catalogue. En géré, le code a été refusé dans notre test sur le panier brésilien de l'APP 1 sur 24 mois. Consultez le [guide SONAR20](/fr/reviews/code-promo-hostinger-parrainage) et la [page Hostinger](/fr/coupons/hostinger)."
         ],
         "postParagraphs": [
           "Hostinger est en pleine campagne de Black Friday, et les prix changent. Consultez [le Black Friday de Hostinger](/fr/reviews/black-friday-hostinger-offres) et vérifiez le montant dans le panier avant de payer."
@@ -131584,9 +131587,10 @@ const reviewsChunk0: unknown[] = [
         "heading": "Questions fréquentes",
         "bullets": [
           "Quel est le code promo Hostinger ? Le code promo Hostinger est SONAR20, avec 20 % de réduction sur la première période d'un nouvel achat éligible : saisissez le code dans le champ « Have a coupon code? » du panier et vérifiez la ligne « Coupon applied » avant de payer. Le renouvellement est facturé au prix catalogue, sans réduction.",
-          "L'offre OpenClaw gérée de Hostinger vaut-elle le coup ? Elle s'adresse à ceux qui veulent l'assistant sans s'occuper d'un serveur : elle coûte moins cher que le VPS la première période et se renouvelle au même prix. Qui veut un accès root et d'autres programmes sur le serveur a intérêt à prendre le VPS.",
+          "L'offre OpenClaw gérée de Hostinger vaut-elle le coup ? Elle s'adresse à ceux qui veulent l'assistant sans s'occuper d'un serveur : elle se renouvelle moins cher que le KVM 1, même si, sur le panier brésilien, le VPS avec SONAR20 coûte moins cher sur les 24 premiers mois. Qui veut un accès root complet et d'autres programmes sur le serveur a intérêt à prendre le VPS.",
           "Faut-il un compte OpenAI ou Anthropic ? Non. Dans les deux cas, vous pouvez utiliser les crédits d'IA de Hostinger. Un compte chez le fournisseur n'est nécessaire que si vous préférez votre propre clé.",
-          "L'offre gérée convient-elle à Hermes Agent ou à Paperclip ? Oui. Les trois sont dans la même offre, « Applications d'automatisation IA », au même prix. La page de Paperclip ne mentionne pas de crédits d'IA, alors apportez votre propre clé.",
+          "SONAR20 fonctionne-t-il en géré ? Pas dans notre test : sur le panier brésilien de l'APP 1 sur 24 mois, le code est revenu comme invalide. Sur le VPS, les 20 % ont été appliqués.",
+          "L'offre gérée convient-elle à Hermes Agent ou à Paperclip ? Oui. OpenClaw, les deux autres et n8n utilisent les mêmes offres gérées, au même prix, une application par offre. La page de Paperclip ne mentionne pas de crédits d'IA, alors apportez votre propre clé.",
           "Un client Hostinger existant peut-il utiliser SONAR20 ? Il peut s'appliquer à un nouvel achat éligible avec le même compte, pas au renouvellement du service actuel. La réduction est de 20 % sur la première période ; l'enregistrement de domaine est également exclu. Vérifiez le total du panier."
         ]
       }
@@ -131615,12 +131619,12 @@ const reviewsChunk0: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "vous voulez l'assistant en ligne sans installer ni configurer de serveur, Hostinger s'occupant des mises à jour, des sauvegardes et de la sécurité (géré).",
-        "vous voulez un accès root et faire tourner d'autres programmes sur le même serveur, comme un site ou n8n (VPS)."
+        "vous voulez l'assistant en ligne sans installer ni configurer de serveur, Hostinger s'occupant des mises à jour et de la sécurité, en sachant que la sauvegarde du géré apparaît encore comme « bientôt disponible » (géré).",
+        "vous voulez un accès root complet et faire tourner d'autres programmes sur le même serveur, comme un site ou n8n (VPS)."
       ],
       "skipIf": [
         "vous ne savez pas ce que sont root et Docker et pensez au VPS : mettre à jour et protéger le système vous incombe.",
-        "il vous faut un accès root ou plus de mémoire et de disque, ce que le géré ne propose pas.",
+        "il vous faut plus d'un programme sur le même serveur ou plus de mémoire et de disque : le géré fait tourner une application par offre, avec jusqu'à 10 Go de RAM.",
         "le même assistant doit servir des personnes qui ne se font pas confiance : elles ne doivent pas partager une passerelle."
       ]
     }
@@ -131657,11 +131661,11 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "OpenClaw bei Hostinger: Die verwaltete Option ist im ersten Zeitraum günstiger, der VPS bietet Root und Docker, und für wen welche passt.",
-    "metaDescription": "Verwaltet oder VPS für OpenClaw bei Hostinger: KI-Guthaben, Telegram und WhatsApp, und wer sich um den Server kümmert.",
+    "description": "OpenClaw bei Hostinger: Mit SONAR20 ist der VPS in den ersten 24 Monaten günstiger; die verwaltete Option verlängert sich günstiger und nimmt den Server ab. Für wen welche passt.",
+    "metaDescription": "OpenClaw bei Hostinger mit SONAR20 und 20 % Rabatt auf den VPS: verwaltet oder VPS, Preis, Verlängerung, KI-Guthaben und wer sich um den Server kümmert.",
     "publishedAt": "21. Oktober 2026",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/hostinger/openclaw-hostinger-gerenciado-ou-vps-capa-de-v2.webp",
@@ -131672,7 +131676,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Kurze Antwort",
         "paragraphs": [
-          "Wählen Sie die verwaltete Option, wenn der Assistent ohne Serverpflege laufen soll, und den VPS, wenn Sie Root-Zugriff und weitere Programme auf demselben Rechner wollen. Beide nehmen das KI-Guthaben von [Hostinger](/de/coupons/hostinger) oder Ihren API-Schlüssel an; SONAR20 gibt 20 % auf einen Neukauf beider, nicht auf die Verlängerung. Entscheidend ist die Wartung, die Sie übernehmen."
+          "Wählen Sie die verwaltete Option, um sich nicht um einen Server zu kümmern, und den VPS, wenn Sie weitere Programme auf demselben Server installieren und die Konfiguration selbst übernehmen wollen. In unserem Test im brasilianischen Warenkorb gab SONAR20 20 % auf den VPS von [Hostinger](/de/coupons/hostinger) und wurde bei der verwalteten Option abgelehnt: Mit ihm ist der KVM 1 in den ersten 24 Monaten günstiger. Bei der Verlängerung kostet die verwaltete Option weniger."
         ]
       },
       {
@@ -131689,7 +131693,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Verwaltet oder VPS: die Tabelle",
         "paragraphs": [
-          "Die verwaltete Option ist der Tarif „AI automation apps“, derselbe wie bei Hermes Agent und Paperclip, zum gleichen Preis, und im ersten Zeitraum ist sie günstiger als der VPS."
+          "Die verwaltete Option sind die verwalteten App-Tarife von Hostinger (APP 1 bis APP 4), dieselben wie bei Hermes Agent, Paperclip und n8n, zum gleichen Preis, eine App pro Tarif."
         ],
         "image": {
           "src": "/images/reviews/hostinger/openclaw-hostinger-gerenciado-ou-vps-quem-cuida-pt.webp",
@@ -131715,8 +131719,8 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "Root-Zugriff",
-              "Nein",
-              "Ja"
+              "Über die Webkonsole und per SSH",
+              "Vollständig"
             ],
             [
               "Wer aktualisiert",
@@ -131787,20 +131791,20 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "Sie den Assistenten online haben wollen, ohne einen Server zu installieren oder einzurichten;",
-          "Sie möchten, dass Hostinger sich um Updates, Backups und Sicherheit kümmert;",
+          "Sie möchten, dass Hostinger sich um Updates und Sicherheit kümmert (das Backup der verwalteten Tarife erscheint in der Hilfe als „demnächst“);",
           "Sie nicht wissen, was Root oder Docker ist;",
-          "Sie OpenClaw wollen oder im selben Tarif zu Hermes Agent oder Paperclip wechseln möchten."
+          "Sie OpenClaw, Hermes Agent, Paperclip oder n8n wollen, eines pro Tarif."
         ],
         "postParagraphs": [
-          "**Wählen Sie den VPS, wenn:** Sie Root-Zugriff wollen und weitere Programme auf demselben Server betreiben, etwa eine Website oder n8n; Sie sich mit Servern auskennen oder es lernen wollen und bereit sind, das System zu aktualisieren und abzusichern; oder Sie mehr Arbeitsspeicher und Speicherplatz brauchen: Die KVM-Tarife reichen von 4 GB bis 32 GB RAM.",
-          "**Im Zweifel beginnen Sie mit der verwalteten Option.** Sie kostet im ersten Zeitraum weniger und verlangt keine Serverkenntnisse."
+          "**Wählen Sie den VPS, wenn:** Sie vollständigen Root-Zugriff wollen und weitere Programme auf demselben Server betreiben, etwa eine Website oder n8n; Sie sich mit Servern auskennen oder es lernen wollen und bereit sind, das System zu aktualisieren und abzusichern; oder Sie mehr Arbeitsspeicher und Speicherplatz brauchen: Die KVM-Tarife reichen von 4 GB bis 32 GB RAM.",
+          "**Im Zweifel beginnen Sie mit der verwalteten Option.** Sie verlangt keine Serverkenntnisse und verlängert sich günstiger; der VPS ist nur in den ersten 24 Monaten günstiger, mit SONAR20."
         ],
-        "emphasis": "Laut Tabelle ist für alle, die OpenClaw ohne Serverpflege online haben wollen, die verwaltete Option die richtige Wahl, weil Hostinger Updates und Sicherheit übernimmt, während beides beim VPS bei Ihnen liegt."
+        "emphasis": "Laut Tabelle ist für alle, die OpenClaw ohne Serverpflege online haben wollen, die verwaltete Option die richtige Wahl: Der KVM 1 mit SONAR20 ist in den ersten 24 Monaten günstiger, aber die verwaltete Option verlängert sich günstiger, und Hostinger übernimmt Updates und Sicherheit, während beides beim VPS bei Ihnen liegt."
       },
       {
         "heading": "Gutschein SONAR20",
         "paragraphs": [
-          "Geben Sie **SONAR20** im Warenkorb ein: 20 % im ersten Zeitraum eines berechtigten Neukaufs, auch mit bestehendem Konto. Bei Laufzeiten von 12, 24 und 48 Monaten gelten die 20 %; bei 1-Monats-Tarifen hängt die Annahme vom Tarif ab, prüfen Sie also die Zeile „Coupon applied“ im Warenkorb, bevor Sie bezahlen. Domainregistrierungen und Verlängerungen sind ausgeschlossen; die Verlängerung wird zum Listenpreis berechnet. Einzelheiten stehen im [SONAR20-Ratgeber](/de/reviews/hostinger-gutschein-empfehlungscode) und auf der [Hostinger-Seite](/de/coupons/hostinger)."
+          "Geben Sie **SONAR20** im Warenkorb ein: 20 % im ersten Zeitraum eines berechtigten Neukaufs, auch mit bestehendem Konto. Bei Laufzeiten von 12, 24 und 48 Monaten gelten die 20 %; bei 1-Monats-Tarifen hängt die Annahme vom Tarif ab, prüfen Sie also die Zeile „Coupon applied“ im Warenkorb, bevor Sie bezahlen. Domainregistrierungen und Verlängerungen sind ausgeschlossen; die Verlängerung wird zum Listenpreis berechnet. Bei der verwalteten Option wurde der Code in unserem Test im brasilianischen Warenkorb für APP 1 mit 24 Monaten abgelehnt. Einzelheiten stehen im [SONAR20-Ratgeber](/de/reviews/hostinger-gutschein-empfehlungscode) und auf der [Hostinger-Seite](/de/coupons/hostinger)."
         ],
         "postParagraphs": [
           "Hostinger hat gerade eine Black-Friday-Aktion, und die Preise ändern sich. Sehen Sie sich [den Black Friday von Hostinger](/de/reviews/hostinger-black-friday-angebote) an und prüfen Sie den Betrag im Warenkorb, bevor Sie bezahlen."
@@ -131810,9 +131814,10 @@ const reviewsChunk0: unknown[] = [
         "heading": "Häufige Fragen",
         "bullets": [
           "Wie lautet der Hostinger-Gutschein? Der Hostinger-Gutschein ist SONAR20, mit 20 % Rabatt auf den ersten Zeitraum eines berechtigten Neukaufs: Geben Sie den Code im Feld „Have a coupon code?“ im Warenkorb ein und prüfen Sie vor der Zahlung die Zeile „Coupon applied“. Die Verlängerung wird zum Listenpreis berechnet, ohne Rabatt.",
-          "Lohnt sich das verwaltete OpenClaw von Hostinger? Ja, wenn Sie den Assistenten ohne Serverpflege wollen: Es ist im ersten Zeitraum günstiger als der VPS, und die Verlängerung kostet gleich viel. Wer Root-Zugriff und andere Programme auf dem Server braucht, ist mit dem VPS besser bedient.",
+          "Lohnt sich das verwaltete OpenClaw von Hostinger? Ja, wenn Sie den Assistenten ohne Serverpflege wollen: Die Verlängerung ist günstiger als beim KVM 1, auch wenn der VPS mit SONAR20 im brasilianischen Warenkorb in den ersten 24 Monaten günstiger ist. Wer vollständigen Root-Zugriff und andere Programme auf dem Server braucht, ist mit dem VPS besser bedient.",
           "Braucht man ein Konto bei OpenAI oder Anthropic? Nein. Bei beiden Optionen können Sie das KI-Guthaben von Hostinger nutzen. Ein Konto beim Anbieter brauchen Sie nur, wenn Sie lieber Ihren eigenen Schlüssel verwenden.",
-          "Passt der verwaltete Tarif auch für Hermes Agent oder Paperclip? Ja. Alle drei sind im selben Tarif, „AI automation apps“, zum gleichen Preis. Die Paperclip-Seite nennt kein KI-Guthaben, bringen Sie also Ihren eigenen Schlüssel mit.",
+          "Gilt SONAR20 bei der verwalteten Option? In unserem Test nicht: Im brasilianischen Warenkorb für APP 1 mit 24 Monaten kam der Code als ungültig zurück. Beim VPS wurden die 20 % angewendet.",
+          "Passt der verwaltete Tarif auch für Hermes Agent oder Paperclip? Ja. OpenClaw, die beiden anderen und n8n nutzen dieselben verwalteten Tarife, zum gleichen Preis, eine App pro Tarif. Die Paperclip-Seite nennt kein KI-Guthaben, bringen Sie also Ihren eigenen Schlüssel mit.",
           "Können Hostinger-Bestandskunden SONAR20 nutzen? Bei einem berechtigten Neukauf mit demselben Konto kann der Code gelten, nicht bei der Verlängerung des bestehenden Dienstes. Er gibt 20 % auf die erste Laufzeit; Domainregistrierungen sind ebenfalls ausgeschlossen. Prüfen Sie den Gesamtbetrag."
         ]
       }
@@ -131842,12 +131847,12 @@ const reviewsChunk0: unknown[] = [
     "hideFromPortugueseListings": true,
     "decision": {
       "takeIf": [
-        "Sie den Assistenten online haben wollen, ohne einen Server zu installieren oder einzurichten, und Hostinger Updates, Backups und Sicherheit übernimmt (verwaltet).",
-        "Sie Root-Zugriff wollen und weitere Programme auf demselben Server betreiben, etwa eine Website oder n8n (VPS)."
+        "Sie den Assistenten online haben wollen, ohne einen Server zu installieren oder einzurichten, und Updates und Sicherheit bei Hostinger lassen, im Wissen, dass das Backup der verwalteten Option noch als „demnächst“ erscheint (verwaltet).",
+        "Sie vollständigen Root-Zugriff wollen und weitere Programme auf demselben Server betreiben, etwa eine Website oder n8n (VPS)."
       ],
       "skipIf": [
         "Sie nicht wissen, was Root oder Docker ist, und an den VPS denken: Das System zu aktualisieren und abzusichern liegt bei Ihnen.",
-        "Sie Root-Zugriff oder mehr Arbeitsspeicher und Speicherplatz brauchen, was die verwaltete Option nicht bietet.",
+        "Sie mehr als ein Programm auf demselben Server oder mehr Arbeitsspeicher und Speicherplatz brauchen: Die verwaltete Option betreibt eine App pro Tarif, mit bis zu 10 GB RAM.",
         "derselbe Assistent Personen bedienen soll, die einander nicht vertrauen: Sie sollten kein Gateway teilen."
       ]
     }
@@ -131884,11 +131889,11 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "OpenClaw su Hostinger: il gestito costa meno nel primo periodo, e il VPS dà root e Docker, e a chi serve ciascuno.",
-    "metaDescription": "Gestito o VPS per OpenClaw su Hostinger: crediti IA, Telegram e WhatsApp, e chi si occupa del server.",
+    "description": "OpenClaw su Hostinger: con SONAR20, il VPS costa meno nei primi 24 mesi; il gestito si rinnova a meno e lascia il server a Hostinger. A chi serve ciascuno.",
+    "metaDescription": "OpenClaw su Hostinger con SONAR20 e il 20% di sconto sul VPS: gestito o VPS, il prezzo, il rinnovo, i crediti IA e chi si occupa del server.",
     "publishedAt": "21 ottobre 2026",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/hostinger/openclaw-hostinger-gerenciado-ou-vps-capa-it-v2.webp",
@@ -131899,7 +131904,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Risposta rapida",
         "paragraphs": [
-          "Scegli il gestito se vuoi l'assistente attivo senza occuparti di un server, e il VPS se vuoi accesso root e altri programmi sulla stessa macchina. Entrambi accettano i crediti IA di [Hostinger](/it/coupons/hostinger) o la tua chiave API; SONAR20 dà il 20% su un nuovo acquisto di entrambi, non sul rinnovo. Conta la manutenzione che accetti."
+          "Scegli il gestito per non occuparti di un server, e il VPS se vuoi installare altri programmi sullo stesso server e curare tu la configurazione. Nel nostro test nel carrello brasiliano, SONAR20 ha dato il 20% sul VPS di [Hostinger](/it/coupons/hostinger) ed è stato rifiutato sul gestito: con lui, il KVM 1 costa meno nei primi 24 mesi. Al rinnovo, il gestito costa meno."
         ]
       },
       {
@@ -131916,7 +131921,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Gestito o VPS: la tabella",
         "paragraphs": [
-          "Il gestito è il piano «Apps di automazione IA», lo stesso di Hermes Agent e Paperclip, allo stesso prezzo, e costa meno del VPS nel primo periodo."
+          "Il gestito sono i piani di app gestite di Hostinger (APP 1 a APP 4), gli stessi di Hermes Agent, Paperclip e n8n, allo stesso prezzo, un'app per piano."
         ],
         "image": {
           "src": "/images/reviews/hostinger/openclaw-hostinger-gerenciado-ou-vps-quem-cuida-pt.webp",
@@ -131942,8 +131947,8 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "Accesso root",
-              "No",
-              "Sì"
+              "Dalla console web e via SSH",
+              "Completo"
             ],
             [
               "Chi aggiorna",
@@ -132014,20 +132019,20 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "vuoi l'assistente online senza installare né configurare un server;",
-          "preferisci che Hostinger si occupi di aggiornamenti, backup e sicurezza;",
+          "preferisci che Hostinger si occupi di aggiornamenti e sicurezza (il backup dei piani gestiti compare come «in arrivo» nel centro assistenza);",
           "non sai cos'è root né Docker;",
-          "vuoi OpenClaw, o passare a Hermes Agent o Paperclip nello stesso piano."
+          "vuoi OpenClaw, Hermes Agent, Paperclip o n8n, uno per piano."
         ],
         "postParagraphs": [
-          "**Scegli il VPS se:** vuoi accesso root e far girare altri programmi sullo stesso server, come un sito o n8n; sai gestire un server, o vuoi imparare, e accetti di aggiornare e proteggere il sistema; oppure ti servono più memoria e spazio: i piani KVM vanno da 4 GB a 32 GB di RAM.",
-          "**Se hai dei dubbi, parti dal gestito.** Costa meno nel primo periodo e non richiede conoscenze di server."
+          "**Scegli il VPS se:** vuoi accesso root completo e far girare altri programmi sullo stesso server, come un sito o n8n; sai gestire un server, o vuoi imparare, e accetti di aggiornare e proteggere il sistema; oppure ti servono più memoria e spazio: i piani KVM vanno da 4 GB a 32 GB di RAM.",
+          "**Se hai dei dubbi, parti dal gestito.** Non richiede conoscenze di server e si rinnova a meno; il VPS costa meno solo nei primi 24 mesi, con SONAR20."
         ],
-        "emphasis": "Dalla tabella, per chi vuole OpenClaw online senza occuparsi di un server, la scelta è il gestito, perché Hostinger si occupa di aggiornamenti e sicurezza, mentre sul VPS restano entrambi a te."
+        "emphasis": "Dalla tabella, per chi vuole OpenClaw online senza occuparsi di un server, la scelta è il gestito: il KVM 1 con SONAR20 costa meno nei primi 24 mesi, ma il gestito si rinnova a meno, e Hostinger si occupa di aggiornamenti e sicurezza, mentre sul VPS restano entrambi a te."
       },
       {
         "heading": "Coupon SONAR20",
         "paragraphs": [
-          "Inserisci **SONAR20** nel carrello: 20% sul primo periodo di un nuovo acquisto idoneo, anche con account esistente. Sui cicli da 12, 24 e 48 mesi si applica il 20%; sui piani da 1 mese l'accettazione dipende dal piano, quindi controlla la riga «Coupon applied» nel carrello prima di pagare. Registrazione di domini e rinnovo sono esclusi; il rinnovo si paga al prezzo di listino. Consulta la [guida SONAR20](/it/reviews/coupon-hostinger-codice-invito) e la [pagina Hostinger](/it/coupons/hostinger)."
+          "Inserisci **SONAR20** nel carrello: 20% sul primo periodo di un nuovo acquisto idoneo, anche con account esistente. Sui cicli da 12, 24 e 48 mesi si applica il 20%; sui piani da 1 mese l'accettazione dipende dal piano, quindi controlla la riga «Coupon applied» nel carrello prima di pagare. Registrazione di domini e rinnovo sono esclusi; il rinnovo si paga al prezzo di listino. Sul gestito, il codice è stato rifiutato nel nostro test nel carrello brasiliano dell'APP 1 da 24 mesi. Consulta la [guida SONAR20](/it/reviews/coupon-hostinger-codice-invito) e la [pagina Hostinger](/it/coupons/hostinger)."
         ],
         "postParagraphs": [
           "Hostinger è in piena campagna di Black Friday, e i prezzi cambiano. Guarda [il Black Friday di Hostinger](/it/reviews/black-friday-hostinger-offerte) e controlla l'importo nel carrello prima di pagare."
@@ -132037,9 +132042,10 @@ const reviewsChunk0: unknown[] = [
         "heading": "Domande frequenti",
         "bullets": [
           "Qual è il coupon di Hostinger? Il coupon di Hostinger è SONAR20, con il 20% di sconto sul primo periodo di un nuovo acquisto idoneo: inserisci il codice nel campo «Have a coupon code?» del carrello e controlla la riga «Coupon applied» prima di pagare. Il rinnovo si paga al prezzo di listino, senza sconto.",
-          "Vale la pena l'OpenClaw gestito di Hostinger? Sì, per chi vuole l'assistente senza gestire un server: costa meno del VPS nel primo periodo e si rinnova allo stesso prezzo. Chi vuole root e altri programmi sul server si trova meglio con il VPS.",
+          "Vale la pena l'OpenClaw gestito di Hostinger? Sì, per chi vuole l'assistente senza gestire un server: si rinnova a meno del KVM 1, anche se nel carrello brasiliano il VPS con SONAR20 costa meno nei primi 24 mesi. Chi vuole root completo e altri programmi sul server si trova meglio con il VPS.",
           "Serve un account su OpenAI o Anthropic? No. In entrambe le opzioni puoi usare i crediti IA di Hostinger. L'account presso il fornitore serve solo se preferisci la tua chiave.",
-          "Il piano gestito va bene per Hermes Agent o Paperclip? Sì. Tutti e tre sono nello stesso piano, «Apps di automazione IA», allo stesso prezzo. La pagina di Paperclip non elenca crediti IA, quindi porta la tua chiave.",
+          "SONAR20 vale sul gestito? Non nel nostro test: nel carrello brasiliano dell'APP 1 da 24 mesi, il codice è tornato come non valido. Sul VPS, il 20% è stato applicato.",
+          "Il piano gestito va bene per Hermes Agent o Paperclip? Sì. OpenClaw, gli altri due e n8n usano gli stessi piani gestiti, allo stesso prezzo, un'app per piano. La pagina di Paperclip non elenca crediti IA, quindi porta la tua chiave.",
           "Un cliente Hostinger esistente può usare SONAR20? Può applicarsi a un nuovo acquisto idoneo con lo stesso account, non al rinnovo del servizio attuale. Offre il 20% sul primo periodo; anche la registrazione di dominio è esclusa. Controlla il totale nel carrello."
         ]
       }
@@ -132068,12 +132074,12 @@ const reviewsChunk0: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "vuoi l'assistente online senza installare né configurare un server, con Hostinger che si occupa di aggiornamenti, backup e sicurezza (gestito).",
-        "vuoi accesso root e far girare altri programmi sullo stesso server, come un sito o n8n (VPS)."
+        "vuoi l'assistente online senza installare né configurare un server, lasciando aggiornamenti e sicurezza a Hostinger, sapendo che il backup del gestito compare ancora come «in arrivo» (gestito).",
+        "vuoi accesso root completo e far girare altri programmi sullo stesso server, come un sito o n8n (VPS)."
       ],
       "skipIf": [
         "non sai cos'è root né Docker e stai pensando al VPS: aggiornare e proteggere il sistema resta a te.",
-        "ti servono accesso root o più memoria e spazio, che il gestito non offre.",
+        "ti serve più di un programma sullo stesso server o più memoria e spazio: il gestito fa girare un'app per piano, con fino a 10 GB di RAM.",
         "lo stesso assistente deve servire persone che non si fidano tra loro: non devono condividere lo stesso gateway."
       ]
     },
@@ -132111,11 +132117,11 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "호스팅어의 OpenClaw: 관리형은 첫 기간이 저렴하고, VPS는 root 접근과 Docker를 쓸 수 있습니다. 각각 어떤 사람에게 맞는지도 정리했습니다.",
-    "metaDescription": "호스팅어에서 OpenClaw를 관리형으로 쓸지 VPS로 쓸지. AI 크레딧, 텔레그램과 왓츠앱, 서버를 누가 관리하는지를 비교합니다.",
+    "description": "호스팅어의 OpenClaw: SONAR20을 쓰면 VPS가 첫 24개월 동안 더 저렴하고, 관리형은 갱신가가 더 낮고 서버 관리를 맡깁니다. 각각 어떤 사람에게 맞는지도 정리했습니다.",
+    "metaDescription": "SONAR20은 호스팅어 VPS에서 20% 할인. OpenClaw를 관리형으로 쓸지 VPS로 쓸지, AI 크레딧, 텔레그램과 왓츠앱, 서버를 누가 관리하는지를 비교합니다.",
     "publishedAt": "2026년 10월 21일",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/hostinger/openclaw-hostinger-gerenciado-ou-vps-capa-ko-v2.webp",
@@ -132126,7 +132132,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "빠른 답변",
         "paragraphs": [
-          "서버 관리에 시간을 쓰지 않고 바로 쓰고 싶다면 관리형을, root 접근이 필요하거나 같은 서버에서 다른 프로그램도 돌리고 싶다면 VPS를 고르세요. 두 방식 모두 [호스팅어](/ko/coupons/hostinger)의 AI 크레딧이나 직접 가진 API 키를 쓸 수 있습니다. SONAR20은 둘 다 신규 구매에 20% 할인이고 갱신에는 적용되지 않으며, 결정은 맡을 수 있는 관리 범위에 달려 있습니다."
+          "서버 관리에 시간을 쓰지 않고 바로 쓰고 싶다면 관리형을, 같은 서버에 다른 프로그램을 설치하고 설정을 직접 관리하고 싶다면 VPS를 고르세요(관리형에도 SSH와 웹 콘솔로 root가 있습니다). 우리 테스트에서 SONAR20은 VPS에서 20% 할인이 적용됐고 관리형에서는 거부됐습니다. 브라질 장바구니에서는 SONAR20을 쓴 VPS가 첫 24개월 동안 더 저렴했고, 관리형은 갱신가가 더 낮습니다. 결정은 맡을 수 있는 관리 범위에 달려 있습니다."
         ]
       },
       {
@@ -132143,7 +132149,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "관리형 또는 VPS: 비교표",
         "paragraphs": [
-          "관리형은 \"AI 자동화 앱\" 플랜으로, Hermes Agent, Paperclip과 같은 플랜이며 가격도 같습니다. 첫 기간에는 VPS보다 저렴합니다."
+          "관리형은 호스팅어의 관리형 앱 플랜(APP 1~APP 4)으로, Hermes Agent, Paperclip, n8n과 같은 플랜이며 가격도 같습니다. 플랜 하나에 앱 하나이며 RAM은 최대 10GB입니다."
         ],
         "image": {
           "src": "/images/reviews/hostinger/openclaw-hostinger-gerenciado-ou-vps-quem-cuida-pt.webp",
@@ -132169,8 +132175,8 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "root 접근",
-              "아니요",
-              "예"
+              "웹 콘솔과 SSH로",
+              "전체 접근"
             ],
             [
               "업데이트 담당",
@@ -132241,20 +132247,20 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "서버를 설치하고 설정하지 않고 어시스턴트를 바로 쓰고 싶다면",
-          "업데이트, 백업, 보안을 호스팅어가 맡아 주길 원한다면",
+          "업데이트와 보안을 호스팅어가 맡아 주길 원한다면 (관리형 백업은 고객센터에 '곧 제공'으로 표시됩니다)",
           "root나 Docker가 무엇인지 모른다면",
-          "OpenClaw를 쓰거나, 같은 플랜에서 Hermes Agent나 Paperclip으로 바꾸고 싶다면."
+          "OpenClaw, Hermes Agent, Paperclip, n8n 중 하나를 플랜 하나에 앱 하나로 쓰고 싶다면."
         ],
         "postParagraphs": [
-          "**다음에 해당한다면 VPS를 고르세요:** root 접근이 필요하고 같은 서버에서 웹사이트나 n8n 같은 다른 프로그램도 돌리고 싶다면, 서버를 다룰 줄 알거나 배우고 싶고 시스템 업데이트와 보호를 직접 맡을 수 있다면, 또는 더 많은 메모리와 디스크가 필요하다면. KVM 플랜은 RAM 4GB에서 32GB까지 있습니다.",
-          "**고민된다면 관리형부터 시작하세요.** 첫 기간에는 비용이 덜 들고, 서버 지식이 필요 없습니다."
+          "**다음에 해당한다면 VPS를 고르세요:** 전체 root 접근이 필요하고 같은 서버에서 웹사이트나 n8n 같은 다른 프로그램도 돌리고 싶다면, 서버를 다룰 줄 알거나 배우고 싶고 시스템 업데이트와 보호를 직접 맡을 수 있다면, 또는 더 많은 메모리와 디스크가 필요하다면. KVM 플랜은 RAM 4GB에서 32GB까지 있습니다.",
+          "**고민된다면 관리형부터 시작하세요.** 서버 지식이 필요 없고 갱신가도 더 낮습니다. VPS가 더 저렴한 것은 SONAR20을 쓴 첫 24개월뿐입니다."
         ],
-        "emphasis": "비교표로 보면 서버를 직접 관리하지 않고 OpenClaw를 쓰려는 사람에게는 관리형이 맞습니다. 관리형은 호스팅어가 업데이트와 보안을 맡고, VPS에서는 둘 다 직접 맡아야 하기 때문입니다."
+        "emphasis": "비교표로 보면 서버를 직접 관리하지 않고 OpenClaw를 쓰려는 사람에게는 관리형이 맞습니다. SONAR20을 쓰면 첫 24개월은 VPS(KVM 1)가 더 저렴하지만, 관리형은 갱신가가 더 낮고 호스팅어가 업데이트와 보안을 맡으며, VPS에서는 둘 다 직접 맡아야 하기 때문입니다."
       },
       {
         "heading": "쿠폰 SONAR20",
         "paragraphs": [
-          "장바구니에 **SONAR20**을 입력하면 적용 대상인 신규 구매의 첫 기간에 20% 할인됩니다. 기존 계정도 대상 신규 구매에는 쓸 수 있습니다. 12개월, 24개월, 48개월 계약에는 20%가 적용되고, 1개월 플랜은 플랜에 따라 적용 여부가 달라지므로 결제 전에 장바구니의 \"Coupon applied\" 줄을 확인하세요. 도메인 등록과 갱신은 제외되며 갱신은 정가로 청구됩니다. 조건은 [SONAR20 사용법](/ko/reviews/hostinger-referral-code-ko)과 [호스팅어 쿠폰 페이지](/ko/coupons/hostinger)에서 확인하세요."
+          "장바구니에 **SONAR20**을 입력하면 적용 대상인 신규 구매의 첫 기간에 20% 할인됩니다. 기존 계정도 대상 신규 구매에는 쓸 수 있습니다. 12개월, 24개월, 48개월 계약에는 20%가 적용되고, 1개월 플랜은 플랜에 따라 적용 여부가 달라지므로 결제 전에 장바구니의 \"Coupon applied\" 줄을 확인하세요. 도메인 등록과 갱신은 제외되며 갱신은 정가로 청구됩니다. 관리형에서는 우리 테스트(브라질 장바구니, APP 1, 24개월)에서 코드가 유효하지 않다고 나왔습니다. 조건은 [SONAR20 사용법](/ko/reviews/hostinger-referral-code-ko)과 [호스팅어 쿠폰 페이지](/ko/coupons/hostinger)에서 확인하세요."
         ],
         "postParagraphs": [
           "호스팅어는 블랙프라이데이 행사 중이며 가격이 달라집니다. [호스팅어 블랙프라이데이](/ko/reviews/hostinger-black-friday-ko)를 보고, 결제하기 전에 장바구니에서 금액을 확인하세요."
@@ -132264,9 +132270,10 @@ const reviewsChunk0: unknown[] = [
         "heading": "자주 묻는 질문",
         "bullets": [
           "호스팅어 쿠폰 코드는 무엇인가요? 호스팅어 쿠폰은 SONAR20이며, 적용 대상인 신규 구매의 첫 기간에 20% 할인됩니다. 장바구니의 \"Have a coupon code?\" 입력란에 코드를 넣고, 결제 전에 \"Coupon applied\" 줄을 확인하세요. 갱신은 할인 없이 정가로 청구됩니다.",
-          "호스팅어의 관리형 OpenClaw는 살 만한가요? 서버를 직접 관리하고 싶지 않은 사람에게 가치가 있습니다. 첫 기간에는 VPS보다 저렴하고 갱신가는 같습니다. root와 서버의 다른 프로그램이 필요하다면 VPS가 더 맞습니다.",
+          "호스팅어의 관리형 OpenClaw는 살 만한가요? 서버를 직접 관리하고 싶지 않은 사람에게 가치가 있습니다. 갱신가는 VPS보다 낮지만, SONAR20을 쓴 VPS가 첫 24개월은 더 저렴합니다. 전체 root와 서버의 다른 프로그램이 필요하다면 VPS가 더 맞습니다. 이 가격 비교는 브라질 장바구니 기준입니다.",
           "OpenAI나 Anthropic 계정이 필요한가요? 아니요. 두 방식 모두 호스팅어 AI 크레딧을 쓸 수 있습니다. 제공업체 계정은 직접 가진 API 키를 쓰고 싶을 때만 필요합니다.",
-          "관리형 플랜으로 Hermes Agent나 Paperclip도 쓸 수 있나요? 네. 세 가지 모두 같은 \"AI 자동화 앱\" 플랜에 같은 가격으로 있습니다. Paperclip 페이지에는 AI 크레딧이 나와 있지 않으니 직접 가진 키를 쓰세요.",
+          "SONAR20이 관리형에서도 되나요? 우리 테스트에서는 안 됐습니다. 브라질 장바구니의 APP 1, 24개월에서 코드가 유효하지 않다고 나왔습니다. VPS에서는 20%가 적용됐습니다.",
+          "관리형 플랜으로 Hermes Agent나 Paperclip도 쓸 수 있나요? 네. OpenClaw, 이 둘, n8n은 같은 관리형 플랜을 같은 가격으로 쓰며, 플랜 하나에 앱 하나입니다. Paperclip 페이지에는 AI 크레딧이 나와 있지 않으니 직접 가진 키를 쓰세요.",
           "기존 Hostinger 고객도 SONAR20을 쓸 수 있나요? 같은 계정의 대상 신규 구매에는 적용될 수 있지만 현재 서비스 갱신에는 적용되지 않습니다. 첫 계약 기간 20% 할인이며 도메인 등록도 제외됩니다. 장바구니 총액을 확인하세요."
         ]
       }
@@ -132296,12 +132303,12 @@ const reviewsChunk0: unknown[] = [
     "hideFromPortugueseListings": true,
     "decision": {
       "takeIf": [
-        "서버를 설치하고 설정하지 않고 어시스턴트를 바로 쓰고 싶고, 업데이트, 백업, 보안을 호스팅어가 맡아 주길 원한다면 관리형을 선택하세요.",
-        "root 접근이 필요하고 같은 서버에서 웹사이트나 n8n 같은 다른 프로그램도 돌리고 싶다면 VPS를 선택하세요."
+        "서버를 설치하고 설정하지 않고 어시스턴트를 바로 쓰고 싶고, 업데이트와 보안을 호스팅어가 맡아 주길 원한다면 관리형을 선택하세요. 관리형 백업은 고객센터에 '곧 제공'으로 표시됩니다.",
+        "전체 root 접근이 필요하고 같은 서버에서 웹사이트나 n8n 같은 다른 프로그램도 돌리고 싶다면 VPS를 선택하세요."
       ],
       "skipIf": [
         "root나 Docker가 무엇인지 모른다면 VPS는 건너뛰세요. 시스템 업데이트와 보호를 직접 맡아야 합니다.",
-        "root 접근이나 더 많은 메모리와 디스크가 필요하다면 관리형은 건너뛰세요.",
+        "같은 서버에서 프로그램을 여러 개 돌려야 하거나 더 많은 메모리와 디스크가 필요하다면 관리형은 건너뛰세요. 관리형은 플랜 하나에 앱 하나이며 RAM은 최대 10GB입니다.",
         "서로 신뢰하지 않는 사용자가 같은 어시스턴트를 쓴다면 VPS도 관리형도 건너뛰세요. 하나의 게이트웨이를 함께 쓰면 안 됩니다."
       ]
     }
@@ -132338,11 +132345,11 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "Hostinger の OpenClaw：マネージドは最初の期間が安く、VPS は root 権限と Docker が使えます。それぞれが向いている人も紹介します。",
-    "metaDescription": "Hostinger で OpenClaw をマネージドにするか VPS にするか。AI クレジット、Telegram と WhatsApp、サーバーを誰が管理するかを比べます。",
+    "description": "Hostinger の OpenClaw：SONAR20 を使うと VPS は最初の24か月が安く、マネージドは更新が安く、サーバー管理も任せられます。向いている人も紹介します。",
+    "metaDescription": "SONAR20 は Hostinger の VPS で20%割引。OpenClaw をマネージドにするか VPS にするか、AI クレジット、Telegram と WhatsApp、サーバーを誰が管理するかを比べます。",
     "publishedAt": "2026年10月21日",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -132354,7 +132361,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "クイックアンサー",
         "paragraphs": [
-          "サーバー管理に時間をかけず、すぐ動かしたいならマネージド、root 権限が欲しい、または同じマシンで他のプログラムも動かしたいなら VPS を選んでください。どちらも [Hostinger](/ja/coupons/hostinger) の AI クレジットか自分の API キーを使えます。SONAR20 はどちらも新規購入で 20% 割引、更新時は対象外で、決め手は、引き受けられる管理の範囲です。"
+          "サーバー管理に時間をかけず、すぐ動かしたいならマネージド、同じサーバーに他のプログラムを入れ、設定を自分で管理したいなら VPS を選んでください（マネージドにも SSH と Web コンソールで root があります）。私たちのテストでは、SONAR20 は VPS で20%割引になり、マネージドでは拒否されました。ブラジルのカートでは、SONAR20 を使った VPS のほうが最初の24か月は安く、マネージドは更新が安くなります。決め手は、引き受けられる管理の範囲です。"
         ]
       },
       {
@@ -132371,7 +132378,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "マネージドか VPS か：比較表",
         "paragraphs": [
-          "マネージドは「AI 自動化アプリ」プランで、Hermes Agent や Paperclip と同じプランであり、料金も同じです。最初の期間は VPS より安くなります。"
+          "マネージドは Hostinger のマネージドアプリのプラン（APP 1 から APP 4）で、Hermes Agent、Paperclip、n8n と同じプランであり、料金も同じです。1プランにつき1アプリで、RAM は最大 10 GB です。"
         ],
         "image": {
           "src": "/images/reviews/hostinger/openclaw-hostinger-gerenciado-ou-vps-quem-cuida-pt.webp",
@@ -132397,8 +132404,8 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "root アクセス",
-              "なし",
-              "あり"
+              "Web コンソールと SSH から",
+              "フルアクセス"
             ],
             [
               "アップデート担当",
@@ -132469,20 +132476,20 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "サーバーをインストールも設定もせずに、アシスタントをすぐ動かしたい",
-          "アップデート、バックアップ、セキュリティを Hostinger に任せたい",
+          "アップデートとセキュリティを Hostinger に任せたい（マネージドのバックアップは、ヘルプセンターでは「近日公開」と表示されています）",
           "root や Docker が何か分からない",
-          "OpenClaw を使いたい、または同じプランで Hermes Agent や Paperclip に切り替えたい"
+          "OpenClaw、Hermes Agent、Paperclip、n8n のどれかを、1プランにつき1アプリで使いたい"
         ],
         "postParagraphs": [
-          "**VPS を選ぶのは次の場合です：** root アクセスが欲しく、同じサーバーでウェブサイトや n8n などほかのプログラムも動かしたい場合。サーバーを扱い慣れている、または学びたく、システムの更新と保護を自分で行える場合。あるいは、より多くのメモリとディスクが必要な場合です。KVM プランは RAM 4 GB から 32 GB まであります。",
-          "**迷ったら、マネージドから始めてください。** 最初の期間は安く、サーバーの知識も要りません。"
+          "**VPS を選ぶのは次の場合です：** root のフルアクセスが欲しく、同じサーバーでウェブサイトや n8n などほかのプログラムも動かしたい場合。サーバーを扱い慣れている、または学びたく、システムの更新と保護を自分で行える場合。あるいは、より多くのメモリとディスクが必要な場合です。KVM プランは RAM 4 GB から 32 GB まであります。",
+          "**迷ったら、マネージドから始めてください。** サーバーの知識は要らず、更新時の料金も安くなります。VPS が安いのは、SONAR20 を使った最初の24か月だけです。"
         ],
-        "emphasis": "比較表を見ると、サーバーを管理せずに OpenClaw を動かしたい人にはマネージドが向いています。マネージドでは Hostinger が更新とセキュリティを担当し、VPS ではその両方があなたの担当になるからです。"
+        "emphasis": "比較表を見ると、サーバーを管理せずに OpenClaw を動かしたい人にはマネージドが向いています。SONAR20 を使うと最初の24か月は VPS（KVM 1）のほうが安くなりますが、マネージドは更新が安く、Hostinger が更新とセキュリティを担当し、VPS ではその両方があなたの担当になるからです。"
       },
       {
         "heading": "クーポン SONAR20",
         "paragraphs": [
-          "カートに **SONAR20** を入力すると、対象の新規購入で初回期間が20%割引になります。既存アカウントでも対象の新規購入なら使えます。12か月・24か月・48か月の契約には20%が適用されます。1か月プランは適用されるかどうかがプランによって異なるため、支払う前にカートの「Coupon applied」の行を確認してください。ドメイン登録と更新は対象外で、更新は通常料金です。条件は [SONAR20 の使い方](/ja/reviews/hostinger-referral-code-ja) と [Hostinger のクーポンページ](/ja/coupons/hostinger) を確認してください。"
+          "カートに **SONAR20** を入力すると、対象の新規購入で初回期間が20%割引になります。既存アカウントでも対象の新規購入なら使えます。12か月・24か月・48か月の契約には20%が適用されます。1か月プランは適用されるかどうかがプランによって異なるため、支払う前にカートの「Coupon applied」の行を確認してください。ドメイン登録と更新は対象外で、更新は通常料金です。マネージドでは、私たちのテスト（ブラジルのカートの APP 1、24か月）でコードが無効と表示されました。条件は [SONAR20 の使い方](/ja/reviews/hostinger-referral-code-ja) と [Hostinger のクーポンページ](/ja/coupons/hostinger) を確認してください。"
         ],
         "postParagraphs": [
           "Hostinger はブラックフライデーのキャンペーン中で、価格が変わります。[Hostinger のブラックフライデー](/ja/reviews/hostinger-black-friday-ja) を見て、支払う前にカートで金額を確認してください。"
@@ -132492,9 +132499,10 @@ const reviewsChunk0: unknown[] = [
         "heading": "よくある質問",
         "bullets": [
           "Hostinger のクーポンコードは何ですか？ Hostinger のクーポンは SONAR20 で、対象の新規購入の最初の期間が20%割引になります。カートの「Have a coupon code?」欄にコードを入力し、支払う前に「Coupon applied」の行を確認してください。更新は割引なしの通常料金です。",
-          "OpenClaw のマネージドプランは買う価値がありますか？ サーバーを管理したくない人には価値があります。最初の期間は VPS より安く、更新価格も同じです。root や他のプログラムをサーバーで動かしたい人には VPS が向いています。",
+          "OpenClaw のマネージドプランは買う価値がありますか？ サーバーを管理したくない人には価値があります。更新は VPS より安くなりますが、SONAR20 を使った VPS のほうが最初の24か月は安くなります。root のフルアクセスや他のプログラムをサーバーで動かしたい人には VPS が向いています。この価格比較はブラジルのカートの結果です。",
           "OpenAI や Anthropic のアカウントは必要ですか？ いいえ。どちらの方法でも Hostinger の AI クレジットを使えます。プロバイダーのアカウントが必要なのは、自分の API キーを使いたい場合だけです。",
-          "マネージドプランで Hermes Agent や Paperclip も使えますか？ はい。三つとも同じ「AI 自動化アプリ」プランで、料金も同じです。Paperclip のページには AI クレジットが載っていないので、自分のキーを用意してください。",
+          "SONAR20 はマネージドで使えますか？ 私たちのテストでは使えませんでした。ブラジルのカートの APP 1（24か月）で、コードは無効と表示されました。VPS では20%が適用されました。",
+          "マネージドプランで Hermes Agent や Paperclip も使えますか？ はい。OpenClaw、この二つ、n8n は同じマネージドプランで、料金も同じです。1プランにつき1アプリです。Paperclip のページには AI クレジットが載っていないので、自分のキーを用意してください。",
           "既存ユーザーもSONAR20を使えますか？ 同じアカウントでも対象の新規購入には使える場合がありますが、現在のサービスの更新には使えません。初回契約期間が20%割引で、ドメイン登録も対象外です。カートの総額を確認してください。"
         ]
       }
@@ -132523,12 +132531,12 @@ const reviewsChunk0: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "マネージドを選ぶのは、サーバーをインストールも設定もせずにアシスタントをすぐ動かしたく、アップデート、バックアップ、セキュリティを Hostinger に任せたい場合です。",
-        "VPS を選ぶのは、root アクセスが欲しく、同じサーバーでウェブサイトや n8n などほかのプログラムも動かしたい場合です。"
+        "マネージドを選ぶのは、サーバーをインストールも設定もせずにアシスタントをすぐ動かしたく、アップデートとセキュリティを Hostinger に任せたい場合です。マネージドのバックアップは、ヘルプセンターでは「近日公開」と表示されています。",
+        "VPS を選ぶのは、root のフルアクセスが欲しく、同じサーバーでウェブサイトや n8n などほかのプログラムも動かしたい場合です。"
       ],
       "skipIf": [
         "root や Docker が何か分からないなら、VPS は見送ってください。システムの更新と保護はあなたの担当になります。",
-        "root アクセスや、より多くのメモリとディスクが必要なら、マネージドは見送ってください。",
+        "同じサーバーで複数のプログラムを動かしたい、またはより多くのメモリとディスクが必要なら、マネージドは見送ってください。マネージドは1プランにつき1アプリで、RAM は最大 10 GB です。",
         "互いを信頼していない利用者が同じアシスタントを使うなら、どちらも見送ってください。一つのゲートウェイを共有させてはいけません。"
       ]
     }
@@ -132565,11 +132573,11 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "Hostinger 上的 OpenClaw：託管版首期較便宜，VPS 則有 root 權限與 Docker。看看各自適合誰。",
-    "metaDescription": "OpenClaw 在 Hostinger 選託管還是 VPS：AI 額度、Telegram 與 WhatsApp，以及誰來維護伺服器。",
+    "description": "Hostinger 上的 OpenClaw：用 SONAR20 時 VPS 前 24 個月較便宜，託管版續訂較便宜。看看各自適合誰。",
+    "metaDescription": "SONAR20 在 Hostinger VPS 享 20% 折扣。OpenClaw 選託管還是 VPS：AI 額度、Telegram 與 WhatsApp，以及誰來維護伺服器。",
     "publishedAt": "2026年10月21日",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -132581,7 +132589,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "不想花時間管伺服器、想讓助理直接上線，就選託管；想要 root 權限，或想在同一台機器上運行其他程式，就選 VPS。兩種方式都可以使用 [Hostinger](/zh-hant/coupons/hostinger) 的 AI 額度或你自己的 API 金鑰。SONAR20 對兩者的新購都減 20%，續訂不適用，關鍵在於你願意承擔的維護。"
+          "不想花時間管伺服器、想讓助理直接上線，就選託管；想在同一台伺服器上安裝其他程式並自己管理設定，就選 VPS（託管版也有透過 SSH 和網頁主控台的 root）。在我們的測試中，SONAR20 在 VPS 享 20% 折扣，在託管版被拒絕。在巴西購物車裡，用 SONAR20 的 VPS 前 24 個月較便宜，託管版續訂較便宜。關鍵在於你願意承擔的維護。"
         ]
       },
       {
@@ -132598,7 +132606,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "託管還是 VPS：比較表",
         "paragraphs": [
-          "託管版是「AI 自動化應用」方案，與 Hermes Agent、Paperclip 是同一方案，價格也相同，首期比 VPS 便宜。"
+          "託管版是 Hostinger 的託管應用方案（APP 1 到 APP 4），與 Hermes Agent、Paperclip、n8n 是同一方案，價格也相同。每個方案一個應用，RAM 最多 10 GB。"
         ],
         "image": {
           "src": "/images/reviews/hostinger/openclaw-hostinger-gerenciado-ou-vps-quem-cuida-pt.webp",
@@ -132624,8 +132632,8 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "root 存取",
-              "沒有",
-              "有"
+              "透過網頁主控台與 SSH",
+              "完整"
             ],
             [
               "誰負責更新",
@@ -132696,20 +132704,20 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "你想要助理直接上線，不想安裝或設定伺服器；",
-          "你希望 Hostinger 負責更新、備份與安全；",
+          "你希望 Hostinger 負責更新與安全（託管版的備份在說明中心顯示為「即將推出」）；",
           "你不知道 root 或 Docker 是什麼；",
-          "你要用 OpenClaw，或想在同一方案中改用 Hermes Agent 或 Paperclip。"
+          "你要用 OpenClaw、Hermes Agent、Paperclip 或 n8n 其中一個，每個方案一個應用。"
         ],
         "postParagraphs": [
-          "**如果你符合以下情況，選 VPS：** 你想要 root 存取，並在同一台伺服器上跑網站或 n8n 等其他程式；你熟悉伺服器，或想學習，並願意自己更新與保護系統；或者你需要更多記憶體與硬碟。KVM 方案提供 4 GB 到 32 GB 的 RAM。",
-          "**拿不定主意，先從託管開始。** 它首期花費較少，也不需要伺服器知識。"
+          "**如果你符合以下情況，選 VPS：** 你想要完整 root 存取，並在同一台伺服器上跑網站或 n8n 等其他程式；你熟悉伺服器，或想學習，並願意自己更新與保護系統；或者你需要更多記憶體與硬碟。KVM 方案提供 4 GB 到 32 GB 的 RAM。",
+          "**拿不定主意，先從託管開始。** 它不需要伺服器知識，續訂也較便宜；VPS 只有在用 SONAR20 的前 24 個月比較便宜。"
         ],
-        "emphasis": "從比較表來看，想讓 OpenClaw 上線又不想管伺服器的人，答案是託管，因為更新與安全由 Hostinger 負責，而 VPS 這兩件事都要自己來。"
+        "emphasis": "從比較表來看，想讓 OpenClaw 上線又不想管伺服器的人，答案是託管：用 SONAR20 時 VPS（KVM 1）前 24 個月較便宜，但託管版續訂較便宜，而且更新與安全由 Hostinger 負責，VPS 這兩件事都要自己來。"
       },
       {
         "heading": "SONAR20 優惠碼",
         "paragraphs": [
-          "在購物車輸入 **SONAR20**：符合資格的新購買首期享 20% 折扣，既有帳號的新購買同樣適用。12、24、48 個月的方案適用 20%；1 個月的方案是否接受，取決於方案本身，付款前請在購物車確認「Coupon applied」那一行。網域註冊及續訂不適用；續訂按定價計算。條件請看 [SONAR20 使用說明](/zh-hant/reviews/hostinger-referral-code-zh-hant) 與 [Hostinger 優惠碼頁面](/zh-hant/coupons/hostinger)。"
+          "在購物車輸入 **SONAR20**：符合資格的新購買首期享 20% 折扣，既有帳號的新購買同樣適用。12、24、48 個月的方案適用 20%；1 個月的方案是否接受，取決於方案本身，付款前請在購物車確認「Coupon applied」那一行。網域註冊及續訂不適用；續訂按定價計算。在託管版，我們的測試（巴西購物車、APP 1、24 個月）中，這個代碼顯示無效。條件請看 [SONAR20 使用說明](/zh-hant/reviews/hostinger-referral-code-zh-hant) 與 [Hostinger 優惠碼頁面](/zh-hant/coupons/hostinger)。"
         ],
         "postParagraphs": [
           "Hostinger 正在進行黑五活動，價格會變動。請看[Hostinger 黑五](/zh-hant/reviews/hostinger-black-friday-zh-hant)，付款前在購物車確認金額。"
@@ -132719,9 +132727,10 @@ const reviewsChunk0: unknown[] = [
         "heading": "常見問題",
         "bullets": [
           "Hostinger 的優惠碼是什麼？Hostinger 優惠碼是 SONAR20，符合資格的新購買首期享 20% 折扣：在購物車的「Have a coupon code?」欄輸入代碼，付款前確認「Coupon applied」那一行。續訂按定價計算，沒有折扣。",
-          "OpenClaw 的託管方案值得買嗎？對於不想管理伺服器的人來說值得：首期比 VPS 便宜，續訂價格相同。需要 root 權限並想在伺服器上跑其他程式的人，VPS 比較適合。",
+          "OpenClaw 的託管方案值得買嗎？對於不想管理伺服器的人來說值得：續訂比 VPS 便宜，不過用 SONAR20 的 VPS 前 24 個月比較便宜。需要完整 root 權限並想在伺服器上跑其他程式的人，VPS 比較適合。這個價格比較是巴西購物車的結果。",
           "需要 OpenAI 或 Anthropic 帳戶嗎？不需要。兩種方式都能使用 Hostinger 的 AI 額度。只有想用自己的 API 金鑰時，才需要該供應商的帳戶。",
-          "託管方案能用於 Hermes Agent 或 Paperclip 嗎？可以。三者都在「AI 自動化應用」這同一方案中，價格也相同。Paperclip 的頁面沒有列出 AI 額度，所以請自備金鑰。",
+          "SONAR20 在託管版能用嗎？在我們的測試中不行：巴西購物車裡 APP 1、24 個月，代碼顯示無效。在 VPS 則享有 20% 折扣。",
+          "託管方案能用於 Hermes Agent 或 Paperclip 嗎？可以。OpenClaw、這兩者和 n8n 使用相同的託管方案，價格也相同，每個方案一個應用。Paperclip 的頁面沒有列出 AI 額度，所以請自備金鑰。",
           "舊客戶也能用 SONAR20 嗎？同一帳號符合資格的新購買可以適用，但目前服務的續訂不適用。首個合約期間享 20% 折扣，網域註冊也除外。請確認購物車總額。"
         ]
       }
@@ -132750,12 +132759,12 @@ const reviewsChunk0: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "如果你想讓助理直接上線、不想安裝或設定伺服器，並希望 Hostinger 負責更新、備份與安全，就選託管。",
-        "如果你想要 root 存取，並在同一台伺服器上跑網站或 n8n 等其他程式，就選 VPS。"
+        "如果你想讓助理直接上線、不想安裝或設定伺服器，並希望 Hostinger 負責更新與安全，就選託管。託管版的備份在說明中心顯示為「即將推出」。",
+        "如果你想要完整 root 存取，並在同一台伺服器上跑網站或 n8n 等其他程式，就選 VPS。"
       ],
       "skipIf": [
         "如果你不知道 root 或 Docker 是什麼，就別選 VPS：更新與保護系統都要由你來做。",
-        "如果你需要 root 存取，或更多記憶體與硬碟，就別選託管。",
+        "如果你需要在同一台伺服器上跑多個程式，或更多記憶體與硬碟，就別選託管：託管版每個方案一個應用，RAM 最多 10 GB。",
         "如果要讓彼此不信任的使用者共用同一個助理，兩者都別選：他們不該共享同一閘道。"
       ]
     }
@@ -132792,11 +132801,11 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "Hostinger 上的 OpenClaw：托管版首期更便宜，VPS 则有 root 权限和 Docker。看看各自适合谁。",
-    "metaDescription": "OpenClaw 在 Hostinger 选托管还是 VPS：AI 额度、Telegram 和 WhatsApp，以及谁来维护服务器。",
+    "description": "Hostinger 上的 OpenClaw：用 SONAR20 时 VPS 前 24 个月更便宜，托管版续费更便宜。看看各自适合谁。",
+    "metaDescription": "SONAR20 在 Hostinger VPS 享 20% 折扣。OpenClaw 选托管还是 VPS：AI 额度、Telegram 和 WhatsApp，以及谁来维护服务器。",
     "publishedAt": "2026年10月21日",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -132808,7 +132817,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "不想花时间管服务器、想让助理直接运行，就选托管；想要 root 权限，或想在同一台机器上运行其他程序，就选 VPS。两种方式都可以使用 [Hostinger](/zh-hans/coupons/hostinger) 的 AI 额度或你自己的 API 密钥。SONAR20 对两者的新购都减 20%，续费不适用，关键在于你愿意承担的维护。"
+          "不想花时间管服务器、想让助理直接运行，就选托管；想在同一台服务器上安装其他程序并自己管理配置，就选 VPS（托管版也有通过 SSH 和网页控制台的 root）。在我们的测试中，SONAR20 在 VPS 享 20% 折扣，在托管版被拒绝。在巴西购物车里，用 SONAR20 的 VPS 前 24 个月更便宜，托管版续费更便宜。关键在于你愿意承担的维护。"
         ]
       },
       {
@@ -132825,7 +132834,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "托管还是 VPS：对比表",
         "paragraphs": [
-          "托管版是“AI 自动化应用”套餐，与 Hermes Agent、Paperclip 是同一套餐，价格也相同，首期比 VPS 便宜。"
+          "托管版是 Hostinger 的托管应用套餐（APP 1 到 APP 4），与 Hermes Agent、Paperclip、n8n 是同一套餐，价格也相同。每个套餐一个应用，内存最多 10 GB。"
         ],
         "image": {
           "src": "/images/reviews/hostinger/openclaw-hostinger-gerenciado-ou-vps-quem-cuida-pt.webp",
@@ -132851,8 +132860,8 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "root 访问",
-              "没有",
-              "有"
+              "通过网页控制台和 SSH",
+              "完整"
             ],
             [
               "谁负责更新",
@@ -132923,20 +132932,20 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "你想让助理直接运行，不想安装或配置服务器；",
-          "你希望 Hostinger 负责更新、备份和安全；",
+          "你希望 Hostinger 负责更新和安全（托管版的备份在帮助中心显示为“即将推出”）；",
           "你不知道 root 或 Docker 是什么；",
-          "你想用 OpenClaw，或想在同一套餐里改用 Hermes Agent 或 Paperclip。"
+          "你想用 OpenClaw、Hermes Agent、Paperclip 或 n8n 其中一个，每个套餐一个应用。"
         ],
         "postParagraphs": [
-          "**如果符合以下情况，选 VPS：** 你需要 root 权限，并想在同一台服务器上运行网站或 n8n 等其他程序；你熟悉服务器，或想学习，并愿意自己维护系统的更新和安全；或者你需要更多内存和硬盘。KVM 套餐提供 4 GB 到 32 GB 的内存。",
-          "**拿不定主意，就从托管开始。** 它首期花费更少，也不需要服务器知识。"
+          "**如果符合以下情况，选 VPS：** 你需要完整 root 权限，并想在同一台服务器上运行网站或 n8n 等其他程序；你熟悉服务器，或想学习，并愿意自己维护系统的更新和安全；或者你需要更多内存和硬盘。KVM 套餐提供 4 GB 到 32 GB 的内存。",
+          "**拿不定主意，就从托管开始。** 它不需要服务器知识，续费也更便宜；VPS 只有在用 SONAR20 的前 24 个月更便宜。"
         ],
-        "emphasis": "从对比表来看，想让 OpenClaw 运行又不想管服务器的人，答案是托管，因为更新和安全由 Hostinger 负责，而 VPS 这两件事都要自己来。"
+        "emphasis": "从对比表来看，想让 OpenClaw 运行又不想管服务器的人，答案是托管：用 SONAR20 时 VPS（KVM 1）前 24 个月更便宜，但托管版续费更便宜，而且更新和安全由 Hostinger 负责，VPS 这两件事都要自己来。"
       },
       {
         "heading": "优惠码 SONAR20",
         "paragraphs": [
-          "在购物车输入 **SONAR20**：符合条件的新购首期享 20% 折扣，已有账户的新购同样适用。12、24、48 个月的周期适用 20%；1 个月的套餐是否接受，取决于套餐本身，付款前请在购物车确认“Coupon applied”那一行。域名注册及续费不适用；续费按标价收费。条件请看 [SONAR20 使用说明](/zh-hans/reviews/hostinger-referral-code-zh-hans) 与 [Hostinger 优惠码页面](/zh-hans/coupons/hostinger)。"
+          "在购物车输入 **SONAR20**：符合条件的新购首期享 20% 折扣，已有账户的新购同样适用。12、24、48 个月的周期适用 20%；1 个月的套餐是否接受，取决于套餐本身，付款前请在购物车确认“Coupon applied”那一行。域名注册及续费不适用；续费按标价收费。在托管版，我们的测试（巴西购物车、APP 1、24 个月）中，这个代码显示无效。条件请看 [SONAR20 使用说明](/zh-hans/reviews/hostinger-referral-code-zh-hans) 与 [Hostinger 优惠码页面](/zh-hans/coupons/hostinger)。"
         ],
         "postParagraphs": [
           "Hostinger 正在进行黑五活动，价格会变动。请看[Hostinger 黑五](/zh-hans/reviews/hostinger-black-friday-zh-hans)，付款前在购物车确认金额。"
@@ -132946,9 +132955,10 @@ const reviewsChunk0: unknown[] = [
         "heading": "常见问题",
         "bullets": [
           "Hostinger 的优惠码是什么？Hostinger 优惠码是 SONAR20，符合条件的新购首期享 20% 折扣：在购物车的“Have a coupon code?”栏输入代码，付款前确认“Coupon applied”那一行。续费按标价收费，没有折扣。",
-          "OpenClaw 的托管套餐值得买吗？对于不想管理服务器的人来说值得：首期比 VPS 便宜，续费价格相同。需要 root 权限并想在服务器上运行其他程序的人，更适合 VPS。",
+          "OpenClaw 的托管套餐值得买吗？对于不想管理服务器的人来说值得：续费比 VPS 便宜，不过用 SONAR20 的 VPS 前 24 个月更便宜。需要完整 root 权限并想在服务器上运行其他程序的人，更适合 VPS。这个价格比较是巴西购物车的结果。",
           "需要 OpenAI 或 Anthropic 账户吗？不需要。两种方式都可以使用 Hostinger 的 AI 额度。只有想用自己的 API 密钥时，才需要该服务商的账户。",
-          "托管套餐能用于 Hermes Agent 或 Paperclip 吗？可以。三者都在“AI 自动化应用”这同一套餐中，价格也相同。Paperclip 的页面没有列出 AI 额度，所以请自备密钥。",
+          "SONAR20 在托管版能用吗？在我们的测试中不行：巴西购物车里 APP 1、24 个月，代码显示无效。在 VPS 则享有 20% 折扣。",
+          "托管套餐能用于 Hermes Agent 或 Paperclip 吗？可以。OpenClaw、这两者和 n8n 使用相同的托管套餐，价格也相同，每个套餐一个应用。Paperclip 的页面没有列出 AI 额度，所以请自备密钥。",
           "已有客户也能用 SONAR20 吗？同一账户符合条件的新购可以适用，但当前服务的续费不适用。首个合同期间享 20% 折扣，域名注册也除外。请确认购物车总额。"
         ]
       }
@@ -132977,12 +132987,12 @@ const reviewsChunk0: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "如果你想让助理直接运行、不想安装或配置服务器，并希望 Hostinger 负责更新、备份和安全，就选托管。",
-        "如果你想要 root 权限，并在同一台服务器上运行网站或 n8n 等其他程序，就选 VPS。"
+        "如果你想让助理直接运行、不想安装或配置服务器，并希望 Hostinger 负责更新和安全，就选托管。托管版的备份在帮助中心显示为“即将推出”。",
+        "如果你想要完整 root 权限，并在同一台服务器上运行网站或 n8n 等其他程序，就选 VPS。"
       ],
       "skipIf": [
         "如果你不知道 root 或 Docker 是什么，就别选 VPS：更新和保护系统都要由你来做。",
-        "如果你需要 root 权限，或更多内存和硬盘，就别选托管。",
+        "如果你需要在同一台服务器上运行多个程序，或更多内存和硬盘，就别选托管：托管版每个套餐一个应用，内存最多 10 GB。",
         "如果要让彼此不信任的用户共用同一个助理，两者都别选：他们不该共享同一网关。"
       ]
     }
@@ -133019,11 +133029,11 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "OpenClaw は、全般的な最小 RAM を公表していません。シナリオごとに必要な量と、収まる Hostinger の KVM プランを見ていきます。",
-    "metaDescription": "OpenClaw に最適な VPS（公式の最小 RAM なし）：AI モデルをクラウドに置く場合とローカルで動かす場合の、シナリオ別の KVM プラン。",
+    "description": "OpenClaw は、全般的な最小 RAM を公表していません。AI モデルがプロバイダー側かローカルかで、ドキュメントが示す内容と Hostinger の KVM プランを見ていきます。",
+    "metaDescription": "SONAR20 は Hostinger の VPS で20%割引。OpenClaw に最適な VPS（公式の最小 RAM なし）：AI モデルをクラウドに置く場合とローカルで動かす場合の、シナリオ別の KVM プラン。",
     "publishedAt": "2026年10月21日",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -133035,7 +133045,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "クイックアンサー",
         "paragraphs": [
-          "AI モデルをプロバイダー側に置く場合（API キーでも [Hostinger](/ja/coupons/hostinger) のクレジットでも）、出発点は 4 GB の KVM 1 です。ローカルモデルなら、最小レシピの下限は 8 GiB で、16 GB の KVM 4 が最初に余裕のあるプランです。SONAR20 で VPS の新規購入が 20% オフになります（更新は対象外）。"
+          "AI モデルをプロバイダー側に置く場合（API キーでも [Hostinger](/ja/coupons/hostinger) のクレジットでも）、出発点は 4 GB の KVM 1 です。ローカルモデルなら、メモリはモデルとコンテキストで変わり、ドキュメントはプランを一つに絞っていません。SONAR20 で VPS の新規購入が 20% オフになります（更新は対象外）。"
         ]
       },
       {
@@ -133046,12 +133056,12 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "**Node のバージョン。** OpenClaw の安定版には、Node 24 系なら 24.22.1 以降、または Node 26.12.1 以降が必要です。Node 25 は非対応です。Node は OpenClaw を実行するプログラムで、npm でのインストールにはこのバージョンが求められます。ページは Node 26 を勧めています。Node が入っていなければ、公式インストーラーが用意します（macOS は Node 26、Linux は Node 24 LTS）。",
-          "**ローカルモデル。** ドキュメント自身が示す最も小さいレシピでは、下限はホストのメモリ 8 GiB（コンテキストは 64K）です。ページは、この下限が「モデルが収まること」も「速く動くこと」も保証しないと書いています。",
+          "**ローカルモデル。** llama.cpp のページは、Qwen3.5 4B（Q4_K_M）を動かす下限としてホストのメモリ 8 GiB（コンテキストは 64K）を挙げ、この下限が「モデルが収まること」も「速く動くこと」も保証しないと書いています。ローカルモデルのページは、メモリがモデル、コンテキスト、モデルを動かすプログラム、サーバー上のほかの処理で変わると説明しています。",
           "**Hostinger の VPS。** Hostinger は Docker（アプリをそれぞれ独立したコンテナで動かすプログラム）を使って OpenClaw を VPS にインストールします。VPS は借りる仮想サーバーで、root アクセスがあれば全体を自分で操作できます。"
         ],
         "postParagraphs": [
           "ドキュメントには、ローカルモデルを使わない OpenClaw の RAM、プロセッサ（vCPU）、ディスクの数字は書かれていません。API キーやクレジットで使う場合のサーバーの最小要件もありません。",
-          "単位について一点。8 GiB は約 8.6 GB です。KVM 2 は 8 GB と表示されていますが、約 7.5 GiB にあたり、下限をわずかに下回ります。しかも、これはシステムと Docker が使うメモリを引く前の数字です。ドキュメントは、この単位の差が下限に含まれるのかどうかを書いていません。"
+          "この下限は、そのモデル、そのプログラム、そのコンテキストの場合の数字です。別のモデルや Ollama、別のコンテキストでは計算が変わり、ドキュメントにその数字はありません。"
         ]
       },
       {
@@ -133072,14 +133082,14 @@ const reviewsChunk0: unknown[] = [
               "公式の数字はありません。出発点は KVM 1 です。"
             ],
             [
-              "ローカルモデル、公式の最も小さいレシピ",
+              "ローカルモデル、llama.cpp の Qwen3.5 4B（Q4_K_M）",
               "ホストのメモリ 8 GiB が下限（コンテキストは 64K）。収まることも速度も保証されません。",
-              "KVM 1（4 GB）は下限を下回ります。KVM 2（8 GB）はぎりぎりです。KVM 4（16 GB）が最初に余裕のあるプランです。"
+              "そのモデル、そのプログラム、そのコンテキストにだけ当てはまります。プランは示していません。"
             ],
             [
-              "ローカルモデル、より大きいレシピ",
-              "ページには、より多くのメモリが必要とあるだけで、数字はありません。",
-              "公式の計算はありません。動かしたいモデルの大きさで選んでください。"
+              "ローカルモデル、ほかのモデルや Ollama",
+              "メモリはモデル、コンテキスト、プログラム、サーバー上のほかの処理で変わり、数字はありません。",
+              "公式の計算はありません。モデルが必要とするメモリで選び、システムの分の余裕を持たせてください。"
             ]
           ]
         },
@@ -133094,8 +133104,8 @@ const reviewsChunk0: unknown[] = [
           "プランは、モデルをどこで動かすかで決まります。KVM は Hostinger の仮想サーバーの名前で、表には 4 つすべてを載せました。各プランはドキュメントに照らして読んでください。これは解釈であり、実測ではありません："
         ],
         "image": {
-          "src": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-pt.webp",
-          "alt": "3 行の表：サーバー外のモデル（API キーまたはクレジット）は KVM 1、小さいローカルモデルは KVM 2（ぎりぎり）か KVM 4、コンテキストが大きいローカルモデルや他のプログラムも動かす場合は KVM 4 か KVM 8",
+          "src": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-ja.webp",
+          "alt": "2 行の表：プロバイダー側のモデル（API キーまたはクレジット）は KVM 1 から始める、ローカルモデルはモデルが必要とするメモリに余裕を足したプラン",
           "caption": "OpenClaw のドキュメントに基づく目安で、性能の実測はありません。"
         },
         "comparisonTable": {
@@ -133133,10 +133143,10 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "bullets": [
-          "**KVM 1（4 GB）。** API キーまたはクレジットで使うシナリオの出発点です。ローカルモデルには、最小レシピの下限 8 GiB に届きません。",
-          "**KVM 2（8 GB）。** API キーなら余裕があります。ローカルモデルには下限ぎりぎりで、システムの分の余裕がありません。",
-          "**KVM 4（16 GB）。** 最小のローカルレシピの下限 8 GiB を上回る、最初の余裕のあるプランです。ローカルモデルでどの程度動くかは、ドキュメントに書かれていません。",
-          "**KVM 8（32 GB）。** より大きなローカルモデルを使う場合にだけ意味があります。大きなレシピがそれぞれどれだけのメモリを必要とするかは、ドキュメントに書かれていません。"
+          "**KVM 1（4 GB）。** API キーまたはクレジットで使うシナリオの出発点です。ローカルモデルには、メモリが少なめです。",
+          "**KVM 2（8 GB）。** API キーなら余裕があり、同じサーバーのほかのプログラムにも足ります。",
+          "**KVM 4（16 GB）。** ローカルモデル向けに、より多くのメモリがあるプランです。ローカルモデルでどの程度動くかは、ドキュメントに書かれていません。",
+          "**KVM 8（32 GB）。** 最もメモリの多いプランです。ローカルモデルでも基準は同じで、モデルが必要とするメモリに余裕を足したものですが、ドキュメントはそれを固定していません。"
         ],
         "postParagraphs": [
           "SONAR20：既存アカウントでも対象となる新規購入の最初の期間が20%割引。ドメイン登録と更新は対象外です。カートでプランを確認してください。手順は[SONAR20 クーポンの使い方を見る](/ja/reviews/hostinger-referral-code-ja)、キャンペーンの詳細は[キャンペーンを見る](/ja/reviews/hostinger-black-friday-ja)をご覧ください。"
@@ -133160,13 +133170,13 @@ const reviewsChunk0: unknown[] = [
               "Hostinger がアシスタントをインストールして維持します"
             ],
             [
-              "root アクセスが欲しく、同じサーバーでウェブサイトや n8n などほかのプログラムも動かしたい",
+              "同じサーバーにウェブサイトや n8n などほかのプログラムを入れ、設定も自分で管理したい",
               "VPS",
               "すべてを自分で管理できます。サーバーのアップデートとセキュリティも自分の担当です"
             ],
             [
               "プロバイダーのキーなしで、AI モデルをサーバー自体で動かしたい",
-              "より大きいプランの VPS、またはメモリに余裕のある自宅のパソコン",
+              "モデルが必要とするメモリに余裕を足した VPS、またはメモリに余裕のある自宅のパソコン",
               "メモリがすべてを決めます。この記事のローカルモデルの RAM の計算を見てください"
             ],
             [
@@ -133208,11 +133218,11 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "モデルをクラウドに置く（API キーまたは Hostinger のクレジット）：出発点は 4 GB の KVM 1。",
-          "ローカルモデル：16 GB の KVM 4。最小のローカルレシピの下限 8 GiB を上回る最初の余裕のあるプランですが、実際の動作はモデルとコンテキスト次第です。32 GB の KVM 8 は、より大きなローカルモデルを使う場合にだけ意味があります。",
+          "ローカルモデル：モデルが必要とするメモリにシステムの分の余裕を足したプラン。メモリと動作はモデル、コンテキスト、モデルを動かすプログラム次第です。",
           "サーバーを扱いたくない：マネージド。Hostinger がアシスタントをインストールして更新します。",
           "お金をかけずに試す：Oracle Always Free。ただし、使われていないインスタンスは Oracle に回収されることがあります。"
         ],
-        "emphasis": "表を見ると、AI モデルをプロバイダー側で動かす人には 4 GB の KVM 1、ローカルモデルを動かす人には 16 GB の KVM 4 が向いています。KVM 4 が、最小のローカルレシピの下限 8 GiB を上回る最初の余裕のあるプランだからです。"
+        "emphasis": "表を見ると、AI モデルをプロバイダー側で動かす人には 4 GB の KVM 1 が向いています。ローカルモデルを動かす人は、モデルが必要とするメモリで選ぶことになり、ドキュメントはそれを固定していません。"
       },
       {
         "heading": "クーポン SONAR20",
@@ -133225,8 +133235,8 @@ const reviewsChunk0: unknown[] = [
         "heading": "よくある質問",
         "bullets": [
           "Hostinger のクーポンコードは何ですか？ Hostinger のクーポンは SONAR20 で、対象の新規購入の最初の期間が20%割引になります。カートの「Have a coupon code?」欄にコードを入力し、支払う前に「Coupon applied」の行を確認してください。更新は割引なしの通常料金です。",
-          "OpenClaw に必要な最小のサーバーは？ 公式ドキュメントは最小の RAM、CPU、ディスクを公表しておらず、安定版では Node 24.22.1 以降（または 26.12.1）を求めています。API キーやクレジットなら、出発点は KVM 1 です。ローカルモデルなら、下限 8 GiB は最小レシピの場合で、KVM 4 がそのレシピに対して最初に余裕のあるプランです。",
-          "API キーなしで動かせる？ ローカルモデルなら動かせますが、問題はメモリです。ドキュメントは、最も小さいローカルレシピの下限を 8 GiB（コンテキストは 64K）としたうえで、モデルが収まることも快適に動くことも保証しないと書いています。Hostinger のクレジットを使えば AI プロバイダーのアカウントは要りませんが、使った分の料金がかかります。",
+          "OpenClaw に必要な最小のサーバーは？ 公式ドキュメントは最小の RAM、CPU、ディスクを公表しておらず、安定版では Node 24.22.1 以降（または 26.12.1）を求めています。API キーやクレジットなら、出発点は KVM 1 です。ローカルモデルなら、ドキュメントは 8 GiB を Qwen3.5 4B の llama.cpp、コンテキスト 64K の場合の下限としていて、プランは示していません。",
+          "API キーなしで動かせる？ ローカルモデルなら動かせますが、問題はメモリです。ドキュメントは、llama.cpp の Qwen3.5 4B の下限を 8 GiB（コンテキストは 64K）としたうえで、モデルが収まることも快適に動くことも保証しないと書いています。Hostinger のクレジットを使えば AI プロバイダーのアカウントは要りませんが、使った分の料金がかかります。",
           "Oracle は本当に無料？ Always Free の範囲と地域の提供状況によっては無料で使えます。Oracle は、公開している CPU、ネットワーク、A1 ではメモリの使用率に関する基準に基づいて、遊休インスタンスを回収することがあります。リソースと条件は上をご覧ください。",
           "Mac mini と VPS、どちら？ パソコンを 24 時間つけておけるかどうかで決まります。つけておけるなら、自宅で動かせばサーバーの月額がかかりません。つけておけないなら、VPS かマネージドを選んでください。",
           "SONAR20はすでにHostingerのお客様でも使えますか？ はい、新規購入なら使えます。すでにアカウントをお持ちの方が新しいプランや商品を契約する場合も、20%割引が適用されます（ドメイン登録を除く）。すでにお持ちのプランの更新は通常料金で、割引はありません。"
@@ -133258,12 +133268,12 @@ const reviewsChunk0: unknown[] = [
     "decision": {
       "takeIf": [
         "AI モデルがプロバイダー側（API キーまたは Hostinger のクレジット）にあるなら、4 GB の KVM 1 を選びましょう。",
-        "ローカルモデルを動かすなら、16 GB の KVM 4 を選びましょう。最小のローカルレシピの下限 8 GiB を上回る、最初の余裕のあるプランです。"
+        "ローカルモデルを動かし、モデルが必要とするメモリでプランを選ぶなら、システムの分にも余裕のあるプランを選びましょう。"
       ],
       "skipIf": [
-        "ローカルモデルを動かすなら、KVM 1 は見送りましょう。4 GB は最小のローカルレシピの下限 8 GiB に届きません。",
+        "ローカルモデルを動かし、ドキュメントが示すプランを待っているなら、見送りましょう。ドキュメントはどのプランも示していません。",
         "サーバーを扱いたくないなら、VPS は見送りましょう。Hostinger がアシスタントをインストールして更新するマネージドを見てください。",
-        "より大きなローカルモデルを使わないなら、KVM 8 は見送りましょう。"
+        "ローカルモデルに KVM 8 を考えているが、モデルが必要とするメモリが分からないなら、見送りましょう。"
       ]
     }
   },
@@ -133299,11 +133309,11 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "OpenClaw는 일반적인 최소 RAM을 공개하지 않습니다. 시나리오별로 얼마나 필요한지, 호스팅어 KVM 플랜 중 무엇이 맞는지 살펴봅니다.",
-    "metaDescription": "공식 최소 RAM이 없는 OpenClaw의 최적 VPS: 클라우드 모델이냐 로컬 모델이냐에 따른 시나리오별 KVM 플랜.",
+    "description": "OpenClaw는 일반적인 최소 RAM을 공개하지 않습니다. AI 모델이 제공업체에 있는지 로컬인지에 따라 문서가 말하는 내용과 호스팅어 KVM 플랜을 살펴봅니다.",
+    "metaDescription": "SONAR20은 호스팅어 VPS에서 20% 할인. 공식 최소 RAM이 없는 OpenClaw의 최적 VPS: 클라우드 모델이냐 로컬 모델이냐에 따른 시나리오별 KVM 플랜.",
     "publishedAt": "2026년 10월 21일",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/hostinger/melhor-vps-para-openclaw-capa-ko-v2.webp",
@@ -133314,7 +133324,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "빠른 답변",
         "paragraphs": [
-          "AI 모델을 제공업체에 두면(API 키든 [호스팅어](/ko/coupons/hostinger) 크레딧이든) 출발점은 4 GB의 KVM 1입니다. 로컬 모델이면 가장 작은 레시피의 기준은 8 GiB이고, 16 GB의 KVM 4가 처음으로 여유 있는 플랜입니다. SONAR20 코드는 VPS 신규 구매에 20% 할인을 주며, 갱신에는 적용되지 않습니다."
+          "AI 모델을 제공업체에 두면(API 키든 [호스팅어](/ko/coupons/hostinger) 크레딧이든) 출발점은 4 GB의 KVM 1입니다. 로컬 모델이면 메모리는 모델과 컨텍스트에 따라 달라지며, 문서는 플랜을 하나로 짚지 않습니다. SONAR20 코드는 VPS 신규 구매에 20% 할인을 주며, 갱신에는 적용되지 않습니다."
         ]
       },
       {
@@ -133325,12 +133335,12 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "**Node 버전.** OpenClaw 안정 버전은 Node 24 계열이면 24.22.1 이상, 또는 Node 26.12.1 이상을 요구합니다. Node 25는 지원하지 않습니다. Node는 OpenClaw를 실행하는 프로그램이며, npm 설치에는 이 버전이 필요합니다. 페이지는 Node 26을 권장합니다. Node가 없다면 공식 설치 프로그램이 함께 설치합니다(macOS는 Node 26, Linux는 Node 24 LTS).",
-          "**로컬 모델.** 문서가 직접 제시하는 가장 작은 레시피의 기준은 64K 컨텍스트에서 호스트 메모리 8 GiB입니다. 페이지는 이 기준이 모델이 들어맞는다는 것도, 빠르게 돈다는 것도 보장하지 않는다고 말합니다.",
+          "**로컬 모델.** llama.cpp 페이지는 Qwen3.5 4B(Q4_K_M)를 돌리는 기준으로 64K 컨텍스트에서 호스트 메모리 8 GiB를 제시하며, 이 기준이 모델이 들어맞는다는 것도, 빠르게 돈다는 것도 보장하지 않는다고 말합니다. 로컬 모델 페이지는 메모리가 모델, 컨텍스트, 모델을 돌리는 프로그램, 서버에서 함께 도는 다른 것에 따라 달라진다고 말합니다.",
           "**호스팅어 VPS.** 호스팅어는 Docker로 OpenClaw를 VPS에 설치합니다. Docker는 각 앱을 자기 컨테이너 안에 격리해 실행하는 프로그램입니다. VPS는 임대한 가상 서버이며, root 권한이 있으면 전체를 직접 제어합니다."
         ],
         "postParagraphs": [
           "문서는 로컬 모델 없이 쓰는 OpenClaw에 대해 RAM, 프로세서(vCPU), 디스크 수치를 주지 않으며, API 키나 크레딧 시나리오의 최소 서버 사양도 주지 않습니다.",
-          "단위에 관한 세부 사항이 하나 있습니다. 8 GiB는 약 8.6 GB입니다. KVM 2는 8 GB로 광고되는데, 이는 약 7.5 GiB이므로 기준보다 조금 낮습니다. 게다가 운영체제와 Docker가 쓰는 메모리를 빼기 전의 수치입니다. 문서는 이 단위 차이가 기준에 포함되는지 말하지 않습니다."
+          "이 기준은 그 모델, 그 프로그램, 그 컨텍스트에만 해당합니다. 다른 모델이나 Ollama, 다른 컨텍스트에서는 계산이 달라지며, 문서에는 그 수치가 없습니다."
         ]
       },
       {
@@ -133351,14 +133361,14 @@ const reviewsChunk0: unknown[] = [
               "공식 수치는 없습니다. 출발점은 KVM 1입니다."
             ],
             [
-              "로컬 모델, 공식의 가장 작은 레시피",
+              "로컬 모델, llama.cpp의 Qwen3.5 4B(Q4_K_M)",
               "호스트 메모리 8 GiB가 기준이며 컨텍스트는 64K입니다. 들어맞는다는 것도 속도도 보장하지 않습니다.",
-              "KVM 1(4 GB)은 기준에 못 미칩니다. KVM 2(8 GB)는 빠듯합니다. KVM 4(16 GB)가 처음으로 여유 있는 플랜입니다."
+              "그 모델, 그 프로그램, 그 컨텍스트에만 해당합니다. 플랜을 짚지 않습니다."
             ],
             [
-              "로컬 모델, 더 큰 레시피",
-              "페이지는 메모리가 더 필요하다고만 말하고 수치는 주지 않습니다.",
-              "공식 계산은 없습니다. 돌리려는 모델의 크기에 따라 고르세요."
+              "로컬 모델, 다른 모델이나 Ollama",
+              "메모리는 모델, 컨텍스트, 프로그램, 서버에서 함께 도는 것에 따라 달라지며 수치는 없습니다.",
+              "공식 계산은 없습니다. 모델이 요구하는 메모리로 고르고 시스템 몫의 여유를 두세요."
             ]
           ]
         },
@@ -133373,8 +133383,8 @@ const reviewsChunk0: unknown[] = [
           "플랜은 모델이 어디서 도는지에 따라 정해집니다. KVM은 호스팅어 가상 서버의 이름이며, 표에는 네 가지를 모두 실었습니다. 각 플랜을 문서에 비춰 읽어 보세요. 하나의 해석이며 측정이 아닙니다:"
         ],
         "image": {
-          "src": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-pt.webp",
-          "alt": "세 줄짜리 표: 서버 밖의 모델(API 키 또는 크레딧)은 KVM 1, 작은 로컬 모델은 KVM 2(빠듯함) 또는 KVM 4, 컨텍스트가 큰 로컬 모델이나 다른 프로그램을 함께 돌리면 KVM 4 또는 KVM 8",
+          "src": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-ko.webp",
+          "alt": "두 줄짜리 표: 제공업체의 모델(API 키 또는 크레딧)은 KVM 1로 시작, 로컬 모델은 모델이 요구하는 메모리에 여유를 더한 플랜",
           "caption": "OpenClaw 문서 기준이며, 성능 측정은 없습니다."
         },
         "comparisonTable": {
@@ -133412,10 +133422,10 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "bullets": [
-          "**KVM 1(4 GB).** API 키 또는 크레딧 시나리오의 출발점입니다. 로컬 모델에는 가장 작은 레시피의 기준 8 GiB에 못 미칩니다.",
-          "**KVM 2(8 GB).** API 키라면 여유가 있습니다. 로컬 모델에는 기준에 빠듯해서 시스템 몫의 여유가 없습니다.",
-          "**KVM 4(16 GB).** 가장 작은 로컬 레시피의 기준 8 GiB를 넘는 첫 번째 여유 있는 플랜입니다. 로컬 모델로 얼마나 잘 도는지는 문서에 없습니다.",
-          "**KVM 8(32 GB).** 더 큰 로컬 모델을 쓸 때만 의미가 있습니다. 큰 레시피마다 메모리가 얼마나 필요한지는 문서에 없습니다."
+          "**KVM 1(4 GB).** API 키 또는 크레딧 시나리오의 출발점입니다. 로컬 모델에는 남는 메모리가 적습니다.",
+          "**KVM 2(8 GB).** API 키라면 여유가 있어 같은 서버의 다른 프로그램에도 충분합니다.",
+          "**KVM 4(16 GB).** 로컬 모델에 쓸 메모리가 더 많은 플랜입니다. 로컬 모델로 얼마나 잘 도는지는 문서에 없습니다.",
+          "**KVM 8(32 GB).** 메모리가 가장 많은 플랜입니다. 로컬 모델에서도 기준은 같아서 모델이 요구하는 메모리에 여유를 더한 것이며, 문서는 그것을 고정하지 않습니다."
         ],
         "postParagraphs": [
           "SONAR20: 기존 계정도 대상 신규 구매의 첫 번째 기간에 20% 할인. 도메인 등록과 갱신은 제외됩니다. 장바구니에서 플랜을 확인하세요. 절차는 [SONAR20 쿠폰 사용법 보기](/ko/reviews/hostinger-referral-code-ko), 캠페인 내용은 [캠페인 보기](/ko/reviews/hostinger-black-friday-ko)에서 확인하세요."
@@ -133439,13 +133449,13 @@ const reviewsChunk0: unknown[] = [
               "호스팅어가 어시스턴트를 설치하고 유지합니다"
             ],
             [
-              "root 접근이 필요하고, 같은 서버에서 웹사이트나 n8n 같은 다른 프로그램도 돌리고 싶다",
+              "같은 서버에 웹사이트나 n8n 같은 다른 프로그램을 설치하고 설정도 직접 관리하고 싶다",
               "VPS",
               "완전히 직접 관리합니다. 서버의 업데이트와 보안도 직접 맡습니다"
             ],
             [
               "제공업체 키 없이 서버에서 AI 모델을 직접 돌리고 싶다",
-              "더 큰 VPS 플랜, 또는 메모리가 넉넉한 집의 컴퓨터",
+              "모델이 요구하는 메모리에 여유를 더한 VPS, 또는 메모리가 넉넉한 집의 컴퓨터",
               "메모리가 모든 것을 결정합니다. 이 글의 로컬 모델 RAM 계산을 보세요"
             ],
             [
@@ -133487,11 +133497,11 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "클라우드 모델(API 키 또는 호스팅어 크레딧): 4 GB의 KVM 1이 출발점.",
-          "로컬 모델: 16 GB의 KVM 4. 가장 작은 로컬 레시피의 기준 8 GiB를 넘는 첫 번째 여유 있는 플랜이지만, 실제 성능은 모델과 컨텍스트에 달려 있습니다. 32 GB의 KVM 8은 더 큰 로컬 모델을 쓸 때만 의미가 있습니다.",
+          "로컬 모델: 모델이 요구하는 메모리에 시스템 몫의 여유를 더한 플랜. 메모리와 성능은 모델, 컨텍스트, 모델을 돌리는 프로그램에 달려 있습니다.",
           "서버를 직접 관리하고 싶지 않다면: 호스팅어가 어시스턴트를 설치하고 업데이트하는 관리형.",
           "돈 들이지 않고 시험해 보려면: Oracle Always Free. 다만 Oracle이 유휴 인스턴스를 회수할 수 있습니다."
         ],
-        "emphasis": "표로 보면 AI 모델을 제공업체 쪽에서 돌리는 사람에게는 4 GB의 KVM 1이, 로컬 모델을 돌리는 사람에게는 16 GB의 KVM 4가 맞습니다. KVM 4가 가장 작은 로컬 레시피의 기준 8 GiB를 넘는 첫 번째 여유 있는 플랜이기 때문입니다."
+        "emphasis": "표로 보면 AI 모델을 제공업체 쪽에서 돌리는 사람에게는 4 GB의 KVM 1이 맞습니다. 로컬 모델을 돌리는 사람은 모델이 요구하는 메모리로 플랜이 정해지며, 문서는 그것을 하나로 정하지 않습니다."
       },
       {
         "heading": "쿠폰 SONAR20",
@@ -133504,8 +133514,8 @@ const reviewsChunk0: unknown[] = [
         "heading": "자주 묻는 질문",
         "bullets": [
           "호스팅어 쿠폰 코드는 무엇인가요? 호스팅어 쿠폰은 SONAR20이며, 적용 대상인 신규 구매의 첫 기간에 20% 할인됩니다. 장바구니의 \"Have a coupon code?\" 입력란에 코드를 넣고, 결제 전에 \"Coupon applied\" 줄을 확인하세요. 갱신은 할인 없이 정가로 청구됩니다.",
-          "OpenClaw에 필요한 최소 서버는? 공식 문서는 최소 RAM, CPU, 디스크를 공개하지 않으며 안정 버전에서 Node 24.22.1 이상(또는 26.12.1)을 요구합니다. API 키나 크레딧이라면 출발점은 KVM 1입니다. 로컬 모델이라면 기준 8 GiB는 가장 작은 레시피의 것이고, KVM 4가 그 레시피에 처음으로 여유 있는 플랜입니다.",
-          "API 키 없이 돌릴 수 있나요? 로컬 모델로 가능하지만, 그러면 메모리가 문제입니다. 문서는 가장 작은 로컬 레시피의 기준을 64K 컨텍스트에서 8 GiB로 제시하면서, 모델이 들어맞는다는 것도 잘 돈다는 것도 보장하지 않는다고 말합니다. 호스팅어 크레딧을 쓰면 AI 제공업체 계정이 필요 없지만 사용한 만큼 비용을 냅니다.",
+          "OpenClaw에 필요한 최소 서버는? 공식 문서는 최소 RAM, CPU, 디스크를 공개하지 않으며 안정 버전에서 Node 24.22.1 이상(또는 26.12.1)을 요구합니다. API 키나 크레딧이라면 출발점은 KVM 1입니다. 로컬 모델이라면 문서는 8 GiB를 llama.cpp의 Qwen3.5 4B, 64K 컨텍스트의 기준으로만 제시하며 플랜은 짚지 않습니다.",
+          "API 키 없이 돌릴 수 있나요? 로컬 모델로 가능하지만, 그러면 메모리가 문제입니다. 문서는 llama.cpp의 Qwen3.5 4B 기준을 64K 컨텍스트에서 8 GiB로 제시하면서, 모델이 들어맞는다는 것도 잘 돈다는 것도 보장하지 않는다고 말합니다. 호스팅어 크레딧을 쓰면 AI 제공업체 계정이 필요 없지만 사용한 만큼 비용을 냅니다.",
           "Oracle은 정말 무료인가요? Always Free 한도와 지역별 제공 상황에 따라 무료일 수 있습니다. Oracle은 공개된 CPU, 네트워크, A1에서는 메모리 사용률 기준에 따라 유휴 인스턴스를 회수할 수 있습니다. 위의 리소스와 조건을 확인하세요.",
           "Mac mini와 VPS 중 무엇이 좋을까요? 컴퓨터를 24시간 켜 둘 수 있는지에 달려 있습니다. 켜 둘 수 있다면 집에서 돌려 서버 월 요금을 아낄 수 있고, 그럴 수 없다면 VPS나 관리형을 고르세요.",
           "SONAR20은 호스팅어의 기존 고객도 쓸 수 있나요? 네, 신규 구매에서는 가능합니다. 이미 계정이 있어도 새 플랜이나 제품을 계약하면 20% 할인을 받습니다(도메인 등록은 제외). 이미 쓰고 있는 플랜의 갱신은 할인 없이 정가로 청구됩니다."
@@ -133538,12 +133548,12 @@ const reviewsChunk0: unknown[] = [
     "decision": {
       "takeIf": [
         "AI 모델이 제공업체 쪽(API 키 또는 호스팅어 크레딧)에 있다면 4 GB의 KVM 1을 고르세요.",
-        "로컬 모델을 돌린다면 16 GB의 KVM 4를 고르세요. 가장 작은 로컬 레시피의 기준 8 GiB를 넘는 첫 번째 여유 있는 플랜입니다."
+        "로컬 모델을 돌리고 모델이 요구하는 메모리로 플랜을 고른다면, 시스템 몫의 여유도 있는 플랜을 고르세요."
       ],
       "skipIf": [
-        "로컬 모델을 돌린다면 KVM 1은 건너뛰세요. 4 GB는 가장 작은 로컬 레시피의 기준 8 GiB에 못 미칩니다.",
+        "로컬 모델을 돌리면서 문서가 짚어 주는 플랜을 기대한다면 건너뛰세요. 문서는 어떤 플랜도 짚지 않습니다.",
         "서버를 직접 관리하고 싶지 않다면 VPS는 건너뛰세요. 호스팅어가 어시스턴트를 설치하고 업데이트하는 관리형을 보세요.",
-        "더 큰 로컬 모델을 쓰지 않는다면 KVM 8은 건너뛰세요."
+        "로컬 모델에 KVM 8을 생각하지만 모델이 요구하는 메모리를 모른다면 건너뛰세요."
       ]
     }
   },
@@ -133579,11 +133589,11 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "OpenClaw 没有公布通用的最低 RAM。下面看看每种场景需要多少，以及 Hostinger 的哪个 KVM 套餐合适。",
-    "metaDescription": "没有官方最低 RAM 的 OpenClaw，最适合的 VPS：按模型在云端还是本地，给出各场景的 KVM 套餐。",
+    "description": "OpenClaw 没有公布通用的最低 RAM。下面按 AI 模型在供应商还是本地，看文档怎么说，以及 Hostinger 的 KVM 套餐。",
+    "metaDescription": "SONAR20 在 Hostinger VPS 享 20% 折扣。没有官方最低 RAM 的 OpenClaw，最适合的 VPS：按模型在云端还是本地，给出各场景的 KVM 套餐。",
     "publishedAt": "2026年10月21日",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -133595,7 +133605,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "如果 AI 模型放在供应商那边（无论用 API 密钥还是 [Hostinger](/zh-hans/coupons/hostinger) 额度），起点是 4 GB 的 KVM 1。如果用本地模型，最小配方的下限是 8 GiB，16 GB 的 KVM 4 是第一个有余量的套餐。SONAR20 可让新购 VPS 享 20% 折扣，续费不适用。"
+          "如果 AI 模型放在供应商那边（无论用 API 密钥还是 [Hostinger](/zh-hans/coupons/hostinger) 额度），起点是 4 GB 的 KVM 1。如果用本地模型，内存取决于模型和上下文，文档没有指定哪个套餐。SONAR20 可让新购 VPS 享 20% 折扣，续费不适用。"
         ]
       },
       {
@@ -133606,12 +133616,12 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "**Node 版本。** OpenClaw 稳定版需要 Node 24 系列的 24.22.1 或更新，或 Node 26.12.1 或更新；不支持 Node 25。Node 是运行 OpenClaw 的程序，用 npm 安装时需要这个版本。页面建议使用 Node 26。如果还没装 Node，官方安装程序会一并安装（macOS 为 Node 26，Linux 为 Node 24 LTS）。",
-          "**本地模型。** 对于文档自己给出的最小配方，下限是主机 8 GiB 内存，上下文为 64K。页面说明，这个下限既不保证模型放得下，也不保证跑得够快。",
+          "**本地模型。** llama.cpp 页面把主机 8 GiB 内存列为运行 Qwen3.5 4B（Q4_K_M）的下限，上下文为 64K，并说明这个下限既不保证模型放得下，也不保证跑得够快。本地模型页面说，内存取决于模型、上下文、运行模型的程序，以及服务器上同时运行的其他东西。",
           "**Hostinger 的 VPS。** Hostinger 用 Docker（把每个应用隔离在自己容器中运行的程序）在 VPS 上安装 OpenClaw。VPS 是租来的虚拟服务器，有了 root 权限，就能完全掌控它。"
         ],
         "postParagraphs": [
           "对于不使用本地模型的 OpenClaw，文档没有给出 RAM、处理器（vCPU）或硬盘的数字，对 API 密钥或额度场景也没有给出最低服务器要求。",
-          "单位上有个细节：8 GiB 约为 8.6 GB。KVM 2 标注为 8 GB，约等于 7.5 GiB，略低于下限，而且这还没扣除系统和 Docker 占用的内存。文档没有说明，这种单位差异是否计入下限。"
+          "这个下限只适用于那个模型、那个程序和那个上下文。换成其他模型，用 Ollama，或用其他上下文，算法就会改变，文档没有给这些情况的数字。"
         ]
       },
       {
@@ -133632,14 +133642,14 @@ const reviewsChunk0: unknown[] = [
               "没有官方数字。起点是 KVM 1。"
             ],
             [
-              "本地模型，官方最小的配方",
+              "本地模型，llama.cpp 上的 Qwen3.5 4B（Q4_K_M）",
               "下限为主机 8 GiB 内存，上下文 64K。不保证放得下，也不保证速度。",
-              "KVM 1（4 GB）低于下限。KVM 2（8 GB）刚好在边缘。KVM 4（16 GB）是第一个有余量的。"
+              "只适用于那个模型、那个程序和那个上下文，没有指定套餐。"
             ],
             [
-              "本地模型，更大的配方",
-              "页面只说需要更多内存，没有给数字。",
-              "没有官方的计算。请按你想运行的模型大小来选。"
+              "本地模型，其他模型或 Ollama",
+              "内存取决于模型、上下文、程序和服务器上同时运行的东西，没有给数字。",
+              "没有官方的计算。请按模型需要的内存来选，并给系统留出余量。"
             ]
           ]
         },
@@ -133654,8 +133664,8 @@ const reviewsChunk0: unknown[] = [
           "套餐取决于模型在哪里运行。KVM 是 Hostinger 虚拟服务器的名称，表格列出了全部四个。请对照文档来读每个套餐；这是对文档的解读，不是实测："
         ],
         "image": {
-          "src": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-pt.webp",
-          "alt": "三行的图表：模型在服务器之外（API 密钥或额度）选 KVM 1；小型本地模型选 KVM 2（在边缘）或 KVM 4；上下文更大的本地模型或还要运行其他程序，选 KVM 4 或 KVM 8",
+          "src": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-zh-hans.webp",
+          "alt": "两行的图表：模型在供应商（API 密钥或额度）从 KVM 1 开始；本地模型选模型需要的内存再加上余量的套餐",
           "caption": "依据 OpenClaw 的文档；没有性能实测。"
         },
         "comparisonTable": {
@@ -133693,10 +133703,10 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "bullets": [
-          "**KVM 1（4 GB）。** API 密钥或额度场景的起点。用本地模型的话，低于最小配方的 8 GiB 下限。",
-          "**KVM 2（8 GB）。** 用 API 密钥时绰绰有余。用本地模型时刚好在下限边缘，给系统留不出余量。",
-          "**KVM 4（16 GB）。** 第一个高于最小本地配方 8 GiB 下限、有余量的套餐。文档没有说它跑本地模型的表现如何。",
-          "**KVM 8（32 GB）。** 只有在用更大的本地模型时才有意义。文档没有说每个大配方需要多少内存。"
+          "**KVM 1（4 GB）。** API 密钥或额度场景的起点。用本地模型的话，剩下的内存不多。",
+          "**KVM 2（8 GB）。** 用 API 密钥时绰绰有余，同一台服务器上的其他程序也够用。",
+          "**KVM 4（16 GB）。** 给本地模型更多内存的套餐。文档没有说它跑本地模型的表现如何。",
+          "**KVM 8（32 GB）。** 内存最多的套餐。用本地模型时准则相同：模型需要的内存再加上余量，文档没有固定。"
         ],
         "postParagraphs": [
           "SONAR20：符合条件的新购首个周期享 20% 折扣，已有账户也可适用。域名注册和续费除外，请在购物车确认套餐。操作步骤见[查看如何使用 SONAR20 优惠码](/zh-hans/reviews/hostinger-referral-code-zh-hans)，活动详情见[查看活动](/zh-hans/reviews/hostinger-black-friday-zh-hans)。"
@@ -133720,13 +133730,13 @@ const reviewsChunk0: unknown[] = [
               "Hostinger 负责安装和维护助理"
             ],
             [
-              "想要 root 权限，并在同一台服务器上运行网站或 n8n 等其他程序",
+              "想在同一台服务器上装网站或 n8n 等其他程序，并自己管理配置",
               "VPS",
               "你有完全的掌控权。服务器的更新与安全由你负责"
             ],
             [
               "想在服务器本身运行 AI 模型，不用供应商的密钥",
-              "较大的 VPS 套餐，或内存充足的家用电脑",
+              "有模型需要的内存再加上余量的 VPS，或内存充足的家用电脑",
               "内存决定一切。请看本文中本地模型的 RAM 计算"
             ],
             [
@@ -133768,11 +133778,11 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "云端模型（通过 API 密钥或 Hostinger 额度）：以 4 GB 的 KVM 1 为起点。",
-          "本地模型：16 GB 的 KVM 4，第一个高于最小本地配方 8 GiB 下限、有余量的套餐，实际表现取决于模型和上下文。32 GB 的 KVM 8 只有在用更大的本地模型时才有意义。",
+          "本地模型：内存够模型用、还给系统留有余量的套餐；内存和表现取决于模型、上下文和运行模型的程序。",
           "不想管服务器：托管方案，由 Hostinger 安装并更新助理。",
           "想免费试用：Oracle Always Free，但要知道 Oracle 可能收回闲置的实例。"
         ],
-        "emphasis": "从表格来看，AI 模型在供应商那边运行的人选 4 GB 的 KVM 1；要运行本地模型的人选 16 GB 的 KVM 4，因为它是第一个高于最小本地配方 8 GiB 下限、有余量的套餐。"
+        "emphasis": "从表格来看，AI 模型在供应商那边运行的人选 4 GB 的 KVM 1；要运行本地模型的人，则按模型需要的内存来选，文档没有固定。"
       },
       {
         "heading": "优惠码 SONAR20",
@@ -133785,8 +133795,8 @@ const reviewsChunk0: unknown[] = [
         "heading": "常见问题",
         "bullets": [
           "Hostinger 的优惠码是什么？Hostinger 优惠码是 SONAR20，符合条件的新购首期享 20% 折扣：在购物车的“Have a coupon code?”栏输入代码，付款前确认“Coupon applied”那一行。续费按标价收费，没有折扣。",
-          "OpenClaw 的最低服务器要求是什么？官方文档没有公布最低 RAM、CPU 或硬盘，稳定版只要求 Node 24.22.1 或更新（或 26.12.1）。用 API 密钥或额度时，起点是 KVM 1。用本地模型时，只有最小配方的下限是 8 GiB，KVM 4 是第一个对它有余量的。",
-          "可以不用 API 密钥运行吗？可以，用本地模型，但这时内存就成了问题：文档把最小本地配方的下限定为 8 GiB（上下文 64K），并提醒这不保证模型放得下，也不保证跑得好。用 Hostinger 额度的话，不需要 AI 供应商的账号，但要按使用量付费。",
+          "OpenClaw 的最低服务器要求是什么？官方文档没有公布最低 RAM、CPU 或硬盘，稳定版只要求 Node 24.22.1 或更新（或 26.12.1）。用 API 密钥或额度时，起点是 KVM 1。用本地模型时，文档把 8 GiB 当作 llama.cpp 上 Qwen3.5 4B、上下文 64K 的下限，没有指定套餐。",
+          "可以不用 API 密钥运行吗？可以，用本地模型，但这时内存就成了问题：文档把 llama.cpp 上 Qwen3.5 4B 的下限定为 8 GiB（上下文 64K），并提醒这不保证模型放得下，也不保证跑得好。用 Hostinger 额度的话，不需要 AI 供应商的账号，但要按使用量付费。",
           "Oracle 真的免费吗？在 Always Free 额度与地区供应范围内，可能免费使用。Oracle 可能依据其公布的 CPU、网络（A1 上还包括内存）使用率标准，收回闲置实例。请参阅上文的资源和条件。",
           "Mac mini 还是 VPS？取决于电脑能不能 24 小时开着。能的话，在家运行可以省掉服务器月费；不能的话，选 VPS 或托管。",
           "SONAR20 适用于已经是 Hostinger 客户的人吗？适用，限新购：已有账户的人购买新的套餐或产品，同样可享 20% 折扣，域名注册除外。已有套餐的续费按标价收费，没有折扣。"
@@ -133818,12 +133828,12 @@ const reviewsChunk0: unknown[] = [
     "decision": {
       "takeIf": [
         "如果 AI 模型在供应商那边（API 密钥或 Hostinger 额度），就选 4 GB 的 KVM 1。",
-        "如果要运行本地模型，就选 16 GB 的 KVM 4：它是第一个高于最小本地配方 8 GiB 下限、有余量的套餐。"
+        "如果要运行本地模型，并按模型需要的内存选套餐，就选给系统也留有余量的套餐。"
       ],
       "skipIf": [
-        "如果要运行本地模型，就别选 KVM 1：4 GB 低于最小本地配方的 8 GiB 下限。",
+        "如果要运行本地模型，又在等文档指定套餐，就别选：文档没有指定任何套餐。",
         "如果不想管服务器，就别选 VPS：请看托管方案，由 Hostinger 安装并更新助理。",
-        "如果不会用更大的本地模型，就别选 KVM 8。"
+        "如果考虑用 KVM 8 跑本地模型，却不知道模型需要多少内存，就别选。"
       ]
     }
   },
@@ -133859,11 +133869,11 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "OpenClaw 沒有公布通用的最低 RAM。以下看看各情境需要多少，以及 Hostinger 的哪個 KVM 方案合適。",
-    "metaDescription": "沒有官方最低 RAM 的 OpenClaw，最適合的 VPS：依模型在雲端或本機，列出各情境的 KVM 方案。",
+    "description": "OpenClaw 沒有公布通用的最低 RAM。以下依 AI 模型在供應商或本機，看文件怎麼說，以及 Hostinger 的 KVM 方案。",
+    "metaDescription": "SONAR20 在 Hostinger VPS 享 20% 折扣。沒有官方最低 RAM 的 OpenClaw，最適合的 VPS：依模型在雲端或本機，列出各情境的 KVM 方案。",
     "publishedAt": "2026年10月21日",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -133875,7 +133885,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "如果 AI 模型放在供應商那邊（不論用 API 金鑰或 [Hostinger](/zh-hant/coupons/hostinger) 額度），起點是 4 GB 的 KVM 1。如果用本機模型，最小配方的下限是 8 GiB，16 GB 的 KVM 4 是第一個有餘裕的方案。SONAR20 可讓新購 VPS 享 20% 折扣，續訂不適用。"
+          "如果 AI 模型放在供應商那邊（不論用 API 金鑰或 [Hostinger](/zh-hant/coupons/hostinger) 額度），起點是 4 GB 的 KVM 1。如果用本機模型，記憶體取決於模型和上下文，文件沒有指定哪個方案。SONAR20 可讓新購 VPS 享 20% 折扣，續訂不適用。"
         ]
       },
       {
@@ -133886,12 +133896,12 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "**Node 版本。** OpenClaw 穩定版需要 Node 24 系列的 24.22.1 或更新，或 Node 26.12.1 或更新；不支援 Node 25。Node 是執行 OpenClaw 的程式，用 npm 安裝時需要這個版本。頁面建議使用 Node 26。如果還沒安裝 Node，官方安裝程式會一併安裝（macOS 為 Node 26，Linux 為 Node 24 LTS）。",
-          "**本機模型。** 以文件自己列出的最小配方來說，下限是主機 8 GiB 記憶體，上下文為 64K。頁面寫明，這個下限既不保證模型放得下，也不保證跑得夠快。",
+          "**本機模型。** llama.cpp 頁面把主機 8 GiB 記憶體列為執行 Qwen3.5 4B（Q4_K_M）的下限，上下文為 64K，並寫明這個下限既不保證模型放得下，也不保證跑得夠快。本機模型頁面說，記憶體取決於模型、上下文、執行模型的程式，以及伺服器上同時執行的其他東西。",
           "**Hostinger 的 VPS。** Hostinger 用 Docker（一種把每個應用程式隔離在自己容器中執行的程式）在 VPS 上安裝 OpenClaw。VPS 是租來的虛擬伺服器，有了 root 權限，就能完全掌控它。"
         ],
         "postParagraphs": [
           "對於不使用本機模型的 OpenClaw，文件沒有給出 RAM、處理器（vCPU）或硬碟的數字，對 API 金鑰或額度情境也沒有給出最低伺服器規格。",
-          "單位上有個細節：8 GiB 約等於 8.6 GB。KVM 2 標示為 8 GB，約 7.5 GiB，略低於下限，而且這還沒扣掉系統與 Docker 佔用的記憶體。文件沒有說明，這個單位差異是否計入下限。"
+          "這個下限只適用於那個模型、那個程式和那個上下文。換成其他模型，用 Ollama，或用其他上下文，算法就會改變，文件沒有給這些情況的數字。"
         ]
       },
       {
@@ -133912,14 +133922,14 @@ const reviewsChunk0: unknown[] = [
               "沒有官方數字。起點是 KVM 1。"
             ],
             [
-              "本機模型，官方最小的配方",
+              "本機模型，llama.cpp 上的 Qwen3.5 4B（Q4_K_M）",
               "下限為主機 8 GiB 記憶體，上下文 64K。不保證放得下，也不保證速度。",
-              "KVM 1（4 GB）低於下限。KVM 2（8 GB）剛好在邊緣。KVM 4（16 GB）是第一個有餘裕的。"
+              "只適用於那個模型、那個程式和那個上下文，沒有指定方案。"
             ],
             [
-              "本機模型，更大的配方",
-              "頁面只說需要更多記憶體，沒有給數字。",
-              "沒有官方的計算。請依你想執行的模型大小來選。"
+              "本機模型，其他模型或 Ollama",
+              "記憶體取決於模型、上下文、程式和伺服器上同時執行的東西，沒有給數字。",
+              "沒有官方的計算。請依模型需要的記憶體來選，並替系統留出餘裕。"
             ]
           ]
         },
@@ -133934,8 +133944,8 @@ const reviewsChunk0: unknown[] = [
           "方案取決於模型在哪裡執行。KVM 是 Hostinger 虛擬伺服器的名稱，表格列出了全部四個。請對照文件來讀每個方案；這是對文件的解讀，不是實測："
         ],
         "image": {
-          "src": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-pt.webp",
-          "alt": "三行的圖表：模型在伺服器之外（API 金鑰或額度）選 KVM 1；小型本機模型選 KVM 2（在邊緣）或 KVM 4；上下文更大的本機模型或還要執行其他程式，選 KVM 4 或 KVM 8",
+          "src": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-zh-hant.webp",
+          "alt": "兩行的圖表：模型在供應商（API 金鑰或額度）從 KVM 1 開始；本機模型選模型需要的記憶體再加上餘裕的方案",
           "caption": "依據 OpenClaw 的文件；沒有效能實測。"
         },
         "comparisonTable": {
@@ -133973,10 +133983,10 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "bullets": [
-          "**KVM 1（4 GB）。** API 金鑰或額度情境的起點。用本機模型的話，低於最小配方的 8 GiB 下限。",
-          "**KVM 2（8 GB）。** 用 API 金鑰時綽綽有餘。用本機模型時剛好在下限邊緣，替系統留不出餘裕。",
-          "**KVM 4（16 GB）。** 第一個高於最小本機配方 8 GiB 下限、有餘裕的方案。文件沒有說它跑本機模型的表現如何。",
-          "**KVM 8（32 GB）。** 只有在用更大的本機模型時才有意義。文件沒有說每個大配方需要多少記憶體。"
+          "**KVM 1（4 GB）。** API 金鑰或額度情境的起點。用本機模型的話，剩下的記憶體不多。",
+          "**KVM 2（8 GB）。** 用 API 金鑰時綽綽有餘，同一台伺服器上的其他程式也夠用。",
+          "**KVM 4（16 GB）。** 給本機模型更多記憶體的方案。文件沒有說它跑本機模型的表現如何。",
+          "**KVM 8（32 GB）。** 記憶體最多的方案。用本機模型時準則相同：模型需要的記憶體再加上餘裕，文件沒有固定。"
         ],
         "postParagraphs": [
           "SONAR20：符合條件的新購首期享 20% 折扣，已有帳號也可適用。網域註冊和續訂除外，請在購物車確認方案。操作步驟見[查看如何使用 SONAR20 優惠碼](/zh-hant/reviews/hostinger-referral-code-zh-hant)，活動細節見[查看活動](/zh-hant/reviews/hostinger-black-friday-zh-hant)。"
@@ -134000,13 +134010,13 @@ const reviewsChunk0: unknown[] = [
               "Hostinger 負責安裝和維護助理"
             ],
             [
-              "想要 root 權限，並在同一台伺服器上跑網站或 n8n 等其他程式",
+              "想在同一台伺服器上裝網站或 n8n 等其他程式，並自己管理設定",
               "VPS",
               "你有完全的掌控權。伺服器的更新與安全由你負責"
             ],
             [
               "想在伺服器本身跑 AI 模型，不用供應商的金鑰",
-              "較大的 VPS 方案，或記憶體充足的家用電腦",
+              "有模型需要的記憶體再加上餘裕的 VPS，或記憶體充足的家用電腦",
               "記憶體決定一切。請看本文中本機模型的 RAM 計算"
             ],
             [
@@ -134048,11 +134058,11 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "雲端模型（透過 API 金鑰或 Hostinger 額度）：以 4 GB 的 KVM 1 為起點。",
-          "本機模型：16 GB 的 KVM 4，第一個高於最小本機配方 8 GiB 下限、有餘裕的方案，實際表現取決於模型和上下文。32 GB 的 KVM 8 只有在用更大的本機模型時才有意義。",
+          "本機模型：記憶體夠模型用、還替系統留有餘裕的方案；記憶體和表現取決於模型、上下文和執行模型的程式。",
           "不想管伺服器：託管方案，由 Hostinger 安裝並更新助理。",
           "想免費試用：Oracle Always Free，但要知道 Oracle 可能回收閒置的執行個體。"
         ],
-        "emphasis": "從表格來看，AI 模型在供應商那邊執行的人選 4 GB 的 KVM 1；要執行本機模型的人選 16 GB 的 KVM 4，因為它是第一個高於最小本機配方 8 GiB 下限、有餘裕的方案。"
+        "emphasis": "從表格來看，AI 模型在供應商那邊執行的人選 4 GB 的 KVM 1；要執行本機模型的人，則依模型需要的記憶體來選，文件沒有固定。"
       },
       {
         "heading": "SONAR20 優惠碼",
@@ -134065,8 +134075,8 @@ const reviewsChunk0: unknown[] = [
         "heading": "常見問題",
         "bullets": [
           "Hostinger 的優惠碼是什麼？Hostinger 優惠碼是 SONAR20，符合資格的新購買首期享 20% 折扣：在購物車的「Have a coupon code?」欄輸入代碼，付款前確認「Coupon applied」那一行。續訂按定價計算，沒有折扣。",
-          "OpenClaw 的最低伺服器需求是什麼？官方文件沒有公布最低 RAM、CPU 或硬碟，穩定版只要求 Node 24.22.1 或更新（或 26.12.1）。用 API 金鑰或額度時，起點是 KVM 1。用本機模型時，只有最小配方的下限是 8 GiB，KVM 4 是第一個對它有餘裕的。",
-          "可以不用 API 金鑰執行嗎？可以，用本機模型，但這時記憶體就成了問題：文件把最小本機配方的下限定為 8 GiB（上下文 64K），並提醒這不保證模型放得下，也不保證跑得好。用 Hostinger 額度的話，不需要 AI 供應商的帳號，但要按使用量付費。",
+          "OpenClaw 的最低伺服器需求是什麼？官方文件沒有公布最低 RAM、CPU 或硬碟，穩定版只要求 Node 24.22.1 或更新（或 26.12.1）。用 API 金鑰或額度時，起點是 KVM 1。用本機模型時，文件把 8 GiB 當作 llama.cpp 上 Qwen3.5 4B、上下文 64K 的下限，沒有指定方案。",
+          "可以不用 API 金鑰執行嗎？可以，用本機模型，但這時記憶體就成了問題：文件把 llama.cpp 上 Qwen3.5 4B 的下限定為 8 GiB（上下文 64K），並提醒這不保證模型放得下，也不保證跑得好。用 Hostinger 額度的話，不需要 AI 供應商的帳號，但要按使用量付費。",
           "Oracle 真的免費嗎？在 Always Free 額度與地區供應範圍內，可能免費使用。Oracle 可能依據其公布的 CPU、網路（A1 上還包括記憶體）使用率標準，回收閒置執行個體。請參閱上文的資源和條件。",
           "Mac mini 還是 VPS？取決於電腦能不能 24 小時開著。能的話，在家執行可以省掉伺服器月費；不能的話，選 VPS 或託管。",
           "SONAR20 適用於已是 Hostinger 客戶的人嗎？適用，限新購買：已有帳號的人購買新方案或新產品，同樣享有 20% 折扣，網域註冊除外。已有方案的續約按定價計算，沒有折扣。"
@@ -134098,12 +134108,12 @@ const reviewsChunk0: unknown[] = [
     "decision": {
       "takeIf": [
         "如果 AI 模型在供應商那邊（API 金鑰或 Hostinger 額度），就選 4 GB 的 KVM 1。",
-        "如果要執行本機模型，就選 16 GB 的 KVM 4：它是第一個高於最小本機配方 8 GiB 下限、有餘裕的方案。"
+        "如果要執行本機模型，並依模型需要的記憶體選方案，就選替系統也留有餘裕的方案。"
       ],
       "skipIf": [
-        "如果要執行本機模型，就別選 KVM 1：4 GB 低於最小本機配方的 8 GiB 下限。",
+        "如果要執行本機模型，又在等文件指定方案，就別選：文件沒有指定任何方案。",
         "如果不想管伺服器，就別選 VPS：請看託管方案，由 Hostinger 安裝並更新助理。",
-        "如果不會用更大的本機模型，就別選 KVM 8。"
+        "如果考慮用 KVM 8 跑本機模型，卻不知道模型需要多少記憶體，就別選。"
       ]
     }
   },
@@ -134139,11 +134149,11 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "OpenClaw does not publish a general minimum RAM. See what each scenario asks for and which Hostinger KVM plan fits.",
+    "description": "OpenClaw does not publish a general minimum RAM. See what the documentation says for each scenario, with the AI model at a provider or local, and the Hostinger KVM plans.",
     "metaDescription": "Best VPS for OpenClaw with no official minimum RAM: the KVM plan for each scenario, with a cloud or local model.",
     "publishedAt": "October 21, 2026",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -134155,7 +134165,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Quick answer",
         "paragraphs": [
-          "If the AI model runs at a provider, via an API key or [Hostinger](/en/coupons/hostinger)'s AI credits, KVM 1, with 4 GB, is the starting point. For a local model, the smallest recipe needs 8 GiB, and KVM 4, with 16 GB, is the first plan with room to spare. SONAR20 gives 20% off a new VPS, not a renewal."
+          "If the AI model runs at a provider, via an API key or [Hostinger](/en/coupons/hostinger)'s AI credits, KVM 1, with 4 GB, is the starting point. For a local model, memory depends on the model and the context, and the documentation does not point to a plan. SONAR20 gives 20% off a new VPS, not a renewal."
         ]
       },
       {
@@ -134166,12 +134176,12 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "**Node version.** The stable OpenClaw release requires Node 24.22.1 or newer on the 24 line, or Node 26.12.1 or newer; Node 25 is not supported. Node is the program that runs OpenClaw, and installing through npm requires that version. The page recommends Node 26. If Node is not installed, the official installer includes the version (Node 26 on macOS and Node 24 LTS on Linux).",
-          "**Local model.** For the smallest recipe the documentation itself offers, the floor is 8 GiB of host memory, with a 64K context. The page says these floors \"do not guarantee the model fits or runs at speed\".",
+          "**Local model.** The llama.cpp page gives 8 GiB of host memory as the floor to run Qwen3.5 4B (Q4_K_M) with a 64K context and says these floors \"do not guarantee the model fits or runs at speed\". The local-models page says memory depends on the model, the context, the program that runs the model and what else is on the server.",
           "**Hostinger VPS.** Hostinger installs OpenClaw on the VPS with Docker, a program that runs each application isolated in a container. A VPS is a rented virtual server; with root access, you have full control of it."
         ],
         "postParagraphs": [
           "It gives no RAM, processor (vCPU) or disk figure for OpenClaw without a local model, nor a server minimum for the API key or credits scenario.",
-          "One detail on the math: 8 GiB is about 8.6 GB. KVM 2 is advertised with 8 GB, which is about 7.5 GiB, a little under the floor, and that is before counting the memory the system and Docker use. The documentation does not say whether this unit difference counts toward the floor."
+          "The floor holds for that model, in that program and with that context. With another model, with Ollama or with another context, the math changes, and the documentation gives no figure for those cases."
         ]
       },
       {
@@ -134192,14 +134202,14 @@ const reviewsChunk0: unknown[] = [
               "No official figure. KVM 1 is the starting point."
             ],
             [
-              "Local model, the smallest official recipe",
+              "Local model, Qwen3.5 4B (Q4_K_M) on llama.cpp",
               "Floor of 8 GiB of host memory, with a 64K context. It does not guarantee fit or speed.",
-              "KVM 1 (4 GB) is below the floor. KVM 2 (8 GB) is at the limit. KVM 4 (16 GB) is the first with room to spare."
+              "Holds only for that model, in that program and with that context. It points to no plan."
             ],
             [
-              "Local model, larger recipes",
-              "The page says they need more memory, with no figure.",
-              "No official math. Choose by the size of the model you want to run."
+              "Local model, other models or Ollama",
+              "Memory depends on the model, the context, the program and what else runs on the server, with no figure.",
+              "No official math. Choose by the memory the model needs, with room for the system."
             ]
           ]
         },
@@ -134214,8 +134224,8 @@ const reviewsChunk0: unknown[] = [
           "The right plan follows where the model runs. KVM is the name of Hostinger's virtual servers, and the table lists all four. Read each plan against the documentation; it is an interpretation of it, not a measurement:"
         ],
         "image": {
-          "src": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-pt.webp",
-          "alt": "Chart with three rows: model outside the server (API key or credits) leads to KVM 1; small local model leads to KVM 2, at the limit, or to KVM 4; local model with more context or other programs leads to KVM 4 or KVM 8",
+          "src": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-en.webp",
+          "alt": "Chart with two rows: model at the provider (API key or credits) leads to KVM 1 to start; local model leads to the plan with the memory the model needs, with room to spare",
           "caption": "Based on the OpenClaw documentation; no performance measurement."
         },
         "comparisonTable": {
@@ -134253,10 +134263,10 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "bullets": [
-          "**KVM 1 (4 GB).** Starting point for the API key or credits scenario. For a local model, it is below the 8 GiB floor of the smallest recipe.",
-          "**KVM 2 (8 GB).** For an API key, there is room to spare. For a local model, it sits at the floor, with no margin for the system.",
-          "**KVM 4 (16 GB).** The first plan with room above the 8 GiB floor of the smallest local recipe. The documentation does not say how well it performs with a local model.",
-          "**KVM 8 (32 GB).** Makes sense only with a larger local model. The documentation does not say how much memory each large recipe needs."
+          "**KVM 1 (4 GB).** Starting point for the API key or credits scenario. For a local model, little memory is left.",
+          "**KVM 2 (8 GB).** For an API key, there is room to spare, including for other programs on the same server.",
+          "**KVM 4 (16 GB).** More memory for a local model. The documentation does not say how well it performs with a local model.",
+          "**KVM 8 (32 GB).** The plan with the most memory. With a local model, the criterion is the same: the memory the model needs, with room to spare, which the documentation does not fix."
         ],
         "postParagraphs": [
           "SONAR20: 20% off the first period of an eligible new purchase, including with an existing account. Domain registration and renewal are excluded; check your plan at checkout. [See how to use the SONAR20 coupon](/en/reviews/hostinger-coupon-code-referral) and [see the campaign](/en/reviews/hostinger-black-friday)."
@@ -134280,13 +134290,13 @@ const reviewsChunk0: unknown[] = [
               "Hostinger installs and maintains the assistant"
             ],
             [
-              "You want root access and to run other programs on the same server, such as a website or n8n",
+              "You want to install other programs on the same server, such as a website or n8n, and handle the configuration",
               "VPS",
               "You have full control. Server updates and security are yours"
             ],
             [
               "You want to run the AI model on the server itself, without a provider key",
-              "VPS with a larger plan, or a home computer with spare memory",
+              "VPS with the memory the model needs, with room to spare, or a home computer with spare memory",
               "Memory decides everything. See the local-model RAM math in this article"
             ],
             [
@@ -134328,11 +134338,11 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "Model in the cloud, through the API key or Hostinger's AI credits: KVM 1, with 4 GB, as the starting point.",
-          "Local model: KVM 4, with 16 GB, the first plan with room above the 8 GiB floor of the smallest local recipe; performance depends on the model and the context. KVM 8, with 32 GB, makes sense only with a larger local model.",
+          "Local model: the plan with memory to spare for the chosen model; memory and performance depend on the model, the context and the program that runs the model.",
           "If you do not want to look after a server: the managed option, where Hostinger installs and updates the assistant.",
           "To test without paying: Oracle Always Free, knowing that Oracle can reclaim an idle instance."
         ],
-        "emphasis": "By the table, for anyone running the AI model at the provider, the choice is KVM 1, with 4 GB; for a local model, it is KVM 4, with 16 GB, because it is the first plan with room above the 8 GiB floor of the smallest local recipe."
+        "emphasis": "By the table, for anyone running the AI model at the provider, the choice is KVM 1, with 4 GB; with a local model, the plan follows from the memory the model needs, which the documentation does not fix."
       },
       {
         "heading": "SONAR20 coupon",
@@ -134345,8 +134355,8 @@ const reviewsChunk0: unknown[] = [
         "heading": "Frequently asked questions",
         "bullets": [
           "What is the Hostinger coupon code? The Hostinger coupon code is SONAR20, with 20% off the first period of an eligible new purchase: enter the code in the \"Have a coupon code?\" field in the cart and check the \"Coupon applied\" line before paying. Renewal is charged at the list price, with no discount.",
-          "What is the minimum server for OpenClaw? The official documentation publishes no minimum RAM, CPU or disk; the stable release requires Node 24.22.1 or newer (or 26.12.1). With an API key or credits, KVM 1 is the starting point. With a local model, the 8 GiB floor applies to the smallest recipe only, and KVM 4 is the first with room to spare for it.",
-          "Can you run it without an API key? Yes, with a local model, but then memory becomes the problem: the documentation gives 8 GiB as the floor for its smallest local recipe, with a 64K context, and warns that this does not guarantee the model fits or runs well. With Hostinger's credits, you do not need an account with an AI provider, but you pay for usage.",
+          "What is the minimum server for OpenClaw? The official documentation publishes no minimum RAM, CPU or disk; the stable release requires Node 24.22.1 or newer (or 26.12.1). With an API key or credits, KVM 1 is the starting point. With a local model, the documentation gives 8 GiB as the floor only for Qwen3.5 4B on llama.cpp, with a 64K context, and points to no plan.",
+          "Can you run it without an API key? Yes, with a local model, but then memory becomes the problem: the documentation gives 8 GiB as the floor for Qwen3.5 4B on llama.cpp, with a 64K context, and warns that this does not guarantee the model fits or runs well. With Hostinger's credits, you do not need an account with an AI provider, but you pay for usage.",
           "Is Oracle really free? It can be, within the Always Free limits and regional availability. Oracle may reclaim an idle instance based on the CPU, network and, on A1, memory usage criteria it publishes. See the resources and conditions above.",
           "Mac mini or VPS? It depends on whether the computer can stay on 24 hours. If it can, running at home removes the server fee; if it cannot, choose a VPS or the managed option.",
           "Does SONAR20 work for people who are already Hostinger customers? Yes, on a new purchase: if you already have an account and buy a new plan or product, you also get the 20%, except domain registration. The renewal of a plan you already have is charged at the list price, with no discount."
@@ -134378,12 +134388,12 @@ const reviewsChunk0: unknown[] = [
     "decision": {
       "takeIf": [
         "the AI model stays at the provider, through the API key or Hostinger's AI credits: KVM 1, with 4 GB, is enough.",
-        "you will run a local model: KVM 4, with 16 GB, is the first plan with room above the 8 GiB floor of the smallest local recipe."
+        "you will run a local model and choose the plan by the memory the model needs, with room for the system."
       ],
       "skipIf": [
-        "you will run a local model and are eyeing KVM 1: 4 GB is below the 8 GiB floor of the smallest local recipe.",
+        "you will run a local model and expect a plan recommended by the documentation: it points to none.",
         "you do not want to look after a server: see the managed option, where Hostinger installs and updates the assistant.",
-        "you will not use a larger local model, since KVM 8 only makes sense with one."
+        "you are eyeing KVM 8 for a local model without knowing how much memory the model needs."
       ]
     }
   },
@@ -134419,11 +134429,11 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "OpenClaw veröffentlicht keinen allgemeinen RAM-Mindestwert. Sehen Sie, was jedes Szenario verlangt und welcher KVM-Tarif von Hostinger passt.",
+    "description": "OpenClaw veröffentlicht keinen allgemeinen RAM-Mindestwert. Sehen Sie, was die Dokumentation je Szenario sagt, mit KI-Modell beim Anbieter oder lokal, und die KVM-Tarife.",
     "metaDescription": "Bester VPS für OpenClaw ohne offiziellen RAM-Mindestwert: der KVM-Tarif je Szenario, mit Cloud- oder lokalem Modell.",
     "publishedAt": "21. Oktober 2026",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/hostinger/melhor-vps-para-openclaw-capa-de-v2.webp",
@@ -134434,7 +134444,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Kurze Antwort",
         "paragraphs": [
-          "Liegt das KI-Modell beim Anbieter, über Ihren API-Schlüssel oder das KI-Guthaben von [Hostinger](/de/coupons/hostinger), ist der KVM 1 mit 4 GB der Ausgangspunkt. Bei einem lokalen Modell verlangt das kleinste Rezept 8 GiB, und der KVM 4 mit 16 GB ist der erste Tarif mit Reserve. Der Code SONAR20 gibt 20 % auf einen neuen VPS, nicht auf die Verlängerung."
+          "Liegt das KI-Modell beim Anbieter, über Ihren API-Schlüssel oder das KI-Guthaben von [Hostinger](/de/coupons/hostinger), ist der KVM 1 mit 4 GB der Ausgangspunkt. Bei einem lokalen Modell hängt der Speicher vom Modell und vom Kontext ab, und die Dokumentation nennt keinen Tarif. Der Code SONAR20 gibt 20 % auf einen neuen VPS, nicht auf die Verlängerung."
         ]
       },
       {
@@ -134445,12 +134455,12 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "**Node-Version.** Die stabile OpenClaw-Version verlangt Node 24.22.1 oder neuer in der Linie 24, oder Node 26.12.1 oder neuer; Node 25 wird nicht unterstützt. Node ist das Programm, das OpenClaw ausführt, und die Installation über npm setzt diese Version voraus. Die Seite empfiehlt Node 26. Ist Node nicht installiert, bringt der offizielle Installer die Version mit (Node 26 unter macOS und Node 24 LTS unter Linux).",
-          "**Lokales Modell.** Für das kleinste Rezept, das die Dokumentation selbst anbietet, liegt die Untergrenze bei 8 GiB Host-Speicher, mit 64K Kontext. Die Seite sagt, diese Untergrenzen „garantieren weder, dass das Modell hineinpasst, noch, dass es schnell läuft“.",
+          "**Lokales Modell.** Die llama.cpp-Seite nennt 8 GiB Host-Speicher als Untergrenze, um Qwen3.5 4B (Q4_K_M) mit 64K Kontext auszuführen, und sagt, diese Untergrenzen „garantieren weder, dass das Modell hineinpasst, noch, dass es schnell läuft“. Die Seite zu lokalen Modellen sagt, der Speicher hänge vom Modell, vom Kontext, vom Programm, das das Modell ausführt, und von allem anderen auf dem Server ab.",
           "**VPS von Hostinger.** Hostinger installiert OpenClaw auf dem VPS mit Docker, einem Programm, das jede Anwendung isoliert in einem Container ausführt. Der VPS ist ein gemieteter virtueller Server; mit Root-Zugriff haben Sie die volle Kontrolle darüber."
         ],
         "postParagraphs": [
           "Sie nennt keinen Wert für RAM, Prozessor (vCPU) oder Festplatte für OpenClaw ohne lokales Modell und auch keinen Server-Mindestwert für das Szenario mit API-Schlüssel oder Guthaben.",
-          "Ein Rechendetail: 8 GiB entsprechen etwa 8,6 GB. Der KVM 2 wird mit 8 GB beworben, also etwa 7,5 GiB, etwas unter der Untergrenze, und das noch ohne den Speicher, den System und Docker belegen. Die Dokumentation sagt nicht, ob dieser Einheitenunterschied für die Untergrenze zählt."
+          "Die Untergrenze gilt für dieses Modell, in diesem Programm und mit diesem Kontext. Bei einem anderen Modell, mit Ollama oder mit einem anderen Kontext ändert sich die Rechnung, und die Dokumentation nennt für diese Fälle keine Zahl."
         ]
       },
       {
@@ -134471,14 +134481,14 @@ const reviewsChunk0: unknown[] = [
               "Kein offizieller Wert. Der KVM 1 ist der Ausgangspunkt."
             ],
             [
-              "Lokales Modell, das kleinste offizielle Rezept",
+              "Lokales Modell, Qwen3.5 4B (Q4_K_M) in llama.cpp",
               "Untergrenze von 8 GiB Host-Speicher, mit 64K Kontext. Garantiert weder Passform noch Geschwindigkeit.",
-              "Der KVM 1 (4 GB) liegt unter der Untergrenze. Der KVM 2 (8 GB) liegt an der Grenze. Der KVM 4 (16 GB) ist der erste mit Reserve."
+              "Gilt nur für dieses Modell, in diesem Programm und mit diesem Kontext. Nennt keinen Tarif."
             ],
             [
-              "Lokales Modell, größere Rezepte",
-              "Die Seite sagt, sie brauchen mehr Speicher, ohne Zahl.",
-              "Keine offizielle Rechnung. Wählen Sie nach der Größe des Modells, das Sie betreiben wollen."
+              "Lokales Modell, andere Modelle oder Ollama",
+              "Der Speicher hängt vom Modell, vom Kontext, vom Programm und von allem anderen auf dem Server ab, ohne Zahl.",
+              "Keine offizielle Rechnung. Wählen Sie nach dem Speicher, den das Modell braucht, mit Reserve für das System."
             ]
           ]
         },
@@ -134493,8 +134503,8 @@ const reviewsChunk0: unknown[] = [
           "Der passende Tarif folgt dem Ort, an dem das Modell läuft. KVM ist der Name der virtuellen Server von Hostinger, und die Tabelle zeigt alle vier. Lesen Sie jeden Tarif im Licht der Dokumentation; es ist eine Deutung, keine Messung:"
         ],
         "image": {
-          "src": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-pt.webp",
-          "alt": "Übersicht mit drei Zeilen: Modell außerhalb des Servers (API-Schlüssel oder Guthaben) führt zum KVM 1; kleines lokales Modell führt zum KVM 2, an der Grenze, oder zum KVM 4; lokales Modell mit mehr Kontext oder weiteren Programmen führt zum KVM 4 oder KVM 8",
+          "src": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-de.webp",
+          "alt": "Übersicht mit zwei Zeilen: Modell beim Anbieter (API-Schlüssel oder Guthaben) führt zum KVM 1 für den Anfang; lokales Modell führt zum Tarif mit dem Speicher, den das Modell braucht, mit Reserve",
           "caption": "Nach der OpenClaw-Dokumentation; ohne Leistungsmessung."
         },
         "comparisonTable": {
@@ -134532,10 +134542,10 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "bullets": [
-          "**KVM 1 (4 GB).** Ausgangspunkt für das Szenario mit API-Schlüssel oder Guthaben. Für ein lokales Modell liegt er unter der Untergrenze von 8 GiB des kleinsten Rezepts.",
-          "**KVM 2 (8 GB).** Mit API-Schlüssel gibt es reichlich Spielraum. Mit lokalem Modell liegt er genau an der Untergrenze, ohne Reserve für das System.",
-          "**KVM 4 (16 GB).** Der erste Tarif mit Reserve über der Untergrenze von 8 GiB des kleinsten lokalen Rezepts. Die Dokumentation sagt nicht, wie viel er mit einem lokalen Modell leistet.",
-          "**KVM 8 (32 GB).** Sinnvoll nur mit einem größeren lokalen Modell. Die Dokumentation sagt nicht, wie viel Speicher jedes große Rezept braucht."
+          "**KVM 1 (4 GB).** Ausgangspunkt für das Szenario mit API-Schlüssel oder Guthaben. Für ein lokales Modell bleibt wenig Speicher.",
+          "**KVM 2 (8 GB).** Mit API-Schlüssel gibt es reichlich Spielraum, auch für andere Programme auf demselben Server.",
+          "**KVM 4 (16 GB).** Mehr Speicher für ein lokales Modell. Die Dokumentation sagt nicht, wie viel er mit einem lokalen Modell leistet.",
+          "**KVM 8 (32 GB).** Der Tarif mit dem meisten Speicher. Bei einem lokalen Modell gilt dasselbe Kriterium: der Speicher, den das Modell braucht, mit Reserve, den die Dokumentation nicht festlegt."
         ],
         "postParagraphs": [
           "SONAR20: 20 % im ersten Zeitraum eines berechtigten Neukaufs, auch mit bestehendem Konto. Domainregistrierung und Verlängerung sind ausgeschlossen; Tarif im Warenkorb prüfen. Die Schritte stehen unter [So nutzen Sie den Gutschein SONAR20](/de/reviews/hostinger-gutschein-empfehlungscode), die Aktionsdetails unter [Hostinger Black Friday](/de/reviews/hostinger-black-friday-angebote)."
@@ -134559,13 +134569,13 @@ const reviewsChunk0: unknown[] = [
               "Hostinger installiert und pflegt den Assistenten"
             ],
             [
-              "Root-Zugriff und andere Programme auf demselben Server, etwa eine Website oder n8n",
+              "Weitere Programme auf demselben Server installieren, etwa eine Website oder n8n, und die Konfiguration selbst übernehmen",
               "VPS",
               "Sie haben die volle Kontrolle. Server-Updates und Sicherheit liegen bei Ihnen"
             ],
             [
               "KI-Modell auf dem Server selbst, ohne Anbieter-Schlüssel",
-              "VPS mit größerem Tarif oder Heim-Computer mit viel Speicher",
+              "VPS mit dem Speicher, den das Modell braucht, mit Reserve, oder Heim-Computer mit viel Speicher",
               "Der Speicher entscheidet alles. Die Rechnung zum Speicher des lokalen Modells steht in diesem Artikel"
             ],
             [
@@ -134607,11 +134617,11 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "Modell in der Cloud, über den API-Schlüssel oder das KI-Guthaben von Hostinger: KVM 1 mit 4 GB als Ausgangspunkt.",
-          "Lokales Modell: KVM 4 mit 16 GB, der erste Tarif mit Reserve über der Untergrenze von 8 GiB des kleinsten lokalen Rezepts; die Leistung hängt von Modell und Kontext ab. Der KVM 8 mit 32 GB ist nur mit einem größeren lokalen Modell sinnvoll.",
+          "Lokales Modell: der Tarif mit Speicher übrig für das gewählte Modell; Speicher und Leistung hängen vom Modell, vom Kontext und vom Programm ab, das das Modell ausführt.",
           "Wer sich nicht um einen Server kümmern will: der verwaltete Weg, bei dem Hostinger den Assistenten installiert und aktualisiert.",
           "Zum Testen ohne Bezahlung: Oracle Always Free, mit dem Wissen, dass Oracle eine ungenutzte Instanz zurückholen kann."
         ],
-        "emphasis": "Laut Tabelle ist für alle, die das KI-Modell beim Anbieter laufen lassen, der KVM 1 mit 4 GB die richtige Wahl; für ein lokales Modell ist es der KVM 4 mit 16 GB, weil er der erste Tarif mit Reserve über der Untergrenze von 8 GiB des kleinsten lokalen Rezepts ist."
+        "emphasis": "Laut Tabelle ist für alle, die das KI-Modell beim Anbieter laufen lassen, der KVM 1 mit 4 GB die richtige Wahl; bei einem lokalen Modell ergibt sich der Tarif aus dem Speicher, den das Modell braucht und den die Dokumentation nicht festlegt."
       },
       {
         "heading": "Gutschein SONAR20",
@@ -134624,8 +134634,8 @@ const reviewsChunk0: unknown[] = [
         "heading": "Häufige Fragen",
         "bullets": [
           "Wie lautet der Hostinger-Gutschein? Der Hostinger-Gutschein ist SONAR20, mit 20 % Rabatt auf den ersten Zeitraum eines berechtigten Neukaufs: Geben Sie den Code im Feld „Have a coupon code?“ im Warenkorb ein und prüfen Sie vor der Zahlung die Zeile „Coupon applied“. Die Verlängerung wird zum Listenpreis berechnet, ohne Rabatt.",
-          "Was ist der Mindestserver für OpenClaw? Die offizielle Dokumentation nennt keine Mindestwerte für RAM, CPU oder Festplatte; die stabile Version verlangt Node 24.22.1 oder neuer (oder 26.12.1). Mit API-Schlüssel oder Guthaben ist der KVM 1 der Ausgangspunkt. Mit lokalem Modell gilt die Untergrenze von 8 GiB nur für das kleinste Rezept, und der KVM 4 ist dafür der erste mit Reserve.",
-          "Geht es ohne API-Schlüssel? Ja, mit lokalem Modell, aber dann ist der Speicher das Problem: Die Dokumentation nennt 8 GiB als Untergrenze für das kleinste lokale Rezept mit 64K Kontext und warnt, dass das weder garantiert, dass das Modell passt, noch, dass es gut läuft. Mit dem Guthaben von Hostinger brauchen Sie kein Konto bei einem KI-Anbieter, zahlen aber nach Nutzung.",
+          "Was ist der Mindestserver für OpenClaw? Die offizielle Dokumentation nennt keine Mindestwerte für RAM, CPU oder Festplatte; die stabile Version verlangt Node 24.22.1 oder neuer (oder 26.12.1). Mit API-Schlüssel oder Guthaben ist der KVM 1 der Ausgangspunkt. Bei einem lokalen Modell nennt die Dokumentation 8 GiB als Untergrenze nur für Qwen3.5 4B in llama.cpp, mit 64K Kontext, und nennt keinen Tarif.",
+          "Geht es ohne API-Schlüssel? Ja, mit lokalem Modell, aber dann ist der Speicher das Problem: Die Dokumentation nennt 8 GiB als Untergrenze für Qwen3.5 4B in llama.cpp mit 64K Kontext und warnt, dass das weder garantiert, dass das Modell passt, noch, dass es gut läuft. Mit dem Guthaben von Hostinger brauchen Sie kein Konto bei einem KI-Anbieter, zahlen aber nach Nutzung.",
           "Ist Oracle wirklich kostenlos? Das kann es sein, innerhalb der Always-Free-Grenzen und je nach regionaler Verfügbarkeit. Oracle kann eine ungenutzte Instanz anhand der Kriterien zur Auslastung von CPU, Netzwerk und, bei den A1, Speicher zurückholen, die Oracle veröffentlicht. Die Ressourcen und Bedingungen finden Sie oben.",
           "Mac mini oder VPS? Das hängt davon ab, ob der Computer 24 Stunden laufen kann. Wenn ja, spart der Betrieb zu Hause die Servergebühr; wenn nein, wählen Sie VPS oder den verwalteten Weg.",
           "Gilt SONAR20 auch für Personen, die schon Hostinger-Kunden sind? Ja, bei einem Neukauf: Wer bereits ein Konto hat und einen neuen Tarif oder ein neues Produkt abschließt, erhält ebenfalls die 20 %, außer bei der Domainregistrierung. Die Verlängerung eines Tarifs, den Sie schon haben, wird zum Listenpreis berechnet, ohne Rabatt."
@@ -134658,12 +134668,12 @@ const reviewsChunk0: unknown[] = [
     "decision": {
       "takeIf": [
         "das KI-Modell beim Anbieter bleibt, über den API-Schlüssel oder das KI-Guthaben von Hostinger: Der KVM 1 mit 4 GB reicht.",
-        "Sie ein lokales Modell betreiben: Der KVM 4 mit 16 GB ist der erste Tarif mit Reserve über der Untergrenze von 8 GiB des kleinsten lokalen Rezepts."
+        "Sie ein lokales Modell betreiben und den Tarif nach dem Speicher wählen, den das Modell braucht, mit Reserve für das System."
       ],
       "skipIf": [
-        "Sie ein lokales Modell betreiben und an den KVM 1 denken: 4 GB liegen unter der Untergrenze von 8 GiB des kleinsten lokalen Rezepts.",
+        "Sie ein lokales Modell betreiben und einen von der Dokumentation genannten Tarif erwarten: Sie nennt keinen.",
         "Sie sich nicht um einen Server kümmern wollen: Sehen Sie sich den verwalteten Weg an, bei dem Hostinger den Assistenten installiert und aktualisiert.",
-        "Sie kein größeres lokales Modell nutzen, denn der KVM 8 ist nur mit einem solchen sinnvoll."
+        "Sie für ein lokales Modell an den KVM 8 denken, ohne zu wissen, wie viel Speicher das Modell braucht."
       ]
     }
   },
@@ -134699,11 +134709,11 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "OpenClaw ne publie pas de RAM minimale générale. Voyez ce que demande chaque scénario et quel forfait KVM d'Hostinger convient.",
+    "description": "OpenClaw ne publie pas de RAM minimale générale. Voyez ce que dit la documentation pour chaque scénario, modèle d'IA chez le fournisseur ou local, et les forfaits KVM d'Hostinger.",
     "metaDescription": "Meilleur VPS pour OpenClaw sans RAM minimale officielle : le KVM selon le scénario, avec un modèle dans le cloud ou en local.",
     "publishedAt": "21 octobre 2026",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -134715,7 +134725,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Réponse rapide",
         "paragraphs": [
-          "Si le modèle d'IA reste chez le fournisseur (clé d'API ou crédits IA de Hostinger), le KVM 1 (4 Go) est le point de départ. Avec un modèle local, la plus petite recette demande 8 GiB, et le KVM 4 (16 Go) est le premier avec de la marge. SONAR20 donne 20 % sur un nouveau VPS, pas au renouvellement."
+          "Si le modèle d'IA reste chez le fournisseur (clé d'API ou crédits IA de Hostinger), le KVM 1 (4 Go) est le point de départ. Avec un modèle local, la mémoire dépend du modèle et du contexte, et la documentation ne désigne aucun forfait. SONAR20 donne 20 % sur un nouveau VPS, pas au renouvellement."
         ]
       },
       {
@@ -134726,12 +134736,12 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "**Version de Node.** La version stable d'OpenClaw demande Node 24.22.1 ou plus récent sur la ligne 24, ou Node 26.12.1 ou plus récent ; Node 25 n'est pas pris en charge. Node est le programme qui exécute OpenClaw, et l'installation par npm exige cette version. La page recommande Node 26. Si Node n'est pas installé, l'installateur officiel apporte la version (Node 26 sous macOS et Node 24 LTS sous Linux).",
-          "**Modèle local.** Pour la plus petite recette proposée par la documentation elle-même, le plancher est de 8 GiB de mémoire de l'hôte, avec un contexte de 64K. La page précise que ces planchers « ne garantissent pas que le modèle tienne ni qu'il tourne vite ».",
+          "**Modèle local.** La page de llama.cpp donne 8 GiB de mémoire de l'hôte comme plancher pour faire tourner Qwen3.5 4B (Q4_K_M) avec un contexte de 64K et précise que ces planchers « ne garantissent pas que le modèle tienne ni qu'il tourne vite ». Celle des modèles locaux dit que la mémoire dépend du modèle, du contexte, du programme qui fait tourner le modèle et de ce qui tourne d'autre sur le serveur.",
           "**VPS de Hostinger.** Hostinger installe OpenClaw sur le VPS avec Docker, un programme qui fait tourner chaque application isolée dans un conteneur. Le VPS est un serveur virtuel loué ; avec l'accès root, vous en avez le contrôle total."
         ],
         "postParagraphs": [
           "Elle ne donne aucun chiffre de RAM, de processeur (vCPU) ou de disque pour OpenClaw sans modèle local, ni de minimum de serveur pour le scénario clé d'API ou crédits.",
-          "Un détail de calcul : 8 GiB équivalent à environ 8,6 Go. Le KVM 2 est annoncé avec 8 Go, soit environ 7,5 GiB, un peu sous le plancher, et cela sans compter la mémoire qu'occupent le système et Docker. La documentation ne dit pas si cet écart d'unité compte pour le plancher."
+          "Le plancher vaut pour ce modèle, dans ce programme et avec ce contexte. Avec un autre modèle, avec Ollama ou avec un autre contexte, le calcul change, et la documentation ne donne aucun chiffre pour ces cas."
         ]
       },
       {
@@ -134752,14 +134762,14 @@ const reviewsChunk0: unknown[] = [
               "Pas de chiffre officiel. Le KVM 1 est le point de départ."
             ],
             [
-              "Modèle local, la plus petite recette officielle",
+              "Modèle local, Qwen3.5 4B (Q4_K_M) dans llama.cpp",
               "Plancher de 8 GiB de mémoire de l'hôte, avec un contexte de 64K. Ne garantit ni que le modèle tienne ni la vitesse.",
-              "Le KVM 1 (4 Go) est sous le plancher. Le KVM 2 (8 Go) est à la limite. Le KVM 4 (16 Go) est le premier avec de la marge."
+              "Ne vaut que pour ce modèle, dans ce programme et avec ce contexte. Ne désigne aucun forfait."
             ],
             [
-              "Modèle local, recettes plus grandes",
-              "La page dit qu'elles demandent plus de mémoire, sans chiffre.",
-              "Pas de calcul officiel. Choisissez selon la taille du modèle que vous voulez faire tourner."
+              "Modèle local, autres modèles ou Ollama",
+              "La mémoire dépend du modèle, du contexte, du programme et de ce qui tourne d'autre sur le serveur, sans chiffre.",
+              "Pas de calcul officiel. Choisissez selon la mémoire que demande le modèle, avec de la marge pour le système."
             ]
           ]
         },
@@ -134774,8 +134784,8 @@ const reviewsChunk0: unknown[] = [
           "Le bon forfait suit l'endroit où tourne le modèle. KVM est le nom des serveurs virtuels d'Hostinger, et le tableau présente les quatre. Lisez chaque forfait à la lumière de la documentation ; c'est une interprétation, pas une mesure :"
         ],
         "image": {
-          "src": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-pt.webp",
-          "alt": "Tableau de trois lignes : modèle hors du serveur (clé d'API ou crédits) mène au KVM 1 ; petit modèle local mène au KVM 2, à la limite, ou au KVM 4 ; modèle local avec plus de contexte ou d'autres programmes mène au KVM 4 ou au KVM 8",
+          "src": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-fr.webp",
+          "alt": "Tableau de deux lignes : modèle chez le fournisseur (clé d'API ou crédits) mène au KVM 1 pour commencer ; modèle local mène au forfait avec la mémoire que demande le modèle, avec de la marge",
           "caption": "D'après la documentation d'OpenClaw ; sans mesure des performances."
         },
         "comparisonTable": {
@@ -134813,10 +134823,10 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "bullets": [
-          "**KVM 1 (4 Go).** Point de départ pour le scénario clé d'API ou crédits. Pour un modèle local, il est sous le plancher de 8 GiB de la plus petite recette.",
-          "**KVM 2 (8 Go).** Avec une clé d'API, il y a de la marge. Avec un modèle local, il est à la limite du plancher, sans marge pour le système.",
-          "**KVM 4 (16 Go).** C'est le premier forfait avec de la marge au-dessus du plancher de 8 GiB de la plus petite recette locale. La documentation ne dit pas ce qu'il donne avec un modèle local.",
-          "**KVM 8 (32 Go).** N'a de sens qu'avec un modèle local plus grand. La documentation ne dit pas combien de mémoire demande chaque grande recette."
+          "**KVM 1 (4 Go).** Point de départ pour le scénario clé d'API ou crédits. Pour un modèle local, il reste peu de mémoire.",
+          "**KVM 2 (8 Go).** Avec une clé d'API, il y a de la marge, y compris pour d'autres programmes sur le même serveur.",
+          "**KVM 4 (16 Go).** Plus de mémoire pour un modèle local. La documentation ne dit pas ce qu'il donne avec un modèle local.",
+          "**KVM 8 (32 Go).** Le forfait avec le plus de mémoire. Avec un modèle local, le critère est le même : la mémoire que demande le modèle, avec de la marge, que la documentation ne fixe pas."
         ],
         "postParagraphs": [
           "SONAR20 : 20 % sur la première période d'un nouvel achat éligible, même avec un compte existant. L'enregistrement de domaine et le renouvellement sont exclus ; vérifiez le forfait au panier. [Voyez comment utiliser le code promo SONAR20](/fr/reviews/code-promo-hostinger-parrainage) et [voyez la campagne](/fr/reviews/black-friday-hostinger-offres)."
@@ -134840,13 +134850,13 @@ const reviewsChunk0: unknown[] = [
               "Hostinger installe et maintient l'assistant"
             ],
             [
-              "Vous voulez un accès root et faire tourner d'autres programmes sur le même serveur, comme un site ou n8n",
+              "Vous voulez installer d'autres programmes sur le même serveur, comme un site ou n8n, et vous occuper de la configuration",
               "VPS",
               "Vous avez le contrôle total. Les mises à jour et la sécurité du serveur sont à votre charge"
             ],
             [
               "Vous voulez faire tourner le modèle d'IA sur le serveur lui-même, sans clé de fournisseur",
-              "VPS avec un forfait plus grand, ou un ordinateur de maison avec de la mémoire à revendre",
+              "VPS avec la mémoire que demande le modèle, avec de la marge, ou un ordinateur de maison avec de la mémoire à revendre",
               "La mémoire décide de tout. Voyez le calcul de RAM du modèle local dans cet article"
             ],
             [
@@ -134888,11 +134898,11 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "Modèle dans le cloud, via la clé d'API ou les crédits IA de Hostinger : KVM 1, avec 4 Go, comme point de départ.",
-          "Modèle local : KVM 4, avec 16 Go, le premier forfait avec de la marge au-dessus du plancher de 8 GiB de la plus petite recette locale ; le résultat dépend du modèle et du contexte. Le KVM 8, avec 32 Go, n'a de sens qu'avec un modèle local plus grand.",
+          "Modèle local : le forfait avec de la mémoire en marge pour le modèle choisi ; la mémoire et le résultat dépendent du modèle, du contexte et du programme qui fait tourner le modèle.",
           "Si vous ne voulez pas gérer un serveur : l'offre gérée, où Hostinger installe et met à jour l'assistant.",
           "Pour tester sans payer : Oracle Always Free, en sachant qu'Oracle peut récupérer une instance inactive."
         ],
-        "emphasis": "D'après le tableau, pour qui fait tourner le modèle d'IA chez le fournisseur, le bon choix est le KVM 1, avec 4 Go ; pour un modèle local, c'est le KVM 4, avec 16 Go, car c'est le premier forfait avec de la marge au-dessus du plancher de 8 GiB de la plus petite recette locale."
+        "emphasis": "D'après le tableau, pour qui fait tourner le modèle d'IA chez le fournisseur, le bon choix est le KVM 1, avec 4 Go ; avec un modèle local, le forfait découle de la mémoire que demande le modèle, que la documentation ne fixe pas."
       },
       {
         "heading": "Code promo SONAR20",
@@ -134905,8 +134915,8 @@ const reviewsChunk0: unknown[] = [
         "heading": "Questions fréquentes",
         "bullets": [
           "Quel est le code promo Hostinger ? Le code promo Hostinger est SONAR20, avec 20 % de réduction sur la première période d'un nouvel achat éligible : saisissez le code dans le champ « Have a coupon code? » du panier et vérifiez la ligne « Coupon applied » avant de payer. Le renouvellement est facturé au prix catalogue, sans réduction.",
-          "Quel est le serveur minimum pour OpenClaw ? La documentation officielle ne publie ni minimum de RAM, de CPU ni de disque ; la version stable exige Node 24.22.1 ou plus récent (ou 26.12.1). Avec une clé d'API ou des crédits, le KVM 1 est le point de départ. Avec un modèle local, le plancher de 8 GiB ne vaut que pour la plus petite recette, et le KVM 4 est le premier avec de la marge pour elle.",
-          "Peut-on s'en passer, sans clé d'API ? Oui, avec un modèle local, mais alors la mémoire devient le problème : la documentation donne 8 GiB comme plancher de sa plus petite recette locale, avec un contexte de 64K, et prévient que cela ne garantit ni que le modèle tienne, ni qu'il tourne bien. Avec les crédits de Hostinger, vous n'avez pas besoin d'un compte chez un fournisseur d'IA, mais vous payez l'usage.",
+          "Quel est le serveur minimum pour OpenClaw ? La documentation officielle ne publie ni minimum de RAM, de CPU ni de disque ; la version stable exige Node 24.22.1 ou plus récent (ou 26.12.1). Avec une clé d'API ou des crédits, le KVM 1 est le point de départ. Avec un modèle local, la documentation donne 8 GiB comme plancher uniquement pour Qwen3.5 4B dans llama.cpp, avec un contexte de 64K, et ne désigne aucun forfait.",
+          "Peut-on s'en passer, sans clé d'API ? Oui, avec un modèle local, mais alors la mémoire devient le problème : la documentation donne 8 GiB comme plancher pour Qwen3.5 4B dans llama.cpp, avec un contexte de 64K, et prévient que cela ne garantit ni que le modèle tienne, ni qu'il tourne bien. Avec les crédits de Hostinger, vous n'avez pas besoin d'un compte chez un fournisseur d'IA, mais vous payez l'usage.",
           "Oracle est-il vraiment gratuit ? Cela peut l'être, dans les limites Always Free et selon la disponibilité de la région. Oracle peut récupérer une instance inactive selon les critères d'utilisation du CPU, du réseau et, sur les A1, de la mémoire qu'elle publie. Voyez les ressources et les conditions plus haut.",
           "Mac mini ou VPS ? Cela dépend de la possibilité de laisser l'ordinateur allumé 24 heures sur 24. Si c'est possible, tourner chez soi supprime la mensualité du serveur ; sinon, choisissez un VPS ou l'offre gérée.",
           "Le SONAR20 vaut-il pour qui est déjà client de Hostinger ? Oui, sur un nouvel achat : qui a déjà un compte et souscrit un forfait ou un produit nouveau obtient aussi les 20 %, sauf l'enregistrement de domaine. Le renouvellement du forfait que vous avez déjà est facturé au prix catalogue, sans réduction."
@@ -134938,12 +134948,12 @@ const reviewsChunk0: unknown[] = [
     "decision": {
       "takeIf": [
         "le modèle d'IA reste chez le fournisseur, via la clé d'API ou les crédits IA de Hostinger : le KVM 1, avec 4 Go, suffit.",
-        "vous allez faire tourner un modèle local : le KVM 4, avec 16 Go, est le premier forfait avec de la marge au-dessus du plancher de 8 GiB de la plus petite recette locale."
+        "vous allez faire tourner un modèle local et choisissez le forfait selon la mémoire que demande le modèle, avec de la marge pour le système."
       ],
       "skipIf": [
-        "vous allez faire tourner un modèle local et pensez au KVM 1 : 4 Go est sous le plancher de 8 GiB de la plus petite recette locale.",
+        "vous allez faire tourner un modèle local et attendez un forfait indiqué par la documentation : elle n'en désigne aucun.",
         "vous ne voulez pas gérer un serveur : regardez l'offre gérée, où Hostinger installe et met à jour l'assistant.",
-        "vous n'allez pas utiliser un modèle local plus grand, car le KVM 8 n'a de sens qu'avec un tel modèle."
+        "vous pensez au KVM 8 pour un modèle local sans savoir combien de mémoire demande le modèle."
       ]
     }
   },
@@ -134979,11 +134989,11 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "OpenClaw no publica una RAM mínima general. Mira cuánto pide cada escenario y qué plan KVM de Hostinger encaja.",
+    "description": "OpenClaw no publica una RAM mínima general. Mira qué dice la documentación para cada escenario, con el modelo de IA en el proveedor o local, y los planes KVM de Hostinger.",
     "metaDescription": "Mejor VPS para OpenClaw sin RAM mínima oficial: el KVM para cada escenario, con modelo en la nube o local.",
     "publishedAt": "21 de octubre de 2026",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -134995,7 +135005,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Respuesta rápida",
         "paragraphs": [
-          "Con el modelo de IA en el proveedor (clave de API o créditos de IA de Hostinger), el KVM 1 (4 GB) es el punto de partida. Con un modelo local, la receta mínima pide 8 GiB, y el KVM 4 (16 GB) es el primero con margen. SONAR20 da 20 % en un VPS nuevo, no en la renovación."
+          "Con el modelo de IA en el proveedor (clave de API o créditos de IA de Hostinger), el KVM 1 (4 GB) es el punto de partida. Con un modelo local, la memoria depende del modelo y del contexto, y la documentación no señala un plan. SONAR20 da 20 % en un VPS nuevo, no en la renovación."
         ]
       },
       {
@@ -135006,12 +135016,12 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "**Versión de Node.** La versión estable de OpenClaw pide Node 24.22.1 o más reciente en la línea 24, o Node 26.12.1 o más reciente; Node 25 no es compatible. Node es el programa que ejecuta OpenClaw, y la instalación por npm exige esa versión. La página recomienda Node 26. Si Node no está instalado, el instalador oficial trae la versión (Node 26 en macOS y Node 24 LTS en Linux).",
-          "**Modelo local.** Para la receta más pequeña que ofrece la propia documentación, el piso es de 8 GiB de memoria del host, con un contexto de 64K. La página dice que esos pisos \"no garantizan que el modelo quepa ni que funcione con velocidad\".",
+          "**Modelo local.** La página de llama.cpp da 8 GiB de memoria del host como piso para ejecutar Qwen3.5 4B (Q4_K_M) con un contexto de 64K y dice que esos pisos \"no garantizan que el modelo quepa ni que funcione con velocidad\". La de modelos locales dice que la memoria depende del modelo, del contexto, del programa que ejecuta el modelo y de lo que más haya en el servidor.",
           "**VPS de Hostinger.** Hostinger instala OpenClaw en el VPS con Docker, un programa que ejecuta cada aplicación aislada dentro de un contenedor. El VPS es un servidor virtual alquilado; con acceso root, tienes control total sobre él."
         ],
         "postParagraphs": [
           "No da ningún número de RAM, procesador (vCPU) o disco para OpenClaw sin modelo local, ni un mínimo de servidor para el escenario de clave de API o créditos.",
-          "Un detalle de cuentas: 8 GiB equivalen a unos 8,6 GB. El KVM 2 se anuncia con 8 GB, es decir, unos 7,5 GiB, un poco por debajo del piso, y eso sin contar la memoria que ocupan el sistema y Docker. La documentación no dice si esa diferencia de unidad cuenta para el piso."
+          "El piso vale para ese modelo, en ese programa y con ese contexto. Con otro modelo, con Ollama o con otro contexto, la cuenta cambia, y la documentación no da cifra para esos casos."
         ]
       },
       {
@@ -135032,14 +135042,14 @@ const reviewsChunk0: unknown[] = [
               "Sin número oficial. El KVM 1 es el punto de partida."
             ],
             [
-              "Modelo local, la receta oficial más pequeña",
+              "Modelo local, Qwen3.5 4B (Q4_K_M) en llama.cpp",
               "Piso de 8 GiB de memoria del host, con un contexto de 64K. No garantiza que quepa ni la velocidad.",
-              "El KVM 1 (4 GB) queda por debajo del piso. El KVM 2 (8 GB) queda en el límite. El KVM 4 (16 GB) es el primero con margen."
+              "Vale solo para ese modelo, en ese programa y con ese contexto. No señala un plan."
             ],
             [
-              "Modelo local, recetas más grandes",
-              "La página dice que piden más memoria, sin número.",
-              "Sin cuenta oficial. Elige según el tamaño del modelo que quieras ejecutar."
+              "Modelo local, otros modelos u Ollama",
+              "La memoria depende del modelo, del contexto, del programa y de lo que más corra en el servidor, sin cifra.",
+              "Sin cuenta oficial. Elige según la memoria que pide el modelo, con margen para el sistema."
             ]
           ]
         },
@@ -135054,8 +135064,8 @@ const reviewsChunk0: unknown[] = [
           "El plan correcto sigue a dónde corre el modelo. KVM es el nombre de los servidores virtuales de Hostinger, y la tabla trae los cuatro. Lee cada plan frente a la documentación; es una interpretación de ella, no una medición:"
         ],
         "image": {
-          "src": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-pt.webp",
-          "alt": "Cuadro con tres filas: modelo fuera del servidor (clave de API o créditos) lleva al KVM 1; modelo local pequeño lleva al KVM 2, en el límite, o al KVM 4; modelo local con más contexto u otros programas lleva al KVM 4 o al KVM 8",
+          "src": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-es.webp",
+          "alt": "Cuadro con dos filas: modelo en el proveedor (clave de API o créditos) lleva al KVM 1 para empezar; modelo local lleva al plan con la memoria que pide el modelo, con margen",
           "caption": "Según la documentación de OpenClaw; sin medición del rendimiento."
         },
         "comparisonTable": {
@@ -135093,10 +135103,10 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "bullets": [
-          "**KVM 1 (4 GB).** Punto de partida para el escenario de clave de API o créditos. Para un modelo local, queda por debajo del piso de 8 GiB de la receta más pequeña.",
-          "**KVM 2 (8 GB).** Con clave de API, sobra margen. Con un modelo local, queda en el límite del piso, sin margen para el sistema.",
-          "**KVM 4 (16 GB).** Es el primer plan con margen por encima del piso de 8 GiB de la receta local más pequeña. La documentación no dice cuánto rinde con un modelo local.",
-          "**KVM 8 (32 GB).** Tiene sentido solo con un modelo local más grande. La documentación no dice cuánta memoria pide cada receta grande."
+          "**KVM 1 (4 GB).** Punto de partida para el escenario de clave de API o créditos. Para un modelo local, queda poca memoria.",
+          "**KVM 2 (8 GB).** Con clave de API, sobra margen, también para otros programas en el mismo servidor.",
+          "**KVM 4 (16 GB).** Más memoria para un modelo local. La documentación no dice cuánto rinde con un modelo local.",
+          "**KVM 8 (32 GB).** El plan con más memoria. Con un modelo local, el criterio es el mismo: la memoria que pide el modelo, con margen, que la documentación no fija."
         ],
         "postParagraphs": [
           "SONAR20: 20% en el primer período de una compra nueva elegible, incluso con cuenta existente. Registro de dominio y renovación quedan fuera; revisa el plan en el carrito. [Mira cómo usar el cupón SONAR20](/es/reviews/cupon-hostinger-codigo-de-referido) y [mira la campaña](/es/reviews/black-friday-hostinger-ofertas)."
@@ -135120,13 +135130,13 @@ const reviewsChunk0: unknown[] = [
               "Hostinger instala y mantiene el asistente"
             ],
             [
-              "Quieres acceso root y ejecutar otros programas en el mismo servidor, como un sitio web o n8n",
+              "Quieres instalar otros programas en el mismo servidor, como un sitio web o n8n, y encargarte de la configuración",
               "VPS",
               "Tienes control total. Las actualizaciones y la seguridad del servidor quedan de tu parte"
             ],
             [
               "Quieres ejecutar el modelo de IA en el propio servidor, sin clave de un proveedor",
-              "VPS con un plan más grande, o una computadora de casa con memoria de sobra",
+              "VPS con la memoria que pide el modelo, con margen, o una computadora de casa con memoria de sobra",
               "La memoria lo decide todo. Mira el cálculo de RAM del modelo local en este artículo"
             ],
             [
@@ -135168,11 +135178,11 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "Modelo en la nube, por la clave de API o los créditos de IA de Hostinger: KVM 1, con 4 GB, como punto de partida.",
-          "Modelo local: KVM 4, con 16 GB, el primer plan con margen por encima del piso de 8 GiB de la receta local más pequeña; el resultado depende del modelo y del contexto. El KVM 8, con 32 GB, tiene sentido solo con un modelo local más grande.",
+          "Modelo local: el plan con memoria de sobra para el modelo elegido; la memoria y el resultado dependen del modelo, del contexto y del programa que ejecuta el modelo.",
           "Si no quieres ocuparte de un servidor: la opción gestionada, en la que Hostinger instala y actualiza el asistente.",
           "Para probar sin pagar: Oracle Always Free, sabiendo que Oracle puede recuperar una instancia inactiva."
         ],
-        "emphasis": "Por la tabla, para quien corre el modelo de IA en el proveedor, la elección es el KVM 1, con 4 GB; para un modelo local, es el KVM 4, con 16 GB, porque es el primer plan con margen por encima del piso de 8 GiB de la receta local más pequeña."
+        "emphasis": "Por la tabla, para quien corre el modelo de IA en el proveedor, la elección es el KVM 1, con 4 GB; con un modelo local, el plan sale de la memoria que pide el modelo, que la documentación no fija."
       },
       {
         "heading": "Cupón SONAR20",
@@ -135185,8 +135195,8 @@ const reviewsChunk0: unknown[] = [
         "heading": "Preguntas frecuentes",
         "bullets": [
           "¿Cuál es el cupón de Hostinger? El cupón de Hostinger es SONAR20, con 20 % de descuento en el primer período de una compra nueva elegible: escribe el código en el campo «Have a coupon code?» del carrito y revisa la línea «Coupon applied» antes de pagar. La renovación se cobra al precio de lista, sin descuento.",
-          "¿Cuál es el servidor mínimo para OpenClaw? La documentación oficial no publica mínimos de RAM, CPU ni disco; en la versión estable exige Node 24.22.1 o más reciente (o 26.12.1). Con clave de API o créditos, el KVM 1 es el punto de partida. Con modelo local, el piso de 8 GiB vale solo para la receta más pequeña, y el KVM 4 es el primero con margen para ella.",
-          "¿Se puede usar sin clave de API? Sí, con un modelo local, pero entonces la memoria es el problema: la documentación da 8 GiB como piso de su receta local más pequeña, con un contexto de 64K, y advierte de que eso no garantiza que el modelo quepa ni que funcione bien. Con los créditos de Hostinger no necesitas una cuenta en un proveedor de IA, pero pagas por el uso.",
+          "¿Cuál es el servidor mínimo para OpenClaw? La documentación oficial no publica mínimos de RAM, CPU ni disco; en la versión estable exige Node 24.22.1 o más reciente (o 26.12.1). Con clave de API o créditos, el KVM 1 es el punto de partida. Con modelo local, la documentación da 8 GiB como piso solo para Qwen3.5 4B en llama.cpp, con contexto de 64K, y no señala un plan.",
+          "¿Se puede usar sin clave de API? Sí, con un modelo local, pero entonces la memoria es el problema: la documentación da 8 GiB como piso para Qwen3.5 4B en llama.cpp, con un contexto de 64K, y advierte de que eso no garantiza que el modelo quepa ni que funcione bien. Con los créditos de Hostinger no necesitas una cuenta en un proveedor de IA, pero pagas por el uso.",
           "¿Oracle es gratis de verdad? Puede serlo, dentro de los límites de Always Free y de la disponibilidad de la región. Oracle puede recuperar una instancia inactiva según los criterios de uso de CPU, red y, en las A1, memoria que publica. Consulta los recursos y las condiciones de arriba.",
           "¿Mac mini o VPS? Depende de si la computadora puede quedar encendida las 24 horas. Si puede, correrlo en casa elimina la mensualidad del servidor; si no puede, elige VPS o gestionado.",
           "¿El SONAR20 vale para quien ya es cliente de Hostinger? Sí, en compra nueva: quien ya tiene cuenta y contrata un plan o producto nuevo también obtiene el 20 %, salvo el registro de dominio. La renovación de un plan que ya tienes se cobra al precio de lista, sin descuento."
@@ -135218,12 +135228,12 @@ const reviewsChunk0: unknown[] = [
     "decision": {
       "takeIf": [
         "el modelo de IA queda en el proveedor, por la clave de API o los créditos de IA de Hostinger: el KVM 1, con 4 GB, basta.",
-        "vas a correr un modelo local: el KVM 4, con 16 GB, es el primer plan con margen por encima del piso de 8 GiB de la receta local más pequeña."
+        "vas a correr un modelo local y eliges el plan por la memoria que pide el modelo, con margen para el sistema."
       ],
       "skipIf": [
-        "vas a correr un modelo local y piensas en el KVM 1: 4 GB queda por debajo del piso de 8 GiB de la receta local más pequeña.",
+        "vas a correr un modelo local y esperas un plan señalado por la documentación: no señala ninguno.",
         "no quieres ocuparte de un servidor: mira la opción gestionada, en la que Hostinger instala y actualiza el asistente.",
-        "no vas a usar un modelo local más grande, porque el KVM 8 solo tiene sentido con uno."
+        "estás pensando en el KVM 8 para un modelo local sin saber cuánta memoria pide el modelo."
       ]
     }
   },
@@ -135259,11 +135269,11 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "O OpenClaw não publica RAM mínima geral. Veja quanto cada cenário pede e qual plano KVM da Hostinger cabe, com preços de 21/10/2026.",
+    "description": "O OpenClaw não publica RAM mínima geral. Veja o que a documentação diz para cada cenário, com o modelo de IA no provedor ou local, e os planos KVM da Hostinger com o preço.",
     "metaDescription": "O cupom SONAR20 dá 20% OFF nos VPS da Hostinger. Melhor VPS para OpenClaw sem RAM mínima oficial: KVM por cenário, modelo na nuvem ou local.",
     "publishedAt": "21 de outubro de 2026",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/hostinger/melhor-vps-para-openclaw-capa-pt-v2.webp",
@@ -135274,7 +135284,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Com o modelo de IA no provedor, pela chave de API ou pelos créditos da [Hostinger](/cupons/hostinger), o KVM 1, com 4 GB, é o ponto de partida. Com modelo local, a menor receita pede 8 GiB, e o KVM 4, com 16 GB, é o primeiro com folga. O SONAR20 dá 20% no VPS em compra nova, não na renovação."
+          "Com o modelo de IA no provedor, pela chave de API ou pelos créditos da [Hostinger](/cupons/hostinger), o KVM 1, com 4 GB, é o ponto de partida. Com modelo local, a memória depende do modelo e do contexto, e a documentação não aponta um plano. O SONAR20 dá 20% no VPS em compra nova, não na renovação."
         ]
       },
       {
@@ -135285,12 +135295,12 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "**Versão do Node.** A versão estável do OpenClaw pede Node 24.22.1 ou mais novo na linha 24, ou Node 26.12.1 ou mais novo; o Node 25 não é suportado. O Node é o programa que executa o OpenClaw, e a instalação por npm exige essa versão. A página recomenda o Node 26. Se o Node não estiver instalado, o instalador oficial traz a versão (Node 26 no macOS e Node 24 LTS no Linux).",
-          "**Modelo local.** Para a receita menor oferecida pela própria documentação, o piso é de 8 GiB de memória do host, com contexto de 64K. A página diz que esses pisos \"não garantem que o modelo caiba nem que rode com velocidade\".",
+          "**Modelo local.** A página do llama.cpp dá 8 GiB de memória do host como piso para rodar o Qwen3.5 4B (Q4_K_M) com contexto de 64K e diz que esses pisos \"não garantem que o modelo caiba nem que rode com velocidade\". A de modelos locais diz que a memória depende do modelo, do contexto, do programa que roda o modelo e do que mais está no servidor.",
           "**VPS da Hostinger.** A Hostinger instala o OpenClaw no VPS com Docker, um programa que roda cada aplicativo isolado dentro de um contêiner. O VPS é um servidor virtual alugado; com acesso root, você tem controle total dele."
         ],
         "postParagraphs": [
           "Ela não diz nenhum número de RAM, processador (vCPU) ou disco para o OpenClaw sem modelo local, nem um mínimo de servidor para o cenário de chave de API ou créditos.",
-          "Um detalhe de conta: 8 GiB equivalem a cerca de 8,6 GB. O KVM 2 é anunciado com 8 GB, ou seja, cerca de 7,5 GiB, um pouco abaixo do piso, e isso sem contar a memória que o sistema e o Docker ocupam. A documentação não diz se essa diferença de unidade conta para o piso."
+          "O piso de 8 GiB vale para aquele modelo, naquele programa e com aquele contexto. Com outro modelo, com o Ollama ou com outro contexto, a conta muda, e a documentação não dá número para esses casos."
         ]
       },
       {
@@ -135311,14 +135321,14 @@ const reviewsChunk0: unknown[] = [
               "Sem número oficial. O KVM 1 é o ponto de partida."
             ],
             [
-              "Modelo local, a menor receita oficial",
+              "Modelo local, Qwen3.5 4B (Q4_K_M) no llama.cpp",
               "Piso de 8 GiB de memória do host, com contexto de 64K. Não garante encaixe nem velocidade.",
-              "KVM 1 (4 GB) fica abaixo do piso. KVM 2 (8 GB) fica no limite. KVM 4 (16 GB) é o primeiro com folga."
+              "Vale só para esse modelo, nesse programa e com esse contexto. Não aponta um plano."
             ],
             [
-              "Modelo local, receitas maiores",
-              "A página diz que pedem mais memória, sem número.",
-              "Sem conta oficial. Escolha pelo tamanho do modelo que você quer rodar."
+              "Modelo local, outros modelos ou o Ollama",
+              "A memória depende do modelo, do contexto, do programa e do que mais roda no servidor, sem número.",
+              "Sem conta oficial. Escolha pela memória que o modelo pede, com folga para o sistema."
             ]
           ]
         },
@@ -135330,11 +135340,11 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Qual plano KVM escolher",
         "paragraphs": [
-          "O plano certo segue onde o modelo roda. KVM é o nome dos servidores virtuais da Hostinger, e a tabela traz os quatro, com preços de 24 meses de 21/10/2026 e o SONAR20 já aplicado. Leia cada plano diante da documentação; é uma interpretação dela, não uma medição:"
+          "O plano certo segue onde o modelo roda. KVM é o nome dos servidores virtuais da Hostinger, e a tabela traz os quatro, com preços de 24 meses de 29/11/2026, na Black Friday, e o SONAR20 já aplicado. Leia cada plano diante da documentação; é uma interpretação dela, não uma medição:"
         ],
         "image": {
-          "src": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-pt.webp",
-          "alt": "Quadro com três linhas: modelo fora do servidor (chave de API ou créditos) leva ao KVM 1; modelo local pequeno leva ao KVM 2, no limite, ou ao KVM 4; modelo local com mais contexto ou outros programas leva ao KVM 4 ou ao KVM 8",
+          "src": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-pt.webp",
+          "alt": "Quadro com duas linhas: modelo no provedor (chave de API ou créditos) leva ao KVM 1 para começar; modelo local leva ao plano com a memória que o modelo pede, com folga",
           "caption": "Pela documentação do OpenClaw; sem medição de desempenho."
         },
         "comparisonTable": {
@@ -135387,10 +135397,10 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "bullets": [
-          "**KVM 1 (4 GB).** Ponto de partida para o cenário de chave de API ou créditos. Para modelo local, fica abaixo do piso de 8 GiB da menor receita.",
-          "**KVM 2 (8 GB).** Para chave de API, sobra folga. Para modelo local, fica no limite do piso, sem margem para o sistema.",
-          "**KVM 4 (16 GB).** É o primeiro plano com folga acima do piso de 8 GiB da menor receita local. A documentação não diz quanto ele rende com um modelo local.",
-          "**KVM 8 (32 GB).** Faz sentido só com um modelo local maior. A documentação não diz quanta memória cada receita grande pede."
+          "**KVM 1 (4 GB).** Ponto de partida para o cenário de chave de API ou créditos. Para modelo local, sobra pouca memória.",
+          "**KVM 2 (8 GB).** Para chave de API, sobra folga, inclusive para outros programas no mesmo servidor.",
+          "**KVM 4 (16 GB).** Mais memória para um modelo local. A documentação não diz quanto ele rende com um modelo local.",
+          "**KVM 8 (32 GB).** O plano com mais memória. Com modelo local, o critério é o mesmo: a memória que o modelo pede, com folga, que a documentação não fixa."
         ],
         "postParagraphs": [
           "SONAR20: 20% no primeiro período de compra nova elegível, inclusive com conta existente. Registro de domínio e renovação ficam fora; confira o plano no carrinho. [Veja como usar o cupom SONAR20](/reviews/cupom-hostinger-indicacao) e [veja a campanha](/reviews/black-friday-hostinger)."
@@ -135411,16 +135421,16 @@ const reviewsChunk0: unknown[] = [
             [
               "Quer o assistente no ar sem mexer em servidor, com chave de API ou créditos da Hostinger",
               "Gerenciado",
-              "A Hostinger instala e mantém o assistente. R$ 19,99/mês com o SONAR20, em plano de 24 meses"
+              "A Hostinger instala e mantém o assistente. R$ 26,99/mês em plano de 24 meses, na Black Friday; o SONAR20 foi recusado no nosso teste"
             ],
             [
-              "Quer acesso root e rodar outros programas no mesmo servidor, como um site ou o n8n",
+              "Quer instalar outros programas no mesmo servidor, como um site ou o n8n, e cuidar da configuração",
               "VPS",
               "Você tem controle total. Atualizações e segurança do servidor ficam com você"
             ],
             [
               "Quer rodar o modelo de IA no próprio servidor, sem chave de provedor",
-              "VPS com plano maior, ou computador de casa com memória de sobra",
+              "VPS com a memória que o modelo pede, com folga, ou computador de casa com memória de sobra",
               "A memória define tudo. Veja a conta de RAM do modelo local neste artigo"
             ],
             [
@@ -135462,16 +135472,16 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "Modelo na nuvem, pela chave de API ou pelos créditos da Hostinger: KVM 1, com 4 GB, como ponto de partida.",
-          "Modelo local: KVM 4, com 16 GB, o primeiro plano com folga acima do piso de 8 GiB da menor receita local; o desempenho depende do modelo e do contexto. O KVM 8, com 32 GB, só faz sentido com um modelo local maior.",
+          "Modelo local: o plano com memória de sobra para o modelo escolhido; a memória e o desempenho dependem do modelo, do contexto e do programa que roda o modelo.",
           "Sem querer cuidar de servidor: o gerenciado, em que a Hostinger instala e atualiza o assistente.",
           "Para testar sem pagar: a Oracle Always Free, sabendo que a Oracle pode recuperar uma instância ociosa."
         ],
-        "emphasis": "Pelos números da tabela, para quem roda o modelo de IA no provedor, a escolha é o KVM 1, com 4 GB; para quem roda modelo local, é o KVM 4, com 16 GB, porque é o primeiro plano com folga acima do piso de 8 GiB da menor receita local."
+        "emphasis": "Pelos números da tabela, para quem roda o modelo de IA no provedor, a escolha é o KVM 1, com 4 GB; com modelo local, o plano sai da memória que o modelo pede, que a documentação não fixa."
       },
       {
         "heading": "Cupom SONAR20 e preço",
         "paragraphs": [
-          "Preços de 21/10/2026, em plano de 24 meses, já com os 20% do SONAR20: gerenciado R$ 19,99/mês; VPS KVM 1 R$ 23,99/mês; VPS KVM 2 R$ 34,39/mês. Na renovação, o gerenciado e o KVM 1 vão a R$ 59,99/mês, e o KVM 2 a R$ 77,99/mês, sem o desconto do SONAR20."
+          "Em plano de 24 meses, na Black Friday: VPS KVM 1 R$ 23,99/mês e VPS KVM 2 R$ 34,39/mês, já com os 20% do SONAR20; o gerenciado sai por R$ 26,99/mês, porque o SONAR20 foi recusado no nosso teste no carrinho dele. Na renovação, o gerenciado vai a R$ 49,99/mês, o KVM 1 a R$ 59,99/mês e o KVM 2 a R$ 77,99/mês, sem o desconto."
         ],
         "postParagraphs": [
           "**SONAR20**: **20% no primeiro período** de compra nova elegível, inclusive com conta existente. Registro de domínio e renovação ficam fora; Nos ciclos de 12, 24 e 48 meses, os 20% entram; no ciclo de 1 mês, a aceitação depende do plano, então confira a linha \"Cupom aplicado\" no carrinho antes de pagar. Veja o passo a passo em [como usar o cupom SONAR20](/reviews/cupom-hostinger-indicacao) e as condições em [a página da Hostinger no site](/cupons/hostinger)."
@@ -135481,8 +135491,8 @@ const reviewsChunk0: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da Hostinger? O cupom da Hostinger é o SONAR20, com 20% OFF no primeiro período de uma compra nova elegível: digite o código no campo \"Tem um cupom de desconto?\" do carrinho e confira a linha \"Cupom aplicado\" antes de pagar. A renovação sai pelo preço de tabela, sem desconto.",
-          "Qual é o mínimo de servidor para o OpenClaw? A documentação oficial não publica RAM, CPU nem disco mínimos; na versão estável, ela exige Node 24.22.1 ou mais recente (ou 26.12.1). Com chave de API ou créditos, o KVM 1 é o ponto de partida. Com modelo local, o piso de 8 GiB vale só para a menor receita, e o KVM 4 é o primeiro com folga para ela.",
-          "Dá para rodar sem chave de API? Dá, com modelo local, mas aí a memória vira o problema: a documentação dá 8 GiB como piso da menor receita local, com contexto de 64K, e avisa que isso não garante que o modelo caiba nem que rode bem. Com os créditos da Hostinger, você não precisa de conta num provedor de IA, mas paga pelo uso.",
+          "Qual é o mínimo de servidor para o OpenClaw? A documentação oficial não publica RAM, CPU nem disco mínimos; na versão estável, ela exige Node 24.22.1 ou mais recente (ou 26.12.1). Com chave de API ou créditos, o KVM 1 é o ponto de partida. Com modelo local, a documentação dá 8 GiB como piso só para o Qwen3.5 4B no llama.cpp, com contexto de 64K, e não aponta um plano.",
+          "Dá para rodar sem chave de API? Dá, com modelo local, mas aí a memória vira o problema: a documentação dá 8 GiB como piso para o Qwen3.5 4B no llama.cpp, com contexto de 64K, e avisa que isso não garante que o modelo caiba nem que rode bem. Com os créditos da Hostinger, você não precisa de conta num provedor de IA, mas paga pelo uso.",
           "Oracle é de graça mesmo? Pode ser, dentro dos limites do Always Free e da disponibilidade da região. A Oracle pode recuperar uma instância ociosa pelos critérios de uso de CPU, rede e, nas A1, memória que ela publica. Veja os recursos e as condições acima.",
           "Mac mini ou VPS? Depende de o computador poder ficar ligado 24 horas. Se pode, rodar em casa tira a mensalidade do servidor; se não pode, escolha VPS ou gerenciado.",
           "O SONAR20 vale para quem já é cliente da Hostinger? Sim, em compra nova: quem já tem conta e contrata um plano ou produto novo também ganha os 20%, salvo registro de domínio. A renovação de um plano que você já tem sai pelo preço de tabela, sem desconto."
@@ -135492,12 +135502,12 @@ const reviewsChunk0: unknown[] = [
     "decision": {
       "takeIf": [
         "o modelo de IA fica no provedor, pela chave de API ou pelos créditos da Hostinger: o KVM 1, com 4 GB, basta.",
-        "vai rodar modelo local: o KVM 4, com 16 GB, é o primeiro plano com folga acima do piso de 8 GiB da menor receita local."
+        "vai rodar modelo local e escolhe o plano pela memória que o modelo pede, com folga para o sistema."
       ],
       "skipIf": [
-        "vai rodar modelo local e pensa no KVM 1: 4 GB fica abaixo do piso de 8 GiB da menor receita local.",
+        "vai rodar modelo local e espera um plano indicado pela documentação: ela não aponta nenhum.",
         "não quer cuidar de servidor: veja o gerenciado, em que a Hostinger instala e atualiza o assistente.",
-        "não vai usar um modelo local maior, porque o KVM 8 só faz sentido com ele."
+        "pensa no KVM 8 para um modelo local sem saber quanta memória o modelo pede."
       ]
     },
     "pros": [],
@@ -135555,11 +135565,11 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "OpenClaw non pubblica una RAM minima generale. Guarda cosa chiede ogni scenario e quale piano KVM di Hostinger ci sta.",
+    "description": "OpenClaw non pubblica una RAM minima generale. Guarda cosa dice la documentazione per ogni scenario, con il modello IA presso il fornitore o in locale, e i piani KVM di Hostinger.",
     "metaDescription": "Miglior VPS per OpenClaw senza RAM minima ufficiale: il KVM per ogni scenario, con modello nel cloud o in locale.",
     "publishedAt": "21 ottobre 2026",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/hostinger/melhor-vps-para-openclaw-capa-it-v2.webp",
@@ -135570,7 +135580,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Risposta rapida",
         "paragraphs": [
-          "Con il modello IA presso il fornitore (chiave API o crediti IA di Hostinger), il KVM 1 (4 GB) è il punto di partenza. Con un modello locale la ricetta più piccola chiede 8 GiB, e il KVM 4 (16 GB) è il primo con margine. Il codice SONAR20 dà il 20% su un VPS nuovo, non sul rinnovo."
+          "Con il modello IA presso il fornitore (chiave API o crediti IA di Hostinger), il KVM 1 (4 GB) è il punto di partenza. Con un modello locale la memoria dipende dal modello e dal contesto, e la documentazione non indica un piano. Il codice SONAR20 dà il 20% su un VPS nuovo, non sul rinnovo."
         ]
       },
       {
@@ -135581,12 +135591,12 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "**Versione di Node.** La versione stabile di OpenClaw richiede Node 24.22.1 o più recente sulla linea 24, oppure Node 26.12.1 o più recente; Node 25 non è supportato. Node è il programma che esegue OpenClaw, e l'installazione con npm richiede quella versione. La pagina consiglia Node 26. Se Node non è installato, l'installer ufficiale porta la versione (Node 26 su macOS e Node 24 LTS su Linux).",
-          "**Modello locale.** Per la ricetta più piccola offerta dalla documentazione stessa, il minimo è 8 GiB di memoria dell'host, con contesto da 64K. La pagina dice che questi minimi \"non garantiscono che il modello ci stia né che giri veloce\".",
+          "**Modello locale.** La pagina di llama.cpp indica 8 GiB di memoria dell'host come minimo per far girare Qwen3.5 4B (Q4_K_M) con contesto da 64K e dice che questi minimi \"non garantiscono che il modello ci stia né che giri veloce\". Quella dei modelli locali dice che la memoria dipende dal modello, dal contesto, dal programma che fa girare il modello e da cos'altro c'è sul server.",
           "**VPS di Hostinger.** Hostinger installa OpenClaw sul VPS con Docker, un programma che esegue ogni applicazione isolata in un container. Il VPS è un server virtuale in affitto; con l'accesso root, ne hai il controllo totale."
         ],
         "postParagraphs": [
           "Non indica alcun valore di RAM, processore (vCPU) o disco per OpenClaw senza modello locale, né un minimo di server per lo scenario con chiave API o crediti.",
-          "Un dettaglio di conto: 8 GiB equivalgono a circa 8,6 GB. Il KVM 2 è pubblicizzato con 8 GB, cioè circa 7,5 GiB, un po' sotto il minimo, e questo senza contare la memoria occupata da sistema e Docker. La documentazione non dice se questa differenza di unità conti per il minimo."
+          "Il minimo vale per quel modello, in quel programma e con quel contesto. Con un altro modello, con Ollama o con un altro contesto il conto cambia, e la documentazione non dà un valore per quei casi."
         ]
       },
       {
@@ -135607,14 +135617,14 @@ const reviewsChunk0: unknown[] = [
               "Nessun valore ufficiale. Il KVM 1 è il punto di partenza."
             ],
             [
-              "Modello locale, la ricetta ufficiale più piccola",
+              "Modello locale, Qwen3.5 4B (Q4_K_M) in llama.cpp",
               "Minimo di 8 GiB di memoria dell'host, con contesto da 64K. Non garantisce che ci stia né la velocità.",
-              "Il KVM 1 (4 GB) è sotto il minimo. Il KVM 2 (8 GB) è al limite. Il KVM 4 (16 GB) è il primo con margine."
+              "Vale solo per quel modello, in quel programma e con quel contesto. Non indica un piano."
             ],
             [
-              "Modello locale, ricette più grandi",
-              "La pagina dice che chiedono più memoria, senza un valore.",
-              "Nessun conto ufficiale. Scegli in base alla dimensione del modello che vuoi far girare."
+              "Modello locale, altri modelli od Ollama",
+              "La memoria dipende dal modello, dal contesto, dal programma e da cos'altro gira sul server, senza un valore.",
+              "Nessun conto ufficiale. Scegli in base alla memoria che chiede il modello, con margine per il sistema."
             ]
           ]
         },
@@ -135629,8 +135639,8 @@ const reviewsChunk0: unknown[] = [
           "Il piano giusto segue dove gira il modello. KVM è il nome dei server virtuali di Hostinger, e la tabella ne riporta quattro. Leggi ogni piano alla luce della documentazione; è un'interpretazione, non una misurazione:"
         ],
         "image": {
-          "src": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-pt.webp",
-          "alt": "Schema con tre righe: modello fuori dal server (chiave API o crediti) porta al KVM 1; piccolo modello locale porta al KVM 2, al limite, o al KVM 4; modello locale con più contesto o altri programmi porta al KVM 4 o al KVM 8",
+          "src": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-it.webp",
+          "alt": "Schema con due righe: modello presso il fornitore (chiave API o crediti) porta al KVM 1 per cominciare; modello locale porta al piano con la memoria che chiede il modello, con margine",
           "caption": "Secondo la documentazione di OpenClaw; senza misurazione delle prestazioni."
         },
         "comparisonTable": {
@@ -135668,10 +135678,10 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "bullets": [
-          "**KVM 1 (4 GB).** Punto di partenza per lo scenario con chiave API o crediti. Per un modello locale, è sotto il minimo di 8 GiB della ricetta più piccola.",
-          "**KVM 2 (8 GB).** Con chiave API, c'è ampio margine. Con un modello locale, è al limite del minimo, senza margine per il sistema.",
-          "**KVM 4 (16 GB).** È il primo piano con margine sopra il minimo di 8 GiB della ricetta locale più piccola. La documentazione non dice quanto renda con un modello locale.",
-          "**KVM 8 (32 GB).** Ha senso solo con un modello locale più grande. La documentazione non dice quanta memoria richieda ogni ricetta grande."
+          "**KVM 1 (4 GB).** Punto di partenza per lo scenario con chiave API o crediti. Per un modello locale resta poca memoria.",
+          "**KVM 2 (8 GB).** Con chiave API, c'è ampio margine, anche per altri programmi sullo stesso server.",
+          "**KVM 4 (16 GB).** Più memoria per un modello locale. La documentazione non dice quanto renda con un modello locale.",
+          "**KVM 8 (32 GB).** Il piano con più memoria. Con un modello locale il criterio è lo stesso: la memoria che chiede il modello, con margine, che la documentazione non fissa."
         ],
         "postParagraphs": [
           "SONAR20: 20% sul primo periodo di un nuovo acquisto idoneo, anche con account esistente. Registrazione di dominio e rinnovo sono esclusi; controlla il piano nel carrello. [Vedi come usare il coupon SONAR20](/it/reviews/coupon-hostinger-codice-invito) e [vedi la campagna](/it/reviews/black-friday-hostinger-offerte)."
@@ -135695,13 +135705,13 @@ const reviewsChunk0: unknown[] = [
               "Hostinger installa e mantiene l'assistente"
             ],
             [
-              "Vuoi accesso root e altri programmi sullo stesso server, come un sito o n8n",
+              "Vuoi installare altri programmi sullo stesso server, come un sito o n8n, e curare la configurazione",
               "VPS",
               "Hai il controllo totale. Aggiornamenti e sicurezza del server restano a te"
             ],
             [
               "Vuoi far girare il modello IA sul server, senza una chiave di fornitore",
-              "VPS con piano più grande, o computer di casa con memoria abbondante",
+              "VPS con la memoria che chiede il modello, con margine, o computer di casa con memoria abbondante",
               "La memoria decide tutto. Vedi il conto della RAM del modello locale in questo articolo"
             ],
             [
@@ -135743,11 +135753,11 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "Modello nel cloud, tramite la chiave API o i crediti IA di Hostinger: KVM 1, con 4 GB, come punto di partenza.",
-          "Modello locale: KVM 4, con 16 GB, il primo piano con margine sopra il minimo di 8 GiB della ricetta locale più piccola; il risultato dipende dal modello e dal contesto. Il KVM 8, con 32 GB, ha senso solo con un modello locale più grande.",
+          "Modello locale: il piano con memoria in più per il modello scelto; memoria e resa dipendono dal modello, dal contesto e dal programma che fa girare il modello.",
           "Se non vuoi occuparti di un server: il gestito, in cui Hostinger installa e aggiorna l'assistente.",
           "Per provare senza pagare: Oracle Always Free, sapendo che Oracle può recuperare un'istanza inattiva."
         ],
-        "emphasis": "Dalla tabella, per chi fa girare il modello IA presso il fornitore, la scelta è il KVM 1, con 4 GB; per un modello locale è il KVM 4, con 16 GB, perché è il primo piano con margine sopra il minimo di 8 GiB della ricetta locale più piccola."
+        "emphasis": "Dalla tabella, per chi fa girare il modello IA presso il fornitore, la scelta è il KVM 1, con 4 GB; con un modello locale, il piano dipende dalla memoria che chiede il modello, che la documentazione non fissa."
       },
       {
         "heading": "Coupon SONAR20",
@@ -135760,8 +135770,8 @@ const reviewsChunk0: unknown[] = [
         "heading": "Domande frequenti",
         "bullets": [
           "Qual è il coupon di Hostinger? Il coupon di Hostinger è SONAR20, con il 20% di sconto sul primo periodo di un nuovo acquisto idoneo: inserisci il codice nel campo «Have a coupon code?» del carrello e controlla la riga «Coupon applied» prima di pagare. Il rinnovo si paga al prezzo di listino, senza sconto.",
-          "Qual è il server minimo per OpenClaw? La documentazione ufficiale non pubblica minimi di RAM, CPU o disco; nella versione stabile richiede Node 24.22.1 o più recente (oppure 26.12.1). Con chiave API o crediti, il KVM 1 è il punto di partenza. Con modello locale, il minimo di 8 GiB vale solo per la ricetta più piccola, e il KVM 4 è il primo con margine per quella.",
-          "Si può usare senza chiave API? Sì, con un modello locale, ma allora la memoria diventa il problema: la documentazione indica 8 GiB come minimo per la ricetta locale più piccola, con contesto da 64K, e avverte che non garantisce né che il modello ci stia, né che giri bene. Con i crediti di Hostinger non ti serve un account presso un fornitore di IA, ma paghi in base all'uso.",
+          "Qual è il server minimo per OpenClaw? La documentazione ufficiale non pubblica minimi di RAM, CPU o disco; nella versione stabile richiede Node 24.22.1 o più recente (oppure 26.12.1). Con chiave API o crediti, il KVM 1 è il punto di partenza. Con un modello locale, la documentazione indica 8 GiB come minimo solo per Qwen3.5 4B in llama.cpp, con contesto da 64K, e non indica un piano.",
+          "Si può usare senza chiave API? Sì, con un modello locale, ma allora la memoria diventa il problema: la documentazione indica 8 GiB come minimo per Qwen3.5 4B in llama.cpp, con contesto da 64K, e avverte che non garantisce né che il modello ci stia, né che giri bene. Con i crediti di Hostinger non ti serve un account presso un fornitore di IA, ma paghi in base all'uso.",
           "Oracle è davvero gratis? Può esserlo, nei limiti dell'Always Free e secondo la disponibilità della regione. Oracle può recuperare un'istanza inattiva in base ai criteri di utilizzo di CPU, rete e, sulle A1, memoria che pubblica. Vedi le risorse e le condizioni qui sopra.",
           "Mac mini o VPS? Dipende dal fatto che il computer possa restare acceso 24 ore. Se può, farlo girare a casa toglie il canone del server; se non può, scegli VPS o gestito.",
           "SONAR20 vale per chi è già cliente di Hostinger? Sì, sugli acquisti nuovi: chi ha già un account e sottoscrive un piano o un prodotto nuovo ottiene comunque il 20%, salvo la registrazione di dominio. Il rinnovo di un piano che hai già si paga al prezzo di listino, senza sconto."
@@ -135794,12 +135804,12 @@ const reviewsChunk0: unknown[] = [
     "decision": {
       "takeIf": [
         "il modello IA resta presso il fornitore, tramite la chiave API o i crediti IA di Hostinger: il KVM 1, con 4 GB, basta.",
-        "farai girare un modello locale: il KVM 4, con 16 GB, è il primo piano con margine sopra il minimo di 8 GiB della ricetta locale più piccola."
+        "farai girare un modello locale e scegli il piano in base alla memoria che chiede il modello, con margine per il sistema."
       ],
       "skipIf": [
-        "farai girare un modello locale e pensi al KVM 1: 4 GB è sotto il minimo di 8 GiB della ricetta locale più piccola.",
+        "farai girare un modello locale e ti aspetti un piano indicato dalla documentazione: non ne indica nessuno.",
         "non vuoi occuparti di un server: guarda il gestito, in cui Hostinger installa e aggiorna l'assistente.",
-        "non userai un modello locale più grande, perché il KVM 8 ha senso solo con uno."
+        "pensi al KVM 8 per un modello locale senza sapere quanta memoria chiede il modello."
       ]
     }
   },
@@ -317305,11 +317315,11 @@ const reviewsChunk2: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "OpenClaw على Hostinger: الخيار المُدار أرخص في الفترة الأولى، والـ VPS يمنحك root وDocker، ولمن يناسب كل منهما.",
-    "metaDescription": "OpenClaw على Hostinger مُدار أم VPS: أرصدة الذكاء الاصطناعي وTelegram وWhatsApp، ومن يتولى الخادم.",
+    "description": "OpenClaw على Hostinger: مع SONAR20 يكون VPS أرخص في أول 24 شهرًا، والمُدار يتجدد بسعر أقل، ولمن يناسب كل منهما.",
+    "metaDescription": "SONAR20 يمنح خصم 20% على VPS في Hostinger. OpenClaw مُدار أم VPS: أرصدة الذكاء الاصطناعي وTelegram وWhatsApp، ومن يتولى الخادم.",
     "publishedAt": "21 نوفمبر 2026",
     "publishedAtISO": "2026-11-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -317321,7 +317331,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "الإجابة السريعة",
         "paragraphs": [
-          "اختر الخيار المُدار إن أردت تشغيل المساعد دون رعاية خادم، واختر VPS إن أردت صلاحية root وتشغيل برامج أخرى على الجهاز نفسه. كلاهما يقبل أرصدة الذكاء الاصطناعي من [Hostinger](/ar/coupons/hostinger) أو مفتاح API الخاص بك؛ ويمنح SONAR20 خصم 20% عند شراء جديد لأي منهما، لا عند التجديد. المهم هو الصيانة."
+          "اختر الخيار المُدار إن أردت تشغيل المساعد دون رعاية خادم، واختر VPS إن أردت تثبيت برامج أخرى على الخادم نفسه وإدارة الإعداد بنفسك (للمُدار أيضًا صلاحية root عبر SSH ووحدة التحكم على الويب). في اختبارنا، منح SONAR20 خصم 20% على VPS ورُفض في المُدار. وفي سلة البرازيل كان VPS مع SONAR20 أرخص في أول 24 شهرًا، بينما يتجدد المُدار بسعر أقل. المهم هو الصيانة."
         ]
       },
       {
@@ -317338,7 +317348,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "مُدار أم VPS: الجدول",
         "paragraphs": [
-          "الخيار المُدار هو خطة «تطبيقات أتمتة الذكاء الاصطناعي»، نفسها المستخدمة لـ Hermes Agent وPaperclip، وبالسعر نفسه، وهو أرخص من VPS في الفترة الأولى."
+          "الخيار المُدار هو خطط التطبيقات المُدارة من Hostinger (APP 1 إلى APP 4)، نفسها المستخدمة لـ Hermes Agent وPaperclip وn8n، وبالسعر نفسه. تطبيق واحد لكل خطة، وحتى 10 GB من الذاكرة."
         ],
         "image": {
           "src": "/images/reviews/hostinger/openclaw-hostinger-gerenciado-ou-vps-quem-cuida-pt.webp",
@@ -317364,8 +317374,8 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "صلاحية root",
-              "لا",
-              "نعم"
+              "عبر وحدة التحكم على الويب وSSH",
+              "كاملة"
             ],
             [
               "من يحدّث",
@@ -317436,20 +317446,20 @@ const reviewsChunk2: unknown[] = [
         ],
         "bullets": [
           "أردت المساعد على الإنترنت دون تثبيت خادم أو إعداده؛",
-          "فضّلت أن تتولى Hostinger التحديثات والنسخ الاحتياطية والأمان؛",
+          "فضّلت أن تتولى Hostinger التحديثات والأمان (ويظهر النسخ الاحتياطي في المُدار «قريبًا» في مركز المساعدة)؛",
           "لا تعرف ما هو root أو Docker؛",
-          "أردت OpenClaw، أو التبديل إلى Hermes Agent أو Paperclip على الخطة نفسها."
+          "أردت OpenClaw أو Hermes Agent أو Paperclip أو n8n، تطبيقًا واحدًا لكل خطة."
         ],
         "postParagraphs": [
-          "**اختر VPS إن:** أردت صلاحية root وتشغيل برامج أخرى على الخادم نفسه، مثل موقع أو n8n؛ أو كنت تعرف الخوادم أو تريد أن تتعلم وتقبل تحديث النظام وتأمينه؛ أو احتجت إلى ذاكرة وقرص أكبر: تتراوح خطط KVM من 4 GB إلى 32 GB من الذاكرة.",
-          "**إن ترددت فابدأ بالمُدار.** فهو أقل تكلفة في الفترة الأولى ولا يتطلب معرفة بالخوادم."
+          "**اختر VPS إن:** أردت صلاحية root كاملة وتشغيل برامج أخرى على الخادم نفسه، مثل موقع أو n8n؛ أو كنت تعرف الخوادم أو تريد أن تتعلم وتقبل تحديث النظام وتأمينه؛ أو احتجت إلى ذاكرة وقرص أكبر: تتراوح خطط KVM من 4 GB إلى 32 GB من الذاكرة.",
+          "**إن ترددت فابدأ بالمُدار.** فهو لا يتطلب معرفة بالخوادم ويتجدد بسعر أقل؛ أما VPS فيكون أرخص فقط في أول 24 شهرًا مع SONAR20."
         ],
-        "emphasis": "بحسب الجدول، لمن يريد تشغيل OpenClaw دون رعاية خادم، الاختيار هو المُدار، لأن Hostinger تتولى التحديثات والأمان، بينما يقعان معًا على عاتقك في VPS."
+        "emphasis": "بحسب الجدول، لمن يريد تشغيل OpenClaw دون رعاية خادم، الاختيار هو المُدار: مع SONAR20 يكون VPS (KVM 1) أرخص في أول 24 شهرًا، لكن المُدار يتجدد بسعر أقل، وHostinger تتولى التحديثات والأمان، بينما يقعان معًا على عاتقك في VPS."
       },
       {
         "heading": "كود الخصم SONAR20",
         "paragraphs": [
-          "أدخل **SONAR20** في السلة للحصول على خصم 20% على الفترة الأولى من عملية شراء جديدة مؤهلة، بما في ذلك مع حساب قائم. في الفترات 12 و24 و48 شهرًا يُطبَّق الخصم 20%؛ وفي خطط الشهر الواحد يعتمد القبول على الخطة، لذا تحقق من سطر \"Coupon applied\" في السلة قبل أن تدفع. تسجيل النطاقات وتجديدها مستثنيان؛ ويُحاسَب التجديد بسعر القائمة. راجع [دليل SONAR20](/ar/reviews/hostinger-referral-code-ar) و[صفحة كوبونات Hostinger](/ar/coupons/hostinger) للشروط."
+          "أدخل **SONAR20** في السلة للحصول على خصم 20% على الفترة الأولى من عملية شراء جديدة مؤهلة، بما في ذلك مع حساب قائم. في الفترات 12 و24 و48 شهرًا يُطبَّق الخصم 20%؛ وفي خطط الشهر الواحد يعتمد القبول على الخطة، لذا تحقق من سطر \"Coupon applied\" في السلة قبل أن تدفع. تسجيل النطاقات وتجديدها مستثنيان؛ ويُحاسَب التجديد بسعر القائمة. في المُدار، ظهر الكود غير صالح في اختبارنا (سلة البرازيل، APP 1، 24 شهرًا). راجع [دليل SONAR20](/ar/reviews/hostinger-referral-code-ar) و[صفحة كوبونات Hostinger](/ar/coupons/hostinger) للشروط."
         ],
         "postParagraphs": [
           "تجري Hostinger حملة الجمعة البيضاء، والأسعار تتغير. راجع [الجمعة البيضاء من Hostinger](/ar/reviews/hostinger-black-friday-ar) وتحقق من المبلغ في السلة قبل أن تدفع."
@@ -317459,9 +317469,10 @@ const reviewsChunk2: unknown[] = [
         "heading": "الأسئلة الشائعة",
         "bullets": [
           "ما هو كوبون Hostinger؟ كوبون Hostinger هو SONAR20، بخصم 20% على الفترة الأولى من عملية شراء جديدة مؤهلة: أدخل الكود في حقل \"Have a coupon code?\" في السلة وتحقق من سطر \"Coupon applied\" قبل أن تدفع. يُحاسَب التجديد بسعر القائمة دون خصم.",
-          "هل يستحق OpenClaw المُدار من Hostinger؟ يستحق لمن يريد المساعد دون رعاية خادم: فهو أقل تكلفة من VPS في الفترة الأولى ويتجدد بالسعر نفسه. ومن يريد صلاحية root وبرامج أخرى على الخادم فالأفضل له VPS.",
+          "هل يستحق OpenClaw المُدار من Hostinger؟ يستحق لمن يريد المساعد دون رعاية خادم: فهو يتجدد بسعر أقل من VPS، مع أن VPS مع SONAR20 أرخص في أول 24 شهرًا. ومن يريد صلاحية root كاملة وبرامج أخرى على الخادم فالأفضل له VPS. هذه المقارنة بين الأسعار من سلة البرازيل.",
           "هل تحتاج إلى حساب في OpenAI أو Anthropic؟ لا. في الخيارين كليهما يمكنك استخدام أرصدة الذكاء الاصطناعي من Hostinger. ولا تحتاج إلى حساب لدى مزوّد إلا إن فضّلت مفتاحك الخاص.",
-          "هل تصلح الخطة المُدارة لـ Hermes Agent أو Paperclip؟ نعم. الثلاثة على الخطة نفسها، «تطبيقات أتمتة الذكاء الاصطناعي»، وبالسعر نفسه. ولا تذكر صفحة Paperclip أرصدة الذكاء الاصطناعي، فاستخدم مفتاحك الخاص.",
+          "هل يعمل SONAR20 في المُدار؟ ليس في اختبارنا: في سلة البرازيل، APP 1 لمدة 24 شهرًا، ظهر الكود غير صالح. وفي VPS دخل الخصم 20%.",
+          "هل تصلح الخطة المُدارة لـ Hermes Agent أو Paperclip؟ نعم. OpenClaw وهذان وn8n على خطط الإدارة نفسها وبالسعر نفسه، تطبيق واحد لكل خطة. ولا تذكر صفحة Paperclip أرصدة الذكاء الاصطناعي، فاستخدم مفتاحك الخاص.",
           "هل يستطيع عملاء Hostinger الحاليون استخدام SONAR20؟ نعم، في عملية شراء جديدة مؤهلة بالحساب نفسه؛ وتجديد الخدمة الحالية مستثنى. يمنح خصم 20% على الفترة الأولى، وتسجيل النطاقات مستثنى أيضًا. تحقق من إجمالي السلة."
         ]
       }
@@ -317490,12 +317501,12 @@ const reviewsChunk2: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "اختر المُدار إن أردت المساعد على الإنترنت دون تثبيت خادم أو إعداده، مع تولي Hostinger التحديثات والنسخ الاحتياطية والأمان.",
-        "اختر VPS إن أردت صلاحية root وتشغيل برامج أخرى على الخادم نفسه، مثل موقع أو n8n."
+        "اختر المُدار إن أردت المساعد على الإنترنت دون تثبيت خادم أو إعداده، مع تولي Hostinger التحديثات والأمان؛ والنسخ الاحتياطي في المُدار يظهر «قريبًا» في مركز المساعدة.",
+        "اختر VPS إن أردت صلاحية root كاملة وتشغيل برامج أخرى على الخادم نفسه، مثل موقع أو n8n."
       ],
       "skipIf": [
         "تجاوز VPS إن كنت لا تعرف ما هو root أو Docker: فتحديث النظام وتأمينه يقعان عليك.",
-        "تجاوز المُدار إن احتجت إلى صلاحية root أو إلى ذاكرة وقرص أكبر.",
+        "تجاوز المُدار إن احتجت إلى أكثر من برنامج على الخادم نفسه أو إلى ذاكرة وقرص أكبر: المُدار تطبيق واحد لكل خطة، وحتى 10 GB من الذاكرة.",
         "تجاوز الاثنين إن كان المساعد نفسه سيخدم أناسًا لا يثق بعضهم ببعض: فلا ينبغي أن يتشاركوا بوابة واحدة."
       ]
     }
@@ -317532,11 +317543,11 @@ const reviewsChunk2: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "لا ينشر OpenClaw حدًا أدنى عامًا للذاكرة. تعرّف على ما يطلبه كل سيناريو وأي خطة KVM من Hostinger تناسبه.",
-    "metaDescription": "أفضل VPS لـ OpenClaw دون حد أدنى رسمي للذاكرة: خطة KVM لكل سيناريو، مع نموذج سحابي أو محلي.",
+    "description": "لا ينشر OpenClaw حدًا أدنى عامًا للذاكرة. تعرّف على ما تقوله الوثائق بحسب مكان نموذج الذكاء الاصطناعي، وعلى خطط KVM من Hostinger.",
+    "metaDescription": "SONAR20 يمنح خصم 20% على VPS في Hostinger. أفضل VPS لـ OpenClaw دون حد أدنى رسمي للذاكرة: خطة KVM لكل سيناريو، مع نموذج سحابي أو محلي.",
     "publishedAt": "21 نوفمبر 2026",
     "publishedAtISO": "2026-11-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -317548,7 +317559,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "الإجابة السريعة",
         "paragraphs": [
-          "إذا كان نموذج الذكاء الاصطناعي يعمل لدى مزوّد خارجي، عبر مفتاح API أو رصيد الذكاء الاصطناعي من [Hostinger](/ar/coupons/hostinger)، فإن KVM 1 بذاكرة 4 GB هي نقطة البداية. أما مع نموذج محلي فتحتاج أصغر وصفة إلى 8 GiB، وتُعد KVM 4 بذاكرة 16 GB أول خطة تتسع بهامش مريح. يمنحك الرمز SONAR20 خصم 20% على VPS جديد، لا على التجديد."
+          "إذا كان نموذج الذكاء الاصطناعي يعمل لدى مزوّد خارجي، عبر مفتاح API أو رصيد الذكاء الاصطناعي من [Hostinger](/ar/coupons/hostinger)، فإن KVM 1 بذاكرة 4 GB هي نقطة البداية. أما مع نموذج محلي فتتوقف الذاكرة على النموذج والسياق، ولا تحدد الوثائق خطة بعينها. يمنحك الرمز SONAR20 خصم 20% على VPS جديد، لا على التجديد."
         ]
       },
       {
@@ -317559,12 +317570,12 @@ const reviewsChunk2: unknown[] = [
         ],
         "bullets": [
           "**إصدار Node.** يتطلب إصدار OpenClaw المستقر Node 24.22.1 أو أحدث ضمن سلسلة 24، أو Node 26.12.1 أو أحدث؛ ولا يُدعم Node 25. Node هو البرنامج الذي يشغّل OpenClaw، والتثبيت عبر npm يتطلب هذا الإصدار. وتوصي الصفحة بـ Node 26. وإذا لم يكن Node مثبتًا، فإن المثبّت الرسمي يأتي بالإصدار المناسب (Node 26 على macOS وNode 24 LTS على Linux).",
-          "**النموذج المحلي.** بالنسبة لأصغر وصفة تقدمها الوثائق نفسها، الحد الأدنى 8 GiB من ذاكرة المضيف مع سياق 64K. وتقول الصفحة إن هذه الحدود «لا تضمن أن يتسع النموذج أو أن يعمل بسرعة».",
+          "**النموذج المحلي.** تعطي صفحة llama.cpp حدًا أدنى قدره 8 GiB من ذاكرة المضيف لتشغيل Qwen3.5 4B (Q4_K_M) مع سياق 64K، وتقول إن هذه الحدود «لا تضمن أن يتسع النموذج أو أن يعمل بسرعة». وتقول صفحة النماذج المحلية إن الذاكرة تتوقف على النموذج والسياق والبرنامج الذي يشغّل النموذج وما يعمل أيضًا على الخادم.",
           "**VPS من Hostinger.** تثبّت Hostinger برنامج OpenClaw على الـ VPS باستخدام Docker، وهو برنامج يشغّل كل تطبيق معزولًا داخل حاوية. والـ VPS خادم افتراضي مستأجر؛ ومع صلاحية root تملك التحكم الكامل فيه."
         ],
         "postParagraphs": [
           "ولا تذكر الوثائق أي رقم للذاكرة أو للمعالج (vCPU) أو للقرص لتشغيل OpenClaw دون نموذج محلي، ولا حدًا أدنى للخادم في سيناريو مفتاح API أو الرصيد.",
-          "ملاحظة حسابية: 8 GiB تعادل نحو 8.6 GB. وتُعلن KVM 2 بذاكرة 8 GB، أي نحو 7.5 GiB، أقل قليلًا من الحد الأدنى، وهذا قبل احتساب الذاكرة التي يستهلكها النظام وDocker. ولا تذكر الوثائق ما إذا كان فرق الوحدة هذا يُحتسب ضمن الحد الأدنى."
+          "هذا الحد ينطبق على ذلك النموذج وذلك البرنامج وذلك السياق فقط. مع نموذج آخر، أو مع Ollama، أو مع سياق آخر، يتغير الحساب، ولا تعطي الوثائق رقمًا لهذه الحالات."
         ]
       },
       {
@@ -317585,14 +317596,14 @@ const reviewsChunk2: unknown[] = [
               "لا رقم رسمي. KVM 1 هي نقطة البداية."
             ],
             [
-              "نموذج محلي، أصغر وصفة رسمية",
+              "نموذج محلي، Qwen3.5 4B (Q4_K_M) على llama.cpp",
               "حد أدنى 8 GiB من ذاكرة المضيف مع سياق 64K. ولا تضمن الاتساع ولا السرعة.",
-              "KVM 1 (4 GB) أقل من الحد الأدنى. KVM 2 (8 GB) عند الحد. KVM 4 (16 GB) أول خطة بهامش مريح."
+              "ينطبق على ذلك النموذج وذلك البرنامج وذلك السياق فقط. لا يحدد خطة."
             ],
             [
-              "نموذج محلي، وصفات أكبر",
-              "تقول الصفحة إنها تحتاج إلى ذاكرة أكبر دون ذكر رقم.",
-              "لا حساب رسمي. اختر بحسب حجم النموذج الذي تريد تشغيله."
+              "نموذج محلي، نماذج أخرى أو Ollama",
+              "تتوقف الذاكرة على النموذج والسياق والبرنامج وما يعمل على الخادم، دون رقم.",
+              "لا حساب رسمي. اختر بحسب الذاكرة التي يطلبها النموذج، مع هامش للنظام."
             ]
           ]
         },
@@ -317607,8 +317618,8 @@ const reviewsChunk2: unknown[] = [
           "الخطة المناسبة تتبع المكان الذي يعمل فيه النموذج. KVM هو اسم الخوادم الافتراضية لدى Hostinger، ويضم الجدول الخطط الأربع. اقرأ كل خطة في ضوء الوثائق؛ فهي تفسير لها وليست قياسًا:"
         ],
         "image": {
-          "src": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-pt.webp",
-          "alt": "مخطط بثلاثة صفوف: نموذج خارج الخادم (مفتاح API أو رصيد) يقود إلى KVM 1؛ ونموذج محلي صغير يقود إلى KVM 2، عند الحد، أو إلى KVM 4؛ ونموذج محلي بسياق أكبر أو مع برامج أخرى يقود إلى KVM 4 أو KVM 8",
+          "src": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-ar.webp",
+          "alt": "مخطط بصفين: نموذج لدى المزوّد (مفتاح API أو رصيد) يبدأ من KVM 1؛ ونموذج محلي يقود إلى خطة بالذاكرة التي يطلبها النموذج مع هامش",
           "caption": "بحسب وثائق OpenClaw؛ دون قياس للأداء."
         },
         "comparisonTable": {
@@ -317646,10 +317657,10 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "bullets": [
-          "**KVM 1 (4 GB).** نقطة البداية لسيناريو مفتاح API أو الرصيد. أما للنموذج المحلي فهي أقل من حد 8 GiB لأصغر وصفة.",
-          "**KVM 2 (8 GB).** مع مفتاح API هناك متسع. أما مع نموذج محلي فهي عند الحد، دون هامش للنظام.",
-          "**KVM 4 (16 GB).** أول خطة بهامش فوق حد 8 GiB لأصغر وصفة محلية. ولا تذكر الوثائق مستوى أدائها مع نموذج محلي.",
-          "**KVM 8 (32 GB).** منطقية فقط مع نموذج محلي أكبر. ولا تذكر الوثائق كم ذاكرة تحتاج كل وصفة كبيرة."
+          "**KVM 1 (4 GB).** نقطة البداية لسيناريو مفتاح API أو الرصيد. أما للنموذج المحلي فتبقى ذاكرة قليلة.",
+          "**KVM 2 (8 GB).** مع مفتاح API هناك متسع، حتى لبرامج أخرى على الخادم نفسه.",
+          "**KVM 4 (16 GB).** ذاكرة أكبر لنموذج محلي. ولا تذكر الوثائق مستوى أدائها مع نموذج محلي.",
+          "**KVM 8 (32 GB).** الخطة الأكبر ذاكرة. ومع نموذج محلي يبقى المعيار نفسه: الذاكرة التي يطلبها النموذج مع هامش، ولا تثبتها الوثائق."
         ],
         "postParagraphs": [
           "SONAR20: خصم 20% على الفترة الأولى من عملية شراء جديدة مؤهلة، حتى مع حساب قائم. يُستثنى تسجيل النطاقات والتجديد؛ تحقق من خطتك عند الدفع. [اعرف كيف تستخدم كوبون SONAR20](/ar/reviews/hostinger-referral-code-ar) و[اطلع على الحملة](/ar/reviews/hostinger-black-friday-ar)."
@@ -317673,13 +317684,13 @@ const reviewsChunk2: unknown[] = [
               "تثبّت Hostinger المساعد وتتولى صيانته"
             ],
             [
-              "تريد صلاحية root وتشغيل برامج أخرى على الخادم نفسه، مثل موقع أو n8n",
+              "تريد تثبيت برامج أخرى على الخادم نفسه، مثل موقع أو n8n، وإدارة الإعداد بنفسك",
               "VPS",
               "تملك تحكمًا كاملًا. تحديثات الخادم وأمنه عليك"
             ],
             [
               "تريد تشغيل نموذج الذكاء الاصطناعي على الخادم نفسه، دون مفتاح مزوّد",
-              "VPS بخطة أكبر، أو حاسوب منزلي بذاكرة فائضة",
+              "VPS بالذاكرة التي يطلبها النموذج مع هامش، أو حاسوب منزلي بذاكرة فائضة",
               "الذاكرة تحسم كل شيء. راجع حساب ذاكرة النموذج المحلي في هذا المقال"
             ],
             [
@@ -317721,11 +317732,11 @@ const reviewsChunk2: unknown[] = [
         ],
         "bullets": [
           "نموذج سحابي، عبر مفتاح API أو رصيد الذكاء الاصطناعي من Hostinger: KVM 1 بذاكرة 4 GB كنقطة بداية.",
-          "نموذج محلي: KVM 4 بذاكرة 16 GB، أول خطة بهامش فوق حد 8 GiB لأصغر وصفة محلية؛ ويعتمد الأداء على النموذج والسياق. أما KVM 8 بذاكرة 32 GB فمنطقية فقط مع نموذج محلي أكبر.",
+          "نموذج محلي: الخطة التي تكفي ذاكرتها النموذج وتترك هامشًا للنظام؛ وتتوقف الذاكرة والأداء على النموذج والسياق والبرنامج الذي يشغّل النموذج.",
           "إن كنت لا تريد الاهتمام بخادم: الخيار المُدار، حيث تثبّت Hostinger المساعد وتحدّثه.",
           "للتجربة دون دفع: Oracle Always Free، مع العلم أن Oracle قد تسترد النسخة الخاملة."
         ],
-        "emphasis": "بحسب الجدول، لمن يشغّل نموذج الذكاء الاصطناعي لدى المزوّد فالاختيار هو KVM 1 بذاكرة 4 GB؛ ولمن يشغّل نموذجًا محليًا فهو KVM 4 بذاكرة 16 GB، لأنه أول خطة بهامش فوق حد 8 GiB لأصغر وصفة محلية."
+        "emphasis": "بحسب الجدول، لمن يشغّل نموذج الذكاء الاصطناعي لدى المزوّد فالاختيار هو KVM 1 بذاكرة 4 GB؛ أما من يشغّل نموذجًا محليًا فتتحدد خطته بالذاكرة التي يطلبها النموذج، وهذا لا تثبته الوثائق."
       },
       {
         "heading": "كوبون SONAR20",
@@ -317738,8 +317749,8 @@ const reviewsChunk2: unknown[] = [
         "heading": "الأسئلة الشائعة",
         "bullets": [
           "ما هو كوبون Hostinger؟ كوبون Hostinger هو SONAR20، بخصم 20% على الفترة الأولى من عملية شراء جديدة مؤهلة: أدخل الكود في حقل \"Have a coupon code?\" في السلة وتحقق من سطر \"Coupon applied\" قبل أن تدفع. يُحاسَب التجديد بسعر القائمة دون خصم.",
-          "ما الحد الأدنى للخادم لتشغيل OpenClaw؟ لا تنشر الوثائق الرسمية حدًا أدنى للذاكرة أو المعالج أو القرص؛ ويتطلب الإصدار المستقر Node 24.22.1 أو أحدث (أو 26.12.1). ومع مفتاح API أو الرصيد تكون KVM 1 نقطة البداية. ومع نموذج محلي ينطبق حد 8 GiB على أصغر وصفة فقط، وتُعد KVM 4 أول خطة بهامش مريح لها.",
-          "هل يمكن التشغيل دون مفتاح API؟ نعم، مع نموذج محلي، لكن الذاكرة حينئذ تصبح المشكلة: تذكر الوثائق 8 GiB كحد أدنى لأصغر وصفة محلية، مع سياق 64K، وتحذّر من أن ذلك لا يضمن أن يتسع النموذج أو يعمل جيدًا. ومع رصيد Hostinger لا تحتاج إلى حساب لدى مزوّد ذكاء اصطناعي، لكنك تدفع مقابل الاستخدام.",
+          "ما الحد الأدنى للخادم لتشغيل OpenClaw؟ لا تنشر الوثائق الرسمية حدًا أدنى للذاكرة أو المعالج أو القرص؛ ويتطلب الإصدار المستقر Node 24.22.1 أو أحدث (أو 26.12.1). ومع مفتاح API أو الرصيد تكون KVM 1 نقطة البداية. ومع نموذج محلي تعطي الوثائق 8 GiB حدًا لـ Qwen3.5 4B على llama.cpp مع سياق 64K فقط، ولا تحدد خطة.",
+          "هل يمكن التشغيل دون مفتاح API؟ نعم، مع نموذج محلي، لكن الذاكرة حينئذ تصبح المشكلة: تذكر الوثائق 8 GiB كحد أدنى لـ Qwen3.5 4B على llama.cpp، مع سياق 64K، وتحذّر من أن ذلك لا يضمن أن يتسع النموذج أو يعمل جيدًا. ومع رصيد Hostinger لا تحتاج إلى حساب لدى مزوّد ذكاء اصطناعي، لكنك تدفع مقابل الاستخدام.",
           "هل Oracle مجانية فعلًا؟ يمكن أن تكون كذلك، ضمن حدود Always Free وتوافر المنطقة. وقد تسترد Oracle نسخة خاملة بحسب معايير استخدام المعالج والشبكة، وفي نسخ A1 الذاكرة، التي تنشرها. راجع الموارد والشروط أعلاه.",
           "Mac mini أم VPS؟ يتوقف ذلك على قدرة الحاسوب على البقاء مشغّلًا 24 ساعة. فإن استطاع، فالتشغيل في المنزل يلغي رسوم الخادم؛ وإن لم يستطع، فاختر VPS أو الخيار المُدار.",
           "هل يصلح SONAR20 لمن هو عميل لدى Hostinger بالفعل؟ نعم، في عملية شراء جديدة: إذا كان لديك حساب وتشتري خطة أو منتجًا جديدًا فتحصل أيضًا على الخصم 20%، باستثناء تسجيل النطاقات. أما تجديد خطة تملكها فيُحاسَب بسعر القائمة دون خصم."
@@ -317771,12 +317782,12 @@ const reviewsChunk2: unknown[] = [
     "decision": {
       "takeIf": [
         "اختر KVM 1 بذاكرة 4 GB إذا كان نموذج الذكاء الاصطناعي يبقى لدى المزوّد، عبر مفتاح API أو رصيد الذكاء الاصطناعي من Hostinger.",
-        "اختر KVM 4 بذاكرة 16 GB إذا كنت ستشغّل نموذجًا محليًا: فهي أول خطة بهامش فوق حد 8 GiB لأصغر وصفة محلية."
+        "اختر خطة بذاكرة يطلبها النموذج وبهامش للنظام إذا كنت ستشغّل نموذجًا محليًا."
       ],
       "skipIf": [
-        "تجاوز KVM 1 إذا كنت ستشغّل نموذجًا محليًا: 4 GB أقل من حد 8 GiB لأصغر وصفة محلية.",
+        "تجاوز هذا إن كنت ستشغّل نموذجًا محليًا وتنتظر خطة تحددها الوثائق: فهي لا تحدد أي خطة.",
         "تجاوز الـ VPS إذا كنت لا تريد الاهتمام بخادم: اطلع على الخيار المُدار، حيث تثبّت Hostinger المساعد وتحدّثه.",
-        "تجاوز KVM 8 إذا لم تكن ستستخدم نموذجًا محليًا أكبر."
+        "تجاوز KVM 8 إذا كنت تفكر فيها لنموذج محلي دون أن تعرف كم ذاكرة يطلب النموذج."
       ]
     }
   },
