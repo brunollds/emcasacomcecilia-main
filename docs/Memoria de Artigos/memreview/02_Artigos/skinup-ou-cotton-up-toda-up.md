@@ -336,3 +336,15 @@ O capítulo "As calcinhas: quatro SkinUp e uma Cotton Up" existe, com quatro par
 ### Quando redigir
 
 Junto com a TU25 ([[sutia-sem-costura-toda-up-ou-lupo]]), por decisão do Bruno em 28/11, sem esperar o fim da Black Friday da loja. O texto usa o preço normal; o preço da campanha não entra. É mudança em artigo no ar: sem Job 3 completo, `updatedAt` novo, título e snippet intocados.
+
+---
+
+## Execução TU24 e leituras de 29/11/2026
+
+- **Tabelas de medidas das cinco calcinhas (Chrome, 29/11/2026):**
+  - SkinUp (única tabela para as quatro): `P` 67-74 / 90-99 cm, `M` 75-84 / 100-106 cm, `G` 85-94 / 107-115 cm, `GG` 95-104 / 116-124 cm, `G1/EGG` 105-114 / 125-134 cm.
+  - Cotton Up: `P` 78-86 / 88-94 cm, `M` 84-92 / 94-100 cm, `G` 90-98 / 100-106 cm, `GG` 94-104 / 106-112 cm, `G1/EGG` 100-110 / 112-120 cm. Destaque incluído em seção própria lado a lado: `M SkinUp e G Cotton Up têm a mesma faixa de quadril, de 100 a 106 cm. Na cintura, a SkinUp vai de 75 a 84 cm e a Cotton Up, de 90 a 98 cm`.
+- **Disponibilidade Cotton Up em 29/11:** `P` e `M` esgotados nas três cores; `G` disponível apenas na cor cinza; `GG` e `G1` disponíveis em preto, branco e cinza. Sem números de estoque no artigo.
+- **Kits × `MAUAD` (leitura + teste na sacola em 29/11):**
+  - As páginas seguem com o aviso `"Entre cupom e kit, também vale o maior desconto"`, enquanto `/pages/regras-black-week-todos-os-produtos` abre exceção para cupons de influenciadoras. No teste da sacola de 29/11, durante a Black Week, o combo `Compre 3 e Leve 5` aplicou `MAUAD` (-10%), baixando `R$ 149,70` para `R$ 134,73` (`R$ 26,95`/peça); o artigo data explicitamente essa condição (Black Week, 29/11, apenas para `Compre 3 e Leve 5`) e alerta para não estender a mesma conta automaticamente ao `Kit 5 - 20% OFF` do Fio Dental Cós Alto (`R$ 174,65` na campanha, `5 × R$ 34,93`), comparando sempre na sacola contra avulsas com `MAUAD`.
+- **Alteração em `content/reviews/skinup-ou-cotton-up-toda-up.json`:** `updatedAt` atualizado para `2026-11-29`; `title`, `seoTitle`, `description`, `metaDescription`, `image`, `imageAlt`, imagens e cards existentes preservados sem alteração.

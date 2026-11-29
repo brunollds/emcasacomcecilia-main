@@ -199600,7 +199600,7 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "31 de outubro de 2026",
     "publishedAtISO": "2026-10-31",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-11-29",
     "bodyDatesReason": "campanha",
     "draft": false,
     "isNew": false,
@@ -199669,7 +199669,7 @@ const reviewsChunk1: unknown[] = [
           "Para reduzir marcas sob roupa justa ou usar com alça fina, compare a proposta SkinUp da loja. O [Sutiã Top Alça Fina](https://todaup.com/discount/MAUAD?redirect=/products/top-alca-fina-segunda-pele-skinup&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao) vai do PP ao GG e tem as alças mais finas; o [Top Segunda Pele](https://todaup.com/discount/MAUAD?redirect=/products/top-segunda-pele-skin-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao) vai do P ao G1 e tem alça larga, sem regulagem.",
           "Quer efeito push-up sem aro: o [Sutiã Clássico SkinUp](https://todaup.com/discount/MAUAD?redirect=/products/classico-segunda-pele-skinup&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao), do P ao G1. É a única peça das duas linhas com bojo fixo.",
           "Quer algodão, sustentação leve e o preço menor: Cotton Up, com o [Top Faixa](https://todaup.com/discount/MAUAD?redirect=/products/top-faixa-cotton-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao) ou o [Top Triangular](https://todaup.com/discount/MAUAD?redirect=/products/top-triangular-cotton-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao), do P ao G1, os dois com alças e bojo removível.",
-          "Para reduzir marcas sob legging ou vestido de malha, compare as quatro calcinhas SkinUp sem costura. Calcinha de algodão para o dia a dia: a [Biquíni Cotton Up](https://todaup.com/discount/MAUAD?redirect=/products/calcinha-biquini-cotton-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao), na qual só GG e G1 estavam disponíveis na consulta de 23/11.",
+          "Para reduzir marcas sob legging ou vestido de malha, compare as quatro calcinhas SkinUp sem costura. Calcinha de algodão para o dia a dia: a [Biquíni Cotton Up](https://todaup.com/discount/MAUAD?redirect=/products/calcinha-biquini-cotton-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao), com grade reduzida na consulta mais recente (P e M esgotados; G só no cinza).",
           "Veste PP: só o Sutiã Top Alça Fina tem PP (34-36). O Top Segunda Pele, o Clássico e as peças Cotton Up começam no P, e o P de cada linha é um número diferente (38-40 na SkinUp, 36-38 na Cotton Up)."
         ]
       },
@@ -199753,12 +199753,12 @@ const reviewsChunk1: unknown[] = [
             [
               "[Calcinha Biquíni Cotton Up](https://todaup.com/discount/MAUAD?redirect=/products/calcinha-biquini-cotton-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao)",
               "Cotton Up",
-              "P a G1 (na consulta, só GG e G1 disponíveis)",
+              "P a G1 (P e M esgotados; G só no cinza; GG e G1 disponíveis)",
               "Branco, Preto e Cinza",
               "R$ 39,90 (de R$ 59,90)"
             ]
           ],
-          "caption": "Preços e grade da página em 23/11/2026, sem cupom e sem a Black Week."
+          "caption": "Preços normais e grade da página em 29/11/2026, fora de campanha e sem cupom."
         },
         "postParagraphs": [
           "Os dois tops Cotton Up também têm a opção “Compre 2 leve 3” na própria página. Os kits ficam para [o guia dos kits da Toda Up](/reviews/kit-toda-up-quando-compensa)."
@@ -199961,10 +199961,60 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "As calcinhas: quatro SkinUp e uma Cotton Up",
         "paragraphs": [
-          "As quatro calcinhas SkinUp vão do P ao G1 e têm corte a laser, sem costura: a loja diz que elas desaparecem sob legging, calça clara e vestido de tecido leve. A [Biquíni](https://todaup.com/discount/MAUAD?redirect=/products/calcinha-biquini-segunda-pele-skin-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao) e a [Cós Alto](https://todaup.com/discount/MAUAD?redirect=/products/calcinha-cos-alto-segunda-pele-skin-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao) custam o mesmo e, pela página, são feitas de 95% fibra de celulose regenerada (com 23,7% de grafeno) e 5% de elastano. A Cós Alto tem a modelagem um pouco mais estruturada, com o que a loja chama de sustentação suave na cintura.",
-          "A [Fio Dental](https://todaup.com/discount/MAUAD?redirect=/products/calcinha-fio-dental-segunda-pele-skinup&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao) e a [Fio Dental Cós Alto](https://todaup.com/discount/MAUAD?redirect=/products/calcinha-fio-dental-cos-alto-segunda-pele-skinup&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao) custam o mesmo das duas primeiras. A página delas separa o tecido do forro: tecido de 76,5% poliamida e 23,5% elastano, forro de 95% fibra de celulose regenerada (com 23,7% de grafeno) e 5% elastano. A diferença entre as duas é só a cobertura na cintura, segundo a loja.",
-          "A [Calcinha Biquíni Cotton Up](https://todaup.com/discount/MAUAD?redirect=/products/calcinha-biquini-cotton-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao) é a mais barata das cinco e a única de algodão: 95% algodão e 5% elastano, em Preto, Branco e Cinza, do P ao G1. Tem o cós de elástico à mostra, como uma calcinha de algodão comum, e a página não cita o corte a laser da SkinUp.",
-          "Na consulta de 23/11, só GG e G1 estavam disponíveis na Calcinha Biquíni Cotton Up; confira a grade na página se você veste do P ao G, ou compare uma das quatro SkinUp."
+          "Para escolher entre as cinco calcinhas da marca, olhe primeiro cós, cobertura atrás e tecido. As quatro SkinUp têm corte a laser sem costura, grade do P ao G1 e o mesmo preço normal avulso (R$ 49,90 fora de campanha); a mudança real entre elas está na altura do cós (baixo ou alto) e na cobertura traseira (biquíni ou fio dental). A [Calcinha Biquíni Cotton Up](https://todaup.com/discount/MAUAD?redirect=/products/calcinha-biquini-cotton-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao) fica em outro uso: é de algodão, tem elástico aparente no cós, não cita corte a laser na ficha e custa menos (R$ 39,90 fora de campanha).",
+          "A composição pede leitura atenta nas fichas. Na [Biquíni SkinUp](https://todaup.com/discount/MAUAD?redirect=/products/calcinha-biquini-segunda-pele-skin-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao) e na [Cós Alto SkinUp](https://todaup.com/discount/MAUAD?redirect=/products/calcinha-cos-alto-segunda-pele-skin-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao), a página informa 95% fibra de celulose regenerada (com 23,7% de grafeno) e 5% elastano, com modelagem mais estruturada e sustentação suave na cintura na Cós Alto. Já na [Fio Dental SkinUp](https://todaup.com/discount/MAUAD?redirect=/products/calcinha-fio-dental-segunda-pele-skinup&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao) e na [Fio Dental Cós Alto SkinUp](https://todaup.com/discount/MAUAD?redirect=/products/calcinha-fio-dental-cos-alto-segunda-pele-skinup&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao), a loja separa **tecido** (76,5% poliamida e 23,5% elastano) e **forro** (95% fibra de celulose regenerada, com 23,7% de grafeno, e 5% elastano): a celulose regenerada fica só no forro, não na peça inteira."
+        ],
+        "comparisonTable": {
+          "headers": [
+            "Modelagem",
+            "Cós e cobertura",
+            "Composição (ficha)",
+            "Kits na página",
+            "Preço normal (sem cupom)"
+          ],
+          "rows": [
+            [
+              "[Biquíni SkinUp](https://todaup.com/discount/MAUAD?redirect=/products/calcinha-biquini-segunda-pele-skin-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao)",
+              "Cós baixo e modelagem biquíni; corte a laser",
+              "95% fibra de celulose regenerada (23,7% grafeno) e 5% elastano",
+              "Compre 3 e Leve 5 (R$ 149,70); Kit 10 (R$ 249,50)",
+              "R$ 49,90 (de R$ 59,90)"
+            ],
+            [
+              "[Cós Alto SkinUp](https://todaup.com/discount/MAUAD?redirect=/products/calcinha-cos-alto-segunda-pele-skin-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao)",
+              "Cós alto com sustentação suave na cintura; biquíni",
+              "95% fibra de celulose regenerada (23,7% grafeno) e 5% elastano",
+              "Compre 3 e Leve 5 (R$ 149,70); Kit 10 (R$ 249,50)",
+              "R$ 49,90 (de R$ 59,90)"
+            ],
+            [
+              "[Fio Dental SkinUp](https://todaup.com/discount/MAUAD?redirect=/products/calcinha-fio-dental-segunda-pele-skinup&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao)",
+              "Cós baixo e fio dental; corte a laser",
+              "Tecido: 76,5% poliamida e 23,5% elastano; forro: 95% celulose regenerada (23,7% grafeno) e 5% elastano",
+              "Compre 3 e Leve 5 (R$ 149,70); Kit 10 (R$ 249,50)",
+              "R$ 49,90 (de R$ 59,90)"
+            ],
+            [
+              "[Fio Dental Cós Alto SkinUp](https://todaup.com/discount/MAUAD?redirect=/products/calcinha-fio-dental-cos-alto-segunda-pele-skinup&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao)",
+              "Cós alto duplo e fio dental; corte a laser",
+              "Tecido: 76,5% poliamida e 23,5% elastano; forro: 95% celulose regenerada (23,7% grafeno) e 5% elastano",
+              "Kit 5 (20% OFF); Kit 10 (R$ 249,50)",
+              "R$ 49,90 (de R$ 59,90)"
+            ],
+            [
+              "[Biquíni Cotton Up](https://todaup.com/discount/MAUAD?redirect=/products/calcinha-biquini-cotton-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao)",
+              "Cós médio com elástico aparente; biquíni",
+              "95% algodão e 5% elastano",
+              "Sem kits na página",
+              "R$ 39,90 (de R$ 59,90)"
+            ]
+          ],
+          "caption": "Preços normais das páginas em 29/11/2026, fora de campanha e sem cupom."
+        },
+        "postParagraphs": [
+          "A loja informa: as páginas das duas Fio Dental SkinUp prometem durabilidade superior a 200 lavagens (promessa ausente nas fichas da Biquíni e da Cós Alto SkinUp), e a orientação de lavagem da linha SkinUp é usar água fria no modo delicado da máquina. Na [Calcinha Biquíni Cotton Up](https://todaup.com/discount/MAUAD?redirect=/products/calcinha-biquini-cotton-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao), a loja declara tratamento antibacteriano Polygiene e certificação OEKO-TEX (afirmando que “o tecido não possui substâncias químicas nocivas”), registro citado apenas como declaração do fabricante na ficha, sem afirmação de duração permanente.",
+          "Na consulta mais recente, a Biquíni Cotton Up seguia esgotada no P e no M nas três cores, aparecia no G apenas na cor cinza e tinha GG e G1 disponíveis em preto, branco e cinza; quem veste P ou M acaba ficando entre as quatro SkinUp. Por ser peça íntima, a política oficial da Toda Up dá 30 dias corridos após a entrega para solicitação (com a primeira troca gratuita), exigindo a peça sem uso ou lavagem, com a etiqueta fixada e com o adesivo protetor higiênico intacto.",
+          "Conta nossa: no preço de referência fora de campanha, a SkinUp avulsa com o cupom MAUAD na Toda Up cai de R$ 49,90 para R$ 44,91, e a Cotton Up cai de R$ 39,90 para R$ 35,91. As fichas avisam que “entre cupom e kit, também vale o maior desconto”, mas o regulamento da Black Week abriu exceção para cupons de influenciadoras: no teste da sacola de 29/11, durante a Black Week, o combo Compre 3 e Leve 5 aceitou o MAUAD e baixou cinco peças de R$ 149,70 para R$ 134,73 (R$ 26,95 cada). Essa conta foi medida no Compre 3 e Leve 5 naquela condição e não deve ser levada automaticamente para o Kit 5 (20% OFF) do Fio Dental Cós Alto, que a loja apresenta como outra oferta; compare sempre na sacola a mesma quantidade de avulsas com MAUAD contra o kit escolhido. Se busca modelos para treino, veja [melhores calcinhas para academia](/reviews/calcinha-para-academia); para simular outros pacotes da marca, veja [quando o kit da Toda Up compensa](/reviews/kit-toda-up-quando-compensa)."
         ],
         "images": [
           {
@@ -200064,6 +200114,46 @@ const reviewsChunk1: unknown[] = [
         }
       },
       {
+        "heading": "Medidas das calcinhas: SkinUp e Cotton Up lado a lado",
+        "paragraphs": [
+          "As quatro calcinhas SkinUp usam a mesma tabela de medidas, diferente da Cotton Up para a mesma letra. M SkinUp e G Cotton Up têm a mesma faixa de quadril, de 100 a 106 cm. Na cintura, a SkinUp vai de 75 a 84 cm e a Cotton Up, de 90 a 98 cm, então vale conferir as duas medidas antes de escolher."
+        ],
+        "comparisonTable": {
+          "headers": [
+            "Tamanho",
+            "SkinUp (cintura / quadril)",
+            "Cotton Up (cintura / quadril)"
+          ],
+          "rows": [
+            [
+              "P",
+              "67-74 cm / 90-99 cm",
+              "78-86 cm / 88-94 cm"
+            ],
+            [
+              "M",
+              "75-84 cm / 100-106 cm",
+              "84-92 cm / 94-100 cm"
+            ],
+            [
+              "G",
+              "85-94 cm / 107-115 cm",
+              "90-98 cm / 100-106 cm"
+            ],
+            [
+              "GG",
+              "95-104 cm / 116-124 cm",
+              "94-104 cm / 106-112 cm"
+            ],
+            [
+              "G1 / EGG",
+              "105-114 cm / 125-134 cm",
+              "100-110 cm / 112-120 cm"
+            ]
+          ]
+        }
+      },
+      {
         "heading": "Tamanho: a mesma letra não veste igual",
         "paragraphs": [
           "Dentro da SkinUp, os três tops têm guias de medida diferentes para a mesma letra: o M do Top Segunda Pele é 79-87 cm de sob busto e 91-98 cm de busto; o M do Clássico, 75-81 e 84-91. Na Cotton Up, os números ao lado da letra são outros (P 36-38, G1 50-52), e o busto termina em 104 cm. A tabela abaixo junta as medidas de cada página, em centímetros."
@@ -200122,7 +200212,7 @@ const reviewsChunk1: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "As calcinhas SkinUp têm um guia só, em centímetros de cintura e quadril: P 67-74 e 90-99; M 75-84 e 100-106; G 85-94 e 107-115; GG 95-104 e 116-124; G1 105-114 e 125-134. A Calcinha Biquíni Cotton Up tem guia próprio: P 78-86 e 88-94; M 84-92 e 94-100; G 90-98 e 100-106; GG 94-104 e 106-112; G1 100-110 e 112-120.",
+          "Para as calcinhas, confira também a tabela comparativa do capítulo anterior: M SkinUp e G Cotton Up têm a mesma faixa de quadril, de 100 a 106 cm. Na cintura, a SkinUp vai de 75 a 84 cm e a Cotton Up, de 90 a 98 cm.",
           "Meça o sob busto e o busto antes de escolher e compare com a coluna da peça, não com o número que você usa em outra marca. Nas páginas do Top Segunda Pele, do Clássico e dos tops Cotton Up, a loja sugere o menor entre dois tamanhos para mais firmeza e o maior para mais liberdade e conforto; a do Alça Fina não traz essa dica. Se as duas medidas apontarem letras diferentes, confirme a indicação com a marca. As tabelas de todas as linhas estão em [como descobrir seu tamanho na Toda Up](/reviews/tamanho-toda-up-como-escolher)."
         ],
         "images": [
@@ -200169,7 +200259,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Qual escolher: o veredito por perfil",
         "paragraphs": [
           "Se a prioridade é reduzir marcas sob roupa justa, a SkinUp é a proposta da loja: Alça Fina para regata e alcinha e para quem precisa de PP; Top Segunda Pele para estrutura mais simples; Clássico para quem quer push-up sem aro. As calcinhas seguem a proposta sem costura, do P ao G1.",
-          "Se a prioridade é algodão e preço, a Cotton Up é a opção: os dois tops têm sustentação leve e, na calcinha de algodão, só GG e G1 estavam disponíveis na consulta anterior, em preto, branco e cinza. É a escolha para casa, pijama e roupa larga; sob blusa colada, o resultado depende da peça por cima.",
+          "Se a prioridade é algodão e preço, a Cotton Up é a opção: os dois tops têm sustentação leve e, na calcinha de algodão, a grade estava reduzida na consulta mais recente (P e M esgotados, G só no cinza, GG e G1 em preto, branco e cinza). É a escolha para casa, pijama e roupa larga; sob blusa colada, o resultado depende da peça por cima.",
           "Nos dois casos, a faixa de tamanho decide o resto: meça e compare com a coluna da peça na tabela acima, porque a mesma letra muda de medida entre os tops da própria SkinUp e muda de número entre as duas linhas."
         ],
         "emphasis": "Se fosse para mim, eu levaria o Sutiã Top Alça Fina, porque é o único com PP e tem a alça mais fina que a da regata.",
@@ -200200,7 +200290,8 @@ const reviewsChunk1: unknown[] = [
           "Qual é o cupom da Toda Up? É o MAUAD, com 10% OFF no site oficial da Toda Up, em todas as formas de pagamento. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.",
           "Tem SkinUp em PP? Só o Sutiã Top Alça Fina, no PP (34-36). O Top Segunda Pele, o Clássico e as calcinhas começam no P.",
           "O top Cotton Up tem sustentação? Segundo as páginas do Top Faixa e do Top Triangular, a sustentação é leve, com bojo removível; a própria loja diz que não é alta sustentação.",
-          "SkinUp é segunda pele de verdade? É como a loja descreve a linha: corte a laser, acabamento ultrafino e sem costura, para sumir na roupa."
+          "SkinUp é segunda pele de verdade? É como a loja descreve a linha: corte a laser, acabamento ultrafino e sem costura, para sumir na roupa.",
+          "As calcinhas SkinUp e Cotton Up têm troca se o tamanho não servir? Pela política da Toda Up, sim, em até 30 dias corridos após a entrega (com a primeira troca gratuita), desde que a peça não tenha sido lavada, mantenha a etiqueta fixada e conserve o adesivo protetor higiênico intacto na parte íntima."
         ]
       }
     ],
@@ -200213,7 +200304,7 @@ const reviewsChunk1: unknown[] = [
       "skipIf": [
         "Quem não acha o seu tamanho na coluna da peça: a mesma letra muda de medida entre as linhas.",
         "Quem quer sustentação alta no Cotton Up: a loja a classifica como leve.",
-        "Quem veste P, M ou G e procura a Calcinha Biquíni Cotton Up sem conferir a página: na consulta de 23/11, só GG e G1 estavam disponíveis."
+        "Quem veste P ou M e procura a Calcinha Biquíni Cotton Up sem conferir a página: na consulta mais recente, ela estava esgotada nesses tamanhos, com o G apenas no cinza e GG e G1 disponíveis."
       ]
     }
   },
@@ -378336,6 +378427,400 @@ const reviewsChunk3: unknown[] = [
         "slug": "is-hostinger-good-ar"
       }
     ]
+  },
+  {
+    "id": 1593,
+    "slug": "sutia-sem-costura-toda-up-ou-lupo",
+    "locale": "pt",
+    "title": "Sutiã sem costura Toda Up ou Lupo: qual escolher",
+    "seoTitle": "Sutiã sem costura Toda Up ou Lupo: modelos, tamanhos e trocas",
+    "type": "Comparativo",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "publishedAt": "29 de novembro de 2026",
+    "publishedAtISO": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "draft": false,
+    "isNew": true,
+    "description": "Seis sutiãs sem costura da Lupo e da Toda Up comparados em bojo, fecho, regulagem nas alças, faixa de tamanho, regra de troca e preço com o cupom MAUAD na Toda Up.",
+    "metaDescription": "O cupom MAUAD dá 10% OFF na Toda Up. Sutiã sem costura Toda Up ou Lupo: Curve 41318, 41378 e 41388 contra Slim, Up e Top SkinUp em tamanho e troca.",
+    "image": "/images/reviews/toda-up/sutia-sem-costura-toda-up-ou-lupo-hero-pt.webp",
+    "imageAlt": "Foto oficial do Sutiã Comfort Up rosa da Toda Up ao lado da chamada Toda Up ou Lupo? Sutiã sem costura.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "O botão leva ao site oficial com o cupom MAUAD na Toda Up no link. Confira a aplicação dos 10% OFF e o total na sacola antes de fechar.",
+      "label": "Ver sutiãs na Toda Up",
+      "url": "https://todaup.com/discount/MAUAD?redirect=/products/sutia-comfort-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao",
+      "sponsored": true
+    },
+    "coupon": "MAUAD",
+    "affiliate": "toda-up",
+    "editorialNote": "Feito com dados das fichas da Toda Up e da Lupo, sem uso nosso. Podemos receber comissão pelo cupom MAUAD na Toda Up e links.",
+    "relatedArticles": [
+      {
+        "slug": "sutia-toda-up-qual-escolher"
+      },
+      {
+        "slug": "toda-up-ou-lupo-sutia-adesivo"
+      },
+      {
+        "slug": "tamanho-toda-up-como-escolher"
+      },
+      {
+        "slug": "skinup-ou-cotton-up-toda-up"
+      }
+    ],
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "Sem bojo, o Curve 41388 da Lupo tem o menor preço exibido sem cupom e loja física. Com bojo removível, o custo cai com o cupom MAUAD na Toda Up, que aceita troca online em trinta dias. Abaixo estão os seis modelos, a equivalência de tamanhos e as políticas."
+        ],
+        "links": [
+          {
+            "label": "Cupom MAUAD na Toda Up",
+            "href": "/cupons/toda-up"
+          }
+        ]
+      },
+      {
+        "heading": "Os seis modelos lado a lado",
+        "paragraphs": [
+          "A comparação junta os três sutiãs “Curve Sem Costura” do catálogo da Lupo (separados pela referência numérica, já que usam o mesmo nome comercial) e os três sem costura de vestir da Toda Up: Comfort Slim, Comfort Up e Top Segunda Pele SkinUp.",
+          "O Comfort Line não entra nesta lista porque tem recorte tomara que caia; ele está no [guia dos três sutiãs Comfort da Toda Up](/reviews/sutia-toda-up-qual-escolher). Modelos sem alças também ficam no [comparativo de sutiã adesivo Toda Up ou Lupo](/reviews/toda-up-ou-lupo-sutia-adesivo)."
+        ],
+        "comparisonTable": {
+          "headers": [
+            "Modelo",
+            "Marca",
+            "Bojo",
+            "Fecho e alças",
+            "Grade",
+            "Preço sem cupom"
+          ],
+          "rows": [
+            [
+              "Curve Sem Costura (ref. 41318)",
+              "Lupo",
+              "Removível (100% poliéster)",
+              "Fecho, regulador e costas regata; alças largas",
+              "P (36-38) a XG (52-54)",
+              "R$ 184,90"
+            ],
+            [
+              "Curve Sem Costura (ref. 41378)",
+              "Lupo",
+              "Sem bojo",
+              "Fecho e regulador nas costas",
+              "P (36-38) a XG (52-54)",
+              "R$ 175,90"
+            ],
+            [
+              "Curve Sem Costura (ref. 41388)",
+              "Lupo",
+              "Sem bojo",
+              "Fecho e regulador nas costas",
+              "P (36-38) a XG (52-54)",
+              "R$ 159,90"
+            ],
+            [
+              "[Comfort Slim](https://todaup.com/discount/MAUAD?redirect=/products/sutia-comfort-slim&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao)",
+              "Toda Up",
+              "Removível",
+              "Fecho de colchetes; alças finas fixas com regulagem",
+              "PP (34-36) a GG (44-46)",
+              "R$ 189,90"
+            ],
+            [
+              "[Comfort Up](https://todaup.com/discount/MAUAD?redirect=/products/sutia-comfort-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao)",
+              "Toda Up",
+              "Removível",
+              "Fecho de colchetes; alças largas com regulagem",
+              "PP (34-36) a G3 (54-56)",
+              "R$ 189,90"
+            ],
+            [
+              "[Top Segunda Pele SkinUp](https://todaup.com/discount/MAUAD?redirect=/products/top-segunda-pele-skin-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao)",
+              "Toda Up",
+              "Removível",
+              "Peça de vestir sem fecho e sem regulagem nas costas",
+              "P (38-40) a G1 (46-48)",
+              "R$ 169,90"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Os três Curve Sem Costura da Lupo",
+        "paragraphs": [
+          "Na Lupo, os três modelos levam o mesmo nome comercial, então a referência numérica evita comprar a modelagem errada. Todos usam tecnologia seamless em fio trilobal com malha dupla e contam com fecho e regulador nas costas, mas mudam em presença de bojo, textura, desenho das costas e composição.",
+          "O Curve 41318 (93% poliamida e 7% elastano) é o único dos três com bojo removível e traz jacquard croco acetinado e costas estilo regata; a marca diz que suas alças elásticas mais largas distribuem melhor o peso do busto. Faz sentido para quem quer bojo na Lupo ou prefere comprar e experimentar em loja física; passe se você rejeita costas regata ou procura peça sem bojo.",
+          "O Curve 41378 (94% poliamida e 6% elastano) e o Curve 41388 (93% poliamida e 7% elastano) são sem aro, sem bojo e têm fecho e regulador nas costas. O 41378 aposta em pontos canelados para quem prefere visual canelado sem bojo (e não atende quem quer bojo removível); já o 41388 usa acabamento rendado e tem o menor preço exibido sem cupom entre os modelos com fecho da lista, indicado para quem busca pagar menos sem cupom e dispensa bojo."
+        ]
+      },
+      {
+        "heading": "Os três sem costura de vestir da Toda Up",
+        "paragraphs": [
+          "Na Toda Up, os três modelos vêm com bojo removível, mas mudam no decote, na largura das alças, na existência de fecho e no alcance da grade (para ver o comparativo completo incluindo o Comfort Line, veja o [guia de sutiãs da Toda Up](/reviews/sutia-toda-up-qual-escolher)).",
+          "O [Comfort Slim](https://todaup.com/discount/MAUAD?redirect=/products/sutia-comfort-slim&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao) (segundo a ficha, “76,6% poliamida e 23,5% elastano”) combina decote em V, alças finas fixas com reguladores e fecho de colchetes, do PP (34-36) ao GG (44-46). É para quem veste PP, prefere gola em V e quer ajuste fino nas costas; não atende acima do 46.",
+          "O [Comfort Up](https://todaup.com/discount/MAUAD?redirect=/products/sutia-comfort-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao) (mesma composição declarada de “76,6% poliamida e 23,5% elastano”) entrega faixa inferior e alças largas com regulagem e fecho de colchetes, indo do PP (34-36) ao G3 (54-56). É a escolha quando você prefere base larga com regulagem nas costas ou veste do 46 ao 56; passe se preferir alça fina e decote em V mais aberto.",
+          "O [Top Segunda Pele SkinUp](https://todaup.com/discount/MAUAD?redirect=/products/top-segunda-pele-skin-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao) (76,5% poliamida e 23,5% elastano) tem corte a laser e alça larga, mas veste inteiro como top, **sem fecho e sem regulagem nas costas**, do P (38-40) ao G1 (46-48). Serve para quem prefere vestir sem colchetes pagando menos; evite se você depende de regulagem nas alças e no tórax ou usa PP."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/toda-up/sutia-sem-costura-toda-up-comfort-slim-costas.webp",
+            "alt": "Costas do Sutiã Comfort Slim da Toda Up mostrando o fecho de colchetes e os reguladores nas alças.",
+            "caption": "Comfort Slim por trás: fecho de colchetes e reguladores nas alças. Foto oficial da Toda Up.",
+            "objectFit": "contain",
+            "aspectRatio": 1,
+            "href": "https://todaup.com/discount/MAUAD?redirect=/products/sutia-comfort-slim&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao"
+          },
+          {
+            "src": "/images/reviews/toda-up/sutia-sem-costura-toda-up-comfort-up-preto.webp",
+            "alt": "Detalhe lateral do Sutiã Comfort Up preto da Toda Up mostrando alça larga e base sem costura.",
+            "caption": "Comfort Up em preto: alça larga e base alta sob o busto. Foto oficial da Toda Up.",
+            "objectFit": "contain",
+            "aspectRatio": 1,
+            "href": "https://todaup.com/discount/MAUAD?redirect=/products/sutia-comfort-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao"
+          }
+        ],
+        "styling": {
+          "layout": "tags",
+          "items": [
+            {
+              "piece": "Sutiã Comfort Slim",
+              "url": "https://todaup.com/discount/MAUAD?redirect=/products/sutia-comfort-slim&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao",
+              "howTo": "Sob blusa gola V ou peça mais cavada, aproveitando o decote frontal e as alças finas ajustáveis.",
+              "occasion": "Camisa social aberta, camiseta gola V e vestido de alça média.",
+              "pairsWith": [
+                {
+                  "label": "blusa gola V"
+                },
+                {
+                  "label": "camisa aberta"
+                },
+                {
+                  "label": "Calcinha Biquíni SkinUp",
+                  "url": "https://todaup.com/discount/MAUAD?redirect=/products/calcinha-biquini-segunda-pele-skin-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao",
+                  "note": "para reduzir marcas"
+                }
+              ]
+            },
+            {
+              "piece": "Sutiã Comfort Up",
+              "url": "https://todaup.com/discount/MAUAD?redirect=/products/sutia-comfort-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao",
+              "howTo": "Sob blusa fechada ou regata de alça larga, usando a base larga e a regulagem traseira para firmar o ajuste.",
+              "occasion": "Trabalho, viagem e camiseta básica de uso contínuo.",
+              "pairsWith": [
+                {
+                  "label": "camiseta básica"
+                },
+                {
+                  "label": "regata larga"
+                },
+                {
+                  "label": "Calcinha Cós Alto SkinUp",
+                  "url": "https://todaup.com/discount/MAUAD?redirect=/products/calcinha-cos-alto-segunda-pele-skin-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao",
+                  "note": "conjunto de base larga"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "heading": "Tamanhos: letras e numerações não coincidem",
+        "paragraphs": [
+          "Comparar só pela letra causa erro de tamanho porque a mesma sigla representa manequins diferentes entre as marcas. Na Lupo, o 44-46 aparece como G e a numeração vai até o XG (52-54); no Comfort Slim e no Comfort Up, o 44-46 já é o GG, e a Toda Up ainda tem PP (34-36) antes do P.",
+          "Nos três Curve da Lupo, as páginas mostram apenas as letras e a equivalência numérica de manequim, sem tabela aberta em centímetros; na Toda Up, as fichas detalham sob busto e busto em centímetros, reunidos em [como escolher seu tamanho na Toda Up](/reviews/tamanho-toda-up-como-escolher)."
+        ],
+        "comparisonTable": {
+          "headers": [
+            "Letra",
+            "Lupo Curve (41318 / 41378 / 41388)",
+            "Comfort Slim (Toda Up)",
+            "Comfort Up (Toda Up)",
+            "Top Segunda Pele SkinUp (Toda Up)"
+          ],
+          "rows": [
+            [
+              "PP",
+              "Não tem",
+              "34-36",
+              "34-36",
+              "Não tem"
+            ],
+            [
+              "P",
+              "36-38",
+              "38-40",
+              "38-40",
+              "38-40"
+            ],
+            [
+              "M",
+              "40-42",
+              "40-42",
+              "40-42",
+              "40-42"
+            ],
+            [
+              "G",
+              "44-46",
+              "42-44",
+              "42-44",
+              "42-44"
+            ],
+            [
+              "GG",
+              "48-50",
+              "44-46",
+              "44-46",
+              "44-46"
+            ],
+            [
+              "XG",
+              "52-54",
+              "Não tem",
+              "Não tem (segue em G1 a G3)",
+              "Não tem"
+            ],
+            [
+              "G1 / G2 / G3",
+              "Não tem",
+              "Não tem",
+              "G1 (46-50), G2 (50-52), G3 (54-56)",
+              "G1 (46-48)"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Troca, devolução e lojas físicas",
+        "paragraphs": [
+          "Para quem compra online com dúvida de caimento, a política de troca separa bem as duas lojas. Na política vigente do e-commerce da Lupo, a marca declara literalmente que “não disponibilizamos mais a opção de troca de produtos sem defeito por outros modelos, tamanhos ou cores”: se o Curve não servir pelo site, você solicita a devolução em até 7 dias corridos após o recebimento, com postagem reversa sem custo ao consumidor e estorno ou voucher de 30 dias vinculado ao CPF. Em compras presenciais nas lojas físicas e franquias Lupo, a troca segue normalmente.",
+          "A loja informa: a Toda Up mantém troca e devolução em até 30 dias corridos após a entrega, com a primeira troca com frete grátis, desde que o sutiã não tenha sido usado ou lavado e conserve a etiqueta intacta. O envio na Toda Up acontece em até 3 dias úteis depois da confirmação do pagamento, por Sedex, Loggi ou Jadlog."
+        ]
+      },
+      {
+        "heading": "Preços sem cupom e conta com o cupom MAUAD na Toda Up",
+        "paragraphs": [
+          "Na Lupo, a tabela traz o preço exibido sem cupom em cada página (nas referências 41388 e 41378, as fichas já identificam esses valores como promocionais). Na Toda Up, usamos o preço de referência fora de campanha e aplicamos a conta de 10% OFF do cupom MAUAD na Toda Up (que não vale em itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva): os R$ 152,91 do Top Segunda Pele SkinUp e os R$ 170,91 dos dois Comfort saem dessa conta sobre o preço de referência."
+        ],
+        "comparisonTable": {
+          "headers": [
+            "Modelo",
+            "Marca",
+            "Preço sem cupom",
+            "Com cupom MAUAD na Toda Up"
+          ],
+          "rows": [
+            [
+              "Curve Sem Costura (ref. 41388)",
+              "Lupo",
+              "R$ 159,90",
+              "Sem cupom na loja"
+            ],
+            [
+              "[Top Segunda Pele SkinUp](https://todaup.com/discount/MAUAD?redirect=/products/top-segunda-pele-skin-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao)",
+              "Toda Up",
+              "R$ 169,90",
+              "R$ 152,91"
+            ],
+            [
+              "Curve Sem Costura (ref. 41378)",
+              "Lupo",
+              "R$ 175,90",
+              "Sem cupom na loja"
+            ],
+            [
+              "Curve Sem Costura (ref. 41318)",
+              "Lupo",
+              "R$ 184,90",
+              "Sem cupom na loja"
+            ],
+            [
+              "[Comfort Slim](https://todaup.com/discount/MAUAD?redirect=/products/sutia-comfort-slim&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao)",
+              "Toda Up",
+              "R$ 189,90",
+              "R$ 170,91"
+            ],
+            [
+              "[Comfort Up](https://todaup.com/discount/MAUAD?redirect=/products/sutia-comfort-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao)",
+              "Toda Up",
+              "R$ 189,90",
+              "R$ 170,91"
+            ]
+          ],
+          "caption": "Valores consultados em 29/11/2026: preço exibido sem cupom na Lupo e preço de referência fora de campanha na Toda Up."
+        },
+        "postParagraphs": [
+          "Conta nossa: nessa conta de 10% sobre o preço de referência com o cupom MAUAD na Toda Up, o Top Segunda Pele SkinUp sai por R$ 152,91 e fica o mais barato entre os seis; sem cupom, o menor preço exibido sem cupom é o do Curve 41388 (R$ 159,90), que segue a escolha sem bojo mais em conta. O frete na Toda Up varia pelo CEP ou segue o piso vigente exibido no site; confira o funcionamento do desconto em [cupom MAUAD na Toda Up](/cupons/toda-up) e quando kits baixam o custo unitário em [kits da Toda Up: quando compensa](/reviews/kit-toda-up-quando-compensa)."
+        ]
+      },
+      {
+        "heading": "Qual escolher: o veredito por perfil",
+        "paragraphs": [
+          "Se você quer o menor preço exibido sem cupom em modelo sem bojo, prefere acabamento canelado ou rendado ou faz questão de provar e trocar presencialmente em loja física, a linha Curve Sem Costura da Lupo faz sentido — conferindo na etiqueta se está levando o 41388 (rendado sem bojo), o 41378 (canelado sem bojo) ou o 41318 (regata com bojo).",
+          "Se você prefere bojo removível e quer segurança de troca de tamanho pela internet em até 30 dias corridos (com primeira troca com frete grátis), a Toda Up leva vantagem na conta de 10% sobre o preço de referência com o cupom MAUAD na Toda Up: o Top Segunda Pele SkinUp é o mais barato entre os seis nessa conta (para quem dispensa colchetes nas costas), o Comfort Slim resolve decote em V e alças finas (PP ao GG) e o Comfort Up entrega base e alças largas até o G3 (54-56)."
+        ],
+        "emphasis": "Se eu estivesse comprando online com dúvida entre dois tamanhos, iria de Comfort Slim ou Comfort Up com o cupom MAUAD na Toda Up pelos 30 dias e primeira troca com frete grátis; para pagar o menor valor entre os seis nessa conta, o vencedor é o Top Segunda Pele SkinUp.",
+        "links": [
+          {
+            "label": "Ver Comfort Up na Toda Up",
+            "href": "https://todaup.com/discount/MAUAD?redirect=/products/sutia-comfort-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao",
+            "sponsored": true
+          },
+          {
+            "label": "Ver Comfort Slim na Toda Up",
+            "href": "https://todaup.com/discount/MAUAD?redirect=/products/sutia-comfort-slim&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao",
+            "sponsored": true
+          },
+          {
+            "label": "Ver Top Segunda Pele na Toda Up",
+            "href": "https://todaup.com/discount/MAUAD?redirect=/products/top-segunda-pele-skin-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao",
+            "sponsored": true
+          },
+          {
+            "label": "Cupom MAUAD na Toda Up",
+            "href": "/cupons/toda-up"
+          }
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Qual é o cupom da Toda Up? É o MAUAD, com 10% OFF no site oficial da Toda Up, em todas as formas de pagamento. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.",
+          "O sutiã Curve da Lupo tem bojo? Só a referência 41318 traz bojo removível; os modelos 41378 (canelado) e 41388 (rendado) são sem aro e sem bojo.",
+          "Qual é a diferença entre os sutiãs Curve Sem Costura? Mesmo compartilhando o nome comercial, eles mudam pela referência: o 41318 tem bojo removível, jacquard croco acetinado e costas regata; o 41378 (canelado) e o 41388 (rendado) não têm bojo e trazem fecho e regulador nas costas.",
+          "A Lupo troca tamanho de compra online? Não no site oficial: a política vigente informa que não oferece troca de produto sem defeito por outro tamanho, modelo ou cor, permitindo apenas devolução em até 7 dias corridos com postagem reversa sem custo. Nas lojas físicas da marca, trocas de compras presenciais seguem normais.",
+          "O Comfort Slim tem bojo? Sim, o Comfort Slim da Toda Up vem com bojo removível, sem aro, decote em V e fecho de colchetes com regulagem nas alças.",
+          "Até que tamanho vai cada um? Os três Curve Sem Costura da Lupo vão do P (36-38) ao XG (52-54); na Toda Up, o Top Segunda Pele SkinUp vai do P (38-40) ao G1 (46-48), o Comfort Slim vai do PP (34-36) ao GG (44-46) e o Comfort Up cobre do PP (34-36) ao G3 (54-56)."
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "Você quer o menor preço exibido sem cupom sem bojo ou faz questão de experimentar e trocar em loja física: avalie os Curve Sem Costura da Lupo conferindo a referência exata (41318 com bojo; 41378 ou 41388 sem bojo).",
+        "Você quer o mais barato entre os seis na conta com o cupom MAUAD na Toda Up (sem colchetes): escolha o Top Segunda Pele SkinUp; se preferir decote em V, PP ou alças finas ajustáveis, vá de Comfort Slim com o cupom MAUAD na Toda Up.",
+        "Você precisa de base larga, veste entre 46 e 56 ou valoriza troca online em 30 dias com primeira troca com frete grátis: escolha o Comfort Up com o cupom MAUAD na Toda Up."
+      ],
+      "skipIf": [
+        "Não compre no e-commerce da Lupo esperando troca direta de numeração: a política online hoje oferece somente devolução em até 7 dias corridos.",
+        "Passe o Top Segunda Pele SkinUp se você depende de fecho de colchetes e alças com regulador ou se veste PP.",
+        "Passe o Comfort Slim se você veste acima do 46 (GG da Toda Up): confira na tabela de tamanhos quais modelos seguem na grade para a sua numeração."
+      ]
+    }
   }
 ];
 
