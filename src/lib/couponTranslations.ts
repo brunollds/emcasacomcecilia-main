@@ -66,8 +66,8 @@ export type AffiliateOfferTranslation = OfferTranslationBase & {
 export type CodeOfferTranslation = OfferTranslationBase & {
   offerTypeLabel?: string;
   offerTypeLabelPlural?: string;
-  // Só com teste feito no site que a página do idioma abre (o global, não o /br).
-  // O dia do teste que o testNote do idioma conta (a Hostinger fora do PT conta o do site global).
+  // Só com teste feito fora do /br: na Hostinger, o site regional do idioma quando ele existe (es, fr, de, it, ja,
+  // ko), em moeda local, e o global em dólar nos outros. testedAt é o dia desse teste.
   testedAt?: string;
   testNote?: string;
   codeFieldLabel?: string;
@@ -3251,7 +3251,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: '¿El cupón de Hostinger SONAR20 funciona hoy?',
         answer:
-          'Sí. En nuestra prueba del 29 de noviembre de 2026, SONAR20 dio un 20% de descuento en el plan Premium de 48 meses en el sitio de Hostinger para España y en el sitio global. La fecha y los importes de la prueba están en "Cómo probamos el cupón", en esta página.',
+          'Sí. En nuestra prueba del 29 de noviembre de 2026, SONAR20 dio un 20% de descuento en el plan Premium de 48 meses en el sitio de Hostinger para España. La fecha y los importes de la prueba están en "Cómo probamos el cupón", en esta página.',
       },
       {
         question: '¿SONAR20 funciona para clientes actuales de Hostinger?',
@@ -3308,7 +3308,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'cupon-hostinger-codigo-de-referido', alt: 'Resumen del pedido en el carrito de Hostinger con la línea Coupon applied y la etiqueta SONAR20' },
     testedAt: '2026-11-29',
     testNote:
-      'Escribimos SONAR20 en el campo del cupón del carrito de Hostinger, sin el enlace de referido y sin iniciar sesión. En el sitio de Hostinger para España, en euros, el plan Premium de 48 meses pasó de 85,92 € a 68,74 € antes de impuestos (17,18 € menos): el 20% sobre el precio de Black Friday que Hostinger ya mostraba. En el sitio global, en dólares, el mismo plan pasó de $95.52 a $76.42, y el VPS KVM 2 pasó de $210.96 a $168.77 en 24 meses y de $13.99 a $11.19 en 1 mes. Los precios en otros países de habla hispana son distintos.',
+      'Escribimos SONAR20 en el campo del cupón del carrito de Hostinger, sin el enlace de referido y sin iniciar sesión. En el sitio de Hostinger para España, en euros, el plan Premium de 48 meses pasó de 85,92 € a 68,74 € antes de impuestos (17,18 € menos): el 20% sobre el precio de Black Friday que Hostinger ya mostraba. Los precios en otros países de habla hispana son distintos.',
     codeFieldLabel: 'Have a coupon code?',
     codeInstructions: [
       'Copia el código SONAR20 de la tarjeta de arriba.',
@@ -3347,7 +3347,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       },
       {
         question: `Le code promo Hostinger SONAR20 fonctionne-t-il aujourd’hui${NBSP}?`,
-        answer: `Oui. Lors de notre test du 29 novembre 2026, SONAR20 a donné 20${NBSP}% de réduction sur l’offre Premium de 48 mois sur le site français de Hostinger et sur le site international. La date et les montants du test figurent dans «${NBSP}Comment nous avons testé le code promo${NBSP}», sur cette page.`,
+        answer: `Oui. Lors de notre test du 29 novembre 2026, SONAR20 a donné 20${NBSP}% de réduction sur l’offre Premium de 48 mois sur le site français de Hostinger. La date et les montants du test figurent dans «${NBSP}Comment nous avons testé le code promo${NBSP}», sur cette page.`,
       },
       {
         question: `SONAR20 fonctionne-t-il pour les clients existants de Hostinger${NBSP}?`,
@@ -3396,7 +3396,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     stacking: [{ benefit: 'promocoes', stacks: 'sim', condition: 'Les 20 % s’appliquent sur le prix promotionnel que Hostinger affiche déjà dans le panier' }],
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'code-promo-hostinger-parrainage', alt: 'Récapitulatif de commande dans le panier Hostinger avec la ligne Coupon applied et l’étiquette SONAR20' },
     testedAt: '2026-11-29',
-    testNote: `Nous avons saisi SONAR20 dans le champ du code promo du panier de Hostinger, sans le lien de parrainage et sans être connecté. Sur le site français de Hostinger, en euros, l’offre Premium de 48 mois est passée de 95,52${NBSP}€ à 76,42${NBSP}€ avant taxes (19,10${NBSP}€ de moins)${NBSP}: 20${NBSP}% sur le prix Black Friday que Hostinger affichait déjà. Sur le site international, en dollars, la même offre est passée de $95.52 à $76.42, et le VPS KVM 2 de $210.96 à $168.77 sur 24 mois et de $13.99 à $11.19 sur 1 mois.`,
+    testNote: `Nous avons saisi SONAR20 dans le champ du code promo du panier de Hostinger, sans le lien de parrainage et sans être connecté. Sur le site français de Hostinger, en euros, l’offre Premium de 48 mois est passée de 95,52${NBSP}€ à 76,42${NBSP}€ avant taxes (19,10${NBSP}€ de moins)${NBSP}: 20${NBSP}% sur le prix Black Friday que Hostinger affichait déjà.`,
     codeFieldLabel: 'Have a coupon code?',
     codeInstructions: [
       'Copiez le code SONAR20 depuis la carte ci-dessus.',
@@ -3434,7 +3434,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       },
       {
         question: `Funktioniert der Gutschein SONAR20 heute?`,
-        answer: `Ja. Beim Test am 29. November 2026 hat SONAR20 auf der deutschen und der globalen Hostinger-Seite 20${NBSP}% vom Tarif Premium mit 48 Monaten Laufzeit abgezogen. Das Datum und die Beträge des Tests stehen auf dieser Seite unter „So haben wir den Gutschein getestet“.`,
+        answer: `Ja. Beim Test am 29. November 2026 hat SONAR20 auf der deutschen Hostinger-Seite 20${NBSP}% vom Tarif Premium mit 48 Monaten Laufzeit abgezogen. Das Datum und die Beträge des Tests stehen auf dieser Seite unter „So haben wir den Gutschein getestet“.`,
       },
       {
         question: `Gilt SONAR20 auch für bestehende Hostinger-Kunden?`,
@@ -3483,7 +3483,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     stacking: [{ benefit: 'promocoes', stacks: 'sim', condition: 'Die 20 % gelten auf den Aktionspreis, den Hostinger bereits im Warenkorb anzeigt' }],
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'hostinger-gutschein-empfehlungscode', alt: 'Bestellübersicht im Hostinger-Warenkorb mit der Zeile Coupon applied und dem Etikett SONAR20' },
     testedAt: '2026-11-29',
-    testNote: `Wir haben SONAR20 im Gutscheinfeld im Warenkorb von Hostinger eingegeben, ohne den Empfehlungslink und ohne Anmeldung. Auf der deutschen Hostinger-Seite, in Euro, sank der Tarif Premium mit 48 Monaten Laufzeit vor Steuern von 95,52${NBSP}€ auf 76,42${NBSP}€, also 19,10${NBSP}€ weniger: 20${NBSP}% auf den Black-Friday-Preis, den Hostinger schon anzeigte. Auf der globalen Seite, in US-Dollar, sank derselbe Tarif von $95.52 auf $76.42, und VPS KVM 2 von $210.96 auf $168.77 bei 24 Monaten und von $13.99 auf $11.19 bei 1 Monat.`,
+    testNote: `Wir haben SONAR20 im Gutscheinfeld im Warenkorb von Hostinger eingegeben, ohne den Empfehlungslink und ohne Anmeldung. Auf der deutschen Hostinger-Seite, in Euro, sank der Tarif Premium mit 48 Monaten Laufzeit vor Steuern von 95,52${NBSP}€ auf 76,42${NBSP}€, also 19,10${NBSP}€ weniger: 20${NBSP}% auf den Black-Friday-Preis, den Hostinger schon anzeigte.`,
     codeFieldLabel: 'Have a coupon code?',
     codeInstructions: [
       'Kopieren Sie den Code SONAR20 aus der Karte oben.',
@@ -3524,7 +3524,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Il coupon Hostinger SONAR20 funziona oggi?',
         answer:
-          'Sì. Nel nostro test del 29 novembre 2026, SONAR20 ha dato il 20% di sconto sul piano Premium da 48 mesi sul sito italiano di Hostinger e sul sito globale. La data e gli importi del test sono in "Come abbiamo testato il coupon", su questa pagina.',
+          'Sì. Nel nostro test del 29 novembre 2026, SONAR20 ha dato il 20% di sconto sul piano Premium da 48 mesi sul sito italiano di Hostinger. La data e gli importi del test sono in "Come abbiamo testato il coupon", su questa pagina.',
       },
       {
         question: 'SONAR20 vale per i clienti Hostinger già esistenti?',
@@ -3581,7 +3581,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'coupon-hostinger-codice-invito', alt: 'Riepilogo dell’ordine nel carrello Hostinger con la riga Coupon applied e l’etichetta SONAR20' },
     testedAt: '2026-11-29',
     testNote:
-      'Abbiamo inserito SONAR20 nel campo del coupon del carrello di Hostinger, senza il link di referral e senza fare il login. Sul sito italiano di Hostinger, in euro, il piano Premium da 48 mesi è passato da 95,52 € a 76,42 € prima delle tasse, 19,10 € in meno: il 20% sul prezzo Black Friday che Hostinger mostrava già. Sul sito globale, in dollari, lo stesso piano è passato da $95.52 a $76.42, e il VPS KVM 2 da $210.96 a $168.77 con 24 mesi e da $13.99 a $11.19 con 1 mese.',
+      'Abbiamo inserito SONAR20 nel campo del coupon del carrello di Hostinger, senza il link di referral e senza fare il login. Sul sito italiano di Hostinger, in euro, il piano Premium da 48 mesi è passato da 95,52 € a 76,42 € prima delle tasse, 19,10 € in meno: il 20% sul prezzo Black Friday che Hostinger mostrava già.',
     codeFieldLabel: 'Have a coupon code?',
     codeInstructions: [
       'Copia il codice SONAR20 dalla scheda qui sopra.',
@@ -3622,7 +3622,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Hostinger 쿠폰 SONAR20은 지금도 작동하나요?',
         answer:
-          '네. 2026년 11월 29일 테스트에서 SONAR20은 Hostinger 한국 사이트와 글로벌 사이트의 48개월 Premium 요금제에 20% 할인을 적용했습니다. 테스트 날짜와 금액은 이 페이지의 "쿠폰 테스트 방법"에 있습니다.',
+          '네. 2026년 11월 29일 테스트에서 SONAR20은 Hostinger 한국 사이트의 48개월 Premium 요금제에 20% 할인을 적용했습니다. 테스트 날짜와 금액은 이 페이지의 "쿠폰 테스트 방법"에 있습니다.',
       },
       {
         question: 'SONAR20은 기존 Hostinger 고객도 쓸 수 있나요?',
@@ -3679,7 +3679,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'hostinger-referral-code-ko', alt: 'Hostinger 장바구니의 주문 요약. Coupon applied 줄과 SONAR20 라벨이 보입니다' },
     testedAt: '2026-11-29',
     testNote:
-      '추천 링크 없이, 로그인하지 않은 상태로 Hostinger 장바구니의 쿠폰 입력란에 SONAR20을 입력했습니다. Hostinger 한국 사이트에서 원화 기준으로 48개월 Premium 요금제의 세금 전 금액은 ₩133,392에서 ₩106,714로, ₩26,678 줄었습니다. Hostinger가 이미 보여 주던 블랙 프라이데이 가격에 20%가 추가로 적용된 금액입니다. 글로벌 사이트에서 미국 달러 기준으로는 같은 요금제가 $95.52에서 $76.42로 내려갔고, VPS KVM 2는 24개월 기준 $210.96에서 $168.77로, 1개월 기준 $13.99에서 $11.19로 내려갔습니다.',
+      '추천 링크 없이, 로그인하지 않은 상태로 Hostinger 장바구니의 쿠폰 입력란에 SONAR20을 입력했습니다. Hostinger 한국 사이트에서 원화 기준으로 48개월 Premium 요금제의 세금 전 금액은 ₩133,392에서 ₩106,714로, ₩26,678 줄었습니다. Hostinger가 이미 보여 주던 블랙 프라이데이 가격에 20%가 추가로 적용된 금액입니다.',
     codeFieldLabel: 'Have a coupon code?',
     codeInstructions: [
       '위 카드에서 코드 SONAR20을 복사하세요.',
@@ -3720,7 +3720,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Hostingerのクーポン SONAR20 は今も使えますか？',
         answer:
-          'はい。2026年11月29日のテストでは、SONAR20はHostingerの日本サイトとグローバルサイトで、48か月のPremiumプランを20%オフにしました。テストの日付と金額は、このページの「クーポンのテスト方法」に載っています。',
+          'はい。2026年11月29日のテストでは、SONAR20はHostingerの日本サイトで、48か月のPremiumプランを20%オフにしました。テストの日付と金額は、このページの「クーポンのテスト方法」に載っています。',
       },
       {
         question: 'SONAR20は既存のHostinger顧客も使えますか？',
@@ -3777,7 +3777,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'hostinger-referral-code-ja', alt: 'HostingerのカートにあるCoupon applied行とSONAR20のラベルが表示された注文概要' },
     testedAt: '2026-11-29',
     testNote:
-      '紹介リンクを使わず、ログインもせずに、Hostingerのカートのクーポン入力欄にSONAR20を入力しました。Hostingerの日本サイトでは、日本円で、48か月のPremiumプランの合計（税別）が14,352円から11,482円になり、2,870円安くなりました。Hostingerがすでに表示していたブラックフライデー価格からさらに20%割り引かれています。グローバルサイトでは、米ドルで同じプランが$95.52から$76.42に、VPS KVM 2は24か月で$210.96から$168.77に、1か月で$13.99から$11.19になりました。',
+      '紹介リンクを使わず、ログインもせずに、Hostingerのカートのクーポン入力欄にSONAR20を入力しました。Hostingerの日本サイトでは、日本円で、48か月のPremiumプランの合計（税別）が14,352円から11,482円になり、2,870円安くなりました。Hostingerがすでに表示していたブラックフライデー価格からさらに20%割り引かれています。',
     codeFieldLabel: 'Have a coupon code?',
     codeInstructions: [
       '上のカードからコード SONAR20 をコピーします。',
