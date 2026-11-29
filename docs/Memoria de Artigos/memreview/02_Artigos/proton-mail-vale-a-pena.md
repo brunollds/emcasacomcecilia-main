@@ -9,9 +9,9 @@ category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Guia de Compra"
 anexo_tipo: "Anexo-E-Boa-Vale-a-Pena (Trilha B) + Anexo-Tecnologia"
-status: "pronto-para-deploy"
-responsavel: "Job-5"
-proxima_acao: "deploy (decisão do Bruno) e IndexNow"
+status: "publicado"
+responsavel: "Job-1"
+proxima_acao: "-"
 bloqueado_por: null
 score_autoridade: 84
 score_conversao: 70
