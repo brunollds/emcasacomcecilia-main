@@ -1,0 +1,285 @@
+{
+  "id": 1602,
+  "slug": "proton-mail-worth-it-zh-hant",
+  "locale": "zh-hant",
+  "translationKey": "proton-mail-vale-a-pena",
+  "title": "Proton Mail 值得用嗎？免費方案能做什麼、何時該付費升級 Mail Plus、如何與 Gmail 並用",
+  "seoTitle": "Proton Mail 值得用嗎？免費、Mail Plus 與 Gmail",
+  "type": "購買指南",
+  "category": "guias-praticos-utilidade",
+  "reviewKind": "guia",
+  "author": {
+    "name": "Cecília Mauad",
+    "slug": "cecilia-mauad",
+    "role": "Em Casa com Cecília",
+    "initials": "CM",
+    "url": "/sobre"
+  },
+  "authors": [
+    {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "Edição e análise",
+      "initials": "BL"
+    }
+  ],
+  "description": "免費的 Proton Mail 用 1 GB 和一個地址能做什麼、付費升級 Mail Plus 的四個理由、續訂要多少錢，以及怎麼把 Proton 和 Gmail 並用。",
+  "metaDescription": "Proton Mail 值得用嗎？看免費方案能做什麼、只有 Mail Plus 才有的功能、續訂價格，以及如何與 Gmail 並用。",
+  "publishedAt": "2026年11月29日",
+  "publishedAtISO": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "draft": false,
+  "isNew": false,
+  "hideFromPortugueseListings": true,
+  "image": "/images/reviews/proton/proton-mail-vale-a-pena-hero-zh-hant.webp",
+  "imageAlt": "Proton 官方照片：放在筆電上的手，角落有 Proton Mail 圖示。封面提問「Proton Mail 值得用嗎？」。",
+  "imageFit": "contain",
+  "imageAspect": "landscape",
+  "pros": [],
+  "cons": [],
+  "cta": {
+    "text": "Mail Plus 的 12 個月方案一次收費，並以高於第一年的金額自動續訂。請在結帳時確認幣別與總額。",
+    "label": "查看 Proton Mail 方案",
+    "url": "https://go.getproton.me/SH39L",
+    "sponsored": true
+  },
+  "affiliate": "proton",
+  "editorialNote": "Bruno 使用免費的 Proton Mail；團隊中沒有人用過 Mail Plus。連結為聯盟連結，可能為我們帶來佣金。",
+  "contentSections": [
+    {
+      "heading": "快速回答",
+      "paragraphs": [
+        "對想在 Google 之外使用加密電子郵件的人來說，值得：免費的 Proton Mail 提供 1 GB 和一個地址，Bruno 將近十年都拿它當主要信箱。需要自己的網域、更多地址，或要在電腦上用郵件程式時，Mail Plus 才划算。依賴 Google 的人留在 Gmail，或兩者並用即可，Gmail 那一章會說明做法。"
+      ]
+    },
+    {
+      "heading": "免費方案能做什麼，卡在哪裡",
+      "paragraphs": [
+        "免費的 Proton Mail 不是有期限的試用。Proton 表示會一直提供免費方案，但空間和功能有上限。最先卡住的是只有一個地址、每天的郵件數量上限，以及沒有電腦用的郵件程式。以 Bruno 的用量來看，空間反而是最後才吃緊的，下一章會說明。",
+        "下表把免費方案和只含電子郵件的付費方案 Mail Plus 並排比較。"
+      ],
+      "comparisonTable": {
+        "caption": "Proton 方案頁面上的 Proton Free 與 Mail Plus。",
+        "headers": [
+          "功能",
+          "Proton Free",
+          "Mail Plus"
+        ],
+        "rows": [
+          [
+            "電子郵件空間",
+            "最多 1 GB",
+            "15 GB"
+          ],
+          [
+            "地址數量",
+            "1",
+            "10"
+          ],
+          [
+            "自訂網域",
+            "不可",
+            "1 個"
+          ],
+          [
+            "每天郵件數",
+            "150",
+            "無限制"
+          ],
+          [
+            "資料夾、標籤與篩選器",
+            "3 個資料夾、3 個標籤、1 個篩選器",
+            "無限制"
+          ],
+          [
+            "hide-my-email 別名",
+            "10",
+            "10"
+          ],
+          [
+            "Outlook、Thunderbird 等程式（Bridge）",
+            "不可",
+            "可"
+          ],
+          [
+            "自動回覆與自動轉寄",
+            "不可",
+            "可"
+          ],
+          [
+            "電腦版應用程式",
+            "14 天試用",
+            "可"
+          ],
+          [
+            "Gmail 匯入（Easy Switch）",
+            "可",
+            "可"
+          ],
+          [
+            "以密碼保護的郵件",
+            "可",
+            "可"
+          ],
+          [
+            "客服支援",
+            "無優先",
+            "優先"
+          ]
+        ]
+      },
+      "postParagraphs": [
+        "Proton 表示，免費帳號一開始是 500 MB，在最初幾天完成一份簡短的任務清單（例如了解隱私功能、下載應用程式）後會升到 1 GB。這項規則適用於新帳號，所以第一週就把任務做完。",
+        "每天 150 封的上限，對寫信給人的用途綽綽有餘。要對大型名單寄邀請或通知的人會碰到上限，那種用途需要另一個服務。"
+      ]
+    },
+    {
+      "heading": "將近十年用免費方案：Bruno 怎麼用",
+      "paragraphs": [
+        "我用過。這一章由 Bruno 來寫。我使用免費的 Proton Mail 將近十年，當作主要信箱，也用在需要更小心的帳號上，例如銀行和券商。只在電腦的瀏覽器上用，不用手機應用程式。",
+        "這麼久以來，1 GB 從來沒有滿過。寫這篇文章的那天，帳號用了 260 MB，存著數千個對話。為了把銀行和券商的郵件分開，我用資料夾和標籤。",
+        "這是經驗法則，不是我們測試的結果：占空間的是照片和 PDF 這類附件，而不是郵件的文字。常用電子郵件收檔案的人，會早很多就碰到 1 GB。"
+      ],
+      "image": {
+        "src": "/images/reviews/proton/proton-mail-vale-a-pena-caixa-1gb.webp",
+        "alt": "瀏覽器中的免費 Proton Mail 收件匣，寄件者、主旨與資料夾名稱都已遮掉，放大的空間列顯示 1 GB 中用了 260.77 MB。",
+        "caption": "Bruno 在免費方案下的收件匣，寄件者、主旨與資料夾已遮掉。",
+        "objectFit": "contain",
+        "aspectRatio": 0.9426
+      }
+    },
+    {
+      "heading": "什麼時候該付費升級 Mail Plus",
+      "paragraphs": [
+        "讓人為 Proton Mail 付費的，很少是空間。有四種情況，只要符合一種，Mail Plus 就划算：",
+        "**自訂網域。** 想要有自己名字的地址，例如 hello@yourname.com，免費方案做不到；Mail Plus 可以接一個網域。",
+        "**不只一個地址。** 免費方案只有一個地址。Mail Plus 有 10 個，可以在同一個收件匣把個人和工作分開。只是用來註冊網站的話，免費方案的別名就夠了。",
+        "**電腦上的郵件程式。** 想在 Outlook 或 Thunderbird 讀 Proton Mail，Proton 用的是 Bridge，那是付費方案的功能。免費方案的 Proton 電腦版應用程式只能試用 14 天，之後就只能用瀏覽器。",
+        "**15 GB。** 對於把附件存好幾年，或要匯入很大的 Gmail 信箱的人才有差別。這個空間與 Proton Drive 共用。"
+      ],
+      "comparisonTable": {
+        "caption": "2026 年 11 月 29 日 Proton 方案頁面上的美元價格，旁附續訂金額。",
+        "headers": [
+          "方案",
+          "第一期",
+          "續訂"
+        ],
+        "rows": [
+          [
+            "Mail Plus，按月付費",
+            "$4.99",
+            "每月 $4.99"
+          ],
+          [
+            "Mail Plus，12 個月",
+            "$29.88",
+            "每 12 個月 $47.88"
+          ],
+          [
+            "Proton Unlimited，12 個月",
+            "$77.88",
+            "每 12 個月 $119.88"
+          ]
+        ]
+      },
+      "postParagraphs": [
+        "12 個月方案一次收費，續訂是自動的。我們用表中的價格算：12 個月方案的兩年共 $77.76；按月付費的同樣兩年共 $119.76。",
+        "想要 Proton 付費的 VPN、密碼管理員或雲端空間的人，看 Unlimited，因為 Proton 不讓同一帳號並用兩個 Plus 方案。完整的計算在 [Proton Unlimited 值得買嗎？](/zh-hant/reviews/proton-unlimited-worth-it-zh-hant)。"
+      ]
+    },
+    {
+      "heading": "Proton Mail 或 Gmail：換掉還是兩個都用",
+      "paragraphs": [
+        "不必一次選定：可以保留 Gmail，只把敏感的東西移到 Proton，例如銀行、文件和重要帳號。",
+        "在 Proton，你會得到公司所說的 Proton 帳號之間的端對端加密，以及別名：免費方案也有 10 個，會轉寄到你的信箱並隱藏真實地址。Proton 表示它的商業模式不靠廣告。Gmail 依 Google 的說法，是電子郵件、Google 雲端硬碟和 Google 相簿共用 15 GB，並且與同一帳號的文件和照片相連。",
+        "在 Proton，郵件內文搜尋預設是關閉的。要開啟時，Proton Mail 會在瀏覽器或手機內建立索引，每個裝置都需要自己的索引。沒有索引時，搜尋只看主旨、寄件者、資料夾和日期。常常要用內容找舊郵件的人，一開始會感覺到差別。"
+      ],
+      "postParagraphs": [
+        "想慢慢換的話，Proton 有免費方案就包含的 Easy Switch：它會匯入 Gmail 的郵件、聯絡人和行事曆，並連接帳號，讓你在 Proton Mail 裡接收並回覆 Gmail 地址的郵件。匯入時，它會從最新的郵件開始，直到占滿 Proton 帳號剩餘空間的 80%。",
+        "依 80% 的規則，已是 1 GB 且空白的免費帳號會收到約 800 MB 的郵件；剛建立、只有 500 MB 的帳號約 400 MB。Gmail 很滿的人只會帶過來最近的部分。在 Mail Plus，同樣的規則約是 12 GB。"
+      ]
+    },
+    {
+      "heading": "Proton Mail 安全嗎？",
+      "paragraphs": [
+        "在 Proton 帳號之間通信，Proton 表示是安全的：郵件採端對端加密，存放在帳號裡的郵件則採 Proton 所稱的零存取加密，公司表示它無法讀取。Proton 總部在瑞士，並表示 Mail 應用程式是開放原始碼，且經外部專家稽核。",
+        "限制在於寄給不用 Proton 的人。這時郵件只有在你設定密碼時才會端對端加密：撰寫時點一下鎖頭、設定密碼，再用另一種管道（例如手機訊息）把密碼告訴對方。郵件最長 28 天後到期，收件人最多可以回覆五次。免費方案就有這個功能。",
+        "沒有密碼的話，寄給別人 Gmail 或 Outlook 的郵件，會當作一般郵件寄出。敏感文件請用密碼。"
+      ],
+      "image": {
+        "src": "/images/reviews/proton/proton-mail-vale-a-pena-cadeado-senha.webp",
+        "alt": "瀏覽器中的 Proton Mail 新郵件視窗，底部列有鎖頭按鈕，可為寄給不用 Proton 的人的郵件加上密碼保護。",
+        "caption": "新郵件視窗裡的鎖頭：寄給不用 Proton 的人時，就是用它加上密碼。",
+        "objectFit": "contain",
+        "aspectRatio": 4.2299
+      }
+    },
+    {
+      "heading": "誰留在免費方案、誰付費、誰留在 Gmail",
+      "paragraphs": [
+        "決定取決於你每天需要什麼："
+      ],
+      "bullets": [
+        "**想要自己的私密信箱：** 免費方案就夠。Bruno 就是這樣。",
+        "**想要自訂網域、更多地址，或用 Outlook 和 Thunderbird：** Mail Plus。選 12 個月方案的話，續訂金額才是最有分量的數字。",
+        "**也想要付費的 VPN、密碼和雲端：** Unlimited，把這些放在同一個帳號。",
+        "**依賴 Google 的空間，以及和信箱相連的照片與文件：** 留在 Gmail，只在敏感的東西上用 Proton。"
+      ],
+      "emphasis": "讓人為 Proton Mail 付費的，幾乎從來不是空間，而是自訂網域、第二個地址和電腦上的郵件程式。只有一個地址的話，免費方案就夠了。",
+      "postParagraphs": [
+        "沒有要輸入的優惠券或代碼：按鈕會透過我們的合作連結開啟 Proton Mail 的方案。連結的規則在[我們網站上的 Proton 頁面](/zh-hant/coupons/proton)。"
+      ],
+      "links": [
+        {
+          "label": "查看 Proton Mail 方案",
+          "href": "https://go.getproton.me/SH39L",
+          "sponsored": true
+        }
+      ]
+    },
+    {
+      "heading": "常見問題",
+      "bullets": [
+        "Proton Mail 是免費的嗎？是的。免費方案沒有試用期限，提供 1 GB 和一個地址；它有哪些限制，免費方案那一章已說明。",
+        "Proton Mail 比 Gmail 好嗎？取決於你在意什麼。Proton 在 Proton 帳號之間有端對端加密；Gmail 免費提供 15 GB，並與文件和照片在同一帳號。兩者可以並用，如 Gmail 那一章所示。",
+        "Proton Mail 能用在 Outlook 或 Thunderbird 嗎？只有付費方案可以，透過 Proton Mail Bridge。免費方案的 Proton 電腦版應用程式只有 14 天試用，之後在電腦上就用瀏覽器存取。",
+        "Proton Mail 可以用自己的網域嗎？可以，從能接一個網域的 Mail Plus 開始；免費方案不行。",
+        "訂閱後又放棄，可以退費嗎？Proton 對直接向它訂閱的方案，提供首次購買後 30 天退款，每位使用者一次。"
+      ]
+    }
+  ],
+  "decision": {
+    "takeIf": [
+      "你想要 Proton 帳號之間加密的電子郵件，而且 1 GB 加一個地址就夠你用。",
+      "你需要自訂網域、多個地址，或要在 Outlook 或 Thunderbird 讀郵件：這時 Mail Plus 才划算。"
+    ],
+    "skipIf": [
+      "你依賴 Google 的空間，而且需要在任何裝置上用內容搜尋舊郵件，又不想建立索引。",
+      "你只用一個地址、只在瀏覽器上用，1 GB 綽綽有餘：付費方案對你的用法增加的很少。"
+    ]
+  },
+  "relatedArticles": [
+    {
+      "slug": "proton-unlimited-worth-it-zh-hant"
+    },
+    {
+      "slug": "proton-vpn-worth-it-zh-hant"
+    },
+    {
+      "slug": "proton-black-friday-zh-hant"
+    },
+    {
+      "slug": "proton-vpn-trust-zh-hant"
+    },
+    {
+      "slug": "proton-vpn-refund-zh-hant"
+    }
+  ]
+}
