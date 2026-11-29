@@ -60,8 +60,8 @@ export const storeBannersData: StoreBanner[] = [
         "tag": "ATÉ"
       }
     },
-    "source": "Menu do site bagaggio.com.br (\"Até 70% OFF\", conferido em 22/11/2026)",
-    "verifiedAt": "2026-11-22"
+    "source": "Menu do site bagaggio.com.br (\"Até 70% OFF\", conferido em 22/11/2026); reconferido no navegador em 29/11/2026 em bagaggio.com.br/black-friday (\"Descontos de até 70% OFF!\"), sem data de fim",
+    "verifiedAt": "2026-11-29"
   },
   {
     "id": "bagaggio-leve-3-pague-2",
@@ -90,16 +90,17 @@ export const storeBannersData: StoreBanner[] = [
       "kind": "tag",
       "value": "60%"
     },
+    "endsAt": "2026-11-29T23:59:59-03:00",
     "copy": {
       "pt": {
-        "headline": "Black Friday da Barbour's: até 60% OFF no site",
+        "headline": "Black Friday prorrogada da Barbour's: até 60% OFF no site",
         "text": "Campanha da própria Barbour's. Os produtos e as condições aparecem no site da loja.",
         "action": "Ver a campanha",
         "tag": "ATÉ"
       }
     },
-    "source": "Banner \"Black Friday\" e aviso da home de thebarboursbeauty.com.br (\"Você ganhou cupom + produto grátis com até 60% OFF no site\"), lido no navegador em 24/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-24"
+    "source": "Faixa e banners da home de thebarboursbeauty.com.br (\"Black Friday prorrogada!\", contador que termina à meia-noite de 29/11) e aviso da home (\"até 60% OFF no site\"), lidos no navegador em 29/11/2026",
+    "verifiedAt": "2026-11-29"
   },
   {
     "id": "baw-black-friday-2026",
@@ -112,14 +113,14 @@ export const storeBannersData: StoreBanner[] = [
     },
     "copy": {
       "pt": {
-        "headline": "Black Friday da BAW: até 90% OFF no site todo",
+        "headline": "Flash Sale da BAW: até 90% OFF",
         "text": "Campanha da própria BAW. As peças e as condições aparecem no site da loja.",
         "action": "Ver a campanha",
         "tag": "ATÉ"
       }
     },
-    "source": "Banner da home de bawclothing.com.br (\"A última Black Friday da baw, até 90% off em todo o site\"), lido no navegador em 27/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-27"
+    "source": "Banner da home de bawclothing.com.br (\"Flash Sale até 90% OFF\"), lido no navegador em 29/11/2026, sem data de fim",
+    "verifiedAt": "2026-11-29"
   },
   {
     "id": "belive-black-november-2026",
@@ -150,7 +151,7 @@ export const storeBannersData: StoreBanner[] = [
       "kind": "tag",
       "value": "70%"
     },
-    "endsAt": "2026-11-27T23:59:59-03:00",
+    "endsAt": "2026-11-29T23:59:59-03:00",
     "copy": {
       "pt": {
         "headline": "Black Friday da BioBio: até 70% OFF",
@@ -159,8 +160,8 @@ export const storeBannersData: StoreBanner[] = [
         "tag": "ATÉ"
       }
     },
-    "source": "Faixa do topo de biobio.com.br (\"Black Friday até 70% OFF\", contador que termina à meia-noite de 27/11; \"Frete grátis Sul Sudeste, compras acima de 279,00\"), lida no navegador em 27/11/2026",
-    "verifiedAt": "2026-11-27"
+    "source": "Faixa do topo de biobio.com.br (\"Black Friday até 70% OFF\", \"Últimas horas\", contador que termina à meia-noite de 29/11; \"Frete grátis Sul Sudeste, compras acima de 279,00\"), lida no navegador em 29/11/2026",
+    "verifiedAt": "2026-11-29"
   },
   {
     "id": "black-skull-black-friday-2026",
@@ -191,6 +192,7 @@ export const storeBannersData: StoreBanner[] = [
       "kind": "tag",
       "value": "60%"
     },
+    "endsAt": "2026-11-30T12:00:00-03:00",
     "copy": {
       "pt": {
         "headline": "Black Friday da BOLD: até 60% OFF",
@@ -199,8 +201,8 @@ export const storeBannersData: StoreBanner[] = [
         "tag": "ATÉ"
       }
     },
-    "source": "Faixa do topo de boldsnacks.com.br (\"Black Friday com até 60% OFF\", \"Frete grátis acima de R$ 99\", \"Cashback para a próxima compra\"), lido no navegador em 24/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-24"
+    "source": "Faixa do topo de boldsnacks.com.br (\"Black Friday com até 60% OFF\", \"Últimas horas\", contador que termina ao meio-dia de 30/11; \"Frete grátis no site todo\"), lida no navegador em 29/11/2026",
+    "verifiedAt": "2026-11-29"
   },
   {
     "id": "clea-store-brinde-tshirt-2026",
@@ -210,34 +212,35 @@ export const storeBannersData: StoreBanner[] = [
     "art": {
       "kind": "bag"
     },
+    "endsAt": "2026-11-29T23:59:59-03:00",
     "copy": {
       "pt": {
         "headline": "Black Friday da Cléa Store: T-shirt oversized de brinde",
-        "text": "Campanha da própria Cléa Store: uma T-shirt oversized grátis na compra de qualquer peça do site, além de descontos por produto. As condições aparecem no site da loja.",
+        "text": "Campanha da própria Cléa Store, em 29/11: uma T-shirt oversized grátis na compra de qualquer peça do site, além de descontos por produto. As condições aparecem no site da loja.",
         "action": "Ver a campanha"
       }
     },
-    "source": "Faixa do topo da home de cleastore.com.br (\"Só hoje: frete grátis + T-shirt grátis em qualquer compra\"), lida no navegador em 27/11/2026, sem data de fim para a T-shirt",
-    "verifiedAt": "2026-11-27"
+    "source": "Faixa do topo da home de cleastore.com.br (\"Só hoje: frete grátis + T-shirt grátis em qualquer compra\", contador que termina à meia-noite de 29/11), lida no navegador em 29/11/2026",
+    "verifiedAt": "2026-11-29"
   },
   {
-    "id": "clea-store-frete-gratis-2711",
+    "id": "clea-store-frete-gratis-2911",
     "affiliate": "clea-store",
     "slot": "mid",
     "href": "https://www.cleastore.com.br/",
     "art": {
       "kind": "bag"
     },
-    "endsAt": "2026-11-27T23:59:59-03:00",
+    "endsAt": "2026-11-29T23:59:59-03:00",
     "copy": {
       "pt": {
         "headline": "Só hoje na Cléa Store: frete grátis em qualquer compra",
-        "text": "Campanha da própria Cléa Store, em 27/11. As condições aparecem no site da loja.",
+        "text": "Campanha da própria Cléa Store, em 29/11. As condições aparecem no site da loja.",
         "action": "Ver a campanha"
       }
     },
-    "source": "Faixa do topo da home de cleastore.com.br (\"Só hoje: frete grátis + T-shirt grátis em qualquer compra\", com contador até a meia-noite), lida no navegador em 27/11/2026",
-    "verifiedAt": "2026-11-27"
+    "source": "Faixa do topo da home de cleastore.com.br (\"Só hoje: frete grátis + T-shirt grátis em qualquer compra\", contador que termina à meia-noite de 29/11), lida no navegador em 29/11/2026",
+    "verifiedAt": "2026-11-29"
   },
   {
     "id": "colaedecora-black-2026",
@@ -256,25 +259,6 @@ export const storeBannersData: StoreBanner[] = [
     },
     "source": "Banner \"Black Friday\" da home de lojacolaedecora.com.br e etiquetas Black dos produtos (de -22% a -70%), lido no navegador em 24/11/2026, sem data de fim",
     "verifiedAt": "2026-11-24"
-  },
-  {
-    "id": "damie-esquenta-black-2026",
-    "affiliate": "damie",
-    "slot": "top",
-    "href": "https://damie.emcasacomcecilia.com/cupom-cecilia12?utm_source=site-principal&utm_medium=blog&utm_campaign=cecilia12&utm_content=banner-esquenta-black",
-    "art": {
-      "kind": "bag"
-    },
-    "endsAt": "2026-11-27T23:59:59-03:00",
-    "copy": {
-      "pt": {
-        "headline": "Black Friday DAMIE: massagem, USB e porta-copos de brinde na poltrona",
-        "text": "Campanha da própria DAMIE, até 27/11 ou enquanto durarem os estoques: porta-copos, carregador USB e massagem sem custo na poltrona e frete grátis no Sul e no Sudeste. A loja calcula R$ 1.150 de economia.",
-        "action": "Ver a campanha"
-      }
-    },
-    "source": "Faixa do topo e /pages/cupons de damie.com.br (\"Black Friday\", porta-copos R$ 50, carregador USB R$ 350, massagem R$ 550 e frete R$ 200 por R$ 0, \"economia total R$ 1.150\") e /pages/fretes-e-entregas (frete grátis no Sul e no Sudeste), lidos no navegador em 27/11/2026",
-    "verifiedAt": "2026-11-27"
   },
   {
     "id": "denavita-black-friday-2026",
@@ -304,15 +288,16 @@ export const storeBannersData: StoreBanner[] = [
     "art": {
       "kind": "bag"
     },
+    "endsAt": "2026-11-29T23:59:59-03:00",
     "copy": {
       "pt": {
-        "headline": "Black Friday da Dolce Gusto: caixas a partir de R$ 15,90",
+        "headline": "Dolce Gusto prorroga a Black Friday: caixas a partir de R$ 15,90",
         "text": "Campanha da própria Dolce Gusto, com frete grátis nas ofertas de bebidas, que não vale em pedidos com máquina. As ofertas mudam sem aviso; as condições aparecem no site da loja.",
         "action": "Ver a campanha"
       }
     },
-    "source": "Faixa e /sobre/regulamentos2026 de nescafe-dolcegusto.com.br (\"Black Friday é hoje: melhor preço do ano com frete grátis\"; \"Caixas regulares a partir de R$ 15,90 + frete grátis\", desde 26/11; \"Frete não válido para pedidos com máquinas\"), lidos no navegador em 27/11/2026",
-    "verifiedAt": "2026-11-27"
+    "source": "Faixa do topo de nescafe-dolcegusto.com.br (\"Black prorrogada\", \"Última chance: frete grátis em todo o site\", contador que termina à meia-noite de 29/11) e /sobre/regulamentos2026 (\"Caixas regulares a partir de R$ 15,90 + frete grátis\", desde 26/11; frete não vale em pedidos com máquina), lidos no navegador em 29/11/2026",
+    "verifiedAt": "2026-11-29"
   },
   {
     "id": "dolce-gusto-maquinas-30-capsulas",
@@ -367,8 +352,8 @@ export const storeBannersData: StoreBanner[] = [
         "action": "Ver a campanha"
       }
     },
-    "source": "Carrossel da home de drpeanut.com.br (\"Comprou, ganhou – 3 alfajores em compras de Dr. Peanut 600 g\"), lido no navegador em 04/11/2026; reconferido no navegador em 22/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-22"
+    "source": "Carrossel da home de drpeanut.com.br (\"Comprou, ganhou – 3 alfajores em compras de Dr. Peanut 600 g\"), lido no navegador em 04/11/2026; reconferido no navegador em 22/11/2026, sem data de fim; e no carrossel em 29/11/2026, sem data de fim",
+    "verifiedAt": "2026-11-29"
   },
   {
     "id": "gocase-goblack-week-2026",
@@ -379,16 +364,17 @@ export const storeBannersData: StoreBanner[] = [
       "kind": "tag",
       "value": "60%"
     },
+    "endsAt": "2026-11-29T23:59:59-03:00",
     "copy": {
       "pt": {
-        "headline": "GOBlack Friday da Gocase: até 60% OFF",
+        "headline": "GOBlack Weekend da Gocase: até 60% OFF",
         "text": "Campanha da própria Gocase. Os produtos e as condições aparecem no site da loja.",
         "action": "Ver a campanha",
         "tag": "ATÉ"
       }
     },
-    "source": "Banners da home de gocase.com.br (\"GOBlack Friday\", \"Até 60% OFF\"), lidos no navegador em 27/11/2026, sem data de fim publicada",
-    "verifiedAt": "2026-11-27"
+    "source": "Faixa da home de gocase.com.br (\"GOBlack Weekend prorrogada até domingo!\", \"Até 60% OFF\"; a barra do topo ainda diz \"prorrogado até sábado, 23h59\"), lida no navegador em 29/11/2026, um domingo",
+    "verifiedAt": "2026-11-29"
   },
   {
     "id": "holyfoods-black-2026",
@@ -398,6 +384,7 @@ export const storeBannersData: StoreBanner[] = [
     "art": {
       "kind": "bag"
     },
+    "endsAt": "2026-11-30T23:59:59-03:00",
     "copy": {
       "pt": {
         "headline": "Black da Holy: 30% OFF e mais 10% no Pix",
@@ -405,8 +392,8 @@ export const storeBannersData: StoreBanner[] = [
         "action": "Ver a campanha"
       }
     },
-    "source": "Home de holyfoods.com.br (\"30% OFF + 10% extra no Pix\", kits \"da Black\"), lida no navegador em 27/11/2026, sem prazo",
-    "verifiedAt": "2026-11-27"
+    "source": "Faixa e banner da home de holyfoods.com.br (\"30% OFF + 10% extra no Pix\", contador que termina à meia-noite de 30/11; \"Black da Holy até 40% OFF no pix\"), lidos no navegador em 29/11/2026",
+    "verifiedAt": "2026-11-29"
   },
   {
     "id": "hostinger-black-friday-2026",
@@ -557,14 +544,14 @@ export const storeBannersData: StoreBanner[] = [
     "startsAt": "2026-11-09T00:00:00-03:00",
     "copy": {
       "pt": {
-        "headline": "Black Friday da I Wanna Sleep: até 30% OFF",
-        "text": "Campanha da própria I Wanna Sleep, com 5% extra no Pix e brindes cumulativos. O até 30% vale para parte dos produtos; as condições aparecem no site da loja.",
+        "headline": "Cyber Monday da I Wanna Sleep: até 30% OFF no site todo",
+        "text": "Campanha da própria I Wanna Sleep, com brindes cumulativos. O até 30% vale para parte dos produtos; as condições aparecem no site da loja.",
         "action": "Ver a campanha",
         "tag": "ATÉ"
       }
     },
-    "source": "Banner da home de iwannasleep.com.br (\"Black Friday, todo o site com até 30% OFF, +5% OFF no Pix, + brindes cumulativos\"), lido no navegador em 27/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-27"
+    "source": "Banner da home de iwannasleep.com.br (\"Cyber Monday\", \"todo o site com até 30% OFF\", \"brindes cumulativos\"), lido no navegador em 29/11/2026, sem data de fim",
+    "verifiedAt": "2026-11-29"
   },
   {
     "id": "iws-brindes-progressivos-2026",
@@ -592,18 +579,18 @@ export const storeBannersData: StoreBanner[] = [
     "href": "https://lojalaganexa.com.br/",
     "art": {
       "kind": "tag",
-      "value": "45%"
+      "value": "72%"
     },
     "copy": {
       "pt": {
-        "headline": "Black Friday da La Ganexa: descontos de até 45%",
+        "headline": "Black Friday da La Ganexa: descontos de até 72%",
         "text": "Campanha da própria La Ganexa. Os produtos e as condições aparecem no site da loja.",
         "action": "Ver a campanha",
         "tag": "ATÉ"
       }
     },
-    "source": "Home de lojalaganexa.com.br (\"Black Friday La Ganexa\", \"descontos de até 45%\"), lida no navegador em 27/11/2026; o contador do topo reinicia em minutos e não vale como prazo",
-    "verifiedAt": "2026-11-27"
+    "source": "Faixa do topo da home de lojalaganexa.com.br (\"Black Friday La Ganexa\", \"até 72% de desconto\"), lida no navegador em 29/11/2026; o contador de 15 minutos reinicia a cada visita e não vale como prazo",
+    "verifiedAt": "2026-11-29"
   },
   {
     "id": "lamazonie-black-friday-2026",
@@ -782,43 +769,25 @@ export const storeBannersData: StoreBanner[] = [
     "verifiedAt": "2026-11-24"
   },
   {
-    "id": "nestle-nutre-live-shop-2711",
-    "affiliate": "nestle-nutre",
-    "slot": "mid",
-    "href": "https://www.nestlenutre.com.br/",
-    "art": {
-      "kind": "tag",
-      "value": "50%"
-    },
-    "endsAt": "2026-11-27T14:00:00-03:00",
-    "copy": {
-      "pt": {
-        "headline": "Live Shop da Nestlé Nutre hoje, 27/11, às 12h: até 50% OFF",
-        "text": "Campanha da própria Nestlé Nutre, com cupons que valem só durante a transmissão. As condições aparecem no site da loja.",
-        "action": "Ver a campanha",
-        "tag": "ATÉ"
-      }
-    },
-    "source": "Banner da home de nestlenutre.com.br (\"Live Shop 27.11 às 12h\", \"até 50% off + cupons apenas durante a transmissão\"), lido no navegador em 27/11/2026; a loja não publica a hora de fim, e o banner sai às 14h",
-    "verifiedAt": "2026-11-27"
-  },
-  {
     "id": "oceane-black-friday-2026",
     "affiliate": "oceane",
     "slot": "top",
     "href": "https://www.oceane.com.br/?utmi_pc=emcasa",
     "art": {
-      "kind": "bag"
+      "kind": "tag",
+      "value": "70%"
     },
+    "endsAt": "2026-11-30T10:00:00-03:00",
     "copy": {
       "pt": {
-        "headline": "Black Friday da Océane: tudo com no mínimo 15% OFF e mais de 500 produtos com desconto",
-        "text": "Campanha da própria Océane, por tempo limitado e só no site; as condições aparecem no site da loja.",
-        "action": "Ver a campanha"
+        "headline": "Black Friday da Océane: até 70% OFF e mais 5% no Pix",
+        "text": "Campanha da própria Océane, em produtos selecionados, até 30/11 às 10h. As condições aparecem no site da loja.",
+        "action": "Ver a campanha",
+        "tag": "ATÉ"
       }
     },
-    "source": "Banner da home de oceane.com.br (\"Black Friday: tudo com no mínimo 15% OFF, + de 500 produtos com desconto\", \"oferta válida por tempo limitado, somente online\"), lido no navegador em 24/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-24"
+    "source": "Página /black-friday-oceane de oceane.com.br (\"tudo até 70% OFF + 5% no PIX\", \"Até 70% OFF em produtos selecionados\", \"Promoção válida até 30/11/26 às 10h\"), lida no navegador em 29/11/2026",
+    "verifiedAt": "2026-11-29"
   },
   {
     "id": "oceane-brindes-progressivos-2026",
@@ -830,13 +799,13 @@ export const storeBannersData: StoreBanner[] = [
     },
     "copy": {
       "pt": {
-        "headline": "Brindes progressivos na Black Friday da Océane: brinde acima de R$ 99, R$ 199 e R$ 299",
-        "text": "Campanha da própria Océane. Os brindes não acumulam e valem uma vez por pedido; as condições aparecem no site da loja.",
+        "headline": "Brindes progressivos na Black Friday da Océane: até 3 brindes a partir de R$ 149",
+        "text": "Campanha da própria Océane: um brinde acima de R$ 149, outro acima de R$ 249 e um terceiro acima de R$ 349, uma vez por pedido. As condições aparecem no site da loja.",
         "action": "Ver a campanha"
       }
     },
-    "source": "Banner da home de oceane.com.br (\"Black Friday, brindes progressivos\": brilho labial acima de R$ 99, caneta delineadora acima de R$ 199 e blush cremoso acima de R$ 299) e rodapé (\"as promoções de brindes não são acumulativas, serão aplicadas apenas 1x por pedido\"), lido no navegador em 24/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-24"
+    "source": "Página /promocao-progressiva de oceane.com.br (brilho labial acima de R$ 149, caneta delineadora acima de R$ 249 e blush cremoso acima de R$ 349; \"Promoção válida por tempo limitado\") e rodapé (\"as promoções de brindes não são acumulativas, serão aplicadas apenas 1x por pedido\"), lidos no navegador em 29/11/2026, sem data de fim",
+    "verifiedAt": "2026-11-29"
   },
   {
     "id": "petz-friday-2026",
@@ -868,16 +837,17 @@ export const storeBannersData: StoreBanner[] = [
       "kind": "tag",
       "value": "50%"
     },
+    "endsAt": "2026-11-29T23:59:59-03:00",
     "copy": {
       "pt": {
-        "headline": "Black Friday da Pink Cheeks: kits com até 50% OFF",
-        "text": "Campanha da própria Pink Cheeks. Os kits e as condições aparecem no site da loja.",
+        "headline": "Black Friday da Pink Cheeks: até 50% OFF no site todo",
+        "text": "Campanha da própria Pink Cheeks, com mais 5% de desconto no Pix. As condições aparecem no site da loja.",
         "action": "Ver a campanha",
         "tag": "ATÉ"
       }
     },
-    "source": "Banner da home de pinkcheeks.com.br (\"Black Friday Pink Cheeks: kits prontos com 50% OFF\", \"Kits até 50% OFF\"), lido no navegador em 24/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-24"
+    "source": "Faixa e banner da home de pinkcheeks.com.br (\"Até 50% OFF em todo o site + 5% de desconto extra no pix\", \"Oferta prorrogada\", contador que termina à meia-noite de 29/11), lidos no navegador em 29/11/2026",
+    "verifiedAt": "2026-11-29"
   },
   {
     "id": "probiotica-novembro-pro-2026",
@@ -894,8 +864,8 @@ export const storeBannersData: StoreBanner[] = [
         "action": "Ver a campanha"
       }
     },
-    "source": "Página probiotica.com.br/novembro-pro (\"Novembro Pro - Probiótica\", \"Roupas e Acessórios com até 50% OFF\"), ligada pelo carrossel da home (04/11/2026); reconferido no navegador em 22/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-22"
+    "source": "Página probiotica.com.br/novembro-pro (\"Novembro Pro - Probiótica\", \"Roupas e Acessórios com até 50% OFF\"), ligada pelo carrossel da home (04/11/2026); reconferido no navegador em 22/11/2026, sem data de fim; e em 29/11/2026, ainda sem data de fim",
+    "verifiedAt": "2026-11-29"
   },
   {
     "id": "prohall-black-friday-2026",
@@ -914,8 +884,8 @@ export const storeBannersData: StoreBanner[] = [
         "tag": "ATÉ"
       }
     },
-    "source": "Home e coleção /collections/black-friday-prohall-ofertas-imperdiveis de lojaprohall.com.br (\"BLACK PROHALL ATÉ 80% OFF\"), lidas no navegador em 22/11/2026, sem data de fim; as faixas de brinde de R$ 300 a R$ 999 de 18/11 não aparecem mais",
-    "verifiedAt": "2026-11-22"
+    "source": "Home e coleção /collections/black-friday-prohall-ofertas-imperdiveis de lojaprohall.com.br (\"BLACK PROHALL ATÉ 80% OFF\"), lidas no navegador em 22/11/2026, sem data de fim; as faixas de brinde de R$ 300 a R$ 999 de 18/11 não aparecem mais; reconferido no navegador em 29/11/2026 na home (\"Black até 80% OFF\"), sem data de fim para a Black",
+    "verifiedAt": "2026-11-29"
   },
   {
     "id": "proton-black-friday-2026",
@@ -1202,16 +1172,16 @@ export const storeBannersData: StoreBanner[] = [
       "kind": "bag"
     },
     "startsAt": "2026-11-27T00:00:00-03:00",
-    "endsAt": "2026-11-27T23:59:59-03:00",
+    "endsAt": "2026-11-29T23:59:59-03:00",
     "copy": {
       "pt": {
-        "headline": "Black Friday da Skelt",
-        "text": "Campanha da própria Skelt. As condições aparecem no site da loja.",
+        "headline": "Black Friday da Skelt prorrogada",
+        "text": "Campanha da própria Skelt, até 29/11. As condições aparecem no site da loja.",
         "action": "Ver a campanha"
       }
     },
-    "source": "Home de skelt.com.br (\"Começou a Black Friday Skelt!\", contador que termina à meia-noite de 27/11), lida no navegador em 27/11/2026",
-    "verifiedAt": "2026-11-27"
+    "source": "Home de skelt.com.br (\"Descontos da Black Skelt prorrogado!\", \"Prorrogamos os descontos da Black Skelt\", contador que termina à meia-noite de 29/11), lida no navegador em 29/11/2026",
+    "verifiedAt": "2026-11-29"
   },
   {
     "id": "skelt-progressivo-2411",
@@ -1241,66 +1211,66 @@ export const storeBannersData: StoreBanner[] = [
     "art": {
       "kind": "bag"
     },
-    "endsAt": "2026-11-30T23:59:59-03:00",
+    "endsAt": "2026-12-01T05:00:00-03:00",
     "copy": {
       "pt": {
-        "headline": "Black Friday da Starlink: 50% de desconto no serviço Residencial para novos clientes",
-        "text": "Campanha da própria Starlink, só em áreas selecionadas. A disponibilidade e as condições aparecem no site dela.",
+        "headline": "Black Friday da Starlink: 50% na mensalidade Residencial nos primeiros 6 meses",
+        "text": "Campanha da própria Starlink para novos clientes, só em áreas selecionadas. A disponibilidade e as condições aparecem no site dela.",
         "action": "Ver a campanha"
       },
       "en": {
-        "headline": "Starlink Black Friday: 50% off Residential service for new customers",
-        "text": "Run by Starlink itself, in select areas only. Check availability and terms on its website.",
+        "headline": "Starlink Black Friday: 50% off Residential service for the first 6 months",
+        "text": "Run by Starlink itself for new customers, in select areas only. Check availability and terms on its website.",
         "action": "See the offer"
       },
       "es": {
-        "headline": "Black Friday de Starlink: 50 % de descuento en el servicio residencial para nuevos clientes",
-        "text": "Una campaña de la propia Starlink, solo en zonas seleccionadas. La disponibilidad y las condiciones están en su sitio.",
+        "headline": "Black Friday de Starlink: 50 % de descuento en el servicio residencial durante los primeros 6 meses",
+        "text": "Una campaña de la propia Starlink para nuevos clientes, solo en zonas seleccionadas. La disponibilidad y las condiciones están en su sitio.",
         "action": "Ver la oferta"
       },
       "fr": {
-        "headline": "Black Friday Starlink : 50 % de réduction sur le service Résidentiel pour les nouveaux clients",
-        "text": "Une campagne de Starlink, uniquement dans des zones sélectionnées. La disponibilité et les conditions sont sur son site.",
+        "headline": "Black Friday Starlink : 50 % de réduction sur le service Résidentiel pendant les 6 premiers mois",
+        "text": "Une campagne de Starlink pour les nouveaux clients, uniquement dans des zones sélectionnées. La disponibilité et les conditions sont sur son site.",
         "action": "Voir l’offre"
       },
       "it": {
-        "headline": "Black Friday di Starlink: 50% di sconto sul servizio Residenziale per i nuovi clienti",
-        "text": "Una campagna di Starlink, solo in aree selezionate. Disponibilità e condizioni sono sul suo sito.",
+        "headline": "Black Friday di Starlink: 50% di sconto sul servizio Residenziale per i primi 6 mesi",
+        "text": "Una campagna di Starlink per i nuovi clienti, solo in aree selezionate. Disponibilità e condizioni sono sul suo sito.",
         "action": "Vedi l’offerta"
       },
       "de": {
-        "headline": "Starlink Black Friday: 50 % Rabatt auf den Privathaushalt-Service für Neukunden",
-        "text": "Eine Aktion von Starlink, nur in ausgewählten Gebieten. Verfügbarkeit und Bedingungen stehen auf der Starlink-Website.",
+        "headline": "Starlink Black Friday: 50 % Rabatt auf den Privathaushalt-Service in den ersten 6 Monaten",
+        "text": "Eine Aktion von Starlink für Neukunden, nur in ausgewählten Gebieten. Verfügbarkeit und Bedingungen stehen auf der Starlink-Website.",
         "action": "Zum Angebot"
       },
       "ja": {
-        "headline": "Starlink ブラックフライデー：新規向けにサービスプランとキット本体が50%オフ",
+        "headline": "Starlink ブラックフライデー：新規向けにサービスプランとキット本体が50%オフ（11月30日まで）",
         "text": "Starlink公式のキャンペーンで、一部地域限定です。対象かどうかと条件はStarlinkのサイトでご確認ください。",
         "action": "キャンペーンを見る"
       },
       "ko": {
-        "headline": "Starlink 블랙 프라이데이: 신규 고객 대상 서비스 플랜과 하드웨어 50% 할인",
+        "headline": "Starlink 블랙 프라이데이: 신규 고객 대상 서비스 플랜과 하드웨어 50% 할인(11월 30일까지)",
         "text": "Starlink 자체 프로모션으로, 일부 지역에서만 적용됩니다. 적용 여부와 조건은 Starlink 사이트에서 확인하세요.",
         "action": "혜택 보기"
       },
       "zh-hans": {
-        "headline": "Starlink 黑色星期五：新用户住宅服务5折",
+        "headline": "Starlink 黑色星期五：新用户住宅服务前6个月5折",
         "text": "Starlink官方活动，仅限部分地区；你所在地区是否适用及具体条件，以Starlink网站为准。",
         "action": "查看活动"
       },
       "zh-hant": {
-        "headline": "Starlink 黑色星期五：新用戶住宅服務5折",
+        "headline": "Starlink 黑色星期五：新用戶住宅服務前6個月5折",
         "text": "Starlink官方活動，僅限部分地區；你所在地區是否適用及詳細條件，以Starlink網站為準。",
         "action": "查看活動"
       },
       "ar": {
-        "headline": "الجمعة البيضاء من Starlink: خصم 50% على الخدمة المنزلية للعملاء الجدد",
+        "headline": "الجمعة البيضاء من Starlink: خصم 50% على الخدمة المنزلية لأول 6 أشهر للعملاء الجدد",
         "text": "حملة من Starlink نفسها، في مناطق مختارة فقط، وقد لا تتوفر في بلدك. تحقق من توفرها وشروطها على موقعها.",
         "action": "شاهد الحملة"
       }
     },
-    "source": "Home de starlink.com por país, lida no navegador em 26/11/2026: BR, US, GB, ES, MX, FR, DE e IT com \"50% de desconto no serviço Residencial, em áreas selecionadas, oferta termina em 30 de novembro\"; JP e KR com 50% no plano e no kit, em áreas selecionadas, até 30/11; PT com desconto no Residencial em áreas selecionadas, sem %, até 30/11; OM, QA e MY sem a oferta na home; HK e SA sem página. O Bruno viu \"50% na assinatura para novos clientes\" em 26/11",
-    "verifiedAt": "2026-11-26"
+    "source": "Regulamento starlink.com/br/support/article/be9ce4fe-c3c1-d256-2d5f-52f2ab20ed15 (\"Novos clientes que se cadastrarem em um plano Residencial ganham 50% de desconto na mensalidade pelos primeiros 6 meses\"; de 27/11 05:00 UTC a 01/12 08:00 UTC; 12 países, sem o Japão) e homes starlink.com/jp e /kr (50% no plano e no kit até 30/11), lidos no navegador em 29/11/2026; as homes dos demais países falam em 30/11",
+    "verifiedAt": "2026-11-29"
   },
   {
     "id": "toda-up-black-november-2026",
@@ -1314,13 +1284,13 @@ export const storeBannersData: StoreBanner[] = [
     "copy": {
       "pt": {
         "headline": "Black Friday da Toda Up: até 40% OFF no site todo",
-        "text": "Campanha da própria Toda Up, com frete grátis e 10% de cashback. As condições aparecem no site da loja.",
+        "text": "Campanha da própria Toda Up: 30% OFF com 1 ou 2 produtos participantes, 35% com 3 ou 4 e 40% com 5 ou mais. Tem frete grátis e 10% de cashback; as condições aparecem no site da loja.",
         "action": "Ver a campanha",
         "tag": "ATÉ"
       }
     },
-    "source": "Faixas e janela de todaup.com (\"Até 40% OFF no site todo\", \"10% de cashback\", \"Frete grátis em todo o site\", \"Black Friday começou\", com contador até a meia-noite de 27/11), lidos no navegador em 27/11/2026. Conferida em 28/11/2026: a campanha segue no ar, com contador diário até a meia-noite e sem data de término em todaup.com/pages/regras-black-week-todos-os-produtos; escada de 30% em 1 ou 2 produtos, 35% em 3 ou 4 e 40% em 5 ou mais desde 26/11 às 11h, frete grátis em todo o site e 10% de cashback",
-    "verifiedAt": "2026-11-28"
+    "source": "/pages/regras-black-week-todos-os-produtos de todaup.com (desde 26/11, às 11h: 1 ou 2 produtos 30%, 3 ou 4 35%, 5 ou mais 40%; \"sem data de encerramento definida\") e home (frete grátis e 10% de cashback), lidos no navegador em 29/11/2026",
+    "verifiedAt": "2026-11-29"
   },
   {
     "id": "toda-up-brinde-protetor-2026",
@@ -1419,5 +1389,25 @@ export const storeBannersData: StoreBanner[] = [
     },
     "source": "Black Friday Sale até 50% OFF, informado pelo Bruno (02/11/2026); home da YesStyle com \"Black Friday Sale: Up to 67% OFF\" em 18/11/2026 e \"Up to 65% OFF\", lida no navegador em 23/11/2026",
     "verifiedAt": "2026-11-23"
+  },
+  {
+    "id": "zz-mall-black-friday-2026",
+    "affiliate": "zz-mall",
+    "slot": "top",
+    "href": "https://zzmall.com.br/?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia",
+    "art": {
+      "kind": "tag",
+      "value": "60%"
+    },
+    "copy": {
+      "pt": {
+        "headline": "Black Friday da ZZ Mall: até 60% OFF",
+        "text": "Campanha da própria ZZ Mall, com marcas como Arezzo, Schutz e Anacapri. As condições aparecem no site da loja.",
+        "action": "Ver a campanha",
+        "tag": "ATÉ"
+      }
+    },
+    "source": "Título e home de zzmall.com.br (\"Black Friday ZZ MALL: Marcas com até 60% OFF\"), lidos no navegador em 29/11/2026, sem data de fim publicada",
+    "verifiedAt": "2026-11-29"
   }
 ];

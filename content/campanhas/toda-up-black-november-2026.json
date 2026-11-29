@@ -10,11 +10,11 @@
   "copy": {
     "pt": {
       "headline": "Black Friday da Toda Up: até 40% OFF no site todo",
-      "text": "Campanha da própria Toda Up, com frete grátis e 10% de cashback. As condições aparecem no site da loja.",
+      "text": "Campanha da própria Toda Up: 30% OFF com 1 ou 2 produtos participantes, 35% com 3 ou 4 e 40% com 5 ou mais. Tem frete grátis e 10% de cashback; as condições aparecem no site da loja.",
       "action": "Ver a campanha",
       "tag": "ATÉ"
     }
   },
-  "source": "Faixas e janela de todaup.com (\"Até 40% OFF no site todo\", \"10% de cashback\", \"Frete grátis em todo o site\", \"Black Friday começou\", com contador até a meia-noite de 27/11), lidos no navegador em 27/11/2026. Conferida em 28/11/2026: a campanha segue no ar, com contador diário até a meia-noite e sem data de término em todaup.com/pages/regras-black-week-todos-os-produtos; escada de 30% em 1 ou 2 produtos, 35% em 3 ou 4 e 40% em 5 ou mais desde 26/11 às 11h, frete grátis em todo o site e 10% de cashback",
-  "verifiedAt": "2026-11-28"
+  "source": "/pages/regras-black-week-todos-os-produtos de todaup.com (desde 26/11, às 11h: 1 ou 2 produtos 30%, 3 ou 4 35%, 5 ou mais 40%; \"sem data de encerramento definida\") e home (frete grátis e 10% de cashback), lidos no navegador em 29/11/2026",
+  "verifiedAt": "2026-11-29"
 }

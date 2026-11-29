@@ -7,14 +7,15 @@
     "kind": "tag",
     "value": "60%"
   },
+  "endsAt": "2026-11-29T23:59:59-03:00",
   "copy": {
     "pt": {
-      "headline": "GOBlack Friday da Gocase: até 60% OFF",
+      "headline": "GOBlack Weekend da Gocase: até 60% OFF",
       "text": "Campanha da própria Gocase. Os produtos e as condições aparecem no site da loja.",
       "action": "Ver a campanha",
       "tag": "ATÉ"
     }
   },
-  "source": "Banners da home de gocase.com.br (\"GOBlack Friday\", \"Até 60% OFF\"), lidos no navegador em 27/11/2026, sem data de fim publicada",
-  "verifiedAt": "2026-11-27"
+  "source": "Faixa da home de gocase.com.br (\"GOBlack Weekend prorrogada até domingo!\", \"Até 60% OFF\"; a barra do topo ainda diz \"prorrogado até sábado, 23h59\"), lida no navegador em 29/11/2026, um domingo",
+  "verifiedAt": "2026-11-29"
 }

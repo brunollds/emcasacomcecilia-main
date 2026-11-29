@@ -7,14 +7,15 @@
     "kind": "tag",
     "value": "60%"
   },
+  "endsAt": "2026-11-29T23:59:59-03:00",
   "copy": {
     "pt": {
-      "headline": "Black Friday da Barbour's: até 60% OFF no site",
+      "headline": "Black Friday prorrogada da Barbour's: até 60% OFF no site",
       "text": "Campanha da própria Barbour's. Os produtos e as condições aparecem no site da loja.",
       "action": "Ver a campanha",
       "tag": "ATÉ"
     }
   },
-  "source": "Banner \"Black Friday\" e aviso da home de thebarboursbeauty.com.br (\"Você ganhou cupom + produto grátis com até 60% OFF no site\"), lido no navegador em 24/11/2026, sem data de fim",
-  "verifiedAt": "2026-11-24"
+  "source": "Faixa e banners da home de thebarboursbeauty.com.br (\"Black Friday prorrogada!\", contador que termina à meia-noite de 29/11) e aviso da home (\"até 60% OFF no site\"), lidos no navegador em 29/11/2026",
+  "verifiedAt": "2026-11-29"
 }
