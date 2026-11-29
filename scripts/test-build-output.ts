@@ -1992,6 +1992,7 @@ const BRUNO_OUTSIDE_HOSTINGER = new Set([
   'starlink-mini-ou-padrao',
   'starlink-planos-residenciais',
   'starlink-mini-x-primeiras-impressoes',
+  'starlink-viagem-roam',
 ]);
 for (const url of articleUrls) {
   const pagePath = new URL(url).pathname;
