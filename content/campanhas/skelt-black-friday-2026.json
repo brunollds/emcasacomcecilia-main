@@ -7,14 +7,14 @@
     "kind": "bag"
   },
   "startsAt": "2026-11-27T00:00:00-03:00",
-  "endsAt": "2026-11-27T23:59:59-03:00",
+  "endsAt": "2026-11-29T23:59:59-03:00",
   "copy": {
     "pt": {
-      "headline": "Black Friday da Skelt",
-      "text": "Campanha da própria Skelt. As condições aparecem no site da loja.",
+      "headline": "Black Friday da Skelt prorrogada",
+      "text": "Campanha da própria Skelt, até 29/11. As condições aparecem no site da loja.",
       "action": "Ver a campanha"
     }
   },
-  "source": "Home de skelt.com.br (\"Começou a Black Friday Skelt!\", contador que termina à meia-noite de 27/11), lida no navegador em 27/11/2026",
-  "verifiedAt": "2026-11-27"
+  "source": "Home de skelt.com.br (\"Descontos da Black Skelt prorrogado!\", \"Prorrogamos os descontos da Black Skelt\", contador que termina à meia-noite de 29/11), lida no navegador em 29/11/2026",
+  "verifiedAt": "2026-11-29"
 }

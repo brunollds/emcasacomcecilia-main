@@ -4,15 +4,18 @@
   "slot": "top",
   "href": "https://www.oceane.com.br/?utmi_pc=emcasa",
   "art": {
-    "kind": "bag"
+    "kind": "tag",
+    "value": "70%"
   },
+  "endsAt": "2026-11-30T10:00:00-03:00",
   "copy": {
     "pt": {
-      "headline": "Black Friday da Océane: tudo com no mínimo 15% OFF e mais de 500 produtos com desconto",
-      "text": "Campanha da própria Océane, por tempo limitado e só no site; as condições aparecem no site da loja.",
-      "action": "Ver a campanha"
+      "headline": "Black Friday da Océane: até 70% OFF e mais 5% no Pix",
+      "text": "Campanha da própria Océane, em produtos selecionados, até 30/11 às 10h. As condições aparecem no site da loja.",
+      "action": "Ver a campanha",
+      "tag": "ATÉ"
     }
   },
-  "source": "Banner da home de oceane.com.br (\"Black Friday: tudo com no mínimo 15% OFF, + de 500 produtos com desconto\", \"oferta válida por tempo limitado, somente online\"), lido no navegador em 24/11/2026, sem data de fim",
-  "verifiedAt": "2026-11-24"
+  "source": "Página /black-friday-oceane de oceane.com.br (\"tudo até 70% OFF + 5% no PIX\", \"Até 70% OFF em produtos selecionados\", \"Promoção válida até 30/11/26 às 10h\"), lida no navegador em 29/11/2026",
+  "verifiedAt": "2026-11-29"
 }
