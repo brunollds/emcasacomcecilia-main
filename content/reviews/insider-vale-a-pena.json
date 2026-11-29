@@ -17,7 +17,7 @@
   "metaDescription": "O cupom EMCASACOMCECILIA dá 15% OFF na Insider. Vale a pena? O que a marca vende, a garantia da Tech T-Shirt, onde comprar e as regras de troca.",
   "publishedAt": "12 de outubro de 2026",
   "publishedAtISO": "2026-10-12",
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/insider/insider-vale-a-pena-capa-v2.webp",
@@ -136,7 +136,7 @@
     {
       "heading": "Onde comprar: site, loja física ou Mercado Livre",
       "paragraphs": [
-        "O site é o único lugar onde o cupom vale, e é onde a troca é mais simples. Para quem quer ver a peça antes, a Concept Store fica no MorumbiShopping, em São Paulo. Lá o cupom e o cashback não valem, a compra acumula pontos de fidelidade para resgatar no site, e a troca é feita no mesmo canal da compra.",
+        "O site é o único lugar onde o cupom vale, e é onde a troca é mais simples. Para quem quer ver a peça antes, a Insider tem lojas físicas no MorumbiShopping, em São Paulo, e no Shopping Leblon, no Rio de Janeiro. Lá o cupom e o cashback não valem, pedidos feitos no site não podem ser retirados nem trocados, e compras presenciais abrem troca pelo Portal de Trocas com os prazos contados da compra.",
         "No Mercado Livre, a Insider tem [loja oficial](https://meli.la/12dWwH8), com o preço do anúncio e sem o cupom. Compare o total com frete nos dois canais; o guia [Insider no Mercado Livre ou no site](/reviews/insider-mercado-livre-ou-site) mostra os critérios dessa escolha.",
         "O Outlet tem peças com desconto e grade curta: veja o [Outlet masculino](/reviews/outlet-insider-masculino-vale-a-pena) e o [Outlet feminino](/reviews/outlet-insider-feminino-vale-a-pena)."
       ]
@@ -144,13 +144,13 @@
     {
       "heading": "Troca, devolução e garantia",
       "paragraphs": [
-        "Na compra online, a Insider aceita o arrependimento em até 7 dias úteis e a troca por insatisfação em até 21 dias corridos, pelo mesmo modelo em outra cor ou tamanho (se houver estoque) ou com estorno, com a peça sem uso, com etiqueta e sem sinais de lavagem. Defeito tem 180 dias, com fotos. Toda troca e devolução é gratuita.",
+        "Na compra online, a Insider aceita o arrependimento em até 7 dias corridos e a troca por insatisfação em até 21 dias corridos, pelo mesmo modelo em outra cor ou tamanho (se houver estoque) ou com estorno, com a peça sem uso, com etiqueta e sem sinais de lavagem. Defeito tem 180 dias, com fotos. Toda troca e devolução é gratuita.",
         "Na política comercial da Insider, underwear, moda praia e as três undershirts antissuor têm troca só por defeito de fabricação, e isso convive com o direito de arrependimento da compra online. Antes de escolher o tamanho, compare as medidas da peça."
       ],
       "image": {
         "src": "/images/reviews/insider/insider-troca-devolucao-prazos.webp",
         "alt": "Três cartões com os prazos da Insider: 7 para desistir da compra, 21 para trocar por insatisfação e 180 para defeito",
-        "caption": "Na compra online: 7 dias úteis para desistir, 21 dias corridos para trocar ou devolver por insatisfação e 180 dias para defeito de fabricação.",
+        "caption": "Na compra online: 7 dias corridos para desistir, 21 dias corridos para trocar ou devolver por insatisfação e 180 dias para defeito de fabricação.",
         "objectFit": "contain",
         "aspectRatio": 1.7778
       }
@@ -230,6 +230,9 @@
     },
     {
       "slug": "kit-insider-quando-compensa"
+    },
+    {
+      "slug": "insider-ou-minimal-club"
     }
   ]
 }

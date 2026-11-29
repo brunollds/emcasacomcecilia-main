@@ -1,0 +1,83 @@
+# Leituras brutas — Reforço Insider (29/11/2026)
+
+## 1. Vitrine e coleções públicas (insiderstore.com.br, sem abrir /discount/)
+- Home (`https://www.insiderstore.com.br/`, 29/11/2026 ~15:30 -03:00): campanha `BLACK x7` ("FRETE GRÁTIS + BRINDES CUMULATIVOS | FLASH PROMOS + ATÉ 60% OFF + KITS ATÉ 40% OFF + BEST SELLERS POR R$99 + COMPRE E GANHE"). Barra superior exibe `"BAIXE O APP"`, `"FRETE GRÁTIS EM QUALQUER PEDIDO"` e `"TROCA RÁPIDA E GRÁTIS"`. Sem data de término publicada.
+- `/collections/black-friday-insider`: 442 produtos listados em 29/11/2026.
+- `/collections/cyber-monday`: HTTP 200 OK com 286 produtos listados em 29/11/2026 (vitrine da home ainda em `BLACK x7`).
+- `/collections/ate-99`: 30 produtos a R$ 99,00 em 29/11/2026.
+- `/collections/compre-e-ganhe`: 40 kits ativos em 29/11/2026 ("Compre um best-seller e leve outra peça de presente ao montar seu pedido").
+- `/collections/mais-vendidos` (top itens lidos em 29/11/2026):
+  1-4: camisetas e kits Tech / Performance / Cuecas
+  5: Spectrum Socks Low 2.0 (`spectrum-socks-low-2-0`, R$ 29,00 de R$ 35,00)
+  6: Spectrum Socks High 2.0 (`spectrum-socks-high-2-0`, R$ 49,00–59,00 de R$ 59,00)
+  7: Spectrum Socks Mid 2.0 (`spectrum-socks-mid-2-0`, R$ 25,00–39,00 de R$ 39,00)
+  14: Future Shorts (`future-shorts`, R$ 262,00)
+- Estoques pontuais: `Undershirt Block` segue 100% esgotada (0 variantes disponíveis); `Kit 5 Cuecas Slip` ativo a R$ 339,00; `/products/kit-10-cuecas-slip` retornou 404 em 29/11/2026.
+- Fichas Shopify `.json` conferidas em 29/11/2026:
+  - `tech-t-shirt-heavy-masculino` (R$ 169,00–199,00 de R$ 199,00): `92% Modal e 8% Elastano`, 20% mais encorpada que a Tech T-Shirt tradicional, caimento mais liso, gramatura intermediária entre Tech e Oversized; artigo de lavagem (`articles/32452766155412`) informa observação de encolhimento de até 5%.
+  - `tech-t-shirt-heavy-slim-masculino` (R$ 167,40 de R$ 199,00): `92% Modal e 8% Elastano`, gola fina, mangas levemente mais curtas e tronco ajustado.
+  - `core-t-shirt-masculino` (R$ 163,15 de R$ 189,00): `94% Viscose e 6% Elastano`, modelagem regular, textura leve, nota literal "O tamanho do produto já considera 2cm a mais no comprimento pelo encolhimento que pode apresentar pós primeira lavagem."
+  - `spectrum-socks-low-2-0` / `mid-2-0` / `high-2-0`: `90% Microfibra Poliamida e 10% Elastano ou 98% Microfibra Poliamida e 2% Elastano (a depender do lote)`, tag `accessory` (sem restrição de troca a defeito). `sneakin-socks` (R$ 25,00 de R$ 29,00): `97% Microfibra de Poliamida e 3% Elastano`.
+
+## 2. Testes de sacola e checkout com `EMCASACOMCECILIA` (15% OFF, sem login/e-mail, sacola esvaziada ao final)
+- **Teste A (checkout sem e-mail preenchido no campo Contato)**:
+  - `Cueca Slip` Preta P: `R$ 75,00 -> R$ 63,75` (`EMCASACOMCECILIA (-R$ 11,25)`)
+  - `Tech T-Shirt®` Preta PP (Flash Promo): `R$ 114,00 -> R$ 96,90` (`EMCASACOMCECILIA (-R$ 17,10)`)
+  - `Camiseta Básica Tech Daily Feminina` Preta M: `R$ 104,00 -> R$ 88,40` (`EMCASACOMCECILIA (-R$ 15,60)`)
+  - `Camiseta Básica Tech Daily` Masculina Preta P: `R$ 104,00 -> R$ 88,40` (`EMCASACOMCECILIA (-R$ 15,60)`)
+  - Subtotal com cupom: `R$ 337,45` (`ECONOMIA TOTAL R$ 59,55`).
+  - Checkbox exibido no checkout: `"Esse pedido é um presente? Garanta troca estendida até 01/01/2027"`.
+  - Nota metodológica: como o campo `Contato` ficou em branco (teste anônimo), este teste documenta a aplicação dos 15% item a item sem identificar conta recorrente; o reteste da trava temporária da campanha de Black Friday em conta recorrente fica para 01/12/2026.
+- **Teste B (régua de brindes e frete pós-cupom na sacola)**:
+  - Com total pós-cupom de `R$ 426,00`: liberou brinde `Meia` e exibiu `"Faltam R$174 para ganhar Underwear"` (teto de `R$ 600,00` pós-cupom; regulamento na central cita `Álbum de Figurinhas INSIDER` a partir de `R$ 999,00`).
+  - Com total pós-cupom reduzido para `R$ 363,00`: voltou para `"Faltam R$37 para ganhar Meia"` (confirmando piso de `R$ 400,00` contado após o cupom). Na simulação de envio na janela de 29/11, `Logan Express (entrega até 10/12)` permaneceu `GRÁTIS` mesmo abaixo de R$ 399,00 (`Clique Express Next Day` a `R$ 20,00`).
+- **Teste C (`Compre e Ganhe` e `Outlet` via `/cart.js` + `EMCASACOMCECILIA`, sacola limpa em seguida)**:
+  - `Casaco Feminino Wingsuit®` Preta P (`R$ 499,00`) + `Blusa de Alça Feminina The Perfect Top` Branca P (`R$ 0,00`, desconto `Compre e ganhe` `-R$ 114,70`): `Casaco Wingsuit` caiu para `R$ 424,15` (`EMCASACOMCECILIA (-R$ 74,85)`) e a blusa brinde permaneceu a `R$ 0,00`.
+  - `Tech T-Shirt® - Cores Selecionadas` Off White P (Outlet): `R$ 99,00 -> R$ 84,15` (`EMCASACOMCECILIA (-R$ 14,85)`).
+
+## 3. Central de Ajuda (`suporte.insiderstore.com.br`) e Políticas (29/11/2026)
+- **Prazos de troca e devolução (`articles/55950891980820`)**:
+  - Arrependimento da compra online: **até 7 dias corridos após o recebimento** (substituiu a redação antiga de "7 dias úteis").
+  - Insatisfação (tamanho, cor, modelo): **até 21 dias corridos após o recebimento**.
+  - Defeito: **até 180 dias corridos após o recebimento**.
+  - Compras em Lojas Físicas (`articles/55950342515348`): mesmos prazos contados da data da compra, com solicitação aberta pelo Portal de Trocas e Devoluções online.
+- **Lojas físicas (`articles/10373244960788`)**:
+  1. **MorumbiShopping — São Paulo (SP)**: Av. Roque Petroni Júnior, 1089 – Lojas 108/109-S (Piso Superior). Seg–sáb 10h–22h; dom/feriados 14h–20h.
+  2. **Shopping Leblon — Rio de Janeiro (RJ)**: Av. Afrânio de Melo Franco, 290 – Leblon, CEP 22430-060, Loja SLB1106G (1º piso). Seg–sáb 10h–22h; dom/feriados 13h–21h.
+  - Pagamento nas lojas físicas: Pix, dinheiro e cartão de débito ou crédito em até 3x sem juros. Sem retirada nem troca na loja física de pedidos feitos na loja online; cupons e cashback exclusivos do site.
+- **Troca de presente (`articles/55950436954004`)**:
+  - É obrigatório marcar `"Esse produto é um presente"` durante a finalização da compra no checkout.
+  - Solicitação feita pelo presenteado via **`Formulário de Troca de Presente`** (não pelo Portal convencional; retorno em até 48h, sem precisar de nota fiscal nem embalagem original, com etiqueta original fixada, sem uso e sem lavagem; vale também para presentes comprados em Loja Física).
+  - Aprovada a solicitação, gera **`vale-troca` válido exclusivamente no site da INSIDER** (não vale nas Lojas Físicas).
+  - Campanha de Natal 2026: para compras elegíveis à campanha especial, solicitação até **1º de janeiro de 2027** (7 dias corridos após o Natal).
+- **Restrições por higiene (`/policies/refund-policy`)**: linhas `underwear` e `beachwear` só trocam/devolvem por defeito comprovado (e as 3 undershirts ficam na coleção `underwear`). Meias (`Spectrum`, `SneakIN`, `NoHo`) não constam como restritas.
+
+## 4. Reclame Aqui (`reclameaqui.com.br/empresa/insider-store/`, lido em 29/11/2026)
+- **6 meses (`01/05/2026–31/10/2026`)**: **RA1000**, nota **8,8/10**, 1.492 reclamações, 100% respondidas (0 aguardando), 970 avaliadas, **90% resolvidas**, 84,9% voltariam, nota do consumidor **8,1**, tempo médio 2 dias e 5 horas, **16º lugar** em *Melhores empresas — e-commerce - moda*.
+- **12 meses (`01/11/2025–31/10/2026`)**: **RA1000**, nota **8,7/10**, 4.584 reclamações, 100% respondidas, 3.056 avaliadas, 90,9% resolvidas, 81,9% voltariam, nota 7,81, 2 dias e 21 horas.
+- **Geral (`30/11/2023–29/11/2026`)**: **RA1000**, nota **8,9/10**, 13.377 reclamações, 99,6% respondidas (51 aguardando), 9.491 avaliadas, 93,3% resolvidas, 85% voltariam, nota 8,13, 3 dias e 23 horas.
+
+## 5. Busca, IA, Trends (14d, 90d e 12m com âncora `insider store`) e Meta Ads (29/11/2026)
+- **GSC (`31/10–27/11/2026`, 28 dias)**: `163` cliques | `17.753` imp em 34 URLs (incluindo `/reviews/loja/insider`; `17.750` imp nas 33 URLs de review + `/cupons/insider`; `looks-com-camiseta-basica-feminina` sem retorno no filtro regex de `insider`), CTR `0,92%`, pos `7,3`. Semanas fechadas `20–26/11` vs `13–19/11`: cliques `29 -> 54` (`+86,2%`), imp `4.770 -> 5.536` (`+16,1%`).
+- **Google AI Overview (`cupom insider`, 29/11/2026)**: cita diretamente `emcasacomcecilia.com` com o código `EMCASACOMCECILIA` (`15% OFF`); `/cupons/insider` em `#7` orgânico.
+- **Bing Webmaster Tools (`30D`)**: Search Performance `5` cliques / `28` imp em 14 queries (`17,86%` CTR); **Copilot AI Performance** `158` citações em 9 URLs (`65` nos últimos 7 dias: `tabela-de-medidas-insider` `79`, `/cupons/insider` `33`, `insider-ou-minimal-club` `16`, `presente-de-natal-insider-kits-gift-card` `10`, `kit-insider-quando-compensa` `8`, `camiseta-insider-qual-escolher` `7`, `insider-vale-a-pena` `2`, `cueca-insider-comfort-ou-performance` `2`, `black-friday-insider` `1`).
+- **Google Trends 12 meses (`2025-11-23` a `2026-11-29`, BR, âncora `insider store`)**:
+  - Médias 53 semanas fechadas / 54 semanas: `insider store` `44,04` / `43,89` (pico `100` em `23/11/2025`, BF 2026 `63` em `22/11/2026`); `regata insider` `2,60` / `2,72` (pico `9`); `vestido insider` `0,96` / `1,04` (pico `6`); `bermuda insider` `0,30` / `0,37` (pico `5`); `meia insider` `0,17` / `0,22` (pico `4`).
+  - Duelos (escala `insider store`): `insider ou minimal` `0,06` (pico `2`), `insider ou lupo` `< 0,02`, `insider ou mirante` `< 0,02`, `cueca slip ou boxer` `0,00`.
+- **Google Trends 15–29/11 (escala `tech t-shirt` = `9,87`)**: `regata insider` `19,87`, `polo insider` `15,20`, `vestido insider` `15,00`, `bermuda insider` `9,40`, `meia insider` `6,07`; `insider cyber monday` `0,00`.
+- **Meta Ads Library (`view_all_page_id=1812940462298746`, BR, 29/11/2026)**: `~1.100` anúncios ativos (`~85` para Vestido, `~100` para Top, `0` para `"Cyber Monday"`).
+
+## 6. Preços em estoque das peças e kits existentes em `promocao-insider-selecao-com-cupom` (`29/11/2026`, `.json` oficial)
+- Kits:
+  - `kit-5-tech-t-shirt-1`: R$ 517,67 (de R$ 845,00) -> R$ 440,02 c/ EMCASACOMCECILIA (R$ 88,00/peça)
+  - `kit-3-tech-t-shirt`: R$ 312,62 (de R$ 507,00) -> R$ 265,73 c/ EMCASACOMCECILIA (R$ 88,58/peça)
+  - `kit-5-tech-t-shirt-feminina-1`: R$ 517,67 (de R$ 845,00) -> R$ 440,02 c/ EMCASACOMCECILIA (R$ 88,00/peça)
+  - `kit-3-tech-t-shirt-feminina`: R$ 312,62 (de R$ 507,00) -> R$ 265,73 c/ EMCASACOMCECILIA (R$ 88,58/peça)
+  - `kit-5-camisetas-premium-encorpada-core-t-shirt`: R$ 731,56 (de R$ 945,00) -> R$ 621,83 c/ EMCASACOMCECILIA (R$ 124,37/peça)
+  - `kit-3-cuecas-confortaveis-boxer-comfort` e `kit-3-cuecas-boxer-performance`: R$ 229,89 -> R$ 195,41 (R$ 65,14/peça)
+  - `kit-5-cuecas-comfort` e `kit-5-cuecas-performance`: R$ 375,25 -> R$ 318,97 (R$ 63,79/peça)
+  - `kit-3-calcinhas-safe`: R$ 105,30 -> R$ 89,51 (R$ 29,84/peça); `kit-3-calcinhas-brief`: R$ 174,16 -> R$ 148,04 (R$ 49,35/peça); `kit-5-calcinhas-brief`: R$ 280,23 -> R$ 238,20 (R$ 47,64/peça)
+- Peças avulsas em estoque:
+  - `calcinha-safe`: R$ 39,00–79,00 -> mín. R$ 33,15; `calcinha-brief`: R$ 61,00 -> R$ 51,85; `cueca-comfort`: R$ 79,00 -> R$ 67,15; `cueca-performance`: R$ 79,00–95,00 -> mín. R$ 67,15
+  - `tech-t-shirt` e `tech-t-shirt-feminina`: R$ 114,00 -> R$ 96,90; `tech-t-shirt-gola-v-feminina`: R$ 135,00 -> R$ 114,75; `the-perfect-top`: R$ 114,70–115,00 -> R$ 97,50–97,75; `structure-cropped`: R$ 104,00 -> R$ 88,40; `skin-cropped`: R$ 104,00 -> R$ 88,40; `core-t-shirt-masculino`: R$ 163,15 -> R$ 138,68
+  - `camisa-futureform-masculino` e `camisa-futureform-feminino`: R$ 388,00 -> R$ 329,80; `calca-futureform-masculina`: R$ 398,90 -> R$ 339,07; `vestido-curto-tube-dress-feminino`: R$ 175,00 -> R$ 148,75; `vestido-esportivo-rush-feminino`: R$ 235,00–249,00 em estoque -> R$ 199,75–211,65; `wingsuit` avulso: R$ 409,45 -> R$ 348,03 (e no combo Compre e Ganhe com Perfect Top grátis: R$ 499,00 -> R$ 424,15)
