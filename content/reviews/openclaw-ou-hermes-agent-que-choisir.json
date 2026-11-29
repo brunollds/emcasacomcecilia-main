@@ -34,7 +34,7 @@
   "metaDescription": "OpenClaw ou Hermes Agent : interface, mémoire, coûts d'IA, offre gérée ou VPS. SONAR20 : 20 % sur la première période d'un nouvel achat éligible.",
   "publishedAt": "21 octobre 2026",
   "publishedAtISO": "2026-10-21",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -46,7 +46,7 @@
     {
       "heading": "Réponse rapide",
       "paragraphs": [
-        "Choisissez OpenClaw si vous voulez beaucoup de canaux de messagerie et des applications natives pour le téléphone et l'ordinateur, et Hermes Agent si vous voulez un agent qui apprend à l'usage. Le logiciel est gratuit pour les deux, et l'offre gérée d'[Hostinger](/fr/coupons/hostinger) convient aux deux. Code SONAR20 : 20 % sur un nouvel achat, hors renouvellement et domaines."
+        "Choisissez OpenClaw si vous voulez beaucoup de canaux de messagerie et des applications natives pour le téléphone et l'ordinateur, et Hermes Agent si vous voulez un agent qui apprend à l'usage. Le logiciel est gratuit pour les deux, et l'offre gérée d'[Hostinger](/fr/coupons/hostinger) convient aux deux. Dans notre test sur le panier brésilien, SONAR20 a donné 20 % sur le VPS et a été refusé sur le géré."
       ]
     },
     {
@@ -131,7 +131,7 @@
       ],
       "bullets": [
         "**Serveur ou offre gérée.** Vous pouvez exécuter l'agent sur votre propre ordinateur, louer un VPS et l'administrer vous-même, ou souscrire l'installation et la maintenance gérées. Comparez les ressources et la responsabilité d'exploitation : la RAM seule ne garantit pas qu'une charge tourne sans se bloquer.",
-        "**Chez Hostinger.** OpenClaw et Hermes Agent figurent dans la même offre, « Applications d'automatisation IA ». Les options d'offre sont dans le tableau ci-dessous.",
+        "**Chez Hostinger.** OpenClaw et Hermes Agent utilisent les mêmes offres d'applications gérées (APP 1 à APP 4), une application par offre. Les options d'offre sont dans le tableau ci-dessous.",
         "**Modèle d'IA.** L'assistant utilise un modèle externe pour répondre. Le coût dépend du modèle choisi et du nombre de conversations, et les moyens de payer sont dans « Avant d'installer ». Pour Nous Portal, le prix n'est pas indiqué sur la page du projet."
       ],
       "postParagraphs": [
@@ -187,7 +187,7 @@
     {
       "heading": "Où le faire tourner chez Hostinger",
       "paragraphs": [
-        "L'offre gérée convient aux deux. Le tableau montre le serveur de chaque option ; les prix changent avec la campagne du Black Friday, donc vérifiez dans le panier."
+        "Les offres gérées conviennent aux deux, une application par offre. Le tableau montre le serveur de chaque option ; en géré, SONAR20 a été refusé dans notre test dans le panier, et les prix changent avec la campagne du Black Friday, donc vérifiez dans le panier."
       ],
       "comparisonTable": {
         "headers": [
@@ -196,7 +196,7 @@
         ],
         "rows": [
           [
-            "Géré (Applications d'automatisation IA)",
+            "Géré (APP 1 à APP 4)",
             "Hostinger installe, met à jour et maintient"
           ],
           [
@@ -226,7 +226,7 @@
     {
       "heading": "Code promo SONAR20",
       "paragraphs": [
-        "Saisissez **SONAR20** dans le champ \"Have a coupon code?\" du panier : 20 % sur la première période d'un nouvel achat éligible, y compris avec un compte existant. Sur les durées de 12, 24 et 48 mois, les 20 % s'appliquent ; sur les offres d'1 mois, l'acceptation dépend de l'offre, donc vérifiez la ligne \"Coupon applied\" du panier avant de payer. L'enregistrement de domaines est exclu et le renouvellement est facturé au prix catalogue, sans réduction. Consultez les conditions sur la [page Hostinger](/fr/coupons/hostinger).",
+        "Saisissez **SONAR20** dans le champ \"Have a coupon code?\" du panier : 20 % sur la première période d'un nouvel achat éligible, y compris avec un compte existant. Sur les durées de 12, 24 et 48 mois, les 20 % s'appliquent ; sur les offres d'1 mois, l'acceptation dépend de l'offre, donc vérifiez la ligne \"Coupon applied\" du panier avant de payer. L'enregistrement de domaines est exclu et le renouvellement est facturé au prix catalogue, sans réduction. En géré, le code a été refusé dans notre test sur le panier brésilien de l'APP 1 sur 24 mois. Consultez les conditions sur la [page Hostinger](/fr/coupons/hostinger).",
         "Où coller le code est expliqué dans [comment utiliser le code promo SONAR20](/fr/reviews/code-promo-hostinger-parrainage)."
       ]
     },
@@ -239,6 +239,7 @@
         "Faut-il savoir programmer ? Pour lancer l'offre gérée, non : vous choisissez les canaux et collez le jeton. En VPS, il faut connaître les bases des serveurs, comme root, Docker et les mises à jour. La programmation n'entre en jeu que si vous voulez toucher au code du projet.",
         "Est-ce sûr ? Cela dépend de l'usage. Les deux politiques de sécurité demandent la même précaution : usage par une personne ou une équipe de confiance mutuelle, sans exposition directe à l'internet et avec un examen de ce que vous installez de tiers.",
         "Lequel choisir si j'utilise déjà Claude Code ? Claude Code est un outil pour programmer dans le terminal et ne remplace aucun des deux. Les deux acceptent une clé Anthropic : OpenClaw cite Anthropic parmi ses fournisseurs, et le README de Hermes Agent range la clé Anthropic parmi les secrets. Si vous voulez un agent qui apprend en s'utilisant, Hermes Agent convient mieux. Si vous voulez beaucoup de canaux et une appli sur le téléphone, OpenClaw.",
+        "SONAR20 fonctionne-t-il en géré ? Pas dans notre test : sur le panier brésilien de l'APP 1 sur 24 mois, le code est revenu comme invalide. Sur le VPS, les 20 % ont été appliqués.",
         "Un client Hostinger existant peut-il utiliser SONAR20 ? Oui, sur un nouvel achat éligible avec le même compte ; le renouvellement du service actuel est exclu. La réduction est de 20 % sur la première période, et l'enregistrement de domaine est également exclu. Vérifiez le total du panier."
       ]
     }

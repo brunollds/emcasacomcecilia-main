@@ -34,7 +34,7 @@
   "metaDescription": "Paperclip AI: qué es, quién lo mantiene, qué se puede comprobar y cómo ejecutarlo en Hostinger, gestionado o VPS.",
   "publishedAt": "21 de octubre de 2026",
   "publishedAtISO": "2026-10-21",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -46,7 +46,7 @@
     {
       "heading": "Respuesta rápida",
       "paragraphs": [
-        "Paperclip organiza equipos de agentes de IA con roles, metas, presupuesto y aprobaciones, conectados a los modelos con tus propias cuentas. En [Hostinger](/es/coupons/hostinger), la decisión principal es quién administra el servidor: Hostinger en el gestionado o tú en un VPS. El código SONAR20 da un 20% en compra nueva, sin renovaciones ni dominios."
+        "Paperclip organiza equipos de agentes de IA con roles, metas, presupuesto y aprobaciones, conectados a los modelos con tus propias cuentas. En [Hostinger](/es/coupons/hostinger), la decisión principal es quién administra el servidor: Hostinger en el gestionado o tú en un VPS. En nuestra prueba en el carrito brasileño, SONAR20 dio 20 % en el VPS y se rechazó en el gestionado."
       ]
     },
     {
@@ -123,7 +123,7 @@
           ],
           [
             "Copias de seguridad",
-            "Hostinger, según la página del gestionado",
+            "Aparecen como “próximamente” en el centro de ayuda de las aplicaciones gestionadas",
             "Semanales, según la página del VPS"
           ],
           [
@@ -144,7 +144,7 @@
         ]
       },
       "postParagraphs": [
-        "**El gestionado es para ti si** quieres Paperclip funcionando sin instalar nada, no sabes qué es root ni Docker, y prefieres que Hostinger se ocupe de la base de datos, las actualizaciones y las copias de seguridad.",
+        "**El gestionado es para ti si** quieres Paperclip funcionando sin instalar nada, no sabes qué es root ni Docker, y prefieres que Hostinger se ocupe de la base de datos y de las actualizaciones (la copia de seguridad del gestionado aparece como “próximamente” en el centro de ayuda).",
         "**El VPS es para ti si** quieres ejecutar otros programas en el mismo servidor, como un sitio web o n8n (una herramienta de automatización), sabes manejar un servidor o quieres aprender, y quieres tener la base de datos y la configuración bajo tu control.",
         "Sobre el reembolso, la regla de los 180 días para el VPS es la misma del [artículo sobre la confianza en Hostinger](/es/reviews/hostinger-es-confiable), que lee la política de la empresa. Se aplica un intervalo de 180 días a los reembolsos de VPS anteriores; revisa las condiciones y exclusiones en la [política de reembolso](https://www.hostinger.com/legal/refund-policy) antes de contratar."
       ],
@@ -160,14 +160,14 @@
     {
       "heading": "Cupón SONAR20",
       "paragraphs": [
-        "Introduce **SONAR20** en el campo \"Have a coupon code?\" del carrito: 20 % en el primer periodo de una compra nueva elegible, también con cuenta existente. En los ciclos de 12, 24 y 48 meses entran los 20 %; en los planes de 1 mes la aceptación depende del plan, así que comprueba la línea \"Coupon applied\" del carrito antes de pagar. El registro de dominios queda fuera y la renovación se cobra al precio de lista, sin descuento. Consulta las condiciones en la [página de Hostinger](/es/coupons/hostinger). Dónde pegar el código está en [cómo usar el cupón SONAR20](/es/reviews/cupon-hostinger-codigo-de-referido)."
+        "Introduce **SONAR20** en el campo \"Have a coupon code?\" del carrito: 20 % en el primer periodo de una compra nueva elegible, también con cuenta existente. En los ciclos de 12, 24 y 48 meses entran los 20 %; en los planes de 1 mes la aceptación depende del plan, así que comprueba la línea \"Coupon applied\" del carrito antes de pagar. El registro de dominios queda fuera y la renovación se cobra al precio de lista, sin descuento. En el gestionado, el código se rechazó en nuestra prueba en el carrito brasileño del APP 1 de 24 meses. Consulta las condiciones en la [página de Hostinger](/es/coupons/hostinger). Dónde pegar el código está en [cómo usar el cupón SONAR20](/es/reviews/cupon-hostinger-codigo-de-referido)."
       ]
     },
     {
       "heading": "Tres formas de empezar: elige una",
       "bullets": [
         "**Ejecutarlo en tu computadora.** El README oficial pide Node.js 24.11 o más nuevo. Comprueba la versión con el comando node -v en la terminal y después ejecuta npx paperclipai@latest onboard --yes. La interfaz se abre en http://localhost:3100, y la base de datos Postgres se crea sola. No hay costo de servidor, pero Paperclip solo funciona mientras la computadora esté encendida. Si tienes una suscripción a Claude o a Codex, el README también acepta entrar con la suscripción, sin clave de API, con Python 3 y el programa del proveedor instalados.",
-        "**Contratar el gestionado.** Suscríbete al plan “Aplicaciones de automatización con IA” por 24 meses con el código SONAR20 en el carrito. Después de la suscripción, Hostinger prepara la instancia y la base de datos. Entras al panel, conectas tus agentes y pegas una clave de IA (o usas la suscripción de ChatGPT).",
+        "**Contratar el gestionado.** Suscríbete a un plan de aplicaciones gestionadas (el APP 1 es el más pequeño) por 24 meses; SONAR20 se rechazó en él en nuestra prueba. Después de la suscripción, Hostinger prepara la instancia y la base de datos. Entras al panel, conectas tus agentes y pegas una clave de IA (o usas la suscripción de ChatGPT).",
         "**O contratar un VPS con Docker.** Elige un plan KVM (el KVM 1 es el más barato) y, en la lista de aplicaciones, Paperclip, que Hostinger instala con un clic. Desde el Docker Manager del panel abres Paperclip, pones las claves y actualizas la versión con un botón. La seguridad del servidor, las contraseñas y las actualizaciones del sistema siguen siendo tuyas."
       ]
     },
@@ -185,6 +185,7 @@
         "¿Paperclip es confiable? Se puede comprobar que el código es público, que el repositorio indica al equipo de Paperclip (Paperclip Labs, Inc. en el aviso de copyright) como responsable, y que las fallas de seguridad se reportan por un canal oficial en GitHub.",
         "¿Necesita clave de API? En la mayoría de los casos, sí. En el gestionado, Hostinger acepta una clave de API de OpenAI, Anthropic, Gemini o Cursor, o una suscripción activa de ChatGPT. En el VPS, la página pide que traigas tus claves. En la computadora, el README también acepta la suscripción de Claude o de Codex, sin clave de API.",
         "¿Funciona con Ollama? Depende del agente que conectes. El README de Paperclip no menciona Ollama, un programa para ejecutar un modelo de IA en la propia computadora. OpenClaw, por ejemplo, documenta modelos locales; en Paperclip, el modelo queda con el agente que conectes.",
+        "¿SONAR20 vale en el gestionado? No en nuestra prueba: en el carrito brasileño del APP 1 de 24 meses, el código volvió como inválido. En el VPS, el 20 % se aplicó.",
         "¿El SONAR20 vale para quien ya es cliente de Hostinger? Sí, en compra nueva: quien ya tiene cuenta y contrata un plan o producto nuevo también obtiene el 20 %. La renovación de un plan que ya tienes se cobra al precio de lista, sin descuento."
       ]
     }
@@ -192,7 +193,7 @@
   "pros": [],
   "cons": [],
   "cta": {
-    "text": "Usa el código SONAR20 en el campo de cupón del carrito, o entra por el enlace: 20 % en el primer período. Los 20 % se aplican a toda compra nueva; la renovación se cobra al precio de lista, sin descuento.",
+    "text": "Usa el código SONAR20 en el campo de cupón del carrito, o entra por el enlace: 20 % en el primer período de una compra nueva elegible, como en el VPS. En el gestionado, el código se rechazó en nuestra prueba; la renovación se cobra al precio de lista, sin descuento.",
     "label": "Ver los planes con el SONAR20",
     "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
     "sponsored": true
@@ -213,7 +214,7 @@
   ],
   "decision": {
     "takeIf": [
-      "quieres Paperclip funcionando sin instalar nada y prefieres que Hostinger se ocupe de la base de datos, las actualizaciones y las copias de seguridad: te conviene el gestionado.",
+      "quieres Paperclip funcionando sin instalar nada y prefieres que Hostinger se ocupe de la base de datos y de las actualizaciones, sabiendo que la copia de seguridad del gestionado aún aparece como “próximamente”: te conviene el gestionado.",
       "no sabes qué es root ni Docker: el gestionado lo resuelve."
     ],
     "skipIf": [

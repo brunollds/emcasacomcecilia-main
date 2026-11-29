@@ -136008,7 +136008,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "OpenClaw o Hermes Agent: interfaccia, memoria, costi IA, gestito o VPS. SONAR20: 20% sul primo periodo di un nuovo acquisto idoneo.",
     "publishedAt": "21 ottobre 2026",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/hostinger/openclaw-ou-hermes-agent-capa-it-v2.webp",
@@ -136019,7 +136019,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Risposta rapida",
         "paragraphs": [
-          "Scegli OpenClaw se vuoi molti canali di messaggistica e app native per telefono e computer, e Hermes Agent se vuoi un agente che impara dall'uso. Il software è gratuito in entrambi, e il piano gestito di [Hostinger](/it/coupons/hostinger) va bene per tutti e due. Con il codice SONAR20 hai il 20% di sconto sull'acquisto nuovo, non su rinnovi né domini."
+          "Scegli OpenClaw se vuoi molti canali di messaggistica e app native per telefono e computer, e Hermes Agent se vuoi un agente che impara dall'uso. Il software è gratuito in entrambi, e il piano gestito di [Hostinger](/it/coupons/hostinger) va bene per tutti e due. Nel nostro test nel carrello brasiliano, SONAR20 ha dato il 20% sul VPS ed è stato rifiutato sul gestito."
         ]
       },
       {
@@ -136104,7 +136104,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "**Server o piano gestito.** Puoi eseguire l'agente sul tuo computer, affittare un VPS e amministrarlo tu, oppure affidarti all'installazione e alla manutenzione gestite. Confronta risorse e responsabilità operativa: la RAM da sola non garantisce che un carico giri senza bloccarsi.",
-          "**Su Hostinger.** OpenClaw e Hermes Agent compaiono nello stesso piano, «App di automazione con IA». Le opzioni di piano sono nella tabella qui sotto.",
+          "**Su Hostinger.** OpenClaw e Hermes Agent usano gli stessi piani di app gestite (APP 1 a APP 4), un'app per piano. Le opzioni di piano sono nella tabella qui sotto.",
           "**Modello IA.** L'assistente usa un modello esterno per rispondere. Il costo dipende dal modello scelto e dal numero di conversazioni, e i modi di pagare sono in «Prima di installare». Su Nous Portal, il prezzo non è indicato nella pagina del progetto."
         ],
         "postParagraphs": [
@@ -136160,7 +136160,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Dove farlo girare su Hostinger",
         "paragraphs": [
-          "Il gestito va bene per entrambi. La tabella mostra il server di ogni opzione; i prezzi cambiano con la campagna del Black Friday, quindi controlla nel carrello."
+          "I piani gestiti vanno bene per entrambi, un'app per piano. La tabella mostra il server di ogni opzione; sul gestito SONAR20 è stato rifiutato nel nostro test nel carrello, e i prezzi cambiano con la campagna del Black Friday, quindi controlla nel carrello."
         ],
         "comparisonTable": {
           "headers": [
@@ -136169,7 +136169,7 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
-              "Gestito (App di automazione con IA)",
+              "Gestito (APP 1 a APP 4)",
               "Hostinger installa, aggiorna e mantiene"
             ],
             [
@@ -136199,7 +136199,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Coupon SONAR20",
         "paragraphs": [
-          "Inserisci **SONAR20** nel campo \"Have a coupon code?\" del carrello: 20% sul primo periodo di un nuovo acquisto idoneo, anche con account esistente. Sui cicli da 12, 24 e 48 mesi il 20% si applica; sui piani da 1 mese l'accettazione dipende dal piano, quindi controlla la riga \"Coupon applied\" nel carrello prima di pagare. La registrazione di domini è esclusa e il rinnovo si paga al prezzo di listino, senza sconto. Consulta le condizioni nella [pagina Hostinger](/it/coupons/hostinger).",
+          "Inserisci **SONAR20** nel campo \"Have a coupon code?\" del carrello: 20% sul primo periodo di un nuovo acquisto idoneo, anche con account esistente. Sui cicli da 12, 24 e 48 mesi il 20% si applica; sui piani da 1 mese l'accettazione dipende dal piano, quindi controlla la riga \"Coupon applied\" nel carrello prima di pagare. La registrazione di domini è esclusa e il rinnovo si paga al prezzo di listino, senza sconto. Sul gestito, il codice è stato rifiutato nel nostro test nel carrello brasiliano dell'APP 1 da 24 mesi. Consulta le condizioni nella [pagina Hostinger](/it/coupons/hostinger).",
           "Dove incollare il codice è spiegato in [come usare il coupon SONAR20](/it/reviews/coupon-hostinger-codice-invito)."
         ]
       },
@@ -136212,6 +136212,7 @@ const reviewsChunk0: unknown[] = [
           "Serve saper programmare? Per avviare il gestito no: scegli i canali e incolli il token. Nel VPS serve conoscere le basi dei server, come root, Docker e aggiornamenti. Programmare entra in gioco solo se vuoi mettere mano al codice del progetto.",
           "È sicuro? Dipende da come lo usi. Le due politiche di sicurezza chiedono la stessa cautela: uso da parte di una persona o di un team che si fida a vicenda, senza esposizione diretta a internet e con controllo di ciò che installi da terzi.",
           "Quale scegliere se uso già Claude Code? Claude Code è uno strumento per programmare nel terminale e non sostituisce nessuno dei due. Entrambi accettano la chiave di Anthropic: OpenClaw elenca Anthropic tra i provider, e il README di Hermes Agent riporta la chiave di Anthropic tra i segreti. Se vuoi un agente che impara dall'uso, Hermes Agent si adatta meglio. Se vuoi molti canali e un'app sul telefono, OpenClaw.",
+          "SONAR20 vale sul gestito? Non nel nostro test: nel carrello brasiliano dell'APP 1 da 24 mesi, il codice è tornato come non valido. Sul VPS, il 20% è stato applicato.",
           "Un cliente Hostinger esistente può usare SONAR20? Sì, su un nuovo acquisto idoneo con lo stesso account; il rinnovo del servizio attuale è escluso. Offre il 20% sul primo periodo, e anche la registrazione di dominio è esclusa. Controlla il totale nel carrello."
         ]
       }
@@ -136286,7 +136287,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "OpenClaw o Hermes Agent: interfaz, memoria, coste de IA y gestionado o VPS. SONAR20 da un 20 % en el primer periodo de una compra nueva elegible.",
     "publishedAt": "21 de octubre de 2026",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -136298,7 +136299,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Respuesta rápida",
         "paragraphs": [
-          "Elige OpenClaw si quieres muchos canales de mensajería y aplicaciones nativas para móvil y ordenador, y Hermes Agent si quieres un agente que aprende con el uso. El software es gratis en los dos, y el plan gestionado de [Hostinger](/es/coupons/hostinger) sirve para ambos. Con el código SONAR20 tienes un 20% de descuento en compra nueva, no en renovaciones ni dominios."
+          "Elige OpenClaw si quieres muchos canales de mensajería y aplicaciones nativas para móvil y ordenador, y Hermes Agent si quieres un agente que aprende con el uso. El software es gratis en los dos, y el plan gestionado de [Hostinger](/es/coupons/hostinger) sirve para ambos. En nuestra prueba en el carrito brasileño, SONAR20 dio 20 % en el VPS y se rechazó en el gestionado."
         ]
       },
       {
@@ -136383,7 +136384,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "**Servidor o plan gestionado.** Puedes ejecutar el agente en tu propio ordenador, alquilar un VPS y administrarlo tú, o contratar la instalación y el mantenimiento gestionados. Compara recursos y responsabilidad de operación: la RAM por sí sola no garantiza que una carga funcione sin bloquearse.",
-          "**En Hostinger.** OpenClaw y Hermes Agent aparecen en el mismo plan, «Aplicaciones de automatización con IA». Las opciones de plan están en la tabla de más abajo.",
+          "**En Hostinger.** OpenClaw y Hermes Agent usan los mismos planes de aplicaciones gestionadas (APP 1 a APP 4), una aplicación por plan. Las opciones de plan están en la tabla de más abajo.",
           "**Modelo de IA.** El asistente usa un modelo externo para responder. El coste depende del modelo elegido y del número de conversaciones, y las formas de pago están en «Antes de instalar». En Nous Portal, el precio no figura en la página del proyecto."
         ],
         "postParagraphs": [
@@ -136439,7 +136440,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Dónde ejecutarlo en Hostinger",
         "paragraphs": [
-          "El gestionado sirve para los dos. La tabla muestra el servidor de cada opción; los precios cambian con la campaña de Black Friday, así que consúltalos en el carrito."
+          "Los planes gestionados sirven para los dos, una aplicación por plan. La tabla muestra el servidor de cada opción; en el gestionado, SONAR20 se rechazó en nuestra prueba en el carrito, y los precios cambian con la campaña de Black Friday, así que consúltalos en el carrito."
         ],
         "comparisonTable": {
           "headers": [
@@ -136448,7 +136449,7 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
-              "Gestionado (Aplicaciones de automatización con IA)",
+              "Gestionado (APP 1 a APP 4)",
               "Hostinger instala, actualiza y mantiene"
             ],
             [
@@ -136478,7 +136479,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Cupón SONAR20",
         "paragraphs": [
-          "Introduce **SONAR20** en el campo \"Have a coupon code?\" del carrito: 20 % en el primer periodo de una compra nueva elegible, también con cuenta existente. En los ciclos de 12, 24 y 48 meses entran los 20 %; en los planes de 1 mes la aceptación depende del plan, así que comprueba la línea \"Coupon applied\" del carrito antes de pagar. El registro de dominios queda fuera y la renovación se cobra al precio de lista, sin descuento. Consulta las condiciones en la [página de Hostinger](/es/coupons/hostinger).",
+          "Introduce **SONAR20** en el campo \"Have a coupon code?\" del carrito: 20 % en el primer periodo de una compra nueva elegible, también con cuenta existente. En los ciclos de 12, 24 y 48 meses entran los 20 %; en los planes de 1 mes la aceptación depende del plan, así que comprueba la línea \"Coupon applied\" del carrito antes de pagar. El registro de dominios queda fuera y la renovación se cobra al precio de lista, sin descuento. En el gestionado, el código se rechazó en nuestra prueba en el carrito brasileño del APP 1 de 24 meses. Consulta las condiciones en la [página de Hostinger](/es/coupons/hostinger).",
           "Dónde pegar el código está en [cómo usar el cupón SONAR20](/es/reviews/cupon-hostinger-codigo-de-referido)."
         ]
       },
@@ -136491,6 +136492,7 @@ const reviewsChunk0: unknown[] = [
           "¿Hace falta saber programar? Para poner en marcha el gestionado, no: eliges los canales y pegas el token. En el VPS, hace falta saber lo básico de servidores, como root, Docker y actualizaciones. Programar solo entra si quieres tocar el código del proyecto.",
           "¿Es seguro? Depende de cómo lo uses. Las dos políticas de seguridad piden el mismo cuidado: uso por una persona o un equipo que confía entre sí, sin exposición directa a internet y con revisión de lo que instalas de terceros.",
           "¿Cuál elegir si ya uso Claude Code? Claude Code es una herramienta para programar en la terminal y no sustituye a ninguno de los dos. Los dos aceptan clave de Anthropic: OpenClaw incluye a Anthropic entre los proveedores, y el README de Hermes Agent trae la clave de Anthropic entre los secretos. Si quieres un agente que aprende con el uso, Hermes Agent encaja mejor. Si quieres muchos canales y app en el móvil, OpenClaw.",
+          "¿SONAR20 vale en el gestionado? No en nuestra prueba: en el carrito brasileño del APP 1 de 24 meses, el código volvió como inválido. En el VPS, el 20 % se aplicó.",
           "¿Un cliente existente de Hostinger puede usar SONAR20? Sí, en una compra nueva elegible con la misma cuenta; la renovación del servicio actual queda fuera. Da un 20 % en el primer periodo, y el registro de dominio también queda fuera. Comprueba el total del carrito."
         ]
       }
@@ -136564,7 +136566,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "OpenClaw oder Hermes Agent: Oberfläche, Gedächtnis, KI-Kosten, verwaltet oder VPS. SONAR20 gibt 20 % im ersten Zeitraum eines berechtigten Neukaufs.",
     "publishedAt": "21. Oktober 2026",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/hostinger/openclaw-ou-hermes-agent-capa-de-v2.webp",
@@ -136575,7 +136577,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Schnelle Antwort",
         "paragraphs": [
-          "Wählen Sie OpenClaw, wenn Sie viele Nachrichtenkanäle und native Apps für Handy und Computer wollen, und Hermes Agent, wenn Sie einen Agenten wollen, der aus der Nutzung lernt. Die Software ist bei beiden kostenlos, und der verwaltete Tarif von [Hostinger](/de/coupons/hostinger) passt zu beiden. Mit dem Code SONAR20 gibt es 20 % Rabatt auf Neukäufe, nicht auf Verlängerungen oder Domains."
+          "Wählen Sie OpenClaw, wenn Sie viele Nachrichtenkanäle und native Apps für Handy und Computer wollen, und Hermes Agent, wenn Sie einen Agenten wollen, der aus der Nutzung lernt. Die Software ist bei beiden kostenlos, und der verwaltete Tarif von [Hostinger](/de/coupons/hostinger) passt zu beiden. In unserem Test im brasilianischen Warenkorb gab SONAR20 20 % auf den VPS und wurde bei der verwalteten Option abgelehnt."
         ]
       },
       {
@@ -136660,7 +136662,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "**Server oder verwalteter Tarif.** Sie können den Agenten auf Ihrem eigenen Computer ausführen, einen VPS mieten und selbst verwalten oder die verwaltete Installation und Wartung buchen. Vergleichen Sie Ressourcen und Betriebsverantwortung: RAM allein garantiert nicht, dass eine Last ohne Hänger läuft.",
-          "**Bei Hostinger.** OpenClaw und Hermes Agent erscheinen im selben Tarif, „AI automation apps“. Die Tarifoptionen stehen in der Tabelle weiter unten.",
+          "**Bei Hostinger.** OpenClaw und Hermes Agent nutzen dieselben verwalteten App-Tarife (APP 1 bis APP 4), eine App pro Tarif. Die Tarifoptionen stehen in der Tabelle weiter unten.",
           "**KI-Modell.** Der Assistent nutzt ein externes Modell für Antworten. Die Kosten hängen vom gewählten Modell und von der Zahl der Gespräche ab, und die Zahlungswege stehen unter „Bevor Sie installieren“. Bei Nous Portal ist der Preis auf der Projektseite nicht angegeben."
         ],
         "postParagraphs": [
@@ -136716,7 +136718,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Wo Sie beide bei Hostinger betreiben",
         "paragraphs": [
-          "Der verwaltete Tarif passt zu beiden. Die Tabelle zeigt den Server jeder Option; die Preise ändern sich mit der Black-Friday-Aktion, prüfen Sie sie also im Warenkorb."
+          "Die verwalteten Tarife passen zu beiden, eine App pro Tarif. Die Tabelle zeigt den Server jeder Option; bei der verwalteten Option wurde SONAR20 in unserem Test im Warenkorb abgelehnt, und die Preise ändern sich mit der Black-Friday-Aktion, prüfen Sie sie also im Warenkorb."
         ],
         "comparisonTable": {
           "headers": [
@@ -136725,7 +136727,7 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
-              "Verwaltet (AI automation apps)",
+              "Verwaltet (APP 1 bis APP 4)",
               "Hostinger installiert, aktualisiert und betreut"
             ],
             [
@@ -136755,7 +136757,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Gutschein SONAR20",
         "paragraphs": [
-          "Geben Sie **SONAR20** im Feld \"Have a coupon code?\" im Warenkorb ein: 20 % im ersten Zeitraum eines berechtigten Neukaufs, auch mit bestehendem Konto. Bei Laufzeiten von 12, 24 und 48 Monaten greifen die 20 %; bei Tarifen mit 1 Monat hängt die Annahme vom Tarif ab, prüfen Sie daher vor der Zahlung die Zeile \"Coupon applied\" im Warenkorb. Domainregistrierung ist ausgeschlossen, und die Verlängerung wird zum Listenpreis ohne Rabatt berechnet. Bedingungen stehen auf der [Hostinger-Seite](/de/coupons/hostinger).",
+          "Geben Sie **SONAR20** im Feld \"Have a coupon code?\" im Warenkorb ein: 20 % im ersten Zeitraum eines berechtigten Neukaufs, auch mit bestehendem Konto. Bei Laufzeiten von 12, 24 und 48 Monaten greifen die 20 %; bei Tarifen mit 1 Monat hängt die Annahme vom Tarif ab, prüfen Sie daher vor der Zahlung die Zeile \"Coupon applied\" im Warenkorb. Domainregistrierung ist ausgeschlossen, und die Verlängerung wird zum Listenpreis ohne Rabatt berechnet. Bei der verwalteten Option wurde der Code in unserem Test im brasilianischen Warenkorb für APP 1 mit 24 Monaten abgelehnt. Bedingungen stehen auf der [Hostinger-Seite](/de/coupons/hostinger).",
           "Wo Sie den Code einfügen, steht in [so nutzen Sie den Gutschein SONAR20](/de/reviews/hostinger-gutschein-empfehlungscode)."
         ]
       },
@@ -136768,6 +136770,7 @@ const reviewsChunk0: unknown[] = [
           "Muss man programmieren können? Für den verwalteten Tarif nicht: Sie wählen die Kanäle und fügen den Token ein. Beim VPS braucht es Grundwissen über Server, etwa Root, Docker und Aktualisierungen. Programmieren kommt nur ins Spiel, wenn Sie den Code des Projekts anpassen wollen.",
           "Ist es sicher? Das hängt von der Nutzung ab. Beide Sicherheitsrichtlinien verlangen dieselbe Sorgfalt: Nutzung durch eine vertrauenswürdige Person oder ein Team mit gegenseitigem Vertrauen, keine direkte Erreichbarkeit aus dem Internet und eine Prüfung dessen, was Sie von Dritten installieren.",
           "Was wähle ich, wenn ich schon Claude Code nutze? Claude Code ist ein Werkzeug zum Programmieren im Terminal und ersetzt keinen der beiden. Beide akzeptieren einen Anthropic-Schlüssel: OpenClaw nennt Anthropic unter den Anbietern, und das README von Hermes Agent führt den Anthropic-Schlüssel unter den Secrets auf. Wenn Sie einen Agenten wollen, der aus der Nutzung lernt, passt Hermes Agent besser. Wenn Sie viele Kanäle und eine App auf dem Handy wollen, OpenClaw.",
+          "Gilt SONAR20 bei der verwalteten Option? In unserem Test nicht: Im brasilianischen Warenkorb für APP 1 mit 24 Monaten kam der Code als ungültig zurück. Beim VPS wurden die 20 % angewendet.",
           "Können Hostinger-Bestandskunden SONAR20 nutzen? Ja, bei einem berechtigten Neukauf mit demselben Konto; die Verlängerung des bestehenden Dienstes ist ausgeschlossen. Er gibt 20 % auf die erste Laufzeit, und Domainregistrierungen sind ebenfalls ausgeschlossen. Prüfen Sie den Gesamtbetrag."
         ]
       }
@@ -136842,7 +136845,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "OpenClaw ou Hermes Agent : interface, mémoire, coûts d'IA, offre gérée ou VPS. SONAR20 : 20 % sur la première période d'un nouvel achat éligible.",
     "publishedAt": "21 octobre 2026",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -136854,7 +136857,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Réponse rapide",
         "paragraphs": [
-          "Choisissez OpenClaw si vous voulez beaucoup de canaux de messagerie et des applications natives pour le téléphone et l'ordinateur, et Hermes Agent si vous voulez un agent qui apprend à l'usage. Le logiciel est gratuit pour les deux, et l'offre gérée d'[Hostinger](/fr/coupons/hostinger) convient aux deux. Code SONAR20 : 20 % sur un nouvel achat, hors renouvellement et domaines."
+          "Choisissez OpenClaw si vous voulez beaucoup de canaux de messagerie et des applications natives pour le téléphone et l'ordinateur, et Hermes Agent si vous voulez un agent qui apprend à l'usage. Le logiciel est gratuit pour les deux, et l'offre gérée d'[Hostinger](/fr/coupons/hostinger) convient aux deux. Dans notre test sur le panier brésilien, SONAR20 a donné 20 % sur le VPS et a été refusé sur le géré."
         ]
       },
       {
@@ -136939,7 +136942,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "**Serveur ou offre gérée.** Vous pouvez exécuter l'agent sur votre propre ordinateur, louer un VPS et l'administrer vous-même, ou souscrire l'installation et la maintenance gérées. Comparez les ressources et la responsabilité d'exploitation : la RAM seule ne garantit pas qu'une charge tourne sans se bloquer.",
-          "**Chez Hostinger.** OpenClaw et Hermes Agent figurent dans la même offre, « Applications d'automatisation IA ». Les options d'offre sont dans le tableau ci-dessous.",
+          "**Chez Hostinger.** OpenClaw et Hermes Agent utilisent les mêmes offres d'applications gérées (APP 1 à APP 4), une application par offre. Les options d'offre sont dans le tableau ci-dessous.",
           "**Modèle d'IA.** L'assistant utilise un modèle externe pour répondre. Le coût dépend du modèle choisi et du nombre de conversations, et les moyens de payer sont dans « Avant d'installer ». Pour Nous Portal, le prix n'est pas indiqué sur la page du projet."
         ],
         "postParagraphs": [
@@ -136995,7 +136998,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Où le faire tourner chez Hostinger",
         "paragraphs": [
-          "L'offre gérée convient aux deux. Le tableau montre le serveur de chaque option ; les prix changent avec la campagne du Black Friday, donc vérifiez dans le panier."
+          "Les offres gérées conviennent aux deux, une application par offre. Le tableau montre le serveur de chaque option ; en géré, SONAR20 a été refusé dans notre test dans le panier, et les prix changent avec la campagne du Black Friday, donc vérifiez dans le panier."
         ],
         "comparisonTable": {
           "headers": [
@@ -137004,7 +137007,7 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
-              "Géré (Applications d'automatisation IA)",
+              "Géré (APP 1 à APP 4)",
               "Hostinger installe, met à jour et maintient"
             ],
             [
@@ -137034,7 +137037,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Code promo SONAR20",
         "paragraphs": [
-          "Saisissez **SONAR20** dans le champ \"Have a coupon code?\" du panier : 20 % sur la première période d'un nouvel achat éligible, y compris avec un compte existant. Sur les durées de 12, 24 et 48 mois, les 20 % s'appliquent ; sur les offres d'1 mois, l'acceptation dépend de l'offre, donc vérifiez la ligne \"Coupon applied\" du panier avant de payer. L'enregistrement de domaines est exclu et le renouvellement est facturé au prix catalogue, sans réduction. Consultez les conditions sur la [page Hostinger](/fr/coupons/hostinger).",
+          "Saisissez **SONAR20** dans le champ \"Have a coupon code?\" du panier : 20 % sur la première période d'un nouvel achat éligible, y compris avec un compte existant. Sur les durées de 12, 24 et 48 mois, les 20 % s'appliquent ; sur les offres d'1 mois, l'acceptation dépend de l'offre, donc vérifiez la ligne \"Coupon applied\" du panier avant de payer. L'enregistrement de domaines est exclu et le renouvellement est facturé au prix catalogue, sans réduction. En géré, le code a été refusé dans notre test sur le panier brésilien de l'APP 1 sur 24 mois. Consultez les conditions sur la [page Hostinger](/fr/coupons/hostinger).",
           "Où coller le code est expliqué dans [comment utiliser le code promo SONAR20](/fr/reviews/code-promo-hostinger-parrainage)."
         ]
       },
@@ -137047,6 +137050,7 @@ const reviewsChunk0: unknown[] = [
           "Faut-il savoir programmer ? Pour lancer l'offre gérée, non : vous choisissez les canaux et collez le jeton. En VPS, il faut connaître les bases des serveurs, comme root, Docker et les mises à jour. La programmation n'entre en jeu que si vous voulez toucher au code du projet.",
           "Est-ce sûr ? Cela dépend de l'usage. Les deux politiques de sécurité demandent la même précaution : usage par une personne ou une équipe de confiance mutuelle, sans exposition directe à l'internet et avec un examen de ce que vous installez de tiers.",
           "Lequel choisir si j'utilise déjà Claude Code ? Claude Code est un outil pour programmer dans le terminal et ne remplace aucun des deux. Les deux acceptent une clé Anthropic : OpenClaw cite Anthropic parmi ses fournisseurs, et le README de Hermes Agent range la clé Anthropic parmi les secrets. Si vous voulez un agent qui apprend en s'utilisant, Hermes Agent convient mieux. Si vous voulez beaucoup de canaux et une appli sur le téléphone, OpenClaw.",
+          "SONAR20 fonctionne-t-il en géré ? Pas dans notre test : sur le panier brésilien de l'APP 1 sur 24 mois, le code est revenu comme invalide. Sur le VPS, les 20 % ont été appliqués.",
           "Un client Hostinger existant peut-il utiliser SONAR20 ? Oui, sur un nouvel achat éligible avec le même compte ; le renouvellement du service actuel est exclu. La réduction est de 20 % sur la première période, et l'enregistrement de domaine est également exclu. Vérifiez le total du panier."
         ]
       }
@@ -137120,7 +137124,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "OpenClaw ou Hermes Agent na Hostinger, com o SONAR20 e 20% OFF: qual escolher, canais, memória, modelos de IA e o preço com e sem o código.",
     "publishedAt": "21 de outubro de 2026",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/hostinger/openclaw-ou-hermes-agent-capa-pt-v2.webp",
@@ -137131,7 +137135,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Escolha o OpenClaw se quer muitos canais de mensagem e aplicativos nativos para celular e computador, e o Hermes Agent se quer um agente que aprende com o uso. O software é grátis nos dois, e o plano gerenciado da [Hostinger](/cupons/hostinger) serve a ambos. O SONAR20 dá 20% na compra nova, fora renovação e domínio."
+          "Escolha o OpenClaw se quer muitos canais de mensagem e aplicativos nativos para celular e computador, e o Hermes Agent se quer um agente que aprende com o uso. O software é grátis nos dois, e o plano gerenciado da [Hostinger](/cupons/hostinger) serve a ambos. No nosso teste, o SONAR20 deu 20% no VPS e foi recusado no gerenciado."
         ]
       },
       {
@@ -137216,7 +137220,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "**Servidor ou plano gerenciado.** Você pode executar o agente no próprio computador, alugar um VPS e administrá-lo ou contratar a instalação e manutenção gerenciadas. Compare recursos e responsabilidade de operação: RAM sozinha não garante que uma carga rode sem travar.",
-          "**Na Hostinger.** OpenClaw e Hermes Agent aparecem no mesmo plano de aplicativos de automação com IA. Os planos e preços em reais estão na tabela abaixo.",
+          "**Na Hostinger.** OpenClaw e Hermes Agent usam os mesmos planos de aplicativos gerenciados (APP 1 a APP 4), um app por plano. Os planos e preços em reais estão na tabela abaixo.",
           "**Modelo de IA.** O assistente usa um modelo externo para responder. O custo depende do modelo escolhido e do número de conversas, e as formas de pagar estão em Antes de instalar. No Nous Portal, o preço não está informado na página do projeto."
         ],
         "postParagraphs": [
@@ -137272,7 +137276,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Onde rodar na Hostinger",
         "paragraphs": [
-          "O gerenciado vale para os dois pelo mesmo preço: os valores abaixo são de planos de 24 meses, de 21/10/2026. A campanha de Black Friday muda os valores, então confira no carrinho."
+          "O gerenciado vale para os dois pelo mesmo preço, um app por plano. Os valores abaixo são de planos de 24 meses, em 29/11/2026, com a Black Friday; no gerenciado, o SONAR20 foi recusado no nosso teste no carrinho. Os preços mudam depois da campanha, então confira no carrinho."
         ],
         "comparisonTable": {
           "headers": [
@@ -137284,11 +137288,11 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
-              "Gerenciado (Apps de automação com IA)",
+              "Gerenciado (APP 1)",
               "A Hostinger instala, atualiza e mantém",
-              "R$ 24,99/mês",
-              "R$ 19,99/mês",
-              "R$ 59,99/mês"
+              "R$ 26,99/mês",
+              "Recusado",
+              "R$ 49,99/mês"
             ],
             [
               "VPS KVM 1",
@@ -137329,7 +137333,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Cupom SONAR20",
         "paragraphs": [
-          "Digite **SONAR20** no campo \"Tem um cupom de desconto?\" do carrinho: 20% no primeiro período de uma compra nova elegível, inclusive para quem já tem conta. Nos ciclos de 12, 24 e 48 meses os 20% entram; no ciclo de 1 mês, depende do plano (no teste de 23/11/2026, o cupom entrou no Cloud Startup e foi recusado no Single e no Premium), então confira a linha \"Cupom aplicado\" antes de pagar. Registro de domínio fica fora e a renovação sai pelo preço de tabela, sem desconto. Confira as condições na [página da Hostinger](/cupons/hostinger).",
+          "Digite **SONAR20** no campo \"Tem um cupom de desconto?\" do carrinho: 20% no primeiro período de uma compra nova elegível, inclusive para quem já tem conta. Nos ciclos de 12, 24 e 48 meses os 20% entram; no ciclo de 1 mês, depende do plano (no teste de 23/11/2026, o cupom entrou no Cloud Startup e foi recusado no Single e no Premium), então confira a linha \"Cupom aplicado\" antes de pagar. Registro de domínio fica fora e a renovação sai pelo preço de tabela, sem desconto. Nos aplicativos gerenciados, o código foi recusado no nosso teste no carrinho do APP 1 de 24 meses. Confira as condições na [página da Hostinger](/cupons/hostinger).",
           "Onde colar o código está em [como usar o cupom SONAR20](/reviews/cupom-hostinger-indicacao)."
         ]
       },
@@ -137342,6 +137346,7 @@ const reviewsChunk0: unknown[] = [
           "Precisa saber programar? Para subir o gerenciado, não: você escolhe os canais e cola o token. No VPS, é preciso saber o básico de servidor, como root, Docker e atualizações. Programar só entra se você quiser mexer no código do projeto.",
           "É seguro? Depende de como você usa. As duas políticas de segurança pedem o mesmo cuidado: uso por uma pessoa ou uma equipe que confia entre si, sem exposição direta à internet e com revisão do que você instala de terceiros.",
           "Qual escolher se já uso o Claude Code? O Claude Code é uma ferramenta para programar no terminal e não substitui nenhum dos dois. Os dois aceitam chave da Anthropic: o OpenClaw lista a Anthropic entre os provedores, e o README do Hermes Agent traz a chave da Anthropic entre os segredos. Se você quer um agente que aprende com o uso, o Hermes Agent combina melhor. Se quer muitos canais e app no celular, o OpenClaw.",
+          "O SONAR20 vale no gerenciado? Não no nosso teste: no carrinho do APP 1 de 24 meses, o código voltou como inválido. No VPS, os 20% entraram.",
           "O SONAR20 vale para quem já é cliente da Hostinger? Sim, numa compra nova elegível com a mesma conta; a renovação do serviço atual fica fora. São 20% no primeiro período, e o registro de domínio também fica fora. Confira o total no carrinho."
         ]
       }
@@ -137415,7 +137420,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "OpenClaw と Hermes Agent：画面、メモリ、AI 費用、マネージドと VPS。SONAR20 で対象の新規購入の初回期間が20%割引。",
     "publishedAt": "2026年10月21日",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -137427,7 +137432,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "クイックアンサー",
         "paragraphs": [
-          "メッセージのチャンネルが多く、スマートフォンとパソコンのネイティブアプリもほしいなら OpenClaw、使うほど学習していくエージェントがほしいなら Hermes Agent を選んでください。ソフトウェアはどちらも無料で、[Hostinger](/ja/coupons/hostinger) のマネージドプランはどちらにも使えます。新規購入ならコード SONAR20 で 20% 割引ですが、更新とドメインは対象外です。"
+          "メッセージのチャンネルが多く、スマートフォンとパソコンのネイティブアプリもほしいなら OpenClaw、使うほど学習していくエージェントがほしいなら Hermes Agent を選んでください。ソフトウェアはどちらも無料で、[Hostinger](/ja/coupons/hostinger) のマネージドプランはどちらにも使えます。私たちのテストでは、SONAR20 は VPS で20%割引になり、マネージドでは拒否されました。"
         ]
       },
       {
@@ -137512,7 +137517,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "**サーバーまたはマネージドプラン。** エージェントはご自身のパソコンで動かすことも、VPS を借りて自分で管理することも、インストールと保守を任せるマネージドを契約することもできます。リソースと運用の責任を比べるとき、RAM だけでは負荷が止まらずに動く保証にならない点に注意してください。",
-          "**Hostinger では。** OpenClaw と Hermes Agent は同じプラン「AI自動化アプリ」に入っています。プランの選択肢は下の表にあります。",
+          "**Hostinger では。** OpenClaw と Hermes Agent は同じマネージドアプリのプラン（APP 1 から APP 4）を使い、1プランにつき1アプリです。プランの選択肢は下の表にあります。",
           "**AI モデル。** アシスタントは外部モデルで回答を作ります。費用は選ぶモデルと会話の数しだいで、支払い方法は「インストール前に」にあります。Nous Portal については、プロジェクトのページに価格が載っていません。"
         ],
         "postParagraphs": [
@@ -137568,7 +137573,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Hostinger で動かす場所",
         "paragraphs": [
-          "マネージドはどちらにも使えます。表には各選択肢のサーバーを載せています。価格はブラックフライデーのキャンペーンで変わるので、カートで確認してください。"
+          "マネージドはどちらにも使えます。同じプランで、1プランにつき1アプリです。表には各選択肢のサーバーを載せています。マネージドでは、SONAR20 が私たちのテストのカートで拒否されました。価格はブラックフライデーのキャンペーンで変わるので、カートで確認してください。"
         ],
         "comparisonTable": {
           "headers": [
@@ -137577,7 +137582,7 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
-              "マネージド（AI自動化アプリ）",
+              "マネージド（APP 1）",
               "Hostinger がインストール、更新、維持する"
             ],
             [
@@ -137607,7 +137612,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "クーポン SONAR20",
         "paragraphs": [
-          "カートの「Have a coupon code?」欄に **SONAR20** を入力してください。対象の新規購入で初回期間が20%割引になり、既存アカウントも対象です。12・24・48か月の契約期間では20%が適用されます。1か月プランはプランによって適用されるかどうかが異なるため、お支払い前にカートの「Coupon applied」の行を確認してください。ドメイン登録は対象外で、更新は通常料金で割引はありません。条件は [Hostinger のクーポンページ](/ja/coupons/hostinger) を確認してください。",
+          "カートの「Have a coupon code?」欄に **SONAR20** を入力してください。対象の新規購入で初回期間が20%割引になり、既存アカウントも対象です。12・24・48か月の契約期間では20%が適用されます。1か月プランはプランによって適用されるかどうかが異なるため、お支払い前にカートの「Coupon applied」の行を確認してください。ドメイン登録は対象外で、更新は通常料金で割引はありません。マネージドアプリでは、私たちのテスト（ブラジルのカートの APP 1、24か月）でコードが拒否されました。条件は [Hostinger のクーポンページ](/ja/coupons/hostinger) を確認してください。",
           "コードを貼り付ける場所は、[SONAR20 クーポンの使い方](/ja/reviews/hostinger-referral-code-ja)にあります。"
         ]
       },
@@ -137620,6 +137625,7 @@ const reviewsChunk0: unknown[] = [
           "プログラミングの知識は必要ですか？マネージドを立ち上げるだけなら不要です。チャンネルを選んでトークンを貼り付けます。VPS では、root、Docker、更新といったサーバーの基本が必要です。プログラミングが必要になるのは、プロジェクトのコードを触りたいときだけです。",
           "安全ですか？使い方しだいです。二つのセキュリティポリシーは同じ注意を求めています。信頼できる一人、または互いに信頼し合うチームが使い、インターネットに直接さらさず、サードパーティのものをインストールする前に中身を確認することです。",
           "すでに Claude Code を使っていたら、どちらを選べばいいですか？Claude Code はターミナルで開発するためのツールで、どちらの代わりにもなりません。どちらも Anthropic のキーに対応しています。OpenClaw はプロバイダーの一つに Anthropic を挙げ、Hermes Agent の README は Anthropic のキーをシークレットの一つとして挙げています。使うほど学習するエージェントがほしいなら Hermes Agent が合います。チャンネルが多くスマートフォンのアプリもほしいなら OpenClaw です。",
+          "SONAR20 はマネージドで使えますか？ 私たちのテストでは使えませんでした。ブラジルのカートの APP 1（24か月）で、コードは無効と表示されました。VPS では20%が適用されました。",
           "既存ユーザーもSONAR20を使える？ はい、同じアカウントで対象の新規購入に使えます。現在のサービスの更新は対象外です。初回契約期間が20%割引で、ドメイン登録も対象外です。カートの総額を確認してください。"
         ]
       }
@@ -137693,7 +137699,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "OpenClaw와 Hermes Agent: 인터페이스, 메모리, AI 비용, 관리형과 VPS 비교. SONAR20은 적용 대상 신규 구매의 첫 기간에 20% 할인됩니다.",
     "publishedAt": "2026년 10월 21일",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/hostinger/openclaw-ou-hermes-agent-capa-ko-v2.webp",
@@ -137704,7 +137710,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "빠른 답변",
         "paragraphs": [
-          "메시지 채널이 많고 휴대폰과 컴퓨터용 네이티브 앱도 원한다면 OpenClaw, 쓸수록 배우는 에이전트를 원한다면 Hermes Agent를 고르세요. 소프트웨어는 둘 다 무료이고, [호스팅어](/ko/coupons/hostinger)의 관리형 플랜은 둘 모두에 쓸 수 있습니다. 신규 구매라면 코드 SONAR20으로 20% 할인되며, 갱신과 도메인은 제외입니다."
+          "메시지 채널이 많고 휴대폰과 컴퓨터용 네이티브 앱도 원한다면 OpenClaw, 쓸수록 배우는 에이전트를 원한다면 Hermes Agent를 고르세요. 소프트웨어는 둘 다 무료이고, [호스팅어](/ko/coupons/hostinger)의 관리형 플랜은 둘 모두에 쓸 수 있습니다. 우리 테스트에서 SONAR20은 VPS에서 20% 할인이 적용됐고 관리형에서는 거부됐습니다."
         ]
       },
       {
@@ -137789,7 +137795,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "**서버 또는 관리형 플랜.** 에이전트를 자신의 컴퓨터에서 실행하거나, VPS를 빌려 직접 관리하거나, 설치와 유지를 맡기는 관리형을 계약할 수 있습니다. 자원과 운영 책임을 비교하세요: RAM만으로는 작업이 멈추지 않고 돌아간다고 보장할 수 없습니다.",
-          "**호스팅어에서는.** OpenClaw와 Hermes Agent는 같은 플랜인 'AI 자동화 앱'에 들어 있습니다. 플랜 옵션은 아래 표에 있습니다.",
+          "**호스팅어에서는.** OpenClaw와 Hermes Agent는 같은 관리형 앱 플랜(APP 1~APP 4)을 쓰며, 플랜 하나에 앱 하나입니다. 플랜 옵션은 아래 표에 있습니다.",
           "**AI 모델.** 어시스턴트는 외부 모델로 답변을 만듭니다. 비용은 고르는 모델과 대화 수에 따라 달라지며, 결제 방법은 '설치 전에'에 있습니다. Nous Portal은 프로젝트 페이지에 가격이 나와 있지 않습니다."
         ],
         "postParagraphs": [
@@ -137845,7 +137851,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "호스팅어에서 어디서 돌릴까",
         "paragraphs": [
-          "관리형은 둘 모두에 쓸 수 있습니다. 표에는 선택지별 서버를 실었습니다. 가격은 블랙프라이데이 캠페인에 따라 바뀌므로 장바구니에서 확인하세요."
+          "관리형은 둘 모두에 쓸 수 있습니다. 같은 플랜이며 플랜 하나에 앱 하나입니다. 표에는 선택지별 서버를 실었습니다. 가격은 블랙프라이데이 캠페인에 따라 바뀌므로 장바구니에서 확인하세요."
         ],
         "comparisonTable": {
           "headers": [
@@ -137854,7 +137860,7 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
-              "관리형(AI 자동화 앱)",
+              "관리형(APP 1)",
               "호스팅어가 설치, 업데이트, 유지"
             ],
             [
@@ -137884,7 +137890,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "쿠폰 SONAR20",
         "paragraphs": [
-          "장바구니의 \"Have a coupon code?\" 입력란에 **SONAR20**을 입력하세요. 적용 대상 신규 구매의 첫 기간 20% 할인이며, 기존 계정도 가능합니다. 12·24·48개월 주기에는 20%가 적용됩니다. 1개월 플랜은 플랜에 따라 적용 여부가 다르니, 결제 전에 장바구니의 \"Coupon applied\" 줄을 확인하세요. 도메인 등록은 제외되며 갱신은 정가로 청구되어 할인이 없습니다. 조건은 [호스팅어 쿠폰 페이지](/ko/coupons/hostinger)에서 확인하세요.",
+          "장바구니의 \"Have a coupon code?\" 입력란에 **SONAR20**을 입력하세요. 적용 대상 신규 구매의 첫 기간 20% 할인이며, 기존 계정도 가능합니다. 12·24·48개월 주기에는 20%가 적용됩니다. 1개월 플랜은 플랜에 따라 적용 여부가 다르니, 결제 전에 장바구니의 \"Coupon applied\" 줄을 확인하세요. 도메인 등록은 제외되며 갱신은 정가로 청구되어 할인이 없습니다. 관리형 앱에서는 우리 테스트(브라질 장바구니, APP 1, 24개월)에서 코드가 거부됐습니다. 조건은 [호스팅어 쿠폰 페이지](/ko/coupons/hostinger)에서 확인하세요.",
           "코드를 붙여 넣는 위치는 [SONAR20 쿠폰 사용법](/ko/reviews/hostinger-referral-code-ko)에 있습니다."
         ]
       },
@@ -137897,6 +137903,7 @@ const reviewsChunk0: unknown[] = [
           "프로그래밍을 알아야 하나요? 관리형을 띄우는 데는 필요 없습니다. 채널을 고르고 토큰을 붙여 넣으면 됩니다. VPS에서는 root, Docker, 업데이트 같은 서버 기초가 필요합니다. 프로그래밍은 프로젝트 코드를 직접 손보려는 경우에만 필요합니다.",
           "안전한가요? 쓰는 방법에 달려 있습니다. 두 보안 정책이 요구하는 주의는 같습니다. 믿을 수 있는 한 사람이나 서로 신뢰하는 팀이 쓰고, 인터넷에 직접 노출하지 않고, 서드파티를 설치하기 전에 내용을 검토하는 것입니다.",
           "이미 Claude Code를 쓰는데 무엇을 고를까요? Claude Code는 터미널에서 프로그래밍하는 도구이며 둘 중 어느 것도 대신하지 못합니다. 둘 다 Anthropic 키를 받습니다. OpenClaw는 제공업체 중 하나로 Anthropic을 들고, Hermes Agent의 README는 Anthropic 키를 시크릿의 하나로 듭니다. 쓸수록 배우는 에이전트를 원한다면 Hermes Agent가 더 맞습니다. 채널이 많고 휴대폰 앱도 원한다면 OpenClaw입니다.",
+          "SONAR20이 관리형에서도 되나요? 우리 테스트에서는 안 됐습니다. 브라질 장바구니의 APP 1, 24개월에서 코드가 유효하지 않다고 나왔습니다. VPS에서는 20%가 적용됐습니다.",
           "기존 호스팅어 고객도 SONAR20을 쓸 수 있나요? 네, 같은 계정의 대상 신규 구매에는 적용됩니다. 현재 서비스의 갱신은 제외됩니다. 첫 계약 기간 20% 할인이며 도메인 등록도 제외됩니다. 장바구니 총액을 확인하세요."
         ]
       }
@@ -137971,7 +137978,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "OpenClaw 与 Hermes Agent：界面、记忆、AI 费用、托管或 VPS。SONAR20 为符合条件的新购提供首期 20% 折扣。",
     "publishedAt": "2026年10月21日",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -137983,7 +137990,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "想要很多消息渠道，还要手机和电脑的原生应用，就选 OpenClaw；想要越用越会学习的智能体，就选 Hermes Agent。两者的软件都是免费的，[Hostinger](/zh-hans/coupons/hostinger) 的托管方案对两者都适用。新购时使用代码 SONAR20 可享 20% 折扣，续费和域名除外。"
+          "想要很多消息渠道，还要手机和电脑的原生应用，就选 OpenClaw；想要越用越会学习的智能体，就选 Hermes Agent。两者的软件都是免费的，[Hostinger](/zh-hans/coupons/hostinger) 的托管方案对两者都适用。在我们的测试中，SONAR20 在 VPS 享 20% 折扣，在托管版被拒绝。"
         ]
       },
       {
@@ -138068,7 +138075,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "**服务器或托管方案。** 你可以在自己的电脑上运行助手，租用 VPS 自己管理，或者选择托管的安装与维护。比较资源和运维责任：光靠内存（RAM）不能保证负载运行时不卡住。",
-          "**在 Hostinger 上。** OpenClaw 和 Hermes Agent 在同一个方案里，名为“AI 自动化应用”。方案选项见下方表格。",
+          "**在 Hostinger 上。** OpenClaw 和 Hermes Agent 使用相同的托管应用套餐（APP 1 到 APP 4），每个套餐一个应用。方案选项见下方表格。",
           "**AI 模型。** 助手使用外部模型回答。费用取决于你选的模型和对话数量，付款方式见“安装之前”。Nous Portal 的价格，项目页面上没有标出。"
         ],
         "postParagraphs": [
@@ -138124,7 +138131,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "在 Hostinger 上的运行方式",
         "paragraphs": [
-          "托管方案对两者都适用。表中列出每种选择的服务器；价格会随黑色星期五活动变动，请在购物车里确认。"
+          "托管方案对两者都适用，是同一套餐，每个套餐一个应用。表中列出每种选择的服务器；价格会随黑色星期五活动变动，请在购物车里确认。"
         ],
         "comparisonTable": {
           "headers": [
@@ -138133,7 +138140,7 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
-              "托管（AI 自动化应用）",
+              "托管（APP 1）",
               "由 Hostinger 安装、更新并维护"
             ],
             [
@@ -138163,7 +138170,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "优惠码 SONAR20",
         "paragraphs": [
-          "在购物车的“Have a coupon code?”栏输入 **SONAR20**：符合条件的新购首期享 20% 折扣，已有账户也适用。12、24、48 个月的方案可享 20%；1 个月的方案是否适用取决于方案本身，付款前请确认购物车里的“Coupon applied”那一行。域名注册不适用，续费按标价收费，没有折扣。条件请看 [Hostinger 优惠码页面](/zh-hans/coupons/hostinger)。",
+          "在购物车的“Have a coupon code?”栏输入 **SONAR20**：符合条件的新购首期享 20% 折扣，已有账户也适用。12、24、48 个月的方案可享 20%；1 个月的方案是否适用取决于方案本身，付款前请确认购物车里的“Coupon applied”那一行。域名注册不适用，续费按标价收费，没有折扣。在托管应用，我们的测试（巴西购物车、APP 1、24 个月）中，代码被拒绝。条件请看 [Hostinger 优惠码页面](/zh-hans/coupons/hostinger)。",
           "代码填在哪里，见[如何使用 SONAR20 优惠码](/zh-hans/reviews/hostinger-referral-code-zh-hans)。"
         ]
       },
@@ -138176,6 +138183,7 @@ const reviewsChunk0: unknown[] = [
           "需要会编程吗？启动托管版不需要：选好渠道，粘贴令牌就行。用 VPS 则需要懂服务器基础，比如 root、Docker 和更新。只有想改项目代码时才需要编程。",
           "安全吗？取决于你怎么用。两个安全政策要求的注意事项是一样的：由一位受信任的人或互相信任的团队使用，不直接暴露在互联网上，并审查你安装的第三方内容。",
           "如果我已经在用 Claude Code，该选哪个？Claude Code 是在终端里编程的工具，不能替代这两者中的任何一个。两者都支持 Anthropic 的密钥：OpenClaw 把 Anthropic 列为服务商之一，Hermes Agent 的 README 把 Anthropic 密钥列在密钥项里。想要越用越会学习的智能体，Hermes Agent 更合适；想要很多渠道和手机应用，选 OpenClaw。",
+          "SONAR20 在托管版能用吗？在我们的测试中不行：巴西购物车里 APP 1、24 个月，代码显示无效。在 VPS 则享有 20% 折扣。",
           "已有客户也能用 SONAR20 吗？同一账户符合条件的新购可以适用，但当前服务的续费不适用。首个合同期间享 20% 折扣，域名注册也除外。请确认购物车总额。"
         ]
       }
@@ -138249,7 +138257,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "OpenClaw 與 Hermes Agent：介面、記憶、AI 費用、託管或 VPS。SONAR20 為符合資格的新購買提供首期 20% 折扣。",
     "publishedAt": "2026年10月21日",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -138261,7 +138269,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "想要很多訊息管道，還要手機和電腦的原生應用程式，就選 OpenClaw；想要越用越會學習的代理，就選 Hermes Agent。兩者的軟體都是免費的，[Hostinger](/zh-hant/coupons/hostinger) 的託管方案兩者都能用。新購時使用代碼 SONAR20 可享 20% 折扣，續約和網域除外。"
+          "想要很多訊息管道，還要手機和電腦的原生應用程式，就選 OpenClaw；想要越用越會學習的代理，就選 Hermes Agent。兩者的軟體都是免費的，[Hostinger](/zh-hant/coupons/hostinger) 的託管方案兩者都能用。在我們的測試中，SONAR20 在 VPS 享 20% 折扣，在託管版被拒絕。"
         ]
       },
       {
@@ -138346,7 +138354,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "**伺服器或託管方案。** 你可以在自己的電腦上執行助理，租用 VPS 自行管理，或是選擇託管的安裝與維護。比較資源與營運責任：光靠記憶體（RAM）不能保證負載執行時不卡住。",
-          "**在 Hostinger 上。** OpenClaw 與 Hermes Agent 在同一個方案裡，名為「AI 自動化應用程式」。方案選項見下方表格。",
+          "**在 Hostinger 上。** OpenClaw 與 Hermes Agent 使用相同的託管應用方案（APP 1 到 APP 4），每個方案一個應用。方案選項見下方表格。",
           "**AI 模型。** 助理使用外部模型回答。費用取決於你選的模型與對話數量，付款方式見「安裝之前」。Nous Portal 的價格，專案頁面上沒有標示。"
         ],
         "postParagraphs": [
@@ -138402,7 +138410,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "在 Hostinger 上的運行方式",
         "paragraphs": [
-          "託管方案對兩者都適用。表中列出每種選擇的伺服器；價格會隨黑色星期五活動變動，請在購物車裡確認。"
+          "託管方案對兩者都適用，是同一方案，每個方案一個應用。表中列出每種選擇的伺服器；價格會隨黑色星期五活動變動，請在購物車裡確認。"
         ],
         "comparisonTable": {
           "headers": [
@@ -138411,7 +138419,7 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
-              "託管（AI 自動化應用程式）",
+              "託管（APP 1）",
               "由 Hostinger 安裝、更新並維護"
             ],
             [
@@ -138441,7 +138449,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "優惠碼 SONAR20",
         "paragraphs": [
-          "在購物車的「Have a coupon code?」欄位輸入 **SONAR20**：符合資格的新購買首期享 20% 折扣，既有帳號也適用。12、24、48 個月的方案可享 20%；1 個月的方案是否適用取決於方案本身，付款前請確認購物車裡的「Coupon applied」那一行。網域註冊不適用，續訂按定價計算，沒有折扣。條件請看 [Hostinger 優惠碼頁面](/zh-hant/coupons/hostinger)。",
+          "在購物車的「Have a coupon code?」欄位輸入 **SONAR20**：符合資格的新購買首期享 20% 折扣，既有帳號也適用。12、24、48 個月的方案可享 20%；1 個月的方案是否適用取決於方案本身，付款前請確認購物車裡的「Coupon applied」那一行。網域註冊不適用，續訂按定價計算，沒有折扣。在託管應用，我們的測試（巴西購物車、APP 1、24 個月）中，代碼被拒絕。條件請看 [Hostinger 優惠碼頁面](/zh-hant/coupons/hostinger)。",
           "代碼填在哪裡，見[如何使用 SONAR20 優惠碼](/zh-hant/reviews/hostinger-referral-code-zh-hant)。"
         ]
       },
@@ -138454,6 +138462,7 @@ const reviewsChunk0: unknown[] = [
           "需要會寫程式嗎？啟動託管版不需要：選好管道，貼上權杖就行。用 VPS 則需要懂伺服器基礎，例如 root、Docker 和更新。只有想修改專案程式碼時才需要寫程式。",
           "安全嗎？取決於你怎麼用。兩個安全政策要求的注意事項是一樣的：由一位受信任的人或互相信任的團隊使用，不直接暴露在網際網路上，並審查你安裝的第三方內容。",
           "如果我已經在用 Claude Code，該選哪個？Claude Code 是在終端機裡寫程式的工具，無法取代這兩者中的任何一個。兩者都支援 Anthropic 的金鑰：OpenClaw 把 Anthropic 列為供應商之一，Hermes Agent 的 README 把 Anthropic 金鑰列在密鑰項目裡。想要越用越會學習的代理，Hermes Agent 比較合適；想要很多管道和手機應用程式，選 OpenClaw。",
+          "SONAR20 在託管版能用嗎？在我們的測試中不行：巴西購物車裡 APP 1、24 個月，代碼顯示無效。在 VPS 則享有 20% 折扣。",
           "既有客戶也能用 SONAR20 嗎？同一帳號符合資格的新購買可以適用，但目前服務的續約不適用。首個合約期間享 20% 折扣，網域註冊也除外。請確認購物車總額。"
         ]
       }
@@ -138527,7 +138536,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "OpenClaw vs Hermes Agent: interfaces, memory, AI costs and managed or VPS hosting. SONAR20 gives 20% off the first period of an eligible new purchase.",
     "publishedAt": "October 21, 2026",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -138539,7 +138548,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Quick answer",
         "paragraphs": [
-          "Choose OpenClaw if you want many messaging channels and native apps for phone and computer, and Hermes Agent if you want an agent that learns from use. The software is free for both, and [Hostinger](/en/coupons/hostinger)'s managed plan serves either. With the code SONAR20, a new purchase gets 20% off, but renewals and domains do not."
+          "Choose OpenClaw if you want many messaging channels and native apps for phone and computer, and Hermes Agent if you want an agent that learns from use. The software is free for both, and [Hostinger](/en/coupons/hostinger)'s managed plan serves either. In our test in the Brazilian cart, SONAR20 gave 20% on the VPS and was rejected on managed."
         ]
       },
       {
@@ -138624,7 +138633,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "**Server or managed plan.** You can run the agent on your own computer, rent a VPS and manage it yourself, or hire managed installation and maintenance. Compare resources and operating responsibility: RAM alone does not guarantee that a workload runs without stalling.",
-          "**On Hostinger.** OpenClaw and Hermes Agent appear in the same AI automation apps plan. Plan options are in the table below.",
+          "**On Hostinger.** OpenClaw and Hermes Agent use the same managed apps plans (APP 1 to APP 4), one app per plan. Plan options are in the table below.",
           "**AI model.** The assistant uses an external model to reply. The cost depends on the model you choose and on how many conversations you have, and the ways to pay are under Before you install. On Nous Portal, the price is not stated on the project page."
         ],
         "postParagraphs": [
@@ -138680,7 +138689,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Where to run it on Hostinger",
         "paragraphs": [
-          "The managed plan works for both. The table shows the server in each option; prices change with the Black Friday campaign, so check the cart."
+          "The managed plans work for both, one app per plan. The table shows the server in each option; on managed, SONAR20 was rejected in our test in the cart, and prices change with the Black Friday campaign, so check the cart."
         ],
         "comparisonTable": {
           "headers": [
@@ -138689,7 +138698,7 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
-              "Managed (AI automation apps)",
+              "Managed (APP 1 to APP 4)",
               "Hostinger installs, updates and maintains"
             ],
             [
@@ -138719,7 +138728,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "SONAR20 coupon",
         "paragraphs": [
-          "Enter **SONAR20** in the \"Have a coupon code?\" field in the cart: 20% off the first period of an eligible new purchase, including with an existing account. On 12-, 24- and 48-month terms the 20% applies; on 1-month plans acceptance depends on the plan, so check the \"Coupon applied\" line in the cart before paying. Domain registration is excluded and renewal is charged at the list price, with no discount. See the [Hostinger coupon page](/en/coupons/hostinger) for conditions.",
+          "Enter **SONAR20** in the \"Have a coupon code?\" field in the cart: 20% off the first period of an eligible new purchase, including with an existing account. On 12-, 24- and 48-month terms the 20% applies; on 1-month plans acceptance depends on the plan, so check the \"Coupon applied\" line in the cart before paying. Domain registration is excluded and renewal is charged at the list price, with no discount. On managed, the code was rejected in our test in the Brazilian cart for APP 1 on a 24-month term. See the [Hostinger coupon page](/en/coupons/hostinger) for conditions.",
           "Where to paste the code is in [how to use the SONAR20 coupon](/en/reviews/hostinger-coupon-code-referral)."
         ]
       },
@@ -138732,6 +138741,7 @@ const reviewsChunk0: unknown[] = [
           "Do you need to know how to code? To set up the managed plan, no: you choose the channels and paste the token. On a VPS, you need the basics of servers, such as root, Docker and updates. Coding only comes in if you want to change the project's code.",
           "Is it safe? It depends on how you use it. Both security policies ask for the same care: use by one trusted person or a team that trusts each other, no direct exposure to the internet, and a review of whatever you install from third parties.",
           "Which one should I choose if I already use Claude Code? Claude Code is a tool for coding in the terminal and does not replace either of them. Both accept an Anthropic key: OpenClaw lists Anthropic among its providers, and the Hermes Agent README lists the Anthropic key among its secrets. If you want an agent that learns from use, Hermes Agent fits better. If you want many channels and a phone app, OpenClaw.",
+          "Does SONAR20 work on managed? Not in our test: in the Brazilian cart for APP 1 on a 24-month term, the code came back as invalid. On the VPS, the 20% applied.",
           "Can existing Hostinger customers use SONAR20? Yes, on an eligible new purchase with the same account; renewal of the current service is excluded. It gives 20% off the first term, and domain registration is also excluded. Check the cart total."
         ]
       }
@@ -138805,7 +138815,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Paperclip AI: was es ist, wer es pflegt, was sich überprüfen lässt und wie Sie es bei Hostinger betreiben, verwaltet oder als VPS.",
     "publishedAt": "21. Oktober 2026",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/hostinger/paperclip-ai-hostinger-capa-de-v2.webp",
@@ -138816,7 +138826,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Kurze Antwort",
         "paragraphs": [
-          "Paperclip organisiert Teams aus KI-Agenten mit Rollen, Zielen, Budgets und Freigaben, verbunden mit den Modellen über Ihre eigenen Konten. Bei [Hostinger](/de/coupons/hostinger) entscheidet vor allem die Serververwaltung: Hostinger im verwalteten Tarif oder Sie selbst beim VPS. Der Code SONAR20 gibt 20 % auf Neukäufe, nicht auf Verlängerungen oder Domains."
+          "Paperclip organisiert Teams aus KI-Agenten mit Rollen, Zielen, Budgets und Freigaben, verbunden mit den Modellen über Ihre eigenen Konten. Bei [Hostinger](/de/coupons/hostinger) entscheidet vor allem die Serververwaltung: Hostinger im verwalteten Tarif oder Sie selbst beim VPS. In unserem Test im brasilianischen Warenkorb gab SONAR20 20 % auf den VPS und wurde bei der verwalteten Option abgelehnt."
         ]
       },
       {
@@ -138893,7 +138903,7 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "Backups",
-              "Hostinger, laut der Seite des verwalteten Angebots",
+              "Erscheinen in der Hilfe der verwalteten Apps als „demnächst“",
               "Wöchentlich, laut der VPS-Seite"
             ],
             [
@@ -138914,7 +138924,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "**Das verwaltete Angebot passt zu Ihnen, wenn** Sie Paperclip laufen haben wollen, ohne etwas zu installieren, nicht wissen, was Root oder Docker ist, und es vorziehen, dass Hostinger sich um Datenbank, Updates und Backups kümmert.",
+          "**Das verwaltete Angebot passt zu Ihnen, wenn** Sie Paperclip laufen haben wollen, ohne etwas zu installieren, nicht wissen, was Root oder Docker ist, und es vorziehen, dass Hostinger sich um Datenbank und Updates kümmert (das Backup der verwalteten Option erscheint in der Hilfe als „demnächst“).",
           "**Der VPS passt zu Ihnen, wenn** Sie andere Programme auf demselben Server betreiben wollen, etwa eine Website oder n8n (ein Automatisierungswerkzeug), sich mit Servern auskennen oder es lernen wollen und Datenbank und Konfiguration unter Ihrer Kontrolle haben möchten.",
           "Zur Erstattung: Die 180-Tage-Regel für VPS ist dieselbe wie im [Artikel über das Vertrauen in Hostinger](/de/reviews/ist-hostinger-serioes), der die Richtlinie des Unternehmens liest. Für frühere VPS-Erstattungen gilt ein Intervall von 180 Tagen; prüfen Sie Bedingungen und Ausschlüsse in der [Erstattungsrichtlinie](https://www.hostinger.com/legal/refund-policy) vor dem Kauf."
         ],
@@ -138930,14 +138940,14 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Gutscheincode SONAR20",
         "paragraphs": [
-          "Geben Sie **SONAR20** im Feld \"Have a coupon code?\" im Warenkorb ein: 20 % im ersten Zeitraum eines berechtigten Neukaufs, auch mit bestehendem Konto. Bei Laufzeiten von 12, 24 und 48 Monaten greifen die 20 %; bei Tarifen mit 1 Monat hängt die Annahme vom Tarif ab, prüfen Sie daher vor der Zahlung die Zeile \"Coupon applied\" im Warenkorb. Domainregistrierung ist ausgeschlossen, und die Verlängerung wird zum Listenpreis ohne Rabatt berechnet. Bedingungen stehen auf der [Hostinger-Seite](/de/coupons/hostinger). Wo Sie den Code einfügen, steht unter [so verwenden Sie den Code SONAR20](/de/reviews/hostinger-gutschein-empfehlungscode)."
+          "Geben Sie **SONAR20** im Feld \"Have a coupon code?\" im Warenkorb ein: 20 % im ersten Zeitraum eines berechtigten Neukaufs, auch mit bestehendem Konto. Bei Laufzeiten von 12, 24 und 48 Monaten greifen die 20 %; bei Tarifen mit 1 Monat hängt die Annahme vom Tarif ab, prüfen Sie daher vor der Zahlung die Zeile \"Coupon applied\" im Warenkorb. Domainregistrierung ist ausgeschlossen, und die Verlängerung wird zum Listenpreis ohne Rabatt berechnet. Bei der verwalteten Option wurde der Code in unserem Test im brasilianischen Warenkorb für APP 1 mit 24 Monaten abgelehnt. Bedingungen stehen auf der [Hostinger-Seite](/de/coupons/hostinger). Wo Sie den Code einfügen, steht unter [so verwenden Sie den Code SONAR20](/de/reviews/hostinger-gutschein-empfehlungscode)."
         ]
       },
       {
         "heading": "Drei Möglichkeiten zum Start: Wählen Sie eine aus",
         "bullets": [
           "**Auf Ihrem Computer betreiben.** Die offizielle README verlangt Node.js 24.11 oder neuer. Prüfen Sie die Version mit dem Befehl node -v im Terminal und führen Sie dann npx paperclipai@latest onboard --yes aus. Die Oberfläche öffnet sich unter http://localhost:3100, und die Postgres-Datenbank wird von selbst angelegt. Es entstehen keine Serverkosten, aber Paperclip läuft nur, solange der Computer eingeschaltet ist. Wenn Sie Claude oder Codex abonniert haben, erlaubt die README auch die Anmeldung über das Abonnement, ohne API-Schlüssel, mit installiertem Python 3 und dem Programm des Anbieters.",
-          "**Das verwaltete Angebot buchen.** Bestellen Sie den Plan „KI-Automatisierungs-Apps“ mit 24 Monaten und dem Code SONAR20 im Warenkorb. Nach der Bestellung bereitet Hostinger die Instanz und die Datenbank vor. Sie melden sich im Panel an, verbinden Ihre Agenten und tragen einen KI-Schlüssel ein (oder nutzen das ChatGPT-Abonnement).",
+          "**Das verwaltete Angebot buchen.** Bestellen Sie einen verwalteten App-Tarif (APP 1 ist der kleinste) mit 24 Monaten; SONAR20 wurde dafür in unserem Test abgelehnt. Nach der Bestellung bereitet Hostinger die Instanz und die Datenbank vor. Sie melden sich im Panel an, verbinden Ihre Agenten und tragen einen KI-Schlüssel ein (oder nutzen das ChatGPT-Abonnement).",
           "**Oder einen VPS mit Docker buchen.** Wählen Sie einen KVM-Tarif (der KVM 1 ist der günstigste) und in der Liste der Anwendungen Paperclip, das Hostinger mit einem Klick installiert. Im Docker Manager des Panels öffnen Sie Paperclip, tragen die Schlüssel ein und aktualisieren die Version per Button. Die Sicherheit des Servers, die Passwörter und die Systemupdates bleiben bei Ihnen."
         ]
       },
@@ -138955,6 +138965,7 @@ const reviewsChunk0: unknown[] = [
           "Ist Paperclip vertrauenswürdig? Überprüfen lässt sich, dass der Code öffentlich ist, dass das Repository das Paperclip-Team (Paperclip Labs, Inc. im Copyright-Hinweis) als Verantwortlichen nennt und dass Sicherheitslücken über einen offiziellen Kanal auf GitHub gemeldet werden.",
           "Braucht man einen API-Schlüssel? In den meisten Fällen ja. Beim verwalteten Angebot akzeptiert Hostinger einen API-Schlüssel von OpenAI, Anthropic, Gemini oder Cursor oder ein aktives ChatGPT-Abonnement. Beim VPS verlangt die Seite, dass man eigene Schlüssel mitbringt. Auf dem Computer akzeptiert die README auch das Abonnement von Claude oder Codex, ohne API-Schlüssel.",
           "Läuft es mit Ollama? Das hängt vom Agenten ab, den Sie verbinden. Die README von Paperclip nennt Ollama nicht, ein Programm, um ein KI-Modell auf dem eigenen Computer auszuführen. OpenClaw dokumentiert zum Beispiel lokale Modelle; bei Paperclip liegt das Modell beim Agenten, den Sie verbinden.",
+          "Gilt SONAR20 bei der verwalteten Option? In unserem Test nicht: Im brasilianischen Warenkorb für APP 1 mit 24 Monaten kam der Code als ungültig zurück. Beim VPS wurden die 20 % angewendet.",
           "Gilt SONAR20 auch für Personen, die schon Hostinger-Kunden sind? Ja, bei einem Neukauf: Wer bereits ein Konto hat und einen neuen Tarif oder ein neues Produkt abschließt, erhält ebenfalls die 20 %. Die Verlängerung eines Tarifs, den Sie schon haben, wird zum Listenpreis berechnet, ohne Rabatt."
         ]
       }
@@ -138962,7 +138973,7 @@ const reviewsChunk0: unknown[] = [
     "pros": [],
     "cons": [],
     "cta": {
-      "text": "Verwenden Sie den Code SONAR20 im Gutscheinfeld des Warenkorbs oder öffnen Sie den Link: 20 % im ersten Zeitraum. Die 20 % gelten für jeden Neukauf; die Verlängerung wird zum Listenpreis berechnet, ohne Rabatt.",
+      "text": "Verwenden Sie den Code SONAR20 im Gutscheinfeld des Warenkorbs oder öffnen Sie den Link: 20 % im ersten Zeitraum eines berechtigten Neukaufs, wie beim VPS. Bei der verwalteten Option wurde der Code in unserem Test abgelehnt; die Verlängerung wird zum Listenpreis berechnet, ohne Rabatt.",
       "label": "Die Tarife mit SONAR20 ansehen",
       "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
       "sponsored": true
@@ -138984,7 +138995,7 @@ const reviewsChunk0: unknown[] = [
     "hideFromPortugueseListings": true,
     "decision": {
       "takeIf": [
-        "Sie Paperclip laufen haben wollen, ohne etwas zu installieren, und es vorziehen, dass Hostinger sich um Datenbank, Updates und Backups kümmert: dann passt das verwaltete Angebot.",
+        "Sie Paperclip laufen haben wollen, ohne etwas zu installieren, und es vorziehen, dass Hostinger sich um Datenbank und Updates kümmert, im Wissen, dass das Backup der verwalteten Option noch als „demnächst“ erscheint: dann passt das verwaltete Angebot.",
         "Sie nicht wissen, was Root oder Docker ist: das verwaltete Angebot nimmt Ihnen das ab."
       ],
       "skipIf": [
@@ -139029,7 +139040,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Paperclip AI: cos’è, chi lo mantiene, cosa si può verificare e come farlo girare su Hostinger, gestito o VPS.",
     "publishedAt": "21 ottobre 2026",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/hostinger/paperclip-ai-hostinger-capa-it-v2.webp",
@@ -139040,7 +139051,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Risposta rapida",
         "paragraphs": [
-          "Paperclip organizza squadre di agenti IA con ruoli, obiettivi, budget e approvazioni, collegate ai modelli con i tuoi account. Su [Hostinger](/it/coupons/hostinger) la scelta principale riguarda chi gestisce il server: Hostinger nel piano gestito o tu sul VPS. Il codice SONAR20 dà il 20% sull'acquisto nuovo, non su rinnovi né domini."
+          "Paperclip organizza squadre di agenti IA con ruoli, obiettivi, budget e approvazioni, collegate ai modelli con i tuoi account. Su [Hostinger](/it/coupons/hostinger) la scelta principale riguarda chi gestisce il server: Hostinger nel piano gestito o tu sul VPS. Nel nostro test nel carrello brasiliano, SONAR20 ha dato il 20% sul VPS ed è stato rifiutato sul gestito."
         ]
       },
       {
@@ -139117,7 +139128,7 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "Backup",
-              "Hostinger, secondo la pagina del gestito",
+              "Compaiono come «in arrivo» nel centro assistenza delle app gestite",
               "Settimanali, secondo la pagina del VPS"
             ],
             [
@@ -139138,7 +139149,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "**Il gestito fa per te se** vuoi Paperclip funzionante senza installare nulla, non sai cosa sono root e Docker, e preferisci che Hostinger si occupi del database, degli aggiornamenti e dei backup.",
+          "**Il gestito fa per te se** vuoi Paperclip funzionante senza installare nulla, non sai cosa sono root e Docker, e preferisci che Hostinger si occupi del database e degli aggiornamenti (il backup del gestito compare come «in arrivo» nel centro assistenza).",
           "**Il VPS fa per te se** vuoi far girare altri programmi sullo stesso server, come un sito o un n8n (strumento di automazione), sai mettere le mani su un server o vuoi imparare, e vuoi avere database e configurazione sotto il tuo controllo.",
           "Per il rimborso, la regola dei 180 giorni per il VPS è la stessa dell’[articolo sull’affidabilità di Hostinger](/it/reviews/hostinger-e-affidabile), che legge la politica dell’azienda. Per i rimborsi VPS precedenti vale un intervallo di 180 giorni; controlla condizioni ed esclusioni nella [politica di rimborso](https://www.hostinger.com/legal/refund-policy) prima di acquistare."
         ],
@@ -139154,14 +139165,14 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Codice SONAR20",
         "paragraphs": [
-          "Inserisci **SONAR20** nel campo \"Have a coupon code?\" del carrello: 20% sul primo periodo di un nuovo acquisto idoneo, anche con account esistente. Sui cicli da 12, 24 e 48 mesi il 20% si applica; sui piani da 1 mese l'accettazione dipende dal piano, quindi controlla la riga \"Coupon applied\" nel carrello prima di pagare. La registrazione di domini è esclusa e il rinnovo si paga al prezzo di listino, senza sconto. Consulta le condizioni nella [pagina Hostinger](/it/coupons/hostinger). Dove incollare il codice è spiegato in [come usare il codice SONAR20](/it/reviews/coupon-hostinger-codice-invito)."
+          "Inserisci **SONAR20** nel campo \"Have a coupon code?\" del carrello: 20% sul primo periodo di un nuovo acquisto idoneo, anche con account esistente. Sui cicli da 12, 24 e 48 mesi il 20% si applica; sui piani da 1 mese l'accettazione dipende dal piano, quindi controlla la riga \"Coupon applied\" nel carrello prima di pagare. La registrazione di domini è esclusa e il rinnovo si paga al prezzo di listino, senza sconto. Sul gestito, il codice è stato rifiutato nel nostro test nel carrello brasiliano dell'APP 1 da 24 mesi. Consulta le condizioni nella [pagina Hostinger](/it/coupons/hostinger). Dove incollare il codice è spiegato in [come usare il codice SONAR20](/it/reviews/coupon-hostinger-codice-invito)."
         ]
       },
       {
         "heading": "Tre modi per iniziare: scegline uno",
         "bullets": [
           "**Farlo girare sul tuo computer.** Il README ufficiale richiede Node.js 24.11 o più recente. Controlla la versione con il comando node -v nel terminale e poi esegui npx paperclipai@latest onboard --yes. L’interfaccia si apre su http://localhost:3100, e il database Postgres viene creato da solo. Non ci sono costi di server, ma Paperclip gira solo finché il computer è acceso. Se hai un abbonamento a Claude o a Codex, il README accetta anche l’accesso tramite abbonamento, senza chiave API, con Python 3 e il programma del fornitore installati.",
-          "**Attivare il gestito.** Sottoscrivi il piano “App di automazione IA” con 24 mesi, con il codice SONAR20 nel carrello. Dopo l’acquisto, Hostinger prepara l’istanza e il database. Entra nel pannello, collega i tuoi agenti e inserisci una chiave IA (o usa l’abbonamento ChatGPT).",
+          "**Attivare il gestito.** Sottoscrivi un piano di app gestite (l’APP 1 è il più piccolo) con 24 mesi; SONAR20 è stato rifiutato nel nostro test. Dopo l’acquisto, Hostinger prepara l’istanza e il database. Entra nel pannello, collega i tuoi agenti e inserisci una chiave IA (o usa l’abbonamento ChatGPT).",
           "**Oppure prendere un VPS con Docker.** Scegli un piano KVM (il KVM 1 è il più economico) e, nell’elenco delle applicazioni, Paperclip, che Hostinger installa con un clic. Dal Docker Manager del pannello apri Paperclip, inserisci le chiavi e aggiorna la versione con un pulsante. La sicurezza del server, le password e gli aggiornamenti del sistema restano tuoi."
         ]
       },
@@ -139179,6 +139190,7 @@ const reviewsChunk0: unknown[] = [
           "Paperclip è affidabile? Si può verificare che il codice è pubblico, che il repository indica il team Paperclip (Paperclip Labs, Inc. nell’avviso di copyright) come responsabile, e che le falle di sicurezza si segnalano tramite un canale ufficiale su GitHub.",
           "Serve una chiave API? Nella maggior parte dei casi, sì. Sul gestito, Hostinger accetta una chiave API di OpenAI, Anthropic, Gemini o Cursor, oppure un abbonamento ChatGPT attivo. Sul VPS, la pagina chiede di portare le proprie chiavi. Sul computer, il README accetta anche l’abbonamento a Claude o a Codex, senza chiave API.",
           "Funziona con Ollama? Dipende dall’agente che colleghi. Il README di Paperclip non cita Ollama, un programma per far girare un modello IA sul proprio computer. OpenClaw, per esempio, documenta modelli locali; in Paperclip, il modello resta all’agente che colleghi.",
+          "SONAR20 vale sul gestito? Non nel nostro test: nel carrello brasiliano dell'APP 1 da 24 mesi, il codice è tornato come non valido. Sul VPS, il 20% è stato applicato.",
           "SONAR20 vale per chi è già cliente di Hostinger? Sì, sugli acquisti nuovi: chi ha già un account e sottoscrive un piano o un prodotto nuovo ottiene comunque il 20%. Il rinnovo di un piano che hai già si paga al prezzo di listino, senza sconto."
         ]
       }
@@ -139186,7 +139198,7 @@ const reviewsChunk0: unknown[] = [
     "pros": [],
     "cons": [],
     "cta": {
-      "text": "Usa il codice SONAR20 nel campo coupon del carrello, oppure entra dal link: 20% sul primo periodo. I 20% valgono su ogni acquisto nuovo; il rinnovo si paga al prezzo di listino, senza sconto.",
+      "text": "Usa il codice SONAR20 nel campo coupon del carrello, oppure entra dal link: 20% sul primo periodo di un nuovo acquisto idoneo, come sul VPS. Sul gestito il codice è stato rifiutato nel nostro test; il rinnovo si paga al prezzo di listino, senza sconto.",
       "label": "Vedi i piani con il SONAR20",
       "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
       "sponsored": true
@@ -139208,7 +139220,7 @@ const reviewsChunk0: unknown[] = [
     "hideFromPortugueseListings": true,
     "decision": {
       "takeIf": [
-        "vuoi Paperclip funzionante senza installare nulla e preferisci che Hostinger si occupi del database, degli aggiornamenti e dei backup: fa per te il gestito.",
+        "vuoi Paperclip funzionante senza installare nulla e preferisci che Hostinger si occupi del database e degli aggiornamenti, sapendo che il backup del gestito compare ancora come «in arrivo»: fa per te il gestito.",
         "non sai cosa sono root e Docker: il gestito risolve il problema."
       ],
       "skipIf": [
@@ -139253,7 +139265,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Paperclip AI : ce que c’est, qui le maintient, ce que l’on peut vérifier et comment le faire tourner chez Hostinger, en géré ou sur un VPS.",
     "publishedAt": "21 octobre 2026",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -139265,7 +139277,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Réponse rapide",
         "paragraphs": [
-          "Paperclip organise des équipes d’agents d’IA avec des rôles, des objectifs, des budgets et des approbations, reliées aux modèles par vos propres comptes. Chez [Hostinger](/fr/coupons/hostinger), le choix principal porte sur la gestion du serveur : Hostinger dans l’offre gérée, ou vous sur un VPS. Le code SONAR20 donne 20 % sur un nouvel achat, hors renouvellement et domaines."
+          "Paperclip organise des équipes d’agents d’IA avec des rôles, des objectifs, des budgets et des approbations, reliées aux modèles par vos propres comptes. Chez [Hostinger](/fr/coupons/hostinger), le choix principal porte sur la gestion du serveur : Hostinger dans l’offre gérée, ou vous sur un VPS. Dans notre test sur le panier brésilien, SONAR20 a donné 20 % sur le VPS et a été refusé sur le géré."
         ]
       },
       {
@@ -139342,7 +139354,7 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "Sauvegardes",
-              "Hostinger, selon la page de l’offre gérée",
+              "Apparaissent comme « bientôt disponibles » dans le centre d’aide des applications gérées",
               "Hebdomadaires, selon la page du VPS"
             ],
             [
@@ -139363,7 +139375,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "**Le géré vous convient si** vous voulez Paperclip qui fonctionne sans rien installer, si vous ne savez pas ce que sont root et Docker, et si vous préférez que Hostinger s’occupe de la base de données, des mises à jour et des sauvegardes.",
+          "**Le géré vous convient si** vous voulez Paperclip qui fonctionne sans rien installer, si vous ne savez pas ce que sont root et Docker, et si vous préférez que Hostinger s’occupe de la base de données et des mises à jour (la sauvegarde du géré apparaît comme « bientôt disponible » dans le centre d’aide).",
           "**Le VPS vous convient si** vous voulez faire tourner d’autres programmes sur le même serveur, comme un site ou un n8n (outil d’automatisation), si vous savez manipuler un serveur ou voulez apprendre, et si vous voulez garder la base de données et la configuration sous votre contrôle.",
           "Pour le remboursement, la règle des 180 jours pour le VPS est la même que dans l’[article sur la confiance envers Hostinger](/fr/reviews/hostinger-est-il-fiable), qui lit la politique de l’entreprise. Un intervalle de 180 jours s’applique aux remboursements de VPS précédents ; vérifiez les conditions et exclusions dans la [politique de remboursement](https://www.hostinger.com/legal/refund-policy) avant de souscrire."
         ],
@@ -139379,14 +139391,14 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Code SONAR20",
         "paragraphs": [
-          "Saisissez **SONAR20** dans le champ \"Have a coupon code?\" du panier : 20 % sur la première période d'un nouvel achat éligible, y compris avec un compte existant. Sur les durées de 12, 24 et 48 mois, les 20 % s'appliquent ; sur les offres d'1 mois, l'acceptation dépend de l'offre, donc vérifiez la ligne \"Coupon applied\" du panier avant de payer. L'enregistrement de domaines est exclu et le renouvellement est facturé au prix catalogue, sans réduction. Consultez les conditions sur la [page Hostinger](/fr/coupons/hostinger). Où coller le code est expliqué dans [comment utiliser le code SONAR20](/fr/reviews/code-promo-hostinger-parrainage)."
+          "Saisissez **SONAR20** dans le champ \"Have a coupon code?\" du panier : 20 % sur la première période d'un nouvel achat éligible, y compris avec un compte existant. Sur les durées de 12, 24 et 48 mois, les 20 % s'appliquent ; sur les offres d'1 mois, l'acceptation dépend de l'offre, donc vérifiez la ligne \"Coupon applied\" du panier avant de payer. L'enregistrement de domaines est exclu et le renouvellement est facturé au prix catalogue, sans réduction. En géré, le code a été refusé dans notre test sur le panier brésilien de l'APP 1 sur 24 mois. Consultez les conditions sur la [page Hostinger](/fr/coupons/hostinger). Où coller le code est expliqué dans [comment utiliser le code SONAR20](/fr/reviews/code-promo-hostinger-parrainage)."
         ]
       },
       {
         "heading": "Trois façons de commencer : choisissez-en une",
         "bullets": [
           "**Le faire tourner sur votre ordinateur.** Le README officiel demande Node.js 24.11 ou plus récent. Vérifiez la version avec la commande node -v dans le terminal, puis lancez npx paperclipai@latest onboard --yes. L’interface s’ouvre sur http://localhost:3100, et la base Postgres est créée toute seule. Il n’y a pas de coût de serveur, mais Paperclip ne tourne que tant que l’ordinateur est allumé. Si vous avez un abonnement Claude ou Codex, le README accepte aussi de se connecter avec l’abonnement, sans clé d’API, avec Python 3 et le programme du fournisseur installés.",
-          "**Souscrire le géré.** Choisissez l’offre « Applications d’automatisation IA » sur 24 mois, avec le code SONAR20 dans le panier. Après la souscription, Hostinger prépare l’instance et la base de données. Vous vous connectez au panneau, connectez vos agents et collez une clé d’IA (ou utilisez l’abonnement ChatGPT).",
+          "**Souscrire le géré.** Choisissez une offre d’applications gérées (l’APP 1 est la plus petite) sur 24 mois ; SONAR20 y a été refusé dans notre test. Après la souscription, Hostinger prépare l’instance et la base de données. Vous vous connectez au panneau, connectez vos agents et collez une clé d’IA (ou utilisez l’abonnement ChatGPT).",
           "**Ou prendre un VPS avec Docker.** Choisissez une offre KVM (le KVM 1 est le moins cher) et, dans la liste des applications, Paperclip, que Hostinger installe en un clic. Avec le Docker Manager du panneau, vous ouvrez Paperclip, saisissez les clés et mettez à jour la version avec un bouton. La sécurité du serveur, les mots de passe et les mises à jour du système restent à vous."
         ]
       },
@@ -139404,6 +139416,7 @@ const reviewsChunk0: unknown[] = [
           "Paperclip est-il fiable ? On peut vérifier que le code est public, que le dépôt désigne l’équipe Paperclip (Paperclip Labs, Inc. dans la mention de copyright) comme responsable, et que les failles de sécurité sont signalées par un canal officiel sur GitHub.",
           "Faut-il une clé d’API ? Dans la plupart des cas, oui. Sur le géré, Hostinger accepte une clé d’API d’OpenAI, d’Anthropic, de Gemini ou de Cursor, ou un abonnement ChatGPT actif. Sur le VPS, la page demande d’apporter vos propres clés. Sur l’ordinateur, le README accepte aussi l’abonnement Claude ou Codex, sans clé d’API.",
           "Fonctionne-t-il avec Ollama ? Cela dépend de l’agent que vous connectez. Le README de Paperclip ne cite pas Ollama, un programme pour faire tourner un modèle d’IA sur son propre ordinateur. OpenClaw, par exemple, documente des modèles locaux ; dans Paperclip, le modèle reste du côté de l’agent que vous connectez.",
+          "SONAR20 fonctionne-t-il en géré ? Pas dans notre test : sur le panier brésilien de l'APP 1 sur 24 mois, le code est revenu comme invalide. Sur le VPS, les 20 % ont été appliqués.",
           "Le SONAR20 vaut-il pour qui est déjà client de Hostinger ? Oui, sur un nouvel achat : qui a déjà un compte et souscrit un forfait ou un produit nouveau obtient aussi les 20 %. Le renouvellement du forfait que vous avez déjà est facturé au prix catalogue, sans réduction."
         ]
       }
@@ -139411,7 +139424,7 @@ const reviewsChunk0: unknown[] = [
     "pros": [],
     "cons": [],
     "cta": {
-      "text": "Utilisez le code SONAR20 dans le champ de code promo du panier, ou passez par le lien : 20 % sur la première période. Les 20 % valent pour tout nouvel achat ; le renouvellement est facturé au prix catalogue, sans réduction.",
+      "text": "Utilisez le code SONAR20 dans le champ de code promo du panier, ou passez par le lien : 20 % sur la première période d’un nouvel achat éligible, comme sur le VPS. En géré, le code a été refusé dans notre test ; le renouvellement est facturé au prix catalogue, sans réduction.",
       "label": "Voir les forfaits avec le SONAR20",
       "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
       "sponsored": true
@@ -139432,7 +139445,7 @@ const reviewsChunk0: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "vous voulez Paperclip qui fonctionne sans rien installer et préférez que Hostinger s’occupe de la base de données, des mises à jour et des sauvegardes : le géré vous convient.",
+        "vous voulez Paperclip qui fonctionne sans rien installer et préférez que Hostinger s’occupe de la base de données et des mises à jour, en sachant que la sauvegarde du géré apparaît encore comme « bientôt disponible » : le géré vous convient.",
         "vous ne savez pas ce que sont root et Docker : le géré règle ça."
       ],
       "skipIf": [
@@ -139477,7 +139490,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Paperclip AI: what it is, who maintains it, what you can verify and how to run it on Hostinger, managed or VPS.",
     "publishedAt": "October 21, 2026",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -139489,7 +139502,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Quick answer",
         "paragraphs": [
-          "Paperclip organizes teams of AI agents with roles, goals, budgets and approvals, connected to models through your own accounts. On [Hostinger](/en/coupons/hostinger), the main choice is who manages the server: Hostinger on managed hosting, or you on a VPS. The code SONAR20 gives 20% off new purchases, not renewals or domains."
+          "Paperclip organizes teams of AI agents with roles, goals, budgets and approvals, connected to models through your own accounts. On [Hostinger](/en/coupons/hostinger), the main choice is who manages the server: Hostinger on managed hosting, or you on a VPS. In our test in the Brazilian cart, SONAR20 gave 20% on the VPS and was rejected on managed."
         ]
       },
       {
@@ -139566,7 +139579,7 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "Backups",
-              "Hostinger, according to the managed page",
+              "Shown as “coming soon” in the help center for managed apps",
               "Weekly, according to the VPS page"
             ],
             [
@@ -139587,7 +139600,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "**Managed is for you if** you want Paperclip running without installing anything, you do not know what root or Docker is, and you prefer Hostinger to look after the database, the updates and the backups.",
+          "**Managed is for you if** you want Paperclip running without installing anything, you do not know what root or Docker is, and you prefer Hostinger to look after the database and the updates (backup on managed shows as “coming soon” in the help center).",
           "**The VPS is for you if** you want to run other programs on the same server, such as a website or n8n (an automation tool), you know your way around a server or want to learn, and you want the database and the configuration under your control.",
           "On refunds, the 180-day rule for VPS is the same one in the [article on trusting Hostinger](/en/reviews/is-hostinger-legit), which reads the company’s policy. A 180-day interval applies to previous VPS refunds; check the conditions and exclusions in the [refund policy](https://www.hostinger.com/legal/refund-policy) before buying."
         ],
@@ -139603,14 +139616,14 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "SONAR20 coupon",
         "paragraphs": [
-          "Enter **SONAR20** in the \"Have a coupon code?\" field in the cart: 20% off the first period of an eligible new purchase, including with an existing account. On 12-, 24- and 48-month terms the 20% applies; on 1-month plans acceptance depends on the plan, so check the \"Coupon applied\" line in the cart before paying. Domain registration is excluded and renewal is charged at the list price, with no discount. See the [Hostinger coupon page](/en/coupons/hostinger) for conditions. Where to paste the code is covered in [how to use the SONAR20 coupon](/en/reviews/hostinger-coupon-code-referral)."
+          "Enter **SONAR20** in the \"Have a coupon code?\" field in the cart: 20% off the first period of an eligible new purchase, including with an existing account. On 12-, 24- and 48-month terms the 20% applies; on 1-month plans acceptance depends on the plan, so check the \"Coupon applied\" line in the cart before paying. Domain registration is excluded and renewal is charged at the list price, with no discount. On managed, the code was rejected in our test in the Brazilian cart for APP 1 on a 24-month term. See the [Hostinger coupon page](/en/coupons/hostinger) for conditions. Where to paste the code is covered in [how to use the SONAR20 coupon](/en/reviews/hostinger-coupon-code-referral)."
         ]
       },
       {
         "heading": "Three ways to get started: choose one",
         "bullets": [
           "**Run it on your computer.** The official README requires Node.js 24.11 or newer. Check the version with the command node -v in the terminal, then run npx paperclipai@latest onboard --yes. The interface opens at http://localhost:3100, and the Postgres database is created on its own. There is no server cost, but Paperclip only runs while your computer is on. If you subscribe to Claude or Codex, the README also lets you sign in through the subscription, without an API key, with Python 3 and the provider’s program installed.",
-          "**Subscribe to managed.** Sign up for the “AI automation apps” plan for 24 months, with the code SONAR20 in the cart. After the subscription, Hostinger prepares the instance and the database. You log into the panel, connect your agents and paste in an AI key (or use the ChatGPT subscription).",
+          "**Subscribe to managed.** Sign up for a managed apps plan (APP 1 is the smallest) for 24 months; SONAR20 was rejected on it in our test. After the subscription, Hostinger prepares the instance and the database. You log into the panel, connect your agents and paste in an AI key (or use the ChatGPT subscription).",
           "**Or get a VPS with Docker.** Pick a KVM plan (the KVM 1 is the cheapest) and, in the list of applications, Paperclip, which Hostinger installs with one click. Through the panel’s Docker Manager you open Paperclip, enter the keys and update the version with a button. The server’s security, the passwords and the system updates remain yours."
         ]
       },
@@ -139628,6 +139641,7 @@ const reviewsChunk0: unknown[] = [
           "Is Paperclip reliable? What you can verify is that the code is public, that the repository names the Paperclip team (Paperclip Labs, Inc. in the copyright notice) as responsible, and that security flaws are reported through an official channel on GitHub.",
           "Does it need an API key? In most cases, yes. On managed, Hostinger accepts an API key from OpenAI, Anthropic, Gemini or Cursor, or an active ChatGPT subscription. On the VPS, the page asks you to bring your own keys. On your computer, the README also accepts a Claude or Codex subscription, without an API key.",
           "Does it run with Ollama? It depends on the agent you connect. Paperclip’s README does not mention Ollama, a program for running an AI model on your own computer. OpenClaw, for example, documents local models; in Paperclip, the model stays with the agent you connect.",
+          "Does SONAR20 work on managed? Not in our test: in the Brazilian cart for APP 1 on a 24-month term, the code came back as invalid. On the VPS, the 20% applied.",
           "Does SONAR20 work for people who are already Hostinger customers? Yes, on a new purchase: if you already have an account and buy a new plan or product, you also get the 20%. The renewal of a plan you already have is charged at the list price, with no discount."
         ]
       }
@@ -139635,7 +139649,7 @@ const reviewsChunk0: unknown[] = [
     "pros": [],
     "cons": [],
     "cta": {
-      "text": "Use the code SONAR20 in the cart's coupon field, or come in through the link: 20% off the first period. The 20% applies to every new purchase; renewals are charged at the list price, with no discount.",
+      "text": "Use the code SONAR20 in the cart's coupon field, or come in through the link: 20% off the first period of an eligible new purchase, as on the VPS. On managed, the code was rejected in our test; renewals are charged at the list price, with no discount.",
       "label": "See the plans with SONAR20",
       "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
       "sponsored": true
@@ -139656,7 +139670,7 @@ const reviewsChunk0: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "you want Paperclip running without installing anything and prefer Hostinger to look after the database, the updates and the backups: go with managed.",
+        "you want Paperclip running without installing anything and prefer Hostinger to look after the database and the updates, knowing that backup on managed still shows as “coming soon”: go with managed.",
         "you do not know what root or Docker is: managed covers that."
       ],
       "skipIf": [
@@ -139701,7 +139715,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Paperclip AI とは何か、誰が保守しているか、確認できる事実、Hostinger（マネージドまたは VPS）での動かし方を解説します。",
     "publishedAt": "2026年10月21日",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -139713,7 +139727,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "クイックアンサー",
         "paragraphs": [
-          "Paperclip は、役割、目標、予算、承認を持つ AI エージェントのチームを管理し、モデルへは自分のアカウントで接続します。[Hostinger](/ja/coupons/hostinger) では、サーバーの管理を Hostinger に任せるマネージドか、自分で管理する VPS かが主な選択です。新規購入ならコード SONAR20 で 20% 割引、更新とドメインは対象外です。"
+          "Paperclip は、役割、目標、予算、承認を持つ AI エージェントのチームを管理し、モデルへは自分のアカウントで接続します。[Hostinger](/ja/coupons/hostinger) では、サーバーの管理を Hostinger に任せるマネージドか、自分で管理する VPS かが主な選択です。私たちのテストでは、SONAR20 は VPS で20%割引になり、マネージドでは拒否されました。"
         ]
       },
       {
@@ -139790,7 +139804,7 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "バックアップ",
-              "Hostinger（マネージドのページの記載による）",
+              "ヘルプセンターでは「近日公開」と表示（マネージドアプリ）",
               "毎週（VPS のページの記載による）"
             ],
             [
@@ -139811,7 +139825,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "**マネージドが向いているのは、**何もインストールせずに Paperclip を動かしたい方、root も Docker も分からない方、データベース、更新、バックアップを Hostinger に任せたい方です。",
+          "**マネージドが向いているのは、**何もインストールせずに Paperclip を動かしたい方、root も Docker も分からない方、データベースと更新を Hostinger に任せたい方です（マネージドのバックアップは、ヘルプセンターでは「近日公開」と表示されています）。",
           "**VPS が向いているのは、**同じサーバーでサイトや n8n（自動化ツール）など他のプログラムも動かしたい方、サーバーを扱える方や学びたい方、データベースと設定を自分の管理下に置きたい方です。",
           "返金については、VPS の180日ルールは、同社の方針を読み解いた[Hostinger の信頼性についての記事](/ja/reviews/hostinger-trust-guide-ja)と同じです。以前の VPS 返金には180日の間隔が適用されます。契約前に、条件と除外事項を[返金ポリシー](https://www.hostinger.com/legal/refund-policy)で確認してください。"
         ],
@@ -139827,14 +139841,14 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "クーポン SONAR20",
         "paragraphs": [
-          "カートの「Have a coupon code?」欄に **SONAR20** を入力してください。対象の新規購入で初回期間が20%割引になり、既存アカウントも対象です。12・24・48か月の契約期間では20%が適用されます。1か月プランはプランによって適用されるかどうかが異なるため、お支払い前にカートの「Coupon applied」の行を確認してください。ドメイン登録は対象外で、更新は通常料金で割引はありません。条件は [Hostinger のクーポンページ](/ja/coupons/hostinger) を確認してください。コードを入れる場所は[クーポン SONAR20 の使い方](/ja/reviews/hostinger-referral-code-ja)にあります。"
+          "カートの「Have a coupon code?」欄に **SONAR20** を入力してください。対象の新規購入で初回期間が20%割引になり、既存アカウントも対象です。12・24・48か月の契約期間では20%が適用されます。1か月プランはプランによって適用されるかどうかが異なるため、お支払い前にカートの「Coupon applied」の行を確認してください。ドメイン登録は対象外で、更新は通常料金で割引はありません。条件は [Hostinger のクーポンページ](/ja/coupons/hostinger) を確認してください。マネージドアプリでは、私たちのテスト（ブラジルのカートの APP 1、24か月）でコードが拒否されました。コードを入れる場所は[クーポン SONAR20 の使い方](/ja/reviews/hostinger-referral-code-ja)にあります。"
         ]
       },
       {
         "heading": "始め方は三つ：一つを選ぶ",
         "bullets": [
           "**自分のコンピューターで動かす。** 公式 README は Node.js 24.11 以上を求めています。ターミナルで node -v を実行してバージョンを確認し、続けて npx paperclipai@latest onboard --yes を実行します。画面は http://localhost:3100 で開き、Postgres のデータベースは自動で作られます。サーバー費用はかかりませんが、Paperclip はコンピューターの電源が入っている間しか動きません。Claude または Codex を契約している場合、README では API キーなしでそのサブスクリプションからログインすることもでき、Python 3 とプロバイダーのプログラムのインストールが必要です。",
-          "**マネージドを契約する。** 「AI 自動化アプリ」プランの24か月を選び、カートにコード SONAR20 を入れて契約します。契約後、Hostinger がインスタンスとデータベースを用意します。パネルに入り、エージェントを接続して、AI キーを貼り付けます（ChatGPT サブスクリプションでも接続できます）。",
+          "**マネージドを契約する。** マネージドアプリのプラン（APP 1 が最小）の24か月で契約します。SONAR20 は私たちのテストで拒否されました。契約後、Hostinger がインスタンスとデータベースを用意します。パネルに入り、エージェントを接続して、AI キーを貼り付けます（ChatGPT サブスクリプションでも接続できます）。",
           "**または Docker つきの VPS を契約する。** KVM プラン（最も安いのは KVM 1）を選び、アプリの一覧から Paperclip を選ぶと、Hostinger がワンクリックでインストールします。パネルの Docker Manager から Paperclip を開き、キーを入れ、ボタンでバージョンを更新できます。サーバーの安全対策、パスワード、システムの更新はご自身の担当のままです。"
         ]
       },
@@ -139852,6 +139866,7 @@ const reviewsChunk0: unknown[] = [
           "Paperclip は信頼できますか？ 確認できるのは、コードが公開されていること、リポジトリが Paperclip チーム（著作権表示では Paperclip Labs, Inc.）を責任者としていること、セキュリティ上の不具合は GitHub の公式窓口で報告されることです。",
           "API キーは必要ですか？ ほとんどの場合は必要です。マネージド版では、OpenAI、Anthropic、Gemini、Cursor のいずれかの API キー、または有効な ChatGPT サブスクリプションが使えます。VPS では、ページがご自身のキーを持ち込むよう求めています。コンピューターで動かす場合は、README により Claude または Codex のサブスクリプションでも、API キーなしで利用できます。",
           "Ollama で動きますか？ 接続するエージェント次第です。Paperclip の README には、AI モデルを自分のコンピューターで動かすプログラムである Ollama への言及がありません。たとえば OpenClaw はローカルモデルを文書化していますが、Paperclip ではモデルは接続したエージェント側にあります。",
+          "SONAR20 はマネージドで使えますか？ 私たちのテストでは使えませんでした。ブラジルのカートの APP 1（24か月）で、コードは無効と表示されました。VPS では20%が適用されました。",
           "SONAR20はすでにHostingerのお客様でも使えますか？ はい、新規購入なら使えます。すでにアカウントをお持ちの方が新しいプランや商品を契約する場合も、20%割引が適用されます。すでにお持ちのプランの更新は通常料金で、割引はありません。"
         ]
       }
@@ -139859,7 +139874,7 @@ const reviewsChunk0: unknown[] = [
     "pros": [],
     "cons": [],
     "cta": {
-      "text": "カートのクーポン欄にコード SONAR20 を入れるか、このリンクから入ってください。最初の期間が20%割引です。20%割引はすべての新規購入に適用され、更新は通常料金で、割引はありません。",
+      "text": "カートのクーポン欄にコード SONAR20 を入れるか、このリンクから入ってください。最初の期間が20%割引です。20%割引は対象の新規購入に適用され、VPS でも同様です。マネージドアプリでは、私たちのテストでコードが拒否されました。更新は通常料金で、割引はありません。",
       "label": "SONAR20 でプランを見る",
       "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
       "sponsored": true
@@ -139880,7 +139895,7 @@ const reviewsChunk0: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "何もインストールせずに Paperclip を動かしたく、データベース、更新、バックアップを Hostinger に任せたいなら、マネージドを選びます。",
+        "何もインストールせずに Paperclip を動かしたく、データベースと更新を Hostinger に任せたく、マネージドのバックアップがヘルプセンターでは「近日公開」と表示されていることを理解したうえなら、マネージドを選びます。",
         "root も Docker も分からないなら、マネージドを選びます。"
       ],
       "skipIf": [
@@ -139925,7 +139940,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Paperclip AI가 무엇인지, 누가 관리하는지, 확인할 수 있는 사실, Hostinger(관리형 또는 VPS)에서 운영하는 방법을 정리했습니다.",
     "publishedAt": "2026년 10월 21일",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/hostinger/paperclip-ai-hostinger-capa-ko-v2.webp",
@@ -139936,7 +139951,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "빠른 답변",
         "paragraphs": [
-          "Paperclip은 역할, 목표, 예산, 승인 규칙을 갖춘 AI 에이전트 팀을 관리하며, 모델에는 자신의 계정으로 연결합니다. [Hostinger](/ko/coupons/hostinger)에서는 서버를 Hostinger가 맡는 관리형과 직접 관리하는 VPS 중 무엇을 고르느냐가 주된 선택입니다. 신규 구매라면 코드 SONAR20으로 20% 할인되고, 갱신과 도메인은 제외입니다."
+          "Paperclip은 역할, 목표, 예산, 승인 규칙을 갖춘 AI 에이전트 팀을 관리하며, 모델에는 자신의 계정으로 연결합니다. [Hostinger](/ko/coupons/hostinger)에서는 서버를 Hostinger가 맡는 관리형과 직접 관리하는 VPS 중 무엇을 고르느냐가 주된 선택입니다. 우리 테스트에서 SONAR20은 VPS에서 20% 할인이 적용됐고 관리형에서는 거부됐습니다."
         ]
       },
       {
@@ -140013,7 +140028,7 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "백업",
-              "Hostinger(관리형 페이지 기준)",
+              "고객센터에 '곧 제공'으로 표시(관리형 앱)",
               "매주(VPS 페이지 기준)"
             ],
             [
@@ -140034,7 +140049,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "**관리형이 맞는 경우는** 아무것도 설치하지 않고 Paperclip을 쓰고 싶고, root도 Docker도 모르며, 데이터베이스와 업데이트와 백업을 Hostinger가 맡아 주기를 바랄 때입니다.",
+          "**관리형이 맞는 경우는** 아무것도 설치하지 않고 Paperclip을 쓰고 싶고, root도 Docker도 모르며, 데이터베이스와 업데이트를 Hostinger가 맡아 주기를 바랄 때입니다(관리형 백업은 고객센터에 '곧 제공'으로 표시됩니다).",
           "**VPS가 맞는 경우는** 같은 서버에서 사이트나 n8n(자동화 도구) 같은 다른 프로그램도 돌리고 싶고, 서버를 다룰 줄 알거나 배우고 싶으며, 데이터베이스와 설정을 직접 통제하고 싶을 때입니다.",
           "환불에 관해, VPS의 180일 규칙은 회사 정책을 읽은 [Hostinger 신뢰성 글](/ko/reviews/hostinger-trust-guide-ko)과 같습니다. 이전 VPS 환불에는 180일 간격이 적용됩니다. 계약 전에 조건과 제외 사항을 [환불 정책](https://www.hostinger.com/legal/refund-policy)에서 확인하세요."
         ],
@@ -140050,14 +140065,14 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "쿠폰 SONAR20",
         "paragraphs": [
-          "장바구니의 \"Have a coupon code?\" 입력란에 **SONAR20**을 입력하세요. 적용 대상 신규 구매의 첫 기간 20% 할인이며, 기존 계정도 가능합니다. 12·24·48개월 주기에는 20%가 적용됩니다. 1개월 플랜은 플랜에 따라 적용 여부가 다르니, 결제 전에 장바구니의 \"Coupon applied\" 줄을 확인하세요. 도메인 등록은 제외되며 갱신은 정가로 청구되어 할인이 없습니다. 조건은 [호스팅어 쿠폰 페이지](/ko/coupons/hostinger)에서 확인하세요. 코드를 붙여 넣는 위치는 [쿠폰 SONAR20 사용법](/ko/reviews/hostinger-referral-code-ko)에 있습니다."
+          "장바구니의 \"Have a coupon code?\" 입력란에 **SONAR20**을 입력하세요. 적용 대상 신규 구매의 첫 기간 20% 할인이며, 기존 계정도 가능합니다. 12·24·48개월 주기에는 20%가 적용됩니다. 1개월 플랜은 플랜에 따라 적용 여부가 다르니, 결제 전에 장바구니의 \"Coupon applied\" 줄을 확인하세요. 도메인 등록은 제외되며 갱신은 정가로 청구되어 할인이 없습니다. 조건은 [호스팅어 쿠폰 페이지](/ko/coupons/hostinger)에서 확인하세요. 관리형 앱에서는 우리 테스트(브라질 장바구니, APP 1, 24개월)에서 코드가 거부됐습니다. 코드를 붙여 넣는 위치는 [쿠폰 SONAR20 사용법](/ko/reviews/hostinger-referral-code-ko)에 있습니다."
         ]
       },
       {
         "heading": "시작하는 세 가지 방법: 하나를 선택하세요",
         "bullets": [
           "**컴퓨터에서 실행하기.** 공식 README는 Node.js 24.11 이상을 요구합니다. 터미널에서 node -v 명령으로 버전을 확인한 다음 npx paperclipai@latest onboard --yes를 실행하세요. 화면은 http://localhost:3100에서 열리고 Postgres 데이터베이스는 저절로 만들어집니다. 서버 비용은 없지만 Paperclip은 컴퓨터가 켜져 있는 동안에만 작동합니다. Claude나 Codex를 구독 중이라면 README에서 API 키 없이 구독으로 로그인하는 방법도 지원하며, 이때는 Python 3와 제공업체의 프로그램이 설치되어 있어야 합니다.",
-          "**관리형 가입하기.** 'AI 자동화 앱' 플랜의 24개월을 선택하고 장바구니에 코드 SONAR20을 넣어 가입하세요. 가입 후 Hostinger가 인스턴스와 데이터베이스를 준비합니다. 패널에 들어가 에이전트를 연결하고 AI 키를 붙여 넣으면 됩니다(ChatGPT 구독으로도 연결할 수 있습니다).",
+          "**관리형 가입하기.** 관리형 앱 플랜(APP 1이 가장 작음)의 24개월로 가입하세요. SONAR20은 우리 테스트에서 거부됐습니다. 가입 후 Hostinger가 인스턴스와 데이터베이스를 준비합니다. 패널에 들어가 에이전트를 연결하고 AI 키를 붙여 넣으면 됩니다(ChatGPT 구독으로도 연결할 수 있습니다).",
           "**또는 Docker가 있는 VPS 가입하기.** KVM 플랜(가장 저렴한 것은 KVM 1)을 고르고 앱 목록에서 Paperclip을 선택하면 Hostinger가 클릭 한 번으로 설치합니다. 패널의 Docker Manager에서 Paperclip을 열고 키를 넣고 버튼으로 버전을 업데이트합니다. 서버 보안, 비밀번호, 시스템 업데이트는 계속 직접 맡아야 합니다."
         ]
       },
@@ -140075,6 +140090,7 @@ const reviewsChunk0: unknown[] = [
           "Paperclip은 믿을 만한가요? 확인할 수 있는 것은 코드가 공개되어 있다는 점, 저장소가 Paperclip 팀(저작권 표기로는 Paperclip Labs, Inc.)을 책임자로 밝힌다는 점, 보안 결함은 GitHub의 공식 창구로 신고된다는 점입니다.",
           "API 키가 필요한가요? 대부분의 경우 필요합니다. 관리형에서는 OpenAI, Anthropic, Gemini, Cursor 중 하나의 API 키 또는 활성 ChatGPT 구독을 쓸 수 있습니다. VPS에서는 페이지가 자신의 키를 가져오라고 안내합니다. 컴퓨터에서는 README에 따라 Claude나 Codex 구독으로도 API 키 없이 쓸 수 있습니다.",
           "Ollama와 함께 작동하나요? 연결하는 에이전트에 따라 다릅니다. Paperclip의 README에는 AI 모델을 컴퓨터에서 직접 실행하는 프로그램인 Ollama가 언급되어 있지 않습니다. 예를 들어 OpenClaw는 로컬 모델을 문서화하고 있지만, Paperclip에서 모델은 연결한 에이전트 쪽에 있습니다.",
+          "SONAR20이 관리형에서도 되나요? 우리 테스트에서는 안 됐습니다. 브라질 장바구니의 APP 1, 24개월에서 코드가 유효하지 않다고 나왔습니다. VPS에서는 20%가 적용됐습니다.",
           "SONAR20은 Hostinger의 기존 고객도 쓸 수 있나요? 네, 신규 구매에서는 가능합니다. 이미 계정이 있어도 새 플랜이나 제품을 계약하면 20% 할인을 받습니다. 이미 쓰고 있는 플랜의 갱신은 할인 없이 정가로 청구됩니다."
         ]
       }
@@ -140082,7 +140098,7 @@ const reviewsChunk0: unknown[] = [
     "pros": [],
     "cons": [],
     "cta": {
-      "text": "장바구니의 쿠폰 입력란에 코드 SONAR20을 넣거나 이 링크로 들어가세요. 첫 기간 20% 할인입니다. 20% 할인은 모든 신규 구매에 적용되며, 갱신은 할인 없이 정가로 청구됩니다.",
+      "text": "장바구니의 쿠폰 입력란에 코드 SONAR20을 넣거나 이 링크로 들어가세요. 첫 기간 20% 할인입니다. 20% 할인은 적용 대상 신규 구매에 적용되며 VPS도 같습니다. 관리형 앱에서는 우리 테스트에서 코드가 거부됐습니다. 갱신은 할인 없이 정가로 청구됩니다.",
       "label": "SONAR20으로 플랜 보기",
       "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
       "sponsored": true
@@ -140104,7 +140120,7 @@ const reviewsChunk0: unknown[] = [
     "hideFromPortugueseListings": true,
     "decision": {
       "takeIf": [
-        "아무것도 설치하지 않고 Paperclip을 쓰고 싶고, 데이터베이스와 업데이트와 백업을 Hostinger가 맡아 주기를 바란다면 관리형을 고르세요.",
+        "아무것도 설치하지 않고 Paperclip을 쓰고 싶고, 데이터베이스와 업데이트를 Hostinger가 맡아 주기를 바라고, 관리형 백업이 고객센터에 '곧 제공'으로 표시된다는 점을 알고 있다면 관리형을 고르세요.",
         "root도 Docker도 모른다면 관리형을 고르세요."
       ],
       "skipIf": [
@@ -140149,7 +140165,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Paperclip AI 是什么、由谁维护、哪些事实可以核实，以及如何在 Hostinger 上运行（托管版或 VPS）。",
     "publishedAt": "2026年10月21日",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -140161,7 +140177,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "Paperclip 管理 AI 智能体团队的角色、目标、预算和审批，并用您自己的账户连接模型。在 [Hostinger](/zh-hans/coupons/hostinger)，主要选择是让 Hostinger 管理服务器的托管版，还是由自己管理的 VPS。新购时使用代码 SONAR20 可享 20% 折扣，续费和域名除外。"
+          "Paperclip 管理 AI 智能体团队的角色、目标、预算和审批，并用您自己的账户连接模型。在 [Hostinger](/zh-hans/coupons/hostinger)，主要选择是让 Hostinger 管理服务器的托管版，还是由自己管理的 VPS。在我们的测试中，SONAR20 在 VPS 享 20% 折扣，在托管版被拒绝。"
         ]
       },
       {
@@ -140238,7 +140254,7 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "备份",
-              "Hostinger（据托管版页面）",
+              "帮助中心显示为“即将推出”（托管应用）",
               "每周（据 VPS 页面）"
             ],
             [
@@ -140259,7 +140275,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "**托管版适合您，如果** 您想不安装任何东西就让 Paperclip 跑起来，不知道什么是 root 和 Docker，并且希望由 Hostinger 负责数据库、更新和备份。",
+          "**托管版适合您，如果** 您想不安装任何东西就让 Paperclip 跑起来，不知道什么是 root 和 Docker，并且希望由 Hostinger 负责数据库和更新（托管版的备份在帮助中心显示为“即将推出”）。",
           "**VPS 适合您，如果** 您想在同一台服务器上运行其他程序，比如网站或 n8n（自动化工具），会操作服务器或想学，并且希望数据库和配置都在自己掌控之中。",
           "关于退款，VPS 的 180 天规则与[关于 Hostinger 是否可靠的文章](/zh-hans/reviews/hostinger-trust-guide-zh-hans)相同，那篇文章解读了该公司的政策。先前的 VPS 退款适用 180 天的间隔；购买前请在[退款政策](https://www.hostinger.com/legal/refund-policy)中确认条件和例外。"
         ],
@@ -140275,14 +140291,14 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "优惠码 SONAR20",
         "paragraphs": [
-          "在购物车的“Have a coupon code?”栏输入 **SONAR20**：符合条件的新购首期享 20% 折扣，已有账户也适用。12、24、48 个月的方案可享 20%；1 个月的方案是否适用取决于方案本身，付款前请确认购物车里的“Coupon applied”那一行。域名注册不适用，续费按标价收费，没有折扣。条件请看 [Hostinger 优惠码页面](/zh-hans/coupons/hostinger)。代码填在哪里，见[如何使用优惠码 SONAR20](/zh-hans/reviews/hostinger-referral-code-zh-hans)。"
+          "在购物车的“Have a coupon code?”栏输入 **SONAR20**：符合条件的新购首期享 20% 折扣，已有账户也适用。12、24、48 个月的方案可享 20%；1 个月的方案是否适用取决于方案本身，付款前请确认购物车里的“Coupon applied”那一行。域名注册不适用，续费按标价收费，没有折扣。条件请看 [Hostinger 优惠码页面](/zh-hans/coupons/hostinger)。在托管应用，我们的测试（巴西购物车、APP 1、24 个月）中，代码被拒绝。代码填在哪里，见[如何使用优惠码 SONAR20](/zh-hans/reviews/hostinger-referral-code-zh-hans)。"
         ]
       },
       {
         "heading": "三种开始方式：选择一种",
         "bullets": [
           "**在自己的电脑上运行。** 官方 README 要求 Node.js 24.11 或更新版本。在终端中用 node -v 命令确认版本，然后运行 npx paperclipai@latest onboard --yes。界面会在 http://localhost:3100 打开，Postgres 数据库会自动创建。没有服务器费用，但 Paperclip 只在电脑开机时运行。如果您订阅了 Claude 或 Codex，README 也支持用订阅登录而无需 API 密钥，前提是装有 Python 3 和提供商的程序。",
-          "**购买托管版。** 选择“AI 自动化应用”套餐的 24 个月，并在购物车里填入代码 SONAR20。订阅之后，Hostinger 会准备好实例和数据库。您进入面板，连接自己的智能体，再粘贴 AI 密钥（也可以使用 ChatGPT 订阅）。",
+          "**购买托管版。** 选择托管应用套餐（APP 1 最小）的 24 个月。SONAR20 在我们的测试中被拒绝。订阅之后，Hostinger 会准备好实例和数据库。您进入面板，连接自己的智能体，再粘贴 AI 密钥（也可以使用 ChatGPT 订阅）。",
           "**或者购买带 Docker 的 VPS。** 选择 KVM 套餐（KVM 1 最便宜），并在应用列表中选择 Paperclip，Hostinger 会一键安装。通过面板里的 Docker Manager，您可以打开 Paperclip、填入密钥，并用一个按钮更新版本。服务器的安全、密码和系统更新仍由您负责。"
         ]
       },
@@ -140300,6 +140316,7 @@ const reviewsChunk0: unknown[] = [
           "Paperclip 可靠吗？ 可以核实的是：代码是公开的，仓库指明 Paperclip 团队（版权声明中为 Paperclip Labs, Inc.）为负责方，安全漏洞通过 GitHub 上的官方渠道报告。",
           "需要 API 密钥吗？ 大多数情况下需要。托管版可以使用 OpenAI、Anthropic、Gemini 或 Cursor 的 API 密钥，或有效的 ChatGPT 订阅；VPS 则要求您自带密钥。在电脑上运行时，README 也支持 Claude 或 Codex 的订阅，无需 API 密钥。",
           "能搭配 Ollama 使用吗？ 取决于您连接的智能体。Paperclip 的 README 没有提到 Ollama，这是一个在自己电脑上运行 AI 模型的程序。例如 OpenClaw 记录了本地模型的用法；而在 Paperclip 中，模型取决于您连接的智能体。",
+          "SONAR20 在托管版能用吗？在我们的测试中不行：巴西购物车里 APP 1、24 个月，代码显示无效。在 VPS 则享有 20% 折扣。",
           "SONAR20 适用于已经是 Hostinger 客户的人吗？适用，限新购：已有账户的人购买新的套餐或产品，同样可享 20% 折扣。已有套餐的续费按标价收费，没有折扣。"
         ]
       }
@@ -140307,7 +140324,7 @@ const reviewsChunk0: unknown[] = [
     "pros": [],
     "cons": [],
     "cta": {
-      "text": "在购物车的优惠码栏输入 SONAR20，或通过本链接进入：首个周期享 20% 折扣。这 20% 适用于所有新购；续费按标价收费，没有折扣。",
+      "text": "在购物车的优惠码栏输入 SONAR20，或通过本链接进入：首个周期享 20% 折扣。这 20% 适用于符合条件的新购，VPS 也一样；托管应用在我们的测试中，代码被拒绝。续费按标价收费，没有折扣。",
       "label": "用 SONAR20 查看套餐",
       "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
       "sponsored": true
@@ -140328,7 +140345,7 @@ const reviewsChunk0: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "如果您想不安装任何东西就让 Paperclip 跑起来，并希望由 Hostinger 负责数据库、更新和备份，选托管版。",
+        "如果您想不安装任何东西就让 Paperclip 跑起来，并希望由 Hostinger 负责数据库和更新，且知道托管版的备份在帮助中心显示为“即将推出”，选托管版。",
         "如果您不知道什么是 root 和 Docker，选托管版。"
       ],
       "skipIf": [
@@ -140373,7 +140390,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Paperclip AI 是什麼、由誰維護、哪些事實可以查證，以及如何在 Hostinger 上執行（代管方案或 VPS）。",
     "publishedAt": "2026年10月21日",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -140385,7 +140402,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "快速解答",
         "paragraphs": [
-          "Paperclip 管理 AI 代理團隊的角色、目標、預算和核准，並用您自己的帳號連接模型。在 [Hostinger](/zh-hant/coupons/hostinger)，主要選擇是讓 Hostinger 管理伺服器的代管方案，還是由自己管理的 VPS。新購時使用代碼 SONAR20 可享 20% 折扣，續約和網域除外。"
+          "Paperclip 管理 AI 代理團隊的角色、目標、預算和核准，並用您自己的帳號連接模型。在 [Hostinger](/zh-hant/coupons/hostinger)，主要選擇是讓 Hostinger 管理伺服器的代管方案，還是由自己管理的 VPS。在我們的測試中，SONAR20 在 VPS 享 20% 折扣，在代管方案被拒絕。"
         ]
       },
       {
@@ -140462,7 +140479,7 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "備份",
-              "Hostinger（依代管方案頁面）",
+              "說明中心顯示為「即將推出」（代管應用）",
               "每週（依 VPS 頁面）"
             ],
             [
@@ -140483,7 +140500,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "**代管方案適合您，如果** 您想不安裝任何東西就讓 Paperclip 跑起來，不知道什麼是 root 和 Docker，並且希望由 Hostinger 負責資料庫、更新和備份。",
+          "**代管方案適合您，如果** 您想不安裝任何東西就讓 Paperclip 跑起來，不知道什麼是 root 和 Docker，並且希望由 Hostinger 負責資料庫和更新（代管方案的備份在說明中心顯示為「即將推出」）。",
           "**VPS 適合您，如果** 您想在同一台伺服器上執行其他程式，例如網站或 n8n（自動化工具），會操作伺服器或想學，並且希望資料庫和設定都在自己掌控之中。",
           "關於退款，VPS 的 180 天規則與[關於 Hostinger 是否可靠的文章](/zh-hant/reviews/hostinger-trust-guide-zh-hant)相同，那篇文章解讀了該公司的政策。先前的 VPS 退款適用 180 天的間隔；購買前請在[退款政策](https://www.hostinger.com/legal/refund-policy)中確認條件與例外。"
         ],
@@ -140499,14 +140516,14 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "優惠碼 SONAR20",
         "paragraphs": [
-          "在購物車的「Have a coupon code?」欄位輸入 **SONAR20**：符合資格的新購買首期享 20% 折扣，既有帳號也適用。12、24、48 個月的方案可享 20%；1 個月的方案是否適用取決於方案本身，付款前請確認購物車裡的「Coupon applied」那一行。網域註冊不適用，續訂按定價計算，沒有折扣。條件請看 [Hostinger 優惠碼頁面](/zh-hant/coupons/hostinger)。代碼填在哪裡，請見[如何使用優惠碼 SONAR20](/zh-hant/reviews/hostinger-referral-code-zh-hant)。"
+          "在購物車的「Have a coupon code?」欄位輸入 **SONAR20**：符合資格的新購買首期享 20% 折扣，既有帳號也適用。12、24、48 個月的方案可享 20%；1 個月的方案是否適用取決於方案本身，付款前請確認購物車裡的「Coupon applied」那一行。網域註冊不適用，續訂按定價計算，沒有折扣。條件請看 [Hostinger 優惠碼頁面](/zh-hant/coupons/hostinger)。在代管應用，我們的測試（巴西購物車、APP 1、24 個月）中，代碼被拒絕。代碼填在哪裡，請見[如何使用優惠碼 SONAR20](/zh-hant/reviews/hostinger-referral-code-zh-hant)。"
         ]
       },
       {
         "heading": "三種開始方式：選擇一種",
         "bullets": [
           "**在自己的電腦上執行。** 官方 README 要求 Node.js 24.11 或更新版本。在終端機中用 node -v 指令確認版本，然後執行 npx paperclipai@latest onboard --yes。介面會在 http://localhost:3100 開啟，Postgres 資料庫會自動建立。沒有伺服器費用，但 Paperclip 只在電腦開機時執行。如果您訂閱了 Claude 或 Codex，README 也支援用訂閱登入而不需要 API 金鑰，前提是裝有 Python 3 和供應商的程式。",
-          "**購買代管方案。** 選擇「AI 自動化應用」方案的 24 個月，並在購物車裡填入代碼 SONAR20。訂閱之後，Hostinger 會準備好實例和資料庫。您進入面板，連接自己的代理，再貼上 AI 金鑰（也可以使用 ChatGPT 訂閱）。",
+          "**購買代管方案。** 選擇代管應用方案（APP 1 最小）的 24 個月。SONAR20 在我們的測試中被拒絕。訂閱之後，Hostinger 會準備好實例和資料庫。您進入面板，連接自己的代理，再貼上 AI 金鑰（也可以使用 ChatGPT 訂閱）。",
           "**或者購買附 Docker 的 VPS。** 選擇 KVM 方案（KVM 1 最便宜），並在應用程式清單中選擇 Paperclip，Hostinger 會一鍵安裝。透過面板裡的 Docker Manager，您可以開啟 Paperclip、填入金鑰，並用一個按鈕更新版本。伺服器的安全、密碼和系統更新仍由您負責。"
         ]
       },
@@ -140524,6 +140541,7 @@ const reviewsChunk0: unknown[] = [
           "Paperclip 可靠嗎？ 可以查證的是：程式碼是公開的，儲存庫指明 Paperclip 團隊（著作權聲明中為 Paperclip Labs, Inc.）為負責方，安全漏洞透過 GitHub 上的官方管道回報。",
           "需要 API 金鑰嗎？ 大多數情況下需要。代管方案可以使用 OpenAI、Anthropic、Gemini 或 Cursor 的 API 金鑰，或有效的 ChatGPT 訂閱；VPS 則要求您自備金鑰。在電腦上執行時，README 也支援 Claude 或 Codex 的訂閱，不需要 API 金鑰。",
           "能搭配 Ollama 使用嗎？ 取決於您連接的代理。Paperclip 的 README 沒有提到 Ollama，這是一個在自己電腦上執行 AI 模型的程式。例如 OpenClaw 記錄了本機模型的用法；而在 Paperclip 中，模型取決於您連接的代理。",
+          "SONAR20 在託管版能用嗎？在我們的測試中不行：巴西購物車裡 APP 1、24 個月，代碼顯示無效。在 VPS 則享有 20% 折扣。",
           "SONAR20 適用於已是 Hostinger 客戶的人嗎？適用，限新購買：已有帳號的人購買新方案或新產品，同樣享有 20% 折扣。已有方案的續約按定價計算，沒有折扣。"
         ]
       }
@@ -140531,7 +140549,7 @@ const reviewsChunk0: unknown[] = [
     "pros": [],
     "cons": [],
     "cta": {
-      "text": "在購物車的優惠碼欄輸入 SONAR20，或透過本文連結進入：首期享 20% 折扣。SONAR20 的 20% 折扣適用於每一筆新購買；續約按定價計算，沒有折扣。",
+      "text": "在購物車的優惠碼欄輸入 SONAR20，或透過本文連結進入：首期享 20% 折扣。SONAR20 的 20% 折扣適用於符合資格的新購買，VPS 也一樣；代管應用在我們的測試中，代碼被拒絕。續約按定價計算，沒有折扣。",
       "label": "用 SONAR20 查看方案",
       "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
       "sponsored": true
@@ -140552,7 +140570,7 @@ const reviewsChunk0: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "如果您想不安裝任何東西就讓 Paperclip 跑起來，並希望由 Hostinger 負責資料庫、更新和備份，選代管方案。",
+        "如果您想不安裝任何東西就讓 Paperclip 跑起來，並希望由 Hostinger 負責資料庫和更新，且知道代管方案的備份在說明中心顯示為「即將推出」，選代管方案。",
         "如果您不知道什麼是 root 和 Docker，選代管方案。"
       ],
       "skipIf": [
@@ -140597,7 +140615,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Paperclip na Hostinger, com o cupom SONAR20 de 20% OFF: o que é, quem mantém e se vale o gerenciado ou o VPS.",
     "publishedAt": "21 de outubro de 2026",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/hostinger/paperclip-ai-hostinger-capa-pt-v2.webp",
@@ -140608,7 +140626,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O Paperclip organiza equipes de agentes de IA, com papéis, metas, orçamento e aprovações, ligadas aos modelos pelas suas próprias contas. Na [Hostinger](/cupons/hostinger), a escolha principal é quem administra o servidor: a empresa, no gerenciado, ou você, no VPS. O código SONAR20 dá 20% na compra nova, fora renovação e domínio."
+          "O Paperclip organiza equipes de agentes de IA, com papéis, metas, orçamento e aprovações, ligadas aos modelos pelas suas próprias contas. Na [Hostinger](/cupons/hostinger), a escolha principal é quem administra o servidor: a empresa, no gerenciado, ou você, no VPS. No nosso teste, o SONAR20 deu 20% no VPS e foi recusado no gerenciado."
         ]
       },
       {
@@ -140685,7 +140703,7 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "Backups",
-              "A Hostinger, segundo a página do gerenciado",
+              "Aparecem como “em breve” na central de ajuda dos aplicativos gerenciados",
               "Semanais, segundo a página do VPS"
             ],
             [
@@ -140706,7 +140724,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "**O gerenciado serve para você se** quer o Paperclip funcionando sem instalar nada, não sabe o que é root nem Docker, e prefere que a Hostinger cuide do banco, das atualizações e dos backups.",
+          "**O gerenciado serve para você se** quer o Paperclip funcionando sem instalar nada, não sabe o que é root nem Docker, e prefere que a Hostinger cuide do banco e das atualizações (o backup do gerenciado aparece como “em breve” na central de ajuda).",
           "**O VPS serve para você se** quer rodar outros programas no mesmo servidor, como um site ou um n8n (ferramenta de automação), sabe mexer num servidor ou quer aprender, e quer ter o banco e a configuração sob seu controle.",
           "Sobre o reembolso, a regra dos 180 dias para VPS é a mesma do [artigo sobre a confiança na Hostinger](/reviews/hostinger-e-confiavel), que lê a política da empresa. Há um intervalo de 180 dias aplicável a reembolsos de VPS anteriores; confira as condições e exclusões na [política de reembolso](https://www.hostinger.com/legal/refund-policy) antes de contratar."
         ],
@@ -140716,7 +140734,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Quanto custa",
         "paragraphs": [
-          "O gerenciado é o plano “Apps de automação com IA”, com o mesmo preço para o OpenClaw, o Hermes Agent e o Paperclip: os valores abaixo são de planos de 24 meses, de 21/10/2026."
+          "O gerenciado usa os planos de aplicativos gerenciados (APP 1 a APP 4), com o mesmo preço para o OpenClaw, o Hermes Agent, o Paperclip e o n8n, um app por plano. Os valores abaixo são de planos de 24 meses, em 29/11/2026, com a Black Friday; no gerenciado, o SONAR20 foi recusado no nosso teste no carrinho."
         ],
         "comparisonTable": {
           "headers": [
@@ -140727,10 +140745,10 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
-              "Gerenciado (Apps de automação com IA)",
-              "R$ 24,99/mês",
-              "R$ 19,99/mês",
-              "R$ 59,99/mês"
+              "Gerenciado (APP 1)",
+              "R$ 26,99/mês",
+              "Recusado",
+              "R$ 49,99/mês"
             ],
             [
               "VPS KVM 1 (1 vCPU, 4 GB, 50 GB)",
@@ -140766,14 +140784,14 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Cupom SONAR20",
         "paragraphs": [
-          "Digite **SONAR20** no campo \"Tem um cupom de desconto?\" do carrinho: 20% no primeiro período de uma compra nova elegível, inclusive para quem já tem conta. Nos ciclos de 12, 24 e 48 meses os 20% entram; no ciclo de 1 mês, depende do plano (no teste de 23/11/2026, o cupom entrou no Cloud Startup e foi recusado no Single e no Premium), então confira a linha \"Cupom aplicado\" antes de pagar. Registro de domínio fica fora e a renovação sai pelo preço de tabela, sem desconto. Confira as condições na [página da Hostinger](/cupons/hostinger). Onde colar o código está em [como usar o cupom SONAR20](/reviews/cupom-hostinger-indicacao)."
+          "Digite **SONAR20** no campo \"Tem um cupom de desconto?\" do carrinho: 20% no primeiro período de uma compra nova elegível, inclusive para quem já tem conta. Nos ciclos de 12, 24 e 48 meses os 20% entram; no ciclo de 1 mês, depende do plano (no teste de 23/11/2026, o cupom entrou no Cloud Startup e foi recusado no Single e no Premium), então confira a linha \"Cupom aplicado\" antes de pagar. Registro de domínio fica fora e a renovação sai pelo preço de tabela, sem desconto. Nos aplicativos gerenciados, o código foi recusado no nosso teste no carrinho do APP 1 de 24 meses. Confira as condições na [página da Hostinger](/cupons/hostinger). Onde colar o código está em [como usar o cupom SONAR20](/reviews/cupom-hostinger-indicacao)."
         ]
       },
       {
         "heading": "Três formas de começar: escolha uma",
         "bullets": [
           "**Rodar no seu computador.** O README oficial pede Node.js 24.11 ou mais novo. Confira a versão com o comando node -v no terminal e depois rode npx paperclipai@latest onboard --yes. A interface abre em http://localhost:3100, e o banco Postgres é criado sozinho. Não há custo de servidor, mas o Paperclip só roda enquanto o computador estiver ligado. Se você assina o Claude ou o Codex, o README também aceita entrar pela assinatura, sem chave de API, com o Python 3 e o programa do provedor instalados.",
-          "**Contratar o gerenciado.** Assine o plano “Apps de automação com IA” com 24 meses, com o código SONAR20 no carrinho. Depois da assinatura, a Hostinger prepara a instância e o banco. Você entra no painel, conecta seus agentes e cola a chave de IA (ou usa a assinatura do ChatGPT).",
+          "**Contratar o gerenciado.** Assine um plano de aplicativos gerenciados (o APP 1 é o menor) com 24 meses; o SONAR20 foi recusado nele no nosso teste. Depois da assinatura, a Hostinger prepara a instância e o banco. Você entra no painel, conecta seus agentes e cola a chave de IA (ou usa a assinatura do ChatGPT).",
           "**Ou contratar um VPS com Docker.** Escolha um plano KVM (o KVM 1 é o mais barato) e, na lista de aplicativos, o Paperclip, que a Hostinger instala com um clique. Pelo Gerenciador Docker do painel você abre o Paperclip, coloca as chaves e atualiza a versão com um botão. A segurança do servidor, as senhas e as atualizações do sistema continuam sendo suas."
         ]
       },
@@ -140791,13 +140809,14 @@ const reviewsChunk0: unknown[] = [
           "Paperclip é confiável? Dá para conferir que o código é público, que o repositório indica a equipe Paperclip (Paperclip Labs, Inc. no aviso de copyright) como responsável, e que as falhas de segurança são reportadas por um canal oficial no GitHub.",
           "Precisa de chave de API? Na maioria dos casos, sim. No gerenciado, a Hostinger aceita a chave de API da OpenAI, da Anthropic, do Gemini ou do Cursor, ou uma assinatura ativa do ChatGPT. No VPS, a página pede que você traga as suas chaves. No computador, o README também aceita a assinatura de Claude ou de Codex, sem chave de API.",
           "Roda com Ollama? Depende do agente que você conecta. O README do Paperclip não cita o Ollama, um programa para rodar modelo de IA no próprio computador. O OpenClaw, por exemplo, documenta modelos locais; no Paperclip, o modelo fica com o agente que você conecta.",
+          "O SONAR20 vale no gerenciado? Não no nosso teste: no carrinho do APP 1 de 24 meses, o código voltou como inválido. No VPS, os 20% entraram.",
           "O SONAR20 vale para quem já é cliente da Hostinger? Sim, em compra nova: quem já tem conta e contrata um plano ou produto novo também ganha os 20%. A renovação de um plano que você já tem sai pelo preço de tabela, sem desconto."
         ]
       }
     ],
     "decision": {
       "takeIf": [
-        "quer o Paperclip funcionando sem instalar nada e prefere que a Hostinger cuide do banco, das atualizações e dos backups: o gerenciado.",
+        "quer o Paperclip funcionando sem instalar nada e prefere que a Hostinger cuide do banco e das atualizações, sabendo que o backup do gerenciado ainda aparece como “em breve”: o gerenciado.",
         "não sabe o que é root nem Docker: o gerenciado resolve isso."
       ],
       "skipIf": [
@@ -140808,7 +140827,7 @@ const reviewsChunk0: unknown[] = [
     "pros": [],
     "cons": [],
     "cta": {
-      "text": "Use o código SONAR20 no campo de cupom do carrinho, ou entre pelo link: 20% no primeiro período. Os 20% valem em toda compra nova; a renovação sai pelo preço de tabela, sem desconto.",
+      "text": "Use o código SONAR20 no campo de cupom do carrinho, ou entre pelo link: 20% no primeiro período de uma compra nova elegível, como o VPS. Nos aplicativos gerenciados, o código foi recusado no nosso teste; a renovação sai pelo preço de tabela, sem desconto.",
       "label": "Ver os planos com o SONAR20",
       "url": "https://www.hostinger.com/br?REFERRALCODE=SONAR20",
       "sponsored": true
@@ -140864,7 +140883,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Paperclip AI: qué es, quién lo mantiene, qué se puede comprobar y cómo ejecutarlo en Hostinger, gestionado o VPS.",
     "publishedAt": "21 de octubre de 2026",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -140876,7 +140895,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Respuesta rápida",
         "paragraphs": [
-          "Paperclip organiza equipos de agentes de IA con roles, metas, presupuesto y aprobaciones, conectados a los modelos con tus propias cuentas. En [Hostinger](/es/coupons/hostinger), la decisión principal es quién administra el servidor: Hostinger en el gestionado o tú en un VPS. El código SONAR20 da un 20% en compra nueva, sin renovaciones ni dominios."
+          "Paperclip organiza equipos de agentes de IA con roles, metas, presupuesto y aprobaciones, conectados a los modelos con tus propias cuentas. En [Hostinger](/es/coupons/hostinger), la decisión principal es quién administra el servidor: Hostinger en el gestionado o tú en un VPS. En nuestra prueba en el carrito brasileño, SONAR20 dio 20 % en el VPS y se rechazó en el gestionado."
         ]
       },
       {
@@ -140953,7 +140972,7 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "Copias de seguridad",
-              "Hostinger, según la página del gestionado",
+              "Aparecen como “próximamente” en el centro de ayuda de las aplicaciones gestionadas",
               "Semanales, según la página del VPS"
             ],
             [
@@ -140974,7 +140993,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "**El gestionado es para ti si** quieres Paperclip funcionando sin instalar nada, no sabes qué es root ni Docker, y prefieres que Hostinger se ocupe de la base de datos, las actualizaciones y las copias de seguridad.",
+          "**El gestionado es para ti si** quieres Paperclip funcionando sin instalar nada, no sabes qué es root ni Docker, y prefieres que Hostinger se ocupe de la base de datos y de las actualizaciones (la copia de seguridad del gestionado aparece como “próximamente” en el centro de ayuda).",
           "**El VPS es para ti si** quieres ejecutar otros programas en el mismo servidor, como un sitio web o n8n (una herramienta de automatización), sabes manejar un servidor o quieres aprender, y quieres tener la base de datos y la configuración bajo tu control.",
           "Sobre el reembolso, la regla de los 180 días para el VPS es la misma del [artículo sobre la confianza en Hostinger](/es/reviews/hostinger-es-confiable), que lee la política de la empresa. Se aplica un intervalo de 180 días a los reembolsos de VPS anteriores; revisa las condiciones y exclusiones en la [política de reembolso](https://www.hostinger.com/legal/refund-policy) antes de contratar."
         ],
@@ -140990,14 +141009,14 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Cupón SONAR20",
         "paragraphs": [
-          "Introduce **SONAR20** en el campo \"Have a coupon code?\" del carrito: 20 % en el primer periodo de una compra nueva elegible, también con cuenta existente. En los ciclos de 12, 24 y 48 meses entran los 20 %; en los planes de 1 mes la aceptación depende del plan, así que comprueba la línea \"Coupon applied\" del carrito antes de pagar. El registro de dominios queda fuera y la renovación se cobra al precio de lista, sin descuento. Consulta las condiciones en la [página de Hostinger](/es/coupons/hostinger). Dónde pegar el código está en [cómo usar el cupón SONAR20](/es/reviews/cupon-hostinger-codigo-de-referido)."
+          "Introduce **SONAR20** en el campo \"Have a coupon code?\" del carrito: 20 % en el primer periodo de una compra nueva elegible, también con cuenta existente. En los ciclos de 12, 24 y 48 meses entran los 20 %; en los planes de 1 mes la aceptación depende del plan, así que comprueba la línea \"Coupon applied\" del carrito antes de pagar. El registro de dominios queda fuera y la renovación se cobra al precio de lista, sin descuento. En el gestionado, el código se rechazó en nuestra prueba en el carrito brasileño del APP 1 de 24 meses. Consulta las condiciones en la [página de Hostinger](/es/coupons/hostinger). Dónde pegar el código está en [cómo usar el cupón SONAR20](/es/reviews/cupon-hostinger-codigo-de-referido)."
         ]
       },
       {
         "heading": "Tres formas de empezar: elige una",
         "bullets": [
           "**Ejecutarlo en tu computadora.** El README oficial pide Node.js 24.11 o más nuevo. Comprueba la versión con el comando node -v en la terminal y después ejecuta npx paperclipai@latest onboard --yes. La interfaz se abre en http://localhost:3100, y la base de datos Postgres se crea sola. No hay costo de servidor, pero Paperclip solo funciona mientras la computadora esté encendida. Si tienes una suscripción a Claude o a Codex, el README también acepta entrar con la suscripción, sin clave de API, con Python 3 y el programa del proveedor instalados.",
-          "**Contratar el gestionado.** Suscríbete al plan “Aplicaciones de automatización con IA” por 24 meses con el código SONAR20 en el carrito. Después de la suscripción, Hostinger prepara la instancia y la base de datos. Entras al panel, conectas tus agentes y pegas una clave de IA (o usas la suscripción de ChatGPT).",
+          "**Contratar el gestionado.** Suscríbete a un plan de aplicaciones gestionadas (el APP 1 es el más pequeño) por 24 meses; SONAR20 se rechazó en él en nuestra prueba. Después de la suscripción, Hostinger prepara la instancia y la base de datos. Entras al panel, conectas tus agentes y pegas una clave de IA (o usas la suscripción de ChatGPT).",
           "**O contratar un VPS con Docker.** Elige un plan KVM (el KVM 1 es el más barato) y, en la lista de aplicaciones, Paperclip, que Hostinger instala con un clic. Desde el Docker Manager del panel abres Paperclip, pones las claves y actualizas la versión con un botón. La seguridad del servidor, las contraseñas y las actualizaciones del sistema siguen siendo tuyas."
         ]
       },
@@ -141015,6 +141034,7 @@ const reviewsChunk0: unknown[] = [
           "¿Paperclip es confiable? Se puede comprobar que el código es público, que el repositorio indica al equipo de Paperclip (Paperclip Labs, Inc. en el aviso de copyright) como responsable, y que las fallas de seguridad se reportan por un canal oficial en GitHub.",
           "¿Necesita clave de API? En la mayoría de los casos, sí. En el gestionado, Hostinger acepta una clave de API de OpenAI, Anthropic, Gemini o Cursor, o una suscripción activa de ChatGPT. En el VPS, la página pide que traigas tus claves. En la computadora, el README también acepta la suscripción de Claude o de Codex, sin clave de API.",
           "¿Funciona con Ollama? Depende del agente que conectes. El README de Paperclip no menciona Ollama, un programa para ejecutar un modelo de IA en la propia computadora. OpenClaw, por ejemplo, documenta modelos locales; en Paperclip, el modelo queda con el agente que conectes.",
+          "¿SONAR20 vale en el gestionado? No en nuestra prueba: en el carrito brasileño del APP 1 de 24 meses, el código volvió como inválido. En el VPS, el 20 % se aplicó.",
           "¿El SONAR20 vale para quien ya es cliente de Hostinger? Sí, en compra nueva: quien ya tiene cuenta y contrata un plan o producto nuevo también obtiene el 20 %. La renovación de un plan que ya tienes se cobra al precio de lista, sin descuento."
         ]
       }
@@ -141022,7 +141042,7 @@ const reviewsChunk0: unknown[] = [
     "pros": [],
     "cons": [],
     "cta": {
-      "text": "Usa el código SONAR20 en el campo de cupón del carrito, o entra por el enlace: 20 % en el primer período. Los 20 % se aplican a toda compra nueva; la renovación se cobra al precio de lista, sin descuento.",
+      "text": "Usa el código SONAR20 en el campo de cupón del carrito, o entra por el enlace: 20 % en el primer período de una compra nueva elegible, como en el VPS. En el gestionado, el código se rechazó en nuestra prueba; la renovación se cobra al precio de lista, sin descuento.",
       "label": "Ver los planes con el SONAR20",
       "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
       "sponsored": true
@@ -141043,7 +141063,7 @@ const reviewsChunk0: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "quieres Paperclip funcionando sin instalar nada y prefieres que Hostinger se ocupe de la base de datos, las actualizaciones y las copias de seguridad: te conviene el gestionado.",
+        "quieres Paperclip funcionando sin instalar nada y prefieres que Hostinger se ocupe de la base de datos y de las actualizaciones, sabiendo que la copia de seguridad del gestionado aún aparece como “próximamente”: te conviene el gestionado.",
         "no sabes qué es root ni Docker: el gestionado lo resuelve."
       ],
       "skipIf": [
@@ -318781,7 +318801,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "OpenClaw أم Hermes Agent: الواجهات والذاكرة وتكاليف الذكاء الاصطناعي والاستضافة المُدارة أو VPS. الرمز SONAR20 يمنح خصم 20% على الفترة الأولى من عملية شراء جديدة مؤهلة.",
     "publishedAt": "21 نوفمبر 2026",
     "publishedAtISO": "2026-11-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -318793,7 +318813,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "الإجابة السريعة",
         "paragraphs": [
-          "اختر OpenClaw إذا أردت قنوات مراسلة كثيرة وتطبيقات أصلية للهاتف والحاسوب، واختر Hermes Agent إذا أردت وكيلًا يتعلم من الاستخدام. البرنامجان مجانيان، والخطة المُدارة من [Hostinger](/ar/coupons/hostinger) تخدم أيًّا منهما. وبالرمز SONAR20 تحصل عملية الشراء الجديدة على خصم 20%، أما التجديدات والنطاقات فلا."
+          "اختر OpenClaw إذا أردت قنوات مراسلة كثيرة وتطبيقات أصلية للهاتف والحاسوب، واختر Hermes Agent إذا أردت وكيلًا يتعلم من الاستخدام. البرنامجان مجانيان، والخطة المُدارة من [Hostinger](/ar/coupons/hostinger) تخدم أيًّا منهما. وفي اختبارنا منح SONAR20 خصم 20% على VPS ورُفض في المُدار."
         ]
       },
       {
@@ -318878,7 +318898,7 @@ const reviewsChunk2: unknown[] = [
         ],
         "bullets": [
           "**الخادم أو الخطة المُدارة.** يمكنك تشغيل الوكيل على حاسوبك، أو استئجار VPS وإدارته بنفسك، أو التعاقد على تثبيت وصيانة مُدارين. قارن الموارد ومسؤولية التشغيل: الذاكرة وحدها لا تضمن أن يعمل الحِمل دون تعثّر.",
-          "**على Hostinger.** يظهر OpenClaw وHermes Agent في خطة تطبيقات أتمتة الذكاء الاصطناعي نفسها. وخيارات الخطط في الجدول أدناه.",
+          "**على Hostinger.** يظهر OpenClaw وHermes Agent على خطط التطبيقات المُدارة نفسها (APP 1 إلى APP 4)، تطبيق واحد لكل خطة. وخيارات الخطط في الجدول أدناه.",
           "**نموذج الذكاء الاصطناعي.** يستخدم المساعد نموذجًا خارجيًا للرد. وتعتمد التكلفة على النموذج الذي تختاره وعدد المحادثات، وطرق الدفع في قسم «قبل أن تثبّت». وفي Nous Portal لا يُذكر السعر في صفحة المشروع."
         ],
         "postParagraphs": [
@@ -318934,7 +318954,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "أين تشغّله على Hostinger",
         "paragraphs": [
-          "الخطة المُدارة تصلح لكليهما. ويبيّن الجدول الخادم في كل خيار؛ والأسعار تتغير مع حملة الجمعة البيضاء، فتحقق من سلة الشراء."
+          "الخطة المُدارة تصلح لكليهما، وهي الخطة نفسها، تطبيق واحد لكل خطة. ويبيّن الجدول الخادم في كل خيار؛ والأسعار تتغير مع حملة الجمعة البيضاء، فتحقق من سلة الشراء."
         ],
         "comparisonTable": {
           "headers": [
@@ -318943,7 +318963,7 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
-              "مُدارة (تطبيقات أتمتة الذكاء الاصطناعي)",
+              "مُدارة (APP 1)",
               "تثبّت Hostinger وتحدّث وتصون"
             ],
             [
@@ -318973,7 +318993,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "كوبون SONAR20",
         "paragraphs": [
-          "أدخل **SONAR20** في حقل \"Have a coupon code?\" في السلة: خصم 20% على الفترة الأولى من عملية شراء جديدة مؤهلة، حتى مع حساب قائم. في فترات 12 و24 و48 شهرًا يُطبَّق خصم 20%؛ أما في خطط الشهر الواحد فيعتمد القبول على الخطة، لذا تحقق من سطر \"Coupon applied\" في السلة قبل الدفع. يُستثنى تسجيل النطاقات، ويُحتسب التجديد بالسعر المعلن دون خصم. راجع [صفحة كوبون Hostinger](/ar/coupons/hostinger) للاطلاع على الشروط.",
+          "أدخل **SONAR20** في حقل \"Have a coupon code?\" في السلة: خصم 20% على الفترة الأولى من عملية شراء جديدة مؤهلة، حتى مع حساب قائم. في فترات 12 و24 و48 شهرًا يُطبَّق خصم 20%؛ أما في خطط الشهر الواحد فيعتمد القبول على الخطة، لذا تحقق من سطر \"Coupon applied\" في السلة قبل الدفع. يُستثنى تسجيل النطاقات، ويُحتسب التجديد بالسعر المعلن دون خصم. وفي التطبيقات المُدارة رُفض الرمز في اختبارنا (سلة البرازيل، APP 1، 24 شهرًا). راجع [صفحة كوبون Hostinger](/ar/coupons/hostinger) للاطلاع على الشروط.",
           "ومكان لصق الرمز في [كيف تستخدم كوبون SONAR20](/ar/reviews/hostinger-referral-code-ar)."
         ]
       },
@@ -318986,6 +319006,7 @@ const reviewsChunk2: unknown[] = [
           "هل يلزم أن تعرف البرمجة؟ لإعداد الخطة المُدارة، لا: تختار القنوات وتلصق الرمز. وعلى VPS تحتاج إلى أساسيات الخوادم، مثل root وDocker والتحديثات. والبرمجة لا تدخل إلا إذا أردت تعديل شيفرة المشروع.",
           "هل هو آمن؟ يعتمد على طريقة استخدامه. تطلب سياستا الأمان العناية نفسها: استخدام من شخص موثوق واحد أو فريق يثق بعضه ببعض، ودون تعريض مباشر للإنترنت، ومراجعة كل ما تثبّته من جهات خارجية.",
           "أيهما أختار إذا كنت أستخدم Claude Code بالفعل؟ Claude Code أداة للبرمجة في الطرفية ولا تحل محل أيٍّ منهما. وكلاهما يقبل مفتاح Anthropic: يدرج OpenClaw شركة Anthropic بين مزوّديه، ويدرج README الخاص بـ Hermes Agent مفتاح Anthropic بين أسراره. وإذا أردت وكيلًا يتعلم من الاستخدام فـ Hermes Agent أنسب. وإذا أردت قنوات كثيرة وتطبيقًا للهاتف فـ OpenClaw.",
+          "هل يعمل SONAR20 في المُدار؟ ليس في اختبارنا: في سلة البرازيل، APP 1 لمدة 24 شهرًا، ظهر الرمز غير صالح. وفي VPS دخل الخصم 20%.",
           "هل يستطيع عملاء Hostinger الحاليون استخدام SONAR20؟ نعم، في عملية شراء جديدة مؤهلة بالحساب نفسه؛ ويُستثنى تجديد الخدمة الحالية. ويمنح خصم 20% على الفترة الأولى، ويُستثنى أيضًا تسجيل النطاقات. تحقق من إجمالي السلة."
         ]
       }
@@ -319628,7 +319649,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Paperclip AI: ما هو ومن يتولى صيانته وما يمكنك التحقق منه وكيف تشغّله على Hostinger، مُدارًا أو على VPS.",
     "publishedAt": "21 نوفمبر 2026",
     "publishedAtISO": "2026-11-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -319640,7 +319661,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "الإجابة السريعة",
         "paragraphs": [
-          "ينظّم Paperclip فرقًا من وكلاء الذكاء الاصطناعي بأدوار وأهداف وميزانيات وموافقات، متصلة بالنماذج عبر حساباتك الخاصة. وعلى [Hostinger](/ar/coupons/hostinger) يكون الخيار الرئيسي هو من يدير الخادم: Hostinger في الاستضافة المُدارة، أو أنت على VPS. يمنح الرمز SONAR20 خصم 20% على المشتريات الجديدة، لا على التجديدات ولا النطاقات."
+          "ينظّم Paperclip فرقًا من وكلاء الذكاء الاصطناعي بأدوار وأهداف وميزانيات وموافقات، متصلة بالنماذج عبر حساباتك الخاصة. وعلى [Hostinger](/ar/coupons/hostinger) يكون الخيار الرئيسي هو من يدير الخادم: Hostinger في الاستضافة المُدارة، أو أنت على VPS. وفي اختبارنا منح SONAR20 خصم 20% على VPS ورُفض في المُدار."
         ]
       },
       {
@@ -319717,7 +319738,7 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "النسخ الاحتياطية",
-              "Hostinger، بحسب صفحة الخيار المُدار",
+              "تظهر «قريبًا» في مركز المساعدة (التطبيقات المُدارة)",
               "أسبوعية، بحسب صفحة VPS"
             ],
             [
@@ -319738,7 +319759,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "**الخيار المُدار مناسب لك إذا** أردت تشغيل Paperclip دون تثبيت أي شيء، ولا تعرف ما هو root أو Docker، وتفضّل أن تتولى Hostinger قاعدة البيانات والتحديثات والنسخ الاحتياطية.",
+          "**الخيار المُدار مناسب لك إذا** أردت تشغيل Paperclip دون تثبيت أي شيء، ولا تعرف ما هو root أو Docker، وتفضّل أن تتولى Hostinger قاعدة البيانات والتحديثات (والنسخ الاحتياطي في المُدار يظهر «قريبًا» في مركز المساعدة).",
           "**وVPS مناسب لك إذا** أردت تشغيل برامج أخرى على الخادم نفسه، مثل موقع أو n8n (أداة أتمتة)، وكنت ملمًّا بالخوادم أو تريد التعلم، وتريد قاعدة البيانات والإعدادات تحت سيطرتك.",
           "وفي الاسترداد، قاعدة الـ 180 يومًا لـ VPS هي نفسها الواردة في [المقال عن الثقة في Hostinger](/ar/reviews/hostinger-trust-guide-ar)، الذي يقرأ سياسة الشركة. وتسري فترة 180 يومًا على عمليات استرداد VPS السابقة؛ فراجع الشروط والاستثناءات في [سياسة الاسترداد](https://www.hostinger.com/legal/refund-policy) قبل الشراء."
         ],
@@ -319754,14 +319775,14 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "كوبون SONAR20",
         "paragraphs": [
-          "أدخل **SONAR20** في حقل \"Have a coupon code?\" في السلة: خصم 20% على الفترة الأولى من عملية شراء جديدة مؤهلة، حتى مع حساب قائم. في فترات 12 و24 و48 شهرًا يُطبَّق خصم 20%؛ أما في خطط الشهر الواحد فيعتمد القبول على الخطة، لذا تحقق من سطر \"Coupon applied\" في السلة قبل الدفع. يُستثنى تسجيل النطاقات، ويُحتسب التجديد بالسعر المعلن دون خصم. راجع [صفحة كوبون Hostinger](/ar/coupons/hostinger) للاطلاع على الشروط. ومكان لصق الرمز مشروح في [كيف تستخدم كوبون SONAR20](/ar/reviews/hostinger-referral-code-ar)."
+          "أدخل **SONAR20** في حقل \"Have a coupon code?\" في السلة: خصم 20% على الفترة الأولى من عملية شراء جديدة مؤهلة، حتى مع حساب قائم. في فترات 12 و24 و48 شهرًا يُطبَّق خصم 20%؛ أما في خطط الشهر الواحد فيعتمد القبول على الخطة، لذا تحقق من سطر \"Coupon applied\" في السلة قبل الدفع. يُستثنى تسجيل النطاقات، ويُحتسب التجديد بالسعر المعلن دون خصم. راجع [صفحة كوبون Hostinger](/ar/coupons/hostinger) للاطلاع على الشروط. وفي التطبيقات المُدارة رُفض الرمز في اختبارنا (سلة البرازيل، APP 1، 24 شهرًا). ومكان لصق الرمز مشروح في [كيف تستخدم كوبون SONAR20](/ar/reviews/hostinger-referral-code-ar)."
         ]
       },
       {
         "heading": "ثلاث طرق للبدء: اختر واحدة",
         "bullets": [
           "**شغّله على حاسوبك.** يتطلب README الرسمي Node.js 24.11 أو أحدث. تحقق من الإصدار بالأمر node -v في الطرفية، ثم نفّذ npx paperclipai@latest onboard --yes. وتُفتح الواجهة على http://localhost:3100، وتُنشأ قاعدة بيانات Postgres من تلقاء نفسها. لا تكلفة للخادم، لكن Paperclip لا يعمل إلا ما دام حاسوبك مشغّلًا. وإذا كنت مشتركًا في Claude أو Codex، فيتيح README أيضًا تسجيل الدخول عبر الاشتراك، دون مفتاح API، مع تثبيت Python 3 وبرنامج المزوّد.",
-          "**اشترك في الخيار المُدار.** اشترك في خطة «تطبيقات أتمتة الذكاء الاصطناعي» لمدة 24 شهرًا، مع الرمز SONAR20 في السلة. وبعد الاشتراك تجهّز Hostinger النسخة وقاعدة البيانات. تسجّل الدخول إلى اللوحة وتربط وكلاءك وتلصق مفتاح الذكاء الاصطناعي (أو تستخدم اشتراك ChatGPT).",
+          "**اشترك في الخيار المُدار.** اشترك في خطة التطبيقات المُدارة (APP 1 الأصغر) لمدة 24 شهرًا. رُفض الرمز SONAR20 في اختبارنا. وبعد الاشتراك تجهّز Hostinger النسخة وقاعدة البيانات. تسجّل الدخول إلى اللوحة وتربط وكلاءك وتلصق مفتاح الذكاء الاصطناعي (أو تستخدم اشتراك ChatGPT).",
           "**أو احصل على VPS مع Docker.** اختر خطة KVM (وأرخصها KVM 1)، ومن قائمة التطبيقات اختر Paperclip، وتثبّته Hostinger بنقرة واحدة. ومن Docker Manager في اللوحة تفتح Paperclip وتدخل المفاتيح وتحدّث الإصدار بزر. وأمان الخادم وكلمات المرور وتحديثات النظام تبقى عليك."
         ]
       },
@@ -319779,6 +319800,7 @@ const reviewsChunk2: unknown[] = [
           "هل Paperclip موثوق؟ ما يمكنك التحقق منه أن الشيفرة عامة، وأن المستودع يسمّي فريق Paperclip (Paperclip Labs, Inc. في إشعار حقوق النشر) مسؤولًا، وأن الثغرات الأمنية يُبلَّغ عنها عبر قناة رسمية على GitHub.",
           "هل يحتاج إلى مفتاح API؟ في معظم الحالات، نعم. في الخيار المُدار تقبل Hostinger مفتاح API من OpenAI أو Anthropic أو Gemini أو Cursor، أو اشتراكًا فعّالًا في ChatGPT. وعلى VPS تطلب الصفحة أن تحضر مفاتيحك الخاصة. وعلى حاسوبك يقبل README أيضًا اشتراك Claude أو Codex، دون مفتاح API.",
           "هل يعمل مع Ollama؟ يتوقف على الوكيل الذي تربطه. لا يذكر README الخاص بـ Paperclip برنامج Ollama، وهو برنامج لتشغيل نموذج ذكاء اصطناعي على حاسوبك. فمثلًا يوثّق OpenClaw النماذج المحلية؛ وفي Paperclip يبقى النموذج مع الوكيل الذي تربطه.",
+          "هل يعمل SONAR20 في المُدار؟ ليس في اختبارنا: في سلة البرازيل، APP 1 لمدة 24 شهرًا، ظهر الرمز غير صالح. وفي VPS دخل الخصم 20%.",
           "هل يصلح SONAR20 لمن هو عميل لدى Hostinger بالفعل؟ نعم، في عملية شراء جديدة: إذا كان لديك حساب وتشتري خطة أو منتجًا جديدًا فتحصل أيضًا على الخصم 20%. أما تجديد خطة تملكها فيُحاسَب بسعر القائمة دون خصم."
         ]
       }
@@ -319786,7 +319808,7 @@ const reviewsChunk2: unknown[] = [
     "pros": [],
     "cons": [],
     "cta": {
-      "text": "استخدم الرمز SONAR20 في حقل الكوبون بالسلة، أو ادخل عبر الرابط: خصم 20% على الفترة الأولى. ويسري الخصم 20% على كل عملية شراء جديدة؛ أما التجديدات فتُحاسَب بسعر القائمة دون خصم.",
+      "text": "استخدم الرمز SONAR20 في حقل الكوبون بالسلة، أو ادخل عبر الرابط: خصم 20% على الفترة الأولى. ويسري الخصم 20% على عملية شراء جديدة مؤهلة، كما في VPS؛ وفي التطبيقات المُدارة رُفض الرمز في اختبارنا. أما التجديدات فتُحاسَب بسعر القائمة دون خصم.",
       "label": "اطلع على الخطط مع SONAR20",
       "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
       "sponsored": true
@@ -319807,7 +319829,7 @@ const reviewsChunk2: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "اختر الخيار المُدار إذا أردت تشغيل Paperclip دون تثبيت أي شيء وتفضّل أن تتولى Hostinger قاعدة البيانات والتحديثات والنسخ الاحتياطية.",
+        "اختر الخيار المُدار إذا أردت تشغيل Paperclip دون تثبيت أي شيء وتفضّل أن تتولى Hostinger قاعدة البيانات والتحديثات، مع علمك أن النسخ الاحتياطي في المُدار يظهر «قريبًا» في مركز المساعدة.",
         "اختر الخيار المُدار إذا كنت لا تعرف ما هو root أو Docker."
       ],
       "skipIf": [
