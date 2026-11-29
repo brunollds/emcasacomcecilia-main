@@ -3,8 +3,8 @@
   "slug": "starlink-black-friday-deal",
   "translationKey": "starlink-black-friday",
   "locale": "en",
-  "title": "Starlink Black Friday 2026: $38.50 a month, $0 rental kit and $100 or £40 referral reward",
-  "seoTitle": "Starlink Black Friday 2026: 30% off, $0 rental kit, $100 or £40",
+  "title": "Starlink Black Friday & Cyber Monday 2026: Residential plans, rental kit and referral credit",
+  "seoTitle": "Starlink Black Friday & Cyber Monday 2026: plans & referral",
   "type": "Black Friday Guide",
   "category": "cupons-como-usar",
   "reviewKind": "guia",
@@ -23,11 +23,11 @@
       "initials": "BL"
     }
   ],
-  "description": "In Nevada, Starlink showed 100 Mbps at $38.50 a month until Nov. 30 with a $0 rental kit. See US and UK prices, plus the $100 US or £40 UK referral credit.",
-  "metaDescription": "Starlink Black Friday until Nov. 30: 30% off in select US areas ($38.50/mo), $0 rental kit, plus $100 US or £40 UK referral credit. Check your address.",
+  "description": "See how Starlink's Residential plans, hardware rental and first-year math work in the US and UK, plus how to add a referral bill credit through our link.",
+  "metaDescription": "Starlink Black Friday & Cyber Monday 2026: US and UK Residential plans, rental kit rules, first-year math and how to claim the referral bill credit.",
   "publishedAt": "November 20, 2026",
   "publishedAtISO": "2026-11-20",
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-11-28",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -39,143 +39,143 @@
     {
       "heading": "Quick answer",
       "paragraphs": [
-        "On [Starlink](/en/coupons/starlink)'s Black Friday offer, select areas get 30% off the monthly plan—$38.50 a month for 100 Mbps in Nevada—plus a $0 rental kit ($20 plus taxes due today for shipping) and, exclusively through our referral link, new customers can earn an extra $100 bill credit in the US or £40 in the UK.",
-        "Pay close attention to the two separate timelines: the 30% Black Friday discount runs until November 30 in eligible areas, while our referral bonus stays available for as long as Starlink's official referral program remains active. The credit lands on your bill after two full billing cycles paid on time and does not discount the kit price at checkout. Check your address for free with no obligation using the link below before you pay."
+        "From Black Friday through Cyber Monday (checked November 28, 2026; official cutoff December 1, 2026 at 08:00 UTC / 12:00 AM PT, shown as November 30 on site banners), [Starlink](/en/coupons/starlink) gives new Residential customers 50% off monthly service for the first 6 months in select areas across the US (excluding Alaska), the UK, Canada, Australia and New Zealand. In Carson City, Nevada (USA), 100 Mbps dropped to $27.50/mo with a $0 rental kit ($21.52 shipping/tax today); in Exeter (UK), 100 Mbps dropped to £20/mo with a £0 rental kit (£19 today).",
+        "Ordering through our referral link adds a bill credit after two full monthly cycles paid on time—$100 in the US or £40 in the UK, as displayed on eligible orders—without discounting upfront shipping. Check your address below before paying, and see our [hands-on Starlink Mini X and Router Mini home test](/en/reviews/starlink-mini-x-home-test-first-impressions)."
       ],
       "links": [
         {
-          "label": "Check my address free for Black Friday + $100 / £40 credit",
+          "label": "Check my address for the promo and referral credit",
           "href": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
           "sponsored": true
         }
       ]
     },
     {
-      "heading": "The numbers: 100 Mbps, 200 Mbps and Max in Nevada and the UK",
+      "heading": "US and UK numbers: 6 months at 50% off and full 12-month math",
       "paragraphs": [
-        "We read the order pages on November 23, 2026, without completing a purchase. In Nevada, Residential 100 Mbps was $38.50 a month (regular price $55), 200 Mbps was $59.50 ($85) and Max was $91 ($130), all with a $0 rental kit. The order summary for 100 Mbps showed $20 plus taxes due today, which is the shipping, because the Starlink V5 and Router Mini rental was $349 minus $349.",
-        "In the UK, the order summary showed £40, £60 and £80 a month for 100 Mbps, 200 Mbps and Max, a £0 rental kit, £19 due today and no contracts. Through our link, the referral reward is $100 in the US and £40 in the UK, paid after two monthly cycles. That $100 credit covers more than 2.5 months of the $38.50 Nevada 100 Mbps plan (or one full £40 month in the UK), and does not reduce the kit price."
+        "On November 28, 2026, both US and UK order screens displayed the live banner “50% off Residential service plans. Offer available Black Friday through Cyber Monday only. Discount available for the first six months.” In Carson City, Nevada (USA), Residential 100 Mbps came out to $27.50/mo for 6 months (standard $55/mo thereafter), 200 Mbps was $42.50/mo ($85/mo standard, with $0 professional install), and Max was $65/mo ($130/mo standard, with $0 professional install and an optional $0 Router Mini), all with a $0 upfront / $0 monthly rental kit and $21.52 due today. Separately on starlink.com/us/roam, portable plans kept standard monthly rates ($55 for 100 GB, $80 for 300 GB, $175 Unlimited), while the Starlink Mini Kit was discounted to $99 (typically $249, or $8.25/mo for 12 months).",
+        "In Exeter, United Kingdom, where our earlier November 23 check had shown no discount, all three tiers also received 50% off for 6 months on November 28: £20/mo for 100 Mbps (£40 standard), £30/mo for 200 Mbps (£60 standard) and £40/mo for Max (£80 standard, with £0 install and £0 Router Mini), plus a £0 rental kit and £19 due today. Because the referral credit arrives after two paid billing cycles and rates revert after month 6, check both totals: in Nevada (100 Mbps), shipping plus the first two cycles total $76.52 out of pocket before the $100 credit arrives, and 12 full months cost $516.52 without a referral or $416.52 after the $100 credit (in Exeter: £59 through cycle two, and £379 over 12 months or £339 after the £40 credit)."
       ],
       "comparisonTable": {
         "headers": [
-          "Order page",
-          "Nevada, USA",
-          "United Kingdom"
+          "Order page (read Nov. 28, 2026)",
+          "Carson City, NV (USA)",
+          "Exeter (United Kingdom)"
         ],
         "rows": [
           [
-            "Residential 100 Mbps, per month",
-            "$38.50 (regular $55)",
-            "£40"
+            "Residential 100 Mbps (months 1–6 / standard)",
+            "$27.50 / $55.00",
+            "£20 / £40"
           ],
           [
-            "Residential 200 Mbps, per month",
-            "$59.50 (regular $85)",
-            "£60"
+            "Residential 200 Mbps (months 1–6 / standard)",
+            "$42.50 / $85.00",
+            "£30 / £60"
           ],
           [
-            "Max, per month",
-            "$91 (regular $130)",
-            "£80"
+            "Residential Max (months 1–6 / standard)",
+            "$65.00 / $130.00",
+            "£40 / £80"
           ],
           [
-            "Rental kit, upfront and monthly",
-            "$0 and $0",
-            "£0 and £0"
+            "Rental kit (upfront & monthly)",
+            "$0 and $0 (return if cancelled)",
+            "£0 and £0 (no contract)"
           ],
           [
-            "Due today on the 100 Mbps order",
-            "$20 plus taxes",
+            "Due today (shipping / tax)",
+            "$21.52",
             "£19"
           ],
           [
-            "Optional professional installation, 100 Mbps",
-            "$99",
-            "£74"
+            "Shipping + first 2 cycles (before credit)",
+            "$76.52 (100 Mbps)",
+            "£59 (100 Mbps)"
           ],
           [
-            "Referral reward after two paid cycles",
-            "$100",
-            "£40"
+            "12-month 100 Mbps total (no link / with referral)",
+            "$516.52 / $416.52 (-$100)",
+            "£379 / £339 (-£40)"
           ]
         ],
-        "caption": "Order pages read on November 23, 2026. Nevada prices include the 30% promotion that ends November 30. The UK summary showed no discount."
+        "caption": "Live public-address quotes in the US and UK. The 50% service discount applies for the first six months on orders placed before the Cyber Monday cutoff."
       },
       "simulator": {
-        "title": "Quick simulator: the first two bills",
+        "title": "Quick simulator: 2 cycles and 12 months (100 Mbps)",
         "scenarios": [
           {
-            "label": "US: 100 Mbps with the link",
+            "label": "USA (Carson City, NV): 100 Mbps with link",
             "lines": [
               {
-                "label": "Plan with 30% off",
-                "value": "$38.50 a month"
+                "label": "Due today ($21.52) + first 2 cycles ($27.50 × 2)",
+                "value": "$76.52 paid before credit"
               },
               {
-                "label": "Rental kit",
-                "value": "$0 upfront, $0 a month"
+                "label": "6 promo months ($165) + 6 standard months ($330)",
+                "value": "$495.00 first-year service"
               },
               {
-                "label": "Referral reward after two paid cycles",
-                "value": "-$100 credit",
+                "label": "Referral credit after 2 paid cycles",
+                "value": "-$100.00 bill credit",
                 "highlight": true
               }
             ],
-            "totalLabel": "Due today (shipping)",
-            "totalValue": "$20 plus taxes",
-            "note": "You pay the first bills yourself. The reward arrives as credit on the account."
+            "totalLabel": "12-month net total",
+            "totalValue": "$416.52 ($516.52 without link)",
+            "note": "Rental kit must be returned undamaged if you cancel; taxes vary by state."
           },
           {
-            "label": "UK: 100 Mbps with the link",
+            "label": "UK (Exeter): 100 Mbps with link",
             "lines": [
               {
-                "label": "Plan",
-                "value": "£40 a month"
+                "label": "Due today (£19) + first 2 cycles (£20 × 2)",
+                "value": "£59 paid before credit"
               },
               {
-                "label": "Rental kit",
-                "value": "£0 upfront, £0 a month"
+                "label": "6 promo months (£120) + 6 standard months (£240)",
+                "value": "£360 first-year service"
               },
               {
-                "label": "Referral reward after two paid cycles",
-                "value": "-£40 credit",
+                "label": "Referral credit after 2 paid cycles",
+                "value": "-£40 bill credit",
                 "highlight": true
               }
             ],
-            "totalLabel": "Due today (shipping)",
-            "totalValue": "£19",
-            "note": "£19 is due today, and the rental kit goes back if you cancel."
+            "totalLabel": "12-month net total",
+            "totalValue": "£339 (£379 without link)",
+            "note": "No long-term contract; return the £0 rental hardware if you cancel."
           },
           {
-            "label": "Without the link",
+            "label": "Ordering without a referral link",
             "lines": [
               {
-                "label": "Price of the plan and the kit",
-                "value": "Same as with the link"
+                "label": "Plan and hardware pricing",
+                "value": "Identical to referral orders"
               },
               {
-                "label": "Referral reward",
-                "value": "$0 or £0"
+                "label": "Referral credit after cycle 2",
+                "value": "$0 / £0"
               },
               {
-                "label": "What you give up",
-                "value": "$100 or £40",
+                "label": "Missed bill credit",
+                "value": "$100 (US) or £40 (UK)",
                 "highlight": true
               }
             ],
             "totalLabel": "Reward received",
             "totalValue": "$0",
-            "note": "A referral only counts when the order starts from a referral link, before you pay."
+            "note": "Referrals cannot be added retroactively after checkout."
           }
         ]
       },
       "postParagraphs": [
-        "The 200 Mbps plan sits in the middle: $59.50 a month in Nevada, with the Starlink V4 and Router 4 on rental and $0 professional installation. Max also comes with $0 professional installation, while the 100 Mbps plan lists it as an optional $99 extra."
+        "Notice what else unlocks on higher tiers in the US and UK: 200 Mbps includes $0 (£0) professional roof installation in Carson City (versus $99 / £74 optional on 100 Mbps), and Max includes both free professional installation and an optional $0 (£0) Router Mini mesh node. For real-world Wi-Fi and speed impressions, read our [Starlink Mini X + Router Mini home test](/en/reviews/starlink-mini-x-home-test-first-impressions)."
       ],
-      "emphasis": "By the numbers in the table, the Nevada order is $20 plus taxes today and $38.50 a month for 100 Mbps, and the $100 reward (over 2.5 months of service at $38.50) only lands after two full paid cycles, so the first bills come out of pocket.",
+      "emphasis": "In Carson City, NV, 100 Mbps costs $21.52 today plus $27.50/mo for the first six months ($76.52 across shipping and the first two bills before the $100 referral credit lands, and $416.52 across all 12 months once standard $55/mo billing resumes in month seven).",
       "links": [
         {
-          "label": "Check 30% off and $100 / £40 credit at my address",
+          "label": "Check my US or UK address with the referral link",
           "href": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
           "sponsored": true
         }
@@ -198,13 +198,13 @@
     {
       "heading": "Does the offer apply at your address?",
       "paragraphs": [
-        "The 30% applies in select areas and depends on the address you enter, so two addresses can see different prices on the same day. Put in yours and compare the monthly price, the kit, the installation and the shipping time.",
-        "The Nevada screen below is the 100 Mbps tab: $38.50 a month, the Starlink V5 with a Router Mini at $0 upfront and $0 a month, and the note that you must return the rental if you cancel service."
+        "The 50% Residential promotion applies in select areas across the US (excluding Alaska), UK, Canada, Australia and New Zealand, and pricing still depends on your exact street address. Enter yours on starlink.com to confirm eligible speeds, rental vs. purchase hardware, and shipping time.",
+        "The Nevada screenshot below was captured during our earlier November 23 check when the regional discount stood at 30% ($38.50/mo), before Starlink deepened the Black Friday through Cyber Monday discount to 50% ($27.50/mo for six months) on November 28."
       ],
       "image": {
         "src": "/images/reviews/starlink/starlink-us-planos-nevada-100mbps.webp",
         "alt": "Starlink order page for Nevada with the Residential 100 Mbps tab selected, the monthly price and the rental hardware at zero dollars",
-        "caption": "Order page for Nevada, USA, 100 Mbps tab, read on November 23, 2026.",
+        "caption": "Earlier Nevada 100 Mbps screen from the 30% phase, prior to the 50% Cyber Monday drop to $27.50/mo.",
         "aspectRatio": 0.7159,
         "objectFit": "portrait"
       }
@@ -212,29 +212,29 @@
     {
       "heading": "Rental kit, cancelling and the 30-day test",
       "paragraphs": [
-        "The kit is a rental, and the order says you must return the hardware if you cancel. The refund terms cover cancelling service and returning the kit undamaged within 30 days of the payment due date, with the kit and the first month refunded. That is why opening the order costs nothing: you see your own price, test the dish on your roof and only then decide to stay.",
-        "After that window there is no contract. The order summary says there is no fixed duration, and Starlink may change prices with 30 days' notice. See the [contract, cancellation and refund guide](/en/reviews/starlink-contract-cancel-refund)."
+        "On rental orders, you pay $0 upfront and $0/mo for the dish, and you must return the hardware if you cancel. Cancelling and returning the undamaged kit within 30 days refunds your initial payment. The summary screenshot below shows how the $349 rental credit appears on the Nevada checkout (captured during the earlier 30% phase).",
+        "After 30 days there is still no annual lock-in on US and UK rental plans, though switching to a non-Residential plan, pausing or cancelling forfeits the 6-month promotional rate. See our [contract, cancellation and refund guide](/en/reviews/starlink-contract-cancel-refund)."
       ],
       "image": {
         "src": "/images/reviews/starlink/starlink-us-order-summary-100mbps.webp",
         "alt": "Starlink order summary for Nevada, 100 Mbps: monthly price with the discount, rental kit with a full credit and the total due today",
-        "caption": "Order summary for Nevada, 100 Mbps: $55 minus $16.50, rental kit $349 minus $349, $20 plus taxes today (read on November 23, 2026).",
+        "caption": "Nevada order summary layout showing the $349 rental waiver and shipping due at checkout.",
         "aspectRatio": 0.3732,
         "objectFit": "portrait"
       },
       "links": [
         {
-          "label": "Test Starlink for 30 days with Black Friday + $100 / £40 credit",
+          "label": "Test Starlink for 30 days with the referral link",
           "href": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
           "sponsored": true
         }
       ]
     },
     {
-      "heading": "After the promotion: how to protect your price",
+      "heading": "After the 6 months: how to protect your price",
       "paragraphs": [
-        "The 30% is for orders placed until November 30. Starlink's FAQ says the monthly price has no fixed duration and that prices can change with 30 days' notice, so the discounted price is not guaranteed for any set number of months. Plan around the regular price if you intend to stay for years.",
-        "Save a screenshot of the order summary with the price, the kit line and the referral notice before you pay, and compare your first invoice with it. If a bill does not match, open a support request from your account and attach the screenshot."
+        "Per Starlink's official Black Friday Residential Service Promotion support article, the 50% discount runs from November 27, 2026 (05:00 UTC) until December 1, 2026 at 08:00 UTC (12:00 AM PT) for new customers only, and lasts for the first 6 months of service. Starting in month 7, billing returns to the standard monthly rate ($55, $85 or $130 in Nevada; £40, £60 or £80 in Exeter), which Starlink can adjust with 30 days' notice.",
+        "Always save a screenshot of your order summary showing the 6-month discount, the kit terms and the green “Referral Code Applied” banner before paying so you can verify your first bills."
       ]
     },
     {
@@ -267,7 +267,7 @@
       ],
       "links": [
         {
-          "label": "Open starlink.com with the $100 US / £40 UK referral applied",
+          "label": "Open starlink.com with the official referral link",
           "href": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
           "sponsored": true
         }
@@ -276,26 +276,28 @@
     {
       "heading": "Frequently asked questions",
       "bullets": [
-        "Does Starlink have a discount code? No. Starlink has no coupon: through Cecília's referral link, a new subscriber gets $100 in the US and £40 in the UK after two months of service, as a credit on the bill, and the person who referred gets the same amount.",
-        "Does Starlink have a Black Friday deal? Yes. The order pages we read show 30% off service plans in select areas for orders until the end of November, with a $0 rental kit. In Nevada that puts 100 Mbps at $38.50 a month.",
-        "Does the referral stack with the offer? Yes. The plan offer and the referral are separate lines on the order, and the Nevada order with our link showed the $100 reward next to $20 plus taxes due today. The reward depends on eligibility and two paid monthly cycles.",
-        "Is there a 200 Mbps plan in the offer? Yes. In Nevada it was $59.50 a month instead of $85, with a $0 rental kit and $0 professional installation.",
-        "Is the Starlink kit free? It is a rental, with $0 upfront and $0 a month, and you have to return it if you cancel.",
-        "Can I try Starlink before committing? Yes. Starlink refunds the kit and the first month if you cancel and return the kit undamaged within 30 days of the payment due date.",
-        "Can I add the referral after paying? No. It only counts on an order opened through the link, before payment.",
-        "How long does the offer run? There are two separate timelines: the 30% Black Friday plan promotion runs until November 30 in eligible areas, while the $100 US / £40 UK referral bonus through our link remains valid for as long as Starlink's official referral program exists. Enter your address on the order page to check availability before paying."
+        "Does Starlink have a promo code? No. Starlink uses referral links rather than checkout codes: new customers ordering through Cecília's link earn a bill credit after two paid monthly cycles ($100 in the US or £40 in the UK on eligible orders), and the referrer receives the same amount.",
+        "What is Starlink's Black Friday and Cyber Monday deal? In eligible areas of the US (excluding Alaska), UK, Canada, Australia, New Zealand and select European and Latin American countries, new Residential customers get 50% off monthly service for the first 6 months, alongside a $0 / £0 rental kit in rental markets (and a $99 Starlink Mini kit on US Roam).",
+        "Does the referral credit stack with the 50% Residential promo? They appear as separate items: the 50% discount lowers your first six monthly bills, while the referral credit posts after two full paid billing cycles when you start your order from the referral link.",
+        "How much do I pay before the referral credit arrives, and over 12 months? In our Carson City, NV quote for 100 Mbps, shipping ($21.52) plus the first two discounted bills ($27.50 × 2) totaled $76.52 before the $100 credit arrived; across 12 months (6 promo + 6 standard at $55), the net cost is $416.52 with the referral ($516.52 without).",
+        "Is the Starlink kit free? On US and UK Residential orders we checked, the kit is a $0 / £0 rental with no monthly fee, meaning you must return it undamaged if you cancel service.",
+        "Can I try Starlink risk-free? Yes. Cancelling service and returning the undamaged kit within 30 days of the payment due date qualifies for a full refund of hardware and first-month service fees.",
+        "When does the Cyber Monday offer end? The 50% six-month Residential promotion closes right after Cyber Monday (midnight Pacific Time into December), while Japan and South Korea run separate local 50% plan-and-kit offers. Our referral link remains active year-round as long as Starlink's referral program runs."
       ]
     }
   ],
   "cta": {
-    "text": "Combine the Black Friday offer (until November 30 in select areas) with a $100 US or £40 UK referral bill credit after two full monthly cycles paid on time. Checking your address charges nothing and requires no card—confirm the green referral notice before you pay.",
-    "label": "Check my address free with $100 / £40 referral",
+    "text": "Combine Starlink's Black Friday through Cyber Monday Residential promotion in eligible areas with a referral bill credit ($100 in the US or £40 in the UK, confirmed on your order screen) after two full monthly cycles paid on time. Checking your address requires no card.",
+    "label": "Check my address with the official referral link",
     "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
     "sponsored": true
   },
   "affiliate": "starlink",
   "editorialNote": "Prices read on the official order pages on November 23, 2026, without completing a purchase. We take part in the Starlink referral program and may receive a reward if you subscribe through our link and meet the rules.",
   "relatedArticles": [
+    {
+      "slug": "starlink-mini-x-home-test-first-impressions"
+    },
     {
       "slug": "starlink-referral-link-how-it-works"
     },
@@ -310,12 +312,12 @@
   "cons": [],
   "decision": {
     "takeIf": [
-      "the order for your address shows the 30% plan offer and the rental kit terms before you pay.",
-      "you can wait two full paid cycles for the referral reward and pay the bills in between."
+      "the order screen for your address displays the promotional monthly discount and rental kit terms before you pay.",
+      "you plan to keep the service through two paid cycles for the referral credit and factor standard rates into month seven onward."
     ],
     "skipIf": [
-      "your order page does not show the offer, since the prices we read are for the cities we checked.",
-      "you may cancel soon and cannot risk returning the kit or losing the promotional price."
+      "your address is ineligible for the promotion, since prices and hardware options vary by location.",
+      "you may cancel right away and do not want to deal with shipping the rental hardware back."
     ]
   }
 }

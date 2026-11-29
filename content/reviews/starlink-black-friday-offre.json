@@ -3,8 +3,8 @@
   "slug": "starlink-black-friday-offre",
   "translationKey": "starlink-black-friday",
   "locale": "fr",
-  "title": "Black Friday Starlink 2026 : 100 Mbit/s à 24,50 €, kit loué à 0 € et 45 € de parrainage",
-  "seoTitle": "Black Friday Starlink : 24,50 €/mois, kit loué à 0 € et 45 €",
+  "title": "Black Friday et Cyber Monday Starlink 2026 : forfaits, kit loué et lien de parrainage",
+  "seoTitle": "Black Friday et Cyber Monday Starlink 2026 : offre et bonus",
   "type": "Guide Black Friday",
   "category": "cupons-como-usar",
   "reviewKind": "guia",
@@ -23,11 +23,11 @@
       "initials": "BL"
     }
   ],
-  "description": "À Paris, Starlink affichait 100 Mbit/s à 24,50 €/mois jusqu'au 30 nov., kit loué à 0 € et 45 € de crédit parrainage en France. Voyez les tarifs et ce qu'il faut vérifier.",
-  "metaDescription": "Starlink Black Friday jusqu'au 30 nov. : 30 % sur les forfaits (dès 24,50 €/mois), kit loué à 0 € et 45 € de parrainage en France. Vérifiez votre adresse.",
+  "description": "Découvrez le fonctionnement des forfaits Résidentiel, du kit en location en France, du calcul annuel et du crédit de parrainage sur facture via notre lien.",
+  "metaDescription": "Black Friday et Cyber Monday Starlink 2026 en France : forfaits Résidentiel, conditions du kit loué et comment activer le crédit de parrainage.",
   "publishedAt": "20 novembre 2026",
   "publishedAtISO": "2026-11-20",
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-11-28",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -39,133 +39,138 @@
     {
       "heading": "Réponse rapide",
       "paragraphs": [
-        "Avec le Black Friday [Starlink](/fr/coupons/starlink), les zones éligibles associent 30 % de réduction sur l'abonnement — 24,50 € par mois pour le 100 Mbit/s à Paris — au kit loué à 0 € (19 € de livraison le jour même), et les nouveaux clients qui commandent via notre lien reçoivent 45 € de crédit de parrainage sur leur facture en France.",
-        "Gardez en tête deux délais distincts : l'offre Black Friday de 30 % est valable jusqu'au 30 novembre dans les zones sélectionnées, alors que notre bonus de parrainage reste disponible tant que le programme officiel de parrainage Starlink existe. Ce crédit arrive sur votre facture après deux cycles mensuels complets réglés à temps et ne réduit pas le prix du kit au moment du paiement. Vérifiez votre adresse gratuitement et sans engagement via le lien ci-dessous."
+        "Du Black Friday au Cyber Monday (lecture du 28 novembre 2026 ; clôture officielle le 1er décembre 2026 à 08h00 UTC, affichée jusqu'au 30 novembre sur la page d'accueil), [Starlink](/fr/coupons/starlink) accorde 50 % de réduction pendant les 6 premiers mois sur les forfaits Résidentiel aux nouveaux clients des zones éligibles en France et au Canada. En France (Guéret), le 100 Mbit/s est passé à 17,50 €/mois avec kit loué à 0 € (19 € de livraison aujourd'hui).",
+        "En ouvrant votre commande depuis notre lien de parrainage, les nouveaux abonnés éligibles ajoutent 45 € de crédit sur facture en France (selon le montant affiché sur la commande) après deux cycles mensuels complets payés à temps, sans réduire les frais de livraison initiaux. Vérifiez votre adresse ci-dessous et consultez notre [test maison du Starlink Mini X avec Routeur Mini](/fr/reviews/starlink-mini-x-test-maison-premieres-impressions)."
       ],
       "links": [
         {
-          "label": "Vérifier mon adresse gratuitement avec le bonus de 45 €",
+          "label": "Vérifier l'offre et le bonus de parrainage à mon adresse",
           "href": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
           "sponsored": true
         }
       ]
     },
     {
-      "heading": "Les trois forfaits à Paris, avec et sans réduction",
+      "heading": "Les trois forfaits en France : 6 mois à -50 % et calcul sur 12 mois",
       "paragraphs": [
-        "Nous avons lu la commande officielle pour une adresse de l'Hôtel-de-Ville, à Paris, le 23 novembre 2026, sans finaliser d'achat. Le Résidentiel 100 Mbit/s coûtait 24,50 € par mois (35 € hors réduction), le 200 Mbit/s 31,50 € (45 €) et le Max 45,50 € (65 €), tous avec le kit loué : 0 € au départ et 0 € par mois. Les 19 € à payer le jour même correspondent à la livraison.",
-        "L'installation professionnelle est optionnelle à 172 € sur le 100 et le 200 Mbit/s, et à 0 € sur le Max. En France, le crédit de parrainage de 45 € couvre environ 1,8 mois du forfait 100 Mbit/s à 24,50 € par mois ; il apparaît sur la commande ouverte depuis le lien, est versé sur la facture après deux cycles mensuels complets et ne réduit pas le prix du kit."
+        "Le 28 novembre 2026, la page de commande officielle en France (Place Bonnyaud, Guéret) affichait le bandeau « 50 % de réduction sur les forfaits Résidentiel. Offre disponible uniquement du Black Friday au Cyber Monday. Réduction disponible pendant les six premiers mois ». Le Résidentiel 100 Mbit/s ressortait à 17,50 €/mois pendant 6 mois (35 €/mois ensuite), le 200 Mbit/s à 22,50 €/mois (45 € ensuite) et le Max à 32,50 €/mois (65 € ensuite, avec installation professionnelle à 0 € et Routeur Mini optionnel à 0 €), tous avec un kit loué à 0 € et 19 € à régler le jour même.",
+        "Comme le crédit de parrainage de 45 € en France tombe après deux cycles mensuels payés et que le tarif normal reprend au septième mois, voici les deux repères sur le 100 Mbit/s : la livraison (19 €) et les deux premières mensualités (17,50 € × 2) totalisent 54 € réglés avant le crédit de 45 €, et l'année complète (19 € + 105 € sur 6 mois remisés + 210 € sur 6 mois pleins) revient à 334 € sans parrainage ou 289 € après déduction des 45 €."
       ],
       "comparisonTable": {
         "headers": [
-          "Commande à Paris",
-          "Par mois avec 30 %",
-          "Par mois hors réduction"
+          "Commande en France (Guéret)",
+          "Mois 1 à 6 (-50 %)",
+          "Dès le 7e mois (tarif normal)"
         ],
         "rows": [
           [
             "Résidentiel 100 Mbit/s",
-            "24,50 €",
+            "17,50 €",
             "35 €"
           ],
           [
             "Résidentiel 200 Mbit/s",
-            "31,50 €",
+            "22,50 €",
             "45 €"
           ],
           [
-            "Max",
-            "45,50 €",
+            "Résidentiel Max (installation et Routeur Mini 0 €)",
+            "32,50 €",
             "65 €"
           ],
           [
-            "Kit loué, au départ et par mois",
+            "Kit loué (au départ et par mois)",
             "0 € et 0 €",
             "0 € et 0 €"
           ],
           [
-            "Total à payer le jour même (livraison)",
-            "19 €",
-            "19 €"
+            "À payer aujourd'hui / Livraison + 2 premiers cycles (100 Mbit/s)",
+            "19 € / 54 €",
+            "-"
+          ],
+          [
+            "Total sur 12 mois en 100 Mbit/s (sans lien / avec 45 €)",
+            "334 € / 289 €",
+            "-"
           ]
         ],
-        "caption": "Prix de la commande sur starlink.com pour Paris, lus le 23 novembre 2026. Les 30 % valent jusqu'au 30 novembre."
+        "caption": "Tarifs relevés sur starlink.com pour Guéret (France). La remise de 50 % s'applique pendant les six premiers mois sur les commandes éligibles validées avant la fin du Cyber Monday."
       },
       "simulator": {
-        "title": "Simulateur rapide : Paris",
+        "title": "Simulateur : 2 cycles et 12 mois en France (100 Mbit/s)",
         "scenarios": [
           {
-            "label": "100 Mbit/s avec le lien",
+            "label": "France : 100 Mbit/s avec le lien",
             "lines": [
               {
-                "label": "Forfait avec 30 %",
-                "value": "24,50 € par mois"
+                "label": "Livraison (19 €) + 2 premiers cycles (17,50 € × 2)",
+                "value": "54 € réglés avant le crédit"
               },
               {
-                "label": "Kit loué",
-                "value": "0 € au départ, 0 € par mois"
+                "label": "6 mois à -50 % (105 €) + 6 mois pleins (210 €)",
+                "value": "315 € d'abonnement sur 12 mois"
               },
               {
-                "label": "Récompense du parrainage après deux cycles payés",
-                "value": "Crédit sur la facture (le montant s'affiche sur votre commande)",
+                "label": "Crédit de parrainage après 2 cycles payés",
+                "value": "-45 € sur facture",
                 "highlight": true
               }
             ],
-            "totalLabel": "À payer le jour même (livraison)",
-            "totalValue": "19 €",
-            "note": "Vous payez les premières factures vous-même. La récompense arrive après deux cycles mensuels complets."
+            "totalLabel": "Total net sur 12 mois",
+            "totalValue": "289 € (334 € sans le lien)",
+            "note": "Sans engagement de durée ; le matériel loué doit être restitué en cas d'annulation."
           },
           {
-            "label": "Max avec le lien",
+            "label": "France : Max avec le lien",
             "lines": [
               {
-                "label": "Forfait avec 30 %",
-                "value": "45,50 € par mois"
+                "label": "Livraison (19 €) + 2 premiers cycles (32,50 € × 2)",
+                "value": "84 € réglés avant le crédit"
               },
               {
-                "label": "Kit loué",
-                "value": "0 € au départ, 0 € par mois"
+                "label": "6 mois à -50 % (195 €) + 6 mois pleins (390 €)",
+                "value": "585 € d'abonnement sur 12 mois"
               },
               {
-                "label": "Récompense du parrainage après deux cycles payés",
-                "value": "Crédit sur la facture (le montant s'affiche sur votre commande)",
+                "label": "Crédit de parrainage après 2 cycles payés",
+                "value": "-45 € sur facture",
                 "highlight": true
               }
             ],
-            "totalLabel": "À payer le jour même (livraison)",
-            "totalValue": "19 €",
-            "note": "L'installation professionnelle est à 0 € sur le Max."
+            "totalLabel": "Total net sur 12 mois",
+            "totalValue": "559 € (604 € sans le lien)",
+            "note": "Installation professionnelle à 0 € et Routeur Mini optionnel à 0 € sur le Max."
           },
           {
-            "label": "Sans le lien",
+            "label": "Commande sans lien de parrainage",
             "lines": [
               {
                 "label": "Prix du forfait et du kit",
-                "value": "Le même qu'avec le lien"
+                "value": "Identique à la commande parrainée"
               },
               {
-                "label": "Récompense du parrainage",
+                "label": "Crédit de parrainage",
                 "value": "0 €"
               },
               {
-                "label": "Ce que vous perdez",
-                "value": "Toute la récompense",
+                "label": "Avantage perdu",
+                "value": "45 € en France",
                 "highlight": true
               }
             ],
             "totalLabel": "Récompense reçue",
             "totalValue": "0 €",
-            "note": "Le parrainage ne compte que sur une commande lancée depuis un lien de parrainage, avant le paiement."
+            "note": "Le parrainage ne peut jamais être ajouté après le paiement."
           }
         ]
       },
       "postParagraphs": [
-        "Le 200 Mbit/s se place au milieu : 31,50 € par mois avec la réduction, contre 45 € au prix normal. Si le 100 Mbit/s vous paraît juste et le Max trop, c'est le forfait à comparer en premier."
+        "Le 200 Mbit/s reste l'option intermédiaire à 22,50 €/mois pendant six mois (puis 45 €), avec installation professionnelle optionnelle à 172 €. Pour voir le comportement réel de l'antenne et du Routeur Mini à travers des murs épais, lisez notre [retour d'expérience sur le Starlink Mini X](/fr/reviews/starlink-mini-x-test-maison-premieres-impressions)."
       ],
-      "emphasis": "D'après le tableau, la commande à Paris demande 19 € le jour même, puis 24,50 €, 31,50 € ou 45,50 € par mois selon le forfait, et la récompense de 45 € (environ 1,8 mois à 24,50 €) n'arrive qu'après deux cycles mensuels complets.",
+      "emphasis": "Sur notre relevé en France (Guéret), le 100 Mbit/s demande 19 € aujourd'hui et 17,50 €/mois pendant six mois : comptez 54 € déboursés avant l'arrivée des 45 € de crédit, et 289 € net sur l'ensemble des 12 premiers mois.",
       "links": [
         {
-          "label": "Voir les 30 % et le crédit de 45 € à mon adresse",
+          "label": "Tester l'éligibilité et le parrainage à mon adresse",
           "href": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
           "sponsored": true
         }
@@ -188,13 +193,13 @@
     {
       "heading": "L'offre est-elle valable à votre adresse ?",
       "paragraphs": [
-        "L'offre s'affiche selon l'adresse. La page d'accueil annonce « à partir de 24,50 € » avec la mention « dans certaines zones », et deux adresses peuvent voir des prix différents le même jour. Saisissez la vôtre, comparez le prix mensuel, le kit et l'installation, et gardez la capture avant de payer.",
-        "Sur l'écran de Paris ci-dessous, on voit les trois forfaits et l'avis de renvoyer le matériel loué en cas d'annulation. La FAQ de la commande précise que le prix mensuel n'a pas de durée fixe."
+        "D'après le règlement officiel Starlink, la remise de 50 % pendant 6 mois couvre les zones sélectionnées en France et au Canada jusqu'au 1er décembre 2026 à 08h00 UTC. Deux communes peuvent toutefois afficher des disponibilités différentes : tapez toujours votre adresse exacte.",
+        "Les deux captures de Paris ci-dessous datent de notre relevé antérieur du 23 novembre, lorsque la remise affichée n'était encore que de 30 % (24,50 €/mois), avant le passage à 50 % (17,50 €/mois pendant six mois) vérifié le 28 novembre."
       ],
       "image": {
         "src": "/images/reviews/starlink/starlink-fr-planos-paris.webp",
         "alt": "Commande Starlink pour Paris avec les forfaits 100, 200 Mbit/s et Max, le prix avec réduction et l'avis de rendre le matériel loué",
-        "caption": "Commande pour Paris, lue le 23/11/2026 : forfaits de 100 Mbit/s à Max et kit loué à 0 €.",
+        "caption": "Capture antérieure à Paris lors de la phase à 30 %, avant le passage à -50 % pendant six mois.",
         "aspectRatio": 0.5909,
         "objectFit": "portrait"
       }
@@ -202,29 +207,29 @@
     {
       "heading": "Kit loué, retour et essai de 30 jours",
       "paragraphs": [
-        "La commande indique qu'en cas d'annulation du service, vous devez renvoyer le matériel Starlink loué. Avec l'essai de 30 jours, le kit et le premier mois sont remboursés si vous annulez et renvoyez le kit en bon état dans ce délai. C'est pourquoi ouvrir la commande ne coûte rien : vous voyez le prix de votre adresse, vous testez l'antenne sur votre toit et vous décidez ensuite.",
-        "Passé ce délai, il n'y a pas de durée fixe : Starlink peut modifier les prix avec un préavis de 30 jours. Les étapes sont dans notre [guide de l'engagement et de la résiliation](/fr/reviews/starlink-engagement-resilier)."
+        "En France, le kit est mis à disposition en location à 0 € au départ et 0 €/mois, avec restitution obligatoire en cas de résiliation. Si vous annulez et renvoyez le matériel intact dans les 30 jours, le premier mois et les frais éligibles sont remboursés.",
+        "Au-delà des 30 jours, l'abonnement reste sans engagement annuel, mais changer vers une offre non résidentielle, mettre en pause ou résilier fait perdre le tarif promotionnel de six mois. Consultez notre [guide de l'engagement et de la résiliation](/fr/reviews/starlink-engagement-resilier)."
       ],
       "image": {
         "src": "/images/reviews/starlink/starlink-fr-recapitulatif-paris.webp",
-        "alt": "Récapitulatif de commande Starlink à Paris avec 35 € moins 10,50 € de réduction, le kit Mini X à 0 € et 19 € à payer le jour même",
-        "caption": "Récapitulatif à Paris (23/11/2026) : 35 € moins 10,50 €, Mini X à 0 € et 19 € le jour même.",
+        "alt": "Récapitulatif de commande Starlink à Paris avec réduction mensuelle, le kit Mini X à 0 € et 19 € à payer le jour même",
+        "caption": "Structure du récapitulatif français avec kit Mini X loué à 0 € et 19 € de livraison (phase précédente à 30 %).",
         "aspectRatio": 0.6625,
         "objectFit": "portrait"
       },
       "links": [
         {
-          "label": "Tester Starlink 30 jours avec 30 % et 45 € de parrainage",
+          "label": "Essayer Starlink 30 jours via le lien de parrainage",
           "href": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
           "sponsored": true
         }
       ]
     },
     {
-      "heading": "Après la promotion : protéger votre prix",
+      "heading": "Après les 6 mois : protéger votre tarif",
       "paragraphs": [
-        "Les 30 % valent pour les commandes passées jusqu'au 30 novembre. D'après la FAQ de Starlink, le prix mensuel n'a pas de durée fixe et l'entreprise peut changer ses prix avec un préavis de 30 jours : le prix réduit n'est donc garanti pour aucun nombre de mois. Si vous comptez rester des années, faites le calcul avec le prix normal.",
-        "Avant de payer, gardez une capture du récapitulatif avec le prix, la ligne du kit et l'avis de parrainage, et comparez-la à votre première facture. Si une facture ne correspond pas, ouvrez une demande d'assistance depuis votre compte avec la capture en pièce jointe."
+        "La remise de 50 % s'applique aux 6 premiers mois pour les nouveaux clients inscrits avant le 1er décembre 2026 à 08h00 UTC. À compter du septième mois, la facturation passe au prix standard (35 €, 45 € ou 65 € en France), révisable avec préavis de 30 jours.",
+        "Conservez toujours une capture d'écran du récapitulatif montrant les six mois remisés, le kit à 0 € et l'avis vert de parrainage avant de valider le paiement."
       ]
     },
     {
@@ -266,28 +271,30 @@
     {
       "heading": "Questions fréquentes",
       "bullets": [
-        "Starlink a-t-il un code promo ? Non. Starlink n'a pas de code promo : avec le lien de parrainage de Cecília, le nouvel abonné reçoit 45 € en France après deux mois d'abonnement, en crédit sur la facture, et le parrain reçoit le même montant.",
-        "Starlink fait-il le Black Friday ? Oui. L'offre de fin novembre donne 30 % sur les forfaits, avec un kit loué à 0 €, dans certaines zones.",
-        "Le parrainage se cumule-t-il avec l'offre ? Ce sont deux lignes distinctes de la commande. Vérifiez sur votre commande que les deux apparaissent. La récompense dépend de l'éligibilité et de deux cycles mensuels complets.",
-        "Combien paie-t-on le jour de la commande ? Le total à payer lu pour une adresse à Paris était de 19 €, le kit étant loué à 0 €.",
-        "Combien coûtent les forfaits par mois ? Dans cette lecture, 24,50 € le 100 Mbit/s, 31,50 € le 200 Mbit/s et 45,50 € le Max, avec les 30 %. Cela change selon l'adresse.",
-        "Puis-je essayer Starlink avant de me décider ? Oui. Starlink rembourse le kit et le premier mois si vous annulez et renvoyez le kit en bon état dans les 30 jours.",
-        "Puis-je ajouter le parrainage après le paiement ? Non. Il ne compte que sur la commande ouverte depuis le lien, avant le paiement.",
-        "Jusqu'à quand dure l'offre ? Il y a deux délais distincts : l'offre Black Friday de 30 % court jusqu'au 30 novembre dans les zones éligibles, tandis que le bonus de parrainage de 45 € via notre lien reste valable tant que le programme officiel de parrainage Starlink existe. Saisissez votre adresse sur la commande pour vérifier avant de payer."
+        "Starlink propose-t-il un code promo ? Non. Starlink fonctionne uniquement par lien de parrainage : un nouvel abonné qui commande via le lien de Cecília reçoit un crédit sur facture après deux cycles mensuels payés (45 € en France selon l'écran de commande), et le parrain reçoit la même somme.",
+        "Quelle est l'offre du Black Friday au Cyber Monday chez Starlink ? Dans les zones éligibles en France et au Canada, les nouveaux clients Résidentiel bénéficient de 50 % de réduction pendant les 6 premiers mois, avec un kit loué à 0 € en France.",
+        "Le parrainage se cumule-t-il avec les 50 % ? Ce sont deux lignes distinctes sur la commande : les 50 % réduisent les six premières mensualités tandis que le crédit de parrainage est versé après deux cycles complets payés.",
+        "Combien paie-t-on avant le crédit et sur 12 mois en France ? Sur le 100 Mbit/s relevé à Guéret, la livraison (19 €) et les deux premiers mois (17,50 € × 2) représentent 54 € avant l'arrivée des 45 € de crédit ; sur 12 mois (6 mois à 17,50 € + 6 mois à 35 €), le coût net ressort à 289 € avec parrainage (334 € sans lien).",
+        "Y a-t-il un engagement de 12 mois en France ? Non sur la formule en location relevée, mais le matériel doit être renvoyé en bon état si vous résiliez.",
+        "Puis-je tester Starlink pendant 30 jours ? Oui. Une résiliation accompagnée du retour du kit intact dans les 30 jours donne droit au remboursement.",
+        "Quand se termine la promotion ? La remise de 50 % sur six mois prend fin juste après le Cyber Monday (tôt le matin UTC au passage en décembre ; le Japon et la Corée ont leur propre offre locale à -50 % sur forfait et matériel), tandis que notre lien de parrainage reste valable toute l'année tant que le programme officiel Starlink existe."
       ]
     }
   ],
   "pros": [],
   "cons": [],
   "cta": {
-    "text": "Cumulez l'offre Black Friday (jusqu'au 30 novembre dans les zones éligibles) avec 45 € de crédit de parrainage sur votre facture en France après deux cycles complets réglés à temps. Saisir votre adresse ne coûte rien et ne demande aucune carte : vérifiez l'avis vert avant de payer.",
-    "label": "Vérifier mon adresse gratuitement avec 45 €",
+    "text": "Cumulez l'offre du Black Friday au Cyber Monday dans les zones éligibles avec le crédit de parrainage sur facture en France (45 €, montant confirmé sur votre commande) après deux cycles mensuels complets réglés à temps. Tester votre adresse est gratuit et sans carte bancaire.",
+    "label": "Vérifier mon adresse via le lien officiel de parrainage",
     "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
     "sponsored": true
   },
   "affiliate": "starlink",
   "editorialNote": "Prix relevés sur les pages de commande officielles, sans finaliser d'achat. Nous participons au programme de parrainage Starlink et pouvons recevoir une récompense si vous souscrivez via notre lien et respectez les règles.",
   "relatedArticles": [
+    {
+      "slug": "starlink-mini-x-test-maison-premieres-impressions"
+    },
     {
       "slug": "starlink-lien-parrainage"
     },
@@ -300,12 +307,12 @@
   ],
   "decision": {
     "takeIf": [
-      "la commande à votre adresse affiche les 30 % sur le forfait et les conditions du kit loué avant le paiement.",
-      "vous pouvez attendre deux cycles mensuels complets pour la récompense et payer les mensualités entre-temps."
+      "la commande à votre adresse affiche la remise promotionnelle sur le forfait et les conditions du kit loué avant le paiement.",
+      "vous comptez régler deux cycles mensuels complets pour recevoir le crédit de parrainage et intégrer le tarif standard dès le septième mois."
     ],
     "skipIf": [
-      "votre commande n'affiche pas l'offre, car les prix lus valent pour les adresses consultées.",
-      "vous risquez de partir vite et ne voulez pas risquer le retour du kit ni la perte du prix promotionnel."
+      "votre adresse n'est pas éligible à la promotion, les tarifs variant selon la commune.",
+      "vous pensez résilier très vite et ne souhaitez pas gérer le renvoi du matériel loué."
     ]
   }
 }
