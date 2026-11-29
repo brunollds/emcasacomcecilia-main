@@ -13,6 +13,7 @@
   },
   "publishedAt": "19 de novembro de 2026",
   "publishedAtISO": "2026-11-19",
+  "updatedAt": "2026-11-28",
   "draft": false,
   "isNew": true,
   "imageFit": "contain",
@@ -36,6 +37,9 @@
   },
   "editorialNote": "Cupom testado no carrinho do site oficial. Somos parceiros da Cola e Decora e podemos receber comissão pelo cupom.",
   "relatedArticles": [
+    {
+      "slug": "colaedecora-e-boa"
+    },
     {
       "slug": "cupom-colaedecora-como-usar"
     },
@@ -121,7 +125,7 @@
     {
       "heading": "Frete, prazo e devolução",
       "paragraphs": [
-        "A página de frete da loja anuncia frete grátis em compras acima de R$ 599 em produtos, para todo o Brasil. O prazo e a opção de frete grátis aparecem na cotação pelo CEP, no checkout, com o cupom já aplicado."
+        "A página de frete da loja anuncia entrega gratuita acima de R$ 599 para todo o Brasil, mas nos testes de carrinho em 28/11 (em São Paulo e em Salvador) o piso contou sobre o subtotal depois do desconto: some pelo menos R$ 665,56 (cerca de R$ 666) em produtos antes dos 10% do EMCASACOMCECILIA para manter o frete grátis. Num pedido de R$ 609,80 que caiu para R$ 548,82 com o cupom, o frete voltou (total entregue de R$ 582,94 em São Paulo, economia de R$ 26,86, e R$ 608,74 em Salvador, economia de R$ 1,06). Veja outras simulações do catálogo em [Cola e Decora é boa?](/reviews/colaedecora-e-boa)."
       ],
       "bullets": [
         "**Prazo.** Se você tem data marcada para montar o quarto, guarde a previsão que o checkout mostra para o seu CEP.",
@@ -134,7 +138,7 @@
       "bullets": [
         "Como conseguir desconto na primeira compra na Cola e Decora? Aplique o EMCASACOMCECILIA em “Tem um cupom?”, no carrinho lateral do site oficial. O código dá 10% OFF no primeiro pedido.",
         "O cupom Cola e Decora vale para quem já comprou? Vale. O EMCASACOMCECILIA dá 10% OFF também para quem já é cliente.",
-        "Tem frete grátis na primeira compra na Cola e Decora? A página de frete da loja anuncia frete grátis em compras acima de R$ 599 em produtos, para todo o Brasil. Confira a opção na cotação pelo seu CEP, com o cupom aplicado.",
+        "Tem frete grátis na primeira compra na Cola e Decora? A página de frete anuncia entrega grátis acima de R$ 599 para o Brasil, calculado no carrinho depois do desconto: para manter os 10% do EMCASACOMCECILIA sem perder a entrega gratuita, some pelo menos R$ 665,56 (cerca de R$ 666) em produtos antes do cupom e confira o total entregue pelo seu CEP.",
         "O cupom soma com as Ofertas da Live? No nosso teste, o EMCASACOMCECILIA tirou mais 10% de um quadro e de uma prateleira que já estavam em oferta."
       ]
     }
