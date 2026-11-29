@@ -26,7 +26,7 @@
   "metaDescription": "Starlink Mini (Mini X) ou Padrão (Standard 4 X)? Compare roteador, alcance Wi-Fi, consumo em watts, planos sem fidelidade e bônus de R$ 200.",
   "publishedAt": "24 de novembro de 2026",
   "publishedAtISO": "2026-11-24",
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-11-28",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/starlink/starlink-mini-ou-padrao-qual-escolher-hero-pt-v2.webp",
@@ -101,7 +101,7 @@
       "heading": "Diferenças técnicas oficiais: Mini vs Standard V4 + Router 3",
       "paragraphs": [
         "A loja informa: a diferença central entre os dois kits está em integrar o roteador na própria antena ou deixá-lo separado dentro de casa, além do consumo elétrico e do tamanho do prato.",
-        "Na Starlink Mini, o roteador Wi-Fi 5 fica embutido na antena, o que reduz cabos e derruba o consumo para a faixa de 25 a 40 W. Já na Starlink Padrão (Standard V4), a antena vai para o telhado ligada por um cabo de 15 metros ao Router 3 dentro da casa, com Wi-Fi 6 tri-band e cobertura maior. Para quem compra o Mini X e precisa reforçar o sinal interno, a Starlink também vende o Router Mini separado (83,6 × 138 × 27 mm, 112 g, uso interno), com Wi-Fi 6 Dual Band 2×2 MU-MIMO para até 204 m², até 235 dispositivos e 2 portas Ethernet RJ-45 de 1 Gbps."
+        "Na Starlink Mini, o roteador Wi-Fi 5 fica embutido na antena, o que reduz cabos e derruba o consumo para a faixa de 25 a 40 W. Já na Starlink Padrão (Standard V4), a antena vai para o telhado ligada por um cabo de 15 metros ao Router 3 dentro da casa, com Wi-Fi 6 tri-band e cobertura maior. Para quem compra o Mini X e precisa reforçar o sinal interno, a Starlink também vende o Router Mini separado (83,6 × 138 × 27 mm, 112 g, uso interno), com Wi-Fi 6 Dual Band 2×2 MU-MIMO para até 204 m², até 235 dispositivos e 2 portas Ethernet RJ-45 de 1 Gbps. No pedido residencial que recebemos no Brasil com o nome Mini X na tela, a etiqueta física da antena traz o modelo UTA-231 (Anatel 01537-25-13890), mesmo código listado na [documentação regulatória pública do modelo UTA-231](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf); como a Starlink não publica ficha separada para Mini X, registramos apenas o que a tela e a etiqueta mostram."
       ],
       "comparisonTable": {
         "caption": "Especificações públicas de hardware publicadas pela Starlink para Mini, Router Mini e Standard V4 com Router 3.",
@@ -171,7 +171,7 @@
       "heading": "Sinal Wi-Fi em casa grande, nobreak e rede cabeada",
       "paragraphs": [
         "Se a antena ficar longe dos quartos ou atrás de laje e paredes de alvenaria, o roteador separado da Padrão resolve melhor direto da caixa do que o Wi-Fi embutido na Mini.",
-        "Regra prática, sem teste nosso: quando o roteador fica dentro da antena (caso da Mini no telhado ou na varanda), a cobertura declarada de até 112 m² perde força ao atravessar telhas, concreto e paredes até o outro lado da casa. Na Padrão, o Router 3 entra por um cabo de 15 metros até a sala e entrega até 297 m² em Wi-Fi 6 tri-band para até 235 dispositivos. Na Mini, a saída limpa para casa grande é somar um Router Mini interno (até 204 m², R$ 290 no pedido brasileiro) ou montar mesh Starlink com até 3 nós, já que os kits não funcionam com sistemas mesh de terceiros.",
+        "Como vimos na prática no [nosso teste em casa da Starlink Mini X com Mini Roteador](/reviews/starlink-mini-x-teste-em-casa-primeiras-impressoes), quando o roteador Wi-Fi 5 fica dentro da antena externa (cobertura declarada de até 112 m²), o sinal perde força ao atravessar laje e paredes grossas: posicionar o Mini Roteador em um ponto intermediário entre a varanda e a sala resolveu o sinal na sala principal, embora cobrir todos os cantos de uma casa grande e dividida ainda possa pedir outro nó Mesh (aquele primeiro teste não mediu cômodo a cômodo). Na Padrão, o Router 3 entra por um cabo de 15 metros até a sala e entrega até 297 m² em Wi-Fi 6 tri-band para até 235 dispositivos. Na Mini, a saída limpa para casa grande é somar um Router Mini interno (até 204 m², R$ 290 no pedido brasileiro) ou montar mesh Starlink com até 3 nós, já que os kits não funcionam com sistemas mesh de terceiros.",
         "Para backup de energia em nobreak ou estação portátil, a Mini leva vantagem clara: a Mini consome menos (25 a 40 W contra 75 a 100 W da Padrão). Conta nossa, pelos números oficiais de consumo: a Mini consome menos e tende a durar mais na mesma bateria de nobreak e ainda aceita alimentação USB-C PD de no mínimo 100 W (20 V/5 A) com o cabo oficial ou entrada CC de 12 a 48 V.",
         "Na rede cabeada e no uso com roteador próprio ou Dual-WAN, repare em três detalhes práticos antes de passar o cabo. A Mini traz 1 porta Ethernet LAN com travamento (cabo Ethernet vendido à parte); se você plugar um RJ45 comum sem o cabo vedado oficial, a antena perde a vedação IP67 Tipo 4 contra chuva e poeira. O Router 3 da Padrão já traz duas portas Ethernet LAN protegidas dentro de casa. Ambas aceitam Modo Bypass para passar a conexão a um roteador ou sistema próprio via cabo, mas na Mini sair do Bypass exige redefinição de fábrica. Para expandir sem mesh de terceiros (incompatível), a Mini aceita mesh oficial Starlink com Router Mini, Router 3 e Router 2ª geração em até 3 nós."
       ],
@@ -297,7 +297,8 @@
         "A Starlink Mini funciona em casa grande sem outro roteador? Em casas maiores que 112 m² ou com paredes grossas entre a antena externa e os quartos, o sinal integrado pode perder força. Nesse caso, vale adicionar o Router Mini interno (até 204 m²) ou ligar outro roteador compatível.",
         "Qual gasta menos energia no nobreak durante quedas de luz? A Starlink Mini consome em média de 25 a 40 W (e aceita USB-C PD de pelo menos 100 W com cabo oficial), enquanto a Starlink Padrão consome de 75 a 100 W. Na prática, a Mini consome menos e tende a durar mais na mesma bateria.",
         "Posso ligar cabo Ethernet e roteador próprio nas duas? Sim. A Mini tem 1 porta Ethernet LAN com travamento (cabo Ethernet vendido à parte; usar RJ45 comum remove a proteção IP67), e o Router 3 da Padrão traz duas portas LAN. Ambas aceitam Modo Bypass para usar roteador próprio via cabo (na Mini, sair do Bypass exige redefinição de fábrica) e suportam o mesh oficial Starlink (compatível com Router Mini, Router 3 e Router 2ª geração, até 3 nós; incompatível com mesh de terceiros).",
-        "O link de indicação vale tanto na Starlink Mini quanto na Padrão? Sim. O crédito de R$ 200 no Brasil (45 € em Portugal) vale para assinaturas residenciais pedidas direto em starlink.com pelo link oficial, independente do kit exibido no seu endereço, e entra na fatura após dois ciclos mensais pagos."
+        "O link de indicação vale tanto na Starlink Mini quanto na Padrão? Sim. O crédito de R$ 200 no Brasil (45 € em Portugal) vale para assinaturas residenciais pedidas direto em starlink.com pelo link oficial, independente do kit exibido no seu endereço, e entra na fatura após dois ciclos mensais pagos.",
+        "Qual a diferença entre Starlink Mini e Starlink Mini X? Na página oficial de especificações da marca o equipamento aparece como Starlink Mini, enquanto a tela de pedido em mercados como Brasil, Portugal e Malásia exibe o nome Mini X (e nos Estados Unidos o aluguel residencial de entrada lista Starlink V5). No pedido residencial que recebemos no Brasil com o nome Mini X na tela, a etiqueta física da unidade traz o modelo UTA-231 (Anatel 01537-25-13890), o mesmo código UTA-231 da documentação regulatória pública da Starlink. Como a empresa não publica uma ficha separando Mini e Mini X, descrevemos apenas o que a tela de pedido e a caixa mostram, sem concluir que todo lote ou país siga a mesma revisão."
       ]
     }
   ],
@@ -316,6 +317,9 @@
   "affiliate": "starlink",
   "editorialNote": "Feito por Bruno Luiz com as especificações públicas, central de ajuda e telas de pedido da Starlink. Participamos da indicação e podemos receber recompensa pelo link.",
   "relatedArticles": [
+    {
+      "slug": "starlink-mini-x-teste-em-casa-primeiras-impressoes"
+    },
     {
       "slug": "starlink-fidelidade-como-cancelar"
     },

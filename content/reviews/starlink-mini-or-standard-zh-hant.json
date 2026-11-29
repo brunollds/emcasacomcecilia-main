@@ -26,7 +26,7 @@
   "metaDescription": "Starlink Mini 還是 Standard（V4＋Router 3）？比較 25–40 W 與 75–100 W 耗電、Wi-Fi 5 與 Wi-Fi 6、網口數與 Router Mini 差異，並整理台港澳現況與海外訂購實例。",
   "publishedAt": "2026年11月24日",
   "publishedAtISO": "2026-11-24",
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-11-28",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -100,7 +100,7 @@
     {
       "heading": "官方規格對比：Starlink Mini vs Standard（V4＋Router 3）",
       "paragraphs": [
-        "不要只看外觀大小：兩代硬體在路由器架構、供電功耗、Wi-Fi 世代、網路埠數量與防水設計上完全不同。以下數據全數取自 [Starlink 官方硬體規格頁面](https://www.starlink.com/specifications)，沒有自行估算數字。"
+        "不要只看外觀大小：兩代硬體在路由器架構、供電功耗、Wi-Fi 世代、網路埠數量與防水設計上完全不同。以下數據全數取自 [Starlink 官方硬體規格頁面](https://www.starlink.com/specifications)，沒有自行估算數字。 此外，我們在巴西下單（結帳頁顯示為 Mini X）並實際收到的家用天線，機身標籤型號為 UTA-231（巴西 Anatel 認證號 01537-25-13890），與 [Starlink 公開的 UTA-231 法規符合性文件](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)中的型號代碼相同；由於官方並未單獨發布區分 Mini 與 Mini X 的規格頁，這裡僅如實記錄訂購頁名稱與實物標籤資訊。"
       ],
       "comparisonTable": {
         "caption": "Starlink Mini 與 Starlink Standard V4（含 Router 3）官方規格比較。",
@@ -169,7 +169,7 @@
     {
       "heading": "室內訊號穿透、不斷電系統（UPS）與有線佈線實務",
       "paragraphs": [
-        "依實務經驗整理（依據官方規格推導，非本站現場實測）：在鋼筋混凝土隔間較多的住宅裡，Starlink Mini 把 Wi-Fi 5 路由器藏在戶外的天線內部，無線訊號得先穿過外牆才能進到客廳，標稱 112 m² 在穿牆後會再縮水。如果你的用途是在大房子穩定連線，要嘛把外接天線透過纜線拉進室內獨立路由器，要嘛在美國或支援套件上加裝官方 Router Mini（83.6 × 138 × 27 mm、僅 112 g、室內專用，支援 Wi-Fi 6 最高 204 m² 與 235 台裝置，並帶 2 個 1 Gbps RJ-45 埠）組成 Starlink Mesh。",
+        "正如我們在[Starlink Mini X 搭配 Router Mini 居家實測初體驗](/zh-hant/reviews/starlink-mini-x-home-test-zh-hant)中所驗證的：在厚牆住宅中，僅靠陽台戶外天線內建的 Wi-Fi 5（標稱 112 m²）穿牆後訊號會減弱，但將 Router Mini 移至陽台與客廳之間的中繼位置後，主客廳訊號隨即恢復穩定（首次測試未逐間測速，大坪數邊角可能仍需加裝 Mesh 節點）。如果你的用途是在大房子穩定連線，要嘛把外接天線透過纜線拉進室內獨立路由器，要嘛在美國或支援套件上加裝官方 Router Mini（83.6 × 138 × 27 mm、僅 112 g、室內專用，支援 Wi-Fi 6 最高 204 m² 與 235 台裝置，並帶 2 個 1 Gbps RJ-45 埠）組成 Starlink Mesh。",
         "反過來看，如果你主要想把 Starlink 當作光纖不穩時的備援網路、或在停電時靠行動電源站與 UPS 撐過斷電期，Mini 的低功耗就非常關鍵：平均 25–40 W 只有 Standard（75–100 W）的一半左右，加上 Mini 原生接受 12–48 V DC 輸入與 100 W USB PD 供電（搭配官方線材），同一顆電站能撐的時間明顯拉長。",
         "另外要注意有線連接與雙 WAN（Dual-WAN）故障轉移：Mini 機身帶 1 個帶鎖 Ethernet LAN 埠，原廠網線須另購，一旦在戶外直接插入市面一般 RJ45 水晶頭就會破壞 IP67 Type 4 防水密封；Standard V4 的 Router 3 本身就放在室內且內建 2 個 LAN 埠，需要拉有線接 NAS、監視器主機或切換至 Bypass 模式接自備路由器時更省事。兩者皆支援透過有線使用 Bypass 模式（注意 Mini 退出 Bypass 須恢復原廠設定），官方 Mesh 最多僅能串接 3 個 Starlink 官方節點（相容 Router Mini、Router 3 與第 2 代路由器，不相容第三方品牌無線 Mesh）。不同速率方案的比較請見[Starlink 住宅方案 100 Mbps、200 Mbps 與 Max 比較](/zh-hant/reviews/starlink-plans-100-200-max-zh-hant)。"
       ],
@@ -294,7 +294,8 @@
         "Starlink Mini 的網速會比 Standard 慢很多嗎？兩者在住宅方案中都能連線衛星網路，但 Standard 天線面積較大，在惡劣天氣或高負載下通常較有餘裕；實際下載與上傳表現仍取決於所在地區容量、遮蔽情況與所選方案上限。",
         "只有 Mini 的內建 Wi-Fi 夠用嗎？Mini 內建 Wi-Fi 5（標稱最大 112 m²），如果天線裝在室外穿過厚實水泥牆，屋內角落訊號可能會變弱。大屋建議改選 Standard V4＋Router 3，或透過有線／Starlink Router Mini 延伸訊號。",
         "買 Mini 或 Standard 都能拿到推薦獎勵嗎？可以，只要是在 starlink.com 透過推薦連結建立的新住宅或旅行方案訂單都符合資格，並於付清兩個完整計費週期後發放。金額依註冊國家而定，例如馬來西亞為 RM180，實際金額皆以你付款前訂購頁實際顯示為準。",
-        "Mini 可以直接插家裡一般的網路線連接路由器嗎？Mini 附有 1 個帶鎖 Ethernet LAN 埠（原廠網線須另購），在戶外改插一般 RJ45 接頭會失去 IP67 防水保護。兩者皆支援以有線方式啟用 Bypass 模式連接自備路由器或 Mesh（Mini 退出 Bypass 須恢復原廠設定），官方 Mesh 相容 Router Mini、Router 3 與第 2 代路由器（最多 3 節點，不相容第三方 Mesh）。"
+        "Mini 可以直接插家裡一般的網路線連接路由器嗎？Mini 附有 1 個帶鎖 Ethernet LAN 埠（原廠網線須另購），在戶外改插一般 RJ45 接頭會失去 IP67 防水保護。兩者皆支援以有線方式啟用 Bypass 模式連接自備路由器或 Mesh（Mini 退出 Bypass 須恢復原廠設定），官方 Mesh 相容 Router Mini、Router 3 與第 2 代路由器（最多 3 節點，不相容第三方 Mesh）。",
+        "Starlink Mini 和 Starlink Mini X 有什麼差別？在 Starlink 官方規格頁上該小型天線統一稱為 Starlink Mini，而在巴西、葡萄牙、馬來西亞等市場的訂購頁上則顯示為 Mini X（美國 100 Mbps 租賃頁顯示為 Starlink V5）。我們在巴西依頁面顯示的 Mini X 下單收貨後，機身實物標籤印製的型號為 UTA-231（Anatel 01537-25-13890），與 Starlink 公開法規文件中的 UTA-231 型號一致。由於官方並未發布區分 Mini 與 Mini X 的專門說明，這裡僅陳述結帳頁與機身標籤所顯示的事實，不做額外推論。"
       ]
     }
   ],
@@ -319,6 +320,9 @@
   "affiliate": "starlink",
   "editorialNote": "本比較依 Starlink 官方硬體規格頁面、說明中心與公開訂購頁面整理而成。本站參與 Starlink 推薦計畫，若你經由推薦連結完成符合條件的訂閱，我們可能獲得獎勵。",
   "relatedArticles": [
+    {
+      "slug": "starlink-mini-x-home-test-zh-hant"
+    },
     {
       "slug": "starlink-cancel-zh-hant"
     },
