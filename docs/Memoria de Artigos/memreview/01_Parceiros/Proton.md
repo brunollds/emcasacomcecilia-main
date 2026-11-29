@@ -76,3 +76,10 @@ Consultas literais coletadas em 26/11/2026 (detalhes e leitura da Mullvad em [[p
 - **Proton VPN × NordVPN (PT-BR / EN-US):** `proton vpn ou nordvpn`, `proton vpn vs nordvpn`, `proton vpn vs nordvpn price`, `proton vpn vs nordvpn speed`, `proton vpn vs nordvpn for streaming`, `proton vpn vs nordvpn for torrenting`, `proton vpn vs nordvpn 2026`, `proton vpn vs nordvpn vs mullvad`.
 - **Proton VPN × Mullvad (PT-BR / EN-US):** `proton vpn ou mullvad`, `proton vpn vs mullvad`, `proton vpn vs mullvad reddit`, `proton vpn vs mullvad 2026`, `protonvpn vs mullvad speed`, `protonvpn vs mullvad privacy`, `proton vpn or mullvad`, `proton vpn plus vs mullvad`, `mullvad vs protonvpn`, `mullvad vs proton speed`.
 - **Reconferido em 26/11:** as três listas acima são as sugestões que o autocompletar devolveu. A primeira versão trazia sete que ele não devolve ("vs nordvpn reddit", "vs nordvpn privacy", "vs mullvad port forwarding", "vs mullvad torrenting" e outras): saíram.
+
+### Autocompletar de 29/11/2026 (PN8 e PN9)
+
+Coletado para os briefings [[proton-mail-vale-a-pena]] (PN8) e [[proton-pass-ou-bitwarden]] (PN9); lista completa e leituras das páginas em [[proton-mail-pass-fatos-2911]].
+
+- **Proton Mail (pt-BR):** `protonmail vale a pena`, `proton mail é seguro`, `proton mail é bom`, `proton mail é gratuito`, `proton mail é pago`, `proton mail ou gmail`, `proton mail ou tuta`.
+- **Proton Pass (pt-BR e en-US):** `proton pass ou bitwarden`, `bitwarden ou proton pass`, `proton pass vs bitwarden`, `bitwarden vs proton pass`, `proton pass vs bitwarden free`. "proton pass vale" voltou vazio.
