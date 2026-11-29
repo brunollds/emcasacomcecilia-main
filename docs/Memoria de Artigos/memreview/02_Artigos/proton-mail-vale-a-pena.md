@@ -54,7 +54,7 @@ GO do Bruno recebido na sessão de pauta em 29/11/2026. Leituras do dia em [[pro
 
 - **Botão principal:** `https://go.getproton.me/SH39L` (Proton Mail), `sponsored`. Link interno para `/cupons/proton` (`/<locale>/coupons/proton` nos outros idiomas). `coupon: null`: nada de "cupom" nem de percentual prometido pelo link.
 - **Nunca abrir o link** `go.getproton.me`: o clique grava atribuição.
-- **Uso próprio:** escrever "há quase dez anos", sem número exato. O relato cobre o que o plano grátis faz no dia a dia. O espaço da conta do Bruno só entra se ele olhar em Configurações: as páginas não dizem quanto tem uma conta antiga.
+- **Uso próprio:** escrever "há quase dez anos", sem número exato. O relato cobre o que o plano grátis faz no dia a dia. A conta do Bruno tem 1 GB (resposta dele em 29/11), o mesmo teto que a página de preços dá ao grátis hoje.
 - **Preço:** sempre o valor cobrado de uma vez e o da renovação ao lado. No PT, em reais, relidos no navegador no dia. Nos outros 10 idiomas, USD (e EUR onde a página mostrar), sem `R$`.
 - **A oferta de "Mail Plus por `$1.00`" no primeiro mês** que a página abre num aviso fica fora do texto: é da loja e muda sem aviso.
 - **Gmail é concorrente sem parceria:** sem link, sem logo, sem print, tratado com justiça. O que o Gmail faz melhor entra no capítulo.
@@ -91,7 +91,7 @@ GO do Bruno recebido na sessão de pauta em 29/11/2026. Leituras do dia em [[pro
 | Mail Plus: 15 GB, 10 endereços, 1 domínio, 10 aliases | "A Proton informa" | página de preços | Lido em 29/11 |
 | Mail Plus em dólar: `$4.99` por mês; `$29.88` no primeiro ano, renova por `$47.88` | "A Proton informa" | página de preços | Lido em 29/11 |
 | Mail Plus em reais: `R$ 17,49`; `R$ 105,48`, renova por `R$ 167,88` | "A Proton informa" | [[proton-fatos-1711]] | `[PENDENTE: navegador]`: reler com o seletor em BRL |
-| Uso do Proton Mail grátis há quase dez anos | experiência própria | Bruno, 17/11 | Vale; espaço da conta dele só se ele informar |
+| Uso do Proton Mail grátis há quase dez anos | experiência própria | Bruno, 17/11 | Vale; a conta dele tem 1 GB (Bruno, 29/11) |
 | Espaço e recursos do Gmail grátis | "O Google informa" | páginas do Google | `[PENDENTE: navegador]` |
 | Como o Easy Switch importa do Gmail | "A Proton informa" | `proton.me/easyswitch` | `[PENDENTE: navegador]` |
 | Criptografia com quem não usa Proton | "A Proton informa" | central de ajuda | `[PENDENTE: navegador]` |
@@ -113,7 +113,7 @@ Quase dez anos de uso do plano grátis, que os comparativos de afiliado não tê
 4. Página de ajuda sobre e-mail protegido por senha para quem não usa Proton.
 5. SERP de "proton mail vale a pena" e de "proton mail ou gmail".
 
-### Pergunta para o Bruno (não trava a redação)
+### Respostas do Bruno (29/11)
 
 - **Assinatura do artigo (respondida em 29/11):** assinam o Bruno e a Cecília. `review.authors` leva a Cecília e `bruno-luiz`, o relato de uso sai atribuído ao Bruno pelo nome no texto e o artigo leva a caixa do Bruno logo depois da da Cecília.
-- **Espaço da conta antiga:** quanto aparece em Configurações → Conta. Sem isso, o artigo não fala do espaço da conta dele.
+- **Espaço da conta antiga (respondida em 29/11):** 1 GB.
