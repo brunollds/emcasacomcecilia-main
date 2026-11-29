@@ -34,7 +34,7 @@
   "metaDescription": "Black Friday Hostinger: SONAR20 dá 20% extra nos planos elegíveis. Compare o total inicial e a renovação; no ciclo mensal, confira a aplicação.",
   "publishedAt": "19 de outubro de 2026",
   "publishedAtISO": "2026-10-19",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/hostinger/black-friday-hostinger-capa-v2.webp",
@@ -51,8 +51,8 @@
     {
       "heading": "A Black Friday da Hostinger já começou?",
       "paragraphs": [
-        "Já começou. A FAQ oficial da Hostinger diz: \"A promoção Black Friday da Hostinger acontece de 19 de outubro a 14 de dezembro de 2026.\" A página global em inglês diz a mesma data.",
-        "Em 23/11, a página brasileira mostra até 82% de desconto em hospedagem de sites e até 66% em VPS. São os números dos banners, calculados sobre o preço cheio de cada plano: o que você paga, plano por plano, está nos quadros abaixo."
+        "Já começou. A FAQ oficial da Hostinger diz: \"A promoção Black Friday da Hostinger acontece de 19 de outubro a 14 de dezembro de 2026.\" A página global em inglês traz a mesma data, e em 29/11/2026 não há tabela separada de Cyber Monday (/br/cyber-monday retorna erro 404): é a mesma campanha contínua até 14/12.",
+        "Na leitura de 29/11, a página brasileira segue anunciando até 82% de desconto em hospedagem de sites e até 66% em VPS, agora com bônus de dobro de créditos Hostinger nos planos anuais em vez de meses extras. Os percentuais dos banners saem do preço cheio de cada plano: o que você paga, plano por plano, está nos quadros abaixo."
       ],
       "images": [
         {
@@ -70,7 +70,7 @@
         "A Hostinger cobra o período inteiro de uma vez e mostra o valor dividido por mês. O que sai do seu bolso na contratação é o total: o equivalente por mês serve só para comparar planos."
       ],
       "comparisonTable": {
-        "caption": "Página brasileira da Hostinger, em reais, lida em meados de novembro, no plano de 48 meses. Conferimos no carrinho o Premium e o Cloud Startup; nos outros, o total com SONAR20 é a mesma conta de 20% sobre o total.",
+        "caption": "Página brasileira da Hostinger, em reais, conferida no fim de novembro no plano de 48 meses. Testamos no carrinho Single e Premium (e antes o Cloud Startup); nos demais, o total com SONAR20 segue a mesma redução de 20% sobre o total.",
         "headers": [
           "Plano",
           "Total sem SONAR20",
@@ -105,10 +105,10 @@
         ]
       },
       "postParagraphs": [
-        "Os preços são da página brasileira, conferida em 23/11/2026, em reais, sem impostos adicionais no resumo do carrinho. O total com SONAR20 é o total do período menos 20%, arredondado no centavo. Fazer a conta pela mensalidade arredondada dá alguns centavos a menos e não bate com a cobrança: no Premium, o carrinho passou de R$ 479,52 para R$ 383,62, com \"Cupom aplicado: SONAR20\".",
-        "Conferimos no carrinho, sem login, o Premium brasileiro em 16/11/2026 e o Cloud Startup em 07/11/2026 (de R$ 1.919,52 para R$ 1.535,62). Nos outros planos, o valor da coluna é a mesma conta de 20% sobre o total que a página mostra. O carrinho mostra o desconto antes do pagamento: confira o seu.",
-        "**O prazo.** No Premium brasileiro, 12, 24 e 48 meses tinham o mesmo equivalente mensal da campanha. Com SONAR20, o total foi de R$ 95,90 por 12 meses, R$ 191,81 por 24 e R$ 383,62 por 48. O prazo curto exige menos dinheiro agora; o longo adia a renovação. Escolha pelo tempo que você pretende manter o projeto e pelo valor que pode comprometer de uma vez.",
-        "**Plano de 1 mês.** Nos ciclos de 12, 24 e 48 meses, os 20% entram. No ciclo de 1 mês, depende do plano: no teste de 23/11/2026, o carrinho aceitou o SONAR20 no Cloud Startup de 1 mês (de R$ 139,99 para R$ 111,99) e respondeu que o cupom era inválido no Single (R$ 29,99) e no Premium (R$ 48,99). Por isso, confira a linha \"Cupom aplicado\" no carrinho antes de pagar."
+        "Os preços são da página brasileira, conferida em 29/11/2026, em reais, sem impostos adicionais no resumo do carrinho. O total com SONAR20 é o total do período menos 20%, arredondado no centavo. Fazer a conta pela mensalidade arredondada dá alguns centavos de diferença e não bate com a cobrança: no Single de 48 meses o carrinho passou de R$ 287,52 para R$ 230,02 (-R$ 57,50), e no Premium de 48 meses caiu de R$ 479,52 para R$ 383,62 (-R$ 95,90), com \"Cupom aplicado: SONAR20\".",
+        "Conferimos no carrinho, sem link e sem login, o Single (12 e 48 meses) e o Premium (48 meses) na leitura mais recente, além do Cloud Startup anteriormente (de R$ 1.919,52 para R$ 1.535,62). No Unlimited, o valor da coluna segue o mesmo desconto de 20% sobre o total da página. O carrinho mostra o desconto antes do pagamento: confira o seu.",
+        "**O prazo.** No Premium brasileiro, 12, 24 e 48 meses tinham o mesmo equivalente mensal da campanha; no Single de 12 meses, o total passou de R$ 143,88 para R$ 115,10 com SONAR20. O prazo curto exige menos dinheiro agora; o longo adia a renovação. Escolha pelo tempo que você pretende manter o projeto e pelo valor que pode comprometer de uma vez.",
+        "**Plano de 1 mês.** Nos ciclos de 12, 24 e 48 meses, os 20% entram. No ciclo de 1 mês, depende do plano: no carrinho brasileiro, o SONAR20 entrou no VPS KVM 2 de 1 mês (de R$ 56,99 para R$ 45,59) e no Cloud Startup de 1 mês (de R$ 139,99 para R$ 111,99), mas respondeu \"O cupom é inválido\" no Single (R$ 29,99) e no Premium (R$ 48,99) mensais. Por isso, confira sempre a linha \"Cupom aplicado\" antes de pagar."
       ],
       "links": [
         {
@@ -124,7 +124,7 @@
         "No VPS, o prazo da campanha que lemos é o de 24 meses, também cobrado de uma vez."
       ],
       "comparisonTable": {
-        "caption": "Página brasileira da Hostinger, em reais, lida em meados de novembro, no plano de 24 meses. O total com SONAR20 é a conta de 20% sobre o total da página.",
+        "caption": "Página brasileira da Hostinger, em reais, no plano de 24 meses. Testamos o VPS KVM 2 no carrinho; nos demais, o total com SONAR20 aplica os mesmos 20% sobre o total da página.",
         "headers": [
           "Plano",
           "Total sem SONAR20",
@@ -157,7 +157,10 @@
             "R$ 95,99"
           ]
         ]
-      }
+      },
+      "postParagraphs": [
+        "No teste do carrinho brasileiro, o VPS KVM 2 caiu de R$ 1.031,76 para R$ 825,41 em 24 meses (-R$ 206,35), de R$ 599,88 para R$ 479,90 em 12 meses e de R$ 56,99 para R$ 45,59 no ciclo de 1 mês, sempre com a etiqueta \"Cupom aplicado: SONAR20\"."
+      ]
     },
     {
       "heading": "Renovação: quanto cada plano custa depois",
@@ -165,7 +168,7 @@
         "A renovação não tem o desconto da campanha nem o do código. Compare as duas colunas antes de escolher: é a diferença entre o que você paga agora e o que vai pagar para continuar."
       ],
       "comparisonTable": {
-        "caption": "Preço por mês anunciado na página brasileira da Hostinger em meados de novembro: o da campanha, sem o código, e o da renovação.",
+        "caption": "Preço por mês anunciado na página brasileira da Hostinger no fim de novembro: o da campanha, sem o código, e o da renovação.",
         "headers": [
           "Plano",
           "Equivalente mensal da campanha, sem código",
@@ -215,14 +218,14 @@
         ]
       },
       "image": {
-        "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-pt.webp",
-        "alt": "Gráfico de barras com o preço por mês dos planos da Hostinger no primeiro período e na renovação: Single, Premium, Unlimited e Cloud Startup na hospedagem, e KVM 1, 2, 4 e 8 no VPS; em todos, a renovação é mais cara",
-        "caption": "Cada plano em duas barras: o preço por mês no primeiro período e na renovação. Quadro do Em Casa com Cecília, pelos preços da página da Hostinger.",
+        "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-pt-v2.webp",
+        "alt": "Gráfico de barras com o preço por mês dos planos da Hostinger Brasil no primeiro período e na renovação: Single, Premium, Unlimited e Cloud Startup na hospedagem, e KVM 1, 2, 4 e 8 no VPS; aviso na base manda conferir no carrinho quantos meses serão cobrados por ciclo",
+        "caption": "Cada plano em duas barras: o preço mensal no primeiro período e na renovação, sem cupom, na página brasileira da Hostinger. Quadro do Em Casa com Cecília.",
         "objectFit": "contain",
         "aspectRatio": 1
       },
       "postParagraphs": [
-        "**Renovação.** Os 20% do SONAR20 valem em planos novos elegíveis, também para quem já é cliente e contrata um plano novo. Na renovação de um plano que você já tem e no registro avulso de domínio, o código não dá desconto. O resumo do Premium dizia que o plano renova por R$ 38,99 por mês, cobrados a cada 12 meses; não lemos o ciclo de renovação dos outros planos. A conta completa está em [Renovação da Hostinger e o SONAR20](/reviews/hostinger-renovacao-cupom-sonar20).",
+        "**Renovação.** Os 20% do SONAR20 valem em planos novos elegíveis, também para quem já é cliente e contrata um plano novo. Na renovação de um plano que você já tem e no registro avulso de domínio, o código não dá desconto. No carrinho, o Single e o Premium de 48 meses mostraram renovação cobrada a cada 12 meses (R$ 23,99/mês e R$ 38,99/mês), enquanto o VPS KVM 2 de 24 meses mostrou renovação a cada 24 meses (R$ 77,99/mês), divergindo do aviso de \"mesmo período\" dos cards da vitrine. O detalhamento está em [Renovação da Hostinger e o SONAR20](/reviews/hostinger-renovacao-cupom-sonar20).",
         "Onde colar o código, passo a passo, está em [Cupom Hostinger SONAR20](/reviews/cupom-hostinger-indicacao)."
       ]
     },
@@ -306,7 +309,7 @@
         "Qual VPS da Hostinger serve para o OpenClaw? Com o modelo acessado por API, o KVM 1 é um ponto de partida. Para executar o modelo no próprio servidor, a escolha depende do modelo, do contexto e da memória disponível: veja o guia do OpenClaw antes de contratar.",
         "O preço da Black Friday continua na renovação? Não. Ele vale para o período inicial da assinatura. A renovação sai pelo preço normal do plano.",
         "O SONAR20 vale junto com o preço da Black Friday? Sim, nos planos novos elegíveis: os 20% saem do preço da campanha. Como o preço muda, confira o total no carrinho.",
-        "O SONAR20 vale no plano de 1 mês? Depende do plano. Nos ciclos de 12, 24 e 48 meses, os 20% entram. No ciclo de 1 mês, no nosso teste de novembro o carrinho aceitou o código no Cloud Startup e o recusou no Single e no Premium. Confira a linha \"Cupom aplicado\" no carrinho antes de pagar.",
+        "O SONAR20 vale no plano de 1 mês? Depende do plano. Nos ciclos de 12, 24 e 48 meses, os 20% entram. No ciclo de 1 mês, no nosso teste o carrinho aceitou o código no VPS KVM 2 e no Cloud Startup, mas o recusou no Single e no Premium. Confira a linha \"Cupom aplicado\" no carrinho antes de pagar.",
         "A garantia de reembolso vale na Black Friday? A FAQ diz que os planos elegíveis têm garantia de 30 dias, com termos e exclusões. O que fica de fora está em [Hostinger é confiável?](/reviews/hostinger-e-confiavel).",
         "O SONAR20 vale para quem já é cliente da Hostinger? Sim, se você contratar um plano novo elegível. O SONAR20 não desconta a renovação do plano atual nem o registro avulso de domínio. Confira a aplicação no plano e no prazo escolhidos."
       ]

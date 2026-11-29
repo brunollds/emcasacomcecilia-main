@@ -180,9 +180,9 @@
         "Pour Economy sur un an, GoDaddy affiche un renouvellement de 143,88 US$, soit 12 US$ de plus par an que Premium. Le calcul sur quatre ans suppose ce tarif annuel ; vérifiez le renouvellement annoncé pour la durée que vous choisissez."
       ],
       "image": {
-        "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-fr.webp",
-        "alt": "Graphique en barres du prix par mois des forfaits Hostinger sur la première période et au renouvellement : Premium, Unlimited et Cloud Startup en hébergement, et KVM 1, 2, 4 et 8 en VPS ; pour tous, le renouvellement coûte plus cher",
-        "caption": "Chaque forfait en deux barres : le prix par mois sur la première période et au renouvellement. Graphique d'Em Casa com Cecília, d'après les prix de la page de Hostinger.",
+        "src": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-fr.webp",
+        "alt": "Graphique en barres du prix mensuel en dollars des forfaits du site international de Hostinger sur la première période et au renouvellement (Premium, Unlimited, Cloud Startup et VPS KVM 1 à 8), invitant à vérifier dans le panier le nombre de mois facturés par cycle",
+        "caption": "Chaque forfait en deux barres : le prix par mois sur la première période et au renouvellement sur le site international de Hostinger (US$). Graphique d'Em Casa com Cecília.",
         "objectFit": "contain",
         "aspectRatio": 1
       }

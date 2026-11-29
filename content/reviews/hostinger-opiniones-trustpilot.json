@@ -34,7 +34,7 @@
   "metaDescription": "Hostinger en Trustpilot (noviembre de 2026): TrustScore 4,6 con 74.384 opiniones, 99 % de las negativas respondidas y cobros y renovación entre las quejas principales. Mira cómo desactivar la renovación.",
   "publishedAt": "19 de octubre de 2026",
   "publishedAtISO": "2026-10-19",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -201,17 +201,17 @@
     {
       "heading": "Cómo desactivar la renovación automática",
       "paragraphs": [
-        "Según el centro de ayuda de Hostinger, el camino es este:"
+        "El centro de ayuda de Hostinger, en inglés, describe este camino:"
       ],
       "bullets": [
         "En hPanel, abre tu perfil y entra en Facturación (Billing).",
         "Elige Suscripciones (Subscriptions).",
-        "Busca el servicio que quieres modificar.",
-        "Haz clic en el interruptor que está al lado: se abre una página con los riesgos y avisos de ese tipo de producto.",
-        "Lee la información y confirma tu elección."
+        "Busca el servicio que quieres modificar y haz clic en Administrar (Manage).",
+        "Al final de los detalles de la suscripción, haz clic en Cancelar suscripción (Cancel subscription).",
+        "Lee los avisos de ese producto y confirma la elección."
       ],
       "postParagraphs": [
-        "Con la opción desactivada, el producto sigue activo hasta la fecha de vencimiento. Para volver a activarla, haz clic otra vez en el mismo interruptor. Desactivarla no reembolsa los cobros que ya se procesaron. Los nombres de los menús pueden cambiar; busca la opción de renovación automática en el área de facturación."
+        "Al cancelar la renovación automática, el producto sigue activo hasta la fecha de vencimiento y no vuelve a cobrarse. Este paso no reembolsa los cobros ya procesados. Los nombres de los menús pueden cambiar; busca la gestión de suscripciones en el área de facturación."
       ]
     },
     {
@@ -252,7 +252,7 @@
         "¿Son confiables las opiniones de Hostinger en Trustpilot? El perfil está reclamado y lo administra la empresa, que invita a los clientes a opinar. En nuestra muestra, 78 de las 100 opiniones de cinco estrellas más recientes fueron invitadas, y 92 de las 100 de una estrella más recientes fueron espontáneas. Trustpilot dice que no revisa las opiniones una por una.",
         "¿De qué se quejan los clientes de Hostinger en Trustpilot? Entre las 86 quejas de las 100 opiniones de una estrella más recientes, los temas principales fueron la atención por IA y no llegar a una persona (unas 45), los cobros y la renovación (unas 38) y los dominios (unas 27).",
         "¿Hostinger responde a las opiniones negativas? Sí. La página dice que la empresa responde al 99 % de las opiniones negativas, en promedio en menos de 1 día, y que puede usar IA en las respuestas. En nuestra muestra, 80 de las 86 quejas tenían respuesta.",
-        "¿Cómo desactivo la renovación automática de Hostinger? En hPanel, abre tu perfil, entra en Facturación y luego en Suscripciones, busca el servicio y haz clic en el interruptor que está al lado. Lee los avisos y confirma. El producto sigue activo hasta la fecha de vencimiento.",
+        "¿Cómo desactivo la renovación automática de Hostinger? Según describe el centro de ayuda en inglés de Hostinger, en hPanel abre tu perfil, entra en Facturación y luego en Suscripciones, haz clic en Administrar junto al servicio y elige Cancelar suscripción. El producto sigue activo hasta la fecha de vencimiento.",
         "¿El SONAR20 vale para quien ya es cliente de Hostinger? Sí, en compra nueva: quien ya tiene cuenta y contrata un plan o producto nuevo también obtiene el 20 %, salvo en el registro de dominios. La renovación de un plan que ya tienes se cobra al precio de lista, sin descuento."
       ]
     }
@@ -282,7 +282,7 @@
   "decision": {
     "takeIf": [
       "vas a usar Trustpilot solo como punto de partida y leerás las respuestas y las quejas más citadas del perfil antes de comprar",
-      "mantendrás bajo control la renovación automática, con la fecha de vencimiento anotada y el interruptor de Suscripciones a mano"
+      "mantendrás bajo control la renovación automática, con la fecha de vencimiento anotada y el menú de Suscripciones a mano"
     ],
     "skipIf": [
       "quieres decidir solo por la calificación, sin mirar el tipo de queja ni cómo se arma el puntaje",

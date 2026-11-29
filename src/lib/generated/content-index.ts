@@ -113003,7 +113003,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Hostinger no Reclame Aqui, com o cupom SONAR20 de 20% OFF: nota 8,4 e 86,6% das reclamações resolvidas nos 6 meses até out/2026.",
     "publishedAt": "19 de outubro de 2026",
     "publishedAtISO": "2026-10-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/hostinger/hostinger-reclame-aqui-nota-reputacao-capa-pt-v2.webp",
@@ -113143,14 +113143,14 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Como desligar a renovação automática",
         "paragraphs": [
-          "A central de ajuda da Hostinger dá este caminho:"
+          "A central de ajuda da Hostinger, em inglês, descreve este caminho:"
         ],
         "bullets": [
           "No hPanel, abra o perfil e vá em **Faturamento** (Billing).",
           "Escolha **Assinaturas** (Subscriptions).",
-          "Localize o serviço que você quer alterar.",
-          "Clique na chave (toggle) ao lado do serviço. Abre uma página com os riscos e avisos daquele tipo de produto.",
-          "Leia as informações e confirme a escolha."
+          "Localize o serviço e clique em **Gerenciar** (Manage).",
+          "No fim dos detalhes da assinatura, clique em **Cancelar assinatura** (Cancel subscription).",
+          "Leia os avisos sobre aquele produto e confirme."
         ],
         "images": [
           {
@@ -113162,7 +113162,7 @@ const reviewsChunk0: unknown[] = [
           }
         ],
         "postParagraphs": [
-          "Quando a opção estiver desligada, o produto segue ativo até a data de vencimento. Para ligar de novo, clique na mesma chave outra vez. Desligar não devolve cobranças já processadas. Os nomes dos menus podem mudar; se mudarem, procure \"renovação automática\" na área de faturamento."
+          "Quando a renovação automática é cancelada, o produto segue ativo até a data de vencimento e não gera nova cobrança. Esse procedimento não devolve cobranças já processadas. Atenção: na nossa conferência do fim de novembro, a página de ajuda em português da Hostinger seguia desatualizada havia sete meses e ainda mostrava o caminho antigo (Faturas → Serviços → botão de três pontinhos → Configurações de Renovação)."
         ]
       },
       {
@@ -113227,7 +113227,7 @@ const reviewsChunk0: unknown[] = [
           "A Hostinger tem nota boa no Reclame Aqui? Nos 6 meses até outubro, a reputação era Ótima: nota 8,4 nos últimos 6 meses, nos últimos 12 meses e no geral.",
           "Quais são as reclamações mais comuns da Hostinger? No ranking de problemas do Reclame Aqui (aba geral, até 3 anos), cobrança indevida aparece com 21,75%, o item mais citado.",
           "A Hostinger responde reclamações? Sim. 99,9% das reclamações dos últimos 6 meses foram respondidas, e 1 aguardava resposta.",
-          "Como desligar a renovação automática da Hostinger? No hPanel, abra o perfil, vá em Faturamento e depois em Assinaturas, localize o serviço e clique na chave ao lado. Leia os avisos e confirme. O produto segue ativo até o vencimento.",
+          "Como desligar a renovação automática da Hostinger? Pela central de ajuda da Hostinger em inglês, abra o perfil no hPanel, vá em Faturamento e depois em Assinaturas, clique em Gerenciar no serviço e escolha Cancelar assinatura. Leia os avisos e confirme; o produto segue ativo até o vencimento.",
           "O SONAR20 vale para quem já é cliente da Hostinger? Sim, em compra nova: quem já tem conta e contrata um plano ou produto novo também ganha os 20% (o registro de domínio fica de fora). A renovação de um plano que você já tem sai pelo preço de tabela, sem desconto."
         ]
       }
@@ -113257,7 +113257,7 @@ const reviewsChunk0: unknown[] = [
     "decision": {
       "takeIf": [
         "vai usar o Reclame Aqui e o Trustpilot só como ponto de partida e ler as respostas e as queixas mais citadas antes de contratar",
-        "vai manter a renovação automática sob controle, com a data de vencimento anotada e a chave de Assinaturas à mão"
+        "vai manter a renovação automática sob controle, com a data de vencimento anotada e o menu de Assinaturas à mão"
       ],
       "skipIf": [
         "quer decidir só pela nota, sem olhar o tipo de queixa nem o tempo de resposta",
@@ -113301,7 +113301,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Hostinger on Trustpilot (November 2026): TrustScore 4.6 from 74,384 reviews, 99% of negative ones answered, and billing and renewal among the top complaints. See how to turn off renewal.",
     "publishedAt": "October 19, 2026",
     "publishedAtISO": "2026-10-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -113468,17 +113468,17 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "How to turn off automatic renewal",
         "paragraphs": [
-          "According to Hostinger’s help center, the path is this:"
+          "Hostinger’s help center, in English, describes this path:"
         ],
         "bullets": [
           "In your account, open your profile and go to Billing.",
           "Select Subscriptions.",
-          "Find the service you want to update.",
-          "Click the toggle switch next to it. A page opens with the risks and warnings for that product type.",
-          "Review the information and confirm your choice."
+          "Find the service you want to update and click Manage.",
+          "At the bottom of the subscription details, click Cancel subscription.",
+          "Review the warnings for that product type and confirm."
         ],
         "postParagraphs": [
-          "With the option off, the product stays active until the expiry date. To turn it back on, click the same toggle switch again. Turning it off does not refund charges that were already processed. Menu names can change, so look for the automatic renewal option in the billing area."
+          "Once cancelled, the service stays active until the expiry date and is not billed again. Cancelling auto-renewal does not refund charges that were already processed. Menu names can change, so look for the subscription management option in the billing area."
         ]
       },
       {
@@ -113519,7 +113519,7 @@ const reviewsChunk0: unknown[] = [
           "Are Hostinger’s Trustpilot reviews reliable? The profile is claimed and managed by the company, which invites customers to review. In our sample, 78 of the 100 most recent five-star reviews were invited, and 92 of the 100 most recent one-star reviews were organic. Trustpilot says it does not check reviews one by one.",
           "What do Hostinger customers complain about on Trustpilot? Among the 86 complaints in the 100 most recent one-star reviews, the main themes were AI support and not reaching a person (about 45), billing and renewal (about 38) and domains (about 27).",
           "Does Hostinger answer negative reviews? Yes. The page says the company responds to 99% of negative reviews, on average in under 1 day, and may use AI in the replies. In our sample, 80 of 86 complaints had a reply.",
-          "How do I turn off Hostinger’s automatic renewal? In your profile, open Billing, then Subscriptions, find the service and click the toggle switch next to it. Review the warnings and confirm. The product stays active until the expiry date.",
+          "How do I turn off Hostinger’s automatic renewal? As Hostinger’s English help center describes, open your profile, go to Billing and then Subscriptions, click Manage on the service and select Cancel subscription. Review the warnings and confirm; the product stays active until the expiry date.",
           "Does SONAR20 work for people who are already Hostinger customers? Yes, on a new purchase: if you already have an account and buy a new plan or product, you also get the 20%, except on domain registration. The renewal of a plan you already have is charged at the list price, with no discount."
         ]
       }
@@ -113549,7 +113549,7 @@ const reviewsChunk0: unknown[] = [
     "decision": {
       "takeIf": [
         "you will use Trustpilot only as a starting point and read the replies and the most cited complaints on the profile before buying",
-        "you will keep automatic renewal under control, with the expiry date noted and the Subscriptions toggle within reach"
+        "you will keep automatic renewal under control, with the expiry date noted and the Subscriptions menu within reach"
       ],
       "skipIf": [
         "you want to decide on the score alone, without looking at the kind of complaint or at how the score is built",
@@ -113593,7 +113593,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Hostinger en Trustpilot (noviembre de 2026): TrustScore 4,6 con 74.384 opiniones, 99 % de las negativas respondidas y cobros y renovación entre las quejas principales. Mira cómo desactivar la renovación.",
     "publishedAt": "19 de octubre de 2026",
     "publishedAtISO": "2026-10-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -113760,17 +113760,17 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Cómo desactivar la renovación automática",
         "paragraphs": [
-          "Según el centro de ayuda de Hostinger, el camino es este:"
+          "El centro de ayuda de Hostinger, en inglés, describe este camino:"
         ],
         "bullets": [
           "En hPanel, abre tu perfil y entra en Facturación (Billing).",
           "Elige Suscripciones (Subscriptions).",
-          "Busca el servicio que quieres modificar.",
-          "Haz clic en el interruptor que está al lado: se abre una página con los riesgos y avisos de ese tipo de producto.",
-          "Lee la información y confirma tu elección."
+          "Busca el servicio que quieres modificar y haz clic en Administrar (Manage).",
+          "Al final de los detalles de la suscripción, haz clic en Cancelar suscripción (Cancel subscription).",
+          "Lee los avisos de ese producto y confirma la elección."
         ],
         "postParagraphs": [
-          "Con la opción desactivada, el producto sigue activo hasta la fecha de vencimiento. Para volver a activarla, haz clic otra vez en el mismo interruptor. Desactivarla no reembolsa los cobros que ya se procesaron. Los nombres de los menús pueden cambiar; busca la opción de renovación automática en el área de facturación."
+          "Al cancelar la renovación automática, el producto sigue activo hasta la fecha de vencimiento y no vuelve a cobrarse. Este paso no reembolsa los cobros ya procesados. Los nombres de los menús pueden cambiar; busca la gestión de suscripciones en el área de facturación."
         ]
       },
       {
@@ -113811,7 +113811,7 @@ const reviewsChunk0: unknown[] = [
           "¿Son confiables las opiniones de Hostinger en Trustpilot? El perfil está reclamado y lo administra la empresa, que invita a los clientes a opinar. En nuestra muestra, 78 de las 100 opiniones de cinco estrellas más recientes fueron invitadas, y 92 de las 100 de una estrella más recientes fueron espontáneas. Trustpilot dice que no revisa las opiniones una por una.",
           "¿De qué se quejan los clientes de Hostinger en Trustpilot? Entre las 86 quejas de las 100 opiniones de una estrella más recientes, los temas principales fueron la atención por IA y no llegar a una persona (unas 45), los cobros y la renovación (unas 38) y los dominios (unas 27).",
           "¿Hostinger responde a las opiniones negativas? Sí. La página dice que la empresa responde al 99 % de las opiniones negativas, en promedio en menos de 1 día, y que puede usar IA en las respuestas. En nuestra muestra, 80 de las 86 quejas tenían respuesta.",
-          "¿Cómo desactivo la renovación automática de Hostinger? En hPanel, abre tu perfil, entra en Facturación y luego en Suscripciones, busca el servicio y haz clic en el interruptor que está al lado. Lee los avisos y confirma. El producto sigue activo hasta la fecha de vencimiento.",
+          "¿Cómo desactivo la renovación automática de Hostinger? Según describe el centro de ayuda en inglés de Hostinger, en hPanel abre tu perfil, entra en Facturación y luego en Suscripciones, haz clic en Administrar junto al servicio y elige Cancelar suscripción. El producto sigue activo hasta la fecha de vencimiento.",
           "¿El SONAR20 vale para quien ya es cliente de Hostinger? Sí, en compra nueva: quien ya tiene cuenta y contrata un plan o producto nuevo también obtiene el 20 %, salvo en el registro de dominios. La renovación de un plan que ya tienes se cobra al precio de lista, sin descuento."
         ]
       }
@@ -113841,7 +113841,7 @@ const reviewsChunk0: unknown[] = [
     "decision": {
       "takeIf": [
         "vas a usar Trustpilot solo como punto de partida y leerás las respuestas y las quejas más citadas del perfil antes de comprar",
-        "mantendrás bajo control la renovación automática, con la fecha de vencimiento anotada y el interruptor de Suscripciones a mano"
+        "mantendrás bajo control la renovación automática, con la fecha de vencimiento anotada y el menú de Suscripciones a mano"
       ],
       "skipIf": [
         "quieres decidir solo por la calificación, sin mirar el tipo de queja ni cómo se arma el puntaje",
@@ -113885,7 +113885,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Hostinger sur Trustpilot (novembre 2026) : TrustScore 4,6 pour 74 384 avis, 99 % des avis négatifs traités, facturation et renouvellement parmi les plaintes principales. Voyez comment désactiver le renouvellement.",
     "publishedAt": "19 octobre 2026",
     "publishedAtISO": "2026-10-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -114052,17 +114052,17 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Comment désactiver le renouvellement automatique",
         "paragraphs": [
-          "Selon le centre d’aide de Hostinger, le chemin est le suivant :"
+          "Le centre d’aide de Hostinger, en anglais, décrit le parcours suivant :"
         ],
         "bullets": [
           "Dans hPanel, ouvrez votre profil, puis la section Facturation (Billing).",
           "Choisissez Abonnements (Subscriptions).",
-          "Repérez le service à modifier.",
-          "Cliquez sur le bouton à bascule à côté du service : une page présente les risques et avertissements pour ce type de produit.",
-          "Lisez les informations, puis confirmez votre choix."
+          "Repérez le service concerné et cliquez sur Gérer (Manage).",
+          "En bas des détails de l’abonnement, cliquez sur Annuler l’abonnement (Cancel subscription).",
+          "Lisez les avertissements affichés pour ce produit, puis confirmez."
         ],
         "postParagraphs": [
-          "Option désactivée, le produit reste actif jusqu’à la date d’échéance. Pour la réactiver, cliquez de nouveau sur le même bouton à bascule. Désactiver l’option ne rembourse pas les paiements déjà traités. Les noms des menus peuvent changer ; si c’est le cas, cherchez l’option de renouvellement automatique dans la section de facturation."
+          "Une fois le renouvellement automatique annulé, le produit reste actif jusqu’à la date d’échéance sans nouveau prélèvement. Cette démarche ne rembourse pas les paiements déjà traités. Les intitulés pouvant évoluer, cherchez la gestion des abonnements dans la section de facturation."
         ]
       },
       {
@@ -114103,7 +114103,7 @@ const reviewsChunk0: unknown[] = [
           "Les avis Hostinger sur Trustpilot sont-ils fiables ? Le profil est revendiqué et géré par l’entreprise, qui invite ses clients à noter. Dans notre échantillon, 78 des 100 avis à cinq étoiles les plus récents étaient invités, et 92 des 100 avis à une étoile les plus récents étaient spontanés. Trustpilot dit qu’il ne vérifie pas les avis un par un.",
           "De quoi se plaignent les clients de Hostinger sur Trustpilot ? Parmi les 86 plaintes des 100 avis à une étoile les plus récents, les principaux thèmes étaient le support par IA et l’impossibilité de joindre une personne (environ 45), la facturation et le renouvellement (environ 38) et les domaines (environ 27).",
           "Hostinger répond-il aux avis négatifs ? Oui. La page indique que l’entreprise répond à 99 % des avis négatifs, en moyenne en moins d’1 jour, et qu’elle peut utiliser l’IA dans ses réponses. Dans notre échantillon, 80 des 86 plaintes avaient une réponse.",
-          "Comment désactiver le renouvellement automatique de Hostinger ? Dans hPanel, ouvrez votre profil, puis Facturation et Abonnements, repérez le service et cliquez sur le bouton à bascule à côté. Lisez les avertissements et confirmez. Le produit reste actif jusqu’à l’échéance.",
+          "Comment désactiver le renouvellement automatique de Hostinger ? Comme le décrit l’aide en anglais de Hostinger, ouvrez votre profil dans hPanel, puis Facturation et Abonnements, cliquez sur Gérer à côté du service et choisissez Annuler l’abonnement. Le produit reste actif jusqu’à l’échéance.",
           "Le SONAR20 vaut-il pour qui est déjà client de Hostinger ? Oui, sur un nouvel achat : qui a déjà un compte et souscrit un forfait ou un produit nouveau obtient aussi les 20 %, sauf sur l’enregistrement d’un domaine. Le renouvellement du forfait que vous avez déjà est facturé au prix catalogue, sans réduction."
         ]
       }
@@ -114133,7 +114133,7 @@ const reviewsChunk0: unknown[] = [
     "decision": {
       "takeIf": [
         "vous utilisez Trustpilot seulement comme point de départ et lisez les réponses et les plaintes les plus citées du profil avant d’acheter",
-        "vous gardez le renouvellement automatique sous contrôle, avec la date d’échéance notée et le bouton Abonnements à portée de main"
+        "vous gardez le renouvellement automatique sous contrôle, avec la date d’échéance notée et le menu Abonnements à portée de main"
       ],
       "skipIf": [
         "vous voulez décider sur la seule note, sans regarder le type de plainte ni la façon dont la note est construite",
@@ -114177,7 +114177,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Hostinger auf Trustpilot (November 2026): TrustScore 4,6 aus 74.384 Bewertungen, 99 % der negativen beantwortet, Abrechnung und Verlängerung unter den häufigsten Beschwerden. So schalten Sie die Verlängerung ab.",
     "publishedAt": "19. Oktober 2026",
     "publishedAtISO": "2026-10-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -114344,17 +114344,17 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "So schalten Sie die automatische Verlängerung ab",
         "paragraphs": [
-          "Laut dem Hilfecenter von Hostinger geht es so:"
+          "Das englischsprachige Hilfecenter von Hostinger beschreibt diesen Weg:"
         ],
         "bullets": [
           "Öffnen Sie im hPanel Ihr Profil und wählen Sie Abrechnung (Billing).",
           "Wählen Sie Abonnements (Subscriptions).",
-          "Suchen Sie den Dienst, den Sie ändern möchten.",
-          "Klicken Sie auf den Schalter daneben: Es öffnet sich eine Seite mit den Risiken und Hinweisen zu diesem Produkttyp.",
-          "Lesen Sie die Hinweise und bestätigen Sie Ihre Wahl."
+          "Suchen Sie den betreffenden Dienst und klicken Sie auf Verwalten (Manage).",
+          "Klicken Sie unten in den Abonnementdetails auf Abonnement kündigen (Cancel subscription).",
+          "Lesen Sie die Hinweise zu diesem Produkttyp und bestätigen Sie."
         ],
         "postParagraphs": [
-          "Ist die Option ausgeschaltet, bleibt das Produkt bis zum Ablaufdatum aktiv. Um sie wieder einzuschalten, klicken Sie erneut auf denselben Schalter. Das Abschalten erstattet bereits verbuchte Zahlungen nicht. Menünamen können sich ändern; in dem Fall suchen Sie im Bereich für Rechnungen nach der Option für die automatische Verlängerung."
+          "Nach der Kündigung der automatischen Verlängerung bleibt das Produkt bis zum Ablaufdatum aktiv und wird nicht erneut abgebucht. Bereits verbuchte Zahlungen werden dadurch nicht erstattet. Sollten sich Menünamen ändern, suchen Sie im Bereich Abrechnung nach der Abonnementverwaltung."
         ]
       },
       {
@@ -114395,7 +114395,7 @@ const reviewsChunk0: unknown[] = [
           "Sind die Trustpilot-Bewertungen von Hostinger verlässlich? Das Profil ist beansprucht und wird von der Firma verwaltet, die Kunden zur Bewertung einlädt. In unserer Stichprobe waren 78 der 100 neuesten Fünf-Sterne-Bewertungen eingeladen, und 92 der 100 neuesten Ein-Stern-Bewertungen waren spontan. Trustpilot sagt, dass es die Bewertungen nicht einzeln prüft.",
           "Worüber beschweren sich Hostinger-Kunden auf Trustpilot? Unter den 86 Beschwerden in den 100 neuesten Ein-Stern-Bewertungen waren die wichtigsten Themen KI-Support und keine Verbindung zu einem Menschen (etwa 45), Abrechnung und Verlängerung (etwa 38) und Domains (etwa 27).",
           "Antwortet Hostinger auf negative Bewertungen? Ja. Die Seite sagt, dass das Unternehmen auf 99 % der negativen Bewertungen antwortet, im Schnitt in weniger als 1 Tag, und dass es für Antworten KI nutzen kann. In unserer Stichprobe hatten 80 der 86 Beschwerden eine Antwort.",
-          "Wie schalte ich die automatische Verlängerung von Hostinger ab? Öffnen Sie im hPanel Ihr Profil, dann Abrechnung und Abonnements, suchen Sie den Dienst und klicken Sie auf den Schalter daneben. Lesen Sie die Hinweise und bestätigen Sie. Das Produkt bleibt bis zum Ablaufdatum aktiv.",
+          "Wie schalte ich die automatische Verlängerung von Hostinger ab? Laut dem englischsprachigen Hilfecenter von Hostinger öffnen Sie im hPanel Ihr Profil, dann Abrechnung und Abonnements, klicken beim Dienst auf Verwalten und wählen Abonnement kündigen. Das Produkt bleibt bis zum Ablaufdatum aktiv.",
           "Gilt SONAR20 auch für Personen, die schon Hostinger-Kunden sind? Ja, bei einem Neukauf: Wer bereits ein Konto hat und einen neuen Tarif oder ein neues Produkt abschließt, erhält ebenfalls die 20 %, außer bei der Domainregistrierung. Die Verlängerung eines Tarifs, den Sie schon haben, wird zum Listenpreis berechnet, ohne Rabatt."
         ]
       }
@@ -114425,7 +114425,7 @@ const reviewsChunk0: unknown[] = [
     "decision": {
       "takeIf": [
         "Sie Trustpilot nur als Ausgangspunkt nutzen und vor dem Kauf die Antworten und die meistgenannten Beschwerden im Profil lesen",
-        "Sie die automatische Verlängerung im Griff behalten, mit notiertem Ablaufdatum und dem Schalter unter Abonnements in Reichweite"
+        "Sie die automatische Verlängerung im Griff behalten, mit notiertem Ablaufdatum und dem Menü Abonnements in Reichweite"
       ],
       "skipIf": [
         "Sie allein nach der Bewertung entscheiden wollen, ohne auf die Art der Beschwerden oder auf das Zustandekommen der Bewertung zu schauen",
@@ -114469,7 +114469,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Hostinger su Trustpilot (novembre 2026): TrustScore 4,6 su 74.384 recensioni, 99% delle negative con risposta, fatturazione e rinnovo tra i reclami principali. Scopri come disattivare il rinnovo.",
     "publishedAt": "19 ottobre 2026",
     "publishedAtISO": "2026-10-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -114636,17 +114636,17 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Come disattivare il rinnovo automatico",
         "paragraphs": [
-          "Secondo il centro assistenza della Hostinger, il percorso è questo:"
+          "Il centro assistenza di Hostinger, in inglese, descrive questo percorso:"
         ],
         "bullets": [
           "In hPanel, apri il tuo profilo ed entra in Fatturazione (Billing).",
           "Scegli Abbonamenti (Subscriptions).",
-          "Trova il servizio che vuoi modificare.",
-          "Clicca l’interruttore accanto al servizio: si apre una pagina con i rischi e gli avvisi per quel tipo di prodotto.",
-          "Leggi le informazioni e conferma la scelta."
+          "Trova il servizio che vuoi modificare e clicca su Gestisci (Manage).",
+          "In fondo ai dettagli dell’abbonamento, clicca su Annulla abbonamento (Cancel subscription).",
+          "Leggi gli avvisi relativi al prodotto e conferma."
         ],
         "postParagraphs": [
-          "Con l’opzione disattivata, il prodotto resta attivo fino alla data di scadenza. Per riattivarla, clicca di nuovo sullo stesso interruttore. Disattivarla non rimborsa gli addebiti già elaborati. I nomi dei menu possono cambiare; in quel caso, cerca «rinnovo automatico» nell’area di fatturazione."
+          "Una volta annullato il rinnovo automatico, il prodotto resta attivo fino alla data di scadenza senza nuovi addebiti. Questa operazione non rimborsa i pagamenti già elaborati. I nomi dei menu possono cambiare; in quel caso cerca la gestione degli abbonamenti nell’area di fatturazione."
         ]
       },
       {
@@ -114687,7 +114687,7 @@ const reviewsChunk0: unknown[] = [
           "Le recensioni Hostinger su Trustpilot sono affidabili? Il profilo è rivendicato e gestito dall’azienda, che invita i clienti a recensire. Nel nostro campione, 78 delle 100 recensioni a cinque stelle più recenti erano invitate, e 92 delle 100 recensioni a una stella più recenti erano spontanee. Trustpilot dice che non verifica le recensioni una per una.",
           "Di cosa si lamentano i clienti Hostinger su Trustpilot? Tra gli 86 reclami delle 100 recensioni a una stella più recenti, i temi principali erano il supporto con l’IA e l’impossibilità di parlare con una persona (circa 45), la fatturazione e il rinnovo (circa 38) e i domini (circa 27).",
           "La Hostinger risponde alle recensioni negative? Sì. La pagina dice che l’azienda risponde al 99% delle recensioni negative, in media in meno di 1 giorno, e che può usare l’IA nelle risposte. Nel nostro campione, 80 degli 86 reclami avevano una risposta.",
-          "Come disattivo il rinnovo automatico della Hostinger? In hPanel, apri il tuo profilo, vai su Fatturazione e poi su Abbonamenti, trova il servizio e clicca l’interruttore accanto. Leggi gli avvisi e conferma. Il prodotto resta attivo fino alla scadenza.",
+          "Come disattivo il rinnovo automatico della Hostinger? Come descrive la guida in inglese di Hostinger, in hPanel apri il profilo, vai su Fatturazione e poi su Abbonamenti, clicca su Gestisci accanto al servizio e scegli Annulla abbonamento. Il prodotto resta attivo fino alla scadenza.",
           "SONAR20 vale per chi è già cliente di Hostinger? Sì, sugli acquisti nuovi: chi ha già un account e sottoscrive un piano o un prodotto nuovo ottiene comunque il 20%, tranne sulla registrazione di domini. Il rinnovo di un piano che hai già si paga al prezzo di listino, senza sconto."
         ]
       }
@@ -114717,7 +114717,7 @@ const reviewsChunk0: unknown[] = [
     "decision": {
       "takeIf": [
         "userai Trustpilot solo come punto di partenza e leggerai le risposte e i reclami più citati del profilo prima di comprare",
-        "terrai sotto controllo il rinnovo automatico, con la data di scadenza segnata e l’interruttore di Abbonamenti a portata di mano"
+        "terrai sotto controllo il rinnovo automatico, con la data di scadenza segnata e il menu Abbonamenti a portata di mano"
       ],
       "skipIf": [
         "vuoi decidere solo dal punteggio, senza guardare il tipo di reclami né come si costruisce il punteggio",
@@ -114761,7 +114761,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "2026년 11월 기준 Hostinger Trustpilot: TrustScore 4.6, 리뷰 74,384건. 불만은 AI 지원, 청구와 갱신, 도메인에 집중됩니다. 자동 갱신을 끄는 방법도 안내합니다.",
     "publishedAt": "2026년 10월 19일",
     "publishedAtISO": "2026-10-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -114923,17 +114923,17 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "자동 갱신을 끄는 방법",
         "paragraphs": [
-          "Hostinger 도움말 센터가 안내하는 절차는 다음과 같습니다."
+          "Hostinger 영문 도움말 센터는 다음 경로를 안내합니다."
         ],
         "bullets": [
           "hPanel에서 프로필을 열고 청구(Billing)로 들어갑니다.",
           "구독(Subscriptions)을 선택합니다.",
-          "변경하려는 서비스를 찾습니다.",
-          "서비스 옆의 토글 스위치를 누릅니다. 해당 제품 유형의 위험과 주의 사항을 보여 주는 페이지가 열립니다.",
-          "내용을 확인하고 선택을 확정합니다."
+          "변경할 서비스를 찾아 관리(Manage)를 누릅니다.",
+          "구독 상세 하단의 구독 취소(Cancel subscription)를 누릅니다.",
+          "안내 사항을 읽고 선택을 확정합니다."
         ],
         "postParagraphs": [
-          "옵션을 꺼도 제품은 만료일까지 계속 활성 상태입니다. 다시 켜려면 같은 토글 스위치를 한 번 더 누르면 됩니다. 옵션을 꺼도 이미 처리된 결제는 환불되지 않습니다. 메뉴 이름은 바뀔 수 있으니, 달라졌다면 청구 영역에서 자동 갱신 설정을 찾아보세요."
+          "자동 갱신을 취소해도 제품은 만료일까지 활성 상태로 유지되며 추가 자동 결제가 일어나지 않습니다. 이미 결제된 금액은 이 절차로 환불되지 않습니다. 메뉴 이름이 바뀌었다면 청구 영역에서 구독 관리 항목을 찾아보세요."
         ]
       },
       {
@@ -114973,7 +114973,7 @@ const reviewsChunk0: unknown[] = [
           "Hostinger는 Trustpilot 평점이 좋은가요? 2026년 11월 기준으로 TrustScore는 5점 만점에 4.6이었고, 별 다섯 개가 87%, 별 한 개가 7%였습니다.",
           "Hostinger의 가장 흔한 불만은 무엇인가요? 최신 별 한 개 리뷰 100건 중 86건의 불만에서는 AI 지원과 사람에게 닿지 않는 문제(약 45건), 청구와 갱신(약 38건), 도메인(약 27건)이 가장 많았습니다.",
           "Hostinger는 부정적 리뷰에 답하나요? 네. 페이지에 따르면 부정적 리뷰의 99%에 답하며, 평균 1일 미만입니다. 표본에서는 86건 중 80건의 불만에 답변이 있었습니다.",
-          "Hostinger 자동 갱신은 어떻게 끄나요? hPanel에서 프로필의 청구, 구독 순으로 열고 서비스 옆의 토글 스위치를 누른 뒤, 주의 사항을 확인하고 확정하세요. 제품은 만료일까지 계속 활성 상태입니다.",
+          "Hostinger 자동 갱신은 어떻게 끄나요? Hostinger 영문 도움말 센터 안내에 따라 hPanel 프로필에서 청구 → 구독을 열고 해당 서비스의 관리에서 구독 취소를 선택해 확정하면 됩니다. 제품은 만료일까지 계속 활성 상태입니다.",
           "SONAR20은 Hostinger의 기존 고객도 쓸 수 있나요? 네, 신규 구매에서는 가능합니다. 이미 계정이 있어도 새 플랜이나 제품을 계약하면 20% 할인을 받습니다(도메인 등록은 제외). 이미 쓰고 있는 플랜의 갱신은 할인 없이 정가로 청구됩니다."
         ]
       }
@@ -115003,7 +115003,7 @@ const reviewsChunk0: unknown[] = [
     "decision": {
       "takeIf": [
         "Trustpilot을 출발점으로만 삼고 구매 전에 프로필의 답변과 가장 많이 언급된 불만을 읽을 분",
-        "만료일을 적어 두고 구독 메뉴의 토글을 바로 쓸 수 있게 자동 갱신을 관리할 분"
+        "만료일을 적어 두고 구독 관리 메뉴에서 자동 갱신을 미리 점검할 분"
       ],
       "skipIf": [
         "불만의 종류나 점수가 만들어지는 방식은 보지 않고 평점만으로 결정하려는 분",
@@ -115047,7 +115047,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Hostinger の Trustpilot は 2026年11月時点で TrustScore 4.6、レビュー 74,384 件。苦情の中心は AI サポート、請求と更新、ドメイン。自動更新の止め方も紹介します。",
     "publishedAt": "2026年10月19日",
     "publishedAtISO": "2026-10-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -115209,17 +115209,17 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "自動更新を止める方法",
         "paragraphs": [
-          "Hostinger のヘルプセンターが案内する手順は次のとおりです。"
+          "Hostinger の英語ヘルプセンターでは、次の手順が案内されています。"
         ],
         "bullets": [
           "hPanel でプロフィールを開き、「請求（Billing）」に進みます。",
           "「サブスクリプション（Subscriptions）」を選びます。",
-          "変更したいサービスを探します。",
-          "サービスの横にあるトグルスイッチをクリックします。その製品タイプのリスクと注意事項を示すページが開きます。",
-          "内容を確認して、選択を確定します。"
+          "対象のサービスを探して「管理（Manage）」をクリックします。",
+          "サブスクリプション詳細の下部にある「サブスクリプションをキャンセル（Cancel subscription）」をクリックします。",
+          "注意事項を確認して確定します。"
         ],
         "postParagraphs": [
-          "オプションを無効にしても、製品は期限日まで有効なままです。再び有効にするには、同じトグルスイッチをもう一度クリックします。オフにしても、処理済みの請求は返金されません。メニュー名は変わることがあるので、見つからなければ請求関連の画面で自動更新の設定を探してください。"
+          "自動更新をキャンセルしても、製品は満了日まで有効のまま稼働し、次回の自動請求は行われません。すでに処理された請求はこの操作では返金されません。メニュー名が変わった場合は、請求画面でサブスクリプション管理の項目を探してください。"
         ]
       },
       {
@@ -115259,7 +115259,7 @@ const reviewsChunk0: unknown[] = [
           "Hostinger の Trustpilot 評価は高いですか？2026年11月時点で、TrustScore は 5 点満点中 4.6 でした。星 5 つが 87%、星 1 つが 7% です。",
           "Hostinger の主な苦情は何ですか？直近の星 1 つのレビュー 100 件にある 86 件の苦情では、AI サポートと人に繋がらないこと（約 45 件）、請求と更新（約 38 件）、ドメイン（約 27 件）が上位でした。",
           "Hostinger は否定的なレビューに返信しますか？はい。ページによると、否定的なレビューの 99% に返信し、平均 1 日未満です。サンプルでは、86 件の苦情のうち 80 件に返信がありました。",
-          "Hostinger の自動更新はどう止めますか？ hPanel でプロフィールから「請求」「サブスクリプション」の順に開き、サービスの横のトグルスイッチをクリックして、注意事項を確認し確定します。製品は期限日まで有効なままです。",
+          "Hostinger の自動更新はどう止めますか？ Hostinger の英語ヘルプセンターの案内では、hPanel のプロフィールから「請求」「サブスクリプション」の順に開き、対象サービスの「管理」から「サブスクリプションをキャンセル」を選んで確定します。製品は満了日まで有効なままです。",
           "SONAR20はすでにHostingerのお客様でも使えますか？ はい、新規購入なら使えます。すでにアカウントをお持ちの方が新しいプランや商品を契約する場合も、20%割引が適用されます（ドメイン登録は対象外です）。すでにお持ちのプランの更新は通常料金で、割引はありません。"
         ]
       }
@@ -115289,7 +115289,7 @@ const reviewsChunk0: unknown[] = [
     "decision": {
       "takeIf": [
         "Trustpilot は出発点にとどめ、購入前にプロフィールの返信と最も多い苦情を読む人",
-        "満了日を控え、サブスクリプションのトグルをすぐ操作できるように自動更新を管理する人"
+        "満了日を控え、サブスクリプションの管理画面からいつでも自動更新を止められるようにしておく人"
       ],
       "skipIf": [
         "苦情の種類やスコアの作られ方は見ず、評価の数字だけで決めたい人",
@@ -115333,7 +115333,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "2026 年 11 月 Hostinger 在 Trustpilot：TrustScore 4.6，共 74,384 則評價。投訴集中在 AI 客服、帳單與續訂、網域，並附關閉自動續訂的方法。",
     "publishedAt": "2026年10月19日",
     "publishedAtISO": "2026-10-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -115495,17 +115495,17 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "如何關閉自動續訂",
         "paragraphs": [
-          "Hostinger 幫助中心給出的步驟如下："
+          "Hostinger 英文幫助中心說明的步驟如下："
         ],
         "bullets": [
           "在 hPanel 中打開個人檔案，進入帳單（Billing）。",
           "選擇訂閱（Subscriptions）。",
-          "找到要修改的服務。",
-          "點擊服務旁邊的開關，會開啟一個說明該產品類型風險與提示的頁面。",
-          "閱讀內容並確認你的選擇。"
+          "找到要修改的服務並點擊管理（Manage）。",
+          "在訂閱詳情底部點擊取消訂閱（Cancel subscription）。",
+          "閱讀風險與提示後確認選擇。"
         ],
         "postParagraphs": [
-          "關閉此選項後，產品仍會保持有效直到到期日。要重新開啟，再點一次同一個開關即可。關閉自動續訂不會退還已經處理的扣款。選單名稱可能會變，如果找不到，請在帳單相關區域尋找自動續訂設定。"
+          "取消自動續訂後，產品仍會保持有效直到到期日，不再自動扣款。此操作不會退還已經處理的扣款。若選單名稱有變動，請在帳單區域尋找訂閱管理設定。"
         ]
       },
       {
@@ -115545,7 +115545,7 @@ const reviewsChunk0: unknown[] = [
           "Hostinger 在 Trustpilot 上的評分高嗎？2026 年 11 月，TrustScore 為滿分 5 分中的 4.6，其中五星占 87%，一星占 7%。",
           "Hostinger 最常見的投訴是什麼？在最近 100 則一星評價的 86 則投訴裡，主要主題是 AI 客服和無法找到真人（約 45 則）、帳單和續訂（約 38 則）以及網域（約 27 則）。",
           "Hostinger 會回覆負面評價嗎？會。頁面顯示，公司回覆了 99% 的負面評價，平均不到 1 天。在我們的樣本中，86 則投訴中有 80 則有回覆。",
-          "如何關閉 Hostinger 的自動續訂？在 hPanel 中打開個人檔案，依序進入帳單和訂閱，找到服務並點擊旁邊的開關，閱讀提示後確認。產品會保持有效直到到期日。",
+          "如何關閉 Hostinger 的自動續訂？依 Hostinger 英文幫助中心的說明，在 hPanel 打開個人檔案，依序進入帳單和訂閱，點擊該服務的管理並選擇取消訂閱，閱讀提示後確認。產品會保持有效直到到期日。",
           "SONAR20 適用於已是 Hostinger 客戶的人嗎？適用，限新購買：已有帳號的人購買新方案或新產品，同樣享有 20% 折扣（網域註冊除外）。已有方案的續訂按定價計算，沒有折扣。"
         ]
       }
@@ -115575,7 +115575,7 @@ const reviewsChunk0: unknown[] = [
     "decision": {
       "takeIf": [
         "你只把 Trustpilot 當作起點，購買前會讀檔案上的回覆和最常被提到的投訴",
-        "你會管好自動續訂，記下到期日並讓「訂閱」的開關隨手可及"
+        "你會管好自動續訂，記下到期日並隨時在「訂閱」管理頁面確認狀態"
       ],
       "skipIf": [
         "你只想看分數就做決定，不看投訴類型，也不看分數如何形成",
@@ -115619,7 +115619,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "2026 年 11 月 Hostinger 在 Trustpilot：TrustScore 4.6，共 74,384 条评价。投诉集中在 AI 客服、账单与续费、域名，并附关闭自动续费的方法。",
     "publishedAt": "2026年10月19日",
     "publishedAtISO": "2026-10-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -115781,17 +115781,17 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "如何关闭自动续费",
         "paragraphs": [
-          "Hostinger 帮助中心给出的步骤如下："
+          "Hostinger 英文帮助中心给出的步骤如下："
         ],
         "bullets": [
           "在 hPanel 中打开个人资料，进入账单（Billing）。",
           "选择订阅（Subscriptions）。",
-          "找到要修改的服务。",
-          "点击服务旁边的开关，会打开一个说明该产品类型风险与提示的页面。",
-          "阅读内容并确认你的选择。"
+          "找到要修改的服务并点击管理（Manage）。",
+          "在订阅详情底部点击取消订阅（Cancel subscription）。",
+          "阅读风险与提示后确认选择。"
         ],
         "postParagraphs": [
-          "关闭此选项后，产品仍会保持有效直到到期日。要重新开启，再点一次同一个开关即可。关闭自动续费不会退还已经处理的扣款。菜单名称可能会变，如果找不到，请在账单相关区域寻找自动续费设置。"
+          "取消自动续费后，产品仍会保持有效直到到期日，不再自动扣款。此操作不会退还已经处理的扣款。若菜单名称有变动，请在账单区域查找订阅管理选项。"
         ]
       },
       {
@@ -115831,7 +115831,7 @@ const reviewsChunk0: unknown[] = [
           "Hostinger 在 Trustpilot 上的评分高吗？2026 年 11 月，TrustScore 为满分 5 分中的 4.6，其中五星占 87%，一星占 7%。",
           "Hostinger 最常见的投诉是什么？在最近 100 条一星评价的 86 条投诉里，主要主题是 AI 客服和无法找到真人（约 45 条）、账单和续费（约 38 条）以及域名（约 27 条）。",
           "Hostinger 会回复负面评价吗？会。页面显示，公司回复了 99% 的负面评价，平均不到 1 天。在我们的样本中，86 条投诉中有 80 条有回复。",
-          "如何关闭 Hostinger 的自动续费？在 hPanel 中打开个人资料，依次进入账单和订阅，找到服务并点击旁边的开关，阅读提示后确认。产品会保持有效直到到期日。",
+          "如何关闭 Hostinger 的自动续费？按 Hostinger 英文帮助中心的说明，在 hPanel 打开个人资料，依次进入账单和订阅，点击该服务的管理并选择取消订阅，阅读提示后确认。产品会保持有效直到到期日。",
           "SONAR20 适用于已经是 Hostinger 客户的人吗？适用，限新购：已有账户的人购买新的套餐或产品，同样可享 20% 折扣（域名注册除外）。已有套餐的续费按标价收费，没有折扣。"
         ]
       }
@@ -115861,7 +115861,7 @@ const reviewsChunk0: unknown[] = [
     "decision": {
       "takeIf": [
         "你只把 Trustpilot 当作起点，购买前会读主页上的回复和最常被提到的投诉",
-        "你会管好自动续费，记下到期日并让“订阅”的开关随手可及"
+        "你会管好自动续费，记下到期日并随时在“订阅”管理页面核对状态"
       ],
       "skipIf": [
         "你只想看分数就做决定，不看投诉类型，也不看分数如何形成",
@@ -117503,7 +117503,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Black Friday Hostinger: SONAR20 dá 20% extra nos planos elegíveis. Compare o total inicial e a renovação; no ciclo mensal, confira a aplicação.",
     "publishedAt": "19 de outubro de 2026",
     "publishedAtISO": "2026-10-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/hostinger/black-friday-hostinger-capa-v2.webp",
@@ -117520,8 +117520,8 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "A Black Friday da Hostinger já começou?",
         "paragraphs": [
-          "Já começou. A FAQ oficial da Hostinger diz: \"A promoção Black Friday da Hostinger acontece de 19 de outubro a 14 de dezembro de 2026.\" A página global em inglês diz a mesma data.",
-          "Em 23/11, a página brasileira mostra até 82% de desconto em hospedagem de sites e até 66% em VPS. São os números dos banners, calculados sobre o preço cheio de cada plano: o que você paga, plano por plano, está nos quadros abaixo."
+          "Já começou. A FAQ oficial da Hostinger diz: \"A promoção Black Friday da Hostinger acontece de 19 de outubro a 14 de dezembro de 2026.\" A página global em inglês traz a mesma data, e em 29/11/2026 não há tabela separada de Cyber Monday (/br/cyber-monday retorna erro 404): é a mesma campanha contínua até 14/12.",
+          "Na leitura de 29/11, a página brasileira segue anunciando até 82% de desconto em hospedagem de sites e até 66% em VPS, agora com bônus de dobro de créditos Hostinger nos planos anuais em vez de meses extras. Os percentuais dos banners saem do preço cheio de cada plano: o que você paga, plano por plano, está nos quadros abaixo."
         ],
         "images": [
           {
@@ -117539,7 +117539,7 @@ const reviewsChunk0: unknown[] = [
           "A Hostinger cobra o período inteiro de uma vez e mostra o valor dividido por mês. O que sai do seu bolso na contratação é o total: o equivalente por mês serve só para comparar planos."
         ],
         "comparisonTable": {
-          "caption": "Página brasileira da Hostinger, em reais, lida em meados de novembro, no plano de 48 meses. Conferimos no carrinho o Premium e o Cloud Startup; nos outros, o total com SONAR20 é a mesma conta de 20% sobre o total.",
+          "caption": "Página brasileira da Hostinger, em reais, conferida no fim de novembro no plano de 48 meses. Testamos no carrinho Single e Premium (e antes o Cloud Startup); nos demais, o total com SONAR20 segue a mesma redução de 20% sobre o total.",
           "headers": [
             "Plano",
             "Total sem SONAR20",
@@ -117574,10 +117574,10 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Os preços são da página brasileira, conferida em 23/11/2026, em reais, sem impostos adicionais no resumo do carrinho. O total com SONAR20 é o total do período menos 20%, arredondado no centavo. Fazer a conta pela mensalidade arredondada dá alguns centavos a menos e não bate com a cobrança: no Premium, o carrinho passou de R$ 479,52 para R$ 383,62, com \"Cupom aplicado: SONAR20\".",
-          "Conferimos no carrinho, sem login, o Premium brasileiro em 16/11/2026 e o Cloud Startup em 07/11/2026 (de R$ 1.919,52 para R$ 1.535,62). Nos outros planos, o valor da coluna é a mesma conta de 20% sobre o total que a página mostra. O carrinho mostra o desconto antes do pagamento: confira o seu.",
-          "**O prazo.** No Premium brasileiro, 12, 24 e 48 meses tinham o mesmo equivalente mensal da campanha. Com SONAR20, o total foi de R$ 95,90 por 12 meses, R$ 191,81 por 24 e R$ 383,62 por 48. O prazo curto exige menos dinheiro agora; o longo adia a renovação. Escolha pelo tempo que você pretende manter o projeto e pelo valor que pode comprometer de uma vez.",
-          "**Plano de 1 mês.** Nos ciclos de 12, 24 e 48 meses, os 20% entram. No ciclo de 1 mês, depende do plano: no teste de 23/11/2026, o carrinho aceitou o SONAR20 no Cloud Startup de 1 mês (de R$ 139,99 para R$ 111,99) e respondeu que o cupom era inválido no Single (R$ 29,99) e no Premium (R$ 48,99). Por isso, confira a linha \"Cupom aplicado\" no carrinho antes de pagar."
+          "Os preços são da página brasileira, conferida em 29/11/2026, em reais, sem impostos adicionais no resumo do carrinho. O total com SONAR20 é o total do período menos 20%, arredondado no centavo. Fazer a conta pela mensalidade arredondada dá alguns centavos de diferença e não bate com a cobrança: no Single de 48 meses o carrinho passou de R$ 287,52 para R$ 230,02 (-R$ 57,50), e no Premium de 48 meses caiu de R$ 479,52 para R$ 383,62 (-R$ 95,90), com \"Cupom aplicado: SONAR20\".",
+          "Conferimos no carrinho, sem link e sem login, o Single (12 e 48 meses) e o Premium (48 meses) na leitura mais recente, além do Cloud Startup anteriormente (de R$ 1.919,52 para R$ 1.535,62). No Unlimited, o valor da coluna segue o mesmo desconto de 20% sobre o total da página. O carrinho mostra o desconto antes do pagamento: confira o seu.",
+          "**O prazo.** No Premium brasileiro, 12, 24 e 48 meses tinham o mesmo equivalente mensal da campanha; no Single de 12 meses, o total passou de R$ 143,88 para R$ 115,10 com SONAR20. O prazo curto exige menos dinheiro agora; o longo adia a renovação. Escolha pelo tempo que você pretende manter o projeto e pelo valor que pode comprometer de uma vez.",
+          "**Plano de 1 mês.** Nos ciclos de 12, 24 e 48 meses, os 20% entram. No ciclo de 1 mês, depende do plano: no carrinho brasileiro, o SONAR20 entrou no VPS KVM 2 de 1 mês (de R$ 56,99 para R$ 45,59) e no Cloud Startup de 1 mês (de R$ 139,99 para R$ 111,99), mas respondeu \"O cupom é inválido\" no Single (R$ 29,99) e no Premium (R$ 48,99) mensais. Por isso, confira sempre a linha \"Cupom aplicado\" antes de pagar."
         ],
         "links": [
           {
@@ -117593,7 +117593,7 @@ const reviewsChunk0: unknown[] = [
           "No VPS, o prazo da campanha que lemos é o de 24 meses, também cobrado de uma vez."
         ],
         "comparisonTable": {
-          "caption": "Página brasileira da Hostinger, em reais, lida em meados de novembro, no plano de 24 meses. O total com SONAR20 é a conta de 20% sobre o total da página.",
+          "caption": "Página brasileira da Hostinger, em reais, no plano de 24 meses. Testamos o VPS KVM 2 no carrinho; nos demais, o total com SONAR20 aplica os mesmos 20% sobre o total da página.",
           "headers": [
             "Plano",
             "Total sem SONAR20",
@@ -117626,7 +117626,10 @@ const reviewsChunk0: unknown[] = [
               "R$ 95,99"
             ]
           ]
-        }
+        },
+        "postParagraphs": [
+          "No teste do carrinho brasileiro, o VPS KVM 2 caiu de R$ 1.031,76 para R$ 825,41 em 24 meses (-R$ 206,35), de R$ 599,88 para R$ 479,90 em 12 meses e de R$ 56,99 para R$ 45,59 no ciclo de 1 mês, sempre com a etiqueta \"Cupom aplicado: SONAR20\"."
+        ]
       },
       {
         "heading": "Renovação: quanto cada plano custa depois",
@@ -117634,7 +117637,7 @@ const reviewsChunk0: unknown[] = [
           "A renovação não tem o desconto da campanha nem o do código. Compare as duas colunas antes de escolher: é a diferença entre o que você paga agora e o que vai pagar para continuar."
         ],
         "comparisonTable": {
-          "caption": "Preço por mês anunciado na página brasileira da Hostinger em meados de novembro: o da campanha, sem o código, e o da renovação.",
+          "caption": "Preço por mês anunciado na página brasileira da Hostinger no fim de novembro: o da campanha, sem o código, e o da renovação.",
           "headers": [
             "Plano",
             "Equivalente mensal da campanha, sem código",
@@ -117684,14 +117687,14 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "image": {
-          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-pt.webp",
-          "alt": "Gráfico de barras com o preço por mês dos planos da Hostinger no primeiro período e na renovação: Single, Premium, Unlimited e Cloud Startup na hospedagem, e KVM 1, 2, 4 e 8 no VPS; em todos, a renovação é mais cara",
-          "caption": "Cada plano em duas barras: o preço por mês no primeiro período e na renovação. Quadro do Em Casa com Cecília, pelos preços da página da Hostinger.",
+          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-pt-v2.webp",
+          "alt": "Gráfico de barras com o preço por mês dos planos da Hostinger Brasil no primeiro período e na renovação: Single, Premium, Unlimited e Cloud Startup na hospedagem, e KVM 1, 2, 4 e 8 no VPS; aviso na base manda conferir no carrinho quantos meses serão cobrados por ciclo",
+          "caption": "Cada plano em duas barras: o preço mensal no primeiro período e na renovação, sem cupom, na página brasileira da Hostinger. Quadro do Em Casa com Cecília.",
           "objectFit": "contain",
           "aspectRatio": 1
         },
         "postParagraphs": [
-          "**Renovação.** Os 20% do SONAR20 valem em planos novos elegíveis, também para quem já é cliente e contrata um plano novo. Na renovação de um plano que você já tem e no registro avulso de domínio, o código não dá desconto. O resumo do Premium dizia que o plano renova por R$ 38,99 por mês, cobrados a cada 12 meses; não lemos o ciclo de renovação dos outros planos. A conta completa está em [Renovação da Hostinger e o SONAR20](/reviews/hostinger-renovacao-cupom-sonar20).",
+          "**Renovação.** Os 20% do SONAR20 valem em planos novos elegíveis, também para quem já é cliente e contrata um plano novo. Na renovação de um plano que você já tem e no registro avulso de domínio, o código não dá desconto. No carrinho, o Single e o Premium de 48 meses mostraram renovação cobrada a cada 12 meses (R$ 23,99/mês e R$ 38,99/mês), enquanto o VPS KVM 2 de 24 meses mostrou renovação a cada 24 meses (R$ 77,99/mês), divergindo do aviso de \"mesmo período\" dos cards da vitrine. O detalhamento está em [Renovação da Hostinger e o SONAR20](/reviews/hostinger-renovacao-cupom-sonar20).",
           "Onde colar o código, passo a passo, está em [Cupom Hostinger SONAR20](/reviews/cupom-hostinger-indicacao)."
         ]
       },
@@ -117775,7 +117778,7 @@ const reviewsChunk0: unknown[] = [
           "Qual VPS da Hostinger serve para o OpenClaw? Com o modelo acessado por API, o KVM 1 é um ponto de partida. Para executar o modelo no próprio servidor, a escolha depende do modelo, do contexto e da memória disponível: veja o guia do OpenClaw antes de contratar.",
           "O preço da Black Friday continua na renovação? Não. Ele vale para o período inicial da assinatura. A renovação sai pelo preço normal do plano.",
           "O SONAR20 vale junto com o preço da Black Friday? Sim, nos planos novos elegíveis: os 20% saem do preço da campanha. Como o preço muda, confira o total no carrinho.",
-          "O SONAR20 vale no plano de 1 mês? Depende do plano. Nos ciclos de 12, 24 e 48 meses, os 20% entram. No ciclo de 1 mês, no nosso teste de novembro o carrinho aceitou o código no Cloud Startup e o recusou no Single e no Premium. Confira a linha \"Cupom aplicado\" no carrinho antes de pagar.",
+          "O SONAR20 vale no plano de 1 mês? Depende do plano. Nos ciclos de 12, 24 e 48 meses, os 20% entram. No ciclo de 1 mês, no nosso teste o carrinho aceitou o código no VPS KVM 2 e no Cloud Startup, mas o recusou no Single e no Premium. Confira a linha \"Cupom aplicado\" no carrinho antes de pagar.",
           "A garantia de reembolso vale na Black Friday? A FAQ diz que os planos elegíveis têm garantia de 30 dias, com termos e exclusões. O que fica de fora está em [Hostinger é confiável?](/reviews/hostinger-e-confiavel).",
           "O SONAR20 vale para quem já é cliente da Hostinger? Sim, se você contratar um plano novo elegível. O SONAR20 não desconta a renovação do plano atual nem o registro avulso de domínio. Confira a aplicação no plano e no prazo escolhidos."
         ]
@@ -117861,7 +117864,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Hostinger Black Friday: SONAR20 gives an extra 20% on eligible plans. Compare the initial total and the renewal; on monthly billing, check it applies.",
     "publishedAt": "October 19, 2026",
     "publishedAtISO": "2026-10-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -117873,14 +117876,14 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Quick answer",
         "paragraphs": [
-          "[Hostinger](/en/coupons/hostinger)'s Black Friday runs until December 14, 2026. The campaign price applies automatically, and **SONAR20** gives an extra 20% on eligible new plans. On the 48-month Cloud Startup, the total went from US$ 383.52 to US$ 306.82. On 1-month plans acceptance depends on the plan, so check the “Coupon applied” line in the cart before paying. Compare the initial total and the renewal before choosing the term."
+          "[Hostinger](/en/coupons/hostinger)'s Black Friday runs until December 14, 2026. The campaign price applies automatically, and **SONAR20** gives an extra 20% on eligible new plans — taking 48-month Premium from US$ 95.52 to US$ 76.42 and 24-month VPS KVM 2 from US$ 210.96 to US$ 168.77. On 1-month plans acceptance depends on the plan, so check the “Coupon applied” line in the cart before paying. Compare the initial total and the renewal before choosing the term."
         ]
       },
       {
         "heading": "Has Hostinger's Black Friday started?",
         "paragraphs": [
-          "It has. Hostinger's official FAQ says: “Hostinger's Black Friday sale runs from October 19 to December 14, 2026.” The global page in English gives the same date.",
-          "On November 23, the global campaign page shows up to 85% off web hosting and up to 67% off VPS. Those are banner figures, calculated on each plan's full price: what you actually pay, plan by plan, is in the tables below."
+          "It has. Hostinger's official FAQ says: “Hostinger's Black Friday sale runs from October 19 to December 14, 2026.” As of November 29, 2026, there is no separate Cyber Monday price table (/cyber-monday returns 404): the same campaign continues through December 14.",
+          "On November 29, the global campaign page shows up to 85% off web hosting and up to 67% off VPS, with a 2x Hostinger credits bonus on annual plans instead of extra free months. Those percentages are banner figures against list rates: what you actually pay, plan by plan, is in the tables below."
         ]
       },
       {
@@ -117889,7 +117892,7 @@ const reviewsChunk0: unknown[] = [
           "Hostinger charges the whole period at once and shows the price divided by month. What leaves your pocket at sign-up is the total: the monthly equivalent is only for comparing plans."
         ],
         "comparisonTable": {
-          "caption": "Hostinger's global site in English, in US dollars, read in mid-November, on the 48-month plan. We checked the Cloud Startup in the cart; for the others, the total with SONAR20 is the same 20% calculation on the total.",
+          "caption": "Hostinger's global site in English, in US dollars, verified on November 29, 2026 on the 48-month plan. We tested Premium and Unlimited (and earlier Cloud Startup) directly in the cart with SONAR20.",
           "headers": [
             "Plan",
             "Total without SONAR20",
@@ -117918,9 +117921,9 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Some regional pages sell a Single plan (1 site, 10 GB). The global page in English did not show it on November 16, 2026, so it is not in the tables.",
-          "The prices are from Hostinger's global site in English on November 16, 2026, in US dollars. Before a billing address was entered, the cart showed estimated tax of 0%, so local tax may be added later. Converting to another currency is only an estimate. The total with SONAR20 is the period total minus 20%, rounded to the cent. Working from the rounded monthly price gives a few cents less and does not match the charge.",
-          "We checked the 48-month Cloud Startup in the cart, without logging in: the total went from US$ 383.52 to US$ 306.82, with the line “Coupon savings applied: US$ 76.70”. On the other plans, the column is the same 20% calculation on the total the page shows. The cart shows the discount before payment: check yours."
+          "Some regional pages sell a Single plan (1 site, 10 GB). The global page in English did not list it on November 29, 2026, so it is not in the tables.",
+          "The prices come from Hostinger's global site in English on November 29, 2026, in US dollars. Before a billing address was entered, the cart showed US$ 0 in taxes, so local tax may be added at checkout. The total with SONAR20 is the period total minus 20%, rounded to the cent: in the cart without logging in, 48-month Premium dropped from US$ 95.52 to US$ 76.42 (-US$ 19.10) and 48-month Unlimited dropped from US$ 133.92 to US$ 107.14 (-US$ 26.78), with “Coupon applied: SONAR20”.",
+          "On 48-month Cloud Startup, our earlier cart check went from US$ 383.52 to US$ 306.82 (-US$ 76.70). Always confirm the discount line in your own cart before paying."
         ],
         "links": [
           {
@@ -117936,7 +117939,7 @@ const reviewsChunk0: unknown[] = [
           "On the VPS, the campaign term we read is the 24-month one, also charged at once."
         ],
         "comparisonTable": {
-          "caption": "Hostinger's global site in English, in US dollars, read in mid-November, on the 24-month plan. For all plans, the total with SONAR20 is the 20% calculation on the total the page shows.",
+          "caption": "Hostinger's global site in English, in US dollars, verified on November 29, 2026 on the 24-month plan. We tested VPS KVM 2 in the cart; the other rows apply the same 20% calculation to the page total.",
           "headers": [
             "Plan",
             "Total without SONAR20",
@@ -117971,7 +117974,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "**Shorter cycles.** A shorter term costs more per month and renews higher: compare the monthly price and the renewal in the renewal table below. On 12-, 24- and 48-month terms the 20% goes in; on 1-month plans acceptance depends on the plan, so check the “Coupon applied” line in the cart before paying."
+          "**Shorter cycles and 1-month test.** On November 29, 2026, typing SONAR20 in the global cart reduced VPS KVM 2 from US$ 210.96 to US$ 168.77 on 24 months, from US$ 119.88 to US$ 95.90 on 12 months, and from US$ 13.99 to US$ 11.19 on the 1-month cycle. Because entry shared-hosting 1-month plans can reject the coupon, always check the “Coupon applied” line in the cart before paying."
         ]
       },
       {
@@ -117980,7 +117983,7 @@ const reviewsChunk0: unknown[] = [
           "Renewal gets neither the campaign discount nor the code's. Compare the two columns before you choose: it is the difference between what you pay now and what you will pay to keep going."
         ],
         "comparisonTable": {
-          "caption": "Monthly price advertised on Hostinger's global site in mid-November: the campaign one, without the code, and the renewal one.",
+          "caption": "Monthly price advertised on Hostinger's global site on November 29, 2026: the campaign rate without the code, and the renewal rate.",
           "headers": [
             "Plan",
             "Campaign monthly equivalent, without code",
@@ -118025,13 +118028,13 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "**Renewal.** The 20% from SONAR20 applies to new eligible plans, also for existing customers who buy a new eligible plan. On the renewal of a plan you already have, and on standalone domain registration, the code gives no discount. The 24-month KVM 1, for example, renews at US$ 11.99 per month for the same period. We did not read the renewal cycle of the other plans. The full renewal math is in [Hostinger renewal price and SONAR20](/en/reviews/hostinger-renewal-price-coupon-sonar20).",
+          "**Renewal.** The 20% from SONAR20 applies to new eligible plans, including for existing customers buying a new plan; renewals and standalone domain registrations get no discount. In our November 29, 2026 cart check, 48-month Premium renewed at US$ 10.99/mo billed every 12 months, whereas 48-month Unlimited renewed for 48 months (US$ 16.99/mo) and 24-month KVM 2 renewed for 24 months (US$ 14.99/mo). See [Hostinger renewal price and SONAR20](/en/reviews/hostinger-renewal-price-coupon-sonar20).",
           "Where to paste the code, step by step, is in [Hostinger SONAR20 coupon](/en/reviews/hostinger-coupon-code-referral)."
         ],
         "image": {
-          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en.webp",
-          "alt": "Bar chart with the monthly price of Hostinger plans in the first period and on renewal: Premium, Unlimited and Cloud Startup on hosting, and KVM 1, 2, 4 and 8 on VPS; on every one, renewal costs more",
-          "caption": "Each plan in two bars: the monthly price in the first period and on renewal. Chart by Em Casa com Cecília, from the prices on Hostinger's page.",
+          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+          "alt": "Bar chart comparing the monthly price of Hostinger global plans in the first period and at renewal (Premium, Unlimited, Cloud Startup, and VPS KVM 1 to 8), noting to check in the cart how many months each cycle bills",
+          "caption": "Each plan in two bars: the monthly price in the first period and at renewal on Hostinger's global site, without a coupon. Chart by Em Casa com Cecília.",
           "objectFit": "contain",
           "aspectRatio": 1
         }
@@ -118200,7 +118203,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Black Friday Hostinger: SONAR20 da un 20 % extra en planes elegibles. Compara total inicial y renovación; en el plan mensual, comprueba la aplicación.",
     "publishedAt": "19 de octubre de 2026",
     "publishedAtISO": "2026-10-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -118212,14 +118215,14 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Respuesta rápida",
         "paragraphs": [
-          "La Black Friday de [Hostinger](/es/coupons/hostinger) va hasta el 14 de diciembre de 2026. El precio de la campaña se aplica solo y el código **SONAR20** da un 20 % adicional en planes nuevos elegibles. En el Cloud Startup de 48 meses, el total pasó de US$ 383,52 a US$ 306,82. En los planes de 1 mes, que el código entre depende del plan: comprueba la línea «Coupon applied» en el carrito antes de pagar. Compara el total inicial y la renovación antes de elegir el plazo."
+          "La Black Friday de [Hostinger](/es/coupons/hostinger) sigue activa hasta el 14 de diciembre de 2026. El precio promocional entra solo y el código **SONAR20** descuenta un 20 % adicional en planes nuevos elegibles: en España (EUR), el Premium de 48 meses baja de 85,92 € a 68,74 € antes de impuestos (y en México, de MXN 1,583.52 a MXN 1,266.82). En ciclos de 1 mes la aceptación depende del plan, así que revisa «Cupón aplicado» en el carrito antes de pagar."
         ]
       },
       {
         "heading": "¿Ya empezó la Black Friday de Hostinger?",
         "paragraphs": [
-          "Ya empezó. La FAQ oficial de Hostinger dice: «La promoción Black Friday de Hostinger va del 19 de octubre al 14 de diciembre de 2026». La página global en inglés indica la misma fecha.",
-          "El 23 de noviembre de 2026, la página global muestra hasta un 85 % de descuento en hosting web y hasta un 67 % en VPS. Son las cifras de los banners, calculadas sobre el precio de lista de cada plan: lo que pagas, plan por plan, está en los cuadros de abajo."
+          "Ya empezó. La FAQ oficial de Hostinger indica: «La promoción Black Friday de Hostinger va del 19 de octubre al 14 de diciembre de 2026». Al 29 de noviembre de 2026 no existe una tabla separada de Cyber Monday: es la misma campaña continua hasta el 14 de diciembre.",
+          "El 29 de noviembre de 2026, la portada de Hostinger España anuncia hasta un 87 % de descuento y bonificación de 2x créditos de Hostinger. Esos porcentajes se calculan sobre el precio de lista: lo que pagas realmente, plan por plan, está en las tablas de abajo."
         ]
       },
       {
@@ -118228,7 +118231,7 @@ const reviewsChunk0: unknown[] = [
           "Hostinger cobra el período completo de una vez y muestra el valor dividido por mes. Lo que sale de tu bolsillo al contratar es el total: el equivalente mensual sirve solo para comparar planes."
         ],
         "comparisonTable": {
-          "caption": "Sitio global de Hostinger en inglés, en dólares, leído a mediados de noviembre, en el plan de 48 meses. Comprobamos en el carrito el Cloud Startup; en los demás, el total con SONAR20 es la misma cuenta del 20 % sobre el total.",
+          "caption": "Sitio de Hostinger España (hostinger.com/es), en euros y antes de impuestos, leído el 29 de noviembre de 2026 en el plazo de 48 meses. El total con SONAR20 aplica el 20 % sobre el importe del período.",
           "headers": [
             "Plan",
             "Total sin SONAR20",
@@ -118237,29 +118240,34 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
+              "[Single](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48 meses",
+              "71,52 €",
+              "57,22 €",
+              "1,19 €"
+            ],
+            [
               "[Premium](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48 meses",
-              "US$ 95,52",
-              "US$ 76,42",
-              "US$ 1,59"
+              "85,92 €",
+              "68,74 €",
+              "1,43 €"
             ],
             [
               "[Unlimited](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48 meses",
-              "US$ 133,92",
-              "US$ 107,14",
-              "US$ 2,23"
+              "119,52 €",
+              "95,62 €",
+              "1,99 €"
             ],
             [
               "[Cloud Startup](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48 meses",
-              "US$ 383,52",
-              "US$ 306,82",
-              "US$ 6,39"
+              "383,52 €",
+              "306,82 €",
+              "6,39 €"
             ]
           ]
         },
         "postParagraphs": [
-          "Algunas páginas regionales venden el plan Single (1 sitio y 10 GB). La página global en inglés no lo mostraba el 16 de noviembre de 2026, por eso no está en los cuadros.",
-          "Los precios son del sitio global en inglés, leídos el 16 de noviembre de 2026, en dólares. Antes de poner la dirección de facturación, el carrito mostraba un impuesto estimado del 0 %, así que el impuesto local puede añadirse después. Convertir a otra moneda es solo una estimación. El total con SONAR20 es el total del período menos un 20 %, redondeado al centavo. Hacer la cuenta con la mensualidad redondeada da unos centavos de diferencia y no coincide con el cobro.",
-          "Lo comprobamos en el carrito, sin iniciar sesión, en el Cloud Startup de 48 meses: el total pasó de US$ 383,52 a US$ 306,82, con la línea «Coupon savings applied: US$ 76,70». En los demás planes, el valor de la columna es la misma cuenta del 20 % sobre el total que muestra la página. El carrito muestra el descuento antes del pago: comprueba el tuyo."
+          "Los importes de la tabla corresponden a Hostinger España (EUR) el 29 de noviembre de 2026 antes de impuestos (el carrito muestra 0 € de impuestos antes de indicar la dirección de facturación, y permite elegir moneda entre EUR y USD). Con SONAR20, el Premium de 48 meses pasa de 85,92 € a 68,74 € (-17,18 €).",
+          "En América Latina los importes cambian según el país: el 29 de noviembre probamos también el carrito de Hostinger México (hostinger.com/mx), donde el Plan Premium de 48 meses bajó de MXN 1,583.52 a MXN 1,266.82 (-MXN 316.70, equivalente a MXN 26.39/mes) con «Cupón aplicado: SONAR20», mientras que en el sitio global en dólares bajó de US$ 95,52 a US$ 76,42. Comprueba siempre el descuento en tu propio carrito antes de pagar."
         ],
         "links": [
           {
@@ -118275,7 +118283,7 @@ const reviewsChunk0: unknown[] = [
           "En el VPS, el plazo de la campaña que leímos es el de 24 meses, también cobrado de una vez."
         ],
         "comparisonTable": {
-          "caption": "Sitio global de Hostinger en inglés, en dólares, leído a mediados de noviembre, en el plan de 24 meses. En todos los planes, el total con SONAR20 es la cuenta del 20 % sobre el total de la página.",
+          "caption": "Hostinger España (hostinger.com/es/servidor-vps), en euros antes de impuestos, leído el 29 de noviembre de 2026 en el plazo de 24 meses.",
           "headers": [
             "Plan",
             "Total sin SONAR20",
@@ -118285,32 +118293,32 @@ const reviewsChunk0: unknown[] = [
           "rows": [
             [
               "[VPS KVM 1](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 meses",
-              "US$ 155,76",
-              "US$ 124,61",
-              "US$ 5,19"
+              "131,76 €",
+              "105,41 €",
+              "4,39 €"
             ],
             [
               "[VPS KVM 2](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 meses",
-              "US$ 210,96",
-              "US$ 168,77",
-              "US$ 7,03"
+              "186,96 €",
+              "149,57 €",
+              "6,23 €"
             ],
             [
               "[VPS KVM 4](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 meses",
-              "US$ 311,76",
-              "US$ 249,41",
-              "US$ 10,39"
+              "263,76 €",
+              "211,01 €",
+              "8,79 €"
             ],
             [
               "[VPS KVM 8](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 meses",
-              "US$ 623,76",
-              "US$ 499,01",
-              "US$ 20,79"
+              "527,76 €",
+              "422,21 €",
+              "17,59 €"
             ]
           ]
         },
         "postParagraphs": [
-          "**Ciclos más cortos.** Un plazo menor cuesta más por mes y se renueva más caro: compara el precio mensual y la renovación en el cuadro de renovación de abajo. En los plazos de 12, 24 y 48 meses entra el 20 %; en los planes de 1 mes, que el código entre depende del plan, así que comprueba la línea «Coupon applied» en el carrito antes de pagar."
+          "**Ciclos más cortos y prueba de 1 mes.** En el sitio global, el VPS KVM 2 aceptó SONAR20 tanto en 24 meses (de US$ 210,96 a US$ 168,77) como en 1 mes (de US$ 13,99 a US$ 11,19; en México, los VPS de 24 meses parten de MXN 104.99/mes en KVM 1 y MXN 150.99/mes en KVM 2 antes del cupón). Como en hosting compartido de 1 mes los planes básicos pueden rechazar el código, revisa siempre la línea «Cupón aplicado» en el carrito antes de pagar."
         ]
       },
       {
@@ -118319,7 +118327,7 @@ const reviewsChunk0: unknown[] = [
           "La renovación no tiene el descuento de la campaña ni el del código. Compara las dos columnas antes de elegir: es la diferencia entre lo que pagas ahora y lo que pagarás para seguir."
         ],
         "comparisonTable": {
-          "caption": "Precio por mes anunciado en el sitio global de Hostinger a mediados de noviembre: el de la campaña, sin el código, y el de la renovación.",
+          "caption": "Precio mensual anunciado en Hostinger España (EUR) el 29 de noviembre de 2026: el de campaña sin código y el de renovación.",
           "headers": [
             "Plan",
             "Equivalente mensual de la campaña, sin código",
@@ -118327,50 +118335,55 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
+              "[Single](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48 meses",
+              "1,49 €",
+              "6,99 €"
+            ],
+            [
               "[Premium](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48 meses",
-              "US$ 1,99",
-              "US$ 10,99"
+              "1,79 €",
+              "9,99 €"
             ],
             [
               "[Unlimited](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48 meses",
-              "US$ 2,79",
-              "US$ 16,99"
+              "2,49 €",
+              "16,99 €"
             ],
             [
               "[Cloud Startup](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48 meses",
-              "US$ 7,99",
-              "US$ 25,99"
+              "7,99 €",
+              "23,99 €"
             ],
             [
               "[VPS KVM 1](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 meses",
-              "US$ 6,49",
-              "US$ 11,99"
+              "5,49 €",
+              "11,99 €"
             ],
             [
               "[VPS KVM 2](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 meses",
-              "US$ 8,79",
-              "US$ 14,99"
+              "7,79 €",
+              "14,99 €"
             ],
             [
               "[VPS KVM 4](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 meses",
-              "US$ 12,99",
-              "US$ 28,99"
+              "10,99 €",
+              "27,99 €"
             ],
             [
               "[VPS KVM 8](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 meses",
-              "US$ 25,99",
-              "US$ 49,99"
+              "21,99 €",
+              "49,99 €"
             ]
           ]
         },
         "postParagraphs": [
-          "**Renovación.** El 20 % de SONAR20 vale en planes nuevos elegibles, también para quien ya es cliente y contrata un plan nuevo elegible. En la renovación de un plan que ya tienes y en el registro suelto de un dominio, el código no da descuento. Por ejemplo, el KVM 1 de 24 meses se renueva a US$ 11,99 al mes por el mismo período. No leímos el ciclo de renovación de los demás planes. La cuenta completa está en [Renovación de Hostinger y SONAR20](/es/reviews/hostinger-renovacion-cupon-sonar20).",
+          "**Renovación.** El 20 % de SONAR20 vale en planes nuevos elegibles, también para clientes actuales que contratan un plan nuevo; la renovación y los dominios sueltos no llevan descuento. En nuestras pruebas de carrito del 29 de noviembre, el Premium de 48 meses mostró renovación por ciclos de 12 meses (en México, MXN 149.99/mes por 12 meses; en el global, US$ 10,99/mes por 12 meses), mientras que Unlimited de 48 meses renovó por 48 meses y el VPS KVM 2 de 24 meses, por 24 meses. El detalle completo está en [Renovación de Hostinger y SONAR20](/es/reviews/hostinger-renovacion-cupon-sonar20).",
           "Dónde pegar el código, paso a paso, está en [Cupón Hostinger SONAR20](/es/reviews/cupon-hostinger-codigo-de-referido)."
         ],
         "image": {
-          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-es.webp",
-          "alt": "Gráfico de barras con el precio por mes de los planes de Hostinger en el primer período y en la renovación: Premium, Unlimited y Cloud Startup en hosting, y KVM 1, 2, 4 y 8 en VPS; en todos, la renovación es más cara",
-          "caption": "Cada plan en dos barras: el precio por mes en el primer período y en la renovación. Cuadro de Em Casa com Cecília, con los precios de la página de Hostinger.",
+          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-es-v2.webp",
+          "alt": "Gráfico de barras con el precio mensual de los planes de Hostinger España en euros en el primer período y en la renovación (Single, Premium, Unlimited, Cloud Startup y VPS KVM 1 a 8), indicando revisar en el carrito cuántos meses se cobran por ciclo",
+          "caption": "Cada plan en dos barras: el precio mensual en el primer período y en la renovación en Hostinger España (EUR), sin cupón. Cuadro de Em Casa com Cecília.",
           "objectFit": "contain",
           "aspectRatio": 1
         }
@@ -118430,7 +118443,7 @@ const reviewsChunk0: unknown[] = [
           "Si puedes esperar, ten en cuenta que la campaña dura hasta mediados de diciembre, pero ningún precio está garantizado hasta entonces. El 20 % de SONAR20 sale del precio de la campaña: si la campaña cambia, el total cambia con ella.",
           "Si ya eres cliente, revisa las ofertas de mejora de tu cuenta: la FAQ dice que los clientes actuales pueden recibir ofertas aparte. SONAR20 también vale para un plan nuevo elegible."
         ],
-        "emphasis": "Por los números de las tablas, para quien mantendrá un sitio 48 meses, la elección es el plan de menor total con SONAR20 que ya traiga lo que el proyecto necesita, porque la renovación, de US$ 10,99 a US$ 25,99 al mes, sale sin descuento."
+        "emphasis": "Por los números de las tablas, para quien mantendrá un sitio 48 meses, la elección es el plan de menor total con SONAR20 que ya incluya lo que el proyecto necesita, porque la renovación, de 6,99 € a 23,99 € al mes en España, se cobra sin descuento."
       },
       {
         "heading": "Cómo comprobarlo antes de pagar",
@@ -118540,7 +118553,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Black Friday Hostinger : SONAR20 donne 20 % en plus sur les forfaits éligibles. Comparez total initial et renouvellement ; en mensuel, vérifiez le code.",
     "publishedAt": "19 octobre 2026",
     "publishedAtISO": "2026-10-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -118552,14 +118565,14 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Réponse rapide",
         "paragraphs": [
-          "Le Black Friday de [Hostinger](/fr/coupons/hostinger) dure jusqu’au 14 décembre 2026. Le prix de la campagne s’applique automatiquement et le code **SONAR20** donne 20 % de plus sur les nouveaux forfaits éligibles. Sur le Cloud Startup de 48 mois, le total est passé de 383,52 US$ à 306,82 US$. Sur les forfaits d’1 mois, l’acceptation du code dépend du forfait : vérifiez la ligne « Coupon applied » dans le panier avant de payer. Comparez le total initial et le renouvellement avant de choisir la durée."
+          "Le Black Friday de [Hostinger](/fr/coupons/hostinger) dure jusqu’au 14 décembre 2026. Le tarif promotionnel s’applique automatiquement et le code **SONAR20** retranche 20 % supplémentaires sur les nouveaux forfaits éligibles : sur Hostinger France, le Pack Premium de 48 mois passe de 95,52 € à 76,42 € hors taxes. Sur 1 mois, l’acceptation dépend de l’offre : vérifiez la mention « Code appliqué » dans le panier avant de payer."
         ]
       },
       {
         "heading": "Le Black Friday de Hostinger a-t-il déjà commencé ?",
         "paragraphs": [
-          "Oui. La FAQ officielle de Hostinger indique : « La promotion Black Friday de Hostinger a lieu du 19 octobre au 14 décembre 2026. » La page mondiale en anglais donne la même date.",
-          "Le 23 novembre 2026, la page mondiale de la campagne affiche jusqu’à 85 % de réduction sur l’hébergement web et jusqu’à 67 % sur le VPS. Ce sont les chiffres des bannières, calculés sur le prix plein de chaque forfait : ce que vous payez, forfait par forfait, figure dans les tableaux ci-dessous."
+          "Oui. La FAQ officielle de Hostinger indique : « La promotion Black Friday de Hostinger a lieu du 19 octobre au 14 décembre 2026. » Au 29 novembre 2026, il n’existe pas de grille Cyber Monday séparée : la même campagne se poursuit jusqu’au 14 décembre.",
+          "Le 29 novembre 2026, le site français affiche jusqu’à 85 % de réduction et un bonus de 2x crédits IA Hostinger. Ces pourcentages sont calculés sur le plein tarif : ce que vous payez réellement, offre par offre, figure dans les tableaux ci-dessous."
         ]
       },
       {
@@ -118568,7 +118581,7 @@ const reviewsChunk0: unknown[] = [
           "Hostinger facture la période entière en une fois et affiche le montant ramené au mois. Ce qui sort de votre poche à la souscription, c'est le total : l'équivalent mensuel sert seulement à comparer les forfaits."
         ],
         "comparisonTable": {
-          "caption": "Site mondial de Hostinger en anglais, en dollars, lu à la mi-novembre, sur le forfait de 48 mois. Nous avons vérifié le Cloud Startup dans le panier ; pour les autres, le total avec SONAR20 est le même calcul de 20 % sur le total.",
+          "caption": "Hostinger France (hostinger.com/fr), en euros hors taxes, lu le 29 novembre 2026 sur la durée de 48 mois. Nous avons vérifié le Pack Premium dans le panier ; les autres lignes suivent le même calcul de 20 % sur le total.",
           "headers": [
             "Forfait",
             "Total sans SONAR20",
@@ -118578,28 +118591,27 @@ const reviewsChunk0: unknown[] = [
           "rows": [
             [
               "[Premium](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48 mois",
-              "95,52 US$",
-              "76,42 US$",
-              "1,59 US$"
+              "95,52 €",
+              "76,42 €",
+              "1,59 €"
             ],
             [
               "[Unlimited](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48 mois",
-              "133,92 US$",
-              "107,14 US$",
-              "2,23 US$"
+              "143,52 €",
+              "114,82 €",
+              "2,39 €"
             ],
             [
               "[Cloud Startup](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48 mois",
-              "383,52 US$",
-              "306,82 US$",
-              "6,39 US$"
+              "383,52 €",
+              "306,82 €",
+              "6,39 €"
             ]
           ]
         },
         "postParagraphs": [
-          "Certaines pages régionales vendent le forfait Single (1 site, 10 Go) ; la page mondiale en anglais ne le montrait pas le 16 novembre 2026, c’est pourquoi il ne figure pas dans les tableaux.",
-          "Le Single n’apparaissait pas sur la page mondiale en anglais à cette date, qui ne montrait que Premium, Unlimited et Cloud Startup. Certaines pages régionales le vendent (1 site, 10 Go) ; c’est pourquoi la ligne figure dans le tableau, sans prix.",
-          "Le total avec SONAR20 est le total de la période moins 20 %, arrondi au centime. Calculer à partir de la mensualité arrondie donne quelques centimes d’écart et ne correspond pas à la facturation. Nous avons vérifié dans le panier, sans connexion, le Cloud Startup sur 48 mois : le total est passé de 383,52 US$ à 306,82 US$, avec la ligne « Coupon savings applied: 76,70 US$ ». Pour les autres forfaits, la valeur de la colonne est le même calcul de 20 % sur le total affiché par la page. Le panier montre la réduction avant le paiement : vérifiez la vôtre."
+          "Certaines pages régionales vendent une offre Single (1 site, 10 Go), qui ne figurait pas sur la grille française d’hébergement le 29 novembre 2026.",
+          "Les montants ci-dessus viennent de Hostinger France (EUR) le 29 novembre 2026 avant taxes (le panier affichait 0 € de taxes avant l’adresse de facturation). En saisissant SONAR20 sans connexion, le Pack Premium de 48 mois est passé de 95,52 € à 76,42 € (-19,10 €, avec « Code appliqué : SONAR20 » ; sur le site international en dollars, de 95,52 US$ à 76,42 US$). Vérifiez toujours la réduction affichée dans votre panier avant le paiement."
         ],
         "links": [
           {
@@ -118615,7 +118627,7 @@ const reviewsChunk0: unknown[] = [
           "Sur le VPS, la période de campagne que nous avons lue est celle de 24 mois, elle aussi facturée en une fois."
         ],
         "comparisonTable": {
-          "caption": "Site mondial de Hostinger en anglais, en dollars, lu à la mi-novembre, sur le forfait de 24 mois. Pour tous les forfaits, le total avec SONAR20 est le calcul de 20 % sur le total de la page.",
+          "caption": "Hostinger France (hostinger.com/fr/vps), en euros hors taxes, lu le 29 novembre 2026 sur la durée de 24 mois.",
           "headers": [
             "Forfait",
             "Total sans SONAR20",
@@ -118625,32 +118637,32 @@ const reviewsChunk0: unknown[] = [
           "rows": [
             [
               "[VPS KVM 1](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 mois",
-              "155,76 US$",
-              "124,61 US$",
-              "5,19 US$"
+              "131,76 €",
+              "105,41 €",
+              "4,39 €"
             ],
             [
               "[VPS KVM 2](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 mois",
-              "210,96 US$",
-              "168,77 US$",
-              "7,03 US$"
+              "186,96 €",
+              "149,57 €",
+              "6,23 €"
             ],
             [
               "[VPS KVM 4](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 mois",
-              "311,76 US$",
-              "249,41 US$",
-              "10,39 US$"
+              "263,76 €",
+              "211,01 €",
+              "8,79 €"
             ],
             [
               "[VPS KVM 8](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 mois",
-              "623,76 US$",
-              "499,01 US$",
-              "20,79 US$"
+              "527,76 €",
+              "422,21 €",
+              "17,59 €"
             ]
           ]
         },
         "postParagraphs": [
-          "**Périodes plus courtes.** Une période plus courte coûte plus cher par mois et se renouvelle plus cher : comparez le prix mensuel et le renouvellement dans le tableau du renouvellement plus bas. Sur 12, 24 et 48 mois, les 20 % s’appliquent ; sur les forfaits d’1 mois, l’acceptation du code dépend du forfait, donc vérifiez la ligne « Coupon applied » dans le panier avant de payer."
+          "**Durées courtes et test sur 1 mois.** Sur 12, 24 et 48 mois, les 20 % s’appliquent ; sur le cycle d’1 mois, cela dépend de l’offre (le 29 novembre, sur le site international, le VPS KVM 2 a accepté SONAR20 sur 24 mois comme sur 1 mois, passant de 13,99 US$ à 11,19 US$, tandis que les petits forfaits d’hébergement d’1 mois peuvent refuser le code). Vérifiez la ligne « Code appliqué » dans le panier avant de payer."
         ]
       },
       {
@@ -118659,7 +118671,7 @@ const reviewsChunk0: unknown[] = [
           "Le renouvellement n'a ni la réduction de la campagne ni celle du code. Comparez les deux colonnes avant de choisir : c'est l'écart entre ce que vous payez maintenant et ce que vous paierez pour continuer."
         ],
         "comparisonTable": {
-          "caption": "Prix par mois annoncé sur le site mondial de Hostinger à la mi-novembre : celui de la campagne, sans le code, et celui du renouvellement.",
+          "caption": "Prix mensuel affiché sur Hostinger France (EUR) le 29 novembre 2026 : tarif de campagne sans code et tarif de renouvellement.",
           "headers": [
             "Forfait",
             "Équivalent mensuel de la campagne, sans code",
@@ -118668,49 +118680,49 @@ const reviewsChunk0: unknown[] = [
           "rows": [
             [
               "[Premium](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48 mois",
-              "1,99 US$",
-              "10,99 US$"
+              "1,99 €",
+              "9,99 €"
             ],
             [
               "[Unlimited](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48 mois",
-              "2,79 US$",
-              "16,99 US$"
+              "2,99 €",
+              "16,99 €"
             ],
             [
               "[Cloud Startup](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48 mois",
-              "7,99 US$",
-              "25,99 US$"
+              "7,99 €",
+              "23,99 €"
             ],
             [
               "[VPS KVM 1](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 mois",
-              "6,49 US$",
-              "11,99 US$"
+              "5,49 €",
+              "11,99 €"
             ],
             [
               "[VPS KVM 2](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 mois",
-              "8,79 US$",
-              "14,99 US$"
+              "7,79 €",
+              "14,99 €"
             ],
             [
               "[VPS KVM 4](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 mois",
-              "12,99 US$",
-              "28,99 US$"
+              "10,99 €",
+              "27,99 €"
             ],
             [
               "[VPS KVM 8](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 mois",
-              "25,99 US$",
-              "49,99 US$"
+              "21,99 €",
+              "49,99 €"
             ]
           ]
         },
         "postParagraphs": [
-          "**Renouvellement.** Les 20 % de SONAR20 valent pour les nouveaux forfaits éligibles, aussi pour qui est déjà client et souscrit un nouveau forfait. Au renouvellement d’un forfait que vous avez déjà, et pour l’enregistrement isolé d’un nom de domaine, le code ne donne aucune réduction. Exemple : le KVM 1 de 24 mois se renouvelle à 11,99 US$ par mois pour la même période ; nous n’avons pas lu le cycle de renouvellement des autres forfaits. Le calcul complet est dans [Renouvellement Hostinger : prix, code SONAR20 et remboursement](/fr/reviews/hostinger-renouvellement-code-sonar20).",
+          "**Renouvellement.** Les 20 % de SONAR20 valent sur les nouvelles offres éligibles, y compris pour un client existant qui souscrit un nouveau forfait ; le renouvellement et les domaines seuls n’ont pas de remise. Dans notre test du panier français le 29 novembre 2026, le Pack Premium de 48 mois indiquait un renouvellement à 9,99 €/mois pour 12 mois, alors qu’Unlimited sur 48 mois renouvelait pour 48 mois et le VPS KVM 2 sur 24 mois pour 24 mois. Tous les détails sont dans [Renouvellement Hostinger : prix, code SONAR20 et remboursement](/fr/reviews/hostinger-renouvellement-code-sonar20).",
           "Où coller le code, pas à pas : [Code promo Hostinger SONAR20](/fr/reviews/code-promo-hostinger-parrainage)."
         ],
         "image": {
-          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-fr.webp",
-          "alt": "Graphique en barres du prix par mois des forfaits Hostinger sur la première période et au renouvellement : Premium, Unlimited et Cloud Startup en hébergement, et KVM 1, 2, 4 et 8 en VPS ; pour tous, le renouvellement coûte plus cher",
-          "caption": "Chaque forfait en deux barres : le prix par mois sur la première période et au renouvellement. Tableau d’Em Casa com Cecília, d’après les prix de la page de Hostinger.",
+          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-fr-v2.webp",
+          "alt": "Graphique en barres du prix mensuel des offres Hostinger France en euros sur la première période et au renouvellement (Premium, Unlimited, Cloud Startup et VPS KVM 1 à 8), invitant à vérifier dans le panier le nombre de mois facturés par cycle",
+          "caption": "Chaque offre en deux barres : le prix mensuel sur la première période et au renouvellement sur Hostinger France (EUR), sans code promo. Tableau d’Em Casa com Cecília.",
           "objectFit": "contain",
           "aspectRatio": 1
         }
@@ -118770,7 +118782,7 @@ const reviewsChunk0: unknown[] = [
           "Si vous pouvez attendre, sachez que la campagne dure jusqu’à la mi-décembre, mais qu’aucun prix n’est garanti d’ici là. Les 20 % de SONAR20 sont retirés du prix de la campagne : si la campagne change, le total change aussi.",
           "Si vous êtes déjà client, consultez les offres de mise à niveau de votre compte : la FAQ indique que les clients actuels peuvent recevoir des offres distinctes. SONAR20 vaut aussi pour un nouveau forfait."
         ],
-        "emphasis": "D’après les chiffres des tableaux, pour qui garde un site 48 mois, le bon choix est le forfait au plus petit total avec SONAR20 qui offre déjà ce qu’il faut au projet, parce que le renouvellement, de 10,99 US$ à 25,99 US$ par mois, se fait sans réduction."
+        "emphasis": "D’après les chiffres des tableaux, pour qui garde un site 48 mois, le bon choix est le forfait au plus petit total avec SONAR20 qui offre déjà ce qu’il faut au projet, parce que le renouvellement, de 9,99 € à 23,99 € par mois hors taxes, se fait sans réduction."
       },
       {
         "heading": "Comment vérifier avant de payer",
@@ -118880,7 +118892,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Hostinger Black Friday: SONAR20 gibt 20 % extra auf berechtigte neue Tarife. Vergleichen Sie Gesamtbetrag und Verlängerung; beim Monatstarif prüfen.",
     "publishedAt": "19. Oktober 2026",
     "publishedAtISO": "2026-10-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -118892,14 +118904,14 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Kurzantwort",
         "paragraphs": [
-          "Der Black Friday von [Hostinger](/de/coupons/hostinger) hat schon begonnen und läuft bis zum 14. Dezember 2026. Der Aktionspreis gilt automatisch, und der Code **SONAR20** gibt 20 % extra auf neue berechtigte Tarife. Beim Cloud Startup mit 48 Monaten sank der Gesamtbetrag von 383,52 US$ auf 306,82 US$. Bei 1-Monats-Tarifen hängt die Annahme des Codes vom Tarif ab: Prüfen Sie vor dem Bezahlen im Warenkorb die Zeile „Coupon applied“. Vergleichen Sie vor der Wahl der Laufzeit den Anfangsbetrag und die Verlängerung."
+          "Der Black Friday von [Hostinger](/de/coupons/hostinger) läuft bis zum 14. Dezember 2026. Der Aktionspreis gilt automatisch, und **SONAR20** zieht weitere 20 % auf berechtigte Neutarife ab: auf Hostinger Deutschland sinkt der Premium-Plan mit 48 Monaten vor Steuern von 95,52 € auf 76,42 €. Bei 1-Monats-Tarifen hängt die Annahme vom Tarif ab — prüfen Sie vorab die Zeile „Rabattcode angewendet“ im Warenkorb."
         ]
       },
       {
         "heading": "Hat der Black Friday von Hostinger schon begonnen?",
         "paragraphs": [
-          "Ja. Die offizielle FAQ von Hostinger sagt: „Die Black-Friday-Aktion von Hostinger läuft vom 19. Oktober bis zum 14. Dezember 2026.“ Die globale Seite auf Englisch nennt dasselbe Datum.",
-          "Am 23. November 2026 zeigt die globale Seite bis zu 85 % Rabatt auf Webhosting und bis zu 67 % auf VPS. Das sind die Bannerzahlen, berechnet auf den vollen Preis jedes Tarifs. Was Sie Tarif für Tarif tatsächlich zahlen, steht in den Tabellen unten."
+          "Ja. Die offizielle FAQ von Hostinger nennt den Aktionszeitraum vom 19. Oktober bis zum 14. Dezember 2026. Auch am 29. November 2026 gibt es keine separate Cyber-Monday-Preistabelle: dieselbe Kampagne läuft unverändert bis zum 14. Dezember weiter.",
+          "Am 29. November 2026 wirbt die deutsche Seite mit bis zu 85 % Rabatt und doppelten Hostinger-Credits als Bonus. Diese Prozentwerte beziehen sich auf den Listenpreis; was Sie pro Tarif tatsächlich zahlen, zeigen die Tabellen unten."
         ]
       },
       {
@@ -118909,7 +118921,7 @@ const reviewsChunk0: unknown[] = [
           "Manche regionalen Seiten von Hostinger verkaufen den Single-Tarif (1 Website, 10 GB); die globale Seite auf Englisch zeigte ihn am 16. November 2026 nicht, deshalb steht er nicht in den Tabellen."
         ],
         "comparisonTable": {
-          "caption": "Globale Website von Hostinger auf Englisch, in Dollar, Mitte November gelesen, beim Tarif mit 48 Monaten Laufzeit. Im Warenkorb geprüft haben wir den Cloud Startup; bei den anderen ist der Gesamtbetrag mit SONAR20 dieselbe Rechnung mit 20 % auf den Gesamtbetrag.",
+          "caption": "Hostinger Deutschland (hostinger.com/de), in Euro vor Steuern, geprüft am 29. November 2026 bei 48 Monaten Laufzeit. Den Premium-Plan haben wir im Warenkorb getestet; die übrigen Zeilen folgen derselben 20-%-Rechnung auf den Gesamtbetrag.",
           "headers": [
             "Tarif",
             "Gesamtbetrag ohne SONAR20",
@@ -118919,27 +118931,27 @@ const reviewsChunk0: unknown[] = [
           "rows": [
             [
               "[Premium](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48 Monate",
-              "95,52 US$",
-              "76,42 US$",
-              "1,59 US$"
+              "95,52 €",
+              "76,42 €",
+              "1,59 €"
             ],
             [
               "[Unlimited](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48 Monate",
-              "133,92 US$",
-              "107,14 US$",
-              "2,23 US$"
+              "133,92 €",
+              "107,14 €",
+              "2,23 €"
             ],
             [
               "[Cloud Startup](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48 Monate",
-              "383,52 US$",
-              "306,82 US$",
-              "6,39 US$"
+              "383,52 €",
+              "306,82 €",
+              "6,39 €"
             ]
           ]
         },
         "postParagraphs": [
-          "Die Preise stammen von der globalen englischen Website von Hostinger, gelesen am 16. November 2026, in Dollar. Der Warenkorb zeigte vor der Eingabe der Rechnungsadresse eine geschätzte Steuer von 0 %, am Ende kann also noch lokale Steuer hinzukommen. Eine Umrechnung in eine andere Währung ist nur eine Schätzung. Der Gesamtbetrag mit SONAR20 ist der Gesamtbetrag des Zeitraums minus 20 %, auf den Cent gerundet. Wer über das gerundete Monatsäquivalent rechnet, landet bei einigen Cent Abweichung, die nicht zur Abbuchung passt.",
-          "Wir haben ohne Anmeldung im Warenkorb den Cloud Startup mit 48 Monaten geprüft: Der Gesamtbetrag sank von 383,52 US$ auf 306,82 US$, mit der Zeile „Coupon savings applied: 76,70 US$“. Bei den übrigen Tarifen ist der Wert in der Spalte dieselbe Rechnung mit 20 % auf den Gesamtbetrag, den die Seite zeigt. Der Warenkorb zeigt den Rabatt vor der Zahlung: Prüfen Sie Ihren."
+          "Die Preise stammen von Hostinger Deutschland am 29. November 2026 in Euro (vor Eingabe der Rechnungsadresse zeigte der Warenkorb 0 € Steuern). Ohne Anmeldung sank der Premium-Plan mit 48 Monaten im Warenkorb mit SONAR20 von 95,52 € auf 76,42 € (-19,10 €, „Rabattcode angewendet: SONAR20“; auf der globalen US-Dollar-Seite ebenfalls von 95,52 US$ auf 76,42 US$).",
+          "Bei den übrigen Tarifen entspricht die Spalte derselben 20-%-Rechnung auf den angezeigten Gesamtbetrag. Prüfen Sie den Abzug vor dem Bezahlen immer im eigenen Warenkorb."
         ],
         "links": [
           {
@@ -118955,7 +118967,7 @@ const reviewsChunk0: unknown[] = [
           "Beim VPS ist die Laufzeit der Aktion, die wir gelesen haben, die mit 24 Monaten, ebenfalls auf einmal berechnet."
         ],
         "comparisonTable": {
-          "caption": "Globale Website von Hostinger auf Englisch, in Dollar, Mitte November gelesen, beim Tarif mit 24 Monaten Laufzeit. Bei allen Tarifen ist der Gesamtbetrag mit SONAR20 die Rechnung mit 20 % auf den Gesamtbetrag der Seite.",
+          "caption": "Hostinger Deutschland (hostinger.com/de/vps), in Euro vor Steuern, gelesen am 29. November 2026 bei 24 Monaten Laufzeit.",
           "headers": [
             "Tarif",
             "Gesamtbetrag ohne SONAR20",
@@ -118965,32 +118977,32 @@ const reviewsChunk0: unknown[] = [
           "rows": [
             [
               "[VPS KVM 1](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 Monate",
-              "155,76 US$",
-              "124,61 US$",
-              "5,19 US$"
+              "131,76 €",
+              "105,41 €",
+              "4,39 €"
             ],
             [
               "[VPS KVM 2](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 Monate",
-              "210,96 US$",
-              "168,77 US$",
-              "7,03 US$"
+              "186,96 €",
+              "149,57 €",
+              "6,23 €"
             ],
             [
               "[VPS KVM 4](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 Monate",
-              "311,76 US$",
-              "249,41 US$",
-              "10,39 US$"
+              "263,76 €",
+              "211,01 €",
+              "8,79 €"
             ],
             [
               "[VPS KVM 8](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 Monate",
-              "623,76 US$",
-              "499,01 US$",
-              "20,79 US$"
+              "527,76 €",
+              "422,21 €",
+              "17,59 €"
             ]
           ]
         },
         "postParagraphs": [
-          "**Kürzere Laufzeiten.** Eine kürzere Laufzeit kostet pro Monat mehr und verlängert sich teurer: Vergleichen Sie den Monatspreis und die Verlängerung in der Verlängerungstabelle weiter unten. Bei 12, 24 und 48 Monaten greifen die 20 %; bei 1-Monats-Tarifen hängt die Annahme des Codes vom Tarif ab, prüfen Sie also vor dem Bezahlen im Warenkorb die Zeile „Coupon applied“."
+          "**Kürzere Laufzeiten und 1-Monats-Test.** Bei 12, 24 und 48 Monaten greifen die 20 %; im 1-Monats-Zyklus hängt es vom Tarif ab (am 29. November akzeptierte der globale Warenkorb SONAR20 beim VPS KVM 2 sowohl für 24 Monate als auch für 1 Monat von 13,99 US$ auf 11,19 US$, während kleine Shared-Hosting-Monatstarife den Code ablehnen können). Kontrollieren Sie vor der Zahlung stets die Rabattzeile im Warenkorb."
         ]
       },
       {
@@ -118999,7 +119011,7 @@ const reviewsChunk0: unknown[] = [
           "Die Verlängerung enthält weder den Aktionsrabatt noch den Rabatt des Codes. Vergleichen Sie die beiden Spalten, bevor Sie wählen: Das ist der Unterschied zwischen dem, was Sie jetzt zahlen, und dem, was Sie zahlen, um weiterzumachen."
         ],
         "comparisonTable": {
-          "caption": "Auf der globalen Website von Hostinger Mitte November angezeigter Preis pro Monat: der Aktionspreis ohne Code und der Verlängerungspreis.",
+          "caption": "Auf Hostinger Deutschland (EUR) am 29. November 2026 angezeigter Monatspreis: Aktionspreis ohne Code und Verlängerungspreis.",
           "headers": [
             "Tarif",
             "Monatsäquivalent der Aktion, ohne Code",
@@ -119008,49 +119020,49 @@ const reviewsChunk0: unknown[] = [
           "rows": [
             [
               "[Premium](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48 Monate",
-              "1,99 US$",
-              "10,99 US$"
+              "1,99 €",
+              "9,99 €"
             ],
             [
               "[Unlimited](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48 Monate",
-              "2,79 US$",
-              "16,99 US$"
+              "2,79 €",
+              "16,99 €"
             ],
             [
               "[Cloud Startup](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48 Monate",
-              "7,99 US$",
-              "25,99 US$"
+              "7,99 €",
+              "23,99 €"
             ],
             [
               "[VPS KVM 1](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 Monate",
-              "6,49 US$",
-              "11,99 US$"
+              "5,49 €",
+              "11,99 €"
             ],
             [
               "[VPS KVM 2](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 Monate",
-              "8,79 US$",
-              "14,99 US$"
+              "7,79 €",
+              "14,99 €"
             ],
             [
               "[VPS KVM 4](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 Monate",
-              "12,99 US$",
-              "28,99 US$"
+              "10,99 €",
+              "27,99 €"
             ],
             [
               "[VPS KVM 8](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 Monate",
-              "25,99 US$",
-              "49,99 US$"
+              "21,99 €",
+              "49,99 €"
             ]
           ]
         },
         "postParagraphs": [
-          "**Verlängerung.** Die 20 % von SONAR20 gelten für neue berechtigte Tarife, auch für Bestandskunden, die einen neuen Tarif abschließen. Bei der Verlängerung eines Tarifs, den Sie schon haben, und bei der reinen Domainregistrierung gibt der Code keinen Rabatt. Der KVM 1 mit 24 Monaten verlängert sich zu 11,99 US$ pro Monat für denselben Zeitraum. Die Verlängerungszyklen der übrigen Tarife haben wir nicht gelesen. Die vollständige Rechnung der Verlängerung steht in [Hostinger-Verlängerung und SONAR20](/de/reviews/hostinger-verlaengerung-code-sonar20).",
+          "**Verlängerung.** Die 20 % von SONAR20 gelten für berechtigte Neutarife, auch für Bestandskunden bei einem neuen Tarif; Verlängerungen und einzelne Domains erhalten keinen Rabatt. Im deutschen Warenkorb vom 29. November 2026 verlängerte sich der 48-Monats-Premium-Plan zu 9,99 €/Mon. für 12 Monate, während Unlimited (48 Monate) um 48 Monate und der VPS KVM 2 (24 Monate) um 24 Monate verlängerten. Alle Details stehen in [Hostinger-Verlängerung und SONAR20](/de/reviews/hostinger-verlaengerung-code-sonar20).",
           "Wo Sie den Code einfügen, Schritt für Schritt, steht in [Hostinger-Gutschein SONAR20](/de/reviews/hostinger-gutschein-empfehlungscode)."
         ],
         "image": {
-          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-de.webp",
-          "alt": "Balkendiagramm mit dem Monatspreis der Hostinger-Tarife im ersten Zeitraum und in der Verlängerung: Premium, Unlimited und Cloud Startup beim Hosting sowie KVM 1, 2, 4 und 8 beim VPS; bei allen ist die Verlängerung teurer",
-          "caption": "Jeder Tarif in zwei Balken: der Monatspreis im ersten Zeitraum und in der Verlängerung. Grafik von Em Casa com Cecília, nach den Preisen auf der Hostinger-Seite.",
+          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-de-v2.webp",
+          "alt": "Balkendiagramm mit dem Monatspreis der Tarife auf Hostinger Deutschland in Euro im ersten Zeitraum und bei Verlängerung (Premium, Unlimited, Cloud Startup sowie VPS KVM 1 bis 8), mit dem Hinweis, im Warenkorb die abgerechneten Monate pro Zyklus zu prüfen",
+          "caption": "Jeder Tarif in zwei Balken: Monatspreis im ersten Zeitraum und bei Verlängerung auf Hostinger Deutschland (EUR), ohne Gutschein. Grafik von Em Casa com Cecília.",
           "objectFit": "contain",
           "aspectRatio": 1
         }
@@ -119109,7 +119121,7 @@ const reviewsChunk0: unknown[] = [
           "Wenn Sie warten können, bedenken Sie: Die Aktion läuft bis Mitte Dezember, aber bis dahin ist kein Preis garantiert. Die 20 % von SONAR20 werden vom Aktionspreis abgezogen: Ändert sich die Aktion, ändert sich auch die Summe.",
           "Wenn Sie schon Kunde sind, prüfen Sie die Upgrade-Angebote in Ihrem Konto: Laut FAQ können Bestandskunden gesonderte Angebote erhalten. SONAR20 gilt auch für einen neuen berechtigten Tarif."
         ],
-        "emphasis": "Nach den Zahlen der Tabellen ist für alle, die eine Website 48 Monate behalten, der Tarif mit dem niedrigsten Gesamtbetrag mit SONAR20 die richtige Wahl, der schon bietet, was das Projekt braucht, denn die Verlängerung kostet 10,99 bis 25,99 US$ pro Monat und wird ohne Rabatt berechnet."
+        "emphasis": "Nach den Zahlen der Tabellen ist für alle, die eine Website 48 Monate behalten, der Tarif mit dem niedrigsten Gesamtbetrag mit SONAR20 die richtige Wahl, der schon bietet, was das Projekt braucht, denn die Verlängerung kostet 9,99 bis 23,99 € pro Monat vor Steuern ohne Rabatt."
       },
       {
         "heading": "So prüfen Sie vor dem Bezahlen nach",
@@ -119219,7 +119231,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Black Friday Hostinger: SONAR20 dà un 20% extra sui piani idonei. Confronta totale iniziale e rinnovo; nel ciclo mensile, controlla l'applicazione.",
     "publishedAt": "19 ottobre 2026",
     "publishedAtISO": "2026-10-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -119231,14 +119243,14 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Risposta rapida",
         "paragraphs": [
-          "Il Black Friday di [Hostinger](/it/coupons/hostinger) va fino al 14 dicembre 2026. Il prezzo della campagna si applica da solo e il codice **SONAR20** dà un altro 20% sui nuovi piani idonei. Sul Cloud Startup da 48 mesi il totale è passato da US$ 383,52 a US$ 306,82. Sui piani da 1 mese l'accettazione del codice dipende dal piano: controlla la riga «Coupon applied» nel carrello prima di pagare. Confronta il totale iniziale e il rinnovo prima di scegliere la durata."
+          "Il Black Friday di [Hostinger](/it/coupons/hostinger) prosegue fino al 14 dicembre 2026. Il prezzo promozionale entra in automatico e il codice **SONAR20** aggiunge un ulteriore 20% sui nuovi piani idonei: su Hostinger Italia il Piano Premium da 48 mesi scende da 95,52 € a 76,42 € prima delle tasse. Sui cicli da 1 mese l'accettazione dipende dal piano: controlla la riga «Coupon applicato» nel carrello prima di pagare."
         ]
       },
       {
         "heading": "Il Black Friday di Hostinger è già iniziato?",
         "paragraphs": [
-          "È già iniziato. La FAQ ufficiale di Hostinger dice: «La promozione Black Friday di Hostinger si svolge dal 19 ottobre al 14 dicembre 2026». La pagina globale in inglese riporta la stessa data.",
-          "Il 23 novembre 2026 la pagina globale mostra fino all'85% di sconto sull'hosting e fino al 67% sui VPS. Sono le cifre dei banner, calcolate sul prezzo pieno di ogni piano: quello che paghi, piano per piano, è nelle tabelle qui sotto."
+          "È già iniziato. La FAQ ufficiale indica che la promozione Black Friday di Hostinger dura dal 19 ottobre al 14 dicembre 2026. Al 29 novembre 2026 non c'è un listino separato per il Cyber Monday: la stessa campagna prosegue fino al 14 dicembre.",
+          "Il 29 novembre 2026 il sito italiano mostra fino all'85% di sconto e un bonus di 2x crediti Hostinger. Sono percentuali da banner sul prezzo di listino: quanto paghi davvero, piano per piano, è nelle tabelle qui sotto."
         ]
       },
       {
@@ -119247,7 +119259,7 @@ const reviewsChunk0: unknown[] = [
           "Hostinger addebita l'intero periodo in un'unica soluzione e mostra l'importo diviso per mese. Quello che esce dalle tue tasche alla sottoscrizione è il totale: l'equivalente mensile serve solo a confrontare i piani."
         ],
         "comparisonTable": {
-          "caption": "Sito globale di Hostinger in inglese, in dollari, letto a metà novembre, sul piano da 48 mesi. Abbiamo controllato nel carrello il Cloud Startup; per gli altri, il totale con SONAR20 è lo stesso calcolo del 20% sul totale.",
+          "caption": "Hostinger Italia (hostinger.com/it/hosting), in euro prima delle tasse, verificato il 29 novembre 2026 sul piano da 48 mesi. Abbiamo testato il Piano Premium nel carrello; per gli altri il totale con SONAR20 applica lo stesso 20%.",
           "headers": [
             "Piano",
             "Totale senza SONAR20",
@@ -119257,28 +119269,28 @@ const reviewsChunk0: unknown[] = [
           "rows": [
             [
               "[Premium](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48 mesi",
-              "US$ 95,52",
-              "US$ 76,42",
-              "US$ 1,59"
+              "95,52 €",
+              "76,42 €",
+              "1,59 €"
             ],
             [
               "[Unlimited](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48 mesi",
-              "US$ 133,92",
-              "US$ 107,14",
-              "US$ 2,23"
+              "133,92 €",
+              "107,14 €",
+              "2,23 €"
             ],
             [
               "[Cloud Startup](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48 mesi",
-              "US$ 383,52",
-              "US$ 306,82",
-              "US$ 6,39"
+              "383,52 €",
+              "306,82 €",
+              "6,39 €"
             ]
           ]
         },
         "postParagraphs": [
-          "Alcune pagine regionali vendono il piano Single (1 sito, 10 GB); la pagina globale in inglese non lo mostrava il 16 novembre 2026, per questo non è nelle tabelle.",
-          "I prezzi sono quelli del sito globale in inglese il 16 novembre 2026, in dollari. Prima dell'inserimento dell'indirizzo di fatturazione il carrello mostrava un'imposta stimata dello 0%, quindi l'imposta locale può essere aggiunta dopo. Convertire in un'altra valuta dà solo una stima. Il totale con SONAR20 è il totale del periodo meno il 20%, arrotondato al centesimo. Calcolarlo dalla mensilità arrotondata dà qualche centesimo di differenza e non coincide con l'addebito.",
-          "Abbiamo controllato il carrello, senza accedere all'account, sul Cloud Startup da 48 mesi: il totale è passato da US$ 383,52 a US$ 306,82, con la riga «Coupon savings applied: US$ 76,70». Per gli altri piani il valore in tabella è lo stesso calcolo del 20% sul totale mostrato dalla pagina. Il carrello mostra lo sconto prima del pagamento: controlla il tuo."
+          "Alcune pagine regionali vendono il piano Single (1 sito, 10 GB), non presente nella pagina hosting italiana letta il 29 novembre 2026.",
+          "I prezzi sono di Hostinger Italia in euro al 29 novembre 2026 prima delle tasse (0 € nel carrello prima dell'indirizzo di fatturazione). Inserendo SONAR20 senza login, il Piano Premium da 48 mesi è sceso da 95,52 € a 76,42 € (-19,10 €, «Coupon applicato: SONAR20»; sul sito globale in dollari da US$ 95,52 a US$ 76,42).",
+          "Per gli altri piani la colonna segue lo stesso calcolo del 20% sul totale mostrato dalla pagina: controlla sempre lo sconto nel tuo carrello prima del pagamento."
         ],
         "links": [
           {
@@ -119294,7 +119306,7 @@ const reviewsChunk0: unknown[] = [
           "Sul VPS, il periodo di campagna che abbiamo letto è quello da 24 mesi, anch'esso addebitato in un'unica soluzione."
         ],
         "comparisonTable": {
-          "caption": "Sito globale di Hostinger in inglese, in dollari, letto a metà novembre, sul piano da 24 mesi. Per tutti i piani, il totale con SONAR20 è il calcolo del 20% sul totale della pagina.",
+          "caption": "Hostinger Italia (hostinger.com/it/vps), in euro prima delle tasse, letto il 29 novembre 2026 sul piano da 24 mesi.",
           "headers": [
             "Piano",
             "Totale senza SONAR20",
@@ -119304,32 +119316,32 @@ const reviewsChunk0: unknown[] = [
           "rows": [
             [
               "[VPS KVM 1](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 mesi",
-              "US$ 155,76",
-              "US$ 124,61",
-              "US$ 5,19"
+              "131,76 €",
+              "105,41 €",
+              "4,39 €"
             ],
             [
               "[VPS KVM 2](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 mesi",
-              "US$ 210,96",
-              "US$ 168,77",
-              "US$ 7,03"
+              "186,96 €",
+              "149,57 €",
+              "6,23 €"
             ],
             [
               "[VPS KVM 4](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 mesi",
-              "US$ 311,76",
-              "US$ 249,41",
-              "US$ 10,39"
+              "263,76 €",
+              "211,01 €",
+              "8,79 €"
             ],
             [
               "[VPS KVM 8](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 mesi",
-              "US$ 623,76",
-              "US$ 499,01",
-              "US$ 20,79"
+              "527,76 €",
+              "422,21 €",
+              "17,59 €"
             ]
           ]
         },
         "postParagraphs": [
-          "**Cicli più brevi.** Un periodo più breve costa di più al mese e si rinnova a un prezzo più alto: confronta il prezzo mensile e il rinnovo nella tabella del rinnovo qui sotto. A 12, 24 e 48 mesi il 20% entra; sui piani da 1 mese l'accettazione del codice dipende dal piano, quindi controlla la riga «Coupon applied» nel carrello prima di pagare."
+          "**Cicli più brevi e test da 1 mese.** A 12, 24 e 48 mesi il 20% entra; sui piani da 1 mese dipende dal piano (il 29 novembre sul sito globale il VPS KVM 2 ha accettato SONAR20 sia su 24 mesi sia su 1 mese, scendendo da US$ 13,99 a US$ 11,19, mentre i piani base di hosting mensile possono rifiutare il codice). Verifica la riga «Coupon applicato» nel carrello prima di pagare."
         ]
       },
       {
@@ -119338,7 +119350,7 @@ const reviewsChunk0: unknown[] = [
           "Il rinnovo non ha né lo sconto della campagna né quello del codice. Confronta le due colonne prima di scegliere: è la differenza tra quello che paghi ora e quello che pagherai per continuare."
         ],
         "comparisonTable": {
-          "caption": "Prezzo al mese annunciato sul sito globale di Hostinger a metà novembre: quello della campagna, senza il codice, e quello del rinnovo.",
+          "caption": "Prezzo mensile annunciato su Hostinger Italia (EUR) il 29 novembre 2026: quello della campagna senza codice e quello del rinnovo.",
           "headers": [
             "Piano",
             "Equivalente mensile della campagna, senza codice",
@@ -119347,49 +119359,49 @@ const reviewsChunk0: unknown[] = [
           "rows": [
             [
               "[Premium](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48 mesi",
-              "US$ 1,99",
-              "US$ 10,99"
+              "1,99 €",
+              "9,99 €"
             ],
             [
               "[Unlimited](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48 mesi",
-              "US$ 2,79",
-              "US$ 16,99"
+              "2,79 €",
+              "16,99 €"
             ],
             [
               "[Cloud Startup](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48 mesi",
-              "US$ 7,99",
-              "US$ 25,99"
+              "7,99 €",
+              "23,99 €"
             ],
             [
               "[VPS KVM 1](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 mesi",
-              "US$ 6,49",
-              "US$ 11,99"
+              "5,49 €",
+              "11,99 €"
             ],
             [
               "[VPS KVM 2](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 mesi",
-              "US$ 8,79",
-              "US$ 14,99"
+              "7,79 €",
+              "14,99 €"
             ],
             [
               "[VPS KVM 4](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 mesi",
-              "US$ 12,99",
-              "US$ 28,99"
+              "10,99 €",
+              "27,99 €"
             ],
             [
               "[VPS KVM 8](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 mesi",
-              "US$ 25,99",
-              "US$ 49,99"
+              "21,99 €",
+              "49,99 €"
             ]
           ]
         },
         "postParagraphs": [
-          "**Rinnovo.** Il 20% di SONAR20 vale sui nuovi piani idonei, anche per chi è già cliente e sottoscrive un piano nuovo. Sul rinnovo di un piano che hai già e sulla registrazione di un dominio da solo, il codice non dà sconto. Per esempio, il KVM 1 da 24 mesi si rinnova a US$ 11,99 al mese per lo stesso periodo. Non abbiamo letto il ciclo di rinnovo degli altri piani. Il conto completo del rinnovo è in [Rinnovo Hostinger e SONAR20](/it/reviews/hostinger-rinnovo-codice-sonar20).",
+          "**Rinnovo.** Il 20% di SONAR20 vale sui nuovi piani idonei, anche per chi è già cliente e acquista un piano nuovo; il rinnovo e i domini singoli restano esclusi. Nel test del carrello italiano del 29 novembre 2026, il Piano Premium da 48 mesi indicava rinnovo a 9,99 €/mese per 12 mesi, mentre Unlimited da 48 mesi rinnovava per 48 mesi e il VPS KVM 2 da 24 mesi per 24 mesi. I dettagli sono in [Rinnovo Hostinger e SONAR20](/it/reviews/hostinger-rinnovo-codice-sonar20).",
           "Dove incollare il codice, passo per passo, è spiegato in [Coupon Hostinger SONAR20](/it/reviews/coupon-hostinger-codice-invito)."
         ],
         "image": {
-          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-it.webp",
-          "alt": "Grafico a barre con il prezzo al mese dei piani Hostinger nel primo periodo e nel rinnovo: Premium, Unlimited e Cloud Startup per l'hosting, KVM 1, 2, 4 e 8 per il VPS; in tutti il rinnovo costa di più",
-          "caption": "Ogni piano in due barre: il prezzo al mese nel primo periodo e nel rinnovo. Grafico di Em Casa com Cecília, sui prezzi della pagina di Hostinger.",
+          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-it-v2.webp",
+          "alt": "Grafico a barre con il prezzo mensile dei piani Hostinger Italia in euro nel primo periodo e al rinnovo (Premium, Unlimited, Cloud Startup e VPS KVM 1-8), con invito a verificare nel carrello quanti mesi vengono addebitati per ciclo",
+          "caption": "Ogni piano in due barre: il prezzo mensile nel primo periodo e al rinnovo su Hostinger Italia (EUR), senza coupon. Grafico di Em Casa com Cecília.",
           "objectFit": "contain",
           "aspectRatio": 1
         }
@@ -119448,7 +119460,7 @@ const reviewsChunk0: unknown[] = [
           "Se puoi aspettare, tieni presente che la campagna dura fino a metà dicembre, ma nessun prezzo è garantito fino ad allora. Il 20% di SONAR20 si toglie dal prezzo della campagna: se la campagna cambia, cambia anche il totale.",
           "Se sei già cliente, controlla le offerte di upgrade del tuo account: la FAQ dice che i clienti attuali possono ricevere offerte separate. SONAR20 vale anche per un piano nuovo."
         ],
-        "emphasis": "Dai numeri delle tabelle, per chi tiene un sito 48 mesi, la scelta è il piano con il totale più basso con SONAR20 che abbia già ciò che serve al progetto, perché il rinnovo, da US$ 10,99 a US$ 25,99 al mese, si paga senza sconto."
+        "emphasis": "Dai numeri delle tabelle, per chi tiene un sito 48 mesi, la scelta è il piano con il totale più basso con SONAR20 che abbia già ciò che serve al progetto, perché il rinnovo, da 9,99 € a 23,99 € al mese prima delle tasse, si paga senza sconto."
       },
       {
         "heading": "Come controllare prima di pagare",
@@ -119558,7 +119570,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Hostinger 블랙프라이데이: SONAR20은 대상 플랜에 20% 추가 할인. 첫 합계와 갱신 가격을 비교하고, 월 결제는 적용 여부를 확인하세요.",
     "publishedAt": "2026년 10월 19일",
     "publishedAtISO": "2026-10-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -119570,14 +119582,14 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "빠른 답",
         "paragraphs": [
-          "[Hostinger](/ko/coupons/hostinger) 블랙프라이데이는 2026년 12월 14일까지 이어집니다. 캠페인 가격은 자동으로 적용되고, **SONAR20**은 새로 계약하는 대상 플랜에 20%를 더 빼 줍니다. 48개월 Cloud Startup의 합계는 US$ 383.52에서 US$ 306.82로 내려갔습니다. 1개월 플랜은 코드가 들어가는지가 플랜마다 달라서, 결제 전에 장바구니의 \"Coupon applied\" 줄을 확인해야 합니다. 기간을 고르기 전에 첫 합계와 갱신 가격을 비교하세요."
+          "[Hostinger](/ko/coupons/hostinger) 블랙프라이데이는 2026년 12월 14일까지 이어집니다. 프로모션 가격은 자동 반영되며 **SONAR20** 코드를 입력하면 대상 신규 플랜에서 20%가 추가 할인됩니다(한국 사이트 48개월 Premium 기준 ₩133,392에서 ₩106,714로 인하). 1개월 플랜은 상품별로 적용 여부가 다르므로 결제 전 장바구니의 쿠폰 적용 문구를 꼭 확인하세요."
         ]
       },
       {
         "heading": "Hostinger 블랙프라이데이는 이미 시작되었나요?",
         "paragraphs": [
-          "이미 시작되었습니다. Hostinger 공식 FAQ에는 “Hostinger 블랙프라이데이 세일은 2026년 10월 19일부터 12월 14일까지 진행됩니다.”라고 나와 있습니다. 영어 글로벌 페이지도 같은 날짜를 알려 줍니다.",
-          "2026년 11월 23일 기준 글로벌 영어 페이지의 배너에는 웹 호스팅 최대 85%, VPS 최대 67% 할인이라고 나와 있습니다. 각 플랜의 정가를 기준으로 계산한 배너 수치이므로, 실제로 내는 금액은 아래 표들에서 플랜별로 확인하세요."
+          "이미 시작되었습니다. 공식 FAQ는 Hostinger 블랙프라이데이 세일이 2026년 10월 19일부터 12월 14일까지 진행된다고 안내하며, 2026년 11월 29일 기준으로도 사이버 먼데이 전용 별도 요금표 없이 동일한 캠페인이 12월 14일까지 계속됩니다.",
+          "11월 29일 한국 사이트(hostinger.com/kr) 배너는 최대 85% 할인과 2배 Hostinger 크레딧 보너스를 안내하고 있습니다. 배너 수치는 정가 대비 기준이므로 실제 결제 금액은 아래 표에서 플랜별로 확인하세요."
         ]
       },
       {
@@ -119586,7 +119598,7 @@ const reviewsChunk0: unknown[] = [
           "Hostinger는 기간 전체를 한 번에 청구하고 그 금액을 월 단위로 나눠 보여 줍니다. 계약할 때 실제로 나가는 돈은 합계이고, 월 환산 금액은 플랜을 비교하는 용도일 뿐입니다."
         ],
         "comparisonTable": {
-          "caption": "Hostinger 글로벌 영어 사이트, 달러 기준, 11월 중순에 읽었으며 48개월 플랜입니다. Cloud Startup은 장바구니에서 확인했고, 나머지는 SONAR20 적용 합계가 합계에 20%를 적용한 같은 계산입니다.",
+          "caption": "Hostinger 한국 사이트(hostinger.com/kr/web-hosting), 원화(세금 별도), 2026년 11월 29일 확인 48개월 플랜 기준. Premium을 장바구니에서 직접 확인했으며 나머지도 동일한 20% 계산입니다.",
           "headers": [
             "플랜",
             "SONAR20 없는 합계",
@@ -119596,29 +119608,27 @@ const reviewsChunk0: unknown[] = [
           "rows": [
             [
               "[Premium](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48개월",
-              "US$ 95.52",
-              "US$ 76.42",
-              "US$ 1.59"
+              "₩133,392",
+              "₩106,714",
+              "₩2,223"
             ],
             [
               "[Unlimited](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48개월",
-              "US$ 133.92",
-              "US$ 107.14",
-              "US$ 2.23"
+              "₩186,672",
+              "₩149,338",
+              "₩3,111"
             ],
             [
               "[Cloud Startup](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48개월",
-              "US$ 383.52",
-              "US$ 306.82",
-              "US$ 6.39"
+              "₩594,192",
+              "₩475,354",
+              "₩9,903"
             ]
           ]
         },
         "postParagraphs": [
-          "가격은 2026년 11월 16일 hostinger.com 글로벌 영어 사이트에서 읽은 것이며 미국 달러 기준입니다. 장바구니는 청구지 주소를 입력하기 전에는 예상 세금을 0%로 표시했으므로, 주소를 넣은 뒤 현지 세금이 붙을 수 있습니다. 다른 통화로 환산한 금액은 추정일 뿐입니다.",
-          "Single 요금제(사이트 1개, 10GB)는 일부 지역 페이지에서 판매되지만, 2026년 11월 16일 기준 글로벌 영어 페이지에는 보이지 않았습니다. 그래서 표에는 Single을 넣지 않았습니다.",
-          "SONAR20 적용 합계는 기간 합계에서 20%를 뺀 값을 센트 단위로 반올림한 것입니다. 반올림된 월 가격으로 계산하면 몇 센트 차이가 나서 청구 금액과 맞지 않습니다.",
-          "로그인 없이 장바구니에서 48개월 Cloud Startup을 확인했습니다. 합계가 US$ 383.52에서 US$ 306.82가 되었고, \"Coupon savings applied: US$ 76.70\" 줄이 나타났습니다. 나머지 플랜은 페이지에 나온 합계에 같은 20%를 적용한 계산입니다. 장바구니는 결제 전에 할인을 보여 주니 직접 확인하세요."
+          "표의 가격은 2026년 11월 29일 Hostinger 한국 사이트에서 읽은 원화 금액입니다(청구지 입력 전 세금 ₩0 표시). 로그인 없이 장바구니에 SONAR20을 입력하자 48개월 Premium 합계가 ₩133,392에서 ₩106,714(-₩26,678, '쿠폰 적용됨: SONAR20')로 내려갔습니다(글로벌 달러 사이트에서는 US$ 95.52 → US$ 76.42).",
+          "Single 요금제(사이트 1개, 10GB)는 한국 사이트 목록에는 표시되지 않습니다. 결제 전에 본인 장바구니에서 할인 적용 금액을 확인하세요."
         ],
         "links": [
           {
@@ -119634,7 +119644,7 @@ const reviewsChunk0: unknown[] = [
           "VPS에서 우리가 읽은 캠페인 기간은 24개월이며, 이것도 한 번에 청구됩니다."
         ],
         "comparisonTable": {
-          "caption": "Hostinger 글로벌 영어 사이트, 달러 기준, 11월 중순에 읽었으며 24개월 플랜입니다. 모든 플랜에서 SONAR20 적용 합계는 페이지 합계에 20%를 적용한 계산입니다.",
+          "caption": "Hostinger 한국 사이트(hostinger.com/kr/vps-hosting), 원화(세금 별도), 2026년 11월 29일 확인 24개월 플랜 기준.",
           "headers": [
             "플랜",
             "SONAR20 없는 합계",
@@ -119644,32 +119654,32 @@ const reviewsChunk0: unknown[] = [
           "rows": [
             [
               "[VPS KVM 1](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24개월",
-              "US$ 155.76",
-              "US$ 124.61",
-              "US$ 5.19"
+              "₩241,416",
+              "₩193,133",
+              "₩8,047"
             ],
             [
               "[VPS KVM 2](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24개월",
-              "US$ 210.96",
-              "US$ 168.77",
-              "US$ 7.03"
+              "₩326,856",
+              "₩261,485",
+              "₩10,895"
             ],
             [
               "[VPS KVM 4](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24개월",
-              "US$ 311.76",
-              "US$ 249.41",
-              "US$ 10.39"
+              "₩482,856",
+              "₩386,285",
+              "₩16,095"
             ],
             [
               "[VPS KVM 8](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24개월",
-              "US$ 623.76",
-              "US$ 499.01",
-              "US$ 20.79"
+              "₩966,216",
+              "₩772,973",
+              "₩32,207"
             ]
           ]
         },
         "postParagraphs": [
-          "**짧은 기간.** 기간이 짧을수록 월 가격이 비싸고 갱신도 비쌉니다. 월 가격과 갱신 가격은 아래 갱신 표에서 비교하세요. 12, 24, 48개월에는 20%가 적용됩니다. 1개월 플랜은 코드가 들어가는지가 플랜마다 달라서, 결제 전에 장바구니의 \"Coupon applied\" 줄을 확인해야 합니다."
+          "**짧은 주기와 1개월 플랜 확인.** 12·24·48개월에는 20% 할인이 들어가며, 1개월 주기는 플랜에 따라 다릅니다(11월 29일 글로벌 장바구니 테스트에서 VPS KVM 2는 24개월 US$ 210.96→US$ 168.77뿐 아니라 1개월에서도 US$ 13.99→US$ 11.19로 20%가 적용된 반면, 기본 웹 호스팅 1개월 상품은 코드가 거절될 수 있습니다). 결제 전 장바구니에서 쿠폰 적용 줄을 확인하세요."
         ]
       },
       {
@@ -119678,7 +119688,7 @@ const reviewsChunk0: unknown[] = [
           "갱신에는 캠페인 할인도 코드 할인도 없습니다. 고르기 전에 두 열을 비교하세요. 지금 내는 금액과 계속 쓰려면 내야 할 금액의 차이입니다."
         ],
         "comparisonTable": {
-          "caption": "11월 중순 Hostinger 글로벌 사이트에 표시된 월 가격입니다. 코드 없는 캠페인 가격과 갱신 가격입니다.",
+          "caption": "2026년 11월 29일 Hostinger 한국 사이트에 표시된 월 요금(코드 없는 프로모션 월 요금과 갱신 월 요금).",
           "headers": [
             "플랜",
             "코드 없는 캠페인 월 환산",
@@ -119687,49 +119697,49 @@ const reviewsChunk0: unknown[] = [
           "rows": [
             [
               "[Premium](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48개월",
-              "US$ 1.99",
-              "US$ 10.99"
+              "₩2,779",
+              "₩15,319"
             ],
             [
               "[Unlimited](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48개월",
-              "US$ 2.79",
-              "US$ 16.99"
+              "₩3,889",
+              "₩23,679"
             ],
             [
               "[Cloud Startup](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48개월",
-              "US$ 7.99",
-              "US$ 25.99"
+              "₩12,379",
+              "₩40,259"
             ],
             [
               "[VPS KVM 1](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24개월",
-              "US$ 6.49",
-              "US$ 11.99"
+              "₩10,059",
+              "₩18,579"
             ],
             [
               "[VPS KVM 2](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24개월",
-              "US$ 8.79",
-              "US$ 14.99"
+              "₩13,619",
+              "₩23,219"
             ],
             [
               "[VPS KVM 4](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24개월",
-              "US$ 12.99",
-              "US$ 28.99"
+              "₩20,119",
+              "₩44,909"
             ],
             [
               "[VPS KVM 8](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24개월",
-              "US$ 25.99",
-              "US$ 49.99"
+              "₩40,259",
+              "₩77,429"
             ]
           ]
         },
         "postParagraphs": [
-          "**갱신.** SONAR20의 20%는 새로 계약하는 대상 플랜에 적용되고, 이미 고객이어도 새 플랜을 계약하면 받습니다. 이미 쓰고 있는 플랜의 갱신과 도메인 단독 등록에는 할인이 없습니다. 예를 들어 24개월 KVM 1은 같은 기간으로 월 US$ 11.99에 갱신됩니다. 다른 플랜의 갱신 주기는 읽지 않았습니다. 갱신 계산은 [Hostinger 갱신과 SONAR20](/ko/reviews/hostinger-renewal-sonar20-ko)에 있습니다.",
+          "**갱신.** SONAR20의 20% 할인은 신규 대상 플랜에만 적용되며(기존 고객의 신규 플랜 추가 포함), 기존 플랜 갱신과 도메인 단독 등록에는 적용되지 않습니다. 11월 29일 한국 장바구니에서 48개월 Premium은 '48개월 후 ₩15,319/월에서 12개월 동안 갱신'으로 표시된 반면, 48개월 Unlimited는 48개월, 24개월 VPS KVM 2는 24개월 주기로 갱신되었습니다. 자세한 내용은 [Hostinger 갱신과 SONAR20](/ko/reviews/hostinger-renewal-sonar20-ko)에서 확인하세요.",
           "코드를 붙여 넣는 위치는 [Hostinger 쿠폰 SONAR20](/ko/reviews/hostinger-referral-code-ko)에 단계별로 나와 있습니다."
         ],
         "image": {
-          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ko.webp",
-          "alt": "호스팅어 플랜의 월 가격을 첫 기간과 갱신으로 비교한 막대그래프: 호스팅은 Premium, Unlimited, Cloud Startup, VPS는 KVM 1, 2, 4, 8이며 모든 플랜에서 갱신이 더 비쌉니다",
-          "caption": "플랜마다 막대 두 개: 첫 기간과 갱신의 월 가격. 호스팅어 페이지의 가격을 바탕으로 Em Casa com Cecília가 만든 표입니다.",
+          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ko-v2.webp",
+          "alt": "Hostinger 한국 사이트 플랜의 월 요금(원화)을 첫 기간과 갱신 시점으로 비교한 막대그래프(Premium, Unlimited, Cloud Startup, VPS KVM 1~8). 주기당 청구 개월 수는 장바구니에서 확인하도록 안내",
+          "caption": "플랜별 막대 두 개: Hostinger 한국 사이트(원화, 쿠폰 미적용)의 첫 기간 및 갱신 월 요금. Em Casa com Cecília 제작.",
           "objectFit": "contain",
           "aspectRatio": 1
         }
@@ -119787,7 +119797,7 @@ const reviewsChunk0: unknown[] = [
           "기다릴 수 있다 해도, 캠페인은 12월 중순까지 이어지지만 그때까지 가격이 보장되지는 않습니다. SONAR20의 20%는 캠페인 가격에서 빠지므로, 캠페인이 바뀌면 합계도 함께 바뀝니다.",
           "이미 고객이라면 계정에서 업그레이드 혜택을 확인하세요. FAQ에 따르면 기존 고객에게는 별도 혜택이 제공될 수 있습니다. SONAR20은 새 플랜에도 적용됩니다."
         ],
-        "emphasis": "표의 숫자로 보면, 사이트를 48개월 유지할 사람에게 맞는 선택은 SONAR20 적용 합계가 가장 낮으면서 프로젝트에 필요한 기능이 이미 들어 있는 플랜입니다. 갱신은 월 US$ 10.99에서 US$ 25.99로, 할인 없이 청구되기 때문입니다."
+        "emphasis": "표의 숫자로 보면, 사이트를 48개월 유지할 사람에게 맞는 선택은 SONAR20 적용 합계가 가장 낮으면서 프로젝트에 필요한 기능이 이미 들어 있는 플랜입니다. 갱신은 월 ₩15,319에서 ₩40,259로 할인 없이 청구되기 때문입니다."
       },
       {
         "heading": "결제 전에 확인하는 방법",
@@ -119897,7 +119907,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Hostingerブラックフライデー：SONAR20は対象の新規プランでさらに20%引き。最初の合計と更新料金を比べ、月払いは適用を確認してください。",
     "publishedAt": "2026年10月19日",
     "publishedAtISO": "2026-10-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -119909,14 +119919,14 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "結論",
         "paragraphs": [
-          "[Hostinger](/ja/coupons/hostinger)のブラックフライデーは2026年12月14日まで続きます。キャンペーン価格は自動で適用され、**SONAR20**は対象の新規プランでさらに20%引きになります。48か月のCloud Startupでは、合計がUS$383.52からUS$306.82に下がりました。1か月プランではコードが通るかどうかがプランによって変わるため、支払い前にカートの「Coupon applied」の行を確認してください。期間を選ぶ前に、最初の合計と更新料金を比べてください。"
+          "[Hostinger](/ja/coupons/hostinger)のブラックフライデーは2026年12月14日まで続きます。セール価格は自動で反映され、コード **SONAR20** を入力すると対象の新規プランがさらに20%オフになります（日本サイトの48か月 Premium は税別14,352円から11,482円に下がりました）。1か月プランはプランごとに適用可否が分かれるため、支払い前にカートの適用表示を確認してください。"
         ]
       },
       {
         "heading": "Hostingerのブラックフライデーはもう始まっていますか？",
         "paragraphs": [
-          "始まっています。Hostinger公式のFAQには「Hostingerのブラックフライデーセールは2026年10月19日から12月14日まで開催されます」とあります。英語のグローバルページも同じ日付です。",
-          "2026年11月23日時点で、グローバルページのバナーには、ウェブホスティングが最大85%オフ、VPSが最大67%オフと出ています。これは各プランの通常価格を基準にしたバナーの数字なので、実際にいくら払うかは下の各表で確認してください。"
+          "始まっています。公式FAQでは「Hostingerのブラックフライデーセールは2026年10月19日から12月14日まで開催」と案内されており、2026年11月29日時点でもサイバーマンデー専用の別料金表はなく、同じキャンペーンが12月14日まで続きます。",
+          "なお11月29日の確認では、日本サイト（hostinger.com/jp）のトップページにはブラックフライデーの赤いバナーが出ていませんでしたが、ホスティングやVPSの料金ページおよびカートでは割引価格と SONAR20 の20%オフがそのまま適用されました。実際の支払額は下の表のとおりです。"
         ],
         "images": []
       },
@@ -119926,7 +119936,7 @@ const reviewsChunk0: unknown[] = [
           "Hostingerは契約期間の分を一括で請求し、画面には月あたりに割った金額を表示します。契約時に実際に出ていくのは合計で、月額換算はプランを比べるためのものです。"
         ],
         "comparisonTable": {
-          "caption": "Hostingerの英語のグローバルサイト、米ドル、11月中旬時点、48か月プランの料金です。カートで確認したのはCloud Startupで、ほかのプランのSONAR20適用後の合計は、合計に20%を掛けた同じ計算です。",
+          "caption": "Hostinger 日本サイト（hostinger.com/jp/web-hosting）、日本円（税別）、2026年11月29日確認の48か月プラン料金。Premium をカートで実測し、他プランも同じ20%割引で計算しています。",
           "headers": [
             "プラン",
             "SONAR20なしの合計",
@@ -119936,28 +119946,27 @@ const reviewsChunk0: unknown[] = [
           "rows": [
             [
               "[Premium](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)、48か月",
-              "US$95.52",
-              "US$76.42",
-              "US$1.59"
+              "14,352円",
+              "11,482円",
+              "239円"
             ],
             [
               "[Unlimited](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)、48か月",
-              "US$133.92",
-              "US$107.14",
-              "US$2.23"
+              "22,512円",
+              "18,010円",
+              "375円"
             ],
             [
               "[Cloud Startup](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)、48か月",
-              "US$383.52",
-              "US$306.82",
-              "US$6.39"
+              "59,952円",
+              "47,962円",
+              "999円"
             ]
           ]
         },
         "postParagraphs": [
-          "料金は2026年11月16日時点の、英語のグローバルサイトのもので、米ドル建てです。カートでは、請求先住所を入れる前の推定税額が0%と表示されていたため、あとから現地の税が加わる場合があります。他の通貨への換算はあくまで目安です。SONAR20適用後の合計は、期間合計から20%を引いたもので、セント単位で丸めています。月額の丸めた数字から計算すると数セントずれて、請求額と合いません。",
-          "ログインなしでカートを確認しました。48か月のCloud Startupは、合計がUS$383.52からUS$306.82になり、「Coupon savings applied: US$76.70」の行が表示されました。ほかのプランの数字は、ページに表示された合計に同じ20%を掛けた計算です。カートでは支払い前に割引が表示されるので、ご自身のカートで確認してください。",
-          "Singleプラン（1サイト・10 GB）は、一部の地域別ページで販売されていますが、英語のグローバルページには2026年11月16日時点で表示がなかったため、表には載せていません。"
+          "金額は2026年11月29日時点の Hostinger 日本サイト（日本円・請求先入力前の税金表示 0円）のものです。ログインなしでカートに SONAR20 を入力したところ、48か月 Premium プランの合計は14,352円から11,482円（-2,870円、「適用されたクーポン：SONAR20」）になりました（英語のグローバルサイトでは US$95.52 から US$76.42）。",
+          "他のプランもページ表示の期間合計から20%を引いた金額です。Singleプラン（1サイト・10GB）は日本サイトの一覧には表示されていません。お支払い前にご自身のカートで割引額を確認してください。"
         ],
         "links": [
           {
@@ -119973,7 +119982,7 @@ const reviewsChunk0: unknown[] = [
           "VPSで確認したキャンペーンの期間は24か月で、これも一括で請求されます。"
         ],
         "comparisonTable": {
-          "caption": "Hostingerの英語のグローバルサイト、米ドル、11月中旬時点、24か月プランの料金です。どのプランも、SONAR20適用後の合計は、ページの合計に20%を掛けた計算です。",
+          "caption": "Hostinger 日本サイト（hostinger.com/jp/vps-hosting）、日本円（税別）、2026年11月29日確認の24か月プラン料金。",
           "headers": [
             "プラン",
             "SONAR20なしの合計",
@@ -119983,32 +119992,32 @@ const reviewsChunk0: unknown[] = [
           "rows": [
             [
               "[VPS KVM 1](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)、24か月",
-              "US$155.76",
-              "US$124.61",
-              "US$5.19"
+              "24,456円",
+              "19,565円",
+              "815円"
             ],
             [
               "[VPS KVM 2](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)、24か月",
-              "US$210.96",
-              "US$168.77",
-              "US$7.03"
+              "33,096円",
+              "26,477円",
+              "1,103円"
             ],
             [
               "[VPS KVM 4](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)、24か月",
-              "US$311.76",
-              "US$249.41",
-              "US$10.39"
+              "48,936円",
+              "39,149円",
+              "1,631円"
             ],
             [
               "[VPS KVM 8](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)、24か月",
-              "US$623.76",
-              "US$499.01",
-              "US$20.79"
+              "97,656円",
+              "78,125円",
+              "3,255円"
             ]
           ]
         },
         "postParagraphs": [
-          "**短い契約期間。** 期間が短いほど月額が高く、更新も高くなります。月額と更新料金は、下の更新の表で比べてください。12か月、24か月、48か月では20%が適用されます。1か月プランではコードが通るかどうかがプランによって変わるため、支払い前にカートの「Coupon applied」の行を確認してください。"
+          "**短い契約期間と1か月プランの確認。** 12・24・48か月では20%オフが入りますが、1か月契約はプラン次第です（11月29日のグローバルサイト検証では、VPS KVM 2 は24か月で US$210.96→US$168.77、1か月でも US$13.99→US$11.19 と SONAR20 が通った一方、共用ホスティングの下位1か月プランは対象外となる場合があります）。支払い前にカートのクーポン適用行を確認してください。"
         ]
       },
       {
@@ -120017,7 +120026,7 @@ const reviewsChunk0: unknown[] = [
           "更新には、キャンペーンの割引もコードの割引もありません。選ぶ前に2つの列を比べてください。今払う金額と、使い続けるために払う金額の差です。"
         ],
         "comparisonTable": {
-          "caption": "11月中旬にHostingerのグローバルサイトで表示されていた月額です。コードなしのキャンペーン価格と、更新料金です。",
+          "caption": "2026年11月29日に Hostinger 日本サイトで表示されていた月額（クーポンなしのセール月額と更新月額）。",
           "headers": [
             "プラン",
             "コードなしのキャンペーン月額換算",
@@ -120026,49 +120035,49 @@ const reviewsChunk0: unknown[] = [
           "rows": [
             [
               "[Premium](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)、48か月",
-              "US$1.99",
-              "US$10.99"
+              "299円",
+              "1,299円"
             ],
             [
               "[Unlimited](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)、48か月",
-              "US$2.79",
-              "US$16.99"
+              "469円",
+              "1,899円"
             ],
             [
               "[Cloud Startup](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)、48か月",
-              "US$7.99",
-              "US$25.99"
+              "1,249円",
+              "4,069円"
             ],
             [
               "[VPS KVM 1](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)、24か月",
-              "US$6.49",
-              "US$11.99"
+              "1,019円",
+              "1,879円"
             ],
             [
               "[VPS KVM 2](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)、24か月",
-              "US$8.79",
-              "US$14.99"
+              "1,379円",
+              "2,349円"
             ],
             [
               "[VPS KVM 4](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)、24か月",
-              "US$12.99",
-              "US$28.99"
+              "2,039円",
+              "4,539円"
             ],
             [
               "[VPS KVM 8](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)、24か月",
-              "US$25.99",
-              "US$49.99"
+              "4,069円",
+              "7,829円"
             ]
           ]
         },
         "postParagraphs": [
-          "**更新。** SONAR20の20%は対象の新規プランに適用され、すでにお客様である方が新しいプランを契約する場合も対象です。すでにお持ちのプランの更新や、ドメイン単体の登録には使えません。例として、KVM 1の24か月は、同じ期間で月US$11.99で更新されます。ほかのプランの更新期間は確認していません。更新の詳しい計算は[HostingerとSONAR20：更新料金](/ja/reviews/hostinger-renewal-sonar20-ja)にあります。",
-          "コードを貼る場所は、[Hostingerクーポン SONAR20](/ja/reviews/hostinger-referral-code-ja)で手順を説明しています。"
+          "**更新。** SONAR20 の20%割引は新規の対象プランにのみ効き（既存顧客の追加契約も対象）、既存プランの更新やドメイン単体登録には適用されません。11月29日の日本サイトのカートでは、48か月 Premium は「48ヶ月後に、1,299円/月（12ヶ月分）で更新」と表示された一方、48か月 Unlimited は48か月分、24か月 VPS KVM 2 は24か月分での更新でした。詳しくは[HostingerとSONAR20：更新料金](/ja/reviews/hostinger-renewal-sonar20-ja)をご覧ください。",
+          "コードの入力手順は[Hostingerクーポン SONAR20](/ja/reviews/hostinger-referral-code-ja)で解説しています。"
         ],
         "image": {
-          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ja.webp",
-          "alt": "Hostinger のプランの月額を、最初の期間と更新で比べた棒グラフ。ホスティングは Premium、Unlimited、Cloud Startup、VPS は KVM 1、2、4、8で、どのプランも更新のほうが高い",
-          "caption": "各プランを2本の棒で表示：最初の期間と更新の月額。Hostinger のページの料金をもとにした Em Casa com Cecília の図。",
+          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ja-v2.webp",
+          "alt": "Hostinger 日本サイトのプラン月額（円）を初回期間と更新時で比べた棒グラフ（Premium、Unlimited、Cloud Startup、VPS KVM 1〜8）。1回の更新で何か月分請求されるかはカートで確認するよう案内",
+          "caption": "各プランを2本の棒で表示：Hostinger 日本サイト（円・クーポンなし）の初回期間と更新時の月額。Em Casa com Cecília 作成。",
           "objectFit": "contain",
           "aspectRatio": 1
         }
@@ -120127,7 +120136,7 @@ const reviewsChunk0: unknown[] = [
           "待てる場合も、キャンペーンは12月中旬まで続きますが、それまで価格が保証されるわけではありません。SONAR20の20%はキャンペーン価格から引かれるので、キャンペーンが変われば合計も変わります。",
           "すでに利用中の場合は、アカウントのアップグレード特典を確認してください。FAQによると、既存のお客様には別のオファーが出ることがあります。SONAR20は新しいプランにも使えます。"
         ],
-        "emphasis": "表の数字から見ると、48か月使い続ける人に合う選び方は、SONAR20適用後の合計が最も低く、プロジェクトに必要な機能がそろっているプランです。更新料金は月US$10.99からUS$25.99で、割引なしで請求されるからです。"
+        "emphasis": "表の数字から見ると、48か月使い続ける人に合う選び方は、SONAR20適用後の合計が最も低く、プロジェクトに必要な機能がそろっているプランです。更新料金は月1,299円から4,069円（税別）で、割引なしで請求されるからです。"
       },
       {
         "heading": "支払い前の確認方法",
@@ -120237,7 +120246,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Hostinger 黑色星期五：SONAR20 對合格的新方案額外折抵 20%。請比較首期總價與續約價；按月付款時，請確認折扣是否套用。",
     "publishedAt": "2026年10月19日",
     "publishedAtISO": "2026-10-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -120249,14 +120258,14 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "[Hostinger](/zh-hant/coupons/hostinger) 的黑色星期五持續到 2026 年 12 月 14 日。活動價會自動套用，在購物車的優惠碼欄位輸入代碼 **SONAR20**，可對新的合格方案額外折抵 20%。48 個月的 Cloud Startup，總價從 US$ 383.52 降到 US$ 306.82。1 個月方案能否使用代碼取決於具體方案，付款前請先核對購物車裡的「Coupon applied」一行。選擇期間之前，請先比較首期總價與續約價格。"
+          "[Hostinger](/zh-hant/coupons/hostinger) 的黑色星期五持續到 2026 年 12 月 14 日。活動價自動套用，在購物車輸入 **SONAR20** 可對合格新購方案再折 20%：全球站 48 個月 Premium 從 US$ 95.52 降到 US$ 76.42，24 個月 VPS KVM 2 從 US$ 210.96 降到 US$ 168.77。1 個月方案是否適用取決於具體方案，付款前請先核對「Coupon applied」一行。"
         ]
       },
       {
         "heading": "Hostinger 的黑色星期五已經開始了嗎？",
         "paragraphs": [
-          "已經開始。Hostinger 官方 FAQ 寫道：「Hostinger 黑色星期五促銷從 2026 年 10 月 19 日持續到 12 月 14 日。」英文全球頁面給出的日期相同。",
-          "2026 年 11 月 23 日，全球頁面的橫幅顯示網站代管最高 85%、VPS 最高 67% 的折扣。這是橫幅上的數字，依各方案的原價計算，並不是每個方案的折扣；你實際要付多少，請看下方各個表。"
+          "已經開始。Hostinger 官方 FAQ 寫明黑色星期五促銷從 2026 年 10 月 19 日持續到 12 月 14 日；截至 2026 年 11 月 29 日，並沒有獨立的 Cyber Monday 價目表，同一檔活動直接延續到 12 月 14 日。",
+          "11 月 29 日全球頁面顯示網站代管最高 85% 折扣、VPS 最高 67% 折扣，並提供雙倍 Hostinger 點數獎勵。橫幅比例依原價計算，每個方案實際要付多少請看下方各表。"
         ]
       },
       {
@@ -120266,7 +120275,7 @@ const reviewsChunk0: unknown[] = [
           "部分地區頁面有販售 Single 方案（1 個網站、10 GB），但 2026 年 11 月 16 日的全球英文頁面沒有顯示它，所以它不在下面的各個表中。"
         ],
         "comparisonTable": {
-          "caption": "Hostinger 全球英文網站，以美元計價，11 月中旬讀取，48 個月方案。我們在購物車裡核對了 Cloud Startup；其他方案使用 SONAR20 的總價，是對總價做同樣的 20% 計算。",
+          "caption": "Hostinger 全球英文站，以美元計價，2026 年 11 月 29 日核對之 48 個月方案（/tw 與 /cn 未設專屬站；香港站 /hk 以人民幣計價）。我們在購物車實測了 Premium 與 Unlimited。",
           "headers": [
             "方案",
             "未使用 SONAR20 的總價",
@@ -120295,8 +120304,8 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "表中價格取自 2026 年 11 月 16 日的全球英文網站，以美元計價。購物車在填寫帳單地址之前，顯示的預估稅額是 0%，所以之後可能還會加上當地稅費。換算成其他貨幣只是估算。使用 SONAR20 的總價，是期間總價減 20%，四捨五入到分。用四捨五入後的每月價格去算，會差幾分錢，和實際扣款對不上。",
-          "我們在不登入的情況下查看了 48 個月 Cloud Startup 的購物車：總價從 US$ 383.52 降到 US$ 306.82，並出現「Coupon savings applied: US$ 76.70」一行。其他方案的數字，是對頁面顯示的總價做同樣的 20% 計算。付款前購物車就會顯示折扣：請核對你自己的。"
+          "表中價格取自 2026 年 11 月 29 日的全球英文站（美元計價，填寫帳單地址前預估稅額為 US$ 0；若使用 /hk 站，48 個月 Premium 在套用 SONAR20 後從 ¥719.52 降至 ¥575.62）。使用 SONAR20 的總價是期間總價減 20%，四捨五入到分。",
+          "我們在未登入狀態下實測全球站購物車：48 個月 Premium 從 US$ 95.52 降到 US$ 76.42（-US$ 19.10），48 個月 Unlimited 從 US$ 133.92 降到 US$ 107.14（-US$ 26.78），先前實測的 Cloud Startup 從 US$ 383.52 降到 US$ 306.82，皆顯示「Coupon applied: SONAR20」。付款前請核對你自己的購物車。"
         ],
         "links": [
           {
@@ -120312,7 +120321,7 @@ const reviewsChunk0: unknown[] = [
           "VPS 方面，我們讀取的活動期間是 24 個月，同樣一次收取。"
         ],
         "comparisonTable": {
-          "caption": "Hostinger 全球英文網站，以美元計價，11 月中旬讀取，24 個月方案。所有方案使用 SONAR20 的總價，都是對頁面總價做 20% 計算。",
+          "caption": "Hostinger 全球英文站，以美元計價，2026 年 11 月 29 日核對之 24 個月方案。我們在購物車實測了 VPS KVM 2。",
           "headers": [
             "方案",
             "未使用 SONAR20 的總價",
@@ -120347,7 +120356,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "**較短的期間。**期間越短，每月越貴，續約也越貴：每月價格與續約價格請看下方的續約表。12、24、48 個月的期間會享有 20% 折扣；1 個月方案能否使用代碼取決於具體方案，付款前請先核對購物車裡的「Coupon applied」一行。"
+          "**較短期間與 1 個月實測。**12、24、48 個月期間皆享 20% 折扣；1 個月期間則依方案而定：11 月 29 日實測 VPS KVM 2 在 24 個月（US$ 210.96→US$ 168.77）、12 個月（US$ 119.88→US$ 95.90）與 1 個月（US$ 13.99→US$ 11.19）都成功套用 SONAR20，但入門共享主機的 1 個月方案可能會拒絕優惠碼。付款前請先確認「Coupon applied」一行。"
         ]
       },
       {
@@ -120356,7 +120365,7 @@ const reviewsChunk0: unknown[] = [
           "續約不含活動折扣，也不含優惠碼的折扣。選擇之前請比較這兩欄：這是你現在付的，與繼續使用要付的之間的差別。"
         ],
         "comparisonTable": {
-          "caption": "Hostinger 全球網站在 11 月中旬公布的每月價格：活動價（未用優惠碼），以及續約價。",
+          "caption": "2026 年 11 月 29 日 Hostinger 全球站公布的每月價格：未用碼的活動月價與續約月價。",
           "headers": [
             "方案",
             "活動的每月等值價格（未用優惠碼）",
@@ -120401,13 +120410,13 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "**續約。**SONAR20 的 20% 適用於新的合格方案，已經是客戶、購買新方案的人也一樣。已有方案的續約，以及單獨註冊網域，優惠碼都不給折扣。舉例：24 個月的 KVM 1 以相同期間續約，每月 US$ 11.99；其他方案的續約週期，我們沒有讀取。完整的續約計算見 [Hostinger 續約與 SONAR20](/zh-hant/reviews/hostinger-renewal-sonar20-zh-hant)。",
+          "**續約。**SONAR20 的 20% 適用於合格的新購方案（既有客戶加購新方案亦適用），既有方案續約與單獨註冊網域不打折。11 月 29 日購物車實測顯示，48 個月 Premium 到期後以 US$ 10.99/月續約 12 個月，而 48 個月 Unlimited 續約 48 個月、24 個月 VPS KVM 2 續約 24 個月。完整說明見 [Hostinger 續約與 SONAR20](/zh-hant/reviews/hostinger-renewal-sonar20-zh-hant)。",
           "代碼貼在哪裡，一步一步的說明見 [Hostinger 優惠碼 SONAR20](/zh-hant/reviews/hostinger-referral-code-zh-hant)。"
         ],
         "image": {
-          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hant.webp",
-          "alt": "Hostinger 各方案每月價格的長條圖，比較首期與續訂：主機有 Premium、Unlimited、Cloud Startup，VPS 有 KVM 1、2、4、8；每個方案的續訂價都更高",
-          "caption": "每個方案兩根長條：首期與續訂的每月價格。由 Em Casa com Cecília 依 Hostinger 頁面上的價格製作的表格。",
+          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hant-v2.webp",
+          "alt": "Hostinger 全球站各方案首期與續約每月價格（美元）長條圖：包含主機 Premium、Unlimited、Cloud Startup 與 VPS KVM 1 至 8，並提示在購物車確認每次續約收取幾個月費用",
+          "caption": "每個方案兩根長條：Hostinger 全球站（美元，未用優惠碼）首期與續約的每月價格。Em Casa com Cecília 製表。",
           "objectFit": "contain",
           "aspectRatio": 1
         }
@@ -120575,7 +120584,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Hostinger 黑色星期五：SONAR20 对合格的新方案额外减 20%。请比较首期总价与续费价；按月付款时，请确认折扣是否生效。",
     "publishedAt": "2026年10月19日",
     "publishedAtISO": "2026-10-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -120587,14 +120596,14 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "[Hostinger](/zh-hans/coupons/hostinger) 的黑色星期五持续到 2026 年 12 月 14 日。活动价会自动生效，在购物车的优惠码栏输入代码 **SONAR20**，可对新的合格方案额外减 20%。48 个月的 Cloud Startup，总价从 US$ 383.52 降到 US$ 306.82。1 个月方案能否使用代码取决于具体方案，付款前请先核对购物车里的“Coupon applied”一行。选择周期之前，请先比较首期总价与续费价格。"
+          "[Hostinger](/zh-hans/coupons/hostinger) 的黑色星期五持续到 2026 年 12 月 14 日。活动价自动生效，在购物车输入优惠码 **SONAR20** 可对合格新购方案再减 20%（中文站 /hk 的 48 个月 Premium 从 ¥719.52 降至 ¥575.62；全球站从 US$ 95.52 降至 US$ 76.42）。1 个月方案是否可用取决于具体套餐，付款前请核对优惠码生效提示。"
         ]
       },
       {
         "heading": "Hostinger 的黑色星期五已经开始了吗？",
         "paragraphs": [
-          "已经开始。Hostinger 官方 FAQ 写道：“Hostinger 黑色星期五促销从 2026 年 10 月 19 日持续到 12 月 14 日。”英文全球页面给出的日期相同。",
-          "2026 年 11 月 23 日，英文全球页面的横幅显示网站托管最高 85% 折扣，VPS 最高 67% 折扣。这是横幅数字，按各方案的原价计算：每个方案实际要付多少，见下面的各个表。"
+          "已经开始。Hostinger 官方 FAQ 写明黑色星期五促销从 2026 年 10 月 19 日持续到 12 月 14 日；截至 2026 年 11 月 29 日，并没有单独的“网络星期一（Cyber Monday）”价目表，同一活动一直延续到 12 月 14 日。",
+          "11 月 29 日读取时，页面横幅最高 85% 折扣并附赠双倍 Hostinger 积分。横幅比例按原价折算，各套餐实际支付金额见下方表格。"
         ]
       },
       {
@@ -120604,7 +120613,7 @@ const reviewsChunk0: unknown[] = [
           "一些地区页面销售 Single 方案（1 个网站，10 GB），但 2026 年 11 月 16 日的英文全球页面没有显示它，所以它不在下面的各个表中。"
         ],
         "comparisonTable": {
-          "caption": "Hostinger 英文全球站点，以美元计价，11 月中旬读取，48 个月方案。我们在购物车里核对了 Cloud Startup；其他方案使用 SONAR20 的总价，是对总价做同样的 20% 计算。",
+          "caption": "Hostinger 中文站（hostinger.com/hk），人民币（税前），2026 年 11 月 29 日读取的 48 个月套餐价格。我们在购物车实测了 Premium，其余行按同样的 20% 折扣计算。",
           "headers": [
             "方案",
             "未使用 SONAR20 的总价",
@@ -120614,27 +120623,27 @@ const reviewsChunk0: unknown[] = [
           "rows": [
             [
               "[Premium](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)，48 个月",
-              "US$ 95.52",
-              "US$ 76.42",
-              "US$ 1.59"
+              "¥719.52",
+              "¥575.62",
+              "¥11.99"
             ],
             [
               "[Unlimited](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)，48 个月",
-              "US$ 133.92",
-              "US$ 107.14",
-              "US$ 2.23"
+              "¥959.52",
+              "¥767.62",
+              "¥15.99"
             ],
             [
               "[Cloud Startup](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)，48 个月",
-              "US$ 383.52",
-              "US$ 306.82",
-              "US$ 6.39"
+              "¥2,831.52",
+              "¥2,265.22",
+              "¥47.19"
             ]
           ]
         },
         "postParagraphs": [
-          "以上价格取自 2026 年 11 月 16 日的英文全球站点，以美元计价。购物车在填写账单地址之前显示的预估税额为 0%，所以之后可能会加上当地税费。换算成其他货币只是估算。使用 SONAR20 后的总价是周期总价减去 20%，精确到分。用四舍五入后的月价来算，会差出几分钱，与实际扣款对不上。",
-          "我们在不登录的情况下核对了 48 个月 Cloud Startup 的购物车：总价从 US$ 383.52 降到 US$ 306.82，并出现“Coupon savings applied: US$ 76.70”一行。其他方案的数字是同一算法：页面总价减 20%。购物车会在付款前显示折扣：请核对你自己的。"
+          "表中价格取自 2026 年 11 月 29 日 Hostinger 官方中文站（/hk，人民币计价，填地址前税费显示 ¥0）。未登录状态下在购物车输入 SONAR20，48 个月 Premium 总额从 ¥719.52 降到 ¥575.62（立减 ¥143.90，显示“已使用的优惠券：SONAR20”；英文全球站同套餐从 US$ 95.52 降到 US$ 76.42）。",
+          "其他套餐金额同样按页面周期总价减 20% 计算。付款前购物车会列出折扣明细，请以自己的购物车为准。"
         ],
         "links": [
           {
@@ -120650,7 +120659,7 @@ const reviewsChunk0: unknown[] = [
           "VPS 方面，我们读取的活动周期是 24 个月，同样一次性收取。"
         ],
         "comparisonTable": {
-          "caption": "Hostinger 英文全球站点，以美元计价，11 月中旬读取，24 个月方案。所有方案使用 SONAR20 的总价，都是对页面总价做 20% 计算。",
+          "caption": "Hostinger 中文站（hostinger.com/hk/vps-hosting），人民币（税前），2026 年 11 月 29 日读取的 24 个月套餐价格。",
           "headers": [
             "方案",
             "未使用 SONAR20 的总价",
@@ -120660,32 +120669,32 @@ const reviewsChunk0: unknown[] = [
           "rows": [
             [
               "[VPS KVM 1](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)，24 个月",
-              "US$ 155.76",
-              "US$ 124.61",
-              "US$ 5.19"
+              "¥1,151.76",
+              "¥921.41",
+              "¥38.39"
             ],
             [
               "[VPS KVM 2](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)，24 个月",
-              "US$ 210.96",
-              "US$ 168.77",
-              "US$ 7.03"
+              "¥1,559.76",
+              "¥1,247.81",
+              "¥51.99"
             ],
             [
               "[VPS KVM 4](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)，24 个月",
-              "US$ 311.76",
-              "US$ 249.41",
-              "US$ 10.39"
+              "¥2,279.76",
+              "¥1,823.81",
+              "¥75.99"
             ],
             [
               "[VPS KVM 8](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)，24 个月",
-              "US$ 623.76",
-              "US$ 499.01",
-              "US$ 20.79"
+              "¥4,559.76",
+              "¥3,647.81",
+              "¥151.99"
             ]
           ]
         },
         "postParagraphs": [
-          "**更短的周期。** 周期越短，每月越贵，续费价也更高：每月价格和续费价请看下面的续费表。12、24 和 48 个月的周期会享 20% 折扣；1 个月方案能否使用代码取决于具体方案，付款前请先核对购物车里的“Coupon applied”一行。"
+          "**更短周期与 1 个月实测。** 12、24 和 48 个月周期均可享 20% 折扣；1 个月周期取决于具体产品（11 月 29 日在全球站实测中，VPS KVM 2 在 24 个月从 US$ 210.96 降至 US$ 168.77，在 1 个月也从 US$ 13.99 降至 US$ 11.19，而入门共享主机的 1 个月周期可能提示优惠码无效）。付款前请务必确认优惠码已生效。"
         ]
       },
       {
@@ -120694,7 +120703,7 @@ const reviewsChunk0: unknown[] = [
           "续费没有活动折扣，也没有优惠码折扣。选择之前请比较这两列：这是你现在付的，与继续使用要付的之间的差别。"
         ],
         "comparisonTable": {
-          "caption": "Hostinger 全球站点在 11 月中旬公布的每月价格：活动价（未用优惠码），以及续费价。",
+          "caption": "2026 年 11 月 29 日 Hostinger 中文站（人民币）公布的每月价格：未用码的活动月价与续费月价。",
           "headers": [
             "方案",
             "活动的折算月价（未用优惠码）",
@@ -120703,49 +120712,49 @@ const reviewsChunk0: unknown[] = [
           "rows": [
             [
               "[Premium](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)，48 个月",
-              "US$ 1.99",
-              "US$ 10.99"
+              "¥14.99",
+              "¥80.99"
             ],
             [
               "[Unlimited](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)，48 个月",
-              "US$ 2.79",
-              "US$ 16.99"
+              "¥19.99",
+              "¥117.99"
             ],
             [
               "[Cloud Startup](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)，48 个月",
-              "US$ 7.99",
-              "US$ 25.99"
+              "¥58.99",
+              "¥189.99"
             ],
             [
               "[VPS KVM 1](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)，24 个月",
-              "US$ 6.49",
-              "US$ 11.99"
+              "¥47.99",
+              "¥87.99"
             ],
             [
               "[VPS KVM 2](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)，24 个月",
-              "US$ 8.79",
-              "US$ 14.99"
+              "¥64.99",
+              "¥109.99"
             ],
             [
               "[VPS KVM 4](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)，24 个月",
-              "US$ 12.99",
-              "US$ 28.99"
+              "¥94.99",
+              "¥211.99"
             ],
             [
               "[VPS KVM 8](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)，24 个月",
-              "US$ 25.99",
-              "US$ 49.99"
+              "¥189.99",
+              "¥365.99"
             ]
           ]
         },
         "postParagraphs": [
-          "**续费。** SONAR20 的 20% 适用于新的合格方案，已经是客户、购买新方案的人也适用。已有方案的续费和单独注册域名，代码不提供折扣。例如，24 个月的 KVM 1 按同样的周期续费，每月 US$ 11.99；其他方案的续费周期，我们没有读取。完整的续费计算见 [Hostinger 续费与 SONAR20](/zh-hans/reviews/hostinger-renewal-sonar20-zh-hans)。",
+          "**续费。** SONAR20 的 20% 仅适用于合格新购方案（老客户新购套餐同样可用），已有套餐续费和单独注册域名不打折。11 月 29 日中文站购物车显示，48 个月 Premium 到期后按 ¥80.99/月续订 12 个月，而 48 个月 Unlimited 按 48 个月续订、24 个月 VPS KVM 2 按 24 个月续订。完整说明见 [Hostinger 续费与 SONAR20](/zh-hans/reviews/hostinger-renewal-sonar20-zh-hans)。",
           "代码填在哪里，一步一步的说明见 [Hostinger 优惠码 SONAR20](/zh-hans/reviews/hostinger-referral-code-zh-hans)。"
         ],
         "image": {
-          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hans.webp",
-          "alt": "Hostinger 各套餐每月价格的柱状图，比较首期与续费：主机有 Premium、Unlimited、Cloud Startup，VPS 有 KVM 1、2、4、8；每个套餐的续费价都更高",
-          "caption": "每个套餐两根柱子：首期与续费的每月价格。由 Em Casa com Cecília 依据 Hostinger 页面上的价格制作的表格。",
+          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hans-v2.webp",
+          "alt": "Hostinger 中文站各套餐首期与续费每月价格（人民币）柱状图：包含主机 Premium、Unlimited、Cloud Startup 与 VPS KVM 1 至 8，并提示在购物车确认每次续费按几个月扣款",
+          "caption": "每个套餐两根柱子：Hostinger 中文站（人民币，未用优惠码）首期与续费的每月价格。Em Casa com Cecília 制表。",
           "objectFit": "contain",
           "aspectRatio": 1
         }
@@ -120803,7 +120812,7 @@ const reviewsChunk0: unknown[] = [
           "如果可以等，要知道活动持续到 12 月中旬，但在那之前没有任何价格有保证。SONAR20 的 20% 是从活动价里减的：活动一变，总价也会跟着变。",
           "如果你已经是客户，请查看账户里的升级优惠：FAQ 说现有客户可能会收到单独的优惠。SONAR20 也适用于新方案。"
         ],
-        "emphasis": "从表中数字看，打算把网站用满 48 个月的人，应选使用 SONAR20 后总价最低、又已具备项目所需功能的方案，因为续费每月 US$ 10.99 到 US$ 25.99，且不打折。"
+        "emphasis": "从表中数字看，打算把网站用满 48 个月的人，应选使用 SONAR20 后总价最低、又已具备项目所需功能的方案，因为续费每月 ¥80.99 到 ¥189.99，且不打折。"
       },
       {
         "heading": "付款前如何核对",
@@ -210491,7 +210500,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "O cupom SONAR20 dá 20% OFF num plano novo da Hostinger; a renovação sai pelo preço da tabela. Veja quanto custa renovar cada plano e o reembolso.",
     "publishedAt": "5 de novembro de 2026",
     "publishedAtISO": "2026-11-05",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-capa-v2.webp",
@@ -210540,10 +210549,10 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Quanto custa renovar cada plano",
         "paragraphs": [
-          "O preço de entrada vale só no primeiro período; depois, a conta que fica é a da renovação. O valor baixo da vitrine cobre o prazo contratado, 48 meses na hospedagem e 24 no VPS. No fim dele, a Hostinger renova pelo mesmo prazo, pelo preço da última coluna."
+          "O preço de entrada vale só no primeiro período; depois, a conta que fica é a da renovação. O valor baixo da vitrine cobre o prazo contratado, 48 meses na hospedagem e 24 no VPS. O card da página de planos fala em renovação \"pelo mesmo período\", mas o carrinho mostra quantos meses serão cobrados de fato em cada plano — e, quando os dois divergem, vale o que o carrinho mostra."
         ],
         "comparisonTable": {
-          "caption": "Preços da Hostinger em 04/11, em reais, sem cupom.",
+          "caption": "Preços da Hostinger Brasil em 29/11/2026, em reais, sem cupom.",
           "headers": [
             "Plano",
             "Primeiro período (por mês)",
@@ -210611,13 +210620,13 @@ const reviewsChunk1: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Conta nossa, pelos preços da tabela: renovar o Premium por mais 48 meses custa R$ 1.871,52, quase quatro vezes o que se pagou no primeiro período.",
-          "Compare o custo total do primeiro período com o da renovação para o prazo que pretende manter, além dos recursos de que precisa. No exemplo da tabela, a renovação muda bastante o orçamento. A página oferece o total em até 12 parcelas na compra; na renovação, confira as formas de pagamento no resumo antes de contar com parcelamento."
+          "No carrinho conferido no fim de novembro, o Single de 48 meses trouxe a linha \"Renova após 48 meses por R$ 23,99/mês a cada 12 meses. Cancele quando quiser.\", e o Premium de 48 meses mostrou \"Renova após 48 meses por R$ 38,99/mês a cada 12 meses. Cancele quando quiser.\". Já o VPS KVM 2 de 24 meses exibiu renovação a cada 24 meses (por R$ 77,99/mês), e no site global o Unlimited de 48 meses renovou por 48 meses. Como o anual da Hostinger não é uma multiplicação fixa da mensalidade de outro prazo, confira sempre o ciclo e o valor que o seu carrinho mostra.",
+          "Compare o total do primeiro período com a mensalidade e o ciclo da renovação para o tempo que pretende manter o projeto, além dos recursos de que precisa. A página brasileira oferece o total em até 12 parcelas na compra; na renovação, confira as formas de pagamento no resumo antes de contar com parcelamento."
         ],
         "image": {
-          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-pt.webp",
-          "alt": "Gráfico de barras com o preço por mês dos planos da Hostinger no primeiro período e na renovação: Single, Premium, Unlimited e Cloud Startup na hospedagem, e KVM 1, 2, 4 e 8 no VPS; em todos, a renovação é mais cara",
-          "caption": "Cada plano em duas barras: o preço por mês no primeiro período e na renovação. Quadro do Em Casa com Cecília, pelos preços da página da Hostinger.",
+          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-pt-v2.webp",
+          "alt": "Gráfico de barras com o preço por mês dos planos da Hostinger Brasil no primeiro período e na renovação: Single, Premium, Unlimited e Cloud Startup na hospedagem, e KVM 1, 2, 4 e 8 no VPS; aviso na base manda conferir no carrinho quantos meses serão cobrados por ciclo",
+          "caption": "Cada plano em duas barras: o preço mensal no primeiro período e na renovação, sem cupom, na página brasileira da Hostinger. Quadro do Em Casa com Cecília.",
           "objectFit": "contain",
           "aspectRatio": 1
         }
@@ -210654,16 +210663,16 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Como desligar a renovação automática",
         "paragraphs": [
-          "A renovação automática se desliga serviço por serviço, e o plano segue no ar até o vencimento. O caminho:"
+          "A renovação automática se desliga serviço por serviço, e o plano segue no ar até o vencimento. A ajuda da Hostinger, em inglês, descreve este caminho:"
         ],
         "bullets": [
-          "No painel da Hostinger, abra o perfil e entre em Faturamento.",
-          "Abra Assinaturas.",
-          "Ache o serviço e desligue a chave ao lado dele.",
-          "Leia a página de avisos que a Hostinger abre para aquele produto e confirme. Para religar, é só clicar de novo na chave."
+          "No painel da Hostinger, abra o perfil e entre em Faturamento (Billing).",
+          "Abra Assinaturas (Subscriptions).",
+          "Localize o serviço e clique em Gerenciar (Manage).",
+          "No fim dos detalhes da assinatura, clique em Cancelar assinatura (Cancel subscription), leia os avisos e confirme."
         ],
         "postParagraphs": [
-          "Desligar não muda o estado do serviço: ele fica ativo até o vencimento e não é cobrado de novo. O que já foi cobrado não volta por esse caminho; o reembolso tem regra própria, no capítulo seguinte. No plano mensal com fatura pendente, a fatura é cancelada e a assinatura vence no fim do ciclo. Com fatura paga em parte, com créditos aplicados ou com ciclo de um ano ou mais, pode ser preciso falar com o suporte, pelo assistente de IA da Hostinger.",
+          "Desligar não muda o estado do serviço: ele fica ativo até o vencimento e não é cobrado de novo. O que já foi cobrado não volta por esse caminho; o reembolso tem regra própria, no capítulo seguinte. No plano mensal com fatura pendente, a fatura é cancelada e a assinatura vence no fim do ciclo. Com fatura paga em parte, com créditos aplicados ou com ciclo de um ano ou mais, pode ser preciso falar com o suporte, pelo assistente de IA da Hostinger. Atenção ao idioma do tutorial oficial: na nossa conferência de 29/11/2026, a página de ajuda em português da Hostinger seguia sem atualização havia sete meses e ainda mostrava o caminho antigo (Faturas → Serviços → botão de três pontinhos → Configurações de Renovação).",
           "Para trocar o prazo do plano na renovação, a renovação automática precisa estar ligada. Se o plano vencer, os sites podem sair do ar, como avisa o cartão do serviço. Escolha entre manter a cobrança automática ou renovar manualmente, considerando o preço e a data; se desligar a chave e quiser continuar, programe a renovação antes do vencimento."
         ]
       },
@@ -210717,7 +210726,7 @@ const reviewsChunk1: unknown[] = [
         "bullets": [
           "Qual é o cupom da Hostinger? O cupom da Hostinger é o SONAR20, com 20% OFF no primeiro período de uma compra nova elegível: digite o código no campo \"Tem um cupom de desconto?\" do carrinho e confira a linha \"Cupom aplicado\" antes de pagar. A renovação sai pelo preço de tabela, sem desconto.",
           "O cupom da Hostinger vale na renovação? Não: o SONAR20 dá 20% numa compra nova, e a renovação sai pelo preço da tabela. O capítulo do SONAR20 explica onde o código entra.",
-          "Como cancelar a renovação automática da Hostinger? Em Faturamento, Assinaturas, desligue a chave do serviço; ele segue ativo até o vencimento. O passo a passo está no capítulo de como desligar.",
+          "Como cancelar a renovação automática da Hostinger? Pela central de ajuda em inglês da Hostinger, abra Faturamento, depois Assinaturas, entre em Gerenciar no serviço e clique em Cancelar assinatura; o plano segue ativo até o vencimento. O passo a passo está no capítulo de como desligar.",
           "A Hostinger reembolsa a renovação? Sim, em até 30 dias da cobrança, na hospedagem e no VPS KVM elegíveis; a renovação de domínio não tem reembolso. As exceções estão no capítulo do reembolso.",
           "Quando a Hostinger cobra a renovação automática? No plano anual, 14 dias antes do vencimento; no mensal, no dia do vencimento. O domínio tem prazo próprio, no capítulo de quando a Hostinger cobra.",
           "O que acontece se o plano da Hostinger vencer? Os sites saem do ar, como avisa o cartão do plano. Para não chegar a isso, renove antes do vencimento ou deixe a renovação automática ligada."
@@ -210761,7 +210770,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "The SONAR20 code gives 20% off a new Hostinger plan; renewal is charged at the list price. See what each plan costs to renew, plus the refund rules.",
     "publishedAt": "November 5, 2026",
     "publishedAtISO": "2026-11-05",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -210811,10 +210820,10 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "What each plan costs to renew",
         "paragraphs": [
-          "The entry price holds only for the first period; after that, the renewal price is the bill that stays. The low sticker price covers the term you buy, 48 months on hosting and 24 on VPS. When it ends, Hostinger renews for the same term at the price in the last column."
+          "The entry price holds only for the first period; after that, the renewal rate is the bill that stays. The low sticker price covers the term you buy, 48 months on hosting and 24 on VPS. While the plan card on the landing page speaks of renewing \"for the same term\", the cart displays the actual billing cycle for each plan — and when the two diverge, what the cart shows governs."
         ],
         "comparisonTable": {
-          "caption": "Hostinger prices on November 4, in US dollars, without a coupon.",
+          "caption": "Hostinger global prices on November 29, 2026, in US dollars, without a coupon.",
           "headers": [
             "Plan",
             "First period (per month)",
@@ -210875,13 +210884,13 @@ const reviewsChunk1: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Our math: from the table prices, renewing Premium for another 48 months costs US$ 527.52 (48 × 10.99), more than five times the US$ 95.52 of the first period.",
-          "Compare the total cost of the first term with renewal for the term you expect to keep, alongside the features you need. The table shows how much the ongoing budget can change; check the renewal amount and payment options in your account before deciding."
+          "In our November 29, 2026 cart check, the 48-month Premium plan showed the line \"Renews after 48 months at $10.99/mo for 12 months. Cancel anytime.\", whereas 48-month Unlimited showed \"Renews after 48 months at $16.99/mo for 48 months. Cancel anytime.\" and 24-month VPS KVM 2 showed \"Renews after 24 months at $14.99/mo for 24 months. Cancel anytime.\". Because Hostinger's annual billing is not a fixed multiple of another term's monthly rate, always read the exact cycle and rate shown in your cart.",
+          "Compare the first-period total with the renewal monthly rate and billing cycle for the time you expect to keep the project, alongside the features you need. Check the renewal amount and payment options under Subscriptions in your account before the charge date."
         ],
         "image": {
-          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en.webp",
-          "alt": "Bar chart with the monthly price of Hostinger plans in the first period and on renewal: Premium, Unlimited and Cloud Startup on hosting, and KVM 1, 2, 4 and 8 on VPS; on every one, renewal costs more",
-          "caption": "Each plan in two bars: the monthly price in the first period and on renewal. Chart by Em Casa com Cecília, from the prices on Hostinger's page.",
+          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+          "alt": "Bar chart comparing the monthly price of Hostinger global plans in the first period and at renewal (Premium, Unlimited, Cloud Startup, and VPS KVM 1 to 8), noting to check in the cart how many months each cycle bills",
+          "caption": "Each plan in two bars: the monthly price in the first period and at renewal on Hostinger's global site, without a coupon. Chart by Em Casa com Cecília.",
           "objectFit": "contain",
           "aspectRatio": 1
         }
@@ -210918,13 +210927,13 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "How to turn off auto-renewal",
         "paragraphs": [
-          "Auto-renewal is switched off service by service, and the plan stays up until the due date. The path:"
+          "Auto-renewal is turned off service by service, and the plan stays active until the due date. Hostinger's help center, in English, describes this path:"
         ],
         "bullets": [
           "In the Hostinger panel, open your profile and go to Billing.",
           "Open Subscriptions.",
-          "Find the service and switch off the toggle next to it.",
-          "Read the notice page Hostinger opens for that product and confirm. To turn it back on, just click the toggle again."
+          "Find the service and click Manage.",
+          "At the bottom of the subscription details, click Cancel subscription, read the notice for that product and confirm."
         ],
         "postParagraphs": [
           "Switching it off does not change the service's state: it stays active until the due date and is not charged again. What has already been charged does not come back this way; refunds have their own rule, in the next section. On a monthly plan with an unpaid invoice, the invoice is cancelled and the subscription ends at the close of the cycle. With a partly paid invoice, applied credits or a cycle of a year or more, you may need to talk to support, through Hostinger's AI assistant.",
@@ -210981,7 +210990,7 @@ const reviewsChunk1: unknown[] = [
         "bullets": [
           "What is the Hostinger coupon code? The Hostinger coupon code is SONAR20, with 20% off the first period of an eligible new purchase: enter the code in the “Have a coupon code?” field in the cart and check the “Coupon applied” line before paying. Renewal is charged at the list price, with no discount.",
           "Does the Hostinger coupon work on renewal? No: SONAR20 gives 20% off a new purchase, and renewal is charged at the list price. The SONAR20 section explains where the code comes in.",
-          "How do I cancel Hostinger auto-renewal? Under Billing, then Subscriptions, switch off the service's toggle; it stays active until the due date. The steps are in the section on how to turn it off.",
+          "How do I cancel Hostinger auto-renewal? As Hostinger's English help center describes, open Billing, then Subscriptions, click Manage on the service and choose Cancel subscription; it stays active until the due date. The steps are in the section on how to turn it off.",
           "Does Hostinger refund a renewal? Yes, within 30 days of the charge, on eligible hosting and VPS KVM; domain renewal has no refund. The exceptions are in the refund section.",
           "When does Hostinger charge the automatic renewal? On an annual plan, 14 days before the due date; on a monthly one, on the due date. The domain has its own deadline, in the section on when Hostinger charges.",
           "What happens if my Hostinger plan expires? The sites go offline, as the plan's card warns. To avoid that, renew before the due date or leave auto-renewal on."
@@ -211025,7 +211034,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "El cupón SONAR20 da 20% en un plan nuevo de Hostinger; la renovación sale al precio de lista. Mira cuánto cuesta renovar cada plan y el reembolso.",
     "publishedAt": "5 de noviembre de 2026",
     "publishedAtISO": "2026-11-05",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -211075,10 +211084,10 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Cuánto cuesta renovar cada plan",
         "paragraphs": [
-          "El precio de entrada vale solo para el primer período; después, la cuenta que queda es la de la renovación. El precio bajo del escaparate cubre el plazo contratado: 48 meses en hosting y 24 en VPS. Al terminar, Hostinger renueva por el mismo plazo, al precio de la última columna."
+          "El precio de entrada vale solo para el primer período; después, la cuenta que queda es la de la renovación. El precio bajo del escaparate cubre el plazo contratado: 48 meses en hosting y 24 en VPS. Aunque la tarjeta de la página de planes habla de renovar «por el mismo plazo», el carrito muestra cuántos meses se cobran realmente en cada ciclo; cuando los dos difieren, vale lo que muestra el carrito."
         ],
         "comparisonTable": {
-          "caption": "Precios de Hostinger al 4 de noviembre, en dólares, sin cupón.",
+          "caption": "Precios de Hostinger España (hostinger.com/es) el 29 de noviembre de 2026, en euros y antes de impuestos, sin cupón.",
           "headers": [
             "Plan",
             "Primer período (por mes)",
@@ -211088,64 +211097,71 @@ const reviewsChunk1: unknown[] = [
           ],
           "rows": [
             [
-              "[Premium](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)",
-              "1,99 US$",
+              "[Single](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)",
+              "1,49 €",
               "48 meses",
-              "95,52 US$",
-              "10,99 US$"
+              "71,52 €",
+              "6,99 €"
+            ],
+            [
+              "[Premium](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)",
+              "1,79 €",
+              "48 meses",
+              "85,92 €",
+              "9,99 €"
             ],
             [
               "[Unlimited](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)",
-              "2,79 US$",
+              "2,49 €",
               "48 meses",
-              "133,92 US$",
-              "16,99 US$"
+              "119,52 €",
+              "16,99 €"
             ],
             [
               "[Cloud Startup](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)",
-              "7,99 US$",
+              "7,99 €",
               "48 meses",
-              "383,52 US$",
-              "25,99 US$"
+              "383,52 €",
+              "23,99 €"
             ],
             [
               "[VPS KVM 1](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-              "6,49 US$",
+              "5,49 €",
               "24 meses",
-              "155,76 US$",
-              "11,99 US$"
+              "131,76 €",
+              "11,99 €"
             ],
             [
               "[VPS KVM 2](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-              "8,79 US$",
+              "7,79 €",
               "24 meses",
-              "210,96 US$",
-              "14,99 US$"
+              "186,96 €",
+              "14,99 €"
             ],
             [
               "[VPS KVM 4](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-              "12,99 US$",
+              "10,99 €",
               "24 meses",
-              "311,76 US$",
-              "28,99 US$"
+              "263,76 €",
+              "27,99 €"
             ],
             [
               "[VPS KVM 8](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-              "25,99 US$",
+              "21,99 €",
               "24 meses",
-              "623,76 US$",
-              "49,99 US$"
+              "527,76 €",
+              "49,99 €"
             ]
           ]
         },
         "postParagraphs": [
-          "Cuenta nuestra: con los precios de la tabla, renovar el Premium por otros 48 meses cuesta 527,52 US$ (48 × 10,99), más de cinco veces los 95,52 US$ del primer período.",
-          "Compara el coste total del primer período con el de la renovación para el plazo que quieras mantener, además de las funciones que necesitas. La tabla muestra cuánto puede cambiar el presupuesto; comprueba el importe y los medios de pago de la renovación en tu cuenta antes de decidir."
+          "En las pruebas de carrito del 29 de noviembre de 2026, el plan Premium de 48 meses mostró renovación cada 12 meses, no cada 48: en México (hostinger.com/mx, donde Premium cuesta MXN 32.99/mes en el primer período, MXN 1,583.52 en total) apareció «Se renueva automáticamente después de 48 meses a MXN 149.99/ mes por 12 meses. Cancela cuando quieras.», y en el sitio global en dólares (Premium a US$ 1,99/mes, US$ 95,52 en total) apareció «Renews after 48 months at $10.99/mo for 12 months». En cambio, Unlimited de 48 meses mostró renovación por 48 meses y el VPS KVM 2 de 24 meses, por 24 meses. Como las tarifas y monedas cambian según el país, revisa siempre el ciclo exacto que muestra tu carrito.",
+          "Compara el desembolso del primer período con la cuota mensual y el ciclo de renovación para el tiempo que planeas mantener el sitio, además de las funciones que necesitas. Revisa el importe y los medios de pago de la renovación en tu cuenta antes del vencimiento."
         ],
         "image": {
-          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-es.webp",
-          "alt": "Gráfico de barras con el precio por mes de los planes de Hostinger en el primer período y en la renovación: Premium, Unlimited y Cloud Startup en hosting, y KVM 1, 2, 4 y 8 en VPS; en todos, la renovación es más cara",
-          "caption": "Cada plan en dos barras: el precio por mes en el primer período y en la renovación. Cuadro de Em Casa com Cecília, con los precios de la página de Hostinger.",
+          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-es-v2.webp",
+          "alt": "Gráfico de barras con el precio mensual de los planes de Hostinger España en euros en el primer período y en la renovación (Single, Premium, Unlimited, Cloud Startup y VPS KVM 1 a 8), indicando revisar en el carrito cuántos meses se cobran por ciclo",
+          "caption": "Cada plan en dos barras: el precio mensual en el primer período y en la renovación en Hostinger España (EUR), sin cupón. Cuadro de Em Casa com Cecília.",
           "objectFit": "contain",
           "aspectRatio": 1
         }
@@ -211182,13 +211198,13 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Cómo desactivar la renovación automática",
         "paragraphs": [
-          "La renovación automática se desactiva servicio por servicio, y el plan sigue activo hasta el vencimiento. El camino:"
+          "La renovación automática se desactiva servicio por servicio, y el plan sigue activo hasta el vencimiento. El centro de ayuda de Hostinger, en inglés, describe este camino:"
         ],
         "bullets": [
-          "En el panel de Hostinger, abre el perfil y entra en Facturación.",
-          "Abre Suscripciones.",
-          "Busca el servicio y desactiva el interruptor que tiene al lado.",
-          "Lee la página de avisos que Hostinger abre para ese producto y confirma. Para reactivarla, basta con volver a hacer clic en el interruptor."
+          "En el panel de Hostinger, abre tu perfil y entra en Facturación (Billing).",
+          "Abre Suscripciones (Subscriptions).",
+          "Busca el servicio y haz clic en Administrar (Manage).",
+          "Al final de los detalles de la suscripción, haz clic en Cancelar suscripción (Cancel subscription), lee los avisos y confirma."
         ],
         "postParagraphs": [
           "Desactivarla no cambia el estado del servicio: sigue activo hasta el vencimiento y no se vuelve a cobrar. Lo que ya se cobró no vuelve por este camino; el reembolso tiene su propia regla, en el apartado siguiente. En el plan mensual con una factura pendiente, la factura se cancela y la suscripción vence al final del ciclo. Con una factura pagada en parte, con créditos aplicados o con un ciclo de un año o más, puede hacer falta hablar con el soporte, a través del asistente de IA de Hostinger.",
@@ -211245,7 +211261,7 @@ const reviewsChunk1: unknown[] = [
         "bullets": [
           "¿Cuál es el cupón de Hostinger? El cupón de Hostinger es SONAR20, con un 20 % de descuento en el primer período de una compra nueva elegible: escribe el código en el campo «Have a coupon code?» del carrito y comprueba la línea «Coupon applied» antes de pagar. La renovación sale al precio de lista, sin descuento.",
           "¿El cupón de Hostinger vale en la renovación? No: el SONAR20 da 20% en una compra nueva, y la renovación sale al precio de lista. El apartado del SONAR20 explica dónde entra el código.",
-          "¿Cómo cancelar la renovación automática de Hostinger? En Facturación, Suscripciones, desactiva el interruptor del servicio; sigue activo hasta el vencimiento. El paso a paso está en el apartado de cómo desactivarla.",
+          "¿Cómo cancelar la renovación automática de Hostinger? Según describe la ayuda de Hostinger en inglés, entra en Facturación, luego en Suscripciones, abre Administrar en el servicio y elige Cancelar suscripción; el plan sigue activo hasta el vencimiento. El paso a paso está en el apartado de cómo desactivarla.",
           "¿Hostinger reembolsa la renovación? Sí, dentro de los 30 días del cobro, en hosting y en VPS KVM elegibles; la renovación de dominio no tiene reembolso. Las excepciones están en el apartado del reembolso.",
           "¿Cuándo cobra Hostinger la renovación automática? En el plan anual, 14 días antes del vencimiento; en el mensual, el día del vencimiento. El dominio tiene su propio plazo, en el apartado de cuándo cobra Hostinger.",
           "¿Qué pasa si vence mi plan de Hostinger? Los sitios se caen, como avisa la tarjeta del plan. Para no llegar a eso, renueva antes del vencimiento o deja la renovación automática activada."
@@ -211289,7 +211305,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "Le code SONAR20 donne 20 % sur un nouveau forfait Hostinger ; le renouvellement est au prix catalogue. Voyez le coût de chaque forfait et le remboursement.",
     "publishedAt": "5 novembre 2026",
     "publishedAtISO": "2026-11-05",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -211339,10 +211355,10 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Ce que coûte le renouvellement de chaque forfait",
         "paragraphs": [
-          "Le prix d'appel ne vaut que pour la première période ; ensuite, c'est le prix de renouvellement qui compte. Le prix bas affiché couvre la durée souscrite, 48 mois en hébergement et 24 en VPS. À son terme, Hostinger renouvelle pour la même durée, au prix de la dernière colonne."
+          "Le prix d'appel ne vaut que pour la première période ; ensuite, c'est le tarif de renouvellement qui compte. Le prix bas affiché couvre la durée souscrite, 48 mois en hébergement et 24 en VPS. Même si la carte de l'offre mentionne un renouvellement « pour la même durée », le panier indique le nombre réel de mois facturés à chaque cycle — et lorsqu'ils divergent, c'est l'indication du panier qui prévaut."
         ],
         "comparisonTable": {
-          "caption": "Prix de Hostinger au 4 novembre, en dollars américains, sans code.",
+          "caption": "Tarifs de Hostinger France (hostinger.com/fr) au 29 novembre 2026, en euros hors taxes, sans code promo.",
           "headers": [
             "Forfait",
             "Première période (par mois)",
@@ -211353,63 +211369,63 @@ const reviewsChunk1: unknown[] = [
           "rows": [
             [
               "[Premium](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)",
-              "1,99 US$",
+              "1,99 €",
               "48 mois",
-              "95,52 US$",
-              "10,99 US$"
+              "95,52 €",
+              "9,99 €"
             ],
             [
               "[Unlimited](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)",
-              "2,79 US$",
+              "2,99 €",
               "48 mois",
-              "133,92 US$",
-              "16,99 US$"
+              "143,52 €",
+              "16,99 €"
             ],
             [
               "[Cloud Startup](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)",
-              "7,99 US$",
+              "7,99 €",
               "48 mois",
-              "383,52 US$",
-              "25,99 US$"
+              "383,52 €",
+              "23,99 €"
             ],
             [
               "[VPS KVM 1](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-              "6,49 US$",
+              "5,49 €",
               "24 mois",
-              "155,76 US$",
-              "11,99 US$"
+              "131,76 €",
+              "11,99 €"
             ],
             [
               "[VPS KVM 2](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-              "8,79 US$",
+              "7,79 €",
               "24 mois",
-              "210,96 US$",
-              "14,99 US$"
+              "186,96 €",
+              "14,99 €"
             ],
             [
               "[VPS KVM 4](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-              "12,99 US$",
+              "10,99 €",
               "24 mois",
-              "311,76 US$",
-              "28,99 US$"
+              "263,76 €",
+              "27,99 €"
             ],
             [
               "[VPS KVM 8](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-              "25,99 US$",
+              "21,99 €",
               "24 mois",
-              "623,76 US$",
-              "49,99 US$"
+              "527,76 €",
+              "49,99 €"
             ]
           ]
         },
         "postParagraphs": [
-          "Notre calcul : d'après les prix du tableau, renouveler Premium pour 48 mois de plus coûte 527,52 US$ (48 × 10,99), soit plus de cinq fois les 95,52 US$ de la première période.",
-          "Comparez le coût total de la première période et celui du renouvellement pour la durée souhaitée, ainsi que les fonctions nécessaires. Le tableau montre l'écart possible dans le budget ; vérifiez le montant et les moyens de paiement du renouvellement dans votre compte avant de choisir."
+          "Dans le panier vérifié le 29 novembre 2026 sur le site français, le Pack Premium de 48 mois affichait la mention « Renouvellement après 48 mois à 9,99 €/mois pour 12 mois. Annulation possible à tout moment. » (et sur le site international en dollars, « Renews after 48 months at $10.99/mo for 12 months »). À l'inverse, l'offre Unlimited de 48 mois affichait un renouvellement pour 48 mois et le VPS KVM 2 de 24 mois, pour 24 mois. Comme le tarif annuel n'est pas une simple multiplication d'un autre cycle, vérifiez toujours la durée et le montant affichés dans votre panier.",
+          "Comparez le total de la première période avec la mensualité et le cycle de renouvellement pour la durée souhaitée, ainsi que les fonctions nécessaires. Vérifiez le montant et les moyens de paiement du renouvellement dans votre compte avant l'échéance."
         ],
         "image": {
-          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-fr.webp",
-          "alt": "Graphique en barres du prix par mois des forfaits Hostinger sur la première période et au renouvellement : Premium, Unlimited et Cloud Startup en hébergement, et KVM 1, 2, 4 et 8 en VPS ; pour tous, le renouvellement coûte plus cher",
-          "caption": "Chaque forfait en deux barres : le prix par mois sur la première période et au renouvellement. Tableau d'Em Casa com Cecília, d'après les prix de la page de Hostinger.",
+          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-fr-v2.webp",
+          "alt": "Graphique en barres du prix mensuel des offres Hostinger France en euros sur la première période et au renouvellement (Premium, Unlimited, Cloud Startup et VPS KVM 1 à 8), invitant à vérifier dans le panier le nombre de mois facturés par cycle",
+          "caption": "Chaque offre en deux barres : le prix mensuel sur la première période et au renouvellement sur Hostinger France (EUR), sans code promo. Tableau d'Em Casa com Cecília.",
           "objectFit": "contain",
           "aspectRatio": 1
         }
@@ -211446,13 +211462,13 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Comment désactiver le renouvellement automatique",
         "paragraphs": [
-          "Le renouvellement automatique se désactive service par service, et le forfait reste actif jusqu'à l'échéance. Le chemin :"
+          "Le renouvellement automatique se désactive service par service, et l'offre reste en ligne jusqu'à l'échéance. L'aide de Hostinger, en anglais, décrit ce parcours :"
         ],
         "bullets": [
-          "Dans le panneau Hostinger, ouvrez le profil et allez dans Facturation.",
-          "Ouvrez Abonnements.",
-          "Trouvez le service et désactivez l'interrupteur à côté.",
-          "Lisez la page d'avertissement que Hostinger ouvre pour ce produit et confirmez. Pour le réactiver, il suffit de recliquer sur l'interrupteur."
+          "Dans le panneau Hostinger, ouvrez votre profil et allez dans Facturation (Billing).",
+          "Ouvrez Abonnements (Subscriptions).",
+          "Repérez le service et cliquez sur Gérer (Manage).",
+          "En bas des détails de l'abonnement, cliquez sur Annuler l'abonnement (Cancel subscription), lisez les avertissements et confirmez."
         ],
         "postParagraphs": [
           "Le désactiver ne change pas l'état du service : il reste actif jusqu'à l'échéance et n'est plus débité. Ce qui a déjà été prélevé ne revient pas par ce chemin ; le remboursement a sa propre règle, dans la section suivante. Sur un forfait mensuel avec une facture en attente, la facture est annulée et l'abonnement prend fin à la fin du cycle. Avec une facture partiellement payée, des crédits appliqués ou un cycle d'un an ou plus, il peut falloir contacter le support, via l'assistant IA de Hostinger.",
@@ -211509,7 +211525,7 @@ const reviewsChunk1: unknown[] = [
         "bullets": [
           "Quel est le code promo Hostinger ? Le code promo Hostinger est SONAR20, avec 20 % de réduction sur la première période d’un nouvel achat éligible : saisissez le code dans le champ « Have a coupon code? » du panier et vérifiez la ligne « Coupon applied » avant de payer. Le renouvellement est facturé au prix catalogue, sans réduction.",
           "Le code Hostinger vaut-il au renouvellement ? Non : le SONAR20 donne 20 % sur un nouvel achat, et le renouvellement est facturé au prix catalogue. La section du SONAR20 explique où le code intervient.",
-          "Comment annuler le renouvellement automatique de Hostinger ? Dans Facturation, Abonnements, désactivez l'interrupteur du service ; il reste actif jusqu'à l'échéance. Le pas-à-pas est dans la section sur la désactivation.",
+          "Comment annuler le renouvellement automatique de Hostinger ? Comme le décrit l'aide en anglais de Hostinger, ouvrez Facturation, puis Abonnements, cliquez sur Gérer à côté du service et choisissez Annuler l'abonnement ; le service reste actif jusqu'à l'échéance. Le pas-à-pas figure dans la section dédiée.",
           "Hostinger rembourse-t-il le renouvellement ? Oui, dans les 30 jours suivant le prélèvement, pour l'hébergement et le VPS KVM éligibles ; le renouvellement de domaine n'est pas remboursable. Les exceptions sont dans la section du remboursement.",
           "Quand Hostinger prélève-t-il le renouvellement automatique ? Sur le forfait annuel, 14 jours avant l'échéance ; sur le mensuel, le jour de l'échéance. Le domaine a son propre délai, dans la section sur le moment du prélèvement.",
           "Que se passe-t-il si mon forfait Hostinger arrive à échéance ? Les sites sont mis hors ligne, comme l'indique la carte du forfait. Pour éviter cela, renouvelez avant l'échéance ou laissez le renouvellement automatique activé."
@@ -211553,7 +211569,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "Der Code SONAR20 gibt 20 % Rabatt auf einen neuen Hostinger-Tarif; die Verlängerung läuft zum Tabellenpreis. Preise je Tarif und Erstattung im Überblick.",
     "publishedAt": "5. November 2026",
     "publishedAtISO": "2026-11-05",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -211603,21 +211619,21 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Was die Verlängerung jedes Tarifs kostet",
         "paragraphs": [
-          "Der Einstiegspreis gilt nur für den ersten Zeitraum; danach zählt die Rechnung der Verlängerung. Der niedrige Preis im Schaufenster deckt die gebuchte Laufzeit ab, 48 Monate beim Hosting und 24 beim VPS. Danach verlängert Hostinger um dieselbe Laufzeit zu dem Preis aus der letzten Spalte."
+          "Der Einstiegspreis gilt nur für den ersten Zeitraum; danach zählt der Tarif der Verlängerung. Der niedrige Schaufensterpreis deckt die gebuchte Laufzeit ab, 48 Monate beim Hosting und 24 beim VPS. Auf der Tarifkarte steht zwar eine Verlängerung „für denselben Zeitraum“, doch der Warenkorb zeigt, wie viele Monate pro Zyklus tatsächlich abgerechnet werden — und wenn beides voneinander abweicht, gilt die Anzeige im Warenkorb."
         ],
         "postParagraphs": [
-          "Unsere Rechnung: Wer den Premium-Tarif um weitere 48 Monate verlängert, zahlt nach den Tabellenpreisen 527,52 US$, mehr als das Fünffache der 95,52 US$ aus dem ersten Zeitraum.",
-          "Vergleichen Sie die Gesamtkosten der ersten Laufzeit mit denen der Verlängerung für den gewünschten Zeitraum und prüfen Sie die benötigten Funktionen. Die Tabelle zeigt, wie stark sich das Budget ändern kann. Kontrollieren Sie vor der Entscheidung den Verlängerungsbetrag und die Zahlungsoptionen in Ihrem Konto."
+          "Im Warenkorbtest vom 29. November 2026 zeigte der Premium-Plan mit 48 Monaten auf der deutschen Seite die Zeile „Verlängert sich nach 48 Monaten zum Preis von 9,99 €/Mon. für 12 Monate. Jederzeit kündbar.“ (und auf der globalen Seite in US-Dollar „Renews after 48 months at $10.99/mo for 12 months“). Dagegen verlängerte sich Unlimited (48 Monate) um 48 Monate und der VPS KVM 2 (24 Monate) um 24 Monate. Da der Jahrespreis bei Hostinger kein bloßes Vielfaches eines anderen Monatszyklus ist, prüfen Sie stets die genaue Laufzeit im Warenkorb.",
+          "Vergleichen Sie den Gesamtbetrag des ersten Zeitraums mit dem Monatspreis und dem Zyklus der Verlängerung sowie den benötigten Funktionen. Prüfen Sie vor der Entscheidung den Verlängerungsbetrag und die Zahlungsarten in Ihrem Konto."
         ],
         "image": {
-          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-de.webp",
-          "alt": "Balkendiagramm mit dem Monatspreis der Hostinger-Tarife im ersten Zeitraum und in der Verlängerung: Premium, Unlimited und Cloud Startup beim Hosting sowie KVM 1, 2, 4 und 8 beim VPS; bei allen ist die Verlängerung teurer",
-          "caption": "Jeder Tarif in zwei Balken: der Monatspreis im ersten Zeitraum und in der Verlängerung. Grafik von Em Casa com Cecília, nach den Preisen auf der Hostinger-Seite.",
+          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-de-v2.webp",
+          "alt": "Balkendiagramm mit dem Monatspreis der Tarife auf Hostinger Deutschland in Euro im ersten Zeitraum und bei Verlängerung (Premium, Unlimited, Cloud Startup sowie VPS KVM 1 bis 8), mit dem Hinweis, im Warenkorb die abgerechneten Monate pro Zyklus zu prüfen",
+          "caption": "Jeder Tarif in zwei Balken: Monatspreis im ersten Zeitraum und bei Verlängerung auf Hostinger Deutschland (EUR), ohne Gutschein. Grafik von Em Casa com Cecília.",
           "objectFit": "contain",
           "aspectRatio": 1
         },
         "comparisonTable": {
-          "caption": "Hostinger-Preise vom 4. November, in US-Dollar, ohne Gutschein.",
+          "caption": "Preise auf Hostinger Deutschland (hostinger.com/de) am 29. November 2026, in Euro vor Steuern, ohne Gutschein.",
           "headers": [
             "Tarif",
             "Erster Zeitraum (pro Monat)",
@@ -211628,52 +211644,52 @@ const reviewsChunk1: unknown[] = [
           "rows": [
             [
               "[Premium](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)",
-              "1,99 US$",
+              "1,99 €",
               "48 Monate",
-              "95,52 US$",
-              "10,99 US$"
+              "95,52 €",
+              "9,99 €"
             ],
             [
               "[Unlimited](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)",
-              "2,79 US$",
+              "2,79 €",
               "48 Monate",
-              "133,92 US$",
-              "16,99 US$"
+              "133,92 €",
+              "16,99 €"
             ],
             [
               "[Cloud Startup](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)",
-              "7,99 US$",
+              "7,99 €",
               "48 Monate",
-              "383,52 US$",
-              "25,99 US$"
+              "383,52 €",
+              "23,99 €"
             ],
             [
               "[VPS KVM 1](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-              "6,49 US$",
+              "5,49 €",
               "24 Monate",
-              "155,76 US$",
-              "11,99 US$"
+              "131,76 €",
+              "11,99 €"
             ],
             [
               "[VPS KVM 2](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-              "8,79 US$",
+              "7,79 €",
               "24 Monate",
-              "210,96 US$",
-              "14,99 US$"
+              "186,96 €",
+              "14,99 €"
             ],
             [
               "[VPS KVM 4](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-              "12,99 US$",
+              "10,99 €",
               "24 Monate",
-              "311,76 US$",
-              "28,99 US$"
+              "263,76 €",
+              "27,99 €"
             ],
             [
               "[VPS KVM 8](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-              "25,99 US$",
+              "21,99 €",
               "24 Monate",
-              "623,76 US$",
-              "49,99 US$"
+              "527,76 €",
+              "49,99 €"
             ]
           ]
         }
@@ -211710,13 +211726,13 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "So schalten Sie die automatische Verlängerung aus",
         "paragraphs": [
-          "Die automatische Verlängerung schalten Sie Dienst für Dienst aus, und der Tarif läuft bis zum Ablauf weiter. So geht es:"
+          "Die automatische Verlängerung wird pro Dienst abgeschaltet, und der Tarif bleibt bis zum Ablaufdatum aktiv. Das englischsprachige Hilfecenter von Hostinger beschreibt diesen Weg:"
         ],
         "bullets": [
-          "Öffnen Sie im Hostinger-Dashboard Ihr Profil und gehen Sie zu Abrechnung.",
-          "Öffnen Sie Abonnements.",
-          "Suchen Sie den Dienst und schalten Sie den Schalter daneben aus.",
-          "Lesen Sie die Hinweisseite, die Hostinger für das Produkt öffnet, und bestätigen Sie. Zum Wiedereinschalten klicken Sie einfach erneut auf den Schalter."
+          "Öffnen Sie im Hostinger-Panel Ihr Profil und gehen Sie zu Abrechnung (Billing).",
+          "Öffnen Sie Abonnements (Subscriptions).",
+          "Suchen Sie den Dienst und klicken Sie auf Verwalten (Manage).",
+          "Klicken Sie unten in den Abonnementdetails auf Abonnement kündigen (Cancel subscription), lesen Sie die Hinweise und bestätigen Sie."
         ],
         "postParagraphs": [
           "Das Ausschalten ändert den Status des Dienstes nicht: Er bleibt bis zum Ablauf aktiv und wird nicht erneut belastet. Was schon abgebucht wurde, kommt auf diesem Weg nicht zurück; für die Erstattung gelten eigene Regeln, im nächsten Kapitel. Bei einem Monatstarif mit offener Rechnung wird die Rechnung storniert, und das Abonnement endet am Ende des Zyklus. Bei teilweise bezahlter Rechnung, angewendeten Guthaben oder einer Laufzeit von einem Jahr oder mehr kann der Weg über den Support nötig sein, über den KI-Assistenten von Hostinger.",
@@ -211773,7 +211789,7 @@ const reviewsChunk1: unknown[] = [
         "bullets": [
           "Wie lautet der Hostinger-Gutscheincode? Der Hostinger-Gutscheincode ist SONAR20, mit 20 % Rabatt auf den ersten Zeitraum eines berechtigten Neukaufs: Geben Sie den Code im Warenkorb in das Feld „Have a coupon code?“ ein und prüfen Sie vor dem Bezahlen die Zeile „Coupon applied“. Die Verlängerung läuft zum Tabellenpreis, ohne Rabatt.",
           "Gilt der Hostinger-Gutschein bei der Verlängerung? Nein: SONAR20 gibt 20 % auf einen Neukauf, die Verlängerung läuft zum Tabellenpreis. Das Kapitel zu SONAR20 erklärt, wo der Code gilt.",
-          "Wie kündige ich die automatische Verlängerung bei Hostinger? Schalten Sie unter Abrechnung und Abonnements den Schalter des Dienstes aus; er bleibt bis zum Ablauf aktiv. Die Schritte stehen im Kapitel zum Ausschalten.",
+          "Wie kündige ich die automatische Verlängerung bei Hostinger? Laut dem englischsprachigen Hilfecenter von Hostinger öffnen Sie Abrechnung und dann Abonnements, klicken beim Dienst auf Verwalten und wählen Abonnement kündigen; der Tarif bleibt bis zum Ablauf aktiv. Die Schritte stehen im entsprechenden Kapitel.",
           "Erstattet Hostinger die Verlängerung? Ja, innerhalb von 30 Tagen ab der Abbuchung, beim berechtigten Hosting und beim VPS KVM; die Domain-Verlängerung wird nicht erstattet. Die Ausnahmen stehen im Kapitel zur Erstattung.",
           "Wann bucht Hostinger die automatische Verlängerung ab? Beim Jahrestarif 14 Tage vor Ablauf, beim Monatstarif am Ablauftag. Die Domain hat eine eigene Frist, im Kapitel zur Abbuchung.",
           "Was passiert, wenn der Hostinger-Tarif abläuft? Die Websites gehen offline, wie der Hinweis auf der Karte des Tarifs warnt. Damit es nicht so weit kommt, verlängern Sie vor dem Ablauf oder lassen die automatische Verlängerung eingeschaltet."
@@ -211817,7 +211833,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "Il codice SONAR20 dà il 20% su un piano nuovo di Hostinger; il rinnovo costa il prezzo di listino. Quanto costa rinnovare ogni piano e il rimborso.",
     "publishedAt": "5 novembre 2026",
     "publishedAtISO": "2026-11-05",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -211867,21 +211883,21 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Quanto costa rinnovare ogni piano",
         "paragraphs": [
-          "Il prezzo d'ingresso vale solo per il primo periodo; dopo, il conto che resta è quello del rinnovo. Il prezzo basso in vetrina copre la durata sottoscritta, 48 mesi per l'hosting e 24 per il VPS. Alla scadenza, Hostinger rinnova per la stessa durata, al prezzo dell'ultima colonna."
+          "Il prezzo d'ingresso vale solo per il primo periodo; dopo, il conto che resta è quello del rinnovo. Il prezzo basso in vetrina copre la durata sottoscritta, 48 mesi per l'hosting e 24 per il VPS. Anche se la scheda del piano parla di rinnovo «per lo stesso periodo», il carrello mostra quanti mesi vengono davvero addebitati a ogni ciclo — e quando i due dati divergono, vale ciò che mostra il carrello."
         ],
         "postParagraphs": [
-          "Il nostro calcolo, sui prezzi della tabella: rinnovare il Premium per altri 48 mesi costa 527,52 US$, più di cinque volte i 95,52 US$ pagati nel primo periodo.",
-          "Confronta il costo totale del primo periodo con quello del rinnovo per la durata che vuoi mantenere, oltre alle funzioni necessarie. La tabella mostra quanto può cambiare il budget; prima di decidere, verifica nel tuo account l'importo e i metodi di pagamento del rinnovo."
+          "Nella verifica del carrello del 29 novembre 2026 sul sito italiano, il Piano Premium da 48 mesi mostrava la dicitura «Si rinnova dopo 48 mesi al costo di 9,99 €/mese per 12 mesi. Annulla in qualsiasi momento.» (e sul sito globale in dollari «Renews after 48 months at $10.99/mo for 12 months»). Al contrario, Unlimited da 48 mesi mostrava rinnovo per 48 mesi e il VPS KVM 2 da 24 mesi per 24 mesi. Poiché il rinnovo annuale su Hostinger non si ottiene moltiplicando la tariffa mensile di un altro ciclo, controlla sempre durata e importo nel tuo carrello.",
+          "Confronta il totale del primo periodo con il canone mensile e il ciclo di rinnovo per il tempo in cui intendi mantenere il progetto, oltre alle funzioni necessarie. Verifica nel tuo account l'importo e i metodi di pagamento del rinnovo prima della scadenza."
         ],
         "image": {
-          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-it.webp",
-          "alt": "Grafico a barre con il prezzo al mese dei piani Hostinger nel primo periodo e nel rinnovo: Premium, Unlimited e Cloud Startup per l'hosting, KVM 1, 2, 4 e 8 per il VPS; in tutti il rinnovo costa di più",
-          "caption": "Ogni piano in due barre: il prezzo al mese nel primo periodo e nel rinnovo. Grafico di Em Casa com Cecília, sui prezzi della pagina di Hostinger.",
+          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-it-v2.webp",
+          "alt": "Grafico a barre con il prezzo mensile dei piani Hostinger Italia in euro nel primo periodo e al rinnovo (Premium, Unlimited, Cloud Startup e VPS KVM 1-8), con invito a verificare nel carrello quanti mesi vengono addebitati per ciclo",
+          "caption": "Ogni piano in due barre: il prezzo mensile nel primo periodo e al rinnovo su Hostinger Italia (EUR), senza coupon. Grafico di Em Casa com Cecília.",
           "objectFit": "contain",
           "aspectRatio": 1
         },
         "comparisonTable": {
-          "caption": "Prezzi di Hostinger al 4 novembre, in dollari statunitensi, senza coupon.",
+          "caption": "Prezzi su Hostinger Italia (hostinger.com/it/hosting e /it/vps) al 29 novembre 2026, in euro prima delle tasse, senza coupon.",
           "headers": [
             "Piano",
             "Primo periodo (al mese)",
@@ -211892,52 +211908,52 @@ const reviewsChunk1: unknown[] = [
           "rows": [
             [
               "[Premium](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)",
-              "1,99 US$",
+              "1,99 €",
               "48 mesi",
-              "95,52 US$",
-              "10,99 US$"
+              "95,52 €",
+              "9,99 €"
             ],
             [
               "[Unlimited](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)",
-              "2,79 US$",
+              "2,79 €",
               "48 mesi",
-              "133,92 US$",
-              "16,99 US$"
+              "133,92 €",
+              "16,99 €"
             ],
             [
               "[Cloud Startup](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)",
-              "7,99 US$",
+              "7,99 €",
               "48 mesi",
-              "383,52 US$",
-              "25,99 US$"
+              "383,52 €",
+              "23,99 €"
             ],
             [
               "[VPS KVM 1](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-              "6,49 US$",
+              "5,49 €",
               "24 mesi",
-              "155,76 US$",
-              "11,99 US$"
+              "131,76 €",
+              "11,99 €"
             ],
             [
               "[VPS KVM 2](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-              "8,79 US$",
+              "7,79 €",
               "24 mesi",
-              "210,96 US$",
-              "14,99 US$"
+              "186,96 €",
+              "14,99 €"
             ],
             [
               "[VPS KVM 4](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-              "12,99 US$",
+              "10,99 €",
               "24 mesi",
-              "311,76 US$",
-              "28,99 US$"
+              "263,76 €",
+              "27,99 €"
             ],
             [
               "[VPS KVM 8](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-              "25,99 US$",
+              "21,99 €",
               "24 mesi",
-              "623,76 US$",
-              "49,99 US$"
+              "527,76 €",
+              "49,99 €"
             ]
           ]
         }
@@ -211974,13 +211990,13 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Come spegnere il rinnovo automatico",
         "paragraphs": [
-          "Il rinnovo automatico si spegne servizio per servizio, e il piano resta attivo fino alla scadenza. Il percorso:"
+          "Il rinnovo automatico si disattiva servizio per servizio e il piano resta online fino alla scadenza. Il centro assistenza di Hostinger, in inglese, descrive questo percorso:"
         ],
         "bullets": [
-          "Nel pannello di Hostinger, apri il profilo ed entra in Fatturazione.",
-          "Apri Abbonamenti.",
-          "Trova il servizio e spegni l'interruttore accanto.",
-          "Leggi la pagina di avvisi che Hostinger apre per quel prodotto e conferma. Per riattivarlo, basta cliccare di nuovo sull'interruttore."
+          "Nel pannello di Hostinger, apri il profilo ed entra in Fatturazione (Billing).",
+          "Apri Abbonamenti (Subscriptions).",
+          "Trova il servizio e clicca su Gestisci (Manage).",
+          "In fondo ai dettagli dell'abbonamento, clicca su Annulla abbonamento (Cancel subscription), leggi gli avvisi e conferma."
         ],
         "postParagraphs": [
           "Spegnerlo non cambia lo stato del servizio: resta attivo fino alla scadenza e non viene addebitato di nuovo. Quello che è già stato addebitato non torna indietro per questa strada; il rimborso ha una regola propria, nel capitolo seguente. Nel piano mensile con fattura in sospeso, la fattura viene annullata e l'abbonamento scade a fine ciclo. Con fattura pagata in parte, con crediti applicati o con ciclo di un anno o più, può servire parlare con l'assistenza, tramite l'assistente IA di Hostinger.",
@@ -212037,7 +212053,7 @@ const reviewsChunk1: unknown[] = [
         "bullets": [
           "Qual è il codice sconto di Hostinger? Il codice sconto di Hostinger è SONAR20, con il 20% di sconto sul primo periodo di un nuovo acquisto idoneo: inserisci il codice nel campo «Have a coupon code?» del carrello e controlla la riga «Coupon applied» prima di pagare. Il rinnovo costa il prezzo di listino, senza sconto.",
           "Il coupon di Hostinger vale sul rinnovo? No: il SONAR20 dà il 20% su un acquisto nuovo, e il rinnovo costa il prezzo di listino. Il capitolo sul SONAR20 spiega dove entra il codice.",
-          "Come annullare il rinnovo automatico di Hostinger? In Fatturazione, Abbonamenti, spegni l'interruttore del servizio; resta attivo fino alla scadenza. Il passo per passo è nel capitolo su come spegnerlo.",
+          "Come annullare il rinnovo automatico di Hostinger? Come descrive la guida in inglese di Hostinger, apri Fatturazione, poi Abbonamenti, clicca su Gestisci accanto al servizio e scegli Annulla abbonamento; il piano resta attivo fino alla scadenza. I passaggi sono nel capitolo dedicato.",
           "Hostinger rimborsa il rinnovo? Sì, entro 30 giorni dall'addebito, per l'hosting e il VPS KVM idonei; il rinnovo del dominio non è rimborsabile. Le eccezioni sono nel capitolo sul rimborso.",
           "Quando Hostinger addebita il rinnovo automatico? Nel piano annuale, 14 giorni prima della scadenza; nel mensile, il giorno della scadenza. Il dominio ha un termine proprio, nel capitolo su quando Hostinger addebita.",
           "Cosa succede se il piano di Hostinger scade? I siti vanno offline, come avverte la scheda del piano. Per non arrivarci, rinnova prima della scadenza o lascia attivo il rinnovo automatico."
@@ -212081,7 +212097,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "SONAR20 코드는 새 호스팅어 플랜에 20% 할인을 줍니다. 갱신은 표의 가격 그대로입니다. 플랜별 갱신가와 환불 기한을 확인하세요.",
     "publishedAt": "2026년 11월 5일",
     "publishedAtISO": "2026-11-05",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -212131,10 +212147,10 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "플랜별 갱신 비용",
         "paragraphs": [
-          "첫 기간의 낮은 가격은 처음 계약한 기간에만 적용되고, 그 뒤에 남는 계산은 갱신가입니다. 표시된 낮은 가격은 계약 기간, 즉 호스팅은 48개월, VPS는 24개월 동안만 유효합니다. 그 기간이 끝나면 호스팅어는 같은 기간으로 마지막 열의 가격에 갱신합니다."
+          "첫 기간 할인은 처음 계약한 기간에만 적용되고, 그 뒤에 남는 비용은 갱신 요금입니다. 요금제 카드의 낮은 월 가격은 호스팅 48개월, VPS 24개월 계약 기준입니다. 안내 카드에는 '같은 기간으로 갱신'이라고 적혀 있어도 장바구니에서는 플랜별 실제 청구 개월 수를 보여 주며, 두 안내가 다를 때는 장바구니 표시가 기준이 됩니다."
         ],
         "comparisonTable": {
-          "caption": "11월 4일 기준 호스팅어 가격, 미국 달러, 쿠폰 미적용.",
+          "caption": "2026년 11월 29일 기준 Hostinger 한국 사이트(hostinger.com/kr) 가격, 원화(세금 별도), 쿠폰 미적용.",
           "headers": [
             "플랜",
             "첫 기간 (월)",
@@ -212145,63 +212161,63 @@ const reviewsChunk1: unknown[] = [
           "rows": [
             [
               "[Premium](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)",
-              "US$ 1.99",
+              "₩2,779",
               "48개월",
-              "US$ 95.52",
-              "US$ 10.99"
+              "₩133,392",
+              "₩15,319"
             ],
             [
               "[Unlimited](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)",
-              "US$ 2.79",
+              "₩3,889",
               "48개월",
-              "US$ 133.92",
-              "US$ 16.99"
+              "₩186,672",
+              "₩23,679"
             ],
             [
               "[Cloud Startup](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)",
-              "US$ 7.99",
+              "₩12,379",
               "48개월",
-              "US$ 383.52",
-              "US$ 25.99"
+              "₩594,192",
+              "₩40,259"
             ],
             [
               "[VPS KVM 1](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-              "US$ 6.49",
+              "₩10,059",
               "24개월",
-              "US$ 155.76",
-              "US$ 11.99"
+              "₩241,416",
+              "₩18,579"
             ],
             [
               "[VPS KVM 2](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-              "US$ 8.79",
+              "₩13,619",
               "24개월",
-              "US$ 210.96",
-              "US$ 14.99"
+              "₩326,856",
+              "₩23,219"
             ],
             [
               "[VPS KVM 4](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-              "US$ 12.99",
+              "₩20,119",
               "24개월",
-              "US$ 311.76",
-              "US$ 28.99"
+              "₩482,856",
+              "₩44,909"
             ],
             [
               "[VPS KVM 8](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-              "US$ 25.99",
+              "₩40,259",
               "24개월",
-              "US$ 623.76",
-              "US$ 49.99"
+              "₩966,216",
+              "₩77,429"
             ]
           ]
         },
         "postParagraphs": [
-          "우리 계산: 표의 가격으로 Premium을 48개월 더 갱신하면 US$ 527.52입니다. 첫 기간에 낸 US$ 95.52의 다섯 배가 넘습니다.",
-          "필요한 기능과 함께, 유지하려는 기간의 첫 계약 총액과 갱신 총액을 비교하세요. 표처럼 갱신 때 예산이 크게 달라질 수 있습니다. 결정하기 전에 계정에서 갱신 금액과 결제 수단을 확인하세요."
+          "2026년 11월 29일 장바구니 확인에서 한국 사이트의 48개월 Premium 상품은 '48개월 후 ₩15,319/월에서 12개월 동안 갱신됩니다. 언제든지 취소할 수 있습니다.'라고 표시되었고, 글로벌 사이트(미국 달러)에서도 'Renews after 48 months at $10.99/mo for 12 months'로 12개월 갱신이었습니다. 반면 48개월 Unlimited는 48개월, 24개월 VPS KVM 2는 24개월 단위로 갱신되었습니다. Hostinger의 연간 요금은 다른 주기의 월 요금을 단순 곱한 값이 아니므로, 결제 전 장바구니에 적힌 갱신 주기와 금액을 직접 확인하세요.",
+          "필요한 기능과 함께 첫 계약 총액, 갱신 월 요금, 갱신 주기를 비교해 보세요. 결정하기 전에 계정의 구독 메뉴에서 갱신 금액과 결제 수단을 확인할 수 있습니다."
         ],
         "image": {
-          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ko.webp",
-          "alt": "호스팅어 플랜의 월 가격을 첫 기간과 갱신으로 비교한 막대그래프: 호스팅은 Premium, Unlimited, Cloud Startup, VPS는 KVM 1, 2, 4, 8이며 모든 플랜에서 갱신이 더 비쌉니다",
-          "caption": "플랜마다 막대 두 개: 첫 기간과 갱신의 월 가격. 호스팅어 페이지의 가격을 바탕으로 Em Casa com Cecília가 만든 표입니다.",
+          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ko-v2.webp",
+          "alt": "Hostinger 한국 사이트 플랜의 월 요금(원화)을 첫 기간과 갱신 시점으로 비교한 막대그래프(Premium, Unlimited, Cloud Startup, VPS KVM 1~8). 주기당 청구 개월 수는 장바구니에서 확인하도록 안내",
+          "caption": "플랜별 막대 두 개: Hostinger 한국 사이트(원화, 쿠폰 미적용)의 첫 기간 및 갱신 월 요금. Em Casa com Cecília 제작.",
           "objectFit": "contain",
           "aspectRatio": 1
         }
@@ -212238,13 +212254,13 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "자동 갱신을 끄는 방법",
         "paragraphs": [
-          "자동 갱신은 서비스별로 끄며, 플랜은 만료일까지 계속 작동합니다. 순서는 다음과 같습니다."
+          "자동 갱신은 서비스별로 끌 수 있으며, 만료일까지는 그대로 유지됩니다. Hostinger 영문 도움말 센터는 다음 경로를 안내합니다."
         ],
         "bullets": [
-          "호스팅어 패널에서 프로필을 열고 결제로 들어갑니다.",
-          "구독을 엽니다.",
-          "서비스를 찾아 옆의 스위치를 끕니다.",
-          "호스팅어가 그 상품에 대해 보여 주는 안내 페이지를 읽고 확인합니다. 다시 켜려면 스위치를 한 번 더 누르면 됩니다."
+          "Hostinger 패널에서 프로필을 열고 청구/결제(Billing)로 들어갑니다.",
+          "구독(Subscriptions)을 엽니다.",
+          "해당 서비스를 찾아 관리(Manage)를 누릅니다.",
+          "구독 상세 하단의 구독 취소(Cancel subscription)를 누르고 안내 사항을 읽은 뒤 확정합니다."
         ],
         "postParagraphs": [
           "끈다고 서비스 상태가 바뀌지는 않습니다. 만료일까지 활성 상태이고 다시 청구되지 않습니다. 이미 결제된 금액은 이 방법으로 돌아오지 않으며, 환불에는 별도 규칙이 있습니다(다음 장). 미결제 청구서가 있는 월 단위 플랜은 청구서가 취소되고 구독은 주기 끝에 만료됩니다. 일부만 결제된 청구서, 적용된 크레딧, 1년 이상의 주기라면 호스팅어 AI 어시스턴트를 통해 고객지원에 문의해야 할 수 있습니다.",
@@ -212301,7 +212317,7 @@ const reviewsChunk1: unknown[] = [
         "bullets": [
           "호스팅어 쿠폰 코드는 무엇인가요? 호스팅어 쿠폰 코드는 SONAR20이며, 대상이 되는 신규 구매의 첫 기간에 20%를 할인해 줍니다. 장바구니의 \"Have a coupon code?\" 칸에 코드를 입력하고, 결제 전에 \"Coupon applied\" 줄을 확인하세요. 갱신은 할인 없이 표의 가격으로 나갑니다.",
           "호스팅어 쿠폰은 갱신에도 적용되나요? 아니요. SONAR20은 새 구매에 20%를 주고, 갱신은 표의 가격으로 나갑니다. 코드를 넣는 위치는 SONAR20 장에서 설명합니다.",
-          "호스팅어 자동 갱신은 어떻게 취소하나요? 결제, 구독에서 서비스 스위치를 끄세요. 서비스는 만료일까지 활성 상태입니다. 순서는 끄는 방법 장에 있습니다.",
+          "호스팅어 자동 갱신은 어떻게 취소하나요? Hostinger 영문 도움말 센터 안내에 따라 결제 → 구독에서 해당 서비스의 관리를 열고 구독 취소를 선택하면 됩니다. 서비스는 만료일까지 활성 상태로 유지됩니다.",
           "호스팅어는 갱신을 환불해 주나요? 네, 대상 호스팅과 VPS KVM은 결제일부터 30일 이내에 가능하고, 도메인 갱신은 환불되지 않습니다. 예외는 환불 장에 있습니다.",
           "호스팅어는 자동 갱신을 언제 청구하나요? 연 단위 플랜은 만료 14일 전, 월 단위는 만료일 당일입니다. 도메인은 따로 정해져 있으며 결제 시점 장에 있습니다.",
           "호스팅어 플랜이 만료되면 어떻게 되나요? 플랜 카드의 안내대로 사이트가 내려갑니다. 그렇게 되지 않으려면 만료 전에 갱신하거나 자동 갱신을 켜 두세요."
@@ -212345,7 +212361,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "SONAR20 は新規の Hostinger プランが20%オフになるコードで、更新は表の料金のままです。プラン別の更新料と返金条件を確認できます。",
     "publishedAt": "2026年11月5日",
     "publishedAtISO": "2026-11-05",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -212395,21 +212411,21 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "各プランの更新料",
         "paragraphs": [
-          "最初の期間の料金が適用されるのは最初の期間だけで、その後に残るのは更新料の計算です。表示されている安い料金は契約した期間、つまりホスティングは48か月、VPS は24か月が対象です。期間が終わると、Hostinger は同じ期間で、最後の列の料金で更新します。"
+          "初回割引が効くのは最初の契約期間だけで、その後に続くのは更新料金です。プラン一覧の低い月額は、ホスティング48か月・VPS 24か月の初回期間に対する表示です。プランカードの注記には「同じ期間で更新」と書かれていても、カートではプランごとに実際の更新月数が表示され、両者が異なる場合はカートの表示が優先されます。"
         ],
         "postParagraphs": [
-          "私たちの計算：表の料金で Premium をさらに48か月更新するとUS$527.52かかり、最初の期間のUS$95.52の5倍を超えます。",
-          "必要な機能に加え、利用したい期間の初回総額と更新総額を比較しましょう。表のように更新後の予算は大きく変わることがあります。決める前に、アカウントで更新額と支払方法を確認してください。"
+          "2026年11月29日のカート確認では、日本サイトの48か月 Premium プランに「48ヶ月後に、1,299円/月（12ヶ月分）で更新されます。いつでもキャンセル可能。」と表示され、グローバルサイト（米ドル）でも「Renews after 48 months at $10.99/mo for 12 months」と12か月更新になっていました。一方、48か月 Unlimited は48か月分、24か月 VPS KVM 2 は24か月分で更新と表示されました。Hostinger の年額は別期間の月額を単純に掛けた金額ではないため、必ずカートの表示で更新サイクルと金額を確認してください。",
+          "必要な機能とあわせて、初回の支払総額と更新時の月額・請求サイクルを比べておきましょう。更新額と支払方法はアカウントの「サブスクリプション」から事前に確認できます。"
         ],
         "image": {
-          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ja.webp",
-          "alt": "Hostinger のプランの月額を、最初の期間と更新で比べた棒グラフ。ホスティングは Premium、Unlimited、Cloud Startup、VPS は KVM 1、2、4、8で、どのプランも更新のほうが高い",
-          "caption": "各プランを2本の棒で表示：最初の期間と更新の月額。Hostinger のページの料金をもとにした Em Casa com Cecília の図。",
+          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ja-v2.webp",
+          "alt": "Hostinger 日本サイトのプラン月額（円）を初回期間と更新時で比べた棒グラフ（Premium、Unlimited、Cloud Startup、VPS KVM 1〜8）。1回の更新で何か月分請求されるかはカートで確認するよう案内",
+          "caption": "各プランを2本の棒で表示：Hostinger 日本サイト（円・クーポンなし）の初回期間と更新時の月額。Em Casa com Cecília 作成。",
           "objectFit": "contain",
           "aspectRatio": 1
         },
         "comparisonTable": {
-          "caption": "11月4日時点の Hostinger の料金。米ドル、クーポンなし。",
+          "caption": "2026年11月29日時点の Hostinger 日本サイト（hostinger.com/jp）の料金（日本円・税別、クーポンなし）。",
           "headers": [
             "プラン",
             "最初の期間（月額）",
@@ -212420,52 +212436,52 @@ const reviewsChunk1: unknown[] = [
           "rows": [
             [
               "[Premium](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)",
-              "US$1.99",
+              "299円",
               "48か月",
-              "US$95.52",
-              "US$10.99"
+              "14,352円",
+              "1,299円"
             ],
             [
               "[Unlimited](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)",
-              "US$2.79",
+              "469円",
               "48か月",
-              "US$133.92",
-              "US$16.99"
+              "22,512円",
+              "1,899円"
             ],
             [
               "[Cloud Startup](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)",
-              "US$7.99",
+              "1,249円",
               "48か月",
-              "US$383.52",
-              "US$25.99"
+              "59,952円",
+              "4,069円"
             ],
             [
               "[VPS KVM 1](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-              "US$6.49",
+              "1,019円",
               "24か月",
-              "US$155.76",
-              "US$11.99"
+              "24,456円",
+              "1,879円"
             ],
             [
               "[VPS KVM 2](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-              "US$8.79",
+              "1,379円",
               "24か月",
-              "US$210.96",
-              "US$14.99"
+              "33,096円",
+              "2,349円"
             ],
             [
               "[VPS KVM 4](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-              "US$12.99",
+              "2,039円",
               "24か月",
-              "US$311.76",
-              "US$28.99"
+              "48,936円",
+              "4,539円"
             ],
             [
               "[VPS KVM 8](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-              "US$25.99",
+              "4,069円",
               "24か月",
-              "US$623.76",
-              "US$49.99"
+              "97,656円",
+              "7,829円"
             ]
           ]
         }
@@ -212502,13 +212518,13 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "自動更新の止め方",
         "paragraphs": [
-          "自動更新はサービスごとに止められ、プランは期限まで使えます。手順は次のとおりです。"
+          "自動更新はサービスごとにオフにでき、満了日まではそのまま稼働します。Hostinger の英語ヘルプセンターでは次の手順が案内されています。"
         ],
         "bullets": [
-          "Hostinger のパネルでプロフィールを開き、請求に入ります。",
-          "サブスクリプションを開きます。",
-          "サービスを見つけて、横のスイッチをオフにします。",
-          "Hostinger がその商品について開く注意のページを読み、確認します。オンに戻すには、もう一度スイッチをクリックするだけです。"
+          "Hostinger のパネルでプロフィールを開き、「請求（Billing）」に入ります。",
+          "「サブスクリプション（Subscriptions）」を開きます。",
+          "対象のサービスを見つけて「管理（Manage）」をクリックします。",
+          "サブスクリプション詳細の下部にある「サブスクリプションをキャンセル（Cancel subscription）」を押し、注意事項を読んで確定します。"
         ],
         "postParagraphs": [
           "止めてもサービスの状態は変わらず、期限まで有効で、再び請求されることもありません。すでに請求された分は、この方法では戻りません。返金には別のルールがあり、次の章で説明します。未払いの請求書がある月払いのプランでは、請求書が取り消され、契約はサイクルの終わりに期限切れになります。一部が支払い済みの請求書、適用済みのクレジット、1年以上のサイクルでは、Hostinger の AI アシスタント経由でサポートに連絡する必要があるかもしれません。",
@@ -212565,7 +212581,7 @@ const reviewsChunk1: unknown[] = [
         "bullets": [
           "Hostingerのクーポンコードは何ですか？ HostingerのクーポンコードはSONAR20で、対象となる新規購入の最初の期間が20%オフになります。カートの「Have a coupon code?」欄にコードを入力し、支払い前に「Coupon applied」の行を確認してください。更新は割引なしで、表の料金のままです。",
           "Hostinger のクーポンは更新で使えますか？ いいえ。SONAR20 は新規購入が20%オフになるコードで、更新は表の料金のままです。コードが使える場所は SONAR20 の章で説明しています。",
-          "Hostinger の自動更新はどうやって止めますか？ 請求、サブスクリプションでサービスのスイッチをオフにします。期限までは有効なままです。手順は止め方の章にあります。",
+          "Hostinger の自動更新はどうやって止めますか？ Hostinger の英語ヘルプセンターの案内では、「請求」から「サブスクリプション」を開き、対象サービスの「管理」から「サブスクリプションをキャンセル」を選びます。満了日までは有効なままです。手順は自動更新を止める章にあります。",
           "Hostinger は更新の返金に応じますか？ はい。対象のホスティングと VPS KVM は請求から30日以内です。ドメインの更新は返金されません。例外は返金の章にあります。",
           "Hostinger はいつ自動更新を請求しますか？ 年間プランは期限の14日前、月払いは期限の当日です。ドメインには別の期限があり、請求のタイミングの章にあります。",
           "Hostinger のプランが期限切れになるとどうなりますか？ プランのカードの通知にあるとおり、サイトは表示されなくなります。そうならないよう、期限の前に更新するか、自動更新をオンのままにしてください。"
@@ -212609,7 +212625,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "SONAR20 優惠碼可讓新的 Hostinger 方案享 20% 折扣；續訂則按價目表計價。看看各方案續訂多少錢，以及退款期限。",
     "publishedAt": "2026年11月5日",
     "publishedAtISO": "2026-11-05",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -212659,10 +212675,10 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "各方案續訂要多少錢",
         "paragraphs": [
-          "入門價只在首期有效，之後要算的是續訂價。展示的低價只涵蓋所簽的期限，主機是 48 個月，VPS 是 24 個月。期限結束後，Hostinger 會以相同期限、按最後一欄的價格續訂。"
+          "入門低價只在首期有效，之後要算的是續約價。頁面展示的低月價涵蓋所簽的首期期限：主機 48 個月、VPS 24 個月。雖然方案卡片寫著「依相同期限」續約，但購物車會顯示每個方案實際收取幾個月費用——兩者不一致時，以購物車顯示為準。"
         ],
         "comparisonTable": {
-          "caption": "Hostinger 11 月 4 日的價格，以美元計，未使用優惠碼。",
+          "caption": "2026 年 11 月 29 日 Hostinger 全球站價格，以美元計價，未使用優惠碼（Hostinger 未設繁體中文專屬站；香港站 /hk 以簡體中文與人民幣計價）。",
           "headers": [
             "方案",
             "首期（每月）",
@@ -212723,13 +212739,13 @@ const reviewsChunk1: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "我們的計算：按價目表，Premium 再續訂 48 個月要 US$ 527.52，是首期所付 US$ 95.52 的五倍多。",
-          "除了需要的功能，也要比較預計使用期間的首期總額與續訂總額。價目表顯示，續訂可能大幅改變預算；決定前請到帳戶確認續訂金額與付款方式。"
+          "在 2026 年 11 月 29 日的購物車實測中，全球站 48 個月 Premium 方案顯示「Renews after 48 months at $10.99/mo for 12 months. Cancel anytime.」（若在 /hk 站以人民幣結帳，48 個月首期為 ¥719.52，續訂同樣顯示為 12 個月、每月 ¥80.99）。相對地，48 個月 Unlimited 顯示續約 48 個月，24 個月 VPS KVM 2 顯示續約 24 個月。由於 Hostinger 的年繳續約並非其他週期月價的固定倍數，結帳前請務必確認購物車顯示的續約週期與金額。",
+          "除了需要的功能，也請一併比較首期總額與續約月價及扣款週期。決定前可先到帳戶的「訂閱」頁面確認續約金額與付款方式。"
         ],
         "image": {
-          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hant.webp",
-          "alt": "Hostinger 各方案每月價格的長條圖，比較首期與續訂：主機有 Premium、Unlimited、Cloud Startup，VPS 有 KVM 1、2、4、8；每個方案的續訂價都更高",
-          "caption": "每個方案兩根長條：首期與續訂的每月價格。由 Em Casa com Cecília 依 Hostinger 頁面上的價格製作的表格。",
+          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hant-v2.webp",
+          "alt": "Hostinger 全球站各方案首期與續約每月價格（美元）長條圖：包含主機 Premium、Unlimited、Cloud Startup 與 VPS KVM 1 至 8，並提示在購物車確認每次續約收取幾個月費用",
+          "caption": "每個方案兩根長條：Hostinger 全球站（美元，未用優惠碼）首期與續約的每月價格。Em Casa com Cecília 製表。",
           "objectFit": "contain",
           "aspectRatio": 1
         }
@@ -212766,13 +212782,13 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "如何關閉自動續訂",
         "paragraphs": [
-          "自動續訂要逐項服務關閉，方案在到期前仍會正常運作。步驟如下："
+          "自動續訂可依服務逐一關閉，關閉後方案在到期前仍會維持運作。Hostinger 英文幫助中心說明的路徑如下："
         ],
         "bullets": [
-          "在 Hostinger 面板開啟個人資料，進入「帳單」。",
-          "開啟「訂閱」。",
-          "找到該服務，關閉旁邊的開關。",
-          "閱讀 Hostinger 針對該產品開啟的提示頁並確認。想重新開啟，再按一次開關即可。"
+          "在 Hostinger 面板開啟個人檔案，進入「帳單（Billing）」。",
+          "開啟「訂閱（Subscriptions）」。",
+          "找到該服務，點擊「管理（Manage）」。",
+          "在訂閱詳情底部點擊「取消訂閱（Cancel subscription）」，閱讀提示後確認。"
         ],
         "postParagraphs": [
           "關閉不會改變服務狀態：它在到期前仍然有效，也不會再被扣款。已經扣的款不會因此退回；退款有自己的規則，見下一章。月繳方案若有未付帳單，帳單會被取消，訂閱在週期結束時到期。若帳單只付了一部分、已套用點數，或週期為一年以上，可能需要透過 Hostinger 的 AI 助理聯絡客服。",
@@ -212829,7 +212845,7 @@ const reviewsChunk1: unknown[] = [
         "bullets": [
           "Hostinger 的優惠碼是什麼？Hostinger 的優惠碼是 SONAR20，對符合條件的新購買首期享 20% 折扣：在購物車的「Have a coupon code?」欄輸入代碼，付款前確認「Coupon applied」一行。續訂按價目表計價，沒有折扣。",
           "Hostinger 優惠碼適用於續訂嗎？不適用：SONAR20 讓新購買享 20% 折扣，續訂按價目表計價。SONAR20 一章說明了優惠碼用在哪裡。",
-          "如何取消 Hostinger 的自動續訂？在「帳單」的「訂閱」中關閉該服務的開關；服務在到期前仍然有效。步驟見關閉自動續訂一章。",
+          "如何取消 Hostinger 的自動續訂？依 Hostinger 英文幫助中心的說明，在「帳單」→「訂閱」中點開該服務的「管理」，再選擇「取消訂閱」；服務在到期前仍然有效。步驟見關閉自動續訂一章。",
           "Hostinger 會退還續訂費用嗎？會，符合資格的主機與 VPS KVM 在扣款日起 30 天內可以；網域續訂不能退款。例外見退款一章。",
           "Hostinger 何時扣自動續訂的費用？年繳方案在到期前 14 天，月繳在到期當天；網域有自己的時間，見何時扣款一章。",
           "Hostinger 方案到期會怎樣？網站會下線，方案卡片上有提示。要避免這種情況，請在到期前續訂，或保持自動續訂開啟。"
@@ -212873,7 +212889,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "SONAR20 优惠码可让新的 Hostinger 套餐享 20% 折扣；续费则按价目表计价。看看各套餐续费多少钱，以及退款期限。",
     "publishedAt": "2026年11月5日",
     "publishedAtISO": "2026-11-05",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -212923,10 +212939,10 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "各套餐续费要多少钱",
         "paragraphs": [
-          "入门价只在首期有效，之后要算的是续费价。展示的低价只涵盖所签的期限，主机是 48 个月，VPS 是 24 个月。期限结束后，Hostinger 会按相同期限、以最后一列的价格续费。"
+          "入门低价只在首期有效，之后要付的是续费价。页面展示的低月价对应所签的首期期限：主机 48 个月、VPS 24 个月。虽然套餐卡片写着“按相同期限”续费，但购物车会显示每个套餐实际按几个月扣款——两者不一致时，以购物车显示为准。"
         ],
         "comparisonTable": {
-          "caption": "Hostinger 11 月 4 日的价格，以美元计，未使用优惠码。",
+          "caption": "2026 年 11 月 29 日 Hostinger 中文站（hostinger.com/hk）价格，以人民币计价（税前，未使用优惠码）。",
           "headers": [
             "套餐",
             "首期（每月）",
@@ -212937,63 +212953,63 @@ const reviewsChunk1: unknown[] = [
           "rows": [
             [
               "[Premium](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)",
-              "US$ 1.99",
+              "¥14.99",
               "48 个月",
-              "US$ 95.52",
-              "US$ 10.99"
+              "¥719.52",
+              "¥80.99"
             ],
             [
               "[Unlimited](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)",
-              "US$ 2.79",
+              "¥19.99",
               "48 个月",
-              "US$ 133.92",
-              "US$ 16.99"
+              "¥959.52",
+              "¥117.99"
             ],
             [
               "[Cloud Startup](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)",
-              "US$ 7.99",
+              "¥58.99",
               "48 个月",
-              "US$ 383.52",
-              "US$ 25.99"
+              "¥2,831.52",
+              "¥189.99"
             ],
             [
               "[VPS KVM 1](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-              "US$ 6.49",
+              "¥47.99",
               "24 个月",
-              "US$ 155.76",
-              "US$ 11.99"
+              "¥1,151.76",
+              "¥87.99"
             ],
             [
               "[VPS KVM 2](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-              "US$ 8.79",
+              "¥64.99",
               "24 个月",
-              "US$ 210.96",
-              "US$ 14.99"
+              "¥1,559.76",
+              "¥109.99"
             ],
             [
               "[VPS KVM 4](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-              "US$ 12.99",
+              "¥94.99",
               "24 个月",
-              "US$ 311.76",
-              "US$ 28.99"
+              "¥2,279.76",
+              "¥211.99"
             ],
             [
               "[VPS KVM 8](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-              "US$ 25.99",
+              "¥189.99",
               "24 个月",
-              "US$ 623.76",
-              "US$ 49.99"
+              "¥4,559.76",
+              "¥365.99"
             ]
           ]
         },
         "postParagraphs": [
-          "我们的计算：按价目表，Premium 再续费 48 个月要 US$ 527.52，是首期所付 US$ 95.52 的五倍多。",
-          "除了需要的功能，也要比较预计使用期间的首期总额与续费总额。价格表显示，续费可能大幅改变预算；决定前请到账户确认续费金额与付款方式。"
+          "在 2026 年 11 月 29 日的购物车实测中，中文站 48 个月 Premium 套餐显示“续订日期为 48 个月后，续订价格为 ¥80.99 / 月 12 个月。可随时取消。”（英文全球站美元页面同样显示“Renews after 48 months at $10.99/mo for 12 months”，首期 US$ 95.52）。而 48 个月 Unlimited 在购物车中按 48 个月续订，24 个月 VPS KVM 2 按 24 个月续订。由于 Hostinger 的年付续费并不是其他周期月价的简单乘法，付款前请务必核对购物车里显示的续费周期与月价。",
+          "除了所需功能，也请把首期总额与续费月价及扣款周期放在一起比较。决定前可在账户的“订阅”页面查看续费金额与付款方式。"
         ],
         "image": {
-          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hans.webp",
-          "alt": "Hostinger 各套餐每月价格的柱状图，比较首期与续费：主机有 Premium、Unlimited、Cloud Startup，VPS 有 KVM 1、2、4、8；每个套餐的续费价都更高",
-          "caption": "每个套餐两根柱子：首期与续费的每月价格。由 Em Casa com Cecília 依据 Hostinger 页面上的价格制作的表格。",
+          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hans-v2.webp",
+          "alt": "Hostinger 中文站各套餐首期与续费每月价格（人民币）柱状图：包含主机 Premium、Unlimited、Cloud Startup 与 VPS KVM 1 至 8，并提示在购物车确认每次续费按几个月扣款",
+          "caption": "每个套餐两根柱子：Hostinger 中文站（人民币，未用优惠码）首期与续费的每月价格。Em Casa com Cecília 制表。",
           "objectFit": "contain",
           "aspectRatio": 1
         }
@@ -213030,13 +213046,13 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "如何关闭自动续费",
         "paragraphs": [
-          "自动续费要逐项服务关闭，套餐在到期前仍会正常运行。步骤如下："
+          "自动续费按服务逐一关闭，关闭后套餐在到期前仍正常在线。Hostinger 英文帮助中心给出的路径如下："
         ],
         "bullets": [
-          "在 Hostinger 面板打开个人资料，进入“账单”。",
-          "打开“订阅”。",
-          "找到该服务，关闭旁边的开关。",
-          "阅读 Hostinger 针对该产品打开的提示页并确认。想重新开启，再点一次开关即可。"
+          "在 Hostinger 面板打开个人资料，进入“账单（Billing）”。",
+          "打开“订阅（Subscriptions）”。",
+          "找到对应服务，点击“管理（Manage）”。",
+          "在订阅详情底部点击“取消订阅（Cancel subscription）”，阅读提示后确认。"
         ],
         "postParagraphs": [
           "关闭不会改变服务状态：它在到期前仍然有效，也不会再被扣款。已经扣的款不会因此退回；退款有自己的规则，见下一章。按月套餐若有未付账单，账单会被取消，订阅在周期结束时到期。若账单只付了一部分、已使用余额抵扣，或周期为一年以上，可能需要通过 Hostinger 的 AI 助手联系客服。",
@@ -213093,7 +213109,7 @@ const reviewsChunk1: unknown[] = [
         "bullets": [
           "Hostinger 的优惠码是什么？Hostinger 的优惠码是 SONAR20，对符合条件的新购买首期享 20% 折扣：在购物车的“Have a coupon code?”栏输入代码，付款前确认“Coupon applied”一行。续费按价目表计价，没有折扣。",
           "Hostinger 优惠码适用于续费吗？不适用：SONAR20 让新购买享 20% 折扣，续费按价目表计价。SONAR20 一章说明了优惠码用在哪里。",
-          "如何取消 Hostinger 的自动续费？在“账单”的“订阅”中关闭该服务的开关；服务在到期前仍然有效。步骤见关闭自动续费一章。",
+          "如何取消 Hostinger 的自动续费？按 Hostinger 英文帮助中心的说明，在“账单”→“订阅”中点开该服务的“管理”，再选择“取消订阅”；服务在到期前依然有效。详细步骤见关闭自动续费一章。",
           "Hostinger 会退还续费费用吗？会，符合资格的主机与 VPS KVM 在扣款日起 30 天内可以；域名续费不能退款。例外见退款一章。",
           "Hostinger 什么时候扣自动续费的费用？按年套餐在到期前 14 天，按月在到期当天；域名有自己的时间，见什么时候扣款一章。",
           "Hostinger 套餐到期会怎样？网站会下线，套餐卡片上有提示。要避免这种情况，请在到期前续费，或保持自动续费开启。"
@@ -218435,8 +218451,8 @@ const reviewsChunk1: unknown[] = [
           "No par só com o site, o Inicial renova por R$ 275,88 ao ano, R$ 12 abaixo do Single. No par com domínio e e-mail, o Economy renova por R$ 599,88, R$ 132 acima do Premium."
         ],
         "image": {
-          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-pt.webp",
-          "alt": "Gráfico de barras com o preço por mês dos planos da Hostinger no primeiro período e na renovação: Single, Premium, Unlimited e Cloud Startup na hospedagem, e KVM 1, 2, 4 e 8 no VPS; em todos, a renovação é mais cara",
+          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-pt-v2.webp",
+          "alt": "Gráfico de barras com o preço por mês dos planos da Hostinger Brasil no primeiro período e na renovação: Single, Premium, Unlimited e Cloud Startup na hospedagem, e KVM 1, 2, 4 e 8 no VPS; aviso na base manda conferir no carrinho quantos meses serão cobrados por ciclo",
           "caption": "Preço por mês de cada plano da Hostinger no primeiro período e na renovação. Quadro do Em Casa com Cecília, pelos preços da página da Hostinger.",
           "objectFit": "contain",
           "aspectRatio": 1
@@ -218720,9 +218736,9 @@ const reviewsChunk1: unknown[] = [
           "For Economy's one-year purchase, GoDaddy's cart quoted the next annual hosting renewal at US$143.88, US$12 more than Premium's quoted annual renewal."
         ],
         "image": {
-          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en.webp",
-          "alt": "Bar chart with the monthly price of Hostinger plans in the first period and on renewal: Premium, Unlimited and Cloud Startup on hosting, and KVM 1, 2, 4 and 8 on VPS; on every one, renewal costs more",
-          "caption": "Each plan in two bars: the monthly price in the first period and on renewal. Chart by Em Casa com Cecília, from the prices on Hostinger's page.",
+          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+          "alt": "Bar chart with the monthly price of Hostinger global plans in the first period and at renewal (Premium, Unlimited, Cloud Startup, and VPS KVM 1 to 8), noting to check in the cart how many months each cycle bills",
+          "caption": "Each plan in two bars: the monthly price in the first period and on renewal. Chart by Em Casa com Cecília, from the prices on Hostinger's global page.",
           "objectFit": "contain",
           "aspectRatio": 1
         }
@@ -219045,9 +219061,9 @@ const reviewsChunk1: unknown[] = [
           "Para Economy de un año, GoDaddy muestra una renovación de 143,88 US$, 12 US$ más que Premium por año. La cuenta de cuatro años supone esa tarifa anual; comprueba el importe de renovación de la duración que contrates."
         ],
         "image": {
-          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-es.webp",
-          "alt": "Gráfico de barras con el precio por mes de los planes de Hostinger en el primer período y en la renovación: Premium, Unlimited y Cloud Startup en hosting, y KVM 1, 2, 4 y 8 en VPS; en todos, la renovación es más cara",
-          "caption": "Cada plan en dos barras: el precio por mes en el primer período y en la renovación. Cuadro de Em Casa com Cecília, con los precios de la página de Hostinger.",
+          "src": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-es.webp",
+          "alt": "Gráfico de barras con el precio mensual en dólares de los planes del sitio global de Hostinger en el primer período y en la renovación (Premium, Unlimited, Cloud Startup y VPS KVM 1 a 8), indicando revisar en el carrito cuántos meses se cobran por ciclo",
+          "caption": "Cada plan en dos barras: el precio por mes en el primer período y en la renovación en el sitio global de Hostinger (US$). Cuadro de Em Casa com Cecília.",
           "objectFit": "contain",
           "aspectRatio": 1
         }
@@ -219370,9 +219386,9 @@ const reviewsChunk1: unknown[] = [
           "Pour Economy sur un an, GoDaddy affiche un renouvellement de 143,88 US$, soit 12 US$ de plus par an que Premium. Le calcul sur quatre ans suppose ce tarif annuel ; vérifiez le renouvellement annoncé pour la durée que vous choisissez."
         ],
         "image": {
-          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-fr.webp",
-          "alt": "Graphique en barres du prix par mois des forfaits Hostinger sur la première période et au renouvellement : Premium, Unlimited et Cloud Startup en hébergement, et KVM 1, 2, 4 et 8 en VPS ; pour tous, le renouvellement coûte plus cher",
-          "caption": "Chaque forfait en deux barres : le prix par mois sur la première période et au renouvellement. Graphique d'Em Casa com Cecília, d'après les prix de la page de Hostinger.",
+          "src": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-fr.webp",
+          "alt": "Graphique en barres du prix mensuel en dollars des forfaits du site international de Hostinger sur la première période et au renouvellement (Premium, Unlimited, Cloud Startup et VPS KVM 1 à 8), invitant à vérifier dans le panier le nombre de mois facturés par cycle",
+          "caption": "Chaque forfait en deux barres : le prix par mois sur la première période et au renouvellement sur le site international de Hostinger (US$). Graphique d'Em Casa com Cecília.",
           "objectFit": "contain",
           "aspectRatio": 1
         }
@@ -219695,9 +219711,9 @@ const reviewsChunk1: unknown[] = [
           "Per l'acquisto di un anno di Economy, il carrello di GoDaddy indica il prossimo rinnovo annuale dell'hosting a 143,88 US$, cioè 12 US$ in più del rinnovo annuale del Premium."
         ],
         "image": {
-          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-it.webp",
-          "alt": "Grafico a barre con il prezzo al mese dei piani Hostinger nel primo periodo e nel rinnovo: Premium, Unlimited e Cloud Startup per l'hosting, KVM 1, 2, 4 e 8 per il VPS; in tutti il rinnovo costa di più",
-          "caption": "Ogni piano in due barre: il prezzo al mese nel primo periodo e nel rinnovo. Grafico di Em Casa com Cecília, sui prezzi della pagina di Hostinger.",
+          "src": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-it.webp",
+          "alt": "Grafico a barre con il prezzo mensile in dollari dei piani del sito globale Hostinger nel primo periodo e al rinnovo (Premium, Unlimited, Cloud Startup e VPS KVM 1-8), con invito a verificare nel carrello quanti mesi vengono addebitati per ciclo",
+          "caption": "Ogni piano in due barre: il prezzo al mese nel primo periodo e nel rinnovo sul sito globale di Hostinger (US$). Grafico di Em Casa com Cecília.",
           "objectFit": "contain",
           "aspectRatio": 1
         }
@@ -220020,9 +220036,9 @@ const reviewsChunk1: unknown[] = [
           "Beim Einjahreskauf des Economy nennt der Warenkorb von GoDaddy die nächste jährliche Hosting-Verlängerung mit 143,88 US$, also 12 US$ mehr als die jährliche Verlängerung des Premium."
         ],
         "image": {
-          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-de.webp",
-          "alt": "Balkendiagramm mit dem Monatspreis der Hostinger-Tarife im ersten Zeitraum und in der Verlängerung: Premium, Unlimited und Cloud Startup beim Hosting sowie KVM 1, 2, 4 und 8 beim VPS; bei allen ist die Verlängerung teurer",
-          "caption": "Jeder Tarif in zwei Balken: der Monatspreis im ersten Zeitraum und in der Verlängerung. Grafik von Em Casa com Cecília, nach den Preisen auf der Hostinger-Seite.",
+          "src": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-de.webp",
+          "alt": "Balkendiagramm mit dem Monatspreis in US-Dollar der Tarife auf der globalen Hostinger-Seite im ersten Zeitraum und bei Verlängerung (Premium, Unlimited, Cloud Startup sowie VPS KVM 1 bis 8), mit dem Hinweis, im Warenkorb die abgerechneten Monate pro Zyklus zu prüfen",
+          "caption": "Jeder Tarif in zwei Balken: der Monatspreis im ersten Zeitraum und in der Verlängerung auf der globalen Hostinger-Seite (US$). Grafik von Em Casa com Cecília.",
           "objectFit": "contain",
           "aspectRatio": 1
         }
@@ -220344,9 +220360,9 @@ const reviewsChunk1: unknown[] = [
           "GoDaddyのカートでは、Economyの次の年間更新料はUS$143.88と表示されています。Premiumの年間更新料US$131.88よりUS$12高くなります。長期契約の将来の更新料は、実際の更新前に改めて確認してください。"
         ],
         "image": {
-          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ja.webp",
-          "alt": "Hostinger のプランの月額を、最初の期間と更新で比べた棒グラフ。ホスティングは Premium、Unlimited、Cloud Startup、VPS は KVM 1、2、4、8で、どのプランも更新のほうが高い",
-          "caption": "各プランを2本の棒で表示：最初の期間と更新の月額。Hostinger のページの料金をもとにした Em Casa com Cecília の図。",
+          "src": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-ja.webp",
+          "alt": "Hostinger グローバルサイトのプラン月額（米ドル）を初回期間と更新時で比べた棒グラフ（Premium、Unlimited、Cloud Startup、VPS KVM 1〜8）。1回の更新で何か月分請求されるかはカートで確認するよう案内",
+          "caption": "各プランを2本の棒で表示：Hostinger グローバルサイト（米ドル）の初回期間と更新時の月額。Em Casa com Cecília の図。",
           "objectFit": "contain",
           "aspectRatio": 1
         }
@@ -220669,9 +220685,9 @@ const reviewsChunk1: unknown[] = [
           "Economy 1년 구매 기준으로 GoDaddy 장바구니에 안내된 다음 연간 호스팅 갱신가는 US$ 143.88로, Premium의 안내된 연간 갱신가보다 US$ 12 높습니다."
         ],
         "image": {
-          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ko.webp",
-          "alt": "호스팅어 플랜의 월 가격을 첫 기간과 갱신으로 비교한 막대그래프: 호스팅은 Premium, Unlimited, Cloud Startup, VPS는 KVM 1, 2, 4, 8이며 모든 플랜에서 갱신이 더 비쌉니다",
-          "caption": "플랜마다 막대 두 개: 첫 기간과 갱신의 월 가격. 호스팅어 페이지의 가격을 바탕으로 Em Casa com Cecília가 만든 차트입니다.",
+          "src": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-ko.webp",
+          "alt": "Hostinger 글로벌 사이트 플랜의 월 가격(US$)을 첫 기간과 갱신으로 비교한 막대그래프(Premium, Unlimited, Cloud Startup, VPS KVM 1~8). 주기당 몇 개월분이 청구되는지는 장바구니에서 확인하도록 안내",
+          "caption": "플랜마다 막대 두 개: Hostinger 글로벌 사이트(US$)의 첫 기간과 갱신 월 가격. Em Casa com Cecília가 만든 차트입니다.",
           "objectFit": "contain",
           "aspectRatio": 1
         }
@@ -220994,9 +221010,9 @@ const reviewsChunk1: unknown[] = [
           "Economy 一年期购买的下一期年度主机续费，GoDaddy 购物车报价为 US$ 143.88，比 Premium 的年度续费报价多 US$ 12。"
         ],
         "image": {
-          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hans.webp",
-          "alt": "Hostinger 各套餐每月价格的柱状图，比较首期与续费：主机有 Premium、Unlimited、Cloud Startup，VPS 有 KVM 1、2、4、8；每个套餐的续费价都更高",
-          "caption": "每个套餐两根柱子：首期与续费的每月价格。由 Em Casa com Cecília 依据 Hostinger 页面上的价格制作的图表。",
+          "src": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-zh-hans.webp",
+          "alt": "Hostinger 全球站各套餐首期与续费每月价格（美元）柱状图：包含主机 Premium、Unlimited、Cloud Startup 与 VPS KVM 1 至 8，并提示在购物车确认每次续费按几个月扣款",
+          "caption": "每个套餐两根柱子：Hostinger 全球站（美元）首期与续费的每月价格。由 Em Casa com Cecília 制作的图表。",
           "objectFit": "contain",
           "aspectRatio": 1
         }
@@ -221319,9 +221335,9 @@ const reviewsChunk1: unknown[] = [
           "GoDaddy 的 12 個月 Economy 購物車列出的下一期年度續訂價為 US$ 143.88，比 Premium 的年度續訂價多 US$ 12。"
         ],
         "image": {
-          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hant.webp",
-          "alt": "Hostinger 各方案每月價格的長條圖，比較首期與續訂：主機有 Premium、Unlimited、Cloud Startup，VPS 有 KVM 1、2、4、8；每個方案的續訂價都更高",
-          "caption": "每個方案兩根長條：首期與續訂的每月價格。由 Em Casa com Cecília 依 Hostinger 頁面上的價格製作的圖表。",
+          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hant-v2.webp",
+          "alt": "Hostinger 全球站各方案首期與續約每月價格（美元）長條圖：包含主機 Premium、Unlimited、Cloud Startup 與 VPS KVM 1 至 8，並提示在購物車確認每次續約收取幾個月費用",
+          "caption": "每個方案兩根長條：Hostinger 全球站（美元）首期與續訂的每月價格。由 Em Casa com Cecília 製作的圖表。",
           "objectFit": "contain",
           "aspectRatio": 1
         }
@@ -317151,7 +317167,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "الجمعة البيضاء من Hostinger: يمنح SONAR20 خصمًا إضافيًا 20% على الخطط المؤهلة. قارن الإجمالي الأولي بالتجديد؛ وفي الدفع الشهري تحقق من تطبيق الكود.",
     "publishedAt": "21 نوفمبر 2026",
     "publishedAtISO": "2026-11-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -317163,14 +317179,14 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "الإجابة السريعة",
         "paragraphs": [
-          "تستمر الجمعة البيضاء في [Hostinger](/ar/coupons/hostinger) حتى 14 ديسمبر 2026. يُطبَّق سعر الحملة تلقائيًا، ويمنح **SONAR20** خصمًا إضافيًا 20% على الخطط الجديدة المؤهلة. في خطة Cloud Startup لمدة 48 شهرًا انخفض الإجمالي من US$ 383.52 إلى US$ 306.82. وفي خطط الشهر الواحد يتوقف قبول الكود على الخطة، فتحقق من سطر «Coupon applied» في السلة قبل الدفع. قارن الإجمالي الأولي بسعر التجديد قبل أن تختار المدة."
+          "تستمر عروض الجمعة البيضاء في [Hostinger](/ar/coupons/hostinger) حتى 14 ديسمبر 2026. يُطبَّق سعر الحملة تلقائيًا، ويمنح الكود **SONAR20** خصمًا إضافيًا بنسبة 20% على الخطط الجديدة المؤهلة: على الموقع العالمي تنخفض باقة Premium لمدة 48 شهرًا من US$ 95.52 إلى US$ 76.42 (وفي متجر مصر الرسمي من E£3,792 إلى E£3,033.60). وفي خطط الشهر الواحد يتوقف قبول الكود على الخطة، فتحقق من سطر «Coupon applied» في السلة قبل الدفع."
         ]
       },
       {
         "heading": "هل بدأت الجمعة البيضاء في Hostinger؟",
         "paragraphs": [
-          "نعم، بدأت. تقول الأسئلة الشائعة الرسمية لدى Hostinger: «تستمر تخفيضات الجمعة البيضاء في Hostinger من 19 أكتوبر إلى 14 ديسمبر 2026». والصفحة العالمية بالإنجليزية تذكر التاريخ نفسه.",
-          "في 23 نوفمبر تعرض صفحة الحملة العالمية خصمًا يصل إلى 85% على استضافة الويب ويصل إلى 67% على VPS. هذه أرقام اللافتة، محسوبة على السعر الكامل لكل خطة: أما ما تدفعه فعلًا، خطة بخطة، فهو في الجداول أدناه."
+          "نعم، بدأت. تنص الأسئلة الشائعة الرسمية لدى Hostinger على أن تخفيضات الجمعة البيضاء تمتد من 19 أكتوبر إلى 14 ديسمبر 2026. وحتى 29 نوفمبر 2026 لا توجد قائمة أسعار منفصلة لـ Cyber Monday: هي الحملة نفسها مستمرة حتى 14 ديسمبر.",
+          "في قراءة 29 نوفمبر 2026 تعرض الصفحة العالمية خصمًا يصل إلى 85% على استضافة الويب و67% على VPS مع مكافأة مضاعفة رصيد Hostinger (2x credits). هذه نسب اللافتات مقارنة بالسعر الكامل، أما المبالغ الفعلية ففي الجداول أدناه."
         ]
       },
       {
@@ -317179,7 +317195,7 @@ const reviewsChunk2: unknown[] = [
           "تحاسب Hostinger الفترة كلها دفعة واحدة وتعرض السعر مقسومًا على الأشهر. ما يخرج من جيبك عند الاشتراك هو الإجمالي: أما المعادل الشهري فللمقارنة بين الخطط فقط."
         ],
         "comparisonTable": {
-          "caption": "موقع Hostinger العالمي بالإنجليزية، بالدولار الأمريكي، قُرئ في منتصف نوفمبر، على خطة 48 شهرًا. تحققنا من Cloud Startup في السلة؛ وفي الخطط الأخرى إجمالي SONAR20 هو الحساب نفسه بخصم 20% من الإجمالي.",
+          "caption": "موقع Hostinger العالمي بالدولار الأمريكي، تم التحقق منه في 29 نوفمبر 2026 لخطة 48 شهرًا. اختبرنا في السلة باقتي Premium وUnlimited (وقبلهما Cloud Startup).",
           "headers": [
             "الخطة",
             "الإجمالي دون SONAR20",
@@ -317208,9 +317224,9 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "تبيع بعض الصفحات الإقليمية خطة Single (موقع واحد، 10 GB). لم تعرضها الصفحة العالمية بالإنجليزية في 16 نوفمبر 2026، ولذلك ليست في الجداول.",
-          "الأسعار من موقع Hostinger العالمي بالإنجليزية في 16 نوفمبر 2026، بالدولار الأمريكي. قبل إدخال عنوان الفوترة أظهرت السلة ضريبة تقديرية 0%، فقد تُضاف ضريبة محلية لاحقًا. والتحويل إلى عملة أخرى تقدير فقط. إجمالي SONAR20 هو إجمالي الفترة ناقص 20%، مقرّبًا إلى أقرب سنت. أما الحساب انطلاقًا من السعر الشهري المقرّب فيعطي أقل ببضعة سنتات ولا يطابق المبلغ المخصوم.",
-          "تحققنا في السلة، دون تسجيل دخول، من Cloud Startup لمدة 48 شهرًا: انخفض الإجمالي من US$ 383.52 إلى US$ 306.82، مع سطر «Coupon savings applied: US$ 76.70». وفي الخطط الأخرى العمود هو حساب الـ 20% نفسه على الإجمالي الذي تعرضه الصفحة. تعرض السلة الخصم قبل الدفع: تحقق من سلتك."
+          "تبيع بعض المتاجر الإقليمية خطة Single (موقع واحد، 10 GB)؛ وهي غير معروضة في الصفحة العالمية بالدولار، بينما تظهر في متجر مصر (hostinger.com/eg بسعر E£39/الشهر) ومتجر المغرب (hostinger.com/ma بسعر MAD 7.99/شهر).",
+          "الأسعار في الجدول من الموقع العالمي بالدولار في 29 نوفمبر 2026 (قبل عنوان الفوترة ظهرت الضرائب US$ 0). عند إدخال SONAR20 دون تسجيل دخول، انخفضت باقة Premium لمدة 48 شهرًا من US$ 95.52 إلى US$ 76.42 (-US$ 19.10)، وانخفضت Unlimited من US$ 133.92 إلى US$ 107.14 (-US$ 26.78)؛ وفي متجر مصر انخفضت Premium لمدة 48 شهرًا من E£3,792 إلى E£3,033.60 (-E£758.40، أي E£63.20/شهريًا) مع ظهور تأكيد تطبيق القسيمة.",
+          "وفي فحصنا السابق لباقة Cloud Startup لمدة 48 شهرًا انخفض الإجمالي من US$ 383.52 إلى US$ 306.82. راجع دائمًا قيمة الخصم في سلتك قبل الدفع."
         ],
         "links": [
           {
@@ -317226,7 +317242,7 @@ const reviewsChunk2: unknown[] = [
           "في VPS مدة الحملة التي قرأناها هي 24 شهرًا، وتُحاسَب كذلك دفعة واحدة."
         ],
         "comparisonTable": {
-          "caption": "موقع Hostinger العالمي بالإنجليزية، بالدولار الأمريكي، قُرئ في منتصف نوفمبر، على خطة 24 شهرًا. وفي جميع الخطط إجمالي SONAR20 هو حساب الـ 20% على الإجمالي الذي تعرضه الصفحة.",
+          "caption": "موقع Hostinger العالمي بالدولار الأمريكي، تم التحقق منه في 29 نوفمبر 2026 لخطة 24 شهرًا.",
           "headers": [
             "الخطة",
             "الإجمالي دون SONAR20",
@@ -317261,7 +317277,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "**الدورات الأقصر.** المدة الأقصر تكلف أكثر في الشهر وتتجدد بسعر أعلى: قارن السعر الشهري وسعر التجديد في جدول التجديد أدناه. في مدد 12 و24 و48 شهرًا يُطبَّق خصم 20%؛ وفي خطط الشهر الواحد يتوقف قبول الكود على الخطة، فتحقق من سطر «Coupon applied» في السلة قبل الدفع."
+          "**المدد الأقصر واختبار الشهر الواحد.** في مدد 12 و24 و48 شهرًا يسري خصم 20%؛ وفي خطط الشهر الواحد يتوقف القبول على الخطة: في اختبار 29 نوفمبر قبلت السلة العالمية كود SONAR20 على خادم VPS KVM 2 لمدة 24 شهرًا (من US$ 210.96 إلى US$ 168.77) ولمدة شهر واحد أيضًا (من US$ 13.99 إلى US$ 11.19)، بينما قد ترفضه باقات الاستضافة المشتركة الشهرية الأساسية. تحقق دائمًا من سطر «Coupon applied» قبل الدفع."
         ]
       },
       {
@@ -317270,7 +317286,7 @@ const reviewsChunk2: unknown[] = [
           "لا ينال التجديد خصم الحملة ولا خصم الكود. قارن العمودين قبل أن تختار: فهذا هو الفرق بين ما تدفعه الآن وما ستدفعه لتواصل."
         ],
         "comparisonTable": {
-          "caption": "السعر الشهري المعلَن على موقع Hostinger العالمي في منتصف نوفمبر: سعر الحملة دون الكود، وسعر التجديد.",
+          "caption": "السعر الشهري المعلَن على موقع Hostinger العالمي في 29 نوفمبر 2026: سعر الحملة دون الكود، وسعر التجديد.",
           "headers": [
             "الخطة",
             "المعادل الشهري في الحملة، دون كود",
@@ -317315,13 +317331,13 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "**التجديد.** يسري خصم 20% من SONAR20 على الخطط الجديدة المؤهلة، وكذلك للعملاء الحاليين الذين يشترون خطة جديدة مؤهلة. أما عند تجديد خطة تملكها أصلًا، وعند تسجيل نطاق منفصل، فلا يمنح الكود أي خصم. فخطة KVM 1 لمدة 24 شهرًا مثلًا تتجدد بسعر US$ 11.99 شهريًا للمدة نفسها. لم نقرأ دورة التجديد في الخطط الأخرى. حساب التجديد كاملًا في [سعر التجديد في Hostinger و SONAR20](/ar/reviews/hostinger-renewal-sonar20-ar).",
+          "**التجديد.** يسري خصم 20% من SONAR20 على الخطط الجديدة المؤهلة (بما في ذلك للعملاء الحاليين عند شراء خطة جديدة)، ولا يشمل تجديد الخطط القائمة أو تسجيل النطاقات المنفردة. وفي فحص السلة يوم 29 نوفمبر 2026، أظهرت باقة Premium لمدة 48 شهرًا تجديدًا لمدة 12 شهرًا (US$ 10.99/شهر عالميًا وE£239/شهر في مصر)، بينما تجددت Unlimited لمدة 48 شهرًا وVPS KVM 2 لمدة 24 شهرًا. التفاصيل في [سعر التجديد في Hostinger و SONAR20](/ar/reviews/hostinger-renewal-sonar20-ar).",
           "أين تلصق الكود، خطوة بخطوة، تجده في [كوبون SONAR20 من Hostinger](/ar/reviews/hostinger-referral-code-ar)."
         ],
         "image": {
-          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en.webp",
-          "alt": "رسم بياني بأعمدة للسعر الشهري لخطط Hostinger في الفترة الأولى وعند التجديد: Premium وUnlimited وCloud Startup في الاستضافة، وKVM 1 و2 و4 و8 في VPS؛ وفي كل خطة يكلف التجديد أكثر",
-          "caption": "كل خطة في عمودين: السعر الشهري في الفترة الأولى وعند التجديد. رسم من إعداد Em Casa com Cecília، انطلاقًا من الأسعار الواردة في صفحة Hostinger.",
+          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+          "alt": "رسم بياني بالأعمدة يقارن السعر الشهري لخطط Hostinger العالمية في الفترة الأولى وعند التجديد (Premium وUnlimited وCloud Startup وVPS KVM من 1 إلى 8)، مع تنبيه للتحقق في السلة من عدد الأشهر المحصلة في كل دورة",
+          "caption": "كل خطة في عمودين: السعر الشهري في الفترة الأولى وعند التجديد على موقع Hostinger العالمي دون كوبون (اللوحة بالإنجليزية). رسم من إعداد Em Casa com Cecília.",
           "objectFit": "contain",
           "aspectRatio": 1
         }
@@ -319098,9 +319114,9 @@ const reviewsChunk2: unknown[] = [
           "وفي شراء Economy لسنة واحدة، عرضت سلة GoDaddy التجديد السنوي التالي للاستضافة بمبلغ 143.88 دولارًا، أي أكثر بـ 12 دولارًا من تجديد Premium السنوي المعروض."
         ],
         "image": {
-          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en.webp",
-          "alt": "رسم بياني بالأعمدة للسعر الشهري لخطط Hostinger في الفترة الأولى وعند التجديد: Premium وUnlimited وCloud Startup في الاستضافة، وKVM 1 و2 و4 و8 في VPS؛ وفي كل منها يكلّف التجديد أكثر",
-          "caption": "كل خطة في عمودين: السعر الشهري في الفترة الأولى وعند التجديد. الرسم من إعداد Em Casa com Cecília، استنادًا إلى الأسعار في صفحة Hostinger.",
+          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+          "alt": "رسم بياني بالأعمدة للسعر الشهري لخطط Hostinger العالمية في الفترة الأولى وعند التجديد (Premium وUnlimited وCloud Startup وVPS KVM من 1 إلى 8)، مع تنبيه للتحقق في السلة من عدد الأشهر المحصلة في كل دورة",
+          "caption": "كل خطة في عمودين: السعر الشهري في الفترة الأولى وعند التجديد على موقع Hostinger العالمي. الرسم من إعداد Em Casa com Cecília.",
           "objectFit": "contain",
           "aspectRatio": 1
         }
@@ -320182,7 +320198,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "يمنح الرمز SONAR20 خصم 20% على خطة Hostinger جديدة؛ ويُحاسَب التجديد بسعر القائمة. اطلع على تكلفة تجديد كل خطة، وعلى قواعد الاسترداد.",
     "publishedAt": "21 نوفمبر 2026",
     "publishedAtISO": "2026-11-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -320232,10 +320248,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "كم يكلف تجديد كل خطة",
         "paragraphs": [
-          "سعر البداية ينطبق على الفترة الأولى فقط؛ وبعدها يصبح سعر التجديد هو الفاتورة المستمرة. السعر المنخفض المعلن يغطي المدة التي تشتريها: 48 شهرًا في الاستضافة و24 شهرًا في VPS. وعندما تنتهي، تجدد Hostinger للمدة نفسها بالسعر الوارد في العمود الأخير."
+          "سعر الدخول ينطبق على الفترة الأولى فقط؛ وبعدها يصبح سعر التجديد هو التكلفة المستمرة. السعر المنخفض المعروض يغطي المدة المتعاقد عليها: 48 شهرًا في الاستضافة و24 شهرًا في VPS. ورغم أن بطاقة الخطة تذكر التجديد «للمدة نفسها»، تعرض السلة عدد الأشهر الفعلي الذي يُحصَّل في كل دورة — وعند اختلاف الاثنين فالعبرة بما يظهر في السلة."
         ],
         "comparisonTable": {
-          "caption": "أسعار Hostinger في 4 نوفمبر، بالدولار الأمريكي، دون كوبون.",
+          "caption": "أسعار موقع Hostinger العالمي في 29 نوفمبر 2026، بالدولار الأمريكي، دون كوبون.",
           "headers": [
             "الخطة",
             "الفترة الأولى (شهريًا)",
@@ -320296,13 +320312,13 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "حسابنا: من أسعار الجدول، يكلف تجديد Premium لمدة 48 شهرًا أخرى 527.52 دولار أمريكي (48 × 10.99)، أي أكثر من خمسة أضعاف الـ 95.52 دولار أمريكي للفترة الأولى.",
-          "قارن التكلفة الإجمالية للمدة الأولى بتكلفة التجديد للمدة التي تتوقع الاحتفاظ بالخدمة خلالها، إلى جانب الميزات التي تحتاجها. يوضح الجدول مقدار ما قد تتغير به الميزانية المستمرة؛ فتحقق من مبلغ التجديد وخيارات الدفع في حسابك قبل أن تقرر."
+          "في فحص السلة بتاريخ 29 نوفمبر 2026، أظهرت باقة Premium لمدة 48 شهرًا على الموقع العالمي عبارة «Renews after 48 months at $10.99/mo for 12 months. Cancel anytime.» (وفي متجر مصر الرسمي hostinger.com/eg بالجنيه المصري، حيث تبدأ Premium من E£79 شهريًا بإجمالي E£3,792 قبل الكوبون، ظهر نص «يُجدد الاشتراك بعد 48 شهرًا بسعر E£239 / شهر لمدة 12 شهرًا»؛ وفي المغرب /ma تُعرض Premium بسعر MAD 14.99 شهريًا وتجدد بـ MAD 46.99 شهريًا). في المقابل، أظهرت Unlimited لمدة 48 شهرًا تجديدًا لمدة 48 شهرًا، وأظهر VPS KVM 2 لمدة 24 شهرًا تجديدًا لمدة 24 شهرًا. ولأن التجديد السنوي في Hostinger ليس حاصل ضرب ثابت للسعر الشهري، تحقق دائمًا من المدة والسعر في سلتك.",
+          "قارن إجمالي الفترة الأولى بالسعر الشهري ودورة التجديد للمدة التي تنوي الاحتفاظ بالمشروع خلالها، إلى جانب الموارد المطلوبة. وتحقق من مبلغ التجديد ووسائل الدفع في قسم الاشتراكات بحسابك قبل موعد الاستحقاق."
         ],
         "image": {
-          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en.webp",
-          "alt": "رسم بياني بالأعمدة للسعر الشهري لخطط Hostinger في الفترة الأولى وعند التجديد: Premium وUnlimited وCloud Startup في الاستضافة، وKVM 1 و2 و4 و8 في VPS؛ وفي كل خطة يكلف التجديد أكثر",
-          "caption": "كل خطة في عمودين: السعر الشهري في الفترة الأولى وعند التجديد. رسم من Em Casa com Cecília، استنادًا إلى الأسعار في صفحة Hostinger.",
+          "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+          "alt": "رسم بياني بالأعمدة يقارن السعر الشهري لخطط Hostinger العالمية في الفترة الأولى وعند التجديد (Premium وUnlimited وCloud Startup وVPS KVM من 1 إلى 8)، مع تنبيه للتحقق في السلة من عدد الأشهر المحصلة في كل دورة",
+          "caption": "كل خطة في عمودين: السعر الشهري في الفترة الأولى وعند التجديد على موقع Hostinger العالمي دون كوبون (اللوحة بالإنجليزية). رسم من Em Casa com Cecília.",
           "objectFit": "contain",
           "aspectRatio": 1
         }
@@ -320339,13 +320355,13 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "كيف توقف التجديد التلقائي",
         "paragraphs": [
-          "يُوقف التجديد التلقائي خدمةً خدمةً، وتبقى الخطة تعمل حتى موعد الاستحقاق. والمسار:"
+          "يُوقف التجديد التلقائي لكل خدمة على حدة، وتظل الباقة نشطة حتى تاريخ الانتهاء. ويصف مركز مساعدة Hostinger بالإنجليزية هذا المسار:"
         ],
         "bullets": [
-          "في لوحة Hostinger، افتح ملفك الشخصي وانتقل إلى الفوترة.",
-          "افتح الاشتراكات.",
-          "ابحث عن الخدمة وأوقف المفتاح بجانبها.",
-          "اقرأ صفحة التنبيه التي تفتحها Hostinger لذلك المنتج ثم أكّد. ولإعادة التفعيل، انقر على المفتاح مرة أخرى."
+          "في لوحة Hostinger، افتح ملفك الشخصي وانتقل إلى الفوترة (Billing).",
+          "افتح الاشتراكات (Subscriptions).",
+          "ابحث عن الخدمة وانقر على إدارة (Manage).",
+          "في أسفل تفاصيل الاشتراك، انقر على إلغاء الاشتراك (Cancel subscription)، واقرأ التنبيهات ثم أكّد."
         ],
         "postParagraphs": [
           "لا يغير الإيقاف حالة الخدمة: فتبقى نشطة حتى موعد الاستحقاق ولا يُخصم منها مرة أخرى. أما ما خُصم بالفعل فلا يعود بهذه الطريقة؛ فللاسترداد قاعدته الخاصة، في القسم التالي. وفي الخطة الشهرية التي لها فاتورة غير مدفوعة، تُلغى الفاتورة وينتهي الاشتراك عند إغلاق الدورة. ومع فاتورة مدفوعة جزئيًا أو أرصدة مطبّقة أو دورة سنة أو أكثر، قد تحتاج إلى التحدث مع الدعم عبر مساعد الذكاء الاصطناعي في Hostinger.",
@@ -320402,7 +320418,7 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "ما هو كوبون Hostinger؟ كوبون Hostinger هو SONAR20، ويمنح خصم 20% على الفترة الأولى من عملية شراء جديدة مؤهلة: أدخل الرمز في حقل «Have a coupon code?» في السلة وتحقق من سطر «Coupon applied» قبل الدفع. يُحاسَب التجديد بسعر القائمة دون خصم.",
           "هل يعمل كوبون Hostinger عند التجديد؟ لا: يمنح SONAR20 خصم 20% على عملية شراء جديدة، ويُحاسَب التجديد بسعر القائمة. ويشرح قسم SONAR20 أين يدخل الرمز.",
-          "كيف ألغي التجديد التلقائي في Hostinger؟ من الفوترة ثم الاشتراكات، أوقف مفتاح الخدمة؛ وتبقى نشطة حتى موعد الاستحقاق. والخطوات في قسم كيفية الإيقاف.",
+          "كيف ألغي التجديد التلقائي في Hostinger؟ بحسب شرح مركز مساعدة Hostinger بالإنجليزية، افتح الفوترة ثم الاشتراكات، وادخل إلى إدارة بجانب الخدمة واختر إلغاء الاشتراك؛ وتبقى الخدمة نشطة حتى موعد الاستحقاق. الخطوات في قسم كيفية الإيقاف.",
           "هل تستردّ Hostinger مبلغ التجديد؟ نعم، خلال 30 يومًا من الخصم، في الاستضافة وVPS KVM المؤهلتين؛ ولا استرداد لتجديد النطاق. والاستثناءات في قسم الاسترداد.",
           "متى تخصم Hostinger التجديد التلقائي؟ في الخطة السنوية قبل 14 يومًا من الاستحقاق؛ وفي الشهرية في يوم الاستحقاق. وللنطاق موعده الخاص، في القسم عن موعد خصم Hostinger.",
           "ماذا يحدث إن انتهت خطتي في Hostinger؟ تتوقف المواقع عن العمل، كما تحذّر بطاقة الخطة. ولتفادي ذلك، جدد قبل موعد الاستحقاق أو أبقِ التجديد التلقائي مفعّلًا."
@@ -320446,7 +320462,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Hostinger على Trustpilot (نوفمبر 2026): تقييم TrustScore بدرجة 4.6 من 74,384 مراجعة، وتم الرد على 99% من المراجعات السلبية، والفوترة والتجديد من أبرز الشكاوى. اطلع على كيفية إيقاف التجديد.",
     "publishedAt": "21 نوفمبر 2026",
     "publishedAtISO": "2026-11-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -320613,17 +320629,17 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "كيف توقف التجديد التلقائي",
         "paragraphs": [
-          "بحسب مركز مساعدة Hostinger، المسار هو:"
+          "يصف مركز مساعدة Hostinger بالإنجليزية هذا المسار:"
         ],
         "bullets": [
-          "في حسابك، افتح ملفك الشخصي وانتقل إلى الفوترة.",
-          "اختر الاشتراكات.",
-          "ابحث عن الخدمة التي تريد تحديثها.",
-          "انقر على المفتاح بجانبها. تُفتح صفحة بالمخاطر والتحذيرات الخاصة بنوع المنتج.",
-          "راجع المعلومات وأكّد اختيارك."
+          "في حسابك، افتح ملفك الشخصي وانتقل إلى الفوترة (Billing).",
+          "اختر الاشتراكات (Subscriptions).",
+          "ابحث عن الخدمة التي تريد تعديلها وانقر على إدارة (Manage).",
+          "في أسفل تفاصيل الاشتراك، انقر على إلغاء الاشتراك (Cancel subscription).",
+          "راجع التنبيهات الخاصة بنوع المنتج وأكّد اختيارك."
         ],
         "postParagraphs": [
-          "مع إيقاف الخيار، يبقى المنتج نشطًا حتى تاريخ الانتهاء. ولإعادة تفعيله، انقر على المفتاح نفسه مرة أخرى. والإيقاف لا يسترد مبالغ سبق خصمها. وقد تتغير أسماء القوائم، فابحث عن خيار التجديد التلقائي في قسم الفوترة."
+          "بعد إلغاء التجديد التلقائي، يبقى المنتج نشطًا حتى تاريخ الانتهاء دون خصم جديد. ولا يؤدي هذا الإجراء إلى استرداد المبالغ التي سبق تحصيلها. وقد تتغير أسماء القوائم، فابحث عن إدارة الاشتراكات في قسم الفوترة."
         ]
       },
       {
@@ -320664,7 +320680,7 @@ const reviewsChunk2: unknown[] = [
           "هل مراجعات Hostinger على Trustpilot موثوقة؟ الصفحة موثّقة الملكية وتديرها الشركة التي تدعو العملاء إلى المراجعة. وفي عينتنا كانت 78 من أحدث 100 مراجعة بخمس نجوم مدعوّة، و92 من أحدث 100 مراجعة بنجمة واحدة عفوية. وتقول Trustpilot إنها لا تتحقق من المراجعات واحدة واحدة.",
           "مم يشتكي عملاء Hostinger على Trustpilot؟ بين 86 شكوى في أحدث 100 مراجعة بنجمة واحدة، كانت المحاور الرئيسية دعم الذكاء الاصطناعي وتعذّر الوصول إلى شخص (نحو 45) والفوترة والتجديد (نحو 38) والنطاقات (نحو 27).",
           "هل ترد Hostinger على المراجعات السلبية؟ نعم. تقول الصفحة إن الشركة ترد على 99% من المراجعات السلبية، في المتوسط في أقل من يوم، وقد تستخدم الذكاء الاصطناعي في الردود. وفي عينتنا كان لـ 80 من 86 شكوى ردّ.",
-          "كيف أوقف التجديد التلقائي في Hostinger؟ في ملفك الشخصي افتح الفوترة ثم الاشتراكات، وابحث عن الخدمة وانقر على المفتاح بجانبها. راجع التحذيرات وأكّد. ويبقى المنتج نشطًا حتى تاريخ الانتهاء.",
+          "كيف أوقف التجديد التلقائي في Hostinger؟ بحسب شرح مركز مساعدة Hostinger بالإنجليزية، افتح الفوترة من ملفك الشخصي ثم الاشتراكات، وانقر على إدارة بجانب الخدمة واختر إلغاء الاشتراك ثم أكّد. ويبقى المنتج نشطًا حتى تاريخ الانتهاء.",
           "هل يعمل SONAR20 لمن هم عملاء لدى Hostinger بالفعل؟ نعم، في عملية شراء جديدة: إن كان لديك حساب واشتريت خطة أو منتجًا جديدًا، فلك الخصم 20% أيضًا، باستثناء تسجيل النطاقات. أما تجديد خطة لديك فيُحاسَب بسعر القائمة، دون خصم."
         ]
       }
@@ -320694,7 +320710,7 @@ const reviewsChunk2: unknown[] = [
     "decision": {
       "takeIf": [
         "كنت ستستخدم Trustpilot نقطة بداية فقط وتقرأ الردود وأكثر الشكاوى ذكرًا في الصفحة قبل الشراء",
-        "ستبقي التجديد التلقائي تحت السيطرة، مع تدوين تاريخ الانتهاء وإبقاء مفتاح الاشتراكات في متناولك"
+        "ستبقي التجديد التلقائي تحت السيطرة، مع تدوين تاريخ الانتهاء ومتابعة قائمة الاشتراكات"
       ],
       "skipIf": [
         "أردت أن تقرر بالتقييم وحده، دون النظر إلى نوع الشكاوى أو كيفية بناء التقييم",

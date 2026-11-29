@@ -179,9 +179,9 @@
         "GoDaddyのカートでは、Economyの次の年間更新料はUS$143.88と表示されています。Premiumの年間更新料US$131.88よりUS$12高くなります。長期契約の将来の更新料は、実際の更新前に改めて確認してください。"
       ],
       "image": {
-        "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ja.webp",
-        "alt": "Hostinger のプランの月額を、最初の期間と更新で比べた棒グラフ。ホスティングは Premium、Unlimited、Cloud Startup、VPS は KVM 1、2、4、8で、どのプランも更新のほうが高い",
-        "caption": "各プランを2本の棒で表示：最初の期間と更新の月額。Hostinger のページの料金をもとにした Em Casa com Cecília の図。",
+        "src": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-ja.webp",
+        "alt": "Hostinger グローバルサイトのプラン月額（米ドル）を初回期間と更新時で比べた棒グラフ（Premium、Unlimited、Cloud Startup、VPS KVM 1〜8）。1回の更新で何か月分請求されるかはカートで確認するよう案内",
+        "caption": "各プランを2本の棒で表示：Hostinger グローバルサイト（米ドル）の初回期間と更新時の月額。Em Casa com Cecília の図。",
         "objectFit": "contain",
         "aspectRatio": 1
       }

@@ -67,7 +67,12 @@ chamar de cupom; 20% só no primeiro período e sem somar com outros cupons.
 
 **Agentes de IA (21/10/2026).** São quatro briefings em 10 idiomas: [[openclaw-hostinger-gerenciado-ou-vps]], [[melhor-vps-para-openclaw]], [[openclaw-ou-hermes-agent]] e [[paperclip-ai-hostinger]].
 
-**Hostinger ou GoDaddy (06/11/2026).** [[hostinger-ou-godaddy]] sai nos 10 idiomas (`translationKey` `hostinger-ou-godaddy`). Fora do PT, os preços são os do mercado internacional em dólar e a comparação usa o Premium, porque o Single não existe no site internacional.
+**Hostinger ou GoDaddy (06/11/2026).** [[hostinger-ou-godaddy]] sai nos 11 idiomas (`translationKey` `hostinger-ou-godaddy`). Fora do PT, os preços da comparação com a GoDaddy são os do mercado internacional em dólar (com quadros `-barras-` próprios em `US$`) e usam o Premium, porque o Single não existe no site internacional.
+
+**Vitrines regionais, renovação de 12 meses e cancelamento (reforço de 29/11/2026, [[hostinger-reforco-fatos-2911]]).**
+- **Escada de moeda por idioma:** vitrines regionais oficiais em `/br` (`BRL`), global (`USD`), `/es` (`EUR`) + `/mx` (`MXN`), `/fr` (`EUR`), `/de` (`EUR`), `/it/hosting` e `/it/vps` (`EUR` — `/it/hosting-web` dá erro e `/it/hosting-vps` dá `404`), `/jp` (`JPY`, sem banner de Black Friday na home), `/kr` (`KRW`), `/hk` (`zh-CN` em `CNY`; `/tw` e `/cn` dão `404`, então `zh-hant` usa o global em `USD`) e `/eg` (`E£`) + `/ma` (`MAD`) como referências árabes ao lado do global em `USD`.
+- **Ciclo real da renovação no carrinho:** o card da vitrine fala em "pelo mesmo período", mas em todas as vitrines testadas em `29/11/2026` o `Single` e o `Premium` de 48 meses renovaram **a cada 12 meses** (`R$ 23,99/mês` e `R$ 38,99/mês` no `/br`; `$10.99/mo` no global), enquanto o `Unlimited` de 48 meses renovou por 48 meses e o `VPS KVM 2` de 24 meses por 24 meses. Nunca multiplicar mensalidade por `12` ou `48` (regra de 19/11).
+- **Cancelamento da renovação automática:** pela ajuda oficial em inglês (`support/1583234`, atualizada em nov/2026), o caminho é `Perfil → Faturamento → Assinaturas → Gerenciar → Cancelar assinatura` (`Manage → Cancel subscription`). A página em português (`br/support/1583234`) seguia defasada havia 7 meses (mostrando `Faturas → Serviços → três pontinhos`).
 - Ninguém do site usa OpenClaw, Hermes ou Paperclip.
 - O OpenClaw e o Hermes gerenciados trazem créditos de IA. O Paperclip gerenciado não traz: o cliente usa as próprias chaves.
 

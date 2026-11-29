@@ -34,7 +34,7 @@
   "metaDescription": "Der Code SONAR20 gibt 20 % Rabatt auf einen neuen Hostinger-Tarif; die Verlängerung läuft zum Tabellenpreis. Preise je Tarif und Erstattung im Überblick.",
   "publishedAt": "5. November 2026",
   "publishedAtISO": "2026-11-05",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -84,21 +84,21 @@
     {
       "heading": "Was die Verlängerung jedes Tarifs kostet",
       "paragraphs": [
-        "Der Einstiegspreis gilt nur für den ersten Zeitraum; danach zählt die Rechnung der Verlängerung. Der niedrige Preis im Schaufenster deckt die gebuchte Laufzeit ab, 48 Monate beim Hosting und 24 beim VPS. Danach verlängert Hostinger um dieselbe Laufzeit zu dem Preis aus der letzten Spalte."
+        "Der Einstiegspreis gilt nur für den ersten Zeitraum; danach zählt der Tarif der Verlängerung. Der niedrige Schaufensterpreis deckt die gebuchte Laufzeit ab, 48 Monate beim Hosting und 24 beim VPS. Auf der Tarifkarte steht zwar eine Verlängerung „für denselben Zeitraum“, doch der Warenkorb zeigt, wie viele Monate pro Zyklus tatsächlich abgerechnet werden — und wenn beides voneinander abweicht, gilt die Anzeige im Warenkorb."
       ],
       "postParagraphs": [
-        "Unsere Rechnung: Wer den Premium-Tarif um weitere 48 Monate verlängert, zahlt nach den Tabellenpreisen 527,52 US$, mehr als das Fünffache der 95,52 US$ aus dem ersten Zeitraum.",
-        "Vergleichen Sie die Gesamtkosten der ersten Laufzeit mit denen der Verlängerung für den gewünschten Zeitraum und prüfen Sie die benötigten Funktionen. Die Tabelle zeigt, wie stark sich das Budget ändern kann. Kontrollieren Sie vor der Entscheidung den Verlängerungsbetrag und die Zahlungsoptionen in Ihrem Konto."
+        "Im Warenkorbtest vom 29. November 2026 zeigte der Premium-Plan mit 48 Monaten auf der deutschen Seite die Zeile „Verlängert sich nach 48 Monaten zum Preis von 9,99 €/Mon. für 12 Monate. Jederzeit kündbar.“ (und auf der globalen Seite in US-Dollar „Renews after 48 months at $10.99/mo for 12 months“). Dagegen verlängerte sich Unlimited (48 Monate) um 48 Monate und der VPS KVM 2 (24 Monate) um 24 Monate. Da der Jahrespreis bei Hostinger kein bloßes Vielfaches eines anderen Monatszyklus ist, prüfen Sie stets die genaue Laufzeit im Warenkorb.",
+        "Vergleichen Sie den Gesamtbetrag des ersten Zeitraums mit dem Monatspreis und dem Zyklus der Verlängerung sowie den benötigten Funktionen. Prüfen Sie vor der Entscheidung den Verlängerungsbetrag und die Zahlungsarten in Ihrem Konto."
       ],
       "image": {
-        "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-de.webp",
-        "alt": "Balkendiagramm mit dem Monatspreis der Hostinger-Tarife im ersten Zeitraum und in der Verlängerung: Premium, Unlimited und Cloud Startup beim Hosting sowie KVM 1, 2, 4 und 8 beim VPS; bei allen ist die Verlängerung teurer",
-        "caption": "Jeder Tarif in zwei Balken: der Monatspreis im ersten Zeitraum und in der Verlängerung. Grafik von Em Casa com Cecília, nach den Preisen auf der Hostinger-Seite.",
+        "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-de-v2.webp",
+        "alt": "Balkendiagramm mit dem Monatspreis der Tarife auf Hostinger Deutschland in Euro im ersten Zeitraum und bei Verlängerung (Premium, Unlimited, Cloud Startup sowie VPS KVM 1 bis 8), mit dem Hinweis, im Warenkorb die abgerechneten Monate pro Zyklus zu prüfen",
+        "caption": "Jeder Tarif in zwei Balken: Monatspreis im ersten Zeitraum und bei Verlängerung auf Hostinger Deutschland (EUR), ohne Gutschein. Grafik von Em Casa com Cecília.",
         "objectFit": "contain",
         "aspectRatio": 1
       },
       "comparisonTable": {
-        "caption": "Hostinger-Preise vom 4. November, in US-Dollar, ohne Gutschein.",
+        "caption": "Preise auf Hostinger Deutschland (hostinger.com/de) am 29. November 2026, in Euro vor Steuern, ohne Gutschein.",
         "headers": [
           "Tarif",
           "Erster Zeitraum (pro Monat)",
@@ -109,52 +109,52 @@
         "rows": [
           [
             "[Premium](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)",
-            "1,99 US$",
+            "1,99 €",
             "48 Monate",
-            "95,52 US$",
-            "10,99 US$"
+            "95,52 €",
+            "9,99 €"
           ],
           [
             "[Unlimited](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)",
-            "2,79 US$",
+            "2,79 €",
             "48 Monate",
-            "133,92 US$",
-            "16,99 US$"
+            "133,92 €",
+            "16,99 €"
           ],
           [
             "[Cloud Startup](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20)",
-            "7,99 US$",
+            "7,99 €",
             "48 Monate",
-            "383,52 US$",
-            "25,99 US$"
+            "383,52 €",
+            "23,99 €"
           ],
           [
             "[VPS KVM 1](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-            "6,49 US$",
+            "5,49 €",
             "24 Monate",
-            "155,76 US$",
-            "11,99 US$"
+            "131,76 €",
+            "11,99 €"
           ],
           [
             "[VPS KVM 2](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-            "8,79 US$",
+            "7,79 €",
             "24 Monate",
-            "210,96 US$",
-            "14,99 US$"
+            "186,96 €",
+            "14,99 €"
           ],
           [
             "[VPS KVM 4](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-            "12,99 US$",
+            "10,99 €",
             "24 Monate",
-            "311,76 US$",
-            "28,99 US$"
+            "263,76 €",
+            "27,99 €"
           ],
           [
             "[VPS KVM 8](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20)",
-            "25,99 US$",
+            "21,99 €",
             "24 Monate",
-            "623,76 US$",
-            "49,99 US$"
+            "527,76 €",
+            "49,99 €"
           ]
         ]
       }
@@ -191,13 +191,13 @@
     {
       "heading": "So schalten Sie die automatische Verlängerung aus",
       "paragraphs": [
-        "Die automatische Verlängerung schalten Sie Dienst für Dienst aus, und der Tarif läuft bis zum Ablauf weiter. So geht es:"
+        "Die automatische Verlängerung wird pro Dienst abgeschaltet, und der Tarif bleibt bis zum Ablaufdatum aktiv. Das englischsprachige Hilfecenter von Hostinger beschreibt diesen Weg:"
       ],
       "bullets": [
-        "Öffnen Sie im Hostinger-Dashboard Ihr Profil und gehen Sie zu Abrechnung.",
-        "Öffnen Sie Abonnements.",
-        "Suchen Sie den Dienst und schalten Sie den Schalter daneben aus.",
-        "Lesen Sie die Hinweisseite, die Hostinger für das Produkt öffnet, und bestätigen Sie. Zum Wiedereinschalten klicken Sie einfach erneut auf den Schalter."
+        "Öffnen Sie im Hostinger-Panel Ihr Profil und gehen Sie zu Abrechnung (Billing).",
+        "Öffnen Sie Abonnements (Subscriptions).",
+        "Suchen Sie den Dienst und klicken Sie auf Verwalten (Manage).",
+        "Klicken Sie unten in den Abonnementdetails auf Abonnement kündigen (Cancel subscription), lesen Sie die Hinweise und bestätigen Sie."
       ],
       "postParagraphs": [
         "Das Ausschalten ändert den Status des Dienstes nicht: Er bleibt bis zum Ablauf aktiv und wird nicht erneut belastet. Was schon abgebucht wurde, kommt auf diesem Weg nicht zurück; für die Erstattung gelten eigene Regeln, im nächsten Kapitel. Bei einem Monatstarif mit offener Rechnung wird die Rechnung storniert, und das Abonnement endet am Ende des Zyklus. Bei teilweise bezahlter Rechnung, angewendeten Guthaben oder einer Laufzeit von einem Jahr oder mehr kann der Weg über den Support nötig sein, über den KI-Assistenten von Hostinger.",
@@ -254,7 +254,7 @@
       "bullets": [
         "Wie lautet der Hostinger-Gutscheincode? Der Hostinger-Gutscheincode ist SONAR20, mit 20 % Rabatt auf den ersten Zeitraum eines berechtigten Neukaufs: Geben Sie den Code im Warenkorb in das Feld „Have a coupon code?“ ein und prüfen Sie vor dem Bezahlen die Zeile „Coupon applied“. Die Verlängerung läuft zum Tabellenpreis, ohne Rabatt.",
         "Gilt der Hostinger-Gutschein bei der Verlängerung? Nein: SONAR20 gibt 20 % auf einen Neukauf, die Verlängerung läuft zum Tabellenpreis. Das Kapitel zu SONAR20 erklärt, wo der Code gilt.",
-        "Wie kündige ich die automatische Verlängerung bei Hostinger? Schalten Sie unter Abrechnung und Abonnements den Schalter des Dienstes aus; er bleibt bis zum Ablauf aktiv. Die Schritte stehen im Kapitel zum Ausschalten.",
+        "Wie kündige ich die automatische Verlängerung bei Hostinger? Laut dem englischsprachigen Hilfecenter von Hostinger öffnen Sie Abrechnung und dann Abonnements, klicken beim Dienst auf Verwalten und wählen Abonnement kündigen; der Tarif bleibt bis zum Ablauf aktiv. Die Schritte stehen im entsprechenden Kapitel.",
         "Erstattet Hostinger die Verlängerung? Ja, innerhalb von 30 Tagen ab der Abbuchung, beim berechtigten Hosting und beim VPS KVM; die Domain-Verlängerung wird nicht erstattet. Die Ausnahmen stehen im Kapitel zur Erstattung.",
         "Wann bucht Hostinger die automatische Verlängerung ab? Beim Jahrestarif 14 Tage vor Ablauf, beim Monatstarif am Ablauftag. Die Domain hat eine eigene Frist, im Kapitel zur Abbuchung.",
         "Was passiert, wenn der Hostinger-Tarif abläuft? Die Websites gehen offline, wie der Hinweis auf der Karte des Tarifs warnt. Damit es nicht so weit kommt, verlängern Sie vor dem Ablauf oder lassen die automatische Verlängerung eingeschaltet."
