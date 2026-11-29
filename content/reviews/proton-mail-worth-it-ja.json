@@ -1,0 +1,285 @@
+{
+  "id": 1601,
+  "slug": "proton-mail-worth-it-ja",
+  "locale": "ja",
+  "translationKey": "proton-mail-vale-a-pena",
+  "title": "Proton Mailは価値がある？無料プランでできること、Mail Plusにお金を払うとき、Gmailとの併用法",
+  "seoTitle": "Proton Mailは価値がある？無料、Mail Plus、Gmail",
+  "type": "購入ガイド",
+  "category": "guias-praticos-utilidade",
+  "reviewKind": "guia",
+  "author": {
+    "name": "Cecília Mauad",
+    "slug": "cecilia-mauad",
+    "role": "Em Casa com Cecília",
+    "initials": "CM",
+    "url": "/sobre"
+  },
+  "authors": [
+    {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "Edição e análise",
+      "initials": "BL"
+    }
+  ],
+  "description": "無料のProton Mailが1 GBとアドレス1つでできること、Mail Plusにお金を払う4つの理由、更新料、そしてProtonをGmailと併用する方法をまとめました。",
+  "metaDescription": "Proton Mailは価値がある？無料プランでできること、Mail Plusでしか使えない機能、更新料、Gmailとの併用法を確認できます。",
+  "publishedAt": "2026年11月29日",
+  "publishedAtISO": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "draft": false,
+  "isNew": false,
+  "hideFromPortugueseListings": true,
+  "image": "/images/reviews/proton/proton-mail-vale-a-pena-hero-ja.webp",
+  "imageAlt": "ノートパソコンに置いた手と、隅にProton Mailのアイコンがある、Proton公式の写真。表紙には「Proton Mailは価値がある？」とあります。",
+  "imageFit": "contain",
+  "imageAspect": "landscape",
+  "pros": [],
+  "cons": [],
+  "cta": {
+    "text": "Mail Plusの12か月プランは一括請求で、1年目より高い金額で自動更新されます。通貨と合計額は決済時に確認してください。",
+    "label": "Proton Mailのプランを見る",
+    "url": "https://go.getproton.me/SH39L",
+    "sponsored": true
+  },
+  "affiliate": "proton",
+  "editorialNote": "Brunoは無料のProton Mailを使っており、Mail Plusを使ったメンバーはいません。アフィリエイトリンクで、紹介料を受け取る場合があります。",
+  "contentSections": [
+    {
+      "heading": "結論",
+      "paragraphs": [
+        "はい、Googleの外で暗号化されたメールを使いたい人には向いています。無料のProton Mailは1 GBとアドレス1つで、Brunoは10年近くメインのメールとして使っています。独自ドメイン、複数のアドレス、パソコンのメールソフトが必要なら、Mail Plusが見合います。Googleに頼っている人はGmailのままか両方を併用すれば十分で、その方法はGmailの章で説明します。"
+      ]
+    },
+    {
+      "heading": "無料プランでできることと、つまずく場所",
+      "paragraphs": [
+        "無料のProton Mailは期限つきのお試しではありません。Protonは、容量と機能に上限はあるものの無料プランを常に提供すると述べています。最初につまずくのは、アドレスが1つだけであること、1日のメッセージ数の上限、パソコン用のメールソフトがないことです。Brunoの使い方では容量が最後に厳しくなり、次の章で紹介します。",
+        "表では、無料プランをメール専用の有料プランであるMail Plusと並べました。"
+      ],
+      "comparisonTable": {
+        "caption": "Protonのプランのページにある、Proton FreeとMail Plus。",
+        "headers": [
+          "機能",
+          "Proton Free",
+          "Mail Plus"
+        ],
+        "rows": [
+          [
+            "メールの容量",
+            "最大1 GB",
+            "15 GB"
+          ],
+          [
+            "アドレス数",
+            "1",
+            "10"
+          ],
+          [
+            "独自ドメイン",
+            "なし",
+            "1"
+          ],
+          [
+            "1日のメッセージ数",
+            "150",
+            "無制限"
+          ],
+          [
+            "フォルダ、ラベル、フィルター",
+            "フォルダ3、ラベル3、フィルター1",
+            "無制限"
+          ],
+          [
+            "hide-my-emailエイリアス",
+            "10",
+            "10"
+          ],
+          [
+            "Outlook、Thunderbirdなどのソフト（Bridge）",
+            "不可",
+            "可"
+          ],
+          [
+            "自動返信と自動転送",
+            "不可",
+            "可"
+          ],
+          [
+            "デスクトップアプリ",
+            "14日間のお試し",
+            "可"
+          ],
+          [
+            "Gmailからの取り込み（Easy Switch）",
+            "可",
+            "可"
+          ],
+          [
+            "パスワードで保護するメール",
+            "可",
+            "可"
+          ],
+          [
+            "サポート",
+            "優先なし",
+            "優先"
+          ]
+        ]
+      },
+      "postParagraphs": [
+        "Protonによると、無料アカウントは500 MBで始まり、プライバシー機能を知る、アプリをダウンロードするといった短いタスクの一覧を最初の数日で終えると1 GBになります。このルールは新規アカウントが対象なので、最初の1週間のうちにタスクを済ませてください。",
+        "1日150通の上限は、人に宛てて書く使い方なら十分です。大きなリストに招待状やお知らせを送る人は上限にぶつかり、その用途には別のサービスが必要です。"
+      ]
+    },
+    {
+      "heading": "10年近く無料プランを使ってきたBrunoの使い方",
+      "paragraphs": [
+        "実際に使っています。この章を書いているのはBrunoです。私は無料のProton Mailを10年近く、メインのメールとして、また銀行や証券会社のように気を配りたいアカウントで使っています。使うのはパソコンのブラウザだけで、スマートフォンのアプリは使いません。",
+        "その間、1 GBがいっぱいになったことは一度もありません。この文章を書いた日、アカウントの使用量は260 MBで、保存されたスレッドは数千件ありました。銀行や証券会社のメッセージはフォルダとラベルで分けています。",
+        "当サイトで検証したわけではなく、経験則です。容量を食うのはメッセージの文面ではなく、写真やPDFなどの添付ファイルです。メールでファイルを多く受け取る人は、1 GBにずっと早く届きます。"
+      ],
+      "image": {
+        "src": "/images/reviews/proton/proton-mail-vale-a-pena-caixa-1gb.webp",
+        "alt": "ブラウザで開いた無料のProton Mailの受信トレイ。差出人、件名、フォルダ名は消してあり、拡大した容量バーには1 GB中260.77 MBと表示されています。",
+        "caption": "無料プランでのBrunoの受信トレイ。差出人、件名、フォルダは消してあります。",
+        "objectFit": "contain",
+        "aspectRatio": 0.9426
+      }
+    },
+    {
+      "heading": "Mail Plusにお金を払うとき",
+      "paragraphs": [
+        "Proton Mailにお金を払う決め手は、容量であることはまれです。状況は4つあり、1つ当てはまればMail Plusが見合います。",
+        "**独自ドメイン。** hello@yourname.comのように自分の名前入りのアドレスを使うには、無料では足りません。Mail Plusはドメインを1つ使えます。",
+        "**複数のアドレス。** 無料はアドレスが1つだけです。Mail Plusは10個で、個人用と仕事用を同じ受信トレイで分けられます。サイトの登録用なら、無料のエイリアスで足ります。",
+        "**パソコンのメールソフト。** OutlookやThunderbirdでProton Mailを読むにはProtonのBridgeを使い、これは有料プランの機能です。無料では、Protonのデスクトップアプリは14日間のお試しだけで、その後はブラウザになります。",
+        "**15 GB。** 添付ファイルを何年も保管する人や、大きなGmailのメールボックスを取り込む人には意味があります。この容量はProton Driveと共有です。"
+      ],
+      "comparisonTable": {
+        "caption": "2026年11月29日時点、Protonのプランのページにある米ドルの価格と、更新時の金額。",
+        "headers": [
+          "プラン",
+          "最初の期間",
+          "更新"
+        ],
+        "rows": [
+          [
+            "Mail Plus、月払い",
+            "$4.99",
+            "毎月$4.99"
+          ],
+          [
+            "Mail Plus、12か月",
+            "$29.88",
+            "12か月ごとに$47.88"
+          ],
+          [
+            "Proton Unlimited、12か月",
+            "$77.88",
+            "12か月ごとに$119.88"
+          ]
+        ]
+      },
+      "postParagraphs": [
+        "12か月プランは一括請求で、更新は自動です。表の価格での当サイトの計算では、12か月プランで2年間は$77.76、月払いで同じ2年間は$119.76です。",
+        "Protonの有料VPN、パスワードマネージャー、クラウドも使いたい人はUnlimitedを見てください。Protonでは、1つのアカウントにPlusプランを2つ組み合わせられないためです。詳しい計算は[Proton Unlimitedは価値がある？](/ja/reviews/proton-unlimited-worth-it-ja)にあります。"
+      ]
+    },
+    {
+      "heading": "Proton MailかGmailか：乗り換えるか、両方使うか",
+      "paragraphs": [
+        "一度に選ぶ必要はありません。Gmailは残して、銀行、書類、大事なアカウントなど機密性の高いものだけをProtonに移せます。",
+        "Protonでは、同社の説明どおりProtonアカウント同士でエンドツーエンド暗号化が働き、無料でもエイリアスを10個使えます。エイリアスは、届いたメールを自分の受信トレイに転送しつつ本当のアドレスを隠す、身代わりのアドレスです。Protonは、ビジネスモデルが広告に基づいていないと述べています。Gmailは、Googleによるとメール、Googleドライブ、Googleフォトで15 GBを分け合い、同じアカウントの書類や写真とつながっています。",
+        "Protonでは、メッセージ本文の検索はオフの状態で始まります。オンにするとProton Mailがブラウザやスマートフォンの中に索引を作り、端末ごとに索引が必要です。索引がないと、検索は件名、差出人、フォルダ、日付だけを見ます。古いメッセージを本文でよく探す人は、最初に違いを感じます。"
+      ],
+      "postParagraphs": [
+        "少しずつ移すために、Protonには無料に含まれるEasy Switchがあります。Gmailのメッセージ、連絡先、カレンダーを取り込み、アカウントを接続して、Gmailのアドレス宛のメールをProton Mailの中で受け取り、返信できるようにします。取り込みでは、Protonアカウントの空き容量の80%が埋まるまで、新しいメッセージから順に入れます。",
+        "80%のルールだと、すでに1 GBで空の無料アカウントには約800 MB、できたばかりの500 MBのアカウントには約400 MBが入ります。いっぱいのGmailは、新しい部分だけが移ります。Mail Plusでは同じルールで約12 GBです。"
+      ]
+    },
+    {
+      "heading": "Proton Mailは安全？",
+      "paragraphs": [
+        "Protonアカウント同士のやり取りでは安全だと、Protonは述べています。メッセージはエンドツーエンドで暗号化され、アカウントに保管されたメッセージはProtonがゼロアクセス暗号化と呼ぶ方式で守られ、同社は自分たちは読めないとしています。Protonはスイスに本社を置き、Mailアプリのソースコードは公開され、外部の専門家による監査を受けていると述べています。",
+        "限界は、Protonを使っていない相手へのメールにあります。その場合、パスワードを設定したときだけエンドツーエンドで暗号化されます。書くときに鍵のアイコンを押してパスワードを決め、そのパスワードをスマートフォンのメッセージなど別の経路で相手に伝えます。メッセージの有効期限は最長28日で、受け取った人は最大5回返信できます。この機能は無料プランにもあります。",
+        "パスワードがなければ、誰かのGmailやOutlook宛のメールは通常のメールとして送られます。機密性の高い書類にはパスワードを使ってください。"
+      ],
+      "image": {
+        "src": "/images/reviews/proton/proton-mail-vale-a-pena-cadeado-senha.webp",
+        "alt": "ブラウザで開いたProton Mailの新規メッセージ画面。下のバーの鍵のボタンで、Protonを使っていない相手宛のメッセージをパスワードで保護できます。",
+        "caption": "新規メッセージ画面の鍵のボタン。Protonを使っていない相手へのメールにパスワードをかけるのはここです。",
+        "objectFit": "contain",
+        "aspectRatio": 4.2299
+      }
+    },
+    {
+      "heading": "無料で足りる人、払う人、Gmailのままの人",
+      "paragraphs": [
+        "判断は、毎日何が必要かで決まります。"
+      ],
+      "bullets": [
+        "**自分用の非公開メールがほしい：** 無料で足ります。Brunoがそうです。",
+        "**独自ドメイン、複数のアドレス、OutlookやThunderbirdが必要：** Mail Plusです。12か月プランでは、見ておくべきは更新時の金額です。",
+        "**有料のVPN、パスワード、クラウドもほしい：** すべてを1つのアカウントにまとめるUnlimitedです。",
+        "**Googleの容量と、メールにつながった写真や書類に頼っている：** Gmailのままにして、機密性の高いものにだけProtonを使います。"
+      ],
+      "emphasis": "Proton Mailにお金を払う決め手は、ほとんど容量ではありません。独自ドメイン、2つ目のアドレス、パソコンのメールソフトです。アドレス1つなら、無料で足ります。",
+      "postParagraphs": [
+        "入力するクーポンやコードはありません。ボタンは当サイトの提携リンクでProton Mailのプランを開きます。リンクのルールは[当サイトのProtonのページ](/ja/coupons/proton)にあります。"
+      ],
+      "links": [
+        {
+          "label": "Proton Mailのプランを見る",
+          "href": "https://go.getproton.me/SH39L",
+          "sponsored": true
+        }
+      ]
+    },
+    {
+      "heading": "よくある質問",
+      "bullets": [
+        "Proton Mailは無料ですか？ はい。無料プランにお試し期間はなく、1 GBとアドレス1つが使えます。何が制限されるかは無料プランの章にあります。",
+        "Proton MailはGmailより優れていますか？ 何を重視するかによります。ProtonにはProtonアカウント同士のエンドツーエンド暗号化があり、Gmailは無料で15 GBが使え、書類や写真と同じアカウントにあります。Gmailの章で見たように、両方を併用できます。",
+        "Proton MailはOutlookやThunderbirdで使えますか？ 有料プランのみ、Proton Mail Bridge経由で使えます。無料では、Protonのデスクトップアプリは14日間のお試しだけで、その後パソコンではブラウザでアクセスします。",
+        "Proton Mailで独自ドメインは使えますか？ はい、ドメインを1つ使えるMail Plusからです。無料では使えません。",
+        "契約して解約すると返金されますか？ Protonは、Protonに直接申し込んだ契約に限り、最初の購入から30日間の返金を1ユーザーにつき1回認めています。"
+      ]
+    }
+  ],
+  "decision": {
+    "takeIf": [
+      "Protonアカウント同士で暗号化されるメールがほしく、1 GBとアドレス1つで使い方に足りる。",
+      "独自ドメイン、複数のアドレス、またはOutlookやThunderbirdでメールを読むことが必要。その場合はMail Plusが見合う。"
+    ],
+    "skipIf": [
+      "Googleの容量に頼っていて、索引を作らずにどの端末でも古いメッセージを本文で検索する必要がある。",
+      "ブラウザでアドレス1つだけを使い、1 GBが余っている。有料プランは今の使い方にほとんど何も足さない。"
+    ]
+  },
+  "relatedArticles": [
+    {
+      "slug": "proton-unlimited-worth-it-ja"
+    },
+    {
+      "slug": "proton-vpn-worth-it-ja"
+    },
+    {
+      "slug": "proton-black-friday-ja"
+    },
+    {
+      "slug": "proton-vpn-trust-ja"
+    },
+    {
+      "slug": "proton-vpn-refund-ja"
+    }
+  ]
+}

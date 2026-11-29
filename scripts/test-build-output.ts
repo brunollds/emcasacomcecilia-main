@@ -1971,11 +1971,13 @@ let endFullRelated = 0;
 let endBrunoBoxes = 0;
 // Quem o Bruno assina: todo artigo da Hostinger (a conta do site é dele) e, fora dela, a família do guia de
 // cupons da YesStyle, a Dolce Gusto Genio S Touch, a Mini Me 2.0 (teste dele), as duas poltronas da Damie,
-// os dois artigos da Haier (a opinião da batata é dele) e os onze guias da Starlink (SL1–SL11).
+// os dois artigos da Haier (a opinião da batata é dele), os onze guias da Starlink (SL1–SL11) e o Proton
+// Mail vale a pena (PN8: o uso do plano grátis é dele).
 // Família nova da Hostinger entra sozinha; artigo que perde a assinatura por engano, ou que ganha uma fora desta
 // regra, para aqui.
 const BRUNO_OUTSIDE_HOSTINGER = new Set([
   'yesstyle-coupon-guide',
+  'proton-mail-vale-a-pena',
   'dolce-gusto-genio-s-touch-vale-a-pena',
   'dolce-gusto-mini-me-2-0-vale-a-pena',
   'poltrona-damie-e-boa',
