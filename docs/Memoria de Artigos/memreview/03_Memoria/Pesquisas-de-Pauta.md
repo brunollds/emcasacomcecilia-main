@@ -594,3 +594,9 @@ São 44 artigos, de 20/01 a 06/11/2026, em 5 páginas ([categoria](https://cupom
 - **Autocompletar e leitura do site:** em [[zz-mall-fatos-2811]]. "É boa" e "vale a pena" não têm sugestão; "é confiável", "é original", "é da arezzo" e "reclame aqui" têm.
 - **Viraram** a ZM1 a ZM5, na seção 1 da [[Fila-de-Pautas]]: ZM4 (cupom das marcas na ZZ Mall, pela busca "arezzo/schutz/vans zz mall") e ZM5 (Reclame Aqui: Regular, 6,7 de maio a outubro de 2026) com GO do Bruno no mesmo dia.
 - **Trava:** o % muda com a Black Friday (15% e 20% no teste de 28/11; a regra é 10% em produto sem remarcação). Redação só depois do reteste de dezembro.
+
+## ZZ Mall: segunda leva (30/11/2026)
+
+- **Origem:** relatório colado pelo Bruno em 30/11 (Trends 12 meses com âncora "zz mall", anúncios da loja na Meta, sacola com Vans). As buscas pelas marcas vendidas superam a do nome da loja.
+- **Conferido aqui:** só o autocompletar de 30/11 das buscas citadas; todas aparecem, salvo "vans ultrarange vale a pena".
+- **Viraram** as propostas ZM6 a ZM9 na seção 3 da [[Fila-de-Pautas]], sem GO.
