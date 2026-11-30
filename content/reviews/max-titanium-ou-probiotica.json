@@ -436,65 +436,55 @@
         "O cupom muda pouco a ordem dos preços. A Max segue na frente no concentrado e no 3W, e a Hiper, da Probiótica, segue à frente do Whey Pro na entrada. No blend, os dois ficam a centavos um do outro."
       ],
       "comparisonTable": {
-        "caption": "Preço por 100 g de proteína depois do cupom, com o desconto que o carrinho deu em cada item no teste de novembro. Item sem teste próprio usa o desconto de 2% que o cupom deu nos demais wheys da mesma loja. Conta nossa.",
+        "caption": "Preço por 100 g de proteína depois do cupom, pelo carrinho no teste de novembro. Conta nossa.",
         "headers": [
           "Produto",
-          "Desconto do cupom",
           "Preço depois do cupom",
           "Conta depois do cupom"
         ],
         "rows": [
           [
             "Concentrado refil: Max Titanium 100% Whey",
-            "2%",
             "R$ 192,44",
             "R$ 30,55 por 100 g de proteína"
           ],
           [
             "Concentrado refil: Probiótica 100% Pure Whey",
-            "2%",
             "R$ 230,94",
             "R$ 38,49 por 100 g de proteína"
           ],
           [
             "3W: Max Titanium Top Whey 3W + Performance",
-            "2%",
             "R$ 268,08",
             "R$ 37,23 por 100 g de proteína"
           ],
           [
             "3W: Probiótica 3 Whey Protein",
-            "2%",
             "R$ 268,08",
             "R$ 39,72 por 100 g de proteína"
           ],
           [
             "Blend: Max Titanium Whey Blend",
-            "8,9%",
             "R$ 72,00",
             "R$ 12,80 por 100 g de proteína"
           ],
           [
             "Blend: Probiótica Iso Protein Blend",
-            "7%",
             "R$ 73,47",
             "R$ 13,06 por 100 g de proteína"
           ],
           [
             "Entrada: Max Titanium Whey Pro 1 kg",
-            "8,9%",
             "R$ 100,17",
             "R$ 26,71 por 100 g de proteína"
           ],
           [
             "Entrada: Probiótica Hiper 100% Whey",
-            "7%",
             "R$ 116,16",
             "R$ 22,45 por 100 g de proteína"
           ],
           [
             "Zero lactose: Probiótica 100% Pure Whey Zero Lactose",
-            "2%",
             "R$ 237,13",
             "R$ 37,64 por 100 g de proteína"
           ]
@@ -504,7 +494,7 @@
     {
       "heading": "Cupom, Pix e frete em cada loja",
       "paragraphs": [
-        "Cada loja tem o próprio código da parceria. Os dois dão **até 10%**: o percentual real varia por produto, e o carrinho mostra quanto cada item recebeu. No teste de novembro, foi de 2% a 8,9% na Max e de 2% a 7% na Probiótica. Os dois valem em todas as formas de pagamento, para conta nova e antiga, e somam com as promoções do site."
+        "Cada loja tem o próprio código da parceria. Os dois dão **até 10% OFF**, e o carrinho mostra o valor antes de pagar. Os dois valem em todas as formas de pagamento, para conta nova e antiga, e somam com as promoções do site."
       ],
       "comparisonTable": {
         "caption": "Condições dos cupons de cada loja e exemplos de desconto no carrinho.",
