@@ -608,3 +608,13 @@ Relatório colado pelo Bruno em 30/11 (Trends de novembro, SERP, anúncios da Ma
 - **Autocompletar, 30/11:** "horus elite" → max titanium, pré treino, 390g, tabela nutricional, "hórus elite 390g pré treino 400mg cafeína max titanium". "horus max titanium" → 150g, 300g, é bom, composição, sabores. "barra de proteína max titanium" → crisp, dark chocolate truffle, tem açúcar, tabela nutricional, 90g, 41g, cookies, 28g. "power protein bar" → max titanium, 90g, 41g, tabela nutricional, dark chocolate truffle. "max titanium ou dark lab" → creatina, whey, "qual melhor creatina", "qual melhor whey", "dark lab ou max titanium qual o melhor". "adaptogen ou max titanium" → whey, creatina, "qual melhor whey", "qual creatina é melhor"; o inverso também sugere.
 - **Do relatório, não relido:** SERP de "horus elite" sem artigo editorial no Top 5 (página da Max, ML, Amazon, Reel e Shopee); anúncios de parceria ativos da Power Protein Crispy; Dark Lab atrás só de Growth e Integralmédica entre os duelos no Trends de 12 meses, com "whey protein dark lab" em aumento repentino; os três sabores do Hórus Elite e os três formatos de barra em estoque; Multimax sem estoque.
 - **Artigos no ar que tocam o tema:** `pre-treino-max-titanium-horus-ou-egide` (Hórus, Égide, Night Train; sem o Elite), `barra-de-proteina-qual-escolher` (Max só citada), `black-skull-ou-dark-lab`, `max-titanium-ou-growth`, `-ou-integralmedica`, `-ou-dux`, `-ou-probiotica`.
+
+## Probiótica: Frente B, hipercalórico e pré-treino (30/11/2026)
+
+Relatório colado pelo Bruno em 30/11; autocompletar relido aqui em 30/11. Propostas PB1 e PB2 na [[Fila-de-Pautas]].
+
+- "massa nitro probiotica" → é boa, engorda, é whey, para que serve, é hipercalórico, baunilha, tabela nutricional, chocolate, morango.
+- "hipercalórico probiotica" → 3200, 3kg, massa nitro, zero lactose, como tomar, é bom, tabela nutricional, morango. "mass monster probiotica" → 3200. "massa nitro ou mass monster": sem sugestão.
+- "epic probiotica" → para que serve, pré treino, frutas vermelhas, tabela nutricional, 300g, "pre workout epic probiotica".
+- "pré treino probiotica" → frutas vermelhas, epic, sachê, maçã verde, melancia, é bom, tabela nutricional, sem cafeína, 300g.
+- No ar: `probiotica-e-boa` cita o Mass Monster 3200 (3 kg) e o Massa Nitro (refil) num parágrafo de hipercalórico; nenhum artigo cita o Epic.
