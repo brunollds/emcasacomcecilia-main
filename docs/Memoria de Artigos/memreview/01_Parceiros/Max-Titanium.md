@@ -27,14 +27,13 @@ Top Whey 3W 900 g em promoção, de R$ 273,55 por R$ 189,00, e dois brindes no c
 R$ 16,75 de desconto e total de R$ 172,25. Os brindes continuaram no carrinho. O campo se chama
 "Cupom de Desconto".
 
-Mesma decisão da Probiótica: o título e o número da página dizem 10% OFF, e o aviso "chega a 10% e
-pode ser menor em alguns produtos" fica separado, no destaque, nas regras e na FAQ. O
-`test:coupon-offer-modes` falha se o aviso sumir do destaque.
+Decisão atualizada do Bruno (`25/11/2026`, PRs `#1457`, `#1458` e `#1460`): `"até 10% OFF"` entra **sem a ressalva** de percentual menor (`2%`, `7%`, `8,86%` ou `"varia por produto"`) em `/cupons/max-titanium`, resposta rápida, subtítulo, snippet, FAQ, quadro de decisão e títulos de capítulo, usando o melhor exemplo testado em reais (`Top Whey 3W + Sabor 900 g` de `R$ 189,00` por `R$ 172,25`); apenas a FAQ `"O que fazer se o cupom não funcionar?"` / `"Por que não deu 10%?"` e o corpo analítico explicam a variação.
 
-Pagamento e frete publicados pela loja, lidos no site dela em 2026-11-12 pela sessão de cupons (estão em `/cupons` desde o #924; reler na rodada mensal):
+Pagamento, frete e brindes publicados pela loja (relidos em `2026-11-30`, ver [[max-titanium-reforco-fatos-3011]] e `05_Demanda/parceiros/max-titanium/1-bruto/20261130-reforco/`):
 
-- Frete grátis por região: R$ 104 na capital de São Paulo, R$ 134 no Sudeste, R$ 204 no Centro-Oeste, R$ 249 no Sul, R$ 299 no Nordeste e R$ 599 no Norte, pelo envio de menor valor; com cupom, o frete pode ser cobrado se o total ficar abaixo do mínimo (`/politicas/politica-de-frete`).
-- Parcelamento: sem dado na página de loja, porque o produto mostra 3x sem juros e a descrição da página, 6x.
+- **Frete grátis por região (`/politicas/politica-de-frete`):** `R$ 104` na capital de São Paulo, `R$ 134` no Sudeste, `R$ 204` no Centro-Oeste, `R$ 249` no Sul, `R$ 299` no Nordeste e `R$ 599` no Norte, pelo envio de menor valor (Sedex não elegível); avaliado sobre o total **após** o cupom (no teste de `30/11` no `CEP 01310-100`, um carrinho de `R$ 113,19` com frete grátis caiu para `R$ 103,01` com o código, cobrou `R$ 12,58` de entrega e foi a `R$ 115,59`).
+- **Brindes (`/politica-de-brindes`):** *"O recebimento do brinde está condicionado ao valor final pago após os descontos de cupons, Pix e demais formas de pagamento"*, devendo estar selecionado no carrinho e sem troca salvo defeito (no teste de `30/11`, `R$ 203,19` → `R$ 185,04` com o código removeu automaticamente o brinde de mínimo `R$ 199,90`).
+- **Parcelamento e Pix (faixa superior do site):** até `6x sem juros` (número de parcelas nos cards varia conforme o valor do item) e Pix/boleto com anúncio de `até 5% OFF` (`3% OFF` nos suplementos e `5% OFF` nos acessórios verificados em `30/11`). Programa **Elite Member** (`/politicas/politica-elite-member`): `4%` a `8%` de cashback válido por `60 dias`, teto de `20%` do pedido seguinte, não cumulativo com o desconto de Pix.
 
 ---
 

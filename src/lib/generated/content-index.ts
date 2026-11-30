@@ -95721,6 +95721,9 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "cupom-max-titanium-como-usar"
+      },
+      {
+        "slug": "cupom-max-titanium-primeira-compra"
       }
     ],
     "contentSections": [
@@ -96159,7 +96162,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "O MAX10EMCASACOMCECILIA dá até 10% OFF na Max Titanium. Onde digitar no carrinho, a linha Descontos e o frete grátis por região.",
     "publishedAt": "14 de outubro de 2026",
     "publishedAtISO": "2026-10-14",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-11-30",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/max-titanium/cupom-max-titanium-como-usar-capa-v2.webp",
@@ -96186,6 +96189,9 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "whey-max-titanium-qual-escolher"
+      },
+      {
+        "slug": "kit-max-titanium-quando-compensa"
       }
     ],
     "contentSections": [
@@ -96274,7 +96280,7 @@ const reviewsChunk0: unknown[] = [
         },
         "bullets": [
           "**O cupom somou com a promoção.** O whey já estava com preço promocional e o cupom abateu mais R$ 16,75 em cima dele.",
-          "**Os brindes continuaram no carrinho.** Os dois brindes de novembro, um par de meias e uma caixa de barras proteicas, ficaram no carrinho com o código. Brinde é campanha da loja e depende do valor do pedido."
+          "**O brinde depende do valor final após os descontos.** A política de brindes do site informa que o recebimento do brinde está condicionado ao valor final pago após os descontos de cupons, Pix e demais formas de pagamento. Quando o total depois do código seguiu acima do mínimo da campanha, o brinde continuou no carrinho; quando um pedido de R$ 203,19 caiu para R$ 185,04 com o código, abaixo do mínimo de R$ 199,90 da meia da campanha, o brinde saiu."
         ],
         "postParagraphs": [
           "Em 5 itens o código deu 8,9%: Top Whey 3W + Sabor, Whey Pro 1 kg, Whey Blend 900 g, Kit 2x Whey Pro 1 kg e Femini Whey 900 g. Nos demais, como o IsoWhey de 900 g, de R$ 326,18 por R$ 319,66, foram 2%. O percentual varia por produto: confira a linha “Descontos” antes de pagar."
@@ -96320,7 +96326,7 @@ const reviewsChunk0: unknown[] = [
         },
         "postParagraphs": [
           "A política vale para a entrega mais barata do site e não vale para Sedex.",
-          "O ponto que pesa com o cupom: se o desconto deixar o total do pedido abaixo do valor da sua região, o frete pode ser cobrado. Exemplo de conta, não um valor de produto: em uma região com mínimo de R$ 134, um carrinho de R$ 136 passa do mínimo sem cupom, mas, com 2% de desconto, o total fica em R$ 133,28 e o frete deixa de ser grátis. O frete não entra nessa soma.",
+          "O ponto que pesa com o cupom: se o desconto deixar o total do pedido abaixo do valor da sua região, o frete deixa de ser grátis. No nosso teste no CEP 01310-100 (capital de São Paulo, mínimo de R$ 104), um carrinho de R$ 113,19 saía com entrega grátis sem cupom; com o código, os itens caíram para R$ 103,01, entrou R$ 12,58 de frete e o total subiu de R$ 113,19 para R$ 115,59. O frete não entra na soma que libera a entrega grátis.",
           "Por isso, quem está perto do mínimo deve olhar o total depois do cupom, e não o subtotal. Esses valores mudam com o tempo; confirme o do seu CEP no carrinho antes de fechar."
         ]
       },
@@ -96328,7 +96334,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Formas de pagamento, primeira compra e promoções",
         "paragraphs": [
           "O MAX10EMCASACOMCECILIA vale em **todas as formas de pagamento** da loja. O site anunciava Pix e boleto com 5% OFF e parcelamento em 6x sem juros nos cards de produto. O cupom **soma com o desconto do Pix e do boleto**, que pode variar por item: confira na hora de pagar.",
-          "Também não importa se é a sua primeira compra. O cupom funciona para quem está abrindo uma conta nova e para quem já comprou na Max Titanium, e continua valendo nos pedidos seguintes.",
+          "Também não importa se é a sua [primeira compra](/reviews/cupom-max-titanium-primeira-compra). O cupom funciona para quem está abrindo uma conta nova e para quem já comprou na Max Titanium, e continua valendo nos pedidos seguintes.",
           "O cupom soma com as promoções vigentes do site, como mostrou o teste com o whey em promoção."
         ]
       },
@@ -96344,7 +96350,7 @@ const reviewsChunk0: unknown[] = [
           "**Pré-treino com 2%:** o [Égide 300 g](https://www.maxtitanium.com.br/egide-300g/p) foi de R$ 89,90 para R$ 88,10."
         ],
         "postParagraphs": [
-          "Produto que não está nessa lista também recebe o desconto que o carrinho mostrar: não dá para saber o percentual antes de adicionar o código. A escolha entre whey, creatina e pré-treino está em [Whey Max Titanium: qual escolher](/reviews/whey-max-titanium-qual-escolher)."
+          "Produto que não está nessa lista também recebe o desconto que o carrinho mostrar: não dá para saber o percentual antes de adicionar o código. A escolha entre whey, creatina e pré-treino está em [Whey Max Titanium: qual escolher](/reviews/whey-max-titanium-qual-escolher), e a comparação entre combo fechado e itens separados está em [quando o kit Max Titanium compensa](/reviews/kit-max-titanium-quando-compensa)."
         ],
         "image": {
           "src": "/images/reviews/whey/max-titanium-top-whey-3w-sabor.webp",
@@ -96371,13 +96377,13 @@ const reviewsChunk0: unknown[] = [
         "heading": "Se precisar trocar um produto comprado com cupom",
         "paragraphs": [
           "O cupom não muda o direito de troca: a compra segue as regras da loja. São 7 dias corridos para desistir, contados do recebimento, e 30 dias corridos para comunicar defeito em suplemento, com coleta e reenvio pela loja. Se algo der errado com o pedido, fale com o SAC da Max Titanium, pelo 4004-2696 ou por sac@supley.com.br, com o número do pedido e a nota fiscal.",
-          "Sobre o brinde, os Termos e Condições da loja dizem que a liberação segue o valor mínimo da compra, definido no site, e que não se troca por outro modelo, cor ou tamanho, salvo defeito."
+          "Sobre o brinde, a política de brindes e os Termos e Condições da loja dizem que o recebimento está condicionado ao valor final pago após os descontos de cupons, Pix e demais formas de pagamento, exige seleção no carrinho e não dá troca por outro modelo, cor ou tamanho, salvo defeito."
         ]
       },
       {
         "heading": "Quando o cupom compensa",
         "paragraphs": [
-          "Se você já ia comprar na Max Titanium, o código entra: vale em todas as formas de pagamento, dá até 10% OFF e soma com as promoções. O ganho depende do item, de 2% na maioria a 8,9% nos wheys em promoção. Duas conferências evitam surpresa: a linha “Descontos” antes de pagar e, perto do mínimo do frete grátis, o total depois do cupom.",
+          "Se você já ia comprar na Max Titanium, o código entra: vale em todas as formas de pagamento, dá até 10% OFF e soma com as promoções. No nosso teste, o Top Whey 3W + Sabor caiu de R$ 189,00 para R$ 172,25. Duas conferências evitam surpresa: a linha “Descontos” antes de pagar e, perto do mínimo do frete grátis ou do brinde, o valor final depois dos descontos.",
           "As condições atualizadas do código ficam na [página do cupom da Max Titanium](/cupons/max-titanium). Se um suplemento faz sentido para você, e em que quantidade, é conversa para ter com um médico ou nutricionista."
         ],
         "emphasis": "Se o produto já está no carrinho, digite o código: leva segundos, e a linha Descontos mostra na hora o que ele rendeu.",
@@ -96393,9 +96399,9 @@ const reviewsChunk0: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da Max Titanium? É o MAX10EMCASACOMCECILIA, com até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento. No carrinho, clique em “Adicionar cupom de desconto”, digite o código no campo “Código” e clique em “Adicionar”. As regras estão na página do [cupom Max Titanium](/cupons/max-titanium).",
-          "Tem cupom de primeira compra na Max Titanium? Sim. O MAX10EMCASACOMCECILIA vale na primeira compra e nas seguintes, tanto para conta nova quanto para quem já comprou.",
+          "Tem cupom de primeira compra na Max Titanium? Sim. O MAX10EMCASACOMCECILIA vale na [primeira compra](/reviews/cupom-max-titanium-primeira-compra) e nas seguintes, tanto para conta nova quanto para quem já comprou.",
           "O cupom vale em todas as formas de pagamento? Sim. O código vale em todas as formas de pagamento da loja e soma com o desconto do Pix e do boleto.",
-          "O cupom soma com produto em promoção? Sim. No nosso teste, o cupom deu R$ 16,75 de desconto num whey que já estava com preço promocional, e os brindes continuaram no carrinho.",
+          "O cupom soma com produto em promoção? Sim: no nosso teste, o Top Whey 3W + Sabor em promoção caiu de R$ 189,00 para R$ 172,25 (R$ -16,75). Para manter brinde no carrinho, o valor final pago após o cupom, o Pix e os demais descontos precisa seguir atingindo o mínimo da campanha.",
           "Por que o cupom não deu 10% em todos os produtos? Porque o desconto varia por produto: o cupom liga um 2% OFF em produtos selecionados e, em alguns itens, um 7% OFF adicional. No teste de novembro, foram 8,9% em cinco itens e 2% na maior parte dos outros, e a linha “Descontos” mostra o valor abatido no seu pedido.",
           "O cupom da Max Titanium dá frete grátis? Não necessariamente. O frete grátis é uma regra da loja, que depende do valor do pedido e da região, de R$ 104 na capital de São Paulo a R$ 599 no Norte, e não vale no Sedex. Se o cupom deixar o total abaixo do mínimo da sua região, o frete pode ser cobrado.",
           "Tem cupom para whey da Max Titanium? Sim: o MAX10EMCASACOMCECILIA vale no site oficial, e o nosso teste foi num Top Whey 3W de 900 g, que foi de R$ 189,00 para R$ 172,25. Confira a linha “Descontos” no carrinho."
@@ -96404,13 +96410,13 @@ const reviewsChunk0: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "Digite o código se o carrinho tem Top Whey 3W + Sabor, Whey Pro, Whey Blend ou Femini Whey: no teste de novembro, esses itens receberam 8,9%.",
-        "Use o código também em creatina, pré-treino e kits, sabendo que a maior parte dos itens testados recebeu 2%.",
+        "Digite o código no carrinho de Top Whey 3W + Sabor, Whey Pro, Whey Blend ou Femini Whey e confira o abatimento na linha Descontos.",
+        "Teste o código também em creatina, pré-treino e kits antes de fechar o pagamento.",
         "Compre pelo site oficial ou pelo app da Max Titanium, onde o código vale em todas as formas de pagamento."
       ],
       "skipIf": [
         "Não use o código como motivo para comprar pelo Mercado Livre: lá ele não vale.",
-        "Não conte com o cupom para chegar ao frete grátis: o mínimo da região vale sobre o total depois do desconto."
+        "Não conte com o subtotal bruto para garantir frete grátis ou brinde: os mínimos valem sobre o valor final depois dos descontos."
       ]
     }
   },
@@ -110011,7 +110017,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "O cupom MAX10EMCASACOMCECILIA dá até 10% OFF na Max. Max Titanium ou Growth: whey, creatina e hipercalórico por 100 g de proteína e por 1.000 kcal.",
     "publishedAt": "18 de outubro de 2026",
     "publishedAtISO": "2026-10-18",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-11-30",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/max-titanium/max-titanium-ou-growth-capa-v2.webp",
@@ -110372,7 +110378,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "Os preços são de outubro e novembro e mudam: compare as duas lojas no mesmo dia antes de comprar. Sabor, dissolução e digestão ficam fora da conta; dúvida de dose ou de saúde vai para o médico ou o nutricionista.",
-          "Para comparar com outra marca, há os textos [Black Skull ou Max Titanium](/reviews/black-skull-ou-max-titanium), [Black Skull ou Growth](/reviews/black-skull-ou-growth) e [Probiótica ou Growth](/reviews/probiotica-ou-growth). O Top Whey 3W Mais Sabor da Max, que fica fora desta comparação, aparece contra o 3W da Growth em [Alternativas ao whey da Growth](/reviews/alternativas-a-growth-whey)."
+          "Para comparar com outra marca, há os textos [Max Titanium ou Integralmédica](/reviews/max-titanium-ou-integralmedica), [Black Skull ou Max Titanium](/reviews/black-skull-ou-max-titanium), [Black Skull ou Growth](/reviews/black-skull-ou-growth) e [Probiótica ou Growth](/reviews/probiotica-ou-growth). O Top Whey 3W Mais Sabor da Max, que fica fora desta comparação, aparece contra o 3W da Growth em [Alternativas ao whey da Growth](/reviews/alternativas-a-growth-whey)."
         ],
         "links": [
           {
@@ -110427,7 +110433,13 @@ const reviewsChunk0: unknown[] = [
         "slug": "max-titanium-ou-probiotica"
       },
       {
+        "slug": "max-titanium-ou-integralmedica"
+      },
+      {
         "slug": "black-skull-ou-max-titanium"
+      },
+      {
+        "slug": "hipercalorico-max-titanium-mass-17500"
       },
       {
         "slug": "cupom-max-titanium-como-usar"
@@ -126042,6 +126054,9 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "black-skull-ou-max-titanium"
+      },
+      {
+        "slug": "max-titanium-ou-integralmedica"
       }
     ]
   },
@@ -168009,7 +168024,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "Pré-treino Max Titanium com o MAX10EMCASACOMCECILIA e até 10% OFF: Hórus ou Égide pela cafeína e pelo preço por dose, e o Night Train sem cafeína.",
     "publishedAt": "28 de outubro de 2026",
     "publishedAtISO": "2026-10-28",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-11-30",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/max-titanium/pre-treino-max-titanium-horus-ou-egide-capa-v2.webp",
@@ -168020,20 +168035,20 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Pela tabela do rótulo, o Hórus tem 150 mg de cafeína por dose e o Égide, 200 mg. O Égide de 300 g sai mais barato por dose e o Night Train é a opção sem cafeína. O código MAX10EMCASACOMCECILIA dá até 10% OFF; a conta por dose está abaixo, e o [cupom Max Titanium](/cupons/max-titanium) tem as regras."
+          "Pela tabela do rótulo, o Hórus declara 150 mg de cafeína na dose de 8,4 g, o Égide declara 200 mg em 6 g e o Hórus Elite declara 400 mg na porção de 13 g (2 dosadores de 6,5 g, ou 200 mg por dosador). O Égide de 300 g sai mais barato por dose e o Night Train é a opção sem cafeína. O código MAX10EMCASACOMCECILIA dá até 10% OFF; a conta por dose está abaixo, e o [cupom Max Titanium](/cupons/max-titanium) tem as regras."
         ]
       },
       {
         "heading": "Os pré-treinos da Max Titanium pelo rótulo",
         "paragraphs": [
-          "Três pré-treinos em pó de 300 g, com e sem cafeína: o [Hórus](https://www.maxtitanium.com.br/horus/p), que também sai em [150 g](https://www.maxtitanium.com.br/horus-pote--150g/p); o [Égide](https://www.maxtitanium.com.br/egide-300g/p), também em [150 g](https://www.maxtitanium.com.br/egide-150g/p); e o [Night Train](https://www.maxtitanium.com.br/night-train-/p), sem cafeína. O Shook, pré-treino de 300 g com 200 mg de cafeína numa dose de 8 g, fica fora deste guia: ele está em [Max Titanium ou Dux](/reviews/max-titanium-ou-dux).",
-          "A tabela traz o que está escrito na tabela nutricional da página de cada produto, por dose. O Hórus e o Night Train usam a mesma dose, 8,4 g, um dosador e meio. O Égide usa 6 g, um dosador."
+          "Quatro pré-treinos em pó da linha principal, com e sem cafeína: o [Hórus](https://www.maxtitanium.com.br/horus/p), de 300 g e [150 g](https://www.maxtitanium.com.br/horus-pote--150g/p); o [Égide](https://www.maxtitanium.com.br/egide-300g/p), de 300 g e [150 g](https://www.maxtitanium.com.br/egide-150g/p); o [Hórus Elite 390 g](https://www.maxtitanium.com.br/horus-elite-390g/p); e o [Night Train](https://www.maxtitanium.com.br/night-train-/p), de 300 g, sem cafeína. O Shook, pré-treino de 300 g com 200 mg de cafeína numa dose de 8 g, fica fora deste guia: ele está em [Max Titanium ou Dux](/reviews/max-titanium-ou-dux).",
+          "A tabela traz o que está escrito na tabela nutricional da página de cada produto, na porção declarada no rótulo. O Hórus e o Night Train usam 8,4 g (um dosador e meio), o Égide usa 6 g (um dosador) e o Hórus Elite publica a tabela em 13 g (dois dosadores de 6,5 g)."
         ],
         "comparisonTable": {
           "headers": [
             "Produto",
-            "Dose",
-            "Cafeína por dose",
+            "Dose da tabela",
+            "Cafeína",
             "Beta-alanina",
             "Taurina",
             "Arginina",
@@ -168059,6 +168074,15 @@ const reviewsChunk1: unknown[] = [
               "263 mg"
             ],
             [
+              "[Hórus Elite 390 g](https://www.maxtitanium.com.br/horus-elite-390g/p)",
+              "13 g (2 dosadores)",
+              "400 mg (200 mg em 6,5 g)",
+              "2.000 mg",
+              "2.000 mg",
+              "2.000 mg",
+              "não tem"
+            ],
+            [
               "[Night Train 300 g](https://www.maxtitanium.com.br/night-train-/p)",
               "8,4 g",
               "sem linha de cafeína",
@@ -168070,11 +168094,11 @@ const reviewsChunk1: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "O Hórus de 300 g e o de 150 g têm a mesma tabela, e o Égide de 300 g e o de 150 g também. A tabela do Night Train não traz linha de cafeína, e a lista de ingredientes não cita cafeína; o título da página diz \"sem cafeína\".",
-          "O carboidrato por dose muda entre eles. O Hórus tem 3,3 g de carboidrato e 1,8 g de açúcares adicionados por dose, e a lista de ingredientes traz isomaltulose. O Égide tem 0,8 g de carboidrato e a tabela diz que não contém quantidade significativa de açúcares. O Night Train tem 3,9 g de carboidrato e 0,1 g de açúcares adicionados.",
-          "Sabores à venda, pelas páginas dos produtos: o Hórus de 300 g em amora, frutas vermelhas, maçã verde, citrus, Blue Ice, limão yuzu e cotton candy; o Égide de 300 g em frutas vermelhas, açaí com guaraná, limão, frutas silvestres e dois sabores com o nome do Ramon Dino, abacaxi e manga e abacaxi com hortelã; o Égide de 150 g em frutas silvestres e limão. Todos declaram não conter glúten, e todos levam sucralose e corante artificial.",
-          "O Égide reúne mais cafeína em uma porção menor que a do Hórus. A diferença no tamanho da porção muda o rendimento: no pote de 300 g, são 50 porções no Égide e cerca de 36 no Hórus.",
-          "Beta-alanina e arginina têm as mesmas quantidades declaradas por porção; taurina e tirosina diferem, como mostra o quadro."
+          "O Hórus de 300 g e o de 150 g têm a mesma tabela, e o Égide de 300 g e o de 150 g também. O Hórus Elite declara ainda 4 mg de L-citrulinilarginina na porção de 13 g. A tabela do Night Train não traz linha de cafeína, e a lista de ingredientes não cita cafeína; o título da página diz \"sem cafeína\".",
+          "O carboidrato por porção muda entre eles. O Hórus tem 3,3 g de carboidrato e 1,8 g de açúcares adicionados em 8,4 g, com isomaltulose na lista de ingredientes. O Égide tem 0,8 g de carboidrato em 6 g, sem quantidade significativa de açúcares. O Hórus Elite, em 13 g, declara de 4,9 g a 5,5 g de carboidrato e de 2,1 g a 2,6 g de açúcares adicionados conforme o sabor, também com isomaltulose. O Night Train tem 3,9 g de carboidrato e 0,1 g de açúcares adicionados.",
+          "Sabores nas páginas dos produtos: o Hórus de 300 g em amora, frutas vermelhas, maçã verde, citrus, Blue Ice, limão yuzu e cotton candy; o Égide de 300 g em frutas vermelhas, açaí com guaraná, limão, frutas silvestres e dois sabores com o nome do Ramon Dino, abacaxi e manga e abacaxi com hortelã; o Égide de 150 g em frutas silvestres e limão; e o Hórus Elite de 390 g em Pink Lemonade, Red Explosion e Orange Nitro. Todos declaram não conter glúten, e todos levam sucralose e corante artificial.",
+          "O tamanho da porção muda o rendimento de cada pote: são 50 doses de 6 g no Égide de 300 g, cerca de 36 doses de 8,4 g no Hórus e no Night Train de 300 g, e cerca de 30 porções de 13 g (60 dosadores de 6,5 g) no Hórus Elite de 390 g.",
+          "Na porção da tabela, beta-alanina fica em 2.000 mg nos quatro; taurina e arginina sobem para 2.000 mg na porção de 13 g do Hórus Elite (1.000 mg em cada dosador de 6,5 g), enquanto tirosina só aparece no Égide."
         ],
         "images": [
           {
@@ -168138,6 +168162,13 @@ const reviewsChunk1: unknown[] = [
               "R$ 2,11"
             ],
             [
+              "[Hórus Elite 390 g](https://www.maxtitanium.com.br/horus-elite-390g/p)",
+              "13 g, cerca de 30 (ou 60 de 6,5 g)",
+              "R$ 136,74",
+              "R$ 4,56 (R$ 2,28 em 6,5 g)",
+              "R$ 4,47 (R$ 2,23 em 6,5 g)"
+            ],
+            [
               "[Night Train 300 g](https://www.maxtitanium.com.br/night-train-/p)",
               "8,4 g, cerca de 36",
               "R$ 109,89",
@@ -168145,12 +168176,46 @@ const reviewsChunk1: unknown[] = [
               "R$ 2,99"
             ]
           ],
-          "caption": "Preços do site em 22/11, no cartão, sem frete. O Hórus 150 g não entrou no teste do cupom."
+          "caption": "Preços no cartão, sem frete: Hórus, Égide e Night Train lidos em 22/11; Hórus Elite (preço cheio, sem remarcação) lido e testado em 30/11. O Hórus 150 g não entrou no teste do cupom."
         },
         "postParagraphs": [
           "O pote do Égide de 300 g custa R$ 1,01 a mais que o do Hórus de 300 g, mas rende 14 doses a mais. Por isso o Égide sai R$ 0,67 mais barato por dose: R$ 1,80 contra R$ 2,47. Quem compara só o preço do pote vê o contrário.",
-          "Dentro de cada linha, o pote de 300 g sai mais barato por dose que o de 150 g: R$ 2,47 contra R$ 2,61 no Hórus e R$ 1,80 contra R$ 2,16 no Égide. O Night Train é o mais caro por dose, R$ 3,05, e o único sem preço riscado. O Hórus de 300 g também sai no sabor 7Belo, por R$ 93,52.",
-          "No teste de novembro, o cupom deu 2% nos quatro itens testados: o Égide de 300 g foi de R$ 89,90 para R$ 88,10, e o Hórus de 300 g, de R$ 88,89 para R$ 87,11. Na conta por dose, isso dá R$ 1,76 e R$ 2,42, e a ordem entre os dois não muda. O desconto varia por produto e aparece no carrinho. Para colar o código: carrinho, \"Adicionar cupom de desconto\", campo Código, \"Adicionar\". Ele vale no site oficial e no aplicativo, em todas as formas de pagamento, e soma com as promoções do site. As regras estão na página do [cupom Max Titanium](/cupons/max-titanium)."
+          "No Hórus Elite, a conta depende da unidade: pela porção da tabela e sugestão diária de 13 g (2 dosadores, 400 mg de cafeína e cerca de 30 porções no pote), o dia sai a R$ 4,56, ou R$ 4,47 com o código (de R$ 136,74 para R$ 134,01 no carrinho). Olhando para um único dosador de 6,5 g (200 mg de cafeína, a mesma cafeína por dose do Égide, com 60 dosadores no pote), cada medida sai a R$ 2,28, ou R$ 2,23 com o código, ainda acima do Égide de 300 g e abaixo do Hórus de 300 g.",
+          "Dentro de cada linha de 150 g e 300 g, o pote maior sai mais barato por dose: R$ 2,47 contra R$ 2,61 no Hórus e R$ 1,80 contra R$ 2,16 no Égide. O Hórus de 300 g também sai no sabor 7Belo, por R$ 93,52.",
+          "No teste de novembro, o Égide de 300 g foi de R$ 89,90 para R$ 88,10, o Hórus de 300 g foi de R$ 88,89 para R$ 87,11 e o Hórus Elite de 390 g foi de R$ 136,74 para R$ 134,01. Para colar o código: carrinho, \"Adicionar cupom de desconto\", campo Código, \"Adicionar\". Ele vale no site oficial e no aplicativo, em todas as formas de pagamento, e soma com as promoções do site. As regras estão na página do [cupom Max Titanium](/cupons/max-titanium)."
+        ]
+      },
+      {
+        "heading": "Hórus Elite 390 g: porção de 13 g na tabela e preparo em 6,5 g",
+        "paragraphs": [
+          "A página do [Hórus Elite 390 g](https://www.maxtitanium.com.br/horus-elite-390g/p) destaca 400 mg de cafeína, e o rótulo explica como esse número se divide. A tabela nutricional publica uma única coluna de **13 g (2 dosadores)**, com cerca de 30 porções na embalagem: 400 mg de cafeína, 2.000 mg de beta-alanina, 2.000 mg de taurina, 2.000 mg de arginina e 4 mg de L-citrulinilarginina, sem tirosina.",
+          "Já o modo de preparo do verso manda diluir **6,5 g (1 dosador raso)** em 150 ml de água gelada, e a sugestão de uso indica consumir **2 porções de 6,5 g ao dia**, preferencialmente uma hora antes do exercício. Cada dosador de 6,5 g entrega metade da tabela: 200 mg de cafeína e 1.000 mg de beta-alanina, de taurina e de arginina.",
+          "Nos carboidratos e calorias da porção de 13 g, há pequena variação entre os três sabores: 20 kcal, 4,9 g de carboidratos, 2,1 g de açúcares adicionados e 6 mg de sódio no Orange Nitro; 22 kcal, 5,4 g de carboidratos e 2,5 g de açúcares adicionados no Pink Lemonade; e 22 kcal, 5,5 g de carboidratos e 2,6 g de açúcares adicionados no Red Explosion. A lista de ingredientes traz isomaltulose, beta-alanina, taurina, L-arginina, cafeína, alga Chondrus crispus invernal, aromatizantes, ácido cítrico, ácido málico, estearato de magnésio, sucralose e corantes artificiais.",
+          "Para quem compara produtos com cafeína em cápsula ou pó fora dos pré-treinos, há também o guia de [termogênicos da Max Titanium](/reviews/termogenico-max-titanium-qual-escolher)."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/max-titanium/pre-treino-max-titanium-horus-ou-egide-horus-elite-390g.webp",
+            "alt": "Pote do pré-treino Hórus Elite 390 g da Max Titanium, sabor Pink Boost Pink Lemonade, destacando na frente 2 g de beta-alanina, 400 mg de cafeína, 2.000 mg de taurina, 2.000 mg de arginina e 4 mg de L-citrulinilarginina",
+            "caption": "Foto oficial da Max Titanium: Hórus Elite 390 g, sabor Pink Lemonade.",
+            "objectFit": "contain",
+            "aspectRatio": 1,
+            "href": "https://www.maxtitanium.com.br/horus-elite-390g/p"
+          },
+          {
+            "src": "/images/reviews/max-titanium/pre-treino-max-titanium-horus-ou-egide-tabela-horus-elite-390g.webp",
+            "alt": "Tabela nutricional do Hórus Elite 390 g sabor Pink Lemonade: cerca de 30 porções por embalagem, porção de 13 g (2 dosadores) com 22 kcal, 5,4 g de carboidratos, 2,5 g de açúcares adicionados, 2.000 mg de arginina, 2.000 mg de beta-alanina, 400 mg de cafeína, 2.000 mg de taurina e 4 mg de L-citrulinilarginina",
+            "caption": "Tabela nutricional do Hórus Elite 390 g (porção de 13 g, 2 dosadores), na página do produto na Max Titanium.",
+            "objectFit": "contain",
+            "aspectRatio": 1
+          }
+        ],
+        "links": [
+          {
+            "label": "Ver o Hórus Elite 390 g na Max Titanium",
+            "href": "https://www.maxtitanium.com.br/horus-elite-390g/p",
+            "sponsored": true
+          }
         ]
       },
       {
@@ -168180,27 +168245,28 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Modo de preparo e avisos da loja",
         "paragraphs": [
-          "O modo de preparo das páginas: o Hórus e o Night Train, 8,4 g (um dosador e meio) em 300 ml de água gelada; o Égide, 6 g (um dosador) em 150 ml. As páginas avisam que a quantidade no dosador pode variar com a densidade do pó.",
-          "As três páginas dizem que o produto não é medicamento, que não se deve exceder a recomendação diária da embalagem e que ele deve ficar fora do alcance de crianças. As páginas do Hórus de 300 g, do Égide de 150 g e do Night Train trazem o aviso de que o produto pode conter leite, ovo e soja. Quem tem alguma condição de saúde ou dúvida sobre cafeína deve falar com um médico ou um nutricionista antes de comprar."
+          "O modo de preparo publicado nas páginas e nos rótulos: o Hórus e o Night Train diluem 8,4 g (um dosador e meio) em 300 ml de água gelada; o Égide dilui 6 g (um dosador) em 150 ml; e o Hórus Elite dilui 6,5 g (um dosador raso) em 150 ml de água gelada, com sugestão de uso de 2 porções de 6,5 g ao dia, preferencialmente uma hora antes do exercício. As embalagens avisam que a quantidade no dosador pode variar conforme a densidade do pó.",
+          "Os rótulos destacam que o produto não é um medicamento, que não se deve exceder a recomendação diária de consumo indicada na embalagem e que ele deve ser mantido fora do alcance de crianças. No verso do Hórus Elite constam ainda a indicação para maiores de 19 anos e os avisos \"Contém citrulina\" e \"Este produto não deve ser consumido por gestantes, lactantes e crianças\". Os rótulos do Hórus de 300 g, do Égide de 150 g, do Hórus Elite e do Night Train trazem \"Alérgicos: pode conter leite, ovo e soja\" e \"Não contém glúten\". Quem tem alguma condição de saúde ou dúvida sobre cafeína deve falar com um médico ou nutricionista antes de comprar."
         ]
       },
       {
         "heading": "Qual escolher: Hórus ou Égide",
         "paragraphs": [
-          "A escolha é de perfil: menos cafeína, menor preço por dose ou sem cafeína."
+          "A escolha é de perfil: menos cafeína, até 400 mg na sugestão diária, menor preço por dose ou sem cafeína."
         ],
         "bullets": [
-          "Menos cafeína por dose: Hórus, com 150 mg. O Égide tem 200 mg.",
-          "Menor preço por dose: Égide de 300 g, a R$ 1,80 (R$ 1,76 com o cupom no teste de novembro). O Hórus de 300 g sai a R$ 2,47 (R$ 2,42 com o cupom).",
+          "Menos cafeína por dose: Hórus, com 150 mg em 8,4 g. O Égide declara 200 mg em 6 g.",
+          "Até 400 mg na porção diária do rótulo: Hórus Elite, com 400 mg em 13 g (2 dosadores de 6,5 g, ou 200 mg por dosador), a R$ 4,56 por 13 g (R$ 2,28 por 6,5 g).",
+          "Menor preço por dose: Égide de 300 g, a R$ 1,80 (R$ 1,76 com o código no carrinho). O Hórus de 300 g sai a R$ 2,47 (R$ 2,42 com o código).",
           "Menor preço do pote: Hórus de 300 g, R$ 88,89, ou Hórus de 150 g, R$ 46,89, para começar com um pote pequeno.",
-          "Menos carboidrato por dose no rótulo: Égide, com 0,8 g, e açúcares em quantidade não significativa. O Hórus tem 3,3 g de carboidrato, com 1,8 g de açúcares adicionados.",
+          "Menos carboidrato por dose no rótulo: Égide, com 0,8 g, e açúcares em quantidade não significativa. O Hórus tem 3,3 g de carboidrato (1,8 g de açúcares adicionados), e o Hórus Elite tem de 4,9 g a 5,5 g em 13 g.",
           "Sem cafeína: Night Train, a R$ 3,05 por dose.",
-          "Cupom MAX10EMCASACOMCECILIA: até 10% OFF na Max Titanium. No teste de novembro, deu 2% nestes pré-treinos. As condições estão na [página do cupom da Max Titanium](/cupons/max-titanium)."
+          "Cupom MAX10EMCASACOMCECILIA: até 10% OFF na Max Titanium. As condições estão na [página do cupom da Max Titanium](/cupons/max-titanium)."
         ],
         "postParagraphs": [
           "Se o preço mudar, a conta muda. Refaça a conta por dose com o preço do dia antes de comprar."
         ],
-        "emphasis": "Para pagar menos por dose, o Égide de 300 g ganha dos três; o Hórus só compensa para quem coloca os 150 mg de cafeína acima do preço.",
+        "emphasis": "Para pagar menos por dose, o Égide de 300 g ganha dos quatro; o Hórus entra para quem quer 150 mg de cafeína, e o Hórus Elite para quem busca a tabela de 400 mg em 2 dosadores.",
         "links": [
           {
             "label": "Ver o Égide na Max Titanium",
@@ -168210,6 +168276,11 @@ const reviewsChunk1: unknown[] = [
           {
             "label": "Ver o Hórus na Max Titanium",
             "href": "https://www.maxtitanium.com.br/horus/p",
+            "sponsored": true
+          },
+          {
+            "label": "Ver o Hórus Elite na Max Titanium",
+            "href": "https://www.maxtitanium.com.br/horus-elite-390g/p",
             "sponsored": true
           },
           {
@@ -168224,10 +168295,10 @@ const reviewsChunk1: unknown[] = [
         "bullets": [
           "Qual é o cupom da Max Titanium? É o MAX10EMCASACOMCECILIA, com até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento. Cole no carrinho, em \"Adicionar cupom de desconto\", no campo Código. As regras estão no [cupom Max Titanium](/cupons/max-titanium).",
           "Hórus ou Égide: qual é melhor? Pelo rótulo e pelo preço, o Hórus tem menos cafeína por dose, 150 mg contra 200 mg, e o Égide de 300 g custa menos por dose, porque rende 50 doses de 6 g. A conta está na tabela acima.",
-          "Pré-treino Max Titanium tem cafeína? O Hórus e o Égide têm: 150 mg e 200 mg por dose, pela tabela do rótulo. O Night Train não tem cafeína na tabela nem na lista de ingredientes.",
-          "Qual pré-treino da Max Titanium tem mais cafeína, Hórus ou Égide? O Égide, com 200 mg por dose de 6 g. O Hórus tem 150 mg por dose de 8,4 g. O Shook, que fica fora deste guia, também declara 200 mg por dose.",
+          "Pré-treino Max Titanium tem cafeína? O Hórus (150 mg em 8,4 g), o Égide (200 mg em 6 g) e o Hórus Elite (400 mg na porção de 13 g, ou 200 mg por dosador de 6,5 g) têm cafeína declarada na tabela do rótulo. O Night Train não tem cafeína na tabela nem na lista de ingredientes.",
+          "Qual pré-treino da Max Titanium tem mais cafeína, Hórus ou Égide? Entre os dois do título, o Égide, com 200 mg na dose de 6 g contra 150 mg do Hórus em 8,4 g. Na linha ampliada, o Hórus Elite declara 400 mg na porção da tabela de 13 g (2 dosadores de 6,5 g). O Shook, fora deste guia, declara 200 mg por dose.",
           "Pré-treino Max Titanium sem cafeína existe? Sim, o Night Train, de 300 g. A página o chama de pré-treino sem cafeína, e a tabela do rótulo não traz linha de cafeína.",
-          "Quantas doses tem cada pote? O Hórus rende cerca de 36 doses no pote de 300 g e cerca de 18 no de 150 g. O Égide rende 50 doses no de 300 g e 25 no de 150 g. O Night Train rende cerca de 36.",
+          "Quantas doses tem cada pote? O Hórus rende cerca de 36 doses no pote de 300 g e cerca de 18 no de 150 g. O Égide rende 50 doses no de 300 g e 25 no de 150 g. O Hórus Elite de 390 g rende cerca de 30 porções de 13 g (60 dosadores de 6,5 g). O Night Train rende cerca de 36.",
           "Hórus da Max Titanium é bom? O rótulo declara 150 mg de cafeína, 2.000 mg de beta-alanina, 1.000 mg de taurina e 1.000 mg de arginina por dose de 8,4 g. Se compensa depende da cafeína que você procura e do preço por dose, na tabela acima."
         ]
       }
@@ -168235,7 +168306,7 @@ const reviewsChunk1: unknown[] = [
     "pros": [],
     "cons": [],
     "cta": {
-      "text": "Compare Hórus, Égide e Night Train na loja oficial da Max Titanium e aplique MAX10EMCASACOMCECILIA no carrinho. O desconto é de até 10% e pode variar por produto.",
+      "text": "Compare Hórus, Égide, Hórus Elite e Night Train na loja oficial da Max Titanium e aplique MAX10EMCASACOMCECILIA, de até 10% OFF, no carrinho.",
       "label": "Ir para a Max Titanium",
       "url": "https://www.maxtitanium.com.br/",
       "sponsored": true
@@ -168252,17 +168323,23 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "cupom-max-titanium-como-usar"
+      },
+      {
+        "slug": "termogenico-max-titanium-qual-escolher"
+      },
+      {
+        "slug": "bcaa-max-titanium-qual-escolher"
       }
     ],
     "decision": {
       "takeIf": [
-        "Leve o Hórus se você quer menos cafeína por dose: são 150 mg, contra 200 mg do Égide.",
-        "Leve o Égide de 300 g se o preço por dose decide: ele rende 50 doses e sai mais barato por dose, com ou sem cupom.",
+        "Leve o Égide de 300 g se o preço por dose decide: ele rende 50 doses de 6 g e sai mais barato por dose, com ou sem cupom.",
+        "Leve o Hórus para menos cafeína por dose (150 mg em 8,4 g) ou o Hórus Elite para a tabela de 400 mg em 13 g (2 dosadores), se tiver mais de 19 anos.",
         "Leve o Night Train se você quer um pré-treino sem cafeína na tabela."
       ],
       "skipIf": [
-        "Passe no Égide se você quer a menor cafeína por dose: ele declara 200 mg.",
-        "Passe no Night Train se o preço por dose decide: ele é o mais caro dos três."
+        "Passe no Égide e no Hórus Elite se você quer a menor cafeína por dose do grupo.",
+        "Passe no Hórus Elite na porção cheia de 13 g e no Night Train se o menor custo por dose decide."
       ]
     }
   },
@@ -201174,7 +201251,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "A Max Titanium é boa com o cupom MAX10EMCASACOMCECILIA de até 10% OFF? Proteína por dose e preço por 100 g do 100% Whey, Top Whey 3W, Whey Pro e IsoWhey.",
     "publishedAt": "2 de novembro de 2026",
     "publishedAtISO": "2026-11-02",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-11-30",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/max-titanium/max-titanium-e-boa-capa-v2.webp",
@@ -201273,9 +201350,9 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Creatina, pré-treino, glutamina e BCAA",
         "paragraphs": [
-          "**Creatina.** O pote de [500 g](https://www.maxtitanium.com.br/creatine-pote-500g/p) é o mais barato por grama, e o selo [Creapure](https://www.maxtitanium.com.br/creatina-creapure-250g/p) só existe no pote de 250 g. Os números estão em [creatina Max Titanium: qual pote compensa](/reviews/creatina-max-titanium-qual-pote).",
-          "**Pré-treino.** O [Hórus](https://www.maxtitanium.com.br/horus/p) e o [Égide](https://www.maxtitanium.com.br/egide-300g/p) mudam na cafeína e no preço por dose, e o [Night Train](https://www.maxtitanium.com.br/night-train-/p) é o que não tem cafeína. A tabela de cada um está em [Hórus ou Égide](/reviews/pre-treino-max-titanium-horus-ou-egide).",
-          "**Glutamina e BCAA.** O guia de [glutamina](/reviews/glutamina-qual-escolher-black-skull-max-probiotica) traz o rótulo e o preço por 100 g do pote de 300 g da Max. O BCAA tem os dois formatos comparados no [guia do BCAA](/reviews/bcaa-max-titanium-qual-escolher)."
+          "**Creatina.** O pote de [500 g](https://www.maxtitanium.com.br/creatine-pote-500g/p) é o mais barato por grama entre os quatro do guia, e o selo [Creapure](https://www.maxtitanium.com.br/creatina-creapure-250g/p) só existe no pote de 250 g. Os números estão em [creatina Max Titanium: qual pote compensa](/reviews/creatina-max-titanium-qual-pote).",
+          "**Pré-treino e termogênicos.** O [Hórus](https://www.maxtitanium.com.br/horus/p), o [Égide](https://www.maxtitanium.com.br/egide-300g/p) e o [Hórus Elite](https://www.maxtitanium.com.br/horus-elite-390g/p) mudam na cafeína e no preço por dose, e o [Night Train](https://www.maxtitanium.com.br/night-train-/p) é o que não tem cafeína: veja a tabela de cada um em [Hórus ou Égide](/reviews/pre-treino-max-titanium-horus-ou-egide). Nas fórmulas de cafeína em pó e em cápsula fora dos pré-treinos, a comparação está no guia de [termogênicos da Max Titanium](/reviews/termogenico-max-titanium-qual-escolher).",
+          "**Glutamina, BCAA e outras marcas.** O guia de [glutamina](/reviews/glutamina-qual-escolher-black-skull-max-probiotica) traz o rótulo e o preço por 100 g do pote de 300 g da Max, e o BCAA tem os dois formatos comparados no [guia do BCAA](/reviews/bcaa-max-titanium-qual-escolher). Para ver o whey e a creatina da marca frente a frente com outra fabricante tradicional, leia também [Max Titanium ou Integralmédica](/reviews/max-titanium-ou-integralmedica)."
         ]
       },
       {
@@ -201354,6 +201431,15 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "max-titanium-ou-growth"
+      },
+      {
+        "slug": "max-titanium-ou-integralmedica"
+      },
+      {
+        "slug": "termogenico-max-titanium-qual-escolher"
+      },
+      {
+        "slug": "max-titanium-e-confiavel"
       }
     ]
   },
@@ -216105,6 +216191,12 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "creatina-max-titanium-qual-pote"
+      },
+      {
+        "slug": "hipercalorico-max-titanium-mass-17500"
+      },
+      {
+        "slug": "cupom-max-titanium-primeira-compra"
       }
     ],
     "contentSections": [
@@ -244262,6 +244354,9 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "whey-max-titanium-qual-escolher"
+      },
+      {
+        "slug": "max-titanium-e-confiavel"
       }
     ],
     "contentSections": [
@@ -311411,6 +311506,9 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "max-titanium-e-boa"
+      },
+      {
+        "slug": "bcaa-max-titanium-qual-escolher"
       }
     ],
     "contentSections": [
