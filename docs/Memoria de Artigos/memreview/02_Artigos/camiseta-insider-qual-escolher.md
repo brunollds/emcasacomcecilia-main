@@ -199,7 +199,7 @@ Pedido do Bruno (30/10/2026): os artigos de roupa estão "preço + composição"
 | Calça Futureform | https://creators.insiderstore.com.br/BnhNLQr |
 | Calça Director | https://creators.insiderstore.com.br/tyUZiw9 |
 | Calça Jogger Hybrid | https://creators.insiderstore.com.br/HEARAam |
-| Bermuda Future Shorts | https://creators.insiderstore.com.br/WoER4yJ |
+| Bermuda Future Shorts | https://creators.insiderstore.com.br/nY5vMDM | *(atualizado em 29/11/2026; antigo `WoER4yJ` caía em `-cg` esgotado)*
 | Shorts Esportivo Endorphine | https://creators.insiderstore.com.br/eWVF5vU |
 | Daily T-Shirt (a camiseta, que o artigo cita sem link) | https://creators.insiderstore.com.br/bRopqTz |
 

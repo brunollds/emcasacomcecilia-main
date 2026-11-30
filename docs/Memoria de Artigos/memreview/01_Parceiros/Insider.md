@@ -249,3 +249,16 @@ loja física, CNPJ, Insider Business e vagas.
 - [[presente-amigo-secreto-masculino]] — IL2, artigo de quatro lojas (Insider, Max Titanium, Dr. Peanut e Let's Eat It), publicado em 11/11/2026 (PR #883, `9708fbf0`); a Insider sai com o preço com o código antes do frete
 - [[como-evitar-mancha-de-suor-na-camisa-social]] — IL1, publicado em 12/11/2026 (PR #887, `16b69ffa`); undershirts Leve e Moderado e o kit de 3, com card de estilo
 - [[cueca-para-academia]] — IL5, publicado em 12/11/2026 (PR #892, `df05618c`); Performance avulsa e em kit, com a Mizuno e a Polo London Club pela Amazon
+- [[meia-insider-qual-escolher]] — I13, guia das cinco meias e kits de 5 (revisão Claude + ChatGPT aplicada em 29/11/2026; 8 links Inbazz novos inseridos: `sDtbMvP`, `Vb4DQDf`, `8M9Hs6K`, `HhUrQcA`, `BCEHxA8`, `coWKEzq`, `FyEarPF`, `pTcTg3Q`; GO visual e upload ao CDN verificados em 29/11/2026)
+- [[bermuda-insider-masculina-qual-escolher]] — I14, Future Shorts, Endorphine e Sail-IN (revisão Claude + ChatGPT aplicada em 29/11/2026; `wyeAL43` mantido + 4 links Inbazz novos inseridos: `nY5vMDM`, `J8hSDEa`, `xiksjNH`, `AA69zv3`; antigo `WoER4yJ` substituído por `nY5vMDM` em Lote 1, `camiseta-insider-qual-escolher` e `insider-ou-minimal-club`; GO visual e upload ao CDN verificados em 29/11/2026)
+- [[polo-insider-e-boa]] — I15, Polo Game Changer e kits (revisão Claude + ChatGPT aplicada em 29/11/2026; links `BWXVfsC`, `pZrazLS`, `cjwHRey` e `nY5vMDM` inseridos + 2 `pairsWith`; GO visual e upload ao CDN verificados em 29/11/2026)
+- [[vestido-insider-qual-escolher]] — I16, onze vestidos em cinco tecidos (revisão Claude + ChatGPT aplicada em 29/11/2026; `kcSV5pQ` e `5evyhUD` mantidos + 9 links Inbazz novos inseridos: `kaphAR9`, `nTKhrS7`, `N8jaxFS`, `w5grrYU`, `HwUUYhX`, `HbTsxjT`, `RASuGxU`, `7WxcMAQ`, `edB7PNR`; GO visual e upload ao CDN verificados em 29/11/2026)
+- [[regata-insider-feminina-qual-escolher]] — I8, oito regatas femininas em três grupos (revisão Claude + ChatGPT aplicada em 29/11/2026; `2LrFuhV`, `dazRj26` e `3tQNigp` mantidos + 8 links Inbazz novos inseridos: `64qmN7Z`, `xM7NW6g`, `kgTEfcY`, `GtqqYJe`, `SRLt8wN`, `ihQ5cmP`, `qH6b2jW`, `tKB3mmX`; GO visual e upload ao CDN verificados em 29/11/2026)
+
+### Links de criador já convertidos para o Lote 2 (`29/11/2026`)
+- `Cueca Slip` (`/products/cueca-slip`): `https://creators.insiderstore.com.br/UPe9k7h`
+- `Kit 3 Cuecas Performance` (`/products/kit-3-cuecas-boxer-performance`): `https://creators.insiderstore.com.br/Fa6k2S6`
+- `Kit 5 Cuecas Performance` (`/products/kit-5-cuecas-performance`): `https://creators.insiderstore.com.br/r8g4yrt`
+- `Kit 5 Cuecas Slip` (`/products/kit-5-cuecas-slip`): `https://creators.insiderstore.com.br/c5pjQnv`
+- `Kit 3 Tech T-Shirt masculina` (`/products/kit-3-tech-t-shirt`): `https://creators.insiderstore.com.br/LdfzRNs`
+- `Kit 5 Tech T-Shirt masculina` (`/products/kit-5-tech-t-shirt-1`): `https://creators.insiderstore.com.br/zXaqn3D`

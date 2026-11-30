@@ -101,9 +101,13 @@ Capa: Tube Dress e uma chemise FutureForm (fotos oficiais) e o código. Corpo: u
 ## Matriz de claims
 | Afirmação | Fonte | Status |
 |---|---|---|
-| Composição, detalhes e grade dos onze vestidos | [[insider-frente-b-fatos-2911]] | lido em 29/11 |
-| Tube Dress midi: desconto automático "não acumula com cupons" | ficha, 29/11 | lido; testar no carrinho |
-| Vestido T-Shirt FutureForm sem desconto por ser lançamento | [[Insider]], teste de outubro | reler |
-| EMCASACOMCECILIA nos demais | carrinho | a testar |
-| A loja não tem vestido longo de festa | catálogo de 29/11 | conferir na vitrine |
-| Preços de 29/11 | catálogo | campanha; reler depois de 01/12 |
+| Composição, detalhes e grade real à venda dos onze vestidos | [[insider-frente-b-fatos-2911]] + `.json` ao vivo 29/11 (`Chemise Sem Mangas` e `Gola Canoa` `P–GG`; `Vestido T-Shirt FutureForm` `PP–XGG`; `Midi de Alça FutureForm` e `UltraBold Curto/Túnica` `PP–GG`; demais modelos conforme tabelas das fichas) | verificado em 29/11 |
+| Tube Dress midi: desconto automático "não acumula com cupons" | ficha + checkout 29/11 (`R$ 299 → R$ 254,15`, acumulou no teste anônimo) | verificado em campanha; FAQ literal `Qual é o cupom da Insider?` incluído; orientar conferir |
+| Vestido T-Shirt FutureForm e UltraBold Bolso com cupom | checkout 29/11 (`T-Shirt R$ 289 → R$ 245,65`; `UltraBold R$ 379 → R$ 322,15`) | verificado em campanha; reler depois de 01/12 |
+| EMCASACOMCECILIA nos demais (Tube Curto, Rush, Chemises, Wingsuit) | checkout 29/11 | verificado em campanha |
+| A loja não tem vestido longo de festa e 11 vestidos ativos | vitrine e busca `"vestido"` (29/11) | verificado |
+| Preços e composição FutureForm (85%/15% nas fichas de 4 modelos, 88%/12% no T-Shirt) | fichas lidas em 29/11 | campanha; revisão Claude + ChatGPT aplicada; 9 links Inbazz novos + `kcSV5pQ` e `5evyhUD` inseridos; reler depois de 01/12 |
+
+## Capa e imagens (Job 6 — GO visual e CDN verificados em 29/11/2026)
+- **Capa (`1600×900`, `imageFit: "contain"`):** `/images/reviews/insider/vestido-insider-qual-escolher-capa.webp` (Tube Dress curto + Chemise Sem Mangas FutureForm + `insider.png` + `EMCASACOMCECILIA`).
+- **Corpo (`aspectRatio: 1`, `objectFit: "square"`):** `vestido-insider-tube-dress.webp` (`href: kcSV5pQ`), `vestido-insider-rush.webp` (`href: 5evyhUD`), `vestido-insider-chemise-futureform.webp` (`href: nTKhrS7`), `vestido-insider-wingsuit.webp` (`href: RASuGxU`), `vestido-insider-ultrabold.webp` (`href: 7WxcMAQ`) (fotos oficiais da Insider em `insiderstore.com.br`; enviadas e verificadas no CDN).

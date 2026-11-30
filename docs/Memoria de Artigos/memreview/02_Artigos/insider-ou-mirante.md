@@ -108,6 +108,10 @@ impressões no Search Console e cliques no Bing; conferir no dia.
 Capa: Tech T-Shirt (foto oficial) e o texto "Insider ou Mirante?", sem peça nem logo da Mirante. Corpo: foto da Tech
 T-Shirt, com `href`.
 
+## Links de criador convertidos (29/11/2026)
+- `Kit 3 Tech T-Shirt masculina` (`/products/kit-3-tech-t-shirt`): `https://creators.insiderstore.com.br/LdfzRNs`
+- `Kit 5 Tech T-Shirt masculina` (`/products/kit-5-tech-t-shirt-1`): `https://creators.insiderstore.com.br/zXaqn3D`
+
 ## Matriz de claims
 | Afirmação | Fonte | Status |
 |---|---|---|

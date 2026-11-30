@@ -110,6 +110,10 @@ Capa: a polo em duas cores (fotos oficiais) e o código. Corpo: foto do detalhe 
 | 94% viscose e 6% elastano; gola do mesmo tecido; 3 botões | [[insider-frente-b-fatos-2911]] | lido em 29/11 |
 | Tamanho com 2 cm a mais no comprimento | ficha, 29/11 | lido |
 | A ficha não diz "desamassa no corpo" | ficha, 29/11 | lido; reler a página inteira |
-| Sem polo feminina no catálogo | catálogo de 29/11 | conferir na busca da loja |
-| EMCASACOMCECILIA na polo e no kit | carrinho | a testar |
-| Preços de 29/11 | catálogo | campanha; reler depois de 01/12 |
+| Sem polo feminina no catálogo | busca `"polo"` em 29/11 | verificado (só Game Changer ativa) |
+| EMCASACOMCECILIA na polo e no kit | checkout 29/11 (`avulsa R$ 167 → R$ 141,95`, `Kit 2 → R$ 267,52`) | verificado em campanha; FAQ literal `Qual é o cupom da Insider?` (1ª compra e seguintes); revisão Claude + ChatGPT aplicada; links Inbazz `BWXVfsC`, `pZrazLS`, `cjwHRey` e `nY5vMDM` inseridos; reler depois de 01/12 |
+| Preços de 29/11 e +390 avaliações na PDP | catálogo + página (`Kit 5` com widget misturando peça feminina) | campanha; reler depois de 01/12 |
+
+## Capa e imagens (Job 6 — GO visual e CDN verificados em 29/11/2026)
+- **Capa (`1600×900`, `imageFit: "contain"`):** `/images/reviews/insider/polo-insider-e-boa-capa.webp` (Polo Game Changer Navy e Wine + `insider.png` + `EMCASACOMCECILIA`).
+- **Corpo (`aspectRatio: 1`, `objectFit: "square"`):** `polo-insider-e-boa-peca.webp` e `polo-insider-e-boa-gola-botoes.webp` (ambas com `href: BWXVfsC`, vista frontal com 2 botões visíveis na peça e o 3º coberto pela vista; fotos oficiais da Insider em `insiderstore.com.br`; enviadas e verificadas no CDN).
