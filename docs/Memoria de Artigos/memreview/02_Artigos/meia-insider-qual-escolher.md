@@ -107,7 +107,11 @@ Capa: as três Spectrum (fotos oficiais) e o código. Corpo: uma foto por meia, 
 |---|---|---|
 | Composição, cano e tamanhos das cinco meias | [[insider-frente-b-fatos-2911]] | lido em 29/11 |
 | Preços de 29/11 | idem | campanha; reler depois de 01/12 |
-| EMCASACOMCECILIA nas meias e nos kits | carrinho | a testar |
-| SneakIN aceita o código sozinha, sem valor mínimo | [[Insider]], teste de outubro | verificado; refazer |
-| A Insider não vende meia de compressão | catálogo de 29/11 | conferir na busca da loja |
-| Troca das meias | central de ajuda | a ler |
+| EMCASACOMCECILIA nas meias e nos kits | checkout anônimo 29/11 (`SneakIN` R$ 25 → R$ 21,25 isolada; `Low` R$ 29 → R$ 24,65; `Kit 5 Low` R$ 88,38; `Kit 5 Mid` R$ 97,53) | verificado em campanha; FAQ literal `Qual é o cupom da Insider?` (1ª compra e seguintes); revisão Claude + ChatGPT aplicada (`Kit Mid` cita solado atoalhado); 8 links Inbazz inseridos (`sDtbMvP`..`pTcTg3Q`); reler depois de 01/12 |
+| SneakIN aceita o código sozinha, sem valor mínimo | checkout 29/11 (`R$ 25 → R$ 21,25`) | verificado |
+| A Insider não vende meia de compressão | busca da loja por `"meia"` e `"compressão"` (29/11) | verificado |
+| Troca das meias (21 dias corridos, tag `accessory`) | [[Insider]] + política de troca (cor ou tamanho do mesmo modelo, conforme estoque) | verificado |
+
+## Capa e imagens (Job 6 — GO visual e CDN verificados em 29/11/2026)
+- **Capa (`1600×900`, `imageFit: "contain"`):** `/images/reviews/insider/meia-insider-qual-escolher-capa.webp` (Spectrum Low, Mid e High + `insider.png` + `EMCASACOMCECILIA` 15% OFF).
+- **Corpo (`aspectRatio: 1`, `objectFit: "square"`):** `meia-insider-qual-escolher-spectrum-low.webp` (`href: sDtbMvP`), `meia-insider-qual-escolher-spectrum-mid.webp` (`href: Vb4DQDf`), `meia-insider-qual-escolher-spectrum-high.webp` (`href: 8M9Hs6K`), `meia-insider-qual-escolher-sneakin.webp` (`href: HhUrQcA`), `meia-insider-qual-escolher-noho.webp` (`href: BCEHxA8`) (fotos oficiais da Insider em `insiderstore.com.br`; enviadas e verificadas no CDN).

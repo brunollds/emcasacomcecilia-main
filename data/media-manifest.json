@@ -105450,6 +105450,202 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/insider/bermuda-insider-masculina-endorphine.webp",
+      "local_url": "/images/reviews/insider/bermuda-insider-masculina-endorphine.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 69858,
+      "sha256": "97767bdf5554712e7b223c1908cca229b036ea10de719b327267587994beeeee",
+      "width": 1080,
+      "height": 1080,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "bermuda-insider-masculina-endorphine.webp",
+      "storage_filename": "bermuda-insider-masculina-endorphine.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/bermuda-insider-masculina-qual-escolher.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/bermuda-insider-masculina-qual-escolher.json",
+          "line": 132,
+          "column": 19,
+          "literal": "/images/reviews/insider/bermuda-insider-masculina-endorphine.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 382869,
+          "column": 21,
+          "literal": "/images/reviews/insider/bermuda-insider-masculina-endorphine.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/97767bdf5554712e7b223c1908cca229b036ea10de719b327267587994beeeee/bermuda-insider-masculina-endorphine.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/97767bdf5554712e7b223c1908cca229b036ea10de719b327267587994beeeee/bermuda-insider-masculina-endorphine.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-30T00:28:41.516Z",
+      "verification_etag_or_digest": "97767bdf5554712e7b223c1908cca229b036ea10de719b327267587994beeeee",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
+      "source_path": "public/images/reviews/insider/bermuda-insider-masculina-future-shorts.webp",
+      "local_url": "/images/reviews/insider/bermuda-insider-masculina-future-shorts.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 26156,
+      "sha256": "40c284b3d7d906c358021de3689206ed90d89ba3bfec408da89dcbaffadd6be0",
+      "width": 1080,
+      "height": 1080,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "bermuda-insider-masculina-future-shorts.webp",
+      "storage_filename": "bermuda-insider-masculina-future-shorts.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/bermuda-insider-masculina-qual-escolher.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/bermuda-insider-masculina-qual-escolher.json",
+          "line": 92,
+          "column": 19,
+          "literal": "/images/reviews/insider/bermuda-insider-masculina-future-shorts.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 382829,
+          "column": 21,
+          "literal": "/images/reviews/insider/bermuda-insider-masculina-future-shorts.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/40c284b3d7d906c358021de3689206ed90d89ba3bfec408da89dcbaffadd6be0/bermuda-insider-masculina-future-shorts.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/40c284b3d7d906c358021de3689206ed90d89ba3bfec408da89dcbaffadd6be0/bermuda-insider-masculina-future-shorts.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-30T00:28:41.517Z",
+      "verification_etag_or_digest": "40c284b3d7d906c358021de3689206ed90d89ba3bfec408da89dcbaffadd6be0",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
+      "source_path": "public/images/reviews/insider/bermuda-insider-masculina-qual-escolher-capa.webp",
+      "local_url": "/images/reviews/insider/bermuda-insider-masculina-qual-escolher-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 62524,
+      "sha256": "2314097794c4d19bc40aca1899f4bcdffb07a12248e86519275d961837933826",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "bermuda-insider-masculina-qual-escolher-capa.webp",
+      "storage_filename": "bermuda-insider-masculina-qual-escolher-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/bermuda-insider-masculina-qual-escolher.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/bermuda-insider-masculina-qual-escolher.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/bermuda-insider-masculina-qual-escolher.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/insider/bermuda-insider-masculina-qual-escolher-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/bermuda-insider-masculina-qual-escolher.md",
+          "line": 113,
+          "column": 50,
+          "literal": "/images/reviews/insider/bermuda-insider-masculina-qual-escolher-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 382761,
+          "column": 15,
+          "literal": "/images/reviews/insider/bermuda-insider-masculina-qual-escolher-capa.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/2314097794c4d19bc40aca1899f4bcdffb07a12248e86519275d961837933826/bermuda-insider-masculina-qual-escolher-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/2314097794c4d19bc40aca1899f4bcdffb07a12248e86519275d961837933826/bermuda-insider-masculina-qual-escolher-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-30T00:28:41.517Z",
+      "verification_etag_or_digest": "2314097794c4d19bc40aca1899f4bcdffb07a12248e86519275d961837933826",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
+      "source_path": "public/images/reviews/insider/bermuda-insider-masculina-sail-in.webp",
+      "local_url": "/images/reviews/insider/bermuda-insider-masculina-sail-in.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 79138,
+      "sha256": "a2aa27b3852b1a02a68a8a41e8d7d035189e1775a475263fd7e2b448aed3a31b",
+      "width": 1000,
+      "height": 1000,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "bermuda-insider-masculina-sail-in.webp",
+      "storage_filename": "bermuda-insider-masculina-sail-in.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/bermuda-insider-masculina-qual-escolher.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/bermuda-insider-masculina-qual-escolher.json",
+          "line": 172,
+          "column": 19,
+          "literal": "/images/reviews/insider/bermuda-insider-masculina-sail-in.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 382909,
+          "column": 21,
+          "literal": "/images/reviews/insider/bermuda-insider-masculina-sail-in.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/a2aa27b3852b1a02a68a8a41e8d7d035189e1775a475263fd7e2b448aed3a31b/bermuda-insider-masculina-sail-in.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/a2aa27b3852b1a02a68a8a41e8d7d035189e1775a475263fd7e2b448aed3a31b/bermuda-insider-masculina-sail-in.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-30T00:28:41.517Z",
+      "verification_etag_or_digest": "a2aa27b3852b1a02a68a8a41e8d7d035189e1775a475263fd7e2b448aed3a31b",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
       "source_path": "public/images/reviews/insider/black-friday-insider-capa-discover.webp",
       "local_url": "/images/reviews/insider/black-friday-insider-capa-discover.webp",
       "media_kind": "image",
@@ -113812,6 +114008,296 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/insider/meia-insider-qual-escolher-capa.webp",
+      "local_url": "/images/reviews/insider/meia-insider-qual-escolher-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 83318,
+      "sha256": "96fcad92d1adda80962f4f3d5a734901d1bb7c43c20bcdb6f4e84053ff2bc88a",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "meia-insider-qual-escolher-capa.webp",
+      "storage_filename": "meia-insider-qual-escolher-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/meia-insider-qual-escolher.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/meia-insider-qual-escolher.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/meia-insider-qual-escolher.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/insider/meia-insider-qual-escolher-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/meia-insider-qual-escolher.md",
+          "line": 116,
+          "column": 50,
+          "literal": "/images/reviews/insider/meia-insider-qual-escolher-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 382505,
+          "column": 15,
+          "literal": "/images/reviews/insider/meia-insider-qual-escolher-capa.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/96fcad92d1adda80962f4f3d5a734901d1bb7c43c20bcdb6f4e84053ff2bc88a/meia-insider-qual-escolher-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/96fcad92d1adda80962f4f3d5a734901d1bb7c43c20bcdb6f4e84053ff2bc88a/meia-insider-qual-escolher-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-30T00:28:41.517Z",
+      "verification_etag_or_digest": "96fcad92d1adda80962f4f3d5a734901d1bb7c43c20bcdb6f4e84053ff2bc88a",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
+      "source_path": "public/images/reviews/insider/meia-insider-qual-escolher-noho.webp",
+      "local_url": "/images/reviews/insider/meia-insider-qual-escolher-noho.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 68462,
+      "sha256": "46caf81c5ad0b401f8af751a24bdae92fe459e231543ad25b10244a66bf13028",
+      "width": 1000,
+      "height": 1000,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "meia-insider-qual-escolher-noho.webp",
+      "storage_filename": "meia-insider-qual-escolher-noho.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/meia-insider-qual-escolher.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/meia-insider-qual-escolher.json",
+          "line": 168,
+          "column": 19,
+          "literal": "/images/reviews/insider/meia-insider-qual-escolher-noho.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 382649,
+          "column": 21,
+          "literal": "/images/reviews/insider/meia-insider-qual-escolher-noho.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/46caf81c5ad0b401f8af751a24bdae92fe459e231543ad25b10244a66bf13028/meia-insider-qual-escolher-noho.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/46caf81c5ad0b401f8af751a24bdae92fe459e231543ad25b10244a66bf13028/meia-insider-qual-escolher-noho.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-30T00:28:41.517Z",
+      "verification_etag_or_digest": "46caf81c5ad0b401f8af751a24bdae92fe459e231543ad25b10244a66bf13028",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
+      "source_path": "public/images/reviews/insider/meia-insider-qual-escolher-sneakin.webp",
+      "local_url": "/images/reviews/insider/meia-insider-qual-escolher-sneakin.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 10074,
+      "sha256": "2d5caa5df5217bf8614958da1ce7c4fb52d250126c15d7b518657e80e1b41e56",
+      "width": 1000,
+      "height": 1000,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "meia-insider-qual-escolher-sneakin.webp",
+      "storage_filename": "meia-insider-qual-escolher-sneakin.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/meia-insider-qual-escolher.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/meia-insider-qual-escolher.json",
+          "line": 161,
+          "column": 19,
+          "literal": "/images/reviews/insider/meia-insider-qual-escolher-sneakin.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 382642,
+          "column": 21,
+          "literal": "/images/reviews/insider/meia-insider-qual-escolher-sneakin.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/2d5caa5df5217bf8614958da1ce7c4fb52d250126c15d7b518657e80e1b41e56/meia-insider-qual-escolher-sneakin.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/2d5caa5df5217bf8614958da1ce7c4fb52d250126c15d7b518657e80e1b41e56/meia-insider-qual-escolher-sneakin.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-30T00:28:41.517Z",
+      "verification_etag_or_digest": "2d5caa5df5217bf8614958da1ce7c4fb52d250126c15d7b518657e80e1b41e56",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
+      "source_path": "public/images/reviews/insider/meia-insider-qual-escolher-spectrum-high.webp",
+      "local_url": "/images/reviews/insider/meia-insider-qual-escolher-spectrum-high.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 56112,
+      "sha256": "7335e143f079bf21c67e952a0720ad76cdb00a1711376a73bee7727af7be42a5",
+      "width": 1000,
+      "height": 1000,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "meia-insider-qual-escolher-spectrum-high.webp",
+      "storage_filename": "meia-insider-qual-escolher-spectrum-high.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/meia-insider-qual-escolher.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/meia-insider-qual-escolher.json",
+          "line": 122,
+          "column": 19,
+          "literal": "/images/reviews/insider/meia-insider-qual-escolher-spectrum-high.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 382603,
+          "column": 21,
+          "literal": "/images/reviews/insider/meia-insider-qual-escolher-spectrum-high.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/7335e143f079bf21c67e952a0720ad76cdb00a1711376a73bee7727af7be42a5/meia-insider-qual-escolher-spectrum-high.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/7335e143f079bf21c67e952a0720ad76cdb00a1711376a73bee7727af7be42a5/meia-insider-qual-escolher-spectrum-high.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-30T00:28:41.517Z",
+      "verification_etag_or_digest": "7335e143f079bf21c67e952a0720ad76cdb00a1711376a73bee7727af7be42a5",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
+      "source_path": "public/images/reviews/insider/meia-insider-qual-escolher-spectrum-low.webp",
+      "local_url": "/images/reviews/insider/meia-insider-qual-escolher-spectrum-low.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 81690,
+      "sha256": "4b2b88b96e0df4050f3367e79e6cdd0d34d169321ddb02538d9335eaeab4c1a7",
+      "width": 1000,
+      "height": 1000,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "meia-insider-qual-escolher-spectrum-low.webp",
+      "storage_filename": "meia-insider-qual-escolher-spectrum-low.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/meia-insider-qual-escolher.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/meia-insider-qual-escolher.json",
+          "line": 108,
+          "column": 19,
+          "literal": "/images/reviews/insider/meia-insider-qual-escolher-spectrum-low.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 382589,
+          "column": 21,
+          "literal": "/images/reviews/insider/meia-insider-qual-escolher-spectrum-low.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/4b2b88b96e0df4050f3367e79e6cdd0d34d169321ddb02538d9335eaeab4c1a7/meia-insider-qual-escolher-spectrum-low.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/4b2b88b96e0df4050f3367e79e6cdd0d34d169321ddb02538d9335eaeab4c1a7/meia-insider-qual-escolher-spectrum-low.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-30T00:28:41.517Z",
+      "verification_etag_or_digest": "4b2b88b96e0df4050f3367e79e6cdd0d34d169321ddb02538d9335eaeab4c1a7",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
+      "source_path": "public/images/reviews/insider/meia-insider-qual-escolher-spectrum-mid.webp",
+      "local_url": "/images/reviews/insider/meia-insider-qual-escolher-spectrum-mid.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 110974,
+      "sha256": "9638f42f5c95e2a90f8a86d559b776f79d156264572fd35ef8bd120d31f5e033",
+      "width": 1000,
+      "height": 1000,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "meia-insider-qual-escolher-spectrum-mid.webp",
+      "storage_filename": "meia-insider-qual-escolher-spectrum-mid.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/meia-insider-qual-escolher.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/meia-insider-qual-escolher.json",
+          "line": 115,
+          "column": 19,
+          "literal": "/images/reviews/insider/meia-insider-qual-escolher-spectrum-mid.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 382596,
+          "column": 21,
+          "literal": "/images/reviews/insider/meia-insider-qual-escolher-spectrum-mid.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/9638f42f5c95e2a90f8a86d559b776f79d156264572fd35ef8bd120d31f5e033/meia-insider-qual-escolher-spectrum-mid.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/9638f42f5c95e2a90f8a86d559b776f79d156264572fd35ef8bd120d31f5e033/meia-insider-qual-escolher-spectrum-mid.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-30T00:28:41.517Z",
+      "verification_etag_or_digest": "9638f42f5c95e2a90f8a86d559b776f79d156264572fd35ef8bd120d31f5e033",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
       "source_path": "public/images/reviews/insider/outlet-insider-feminino-vale-a-pena-body-insculpt.webp",
       "local_url": "/images/reviews/insider/outlet-insider-feminino-vale-a-pena-body-insculpt.webp",
       "media_kind": "image",
@@ -115177,6 +115663,155 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/insider/polo-insider-e-boa-capa.webp",
+      "local_url": "/images/reviews/insider/polo-insider-e-boa-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 52036,
+      "sha256": "f158fca5d7319d2651ee8d4bfcfc4190e7af0a4c1cb0cc4237250874f69cfe7c",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "polo-insider-e-boa-capa.webp",
+      "storage_filename": "polo-insider-e-boa-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/polo-insider-e-boa.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/polo-insider-e-boa.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/polo-insider-e-boa.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/insider/polo-insider-e-boa-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/polo-insider-e-boa.md",
+          "line": 118,
+          "column": 50,
+          "literal": "/images/reviews/insider/polo-insider-e-boa-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 383038,
+          "column": 15,
+          "literal": "/images/reviews/insider/polo-insider-e-boa-capa.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/f158fca5d7319d2651ee8d4bfcfc4190e7af0a4c1cb0cc4237250874f69cfe7c/polo-insider-e-boa-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/f158fca5d7319d2651ee8d4bfcfc4190e7af0a4c1cb0cc4237250874f69cfe7c/polo-insider-e-boa-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-30T00:28:41.517Z",
+      "verification_etag_or_digest": "f158fca5d7319d2651ee8d4bfcfc4190e7af0a4c1cb0cc4237250874f69cfe7c",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
+      "source_path": "public/images/reviews/insider/polo-insider-e-boa-gola-botoes.webp",
+      "local_url": "/images/reviews/insider/polo-insider-e-boa-gola-botoes.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 136862,
+      "sha256": "3b7926abeae914056af0ea2a031e0ab54667618427ddc0e872018ee3bef2895f",
+      "width": 1000,
+      "height": 1000,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "polo-insider-e-boa-gola-botoes.webp",
+      "storage_filename": "polo-insider-e-boa-gola-botoes.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/polo-insider-e-boa.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/polo-insider-e-boa.json",
+          "line": 81,
+          "column": 19,
+          "literal": "/images/reviews/insider/polo-insider-e-boa-gola-botoes.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 383095,
+          "column": 21,
+          "literal": "/images/reviews/insider/polo-insider-e-boa-gola-botoes.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/3b7926abeae914056af0ea2a031e0ab54667618427ddc0e872018ee3bef2895f/polo-insider-e-boa-gola-botoes.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/3b7926abeae914056af0ea2a031e0ab54667618427ddc0e872018ee3bef2895f/polo-insider-e-boa-gola-botoes.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-30T00:28:41.517Z",
+      "verification_etag_or_digest": "3b7926abeae914056af0ea2a031e0ab54667618427ddc0e872018ee3bef2895f",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
+      "source_path": "public/images/reviews/insider/polo-insider-e-boa-peca.webp",
+      "local_url": "/images/reviews/insider/polo-insider-e-boa-peca.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 31046,
+      "sha256": "31186023ec8890b0284642a67d5813209ad714e75aba2e7c8dac66371265e2e6",
+      "width": 1080,
+      "height": 1080,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "polo-insider-e-boa-peca.webp",
+      "storage_filename": "polo-insider-e-boa-peca.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/polo-insider-e-boa.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/polo-insider-e-boa.json",
+          "line": 64,
+          "column": 19,
+          "literal": "/images/reviews/insider/polo-insider-e-boa-peca.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 383078,
+          "column": 21,
+          "literal": "/images/reviews/insider/polo-insider-e-boa-peca.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/31186023ec8890b0284642a67d5813209ad714e75aba2e7c8dac66371265e2e6/polo-insider-e-boa-peca.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/31186023ec8890b0284642a67d5813209ad714e75aba2e7c8dac66371265e2e6/polo-insider-e-boa-peca.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-30T00:28:41.517Z",
+      "verification_etag_or_digest": "31186023ec8890b0284642a67d5813209ad714e75aba2e7c8dac66371265e2e6",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
       "source_path": "public/images/reviews/insider/presente-de-natal-insider-kits-gift-card-capa-v2.webp",
       "local_url": "/images/reviews/insider/presente-de-natal-insider-kits-gift-card-capa-v2.webp",
       "media_kind": "image",
@@ -115299,6 +115934,202 @@
       "verified_at": "2026-11-12T00:10:12.213Z",
       "verification_etag_or_digest": "e31d3d31c7ee0b965d4e24461cc20a188d2f7a199a7b88a7f0daafa8de06c87d",
       "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/insider/regata-insider-feminina-cropped-structure.webp",
+      "local_url": "/images/reviews/insider/regata-insider-feminina-cropped-structure.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 34826,
+      "sha256": "b64b58b80e681744a8de90f5ba5c4829a54396803862c22105d702113503cc5e",
+      "width": 1080,
+      "height": 1080,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "regata-insider-feminina-cropped-structure.webp",
+      "storage_filename": "regata-insider-feminina-cropped-structure.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/regata-insider-feminina-qual-escolher.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/regata-insider-feminina-qual-escolher.json",
+          "line": 126,
+          "column": 19,
+          "literal": "/images/reviews/insider/regata-insider-feminina-cropped-structure.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 383683,
+          "column": 21,
+          "literal": "/images/reviews/insider/regata-insider-feminina-cropped-structure.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/b64b58b80e681744a8de90f5ba5c4829a54396803862c22105d702113503cc5e/regata-insider-feminina-cropped-structure.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/b64b58b80e681744a8de90f5ba5c4829a54396803862c22105d702113503cc5e/regata-insider-feminina-cropped-structure.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-30T00:28:41.517Z",
+      "verification_etag_or_digest": "b64b58b80e681744a8de90f5ba5c4829a54396803862c22105d702113503cc5e",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
+      "source_path": "public/images/reviews/insider/regata-insider-feminina-inaction.webp",
+      "local_url": "/images/reviews/insider/regata-insider-feminina-inaction.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 31550,
+      "sha256": "9af3b8a9ec83648d6d3f08a9fa0789e2ee54be1c21aaa04e64f474f2f517f47c",
+      "width": 1000,
+      "height": 1000,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "regata-insider-feminina-inaction.webp",
+      "storage_filename": "regata-insider-feminina-inaction.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/regata-insider-feminina-qual-escolher.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/regata-insider-feminina-qual-escolher.json",
+          "line": 166,
+          "column": 19,
+          "literal": "/images/reviews/insider/regata-insider-feminina-inaction.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 383723,
+          "column": 21,
+          "literal": "/images/reviews/insider/regata-insider-feminina-inaction.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/9af3b8a9ec83648d6d3f08a9fa0789e2ee54be1c21aaa04e64f474f2f517f47c/regata-insider-feminina-inaction.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/9af3b8a9ec83648d6d3f08a9fa0789e2ee54be1c21aaa04e64f474f2f517f47c/regata-insider-feminina-inaction.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-30T00:28:41.517Z",
+      "verification_etag_or_digest": "9af3b8a9ec83648d6d3f08a9fa0789e2ee54be1c21aaa04e64f474f2f517f47c",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
+      "source_path": "public/images/reviews/insider/regata-insider-feminina-intech.webp",
+      "local_url": "/images/reviews/insider/regata-insider-feminina-intech.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 33174,
+      "sha256": "1e58069817796a8281dd0c25b9eaaac7aef789f481ec9c7d4fd17b2b259455e1",
+      "width": 1000,
+      "height": 1000,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "regata-insider-feminina-intech.webp",
+      "storage_filename": "regata-insider-feminina-intech.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/regata-insider-feminina-qual-escolher.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/regata-insider-feminina-qual-escolher.json",
+          "line": 85,
+          "column": 19,
+          "literal": "/images/reviews/insider/regata-insider-feminina-intech.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 383642,
+          "column": 21,
+          "literal": "/images/reviews/insider/regata-insider-feminina-intech.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/1e58069817796a8281dd0c25b9eaaac7aef789f481ec9c7d4fd17b2b259455e1/regata-insider-feminina-intech.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/1e58069817796a8281dd0c25b9eaaac7aef789f481ec9c7d4fd17b2b259455e1/regata-insider-feminina-intech.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-30T00:28:41.517Z",
+      "verification_etag_or_digest": "1e58069817796a8281dd0c25b9eaaac7aef789f481ec9c7d4fd17b2b259455e1",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
+      "source_path": "public/images/reviews/insider/regata-insider-feminina-qual-escolher-capa.webp",
+      "local_url": "/images/reviews/insider/regata-insider-feminina-qual-escolher-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 55650,
+      "sha256": "e1b7fd9ba6c9570e9246bd26429ad6ddcf5929411fc1d0b0c50a38e6fa2c5ab0",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "regata-insider-feminina-qual-escolher-capa.webp",
+      "storage_filename": "regata-insider-feminina-qual-escolher-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/regata-insider-feminina-qual-escolher.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/regata-insider-feminina-qual-escolher.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/regata-insider-feminina-qual-escolher.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/insider/regata-insider-feminina-qual-escolher-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/regata-insider-feminina-qual-escolher.md",
+          "line": 116,
+          "column": 50,
+          "literal": "/images/reviews/insider/regata-insider-feminina-qual-escolher-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 383581,
+          "column": 15,
+          "literal": "/images/reviews/insider/regata-insider-feminina-qual-escolher-capa.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/e1b7fd9ba6c9570e9246bd26429ad6ddcf5929411fc1d0b0c50a38e6fa2c5ab0/regata-insider-feminina-qual-escolher-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/e1b7fd9ba6c9570e9246bd26429ad6ddcf5929411fc1d0b0c50a38e6fa2c5ab0/regata-insider-feminina-qual-escolher-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-30T00:28:41.517Z",
+      "verification_etag_or_digest": "e1b7fd9ba6c9570e9246bd26429ad6ddcf5929411fc1d0b0c50a38e6fa2c5ab0",
+      "verification_status": "verified",
+      "staged": true
     },
     {
       "source_path": "public/images/reviews/insider/selecao-insider-calca-futureform-masculina.webp",
@@ -117034,6 +117865,296 @@
       "verified_at": "2026-11-10T22:34:49.935Z",
       "verification_etag_or_digest": "89ef7a1d8e88d96c62312fc8fa47886919fba05ad3fbcd324a14cf30a7cc251e",
       "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/insider/vestido-insider-chemise-futureform.webp",
+      "local_url": "/images/reviews/insider/vestido-insider-chemise-futureform.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 28674,
+      "sha256": "c770b7d1ee2e59e08e26214700b5b050b0cfefafe38655e2ffdc56677a12b580",
+      "width": 1000,
+      "height": 1000,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "vestido-insider-chemise-futureform.webp",
+      "storage_filename": "vestido-insider-chemise-futureform.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/vestido-insider-qual-escolher.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/vestido-insider-qual-escolher.json",
+          "line": 224,
+          "column": 19,
+          "literal": "/images/reviews/insider/vestido-insider-chemise-futureform.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 383437,
+          "column": 21,
+          "literal": "/images/reviews/insider/vestido-insider-chemise-futureform.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/c770b7d1ee2e59e08e26214700b5b050b0cfefafe38655e2ffdc56677a12b580/vestido-insider-chemise-futureform.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/c770b7d1ee2e59e08e26214700b5b050b0cfefafe38655e2ffdc56677a12b580/vestido-insider-chemise-futureform.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-30T00:28:41.517Z",
+      "verification_etag_or_digest": "c770b7d1ee2e59e08e26214700b5b050b0cfefafe38655e2ffdc56677a12b580",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
+      "source_path": "public/images/reviews/insider/vestido-insider-qual-escolher-capa.webp",
+      "local_url": "/images/reviews/insider/vestido-insider-qual-escolher-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 46190,
+      "sha256": "f459c708101f4c7a15ba4b5f672378573ae7bb29aca90fd1c3dbf6d8e8506b89",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "vestido-insider-qual-escolher-capa.webp",
+      "storage_filename": "vestido-insider-qual-escolher-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/vestido-insider-qual-escolher.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/vestido-insider-qual-escolher.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/vestido-insider-qual-escolher.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/insider/vestido-insider-qual-escolher-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/vestido-insider-qual-escolher.md",
+          "line": 112,
+          "column": 50,
+          "literal": "/images/reviews/insider/vestido-insider-qual-escolher-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 383237,
+          "column": 15,
+          "literal": "/images/reviews/insider/vestido-insider-qual-escolher-capa.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/f459c708101f4c7a15ba4b5f672378573ae7bb29aca90fd1c3dbf6d8e8506b89/vestido-insider-qual-escolher-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/f459c708101f4c7a15ba4b5f672378573ae7bb29aca90fd1c3dbf6d8e8506b89/vestido-insider-qual-escolher-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-30T00:28:41.517Z",
+      "verification_etag_or_digest": "f459c708101f4c7a15ba4b5f672378573ae7bb29aca90fd1c3dbf6d8e8506b89",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
+      "source_path": "public/images/reviews/insider/vestido-insider-rush.webp",
+      "local_url": "/images/reviews/insider/vestido-insider-rush.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 26158,
+      "sha256": "eadc314d489bce65e3d6c07c69bc107e39143a5e8f3387ddce1db2c47a7dcd1b",
+      "width": 1080,
+      "height": 1080,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "vestido-insider-rush.webp",
+      "storage_filename": "vestido-insider-rush.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/vestido-insider-qual-escolher.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/vestido-insider-qual-escolher.json",
+          "line": 142,
+          "column": 19,
+          "literal": "/images/reviews/insider/vestido-insider-rush.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 383355,
+          "column": 21,
+          "literal": "/images/reviews/insider/vestido-insider-rush.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/eadc314d489bce65e3d6c07c69bc107e39143a5e8f3387ddce1db2c47a7dcd1b/vestido-insider-rush.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/eadc314d489bce65e3d6c07c69bc107e39143a5e8f3387ddce1db2c47a7dcd1b/vestido-insider-rush.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-30T00:28:41.517Z",
+      "verification_etag_or_digest": "eadc314d489bce65e3d6c07c69bc107e39143a5e8f3387ddce1db2c47a7dcd1b",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
+      "source_path": "public/images/reviews/insider/vestido-insider-tube-dress.webp",
+      "local_url": "/images/reviews/insider/vestido-insider-tube-dress.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 25200,
+      "sha256": "6da9bb29f9816afe7d9eeba4aec4636e947f4c02f1729aa0eca1763f229c58fa",
+      "width": 1000,
+      "height": 1000,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "vestido-insider-tube-dress.webp",
+      "storage_filename": "vestido-insider-tube-dress.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/vestido-insider-qual-escolher.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/vestido-insider-qual-escolher.json",
+          "line": 102,
+          "column": 19,
+          "literal": "/images/reviews/insider/vestido-insider-tube-dress.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 383315,
+          "column": 21,
+          "literal": "/images/reviews/insider/vestido-insider-tube-dress.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/6da9bb29f9816afe7d9eeba4aec4636e947f4c02f1729aa0eca1763f229c58fa/vestido-insider-tube-dress.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/6da9bb29f9816afe7d9eeba4aec4636e947f4c02f1729aa0eca1763f229c58fa/vestido-insider-tube-dress.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-30T00:28:41.517Z",
+      "verification_etag_or_digest": "6da9bb29f9816afe7d9eeba4aec4636e947f4c02f1729aa0eca1763f229c58fa",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
+      "source_path": "public/images/reviews/insider/vestido-insider-ultrabold.webp",
+      "local_url": "/images/reviews/insider/vestido-insider-ultrabold.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 19526,
+      "sha256": "cb0efc3b9a1dab7543c2888e0776987a1e1916e348dcf48f640df44fd324a310",
+      "width": 1000,
+      "height": 1000,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "vestido-insider-ultrabold.webp",
+      "storage_filename": "vestido-insider-ultrabold.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/vestido-insider-qual-escolher.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/vestido-insider-qual-escolher.json",
+          "line": 271,
+          "column": 19,
+          "literal": "/images/reviews/insider/vestido-insider-ultrabold.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 383484,
+          "column": 21,
+          "literal": "/images/reviews/insider/vestido-insider-ultrabold.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/cb0efc3b9a1dab7543c2888e0776987a1e1916e348dcf48f640df44fd324a310/vestido-insider-ultrabold.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/cb0efc3b9a1dab7543c2888e0776987a1e1916e348dcf48f640df44fd324a310/vestido-insider-ultrabold.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-30T00:28:41.517Z",
+      "verification_etag_or_digest": "cb0efc3b9a1dab7543c2888e0776987a1e1916e348dcf48f640df44fd324a310",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
+      "source_path": "public/images/reviews/insider/vestido-insider-wingsuit.webp",
+      "local_url": "/images/reviews/insider/vestido-insider-wingsuit.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 29526,
+      "sha256": "5964aca52de7ef3e2251fa4f3ac80420adef256d31c248d1bab831d78ed3b721",
+      "width": 1000,
+      "height": 1000,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "vestido-insider-wingsuit.webp",
+      "storage_filename": "vestido-insider-wingsuit.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/vestido-insider-qual-escolher.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/vestido-insider-qual-escolher.json",
+          "line": 264,
+          "column": 19,
+          "literal": "/images/reviews/insider/vestido-insider-wingsuit.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 383477,
+          "column": 21,
+          "literal": "/images/reviews/insider/vestido-insider-wingsuit.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/5964aca52de7ef3e2251fa4f3ac80420adef256d31c248d1bab831d78ed3b721/vestido-insider-wingsuit.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/5964aca52de7ef3e2251fa4f3ac80420adef256d31c248d1bab831d78ed3b721/vestido-insider-wingsuit.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-30T00:28:41.517Z",
+      "verification_etag_or_digest": "5964aca52de7ef3e2251fa4f3ac80420adef256d31c248d1bab831d78ed3b721",
+      "verification_status": "verified",
+      "staged": true
     },
     {
       "source_path": "public/images/reviews/iwannasleep/1-escolha-produto.webp",

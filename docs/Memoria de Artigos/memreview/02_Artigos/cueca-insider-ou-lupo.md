@@ -110,6 +110,12 @@ Lupo, as comparações são com Mash, Polo Wear, Zorba e Puma: quem compara com 
 Capa: Boxer Comfort (foto oficial) e o texto "Insider ou Lupo?", sem peça nem logo da Lupo. Corpo: foto da Comfort e
 da Performance, com `href`.
 
+## Links de criador convertidos (29/11/2026)
+- `Cueca Slip` (`/products/cueca-slip`): `https://creators.insiderstore.com.br/UPe9k7h`
+- `Kit 3 Cuecas Performance` (`/products/kit-3-cuecas-boxer-performance`): `https://creators.insiderstore.com.br/Fa6k2S6`
+- `Kit 5 Cuecas Performance` (`/products/kit-5-cuecas-performance`): `https://creators.insiderstore.com.br/r8g4yrt`
+- `Kit 5 Cuecas Slip` (`/products/kit-5-cuecas-slip`): `https://creators.insiderstore.com.br/c5pjQnv`
+
 ## Matriz de claims
 | Afirmação | Fonte | Status |
 |---|---|---|

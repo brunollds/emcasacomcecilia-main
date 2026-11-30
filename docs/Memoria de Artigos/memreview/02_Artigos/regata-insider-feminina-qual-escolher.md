@@ -104,9 +104,14 @@ Capa: Intech e High Neck (fotos oficiais) e o código. Corpo: uma foto por grupo
 ## Matriz de claims
 | Afirmação | Fonte | Status |
 |---|---|---|
-| Composição, detalhes e grade das oito regatas | [[insider-frente-b-fatos-2911]] | lido em 29/11 |
+| Composição, detalhes e grade das oito regatas | [[insider-frente-b-fatos-2911]] + `.json` ao vivo 29/11 (`Intech` e `High Neck` `PP–XGG`, `IN-ACTION` `P–GG`, `IN-FORM` tamanho único) | verificado em 29/11 |
 | Nenhuma ficha fala de bojo | fichas, 29/11 | lido; confirmar na busca da loja |
 | High Neck Indigo com outra composição | ficha, 29/11 | lido |
 | Linha masculina só tem a Intech | catálogo de 29/11 | lido |
-| EMCASACOMCECILIA nas regatas e no kit | carrinho | a testar |
-| Preços de 29/11 | catálogo | campanha; reler depois de 01/12 |
+| EMCASACOMCECILIA nas regatas e no kit | checkout 29/11 (`Intech` R$ 83,40 → R$ 70,89; `High Neck` R$ 188 → R$ 159,80; `Nadador` R$ 169 → R$ 143,65; `Kit 3 Intech preta` R$ 296,72) | verificado em campanha; FAQ literal `Qual é o cupom da Insider?` (1ª compra e seguintes); revisão Claude + ChatGPT aplicada; 8 links Inbazz novos inseridos; reler depois de 01/12 |
+| Ausência de bojo e busca `"regata"` / `"bojo"` | busca na loja (29/11): lista `The Perfect Top`, nenhuma das 8 tem bojo | verificado; transparência omitida do FAQ por ausência nas avaliações lidas |
+| Preços de 29/11 e composição Indigo (Intech e High Neck `62%/30%/8%`) | páginas lidas em 29/11 | campanha; reler depois de 01/12 |
+
+## Capa e imagens (Job 6 — GO visual e CDN verificados em 29/11/2026)
+- **Capa (`1600×900`, `imageFit: "contain"`):** `/images/reviews/insider/regata-insider-feminina-qual-escolher-capa.webp` (Intech preta + High Neck preta + `insider.png` + `EMCASACOMCECILIA`).
+- **Corpo (`aspectRatio: 1`, `objectFit: "square"`):** `regata-insider-feminina-intech.webp` (`href: 2LrFuhV`), `regata-insider-feminina-cropped-structure.webp` (`href: dazRj26`), `regata-insider-feminina-inaction.webp` (`href: GtqqYJe`) (fotos oficiais da Insider em `insiderstore.com.br`; enviadas e verificadas no CDN).

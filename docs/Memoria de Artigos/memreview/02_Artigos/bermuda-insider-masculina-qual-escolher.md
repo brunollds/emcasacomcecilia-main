@@ -103,8 +103,12 @@ Capa: Future Shorts e Endorphine (fotos oficiais) e o código. Corpo: foto de ca
 ## Matriz de claims
 | Afirmação | Fonte | Status |
 |---|---|---|
-| Corte, composição e tamanhos das três | [[insider-frente-b-fatos-2911]] | lido em 29/11 |
-| Endorphine: desconto automático "não acumula com cupons" | ficha, 29/11 | lido; testar no carrinho |
-| EMCASACOMCECILIA na Future Shorts, na Sail-IN e no kit | carrinho | a testar |
-| Preços de 29/11 | catálogo | campanha; reler depois de 01/12 |
-| Peça "Everyday" | busca da loja | a ler |
+| Corte, composição e grade real à venda das três | [[insider-frente-b-fatos-2911]] + `.json` ao vivo 29/11 (`Future Shorts` `P a XGG`, `20 cm de comprimento`; `Sail-IN` `PP a XGG`; `Endorphine` `PP a XXGG`; `Kit Presente Casual` `R$ 405,15` de `R$ 630`) | verificado em 29/11 |
+| Endorphine: desconto automático "não acumula com cupons" | ficha + checkout 29/11 (`R$ 167 → R$ 141,95`, acumulou no teste anônimo) | verificado; orientar conferir no resumo |
+| EMCASACOMCECILIA na Future Shorts, na Sail-IN, no kit e regra C13d | checkout 29/11 (`Future` R$ 262 → R$ 222,70; `Sail-IN` R$ 314,70 → R$ 267,50; `Kit 2 Endorphine` R$ 269,65) | verificado em campanha; revisão Claude + ChatGPT aplicada; 4 links Inbazz novos inseridos; reler depois de 01/12 |
+| Preços de 29/11 | catálogo + checkout | campanha; reler depois de 01/12 |
+| Peça "Everyday" e composição `Sail-IN` | busca e aba Composição (`88%/12%` ext.; `88%/12%` poliéster/elastano forro; sem `Everyday`) | verificado em 29/11 |
+
+## Capa e imagens (Job 6 — GO visual e CDN verificados em 29/11/2026)
+- **Capa (`1600×900`, `imageFit: "contain"`):** `/images/reviews/insider/bermuda-insider-masculina-qual-escolher-capa.webp` (Future Shorts + Endorphine + `insider.png` + `EMCASACOMCECILIA`).
+- **Corpo (`aspectRatio: 1`, `objectFit: "square"`):** `bermuda-insider-masculina-future-shorts.webp` (`href: nY5vMDM`), `bermuda-insider-masculina-endorphine.webp` (`href: wyeAL43`), `bermuda-insider-masculina-sail-in.webp` (`href: J8hSDEa`) (fotos oficiais da Insider em `insiderstore.com.br`; enviadas e verificadas no CDN). Nota: links convertidos no Inbazz em 29/11 (`nY5vMDM`, `J8hSDEa`, `xiksjNH`, `AA69zv3`).
