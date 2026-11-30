@@ -618,3 +618,13 @@ Relatório colado pelo Bruno em 30/11; autocompletar relido aqui em 30/11. Propo
 - "epic probiotica" → para que serve, pré treino, frutas vermelhas, tabela nutricional, 300g, "pre workout epic probiotica".
 - "pré treino probiotica" → frutas vermelhas, epic, sachê, maçã verde, melancia, é bom, tabela nutricional, sem cafeína, 300g.
 - No ar: `probiotica-e-boa` cita o Mass Monster 3200 (3 kg) e o Massa Nitro (refil) num parágrafo de hipercalórico; nenhum artigo cita o Epic.
+
+## Black Skull: Frente B, termogênico, aminoácidos e barra (30/11/2026)
+
+Relatório colado pelo Bruno em 30/11 (catálogo VTEX, Trends e SERP; números do relatório, não relidos aqui). Autocompletar conferido aqui em 30/11:
+
+- "thermo flame black skull": para que serve, é bom, como tomar, efeitos colaterais, tabela nutricional, emagrece, composição, 60 caps. "thermo flame": 120 caps, composição.
+- "bcaa black skull": como tomar, é bom, para que serve, 30 cápsulas, em pó, 100 cápsulas, 2400, 30 tablets. "9eaa black skull": para que serve, como tomar, 300g.
+- "whey bar black skull": zero lactose, tem açúcar, tabela nutricional, brownie, morango, 45g, pistache, chocolate. "barra black skull": zero lactose, brownie, pistache, gourmet, tabela nutricional. "gourmet zero black skull" puxa o whey Gourmet Zero Lactose, não a barra.
+
+No acervo em 30/11: nenhum artigo sobre o Thermo Flame (só citado em `black-skull-mercado-livre-ou-site`), nenhum sobre BCAA ou 9EAA da Black Skull, e a Whey Bar só no comparativo `barra-de-proteina-qual-escolher`. Viraram as propostas BK1 a BK3 na Fila.
