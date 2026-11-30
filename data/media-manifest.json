@@ -106767,6 +106767,45 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/insider/calca-para-viagem-de-aviao-capa.webp",
+      "local_url": "/images/reviews/insider/calca-para-viagem-de-aviao-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 46240,
+      "sha256": "0596aeced9ed5a6b15fedd3402c99f6640c27ba54ace733098913b7ae2f1206f",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "calca-para-viagem-de-aviao-capa.webp",
+      "storage_filename": "calca-para-viagem-de-aviao-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/calca-para-viagem-de-aviao.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/calca-para-viagem-de-aviao.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/insider/calca-para-viagem-de-aviao-capa.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/0596aeced9ed5a6b15fedd3402c99f6640c27ba54ace733098913b7ae2f1206f/calca-para-viagem-de-aviao-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/0596aeced9ed5a6b15fedd3402c99f6640c27ba54ace733098913b7ae2f1206f/calca-para-viagem-de-aviao-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-30T14:20:02.603Z",
+      "verification_etag_or_digest": "0596aeced9ed5a6b15fedd3402c99f6640c27ba54ace733098913b7ae2f1206f",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
       "source_path": "public/images/reviews/insider/calcinha-insider-qual-escolher-brief-laser.webp",
       "local_url": "/images/reviews/insider/calcinha-insider-qual-escolher-brief-laser.webp",
       "media_kind": "image",
@@ -109676,6 +109715,45 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/insider/camiseta-que-nao-amassa-capa.webp",
+      "local_url": "/images/reviews/insider/camiseta-que-nao-amassa-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 42350,
+      "sha256": "9e95d1a2d0a4d73a63966105decceca3206a2c4bff4fecd8596d2f10c25225cc",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "camiseta-que-nao-amassa-capa.webp",
+      "storage_filename": "camiseta-que-nao-amassa-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/camiseta-que-nao-amassa.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/camiseta-que-nao-amassa.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/insider/camiseta-que-nao-amassa-capa.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/9e95d1a2d0a4d73a63966105decceca3206a2c4bff4fecd8596d2f10c25225cc/camiseta-que-nao-amassa-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/9e95d1a2d0a4d73a63966105decceca3206a2c4bff4fecd8596d2f10c25225cc/camiseta-que-nao-amassa-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-30T14:20:02.604Z",
+      "verification_etag_or_digest": "9e95d1a2d0a4d73a63966105decceca3206a2c4bff4fecd8596d2f10c25225cc",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
       "source_path": "public/images/reviews/insider/como-evitar-mancha-de-suor-na-camisa-social-capa-v2.webp",
       "local_url": "/images/reviews/insider/como-evitar-mancha-de-suor-na-camisa-social-capa-v2.webp",
       "media_kind": "image",
@@ -110037,6 +110115,84 @@
       "verified_at": "2026-11-11T00:02:18.030Z",
       "verification_etag_or_digest": "9e2b4e1a1fb50f7d83a73c87befafe60bcb5747e222278abd8747f737fe3ef24",
       "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/insider/cueca-insider-ou-lupo-capa.webp",
+      "local_url": "/images/reviews/insider/cueca-insider-ou-lupo-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 34016,
+      "sha256": "657ce90a735e1ee4e6fa1feefe3bb3e2087be925c59962789aaf035f42f6f422",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "cueca-insider-ou-lupo-capa.webp",
+      "storage_filename": "cueca-insider-ou-lupo-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/cueca-insider-ou-lupo.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/cueca-insider-ou-lupo.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/insider/cueca-insider-ou-lupo-capa.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/657ce90a735e1ee4e6fa1feefe3bb3e2087be925c59962789aaf035f42f6f422/cueca-insider-ou-lupo-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/657ce90a735e1ee4e6fa1feefe3bb3e2087be925c59962789aaf035f42f6f422/cueca-insider-ou-lupo-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-30T14:20:02.604Z",
+      "verification_etag_or_digest": "657ce90a735e1ee4e6fa1feefe3bb3e2087be925c59962789aaf035f42f6f422",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
+      "source_path": "public/images/reviews/insider/cueca-insider-ou-lupo-comfort.webp",
+      "local_url": "/images/reviews/insider/cueca-insider-ou-lupo-comfort.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 25150,
+      "sha256": "333a1fc4a0119896316c784c205b87677c9d1673b3d7fdf0caaaadbe5a6b200d",
+      "width": 1000,
+      "height": 1000,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "cueca-insider-ou-lupo-comfort.webp",
+      "storage_filename": "cueca-insider-ou-lupo-comfort.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/cueca-insider-ou-lupo.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/cueca-insider-ou-lupo.json",
+          "line": 107,
+          "column": 19,
+          "literal": "/images/reviews/insider/cueca-insider-ou-lupo-comfort.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/333a1fc4a0119896316c784c205b87677c9d1673b3d7fdf0caaaadbe5a6b200d/cueca-insider-ou-lupo-comfort.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/333a1fc4a0119896316c784c205b87677c9d1673b3d7fdf0caaaadbe5a6b200d/cueca-insider-ou-lupo-comfort.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-30T14:20:02.604Z",
+      "verification_etag_or_digest": "333a1fc4a0119896316c784c205b87677c9d1673b3d7fdf0caaaadbe5a6b200d",
+      "verification_status": "verified",
+      "staged": true
     },
     {
       "source_path": "public/images/reviews/insider/cueca-para-academia-capa-v2.webp",
@@ -111815,6 +111971,45 @@
       "verified_at": "2026-11-05T21:38:01.361Z",
       "verification_etag_or_digest": "f92e50ff443cf0c7614e8ac120372d48a6232c30f8300c5318d654812c572af2",
       "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/insider/insider-ou-mirante-capa.webp",
+      "local_url": "/images/reviews/insider/insider-ou-mirante-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 40850,
+      "sha256": "c9ccf30c8ca539276bf91557b82d922bf08932c9d85cb81bc25f9344b85b2430",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "insider-ou-mirante-capa.webp",
+      "storage_filename": "insider-ou-mirante-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/insider-ou-mirante.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/insider-ou-mirante.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/insider/insider-ou-mirante-capa.webp",
+          "authority": "source"
+        }
+      ],
+      "remote_key": "v1/image/c9ccf30c8ca539276bf91557b82d922bf08932c9d85cb81bc25f9344b85b2430/insider-ou-mirante-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/c9ccf30c8ca539276bf91557b82d922bf08932c9d85cb81bc25f9344b85b2430/insider-ou-mirante-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-30T14:20:02.604Z",
+      "verification_etag_or_digest": "c9ccf30c8ca539276bf91557b82d922bf08932c9d85cb81bc25f9344b85b2430",
+      "verification_status": "verified",
+      "staged": true
     },
     {
       "source_path": "public/images/reviews/insider/insider-passo-2-checkout.webp",

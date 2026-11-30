@@ -222558,7 +222558,7 @@ const reviewsChunk1: unknown[] = [
               "R$ 254,15"
             ],
             [
-              "[Calça Wide Leg com Bolso UltraBold](https://www.insiderstore.com.br/discount/EMCASACOMCECILIA?redirect=/products/calca-wide-leg-com-bolso-ultrabold-feminino?utm_source=influmkt&utm_medium=3c994aaa&utm_campaign=EMCASACOMCECILIA&cupom=EMCASACOMCECILIA)",
+              "[Calça Wide Leg com Bolso UltraBold](https://creators.insiderstore.com.br/RpYCfsV)",
               "Pernas amplas, cós elástico, bolsos faca",
               "77% viscose, 18% poliamida e 5% elastano",
               "PP a GG",
@@ -222632,14 +222632,14 @@ const reviewsChunk1: unknown[] = [
             "alt": "Mulher de corpo inteiro com a calça Wide Leg UltraBold preta e blusa preta de alças, com as pernas largas até o chão",
             "caption": "A Wide Leg na cor preta. Foto: Insider.",
             "objectFit": "square",
-            "href": "https://www.insiderstore.com.br/discount/EMCASACOMCECILIA?redirect=/products/calca-wide-leg-com-bolso-ultrabold-feminino?utm_source=influmkt&utm_medium=3c994aaa&utm_campaign=EMCASACOMCECILIA&cupom=EMCASACOMCECILIA"
+            "href": "https://creators.insiderstore.com.br/RpYCfsV"
           },
           {
             "src": "/images/reviews/insider/calca-insider-feminina-qual-escolher-wide-leg-costas.webp",
             "alt": "Mulher de costas com a calça Wide Leg UltraBold preta, mostrando a largura das pernas",
             "caption": "A Wide Leg vista de costas. Foto: Insider.",
             "objectFit": "square",
-            "href": "https://www.insiderstore.com.br/discount/EMCASACOMCECILIA?redirect=/products/calca-wide-leg-com-bolso-ultrabold-feminino?utm_source=influmkt&utm_medium=3c994aaa&utm_campaign=EMCASACOMCECILIA&cupom=EMCASACOMCECILIA"
+            "href": "https://creators.insiderstore.com.br/RpYCfsV"
           }
         ],
         "styling": {
@@ -222647,7 +222647,7 @@ const reviewsChunk1: unknown[] = [
           "items": [
             {
               "piece": "Calça Wide Leg UltraBold",
-              "url": "https://www.insiderstore.com.br/discount/EMCASACOMCECILIA?redirect=/products/calca-wide-leg-com-bolso-ultrabold-feminino?utm_source=influmkt&utm_medium=3c994aaa&utm_campaign=EMCASACOMCECILIA&cupom=EMCASACOMCECILIA",
+              "url": "https://creators.insiderstore.com.br/RpYCfsV",
               "howTo": "Com a perna larga, use tênis ou sapatilha. A blusa pode ficar por dentro do cós elástico.",
               "occasion": "Dias amenos e frios, como indica a loja.",
               "pairsWith": [
@@ -222804,7 +222804,7 @@ const reviewsChunk1: unknown[] = [
           },
           {
             "label": "Ver Calça Wide Leg UltraBold na Insider",
-            "href": "https://www.insiderstore.com.br/discount/EMCASACOMCECILIA?redirect=/products/calca-wide-leg-com-bolso-ultrabold-feminino?utm_source=influmkt&utm_medium=3c994aaa&utm_campaign=EMCASACOMCECILIA&cupom=EMCASACOMCECILIA",
+            "href": "https://creators.insiderstore.com.br/RpYCfsV",
             "sponsored": true
           },
           {
@@ -383891,6 +383891,1138 @@ const reviewsChunk3: unknown[] = [
       },
       {
         "slug": "calcinha-para-academia"
+      }
+    ]
+  },
+  {
+    "id": 1610,
+    "slug": "insider-ou-mirante",
+    "locale": "pt",
+    "title": "Insider ou Mirante: qual camiseta de modal escolher",
+    "seoTitle": "Insider ou Mirante: qual camiseta de modal escolher",
+    "type": "Comparativo de Compra",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "Compare a Tech T-Shirt da Insider com a Tech Modal da Mirante: 92% modal e 8% elastano, gramatura, preços no Pix e com EMCASACOMCECILIA, troca e garantia de cor.",
+    "metaDescription": "O cupom EMCASACOMCECILIA dá 15% OFF na Insider. Tech T-Shirt ou Tech Modal da Mirante: tecido, gramatura, preço, troca e garantia lado a lado.",
+    "publishedAt": "30 de novembro de 2026",
+    "publishedAtISO": "2026-11-30",
+    "updatedAt": "2026-11-30",
+    "draft": false,
+    "isNew": true,
+    "image": "/images/reviews/insider/insider-ou-mirante-capa.webp",
+    "imageAlt": "Modelo com Tech T-Shirt masculina verde-oliva da Insider sobre fundo cinza-claro, acompanhado do logo da marca, da chamada Insider ou Mirante? e do código EMCASACOMCECILIA.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "affiliate": "insider",
+    "coupon": "EMCASACOMCECILIA",
+    "editorialNote": "Feito com o que cada loja publica, sem uso das peças. Podemos receber comissão pelo cupom e pelos links da Insider.",
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "Para comprar uma só, a Mirante sai mais barata no Pix. No cartão, a Insider sai R$ 2,99 mais barata com o cupom EMCASACOMCECILIA. Nos kits de três e cinco, a Mirante custa menos nas duas formas de pagamento, enquanto a Insider leva vantagem na troca de 21 dias e na garantia da cor preta."
+        ]
+      },
+      {
+        "heading": "As duas camisetas lado a lado",
+        "paragraphs": [
+          "As duas marcas vendem camisetas masculinas com a mesma combinação básica de 92% modal e 8% elastano na maior parte das cores. Mesmo assim, o restante da ficha mostra diferenças importantes em peso do tecido, política de pagamento, troca por tamanho e garantia.",
+          "A comparação abaixo junta o que a página da [Tech T-Shirt](https://creators.insiderstore.com.br/axB7p3y) e a da Tech Modal da Mirante informam publicamente."
+        ],
+        "comparisonTable": {
+          "caption": "Valores apurados na campanha de novembro, antes do frete: na Insider, com EMCASACOMCECILIA aplicado sem login; na Mirante, nos valores exibidos para Pix e cartão.",
+          "headers": [
+            "Critério",
+            "Insider Tech T-Shirt",
+            "Mirante Tech Modal"
+          ],
+          "rows": [
+            [
+              "Composição publicada",
+              "92% modal e 8% elastano (Índigo: 62% modal, 30% viscose e 8% elastano)",
+              "92% modal e 8% elastano"
+            ],
+            [
+              "Gramatura informada",
+              "185 g/m² (no comparador oficial da loja)",
+              "200 g/m² (na ficha do produto)"
+            ],
+            [
+              "O que a ficha destaca",
+              "\"Desamassa no corpo\", \"anti odor\" e \"toque macio\"",
+              "\"Proteção UV 50+\", \"secagem rápida\", \"antiodor\" e \"não amassa\""
+            ],
+            [
+              "Tamanhos",
+              "PP, P, M, G, GG, XGG e XXGG",
+              "P, M, G, GG e XGG"
+            ],
+            [
+              "Preço avulsa",
+              "R$ 114,00 antes do cupom no carrinho; R$ 96,90 com EMCASACOMCECILIA",
+              "R$ 85,41 no Pix ou R$ 99,89 em até 10x no cartão"
+            ],
+            [
+              "Preço em kit",
+              "Kit 3 a R$ 280,01 (R$ 93,34/un) e Kit 5 a R$ 440,03 (R$ 88,01/un) com o cupom",
+              "Kit 3 a R$ 225,81 no Pix ou R$ 264,11 no cartão; Kit 5 a R$ 358,11 no Pix ou R$ 418,84 no cartão"
+            ],
+            [
+              "Troca e garantia",
+              "Devolução em 7 dias corridos, troca gratuita em 21 dias corridos, defeito em 180 dias e garantia de dois anos contra desbotamento na camiseta preta, seguindo os cuidados da etiqueta",
+              "Sete dias corridos para troca (em vale-compras) ou devolução (com reembolso) e 30 dias corridos para solicitar troca por defeito"
+            ],
+            [
+              "Frete grátis",
+              "A partir de R$ 399 no pedido",
+              "A partir de R$ 250 no pedido"
+            ]
+          ]
+        },
+        "images": [
+          {
+            "src": "/images/reviews/insider/camiseta-insider-qual-escolher-tech-masculina.webp",
+            "alt": "Modelo vestindo Tech T-Shirt masculina preta da Insider sobre fundo cinza claro",
+            "caption": "Tech T-Shirt masculina preta da Insider em modelagem regular. Foto: Insider.",
+            "href": "https://creators.insiderstore.com.br/axB7p3y",
+            "objectFit": "square",
+            "aspectRatio": 1
+          },
+          {
+            "src": "/images/reviews/insider/camiseta-insider-qual-escolher-nextech.webp",
+            "alt": "Camiseta Premium NEXTECH verde-oliva masculina da Insider vestida por modelo",
+            "caption": "Premium NEXTECH em liocel e elastano, opção mais encorpada na própria Insider. Foto: Insider.",
+            "href": "https://creators.insiderstore.com.br/JtASCGY",
+            "objectFit": "square",
+            "aspectRatio": 1
+          }
+        ]
+      },
+      {
+        "heading": "Tecido e gramatura: 92% e 8% querem dizer a mesma camiseta?",
+        "paragraphs": [
+          "Não necessariamente: a composição informada é a mesma (92% modal e 8% elastano), mas tipo de fiação, ligamento da malha e tingimento não aparecem nas fichas públicas. As duas páginas também citam ação contra odor e que a peça desamassa no corpo sem precisar passar, mas o peso publicado já muda de uma loja para outra.",
+          "A Mirante declara 200 g/m² na ficha da Tech Modal, enquanto o comparador da Insider aponta 185 g/m² para a Tech T-Shirt. Em roupas de modal, 15 g/m² a mais sugerem uma malha um pouco mais encorpada, embora sem uso real não dê para afirmar caimento ou transparência de cor clara. Dentro do próprio catálogo da Insider, quem procura outra fibra de celulose, o liocel, encontra também a [Premium NEXTECH](https://creators.insiderstore.com.br/JtASCGY) (92% liocel e 8% elastano)."
+        ],
+        "bullets": [
+          "Promessas extras na Mirante: a ficha lista \"Proteção UV 50+\" e \"Seca 3x Mais Rápido: Absorve 50% mais suor que o algodão\".",
+          "Promessas extras na Insider: cita \"regulação térmica\" e oferece garantia de dois anos contra desbotamento na camiseta preta, seguindo os cuidados da etiqueta.",
+          "Aviso de encolhimento na Mirante: embora a página diga \"sem encolher\", a aba de tamanhos registra possível variação natural de 3% a 4%; na [Tech T-Shirt](https://creators.insiderstore.com.br/axB7p3y), a etiqueta pede lavagem abaixo de 30 °C e proíbe secadora."
+        ]
+      },
+      {
+        "heading": "Preço por peça, pagamento e compra em kit",
+        "paragraphs": [
+          "Na leitura de 30/11, antes do frete, a vantagem de preço dependeu da forma de pagamento e da quantidade. A Mirante ganhou na avulsa no Pix (R$ 85,41 contra R$ 96,90) e nos kits de três e cinco, inclusive no cartão. Na avulsa no cartão, a Insider saiu R$ 2,99 mais barata com o EMCASACOMCECILIA (R$ 96,90 ante R$ 99,89).",
+          "Na Mirante avulsa, a Tech Modal sai por R$ 85,41 no Pix ou R$ 99,89 no cartão em até 10x sem juros (ignoramos o preço riscado da campanha; confira o preço vigente após o período promocional). Na Insider, todas as cores da [Tech T-Shirt](https://creators.insiderstore.com.br/axB7p3y) entraram no carrinho por R$ 114,00 e fecharam em R$ 96,90 com EMCASACOMCECILIA.",
+          "Em pacote, a vantagem financeira é da Mirante nas duas formas de pagamento: o Kit 3 fecha em R$ 225,81 no Pix (R$ 75,27 por peça) e R$ 264,11 no cartão, e o Kit 5 sai a R$ 358,11 no Pix (R$ 71,62 por peça) e R$ 418,84 no cartão. Na Insider com EMCASACOMCECILIA somado ao desconto do kit no checkout, o [Kit 3 Tech T-Shirt](https://creators.insiderstore.com.br/LdfzRNs) fechou em R$ 280,01 (R$ 93,34 por peça) e o [Kit 5 Tech T-Shirt](https://creators.insiderstore.com.br/zXaqn3D), em R$ 440,03 (R$ 88,01 por peça).",
+          "Na finalização da Insider, cole EMCASACOMCECILIA no campo \"Cupom de desconto ou Gift Card\", clique em Aplicar e confira a linha \"Código de desconto EMCASACOMCECILIA\" antes de pagar. Ele dá 15% OFF nos produtos elegíveis da loja online, sem valor mínimo e em qualquer pagamento (inclusive Pix), na primeira compra ou nas seguintes — veja mais em [cupom Insider](/cupons/insider)."
+        ]
+      },
+      {
+        "heading": "Como usar a Tech T-Shirt no dia a dia",
+        "paragraphs": [
+          "Se você optar pela camiseta da Insider pela troca mais longa ou pela garantia de cor preta, a modelagem regular e a gola careca permitem combinar a peça com bermuda em dias quentes ou sob camisa aberta no escritório casual."
+        ],
+        "styling": {
+          "items": [
+            {
+              "piece": "Tech T-Shirt Masculina",
+              "url": "https://creators.insiderstore.com.br/axB7p3y",
+              "howTo": "Use solta com bermuda de sarja ou alfaiataria leve em dias quentes, ou sob camisa aberta e blazer desestruturado para o trabalho casual.",
+              "occasion": "Rotina urbana, viagens de curta duração e escritório sem código formal rígido.",
+              "pairsWith": [
+                {
+                  "label": "Calça Tecnológica FutureForm",
+                  "url": "https://creators.insiderstore.com.br/BnhNLQr",
+                  "note": "para compromissos e viagens sem perder mobilidade"
+                },
+                {
+                  "label": "tênis minimalista de couro"
+                },
+                {
+                  "label": "bermuda chino"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "heading": "Troca, devolução e garantia de cor",
+        "paragraphs": [
+          "Na política pós-venda, a Insider abre vantagem clara sobre a Mirante. A Insider oferece 7 dias corridos para desistência e estende para 21 dias corridos a troca gratuita por cor ou tamanho do mesmo modelo (sem uso e com etiqueta), além de cobrir defeitos por 180 dias corridos e dar garantia de dois anos contra desbotamento na camiseta preta, seguindo os cuidados da etiqueta.",
+          "A Mirante dá sete dias corridos após a entrega para pedir troca ou devolução. Na troca, a loja emite um vale-compras após a postagem com código dos Correios, em um processo que pode levar até 45 dias úteis. Na devolução, reembolsa o valor pago. Para defeito de fabricação, a política da Mirante informa 30 dias corridos para solicitar troca por defeito sem custo de frete."
+        ]
+      },
+      {
+        "heading": "Qual escolher por perfil",
+        "paragraphs": [
+          "Escolha a Mirante se você paga no Pix ou vai comprar em kit de 3 ou 5 camisetas e quer testar a malha de 200 g/m². Escolha a Insider se compra uma peça no cartão (onde sai R$ 2,99 mais barata com EMCASACOMCECILIA), se precisa da troca gratuita em 21 dias, da grade do PP ao XXGG ou da garantia de dois anos contra desbotamento na camiseta preta."
+        ],
+        "emphasis": "A Mirante vence na avulsa no Pix e nos kits de três e cinco; a Insider sai R$ 2,99 mais barata na avulsa no cartão com o cupom e entrega troca em 21 dias e garantia de dois anos contra desbotamento na preta.",
+        "links": [
+          {
+            "label": "Usar o cupom EMCASACOMCECILIA na Insider",
+            "href": "/cupons/insider"
+          },
+          {
+            "label": "Insider ou Minimal Club: outro comparativo da série",
+            "href": "/reviews/insider-ou-minimal-club"
+          },
+          {
+            "label": "Qual camiseta masculina da Insider escolher",
+            "href": "/reviews/camiseta-insider-qual-escolher"
+          },
+          {
+            "label": "Insider vale a pena? Análise da marca",
+            "href": "/reviews/insider-vale-a-pena"
+          }
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Insider ou Mirante, qual é melhor? A Mirante entrega menor preço na avulsa no Pix e nos kits de 3 e 5, além de ficha de 200 g/m²; a Insider sai mais em conta na avulsa no cartão com cupom e vence em troca (21 dias corridos), grade (PP ao XXGG) e garantia de dois anos contra desbotamento na preta.",
+          "A camiseta da Mirante é igual à da Insider? Não dá para dizer que é a mesma peça: embora ambas publiquem 92% modal e 8% elastano, a gramatura declarada muda (200 g/m² na Mirante contra 185 g/m² no comparador da Insider) e o fio não é detalhado.",
+          "Qual das duas camisetas de modal é mais barata? No Pix avulso (R$ 85,41) e nos kits de 3 e 5 no Pix ou no cartão, a Mirante custa menos. Na compra avulsa no cartão, a Tech T-Shirt da Insider fechou em R$ 96,90 com EMCASACOMCECILIA contra R$ 99,89 da Mirante.",
+          "Qual tem troca mais fácil e garantia maior? A Insider oferece 21 dias corridos para trocar tamanho sem custo, 180 dias para defeito e garantia de dois anos contra desbotamento na camiseta preta seguindo a etiqueta; a Mirante informa 7 dias corridos para troca ou devolução e 30 dias corridos para solicitar troca por defeito."
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "Leve a Insider se paga avulsa no cartão, quer garantia de dois anos contra desbotamento na camiseta preta seguindo a etiqueta, grade do PP ao XXGG ou 21 dias para trocar tamanho.",
+        "Leve a Mirante se paga no Pix ou vai montar kit de três a cinco peças pagando menos."
+      ],
+      "skipIf": [
+        "Passe as duas se prefere camiseta de algodão puro encorpado em vez de malha fluida de modal com elastano."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "Quer conferir cores, grade do PP ao XXGG e ativar o cupom de 15% na Tech T-Shirt? Acesse a página oficial com EMCASACOMCECILIA.",
+      "label": "Ver Tech T-Shirt na Insider com 15% OFF",
+      "url": "https://creators.insiderstore.com.br/axB7p3y",
+      "sponsored": true
+    },
+    "relatedArticles": [
+      {
+        "slug": "insider-ou-minimal-club"
+      },
+      {
+        "slug": "insider-vale-a-pena"
+      },
+      {
+        "slug": "camiseta-insider-qual-escolher"
+      }
+    ]
+  },
+  {
+    "id": 1611,
+    "slug": "cueca-insider-ou-lupo",
+    "locale": "pt",
+    "title": "Cueca Insider ou Lupo: tecido, costura e preço por peça",
+    "seoTitle": "Cueca Insider ou Lupo: tecido, costura e preço por peça",
+    "type": "Comparativo de Compra",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "Veja o que muda entre as cuecas da Insider e da Lupo: composição publicada em porcentagem, costura, tamanhos do P ao XXXG, preço por peça, versão Anti Suor e regras de troca.",
+    "metaDescription": "O cupom EMCASACOMCECILIA dá 15% OFF na Insider. Cueca boxer Insider ou Lupo de modal e microfibra: tecido, costura, tamanhos e preço por peça.",
+    "publishedAt": "30 de novembro de 2026",
+    "publishedAtISO": "2026-11-30",
+    "updatedAt": "2026-11-30",
+    "draft": false,
+    "isNew": true,
+    "image": "/images/reviews/insider/cueca-insider-ou-lupo-capa.webp",
+    "imageAlt": "Montagem com dois kits da Insider — Kit 5 Cuecas Boxer Comfort à esquerda e Kit 5 Cuecas Slip à direita — sobre fundo cinza-claro, ao lado do logo da Insider e da chamada Cueca Insider ou Lupo?.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "affiliate": "insider",
+    "coupon": "EMCASACOMCECILIA",
+    "editorialNote": "Feito com o que cada loja publica, sem uso das peças. Podemos receber comissão pelo cupom e pelos links da Insider.",
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "Entre as cuecas comparadas, as opções mais baratas são da Lupo (de R$ 29,90 a R$ 62,90 nas linhas com composição na página, além das versões de micromodal de R$ 47,90 a R$ 53,90). A Insider custa de R$ 63,75 a R$ 72,25 com EMCASACOMCECILIA e tem versões Anti Suor com camada extra atrás, inclusive na Boxer Comfort."
+        ]
+      },
+      {
+        "heading": "As cuecas lado a lado",
+        "paragraphs": [
+          "Como a Lupo vende cuecas em grandes varejistas e marketplaces com forte variação de valor, esta comparação usa exclusivamente os preços e as fichas publicados no site oficial da Lupo ao lado do catálogo e do checkout da Insider.",
+          "A tabela traz só os modelos com a composição em porcentagem na página."
+        ],
+        "comparisonTable": {
+          "caption": "Valores apurados na campanha de novembro, sem frete: na Insider, subtotais antes e depois do cupom EMCASACOMCECILIA (15% OFF) no carrinho sem login. Na Lupo, apenas linhas com composição percentual publicada na loja oficial.",
+          "headers": [
+            "Marca e modelo",
+            "Composição publicada",
+            "Costura e construção",
+            "Tamanhos",
+            "Antes do cupom no carrinho",
+            "Com EMCASACOMCECILIA"
+          ],
+          "rows": [
+            [
+              "[Insider Boxer Comfort](https://creators.insiderstore.com.br/ptFyZqS)",
+              "88% modal e 12% elastano",
+              "Versão Simples anatômica ou Anti Suor com camada extra traseira",
+              "P a XXGG",
+              "R$ 79,00",
+              "R$ 67,15 (ou R$ 63,79 no Kit 5)"
+            ],
+            [
+              "[Insider Boxer Performance](https://creators.insiderstore.com.br/nD3bAuj)",
+              "Fora: 87,5% poliamida e 12,5% elastano; dentro: 88% modal e 12% elastano",
+              "Simples sem costura lateral; Anti Suor com costura lateral e forro duplo atrás",
+              "P a XGG",
+              "R$ 85,00",
+              "R$ 72,25"
+            ],
+            [
+              "[Insider Cueca Slip Comfort](https://creators.insiderstore.com.br/UPe9k7h)",
+              "88% modal e 12% elastano",
+              "Corte slip sem cobertura nas pernas, em versão Simples ou Anti Suor",
+              "P a XGG",
+              "R$ 75,00",
+              "R$ 63,75"
+            ],
+            [
+              "Lupo Boxer Sem Costura (00436)",
+              "96% poliamida e 4% elastano",
+              "Sem costuras laterais em microfibra sintética",
+              "P a GG",
+              "R$ 29,90 no site oficial",
+              "—"
+            ],
+            [
+              "Lupo Tamanho Especial Sem Costura (17800)",
+              "93% poliamida, 4% elastano e 3% poliéster",
+              "Sem costuras laterais, linha para tamanhos grandes",
+              "XG, XXG e XXXG",
+              "R$ 62,90 no site oficial",
+              "—"
+            ],
+            [
+              "Lupo Boxer Algodão com Elastano (00784)",
+              "95% algodão e 5% elastano",
+              "Sem costuras laterais, com cós elástico de microfibra de 40 mm",
+              "P a GG",
+              "R$ 35,90 no site oficial",
+              "—"
+            ]
+          ]
+        },
+        "images": [
+          {
+            "src": "/images/reviews/insider/cueca-insider-ou-lupo-comfort.webp",
+            "alt": "Cueca Boxer Comfort preta da Insider em foto isolada de frente",
+            "caption": "Cueca Boxer Comfort preta da Insider, em 88% modal e 12% elastano. Foto: Insider.",
+            "href": "https://creators.insiderstore.com.br/ptFyZqS",
+            "objectFit": "square",
+            "aspectRatio": 1
+          },
+          {
+            "src": "/images/reviews/insider/cueca-academia-insider-performance-preta.webp",
+            "alt": "Modelo com cueca Boxer Performance preta da Insider em foto oficial",
+            "caption": "Boxer Performance preta, que alterna poliamida externa e forro interno de modal. Foto: Insider.",
+            "href": "https://creators.insiderstore.com.br/nD3bAuj",
+            "objectFit": "square",
+            "aspectRatio": 1
+          }
+        ]
+      },
+      {
+        "heading": "Tecido, costura e o que a tabela da Lupo não publica",
+        "paragraphs": [
+          "Na Insider, tanto a [Boxer Comfort](https://creators.insiderstore.com.br/ptFyZqS) quanto a [Cueca Slip](https://creators.insiderstore.com.br/UPe9k7h) trazem 88% modal e 12% elastano; já a [Boxer Performance](https://creators.insiderstore.com.br/nD3bAuj) mescla 87,5% poliamida e 12,5% elastano por fora com modal por dentro. Nos três modelos há escolha entre a opção Simples (a Performance Simples vem sem costura nas laterais) e a versão Anti Suor, com camada extra de absorção na região traseira.",
+          "Na loja oficial da Lupo, as linhas com porcentagem publicada mostram menos elastano: 4% na Boxer Sem Costura de poliamida (00436) e na Tamanho Especial (17800), e 5% na Boxer Algodão com Elastano (00784). Entre as linhas comparadas, apenas a Insider oferece a construção com camada extra traseira de absorção.",
+          "Fica uma ressalva importante para quem busca modal na Lupo: a loja oficial vende também a Boxer Micromodal (R$ 47,90, P a GG) e a Boxer Micromodal Sem Costura (R$ 51,90 a R$ 53,90, P a XG). Essas duas linhas saem mais baratas que a Comfort da Insider, mas ficaram fora da tabela porque a página não informava a composição em porcentagem no momento da consulta, assim como na linha Tecnofusão (R$ 81,90, acima do valor das cuecas da Insider com cupom)."
+        ]
+      },
+      {
+        "heading": "Preço por peça e nos kits",
+        "paragraphs": [
+          "Na leitura de 30 de novembro de 2026, a Lupo mantém preço de entrada abaixo da Insider nas linhas comparadas. No site oficial da Lupo, a Boxer Sem Costura de poliamida sai por R$ 29,90 (e o Kit 2 Sem Costura custa R$ 73,90, ou R$ 36,95 por peça, mas com composição diferente da avulsa: leva 93% poliamida, 4% elastano e 3% poliéster), a de algodão custa R$ 35,90 e a Tamanho Especial custa R$ 62,90, com parcelamento em até 6x sem juros e frete grátis acima de R$ 199.",
+          "No carrinho, a [Boxer Comfort](https://creators.insiderstore.com.br/ptFyZqS) passou de R$ 79,00 para R$ 67,15 com o cupom — tanto na versão Simples quanto na Anti Suor preta. No [Kit 5 Cuecas Comfort](https://creators.insiderstore.com.br/rhM3Vog), o total caiu para R$ 318,97 (R$ 63,79 por unidade), somando o desconto do pacote com os 15% do código. A [Performance](https://creators.insiderstore.com.br/nD3bAuj) passou de R$ 85,00 para R$ 72,25 (e existe em [Kit 3](https://creators.insiderstore.com.br/Fa6k2S6) e [Kit 5 Performance](https://creators.insiderstore.com.br/r8g4yrt)), enquanto a [Slip Comfort](https://creators.insiderstore.com.br/UPe9k7h) passou de R$ 75,00 para R$ 63,75 (também disponível em [Kit 5 Slip](https://creators.insiderstore.com.br/c5pjQnv)).",
+          "Para usar o desconto na Insider, cole EMCASACOMCECILIA em \"Cupom de desconto ou Gift Card\" no checkout, clique em Aplicar e confira a linha \"Código de desconto EMCASACOMCECILIA\" antes de pagar: vale 15% OFF em peças elegíveis, sem valor mínimo, cumulativo com kits e Pix. Mais detalhes em [cupom Insider](/cupons/insider)."
+        ]
+      },
+      {
+        "heading": "Tamanhos e a regra rígida de troca para roupa íntima",
+        "paragraphs": [
+          "Na grade, a Lupo cobre do P ao GG nas linhas comuns e estende para XG, XXG e XXXG na Tamanho Especial, além de chegar ao XG na Micromodal Sem Costura. Na Insider, a Boxer Comfort vai do P ao XXGG na vitrine atual, enquanto Performance e Slip cobrem do P ao XGG — confira detalhes específicos das linhas da marca em [cueca Comfort ou Performance](/reviews/cueca-insider-comfort-ou-performance).",
+          "As duas lojas tratam troca e devolução de jeito próprio: a central de ajuda da Insider informa que a política comercial da linha Underwear só aceita troca ou devolução por defeito de fabricação (prazo de 180 dias corridos), sem troca por tamanho ou cor.",
+          "No site oficial, a Lupo informa que não troca peças sem defeito por tamanho, modelo ou cor; para erro de tamanho na compra on-line, o cliente solicita devolução gratuita pelos Correios em até 7 dias corridos do recebimento (com peça sem uso, sem lavagem e com etiquetas) e escolhe entre reembolso ou voucher com validade de 30 dias.",
+          "À parte das regras comerciais de troca de cada marca, compras feitas pela internet contam com o direito legal de arrependimento em até 7 dias corridos após o recebimento, previsto no Código de Defesa do Consumidor, para peças sem uso."
+        ]
+      },
+      {
+        "heading": "Qual escolher por perfil",
+        "paragraphs": [
+          "Escolha a Lupo se você prioriza preço baixo por peça, prefere algodão com elastano ou usa tamanhos XXG e XXXG sem costura lateral por um valor menor. Escolha a Insider se quer a versão Anti Suor com camada traseira extra, mais elastano publicado na malha ou o modelo misto de poliamida e modal para [cueca de academia](/reviews/cueca-para-academia)."
+        ],
+        "emphasis": "Se o preço manda ou você prefere algodão, fique com a Lupo; se busca camada traseira Anti Suor ou ficha detalhada com 12% de elastano, escolha a Insider.",
+        "links": [
+          {
+            "label": "Usar o cupom EMCASACOMCECILIA na Insider",
+            "href": "/cupons/insider"
+          },
+          {
+            "label": "Cueca Comfort ou Performance da Insider: qual escolher",
+            "href": "/reviews/cueca-insider-comfort-ou-performance"
+          },
+          {
+            "label": "Cueca para academia: tecidos e modelos para treino",
+            "href": "/reviews/cueca-para-academia"
+          },
+          {
+            "label": "Insider ou Minimal Club: outro comparativo da série",
+            "href": "/reviews/insider-ou-minimal-club"
+          },
+          {
+            "label": "Insider vale a pena? Análise completa",
+            "href": "/reviews/insider-vale-a-pena"
+          }
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Cueca Insider ou Lupo, qual é melhor? A Lupo entrega custo por peça muito menor nas linhas comparadas da loja oficial; a Insider se diferencia pelo percentual maior de elastano publicado (12% a 12,5%) e pelas versões Anti Suor.",
+          "A cueca da Insider vale o preço mais alto? A Lupo custa menos por unidade. A Insider faz mais sentido se você procura a camada extra de absorção na parte de trás da Anti Suor ou quer comprar um kit com o cupom EMCASACOMCECILIA.",
+          "Qual das duas é mais barata por peça? A Lupo nas linhas comparadas: a Boxer Sem Costura custa R$ 29,90 e a de algodão R$ 35,90 no site oficial, contra R$ 63,75 na Slip e R$ 67,15 na Boxer Comfort da Insider com cupom de 15%.",
+          "A cueca Lupo é de algodão? A marca vende linhas de poliamida sem costura, de micromodal e também a Boxer Algodão com Elastano (95% algodão e 5% elastano), por R$ 35,90 no site oficial.",
+          "Dá para trocar cueca da Insider se o tamanho ficar pequeno? Pela política comercial da Insider, a linha Underwear não tem troca por tamanho e só aceita troca ou devolução por defeito (180 dias); na Lupo on-line, erro de tamanho segue como devolução em até 7 dias corridos para reembolso ou voucher válido por 30 dias — sempre resguardado o direito legal de arrependimento de 7 dias para compra on-line sem uso."
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "Leve a Insider se sua prioridade é a versão Anti Suor traseira ou a composição mista de poliamida e modal da Performance.",
+        "Leve a Lupo se você quer pagar menos por unidade em sem costura, prefere algodão com elastano ou precisa da linha Tamanho Especial até XXXG."
+      ],
+      "skipIf": [
+        "Passe o Kit 5 da Insider se ainda não sabe seu tamanho: cueca não troca por tamanho."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "Quer conferir cores, grade e aplicar os 15% OFF na Boxer Comfort ou em kits? Use o link oficial da parceria com EMCASACOMCECILIA.",
+      "label": "Ver cuecas Insider com cupom de 15%",
+      "url": "https://creators.insiderstore.com.br/ptFyZqS",
+      "sponsored": true
+    },
+    "relatedArticles": [
+      {
+        "slug": "cueca-insider-comfort-ou-performance"
+      },
+      {
+        "slug": "cueca-para-academia"
+      },
+      {
+        "slug": "insider-ou-minimal-club"
+      }
+    ]
+  },
+  {
+    "id": 1612,
+    "slug": "camiseta-que-nao-amassa",
+    "locale": "pt",
+    "title": "Camiseta que não amassa: tecidos e modelos masculinos e femininos, com o preço",
+    "seoTitle": "Camiseta que não amassa: masculina e feminina, por tecido",
+    "type": "Guia",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "Guia de camiseta que não amassa: compare modal, liocel, poliamida, viscose e algodão pelas fichas, com modelos masculinos e femininos, cuidados de etiqueta e preços com cupom.",
+    "metaDescription": "Na Tech T-Shirt da Insider, EMCASACOMCECILIA dá 15% OFF, e CSEMCASACOMCECILIA dá 10% na Cléa. Veja camisetas que amassam menos, por tecido.",
+    "publishedAt": "30 de novembro de 2026",
+    "publishedAtISO": "2026-11-30",
+    "updatedAt": "2026-11-30",
+    "draft": false,
+    "isNew": true,
+    "image": "/images/reviews/insider/camiseta-que-nao-amassa-capa.webp",
+    "imageAlt": "Homem e mulher vestindo camisetas pretas em foto de estúdio, com chamada Camiseta que não amassa e subtítulo Quais dispensam o ferro?.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "affiliate": [
+      "insider",
+      "clea-store"
+    ],
+    "editorialNote": "Feito com as fichas dos produtos, sem uso das peças. Podemos receber comissão pelos cupons e pelos links de afiliado.",
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "Se você quer vestir a camiseta direto da mala, procure na ficha uma indicação de que ela amassa pouco ou dispensa passar. Malhas de modal ou liocel com elastano costumam trazer a promessa de desamassar no corpo, enquanto nas opções de algodão puro as fichas consultadas não fazem essa promessa."
+        ]
+      },
+      {
+        "heading": "Por tecido: o que as fichas realmente informam",
+        "paragraphs": [
+          "Vitrine de loja e anúncio costumam resumir tudo em \"não amassa\", mas as fichas e etiquetas mostram promessas e cuidados diferentes conforme a peça."
+        ],
+        "comparisonTable": {
+          "caption": "Resumo exclusivo com base nas composições e etiquetas publicadas pelas marcas citadas neste guia.",
+          "headers": [
+            "Família de tecido",
+            "O que as fichas dizem sobre amassar",
+            "Cuidado e etiqueta mais comuns"
+          ],
+          "rows": [
+            [
+              "Algodão 100% (penteado ou peruano)",
+              "As fichas consultadas não prometem efeito antirrugas",
+              "Etiqueta indica temperatura máxima de ferro (150 °C ou 200 °C) caso passe a peça, e veta secadora"
+            ],
+            [
+              "Poliéster ou poliamida",
+              "Na Muvin (100% poliéster), a ficha diz \"seca com facilidade amassando pouco\"; na Perfect Top (poliamida com elastano), \"desamassa no corpo\"",
+              "Lavagem fria ou delicada; dispensam ferro na rotina segundo as fichas"
+            ],
+            [
+              "Modal ou liocel com elastano (ex.: 92%/8%)",
+              "Marcas escrevem \"desamassa no corpo: não precisa passar\"",
+              "Lavar abaixo de 30 °C, sem secadora; ferro opcional até 110 °C sem vapor"
+            ],
+            [
+              "Viscose com elastano (94%/6%)",
+              "Varia por modelo: a linha Daily promete \"desamassa no corpo\"; a Core não promete",
+              "Algumas fichas avisam possível encolhimento de até 2 cm no comprimento"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Camisetas masculinas que prometem não amassar",
+        "paragraphs": [
+          "No recorte masculino, separamos modelos da Insider cuja ficha promete efeito contra vincos e uma alternativa tradicional de algodão na Amazon para referência de composição e preço. Linhas esportivas ou casuais da marca cuja ficha não faz essa promessa direta (como a Core) ficam de fora da tabela."
+        ],
+        "comparisonTable": {
+          "caption": "Valores antes do frete confirmados no carrinho sem login. Em campanhas, a vitrine da Insider pode exibir preço com cupom próprio não cumulativo; a tabela mostra a base real no carrinho e o total com EMCASACOMCECILIA (15% OFF).",
+          "headers": [
+            "Camiseta masculina",
+            "Composição publicada",
+            "O que a ficha diz sobre amassar",
+            "Antes do cupom no carrinho",
+            "Com EMCASACOMCECILIA"
+          ],
+          "rows": [
+            [
+              "[Insider Tech T-Shirt](https://creators.insiderstore.com.br/axB7p3y)",
+              "92% modal e 8% elastano (Índigo com viscose)",
+              "Promete \"desamassa no corpo: não precisa passar\"",
+              "R$ 114,00",
+              "R$ 96,90"
+            ],
+            [
+              "[Insider Premium NEXTECH](https://creators.insiderstore.com.br/JtASCGY)",
+              "92% liocel e 8% elastano",
+              "Promete \"desamassa no corpo: não precisa passar\"",
+              "R$ 146,30 (pré-venda)",
+              "R$ 124,36"
+            ],
+            [
+              "[Insider Tech Daily](https://creators.insiderstore.com.br/bRopqTz)",
+              "94% viscose e 6% elastano",
+              "Promete \"desamassa no corpo\", com aviso de até 2 cm de encolhimento",
+              "R$ 104,00",
+              "R$ 88,40"
+            ],
+            [
+              "[Hering Algodão Peruano (Amazon)](https://link.amazon/B074JOQpb)",
+              "100% algodão",
+              "A ficha não promete efeito contra amassados",
+              "R$ 74,90 na Amazon",
+              "—"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Na própria Insider, a [Tech Heavy](https://creators.insiderstore.com.br/Gxr7Hwp) também repete 92% modal e 8% elastano em proposta mais estruturada. Para comparar todas as linhas masculinas da marca, veja [camiseta Insider: qual escolher](/reviews/camiseta-insider-qual-escolher)."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/insider/camiseta-insider-qual-escolher-tech-masculina.webp",
+            "alt": "Modelo com Tech T-Shirt masculina preta da Insider em fundo cinza",
+            "caption": "Tech T-Shirt masculina em 92% modal e 8% elastano. Foto: Insider.",
+            "href": "https://creators.insiderstore.com.br/axB7p3y",
+            "store": "insider",
+            "objectFit": "square",
+            "aspectRatio": 1
+          }
+        ],
+        "styling": {
+          "items": [
+            {
+              "piece": "Insider Tech T-Shirt Masculina",
+              "url": "https://creators.insiderstore.com.br/axB7p3y",
+              "store": "insider",
+              "howTo": "Use sozinha com jeans escuro ou por baixo de uma jaqueta leve.",
+              "occasion": "Viagens de negócios, deslocamentos longos e trabalho sem dress code formal.",
+              "pairsWith": [
+                {
+                  "label": "Calça Tecnológica FutureForm",
+                  "url": "https://creators.insiderstore.com.br/BnhNLQr",
+                  "store": "insider",
+                  "note": "combinação prática para levar na mala de bordo"
+                },
+                {
+                  "label": "tênis casual neutro"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "heading": "Camisetas femininas: o que as fichas dizem",
+        "paragraphs": [
+          "Na tabela feminina abaixo, colocamos lado a lado opções da Insider que trazem promessa de não precisar passar, uma camiseta 100% algodão da Cléa Store e uma opção esportiva em poliéster."
+        ],
+        "comparisonTable": {
+          "caption": "Valores antes do frete confirmados no carrinho sem login: EMCASACOMCECILIA dá 15% OFF na Insider e CSEMCASACOMCECILIA dá 10% OFF na Cléa Store.",
+          "headers": [
+            "Camiseta feminina",
+            "Composição publicada",
+            "O que a ficha diz sobre amassar",
+            "Antes do cupom no carrinho",
+            "Com o cupom"
+          ],
+          "rows": [
+            [
+              "[Insider Tech T-Shirt Feminina](https://creators.insiderstore.com.br/52ZMYx2)",
+              "92% modal e 8% elastano",
+              "Promete \"desamassa no corpo: não precisa passar\"",
+              "R$ 114,00",
+              "R$ 96,90 (EMCASACOMCECILIA)"
+            ],
+            [
+              "[Insider The Perfect Top T-Shirt](https://creators.insiderstore.com.br/ZxySZ23)",
+              "87,5% poliamida e 12,5% elastano",
+              "Promete \"desamassa no corpo\"",
+              "R$ 129,00",
+              "R$ 109,65 (EMCASACOMCECILIA)"
+            ],
+            [
+              "[Cléa Comfort Algodão Peruano](https://www.cleastore.com.br/produto/camiseta-comfort-algodao-peruano-4434)",
+              "100% algodão peruano",
+              "A ficha não promete (etiqueta permite ferro até 200 °C caso passe)",
+              "R$ 139,93",
+              "R$ 125,94 (CSEMCASACOMCECILIA)"
+            ],
+            [
+              "[Muvin Dry Basic FPS 50 (Amazon)](https://link.amazon/B081vh8W5)",
+              "100% poliéster",
+              "Ficha diz \"seca com facilidade amassando pouco\"",
+              "R$ 27,89 na Amazon",
+              "—"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Na Insider, outras variações femininas que citam desamassar no corpo na ficha são a [Tech Gola V](https://creators.insiderstore.com.br/hwvgusR), a [NEXTECH Feminina](https://creators.insiderstore.com.br/PiVkjhd) e a [Tech Daily Feminina](https://creators.insiderstore.com.br/tEKRhLY). Para comparar todas as linhas femininas da marca, consulte [camiseta feminina da Insider: qual escolher](/reviews/camiseta-feminina-insider-qual-escolher).",
+          "Na Cléa Store, a [Oversized Algodão](https://www.cleastore.com.br/produto/t-shirts-oversized-algodao-4189) (100% algodão penteado, com etiqueta indicando temperatura máxima de ferro de 150 °C) também não promete efeito antirrugas e sai por R$ 92,88 pela conta com CSEMCASACOMCECILIA, enquanto o [Kit 3 Oversized Classic](https://www.cleastore.com.br/produto/kit-3-t-shirts-oversized-classic-3951) fica em R$ 232,20 pela conta (ambos sem teste no carrinho)."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/insider/camiseta-feminina-insider-qual-escolher-tech-feminina.webp",
+            "alt": "Modelo feminina vestindo Tech T-Shirt preta da Insider",
+            "caption": "Tech T-Shirt Feminina preta em modal com elastano. Foto: Insider.",
+            "href": "https://creators.insiderstore.com.br/52ZMYx2",
+            "store": "insider",
+            "objectFit": "portrait",
+            "aspectRatio": 0.76
+          },
+          {
+            "src": "/images/reviews/clea-store/camiseta-clea-store-avulsa.webp",
+            "alt": "Modelo vestindo camiseta Oversized preta de algodão penteado da Cléa Store com jeans claro",
+            "caption": "Oversized de algodão penteado da Cléa Store; a ficha indica ferro até 150 °C e não promete efeito antirrugas. Foto: Cléa Store.",
+            "href": "https://www.cleastore.com.br/produto/t-shirts-oversized-algodao-4189",
+            "store": "clea-store",
+            "objectFit": "square",
+            "aspectRatio": 1
+          }
+        ],
+        "styling": {
+          "items": [
+            {
+              "piece": "Insider Tech T-Shirt Feminina",
+              "url": "https://creators.insiderstore.com.br/52ZMYx2",
+              "store": "insider",
+              "howTo": "Caimento rente sem sobras sob blazer aberto ou solta sobre calça de cintura alta na chegada de viagens.",
+              "occasion": "Mala de mão, dias corridos e escritório casual.",
+              "pairsWith": [
+                {
+                  "label": "Calça Wide Leg UltraBold",
+                  "url": "https://creators.insiderstore.com.br/RpYCfsV",
+                  "store": "insider",
+                  "note": "conjunto leve que também traz a promessa de não precisar passar"
+                },
+                {
+                  "label": "tênis ou mocassim baixo"
+                }
+              ]
+            },
+            {
+              "piece": "Cléa Comfort Algodão Peruano",
+              "url": "https://www.cleastore.com.br/produto/camiseta-comfort-algodao-peruano-4434",
+              "store": "clea-store",
+              "howTo": "Modelagem regular clássica para usar por dentro de alfaiataria quando passar a ferro não é problema.",
+              "occasion": "Uso diário urbano e produções com calça social ou jeans.",
+              "pairsWith": [
+                {
+                  "label": "calça de alfaiataria"
+                },
+                {
+                  "label": "sapatilha ou scarpin baixo"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "heading": "O que \"desamassa no corpo\" quer dizer de verdade",
+        "paragraphs": [
+          "A Insider diz que a Tech T-Shirt desamassa no corpo. A ficha não informa quanto tempo os vincos levam para sair.",
+          "Para quem busca montar o conjunto completo da mala sem depender de ferro, vale combinar a leitura deste guia com o roteiro de [calça para viagem de avião](/reviews/calca-para-viagem-de-aviao)."
+        ]
+      },
+      {
+        "heading": "Como lavar, secar e arrumar na mala para amassar menos",
+        "paragraphs": [
+          "Lave em ciclo suave abaixo de 30 °C, não torça e seque no cabide à sombra, como orientam as etiquetas de modal e liocel. Na mala, enrole as peças em vez de dobrar.",
+          "Sempre confira antes se a peça pode ir à secadora ou se encolhe na primeira lavagem: veja o passo a passo detalhado em [camiseta Insider encolhe? Como lavar](/reviews/camiseta-insider-encolhe-como-lavar)."
+        ]
+      },
+      {
+        "heading": "Preços com cupom, kits e garantia de cor",
+        "paragraphs": [
+          "Nos testes no carrinho sem login em 30 de novembro de 2026 com EMCASACOMCECILIA (15% OFF), a [Tech T-Shirt](https://creators.insiderstore.com.br/axB7p3y) e a [versão feminina](https://creators.insiderstore.com.br/52ZMYx2) passaram de R$ 114,00 para R$ 96,90 — ambas com garantia de dois anos contra desbotamento na cor preta segundo a marca, seguindo a etiqueta.",
+          "Nos demais modelos testados sem login, a Daily passou de R$ 104,00 para R$ 88,40, a [NEXTECH](https://creators.insiderstore.com.br/JtASCGY) caiu de R$ 146,30 para R$ 124,36 e a [The Perfect Top T-Shirt](https://creators.insiderstore.com.br/ZxySZ23) foi de R$ 129,00 para R$ 109,65. Em pacotes da Tech, o código soma ao desconto do conjunto no [Kit 3 masculino](https://creators.insiderstore.com.br/LdfzRNs) (R$ 280,01) e no [Kit 5 masculino](https://creators.insiderstore.com.br/zXaqn3D) (R$ 440,03), existindo também os pacotes femininos ([Kit 3](https://creators.insiderstore.com.br/s8Q4yaR) e [Kit 5 feminino](https://creators.insiderstore.com.br/D5WzCpE)).",
+          "Na Cléa Store, a Camiseta Comfort Algodão Peruano passou de R$ 139,93 para R$ 125,94 no checkout com CSEMCASACOMCECILIA (10% OFF). No checkout da Insider, cole o código em \"Cupom de desconto ou Gift Card\" e confira a linha \"Código de desconto EMCASACOMCECILIA\" antes de pagar — veja as regras completas em [cupom Insider](/cupons/insider) e [cupom Cléa Store](/cupons/clea-store)."
+        ],
+        "links": [
+          {
+            "label": "Usar o cupom EMCASACOMCECILIA na Insider",
+            "href": "/cupons/insider"
+          },
+          {
+            "label": "Usar o cupom CSEMCASACOMCECILIA na Cléa Store",
+            "href": "/cupons/clea-store"
+          }
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Qual tecido de camiseta amassa menos? Nas fichas consultadas, malhas de modal, liocel ou poliamida com elastano trazem a promessa de desamassar no corpo, e a camiseta 100% poliéster da Muvin informa que seca com facilidade amassando pouco.",
+          "Camiseta de algodão amassa? Sim: as fichas de 100% algodão consultadas não prometem efeito antirrugas e trazem na etiqueta a temperatura máxima permitida caso decida passar (150 °C ou 200 °C).",
+          "Camiseta de viscose amassa ou encolhe? Depende da ficha: na Insider Daily (94% viscose e 6% elastano), a loja promete desamassar no corpo e avisa possível encolhimento de até 2 cm; na linha Core, a ficha não promete.",
+          "A Tech T-Shirt realmente não amassa? A marca escreve \"desamassa no corpo: não precisa passar\" e orienta secar no varal à sombra e não usar secadora, sem detalhar tempo ou grau de vinco.",
+          "Que camiseta levar na mala de viagem? Modelos de modal ou poliamida com elastano ocupam pouco espaço enrolados na mala e costumam exigir menos cuidado com ferro ao desembarcar."
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "Leve camiseta de modal, liocel ou poliamida com elastano se quer toque macio ou secagem rápida dispensando ferro na maioria dos dias.",
+        "Leve camiseta de poliéster esportivo se o menor preço manda em treinos e viagens curtas."
+      ],
+      "skipIf": [
+        "Passe camisetas 100% algodão caso sua prioridade seja abrir a mala e vestir direto sem encostar no ferro."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "relatedArticles": [
+      {
+        "slug": "camiseta-insider-qual-escolher"
+      },
+      {
+        "slug": "camiseta-feminina-insider-qual-escolher"
+      },
+      {
+        "slug": "camiseta-insider-encolhe-como-lavar"
+      },
+      {
+        "slug": "calca-para-viagem-de-aviao"
+      }
+    ]
+  },
+  {
+    "id": 1613,
+    "slug": "calca-para-viagem-de-aviao",
+    "locale": "pt",
+    "title": "Calça para viagem de avião: o que olhar no tecido, no cós e nos bolsos",
+    "seoTitle": "Calça para viagem de avião: o que olhar antes de comprar",
+    "type": "Guia",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "Veja o que olhar ao escolher calça para viagem de avião: elastano, cós, bolsos com zíper, modelos masculinos e femininos e preços com EMCASACOMCECILIA.",
+    "metaDescription": "Na calça FutureForm da Insider, o EMCASACOMCECILIA dá 15% OFF. Veja o que olhar na calça para viagem de avião: tecido, cós e bolsos.",
+    "publishedAt": "30 de novembro de 2026",
+    "publishedAtISO": "2026-11-30",
+    "updatedAt": "2026-11-30",
+    "draft": false,
+    "isNew": true,
+    "image": "/images/reviews/insider/calca-para-viagem-de-aviao-capa.webp",
+    "imageAlt": "Homem com calça preta Alfaiataria Director e mulher vista de perfil com calça preta Wide Leg da Insider em foto de estúdio, ao lado do logo da marca e da chamada Calça para viagem de avião.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "affiliate": "insider",
+    "coupon": "EMCASACOMCECILIA",
+    "editorialNote": "Feito com as fichas dos produtos, sem uso das peças. Podemos receber comissão pelo cupom da Insider e pelos links de afiliado.",
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "Para um voo longo, confira se o cós fica confortável quando você se senta e se o tecido com elastano acompanha o movimento ao dobrar os joelhos. Se você vai direto para um compromisso na chegada, prefira um corte mais alinhado que dispense passar e bolsos com zíper para guardar celular e documentos."
+        ]
+      },
+      {
+        "heading": "O que olhar na ficha da calça",
+        "paragraphs": [
+          "Na ficha técnica, quatro pontos mostram se a calça funciona bem durante o voo e nos compromissos da chegada."
+        ],
+        "comparisonTable": {
+          "caption": "Critérios de escolha baseados apenas nas especificações técnicas informadas nas páginas das peças.",
+          "headers": [
+            "O que olhar na ficha",
+            "Por que importa durante e depois do voo"
+          ],
+          "rows": [
+            [
+              "Tecido e percentual de elastano",
+              "Poliamida com 5% a 19% de elastano tende a acompanhar flexões de joelho e cintura sem prender o movimento como jeans rígido"
+            ],
+            [
+              "Construção do cós",
+              "Cós elástico ou com cordão interno reduz o aperto na cintura ao permanecer sentado por horas"
+            ],
+            [
+              "Bolsos (zíper vs faca)",
+              "Bolsos laterais com zíper reduzem o risco de passaporte, cartão ou celular escorregarem no assento reclinado"
+            ],
+            [
+              "Promessa sobre amassar",
+              "Fichas que citam \"não amassa\" ou \"não precisa passar\" ajudam a sair do voo rumo a reuniões sem passar roupa"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Calças masculinas para o voo",
+        "paragraphs": [
+          "As três opções masculinas da Insider variam bastante em elastano, cós e bolsos — e cada promessa vale apenas para a ficha do próprio modelo. Abaixo entra também uma calça esportiva em tactel vendida na Amazon para quem quer gastar menos."
+        ],
+        "comparisonTable": {
+          "caption": "Valores antes do frete; os três modelos da Insider foram testados no carrinho sem login com EMCASACOMCECILIA (em campanhas, a vitrine pode exibir preço com cupom próprio não cumulativo).",
+          "headers": [
+            "Calça masculina",
+            "Composição publicada",
+            "Cós, bolsos e promessa da ficha",
+            "Antes do cupom no carrinho",
+            "Com EMCASACOMCECILIA"
+          ],
+          "rows": [
+            [
+              "[Insider FutureForm Masculina](https://creators.insiderstore.com.br/BnhNLQr)",
+              "85% poliamida e 15% elastano",
+              "Cintura alta e corte afunilado, 2 bolsos com zíper; ficha diz \"não amassa e resiste à água\"",
+              "R$ 398,90",
+              "R$ 339,07"
+            ],
+            [
+              "[Insider Jogger Hybrid](https://creators.insiderstore.com.br/HEARAam)",
+              "81% poliamida e 19% elastano",
+              "Cós elástico com cordão interno e barra fechada, bolsos faca; \"desamassa no corpo\"",
+              "R$ 449,00",
+              "R$ 381,65"
+            ],
+            [
+              "[Insider Alfaiataria Director](https://creators.insiderstore.com.br/tyUZiw9)",
+              "92% poliamida e 8% elastano",
+              "Corte reto com passantes e cordão interno, bolsos faca e traseiros; \"peça delicada\"",
+              "R$ 519,00 (preta P, envio previsto a partir de março de 2027)",
+              "R$ 441,15"
+            ],
+            [
+              "[Muvin Tactel com Elastano (Amazon)](https://link.amazon/B0g69Zofr)",
+              "92% poliéster e 8% elastano",
+              "Cós elástico com cordão interno e bolsos laterais; ficha diz \"não deformar e nem amassar\"",
+              "R$ 152,85 no Pix na Amazon",
+              "—"
+            ]
+          ]
+        },
+        "images": [
+          {
+            "src": "/images/reviews/insider/calca-insider-masculina-qual-escolher-futureform-preta.webp",
+            "alt": "Modelo masculino vestindo Calça FutureForm preta com camiseta bordô sobre fundo neutro",
+            "caption": "FutureForm masculina, única das três com dois bolsos laterais com zíper e resistência à água informada. Foto: Insider.",
+            "href": "https://creators.insiderstore.com.br/BnhNLQr",
+            "objectFit": "square",
+            "aspectRatio": 1
+          },
+          {
+            "src": "/images/reviews/insider/calca-insider-masculina-qual-escolher-jogger.webp",
+            "alt": "Modelo vestindo Calça Jogger Hybrid preta da Insider e tênis escuro",
+            "caption": "Jogger Hybrid com 19% de elastano, cós elástico com cordão interno e punho na barra. Foto: Insider.",
+            "href": "https://creators.insiderstore.com.br/HEARAam",
+            "objectFit": "square",
+            "aspectRatio": 1
+          }
+        ],
+        "styling": {
+          "items": [
+            {
+              "piece": "Calça Tecnológica FutureForm Masculina",
+              "url": "https://creators.insiderstore.com.br/BnhNLQr",
+              "howTo": "Bolsos com zíper guardam documentos no voo; com tênis limpo e camiseta de modal, vai do avião direto à reunião.",
+              "occasion": "Voos a trabalho com agenda imediata na chegada ou viagens com conexão.",
+              "pairsWith": [
+                {
+                  "label": "Tech T-Shirt Masculina",
+                  "url": "https://creators.insiderstore.com.br/axB7p3y",
+                  "note": "base leve sem amassados por baixo de jaqueta ou blazer"
+                },
+                {
+                  "label": "tênis casual de couro"
+                }
+              ]
+            },
+            {
+              "piece": "Calça Jogger Hybrid",
+              "url": "https://creators.insiderstore.com.br/HEARAam",
+              "howTo": "Combine o cós elástico ajustável com camiseta neutra e casaco leve para priorizar amplitude de movimento.",
+              "occasion": "Voos noturnos longos sem compromisso formal logo no desembarque.",
+              "pairsWith": [
+                {
+                  "label": "Tech T-Shirt Masculina",
+                  "url": "https://creators.insiderstore.com.br/axB7p3y"
+                },
+                {
+                  "label": "tênis esportivo discreto"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "heading": "Calças femininas para o voo",
+        "paragraphs": [
+          "No feminino, a FutureForm tem perna afunilada e a Wide Leg UltraBold traz perna ampla em viscose, ao lado de duas opções na Amazon para quem prefere legging sem costura ou alfaiataria reta."
+        ],
+        "comparisonTable": {
+          "caption": "Na FutureForm feminina, a ficha não cita zíper nos bolsos laterais como na masculina. Subtotais da Insider testados no carrinho sem login com EMCASACOMCECILIA.",
+          "headers": [
+            "Calça feminina",
+            "Composição publicada",
+            "Cós, bolsos e promessa da ficha",
+            "Antes do cupom no carrinho",
+            "Com EMCASACOMCECILIA"
+          ],
+          "rows": [
+            [
+              "[Insider FutureForm Feminina](https://creators.insiderstore.com.br/xi4EYLQ)",
+              "85% poliamida e 15% elastano",
+              "Cintura alta, perna afunilada, 2 bolsos laterais; \"não amassa\" e dispensa ferro",
+              "R$ 499,00",
+              "R$ 424,15"
+            ],
+            [
+              "[Insider Wide Leg UltraBold](https://creators.insiderstore.com.br/RpYCfsV)",
+              "77% viscose, 18% poliamida e 5% elastano (forro de viscose com elastano)",
+              "Perna ampla, cós elástico e bolsos faca; \"desamassa no corpo: não precisa passar\"",
+              "R$ 399,00",
+              "R$ 339,15"
+            ],
+            [
+              "[Legging Hering Canelada (Amazon)](https://link.amazon/B05t2P65e)",
+              "95% poliamida e 5% elastano",
+              "Cintura alta sem costura e sem bolsos informados",
+              "R$ 169,99 na Amazon",
+              "—"
+            ],
+            [
+              "[Calça Reta SMK Risca de Giz (Amazon)](https://link.amazon/B0f1N3kkx)",
+              "97% poliéster e 3% elastano",
+              "Alfaiataria reta com fecho em zíper tradicional",
+              "R$ 594,70 na Amazon",
+              "—"
+            ]
+          ]
+        },
+        "images": [
+          {
+            "src": "/images/reviews/insider/calca-insider-feminina-qual-escolher-futureform-detalhe.webp",
+            "alt": "Detalhe de bolso lateral e cós da Calça FutureForm feminina marrom da Insider",
+            "caption": "Detalhe da Calça FutureForm feminina, em 85% poliamida e 15% elastano. Foto: Insider.",
+            "href": "https://creators.insiderstore.com.br/xi4EYLQ",
+            "objectFit": "square",
+            "aspectRatio": 1
+          },
+          {
+            "src": "/images/reviews/insider/calca-insider-feminina-qual-escolher-wide-leg.webp",
+            "alt": "Modelo vestindo Calça Wide Leg preta da Insider de cintura alta e caimento amplo",
+            "caption": "Wide Leg UltraBold preta, que aceita o EMCASACOMCECILIA mesmo como lançamento. Foto: Insider.",
+            "href": "https://creators.insiderstore.com.br/RpYCfsV",
+            "objectFit": "square",
+            "aspectRatio": 1
+          }
+        ],
+        "styling": {
+          "items": [
+            {
+              "piece": "Calça FutureForm Feminina",
+              "url": "https://creators.insiderstore.com.br/xi4EYLQ",
+              "howTo": "Cintura alta firme e perna alinhada para transitar do assento para reuniões sem marcar excessivamente os vincos dos joelhos.",
+              "occasion": "Voos longos a trabalho e viagens com deslocamento direto para compromissos.",
+              "pairsWith": [
+                {
+                  "label": "Tech T-Shirt Feminina",
+                  "url": "https://creators.insiderstore.com.br/52ZMYx2"
+                },
+                {
+                  "label": "mocassim ou tênis limpo"
+                }
+              ]
+            },
+            {
+              "piece": "Calça Wide Leg UltraBold",
+              "url": "https://creators.insiderstore.com.br/RpYCfsV",
+              "howTo": "Cós elástico confortável aliado à boca larga para compor visual solto de aeroporto até jantares informais.",
+              "occasion": "Voos diurnos e viagens de lazer com clima ameno.",
+              "pairsWith": [
+                {
+                  "label": "Tech T-Shirt Feminina",
+                  "url": "https://creators.insiderstore.com.br/52ZMYx2"
+                },
+                {
+                  "label": "sandália baixa ou tênis casual"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "heading": "Voo curto, voo longo e chegada direta a compromissos",
+        "paragraphs": [
+          "Para voo curto e direto para casa ou hotel, uma calça esportiva com elastano e cós elástico já entrega mobilidade sem exigir investimento alto. Em voo longo com conexões, o ganho está em unir tecido com elastano, cós confortável e bolsos seguros para passaporte e celular.",
+          "Quando você sai direto da aeronave para uma reunião ou evento, modelos como FutureForm e Director substituem o visual de moletom com corte alinhado e tecido com elastano."
+        ]
+      },
+      {
+        "heading": "O que vai junto na bagagem",
+        "paragraphs": [
+          "Para fechar o conjunto sem ferro na chegada, combine a calça com uma [camiseta que não amassa](/reviews/camiseta-que-nao-amassa). Na escolha da bagagem de mão para o compartimento superior ou para despachar, veja os guias de [mochila de viagem Bagaggio](/reviews/mochila-de-viagem-bagaggio-qual-escolher), [mala de bordo Bagaggio](/reviews/mala-de-bordo-bagaggio-qual-compensa) e as regras em [medidas de mala LATAM, Gol e Azul](/reviews/mala-23kg-medidas-latam-gol-azul)."
+        ]
+      },
+      {
+        "heading": "Cupom EMCASACOMCECILIA e lançamentos no checkout",
+        "paragraphs": [
+          "Nos testes feitos sem login em 30 de novembro de 2026 com EMCASACOMCECILIA, as cinco calças da Insider aceitaram os 15% OFF: a [FutureForm masculina](https://creators.insiderstore.com.br/BnhNLQr) passou de R$ 398,90 para R$ 339,07, a [Jogger Hybrid](https://creators.insiderstore.com.br/HEARAam) de R$ 449,00 para R$ 381,65, a [Director](https://creators.insiderstore.com.br/tyUZiw9) de R$ 519,00 para R$ 441,15, a [FutureForm feminina](https://creators.insiderstore.com.br/xi4EYLQ) de R$ 499,00 para R$ 424,15 e a [Wide Leg UltraBold](https://creators.insiderstore.com.br/RpYCfsV) (lançamento) de R$ 399,00 para R$ 339,15.",
+          "Como promoções e lançamentos mudam no site, cole EMCASACOMCECILIA no campo \"Cupom de desconto ou Gift Card\" e confira a linha \"Código de desconto EMCASACOMCECILIA\" antes de pagar — veja as condições em [cupom Insider](/cupons/insider)."
+        ]
+      },
+      {
+        "heading": "Tamanho, troca gratuita em 21 dias e lavagem na viagem",
+        "paragraphs": [
+          "Diferente de peças íntimas, calças contam com devolução gratuita em 7 dias corridos e troca grátis por tamanho ou cor do mesmo modelo por até 21 dias corridos na Insider (desde que sem uso, sem lavagem e com etiqueta), além de 180 dias para defeito de fabricação.",
+          "Na página do produto, a marca afirma que o tecido FutureForm \"dispensa secagem em secadoras e passadoria\", e a Jogger Hybrid traz indicação de não precisar passar; já a Director registra aviso de \"peça delicada\" e orienta lavar em saquinho protetor (siga sempre a etiqueta de cada peça). Para comparar cada medida e modelagem com calma, consulte [calça masculina Insider: qual escolher](/reviews/calca-insider-masculina-qual-escolher) e [calça feminina Insider: qual escolher](/reviews/calca-insider-feminina-qual-escolher)."
+        ],
+        "links": [
+          {
+            "label": "Usar o cupom EMCASACOMCECILIA na Insider",
+            "href": "/cupons/insider"
+          },
+          {
+            "label": "Calça masculina Insider: FutureForm, Director ou Jogger",
+            "href": "/reviews/calca-insider-masculina-qual-escolher"
+          },
+          {
+            "label": "Calça feminina Insider: FutureForm ou Wide Leg",
+            "href": "/reviews/calca-insider-feminina-qual-escolher"
+          }
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Pode viajar de avião de calça social? Pode, especialmente em versões de alfaiataria com poliamida e elastano (como a Director, de 8% elastano e cordão interno) que evitam cós rígido durante horas sentado.",
+          "Que calça não amassa na mala de viagem? Modelos de poliamida com elastano (FutureForm e Jogger Hybrid) trazem nas fichas indicação de não precisar passar, enquanto o tactel esportivo citado (Muvin) promete \"não deformar e nem amassar\".",
+          "Jeans é ruim para voo longo? Jeans 100% algodão sem elastano e com botão metálico rígido oferece pouca elasticidade ao ficar sentado por horas.",
+          "Calça jogger serve para viagem a trabalho? Funciona bem para o trajeto aéreo longo, mas o punho fechado na barra deixa o visual mais esportivo que a Director (corte reto) ou a FutureForm (perna afunilada sem punho) em reuniões formais.",
+          "O cupom EMCASACOMCECILIA vale nas calças da Insider? Sim: dá 15% OFF nas calças elegíveis do site oficial, inclusive em modelos testados como FutureForm, Jogger Hybrid e Wide Leg UltraBold — confira sempre a linha do código antes de pagar."
+        ]
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "Leve uma calça de poliamida com elastano e bolso com zíper (como a FutureForm masculina) se sai do avião direto para compromissos.",
+        "Leve uma jogger com cós elástico e bastante elastano se o voo é longo e a chegada é informal."
+      ],
+      "skipIf": [
+        "Passe compra nova se o trajeto é curto e você já tem uma calça confortável com elastano no armário."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "Quer conferir grade e cores das calças masculinas e femininas com 15% OFF? Use o link oficial da parceria para ativar o EMCASACOMCECILIA.",
+      "label": "Ver calças na Insider com cupom",
+      "url": "https://creators.insiderstore.com.br/BnhNLQr",
+      "sponsored": true
+    },
+    "relatedArticles": [
+      {
+        "slug": "calca-insider-masculina-qual-escolher"
+      },
+      {
+        "slug": "calca-insider-feminina-qual-escolher"
+      },
+      {
+        "slug": "camiseta-que-nao-amassa"
+      },
+      {
+        "slug": "mochila-de-viagem-bagaggio-qual-escolher"
       }
     ]
   }
