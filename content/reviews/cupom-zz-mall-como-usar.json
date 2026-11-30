@@ -133,7 +133,7 @@
     {
       "heading": "Frete e parcelamento",
       "paragraphs": [
-        "Calcule o frete pelo CEP na sacola, depois de aplicar o código. Um pedido pode ter entregas com valores diferentes: no teste da sacola, peça vendida e entregue pela própria marca teve entrega e frete à parte.",
+        "Calcule o frete pelo CEP na sacola, depois de aplicar o código. Um pedido pode ter entregas com valores diferentes: no teste da sacola, a peça da Hering teve entrega e frete à parte, enquanto a da Vans saiu na mesma entrega das demais peças.",
         "No cartão de crédito, a faixa do site e a sacola mostram até 10x sem juros, com parcela mínima de R$ 60; a central de ajuda ainda fala em 6x, então vale o que a sacola mostrar."
       ]
     },

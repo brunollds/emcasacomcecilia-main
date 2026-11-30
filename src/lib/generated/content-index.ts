@@ -369720,7 +369720,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Frete e parcelamento",
         "paragraphs": [
-          "Calcule o frete pelo CEP na sacola, depois de aplicar o código. Um pedido pode ter entregas com valores diferentes: no teste da sacola, peça vendida e entregue pela própria marca teve entrega e frete à parte.",
+          "Calcule o frete pelo CEP na sacola, depois de aplicar o código. Um pedido pode ter entregas com valores diferentes: no teste da sacola, a peça da Hering teve entrega e frete à parte, enquanto a da Vans saiu na mesma entrega das demais peças.",
           "No cartão de crédito, a faixa do site e a sacola mostram até 10x sem juros, com parcela mínima de R$ 60; a central de ajuda ainda fala em 6x, então vale o que a sacola mostrar."
         ]
       },
@@ -369836,7 +369836,7 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "**Marcas.** A home da ZZ Mall lista Arezzo, Schutz, Anacapri, Hering, Vans e Vicenza, mas a lista de marcas que aceitam o voucher pode variar: veja o resultado do [teste com Arezzo, Schutz, Vans e outras marcas](/reviews/cupom-arezzo-schutz-vans-zz-mall). O código é da ZZ Mall e não foi testado no site de cada marca.",
           "**Numeração e troca.** A central diz que a troca vale só por defeito, em até 90 dias corridos após a entrega. Por desistência ou numeração errada, o caminho é a devolução em até 7 dias corridos após o recebimento, com reembolso ou crédito na loja. Confirme o tamanho antes de adicionar à sacola.",
-          "**Frete.** Calcule o frete pelo CEP na sacola, já com o código aplicado. Um pedido pode ter entregas com valores diferentes: no teste, peça vendida e entregue pela própria marca teve entrega e frete à parte.",
+          "**Frete.** Calcule o frete pelo CEP na sacola, já com o código aplicado. Um pedido pode ter entregas com valores diferentes: no teste, a peça da Hering teve entrega e frete à parte, enquanto a da Vans saiu na mesma entrega das demais peças.",
           "**Parcelamento.** A faixa do site e a sacola mostram até 10x sem juros no cartão de crédito, com parcela mínima de R$ 60; a central ainda fala em 6x, então vale o que a sacola mostrar."
         ]
       },
@@ -369957,7 +369957,7 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "Por desistência ou numeração, a devolução vale em até 7 dias corridos após o recebimento do pedido. Defeito de fabricação tem até 90 dias corridos após a entrega. Produto personalizado não troca.",
           "O estorno sai em até 7 dias úteis depois que a devolução chega ao estoque da loja, por Pix ou cartão. No cartão, a fatura pode levar de 30 a 60 dias, dependendo da administradora.",
-          "Calcule o frete pelo CEP na sacola, já com o código aplicado antes de pagar. Um pedido pode ter entregas com valores diferentes: no teste, peça vendida e entregue pela própria marca teve entrega e frete à parte."
+          "Calcule o frete pelo CEP na sacola, já com o código aplicado antes de pagar. Um pedido pode ter entregas com valores diferentes: no teste, a peça da Hering teve entrega e frete à parte, enquanto a da Vans saiu na mesma entrega das demais peças."
         ]
       },
       {
@@ -370125,7 +370125,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Frete, parcelamento e troca",
         "paragraphs": [
-          "Calcule o frete pelo CEP na sacola depois de aplicar o código. Um pedido pode ter entregas com valores diferentes: no teste, peça vendida e entregue pela própria marca teve entrega e frete à parte. No cartão de crédito, a faixa do site e a sacola mostram até 10x sem juros, com parcela mínima de R$ 60; a central ainda fala em 6x, então vale o que a sacola mostrar.",
+          "Calcule o frete pelo CEP na sacola depois de aplicar o código. Um pedido pode ter entregas com valores diferentes: no teste, a peça da Hering teve entrega e frete à parte, enquanto a da Vans saiu na mesma entrega das demais peças. No cartão de crédito, a faixa do site e a sacola mostram até 10x sem juros, com parcela mínima de R$ 60; a central ainda fala em 6x, então vale o que a sacola mostrar.",
           "Antes de escolher o tamanho, leia a troca. Pelo aviso atual da central de ajuda, a troca por defeito vale em até 90 dias corridos após a entrega. Por desistência ou numeração, a devolução vale em até 7 dias corridos após o recebimento, com reembolso ou crédito na loja."
         ]
       },
