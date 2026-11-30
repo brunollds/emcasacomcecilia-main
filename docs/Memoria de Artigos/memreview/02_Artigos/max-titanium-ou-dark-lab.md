@@ -511,3 +511,24 @@ Pendente para 01/12:
 - "Quem só quer testar gasta menos com o de 300 g" saiu. Agora diz que, no preço lido, o 300 g e o 500 g da Max custavam o mesmo, e que a releitura de 01/12 decide; o perfil "pote de entrada" não afirma vantagem do 300 g.
 - "Preços a reler em 01/12": entrou o item "Dark Lab creatina 500 g: conferir a porção declarada na página (a revisão externa leu 3 g no refil de 500 g; o briefing registrou 5 g)".
 - Título, seoTitle, metaDescription e description sem "por dose". Briefing e frontmatter (acima do rascunho) não foram tocados.
+
+## Capa e imagens (Job 6, aprovado por Bruno em 30/11/2026)
+
+Lote local: `docs/auditoria-capas/lote-20261130-max-mx5-mx8/` (não versionado). Upload ao CDN e integração: no Job 4, em 01/12.
+
+- **Capa:** `/images/reviews/max-titanium/max-titanium-ou-dark-lab-capa.webp` (arquivo `out/max-titanium-ou-dark-lab-capa.webp`, sha256 `13805c80b5e6d74b673892da4796e001c043fabf92f1854074933a3020c9c6fb`), `imageFit: "contain"`.
+  - alt: Pote de 900 g do 100% Whey da Max Titanium, sabor baunilha, ao lado do pote de creatina de 300 g da mesma marca.
+  - origem: Imagem: Max Titanium (catálogo VTEX público) (https://lojamaxtitanium.vteximg.com.br/arquivos/ids/161958/100--Whey---Baunilha---Frente.png?v=639102192199930000, 2026-11-30); Imagem: Max Titanium (catálogo VTEX público) (https://lojamaxtitanium.vteximg.com.br/arquivos/ids/159964/Creatine---300g---Frente.png?v=639089176066830000, 2026-11-30)
+- **Corpo, Whey de 900 g:** `/images/reviews/max-titanium/max-titanium-ou-dark-lab-whey-tabela-baunilha.webp` (sha256 `3d3b1af70ea641e0de378341f9376260ade6c871b596bc252e74271c049d3eb8`), aspectRatio 0.6950
+  - alt: Tabela nutricional do 100% Whey Pote 900 g da Max Titanium, sabor baunilha: porção de 30 g com 21 g de proteína.
+  - legenda: Tabela da baunilha, a que decide a proteína por dose. Imagem: Max Titanium.
+  - origem: url: https://lojamaxtitanium.vteximg.com.br/arquivos/ids/167877/100--Whey-Baunilha-Tabela-Nutricional.png?v=639180764596130000; pagina: https://www.maxtitanium.com.br/kit-creatina-300g-100--whey-pote-900g/p; data: 2026-11-30; credito: Imagem: Max Titanium (catálogo VTEX público)
+- **Corpo, Creatina:** `/images/reviews/max-titanium/max-titanium-ou-dark-lab-creatina-tabela-300g.webp` (sha256 `6a23ca8644ddab4afe0e96e32db30df4b8bdc28eb931147f44b8165e467aad9d`), aspectRatio 1.5856
+  - alt: Tabela nutricional da Creatina 300 g da Max Titanium: porção de 5 g, 60 porções por embalagem.
+  - legenda: Tabela do pote de creatina de 300 g. Imagem: Max Titanium.
+  - origem: url: https://lojamaxtitanium.vteximg.com.br/arquivos/ids/168554/Creatina-300g-Tabela-Nutricional.jpg?v=639219811954470000; pagina: https://www.maxtitanium.com.br/creatina-pote-300g/p; data: 2026-11-30; credito: Imagem: Max Titanium (catálogo VTEX público)
+- **Corpo, Creapure:** `/images/reviews/max-titanium/max-titanium-ou-dark-lab-creapure-250g.webp` (sha256 `105cb9a7d876644834d71c1fe4e529f8a9fbc5b905d6d3daabe337b372884713`), aspectRatio 0.8773
+  - alt: Pote de 250 g da Creatina Creapure da Max Titanium, de frente.
+  - legenda: O Creapure 250 g, o único pote da Max com o selo declarado. Imagem: Max Titanium.
+  - origem: url: https://lojamaxtitanium.vteximg.com.br/arquivos/ids/160058/Creatina-Creapure---Frente.png?v=639089379129000000; pagina: https://www.maxtitanium.com.br/creatina-creapure-250g/p; data: 2026-11-30; credito: Imagem: Max Titanium (catálogo VTEX público)
+- Quadros de preço do plano: depois da releitura de 01/12.

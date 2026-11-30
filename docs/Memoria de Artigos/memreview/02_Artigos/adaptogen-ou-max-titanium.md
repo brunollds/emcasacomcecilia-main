@@ -559,3 +559,24 @@ Números conferidos contra o briefing: os 7 preços e as 7 contas por 100 g de p
 - Resposta rápida direta, com a ordem de preço marcada [RELER 01/12] (53 palavras): 23 sabores do Tasty Whey 3W, menor custo por 100 g de proteína na Max, Whey Pro como o mais barato nessa conta e com colágeno hidrolisado, e o código de cada loja.
 - Capítulo da Adaptogen, abertura de "Quem escolhe o quê" e emphasis reescritos com fatos (23 sabores, zero lactose na maioria dos sabores do Iso, preço por 100 g, creatina a R$ 0,10 o grama) em vez de perfis. `description` reescrita sem "pelo sabor".
 - Plano de imagens: a imagem de creatina da Adaptogen é a Creatina Platinum Series (foto oficial, `creatina-platinum-series-150227`), com a nota de não usar a Creatina Flavor. O rascunho já não tinha a Flavor no plano nem a tabela da creatina de 300 g da Max; a nota deixa explícito que essa tabela fica só na MX7.
+
+## Capa e imagens (Job 6, aprovado por Bruno em 30/11/2026)
+
+Lote local: `docs/auditoria-capas/lote-20261130-max-mx5-mx8/` (não versionado). Upload ao CDN e integração: no Job 4, em 01/12.
+
+- **Capa:** `/images/reviews/adaptogen/adaptogen-ou-max-titanium-capa.webp` (arquivo `out/adaptogen-ou-max-titanium-capa.webp`, sha256 `ac7ceb8a5972e80c2d2f95444b700a3717d466359c8fd2f170cb8a6e25a40679`), `imageFit: "contain"`.
+  - alt: À esquerda, com o logo da Adaptogen: pote do Tasty Whey 3W de 900 g e pote preto de creatina da marca. À direita, com o logo da Max Titanium: pote do Iso Whey de 900 g sabor baunilha e pote da Creatina Creapure de 250 g.
+  - origem: Imagem: Adaptogen (CDN da loja; URL achada no HTML público da home, sem login) (https://adaptogen.fbitsstatic.net/img/p/tasty-whey-3w-gourmet-900g-23-sabores-150434/337789-1.jpg, 2026-11-30); Imagem: Adaptogen (CDN da loja; URL achada no HTML público da home, sem login) (https://adaptogen.fbitsstatic.net/img/p/creatina-platinum-series-150227/336795-1.jpg, 2026-11-30); Imagem: Max Titanium (catálogo VTEX público) (https://lojamaxtitanium.vteximg.com.br/arquivos/ids/168582/iso-whey-max-titanium-900g-baunilha-1.jpg?v=639219822428600000, 2026-11-30); Imagem: Max Titanium (catálogo VTEX público) (https://lojamaxtitanium.vteximg.com.br/arquivos/ids/160058/Creatina-Creapure---Frente.png?v=639089379129000000, 2026-11-30)
+- **Corpo, Adaptogen: 23 sabores:** `/images/reviews/adaptogen/adaptogen-ou-max-titanium-tasty-iso-900g.webp` (sha256 `a90df7328346e3571828e5870c24b22a68b4ebe55f98d0a330bb482546b94346`), aspectRatio 0.5552
+  - alt: Pote de 900 g do Tasty Iso da Adaptogen, sabor banana.
+  - legenda: Tasty Iso 900 g. Imagem: Adaptogen.
+  - origem: url: None; pagina: None; data: 2026-11-30; credito: Reaproveitada do projeto: foto oficial da Adaptogen já publicada no repositório (sem URL original registrada); usada no corpo.
+- **Corpo, Max Titanium: quatro wheys:** `/images/reviews/adaptogen/adaptogen-ou-max-titanium-top-whey-3w-tabela.webp` (sha256 `34d53a6b321d760a415cd76c9f94b3076ebed75d29e27c570457d2a7185ae12d`), aspectRatio 0.6627
+  - alt: Tabela nutricional do Top Whey 3W + Sabor 900 g da Max Titanium, sabor brigadeiro: porção de 40 g com 25 g de proteína.
+  - legenda: Tabela nutricional do Top Whey 3W + Sabor. Imagem: Max Titanium.
+  - origem: url: https://lojamaxtitanium.vteximg.com.br/arquivos/ids/169800/Top-Whey-3W-Performance-900g-Brigadeiro-Tabela-Nutricional.jpg?v=639288719282070000; pagina: https://www.maxtitanium.com.br/top-whey-3w-mais-sabor-900g/p; data: 2026-11-30; credito: Imagem: Max Titanium (catálogo VTEX público)
+- **Corpo, Creatina: a conta é por grama:** `/images/reviews/adaptogen/adaptogen-ou-max-titanium-creatina-platinum-tabela-300g.webp` (sha256 `19aac02186d167c4445de964e259c8f740e45d06a81ff8ec779d3908282ac542`), aspectRatio 2.1650
+  - alt: Tabela nutricional da Creatina Platinum Series da Adaptogen, pote de 300 g: porção de 3 g (1/2 dosador), 100 porções por embalagem e 3.000 mg de creatina por porção.
+  - legenda: Tabela da Creatina Platinum Series, pote de 300 g, da Adaptogen. Imagem: Adaptogen.
+  - origem: url: https://adaptogen.fbitsstatic.net/img/p/creatina-platinum-series-150227/336795-5.jpg; pagina: https://www.adaptogen.com.br/produto/creatina-platinum-series-150227; data: 2026-11-30; credito: Imagem: Adaptogen (galeria oficial do produto; recorte da tabela nutricional da foto 5)
+- Quadros de preço do plano: depois da releitura de 01/12.

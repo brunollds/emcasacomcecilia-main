@@ -618,3 +618,28 @@ Contas "com o código" (10% sobre o preço de tabela, nunca visto no carrinho): 
 - Capítulo de lactose e soja: título "Lactose e soja: o que a loja declara"; um parágrafo por linha (41 g, 90 g e Crisp), cada um com o que a página daquela linha declara, mais uma frase de abertura. A frase "a mesma página avisa" virou "as páginas das três linhas avisam".
 - FAQ de lactose: diz a quais linhas a divergência se aplica (41 g e 90 g: "contém lactose" nos alergênicos e "não contém lactose" no aviso; Crisp: "não contém lactose" no aviso e soro de leite e caseína nos ingredientes).
 - `decision`: o skipIf de lactose e soja deixou de dizer "duas leituras" para as três linhas.
+
+## Capa e imagens (Job 6, aprovado por Bruno em 30/11/2026)
+
+Lote local: `docs/auditoria-capas/lote-20261130-max-mx5-mx8/` (não versionado). Upload ao CDN e integração: no Job 4, em 01/12.
+
+- **Capa:** `/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-capa.webp` (arquivo `out/barra-de-proteina-max-titanium-power-protein-bar-capa.webp`, sha256 `aae24c265315a6f3edf2d125a99cc65f70f4984826665f39b19b5e179a879424`), `imageFit: "contain"`.
+  - alt: Caixa da Power Protein Bar 41 g sabor Dark Chocolate Truffle e display da Power Protein Bar 90 g, ambas da Max Titanium, com a barra da Power Protein Crisp 44 g abaixo.
+  - origem: Imagem: Max Titanium (catálogo VTEX público) (https://lojamaxtitanium.vteximg.com.br/arquivos/ids/169433/Power-Protein-Bar-41g-Dark-Truffle.jpg?v=639264780961570000, 2026-11-30); Imagem: Max Titanium (catálogo VTEX público) (https://lojamaxtitanium.vteximg.com.br/arquivos/ids/169307/POWER-DARK-90G-DISPLAY.png?v=639264764044070000, 2026-11-30); Imagem: Max Titanium (catálogo VTEX público) (https://lojamaxtitanium.vteximg.com.br/arquivos/ids/169497/PowerProteinCrisp-44g-Cookies.png?v=639264789436700000, 2026-11-30)
+- **Corpo, Power Protein Bar 41 g:** `/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-41g-barra.webp` (sha256 `1dcec636ca1539cdf8d3210a4ca0ed175e9d057cd240c4c1d341256de2b058e4`), aspectRatio 2.7526
+  - alt: Barra da Power Protein Bar 41 g da Max Titanium, sabor Dark Chocolate Truffle.
+  - legenda: Power Protein Bar 41 g, sabor Dark Chocolate Truffle. Imagem: Max Titanium.
+  - origem: url: https://lojamaxtitanium.vteximg.com.br/arquivos/ids/169434/Power-Protein-Bar-41g-Dark-Truffle-barra.jpg?v=639264780961700000; pagina: https://www.maxtitanium.com.br/power-protein-bar-41g/p; data: 2026-11-30; credito: Imagem: Max Titanium (catálogo VTEX público)
+- **Corpo, Power Protein Bar 41 g:** `/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-41g-tabela-bom-bom.webp` (sha256 `b3d1c4c2002aa5f8fe65ce2fd159e138df05ebce48f1e2a70db780e569d210c3`), aspectRatio 2.2473
+  - alt: Tabela nutricional da Power Protein Bar 41 g sabor Bom Bom de Avelã com Coco: porção de 41 g com 15 g de proteína.
+  - legenda: Tabela nutricional do Bom Bom de Avelã com Coco, 41 g. Imagem: Max Titanium.
+  - origem: url: https://lojamaxtitanium.vteximg.com.br/arquivos/ids/169488/Power-Protein-Bar-41g-bom-bom-de-avela-com-coco-Tabela-Nutricional.jpg?v=639264780965100000; pagina: https://www.maxtitanium.com.br/power-protein-bar-41g/p; data: 2026-11-30; credito: Imagem: Max Titanium (catálogo VTEX público)
+- **Corpo, Power Protein Bar 90 g:** `/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-90g-unidade.webp` (sha256 `107bdbf1738054906c4f149dbff3b03fd29c33a88f461648fe1eb3e60c35af49`), aspectRatio 2.6559
+  - alt: Barra da Power Protein Bar 90 g da Max Titanium, sabor Dark Chocolate Truffle.
+  - legenda: Power Protein Bar 90 g. Imagem: Max Titanium.
+  - origem: url: https://lojamaxtitanium.vteximg.com.br/arquivos/ids/169308/POWER-DARK-90G.png?v=639264764044270000; pagina: https://www.maxtitanium.com.br/power-protein-bar-08-un/p; data: 2026-11-30; credito: Imagem: Max Titanium (catálogo VTEX público)
+- **Corpo, Power Protein Crisp 44 g:** `/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-crisp-44g.webp` (sha256 `440194174428b1b6af35208a7be2ba10a8e5f1251ed9d4e297e6a6ed01efd97a`), aspectRatio 1.0886
+  - alt: Display de caixas da Power Protein Crisp 44 g da Max Titanium, sabor Cookies, com barras na frente.
+  - legenda: Power Protein Crisp 44 g, sabor Cookies. Imagem: Max Titanium.
+  - origem: url: https://lojamaxtitanium.vteximg.com.br/arquivos/ids/169496/POWER-PROTEIN-CRISP-41G---COOKIES.jpg?v=639264789436200000; pagina: https://www.maxtitanium.com.br/power-protein-crispy/p; data: 2026-11-30; credito: Imagem: Max Titanium (catálogo VTEX público)
+- Quadros de preço do plano: depois da releitura de 01/12.

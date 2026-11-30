@@ -553,3 +553,28 @@ Itens 1 a 10: passam (7 imagens no plano; 3 links internos; `editorialNote` curt
 - Plano de imagens: tirada a imagem "avisos do rótulo" (verso inteiro, ilegível); a tabela recortada do Red Explosion fica. Plano com 6 imagens, renumerado, e referências do corpo ajustadas.
 - Os registros históricos da seção "Revisão (Job 3)" não foram reescritos e ainda citam o fechamento e o aviso do Shook como eram.
 - Frontmatter e briefing (acima do rascunho) não foram tocados: o `meta_description` do frontmatter ainda diz "por porção de 13 g" e deve ser alinhado na conversão para o JSON.
+
+## Capa e imagens (Job 6, aprovado por Bruno em 30/11/2026)
+
+Lote local: `docs/auditoria-capas/lote-20261130-max-mx5-mx8/` (não versionado). Upload ao CDN e integração: no Job 4, em 01/12.
+
+- **Capa:** `/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-capa.webp` (arquivo `out/horus-elite-max-titanium-e-bom-capa.webp`, sha256 `106a059b218071a58a745b630081ce8008057c32aee6a7fa205546441a821c34`), `imageFit: "contain"`.
+  - alt: Pote do pré-treino Hórus Elite 390 g da Max Titanium, sabor Red Explosion, de frente, ao lado do painel verde com o logo da marca.
+  - origem: Imagem: Max Titanium (catálogo VTEX público) (https://lojamaxtitanium.vteximg.com.br/arquivos/ids/163970/MAX-HORUS-ELITE-RED-FRENTE.jpg?v=639129760096900000, 2026-11-30)
+- **Corpo, Tabela por sabor:** `/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-tabela-red-explosion.webp` (sha256 `cd3653b3ebe7be0633a0a0f0999791e7e0f7d3768356a17837df5504fb063041`), aspectRatio 0.7404
+  - alt: Tabela nutricional do Hórus Elite Red Explosion: porção de 13 g, cerca de 30 porções, 22 kcal, 400 mg de cafeína e 2.000 mg de taurina.
+  - legenda: Tabela nutricional do Hórus Elite, sabor Red Explosion. Imagem: Max Titanium.
+  - origem: url: https://lojamaxtitanium.vteximg.com.br/arquivos/ids/163973/MAX-HORUS-ELITE-RED-TABELA.jpg?v=639129760097100000; pagina: https://www.maxtitanium.com.br/horus-elite-390g/p; data: 2026-11-30; credito: Imagem: Max Titanium (catálogo VTEX público)
+- **Corpo, Comparação:** `/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-horus-300g-amora.webp` (sha256 `e7521585127667269399cb44a64a0f1380591f9b1dc1d6141c6c1efbcfa3c54d`), aspectRatio 0.8786
+  - alt: Pote do pré-treino Hórus 300 g da Max Titanium, sabor Amora, de frente.
+  - legenda: Hórus 300 g, sabor Amora. Imagem: Max Titanium.
+  - origem: url: https://lojamaxtitanium.vteximg.com.br/arquivos/ids/160157/Horus-Amora---Frente.png?v=639089409878700000; pagina: https://www.maxtitanium.com.br/horus/p; data: 2026-11-30; credito: Imagem: Max Titanium (catálogo VTEX público)
+- **Corpo, Comparação:** `/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-shook-300g-uva.webp` (sha256 `9ff47ce8ecfcb1496264513bb341f6248665183b37172d60ab0b5b575ac03416`), aspectRatio 0.9614
+  - alt: Pote do pré-treino Shook 300 g da linha Rafael Brandão, da Max Titanium, sabor Uva, de frente.
+  - legenda: Shook Pré-treino Rafael Brandão 300 g, sabor Uva. Imagem: Max Titanium.
+  - origem: url: https://lojamaxtitanium.vteximg.com.br/arquivos/ids/160272/Shook-Uva---Frente.png?v=639076447685200000; pagina: https://www.maxtitanium.com.br/pre-treino-shook-rafael-brandao-300g/p; data: 2026-11-30; credito: Imagem: Max Titanium (catálogo VTEX público)
+- **Corpo, Comparação:** `/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-tdz-force-300g.webp` (sha256 `ee997afa461b7a6e8bcbaee505161a208cb754dda2a5ee0a034dd60a18ca4328`), aspectRatio 0.8784
+  - alt: Pote do pré-treino TDZ Force 300 g da Max Titanium, sabor Purple Lemonade, de frente.
+  - legenda: TDZ Force 300 g, Purple Lemonade. Imagem: Max Titanium.
+  - origem: url: https://lojamaxtitanium.vteximg.com.br/arquivos/ids/160260/TDZ-Force-Zanca---Frente.png?v=639076441488400000; pagina: https://www.maxtitanium.com.br/pre-treino-tdz-force-gabriel-zancanelli-300g/p; data: 2026-11-30; credito: Imagem: Max Titanium (catálogo VTEX público)
+- Quadros de preço do plano: depois da releitura de 01/12.
