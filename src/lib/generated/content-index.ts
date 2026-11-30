@@ -110507,8 +110507,8 @@ const reviewsChunk0: unknown[] = [
           "caption": "Preços dos sites oficiais em 18/10/2026, no cartão, sem frete e sem cupom. Conta nossa: preço ÷ (porções × proteína por porção) × 100. Probiótica: tabela do sabor Baunilha; Growth: 23 g por porção conforme a página, cerca de 33 porções."
         },
         "postParagraphs": [
-          "Com o cupom no teto de até 10% OFF, sobre o preço do cartão, o pote, o refil e o Zero Lactose da Probiótica ficam em R$ 37,87, R$ 35,35 e R$ 34,57 por 100 g de proteína. O desconto real varia por produto, então essa conta é o teto.",
-          "O Pix muda por item e por dia. Na leitura de outubro, com 3% de Pix no whey da Probiótica, a conta por 100 g de proteína ficava em R$ 40,82 no pote, R$ 38,10 no refil e R$ 37,26 no Zero Lactose, contra R$ 26,34 na Growth; com o cupom no teto sobre esse Pix, os três potes da Probiótica ficavam entre R$ 33,53 e R$ 36,74.",
+          "Na conta com 10% de cupom, sobre o preço do cartão, o pote, o refil e o Zero Lactose da Probiótica ficam em R$ 37,87, R$ 35,35 e R$ 34,57 por 100 g de proteína. Essa conta parte do preço do cartão.",
+          "O Pix muda por item e por dia. Na leitura de outubro, com 3% de Pix no whey da Probiótica, a conta por 100 g de proteína ficava em R$ 40,82 no pote, R$ 38,10 no refil e R$ 37,26 no Zero Lactose, contra R$ 26,34 na Growth; na conta com 10% de cupom sobre esse Pix, os três potes da Probiótica ficavam entre R$ 33,53 e R$ 36,74.",
           "A Growth fica abaixo em todas as linhas de whey desta conta. Por dose, no Pix daquela leitura, o refil da Probiótica (R$ 7,62) e o pote (R$ 8,16) ficam acima da Growth (R$ 6,06). Pelo preço por proteína, a diferença é maior, porque a Probiótica entrega menos proteína por dose."
         ],
         "images": [
@@ -110597,7 +110597,7 @@ const reviewsChunk0: unknown[] = [
           "caption": "Conta nossa: preço ÷ (doses × 5 g) × 100. Preços de tabela, no cartão e sem cupom."
         },
         "postParagraphs": [
-          "Preços de tabela, sem cupom. No Pix de outubro, a Probiótica de 300 g saía a R$ 18,97 por 100 g (R$ 17,07 com o cupom no teto), e a Growth, a R$ 17,96 no pote de 250 g, R$ 16,98 no de 500 g e R$ 14,98 no refil. O Pix da Growth muda com as promoções da loja, então compare o Pix das duas no dia.",
+          "Preços de tabela, sem cupom. No Pix de outubro, a Probiótica de 300 g saía a R$ 18,97 por 100 g (R$ 17,07 na conta com 10% de cupom), e a Growth, a R$ 17,96 no pote de 250 g, R$ 16,98 no de 500 g e R$ 14,98 no refil. O Pix da Growth muda com as promoções da loja, então compare o Pix das duas no dia.",
           "Por dose, no Pix de outubro: R$ 0,95 na Probiótica de 300 g, R$ 0,90 na Growth de 250 g e R$ 0,75 no refil de 500 g. No preço de tabela, a Probiótica de 300 g já fica abaixo da Growth de 250 g sem precisar do cupom.",
           "A [Creapure de 150 g](https://www.probiotica.com.br/creatina-creapure--150g/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi) da Probiótica, com R$ 96,89 no Pix de outubro, sai por R$ 64,59 por 100 g (R$ 66,59 no cartão), com 5.000 mg de creatina em cada dose de 5 g e 30 porções. A Probiótica declara Creapure no nome do produto; a página da Growth não declara o selo.",
           "A tabela da creatina de 300 g declara 5.000 mg de creatina por porção de 5 g e 60 porções, os números que a conta usa.",
@@ -110639,7 +110639,7 @@ const reviewsChunk0: unknown[] = [
           "rows": [
             [
               "Cupom",
-              "PRO10EMCASACOMCECILIA: até 10%, com o percentual variando por produto",
+              "PRO10EMCASACOMCECILIA: até 10% OFF",
               "Nenhum cupom nosso"
             ],
             [
@@ -110655,7 +110655,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "O cupom PRO10EMCASACOMCECILIA dá até 10% OFF na Probiótica, com percentual variável por produto. Cole o código no campo \"Cupom de Desconto\" do carrinho, clique em \"Adicionar\" e confira a linha \"Descontos\" no resumo. Vale em todas as formas de pagamento, para conta nova e antiga, e soma com as promoções e com o desconto do Pix. Num carrinho misto de R$ 659,35, com colágeno, creatina em promoção, camiseta e barra de proteína, o desconto foi de R$ 54,75, cerca de 8,3% do total; nos testes de novembro, foi de 2% nos wheys e nas creatinas e de 7% no [Hiper 100% Whey](https://www.probiotica.com.br/hiper-100-whey-900g/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi) e no [Iso Protein Blend](https://www.probiotica.com.br/iso-protein-blend/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi) em oferta. As contas com cupom nas tabelas são, portanto, o teto de 10%. Regras e instruções estão na página do [cupom Probiótica](/cupons/probiotica).",
+          "O cupom PRO10EMCASACOMCECILIA dá até 10% OFF na Probiótica. Cole o código no campo \"Cupom de Desconto\" do carrinho, clique em \"Adicionar\" e confira a linha \"Descontos\" no resumo. Vale em todas as formas de pagamento, para conta nova e antiga, e soma com as promoções e com o desconto do Pix. Num carrinho misto de R$ 659,35, com colágeno, creatina em promoção, camiseta e barra de proteína, o desconto foi de R$ 54,75. As contas com cupom nas tabelas usam os 10%. Regras e instruções estão na página do [cupom Probiótica](/cupons/probiotica).",
           "A página da Probiótica mostra também o parcelamento em 6x sem juros, e o preço do cartão nas tabelas é o dessa condição. O valor parcelado depende do produto. Preço e estoque mudam: confira no carrinho."
         ]
       },
@@ -126122,7 +126122,7 @@ const reviewsChunk0: unknown[] = [
           "caption": "Conta nossa: preço ÷ (doses × proteína por dose) × 100."
         },
         "postParagraphs": [
-          "Com o cupom no teto de até 10% OFF, sobre o preço do cartão, o pote cai para R$ 37,87 e o refil, para R$ 35,35 por 100 g de proteína; o desconto real varia por produto. O Pix muda por item e por dia: na leitura de outubro, a conta ficava em R$ 40,82 (pote) e R$ 38,10 (refil) na Probiótica, e em R$ 58,41 (900 g) e R$ 51,29 (1,8 kg) na Dux, e o cupom no teto sobre esse Pix levava o pote a R$ 36,74 e o refil a R$ 34,29.",
+          "Na conta com 10% de cupom, sobre o preço do cartão, o pote cai para R$ 37,87 e o refil, para R$ 35,35 por 100 g de proteína. O Pix muda por item e por dia: na leitura de outubro, a conta ficava em R$ 40,82 (pote) e R$ 38,10 (refil) na Probiótica, e em R$ 58,41 (900 g) e R$ 51,29 (1,8 kg) na Dux, e a conta com 10% de cupom sobre esse Pix levava o pote a R$ 36,74 e o refil a R$ 34,29.",
           "Pelo peso, o pote de 1,8 kg da Dux rende 60 doses de 30 g. A página diz 30 doses, e a conta usa o peso."
         ],
         "images": [
@@ -126198,7 +126198,7 @@ const reviewsChunk0: unknown[] = [
           "caption": "Conta nossa: preço ÷ gramas do pote × 100."
         },
         "postParagraphs": [
-          "No cartão, a Probiótica de 300 g sai a R$ 19,97 por 100 g (R$ 17,97 com o cupom no teto) e a Dux, a R$ 21,63; por dose, R$ 1,00 contra R$ 1,08. No Pix da leitura de outubro, a Probiótica saía a R$ 18,97 (R$ 17,07 com o cupom no teto) e a Dux, a R$ 20,55, com R$ 0,95 contra R$ 1,03 por dose."
+          "No cartão, a Probiótica de 300 g sai a R$ 19,97 por 100 g (R$ 17,97 na conta com 10% de cupom) e a Dux, a R$ 21,63; por dose, R$ 1,00 contra R$ 1,08. No Pix da leitura de outubro, a Probiótica saía a R$ 18,97 (R$ 17,07 na conta com 10% de cupom) e a Dux, a R$ 20,55, com R$ 0,95 contra R$ 1,03 por dose."
         ],
         "links": [
           {
@@ -126228,7 +126228,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Cupom, Pix e frete",
         "paragraphs": [
-          "O cupom PRO10EMCASACOMCECILIA dá até 10% OFF na Probiótica, e o desconto muda por item: o resumo do pedido mostra quanto cada um recebeu. Cole o código no campo \"Cupom de Desconto\" do carrinho e clique em \"Adicionar\". Vale em todas as formas de pagamento, para conta nova e antiga, e soma com as promoções do site e com o desconto do Pix; as regras estão na [página do cupom da Probiótica](/cupons/probiotica). Nos testes de novembro, o desconto foi de 2% nos wheys e nas creatinas e de 7% no [Hiper 100% Whey](https://www.probiotica.com.br/hiper-100-whey-900g/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi) e no [Iso Protein Blend](https://www.probiotica.com.br/iso-protein-blend/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi) em oferta. A Dux não é parceira do site e não tem cupom nosso."
+          "O cupom PRO10EMCASACOMCECILIA dá até 10% OFF na Probiótica, e o resumo do pedido mostra o valor abatido. Cole o código no campo \"Cupom de Desconto\" do carrinho e clique em \"Adicionar\". Vale em todas as formas de pagamento, para conta nova e antiga, e soma com as promoções do site e com o desconto do Pix; as regras estão na [página do cupom da Probiótica](/cupons/probiotica). A Dux não é parceira do site e não tem cupom nosso."
         ],
         "comparisonTable": {
           "headers": [
@@ -126239,7 +126239,7 @@ const reviewsChunk0: unknown[] = [
           "rows": [
             [
               "Cupom",
-              "PRO10EMCASACOMCECILIA: até 10%, com o desconto por item",
+              "PRO10EMCASACOMCECILIA: até 10% OFF",
               "Nenhum cupom nosso"
             ],
             [
@@ -126255,7 +126255,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "A conta com cupom parte do preço do cartão e tira 10%, o teto: um item que recebe menos de 10% fica acima dessa conta. Os fretes são os da tabela, e o frete grátis conta o total já com o cupom."
+          "A conta com cupom parte do preço do cartão e tira 10%. Os fretes são os da tabela, e o frete grátis conta o total já com o cupom."
         ]
       },
       {
@@ -126264,10 +126264,10 @@ const reviewsChunk0: unknown[] = [
           "A Dux ganha na creatina de 300 g: a lista tem só creatina monohidratada. A da Probiótica de 300 g lista antiumectante dióxido de silício.",
           "A Dux ganha na versão neutra: o Neutro tem 27 g por dose, com 20 g de proteína, e a lista traz só proteína concentrada do soro do leite.",
           "A Dux ganha no Pix: 5% em todos os produtos. Na Probiótica, o Pix é de até 5% e varia por item.",
-          "A Probiótica ganha no whey de 900 g: R$ 42,08 por 100 g de proteína no cartão, contra R$ 61,48 da Dux. Com o cupom no teto, R$ 37,87.",
-          "A Probiótica ganha na creatina de 300 g: R$ 19,97 por 100 g no cartão, contra R$ 21,63 da Dux. Com o cupom no teto, R$ 17,97.",
+          "A Probiótica ganha no whey de 900 g: R$ 42,08 por 100 g de proteína no cartão, contra R$ 61,48 da Dux. Na conta com 10% de cupom, R$ 37,87.",
+          "A Probiótica ganha na creatina de 300 g: R$ 19,97 por 100 g no cartão, contra R$ 21,63 da Dux. Na conta com 10% de cupom, R$ 17,97.",
           "A Probiótica ganha no Creapure: R$ 66,59 por 100 g no cartão, contra R$ 91,63 da Dux.",
-          "A Probiótica ganha no cupom: até 10% OFF em todo o site, com desconto por item.",
+          "A Probiótica ganha no cupom: até 10% OFF em todo o site.",
           "A Probiótica ganha no frete: grátis a partir de R$ 134 no Sudeste (R$ 104 na capital paulista), contra R$ 250 da Dux."
         ],
         "postParagraphs": [
@@ -126279,10 +126279,10 @@ const reviewsChunk0: unknown[] = [
         "heading": "Quem escolhe o quê",
         "emphasis": "Pelos números da tabela, para o menor preço por grama no whey, na creatina e na Creapure a escolha é a Probiótica; para a lista de ingredientes mais enxuta nas versões indicadas, a escolha é a Dux.",
         "bullets": [
-          "Quer o menor preço por 100 g de proteína no whey: [100% Pure Whey Refil, 900 g](https://www.probiotica.com.br/100-pure-whey-refil-900g/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi), a R$ 39,28 no cartão, ou R$ 35,35 com o cupom no teto.",
-          "Prefere o pote rígido de 900 g: [100% Pure Whey, pote de 900 g](https://www.probiotica.com.br/100-pure-whey-pote-900g/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi), a R$ 42,08 no cartão, ou R$ 37,87 com o cupom no teto.",
+          "Quer o menor preço por 100 g de proteína no whey: [100% Pure Whey Refil, 900 g](https://www.probiotica.com.br/100-pure-whey-refil-900g/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi), a R$ 39,28 no cartão, ou R$ 35,35 na conta com 10% de cupom.",
+          "Prefere o pote rígido de 900 g: [100% Pure Whey, pote de 900 g](https://www.probiotica.com.br/100-pure-whey-pote-900g/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi), a R$ 42,08 no cartão, ou R$ 37,87 na conta com 10% de cupom.",
           "Quer whey concentrado da Dux: o pote de 900 g Baunilha sai a R$ 61,48 por 100 g de proteína no cartão. Fica acima da Probiótica nessa conta.",
-          "Quer a creatina mais barata por grama: [Creatina Monohidratada Pura de 300 g](https://www.probiotica.com.br/creatina-300g/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi), a R$ 19,97 no cartão, ou R$ 17,97 com o cupom no teto.",
+          "Quer a creatina mais barata por grama: [Creatina Monohidratada Pura de 300 g](https://www.probiotica.com.br/creatina-300g/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi), a R$ 19,97 no cartão, ou R$ 17,97 na conta com 10% de cupom.",
           "Quer a creatina com a lista de um ingrediente só: a monohidratada de 300 g da Dux, a R$ 21,63 por 100 g no cartão, sem antiumectante.",
           "Quer Creapure: [Creatina Creapure de 150 g](https://www.probiotica.com.br/creatina-creapure--150g/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi), a R$ 66,59 por 100 g no cartão. Se a declaração de Creapure da Dux pesa mais, o pote de 300 g da Dux sai a R$ 91,63 por 100 g no cartão."
         ],
@@ -126300,7 +126300,7 @@ const reviewsChunk0: unknown[] = [
           "Qual a melhor creatina, Probiótica ou Dux? Por grama, a monohidratada de 300 g da Probiótica, a R$ 18,97 no Pix. A da Dux sai a R$ 20,55 no Pix.",
           "A Dux é boa marca? Este texto responde pelo rótulo, pela fórmula declarada e pelo preço. A Dux diz que a proteína do concentrado é só do soro do leite, sem blend, e declara Creapure na linha de 300 g. A creatina monohidratada dela lista só creatina. O concentrado de 900 g sai a R$ 61,48 por 100 g de proteína no cartão.",
           "A Dux tem cupom nosso? Não. A Dux não é parceira do site, e o PRO10EMCASACOMCECILIA vale só na Probiótica; se a Dux tem promoção própria, a informação está no site dela.",
-          "O cupom soma com o Pix? Soma: ele vale com todas as formas de pagamento e com o desconto do Pix. O desconto muda por item, e o resumo do pedido mostra quanto cada um recebeu.",
+          "O cupom soma com o Pix? Soma: ele vale com todas as formas de pagamento e com o desconto do Pix. O resumo do pedido mostra o valor abatido.",
           "Os preços valem hoje? Eles mudam com as promoções. Confira nos dois sites antes de comprar."
         ]
       }
@@ -166977,7 +166977,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Na creatina, a Integralmédica sai mais barata nos tamanhos comparados. No whey de 1,8 kg, o pouch da Integralmédica tem o menor preço por proteína. No par de 900 g, o refil da Probiótica com o PRO10EMCASACOMCECILIA no teto de até 10% OFF fica abaixo do pouch da Integralmédica; sem ele, a Integralmédica vence."
+          "Na creatina, a Integralmédica sai mais barata nos tamanhos comparados. No whey de 1,8 kg, o pouch da Integralmédica tem o menor preço por proteína. No par de 900 g, o refil da Probiótica na conta com 10% do PRO10EMCASACOMCECILIA fica abaixo do pouch da Integralmédica; sem ele, a Integralmédica vence."
         ]
       },
       {
@@ -167045,8 +167045,8 @@ const reviewsChunk1: unknown[] = [
           "caption": "Preços do site em 28/10/2026, no cartão, sem frete, sem desconto de Pix e sem cupom. Dose e porções vêm da tabela nutricional de cada ficha."
         },
         "postParagraphs": [
-          "No teto de 10% do PRO10EMCASACOMCECILIA, a Probiótica de 300 g ficaria em R$ 17,97 por 100 g, e a de 100 g, em R$ 30,50. Nos preços da tabela, as duas seguem acima das opções da Integralmédica indicadas. O código vale só na Probiótica.",
-          "Por dose de 5 g, nas linhas com tabela nutricional, a Probiótica de 300 g fica em R$ 1,00 no cartão (60 porções) e em R$ 0,90 com o cupom no teto; o pouch de 1 kg da Integralmédica fica em R$ 0,63."
+          "Na conta com 10% do PRO10EMCASACOMCECILIA, a Probiótica de 300 g ficaria em R$ 17,97 por 100 g, e a de 100 g, em R$ 30,50. Nos preços da tabela, as duas seguem acima das opções da Integralmédica indicadas. O código vale só na Probiótica.",
+          "Por dose de 5 g, nas linhas com tabela nutricional, a Probiótica de 300 g fica em R$ 1,00 no cartão (60 porções) e em R$ 0,90 na conta com 10% de cupom; o pouch de 1 kg da Integralmédica fica em R$ 0,63."
         ],
         "links": [
           {
@@ -167119,7 +167119,7 @@ const reviewsChunk1: unknown[] = [
           "caption": "Preços da mesma leitura, no cartão, sem cupom e sem Pix. Conta nossa: preço ÷ (proteína por porção × porções) × 100."
         },
         "postParagraphs": [
-          "Com o cupom no teto de 10%, sem frete, o pote da Probiótica ficaria em R$ 37,87 por 100 g de proteína, e o refil e o kit, em R$ 35,35. No par de 900 g, o refil fica abaixo do pouch da Integralmédica, de R$ 36,03. Em 1,8 kg, a Integralmédica segue abaixo, a R$ 32,06. O desconto pode ser menor conforme o item; confirme o valor no carrinho.",
+          "Na conta com 10% de cupom, sem frete, o pote da Probiótica ficaria em R$ 37,87 por 100 g de proteína, e o refil e o kit, em R$ 35,35. No par de 900 g, o refil fica abaixo do pouch da Integralmédica, de R$ 36,03. Em 1,8 kg, a Integralmédica segue abaixo, a R$ 32,06. Confirme o valor no carrinho.",
           "Por porção de 30 g, no cartão, o pote da Probiótica fica em R$ 8,42 e o refil em R$ 7,86; os pouches da Integralmédica ficam em R$ 7,57 (900 g) e R$ 6,73 (1,8 kg). A Integralmédica também vende o pote de 900 g, a R$ 240,00; a tabela usa o pouch, que tem o rótulo publicado."
         ]
       },
@@ -167149,23 +167149,23 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Cupom e onde comprar",
         "paragraphs": [
-          "O PRO10EMCASACOMCECILIA é o cupom da Probiótica e dá até 10% OFF, com desconto menor em alguns produtos. Cole o código no campo \"Cupom de Desconto\" do carrinho, clique em \"Adicionar\" e confira a linha \"Descontos\". Vale em todas as formas de pagamento, para conta nova e antiga, e soma com as promoções do site e com o desconto do Pix. Nos testes de novembro, o desconto foi de 2% nos wheys e nas creatinas e de 7% no [Hiper 100% Whey](https://www.probiotica.com.br/hiper-100-whey-900g/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi) e no [Iso Protein Blend](https://www.probiotica.com.br/iso-protein-blend/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi) em oferta, por isso as contas com cupom acima são o teto. Este texto não traz cupom da Integralmédica. As regras e o passo a passo ficam na [página do cupom](/cupons/probiotica) e em [Cupom Probiótica: como usar](/reviews/cupom-probiotica-como-usar). A loja oficial é a [Probiótica](https://www.probiotica.com.br?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi), com link comissionado."
+          "O PRO10EMCASACOMCECILIA é o cupom da Probiótica e dá até 10% OFF. Cole o código no campo \"Cupom de Desconto\" do carrinho, clique em \"Adicionar\" e confira a linha \"Descontos\". Vale em todas as formas de pagamento, para conta nova e antiga, e soma com as promoções do site e com o desconto do Pix. As contas com cupom acima usam 10% de desconto. Este texto não traz cupom da Integralmédica. As regras e o passo a passo ficam na [página do cupom](/cupons/probiotica) e em [Cupom Probiótica: como usar](/reviews/cupom-probiotica-como-usar). A loja oficial é a [Probiótica](https://www.probiotica.com.br?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi), com link comissionado."
         ]
       },
       {
         "heading": "Qual escolher",
-        "emphasis": "Pelos números das tabelas, a Integralmédica vence a creatina e o whey de 1,8 kg pelo preço por grama; só no refil de 900 g a Probiótica passa à frente, e apenas com o cupom no teto.",
+        "emphasis": "Pelos números das tabelas, a Integralmédica vence a creatina e o whey de 1,8 kg pelo preço por grama; só no refil de 900 g a Probiótica passa à frente, e apenas na conta com 10% de cupom.",
         "paragraphs": [
-          "**Creatina: a Integralmédica, pelo preço.** O pouch de 1 kg sai por R$ 12,50 por 100 g no cartão, e a de 300 g, por R$ 16,67. A Probiótica de 300 g fica em R$ 19,97 no cartão e em R$ 17,97 com o PRO10EMCASACOMCECILIA no teto: acima da Integralmédica nos dois tamanhos.",
+          "**Creatina: a Integralmédica, pelo preço.** O pouch de 1 kg sai por R$ 12,50 por 100 g no cartão, e a de 300 g, por R$ 16,67. A Probiótica de 300 g fica em R$ 19,97 no cartão e em R$ 17,97 na conta com 10% do PRO10EMCASACOMCECILIA: acima da Integralmédica nos dois tamanhos.",
           "**Whey: depende do tamanho e do cupom.**"
         ],
         "bullets": [
           "Para o menor preço por grama de proteína, o pouch de 1,8 kg da Integralmédica: R$ 32,06 por 100 g no cartão. Nenhuma linha da Probiótica chega lá, nem com o cupom.",
-          "No tamanho de 900 g, o refil da Probiótica com o cupom no teto sai por R$ 35,35 por 100 g de proteína, abaixo dos R$ 36,03 do pouch de 900 g da Integralmédica. Sem o cupom, o refil fica em R$ 39,28, acima.",
+          "No tamanho de 900 g, o refil da Probiótica na conta com 10% de cupom sai por R$ 35,35 por 100 g de proteína, abaixo dos R$ 36,03 do pouch de 900 g da Integralmédica. Sem o cupom, o refil fica em R$ 39,28, acima.",
           "O pote de 900 g da Probiótica é o maior valor da tabela: R$ 42,08 por 100 g de proteína no cartão, ou R$ 37,87 com o cupom."
         ],
         "postParagraphs": [
-          "Quem compra pelo preço por grama vai de Integralmédica na creatina e no whey de 1,8 kg. Na Probiótica, o refil de 900 g com o cupom no teto fica abaixo do pouch de 900 g da Integralmédica; se o desconto no item for menor que 10%, a Integralmédica volta a ganhar. Confira preço, desconto aplicado e frete antes de comprar.",
+          "Quem compra pelo preço por grama vai de Integralmédica na creatina e no whey de 1,8 kg. Na Probiótica, o refil de 900 g na conta com 10% de cupom fica abaixo do pouch de 900 g da Integralmédica; se o preço final no carrinho ficar acima do pouch, a Integralmédica volta a ganhar. Confira preço, desconto aplicado e frete antes de comprar.",
           "A série compara a Probiótica com uma marca por vez: [Probiótica ou Growth](/reviews/probiotica-ou-growth), [Probiótica ou Dux](/reviews/probiotica-ou-dux) e [Max Titanium ou Probiótica](/reviews/max-titanium-ou-probiotica) seguem o mesmo método.",
           "Quem tem alguma condição de saúde ou dúvida sobre usar suplemento deve falar antes com o médico ou o nutricionista."
         ],
@@ -167180,9 +167180,9 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Probiótica ou Integralmédica, qual whey compensa? Pelo preço por 100 g de proteína, o pouch de 1,8 kg da Integralmédica, a R$ 32,06 no cartão. No tamanho de 900 g, o refil da Probiótica com o PRO10EMCASACOMCECILIA no teto sai por R$ 35,35, abaixo dos R$ 36,03 do pouch de 900 g da Integralmédica.",
+          "Probiótica ou Integralmédica, qual whey compensa? Pelo preço por 100 g de proteína, o pouch de 1,8 kg da Integralmédica, a R$ 32,06 no cartão. No tamanho de 900 g, o refil da Probiótica na conta com 10% do PRO10EMCASACOMCECILIA sai por R$ 35,35, abaixo dos R$ 36,03 do pouch de 900 g da Integralmédica.",
           "Qual é o cupom da Probiótica? É o PRO10EMCASACOMCECILIA, com até 10% OFF no site oficial da Probiótica, em todas as formas de pagamento. Cole no campo \"Cupom de Desconto\" do carrinho e clique em \"Adicionar\"; as regras estão na página do [cupom Probiótica](/cupons/probiotica).",
-          "Creatina Probiótica ou Integralmédica, qual compensa? Pelo preço por 100 g de produto, a Integralmédica. O pouch de 1 kg sai por R$ 12,50 e a de 300 g por R$ 16,67; a Probiótica de 300 g sai por R$ 19,97 no cartão, ou R$ 17,97 com o cupom no teto.",
+          "Creatina Probiótica ou Integralmédica, qual compensa? Pelo preço por 100 g de produto, a Integralmédica. O pouch de 1 kg sai por R$ 12,50 e a de 300 g por R$ 16,67; a Probiótica de 300 g sai por R$ 19,97 no cartão, ou R$ 17,97 na conta com 10% de cupom.",
           "A Probiótica é da Integralmédica? Não. Nas fontes oficiais, são empresas diferentes: a Probiótica é do Grupo Supley, e o site da Integralmédica lista as marcas do Grupo BRG, sem a Probiótica entre elas.",
           "Quantos gramas de proteína tem o whey da Probiótica? A tabela nutricional do 100% Pure Whey Baunilha de 900 g traz 20 g de proteína em cada porção de 30 g. A página diz que o número varia de 20 g a 24 g por porção, conforme o sabor.",
           "A Integralmédica tem cupom aqui? Não. A Integralmédica não é parceira do site, e o PRO10EMCASACOMCECILIA vale só na Probiótica."
@@ -167207,7 +167207,7 @@ const reviewsChunk1: unknown[] = [
       ],
       "skipIf": [
         "Passe o pote de 900 g da Probiótica se o preço por grama pesa mais: é o maior valor da tabela.",
-        "Passe o refil da Probiótica se o desconto do carrinho ficar abaixo de 10%: a Integralmédica volta a sair mais barata."
+        "Passe o refil da Probiótica se o preço final no carrinho ficar acima do pouch da Integralmédica: nesse caso ela sai mais barata."
       ]
     },
     "relatedArticles": [
@@ -167608,7 +167608,7 @@ const reviewsChunk1: unknown[] = [
         },
         "postParagraphs": [
           "A monodose custa 133% a mais por grama que o pote de 300 g (R$ 46,59 contra R$ 19,97 por 100 g) e 37% a mais que o pote de 100 g (R$ 33,89). Por dose, são R$ 2,33 no sachê, R$ 1,69 no pote pequeno e R$ 1,00 no pote de 300 g, que estava de R$ 75,10 por R$ 59,90.",
-          "Com o cupom PRO10EMCASACOMCECILIA, até 10% (pode ser menos em alguns produtos), a conta muda, mas a ordem não: com os 10% cheios, o pote de 300 g iria a R$ 53,91 e a monodose a R$ 62,90. As regras do cupom estão em \"Cupom da Probiótica\"."
+          "Com o cupom PRO10EMCASACOMCECILIA, de até 10% OFF, a conta muda, mas a ordem não: com 10% de desconto, o pote de 300 g iria a R$ 53,91 e a monodose a R$ 62,90. As regras do cupom estão em \"Cupom da Probiótica\"."
         ],
         "images": [
           {
@@ -167674,7 +167674,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Cupom da Probiótica",
         "paragraphs": [
-          "O PRO10EMCASACOMCECILIA dá até 10% OFF no site da Probiótica. O percentual varia por produto, e nem todo item recebe os 10%. Cole o código no campo \"Cupom de Desconto\" do carrinho, clique em \"Adicionar\" e confira a linha \"Descontos\" no resumo. Vale em todas as formas de pagamento, para conta nova e antiga, e soma com as promoções do site e com o desconto do Pix. Nos testes de novembro, o desconto nas creatinas foi de 2%: a conta com 10% é o teto, e a ordem entre sachê e pote não muda. O passo a passo está em [como usar o cupom da Probiótica](/reviews/cupom-probiotica-como-usar), e as regras, na [página do cupom Probiótica](/cupons/probiotica)."
+          "O PRO10EMCASACOMCECILIA dá até 10% OFF no site da Probiótica. Cole o código no campo \"Cupom de Desconto\" do carrinho, clique em \"Adicionar\" e confira a linha \"Descontos\" no resumo. Vale em todas as formas de pagamento, para conta nova e antiga, e soma com as promoções do site e com o desconto do Pix. Com o código, os preços mudam, mas a ordem entre sachê e pote não. O passo a passo está em [como usar o cupom da Probiótica](/reviews/cupom-probiotica-como-usar), e as regras, na [página do cupom Probiótica](/cupons/probiotica)."
         ]
       },
       {
@@ -216723,10 +216723,10 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "Cupom PRO10EMCASACOMCECILIA: até 10%, por produto",
+        "heading": "Cupom PRO10EMCASACOMCECILIA: até 10% OFF e como aplicar",
         "paragraphs": [
-          "O cupom PRO10EMCASACOMCECILIA dá até 10% no site da Probiótica, em todas as formas de pagamento, e o percentual varia por produto. Cole o código no campo \"Cupom de Desconto\" do carrinho e clique em \"Adicionar\": o valor de cada item aparece na linha \"Descontos\".",
-          "Nos testes de novembro, o Hiper em promoção recebeu 7% e os demais wheys, 2%. O cupom soma com as promoções da loja e com o desconto do Pix. As regras estão em [cupom Probiótica](/cupons/probiotica)."
+          "O cupom PRO10EMCASACOMCECILIA dá até 10% no site da Probiótica, em todas as formas de pagamento. Cole o código no campo \"Cupom de Desconto\" do carrinho e clique em \"Adicionar\": o valor abatido aparece na linha \"Descontos\".",
+          "O cupom soma com as promoções da loja e com o desconto do Pix. As regras estão em [cupom Probiótica](/cupons/probiotica)."
         ]
       },
       {
@@ -216748,7 +216748,7 @@ const reviewsChunk1: unknown[] = [
           "O Zero Lactose serve para quem tem intolerância? O rótulo declara lactose não contém, e o aviso cita derivados de leite. O capítulo do Zero Lactose mostra o que a embalagem diz.",
           "O Iso Pro é zero lactose? Não: a página diz que contém lactose, e o aviso cita derivados de leite e soja.",
           "O Hiper é concentrado? É: proteína concentrada do soro do leite, em dose de 40 g, e o rótulo diz que contém lactose.",
-          "O cupom dá 10% em todo whey? Não: o percentual varia por produto. Nos testes de novembro, o Hiper em promoção recebeu 7% e os demais wheys, 2%; o carrinho mostra o valor de cada item."
+          "O cupom vale em todo whey? Sim: o PRO10EMCASACOMCECILIA dá até 10% OFF em todo o site, wheys incluídos. A linha \"Descontos\" do carrinho mostra o valor abatido antes de pagar."
         ]
       }
     ]
