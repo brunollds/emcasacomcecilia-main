@@ -17,7 +17,7 @@
   "metaDescription": "Com o DREMCASACOMCECILIA, 10% OFF na Dr. Peanut: o rótulo da pasta ao whey, com açúcar, adoçantes, lactose e calorias.",
   "publishedAt": "20 de outubro de 2026",
   "publishedAtISO": "2026-10-20",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-11-30",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/dr-peanut/dr-peanut-e-saudavel-capa-v2.webp",
@@ -34,17 +34,17 @@
     {
       "heading": "\"Sem adição de açúcares\" não é zero açúcar",
       "paragraphs": [
-        "O pote da pasta diz \"ZERO adição de açúcares\", e a linha \"Açúcares adicionados\" da tabela marca 0 g nos 10 sabores. Essa linha conta só o açúcar posto na receita. A linha \"Açúcares totais\" conta também o açúcar que já vem nos ingredientes.",
-        "Nas pastas, os açúcares totais vão de 4,6 g (Cookies & Cream) a 9 g (Doce de Leite) por 100 g. Na colher de 15 g, são de 0,7 a 1,4 g.",
-        "A tabela das pastas tem ainda uma linha de polióis, como o maltitol e o xilitol, que adoçam e ficam fora da conta dos açúcares. Nas pastas, são de 6,4 a 20 g por 100 g. Menos açúcar não quer dizer menos poliol: o Cookies & Cream tem os menores açúcares totais e a maior quantidade de polióis dos 10 sabores.",
+        "O pote da pasta diz \"ZERO adição de açúcares\", e a linha \"Açúcares adicionados\" da tabela marca 0 g nos 12 sabores. Essa linha conta só o açúcar posto na receita. A linha \"Açúcares totais\" conta também o açúcar que já vem nos ingredientes.",
+        "Nas pastas, os açúcares totais vão de 4,6 g (Cookies & Cream) a 10 g (Beijinho) por 100 g. Na colher de 15 g, são de 0,7 a 1,5 g.",
+        "A tabela das pastas tem ainda uma linha de polióis, como o maltitol e o xilitol, que adoçam e ficam fora da conta dos açúcares. Nas pastas, são de 6,4 a 20 g por 100 g. Menos açúcar não quer dizer menos poliol: o Cookies & Cream tem os menores açúcares totais e a maior quantidade de polióis dos 12 sabores.",
         "Na [Doctor Bar Avelã](https://www.drpeanut.com.br/doctor-bar-8un-de-62g/p), a barra de 62 g tem 1,8 g de açúcares totais, 0,2 g de açúcares adicionados e 9,6 g de polióis. Ou seja, a barra não marca zero na linha de adição.",
-        "A tabela de cada um dos 10 sabores, com açúcar, polióis e calorias, está em [qual o melhor sabor da Dr. Peanut](/reviews/dr-peanut-melhor-sabor)."
+        "A tabela de cada um dos 12 sabores, com açúcar, polióis e calorias, está em [qual o melhor sabor da Dr. Peanut](/reviews/dr-peanut-melhor-sabor)."
       ]
     },
     {
       "heading": "O que cada produto traz no rótulo",
       "paragraphs": [
-        "As porções publicadas são diferentes: a tabela compara uma colher de pasta, um alfajor, uma barra, um wafer e dois dosadores de whey. Doctor Bar e Doctor Wafer representam só o sabor Avelã; as faixas das outras linhas reúnem todos os sabores. Use esses números por porção, não como um ranking de alimentos equivalentes."
+        "As porções publicadas são diferentes: a tabela compara uma colher de pasta, um alfajor, uma barra, um wafer e dois dosadores de whey. Doctor Bar e Doctor Wafer representam só o sabor Avelã; as faixas das outras linhas reúnem os sabores com tabela publicada. Use esses números por porção, não como um ranking de alimentos equivalentes."
       ],
       "comparisonTable": {
         "headers": [
@@ -58,22 +58,22 @@
         ],
         "rows": [
           [
-            "Pasta de amendoim (10 sabores)",
+            "Pasta de amendoim (12 sabores)",
             "15 g (1 colher de sopa)",
             "83 a 90",
-            "0,7 a 1,4 g",
+            "0,7 a 1,5 g",
             "0",
-            "1,1 a 1,8 g",
+            "1,1 a 2 g",
             "Não contém glúten; contém lactose"
           ],
           [
-            "Alfajor (2 sabores)",
+            "Alfajor (3 sabores com tabela)",
             "35 g (1 unidade)",
             "158 a 164",
-            "1,3 g",
+            "0,8 a 1,3 g",
             "0",
-            "3,4 a 3,6 g",
-            "A loja não publica"
+            "3,4 a 3,7 g",
+            "A loja não publica na ficha"
           ],
           [
             "[Doctor Bar Avelã](https://www.drpeanut.com.br/doctor-bar-8un-de-62g/p)",
@@ -138,7 +138,7 @@
         "A lista de ingredientes mostra o que adoça cada produto:"
       ],
       "bullets": [
-        "Pasta de amendoim: maltitol, xilitol, sucralose e acessulfame de potássio nos 10 sabores. O Brownie leva também glicosídeos de esteviol.",
+        "Pasta de amendoim: maltitol, xilitol, sucralose e acessulfame de potássio nos 12 sabores. O Brownie e o Banoffee levam também glicosídeos de esteviol.",
         "Doctor Bar Avelã: maltitol, xarope de maltitol, glicosídeos de esteviol e sucralose.",
         "Doctor Wafer Avelã: maltitol no ganache.",
         "Whey: sucralose.",
@@ -151,7 +151,7 @@
     {
       "heading": "Alfajor: o que a loja publica e o que não publica",
       "paragraphs": [
-        "A página de cada [alfajor](https://www.drpeanut.com.br/alfajor-sabor-leite-em-po-35g/p) traz a tabela nutricional numa imagem e não traz a lista de ingredientes nem o aviso de alérgicos. Sem a lista, não dá para saber o que adoça o alfajor, nem se ele tem lactose ou glúten. Quem tem restrição deve conferir a embalagem antes de comer. Os alfajores Avelã, Cookies & Cream e Pistache saíram do catálogo.",
+        "A página de cada [alfajor](https://www.drpeanut.com.br/alfajor-sabor-leite-em-po-35g/p) traz a tabela nutricional numa imagem e não traz a lista de ingredientes nem o aviso de alérgicos. Sem a lista, não dá para saber o que adoça o alfajor, nem se ele tem lactose ou glúten na página do produto. Quem tem restrição deve conferir a embalagem antes de comer. Na leitura de 30/11/2026, a vitrine de snacks mostrava os sabores [Avelã](https://www.drpeanut.com.br/alfajor-sabor-avela-35g/p) e Leite em Pó; o quadro abaixo reúne também a tabela publicada do Doce de Leite.",
         "O que a tabela mostra, por unidade de 35 g:"
       ],
       "comparisonTable": {
@@ -166,6 +166,16 @@
           "Sódio"
         ],
         "rows": [
+          [
+            "[Avelã](https://www.drpeanut.com.br/alfajor-sabor-avela-35g/p)",
+            "158",
+            "15 g",
+            "0,8 g",
+            "4,6 g",
+            "9 g",
+            "3,7 g",
+            "41 mg"
+          ],
           [
             "[Leite em Pó](https://www.drpeanut.com.br/alfajor-sabor-leite-em-po-35g/p)",
             "164",
@@ -190,7 +200,7 @@
         "caption": "Porção de 35 g (1 unidade), tabela publicada pela loja."
       },
       "postParagraphs": [
-        "Os dois marcam 0 g de açúcares adicionados."
+        "Os três marcam 0 g de açúcares adicionados."
       ],
       "images": [
         {
@@ -290,14 +300,14 @@
         "Os preços abaixo são por apresentação e por quantidade da caixa."
       ],
       "bullets": [
-        "Pasta de amendoim: R$ 25,89 no pote de 250 g (de R$ 28,90) e R$ 59,89 no de 600 g (de R$ 64,90), em [10 sabores](https://www.drpeanut.com.br/).",
-        "[Alfajor](https://www.drpeanut.com.br/alfajor-sabor-leite-em-po-35g/p): R$ 12,99 a unidade e R$ 155,88 a caixa com 12.",
+        "Pasta de amendoim: R$ 25,89 no pote de 250 g (de R$ 28,90) e R$ 59,89 no de 600 g (de R$ 64,90), em [12 sabores](https://www.drpeanut.com.br/pastas-de-amendoim).",
+        "[Alfajor](https://www.drpeanut.com.br/alfajor-sabor-avela-35g/p): R$ 12,99 a unidade e R$ 155,88 a caixa com 12.",
         "[Doctor Bar](https://www.drpeanut.com.br/doctor-bar-8un-de-62g/p): R$ 122,03 a caixa com 8 barras.",
         "[Doctor Wafer](https://www.drpeanut.com.br/doctor-wafer-avela-un/p): R$ 11,46 a unidade e R$ 137,52 a caixa com 12.",
         "[Whey](https://www.drpeanut.com.br/whey-dr-peanut/p): R$ 224,39 o pote de 900 g."
       ],
       "postParagraphs": [
-        "O cupom DREMCASACOMCECILIA dá 10% de desconto em todo o site, para cliente novo e antigo, em todas as formas de pagamento. Soma com as promoções e com os 3% do Pix no checkout. Para usar, cole o código no campo \"Código\" do carrinho e clique em \"Adicionar\". O frete grátis conta o valor depois do cupom: a partir de R$ 149,90 em São Paulo capital, no Sudeste e no Sul, e de R$ 199,90 no Centro-Oeste, no Nordeste e no Norte. O passo a passo está em [como usar o cupom da Dr. Peanut](/reviews/cupom-dr-peanut-como-usar), e o código para copiar fica na [página do cupom Dr. Peanut](/cupons/dr-peanut)."
+        "O cupom DREMCASACOMCECILIA dá 10% de desconto em todo o site, para cliente novo e antigo, em todas as formas de pagamento. Soma com as promoções e com os 3% no Pix. Para usar, cole o código no campo \"Código\" do carrinho e clique em \"Adicionar\". O frete grátis conta o valor depois do cupom: a partir de R$ 149,90 em São Paulo capital, no Sudeste e no Sul, e de R$ 199,90 no Centro-Oeste, no Nordeste e no Norte. O passo a passo está em [como usar o cupom da Dr. Peanut](/reviews/cupom-dr-peanut-como-usar), e o código para copiar fica na [página do cupom Dr. Peanut](/cupons/dr-peanut)."
       ],
       "links": [
         {
@@ -329,14 +339,14 @@
       "bullets": [
         "Dr. Peanut é saudável? O rótulo não responde isso. Ele mostra o que cada produto tem (açúcares, polióis, lactose, glúten, gordura e calorias), e o capítulo de escolha diz como usar esses números.",
         "Qual é o cupom da Dr. Peanut? É o DREMCASACOMCECILIA, com 10% OFF em todo o site da Dr. Peanut, em todas as formas de pagamento, para cliente novo e antigo. Cole no campo \"Código\" do carrinho e clique em \"Adicionar\"; as regras estão na [página do cupom Dr. Peanut](/cupons/dr-peanut).",
-        "Pasta de amendoim Dr. Peanut é saudável? O rótulo da pasta mostra 0 g de açúcares adicionados, de 4,6 a 9 g de açúcares totais e de 6,4 a 20 g de polióis por 100 g, com lactose e sem glúten.",
+        "Pasta de amendoim Dr. Peanut é saudável? O rótulo da pasta mostra 0 g de açúcares adicionados, de 4,6 a 10 g de açúcares totais e de 6,4 a 20 g de polióis por 100 g, com lactose e sem glúten.",
         "Alfajor Dr. Peanut é saudável? A loja publica só a tabela nutricional do alfajor, com 158 a 164 kcal por unidade de 35 g, e não publica os ingredientes. Sem a lista, não dá para avaliar a composição.",
         "Dr. Peanut engorda? O rótulo mostra as calorias, como 83 a 90 kcal por colher de pasta, mas não diz se engorda. Isso depende do total que você come no dia.",
         "Dr. Peanut é bom para dieta? A loja não promete nada para dieta nas páginas dos produtos.",
         "Dr. Peanut é bom para emagrecer? O rótulo não fala em emagrecimento, e este texto também não.",
         "Dr. Peanut faz mal? O rótulo não diz isso. Ele lista lactose, glúten em alguns produtos, polióis, edulcorantes e alérgicos, que quem tem restrição precisa conferir.",
-        "Dr. Peanut tem açúcar? Tem. As pastas não têm açúcar adicionado, mas trazem de 4,6 a 9 g de açúcares totais por 100 g. O whey tem de 8,5 a 11 g por porção de 40 g.",
-        "Dr. Peanut tem adoçante? Tem. A pasta leva maltitol, xilitol, sucralose e acessulfame de potássio, e o Brownie também leva glicosídeos de esteviol; a Doctor Bar Avelã, maltitol, glicosídeos de esteviol e sucralose; a Doctor Wafer Avelã, maltitol; e o whey, sucralose.",
+        "Dr. Peanut tem açúcar? Tem. As pastas não têm açúcar adicionado, mas trazem de 4,6 a 10 g de açúcares totais por 100 g. O whey tem de 8,5 a 11 g por porção de 40 g.",
+        "Dr. Peanut tem adoçante? Tem. A pasta leva maltitol, xilitol, sucralose e acessulfame de potássio, e o Brownie e o Banoffee também levam glicosídeos de esteviol; a Doctor Bar Avelã, maltitol, glicosídeos de esteviol e sucralose; a Doctor Wafer Avelã, maltitol; e o whey, sucralose.",
         "Quais são os ingredientes da Dr. Peanut? A pasta leva amendoim, proteína concentrada do soro do leite, polióis e edulcorantes. A lista de cada produto está na página dele no site, menos a do alfajor, que a loja não publica.",
         "Whey Dr. Peanut tem açúcar? Tem. São de 8,5 a 11 g de açúcares totais por porção de 40 g, conforme o sabor.",
         "Whey Dr. Peanut tem lactose? Tem. O rótulo diz \"CONTÉM LACTOSE\" e também \"CONTÉM GLÚTEN\"."
@@ -359,10 +369,13 @@
       "slug": "dr-peanut-melhor-sabor"
     },
     {
-      "slug": "cupom-dr-peanut-como-usar"
+      "slug": "dr-peanut-e-boa"
     },
     {
       "slug": "snacks-dr-peanut-qual-escolher"
+    },
+    {
+      "slug": "cupom-dr-peanut-como-usar"
     }
   ],
   "decision": {

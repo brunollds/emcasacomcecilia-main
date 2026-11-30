@@ -17,7 +17,7 @@
   "metaDescription": "O DREMCASACOMCECILIA dá 10% OFF em todo o site da Dr. Peanut, testado no carrinho. Veja o passo a passo, o frete grátis por região e as trocas.",
   "publishedAt": "14 de outubro de 2026",
   "publishedAtISO": "2026-10-14",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-11-30",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/dr-peanut/cupom-dr-peanut-como-usar-capa-v2.webp",
@@ -30,13 +30,13 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "O [cupom Dr. Peanut](/cupons/dr-peanut) é DREMCASACOMCECILIA: 10% OFF em todo o site, em todas as formas de pagamento, somando com as promoções. No carrinho, digite o código no campo “Código”, clique em “Adicionar” e confira a linha “Descontos”. O mínimo do frete grátis varia por região e conta depois do cupom."
+        "O [cupom Dr. Peanut](/cupons/dr-peanut) é DREMCASACOMCECILIA: 10% OFF em todo o site, em todas as formas de pagamento, somando com as promoções. No carrinho, digite o código no campo “Código”, clique em “Adicionar” e confira a linha “Descontos”. O mínimo do frete grátis e dos brindes conta depois do cupom."
       ]
     },
     {
       "heading": "O que é o cupom DREMCASACOMCECILIA",
       "paragraphs": [
-        "O **DREMCASACOMCECILIA** dá 10% OFF em todo o site oficial, em todas as formas de pagamento, e soma com os 3% do Pix no checkout, calculados sobre o valor já com o cupom. É o cupom da parceria do Em Casa com Cecília com a Dr. Peanut. Vale para conta nova e para quem já comprou, então serve na primeira compra e nas seguintes. Não vale no Mercado Livre: o código é só do site. O Em Casa com Cecília tem parceria com a Dr. Peanut e pode receber comissão pelas compras feitas com o cupom."
+        "O **DREMCASACOMCECILIA** dá 10% OFF em todo o site oficial, em todas as formas de pagamento, e soma com as promoções e com os 3% no Pix. É o cupom da parceria do Em Casa com Cecília com a Dr. Peanut. Vale para conta nova e para quem já comprou, então serve tanto na [primeira compra na Dr. Peanut](/reviews/cupom-dr-peanut-primeira-compra) quanto nas seguintes. Não vale no Mercado Livre: o código é só do site. O Em Casa com Cecília tem parceria com a Dr. Peanut e pode receber comissão pelas compras feitas com o cupom."
       ]
     },
     {
@@ -81,7 +81,7 @@
       "bullets": [
         "**O código ao lado de \"Cupom de desconto\":** deve estar escrito DREMCASACOMCECILIA, sem letra faltando.",
         "**A linha \"Descontos\":** é ela que mostra o valor abatido. Se não aparecer, o desconto não foi aplicado.",
-        "**O Total:** é o valor que você paga. O mínimo do frete grátis conta depois do desconto: perto dele, confira se o frete continua grátis."
+        "**O Total, o frete e os brindes:** o mínimo do frete grátis e as faixas de brinde contam o valor pago depois dos descontos. Perto do limite, confira se o frete continua grátis e se os brindes seguem selecionados."
       ],
       "image": "/images/reviews/dr-peanut/dr-peanut-cupom-03-desconto-aplicado.webp",
       "imageAlt": "Resumo do carrinho da Dr. Peanut depois do cupom: código DREMCASACOMCECILIA aceito, Subtotal de R$ 440,16, Descontos de R$ 44,02 e Total de R$ 396,14",
@@ -90,9 +90,9 @@
       "imageAspectRatio": 1.0423
     },
     {
-      "heading": "Frete grátis com o cupom: o mínimo da sua região",
+      "heading": "Frete grátis e brindes: o mínimo conta depois do cupom",
       "paragraphs": [
-        "A Dr. Peanut dá frete grátis a partir de um valor mínimo, que depende de onde você mora. Pela faixa do site, a regra é esta:"
+        "A Dr. Peanut dá frete grátis a partir de um valor mínimo, que depende de onde você mora. Pela [política de frete grátis](https://www.drpeanut.com.br/politica-de-frete-gratis) da loja, a regra é esta:"
       ],
       "comparisonTable": {
         "caption": "Frete grátis da Dr. Peanut por região",
@@ -112,14 +112,15 @@
         ]
       },
       "postParagraphs": [
-        "O frete grátis vale na opção de entrega mais barata. O mínimo conta o valor da compra **depois do cupom**. No teste de 12/11, com entrega em São Paulo, um carrinho de 6 pastas de R$ 155,34 tinha frete grátis; com o cupom, os produtos caíram para R$ 139,80 e a loja cobrou R$ 12,23 de frete, num total de R$ 152,03.",
-        "Perto do mínimo, compare o total com e sem o código: nesse carrinho, a economia final com o cupom foi de R$ 3,31. Depois de aplicar o cupom, confira o Total antes de pagar."
+        "O frete grátis vale na opção de entrega mais econômica, e o mínimo conta o valor da compra **depois do cupom**. Pela [política de brindes](https://www.drpeanut.com.br/politica-de-brindes) da loja, o recebimento dos brindes também está condicionado ao valor final pago após os descontos de cupons, Pix e demais formas de pagamento, e cada brinde liberado precisa ser selecionado no carrinho antes de fechar.",
+        "No teste de 30/11/2026, com entrega em São Paulo (CEP 01310-100), uma sacola com 6 potes de Pasta Bueníssimo de 250 g somava R$ 155,34, tinha frete grátis e trazia dois brindes selecionados. Com o DREMCASACOMCECILIA, os produtos caíram para R$ 139,80, abaixo do piso de R$ 149,90: a loja passou a cobrar R$ 14,28 de frete, tirou automaticamente um dos brindes da sacola e fechou o pedido em **R$ 154,08**.",
+        "Mesmo pagando o frete, a compra com o código ainda saiu **R$ 1,26 mais barata** do que os R$ 155,34 sem cupom, mas perdeu a entrega grátis e um brinde. Quando o carrinho ficar colado no mínimo, a saída para aproveitar tudo é completar o pedido até voltar ao piso pós-desconto (cerca de R$ 166,56 antes dos 10% no Sul e no Sudeste), recuperando o frete grátis e a faixa de brinde. Na mesma leitura, uma sacola multicategoria com cinco itens (pastas de 250 g e de 600 g, combo Favoritos da Galera, Doctor Wafer e 100% Whey Dr. Peanut) passou de R$ 389,98 para R$ 350,97, com 10% exatos em todos os itens, entrega grátis e os três brindes mantidos."
       ]
     },
     {
       "heading": "O que comprar com o cupom",
       "paragraphs": [
-        "O cupom vale em todo o site: pastas de amendoim, snacks, whey e alfajores. A tabela de sabores está em [Dr. Peanut: qual sabor escolher](/reviews/dr-peanut-melhor-sabor)."
+        "O cupom vale em todo o site: pastas de amendoim, snacks, whey e alfajores. O resumo da linha pelo rótulo está em [se a Dr. Peanut é boa](/reviews/dr-peanut-e-boa), e a tabela completa de sabores fica em [Dr. Peanut: qual sabor escolher](/reviews/dr-peanut-melhor-sabor)."
       ],
       "bullets": [
         "**Pastas:** a de 250 g e a de 600 g, em qualquer sabor, como a [Avelã](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-avela/p) e a [Doce de Leite](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-doce-de-leite/p).",
@@ -153,24 +154,24 @@
         "**Defeito:** 30 dias para alimentos e 90 dias para roupas, acessórios e coqueteleiras, com a coleta paga pela loja."
       ],
       "postParagraphs": [
-        "Estas condições e o SAC são os do site oficial; em compra feita em outro canal valem as regras daquele canal. O pedido é feito pelo SAC, no e-mail sac@supley.com.br, com o número do pedido e a nota fiscal. Se o pedido chegar com avaria, recuse a entrega e anote o motivo no verso da nota fiscal."
+        "Estas condições são as do site oficial; em compra feita em outro canal valem as regras daquele canal. Pela política de trocas, o pedido sai pelo e-mail sac@supley.com.br com o número do pedido e a nota fiscal, e a página de contato da loja informa também sac@drpeanut.com.br e o telefone 4004-2696 (segunda a sexta, das 10h às 16h). Nos brindes promocionais, a troca vale apenas em caso de defeito. Se o pedido chegar com avaria, recuse a entrega e anote o motivo no verso da nota fiscal."
       ]
     },
     {
       "heading": "Vale usar o cupom na Dr. Peanut?",
       "paragraphs": [
-        "O código tira 10% de tudo o que está no carrinho, inclusive do que já está em promoção, e vale em todas as formas de pagamento. A conta que pede atenção é a do frete: como o mínimo conta depois do desconto, um carrinho perto do limite pode perder o frete grátis e dar uma economia bem menor."
+        "O código tira 10% de tudo o que está no carrinho, inclusive do que já está em promoção, e vale em todas as formas de pagamento. Perto do piso regional, até quando o frete volta a ser cobrado o total ainda pode sair mais barato, como nos R$ 1,26 a menos da sacola de seis pastas, mas completar o carrinho para voltar ao mínimo recupera a entrega grátis e os brindes."
       ],
-      "emphasis": "Para quem já ia comprar no site da Dr. Peanut, o DREMCASACOMCECILIA vale em qualquer carrinho, desde que o total depois do desconto continue acima do mínimo de frete grátis da sua região."
+      "emphasis": "Para quem já ia comprar no site da Dr. Peanut, o DREMCASACOMCECILIA vale em todo o site: acima do piso regional após os 10%, o desconto entra cheio com frete grátis; perto do limite, confira o total com frete ou suba o carrinho para manter a isenção e os brindes."
     },
     {
       "heading": "Perguntas frequentes",
       "bullets": [
         "Qual é o cupom da Dr. Peanut? É o DREMCASACOMCECILIA, com 10% OFF em todo o site da Dr. Peanut. Cole o código no carrinho, no campo “Código”, e clique em “Adicionar”; as condições estão na [página do cupom Dr. Peanut](/cupons/dr-peanut).",
         "Tem cupom de primeira compra na Dr. Peanut? Sim: o DREMCASACOMCECILIA vale na primeira compra e nas seguintes, tanto para quem cria a conta agora quanto para quem já comprou.",
-        "O cupom da Dr. Peanut vale em produto em promoção? Sim. No nosso teste, o cupom tirou 10% do subtotal, que já incluía uma pasta de amendoim em promoção.",
-        "O cupom vale em todas as formas de pagamento? Sim. O DREMCASACOMCECILIA vale em todas as formas de pagamento da loja, soma com as promoções do site e com os 3% do Pix no checkout.",
-        "O cupom da Dr. Peanut dá frete grátis? Não por si só: o cupom dá 10% de desconto, e o frete grátis é uma regra à parte da loja. Começa em R$ 149,90 em São Paulo capital, Sudeste e Sul e em R$ 199,90 no Centro-Oeste, Nordeste e Norte, contado sobre o valor depois do cupom.",
+        "O cupom da Dr. Peanut vale em produto em promoção? Sim. Nos nossos testes, o cupom tirou 10% do subtotal em pastas promocionais, combos, snacks e whey.",
+        "O cupom vale em todas as formas de pagamento? Sim. O DREMCASACOMCECILIA vale em todas as formas de pagamento da loja, soma com as promoções do site e com os 3% no Pix.",
+        "O cupom da Dr. Peanut mexe no frete grátis e nos brindes? O código dá 10% de desconto, e tanto o frete grátis (R$ 149,90 em São Paulo capital, Sudeste e Sul e R$ 199,90 no Centro-Oeste, Nordeste e Norte) quanto os brindes por faixa de valor contam o total pago depois dos descontos.",
         "Tem cupom para pasta de amendoim Dr. Peanut? Sim. O DREMCASACOMCECILIA vale em todo o site, então vale nas pastas de amendoim, inclusive nas que estão em promoção. As condições atuais ficam na [página do cupom da Dr. Peanut](/cupons/dr-peanut).",
         "Onde o cupom vale? No site oficial da Dr. Peanut, o drpeanut.com.br, onde o código é digitado no carrinho."
       ]
@@ -190,10 +191,13 @@
       "slug": "cupom-dr-peanut-primeira-compra"
     },
     {
-      "slug": "black-friday-dr-peanut"
+      "slug": "dr-peanut-e-boa"
     },
     {
       "slug": "dr-peanut-melhor-sabor"
+    },
+    {
+      "slug": "whey-dr-peanut-max-titanium"
     }
   ],
   "decision": {
