@@ -13,7 +13,7 @@
   },
   "publishedAt": "28 de novembro de 2026",
   "publishedAtISO": "2026-11-28",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-30",
   "draft": false,
   "isNew": true,
   "imageFit": "contain",
@@ -53,7 +53,7 @@
   "decision": {
     "takeIf": [
       "Você vai usar o ZZCUPOM43177 na ZZ Mall e aceita a regra de troca da loja.",
-      "Você quer marcas do grupo, como Arezzo, Schutz e Vans, e outras marcas de fora dele, num pedido só."
+      "Você quer juntar Arezzo, Schutz, Vicenza ou Vans num pedido só."
     ],
     "skipIf": [
       "Você conta com trocar a numeração depois. A loja só troca por defeito, e numeração errada vira devolução em até 7 dias corridos após o recebimento.",
@@ -64,20 +64,20 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "Sim. A ZZ Mall nasceu em 2020 como a plataforma digital da Arezzo&Co, hoje Azzas 2154, e vende marcas do grupo e outras de fora dele. No Reclame Aqui, a reputação está Regular, com nota 6,7 nos seis meses até 31/10/2026. O código ZZCUPOM43177 dá 10% OFF na ZZ Mall em produto sem remarcação."
+        "Sim. A ZZ Mall nasceu em 2020 como a plataforma digital da Arezzo&Co, hoje Azzas 2154, e vende as marcas do grupo, como Arezzo, Schutz e Anacapri, além da Vans. No Reclame Aqui, a reputação está Regular, com nota 6,7 nos seis meses até 31/10/2026. O código ZZCUPOM43177 dá 10% OFF em produto sem remarcação nas marcas participantes."
       ]
     },
     {
       "heading": "De quem é a ZZ Mall",
       "paragraphs": [
         "A ZZ Mall nasceu em 2020 como a primeira plataforma 100% digital da Arezzo&Co, segundo o site de relações com investidores da Azzas 2154, o grupo de hoje. O site identifica a operação como ZZAB Comércio de Calçados Ltda., CNPJ 07.900.208/0077-04.",
-        "O grupo vende ali as próprias marcas, como Arezzo, Schutz, Anacapri, Hering, Vans e Vicenza. O marketplace também tem marcas premium de fora do grupo, como Vivara e LIVE!, segundo o RI."
+        "A operação vende ali marcas próprias do grupo, como Arezzo, Schutz, Anacapri, Alexandre Birman, Brizza, Hering, Reserva e Vicenza, além da Vans, que a Azzas 2154 distribui no Brasil. O RI do grupo cita marcas de fora, como Vivara e LIVE!, mas no menu de marcas do site só vimos marcas operadas pela Azzas 2154."
       ]
     },
     {
       "heading": "Os produtos são originais?",
       "paragraphs": [
-        "Originais, só como a loja informa: ela diz vender as marcas oficiais. Não compramos peças para conferir a origem. Isso vale tanto para as marcas do grupo quanto para as de fora dele.",
+        "Originais, só como a loja informa: ela diz vender as marcas oficiais. Não compramos peças para conferir a origem.",
         "Se a peça que chegar não bater com o anúncio, acione o atendimento com a nota e as fotos do produto."
       ]
     },
@@ -93,7 +93,7 @@
       "paragraphs": [
         "Por desistência ou numeração, a devolução vale em até 7 dias corridos após o recebimento do pedido. Defeito de fabricação tem até 90 dias corridos após a entrega. Produto personalizado não troca.",
         "O estorno sai em até 7 dias úteis depois que a devolução chega ao estoque da loja, por Pix ou cartão. No cartão, a fatura pode levar de 30 a 60 dias, dependendo da administradora.",
-        "Frete grátis nas compras acima de R$ 399,99, pela faixa do site. Abaixo desse valor, o frete aparece na sacola pelo CEP. Não sabemos se o mínimo conta antes ou depois do voucher, então olhe o total da sacola com o código aplicado antes de pagar."
+        "Calcule o frete pelo CEP na sacola, já com o código aplicado antes de pagar. Um pedido pode ter entregas com valores diferentes: no teste, a peça da Hering teve entrega e frete à parte, enquanto a da Vans saiu na mesma entrega das demais peças."
       ]
     },
     {
@@ -106,13 +106,13 @@
     {
       "heading": "Para quem faz sentido",
       "paragraphs": [
-        "Faz sentido para quem já sabe a própria numeração nas marcas do grupo e quer juntar Arezzo, Schutz ou Vans numa sacola. Quem está em dúvida entre dois tamanhos deve contar com a devolução em até 7 dias corridos, e não com a troca."
+        "Faz sentido para quem já sabe a própria numeração em Arezzo, Schutz ou Vans e quer juntar peças dessas marcas numa sacola. Quem está em dúvida entre dois tamanhos deve contar com a devolução em até 7 dias corridos, e não com a troca."
       ]
     },
     {
       "heading": "Quanto sai com o código",
       "paragraphs": [
-        "O código vale para cliente novo e antigo, e a regra da parceria é 10% OFF em produto sem remarcação. Na Black Friday de 2026, o teste na sacola deu 15% com uma peça e 20% com duas. Fora da campanha, vale a regra dos 10%, e o desconto da sua compra aparece na sacola, em cada peça. O parcelamento também aparece na sacola.",
+        "O código vale para cliente novo e antigo, e a regra da parceria é 10% OFF em produto sem remarcação nas marcas participantes (veja o [teste por marca com Arezzo, Schutz e Vans](/reviews/cupom-arezzo-schutz-vans-zz-mall)). Na Black Friday de 2026, o teste na sacola deu 15% com uma peça e 20% com duas. Fora da campanha, vale a regra dos 10%, e o desconto da sua compra aparece na sacola, em cada peça. No cartão, a faixa do site e a sacola mostram até 10x sem juros, com parcela mínima de R$ 60; a central ainda fala em 6x, então vale o que a sacola mostrar. Segundo a central, o ZZPay tem taxa base de 8% de cashback (podendo variar em campanhas) sobre o valor pago depois dos vouchers e sem o frete, com validade de 90 dias e resgate limitado a 20% do valor total do pedido em produto sem remarcação das marcas participantes, salvo vouchers de promoção que não permitam cashback (não testamos com o ZZCUPOM43177).",
         "Veja a página do [cupom ZZ Mall](/cupons/zz-mall) e o passo a passo para aplicar o código no [guia de como usar o ZZCUPOM43177 na ZZ Mall](/reviews/cupom-zz-mall-como-usar)."
       ]
     },
@@ -120,7 +120,7 @@
       "heading": "Perguntas frequentes",
       "bullets": [
         "A ZZ Mall é da Arezzo? Ela nasceu em 2020 como a plataforma digital da Arezzo&Co, hoje Azzas 2154, e a operação está no nome de ZZAB Comércio de Calçados Ltda.",
-        "A ZZ Mall vende produto original? A loja diz que vende as marcas oficiais, tanto do grupo, como Arezzo, Schutz, Anacapri, Hering, Vans e Vicenza, quanto de fora dele, como Vivara e LIVE!. Se a peça não bater com o anúncio, acione o atendimento com a nota e as fotos.",
+        "A ZZ Mall vende produto original? A loja diz que vende as marcas oficiais. O RI do grupo cita marcas de fora, como Vivara e LIVE!, mas no menu de marcas do site só vimos marcas próprias da Azzas 2154 (como Arezzo, Schutz, Anacapri, Alexandre Birman, Brizza, Hering, Reserva e Vicenza) e a Vans, distribuída pelo grupo no Brasil. Se a peça não bater com o anúncio, acione o atendimento com a nota e as fotos.",
         "A ZZ Mall é confiável? No que a loja informa, sim: a origem, as marcas e as regras de troca estão escritas no site. No Reclame Aqui, a reputação está Regular, depois de meses na faixa Boa.",
         "Como trocar na ZZ Mall? Por desistência ou numeração, a devolução vale em até 7 dias corridos após o recebimento. Defeito tem até 90 dias corridos após a entrega, e produto personalizado não troca. Por isso, confira a numeração antes de fechar o pedido.",
         "O app da ZZ Mall é confiável? Ele existe nas lojas de aplicativo, mas o código foi testado só no site, e não temos teste do voucher no app."
