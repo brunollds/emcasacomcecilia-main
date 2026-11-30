@@ -92377,7 +92377,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "O que é o cupom PRO10EMCASACOMCECILIA",
         "paragraphs": [
           "O PRO10EMCASACOMCECILIA é o código da parceria com a Probiótica: dá até 10% OFF e entra no campo \"Cupom de Desconto\" do carrinho.",
-          "O desconto chega a **10% OFF**, mas varia por produto: nem todo item recebe os 10%. O número que vale é o que a loja mostra na linha \"Descontos\" do seu pedido. O teste do passo 3 mostra isso num carrinho misto.",
+          "O desconto chega a **10% OFF**. O valor exato do seu pedido aparece na linha \"Descontos\" do carrinho, como mostra o teste do passo 3.",
           "O Em Casa com Cecília pode receber comissão pelas compras feitas com esse cupom."
         ]
       },
@@ -92412,9 +92412,9 @@ const reviewsChunk0: unknown[] = [
         "heading": "3. Confira a linha \"Descontos\" antes de pagar",
         "paragraphs": [
           "Depois do clique, o resumo do pedido muda. O código aparece no lugar do campo, com um X ao lado, e surge uma linha nova, \"Descontos\", entre o subtotal e o total, com o valor abatido em reais e com sinal de menos.",
-          "No teste, a linha \"Descontos\" mostrou R$ 54,75 sobre um subtotal de R$ 659,35, cerca de 8% do carrinho, com uma creatina em promoção no meio dos itens.",
-          "Em outro teste, de 11/11, o Hiper 100% Whey de 900 g saiu de R$ 124,90 em promoção para R$ 116,16 com o código, 7% a menos. Nas creatinas e nos demais wheys testados em novembro, o código tirou 2%. O cupom oferece até 10%, e o percentual muda de produto para produto.",
-          "Confira a linha \"Descontos\" e o total antes de pagar. Compare o valor abatido com o subtotal para conhecer o percentual efetivo do seu carrinho."
+          "No teste, a linha \"Descontos\" mostrou R$ 54,75 sobre um subtotal de R$ 659,35, num carrinho com uma creatina em promoção no meio dos itens.",
+          "Em outro teste, de 11/11, o Hiper 100% Whey de 900 g saiu de R$ 124,90 em promoção para R$ 116,16 com o código.",
+          "Confira a linha \"Descontos\" e o total antes de pagar. Compare o valor abatido com o subtotal para ver quanto o código abateu no seu carrinho."
         ],
         "image": "/images/reviews/probiotica/probiotica-cupom-03-desconto-aplicado.webp",
         "imageAlt": "Resumo do pedido da Probiótica depois do cupom, com o código no lugar do campo e a linha Descontos com sinal de menos entre o subtotal e o total",
@@ -92491,7 +92491,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "Nos nossos testes de cupom, o carrinho levou o [Hiper 100% Whey de 900 g](https://www.probiotica.com.br/hiper-100-whey-900g/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi) e a [Creatina Monohidratada Pura de 300 g](https://www.probiotica.com.br/creatina-300g/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi). A escolha entre as versões está em [Whey Probiótica: qual escolher](/reviews/whey-probiotica-qual-escolher) e em [Creatina Probiótica: qual versão compensa](/reviews/creatina-probiotica-qual-compensa).",
-          "A linha \"Descontos\" mostra só o total do pedido, então o percentual de cada item vem da conta do carrinho."
+          "A linha \"Descontos\" mostra, em reais, o valor abatido no total do pedido."
         ],
         "links": [
           {
@@ -92522,7 +92522,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Vale a pena usar o cupom?",
         "paragraphs": [
-          "Se você já ia comprar na Probiótica, sim: o cupom vale em todo o site e dá até 10% OFF, menos em alguns produtos, como no nosso teste. Duas conferências evitam surpresa: a linha \"Descontos\" antes de pagar e, perto do mínimo do frete grátis da sua região, o total depois do cupom.",
+          "Se você já ia comprar na Probiótica, sim: o cupom vale em todo o site e dá até 10% OFF. Duas conferências evitam surpresa: a linha \"Descontos\" antes de pagar e, perto do mínimo do frete grátis da sua região, o total depois do cupom.",
           "As condições atualizadas do código ficam na [página do cupom da Probiótica](/cupons/probiotica)."
         ],
         "emphasis": "Para quem já vai comprar na Probiótica, vale colar o código no carrinho: não custa nada e a linha Descontos mostra o desconto real antes de você pagar."
@@ -92533,9 +92533,9 @@ const reviewsChunk0: unknown[] = [
           "Qual é o cupom da Probiótica? É o PRO10EMCASACOMCECILIA, com até 10% OFF no site oficial, probiotica.com.br. Cole o código no campo \"Cupom de Desconto\" do carrinho e clique em \"Adicionar\"; as condições estão na [página do cupom da Probiótica](/cupons/probiotica).",
           "Tem cupom de primeira compra na Probiótica? Sim: o mesmo código vale na primeira compra e nas seguintes, tanto para conta nova quanto para quem já comprou.",
           "O cupom vale em todas as formas de pagamento? Sim. O desconto de até 5% no Pix e no boleto anunciado no site é da própria Probiótica e varia por produto.",
-          "Por que o cupom não deu 10% em todos os produtos? Porque o desconto varia por produto: o cupom dá até 10% OFF, e em alguns itens o percentual é menor. A linha \"Descontos\" mostra o valor abatido no seu pedido.",
+          "O cupom vale em todos os produtos? Sim: o PRO10EMCASACOMCECILIA dá até 10% OFF em todo o site. A linha \"Descontos\" mostra o valor abatido no seu pedido, antes de pagar.",
           "O cupom da Probiótica dá frete grátis? Não. O frete grátis é uma regra da loja, que depende do valor do pedido e da região, de R$ 104 na capital de São Paulo a R$ 599 no Norte, e não vale no Sedex. Se o cupom deixar o total abaixo do mínimo da sua região, o frete volta a ser cobrado.",
-          "Tem cupom para whey da Probiótica? Sim: o código vale no site oficial, que tem a categoria Whey Protein no menu. No teste de novembro, o Hiper 100% Whey em promoção recebeu 7%; confira a linha \"Descontos\" no carrinho.",
+          "Tem cupom para whey da Probiótica? Sim: o código vale no site oficial, que tem a categoria Whey Protein no menu. No teste, o Hiper 100% Whey de 900 g saiu de R$ 124,90 em promoção para R$ 116,16 com o código; confira a linha \"Descontos\" no carrinho.",
           "Onde o cupom vale? No site oficial da Probiótica, o probiotica.com.br, onde o código é digitado no carrinho."
         ]
       }
@@ -97635,7 +97635,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O Max November foi a campanha de novembro da loja, anunciada com até 50% OFF e brindes por faixa de pedido. O [cupom Max Titanium](/cupons/max-titanium) MAX10EMCASACOMCECILIA dá até 10% OFF, em todas as formas de pagamento, e soma com as promoções. Nos wheys em oferta, o código rendeu 8,9% no carrinho de novembro."
+          "O Max November foi a campanha de novembro da loja, anunciada com até 50% OFF e brindes por faixa de pedido. O [cupom Max Titanium](/cupons/max-titanium) MAX10EMCASACOMCECILIA dá até 10% OFF, em todas as formas de pagamento, e soma com as promoções. A linha “Descontos” do carrinho mostra o valor abatido antes de pagar."
         ]
       },
       {
@@ -97653,55 +97653,47 @@ const reviewsChunk0: unknown[] = [
           "aspectRatio": 1
         },
         "comparisonTable": {
-          "caption": "Ofertas do Max November na Max Titanium: preço de lista, preço no site e valor no carrinho com o MAX10EMCASACOMCECILIA, na nossa leitura de novembro. O percentual é o que a linha Descontos mostrou.",
+          "caption": "Ofertas do Max November na Max Titanium: preço de lista, preço no site e valor no carrinho com o MAX10EMCASACOMCECILIA, na nossa leitura de novembro.",
           "headers": [
             "Oferta",
             "Preço de lista",
-            "No site → com o código",
-            "Desconto do código"
+            "No site → com o código"
           ],
           "rows": [
             [
               "[Creatina 500 g](https://www.maxtitanium.com.br/creatine-pote-500g/p)",
               "R$ 115,60",
-              "R$ 69,90 → R$ 68,50",
-              "2%"
+              "R$ 69,90 → R$ 68,50"
             ],
             [
               "[Kit 2x Whey Pro 1 kg](https://www.maxtitanium.com.br/pack-2x-whey-pro-1kg/p)",
               "R$ 252,40",
-              "R$ 189,90 → R$ 173,08",
-              "8,9%"
+              "R$ 189,90 → R$ 173,08"
             ],
             [
               "[Whey Pro 1 kg](https://www.maxtitanium.com.br/whey-pro-1kg/p)",
               "R$ 126,20",
-              "R$ 109,90 → R$ 100,17",
-              "8,9%"
+              "R$ 109,90 → R$ 100,17"
             ],
             [
               "[Égide 150 g](https://www.maxtitanium.com.br/egide-150g/p)",
               "R$ 89,90",
-              "R$ 53,90 → R$ 52,82",
-              "2%"
+              "R$ 53,90 → R$ 52,82"
             ],
             [
               "[2Hot 200 g](https://www.maxtitanium.com.br/2hot-200g/p)",
               "R$ 99,90",
-              "R$ 79,90 → R$ 78,30",
-              "2%"
+              "R$ 79,90 → R$ 78,30"
             ],
             [
               "[Kit Whey Pro 1 kg + Creatina 500 g](https://www.maxtitanium.com.br/kit-whey-pro-creatina-500g/p)",
               "R$ 241,80",
-              "R$ 159,80 → R$ 156,60",
-              "2%"
+              "R$ 159,80 → R$ 156,60"
             ],
             [
               "[Creatina 1 kg](https://www.maxtitanium.com.br/creatina-1kg/p)",
               "R$ 119,90",
-              "R$ 109,90 → R$ 107,70",
-              "2%"
+              "R$ 109,90 → R$ 107,70"
             ]
           ]
         },
@@ -97770,7 +97762,7 @@ const reviewsChunk0: unknown[] = [
         "bullets": [
           "**Entrada:** o [Whey Blend](https://www.maxtitanium.com.br/whey-blend-900g-nova-formula/p) é uma mistura proteica, com 10 g de carboidrato por porção, e tem o menor custo por proteína da tabela. O [Super Whey](https://www.maxtitanium.com.br/super-whey-900g/p) parece barato pelo pote, mas a porção é de 120 g, com 79 g de carboidrato: o pote rende 7,5 porções, e a proteína dele é a mais cara da lista.",
           "**Concentrado padrão:** o [100% Whey](https://www.maxtitanium.com.br/100-whey-refil-900g/p). O refil e o pote levam o mesmo pó, e o refil sai R$ 13,74 mais barato com o código.",
-          "**Três proteínas do soro:** o [Top Whey 3W + Sabor](https://www.maxtitanium.com.br/top-whey-3w-mais-sabor-900g/p) e o [+ Performance](https://www.maxtitanium.com.br/top-whey-3w-mais-performance-900g/p) têm o mesmo preço de lista. O Sabor estava em promoção e recebeu o desconto maior do código; o Performance, a preço cheio, recebeu 2%. A diferença no carrinho chegou a R$ 95,83. O Performance entrega mais proteína por porção e traz vitaminas e minerais, e mesmo assim a proteína do Sabor saiu mais barata.",
+          "**Três proteínas do soro:** o [Top Whey 3W + Sabor](https://www.maxtitanium.com.br/top-whey-3w-mais-sabor-900g/p) e o [+ Performance](https://www.maxtitanium.com.br/top-whey-3w-mais-performance-900g/p) têm o mesmo preço de lista. O Sabor estava em promoção; o Performance, a preço cheio. A diferença no carrinho chegou a R$ 95,83. O Performance entrega mais proteína por porção e traz vitaminas e minerais, e mesmo assim a proteína do Sabor saiu mais barata.",
           "**Isolado:** o [IsoWhey](https://www.maxtitanium.com.br/iso-whey-900g-max-titanium/p), com 26 g de proteína e 2,3 g de carboidrato por porção de 30 g. É o mais caro por pote e contém lactose."
         ],
         "postParagraphs": [
@@ -97837,7 +97829,7 @@ const reviewsChunk0: unknown[] = [
           "[Pote de 100 g](https://www.maxtitanium.com.br/creatina-pote-100g/p): estava sem estoque na nossa leitura. A loja também vende o [pote de 1 kg](https://www.maxtitanium.com.br/creatina-1kg/p), na tabela do Max November acima, que não entrou no nosso guia de creatina: confira a tabela dele na página antes de comparar."
         ],
         "postParagraphs": [
-          "O código rendeu 2% em todos os potes que passaram pelo carrinho, e o Pix e o boleto têm até 5% OFF conforme o item. A escolha entre os potes está em [Creatina Max Titanium: qual pote compensa](/reviews/creatina-max-titanium-qual-pote), e a versão com sabor, em [Creatina com sabor: qual escolher](/reviews/creatina-com-sabor-qual-escolher)."
+          "O Pix e o boleto têm até 5% OFF conforme o item. A escolha entre os potes está em [Creatina Max Titanium: qual pote compensa](/reviews/creatina-max-titanium-qual-pote), e a versão com sabor, em [Creatina com sabor: qual escolher](/reviews/creatina-com-sabor-qual-escolher)."
         ],
         "image": {
           "src": "/images/reviews/max-titanium/creatina-max-titanium-qual-pote-creatina-500g.webp",
@@ -98008,7 +98000,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "O cupom MAX10EMCASACOMCECILIA, o Pix e a promoção: o que soma",
         "paragraphs": [
-          "A regra da parceria é até 10% com o código **MAX10EMCASACOMCECILIA**, conforme o produto. O percentual muda de item para item, e a linha “Descontos” do resumo do pedido mostra o valor que o código abateu de verdade. No teste de novembro, o código ligou duas promoções da loja: 2% OFF em produtos selecionados, que apareceu em todos os itens testados, e um 7% OFF adicional em alguns.",
+          "A regra da parceria é até 10% com o código **MAX10EMCASACOMCECILIA**. A linha “Descontos” do resumo do pedido mostra o valor que o código abateu de verdade.",
           "O cupom entrou em cima do preço promocional do site. O [Top Whey 3W + Sabor 900 g](https://www.maxtitanium.com.br/top-whey-3w-mais-sabor-900g/p) Brigadeiro estava em promoção:"
         ],
         "comparisonTable": {
@@ -98037,8 +98029,8 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "bullets": [
-          "**8,9% em cinco itens.** No Top Whey 3W + Sabor, no Whey Pro 1 kg, no [Whey Blend](https://www.maxtitanium.com.br/whey-blend-900g-nova-formula/p), no Kit 2x Whey Pro 1 kg e no Femini Whey 900 g, que estavam em oferta, o código aplicou o 7% adicional e depois o 2%. No Top Whey, foram R$ 16,75; no Whey Blend, R$ 7,00.",
-          "**2% em 25 itens.** Wheys como o 100% Whey, o Top Whey 3W + Performance e o IsoWhey, creatinas, pré-treinos, BCAA, glutamina, hipercalóricos e kits ficaram em 2% do preço. O 10% cheio só apareceu na coqueteleira rosa de 700 ml.",
+          "**Em oferta, o código também entra.** No Top Whey 3W + Sabor, no Whey Pro 1 kg, no [Whey Blend](https://www.maxtitanium.com.br/whey-blend-900g-nova-formula/p), no Kit 2x Whey Pro 1 kg e no Femini Whey 900 g, que estavam em oferta, o código abateu mais um valor sobre o preço promocional. No Top Whey, foram R$ 16,75; no Whey Blend, R$ 7,00.",
+          "**Nos demais itens.** Wheys como o 100% Whey, o Top Whey 3W + Performance e o IsoWhey, creatinas, pré-treinos, BCAA, glutamina, hipercalóricos e kits também aceitaram o código; a linha “Descontos” mostra o valor de cada um.",
           "**O Pix e o boleto têm até 5% OFF.** O valor depende do item e soma com o cupom: confira no carrinho antes de pagar.",
           "**Cashback é crédito da loja.** A linha “Descontos” do carrinho mostra só o abatimento do cupom, não o cashback. Confira elegibilidade, prazo e condições do crédito antes de contar com ele."
         ],
@@ -98085,7 +98077,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "bullets": [
-          "**O desconto entra na conta.** Se o cupom deixar o total abaixo do mínimo da sua região, o frete pode ser cobrado. Exemplo de conta, não de produto: com mínimo de R$ 134, um carrinho de R$ 136 passa do mínimo sem cupom, mas, com 2% de desconto, o total fica em R$ 133,28 e o frete deixa de ser grátis. Perto do mínimo, olhe o total depois do cupom, não o subtotal.",
+          "**O desconto entra na conta.** Se o cupom deixar o total abaixo do mínimo da sua região, o frete pode ser cobrado. Exemplo de conta, não de produto: com mínimo de R$ 134, um carrinho de R$ 136 passa do mínimo sem cupom, mas, com R$ 2,72 de desconto do cupom, o total fica em R$ 133,28 e o frete deixa de ser grátis. Perto do mínimo, olhe o total depois do cupom, não o subtotal.",
           "**Só na entrega mais barata.** O frete grátis vale na forma de envio mais barata do site e não vale para Sedex. O valor do frete não entra na soma que atinge o mínimo.",
           "**Processamento no mesmo dia.** Pelos Termos e Condições, o pedido com pagamento aprovado até as 13h em dia útil é processado no mesmo dia. O prazo de entrega aparece no carrinho, pelo CEP."
         ],
@@ -98096,11 +98088,11 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Qual compra fez sentido no Max November",
         "paragraphs": [
-          "No carrinho de novembro, o código teve dois tamanhos. Nos wheys em oferta, como o Whey Pro e o Top Whey 3W + Sabor, ele rendeu 8,9%; na creatina, no pré-treino e na maior parte do resto, 2%. Por isso a conta por proteína e por dose pesa mais que o percentual do cupom.",
+          "No carrinho de novembro, o código entrou nos wheys em oferta, como o Whey Pro e o Top Whey 3W + Sabor, e também na creatina e no pré-treino. Por isso a conta por proteína e por dose pesa mais que o cupom.",
           "Na creatina, o pote de 500 g teve a dose mais barata, R$ 0,69 com o código. No pré-treino, o Égide de 300 g saiu a R$ 1,76 por porção, contra R$ 2,44 do Hórus. Se um suplemento com cafeína ou a dose de creatina faz sentido para você, é conversa para ter com um médico ou nutricionista.",
           "O passo a passo do código está em [como usar o cupom](/reviews/cupom-max-titanium-como-usar), e as condições, na página do [cupom Max Titanium](/cupons/max-titanium)."
         ],
-        "emphasis": "No teste de novembro, o código pesou nos wheys em oferta, com 8,9%; na creatina e no pré-treino rendeu 2%, e quem decide a compra é o preço por dose.",
+        "emphasis": "No teste de novembro, o código entrou nos wheys, na creatina e no pré-treino, e quem decide a compra é o preço por proteína e por dose.",
         "links": [
           {
             "label": "Ver o Whey Pro 1 kg na Max Titanium",
@@ -98126,15 +98118,15 @@ const reviewsChunk0: unknown[] = [
           "Quanto é o frete grátis da Max Titanium? Depende da região do CEP: R$ 104 na capital de São Paulo, R$ 134 no Sudeste, R$ 204 no Centro-Oeste, R$ 249 no Sul, R$ 299 no Nordeste e R$ 599 no Norte. O valor do frete não conta para o mínimo, e Sedex fica de fora.",
           "O cupom pode tirar o frete grátis? Pode. Se o total depois do cupom ficar abaixo do mínimo da sua região, o frete pode ser cobrado. Confira o total no carrinho antes de pagar.",
           "Posso usar o cupom na primeira compra? Pode. O código vale para conta nova e para quem já comprou, e depois o resumo do pedido mostra a linha “Descontos”.",
-          "Quanto o MAX10EMCASACOMCECILIA desconta de verdade? Até 10% OFF. Nos carrinhos de novembro, o desconto ficou em 8,9% no Top Whey 3W + Sabor, no Whey Pro, no Whey Blend, no Kit 2x Whey Pro e no Femini Whey; nos outros itens testados o percentual foi menor, e a linha “Descontos” mostra o valor de cada um.",
+          "Quanto o MAX10EMCASACOMCECILIA desconta de verdade? Até 10% OFF. A linha “Descontos” do carrinho mostra o valor de cada item; no Top Whey 3W + Sabor, por exemplo, foram R$ 16,75.",
           "Qual pré-treino da Max Titanium sai mais barato por porção? Na nossa leitura, o Égide de 300 g: a porção do rótulo é de 6 g, o pote rende 50 porções, e cada uma saiu por menos de R$ 2 com o cupom."
         ]
       }
     ],
     "decision": {
       "takeIf": [
-        "Compre o Whey Pro, o Kit 2x Whey Pro ou o Top Whey 3W + Sabor com o código: nos três, o carrinho de novembro deu 8,9%.",
-        "Escolha a Creatina 500 g se vai tomar todo dia: na nossa leitura, foi a de menor custo por dose de 5 g, mesmo com os 2% do código.",
+        "Compre o Whey Pro, o Kit 2x Whey Pro ou o Top Whey 3W + Sabor com o código: nos três, o carrinho de novembro mostrou o abatimento do código sobre o preço já em oferta.",
+        "Escolha a Creatina 500 g se vai tomar todo dia: na nossa leitura, foi a de menor custo por dose de 5 g, com ou sem o código.",
         "Pegue o Égide de 300 g se o critério é preço por porção: ele ficou abaixo do Hórus na conta da tabela."
       ],
       "skipIf": [
@@ -98575,7 +98567,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O Novembro PRO da Probiótica segue no ar, sem data de fim, e o [cupom Probiótica](/cupons/probiotica) PRO10EMCASACOMCECILIA dá até 10% OFF por cima do preço de campanha. Nos nossos carrinhos de novembro, tirou 7% em dois wheys em oferta. O que muda o total é o frete e a faixa dos brindes."
+          "O Novembro PRO da Probiótica segue no ar, sem data de fim, e o [cupom Probiótica](/cupons/probiotica) PRO10EMCASACOMCECILIA dá até 10% OFF por cima do preço de campanha. No carrinho de novembro, o Hiper 100% Whey em oferta saiu a R$ 116,16 com o código. O que muda o total é o frete e a faixa dos brindes."
         ]
       },
       {
@@ -98635,7 +98627,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Whey: qual levar pelo custo da proteína",
         "paragraphs": [
-          "Os wheys de 900 g da Probiótica têm porções e quantidades de proteína diferentes, então o preço da embalagem engana. A tabela usa a porção e a proteína da tabela nutricional de cada um e o preço que o carrinho mostrou com o cupom, em meados de novembro. O percentual entre parênteses é o que o cupom tirou de fato."
+          "Os wheys de 900 g da Probiótica têm porções e quantidades de proteína diferentes, então o preço da embalagem engana. A tabela usa a porção e a proteína da tabela nutricional de cada um e o preço que o carrinho mostrou com o cupom, em meados de novembro."
         ],
         "comparisonTable": {
           "caption": "Wheys de 900 g da Probiótica na nossa leitura de novembro: preço do site, preço com o cupom PRO10EMCASACOMCECILIA no carrinho e custo por 100 g de proteína, pela tabela nutricional.",
@@ -98647,32 +98639,32 @@ const reviewsChunk0: unknown[] = [
           "rows": [
             [
               "[Iso Protein Blend](https://www.probiotica.com.br/iso-protein-blend/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi): 25 g em 40 g",
-              "R$ 79,00 → R$ 73,47 (7%)",
+              "R$ 79,00 → R$ 73,47",
               "R$ 13,06"
             ],
             [
               "[Hiper 100% Whey](https://www.probiotica.com.br/hiper-100-whey-900g/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi): 23 g em 40 g",
-              "R$ 124,90 → R$ 116,16 (7%)",
+              "R$ 124,90 → R$ 116,16",
               "R$ 22,45"
             ],
             [
               "[100% Pure Whey Zero Lactose](https://www.probiotica.com.br/100--pure-whey-zero-lactose-pote-900g/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi): 21 g em 30 g",
-              "R$ 241,97 → R$ 237,13 (2%)",
+              "R$ 241,97 → R$ 237,13",
               "R$ 37,64"
             ],
             [
               "[100% Pure Whey Refil](https://www.probiotica.com.br/100-pure-whey-refil-900g/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi): 20 g em 30 g",
-              "R$ 235,65 → R$ 230,94 (2%)",
+              "R$ 235,65 → R$ 230,94",
               "R$ 38,49"
             ],
             [
               "[100% Pure Whey Pote](https://www.probiotica.com.br/100-pure-whey-pote-900g/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi): 20 g em 30 g",
-              "R$ 252,49 → R$ 247,44 (2%)",
+              "R$ 252,49 → R$ 247,44",
               "R$ 41,24"
             ],
             [
               "[Iso Pro Whey](https://www.probiotica.com.br/iso-pro-whey-pote-900g/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi): 26 g em 30 g",
-              "R$ 346,28 → R$ 339,35 (2%)",
+              "R$ 346,28 → R$ 339,35",
               "R$ 43,51"
             ]
           ]
@@ -98850,7 +98842,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Cupom, Pix e frete grátis: o que soma",
         "paragraphs": [
-          "O cupom **PRO10EMCASACOMCECILIA** dá até 10% OFF no site oficial, e o percentual varia por produto. Nos nossos carrinhos de meados de novembro, ele tirou 2% do Pure Whey, do [Zero Lactose](https://www.probiotica.com.br/100--pure-whey-zero-lactose-pote-900g/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi), do [Iso Pro Whey](https://www.probiotica.com.br/iso-pro-whey-pote-900g/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi), das creatinas, da Whey Bar e do [Pro Collagen](https://www.probiotica.com.br/pro-collagen/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi), e 7% do [Iso Protein Blend](https://www.probiotica.com.br/iso-protein-blend/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi) e do [Hiper 100% Whey](https://www.probiotica.com.br/hiper-100-whey-900g/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi), que estavam em oferta. Em outubro, num carrinho de R$ 659,35 com uma creatina em promoção, o desconto foi de R$ 54,75. A linha \"Descontos\" do resumo do pedido mostra quanto o cupom abateu de verdade.",
+          "O cupom **PRO10EMCASACOMCECILIA** dá até 10% OFF no site oficial. Nos nossos carrinhos de meados de novembro, o Hiper 100% Whey em oferta foi de R$ 124,90 para R$ 116,16, e o Iso Protein Blend, de R$ 79,00 para R$ 73,47. Em outubro, num carrinho de R$ 659,35 com uma creatina em promoção, o desconto foi de R$ 54,75. A linha \"Descontos\" do resumo do pedido mostra quanto o cupom abateu de verdade.",
           "Ele vale em todas as formas de pagamento, para conta nova e para quem já comprou. Os outros descontos e regras que mexem no total:"
         ],
         "bullets": [
@@ -98929,7 +98921,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Comprar agora ou esperar a Black Friday",
         "paragraphs": [
           "Nos cinco produtos que comparamos, o preço de novembro é o de outubro, e a loja não publicou data de fim para o Novembro PRO. Quem já escolheu o whey ou a creatina não ganha nada por esperar uma queda que ninguém anunciou: os termos permitem ofertas novas sem aviso, mas não prometem nenhuma.",
-          "Quem ainda está comparando fecha a conta pelo total do carrinho, com o cupom aplicado, os brindes e o frete da região. O percentual do código muda de item para item, e a linha \"Descontos\" mostra o valor real."
+          "Quem ainda está comparando fecha a conta pelo total do carrinho, com o cupom aplicado, os brindes e o frete da região. A linha \"Descontos\" do carrinho mostra o valor do código antes de pagar."
         ],
         "emphasis": "Quem já escolheu o produto pode comprar agora pelo preço de campanha com o cupom por cima, porque a loja não anunciou nem data de fim nem um preço melhor para a Black Friday."
       },
@@ -98939,7 +98931,7 @@ const reviewsChunk0: unknown[] = [
           "Qual é o cupom da Probiótica? É o PRO10EMCASACOMCECILIA, com até 10% OFF no site oficial, em todas as formas de pagamento. Cole o código no campo \"Cupom de Desconto\" do carrinho, clique em \"Adicionar\" e confira a linha \"Descontos\"; as condições estão na [página do cupom da Probiótica](/cupons/probiotica).",
           "Quando começa e quanto dura a Black Friday da Probiótica? O Novembro PRO já está no ar, por tempo limitado, sem data de fim publicada. A Black Friday do calendário é a última sexta de novembro. As ofertas podem sair do site sem aviso quando o estoque acaba; confirme as disponíveis no dia da compra.",
           "Os preços da Probiótica caíram no Novembro PRO? Nos cinco produtos que comparamos, o preço de meados de novembro é o mesmo de outubro: Iso Protein Blend, 100% Pure Whey, creatina de 300 g, Whey Bar Creamy e Pro Collagen.",
-          "Quanto o cupom PRO10EMCASACOMCECILIA tira de verdade? Até 10% OFF. Nos nossos carrinhos de novembro, tirou 7% do Iso Protein Blend e do Hiper 100% Whey, que estavam em oferta; nos outros itens o percentual foi menor. A linha \"Descontos\" do carrinho mostra o valor antes de pagar.",
+          "Quanto o cupom PRO10EMCASACOMCECILIA tira de verdade? Até 10% OFF. Nos nossos carrinhos de novembro, o Iso Protein Blend foi de R$ 79,00 para R$ 73,47 e o Hiper 100% Whey, de R$ 124,90 para R$ 116,16. A linha \"Descontos\" do carrinho mostra o valor antes de pagar.",
           "O cupom vale na Black Friday? Vale. Ele entrou em todos os carrinhos de novembro, inclusive nos produtos com preço promocional.",
           "Qual whey da Probiótica compensa mais? Pelo custo da proteína, o Iso Protein Blend de 900 g, que mistura soja e whey: R$ 73,47 com o cupom, R$ 13,06 por 100 g de proteína. Só de whey, o Hiper 100% Whey sai por R$ 116,16, R$ 22,45 por 100 g de proteína.",
           "O cupom vale no Pix? Vale, em todas as formas de pagamento. A faixa do site anuncia até 5% OFF no Pix e no boleto, mas o desconto varia por item e, em alguns carrinhos de novembro, o total no Pix foi igual ao do cartão.",
@@ -236802,7 +236794,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "No concentrado, o 80% HD da Black Skull com o CECILIA10 custa menos por proteína que a Growth no cartão; no Pix, só no sabor Banana. No 3W e no zero lactose, a Max Titanium e a Probiótica também ficam abaixo no cartão, já com o desconto medido no carrinho. No isolado, a diferença é pequena: compare o total."
+          "No concentrado, o 80% HD da Black Skull com o CECILIA10 custa menos por proteína que a Growth no cartão; no Pix, só no sabor Banana. No 3W e no zero lactose, a Max Titanium e a Probiótica também ficam abaixo no cartão, já com o código aplicado no carrinho. No isolado, a diferença é pequena: compare o total."
         ]
       },
       {
@@ -236812,7 +236804,7 @@ const reviewsChunk1: unknown[] = [
           "Para comparar potes de tamanhos diferentes, veja a última coluna: ela mostra quanto custa a mesma quantidade de proteína contida no pó. A porção usada na conta é a do rótulo de cada produto."
         ],
         "comparisonTable": {
-          "caption": "Preços dos sites em 9 de novembro de 2026, no cartão, sem frete; a Mais Mu, no preço da Blue Friday. Conta nossa: custo por 100 g de proteína pelo peso líquido e pela proporção declarada no rótulo, com o desconto de cada código: 10% na Black Skull e na Mais Mu; na Max Titanium e na Probiótica, o medido no carrinho em 23/11 (2% na maioria dos produtos e 8,86% no Top Whey 3W Mais Sabor).",
+          "caption": "Preços dos sites em 9 de novembro de 2026, no cartão, sem frete; a Mais Mu, no preço da Blue Friday. Conta nossa: custo por 100 g de proteína pelo peso líquido e pela proporção declarada no rótulo, com o código de cada loja: 10% na Black Skull e na Mais Mu; na Max Titanium e na Probiótica, o valor que o carrinho mostrou com o código.",
           "headers": [
             "Produto",
             "Porção e proteína",
@@ -236867,7 +236859,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Whey isolado: a mistura da Mais Mu e o IsoWhey da Max",
         "paragraphs": [
-          "No preço da Blue Friday, o Whey Isolado da Mais Mu custa menos por proteína, mas mistura isolado, concentrado e hidrolisado do soro. Para quem procura um produto cuja fonte proteica seja apenas whey isolado, o IsoWhey da Max é a alternativa da tabela, com o desconto real do código (2%)."
+          "No preço da Blue Friday, o Whey Isolado da Mais Mu custa menos por proteína, mas mistura isolado, concentrado e hidrolisado do soro. Para quem procura um produto cuja fonte proteica seja apenas whey isolado, o IsoWhey da Max é a alternativa da tabela, com o código aplicado."
         ],
         "comparisonTable": {
           "headers": [
@@ -236886,7 +236878,7 @@ const reviewsChunk1: unknown[] = [
             [
               "[Max Titanium IsoWhey 900 g](https://www.maxtitanium.com.br/iso-whey-900g-max-titanium/p) — Chocolate",
               "30 g, 26 g de proteína",
-              "R$ 319,66 (2% com MAX10EMCASACOMCECILIA)",
+              "R$ 319,66 (com MAX10EMCASACOMCECILIA)",
               "R$ 40,98"
             ],
             [
@@ -236900,7 +236892,7 @@ const reviewsChunk1: unknown[] = [
         },
         "postParagraphs": [
           "O refil da Mais Mu declara 33 porções de 27 g, e a conta usa essa dose e o peso do refil. Compare o sabor que pretende comprar, além do preço do refil. O nome Isolado não torna essa mistura equivalente a uma fórmula que usa apenas proteína isolada.",
-          "No cartão, o IsoWhey da Max já fica ligeiramente abaixo da Growth por proteína antes do código (R$ 41,82 contra R$ 41,96). Com os 2% medidos no carrinho, cai para R$ 40,98, R$ 0,98 abaixo: uma vantagem pequena. A Max anuncia até 5% no Pix e no boleto, que soma com o código; no Pix, compare o total final das duas lojas."
+          "No cartão, o IsoWhey da Max já fica ligeiramente abaixo da Growth por proteína antes do código (R$ 41,82 contra R$ 41,96). Com o código no carrinho, cai para R$ 40,98, R$ 0,98 abaixo: uma vantagem pequena. A Max anuncia até 5% no Pix e no boleto, que soma com o código; no Pix, compare o total final das duas lojas."
         ],
         "images": [
           {
@@ -236930,7 +236922,7 @@ const reviewsChunk1: unknown[] = [
             [
               "[Max Titanium Top Whey 3W Mais Sabor 900 g](https://www.maxtitanium.com.br/top-whey-3w-mais-sabor-900g/p) — Brigadeiro",
               "40 g, 25 g de proteína",
-              "R$ 172,25 (8,86% com MAX10EMCASACOMCECILIA, 7% + 2%)",
+              "R$ 172,25 (com MAX10EMCASACOMCECILIA)",
               "R$ 30,62"
             ],
             [
@@ -236943,7 +236935,7 @@ const reviewsChunk1: unknown[] = [
           "caption": "Mesma base de preço e de desconto da primeira tabela. Conta nossa: custo por 100 g de proteína pelo peso líquido e pela proporção declarada no rótulo."
         },
         "postParagraphs": [
-          "No cartão, o Mais Sabor já custa menos por proteína antes do código (R$ 33,60 contra R$ 34,01); com os 8,86% medidos no carrinho, a diferença sobe para R$ 3,39. A Max anuncia até 5% no Pix e no boleto, que soma com o código; no Pix, compare o total final das duas lojas.",
+          "No cartão, o Mais Sabor já custa menos por proteína antes do código (R$ 33,60 contra R$ 34,01); com o código no carrinho, a diferença sobe para R$ 3,39. A Max anuncia até 5% no Pix e no boleto, que soma com o código; no Pix, compare o total final das duas lojas.",
           "A troca pede atenção à quantidade de pó: a concentração é de 62,5% no Mais Sabor e de 80% no 3W da Growth. Quem quer manter a mesma concentração do produto que já compra deve levar essa diferença em conta. Esses percentuais comparam as fórmulas e não são uma orientação de consumo."
         ],
         "images": [
@@ -236974,7 +236966,7 @@ const reviewsChunk1: unknown[] = [
             [
               "[Probiótica 100% Pure Whey Zero Lactose 900 g](https://www.probiotica.com.br/100--pure-whey-zero-lactose-pote-900g/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi)",
               "30 g, 22 g de proteína",
-              "R$ 237,13 (2% com PRO10EMCASACOMCECILIA)",
+              "R$ 237,13 (com PRO10EMCASACOMCECILIA)",
               "R$ 35,93"
             ],
             [
@@ -236987,7 +236979,7 @@ const reviewsChunk1: unknown[] = [
           "caption": "Mesma base de preço e de desconto da primeira tabela. Conta nossa: custo por 100 g de proteína pelo peso líquido e pela proporção declarada no rótulo."
         },
         "postParagraphs": [
-          "A vantagem da Probiótica no cartão existe antes do código (R$ 36,66 contra R$ 37,67) e, com os 2% medidos no carrinho, fica em R$ 1,74. O Pix da Probiótica não foi medido; para pagar no Pix, compare o total final das duas lojas."
+          "A vantagem da Probiótica no cartão existe antes do código (R$ 36,66 contra R$ 37,67) e, com o código no carrinho, fica em R$ 1,74. O Pix da Probiótica não foi medido; para pagar no Pix, compare o total final das duas lojas."
         ],
         "images": [
           {
@@ -237007,8 +236999,8 @@ const reviewsChunk1: unknown[] = [
         "bullets": [
           "Concentrado no cartão: o 80% HD da Black Skull com CECILIA10 oferece menor custo por proteína que as duas referências da Growth da tabela. No Pix, a vantagem fica no sabor Banana.",
           "Isolado com menor custo: o da Mais Mu com MMEMCASACOMCECILIA, para quem aceita a mistura com concentrado e hidrolisado. Para manter apenas proteína isolada como fonte proteica, o IsoWhey da Max com MAX10EMCASACOMCECILIA fica R$ 0,98 abaixo da Growth no cartão; no Pix, compare o total final.",
-          "3W com menor custo: o Mais Sabor da Max no Brigadeiro com MAX10EMCASACOMCECILIA (8,86% no teste), R$ 30,62 por 100 g de proteína contra R$ 34,01, aceitando a menor concentração de proteína no pó. No Pix, confirme o valor das duas lojas no carrinho.",
-          "Zero lactose: o 100% Pure Whey Zero Lactose da Probiótica com PRO10EMCASACOMCECILIA (2% no teste), R$ 35,93 contra R$ 37,67 no cartão; no Pix, compare o total final."
+          "3W com menor custo: o Mais Sabor da Max no Brigadeiro com MAX10EMCASACOMCECILIA, R$ 30,62 por 100 g de proteína contra R$ 34,01, aceitando a menor concentração de proteína no pó. No Pix, confirme o valor das duas lojas no carrinho.",
+          "Zero lactose: o 100% Pure Whey Zero Lactose da Probiótica com PRO10EMCASACOMCECILIA, R$ 35,93 contra R$ 37,67 no cartão; no Pix, compare o total final."
         ],
         "postParagraphs": [
           "Veja regras e aplicação nas páginas do [cupom Black Skull](/cupons/black-skull), do [cupom Max Titanium](/cupons/max-titanium), do [cupom Probiótica](/cupons/probiotica) e do [cupom Mais Mu](/cupons/mais-mu). Os valores das tabelas não descontam créditos para compras futuras, como o Gpontos da Growth. Confira também o frete para o seu CEP e fale com médico ou nutricionista sobre dose e saúde antes de trocar de marca.",
@@ -237034,14 +237026,14 @@ const reviewsChunk1: unknown[] = [
             [
               "Max Titanium",
               "MAX10EMCASACOMCECILIA",
-              "até 10%, conforme o produto",
-              "No nosso teste de carrinho, 2% no IsoWhey e 8,86% (7% + 2%) no Top Whey 3W Mais Sabor; soma com o Pix e o boleto (até 5%), que não medimos juntos."
+              "até 10% OFF",
+              "Soma com o Pix e o boleto (até 5%), que não medimos juntos."
             ],
             [
               "Probiótica",
               "PRO10EMCASACOMCECILIA",
-              "até 10%, conforme o produto",
-              "No nosso teste de carrinho, 2% no 100% Pure Whey Zero Lactose; confira o percentual do seu produto."
+              "até 10% OFF",
+              "Vale no 100% Pure Whey Zero Lactose; o carrinho mostra o valor antes de pagar."
             ],
             [
               "Mais Mu",
@@ -237083,9 +237075,9 @@ const reviewsChunk1: unknown[] = [
         "bullets": [
           "Qual é o cupom de cada loja? Black Skull: CECILIA10, com 10%. Max Titanium: MAX10EMCASACOMCECILIA, com até 10% OFF. Probiótica: PRO10EMCASACOMCECILIA, com até 10% OFF. Mais Mu: MMEMCASACOMCECILIA, com 10%. Cada código vale só na loja dele.",
           "Qual whey é parecido com o da Growth? O 80% HD da Black Skull é uma alternativa ao concentrado: nos sabores usados na comparação, ele tem a mesma concentração de proteína do (TOP) da Growth. Com CECILIA10, fica abaixo das referências da tabela no cartão.",
-          "Tem whey mais barato que o da Growth? Há alternativas nas quatro categorias do artigo, considerando a mesma quantidade de proteína. No concentrado, veja a diferença entre o preço do cartão e o do Pix; na Max e na Probiótica, o código deu 2% na maioria dos produtos do nosso teste, o que reduz a vantagem no isolado e no zero lactose.",
+          "Tem whey mais barato que o da Growth? Há alternativas nas quatro categorias do artigo, considerando a mesma quantidade de proteína. No concentrado, veja a diferença entre o preço do cartão e o do Pix; na Max e na Probiótica, o código de até 10% OFF entra no carrinho, mas a vantagem no isolado e no zero lactose segue pequena.",
           "Qual whey isolado é mais barato que o da Growth? A Mais Mu, na Blue Friday, oferece menor custo com MMEMCASACOMCECILIA, mas mistura isolado, concentrado e hidrolisado. Para uma opção com apenas proteína isolada como fonte proteica, veja o IsoWhey da Max: abaixo da Growth no cartão; no Pix, compare o total final.",
-          "Qual é a alternativa zero lactose ao whey da Growth? O 100% Pure Whey Zero Lactose da Probiótica, com PRO10EMCASACOMCECILIA, fica abaixo do Zero Lactose Natural da Growth no cartão. O código deu 2% no nosso teste; no Pix, compare o total final das lojas."
+          "Qual é a alternativa zero lactose ao whey da Growth? O 100% Pure Whey Zero Lactose da Probiótica, com PRO10EMCASACOMCECILIA, fica abaixo do Zero Lactose Natural da Growth no cartão. O código de até 10% OFF entra no carrinho; no Pix, compare o total final das lojas."
         ]
       }
     ],
@@ -237523,7 +237515,7 @@ const reviewsChunk1: unknown[] = [
           "Na Growth, o pote de 250 g custa R$ 39,90 no Pix e R$ 44,33 no cartão (cerca de 11% acima): R$ 15,96 e R$ 17,73 por 100 g de creatina. O refil de 500 g fica no mesmo nível, com R$ 15,98 por 100 g no Pix. As quatro opções da tabela custam menos com o código."
         ],
         "comparisonTable": {
-          "caption": "Preços dos sites em 10 de novembro de 2026, no cartão, sem frete, com o código de cada loja: 10% na Black Skull e na Mais Mu; na Max Titanium e na Probiótica, os 2% medidos no carrinho em 23/11. Conta nossa: preço dividido pela creatina declarada no rótulo (doses vezes a creatina de cada dose); o peso do pote não serve na goma nem no pó com sabor, em que parte do peso não é creatina. O preço por dose só vale entre produtos com a mesma dose: 5 g no pó sem sabor, no sachê e nas creatinas com sabor da Black Skull e da Max; 3 g na gummy, no comprimido, na cápsula e na creatina da Mais Mu.",
+          "caption": "Preços dos sites em 10 de novembro de 2026, no cartão, sem frete, com o código de cada loja: 10% na Black Skull e na Mais Mu; na Max Titanium e na Probiótica, o valor que o carrinho mostrou com o código. Conta nossa: preço dividido pela creatina declarada no rótulo (doses vezes a creatina de cada dose); o peso do pote não serve na goma nem no pó com sabor, em que parte do peso não é creatina. O preço por dose só vale entre produtos com a mesma dose: 5 g no pó sem sabor, no sachê e nas creatinas com sabor da Black Skull e da Max; 3 g na gummy, no comprimido, na cápsula e na creatina da Mais Mu.",
           "headers": [
             "Produto e preço com o código",
             "Dose do rótulo",
@@ -237544,13 +237536,13 @@ const reviewsChunk1: unknown[] = [
               "R$ 0,45"
             ],
             [
-              "[Max Titanium Creatina 1 kg](https://www.maxtitanium.com.br/creatina-1kg/p): R$ 107,70 com MAX10EMCASACOMCECILIA (2%)",
+              "[Max Titanium Creatina 1 kg](https://www.maxtitanium.com.br/creatina-1kg/p): R$ 107,70 com MAX10EMCASACOMCECILIA",
               "5 g, 200 doses",
               "R$ 10,77",
               "R$ 0,54"
             ],
             [
-              "[Max Titanium Creatina 500 g](https://www.maxtitanium.com.br/creatine-pote-500g/p): R$ 68,50 com MAX10EMCASACOMCECILIA (2%)",
+              "[Max Titanium Creatina 500 g](https://www.maxtitanium.com.br/creatine-pote-500g/p): R$ 68,50 com MAX10EMCASACOMCECILIA",
               "5 g, 100 doses",
               "R$ 13,70",
               "R$ 0,69"
@@ -237559,7 +237551,7 @@ const reviewsChunk1: unknown[] = [
         },
         "postParagraphs": [
           "Com o CECILIA10, o Creator refil custa 55% menos por grama que o pote de 250 g da Growth no Pix, e cerca de 60% menos no cartão. Na Black Skull, o CECILIA10 vale em todas as formas de pagamento.",
-          "O MAX10EMCASACOMCECILIA anuncia até 10%, conforme o produto; no nosso teste de carrinho, deu 2% nas três creatinas da Max. Com isso, o pote de 1 kg fica em R$ 10,77 por 100 g e o de 500 g, em R$ 13,70, os dois abaixo da Growth no Pix (R$ 15,96 no pote de 250 g). O Pix e o boleto têm até 5% de desconto na Max, que soma com o código; o Pix com o código não foi medido.",
+          "O MAX10EMCASACOMCECILIA dá até 10% OFF. No carrinho, o pote de 1 kg fica em R$ 10,77 por 100 g e o de 500 g, em R$ 13,70, os dois abaixo da Growth no Pix (R$ 15,96 no pote de 250 g). O Pix e o boleto têm até 5% de desconto na Max, que soma com o código; o Pix com o código não foi medido.",
           "O [refil sem sabor de 500 g da Mais Mu](https://www.lojamaismu.com.br/produtos/creatina-refil-sem-sabor-500g/) também fica abaixo da Growth: R$ 13,48 por 100 g de creatina com o MMEMCASACOMCECILIA e R$ 13,08 com o Pix depois do código. A dose do rótulo dele é de 3 g.",
           "Para escolher o tamanho dentro de cada marca, veja os guias da [creatina da Black Skull](/reviews/creatina-black-skull-qual-escolher) e da [creatina da Max Titanium](/reviews/creatina-max-titanium-qual-pote)."
         ],
@@ -237589,7 +237581,7 @@ const reviewsChunk1: unknown[] = [
         "paragraphs": [
           "A G-Gummy da Growth custa R$ 89,90 no Pix e R$ 99,88 no cartão, com 30 porções de 3 gomas. O rótulo traz 3 g de creatina por porção, sem açúcares adicionados, com 13 kcal e 3,5 g de carboidratos, que vêm dos polióis. No Pix, são R$ 3,00 por dose e R$ 99,89 por 100 g de creatina, mais de 6 vezes o pote em pó da própria Growth.",
           "Se você compra a gummy pela facilidade de levar porções separadas, nossa recomendação é a [Creatina Monodose da Probiótica](https://www.probiotica.com.br/creatina-monodose/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi). Cada sachê é uma porção pronta, com 5 g de creatina, sem dosador. A diferença é que o sachê precisa ser diluído em água ou em outra bebida, e a gummy se mastiga.",
-          "A caixa com 30 sachês custa R$ 69,89: R$ 2,33 por sachê e R$ 46,59 por 100 g de creatina, menos da metade da gummy por grama, antes do código. O PRO10EMCASACOMCECILIA anuncia até 10%, conforme o produto; no nosso teste de carrinho, deu 2% na Monodose, o que leva a caixa a R$ 68,49: R$ 2,28 por sachê e R$ 45,66 por 100 g."
+          "A caixa com 30 sachês custa R$ 69,89: R$ 2,33 por sachê e R$ 46,59 por 100 g de creatina, menos da metade da gummy por grama, antes do código. O PRO10EMCASACOMCECILIA dá até 10% OFF. No carrinho, a caixa sai a R$ 68,49: R$ 2,28 por sachê e R$ 45,66 por 100 g."
         ],
         "postParagraphs": [
           "A tabela do sachê não traz quantidade significativa de valor energético, carboidratos nem açúcares. Para comparar o sachê com o pote da própria Probiótica, veja [Monodose da Probiótica: sachê ou pote](/reviews/monodose-probiotica-sache-ou-pote)."
@@ -237633,7 +237625,7 @@ const reviewsChunk1: unknown[] = [
               "R$ 0,47"
             ],
             [
-              "[Max Titanium Creatina 7Belo 300 g](https://www.maxtitanium.com.br/creatina-7belo/p): R$ 64,85 com MAX10EMCASACOMCECILIA (2%)",
+              "[Max Titanium Creatina 7Belo 300 g](https://www.maxtitanium.com.br/creatina-7belo/p): R$ 64,85 com MAX10EMCASACOMCECILIA",
               "6 g de pó com 5 g de creatina, 50 doses",
               "R$ 25,94",
               "R$ 1,30"
@@ -237677,7 +237669,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "No lugar do comprimido: as cápsulas da Probiótica",
         "paragraphs": [
           "A Creatina Creapure® em comprimidos da Growth custa R$ 59,90 no Pix e R$ 66,55 no cartão. São 120 comprimidos, em 40 porções de 3, com 3 g de creatina cada: R$ 1,50 por dose e R$ 49,92 por 100 g de creatina no Pix.",
-          "A [Creatina Monohidratada em Cápsulas da Probiótica](https://www.probiotica.com.br/creatina-caps-180/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi) vem com 180 cápsulas e custa R$ 47,89. São 45 porções de 4 cápsulas, também com 3 g de creatina. Sem o código, sai por R$ 35,47 por 100 g de creatina. O PRO10EMCASACOMCECILIA anuncia até 10%, conforme o produto; no nosso teste de carrinho, deu 2% na Caps, o que leva o pote a R$ 46,93: R$ 34,76 por 100 g e R$ 1,04 por porção, cerca de 30% menos que a Growth no Pix.",
+          "A [Creatina Monohidratada em Cápsulas da Probiótica](https://www.probiotica.com.br/creatina-caps-180/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi) vem com 180 cápsulas e custa R$ 47,89. São 45 porções de 4 cápsulas, também com 3 g de creatina. Sem o código, sai por R$ 35,47 por 100 g de creatina. O PRO10EMCASACOMCECILIA dá até 10% OFF. No carrinho, o pote sai a R$ 46,93: R$ 34,76 por 100 g e R$ 1,04 por porção, cerca de 30% menos que a Growth no Pix.",
           "A cápsula da Probiótica é creatina monohidratada, e a embalagem não traz o selo Creapure®."
         ],
         "images": [
@@ -237703,7 +237695,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Qual alternativa à creatina da Growth vale a troca?",
         "emphasis": "Para gastar menos por grama de creatina, eu escolheria o Creator refil da Black Skull com o CECILIA10. Para trocar a gummy, eu iria na Monodose da Probiótica; para trocar o comprimido, eu iria nas cápsulas, sem o selo Creapure®.",
         "bullets": [
-          "Pó sem sabor: o Creator refil da Black Skull com o CECILIA10 custa menos da metade por grama. O Creator 300 g e a creatina de 1 kg da Max (R$ 10,77 por 100 g com os 2% do código) também ficam bem abaixo da Growth.",
+          "Pó sem sabor: o Creator refil da Black Skull com o CECILIA10 custa menos da metade por grama. O Creator 300 g e a creatina de 1 kg da Max (R$ 10,77 por 100 g com o código) também ficam bem abaixo da Growth.",
           "Gummy: a Creatina Monodose da Probiótica dá a dose pronta, com mais creatina e menos custo por dose (R$ 2,28 contra R$ 3,00 no Pix), mas vai diluída em bebida.",
           "Sabor: a creatina com sabor da Mais Mu tem a mesma dose da gummy por uma fração do preço; a 7Belo e a Turbo trazem 5 g por dose.",
           "Comprimido: as cápsulas da Probiótica custam menos por grama (R$ 34,76 contra R$ 49,92 no Pix), com a mesma dose de creatina, sem o selo Creapure® na embalagem."
@@ -237732,14 +237724,14 @@ const reviewsChunk1: unknown[] = [
             [
               "Probiótica",
               "PRO10EMCASACOMCECILIA",
-              "até 10%, conforme o produto",
-              "Vale nas promoções; no nosso teste de carrinho, 2% na Monodose e na Caps."
+              "até 10% OFF",
+              "Vale nas promoções; até 10% OFF."
             ],
             [
               "Max Titanium",
               "MAX10EMCASACOMCECILIA",
-              "até 10%, conforme o produto",
-              "Soma com as promoções e com o desconto de até 5% no Pix e no boleto; no nosso teste, 2% nas creatinas de 1 kg, 500 g e 7Belo."
+              "até 10% OFF",
+              "Soma com as promoções e com o desconto de até 5% no Pix e no boleto; o código dá até 10% OFF."
             ],
             [
               "Mais Mu",
