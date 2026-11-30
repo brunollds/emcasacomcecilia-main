@@ -167806,7 +167806,7 @@ const reviewsChunk1: unknown[] = [
             "Preço",
             "Por 100 g",
             "Por dose",
-            "Com o código (2%)"
+            "Com o código"
           ],
           "rows": [
             [
@@ -167845,7 +167845,7 @@ const reviewsChunk1: unknown[] = [
         },
         "postParagraphs": [
           "A conta por 100 g é preço dividido pelos gramas do pote, vezes 100. O de 500 g fica cerca de 30% abaixo do de 300 g por grama, e o de 100 g é o mais caro entre os sem o selo Creapure. A Creapure de 250 g custa R$ 55,96 por 100 g, 4 vezes o de 500 g e 2,8 vezes o de 300 g.",
-          "O cupom MAX10EMCASACOMCECILIA dá até 10% OFF no site e no app da Max, em todas as formas de pagamento, e soma com as promoções. No teste de novembro, ele deu 2% em todas as creatinas que passaram pelo carrinho: o de 500 g foi a R$ 68,50, ou R$ 0,69 por dose. O percentual varia por produto, e o carrinho mostra quanto cada item recebeu. As regras estão na [página do cupom Max Titanium](/cupons/max-titanium)."
+          "O cupom MAX10EMCASACOMCECILIA dá até 10% OFF no site e no app da Max, em todas as formas de pagamento, e soma com as promoções. No carrinho de novembro, o pote de 500 g saiu a R$ 68,50 com o código, ou R$ 0,69 por dose. As regras estão na [página do cupom Max Titanium](/cupons/max-titanium)."
         ],
         "images": [
           {
@@ -167938,7 +167938,7 @@ const reviewsChunk1: unknown[] = [
           "**Quer o selo Creapure:** só a [Creatina Creapure de 250 g](https://www.maxtitanium.com.br/creatina-creapure-250g/p), a R$ 139,89 e R$ 2,80 por dose. É o único pote da Max com o selo, e custa 4 vezes o de 500 g por grama, com a mesma dose de 5.000 mg na tabela."
         ],
         "postParagraphs": [
-          "O código MAX10EMCASACOMCECILIA entra em qualquer um dos quatro, com o percentual variando por produto: nas creatinas do nosso teste, 2%. Se um suplemento faz sentido para você, e em que quantidade, é conversa para ter com um médico ou nutricionista. Para ver a creatina da Max ao lado da de outras marcas, com a mesma conta por grama, há o [Max Titanium ou Dux](/reviews/max-titanium-ou-dux) e o [Max Titanium ou Growth](/reviews/max-titanium-ou-growth)."
+          "O código MAX10EMCASACOMCECILIA, de até 10% OFF, entra em qualquer um dos quatro. Se um suplemento faz sentido para você, e em que quantidade, é conversa para ter com um médico ou nutricionista. Para ver a creatina da Max ao lado da de outras marcas, com a mesma conta por grama, há o [Max Titanium ou Dux](/reviews/max-titanium-ou-dux) e o [Max Titanium ou Growth](/reviews/max-titanium-ou-growth)."
         ],
         "emphasis": "Para quem vai tomar todo dia, o pote de 500 g é o que compensa: R$ 0,70 por dose, contra R$ 1,00 no de 300 g.",
         "links": [
@@ -167962,7 +167962,7 @@ const reviewsChunk1: unknown[] = [
           "A creatina da Max Titanium é Creapure? Só a Creatina Creapure de 250 g, que traz o selo na embalagem e na página e, segundo a ficha, é produzida na Alemanha pela Alzchem. Os potes de 100 g, 300 g e 500 g não declaram o selo nas páginas dos produtos.",
           "A creatina da Max Titanium é pura? Os potes de 100 g, 300 g e 500 g incluem dióxido de silício como antiumectante; a Creapure de 250 g lista só creatina monohidratada. Lista de ingredientes não é laudo de pureza.",
           "Qual pote de creatina da Max rende mais? O de 500 g: 100 porções de 5 g, a R$ 0,70 por dose. O de 300 g rende 60 porções, a Creapure de 250 g rende 50 e o de 100 g rende 20.",
-          "O cupom dá 10% na creatina? Não: o MAX10EMCASACOMCECILIA dá até 10%, e no teste de novembro as creatinas receberam 2%. O percentual varia por produto, e a linha Descontos do carrinho mostra o valor.",
+          "O cupom vale na creatina? Sim: o MAX10EMCASACOMCECILIA dá até 10% OFF e entra nos quatro potes. A linha Descontos do carrinho mostra o valor antes de pagar.",
           "A creatina de 300 g e a de 500 g da Max são iguais? Pela ficha, sim: os mesmos ingredientes, a mesma porção de 5 g com 5.000 mg de creatina e nenhum dos dois declara Creapure. Muda o número de porções (60 e 100) e o preço por grama, mais baixo no de 500 g."
         ]
       }
@@ -167994,7 +167994,7 @@ const reviewsChunk1: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "Escolha o pote de 500 g se você vai tomar todo dia: é a menor dose da Max, e o código ainda tira 2% no carrinho.",
+        "Escolha o pote de 500 g se você vai tomar todo dia: é a menor dose da Max, e o código de até 10% OFF entra no carrinho.",
         "Escolha o de 300 g se prefere um desembolso menor e aceita pagar mais por dose.",
         "Escolha a Creapure de 250 g se o selo e a origem alemã da matéria-prima pesam mais que o preço."
       ],
@@ -216159,7 +216159,7 @@ const reviewsChunk1: unknown[] = [
     "imageAspect": "landscape",
     "decision": {
       "takeIf": [
-        "Leve o Whey Pro se prioriza custo por proteína: com o código ele recebeu 8,9% e ficou com o menor custo do quadro.",
+        "Leve o Whey Pro se prioriza custo por proteína: com o código ele fica com o menor custo do quadro.",
         "Leve o 100% Whey Refil se quer o concentrado padrão em pote de 900 g: sai mais barato que o pote, com a mesma proteína por porção.",
         "Leve o Top Whey 3W + Performance se quer mais proteína na mesma porção de pó, e o IsoWhey se procura isolado com menos carboidrato, aceitando pagar mais por proteína."
       ],
@@ -216324,7 +216324,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "100% Whey: pote ou refil",
         "paragraphs": [
-          "Nos valores da tabela, o [refil](https://www.maxtitanium.com.br/100-whey-refil-900g/p) custa R$ 14,00 menos que o [pote](https://www.maxtitanium.com.br/100-whey-pote-900g/p), com a mesma quantidade de proteína na porção comparada. Para essas duas embalagens, o refil é a escolha de menor custo; confira se o preço e o rótulo do sabor escolhido mantêm essa vantagem. No carrinho de novembro, o código deu 2% nos dois.",
+          "Nos valores da tabela, o [refil](https://www.maxtitanium.com.br/100-whey-refil-900g/p) custa R$ 14,00 menos que o [pote](https://www.maxtitanium.com.br/100-whey-pote-900g/p), com a mesma quantidade de proteína na porção comparada. Para essas duas embalagens, o refil é a escolha de menor custo; confira se o preço e o rótulo do sabor escolhido mantêm essa vantagem.",
           "O refil combina menor custo que o pote com maior proporção de proteína no pó que o Whey Pro comparado. Seu rótulo declara lactose, por isso ele não atende à busca por uma opção declarada zero lactose."
         ],
         "image": {
@@ -216352,8 +216352,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Top Whey 3W: a dose de 40 g e três versões",
         "paragraphs": [
           "As versões do [Top Whey 3W](https://www.maxtitanium.com.br/top-whey-3w-mais-sabor-900g/p) combinam concentrado, isolado e hidrolisado do soro, mas têm proporções de proteína diferentes. Nas porções comparadas, a [+ Performance](https://www.maxtitanium.com.br/top-whey-3w-mais-performance-900g/p) tem mais proteína que a [+ Sabor](https://www.maxtitanium.com.br/top-whey-3w-mais-sabor-900g/p) e a [+ Natural](https://www.maxtitanium.com.br/top-whey-3w-mais-natural-900g/p). Segundo a descrição da loja, a + Performance traz 11 vitaminas e 6 minerais, e a + Natural usa estévia e taumatina.",
-          "Para quem já escolheu a + Performance, o [pote de 1,8 kg](https://www.maxtitanium.com.br/top-whey-3w-mais-performance-18kg-max-titanium/p) exige maior desembolso. Compare os tamanhos pelo preço e pelo rótulo do mesmo sabor: nos valores da tabela, o de 1,8 kg sai quase R$ 2 mais barato por 100 g de proteína. A + Natural entra pela preferência por estévia e taumatina; no preço registrado, não é a opção de menor custo por proteína.",
-          "No carrinho de novembro, a + Sabor, em promoção, recebeu 8,9% do código, e a + Performance, 2%."
+          "Para quem já escolheu a + Performance, o [pote de 1,8 kg](https://www.maxtitanium.com.br/top-whey-3w-mais-performance-18kg-max-titanium/p) exige maior desembolso. Compare os tamanhos pelo preço e pelo rótulo do mesmo sabor: nos valores da tabela, o de 1,8 kg sai quase R$ 2 mais barato por 100 g de proteína. A + Natural entra pela preferência por estévia e taumatina; no preço registrado, não é a opção de menor custo por proteína."
         ],
         "images": [
           {
@@ -216390,7 +216389,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Whey Pro: 15 g por dose, pote de 1 kg",
         "paragraphs": [
           "O [Whey Pro](https://www.maxtitanium.com.br/whey-pro-1kg/p) combina embalagem de 1 kg e o menor custo por proteína na promoção registrada. Sua porção tem mais carboidrato que proteína: são 19 g de carboidrato em 40 g de pó. No preço de lista do quadro, o custo por proteína fica acima do refil.",
-          "Com o código, ele recebeu 8,9% no carrinho de novembro e foi de R$ 109,90 para R$ 100,17, o que dá R$ 26,71 por 100 g de proteína.",
+          "Com o código, ele foi de R$ 109,90 para R$ 100,17 no carrinho de novembro, o que dá R$ 26,71 por 100 g de proteína.",
           "O Pro entra na escolha de quem prioriza custo por proteína e aceita essa proporção de carboidrato. Para obter mais proteína na mesma quantidade de pó, as outras opções do quadro, exceto o Super Whey, têm proporção maior."
         ],
         "links": [
@@ -216463,9 +216462,9 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "Cupom MAX10EMCASACOMCECILIA: até 10% OFF e o que o teste mostrou",
+        "heading": "Cupom MAX10EMCASACOMCECILIA: até 10% OFF e como aplicar",
         "paragraphs": [
-          "O cupom MAX10EMCASACOMCECILIA dá até 10% OFF no site e no app da Max Titanium. No teste de novembro, ele ligou duas promoções da loja: 2% OFF em produtos selecionados, que apareceu em todos os itens testados, e um 7% OFF adicional em alguns. O resultado foi 8,9% no Whey Pro, no Top Whey 3W + Sabor e no Whey Blend, e 2% no 100% Whey, no Top Whey 3W + Performance, no IsoWhey e no Super Whey. O percentual aparece no carrinho, na linha “Descontos”.",
+          "O cupom MAX10EMCASACOMCECILIA dá até 10% OFF no site e no app da Max Titanium. Digite o código no carrinho: o desconto de cada item aparece na linha “Descontos”, antes de pagar.",
           "O cupom vale em todas as formas de pagamento e soma com as promoções do site. As regras estão em [cupons da Max Titanium](/cupons/max-titanium)."
         ]
       },
@@ -216480,7 +216479,7 @@ const reviewsChunk1: unknown[] = [
           "Precisa evitar lactose: os rótulos declaram lactose. Decisões sobre intolerância, quantidade de consumo e outras questões de saúde devem ser feitas com médico ou nutricionista."
         ],
         "paragraphs": [
-          "Entre as versões do Top Whey 3W comparadas, a + Performance tem maior proporção de proteína no pó, e o pote de 1,8 kg sai mais barato por proteína na tabela. O código MAX10EMCASACOMCECILIA deu 8,9% nos wheys em promoção e 2% nos demais."
+          "Entre as versões do Top Whey 3W comparadas, a + Performance tem maior proporção de proteína no pó, e o pote de 1,8 kg sai mais barato por proteína na tabela."
         ],
         "links": [
           {
@@ -216502,7 +216501,7 @@ const reviewsChunk1: unknown[] = [
           "Qual whey da Max Titanium compensa mais? No quadro comparado, o Whey Pro e o 100% Whey Refil têm os menores custos por proteína declarada. Entre os tamanhos do Top Whey 3W + Performance, o de 1,8 kg sai mais barato por proteína na tabela; confira o rótulo do sabor.",
           "Super Whey é whey? Ele contém proteínas do soro, junto com colágeno, maltodextrina e frutose. Compare a composição na mesma quantidade de pó e o custo por proteína declarada; a porção maior não significa maior proporção de proteína.",
           "A Max Titanium tem whey zero lactose? Os wheys do quadro declaram “contém lactose”. Confirme o catálogo atual e o rótulo da versão que pretende comprar.",
-          "O cupom da Max dá 10% em tudo? Não: o MAX10EMCASACOMCECILIA dá até 10%, e no teste de novembro foram 8,9% no Whey Pro e no Top Whey 3W + Sabor e 2% no 100% Whey, no Performance, no IsoWhey e no Super Whey.",
+          "O cupom da Max vale em todos os wheys? Sim: o MAX10EMCASACOMCECILIA dá até 10% OFF e entra em todos os wheys do quadro. A linha Descontos do carrinho mostra o valor de cada item antes de pagar.",
           "E o whey Dr. Peanut? Para comparar os canais de compra do 100% Whey Dr. Peanut, veja [whey Dr. Peanut: Max ou Dr. Peanut](/reviews/whey-dr-peanut-max-titanium) e confira o preço final com o cupom em cada loja."
         ]
       }

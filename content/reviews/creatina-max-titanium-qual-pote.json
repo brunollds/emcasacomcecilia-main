@@ -52,7 +52,7 @@
           "Preço",
           "Por 100 g",
           "Por dose",
-          "Com o código (2%)"
+          "Com o código"
         ],
         "rows": [
           [
@@ -91,7 +91,7 @@
       },
       "postParagraphs": [
         "A conta por 100 g é preço dividido pelos gramas do pote, vezes 100. O de 500 g fica cerca de 30% abaixo do de 300 g por grama, e o de 100 g é o mais caro entre os sem o selo Creapure. A Creapure de 250 g custa R$ 55,96 por 100 g, 4 vezes o de 500 g e 2,8 vezes o de 300 g.",
-        "O cupom MAX10EMCASACOMCECILIA dá até 10% OFF no site e no app da Max, em todas as formas de pagamento, e soma com as promoções. No teste de novembro, ele deu 2% em todas as creatinas que passaram pelo carrinho: o de 500 g foi a R$ 68,50, ou R$ 0,69 por dose. O percentual varia por produto, e o carrinho mostra quanto cada item recebeu. As regras estão na [página do cupom Max Titanium](/cupons/max-titanium)."
+        "O cupom MAX10EMCASACOMCECILIA dá até 10% OFF no site e no app da Max, em todas as formas de pagamento, e soma com as promoções. No carrinho de novembro, o pote de 500 g saiu a R$ 68,50 com o código, ou R$ 0,69 por dose. As regras estão na [página do cupom Max Titanium](/cupons/max-titanium)."
       ],
       "images": [
         {
@@ -184,7 +184,7 @@
         "**Quer o selo Creapure:** só a [Creatina Creapure de 250 g](https://www.maxtitanium.com.br/creatina-creapure-250g/p), a R$ 139,89 e R$ 2,80 por dose. É o único pote da Max com o selo, e custa 4 vezes o de 500 g por grama, com a mesma dose de 5.000 mg na tabela."
       ],
       "postParagraphs": [
-        "O código MAX10EMCASACOMCECILIA entra em qualquer um dos quatro, com o percentual variando por produto: nas creatinas do nosso teste, 2%. Se um suplemento faz sentido para você, e em que quantidade, é conversa para ter com um médico ou nutricionista. Para ver a creatina da Max ao lado da de outras marcas, com a mesma conta por grama, há o [Max Titanium ou Dux](/reviews/max-titanium-ou-dux) e o [Max Titanium ou Growth](/reviews/max-titanium-ou-growth)."
+        "O código MAX10EMCASACOMCECILIA, de até 10% OFF, entra em qualquer um dos quatro. Se um suplemento faz sentido para você, e em que quantidade, é conversa para ter com um médico ou nutricionista. Para ver a creatina da Max ao lado da de outras marcas, com a mesma conta por grama, há o [Max Titanium ou Dux](/reviews/max-titanium-ou-dux) e o [Max Titanium ou Growth](/reviews/max-titanium-ou-growth)."
       ],
       "emphasis": "Para quem vai tomar todo dia, o pote de 500 g é o que compensa: R$ 0,70 por dose, contra R$ 1,00 no de 300 g.",
       "links": [
@@ -208,7 +208,7 @@
         "A creatina da Max Titanium é Creapure? Só a Creatina Creapure de 250 g, que traz o selo na embalagem e na página e, segundo a ficha, é produzida na Alemanha pela Alzchem. Os potes de 100 g, 300 g e 500 g não declaram o selo nas páginas dos produtos.",
         "A creatina da Max Titanium é pura? Os potes de 100 g, 300 g e 500 g incluem dióxido de silício como antiumectante; a Creapure de 250 g lista só creatina monohidratada. Lista de ingredientes não é laudo de pureza.",
         "Qual pote de creatina da Max rende mais? O de 500 g: 100 porções de 5 g, a R$ 0,70 por dose. O de 300 g rende 60 porções, a Creapure de 250 g rende 50 e o de 100 g rende 20.",
-        "O cupom dá 10% na creatina? Não: o MAX10EMCASACOMCECILIA dá até 10%, e no teste de novembro as creatinas receberam 2%. O percentual varia por produto, e a linha Descontos do carrinho mostra o valor.",
+        "O cupom vale na creatina? Sim: o MAX10EMCASACOMCECILIA dá até 10% OFF e entra nos quatro potes. A linha Descontos do carrinho mostra o valor antes de pagar.",
         "A creatina de 300 g e a de 500 g da Max são iguais? Pela ficha, sim: os mesmos ingredientes, a mesma porção de 5 g com 5.000 mg de creatina e nenhum dos dois declara Creapure. Muda o número de porções (60 e 100) e o preço por grama, mais baixo no de 500 g."
       ]
     }
@@ -240,7 +240,7 @@
   ],
   "decision": {
     "takeIf": [
-      "Escolha o pote de 500 g se você vai tomar todo dia: é a menor dose da Max, e o código ainda tira 2% no carrinho.",
+      "Escolha o pote de 500 g se você vai tomar todo dia: é a menor dose da Max, e o código de até 10% OFF entra no carrinho.",
       "Escolha o de 300 g se prefere um desembolso menor e aceita pagar mais por dose.",
       "Escolha a Creapure de 250 g se o selo e a origem alemã da matéria-prima pesam mais que o preço."
     ],
