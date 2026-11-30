@@ -193814,7 +193814,7 @@ const reviewsChunk1: unknown[] = [
           "caption": "Preços da consulta de outubro; em 23/11/2026, a Tech feminina em cores selecionadas estava a R$ 99, a Gola V feminina a R$ 104 e a The Perfect Top T-Shirt a R$ 129"
         },
         "postParagraphs": [
-          "Aqui comparamos as camisetas com manga. Para peças sem manga, veja [Regata Insider feminina: qual escolher](/reviews/regata-insider-feminina-qual-escolher); os tops de alça fina ficam em pauta própria."
+          "Aqui comparamos as camisetas com manga. Para peças sem manga, veja [Regata Insider feminina: qual escolher](/reviews/regata-insider-feminina-qual-escolher)."
         ]
       },
       {
@@ -382513,7 +382513,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Escolha a Spectrum Low para sapato e tênis baixo sem aparecer, a Mid para rotina e treino, e a High para cano aparente ou botas. A SneakIN é o par avulso mais barato, e a NoHo é a única com viscose, para uso casual. O cupom EMCASACOMCECILIA dá 15% OFF na loja online."
+          "Escolha a Spectrum Low para sapato e tênis baixo sem aparecer, a Mid para rotina e treino, e a High para cano aparente ou botas. SneakIN e Spectrum Mid partiam de R$ 25 por par na consulta, e a NoHo é a única com viscose, para uso casual. O cupom EMCASACOMCECILIA dá 15% OFF na loja online."
         ]
       },
       {
@@ -382634,7 +382634,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "SneakIN e NoHo: poliamida leve ou mistura com viscose",
         "paragraphs": [
-          "A [SneakIN Socks](https://creators.insiderstore.com.br/HhUrQcA) tem cano curto, assim como a Spectrum Mid; as duas partiam de R$ 25 por par na consulta, mas a SneakIN muda a malha para 97% microfibra de poliamida e 3% elastano. A página fala em \"toque ultra macio\", fio Infrared, \"ajuda a evitar odores\" e \"design anatômico para não escorregar\", sem usar a palavra antibacteriano. É o par avulso mais barato, mas não tem o silicone no calcanhar da Low.",
+          "A [SneakIN Socks](https://creators.insiderstore.com.br/HhUrQcA) tem cano curto, assim como a Spectrum Mid; as duas partiam de R$ 25 por par na consulta, mas a SneakIN muda a malha para 97% microfibra de poliamida e 3% elastano. A página fala em \"toque ultra macio\", fio Infrared, \"ajuda a evitar odores\" e \"design anatômico para não escorregar\", sem usar a palavra antibacteriano. Diferente da Mid, não muda de preço conforme a cor, mas não traz o silicone no calcanhar da Low.",
           "A [NoHo Socks](https://creators.insiderstore.com.br/BCEHxA8) tem cano médio canelado e é a única com quase metade de viscose na composição (48% viscose, 44% poliamida, 6% elastano e 2% elastodieno). Segundo a Insider, o foco está em conforto térmico, textura macia e cores vivas. Custa mais que o dobro da SneakIN; para treino simples, não compensa."
         ],
         "images": [
@@ -382680,7 +382680,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Qual meia Insider escolher por perfil",
         "paragraphs": [
-          "Escolha a Spectrum Low 2.0 se você usa sapato social, mocassim ou tênis baixo e não quer a meia aparecendo — no kit de cinco pares, é o menor preço por unidade (R$ 17,68). Escolha a Spectrum Mid 2.0 pelo cano versátil para rotina e academia (R$ 19,51 por par no kit). Escolha a SneakIN se vai comprar apenas um par para conhecer pagando menos, a Spectrum High se prefere cano longo aparecendo e a NoHo para looks casuais com viscose."
+          "Escolha a Spectrum Low 2.0 se você usa sapato social, mocassim ou tênis baixo e não quer a meia aparecendo — no kit de cinco pares, é o menor preço por unidade (R$ 17,68). Escolha a Spectrum Mid 2.0 pelo cano versátil para rotina e academia (R$ 19,51 por par no kit). Escolha a SneakIN se quer um par avulso de cano curto sem variação de preço por cor, a Spectrum High se prefere cano longo aparecendo e a NoHo para looks casuais com viscose."
         ],
         "emphasis": "Para a maioria dos pedidos, a Spectrum Mid 2.0 resolve melhor rotina e treino, e o kit de cinco pares compensa mesmo dividindo o pacote em duas cores ou tamanhos.",
         "links": [
@@ -382956,7 +382956,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Qual bermuda Insider escolher por rotina",
         "paragraphs": [
-          "Para escritório casual, viagens urbanas e jantares informais, vá na Future Shorts pelo corte de alfaiataria e tecido que desamassa no corpo. Para academia, funcional ou corrida com forro integrado, fique com o Short Esportivo Endorphine. Para viagem leve com bolso embutido e repelência a garoas em trama ripstop, escolha a Sail-IN."
+          "Para escritório casual, viagens urbanas e jantares informais, vá na Future Shorts pelo corte de alfaiataria e tecido que desamassa no corpo. Para academia, funcional ou corrida com forro integrado, fique com o Short Esportivo Endorphine. Para viajar, a Sail-IN é a opção leve, com bolsos traseiros embutidos. Segundo a marca, o tecido resiste a respingos e garoa."
         ],
         "emphasis": "A Future Shorts entrega o melhor equilíbrio fora do treino, enquanto o Endorphine no kit de duas peças atende melhor quem treina vários dias na semana.",
         "links": [
@@ -383046,7 +383046,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Sim, para quem busca uma polo lisa, sem logotipo bordado e com gola no mesmo tecido para rotina e escritório casual. Feita em malha encorpada de viscose com elastano, encolhe até 2 cm no comprimento na primeira lavagem — e o molde já sai 2 cm mais longo para compensar. O EMCASACOMCECILIA dá 15% OFF."
+          "Sim, para quem busca uma polo lisa, sem logotipo bordado e com gola no mesmo tecido para rotina e escritório casual. Feita em malha encorpada de viscose com elastano, pode encolher até 2 cm no comprimento na primeira lavagem — e o molde já sai 2 cm mais longo para compensar. O EMCASACOMCECILIA dá 15% OFF."
         ]
       },
       {
@@ -383245,7 +383245,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Escolha o Tube Dress se busca vestido justo em malha canelada, o Rush para calor e treino com top interno embutido, e os FutureForm (especialmente as chemises) para trabalho e viagem sem ferro. O EMCASACOMCECILIA deu 15% OFF em todas as famílias testadas no carrinho."
+          "Escolha o Tube Dress se busca vestido justo em malha canelada; o Rush tem top embutido para caminhar ou treinar. Para trabalho e viagem, as chemises FutureForm têm bolsos laterais e, segundo a Insider, dispensam passar. O EMCASACOMCECILIA deu 15% OFF em todas as famílias testadas no carrinho."
         ]
       },
       {
@@ -383502,7 +383502,7 @@ const reviewsChunk3: unknown[] = [
         "paragraphs": [
           "Escolha uma das Chemises FutureForm se o foco é escritório casual, mala compacta e bolsos laterais. Escolha o Tube Dress (Curto ou Midi) para visual justo sem fecho, o Rush para calor intenso e movimento com top interno, o Wingsuit para gola alta com cintura marcada e o UltraBold com Bolso para corte estruturado forrado."
         ],
-        "emphasis": "Para escritório casual e viagem sem ferro, as Chemises FutureForm entregam bolsos laterais; no calor do fim de semana, Tube Dress curto e Rush custam bem menos.",
+        "emphasis": "Para escritório casual e viagem, as Chemises FutureForm entregam bolsos laterais e, segundo a marca, dispensam passar; no calor do fim de semana, Tube Dress curto e Rush custam bem menos.",
         "links": [
           {
             "label": "Usar o cupom EMCASACOMCECILIA na Insider",
@@ -383763,7 +383763,7 @@ const reviewsChunk3: unknown[] = [
         "heading": "Uma ou o kit de 3: a conta na Intech e na High Neck",
         "paragraphs": [
           "Só Intech e High Neck têm pacote pronto de três unidades. Conta nossa, pelo preço da página: o [Kit 3 High Neck](https://creators.insiderstore.com.br/tKB3mmX) (R$ 518,49, de R$ 567) sai por R$ 440,72 com os 15% (R$ 146,91 cada), contra R$ 479,40 de três avulsas com o código — economia de R$ 38,68 no trio.",
-          "No [Kit 3 Intech](https://creators.insiderstore.com.br/qH6b2jW), o valor muda bastante conforme a cor: na vitrine há cores a partir de R$ 244,65 antes do código (R$ 207,95 com os 15%, ou R$ 69,32 cada), enquanto na cor preta (R$ 357 sem descontos) o total observado no carrinho com o código foi de R$ 296,72 (R$ 98,91 por peça). Compare a sua cor exata na sacola antes de escolher entre o kit e três avulsas.",
+          "No [Kit 3 Intech](https://creators.insiderstore.com.br/qH6b2jW), o valor muda bastante conforme a cor: na vitrine há cores a partir de R$ 244,65 antes do código (R$ 207,95 com os 15%, ou R$ 69,32 cada). No teste com o Kit 3 Intech preto, o carrinho fechou em R$ 296,72 com EMCASACOMCECILIA, ou R$ 98,91 por regata. Compare a sua cor exata na sacola antes de escolher entre o kit e três avulsas.",
           "No checkout da Insider, cole EMCASACOMCECILIA no campo \"Cupom de desconto ou Gift Card\" e clique em Aplicar. O código dá 15% OFF nos itens elegíveis da loja online, na primeira compra e nas seguintes, sem valor mínimo e em qualquer forma de pagamento, inclusive somado ao desconto do Pix (um cupom por pedido). Sem login, o desconto entrou com os 15%; se você entrar na conta durante uma campanha, confira o percentual na linha do código antes de pagar. O cupom não vale nas lojas físicas, no Mercado Livre nem se aplica a pedidos pagos com saldo de gift card; veja mais em [cupom Insider](/cupons/insider)."
         ]
       },
