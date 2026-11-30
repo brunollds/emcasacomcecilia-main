@@ -30,7 +30,7 @@
     ],
     "skipIf": [
       "Passe se você procura modelagem baby look ou tamanho acima do G: os dois modelos vão do P ao G e não há baby look no catálogo.",
-      "Passe se você decide pela gramatura da malha, dado que a loja não publica nas fichas, ou se busca cores além das 10 da oversized e das 3 da Comfort."
+      "Passe se você decide pela gramatura da malha, dado que a loja não publica nas fichas, ou se busca cores além das 11 da oversized avulsa e das 3 da Comfort."
     ]
   },
   "pros": [],
@@ -53,13 +53,22 @@
     },
     {
       "slug": "cupom-clea-store-como-usar"
+    },
+    {
+      "slug": "clea-store-e-boa"
+    },
+    {
+      "slug": "clea-store-ou-hering-camiseta-feminina"
+    },
+    {
+      "slug": "looks-com-camiseta-basica-feminina"
     }
   ],
   "contentSections": [
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "Vale, sim, para quem busca camiseta de algodão no dia a dia, a Cléa Store traz a oversized de algodão penteado, avulsa ou em kits de três em dez cores, e a Comfort de algodão peruano com caimento regular. O cupom CSEMCASACOMCECILIA dá 10% OFF no site e soma com promoções. Compare abaixo medidas e custo por peça."
+        "Vale, sim, para quem busca camiseta de algodão no dia a dia: a Cléa Store traz a oversized de algodão penteado, avulsa em onze cores ou em kits de três, e a Comfort de algodão peruano com caimento regular. O cupom CSEMCASACOMCECILIA dá 10% OFF no site e soma com promoções. Compare abaixo medidas e custo por peça."
       ]
     },
     {
@@ -192,7 +201,7 @@
         ]
       },
       "postParagraphs": [
-        "A loja põe os kits em promoção com frequência, e só em promoção a peça do kit sai mais barata que a avulsa. O kit Classic aparece na ficha com dois nomes: \"Classic\" na página e \"Kit 3 T-Shirts Básica Algodão\" nas variantes. Aqui vale o nome da página."
+        "Na leitura mais recente da avulsa, a página passou a listar onze cores, somando o azul turquesa às dez da tabela. A loja põe os kits em promoção com frequência, e só em promoção a peça do kit sai mais barata que a avulsa. O kit Classic aparece na ficha com dois nomes: \"Classic\" na página e \"Kit 3 T-Shirts Básica Algodão\" nas variantes. Aqui vale o nome da página."
       ],
       "images": [
         {
@@ -238,7 +247,7 @@
     {
       "heading": "Mais vendidos da loja",
       "paragraphs": [
-        "Na página Mais Vendidos da Cléa Store, as camisetas aparecem nesta ordem: Kit Classic, Kit Colorful, Kit Intense, Kit Essenciais e, por último entre elas, a T-Shirts Oversized Algodão avulsa. É a ordem da página do site naquele dia. A loja não informa número de vendas, e este guia também não."
+        "Na página Mais Vendidos da Cléa Store, a Camiseta Comfort Algodão Peruano apareceu à frente das demais camisetas, seguida pelos quatro kits oversized em destaque (Classic, Colorful, Intense e Essenciais Monte Seu Kit) e, depois da Calça Barrel Jeans, pela T-Shirts Oversized Algodão avulsa. É a ordem exibida pela vitrine na leitura mais recente: a loja não informa número de vendas, e este guia também não."
       ]
     },
     {
@@ -295,5 +304,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-22"
+  "updatedAt": "2026-11-29"
 }
