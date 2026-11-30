@@ -55924,7 +55924,7 @@ const reviewsChunk0: unknown[] = [
         "paragraphs": [
           "Tem, em duas capitais segundo a central de ajuda: no **MorumbiShopping**, em São Paulo (Av. Roque Petroni Júnior, 1089, lojas 108/109-S, piso superior, de segunda a sábado das 10h às 22h e aos domingos e feriados das 14h às 20h), e no **Shopping Leblon**, no Rio de Janeiro (Av. Afrânio de Melo Franco, 290, loja SLB1106G, 1º piso, de segunda a sábado das 10h às 22h e aos domingos e feriados das 13h às 21h).",
           "As lojas físicas permitem provar as peças antes de comprar, o que ajuda na escolha do tamanho. A central informa que aceitam Pix, dinheiro e cartão de débito ou crédito, com parcelamento em até 3 vezes sem juros.",
-          "Alguns detalhes funcionam de outro jeito nas lojas físicas. Os cupons de desconto e o cashback são exclusivos do site, então o EMCASACOMCECILIA não vale lá; as compras presenciais acumulam pontos no programa de fidelidade da marca, com resgate pelo site. Pedidos feitos na loja online continuam sem retirada nem troca nas lojas físicas. Já quem compra em loja física abre a solicitação pelo Portal de Trocas online, com os mesmos prazos contados da data da compra."
+          "Alguns detalhes funcionam de outro jeito nas lojas físicas. Os cupons de desconto e o cashback são exclusivos do site, então o EMCASACOMCECILIA não vale lá; as compras presenciais acumulam pontos no programa de fidelidade da marca, com resgate pelo site. Pedidos feitos na loja online continuam sem retirada nem troca nas lojas físicas. Já quem compra em loja física abre a solicitação pelo Portal de Trocas online, com os prazos comerciais de 21 dias corridos por insatisfação e 180 dias por defeito, contados da data da compra."
         ]
       },
       {
@@ -59366,7 +59366,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Loja física: o cupom não vale lá",
         "paragraphs": [
           "A Insider tem lojas físicas no MorumbiShopping, em São Paulo, e no Shopping Leblon, no Rio de Janeiro, onde dá para ver e provar as peças. A central de ajuda da loja informa que cupons e cashback valem só no site, então o EMCASACOMCECILIA não entra nas compras feitas ali.",
-          "Pedidos feitos no site continuam sem retirada nem troca nas lojas físicas; já compras presenciais abrem solicitação pelo Portal de Trocas online, com os prazos contados da data da compra."
+          "Pedidos feitos no site continuam sem retirada nem troca nas lojas físicas; já compras presenciais abrem solicitação pelo Portal de Trocas online, com os prazos comerciais de 21 dias corridos por insatisfação e 180 dias por defeito, contados da data da compra."
         ]
       },
       {
@@ -78475,7 +78475,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Onde comprar: site, loja física ou Mercado Livre",
         "paragraphs": [
-          "O site é o único lugar onde o cupom vale, e é onde a troca é mais simples. Para quem quer ver a peça antes, a Insider tem lojas físicas no MorumbiShopping, em São Paulo, e no Shopping Leblon, no Rio de Janeiro. Lá o cupom e o cashback não valem, pedidos feitos no site não podem ser retirados nem trocados, e compras presenciais abrem troca pelo Portal de Trocas com os prazos contados da compra.",
+          "O site é o único lugar onde o cupom vale, e é onde a troca é mais simples. Para quem quer ver a peça antes, a Insider tem lojas físicas no MorumbiShopping, em São Paulo, e no Shopping Leblon, no Rio de Janeiro. Lá o cupom e o cashback não valem, pedidos feitos no site não podem ser retirados nem trocados, e compras presenciais abrem troca pelo Portal de Trocas com os prazos comerciais de 21 dias por insatisfação e 180 por defeito, contados da compra.",
           "No Mercado Livre, a Insider tem [loja oficial](https://meli.la/12dWwH8), com o preço do anúncio e sem o cupom. Compare o total com frete nos dois canais; o guia [Insider no Mercado Livre ou no site](/reviews/insider-mercado-livre-ou-site) mostra os critérios dessa escolha.",
           "O Outlet tem peças com desconto e grade curta: veja o [Outlet masculino](/reviews/outlet-insider-masculino-vale-a-pena) e o [Outlet feminino](/reviews/outlet-insider-feminino-vale-a-pena)."
         ]
