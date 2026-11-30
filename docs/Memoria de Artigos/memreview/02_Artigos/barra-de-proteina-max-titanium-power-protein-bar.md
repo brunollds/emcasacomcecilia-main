@@ -314,15 +314,21 @@ Redator: Job 2, 30/11/2026. Artigo só em PT, `reviewKind: guia`, `category: gui
 
 ## Resposta rápida
 
-A Power Protein Crisp tem a menor conta por grama de proteína, R$ 0,51 [RELER 01/12], com 15 g em todos os sabores. A barra de 90 g leva de 27 a 29 g e a de 41 g, 13 g; todas têm açúcar, e o código MAX10EMCASACOMCECILIA dá até 10% OFF. O sabor muda a conta: veja os quadros abaixo.
+A Crisp tem 15 g de proteína em todos os sabores. A Power Protein Bar de 90 g tem de 27 a 29 g. A de 41 g tem 13 g na maioria dos sabores e 15 g no Bom Bom de Avelã com Coco. Menor conta por grama: Crisp, R$ 0,51 [RELER 01/12]. Código MAX10EMCASACOMCECILIA: até 10% OFF.
 
 ---
 
-## Lactose e soja: a página da Max traz duas leituras
+## Lactose e soja: o que a loja declara
 
-Se você evita lactose ou soja, não dá para decidir pela página da Max: ela diz coisas diferentes. A loja informa: na Power Protein Bar de 41 g e na de 90 g, a lista de alergênicos traz "contém lactose" e o aviso do produto, "não contém lactose". Na Crisp só aparece o "não contém lactose", mas os ingredientes listam soro de leite e caseína. Com a soja é parecido: os destaques das barras de 41 g e de 90 g dizem "sem proteína de soja", e a lista de alergênicos das duas, "contém derivados de leite e soja". A Crisp leva proteína isolada de soja nos crispies. As três linhas contêm glúten.
+Se você evita lactose ou soja, não dá para decidir por uma página só da Max: cada linha declara o seu, e as de 41 g e de 90 g se contradizem na mesma página.
 
-A mesma página avisa que quem tem alergia ao leite ou intolerância à lactose deve evitar o consumo, e que o produto não é para gestantes, lactantes e crianças. Se é o seu caso, converse com um nutricionista antes de comprar e confira o rótulo da caixa que chegar.
+Na página da Power Protein Bar de 41 g, a loja informa: a lista de alergênicos traz "contém lactose" e o aviso do produto, "não contém lactose". Os destaques dizem "sem proteína de soja", e os alergênicos, "contém derivados de leite e soja". Também contém glúten.
+
+Na página da Power Protein Bar de 90 g, a declaração é a mesma: os alergênicos trazem "contém lactose" e o aviso do produto, "não contém lactose"; os destaques dizem "sem proteína de soja", e os alergênicos, "contém derivados de leite e soja". Também contém glúten.
+
+Na página da Power Protein Crisp, não há campo de alergênicos. O aviso diz "não contém lactose", mas os ingredientes listam soro de leite e caseína, e os crispies levam proteína isolada de soja. Também contém glúten.
+
+As páginas das três linhas avisam que quem tem alergia ao leite ou intolerância à lactose deve evitar o consumo, e que o produto não é para gestantes, lactantes e crianças. Se é o seu caso, converse com um nutricionista antes de comprar e confira o rótulo da caixa que chegar.
 
 ---
 
@@ -469,7 +475,7 @@ Para comparar barras de outras lojas, veja [barra de proteína: qual escolher](/
 - Qual é o cupom da Max Titanium? É o MAX10EMCASACOMCECILIA, com até 10% OFF no site da Max, em todas as formas de pagamento. As regras estão na página do [cupom Max Titanium](/cupons/max-titanium).
 - A Max Titanium tem barra de proteína de 28 g? Não. 28 g é a proteína da Power Protein Bar de 90 g em cinco sabores; a tabela dessa barra vai de 27 a 29 g conforme o sabor.
 - Qual barra da Max Titanium tem mais proteína? A Power Protein Bar de 90 g. Os sabores com mais proteína estão no quadro do capítulo dela.
-- A barra da Max Titanium é zero lactose? A página da Max traz duas leituras, "contém lactose" e "não contém lactose", então não dá para afirmar. O capítulo de lactose e soja mostra onde cada uma aparece.
+- A barra da Max Titanium é zero lactose? Não dá para afirmar nas barras de 41 g e de 90 g: a página de cada uma traz "contém lactose" nos alergênicos e "não contém lactose" no aviso. Na Crisp, o aviso diz "não contém lactose", mas os ingredientes listam soro de leite e caseína. O capítulo de lactose e soja mostra o que cada página declara.
 - Qual barra da Max tem a menor conta por grama de proteína? A Power Protein Crisp, pelo preço do site. A ordem completa está no capítulo de preço por grama.
 
 ---
@@ -481,7 +487,7 @@ Para comparar barras de outras lojas, veja [barra de proteína: qual escolher](/
   - Leve a Power Protein Bar de 90 g se quer mais proteína numa barra só: são de 27 a 29 g, conforme o sabor.
   - Leve a Power Protein Bar de 41 g se prefere a barra pequena, com 13 g de proteína, ou 15 g no Bom Bom de Avelã com Coco.
 - **skipIf:**
-  - Passe nas três linhas se precisa de produto sem lactose ou sem soja: a página da Max traz duas leituras, e a escolha pede o rótulo da caixa e a orientação de um nutricionista.
+  - Passe nas três linhas se precisa de produto sem lactose ou sem soja: as páginas da Max declaram lactose, leite e soja de formas que se contradizem, e a escolha pede o rótulo da caixa e a orientação de um nutricionista.
   - Passe nos sabores de 13 g da barra de 41 g se a conta por grama de proteína decide: é a mais alta do guia.
 
 ---
@@ -605,3 +611,10 @@ Contas "com o código" (10% sobre o preço de tabela, nunca visto no carrinho): 
 - Reconferir "soma com as promoções do site" (dossiê de 14/10) e a regra de frete e brindes depois do desconto.
 - Job 6: nome do sabor da Crisp. A tabela nutricional diz "Dark Chocolate" e o item da loja, "Dark Chocolate Truffle"; o texto segue a tabela.
 - Depois de publicar: link de volta no BP1 (seção "Para a Fila").
+
+## Revisão externa aplicada (30/11/2026)
+
+- Resposta rápida: abre com a proteína de cada linha sem esconder a exceção ("A Crisp tem 15 g de proteína em todos os sabores. A Power Protein Bar de 90 g tem de 27 a 29 g. A de 41 g tem 13 g na maioria dos sabores e 15 g no Bom Bom de Avelã com Coco."), mais a conta por grama (R$ 0,51 [RELER 01/12]) e o código; saiu a frase "todas têm açúcar" e o "veja os quadros" (58 palavras).
+- Capítulo de lactose e soja: título "Lactose e soja: o que a loja declara"; um parágrafo por linha (41 g, 90 g e Crisp), cada um com o que a página daquela linha declara, mais uma frase de abertura. A frase "a mesma página avisa" virou "as páginas das três linhas avisam".
+- FAQ de lactose: diz a quais linhas a divergência se aplica (41 g e 90 g: "contém lactose" nos alergênicos e "não contém lactose" no aviso; Crisp: "não contém lactose" no aviso e soro de leite e caseína nos ingredientes).
+- `decision`: o skipIf de lactose e soja deixou de dizer "duas leituras" para as três linhas.

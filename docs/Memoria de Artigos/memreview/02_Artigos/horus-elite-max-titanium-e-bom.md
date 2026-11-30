@@ -1,7 +1,7 @@
 ---
 titulo_provisorio: "Hórus Elite Max Titanium: 390 g, tabela nutricional e 400 mg de cafeína"
 seo_title: "Hórus Elite Max Titanium: 390 g, tabela e 400 mg de cafeína"
-meta_description: "Use MAX10EMCASACOMCECILIA: até 10% OFF na Max Titanium. O Hórus Elite de 390 g declara 400 mg de cafeína por porção de 13 g, na tabela do rótulo."
+meta_description: "Use MAX10EMCASACOMCECILIA: até 10% OFF na Max Titanium. O Hórus Elite de 390 g declara 400 mg de cafeína em 13 g de pó, na tabela do rótulo."
 slug_sugerido: "horus-elite-max-titanium-e-bom"
 parceiro: "[[Max-Titanium]]"
 pauta_id: "MX5"
@@ -267,8 +267,8 @@ Abreviações de fonte: T-R, T-P, T-O = tabelas do Elite (Red, Pink, Orange); V-
 - **slug:** `horus-elite-max-titanium-e-bom`
 - **title:** Hórus Elite Max Titanium: 390 g, tabela nutricional e 400 mg de cafeína
 - **seoTitle:** Hórus Elite Max Titanium: 390 g, tabela e 400 mg de cafeína (59 caracteres)
-- **metaDescription:** Use MAX10EMCASACOMCECILIA: até 10% OFF na Max Titanium. O Hórus Elite de 390 g declara 400 mg de cafeína por porção de 13 g, na tabela do rótulo. (145 caracteres; o código termina no caractere 25)
-- **description:** O Hórus Elite tem 400 mg de cafeína em cada porção de 13 g, e o Hórus 300 g, 150 mg em 8,4 g. Veja a tabela de cada sabor, o preço por porção e os avisos do rótulo. (164 caracteres)
+- **metaDescription:** Use MAX10EMCASACOMCECILIA: até 10% OFF na Max Titanium. O Hórus Elite de 390 g declara 400 mg de cafeína em 13 g de pó, na tabela do rótulo. (140 caracteres; o código termina no caractere 25)
+- **description:** O Hórus Elite declara 400 mg de cafeína em 13 g de pó, e o Hórus 300 g, 150 mg em 8,4 g. Veja a tabela de cada sabor, o preço por porção e os avisos do rótulo. (159 caracteres)
 - **category:** guias-praticos-utilidade | **reviewKind:** guia | **type:** Guia de Produto
 - **affiliate:** max-titanium | **coupon:** MAX10EMCASACOMCECILIA | **translationKey:** vazio (só PT)
 - **editorialNote:** Não usamos os produtos. Podemos receber comissão pelo cupom MAX10EMCASACOMCECILIA.
@@ -277,9 +277,9 @@ Abreviações de fonte: T-R, T-P, T-O = tabelas do Elite (Red, Pink, Orange); V-
 
 ## Resposta rápida
 
-O Hórus Elite da Max Titanium tem 390 g e declara 400 mg de cafeína por porção de 13 g, a sugestão diária do rótulo, contra 150 mg em 8,4 g no Hórus de 300 g. O código MAX10EMCASACOMCECILIA dá até 10% OFF. O rótulo indica o Elite para maiores de 19 anos; veja os avisos abaixo.
+O Hórus Elite da Max Titanium declara 400 mg de cafeína em 13 g de pó, o que corresponde a dois dosadores de 6,5 g, a quantidade diária indicada no rótulo. O Hórus de 300 g declara 150 mg em 8,4 g. O código MAX10EMCASACOMCECILIA dá até 10% OFF. O rótulo indica o Elite para maiores de 19 anos.
 
-*(57 palavras, 3 frases, sem link, sem negrito, sem R$.)*
+*(59 palavras, 4 frases, sem link, sem negrito, sem R$.)*
 
 ---
 
@@ -291,15 +291,13 @@ O verso não dá um limite de cafeína em miligramas: manda só não passar da r
 
 O próximo aviso é nosso e não está no rótulo. Café e outros produtos com cafeína somam ao total.
 
-**Imagem (corpo):** verso do pote Red Explosion (ver Plano de imagens, item 2).
-
 ---
 
-## Porção de 13 g: o que são os 400 mg
+## 13 g de pó: o que são os 400 mg
 
-Os 400 mg são a cafeína da porção de 13 g da tabela, e 13 g é justamente a sugestão diária do verso: "consumir 2 porções de 6,5 g (1 dosador) ao dia, preferencialmente uma hora antes do exercício". O pote traz cerca de 30 porções de 13 g, e o preparo indicado é 6,5 g (1 dosador raso) em 150 mL de água gelada.
+A tabela do Hórus Elite declara 400 mg de cafeína em 13 g de pó. Essa quantidade corresponde a dois dosadores de 6,5 g, que juntos somam a quantidade diária indicada no rótulo: o verso sugere 2 dosadores de 6,5 g ao dia, preferencialmente uma hora antes do exercício. A tabela indica cerca de 30 porções de 13 g por pote, e o preparo indicado é 6,5 g (1 dosador raso) em 150 mL de água gelada.
 
-O rótulo usa "porção" para duas medidas: no verso é o dosador de 6,5 g, e na tabela são os 13 g de dois dosadores. Aqui, porção é sempre a da tabela. Conta nossa: pela tabela, cada dosador é metade da porção, com 200 mg de cafeína e 1.000 mg de taurina, de arginina e de beta-alanina.
+Conta nossa: cada dosador de 6,5 g tem metade, 200 mg de cafeína e 1.000 mg de taurina, de arginina e de beta-alanina.
 
 O verso avisa que a quantidade que cabe no dosador varia com a densidade do pó.
 
@@ -307,7 +305,7 @@ O verso avisa que a quantidade que cabe no dosador varia com a densidade do pó.
 
 ## Tabela nutricional por sabor
 
-A cafeína é a mesma nos três sabores; o que muda é caloria, açúcar e sódio. A tabela abaixo é a de cada sabor, por porção de 13 g.
+A cafeína é a mesma nos três sabores; o que muda é caloria, açúcar e sódio. A tabela abaixo é a de cada sabor, para 13 g de pó.
 
 **Tabela (comparisonTable):** Item (por 13 g) | Pink Lemonade | Red Explosion | Orange Nitro
 
@@ -325,11 +323,11 @@ A cafeína é a mesma nos três sabores; o que muda é caloria, açúcar e sódi
 | L-citrulinilarginina | 4 mg | 4 mg | 4 mg |
 | Sódio | sem quantidade significativa | sem quantidade significativa | 6 mg |
 
-*Caption:* Tabela nutricional de cada sabor do Hórus Elite 390 g, por porção de 13 g (2 dosadores), como está no rótulo.
+*Caption:* Tabela nutricional de cada sabor do Hórus Elite 390 g, para 13 g de pó (2 dosadores), como está no rótulo.
 
 Para quem confere açúcar, o Red Explosion tem a maior linha e o Orange Nitro a menor, com décimos de grama de diferença; só o Orange declara sódio. A nota de rodapé da mesma tabela diz que o produto não tem quantidade significativa de açúcares, embora a linha traga o número: confira a embalagem que chegar. Esses três são os sabores à venda na página do produto.
 
-**Imagens (corpo):** frente do pote Red Explosion, com o link do produto, e a tabela do Red (Plano de imagens, itens 1 e 3).
+**Imagens (corpo):** frente do pote Red Explosion, com o link do produto, e a tabela do Red (Plano de imagens, itens 1 e 2).
 
 ---
 
@@ -356,11 +354,11 @@ Para comparar cafeína entre potes, olhe a porção de cada um: ela não é do m
 
 O Elite tem a maior cafeína por porção por dois motivos: a porção dele é a maior e o pó é o mais concentrado dos quatro. Por 100 g, que é a medida que compara pó com pó, a distância para o Hórus de 300 g cai de mais de duas vezes e meia para menos do dobro.
 
-Shook e TDZ Force têm a mesma tabela; só os carboidratos mudam com o sabor, 2,4 g no Shook Uva e 2,6 g no TDZ Force Purple Lemonade. Os versos dos dois sugerem uma porção ao dia, uma hora antes do exercício, em 300 mL de água gelada, e repetem os avisos do Elite, a idade mínima de 19 anos inclusive. O do Shook tem um aviso a mais, que copiamos como está, sem o nome do ingrediente: "quantidade diária máxima de 2g com doses divididas de, no máximo, 300mg, com intervalo de duas horas entre as doses".
+Shook e TDZ Force têm a mesma tabela; só os carboidratos mudam com o sabor, 2,4 g no Shook Uva e 2,6 g no TDZ Force Purple Lemonade. Os versos dos dois sugerem uma porção ao dia, uma hora antes do exercício, em 300 mL de água gelada, e repetem os avisos do Elite, a idade mínima de 19 anos inclusive.
 
 Égide e Night Train, também da Max, estão em [Pré-treino Max Titanium: Hórus, Égide ou Night Train](/reviews/pre-treino-max-titanium-horus-ou-egide), e o Shook aparece também em [Max Titanium ou Dux](/reviews/max-titanium-ou-dux).
 
-**Imagens (corpo):** frentes dos potes Hórus 300 g, Shook Uva e TDZ Force, cada uma com o link do produto (Plano de imagens, itens 4 a 6).
+**Imagens (corpo):** frentes dos potes Hórus 300 g, Shook Uva e TDZ Force, cada uma com o link do produto (Plano de imagens, itens 3 a 5).
 
 ---
 
@@ -391,12 +389,12 @@ A escolha é de perfil: mais cafeína por porção, menor porção com menor pre
 
 - **Mais cafeína por porção:** Hórus Elite, com os 400 mg em dois dosadores. Só para maiores de 19 anos, depois de ler os avisos do início.
 - **Menor preço por porção:** Hórus de 300 g, que também é o de menor cafeína por porção entre os quatro.
-- **Meio-termo de cafeína:** Shook ou TDZ Force, na porção de um dosador. Entre os dois mudam o sabor e o aviso a mais do Shook.
+- **Meio-termo de cafeína:** Shook ou TDZ Force, na porção de um dosador. Entre os dois muda o sabor.
 - **Entre os sabores do Elite:** o Orange Nitro tem a menor linha de calorias e de açúcares, e é o único que declara sódio.
 
-Na dúvida entre os dois Hórus, comece pelo de 300 g: tem menos cafeína por porção e custa menos por porção, por 100 g e por pote.
+A diferença objetiva entre os dois Hórus: o Elite declara 400 mg em 13 g de pó, e o Hórus de 300 g, 150 mg em 8,4 g; o Elite custa mais por pote, por porção e por 100 g [RELER 01/12].
 
-**Cartão de destaque (`emphasis`):** Antes de comparar potes, olhe a porção: os 400 mg do Elite são dois dosadores, a sugestão do rótulo para o dia, e não a cafeína de uma medida.
+**Cartão de destaque (`emphasis`):** Antes de comparar potes, olhe a quantidade de pó: os 400 mg do Elite são 13 g de pó, dois dosadores de 6,5 g, a quantidade diária indicada no rótulo, e não a cafeína de um dosador.
 
 **Links (sponsored, loja):** "Ver o Hórus Elite na Max Titanium" para `https://www.maxtitanium.com.br/horus-elite-390g/p`.
 
@@ -405,8 +403,8 @@ Na dúvida entre os dois Hórus, comece pelo de 300 g: tem menos cafeína por po
 ## Perguntas frequentes
 
 - Qual é o cupom da Max Titanium? É o MAX10EMCASACOMCECILIA, com até 10% OFF, em todas as formas de pagamento; as regras estão no capítulo de preço.
-- Hórus Elite tem quantos mg de cafeína? A tabela declara 400 mg por porção de 13 g, nos três sabores, que é a sugestão diária do rótulo; a tabela por sabor está acima.
-- Hórus Elite tem 390 g? Sim: o pote é de 390 g, com cerca de 30 porções de 13 g.
+- Hórus Elite tem quantos mg de cafeína? A tabela declara 400 mg em 13 g de pó, nos três sabores; são dois dosadores de 6,5 g, a quantidade diária indicada no rótulo. A tabela por sabor está acima.
+- Hórus Elite tem 390 g? Sim: o pote é de 390 g, e a tabela indica cerca de 30 porções de 13 g de pó.
 - Hórus Elite tem tabela nutricional por sabor? Tem: Pink Lemonade, Red Explosion e Orange Nitro. A cafeína é igual nos três, e mudam calorias, açúcares e sódio.
 - Hórus Elite tem sabor de frutas vermelhas? Não: os sabores do Elite são Pink Lemonade, Red Explosion e Orange Nitro. Frutas vermelhas é um sabor do Hórus de 300 g.
 
@@ -415,7 +413,7 @@ Na dúvida entre os dois Hórus, comece pelo de 300 g: tem menos cafeína por po
 ## Quadro Leve se / Passe se (`decision`)
 
 - **takeIf:**
-  - "Leve o Hórus Elite se a cafeína por porção da tabela decide e você tem mais de 19 anos: são 400 mg em 13 g, contra 150 mg em 8,4 g no Hórus de 300 g."
+  - "Leve o Hórus Elite se a cafeína por porção da tabela decide e você tem mais de 19 anos: são 400 mg em 13 g de pó, contra 150 mg em 8,4 g no Hórus de 300 g."
   - "Leve o Hórus de 300 g se você quer a menor porção e o menor preço por porção entre os quatro, pelo preço do cartão."
 - **skipIf:**
   - "Passe no Elite se você quer menos cafeína por porção ou o menor preço por porção: o Hórus de 300 g tem menos cafeína e custa menos por porção."
@@ -436,17 +434,16 @@ Na dúvida entre os dois Hórus, comece pelo de 300 g: tem menos cafeína por po
 
 ## Plano de imagens
 
-Piso: ao menos 1 imagem no corpo além da capa. Este plano traz 7. A capa é do Job 6 (modelo de guia, painel verde; foto de produto da loja, sem pessoa em uso).
+Piso: ao menos 1 imagem no corpo além da capa. Este plano traz 6. A capa é do Job 6 (modelo de guia, painel verde; foto de produto da loja, sem pessoa em uso).
 
 | # | Seção | O que mostra | Origem | Alt sugerido | Legenda sugerida | Link |
 |---|---|---|---|---|---|---|
 | 1 | Tabela por sabor | Frente do pote Hórus Elite Red Explosion | Foto oficial da loja, `MAX-HORUS-ELITE-RED-FRENTE.jpg` (id 163970) | Pote do pré-treino Hórus Elite 390 g da Max Titanium, sabor Red Explosion | Foto oficial da Max Titanium: Hórus Elite 390 g, Red Explosion. | `href` da página do produto |
-| 2 | Avisos do rótulo | Verso do Red Explosion: preparo, sugestão de uso, ingredientes e caixa de avisos | Imagem da loja, `...RED-VERSO1.jpg` (id 163971) | Verso do pote Hórus Elite Red Explosion: modo de preparo de 6,5 g em 150 mL, sugestão de 2 porções de 6,5 g ao dia, ingredientes e avisos | Verso do Hórus Elite: preparo, sugestão de uso e avisos do rótulo. | sem link |
-| 3 | Tabela por sabor | Tabela nutricional do Red Explosion (13 g, 400 mg de cafeína) | Imagem da loja, `...RED-TABELA.jpg` (id 163973) | Tabela nutricional do Hórus Elite Red Explosion: porção de 13 g, cerca de 30 porções, 22 kcal, 400 mg de cafeína, 2.000 mg de taurina, de arginina e de beta-alanina | Tabela nutricional do Hórus Elite, sabor Red Explosion. | sem link |
-| 4 | Comparação | Frente do Hórus 300 g (Amora) | Foto oficial, `Horus-Amora---Frente.png` (id 160157) | Pote do pré-treino Hórus 300 g da Max Titanium, sabor Amora | Hórus 300 g, sabor Amora. | `href` do Hórus 300 g |
-| 5 | Comparação | Frente do Shook Uva 300 g | Foto oficial, `Shook-Uva---Frente.png` (id 160272) | Pote do pré-treino Shook 300 g da Max Titanium, sabor Uva | Shook 300 g, sabor Uva. | `href` do Shook |
-| 6 | Comparação | Frente do TDZ Force 300 g | Foto oficial, `TDZ-Force-Zanca---Frente.png` (id 160260) | Pote do pré-treino TDZ Force 300 g da Max Titanium, sabor Purple Lemonade | TDZ Force 300 g, Purple Lemonade. | `href` do TDZ Force |
-| 7 | (opcional, Job 6) | Quadro comparativo feito por nós: porção, cafeína por porção e por 100 g | Montagem nossa a partir da tabela do capítulo | Quadro com a porção e a cafeína do Hórus Elite, do Hórus 300 g, do Shook e do TDZ Force | Cafeína por porção e por 100 g de pó, pelas tabelas dos rótulos. | sem link |
+| 2 | Tabela por sabor | Tabela nutricional do Red Explosion (13 g, 400 mg de cafeína) | Imagem da loja, `...RED-TABELA.jpg` (id 163973) | Tabela nutricional do Hórus Elite Red Explosion: porção de 13 g, cerca de 30 porções, 22 kcal, 400 mg de cafeína, 2.000 mg de taurina, de arginina e de beta-alanina | Tabela nutricional do Hórus Elite, sabor Red Explosion. | sem link |
+| 3 | Comparação | Frente do Hórus 300 g (Amora) | Foto oficial, `Horus-Amora---Frente.png` (id 160157) | Pote do pré-treino Hórus 300 g da Max Titanium, sabor Amora | Hórus 300 g, sabor Amora. | `href` do Hórus 300 g |
+| 4 | Comparação | Frente do Shook Uva 300 g | Foto oficial, `Shook-Uva---Frente.png` (id 160272) | Pote do pré-treino Shook 300 g da Max Titanium, sabor Uva | Shook 300 g, sabor Uva. | `href` do Shook |
+| 5 | Comparação | Frente do TDZ Force 300 g | Foto oficial, `TDZ-Force-Zanca---Frente.png` (id 160260) | Pote do pré-treino TDZ Force 300 g da Max Titanium, sabor Purple Lemonade | TDZ Force 300 g, Purple Lemonade. | `href` do TDZ Force |
+| 6 | (opcional, Job 6) | Quadro comparativo feito por nós: porção, cafeína por porção e por 100 g | Montagem nossa a partir da tabela do capítulo | Quadro com a porção e a cafeína do Hórus Elite, do Hórus 300 g, do Shook e do TDZ Force | Cafeína por porção e por 100 g de pó, pelas tabelas dos rótulos. | sem link |
 
 Mídia: seguir o `GUIA-MIDIA-EDITORIAL.md` no Job 6 (comprimir, original preservado, inventário com `--merge --stdout`, só entradas novas no manifesto). Nenhuma foto da Cecília nem de uso: ninguém do site usou os produtos.
 
@@ -458,10 +455,10 @@ Mídia: seguir o `GUIA-MIDIA-EDITORIAL.md` no Job 6 (comprimir, original preserv
 |---|---|---|---|---|---|
 | Hórus Elite de 390 g | Catálogo | API VTEX `search/horus-elite-390g/p`, `productName` | "Hórus Elite 390g Pré-Treino 400mg Cafeína" | 30/11 | [x] |
 | Porção de 13 g (2 dosadores), cerca de 30 porções | Rótulo | Tabelas Red, Pink, Orange (163973, 163977, 163981) | "Porção: 13 g (2 dosadores)"; "Cerca de 30" | 30/11 | [x] |
-| 400 mg de cafeína por porção de 13 g, nos 3 sabores | Rótulo | As 3 tabelas | Linha Cafeína | 30/11 | [x] sem "por dose" |
+| 400 mg de cafeína em 13 g de pó, nos 3 sabores | Rótulo | As 3 tabelas | Linha Cafeína | 30/11 | [x] sem "por dose" |
+| 13 g de pó = 2 dosadores de 6,5 g = quantidade diária indicada no rótulo | Conta nossa sobre o rótulo | Tabela Red x verso Red | "Porção: 13 g (2 dosadores)"; "consumir 2 porções de 6,5g (1 dosador) ao dia" | 30/11 | [x] o texto não usa "porção" para o dosador |
 | Sugestão diária: 2 porções de 6,5 g (1 dosador), uma hora antes do exercício | Rótulo (verso) | Verso Red (163971) e versos Pink e Orange | "SUGESTÃO DE USO: Consumir 2 porções de 6,5g (1 dosador) ao dia, preferencialmente uma hora antes do exercício." | 30/11 | [x] citado com o prefixo |
 | Preparo: 6,5 g (1 dosador raso) em 150 mL de água gelada; dosador varia com a densidade | Rótulo (verso) | Verso Red | "MODO DE PREPARO" e nota do asterisco | 30/11 | [x] |
-| Verso chama o dosador de "porção" e a tabela chama 13 g de "porção" | Observação sobre o rótulo | Verso Red x tabela Red | "2 porções de 6,5g" x "Porção: 13 g" | 30/11 | [x] dita uma vez |
 | 200 mg de cafeína e 1.000 mg de taurina, arginina e beta-alanina por dosador de 6,5 g | Conta nossa | Metade da tabela de 13 g | 400/2; 2.000/2 | 30/11 | [x] conta, sem chamar de dose |
 | Kcal 22/22/20; carboidratos 5,4/5,5/4,9; açúcares totais 2,5/2,6/2,1; adicionados 2,5 (5%)/2,6 (5%)/2,1 (4%); proteína 0 | Rótulo | Tabelas Pink, Red, Orange | Linhas da tabela | 30/11 | [x] por sabor |
 | Taurina 2.000, arginina 2.000, beta-alanina 2.000, L-citrulinilarginina 4 mg | Rótulo | As 3 tabelas | Linhas da tabela | 30/11 | [x] |
@@ -474,8 +471,6 @@ Mídia: seguir o `GUIA-MIDIA-EDITORIAL.md` no Job 6 (comprimir, original preserv
 | Shook Uva: 8 g, cerca de 38 porções, 200 mg, 10 kcal, 2,4 g carboidratos, taurina 1.200, arginina 1.000, beta-alanina 2.000, citrulinilarginina 4 | Rótulo | Imagem `Shook-Uva---Lado-01.png` (id 160273) e tabela 168605 | Tabela | 30/11 | [x] lido agora |
 | TDZ Force Purple Lemonade: mesma tabela, 2,6 g de carboidratos | Rótulo | Tabela 168603 | Tabela | 30/11 | [x] |
 | Shook e TDZ: uma porção ao dia, uma hora antes; 8 g (1 dosador cheio) em 300 mL; maiores de 19 anos; avisos iguais | Rótulo (verso) | `Shook-Uva---Lado-02.png` (160274) e `TDZ-Force-Zanca---Lado-02.png` (160262) | "MODO DE PREPARO", "SUGESTÃO DE USO", caixa de advertências | 30/11 | [x] lido agora |
-| Linha extra só no Shook: "Quantidade diária máxima de 2g com doses divididas de, no máximo, 300mg, com intervalo de duas horas entre as doses" | Advertência (verso) | Verso Shook Uva (160274), caixa de advertências | Última frase da caixa | 30/11 | [x] citada literal, sem dizer de que ingrediente |
-| Elite não traz essa linha | Observação sobre o rótulo | Versos Elite lidos | Ausência na caixa | 30/11 | [x] Job 3 leu o Pink verso 2 (163976): é o lado da tabela, sem caixa de avisos |
 | "Café e outros produtos com cafeína somam ao total." | Aviso nosso | Decisão do Bruno de 30/11 (pergunta 2 do briefing) | Bloco de avisos, parágrafo próprio, fora do "A loja informa:" | 30/11 | [x] marcado como aviso nosso |
 | Rodapé da tabela do Elite diz "não contém quantidades significativas de açúcares totais, aç adicionados", e a linha traz 2,1 a 2,6 g | Divergência do rótulo | Tabelas Red (163973) e Pink (163976) | Rodapé x linha | 30/11 | [x] uma frase, no capítulo da tabela |
 | O Elite é o pó de maior cafeína por 100 g dos quatro; a razão para o Hórus 300 g é 2,67 por porção e 1,72 por 100 g | Conta nossa | 400÷150; 3.077÷1.786 | Cálculo | 30/11 | [x] |
@@ -502,18 +497,17 @@ Mídia: seguir o `GUIA-MIDIA-EDITORIAL.md` no Job 6 (comprimir, original preserv
 | Shook 300 g | https://www.maxtitanium.com.br/pre-treino-shook-rafael-brandao-300g/p | R$ 109,89 | Tabela de preço |
 | TDZ Force 300 g | https://www.maxtitanium.com.br/pre-treino-tdz-force-gabriel-zancanelli-300g/p | R$ 109,89 | Tabela de preço |
 
-A data da legenda da tabela ("Preço no cartão, 30/11") passa para a data da releitura. Datas no corpo: 1 (a da legenda).
+A data da legenda da tabela ("Preço no cartão, 30/11") passa para a data da releitura. Datas no corpo: 1 (a da legenda). Reler também a ordem de preço do fechamento do capítulo "Qual escolher" (o Elite custa mais por pote, por porção e por 100 g).
 
 ---
 
 ## Pendências e notas para o Job 3
 
-- Pink Lemonade verso 2 (id 163976) segue não lido; a linha extra do Shook ("quantidade diária máxima...") não aparece nos versos 1 do Elite, mas convém conferir os versos 2.
 - A tabela do Elite lista açúcares totais e adicionados com número, e a nota de rodapé da mesma tabela diz "não contém quantidades significativas de açúcares totais, aç adicionados...". Usei a linha numérica (vale a tabela) e não escrevi a divergência no corpo; o Job 3 decide se vale uma frase.
 - O teste de checkout de 30/11 do artigo irmão (Elite com código) deu desconto bem abaixo de 10%; por regra de 25/11 não usei esse número, e o teto aparece como conta sobre o preço do pote, dita como tal.
 - Título termina em "no rótulo", como no briefing; se o Job 3 ler isso como sufixo defensivo, cortar para "Hórus Elite Max Titanium: 390 g, tabela nutricional e 400 mg de cafeína".
 - Hórus 300 g (150 mg em 8,4 g, uma porção ao dia) vem das leituras do briefing; não reli essas imagens.
-- O artigo irmão usa "dose"; este usa "porção" e "dosador". Alinhar na volta do link.
+- O artigo irmão usa "dose"; este usa "13 g de pó" e "dosador". Alinhar na volta do link.
 
 ---
 
@@ -550,3 +544,12 @@ Itens 1 a 10: passam (7 imagens no plano; 3 links internos; `editorialNote` curt
 - **Conflito com o artigo irmão, para o Bruno decidir:** `pre-treino-max-titanium-horus-ou-egide` (no ar) publica o Elite com o código a R$ 134,01, visto no carrinho, e o Hórus de 300 g a R$ 87,11. Este rascunho, pela regra da leva, mostra só o teto por conta nossa (R$ 123,07 e R$ 80,00). Os dois artigos se linkam, e o leitor vai ver os dois números.
 - Vocabulário na volta do link: o irmão usa "dose", este usa "porção" e "dosador".
 - A linha de volta para a seção 4 da Fila segue sem executar.
+
+## Revisão externa aplicada (30/11/2026)
+
+- Abertura, resposta rápida, metaDescription, description, capítulo, FAQ, `emphasis` e quadro `decision`: "400 mg por porção de 13 g, a sugestão diária do rótulo" saiu. Entrou "A tabela do Hórus Elite declara 400 mg de cafeína em 13 g de pó. Essa quantidade corresponde a dois dosadores de 6,5 g, que juntos somam a quantidade diária indicada no rótulo." Vocabulário do artigo: "13 g de pó" e "dosador de 6,5 g". O capítulo passou a se chamar "13 g de pó: o que são os 400 mg", e o parágrafo que explicava as duas "porções" do rótulo saiu.
+- Fechamento do "Qual escolher": "na dúvida, comece pelo de 300 g" saiu. Agora diz a diferença objetiva entre o Elite e o Hórus 300 g (400 mg em 13 g de pó contra 150 mg em 8,4 g, e o Elite mais caro por pote, por porção e por 100 g, com [RELER 01/12]), sem recomendar por onde começar.
+- Aviso avulso do Shook ("quantidade diária máxima de 2g com doses divididas…") tirado do corpo, da matriz e das pendências; no bullet do meio-termo, "o aviso a mais do Shook" também saiu. O rótulo não diz a que substância ele se refere.
+- Plano de imagens: tirada a imagem "avisos do rótulo" (verso inteiro, ilegível); a tabela recortada do Red Explosion fica. Plano com 6 imagens, renumerado, e referências do corpo ajustadas.
+- Os registros históricos da seção "Revisão (Job 3)" não foram reescritos e ainda citam o fechamento e o aviso do Shook como eram.
+- Frontmatter e briefing (acima do rascunho) não foram tocados: o `meta_description` do frontmatter ainda diz "por porção de 13 g" e deve ser alinhado na conversão para o JSON.
