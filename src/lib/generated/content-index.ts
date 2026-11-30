@@ -95697,7 +95697,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "O cupom MAX10EMCASACOMCECILIA dá até 10% OFF no site oficial. A Max Titanium é confiável? Quem opera a loja, CNPJ, trocas, frete e Reclame Aqui.",
     "publishedAt": "14 de outubro de 2026",
     "publishedAtISO": "2026-10-14",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-11-30",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/max-titanium/max-titanium-e-confiavel-capa-v2.webp",
@@ -95740,7 +95740,7 @@ const reviewsChunk0: unknown[] = [
           "O site da Max Titanium não tem uma página \"Quem somos\", e o rodapé mostra só \"Supley\" como razão social, sem dizer que ela é o grupo da marca. A ligação vem de duas fontes públicas: o rodapé da loja e o site da Supley.",
           "Nos dados públicos da Receita Federal, o CNPJ do rodapé é o de uma filial ativa da Supley. É o mesmo CNPJ do rodapé da Probiótica: as duas lojas são operadas pela mesma empresa. A matriz da Supley fica em Matão (SP), está ativa desde 2005 e tem como atividade a fabricação de alimentos dietéticos e complementos alimentares. O endereço que o rodapé mostra, Avenida José Pilo, 161, em Matão, também é de uma unidade da Supley, ativa desde 2015 e com a mesma atividade de fabricação.",
           "A Supley diz que iniciou a trajetória em 2006. O site não informa desde quando existe a marca Max Titanium.",
-          "Para conhecer as marcas irmãs, veja [Probiótica é confiável? Quem fabrica, site oficial, trocas e reputação](/reviews/probiotica-e-confiavel) e [Dr. Peanut é confiável? De quem é a marca, site oficial, trocas e frete](/reviews/dr-peanut-e-confiavel). A Znack That aparece no carrinho com o cupom: os dois brindes que o site adicionou eram dessa quarta marca do grupo."
+          "Para conhecer as marcas irmãs, veja [Probiótica é confiável? Quem fabrica, site oficial, trocas e reputação](/reviews/probiotica-e-confiavel) e [Dr. Peanut é confiável? De quem é a marca, site oficial, trocas e frete](/reviews/dr-peanut-e-confiavel). A Znack That também apareceu no nosso carrinho com o cupom: os dois brindes que o site adicionou eram dessa quarta marca do grupo."
         ]
       },
       {
@@ -97598,11 +97598,11 @@ const reviewsChunk0: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "O Max November vai o mês inteiro. Veja qual whey, creatina e pré-treino da Max Titanium comprar, pelo rótulo e pelo preço por porção, e quanto o MAX10EMCASACOMCECILIA tirou.",
+    "description": "Veja qual whey, creatina e pré-treino da Max Titanium comprar, pelo rótulo e pelo preço por porção, e quanto o MAX10EMCASACOMCECILIA tirou nos preços do Max November.",
     "metaDescription": "Black Friday Max Titanium 2026: MAX10EMCASACOMCECILIA dá até 10% OFF. Veja qual whey, creatina e pré-treino comprar e a conta com o Pix de até 5%.",
     "publishedAt": "15 de outubro de 2026",
     "publishedAtISO": "2026-10-15",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-11-30",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/max-titanium/black-friday-max-titanium-capa-v2.webp",
@@ -97635,15 +97635,15 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O Max November vai até o fim de novembro, com até 50% OFF e brindes por faixa de pedido. O [cupom Max Titanium](/cupons/max-titanium) MAX10EMCASACOMCECILIA dá até 10% OFF, em todas as formas de pagamento, e soma com as promoções. Nos wheys em oferta, o código rendeu 8,9% no carrinho de novembro."
+          "O Max November foi a campanha de novembro da loja, anunciada com até 50% OFF e brindes por faixa de pedido. O [cupom Max Titanium](/cupons/max-titanium) MAX10EMCASACOMCECILIA dá até 10% OFF, em todas as formas de pagamento, e soma com as promoções. Nos wheys em oferta, o código rendeu 8,9% no carrinho de novembro."
         ]
       },
       {
-        "heading": "Quando é e o que está no ar no Max November",
+        "heading": "Quando foi o Max November e o que a loja ofereceu",
         "paragraphs": [
-          "O **Max November** de 2026 vai de 01/11 a 30/11, o mês inteiro, com descontos de até 50% no banner da home da Max Titanium. A sexta-feira da Black Friday do calendário é 27/11; na loja, a campanha é o mês todo, não só a sexta.",
-          "Dois brindes ficam no carrinho com o código: um par de meias (Meia Max Vegas Preta) nos pedidos acima de R$ 199,90 e uma caixa de barras proteicas (Power Protein Bar 41 g, 12 unidades), à escolha, nos pedidos acima de R$ 199. A home também anuncia cashback e roupas e acessórios com 50% OFF; o cashback não passou pelo nosso carrinho, então confira as regras na campanha.",
-          "A página do Max November lista as ofertas abaixo. Passamos as que aparecem na tabela pelo carrinho com o código, em novembro; os kits de Top Whey 3W + Sabor com Creatina 300 g e de Whey Blend 1,8 kg com Creatina 300 g, também na página, não foram ao carrinho."
+          "O **Max November** de 2026 foi anunciado de 01/11 a 30/11, o mês inteiro, com descontos de até 50% no banner da home da Max Titanium. A sexta-feira da Black Friday do calendário caiu em 27/11; na loja, a campanha foi anunciada para o mês todo, não só para a sexta.",
+          "Os brindes mudaram durante o mês. Nos carrinhos com o código, vimos um par de meias (Meia Max Vegas Preta) nos pedidos acima de R$ 199,90 e uma caixa de barras proteicas (Power Protein Bar 41 g, 12 unidades), à escolha, nos pedidos acima de R$ 199. No último dia, a caixa já não aparecia, e a home anunciava meias e galão de 2,2 L em compras a partir de R$ 249,90, ou meias, galão e coqueteleira a partir de R$ 349,90. A loja condiciona o brinde ao valor pago depois dos descontos. A home também anunciava cashback e roupas e acessórios com 50% OFF; o cashback não passou pelo nosso carrinho.",
+          "A página do Max November listava as ofertas abaixo. Passamos as que aparecem na tabela pelo carrinho com o código, em novembro; os kits de Top Whey 3W + Sabor com Creatina 300 g e de Whey Blend 1,8 kg com Creatina 300 g, também na página, não foram ao carrinho."
         ],
         "image": {
           "src": "/images/reviews/max-titanium/black-friday-max-titanium-banner-max-november.webp",
@@ -97774,7 +97774,7 @@ const reviewsChunk0: unknown[] = [
           "**Isolado:** o [IsoWhey](https://www.maxtitanium.com.br/iso-whey-900g-max-titanium/p), com 26 g de proteína e 2,3 g de carboidrato por porção de 30 g. É o mais caro por pote e contém lactose."
         ],
         "postParagraphs": [
-          "Os preços dos wheys seguem os de outubro: o que mudou a conta foi o código. As comparações com outras marcas estão em [Max Titanium ou Probiótica](/reviews/max-titanium-ou-probiotica), [Max Titanium ou Growth](/reviews/max-titanium-ou-growth), [Max Titanium ou Dux](/reviews/max-titanium-ou-dux) e [Melhor whey em 2026: qual escolher para cada objetivo](/reviews/melhor-whey-qual-escolher-por-objetivo)."
+          "Na nossa leitura, os preços dos wheys seguiam os de outubro: o que mudou a conta foi o código. As comparações com outras marcas estão em [Max Titanium ou Probiótica](/reviews/max-titanium-ou-probiotica), [Max Titanium ou Growth](/reviews/max-titanium-ou-growth), [Max Titanium ou Dux](/reviews/max-titanium-ou-dux) e [Melhor whey em 2026: qual escolher para cada objetivo](/reviews/melhor-whey-qual-escolher-por-objetivo)."
         ],
         "image": {
           "src": "/images/reviews/whey/max-titanium-top-whey-3w-sabor.webp",
@@ -97932,7 +97932,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Preços de outubro: a régua para comparar",
         "paragraphs": [
-          "O jeito mais seguro de saber se uma oferta de novembro é boa é ter o preço de antes. Estes são os preços que o site oficial mostrava em outubro, antes do cupom e do desconto de Pix e boleto, e servem de régua histórica, não de preço de hoje. Onde o site mostra dois valores, aparece o preço de lista (riscado) e o preço de venda do dia. Produtos sem estoque em outubro, como a [Creatina Creapure 250 g](https://www.maxtitanium.com.br/creatina-creapure-250g/p), a [Creatina 100 g](https://www.maxtitanium.com.br/creatina-pote-100g/p) e alguns kits, ficaram de fora."
+          "O jeito mais seguro de saber se uma oferta é boa é ter o preço de antes. Estes são os preços que o site oficial mostrava em outubro, antes do cupom e do desconto de Pix e boleto, e servem de régua histórica, não de preço de hoje. Onde o site mostra dois valores, aparece o preço de lista (riscado) e o preço de venda do dia. Produtos sem estoque em outubro, como a [Creatina Creapure 250 g](https://www.maxtitanium.com.br/creatina-creapure-250g/p), a [Creatina 100 g](https://www.maxtitanium.com.br/creatina-pote-100g/p) e alguns kits, ficaram de fora."
         ],
         "comparisonTable": {
           "caption": "Preços do whey e da creatina no site da Max Titanium em 14 de outubro de 2026, antes do cupom e do desconto de Pix e boleto, com o preço de lista quando a loja o mostra.",
@@ -98002,13 +98002,13 @@ const reviewsChunk0: unknown[] = [
         "postParagraphs": [
           "Os preços de lista só aparecem nos itens que a loja já vendia com desconto. Pela nossa conta, o [Whey Blend](https://www.maxtitanium.com.br/whey-blend-900g-nova-formula/p) estava 35% abaixo do preço de lista, o [Top Whey 3W + Sabor](https://www.maxtitanium.com.br/top-whey-3w-mais-sabor-900g/p), 31%, a [Creatina 500 g](https://www.maxtitanium.com.br/creatine-pote-500g/p), 24%, e a [Creatina 300 g](https://www.maxtitanium.com.br/creatina-pote-300g/p), 20%. O Top Whey 3W + Sabor e o Top Whey 3W + Performance têm o mesmo preço de lista, R$ 273,55, mas em outubro o primeiro custava R$ 84,55 a menos.",
           "Na creatina de outubro, o pote de 500 g tinha menor preço por peso: R$ 17,51 por 100 g, contra R$ 19,97 no de 300 g. No whey, o preço por 100 g de pó não mede o custo por proteína, porque fórmulas e teores diferem; não use essa coluna sozinha para escolher.",
-          "Em novembro, os wheys da tabela seguem nos preços de outubro; a Creatina 500 g caiu de R$ 87,53 para R$ 69,90, e a de 300 g segue em R$ 59,90. Compare sempre o mesmo produto, sabor e tamanho, e confira o total no carrinho, com cupom, pagamento e frete."
+          "Em novembro, os wheys da tabela seguiram nos preços de outubro; a Creatina 500 g caiu de R$ 87,53 para R$ 69,90, e a de 300 g ficou em R$ 59,90. Compare sempre o mesmo produto, sabor e tamanho, e confira o total no carrinho, com cupom, pagamento e frete."
         ]
       },
       {
         "heading": "O cupom MAX10EMCASACOMCECILIA, o Pix e a promoção: o que soma",
         "paragraphs": [
-          "A regra da parceria é até 10% com o código **MAX10EMCASACOMCECILIA**, conforme o produto. O percentual muda de item para item, e a linha “Descontos” do resumo do pedido mostra o valor que o código abateu de verdade. O código liga duas promoções da loja: 2% OFF em produtos selecionados, que apareceu em todos os itens testados, e um 7% OFF adicional em alguns.",
+          "A regra da parceria é até 10% com o código **MAX10EMCASACOMCECILIA**, conforme o produto. O percentual muda de item para item, e a linha “Descontos” do resumo do pedido mostra o valor que o código abateu de verdade. No teste de novembro, o código ligou duas promoções da loja: 2% OFF em produtos selecionados, que apareceu em todos os itens testados, e um 7% OFF adicional em alguns.",
           "O cupom entrou em cima do preço promocional do site. O [Top Whey 3W + Sabor 900 g](https://www.maxtitanium.com.br/top-whey-3w-mais-sabor-900g/p) Brigadeiro estava em promoção:"
         ],
         "comparisonTable": {
@@ -98094,13 +98094,13 @@ const reviewsChunk0: unknown[] = [
         ]
       },
       {
-        "heading": "Qual compra faz sentido no Max November",
+        "heading": "Qual compra fez sentido no Max November",
         "paragraphs": [
-          "Com o carrinho de novembro na mão, o código tem dois tamanhos. Nos wheys em oferta, como o Whey Pro e o Top Whey 3W + Sabor, ele rendeu 8,9%; na creatina, no pré-treino e na maior parte do resto, 2%. Por isso a conta por proteína e por dose pesa mais que o percentual do cupom.",
-          "Na creatina, o pote de 500 g tem a menor dose, R$ 0,69 com o código. No pré-treino, o Égide de 300 g saiu a R$ 1,76 por porção, contra R$ 2,44 do Hórus. Se um suplemento com cafeína ou a dose de creatina faz sentido para você, é conversa para ter com um médico ou nutricionista.",
+          "No carrinho de novembro, o código teve dois tamanhos. Nos wheys em oferta, como o Whey Pro e o Top Whey 3W + Sabor, ele rendeu 8,9%; na creatina, no pré-treino e na maior parte do resto, 2%. Por isso a conta por proteína e por dose pesa mais que o percentual do cupom.",
+          "Na creatina, o pote de 500 g teve a dose mais barata, R$ 0,69 com o código. No pré-treino, o Égide de 300 g saiu a R$ 1,76 por porção, contra R$ 2,44 do Hórus. Se um suplemento com cafeína ou a dose de creatina faz sentido para você, é conversa para ter com um médico ou nutricionista.",
           "O passo a passo do código está em [como usar o cupom](/reviews/cupom-max-titanium-como-usar), e as condições, na página do [cupom Max Titanium](/cupons/max-titanium)."
         ],
-        "emphasis": "O código pesa de verdade nos wheys em oferta, com 8,9%; na creatina e no pré-treino ele rende 2%, e quem decide a compra é o preço por dose.",
+        "emphasis": "No teste de novembro, o código pesou nos wheys em oferta, com 8,9%; na creatina e no pré-treino rendeu 2%, e quem decide a compra é o preço por dose.",
         "links": [
           {
             "label": "Ver o Whey Pro 1 kg na Max Titanium",
@@ -98118,10 +98118,10 @@ const reviewsChunk0: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da Max Titanium? É o MAX10EMCASACOMCECILIA, com até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento. Digite o código no carrinho e confira a linha Descontos antes de pagar. As regras estão na página do [cupom Max Titanium](/cupons/max-titanium).",
-          "Quando começa e quanto dura a Black Friday da Max Titanium? O Max November já está no ar e vai até o último dia de novembro, com até 50% OFF e brindes por faixa de pedido: um par de meias acima de R$ 199,90 e uma caixa de barras proteicas acima de R$ 199. O Pix e o boleto têm até 5% OFF, conforme o item.",
-          "O cupom vale no Max November? Vale. Ele soma com as promoções do site e com o Pix. Nos produtos com preço da campanha, a linha Descontos do carrinho mostra o valor do cupom antes de pagar.",
+          "Quando foi a Black Friday da Max Titanium? A loja fez o Max November, anunciado para o mês de novembro inteiro, com até 50% OFF e brindes por faixa de pedido. O Pix e o boleto têm até 5% OFF, conforme o item.",
+          "O cupom valeu no Max November? Valeu. Nos carrinhos de novembro, ele entrou sobre os preços promocionais, e a linha Descontos mostrou o valor antes de pagar.",
           "O cupom vale com produto em promoção? Sim. O cupom abateu R$ 16,75 de um Top Whey 3W + Sabor e R$ 7,00 de um Whey Blend que já estavam com preço promocional.",
-          "O cupom soma com o cashback do Max November? Não dá para afirmar pelo carrinho: o cupom abate o preço na hora, e o cashback é um crédito da loja com regras próprias. Confira na campanha os produtos e clientes elegíveis, o prazo e como o saldo poderá ser usado.",
+          "O cupom soma com o cashback da loja? Não dá para afirmar pelo carrinho: o cupom abate o preço na hora, e o cashback é um crédito da loja com regras próprias. Se houver cashback no ar, confira os produtos e clientes elegíveis, o prazo e como o saldo poderá ser usado.",
           "O cupom soma com o desconto do Pix? Sim. O Pix e o boleto têm até 5% OFF, conforme o item, e o valor aparece no carrinho. Confira o total dos produtos, o cupom, o pagamento e o frete antes de pagar.",
           "Quanto é o frete grátis da Max Titanium? Depende da região do CEP: R$ 104 na capital de São Paulo, R$ 134 no Sudeste, R$ 204 no Centro-Oeste, R$ 249 no Sul, R$ 299 no Nordeste e R$ 599 no Norte. O valor do frete não conta para o mínimo, e Sedex fica de fora.",
           "O cupom pode tirar o frete grátis? Pode. Se o total depois do cupom ficar abaixo do mínimo da sua região, o frete pode ser cobrado. Confira o total no carrinho antes de pagar.",
@@ -98134,7 +98134,7 @@ const reviewsChunk0: unknown[] = [
     "decision": {
       "takeIf": [
         "Compre o Whey Pro, o Kit 2x Whey Pro ou o Top Whey 3W + Sabor com o código: nos três, o carrinho de novembro deu 8,9%.",
-        "Escolha a Creatina 500 g se vai tomar todo dia: é a de menor custo por dose de 5 g, mesmo com os 2% do código.",
+        "Escolha a Creatina 500 g se vai tomar todo dia: na nossa leitura, foi a de menor custo por dose de 5 g, mesmo com os 2% do código.",
         "Pegue o Égide de 300 g se o critério é preço por porção: ele ficou abaixo do Hórus na conta da tabela."
       ],
       "skipIf": [
