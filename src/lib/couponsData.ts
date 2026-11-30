@@ -2960,12 +2960,14 @@ const STORE_COUPONS: Coupon[] = [
       { benefit: 'frete', stacks: 'depende', condition: 'Grátis acima de R$ 599, segundo o aviso do site; abaixo disso, o frete é calculado no checkout' },
     ],
     paymentPerks: [
-      'Até 12x no cartão, sendo até 4x sem juros, com parcela mínima de R$ 10',
+      'A página Formas de Pagamento da loja informa até 3x sem juros no cartão, com parcela mínima de R$ 50,00',
+      'Os Termos de Uso da loja falam em até 12x, sendo até 4x sem juros, com parcela mínima de R$ 10,00',
+      'Vale o parcelamento que o checkout mostrar',
     ],
-    lastVerified: '2026-11-21',
-    testedAt: '2026-11-08',
+    lastVerified: '2026-11-29',
+    testedAt: '2026-11-29',
     testNote:
-      'Aplicamos o CSEMCASACOMCECILIA no Kit 3 T-Shirts Oversized Classic, de R$ 387,00 por R$ 199,00 na campanha, e o carrinho caiu para R$ 179,10. Com um vestido de R$ 697,00, a R$ 487,90 com 30% OFF, o subtotal de R$ 686,90 teve R$ 68,69 de desconto e fechou em R$ 618,21: os 10% entraram sobre os preços da campanha.',
+      'Em 29/11/2026, aplicamos o CSEMCASACOMCECILIA num carrinho com o Kit 3 T-Shirts Oversized Classic, a R$ 258,00, e o Body Regata Second Skin Duplo, a R$ 111,30, os dois em promoção. O subtotal de R$ 369,30 teve R$ 36,93 de desconto e fechou em R$ 332,37. A T-Shirt Oversized de brinde continuou no carrinho a R$ 0,00, e o checkout seguiu indicando o cashback do pedido.',
     aboutBrand:
       'A Cléa Store é uma marca brasileira de moda feminina, com alfaiataria, blusas, camisas, vestidos, conjuntos, t-shirts e acessórios vendidos no site oficial. O cupom CSEMCASACOMCECILIA é o benefício da parceria para quem acompanha o Em Casa com Cecília: dá 10% OFF em todo o site, com qualquer forma de pagamento, e soma com as promoções e com o cashback da loja. A recomendação é conferir o resumo do pedido antes de finalizar.',
     faqs: [
@@ -2981,7 +2983,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom CSEMCASACOMCECILIA vale no Pix, no cartão e em outras formas de pagamento?',
         answer:
-          'Sim. O cupom vale com todas as formas de pagamento disponíveis no checkout, e o desconto de 10% não depende do meio escolhido. A loja não dá desconto extra no Pix: o abatimento é o do cupom. No cartão, são até 12x, sendo até 4x sem juros, com parcela mínima de R$ 10.',
+          'Sim. O cupom vale com todas as formas de pagamento disponíveis no checkout, e o desconto de 10% não depende do meio escolhido. A loja não dá desconto extra no Pix: o abatimento é o do cupom. No cartão, a página Formas de Pagamento da loja informa até 3x sem juros, com parcela mínima de R$ 50,00, e os Termos de Uso falam em até 12x, sendo até 4x sem juros, com parcela mínima de R$ 10,00: vale o que o checkout mostrar.',
       },
       {
         question: 'O cupom CSEMCASACOMCECILIA vale na primeira compra na Cléa Store?',
@@ -3006,7 +3008,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com produtos em promoção?',
         answer:
-          'Sim. No nosso teste mais recente, os 10% entraram num kit de t-shirts que já estava com preço de campanha: de R$ 199,00 por R$ 179,10. O preço do kit muda com as campanhas; na consulta de 21/11/2026, ele estava de R$ 387,00 por R$ 258,00.',
+          'Sim. No nosso teste mais recente, os 10% entraram num kit de t-shirts e num body que já estavam em promoção: o subtotal de R$ 369,30 teve R$ 36,93 de desconto e fechou em R$ 332,37. Os preços mudam com as campanhas.',
       },
       {
         question: 'O cupom soma com o cashback da Cléa Store?',
@@ -3041,7 +3043,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom Cléa Store vale na Black Friday?',
         answer:
-          'Vale. O cupom Cléa Store CSEMCASACOMCECILIA dá 10% OFF sobre os preços da Black Friday: no nosso teste com a campanha no ar, entrou num kit e num vestido que já tinham o desconto da campanha. Os termos da loja preveem exceções: confira a linha Desconto antes de pagar.',
+          'Vale. O cupom Cléa Store CSEMCASACOMCECILIA dá 10% OFF sobre os preços da Black Friday: no nosso teste com a campanha no ar, entrou num kit e num body que já estavam em promoção. Os termos da loja preveem exceções: confira a linha Desconto antes de pagar.',
       },
       {
         question: 'Comprar com o cupom apoia o Em Casa com Cecília?',
