@@ -27,7 +27,7 @@
   - `Camiseta Básica Tech Daily` Masculina Preta P: `R$ 104,00 -> R$ 88,40` (`EMCASACOMCECILIA (-R$ 15,60)`)
   - Subtotal com cupom: `R$ 337,45` (`ECONOMIA TOTAL R$ 59,55`).
   - Checkbox exibido no checkout: `"Esse pedido é um presente? Garanta troca estendida até 01/01/2027"`.
-  - Nota metodológica: como o campo `Contato` ficou em branco (teste anônimo), este teste documenta a aplicação dos 15% item a item sem identificar conta recorrente; o reteste da trava temporária da campanha de Black Friday em conta recorrente fica para 01/12/2026.
+  - Caixa exibida na lateral da mesma tela (`Contato` em branco): `"Sua Black continua com desconto — Os 15% OFF são exclusivos para a primeira compra. Como você já é cliente INSIDER, atualizamos seu cupom para 5% OFF, já aplicados ao pedido."` Como nenhum e-mail foi informado em `Contato`, a verificação para quem já comprou depende de consulta à marca ou reteste com e-mail de cliente em 01/12/2026.
 - **Teste B (régua de brindes e frete pós-cupom na sacola)**:
   - Com total pós-cupom de `R$ 426,00`: liberou brinde `Meia` e exibiu `"Faltam R$174 para ganhar Underwear"` (teto de `R$ 600,00` pós-cupom; regulamento na central cita `Álbum de Figurinhas INSIDER` a partir de `R$ 999,00`).
   - Com total pós-cupom reduzido para `R$ 363,00`: voltou para `"Faltam R$37 para ganhar Meia"` (confirmando piso de `R$ 400,00` contado após o cupom). Na simulação de envio na janela de 29/11, `Logan Express (entrega até 10/12)` permaneceu `GRÁTIS` mesmo abaixo de R$ 399,00 (`Clique Express Next Day` a `R$ 20,00`).
@@ -40,7 +40,7 @@
   - Arrependimento da compra online: **até 7 dias corridos após o recebimento** (substituiu a redação antiga de "7 dias úteis").
   - Insatisfação (tamanho, cor, modelo): **até 21 dias corridos após o recebimento**.
   - Defeito: **até 180 dias corridos após o recebimento**.
-  - Compras em Lojas Físicas (`articles/55950342515348`): mesmos prazos contados da data da compra, com solicitação aberta pelo Portal de Trocas e Devoluções online.
+  - Compras em Lojas Físicas (`articles/55950342515348` e `55950891980820`): prazos comerciais de 21 dias corridos por insatisfação e 180 dias por defeito contados da data da compra (os 7 dias corridos de arrependimento aplicam-se às compras fora do estabelecimento comercial), com solicitação aberta pelo Portal de Trocas e Devoluções online.
 - **Lojas físicas (`articles/10373244960788`)**:
   1. **MorumbiShopping — São Paulo (SP)**: Av. Roque Petroni Júnior, 1089 – Lojas 108/109-S (Piso Superior). Seg–sáb 10h–22h; dom/feriados 14h–20h.
   2. **Shopping Leblon — Rio de Janeiro (RJ)**: Av. Afrânio de Melo Franco, 290 – Leblon, CEP 22430-060, Loja SLB1106G (1º piso). Seg–sáb 10h–22h; dom/feriados 13h–21h.
