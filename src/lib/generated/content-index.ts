@@ -168112,7 +168112,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Quanto custa cada dose",
         "paragraphs": [
-          "Conta nossa: o preço por dose é o preço do site dividido pelo número de doses que a tabela do rótulo declara, arredondado no centavo. A última coluna desconta o que o cupom MAX10EMCASACOMCECILIA deu no carrinho no teste de novembro."
+          "Conta nossa: o preço por dose é o preço do site dividido pelo número de doses que a tabela do rótulo declara, arredondado no centavo. A última coluna usa o valor que o carrinho mostrou com o cupom MAX10EMCASACOMCECILIA no teste de novembro."
         ],
         "comparisonTable": {
           "headers": [
@@ -311027,7 +311027,7 @@ const reviewsChunk2: unknown[] = [
     "pros": [],
     "cons": [],
     "cta": {
-      "text": "Veja o Mass Titanium 17500 na Max Titanium e aplique o código MAX10EMCASACOMCECILIA, de até 10% de desconto conforme o produto, no carrinho.",
+      "text": "Veja o Mass Titanium 17500 na Max Titanium e aplique o código MAX10EMCASACOMCECILIA, de até 10% OFF, no carrinho.",
       "label": "Ir para a Max Titanium",
       "url": "https://www.maxtitanium.com.br/",
       "sponsored": true
@@ -311162,9 +311162,9 @@ const reviewsChunk2: unknown[] = [
         }
       },
       {
-        "heading": "Cupom MAX10EMCASACOMCECILIA: até 10%, conforme o produto",
+        "heading": "Cupom MAX10EMCASACOMCECILIA: até 10% OFF e como aplicar",
         "paragraphs": [
-          "O [cupom Max Titanium](/cupons/max-titanium) dá até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento, e o percentual varia por produto. No teste de novembro, ele deu 2% nas três versões: o refil de 3 kg foi de R$ 118,89 para R$ 116,51, o de 1,4 kg, de R$ 69,89 para R$ 68,49, e o “zero lactose”, de R$ 129,89 para R$ 127,29.",
+          "O [cupom Max Titanium](/cupons/max-titanium) dá até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento. No carrinho de novembro, o refil de 3 kg foi de R$ 118,89 para R$ 116,51, o de 1,4 kg, de R$ 69,89 para R$ 68,49, e o “zero lactose”, de R$ 129,89 para R$ 127,29.",
           "Conta nossa, com esses valores do carrinho: 100 g de proteína saem a R$ 36,55 no 3 kg, R$ 46,04 no 1,4 kg e R$ 49,92 no “zero lactose”. A ordem do quadro não muda. Para colar o código: carrinho, “Adicionar cupom de desconto”, campo Código, “Adicionar”; o desconto aparece na linha Descontos do resumo. As contas do quadro de preço ficam sem cupom."
         ]
       },
@@ -311349,11 +311349,11 @@ const reviewsChunk2: unknown[] = [
               "R$ 2,94"
             ]
           ],
-          "caption": "Preços de cartão de 22/11, sem Pix; entre parênteses, o preço de lista. Porções da tabela nutricional de cada produto. O cupom deu 2% nos dois: R$ 78,30 no 2Hot e R$ 88,09 no Shot Dry."
+          "caption": "Preços de cartão de 22/11, sem Pix; entre parênteses, o preço de lista. Porções da tabela nutricional de cada produto. Com o cupom: R$ 78,30 no 2Hot e R$ 88,09 no Shot Dry."
         },
         "postParagraphs": [
           "O 2Hot sai R$ 0,58 mais barato por porção que o Shot Dry, e tem 5 mg a menos de cafeína por porção. A conta é por porção de cada rótulo, não por efeito: o 2Hot rende mais porções na embalagem, e o Shot Dry tem uma porção só por dia na ficha. Pelo uso da ficha, são duas porções por dia no 2Hot, R$ 4,84, contra uma no Shot Dry, R$ 3,00.",
-          "O código MAX10EMCASACOMCECILIA dá até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento, e o percentual varia por produto. No teste de novembro, o cupom deu 2% no 2Hot e no Shot Dry, e a ordem não muda: R$ 2,37 contra R$ 2,94 por porção, e R$ 4,75 contra R$ 2,94 por dia. Para colar: carrinho, “Adicionar cupom de desconto”, campo Código, “Adicionar”. As regras estão na página do [cupom Max Titanium](/cupons/max-titanium)."
+          "O código MAX10EMCASACOMCECILIA dá até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento. Com o código no carrinho de novembro, a ordem não muda: R$ 2,37 contra R$ 2,94 por porção, e R$ 4,75 contra R$ 2,94 por dia. Para colar: carrinho, “Adicionar cupom de desconto”, campo Código, “Adicionar”. As regras estão na página do [cupom Max Titanium](/cupons/max-titanium)."
         ]
       },
       {
@@ -311411,7 +311411,7 @@ const reviewsChunk2: unknown[] = [
     "pros": [],
     "cons": [],
     "cta": {
-      "text": "Veja os termogênicos na loja oficial da Max Titanium e aplique MAX10EMCASACOMCECILIA no carrinho. O desconto é de até 10% e varia por produto.",
+      "text": "Veja os termogênicos na loja oficial da Max Titanium e aplique MAX10EMCASACOMCECILIA no carrinho. O desconto é de até 10% OFF.",
       "label": "Ir para a Max Titanium",
       "url": "https://www.maxtitanium.com.br/",
       "sponsored": true
@@ -311465,7 +311465,7 @@ const reviewsChunk2: unknown[] = [
       ],
       "skipIf": [
         "Passe nos kits que custam o mesmo que os avulsos se você quer outro sabor ou tamanho: o avulso dá a mesma conta com mais escolha.",
-        "Passe no kit com Top Whey 3W + Sabor se vai usar o cupom: o avulso desse whey recebeu 8,9% no teste de novembro e a vantagem do kit some.",
+        "Passe no kit com Top Whey 3W + Sabor se vai usar o cupom: com o código, o avulso desse whey fica mais barato e a vantagem do kit some.",
         "Passe no kit se o seu pedido não chega ao frete grátis da sua região: o kit não muda essa regra, o valor do pedido muda."
       ]
     },
@@ -311647,10 +311647,10 @@ const reviewsChunk2: unknown[] = [
         }
       },
       {
-        "heading": "Cupom nos kits e nos avulsos: o que o carrinho deu",
+        "heading": "Cupom nos kits e nos avulsos: o que o carrinho mostrou",
         "paragraphs": [
-          "O código MAX10EMCASACOMCECILIA dá até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento, e o percentual varia por produto. No teste de novembro, o desconto foi de 2% nos kits de Whey Pro 1 kg com Creatina 500 g (R$ 159,80 para R$ 156,60), de Creatina 500 g com Hórus de brinde (R$ 69,90 para R$ 68,50) e de Creatina 300 g com Shot Dry (R$ 149,78 para R$ 146,78), e de 8,9% no Kit 2x Whey Pro 1 kg (R$ 189,90 para R$ 173,08).",
-          "Conta nossa, com o carrinho: o Whey Pro 1 kg avulso foi de R$ 109,90 para R$ 100,17 (8,9%) e a Creatina 500 g, de R$ 69,90 para R$ 68,50 (2%). Os dois somam R$ 168,67 contra R$ 156,60 do kit: com o cupom, a economia do kit cai de R$ 20,00 para R$ 12,07, e ele segue mais barato. Quem mais ganha com o cupom é o whey avulso: o Top Whey 3W + Sabor e o Whey Blend também deram 8,9%. Simulação, sem teste: se o kit de Top Whey 3W + Sabor com Creatina 300 g desse 2%, sairia a R$ 234,12, contra R$ 230,95 dos avulsos com cupom (R$ 172,25 e R$ 58,70).",
+          "O código MAX10EMCASACOMCECILIA dá até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento. No carrinho de novembro, o kit de Whey Pro 1 kg com Creatina 500 g foi de R$ 159,80 para R$ 156,60, o de Creatina 500 g com Hórus de brinde, de R$ 69,90 para R$ 68,50, o de Creatina 300 g com Shot Dry, de R$ 149,78 para R$ 146,78, e o Kit 2x Whey Pro 1 kg, de R$ 189,90 para R$ 173,08.",
+          "Conta nossa, com o carrinho: o Whey Pro 1 kg avulso foi de R$ 109,90 para R$ 100,17 e a Creatina 500 g, de R$ 69,90 para R$ 68,50. Os dois somam R$ 168,67 contra R$ 156,60 do kit: com o cupom, a economia do kit cai de R$ 20,00 para R$ 12,07, e ele segue mais barato. Quem mais ganha com o cupom é o whey avulso, como o Top Whey 3W + Sabor (de R$ 189,00 para R$ 172,25) e o Whey Blend.",
           "Para colar o código: carrinho, “Adicionar cupom de desconto”, campo Código, “Adicionar”; o desconto aparece na linha Descontos do resumo. As regras estão em [cupom Max Titanium](/cupons/max-titanium), e o guia de [como usar o cupom](/reviews/cupom-max-titanium-como-usar) explica o carrinho."
         ]
       },
@@ -311708,7 +311708,7 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "Quer whey e creatina juntos: o kit de Whey Pro 1 kg com Creatina 500 g é o que mais economiza na conta de hoje.",
           "Já ia comprar a creatina de 500 g e usa pré-treino: o kit com o Hórus de 150 g de brinde sai pelo preço da creatina.",
-          "Quer dois wheys iguais: o Kit 2x Whey Pro 1 kg sai por menos que os dois avulsos, e o cupom deu 8,9% nele.",
+          "Quer dois wheys iguais: o Kit 2x Whey Pro 1 kg sai por menos que os dois avulsos, e o cupom também vale nele.",
           "Quer outro whey da linha, outro sabor ou outro tamanho: compre avulso. Nos kits iguais à soma, o avulso dá a mesma conta.",
           "Mora fora do Sudeste: some o pedido inteiro antes de decidir, porque o frete grátis depende do valor do carrinho.",
           "Dúvida sobre dose, alergênicos ou uso: leia o rótulo da embalagem que chegar e fale com médico ou nutricionista."
@@ -311731,7 +311731,7 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "Qual é o cupom da Max Titanium? É o MAX10EMCASACOMCECILIA, com até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento. Cole no carrinho, em “Adicionar cupom de desconto”, no campo Código. As regras estão no [cupom Max Titanium](/cupons/max-titanium).",
           "Kit Max Titanium é mais barato que comprar separado? Em seis combinações de whey e creatina, sim; a diferença de cada uma está na primeira tabela. Em outros kits, a soma dos avulsos dá o mesmo valor. A conta usa o avulso do dia, não o preço riscado.",
-          "O cupom vale no kit? Vale. No teste de novembro, o carrinho aplicou 2% nos kits de whey com creatina e de creatina com pré-treino e 8,9% no Kit 2x Whey Pro; confira no resumo do pedido.",
+          "O cupom vale no kit? Vale. No carrinho de novembro, o código entrou nos kits de whey com creatina, de creatina com pré-treino e no Kit 2x Whey Pro; confira o valor no resumo do pedido.",
           "O kit tem frete grátis? O frete grátis depende do valor do pedido na sua região, depois do cupom. O kit não muda a regra, e a tabela de mínimos está no guia.",
           "Tem kit com BCAA? Não. Nenhum kit da Max tem BCAA, e não há um kit chamado completo com whey, creatina e BCAA. Monte o carrinho com os avulsos.",
           "O kit com Hórus de brinde cobra o Hórus? Não. O carrinho mostrou para o kit o mesmo preço da creatina de 500 g sozinha. Confira o sabor e o total antes de pagar."
@@ -311905,9 +311905,9 @@ const reviewsChunk2: unknown[] = [
         }
       },
       {
-        "heading": "Cupom MAX10EMCASACOMCECILIA: até 10%, por produto",
+        "heading": "Cupom MAX10EMCASACOMCECILIA: até 10% OFF e como aplicar",
         "paragraphs": [
-          "O código MAX10EMCASACOMCECILIA dá até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento, e o percentual varia por produto. No BCAA o percentual foi menor: no teste de novembro, o BCAA 2400 de 200 cápsulas e o 4:1:1 Drink foram os dois de R$ 99,88 para R$ 97,88, 2%.",
+          "O código MAX10EMCASACOMCECILIA dá até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento. No carrinho de novembro, o BCAA 2400 de 200 cápsulas e o 4:1:1 Drink foram os dois de R$ 99,88 para R$ 97,88 com o código.",
           "Conta nossa, com esse valor: a porção sai a R$ 1,96 nas cápsulas e a R$ 2,45 no pó, e o grama declarado, a R$ 0,82 nos dois, então o empate do quadro se mantém. Os potes de 60 e de 100 cápsulas não entraram no teste: o resumo do pedido mostra o desconto real. Para colar o código: carrinho, “Adicionar cupom de desconto”, campo Código, “Adicionar”. As regras estão em [cupom Max Titanium](/cupons/max-titanium)."
         ]
       },
@@ -311941,7 +311941,7 @@ const reviewsChunk2: unknown[] = [
           "O que a tabela do BCAA declara? A porção, os três aminoácidos em miligramas e, nas cápsulas, nenhuma quantidade significativa de calorias ou carboidratos. O pó declara 15 kcal, 3,7 g de carboidratos e vitamina B6.",
           "Qual a porção do BCAA Max Titanium? Quatro cápsulas (2,4 g) no 2400 e um dosador de 7 g no 4:1:1. Quantidade por dia, para quem tem condição de saúde, é com médico ou nutricionista.",
           "Qual pote de BCAA 2400 custa menos por porção? O de 200 cápsulas, no preço de cartão do quadro; depois vem o de 100.",
-          "O cupom dá 10% no BCAA? Dá até 10%, conforme o produto. No teste de novembro, o carrinho deu 2% no BCAA 2400 de 200 cápsulas e no 4:1:1 Drink."
+          "O cupom vale no BCAA? Sim: o MAX10EMCASACOMCECILIA dá até 10% OFF e entra no BCAA 2400 e no 4:1:1 Drink. A linha Descontos do carrinho mostra o valor antes de pagar."
         ]
       }
     ]
