@@ -601,6 +601,23 @@
     "officialSourceUrl": "https://www.yesstyle.com/en/help/section.html/hsi.2914",
     "affiliateUrl": "https://ystyle.co/rQYQv",
     "membersOnly": true,
+    "status": "expired",
+    "regions": ["GLOBAL"]
+  },
+  {
+    "id": "cyber26-promo",
+    "code": "CYBER26",
+    "type": "coupon",
+    "discount": {
+      "kind": "percentage",
+      "value": 15
+    },
+    "startsAt": "2026-11-30",
+    "expiresAt": "2026-12-01",
+    "verifiedAt": "2026-11-30",
+    "officialSourceUrl": "https://www.yesstyle.com/en/help/section.html/hsi.2917",
+    "affiliateUrl": "https://ystyle.co/rQYQv",
+    "membersOnly": true,
     "status": "active",
     "regions": ["GLOBAL"]
   }
