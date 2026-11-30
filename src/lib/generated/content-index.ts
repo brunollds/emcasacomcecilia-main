@@ -100900,10 +100900,10 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Preço depois do cupom",
         "paragraphs": [
-          "O cupom da Black Skull é fixo: 10% em qualquer item. O da Max Titanium varia por produto, e a tabela usa o desconto que o carrinho deu no teste de novembro em cada item. Mesmo com o cupom, o Whey 80% HD e o Creator seguem como os menores custos da comparação."
+          "O cupom da Black Skull é fixo: 10% em qualquer item. O da Max Titanium dá até 10% OFF, e a tabela usa o preço que o carrinho mostrou em novembro para cada item. Mesmo com o cupom, o Whey 80% HD e o Creator seguem como os menores custos da comparação."
         ],
         "comparisonTable": {
-          "caption": "Preço por 100 g de proteína e por dose depois do cupom. Black Skull: 10% sobre o preço do site. Max Titanium: o desconto que o carrinho deu no teste de novembro, de 2% a 8,9% nos itens testados. As contas são nossas.",
+          "caption": "Preço por 100 g de proteína e por dose depois do cupom. Black Skull: 10% sobre o preço do site. Max Titanium: o preço que o carrinho mostrou com o código em novembro. As contas são nossas.",
           "headers": [
             "Produto",
             "Desconto do cupom",
@@ -100925,19 +100925,19 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "Max Titanium Whey Pro 1 kg",
-              "8,9%",
+              "até 10% OFF",
               "R$ 100,17",
               "R$ 26,71 por 100 g de proteína"
             ],
             [
               "Max Titanium Top Whey 3W Mais Sabor 900 g",
-              "8,9%",
+              "até 10% OFF",
               "R$ 172,25",
               "R$ 30,62 por 100 g de proteína"
             ],
             [
               "Max Titanium 100% Whey refil 900 g",
-              "2%",
+              "até 10% OFF",
               "R$ 192,44",
               "R$ 30,55 por 100 g de proteína"
             ],
@@ -100949,13 +100949,13 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "Max Titanium Creatina 500 g",
-              "2%",
+              "até 10% OFF",
               "R$ 68,50",
               "R$ 0,69 por dose"
             ],
             [
               "Max Titanium Creatina 300 g",
-              "2%",
+              "até 10% OFF",
               "R$ 58,70",
               "R$ 0,98 por dose"
             ]
@@ -100983,7 +100983,7 @@ const reviewsChunk0: unknown[] = [
             [
               "Desconto",
               "10% em todo o site",
-              "até 10%: no teste de novembro, 8,9% em alguns itens e 2% na maioria"
+              "até 10% OFF"
             ],
             [
               "Soma com promoção",
@@ -101009,7 +101009,7 @@ const reviewsChunk0: unknown[] = [
         },
         "postParagraphs": [
           "**Black Skull: 10% fixo.** O **CECILIA10** tira 10% de qualquer item, inclusive dos que já estão em promoção. Com ele, o Whey 100% HD de 900 g sai de R$ 133,22 por R$ 119,90, e o Creator 300 g, de R$ 29,90 por R$ 26,91. Num carrinho de R$ 364,33 com itens em promoção, o total saiu por R$ 327,89: R$ 36,44 de desconto, 10% em todos os itens. O passo a passo está em [Cupom Black Skull CECILIA10: como usar os 10% em todo o site](/reviews/cupom-black-skull-como-usar), e o código fica no [cupom Black Skull](/cupons/black-skull).",
-          "**Max Titanium: até 10%, mais o Pix.** O **MAX10EMCASACOMCECILIA** chega a até 10%, mas o percentual varia por produto, e o carrinho mostra o valor de cada item. No teste de novembro, ele deu 8,9% no Top Whey 3W Mais Sabor (R$ 16,75 de desconto sobre R$ 189,00) e no Whey Pro, e 2% na maioria dos outros itens, como o 100% Whey, o IsoWhey e as creatinas. O passo a passo está em [Cupom Max Titanium MAX10EMCASACOMCECILIA: como usar o desconto de 10%](/reviews/cupom-max-titanium-como-usar), e o código fica no [cupom Max Titanium](/cupons/max-titanium). No Pix e no boleto, a loja anuncia **até 5%** a mais, que soma com o cupom.",
+          "**Max Titanium: até 10%, mais o Pix.** O **MAX10EMCASACOMCECILIA** chega a até 10% OFF, e o carrinho mostra o valor de cada item. No Top Whey 3W Mais Sabor, por exemplo, o preço foi de R$ 189,00 para R$ 172,25. O passo a passo está em [Cupom Max Titanium MAX10EMCASACOMCECILIA: como usar o desconto de 10%](/reviews/cupom-max-titanium-como-usar), e o código fica no [cupom Max Titanium](/cupons/max-titanium). No Pix e no boleto, a loja anuncia **até 5%** a mais, que soma com o cupom.",
           "**O cupom pode tirar o frete grátis.** Nas duas lojas, o mínimo do frete grátis conta depois dos descontos. Se o cupom deixar o carrinho abaixo do mínimo da sua região, o frete passa a ser cobrado. Perto do limite, confira o total no carrinho antes de pagar."
         ],
         "links": [
@@ -101047,7 +101047,7 @@ const reviewsChunk0: unknown[] = [
           "Qual whey é melhor, Black Skull ou Max Titanium? Depende do critério. Mais proteína por dose é o Top Whey 3W + Performance (32 g) ou o Whey 3W Core (31 g); menor preço por 100 g de proteína é o Whey 80% HD da Black Skull.",
           "Black Skull é brasileira? É da Integralmédica? É brasileira, da GDS Grow Dietary Supplements do Brasil, em Embu das Artes (SP). Nenhuma fonte oficial liga a marca à Integralmédica.",
           "Max Titanium é brasileira? Sim. A marca é do Grupo Supley, o mesmo da Probiótica e da Dr. Peanut.",
-          "Whey Max Titanium vale a pena? O 100% Whey dá 21 g de proteína em 30 g, a R$ 7,01 por dose no pote e R$ 6,55 no refil. O cupom deu 2% nele no teste de novembro, e o Pix soma até 5% a mais; se compensa depende do critério que pesa para você.",
+          "Whey Max Titanium vale a pena? O 100% Whey dá 21 g de proteína em 30 g, a R$ 7,01 por dose no pote e R$ 6,55 no refil. O cupom de até 10% OFF vale nele, e o Pix soma até 5% a mais; se compensa depende do critério que pesa para você.",
           "Creatina Max Titanium vale a pena? A de 300 g dá 5 g de creatina por dose a R$ 1,00, e a Creapure, a R$ 2,80. Na Black Skull, o Creator sai a R$ 0,50 a dose, ou R$ 0,40 no refil.",
           "Qual a melhor creatina da Black Skull? Para quem quer só creatina, o Creator ou a Creatine sem sabor, com um ingrediente só. A Creatine Turbo leva maltodextrina.",
           "Os cupons somam com promoção e com Pix? Os dois somam com as promoções das lojas. Na Max Titanium, o cupom soma também com o desconto de até 5% do Pix e do boleto; a Black Skull não anuncia desconto no Pix.",
@@ -101525,65 +101525,55 @@ const reviewsChunk0: unknown[] = [
           "O cupom muda pouco a ordem dos preços. A Max segue na frente no concentrado e no 3W, e a Hiper, da Probiótica, segue à frente do Whey Pro na entrada. No blend, os dois ficam a centavos um do outro."
         ],
         "comparisonTable": {
-          "caption": "Preço por 100 g de proteína depois do cupom, com o desconto que o carrinho deu em cada item no teste de novembro. Item sem teste próprio usa o desconto de 2% que o cupom deu nos demais wheys da mesma loja. Conta nossa.",
+          "caption": "Preço por 100 g de proteína depois do cupom, pelo carrinho no teste de novembro. Conta nossa.",
           "headers": [
             "Produto",
-            "Desconto do cupom",
             "Preço depois do cupom",
             "Conta depois do cupom"
           ],
           "rows": [
             [
               "Concentrado refil: Max Titanium 100% Whey",
-              "2%",
               "R$ 192,44",
               "R$ 30,55 por 100 g de proteína"
             ],
             [
               "Concentrado refil: Probiótica 100% Pure Whey",
-              "2%",
               "R$ 230,94",
               "R$ 38,49 por 100 g de proteína"
             ],
             [
               "3W: Max Titanium Top Whey 3W + Performance",
-              "2%",
               "R$ 268,08",
               "R$ 37,23 por 100 g de proteína"
             ],
             [
               "3W: Probiótica 3 Whey Protein",
-              "2%",
               "R$ 268,08",
               "R$ 39,72 por 100 g de proteína"
             ],
             [
               "Blend: Max Titanium Whey Blend",
-              "8,9%",
               "R$ 72,00",
               "R$ 12,80 por 100 g de proteína"
             ],
             [
               "Blend: Probiótica Iso Protein Blend",
-              "7%",
               "R$ 73,47",
               "R$ 13,06 por 100 g de proteína"
             ],
             [
               "Entrada: Max Titanium Whey Pro 1 kg",
-              "8,9%",
               "R$ 100,17",
               "R$ 26,71 por 100 g de proteína"
             ],
             [
               "Entrada: Probiótica Hiper 100% Whey",
-              "7%",
               "R$ 116,16",
               "R$ 22,45 por 100 g de proteína"
             ],
             [
               "Zero lactose: Probiótica 100% Pure Whey Zero Lactose",
-              "2%",
               "R$ 237,13",
               "R$ 37,64 por 100 g de proteína"
             ]
@@ -101593,7 +101583,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Cupom, Pix e frete em cada loja",
         "paragraphs": [
-          "Cada loja tem o próprio código da parceria. Os dois dão **até 10%**: o percentual real varia por produto, e o carrinho mostra quanto cada item recebeu. No teste de novembro, foi de 2% a 8,9% na Max e de 2% a 7% na Probiótica. Os dois valem em todas as formas de pagamento, para conta nova e antiga, e somam com as promoções do site."
+          "Cada loja tem o próprio código da parceria. Os dois dão **até 10% OFF**, e o carrinho mostra o valor antes de pagar. Os dois valem em todas as formas de pagamento, para conta nova e antiga, e somam com as promoções do site."
         ],
         "comparisonTable": {
           "caption": "Condições dos cupons de cada loja e exemplos de desconto no carrinho.",
@@ -110070,7 +110060,7 @@ const reviewsChunk0: unknown[] = [
           "caption": "Preços do cartão nos sites oficiais, sem frete nem cupom; os da Max foram conferidos em novembro."
         },
         "postParagraphs": [
-          "No Pix, a Growth continua abaixo do 3W: R$ 26,34 contra R$ 36,85 por 100 g de proteína. Conta nossa, pelo carrinho de novembro: o cupom deu 2% no Top Whey 3W + Performance, e o 3W cai de R$ 37,99 para R$ 37,23 no cartão, ainda bem acima da Growth.",
+          "No Pix, a Growth continua abaixo do 3W: R$ 26,34 contra R$ 36,85 por 100 g de proteína. Conta nossa, pelo carrinho de novembro: com o cupom, o 3W cai de R$ 37,99 para R$ 37,23 no cartão, ainda bem acima da Growth.",
           "A dose muda de uma loja para a outra, por isso a conta certa é por 100 g de proteína, e não pelo preço do pote. As porções são as da tabela: a Growth diz \"cerca de 33\" em 1 kg. No 3W, a conta usa 22,5 doses (900 g ÷ 40 g), que dão 720 g de proteína; a tabela arredonda para \"cerca de 23\".",
           "O Top Whey 3W + Performance mistura WPC, isolado e hidrolisado e entrega mais proteína por dose, mas sai mais caro por 100 g de proteína. A comparação da Max com a Probiótica está em [Max Titanium ou Probiótica](/reviews/max-titanium-ou-probiotica)."
         ],
@@ -110100,7 +110090,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Whey concentrado: 100% Whey Refil da Max ou Whey Concentrado da Growth",
         "paragraphs": [
-          "No par direto, os dois têm só WPC em dose de 30 g, e a Growth sai mais barata por 100 g. No Pix, a Growth custa R$ 26,34 e o [100% Whey Refil](https://www.maxtitanium.com.br/100-whey-refil-900g/p) da Max, R$ 30,24: R$ 3,90 de diferença. O cupom deu 2% no Refil no teste de novembro, e a Max cai de R$ 31,17 para R$ 30,55 no cartão, ainda R$ 1,29 acima do cartão da Growth (R$ 29,26).",
+          "No par direto, os dois têm só WPC em dose de 30 g, e a Growth sai mais barata por 100 g. No Pix, a Growth custa R$ 26,34 e o [100% Whey Refil](https://www.maxtitanium.com.br/100-whey-refil-900g/p) da Max, R$ 30,24: R$ 3,90 de diferença. No carrinho de novembro, com o cupom, a Max cai de R$ 31,17 para R$ 30,55 no cartão, ainda R$ 1,29 acima do cartão da Growth (R$ 29,26).",
           "Na Growth, o sabor Natural entrega 1 g a mais de proteína por dose pelo mesmo preço do pote: R$ 25,24 por 100 g no Pix, sem cupom. Quem compra pelo menor custo por grama prefere o Natural."
         ]
       },
@@ -110136,7 +110126,7 @@ const reviewsChunk0: unknown[] = [
           "caption": "Preços do cartão nos sites oficiais, sem frete nem cupom."
         },
         "postParagraphs": [
-          "No cartão, a Max fica abaixo da Growth. No Pix, a Growth sai mais barata: R$ 39,27 contra R$ 40,56 por 100 g de proteína. O cupom deu 2% no IsoWhey no teste de novembro (R$ 319,66 no carrinho), e a conta da Max cai para R$ 40,98 no cartão: abaixo da Growth no cartão e R$ 1,71 acima dela no Pix. A Growth declara 116 kcal e 2 g de carboidratos por dose; a Max, 118 kcal e 2,3 g, com 0,7 g de açúcares totais. A lista da Growth traz proteína de soro do leite isolada e lecitina, e a página informa derivados de leite e de soja, lactose e ausência de glúten."
+          "No cartão, a Max fica abaixo da Growth. No Pix, a Growth sai mais barata: R$ 39,27 contra R$ 40,56 por 100 g de proteína. No carrinho de novembro, o IsoWhey saiu a R$ 319,66 com o cupom, e a conta da Max cai para R$ 40,98 no cartão: abaixo da Growth no cartão e R$ 1,71 acima dela no Pix. A Growth declara 116 kcal e 2 g de carboidratos por dose; a Max, 118 kcal e 2,3 g, com 0,7 g de açúcares totais. A lista da Growth traz proteína de soro do leite isolada e lecitina, e a página informa derivados de leite e de soja, lactose e ausência de glúten."
         ],
         "images": [
           {
@@ -110209,7 +110199,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Pelo preço de tabela e sem cupom, o pote de 500 g da Max, a R$ 13,98 por 100 g, é a menor conta por grama, e a Max de 300 g (R$ 19,97) também fica abaixo do refil da Growth (R$ 20,92). O pote de 500 g da Max, no cartão, fica abaixo até do Pix de outubro do refil da Growth (R$ 14,98). O cupom deu 2% na creatina no teste de novembro: o pote de 500 g cai para R$ 13,70 e a Max de 300 g, para R$ 19,57. A de 300 g continua acima da Growth de 250 g no Pix de outubro (R$ 17,96), que tem a mesma dose de 5 g. O Pix da Growth muda com as promoções da loja, então compare o Pix das duas no carrinho antes de comprar.",
+          "Pelo preço de tabela e sem cupom, o pote de 500 g da Max, a R$ 13,98 por 100 g, é a menor conta por grama, e a Max de 300 g (R$ 19,97) também fica abaixo do refil da Growth (R$ 20,92). O pote de 500 g da Max, no cartão, fica abaixo até do Pix de outubro do refil da Growth (R$ 14,98). No carrinho de novembro, com o cupom, o pote de 500 g cai para R$ 13,70 e a Max de 300 g, para R$ 19,57. A de 300 g continua acima da Growth de 250 g no Pix de outubro (R$ 17,96), que tem a mesma dose de 5 g. O Pix da Growth muda com as promoções da loja, então compare o Pix das duas no carrinho antes de comprar.",
           "A Max Titanium também vende a [Creatina Creapure 250 g](https://www.maxtitanium.com.br/creatina-creapure-250g/p), e a loja declara o selo Creapure. A página da Growth não declara o selo, e por isso ele fica fora da tabela: por grama, a Creapure custa cerca de 3 vezes a creatina da Growth (R$ 54,28 contra R$ 17,96 no Pix de outubro). A diferença é de preço, não de dose.",
           "A [creatina 7Belo](https://www.maxtitanium.com.br/creatina-7belo/p) da Max, com sabor, fica fora desta tabela e aparece contra a gummy da Growth em [Alternativas à creatina da Growth](/reviews/alternativas-a-creatina-da-growth)."
         ],
@@ -110282,7 +110272,7 @@ const reviewsChunk0: unknown[] = [
           "caption": "Preços do cartão nos sites oficiais, sem frete nem cupom."
         },
         "postParagraphs": [
-          "No Pix, as contas ficam em R$ 12,17 (1,4 kg) e R$ 9,81 (3 kg) na Max e em R$ 14,88 e R$ 15,04 na Growth. O cupom deu 2% nos dois refis da Max no teste de novembro: no cartão, a conta cai para R$ 12,30 e R$ 9,91, e a Growth segue acima mesmo no Pix.",
+          "No Pix, as contas ficam em R$ 12,17 (1,4 kg) e R$ 9,81 (3 kg) na Max e em R$ 14,88 e R$ 15,04 na Growth. No carrinho de novembro, com o cupom, a conta no cartão cai para R$ 12,30 e R$ 9,91, e a Growth segue acima mesmo no Pix.",
           "As contas são aproximadas, porque cada embalagem informa \"cerca de\" porções. O Mass Titanium declara 11 g de açúcar adicionado por porção, e a loja indica o produto para maiores de 19 anos. O TOP Hipercalórico 1 kg da Growth, fora da tabela, tem 344 kcal por porção de 90,5 g e sai a R$ 20,32 por 1.000 kcal no Pix."
         ],
         "images": [
@@ -110337,7 +110327,7 @@ const reviewsChunk0: unknown[] = [
           "rows": [
             [
               "Cupom",
-              "MAX10EMCASACOMCECILIA: até 10% OFF; no teste de novembro, 2% na maioria dos itens e 8,9% em alguns",
+              "MAX10EMCASACOMCECILIA: até 10% OFF",
               "nenhum cupom nosso"
             ],
             [
@@ -110347,7 +110337,7 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "Pagamento",
-              "Todas as formas de pagamento; o site anuncia Pix e boleto com até 5% de desconto (cerca de 3% nos produtos desta comparação) e parcelamento que varia por produto",
+              "Todas as formas de pagamento; o site anuncia Pix e boleto com até 5% de desconto (cerca de 3% nos produtos desta comparação) e parcelamento que depende do produto",
               "Pix e boleto abaixo do preço de tabela, em valor que varia com as promoções da loja"
             ],
             [
@@ -110359,7 +110349,7 @@ const reviewsChunk0: unknown[] = [
         },
         "postParagraphs": [
           "O MAX10EMCASACOMCECILIA vale no site oficial e no aplicativo da Max, em todas as formas de pagamento, e soma com as promoções do site. No carrinho, clique em “Adicionar cupom de desconto”, digite o código no campo “Código” e clique em “Adicionar”. O desconto aparece na linha “Descontos” do resumo.",
-          "No teste de novembro, o cupom ligou duas promoções da loja: 2% em produtos selecionados, em todos os itens testados, e mais 7% em alguns, o que dá 8,9% no [Top Whey 3W + Sabor](https://www.maxtitanium.com.br/top-whey-3w-mais-sabor-900g/p). Todos os itens desta comparação que entraram no teste deram 2%. Por isso o texto diz “até 10%” e as contas usam o percentual de cada item; item fora do teste tem desconto que varia por produto e aparece no carrinho. As contas com cupom partem do preço do cartão, a base em que o carrinho o mediu; o Pix e o cupom juntos não foram medidos. O passo a passo está em [como usar o cupom da Max Titanium](/reviews/cupom-max-titanium-como-usar), e o código fica na página do [cupom Max Titanium](/cupons/max-titanium).",
+          "O código dá até 10% OFF, e a linha “Descontos” do carrinho mostra o valor de cada item antes de pagar. As contas com cupom partem do preço do cartão, a base em que o carrinho o mediu; o Pix e o cupom juntos não foram medidos. O passo a passo está em [como usar o cupom da Max Titanium](/reviews/cupom-max-titanium-como-usar), e o código fica na página do [cupom Max Titanium](/cupons/max-titanium).",
           "Os valores de frete são os das políticas publicadas pelas lojas. O frete grátis é calculado no carrinho. Preço e estoque mudam: confira no carrinho."
         ]
       },
@@ -110367,7 +110357,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Para quem cada um faz sentido",
         "emphasis": "Pelos números da tabela, a Growth ganha no whey concentrado e, no Pix, também no isolado; a Max ganha no hipercalórico e na creatina de 500 g, com ou sem cupom.",
         "bullets": [
-          "**Quer o menor preço por 100 g de proteína no whey concentrado:** a Growth Whey Concentrado 1 kg, a R$ 26,34 no Pix, sem cupom. Com o cupom (2%), o Refil da Max sai a R$ 30,55 no cartão, acima do cartão da Growth (R$ 29,26).",
+          "**Quer o menor preço por 100 g de proteína no whey concentrado:** a Growth Whey Concentrado 1 kg, a R$ 26,34 no Pix, sem cupom. Com o cupom, o Refil da Max sai a R$ 30,55 no cartão, acima do cartão da Growth (R$ 29,26).",
           "**Quer o whey de soro do leite que é o par direto da Growth:** o [100% Whey Refil](https://www.maxtitanium.com.br/100-whey-refil-900g/p) da Max, a R$ 30,24 no Pix, contra R$ 26,34 da Growth.",
           "**Quer isolado e paga no Pix:** a Growth, a R$ 39,27 por 100 g de proteína, contra R$ 40,56 do [IsoWhey](https://www.maxtitanium.com.br/iso-whey-900g-max-titanium/p) no Pix e R$ 40,98 no cartão com o cupom.",
           "**Quer isolado e paga no cartão:** o IsoWhey 900 g da Max, a R$ 41,82 por 100 g de proteína (R$ 40,98 com o cupom), contra R$ 43,63 da Growth.",
@@ -125670,7 +125660,7 @@ const reviewsChunk0: unknown[] = [
         },
         "postParagraphs": [
           "Pelo peso, o pote de 1,8 kg da Dux rende 60 doses de 30 g. No 3W, a conta usa 22,5 doses (900 g ÷ 40 g), que dão 720 g de proteína; a tabela arredonda para \"cerca de 23\". WPC é a proteína concentrada do soro do leite; WPI, a isolada; WPH, a hidrolisada.",
-          "No Pix, o Refil sai a R$ 30,24 por 100 g de proteína, e o concentrado de 900 g da Dux, a R$ 58,41. Conta nossa, pelo carrinho de novembro: o cupom deu 2% no Refil, no 3W Performance e no IsoWhey, e no cartão o Refil cai de R$ 31,17 para R$ 30,55, o 3W, de R$ 37,99 para R$ 37,23, e o IsoWhey, de R$ 41,82 para R$ 40,98."
+          "No Pix, o Refil sai a R$ 30,24 por 100 g de proteína, e o concentrado de 900 g da Dux, a R$ 58,41. Conta nossa, pelo carrinho de novembro: com o cupom, no cartão o Refil cai de R$ 31,17 para R$ 30,55, o 3W, de R$ 37,99 para R$ 37,23, e o IsoWhey, de R$ 41,82 para R$ 40,98."
         ],
         "links": [
           {
@@ -125684,7 +125674,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Whey concentrado: 100% Whey Refil ou Whey Concentrado de 900 g",
         "paragraphs": [
           "Os dois são só proteína concentrada do soro do leite. A dose do [Refil](https://www.maxtitanium.com.br/100-whey-refil-900g/p) tem 21 g de proteína em 30 g de pó, segundo o rótulo da Max. A do concentrado da Dux tem 20 g em 30 g. Pelo Pix, o Refil sai a R$ 30,24 por 100 g de proteína, e o concentrado da Dux, a R$ 58,41: a diferença é de 48%.",
-          "O cupom deu 2% no Refil no teste de novembro: R$ 30,55 por 100 g de proteína no cartão, contra R$ 61,48 do concentrado da Dux no cartão.",
+          "No carrinho de novembro, o Refil saiu a R$ 30,55 por 100 g de proteína no cartão com o cupom, contra R$ 61,48 do concentrado da Dux no cartão.",
           "O Refil leva aromatizante, lecitina de soja e sucralose. O concentrado da Dux leva sucralose e acessulfame de potássio, e a página da Dux diz que ele é \"sem blends ou adição de outras proteínas\"."
         ],
         "images": [
@@ -125708,7 +125698,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Whey isolado: IsoWhey ou Whey Protein Isolado da Dux",
         "paragraphs": [
-          "O [IsoWhey de 900 g da Max](https://www.maxtitanium.com.br/iso-whey-900g-max-titanium/p) tem 26 g de proteína por dose, em 30 doses. Pelo Pix, sai a R$ 40,56 por 100 g de proteína, e R$ 40,98 no cartão com o cupom (2% no teste de novembro; R$ 41,82 sem ele). A lista de ingredientes do sabor Baunilha diz que ele não contém glúten.",
+          "O [IsoWhey de 900 g da Max](https://www.maxtitanium.com.br/iso-whey-900g-max-titanium/p) tem 26 g de proteína por dose, em 30 doses. Pelo Pix, sai a R$ 40,56 por 100 g de proteína, e R$ 40,98 no cartão com o cupom (R$ 41,82 sem ele). A lista de ingredientes do sabor Baunilha diz que ele não contém glúten.",
           "O Whey Protein Isolado de 900 g da Dux declara 24 g de proteína por dose, com porções de 29 g a 30 g conforme o sabor. A conta usa 30 g, o que dá 720 g de proteína no pote. Assim, sai a R$ 74,01 por 100 g no Pix, e R$ 77,90 no cartão. A diferença é de 45% no Pix. A página da Dux não declara o número de doses do isolado.",
           "A tabela da página do isolado da Dux traz \"contém glúten\" para os sabores. Confira o rótulo do pote antes de comprar."
         ],
@@ -125799,7 +125789,7 @@ const reviewsChunk0: unknown[] = [
         },
         "postParagraphs": [
           "A [creatina de 300 g da Max](https://www.maxtitanium.com.br/creatina-pote-300g/p) fica 9% abaixo da Dux de 300 g por grama, no Pix: R$ 18,67 contra R$ 20,55. O [pote de 500 g da Max](https://www.maxtitanium.com.br/creatine-pote-500g/p) fica 39% abaixo do de 600 g da Dux no cartão: R$ 13,98 contra R$ 22,98. O pote de 500 g da Max é o mais barato desta tabela por grama, com ou sem cupom.",
-          "O cupom deu 2% na creatina no teste de novembro: no cartão, a Max de 300 g cai de R$ 19,97 para R$ 19,57 por 100 g, e a de 500 g, de R$ 13,98 para R$ 13,70. As duas seguem abaixo da Dux no cartão."
+          "No carrinho de novembro, com o cupom, no cartão a Max de 300 g cai de R$ 19,97 para R$ 19,57 por 100 g, e a de 500 g, de R$ 13,98 para R$ 13,70. As duas seguem abaixo da Dux no cartão."
         ],
         "links": [
           {
@@ -125818,7 +125808,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Creapure contra Creapure",
         "paragraphs": [
           "As duas lojas declaram o selo Creapure. A [Creatina Creapure de 250 g da Max](https://www.maxtitanium.com.br/creatina-creapure-250g/p) tem dose de 5 g e 50 doses. A Dux vende a linha 100% Creapure de 300 g, com dose de 3 g, meio dosador, e 100 doses. A página da Dux diz que a creatina é \"100% Creapure\" e tem matéria-prima alemã.",
-          "Pelo Pix, a [Creapure da Max](https://www.maxtitanium.com.br/creatina-creapure-250g/p) sai a R$ 54,28 por 100 g, e a da Dux, a R$ 87,05. A diferença por grama é de 38%. O cupom deu 2% na Creapure no teste de novembro: R$ 54,84 por 100 g no cartão, contra R$ 55,96 sem ele. Por dose, a da Dux fica R$ 0,10 abaixo: R$ 2,61 contra R$ 2,71 no Pix, porque a dose dela é menor. A conta por grama não depende da dose, e por isso ela é a comparação que vale.",
+          "Pelo Pix, a [Creapure da Max](https://www.maxtitanium.com.br/creatina-creapure-250g/p) sai a R$ 54,28 por 100 g, e a da Dux, a R$ 87,05. A diferença por grama é de 38%. No carrinho de novembro, a Creapure saiu a R$ 54,84 por 100 g no cartão com o cupom, contra R$ 55,96 sem ele. Por dose, a da Dux fica R$ 0,10 abaixo: R$ 2,61 contra R$ 2,71 no Pix, porque a dose dela é menor. A conta por grama não depende da dose, e por isso ela é a comparação que vale.",
           "A tabela da Dux traz a linha \"contém glúten\" na creatina Creapure. Confira o rótulo."
         ]
       },
@@ -125926,8 +125916,8 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Cupom, frete e pagamento",
         "paragraphs": [
-          "O cupom MAX10EMCASACOMCECILIA dá até 10% OFF na Max, no site oficial e no aplicativo, em todas as formas de pagamento, e o percentual varia por produto. No carrinho, clique em “Adicionar cupom de desconto”, digite o código no campo “Código” e clique em “Adicionar”. O desconto aparece na linha “Descontos” do resumo.",
-          "No teste de novembro, o cupom ligou duas promoções da loja: 2% em produtos selecionados, em todos os itens testados, e mais 7% em alguns, o que dá 8,9% no [Top Whey 3W + Sabor](https://www.maxtitanium.com.br/top-whey-3w-mais-sabor-900g/p). Os wheys, as creatinas e a Creapure desta comparação deram 2%; o Multimax e o Shook ficaram fora do teste, e o desconto deles aparece no carrinho."
+          "O cupom MAX10EMCASACOMCECILIA dá até 10% OFF na Max, no site oficial e no aplicativo, em todas as formas de pagamento. No carrinho, clique em “Adicionar cupom de desconto”, digite o código no campo “Código” e clique em “Adicionar”. O desconto aparece na linha “Descontos” do resumo.",
+          "O Multimax e o Shook ficaram fora do teste de novembro, e o desconto deles aparece na linha “Descontos” do carrinho."
         ],
         "comparisonTable": {
           "headers": [
@@ -125938,7 +125928,7 @@ const reviewsChunk0: unknown[] = [
           "rows": [
             [
               "Cupom",
-              "MAX10EMCASACOMCECILIA: até 10% OFF; no teste de novembro, 2% na maioria dos itens e 8,9% em alguns",
+              "MAX10EMCASACOMCECILIA: até 10% OFF",
               "Nenhum cupom nosso"
             ],
             [
@@ -126019,7 +126009,7 @@ const reviewsChunk0: unknown[] = [
           "A Dux é boa marca? Esta comparação responde só pelo rótulo, pela fórmula que a Dux declara e pelo preço. A Dux diz que o concentrado é \"sem blends ou adição de outras proteínas\", com 20 g de proteína em 30 g. O de 900 g sai a R$ 61,48 por 100 g de proteína no cartão. Sabor, qualidade geral e avaliações de clientes ficam fora deste texto.",
           "A Dux tem cupom? Não oferecemos cupom da Dux: ela não é parceira do site, e o MAX10EMCASACOMCECILIA vale só na Max.",
           "A Dux tem Creapure? A Dux diz que a linha 100% Creapure usa creatina Creapure. A Max também declara o selo na [Creatina Creapure 250 g](https://www.maxtitanium.com.br/creatina-creapure-250g/p).",
-          "O cupom da Max vale em todas as formas de pagamento? Vale, segundo a página da loja. A conta com cupom deste texto usa o percentual medido no carrinho, sobre o preço do cartão.",
+          "O cupom da Max vale em todas as formas de pagamento? Vale, segundo a página da loja. A conta com cupom deste texto usa o valor medido no carrinho, sobre o preço do cartão.",
           "Os preços valem hoje? Eles mudam com as promoções. Confira no site de cada loja antes de comprar."
         ]
       }
@@ -126037,7 +126027,7 @@ const reviewsChunk0: unknown[] = [
     "pros": [],
     "cons": [],
     "cta": {
-      "text": "Veja os wheys, as creatinas, o multivitamínico e o pré-treino da Max Titanium comparados aqui e aplique o cupom MAX10EMCASACOMCECILIA no carrinho. Confira o percentual aplicado a cada item.",
+      "text": "Veja os wheys, as creatinas, o multivitamínico e o pré-treino da Max Titanium comparados aqui e aplique o cupom MAX10EMCASACOMCECILIA no carrinho. Confira o desconto de cada item na linha “Descontos”.",
       "label": "Ir para a Max Titanium",
       "url": "https://www.maxtitanium.com.br/",
       "sponsored": true
@@ -168440,9 +168430,9 @@ const reviewsChunk1: unknown[] = [
           "caption": "Baunilha, preços no cartão, sem frete nem cupom; a conta é o preço ÷ (porções × proteína por porção) × 100. O Whey Pro está em promoção de novembro."
         },
         "postParagraphs": [
-          "Conta nossa, pelo carrinho de novembro: o cupom deu 2% no Refil e no Pote e 8,9% no Whey Pro. Por 100 g de proteína, no cartão, o Refil cai para R$ 30,55, o Pote, para R$ 32,73 e o Whey Pro, para R$ 26,71. O cupom é da Max e o desconto varia por produto; este texto não traz cupom da Integralmédica. Por dose, no cartão, o Refil fica em R$ 6,55, o Pote em R$ 7,01 e o Whey Pro em R$ 4,40, porque a dose dele tem menos proteína; os pouches da Integralmédica ficam em R$ 7,57 (900 g) e R$ 6,73 (1,8 kg).",
+          "Conta nossa, pelo carrinho de novembro, com o cupom: por 100 g de proteína, no cartão, o Refil cai para R$ 30,55, o Pote, para R$ 32,73 e o Whey Pro, para R$ 26,71. O cupom é da Max; este texto não traz cupom da Integralmédica. Por dose, no cartão, o Refil fica em R$ 6,55, o Pote em R$ 7,01 e o Whey Pro em R$ 4,40, porque a dose dele tem menos proteína; os pouches da Integralmédica ficam em R$ 7,57 (900 g) e R$ 6,73 (1,8 kg).",
           "O Whey Pro é o pote mais barato da tabela, R$ 10,99 por 100 g de produto, e na promoção também o de menor preço por 100 g de proteína. A dose de 40 g traz 15 g de proteína e 18 g de açúcares, diz a tabela do rótulo, e sem a promoção, a R$ 126,20, ele volta a R$ 33,65 por 100 g de proteína, atrás do Refil. O pote de 900 g da Integralmédica, sem tabela nutricional na comparação, entra só pelo preço por 100 g de produto: R$ 26,67. Nos sabores chocolate e cookies and cream, a tabela da Integralmédica traz 20 g de proteína por porção: o pouch de 900 g sobe para R$ 37,83 por 100 g de proteína e o de 1,8 kg, para R$ 33,67.",
-          "Nos isolados, o [IsoWhey de 900 g da Max](https://www.maxtitanium.com.br/iso-whey-900g-max-titanium/p) custava R$ 326,18, com 26 g de proteína em 30 g e 30 porções: R$ 41,82 por 100 g de proteína, ou R$ 40,98 com o cupom (2% no teste de novembro). O Whey Protein Isolado de 900 g da Integralmédica custava R$ 483,00, R$ 53,67 por 100 g de produto contra R$ 36,24 do IsoWhey; a tabela dele não entra na comparação, então não há preço por 100 g de proteína. A comparação do IsoWhey com outro isolado está em [Max Titanium ou Growth](/reviews/max-titanium-ou-growth)."
+          "Nos isolados, o [IsoWhey de 900 g da Max](https://www.maxtitanium.com.br/iso-whey-900g-max-titanium/p) custava R$ 326,18, com 26 g de proteína em 30 g e 30 porções: R$ 41,82 por 100 g de proteína, ou R$ 40,98 com o cupom. O Whey Protein Isolado de 900 g da Integralmédica custava R$ 483,00, R$ 53,67 por 100 g de produto contra R$ 36,24 do IsoWhey; a tabela dele não entra na comparação, então não há preço por 100 g de proteína. A comparação do IsoWhey com outro isolado está em [Max Titanium ou Growth](/reviews/max-titanium-ou-growth)."
         ],
         "links": [
           {
@@ -168527,8 +168517,8 @@ const reviewsChunk1: unknown[] = [
           "caption": "Preços no cartão, sem frete nem cupom; comparação por 100 g de produto. Os preços da Max de 500 g e do pack são de novembro, e os demais são da leitura original."
         },
         "postParagraphs": [
-          "Sem cupom, a Integralmédica custa menos no tamanho de 300 g (R$ 16,67 contra R$ 19,97 por 100 g). A Max de 500 g fica abaixo dos dois potes dela, e no 1 kg o pack da Max, a R$ 11,98, fica abaixo do pouch da Integralmédica, a R$ 12,50. Conta nossa, pelo carrinho de novembro: o cupom deu 2% na creatina da Max, e a de 300 g vai a R$ 19,57, e a de 500 g, a R$ 13,70; o pack não entrou no teste, e o desconto dele aparece no carrinho. Mesmo com o cupom, a Max de 500 g fica acima do pouch de 1 kg da Integralmédica (R$ 13,70 contra R$ 12,50). Por dose declarada de 5 g, eram R$ 1,00 na Max de 300 g, R$ 0,70 na de 500 g e R$ 0,63 no pouch de 1 kg da Integralmédica.",
-          "Nas Creapure, a [Creatina Creapure de 250 g da Max](https://www.maxtitanium.com.br/creatina-creapure-250g/p) custava R$ 139,89, R$ 55,96 por 100 g, com dose de 5 g e 50 porções, e R$ 54,84 com o cupom (2% no teste de novembro); a ficha diz que a creatina é produzida na Alemanha pela Alzchem. A Creatina Creapure de 300 g da Integralmédica custava R$ 184,00, R$ 61,33 por 100 g. As duas marcas declaram o selo."
+          "Sem cupom, a Integralmédica custa menos no tamanho de 300 g (R$ 16,67 contra R$ 19,97 por 100 g). A Max de 500 g fica abaixo dos dois potes dela, e no 1 kg o pack da Max, a R$ 11,98, fica abaixo do pouch da Integralmédica, a R$ 12,50. Conta nossa, pelo carrinho de novembro: com o cupom, a creatina de 300 g da Max vai a R$ 19,57, e a de 500 g, a R$ 13,70; o pack não entrou no teste, e o desconto dele aparece no carrinho. Mesmo com o cupom, a Max de 500 g fica acima do pouch de 1 kg da Integralmédica (R$ 13,70 contra R$ 12,50). Por dose declarada de 5 g, eram R$ 1,00 na Max de 300 g, R$ 0,70 na de 500 g e R$ 0,63 no pouch de 1 kg da Integralmédica.",
+          "Nas Creapure, a [Creatina Creapure de 250 g da Max](https://www.maxtitanium.com.br/creatina-creapure-250g/p) custava R$ 139,89, R$ 55,96 por 100 g, com dose de 5 g e 50 porções, e R$ 54,84 com o cupom; a ficha diz que a creatina é produzida na Alemanha pela Alzchem. A Creatina Creapure de 300 g da Integralmédica custava R$ 184,00, R$ 61,33 por 100 g. As duas marcas declaram o selo."
         ],
         "links": [
           {
@@ -168546,7 +168536,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Cupom e onde comprar",
         "paragraphs": [
-          "O cupom da Max Titanium é o MAX10EMCASACOMCECILIA, com até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento. No carrinho, clique em “Adicionar cupom de desconto”, digite o código no campo “Código” e clique em “Adicionar”. No teste de novembro, o carrinho deu 2% no Refil, no Pote, no IsoWhey, nas creatinas de 300 g e 500 g e na Creapure, e 8,9% no Whey Pro; o percentual varia por produto, e o carrinho mostra o de cada item. As contas com cupom partem do preço do cartão, a base em que o carrinho o mediu. Este texto não traz cupom da Integralmédica. As regras e o passo a passo ficam na [página do cupom](/cupons/max-titanium). A loja oficial é a [Max Titanium](https://www.maxtitanium.com.br/)."
+          "O cupom da Max Titanium é o MAX10EMCASACOMCECILIA, com até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento. No carrinho, clique em “Adicionar cupom de desconto”, digite o código no campo “Código” e clique em “Adicionar”. A linha “Descontos” do carrinho mostra o valor abatido em cada item. As contas com cupom partem do preço do cartão, a base em que o carrinho o mediu. Este texto não traz cupom da Integralmédica. As regras e o passo a passo ficam na [página do cupom](/cupons/max-titanium). A loja oficial é a [Max Titanium](https://www.maxtitanium.com.br/)."
         ]
       },
       {
