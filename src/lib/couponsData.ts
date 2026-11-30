@@ -1555,7 +1555,7 @@ const STORE_COUPONS: Coupon[] = [
     lastVerified: '2026-11-29',
     testedAt: '2026-11-29',
     testNote:
-      'Em 29/11/2026, na Black Week, o EMCASACOMCECILIA deu os 15% nos itens que testamos no carrinho: a Tech T-Shirt, de R$ 114,00, saiu por R$ 96,90, e a Daily T-Shirt, masculina e feminina, de R$ 104,00, por R$ 88,40. No Compre e Ganhe, o Casaco Wingsuit, de R$ 499,00, saiu por R$ 424,15, e o The Perfect Top de brinde continuou a R$ 0,00.',
+      'Em 29/11/2026, na Black Week, o EMCASACOMCECILIA deu os 15% nos itens que testamos no carrinho: a Tech T-Shirt, de R$ 114,00, saiu por R$ 96,90, e a Daily T-Shirt, masculina e feminina, de R$ 104,00, por R$ 88,40. No Compre e Ganhe, o Casaco Wingsuit, de R$ 499,00, saiu por R$ 424,15, e o The Perfect Top de brinde continuou a R$ 0,00. Em 31/10/2026, uma Calça Pantalona InLounge do Outlet, de R$ 299,00 por R$ 179,00, saiu por R$ 152,15.',
     codeInstructions: [
       'Copie o código EMCASACOMCECILIA no card acima.',
       'Acesse a loja online da Insider pelo botão indicado: o link já leva o cupom para o carrinho.',
@@ -1589,7 +1589,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom EMCASACOMCECILIA está funcionando hoje?',
         answer:
-          'Sim. No teste mais recente, o EMCASACOMCECILIA aplicou os 15% em cada item do carrinho, inclusive na Camiseta Básica Tech Daily. A data e os valores do teste estão em "Como testamos o cupom", nesta página.',
+          'Sim. No teste mais recente, o EMCASACOMCECILIA aplicou os 15% nos itens que testamos, inclusive na Daily T-Shirt. A data e os valores do teste estão em "Como testamos o cupom", nesta página.',
       },
       {
         question: 'O cupom Insider vale na primeira compra? É melhor que o de boas-vindas?',
@@ -1614,7 +1614,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom acumula com produtos em promoção?',
         answer:
-          'Sim. Nos nossos testes, o EMCASACOMCECILIA deu os 15% numa calça do Outlet que já estava 40% mais barata, de R$ 179,00 por R$ 152,15, numa cueca em promoção e em kits com preço promocional. Lançamentos podem ficar de fora.',
+          'Sim. Nos nossos testes, o EMCASACOMCECILIA deu os 15% numa calça do Outlet que já estava 40% mais barata, de R$ 179,00 por R$ 152,15, e num Compre e Ganhe, em que o brinde continuou grátis. Lançamentos podem ficar de fora.',
       },
       {
         question: 'Tem cupom Insider na Black Friday?',
@@ -1624,7 +1624,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom Insider vale na Black Friday?',
         answer:
-          'Vale. O cupom Insider EMCASACOMCECILIA dá 15% OFF e entrou sobre os preços da Black Week no nosso teste: a Tech T-Shirt de R$ 135,00 saiu por R$ 114,75. Como a loja aceita um cupom por pedido, compare os 15% com o cupom da campanha da própria Insider antes de pagar.',
+          'Vale. O cupom Insider EMCASACOMCECILIA dá 15% OFF e entrou sobre os preços da Black Week no nosso teste: a Tech T-Shirt de R$ 114,00 saiu por R$ 96,90. Como a loja aceita um cupom por pedido, compare os 15% com o cupom da campanha da própria Insider antes de pagar.',
       },
       {
         question: 'O cupom vale nas lojas físicas da Insider?',
