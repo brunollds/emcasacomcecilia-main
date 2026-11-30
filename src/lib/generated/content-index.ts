@@ -369720,15 +369720,14 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Frete e parcelamento",
         "paragraphs": [
-          "A loja informa que o frete é grátis nas compras acima de R$ 399,99, pela faixa do site. Abaixo desse valor, o frete é calculado pelo CEP na sacola.",
-          "Olhe o total e a simulação de envio depois de aplicar o código: no teste da sacola, peça vendida e entregue pela própria marca teve entrega e frete à parte.",
+          "Calcule o frete pelo CEP na sacola, depois de aplicar o código. Um pedido pode ter entregas com valores diferentes: no teste da sacola, peça vendida e entregue pela própria marca teve entrega e frete à parte.",
           "No cartão de crédito, a faixa do site e a sacola mostram até 10x sem juros, com parcela mínima de R$ 60; a central de ajuda ainda fala em 6x, então vale o que a sacola mostrar."
         ]
       },
       {
         "heading": "E o cashback do ZZPay?",
         "paragraphs": [
-          "Segundo a central de atendimento da ZZ Mall, o programa ZZPay gera 8% de cashback calculados sobre o valor efetivamente pago depois dos vouchers aplicados e sem contar o frete, com validade de 90 dias corridos. Para usar o saldo, o teto informado pela central é de 20% do valor total do pedido, válido apenas em produto sem remarcação das marcas participantes (Arezzo, Brizza, Schutz, Alexandre Birman, Anacapri, Vans e Vicenza).",
+          "Segundo a central de atendimento da ZZ Mall, o programa ZZPay tem taxa base de 8% de cashback (que pode variar em campanhas), calculada sobre o valor efetivamente pago depois dos vouchers aplicados e sem contar o frete, com validade de 90 dias corridos. Para usar o saldo, o teto informado pela central é de 20% do valor total do pedido, válido apenas em produto sem remarcação das marcas participantes (Arezzo, Brizza, Schutz, Alexandre Birman, Anacapri, Vans e Vicenza).",
           "A própria central diz que é possível usar cupom de desconto e ainda receber cashback, mas lista exceções, entre elas vouchers de promoção que não permitam cashback. Não testamos o ZZPay com o ZZCUPOM43177."
         ]
       },
@@ -369759,7 +369758,7 @@ const reviewsChunk2: unknown[] = [
           "Onde coloco o cupom na ZZ Mall? Na sacola, clique em “Possui voucher?”, cole ZZCUPOM43177 e clique em Aplicar.",
           "O cupom vale em produto em promoção? Pela regra da loja, só em produto sem remarcação. Na Black Friday, o desconto entrou também numa bolsa remarcada, por causa da campanha.",
           "O cupom da ZZ Mall vale para quem já comprou? Sim. A loja informa que o código vale também para quem já comprou, com o mesmo percentual.",
-          "A ZZ Mall tem frete grátis? Sim, nas compras acima de R$ 399,99, pela faixa do site. Abaixo disso, o frete é calculado pelo CEP na sacola.",
+          "A ZZ Mall tem frete grátis? Depende do CEP, da campanha e de quem envia cada item: calcule o frete pelo CEP na sacola. Um pedido pode ter entregas com valores diferentes.",
           "O cupom vale no aplicativo? Não testamos no aplicativo. O teste foi no site oficial."
         ]
       }
@@ -369837,7 +369836,7 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "**Marcas.** A home da ZZ Mall lista Arezzo, Schutz, Anacapri, Hering, Vans e Vicenza, mas a lista de marcas que aceitam o voucher pode variar: veja o resultado do [teste com Arezzo, Schutz, Vans e outras marcas](/reviews/cupom-arezzo-schutz-vans-zz-mall). O código é da ZZ Mall e não foi testado no site de cada marca.",
           "**Numeração e troca.** A central diz que a troca vale só por defeito, em até 90 dias corridos após a entrega. Por desistência ou numeração errada, o caminho é a devolução em até 7 dias corridos após o recebimento, com reembolso ou crédito na loja. Confirme o tamanho antes de adicionar à sacola.",
-          "**Frete.** A loja informa frete grátis nas compras acima de R$ 399,99, pela faixa do site. Abaixo disso, o frete sai pelo CEP na sacola; no teste, peça vendida e entregue pela própria marca teve entrega e frete à parte. Não confirmamos se o mínimo conta antes ou depois do voucher, então olhe o total da sacola.",
+          "**Frete.** Calcule o frete pelo CEP na sacola, já com o código aplicado. Um pedido pode ter entregas com valores diferentes: no teste, peça vendida e entregue pela própria marca teve entrega e frete à parte.",
           "**Parcelamento.** A faixa do site e a sacola mostram até 10x sem juros no cartão de crédito, com parcela mínima de R$ 60; a central ainda fala em 6x, então vale o que a sacola mostrar."
         ]
       },
@@ -369857,7 +369856,7 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "Tem cupom de primeira compra na ZZ Mall? O código que indicamos é o ZZCUPOM43177 na ZZ Mall, com 10% OFF em produto sem remarcação no primeiro pedido.",
           "O cupom vale para quem já comprou? Vale. A loja informa o mesmo percentual para cliente novo e para cliente antigo.",
-          "A ZZ Mall tem frete grátis na primeira compra? A loja informa frete grátis nas compras acima de R$ 399,99. Abaixo disso, o frete é calculado pelo CEP na sacola. O ZZCUPOM43177 é desconto em produto, e não indicamos código de frete.",
+          "A ZZ Mall tem frete grátis na primeira compra? Depende do CEP, da campanha e de quem envia cada peça: calcule o frete pelo CEP na sacola. Um pedido pode ter entregas com valores diferentes. O ZZCUPOM43177 é desconto em produto, e não indicamos código de frete.",
           "Preciso de cadastro para usar o cupom? No nosso teste, a sacola abriu sem login e o campo do voucher apareceu antes de qualquer cadastro. O que acontece ao concluir a compra não foi testado."
         ]
       }
@@ -369918,7 +369917,7 @@ const reviewsChunk2: unknown[] = [
     "decision": {
       "takeIf": [
         "Você vai usar o ZZCUPOM43177 na ZZ Mall e aceita a regra de troca da loja.",
-        "Você quer juntar marcas do grupo, como Arezzo, Schutz, Vans e Vicenza, num pedido só."
+        "Você quer juntar marcas vendidas pela operação da Azzas 2154 — próprias, como Arezzo, Schutz e Vicenza, ou a Vans, distribuída pelo grupo no Brasil — num pedido só."
       ],
       "skipIf": [
         "Você conta com trocar a numeração depois. A loja só troca por defeito, e numeração errada vira devolução em até 7 dias corridos após o recebimento.",
@@ -369929,14 +369928,14 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Sim. A ZZ Mall nasceu em 2020 como a plataforma digital da Arezzo&Co, hoje Azzas 2154, e reúne no menu de marcas nomes do próprio grupo, embora o RI também cite marcas de fora. No Reclame Aqui, a reputação está Regular, com nota 6,7 nos seis meses até 31/10/2026. O código ZZCUPOM43177 dá 10% OFF na ZZ Mall em produto sem remarcação nas marcas participantes."
+          "Sim. A ZZ Mall nasceu em 2020 como a plataforma digital da Arezzo&Co, hoje Azzas 2154, e reúne no menu de marcas nomes operados pelo grupo no Brasil, embora o RI também cite marcas de fora. No Reclame Aqui, a reputação está Regular, com nota 6,7 nos seis meses até 31/10/2026. O código ZZCUPOM43177 dá 10% OFF na ZZ Mall em produto sem remarcação nas marcas participantes."
         ]
       },
       {
         "heading": "De quem é a ZZ Mall",
         "paragraphs": [
           "A ZZ Mall nasceu em 2020 como a primeira plataforma 100% digital da Arezzo&Co, segundo o site de relações com investidores da Azzas 2154, o grupo de hoje. O site identifica a operação como ZZAB Comércio de Calçados Ltda., CNPJ 07.900.208/0077-04.",
-          "O grupo vende ali as próprias marcas, como Arezzo, Schutz, Anacapri, Alexandre Birman, Brizza, Hering, Reserva, Vans e Vicenza. O RI do grupo cita marcas de fora, como Vivara e LIVE!, mas no menu de marcas do site só vimos marcas do grupo."
+          "A operação vende ali marcas próprias do grupo, como Arezzo, Schutz, Anacapri, Alexandre Birman, Brizza, Hering, Reserva e Vicenza, além da Vans, que a Azzas 2154 distribui no Brasil. O RI do grupo cita marcas de fora, como Vivara e LIVE!, mas no menu de marcas do site só vimos marcas operadas pela Azzas 2154."
         ]
       },
       {
@@ -369958,7 +369957,7 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "Por desistência ou numeração, a devolução vale em até 7 dias corridos após o recebimento do pedido. Defeito de fabricação tem até 90 dias corridos após a entrega. Produto personalizado não troca.",
           "O estorno sai em até 7 dias úteis depois que a devolução chega ao estoque da loja, por Pix ou cartão. No cartão, a fatura pode levar de 30 a 60 dias, dependendo da administradora.",
-          "Frete grátis nas compras acima de R$ 399,99, pela faixa do site. Abaixo desse valor, o frete aparece na sacola pelo CEP, e peça vendida e entregue pela própria marca tem entrega e frete à parte. Não sabemos se o mínimo conta antes ou depois do voucher, então olhe o total da sacola com o código aplicado antes de pagar."
+          "Calcule o frete pelo CEP na sacola, já com o código aplicado antes de pagar. Um pedido pode ter entregas com valores diferentes: no teste, peça vendida e entregue pela própria marca teve entrega e frete à parte."
         ]
       },
       {
@@ -369971,13 +369970,13 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Para quem faz sentido",
         "paragraphs": [
-          "Faz sentido para quem já sabe a própria numeração nas marcas do grupo e quer juntar Arezzo, Schutz ou Vans numa sacola. Quem está em dúvida entre dois tamanhos deve contar com a devolução em até 7 dias corridos, e não com a troca."
+          "Faz sentido para quem já sabe a própria numeração em Arezzo, Schutz ou Vans e quer juntar peças dessas marcas numa sacola. Quem está em dúvida entre dois tamanhos deve contar com a devolução em até 7 dias corridos, e não com a troca."
         ]
       },
       {
         "heading": "Quanto sai com o código",
         "paragraphs": [
-          "O código vale para cliente novo e antigo, e a regra da parceria é 10% OFF em produto sem remarcação nas marcas participantes (veja o [teste por marca com Arezzo, Schutz e Vans](/reviews/cupom-arezzo-schutz-vans-zz-mall)). Na Black Friday de 2026, o teste na sacola deu 15% com uma peça e 20% com duas. Fora da campanha, vale a regra dos 10%, e o desconto da sua compra aparece na sacola, em cada peça. No cartão, a faixa do site e a sacola mostram até 10x sem juros, com parcela mínima de R$ 60; a central ainda fala em 6x, então vale o que a sacola mostrar. Segundo a central, o ZZPay gera 8% de cashback sobre o valor pago depois dos vouchers e sem o frete (validade de 90 dias e resgate limitado a 20% do valor total do pedido em produto sem remarcação das marcas participantes, salvo vouchers de promoção que não permitam cashback; não testamos com o ZZCUPOM43177).",
+          "O código vale para cliente novo e antigo, e a regra da parceria é 10% OFF em produto sem remarcação nas marcas participantes (veja o [teste por marca com Arezzo, Schutz e Vans](/reviews/cupom-arezzo-schutz-vans-zz-mall)). Na Black Friday de 2026, o teste na sacola deu 15% com uma peça e 20% com duas. Fora da campanha, vale a regra dos 10%, e o desconto da sua compra aparece na sacola, em cada peça. No cartão, a faixa do site e a sacola mostram até 10x sem juros, com parcela mínima de R$ 60; a central ainda fala em 6x, então vale o que a sacola mostrar. Segundo a central, o ZZPay tem taxa base de 8% de cashback (podendo variar em campanhas) sobre o valor pago depois dos vouchers e sem o frete, com validade de 90 dias e resgate limitado a 20% do valor total do pedido em produto sem remarcação das marcas participantes, salvo vouchers de promoção que não permitam cashback (não testamos com o ZZCUPOM43177).",
           "Veja a página do [cupom ZZ Mall](/cupons/zz-mall) e o passo a passo para aplicar o código no [guia de como usar o ZZCUPOM43177 na ZZ Mall](/reviews/cupom-zz-mall-como-usar)."
         ]
       },
@@ -369985,7 +369984,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "A ZZ Mall é da Arezzo? Ela nasceu em 2020 como a plataforma digital da Arezzo&Co, hoje Azzas 2154, e a operação está no nome de ZZAB Comércio de Calçados Ltda.",
-          "A ZZ Mall vende produto original? A loja diz que vende as marcas oficiais. O RI do grupo cita marcas de fora, como Vivara e LIVE!, mas no menu de marcas do site só vimos marcas do próprio grupo, como Arezzo, Schutz, Anacapri, Alexandre Birman, Brizza, Hering, Reserva, Vans e Vicenza. Se a peça não bater com o anúncio, acione o atendimento com a nota e as fotos.",
+          "A ZZ Mall vende produto original? A loja diz que vende as marcas oficiais. O RI do grupo cita marcas de fora, como Vivara e LIVE!, mas no menu de marcas do site só vimos marcas próprias da Azzas 2154 (como Arezzo, Schutz, Anacapri, Alexandre Birman, Brizza, Hering, Reserva e Vicenza) e a Vans, distribuída pelo grupo no Brasil. Se a peça não bater com o anúncio, acione o atendimento com a nota e as fotos.",
           "A ZZ Mall é confiável? No que a loja informa, sim: a origem, as marcas e as regras de troca estão escritas no site. No Reclame Aqui, a reputação está Regular, depois de meses na faixa Boa.",
           "Como trocar na ZZ Mall? Por desistência ou numeração, a devolução vale em até 7 dias corridos após o recebimento. Defeito tem até 90 dias corridos após a entrega, e produto personalizado não troca. Por isso, confira a numeração antes de fechar o pedido.",
           "O app da ZZ Mall é confiável? Ele existe nas lojas de aplicativo, mas o código foi testado só no site, e não temos teste do voucher no app."
@@ -370055,7 +370054,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Em que site o código vale",
         "paragraphs": [
-          "Segundo a própria loja, a ZZ Mall reúne as marcas oficiais da Arezzo&CO em um só marketplace. Na home aparecem Arezzo, Schutz, Anacapri, Hering, Vans e Vicenza.",
+          "Segundo a própria loja, a ZZ Mall reúne as marcas oficiais da operação da Azzas 2154 (antiga Arezzo&CO, que também distribui a Vans no Brasil) em um só marketplace. Na home aparecem Arezzo, Schutz, Anacapri, Hering, Vans e Vicenza.",
           "O ZZCUPOM43177 é o código da parceria com a ZZ Mall e vale nas compras feitas no site dela. Em zzmall.com.br/zzinflus, a loja informa que diversas marcas parceiras oferecem desconto pelo voucher e que a lista pode variar. No site de cada marca, não testamos o código.",
           "O código fica na página do [cupom ZZ Mall](/cupons/zz-mall)."
         ]
@@ -370126,7 +370125,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Frete, parcelamento e troca",
         "paragraphs": [
-          "Segundo a faixa do site, o frete é grátis em compras acima de R$ 399,99. Não lemos se esse mínimo conta antes ou depois do voucher. Confira o frete na sacola depois de aplicar o código: no teste, peça vendida e entregue pela própria marca teve entrega e frete à parte. No cartão de crédito, a faixa do site e a sacola mostram até 10x sem juros, com parcela mínima de R$ 60; a central ainda fala em 6x, então vale o que a sacola mostrar.",
+          "Calcule o frete pelo CEP na sacola depois de aplicar o código. Um pedido pode ter entregas com valores diferentes: no teste, peça vendida e entregue pela própria marca teve entrega e frete à parte. No cartão de crédito, a faixa do site e a sacola mostram até 10x sem juros, com parcela mínima de R$ 60; a central ainda fala em 6x, então vale o que a sacola mostrar.",
           "Antes de escolher o tamanho, leia a troca. Pelo aviso atual da central de ajuda, a troca por defeito vale em até 90 dias corridos após a entrega. Por desistência ou numeração, a devolução vale em até 7 dias corridos após o recebimento, com reembolso ou crédito na loja."
         ]
       },

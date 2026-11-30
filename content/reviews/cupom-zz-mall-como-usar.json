@@ -133,15 +133,14 @@
     {
       "heading": "Frete e parcelamento",
       "paragraphs": [
-        "A loja informa que o frete é grátis nas compras acima de R$ 399,99, pela faixa do site. Abaixo desse valor, o frete é calculado pelo CEP na sacola.",
-        "Olhe o total e a simulação de envio depois de aplicar o código: no teste da sacola, peça vendida e entregue pela própria marca teve entrega e frete à parte.",
+        "Calcule o frete pelo CEP na sacola, depois de aplicar o código. Um pedido pode ter entregas com valores diferentes: no teste da sacola, peça vendida e entregue pela própria marca teve entrega e frete à parte.",
         "No cartão de crédito, a faixa do site e a sacola mostram até 10x sem juros, com parcela mínima de R$ 60; a central de ajuda ainda fala em 6x, então vale o que a sacola mostrar."
       ]
     },
     {
       "heading": "E o cashback do ZZPay?",
       "paragraphs": [
-        "Segundo a central de atendimento da ZZ Mall, o programa ZZPay gera 8% de cashback calculados sobre o valor efetivamente pago depois dos vouchers aplicados e sem contar o frete, com validade de 90 dias corridos. Para usar o saldo, o teto informado pela central é de 20% do valor total do pedido, válido apenas em produto sem remarcação das marcas participantes (Arezzo, Brizza, Schutz, Alexandre Birman, Anacapri, Vans e Vicenza).",
+        "Segundo a central de atendimento da ZZ Mall, o programa ZZPay tem taxa base de 8% de cashback (que pode variar em campanhas), calculada sobre o valor efetivamente pago depois dos vouchers aplicados e sem contar o frete, com validade de 90 dias corridos. Para usar o saldo, o teto informado pela central é de 20% do valor total do pedido, válido apenas em produto sem remarcação das marcas participantes (Arezzo, Brizza, Schutz, Alexandre Birman, Anacapri, Vans e Vicenza).",
         "A própria central diz que é possível usar cupom de desconto e ainda receber cashback, mas lista exceções, entre elas vouchers de promoção que não permitam cashback. Não testamos o ZZPay com o ZZCUPOM43177."
       ]
     },
@@ -172,7 +171,7 @@
         "Onde coloco o cupom na ZZ Mall? Na sacola, clique em “Possui voucher?”, cole ZZCUPOM43177 e clique em Aplicar.",
         "O cupom vale em produto em promoção? Pela regra da loja, só em produto sem remarcação. Na Black Friday, o desconto entrou também numa bolsa remarcada, por causa da campanha.",
         "O cupom da ZZ Mall vale para quem já comprou? Sim. A loja informa que o código vale também para quem já comprou, com o mesmo percentual.",
-        "A ZZ Mall tem frete grátis? Sim, nas compras acima de R$ 399,99, pela faixa do site. Abaixo disso, o frete é calculado pelo CEP na sacola.",
+        "A ZZ Mall tem frete grátis? Depende do CEP, da campanha e de quem envia cada item: calcule o frete pelo CEP na sacola. Um pedido pode ter entregas com valores diferentes.",
         "O cupom vale no aplicativo? Não testamos no aplicativo. O teste foi no site oficial."
       ]
     }

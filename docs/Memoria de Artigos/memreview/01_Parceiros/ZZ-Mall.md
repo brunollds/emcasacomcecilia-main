@@ -1,6 +1,6 @@
 # ZZ Mall
 
-Loja online das marcas do grupo da Arezzo (Arezzo, Schutz, Anacapri, Vans, Vicenza). Parceria pelo programa
+Loja online das marcas operadas pela Azzas 2154 (marcas próprias como Arezzo, Schutz, Anacapri e Vicenza, além da Vans distribuída no Brasil). Parceria pelo programa
 ZZInflu, aprovada em 28/11/2026.
 
 ## Parceria
@@ -60,10 +60,10 @@ loja de 10% a 20%.
 
 ## Reforço de 30/11/2026 ([[zz-mall-reforco-fatos-3011]])
 
-- **Marcas e voucher (`/zzinflus` e sacola `/cart`):** em `zzmall.com.br/zzinflus`, a loja informa que diversas marcas parceiras oferecem desconto pelo voucher e que a lista pode variar. No teste de `30/11` (campanha ainda ativa até `23h59`), o `ZZCUPOM43177` entrou em `Arezzo`, `Vans` e `Vicenza`, mas não deu desconto nas peças sem remarcação testadas de `Anacapri` e `Hering` (`Reserva` ficou sem teste válido porque os itens exibiram indisponibilidade ao entrar na sacola).
-- **Menu de marcas (`/marcas`):** exibiu apenas marcas do grupo Azzas 2154 (`Alexandre Birman`, `Anacapri`, `Arezzo`, `Brizza`, `Hering` e subdivisões, `Reserva`, `Schutz`, `Vans` e `Vicenza`), embora o RI mencione `Vivara` e `LIVE!`.
-- **Entrega na sacola:** peça `"Vendido e entregue por Hering"` gerou entrega e frete separados (`Entrega 1 de 2`), enquanto `Vans` (`Vendido e entregue por Vans` na ficha) saiu agrupada na mesma entrega (`Entrega 2 de 2`) de `Vicenza` e `Anacapri`. O piso de `R$ 399,99` não apareceu na home em `30/11` e fica para reteste em `01/12` com CEP fora da capital.
-- **ZZPay (central `atendimento.zzmall.com.br`):** 8% sobre o valor pago depois dos vouchers e sem o frete, validade de 90 dias corridos e resgate limitado a 20% do valor total do pedido em produto sem remarcação das marcas participantes (`Arezzo, Brizza, Schutz, Alexandre Birman, Anacapri, Vans e Vicenza`), salvo exceções como vouchers promocionais que não permitam cashback (não testado com o `ZZCUPOM43177`).
+- **Marcas e voucher (`/zzinflus` e sacola `/cart`):** em `zzmall.com.br/zzinflus`, a loja informa que diversas marcas parceiras oferecem desconto pelo voucher e que a lista pode variar. No teste de `30/11` (campanha de Black Friday ainda ativa, sem data geral de fim publicada; contador regressivo apenas no bloco `"Bolsas com 50% OFF"` e faixa de `10% de cashback` até `30/11`), o `ZZCUPOM43177` entrou em `Arezzo`, `Vans` e `Vicenza` (com degrau maior em duas peças elegíveis), mas não deu desconto nas peças sem remarcação testadas de `Anacapri` e `Hering` (`Reserva` ficou sem teste válido porque os itens exibiram indisponibilidade ao entrar na sacola).
+- **Menu de marcas (`/marcas`):** exibiu apenas marcas operadas pela Azzas 2154 (marcas próprias como `Alexandre Birman`, `Anacapri`, `Arezzo`, `Brizza`, `Hering` e subdivisões, `Reserva`, `Schutz` e `Vicenza`, mais a `Vans` distribuída pelo grupo no Brasil), embora o RI mencione `Vivara` e `LIVE!`.
+- **Entrega na sacola:** peça `"Vendido e entregue por Hering"` gerou entrega e frete separados (`Entrega 1 de 2`, `R$ 12,99` mesmo em sacola de `R$ 1.315,89`), enquanto `Vans` (`Vendido e entregue por Vans` na ficha) saiu agrupada na mesma entrega (`Entrega 2 de 2`) de `Vicenza` e `Anacapri`. Nos artigos, retirou-se a promessa geral de `R$ 399,99` (que não aparecia na home em `30/11`), orientando a calcular pelo CEP na sacola; confirmar em `01/12` (com CEP fora da capital) se há piso fora da campanha.
+- **ZZPay (central `atendimento.zzmall.com.br`):** taxa base de 8% (podendo variar em campanhas) sobre o valor pago depois dos vouchers e sem o frete, validade de 90 dias corridos e resgate limitado a 20% do valor total do pedido em produto sem remarcação das marcas participantes (`Arezzo, Brizza, Schutz, Alexandre Birman, Anacapri, Vans e Vicenza`), salvo exceções como vouchers promocionais que não permitam cashback (não testado com o `ZZCUPOM43177`).
 
 ## Pendências
 
