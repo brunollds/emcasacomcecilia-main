@@ -144656,7 +144656,7 @@ const reviewsChunk0: unknown[] = [
           "O refil costuma sair mais barato que o pote da mesma linha, então compare os dois antes de pagar pela embalagem rígida. Na Max, o refil do 100% Whey custa R$ 14,00 a menos que o pote; na Probiótica, o refil do 100% Pure Whey custa R$ 16,84 a menos."
         ],
         "comparisonTable": {
-          "caption": "Preços lidos nos sites oficiais em 22/11/2026. Black Skull, Dr. Peanut e Mais Mu: preço com o código, que dá 10%. Max Titanium e Probiótica: preço da página, porque o código delas dá até 10% e o percentual muda de produto para produto. Por 100 g de proteína: conta nossa, com a porção e a proteína da tabela nutricional.",
+          "caption": "Preços lidos nos sites oficiais em 22/11/2026. Black Skull, Dr. Peanut e Mais Mu: preço com o código, que dá 10%. Max Titanium e Probiótica: preço da página, porque o código delas dá até 10% OFF. Por 100 g de proteína: conta nossa, com a porção e a proteína da tabela nutricional.",
           "headers": [
             "Produto",
             "Proteína por porção",
@@ -144709,7 +144709,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Concentrados em pote: o Hiper em promoção",
         "paragraphs": [
           "Em pote, o mais barato por proteína é o Hiper 100% Whey da Probiótica, em promoção de R$ 210,39 por R$ 124,90: R$ 24,14 por 100 g de proteína, antes do código. A porção é maior, 40 g para 23 g de proteína, e isso já está na conta. Sem a promoção, o mesmo pote sai a R$ 40,66 por 100 g.",
-          "Entre os potes de porção de 30 g, o 100% Whey da Max fica à frente do 100% Pure Whey da Probiótica. O MAX10EMCASACOMCECILIA e o PRO10EMCASACOMCECILIA dão até 10%, e o carrinho mostra quanto cada item recebeu."
+          "Entre os potes de porção de 30 g, o 100% Whey da Max fica à frente do 100% Pure Whey da Probiótica. O MAX10EMCASACOMCECILIA e o PRO10EMCASACOMCECILIA dão até 10% OFF, e o carrinho mostra o valor antes de pagar."
         ],
         "comparisonTable": {
           "caption": "Preços da página, antes do código de até 10%. Por 100 g de proteína: conta nossa, com a porção e a proteína da tabela nutricional.",
@@ -145165,7 +145165,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Cupons das cinco lojas",
         "paragraphs": [
-          "Cada código vale no site oficial da própria loja. Na Max e na Probiótica, o desconto é de até 10% e muda de produto para produto: o carrinho mostra quanto cada item recebeu. O frete não entra nas contas acima. No teste de novembro, o código da Max deu 2% na maioria dos itens e 8,9% no Top Whey 3W + Sabor; o da Probiótica deu 2% nos wheys em geral e 7% no Hiper 100% Whey e no Iso Protein Blend."
+          "Cada código vale no site oficial da própria loja. Na Max e na Probiótica, o desconto é de até 10% OFF, e o carrinho mostra o valor antes de pagar. O frete não entra nas contas acima."
         ],
         "comparisonTable": {
           "caption": "Códigos e regras das páginas de cupom do site.",
@@ -148850,8 +148850,8 @@ const reviewsChunk0: unknown[] = [
         "heading": "Cupons e Pix",
         "paragraphs": [
           "**Black Skull:** o [cupom Black Skull](/cupons/black-skull) CECILIA10 dá 10% em todo o site, soma com as promoções da loja e vale em todas as formas de pagamento. Digite CECILIA10 no campo \"Cupom de Desconto\" da sacola do site oficial e clique em Adicionar; a linha \"Descontos\" mostra o abatido. Vale também no app Black Skull USA e não vale no Mercado Livre. Na página, a Black Skull não mostra desconto no Pix.",
-          "**Max Titanium:** o MAX10EMCASACOMCECILIA dá até 10%, e o percentual varia por produto: nem todo item recebe 10%. Soma com as promoções do site. O site anuncia PIX e boleto com até 5% OFF; na 7Belo, o Pix sai a R$ 64,18 contra R$ 66,17 no cartão. O cupom vale em todas as formas de pagamento, Pix inclusive. Se o desconto do Pix também se mantém junto com o cupom, confira no carrinho. As regras estão na [página do cupom Max Titanium](/cupons/max-titanium).",
-          "**Probiótica:** o PRO10EMCASACOMCECILIA dá até 10%, com o percentual variando por produto, soma com as promoções do site e vale em todas as formas de pagamento. Na página, a Pura 300 g sai R$ 56,90 no Pix (5% de desconto) contra R$ 59,90 no cartão."
+          "**Max Titanium:** o MAX10EMCASACOMCECILIA dá até 10% OFF. Soma com as promoções do site. O site anuncia PIX e boleto com até 5% OFF; na 7Belo, o Pix sai a R$ 64,18 contra R$ 66,17 no cartão. O cupom vale em todas as formas de pagamento, Pix inclusive. Se o desconto do Pix também se mantém junto com o cupom, confira no carrinho. As regras estão na [página do cupom Max Titanium](/cupons/max-titanium).",
+          "**Probiótica:** o PRO10EMCASACOMCECILIA dá até 10% OFF, soma com as promoções do site e vale em todas as formas de pagamento. Na página, a Pura 300 g sai R$ 56,90 no Pix (5% de desconto) contra R$ 59,90 no cartão."
         ]
       },
       {
@@ -149966,7 +149966,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Cupom de cada loja",
         "paragraphs": [
-          "Os cinco códigos valem em qualquer faixa da tabela, cada um só no site da própria loja. Na Max Titanium e na Probiótica o desconto é de até 10%: o percentual varia por produto, e o carrinho mostra quanto cada item recebeu. No teste de novembro, o código da Max deu 2% na maioria dos itens e 8,9% no Whey Pro; o da Probiótica deu 2% nas creatinas e 7% no Hiper 100% Whey e no Iso Protein Blend."
+          "Os cinco códigos valem em qualquer faixa da tabela, cada um só no site da própria loja. Na Max Titanium e na Probiótica o desconto é de até 10% OFF, e o carrinho mostra o valor antes de pagar."
         ],
         "comparisonTable": {
           "headers": [
@@ -193509,8 +193509,8 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Cupom de cada loja",
         "paragraphs": [
-          "Os três cupons valem em todas as formas de pagamento: CECILIA10 dá 10% em todo o site da [Black Skull](/cupons/black-skull), e MAX10EMCASACOMCECILIA, da [Max Titanium](/cupons/max-titanium), e PRO10EMCASACOMCECILIA, da [Probiótica](/cupons/probiotica), dão até 10%, com o percentual variando por item. No carrinho, cole o código no campo de cupom e confira o desconto na linha de descontos antes de pagar.",
-          "Depois do cupom, o pote de 300 g da Black Skull cai para R$ 53,91, ou R$ 17,97 por 100 g. Na Max, o cupom deu 2% no pote de 300 g no teste de novembro, e o preço foi a R$ 68,50, ou R$ 22,83 por 100 g. Na Probiótica, o percentual do cupom neste item aparece no carrinho."
+          "Os três cupons valem em todas as formas de pagamento: CECILIA10 dá 10% em todo o site da [Black Skull](/cupons/black-skull), e MAX10EMCASACOMCECILIA, da [Max Titanium](/cupons/max-titanium), e PRO10EMCASACOMCECILIA, da [Probiótica](/cupons/probiotica), dão até 10% OFF. No carrinho, cole o código no campo de cupom e confira o desconto na linha de descontos antes de pagar.",
+          "Depois do cupom, o pote de 300 g da Black Skull cai para R$ 53,91, ou R$ 17,97 por 100 g. Na Max, o pote de 300 g saiu a R$ 68,50 no carrinho de novembro, ou R$ 22,83 por 100 g. Na Probiótica, o valor com o código aparece no carrinho."
         ],
         "links": [
           {
@@ -255533,7 +255533,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Preço por caixa, por barra e por grama de proteína",
         "paragraphs": [
-          "Preços dos sites em 14 de novembro de 2026, no cartão, sem frete nem desconto do Pix. As contas já incluem o código de cada loja: 10% na Black Skull, na Dr. Peanut e na Mais Mu. Na Probiótica, o código dá até 10%, conforme o produto; no nosso teste de carrinho, tirou 2% das duas caixas de barra, e é esse o valor da tabela.",
+          "Preços dos sites em 14 de novembro de 2026, no cartão, sem frete nem desconto do Pix. As contas já incluem o código de cada loja: 10% na Black Skull, na Dr. Peanut e na Mais Mu. Na Probiótica, o código dá até 10% OFF, e a tabela traz o valor que o carrinho mostrou nas duas caixas de barra.",
           "Na Mais Mu, esta tabela usa o preço exibido antes da oferta; a oferta vem logo abaixo."
         ],
         "comparisonTable": {
@@ -255620,7 +255620,7 @@ const reviewsChunk1: unknown[] = [
         "paragraphs": [
           "A escolha entre as duas começa pelo açúcar adicionado. A Whey Bar tem o menor custo por proteína do guia; a Creamy é a de menor preço por barra entre as que declaram zero açúcar adicionado, fora da oferta da Mais Mu.",
           "O tamanho do pedido também muda: a caixa da Whey Bar traz 24 barras, o dobro da Creamy. Quem quer gastar menos de uma vez deve comparar o total da caixa.",
-          "O PRO10EMCASACOMCECILIA dá até 10%, conforme o produto. Nas duas caixas de barra, o carrinho do nosso teste mostrou 2%. Confira o desconto no resumo do pedido."
+          "O PRO10EMCASACOMCECILIA dá até 10% OFF e entra nas duas caixas de barra. Confira o desconto no resumo do pedido."
         ],
         "images": [
           {
@@ -255755,7 +255755,7 @@ const reviewsChunk1: unknown[] = [
             [
               "Probiótica",
               "PRO10EMCASACOMCECILIA",
-              "Até 10%; 2% nas barras, no nosso teste",
+              "Até 10% OFF",
               "[Cupom Probiótica](/cupons/probiotica)"
             ],
             [
