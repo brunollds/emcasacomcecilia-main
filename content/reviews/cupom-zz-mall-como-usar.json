@@ -13,7 +13,7 @@
   },
   "publishedAt": "28 de novembro de 2026",
   "publishedAtISO": "2026-11-28",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-30",
   "draft": false,
   "isNew": true,
   "imageFit": "contain",
@@ -83,7 +83,7 @@
       "heading": "Em que produto o cupom vale",
       "paragraphs": [
         "A loja informa que o voucher vale em produto sem remarcação. Produto remarcado é o que aparece na vitrine com selo de desconto e um preço antigo. Nele, o voucher não entra, segundo a central de ajuda.",
-        "A regra da parceria é 10% OFF em produto sem remarcação. Na Black Friday, a sacola mostrou um percentual maior, por causa da campanha."
+        "Além da remarcação, a lista de marcas que dão desconto com o voucher pode variar: veja o que entrou na sacola em [Cupom Arezzo, Schutz e Vans na ZZ Mall](/reviews/cupom-arezzo-schutz-vans-zz-mall). A regra da parceria é 10% OFF em produto sem remarcação nas marcas participantes; na Black Friday, a sacola mostrou um percentual maior, por causa da campanha."
       ]
     },
     {
@@ -134,8 +134,15 @@
       "heading": "Frete e parcelamento",
       "paragraphs": [
         "A loja informa que o frete é grátis nas compras acima de R$ 399,99, pela faixa do site. Abaixo desse valor, o frete é calculado pelo CEP na sacola.",
-        "Olhe o total da sacola depois de aplicar o código.",
-        "O parcelamento aparece na sacola, antes de concluir a compra."
+        "Olhe o total e a simulação de envio depois de aplicar o código: no teste da sacola, peça vendida e entregue pela própria marca teve entrega e frete à parte.",
+        "No cartão de crédito, a faixa do site e a sacola mostram até 10x sem juros, com parcela mínima de R$ 60; a central de ajuda ainda fala em 6x, então vale o que a sacola mostrar."
+      ]
+    },
+    {
+      "heading": "E o cashback do ZZPay?",
+      "paragraphs": [
+        "Segundo a central de atendimento da ZZ Mall, o programa ZZPay gera 8% de cashback calculados sobre o valor efetivamente pago depois dos vouchers aplicados e sem contar o frete, com validade de 90 dias corridos. Para usar o saldo, o teto informado pela central é de 20% do valor total do pedido, válido apenas em produto sem remarcação das marcas participantes (Arezzo, Brizza, Schutz, Alexandre Birman, Anacapri, Vans e Vicenza).",
+        "A própria central diz que é possível usar cupom de desconto e ainda receber cashback, mas lista exceções, entre elas vouchers de promoção que não permitam cashback. Não testamos o ZZPay com o ZZCUPOM43177."
       ]
     },
     {

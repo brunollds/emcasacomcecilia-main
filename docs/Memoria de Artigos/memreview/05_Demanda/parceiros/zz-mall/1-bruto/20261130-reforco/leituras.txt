@@ -1,0 +1,76 @@
+# Leituras brutas — ZZ Mall (`slug: zz-mall`) — Reforço `v1.2` (`2026-11-30`)
+
+Coleta somente-leitura realizada em `2026-11-30` (`America/Sao_Paulo`) no site oficial `https://www.zzmall.com.br/` (sem parâmetros de afiliado e sem login), Central de Atendimento `https://atendimento.zzmall.com.br/hc/pt-br`, perfil público `https://www.reclameaqui.com.br/empresa/outstore/`, Google Search Console (`sc-domain:emcasacomcecilia.com`), Bing Webmaster Tools (`emcasacomcecilia.com`), Google Autocomplete (`hl=pt-BR&gl=BR`), Google Trends (`geo=BR`), SERPs orgânicas do Google Brasil e Biblioteca de Anúncios da Meta (`view_all_page_id=105665624555060`). Nenhum dado pessoal foi inserido, nenhum código próprio da loja é reproduzido neste registro e a sacola terminou esvaziada (`0` itens).
+
+---
+
+## 1. Vitrine, campanha em `30/11/2026`, `/marcas` e `/zzinflus` (`zzmall.com.br`)
+
+- **Título e campanha em `30/11/2026`:** `<title>` `"Black Friday ZZ MALL: Marcas com até 60% OFF"`, sem qualquer menção a Cyber Monday. Contador regressivo na home apontando para **`23h59` de `30/11/2026`**, campanha escalonada (`1 item = 15% OFF`, `2 ou + = 20% OFF`), bloco `"Bolsas com 50% OFF"` e carrossel superior anunciando `10% de cashback` `"em todas as suas compras até 30/11"`, atendimento via WhatsApp e `"Parcelamento em até 10x *sem juros"`. A faixa `"frete grátis acima de R$ 399,99"` lida em `28/11` não apareceu no carrossel do topo em `30/11`.
+- **Página `/marcas` e navegação de marcas (`30/11/2026`):**
+  - Grade de `/marcas`: `Alexandre Birman`, `Anacapri`, `Arezzo`, `Brizza`, `Hering`, `Hering Intimates`, `Hering Kids`, `Hering Sports`, `Schutz`, `Vans` e `Vicenza`; o menu superior `Marcas` acrescenta `Reserva` e `Reserva mini` (além de `Hering Shoes`, `Oficina Reserva` e `Reversa` nos filtros de categoria — todas marcas do grupo Azzas 2154).
+  - Buscas e URLs `/mundo/*` para marcas externas citadas no histórico do RI (`Vivara`, `LIVE!`, `Lança Perfume` e `My Favorite Things`) não exibiram vitrine ativa na navegação em `30/11/2026`.
+- **FAQ pública do programa ZZ Influ (`https://www.zzmall.com.br/zzinflus`):**
+  - Pergunta `"Quais marcas dão desconto com o meu voucher?"`:
+    > `"No ZZ INFLU, diversas marcas parceiras oferecem desconto através do seu voucher. A lista pode variar, então fique de olho na plataforma para conferir todas as marcas disponíveis e aproveitar ao máximo seus benefícios."`
+
+---
+
+## 2. Testes reais de sacola (`/cart`) com `ZZCUPOM43177` e entrega por vendedor (`30/11/2026`)
+
+Todos os testes abaixo aplicaram `ZZCUPOM43177` em `"Possui voucher?"`, exibindo `"Voucher aplicado: ZZCUPOM43177"` e `"Desconto Influ - ZZ'Mall"` antes de `"Concluir compra"`:
+
+1. **Arezzo (sem remarcação, 1 item e 2 itens):**
+   - Produto: `Tamanco Marrom Couro Salto Bloco Pedraria` (`https://www.zzmall.com.br/tamanco-marrom-couro-salto-bloco-pedraria/p/A1246301130001U`, `Vendido e entregue por ZZ MALL`, preço cheio `R$ 359,90`).
+   - Resultado em `30/11` (campanha ativa): `1` unidade caiu para **`R$ 305,92`** (`15% OFF`, `"Oba! Você ganhou 15% off com o meu cupom 💗"`, `Em até 5x R$ 61,18 s/ juros`); `2` unidades caíram para **`R$ 287,92` cada** (`R$ 575,84` total, `20% OFF`, `Em até 9x R$ 63,98 s/ juros`).
+   - Teste adicional em item Arezzo remarcado (`Sandália Rasteira Dourada Arezzo Slim Laço Strass`, `A1017611220001U`, de `R$ 359,90` por `R$ 179,90`): caiu para **`R$ 152,92`** (`15% OFF` durante a campanha de Black Friday).
+2. **Vans (sem remarcação):**
+   - Produto: `Tênis Old Skool Black White` (`https://www.zzmall.com.br/tenis-old-skool-black-white/p/V1002001070011U`, ficha indica `Vendido e entregue por Vans`, preço cheio `R$ 379,99`).
+   - Resultado: **desconto entrou** — sozinho caiu para **`R$ 323,00`** (`15% OFF` na campanha) e, combinado com a peça da Vicenza, caiu para **`R$ 304,00`** (`20% OFF` na campanha).
+3. **Vicenza (sem remarcação):**
+   - Produto: `Slingback Elena Marrom` (`https://www.zzmall.com.br/slingback-elena-marrom/p/P1133600050094U`, `Vendido e entregue por ZZ MALL`, preço cheio `R$ 665,00`).
+   - Resultado: **desconto entrou** — combinado com o tênis da Vans, caiu para **`R$ 532,00`** (`20% OFF` na campanha).
+4. **Anacapri (sem remarcação — 2 peças testadas):**
+   - Produto 1: `Rasteira Pedrarias Dourada` (`https://www.zzmall.com.br/rasteira-pedrarias-dourada/p/C3061200780002U`, `Vendido e entregue por ZZ MALL`, preço cheio `R$ 199,90`), testada sozinha em `1` unidade (`Total R$ 199,90`, `Em até 3x R$ 66,63 s/ juros`) e em `2` unidades (`Total R$ 399,80`): **desconto não entrou** (`0%`, sem faixa verde abaixo do item).
+   - Produto 2: `Papete Duda Couro Fivela Dourada` (`https://www.zzmall.com.br/papete-duda-couro-fivela-dourada/p/C3027600420001U`, `Vendido e entregue por ZZ MALL`, preço cheio `R$ 279,90`), testada na sacola mista de 4 itens: **desconto não entrou** (`R$ 279,90`, sem faixa verde).
+5. **Hering (sem remarcação):**
+   - Produto: `Polo Azul Hering Feminina Manga Curta Listrada` (`https://www.zzmall.com.br/polo-azul-hering-feminina-manga-curta-listrada/p/M0000000510086U`, `Vendido e entregue por Hering`, preço cheio `R$ 199,99`).
+   - Resultado: **desconto não entrou** (`R$ 199,99`, sem faixa verde).
+6. **Reserva (não testada por indisponibilidade ao adicionar à sacola):**
+   - Quatro SKUs de preço cheio de `/mundo/reserva` (`M0000000388020U`, `M0000000387082U` e dois itens de `/mundo/reserva?q=:best-selling-desc`) converteram-se em `"Produto indisponível"` (`qtd 0`, `R$ 0,00`) ao abrir `/cart`, ficando a Reserva **sem teste válido** do código.
+7. **Como a entrega e o frete apareceram na sacola (`Simulação de frete`, modal `"Ver detalhes"`):**
+   - Na sacola de 4 itens (`Subtotal` / `Total R$ 1.315,89`, `Em até 10x R$ 131,59 s/ juros`), o modal `"Simulação de frete"` dividiu o pedido em **duas entregas**:
+     - **`Entrega 1 de 2` (`Polo Azul Hering`, `Vendido e entregue por Hering`):** remessa separada, modalidade `NORMAL` paga à parte (`R$ 12,99`, previsão `10 de dezembro`).
+     - **`Entrega 2 de 2` (`Tênis Old Skool Black White` da Vans + `Slingback Elena Marrom` da Vicenza + `Papete Duda` da Anacapri):** agrupados na **mesma entrega**, com `Econômico: GRÁTIS` (`15 de dezembro`) e `Expresso: R$ 26,90` (`8 de dezembro`). Assim, embora a ficha da Vans exiba `"Vendido e entregue por Vans"`, na sacola o item da Vans entrou no mesmo pacote logístico (`Entrega 2 de 2`) de Vicenza e Anacapri, ao passo que a Hering gerou entrega e frete próprios.
+   - Sobre o piso de `R$ 399,99`: no CEP consultado em São Paulo Capital, até uma peça avulsa de `R$ 359,90` (`R$ 305,92` pós-voucher) teve `Econômico: Grátis` em `30/11`, de modo que o teste de hoje **não responde** se o piso de `R$ 399,99` conta antes ou depois do voucher fora da capital/campanha (retestar em `01/12` com CEP fora da capital).
+   - Parcelamento observado na sacola: **até `10x sem juros`** respeitando **parcela mínima de `R$ 60,00`** (`R$ 199,90 -> 3x R$ 66,63`; `R$ 305,92 -> 5x R$ 61,18`; `R$ 373,92 -> 6x R$ 62,32`; `R$ 575,84 -> 9x R$ 63,98`; `R$ 1.315,89 -> 10x R$ 131,59`). Ícones de pagamento exibidos: `Visa`, `Mastercard`, `American Express`, `Diners`, `Elo`, `Hipercard`, `Pix`, `G Pay`, `Apple Pay` e `NuPay`.
+
+---
+
+## 3. `ZZPay` (`/zzpay` + Central de Atendimento `atendimento.zzmall.com.br`) e políticas (`30/11/2026`)
+
+- **Central de Atendimento (`ZZ'PAY` em `https://atendimento.zzmall.com.br/hc/pt-br`):**
+  - Percentual base informado na central: **`8%`** (`"O percentual atual de geração é de 8%, podendo variar em campanhas e promoções"`), calculado **`"sobre o valor efetivamente pago, descontando vouchers aplicados e o frete"`**.
+  - Cumulatividade com cupom na geração: `"Posso usar cupom de desconto e ainda receber cashback? Sim, mas o cashback será calculado sobre o valor final pago após os descontos"` — com exceções previstas pela central, incluindo `"Vouchers de promoção que não permitam cashback"`, pedidos OMNI/Prateleira Infinita e Boleto (não testamos geração nem resgate com o `ZZCUPOM43177`).
+  - Validade: **`90 dias corridos`**; teto de resgate: **`20% do valor total do pedido`**; sem valor mínimo de pedido; marcas participantes listadas na central: `Arezzo, Brizza, Schutz, Alexandre Birman, Anacapri, Vans e Vicenza`; `"O resgate de Cashback só é permitido em produtos com preço 'de' e 'por' iguais"` (sem remarcação).
+- **Página institucional `https://www.zzmall.com.br/zzpay` (`Dúvidas frequentes`):**
+  - Exibe 6 perguntas: liberação `"10 dias após o recebimento do produto"` (divergindo da central, que cita `"3 dias, após o faturamento do seu pedido"`), uso em `"até 20% dos seus pedidos"`, seleção de `"pagar com ZZPay"` `"No checkout de produtos vendidos e entregues por ZZ MALL"` e validade de `"90 dias"`.
+- **Outras páginas da Central (`atendimento.zzmall.com.br`):**
+  - `Quais as formas de pagamento?`: ainda informa parcelamento `"em até 6 vezes"` com parcela mínima de `R$ 60,00` (divergindo das `10x sem juros` da vitrine e da sacola) e Pix com QR Code válido por `4 horas`.
+  - `Aviso Importante – Atualização no Processo de Trocas`: troca desabilitada exceto defeito (`até 90 dias corridos`); desistência ou numeração seguem como devolução em `até 7 dias corridos após o recebimento`, com estorno em até `7 dias úteis` após retorno ao CD (`30 a 60 dias` na fatura do cartão).
+
+---
+
+## 4. Reclame Aqui (`/empresa/outstore/`), Search Console, Bing, Trends, Autocomplete e Meta Ads (`30/11/2026`)
+
+- **Reclame Aqui (`30/11/2026`, sem alteração frente a `28/11`):**
+  - `6 meses` (`01/05/2026` a `31/10/2026`): **`REGULAR` (`6.7/10`)**, `449` reclamações, `99,3%` respondidas, `0` aguardando, `72,6%` resolvidas, `56,1%` voltariam a fazer negócio, `183` avaliadas, nota do consumidor `4,87`, tempo médio de resposta `19 dias e 20 horas`.
+  - `12 meses` (`01/11/2025` a `31/10/2026`): **`REGULAR` (`6.9/10`)**, `1.070` reclamações, `99,4%` respondidas, `76,2%` resolvidas, `57,5%` voltariam, `447` avaliadas, nota `5,08`, resposta `17 dias e 11 horas`.
+- **Google Search Console & Bing Webmaster Tools (`30/11/2026`, registro inicial de indexação — 2 dias no ar):**
+  - Inspeção de URL no Google: todas as **6 URLs** (`/cupons/zz-mall` e `ZM1–ZM5`) constam como **indexadas** (`crawl` em `28/11 22:18` e `29/11 02:55`), com canônica alinhada.
+  - Inspeção de URL no Bing: `/cupons/zz-mall` (`28 Nov 18:16`) e `cupom-zz-mall-como-usar` (`28 Nov 19:08`) **indexadas** (`Indexed successfully`).
+  - Relatórios de `28 dias`/`30D`: `0` impressões (dados fechados até `27–28/11`); na aba `24 horas` do GSC (`28–29/11`), registro inicial de `13` impressões e `0` cliques (`zz-mall-e-boa` `8`, `cupom-arezzo-schutz-vans-zz-mall` `3`, `zz-mall-reclame-aqui-nota-reputacao` `1`, `cupom-zz-mall-primeira-compra` `1`).
+- **Google Autocomplete & Google Trends (`geo=BR`, `30/11/2026`):**
+  - Autocomplete: `zz mall cyber monday` = `[]`; `zzpay ` corrige para `zapay como funciona`; `zz mall cashback` ativo; duelos e dúvidas de forma em `arezzo forma grande ou pequena`, `schutz forma grande ou pequena`, `anacapri forma pequena`, `vans tamanho ...`, `bolsa arezzo ...`, `bolsa schutz ...`, `vans ultrarange ...` e `brizza arezzo ...`.
+  - Trends `12 meses` (âncora `zz mall`): Grupo 1 (`zz mall` `41,5`, `cupom arezzo` `49,0`, `cupom schutz` `12,6`, `cupom anacapri` `5,4`, `cupom zz mall` `0,6`); Grupo 2 (`zz mall` `7,1`, `vans ultrarange` `76,1`, `tenis anacapri` `27,4`, `brizza arezzo` `5,8` com pico `24` em dezembro, `arezzo ou schutz` `0,03`). Em `90d`/`7d`, `cyber monday arezzo` = `0` durante toda a Black Friday/Cyber Monday.
+- **Meta Ads Library (`Brasil`, `30/11/2026`, anunciante verificado `ZZ MALL`, `view_all_page_id=105665624555060`):** `~110` anúncios ativos (`App` `~40`, `Arezzo` `~26`, `Black Friday` `~25`, `Schutz` `~25`, `Tênis` `~15`, `Cupom` `~14`, `Anacapri` `~12`, `Vans` `~7`, `Bolsa` `~6`, `Cyber Monday` `0`).
