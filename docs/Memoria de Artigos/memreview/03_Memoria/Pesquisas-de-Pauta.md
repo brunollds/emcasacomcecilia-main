@@ -600,3 +600,11 @@ São 44 artigos, de 20/01 a 06/11/2026, em 5 páginas ([categoria](https://cupom
 - **Origem:** relatório colado pelo Bruno em 30/11 (Trends 12 meses com âncora "zz mall", anúncios da loja na Meta, sacola com Vans). As buscas pelas marcas vendidas superam a do nome da loja.
 - **Conferido aqui:** só o autocompletar de 30/11 das buscas citadas; todas aparecem, salvo "vans ultrarange vale a pena".
 - **Viraram** as propostas ZM6 a ZM9 na seção 3 da [[Fila-de-Pautas]], sem GO.
+
+## Max Titanium: segunda leva (30/11/2026)
+
+Relatório colado pelo Bruno em 30/11 (Trends de novembro, SERP, anúncios da Max na Meta, estoque); só o autocompletar foi relido aqui, em 30/11. Propostas MX5 a MX8 na [[Fila-de-Pautas]].
+
+- **Autocompletar, 30/11:** "horus elite" → max titanium, pré treino, 390g, tabela nutricional, "hórus elite 390g pré treino 400mg cafeína max titanium". "horus max titanium" → 150g, 300g, é bom, composição, sabores. "barra de proteína max titanium" → crisp, dark chocolate truffle, tem açúcar, tabela nutricional, 90g, 41g, cookies, 28g. "power protein bar" → max titanium, 90g, 41g, tabela nutricional, dark chocolate truffle. "max titanium ou dark lab" → creatina, whey, "qual melhor creatina", "qual melhor whey", "dark lab ou max titanium qual o melhor". "adaptogen ou max titanium" → whey, creatina, "qual melhor whey", "qual creatina é melhor"; o inverso também sugere.
+- **Do relatório, não relido:** SERP de "horus elite" sem artigo editorial no Top 5 (página da Max, ML, Amazon, Reel e Shopee); anúncios de parceria ativos da Power Protein Crispy; Dark Lab atrás só de Growth e Integralmédica entre os duelos no Trends de 12 meses, com "whey protein dark lab" em aumento repentino; os três sabores do Hórus Elite e os três formatos de barra em estoque; Multimax sem estoque.
+- **Artigos no ar que tocam o tema:** `pre-treino-max-titanium-horus-ou-egide` (Hórus, Égide, Night Train; sem o Elite), `barra-de-proteina-qual-escolher` (Max só citada), `black-skull-ou-dark-lab`, `max-titanium-ou-growth`, `-ou-integralmedica`, `-ou-dux`, `-ou-probiotica`.
