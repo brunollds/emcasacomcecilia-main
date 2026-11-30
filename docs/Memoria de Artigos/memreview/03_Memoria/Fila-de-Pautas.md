@@ -175,6 +175,17 @@ GO do Bruno em 24/11 para todas menos a NT5: NT1 a NT4 na seção 1, NT7 parada 
 
 Hostinger, Proton e Starlink têm "christmas sale" no autocompletar em inglês. Só viram pauta se a loja anunciar oferta de Natal; ler em 08/12 (a Black Friday da Hostinger vai até 14/12).
 
+**Max Titanium, segunda leva (30/11/2026): propostas sem GO.** Fonte: relatório colado pelo Bruno em 30/11 (Trends, SERP, anúncios na Meta e estoque), conferido aqui só no autocompletar de 30/11 e contra os artigos no ar. Trends, SERP, anúncios e estoque são do relatório, não foram relidos. Sem conflito com Probiótica, Black Skull, Dr. Peanut e Mais Mu.
+
+| Código | Pauta | Parceiros | Busca | Nota |
+|---|---|---|---|---|
+| MX5 | Hórus Elite da Max Titanium: 390 g e 400 mg de cafeína pelo rótulo, perto do Hórus de 300 g e dos outros pré-treinos da marca | Max Titanium (MAX10EMCASACOMCECILIA, até 10%, sem link) | "horus elite" (max titanium, pré treino, 390g, tabela nutricional, "400mg cafeína") | O `pre-treino-max-titanium-horus-ou-egide` (no ar, 28/10) cobre Hórus, Égide e Night Train e não cita o Elite. Escolha do Bruno: artigo novo (o relatório sugere `horus-elite-max-titanium-vale-a-pena`; no padrão do site, "é bom") com link de ida e volta, ou seção nova no artigo existente (seção 4). Rótulo de 400 mg pede aviso de dose do próprio rótulo, sem promessa de efeito. TDZ Force e Shook só pelo rótulo |
+| MX6 | Barra de proteína Max Titanium: Power Protein Bar 41 g e 90 g e Power Protein Crisp, pelo rótulo e pelo preço por grama de proteína | Max Titanium (MAX10EMCASACOMCECILIA, até 10%, sem link) | "barra de proteína max titanium" (41g, 90g, crisp, dark chocolate truffle, tem açúcar, tabela nutricional); "power protein bar" (max titanium, 90g, 41g) | O `barra-de-proteina-qual-escolher` (14/11) só diz que a Max também vende barras e linka o cupom: esta preenche a lacuna e ganha link de lá. "Tem açúcar" responde pela tabela, sem juízo de saúde |
+| MX7 | Max Titanium ou Dark Lab: whey e creatina por dose, proteína e preço | Max Titanium (MAX10EMCASACOMCECILIA, até 10%, sem link); Dark Lab sem link, cupom nem reputação | "max titanium ou dark lab", "creatina max titanium ou dark lab", "whey max titanium ou dark lab", "dark lab ou max titanium qual o melhor" | Um por marca, no molde do `black-skull-ou-dark-lab` (25/10) e dos `max-titanium-ou-*` no ar; conferir que não repete o Black Skull ou Dark Lab. Preço da Dark Lab no site dela, preço de tabela |
+| MX8 | Adaptogen ou Max Titanium: whey e creatina pelo rótulo e pelo custo por 100 g de proteína | Adaptogen (CECILIA, 10%) e Max Titanium (MAX10EMCASACOMCECILIA, até 10%, sem link) | "adaptogen ou max titanium" (whey, creatina, "qual melhor"); "max titanium ou adaptogen" | É a dupla conversão reservada na diretriz de 26/11 (propostas, item A). Duas parceiras: sem "qual é melhor" nem "vale mais a pena" no título e no texto, cada uma no cenário que atende; a busca "qual melhor" é respondida pelo cenário |
+
+Fora: Multimax Complex 90 cápsulas (parte 2 da MX4) segue em espera, sem estoque em 30/11 pelo relatório. Ordem do relatório: MX5, MX6, MX7, MX8.
+
 **ZZ Mall, segunda leva (30/11/2026): ZM6 a ZM8 com GO em 30/11 (seção 1); a ZM9 segue proposta.** Fonte: relatório colado pelo Bruno em 30/11 (Trends 12 meses, BR, âncora "zz mall"; anúncios da loja na Meta; sacola com Vans), conferido aqui só no autocompletar de 30/11. Os números de Trends e de anúncios são do relatório, não foram relidos. Regras do pacote em [[cupom-zz-mall-como-usar]].
 
 | Código | Pauta | Parceiros | Busca | Nota |
