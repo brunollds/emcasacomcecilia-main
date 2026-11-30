@@ -182,7 +182,7 @@ Hostinger, Proton e Starlink têm "christmas sale" no autocompletar em inglês. 
 |---|---|---|---|---|
 | ZM9 | Brizza Arezzo na ZZ Mall (chinelo, papete, plataforma, bolsa) ou "Anacapri é boa?" | ZZ Mall (ZZCUPOM43177) | "brizza arezzo" (chinelo, bolsa, plataforma, papete); "anacapri é boa" (marca, bolsa, sandália, bota, sapatilha, loja) | **Condicionada ao reteste de 01/12:** o relatório sugere que a Anacapri não aceitou o código fora da regra da campanha. Se não aceitar, fica a Brizza e a ZM4 tira a Anacapri do texto. Na "anacapri é boa", o Reclame Aqui citado é o da loja física da Anacapri, outra empresa: não entra |
 
-A ZM9 fica para depois do reteste de 01/12. Nenhuma da leva tira o lugar da ZM1, que segue primeiro.
+A ZM9 fica para depois do reteste de 01/12. ZM1 a ZM5 já estão no ar.
 
 **Natal 2026, segunda rodada (27/11/2026): as pessoas que faltavam.** Evidência em [[Pesquisas-de-Pauta]] (Natal 2026, segunda rodada) e leituras em [[natal-segunda-rodada-leituras-2711]]. Mesmas regras da primeira rodada: faixa pelo preço de tabela, relido de 28/11 em diante; cada código com a loja; sem efeito de produto nem promessa de saúde.
 
