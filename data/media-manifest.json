@@ -146420,6 +146420,52 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/max-titanium/pre-treino-max-titanium-horus-ou-egide-horus-elite-390g.webp",
+      "local_url": "/images/reviews/max-titanium/pre-treino-max-titanium-horus-ou-egide-horus-elite-390g.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 72070,
+      "sha256": "99bc5242b213b61b533f51826cca13545f0561ec9ba53502c777f0a26302c097",
+      "width": 640,
+      "height": 640,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "pre-treino-max-titanium-horus-ou-egide-horus-elite-390g.webp",
+      "storage_filename": "pre-treino-max-titanium-horus-ou-egide-horus-elite-390g.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/pre-treino-max-titanium-horus-ou-egide.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/pre-treino-max-titanium-horus-ou-egide.json",
+          "line": 192,
+          "column": 19,
+          "literal": "/images/reviews/max-titanium/pre-treino-max-titanium-horus-ou-egide-horus-elite-390g.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 168198,
+          "column": 21,
+          "literal": "/images/reviews/max-titanium/pre-treino-max-titanium-horus-ou-egide-horus-elite-390g.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/99bc5242b213b61b533f51826cca13545f0561ec9ba53502c777f0a26302c097/pre-treino-max-titanium-horus-ou-egide-horus-elite-390g.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/99bc5242b213b61b533f51826cca13545f0561ec9ba53502c777f0a26302c097/pre-treino-max-titanium-horus-ou-egide-horus-elite-390g.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-30T15:57:03.056Z",
+      "verification_etag_or_digest": "99bc5242b213b61b533f51826cca13545f0561ec9ba53502c777f0a26302c097",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/max-titanium/pre-treino-max-titanium-horus-ou-egide-night-train-300g.webp",
       "local_url": "/images/reviews/max-titanium/pre-treino-max-titanium-horus-ou-egide-night-train-300g.webp",
       "media_kind": "image",
@@ -146547,6 +146593,52 @@
       "uploaded_at": null,
       "verified_at": "2026-10-29T02:03:56.501Z",
       "verification_etag_or_digest": "f4d94a5338d1376f278d792c0a12a7487bd5392dfac7d71900740492853d47e0",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/max-titanium/pre-treino-max-titanium-horus-ou-egide-tabela-horus-elite-390g.webp",
+      "local_url": "/images/reviews/max-titanium/pre-treino-max-titanium-horus-ou-egide-tabela-horus-elite-390g.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 46476,
+      "sha256": "08e3cfa794bdb54751a82ef4ff0a3a44c893b72bfe6cbeae91604b88ab5ca99a",
+      "width": 640,
+      "height": 640,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "pre-treino-max-titanium-horus-ou-egide-tabela-horus-elite-390g.webp",
+      "storage_filename": "pre-treino-max-titanium-horus-ou-egide-tabela-horus-elite-390g.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/pre-treino-max-titanium-horus-ou-egide.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/pre-treino-max-titanium-horus-ou-egide.json",
+          "line": 200,
+          "column": 19,
+          "literal": "/images/reviews/max-titanium/pre-treino-max-titanium-horus-ou-egide-tabela-horus-elite-390g.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 168206,
+          "column": 21,
+          "literal": "/images/reviews/max-titanium/pre-treino-max-titanium-horus-ou-egide-tabela-horus-elite-390g.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/08e3cfa794bdb54751a82ef4ff0a3a44c893b72bfe6cbeae91604b88ab5ca99a/pre-treino-max-titanium-horus-ou-egide-tabela-horus-elite-390g.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/08e3cfa794bdb54751a82ef4ff0a3a44c893b72bfe6cbeae91604b88ab5ca99a/pre-treino-max-titanium-horus-ou-egide-tabela-horus-elite-390g.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-11-30T15:57:03.385Z",
+      "verification_etag_or_digest": "08e3cfa794bdb54751a82ef4ff0a3a44c893b72bfe6cbeae91604b88ab5ca99a",
       "verification_status": "verified"
     },
     {
