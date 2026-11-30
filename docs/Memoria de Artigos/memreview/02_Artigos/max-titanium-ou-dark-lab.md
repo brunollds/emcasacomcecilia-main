@@ -9,9 +9,9 @@ category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Comparativo de Suplemento"
 anexo_tipo: "Anexo-Suplementos-Alimentos"
-status: "briefing"
+status: "em-conformacao-json"
 responsavel: "Claude"
-proxima_acao: "decisao-do-bruno"
+proxima_acao: "job-6"
 bloqueado_por: "nenhum: Dark Lab relida no navegador do app em 30/11 (ver \"Leitura da Dark Lab em 30/11\"); reler os preços das duas marcas no dia da redação, porque 30/11 é fim de Black Friday"
 data_criacao: "2026-11-30"
 i18n_cluster: null
@@ -127,7 +127,7 @@ Preço = `Price` da VTEX (preço de venda no site, sem Pix, sem cupom). Não se 
 
 ### 4.3 Teto com o cupom (só como limite, não como resultado)
 
-O cupom dá "até 10%" e o percentual varia por produto (dossiê; pedido do Bruno de 25/11: sempre "até 10% OFF"). O teto é a conta do preço de tabela com 10% a menos. Não é preço de carrinho. Teto da whey: pote R$ 30,06 e refil R$ 28,06 por 100 g de proteína. Teto da creatina: 300 g R$ 0,90 por dose, 500 g R$ 0,54, 1 kg R$ 0,45. O texto diz "até 10%" e não cita esses números como preço com código.
+O cupom dá "até 10% OFF" (pedido do Bruno de 25/11: sempre "até 10% OFF", sem percentual menor e sem "varia"). O teto é a conta do preço de tabela com 10% a menos. Não é preço de carrinho. Teto da whey: pote R$ 30,06 e refil R$ 28,06 por 100 g de proteína. Teto da creatina: 300 g R$ 0,90 por dose, 500 g R$ 0,54, 1 kg R$ 0,45. O texto diz "até 10%" e não cita esses números como preço com código.
 
 ---
 
@@ -228,7 +228,7 @@ Origem: `01_Parceiros/Black-Skull.md` e `02_Artigos/black-skull-ou-dark-lab.md` 
 - **Creatina: dose de 5 g e preço por dose:** tabela da Max com 60, 100, 200 e 50 porções; Dark Lab com o preço da página. Dose do rótulo e nada além.
 - **Creapure:** a ficha da Max declara no pote de 250 g. Dark Lab: a página de nenhuma das creatinas cita Creapure (30/11).
 - **Qual escolher, por cenário:** (a) menor preço por 100 g de proteína no whey; (b) menor preço por dose na creatina; (c) pote de entrada; (d) selo Creapure. Sem "qual é melhor" e sem "vale mais a pena" no título nem no texto; cada linha diz o cenário.
-- **Cupom:** MAX10EMCASACOMCECILIA, até 10% OFF, com o aviso de que o percentual varia. Sem número de cupom como preço.
+- **Cupom:** MAX10EMCASACOMCECILIA, até 10% OFF, sem percentual menor e sem "varia". Conta com o código é conta nossa, não preço de carrinho.
 - **Alergênicos e avisos:** lactose e soja na Max; trigo no Cookies & Cream da Max; lactose na Dark Lab (24/10).
 - **Perguntas frequentes:** "Dark Lab ou Max Titanium: qual o melhor?" (a resposta é o cenário, sem "é melhor"); "creatina de 300 g rende quantas doses?" (60, pela tabela); "a creatina da Max é Creapure?" (só o pote de 250 g, pela ficha).
 - **Quadro final:** uma linha por pote, com preço do dia, dose, porções e R$ por dose ou por 100 g de proteína.
@@ -306,3 +306,198 @@ O Cloudflare bloqueou a leitura por script; a página abriu no navegador do app 
 - Sabores do whey: baunilha, chocolate, morango, cookies, cappuccino, coco, gelato di latte e banoffee (disponibilidade do dia não entra no texto).
 - Outros itens vistos e fora do artigo: Whey Protein Concentrado 1 kg, Whey One Refil 900 g, Iso Whey Zero 900 g, creatina de 150 g, 600 g e em cápsulas, kits e o "Leve 2" de Black Friday (campanha: fora).
 - Em 24/10 o refil estava a R$ 149,89 no site; em 30/11, R$ 129,89. O preço da Dark Lab mexe com campanha: o texto dá a data da leitura e manda conferir no site.
+
+---
+
+# Rascunho (Job 2, 30/11/2026)
+
+**title:** Max Titanium ou Dark Lab: whey e creatina por dose, proteína e preço
+**seoTitle:** Max Titanium ou Dark Lab: whey e creatina por dose e preço
+**metaDescription:** MAX10EMCASACOMCECILIA dá até 10% OFF na Max Titanium. Whey e creatina da Max e da Dark Lab por dose, proteína e preço por 100 g.
+**description:** Whey de 900 g e creatina da Max Titanium e da Dark Lab comparados por dose, proteína e preço por 100 g, com o preço de tabela de cada loja e o cupom de até 10% da Max.
+**category:** guias-praticos-utilidade | **reviewKind:** guia | **type:** Comparativo de Suplemento | **affiliate:** max-titanium | **coupon:** MAX10EMCASACOMCECILIA | **somente-pt**
+
+Convenção do rascunho: `[RELER 01/12]` marca o preço na primeira menção; as contas derivadas herdam a marca. As marcas saem do texto final depois da releitura.
+
+## Resposta rápida
+
+No whey de 900 g e na creatina, Max Titanium e Dark Lab têm a mesma dose, e a Dark Lab custa menos por dose nos preços do site. A Max tem o selo Creapure num pote de creatina e até 10% OFF com o MAX10EMCASACOMCECILIA. Preço ou selo: os perfis estão em "Quem escolhe o quê".
+
+## Whey de 900 g: a dose é igual, o preço por 100 g de proteína não
+
+A dose é a mesma nas duas marcas, então quem decide é o preço, e nele a Dark Lab sai abaixo da Max no refil e no pote. A loja informa: a tabela nutricional da Max, no sabor baunilha, traz 30 g por dose com 21 g de proteína, tanto no pote quanto no refil. A página da Dark Lab diz o mesmo.
+
+| Produto | Preço do site | Doses no pote | Proteína no pote | R$ por dose | R$ por 100 g de proteína |
+|---|---|---|---|---|---|
+| Max 100% Whey Refil 900 g | R$ 196,39 [RELER 01/12] | 30 | 630 g | R$ 6,55 | R$ 31,17 |
+| Max 100% Whey Pote 900 g | R$ 210,39 [RELER 01/12] | 30 | 630 g | R$ 7,01 | R$ 33,40 |
+| Dark Lab 100% Whey Refil 900 g | R$ 129,89 [RELER 01/12] | 30 | 630 g | R$ 4,33 | R$ 20,62 |
+| Dark Lab 100% Whey Pote 900 g | R$ 169,89 [RELER 01/12] | 30 | 630 g | R$ 5,66 | R$ 26,97 |
+
+*Legenda: preços do site em 30/11, no cartão, sem Pix e sem cupom. Max: dose e proteína pela tabela da baunilha. Dark Lab: dose e proteína pelo texto da página. Fora da conta: o concentrado de 1 kg da Dark Lab, que não traz a proteína por dose na página.*
+
+Conta nossa, pelo preço do site e pela proteína de cada embalagem: a cada 100 g de proteína, o refil da Dark Lab sai R$ 10,55 abaixo do refil da Max, e o pote dela, R$ 6,43 abaixo do pote da Max. Nas duas marcas o pote custa mais que o refil e traz a mesma dose e a mesma proteína: escolha o pote pela embalagem, não pela conta.
+
+A medida da dose de 30 g muda de uma embalagem para outra: o pote da Max pede 2 dosadores, o refil pede 3 colheres de sopa cheias, e a Dark Lab fala em 1 dosador.
+
+Quem tem alergia olha o sabor antes do preço. A Max declara que o whey contém derivados de leite e de soja, contém lactose e pode conter ovo. Baunilha e chocolate não têm glúten, mas o Cookies & Cream contém trigo. Na Dark Lab, confira a tabela e os alergênicos na embalagem que chegar.
+
+Quem procura outro whey da Max (Whey Pro, Top Whey 3W, IsoWhey ou Super Whey) acha a linha inteira no [guia de whey da Max](/reviews/whey-max-titanium-qual-escolher).
+
+## Creatina: dose de 5 g nas duas e preço por dose em cada pote
+
+Na creatina, a Dark Lab sai abaixo da Max nos três tamanhos, e nas duas marcas o pote maior baixa o preço por dose. A tabela da Max traz 5 g (5.000 mg) por dose nos três potes. Na Dark Lab, as páginas dos potes de 300 g e de 1 kg também falam em 5 g, e a do pote de 500 g fala em 3 g. O quadro usa 5 g nos seis potes; confira o dosador da embalagem que chegar.
+
+| Pote | Max: preço | Max: R$ por dose | Dark Lab: preço | Dark Lab: R$ por dose |
+|---|---|---|---|---|
+| 300 g (60 doses) | R$ 59,90 [RELER 01/12] | R$ 1,00 | R$ 34,89 [RELER 01/12] | R$ 0,58 |
+| 500 g (100 doses) | R$ 59,90 [RELER 01/12] | R$ 0,60 | R$ 45,89 [RELER 01/12] | R$ 0,46 |
+| 1 kg (200 doses) | R$ 99,90 [RELER 01/12] | R$ 0,50 | R$ 82,89 [RELER 01/12] | R$ 0,41 |
+
+*Legenda: mesma leitura de preços do quadro do whey, no cartão, sem Pix e sem cupom. R$ por dose de 5 g = preço do pote ÷ número de doses pelo peso.*
+
+No pote de entrada, de 300 g, a Max custa R$ 25,01 a mais que a Dark Lab pelo mesmo número de doses. A distância cai nos potes maiores: R$ 0,14 por dose no de 500 g e R$ 0,09 no de 1 kg. No site da Max, o pote de 500 g custa o mesmo que o de 300 g: quem vai comprar a Max olha primeiro o de 500 g.
+
+Nos ingredientes, a Max declara creatina monohidratada com antiumectante (dióxido de silício) nos potes de 300 g a 1 kg. A Dark Lab vende a dela com o nome Creatina Monoidratada.
+
+Quem toma uma dose por dia e já sabe que vai continuar fica com o pote de 1 kg, o mais barato por dose nas duas marcas: dura 200 dias, contra 60 do pote de 300 g. Quem só quer testar a marca gasta menos com o de 300 g, mesmo sendo o mais caro por dose.
+
+## Creapure: o selo aparece só em um pote da Max
+
+A Max declara o selo Creapure no pote de 250 g, com creatina produzida na Alemanha pela Alzchem; os potes de 300 g, 500 g e 1 kg não declaram. O de 250 g tem 50 doses de 5 g e custa R$ 139,89 [RELER 01/12], ou R$ 2,80 por dose, mais que o dobro de qualquer pote do quadro acima. A página da Dark Lab não cita Creapure em nenhuma das três creatinas.
+
+O selo diz de onde vem a matéria-prima; a dose do rótulo segue a mesma. Quem quer o selo escrito no pote tem uma opção, e ela está na Max. Quem decide só pelo preço por dose deixa o Creapure de lado.
+
+## Cupom da Max: o que o MAX10EMCASACOMCECILIA muda na conta
+
+O MAX10EMCASACOMCECILIA dá até 10% OFF na Max Titanium, vale em todas as formas de pagamento, em conta nova e antiga, e soma com as promoções do site. O código vai no campo "Cupom de Desconto" do carrinho; as regras estão na [página da loja](/cupons/max-titanium). A Dark Lab não tem cupom nosso.
+
+O código encurta a distância, sem inverter a ordem dos quadros. Com 10% sobre o preço do site, o refil da Max iria a R$ 28,06 [RELER 01/12] por 100 g de proteína e a creatina de 300 g, a R$ 0,90 por dose. Nos potes de 500 g e de 1 kg, a dose iria a R$ 0,54 e a R$ 0,45, a centavos da Dark Lab. É conta sobre o preço do site, não o valor de um carrinho.
+
+Frete grátis e brinde contam sobre o valor final, depois do cupom. O mínimo do frete grátis vai de R$ 104 na capital de São Paulo a R$ 599 no Norte: num carrinho no limite, confira se o frete e o brinde continuam lá depois de aplicar o código.
+
+## Quem escolhe o quê
+
+Sem uma vencedora geral: cada perfil pesa uma coisa.
+
+- **Menor preço por 100 g de proteína no whey de 900 g:** a Dark Lab, no refil e no pote, pelos preços do quadro (R$ 20,62 contra R$ 31,17 nos refis).
+- **Menor preço por dose na creatina:** a Dark Lab nos três tamanhos; quanto maior o pote, menor a diferença.
+- **Pote de entrada para testar a marca:** a Dark Lab de 300 g custa menos; na Max, o de 500 g sai pelo preço do de 300 g.
+- **Selo Creapure escrito no pote:** a Max, no de 250 g; a Dark Lab não cita o selo.
+- **Quem já compra na Max:** o MAX10EMCASACOMCECILIA dá até 10% OFF, e na creatina o pote de 1 kg é o menor preço por dose da marca.
+
+Quanto tomar, ou se um suplemento cabe no seu caso, é pergunta para médico ou nutricionista; aqui entra só o que o rótulo e a página declaram.
+
+> **Emphasis (assinado):** Os dois lados vendem a mesma dose; o que separa é o preço por dose e o que você quer ver escrito no pote. Quem decide pela conta acha a resposta no quadro; quem decide pelo selo ou pelo cupom acha na Max.
+
+## Perguntas frequentes
+
+Dark Lab ou Max Titanium: qual o melhor? Depende do critério. No preço por 100 g de proteína do whey e no preço por dose da creatina, a Dark Lab sai abaixo nos quadros acima; no selo Creapure e no cupom, a Max.
+
+Qual é o cupom da Max Titanium? MAX10EMCASACOMCECILIA, com até 10% OFF. Ele vai no campo "Cupom de Desconto" do carrinho e vale em todas as formas de pagamento.
+
+A creatina de 300 g da Max rende quantas doses? São 60 doses de 5 g, pela tabela nutricional do pote. O preço por dose de cada tamanho está no quadro da creatina.
+
+Qual creatina é mais pura: Dark Lab ou Max Titanium? O que dá para comparar é o que está escrito: a Max declara o selo Creapure só no pote de 250 g, e a página da Dark Lab não cita selo em nenhuma das três creatinas.
+
+## decision
+
+- **takeIf:**
+  1. Leve a Dark Lab se o menor preço por 100 g de proteína no whey de 900 g e o menor preço por dose na creatina decidem a compra, nos três tamanhos de pote.
+  2. Leve a Max se você quer o selo Creapure declarado no pote de 250 g ou se a compra já é da Max e vai usar o MAX10EMCASACOMCECILIA, com até 10% OFF.
+- **skipIf:**
+  1. Passe na Dark Lab se o selo Creapure escrito no pote é o que você procura: nenhuma das três creatinas dela cita o selo.
+  2. Passe na Max se o menor preço por dose é o único critério: nos quadros, ela fica atrás da Dark Lab no whey e nos três potes de creatina, mesmo com os 10% do cupom.
+
+## editorialNote
+
+Podemos receber comissão pelo cupom MAX10EMCASACOMCECILIA. Ninguém da equipe usou os produtos.
+
+## relatedArticles sugeridos (só slug)
+
+`whey-max-titanium-qual-escolher`, `creatina-max-titanium-qual-pote`, `black-skull-ou-dark-lab`, `cupom-max-titanium-como-usar`, `kit-max-titanium-quando-compensa`
+
+Links no corpo (2): `/reviews/whey-max-titanium-qual-escolher` e `/cupons/max-titanium`. A remissão ao `black-skull-ou-dark-lab` do briefing ficou só em relacionados (sobra um link interno, se o Job 3 quiser a frase).
+
+## Plano de imagens
+
+Capa (Job 6): logo da Max + ilustração dos potes de whey e creatina, sem sabor e sem resultado, nada da Dark Lab.
+
+| # | Seção | Mostra | Origem | Alt sugerido | Legenda sugerida | href |
+|---|---|---|---|---|---|---|
+| 1 | Whey de 900 g | Tabela nutricional do 100% Whey Pote 900 g, baunilha (30 g, 21 g de proteína) | Imagem da loja `100--Whey-Baunilha-Tabela-Nutricional.png` | Tabela nutricional do 100% Whey Pote 900 g Max Titanium, baunilha: porção de 30 g com 21 g de proteína | Tabela da baunilha, a que decide a proteína por dose | `https://www.maxtitanium.com.br/100-whey-pote-900g/p` (sponsored) |
+| 2 | Creatina | Tabela da Creatina 300 g (5 g por dose, 60 porções) | Imagem da loja `Creatina-300g-Tabela-Nutricional.jpg` | Tabela nutricional da Creatina 300 g Max Titanium: porção de 5 g, 60 porções por embalagem | Tabela do pote de 300 g | `https://www.maxtitanium.com.br/creatina-pote-300g/p` (sponsored) |
+| 3 | Creapure | Pote da Creatina Creapure 250 g | Foto oficial da loja (ficha do produto) | Pote de 250 g da Creatina Creapure Max Titanium | O Creapure 250 g, o único pote da Max com o selo declarado | `https://www.maxtitanium.com.br/creatina-creapure-250g/p` (sponsored) |
+| 4 | Quem escolhe o quê | Quadro nosso com preço por 100 g de proteína e por dose, só texto, sem logo nem foto da Dark Lab | Montagem nossa, refeita com os preços relidos | Quadro comparando preço por 100 g de proteína do whey e preço por dose da creatina, Max e Dark Lab | Os números dos quadros do artigo, lado a lado | nenhum |
+
+Nenhuma foto, print ou logo da Dark Lab. Nenhuma tabela da Dark Lab em imagem.
+
+## Matriz de claims
+
+| Afirmação | Tipo | Fonte exata | Data | Status |
+|---|---|---|---|---|
+| Max whey: 30 g por dose, 21 g de proteína, 30 doses, pote e refil (baunilha) | Rótulo | Tabelas `100--Whey-Baunilha-Tabela-Nutricional.png` e `100--Whey-Refil-Baunilha-Tabela-Nutricional.png` | 30/11 | [x] |
+| Max whey: página diz "até 20 g" | Divergência | API VTEX, `100-whey-pote-900g`, "Desenvolvido" | 30/11 | [ ] não entra no texto (briefing, seção 13); o texto usa os 21 g da tabela |
+| Max whey: R$ 210,39 pote, R$ 196,39 refil | Preço | API VTEX, `Price` | 30/11 | [ ] RELER 01/12 |
+| Max whey: contém leite, soja, lactose; pode conter ovo; baunilha e chocolate sem glúten; Cookies & Cream com trigo | Alergênico | Ficha `100-whey-pote-900g` e `100-whey-refil-900g` | 30/11 | [x] |
+| Max whey: pote 2 dosadores, refil 3 colheres de sopa cheias | Modo de preparo | Ficha de cada produto | 30/11 | [x] |
+| Dark Lab whey: 30 g, 21 g de proteína, 1 dosador; R$ 129,89 refil, R$ 169,89 pote | Página + preço | `/products/<handle>.js` e busca do site, navegador do app | 30/11 | [ ] RELER 01/12 |
+| Dark Lab concentrado 1 kg: proteína por dose não publicada | Página | Leitura de 24/10 (`black-skull-ou-dark-lab`) | 24/10 | [ ] confirmar em 01/12 |
+| Contas por 100 g de proteína (630 g por pote) e por dose; diferenças R$ 10,55 e R$ 6,43 | Conta nossa | Preços e doses acima | 30/11 | [ ] refazer após RELER |
+| Max creatina: 5 g (5.000 mg), 60/100/200/50 porções | Rótulo | Tabelas 300 g, 500 g, 1 kg e Creapure 250 g | 30/11 | [x] |
+| Max creatina: R$ 59,90 (300 g e 500 g), R$ 99,90 (1 kg), R$ 139,89 (Creapure) | Preço | API VTEX, `Price` | 30/11 | [ ] RELER 01/12 |
+| Max creatina: monohidratada com dióxido de silício (300 g a 1 kg) | Ingredientes | Ficha de cada pote | 30/11 | [x] |
+| Creapure só no 250 g, produzido na Alemanha pela Alzchem | Ficha | `creatina-creapure-250g` | 30/11 | [x] |
+| Dark Lab creatina: 5 g (300 g, 1 kg), 3 g na página do 500 g; R$ 34,89, R$ 45,89, R$ 82,89; nenhuma cita Creapure | Página + preço | Leitura em navegador, `/products/<handle>.js` | 30/11 | [ ] RELER 01/12 |
+| MAX10EMCASACOMCECILIA: até 10% OFF, todas as formas de pagamento, conta nova e antiga, soma com promoções do site, campo "Cupom de Desconto" | Condição comercial | Dossiê Max-Titanium, `couponsData.ts`, teste de 14/10 | 14/10 | [x] |
+| Conta com 10%: refil R$ 28,06 por 100 g; creatina 300 g, 500 g e 1 kg a R$ 0,90, R$ 0,54 e R$ 0,45 por dose | Conta nossa (limite) | Preço do site × 0,9 | 30/11 | [ ] refazer após RELER |
+| Frete grátis por região (R$ 104 a R$ 599), avaliado após o cupom; brinde pelo valor final pago | Política | `/politicas/politica-de-frete` e `/politica-de-brindes` | 30/11 | [x] |
+| Qualquer efeito, força, massa, "é bom/melhor", pureza como qualidade | Alegação | n/a | n/a | [ ] não entra |
+
+## Preços a reler em 01/12
+
+Max Titanium (API VTEX, `Price`, sem Pix, sem cupom, sem riscado):
+- 100% Whey Pote 900 g, `https://www.maxtitanium.com.br/100-whey-pote-900g/p`: R$ 210,39 (em 05/11 estava R$ 179,90)
+- 100% Whey Refil 900 g, `https://www.maxtitanium.com.br/100-whey-refil-900g/p`: R$ 196,39
+- Creatina 300 g, `https://www.maxtitanium.com.br/creatina-pote-300g/p`: R$ 59,90
+- Creatina 500 g, `https://www.maxtitanium.com.br/creatine-pote-500g/p`: R$ 59,90 (riscado R$ 115,60 na loja; em 28/10 era R$ 87,53, fora de campanha)
+- Creatina 1 kg, `https://www.maxtitanium.com.br/creatina-1kg/p`: R$ 99,90
+- Creatina Creapure 250 g, `https://www.maxtitanium.com.br/creatina-creapure-250g/p`: R$ 139,89
+
+Dark Lab (site oficial, preço do site sem Pix, sem riscado, leitura em navegador):
+- 100% Whey Protein Refil 900 g: R$ 129,89 (em 24/10 era R$ 149,89)
+- 100% Whey Protein Pote 900 g: R$ 169,89
+- Creatina Monoidratada 300 g: R$ 34,89
+- Creatina Monoidratada 500 g (refil): R$ 45,89
+- Creatina Monoidratada 1 kg (refil): R$ 82,89
+- Reconfirmar também se o Concentrado 1 kg continua sem proteína por dose.
+
+Refazer depois da releitura: todas as contas por dose e por 100 g de proteína, as diferenças do texto (R$ 10,55, R$ 6,43, R$ 25,01, R$ 0,14, R$ 0,09), a conta com 10% do capítulo do cupom, a ordem dos perfis em "Quem escolhe o quê", a data da legenda e a frase "o pote de 500 g custa o mesmo que o de 300 g".
+
+## Revisão (Job 3, 30/11/2026)
+
+**Veredito: APROVADO COM PENDÊNCIAS** (só a releitura de preços de 01/12). Resposta rápida: 57 palavras. Description: 167 caracteres. metaDescription: 128, código até o caractere 21. Datas no corpo: 1 (legenda do quadro do whey).
+
+Números conferidos contra o briefing (seções 4 e "Leitura da Dark Lab em 30/11") e refeitos: os 10 preços, R$ por dose e por 100 g de proteína dos dois quadros, as diferenças (R$ 10,55, R$ 6,43, R$ 25,01, R$ 0,14, R$ 0,09), o Creapure (R$ 2,80) e a conta com 10% (R$ 28,06, R$ 0,90, R$ 0,54, R$ 0,45). Todos batem. Frete (R$ 104 a R$ 599) e brinde batem com o dossiê da Max.
+
+O que mudou (antes → depois):
+- **Resposta rápida:** "decide o preço por 100 g", sem dizer quem sai abaixo → diz que a Dark Lab custa menos por dose, que a Max tem o Creapure e o código, e aponta os perfis (57 palavras).
+- **Whey, 1ª frase (C12):** "não há o que comparar em proteína" → conclusão: mesma dose, a Dark Lab sai abaixo no refil e no pote.
+- **Whey, "até 20 g" da página da Max:** saiu do corpo (briefing, seção 13 e matriz: a divergência não entra; o texto usa os 21 g da tabela).
+- **Whey, conta:** saiu o passo a passo "21 g × 30 doses = 630 g" (já está no quadro).
+- **Whey, alergênicos:** "contém leite, soja e lactose" → "derivados de leite e de soja, contém lactose", como a loja declara; ganhou frase de entrada.
+- **"Ficam fora desta conta" (bastidor no corpo):** o concentrado de 1 kg da Dark Lab foi para a legenda do quadro; os outros wheys da Max viraram orientação com o link do guia.
+- **Creatina, 1ª frase (C12) e dose:** agora abre com a Dark Lab abaixo nos três tamanhos; "a conta é por grama" (contradizia o quadro por dose) → "o quadro usa 5 g nos seis potes; confira o dosador da embalagem que chegar". Saiu a repetição de 60, 100 e 200 doses; "200 doses contra 60" → "dura 200 dias, contra 60".
+- **Creapure:** "o mais alto da tabela" (o pote não está no quadro) → "mais que o dobro de qualquer pote do quadro acima".
+- **Cupom:** "no teto de 10%" e "o teto da Max" → "com 10% sobre o preço do site"; saiu a repetição dos R$ 0,46 e R$ 0,41 da Dark Lab; "não inverte a ordem" + "ainda acima" → "encurta a distância, sem inverter a ordem dos quadros"; aviso de frete e brinde virou instrução ("confira se continuam lá"). No `decision`, "mesmo no teto do cupom" → "mesmo com os 10% do cupom".
+- **Veredito:** o perfil da Max ganhou motivo (pote de 1 kg, menor preço por dose da marca; 500 g pelo preço do de 300 g); saiu a repetição das 60 doses.
+- **FAQ:** a resposta do cupom ganhou o campo e as formas de pagamento; a das 60 doses aponta o quadro.
+- **Briefing (C11):** as duas menções a "o percentual varia" (seções 4.3 e 9) foram trocadas por "até 10% OFF", para o Job 4 não herdar.
+
+Checklist: itens 1 a 10 passam (o 9 com 4 imagens no corpo). C1 a C14 passam: C2 = 1 data; C3 = 0; C4 = 0; C5 = 0 no corpo; C9 = "A loja informa:" 1 vez e "Conta nossa" 1 vez; C13c = `decision` sem R$ e sem markdown; C13d = pergunta literal do cupom no FAQ; C14 = nenhum título em pergunta. Leitura em voz alta (resposta rápida e capítulo da creatina): soa como pessoa ajudando.
+
+Pendente para 01/12:
+- Reler os 11 preços da lista "Preços a reler em 01/12" e tirar os marcadores `[RELER 01/12]`.
+- Refazer as contas e, além do que a lista já pede, reconferir as frases que dependem da ordem dos preços: "a Dark Lab custa menos por dose" (resposta rápida), "mais que o dobro de qualquer pote do quadro" (Creapure), "a centavos da Dark Lab" e "sem inverter a ordem dos quadros" (cupom), e "na Max, o de 500 g sai pelo preço do de 300 g" (veredito).
+- Reconfirmar se o concentrado de 1 kg da Dark Lab segue sem proteína por dose (legenda do quadro do whey).
+- O artigo `black-skull-ou-dark-lab` traz a Dark Lab com preços de 24/10: se a releitura confirmar os preços novos, os dois andam juntos (briefing, seção 3).
