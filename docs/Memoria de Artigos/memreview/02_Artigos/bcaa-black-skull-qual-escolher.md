@@ -155,7 +155,7 @@ Leitura das buscas que não batem com o catálogo: "30 cápsulas", "30 tablets" 
 | BCAA 2400: ingredientes (L-leucina, L-isoleucina, L-valina, celulose, PVP, dióxido de silício, HPMC, triacetina); "não contém glúten" | A loja informa: | Ficha | Ficha, "Ingredientes" | 30/11 | Sim |
 | BCAA 2400: tomar 4 tabletes uma vez ao dia, com água | A loja informa: | Ficha (modo de consumo) | Ficha e rótulo (porção de 4 tabletes) | 30/11 | Sim, como porção do rótulo |
 | BCAA 2400 e 9EAA: "recomendação para adultos acima de 19 anos" e "consumir conforme a recomendação de um profissional de saúde" | A loja informa: | Advertência | Ficha | 30/11 | Sim (advertência) |
-| BCAA 2400: "consumir imediatamente após o preparo; armazenar em local seco, ao abrigo de luz; consumir em até 30 dias após o lacre interno" | A loja informa: | Advertência de uso | Ficha | 30/11 | Sim |
+| BCAA 2400: "consumir imediatamente após o preparo; armazenar em local seco, ao abrigo de luz; consumir em até 30 dias após o lacre interno" | A loja informa: | Advertência de uso | Ficha | 30/11 | Sim, sem "consumir imediatamente após o preparo" (frase de pó na ficha de um tablete) |
 | 9EAA 300 g: 60 porções de 5 g (1 dosador) | A loja informa: | Rótulo | Tabela nutricional (imagem `ids/165590`) | 30/11 | Sim |
 | 9EAA: 2 kcal, 0,6 g de carboidrato e 0 g de açúcar, proteína e gordura por porção | A loja informa: | Rótulo | Mesma tabela | 30/11 | Sim |
 | 9EAA: leucina 1.000 mg, lisina 315 mg, valina 500 mg, isoleucina 500 mg, treonina 200 mg, fenilalanina 265 mg, metionina 200 mg, histidina 250 mg, triptofano 250 mg por porção (3.480 mg no total) | A loja informa: | Rótulo | Mesma tabela | 30/11 | Sim |
@@ -256,6 +256,8 @@ Se o 9EAA voltar ao preço de lista (R$ 99,90 no site), a dose passa a R$ 1,67 (
 ---
 
 ## Perguntas para o Bruno
+
+**Revisão do Job 1 (30/11):** as perguntas 1, 2, 5 e 6 já têm resposta por regra e não voltam ao Bruno: entra só o que a loja vende, o preço é relido no dia da publicação, o número da Anvisa fica fora do texto e o link de volta já está na seção 4 da Fila. A 3 e a 4 seguem com a recomendação do briefing, salvo decisão contrária do Bruno.
 
 1. **Ficam fora os BCAA que a loja não vende (30 tabletes, pó, 2500, 6000, 4:1:1)?** Recomendação: sim. O catálogo de 30/11 e o sitemap de produtos não os trazem; a categoria e o autocompletar sim. O artigo diz uma vez que não estão à venda.
 2. **Preço de tabela hoje (30/11, ainda Black Friday):** publicar com R$ 39,90 e R$ 49,95, ou esperar a releitura no dia da publicação? Recomendação: reler no dia, e se o 9EAA voltar a R$ 99,90, refazer a conta (R$ 1,67 por dose).

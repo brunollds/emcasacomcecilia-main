@@ -29,7 +29,7 @@ coupon: "CECILIA10"
 
 # Briefing de Pauta: Whey Bar Gourmet Zero Black Skull (BK3)
 
-Pauta BK3 da Frente B da Black Skull (GO do Bruno em 30/11/2026, seção "Black Skull, Frente B" da [[Fila-de-Pautas]]). Cobre a linha de barras da Black Skull à venda em 30/11: a Whey Bar Gourmet Zero (caixa de 12, sete sabores) e a Whey Bar Gourmet com colostro (display de 12, dez sabores, esgotada no dia). Os números saem da API pública VTEX da loja, da ficha de cada barra e da tabela nutricional em imagem, lida em 30/11. Dados brutos em `C:\Users\Bruno\AppData\Local\Temp\claude\a208b932d02a21a3\9b469ae8-be36-42ef-93b4-70f236a4d3e4\scratchpad\bk\raw\`.
+Pauta BK3 da Frente B da Black Skull (GO do Bruno em 30/11/2026, seção "Black Skull, Frente B" da [[Fila-de-Pautas]]). Cobre a linha de barras da Black Skull à venda em 30/11: a Whey Bar Gourmet Zero (caixa de 12, sete sabores) e a Whey Bar Gourmet com colostro (display de 12, dez sabores, esgotada no dia). Os números saem da API pública VTEX da loja, da ficha de cada barra e da tabela nutricional em imagem, lida em 30/11.
 
 **Estado da pesquisa (30/11/2026):** catálogo, preço, estoque e ficha lidos por API e HTML das fichas, sem navegador, sem carrinho e sem login. Tabela nutricional lida na imagem. Preço de tabela = campo `price` da API; o `ListPrice` aparece no texto só como riscado de referência (não entra no artigo).
 
@@ -94,8 +94,8 @@ Preço da caixa em `price` (campo de venda da API). "Por barra" é a caixa divid
 
 | Linha | Caixa | Barras | Por barra | Proteína por barra | Por g de proteína | Com o código: por barra e por g |
 |---|---|---|---|---|---|---|
-| Whey Bar Gourmet Zero, 45 g | R$ 79,90 | 12 | R$ 6,66 | 12 g | R$ 0,55 | até R$ 5,99 e até R$ 0,50 |
-| Whey Bar Gourmet com colostro, 45 g (esgotada em 30/11) | R$ 109,90 | 12 | R$ 9,16 | não publicada em imagem | — | até R$ 8,24 (não se aplica: sem estoque) |
+| Whey Bar Gourmet Zero, 45 g | R$ 79,90 | 12 | R$ 6,66 | 12 g | R$ 0,55 | R$ 5,99 e R$ 0,50 |
+| Whey Bar Gourmet com colostro, 45 g (esgotada em 30/11) | R$ 109,90 | 12 | R$ 9,16 | não publicada em imagem | — | R$ 8,24 (não se aplica: sem estoque) |
 
 Riscado de referência (não aparece no texto): `ListPrice` de R$ 109,90 na Gourmet Zero. Com esse valor, a barra sai R$ 9,16 e, com o código, R$ 8,24 (é o número do BP1 de 14/11).
 
@@ -154,12 +154,12 @@ Fonte de todas as linhas: API VTEX (produtos 466 e 159), fichas HTML e imagem da
 | "CONTÉM DERIVADOS DE SOJA E LEITE" (Gourmet Zero) | A loja informa: | Alergênico | ALÉRGICOS da ficha 466 | Texto | 30/11 | [x] Sim |
 | Lista de traço: amendoim, ovos, amêndoa, avelã, castanhas, nozes, pecãs, pistache, pinoli, látex natural, crustáceos, peixes | A loja informa: | Alergênico (traço) | ALÉRGICOS da ficha 466 | Texto | 30/11 | [x] Sim, em uma frase |
 | Declaração de ingrediente transgênico (genes de Agrobacterium sp e Bacillus thuringiensis) | A loja informa: | Ingrediente | Campo `ingredientes` da ficha 466 | Texto | 30/11 | [x] Sim, se citar a lista |
-| "Alimento notificado na ANVISA: N° 25351235904202561" | A loja informa: | Registro (notificação) | Ficha 466 (HTML) | Texto | 30/11 | [x] Só como "notificado", nunca como "registrado" |
-| Modo de consumo: adultos acima de 19 anos; consumir logo após o preparo; até 30 dias após retirar o lacre interno | A loja informa: | Aviso de uso | Campo `Modo de Consumo` | Texto | 30/11 | [x] Sim |
+| "Alimento notificado na ANVISA: N° 25351235904202561" | A loja informa: | Registro (notificação) | Ficha 466 (HTML) | Texto | 30/11 | [ ] Não no texto (precedente de 23/10: número de notificação fora do texto) |
+| Modo de consumo: adultos acima de 19 anos; consumir logo após o preparo; até 30 dias após retirar o lacre interno | A loja informa: | Aviso de uso | Campo `Modo de Consumo` | Texto | 30/11 | [x] Sim, sem "consumir logo após o preparo" (frase de pó na ficha de uma barra) |
 | Preço da caixa: R$ 79,90 (campo `price`) | Conta nossa: | Preço | API VTEX, 30/11 | `price` | 30/11 | [x] Com a data; pergunta 1 |
 | Riscado de R$ 109,90 | — | Preço riscado | `ListPrice` | — | — | [ ] Não no texto |
-| Por barra: R$ 6,66; com o código, até R$ 5,99 | Conta nossa: | Preço + conta | Caixa ÷ 12; 10% do preço de tabela | Conta | 30/11 | [x] "até 10%", sem carrinho |
-| Por grama de proteína: R$ 0,55; com o código, até R$ 0,50 | Conta nossa: | Preço + conta | 6,66 ÷ 12 g | Conta | 30/11 | [x] Com a porção escrita |
+| Por barra: R$ 6,66; com o código, R$ 5,99 | Conta nossa: | Preço + conta | Caixa ÷ 12; 10% do preço de tabela | Conta | 30/11 | [x] 10% como conta, sem carrinho |
+| Por grama de proteína: R$ 0,55; com o código, R$ 0,50 | Conta nossa: | Preço + conta | 6,66 ÷ 12 g | Conta | 30/11 | [x] Com a porção escrita |
 | Código CECILIA10: 10% OFF, em todas as formas de pagamento, soma com promoções | — | Cupom | `couponsData.ts` e decisão de 13/10 e 14/10 | Regra fixa | 30/11 | [x] |
 | Linha com colostro, esgotada em 30/11 | Conta nossa: | Disponibilidade | Itens 421 a 528 e 1108 | Estoque | 30/11 | [x] Uma frase |
 | "Única barra com colostro bovino", "saúde imunológica" | — | Alegação de produto e saúde | Ficha 159 | Texto de venda | — | [ ] Não |
@@ -197,7 +197,7 @@ Fonte de todas as linhas: API VTEX (produtos 466 e 159), fichas HTML e imagem da
 - **Os sabores à venda em 30/11:** lista curta, cinco disponíveis e dois esgotados, sem número.
 - **Tem açúcar?:** 4,2 g de açúcares totais e 0 g de adicionados por barra, pelo rótulo; edulcorantes na lista de ingredientes. Sem juízo de saúde.
 - **Lactose, glúten e soja:** as declarações da ficha, com "A loja informa:", e a frase do traço. Sem "zero lactose".
-- **Preço por barra e por grama de proteína:** a caixa de R$ 79,90, a conta por barra (R$ 6,66) e por grama (R$ 0,55) e a conta do código (até R$ 5,99 e R$ 0,50).
+- **Preço por barra e por grama de proteína:** a caixa de R$ 79,90, a conta por barra (R$ 6,66) e por grama (R$ 0,55) e a conta do código (R$ 5,99 e R$ 0,50).
 - **A linha com colostro:** uma frase: é outra linha, com dez sabores, esgotada em 30/11 e sem tabela publicada como imagem.
 - **Perguntas frequentes:** "a whey bar Black Skull tem zero lactose?" (não: o rótulo declara lactose); "tem brownie?" (só na linha com colostro, esgotada); "tem açúcar?" (4,2 g total, 0 g adicionado); "sem glúten?" (declara não conter glúten, mas pode conter trigo, centeio, cevada e aveia); "quantas barras vêm?" (12).
 - **Quadro de decisão (decision, 1 a 3 frases cada):**
@@ -238,6 +238,8 @@ Fonte de todas as linhas: API VTEX (produtos 466 e 159), fichas HTML e imagem da
 ---
 
 ## Perguntas para o Bruno
+
+**Revisão do Job 1 (30/11):** as perguntas 1, 2, 5 e 6 já têm resposta por regra e não voltam ao Bruno: o preço é relido no dia da publicação, a fibra vem da tabela do rótulo, o alerta da Anvisa não é citado e o link de volta no BP1 já está na seção 4 da Fila. A 3 (linha com colostro) e a 4 (glúten com a frase do traço) seguem com a recomendação do briefing, salvo decisão contrária do Bruno. O CECILIA10 é 10% fixo: a conta com o código não leva "até".
 *(Só o que é decisão dele.)*
 
 1. **Preço da caixa: R$ 79,90 ou R$ 109,90?** A API traz `price` de R$ 79,90 e `ListPrice` de R$ 109,90 (riscado), no dia 30/11, ainda na Black Friday. O BP1 usou R$ 109,90 em 14/11. **Recomendação:** usar o `price` do dia de publicação (relido) e nunca mostrar o riscado; se a Black Friday acabar antes, o número sobe para R$ 109,90 (barra de R$ 9,16). Aceita?
@@ -262,7 +264,7 @@ Fonte de todas as linhas: API VTEX (produtos 466 e 159), fichas HTML e imagem da
 - **Estoque:** muda. Reler no dia de publicar, sem número.
 - **Pix e parcelamento:** não lidos nesta rodada. Não entram no texto.
 - **Relatório do Bruno (não relido):** os números de SERP e de Trends do relatório de 30/11 não foram relidos aqui.
-- **Alimento notificado:** a ficha 466 traz "Alimento notificado na ANVISA" com número; o artigo só cita como notificado.
+- **Alimento notificado:** a ficha 466 traz "Alimento notificado na ANVISA" com número; o número fica fora do texto.
 
 ---
 

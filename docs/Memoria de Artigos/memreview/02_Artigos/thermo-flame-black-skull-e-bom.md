@@ -205,6 +205,8 @@ Abreviações de fonte: T60 = tabela nutricional do pote de 60 (`166006`); T120 
 
 ## 5. Perguntas para o Bruno
 
+**Revisão do Job 1 (30/11):** as perguntas 1, 4 e 5 já têm resposta por regra e não voltam ao Bruno: o preço é relido no dia da publicação (linha da Fila), o peso líquido fica fora do texto e o alerta da Anvisa não é citado (decisões de 13/10 e 14/10). A 6 fica fora desta pauta. Seguem abertas a 2 (como apresentar os 360 mg por porção) e a 3 (kit).
+
 1. **Preço de 30/11:** a loja mostra R$ 23,90 (60), R$ 39,90 (120) e R$ 68,12 (kit), com "de" de R$ 29,90, R$ 49,90 e R$ 89,70 (cerca de 20% em cada um). **Recomendação:** não publicar conta de preço enquanto durar a Black Friday; reler a API no dia de publicar e usar o preço de venda desse dia, sem o "de". Se a loja voltar ao preço "de" depois da campanha, a conta muda. Aceita?
 2. **360 mg por porção:** a porção do rótulo tem 360 mg (dois tabletes). A referência EFSA de dose única (200 mg, a verificar; fonte não lida nesta rodada) fica abaixo disso. **Recomendação:** publicar o número do rótulo com o aviso de limite na mesma frase e a frase "não é para quem tem sensibilidade à cafeína nem para quem toma outros estimulantes", sem recomendar o uso. Ou tirar do guia e dar só o mg por tablete? Qual?
 3. **Ficha do kit:** a ficha do kit diz "cada dose 360 mg" e "1 tablete", mas a lista de ingredientes é outra (celulose microcristalina, não carbonato de cálcio e amido), e a tabela da galeria é a do pote de 60. **Recomendação:** o kit entra no quadro só com preço e número de porções (90), sem a lista de ingredientes, até a loja confirmar a formulação. Aceita?
