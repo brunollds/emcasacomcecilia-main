@@ -96326,7 +96326,7 @@ const reviewsChunk0: unknown[] = [
         },
         "postParagraphs": [
           "A política vale para a entrega mais barata do site e não vale para Sedex.",
-          "O ponto que pesa com o cupom: se o desconto deixar o total do pedido abaixo do valor da sua região, o frete deixa de ser grátis. No nosso teste no CEP 01310-100 (capital de São Paulo, mínimo de R$ 104), um carrinho de R$ 113,19 saía com entrega grátis sem cupom; com o código, os itens caíram para R$ 103,01, entrou R$ 12,58 de frete e o total subiu de R$ 113,19 para R$ 115,59. O frete não entra na soma que libera a entrega grátis.",
+          "O ponto que pesa com o cupom: se o desconto deixar o total do pedido abaixo do valor da sua região, o frete deixa de ser grátis. No nosso teste com um CEP da capital de São Paulo (mínimo de R$ 104), um carrinho de R$ 113,19 saía com entrega grátis sem cupom; com o código, os itens caíram para R$ 103,01, entrou R$ 12,58 de frete e o total subiu de R$ 113,19 para R$ 115,59. O frete não entra na soma que libera a entrega grátis.",
           "Por isso, quem está perto do mínimo deve olhar o total depois do cupom, e não o subtotal. Esses valores mudam com o tempo; confirme o do seu CEP no carrinho antes de fechar."
         ]
       },
@@ -168035,7 +168035,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Pela tabela do rótulo, o Hórus declara 150 mg de cafeína na dose de 8,4 g, o Égide declara 200 mg em 6 g e o Hórus Elite declara 400 mg na porção de 13 g (2 dosadores de 6,5 g, ou 200 mg por dosador). O Égide de 300 g sai mais barato por dose e o Night Train é a opção sem cafeína. O código MAX10EMCASACOMCECILIA dá até 10% OFF; a conta por dose está abaixo, e o [cupom Max Titanium](/cupons/max-titanium) tem as regras."
+          "Pela tabela do rótulo, o Hórus tem 150 mg de cafeína por dose, o Égide 200 mg e o Hórus Elite 400 mg em dois dosadores. O Égide de 300 g sai mais barato por dose e o Night Train é a opção sem cafeína. O código MAX10EMCASACOMCECILIA dá até 10% OFF, e as regras estão no [cupom Max Titanium](/cupons/max-titanium)."
         ]
       },
       {
