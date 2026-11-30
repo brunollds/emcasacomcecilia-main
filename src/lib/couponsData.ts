@@ -2442,7 +2442,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom Max Titanium vale na Black Friday?',
         answer:
-          'O cupom Max Titanium MAX10EMCASACOMCECILIA dá até 10% OFF, é o mesmo código do resto do ano e soma com as promoções do site e com o Pix. Nos produtos com preço do Max November, a linha Descontos do carrinho mostra o valor do cupom antes de pagar.',
+          'O cupom Max Titanium MAX10EMCASACOMCECILIA dá até 10% OFF, é o mesmo código do resto do ano e soma com as promoções do site e com o Pix. Nos produtos em promoção, a linha Descontos do carrinho mostra o valor do cupom antes de pagar.',
       },
       {
         question: 'Comprar com o cupom apoia o Em Casa com Cecília?',
