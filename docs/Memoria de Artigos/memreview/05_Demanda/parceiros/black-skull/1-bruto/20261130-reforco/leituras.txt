@@ -1,0 +1,115 @@
+# Black Skull (slug: black-skull) — Leituras Brutas Consolidadas v1.2 (30/11/2026)
+
+Data da coleta: 2026-11-30 (America/Sao_Paulo)
+URL limpa: https://www.blackskullusa.com.br/ (sem parâmetros de afiliado, sem login, sem dados pessoais; sacola esvaziada para 0 itens ao final)
+Higiene: Nenhum código próprio da loja ou de criadores/atletas foi reproduzido neste arquivo ou nas capturas.
+
+================================================================================
+1. VITRINE, CAMPANHA ATIVA, POLÍTICAS E CATÁLOGO VTEX (30/11/2026)
+================================================================================
+- Banner principal da home (Slide 1): "ÚLTIMAS OPORTUNIDADES CYBER WEEK — A BLACK FRIDAY AINDA NÃO ACABOU. PRODUTOS COM ATÉ 40% OFF" -> leva para https://www.blackskullusa.com.br/blackfriday.
+- Página /blackfriday: exibe "COMBOS POTENCIALIZADORES", FAQ "ATÉ QUANDO VALE? A campanha é válida por tempo limitado ou enquanto durarem os estoques." e chamada "RECEBA AS OFERTAS DA BLACK NOVEMBER" (sem data de encerramento nem regulamento detalhado; /cyber-monday não possui página própria).
+- Página /blackfriday2026: permanece acessível anunciando "Desconto progressivo Black Skull USA — 2 produtos = 15%, 3 produtos = 20%, 4 ou mais produtos = 25% — O desconto é aplicado automaticamente no carrinho", porém sem produtos listados na página e sem desconto progressivo automático aplicado na sacola.
+- Ordenação de mais vendidos: /mais-vendidos retorna "OPS! BUSCA NÃO ENCONTRADA" (sem coleção pública dedicada); via ordenação VTEX OrderByTopSaleDESC nas categorias, destacam-se Creator Refil 500 g (#1), Creatine Turbo 300 g (#2), Whey 100% HD Refil 900 g (#3), Whey Bar Gourmet Zero Cx 12 un. (#6, R$ 79,90) e Thermo Flame 120 tabs (#9, R$ 39,90; 60 tabs R$ 23,90; Kit 3x R$ 68,12).
+- Categorias sem SKU ou esgotadas na consulta de 30/11: Whey Zero Lactose (0 SKUs), Whey Isolado avulso (0 SKUs), Multivitamínico (0 SKUs), Colágeno (0 SKUs) e Ômega 3 (indisponível).
+- Política de pagamento (/institucional/politica-de-pagamento): cartão de crédito em até 8x sem juros (parcela mínima R$ 50), Pix à vista sem desconto adicional (mesmo valor do cartão em todos os 80 itens lidos, validade de 30 min), Pix parcelado em 4x sem juros (Pagaleve: entrada + 3 parcelas quinzenais) e boleto à vista.
+- Política de entrega (/institucional/politica-de-entrega): frete grátis acima de R$ 199,90 (Sul e Sudeste), R$ 249,90 (Centro-Oeste) e R$ 299,90 (demais regiões), calculado sobre o valor final já com descontos.
+- Política de trocas (/institucional/trocas-e-devolucoes): arrependimento em 7 dias corridos do recebimento (frete pela loja, apenas pedido inteiro, sem devolução parcial); troca comum em até 30 dias corridos da entrega (produto lacrado, postagem e reenvio pagos pelo cliente); defeito pago pela loja (sac@blackskullusa.com).
+- Observação operacional sobre o widget "NOSSO BLOG" da home em 30/11: exibiu 3 posts automáticos de spam em russo (não citado nos artigos).
+- Alerta operacional de concorrência interna: banner secundário da home divulga código próprio de primeira compra no app (15%) e a Biblioteca de Anúncios da Meta (~24 anúncios ativos) traz 1 anúncio oficial de Cyber Week até 40% OFF (30/11), 1 anúncio com código próprio da loja (10%) e 1 anúncio de criador com código de 10% (nenhum código reproduzido).
+
+================================================================================
+2. TESTES REAIS NA SACOLA VTEX (/checkout/#/cart, CEP 01310-100, BOTÃO COMPRAR)
+================================================================================
+Todos os itens abaixo foram adicionados clicando no botão "Adicionar ao carrinho" na página de cada produto:
+
+2.1. Sacola multicategoria (6 itens, CEP 01310-100):
+- Whey 100% HD Refil 900 g Baunilha (SKU 305): R$ 109,90 -> R$ 98,91 (-10%)
+- Creator Refil 500 g Sem sabor (SKU 68): R$ 39,90 -> R$ 35,91 (-10%)
+- Bone Crusher 300 g Frutas Vermelhas (SKU 221): R$ 48,90 -> R$ 44,01 (-10%)
+- Combo Whey 100% HD + Creator Refil 500 g (SKU 1161): R$ 142,31 -> R$ 128,08 (-10%)
+- Camiseta 100% Algodão Tam P (SKU 430): R$ 78,90 -> R$ 71,01 (-10%)
+- Coqueteleira Pet Fume 750 ml (SKU 313): R$ 14,90 -> R$ 13,41 (-10%)
+- Resumo: Subtotal R$ 434,81 | Descontos R$ -43,48 | Entrega GRÁTIS (Transportadora Mandaê, até 5–6 dias úteis) | Total R$ 391,33 (zero brindes automáticos).
+
+2.2. Teste de cruzamento do piso de frete grátis (4 itens via botão Adicionar ao carrinho, CEP 01310-100):
+- Itens: Whey 100% HD Refil 900 g Baunilha (SKU 305, R$ 109,90 -> R$ 98,91) + Creator Refil 500 g (SKU 68, R$ 39,90 -> R$ 35,91) + Bone Crusher 300 g Frutas Vermelhas (SKU 221, R$ 48,90 -> R$ 44,01) + Coqueteleira Pet Fume 750 ml (SKU 313, R$ 14,90 -> R$ 13,41).
+- Antes do CECILIA10: Subtotal R$ 213,60 (> R$ 199,90) | Entrega Grátis (Transportadora Mandaê, até 6 dias úteis; Sedex R$ 37,31; PAC R$ 23,58) | Total R$ 213,60.
+- Com CECILIA10: Subtotal R$ 213,60 | Descontos R$ -21,36 (produtos = R$ 192,24, < R$ 199,90) | Entrega R$ 13,26 (Transportadora Mandaê) | Total R$ 205,50 (economia líquida de R$ 8,10 frente aos R$ 213,60 sem cupom).
+
+2.3. Teste individual do Whey 100% HD 1,8 kg (Baunilha, SKU 845, via botão Adicionar ao carrinho, CEP 01310-100):
+- Antes do CECILIA10: Subtotal R$ 219,90 (De R$ 279,00) | Entrega Grátis (Transportadora Mandaê) | Total R$ 219,90.
+- Com CECILIA10: Subtotal R$ 219,90 | Descontos R$ -21,99 (produto = R$ 197,91, < R$ 199,90; aviso VTEX "O valor do frete foi alterado") | Entrega R$ 13,32 (Transportadora Mandaê) | Total R$ 211,23 (economia líquida de R$ 8,67).
+
+2.4. Sacola Whey 80% HD Refil 900 g + Creator Refil 500 g (CEP 01310-100):
+- Antes do CECILIA10: Subtotal R$ 179,80 | Entrega R$ 11,09 (Mandaê) | Total R$ 190,89.
+- Com CECILIA10: Subtotal R$ 179,80 | Descontos R$ -17,98 (produtos = R$ 161,82) | Entrega R$ 11,09 (Mandaê) | Total R$ 172,91.
+
+2.5. Leitura completa dos 19 produtos de black-friday-black-skull (30/11/2026, todos os 18 em estoque testados na sacola com CECILIA10):
+1. Whey 80% HD Refil 900 g (30 porções x 23 g = 690 g proteína declarada): De R$ 159,90 | Site R$ 139,90 | Com CECILIA10 R$ 125,91 | R$ 4,20/porção | R$ 18,25/100 g proteína declarada.
+2. Whey 100% HD Refil 900 g (25 porções x 21 g = 525 g proteína declarada): De R$ 159,90 | Site R$ 109,90 | Com CECILIA10 R$ 98,91 | R$ 3,96/porção | R$ 18,84/100 g proteína declarada.
+3. Whey 100% HD 1,8 kg (50 porções x 21 g = 1.050 g proteína declarada): De R$ 279,00 | Site R$ 219,90 | Com CECILIA10 R$ 197,91 | R$ 3,96/porção | R$ 18,85/100 g proteína declarada.
+4. Whey 100% HD Pote 900 g (25 porções x 21 g = 525 g proteína declarada): De R$ 169,90 | Site R$ 119,90 | Com CECILIA10 R$ 107,91 | R$ 4,32/porção | R$ 20,55/100 g proteína declarada.
+5. Whey Gourmet Refil 900 g (Chocolate, SKU 1014): De R$ 119,90 | Site R$ 89,90 | Com CECILIA10 R$ 80,91.
+6. Whey Protein Refil 900 g WPI/WPC/WPH (Chocolate, SKU 21): Site R$ 99,90 | Com CECILIA10 R$ 89,91.
+7. Whey Turbo Refil 907 g (Baunilha, SKU 18): De R$ 69,90 | Site R$ 54,90 | Com CECILIA10 R$ 49,41.
+8. Kit 2x Whey Turbo 907 g (SKU 392): De R$ 139,80 | Site R$ 104,31 | Com CECILIA10 R$ 93,88.
+9. Whey 3W Core 900 g (Baunilha, SKU 1313): De R$ 279,90 | Site R$ 224,90 | Com CECILIA10 R$ 202,41.
+10. Creator Refil 500 g (SKU 68, 100 porções de 5 g): De R$ 59,90 | Site R$ 39,90 | Com CECILIA10 R$ 35,91 | R$ 0,36/porção.
+11. Creator Pote 300 g (SKU 67, 60 porções de 5 g): De R$ 49,90 | Site R$ 29,90 | Com CECILIA10 R$ 26,91 | R$ 0,45/porção.
+12. Creatine Pote 300 g (SKU 62, 60 porções de 5 g): De R$ 49,90 | Site R$ 42,30 | Com CECILIA10 R$ 38,07 | R$ 0,63/porção.
+13. Creatine Turbo Pote 300 g (SKU 64, 30 porções de 10 g): De R$ 39,90 | Site R$ 31,90 | Com CECILIA10 R$ 28,71 | R$ 0,96/porção.
+14. BOPE 300 g (SKU 187, 40 porções de 7,5 g): De R$ 49,90 | Site R$ 39,90 | Com CECILIA10 R$ 35,91 | R$ 0,90/porção.
+15. Bone Crusher 300 g (SKU 221, 40 porções de 7,5 g): De R$ 69,90 | Site R$ 48,90 | Com CECILIA10 R$ 44,01 | R$ 1,10/porção.
+16. Legacy 300 g (SKU 555): indisponível na PDP em 30/11 (referência de novembro no catálogo: De R$ 71,30 por R$ 35,65; não anotar falta transitória de estoque no artigo).
+17. BOPE 150 g (SKU 184): De R$ 29,90 | Site R$ 23,90 | Com CECILIA10 R$ 21,51.
+18. Bone Crusher 150 g (SKU 25): De R$ 44,90 | Site R$ 35,90 | Com CECILIA10 R$ 32,31.
+19. Glutamine 300 g (SKU 80): De R$ 79,90 | Site R$ 59,90 | Com CECILIA10 R$ 53,91.
+
+================================================================================
+3. RECLAME AQUI (30/11/2026 — https://www.reclameaqui.com.br/empresa/black-skull/)
+================================================================================
+- 6 meses (01/05/2026 a 31/10/2026): Reputação REGULAR 6,0/10 | 88 reclamações | 98,9% respondidas | 1 aguardando | 52,6% resolvidas | 44,7% voltariam | 40 avaliadas | nota do consumidor 5,05 | tempo médio 6 dias e 4 horas (idêntico à leitura de 22/11/2026).
+- 12 meses (01/11/2025 a 31/10/2026): Reputação REGULAR 6,9/10 | 183 reclamações | 99,5% respondidas | 70,8% resolvidas | 57,3% voltariam | 92 avaliadas | nota 5,93 | 7 dias e 11 horas (idêntico a 22/11).
+- Geral: REGULAR 6,7/10 | 647 reclamações | 98,9% respondidas | 7 aguardando | 64,4% resolvidas | 53,4% voltariam | 363 avaliadas | nota 5,55 | 10 dias e 23 horas.
+- Ação: aguardar a virada da janela móvel em 01–02/12/2026 para atualizar simultaneamente black-skull-reclame-aqui-nota-reputacao e black-skull-e-confiavel.
+
+================================================================================
+4. SEARCH CONSOLE, BING/COPILOT, TRAVAS DE 30 DIAS E ACERVO PT (22 ARTIGOS)
+================================================================================
+- GSC 28d (Página contém black-skull, 19 URLs): 34 cliques | 8.563 impressões | CTR 0,4% | posição média 6,4 (+6 páginas multi-loja sem "black-skull" na URL com affiliate black-skull).
+- GSC 7d vs 7d anterior (Página contém black-skull): 11 vs 8 cliques (+37,5%) | 3.224 vs 2.140 impressões (+50,7%) | posição 5,9 vs 6,6.
+- Limitação de marca vs não-marca no GSC: com filtro de página ativo, Consulta contém "black" soma 5 cliques / 1.480 imp e não contém "black" soma 0 cliques / 130 imp por omissão de consultas anonimizadas.
+- Top páginas 28d:
+  1) /reviews/black-skull-ou-max-titanium: 9 cliques | 950 imp | pos 3,9 (7d: 5 cliques, pos 3,7)
+  2) /reviews/whey-black-skull-qual-escolher: 7 cliques | 1.041 imp | pos 5,8 (7 citações Bing Copilot 30D)
+  3) /cupons/black-skull: 4 cliques | 952 imp | pos 7,7 — em !cupom black skull: 2 cliques, 268 imp, pos 8,1 (7d: 95 imp, pos 7,1); em +cupom black skull (312 imp): /cupons/black-skull 268 imp (pos 8,1), /reviews/cupom-black-skull-como-usar 39 imp (pos 10,4), /reviews/cupom-black-skull-primeira-compra 11 imp (pos 9,2), /reviews/black-skull-mercado-livre-ou-site 2 imp (pos 15,0).
+  4) /reviews/black-skull-ou-integralmedica: 4 cliques | 794 imp | pos 5,0 (1 clique no Bing em pos 2,0)
+  5) /reviews/pre-treino-black-skull-bope-ou-bone-crusher: 4 cliques | 401 imp | pos 4,2 (11 citações Bing Copilot 30D)
+  6) /reviews/black-skull-ou-dark-lab: 1 clique | 1.510 imp | pos 6,2 (7d: 466 imp, pos 5,1). Consultas "dark lab e black skull sao a mesma coisa" (37 imp, pos 7,4) + "black skull e dark lab é a mesma coisa" (17 imp, pos 7,3) = 54 imp com 0 cliques (tipo_sinal = hipotese: 54 imp na posição ~7 estatisticamente renderiam perto de 1 clique; ainda assim vale responder diretamente na abertura e no título do capítulo 1).
+  7) /reviews/black-skull-ou-dux: 0 cliques | 235 imp | pos 5,4 (14 citações Bing Copilot 30D — líder da marca em citações de IA).
+- Acervo completo em PT com affiliate black-skull (22 artigos: 15 exclusivos + 7 multi-loja):
+  Exclusivos (15): black-friday-black-skull, black-skull-e-boa, black-skull-e-confiavel, black-skull-mercado-livre-ou-site, black-skull-ou-dark-lab, black-skull-ou-dux, black-skull-ou-growth, black-skull-ou-integralmedica, black-skull-reclame-aqui-nota-reputacao, creatina-black-skull-qual-escolher, creatina-com-sabor-qual-escolher, cupom-black-skull-como-usar, cupom-black-skull-primeira-compra, hipercalorico-black-skull-qual-escolher, pre-treino-black-skull-bope-ou-bone-crusher, whey-black-skull-qual-escolher (total 16 exclusivos + 6 multi-loja = 22 artigos PT: alternativas-a-creatina-da-growth, alternativas-a-growth-whey, barra-de-proteina-qual-escolher, black-skull-ou-max-titanium, glutamina-qual-escolher-black-skull-max-probiotica, melhor-whey-qual-escolher-por-objetivo).
+- Janelas da trava de 30 dias de seoTitle/metaDescription (pelo git log de cada arquivo):
+  * Até 22/12: black-skull-e-boa, black-skull-mercado-livre-ou-site, black-skull-reclame-aqui-nota-reputacao, black-friday-black-skull.
+  * Até 23/12: black-skull-ou-max-titanium.
+  * Até 25/12: creatina-black-skull-qual-escolher.
+  * Até 12/12: cupom-black-skull-primeira-compra.
+  * Até 03–04/12: os outros nove exclusivos (incluindo black-skull-ou-dark-lab, black-skull-e-confiavel e cupom-black-skull-como-usar). Todos seguem dentro da trava em 30/11.
+- Mapeamento separado dos três shortlinks do Mercado Livre no código:
+  * couponsData.ts (/cupons/black-skull): https://meli.la/1R7Zwan (atalho de loja em mercadoLivreUrl).
+  * black-skull-mercado-livre-ou-site.json: https://meli.la/2knUCTL (loja oficial Black Skull no ML) e https://meli.la/2Sr34hZ (produto Whey 100% HD 900 g Baunilha no ML).
+
+================================================================================
+5. DEMANDA EXTERNA PARA A FRENTE B (AUTOCOMPLETE, TRENDS E SERP — 30/11/2026)
+================================================================================
+- Google Trends (Brasil, Web Search, âncora "black skull" = 76,1 em 12m e 63,5 em 90d):
+  * "creatina turbo": 2,9 (12m) / 0,8 (90d)
+  * "whey 100 hd": 2,7 (12m) / 2,0 (90d)
+  * "thermo flame": 2,4 (12m) / 1,0 (90d) — #3 produto da marca, 3,4x acima de "pre treino bope" (0,7 em 12m / 0,2 em 90d).
+  * Consulta em ascensão 90d: "bcaa black skull" (+40%).
+  * Duelos: "black skull ou probiotica" e "adaptogen ou black skull" marcaram 0,0 em 12m; "black skull ou soldiers" marcou 0,1.
+- Autocomplete e SERP das 3 oportunidades de Frente B (sem redação neste PR; aguardam GO/Job 1):
+  1) Thermo Flame Black Skull (60 tabs R$ 23,90 vs 120 tabs R$ 39,90): baterias completas ("para que serve", "é bom", "como tomar", "120 tabs", "tomar quanto tempo antes do treino", "pode tomar em jejum"); Top 5 orgânico com 4 URLs da própria loja + 1 farmácia (zero guias editoriais). Recorte: cafeína por dose, tabela, modo de uso e avisos da embalagem, com preço lido pós-Cyber Week.
+  2) Whey Bar Gourmet Zero Black Skull (Cx 12 un. R$ 79,90, #6 em mais vendidos): bateria ("tabela nutricional", "zero lactose", "brownie", "pistache", "chocolate branco", "é boa"); esclarece que o "Zero" refere-se a adição de açúcares e que o rótulo declara lactose (pode iniciar como capítulo/ampliação de barra-de-proteina-qual-escolher ou guia de linha).
+  3) Aminoácidos Black Skull (BCAA 2400 100 tabs R$ 39,90 e 9EAA 300 g R$ 49,95): bateria ("é bom", "como tomar", "para que serve", "100 capsulas", "2400") e +40% no Trends 90d.

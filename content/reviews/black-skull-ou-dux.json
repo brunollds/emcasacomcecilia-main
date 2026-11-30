@@ -281,7 +281,7 @@
         "Qual o melhor whey, Black Skull ou Dux? Pelo preço por 100 g de proteína, o Whey 80% HD da Black Skull. O concentrado da Dux sai a mais que o dobro, seja pelo preço do cartão, seja pelo do Pix.",
         "Qual a melhor creatina, Black Skull ou Dux? Por grama, o Creator refil de 500 g da Black Skull. A monohidratada de 300 g da Dux custa bem mais por 100 g, seja pelo preço do cartão, seja pelo do Pix.",
         "A Dux é boa marca? Só dá para responder pelo rótulo, pela fórmula que a Dux declara e pelo preço. Ela diz que o concentrado é 100% proteína, sem blends, e declara Creapure na linha própria. Sabor, qualidade geral e avaliações de clientes ficam fora deste texto.",
-        "A Black Skull é boa marca? Não provamos os produtos, e este texto não diz se a marca é boa. Ele mostra o rótulo, o preço e as regras de cupom e frete.",
+        "A Black Skull é boa marca? Não provamos os produtos; este comparativo mostra o rótulo, o preço e as regras de compra contra a Dux. Para ver as linhas da marca reunidas, confira [se a Black Skull é boa](/reviews/black-skull-e-boa).",
         "A Dux tem cupom? Não temos cupom da Dux: ela não é parceira do site, e o CECILIA10 vale só na Black Skull. Se a Dux tem ofertas próprias, elas estão no site dela.",
         "A Dux tem Creapure? A Dux diz que a linha 100% Creapure usa creatina Creapure, produzida pela AlzChem. A Black Skull não declara Creapure nas páginas dos produtos.",
         "Vale esperar a Black Friday? O CECILIA10 soma com as promoções do site. Os preços deste guia são anteriores à campanha, então refaça a conta com o preço do dia."
@@ -318,6 +318,12 @@
     },
     {
       "slug": "whey-black-skull-qual-escolher"
+    },
+    {
+      "slug": "black-skull-ou-dark-lab"
+    },
+    {
+      "slug": "black-skull-e-boa"
     }
   ]
 }

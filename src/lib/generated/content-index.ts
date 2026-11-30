@@ -93276,7 +93276,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "O cupom CECILIA10 dá 10% OFF na Black Skull. A marca é confiável? Veja de quem ela é, o CNPJ, o site oficial, as regras de troca e o frete grátis.",
     "publishedAt": "14 de outubro de 2026",
     "publishedAtISO": "2026-10-14",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-11-30",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/black-skull/black-skull-e-confiavel-capa-v2.webp",
@@ -93411,7 +93411,7 @@ const reviewsChunk0: unknown[] = [
           "**Entrega não reconhecida:** a política pede contestação em até dez dias.",
           "**Item errado:** avise a loja em até sete dias, conforme a política.",
           "**Cartão:** Amex, Visa, Mastercard, Hipercard, Elo e Diners; até oito parcelas sem juros, com mínimo de R$ 50 por parcela. Em pedido pequeno, o número de parcelas sem juros que aparece no checkout depende do total do carrinho.",
-          "**Outros meios publicados:** Pix, Pix parcelado em quatro vezes sem juros e boleto à vista."
+          "**Outros meios publicados:** Pix, Pix parcelado em quatro vezes sem juros e boleto à vista, conforme a [política de pagamento](https://www.blackskullusa.com.br/institucional/politica-de-pagamento)."
         ]
       },
       {
@@ -93428,13 +93428,13 @@ const reviewsChunk0: unknown[] = [
         "postParagraphs": [
           "Para guardar o registro do que foi combinado, o e-mail serve melhor: você tem o texto do pedido e a resposta da loja por escrito.",
           "Um detalhe da página de contato: ela mostra um número de WhatsApp, mas ele é de revenda, para quem quer vender os produtos, e não um canal de atendimento ao cliente. Se você precisa resolver um pedido, use o SAC, o telefone ou o e-mail acima.",
-          "As políticas (entrega, trocas e devoluções, pagamento e contato) ficam em páginas da área institucional do site. Alguns links do rodapé, como \"Trocas e Devoluções\", \"Sobre Nós\" e \"Fale Conosco\", não abriam a página certa. Se acontecer com você, fale com o SAC."
+          "As políticas de entrega, trocas e devoluções, pagamento e contato ficam em páginas próprias da área institucional do site oficial."
         ]
       },
       {
         "heading": "Parceria e cupom da Black Skull",
         "paragraphs": [
-          "O Em Casa com Cecília tem parceria com a Black Skull e pode receber comissão pelas compras feitas com o código **CECILIA10**, que dá 10% de desconto em todo o site. Digite o código no campo \"Cupom de Desconto\" da sacola do site oficial e clique em Adicionar: a linha \"Descontos\" mostra o abatido. Ele vale também no app Black Skull USA e não vale no Mercado Livre.",
+          "O Em Casa com Cecília tem parceria com a Black Skull e pode receber comissão pelas compras feitas com o código **CECILIA10**, que dá 10% de desconto em todo o site. Digite o código no campo \"Cupom de Desconto\" da sacola do site oficial e clique em Adicionar: a linha \"Descontos\" mostra o abatido. Ele vale também no app Black Skull USA e não vale no Mercado Livre. Veja onde cada canal compensa em [Black Skull no Mercado Livre ou no site](/reviews/black-skull-mercado-livre-ou-site).",
           "As regras do cupom na parceria:"
         ],
         "bullets": [
@@ -93452,13 +93452,13 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Vale a pena comprar no site da Black Skull?",
         "paragraphs": [
-          "Do ponto de vista da confiança, sim. A loja é de uma empresa com CNPJ ativo desde 2014, publica as regras de entrega, pagamento, troca e atendimento, e tem canais de contato por telefone e e-mail. O que dá para verificar em fontes públicas é a empresa e as regras de compra; a qualidade do produto não entra aqui.",
+          "Do ponto de vista da confiança, sim. A loja é de uma empresa com CNPJ ativo desde 2014, publica as regras de entrega, pagamento, troca e atendimento, e tem canais de contato por telefone e e-mail. O que dá para verificar em fontes públicas é a empresa e as regras de compra; para ver os produtos pelo rótulo, confira [se a Black Skull é boa](/reviews/black-skull-e-boa).",
           "Três cuidados antes de fechar o pedido:"
         ],
         "bullets": [
           "Veja as faixas de frete grátis da sua região e confira o carrinho depois de aplicar o cupom, porque o mínimo conta o valor já com desconto.",
           "Lembre que a troca comum (por gosto ou por escolher o item errado) tem a postagem e o reenvio por sua conta. Só arrependimento e defeito saem sem custo de postagem para você.",
-          "Reputação no Reclame Aqui: Regular, nota 6,0 nos últimos 6 meses, com 98,9% das reclamações respondidas e solução de 52,6% entre as avaliadas. Guarde número do pedido, e-mails e protocolos do SAC."
+          "Reputação no Reclame Aqui: Regular, nota 6,0 nos últimos 6 meses, com 98,9% das reclamações respondidas e solução de 52,6% entre as avaliadas; os indicadores estão na [análise da Black Skull no Reclame Aqui](/reviews/black-skull-reclame-aqui-nota-reputacao). Guarde número do pedido, e-mails e protocolos do SAC."
         ],
         "postParagraphs": [
           "Se você já decidiu comprar, use o código CECILIA10 no carrinho e confira o desconto item por item antes de pagar."
@@ -93506,6 +93506,12 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "cupom-black-skull-como-usar"
+      },
+      {
+        "slug": "black-skull-mercado-livre-ou-site"
+      },
+      {
+        "slug": "black-skull-e-boa"
       }
     ]
   },
@@ -93835,9 +93841,9 @@ const reviewsChunk0: unknown[] = [
           "As regras do cupom:"
         ],
         "bullets": [
-          "**Pagamento:** vale em todas as formas de pagamento da loja.",
+          "**Pagamento:** vale em todas as formas de pagamento da loja: cartão em até 8 vezes sem juros (parcela mínima de R$ 50), Pix, Pix parcelado em 4 vezes sem juros e boleto.",
           "**Promoções:** soma com as promoções vigentes. Se o produto já está com preço riscado no site, o código ainda dá os 10% sobre o preço promocional.",
-          "**Primeira compra ou não:** vale para quem está criando a conta agora e para quem já comprou antes.",
+          "**Primeira compra ou não:** vale para quem está criando a conta agora e para quem já comprou antes. Veja os detalhes do primeiro pedido no guia de [primeira compra na Black Skull](/reviews/cupom-black-skull-primeira-compra).",
           "**Onde vale:** no site oficial e no app Black Skull USA. No Mercado Livre, o código não vale."
         ],
         "postParagraphs": [
@@ -93872,7 +93878,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "3. Confira a linha \"Descontos\" antes de finalizar",
         "paragraphs": [
           "Depois do \"Adicionar\", o quadro à direita passa a mostrar três valores: \"Subtotal\", \"Descontos\" e \"Total\". O desconto do cupom aparece como valor negativo na linha \"Descontos\", e o total já vem abatido. No print, o subtotal de R$ 364,33 teve R$ 36,44 de desconto e o total ficou em R$ 327,89, os 10% do cupom.",
-          "No teste mais recente, de 22/11/2026, quatro produtos somaram R$ 199,81. O CECILIA10 tirou R$ 19,98 na linha \"Descontos\" e o total ficou em R$ 179,83, também os 10% sobre os preços promocionais do site.",
+          "No teste mais recente, de 30/11/2026, seis itens (Whey 100% HD em refil, creatina Creator, pré-treino Bone Crusher, combo de whey com creatina, camiseta e coqueteleira) somaram R$ 434,81 na sacola. O CECILIA10 tirou R$ 43,48 na linha \"Descontos\" e o total ficou em R$ 391,33, com frete grátis em São Paulo.",
           "Antes de clicar em \"Finalizar Compra\", confira que a linha \"Descontos\" existe e que o total é o que você espera pagar. Depois, siga para Identificação, Entrega e Pagamento."
         ],
         "image": "/images/reviews/black-skull/black-skull-cupom-03-desconto-aplicado.webp",
@@ -93887,7 +93893,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Frete grátis com o cupom: confira o mínimo da sua região",
         "paragraphs": [
-          "O CECILIA10 não é um cupom de frete grátis. O frete grátis da Black Skull vem do valor mínimo do pedido, que muda por região de entrega. A loja informa estes mínimos:"
+          "O CECILIA10 não é um cupom de frete grátis. O frete grátis da Black Skull vem do valor mínimo do pedido, que muda por região de entrega. A [política de entrega](https://www.blackskullusa.com.br/institucional/politica-de-entrega) da loja informa estes mínimos:"
         ],
         "comparisonTable": {
           "caption": "Frete grátis da Black Skull por região de entrega",
@@ -93911,7 +93917,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "A loja considera o valor total final do carrinho, já com o desconto. Então os 10% do cupom entram na conta antes do mínimo. Exemplo: um pedido de R$ 215 no Sudeste cai para R$ 193,50 com o CECILIA10 e deixa de passar dos R$ 199,90. Confira o total com o cupom aplicado antes de finalizar."
+          "A loja considera o valor dos produtos já com o desconto do cupom. Na nossa simulação na capital paulista, uma sacola de R$ 213,60 tinha frete grátis antes do código; com o CECILIA10, os produtos caíram para R$ 192,24, entrou o frete de R$ 13,26 e o total a pagar ficou em R$ 205,50, ainda R$ 8,10 abaixo do pedido sem cupom. Confira o total com o código aplicado antes de finalizar."
         ]
       },
       {
@@ -93932,7 +93938,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Qual produto levar com o cupom da Black Skull?",
         "paragraphs": [
           "O CECILIA10 vale em todo o site, então a escolha é do produto. Três pontos de partida: o [Whey 80% HD Refil](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p), a [Creator Refil 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p) e o [BOPE 300 g](https://www.blackskullusa.com.br/pre-treino-bope-300g/p).",
-          "Para comparar antes de comprar, veja o [guia de whey da Black Skull](/reviews/whey-black-skull-qual-escolher) e o [guia de creatina da Black Skull](/reviews/creatina-black-skull-qual-escolher)."
+          "Para comparar antes de comprar, veja o [guia de whey da Black Skull](/reviews/whey-black-skull-qual-escolher), o [guia de creatina da Black Skull](/reviews/creatina-black-skull-qual-escolher) e a [avaliação de se a Black Skull é boa](/reviews/black-skull-e-boa)."
         ],
         "images": [
           {
@@ -93995,9 +94001,15 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "black-friday-black-skull"
+      },
+      {
+        "slug": "cupom-black-skull-primeira-compra"
+      },
+      {
+        "slug": "black-skull-e-boa"
       }
     ],
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-11-30",
     "decision": {
       "takeIf": [
         "Quer 10% de desconto em todo o site oficial, em todas as formas de pagamento e somando com as promoções.",
@@ -97171,7 +97183,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "O cupom CECILIA10 dá 10% OFF na Black Skull. Black Friday 2026: qual whey, creatina e pré-treino comprar e a conta com o código.",
     "publishedAt": "15 de outubro de 2026",
     "publishedAtISO": "2026-10-15",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-11-30",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/black-skull/black-friday-black-skull-capa-v2.webp",
@@ -97184,65 +97196,65 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Black Friday da Black Skull está no ar, com desconto por produto e até 50% OFF anunciado na home. O [cupom Black Skull](/cupons/black-skull) CECILIA10 dá 10% em todo o site e somou com os preços promocionais na nossa sacola. Entre os wheys conferidos, o Whey 80% HD Refil tem o menor custo por proteína."
+          "Na reta final da campanha, a home da Black Skull anuncia Cyber Week com até 40% OFF em produtos selecionados. O [cupom Black Skull](/cupons/black-skull) CECILIA10 dá 10% em todo o site e somou com os preços promocionais na nossa sacola. Entre os wheys conferidos, o Whey 80% HD Refil segue com o menor custo por proteína."
         ]
       },
       {
         "heading": "O que está no ar na Black Friday da Black Skull?",
         "paragraphs": [
-          "A home do site oficial anuncia \"Black Friday começou, até 50% OFF\" e leva à página /blackfriday, que lista os produtos com selo de desconto sobre o preço riscado. A loja não publicou a data de fim nem um regulamento da campanha.",
-          "A página /blackfriday2026 anuncia um desconto progressivo, \"aplicado automaticamente no carrinho\": 2 produtos dariam 15%, 3 dariam 20% e 4 ou mais, 25%. No nosso teste de sacola, ele não entrou, nem com 2 nem com 4 produtos da campanha. Por isso não contamos com o progressivo: vale o preço da página de cada produto.",
+          "Em 30/11/2026, a home do site oficial passou a anunciar a Cyber Week (\"A Black Friday ainda não acabou. Produtos com até 40% OFF\") e leva à página [/blackfriday](https://www.blackskullusa.com.br/blackfriday), que reúne produtos com selo de desconto sobre o preço riscado. A loja informa apenas que a oferta vale por tempo limitado ou enquanto durarem os estoques, sem data de encerramento.",
+          "A página /blackfriday2026 continua anunciando um desconto progressivo \"aplicado automaticamente no carrinho\" (2 produtos dariam 15%, 3 dariam 20% e 4 ou mais, 25%), sem listar produtos na página. Nos nossos testes de sacola com 2, 4 e 6 itens, ele não entrou. Por isso não contamos com o progressivo: vale o preço da página de cada produto.",
           "O CECILIA10 entra por cima desse preço. As três seções seguintes mostram o que escolher em whey, creatina e pré-treino, com o preço que vimos na sacola."
         ]
       },
       {
         "heading": "Whey: qual levar pelo custo da proteína",
         "paragraphs": [
-          "A embalagem de 900 g não entrega a mesma quantidade de proteína em todos os wheys da marca: a porção e a proteína por porção mudam de um para o outro. Por isso a comparação abaixo usa o custo por 100 g de proteína, calculado com a porção e a proteína da tabela nutricional e o preço já com o CECILIA10."
+          "A embalagem de 900 g não entrega a mesma quantidade de proteína em todos os wheys da marca: o número de porções e a proteína por porção mudam de um rótulo para o outro. Por isso a tabela abaixo compara o custo por 100 g de proteína total declarada (porções do rótulo × proteína por porção), sempre com o preço testado na sacola já com o CECILIA10."
         ],
         "comparisonTable": {
-          "caption": "Wheys da Black Skull na leitura de 22/11/2026: preço do site, preço com o CECILIA10 na sacola e custo por 100 g de proteína, pela tabela nutricional de cada um.",
+          "caption": "Wheys da Black Skull na leitura de 30/11/2026: preço do site, valor observado na sacola com o CECILIA10 e custo por 100 g de proteína total declarada no rótulo.",
           "headers": [
-            "Whey e proteína por porção",
+            "Whey, porções e proteína por porção",
             "No site → com o código",
             "Por porção",
-            "Por 100 g de proteína"
+            "Por 100 g de proteína declarada"
           ],
           "rows": [
             [
-              "[Whey 80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p): 23 g em 30 g",
+              "[Whey 80% HD Refil 900 g](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p): 30 porções (23 g em 30 g; 690 g no pacote)",
               "R$ 139,90 → R$ 125,91",
               "R$ 4,20",
               "R$ 18,25"
             ],
             [
-              "[Whey 100% HD Refil 900 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p): 21 g em 35 g",
-              "R$ 122,11 → R$ 109,90",
-              "R$ 4,40",
-              "R$ 20,93"
+              "[Whey 100% HD Refil 900 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p): 25 porções (21 g em 35 g; 525 g no pacote)",
+              "R$ 109,90 → R$ 98,91",
+              "R$ 3,96",
+              "R$ 18,84"
             ],
             [
-              "[Whey 100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p): 21 g em 35 g",
-              "R$ 244,33 → R$ 219,90",
-              "R$ 4,40",
-              "R$ 20,94"
+              "[Whey 100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p): 50 porções (21 g em 35 g; 1.050 g no pote)",
+              "R$ 219,90 → R$ 197,91",
+              "R$ 3,96",
+              "R$ 18,85"
             ],
             [
-              "[Whey 100% HD Pote 900 g](https://www.blackskullusa.com.br/whey-100-hd-black-skull-900g-wpc-wpi-e-wph/p): 21 g em 35 g",
-              "R$ 133,22 → R$ 119,90",
-              "R$ 4,80",
-              "R$ 22,84"
+              "[Whey 100% HD Pote 900 g](https://www.blackskullusa.com.br/whey-100-hd-black-skull-900g-wpc-wpi-e-wph/p): 25 porções (21 g em 35 g; 525 g no pote)",
+              "R$ 119,90 → R$ 107,91",
+              "R$ 4,32",
+              "R$ 20,55"
             ]
           ]
         },
         "bullets": [
-          "[Whey 80% HD Refil](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p): a escolha principal. Tem a maior concentração de proteína da tabela e o menor custo por 100 g de proteína. Em outubro custava R$ 159,90; o preço melhorou.",
-          "[Whey 100% HD Refil](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p): a alternativa de menor desembolso. O pacote custa menos, mas a porção é maior e rende menos proteína, então o custo por proteína fica acima. Estava a R$ 139,90 em outubro.",
-          "[Whey 100% HD de 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p): para quem já usa esse whey e quer comprar menos vezes. O custo por proteína fica praticamente igual ao do refil de 900 g, e o pedido passou do mínimo do frete grátis em São Paulo mesmo com o cupom.",
-          "**Pote ou refil:** o conteúdo é o mesmo. O pote custa cerca de R$ 11 a mais e faz sentido para quem não tem onde guardar o refil."
+          "[Whey 80% HD Refil](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p): a escolha principal. Tem a maior concentração de proteína da tabela e o menor custo por 100 g de proteína declarada. Em outubro custava R$ 159,90; o preço melhorou.",
+          "[Whey 100% HD Refil](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p): a alternativa de menor desembolso inicial. Caiu de R$ 139,90 em outubro para R$ 109,90 na Cyber Week (R$ 98,91 na sacola com o código), encostando no custo por proteína do 80% HD.",
+          "[Whey 100% HD de 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p): para quem já usa esse whey e quer o dobro de porções pelo mesmo custo proporcional do refil. Atenção ao frete: a R$ 219,90 ele tem frete grátis em São Paulo antes do cupom, mas com o CECILIA10 cai para R$ 197,91, abaixo do mínimo de R$ 199,90, e pagou R$ 13,32 de entrega. O total de R$ 211,23 ainda ficou R$ 8,67 abaixo do pedido sem cupom.",
+          "**Pote ou refil:** o conteúdo é o mesmo. O pote de 900 g custa R$ 10 a mais no site (R$ 9 a mais com o código) e faz sentido para quem não tem onde guardar o refil."
         ],
         "postParagraphs": [
-          "Três produtos de nome parecido ficam fora dessa conta porque entregam menos proteína por porção. O [Whey Gourmet](https://www.blackskullusa.com.br/whey-100-gourmet-refil-900/p) tem 12 g de proteína em 30 g e custava R$ 99,89 no refil de 900 g. O [Whey Protein (WPI, WPC, WPH)](https://www.blackskullusa.com.br/whey-protein-refil-black-skull--900g-wpi-wpc-wph/p) em refil tem 11 g em 25 g. O [Whey Turbo](https://www.blackskullusa.com.br/whey-turbo-refil--907g/p) é um hipercalórico: a porção é de 120 g, com 30 g de proteína e 75 g de carboidrato, a R$ 54,90 no refil de 907 g. Todos os wheys desta seção trazem o aviso \"Contém lactose\" no rótulo.",
+          "Três produtos de nome parecido ficam fora dessa tabela porque têm menor concentração de proteína no pó (de 25% a 44%, contra 60% a 77% nos wheys acima). O [Whey Gourmet](https://www.blackskullusa.com.br/whey-100-gourmet-refil-900/p) tem 12 g de proteína em 30 g (40% do pó) e saía a R$ 89,90 no refil de 900 g (R$ 80,91 com o código). O [Whey Protein (WPI, WPC, WPH)](https://www.blackskullusa.com.br/whey-protein-refil-black-skull--900g-wpi-wpc-wph/p) em refil tem 11 g em 25 g (44% do pó), a R$ 99,90 (R$ 89,91 com o código). O [Whey Turbo](https://www.blackskullusa.com.br/whey-turbo-refil--907g/p) funciona como hipercalórico: a porção é de 120 g, com 30 g de proteína (25% do pó) e 75 g de carboidrato, a R$ 54,90 no refil de 907 g (para comparar os hipercalóricos próprios da marca, veja [Masstodon ou Monstrous](/reviews/hipercalorico-black-skull-qual-escolher)). Todos os wheys desta seção trazem o aviso \"Contém lactose\" no rótulo.",
           "Sabores, versões e a tabela completa estão em [Whey Black Skull: qual escolher entre 80% HD, 100% HD, 3W Core, Gourmet e Turbo](/reviews/whey-black-skull-qual-escolher)."
         ]
       },
@@ -97252,7 +97264,7 @@ const reviewsChunk0: unknown[] = [
           "A marca vende três creatinas em pó, e a diferença que pesa na compra está na porção. A Creator e a Creatine têm porção de 5 g de creatina monohidratada. A Creatine Turbo tem porção de 10 g: 5 g de creatina e 5 g de carboidrato (maltodextrina), o que reduz o número de porções do pote pela metade."
         ],
         "comparisonTable": {
-          "caption": "Creatinas da Black Skull na nossa leitura de novembro: preço do site, preço com o CECILIA10 na sacola e custo por porção do rótulo.",
+          "caption": "Creatinas da Black Skull na leitura da Cyber Week: preço do site, valor observado na sacola com o CECILIA10 e custo por porção do rótulo.",
           "headers": [
             "Creatina e porções",
             "No site → com o código",
@@ -97297,7 +97309,7 @@ const reviewsChunk0: unknown[] = [
           "Os três pré-treinos têm cafeína, e a marca não vende versão sem ela. O que muda é a quantidade de cada ingrediente por porção e o tamanho da porção: 7,5 g no BOPE e no Bone Crusher, 10 g no Legacy."
         ],
         "comparisonTable": {
-          "caption": "Pré-treinos da Black Skull na nossa leitura de novembro, pela tabela do rótulo de cada um e pelo preço com o CECILIA10 na sacola.",
+          "caption": "Pré-treinos da Black Skull pela tabela do rótulo de cada um e pelo preço com o CECILIA10 na sacola (BOPE e Bone Crusher na Cyber Week; Legacy no registro histórico de 22/11/2026).",
           "headers": [
             "Pré-treino de 300 g",
             "Cafeína e beta-alanina por porção",
@@ -97320,7 +97332,7 @@ const reviewsChunk0: unknown[] = [
             [
               "[Legacy](https://www.blackskullusa.com.br/pre-treino-legacy/p): 30 porções de 10 g",
               "200 mg e 2 g",
-              "R$ 35,65 → R$ 32,09",
+              "R$ 35,65 → R$ 32,09 (em 22/11)",
               "R$ 1,07"
             ]
           ]
@@ -97338,27 +97350,27 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Os preços melhoraram desde outubro?",
         "paragraphs": [
-          "O jeito mais seguro de avaliar a oferta é comparar o preço atual com o registrado em outubro. A primeira coluna de preço traz o que o catálogo da loja mostrava em outubro, e a segunda, o que vimos na leitura de novembro. Os dois valores são anteriores ao cupom CECILIA10."
+          "O jeito mais seguro de avaliar a oferta é comparar o preço da campanha com o registrado em outubro. A primeira coluna de preço traz o que o catálogo da loja mostrava em outubro, e a segunda, o valor lido em 30/11/2026 na Cyber Week, exceto no Legacy 300 g, que mantém o preço histórico registrado em 22/11/2026. Os dois números são anteriores ao cupom CECILIA10."
         ],
         "comparisonTable": {
-          "caption": "Preços da Black Skull em outubro e na leitura de novembro, antes do cupom CECILIA10. Não é cotação atual.",
+          "caption": "Preços da Black Skull em outubro e na leitura da Cyber Week, antes do cupom CECILIA10. Não é cotação em tempo real.",
           "headers": [
             "Produto",
             "Em outubro",
-            "Em novembro",
+            "Na Cyber Week",
             "Resultado"
           ],
           "rows": [
             [
               "[Whey 100% HD 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p)",
               "R$ 279,90",
-              "R$ 244,33",
+              "R$ 219,90",
               "Melhorou"
             ],
             [
               "[Whey 100% HD refil 900 g](https://www.blackskullusa.com.br/whey-100-hd-refil-black-skull-900g-wpc-wpi-e-wph/p)",
               "R$ 139,90",
-              "R$ 122,11",
+              "R$ 109,90",
               "Melhorou"
             ],
             [
@@ -97406,7 +97418,7 @@ const reviewsChunk0: unknown[] = [
             [
               "[Pré-treino Legacy 300 g](https://www.blackskullusa.com.br/pre-treino-legacy/p)",
               "R$ 71,30",
-              "R$ 35,65",
+              "R$ 35,65 (em 22/11)",
               "Melhorou"
             ]
           ]
@@ -97420,7 +97432,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "O CECILIA10 vale em produto em promoção?",
         "paragraphs": [
           "Vale. O **CECILIA10** dá 10% de desconto em todo o site da Black Skull, vale com todas as formas de pagamento e soma com as promoções vigentes. O desconto vem em cima do preço já reduzido, sem substituí-lo. Para usar, digite CECILIA10 no campo \"Cupom de Desconto\" da sacola do site oficial e clique em Adicionar: a linha \"Descontos\" mostra o abatido. O código vale também no app Black Skull USA e não vale no Mercado Livre.",
-          "Na nossa sacola mais recente, com 4 produtos da página da campanha, o subtotal foi de R$ 199,81, a linha \"Descontos\" mostrou R$ -19,98 e o total ficou em R$ 179,83: os 10% entraram sobre o preço promocional. Sozinho, o [Whey 80% HD Refil](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p) foi de R$ 139,90 para R$ 125,91, e a sacola com esse whey e a [Creator em refil de 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p), de R$ 179,80 para R$ 161,82.",
+          "Na nossa sacola mais recente, com seis itens em promoção na Cyber Week (Whey 100% HD Refil, Creator 500 g, Bone Crusher 300 g, combo de whey com creatina, camiseta e coqueteleira), o subtotal foi de R$ 434,81, a linha \"Descontos\" mostrou R$ -43,48 e o total ficou em R$ 391,33: os 10% entraram sobre os preços já remarcados. Sozinho, o [Whey 80% HD Refil](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p) foi de R$ 139,90 para R$ 125,91, e a sacola com esse whey e a [Creator em refil de 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p), de R$ 179,80 para R$ 161,82.",
           "Em outubro, numa sacola com uma regata, um kit de whey, creatina e pré-treino e uma glutamina, dois itens já apareciam com o preço antigo riscado. O subtotal era de R$ 364,33, o cupom tirou R$ 36,44, e o total ficou em **R$ 327,89**."
         ],
         "images": [
@@ -97446,7 +97458,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "O frete é grátis e o Pix tem desconto?",
         "paragraphs": [
           "A política de entrega fixa mínimos por região, aplicados ao total depois dos descontos, então o frete grátis não vale para todo pedido.",
-          "Conferimos na sacola, com um CEP da capital paulista. O [Whey 100% HD de 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p), a R$ 219,90 com o CECILIA10, passa do mínimo de R$ 199,90 e sai com frete grátis em São Paulo. A sacola com o [Whey 80% HD Refil](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p) e a [Creator em refil de 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p) ficou em R$ 161,82 com o código, abaixo do mínimo de R$ 199,90, e pagou R$ 11,09 de frete. Em pedido que passa do mínimo por pouco, confira o total com o cupom aplicado antes de pagar: completar a sacola só para ganhar o frete compensa apenas se o item a mais já estava na sua lista."
+          "Conferimos na sacola, com um CEP da capital paulista. Com o preço da Cyber Week, o [Whey 100% HD de 1,8 kg](https://www.blackskullusa.com.br/whey-100-hd-black-skull--1-8kg-wpc-wpi-e-wph/p) custava R$ 219,90 no site (com frete grátis antes do cupom), mas caiu para R$ 197,91 com o CECILIA10, abaixo do mínimo de R$ 199,90, passou a pagar R$ 13,32 de entrega e fechou em R$ 211,23. Numa sacola de quatro itens em R$ 213,60, o código reduziu os produtos para R$ 192,24, entrou o frete de R$ 13,26 e o total ficou em R$ 205,50 (ainda R$ 8,10 abaixo do pedido sem cupom). Já a dupla [Whey 80% HD Refil](https://www.blackskullusa.com.br/whey-80-hd-caveira-preta-1/p) e [Creator em refil de 500 g](https://www.blackskullusa.com.br/creator--creatina-monohidratada--500g--refil/p) ficou em R$ 161,82 com o código e pagou R$ 11,09 de frete (total de R$ 172,91). Confira sempre o total com o cupom aplicado antes de pagar."
         ],
         "comparisonTable": {
           "caption": "Frete grátis da Black Skull por região de entrega, conforme a política de entrega, com o mínimo calculado sobre o total após descontos.",
@@ -97537,15 +97549,15 @@ const reviewsChunk0: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da Black Skull? O cupom da Black Skull da nossa parceria é CECILIA10, com 10% OFF em todo o site oficial, em todas as formas de pagamento, somando com as promoções vigentes. Na Black Friday, ele entra sobre o preço promocional da campanha.",
-          "Quando começa e quanto dura a Black Friday da Black Skull? Ela já começou: a home anuncia até 50% OFF e a página da campanha lista os produtos com desconto. A loja não publicou a data de fim nem um regulamento.",
-          "A Black Skull tem desconto progressivo na Black Friday? A página /blackfriday2026 anuncia 15%, 20% e 25% para 2, 3 e 4 produtos ou mais, mas, nas nossas sacolas com 2 e com 4 produtos da campanha, nenhum desconto automático entrou. Não contamos com ele: vale o preço da página de cada produto, com o CECILIA10 por cima.",
-          "O cupom CECILIA10 vale na Black Friday? Vale. O cupom Black Skull CECILIA10 deu 10% sobre o preço de campanha em todos os wheys, creatinas e pré-treinos que colocamos na sacola.",
+          "Quando começa e quanto dura a Black Friday da Black Skull? A campanha entrou na fase Cyber Week, com até 40% OFF anunciado na home e produtos remarcados em /blackfriday. A loja informa apenas validade por tempo limitado ou enquanto durarem os estoques, sem data de fim.",
+          "A Black Skull tem desconto progressivo na Black Friday? A página /blackfriday2026 anuncia 15%, 20% e 25% para 2, 3 e 4 produtos ou mais, mas não lista produtos e, nas nossas sacolas com 2, 4 e 6 itens da campanha, nenhum desconto automático entrou. Vale o preço da página de cada produto, com o CECILIA10 por cima.",
+          "O cupom CECILIA10 vale na Black Friday e na Cyber Week? Vale. O código CECILIA10 deu 10% sobre o preço promocional em todos os wheys, creatinas, pré-treinos, combos e acessórios que testamos na sacola.",
           "Qual whey da Black Skull compensa mais na Black Friday? Pelo custo da proteína, o Whey 80% HD Refil de 900 g: é o de menor custo por 100 g de proteína com o CECILIA10. O Whey 100% HD Refil custa menos por pacote, mas rende menos proteína por real.",
           "Qual creatina da Black Skull compensa mais? A Creator em refil de 500 g tem o menor custo por porção de 5 g. O refil vem sem dosador. A Creatine Turbo tem porção de 10 g, metade creatina e metade carboidrato.",
           "O CECILIA10 vale em qualquer forma de pagamento? Vale em todas as formas de pagamento da loja: cartão em até 8 vezes sem juros, Pix, Pix parcelado em 4 vezes sem juros e boleto à vista. O Pix não tem desconto próprio: o total foi o mesmo do cartão.",
           "O frete da Black Skull é grátis? Depende da região. O frete grátis vale acima de um mínimo por região, contado sobre o total já com o desconto do cupom; os valores estão na tabela de frete do guia.",
           "Dá para trocar um produto comprado na Black Friday? Dá. O arrependimento vale 7 dias corridos depois do recebimento, com a loja pagando a postagem. A troca comum pode ser pedida em até 30 dias corridos da entrega, com frete pago por você e produto lacrado, o que serve também para presente de Natal: o prazo conta da entrega, não da compra. Defeito fica por conta da loja.",
-          "Vale a pena esperar a sexta-feira para comprar? Não dá para prever o preço da sexta-feira. Compare a oferta atual com a tabela de outubro para o mesmo produto, incluindo frete e desconto. Considere também estoque e prazo de entrega: estar abaixo da tabela hoje não impede uma oferta melhor depois."
+          "Vale comprar na Cyber Week ou esperar outra promoção? A sexta-feira da Black Friday já passou e a loja entrou na Cyber Week sem divulgar data de encerramento. Compare o preço atual na sacola, já com o CECILIA10 e o frete do seu CEP, com a tabela de outubro deste guia: nos wheys 100% HD e no Bone Crusher, os preços da Cyber Week ficaram abaixo de outubro."
         ]
       }
     ],
@@ -97567,6 +97579,12 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "cupom-black-skull-como-usar"
+      },
+      {
+        "slug": "cupom-black-skull-primeira-compra"
+      },
+      {
+        "slug": "pre-treino-black-skull-bope-ou-bone-crusher"
       }
     ],
     "decision": {
@@ -109919,7 +109937,7 @@ const reviewsChunk0: unknown[] = [
           "**Vai pagar no cartão:** na Growth, o cartão sai cerca de 10% mais caro que o Pix. Na Black Skull, o preço não muda."
         ],
         "postParagraphs": [
-          "Para ver o 80% HD ao lado das alternativas das outras parceiras no isolado, no 3W e no zero lactose, há o guia [Alternativas ao whey da Growth](/reviews/alternativas-a-growth-whey). Sabor, dissolução e digestão ficam de fora; quem tem condição de saúde ou dúvida sobre suplemento deve falar antes com o médico ou o nutricionista."
+          "Para ver o 80% HD ao lado das opções de outras parceiras no isolado, no 3W e no zero lactose, há o guia [Alternativas ao whey da Growth](/reviews/alternativas-a-growth-whey), além de [Alternativas à creatina da Growth](/reviews/alternativas-a-creatina-da-growth). Sabor, dissolução e digestão ficam de fora; quem tem condição de saúde ou dúvida sobre suplemento deve falar antes com o médico ou o nutricionista."
         ],
         "links": [
           {
@@ -109977,6 +109995,12 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "creatina-black-skull-qual-escolher"
+      },
+      {
+        "slug": "black-skull-ou-dark-lab"
+      },
+      {
+        "slug": "alternativas-a-creatina-da-growth"
       }
     ]
   },
@@ -125511,7 +125535,7 @@ const reviewsChunk0: unknown[] = [
           "Qual o melhor whey, Black Skull ou Dux? Pelo preço por 100 g de proteína, o Whey 80% HD da Black Skull. O concentrado da Dux sai a mais que o dobro, seja pelo preço do cartão, seja pelo do Pix.",
           "Qual a melhor creatina, Black Skull ou Dux? Por grama, o Creator refil de 500 g da Black Skull. A monohidratada de 300 g da Dux custa bem mais por 100 g, seja pelo preço do cartão, seja pelo do Pix.",
           "A Dux é boa marca? Só dá para responder pelo rótulo, pela fórmula que a Dux declara e pelo preço. Ela diz que o concentrado é 100% proteína, sem blends, e declara Creapure na linha própria. Sabor, qualidade geral e avaliações de clientes ficam fora deste texto.",
-          "A Black Skull é boa marca? Não provamos os produtos, e este texto não diz se a marca é boa. Ele mostra o rótulo, o preço e as regras de cupom e frete.",
+          "A Black Skull é boa marca? Não provamos os produtos; este comparativo mostra o rótulo, o preço e as regras de compra contra a Dux. Para ver as linhas da marca reunidas, confira [se a Black Skull é boa](/reviews/black-skull-e-boa).",
           "A Dux tem cupom? Não temos cupom da Dux: ela não é parceira do site, e o CECILIA10 vale só na Black Skull. Se a Dux tem ofertas próprias, elas estão no site dela.",
           "A Dux tem Creapure? A Dux diz que a linha 100% Creapure usa creatina Creapure, produzida pela AlzChem. A Black Skull não declara Creapure nas páginas dos produtos.",
           "Vale esperar a Black Friday? O CECILIA10 soma com as promoções do site. Os preços deste guia são anteriores à campanha, então refaça a conta com o preço do dia."
@@ -125548,6 +125572,12 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "whey-black-skull-qual-escolher"
+      },
+      {
+        "slug": "black-skull-ou-dark-lab"
+      },
+      {
+        "slug": "black-skull-e-boa"
       }
     ]
   },
@@ -145834,6 +145864,15 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "cupom-black-skull-como-usar"
+      },
+      {
+        "slug": "black-skull-e-boa"
+      },
+      {
+        "slug": "pre-treino-black-skull-bope-ou-bone-crusher"
+      },
+      {
+        "slug": "alternativas-a-creatina-da-growth"
       }
     ],
     "updatedAt": "2026-11-22"
@@ -146933,6 +146972,12 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "creatina-black-skull-qual-escolher"
+      },
+      {
+        "slug": "black-skull-e-boa"
+      },
+      {
+        "slug": "hipercalorico-black-skull-qual-escolher"
       }
     ],
     "contentSections": [
@@ -147320,7 +147365,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Black Skull ou Dark Lab: creatina e whey por 100 g, com o cupom CECILIA10 de 10% OFF na Black Skull e o rótulo de cada marca.",
     "publishedAt": "25 de outubro de 2026",
     "publishedAtISO": "2026-10-25",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-11-30",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/black-skull/black-skull-ou-dark-lab-capa-v2.webp",
@@ -147331,13 +147376,13 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Nos preços de outubro, sem Pix e sem cupom, a creatina Black Skull custa menos por 100 g que a Dark Lab em todos os tamanhos. No whey, a 80% HD tem o menor custo por proteína da tabela, e com o cupom Black Skull CECILIA10 (10% OFF) a vantagem cresce; a 100% HD fica acima do refil Dark Lab."
+          "Black Skull e Dark Lab são marcas distintas, operadas por empresas diferentes no Brasil. Nos preços de outubro, a creatina da Black Skull custa menos por 100 g em todos os tamanhos. No whey, a 80% HD tem o menor custo por proteína, e o código CECILIA10 (10% OFF) amplia a diferença."
         ]
       },
       {
-        "heading": "De onde vem cada marca",
+        "heading": "Black Skull e Dark Lab são a mesma marca?",
         "paragraphs": [
-          "A Black Skull se apresenta como marca brasileira, com sede em Embu das Artes (SP) e presença no Brasil desde 2015. O \"Sobre nós\" do site fala em produto desenvolvido \"através da Grow Dietary Supplements Labs USA (GDS)\". O cadastro de CNPJ com esse nome é o da GDS Grow Dietary Supplements do Brasil S/A, CNPJ 19.897.687/0001-38, ativa desde 2014 (BrasilAPI). O \"USA\" aparece no endereço do site e no nome que a marca cita; a empresa do cadastro é brasileira.",
+          "Não são a mesma marca. A Black Skull se apresenta como marca brasileira, com sede em Embu das Artes (SP) e presença no Brasil desde 2015. O [\"Sobre nós\"](https://www.blackskullusa.com.br/institucional/sobre-nos) do site fala em produto desenvolvido \"através da Grow Dietary Supplements Labs USA (GDS)\". O cadastro de CNPJ com esse nome é o da GDS Grow Dietary Supplements do Brasil S/A, CNPJ 19.897.687/0001-38, ativa desde 2014 (BrasilAPI). O \"USA\" aparece no endereço do site e no nome que a marca cita; a empresa do cadastro é brasileira.",
           "O rodapé do site da Dark Lab cita a American Product LTDA, CNPJ 18.744.639/0001-47. A BrasilAPI registra a razão social AMERICAN PRODUCT LTDA, aberta em 2013."
         ]
       },
@@ -147512,6 +147557,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da Black Skull? O cupom da Black Skull da nossa parceria é CECILIA10, com 10% OFF em todo o site oficial, em todas as formas de pagamento, somando com as promoções vigentes. Na comparação com a Dark Lab, o código vale só na Black Skull.",
+          "Black Skull e Dark Lab são a mesma coisa? Não: são marcas distintas. O site oficial da Black Skull cita a GDS Grow Dietary Supplements do Brasil S/A (CNPJ 19.897.687/0001-38, em Embu das Artes, SP), enquanto o rodapé do site da Dark Lab cita a American Product LTDA (CNPJ 18.744.639/0001-47).",
           "Black Skull é brasileira? A própria marca diz que sim: o site fala em marca brasileira, sede em Embu das Artes (SP) e presença no Brasil desde 2015. O CNPJ da GDS Grow Dietary Supplements do Brasil S/A, 19.897.687/0001-38, está ativo desde 2014, segundo a BrasilAPI.",
           "Creatina Black Skull ou Dark Lab, qual compensa mais? Pelo preço por 100 g, a Black Skull, em todos os tamanhos da tabela. A Dark Lab não publica a tabela da creatina, então a pergunta sobre a forma da creatina não tem resposta neste texto."
         ]
@@ -147547,6 +147593,9 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "whey-black-skull-qual-escolher"
+      },
+      {
+        "slug": "black-skull-e-confiavel"
       }
     ]
   },
@@ -148918,6 +148967,12 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "cupom-black-skull-como-usar"
+      },
+      {
+        "slug": "glutamina-qual-escolher-black-skull-max-probiotica"
+      },
+      {
+        "slug": "barra-de-proteina-qual-escolher"
       }
     ]
   },
@@ -154178,6 +154233,12 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "black-friday-black-skull"
+      },
+      {
+        "slug": "black-skull-e-boa"
+      },
+      {
+        "slug": "barra-de-proteina-qual-escolher"
       }
     ],
     "contentSections": [
@@ -154578,6 +154639,15 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "black-friday-black-skull"
+      },
+      {
+        "slug": "black-skull-e-confiavel"
+      },
+      {
+        "slug": "black-skull-reclame-aqui-nota-reputacao"
+      },
+      {
+        "slug": "cupom-black-skull-primeira-compra"
       }
     ],
     "contentSections": [
@@ -200873,8 +200943,8 @@ const reviewsChunk1: unknown[] = [
           "**Whey:** 80% HD, 100% HD, 3W Core, Gourmet e a linha Turbo. O guia dos wheys está em [whey Black Skull: qual escolher](/reviews/whey-black-skull-qual-escolher).",
           "**Creatina:** Creator, Creatine e Creatine Turbo, em pote e em refil. A conta por pote está em [creatina Black Skull: qual escolher](/reviews/creatina-black-skull-qual-escolher).",
           "**Pré-treino:** BOPE, Bone Crusher e Legacy, comparados em [pré-treino Black Skull: BOPE ou Bone Crusher](/reviews/pre-treino-black-skull-bope-ou-bone-crusher).",
-          "**Hipercalórico:** Masstodon e Monstrous.",
-          "**Glutamina:** Glutamine e Glutamine Turbo.",
+          "**Hipercalórico:** Masstodon e Monstrous, comparados em [hipercalórico Black Skull: qual escolher](/reviews/hipercalorico-black-skull-qual-escolher).",
+          "**Glutamina:** Glutamine e Glutamine Turbo, avaliadas ao lado de duas marcas parceiras em [glutamina: Black Skull, Max Titanium ou Probiótica](/reviews/glutamina-qual-escolher-black-skull-max-probiotica).",
           "**Roupas:** regatas e camisas da marca, que ficam fora deste artigo."
         ]
       },
@@ -201211,6 +201281,15 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "cupom-black-skull-como-usar"
+      },
+      {
+        "slug": "hipercalorico-black-skull-qual-escolher"
+      },
+      {
+        "slug": "black-skull-e-confiavel"
+      },
+      {
+        "slug": "glutamina-qual-escolher-black-skull-max-probiotica"
       }
     ]
   },
@@ -243573,7 +243652,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "Para a primeira compra na Black Skull, use CECILIA10: 10% OFF em todo o site, com todas as formas de pagamento. O mesmo desconto vale para quem já comprou.",
     "publishedAt": "12 de novembro de 2026",
     "publishedAtISO": "2026-11-12",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-11-30",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/black-skull/cupom-black-skull-primeira-compra-capa-v2.webp",
@@ -243600,6 +243679,9 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "creatina-black-skull-qual-escolher"
+      },
+      {
+        "slug": "black-skull-mercado-livre-ou-site"
       }
     ],
     "contentSections": [
@@ -243612,8 +243694,8 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Cupom Black Skull primeira compra: qual usar",
         "paragraphs": [
-          "A Black Skull é uma marca de suplementos; a loja online, [blackskullusa.com.br](https://www.blackskullusa.com.br/), também vende kits e roupas. Se este é o seu primeiro pedido, o código é um só, e as regras estão logo abaixo.",
-          "O CECILIA10 é o código da nossa parceria com a marca, testado no checkout. Whey, creatina, kit ou camiseta: o código é o mesmo."
+          "A Black Skull é uma marca de suplementos; a loja online, [blackskullusa.com.br](https://www.blackskullusa.com.br/), também vende kits e roupas. O **CECILIA10** é o código da nossa parceria com a marca, testado no checkout do site oficial com 10% OFF no primeiro pedido e nos seguintes, em whey, creatina, kit ou camiseta.",
+          "A loja também divulga uma oferta própria para a primeira compra pelo aplicativo Black Skull USA; as condições estão na [página oficial do aplicativo](https://www.blackskullusa.com.br/app-black-skull). No site oficial, o CECILIA10 já resolve o primeiro pedido e segue valendo nas compras seguintes."
         ]
       },
       {
@@ -243622,8 +243704,8 @@ const reviewsChunk1: unknown[] = [
           "Para o primeiro pedido, confira onde o código vale e como fica a entrega:"
         ],
         "bullets": [
-          "**Site ou aplicativo.** O código vale no site oficial e no aplicativo Black Skull USA, para Android e iPhone.",
-          "**Mercado Livre fica de fora.** Pelo anúncio de lá, vale o preço do anúncio, sem o código.",
+          "**Site ou aplicativo.** O CECILIA10 vale no site oficial e no aplicativo Black Skull USA (Android e iPhone). Para a primeira compra pelo app, a loja divulga uma oferta própria na [página do aplicativo](https://www.blackskullusa.com.br/app-black-skull).",
+          "**Mercado Livre fica de fora.** Pelo anúncio de lá, vale o preço do anúncio, sem o código. Compare os preços dos dois canais em [Black Skull no Mercado Livre ou no site](/reviews/black-skull-mercado-livre-ou-site).",
           "**Frete à parte.** O código não garante frete grátis: o frete segue a política de entrega da loja e aparece na sacola, pelo CEP."
         ],
         "postParagraphs": [
@@ -243709,7 +243791,7 @@ const reviewsChunk1: unknown[] = [
         "bullets": [
           "Qual é o cupom da Black Skull? O cupom da Black Skull da nossa parceria é CECILIA10, com 10% OFF em todo o site oficial, em todas as formas de pagamento, somando com as promoções vigentes. Vale na primeira compra e nas seguintes.",
           "Qual cupom Black Skull vale para quem já é cliente? O mesmo CECILIA10, com os mesmos 10%.",
-          "O cupom Black Skull vale no aplicativo? Sim, no aplicativo Black Skull USA.",
+          "O cupom Black Skull vale no aplicativo? Sim, o CECILIA10 vale no aplicativo Black Skull USA. A loja também divulga, na página do aplicativo, uma oferta própria para a primeira compra pelo app.",
           "O cupom Black Skull vale no Mercado Livre? Não. Pelo Mercado Livre, vale o preço do anúncio.",
           "O cupom Black Skull dá frete grátis? Não garante. O frete segue a política de entrega da loja."
         ]

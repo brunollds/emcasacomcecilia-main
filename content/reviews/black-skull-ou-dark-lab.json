@@ -18,7 +18,7 @@
   "metaDescription": "Black Skull ou Dark Lab: creatina e whey por 100 g, com o cupom CECILIA10 de 10% OFF na Black Skull e o rótulo de cada marca.",
   "publishedAt": "25 de outubro de 2026",
   "publishedAtISO": "2026-10-25",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-11-30",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/black-skull/black-skull-ou-dark-lab-capa-v2.webp",
@@ -29,13 +29,13 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "Nos preços de outubro, sem Pix e sem cupom, a creatina Black Skull custa menos por 100 g que a Dark Lab em todos os tamanhos. No whey, a 80% HD tem o menor custo por proteína da tabela, e com o cupom Black Skull CECILIA10 (10% OFF) a vantagem cresce; a 100% HD fica acima do refil Dark Lab."
+        "Black Skull e Dark Lab são marcas distintas, operadas por empresas diferentes no Brasil. Nos preços de outubro, a creatina da Black Skull custa menos por 100 g em todos os tamanhos. No whey, a 80% HD tem o menor custo por proteína, e o código CECILIA10 (10% OFF) amplia a diferença."
       ]
     },
     {
-      "heading": "De onde vem cada marca",
+      "heading": "Black Skull e Dark Lab são a mesma marca?",
       "paragraphs": [
-        "A Black Skull se apresenta como marca brasileira, com sede em Embu das Artes (SP) e presença no Brasil desde 2015. O \"Sobre nós\" do site fala em produto desenvolvido \"através da Grow Dietary Supplements Labs USA (GDS)\". O cadastro de CNPJ com esse nome é o da GDS Grow Dietary Supplements do Brasil S/A, CNPJ 19.897.687/0001-38, ativa desde 2014 (BrasilAPI). O \"USA\" aparece no endereço do site e no nome que a marca cita; a empresa do cadastro é brasileira.",
+        "Não são a mesma marca. A Black Skull se apresenta como marca brasileira, com sede em Embu das Artes (SP) e presença no Brasil desde 2015. O [\"Sobre nós\"](https://www.blackskullusa.com.br/institucional/sobre-nos) do site fala em produto desenvolvido \"através da Grow Dietary Supplements Labs USA (GDS)\". O cadastro de CNPJ com esse nome é o da GDS Grow Dietary Supplements do Brasil S/A, CNPJ 19.897.687/0001-38, ativa desde 2014 (BrasilAPI). O \"USA\" aparece no endereço do site e no nome que a marca cita; a empresa do cadastro é brasileira.",
         "O rodapé do site da Dark Lab cita a American Product LTDA, CNPJ 18.744.639/0001-47. A BrasilAPI registra a razão social AMERICAN PRODUCT LTDA, aberta em 2013."
       ]
     },
@@ -210,6 +210,7 @@
       "heading": "Perguntas frequentes",
       "bullets": [
         "Qual é o cupom da Black Skull? O cupom da Black Skull da nossa parceria é CECILIA10, com 10% OFF em todo o site oficial, em todas as formas de pagamento, somando com as promoções vigentes. Na comparação com a Dark Lab, o código vale só na Black Skull.",
+        "Black Skull e Dark Lab são a mesma coisa? Não: são marcas distintas. O site oficial da Black Skull cita a GDS Grow Dietary Supplements do Brasil S/A (CNPJ 19.897.687/0001-38, em Embu das Artes, SP), enquanto o rodapé do site da Dark Lab cita a American Product LTDA (CNPJ 18.744.639/0001-47).",
         "Black Skull é brasileira? A própria marca diz que sim: o site fala em marca brasileira, sede em Embu das Artes (SP) e presença no Brasil desde 2015. O CNPJ da GDS Grow Dietary Supplements do Brasil S/A, 19.897.687/0001-38, está ativo desde 2014, segundo a BrasilAPI.",
         "Creatina Black Skull ou Dark Lab, qual compensa mais? Pelo preço por 100 g, a Black Skull, em todos os tamanhos da tabela. A Dark Lab não publica a tabela da creatina, então a pergunta sobre a forma da creatina não tem resposta neste texto."
       ]
@@ -245,6 +246,9 @@
     },
     {
       "slug": "whey-black-skull-qual-escolher"
+    },
+    {
+      "slug": "black-skull-e-confiavel"
     }
   ]
 }
