@@ -92041,7 +92041,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Parceria e cupom",
         "paragraphs": [
           "O Em Casa com Cecília tem parceria com a Probiótica e pode receber comissão pelas compras feitas com o cupom **PRO10EMCASACOMCECILIA**. No carrinho do site, o campo onde ele entra se chama \"Cupom de Desconto\".",
-          "O desconto é de até 10% OFF, e o percentual pode ser menor em alguns produtos, então confira o desconto no carrinho antes de pagar. O cupom vale em todas as formas de pagamento e funciona tanto para conta nova quanto para quem já comprou na loja. As regras completas e as condições atualizadas ficam na [página do cupom da Probiótica](/cupons/probiotica).",
+          "O desconto é de até 10% OFF, e a linha \"Descontos\" do carrinho mostra o valor antes de pagar. O cupom vale em todas as formas de pagamento e funciona tanto para conta nova quanto para quem já comprou na loja. As regras completas e as condições atualizadas ficam na [página do cupom da Probiótica](/cupons/probiotica).",
           "O passo a passo do cupom, com o que muda no carrinho, está no artigo abaixo."
         ],
         "links": [
@@ -92279,7 +92279,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Vale a pena comprar na Probiótica?",
         "paragraphs": [
           "Pelo Reclame Aqui, a loja responde a todas as reclamações dos últimos 12 meses, tem faixa Boa em todas as janelas consultadas e resolve 85,9% das avaliadas nos seis meses. O ponto de atenção é o atraso na entrega, o problema mais citado na aba Geral, e a nota do consumidor nos 12 meses, de 5,8. Ao fechar o pedido, acompanhe o rastreio e guarde a nota fiscal.",
-          "Se decidir comprar, o [cupom Probiótica](/cupons/probiotica) PRO10EMCASACOMCECILIA dá até 10% OFF no site oficial. O percentual varia por produto, então confira a linha \"Descontos\" no resumo do carrinho antes de pagar. Para aplicar, cole o código no campo \"Cupom de Desconto\" do carrinho e clique em \"Adicionar\". Ele vale em todas as formas de pagamento, para conta nova e para quem já comprou. O passo a passo está em [como usar o cupom de até 10% OFF](/reviews/cupom-probiotica-como-usar), e para saber quem opera a loja e como funcionam as trocas, veja [se a Probiótica é confiável](/reviews/probiotica-e-confiavel)."
+          "Se decidir comprar, o [cupom Probiótica](/cupons/probiotica) PRO10EMCASACOMCECILIA dá até 10% OFF no site oficial, e a linha \"Descontos\" no resumo do carrinho mostra o valor abatido antes de pagar. Para aplicar, cole o código no campo \"Cupom de Desconto\" do carrinho e clique em \"Adicionar\". Ele vale em todas as formas de pagamento, para conta nova e para quem já comprou. O passo a passo está em [como usar o cupom de até 10% OFF](/reviews/cupom-probiotica-como-usar), e para saber quem opera a loja e como funcionam as trocas, veja [se a Probiótica é confiável](/reviews/probiotica-e-confiavel)."
         ],
         "emphasis": "Pelos dados do perfil, a Probiótica responde a todas as reclamações e resolve a maior parte das que são avaliadas, então comprar com o cupom faz sentido para quem acompanha o rastreio do pedido.",
         "images": [
@@ -167313,7 +167313,7 @@ const reviewsChunk1: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "O pote de 300 g sai de R$ 75,10 de tabela por R$ 59,90, e é essa promoção que abre a distância para as outras versões. Sem ela, o pote ficaria em R$ 25,03 por 100 g, ainda o mais barato da linha. Com o cupom PRO10EMCASACOMCECILIA, até 10% (pode ser menos em alguns produtos), a conta de todas as versões cai um pouco; o cupom soma com as promoções da loja.",
+          "O pote de 300 g sai de R$ 75,10 de tabela por R$ 59,90, e é essa promoção que abre a distância para as outras versões. Sem ela, o pote ficaria em R$ 25,03 por 100 g, ainda o mais barato da linha. Com o cupom PRO10EMCASACOMCECILIA, de até 10% OFF, a conta de todas as versões cai; o cupom soma com as promoções da loja.",
           "A Pure Creatina da linha Monster fica fora desta tabela porque a porção dela é de 3 g, e não de 5 g. Ela está em \"Pure Creatina Monster: porção de 3 g\", com a conta própria."
         ]
       },
@@ -167462,7 +167462,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Cupom PRO10EMCASACOMCECILIA",
         "paragraphs": [
-          "O PRO10EMCASACOMCECILIA dá até 10% OFF no site da Probiótica, com o percentual variando por produto: nem todo item recebe 10%. Cole o código no campo \"Cupom de Desconto\" do carrinho, clique em \"Adicionar\" e confira a linha \"Descontos\" no resumo. Vale em todas as formas de pagamento, para conta nova e antiga, e soma com as promoções da loja, inclusive o preço promocional do pote de 300 g, e com o desconto do Pix. Nos testes de novembro, o desconto nas creatinas foi de 2%, então as contas com 10% são o teto. O passo a passo está em [como usar o cupom da Probiótica](/reviews/cupom-probiotica-como-usar), e as regras do mês na [página do cupom Probiótica](/cupons/probiotica)."
+          "O PRO10EMCASACOMCECILIA dá até 10% OFF no site da Probiótica. Cole o código no campo \"Cupom de Desconto\" do carrinho, clique em \"Adicionar\" e confira a linha \"Descontos\" no resumo. Vale em todas as formas de pagamento, para conta nova e antiga, e soma com as promoções da loja, inclusive o preço promocional do pote de 300 g, e com o desconto do Pix. Com o código, os preços de todas as versões caem no carrinho. O passo a passo está em [como usar o cupom da Probiótica](/reviews/cupom-probiotica-como-usar), e as regras do mês na [página do cupom Probiótica](/cupons/probiotica)."
         ]
       },
       {
@@ -201636,8 +201636,8 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Quanto custa com o cupom e onde comprar",
         "paragraphs": [
-          "O PRO10EMCASACOMCECILIA dá até 10% OFF no site da Probiótica, e o percentual varia por produto: nem todo item chega a 10%. Cole o código no campo \"Cupom de Desconto\" do carrinho, clique em \"Adicionar\" e confira a linha \"Descontos\" no resumo. Vale em todas as formas de pagamento, para conta nova e antiga, e soma com as promoções da loja e com o desconto do Pix.",
-          "Num carrinho com colágeno, creatina em promoção, camiseta e barra de proteína, o desconto no total foi de cerca de 8,3%; nos testes de novembro, foi de 2% nos wheys e nas creatinas e de 7% no [Hiper 100% Whey](https://www.probiotica.com.br/hiper-100-whey-900g/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi) e no [Iso Protein Blend](https://www.probiotica.com.br/iso-protein-blend/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi) em oferta. Os preços das tabelas são de antes do cupom.",
+          "O PRO10EMCASACOMCECILIA dá até 10% OFF no site da Probiótica. Cole o código no campo \"Cupom de Desconto\" do carrinho, clique em \"Adicionar\" e confira a linha \"Descontos\" no resumo. Vale em todas as formas de pagamento, para conta nova e antiga, e soma com as promoções da loja e com o desconto do Pix.",
+          "Num carrinho com colágeno, creatina em promoção, camiseta e barra de proteína, o desconto no total foi de R$ 54,75, sobre um subtotal de R$ 659,35. Os preços das tabelas são de antes do cupom.",
           "A loja informa: há parcelamento em até 6x sem juros e frete grátis por região pelo envio de menor valor, a partir de R$ 104 na capital de São Paulo, R$ 134 no Sudeste, R$ 204 no Centro-Oeste, R$ 249 no Sul, R$ 299 no Nordeste e R$ 599 no Norte; confira no carrinho após aplicar o cupom se o total permanece acima do mínimo. A compra oficial acontece em [probiotica.com.br](https://www.probiotica.com.br?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi)."
         ],
         "links": [
@@ -201663,7 +201663,7 @@ const reviewsChunk1: unknown[] = [
           "Para quem procura whey declarado sem lactose na tabela: o 100% Pure Whey Zero Lactose, lembrando que o aviso de alergênicos cita derivados de leite.",
           "Para mais proteína por dose: o Iso Pro Whey entrega 26 g por porção, com lactose declarada e custo maior por grama.",
           "Na creatina: o pote de 300 g compensa mais por grama no uso contínuo; o de 100 g atende só quem quer testar, enquanto Creapure e monodose cobram a mais pelo selo de origem e pela embalagem individual.",
-          "Atenção ao desconto do código: o PRO10EMCASACOMCECILIA chega a até 10% OFF e varia conforme o item; confira a linha \"Descontos\" no carrinho antes de pagar."
+          "Atenção ao desconto do código: o PRO10EMCASACOMCECILIA dá até 10% OFF; confira a linha \"Descontos\" no carrinho antes de pagar."
         ],
         "links": [
           {
@@ -201680,7 +201680,7 @@ const reviewsChunk1: unknown[] = [
           "O whey da Probiótica é bom? Sim, especialmente para quem compara tipo de proteína, lactose e preço por 100 g de proteína nas tabelas do rótulo; veja todas as versões detalhadas no [guia do whey](/reviews/whey-probiotica-qual-escolher).",
           "O zero lactose serve para quem tem intolerância? O rótulo do 100% Pure Whey Zero Lactose declara \"lactose: não contém\", mas o aviso de alergênicos cita derivados de leite. Quem tem intolerância ou alergia decide com médico ou nutricionista.",
           "A creatina Probiótica é boa? Sim: pelo rótulo, a creatina monohidratada traz 5.000 mg por porção de 5 g nos potes e nos sachês, e o pote de 300 g é o mais barato por grama; os números estão em [creatina Probiótica: qual versão compensa](/reviews/creatina-probiotica-qual-compensa).",
-          "O cupom dá 10% em todos os produtos? Não: o percentual varia por produto e pode ser menor em alguns itens, somando com promoções e Pix. Confira sempre a linha \"Descontos\" no carrinho antes de finalizar."
+          "O cupom vale em todos os produtos? Sim: o PRO10EMCASACOMCECILIA dá até 10% OFF em todo o site e soma com promoções e Pix. A linha \"Descontos\" no carrinho mostra o valor abatido antes de finalizar."
         ]
       }
     ],
@@ -242882,7 +242882,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Cupom Probiótica primeira compra: qual usar",
         "paragraphs": [
           "A Probiótica é uma marca de suplementos, com produtos como whey, creatina e barras na loja oficial.",
-          "Use o PRO10EMCASACOMCECILIA: até 10% OFF no site oficial, em todas as formas de pagamento. O desconto é por produto, com teto de 10%, e vale no primeiro pedido e nos seguintes: cliente novo e cliente antigo usam o mesmo código.",
+          "Use o PRO10EMCASACOMCECILIA: até 10% OFF no site oficial, em todas as formas de pagamento. Ele vale no primeiro pedido e nos seguintes: cliente novo e cliente antigo usam o mesmo código.",
           "É o [cupom Probiótica](/cupons/probiotica) da nossa parceria com a marca, testado no carrinho. O resumo do pedido mostra o desconto aplicado em cada item."
         ]
       },
@@ -242890,7 +242890,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "O que o primeiro pedido exige",
         "paragraphs": [
           "O mínimo para frete grátis muda por região. Para saber se o pedido o alcança, considere o valor final dos produtos depois dos descontos:",
-          "O código entra no carrinho do site oficial, no campo “Cupom de Desconto”. A Probiótica não tem aplicativo. E o desconto varia por produto: alguns itens recebem os 10%, outros menos."
+          "O código entra no carrinho do site oficial, no campo “Cupom de Desconto”. A Probiótica não tem aplicativo. O desconto de cada item aparece no resumo do pedido."
         ],
         "comparisonTable": {
           "caption": "Frete grátis da Probiótica por região, pela política de frete da loja.",
@@ -242933,7 +242933,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Quanto o cupom tirou no nosso teste",
         "paragraphs": [
-          "O código pode entrar sobre um produto em promoção sem aplicar os 10% cheios. No teste do cupom de 11/11/2026, registrado na nossa página de cupom, o Hiper 100% Whey de 900 g ficou assim:"
+          "O código entra sobre o preço promocional do site. No teste do cupom de 11/11/2026, registrado na nossa página de cupom, o Hiper 100% Whey de 900 g ficou assim:"
         ],
         "comparisonTable": {
           "caption": "Hiper 100% Whey de 900 g: valores do teste no carrinho, antes do Pix e do frete.",
@@ -242957,7 +242957,7 @@ const reviewsChunk1: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Conta nossa, pelos valores do teste: o código tirou 7% do preço em promoção. Nas creatinas, nos testes de novembro, o percentual foi de 2%. É por isso que o desconto é “até 10%”: o carrinho mostra quanto cada item recebeu.",
+          "Conta nossa, pelos valores do teste: o código levou o whey de R$ 124,90 para R$ 116,16, uma diferença de R$ 8,74. O carrinho mostra o valor de cada item antes do pagamento.",
           "Antes do Pix, o preço desse whey supera o mínimo para São Paulo capital, mas não o do restante do Sudeste. O código soma com o desconto do Pix; confira no pagamento se o valor final atende ao mínimo da sua região e qual modalidade de envio oferece a isenção."
         ],
         "images": [
@@ -242999,7 +242999,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Vale usar o código na primeira compra",
         "paragraphs": [
-          "O código não pede cadastro novo nem primeira compra: vale para conta nova e antiga, soma com as promoções e com o Pix e não custa nada aplicar. O que muda de pedido para pedido é o percentual de cada item e o frete, e os dois aparecem no resumo antes do pagamento."
+          "O código não pede cadastro novo nem primeira compra: vale para conta nova e antiga, soma com as promoções e com o Pix e não custa nada aplicar. O que muda de pedido para pedido é o valor final e o frete, e os dois aparecem no resumo antes do pagamento."
         ],
         "emphasis": "Na primeira compra e nas seguintes vale colar o PRO10EMCASACOMCECILIA no carrinho, desde que você confira a linha Descontos e o frete antes de pagar."
       },
@@ -243007,8 +243007,8 @@ const reviewsChunk1: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da Probiótica? É o PRO10EMCASACOMCECILIA, com até 10% OFF no site oficial, em todas as formas de pagamento. Cole o código no campo \"Cupom de Desconto\" do carrinho; as condições estão na [página do cupom da Probiótica](/cupons/probiotica).",
-          "Como conseguir desconto na primeira compra na Probiótica? Com esse mesmo código, aplicado no carrinho do site oficial, no primeiro pedido e nos seguintes. O percentual de cada item aparece na linha de descontos.",
-          "Qual cupom Probiótica vale para quem já é cliente? O mesmo PRO10EMCASACOMCECILIA, com o mesmo teto de 10%.",
+          "Como conseguir desconto na primeira compra na Probiótica? Com esse mesmo código, aplicado no carrinho do site oficial, no primeiro pedido e nos seguintes. O valor do desconto aparece na linha de descontos.",
+          "Qual cupom Probiótica vale para quem já é cliente? O mesmo PRO10EMCASACOMCECILIA, com até 10% OFF.",
           "O cupom Probiótica soma com o Pix e com as promoções? Sim, com os dois. O exemplo está no capítulo da conta.",
           "O cupom Probiótica vale no Mercado Livre? Não. Ele vale só no site oficial da Probiótica."
         ]
