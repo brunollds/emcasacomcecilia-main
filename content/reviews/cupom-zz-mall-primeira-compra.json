@@ -13,7 +13,7 @@
   },
   "publishedAt": "28 de novembro de 2026",
   "publishedAtISO": "2026-11-28",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-30",
   "draft": false,
   "isNew": true,
   "imageFit": "contain",
@@ -68,10 +68,10 @@
     {
       "heading": "O que saber antes da primeira compra",
       "bullets": [
-        "**Marcas.** A home da ZZ Mall lista Arezzo, Schutz, Anacapri, Hering, Vans e Vicenza. O código é da ZZ Mall e não foi testado no site de cada marca.",
+        "**Marcas.** A home da ZZ Mall lista Arezzo, Schutz, Anacapri, Hering, Vans e Vicenza, mas a lista de marcas que aceitam o voucher pode variar: veja o resultado do [teste com Arezzo, Schutz, Vans e outras marcas](/reviews/cupom-arezzo-schutz-vans-zz-mall). O código é da ZZ Mall e não foi testado no site de cada marca.",
         "**Numeração e troca.** A central diz que a troca vale só por defeito, em até 90 dias corridos após a entrega. Por desistência ou numeração errada, o caminho é a devolução em até 7 dias corridos após o recebimento, com reembolso ou crédito na loja. Confirme o tamanho antes de adicionar à sacola.",
-        "**Frete.** A loja informa frete grátis nas compras acima de R$ 399,99, pela faixa do site. Abaixo disso, o frete sai pelo CEP na sacola. Não confirmamos se o mínimo conta antes ou depois do voucher, então olhe o total da sacola.",
-        "**Parcelamento.** As parcelas aparecem na sacola."
+        "**Frete.** Calcule o frete pelo CEP na sacola, já com o código aplicado. Um pedido pode ter entregas com valores diferentes: no teste, a peça da Hering teve entrega e frete à parte, enquanto a da Vans saiu na mesma entrega das demais peças.",
+        "**Parcelamento.** A faixa do site e a sacola mostram até 10x sem juros no cartão de crédito, com parcela mínima de R$ 60; a central ainda fala em 6x, então vale o que a sacola mostrar."
       ]
     },
     {
@@ -90,7 +90,7 @@
       "bullets": [
         "Tem cupom de primeira compra na ZZ Mall? O código que indicamos é o ZZCUPOM43177 na ZZ Mall, com 10% OFF em produto sem remarcação no primeiro pedido.",
         "O cupom vale para quem já comprou? Vale. A loja informa o mesmo percentual para cliente novo e para cliente antigo.",
-        "A ZZ Mall tem frete grátis na primeira compra? A loja informa frete grátis nas compras acima de R$ 399,99. Abaixo disso, o frete é calculado pelo CEP na sacola. O ZZCUPOM43177 é desconto em produto, e não indicamos código de frete.",
+        "A ZZ Mall tem frete grátis na primeira compra? Depende do CEP, da campanha e de quem envia cada peça: calcule o frete pelo CEP na sacola. Um pedido pode ter entregas com valores diferentes. O ZZCUPOM43177 é desconto em produto, e não indicamos código de frete.",
         "Preciso de cadastro para usar o cupom? No nosso teste, a sacola abriu sem login e o campo do voucher apareceu antes de qualquer cadastro. O que acontece ao concluir a compra não foi testado."
       ]
     }
