@@ -200,7 +200,7 @@
       "paragraphs": [
         "A faixa do site anunciava \"frete grátis acima de R$ 599\". O cupom em si não dá frete grátis: o frete grátis é uma regra da loja. O pedido do nosso teste, de R$ 232,20, ficou abaixo desse valor.",
         "Se o seu carrinho está perto dos R$ 599, confira o frete no carrinho antes de pagar.",
-        "O CSEMCASACOMCECILIA vale em **todas as formas de pagamento** da loja, no cartão de crédito ou no Pix. Sobre as parcelas, a página Formas de pagamento informa até 3x sem juros com parcela mínima de R$ 50,00, enquanto os Termos de uso citam até 12x, sendo até 4x sem juros e parcela mínima de R$ 10 — vale o que o checkout mostrar. A página do kit mostra, por exemplo, 3x de R$ 86,00 sem juros. A loja não dá desconto extra no Pix, então o código vale igual pagando com Pix ou cartão."
+        "O CSEMCASACOMCECILIA vale no cartão de crédito e no Pix, sem desconto extra por pagar no Pix. A ficha do kit de R$ 258,00 mostrava 3x de R$ 86,00 sem juros. Confira no checkout as parcelas com o cupom aplicado."
       ]
     },
     {
@@ -235,7 +235,7 @@
         "O cupom da Cléa Store soma com o cashback? O pedido com cupom mostrou cashback previsto de até R$ 23,22 para outra compra, sem abater o total de R$ 232,20 no teste.",
         "Posso usar dois cupons no mesmo pedido? Não. Os termos da loja dizem que cada cliente pode usar apenas um voucher por pedido.",
         "O cupom dá frete grátis? Não. O frete grátis é uma regra da loja, que anunciava frete grátis acima de R$ 599. O frete é calculado pelo CEP, no carrinho.",
-        "Posso pagar com Pix ou parcelar usando o cupom? Sim. O código vale com Pix ou cartão, e a loja não dá desconto extra no Pix. No cartão, a página Formas de pagamento informa até 3x sem juros (parcela mínima de R$ 50,00), enquanto os Termos de uso citam até 12x, sendo até 4x sem juros e parcela mínima de R$ 10; vale o que o checkout mostrar."
+        "Posso pagar com Pix ou parcelar usando o cupom? Sim. No Pix vale o desconto do cupom, sem desconto extra pela forma de pagamento. No cartão de crédito, o checkout mostra as parcelas do pedido."
       ]
     }
   ]
