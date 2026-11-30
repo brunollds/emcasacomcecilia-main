@@ -17,7 +17,7 @@
   "metaDescription": "O cupom CSEMCASACOMCECILIA dá 10% OFF no site da Cléa Store. Mercado Livre ou site: em outubro, o essencial saía mais barato no ML; a variedade, no site.",
   "publishedAt": "20 de outubro de 2026",
   "publishedAtISO": "2026-10-20",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/clea-store/clea-store-mercado-livre-ou-site-capa-v2.webp",
@@ -155,7 +155,7 @@
       "paragraphs": [
         "O CSEMCASACOMCECILIA dá 10% OFF em todo o site, em todas as formas de pagamento, e soma com promoções e geração de cashback. Ele não vale no Mercado Livre. Com o cupom, o Kit Classic, em promoção por R$ 258, saiu por R$ 232,20, e a tela mostrou cashback previsto de até R$ 23,22 para uma compra futura.",
         "O cashback não abate o total deste pedido. Não desconte o crédito futuro ao comparar o total a pagar hoje. O passo a passo está em [como usar o cupom da Cléa Store](/reviews/cupom-clea-store-como-usar), e as condições atualizadas, na página do [cupom Cléa Store](/cupons/clea-store).",
-        "Nos termos de uso, a loja aceita cartão de crédito ou Pix, com parcelamento em até 12x, sendo até 4x sem juros e parcela mínima de R$ 10. A loja não dá desconto extra no Pix, então o código vale igual pagando com Pix ou cartão. No Mercado Livre, as parcelas seguem o anúncio, então compare o total e a parcela dos dois canais antes de decidir."
+        "No site, a loja aceita cartão de crédito ou Pix: a página Formas de pagamento informa até 3x sem juros com parcela mínima de R$ 50,00, enquanto os Termos de uso citam até 12x, sendo até 4x sem juros e parcela mínima de R$ 10 — vale o que o checkout mostrar. A loja não dá desconto extra no Pix, então o código vale igual pagando com Pix ou cartão. No Mercado Livre, as parcelas seguem o anúncio, então compare o total e a parcela dos dois canais antes de decidir."
       ],
       "images": [
         {
@@ -229,6 +229,15 @@
     },
     {
       "slug": "body-clea-store-second-skin-qual-escolher"
+    },
+    {
+      "slug": "clea-store-e-boa"
+    },
+    {
+      "slug": "cupom-clea-store-primeira-compra"
+    },
+    {
+      "slug": "clea-store-ou-hering-camiseta-feminina"
     }
   ]
 }

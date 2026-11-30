@@ -96433,7 +96433,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Cléa Store, com o cupom CSEMCASACOMCECILIA de 10% OFF no site: CNPJ, devolução grátis, cashback e reputação no Reclame Aqui antes de comprar.",
     "publishedAt": "14 de outubro de 2026",
     "publishedAtISO": "2026-10-14",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/clea-store/clea-store-e-confiavel-capa-v2.webp",
@@ -96467,6 +96467,15 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "cupom-clea-store-como-usar"
+      },
+      {
+        "slug": "clea-store-e-boa"
+      },
+      {
+        "slug": "cupom-clea-store-primeira-compra"
+      },
+      {
+        "slug": "clea-store-mercado-livre-ou-site"
       }
     ],
     "contentSections": [
@@ -96598,7 +96607,7 @@ const reviewsChunk0: unknown[] = [
         "paragraphs": [
           "A faixa do topo anuncia **frete grátis acima de R$ 599**. A política de entrega não traz esse valor, então confira no carrinho se ele ainda vale para o seu pedido.",
           "O prazo de entrega não é fixo: ele aparece no checkout, depois que você informa o CEP. As entregas saem pelos Correios e por transportadoras, de segunda a sexta, das 8h às 18h. Se ninguém atender, há até 3 tentativas de entrega. A loja entrega só no Brasil. Depois da compra, o rastreio fica no seu perfil no site.",
-          "No pagamento, a loja aceita cartão de crédito ou Pix. Segundo os termos de uso, o parcelamento vai até 12x, sendo até 4x sem juros, com parcela mínima de R$ 10; a página do kit mostra, por exemplo, 3x sem juros. O Pix é aceito, mas o site não dá desconto para quem paga com ele. O código CSEMCASACOMCECILIA vale pagando no Pix ou no cartão, sem desconto extra de Pix para somar."
+          "No pagamento, a loja aceita cartão de crédito ou Pix. As páginas institucionais divergem sobre as parcelas: a página Formas de pagamento informa até 3x sem juros no cartão, com parcela mínima de R$ 50,00, enquanto os Termos de uso falam em parcelamento em até 12x, sendo até 4x sem juros e parcela mínima de R$ 10 — na prática, vale o que o checkout mostrar antes de fechar o pedido. O Pix é aceito, mas o site não dá desconto para quem paga com ele. O código CSEMCASACOMCECILIA vale pagando no Pix ou no cartão, sem desconto extra de Pix para somar."
         ]
       },
       {
@@ -96679,7 +96688,7 @@ const reviewsChunk0: unknown[] = [
           "Qual é o CNPJ da Cléa Store? O CNPJ é 27.310.985/0001-08, da Clea Store Ltda., que consta como ativo nos dados públicos. Ele aparece no rodapé do site e na política de privacidade.",
           "Quanto tempo tenho para devolver um produto da Cléa Store? São 30 dias corridos após o recebimento, 90 para defeito de fabricação e 7 para arrependimento, com devolução grátis: a postagem não é cobrada de você. Pela política da loja, o frete pago na compra só volta se o pedido inteiro for devolvido. O passo a passo está no capítulo Como pedir a devolução.",
           "A Cléa Store tem frete grátis? Tem, segundo a faixa do site, em pedidos acima de R$ 599. Abaixo desse valor, o frete é calculado no checkout.",
-          "Dá para parcelar na Cléa Store, e tem desconto no Pix? Segundo os termos de uso, o parcelamento vai até 12x, com até 4x sem juros e parcela mínima de R$ 10. O Pix é aceito, mas não tem desconto, e o código CSEMCASACOMCECILIA vale pagando no Pix ou no cartão.",
+          "Dá para parcelar na Cléa Store, e tem desconto no Pix? A página Formas de pagamento informa até 3x sem juros no cartão (parcela mínima de R$ 50,00), enquanto os Termos de uso citam até 12x, com até 4x sem juros e parcela mínima de R$ 10; vale o que o checkout mostrar no seu pedido. O Pix é aceito, mas não tem desconto, e o código CSEMCASACOMCECILIA vale pagando no Pix ou no cartão.",
           "Como funciona o cashback da Cléa Store? Você recebe 10% da compra em créditos, automaticamente, liberados em até 1 dia útil e com validade de 30 dias. O saldo acumula e é usado no campo \"Utilize seu saldo de créditos\", na etapa de pagamento.",
           "Tem cupom de primeira compra na Cléa Store? O nosso cupom, CSEMCASACOMCECILIA, dá 10% OFF em todo o site e vale também para quem já comprou na loja. Veja as regras na [página do cupom da Cléa Store](/cupons/clea-store)."
         ]
@@ -96913,7 +96922,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "O CSEMCASACOMCECILIA dá 10% OFF em todo o site da Cléa Store, testado no carrinho. Veja como aplicar, o cashback e o frete grátis.",
     "publishedAt": "14 de outubro de 2026",
     "publishedAtISO": "2026-10-14",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/clea-store/cupom-clea-store-como-usar-capa-v2.webp",
@@ -96957,6 +96966,15 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "clea-store-reclame-aqui-nota-reputacao"
+      },
+      {
+        "slug": "cupom-clea-store-primeira-compra"
+      },
+      {
+        "slug": "clea-store-e-boa"
+      },
+      {
+        "slug": "black-friday-clea-store"
       }
     ],
     "contentSections": [
@@ -97087,7 +97105,7 @@ const reviewsChunk0: unknown[] = [
         "paragraphs": [
           "A faixa do site anunciava \"frete grátis acima de R$ 599\". O cupom em si não dá frete grátis: o frete grátis é uma regra da loja. O pedido do nosso teste, de R$ 232,20, ficou abaixo desse valor.",
           "Se o seu carrinho está perto dos R$ 599, confira o frete no carrinho antes de pagar.",
-          "O CSEMCASACOMCECILIA vale em **todas as formas de pagamento** da loja. Nos termos de uso, a loja aceita cartão de crédito ou Pix, com parcelamento em até 12x, sendo até 4x sem juros e parcela mínima de R$ 10. A loja não dá desconto extra no Pix, então o código vale igual pagando com Pix ou cartão. A página do kit mostra, por exemplo, 3x de R$ 86,00 sem juros."
+          "O CSEMCASACOMCECILIA vale em **todas as formas de pagamento** da loja, no cartão de crédito ou no Pix. Sobre as parcelas, a página Formas de pagamento informa até 3x sem juros com parcela mínima de R$ 50,00, enquanto os Termos de uso citam até 12x, sendo até 4x sem juros e parcela mínima de R$ 10 — vale o que o checkout mostrar. A página do kit mostra, por exemplo, 3x de R$ 86,00 sem juros. A loja não dá desconto extra no Pix, então o código vale igual pagando com Pix ou cartão."
         ]
       },
       {
@@ -97122,7 +97140,7 @@ const reviewsChunk0: unknown[] = [
           "O cupom da Cléa Store soma com o cashback? O pedido com cupom mostrou cashback previsto de até R$ 23,22 para outra compra, sem abater o total de R$ 232,20 no teste.",
           "Posso usar dois cupons no mesmo pedido? Não. Os termos da loja dizem que cada cliente pode usar apenas um voucher por pedido.",
           "O cupom dá frete grátis? Não. O frete grátis é uma regra da loja, que anunciava frete grátis acima de R$ 599. O frete é calculado pelo CEP, no carrinho.",
-          "Posso pagar com Pix ou parcelar usando o cupom? Sim. O código vale com Pix ou cartão. A loja aceita parcelamento em até 12x, sendo até 4x sem juros, com parcela mínima de R$ 10, e não dá desconto extra no Pix."
+          "Posso pagar com Pix ou parcelar usando o cupom? Sim. O código vale com Pix ou cartão, e a loja não dá desconto extra no Pix. No cartão, a página Formas de pagamento informa até 3x sem juros (parcela mínima de R$ 50,00), enquanto os Termos de uso citam até 12x, sendo até 4x sem juros e parcela mínima de R$ 10; vale o que o checkout mostrar."
         ]
       }
     ]
@@ -122851,6 +122869,12 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "cupom-clea-store-como-usar"
+      },
+      {
+        "slug": "clea-store-e-boa"
+      },
+      {
+        "slug": "look-natal-reveillon-2026-clea-store"
       }
     ],
     "decision": {
@@ -122883,7 +122907,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Body Second Skin da Cléa Store, com o cupom CSEMCASACOMCECILIA de 10% OFF no site: os 6 modelos por uso, gola, cores, tamanho e preço, e o leve 3.",
     "publishedAt": "20 de outubro de 2026",
     "publishedAtISO": "2026-10-20",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/clea-store/body-clea-store-second-skin-qual-escolher-capa-v2.webp",
@@ -123116,6 +123140,14 @@ const reviewsChunk0: unknown[] = [
         "emphasisAfterParagraph": 4
       },
       {
+        "heading": "E o Body Tule Gola Alta Second Skin?",
+        "paragraphs": [
+          "Fora dos seis modelos de poliamida da tabela acima, a linha Second Skin também inclui o [Body Tule Gola Alta Second Skin](https://www.cleastore.com.br/produto/body-tule-gola-alta-second-skin-tule-4019), de manga longa e gola alta com transparência. A composição muda: na ficha da loja, o body usa 90% poliéster e 10% elastano em tule leve, sem forro costurado, e acompanha um top em 94% viscose e 6% elastano para usar por baixo.",
+          "O modelo vem em P, M e G e lista quatro cores cadastradas na página: amarelo, marrom escuro, preto e vinho. O preço cheio é R$ 159,00 na peça avulsa (R$ 143,10 aplicando os 10% do CSEMCASACOMCECILIA sobre o valor de lista), e o seletor de 3 unidades leva ao [Kit 3 Bodies Tule Gola Alta Second Skin](https://www.cleastore.com.br/produto/kit-3-bodies-tule-gola-alta-second-skin-tule-4027), com preço de lista de R$ 477,00 (ou promoção própria quando ativa no site).",
+          "Na página do produto, a avaliação pública da Trustvox marcava 4,7 de 5 em 110 avaliações, com 94% de recomendação. Dois detalhes da ficha pedem atenção: a página não publica bloco de instruções de lavagem, então vale seguir a etiqueta da peça, e o texto se divide sobre o fecho entre \"fechamento por gancho\" na descrição e \"botões de pressão\" nas características."
+        ]
+      },
+      {
         "heading": "Cupom CSEMCASACOMCECILIA no body: quanto fica",
         "paragraphs": [
           "O cupom CSEMCASACOMCECILIA dá 10% de desconto no site oficial da Cléa Store, em todas as formas de pagamento. Ele soma com as promoções vigentes e com o cashback da loja. Não vale no Mercado Livre. O valor final aparece no carrinho.",
@@ -123145,7 +123177,8 @@ const reviewsChunk0: unknown[] = [
           "Qual a diferença entre o Duplo e o Gola Alta? O Gola Alta é de manga longa, e a loja o chama de \"upgrade do body clássico de frio\". O Duplo é regata, e a loja diz que ele combina com jeans, saias, shorts e alfaiataria.",
           "O body esquenta ou protege do frio? A loja não diz que ele aquece. Ela descreve o Gola Alta como um upgrade do body de frio, e a ficha não traz nenhum dado de aquecimento que permita dizer mais que isso.",
           "Qual tamanho escolher? Compare busto, cintura e quadril com a tabela de medidas do corpo na página do produto. O busto vai de 82 a 90 cm no P, de 88 a 96 cm no M e de 98 a 106 cm no G; só essa medida não decide o tamanho. Se houver sobreposição ou intervalo, consulte o provador de medidas da página do produto e a loja.",
-          "A devolução é grátis? Sim. Antes de comprar, confira no site como solicitar a devolução e como funciona a troca de tamanho."
+          "A devolução é grátis? Sim. Antes de comprar, confira no site como solicitar a devolução e como funciona a troca de tamanho.",
+          "O Body Tule Gola Alta Second Skin é transparente ou tem forro? Ele é feito em tule transparente (90% poliéster e 10% elastano), sem forro costurado, mas acompanha um top em 94% viscose e 6% elastano para usar por baixo, segundo a ficha da loja."
         ]
       }
     ],
@@ -123158,7 +123191,7 @@ const reviewsChunk0: unknown[] = [
       "skipIf": [
         "Passe nos bodies de decote se você não quer decote na frente ou nas costas: fique no Gola Alta ou no Duplo, de gola alta.",
         "Passe se você veste fora do P, M e G: os seis modelos só vêm nesses tamanhos.",
-        "Passe se você quer o kit de três peças em outro modelo: nos outros modelos da comparação, só o Gola Alta e o Duplo têm o seletor de 3 unidades."
+        "Passe se você quer o kit de três peças em outro modelo de poliamida: entre os seis da tabela, só o Gola Alta e o Duplo têm o seletor de 3 unidades (fora dela, o Body Tule Gola Alta também tem)."
       ]
     },
     "pros": [],
@@ -123181,6 +123214,12 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "clea-store-mercado-livre-ou-site"
+      },
+      {
+        "slug": "clea-store-e-boa"
+      },
+      {
+        "slug": "look-natal-reveillon-2026-clea-store"
       }
     ]
   },
@@ -123423,7 +123462,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "O cupom CSEMCASACOMCECILIA dá 10% OFF no site da Cléa Store. Mercado Livre ou site: em outubro, o essencial saía mais barato no ML; a variedade, no site.",
     "publishedAt": "20 de outubro de 2026",
     "publishedAtISO": "2026-10-20",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/clea-store/clea-store-mercado-livre-ou-site-capa-v2.webp",
@@ -123561,7 +123600,7 @@ const reviewsChunk0: unknown[] = [
         "paragraphs": [
           "O CSEMCASACOMCECILIA dá 10% OFF em todo o site, em todas as formas de pagamento, e soma com promoções e geração de cashback. Ele não vale no Mercado Livre. Com o cupom, o Kit Classic, em promoção por R$ 258, saiu por R$ 232,20, e a tela mostrou cashback previsto de até R$ 23,22 para uma compra futura.",
           "O cashback não abate o total deste pedido. Não desconte o crédito futuro ao comparar o total a pagar hoje. O passo a passo está em [como usar o cupom da Cléa Store](/reviews/cupom-clea-store-como-usar), e as condições atualizadas, na página do [cupom Cléa Store](/cupons/clea-store).",
-          "Nos termos de uso, a loja aceita cartão de crédito ou Pix, com parcelamento em até 12x, sendo até 4x sem juros e parcela mínima de R$ 10. A loja não dá desconto extra no Pix, então o código vale igual pagando com Pix ou cartão. No Mercado Livre, as parcelas seguem o anúncio, então compare o total e a parcela dos dois canais antes de decidir."
+          "No site, a loja aceita cartão de crédito ou Pix: a página Formas de pagamento informa até 3x sem juros com parcela mínima de R$ 50,00, enquanto os Termos de uso citam até 12x, sendo até 4x sem juros e parcela mínima de R$ 10 — vale o que o checkout mostrar. A loja não dá desconto extra no Pix, então o código vale igual pagando com Pix ou cartão. No Mercado Livre, as parcelas seguem o anúncio, então compare o total e a parcela dos dois canais antes de decidir."
         ],
         "images": [
           {
@@ -123635,6 +123674,15 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "body-clea-store-second-skin-qual-escolher"
+      },
+      {
+        "slug": "clea-store-e-boa"
+      },
+      {
+        "slug": "cupom-clea-store-primeira-compra"
+      },
+      {
+        "slug": "clea-store-ou-hering-camiseta-feminina"
       }
     ]
   },
@@ -146289,7 +146337,7 @@ const reviewsChunk0: unknown[] = [
       ],
       "skipIf": [
         "Passe se você procura modelagem baby look ou tamanho acima do G: os dois modelos vão do P ao G e não há baby look no catálogo.",
-        "Passe se você decide pela gramatura da malha, dado que a loja não publica nas fichas, ou se busca cores além das 10 da oversized e das 3 da Comfort."
+        "Passe se você decide pela gramatura da malha, dado que a loja não publica nas fichas, ou se busca cores além das 11 da oversized avulsa e das 3 da Comfort."
       ]
     },
     "pros": [],
@@ -146312,13 +146360,22 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "cupom-clea-store-como-usar"
+      },
+      {
+        "slug": "clea-store-e-boa"
+      },
+      {
+        "slug": "clea-store-ou-hering-camiseta-feminina"
+      },
+      {
+        "slug": "looks-com-camiseta-basica-feminina"
       }
     ],
     "contentSections": [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Vale, sim, para quem busca camiseta de algodão no dia a dia, a Cléa Store traz a oversized de algodão penteado, avulsa ou em kits de três em dez cores, e a Comfort de algodão peruano com caimento regular. O cupom CSEMCASACOMCECILIA dá 10% OFF no site e soma com promoções. Compare abaixo medidas e custo por peça."
+          "Vale, sim, para quem busca camiseta de algodão no dia a dia: a Cléa Store traz a oversized de algodão penteado, avulsa em onze cores ou em kits de três, e a Comfort de algodão peruano com caimento regular. O cupom CSEMCASACOMCECILIA dá 10% OFF no site e soma com promoções. Compare abaixo medidas e custo por peça."
         ]
       },
       {
@@ -146451,7 +146508,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "A loja põe os kits em promoção com frequência, e só em promoção a peça do kit sai mais barata que a avulsa. O kit Classic aparece na ficha com dois nomes: \"Classic\" na página e \"Kit 3 T-Shirts Básica Algodão\" nas variantes. Aqui vale o nome da página."
+          "Na leitura mais recente da avulsa, a página passou a listar onze cores, somando o azul turquesa às dez da tabela. A loja põe os kits em promoção com frequência, e só em promoção a peça do kit sai mais barata que a avulsa. O kit Classic aparece na ficha com dois nomes: \"Classic\" na página e \"Kit 3 T-Shirts Básica Algodão\" nas variantes. Aqui vale o nome da página."
         ],
         "images": [
           {
@@ -146497,7 +146554,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Mais vendidos da loja",
         "paragraphs": [
-          "Na página Mais Vendidos da Cléa Store, as camisetas aparecem nesta ordem: Kit Classic, Kit Colorful, Kit Intense, Kit Essenciais e, por último entre elas, a T-Shirts Oversized Algodão avulsa. É a ordem da página do site naquele dia. A loja não informa número de vendas, e este guia também não."
+          "Na página Mais Vendidos da Cléa Store, a Camiseta Comfort Algodão Peruano apareceu à frente das demais camisetas, seguida pelos quatro kits oversized em destaque (Classic, Colorful, Intense e Essenciais Monte Seu Kit) e, depois da Calça Barrel Jeans, pela T-Shirts Oversized Algodão avulsa. É a ordem exibida pela vitrine na leitura mais recente: a loja não informa número de vendas, e este guia também não."
         ]
       },
       {
@@ -146554,7 +146611,7 @@ const reviewsChunk0: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-22"
+    "updatedAt": "2026-11-29"
   },
   {
     "id": 600,
@@ -148608,6 +148665,12 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "clea-store-mercado-livre-ou-site"
+      },
+      {
+        "slug": "clea-store-e-boa"
+      },
+      {
+        "slug": "look-natal-reveillon-2026-clea-store"
       }
     ]
   },
@@ -245570,7 +245633,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "CSEMCASACOMCECILIA dá 10% OFF na Cléa Store para cliente novo ou antigo. Testado em kit com preço de campanha; um código por pedido.",
     "publishedAt": "12 de novembro de 2026",
     "publishedAtISO": "2026-11-12",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-11-29",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/clea-store/cupom-clea-store-primeira-compra-capa-v2.webp",
@@ -245609,7 +245672,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Cupom Cléa Store primeira compra: qual usar",
         "paragraphs": [
-          "A Cléa Store vende roupas femininas, de camisetas a vestidos e peças de alfaiataria. A loja aceita cartão em até 12x, sendo até 4x sem juros, ou Pix, e a devolução é grátis em até 30 dias corridos após o recebimento.",
+          "A Cléa Store vende roupas femininas, de camisetas a vestidos e peças de alfaiataria. No pagamento, aceita Pix ou cartão de crédito — a página Formas de pagamento informa até 3x sem juros com parcela mínima de R$ 50,00, enquanto os Termos de uso citam até 12x, sendo até 4x sem juros e parcela mínima de R$ 10, então vale o que o checkout mostrar. A devolução é grátis em até 30 dias corridos após o recebimento.",
           "Use o CSEMCASACOMCECILIA: 10% OFF em todos os produtos do site oficial, com todas as formas de pagamento. Ele vale no primeiro pedido e nos seguintes.",
           "É o código da nossa parceria com a marca, testado no carrinho. Alfaiataria, vestido ou t-shirt: o código é o mesmo."
         ]
@@ -245712,7 +245775,7 @@ const reviewsChunk1: unknown[] = [
           "O cupom Cléa Store soma com peça em promoção? Sim: no teste, os 10% entraram sobre o preço de campanha do kit de camisetas. Confira o desconto no resumo antes de pagar.",
           "Posso usar dois cupons no mesmo pedido da Cléa Store? Não. Os termos de uso da loja preveem um voucher por pedido.",
           "A Cléa Store tem frete grátis? Acima de R$ 599, segundo o aviso do site. Abaixo disso, o frete é calculado no checkout.",
-          "Dá para pagar no Pix ou parcelar? Sim. A loja aceita cartão em até 12x, sendo até 4x sem juros, com parcela mínima de R$ 10, ou Pix. Não há desconto extra no Pix, e o código vale com os dois."
+          "Dá para pagar no Pix ou parcelar? Sim. A loja aceita Pix ou cartão de crédito: a página Formas de pagamento informa até 3x sem juros (parcela mínima de R$ 50,00), enquanto os Termos de uso citam até 12x, sendo até 4x sem juros e parcela mínima de R$ 10; vale o que o checkout mostrar. Não há desconto extra no Pix, e o código vale com os dois."
         ]
       }
     ]

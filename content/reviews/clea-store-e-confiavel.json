@@ -17,7 +17,7 @@
   "metaDescription": "Cléa Store, com o cupom CSEMCASACOMCECILIA de 10% OFF no site: CNPJ, devolução grátis, cashback e reputação no Reclame Aqui antes de comprar.",
   "publishedAt": "14 de outubro de 2026",
   "publishedAtISO": "2026-10-14",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/clea-store/clea-store-e-confiavel-capa-v2.webp",
@@ -51,6 +51,15 @@
     },
     {
       "slug": "cupom-clea-store-como-usar"
+    },
+    {
+      "slug": "clea-store-e-boa"
+    },
+    {
+      "slug": "cupom-clea-store-primeira-compra"
+    },
+    {
+      "slug": "clea-store-mercado-livre-ou-site"
     }
   ],
   "contentSections": [
@@ -182,7 +191,7 @@
       "paragraphs": [
         "A faixa do topo anuncia **frete grátis acima de R$ 599**. A política de entrega não traz esse valor, então confira no carrinho se ele ainda vale para o seu pedido.",
         "O prazo de entrega não é fixo: ele aparece no checkout, depois que você informa o CEP. As entregas saem pelos Correios e por transportadoras, de segunda a sexta, das 8h às 18h. Se ninguém atender, há até 3 tentativas de entrega. A loja entrega só no Brasil. Depois da compra, o rastreio fica no seu perfil no site.",
-        "No pagamento, a loja aceita cartão de crédito ou Pix. Segundo os termos de uso, o parcelamento vai até 12x, sendo até 4x sem juros, com parcela mínima de R$ 10; a página do kit mostra, por exemplo, 3x sem juros. O Pix é aceito, mas o site não dá desconto para quem paga com ele. O código CSEMCASACOMCECILIA vale pagando no Pix ou no cartão, sem desconto extra de Pix para somar."
+        "No pagamento, a loja aceita cartão de crédito ou Pix. As páginas institucionais divergem sobre as parcelas: a página Formas de pagamento informa até 3x sem juros no cartão, com parcela mínima de R$ 50,00, enquanto os Termos de uso falam em parcelamento em até 12x, sendo até 4x sem juros e parcela mínima de R$ 10 — na prática, vale o que o checkout mostrar antes de fechar o pedido. O Pix é aceito, mas o site não dá desconto para quem paga com ele. O código CSEMCASACOMCECILIA vale pagando no Pix ou no cartão, sem desconto extra de Pix para somar."
       ]
     },
     {
@@ -263,7 +272,7 @@
         "Qual é o CNPJ da Cléa Store? O CNPJ é 27.310.985/0001-08, da Clea Store Ltda., que consta como ativo nos dados públicos. Ele aparece no rodapé do site e na política de privacidade.",
         "Quanto tempo tenho para devolver um produto da Cléa Store? São 30 dias corridos após o recebimento, 90 para defeito de fabricação e 7 para arrependimento, com devolução grátis: a postagem não é cobrada de você. Pela política da loja, o frete pago na compra só volta se o pedido inteiro for devolvido. O passo a passo está no capítulo Como pedir a devolução.",
         "A Cléa Store tem frete grátis? Tem, segundo a faixa do site, em pedidos acima de R$ 599. Abaixo desse valor, o frete é calculado no checkout.",
-        "Dá para parcelar na Cléa Store, e tem desconto no Pix? Segundo os termos de uso, o parcelamento vai até 12x, com até 4x sem juros e parcela mínima de R$ 10. O Pix é aceito, mas não tem desconto, e o código CSEMCASACOMCECILIA vale pagando no Pix ou no cartão.",
+        "Dá para parcelar na Cléa Store, e tem desconto no Pix? A página Formas de pagamento informa até 3x sem juros no cartão (parcela mínima de R$ 50,00), enquanto os Termos de uso citam até 12x, com até 4x sem juros e parcela mínima de R$ 10; vale o que o checkout mostrar no seu pedido. O Pix é aceito, mas não tem desconto, e o código CSEMCASACOMCECILIA vale pagando no Pix ou no cartão.",
         "Como funciona o cashback da Cléa Store? Você recebe 10% da compra em créditos, automaticamente, liberados em até 1 dia útil e com validade de 30 dias. O saldo acumula e é usado no campo \"Utilize seu saldo de créditos\", na etapa de pagamento.",
         "Tem cupom de primeira compra na Cléa Store? O nosso cupom, CSEMCASACOMCECILIA, dá 10% OFF em todo o site e vale também para quem já comprou na loja. Veja as regras na [página do cupom da Cléa Store](/cupons/clea-store)."
       ]
