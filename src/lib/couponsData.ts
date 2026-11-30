@@ -2353,14 +2353,14 @@ const STORE_COUPONS: Coupon[] = [
     combinable:
       'Soma com as promoções vigentes do site e com os brindes do carrinho, e vale com todas as formas de pagamento',
     stacking: [
-      { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço promocional, e os brindes do carrinho continuam nele' },
+      { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço promocional; o brinde do carrinho continua enquanto o total depois do cupom ficar acima do mínimo da faixa do brinde' },
       { benefit: 'pix', stacks: 'sim', condition: 'Soma com o desconto do Pix, que varia por produto e chega a 5%' },
       { benefit: 'frete', stacks: 'depende', condition: 'Grátis a partir de R$ 104 na capital de São Paulo, R$ 134 no Sudeste, R$ 204 no Centro-Oeste, R$ 249 no Sul, R$ 299 no Nordeste e R$ 599 no Norte, depois do cupom' },
     ],
     lastVerified: '2026-11-22',
     testedAt: '2026-11-22',
     testNote:
-      'Testamos o MAX10EMCASACOMCECILIA em dois carrinhos, com 31 produtos. O Top Whey 3W + Sabor de 900 g em promoção caiu de R$ 189,00 para R$ 172,25 (8,9%), e o mesmo percentual apareceu no Whey Pro 1 kg, no Whey Blend, no Kit 2x Whey Pro e no Femini Whey. A meia e a caixa de barras de brinde continuaram no carrinho.',
+      'Testamos o MAX10EMCASACOMCECILIA em dois carrinhos, com 31 produtos. O Top Whey 3W + Sabor de 900 g em promoção caiu de R$ 189,00 para R$ 172,25 (8,9%), e o mesmo percentual apareceu no Whey Pro 1 kg, no Whey Blend, no Kit 2x Whey Pro e no Femini Whey. A meia de brinde continuou no carrinho: o brinde permanece enquanto o total depois do cupom segue acima do mínimo da faixa.',
     aboutBrand:
       'A Max Titanium é uma marca brasileira de suplementos alimentares, com linha de whey protein, creatina, pré-treinos, aminoácidos e snacks proteicos vendidos no site oficial. Faz parte do mesmo grupo da Probiótica e da Dr. Peanut. O cupom MAX10EMCASACOMCECILIA é o benefício da parceria para quem acompanha o Em Casa com Cecília e dá até 10% OFF. Ele vale com qualquer forma de pagamento e soma com as promoções do site.',
     faqs: [
@@ -2484,6 +2484,24 @@ const STORE_COUPONS: Coupon[] = [
       {
         title: 'Kit Max Titanium: quando compensa mais que comprar avulso',
         url: '/reviews/kit-max-titanium-quando-compensa',
+        type: 'review',
+        publishedAt: '2026-11-20',
+      },
+      {
+        title: 'Cupom Max Titanium primeira compra: MAX10EMCASACOMCECILIA dá até 10% OFF e vale nas compras seguintes',
+        url: '/reviews/cupom-max-titanium-primeira-compra',
+        type: 'review',
+        publishedAt: '2026-11-12',
+      },
+      {
+        title: 'Hipercalórico Max Titanium: Mass 17500 de 3 kg, 1,4 kg ou “zero lactose”, pelo rótulo e pelo preço',
+        url: '/reviews/hipercalorico-max-titanium-mass-17500',
+        type: 'review',
+        publishedAt: '2026-11-20',
+      },
+      {
+        title: 'Termogênico Max Titanium: 2Hot, Shot Dry ou Shot Thermo, pela cafeína do rótulo e pelo preço por porção',
+        url: '/reviews/termogenico-max-titanium-qual-escolher',
         type: 'review',
         publishedAt: '2026-11-20',
       },
