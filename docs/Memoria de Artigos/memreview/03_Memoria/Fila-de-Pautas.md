@@ -174,7 +174,7 @@ GO do Bruno em 24/11 para todas menos a NT5: NT1 a NT4 na seção 1, NT7 parada 
 
 Hostinger, Proton e Starlink têm "christmas sale" no autocompletar em inglês. Só viram pauta se a loja anunciar oferta de Natal; ler em 08/12 (a Black Friday da Hostinger vai até 14/12).
 
-**Probiótica, Frente B (30/11/2026): propostas sem GO.** Fonte: relatório colado pelo Bruno em 30/11 (dois pareceres; só duas pautas novas sobreviveram), conferido aqui no autocompletar de 30/11 e contra os artigos no ar. O briefing depende da leitura do catálogo, dos rótulos e do carrinho de 01/12.
+**Probiótica, Frente B (30/11/2026): PB1 e PB2 com GO do Bruno em 30/11; briefing em 01/12, depois da leitura do catálogo, dos rótulos e do carrinho (preço pós-Black Friday). Vão para a seção 1 com o briefing.** Fonte: relatório colado pelo Bruno em 30/11 (dois pareceres; só duas pautas novas sobreviveram), conferido aqui no autocompletar de 30/11 e contra os artigos no ar. O briefing depende da leitura do catálogo, dos rótulos e do carrinho de 01/12.
 
 | Código | Pauta | Parceiros | Busca | Nota |
 |---|---|---|---|---|
