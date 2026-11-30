@@ -16,14 +16,13 @@ Parceria iniciada em 13/10/2026 com a página `/cupons/black-skull`, ainda sem a
 
 | Fato / Condição Comercial | Tipo | Fonte Canônica | Consultado Em | Rever Até | Escopo / Regras | Confiança |
 |---|---|---|---|---|---|---|
-| Cupom `CECILIA10`: 10% OFF em todo o site | condicao_comercial_volatil | `src/lib/couponsData.ts` (slug: `black-skull`) | 2026-10-13 | 2026-11-13 | Todas as formas de pagamento; soma com as promoções vigentes (Bruno, 13/10) | Alta |
-| Sem link de afiliado: `offerUrl` é o site oficial | condicao_comercial_volatil | `offerUrl` em `src/lib/couponsData.ts` | 2026-10-13 | 2026-11-13 | `blackskull.com.br` redireciona para `blackskullusa.com.br` | Alta |
-| Mercado Livre: loja oficial `mercadolivre.com.br/loja/black-skull`; links de afiliado convertidos pelo Bruno: loja `https://meli.la/2knUCTL` e Whey 100% HD 900g baunilha `https://meli.la/2Sr34hZ` | condicao_comercial_volatil | Bruno, 27/10/2026; preços lidos no Chrome em 27/10 | 2026-10-27 | 2026-11-27 | O cupom não vale no Mercado Livre; lá vale o preço do anúncio. Com o CECILIA10 o site sai mais barato em 13 de 15 produtos; o ML ganha só no Whey 100% HD 900g e no refil 900g. O `mercadoLivreUrl` do `couponsData.ts` é outro (`meli.la/1R7Zwan`): conferir com a sessão de cupons | Alta |
+| Cupom `CECILIA10`: 10% OFF em todo o site | condicao_comercial_volatil | `src/lib/couponsData.ts` (slug: `black-skull`) | 2026-11-30 | 2026-12-30 | Todas as formas de pagamento; soma com as promoções vigentes (retestado na sacola em 30/11 durante a Cyber Week: 10% em 18 SKUs testados) | Alta |
+| Sem link de afiliado: `offerUrl` é o site oficial | condicao_comercial_volatil | `offerUrl` em `src/lib/couponsData.ts` | 2026-11-30 | 2026-12-30 | `blackskull.com.br` redireciona para `blackskullusa.com.br` | Alta |
+| Mercado Livre: loja oficial `mercadolivre.com.br/loja/black-skull`; três shortlinks no código: `https://meli.la/1R7Zwan` (`mercadoLivreUrl` em `couponsData.ts`), `https://meli.la/2knUCTL` (loja em `black-skull-mercado-livre-ou-site.json`) e `https://meli.la/2Sr34hZ` (produto `Whey 100% HD 900 g` baunilha em `black-skull-mercado-livre-ou-site.json`) | condicao_comercial_volatil | Bruno, 27/10/2026; auditoria de 30/11/2026 | 2026-11-30 | 2026-12-30 | O cupom não vale no Mercado Livre; lá vale o preço do anúncio. Conferir com o Bruno/sessão de cupons qual atalho de loja (`1R7Zwan` ou `2knUCTL`) deve ficar unificado | Alta |
 
-Teste de checkout em 2026-10-13 (prints do Bruno, guardados para o futuro artigo de como usar):
-carrinho de R$ 364,33 com regata, kit de whey, creatina e pré-treino e glutamina; com o cupom,
-R$ 36,44 de desconto e total de R$ 327,89 (10% em todos os itens, inclusive nos que já estavam com
-preço promocional).
+Testes de checkout:
+- `2026-10-13` (prints do Bruno): carrinho de R\$ 364,33 com regata, kit de whey, creatina e pré-treino e glutamina → R\$ 327,89 com `CECILIA10` (`-R$ 36,44`).
+- `2026-11-30` ([[black-skull-reforco-fatos-3011]] e `05_Demanda/parceiros/black-skull/1-bruto/20261130-reforco/`): sacola de 6 itens R\$ 434,81 → R\$ 391,33 com frete grátis (`CEP 01310-100`); prova real do piso de R\$ 199,90 pós-cupom com 4 itens de R\$ 213,60 (frete grátis antes do código) → R\$ 192,24 em produtos + R\$ 13,26 de frete (`Mandaê`) = R\$ 205,50 (economia líquida de R\$ 8,10); `Whey 100% HD 1,8 kg` a R\$ 219,90 (frete grátis) → R\$ 197,91 + R\$ 13,32 de frete = R\$ 211,23.
 
 O código `CECILIA10` também foi o da Kopenhagen (pausada) e o primeiro da DAMIE (histórico). Nos
 artigos, o código vale para a loja do `affiliate` do artigo.
@@ -45,7 +44,7 @@ Pagamento e frete publicados pela loja, lidos no site dela em 2026-11-12 pela se
 | Empresa: GDS Grow Dietary Supplements do Brasil S/A, CNPJ 19.897.687/0001-38, matriz em Embu das Artes (SP), ativa desde 18/03/2014, fábrica de complementos alimentares | fato_oficial | Rodapé e BrasilAPI | 2026-10-14 | 2027-01-13 | O "Sobre nós" diz "marca brasileira", "inaugurada no Brasil em 2015", "através da Grow Dietary Supplements Labs USA (GDS)". Nenhuma fonte oficial cita Integralmédica nem Probiótica |
 | Trocas: arrependimento em 7 dias (loja paga, sem devolução parcial); troca comum pedida em 30 dias, com postagem e reenvio pagos pelo cliente; defeito pago pela loja | politica | `/institucional/trocas-e-devolucoes` | 2026-10-14 | 2027-01-13 | E-mail sac@blackskullusa.com |
 | Frete grátis: Sul e Sudeste acima de R$ 199,90; Centro-Oeste acima de R$ 249,90; demais acima de R$ 299,90; conta o total com desconto | condicao_comercial_volatil | `/institucional/politica-de-entrega` | 2026-10-14 | 2026-11-14 | |
-| Atendimento: SAC 0800-770 4260, (11) 4189-7000, segunda a sexta, das 8h às 18h. Pagamento: cartões em até 8x sem juros (parcela mínima R$ 50), Pix, Pix parcelado em 4x e boleto | fato_oficial | `/institucional/entre-em-contato` e `/politica-de-pagamento` | 2026-10-14 | 2027-01-13 | Os links do rodapé para trocas, sobre e contato apontam para `#` |
+| Atendimento: SAC 0800-770 4260, (11) 4189-7000, segunda a sexta, das 8h às 18h. Pagamento: cartões em até 8x sem juros (parcela mínima R$ 50), Pix, Pix parcelado em 4x e boleto | fato_oficial | `/institucional/entre-em-contato` e `/institucional/politica-de-pagamento` | 2026-11-30 | 2027-01-30 | Em 30/11, `/institucional/sobre-nos`, `/entre-em-contato`, `/trocas-e-devolucoes`, `/politica-de-entrega` e `/politica-de-pagamento` responderam normalmente |
 
 Bruno (14/10/2026): o `CECILIA10` vale em todas as formas de pagamento e para conta nova e antiga.
 Prints do checkout e do Reclame Aqui em `midia-staging/2026-10-14-onboarding-black-skull/`.
