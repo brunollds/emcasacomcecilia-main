@@ -116,7 +116,7 @@
     {
       "heading": "Quanto custa cada dose",
       "paragraphs": [
-        "Conta nossa: o preço por dose é o preço do site dividido pelo número de doses que a tabela do rótulo declara, arredondado no centavo. A última coluna desconta o que o cupom MAX10EMCASACOMCECILIA deu no carrinho no teste de novembro."
+        "Conta nossa: o preço por dose é o preço do site dividido pelo número de doses que a tabela do rótulo declara, arredondado no centavo. A última coluna usa o valor que o carrinho mostrou com o cupom MAX10EMCASACOMCECILIA no teste de novembro."
       ],
       "comparisonTable": {
         "headers": [
