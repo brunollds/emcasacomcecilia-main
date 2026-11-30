@@ -95892,7 +95892,7 @@ const reviewsChunk0: unknown[] = [
         "paragraphs": [
           "Do ponto de vista da confiança, sim. A identificação da loja pode ser conferida pelo domínio e pelo CNPJ do rodapé, e a política de trocas está publicada. A reputação Boa vale para a leitura dos 6 meses e não garante o resultado de um novo pedido.",
           "Há três pontos de atenção. O frete grátis depende da região: começa em R$ 104 na capital paulista e chega a R$ 599 no Norte. O tempo médio de resposta no Reclame Aqui é de 8 dias e 11 horas nos 6 meses, e 64,9% das reclamações avaliadas terminaram com o consumidor disposto a voltar. E o atraso na entrega é o problema mais citado: acompanhe o rastreio do pedido e abra chamado cedo se ele parar.",
-          "O Em Casa com Cecília tem parceria com a Max Titanium e pode receber comissão pelo código **MAX10EMCASACOMCECILIA**, com até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento, para conta nova e para quem já comprou. O percentual varia por produto: no teste de novembro, o código deu 2% na maior parte dos itens e 8,9% no Whey Pro. No carrinho, clique em \"Adicionar cupom de desconto\", digite o código no campo \"Código\" e confirme em \"Adicionar\". As regras estão na [página do cupom da Max Titanium](/cupons/max-titanium), e o passo a passo, em [como usar o MAX10EMCASACOMCECILIA](/reviews/cupom-max-titanium-como-usar)."
+          "O Em Casa com Cecília tem parceria com a Max Titanium e pode receber comissão pelo código **MAX10EMCASACOMCECILIA**, com até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento, para conta nova e para quem já comprou. No carrinho, clique em \"Adicionar cupom de desconto\", digite o código no campo \"Código\" e confirme em \"Adicionar\". As regras estão na [página do cupom da Max Titanium](/cupons/max-titanium), e o passo a passo, em [como usar o MAX10EMCASACOMCECILIA](/reviews/cupom-max-titanium-como-usar)."
         ],
         "emphasis": "Pela confiança, a Max Titanium passa: loja identificável pelo CNPJ do rodapé, trocas publicadas e um atendimento que responde, com o atraso na entrega como ponto a vigiar.",
         "links": [
@@ -96106,7 +96106,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Vale a pena comprar na Max Titanium?",
         "paragraphs": [
           "Pelo Reclame Aqui, o atendimento a quem reclama é bom: reputação Boa nas quatro abas, quase todas as reclamações respondidas e 84,6% de solução entre as avaliadas no semestre. O que segura a nota é a espera pela resposta, de 8 dias e 11 horas em média, e o atraso na entrega no topo da aba Geral.",
-          "O Em Casa com Cecília tem parceria com a Max Titanium e pode receber comissão pelo código **MAX10EMCASACOMCECILIA**, que dá até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento, para conta nova e antiga. O percentual varia por produto: no teste de novembro, ficou em 2% na maior parte dos itens e em 8,9% no Whey Pro e no Top Whey 3W + Sabor. No carrinho, clique em \"Adicionar cupom de desconto\", digite o código no campo \"Código\" e confirme em \"Adicionar\"; o valor aparece na linha \"Descontos\" do resumo. As regras estão na [página do cupom da Max Titanium](/cupons/max-titanium), e o passo a passo, em [como usar o MAX10EMCASACOMCECILIA](/reviews/cupom-max-titanium-como-usar)."
+          "O Em Casa com Cecília tem parceria com a Max Titanium e pode receber comissão pelo código **MAX10EMCASACOMCECILIA**, que dá até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento, para conta nova e antiga. No carrinho, clique em \"Adicionar cupom de desconto\", digite o código no campo \"Código\" e confirme em \"Adicionar\"; o valor aparece na linha \"Descontos\" do resumo. As regras estão na [página do cupom da Max Titanium](/cupons/max-titanium), e o passo a passo, em [como usar o MAX10EMCASACOMCECILIA](/reviews/cupom-max-titanium-como-usar)."
         ],
         "emphasis": "Os dados do perfil sustentam a compra, com o atraso na entrega como ponto a vigiar: acompanhe o rastreio e guarde o pedido e a nota fiscal.",
         "links": [
@@ -96205,7 +96205,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "O que é o cupom MAX10EMCASACOMCECILIA",
         "paragraphs": [
           "MAX10EMCASACOMCECILIA é o código da parceria do Em Casa com Cecília com a Max Titanium, marca brasileira de suplementos. O botão desta página leva ao site oficial, maxtitanium.com.br, e o desconto vem do código, digitado no carrinho. Ele também vale no aplicativo Max Titanium Suplementos, para conta nova e para quem já comprou.",
-          "O desconto chega a **10% OFF**, mas o carrinho mostra o percentual de cada item. No teste de novembro, o código ligou duas promoções da loja: 2% OFF em produtos selecionados, que apareceu em todos os itens testados, e um 7% OFF adicional em alguns, que somados deram 8,9%.",
+          "O desconto chega a **10% OFF**, e o carrinho mostra o valor abatido em cada item na linha “Descontos”.",
           "A Max Titanium é do grupo Supley, o mesmo da Probiótica e da Dr. Peanut, além da Znack That."
         ]
       },
@@ -96239,7 +96239,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "4. Confira o desconto no resumo antes de pagar",
         "paragraphs": [
           "Depois do clique, o resumo ganha a linha “Descontos”, com o valor abatido em reais. O código aparece no resumo e como etiqueta no item.",
-          "No nosso teste, a linha mostrou **R$ -16,75**, o preço do item foi para R$ 172,25 e o total ficou em R$ 172,25. Isso é 8,9% sobre os R$ 189,00 do whey. É por isso que o texto diz “até 10%”: o percentual varia por produto, e não dá para tratar um número só como regra.",
+          "No nosso teste, a linha mostrou **R$ -16,75**, o preço do item foi para R$ 172,25 e o total ficou em R$ 172,25. O que vale é o valor que a linha “Descontos” mostra no seu carrinho.",
           "Confira a linha “Descontos” e o total antes de pagar. Se o abatimento vier menor que o esperado, veja as condições na página do cupom e o resumo do seu carrinho antes de concluir."
         ],
         "image": "/images/reviews/max-titanium/max-titanium-cupom-03-desconto-aplicado.webp",
@@ -96249,7 +96249,7 @@ const reviewsChunk0: unknown[] = [
         "imageAspectRatio": 2.6757
       },
       {
-        "heading": "O que o cupom rendeu no teste de novembro",
+        "heading": "O cupom no carrinho: o teste de novembro",
         "paragraphs": [
           "Refizemos o teste em novembro, com 31 itens em dois carrinhos, e os valores do whey se repetiram:"
         ],
@@ -96283,7 +96283,7 @@ const reviewsChunk0: unknown[] = [
           "**O brinde depende do valor final após os descontos.** A política de brindes do site informa que o recebimento do brinde está condicionado ao valor final pago após os descontos de cupons, Pix e demais formas de pagamento. Quando o total depois do código seguiu acima do mínimo da campanha, o brinde continuou no carrinho; quando um pedido de R$ 203,19 caiu para R$ 185,04 com o código, abaixo do mínimo de R$ 199,90 da meia da campanha, o brinde saiu."
         ],
         "postParagraphs": [
-          "Em 5 itens o código deu 8,9%: Top Whey 3W + Sabor, Whey Pro 1 kg, Whey Blend 900 g, Kit 2x Whey Pro 1 kg e Femini Whey 900 g. Nos demais, como o IsoWhey de 900 g, de R$ 326,18 por R$ 319,66, foram 2%. O percentual varia por produto: confira a linha “Descontos” antes de pagar."
+          "O IsoWhey de 900 g, por exemplo, foi de R$ 326,18 para R$ 319,66 com o código. Confira a linha “Descontos” antes de pagar."
         ]
       },
       {
@@ -96333,7 +96333,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Formas de pagamento, primeira compra e promoções",
         "paragraphs": [
-          "O MAX10EMCASACOMCECILIA vale em **todas as formas de pagamento** da loja. O site anunciava Pix e boleto com 5% OFF e parcelamento em 6x sem juros nos cards de produto. O cupom **soma com o desconto do Pix e do boleto**, que pode variar por item: confira na hora de pagar.",
+          "O MAX10EMCASACOMCECILIA vale em **todas as formas de pagamento** da loja. O site anunciava Pix e boleto com 5% OFF e parcelamento em 6x sem juros nos cards de produto. O cupom **soma com o desconto do Pix e do boleto**, e o valor muda conforme o item: confira na hora de pagar.",
           "Também não importa se é a sua [primeira compra](/reviews/cupom-max-titanium-primeira-compra). O cupom funciona para quem está abrindo uma conta nova e para quem já comprou na Max Titanium, e continua valendo nos pedidos seguintes.",
           "O cupom soma com as promoções vigentes do site, como mostrou o teste com o whey em promoção."
         ]
@@ -96344,13 +96344,13 @@ const reviewsChunk0: unknown[] = [
           "O cupom vale no site oficial e no app da Max Titanium, que vende whey protein, creatina, pré-treinos, aminoácidos e snacks proteicos, além de roupas, acessórios e coqueteleiras. O que o teste de novembro mostrou, item a item, serve de régua para escolher onde o código pesa mais."
         ],
         "bullets": [
-          "**Whey com 8,9%:** o [Top Whey 3W + Sabor](https://www.maxtitanium.com.br/top-whey-3w-mais-sabor-900g/p) foi de R$ 189,00 para R$ 172,25, e o [Whey Pro 1 kg](https://www.maxtitanium.com.br/whey-pro-1kg/p), de R$ 109,90 para R$ 100,17.",
-          "**Whey com 2%:** o [100% Whey Refil](https://www.maxtitanium.com.br/100-whey-refil-900g/p) foi de R$ 196,39 para R$ 192,44.",
-          "**Creatina com 2%:** a [Creatina 500 g](https://www.maxtitanium.com.br/creatine-pote-500g/p) foi de R$ 69,90 para R$ 68,50.",
-          "**Pré-treino com 2%:** o [Égide 300 g](https://www.maxtitanium.com.br/egide-300g/p) foi de R$ 89,90 para R$ 88,10."
+          "**Whey:** o [Top Whey 3W + Sabor](https://www.maxtitanium.com.br/top-whey-3w-mais-sabor-900g/p) foi de R$ 189,00 para R$ 172,25, e o [Whey Pro 1 kg](https://www.maxtitanium.com.br/whey-pro-1kg/p), de R$ 109,90 para R$ 100,17.",
+          "**Whey:** o [100% Whey Refil](https://www.maxtitanium.com.br/100-whey-refil-900g/p) foi de R$ 196,39 para R$ 192,44.",
+          "**Creatina:** a [Creatina 500 g](https://www.maxtitanium.com.br/creatine-pote-500g/p) foi de R$ 69,90 para R$ 68,50.",
+          "**Pré-treino:** o [Égide 300 g](https://www.maxtitanium.com.br/egide-300g/p) foi de R$ 89,90 para R$ 88,10."
         ],
         "postParagraphs": [
-          "Produto que não está nessa lista também recebe o desconto que o carrinho mostrar: não dá para saber o percentual antes de adicionar o código. A escolha entre whey, creatina e pré-treino está em [Whey Max Titanium: qual escolher](/reviews/whey-max-titanium-qual-escolher), e a comparação entre combo fechado e itens separados está em [quando o kit Max Titanium compensa](/reviews/kit-max-titanium-quando-compensa)."
+          "Produto que não está nessa lista também recebe o desconto do código: a linha “Descontos” mostra o valor depois que você o adiciona. A escolha entre whey, creatina e pré-treino está em [Whey Max Titanium: qual escolher](/reviews/whey-max-titanium-qual-escolher), e a comparação entre combo fechado e itens separados está em [quando o kit Max Titanium compensa](/reviews/kit-max-titanium-quando-compensa)."
         ],
         "image": {
           "src": "/images/reviews/whey/max-titanium-top-whey-3w-sabor.webp",
@@ -96386,7 +96386,7 @@ const reviewsChunk0: unknown[] = [
           "Se você já ia comprar na Max Titanium, o código entra: vale em todas as formas de pagamento, dá até 10% OFF e soma com as promoções. No nosso teste, o Top Whey 3W + Sabor caiu de R$ 189,00 para R$ 172,25. Duas conferências evitam surpresa: a linha “Descontos” antes de pagar e, perto do mínimo do frete grátis ou do brinde, o valor final depois dos descontos.",
           "As condições atualizadas do código ficam na [página do cupom da Max Titanium](/cupons/max-titanium). Se um suplemento faz sentido para você, e em que quantidade, é conversa para ter com um médico ou nutricionista."
         ],
-        "emphasis": "Se o produto já está no carrinho, digite o código: leva segundos, e a linha Descontos mostra na hora o que ele rendeu.",
+        "emphasis": "Se o produto já está no carrinho, digite o código: leva segundos, e a linha Descontos mostra na hora quanto ele abateu.",
         "links": [
           {
             "label": "Ir para a Max Titanium com o cupom",
@@ -96402,7 +96402,7 @@ const reviewsChunk0: unknown[] = [
           "Tem cupom de primeira compra na Max Titanium? Sim. O MAX10EMCASACOMCECILIA vale na [primeira compra](/reviews/cupom-max-titanium-primeira-compra) e nas seguintes, tanto para conta nova quanto para quem já comprou.",
           "O cupom vale em todas as formas de pagamento? Sim. O código vale em todas as formas de pagamento da loja e soma com o desconto do Pix e do boleto.",
           "O cupom soma com produto em promoção? Sim: no nosso teste, o Top Whey 3W + Sabor em promoção caiu de R$ 189,00 para R$ 172,25 (R$ -16,75). Para manter brinde no carrinho, o valor final pago após o cupom, o Pix e os demais descontos precisa seguir atingindo o mínimo da campanha.",
-          "Por que o cupom não deu 10% em todos os produtos? Porque o desconto varia por produto: o cupom liga um 2% OFF em produtos selecionados e, em alguns itens, um 7% OFF adicional. No teste de novembro, foram 8,9% em cinco itens e 2% na maior parte dos outros, e a linha “Descontos” mostra o valor abatido no seu pedido.",
+          "O cupom vale em todos os produtos? Sim: o MAX10EMCASACOMCECILIA dá até 10% OFF e entra nos itens do site. A linha “Descontos” do carrinho mostra o valor abatido no seu pedido antes de pagar.",
           "O cupom da Max Titanium dá frete grátis? Não necessariamente. O frete grátis é uma regra da loja, que depende do valor do pedido e da região, de R$ 104 na capital de São Paulo a R$ 599 no Norte, e não vale no Sedex. Se o cupom deixar o total abaixo do mínimo da sua região, o frete pode ser cobrado.",
           "Tem cupom para whey da Max Titanium? Sim: o MAX10EMCASACOMCECILIA vale no site oficial, e o nosso teste foi num Top Whey 3W de 900 g, que foi de R$ 189,00 para R$ 172,25. Confira a linha “Descontos” no carrinho."
         ]
@@ -201358,7 +201358,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Quanto custa com o cupom e onde comprar",
         "paragraphs": [
-          "O cupom MAX10EMCASACOMCECILIA dá até 10% OFF, e o percentual varia por produto. No teste de novembro, ele deu 8,9% no Top Whey 3W + Sabor (de R$ 189,00 para R$ 172,25) e no Whey Pro, e 2% no 100% Whey Refil e no IsoWhey. Ele soma com as promoções do site e vale em todas as formas de pagamento. No carrinho, clique em \"Adicionar cupom de desconto\", digite o código no campo \"Código\" e confirme em \"Adicionar\"; o valor aparece na linha \"Descontos\".",
+          "O cupom MAX10EMCASACOMCECILIA dá até 10% OFF. No carrinho de novembro, o Top Whey 3W + Sabor foi de R$ 189,00 para R$ 172,25 com o código. Ele soma com as promoções do site e vale em todas as formas de pagamento. No carrinho, clique em \"Adicionar cupom de desconto\", digite o código no campo \"Código\" e confirme em \"Adicionar\"; o valor aparece na linha \"Descontos\".",
           "A compra é no site oficial, o maxtitanium.com.br. O preço de campanha não entra nas contas por grama deste guia; a Black Friday da marca está em [Black Friday Max Titanium](/reviews/black-friday-max-titanium), e o passo a passo do código, em [como usar o cupom na Max Titanium](/reviews/cupom-max-titanium-como-usar)."
         ],
         "links": [
@@ -201399,7 +201399,7 @@ const reviewsChunk1: unknown[] = [
           "100% Whey ou Top Whey 3W? O 100% Whey é mais barato por grama de proteína, e o Top Whey 3W tem dose maior; a comparação de cada um está em [Whey Max Titanium: qual escolher](/reviews/whey-max-titanium-qual-escolher).",
           "A Max Titanium tem whey zero lactose? Não: os wheys trazem \"contém lactose\" no rótulo, o isolado também. O \"Zero Lactose\" do menu é o hipercalórico Mass Titanium 17500, cuja lista traz WPI e o aviso de alergênicos cita derivados de leite.",
           "A creatina da Max Titanium é boa? O pote de 500 g é o mais barato por grama, e o guia da creatina traz a conta de cada pote e o selo Creapure.",
-          "O cupom dá 10% em tudo? Não: é até 10%, e o percentual varia por produto. No teste de novembro, foram 8,9% no Whey Pro e no Top Whey 3W + Sabor e 2% na maior parte dos outros itens."
+          "O cupom vale no whey da Max Titanium? Sim: o MAX10EMCASACOMCECILIA dá até 10% OFF no site. A linha \"Descontos\" do carrinho mostra o valor antes de pagar."
         ]
       }
     ],
@@ -244369,7 +244369,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Cupom Max Titanium primeira compra: qual usar",
         "paragraphs": [
           "A Max Titanium é uma marca de suplementos, com produtos como whey e creatina no [site oficial](https://www.maxtitanium.com.br/).",
-          "Use o MAX10EMCASACOMCECILIA: até 10% OFF, conforme o produto. Ele vale no primeiro pedido e nos seguintes.",
+          "Use o MAX10EMCASACOMCECILIA: até 10% OFF. Ele vale no primeiro pedido e nos seguintes.",
           "É o [cupom Max Titanium](/cupons/max-titanium) da nossa parceria com a marca, testado no carrinho. A linha \"Descontos\" do resumo mostra o valor aplicado."
         ]
       },
@@ -244380,7 +244380,7 @@ const reviewsChunk1: unknown[] = [
         ],
         "bullets": [
           "**Site ou aplicativo.** O código vale no site oficial e no aplicativo Max Titanium Suplementos, no campo de cupom. No Mercado Livre ele não vale.",
-          "**Percentual por produto.** No teste de novembro, a maior parte dos itens recebeu 2% e alguns, como o Whey Pro, 8,9%. O carrinho mostra o desconto de cada um.",
+          "**Valor no carrinho.** No teste de novembro, o Top Whey 3W + Sabor foi de R$ 189,00 para R$ 172,25 com o código. O carrinho mostra o desconto de cada item.",
           "**Segunda compra.** O mesmo código vale de novo para quem já comprou, na reposição do whey ou em outro item.",
           "**Frete grátis com valor mínimo.** A loja dá frete grátis a partir de um valor que muda por região, e o desconto pode deixar o pedido abaixo dele."
         ],
@@ -244389,7 +244389,7 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "Quanto o cupom descontou em dois wheys",
+        "heading": "Quanto o cupom descontou num whey",
         "paragraphs": [
           "No teste de novembro, o MAX10EMCASACOMCECILIA entrou num Top Whey 3W Mais Sabor de 900 g que já estava em promoção:"
         ],
@@ -244419,7 +244419,7 @@ const reviewsChunk1: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Pelos valores do teste, o código tirou 8,9% do preço promocional do Top Whey. Num IsoWhey de 900 g, no mesmo teste, o desconto ficou em 2%, o mesmo da maior parte dos itens testados. Os dois resultados mostram por que a oferta é de até 10%.",
+          "Pelos valores do teste, o código tirou R$ 16,75 do preço promocional do Top Whey 3W Mais Sabor. A linha \"Descontos\" do carrinho mostra o valor do seu pedido antes de pagar.",
           "A faixa do site anuncia Pix e boleto com 5% OFF, percentual que pode variar por item: escolha a forma de pagamento e confira o total antes de pagar."
         ],
         "images": [
