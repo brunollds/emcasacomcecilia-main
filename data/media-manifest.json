@@ -261459,6 +261459,168 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-emilly-pequena-pt-v1.webp",
+      "local_url": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-emilly-pequena-pt-v1.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 70706,
+      "sha256": "69d47328357d885459162ebf73e5a504b7acb479e55b7aaf5ed05199c337f088",
+      "width": 800,
+      "height": 1080,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "bolsas-arezzo-schutz-zz-mall-emilly-pequena-pt-v1.webp",
+      "storage_filename": "bolsas-arezzo-schutz-zz-mall-emilly-pequena-pt-v1.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/bolsas-arezzo-schutz-zz-mall.json",
+        "src/lib/generated/content-index.ts",
+        "src/lib/generated/media-delivery-map.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/bolsas-arezzo-schutz-zz-mall.json",
+          "line": 139,
+          "column": 19,
+          "literal": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-emilly-pequena-pt-v1.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 385932,
+          "column": 21,
+          "literal": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-emilly-pequena-pt-v1.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/media-delivery-map.json",
+          "line": 4059,
+          "column": 4,
+          "literal": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-emilly-pequena-pt-v1.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/69d47328357d885459162ebf73e5a504b7acb479e55b7aaf5ed05199c337f088/bolsas-arezzo-schutz-zz-mall-emilly-pequena-pt-v1.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/69d47328357d885459162ebf73e5a504b7acb479e55b7aaf5ed05199c337f088/bolsas-arezzo-schutz-zz-mall-emilly-pequena-pt-v1.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T16:54:01.237Z",
+      "verification_etag_or_digest": "69d47328357d885459162ebf73e5a504b7acb479e55b7aaf5ed05199c337f088",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-hero-pt-v1.webp",
+      "local_url": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-hero-pt-v1.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 43400,
+      "sha256": "30b9a01943dcc7d185de0cc925fb1e47624e6a3c983046e9c1a00b6807df74a7",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "bolsas-arezzo-schutz-zz-mall-hero-pt-v1.webp",
+      "storage_filename": "bolsas-arezzo-schutz-zz-mall-hero-pt-v1.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/bolsas-arezzo-schutz-zz-mall.json",
+        "src/lib/generated/content-index.ts",
+        "src/lib/generated/media-delivery-map.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/bolsas-arezzo-schutz-zz-mall.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-hero-pt-v1.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 385823,
+          "column": 15,
+          "literal": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-hero-pt-v1.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/media-delivery-map.json",
+          "line": 4060,
+          "column": 4,
+          "literal": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-hero-pt-v1.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/30b9a01943dcc7d185de0cc925fb1e47624e6a3c983046e9c1a00b6807df74a7/bolsas-arezzo-schutz-zz-mall-hero-pt-v1.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/30b9a01943dcc7d185de0cc925fb1e47624e6a3c983046e9c1a00b6807df74a7/bolsas-arezzo-schutz-zz-mall-hero-pt-v1.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T16:54:01.238Z",
+      "verification_etag_or_digest": "30b9a01943dcc7d185de0cc925fb1e47624e6a3c983046e9c1a00b6807df74a7",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-schutz-tote-media-pt-v1.webp",
+      "local_url": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-schutz-tote-media-pt-v1.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 16448,
+      "sha256": "1dbb9ea624642432bef949c155a097062f3722f13bf0504af9d33bf21efef99f",
+      "width": 800,
+      "height": 1163,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "bolsas-arezzo-schutz-zz-mall-schutz-tote-media-pt-v1.webp",
+      "storage_filename": "bolsas-arezzo-schutz-zz-mall-schutz-tote-media-pt-v1.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/bolsas-arezzo-schutz-zz-mall.json",
+        "src/lib/generated/content-index.ts",
+        "src/lib/generated/media-delivery-map.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/bolsas-arezzo-schutz-zz-mall.json",
+          "line": 158,
+          "column": 19,
+          "literal": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-schutz-tote-media-pt-v1.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 385951,
+          "column": 21,
+          "literal": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-schutz-tote-media-pt-v1.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/media-delivery-map.json",
+          "line": 4061,
+          "column": 4,
+          "literal": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-schutz-tote-media-pt-v1.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/1dbb9ea624642432bef949c155a097062f3722f13bf0504af9d33bf21efef99f/bolsas-arezzo-schutz-zz-mall-schutz-tote-media-pt-v1.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/1dbb9ea624642432bef949c155a097062f3722f13bf0504af9d33bf21efef99f/bolsas-arezzo-schutz-zz-mall-schutz-tote-media-pt-v1.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T16:54:01.238Z",
+      "verification_etag_or_digest": "1dbb9ea624642432bef949c155a097062f3722f13bf0504af9d33bf21efef99f",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/zz-mall/cupom-arezzo-schutz-vans-zz-mall-hero-pt-v1.webp",
       "local_url": "/images/reviews/zz-mall/cupom-arezzo-schutz-vans-zz-mall-hero-pt-v1.webp",
       "media_kind": "image",
