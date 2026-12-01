@@ -143139,6 +143139,168 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/maquiagem-natal/maquiagem-natal-base-oceane-skin-tint-400m.webp",
+      "local_url": "/images/reviews/maquiagem-natal/maquiagem-natal-base-oceane-skin-tint-400m.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 14270,
+      "sha256": "322e7e1b690c106a9a3c4726790520fb296223e184af6ffd45138391d4e2a1c5",
+      "width": 800,
+      "height": 800,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "maquiagem-natal-base-oceane-skin-tint-400m.webp",
+      "storage_filename": "maquiagem-natal-base-oceane-skin-tint-400m.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/maquiagem-natal-reveillon-oceane-biobio.json",
+        "src/lib/generated/content-index.ts",
+        "src/lib/generated/media-delivery-map.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/maquiagem-natal-reveillon-oceane-biobio.json",
+          "line": 79,
+          "column": 19,
+          "literal": "/images/reviews/maquiagem-natal/maquiagem-natal-base-oceane-skin-tint-400m.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386493,
+          "column": 21,
+          "literal": "/images/reviews/maquiagem-natal/maquiagem-natal-base-oceane-skin-tint-400m.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/media-delivery-map.json",
+          "line": 4067,
+          "column": 4,
+          "literal": "/images/reviews/maquiagem-natal/maquiagem-natal-base-oceane-skin-tint-400m.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/322e7e1b690c106a9a3c4726790520fb296223e184af6ffd45138391d4e2a1c5/maquiagem-natal-base-oceane-skin-tint-400m.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/322e7e1b690c106a9a3c4726790520fb296223e184af6ffd45138391d4e2a1c5/maquiagem-natal-base-oceane-skin-tint-400m.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T17:16:46.950Z",
+      "verification_etag_or_digest": "322e7e1b690c106a9a3c4726790520fb296223e184af6ffd45138391d4e2a1c5",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/maquiagem-natal/maquiagem-natal-iluminador-oceane-golden-glow.webp",
+      "local_url": "/images/reviews/maquiagem-natal/maquiagem-natal-iluminador-oceane-golden-glow.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 14292,
+      "sha256": "8f1d7c49a12096e3afe3b32125f4effcda90caa5c278e6c83e9263a07001e43f",
+      "width": 800,
+      "height": 800,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "maquiagem-natal-iluminador-oceane-golden-glow.webp",
+      "storage_filename": "maquiagem-natal-iluminador-oceane-golden-glow.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/maquiagem-natal-reveillon-oceane-biobio.json",
+        "src/lib/generated/content-index.ts",
+        "src/lib/generated/media-delivery-map.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/maquiagem-natal-reveillon-oceane-biobio.json",
+          "line": 227,
+          "column": 19,
+          "literal": "/images/reviews/maquiagem-natal/maquiagem-natal-iluminador-oceane-golden-glow.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386641,
+          "column": 21,
+          "literal": "/images/reviews/maquiagem-natal/maquiagem-natal-iluminador-oceane-golden-glow.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/media-delivery-map.json",
+          "line": 4068,
+          "column": 4,
+          "literal": "/images/reviews/maquiagem-natal/maquiagem-natal-iluminador-oceane-golden-glow.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/8f1d7c49a12096e3afe3b32125f4effcda90caa5c278e6c83e9263a07001e43f/maquiagem-natal-iluminador-oceane-golden-glow.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/8f1d7c49a12096e3afe3b32125f4effcda90caa5c278e6c83e9263a07001e43f/maquiagem-natal-iluminador-oceane-golden-glow.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T17:16:46.951Z",
+      "verification_etag_or_digest": "8f1d7c49a12096e3afe3b32125f4effcda90caa5c278e6c83e9263a07001e43f",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/maquiagem-natal/maquiagem-natal-reveillon-oceane-biobio-capa.webp",
+      "local_url": "/images/reviews/maquiagem-natal/maquiagem-natal-reveillon-oceane-biobio-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 37564,
+      "sha256": "9f80720e4760643af9b4718c3b10effd0d055f2cfb6b61977d122c53e0942134",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "maquiagem-natal-reveillon-oceane-biobio-capa.webp",
+      "storage_filename": "maquiagem-natal-reveillon-oceane-biobio-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/maquiagem-natal-reveillon-oceane-biobio.json",
+        "src/lib/generated/content-index.ts",
+        "src/lib/generated/media-delivery-map.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/maquiagem-natal-reveillon-oceane-biobio.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/maquiagem-natal/maquiagem-natal-reveillon-oceane-biobio-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386437,
+          "column": 15,
+          "literal": "/images/reviews/maquiagem-natal/maquiagem-natal-reveillon-oceane-biobio-capa.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/media-delivery-map.json",
+          "line": 4069,
+          "column": 4,
+          "literal": "/images/reviews/maquiagem-natal/maquiagem-natal-reveillon-oceane-biobio-capa.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/9f80720e4760643af9b4718c3b10effd0d055f2cfb6b61977d122c53e0942134/maquiagem-natal-reveillon-oceane-biobio-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/9f80720e4760643af9b4718c3b10effd0d055f2cfb6b61977d122c53e0942134/maquiagem-natal-reveillon-oceane-biobio-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T17:16:46.951Z",
+      "verification_etag_or_digest": "9f80720e4760643af9b4718c3b10effd0d055f2cfb6b61977d122c53e0942134",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/max-titanium/bcaa-max-titanium-qual-escolher-411.webp",
       "local_url": "/images/reviews/max-titanium/bcaa-max-titanium-qual-escolher-411.webp",
       "media_kind": "image",
@@ -157273,6 +157435,60 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/petz/cachorro-medo-de-fogos-reveillon-petz-capa.webp",
+      "local_url": "/images/reviews/petz/cachorro-medo-de-fogos-reveillon-petz-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 49222,
+      "sha256": "fe45c95294b8e63e1386dab0aebc9b6256574686981d6b1b9b39e50a563414ab",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "cachorro-medo-de-fogos-reveillon-petz-capa.webp",
+      "storage_filename": "cachorro-medo-de-fogos-reveillon-petz-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/cachorro-medo-de-fogos-reveillon-petz.json",
+        "src/lib/generated/content-index.ts",
+        "src/lib/generated/media-delivery-map.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/cachorro-medo-de-fogos-reveillon-petz.json",
+          "line": 19,
+          "column": 13,
+          "literal": "/images/reviews/petz/cachorro-medo-de-fogos-reveillon-petz-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 385608,
+          "column": 15,
+          "literal": "/images/reviews/petz/cachorro-medo-de-fogos-reveillon-petz-capa.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/media-delivery-map.json",
+          "line": 4054,
+          "column": 4,
+          "literal": "/images/reviews/petz/cachorro-medo-de-fogos-reveillon-petz-capa.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/fe45c95294b8e63e1386dab0aebc9b6256574686981d6b1b9b39e50a563414ab/cachorro-medo-de-fogos-reveillon-petz-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/fe45c95294b8e63e1386dab0aebc9b6256574686981d6b1b9b39e50a563414ab/cachorro-medo-de-fogos-reveillon-petz-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T16:41:39.829Z",
+      "verification_etag_or_digest": "fe45c95294b8e63e1386dab0aebc9b6256574686981d6b1b9b39e50a563414ab",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/petz/cupom-petz-como-usar-capa-v2.webp",
       "local_url": "/images/reviews/petz/cupom-petz-como-usar-capa-v2.webp",
       "media_kind": "image",
@@ -159525,6 +159741,222 @@
       "uploaded_at": null,
       "verified_at": "2026-11-11T19:18:55.200Z",
       "verification_etag_or_digest": "2d7d7222f7a3dda54fae267738db85b4dbc6dc52118df81f15f9d4a5edc3f25d",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/petz/spike-labirinto-recheavel-petz-oficial.webp",
+      "local_url": "/images/reviews/petz/spike-labirinto-recheavel-petz-oficial.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 11624,
+      "sha256": "9d25ea78a781d090bbdb5705d4c92f673c8a2b5766d78d2fcb1b00c693b86335",
+      "width": 800,
+      "height": 800,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "spike-labirinto-recheavel-petz-oficial.webp",
+      "storage_filename": "spike-labirinto-recheavel-petz-oficial.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/cachorro-medo-de-fogos-reveillon-petz.json",
+        "src/lib/generated/content-index.ts",
+        "src/lib/generated/media-delivery-map.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/cachorro-medo-de-fogos-reveillon-petz.json",
+          "line": 129,
+          "column": 19,
+          "literal": "/images/reviews/petz/spike-labirinto-recheavel-petz-oficial.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 385718,
+          "column": 21,
+          "literal": "/images/reviews/petz/spike-labirinto-recheavel-petz-oficial.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/media-delivery-map.json",
+          "line": 4055,
+          "column": 4,
+          "literal": "/images/reviews/petz/spike-labirinto-recheavel-petz-oficial.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/9d25ea78a781d090bbdb5705d4c92f673c8a2b5766d78d2fcb1b00c693b86335/spike-labirinto-recheavel-petz-oficial.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/9d25ea78a781d090bbdb5705d4c92f673c8a2b5766d78d2fcb1b00c693b86335/spike-labirinto-recheavel-petz-oficial.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T16:41:39.830Z",
+      "verification_etag_or_digest": "9d25ea78a781d090bbdb5705d4c92f673c8a2b5766d78d2fcb1b00c693b86335",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/petz/spike-osso-recheavel-petz-oficial.webp",
+      "local_url": "/images/reviews/petz/spike-osso-recheavel-petz-oficial.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 13410,
+      "sha256": "2e4613b088cd191728e28553a806a1ca977c61ed25eb83c75ca11d05563acc97",
+      "width": 800,
+      "height": 800,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "spike-osso-recheavel-petz-oficial.webp",
+      "storage_filename": "spike-osso-recheavel-petz-oficial.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/cachorro-medo-de-fogos-reveillon-petz.json",
+        "src/lib/generated/content-index.ts",
+        "src/lib/generated/media-delivery-map.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/cachorro-medo-de-fogos-reveillon-petz.json",
+          "line": 121,
+          "column": 19,
+          "literal": "/images/reviews/petz/spike-osso-recheavel-petz-oficial.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 385710,
+          "column": 21,
+          "literal": "/images/reviews/petz/spike-osso-recheavel-petz-oficial.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/media-delivery-map.json",
+          "line": 4056,
+          "column": 4,
+          "literal": "/images/reviews/petz/spike-osso-recheavel-petz-oficial.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/2e4613b088cd191728e28553a806a1ca977c61ed25eb83c75ca11d05563acc97/spike-osso-recheavel-petz-oficial.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/2e4613b088cd191728e28553a806a1ca977c61ed25eb83c75ca11d05563acc97/spike-osso-recheavel-petz-oficial.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T16:41:39.830Z",
+      "verification_etag_or_digest": "2e4613b088cd191728e28553a806a1ca977c61ed25eb83c75ca11d05563acc97",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/petz/toca-griff-dog-petz-oficial.webp",
+      "local_url": "/images/reviews/petz/toca-griff-dog-petz-oficial.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 16534,
+      "sha256": "d2a54d5aa275c7eead546474ead65f446fd3ad875a59ea400687365814c0c66c",
+      "width": 800,
+      "height": 800,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "toca-griff-dog-petz-oficial.webp",
+      "storage_filename": "toca-griff-dog-petz-oficial.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/cachorro-medo-de-fogos-reveillon-petz.json",
+        "src/lib/generated/content-index.ts",
+        "src/lib/generated/media-delivery-map.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/cachorro-medo-de-fogos-reveillon-petz.json",
+          "line": 113,
+          "column": 19,
+          "literal": "/images/reviews/petz/toca-griff-dog-petz-oficial.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 385702,
+          "column": 21,
+          "literal": "/images/reviews/petz/toca-griff-dog-petz-oficial.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/media-delivery-map.json",
+          "line": 4057,
+          "column": 4,
+          "literal": "/images/reviews/petz/toca-griff-dog-petz-oficial.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/d2a54d5aa275c7eead546474ead65f446fd3ad875a59ea400687365814c0c66c/toca-griff-dog-petz-oficial.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/d2a54d5aa275c7eead546474ead65f446fd3ad875a59ea400687365814c0c66c/toca-griff-dog-petz-oficial.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T16:41:39.830Z",
+      "verification_etag_or_digest": "d2a54d5aa275c7eead546474ead65f446fd3ad875a59ea400687365814c0c66c",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/petz/toca-ideal-petz-oficial.webp",
+      "local_url": "/images/reviews/petz/toca-ideal-petz-oficial.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 21624,
+      "sha256": "85a66003c62b2009d5521a64f2a83f089c8f111f8ca130c4cb58133d580d74d7",
+      "width": 800,
+      "height": 800,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "toca-ideal-petz-oficial.webp",
+      "storage_filename": "toca-ideal-petz-oficial.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/cachorro-medo-de-fogos-reveillon-petz.json",
+        "src/lib/generated/content-index.ts",
+        "src/lib/generated/media-delivery-map.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/cachorro-medo-de-fogos-reveillon-petz.json",
+          "line": 105,
+          "column": 19,
+          "literal": "/images/reviews/petz/toca-ideal-petz-oficial.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 385694,
+          "column": 21,
+          "literal": "/images/reviews/petz/toca-ideal-petz-oficial.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/media-delivery-map.json",
+          "line": 4058,
+          "column": 4,
+          "literal": "/images/reviews/petz/toca-ideal-petz-oficial.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/85a66003c62b2009d5521a64f2a83f089c8f111f8ca130c4cb58133d580d74d7/toca-ideal-petz-oficial.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/85a66003c62b2009d5521a64f2a83f089c8f111f8ca130c4cb58133d580d74d7/toca-ideal-petz-oficial.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T16:41:39.830Z",
+      "verification_etag_or_digest": "85a66003c62b2009d5521a64f2a83f089c8f111f8ca130c4cb58133d580d74d7",
       "verification_status": "verified"
     },
     {
@@ -261189,6 +261621,168 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-emilly-pequena-pt-v1.webp",
+      "local_url": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-emilly-pequena-pt-v1.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 70706,
+      "sha256": "69d47328357d885459162ebf73e5a504b7acb479e55b7aaf5ed05199c337f088",
+      "width": 800,
+      "height": 1080,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "bolsas-arezzo-schutz-zz-mall-emilly-pequena-pt-v1.webp",
+      "storage_filename": "bolsas-arezzo-schutz-zz-mall-emilly-pequena-pt-v1.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/bolsas-arezzo-schutz-zz-mall.json",
+        "src/lib/generated/content-index.ts",
+        "src/lib/generated/media-delivery-map.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/bolsas-arezzo-schutz-zz-mall.json",
+          "line": 139,
+          "column": 19,
+          "literal": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-emilly-pequena-pt-v1.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 385932,
+          "column": 21,
+          "literal": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-emilly-pequena-pt-v1.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/media-delivery-map.json",
+          "line": 4059,
+          "column": 4,
+          "literal": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-emilly-pequena-pt-v1.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/69d47328357d885459162ebf73e5a504b7acb479e55b7aaf5ed05199c337f088/bolsas-arezzo-schutz-zz-mall-emilly-pequena-pt-v1.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/69d47328357d885459162ebf73e5a504b7acb479e55b7aaf5ed05199c337f088/bolsas-arezzo-schutz-zz-mall-emilly-pequena-pt-v1.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T16:54:01.237Z",
+      "verification_etag_or_digest": "69d47328357d885459162ebf73e5a504b7acb479e55b7aaf5ed05199c337f088",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-hero-pt-v1.webp",
+      "local_url": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-hero-pt-v1.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 43400,
+      "sha256": "30b9a01943dcc7d185de0cc925fb1e47624e6a3c983046e9c1a00b6807df74a7",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "bolsas-arezzo-schutz-zz-mall-hero-pt-v1.webp",
+      "storage_filename": "bolsas-arezzo-schutz-zz-mall-hero-pt-v1.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/bolsas-arezzo-schutz-zz-mall.json",
+        "src/lib/generated/content-index.ts",
+        "src/lib/generated/media-delivery-map.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/bolsas-arezzo-schutz-zz-mall.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-hero-pt-v1.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 385823,
+          "column": 15,
+          "literal": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-hero-pt-v1.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/media-delivery-map.json",
+          "line": 4060,
+          "column": 4,
+          "literal": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-hero-pt-v1.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/30b9a01943dcc7d185de0cc925fb1e47624e6a3c983046e9c1a00b6807df74a7/bolsas-arezzo-schutz-zz-mall-hero-pt-v1.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/30b9a01943dcc7d185de0cc925fb1e47624e6a3c983046e9c1a00b6807df74a7/bolsas-arezzo-schutz-zz-mall-hero-pt-v1.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T16:54:01.238Z",
+      "verification_etag_or_digest": "30b9a01943dcc7d185de0cc925fb1e47624e6a3c983046e9c1a00b6807df74a7",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-schutz-tote-media-pt-v1.webp",
+      "local_url": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-schutz-tote-media-pt-v1.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 16448,
+      "sha256": "1dbb9ea624642432bef949c155a097062f3722f13bf0504af9d33bf21efef99f",
+      "width": 800,
+      "height": 1163,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "bolsas-arezzo-schutz-zz-mall-schutz-tote-media-pt-v1.webp",
+      "storage_filename": "bolsas-arezzo-schutz-zz-mall-schutz-tote-media-pt-v1.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/bolsas-arezzo-schutz-zz-mall.json",
+        "src/lib/generated/content-index.ts",
+        "src/lib/generated/media-delivery-map.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/bolsas-arezzo-schutz-zz-mall.json",
+          "line": 158,
+          "column": 19,
+          "literal": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-schutz-tote-media-pt-v1.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 385951,
+          "column": 21,
+          "literal": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-schutz-tote-media-pt-v1.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/media-delivery-map.json",
+          "line": 4061,
+          "column": 4,
+          "literal": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-schutz-tote-media-pt-v1.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/1dbb9ea624642432bef949c155a097062f3722f13bf0504af9d33bf21efef99f/bolsas-arezzo-schutz-zz-mall-schutz-tote-media-pt-v1.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/1dbb9ea624642432bef949c155a097062f3722f13bf0504af9d33bf21efef99f/bolsas-arezzo-schutz-zz-mall-schutz-tote-media-pt-v1.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T16:54:01.238Z",
+      "verification_etag_or_digest": "1dbb9ea624642432bef949c155a097062f3722f13bf0504af9d33bf21efef99f",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/zz-mall/cupom-arezzo-schutz-vans-zz-mall-hero-pt-v1.webp",
       "local_url": "/images/reviews/zz-mall/cupom-arezzo-schutz-vans-zz-mall-hero-pt-v1.webp",
       "media_kind": "image",
@@ -261362,6 +261956,276 @@
       "uploaded_at": null,
       "verified_at": "2026-11-28T19:10:30.507Z",
       "verification_etag_or_digest": "ca8ec478a0ebce79663c8498d7a40820710b56dec9d7cf1871efdc40bfb23807",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/zz-mall/sandalia-branca-salto-bloco-tiras-arezzo-zz-mall.webp",
+      "local_url": "/images/reviews/zz-mall/sandalia-branca-salto-bloco-tiras-arezzo-zz-mall.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 16016,
+      "sha256": "d226ebd371ebabca61caa4c6f9466c098bc493a2c4b15110a6f5f538e0787b95",
+      "width": 900,
+      "height": 1215,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "sandalia-branca-salto-bloco-tiras-arezzo-zz-mall.webp",
+      "storage_filename": "sandalia-branca-salto-bloco-tiras-arezzo-zz-mall.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+        "src/lib/generated/content-index.ts",
+        "src/lib/generated/media-delivery-map.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+          "line": 113,
+          "column": 17,
+          "literal": "/images/reviews/zz-mall/sandalia-branca-salto-bloco-tiras-arezzo-zz-mall.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386155,
+          "column": 19,
+          "literal": "/images/reviews/zz-mall/sandalia-branca-salto-bloco-tiras-arezzo-zz-mall.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/media-delivery-map.json",
+          "line": 4062,
+          "column": 4,
+          "literal": "/images/reviews/zz-mall/sandalia-branca-salto-bloco-tiras-arezzo-zz-mall.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/d226ebd371ebabca61caa4c6f9466c098bc493a2c4b15110a6f5f538e0787b95/sandalia-branca-salto-bloco-tiras-arezzo-zz-mall.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/d226ebd371ebabca61caa4c6f9466c098bc493a2c4b15110a6f5f538e0787b95/sandalia-branca-salto-bloco-tiras-arezzo-zz-mall.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T17:05:20.138Z",
+      "verification_etag_or_digest": "d226ebd371ebabca61caa4c6f9466c098bc493a2c4b15110a6f5f538e0787b95",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/zz-mall/sandalia-dourada-strass-arezzo-zz-mall.webp",
+      "local_url": "/images/reviews/zz-mall/sandalia-dourada-strass-arezzo-zz-mall.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 20426,
+      "sha256": "b0812b57224e7ff5aef4adc2d64bdb24b47eff2f6874110f8f6bf22149dab4fa",
+      "width": 900,
+      "height": 1215,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "sandalia-dourada-strass-arezzo-zz-mall.webp",
+      "storage_filename": "sandalia-dourada-strass-arezzo-zz-mall.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+        "src/lib/generated/content-index.ts",
+        "src/lib/generated/media-delivery-map.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+          "line": 156,
+          "column": 17,
+          "literal": "/images/reviews/zz-mall/sandalia-dourada-strass-arezzo-zz-mall.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386198,
+          "column": 19,
+          "literal": "/images/reviews/zz-mall/sandalia-dourada-strass-arezzo-zz-mall.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/media-delivery-map.json",
+          "line": 4063,
+          "column": 4,
+          "literal": "/images/reviews/zz-mall/sandalia-dourada-strass-arezzo-zz-mall.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/b0812b57224e7ff5aef4adc2d64bdb24b47eff2f6874110f8f6bf22149dab4fa/sandalia-dourada-strass-arezzo-zz-mall.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/b0812b57224e7ff5aef4adc2d64bdb24b47eff2f6874110f8f6bf22149dab4fa/sandalia-dourada-strass-arezzo-zz-mall.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T17:05:20.138Z",
+      "verification_etag_or_digest": "b0812b57224e7ff5aef4adc2d64bdb24b47eff2f6874110f8f6bf22149dab4fa",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/zz-mall/sandalia-prata-salto-baixo-schutz-zz-mall.webp",
+      "local_url": "/images/reviews/zz-mall/sandalia-prata-salto-baixo-schutz-zz-mall.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 9626,
+      "sha256": "2588b78f13f529021d9e1e0aab00fe380880e664ee3b6904426f0248c2266e82",
+      "width": 900,
+      "height": 1309,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "sandalia-prata-salto-baixo-schutz-zz-mall.webp",
+      "storage_filename": "sandalia-prata-salto-baixo-schutz-zz-mall.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+        "src/lib/generated/content-index.ts",
+        "src/lib/generated/media-delivery-map.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+          "line": 199,
+          "column": 17,
+          "literal": "/images/reviews/zz-mall/sandalia-prata-salto-baixo-schutz-zz-mall.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386241,
+          "column": 19,
+          "literal": "/images/reviews/zz-mall/sandalia-prata-salto-baixo-schutz-zz-mall.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/media-delivery-map.json",
+          "line": 4064,
+          "column": 4,
+          "literal": "/images/reviews/zz-mall/sandalia-prata-salto-baixo-schutz-zz-mall.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/2588b78f13f529021d9e1e0aab00fe380880e664ee3b6904426f0248c2266e82/sandalia-prata-salto-baixo-schutz-zz-mall.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/2588b78f13f529021d9e1e0aab00fe380880e664ee3b6904426f0248c2266e82/sandalia-prata-salto-baixo-schutz-zz-mall.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T17:05:20.138Z",
+      "verification_etag_or_digest": "2588b78f13f529021d9e1e0aab00fe380880e664ee3b6904426f0248c2266e82",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/zz-mall/sandalia-rasteira-dourada-schutz-zz-mall.webp",
+      "local_url": "/images/reviews/zz-mall/sandalia-rasteira-dourada-schutz-zz-mall.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 9592,
+      "sha256": "17636baafead42c3abc7418d5e05fa166988d4a397bb91b8d005e45f7e4b2392",
+      "width": 900,
+      "height": 1309,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "sandalia-rasteira-dourada-schutz-zz-mall.webp",
+      "storage_filename": "sandalia-rasteira-dourada-schutz-zz-mall.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+        "src/lib/generated/content-index.ts",
+        "src/lib/generated/media-delivery-map.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+          "line": 242,
+          "column": 17,
+          "literal": "/images/reviews/zz-mall/sandalia-rasteira-dourada-schutz-zz-mall.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386284,
+          "column": 19,
+          "literal": "/images/reviews/zz-mall/sandalia-rasteira-dourada-schutz-zz-mall.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/media-delivery-map.json",
+          "line": 4065,
+          "column": 4,
+          "literal": "/images/reviews/zz-mall/sandalia-rasteira-dourada-schutz-zz-mall.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/17636baafead42c3abc7418d5e05fa166988d4a397bb91b8d005e45f7e4b2392/sandalia-rasteira-dourada-schutz-zz-mall.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/17636baafead42c3abc7418d5e05fa166988d4a397bb91b8d005e45f7e4b2392/sandalia-rasteira-dourada-schutz-zz-mall.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T17:05:20.138Z",
+      "verification_etag_or_digest": "17636baafead42c3abc7418d5e05fa166988d4a397bb91b8d005e45f7e4b2392",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/zz-mall/sandalia-reveillon-arezzo-schutz-zz-mall-hero-pt-v2.webp",
+      "local_url": "/images/reviews/zz-mall/sandalia-reveillon-arezzo-schutz-zz-mall-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 35982,
+      "sha256": "23016f1e8c407169ed93db776d02ed5d38881ad5134fcb983061f5f6b6c23c02",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "sandalia-reveillon-arezzo-schutz-zz-mall-hero-pt-v2.webp",
+      "storage_filename": "sandalia-reveillon-arezzo-schutz-zz-mall-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+        "src/lib/generated/content-index.ts",
+        "src/lib/generated/media-delivery-map.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+          "line": 29,
+          "column": 13,
+          "literal": "/images/reviews/zz-mall/sandalia-reveillon-arezzo-schutz-zz-mall-hero-pt-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386071,
+          "column": 15,
+          "literal": "/images/reviews/zz-mall/sandalia-reveillon-arezzo-schutz-zz-mall-hero-pt-v2.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/media-delivery-map.json",
+          "line": 4066,
+          "column": 4,
+          "literal": "/images/reviews/zz-mall/sandalia-reveillon-arezzo-schutz-zz-mall-hero-pt-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/23016f1e8c407169ed93db776d02ed5d38881ad5134fcb983061f5f6b6c23c02/sandalia-reveillon-arezzo-schutz-zz-mall-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/23016f1e8c407169ed93db776d02ed5d38881ad5134fcb983061f5f6b6c23c02/sandalia-reveillon-arezzo-schutz-zz-mall-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T17:05:20.138Z",
+      "verification_etag_or_digest": "23016f1e8c407169ed93db776d02ed5d38881ad5134fcb983061f5f6b6c23c02",
       "verification_status": "verified"
     },
     {

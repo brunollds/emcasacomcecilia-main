@@ -384365,6 +384365,1130 @@ const reviewsChunk3: unknown[] = [
         "slug": "mochila-de-viagem-bagaggio-qual-escolher"
       }
     ]
+  },
+  {
+    "id": 1616,
+    "slug": "cachorro-medo-de-fogos-reveillon-petz",
+    "locale": "pt",
+    "title": "Cachorro com medo de fogos no réveillon: o que fazer e os produtos da Petz",
+    "seoTitle": "Cachorro com medo de fogos: o que fazer e produtos Petz",
+    "type": "Guia de Escolha",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "O que fazer quando o cachorro tem medo de fogos no réveillon, pela orientação veterinária, e os produtos da Petz com o que a ficha diz e o que não diz.",
+    "metaDescription": "Código EMCASA: 10% OFF na Petz. Cachorro com medo de fogos no réveillon: o que o veterinário orienta e os produtos da loja, com o que a ficha diz.",
+    "image": "/images/reviews/petz/cachorro-medo-de-fogos-reveillon-petz-capa.webp",
+    "imageAlt": "Toca Ideal preta, toca Griff Dog marrom e tapete de lamber Spike laranja, em fotos oficiais da Petz, com o logo Petz e o título Medo de fogos no réveillon na faixa verde.",
+    "imageFit": "contain",
+    "publishedAt": "1 de dezembro de 2026",
+    "publishedAtISO": "2026-12-01",
+    "isNew": true,
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "Cachorro com medo de fogos pede cômodo fechado que abafe o som e esconderijo com cheiro do dono. Se já reagiu com desespero, convulsão ou tentativa de fuga, leve-o ao veterinário antes da virada. A Petz vende toca e brinquedo recheável; não encontramos abafador nem colete no catálogo consultado. Cupom EMCASA: 10% OFF nos itens sem oferta maior."
+        ]
+      },
+      {
+        "heading": "Medo de fogos: quando é normal e quando é mais que isso",
+        "paragraphs": [
+          "Susto com barulho é uma coisa. Se o seu cachorro já reagiu a fogos com desespero, convulsão ou tentativa de fuga, que são os sinais de alerta citados pelo CFMV, leve-o ao veterinário antes da virada. O CFMV, em matéria da Agência Brasil, diz que ruído acima de 60 decibéis, o equivalente a uma conversa em tom alto, pode causar estresse físico e psicológico em cães. O CRMV-SP lembra que animais cardíacos, com insuficiência respiratória ou com doença renal podem piorar muito, e alguns chegam à parada cardiorrespiratória.",
+          "Filhote que não é bem socializado entre 21 e 90 dias de vida pode desenvolver fobia a sons altos, como fogos, explica na matéria a veterinária Kellen Oliveira, do CFMV. Os sinais de alerta citados são desespero, convulsão e tentativa de fugir por portas e janelas. Se ele já reagiu assim antes, marque o veterinário antes da virada."
+        ]
+      },
+      {
+        "heading": "O que o tutor pode fazer antes e na noite dos fogos",
+        "paragraphs": [
+          "Pela orientação do CFMV e do CRMV-SP, o que ajuda é abafar o barulho que chega ao cachorro e dar a ele um lugar seguro:"
+        ],
+        "bullets": [
+          "**Identificação:** coleira com plaquinha de telefone e e-mail, para o caso de fuga.",
+          "**Cômodo fechado:** um espaço que abafe o som, como quarto ou lavanderia, sem acesso a varanda, e com o cachorro acostumado a ele antes da data.",
+          "**Toca com cheiro do dono:** um esconderijo, como o vão debaixo da cama, a caixa de transporte ou uma toca, com um objeto que tenha o cheiro de quem mora com ele.",
+          "**Perto das pessoas:** o CRMV-SP pede ambiente fechado e que o animal não fique sozinho.",
+          "**Brinquedo recheável:** o CFMV orienta não deixar comida à vontade no dia, alimentar normalmente de manhã e oferecer o brinquedo recheado com a comida preferida perto da hora de maior barulho."
+        ],
+        "postParagraphs": [
+          "Dessensibilização não dá para fazer na hora dos fogos, diz Kellen Oliveira, do CFMV, citada na matéria. Para cachorro sensível, o CRMV-SP recomenda consulta com um médico-veterinário antes do período de festas. Se o medo for intenso, procure o veterinário."
+        ]
+      },
+      {
+        "heading": "Os produtos da Petz, pela ficha da loja",
+        "paragraphs": [
+          "No catálogo da Petz que consultamos, não encontramos abafador de som nem colete para cachorro com medo. O que a loja tem para refúgio e distração são os quatro itens abaixo: duas tocas e dois recheáveis, o Spike Osso e o Spike Labirinto, que são tapetes de lamber."
+        ],
+        "comparisonTable": {
+          "caption": "Preço exibido na página da Petz no dia da leitura, sem CEP informado. Conta nossa: a coluna com EMCASA simula 10% onde não há oferta maior. Preço de assinante e valor riscado ficam de fora.",
+          "headers": [
+            "Produto",
+            "O que a loja informa",
+            "Medidas da ficha",
+            "Preço na página",
+            "Com EMCASA (simulado)"
+          ],
+          "rows": [
+            [
+              "Toca Ideal Preta para cães e gatos (Idealdog)",
+              "“Ideal para seu pet se sentir seguro”; plástico, com almofada; portes pequeno, médio e grande",
+              "P: 44 x 46 x 41 cm; G: 56 x 52 x 70 cm",
+              "P R$ 199,99; G R$ 349,99",
+              "P R$ 179,99; G R$ 314,99"
+            ],
+            [
+              "Toca Griff Dog Bola Natural",
+              "“Ideal para cachorros de pequeno porte”; zíper para tirar o enchimento; capa removível; camurça",
+              "33 x 50 x 40 cm",
+              "R$ 279,99",
+              "R$ 251,99"
+            ],
+            [
+              "Brinquedo Spike Osso Recheável Laranja",
+              "“Tapete antistress para lamber”; “Distrai e relaxa durante a brincadeira”; para petiscos cremosos ou líquidos; silicone; para cães de todos os portes",
+              "20 x 14 x 1,5 cm",
+              "R$ 49,99",
+              "R$ 44,99"
+            ],
+            [
+              "Brinquedo Spike Labirinto Recheável Vermelho",
+              "Mesma descrição do Osso; para adicionar petiscos cremosos ou líquidos",
+              "24 x 24 x 1 cm",
+              "R$ 69,99",
+              "R$ 62,99"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "A ficha da toca Ideal traz medidas só do P e do G, então o porte médio pede conferência antes da compra. “Distrai e relaxa” é frase da loja sobre a brincadeira, não promessa para medo de fogos."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/petz/toca-ideal-petz-oficial.webp",
+            "alt": "Toca Ideal da Idealdog para cães e gatos, de plástico preto com orelhas e patas, com almofada vermelha, em foto oficial da Petz",
+            "caption": "Toca Ideal, foto oficial da Petz.",
+            "href": "https://www.petz.com.br/produto/toca-ideal-preta-para-caes-e-gatos-150113",
+            "objectFit": "contain",
+            "aspectRatio": 1
+          },
+          {
+            "src": "/images/reviews/petz/toca-griff-dog-petz-oficial.webp",
+            "alt": "Toca Griff Dog de camurça marrom com entrada em arco, em foto oficial da Petz",
+            "caption": "Toca Griff Dog, foto oficial da Petz.",
+            "href": "https://www.petz.com.br/produto/toca-griff-dog-para-caes-bola-natural-97365",
+            "objectFit": "contain",
+            "aspectRatio": 1
+          },
+          {
+            "src": "/images/reviews/petz/spike-osso-recheavel-petz-oficial.webp",
+            "alt": "Brinquedo comedouro Spike em forma de osso, de silicone laranja com relevos, em foto oficial da Petz",
+            "caption": "Spike Osso Recheável, foto oficial da Petz.",
+            "href": "https://www.petz.com.br/produto/brinquedo-comedouro-spike-osso-recheavel-laranja-para-caes-194454",
+            "objectFit": "contain",
+            "aspectRatio": 1
+          },
+          {
+            "src": "/images/reviews/petz/spike-labirinto-recheavel-petz-oficial.webp",
+            "alt": "Brinquedo comedouro Spike Labirinto, placa quadrada de silicone vermelho com desenho de labirinto, em foto oficial da Petz",
+            "caption": "Spike Labirinto Recheável, foto oficial da Petz.",
+            "href": "https://www.petz.com.br/produto/brinquedo-comedouro-spike-labirinto-recheavel-vermelho-para-caes-194453",
+            "objectFit": "contain",
+            "aspectRatio": 1
+          }
+        ]
+      },
+      {
+        "heading": "Refúgio ou distração, e por que não há remédio aqui",
+        "paragraphs": [
+          "Para refúgio, a toca com o cheiro do dono. Para distração, o brinquedo recheável com a comida que ele gosta. Nenhum dos dois substitui o veterinário.",
+          "Remédio e calmante ficam de fora, sem marca, nome nem dose. Se o medo for intenso, procure o veterinário: essa escolha é dele, que conhece o seu cachorro."
+        ]
+      },
+      {
+        "heading": "Cupom EMCASA na Petz",
+        "paragraphs": [
+          "O cupom EMCASA dá 10% OFF no site e no app da Petz. Ele não soma com promoção: num item em oferta, a sacola fica com o desconto maior. Também não soma com a Assinatura Petz, e os preços de assinante que aparecem nas fichas são outra conta. Cole o código no campo “Digite seu cupom” da sacola, antes de finalizar.",
+          "As regras do código estão no [cupom Petz](/cupons/petz), e o passo a passo na sacola, em [como usar o EMCASA na Petz](/reviews/cupom-petz-como-usar)."
+        ]
+      },
+      {
+        "heading": "Qual escolher",
+        "paragraphs": [
+          "Para cachorro pequeno, a Griff Dog é a toca que a ficha indica para o porte; a Ideal tem tamanho P e G, e o G é o único com medida para cachorro maior. Dos recheáveis, o Osso é o menor e o mais barato; os dois são tapetes de lamber, para petisco cremoso ou líquido, não para ração seca. Se ele já reagiu aos fogos com desespero, tentativa de fuga ou convulsão, veja o veterinário antes de comprar."
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "O que fazer com cachorro com medo de fogos? Ambiente fechado que abafe o som, identificação com telefone, toca com o cheiro do dono e, se o medo for intenso, o veterinário.",
+          "Qual é o cupom da Petz? O EMCASA, com 10% OFF nos itens sem oferta maior, e ele não soma com a Assinatura Petz.",
+          "Tem remédio para acalmar cachorro com medo de fogos? Converse com o veterinário antes de dar um calmante ao cão. O CRMV-SP orienta usar calmante só em último caso e com acompanhamento profissional.",
+          "A Petz vende abafador de som para cachorro? Não encontramos abafador nem colete no catálogo da Petz que consultamos. Para a noite de fogos, a loja tem toca e brinquedo recheável.",
+          "Qual toca para cachorro com medo? A Ideal tem medidas de P e G na ficha; a Griff Dog Bola é indicada na ficha para porte pequeno e tem zíper para tirar o enchimento."
+        ]
+      }
+    ],
+    "pros": [],
+    "cons": [],
+    "decision": {
+      "takeIf": [
+        "Você tem um cachorro que se assusta com barulho e quer um refúgio fechado para a noite de fogos.",
+        "Você quer ter um brinquedo recheável pronto para a hora de maior barulho, como o CFMV sugere."
+      ],
+      "skipIf": [
+        "Seu cachorro já reagiu aos fogos com desespero, tentativa de fuga ou convulsão: veja o veterinário antes de comprar qualquer produto.",
+        "Você procura abafador de som ou colete: não encontramos nenhum dos dois no catálogo da Petz que consultamos."
+      ]
+    },
+    "cta": {
+      "text": "Entre pelo botão para abrir a loja da Cecília na Petz e cole o EMCASA no campo “Digite seu cupom” da sacola antes de finalizar.",
+      "label": "Ir para a Petz",
+      "url": "https://petz.com.br/parceiro/emcasa",
+      "sponsored": true
+    },
+    "coupon": "EMCASA",
+    "affiliate": "petz",
+    "editorialNote": "Podemos receber comissão pelo código EMCASA e pelos links. Ninguém da equipe usou os produtos com cachorro.",
+    "relatedArticles": [
+      {
+        "slug": "cupom-petz-como-usar"
+      },
+      {
+        "slug": "peitoral-cachorro"
+      },
+      {
+        "slug": "enxoval-filhote-cachorro-lista-com-preco"
+      },
+      {
+        "slug": "petz-entrega-expressa-ou-retirar-na-loja"
+      }
+    ]
+  },
+  {
+    "id": 1618,
+    "slug": "bolsas-arezzo-schutz-zz-mall",
+    "locale": "pt",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "publishedAt": "1 de dezembro de 2026",
+    "publishedAtISO": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "isNew": true,
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "imageAspectRatio": 1.7778,
+    "pros": [],
+    "cons": [],
+    "coupon": "ZZCUPOM43177",
+    "affiliate": "zz-mall",
+    "type": "Guia de Compra",
+    "title": "Bolsa Arezzo ou Schutz na ZZ Mall: linhas, material declarado e preço com o código",
+    "seoTitle": "Bolsa Arezzo ou Schutz? Preço na ZZ Mall com o código",
+    "description": "Linhas Arezzo e Schutz da ZZ Mall, o material que cada ficha declara, o que ela não traz e o preço de tabela, com a conta do ZZCUPOM43177 nas bolsas sem segundo preço.",
+    "metaDescription": "ZZCUPOM43177 dá até 15% OFF em bolsas Arezzo e Schutz na ZZ Mall, no campo Possui voucher da sacola. Veja as linhas, o material declarado e o preço.",
+    "image": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-hero-pt-v1.webp",
+    "imageAlt": "Bolsa hobo marrom tressê da Arezzo, tiracolo Arezzo marrom com corrente dourada e bolsa Schutz Essence marrom, em fotos oficiais da ZZ Mall, sobre a faixa verde da página.",
+    "cta": {
+      "text": "Abra a ZZ Mall pelo botão desta página, monte a sacola e, em “Possui voucher?”, digite ZZCUPOM43177 e clique em Aplicar antes de concluir a compra.",
+      "label": "Ir para a ZZ Mall",
+      "url": "https://zzmall.com.br/?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia",
+      "sponsored": true
+    },
+    "editorialNote": "Ninguém da equipe usou as bolsas: o texto segue as fichas da loja e o teste do código na sacola. Somos parceiros da ZZ Mall e podemos receber comissão pelo código e pelo link.",
+    "decision": {
+      "takeIf": [
+        "Você quer uma bolsa Arezzo ou Schutz da ZZ Mall com preço único na ficha: no teste, o código entrou na Emilly pequena, que tem preço único.",
+        "Você compra pelo preço de tabela da linha escolhida e não precisa de medida na ficha."
+      ],
+      "skipIf": [
+        "Você precisa de medida antes de comprar, porque só a Emilly pequena traz dimensões na ficha.",
+        "A bolsa que você quer tem segundo preço: nesse caso, o código pode não entrar nela."
+      ]
+    },
+    "relatedArticles": [
+      {
+        "slug": "cupom-zz-mall-como-usar"
+      },
+      {
+        "slug": "zz-mall-e-boa"
+      },
+      {
+        "slug": "cupom-arezzo-schutz-vans-zz-mall"
+      }
+    ],
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "Na ZZ Mall, as bolsas Arezzo deste guia vão de R$ 399,90 a R$ 1.179,90 e as Schutz Essence, de R$ 590,00 a R$ 790,00, no preço de tabela. O ZZCUPOM43177, no campo “Possui voucher?” da sacola, dá até 15% OFF; em bolsa com segundo preço, depende da peça. Só uma ficha traz medida: veja abaixo o que conferir."
+        ]
+      },
+      {
+        "heading": "Como o código entra na sacola",
+        "paragraphs": [
+          "Depois de adicionar a bolsa, clique em “Possui voucher?”, digite ZZCUPOM43177 e clique em Aplicar. A sacola mostra “Voucher aplicado: ZZCUPOM43177” e, em cada peça que recebeu o desconto, um aviso com a porcentagem.",
+          "No teste de 1º/12, o ZZCUPOM43177 tirou 15% nas peças em que foi aplicado. Entre as remarcadas, uma bolsa Schutz recebeu o desconto e uma sandália Arezzo ficou de fora. Confira a linha de cada peça na sacola.",
+          "O passo a passo completo, com a regra do produto remarcado, está no [guia do ZZCUPOM43177](/reviews/cupom-zz-mall-como-usar)."
+        ]
+      },
+      {
+        "heading": "Arezzo na ZZ Mall: as linhas",
+        "paragraphs": [
+          "As bolsas Arezzo deste guia vêm em três formatos na ZZ Mall: hobo, tote e tiracolo. Fichas lidas em 01/12; a tabela tem uma linha por modelo e as cores que cada ficha mostra."
+        ],
+        "comparisonTable": {
+          "caption": "Preço de tabela de cada ficha. A última coluna mostra se a ficha tem segundo preço.",
+          "headers": [
+            "Linha",
+            "Cores lidas",
+            "Preço de tabela",
+            "Segundo preço na ficha"
+          ],
+          "rows": [
+            [
+              "Hobo grande tressê",
+              "Marrom (duas fichas), preta e verde",
+              "R$ 559,90 a R$ 599,90",
+              "Marrom: uma ficha tem e outra não; preta: tem; verde: não tem"
+            ],
+            [
+              "Hobo grande",
+              "Vermelha, branca, marrom e preta",
+              "R$ 469,90 a R$ 489,90",
+              "Vermelha: não tem; branca, marrom e preta: têm"
+            ],
+            [
+              "Tote waves grande",
+              "Off-white, marrom e preta",
+              "R$ 599,90",
+              "Tem em todas"
+            ],
+            [
+              "Tote matelassê grande, com alça tiracolo",
+              "Marrom",
+              "R$ 599,90",
+              "Tem"
+            ],
+            [
+              "Tiracolo de couro, média corrente dourada",
+              "Marrom, cinza e preta",
+              "R$ 1.179,90",
+              "Marrom e preta: têm; cinza: não tem"
+            ],
+            [
+              "Tiracolo Emilly pequena",
+              "Preta",
+              "R$ 399,90",
+              "Não tem"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "A hobo tressê marrom aparece em duas fichas: uma de R$ 559,90, com segundo preço, e outra de R$ 599,90, sem. Confira a referência da bolsa que você escolheu, porque a cor sozinha não diz qual é o preço nem se ela tem tarja. A listagem também tem um tiracolo de couro com metal dourado, de R$ 1.199,90. Ele é outra referência e não entra na tabela."
+        ]
+      },
+      {
+        "heading": "Material e medida: só o que a ficha diz",
+        "paragraphs": [
+          "Couro, só no tiracolo de corrente dourada (marrom, cinza e preta). A Emilly traz “Outro Material”, e os hobos e totes não dizem o material: a ficha descreve o acabamento, como o tressê, o matelassê e as costuras marcadas.",
+          "Sobre medida, a maior parte das fichas lidas não traz altura, largura nem profundidade. A exceção é a Emilly pequena, com “Dimensões: 22X8X15 cm”, sem a ficha dizer qual número é cada medida."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-emilly-pequena-pt-v1.webp",
+            "alt": "Bolsa tiracolo preta Emilly pequena, da Arezzo, em foto oficial da ficha da ZZ Mall",
+            "caption": "Foto oficial da ficha da ZZ Mall. A ficha traz “Dimensões: 22X8X15 cm”.",
+            "objectFit": "contain",
+            "aspectRatio": 0.7407
+          }
+        ],
+        "postParagraphs": [
+          "“Grande”, “média” e “pequena” são nomes que a loja dá aos modelos. Leia a medida na ficha; onde ela não existe, pergunte a medida ao atendimento antes de comprar."
+        ]
+      },
+      {
+        "heading": "Schutz na ZZ Mall: a linha Essence",
+        "paragraphs": [
+          "Da Schutz, este guia cobre a linha Essence: duas Shopping, marrom e preta, a R$ 790,00 cada, e uma Tote Média preta, a R$ 590,00.",
+          "As três fichas não trazem material nem medida. A Schutz tem outras linhas de bolsa no site, como a Abby; o preço delas está na ficha de cada uma."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-schutz-tote-media-pt-v1.webp",
+            "alt": "Bolsa tote média Schutz Essence preta, em foto oficial da ficha da ZZ Mall",
+            "caption": "Foto oficial da ficha da ZZ Mall. A ficha não traz material nem medida.",
+            "objectFit": "contain",
+            "aspectRatio": 0.6878
+          }
+        ]
+      },
+      {
+        "heading": "Original: o que a loja afirma",
+        "paragraphs": [
+          "A loja informa que vende produtos oficiais das marcas do grupo, e o rodapé das fichas lista Arezzo, Schutz, Vans, Anacapri, Brizza, Alexandre Birman e Vicenza. A ficha da bolsa traz “Vendido e entregue por ZZ MALL”."
+        ]
+      },
+      {
+        "heading": "Preço com o código: a conta",
+        "paragraphs": [
+          "Conta nossa, com 15% sobre o preço de tabela, só nas bolsas de preço único. Bolsa com segundo preço fica fora da conta: nela, o código depende da peça, e a linha aparece na sacola.",
+          "No teste da sacola, a Emilly pequena foi de R$ 399,90 para R$ 339,92. Esse é o valor da sacola, não da conta. As faixas estão na tabela de presente."
+        ]
+      },
+      {
+        "heading": "Para dar de presente de Natal",
+        "paragraphs": [
+          "Os sete dias para pedir devolução por desistência contam da entrega do pedido, mesmo que você só dê o presente no Natal.",
+          "Para presente, dá para escolher pela faixa de preço: até R$ 600 ficam os hobos Arezzo de preço único, a Emilly e a tote Schutz; a tiracolo de couro passa de R$ 1.000 mesmo com o código. Bolsa com segundo preço fica fora da conta, e o total certo sai na sacola."
+        ],
+        "comparisonTable": {
+          "caption": "Faixas pelo preço de tabela das bolsas sem segundo preço, com 15% do código.",
+          "headers": [
+            "Faixa",
+            "Bolsas lidas sem segundo preço",
+            "Com o código"
+          ],
+          "rows": [
+            [
+              "Até R$ 600",
+              "Hobos grandes Arezzo sem segundo preço, de R$ 489,90 a R$ 599,90, Emilly pequena (R$ 399,90) e tote média Schutz Essence (R$ 590,00)",
+              "De R$ 416,42 a R$ 509,92; a tote Schutz sai por R$ 501,50; a Emilly, na sacola (ver acima)"
+            ],
+            [
+              "De R$ 600 a R$ 900",
+              "Shopping Schutz Essence marrom e preta (R$ 790,00)",
+              "R$ 671,50"
+            ],
+            [
+              "Acima de R$ 900",
+              "Tiracolo Arezzo cinza de couro (R$ 1.179,90)",
+              "R$ 1.002,92"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "A entrega aparece na sacola, depois do CEP. Compare a data que ela mostra com o dia em que a bolsa precisa estar com quem vai ganhá-la."
+        ]
+      },
+      {
+        "heading": "Bolsa com segundo preço: o código pode não entrar",
+        "paragraphs": [
+          "Algumas bolsas mostram, na ficha e na vitrine, um segundo preço menor com a tarja de desconto. A ficha não diz se esse preço é remarcação; quem decide é a sacola. Etiqueta de campanha sem segundo preço não muda nada: no teste, a peça com “até 40% OFF” e preço único levou os 15%.",
+          "No teste, a Schutz Abby Shoulder Grande, com tarja de -30%, levou os 15% do código sobre o preço já reduzido."
+        ],
+        "postParagraphs": [
+          "Para conferir, abra a bolsa na sacola e veja se o aviso de desconto aparece embaixo dela. Se não aparecer, o código não entrou nessa peça."
+        ]
+      },
+      {
+        "heading": "Frete e troca",
+        "paragraphs": [
+          "O frete e o prazo saem na sacola, pelo CEP, depois que você adiciona a bolsa. A ficha da bolsa não traz valor de frete.",
+          "Pela central da loja, a ZZ Mall só troca por defeito, em até 90 dias do recebimento. Se você desistir da bolsa, a devolução vale em até 7 dias corridos depois do recebimento, com reembolso ou crédito na loja."
+        ]
+      },
+      {
+        "heading": "Se o código não entrar",
+        "paragraphs": [
+          "Se a sacola não mostrar “Voucher aplicado”, o código não entrou: confira a digitação, sem espaço. Se a peça com segundo preço não mostra o aviso de desconto, o código ficou de fora dela. O app da ZZ Mall não foi testado. O código e as regras estão em [cupom ZZ Mall](/cupons/zz-mall)."
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Qual é o cupom da ZZ Mall? É o ZZCUPOM43177, com até 15% OFF. Ele vai no campo “Possui voucher?” da sacola, e o desconto aparece em cada peça antes do pagamento.",
+          "A bolsa Arezzo da ZZ Mall é original? A ficha diz “Vendido e entregue por ZZ MALL”, e o rodapé lista a Arezzo entre as marcas do grupo. Só isso a página informa.",
+          "O cupom vale em bolsa em promoção? Depende da bolsa. Com segundo preço, a sacola mostra, na linha da peça, se o desconto entrou.",
+          "Quanto fica a bolsa Arezzo com o código? Com 15%, a tiracolo cinza de R$ 1.179,90, de preço único, fica perto de R$ 1.000. A conta de cada linha está em “Preço com o código”.",
+          "A ZZ Mall tem frete grátis para bolsa? O valor do frete e o prazo aparecem na sacola, depois do CEP. Confira ali antes de pagar.",
+          "Quais são os tamanhos das bolsas Arezzo na ZZ Mall? A loja usa os nomes grande, média e pequena. Só a Emilly pequena traz medida na ficha: 22 x 8 x 15 cm."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1617,
+    "slug": "sandalia-reveillon-arezzo-schutz-zz-mall",
+    "locale": "pt",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "publishedAt": "1 de dezembro de 2026",
+    "publishedAtISO": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "isNew": true,
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "coupon": "ZZCUPOM43177",
+    "affiliate": "zz-mall",
+    "type": "Guia de Compra",
+    "title": "Sandália para o réveillon na ZZ Mall: branca, dourada, prata e rasteira, com preço e código",
+    "seoTitle": "Sandália de réveillon na ZZ Mall: cor, salto e preço",
+    "description": "Sandálias brancas, douradas, prateadas e rasteiras da Arezzo e da Schutz na ZZ Mall: preço de tabela, material e altura que a loja informa, e o que o código tira.",
+    "metaDescription": "ZZCUPOM43177 dá até 15% OFF em sandálias brancas, douradas, prateadas e rasteiras da Arezzo e da Schutz na ZZ Mall, no preço de tabela.",
+    "image": "/images/reviews/zz-mall/sandalia-reveillon-arezzo-schutz-zz-mall-hero-pt-v2.webp",
+    "imageAlt": "Três sandálias da ZZ Mall em fotos da loja, sobre fundo branco: dourada de salto bloco, branca de salto alto e prateada de tiras com strass. Faixa verde com o título Sandálias para o réveillon e o código ZZCUPOM43177.",
+    "cta": {
+      "text": "Abra a ZZ Mall pelo botão desta página, monte a sacola e, em “Possui voucher?”, digite ZZCUPOM43177 e clique em Aplicar antes de concluir a compra.",
+      "label": "Ir para a ZZ Mall",
+      "url": "https://zzmall.com.br/?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia",
+      "sponsored": true
+    },
+    "editorialNote": "Teste do código na sacola do site da ZZ Mall, sem concluir a compra. Ninguém usou as sandálias. Somos parceiros da ZZ Mall e podemos receber comissão.",
+    "decision": {
+      "takeIf": [
+        "Você quer sandália de salto ou rasteira de Arezzo ou Schutz para a noite, em branca, dourada ou prata, e prefere comprar num só site com o código.",
+        "A altura do salto pesa na escolha e a página traz o número, como nos modelos dourados e na prata de salto fino com 11 cm."
+      ],
+      "skipIf": [
+        "Precisa de material ou de altura em todos os modelos: a página não traz a altura em 8 dos 12 modelos.",
+        "A peça que você quer tem segundo preço na sacola e o código não entra nela."
+      ]
+    },
+    "relatedArticles": [
+      {
+        "slug": "cupom-zz-mall-como-usar"
+      },
+      {
+        "slug": "zz-mall-e-boa"
+      },
+      {
+        "slug": "cupom-arezzo-schutz-vans-zz-mall"
+      },
+      {
+        "slug": "zz-mall-reclame-aqui-nota-reputacao"
+      },
+      {
+        "slug": "look-natal-reveillon-2026-clea-store"
+      }
+    ],
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "Na ZZ Mall, sandálias Arezzo e Schutz para o réveillon vão de R$ 239,90 a R$ 850,00 no preço de tabela. O ZZCUPOM43177 entra no campo “Possui voucher?” da sacola e tira até 15% em peça com preço de tabela. Em peça com segundo preço, o desconto muda de uma para outra; confira cada linha na sacola."
+        ]
+      },
+      {
+        "heading": "Doze modelos em quatro grupos",
+        "paragraphs": [
+          "O código fica na [página do cupom ZZ Mall](/cupons/zz-mall). São 12 modelos de Arezzo e Schutz, três por grupo; a loja tem outras sandálias além dessas."
+        ]
+      },
+      {
+        "heading": "Branca: salto bloco, salto alto e meia-pata",
+        "paragraphs": [
+          "A Isabelli tem salto alto bloco; a sandália de tiras tem salto bloco. A Arlene, da Schutz, é meia-pata, e a descrição da loja a traz com salto bloco também. As três são brancas; o que muda é o salto e o preço."
+        ],
+        "comparisonTable": {
+          "caption": "Material e altura, como estão na página de cada modelo",
+          "headers": [
+            "Modelo",
+            "Marca",
+            "Material",
+            "Altura do salto"
+          ],
+          "rows": [
+            [
+              "Sandália Branca Couro Salto Alto Bloco Isabelli",
+              "Arezzo",
+              "Couro",
+              "Não informada"
+            ],
+            [
+              "Sandália Branca Couro Salto Bloco Tiras",
+              "Arezzo",
+              "Couro",
+              "Não informada"
+            ],
+            [
+              "Sandália Schutz Meia-Pata Arlene Couro Branca",
+              "Schutz",
+              "Não informado (o nome diz couro)",
+              "Não informada"
+            ]
+          ]
+        },
+        "image": {
+          "src": "/images/reviews/zz-mall/sandalia-branca-salto-bloco-tiras-arezzo-zz-mall.webp",
+          "alt": "Sandália Arezzo branca de tiras e salto bloco, em foto oficial da ZZ Mall",
+          "caption": "Foto oficial da ZZ Mall, do modelo de tiras com salto bloco.",
+          "objectFit": "portrait",
+          "aspectRatio": 0.7407
+        }
+      },
+      {
+        "heading": "Dourada: Lizard, strass e Keefa",
+        "paragraphs": [
+          "A dourada tem a Lizard, de salto médio bloco, a Strass, de salto médio fino, e a Keefa, da Schutz, meia-pata com salto grosso. Das três, só a Keefa declara couro no campo de material. A Lizard declara multimaterial, e a Strass deixa o campo vazio.",
+          "Para quem compara altura, este é o grupo em que todos os modelos trazem o número na página. Quem quer o salto mais baixo do grupo fica com a Lizard, de 6 cm; a Keefa é a mais alta."
+        ],
+        "comparisonTable": {
+          "caption": "Material e altura, como estão na página de cada modelo",
+          "headers": [
+            "Modelo",
+            "Marca",
+            "Material",
+            "Altura do salto"
+          ],
+          "rows": [
+            [
+              "Sandália Dourada Lizard Salto Médio Bloco",
+              "Arezzo",
+              "Multimaterial",
+              "6 cm"
+            ],
+            [
+              "Sandália Dourada Salto Médio Fino Strass",
+              "Arezzo",
+              "Não informado",
+              "8 cm"
+            ],
+            [
+              "Sandália Keefa Meia Pata Couro Dourada",
+              "Schutz",
+              "Couro",
+              "10,5 cm"
+            ]
+          ]
+        },
+        "image": {
+          "src": "/images/reviews/zz-mall/sandalia-dourada-strass-arezzo-zz-mall.webp",
+          "alt": "Sandália Arezzo dourada de salto médio fino com strass, em foto oficial da ZZ Mall",
+          "caption": "Foto oficial da ZZ Mall, do modelo dourado com strass.",
+          "objectFit": "portrait",
+          "aspectRatio": 0.7407
+        }
+      },
+      {
+        "heading": "Prata: tira única, strass e salto baixo",
+        "paragraphs": [
+          "A prata junta três formatos. A Tira Única da Arezzo tem salto fino e não traz altura. A Strass de tira curva, também da Arezzo, é a única prata com a altura preenchida na página. A Schutz de bico quadrado é de salto baixo, pelo nome.",
+          "Quem prefere salto baixo fica com a Schutz. Quem quer salto fino tem as duas Arezzo, e a de tira curva é a que mostra a altura."
+        ],
+        "comparisonTable": {
+          "caption": "Material e altura, como estão na página de cada modelo",
+          "headers": [
+            "Modelo",
+            "Marca",
+            "Material",
+            "Altura do salto"
+          ],
+          "rows": [
+            [
+              "Sandália Prateada Salto Fino Tira Única",
+              "Arezzo",
+              "Não informado",
+              "Não informada"
+            ],
+            [
+              "Sandália Prateada Strass Salto Fino Tira Curva",
+              "Arezzo",
+              "Multimaterial",
+              "11 cm"
+            ],
+            [
+              "Sandália Schutz Salto Baixo Bico Quadrado Couro Prata",
+              "Schutz",
+              "Não informado (o nome diz couro)",
+              "Não informada"
+            ]
+          ]
+        },
+        "image": {
+          "src": "/images/reviews/zz-mall/sandalia-prata-salto-baixo-schutz-zz-mall.webp",
+          "alt": "Sandália Schutz prata de salto baixo e bico quadrado, em foto oficial da ZZ Mall",
+          "caption": "Foto oficial da ZZ Mall, do modelo prata de salto baixo.",
+          "objectFit": "portrait",
+          "aspectRatio": 0.6875
+        }
+      },
+      {
+        "heading": "Rasteira: sem altura de salto",
+        "paragraphs": [
+          "Os três modelos de rasteira não trazem altura de salto na página. A Arezzo branca e a prateada com pedrarias são rasteiras pelo nome. A prateada diz “salto rasteiro” na descrição, e a Schutz dourada tem pedras na tira.",
+          "Entre as douradas, a Lizard tem o salto mais baixo com altura informada, de 6 cm. Se prefere rasteira, há opções branca, prateada e dourada."
+        ],
+        "comparisonTable": {
+          "caption": "Material e altura, como estão na página de cada modelo",
+          "headers": [
+            "Modelo",
+            "Marca",
+            "Material",
+            "Altura do salto"
+          ],
+          "rows": [
+            [
+              "Sandália Rasteira Branca Couro Bico Redondo",
+              "Arezzo",
+              "Não informado (o nome diz couro)",
+              "Não informada"
+            ],
+            [
+              "Sandália Rasteira Prateada Bico Redondo Pedrarias",
+              "Arezzo",
+              "Não informado",
+              "Não informada"
+            ],
+            [
+              "Sandália Rasteira Bico Redondo Pedras Dourada",
+              "Schutz",
+              "Multimaterial",
+              "Não informada"
+            ]
+          ]
+        },
+        "image": {
+          "src": "/images/reviews/zz-mall/sandalia-rasteira-dourada-schutz-zz-mall.webp",
+          "alt": "Sandália Schutz rasteira dourada com pedras, em foto oficial da ZZ Mall",
+          "caption": "Foto oficial da ZZ Mall, do modelo rasteiro dourado com pedras.",
+          "objectFit": "portrait",
+          "aspectRatio": 0.6875
+        }
+      },
+      {
+        "heading": "Material e altura: o que a página informa",
+        "paragraphs": [
+          "A loja informa material e altura em campos próprios, e nem todos vêm preenchidos. Nas 12 páginas, seis modelos deixam o material vazio, e oito trazem a altura zerada. Quando o nome diz couro e o campo vem vazio, a tabela mostra as duas coisas.",
+          "A loja não informa largura nem medida da tira nessas páginas."
+        ]
+      },
+      {
+        "heading": "Preço com o código: a conta de 15%",
+        "paragraphs": [
+          "Conta nossa: 15% sobre o preço exibido. Na sacola, a Isabelli saiu por R$ 305,92 e a Lizard, por R$ 288,92; esses dois valores são do carrinho. Os outros são a conta, e os centavos podem sair um a mais ou a menos na sacola."
+        ],
+        "comparisonTable": {
+          "caption": "Preço exibido na página de cada modelo e o valor com o código",
+          "headers": [
+            "Modelo",
+            "Preço exibido",
+            "Com o código (15%)"
+          ],
+          "rows": [
+            [
+              "Isabelli, Arezzo, branca",
+              "R$ 359,90",
+              "R$ 305,92 (visto na sacola)"
+            ],
+            [
+              "Salto bloco com tiras, Arezzo, branca",
+              "R$ 379,90",
+              "R$ 322,92"
+            ],
+            [
+              "Arlene, Schutz, branca",
+              "R$ 850,00",
+              "R$ 722,50"
+            ],
+            [
+              "Lizard, Arezzo, dourada",
+              "R$ 339,90",
+              "R$ 288,92 (visto na sacola)"
+            ],
+            [
+              "Strass, Arezzo, dourada",
+              "R$ 399,90",
+              "R$ 339,92"
+            ],
+            [
+              "Keefa, Schutz, dourada",
+              "R$ 690,00",
+              "R$ 586,50"
+            ],
+            [
+              "Tira Única, Arezzo, prata",
+              "R$ 339,90",
+              "R$ 288,92"
+            ],
+            [
+              "Strass de tira curva, Arezzo, prata",
+              "R$ 399,90",
+              "R$ 339,92"
+            ],
+            [
+              "Salto baixo, Schutz, prata",
+              "R$ 590,00",
+              "R$ 501,50"
+            ],
+            [
+              "Rasteira branca, Arezzo",
+              "R$ 239,90",
+              "R$ 203,92"
+            ],
+            [
+              "Rasteira prateada com pedrarias, Arezzo",
+              "R$ 399,90",
+              "R$ 339,92"
+            ],
+            [
+              "Rasteira dourada com pedras, Schutz",
+              "R$ 490,00",
+              "R$ 416,50"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Segundo preço: o desconto depende da peça",
+        "paragraphs": [
+          "Nenhuma das 12 sandálias mostra segundo preço. A etiqueta “até 40% OFF”, que aparece em várias delas, não tira o código: a Lizard tem a etiqueta e levou os 15% na sacola.",
+          "Com segundo preço, muda de uma peça para outra. No teste de 1º/12, o ZZCUPOM43177 tirou 15% nas peças em que foi aplicado. Entre as remarcadas, uma bolsa Schutz recebeu o desconto e uma sandália Arezzo ficou de fora. Confira a linha de cada peça na sacola."
+        ]
+      },
+      {
+        "heading": "Como aplicar o código na sacola",
+        "bullets": [
+          "**Monte a sacola.** Escolha a peça e o número, e clique em Adicionar à sacola.",
+          "**Abra o campo do voucher.** Na sacola, clique em “Possui voucher?”.",
+          "**Digite o código.** Escreva ZZCUPOM43177 e clique em Aplicar. A sacola mostra “Voucher aplicado”.",
+          "**Confira cada peça.** Veja a linha de desconto e o preço novo de cada item antes de concluir a compra."
+        ],
+        "postParagraphs": [
+          "Mesmo chegando pelo botão desta página, digite o código na sacola. O passo a passo com a sacola aparece no [guia do cupom ZZ Mall](/reviews/cupom-zz-mall-como-usar)."
+        ]
+      },
+      {
+        "heading": "Frete e troca",
+        "paragraphs": [
+          "O frete e o prazo saem pelo CEP, na sacola.",
+          "A central de trocas diz que a troca por outro produto ficou desabilitada, exceto em caso de defeito, com prazo de 90 dias do recebimento. Para os outros motivos, a devolução vale em até 7 dias corridos depois do recebimento, com reembolso ou crédito na loja, e pede nota fiscal. Fora do defeito, o tamanho não se troca: confira a numeração antes de concluir."
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Qual é o cupom da ZZ Mall? É o ZZCUPOM43177, que tira até 15% em peça com preço de tabela. Ele entra no campo “Possui voucher?” da sacola.",
+          "A sandália da ZZ Mall tem a altura do salto informada? Só em parte dos modelos: o capítulo de material e altura diz quais trazem o número e quais deixam o campo zerado.",
+          "O cupom vale em sandália em promoção? Vale na peça com preço de tabela. Se a sandália tiver segundo preço, o desconto depende da peça, e a sacola mostra o valor antes de pagar.",
+          "Quanto fica a sandália com o cupom ZZCUPOM43177? Até 15% sobre o preço exibido, e a tabela do capítulo de preço traz a conta de cada modelo.",
+          "A ZZ Mall tem frete grátis para sandália? O frete e o prazo saem pelo CEP, na sacola. Este texto não conferiu o valor do frete."
+        ],
+        "postParagraphs": [
+          "Para um look completo na mesma noite, o [look de réveillon da Cléa Store](/reviews/look-natal-reveillon-2026-clea-store) mostra roupa de festa. Sobre a loja em si, veja [se a ZZ Mall é confiável](/reviews/zz-mall-e-boa)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1615,
+    "slug": "maquiagem-natal-reveillon-oceane-biobio",
+    "locale": "pt",
+    "title": "Maquiagem para o Natal e o réveillon: pele e iluminado com Océane e BioBio",
+    "seoTitle": "Maquiagem de festas: pele e iluminado com Océane e BioBio",
+    "type": "Guia de Maquiagem",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "Base com FPS, fixador e iluminador para o Natal e o réveillon, com o que cada ficha da Océane e da BioBio declara sobre proteção, fixação e calor, sem prometer o que não diz.",
+    "metaDescription": "Maquiagem para festas com Océane (10% com EMCASA) e BioBio (10% com EMCASABIOBIO): base, fixador, iluminador e o que cada ficha declara.",
+    "publishedAt": "1 de dezembro de 2026",
+    "publishedAtISO": "2026-12-01",
+    "draft": false,
+    "isNew": true,
+    "image": "/images/reviews/maquiagem-natal/maquiagem-natal-reveillon-oceane-biobio-capa.webp",
+    "imageAlt": "Três produtos sobre fundo branco, a Skin Tint da Océane, a base em bastão da BioBio e o iluminador Golden Glow da Océane, com os logos das duas lojas e o título “Maquiagem de festas” na faixa verde.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "decision": {
+      "takeIf": [
+        "Você quer base, fixador e iluminado para a festa e prefere comprar na Océane, com o EMCASA e 10% no pedido.",
+        "Você quer FPS na própria base e um protetor mineral, sem precisar de iluminado: a BioBio tem base em bastão com FPS 33 e protetor mineral FPS 30."
+      ],
+      "skipIf": [
+        "A dúvida é o calor: nenhuma ficha de base ou de pó diz que a maquiagem aguenta, então o teste no dia pesa mais que o nome do produto.",
+        "Você procura iluminador: neste guia ele vem só da Océane."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "affiliate": [
+      "oceane",
+      "biobio"
+    ],
+    "editorialNote": "Podemos receber comissão pelos códigos e pelos links da Océane e da BioBio. Ninguém da equipe usou os produtos.",
+    "relatedArticles": [
+      {
+        "slug": "base-biobio-bastao-cores"
+      },
+      {
+        "slug": "protetor-solar-biobio-e-bom"
+      },
+      {
+        "slug": "bbs-biobio-blush-batom-sombra-fps-63"
+      },
+      {
+        "slug": "oceane-e-boa"
+      },
+      {
+        "slug": "biobio-ou-ollie"
+      },
+      {
+        "slug": "look-natal-reveillon-2026-clea-store"
+      }
+    ],
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "Base e protetor estão na Océane e na BioBio; iluminador, só na Océane. EMCASA dá 10% na Océane e EMCASABIOBIO dá 10% na BioBio. O protetor FPS 70 da Océane declara resistência à água e ao suor, e o protetor mineral FPS 30 da BioBio pede reaplicação depois de suar. Nenhuma base promete aguentar o calor."
+        ]
+      },
+      {
+        "heading": "Festa, pele e tom: o que decide a base",
+        "paragraphs": [
+          "O tom da pele decide a base antes do nome da linha. Nas duas lojas, é na ficha de cada produto que se confere o tom antes de pagar.",
+          "Na Océane, a Skin Tint FPS 30 tem ficha própria para cada tom, e o site tem o recurso “descubra seu tom”. A BioBio vende a base em bastão em seis tons. O link de cada produto leva à lista de tons."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/maquiagem-natal/maquiagem-natal-base-oceane-skin-tint-400m.webp",
+            "alt": "Frasco de 30 ml da Skin Tint FPS 30 da Océane, na cor 400m, com conta-gotas ao lado, em imagem oficial do produto",
+            "caption": "Skin Tint FPS 30, tom 400m, 30 ml. Imagem: Océane.",
+            "href": "https://www.oceane.com.br/base-fluida-com-protecao-fps-30-skin-tint-400m-oceane-edition-30ml-ap2001301co032f/p?utmi_pc=emcasa",
+            "objectFit": "square",
+            "aspectRatio": 1,
+            "store": "oceane"
+          }
+        ]
+      },
+      {
+        "heading": "Pele para a festa: base, protetor e pó",
+        "paragraphs": [
+          "A base com cor e o protetor entram na mesma rotina de festa. A Océane tem a Skin Tint, com FPS 30, e um protetor sem cor com FPS 70. A BioBio tem a base em bastão com FPS 33, um protetor mineral com FPS 30 e um pó com FPS 42."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/biobio/base-biobio-bastao-cores-bastao.webp",
+            "alt": "Base em bastão da BioBio com protetor FPS 33, em embalagem branca com o nome da marca em laranja",
+            "caption": "Base em bastão FPS 33, 14 g. Imagem: BioBio.",
+            "href": "https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33",
+            "objectFit": "square",
+            "aspectRatio": 1,
+            "store": "biobio"
+          }
+        ],
+        "comparisonTable": {
+          "caption": "Preço exibido na leitura; não usamos o preço riscado. O que está entre aspas vem da ficha ou da página da loja.",
+          "headers": [
+            "Produto",
+            "Loja",
+            "Preço exibido",
+            "O que a ficha diz"
+          ],
+          "rows": [
+            [
+              "Skin Tint FPS 30, 30 ml, tom 400m",
+              "Océane",
+              "R$ 49,90",
+              "“acabamento natural”; “cobertura leve, mas que também é ótima para construir camadas”"
+            ],
+            [
+              "Cushion Foundation 12 g, semi-matte, tom 60",
+              "Océane",
+              "R$ 59,90",
+              "“acabamento semi-matte”; “fixação duradoura”"
+            ],
+            [
+              "Protetor Solar Facial FPS 70, Daily Sunscreen, 40 g",
+              "Océane",
+              "R$ 48,90",
+              "“altamente resistente à água e ao suor”; vegano e incolor"
+            ],
+            [
+              "Base Multifuncional em Bastão com Protetor FPS 33, 14 g",
+              "BioBio",
+              "R$ 109,90",
+              "“FPS 33 e UVA 25”; “Toque seco”"
+            ],
+            [
+              "Protetor Solar 100% Físico e Mineral FPS 30, 50 g",
+              "BioBio",
+              "R$ 111,92",
+              "“FPS 30 e UVA 16”; “Toque seco”"
+            ],
+            [
+              "Pó Compacto Translúcido Retouch My Glam, 8 g",
+              "Océane",
+              "R$ 69,90",
+              "“matifica e controla a oleosidade”; “maquiagem blindada que dura muito tempo”"
+            ],
+            [
+              "Pó Translúcido Facial Sunnature FPS 42",
+              "BioBio",
+              "R$ 114,31",
+              "Na página da base, a loja diz que ele “reaplica a proteção sem desmanchar a maquiagem”"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "A Skin Tint já traz FPS 30, mas a própria ficha diz que ela não substitui o protetor: o protetor vai antes, e a base na hora de maquiar. O FPS 70 da Océane tem toque seco, “ideal para aplicar a maquiagem em seguida”. Na BioBio, a página do protetor diz que ele pode ir sob a maquiagem: “Sim. Ele funciona como primer: aplique, espere secar e siga com a maquiagem.”",
+          "A base em bastão da BioBio serve para quem quer FPS na própria base. A página recomenda finalizar com pó para ajudar a fixar, e diz que o pó FPS 42 reaplica a proteção por cima da make. Para os tons, veja [a base em bastão FPS 33](/reviews/base-biobio-bastao-cores); para o protetor, [o protetor solar da BioBio pelo rótulo](/reviews/protetor-solar-biobio-e-bom)."
+        ]
+      },
+      {
+        "heading": "Fixação: o que as fichas prometem",
+        "paragraphs": [
+          "Na Océane, o fixador tem a ficha mais direta. O Make Fix, de 50 ml a R$ 99,90, diz que “após a produção, ele fixa a maquiagem no lugar”, e pode ser usado antes da make, no preparo da pele. O primer Glow Skin Medium, a R$ 49,90, fala em “prolongar a durabilidade da maquiagem”: ele vai antes da base; o fixador vai depois.",
+          "As fichas falam em “por horas” e em “muito tempo”, sem dizer quantas horas. A Sombra Líquida Cobre Metalizada diz que “a make fica impecável por horas”, e o pó Retouch diz que a maquiagem fica “blindada” por muito tempo. Nenhuma delas promete que a maquiagem dura a noite toda."
+        ]
+      },
+      {
+        "heading": "Iluminado: só na Océane",
+        "paragraphs": [
+          "O iluminado fica com a Océane: bastão, líquido, gloss e sombra metalizada. Na tabela, a conta de um item com o EMCASA."
+        ],
+        "comparisonTable": {
+          "caption": "Conta nossa: 10% sobre o preço exibido de um item.",
+          "headers": [
+            "Produto",
+            "Preço exibido",
+            "Com 10%",
+            "O que a ficha diz"
+          ],
+          "rows": [
+            [
+              "Iluminador em bastão Shine Highlight Stick, Golden Glow, 8 g",
+              "R$ 59,90",
+              "R$ 53,91",
+              "“acabamento perolado”; “pode ser aplicado nos lábios, pálpebras e no colo”"
+            ],
+            [
+              "Iluminador em bastão Shine Highlight Stick, Sun Glow, 8 g",
+              "R$ 59,90",
+              "R$ 53,91",
+              "“fixação duradoura”; “acabamento perolado suave”"
+            ],
+            [
+              "Iluminador líquido Liquid Highlight Spotlight, 20 ml",
+              "R$ 73,90",
+              "R$ 66,51",
+              "“pigmentação intensa e durabilidade”; vegano"
+            ],
+            [
+              "Sombra líquida Cobre Metalizada, Liquid Eyeshadow Sheen, 4 g",
+              "R$ 29,90",
+              "R$ 26,91",
+              "“a make fica impecável por horas”"
+            ],
+            [
+              "Sombra líquida Rosa Metalizada, Liquid Eyeshadow Sparkle, 4 g",
+              "R$ 29,90",
+              "R$ 26,91",
+              "“acabamento metalizado”"
+            ],
+            [
+              "Brilho labial Glossy Me Rosé Pink, 4 g",
+              "R$ 39,90",
+              "R$ 35,91",
+              "“um toque de cintilância”"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Para o bastão, a ficha fala em “formato em bastão triangular” e em “ideal para realçar pontos estratégicos do rosto”. Para o líquido, a ficha diz que o produto é vegano, com textura leve e confortável."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/maquiagem-natal/maquiagem-natal-iluminador-oceane-golden-glow.webp",
+            "alt": "Iluminador em bastão Shine Highlight Stick Golden Glow da Océane, dourado, com a tampa ao lado, em imagem oficial do produto",
+            "caption": "Shine Highlight Stick, Golden Glow, 8 g. Imagem: Océane.",
+            "href": "https://www.oceane.com.br/iluminador-em-bastao-dourado-shine-highlight-stick-oceane-edition-golden-glow-8g-ap2001397co129f/p?utmi_pc=emcasa",
+            "objectFit": "square",
+            "aspectRatio": 1,
+            "store": "oceane"
+          }
+        ]
+      },
+      {
+        "heading": "Calor: o que as fichas dizem e o que não dizem",
+        "paragraphs": [
+          "A busca “maquiagem que não derrete” pergunta o que nenhuma ficha responde: se a maquiagem aguenta o calor. O protetor facial da Océane, com FPS 70, é “altamente resistente à água e ao suor”, e a ficha o indica “especialmente nos dias de calor intenso”. Isso fala do protetor, não da base nem do pó.",
+          "Já o protetor mineral FPS 30 da BioBio não é resistente à água nem ao suor: “Não. Reaplique sempre depois de suar ou de molhar o rosto.” Para quem precisa dessa resistência, a mesma página indica outro protetor da casa, o Sunnature Pro FPS 42.",
+          "O protetor FPS 70 da Océane declara resistência à água e ao suor. O protetor mineral FPS 30 da BioBio pede reaplicação depois de suar ou molhar o rosto. Base e pó não falam de calor. Se o calor preocupa, teste o conjunto no seu rosto, num dia quente, antes da festa."
+        ]
+      },
+      {
+        "heading": "Código e conta: uma loja de cada vez",
+        "paragraphs": [
+          "Cada código vale só na loja dele. Na Océane, o EMCASA dá 10% no pedido, no site e no aplicativo, para cliente novo e antigo. Na BioBio, o EMCASABIOBIO dá 10%, também para cliente novo e antigo. Confira o desconto no resumo do pedido antes de pagar.",
+          "Em conta de um item só, o pó FPS 42 da BioBio, de R$ 114,31, sai por R$ 102,88 com o código, e o Make Fix da Océane, de R$ 99,90, sai por R$ 89,91. Em combo “leve X” ou pedido com brinde, confira na sacola se o desconto continua aplicado. Para os dados da loja, veja [a Océane é boa?](/reviews/oceane-e-boa)."
+        ],
+        "comparisonTable": {
+          "headers": [
+            "Loja",
+            "Código",
+            "Desconto",
+            "Regras"
+          ],
+          "rows": [
+            [
+              "Océane",
+              "EMCASA",
+              "10%",
+              "[Cupom Océane](/cupons/oceane)"
+            ],
+            [
+              "BioBio",
+              "EMCASABIOBIO",
+              "10%",
+              "[Cupom BioBio](/cupons/biobio)"
+            ]
+          ]
+        },
+        "links": [
+          {
+            "label": "Ir para a Océane com o EMCASA",
+            "href": "https://www.oceane.com.br/?utmi_pc=emcasa",
+            "sponsored": true,
+            "store": "oceane"
+          },
+          {
+            "label": "Ir para a BioBio com o EMCASABIOBIO",
+            "href": "https://biobio.com.br/",
+            "sponsored": true,
+            "store": "biobio"
+          }
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Existe maquiagem que não derrete no calor? As fichas de base, pó e iluminador não dizem isso. O protetor FPS 70 da Océane declara resistência à água e ao suor. O protetor mineral FPS 30 da BioBio pede reaplicação depois de suar ou molhar o rosto.",
+          "O protetor da BioBio é resistente à água? Não, segundo a própria ficha: é preciso reaplicar depois de suar ou de molhar o rosto.",
+          "O código vale em kit? Na Océane, o EMCASA deu 10% em kit na simulação da sacola; em combo e em pedido com brinde, confira na sacola. As regras de cada loja estão em [cupom Océane](/cupons/oceane) e [cupom BioBio](/cupons/biobio).",
+          "Qual tom escolher se a pele é morena ou negra? Pelo tom da lista de cada loja: a Océane tem o recurso “descubra seu tom” no site, e a BioBio mostra os seis tons na página da base.",
+          "A Océane tem sombra metalizada? Tem: a Sheen, cobre, e a Sparkle, rosa; o preço está na tabela do iluminado."
+        ]
+      }
+    ]
   }
 ];
 

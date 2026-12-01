@@ -2436,6 +2436,9 @@ public/images/reviews/manteiga/manteiga-batida-processador.webp -text export-ign
 public/images/reviews/manteiga/manteiga-batida-resultado.webp -text export-ignore
 public/images/reviews/manteiga/manteiga-gordura-leite-ilustracao.webp -text export-ignore
 public/images/reviews/manteiga/minha-experiencia-manteiga-batida-aerada-capa-v2.webp -text export-ignore
+public/images/reviews/maquiagem-natal/maquiagem-natal-base-oceane-skin-tint-400m.webp -text export-ignore
+public/images/reviews/maquiagem-natal/maquiagem-natal-iluminador-oceane-golden-glow.webp -text export-ignore
+public/images/reviews/maquiagem-natal/maquiagem-natal-reveillon-oceane-biobio-capa.webp -text export-ignore
 public/images/reviews/max-titanium/bcaa-max-titanium-qual-escolher-411.webp -text export-ignore
 public/images/reviews/max-titanium/bcaa-max-titanium-qual-escolher-bcaa-2400-200-caps.webp -text export-ignore
 public/images/reviews/max-titanium/bcaa-max-titanium-qual-escolher-capa-v2.webp -text export-ignore
@@ -2683,6 +2686,7 @@ public/images/reviews/petz/black-friday-petz-banner-campanha.webp -text export-i
 public/images/reviews/petz/black-friday-petz-capa-v2.webp -text export-ignore
 public/images/reviews/petz/black-friday-petz-capa.webp -text export-ignore
 public/images/reviews/petz/black-friday-petz-sache-royal-canin-instinctive.webp -text export-ignore
+public/images/reviews/petz/cachorro-medo-de-fogos-reveillon-petz-capa.webp -text export-ignore
 public/images/reviews/petz/cupom-petz-como-usar-capa-v2.webp -text export-ignore
 public/images/reviews/petz/cupom-petz-como-usar-capa.webp -text export-ignore
 public/images/reviews/petz/cupom-petz-como-usar-royal-canin-maxi.webp -text export-ignore
@@ -2724,6 +2728,10 @@ public/images/reviews/petz/petz-reclame-aqui-golden-formula-mini-bits.webp -text
 public/images/reviews/petz/petz-reclame-aqui-nota-reputacao-capa-v2.webp -text export-ignore
 public/images/reviews/petz/petz-reclame-aqui-nota-reputacao-capa.webp -text export-ignore
 public/images/reviews/petz/petz-reclame-aqui-nota-reputacao-painel.webp -text export-ignore
+public/images/reviews/petz/spike-labirinto-recheavel-petz-oficial.webp -text export-ignore
+public/images/reviews/petz/spike-osso-recheavel-petz-oficial.webp -text export-ignore
+public/images/reviews/petz/toca-griff-dog-petz-oficial.webp -text export-ignore
+public/images/reviews/petz/toca-ideal-petz-oficial.webp -text export-ignore
 public/images/reviews/pinkcheeks/black-friday-pinkcheeks-blush-pilha.webp -text export-ignore
 public/images/reviews/pinkcheeks/black-friday-pinkcheeks-capa-v2.webp -text export-ignore
 public/images/reviews/pinkcheeks/black-friday-pinkcheeks-capa.webp -text export-ignore
@@ -4050,10 +4058,18 @@ public/images/reviews/yesstyle/yesstyle-vale-a-pena-hero-ko.webp -text export-ig
 public/images/reviews/yesstyle/yesstyle-vale-a-pena-hero-pt.webp -text export-ignore
 public/images/reviews/yesstyle/yesstyle-vale-a-pena-hero-zh-hans.webp -text export-ignore
 public/images/reviews/yesstyle/yesstyle-vale-a-pena-hero-zh-hant.webp -text export-ignore
+public/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-emilly-pequena-pt-v1.webp -text export-ignore
+public/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-hero-pt-v1.webp -text export-ignore
+public/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-schutz-tote-media-pt-v1.webp -text export-ignore
 public/images/reviews/zz-mall/cupom-arezzo-schutz-vans-zz-mall-hero-pt-v1.webp -text export-ignore
 public/images/reviews/zz-mall/cupom-zz-mall-como-usar-hero-pt-v1.webp -text export-ignore
 public/images/reviews/zz-mall/cupom-zz-mall-primeira-compra-hero-pt-v1.webp -text export-ignore
 public/images/reviews/zz-mall/cupom-zz-mall-sacola-com-voucher.webp -text export-ignore
+public/images/reviews/zz-mall/sandalia-branca-salto-bloco-tiras-arezzo-zz-mall.webp -text export-ignore
+public/images/reviews/zz-mall/sandalia-dourada-strass-arezzo-zz-mall.webp -text export-ignore
+public/images/reviews/zz-mall/sandalia-prata-salto-baixo-schutz-zz-mall.webp -text export-ignore
+public/images/reviews/zz-mall/sandalia-rasteira-dourada-schutz-zz-mall.webp -text export-ignore
+public/images/reviews/zz-mall/sandalia-reveillon-arezzo-schutz-zz-mall-hero-pt-v2.webp -text export-ignore
 public/images/reviews/zz-mall/zz-mall-e-boa-hero-pt-v1.webp -text export-ignore
 public/images/reviews/zz-mall/zz-mall-reclame-aqui-nota-reputacao-hero-pt-v1.webp -text export-ignore
 public/images/universe/damie-hero-cecilia.webp -text export-ignore

@@ -9,7 +9,7 @@ category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Guia de Compra"
 anexo_tipo: "Anexo-Moda"
-status: "pauta-aprovada"
+status: "pronto-para-deploy"
 responsavel: "Job-1"
 proxima_acao: "redação (Job 2) depois do reteste de 01/12"
 bloqueado_por: "reteste do voucher em 01/12 (peça de tabela e peça remarcada, em bolsa)"
@@ -174,3 +174,5 @@ Pergunta para o Bruno (ZM11): o seoTitle da ZM8 ganha "presente" em dezembro (ex
 | Voucher entra em bolsa remarcada | - | conflito 2 | não escrever até o reteste |
 | Código no app, cashback, dois vouchers | - | não testado | não escrever |
 | Qualidade, conforto, durabilidade, "vale a pena" | - | sem uso nosso | não escrever |
+
+- 01/12: redigido com a ZM11 como seção "Para dar de presente de Natal" (não é URL nova). Reteste do ZZCUPOM43177 em 01/12: 15% nas peças aplicadas; entre as remarcadas, bolsa Schutz Abby levou e sandália Arezzo ficou de fora. Devolução: 7 dias do recebimento (arrependimento) e 90 dias do recebimento (defeito), pelos termos de uso; a central de trocas diz "da compra". Capa aprovada; mídia no CDN; PR aberto. Entra na data do Natal.
