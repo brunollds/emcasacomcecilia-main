@@ -16420,6 +16420,53 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/arm-fitness/arm-fitness-e-boa-hero-pt-v2.webp",
+      "local_url": "/images/reviews/arm-fitness/arm-fitness-e-boa-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 71234,
+      "sha256": "5709b2e092d31509a1ed8dd984062d8105a46cc1d0c6a35ab7a3f0dfc19907c8",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "arm-fitness-e-boa-hero-pt-v2.webp",
+      "storage_filename": "arm-fitness-e-boa-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/arm-fitness-e-boa.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/arm-fitness-e-boa.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/arm-fitness/arm-fitness-e-boa-hero-pt-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 385760,
+          "column": 15,
+          "literal": "/images/reviews/arm-fitness/arm-fitness-e-boa-hero-pt-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/5709b2e092d31509a1ed8dd984062d8105a46cc1d0c6a35ab7a3f0dfc19907c8/arm-fitness-e-boa-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/5709b2e092d31509a1ed8dd984062d8105a46cc1d0c6a35ab7a3f0dfc19907c8/arm-fitness-e-boa-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T22:35:00.894Z",
+      "verification_etag_or_digest": "5709b2e092d31509a1ed8dd984062d8105a46cc1d0c6a35ab7a3f0dfc19907c8",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
       "source_path": "public/images/reviews/arm-fitness/arm-fitness-e-confiavel-capa.webp",
       "local_url": "/images/reviews/arm-fitness/arm-fitness-e-confiavel-capa.webp",
       "media_kind": "image",
@@ -16464,6 +16511,53 @@
       "verified_at": "2026-12-01T18:18:51.193Z",
       "verification_etag_or_digest": "4cce0f356ca29c42e9f0dbf8774809589a2ff7af2c8f64c462c50fb391975ad6",
       "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/arm-fitness/arm-fitness-e-confiavel-hero-pt-v2.webp",
+      "local_url": "/images/reviews/arm-fitness/arm-fitness-e-confiavel-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 60086,
+      "sha256": "9b4c8b10ac70f05fc6a8aeee71e8f6b029c7bdcdf9d93e2eed6a06ffb744873c",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "arm-fitness-e-confiavel-hero-pt-v2.webp",
+      "storage_filename": "arm-fitness-e-confiavel-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/arm-fitness-e-confiavel.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/arm-fitness-e-confiavel.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/arm-fitness/arm-fitness-e-confiavel-hero-pt-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386210,
+          "column": 15,
+          "literal": "/images/reviews/arm-fitness/arm-fitness-e-confiavel-hero-pt-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/9b4c8b10ac70f05fc6a8aeee71e8f6b029c7bdcdf9d93e2eed6a06ffb744873c/arm-fitness-e-confiavel-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/9b4c8b10ac70f05fc6a8aeee71e8f6b029c7bdcdf9d93e2eed6a06ffb744873c/arm-fitness-e-confiavel-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T22:35:00.894Z",
+      "verification_etag_or_digest": "9b4c8b10ac70f05fc6a8aeee71e8f6b029c7bdcdf9d93e2eed6a06ffb744873c",
+      "verification_status": "verified",
+      "staged": true
     },
     {
       "source_path": "public/images/reviews/arm-fitness/arm-fitness-kit-2-conjuntos-elite-darkness.webp",
@@ -16663,6 +16757,53 @@
       "verified_at": "2026-12-01T18:18:51.193Z",
       "verification_etag_or_digest": "ad19dc25fa8a0ac4458abb89896cb31466ba61834f245a32a6b94932dafe2e3e",
       "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/arm-fitness/arm-fitness-reclame-aqui-nota-reputacao-hero-pt-v2.webp",
+      "local_url": "/images/reviews/arm-fitness/arm-fitness-reclame-aqui-nota-reputacao-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 38394,
+      "sha256": "d309ea85d7cc0065851699d9434ef2e5332f2fcc278bc2feb128c7271aa7404c",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "arm-fitness-reclame-aqui-nota-reputacao-hero-pt-v2.webp",
+      "storage_filename": "arm-fitness-reclame-aqui-nota-reputacao-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/arm-fitness-reclame-aqui-nota-reputacao.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/arm-fitness-reclame-aqui-nota-reputacao.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/arm-fitness/arm-fitness-reclame-aqui-nota-reputacao-hero-pt-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386024,
+          "column": 15,
+          "literal": "/images/reviews/arm-fitness/arm-fitness-reclame-aqui-nota-reputacao-hero-pt-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/d309ea85d7cc0065851699d9434ef2e5332f2fcc278bc2feb128c7271aa7404c/arm-fitness-reclame-aqui-nota-reputacao-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/d309ea85d7cc0065851699d9434ef2e5332f2fcc278bc2feb128c7271aa7404c/arm-fitness-reclame-aqui-nota-reputacao-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T22:35:00.894Z",
+      "verification_etag_or_digest": "d309ea85d7cc0065851699d9434ef2e5332f2fcc278bc2feb128c7271aa7404c",
+      "verification_status": "verified",
+      "staged": true
     },
     {
       "source_path": "public/images/reviews/arm-fitness/arm-fitness-reclame-aqui-perfil.webp",
@@ -16919,6 +17060,53 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/arm-fitness/cupom-arm-fitness-como-usar-hero-pt-v2.webp",
+      "local_url": "/images/reviews/arm-fitness/cupom-arm-fitness-como-usar-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 53206,
+      "sha256": "ddde44209db3f1965e14267b9e4c09b84fc9e1f28c756bb3c7df9deb5ece61c3",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "cupom-arm-fitness-como-usar-hero-pt-v2.webp",
+      "storage_filename": "cupom-arm-fitness-como-usar-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/cupom-arm-fitness-como-usar.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/cupom-arm-fitness-como-usar.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/arm-fitness/cupom-arm-fitness-como-usar-hero-pt-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 385522,
+          "column": 15,
+          "literal": "/images/reviews/arm-fitness/cupom-arm-fitness-como-usar-hero-pt-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/ddde44209db3f1965e14267b9e4c09b84fc9e1f28c756bb3c7df9deb5ece61c3/cupom-arm-fitness-como-usar-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/ddde44209db3f1965e14267b9e4c09b84fc9e1f28c756bb3c7df9deb5ece61c3/cupom-arm-fitness-como-usar-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T22:35:00.894Z",
+      "verification_etag_or_digest": "ddde44209db3f1965e14267b9e4c09b84fc9e1f28c756bb3c7df9deb5ece61c3",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
       "source_path": "public/images/reviews/arm-fitness/cupom-arm-fitness-primeira-compra-capa.webp",
       "local_url": "/images/reviews/arm-fitness/cupom-arm-fitness-primeira-compra-capa.webp",
       "media_kind": "image",
@@ -16965,6 +17153,53 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/arm-fitness/cupom-arm-fitness-primeira-compra-hero-pt-v2.webp",
+      "local_url": "/images/reviews/arm-fitness/cupom-arm-fitness-primeira-compra-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 64810,
+      "sha256": "dbe0ccd5eb94a7a92a0a58a48035f7ba188b656d555abce69dd6947636670727",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "cupom-arm-fitness-primeira-compra-hero-pt-v2.webp",
+      "storage_filename": "cupom-arm-fitness-primeira-compra-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/cupom-arm-fitness-primeira-compra.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/cupom-arm-fitness-primeira-compra.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/arm-fitness/cupom-arm-fitness-primeira-compra-hero-pt-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 385655,
+          "column": 15,
+          "literal": "/images/reviews/arm-fitness/cupom-arm-fitness-primeira-compra-hero-pt-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/dbe0ccd5eb94a7a92a0a58a48035f7ba188b656d555abce69dd6947636670727/cupom-arm-fitness-primeira-compra-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/dbe0ccd5eb94a7a92a0a58a48035f7ba188b656d555abce69dd6947636670727/cupom-arm-fitness-primeira-compra-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T22:35:00.894Z",
+      "verification_etag_or_digest": "dbe0ccd5eb94a7a92a0a58a48035f7ba188b656d555abce69dd6947636670727",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
       "source_path": "public/images/reviews/arm-fitness/presente-de-natal-fitness-feminino-arm-fitness-capa.webp",
       "local_url": "/images/reviews/arm-fitness/presente-de-natal-fitness-feminino-arm-fitness-capa.webp",
       "media_kind": "image",
@@ -17009,6 +17244,53 @@
       "verified_at": "2026-12-01T18:18:51.193Z",
       "verification_etag_or_digest": "7f348999aa1cc6fbee7f7154100695f9c510a2fd78eac088d38fe7577aa3d690",
       "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/arm-fitness/presente-de-natal-fitness-feminino-arm-fitness-hero-pt-v2.webp",
+      "local_url": "/images/reviews/arm-fitness/presente-de-natal-fitness-feminino-arm-fitness-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 81588,
+      "sha256": "afad56ad217945994ff479d6561672ffa02665ef16b19d0affa4752eaa3c0120",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "presente-de-natal-fitness-feminino-arm-fitness-hero-pt-v2.webp",
+      "storage_filename": "presente-de-natal-fitness-feminino-arm-fitness-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/presente-de-natal-fitness-feminino-arm-fitness.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/presente-de-natal-fitness-feminino-arm-fitness.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/arm-fitness/presente-de-natal-fitness-feminino-arm-fitness-hero-pt-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386354,
+          "column": 15,
+          "literal": "/images/reviews/arm-fitness/presente-de-natal-fitness-feminino-arm-fitness-hero-pt-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/afad56ad217945994ff479d6561672ffa02665ef16b19d0affa4752eaa3c0120/presente-de-natal-fitness-feminino-arm-fitness-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/afad56ad217945994ff479d6561672ffa02665ef16b19d0affa4752eaa3c0120/presente-de-natal-fitness-feminino-arm-fitness-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T22:35:00.894Z",
+      "verification_etag_or_digest": "afad56ad217945994ff479d6561672ffa02665ef16b19d0affa4752eaa3c0120",
+      "verification_status": "verified",
+      "staged": true
     },
     {
       "source_path": "public/images/reviews/bagaggio/bagaggio-cartagena-preta.webp",
@@ -47160,6 +47442,53 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/colaedecora/bicama-infantil-colaedecora-theo-nina-hero-pt-v2.webp",
+      "local_url": "/images/reviews/colaedecora/bicama-infantil-colaedecora-theo-nina-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 89700,
+      "sha256": "2a5f43c60d8f9d3d739c68ea7111fb14b7e1a42e0bb9497482ff38f5f3304e77",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "bicama-infantil-colaedecora-theo-nina-hero-pt-v2.webp",
+      "storage_filename": "bicama-infantil-colaedecora-theo-nina-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/bicama-infantil-colaedecora-theo-nina.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/bicama-infantil-colaedecora-theo-nina.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/colaedecora/bicama-infantil-colaedecora-theo-nina-hero-pt-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 370058,
+          "column": 15,
+          "literal": "/images/reviews/colaedecora/bicama-infantil-colaedecora-theo-nina-hero-pt-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/2a5f43c60d8f9d3d739c68ea7111fb14b7e1a42e0bb9497482ff38f5f3304e77/bicama-infantil-colaedecora-theo-nina-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/2a5f43c60d8f9d3d739c68ea7111fb14b7e1a42e0bb9497482ff38f5f3304e77/bicama-infantil-colaedecora-theo-nina-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T22:35:00.895Z",
+      "verification_etag_or_digest": "2a5f43c60d8f9d3d739c68ea7111fb14b7e1a42e0bb9497482ff38f5f3304e77",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
       "source_path": "public/images/reviews/colaedecora/bicama-infantil-colaedecora-theo-nina-hero-pt.webp",
       "local_url": "/images/reviews/colaedecora/bicama-infantil-colaedecora-theo-nina-hero-pt.webp",
       "media_kind": "image",
@@ -48741,6 +49070,53 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/colaedecora/cozinha-infantil-madeira-colaedecora-hero-pt-v2.webp",
+      "local_url": "/images/reviews/colaedecora/cozinha-infantil-madeira-colaedecora-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 96786,
+      "sha256": "440a574c93251568aea698420baeab813a710859d94b19d8dea8d10a4211541e",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "cozinha-infantil-madeira-colaedecora-hero-pt-v2.webp",
+      "storage_filename": "cozinha-infantil-madeira-colaedecora-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/cozinha-infantil-madeira-colaedecora.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/cozinha-infantil-madeira-colaedecora.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/colaedecora/cozinha-infantil-madeira-colaedecora-hero-pt-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 370355,
+          "column": 15,
+          "literal": "/images/reviews/colaedecora/cozinha-infantil-madeira-colaedecora-hero-pt-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/440a574c93251568aea698420baeab813a710859d94b19d8dea8d10a4211541e/cozinha-infantil-madeira-colaedecora-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/440a574c93251568aea698420baeab813a710859d94b19d8dea8d10a4211541e/cozinha-infantil-madeira-colaedecora-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T22:35:00.895Z",
+      "verification_etag_or_digest": "440a574c93251568aea698420baeab813a710859d94b19d8dea8d10a4211541e",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
       "source_path": "public/images/reviews/colaedecora/cozinha-infantil-madeira-colaedecora-hero-pt.webp",
       "local_url": "/images/reviews/colaedecora/cozinha-infantil-madeira-colaedecora-hero-pt.webp",
       "media_kind": "image",
@@ -49649,6 +50025,53 @@
       "verified_at": "2026-11-28T22:31:27.457Z",
       "verification_etag_or_digest": "af37cae86a3bc5b7dce8bb8cf5af3531f5238564029f31231f4f69fc6d426af4",
       "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/colaedecora/mesa-cadeira-escrivaninha-infantil-colaedecora-hero-pt-v2.webp",
+      "local_url": "/images/reviews/colaedecora/mesa-cadeira-escrivaninha-infantil-colaedecora-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 112072,
+      "sha256": "ef10ad6e427ae897ab9dbcdf2e089144b9a2c6d2d32e905e23e238f219fa8d73",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "mesa-cadeira-escrivaninha-infantil-colaedecora-hero-pt-v2.webp",
+      "storage_filename": "mesa-cadeira-escrivaninha-infantil-colaedecora-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/mesa-cadeira-escrivaninha-infantil-colaedecora.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/mesa-cadeira-escrivaninha-infantil-colaedecora.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/colaedecora/mesa-cadeira-escrivaninha-infantil-colaedecora-hero-pt-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 369686,
+          "column": 15,
+          "literal": "/images/reviews/colaedecora/mesa-cadeira-escrivaninha-infantil-colaedecora-hero-pt-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/ef10ad6e427ae897ab9dbcdf2e089144b9a2c6d2d32e905e23e238f219fa8d73/mesa-cadeira-escrivaninha-infantil-colaedecora-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/ef10ad6e427ae897ab9dbcdf2e089144b9a2c6d2d32e905e23e238f219fa8d73/mesa-cadeira-escrivaninha-infantil-colaedecora-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T22:35:00.895Z",
+      "verification_etag_or_digest": "ef10ad6e427ae897ab9dbcdf2e089144b9a2c6d2d32e905e23e238f219fa8d73",
+      "verification_status": "verified",
+      "staged": true
     },
     {
       "source_path": "public/images/reviews/colaedecora/mesa-cadeira-escrivaninha-infantil-colaedecora-hero-pt.webp",
@@ -79669,6 +80092,53 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/gocase/presente-personalizado-amigo-secreto-natal-gocase-hero-pt-v2.webp",
+      "local_url": "/images/reviews/gocase/presente-personalizado-amigo-secreto-natal-gocase-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 62342,
+      "sha256": "5b0f71c723a270acf3d4caf4db3d02118f3c10832dd84da8c6cb25d050398a32",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "presente-personalizado-amigo-secreto-natal-gocase-hero-pt-v2.webp",
+      "storage_filename": "presente-personalizado-amigo-secreto-natal-gocase-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/presente-personalizado-amigo-secreto-natal-gocase.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/presente-personalizado-amigo-secreto-natal-gocase.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/gocase/presente-personalizado-amigo-secreto-natal-gocase-hero-pt-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 287294,
+          "column": 15,
+          "literal": "/images/reviews/gocase/presente-personalizado-amigo-secreto-natal-gocase-hero-pt-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/5b0f71c723a270acf3d4caf4db3d02118f3c10832dd84da8c6cb25d050398a32/presente-personalizado-amigo-secreto-natal-gocase-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/5b0f71c723a270acf3d4caf4db3d02118f3c10832dd84da8c6cb25d050398a32/presente-personalizado-amigo-secreto-natal-gocase-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T22:35:00.895Z",
+      "verification_etag_or_digest": "5b0f71c723a270acf3d4caf4db3d02118f3c10832dd84da8c6cb25d050398a32",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
       "source_path": "public/images/reviews/haier/air-fryer-haier-12l-cecilia-bancada.webp",
       "local_url": "/images/reviews/haier/air-fryer-haier-12l-cecilia-bancada.webp",
       "media_kind": "image",
@@ -107875,6 +108345,53 @@
       "staged": true
     },
     {
+      "source_path": "public/images/reviews/insider/bermuda-insider-masculina-qual-escolher-hero-pt-v2.webp",
+      "local_url": "/images/reviews/insider/bermuda-insider-masculina-qual-escolher-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 102734,
+      "sha256": "95f3ece4d626d3d2880963f02ec8fcaeab17944a0d38f7eb7e9c2340f3e11ff7",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "bermuda-insider-masculina-qual-escolher-hero-pt-v2.webp",
+      "storage_filename": "bermuda-insider-masculina-qual-escolher-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/bermuda-insider-masculina-qual-escolher.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/bermuda-insider-masculina-qual-escolher.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/insider/bermuda-insider-masculina-qual-escolher-hero-pt-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 382164,
+          "column": 15,
+          "literal": "/images/reviews/insider/bermuda-insider-masculina-qual-escolher-hero-pt-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/95f3ece4d626d3d2880963f02ec8fcaeab17944a0d38f7eb7e9c2340f3e11ff7/bermuda-insider-masculina-qual-escolher-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/95f3ece4d626d3d2880963f02ec8fcaeab17944a0d38f7eb7e9c2340f3e11ff7/bermuda-insider-masculina-qual-escolher-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T22:35:00.895Z",
+      "verification_etag_or_digest": "95f3ece4d626d3d2880963f02ec8fcaeab17944a0d38f7eb7e9c2340f3e11ff7",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
       "source_path": "public/images/reviews/insider/bermuda-insider-masculina-sail-in.webp",
       "local_url": "/images/reviews/insider/bermuda-insider-masculina-sail-in.webp",
       "media_kind": "image",
@@ -116781,6 +117298,53 @@
       "staged": true
     },
     {
+      "source_path": "public/images/reviews/insider/meia-insider-qual-escolher-hero-pt-v2.webp",
+      "local_url": "/images/reviews/insider/meia-insider-qual-escolher-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 89984,
+      "sha256": "4790ff8f784071b7e4c89cd4ff6983d035abcf519e3db2f4d000f4dedd454272",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "meia-insider-qual-escolher-hero-pt-v2.webp",
+      "storage_filename": "meia-insider-qual-escolher-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/meia-insider-qual-escolher.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/meia-insider-qual-escolher.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/insider/meia-insider-qual-escolher-hero-pt-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 381908,
+          "column": 15,
+          "literal": "/images/reviews/insider/meia-insider-qual-escolher-hero-pt-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/4790ff8f784071b7e4c89cd4ff6983d035abcf519e3db2f4d000f4dedd454272/meia-insider-qual-escolher-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/4790ff8f784071b7e4c89cd4ff6983d035abcf519e3db2f4d000f4dedd454272/meia-insider-qual-escolher-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T22:35:00.895Z",
+      "verification_etag_or_digest": "4790ff8f784071b7e4c89cd4ff6983d035abcf519e3db2f4d000f4dedd454272",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
       "source_path": "public/images/reviews/insider/meia-insider-qual-escolher-noho.webp",
       "local_url": "/images/reviews/insider/meia-insider-qual-escolher-noho.webp",
       "media_kind": "image",
@@ -118539,6 +119103,53 @@
       "staged": true
     },
     {
+      "source_path": "public/images/reviews/insider/polo-insider-e-boa-hero-pt-v2.webp",
+      "local_url": "/images/reviews/insider/polo-insider-e-boa-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 89084,
+      "sha256": "dcc48f569fb2e7539e12548e77fb24a42ece92e3132ea68720ec2d944ad97cc7",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "polo-insider-e-boa-hero-pt-v2.webp",
+      "storage_filename": "polo-insider-e-boa-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/polo-insider-e-boa.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/polo-insider-e-boa.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/insider/polo-insider-e-boa-hero-pt-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 382441,
+          "column": 15,
+          "literal": "/images/reviews/insider/polo-insider-e-boa-hero-pt-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/dcc48f569fb2e7539e12548e77fb24a42ece92e3132ea68720ec2d944ad97cc7/polo-insider-e-boa-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/dcc48f569fb2e7539e12548e77fb24a42ece92e3132ea68720ec2d944ad97cc7/polo-insider-e-boa-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T22:35:00.895Z",
+      "verification_etag_or_digest": "dcc48f569fb2e7539e12548e77fb24a42ece92e3132ea68720ec2d944ad97cc7",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
       "source_path": "public/images/reviews/insider/polo-insider-e-boa-peca.webp",
       "local_url": "/images/reviews/insider/polo-insider-e-boa-peca.webp",
       "media_kind": "image",
@@ -118942,6 +119553,53 @@
       "uploaded_at": null,
       "verified_at": "2026-11-30T00:28:41.517Z",
       "verification_etag_or_digest": "e1b7fd9ba6c9570e9246bd26429ad6ddcf5929411fc1d0b0c50a38e6fa2c5ab0",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
+      "source_path": "public/images/reviews/insider/regata-insider-feminina-qual-escolher-hero-pt-v2.webp",
+      "local_url": "/images/reviews/insider/regata-insider-feminina-qual-escolher-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 63372,
+      "sha256": "e9576b53d064b433e6c1fdf2b9470c498b12ca5617afda25ec8af92c90e235ff",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "regata-insider-feminina-qual-escolher-hero-pt-v2.webp",
+      "storage_filename": "regata-insider-feminina-qual-escolher-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/regata-insider-feminina-qual-escolher.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/regata-insider-feminina-qual-escolher.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/insider/regata-insider-feminina-qual-escolher-hero-pt-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 382984,
+          "column": 15,
+          "literal": "/images/reviews/insider/regata-insider-feminina-qual-escolher-hero-pt-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/e9576b53d064b433e6c1fdf2b9470c498b12ca5617afda25ec8af92c90e235ff/regata-insider-feminina-qual-escolher-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/e9576b53d064b433e6c1fdf2b9470c498b12ca5617afda25ec8af92c90e235ff/regata-insider-feminina-qual-escolher-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T22:35:00.895Z",
+      "verification_etag_or_digest": "e9576b53d064b433e6c1fdf2b9470c498b12ca5617afda25ec8af92c90e235ff",
       "verification_status": "verified",
       "staged": true
     },
@@ -120795,6 +121453,53 @@
       "uploaded_at": null,
       "verified_at": "2026-11-30T00:28:41.517Z",
       "verification_etag_or_digest": "f459c708101f4c7a15ba4b5f672378573ae7bb29aca90fd1c3dbf6d8e8506b89",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
+      "source_path": "public/images/reviews/insider/vestido-insider-qual-escolher-hero-pt-v2.webp",
+      "local_url": "/images/reviews/insider/vestido-insider-qual-escolher-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 62140,
+      "sha256": "4f353009a17b3e329770543f2761a0f4f363e74db8fe70f350642c09cdfeafb9",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "vestido-insider-qual-escolher-hero-pt-v2.webp",
+      "storage_filename": "vestido-insider-qual-escolher-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/vestido-insider-qual-escolher.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/vestido-insider-qual-escolher.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/insider/vestido-insider-qual-escolher-hero-pt-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 382640,
+          "column": 15,
+          "literal": "/images/reviews/insider/vestido-insider-qual-escolher-hero-pt-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/4f353009a17b3e329770543f2761a0f4f363e74db8fe70f350642c09cdfeafb9/vestido-insider-qual-escolher-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/4f353009a17b3e329770543f2761a0f4f363e74db8fe70f350642c09cdfeafb9/vestido-insider-qual-escolher-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T22:35:00.895Z",
+      "verification_etag_or_digest": "4f353009a17b3e329770543f2761a0f4f363e74db8fe70f350642c09cdfeafb9",
       "verification_status": "verified",
       "staged": true
     },
@@ -145604,6 +146309,53 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/maquiagem-natal/maquiagem-natal-reveillon-oceane-biobio-hero-pt-v2.webp",
+      "local_url": "/images/reviews/maquiagem-natal/maquiagem-natal-reveillon-oceane-biobio-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 79316,
+      "sha256": "9c935bbeeeb2dfa16febf126042de31d1c2bf6bb232f6d818af8adc5f0f5ee39",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "maquiagem-natal-reveillon-oceane-biobio-hero-pt-v2.webp",
+      "storage_filename": "maquiagem-natal-reveillon-oceane-biobio-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/maquiagem-natal-reveillon-oceane-biobio.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/maquiagem-natal-reveillon-oceane-biobio.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/maquiagem-natal/maquiagem-natal-reveillon-oceane-biobio-hero-pt-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 385216,
+          "column": 15,
+          "literal": "/images/reviews/maquiagem-natal/maquiagem-natal-reveillon-oceane-biobio-hero-pt-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/9c935bbeeeb2dfa16febf126042de31d1c2bf6bb232f6d818af8adc5f0f5ee39/maquiagem-natal-reveillon-oceane-biobio-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/9c935bbeeeb2dfa16febf126042de31d1c2bf6bb232f6d818af8adc5f0f5ee39/maquiagem-natal-reveillon-oceane-biobio-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T22:35:00.895Z",
+      "verification_etag_or_digest": "9c935bbeeeb2dfa16febf126042de31d1c2bf6bb232f6d818af8adc5f0f5ee39",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
       "source_path": "public/images/reviews/max-titanium/bcaa-max-titanium-qual-escolher-411.webp",
       "local_url": "/images/reviews/max-titanium/bcaa-max-titanium-qual-escolher-411.webp",
       "media_kind": "image",
@@ -159981,6 +160733,53 @@
       "verified_at": "2026-12-01T16:41:39.829Z",
       "verification_etag_or_digest": "fe45c95294b8e63e1386dab0aebc9b6256574686981d6b1b9b39e50a563414ab",
       "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/petz/cachorro-medo-de-fogos-reveillon-petz-hero-pt-v2.webp",
+      "local_url": "/images/reviews/petz/cachorro-medo-de-fogos-reveillon-petz-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 129326,
+      "sha256": "e598d226615c2a38521368a124e6105dba6bdd6a148e3846984720b3eb7ed33a",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "cachorro-medo-de-fogos-reveillon-petz-hero-pt-v2.webp",
+      "storage_filename": "cachorro-medo-de-fogos-reveillon-petz-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/cachorro-medo-de-fogos-reveillon-petz.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/cachorro-medo-de-fogos-reveillon-petz.json",
+          "line": 19,
+          "column": 13,
+          "literal": "/images/reviews/petz/cachorro-medo-de-fogos-reveillon-petz-hero-pt-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 384387,
+          "column": 15,
+          "literal": "/images/reviews/petz/cachorro-medo-de-fogos-reveillon-petz-hero-pt-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/e598d226615c2a38521368a124e6105dba6bdd6a148e3846984720b3eb7ed33a/cachorro-medo-de-fogos-reveillon-petz-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/e598d226615c2a38521368a124e6105dba6bdd6a148e3846984720b3eb7ed33a/cachorro-medo-de-fogos-reveillon-petz-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T22:35:00.895Z",
+      "verification_etag_or_digest": "e598d226615c2a38521368a124e6105dba6bdd6a148e3846984720b3eb7ed33a",
+      "verification_status": "verified",
+      "staged": true
     },
     {
       "source_path": "public/images/reviews/petz/cupom-petz-como-usar-capa-v2.webp",
@@ -266616,6 +267415,53 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-hero-pt-v2.webp",
+      "local_url": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 68812,
+      "sha256": "a4a67be575f1212b2634a15937e721572d22c48b1134dadb61438685aef130f9",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "bolsas-arezzo-schutz-zz-mall-hero-pt-v2.webp",
+      "storage_filename": "bolsas-arezzo-schutz-zz-mall-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/bolsas-arezzo-schutz-zz-mall.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/bolsas-arezzo-schutz-zz-mall.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-hero-pt-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 384602,
+          "column": 15,
+          "literal": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-hero-pt-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/a4a67be575f1212b2634a15937e721572d22c48b1134dadb61438685aef130f9/bolsas-arezzo-schutz-zz-mall-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/a4a67be575f1212b2634a15937e721572d22c48b1134dadb61438685aef130f9/bolsas-arezzo-schutz-zz-mall-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T22:35:00.895Z",
+      "verification_etag_or_digest": "a4a67be575f1212b2634a15937e721572d22c48b1134dadb61438685aef130f9",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
       "source_path": "public/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-schutz-tote-media-pt-v1.webp",
       "local_url": "/images/reviews/zz-mall/bolsas-arezzo-schutz-zz-mall-schutz-tote-media-pt-v1.webp",
       "media_kind": "image",
@@ -266724,6 +267570,53 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/zz-mall/cupom-arezzo-schutz-vans-zz-mall-hero-pt-v2.webp",
+      "local_url": "/images/reviews/zz-mall/cupom-arezzo-schutz-vans-zz-mall-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 61136,
+      "sha256": "e626fd43092cabc03a7d91a1126fe8c947c386845931ad0522f6086bbf8d098d",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "cupom-arezzo-schutz-vans-zz-mall-hero-pt-v2.webp",
+      "storage_filename": "cupom-arezzo-schutz-vans-zz-mall-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/cupom-arezzo-schutz-vans-zz-mall.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/cupom-arezzo-schutz-vans-zz-mall.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/zz-mall/cupom-arezzo-schutz-vans-zz-mall-hero-pt-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 369358,
+          "column": 15,
+          "literal": "/images/reviews/zz-mall/cupom-arezzo-schutz-vans-zz-mall-hero-pt-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/e626fd43092cabc03a7d91a1126fe8c947c386845931ad0522f6086bbf8d098d/cupom-arezzo-schutz-vans-zz-mall-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/e626fd43092cabc03a7d91a1126fe8c947c386845931ad0522f6086bbf8d098d/cupom-arezzo-schutz-vans-zz-mall-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T22:35:00.895Z",
+      "verification_etag_or_digest": "e626fd43092cabc03a7d91a1126fe8c947c386845931ad0522f6086bbf8d098d",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
       "source_path": "public/images/reviews/zz-mall/cupom-zz-mall-como-usar-hero-pt-v1.webp",
       "local_url": "/images/reviews/zz-mall/cupom-zz-mall-como-usar-hero-pt-v1.webp",
       "media_kind": "image",
@@ -266778,6 +267671,53 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/zz-mall/cupom-zz-mall-como-usar-hero-pt-v2.webp",
+      "local_url": "/images/reviews/zz-mall/cupom-zz-mall-como-usar-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 94658,
+      "sha256": "191eff4f7a289fc4aef7bbc6aeba391628cfcc0b9c33dfa648ebdb7f95d6340b",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "cupom-zz-mall-como-usar-hero-pt-v2.webp",
+      "storage_filename": "cupom-zz-mall-como-usar-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/cupom-zz-mall-como-usar.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/cupom-zz-mall-como-usar.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/zz-mall/cupom-zz-mall-como-usar-hero-pt-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 368951,
+          "column": 15,
+          "literal": "/images/reviews/zz-mall/cupom-zz-mall-como-usar-hero-pt-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/191eff4f7a289fc4aef7bbc6aeba391628cfcc0b9c33dfa648ebdb7f95d6340b/cupom-zz-mall-como-usar-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/191eff4f7a289fc4aef7bbc6aeba391628cfcc0b9c33dfa648ebdb7f95d6340b/cupom-zz-mall-como-usar-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T22:35:00.895Z",
+      "verification_etag_or_digest": "191eff4f7a289fc4aef7bbc6aeba391628cfcc0b9c33dfa648ebdb7f95d6340b",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
       "source_path": "public/images/reviews/zz-mall/cupom-zz-mall-primeira-compra-hero-pt-v1.webp",
       "local_url": "/images/reviews/zz-mall/cupom-zz-mall-primeira-compra-hero-pt-v1.webp",
       "media_kind": "image",
@@ -266830,6 +267770,53 @@
       "verified_at": "2026-11-28T21:09:01.516Z",
       "verification_etag_or_digest": "655d4df1be77585d52a5edcbf9f515187a197725fa0ee58a709869f771cd4641",
       "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/zz-mall/cupom-zz-mall-primeira-compra-hero-pt-v2.webp",
+      "local_url": "/images/reviews/zz-mall/cupom-zz-mall-primeira-compra-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 104758,
+      "sha256": "b1ba20c9132ff22a8f728106f0078758497a36e300abf3041be991768c8fa2ad",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "cupom-zz-mall-primeira-compra-hero-pt-v2.webp",
+      "storage_filename": "cupom-zz-mall-primeira-compra-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/cupom-zz-mall-primeira-compra.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/cupom-zz-mall-primeira-compra.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/zz-mall/cupom-zz-mall-primeira-compra-hero-pt-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 369130,
+          "column": 15,
+          "literal": "/images/reviews/zz-mall/cupom-zz-mall-primeira-compra-hero-pt-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/b1ba20c9132ff22a8f728106f0078758497a36e300abf3041be991768c8fa2ad/cupom-zz-mall-primeira-compra-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/b1ba20c9132ff22a8f728106f0078758497a36e300abf3041be991768c8fa2ad/cupom-zz-mall-primeira-compra-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T22:35:00.895Z",
+      "verification_etag_or_digest": "b1ba20c9132ff22a8f728106f0078758497a36e300abf3041be991768c8fa2ad",
+      "verification_status": "verified",
+      "staged": true
     },
     {
       "source_path": "public/images/reviews/zz-mall/cupom-zz-mall-sacola-com-voucher.webp",
@@ -267164,6 +268151,53 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/zz-mall/sandalia-reveillon-arezzo-schutz-zz-mall-hero-pt-v3.webp",
+      "local_url": "/images/reviews/zz-mall/sandalia-reveillon-arezzo-schutz-zz-mall-hero-pt-v3.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 49582,
+      "sha256": "3e354f59defe503de0ec3afcbcf01b557024868dc00ae784e1db47b9067d4ccc",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "sandalia-reveillon-arezzo-schutz-zz-mall-hero-pt-v3.webp",
+      "storage_filename": "sandalia-reveillon-arezzo-schutz-zz-mall-hero-pt-v3.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+          "line": 29,
+          "column": 13,
+          "literal": "/images/reviews/zz-mall/sandalia-reveillon-arezzo-schutz-zz-mall-hero-pt-v3.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 384850,
+          "column": 15,
+          "literal": "/images/reviews/zz-mall/sandalia-reveillon-arezzo-schutz-zz-mall-hero-pt-v3.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/3e354f59defe503de0ec3afcbcf01b557024868dc00ae784e1db47b9067d4ccc/sandalia-reveillon-arezzo-schutz-zz-mall-hero-pt-v3.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/3e354f59defe503de0ec3afcbcf01b557024868dc00ae784e1db47b9067d4ccc/sandalia-reveillon-arezzo-schutz-zz-mall-hero-pt-v3.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T22:35:00.895Z",
+      "verification_etag_or_digest": "3e354f59defe503de0ec3afcbcf01b557024868dc00ae784e1db47b9067d4ccc",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
       "source_path": "public/images/reviews/zz-mall/zz-mall-e-boa-hero-pt-v1.webp",
       "local_url": "/images/reviews/zz-mall/zz-mall-e-boa-hero-pt-v1.webp",
       "media_kind": "image",
@@ -267218,6 +268252,53 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/zz-mall/zz-mall-e-boa-hero-pt-v2.webp",
+      "local_url": "/images/reviews/zz-mall/zz-mall-e-boa-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 83290,
+      "sha256": "a2cf005e8334085f3f7b68817efe283cc3bf4e1fbaafcd4e79e2d0341ffc2893",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "zz-mall-e-boa-hero-pt-v2.webp",
+      "storage_filename": "zz-mall-e-boa-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/zz-mall-e-boa.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/zz-mall-e-boa.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/zz-mall/zz-mall-e-boa-hero-pt-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 369228,
+          "column": 15,
+          "literal": "/images/reviews/zz-mall/zz-mall-e-boa-hero-pt-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/a2cf005e8334085f3f7b68817efe283cc3bf4e1fbaafcd4e79e2d0341ffc2893/zz-mall-e-boa-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/a2cf005e8334085f3f7b68817efe283cc3bf4e1fbaafcd4e79e2d0341ffc2893/zz-mall-e-boa-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T22:35:00.895Z",
+      "verification_etag_or_digest": "a2cf005e8334085f3f7b68817efe283cc3bf4e1fbaafcd4e79e2d0341ffc2893",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
       "source_path": "public/images/reviews/zz-mall/zz-mall-reclame-aqui-nota-reputacao-hero-pt-v1.webp",
       "local_url": "/images/reviews/zz-mall/zz-mall-reclame-aqui-nota-reputacao-hero-pt-v1.webp",
       "media_kind": "image",
@@ -267270,6 +268351,53 @@
       "verified_at": "2026-11-28T21:09:02.078Z",
       "verification_etag_or_digest": "bf2c049847b21595919791ba03a8a59f7bf95adbf6bda15ef2092411d802ea95",
       "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/zz-mall/zz-mall-reclame-aqui-nota-reputacao-hero-pt-v2.webp",
+      "local_url": "/images/reviews/zz-mall/zz-mall-reclame-aqui-nota-reputacao-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 40992,
+      "sha256": "be4e7c0e5ee24497894584055c8ff8cd42c39a78b1a51a6433c9629f87161379",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "zz-mall-reclame-aqui-nota-reputacao-hero-pt-v2.webp",
+      "storage_filename": "zz-mall-reclame-aqui-nota-reputacao-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/zz-mall-reclame-aqui-nota-reputacao.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/zz-mall-reclame-aqui-nota-reputacao.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/zz-mall/zz-mall-reclame-aqui-nota-reputacao-hero-pt-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 369507,
+          "column": 15,
+          "literal": "/images/reviews/zz-mall/zz-mall-reclame-aqui-nota-reputacao-hero-pt-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/be4e7c0e5ee24497894584055c8ff8cd42c39a78b1a51a6433c9629f87161379/zz-mall-reclame-aqui-nota-reputacao-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/be4e7c0e5ee24497894584055c8ff8cd42c39a78b1a51a6433c9629f87161379/zz-mall-reclame-aqui-nota-reputacao-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T22:35:00.895Z",
+      "verification_etag_or_digest": "be4e7c0e5ee24497894584055c8ff8cd42c39a78b1a51a6433c9629f87161379",
+      "verification_status": "verified",
+      "staged": true
     },
     {
       "source_path": "public/images/universe/damie-hero-cecilia.webp",
