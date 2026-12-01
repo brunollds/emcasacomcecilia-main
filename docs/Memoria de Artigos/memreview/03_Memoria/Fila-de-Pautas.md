@@ -206,6 +206,14 @@ Fora da Onda 2, já resolvidas:
 - `presente-amigo-secreto-feminino` é a **NT1** (seção 1, GO de 24/11), já redigida no branch `feat/natal-nt1-nt2`, com prazo de ir ao ar até 1º/12, hoje. Falta publicar, não pautar.
 - `qual-dolce-gusto-dar-de-presente-natal`: decidido em 24/11 (NT6) que vira seção do `dolce-gusto-maquinas-qual-escolher` (seção 4), não URL nova, porque a busca é a mesma.
 
+**Arm Fitness × Donna Carioca (01/12/2026): proposta, sem GO.** Pedido do Bruno em 01/12: o "Alternativas à Donna Carioca" não exclui o confronto direto, mesmo sem busca do par.
+
+| Código | Pauta | Parceiros | Busca | Nota |
+|---|---|---|---|---|
+| AF7 | Arm Fitness ou Donna Carioca: legging, top, short e kits pelo preço com o código, pelo tecido da ficha, pela grade e pela troca | Arm Fitness (EMCASARM, 5%) | Autocompletar de 01/12 sem sugestão para "donna carioca ou arm fitness" e "arm fitness ou donna carioca" ("donna carioca ou" só traz "dlk" e "outlet"; "arm fitness ou", "movie fitness"). Busca baixa, pauta pela decisão do Bruno | Um par por artigo (molde: DC4 `insider-ou-donna-carioca`, sem GO). Donna Carioca sem link, cupom, foto, print nem reputação. Lado da Arm Fitness (leitura de 01/12, [[arm-fitness-leituras-0112]]): legging Darkness R$ 79,90, top Básico Elite R$ 59,90, short Darkness R$ 59,90, kit 2 conjuntos (4 peças) R$ 199, troca em 7 dias com frete da loja; as peças de entrada são 85% poliéster, a linha Verdant é poliamida. Lado da Donna Carioca ([[donna-carioca-fatos-1811]], 18/11): medianas legging R$ 169,90, top R$ 89,90, short R$ 98,72, poliamida, P a GG, Leve 3 Pague 2 e progressivo. Antes do briefing: grade completa da Arm Fitness (lidos P, M e G) e releitura dos preços da Donna Carioca depois da Black Friday. Slug sugerido `arm-fitness-ou-donna-carioca` |
+
+Junto: o `alternativas-a-donna-carioca` ganha a Arm Fitness como 4ª loja, no motivo "pagar menos" (seção 4).
+
 **Probiótica, Frente B (30/11/2026): PB1 e PB2 com GO do Bruno em 30/11, briefing em 01/12 com as leituras do catálogo, dos rótulos e do carrinho de 01/12: estão na seção 1.**
 
 Fora do Job 1 agora (relatório): o Whey Zero Lactose vira ampliação do `whey-probiotica-qual-escolher` (Frente A de 01/12); "Probiótica ou Dark Lab" espera duas semanas da MX7 no ar; "Adaptogen ou Probiótica" segue no estoque.
@@ -440,6 +448,7 @@ Senha da mala Bagaggio (virou a G10, 21/11); creme para mãos Skelt; como tomar 
 
 | Artigo | Mudança | Origem |
 |---|---|---|
+| `alternativas-a-donna-carioca` | **Proposta, sem GO.** Arm Fitness como 4ª loja (`affiliate`: insider, toda-up, shein, arm-fitness), no motivo "pagar menos": loja brasileira entre a SHEIN e a Donna Carioca, com o tecido junto do preço (poliéster nas peças de entrada) e o kit de 4 peças contra o Leve 3 Pague 2. Linka a AF7 quando sair. Depende da grade da Arm Fitness (motivo "tamanho" só se passar de GG) | Pedido do Bruno, 01/12 |
 | `probiotica-e-boa` | No parágrafo dos hipercalóricos, link para a PB1 (`hipercalorico-probiotica-massa-nitro-ou-mass-monster`) quando sair | Briefing da PB1, 01/12 |
 | `cupom-arezzo-schutz-vans-zz-mall` | Link para a ZM10 (`sandalia-reveillon-arezzo-schutz-zz-mall`) quando sair | Onda 2, 01/12 |
 | `bbs-biobio-blush-batom-sombra-fps-63` e `kit-presente-oceane` (quando no ar) | Link para a NT12 (`maquiagem-natal-reveillon-oceane-biobio`) quando sair | Onda 2, 01/12 |
