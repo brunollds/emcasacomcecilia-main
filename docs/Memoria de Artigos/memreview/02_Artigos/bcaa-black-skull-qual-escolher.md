@@ -8,9 +8,9 @@ category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Guia de Escolha"
 anexo_tipo: "Anexo-Suplementos-Alimentos"
-status: "briefing"
+status: "rascunho"
 responsavel: "Claude"
-proxima_acao: "decisao-do-bruno"
+proxima_acao: "revisao-job3"
 bloqueado_por: null
 pauta_id: "BK2"
 affiliate: "black-skull"
@@ -280,3 +280,138 @@ Se o 9EAA voltar ao preço de lista (R$ 99,90 no site), a dose passa a R$ 1,67 (
 - **Frete e prazo:** as regras de frete são de 12/11 (dossiê). Reler no dia.
 - **Mídia:** as fotos e tabelas estão em `scratchpad\bk\`, não na pasta de imagens do projeto. Para virar mídia, seguir `GUIA-MIDIA-EDITORIAL.md` e o hook de commit.
 - **Pontuação:** scores são estimativa de Claude, para o Bruno ajustar.
+
+# Rascunho (Job 2, 30/11/2026)
+
+**title:** BCAA 2400 ou 9EAA Black Skull: aminoácidos por dose, tabela e preço por dose
+**seoTitle:** BCAA 2400 ou 9EAA Black Skull: porção e preço por dose
+**metaDescription:** Com o código CECILIA10, 10% OFF na Black Skull. BCAA 2400 e 9EAA pela porção do rótulo e pelo preço por dose.
+**description:** BCAA 2400 em tabletes e 9EAA de 300 g da Black Skull lidos pela tabela do rótulo: aminoácidos por porção, modo de uso, avisos da ficha e preço por dose.
+**category:** guias-praticos-utilidade | **reviewKind:** guia | **type:** Guia de Escolha | **affiliate:** black-skull | **coupon:** CECILIA10 | **somente-pt**
+
+Convenção do rascunho: `[RELER 01/12]` marca cada preço e cada conta que depende do preço de 30/11. As marcas saem do texto final depois da releitura.
+
+## Resposta rápida
+
+O BCAA 2400 de 100 tabletes declara três aminoácidos; o 9EAA de 300 g declara nove. Pela porção do rótulo, a dose sai a R$ 1,60 no BCAA e R$ 0,83 no 9EAA [RELER 01/12]. Com o CECILIA10, 10% OFF, a conta dá R$ 1,44 e R$ 0,75 [RELER 01/12]. Quem decide é a lista de aminoácidos, na seção de cada tabela.
+
+## Dois produtos, duas listas
+
+O 9EAA não é BCAA. O BCAA 2400 tem três aminoácidos de cadeia ramificada: leucina, isoleucina e valina. O 9EAA traz esses três e mais seis aminoácidos essenciais, num total de nove. Por isso a lista de cada rótulo vem antes do preço: um pote mais barato pode declarar menos do que você procura.
+
+A loja não vende BCAA em pó nem em potes de 30 tabletes hoje. Este texto trata só o BCAA 2400 de 100 tabletes e o 9EAA de 300 g.
+
+## BCAA 2400 de 100 tabletes: três aminoácidos por porção
+
+Serve para quem quer só leucina, isoleucina e valina, em tablete, sem preparar bebida. Não escolha este se a lista que você procura são os nove essenciais.
+
+A loja informa: a porção é de 4 tabletes (4,8 g), e o pote de 100 tabletes tem 25 porções. Cada porção traz 1.200 mg de leucina, 600 mg de isoleucina e 600 mg de valina, 2.400 mg ao todo. A tabela declara 0 kcal, 0 g de carboidrato, 0 g de proteína e 0 g de gordura.
+
+[Imagem 1 do plano: tabela nutricional do BCAA 2400, com a porção de 4 tabletes]
+
+Conta nossa: com uma porção por dia, o pote dura 25 dias. Os ingredientes são L-leucina, L-isoleucina, L-valina, celulose, PVP, dióxido de silício, HPMC e triacetina, e a ficha diz que o produto não contém glúten.
+
+## 9EAA de 300 g: nove aminoácidos em 5 g
+
+Serve para quem quer a lista dos nove aminoácidos essenciais, num dosador de 5 g. Passe se você quer só os três de cadeia ramificada: no 9EAA, eles vêm junto com outros seis.
+
+A loja informa: a porção é de 5 g (1 dosador), e o pote de 300 g tem 60 porções. Cada porção traz 1.000 mg de leucina, 500 mg de valina, 500 mg de isoleucina, 315 mg de lisina, 265 mg de fenilalanina, 250 mg de histidina, 250 mg de triptofano, 200 mg de treonina e 200 mg de metionina: 3.480 mg ao todo. A porção tem 2 kcal e 0,6 g de carboidrato, e os açúcares, a proteína e a gordura estão zerados.
+
+[Imagem 2 do plano: tabela nutricional do 9EAA de 300 g, com a porção de 5 g]
+
+Os ingredientes são maltodextrina, sucralose, clorofila e aromatizantes. A ficha diz que não contém lactose nem glúten, e a lista de ingredientes não traz cafeína. O produto aparece só no sabor limão. Com uma porção por dia, o pote dura 60 dias.
+
+## Como tomar e até quando consumir
+
+A loja informa: o BCAA 2400 pede 4 tabletes uma vez ao dia, com água. O 9EAA pede 1 colher medida (5 g) em 150 mL de água gelada.
+
+Os dois têm a mesma advertência: a ficha indica o produto para adultos acima de 19 anos e pede consulta a profissional de saúde. Quantidade para quem tem condição de saúde ou usa outros suplementos é assunto de médico ou nutricionista.
+
+Depois do lacre, a ficha pede consumo em até 30 dias no BCAA, guardado em local seco e ao abrigo da luz, e em até 60 dias no 9EAA.
+
+## Preço por dose: o que a loja cobra hoje
+
+Os preços são de venda no site em 30/11, sem cupom. O BCAA 2400 de 100 tabletes sai a R$ 39,90 [RELER 01/12], e o 9EAA de 300 g, a R$ 49,95 [RELER 01/12]. Dividindo o preço pelas porções do rótulo, a dose fica em R$ 1,60 no BCAA [RELER 01/12] e R$ 0,83 no 9EAA [RELER 01/12].
+
+| Produto | Porção do rótulo | Porções | Preço do site | R$ por dose | Com CECILIA10 | R$ por grama de aminoácido |
+|---|---|---|---|---|---|---|
+| BCAA 2400, 100 tabletes | 4 tabletes (4,8 g) | 25 | R$ 39,90 [RELER 01/12] | R$ 1,60 [RELER 01/12] | R$ 35,91, a R$ 1,44 por dose [RELER 01/12] | R$ 0,67 [RELER 01/12] |
+| 9EAA, 300 g | 1 dosador (5 g) | 60 | R$ 49,95 [RELER 01/12] | R$ 0,83 [RELER 01/12] | R$ 44,96, a R$ 0,75 por dose [RELER 01/12] | R$ 0,24 [RELER 01/12] |
+
+*Legenda: preço de venda do site, sem cupom. R$ por dose = preço ÷ porções do rótulo. R$ por grama = R$ por dose ÷ gramas de aminoácido declarados na porção (2,4 g no BCAA e 3,48 g no 9EAA).*
+
+O CECILIA10 dá 10% OFF em todo o site, em todas as formas de pagamento. A conta com o código é 10% sobre o preço do site; o valor final é o que aparece no resumo do pedido. As regras da loja estão na [página do cupom Black Skull](/cupons/black-skull).
+
+Um pote sozinho fica abaixo do mínimo de frete grátis em qualquer região: o mínimo vai de R$ 199,90 no Sul e no Sudeste a R$ 299,90 nas demais [RELER 01/12].
+
+## Qual escolher
+
+Sem vencedora geral: o que decide é a lista. Para quem quer só os três de cadeia ramificada, em tablete, o BCAA 2400 é a escolha, a R$ 1,60 por dose [RELER 01/12] ou R$ 1,44 com o código [RELER 01/12]. Para quem quer os nove essenciais numa dose de 5 g, o 9EAA sai mais barato por dose, a R$ 0,83 [RELER 01/12], e por grama de aminoácido declarado, a R$ 0,24 [RELER 01/12].
+
+Quem procura BCAA de outra marca encontra o [guia do BCAA da Max Titanium](/reviews/bcaa-max-titanium-qual-escolher), sem comparação com estes produtos. Quem procura glutamina encontra o [guia da glutamina](/reviews/glutamina-qual-escolher-black-skull-max-probiotica), que é outro aminoácido.
+
+> **Emphasis (assinado):** O BCAA e o 9EAA não são a mesma lista. Escolha pela tabela do rótulo, e só depois pelo preço da dose.
+
+## Perguntas frequentes
+
+BCAA Black Skull para que serve? A ficha traz efeitos no corpo que este texto não repete. O que dá para conferir é a lista de aminoácidos da seção do BCAA 2400.
+
+9EAA é BCAA? Não. O 9EAA declara nove aminoácidos essenciais, e os três de cadeia ramificada são parte deles; a lista completa está na seção do 9EAA.
+
+Quanto tomar de BCAA? A ficha pede 4 tabletes uma vez ao dia, com água, e consulta a profissional de saúde antes do uso; a porção está na seção do BCAA 2400.
+
+9EAA tem cafeína? A lista de ingredientes não traz cafeína.
+
+Qual é o cupom da Black Skull? É o CECILIA10, com 10% OFF em todo o site e em todas as formas de pagamento.
+
+## editorialNote
+
+Podemos receber comissão pelo cupom CECILIA10. Ninguém da equipe usou os produtos.
+
+## decision
+
+- **takeIf:**
+  1. Leve o BCAA 2400 se você quer só leucina, isoleucina e valina, em tablete, e já sabe que vai tomar a porção de 4 tabletes por dia.
+  2. Leve o 9EAA se a lista que você procura são os nove aminoácidos essenciais, num dosador de 5 g.
+- **skipIf:**
+  1. Passe no 9EAA se você quer só os três de cadeia ramificada: no 9EAA, eles vêm junto com outros seis.
+  2. Passe no BCAA se a sua busca é pela lista dos nove essenciais: o tablete não traz os outros seis.
+
+## relatedArticles sugeridos (só slug)
+
+`glutamina-qual-escolher-black-skull-max-probiotica`, `creatina-black-skull-qual-escolher`, `whey-black-skull-qual-escolher`, `bcaa-max-titanium-qual-escolher`
+
+Links internos no corpo (3): `/cupons/black-skull` (página da loja, uma vez), `/reviews/bcaa-max-titanium-qual-escolher` e `/reviews/glutamina-qual-escolher-black-skull-max-probiotica`. Links de produto: só para o site oficial da loja, sem afiliado.
+
+## Plano de imagens
+
+Capa (Job 6): foto oficial do pote do BCAA 2400 de 100 tabletes, da loja. Sem IA; a licença e o uso da foto ficam para confirmar pelo `GUIA-MIDIA-EDITORIAL.md` [PENDENTE: licença].
+
+| # | Seção | Mostra | Origem | Alt sugerido | Legenda sugerida | href |
+|---|---|---|---|---|---|---|
+| 1 | BCAA 2400 de 100 tabletes | Tabela nutricional do BCAA 2400 (porção de 4 tabletes, 25 porções, leucina, isoleucina e valina) | Imagem da loja, `ids/165594` (`scratchpad\bk\bcaa2400-tabela.jpg`) | Tabela nutricional do BCAA 2400 Black Skull: porção de 4 tabletes, com leucina, isoleucina e valina | Tabela do BCAA 2400, a que decide a porção | nenhum |
+| 2 | 9EAA de 300 g | Tabela nutricional do 9EAA (porção de 5 g, nove aminoácidos essenciais) | Imagem da loja, `ids/165590` (`scratchpad\bk\9eaa-tabela.jpg`) | Tabela nutricional do 9EAA Black Skull de 300 g: porção de 5 g, com nove aminoácidos essenciais | Tabela do 9EAA, a que decide a porção | nenhum |
+
+Nenhuma tabela entra no ar sem o Bruno escolher (pergunta 4 do briefing). Caminhos em `/images/reviews/black-skull/` são sugestão; o nome final sai do Job 6.
+
+## Preços a reler em 01/12
+
+Preços lidos na API VTEX (`products/search`) em 30/11, de venda do site, sem cupom:
+- BCAA 2400, 100 tabletes, `https://www.blackskullusa.com.br/bcaa-2400--aminoacidos--100-tablets/p`: R$ 39,90. Se voltar a R$ 49,90, a dose passa a R$ 2,00, e com o CECILIA10 como conta, a R$ 1,80.
+- 9EAA, 300 g, `https://www.blackskullusa.com.br/9eaa-black-skull/p`: R$ 49,95. Se voltar a R$ 99,90, a dose passa a R$ 1,67, e com o CECILIA10 como conta, a R$ 1,50.
+- Mínimos de frete grátis (dossiê de 12/11): R$ 199,90 (Sul e Sudeste), R$ 249,90 (Centro-Oeste) e R$ 299,90 (demais regiões).
+
+O preço de 30/11 pode ser de campanha; a releitura de 01/12 decide o número final. Refazer depois da releitura: a resposta rápida, as duas doses da tabela, a coluna por grama, as contas com o código, o "Qual escolher" e o frete.
+
+## Fontes por afirmação
+
+| Afirmação | Fonte |
+|---|---|
+| Porção, porções, aminoácidos, kcal e zeros do BCAA 2400 | Tabela nutricional em imagem, `ids/165594`, 30/11 |
+| Porção, porções, aminoácidos, kcal e carboidrato do 9EAA | Tabela nutricional em imagem, `ids/165590`, 30/11 |
+| Ingredientes, "não contém glúten" (BCAA), "não contém lactose nem glúten" e sem cafeína (9EAA) | Ficha de cada produto, API `products/search/<slug>`, 30/11 |
+| Modo de uso, adultos acima de 19 anos, consulta profissional e prazo após o lacre | Ficha de cada produto, 30/11 |
+| Sabor limão como único do 9EAA; só estes dois produtos de aminoácido à venda | API de catálogo e sitemap de produtos (80 itens), 30/11 |
+| Preços de venda de 30/11 | API VTEX, `products/search`, 30/11 |
+| CECILIA10: 10% OFF em todo o site, todas as formas de pagamento | Decisão do Bruno de 13/10 e 14/10 |
+| Mínimos de frete grátis | Dossiê `/institucional/politica-de-entrega`, lido em 12/11 |

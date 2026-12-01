@@ -9,9 +9,9 @@ category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Guia de Escolha"
 anexo_tipo: "Anexo-Suplementos-Alimentos"
-status: "briefing"
+status: "rascunho"
 responsavel: "Claude"
-proxima_acao: "decisao-do-bruno"
+proxima_acao: "revisao-job3"
 bloqueado_por: ""
 score_autoridade: 74
 score_conversao: 60
@@ -229,3 +229,170 @@ Abreviações de fonte: T60 = tabela nutricional do pote de 60 (`166006`); T120 
 - **Termos da ficha que não entram:** "queima calórica", "emagrecimento", "redução de gordura", "termogênese", "bloqueia a adenosina", "foco", "energia", "performance". O texto não os repete como efeito; responde o FAQ de "emagrece" dizendo que o guia não trata disso.
 - **Relatório de 30/11 não relido:** Trends, SERP e estoque do relatório não entram como fato.
 - **Leitura de 23/10 do dossiê (pautas A6, A12, A14):** trata de pré-treino e de tabela de outro produto; não muda nada desta pauta.
+
+
+# Rascunho (Job 2, 30/11/2026)
+
+> Status: rascunho (Job 2, 30/11), aguarda o Job 3. Todo preço e toda conta marcados com [RELER 01/12] vêm da leitura de 30/11 e são provisórios. A marcação sai antes do Job 4. Advertências do verso do rótulo não foram lidas: onde entram, está [PENDENTE: verso do rótulo].
+
+## Metadados
+
+- **slug:** `thermo-flame-black-skull-e-bom`
+- **title:** Thermo Flame Black Skull: 60 ou 120 tabletes, cafeína por porção e preço por porção
+- **seoTitle:** Thermo Flame Black Skull: cafeína por porção e preço (52 caracteres)
+- **metaDescription:** Com o código CECILIA10, 10% OFF na Black Skull. O Thermo Flame declara 360 mg de cafeína por porção de 2 tabletes, nos potes de 60 e de 120. (140 caracteres; o código termina no caractere 22)
+- **description:** O Thermo Flame declara 360 mg de cafeína em cada porção de 2 tabletes, nos potes de 60 e de 120. Veja a conta por tablete, o preço por porção e os avisos da página. (164 caracteres)
+- **category:** guias-praticos-utilidade | **reviewKind:** guia | **type:** Guia de Escolha
+- **affiliate:** black-skull | **coupon:** CECILIA10 | **translationKey:** vazio (só PT)
+- **editorialNote:** Podemos receber comissão pelos links e pelo cupom. Ninguém da equipe usou os produtos.
+
+---
+
+## Resposta rápida
+
+O Thermo Flame da Black Skull vem em pote de 60 ou de 120 tabletes, e o rótulo declara 360 mg de cafeína por porção de 2 tabletes nos dois. O que muda a escolha é o preço por porção, que o capítulo de preço compara. Com o código CECILIA10, o site dá 10% OFF.
+
+*(55 palavras, 3 frases, sem link, sem negrito, sem lista, sem R$.)*
+
+---
+
+## Avisos antes dos números
+
+A loja informa: o produto é indicado para maiores de 19 anos, deve ser usado após consultar profissional de saúde, não contém lactose nem glúten, deve ser consumido em até 30 dias depois de retirado o lacre interno e pede local seco, ao abrigo de luz.
+
+[PENDENTE: verso do rótulo] As advertências de cafeína do verso, com o limite diário e quem não deve usar, entram aqui depois da leitura.
+
+---
+
+## Porção de 2 tabletes e a conta por tablete
+
+A porção do rótulo é de 1,6 g, que são 2 tabletes. O pote de 60 tem 30 porções, e o de 120, 60. Em cada porção, o rótulo declara 360 mg de cafeína e zero em calorias, carboidratos, açúcares, proteínas, gorduras, fibras e sódio.
+
+Conta nossa: 360 mg divididos por 2 tabletes dão 180 mg por tablete.
+
+Pela página do produto, o uso indicado é 1 tablete ao dia. Para atletas, a página indica 1 tablete duas vezes ao dia, uma hora antes do treino. Com 1 tablete, a conta fica em 180 mg; com a porção de 2 tabletes, em 360 mg.
+
+Pela referência da EFSA, a autoridade europeia de segurança alimentar, no parecer de 2015, até 200 mg de uma vez e o total de até 400 mg por dia não levantam preocupação para adultos saudáveis. Para gestantes, o limite é de 200 mg de cafeína por dia, somando todas as fontes.
+
+O próximo aviso é nosso e não está no rótulo: o Thermo Flame não é para quem tem sensibilidade à cafeína nem para quem toma outros estimulantes. Café e outros produtos com cafeína somam ao total.
+
+---
+
+## Os dois potes lado a lado
+
+| Item | Pote de 60 tabletes | Pote de 120 tabletes |
+|---|---|---|
+| Tabletes | 60 | 120 |
+| Porções de 2 tabletes | 30 | 60 |
+| Cafeína por porção | 360 mg | 360 mg |
+| Cafeína por tablete | 180 mg | 180 mg |
+| Calorias por porção | zero | zero |
+| Preço de venda | R$ 23,90 [RELER 01/12] | R$ 39,90 [RELER 01/12] |
+| Preço por porção | R$ 0,80 [RELER 01/12] | R$ 0,67 [RELER 01/12] |
+| Preço por tablete | R$ 0,40 [RELER 01/12] | R$ 0,33 [RELER 01/12] |
+
+*Caption:* Preço de venda da loja em 30/11, sem o riscado e sem frete. Conta nossa: preço dividido pelas porções e pelos tabletes do rótulo. [RELER 01/12]
+
+Por porção, o pote de 120 fica abaixo do de 60 [RELER 01/12]. O de 60 é a compra menor, para conhecer a porção de 2 tabletes antes de um pote maior.
+
+---
+
+## Kit de três potes
+
+O kit reúne três potes de 60 tabletes: são 180 tabletes e 90 porções. O preço de venda é R$ 68,12 [RELER 01/12], ou R$ 0,76 por porção [RELER 01/12] e R$ 0,38 por tablete [RELER 01/12]. A conta por porção fica entre a do pote de 60 e a do de 120. O kit muda o total pago, não a porção.
+
+---
+
+## Preço com o código CECILIA10
+
+O CECILIA10 dá 10% OFF em todo o site, em todas as formas de pagamento. Pela nossa conta, sobre o preço de venda do dia: o pote de 60 sai a R$ 21,51 [RELER 01/12], ou R$ 0,72 por porção [RELER 01/12]; o de 120, a R$ 35,91 [RELER 01/12], ou R$ 0,60 por porção [RELER 01/12]; e o kit, a R$ 61,31 [RELER 01/12], ou R$ 0,68 por porção [RELER 01/12]. É uma conta sobre o preço lido, não um carrinho testado.
+
+O código entra no carrinho da [página da Black Skull](/cupons/black-skull), que reúne as regras do cupom.
+
+---
+
+## Qual pote escolher
+
+Quem quer a menor conta por porção pega o pote de 120 [RELER 01/12]. Quem quer comprar menos de uma vez fica com o de 60 e conhece a porção antes de um pote maior. O kit faz sentido para quem já sabe que vai usar três potes; a porção é a mesma.
+
+Para comparar o preço com o Mercado Livre, veja [Black Skull no Mercado Livre ou no site](/reviews/black-skull-mercado-livre-ou-site). Outro termogênico com cafeína por porção, da Max Titanium, está em [Termogênico Max Titanium: 2Hot, Shot Dry ou Shot Thermo, pela cafeína do rótulo e pelo preço por porção](/reviews/termogenico-max-titanium-qual-escolher). Para pré-treino da marca, o [BOPE e o Bone Crusher](/reviews/pre-treino-black-skull-bope-ou-bone-crusher) estão no guia da linha.
+
+---
+
+## Perguntas frequentes
+
+- Thermo Flame tem quantos mg de cafeína? O rótulo declara 360 mg por porção de 2 tabletes, nos dois potes; a conta por tablete está no capítulo da porção.
+- Thermo Flame emagrece? Este guia não trata de emagrecimento e não cita efeito sobre peso; a dúvida de peso vai a médico ou nutricionista.
+- Thermo Flame tem efeitos colaterais? A tabela do rótulo não traz efeitos, e não usamos o produto. [PENDENTE: verso do rótulo] As advertências do verso entram aqui depois da leitura.
+- Thermo Flame tem sabor? Não: a página do produto diz que é sem sabor.
+
+---
+
+## Quadro Leve se / Passe se (`decision`)
+
+- **takeIf:**
+  - "Leve o pote de 120 tabletes se você quer a menor conta por porção da linha, pelo preço de venda do dia."
+  - "Leve o pote de 60 tabletes se quer comprar menos de uma vez e conhecer a porção de 2 tabletes antes de um pote maior."
+- **skipIf:**
+  - "Passe no Thermo Flame se os 360 mg por porção já são mais do que você quer tomar: a porção do rótulo não muda com o tamanho do pote."
+  - "Passe no kit de três potes se a compra de um pote já cobre a sua rotina: o kit muda o total, não a porção."
+
+---
+
+## Links e relacionados
+
+- Links internos no texto: `/cupons/black-skull` (preço com o código); `/reviews/black-skull-mercado-livre-ou-site`, `/reviews/termogenico-max-titanium-qual-escolher` e `/reviews/pre-treino-black-skull-bope-ou-bone-crusher` (capítulo de escolha).
+- `relatedArticles` sugeridos: `black-skull-mercado-livre-ou-site`, `termogenico-max-titanium-qual-escolher`, `pre-treino-black-skull-bope-ou-bone-crusher`.
+- `cta`: texto "Digite CECILIA10 no carrinho: 10% OFF em todo o site, em todas as formas de pagamento."; label "Ir para a Black Skull"; url `https://www.blackskullusa.com.br/`; `sponsored: true`.
+- Links de produto (sponsored, site oficial, sem afiliado): pote de 60 `https://www.blackskullusa.com.br/termogenico-thermo-flame--60-tabletes/p`; pote de 120 `https://www.blackskullusa.com.br/termogenico-thermo-flame--120-tabletes/p`; kit `https://www.blackskullusa.com.br/termogenico-thermo-flame-60-caps-kit-c-3-unid/p`.
+
+---
+
+## Plano de imagens
+
+Piso: ao menos 1 imagem no corpo além da capa. Este plano traz 4. A capa é do Job 6.
+
+| # | Seção | O que mostra | Origem | Alt sugerido | Legenda sugerida | Link |
+|---|---|---|---|---|---|---|
+| 1 | Os dois potes lado a lado | Frente do pote de 60 tabletes | Foto oficial da loja, `THERMO-FLAME-60-COMP - Vitrine.jpg` (id 166005) | Pote de 60 comprimidos do Thermo Flame, da Black Skull | Thermo Flame, pote de 60 tabletes. | `href` do pote de 60 |
+| 2 | Os dois potes lado a lado | Tabela nutricional do pote de 60 | Imagem da loja, `THERMO-FLAME-60Tabs.jpg` (id 166006) | Tabela nutricional do Thermo Flame de 60 tabletes: porção de 2 tabletes, 360 mg de cafeína | Tabela nutricional do pote de 60 tabletes, como está no rótulo. | sem link |
+| 3 | Os dois potes lado a lado | Tabela nutricional do pote de 120 | Imagem da loja, `THERMO-FLAME-120Tabs.jpg` (id 166010) | Tabela nutricional do Thermo Flame de 120 tabletes: porção de 2 tabletes, 360 mg de cafeína | Tabela nutricional do pote de 120 tabletes, como está no rótulo. | sem link |
+| 4 | Kit de três potes | Foto do kit com três potes de 60 | Foto oficial da loja, `3X-THERMO-FLAME-60-COMP.webp` (id 166264) | Kit com três potes do Thermo Flame de 60 tabletes, da Black Skull | Kit de três potes, cada um de 60 tabletes. | `href` do kit |
+
+Mídia: seguir o `GUIA-MIDIA-EDITORIAL.md` no Job 6. Nenhuma foto de uso: ninguém do site usou o produto. A tabela do kit na galeria da loja é a do pote de 60 (id 166263 é idêntica em bytes ao 166006), então a imagem 2 é a do pote de 60.
+
+---
+
+## Fontes por afirmação
+
+| Afirmação no texto | Fonte exata | Tipo |
+|---|---|---|
+| Potes de 60 e 120 tabletes; kit de três potes | API VTEX de 30/11, produtos 107, 106 e 129 | Catálogo |
+| Porção de 1,6 g (2 tabletes); 30 e 60 porções | Tabelas dos potes de 60 (166006) e de 120 (166010) | Rótulo |
+| 360 mg de cafeína por porção, nos dois potes | Tabelas 166006 e 166010, linha cafeína | Rótulo |
+| Zero em calorias, carboidratos, açúcares, proteínas, gorduras, fibras e sódio | Tabelas 166006 e 166010 | Rótulo |
+| 180 mg por tablete | 360 ÷ 2 | Conta nossa |
+| Uso de 1 tablete ao dia; atletas, 1 tablete duas vezes ao dia, uma hora antes do treino | Página do produto, campo de modo de consumo (30/11) | Loja |
+| Maiores de 19 anos; consultar profissional; sem lactose e sem glúten; 30 dias após o lacre; local seco e ao abrigo de luz | Página do produto (30/11) | A loja informa |
+| Sem sabor | Página do produto (30/11) | Loja |
+| Kit com 90 porções | Página do kit (produto 129), campo de porções | Loja (sem a lista de ingredientes do kit) |
+| EFSA: 200 mg de uma vez e 400 mg por dia para adultos saudáveis; 200 mg por dia para gestantes; parecer de 2015 | https://www.efsa.europa.eu/en/topics/topic/caffeine, lida em 30/11 | Referência externa |
+| Sensibilidade à cafeína, outros estimulantes, café e outros produtos somam | Decisão do Bruno de 30/11 (pergunta 2) | Aviso nosso (não é do rótulo) |
+| Preços de venda R$ 23,90, R$ 39,90 e R$ 68,12 | API VTEX, `Price`, 30/11 | Preço [RELER 01/12] |
+| Preços por porção e por tablete; contas com CECILIA10 | Conta nossa sobre os preços acima | Conta [RELER 01/12] |
+| 10% OFF em todo o site, em todas as formas de pagamento | `couponsData.ts` (black-skull) e dossiê da loja | Condição comercial |
+| Advertências de cafeína, limite diário, quem não deve usar | Verso do rótulo, não lido | [PENDENTE: verso do rótulo] |
+
+---
+
+## Preços a reler em 01/12
+
+30/11 é o dia da leitura. Todo número marcado acima vem dela e precisa ser relido no dia da publicação, com o preço de venda (nunca o riscado, nunca Pix, nunca campanha de outro dia). Depois da releitura, refazer a conta por porção e por tablete, o CECILIA10 e a frase "o pote de 120 tem a menor conta por porção".
+
+| Produto | URL | Número usado (30/11) | Onde aparece |
+|---|---|---|---|
+| Thermo Flame 60 tabletes | https://www.blackskullusa.com.br/termogenico-thermo-flame--60-tabletes/p | R$ 23,90 | Tabela; conta com CECILIA10 (R$ 21,51); por porção (R$ 0,80 e R$ 0,72); por tablete (R$ 0,40) |
+| Thermo Flame 120 tabletes | https://www.blackskullusa.com.br/termogenico-thermo-flame--120-tabletes/p | R$ 39,90 | Tabela; conta com CECILIA10 (R$ 35,91); por porção (R$ 0,67 e R$ 0,60); por tablete (R$ 0,33); capítulo de escolha |
+| Kit de três potes | https://www.blackskullusa.com.br/termogenico-thermo-flame-60-caps-kit-c-3-unid/p | R$ 68,12 | Capítulo do kit; conta com CECILIA10 (R$ 61,31); por porção (R$ 0,76 e R$ 0,68) |
+
+A data da legenda da tabela passa para a data da releitura. Datas no corpo: 1 (a da legenda) e 1 (a do parecer da EFSA, 2015).
