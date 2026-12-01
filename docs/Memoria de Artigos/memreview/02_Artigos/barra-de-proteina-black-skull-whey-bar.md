@@ -9,9 +9,9 @@ category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Guia de Escolha"
 anexo_tipo: "Anexo-Suplementos-Alimentos"
-status: "revisado"
+status: "em-conformacao-json"
 responsavel: "Claude"
-proxima_acao: "capa-job6"
+proxima_acao: "releitura-precos-0112"
 bloqueado_por: ""
 score_autoridade: 64
 score_conversao: 56
@@ -518,7 +518,7 @@ Itens 1 a 10: passam (3 imagens no corpo além da capa; 3 links internos; `edito
 - "Quem decide é a restrição" e "o que pesa é a forma de compra" → "A caixa vem com 12 barras do mesmo sabor. No site da Black Skull, a Gourmet Zero é vendida em caixa fechada."
 - Glúten segue no corpo e no FAQ junto do aviso dos cereais.
 
-## Capa e imagens (Job 6, 30/11/2026, aguardando aprovação do Bruno)
+## Capa e imagens (Job 6, aprovado por Bruno em 30/11/2026)
 
 Lote `docs/auditoria-capas/lote-20261130-black-skull-bk1-bk3/` (local, não versionado). Modelo do painel verde, fotos oficiais do catálogo público da Black Skull, logo do repositório.
 

@@ -9,9 +9,9 @@ category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Guia de Escolha"
 anexo_tipo: "Anexo-Suplementos-Alimentos"
-status: "revisado"
+status: "em-conformacao-json"
 responsavel: "Claude"
-proxima_acao: "capa-job6"
+proxima_acao: "releitura-precos-0112"
 bloqueado_por: ""
 score_autoridade: 74
 score_conversao: 60
@@ -445,7 +445,7 @@ Itens 1 a 10: passam (matriz conferida contra o texto; orientação profissional
 - Saiu "conhecer a porção de 2 tabletes" do corpo e do `decision` (podia soar como convite a tomar os dois juntos); o pote de 60 fica com "custa menos na compra avulsa" [RELER 01/12].
 - Kit: "O kit reúne três potes de 60 tabletes, com 90 porções no total."
 
-## Capa e imagens (Job 6, 30/11/2026, aguardando aprovação do Bruno)
+## Capa e imagens (Job 6, aprovado por Bruno em 30/11/2026)
 
 Lote `docs/auditoria-capas/lote-20261130-black-skull-bk1-bk3/` (local, não versionado). Modelo do painel verde, fotos oficiais do catálogo público da Black Skull, logo do repositório.
 

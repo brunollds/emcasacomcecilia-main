@@ -8,9 +8,9 @@ category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Guia de Escolha"
 anexo_tipo: "Anexo-Suplementos-Alimentos"
-status: "revisado"
+status: "em-conformacao-json"
 responsavel: "Claude"
-proxima_acao: "capa-job6"
+proxima_acao: "releitura-precos-0112"
 bloqueado_por: null
 pauta_id: "BK2"
 affiliate: "black-skull"
@@ -479,7 +479,7 @@ Itens 1 a 10: passam (item 9 com 3 imagens no plano; `editorialNote` curto e sem
 - 9EAA: "a conta fecha em cima do prazo: quem pula dias passa dos 60" → "rende 60 porções, e a marca recomenda consumir em até 60 dias após retirar o lacre".
 - "Qual escolher" decide pela composição e aponta a tabela para o preço.
 
-## Capa e imagens (Job 6, 30/11/2026, aguardando aprovação do Bruno)
+## Capa e imagens (Job 6, aprovado por Bruno em 30/11/2026)
 
 Lote `docs/auditoria-capas/lote-20261130-black-skull-bk1-bk3/` (local, não versionado). Modelo do painel verde, fotos oficiais do catálogo público da Black Skull, logo do repositório.
 
