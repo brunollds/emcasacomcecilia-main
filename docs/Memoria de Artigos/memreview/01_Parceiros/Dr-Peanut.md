@@ -18,7 +18,7 @@ Bruno, 13/10).
 
 | Fato / Condição Comercial | Tipo | Fonte Canônica | Consultado Em | Rever Até | Escopo / Regras | Confiança |
 |---|---|---|---|---|---|---|
-| Cupom `DREMCASACOMCECILIA`: 10% OFF em todo o site | condicao_comercial_volatil | `src/lib/couponsData.ts` (slug: `dr-peanut`) | 2026-10-13 | 2026-11-13 | Todas as formas de pagamento; soma com as promoções vigentes (Bruno, 13/10) | Alta |
+| Cupom `DREMCASACOMCECILIA`: 10% OFF em todo o site | condicao_comercial_volatil | `src/lib/couponsData.ts` (slug: `dr-peanut`) | 2026-11-22 | 2026-12-22 | Todas as formas de pagamento; soma com as promoções vigentes (Bruno, 13/10) e com os 3% do Pix. Testado no carrinho em 12/11; conferido em 22/11 | Alta |
 | Sem link de afiliado: `offerUrl` é o site oficial | condicao_comercial_volatil | `offerUrl` em `src/lib/couponsData.ts` | 2026-10-13 | 2026-11-13 | A atribuição é pelo cupom | Alta |
 | Frete grátis quando o total, já com o cupom, chega a R$ 149,90 | condicao_comercial_volatil | Aviso no carrinho | 2026-10-13 | 2026-11-13 | Abaixo disso, frete pela loja | Alta |
 
