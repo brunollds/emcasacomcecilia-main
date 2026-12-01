@@ -34,7 +34,7 @@
   "metaDescription": "Proton Mail 쓸 만할까? 무료 플랜이 주는 것, Mail Plus에서만 되는 것, 갱신 금액, Gmail과 함께 쓰는 방법을 확인하세요.",
   "publishedAt": "2026년 11월 29일",
   "publishedAtISO": "2026-11-29",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-01",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -46,7 +46,7 @@
   "cons": [],
   "cta": {
     "text": "Mail Plus 12개월 플랜은 한 번에 결제되고, 첫해보다 높은 금액으로 자동 갱신됩니다. 결제 화면에서 통화와 총액을 확인하세요.",
-    "label": "Proton Mail 플랜 보기",
+    "label": "링크로 최대 80% 할인 받기",
     "url": "https://go.getproton.me/SH39L",
     "sponsored": true
   },
@@ -165,7 +165,7 @@
         "**15 GB.** 첨부 파일을 몇 년씩 보관하거나 큰 Gmail 계정을 가져올 사람에게 의미가 있습니다. 이 공간은 Proton Drive와 나눠 씁니다."
       ],
       "comparisonTable": {
-        "caption": "2026년 11월 29일 기준, Proton 플랜 페이지의 미국 달러 가격과 갱신 금액.",
+        "caption": "2026년 12월 1일 기준, Proton 플랜 페이지와 저희 링크에서 확인한 미국 달러 가격과 갱신 금액.",
         "headers": [
           "플랜",
           "첫 기간",
@@ -174,28 +174,28 @@
         "rows": [
           [
             "Mail Plus, 월 결제",
-            "$4.99",
+            "저희 링크로는 첫 달 $1.00, 이후 $4.99",
             "매월 $4.99"
           ],
           [
-            "Mail Plus, 12개월",
-            "$29.88",
+            "Mail Plus, 12개월, 저희 링크 이용",
+            "$35.88",
             "12개월마다 $47.88"
           ],
           [
             "Proton Unlimited, 12개월",
-            "$77.88",
+            "$119.88",
             "12개월마다 $119.88"
           ]
         ]
       },
       "postParagraphs": [
-        "12개월 플랜은 한 번에 결제되고 갱신은 자동입니다. 표의 가격으로 저희가 계산하면, 12개월 플랜으로 2년은 $77.76이고 월 결제로 같은 2년은 월 요금이 바뀌지 않는다면 $119.76입니다.",
+        "저희 링크로는 월 결제가 최대 80% 할인되며, 첫 달에만 적용됩니다. 첫 결제 $1.00은 $4.99보다 80% 낮습니다. 12개월 플랜은 첫해 최대 40% 할인이 적용되고 한 번에 결제되며 갱신은 자동입니다. 표의 가격으로 저희가 계산하면, 12개월 플랜으로 2년은 $83.76($35.88에 갱신 $47.88을 더한 금액)이고, 월 결제로 $4.99를 24번 내면 $119.76이며, 저희 링크로 첫 달을 $1.00에 내면 합계는 $115.77입니다.",
         "Proton의 유료 VPN, 비밀번호 관리자, 클라우드까지 쓰려면 Unlimited를 보세요. Proton은 한 계정에 Plus 플랜 두 개를 묶어 주지 않습니다. 전체 계산은 [Proton Unlimited 가치가 있을까요?](/ko/reviews/proton-unlimited-worth-it-ko)에 있습니다."
       ],
       "links": [
         {
-          "label": "Mail Plus와 갱신 가격 보기",
+          "label": "링크로 최대 80% 할인 받기",
           "href": "https://go.getproton.me/SH39L",
           "sponsored": true
         }
@@ -245,7 +245,7 @@
       ],
       "links": [
         {
-          "label": "Proton Mail 플랜 보기",
+          "label": "링크로 최대 80% 할인 받기",
           "href": "https://go.getproton.me/SH39L",
           "sponsored": true
         }

@@ -241,7 +241,7 @@
       "bullets": [
         "**Usa só o e-mail, e o grátis dá conta:** fique no grátis. É o nosso caso.",
         "**Quer só a VPN:** o VPN Plus avulso custa menos que o Unlimited nos dois períodos. A conta está em [Proton VPN vale a pena?](/reviews/proton-vpn-vale-a-pena). Se está comparando com a NordVPN, veja [Proton VPN ou NordVPN](/reviews/proton-vpn-ou-nordvpn).",
-        "**Quer VPN e senhas:** compare o pacote VPN x Pass Plus, que renova abaixo do Unlimited.",
+        "**Quer VPN e senhas:** veja também o pacote VPN x Pass Plus da página de ofertas da Proton e compare o preço dele com o do Unlimited.",
         "**Quer e-mail e VPN pagos:** numa conta só, é o Unlimited.",
         "**Quer três ou quatro serviços, ou 15 endereços e 3 domínios:** o Unlimited junta tudo numa conta e custa menos que a soma dos avulsos.",
         "**Quer dividir com mais uma pessoa:** olhe o Duo.",
@@ -303,7 +303,7 @@
       "você usa ou vai usar três ou quatro serviços pagos da Proton, ou precisa de vários endereços e domínios próprios."
     ],
     "skipIf": [
-      "você só quer a VPN, ou VPN e senhas: o VPN Plus e o pacote VPN x Pass Plus custam menos.",
+      "você só quer a VPN: o VPN Plus sozinho custa menos, no primeiro ano e na renovação.",
       "o plano grátis do Mail resolve o seu uso ou o valor da renovação não cabe no orçamento."
     ]
   },

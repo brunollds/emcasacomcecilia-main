@@ -34,7 +34,7 @@
   "metaDescription": "Proton Mail conviene? Scopri cosa offre il piano gratuito, cosa sblocca solo Mail Plus, quanto costa al rinnovo e come usarlo insieme a Gmail.",
   "publishedAt": "29 novembre 2026",
   "publishedAtISO": "2026-11-29",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-01",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -46,7 +46,7 @@
   "cons": [],
   "cta": {
     "text": "Il piano di 12 mesi di Mail Plus viene addebitato in anticipo e si rinnova da solo a un importo più alto di quello del primo anno. Controlla valuta e totale al pagamento.",
-    "label": "Vedi i piani di Proton Mail",
+    "label": "Ottieni fino all'80% di sconto con il link",
     "url": "https://go.getproton.me/SH39L",
     "sponsored": true
   },
@@ -165,7 +165,7 @@
         "**I 15 GB.** Fanno la differenza per chi conserva allegati per anni o importerà una casella Gmail grande. Lo spazio è condiviso con Proton Drive."
       ],
       "comparisonTable": {
-        "caption": "Prezzi del 29/11/2026, in dollari, nella pagina dei piani di Proton, con il rinnovo accanto.",
+        "caption": "Prezzi letti il 01/12/2026, in dollari, nella pagina dei piani di Proton e con il nostro link, con il rinnovo accanto.",
         "headers": [
           "Piano",
           "Primo periodo",
@@ -174,28 +174,28 @@
         "rows": [
           [
             "Mail Plus, mese per mese",
-            "$4.99",
+            "$1.00 nel 1º mese con il nostro link; poi $4.99",
             "$4.99 al mese"
           ],
           [
-            "Mail Plus, 12 mesi",
-            "$29.88",
+            "Mail Plus, 12 mesi, con il nostro link",
+            "$35.88",
             "$47.88 ogni 12 mesi"
           ],
           [
             "Proton Unlimited, 12 mesi",
-            "$77.88",
+            "$119.88",
             "$119.88 ogni 12 mesi"
           ]
         ]
       },
       "postParagraphs": [
-        "Il piano di 12 mesi viene addebitato in un'unica soluzione e il rinnovo è automatico. Calcolo nostro, con i prezzi della tabella: due anni nel piano di 12 mesi fanno $77.76; mese per mese, gli stessi due anni fanno $119.76, se la rata mensile non cambia. Nella lettura del 29/11/2026, il selettore di Proton mostrava gli stessi valori in euro (ad esempio 29,88 € nel primo anno di Mail Plus e 47,88 € al rinnovo).",
+        "Con il nostro link, il mensile ha fino all'80% di sconto, solo nel primo mese: il primo pagamento di $1.00 è l'80% sotto i $4.99. Il piano di 12 mesi, con fino al 40% di sconto sul primo anno, viene addebitato in un'unica soluzione e il rinnovo è automatico. Calcolo nostro, con i prezzi della tabella: due anni nel piano di 12 mesi fanno $83.76 ($35.88 più il rinnovo di $47.88); mese per mese, 24 rate da $4.99 fanno $119.76, e con il primo mese a $1.00 con il nostro link il totale scende a $115.77. Nella lettura del 01/12/2026, il selettore di Proton mostrava gli stessi valori in euro (ad esempio 35,88 € nel primo anno di Mail Plus con il link e 47,88 € al rinnovo).",
         "Chi vuole anche la VPN, il gestore di password o il cloud a pagamento di Proton guarda Unlimited, perché Proton non unisce due piani Plus nello stesso account. Il calcolo completo è in [Proton Unlimited conviene?](/it/reviews/proton-unlimited-conviene)."
       ],
       "links": [
         {
-          "label": "Vedi il prezzo di Mail Plus e del rinnovo",
+          "label": "Ottieni fino all'80% di sconto con il link",
           "href": "https://go.getproton.me/SH39L",
           "sponsored": true
         }
@@ -245,7 +245,7 @@
       ],
       "links": [
         {
-          "label": "Vedi i piani di Proton Mail",
+          "label": "Ottieni fino all'80% di sconto con il link",
           "href": "https://go.getproton.me/SH39L",
           "sponsored": true
         }

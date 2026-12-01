@@ -19,7 +19,7 @@
   "metaDescription": "¿Vale la pena Proton Unlimited? Qué incluye, por qué Proton no junta dos planes Plus en una cuenta y cuánto cuesta el paquete en la renovación.",
   "publishedAt": "27 de noviembre de 2026",
   "publishedAtISO": "2026-11-27",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-01",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -31,7 +31,7 @@
     {
       "heading": "Respuesta rápida",
       "paragraphs": [
-        "Sí, cuando quieres correo y VPN de pago en la misma cuenta, o tres servicios de Proton o más: no permite juntar dos planes Plus en una cuenta, y Unlimited es el camino. Para solo la VPN, solo el correo o VPN con contraseñas hay un plan más barato. La renovación sale muy por encima del primer año."
+        "Sí, cuando quieres correo y VPN de pago en la misma cuenta, o tres servicios de Proton o más: no permite juntar dos planes Plus en una cuenta, y Unlimited es el camino. Para solo la VPN, solo el correo o VPN con contraseñas hay un plan más barato. El anual cuesta $119.88 en la página pública y se renueva por el mismo valor."
       ]
     },
     {
@@ -109,11 +109,11 @@
       "heading": "La cuenta: un plan Plus, el paquete VPN y Pass o Unlimited",
       "paragraphs": [
         "Antes de la cuenta, la regla: Proton no permite tener dos planes Plus en la misma cuenta. El centro de ayuda de Proton VPN pone el ejemplo de VPN Plus con Mail Plus y señala Unlimited para quien quiere las funciones de pago de varios servicios. En una sola cuenta, la elección es entre un Plus, el paquete VPN x Pass Plus de la página de ofertas y Unlimited.",
-        "Los precios de abajo son los de las páginas de Proton, en dólares estadounidenses, con el precio de Black Friday del primer año y el valor de la renovación al lado. Cada plan se cobra por el periodo completo, de una vez, y el descuento se calcula sobre el precio mensual.",
-        "En la lectura del 29/11/2026, el selector de las páginas públicas de Proton también mostraba precios en euros con las mismas cifras de tabla que los planes públicos en dólares (por ejemplo, 77,88 € en el primer año de Unlimited y 119,88 € en su renovación anual); el precio de 2 años de VPN Plus de la página de socios solo se leyó en dólares y reales."
+        "Los precios de abajo son los de las páginas públicas de Proton, en dólares estadounidenses, leídos el 01/12/2026, con el valor de la renovación al lado. Cada plan se cobra por el periodo completo, de una vez.",
+        "En la lectura del 01/12/2026, el selector de las páginas públicas de Proton también mostraba precios en euros con las mismas cifras que en dólares (por ejemplo, 119,88 € para Unlimited anual, tanto en el primer año como en la renovación)."
       ],
       "comparisonTable": {
-        "caption": "Precios del 27/11/2026, de Black Friday, con la renovación al lado. Las sumas de planes sueltos son cuenta nuestra y requieren cuentas separadas.",
+        "caption": "Precios públicos leídos el 01/12/2026, en dólares estadounidenses, con la renovación al lado. Las sumas de planes sueltos son cuenta nuestra y requieren cuentas separadas.",
         "headers": [
           "Qué contratas",
           "Primer periodo",
@@ -122,54 +122,49 @@
         "rows": [
           [
             "Solo Pass Plus (1 año)",
-            "$23.88",
+            "$35.88",
             "$35.88"
           ],
           [
             "Solo Mail Plus o solo Drive Plus (1 año)",
-            "$29.88",
+            "$47.88",
             "$47.88"
           ],
           [
             "Solo VPN Plus (1 año)",
-            "$35.88",
+            "$53.88",
             "$83.88"
           ],
           [
-            "Paquete VPN x Pass Plus (24 meses, página de ofertas)",
-            "$119.76 por los 24 meses",
-            "$107.88"
-          ],
-          [
             "VPN Plus + Mail Plus, en cuentas separadas",
-            "$65.76",
+            "$101.76",
             "$131.76"
           ],
           [
             "Mail Plus + Drive Plus + Pass Plus, en cuentas separadas",
-            "$83.64",
+            "$131.64",
             "$131.64"
           ],
           [
             "Los cuatro planes sueltos, en cuentas separadas",
-            "$119.52",
+            "$185.52",
             "$215.52"
           ],
           [
             "Proton Unlimited (1 año)",
-            "$77.88",
+            "$119.88",
             "$119.88"
           ]
         ]
       },
       "postParagraphs": [
-        "Un solo servicio sale siempre más barato que Unlimited, en el primer año y en la renovación. Para VPN y contraseñas, Proton vende el paquete VPN x Pass Plus: en la página de ofertas, se renueva por $107.88 al año, por debajo de la renovación de Unlimited. En 24 meses, el paquete sale por $119.76 y el Unlimited de 2 años, por $191.76. Para tener el correo de pago junto con la VPN, el plan individual en la misma cuenta es Unlimited.",
-        "Con dos servicios en cuentas separadas, VPN Plus y Mail Plus cuestan menos que Unlimited en el primer año y más en la renovación. Las filas de dos, tres y cuatro servicios sueltos son suma nuestra y solo existen con cuentas separadas, cada una con su propio inicio de sesión. Aun así, a partir del tercer servicio la suma supera a Unlimited en los dos periodos: los cuatro juntos cuestan $41.64 más en el primer año y $95.64 más en la renovación.",
-        "Para quien solo quiere la VPN, el camino es otro. Con el enlace de socios, el VPN Plus de 2 años aparece a $59.76 por los primeros 24 meses y se renueva por $83.88 cada 12 meses. La cuenta completa está en [¿Vale la pena Proton VPN?](/es/reviews/proton-vpn-vale-la-pena)."
+        "Un solo servicio sale siempre más barato que Unlimited, en el primer año y en la renovación. Para VPN y contraseñas, hay un paquete VPN x Pass Plus en otra página de Proton; no leímos su precio en esta fecha, por eso no entra en la tabla. Para tener el correo de pago junto con la VPN, el plan individual en la misma cuenta es Unlimited.",
+        "Con dos servicios en cuentas separadas, VPN Plus y Mail Plus cuestan menos que Unlimited en el primer año y más en la renovación. Las filas de dos, tres y cuatro servicios sueltos son suma nuestra y solo existen con cuentas separadas, cada una con su propio inicio de sesión. Aun así, a partir del tercer servicio la suma supera a Unlimited en los dos periodos: los cuatro juntos cuestan $65.64 más en el primer año y $95.64 más en la renovación.",
+        "Para quien solo quiere la VPN, el camino es otro. Con el enlace de socios, el VPN Plus de 2 años aparece a $71.76 por los primeros 24 meses y se renueva por $83.88 cada 12 meses. La cuenta completa está en [¿Vale la pena Proton VPN?](/es/reviews/proton-vpn-vale-la-pena)."
       ],
       "links": [
         {
-          "label": "Ver los planes de Proton",
+          "label": "Consigue hasta un 80 % de descuento con el enlace",
           "href": "https://go.getproton.me/SH39K",
           "sponsored": true
         }
@@ -178,11 +173,11 @@
     {
       "heading": "Ciclo de 1 mes, 1 año o 2 años",
       "paragraphs": [
-        "El mensual es el menor desembolso para empezar, y el plan de 1 año tiene el menor valor por mes; el de 2 años solo le gana por $6.00 en total.",
+        "El mensual es el menor desembolso para empezar. Por mes, el plan de 2 años es el más barato ($7.99); el de 1 año sale a $9.99.",
         "Unlimited tiene tres ciclos en la página de precios. El cobro es por adelantado en todos, y el valor destacado (el «por mes») es solo la división del total."
       ],
       "comparisonTable": {
-        "caption": "Proton Unlimited por ciclo, en dólares estadounidenses. Confirma la moneda y el total en el pago.",
+        "caption": "Proton Unlimited por ciclo, en dólares estadounidenses, leído el 01/12/2026. Confirma la moneda y el total en el pago.",
         "headers": [
           "Ciclo",
           "Por mes",
@@ -198,8 +193,8 @@
           ],
           [
             "1 año",
-            "$6.49",
-            "$77.88",
+            "$9.99",
+            "$119.88",
             "$119.88 cada 12 meses"
           ],
           [
@@ -211,13 +206,13 @@
         ]
       },
       "postParagraphs": [
-        "Pagar 12 meses seguidos en el mensual costaría $155.88. El año cobrado de una vez sale por $77.88, pero la renovación sube $42.00, hasta $119.88. El plan de 2 años cuesta $191.76; un año más una renovación sumaría $197.76, es decir, $6.00 más. El de 2 años inmoviliza el dinero durante más tiempo.",
-        "La renovación es automática, según el sitio de Proton. Anota la fecha del cobro el día de la compra. Para probar primero la VPN, la página de precios de Proton VPN anuncia Unlimited a $1.00 el primer mes, que luego se renueva a $12.99 al mes."
+        "Pagar 12 meses seguidos en el mensual costaría $155.88. El año cobrado de una vez sale por $119.88, y la renovación sigue en el mismo valor. El plan de 2 años cuesta $191.76, $48.00 menos que dos años seguidos del plan de 1 año ($239.76). El de 2 años inmoviliza el dinero durante más tiempo.",
+        "La renovación es automática, según el sitio de Proton. Anota la fecha del cobro el día de la compra. En la lectura del 01/12/2026, la página de precios de Proton VPN mostraba el ciclo de 1 mes sin descuento ($12.99 en Unlimited). La oferta de $1.00 el primer mes de Unlimited era de Black Friday y terminó."
       ],
       "image": {
         "src": "/images/reviews/proton/proton-unlimited-vale-a-pena-precos-usd.webp",
-        "alt": "Página de precios de Proton en inglés, en dólares estadounidenses: la tarjeta de Unlimited de 1 año con $12.99 tachado, $6.49 al mes, 50% OFF, cobrados $77.88 por los primeros 12 meses y con renovación de $119.88 cada 12 meses.",
-        "caption": "Página de precios de Proton en dólares, 27/11/2026."
+        "alt": "Captura de la tarjeta de Unlimited en la página de precios de Proton, tomada durante Black Friday, con el plan de 1 año y la renovación anual.",
+        "caption": "Captura de la campaña, ya terminada. Los precios de hoy están en la tabla de arriba."
       }
     },
     {
@@ -225,14 +220,14 @@
       "paragraphs": [
         "Para compartir con una persona más, Duo sale más barato por persona que Unlimited en la renovación.",
         "Duo y Family aparecen en la página de planes para familias. Duo atiende hasta 2 usuarios, tiene 2 TB y cuesta $14.99 al mes, o $179.88 cobrados cada 12 meses. Family atiende hasta 6 personas que viven juntas, tiene 3 TB y cuesta $23.99 al mes, o $287.88 cada 12 meses.",
-        "Unlimited es una cuenta individual de 1 usuario. Duo tiene sentido para compartir el paquete con una persona más: por persona, sale a $89.94 al año, por debajo de los $119.88 de Unlimited en la renovación y por encima de los $77.88 del primer año (cuenta nuestra). No comparamos lo que cada servicio entrega en Duo y en Family con Unlimited, solo el precio y el espacio; confírmalo en la página antes de cambiar.",
+        "Unlimited es una cuenta individual de 1 usuario. Duo tiene sentido para compartir el paquete con una persona más: por persona, sale a $89.94 al año, por debajo de los $119.88 de Unlimited (cuenta nuestra). No comparamos lo que cada servicio entrega en Duo y en Family con Unlimited, solo el precio y el espacio; confírmalo en la página antes de cambiar.",
         "Proton no vende un plan vitalicio de Unlimited. En un texto de su blog sobre la cuenta vitalicia, la empresa dice que la cuenta no está disponible para comprar y solo sale en la rifa benéfica de fin de año. En la consulta del 29/11/2026, la página de soporte de Proton ofrecía el paquete Proton Pass + SimpleLogin Lifetime por un pago único de $199 (disponible en dólares, euros o francos suizos para cuentas individuales), que cubre solo Pass y SimpleLogin, y no Unlimited."
       ]
     },
     {
       "heading": "Lo que juega en contra",
       "bullets": [
-        "**La renovación es bastante mayor.** El segundo año de Unlimited cuesta cerca de la mitad más que el primero; los valores están en la tabla de ciclos.",
+        "**La renovación no tiene descuento.** El anual se renueva por el mismo valor del primer año, $119.88, y la tabla de ciclos trae los números.",
         "**El cobro es por adelantado.** El año o los 2 años salen de una vez, y la renovación es automática.",
         "**Los medios de pago son limitados.** Proton indica Visa, Mastercard, American Express y PayPal; créditos con efectivo, transferencia o Bitcoin solo después de crear la cuenta.",
         "**Cancelar es un downgrade.** Lo que pase del límite del plan nuevo hay que borrarlo; el detalle está en las preguntas frecuentes.",
@@ -248,11 +243,11 @@
       "bullets": [
         "**Usas solo el correo y el gratuito te basta:** quédate con el gratuito. Es nuestro caso.",
         "**Quieres solo la VPN:** el VPN Plus suelto cuesta menos que Unlimited en los dos periodos. La cuenta está en [¿Vale la pena Proton VPN?](/es/reviews/proton-vpn-vale-la-pena). Si lo comparas con NordVPN, mira [Proton VPN o NordVPN](/es/reviews/proton-vpn-o-nordvpn).",
-        "**Quieres VPN y contraseñas:** compara el paquete VPN x Pass Plus, que se renueva por debajo de Unlimited.",
+        "**Quieres VPN y contraseñas:** mira también el paquete VPN x Pass Plus de la página de ofertas de Proton y compara su precio con el de Unlimited.",
         "**Quieres correo y VPN de pago:** en una sola cuenta, es Unlimited.",
         "**Quieres tres o cuatro servicios, o 15 direcciones y 3 dominios:** Unlimited lo reúne todo en una cuenta y cuesta menos que la suma de los planes sueltos.",
         "**Quieres compartir con una persona más:** mira Duo.",
-        "**Quieres el menor precio del día:** Black Friday está en los planes; mira la [guía de Black Friday de Proton](/es/reviews/black-friday-proton-ofertas)."
+        "**Quieres el menor precio de hoy:** compara los descuentos actuales en la [página de cupones de Proton](/es/coupons/proton)."
       ],
       "emphasis": "En una sola cuenta, Proton no junta dos planes Plus. Si quieres correo y VPN de pago, la elección es Unlimited; si quieres solo un servicio, su Plus cuesta menos en los dos periodos.",
       "postParagraphs": [
@@ -260,7 +255,7 @@
       ],
       "links": [
         {
-          "label": "Ver la oferta anual de Proton Unlimited",
+          "label": "Consigue hasta un 80 % de descuento con el enlace",
           "href": "https://go.getproton.me/SH39K",
           "sponsored": true
         }
@@ -270,7 +265,7 @@
       "heading": "Preguntas frecuentes",
       "bullets": [
         "¿Se puede contratar VPN Plus y Mail Plus en la misma cuenta? No. Proton dice que una cuenta no puede tener dos planes Plus; para tener los dos de pago, el camino es Unlimited, que incluye la VPN de pago con hasta 10 dispositivos.",
-        "¿Existe cupón de descuento para Proton Unlimited? No hay cupón. El descuento aparece directamente en el precio del plan, calculado sobre el mensual, y el valor de la renovación viene al lado.",
+        "¿Existe cupón de descuento para Proton Unlimited? No hay cupón. El descuento aparece directamente en el precio del plan, calculado sobre el mensual, y el valor de la renovación viene al lado. Con nuestro enlace, Proton anuncia hasta un 30 % de descuento en el primer año.",
         "¿Existe un Proton Unlimited vitalicio? Proton dice que no lo vende. La cuenta vitalicia solo sale en la rifa benéfica de fin de año; en la página de soporte de la empresa, el paquete vitalicio descrito por $199 cubre únicamente Pass y SimpleLogin.",
         "¿Qué pasa con mis archivos si cancelo? Según las preguntas frecuentes de Proton, cancelar es hacer un downgrade en el panel. Mantienes el acceso, pero tienes que borrar lo que exceda el límite del plan nuevo; con el límite lleno, la cuenta no recibe correo ni sube archivos.",
         "¿Cómo funciona el reembolso de 30 días? Según los términos, vale para la compra inicial, una vez por usuario, y la solicitud y la cancelación tienen que hacerse dentro del plazo; la solicitud se hace por el formulario de soporte y solo vale para una suscripción hecha directamente con Proton."
@@ -280,8 +275,8 @@
   "pros": [],
   "cons": [],
   "cta": {
-    "text": "Con nuestro enlace, Unlimited anual cuesta $77.88 el primer año y se renueva a $119.88 cada 12 meses. El cobro es por adelantado y la renovación es automática; confirma la moneda y el total en el pago.",
-    "label": "Ver la oferta anual de Proton Unlimited",
+    "text": "Con nuestro enlace, el Unlimited anual tiene hasta un 30 % de descuento en el primer año, y la renovación sale al precio vigente, hoy $119.88 cada 12 meses. El cobro es por adelantado y la renovación es automática; confirma la moneda y el total en el pago.",
+    "label": "Consigue hasta un 80 % de descuento con el enlace",
     "url": "https://go.getproton.me/SH39K",
     "sponsored": true
   },
@@ -310,7 +305,7 @@
       "usas, o vas a usar, tres o cuatro servicios de pago de Proton, o necesitas varias direcciones y dominios propios."
     ],
     "skipIf": [
-      "solo quieres la VPN, o VPN y contraseñas: el VPN Plus y el paquete VPN x Pass Plus cuestan menos.",
+      "solo quieres la VPN: el VPN Plus solo cuesta menos, en el primer año y en la renovación.",
       "el plan gratuito de Mail cubre tu uso o el valor de la renovación no cabe en tu presupuesto."
     ]
   }
