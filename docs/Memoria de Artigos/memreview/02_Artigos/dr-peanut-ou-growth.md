@@ -6,9 +6,9 @@ parceiro: "[[Dr-Peanut]]"
 category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Comparativo de Suplemento"
-status: "revisado"
+status: "em-conformacao-json"
 responsavel: "Claude"
-proxima_acao: "capa-job6"
+proxima_acao: "releitura-precos-0112"
 bloqueado_por: "nada; as tabelas por sabor da Dr. Peanut são de 27/10 e o Job 2 relê"
 score_autoridade: 60
 score_conversao: 72
@@ -465,7 +465,7 @@ Pontos para o Bruno:
 - O `editorialNote` ficou "Ninguém da equipe usou os produtos."; o da série Max diz "Ninguém da equipe usou os produtos." Se quiser o mesmo padrão, a troca é de uma frase.
 - O plano de capa mudou de quadro de preço para pote com o código; a decisão final é do Job 6.
 
-## Capa e imagens (Job 6, 30/11/2026, aguardando aprovação do Bruno)
+## Capa e imagens (Job 6, aprovado por Bruno em 01/12/2026)
 
 Lote `docs/auditoria-capas/lote-20261130-dr-peanut-dp1-dp2/` (local, não versionado), fotos do acervo do site.
 

@@ -7,9 +7,9 @@ concorrente: "Power One (NUT Ingredientes), sem link, cupom, foto ou reputação
 category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Comparativo de Suplemento"
-status: "revisado"
+status: "em-conformacao-json"
 responsavel: "Claude"
-proxima_acao: "capa-job6"
+proxima_acao: "releitura-precos-0112"
 bloqueado_por: "[PENDENTE: tabela] a tabela nutricional da Power One não está no HTML da loja"
 data_criacao: "2026-11-30"
 pauta_id: "DP1 (Frente B, GO do Bruno em 30/11/2026)"
@@ -437,7 +437,7 @@ Pendente para 01/12:
 - Reconferir as frases que dependem da ordem dos preços (lista em "Refazer depois da releitura").
 - Fechar os `[LER NO NAVEGADOR]` antes do Job 4.
 
-## Capa e imagens (Job 6, 30/11/2026, aguardando aprovação do Bruno)
+## Capa e imagens (Job 6, aprovado por Bruno em 01/12/2026)
 
 Lote `docs/auditoria-capas/lote-20261130-dr-peanut-dp1-dp2/` (local, não versionado), fotos do acervo do site.
 
