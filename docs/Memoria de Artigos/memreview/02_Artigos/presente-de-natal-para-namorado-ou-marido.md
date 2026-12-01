@@ -11,9 +11,9 @@ reviewKind: "guia"
 type: "Guia de Presentes"
 anexo_tipo: "Anexo-Beleza"
 pauta_id: "NT8"
-status: "pauta-aprovada"
+status: "em-conformacao-json"
 responsavel: "Job-1"
-proxima_acao: "redacao"
+proxima_acao: "releitura-precos-0112"
 bloqueado_por: null
 score_autoridade: 45
 score_conversao: 58
@@ -167,7 +167,7 @@ O artigo responde a uma pergunta de escolha: **o que dar para namorado ou marido
 - **Score A (autoridade):** 45. Ordena bem uma escolha com regra de troca, sem dado próprio.
 - **Score B (visita e conversão):** 58. Leva ao código das três lojas com a troca, mas o código depende do carrinho do dia (pendente) e a faixa da Barbour's depende da leitura de 28/11.
 
-## Capa e imagens (Job 6, 30/11/2026, aguardando aprovação do Bruno)
+## Capa e imagens (Job 6, aprovado por Bruno em 01/12/2026)
 
 Lote `docs/auditoria-capas/lote-20261130-natal-nt8-nt11/` (local, não versionado).
 

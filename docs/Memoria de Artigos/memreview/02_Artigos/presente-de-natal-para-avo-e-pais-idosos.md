@@ -11,9 +11,9 @@ reviewKind: "guia"
 type: "Guia de Presentes"
 anexo_tipo: "nenhum"
 pauta_id: "NT10"
-status: "pauta-aprovada"
+status: "em-conformacao-json"
 responsavel: "Job-1"
-proxima_acao: "redacao"
+proxima_acao: "releitura-precos-0112"
 bloqueado_por: null
 score_autoridade: 45
 score_conversao: 55
@@ -151,7 +151,7 @@ Sem card. Não há peça de roupa nem de beleza no artigo.
 - **Score A (autoridade):** 45. Presente sem nota de cliente e sem dado próprio.
 - **Score B (visita e conversão):** 55. Leva ao código das duas lojas, mas o código da IWS depende do carrinho do dia e a máquina depende de leitura pelo Chrome.
 
-## Capa e imagens (Job 6, 30/11/2026, aguardando aprovação do Bruno)
+## Capa e imagens (Job 6, aprovado por Bruno em 01/12/2026)
 
 Lote `docs/auditoria-capas/lote-20261130-natal-nt8-nt11/` (local, não versionado).
 

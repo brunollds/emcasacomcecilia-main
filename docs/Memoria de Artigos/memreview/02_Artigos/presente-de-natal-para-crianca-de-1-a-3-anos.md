@@ -11,9 +11,9 @@ reviewKind: "guia"
 type: "Guia de Presentes"
 anexo_tipo: "sem-anexo"
 pauta_id: "NT9"
-status: "pauta-aprovada"
+status: "em-conformacao-json"
 responsavel: "Job-1"
-proxima_acao: "redacao"
+proxima_acao: "releitura-precos-0112"
 bloqueado_por: null
 score_autoridade: 40
 score_conversao: 64
@@ -167,7 +167,7 @@ O artigo responde a uma pergunta de compra: **o que dar a uma criança de 1 a 3 
 - **Score A (autoridade):** 40. A loja não tem reputação própria nesta pauta (a CD2 é outra pauta); o texto ganha pela ficha, não pela marca.
 - **Score B (visita e conversão):** 64. Leva ao código com a idade e a faixa, mas o código para brinquedo e o frete dependem do carrinho do dia (pendências 1 e 2).
 
-## Capa e imagens (Job 6, 30/11/2026, aguardando aprovação do Bruno)
+## Capa e imagens (Job 6, aprovado por Bruno em 01/12/2026)
 
 Lote `docs/auditoria-capas/lote-20261130-natal-nt8-nt11/` (local, não versionado).
 
