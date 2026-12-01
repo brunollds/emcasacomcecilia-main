@@ -135,6 +135,8 @@ O estoque único do que ainda não virou artigo: pautas com briefing esperando r
 | AF4 | Arm Fitness no Reclame Aqui: nota e reputação | Arm Fitness (EMCASARM, 5%) | PT | [[arm-fitness-reclame-aqui-nota-reputacao]]; leituras em [[arm-fitness-leituras-0112]] | **Redigida em 01/12** (`id: 1622`); 6m Ótima `9,2` (`56` avaliadas, `98,2%` resolvidas), 12m RA1000 `9,3`, atraso `33,9%`, revisão ChatGPT e GO visual e CDN em 01/12. Reler na virada do mês |
 | AF5 | Arm Fitness é confiável? CNPJ, troca e entrega | Arm Fitness (EMCASARM, 5%) | PT | [[arm-fitness-e-confiavel]]; leituras em [[arm-fitness-leituras-0112]] | **Redigida em 01/12** (`id: 1623`); CNPJ ativo em Gaspar (SC), prazo médio de 72h úteis e regras de troca, revisão ChatGPT e GO visual e CDN em 01/12 |
 | AF6 | Presente de Natal fitness feminino: peças da Arm Fitness por faixa de preço | Arm Fitness (EMCASARM, 5%) | PT | [[presente-de-natal-fitness-feminino-arm-fitness]]; leituras em [[arm-fitness-leituras-0112]] | **Redigida em 01/12** (`id: 1624`, na `natal-2026` e linkada de `presente-natal-quem-treina`); pedido simulado SP `07/12` -> `23–24/12`, troca pelo comprador, card de estilo, revisão ChatGPT e GO visual e CDN em 01/12 |
+| PB1 | Hipercalórico Probiótica: Massa Nitro ou Mass Monster 3200, pelas calorias, pela proteína por 100 g e pelo custo por 1.000 kcal | Probiótica (PRO10EMCASACOMCECILIA, até 10%) | PT | [[hipercalorico-probiotica-massa-nitro-ou-mass-monster]]; fatos em [[probiotica-reforco-fatos-0112]] | GO do Bruno em 30/11, briefing em 01/12. Valores em reais do carrinho de 01/12 (Massa Nitro R$ 103,77, Mass Monster R$ 167,76; Teste B R$ 311,30 -> R$ 283,92), nunca o percentual da Massa Nitro nem o caso do piso de frete de SP. Ler as tabelas de Chocolate e Morango da Massa Nitro (em imagem) e reler o Chocolate da Mass Monster antes de citar. Perguntas para o Bruno no fim do briefing |
+| PB2 | Pré-treino Probiótica Epic: 200 mg de cafeína por porção, preparo, avisos do rótulo e custo por dose | Probiótica (PRO10EMCASACOMCECILIA, até 10%) | PT | [[pre-treino-probiotica-epic-e-bom]]; fatos em [[probiotica-reforco-fatos-0112]] | GO do Bruno em 30/11, briefing em 01/12. R$ 87,11 com o código (R$ 1,45 por dose). M5 fora do título e da recomendação; sem versão sem cafeína nem sachê (a Beta Alanina 150 g só pela ficha). "Energia, foco e resistência" da ficha fora. Ler o rótulo dos outros cinco sabores (só o Limão lido) |
 
 ## 2. Paradas: esperam um fato ou uma decisão
 
@@ -204,12 +206,7 @@ Fora da Onda 2, já resolvidas:
 - `presente-amigo-secreto-feminino` é a **NT1** (seção 1, GO de 24/11), já redigida no branch `feat/natal-nt1-nt2`, com prazo de ir ao ar até 1º/12, hoje. Falta publicar, não pautar.
 - `qual-dolce-gusto-dar-de-presente-natal`: decidido em 24/11 (NT6) que vira seção do `dolce-gusto-maquinas-qual-escolher` (seção 4), não URL nova, porque a busca é a mesma.
 
-**Probiótica, Frente B (30/11/2026): PB1 e PB2 com GO do Bruno em 30/11; briefing em 01/12, depois da leitura do catálogo, dos rótulos e do carrinho (preço pós-Black Friday). Vão para a seção 1 com o briefing.** Fonte: relatório colado pelo Bruno em 30/11 (dois pareceres; só duas pautas novas sobreviveram), conferido aqui no autocompletar de 30/11 e contra os artigos no ar. O briefing depende da leitura do catálogo, dos rótulos e do carrinho de 01/12.
-
-| Código | Pauta | Parceiros | Busca | Nota |
-|---|---|---|---|---|
-| PB1 | Hipercalórico Probiótica: Massa Nitro ou Mass Monster 3200, pelas calorias e pela proteína por 100 g e pelo custo por 1.000 kcal | Probiótica (PRO10EMCASACOMCECILIA, até 10%) | "massa nitro probiotica" (é boa, engorda, é whey, para que serve, é hipercalórico, tabela nutricional, sabores); "hipercalórico probiotica" (3200, 3kg, massa nitro, zero lactose, como tomar, tabela nutricional); "mass monster 3200 probiotica" | Absorve a reserva de 28/10 (estoque, linha "Probiótica e Max"). Molde: MX1 (`hipercalorico-max-titanium-mass-17500`). "Engorda" só pelas calorias da porção, sem promessa de ganho de peso. O `probiotica-e-boa` cita os dois num parágrafo: ganha o link. "Zero lactose" só se o rótulo declarar |
-| PB2 | Pré-treino Probiótica Epic: cafeína por dose, preparo, avisos do rótulo e custo por dose (e o M5, se houver ficha e estoque em 01/12) | Probiótica (PRO10EMCASACOMCECILIA, até 10%) | "epic probiotica" (para que serve, pré treino, frutas vermelhas, tabela nutricional, 300g); "pré treino probiotica" (sachê, maçã verde, melancia, sem cafeína, é bom, tabela nutricional) | Nenhum artigo no ar cita o Epic. Sem promessa de efeito; cafeína e avisos só pelo rótulo, no molde da MX5 (`horus-elite-max-titanium-e-bom`). "Sem cafeína" só se a loja tiver versão assim |
+**Probiótica, Frente B (30/11/2026): PB1 e PB2 com GO do Bruno em 30/11, briefing em 01/12 com as leituras do catálogo, dos rótulos e do carrinho de 01/12: estão na seção 1.**
 
 Fora do Job 1 agora (relatório): o Whey Zero Lactose vira ampliação do `whey-probiotica-qual-escolher` (Frente A de 01/12); "Probiótica ou Dark Lab" espera duas semanas da MX7 no ar; "Adaptogen ou Probiótica" segue no estoque.
 
@@ -443,6 +440,7 @@ Senha da mala Bagaggio (virou a G10, 21/11); creme para mãos Skelt; como tomar 
 
 | Artigo | Mudança | Origem |
 |---|---|---|
+| `probiotica-e-boa` | No parágrafo dos hipercalóricos, link para a PB1 (`hipercalorico-probiotica-massa-nitro-ou-mass-monster`) quando sair | Briefing da PB1, 01/12 |
 | `cupom-arezzo-schutz-vans-zz-mall` | Link para a ZM10 (`sandalia-reveillon-arezzo-schutz-zz-mall`) quando sair | Onda 2, 01/12 |
 | `bbs-biobio-blush-batom-sombra-fps-63` e `kit-presente-oceane` (quando no ar) | Link para a NT12 (`maquiagem-natal-reveillon-oceane-biobio`) quando sair | Onda 2, 01/12 |
 | `gocase-e-confiavel` e `garrafa-termica-qual-escolher-parceiras` | Link para a GC8 quando sair. Na GC7, a Gocase Fresh 1.200 ml aparece na página em 01/12: conferir se o artigo precisa dela | Onda 2, 01/12 (briefing da GC8) |
