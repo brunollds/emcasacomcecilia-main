@@ -8,7 +8,7 @@ parceiro_slug: "petz"
 category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Guia de Escolha"
-status: "pauta-aprovada"
+status: "pronto-para-deploy"
 responsavel: "Job-1"
 proxima_acao: "leitura da Petz pelo navegador; depois redação (Job 2)"
 bloqueado_por: "[PENDENTE: navegador] leitura dos produtos na Petz; releitura de preço e CEP no dia da redação"
@@ -211,3 +211,5 @@ Busca do site (`/busca?q=`), sem login, sem CEP. Preço exibido na vitrine; o "p
 - **Refúgio (toca, iglu, cama fechada):** Toca Ideal Pequena (R$ 199,99), Toca Griff Dog Bola (R$ 279,99), Casa Iglu Furacão Pet (a partir de R$ 69,99, por tamanho), Iglu Fábrica Pet Exclusive (R$ 255,99), Cama Bonito pra Cachorro Toca Courino (a partir de R$ 289,99 de tabela, com 20% OFF de vitrine). As Mabuu Kitty e Cat Cave são de gato: fora.
 - **Distração (brinquedo recheável):** Spike Osso Recheável (R$ 49,99), Spike Labirinto Recheável (R$ 69,99) e a linha Kong (Extreme a partir de R$ 94,99; os Kong com "27% OFF" na vitrine levam o preço de tabela, não o de campanha).
 - **Consequência para o esqueleto:** os quatro tipos de produto viram dois (refúgio e distração). O "o que fazer" ganha peso e segue só com fonte veterinária pública. Releitura no dia: fichas (tamanho, porte, material) e preço fora da campanha.
+
+- 01/12: redigido e revisado (Job 3 Fable e revisão externa). Produtos: Toca Ideal P/G, Toca Griff Dog Bola, Spike Osso e Spike Labirinto (tapetes de lamber); abafador e colete não encontrados no catálogo consultado. Fontes: CRMV-SP (fogos) e Agência Brasil/CFMV; sem orientação para convulsão além de levar ao veterinário antes da virada. Capa aprovada pelo Bruno; mídia no CDN; PR aberto. Entra na data do Réveillon.
