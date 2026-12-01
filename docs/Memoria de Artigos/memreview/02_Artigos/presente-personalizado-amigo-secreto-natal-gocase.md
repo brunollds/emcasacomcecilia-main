@@ -8,10 +8,10 @@ category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Guia de Presentes"
 anexo_tipo: "nenhum"
-status: "pauta-aprovada"
+status: "pronto-para-deploy"
 responsavel: "Job-1"
-proxima_acao: "leitura do frete pelo CEP de referência (Job 1), depois redação (Job 2)"
-bloqueado_por: "[PENDENTE: navegador] frete e prazo de entrega pelo CEP de referência, lidos no checkout sem finalizar (pergunta 1)"
+proxima_acao: "Job 3 (revisão factual, voz e claims) pela sessão principal; depois Job 5 e publicação"
+bloqueado_por: "nenhum: frete lido no CEP de referência em 01/12 (Job 1 concluído pela sessão principal)"
 data_criacao: "2026-12-01"
 pauta_id: "GC8"
 i18n_cluster: null
@@ -228,3 +228,28 @@ Leituras feitas por leitura direta (sem navegador do app, sem finalizar compra, 
 ## Publicação
 
 Pendente. Sem GO de publicação. Reler antes do Job 2: preços e o "Leve 2, Pague 1" em 10/12; frete pelo CEP de referência antes de redigir; prazo declarado de Fresh e Joy Pro.
+
+## Redação e revisão
+
+- **Job 2 (redação), 01/12/2026.** Rascunho escrito direto no JSON canônico (`content/reviews/presente-personalizado-amigo-secreto-natal-gocase.json`, id 1614, `draft: true`). Resposta rápida de 58 palavras, sem R$ e sem data. Datas no corpo: 1º de dezembro (leitura), 8 e 10 de dezembro (carrinho, CEP de São Paulo capital), 11 e 15 de dezembro (pior caso declarado), 24 de dezembro (chegada sem folga). `bodyDatesReason: "prazo-entrega"`. Nenhuma data em título, legenda de foto ou FAQ.
+- **Rótulos.** "A loja informa:" uma vez (prazo de produção e rastreio, declarados pela loja). "Conta nossa:" uma vez (data-limite pelo pior caso declarado). "Visto no carrinho" no texto como leitura de carrinho, não como teste de checkout.
+- **Divisão por faixa.** Amigo secreto até cinquenta reais: capinha Run Club (R$ 49,90) e garrafa Flow (R$ 29,90). Presente de Natal: copo Lemon Fruit, Fresh, bolsa Fruit Pro e mala Trip. "Leve 2, Pague 1" e preços riscados ficam fora.
+- **Dados não lidos ficam fora ou sinalizados.** Joy Pro: só a menção de nome e iniciais da LP, sem preço nem prazo. Fresh: prazo de produção dito como não informado na página. Custo da personalização da mala e da Fresh: "não aparece preço separado". Regra de 7 dias do Clear: fora do texto.
+- **GC+:** fora do texto. Link de cupom só para `/cupons/gocase`, com a âncora "cupom Gocase".
+- **Links internos:** três no total (`/cupons/gocase`, `/reviews/gocase-e-confiavel`, e o `relatedArticles` de `gocase-e-boa`, `cupom-gocase-como-usar`, `presente-amigo-secreto-masculino`). O NT2 (`presente-amigo-secreto-unissex-ate-50`) não existe no repositório e não foi citado.
+- **Conflito de preço da Fresh.** O briefing traz R$ 139,90 a R$ 169,90; a leitura de 01/12 da sessão principal trouxe R$ 139,90 a R$ 149,90. O texto diz "a partir de R$ 139,90, conforme a cor", que vale para as duas leituras. Confirmar na Fresh antes da publicação.
+- **Pendência de Job 3.** A revisão factual e de voz não foi feita pela redação; cabe à sessão principal.
+
+## Capa e imagens
+
+- **Capa (Job 6).** 1600x900, gerada com `npm run covers:render` a partir de `capa-spec.json` (fora do repositório). Modelo "Guia ou produto": três fotos oficiais de produto em cima e faixa verde com o logo Gocase e o título "Presente personalizado para o Natal". `imageFit: "contain"`. Sem código, sem desconto e sem data na capa. Arquivo: `public/images/reviews/gocase/presente-personalizado-amigo-secreto-natal-gocase-capa.webp`.
+- **Imagens do corpo.** Seis fotos oficiais, em quadrado 800x800 com o fundo branco recortado: `gocase-garrafa-flow-500ml-oficial.webp`, `gocase-capinha-run-club-oficial.webp`, `gocase-copo-lemon-fruit-oficial.webp`, `gocase-garrafa-fresh-ebook-oficial.webp`, `gocase-bolsa-fruit-pro-clear-oficial.webp`, `gocase-mala-trip-clear-oficial.webp`. Origem: `og:image` das páginas de produto da Gocase, lidas em 01/12/2026; cada imagem leva `href` para a página do produto com `rel` sponsored. Cores das fotos: a garrafa Flow e a mala são pretas, a bolsa é rosa, a Fresh é branca. Legendas dizem a cor.
+- **Aprovação do Bruno.** Pendente. Folha de aprovação: ver caminho informado pela sessão de redação.
+- **Upload e manifesto de mídia.** Pendente: o inventário (`scripts/media/inventory.mjs --merge --stdout`) só insere as entradas novas em `data/media-manifest.json`, sem upload FTP, que fica com a sessão principal.
+
+## Status
+
+- Redação (Job 2) e conformação JSON (Job 4) prontas, gates verdes: `validate:content`, `test:review-i18n`, `test:site-search`, `test:article-d2`, `test:partner-hosts`, `test:covers`.
+- Status atual: `em-revisao`, aguardando Job 3 pela sessão principal, depois Job 5, depois publicação com GO do Bruno.
+
+- 01/12: Job 3 (Fable) e revisão externa aplicados; Flow sem personalização na página, foto em capinha/Fresh/Urban; capa com Fresh aprovada pelo Bruno; mídia no CDN; PR aberto. Entra na data do Natal (home-events).
