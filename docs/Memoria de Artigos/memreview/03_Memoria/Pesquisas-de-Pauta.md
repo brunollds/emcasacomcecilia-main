@@ -628,3 +628,15 @@ Relatório colado pelo Bruno em 30/11 (catálogo VTEX, Trends e SERP; números d
 - "whey bar black skull": zero lactose, tem açúcar, tabela nutricional, brownie, morango, 45g, pistache, chocolate. "barra black skull": zero lactose, brownie, pistache, gourmet, tabela nutricional. "gourmet zero black skull" puxa o whey Gourmet Zero Lactose, não a barra.
 
 No acervo em 30/11: nenhum artigo sobre o Thermo Flame (só citado em `black-skull-mercado-livre-ou-site`), nenhum sobre BCAA ou 9EAA da Black Skull, e a Whey Bar só no comparativo `barra-de-proteina-qual-escolher`. Viraram as propostas BK1 a BK3 na Fila.
+
+## Dr. Peanut: Frente B, duelos da pasta de amendoim (30/11/2026)
+
+Relatório colado pelo Bruno em 30/11 (Trends, SERP e Meta Ads; números do relatório, não relidos aqui). Autocompletar conferido em 30/11:
+
+- "pasta de amendoim dr peanut ou ": power one, la ganexa, growth, nutrata (e "engorda ou emagrece", geladeira, antes ou depois do treino, doce de leite).
+- "dr peanut ou growth" existe sozinho; "dr peanut ou power one" só na forma com "pasta de amendoim".
+- "power one pasta de amendoim": integral, é boa, tabela nutricional, chocolate com avelã, ingredientes, 1kg, crocante.
+- "doctor bar": dr peanut, speculoos, chocolate com coco, doce de leite.
+- "dr peanut mercado livre": whey, avelã, cupom, pasta, 600g, alfajor, pistache, buenissimo.
+
+Viraram as propostas DP1 (Power One) e DP2 (Growth) na Fila; a M6 ganhou a nota do link.

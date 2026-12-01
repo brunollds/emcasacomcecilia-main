@@ -2744,11 +2744,15 @@ const STORE_COUPONS: Coupon[] = [
       { title: 'Pré-treino Black Skull: BOPE ou Bone Crusher', url: '/reviews/pre-treino-black-skull-bope-ou-bone-crusher', type: 'review', publishedAt: '2026-10-23' },
       { title: 'Black Skull é boa? O whey, a creatina e o que vale comprar da marca', url: '/reviews/black-skull-e-boa', type: 'review', publishedAt: '2026-11-02' },
       { title: 'Black Skull no Reclame Aqui: nota, reclamações e o que os dados mostram', url: '/reviews/black-skull-reclame-aqui-nota-reputacao', type: 'review', publishedAt: '2026-10-14' },
+      { title: 'Cupom Black Skull primeira compra: CECILIA10 dá 10% OFF e vale nas compras seguintes', url: '/reviews/cupom-black-skull-primeira-compra', type: 'review', publishedAt: '2026-11-12' },
+      { title: 'Hipercalórico Black Skull: Masstodon 3 kg ou Monstrous 2,7 kg, pelo rótulo e pelo preço por 100 g de proteína', url: '/reviews/hipercalorico-black-skull-qual-escolher', type: 'review', publishedAt: '2026-10-27' },
+      { title: 'Black Skull no Mercado Livre ou no site: onde sai mais barato', url: '/reviews/black-skull-mercado-livre-ou-site', type: 'review', publishedAt: '2026-10-27' },
+      { title: 'Black Skull ou Dark Lab: whey e creatina comparados por dose, proteína e preço', url: '/reviews/black-skull-ou-dark-lab', type: 'review', publishedAt: '2026-10-25' },
     ],
-    lastVerified: '2026-11-11',
-    testedAt: '2026-11-11',
+    lastVerified: '2026-11-30',
+    testedAt: '2026-11-30',
     testNote:
-      'Aplicamos o CECILIA10 num kit de 2 wheys Turbo de 907 g em promoção, de R$ 139,80 por R$ 132,81, e o total caiu para R$ 119,53, com R$ 13,28 de desconto: os 10% entraram sobre o preço promocional.',
+      'Em 30/11/2026, aplicamos o CECILIA10 numa sacola com 6 itens, e o total caiu de R$ 434,81 para R$ 391,33, com frete grátis para São Paulo. Numa sacola menor, de R$ 213,60, o total foi a R$ 192,24 e ficou abaixo do mínimo do frete grátis: o frete de R$ 13,26 levou o pedido a R$ 205,50. Em 11/11/2026, num kit de 2 wheys Turbo de 907 g em promoção, de R$ 139,80 por R$ 132,81, o total caiu para R$ 119,53: os 10% entraram sobre o preço promocional.',
     aboutBrand:
       'A Black Skull é uma marca de suplementos para quem treina, com whey protein, creatina, pré-treinos, aminoácidos como glutamina e roupas de treino vendidos no site oficial. O cupom CECILIA10 é o benefício da parceria para quem acompanha o Em Casa com Cecília: dá 10% OFF em todo o site, com qualquer forma de pagamento, e soma com as promoções vigentes. A recomendação é conferir o resumo do pedido antes de finalizar.',
     faqs: [
@@ -2776,6 +2780,11 @@ const STORE_COUPONS: Coupon[] = [
           'O CECILIA10. Ele dá 10% em todo o site para quem compra pela primeira vez e para quem já comprou.',
       },
       {
+        question: 'O CECILIA10 é cupom de influenciadora?',
+        answer:
+          'Sim. É o código da Cecília, do Em Casa com Cecília, testado por nós no checkout. Não testamos a soma com o cupom de outra pessoa; o resumo do pedido mostra qual código ficou aplicado.',
+      },
+      {
         question: 'O cupom CECILIA10 vale no Mercado Livre?',
         answer:
           'Não. O CECILIA10 é usado no checkout do site oficial da Black Skull e não vale no Mercado Livre nem em outros marketplaces. Pelo Mercado Livre, vale o preço do anúncio, sem o cupom.',
@@ -2789,7 +2798,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com produtos em promoção?',
         answer:
-          'Sim. No nosso teste mais recente, os 10% entraram num kit de whey que já estava em promoção: de R$ 132,81 por R$ 119,53.',
+          'Sim. No teste de 11/11/2026, os 10% entraram num kit de whey que já estava em promoção: de R$ 132,81 por R$ 119,53.',
       },
       {
         question: 'O cupom CECILIA10 está funcionando hoje?',
@@ -2799,7 +2808,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom dá frete grátis?',
         answer:
-          'O cupom não dá frete grátis. A Black Skull tem frete grátis acima de R$ 199,90 no Sul e no Sudeste, de R$ 249,90 no Centro-Oeste e de R$ 299,90 nas demais regiões, sobre o total do carrinho já com os descontos.',
+          'O cupom não dá frete grátis. A Black Skull tem frete grátis acima de R$ 199,90 no Sul e no Sudeste, de R$ 249,90 no Centro-Oeste e de R$ 299,90 nas demais regiões, sobre o total do carrinho já com os descontos. No nosso teste, uma sacola de R$ 213,60 ficou em R$ 192,24 com o cupom e pagou R$ 13,26 de frete para São Paulo.',
       },
       {
         question: 'O que fazer se o cupom CECILIA10 não funcionar?',
