@@ -2662,9 +2662,9 @@ const STORE_COUPONS: Coupon[] = [
           'O DREMCASACOMCECILIA. Ele dá 10% em todo o site para quem compra pela primeira vez e para quem já comprou.',
       },
       {
-        question: 'Tem cupom de influenciadora da Dr. Peanut?',
+        question: 'O DREMCASACOMCECILIA é cupom de influenciadora?',
         answer:
-          'O DREMCASACOMCECILIA não é cupom de influenciadora; é o código da parceria da Dr. Peanut com o Em Casa com Cecília, com 10% OFF em todo o site oficial para cliente novo e recorrente.',
+          'Sim. É o código da Cecília, do Em Casa com Cecília, testado por nós no checkout. Não testamos a soma com o cupom de outra pessoa; o resumo do pedido mostra qual código ficou aplicado.',
       },
       {
         question: 'Existe cupom Dr. Peanut de 15%?',
