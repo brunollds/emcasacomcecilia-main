@@ -19,8 +19,8 @@ export const storeBannersData: StoreBanner[] = [
         "tag": "ATÉ"
       }
     },
-    "source": "Banner da home de adaptogen.com.br (\"Black Friday começou, até 50% OFF\"), lido no navegador em 18/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-24"
+    "source": "Banner da home de adaptogen.com.br (\"Black Friday começou, até 50% OFF\"; o menu já traz a aba Cyber Week), lido no navegador em 01/12/2026, sem data de fim",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "aliexpress-black-friday-2026",
@@ -78,8 +78,8 @@ export const storeBannersData: StoreBanner[] = [
         "action": "Ver a campanha"
       }
     },
-    "source": "Menu do site bagaggio.com.br (\"Leve 3 Pague 2\", conferido em 22/11/2026)",
-    "verifiedAt": "2026-11-24"
+    "source": "bagaggio.com.br/black-friday (atalho \"Leve 3 Pague 2\") e /leve3pague2, lido no navegador em 01/12/2026, sem data de fim",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "baw-black-friday-2026",
@@ -100,26 +100,6 @@ export const storeBannersData: StoreBanner[] = [
     },
     "source": "Banner da home de bawclothing.com.br (\"Flash Sale até 90% OFF\"), lido no navegador em 29/11/2026, sem data de fim",
     "verifiedAt": "2026-11-29"
-  },
-  {
-    "id": "belive-black-november-2026",
-    "affiliate": "belive",
-    "slot": "top",
-    "href": "https://belivebefree.com.br/",
-    "art": {
-      "kind": "tag",
-      "value": "30%"
-    },
-    "copy": {
-      "pt": {
-        "headline": "Black November da Belive: até 30% OFF em todo o site",
-        "text": "Campanha da própria Belive. As condições aparecem no site da loja.",
-        "action": "Ver a campanha",
-        "tag": "ATÉ"
-      }
-    },
-    "source": "Faixa do topo de belivebefree.com.br (\"Black November: até 30% OFF em todo o site + desconto extra no Pix\"), lida no navegador em 18/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-24"
   },
   {
     "id": "black-skull-black-friday-2026",
@@ -156,8 +136,8 @@ export const storeBannersData: StoreBanner[] = [
         "action": "Ver a campanha"
       }
     },
-    "source": "Banner \"Black Friday\" da home de lojacolaedecora.com.br e etiquetas Black dos produtos (de -22% a -70%), lido no navegador em 24/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-24"
+    "source": "Menu \"Black Friday\" (/live) e etiquetas Black Friday dos produtos de lojacolaedecora.com.br, com descontos e a etiqueta \"Só hoje\" sem data, lidos no navegador em 01/12/2026",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "denavita-black-friday-2026",
