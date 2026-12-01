@@ -19,7 +19,7 @@
   "metaDescription": "Proton Unlimited 值得買嗎？包含內容、為何 Proton 不讓兩個 Plus 方案放在同一帳號，以及續訂價格。",
   "publishedAt": "2026年11月27日",
   "publishedAtISO": "2026-11-27",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-01",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -31,7 +31,7 @@
     {
       "heading": "快速回答",
       "paragraphs": [
-        "是的，如果你想在同一帳號使用付費信箱和 VPN，或要用三項以上的 Proton 服務，就值得。Proton 不讓兩個 Plus 方案放在同一帳號，路只有 Unlimited。只要 VPN、只要信箱，或只要 VPN 加密碼管理，另有更便宜的方案。續訂價格明顯高於第一年。"
+        "是的，如果你想在同一帳號使用付費信箱和 VPN，或要用三項以上的 Proton 服務，就值得。Proton 不讓兩個 Plus 方案放在同一帳號，路只有 Unlimited。只要 VPN、只要信箱，或只要 VPN 加密碼管理，另有更便宜的方案。年付方案在公開頁面為 119.88 美元，續訂價格相同。"
       ]
     },
     {
@@ -109,10 +109,10 @@
       "heading": "算一算：一個 Plus 方案、VPN 加 Pass 套裝，還是 Unlimited",
       "paragraphs": [
         "算之前先看規則：Proton 不讓同一帳號有兩個 Plus 方案。Proton VPN 說明中心以 VPN Plus 加 Mail Plus 為例，並建議想要多項服務付費功能的人選 Unlimited。在單一帳號中，選擇是一個 Plus、優惠頁面的 VPN x Pass Plus 套裝，或 Unlimited。",
-        "以下價格取自 Proton 的頁面，以美元計，含第一年的黑色星期五價格，旁邊附上續訂金額。每個方案都按整段期間一次收費，折扣以月費為基準計算。"
+        "以下價格取自 Proton 的公開頁面，以美元計，讀取於 2026 年 12 月 1 日，旁邊附上續訂金額。每個方案都按整段期間一次收費。"
       ],
       "comparisonTable": {
-        "caption": "2026 年 11 月 27 日黑色星期五價格，旁附續訂金額。單項方案的加總是我們的計算，需要分開的帳號。",
+        "caption": "2026 年 12 月 1 日讀取的公開價格，以美元計，旁附續訂金額。單項方案的加總是我們的計算，需要分開的帳號。",
         "headers": [
           "你訂閱的內容",
           "第一期",
@@ -121,54 +121,49 @@
         "rows": [
           [
             "僅 Pass Plus（1 年）",
-            "23.88 美元",
+            "35.88 美元",
             "35.88 美元"
           ],
           [
             "僅 Mail Plus 或僅 Drive Plus（1 年）",
-            "29.88 美元",
+            "47.88 美元",
             "47.88 美元"
           ],
           [
             "僅 VPN Plus（1 年）",
-            "35.88 美元",
+            "53.88 美元",
             "83.88 美元"
           ],
           [
-            "VPN x Pass Plus 套裝（24 個月，優惠頁面）",
-            "24 個月共 119.76 美元",
-            "107.88 美元"
-          ],
-          [
             "VPN Plus + Mail Plus，分開的帳號",
-            "65.76 美元",
+            "101.76 美元",
             "131.76 美元"
           ],
           [
             "Mail Plus + Drive Plus + Pass Plus，分開的帳號",
-            "83.64 美元",
+            "131.64 美元",
             "131.64 美元"
           ],
           [
             "四個單項方案全包，分開的帳號",
-            "119.52 美元",
+            "185.52 美元",
             "215.52 美元"
           ],
           [
             "Proton Unlimited（1 年）",
-            "77.88 美元",
+            "119.88 美元",
             "119.88 美元"
           ]
         ]
       },
       "postParagraphs": [
-        "只買一項服務，第一年和續訂時都比 Unlimited 便宜。VPN 加密碼管理，Proton 賣的是 VPN x Pass Plus 套裝：在優惠頁面上每年續訂 107.88 美元，低於 Unlimited 的續訂價。24 個月下來，套裝是 119.76 美元，兩年的 Unlimited 是 191.76 美元。要把付費信箱和 VPN 放在同一帳號，個人方案就是 Unlimited。",
-        "兩項服務分開帳號訂閱時，VPN Plus 加 Mail Plus 第一年比 Unlimited 便宜，續訂時更貴。兩項、三項、四項單項方案的列是我們自己加總的，只有分開的帳號（各有各的登入）才成立。即便如此，從第三項服務起，兩段期間的加總都超過 Unlimited：四項合計第一年多 41.64 美元，續訂時多 95.64 美元。",
-        "只想要 VPN 的人，路不一樣。透過合作夥伴連結，兩年的 VPN Plus 前 24 個月為 59.76 美元，之後每 12 個月續訂 83.88 美元。完整算法請見[Proton VPN 值得買嗎？](/zh-hant/reviews/proton-vpn-worth-it-zh-hant)。"
+        "只買一項服務，第一年和續訂時都比 Unlimited 便宜。VPN 加密碼管理，Proton 在另一個頁面有 VPN x Pass Plus 套裝；我們在這個日期沒有讀到它的價格，所以沒有放進表格。要把付費信箱和 VPN 放在同一帳號，個人方案就是 Unlimited。",
+        "兩項服務分開帳號訂閱時，VPN Plus 加 Mail Plus 第一年比 Unlimited 便宜，續訂時更貴。兩項、三項、四項單項方案的列是我們自己加總的，只有分開的帳號（各有各的登入）才成立。即便如此，從第三項服務起，兩段期間的加總都超過 Unlimited：四項合計第一年多 65.64 美元，續訂時多 95.64 美元。",
+        "只想要 VPN 的人，路不一樣。透過合作夥伴連結，兩年的 VPN Plus 前 24 個月為 71.76 美元，之後每 12 個月續訂 83.88 美元。完整算法請見[Proton VPN 值得買嗎？](/zh-hant/reviews/proton-vpn-worth-it-zh-hant)。"
       ],
       "links": [
         {
-          "label": "查看 Proton 的方案",
+          "label": "透過連結領取最高 80% 折扣",
           "href": "https://go.getproton.me/SH39K",
           "sponsored": true
         }
@@ -177,11 +172,11 @@
     {
       "heading": "1 個月、1 年或 2 年的週期",
       "paragraphs": [
-        "月付一開始的支出最小，1 年方案的每月價格最低；2 年方案只比它多省 6.00 美元。",
+        "月付一開始的支出最小。按每月計算，2 年方案最便宜（7.99 美元）；1 年方案是 9.99 美元。",
         "Unlimited 在價格頁面有三種週期。全部都是預付，顯眼的數字（「每月」）只是總額除出來的結果。"
       ],
       "comparisonTable": {
-        "caption": "各週期的 Proton Unlimited，以美元計。請在結帳時確認幣別與總額。",
+        "caption": "各週期的 Proton Unlimited，以美元計，讀取於 2026 年 12 月 1 日。請在結帳時確認幣別與總額。",
         "headers": [
           "週期",
           "每月",
@@ -197,8 +192,8 @@
           ],
           [
             "1 年",
-            "6.49 美元",
-            "77.88 美元",
+            "9.99 美元",
+            "119.88 美元",
             "每 12 個月 119.88 美元"
           ],
           [
@@ -210,13 +205,13 @@
         ]
       },
       "postParagraphs": [
-        "月付連續付 12 個月要 155.88 美元。一次收費的一年是 77.88 美元，但續訂漲 42.00 美元，變成 119.88 美元。2 年方案是 191.76 美元；一年加一次續訂合計 197.76 美元，也就是多 6.00 美元。2 年方案把錢綁得更久。",
-        "依 Proton 網站所述，續訂是自動的。購買當天請記下扣款日。想先試 VPN 的話，Proton VPN 的價格頁面標示 Unlimited 第一個月 1.00 美元，之後每月續訂 12.99 美元。"
+        "月付連續付 12 個月要 155.88 美元。一次收費的一年是 119.88 美元，續訂金額不變。2 年方案是 191.76 美元，比連續兩年買 1 年方案（239.76 美元）少 48.00 美元。2 年方案要一次付清 24 個月。",
+        "依 Proton 網站所述，續訂是自動的。購買當天請記下扣款日。2026 年 12 月 1 日讀取時，Proton VPN 的價格頁面上 1 個月週期沒有折扣（Unlimited 為 12.99 美元）。Unlimited 第一個月 1.00 美元的優惠屬於黑色星期五，已經結束。"
       ],
       "image": {
         "src": "/images/reviews/proton/proton-unlimited-vale-a-pena-precos-usd.webp",
-        "alt": "以美元顯示的英文版 Proton 價格頁面。Unlimited 卡片上定價 $12.99 被劃掉，每月 $6.49，50% OFF，前 12 個月收 $77.88，之後每 12 個月續訂 $119.88。",
-        "caption": "以美元顯示的 Proton 價格頁面，2026 年 11 月 27 日。"
+        "alt": "黑色星期五期間截取的 Proton 價格頁面中 Unlimited 卡片的截圖，顯示 1 年方案和年度續訂。",
+        "caption": "已結束活動的截圖。今天的價格見上方表格。"
       }
     },
     {
@@ -224,14 +219,14 @@
       "paragraphs": [
         "想與另一個人分攤，續訂時 Duo 的每人費用比 Unlimited 低。",
         "Duo 和 Family 在家庭方案頁面。Duo 最多 2 位使用者，2 TB，每月 14.99 美元，每 12 個月收 179.88 美元。Family 最多 6 位同住的人，3 TB，每月 23.99 美元，每 12 個月 287.88 美元。",
-        "Unlimited 是 1 位使用者的個人帳號。Duo 適合與另一個人分攤方案：每人每年 89.94 美元，低於 Unlimited 續訂時的 119.88 美元，高於第一年的 77.88 美元（我們的計算）。我們沒有比較 Duo 和 Family 各項服務與 Unlimited 的差異，只比了價格和空間；切換前請先在頁面上確認。",
+        "Unlimited 是 1 位使用者的個人帳號。Duo 適合與另一個人分攤方案：每人每年 89.94 美元，低於 Unlimited 的 119.88 美元（我們的計算）。我們沒有比較 Duo 和 Family 各項服務與 Unlimited 的差異，只比了價格和空間；切換前請先在頁面上確認。",
         "Proton 不賣 Unlimited 的終身方案。在一篇談終身帳號的部落格文章中，該公司表示這種帳號不開放購買，只在年底慈善抽獎中送出。依 2026 年 11 月 29 日查閱的 Proton 支援頁面，當時提供的是面向個人帳戶的 Proton Pass + SimpleLogin Lifetime，一次性付款 199 美元（支援美元、歐元或瑞士法郎），僅涵蓋 Pass 與 SimpleLogin，不包括 Unlimited。"
       ]
     },
     {
       "heading": "不利的地方",
       "bullets": [
-        "**續訂價高出很多。** Unlimited 第二年的費用比第一年多約一半；金額見週期表。",
+        "**續訂沒有折扣。** 年付按與第一年相同的 119.88 美元續訂，金額見週期表。",
         "**預付。** 一年或兩年的費用一次扣款，續訂是自動的。",
         "**付款方式有限。** Proton 列出 Visa、Mastercard、American Express 和 PayPal；現金儲值、轉帳或 Bitcoin 要建立帳號後才能用。",
         "**取消就是降級。** 超出新方案上限的內容必須刪除；細節見常見問題。",
@@ -247,11 +242,11 @@
       "bullets": [
         "**只用信箱，免費就夠：** 留在免費方案。我們就是這樣。",
         "**只想要 VPN：** 單買 VPN Plus 在兩段期間都比 Unlimited 便宜。算法見[Proton VPN 值得買嗎？](/zh-hant/reviews/proton-vpn-worth-it-zh-hant)。如果你在與 NordVPN 比較，請看[Proton VPN 與 NordVPN](/zh-hant/reviews/proton-vpn-vs-nordvpn-zh-hant)。",
-        "**想要 VPN 加密碼管理：** 比較 VPN x Pass Plus 套裝，其續訂價低於 Unlimited。",
+        "**想要 VPN 加密碼管理：** 也看看 Proton 優惠頁面上的 VPN x Pass Plus 套裝，並把它的價格與 Unlimited 比較。",
         "**想要付費信箱和 VPN：** 在單一帳號中，就是 Unlimited。",
         "**想要三、四項服務，或 15 個地址和 3 個網域：** Unlimited 把一切放進一個帳號，比單項方案的加總便宜。",
         "**想與另一個人分攤：** 看看 Duo。",
-        "**想要今天最低價：** 黑色星期五已反映在方案中；請看 [Proton 黑色星期五指南](/zh-hant/reviews/proton-black-friday-zh-hant)。"
+        "**想要今天最低價：** 請在 [Proton 優惠碼頁面](/zh-hant/coupons/proton)比較目前的折扣。"
       ],
       "emphasis": "在單一帳號中，Proton 不讓兩個 Plus 方案並存。想要付費信箱和 VPN，就選 Unlimited；只要一項服務，該服務的 Plus 在兩段期間都比較便宜。",
       "postParagraphs": [
@@ -259,7 +254,7 @@
       ],
       "links": [
         {
-          "label": "查看 Proton Unlimited 年付優惠",
+          "label": "透過連結領取最高 80% 折扣",
           "href": "https://go.getproton.me/SH39K",
           "sponsored": true
         }
@@ -279,8 +274,8 @@
   "pros": [],
   "cons": [],
   "cta": {
-    "text": "透過我們的連結，Unlimited 年付第一年為 77.88 美元，之後每 12 個月以 119.88 美元續訂。預付，續訂是自動的；請在結帳時確認幣別與總額。",
-    "label": "查看 Proton Unlimited 年付優惠",
+    "text": "Unlimited 年付目前在 Proton 公開頁面為 119.88 美元，續訂按屆時價格計算，目前金額相同。預付，續訂是自動的；請在結帳時確認幣別與總額。",
+    "label": "透過連結領取最高 80% 折扣",
     "url": "https://go.getproton.me/SH39K",
     "sponsored": true
   },
@@ -309,7 +304,7 @@
       "你正在使用或打算使用三、四項 Proton 付費服務，或需要多個地址和自訂網域。"
     ],
     "skipIf": [
-      "你只要 VPN，或只要 VPN 加密碼管理：VPN Plus 和 VPN x Pass Plus 套裝比較便宜。",
+      "你只想要 VPN：單買 VPN Plus 更便宜，第一年和續訂時都是。",
       "免費的 Mail 方案已夠用，或續訂金額超出你的預算。"
     ]
   }

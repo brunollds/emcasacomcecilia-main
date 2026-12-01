@@ -19,7 +19,7 @@
   "metaDescription": "Proton VPN 還是 NordVPN？訂閱前比較免費方案、預付總額、每年續訂、司法管轄與 30 天退款。",
   "publishedAt": "2026年11月27日",
   "publishedAtISO": "2026-11-27",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-01",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -31,7 +31,7 @@
     {
       "heading": "快速回答",
       "paragraphs": [
-        "想先免費試用、或想以最低價用純 VPN 方案，適合選 Proton VPN：透過我們的連結 2 年 $59.76，低於 NordVPN 27 個月的 $80.73，續訂也更便宜。NordVPN 的優勢是多送 3 個月，以及含防毒與雲端的方案。"
+        "想先免費試用、或想在純 VPN 方案的首次付款上少花錢，適合選 Proton VPN：透過我們的連結 2 年 $71.76，比 NordVPN 的 $80.73 低 $8.97。NordVPN 涵蓋 27 個月，每月價格相同（$2.99）；續訂時 Proton 收費較低。NordVPN 的優勢是多送 3 個月，以及含防毒與雲端的方案。"
       ]
     },
     {
@@ -46,10 +46,10 @@
       "heading": "預付價格、涵蓋月數與續訂",
       "paragraphs": [
         "兩個頁面上的「每月」價格隱藏了兩件事：費用是整段期間一次收取，之後方案每年續訂。所以表格列出實付總額、涵蓋月數與續訂價。「實際每月」一欄是我們自己的計算，即總額除以涵蓋月數。比較的是 Proton 的 VPN Plus 與 NordVPN 的 Basic，後者只有 VPN。",
-        "這些都是黑色星期五價格，NordVPN 稱之為「入門價」。Proton 以每月 $9.99 的月付方案計算折扣。NordVPN 的美元金額來自黑色星期五期間查看其美國頁面的報導（報導稱活動到 12 月 9 日），未含稅；有一篇報導把 Basic 列為每月 $3.49，那是促銷前的定價。結帳時請確認你所用貨幣的總額。"
+        "NordVPN 把 1 年和 2 年的金額稱為「入門價」。Proton 以每月 $9.99 的月付方案計算折扣。NordVPN 的美元金額來自黑色星期五期間查看其美國頁面的報導（報導稱活動到 12 月 9 日），未含稅；有一篇報導把 Basic 列為每月 $3.49，那是促銷前的定價。結帳時請確認你所用貨幣的總額。"
       ],
       "comparisonTable": {
-        "caption": "VPN Plus（Proton）與 Basic（NordVPN）。Proton 依 2026 年 11 月 27 日查看的美元價格頁面，NordVPN 依報導其美國頁面的內容。結帳時請確認幣別與總額。",
+        "caption": "VPN Plus（Proton）與 Basic（NordVPN）。Proton 依 2026 年 12 月 1 日查看的美元價格頁面，NordVPN 依報導其美國頁面的內容。結帳時請確認幣別與總額。",
         "headers": [
           "方案",
           "預付總額",
@@ -66,17 +66,17 @@
             "每月 $9.99"
           ],
           [
-            "Proton VPN Plus，1 年",
-            "$35.88",
+            "Proton VPN Plus，1 年（透過我們的連結）",
+            "$47.88",
             "12",
-            "$2.99",
+            "$3.99",
             "$83.88"
           ],
           [
             "Proton VPN Plus，2 年（透過我們的連結）",
-            "$59.76",
+            "$71.76",
             "24",
-            "$2.49",
+            "$2.99",
             "$83.88"
           ],
           [
@@ -96,18 +96,18 @@
         ]
       },
       "postParagraphs": [
-        "2 年方案中，NordVPN Basic 比透過我們連結的 Proton 多收 $20.97，但多涵蓋 3 個月。這些額外月份是實際的優勢，也已算進每月欄位。即便如此，透過我們的連結，VPN Plus 每月仍較便宜（$2.49 對 $2.99）。NordVPN 的 1 年方案標示每月 $4.99 並多送 3 個月，但我們無法確認其總額，因此沒有放進表格。",
+        "2 年方案中，NordVPN Basic 比透過我們連結的 Proton 多收 $8.97，但多涵蓋 3 個月。這些額外月份是實際的優勢，也已算進每月欄位。透過我們的連結，2 年的 VPN Plus 每月 $2.99，與 NordVPN 的金額相同，但 NordVPN 是分攤在 27 個月上。NordVPN 的 1 年方案標示每月 $4.99 並多送 3 個月，但我們無法確認其總額，因此沒有放進表格。",
         "續訂價影響更大。第一期結束後，Proton 標示 12 個月 $83.88（相當於每月 $6.99），NordVPN 標示 12 個月 $139.08（每月 $11.59）。依標示價格，每年差 $55.20。屆時價格可能變動，兩個頁面也都已公布續訂價。",
-        "表中的 $59.76 來自 Proton 的合作夥伴頁面，也就是我們按鈕開啟的頁面：比公開價格頁面上同一個 2 年方案的 $83.76 少 $24.00，公布的續訂價相同，都是每年 $83.88。以公開頁面的價格，NordVPN 的 2 年方案（$80.73）會較便宜，但 Proton 的 1 年方案（$35.88）仍是表中最低的總額。活動優惠詳見 [Proton 黑色星期五](/zh-hant/reviews/proton-black-friday-zh-hant)。"
+        "表中的 $71.76 來自 Proton 的合作夥伴頁面，也就是我們按鈕開啟的頁面：比公開價格頁面上同一個 2 年方案的 $83.76 少 $12.00，公布的續訂價相同，都是每年 $83.88。以公開頁面的價格，NordVPN 的 2 年方案（$80.73）會較便宜，但 Proton 的 1 年方案（$53.88）仍是最低的總額。Proton 的黑色星期五活動已經結束，紀錄見 [Proton 黑色星期五](/zh-hant/reviews/proton-black-friday-zh-hant)。"
       ],
       "image": {
         "src": "/images/reviews/proton/proton-vpn-ou-nordvpn-precos-usd.webp",
-        "alt": "Proton VPN 合作夥伴優惠頁面上的 2 年 VPN Plus 卡片：每月 $2.49，前 24 個月共 $59.76，之後每 12 個月以 $83.88 續訂。",
-        "caption": "Proton 合作夥伴頁面（我們按鈕開啟的頁面）上的 2 年 VPN Plus，2026 年 11 月 27 日：總額涵蓋 24 個月，續訂後改為按年計費。"
+        "alt": "黑色星期五期間擷取的 Proton 合作夥伴頁面，顯示 2 年 VPN Plus 與標示的按年續訂。",
+        "caption": "已結束活動的截圖；目前價格見表格。"
       },
       "links": [
         {
-          "label": "查看 VPN Plus",
+          "label": "透過連結領取最高 80% 折扣",
           "href": "https://go.getproton.me/SH39K",
           "sponsored": true
         }
@@ -206,7 +206,7 @@
       "emphasis": "請看實付總額、涵蓋月數與續訂價，而不是每月價格：NordVPN 多涵蓋 3 個月，Proton 續訂每年便宜 $55.20。",
       "links": [
         {
-          "label": "查看 VPN Plus",
+          "label": "透過連結領取最高 80% 折扣",
           "href": "https://go.getproton.me/SH39K",
           "sponsored": true
         }
@@ -215,7 +215,7 @@
     {
       "heading": "常見問題",
       "bullets": [
-        "2 年下來哪個比較便宜：Proton VPN 還是 NordVPN？透過我們的連結，Proton 的 2 年方案總額與每月都較低；NordVPN 則多涵蓋 3 個月。續訂時 Proton 標示的價格也較低。數字都在價格表中。",
+        "2 年下來哪個比較便宜：Proton VPN 還是 NordVPN？透過我們的連結，Proton 的 2 年方案總額較低；每月兩者都是 $2.99，NordVPN 則多涵蓋 3 個月。續訂時 Proton 標示的價格也較低。數字都在價格表中。",
         "NordVPN 有像 Proton VPN 那樣的免費方案嗎？沒有：它的 7 天試用只在部分國家，Android 為 Google Play 3 天，而 Proton 有不需信用卡的免費方案。",
         "兩者中哪個有連接埠轉發？Proton 在所有付費方案的 Windows、macOS 與 Linux 應用程式中包含；NordVPN 只有加購 Dedicated Server 才有。",
         "要拿到 Proton VPN 的折扣需要優惠碼嗎？不需要。Proton 不使用代碼：折扣已反映在價格上，我們的連結會開啟其頁面上的合作夥伴優惠。規則見 [我們網站上的 Proton 頁面](/zh-hant/coupons/proton)。",
@@ -227,7 +227,7 @@
   "cons": [],
   "cta": {
     "text": "想使用 VPN Plus 兩年，我們的連結會開啟 Proton 的合作夥伴優惠，24 個月費用須預付。之後標示的續訂為每年一次，實際依續訂時有效價格。結帳時請確認幣別與總額。",
-    "label": "透過連結查看 VPN Plus",
+    "label": "透過連結領取最高 80% 折扣",
     "url": "https://go.getproton.me/SH39K",
     "sponsored": true
   },

@@ -19,7 +19,7 @@
   "metaDescription": "Proton VPN kündigen und Rückerstattung beantragen: das 30-Tage-Fenster, Bedingungen, an denen ein Antrag scheitert, und wie Sie die Verlängerung vermeiden.",
   "publishedAt": "17. November 2026",
   "publishedAtISO": "2026-11-17",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-01",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -31,7 +31,7 @@
     {
       "heading": "Kurzantwort",
       "paragraphs": [
-        "Prüfen Sie für eine Proton-VPN-Erstattung zuerst, wer abgerechnet hat und wann der erste Kauf war. Kündigen Sie bei Direktkäufen und kontaktieren Sie den Support innerhalb von 30 Tagen gemäß den Bedingungen. Für Google Play und Apple gelten die unten erklärten Wege; eine Kündigung allein löst keine Erstattung aus."
+        "Wenn Proton das Abo von Proton VPN abgerechnet hat, kündigen Sie und beantragen Sie die Erstattung über das Support-Formular innerhalb von 30 Tagen nach dem ersten Kauf, nach den Bedingungen. Wenn die Abrechnung über Google Play oder den App Store lief, folgen Sie dem Weg des auf dem Beleg genannten Stores, unten erklärt. Eine Kündigung allein löst keine Erstattung aus."
       ]
     },
     {
@@ -50,7 +50,7 @@
     {
       "heading": "So kündigen Sie die Verlängerung auf der Website",
       "paragraphs": [
-        "Der folgende Weg stammt aus dem [Hilfe-Center von Proton VPN](https://protonvpn.com/support/cancel-vpn-subscription), das wir am 17. November 2026 gelesen haben. Die Namen der Buttons stehen so, wie sie auf dieser Seite erscheinen."
+        "Der folgende Weg stammt aus dem [Hilfe-Center von Proton VPN](https://protonvpn.com/support/cancel-vpn-subscription), das wir am 1. Dezember 2026 gelesen haben. Die Namen der Buttons stehen so, wie sie auf dieser Seite erscheinen."
       ],
       "bullets": [
         "Melden Sie sich in Ihrem Konto auf account.protonvpn.com an.",
@@ -139,7 +139,7 @@
     {
       "heading": "So vermeiden Sie die Verlängerung",
       "paragraphs": [
-        "Die Verlängerung richtet sich nach dem im Angebot und Beleg genannten Abrechnungszyklus, der von der ersten Laufzeit abweichen kann. Die Bedingungen sagen, dass Ihnen der zum Zeitpunkt der Verlängerung gültige Preis berechnet wird, und ein Aktionspreis gilt nur für den ersten Zeitraum. Auf Protons Partnerseite in US-Dollar wurde der 2-Jahres-Tarif VPN Plus mit 59,76 $ für die ersten 24 Monate berechnet und verlängerte sich dann zu 83,88 $ alle 12 Monate. Die Preise ändern sich mit Land und Währung.",
+        "Die Verlängerung richtet sich nach dem im Angebot und Beleg genannten Abrechnungszyklus, der von der ersten Laufzeit abweichen kann. Die Bedingungen sagen, dass Ihnen der zum Zeitpunkt der Verlängerung gültige Preis berechnet wird, und ein Aktionspreis gilt nur für den ersten Zeitraum. Auf der Preisseite von Proton, die wir heute gelesen haben, kostet VPN Plus für 1 Jahr 53,88 $ im ersten Jahr und verlängert sich zu 83,88 $ alle 12 Monate. Die Preise ändern sich mit Land und Währung.",
         "Für VPN Plus gilt: Um die Verlängerung zu stoppen, verlangen die Bedingungen die Kündigung vor dem Verlängerungsdatum. Sie müssen nicht bis zum Vortag warten. Weil der kostenpflichtige Tarif bis zum Ende des bereits bezahlten Zeitraums läuft, können Sie gleich nach dem Abschluss kündigen und trotzdem alles nutzen, wofür Sie bezahlt haben.",
         "Tragen Sie das nächste Abrechnungsdatum in Ihren Kalender ein, einige Tage früher. Wenn Sie über den App-Store eines Telefons abonniert haben, prüfen Sie das Datum in den Abonnements des Stores."
       ],
@@ -161,7 +161,7 @@
     {
       "heading": "Häufige Fragen",
       "bullets": [
-        "Hat Proton einen Rabattcode? Es gibt keinen Code: Der Black-Friday-Rabatt von bis zu 75 % öffnet sich über Cecílias Links, und der Preis erscheint auf der Website von Proton in der Währung Ihres Landes, mit dem Verlängerungspreis daneben.",
+        "Hat Proton einen Rabattcode? Es gibt keinen Code: Der Rabatt steckt im Preis, der in der Währung Ihres Landes erscheint, mit dem Verlängerungspreis daneben. Die aktuellen Rabatte stehen unter [Proton-Gutscheine](/de/coupons/proton).",
         "Erstattet Proton VPN das Geld? Bei Direktkäufen bei Proton sehen die Bedingungen eine vollständige Erstattung vor, wenn Kündigung und Antrag innerhalb von 30 Tagen nach dem ersten Kauf erfolgen, einmal pro Nutzer und mit Einschränkungen bei der Zahlungsart. Für Google Play und App Store folgen Sie dem jeweiligen Weg im entsprechenden Kapitel.",
         "Wie kündige ich Proton VPN? Melden Sie sich auf der Website an, öffnen Sie Subscription, gehen Sie zu Cancel subscription und folgen Sie den Schritten bis zum Absenden des Grundes. Wenn Sie über Google Play oder den App Store abonniert haben, kündigen Sie in den Abonnements des Stores.",
         "Ich habe gekündigt und wurde trotzdem belastet, was tun? Prüfen Sie zuerst, wer Ihnen die Rechnung gestellt hat. Ein Abonnement aus dem App-Store eines Telefons wird im Store gekündigt. Kam die Belastung von Proton nach einer abgeschlossenen Kündigung, schreiben Sie dem Support mit den Daten und dem Beleg.",
@@ -187,7 +187,7 @@
   },
   "cta": {
     "text": "Wenn Sie noch ein Abonnement erwägen, öffnen Sie das Proton-Angebot über unseren Link und prüfen Sie Gesamtbetrag und Verlängerung. Für die Kündigung oder Erstattung eines bestehenden Abonnements nutzen Sie den in diesem Ratgeber genannten Kontaktweg.",
-    "label": "Bis zu 75 % Rabatt über den Link sichern",
+    "label": "Bis zu 80 % Rabatt über den Link sichern",
     "url": "https://go.getproton.me/SH39K",
     "sponsored": true
   },
