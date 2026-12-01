@@ -8,7 +8,7 @@ reviewKind: "guia"
 type: "Comparativo de Suplemento"
 status: "em-conformacao-json"
 responsavel: "Claude"
-proxima_acao: "releitura-precos-0112"
+proxima_acao: "job4-json"
 bloqueado_por: "nada; as tabelas por sabor da Dr. Peanut são de 27/10 e o Job 2 relê"
 score_autoridade: 60
 score_conversao: 72
@@ -315,18 +315,18 @@ Em adoçante, as duas pastas só de amendoim da Growth não levam nenhum, e os n
 
 ## Preço por 100 g
 
-Por 100 g, a Growth custa menos que a Dr. Peanut nos potes avulsos comparados, mesmo com o código de 10% [RELER 01/12]. O quadro compara cartão com cartão, o preço que cada loja mostra na vitrine. Na Dr. Peanut, o DREMCASACOMCECILIA vale em todas as formas de pagamento e soma com as promoções do site: cole o código no campo "Código" do carrinho, clique em Adicionar e confira o desconto no resumo. O frete fica de fora: o mínimo para frete grátis muda de loja para loja e de região para região, e o carrinho mostra o seu.
+Por 100 g, a Growth custa menos que a Dr. Peanut nos potes avulsos comparados, mesmo com o código de 10%. O quadro compara cartão com cartão, o preço que cada loja mostra na vitrine. Na Dr. Peanut, o DREMCASACOMCECILIA vale em todas as formas de pagamento e soma com as promoções do site: cole o código no campo "Código" do carrinho, clique em Adicionar e confira o desconto no resumo. O frete fica de fora: o mínimo para frete grátis muda de loja para loja e de região para região, e o carrinho mostra o seu.
 
 | Pote | Preço no cartão | Por 100 g | Com o código, no cartão | Com o código, por 100 g |
 |---|---|---|---|---|
-| Dr. Peanut 250 g | R$ 25,89 [RELER 01/12] | R$ 10,36 [RELER 01/12] | R$ 23,30 [RELER 01/12] | R$ 9,32 [RELER 01/12] |
-| Dr. Peanut 600 g | R$ 59,89 [RELER 01/12] | R$ 9,98 [RELER 01/12] | R$ 53,90 [RELER 01/12] | R$ 8,98 [RELER 01/12] |
-| Growth 500 g, sabores e Crocante | R$ 22,11 a R$ 33,22 [RELER 01/12] | R$ 4,42 a R$ 6,64 [RELER 01/12] | não se aplica | não se aplica |
-| Growth 1 kg, Integral | R$ 36,55 [RELER 01/12] | R$ 3,66 [RELER 01/12] | não se aplica | não se aplica |
+| Dr. Peanut 250 g | R$ 25,89 | R$ 10,36 | R$ 23,30 | R$ 9,32 |
+| Dr. Peanut 600 g | R$ 59,89 | R$ 9,98 | R$ 53,90 | R$ 8,98 |
+| Growth 500 g, sabores e Crocante | R$ 22,11 a R$ 33,22 | R$ 4,42 a R$ 6,64 | não se aplica | não se aplica |
+| Growth 1 kg, Integral | R$ 36,55 | R$ 3,66 | não se aplica | não se aplica |
 
-Legenda do quadro: Preços do site de cada loja em 30/11/2026, no cartão, sem frete. As colunas com o código tiram 10% do preço exibido. Fora da conta: os kits e combos da Dr. Peanut. [RELER 01/12: trocar a data da legenda pela da releitura]
+Legenda do quadro: Preços do site de cada loja em 01/12/2026, no cartão, sem frete. As colunas com o código tiram 10% do preço exibido. Fora da conta: os kits e combos da Dr. Peanut.
 
-No Pix, as duas ficam mais baratas e a ordem não muda. Conta nossa: a Dr. Peanut de 600 g, com o código e os 3% do Pix sobre o valor já com o cupom, fica em R$ 52,28 [RELER 01/12], ou R$ 8,71 por 100 g [RELER 01/12]. Na Growth, o preço à vista, por Pix ou boleto, já vem com os 10% que a própria loja desconta: de R$ 3,98 a R$ 5,98 por 100 g nos potes de 500 g [RELER 01/12] e R$ 3,29 no Integral de 1 kg [RELER 01/12].
+No Pix, as duas ficam mais baratas e a ordem não muda. Conta nossa: a Dr. Peanut de 600 g, com o código e os 3% do Pix sobre o valor já com o cupom, fica em R$ 52,28, ou R$ 8,71 por 100 g. Na Growth, o preço à vista, por Pix ou boleto, já vem com os 10% que a própria loja desconta: de R$ 3,98 a R$ 5,98 por 100 g nos potes de 500 g e R$ 3,29 no Integral de 1 kg.
 
 Quem pensa em kit ou combo da Dr. Peanut encontra a conta no [guia de tamanho](/reviews/dr-peanut-qual-tamanho-compensa), que mostra como o preço por 100 g muda entre os potes. As regras do código estão na [página do cupom](/cupons/dr-peanut).
 
@@ -338,7 +338,7 @@ Não há vencedora geral. Cada pasta atende a um uso.
 - **Sabor de sobremesa em pote pequeno, para testar:** Dr. Peanut, no de 250 g, com o mesmo preço em todos os sabores e 10% OFF no código DREMCASACOMCECILIA. A Growth não tem pote de 250 g.
 - **Sabor que só uma das duas tem:** Dr. Peanut para Banoffee, Caramelo Salgado e Bombom Italiano. Growth para Banana, Chocolate com Morango, Chocolate e Coco e Brigadeiro.
 - **Mais proteína por 100 g:** Growth, na Integral, na Crocante e no Brigadeiro. Nos outros sabores, as duas marcas ficam na mesma faixa.
-- **Menor preço por 100 g:** Growth, nos potes avulsos comparados, no cartão ou no Pix; a Integral de 1 kg tem o menor [RELER 01/12]. Na Dr. Peanut, o menor é o pote de 600 g com o código, a R$ 8,98 por 100 g [RELER 01/12].
+- **Menor preço por 100 g:** Growth, nos potes avulsos comparados, no cartão ou no Pix; a Integral de 1 kg tem o menor. Na Dr. Peanut, o menor é o pote de 600 g com o código, a R$ 8,98 por 100 g.
 
 Quanto comer por dia e se a pasta cabe numa dieta é pergunta para nutricionista ou médico.
 
@@ -386,16 +386,16 @@ Nenhuma foto, print ou logo da Growth. Nenhuma tabela da Growth em imagem: os n�
 
 | Afirmação | Fonte | Data | Status |
 |---|---|---|---|
-| Preço de cartão da Dr. Peanut (250 g e 600 g, todos os sabores iguais) | Listagem `drpeanut.com.br/pastas-de-amendoim` e ficha do Bueníssimo, leitura do navegador | 30/11/2026 | [RELER 01/12] |
+| Preço de cartão da Dr. Peanut (250 g e 600 g, todos os sabores iguais) | Listagem `drpeanut.com.br/pastas-de-amendoim` e ficha do Bueníssimo, leitura do navegador | 30/11 e 01/12/2026 | relido 01/12 |
 | Dr. Peanut só vende pasta com sabor (12 sabores, 250 g e 600 g) | Listagem `drpeanut.com.br/pastas-de-amendoim`, leitura do navegador | 30/11/2026 | lido |
 | Pix da Dr. Peanut, 3% sobre o valor com cupom | `couponsData.ts`, `stacking` do `dr-peanut` | 22/11/2026 | conferir no carrinho na releitura |
 | 10% do DREMCASACOMCECILIA, todas as formas de pagamento, soma com promoções; campo "Código" e botão Adicionar | `couponsData.ts`; teste de carrinho de 12/11, de outros produtos | 22/11/2026 | conta, não carrinho testado nesta pauta |
 | Tabela por 100 g da Dr. Peanut (proteína 17 a 20 g, açúcar 4,6 a 10 g, açúcar adicionado 0 g, sódio 127 a 326 mg) | Tabelas dos 12 sabores, relidas no navegador | 30/11/2026 | lido |
 | Dr. Peanut: lactose declarada e maltitol na composição dos 12 sabores | Fichas oficiais `drpeanut.com.br/pastas-de-amendoim` e `/pasta-de-amendoim-buenissimo-com-whey-proteine/p` | 30/11/2026 | lido |
 | Growth Brigadeiro: "pode conter" leite; sucralose na lista; lactose não declarada | Ficha `gsuplementos.com.br/pasta-de-amendoim-sabor-brigadeiro-500gr-growth-supplements-p988070` | 30/11/2026 | lido |
-| Growth: preço de cartão e à vista, por ficha | Fichas `gsuplementos.com.br/pasta-de-amendoim-...` | 30/11/2026 | [RELER 01/12] |
+| Growth: preço de cartão e à vista, por ficha | Fichas `gsuplementos.com.br/pasta-de-amendoim-...` | 30/11 e 01/12/2026 | relido 01/12 |
 | Growth: tabela por 100 g, lista de ingredientes e alergênicos | Tabela HTML de cada ficha | 30/11/2026 | dado de rótulo, com data |
-| Growth: "Pix ou boleto" com 10% já aplicado | Texto da ficha | 30/11/2026 | [RELER 01/12] |
+| Growth: "Pix ou boleto" com 10% já aplicado | Texto da ficha | 30/11 e 01/12/2026 | relido 01/12 |
 | Alegações "saudável", "fonte de energia" da Growth | Texto da categoria da Growth | 30/11/2026 | não usadas |
 | Avaliações, notas, reputação, Growth com link ou cupom | — | — | não usados |
 
@@ -477,7 +477,7 @@ Lote `docs/auditoria-capas/lote-20261130-dr-peanut-dp1-dp2/` (local, não versio
 - Resposta rápida: a frase da pasta só de amendoim saiu e entrou o texto aprovado (Integral e Crocante com aviso de "pode conter" leite; Dr. Peanut em 250 g com 10% OFF). Nenhuma frase sugere a Growth a quem tem alergia ao leite; o parágrafo de lactose e "Qual escolher" dizem o aviso e mandam a decisão ao médico.
 - Brigadeiro: leite no "pode conter" e sucralose na lista, por extenso; coluna de lactose com "a ficha não declara". Marcadores fechados.
 - Dr. Peanut: lactose e maltitol fechados pelas 12 fichas oficiais (30/11); maltitol no Bueníssimo, na lista do creme, antes dos edulcorantes do fim.
-- "Em todos os potes" trocado por "nos potes avulsos comparados" no preço, no veredito e na lista de frases dependentes da ordem; marcado com [RELER 01/12]. "Em qualquer pote" do veredito também trocado.
+- "Em todos os potes" trocado por "nos potes avulsos comparados" no preço, no veredito e na lista de frases dependentes da ordem; marcado com. "Em qualquer pote" do veredito também trocado.
 - Fontes: linhas de lactose/maltitol e do Brigadeiro na tabela de fontes; a linha da tabela por sabor da Dr. Peanut ficou só com proteína, açúcar e sódio.
 - Capa refeita após a revisão externa (30/11): chamada Dr. Peanut / ou Growth? / Proteína e preço / por 100 g; mesmas fotos; sha256 `f68f2540b8df…`. A versão anterior está em `rejeitadas/v1/` do lote.
 
@@ -501,3 +501,13 @@ Tabelas nutricionais dos 12 sabores lidas nas imagens oficiais da galeria de cad
 | Caramelo Salgado (250 g) | 17 g | 8,7 g | 0 g | 19 g | 326 mg |
 
 Sem diferença em relação à leitura de 27/10: proteína 17 a 20 g, açúcares totais 4,6 a 10 g, adicionados 0 g, polióis 6,4 a 20 g, sódio 127 a 326 mg. As faixas do texto ficam como estão, agora com fonte de 30/11.
+
+## Releitura de preços (01/12/2026)
+
+Dr. Peanut pelo Chrome (a loja devolve 429 a script) e Growth por `fetch` da listagem `gsuplementos.com.br/snacks/cremes-e-pastas/pasta-de-amendoim`; sites oficiais, sem login e sem carrinho.
+
+- Dr. Peanut: os 19 produtos da categoria a R$ 25,89 (250 g) e R$ 59,89 (600 g). Sem mudança.
+- Growth, à vista e no cartão: Integral 1 kg R$ 32,90 e R$ 36,55; Banana 500 g R$ 19,90 e R$ 22,11; os outros nove potes de 500 g (Crocante e oito sabores) R$ 29,90 e R$ 33,22. Mudaram Brigadeiro (de R$ 24,90 e R$ 27,66) e Cookies (de R$ 26,90 e R$ 29,88), que subiram para R$ 29,90 e R$ 33,22. As faixas usadas no texto não mudam: R$ 22,11 a R$ 33,22 no cartão, R$ 4,42 a R$ 6,64 por 100 g, e R$ 3,98 a R$ 5,98 no Pix.
+- Aplicado no texto: só a data da legenda (01/12/2026) e a retirada das marcas. A ordem de preço por 100 g não muda.
+- A seção 5 com os preços de 30/11 fica como registro daquela leitura; Brigadeiro e Cookies valem pelos números acima.
+- Não relido: os 3% do Pix da Dr. Peanut no carrinho. O texto dá esse valor como "Conta nossa", com base no `couponsData.ts`.
