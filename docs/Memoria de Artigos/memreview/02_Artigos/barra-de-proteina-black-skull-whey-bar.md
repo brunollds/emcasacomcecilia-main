@@ -307,7 +307,7 @@ Redator: Job 2, 30/11/2026. Artigo só em PT, `reviewKind: guia`, `category: gui
 
 ## Resposta rápida
 
-A Whey Bar Gourmet Zero só é vendida em caixa de 12 barras de 45 g, a R$ 79,90 [RELER 01/12], ou R$ 6,66 por barra. Cada barra tem 12 g de proteína e 4,2 g de açúcares totais, com 0 g de adicionados. O rótulo declara lactose e soja: quem evita uma das duas deve passar. Código CECILIA10: 10% OFF.
+Cada barra de 45 g da Whey Bar Gourmet Zero tem 12 g de proteína, 4,2 g de açúcares totais e 0 g de açúcares adicionados. O rótulo declara lactose e derivados de leite e soja. A loja vende a caixa com 12 barras. Com o código CECILIA10, 10% OFF em todo o site.
 
 ---
 
@@ -348,23 +348,11 @@ A tabela é uma só para os sete sabores: trocar de sabor não muda proteína, a
 
 ---
 
-## Quais sabores estão à venda
+## Os sete sabores
 
-Dos sete sabores da Gourmet Zero, cinco estavam disponíveis e dois esgotados no dia da leitura. Estoque muda, então confira no site antes de pagar.
+A Gourmet Zero tem sete sabores: café, chocolate, chocolate branco, cocada, cookies e cream, morango e pistache. A tabela nutricional é a mesma nos sete.
 
-**Tabela 2: sabores e estoque** (legenda: "Disponibilidade no dia da leitura. Confira no site.")
-
-| Sabor | No site |
-|---|---|
-| Café | Disponível |
-| Chocolate | Esgotado |
-| Chocolate Branco | Disponível |
-| Cocada | Disponível |
-| Cookies e Cream | Disponível |
-| Morango | Esgotado |
-| Pistache | Disponível |
-
-A outra barra da marca, a Whey Bar Gourmet com colostro, estava esgotada no dia da leitura e sem tabela nutricional entre as imagens da loja, por isso fica fora deste guia.
+A outra barra da marca, a Whey Bar Gourmet com colostro, fica fora deste guia: a loja não traz a tabela nutricional dela entre as imagens do produto.
 
 ---
 
@@ -387,7 +375,7 @@ Link do capítulo (sponsored): "Ver a Whey Bar Gourmet Zero na Black Skull" → 
 
 ## Para quem a Gourmet Zero serve, e para quem não serve
 
-Quem decide é a restrição: se você evita lactose ou soja, a barra sai da lista. Se não evita, o que pesa é a forma de compra. A Gourmet Zero serve para quem quer uma barra com 12 g de proteína, com o açúcar adicionado zerado na tabela, e leva a caixa inteira. Não serve para quem quer provar uma unidade antes: são 12 barras de um sabor só por compra.
+A caixa vem com 12 barras do mesmo sabor. No site da Black Skull, a Gourmet Zero é vendida em caixa fechada. Ela serve para quem quer uma barra com 12 g de proteína, com o açúcar adicionado zerado na tabela, e leva a caixa inteira. Não serve para quem quer provar uma unidade antes: são 12 barras de um sabor só por compra.
 
 Para comparar com barras de outras lojas, com preço por grama de proteína, veja [barra de proteína: qual escolher](/reviews/barra-de-proteina-qual-escolher). Quem busca o whey em pó da mesma marca encontra o comparativo em [whey Black Skull: qual escolher](/reviews/whey-black-skull-qual-escolher).
 
@@ -399,7 +387,7 @@ Para comparar com barras de outras lojas, com preço por grama de proteína, vej
 - A whey bar Black Skull é zero lactose? Não: o rótulo da Gourmet Zero declara que a barra contém lactose. O capítulo de lactose traz as outras declarações.
 - A whey bar Black Skull tem glúten? O rótulo declara "não contém glúten" e, no mesmo aviso, que a barra pode conter trigo, centeio, cevada e aveia.
 - Quantas barras vêm na caixa? Doze, de 45 g cada. A Black Skull não vende barra avulsa.
-- A Black Skull tem brownie na barra? Só na linha com colostro, que estava esgotada no dia da leitura. Entre os sete sabores da Gourmet Zero não há brownie.
+- A Black Skull tem brownie na barra? Só na linha com colostro, que este guia não cobre. Entre os sete sabores da Gourmet Zero não há brownie.
 
 ---
 
@@ -473,7 +461,7 @@ Conta com o código: R$ 71,91 (R$ 5,99 por barra; R$ 0,50 por grama), na Tabela 
 
 Se o preço relido for R$ 109,90: a barra vai a R$ 9,16 (R$ 0,76 por grama de proteína). Com o código, a caixa fica em R$ 98,91, a barra em R$ 8,24 e o grama em R$ 0,69. Trocar os números na resposta rápida e na Tabela 3 e a data da legenda da Tabela 3; o resto do texto fica igual, porque nenhuma frase fala de campanha.
 
-Reler também o estoque de cada sabor (Tabela 2 e a frase "cinco disponíveis e dois esgotados", sem número de estoque) e se a linha com colostro continua esgotada (frase do capítulo de sabores e FAQ do brownie).
+Reler também se os sete sabores continuam no site (o capítulo traz só os nomes, sem estoque) e se a linha com colostro ganhou tabela nutricional.
 
 ---
 
@@ -522,3 +510,10 @@ Itens 1 a 10: passam (3 imagens no corpo além da capa; 3 links internos; `edito
 - A linha de volta no BP1 (`barra-de-proteina-qual-escolher`) segue para quando o artigo for ao ar.
 
 - Aplicado por Claude (30/11): saiu "deve evitar a barra, pela própria declaração do produto" (a frase de evitar não foi lida no rótulo); ficam a declaração e o nutricionista.
+
+## Revisão externa aplicada (30/11/2026)
+
+- Resposta rápida abre pelo "Zero" (12 g de proteína, 4,2 g de açúcares totais, 0 g adicionados), com lactose e derivados de leite e soja e a caixa de 12. Saiu "quem evita uma das duas deve passar" e o preço (fica na Tabela 3).
+- Estoque fora do texto: a Tabela 2 de disponibilidade saiu; o capítulo vira "Os sete sabores", só com os nomes. A linha com colostro e o FAQ do brownie não citam mais o esgotado.
+- "Quem decide é a restrição" e "o que pesa é a forma de compra" → "A caixa vem com 12 barras do mesmo sabor. No site da Black Skull, a Gourmet Zero é vendida em caixa fechada."
+- Glúten segue no corpo e no FAQ junto do aviso dos cereais.

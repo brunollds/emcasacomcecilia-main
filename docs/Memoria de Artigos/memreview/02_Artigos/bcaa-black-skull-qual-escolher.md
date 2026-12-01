@@ -293,11 +293,11 @@ Convenção do rascunho: `[RELER 01/12]` marca cada preço, cada conta e cada fr
 
 ## Resposta rápida
 
-São produtos diferentes: o BCAA 2400 declara três aminoácidos, e o 9EAA, nove. No preço do site, a porção de 4 tabletes do BCAA sai a R$ 1,60, e a de 5 g do 9EAA, a R$ 0,83 [RELER 01/12]. Com o CECILIA10, 10% OFF, a conta dá R$ 1,44 e R$ 0,75 [RELER 01/12]. Escolha pela lista de aminoácidos antes do preço.
+O BCAA 2400 tem leucina, isoleucina e valina em 4 tabletes. O 9EAA reúne esses três e outros seis aminoácidos em uma porção de 5 g de pó. Somando só os três que ambos têm, são 2.400 mg no BCAA e 2.000 mg no 9EAA. Com o código CECILIA10, 10% OFF em todo o site.
 
 ## Dois produtos, duas listas
 
-O 9EAA não é BCAA. O BCAA 2400 declara três aminoácidos de cadeia ramificada: leucina, isoleucina e valina. O 9EAA declara esses três e mais seis, os nove aminoácidos essenciais. Por isso a lista vem antes do preço: o pote mais barato pode não ter o que você procura.
+O 9EAA não é BCAA. O BCAA 2400 declara três aminoácidos de cadeia ramificada: leucina, isoleucina e valina. O 9EAA declara esses três e mais seis, os nove aminoácidos essenciais.
 
 | Aminoácido | BCAA 2400 (porção de 4 tabletes) | 9EAA (porção de 5 g) |
 |---|---|---|
@@ -344,13 +344,11 @@ Olhe os ingredientes antes de comprar: além dos aminoácidos, o pó leva maltod
 
 A loja informa: o BCAA 2400 é tomado em 4 tabletes, uma vez ao dia, com água; o 9EAA, em 1 dosador (5 g) dissolvido em 150 mL de água gelada.
 
-Conta nossa: com uma porção por dia, o pote do BCAA dura 25 dias, e o do 9EAA, 60. Depois de aberto, o BCAA deve ser consumido em até 30 dias, guardado em local seco e ao abrigo da luz, e o 9EAA, em até 60 dias. No 9EAA a conta fecha em cima do prazo: quem pula dias passa dos 60.
+Conta nossa: com uma porção por dia, o pote do BCAA dura 25 dias, e o do 9EAA, 60. Depois de aberto, o BCAA deve ser consumido em até 30 dias, guardado em local seco e ao abrigo da luz. O pote de 9EAA rende 60 porções, e a marca recomenda consumir o produto em até 60 dias após retirar o lacre.
 
 Os dois trazem a mesma recomendação: são para adultos acima de 19 anos e devem ser consumidos com orientação de profissional de saúde. Quem tem condição de saúde ou já toma outros suplementos acerta a quantidade com médico ou nutricionista.
 
 ## Preço por porção e a conta com o código
-
-Por porção, o 9EAA custa cerca de metade do BCAA 2400 [RELER 01/12]. Mas as porções não são a mesma coisa: uma tem três aminoácidos, a outra, nove.
 
 | Produto | Porção do rótulo | Porções | Preço do site | R$ por porção | Com CECILIA10 |
 |---|---|---|---|---|---|
@@ -363,7 +361,7 @@ O CECILIA10 dá 10% OFF em todo o site, em todas as formas de pagamento. Digite 
 
 ## Qual escolher
 
-Sem vencedora geral: a lista decide. Quem quer só os três de cadeia ramificada, em tablete, fica com o BCAA 2400, a R$ 1,44 por porção de 4 tabletes com o código [RELER 01/12]. Quem quer os nove essenciais fica com o 9EAA, a R$ 0,75 por porção de 5 g com o código [RELER 01/12].
+Quem quer só os três de cadeia ramificada, em tablete e sem preparar bebida, fica com o BCAA 2400. Quem quer os nove essenciais, em pó, fica com o 9EAA. O preço de cada porção, com e sem o código, está na tabela acima.
 
 > **Emphasis (assinado):** BCAA e 9EAA não são a mesma lista. Escolha pela tabela do rótulo, e só depois pelo preço da porção.
 
@@ -474,3 +472,9 @@ Itens 1 a 10: passam (item 9 com 3 imagens no plano; `editorialNote` curto e sem
 - A linha de volta no guia do BCAA da Max (seção 4 da Fila) segue sem executar.
 
 - Aplicado por Claude (30/11): a coluna "R$ por grama de aminoácido" saiu da tabela e da legenda (somava listas de 3 e de 9 aminoácidos).
+
+## Revisão externa aplicada (30/11/2026)
+
+- Resposta rápida abre pela composição (3 aminoácidos em 4 tabletes; 9 em 5 g; 2.400 mg × 2.000 mg nos três em comum); o preço fica na tabela. Saíram "São produtos diferentes", "a lista decide" e a frase de ordem de preço ("cerca de metade"), que dependia da releitura.
+- 9EAA: "a conta fecha em cima do prazo: quem pula dias passa dos 60" → "rende 60 porções, e a marca recomenda consumir em até 60 dias após retirar o lacre".
+- "Qual escolher" decide pela composição e aponta a tabela para o preço.

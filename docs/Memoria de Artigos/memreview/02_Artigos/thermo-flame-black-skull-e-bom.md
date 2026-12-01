@@ -266,13 +266,11 @@ A loja informa: o Thermo Flame é para maiores de 19 anos e pede consulta a um p
 
 ## Porção de 2 tabletes e a conta por tablete
 
-Cada porção de 2 tabletes tem 360 mg de cafeína, e isso vale para os dois potes. Pelo rótulo, a porção pesa 1,6 g e tem zero de calorias, carboidratos, açúcares, proteínas, gorduras, fibras e sódio.
+A tabela nutricional declara 360 mg de cafeína em 2 tabletes, nos dois potes. Conta nossa: isso equivale a 180 mg por tablete, a quantidade que a página indica no modo de consumo diário, de 1 tablete ao dia. Para atletas, a página fala em 1 tablete duas vezes ao dia, uma hora antes do treino, o que soma no dia os 360 mg da porção do rótulo.
 
-Conta nossa: 1 tablete, metade da porção, tem 180 mg.
+Pelo rótulo, a porção de 2 tabletes pesa 1,6 g e tem zero de calorias, carboidratos, açúcares, proteínas, gorduras, fibras e sódio.
 
-A página do produto fala em 1 tablete ao dia, ou seja, 180 mg. Para atletas, ela fala em 1 tablete duas vezes ao dia, uma hora antes do treino, o que soma no dia os 360 mg de uma porção do rótulo.
-
-Como referência, a EFSA, a autoridade europeia de segurança alimentar, concluiu em parecer de 2015 que doses únicas de até 200 mg e um total de até 400 mg de cafeína por dia não levantam preocupação de segurança para adultos saudáveis. Para gestantes, a EFSA fala em até 200 mg por dia, somando todas as fontes.
+Como referência, a EFSA, a autoridade europeia de segurança alimentar, concluiu em parecer de 2015 que doses únicas de até 200 mg e um total de até 400 mg de cafeína por dia, distribuídos ao longo do dia, não levantam preocupação de segurança para adultos saudáveis. Para gestantes, a EFSA fala em até 200 mg por dia, somando todas as fontes.
 
 O próximo aviso é nosso e não está no rótulo: o Thermo Flame não é para quem tem sensibilidade à cafeína nem para quem toma outros estimulantes. Café e outros produtos com cafeína somam ao total do dia.
 
@@ -293,13 +291,13 @@ O próximo aviso é nosso e não está no rótulo: o Thermo Flame não é para q
 
 *Caption:* Preços do site em 30/11, sem frete. Por porção e por tablete: o preço dividido pelas porções e pelos tabletes do rótulo. [RELER 01/12]
 
-Por porção, o pote de 120 sai mais barato que o de 60 [RELER 01/12]. O de 60 é a compra menor, para quem quer conhecer a porção de 2 tabletes antes de um pote maior.
+Por porção, o pote de 120 sai mais barato que o de 60 [RELER 01/12]. O de 60 custa menos na compra avulsa [RELER 01/12].
 
 ---
 
 ## Kit de três potes
 
-O kit muda o total pago, não a porção: são três potes de 60, com 180 tabletes e 90 porções. Ele custa R$ 68,12 [RELER 01/12], o que dá R$ 0,76 por porção [RELER 01/12] e R$ 0,38 por tablete [RELER 01/12]. Por porção, fica entre o pote de 60 e o de 120 [RELER 01/12].
+O kit reúne três potes de 60 tabletes, com 90 porções no total. Ele custa R$ 68,12 [RELER 01/12], o que dá R$ 0,76 por porção [RELER 01/12] e R$ 0,38 por tablete [RELER 01/12]. Por porção, fica entre o pote de 60 e o de 120 [RELER 01/12].
 
 ---
 
@@ -313,7 +311,9 @@ Para usar, digite CECILIA10 no campo "Cupom de Desconto" da sacola do site ofici
 
 ## Qual pote escolher
 
-Quem quer a menor conta por porção pega o pote de 120 [RELER 01/12]. Quem quer comprar menos de uma vez fica com o de 60. O kit só faz sentido para quem já sabe que vai usar três potes: a porção é a mesma.
+Quem quer a menor conta por porção pega o pote de 120 [RELER 01/12]. Quem quer comprar menos de uma vez fica com o de 60. O kit só faz sentido para quem já sabe que vai usar três potes.
+
+A um tablete por dia, os potes renderiam 60 e 120 dias. A página da Black Skull recomenda consumir o produto em até 30 dias após retirar o lacre. Confira esse prazo na embalagem antes de escolher o tamanho.
 
 Para comparar o preço com o Mercado Livre, veja [Black Skull no Mercado Livre ou no site](/reviews/black-skull-mercado-livre-ou-site). Quem quer ver a cafeína por porção de outra marca encontra a mesma conta no guia dos [termogênicos da Max Titanium](/reviews/termogenico-max-titanium-qual-escolher). E quem procura pré-treino da Black Skull tem o [BOPE e o Bone Crusher](/reviews/pre-treino-black-skull-bope-ou-bone-crusher) em outro guia.
 
@@ -333,10 +333,10 @@ Para comparar o preço com o Mercado Livre, veja [Black Skull no Mercado Livre o
 
 - **takeIf:**
   - "Leve o pote de 120 tabletes se você quer a menor conta por porção da linha."
-  - "Leve o pote de 60 tabletes se quer comprar menos de uma vez e conhecer a porção de 2 tabletes antes de um pote maior."
+  - "Leve o pote de 60 tabletes se quer o menor valor na compra avulsa."
 - **skipIf:**
   - "Passe no Thermo Flame se os 360 mg por porção já são mais do que você quer tomar: a porção do rótulo não muda com o tamanho do pote."
-  - "Passe no kit de três potes se a compra de um pote já cobre a sua rotina: o kit muda o total, não a porção."
+  - "Passe no kit se um pote já cobre a sua rotina: o kit reúne três potes de 60 tabletes."
 
 ---
 
@@ -389,7 +389,7 @@ Mídia: seguir o `GUIA-MIDIA-EDITORIAL.md` no Job 6. Nenhuma foto de uso: ningu�
 
 ## Preços a reler em 01/12
 
-30/11 é o dia da leitura. Todo número marcado acima vem dela e precisa ser relido no dia da publicação, com o preço de venda (nunca o riscado, nunca Pix, nunca campanha de outro dia). Depois da releitura, refazer a conta por porção e por tablete e o CECILIA10, e conferir se as frases de ordem continuam verdadeiras: "menor no pote de 120" (resposta rápida), "o pote de 120 sai mais barato que o de 60" (tabela), "fica entre o pote de 60 e o de 120" (kit), "a menor conta por porção" (escolha e `decision`).
+30/11 é o dia da leitura. Todo número marcado acima vem dela e precisa ser relido no dia da publicação, com o preço de venda (nunca o riscado, nunca Pix, nunca campanha de outro dia). Depois da releitura, refazer a conta por porção e por tablete e o CECILIA10, e conferir se as frases de ordem continuam verdadeiras: "menor no pote de 120" (resposta rápida), "o pote de 120 sai mais barato que o de 60" (tabela), "fica entre o pote de 60 e o de 120" (kit), "a menor conta por porção" (escolha e `decision`), "o de 60 custa menos na compra avulsa" (tabela e `decision`).
 
 | Produto | URL | Número usado (30/11) | Onde aparece |
 |---|---|---|---|
@@ -436,3 +436,11 @@ Itens 1 a 10: passam (matriz conferida contra o texto; orientação profissional
 - **Job 6:** falta foto de frente do pote de 120 (não lida no Job 1); o plano tem a tabela dele, mas não o pote.
 - **"Como tomar":** está no autocompletar e é respondido no capítulo da porção pelo que a página diz; não virou pergunta do FAQ para não soar como recomendação de uso.
 - O link de volta em `termogenico-max-titanium-qual-escolher` (item da Fila) segue sem executar.
+
+## Revisão externa aplicada (30/11/2026)
+
+- 30 dias após o lacre × rendimento dos potes: cruzados no capítulo "Qual pote escolher", atribuídos à página da Black Skull (60 e 120 tabletes conferidos pelo revisor externo), com "confira esse prazo na embalagem".
+- Capítulo da porção abre pela diferença entre a porção (360 mg em 2 tabletes) e o modo de uso (180 mg, 1 tablete ao dia).
+- EFSA: os 400 mg ganharam "distribuídos ao longo do dia", para não serem lidos como dose única.
+- Saiu "conhecer a porção de 2 tabletes" do corpo e do `decision` (podia soar como convite a tomar os dois juntos); o pote de 60 fica com "custa menos na compra avulsa" [RELER 01/12].
+- Kit: "O kit reúne três potes de 60 tabletes, com 90 porções no total."
