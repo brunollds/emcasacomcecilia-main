@@ -2213,6 +2213,18 @@ const STORE_COUPONS: Coupon[] = [
         type: 'review',
         publishedAt: '2026-10-14',
       },
+      {
+        title: 'Probiótica é confiável? Quem fabrica, site oficial, trocas e reputação',
+        url: '/reviews/probiotica-e-confiavel',
+        type: 'review',
+        publishedAt: '2026-10-14',
+      },
+      {
+        title: 'Probiótica ou Integralmédica: whey e creatina pelo rótulo, preço por 100 g de proteína e de creatina',
+        url: '/reviews/probiotica-ou-integralmedica',
+        type: 'review',
+        publishedAt: '2026-10-28',
+      },
     ],
     lastVerified: '2026-12-01',
     testedAt: '2026-12-01',
@@ -2288,6 +2300,11 @@ const STORE_COUPONS: Coupon[] = [
           'O cupom não dá frete grátis. A Probiótica tem frete grátis a partir de um mínimo por região, de R$ 104 na capital de São Paulo a R$ 599 no Norte, e o valor conta depois do cupom. A tabela "O que acumula com o cupom" traz o mínimo de cada região.',
       },
       {
+        question: 'O cupom muda o brinde da Probiótica?',
+        answer:
+          'Pode mudar. Pela política de brindes da loja, lida em 01/12/2026, o valor mínimo do brinde conta depois de todos os descontos da compra, incluindo cupom e Pix. Se o total final ficar abaixo do mínimo informado no site, o brinde não entra no pedido.',
+      },
+      {
         question: 'O que fazer se o cupom PRO10EMCASACOMCECILIA não funcionar?',
         answer:
           'Confira o desconto aplicado no resumo do pedido. Se o desconto não aparecer, veja se o código foi colado no campo "Cupom de Desconto" do carrinho, sem espaços, e se a compra é no site oficial, não no Mercado Livre. Se ainda assim não funcionar, avise pelo contato do site para revisarmos a informação.',
@@ -2300,7 +2317,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom Probiótica vale na Black Friday?',
         answer:
-          'O cupom Probiótica PRO10EMCASACOMCECILIA dá até 10% OFF no site oficial e soma com o preço promocional. Em produto com preço do Novembro PRO, a campanha da loja, a linha Descontos do carrinho mostra o valor antes de pagar.',
+          'O cupom Probiótica PRO10EMCASACOMCECILIA dá até 10% OFF no site oficial e soma com o preço promocional. Em produto com preço de campanha, a linha Descontos do carrinho mostra o valor antes de pagar.',
       },
       {
         question: 'Comprar com o cupom apoia o Em Casa com Cecília?',
@@ -3460,7 +3477,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom Mais Mu vale na Black Friday?',
         answer:
-          'O MMEMCASACOMCECILIA dá 10% nos produtos em promoção. A faixa regular de frete grátis anunciada pela loja é acima de R$ 299 no Sul, Sudeste e Centro-Oeste e acima de R$ 399 no Norte e Nordeste. A campanha anunciava garrafa acima de R$ 299 e pote com caixa de Chocowheyfer acima de R$ 399. A base de cálculo dos brindes ainda precisa de confirmação da loja.',
+          'O MMEMCASACOMCECILIA dá 10% nos produtos em promoção. A faixa regular de frete grátis anunciada pela loja é acima de R$ 299 no Sul, Sudeste e Centro-Oeste e acima de R$ 399 no Norte e Nordeste. A campanha anunciava garrafa acima de R$ 299 e pote com caixa de Chocowheyfer acima de R$ 399.',
       },
       {
         question: 'Comprar com o cupom apoia o Em Casa com Cecília?',
@@ -6983,17 +7000,17 @@ const STORE_COUPONS: Coupon[] = [
     },
     code: 'ZZCUPOM43177',
     codeFieldLabel: 'Possui voucher?',
-    discount: 'Até 20% OFF',
-    discountNumber: 20,
+    discount: 'Até 15% OFF',
+    discountNumber: 15,
     category: 'Sapatos, bolsas, roupas e acessórios de Arezzo, Schutz, Anacapri, Vans e Vicenza',
     hubCategory: 'moda',
     shortDescription: 'sapatos, bolsas e roupas de Arezzo, Schutz, Anacapri, Vans e Vicenza no site da ZZ Mall',
     longDescription:
-      'O cupom ZZ Mall ZZCUPOM43177 dá até 20% OFF na Black Friday nas peças elegíveis de marcas como Arezzo, Schutz, Vans e Vicenza, para quem compra pela primeira vez e para quem já é cliente: 15% com uma peça elegível na sacola e 20% com duas ou mais. Nem toda marca do site dá desconto pelo voucher. O código vai no campo "Possui voucher?" da sacola, e o desconto aparece em cada peça antes do pagamento. O parcelamento vai até 10x sem juros no cartão.',
-    metaTitle: 'Cupom ZZ Mall: até 20% OFF com ZZCUPOM43177',
+      'O cupom ZZ Mall ZZCUPOM43177 dá até 15% OFF nas peças elegíveis de marcas como Arezzo, Schutz, Vans e Vicenza, para quem compra pela primeira vez e para quem já é cliente. Nem toda marca do site dá desconto pelo voucher. O código vai no campo "Possui voucher?" da sacola, e o desconto aparece em cada peça antes do pagamento. O parcelamento vai até 10x sem juros no cartão.',
+    metaTitle: 'Cupom ZZ Mall: até 15% OFF com ZZCUPOM43177',
     metaTitleMonth: true,
     metaDescription:
-      'Cupom ZZ Mall: ZZCUPOM43177 dá até 20% OFF na Black Friday em Arezzo, Schutz, Vans e Vicenza, para cliente novo ou antigo: 15% em uma peça, 20% em duas.',
+      'Cupom ZZ Mall: ZZCUPOM43177 dá até 15% OFF em Arezzo, Schutz, Vans e Vicenza, para cliente novo ou antigo. O código vai no campo de voucher da sacola.',
     eligibleCategories: 'Produtos sem remarcação das marcas que dão desconto pelo voucher, segundo o programa; a lista de marcas pode variar, e a sacola mostra o desconto em cada peça',
     validity: 'Cupom ativo enquanto a parceria estiver vigente',
     reusable: 'Pode ser usado por clientes novos e antigos',
@@ -7010,7 +7027,7 @@ const STORE_COUPONS: Coupon[] = [
     lastVerified: '2026-12-01',
     testedAt: '2026-12-01',
     testNote:
-      'Com a Black Friday ainda no ar no site, o ZZCUPOM43177 tirou 15% de uma bolsa hobo Arezzo de R$ 489,90, que saiu por R$ 416,42, com o aviso "Voucher aplicado" e a linha Desconto Influ na sacola. Com duas bolsas Arezzo na sacola, o desconto passou a 20% em cada uma: a de R$ 489,90 saiu por R$ 391,92 e a de R$ 599,90, por R$ 479,92. Fora da campanha, a regra do programa é 10% nos produtos sem remarcação.',
+      'O ZZCUPOM43177 tirou 15% de cada uma das três bolsas Arezzo da sacola, com o aviso "Voucher aplicado" e a linha Desconto Influ: a hobo de R$ 489,90 saiu por R$ 416,42, a de R$ 599,90, por R$ 509,92, e uma tiracolo remarcada, de R$ 819,90, por R$ 696,92. O degrau de 20% com duas peças, que valia na Black Friday, não apareceu mais.',
     codeInstructions: [
       'Copie o código ZZCUPOM43177 no card acima.',
       'Acesse o site da ZZ Mall pelo botão indicado, escolha o tamanho e adicione a peça à sacola.',
@@ -7023,17 +7040,17 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Qual é o cupom de desconto da ZZ Mall?',
         answer:
-          'É o ZZCUPOM43177, com até 20% OFF na Black Friday no site da ZZ Mall, nas peças elegíveis de marcas como Arezzo, Schutz, Vans e Vicenza. O código vai no campo "Possui voucher?" da sacola.',
+          'É o ZZCUPOM43177, com até 15% OFF no site da ZZ Mall, nas peças elegíveis de marcas como Arezzo, Schutz, Vans e Vicenza. O código vai no campo "Possui voucher?" da sacola.',
       },
       {
         question: 'Quanto de desconto o cupom ZZCUPOM43177 dá?',
         answer:
-          'Na Black Friday, até 20% OFF: no nosso teste, 15% num tamanco de R$ 359,90, que saiu por R$ 305,92, e 20% em cada peça com duas peças elegíveis na sacola. O degrau de 20% pede duas ou mais peças que recebem o desconto do voucher. Fora da campanha, a regra do programa é 10% OFF.',
+          'Até 15% OFF. No nosso teste mais recente, o código tirou 15% de cada peça em que entrou, também com três peças na sacola: uma bolsa de R$ 489,90 saiu por R$ 416,42. O degrau de 20% com duas peças valia na Black Friday e não apareceu mais.',
       },
       {
         question: 'O cupom ZZ Mall vale em produto em promoção?',
         answer:
-          'Pela regra do programa, o código vale nos produtos sem remarcação. No nosso teste, na Black Friday, ele entrou também numa bolsa remarcada, de R$ 745,00, que saiu por R$ 633,25. A sacola mostra o desconto em cada peça: confira antes de pagar.',
+          'Pela regra do programa, o código vale nos produtos sem remarcação. No nosso teste mais recente, ele entrou também numa bolsa remarcada, de R$ 819,90, que saiu por R$ 696,92. A sacola mostra o desconto em cada peça: confira antes de pagar.',
       },
       {
         question: 'O cupom ZZ Mall vale na primeira compra e para quem já é cliente?',
@@ -7088,8 +7105,17 @@ const STORE_COUPONS: Coupon[] = [
     ],
     monthlyHighlight: {
       scope: 'no site da ZZ Mall',
-      note: 'Até 20% OFF na Black Friday: 15% com uma peça elegível e 20% com duas ou mais',
+      note: 'Até 15% OFF em cada peça elegível da sacola',
     },
+    relatedContent: [
+      { title: 'Cupom ZZ Mall: como aplicar o ZZCUPOM43177 na sacola e em que produto ele vale', url: '/reviews/cupom-zz-mall-como-usar', type: 'review', publishedAt: '2026-11-28' },
+      { title: 'Cupom ZZ Mall primeira compra: ZZCUPOM43177 vale também para quem já é cliente', url: '/reviews/cupom-zz-mall-primeira-compra', type: 'review', publishedAt: '2026-11-28' },
+      { title: 'Cupom Arezzo, Schutz e Vans na ZZ Mall: o ZZCUPOM43177 vale nas três?', url: '/reviews/cupom-arezzo-schutz-vans-zz-mall', type: 'review', publishedAt: '2026-11-28' },
+      { title: 'Bolsa Arezzo ou Schutz na ZZ Mall: linhas, material declarado e preço com o código', url: '/reviews/bolsas-arezzo-schutz-zz-mall', type: 'review', publishedAt: '2026-12-01' },
+      { title: 'Sandália para o réveillon na ZZ Mall: branca, dourada, prata e rasteira, com preço e código', url: '/reviews/sandalia-reveillon-arezzo-schutz-zz-mall', type: 'review', publishedAt: '2026-12-01' },
+      { title: 'ZZ Mall é confiável? De quem é a loja e como funciona a devolução', url: '/reviews/zz-mall-e-boa', type: 'review', publishedAt: '2026-11-28' },
+      { title: 'ZZ Mall no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde', url: '/reviews/zz-mall-reclame-aqui-nota-reputacao', type: 'review', publishedAt: '2026-11-28' },
+    ],
     status: 'ativo',
     featured: false,
   },

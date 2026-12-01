@@ -114,7 +114,7 @@ const newPartners = [
   { slug: 'denavita', code: 'EMCASA', discountNumber: 15, hubCategory: 'saude', offerUrl: 'https://denavita.gogroup.com.br/emcasacomcecilia' },
   { slug: 'biobio', code: 'EMCASABIOBIO', discountNumber: 10, hubCategory: 'beleza', offerUrl: 'https://biobio.com.br/' },
   { slug: 'oceane', code: 'EMCASA', discountNumber: 10, hubCategory: 'beleza', offerUrl: 'https://www.oceane.com.br/?utmi_pc=emcasa' },
-  { slug: 'zz-mall', code: 'ZZCUPOM43177', discountNumber: 20, hubCategory: 'moda', offerUrl: 'https://zzmall.com.br/?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia' },
+  { slug: 'zz-mall', code: 'ZZCUPOM43177', discountNumber: 15, hubCategory: 'moda', offerUrl: 'https://zzmall.com.br/?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia' },
   { slug: 'arm-fitness', code: 'EMCASARM', discountNumber: 5, hubCategory: 'moda', offerUrl: 'https://www.armfitness.com.br/' },
 ] as const;
 for (const partner of newPartners) {
