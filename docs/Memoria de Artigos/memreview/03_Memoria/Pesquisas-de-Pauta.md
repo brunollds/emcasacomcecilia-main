@@ -653,3 +653,15 @@ Lista colada pelo Bruno em 01/12 (sessão das datas comerciais). Autocompletar c
 - "yesstyle gift set": gift sets, makeup, skincare, full size, black friday. "yesstyle holiday": advent calendar, holidays, holiday set. "kit presente coreano": sem variações.
 
 No acervo em 01/12: `presente-amigo-secreto-feminino` é a NT1 (branch `feat/natal-nt1-nt2`); `look-natal-reveillon-2026-clea-store` já cobre roupa de festa (não sapato); nenhum artigo sobre sandália, maquiagem de festa, personalizado da Gocase, fogos ou kits da YesStyle.
+
+## Arm Fitness: pacote de entrada (01/12/2026)
+
+Loja nova (PR #1624). Autocompletar de 01/12 (presença, não volume):
+
+- "arm fitness": reclame aqui, é bom, é confiável, cupom, cupom primeira compra, rastreamento, é boa, mercado livre, atacado.
+- "cupom arm fitness": primeira compra, 15, app, mercado livre, desconto.
+- "arm fitness é boa": legging arm fitness é boa, roupa fitness arm é boa. "arm fitness reclame aqui": oficial, loja.
+- "arm fitness legging": com bolso. "arm fitness ou": movie fitness, outlet.
+- Natal: "presente de natal fitness" e "kit fitness feminino presente" sem variações; "presente para quem treina mulher", "presente natal roupa de academia" e "legging de presente" sem sugestão.
+
+No acervo em 01/12: nenhum artigo da Arm Fitness; `presente-natal-quem-treina` (25/10, sem a Arm Fitness) cobre presente para quem treina, com outras lojas.
