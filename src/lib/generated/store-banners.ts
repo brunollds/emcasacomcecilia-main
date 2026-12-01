@@ -332,8 +332,9 @@ export const storeBannersData: StoreBanner[] = [
         "tag": "ATÉ"
       }
     },
-    "source": "Slide da home de insiderstore.com.br (\"BLACK x7\", \"Frete grátis + brindes cumulativos\") e atalhos de /collections/black-friday-insider (\"Até 60% OFF\", \"Kits com até 40% OFF\"), sem data de fim publicada, lidos no navegador em 29/11/2026",
-    "verifiedAt": "2026-11-29"
+    "source": "Banner da home de insiderstore.com.br (\"BLACK x7, último dia\": até 60% OFF, kits até 40% OFF, frete grátis e brindes cumulativos) e /collections/black-friday-insider, lidos no navegador em 01/12/2026; o \"último dia\" vale como fim",
+    "endsAt": "2026-12-01T23:59:59-03:00",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "insider-compre-e-ganhe-2026",
@@ -350,49 +351,9 @@ export const storeBannersData: StoreBanner[] = [
         "action": "Ver os kits"
       }
     },
-    "source": "Página /collections/compre-e-ganhe (\"Compre um best-seller e leve outra peça de presente ao montar seu pedido\", 23 kits), sem data de fim publicada, lida no navegador em 29/11/2026; o Combine e Ganhe de 04/11 está encerrado",
-    "verifiedAt": "2026-11-29"
-  },
-  {
-    "id": "iws-black-november-2026",
-    "affiliate": "i-wanna-sleep",
-    "slot": "top",
-    "href": "https://www.iwannasleep.com.br",
-    "art": {
-      "kind": "tag",
-      "value": "30%"
-    },
-    "startsAt": "2026-11-09T00:00:00-03:00",
-    "copy": {
-      "pt": {
-        "headline": "Cyber Monday da I Wanna Sleep: até 30% OFF no site todo",
-        "text": "Campanha da própria I Wanna Sleep, com brindes cumulativos. O até 30% vale para parte dos produtos; as condições aparecem no site da loja.",
-        "action": "Ver a campanha",
-        "tag": "ATÉ"
-      }
-    },
-    "source": "Banner da home de iwannasleep.com.br (\"Cyber Monday\", \"todo o site com até 30% OFF\", \"brindes cumulativos\"), lido no navegador em 29/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-29"
-  },
-  {
-    "id": "la-ganexa-black-friday-2026",
-    "affiliate": "la-ganexa",
-    "slot": "top",
-    "href": "https://lojalaganexa.com.br/",
-    "art": {
-      "kind": "tag",
-      "value": "72%"
-    },
-    "copy": {
-      "pt": {
-        "headline": "Black Friday da La Ganexa: descontos de até 72%",
-        "text": "Campanha da própria La Ganexa. Os produtos e as condições aparecem no site da loja.",
-        "action": "Ver a campanha",
-        "tag": "ATÉ"
-      }
-    },
-    "source": "Faixa do topo da home de lojalaganexa.com.br (\"Black Friday La Ganexa\", \"até 72% de desconto\"), lida no navegador em 29/11/2026; o contador de 15 minutos reinicia a cada visita e não vale como prazo",
-    "verifiedAt": "2026-11-29"
+    "source": "Banner da home de insiderstore.com.br (\"BLACK x7, último dia\", compre e ganhe) e /collections/compre-e-ganhe, lidos no navegador em 01/12/2026; o \"último dia\" vale como fim",
+    "endsAt": "2026-12-01T23:59:59-03:00",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "letseatit-black-friday-2026",
