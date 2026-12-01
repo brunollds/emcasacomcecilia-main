@@ -472,46 +472,6 @@ export const storeBannersData: StoreBanner[] = [
     "verifiedAt": "2026-11-24"
   },
   {
-    "id": "max-titanium-brinde-meias-2026",
-    "affiliate": "max-titanium",
-    "slot": "mid",
-    "href": "https://www.maxtitanium.com.br/",
-    "art": {
-      "kind": "bag"
-    },
-    "copy": {
-      "pt": {
-        "headline": "Brindes na Max November: par de meias e caixa de barras",
-        "text": "Campanha da própria Max Titanium: par de meias em compras acima de R$ 199,90 e uma caixa de barras proteicas acima de R$ 199. As condições aparecem no site da loja.",
-        "action": "Ver a campanha"
-      }
-    },
-    "source": "Carrinho de maxtitanium.com.br em 22/11/2026: regras \"Max November | Comprou 199,90 Ganhou Meia - Novembro/2026\" (Meia Max Vegas Preta) e \"Comprou R$199 Ganhou 1 caixa de barras proteicas - Novembro/2026\"; a Max November vai de 01/11 a 30/11 (banner da home)",
-    "verifiedAt": "2026-11-22",
-    "endsAt": "2026-11-30T23:59:59-03:00"
-  },
-  {
-    "id": "max-titanium-max-november-2026",
-    "affiliate": "max-titanium",
-    "slot": "top",
-    "href": "https://www.maxtitanium.com.br/",
-    "art": {
-      "kind": "tag",
-      "value": "50%"
-    },
-    "copy": {
-      "pt": {
-        "headline": "Max November da Max Titanium: até 50% OFF por tempo limitado",
-        "text": "Campanha da própria Max Titanium. As condições aparecem no site da loja.",
-        "action": "Ver a campanha",
-        "tag": "ATÉ"
-      }
-    },
-    "source": "Banner da home de maxtitanium.com.br (\"Max November 01/11 até 30/11\", faixa \"MAIORES DESCONTOS | MAX NOVEMBER | ATÉ 50% OFF\") e página /max-november, lidos no navegador em 22/11/2026",
-    "verifiedAt": "2026-11-22",
-    "endsAt": "2026-11-30T23:59:59-03:00"
-  },
-  {
     "id": "nestle-nutre-black-friday-2026",
     "affiliate": "nestle-nutre",
     "slot": "top",
@@ -532,27 +492,6 @@ export const storeBannersData: StoreBanner[] = [
     "verifiedAt": "2026-11-24"
   },
   {
-    "id": "oceane-black-friday-2026",
-    "affiliate": "oceane",
-    "slot": "top",
-    "href": "https://www.oceane.com.br/?utmi_pc=emcasa",
-    "art": {
-      "kind": "tag",
-      "value": "70%"
-    },
-    "endsAt": "2026-11-30T10:00:00-03:00",
-    "copy": {
-      "pt": {
-        "headline": "Black Friday da Océane: até 70% OFF e mais 5% no Pix",
-        "text": "Campanha da própria Océane, em produtos selecionados, até 30/11 às 10h. As condições aparecem no site da loja.",
-        "action": "Ver a campanha",
-        "tag": "ATÉ"
-      }
-    },
-    "source": "Página /black-friday-oceane de oceane.com.br (\"tudo até 70% OFF + 5% no PIX\", \"Até 70% OFF em produtos selecionados\", \"Promoção válida até 30/11/26 às 10h\"), lida no navegador em 29/11/2026",
-    "verifiedAt": "2026-11-29"
-  },
-  {
     "id": "oceane-brindes-progressivos-2026",
     "affiliate": "oceane",
     "slot": "mid",
@@ -569,27 +508,6 @@ export const storeBannersData: StoreBanner[] = [
     },
     "source": "Página /promocao-progressiva de oceane.com.br (brilho labial acima de R$ 149, caneta delineadora acima de R$ 249 e blush cremoso acima de R$ 349; \"Promoção válida por tempo limitado\") e rodapé (\"as promoções de brindes não são acumulativas, serão aplicadas apenas 1x por pedido\"), lidos no navegador em 29/11/2026, sem data de fim",
     "verifiedAt": "2026-11-29"
-  },
-  {
-    "id": "petz-friday-2026",
-    "affiliate": "petz",
-    "slot": "top",
-    "href": "https://petz.com.br/parceiro/emcasa",
-    "art": {
-      "kind": "tag",
-      "value": "70%"
-    },
-    "endsAt": "2026-11-30T23:59:59-03:00",
-    "copy": {
-      "pt": {
-        "headline": "Petz Friday: até 70% OFF",
-        "text": "Campanha da própria Petz. As condições aparecem no site da loja.",
-        "action": "Ver a campanha",
-        "tag": "ATÉ"
-      }
-    },
-    "source": "Regulamento da Black Friday Petz 2026 em petz.com.br/especiais/black-friday-2026 (\"no período de 30/10/2026 a 30/11/2026, nas lojas físicas, no site e no aplicativo\") e banner da home (\"Petz Friday até 70% off\"), lidos no navegador em 22/11/2026",
-    "verifiedAt": "2026-11-22"
   },
   {
     "id": "pinkcheeks-black-friday-2026",
