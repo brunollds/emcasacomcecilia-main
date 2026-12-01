@@ -246,7 +246,7 @@ Convenção do rascunho: `[RELER 01/12]` marca cada preço e cada conta derivada
 
 ## Resposta rápida
 
-Depende do que você quer no pote. A Dr. Peanut só vende pasta de sabor, com proteína do soro, lactose e adoçantes, e tem o código DREMCASACOMCECILIA, de 10%. A Power One integral leva só amendoim e, no pote de 1 kg, custa menos da metade por 100 g [RELER 01/12]. Sabor de sobremesa ou só amendoim: é isso que decide.
+Depende do que você quer no pote. A Dr. Peanut só vende pasta de sabor, com proteína do soro e lactose, e o código DREMCASACOMCECILIA dá 10%. A Power One integral leva só amendoim e, no pote de 1 kg, custa menos da metade por 100 g [RELER 01/12]. Sabor de sobremesa ou só amendoim: é isso que decide.
 
 ## Pasta de um ingrediente ou pasta de sabor
 
@@ -254,46 +254,46 @@ Quem quer pasta de amendoim e nada mais, sem lactose nem adoçante no rótulo, p
 
 A Power One vende as pastas integral e crocante só com amendoim torrado e moído, em 500 g e 1,005 kg. A loja informa: "apenas 1 ingrediente", zero adição de açúcares, zero lactose e vegana. A Dr. Peanut não tem pasta só de amendoim: na loja dela, toda pasta leva sabor, em 250 g ou 600 g [RELER 01/12].
 
-Na Dr. Peanut, a proteína do soro do leite entra na receita dos sabores, e a página do Bueníssimo de 250 g avisa "CONTÉM LACTOSE" [LER NO NAVEGADOR: a página de cada sabor, para confirmar a lactose e os adoçantes de todos]. A Power One também tem pastas de sabor, mas a loja mostra a lista de ingredientes delas cortada. No trecho que aparece não há whey; quem precisa da lista inteira confere o rótulo do sabor antes de comprar.
+Na Dr. Peanut, a proteína do soro do leite entra na receita dos sabores, e a página do Bueníssimo de 250 g avisa "CONTÉM LACTOSE". As fichas oficiais dos 12 sabores listados declaram lactose e trazem maltitol na composição; no Bueníssimo, o maltitol aparece na lista de ingredientes do creme, antes dos edulcorantes citados no fim: xilitol, sucralose e acessulfame de potássio. A Power One também tem pastas de sabor, mas a loja mostra a lista de ingredientes delas cortada. No trecho que aparece não há whey; quem precisa da lista inteira confere o rótulo do sabor antes de comprar.
 
-Quando o rótulo é o critério, a Power One integral responde mais rápido. Quando o critério é o sabor de sobremesa com proteína, a Dr. Peanut é a marca dessa linha.
+A Power One Integral leva só amendoim torrado e moído. A Dr. Peanut vende pastas saborizadas com proteína do soro do leite, em potes de 250 g e 600 g. Na Dr. Peanut, o cupom DREMCASACOMCECILIA dá 10% OFF.
 
 ## O rótulo por 100 g
 
 No rótulo, a diferença é de receita: a Dr. Peanut soma proteína do soro do leite e adoçantes ao amendoim, e a Power One integral declara amendoim e mais nada.
 
-| Por 100 g | Dr. Peanut, sabores | Power One integral |
+| Por 100 g | Dr. Peanut, sabores | Power One Integral 1,005 kg |
 |---|---|---|
-| Proteína | 17 a 20 g | [LER NO NAVEGADOR: tabela nutricional da Power One, a galeria carrega por JavaScript] |
-| Açúcares totais | 4,6 a 10 g | [LER NO NAVEGADOR: a mesma tabela] |
-| Açúcares adicionados | 0 g | zero adição de açúcares |
+| Proteína | 17 a 20 g | 27 g |
+| Açúcares totais | 4,6 a 10 g | 4 g |
+| Açúcares adicionados | 0 g | 0 g |
 | Polióis | 6,4 a 20 g | nenhum adoçante na lista |
-| Lactose | contém | zero lactose |
-| Adoçantes | xilitol, sucralose e acessulfame de potássio no Bueníssimo [LER NO NAVEGADOR: a lista de cada sabor, maltitol incluso] | nenhum na lista |
+| Lactose | contém | 0 g |
+| Adoçantes | maltitol, xilitol, sucralose e acessulfame de potássio; no Bueníssimo, o maltitol vem na lista do creme, antes dos outros | nenhum na lista |
 
-*Legenda: Dr. Peanut pela faixa entre os sabores, na tabela do pote de 600 g. Power One pelo que a página do produto declara. [RELER 01/12]*
+*Legenda: Dr. Peanut pela faixa entre os sabores, na tabela do pote de 600 g (leitura de 27/10). Power One Integral 1,005 kg pela tabela nutricional da página do produto, lida em 30/11. [RELER 01/12]*
 
-A proteína fica parecida entre os sabores da Dr. Peanut. O que mais muda de um para outro é o açúcar total, que mais que dobra entre as pontas da faixa; cada sabor está em [Dr. Peanut, sabor por sabor](/reviews/dr-peanut-melhor-sabor). Na Power One, o que pesa é a lista curta: um ingrediente e nenhum adoçante.
+A Power One Integral tem 27 g de proteína por 100 g, contra 17 a 20 g da Dr. Peanut, e 4 g de açúcar total, abaixo da faixa dela. Entre os sabores da Dr. Peanut, o açúcar total é o que mais muda: mais que dobra entre as pontas da faixa. Cada sabor está em [Dr. Peanut, sabor por sabor](/reviews/dr-peanut-melhor-sabor). Na Power One, o que pesa é a lista curta: um ingrediente e nenhum adoçante.
 
 [Imagem 1 do plano: pote de 250 g do Bueníssimo, com link de afiliado no href. Legenda: "O Bueníssimo de 250 g: a lista de ingredientes traz proteína do soro do leite e adoçantes. Imagem: Dr. Peanut."]
 
 ## Quanto custa cada 100 g
 
-Por 100 g, a Power One integral de 1 kg custa menos da metade de qualquer pote da Dr. Peanut, mesmo com o código [RELER 01/12]. Entre as pastas de sabor das duas marcas, a distância é bem menor.
+Nos potes saborizados de 600 g, a Power One sai entre R$ 6,65 e R$ 8,32 por 100 g, e a Dr. Peanut custa R$ 9,98, ou R$ 8,98 com o código [RELER 01/12]. Quem quer levar mais pasta de um ingrediente só encontra a integral de 1,005 kg, a R$ 3,64 por 100 g, menos da metade de qualquer pote da Dr. Peanut, mesmo com o código [RELER 01/12].
 
 | Pote | Preço exibido | Por 100 g |
 |---|---|---|
-| Power One integral, 500 g | R$ 29,90 [RELER 01/12] | R$ 5,98 [RELER 01/12] |
-| Power One integral, 1,005 kg | R$ 36,55 [RELER 01/12] | R$ 3,64 [RELER 01/12] |
-| Power One chocolate e avelã, 1,005 kg | R$ 49,90 [RELER 01/12] | R$ 4,97 [RELER 01/12] |
 | Power One sabor, 600 g (seis sabores, como Morango Trufado e Cheesecake) | R$ 39,90 [RELER 01/12] | R$ 6,65 [RELER 01/12] |
 | Power One Cookies n Cream, 600 g | R$ 49,90 [RELER 01/12] | R$ 8,32 [RELER 01/12] |
-| Dr. Peanut sabor, 250 g | R$ 25,89 [RELER 01/12] | R$ 10,36 [RELER 01/12] |
-| Dr. Peanut sabor, 250 g, com DREMCASACOMCECILIA | R$ 23,30 [RELER 01/12] | R$ 9,32 [RELER 01/12] |
 | Dr. Peanut sabor, 600 g | R$ 59,89 [RELER 01/12] | R$ 9,98 [RELER 01/12] |
 | Dr. Peanut sabor, 600 g, com DREMCASACOMCECILIA | R$ 53,90 [RELER 01/12] | R$ 8,98 [RELER 01/12] |
+| Power One integral, 1,005 kg | R$ 36,55 [RELER 01/12] | R$ 3,64 [RELER 01/12] |
+| Power One chocolate e avelã, 1,005 kg | R$ 49,90 [RELER 01/12] | R$ 4,97 [RELER 01/12] |
+| Power One integral, 500 g | R$ 29,90 [RELER 01/12] | R$ 5,98 [RELER 01/12] |
+| Dr. Peanut sabor, 250 g | R$ 25,89 [RELER 01/12] | R$ 10,36 [RELER 01/12] |
+| Dr. Peanut sabor, 250 g, com DREMCASACOMCECILIA | R$ 23,30 [RELER 01/12] | R$ 9,32 [RELER 01/12] |
 
-*Legenda: Preços do site de cada marca em 30/11, sem Pix e sem frete. Por 100 g = preço dividido pelas gramas do pote. Fora da conta: o sabor Leite em Pó da Power One, com tamanho divergente na loja. [RELER 01/12]*
+*Legenda: Preços do site de cada marca em 30/11, sem Pix e sem frete. Por 100 g = preço ÷ peso do pote em gramas × 100 (a integral de 1,005 kg usa 1.005 g). Fora da conta: o sabor Leite em Pó da Power One, com tamanho divergente na loja. [RELER 01/12]*
 
 O preço da Dr. Peanut é igual em todos os sabores do mesmo tamanho. Conta nossa: os 10% do DREMCASACOMCECILIA saem do preço exibido, antes do Pix e do frete. O código vale em todas as formas de pagamento e soma com as promoções do site; o total de verdade aparece no resumo do carrinho, e é lá que vale conferir.
 
@@ -361,15 +361,15 @@ Capa (Job 6): só a Dr. Peanut, um pote de sabor com a marca, sem sabor de resul
 | Power One sabores de 600 g: R$ 39,90 por (seis sabores) | Preço | Listagem, 30/11 | [RELER 01/12] |
 | Power One Cookies n Cream 600 g: R$ 49,90 por | Preço | Listagem, 30/11 (briefing, 5.1) | [RELER 01/12] |
 | Power One: sem whey no trecho visível das listas de ingredientes dos sabores | Ficha | Seis fichas de sabor, campos cortados pela loja | verificado com ressalva; o texto manda conferir o rótulo |
-| Power One: proteína e açúcares totais por 100 g | Rótulo | Tabela nutricional da integral | [LER NO NAVEGADOR] |
+| Power One Integral 1,005 kg, por 100 g: 27 g de proteína, 4 g de açúcares totais, 0 g de açúcares adicionados, 0 g de lactose | Rótulo | Tabela nutricional da página do produto, 30/11 | lido |
 | Dr. Peanut: R$ 25,89 (250 g) e R$ 59,89 (600 g), por; riscado fora | Preço | Categoria `/pastas-de-amendoim`, 30/11 | [RELER 01/12] |
 | Dr. Peanut: todas as pastas da categoria são saborizadas | Catálogo | Categoria, 30/11 (19 produtos em 250 g e 600 g) | [RELER 01/12] |
 | Dr. Peanut: proteína 17 a 20 g, açúcares 4,6 a 10 g, polióis 6,4 a 20 g, açúcar adicionado 0 g | Rótulo | Tabela do pote de 600 g, leitura de 27/10 (briefing, 5.2) | [RELER 01/12] |
-| Dr. Peanut: os sabores levam proteína do soro do leite, lactose e adoçantes | Ficha | 12 sabores na leitura de 27/10 (briefing, 5.2); Bueníssimo 250 g relido em 30/11 | verificado no Bueníssimo; demais sabores [LER NO NAVEGADOR] |
-| Dr. Peanut: maltitol | Ficha | 27/10 lista maltitol nos 12 sabores; o Bueníssimo de 30/11 não lista | conflito; fora do texto até a leitura [LER NO NAVEGADOR] |
+| Dr. Peanut: os sabores levam proteína do soro do leite, lactose e adoçantes | Ficha | 12 fichas oficiais de sabor, 30/11 (lactose e maltitol); proteína do soro: leitura de 27/10 (briefing, 5.2) e Bueníssimo relido em 30/11 | lactose e adoçantes lidos; proteína do soro nos demais sabores segue da leitura de 27/10 |
+| Dr. Peanut: maltitol na composição dos 12 sabores; no Bueníssimo, na lista do creme, antes de xilitol, sucralose e acessulfame de potássio | Ficha | 12 fichas oficiais, 30/11 | lido; o conflito de 27/10 com a ficha do Bueníssimo fica resolvido |
 | DREMCASACOMCECILIA: 10%, todo o site, todas as formas de pagamento, soma com promoções, campo "Código" do carrinho | Condição comercial | `src/lib/couponsData.ts` (`dr-peanut`) | verificado |
 | Conta com 10%: R$ 23,30 (250 g) e R$ 53,90 (600 g); por 100 g R$ 9,32 e R$ 8,98 | Conta nossa | Preço exibido x 0,9 | [RELER 01/12] |
-| Por 100 g da Power One: R$ 5,98, R$ 3,64, R$ 4,97, R$ 6,65, R$ 8,32 | Conta nossa | Preço exibido dividido pelas gramas | [RELER 01/12] |
+| Por 100 g da Power One: R$ 5,98, R$ 3,64, R$ 4,97, R$ 6,65, R$ 8,32 | Conta nossa | Preço exibido ÷ gramas do pote × 100 | [RELER 01/12] |
 | Power One integral 1 kg abaixo da metade de qualquer pote da Dr. Peanut por 100 g | Conta nossa | R$ 3,64 contra R$ 8,98 (metade: R$ 4,49) | [RELER 01/12] |
 | Power One não é parceira: sem link, cupom, foto ou reputação | Regra da série | Briefing DP1 | verificado |
 
@@ -392,11 +392,9 @@ Power One (listagem `loja.power1one.com.br/pastas-de-amendoim`, leitura de 30/11
 - Cookies n Cream 600 g: R$ 49,90 (R$ 8,32 por 100 g)
 - Se o "por" de algum pote voltar ao "de" (R$ 39,90 na integral de 1 kg, R$ 69,90 no chocolate e avelã, R$ 59,90 nos 600 g), o de 30/11 era promoção passageira e não entra: a tabela usa o preço de 01/12
 
-Refazer depois da releitura: todas as contas por 100 g; "custa menos da metade por 100 g" (resposta rápida e abertura do capítulo de preço); "entre as pastas de sabor das duas marcas, a distância é bem menor"; "a Power One tem dois preços nesse tamanho"; "a menor conta por 100 g da tabela" e "o pote de 600 g sai abaixo do de 250 g, com ou sem o código" (quem escolhe o quê); e a conta com o código.
+Refazer depois da releitura: todas as contas por 100 g; "custa menos da metade por 100 g" (resposta rápida e capítulo de preço); "entre as pastas de sabor das duas marcas, a distância é bem menor"; "a Power One tem dois preços nesse tamanho"; "a menor conta por 100 g da tabela" e "o pote de 600 g sai abaixo do de 250 g, com ou sem o código" (quem escolhe o quê); e a conta com o código.
 
 Lacunas que seguem abertas e não entram no texto como fato:
-- [LER NO NAVEGADOR: tabela nutricional da Power One integral, para a proteína e os açúcares totais por 100 g; a galeria carrega por JavaScript]
-- [LER NO NAVEGADOR: lista de ingredientes de cada sabor Dr. Peanut, para confirmar lactose e maltitol]
 - [LER NO NAVEGADOR: URL da imagem da tabela do sabor de 600 g da Dr. Peanut]
 - Fichas da Power One não lidas: integral 500 g, crocante 500 g, Beijinho e Brigadeiro 500 g. Os sabores de 600 g estão com ingredientes cortados.
 - Sabor Leite em Pó da Power One: fora da tabela, por conflito entre a listagem (600 g, R$ 49,90) e a ficha (120 g, R$ 19,90).
@@ -445,3 +443,14 @@ Lote `docs/auditoria-capas/lote-20261130-dr-peanut-dp1-dp2/` (local, não versio
 
 - Capa: `out/dr-peanut-ou-power-one-capa.webp` → `/images/reviews/dr-peanut/dr-peanut-ou-power-one-capa.webp` (1600×900, sha256 `c463bab6bba1…`, `imageFit: contain`). Chamada: Pasta de / amendoim / ou Power One? / saborizada ou integral. Alt: Potes de 600 g da pasta de amendoim Dr. Peanut nos sabores Bueníssimo e Pistache, ao lado do painel verde com o logo da marca.
 - Corpo (Um ingrediente ou um sabor): `/images/reviews/dr-peanut/dr-peanut-ou-power-one-sabores.webp`. Alt: Os potes de pasta de amendoim saborizada da Dr. Peanut lado a lado, um por sabor. Legenda: A linha saborizada da Dr. Peanut.
+
+## Revisão externa aplicada (30/11/2026)
+
+- Tabela do rótulo: a coluna virou "Power One Integral 1,005 kg", com 27 g de proteína, 4 g de açúcares totais, 0 g de açúcares adicionados e 0 g de lactose (loja, 30/11). Legenda com a origem.
+- Maltitol e lactose fechados: as 12 fichas oficiais declaram lactose e trazem maltitol na composição; no Bueníssimo, o maltitol está na lista do creme, antes dos edulcorantes do fim. Marcadores de maltitol, lactose e ingredientes saíram do texto, da tabela, da matriz e das lacunas.
+- Abertura do bloco de sabor trocada pelo texto aprovado (cupom DREMCASACOMCECILIA, 10% OFF).
+- Capítulo de preço: abre com os potes de 600 g; a integral de 1,005 kg vem como resposta a "quanto custa levar mais pasta de um ingrediente só". Tabela na mesma ordem.
+- Legenda da tabela de preço: fórmula completa (preço ÷ gramas × 100; integral com 1.005 g). Todas as contas por 100 g conferidas; batem.
+- Frase de proteína e açúcar da Power One acrescentada à leitura do rótulo.
+- Resposta rápida reescrita para 58 palavras (sem o marcador de preço).
+- Capa refeita após a revisão externa (30/11): chamada Dr. Peanut / ou Power One? / Integral ou saborizada?; mesmas fotos; sha256 `62940011bcf5…`. A versão anterior está em `rejeitadas/v1/` do lote.

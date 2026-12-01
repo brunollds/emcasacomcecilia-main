@@ -268,7 +268,7 @@ Convenção do rascunho: `[RELER 01/12]` marca cada preço e cada conta derivada
 
 ## Resposta rápida
 
-Depende do que você procura. Pasta só de amendoim, sem leite nem adoçante na lista de ingredientes, só a Growth vende, e ela custa menos por 100 g em todos os potes. Sabor de sobremesa em pote de 250 g, com o mesmo preço em todos os sabores, é com a Dr. Peanut, que tem 10% OFF no código DREMCASACOMCECILIA.
+Depende do que você procura. A Growth vende pasta feita só de amendoim nas versões Integral e Crocante. As duas trazem aviso de que podem conter leite. A Dr. Peanut tem opções saborizadas em potes de 250 g, com 10% OFF usando DREMCASACOMCECILIA.
 
 ## O que muda entre as duas
 
@@ -279,7 +279,7 @@ A diferença que mais pesa é o tipo de pasta: a Dr. Peanut só vende pasta com 
 | Pasta só de amendoim | Não vende | Integral 1 kg e Crocante 500 g |
 | Potes | 250 g e 600 g | 500 g, e 1 kg na Integral |
 | Lactose | "Contém lactose" em todos os sabores | Declarada em oito sabores; não declarada em Integral, Crocante e Brigadeiro |
-| Adoçante | Xilitol, sucralose e acessulfame de potássio [LER NO NAVEGADOR: maltitol em cada sabor] | Nenhum em Integral e Crocante; sucralose em nove sabores e acessulfame de potássio em dois |
+| Adoçante | Maltitol na composição (no Bueníssimo, antes de xilitol, sucralose e acessulfame de potássio) | Nenhum em Integral e Crocante; sucralose em nove sabores e acessulfame de potássio em dois |
 
 Beijinho, Brownie e Chocolate Branco existem nas duas marcas. Banana, Brigadeiro, Chocolate com Morango e Chocolate e Coco são só da Growth. Banoffee, Bombom Italiano, Caramelo Salgado e os sabores de avelã e pistache são só da Dr. Peanut, e nem todo sabor dela sai nos dois tamanhos: a ficha de cada um mostra os potes à venda. Para escolher entre os sabores da marca, veja [o melhor sabor da Dr. Peanut](/reviews/dr-peanut-melhor-sabor).
 
@@ -293,7 +293,7 @@ No açúcar total, a Dr. Peanut vai de 4,6 a 10 g por 100 g, abaixo da maioria d
 |---|---|---|---|---|
 | Integral, 1 kg | 24 g | 5 g | 6 mg | não declara |
 | Crocante, 500 g | 24 g | 4,9 g | 6 mg | não declara |
-| Brigadeiro, 500 g | 24 g | 5,1 g | 6 mg | não declara [LER NO NAVEGADOR: lista de ingredientes] |
+| Brigadeiro, 500 g | 24 g | 5,1 g | 6 mg | a ficha não declara |
 | Cookies, 500 g | 17 g | 11 g | 113 mg | contém |
 | Beijinho, 500 g | 17 g | 12 g | 109 mg | contém |
 | Chocolate Branco, 500 g | 18 g | 11 g | 116 mg | contém |
@@ -307,15 +307,15 @@ No sódio, a distância é maior: os sabores da Dr. Peanut vão de 127 a 326 mg 
 
 ## Lactose, glúten e adoçantes
 
-Para quem evita lactose, a Growth tem duas opções sem leite na lista: a Integral e a Crocante, que só têm amendoim torrado. As duas trazem "pode conter" soja, leite, amêndoa, avelãs, castanhas e pistache. Os outros oito sabores da Growth têm leite em pó e soro de leite na lista, e declaram lactose. A ficha do Brigadeiro não traz a linha de lactose [LER NO NAVEGADOR: a lista do Brigadeiro tem leite em pó ou só o "pode conter"].
+A Integral e a Crocante são as duas pastas da Growth sem leite na lista de ingredientes: só têm amendoim torrado. As duas trazem "pode conter" soja, leite, amêndoa, avelãs, castanhas e pistache. Quem tem alergia ao leite não encontra garantia na lista: o aviso vale para as duas, e essa conversa é com o médico. Os outros oito sabores da Growth têm leite em pó e soro de leite na lista, e declaram lactose. O Brigadeiro tem leite no aviso de "pode conter" e sucralose na lista de ingredientes; a ficha não declara lactose.
 
 A Dr. Peanut declara "contém lactose" em todos os sabores. Nas duas, a ficha diz "não contém glúten".
 
-Em adoçante, as duas pastas só de amendoim da Growth não levam nenhum, e os nove sabores dela levam sucralose. Os sabores da Dr. Peanut levam xilitol, sucralose e acessulfame de potássio [LER NO NAVEGADOR: lista de ingredientes de cada sabor da Dr. Peanut, para decidir o maltitol; a leitura anterior põe maltitol nos 12, a ficha do Bueníssimo não lista]. Os alergênicos de cada pote estão na embalagem que chegar.
+Em adoçante, as duas pastas só de amendoim da Growth não levam nenhum, e os nove sabores dela levam sucralose. Os sabores da Dr. Peanut levam maltitol na composição, além de xilitol, sucralose e acessulfame de potássio: no Bueníssimo, o maltitol aparece na lista de ingredientes do creme, antes dos edulcorantes citados no fim. Os alergênicos de cada pote estão na embalagem que chegar.
 
 ## Preço por 100 g
 
-Por 100 g, a Growth custa menos que a Dr. Peanut em todos os potes, mesmo com o código de 10%. O quadro compara cartão com cartão, o preço que cada loja mostra na vitrine. Na Dr. Peanut, o DREMCASACOMCECILIA vale em todas as formas de pagamento e soma com as promoções do site: cole o código no campo "Código" do carrinho, clique em Adicionar e confira o desconto no resumo. O frete fica de fora: o mínimo para frete grátis muda de loja para loja e de região para região, e o carrinho mostra o seu.
+Por 100 g, a Growth custa menos que a Dr. Peanut nos potes avulsos comparados, mesmo com o código de 10% [RELER 01/12]. O quadro compara cartão com cartão, o preço que cada loja mostra na vitrine. Na Dr. Peanut, o DREMCASACOMCECILIA vale em todas as formas de pagamento e soma com as promoções do site: cole o código no campo "Código" do carrinho, clique em Adicionar e confira o desconto no resumo. O frete fica de fora: o mínimo para frete grátis muda de loja para loja e de região para região, e o carrinho mostra o seu.
 
 | Pote | Preço no cartão | Por 100 g | Com o código, no cartão | Com o código, por 100 g |
 |---|---|---|---|---|
@@ -334,11 +334,11 @@ Quem pensa em kit ou combo da Dr. Peanut encontra a conta no [guia de tamanho](/
 
 Não há vencedora geral. Cada pasta atende a um uso.
 
-- **Pasta só de amendoim, sem leite e sem adoçante na lista:** Growth, a Integral de 1 kg ou a Crocante de 500 g. A Dr. Peanut não vende pasta assim.
+- **Pasta só de amendoim, sem adoçante na lista:** Growth, a Integral de 1 kg ou a Crocante de 500 g. A Dr. Peanut não vende pasta assim. Para alergia ao leite, o aviso de "pode conter" vale para as duas, e a decisão é do médico.
 - **Sabor de sobremesa em pote pequeno, para testar:** Dr. Peanut, no de 250 g, com o mesmo preço em todos os sabores e 10% OFF no código DREMCASACOMCECILIA. A Growth não tem pote de 250 g.
 - **Sabor que só uma das duas tem:** Dr. Peanut para Banoffee, Caramelo Salgado e Bombom Italiano. Growth para Banana, Chocolate com Morango, Chocolate e Coco e Brigadeiro.
 - **Mais proteína por 100 g:** Growth, na Integral, na Crocante e no Brigadeiro. Nos outros sabores, as duas marcas ficam na mesma faixa.
-- **Menor preço por 100 g:** Growth, em qualquer pote, no cartão ou no Pix; a Integral de 1 kg tem o menor. Na Dr. Peanut, o menor é o pote de 600 g com o código, a R$ 8,98 por 100 g [RELER 01/12].
+- **Menor preço por 100 g:** Growth, nos potes avulsos comparados, no cartão ou no Pix; a Integral de 1 kg tem o menor [RELER 01/12]. Na Dr. Peanut, o menor é o pote de 600 g com o código, a R$ 8,98 por 100 g [RELER 01/12].
 
 Quanto comer por dia e se a pasta cabe numa dieta é pergunta para nutricionista ou médico.
 
@@ -390,7 +390,9 @@ Nenhuma foto, print ou logo da Growth. Nenhuma tabela da Growth em imagem: os n�
 | Dr. Peanut só vende pasta com sabor (12 sabores, 250 g e 600 g) | Listagem `drpeanut.com.br/pastas-de-amendoim`, leitura do navegador | 30/11/2026 | lido |
 | Pix da Dr. Peanut, 3% sobre o valor com cupom | `couponsData.ts`, `stacking` do `dr-peanut` | 22/11/2026 | conferir no carrinho na releitura |
 | 10% do DREMCASACOMCECILIA, todas as formas de pagamento, soma com promoções; campo "Código" e botão Adicionar | `couponsData.ts`; teste de carrinho de 12/11, de outros produtos | 22/11/2026 | conta, não carrinho testado nesta pauta |
-| Tabela por 100 g da Dr. Peanut (proteína 17 a 20 g, açúcar 4,6 a 10 g, açúcar adicionado 0 g, sódio 127 a 326 mg, lactose e glúten) | Tabelas e fichas dos 12 sabores, leitura de 27/10/2026 | 27/10/2026 | [LER NO NAVEGADOR: tabela por sabor] |
+| Tabela por 100 g da Dr. Peanut (proteína 17 a 20 g, açúcar 4,6 a 10 g, açúcar adicionado 0 g, sódio 127 a 326 mg) | Tabelas e fichas dos 12 sabores, leitura de 27/10/2026 | 27/10/2026 | [LER NO NAVEGADOR: tabela por sabor] |
+| Dr. Peanut: lactose declarada e maltitol na composição dos 12 sabores | Fichas oficiais `drpeanut.com.br/pastas-de-amendoim` e `/pasta-de-amendoim-buenissimo-com-whey-proteine/p` | 30/11/2026 | lido |
+| Growth Brigadeiro: "pode conter" leite; sucralose na lista; lactose não declarada | Ficha `gsuplementos.com.br/pasta-de-amendoim-sabor-brigadeiro-500gr-growth-supplements-p988070` | 30/11/2026 | lido |
 | Growth: preço de cartão e à vista, por ficha | Fichas `gsuplementos.com.br/pasta-de-amendoim-...` | 30/11/2026 | [RELER 01/12] |
 | Growth: tabela por 100 g, lista de ingredientes e alergênicos | Tabela HTML de cada ficha | 30/11/2026 | dado de rótulo, com data |
 | Growth: "Pix ou boleto" com 10% já aplicado | Texto da ficha | 30/11/2026 | [RELER 01/12] |
@@ -415,13 +417,11 @@ Growth (cartão e à vista, por ficha):
 
 Conferir também: o desconto de 10% à vista da Growth, o código no carrinho e a soma do Pix de 3% sobre o valor com cupom.
 
-Frases que dependem da ordem dos preços e mudam se ela mudar: "ela custa menos por 100 g em todos os potes" (resposta rápida); "a Growth custa menos que a Dr. Peanut em todos os potes, mesmo com o código de 10%" (preço); "no Pix, as duas ficam mais baratas e a ordem não muda" (preço); "Growth, em qualquer pote, no cartão ou no Pix; a Integral de 1 kg tem o menor" (veredito); "o menor preço por 100 g" (`decision`). A data da legenda do quadro de preço troca junto.
+Frases que dependem da ordem dos preços e mudam se ela mudar: "a Growth custa menos que a Dr. Peanut nos potes avulsos comparados, mesmo com o código de 10%" (preço); "no Pix, as duas ficam mais baratas e a ordem não muda" (preço); "Growth, nos potes avulsos comparados, no cartão ou no Pix; a Integral de 1 kg tem o menor" (veredito); "o menor preço por 100 g" (`decision`). A data da legenda do quadro de preço troca junto.
 
 ## Leituras pendentes no navegador
 
 - Dr. Peanut: tabela de rótulo de cada um dos 12 sabores (proteína, açúcar, sódio, lactose); só o Bueníssimo foi lido em 30/11.
-- Dr. Peanut: lista de ingredientes de cada sabor, para decidir o maltitol.
-- Growth Brigadeiro: lista de ingredientes (leite em pó ou só "pode conter") e a linha de lactose.
 - Dr. Peanut: carrinho com o código em um pote de cada tamanho, se a releitura quiser um carrinho testado nesta pauta.
 
 ## Revisão (Job 3, 30/11/2026)
@@ -471,3 +471,12 @@ Lote `docs/auditoria-capas/lote-20261130-dr-peanut-dp1-dp2/` (local, não versio
 
 - Capa: `out/dr-peanut-ou-growth-capa.webp` → `/images/reviews/dr-peanut/dr-peanut-ou-growth-capa.webp` (1600×900, sha256 `09e92397aceb…`, `imageFit: contain`). Chamada: Pasta de / amendoim / ou Growth? / proteína e preço / por 100 g. Alt: Potes de 600 g e de 250 g da pasta de amendoim Dr. Peanut sabor Avelã, ao lado do painel verde com o logo da marca.
 - Corpo (Preço por 100 g): `/images/reviews/dr-peanut/dr-peanut-ou-growth-pote-avela-250g.webp`. Alt: Pote de 250 g da pasta de amendoim Dr. Peanut sabor Avelã. Legenda: Pote de 250 g, sabor Avelã.
+
+## Revisão externa aplicada (30/11/2026)
+
+- Resposta rápida: a frase da pasta só de amendoim saiu e entrou o texto aprovado (Integral e Crocante com aviso de "pode conter" leite; Dr. Peanut em 250 g com 10% OFF). Nenhuma frase sugere a Growth a quem tem alergia ao leite; o parágrafo de lactose e "Qual escolher" dizem o aviso e mandam a decisão ao médico.
+- Brigadeiro: leite no "pode conter" e sucralose na lista, por extenso; coluna de lactose com "a ficha não declara". Marcadores fechados.
+- Dr. Peanut: lactose e maltitol fechados pelas 12 fichas oficiais (30/11); maltitol no Bueníssimo, na lista do creme, antes dos edulcorantes do fim.
+- "Em todos os potes" trocado por "nos potes avulsos comparados" no preço, no veredito e na lista de frases dependentes da ordem; marcado com [RELER 01/12]. "Em qualquer pote" do veredito também trocado.
+- Fontes: linhas de lactose/maltitol e do Brigadeiro na tabela de fontes; a linha da tabela por sabor da Dr. Peanut ficou só com proteína, açúcar e sódio.
+- Capa refeita após a revisão externa (30/11): chamada Dr. Peanut / ou Growth? / Proteína e preço / por 100 g; mesmas fotos; sha256 `f68f2540b8df…`. A versão anterior está em `rejeitadas/v1/` do lote.
