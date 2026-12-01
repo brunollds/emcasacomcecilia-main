@@ -127301,8 +127301,8 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Creatina e pré-treino: o que está em oferta",
         "paragraphs": [
-          "A [Creatina 100% Pura, refil de 500 g](https://www.lojamaismu.com.br/produtos/creatina-refil-sem-sabor-500g/), sem sabor, está a R$ 74,90 no cartão, de R$ 119,90 de lista. Com o cupom, os 10% entram sobre o preço promocional e o refil cai para R$ 67,41, ou R$ 13,48 por 100 g (cerca de R$ 0,40 por dose de 3 g). Os potes de 210 g com sabor, incluindo os lançamentos [Azedinha Morango](https://www.lojamaismu.com.br/produtos/creatina-azedinha-morango-210g-13g7n/) e [Lilith Maçã Verde](https://www.lojamaismu.com.br/produtos/creatina-lilith-maca-verde-210g-18rnm/), saem a R$ 58,49 no cartão (R$ 52,64 com o cupom para 60 doses de 3,5 g, ou R$ 0,88 por dose).",
-          "No pré-treino **Exquenta**, cada dose de 20 g traz 150 mg de cafeína. O maior corte da campanha está no [pote de 500 g sabor Amora e Melancia](https://www.lojamaismu.com.br/produtos/exquenta-amora-e-melancia-500g/), remarcado com 60% de desconto de R$ 179,99 por R$ 71,99 no cartão (R$ 69,83 no Pix): com o cupom, cai para R$ 64,79 no cartão, ou R$ 2,59 por dose. Os sabores Pink Lemonade e Manga de 500 g estão a R$ 89,99 (R$ 3,24 por dose com o cupom), enquanto Tropical, Azedinha Morango e Lilith Maçã Verde de 500 g saem a R$ 125,99, e o pote de [300 g](https://www.lojamaismu.com.br/produtos/exquenta-tropical-300g/), a R$ 96,75 (R$ 5,81 por dose com o cupom)."
+          "A [Creatina 100% Pura, refil de 500 g](https://www.lojamaismu.com.br/produtos/creatina-refil-sem-sabor-500g/), sem sabor, está a R$ 74,90 no cartão, de R$ 119,90 de lista. Com o cupom, os 10% entram sobre o preço promocional e o refil cai para R$ 67,41, ou R$ 13,48 por 100 g (cerca de R$ 0,40 por dose de 3 g). Nos potes de 210 g com sabor (60 doses de 3,5 g), os sabores tradicionais como [Limonada](https://www.lojamaismu.com.br/produtos/creatina-limonada-210g/), Melancia, Manga, Tropical e Pink Lemonade saem a R$ 58,49 no cartão (R$ 52,64 com o cupom, ou R$ 0,88 por dose), enquanto os lançamentos [Azedinha Morango](https://www.lojamaismu.com.br/produtos/creatina-azedinha-morango-210g-13g7n/) e [Lilith Maçã Verde](https://www.lojamaismu.com.br/produtos/creatina-lilith-maca-verde-210g-18rnm/) têm 10% de remarcação e saem a R$ 80,99 no cartão e R$ 78,56 no Pix (R$ 72,89 no cartão com o cupom, ou R$ 1,21 por dose).",
+          "Nas versões com cafeína do pré-treino **Exquenta** (potes de 300 g e 500 g e sachês), cada dose de 20 g traz 150 mg de cafeína. O maior corte da campanha está no [pote de 500 g sabor Amora e Melancia](https://www.lojamaismu.com.br/produtos/exquenta-amora-e-melancia-500g/), remarcado com 60% de desconto de R$ 179,99 por R$ 71,99 no cartão (R$ 69,83 no Pix): com o cupom, cai para R$ 64,79 no cartão, ou R$ 2,59 por dose. Os sabores Pink Lemonade e Manga de 500 g estão a R$ 89,99 (R$ 3,24 por dose com o cupom), enquanto Tropical, Azedinha Morango e Lilith Maçã Verde de 500 g saem a R$ 125,99, e os potes com cafeína de 300 g, como o [Tropical de 300 g](https://www.lojamaismu.com.br/produtos/exquenta-tropical-300g/), estão a R$ 96,75 (R$ 5,81 por dose com o cupom)."
         ],
         "postParagraphs": [
           "Os detalhes de pureza e ingredientes da creatina estão em [Creatina Mais Mu é pura?](/reviews/creatina-mais-mu-e-pura), e a tabela de cada versão do pré-treino está em [Exquenta Mais Mu é bom?](/reviews/pre-treino-exquenta-mais-mu-e-bom). Se um suplemento faz sentido para você, e em que quantidade, é conversa para ter com médico ou nutricionista."
@@ -127490,7 +127490,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Na Blue Friday da Mais Mu, o refil de 1,8 kg do whey concentrado, pelo peso, fica quase igual ao concentrado da Growth por grama de proteína, e o cupom decide. No isolado e na creatina sem sabor de 500 g, a Mais Mu sai abaixo da Growth. A Growth entrega mais proteína por dose."
+          "Nos preços da Blue Friday da Mais Mu, quando os refis maiores estão disponíveis na vitrine, o concentrado de 1,8 kg fica quase igual ao da Growth por grama de proteína pelo peso (e o cupom decide), e o isolado em refil de 900 g sai abaixo da Growth; nos potes de 450 g e no concentrado de 900 g, a Growth leva vantagem. Na creatina sem sabor de 500 g, a Mais Mu custa menos, e a Growth entrega mais proteína por dose."
         ]
       },
       {
@@ -127593,7 +127593,7 @@ const reviewsChunk0: unknown[] = [
         },
         "postParagraphs": [
           "No Pix, o refil de 900 g da Mais Mu sai a R$ 28,06 por 100 g de proteína, e a Growth, a R$ 39,27. Com o cupom, o refil cai para R$ 26,03 no cartão, e com cupom e Pix somados, para R$ 25,25.",
-          "O refil de 900 g da Mais Mu sai abaixo do isolado da Growth em todas as formas de pagamento, mesmo sem cupom. O pote de 450 g, a R$ 51,13, fica acima. Outras lojas contra a Growth estão em [Alternativas ao whey da Growth](/reviews/alternativas-a-growth-whey).",
+          "Quando está em estoque, o refil de 900 g da Mais Mu sai abaixo do isolado da Growth em todas as formas de pagamento, mesmo sem cupom; já o pote de 450 g, a R$ 51,13, fica acima. Outras lojas contra a Growth estão em [Alternativas ao whey da Growth](/reviews/alternativas-a-growth-whey).",
           "O [Whey Isolado Mais Mu sem sabor de 450 g](https://www.lojamaismu.com.br/produtos/whey-isolado-sem-sabor-pote-450g/) é outra versão. A página dela traz as mesmas 16 doses, com 22 g de proteína cada, então a conta é a do baunilha."
         ],
         "images": [
@@ -127675,14 +127675,14 @@ const reviewsChunk0: unknown[] = [
           "Com os preços da Blue Friday da Mais Mu e os da Growth da conferência anterior, os resultados foram estes; os números estão no veredito."
         ],
         "bullets": [
-          "**Concentrado: a Growth ganha sem cupom; com cupom e Pix, o refil de 1,8 kg da Mais Mu fica centavos abaixo, pelo peso.**",
-          "**Isolado: a Mais Mu ganha em todas as formas de pagamento.**",
+          "**Concentrado: a Growth ganha sem cupom e nos formatos de 450 g e 900 g; com cupom e Pix, o refil de 1,8 kg da Mais Mu, quando disponível, fica centavos abaixo pelo peso.**",
+          "**Isolado: a Mais Mu ganha no refil de 900 g, quando disponível, em todas as formas de pagamento; no pote de 450 g, a Growth sai abaixo.**",
           "**A Growth ganha na proteína por dose, no concentrado e no isolado.**",
-          "**Creatina: a Mais Mu ganha em todas as formas de pagamento.**",
+          "**Creatina: a Mais Mu ganha no refil de 500 g em todas as formas de pagamento.**",
           "**Entre as linhas desta conta, só a Mais Mu tem creatina com sabor.**"
         ],
         "postParagraphs": [
-          "Não há um veredito único: a Growth segue à frente no concentrado sem cupom, e a Mais Mu vence no isolado e na creatina."
+          "Não há um veredito único: a Growth segue à frente no concentrado sem cupom e nos potes menores, e a Mais Mu vence na creatina de 500 g e, quando há estoque do refil de 900 g, no isolado."
         ]
       },
       {
@@ -127696,7 +127696,7 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "heading": "Mais Mu ou Growth: qual eu compraria?",
-        "emphasis": "Para gastar menos por grama de proteína no isolado e por grama de creatina, eu compraria na Mais Mu com o cupom; no concentrado, a diferença é de centavos, e eu iria na loja que fechar o menor total com frete.",
+        "emphasis": "Para gastar menos por grama de creatina no refil de 500 g e, quando o refil de 900 g estiver disponível, por grama de proteína no isolado, eu compraria na Mais Mu com o cupom; nos potes menores e no concentrado sem o refil de 1,8 kg, a Growth fecha mais barato.",
         "bullets": [
           "Quer o menor preço por 100 g de proteína no concentrado: a Growth de 1 kg, a R$ 26,34 no Pix, ou, quando disponível na vitrine, o [refil de 1,8 kg da Mais Mu](https://www.lojamaismu.com.br/produtos/whey-protein-concentrado-mais-mu-baunilha-refil-18kg-e95c1/), a R$ 26,19 com cupom e Pix pelo peso (conta nossa; nos refis de 900 g com contagem publicada, o de [Chocolate](https://www.lojamaismu.com.br/produtos/whey-concentrado-chocolate-refil-900g/) sai a R$ 34,54 com cupom e Pix).",
           "Quer isolado pelo menor preço: quando em estoque, o [refil de 900 g da Mais Mu](https://www.lojamaismu.com.br/produtos/whey-protein-isolado-baunilha-refil-900g/) sai a R$ 25,25 com cupom e Pix, contra R$ 39,27 da Growth no Pix (no pote de 450 g da Mais Mu, a R$ 51,13 no cartão, a Growth leva vantagem).",
@@ -127725,8 +127725,8 @@ const reviewsChunk0: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da Mais Mu? O cupom da Mais Mu da nossa parceria é MMEMCASACOMCECILIA, com 10% OFF no site oficial, em todas as formas de pagamento. Ele soma com os 3% do Pix.",
-          "Mais Mu ou Growth: qual é melhor? Depende da linha: a Mais Mu tem menor custo por grama no isolado e na creatina, e a Growth, na proteína por dose do concentrado. Isso mede preço por grama, não sabor nem qualidade geral.",
-          "Qual whey tem o menor preço por 100 g de proteína? No concentrado, a Growth de 1 kg no Pix e o refil de 1,8 kg da Mais Mu com cupom e Pix, pelo peso, ficam separados por centavos; no isolado, o refil de 900 g da Mais Mu.",
+          "Mais Mu ou Growth: qual é melhor? Depende da linha e do formato disponível: na tabela comparada, a Mais Mu teve menor custo por grama na creatina de 500 g e no refil de 900 g do isolado, e a Growth levou vantagem nos potes menores e na proteína por dose. Isso mede preço por grama, não sabor nem qualidade geral.",
+          "Qual whey tem o menor preço por 100 g de proteína? No concentrado, a Growth de 1 kg no Pix e o refil de 1,8 kg da Mais Mu com cupom e Pix (quando disponível, pelo peso) ficam separados por centavos; no isolado, o refil de 900 g da Mais Mu sai abaixo quando está disponível, enquanto no pote de 450 g a Growth custa menos.",
           "A Mais Mu é boa? Nesta conta, ela tem o menor custo por grama no isolado e na creatina. O que cada linha traz no rótulo está em [Mais Mu é boa?](/reviews/mais-mu-e-boa).",
           "A creatina da Mais Mu é pura? O nome do produto diz 100% Pura, e o rótulo do sem sabor lista só creatina monohidratada.",
           "Tem selo Creapure? As páginas da Mais Mu não declaram Creapure nem laudo; confira o rótulo do pote.",
@@ -127737,12 +127737,12 @@ const reviewsChunk0: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "Leve a Mais Mu se você quer o isolado ou a creatina sem sabor pelo menor custo por grama e fecha a compra com o cupom.",
-        "Leve a Growth se você compra concentrado sem cupom ou quer mais proteína em cada dose."
+        "Leve a Mais Mu se você quer a creatina sem sabor em refil de 500 g ou encontra o refil de 900 g do isolado disponível na vitrine e fecha a compra com o cupom.",
+        "Leve a Growth se você compra concentrado sem cupom, se os refis maiores da Mais Mu não estiverem disponíveis ou se quer mais proteína em cada dose."
       ],
       "skipIf": [
         "Passe na Mais Mu se você procura creatina com selo Creapure declarado: as páginas dela não trazem o selo.",
-        "Passe na Growth se você quer isolado ou creatina: nesta conta, a Mais Mu sai abaixo mesmo sem cupom."
+        "Passe na Growth se você procura o refil de 500 g de creatina ou se o refil de 900 g do isolado da Mais Mu estiver disponível: nesses dois formatos da tabela, a Mais Mu saiu abaixo mesmo sem cupom."
       ]
     },
     "pros": [],
@@ -127804,7 +127804,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Nos preços da Blue Friday, no cartão, a Mais Mu sai mais barata por 100 g de proteína no concentrado e no isolado, e por grama de creatina. A Dux leva o pó mais concentrado em proteína, o Pix de 5% e a única Creapure declarada. O código MMEMCASACOMCECILIA dá 10% só na Mais Mu."
+          "Nos preços da Blue Friday, no cartão, a Mais Mu sai mais barata por 100 g de proteína no concentrado e no isolado (com a maior diferença nos refis, quando disponíveis na vitrine) e por grama de creatina no refil de 500 g. A Dux leva o pó mais concentrado em proteína, o Pix de 5% e a única Creapure declarada. O código MMEMCASACOMCECILIA dá 10% só na Mais Mu."
         ]
       },
       {

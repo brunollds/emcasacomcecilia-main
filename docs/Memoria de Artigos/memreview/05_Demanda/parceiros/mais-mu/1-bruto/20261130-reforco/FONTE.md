@@ -6,7 +6,7 @@
 
 | Arquivo | Bytes | SHA-256 | Descrição |
 |---|---:|---|---|
-| `leituras.txt` | 10922 | `6c5fff083331e3b36de250e6e8a485542b3828ab583b4e748a9562dc21b9c2ff` | Notas completas da coleta de 30/11 a 01/12/2026 (vitrine Blue Friday, catálogo 109 SKUs, rótulos de creatina 210 g e whey isolado, testes A e B de checkout, /faq/, Reclame Aqui, GSC, Bing/Copilot, Trends e Meta Ads) |
+| `leituras.txt` | 11177 | `41974aba5ffb9b9d85eb07c19450d6dead76098292eda86f4a9a0274cbb64169` | Notas completas da coleta de 30/11 a 01/12/2026 (vitrine Blue Friday, catálogo 109 SKUs, rótulos de creatina 210 g e whey isolado, testes A e B de checkout, /faq/, Reclame Aqui, GSC, Bing/Copilot, Trends e Meta Ads) |
 | `mais-mu-bing-copilot-3011.webp` | 40600 | `5326352337e357f948177940c7eacfac31f61c2c903b17d49829436e26408547` | Bing Webmaster Tools AI Performance (30 D): /reviews/pre-treino-exquenta-mais-mu-e-bom com 7 citações no Microsoft Copilot (avatar mascarado) |
 | `mais-mu-checkout-multicategoria-3011.webp` | 30894 | `4fa6d74c18ebca4ecb74e45b49e8b52926bebbff9680c8224b3e28cd3ac8fe97` | Checkout Teste A (lojamaismu.com.br, CEP 01310-100): 5 itens em oferta, subtotal R$ 357,36, desconto MMEMCASACOMCECILIA -R$ 35,74, frete grátis, total R$ 321,62 |
 | `mais-mu-checkout-piso-299-3011.webp` | 32702 | `f847dc557196cd4ad970a8d95a0ba2282e7830d34eed65ea8d295c8969a9de7a` | Checkout Teste B (lojamaismu.com.br, CEP 01310-100): subtotal R$ 324,96, desconto MMEMCASACOMCECILIA -R$ 32,50, total R$ 292,46 com frete grátis da campanha e Garrafa Corrida Brinde mantida |
