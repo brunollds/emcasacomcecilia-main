@@ -464,3 +464,10 @@ Pontos para o Bruno:
 - Os preços de 30/11 da Growth podem ter desconto passageiro: se em 01/12 algum subir, vale o preço normal e a promoção não entra.
 - O `editorialNote` ficou "Ninguém da equipe usou os produtos."; o da série Max diz "Ninguém da equipe usou os produtos." Se quiser o mesmo padrão, a troca é de uma frase.
 - O plano de capa mudou de quadro de preço para pote com o código; a decisão final é do Job 6.
+
+## Capa e imagens (Job 6, 30/11/2026, aguardando aprovação do Bruno)
+
+Lote `docs/auditoria-capas/lote-20261130-dr-peanut-dp1-dp2/` (local, não versionado), fotos do acervo do site.
+
+- Capa: `out/dr-peanut-ou-growth-capa.webp` → `/images/reviews/dr-peanut/dr-peanut-ou-growth-capa.webp` (1600×900, sha256 `09e92397aceb…`, `imageFit: contain`). Chamada: Pasta de / amendoim / ou Growth? / proteína e preço / por 100 g. Alt: Potes de 600 g e de 250 g da pasta de amendoim Dr. Peanut sabor Avelã, ao lado do painel verde com o logo da marca.
+- Corpo (Preço por 100 g): `/images/reviews/dr-peanut/dr-peanut-ou-growth-pote-avela-250g.webp`. Alt: Pote de 250 g da pasta de amendoim Dr. Peanut sabor Avelã. Legenda: Pote de 250 g, sabor Avelã.

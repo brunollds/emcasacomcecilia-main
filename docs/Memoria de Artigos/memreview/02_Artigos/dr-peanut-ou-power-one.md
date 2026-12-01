@@ -438,3 +438,10 @@ Pendente para 01/12:
 - Reler os 9 preços da lista "Preços a reler em 01/12", refazer as contas e tirar os marcadores `[RELER 01/12]`.
 - Reconferir as frases que dependem da ordem dos preços (lista em "Refazer depois da releitura").
 - Fechar os `[LER NO NAVEGADOR]` antes do Job 4.
+
+## Capa e imagens (Job 6, 30/11/2026, aguardando aprovação do Bruno)
+
+Lote `docs/auditoria-capas/lote-20261130-dr-peanut-dp1-dp2/` (local, não versionado), fotos do acervo do site.
+
+- Capa: `out/dr-peanut-ou-power-one-capa.webp` → `/images/reviews/dr-peanut/dr-peanut-ou-power-one-capa.webp` (1600×900, sha256 `c463bab6bba1…`, `imageFit: contain`). Chamada: Pasta de / amendoim / ou Power One? / saborizada ou integral. Alt: Potes de 600 g da pasta de amendoim Dr. Peanut nos sabores Bueníssimo e Pistache, ao lado do painel verde com o logo da marca.
+- Corpo (Um ingrediente ou um sabor): `/images/reviews/dr-peanut/dr-peanut-ou-power-one-sabores.webp`. Alt: Os potes de pasta de amendoim saborizada da Dr. Peanut lado a lado, um por sabor. Legenda: A linha saborizada da Dr. Peanut.
