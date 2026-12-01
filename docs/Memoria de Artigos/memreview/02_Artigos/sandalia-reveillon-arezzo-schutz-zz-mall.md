@@ -10,10 +10,10 @@ category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Guia de Compra"
 anexo_tipo: "Anexo-Moda"
-status: "pauta-aprovada"
+status: "pronto-para-deploy"
 responsavel: "Job-1"
-proxima_acao: "redação (Job 2) depois do reteste do voucher de 01/12 e da releitura de preço no dia"
-bloqueado_por: "reteste do voucher em 01/12 (produto de preço de tabela e produto com segundo preço, na sacola); decisão do Bruno sobre o cartão de capa de /reveillon"
+proxima_acao: "Bruno aprova a folha da capa e as imagens (Job 6); depois upload, data de publicação e deploy, todos com GO dele"
+bloqueado_por: "aprovação da folha de capa e imagens pelo Bruno; upload FTPS e verificação HTTPS (sem GO ainda); /reveillon fora desta pauta"
 capa_reveillon: "candidata: cartão de capa de /reveillon (página ainda não existe no site; ver Perguntas)"
 data_criacao: "2026-12-01"
 pauta_id: "ZM10"
@@ -188,3 +188,27 @@ Os valores são a conta de 10%, sem frete e sem campanha. Os de remarcada não e
 | Número de estoque ou grade com quantidade | - | regra da pauta | não escrever |
 | Código no app, cashback, dois vouchers | - | não testado | não escrever |
 | Reputação da loja, Reclame Aqui | - | fora desta pauta (ZM5) | não escrever |
+
+## Redação e revisão
+
+Redigido em 01/12/2026 (Jobs 2 e 4). JSON em `content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json`, id 1617, no fim de `content/reviews/_manifest.json`. Job 3 (revisão de voz e claims) não rodou nesta passagem: fica para o revisor antes do deploy.
+
+- **Percentual:** até 15% OFF, pela decisão do Bruno de 01/12 (reteste na sacola: 15% em peça de preço de tabela; peça remarcada depende da peça). Texto, snippet e resposta rápida usam o mesmo número.
+- **Preços:** os 12 modelos lidos nas fichas em 01/12, sem segundo preço. Dois valores com o código saíram na sacola (Isabelli R$ 305,92 e Lizard R$ 288,92); os outros 10 são conta nossa de 15%, rotulada no texto.
+- **Troca:** a central de trocas lida em 01/12 diz que a troca por outro produto está desabilitada, exceto por defeito (90 dias). Para o resto, devolução em 7 dias corridos. O briefing falava em desistência ou numeração em 7 dias; o texto segue a central lida hoje.
+- **Material e altura:** 6 dos 12 modelos deixam o material vazio (o briefing dizia 5), e 8 trazem a altura zerada. O texto diz isso sem completar.
+- **Datas no corpo:** 1 (01/12, na legenda da tabela de preço) e 25/11 só se a nota de troca citar a data; a versão atual usa "central de trocas", sem data.
+- **Links internos:** ZM1, ZM3 e ZM4 e o look da Cléa, todos publicados. ZM6 e ZM8 não estão no repositório, então ficam fora de `relatedArticles`.
+- **Divergência:** ZM1 (`cupom-zz-mall-como-usar`) e ZM4 (`cupom-arezzo-schutz-vans-zz-mall`) ainda dizem 10%; este artigo diz 15%, pela decisão de 01/12. Vale alinhar antes do deploy.
+- **Loja:** `couponsData.ts` diz "até 20% OFF" na Black Friday (campo `discount`). Não foi alterado nesta passagem.
+
+## Capa e imagens
+
+- **Capa:** `public/images/reviews/zz-mall/sandalia-reveillon-arezzo-schutz-zz-mall-hero-pt-v1.webp`, 1600x900, gerada pelo `covers:render` no modelo cupom (três fotos oficiais no topo, faixa com a logo da ZZ Mall, "Cupom da Cecília", ZZCUPOM43177 e "ATÉ 15% OFF"). `imageFit: contain`.
+- **Corpo (4 imagens, uma por grupo):** `sandalia-branca-salto-bloco-tiras-arezzo-zz-mall.webp`, `sandalia-dourada-strass-arezzo-zz-mall.webp`, `sandalia-prata-salto-baixo-schutz-zz-mall.webp` e `sandalia-rasteira-dourada-schutz-zz-mall.webp`, em 900 px de largura, WebP.
+- **Origem:** fotos oficiais da ZZ Mall, baixadas das fichas em 01/12/2026. Nenhum cenário gerado por IA.
+- **Alts e legendas:** no JSON (`imageAlt`, `image.alt`, `image.caption`), uma legenda por seção.
+- **Folha de aprovação:** `scratchpad/zm10/folha-zm10-capa-e-imagens.jpg` (fora do repositório).
+- **Manifesto de mídia:** o `inventory --merge` passou de 500 s sem terminar nesta passagem; as 5 entradas novas foram montadas à mão no esquema do manifesto (hash, medidas, referências do JSON), só inseridas, sem mexer nas antigas. Refazer com o inventário antes do upload. Entradas em `data/media-manifest.json`, com status candidate e verificação pendente. Nenhum upload feito: falta a aprovação do Bruno e o GO do upload.
+
+- 01/12: Job 3 e revisão externa aplicados; mesma frase do reteste do cupom que a ZM8; 90 dias do recebimento. Capa v2 (título em destaque) aprovada; mídia no CDN; PR aberto. Entra na data do Réveillon.

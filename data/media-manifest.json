@@ -261797,6 +261797,276 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/zz-mall/sandalia-branca-salto-bloco-tiras-arezzo-zz-mall.webp",
+      "local_url": "/images/reviews/zz-mall/sandalia-branca-salto-bloco-tiras-arezzo-zz-mall.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 16016,
+      "sha256": "d226ebd371ebabca61caa4c6f9466c098bc493a2c4b15110a6f5f538e0787b95",
+      "width": 900,
+      "height": 1215,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "sandalia-branca-salto-bloco-tiras-arezzo-zz-mall.webp",
+      "storage_filename": "sandalia-branca-salto-bloco-tiras-arezzo-zz-mall.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+        "src/lib/generated/content-index.ts",
+        "src/lib/generated/media-delivery-map.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+          "line": 113,
+          "column": 17,
+          "literal": "/images/reviews/zz-mall/sandalia-branca-salto-bloco-tiras-arezzo-zz-mall.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386155,
+          "column": 19,
+          "literal": "/images/reviews/zz-mall/sandalia-branca-salto-bloco-tiras-arezzo-zz-mall.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/media-delivery-map.json",
+          "line": 4062,
+          "column": 4,
+          "literal": "/images/reviews/zz-mall/sandalia-branca-salto-bloco-tiras-arezzo-zz-mall.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/d226ebd371ebabca61caa4c6f9466c098bc493a2c4b15110a6f5f538e0787b95/sandalia-branca-salto-bloco-tiras-arezzo-zz-mall.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/d226ebd371ebabca61caa4c6f9466c098bc493a2c4b15110a6f5f538e0787b95/sandalia-branca-salto-bloco-tiras-arezzo-zz-mall.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T17:05:20.138Z",
+      "verification_etag_or_digest": "d226ebd371ebabca61caa4c6f9466c098bc493a2c4b15110a6f5f538e0787b95",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/zz-mall/sandalia-dourada-strass-arezzo-zz-mall.webp",
+      "local_url": "/images/reviews/zz-mall/sandalia-dourada-strass-arezzo-zz-mall.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 20426,
+      "sha256": "b0812b57224e7ff5aef4adc2d64bdb24b47eff2f6874110f8f6bf22149dab4fa",
+      "width": 900,
+      "height": 1215,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "sandalia-dourada-strass-arezzo-zz-mall.webp",
+      "storage_filename": "sandalia-dourada-strass-arezzo-zz-mall.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+        "src/lib/generated/content-index.ts",
+        "src/lib/generated/media-delivery-map.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+          "line": 156,
+          "column": 17,
+          "literal": "/images/reviews/zz-mall/sandalia-dourada-strass-arezzo-zz-mall.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386198,
+          "column": 19,
+          "literal": "/images/reviews/zz-mall/sandalia-dourada-strass-arezzo-zz-mall.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/media-delivery-map.json",
+          "line": 4063,
+          "column": 4,
+          "literal": "/images/reviews/zz-mall/sandalia-dourada-strass-arezzo-zz-mall.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/b0812b57224e7ff5aef4adc2d64bdb24b47eff2f6874110f8f6bf22149dab4fa/sandalia-dourada-strass-arezzo-zz-mall.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/b0812b57224e7ff5aef4adc2d64bdb24b47eff2f6874110f8f6bf22149dab4fa/sandalia-dourada-strass-arezzo-zz-mall.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T17:05:20.138Z",
+      "verification_etag_or_digest": "b0812b57224e7ff5aef4adc2d64bdb24b47eff2f6874110f8f6bf22149dab4fa",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/zz-mall/sandalia-prata-salto-baixo-schutz-zz-mall.webp",
+      "local_url": "/images/reviews/zz-mall/sandalia-prata-salto-baixo-schutz-zz-mall.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 9626,
+      "sha256": "2588b78f13f529021d9e1e0aab00fe380880e664ee3b6904426f0248c2266e82",
+      "width": 900,
+      "height": 1309,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "sandalia-prata-salto-baixo-schutz-zz-mall.webp",
+      "storage_filename": "sandalia-prata-salto-baixo-schutz-zz-mall.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+        "src/lib/generated/content-index.ts",
+        "src/lib/generated/media-delivery-map.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+          "line": 199,
+          "column": 17,
+          "literal": "/images/reviews/zz-mall/sandalia-prata-salto-baixo-schutz-zz-mall.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386241,
+          "column": 19,
+          "literal": "/images/reviews/zz-mall/sandalia-prata-salto-baixo-schutz-zz-mall.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/media-delivery-map.json",
+          "line": 4064,
+          "column": 4,
+          "literal": "/images/reviews/zz-mall/sandalia-prata-salto-baixo-schutz-zz-mall.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/2588b78f13f529021d9e1e0aab00fe380880e664ee3b6904426f0248c2266e82/sandalia-prata-salto-baixo-schutz-zz-mall.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/2588b78f13f529021d9e1e0aab00fe380880e664ee3b6904426f0248c2266e82/sandalia-prata-salto-baixo-schutz-zz-mall.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T17:05:20.138Z",
+      "verification_etag_or_digest": "2588b78f13f529021d9e1e0aab00fe380880e664ee3b6904426f0248c2266e82",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/zz-mall/sandalia-rasteira-dourada-schutz-zz-mall.webp",
+      "local_url": "/images/reviews/zz-mall/sandalia-rasteira-dourada-schutz-zz-mall.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 9592,
+      "sha256": "17636baafead42c3abc7418d5e05fa166988d4a397bb91b8d005e45f7e4b2392",
+      "width": 900,
+      "height": 1309,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "sandalia-rasteira-dourada-schutz-zz-mall.webp",
+      "storage_filename": "sandalia-rasteira-dourada-schutz-zz-mall.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+        "src/lib/generated/content-index.ts",
+        "src/lib/generated/media-delivery-map.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+          "line": 242,
+          "column": 17,
+          "literal": "/images/reviews/zz-mall/sandalia-rasteira-dourada-schutz-zz-mall.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386284,
+          "column": 19,
+          "literal": "/images/reviews/zz-mall/sandalia-rasteira-dourada-schutz-zz-mall.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/media-delivery-map.json",
+          "line": 4065,
+          "column": 4,
+          "literal": "/images/reviews/zz-mall/sandalia-rasteira-dourada-schutz-zz-mall.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/17636baafead42c3abc7418d5e05fa166988d4a397bb91b8d005e45f7e4b2392/sandalia-rasteira-dourada-schutz-zz-mall.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/17636baafead42c3abc7418d5e05fa166988d4a397bb91b8d005e45f7e4b2392/sandalia-rasteira-dourada-schutz-zz-mall.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T17:05:20.138Z",
+      "verification_etag_or_digest": "17636baafead42c3abc7418d5e05fa166988d4a397bb91b8d005e45f7e4b2392",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/zz-mall/sandalia-reveillon-arezzo-schutz-zz-mall-hero-pt-v2.webp",
+      "local_url": "/images/reviews/zz-mall/sandalia-reveillon-arezzo-schutz-zz-mall-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 35982,
+      "sha256": "23016f1e8c407169ed93db776d02ed5d38881ad5134fcb983061f5f6b6c23c02",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "sandalia-reveillon-arezzo-schutz-zz-mall-hero-pt-v2.webp",
+      "storage_filename": "sandalia-reveillon-arezzo-schutz-zz-mall-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+        "src/lib/generated/content-index.ts",
+        "src/lib/generated/media-delivery-map.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/sandalia-reveillon-arezzo-schutz-zz-mall.json",
+          "line": 29,
+          "column": 13,
+          "literal": "/images/reviews/zz-mall/sandalia-reveillon-arezzo-schutz-zz-mall-hero-pt-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386071,
+          "column": 15,
+          "literal": "/images/reviews/zz-mall/sandalia-reveillon-arezzo-schutz-zz-mall-hero-pt-v2.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/media-delivery-map.json",
+          "line": 4066,
+          "column": 4,
+          "literal": "/images/reviews/zz-mall/sandalia-reveillon-arezzo-schutz-zz-mall-hero-pt-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/23016f1e8c407169ed93db776d02ed5d38881ad5134fcb983061f5f6b6c23c02/sandalia-reveillon-arezzo-schutz-zz-mall-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/23016f1e8c407169ed93db776d02ed5d38881ad5134fcb983061f5f6b6c23c02/sandalia-reveillon-arezzo-schutz-zz-mall-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T17:05:20.138Z",
+      "verification_etag_or_digest": "23016f1e8c407169ed93db776d02ed5d38881ad5134fcb983061f5f6b6c23c02",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/zz-mall/zz-mall-e-boa-hero-pt-v1.webp",
       "local_url": "/images/reviews/zz-mall/zz-mall-e-boa-hero-pt-v1.webp",
       "media_kind": "image",
