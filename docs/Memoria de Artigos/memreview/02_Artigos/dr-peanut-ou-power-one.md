@@ -9,8 +9,8 @@ reviewKind: "guia"
 type: "Comparativo de Suplemento"
 status: "briefing"
 responsavel: "Claude"
-proxima_acao: "Bruno responde as perguntas 1 a 4; depois a leitura da Dr. Peanut pelo navegador (PENDENTE) e o Job 2"
-bloqueado_por: "[PENDENTE: navegador] Dr. Peanut: 429 (Vercel Security Checkpoint) em 30/11/2026; e a decisão de escopo das perguntas 1 e 2"
+proxima_acao: "Job 2: ler a tabela nutricional da Power One no navegador e a ficha de cada sabor da Dr. Peanut, e reler os preços no dia"
+bloqueado_por: "[PENDENTE: tabela] a tabela nutricional da Power One não está no HTML da loja"
 data_criacao: "2026-11-30"
 pauta_id: "DP1 (Frente B, GO do Bruno em 30/11/2026)"
 i18n_cluster: null
@@ -33,7 +33,7 @@ score_ponderado_total: "74 (estimativa, sem Trends relido)"
 ## Status de leitura (30/11/2026)
 
 - **Power One: lida.** Listagem de pastas, fichas da integral (500 g e 1,005 kg), da crocante (1,005 kg), do Chocolate e Avelã (1,005 kg) e de 6 sabores de 600 g, por `fetch` com user-agent de navegador (HTML da loja, sem login). URLs em "Dados coletados".
-- **Dr. Peanut: [PENDENTE: navegador].** `https://www.drpeanut.com.br/pastas-de-amendoim` devolveu HTTP 429 com a página "Vercel Security Checkpoint" (mesmo bloqueio de 11/11). Pela regra do brief, parei. Os números da Dr. Peanut abaixo são os da leitura de 27/10/2026 (`dr-peanut-melhor-sabor-fatos-2710`), marcados "a reler". Nenhum preço, tabela ou ingrediente da Dr. Peanut foi lido em 30/11.
+- **Dr. Peanut: catálogo, preço e uma ficha lidos em 30/11 no navegador** (seção no fim deste briefing); a tabela de cada sabor segue de 27/10, a reler no Job 2. O script de 30/11 parou no bloqueio: `https://www.drpeanut.com.br/pastas-de-amendoim` devolveu HTTP 429 com a página "Vercel Security Checkpoint" (mesmo bloqueio de 11/11). Pela regra do brief, parei. Os números da Dr. Peanut abaixo são os da leitura de 27/10/2026 (`dr-peanut-melhor-sabor-fatos-2710`), marcados "a reler". Nenhum preço, tabela ou ingrediente da Dr. Peanut foi lido em 30/11.
 - **Tabela nutricional da Power One: [PENDENTE: tabela].** As fichas lidas trazem ingredientes e alegações, mas nenhuma tabela em texto. A galeria carrega por JavaScript e não foi possível ler a imagem por `fetch`. Sem a tabela, a proteína por 100 g da Power One fica em branco.
 
 ---
@@ -150,7 +150,7 @@ Nota sobre o rótulo: nenhuma ficha da Power One lida traz a palavra "whey" nos 
 - Preço por 100 g: tabela com a Dr. Peanut com o código e a Power One sem cupom.
 - Onde cada uma atende: os três cenários da seção 6, sem "é melhor".
 - Perguntas frequentes: "A Power One tem cupom?" (não; sem cupom nosso); "A Dr. Peanut tem pasta integral?" (depende da pergunta 1); "Tem whey na Power One?" (não nas fichas lidas); "Quanto frete?" (sem conta, depende do CEP).
-- Nota de transparência: "Podemos receber comissão pela Dr. Peanut. A Power One não é parceira: comparamos rótulo e preço no site oficial dela, sem degustação."
+- Nota editorial (campo `editorialNote`, no cabeçalho; não é seção do corpo, o `validate:content` barra a seção "Nota de transparência"): "Podemos receber comissão pela Dr. Peanut. A Power One não é parceira: comparamos rótulo e preço no site oficial dela, sem degustação."
 - Plano de imagens: capa e quadro por 100 g do Job 6; sem foto da Power One.
 
 ---
@@ -159,7 +159,7 @@ Nota sobre o rótulo: nenhuma ficha da Power One lida traz a palavra "whey" nos 
 
 | Afirmação | Fonte | Status |
 |---|---|---|
-| Código DREMCASACOMCECILIA, 10%, todo o site, soma com promoção | `couponsData.ts` (`dr-peanut`); teste de 13/10 | verificado no dossiê; reler no carrinho com o pote |
+| Código DREMCASACOMCECILIA, 10%, todo o site, soma com promoção | `couponsData.ts` (`dr-peanut`) | testado no carrinho em 12/11/2026 e conferido em 22/11 (`testedAt` e `lastVerified` do `couponsData.ts`); reler no carrinho com o pote |
 | Power One: pasta integral de 1,005 kg, R$ 36,55 por, R$ 39,90 de | `loja.power1one.com.br/pasta-de-amendoim-tradicional-integral`, 30/11 | verificado; reler no dia |
 | Power One: "apenas 1 ingrediente", zero lactose, vegana, sem glúten | ficha (texto da loja) | "a loja informa" |
 | Power One: a linha de sabor não tem whey nas fichas lidas | 6 fichas de sabor lidas em 30/11; campos cortados | verificado com ressalva (lacuna) |
@@ -172,6 +172,8 @@ Nota sobre o rótulo: nenhuma ficha da Power One lida traz a palavra "whey" nos 
 ---
 
 ## 9. Perguntas para o Bruno
+
+**Revisão do Job 1 (30/11):** nenhuma destas volta ao Bruno. A 1 e a 4 foram respondidas pela leitura de 30/11 no navegador (a Dr. Peanut não vende pasta integral; seção no fim). A 2 segue o GO: cada marca no cenário dela, com a diferença escrita. A 3 tem regra: vale o preço exibido ("por"), nunca o "de" riscado; preço de campanha passageira da marca de referência não entra (decisão de 09/11), então o Job 2 relê depois da Cyber Week. A 5: se a listagem e a ficha seguirem em conflito no dia, o sabor Leite em Pó fica fora da tabela. O código não precisa de confirmação do Bruno: foi testado no carrinho em 12/11/2026 e conferido em 22/11 (`testedAt` e `lastVerified` do `couponsData.ts`).
 
 1. **A Dr. Peanut tem pasta integral hoje?** O catálogo de 27/10 tem 12 sabores, todos com soro do leite, e nenhum integral. Se não tem, a DP1 compara "integral da Power One contra sabor com whey da Dr. Peanut", e o título segue. Se tiver, preciso da URL da ficha.
 2. **A Power One não tem pasta saborizada com whey à venda em 30/11.** A única com whey (650 g, edição limitada com a Mansão Maromba) dá "Produto não encontrado". O recorte "saborizada com whey" então cai do lado da Power One. Seguir com a saborizada sem whey, com essa diferença escrita, ou pausar a DP1 até a Power One voltar a vender?
@@ -190,6 +192,8 @@ Nota sobre o rótulo: nenhuma ficha da Power One lida traz a palavra "whey" nos 
 - **Fichas da Power One não lidas:** integral 500 g, crocante 500 g, Beijinho 500 g, Brigadeiro 500 g, e os 600 g de sabor (só as ingredientes cortadas).
 - **Dr. Peanut 250 g:** a tabela lida é a do 600 g. O 250 g assume a mesma receita, o que precisa de confirmação.
 - **Preço por 100 g da Dr. Peanut** com cupom é conta nossa sobre o preço de 27/10; não foi testado no carrinho nesta rodada.
+- **Maltitol:** a leitura de 27/10 põe maltitol, xilitol, sucralose e acessulfame de potássio nos 12 sabores; a ficha do Bueníssimo lida em 30/11 lista como edulcorantes só xilitol, sucralose e acessulfame de potássio. O Job 2 lê a lista de ingredientes de cada sabor antes de escrever "maltitol em todos".
+- **Preço da Dr. Peanut:** R$ 25,89 e R$ 59,89 são os mesmos de 27/10, 11/11 e 13/11 (dossiê e `testNote`). O riscado é permanente, não é preço de Black Friday.
 - **Trends e SERP** do relatório da Fila não foram relidos; a busca vem do autocompletar.
 - **Frete e Pix** ficam fora da conta nesta pauta (pergunta 3 cobre o preço).
 
