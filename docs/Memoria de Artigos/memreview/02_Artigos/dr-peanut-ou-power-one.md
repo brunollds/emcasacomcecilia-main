@@ -7,9 +7,9 @@ concorrente: "Power One (NUT Ingredientes), sem link, cupom, foto ou reputação
 category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Comparativo de Suplemento"
-status: "briefing"
+status: "revisado"
 responsavel: "Claude"
-proxima_acao: "Job 2: ler a tabela nutricional da Power One no navegador e a ficha de cada sabor da Dr. Peanut, e reler os preços no dia"
+proxima_acao: "capa-job6"
 bloqueado_por: "[PENDENTE: tabela] a tabela nutricional da Power One não está no HTML da loja"
 data_criacao: "2026-11-30"
 pauta_id: "DP1 (Frente B, GO do Bruno em 30/11/2026)"
@@ -144,7 +144,7 @@ Nota sobre o rótulo: nenhuma ficha da Power One lida traz a palavra "whey" nos 
 ## 7. Esqueleto (Job 2)
 
 - Resposta rápida (40 a 60 palavras).
-- Como comparamos, sem degustação (site oficial das duas; rótulo e preço por 100 g; dia da leitura).
+- Como comparamos, sem degustação (site oficial das duas; rótulo e preço por 100 g; dia da leitura). Revisão do Job 3: não vira capítulo (C7); o dia da leitura vai na legenda da tabela de preço e o método fica aqui.
 - O que muda entre as duas: integral de um ingrediente contra sabor com soro do leite e adoçante.
 - Rótulo por 100 g: proteína, açúcares, polióis, lactose, adoçantes; "a loja informa" em cada campo.
 - Preço por 100 g: tabela com a Dr. Peanut com o código e a Power One sem cupom.
@@ -234,3 +234,207 @@ Lido em `drpeanut.com.br/pastas-de-amendoim` e na ficha do Bueníssimo 250 g (`/
 - A ficha não mostra o desconto do Pix no texto; segue o do dossiê, fora das contas.
 
 Com isso, o `[PENDENTE: navegador]` da Dr. Peanut fica resolvido para catálogo e preço; a tabela de cada sabor segue para o Job 2.
+# Rascunho (Job 2, 30/11/2026)
+
+**title:** Dr. Peanut ou Power One: qual pasta de amendoim escolher (rótulo e preço por 100 g)
+**seoTitle:** Dr. Peanut ou Power One: qual pasta de amendoim escolher
+**metaDescription:** DREMCASACOMCECILIA dá 10% OFF na Dr. Peanut. Pasta com proteína do soro ou só amendoim da Power One: rótulo e preço por 100 g.
+**description:** Dr. Peanut com proteína do soro e Power One de um ingrediente só, comparadas pelo rótulo, pela proteína, pelos adoçantes e pelo preço por 100 g, com o código da Dr. Peanut.
+**category:** guias-praticos-utilidade | **reviewKind:** guia | **type:** Comparativo de Suplemento | **affiliate:** dr-peanut | **coupon:** DREMCASACOMCECILIA | **somente-pt**
+
+Convenção do rascunho: `[RELER 01/12]` marca cada preço e cada conta derivada; `[LER NO NAVEGADOR: ...]` marca o que não foi lido e tem de ser lido antes do Job 4. As marcas saem do texto final depois da releitura.
+
+## Resposta rápida
+
+Depende do que você quer no pote. A Dr. Peanut só vende pasta de sabor, com proteína do soro, lactose e adoçantes, e tem o código DREMCASACOMCECILIA, de 10%. A Power One integral leva só amendoim e, no pote de 1 kg, custa menos da metade por 100 g [RELER 01/12]. Sabor de sobremesa ou só amendoim: é isso que decide.
+
+## Pasta de um ingrediente ou pasta de sabor
+
+Quem quer pasta de amendoim e nada mais, sem lactose nem adoçante no rótulo, procura a Power One. Quem quer sabor de sobremesa com proteína procura a Dr. Peanut, e é aí que as duas se separam.
+
+A Power One vende as pastas integral e crocante só com amendoim torrado e moído, em 500 g e 1,005 kg. A loja informa: "apenas 1 ingrediente", zero adição de açúcares, zero lactose e vegana. A Dr. Peanut não tem pasta só de amendoim: na loja dela, toda pasta leva sabor, em 250 g ou 600 g [RELER 01/12].
+
+Na Dr. Peanut, a proteína do soro do leite entra na receita dos sabores, e a página do Bueníssimo de 250 g avisa "CONTÉM LACTOSE" [LER NO NAVEGADOR: a página de cada sabor, para confirmar a lactose e os adoçantes de todos]. A Power One também tem pastas de sabor, mas a loja mostra a lista de ingredientes delas cortada. No trecho que aparece não há whey; quem precisa da lista inteira confere o rótulo do sabor antes de comprar.
+
+Quando o rótulo é o critério, a Power One integral responde mais rápido. Quando o critério é o sabor de sobremesa com proteína, a Dr. Peanut é a marca dessa linha.
+
+## O rótulo por 100 g
+
+No rótulo, a diferença é de receita: a Dr. Peanut soma proteína do soro do leite e adoçantes ao amendoim, e a Power One integral declara amendoim e mais nada.
+
+| Por 100 g | Dr. Peanut, sabores | Power One integral |
+|---|---|---|
+| Proteína | 17 a 20 g | [LER NO NAVEGADOR: tabela nutricional da Power One, a galeria carrega por JavaScript] |
+| Açúcares totais | 4,6 a 10 g | [LER NO NAVEGADOR: a mesma tabela] |
+| Açúcares adicionados | 0 g | zero adição de açúcares |
+| Polióis | 6,4 a 20 g | nenhum adoçante na lista |
+| Lactose | contém | zero lactose |
+| Adoçantes | xilitol, sucralose e acessulfame de potássio no Bueníssimo [LER NO NAVEGADOR: a lista de cada sabor, maltitol incluso] | nenhum na lista |
+
+*Legenda: Dr. Peanut pela faixa entre os sabores, na tabela do pote de 600 g. Power One pelo que a página do produto declara. [RELER 01/12]*
+
+A proteína fica parecida entre os sabores da Dr. Peanut. O que mais muda de um para outro é o açúcar total, que mais que dobra entre as pontas da faixa; cada sabor está em [Dr. Peanut, sabor por sabor](/reviews/dr-peanut-melhor-sabor). Na Power One, o que pesa é a lista curta: um ingrediente e nenhum adoçante.
+
+[Imagem 1 do plano: pote de 250 g do Bueníssimo, com link de afiliado no href. Legenda: "O Bueníssimo de 250 g: a lista de ingredientes traz proteína do soro do leite e adoçantes. Imagem: Dr. Peanut."]
+
+## Quanto custa cada 100 g
+
+Por 100 g, a Power One integral de 1 kg custa menos da metade de qualquer pote da Dr. Peanut, mesmo com o código [RELER 01/12]. Entre as pastas de sabor das duas marcas, a distância é bem menor.
+
+| Pote | Preço exibido | Por 100 g |
+|---|---|---|
+| Power One integral, 500 g | R$ 29,90 [RELER 01/12] | R$ 5,98 [RELER 01/12] |
+| Power One integral, 1,005 kg | R$ 36,55 [RELER 01/12] | R$ 3,64 [RELER 01/12] |
+| Power One chocolate e avelã, 1,005 kg | R$ 49,90 [RELER 01/12] | R$ 4,97 [RELER 01/12] |
+| Power One sabor, 600 g (seis sabores, como Morango Trufado e Cheesecake) | R$ 39,90 [RELER 01/12] | R$ 6,65 [RELER 01/12] |
+| Power One Cookies n Cream, 600 g | R$ 49,90 [RELER 01/12] | R$ 8,32 [RELER 01/12] |
+| Dr. Peanut sabor, 250 g | R$ 25,89 [RELER 01/12] | R$ 10,36 [RELER 01/12] |
+| Dr. Peanut sabor, 250 g, com DREMCASACOMCECILIA | R$ 23,30 [RELER 01/12] | R$ 9,32 [RELER 01/12] |
+| Dr. Peanut sabor, 600 g | R$ 59,89 [RELER 01/12] | R$ 9,98 [RELER 01/12] |
+| Dr. Peanut sabor, 600 g, com DREMCASACOMCECILIA | R$ 53,90 [RELER 01/12] | R$ 8,98 [RELER 01/12] |
+
+*Legenda: Preços do site de cada marca em 30/11, sem Pix e sem frete. Por 100 g = preço dividido pelas gramas do pote. Fora da conta: o sabor Leite em Pó da Power One, com tamanho divergente na loja. [RELER 01/12]*
+
+O preço da Dr. Peanut é igual em todos os sabores do mesmo tamanho. Conta nossa: os 10% do DREMCASACOMCECILIA saem do preço exibido, antes do Pix e do frete. O código vale em todas as formas de pagamento e soma com as promoções do site; o total de verdade aparece no resumo do carrinho, e é lá que vale conferir.
+
+O pote de 1 kg da Power One integral não é o pote de sabor, e a diferença por 100 g entre ele e a Dr. Peanut é diferença de produto, não de loja. Entre os potes de sabor de 600 g, olhe a linha do sabor que você quer: a Power One tem dois preços nesse tamanho.
+
+## Quem escolhe o quê
+
+A escolha sai do rótulo antes do preço: só amendoim é Power One, sabor de sobremesa com proteína do soro é Dr. Peanut.
+
+- **Pasta só de amendoim, sem lactose nem adoçante, em pote grande:** a Power One integral de 1,005 kg. É a menor conta por 100 g da tabela [RELER 01/12], e a loja diz o que ela não leva.
+- **Sabor de sobremesa com proteína do soro, com lactose e adoçante aceitos:** a Dr. Peanut, com o código. O pote de 600 g sai abaixo do de 250 g por 100 g, com ou sem o código [RELER 01/12]; os kits estão em [qual tamanho da Dr. Peanut compensa](/reviews/dr-peanut-qual-tamanho-compensa).
+- **Pasta de sabor em pote grande, sem a proteína do soro como critério:** a Power One chocolate e avelã de 1,005 kg. É outra linha, não um equivalente da Dr. Peanut.
+
+Na dúvida entre as duas, comece pela lactose e pelos adoçantes: se algum deles é problema, a tabela do rótulo já decide. Restrição a lactose, a adoçante ou alergia é conversa com médico ou nutricionista; o rótulo só diz o que a pasta leva.
+
+## Perguntas frequentes
+
+Qual é o cupom da Dr. Peanut? DREMCASACOMCECILIA dá 10% OFF em todo o site, com todas as formas de pagamento; ele entra no campo "Código" do carrinho, e as regras estão na [página da loja](/cupons/dr-peanut).
+
+A Power One tem cupom? Não temos cupom da Power One. A conta dela usa o preço que a loja exibe, sem desconto.
+
+A Dr. Peanut tem pasta integral? Não. Na loja dela, toda pasta leva sabor [RELER 01/12].
+
+Tem whey na Power One? A integral e a crocante levam só amendoim. Nos sabores, a loja mostra a lista de ingredientes cortada, e no trecho que aparece não há whey; confira o rótulo do sabor antes de comprar.
+
+Quanto custa o frete? Depende do CEP e do valor do carrinho. A Dr. Peanut mostra o frete e o mínimo para frete grátis no carrinho, antes do pagamento.
+
+## decision
+
+- **takeIf:**
+  1. Leve a Power One integral se quer pasta de um ingrediente só, sem lactose e sem adoçante, em pote de 1 kg.
+  2. Leve a Dr. Peanut se quer sabor de sobremesa com proteína do soro, aceita lactose e adoçante, e vai usar o DREMCASACOMCECILIA de 10%.
+- **skipIf:**
+  1. Passe da Dr. Peanut se o rótulo precisa ser sem lactose ou sem adoçante: os sabores dela levam os dois.
+  2. Passe da Power One se quer sabor de sobremesa com proteína do soro do leite: essa é a linha da Dr. Peanut.
+
+## editorialNote
+
+Podemos receber comissão pela Dr. Peanut; a Power One não é parceira. Ninguém da equipe usou as pastas: comparamos rótulo e preço no site de cada marca.
+
+## relatedArticles sugeridos (só slug)
+
+`dr-peanut-melhor-sabor`, `dr-peanut-qual-tamanho-compensa`, `dr-peanut-e-saudavel`, `dr-peanut-ou-la-ganexa`
+
+Links no corpo (4): `/cupons/dr-peanut`, `/reviews/dr-peanut-melhor-sabor`, `/reviews/dr-peanut-qual-tamanho-compensa` e o link de afiliado da foto da Dr. Peanut (sponsored, no plano de imagens).
+
+## Plano de imagens
+
+Capa (Job 6): só a Dr. Peanut, um pote de sabor com a marca, sem sabor de resultado. A Power One não entra em foto, logo ou print.
+
+| # | Seção | Mostra | Origem | Alt sugerido | Legenda sugerida | href |
+|---|---|---|---|---|---|---|
+| 1 | O rótulo por 100 g | Pote de 250 g da Dr. Peanut, sabor Bueníssimo | Foto oficial da loja (ficha lida em 30/11) | Pote de 250 g da pasta de amendoim Dr. Peanut, sabor Bueníssimo | O Bueníssimo de 250 g: a lista de ingredientes traz proteína do soro do leite e adoçantes. Imagem: Dr. Peanut. | https://www.drpeanut.com.br/pasta-de-amendoim-buenissimo-com-whey-proteine/p (sponsored) |
+| 2 | O rótulo por 100 g | Tabela nutricional de um sabor Dr. Peanut de 600 g | Imagem da loja [LER NO NAVEGADOR: URL da tabela do sabor] | Tabela nutricional de um sabor da pasta Dr. Peanut de 600 g | Tabela do pote de 600 g: a proteína e os polióis estão aqui. Imagem: Dr. Peanut. | ficha do sabor (sponsored) [LER NO NAVEGADOR] |
+| 3 | Quanto custa cada 100 g | Quadro de preços nosso, só texto, só depois da releitura de 01/12 | Montagem nossa | Quadro com o preço por 100 g das pastas das duas marcas | O preço por 100 g, pote a pote | nenhum |
+
+## Matriz de claims
+
+| Afirmação | Tipo | Fonte | Status |
+|---|---|---|---|
+| Power One integral e crocante: amendoim torrado e moído, apenas 1 ingrediente, zero lactose, vegana, sem glúten | Ficha | `loja.power1one.com.br`, fichas da integral 1,005 kg e da crocante, 30/11 | a loja informa |
+| Power One integral 1,005 kg: R$ 36,55 por, R$ 39,90 de | Preço | Listagem `/pastas-de-amendoim`, 30/11 | [RELER 01/12] |
+| Power One integral 500 g: R$ 29,90 sem riscado | Preço | Listagem, 30/11 | [RELER 01/12] |
+| Power One chocolate e avelã 1,005 kg: R$ 49,90 por | Preço | Listagem, 30/11 | [RELER 01/12] |
+| Power One sabores de 600 g: R$ 39,90 por (seis sabores) | Preço | Listagem, 30/11 | [RELER 01/12] |
+| Power One Cookies n Cream 600 g: R$ 49,90 por | Preço | Listagem, 30/11 (briefing, 5.1) | [RELER 01/12] |
+| Power One: sem whey no trecho visível das listas de ingredientes dos sabores | Ficha | Seis fichas de sabor, campos cortados pela loja | verificado com ressalva; o texto manda conferir o rótulo |
+| Power One: proteína e açúcares totais por 100 g | Rótulo | Tabela nutricional da integral | [LER NO NAVEGADOR] |
+| Dr. Peanut: R$ 25,89 (250 g) e R$ 59,89 (600 g), por; riscado fora | Preço | Categoria `/pastas-de-amendoim`, 30/11 | [RELER 01/12] |
+| Dr. Peanut: todas as pastas da categoria são saborizadas | Catálogo | Categoria, 30/11 (19 produtos em 250 g e 600 g) | [RELER 01/12] |
+| Dr. Peanut: proteína 17 a 20 g, açúcares 4,6 a 10 g, polióis 6,4 a 20 g, açúcar adicionado 0 g | Rótulo | Tabela do pote de 600 g, leitura de 27/10 (briefing, 5.2) | [RELER 01/12] |
+| Dr. Peanut: os sabores levam proteína do soro do leite, lactose e adoçantes | Ficha | 12 sabores na leitura de 27/10 (briefing, 5.2); Bueníssimo 250 g relido em 30/11 | verificado no Bueníssimo; demais sabores [LER NO NAVEGADOR] |
+| Dr. Peanut: maltitol | Ficha | 27/10 lista maltitol nos 12 sabores; o Bueníssimo de 30/11 não lista | conflito; fora do texto até a leitura [LER NO NAVEGADOR] |
+| DREMCASACOMCECILIA: 10%, todo o site, todas as formas de pagamento, soma com promoções, campo "Código" do carrinho | Condição comercial | `src/lib/couponsData.ts` (`dr-peanut`) | verificado |
+| Conta com 10%: R$ 23,30 (250 g) e R$ 53,90 (600 g); por 100 g R$ 9,32 e R$ 8,98 | Conta nossa | Preço exibido x 0,9 | [RELER 01/12] |
+| Por 100 g da Power One: R$ 5,98, R$ 3,64, R$ 4,97, R$ 6,65, R$ 8,32 | Conta nossa | Preço exibido dividido pelas gramas | [RELER 01/12] |
+| Power One integral 1 kg abaixo da metade de qualquer pote da Dr. Peanut por 100 g | Conta nossa | R$ 3,64 contra R$ 8,98 (metade: R$ 4,49) | [RELER 01/12] |
+| Power One não é parceira: sem link, cupom, foto ou reputação | Regra da série | Briefing DP1 | verificado |
+
+## Preços a reler em 01/12
+
+Dr. Peanut (site oficial, preço exibido, sem Pix e sem cupom; leitura de 30/11):
+- Pote de 250 g, categoria `https://www.drpeanut.com.br/pastas-de-amendoim`: R$ 25,89 (o riscado de R$ 28,90 fica fora)
+- Pote de 600 g: R$ 59,89 (riscado de R$ 64,90 fora)
+- Contas com DREMCASACOMCECILIA: R$ 23,30 (250 g, R$ 9,32 por 100 g) e R$ 53,90 (600 g, R$ 8,98 por 100 g)
+- Por 100 g sem o código: R$ 10,36 (250 g) e R$ 9,98 (600 g)
+- Catálogo: se a categoria segue só com pasta de sabor (frase "toda pasta leva sabor", no capítulo 1 e no FAQ)
+- Faixas do rótulo (17 a 20 g de proteína, 4,6 a 10 g de açúcares totais, 6,4 a 20 g de polióis): são da leitura de 27/10
+- Frete grátis da Dr. Peanut (dossiê, não relido em 30/11): conferir o mínimo no carrinho antes de citar
+
+Power One (listagem `loja.power1one.com.br/pastas-de-amendoim`, leitura de 30/11):
+- Integral 500 g: R$ 29,90 (R$ 5,98 por 100 g)
+- Integral 1,005 kg: R$ 36,55 (R$ 3,64 por 100 g)
+- Chocolate e avelã 1,005 kg: R$ 49,90 (R$ 4,97 por 100 g)
+- Seis sabores de 600 g: R$ 39,90 (R$ 6,65 por 100 g)
+- Cookies n Cream 600 g: R$ 49,90 (R$ 8,32 por 100 g)
+- Se o "por" de algum pote voltar ao "de" (R$ 39,90 na integral de 1 kg, R$ 69,90 no chocolate e avelã, R$ 59,90 nos 600 g), o de 30/11 era promoção passageira e não entra: a tabela usa o preço de 01/12
+
+Refazer depois da releitura: todas as contas por 100 g; "custa menos da metade por 100 g" (resposta rápida e abertura do capítulo de preço); "entre as pastas de sabor das duas marcas, a distância é bem menor"; "a Power One tem dois preços nesse tamanho"; "a menor conta por 100 g da tabela" e "o pote de 600 g sai abaixo do de 250 g, com ou sem o código" (quem escolhe o quê); e a conta com o código.
+
+Lacunas que seguem abertas e não entram no texto como fato:
+- [LER NO NAVEGADOR: tabela nutricional da Power One integral, para a proteína e os açúcares totais por 100 g; a galeria carrega por JavaScript]
+- [LER NO NAVEGADOR: lista de ingredientes de cada sabor Dr. Peanut, para confirmar lactose e maltitol]
+- [LER NO NAVEGADOR: URL da imagem da tabela do sabor de 600 g da Dr. Peanut]
+- Fichas da Power One não lidas: integral 500 g, crocante 500 g, Beijinho e Brigadeiro 500 g. Os sabores de 600 g estão com ingredientes cortados.
+- Sabor Leite em Pó da Power One: fora da tabela, por conflito entre a listagem (600 g, R$ 49,90) e a ficha (120 g, R$ 19,90).
+
+## Revisão (Job 3, 30/11/2026)
+
+**Veredito: APROVADO COM PENDÊNCIAS** (a releitura de preços de 01/12 e três leituras no navegador). Resposta rápida: 58 palavras. Description: 172 caracteres. metaDescription: 126, código até o caractere 18. Datas no corpo: 1 (legenda da tabela de preço).
+
+Números conferidos contra o briefing (seções 5.1, 5.2 e "Leitura da Dr. Peanut em 30/11") e refeitos: os 9 preços, os 9 valores por 100 g (R$ 5,98, R$ 3,64, R$ 4,97, R$ 6,65, R$ 8,32, R$ 10,36, R$ 9,32, R$ 9,98, R$ 8,98) e a conta com 10% (R$ 23,30 e R$ 53,90). Todos batem. O código, o percentual, "todas as formas de pagamento", "soma com as promoções" e o campo "Código" batem com o `couponsData.ts`.
+
+O que mudou (antes → depois):
+- **Resposta rápida:** terminava em "os quadros estão abaixo" e dizia só "fica abaixo" → diz o que decide (sabor ou só amendoim), cita o código de 10% e a conta ("menos da metade por 100 g", R$ 3,64 contra R$ 8,98).
+- **Capítulo 1:** "as fichas de sabor que lemos não listam whey... vale só para o que lemos" (bastidor) → o que a loja mostra e o que o leitor confere: "a loja mostra a lista cortada; confira o rótulo do sabor". "Na categoria da loja, todos os produtos" → "na loja dela, toda pasta leva sabor".
+- **Rótulo, 1ª frase (C12):** o capítulo abria na tabela → abre com a conclusão (diferença de receita).
+- **Rótulo, tabela:** "a loja informa:" em três células (C9: o rótulo vale uma vez) → o valor declarado, com a origem na legenda. Açúcares totais da Power One: "zero adição de açúcares" (não é o total) → `[LER NO NAVEGADOR]`. "Maltitol em outros sabores" (o Bueníssimo de 30/11 não lista; 27/10 listava nos 12) → saiu a afirmação, ficou o marcador. Legenda sem "publicada em outubro".
+- **Rótulo, prosa (C6):** "de 4,6 g a 10 g por 100 g", repetido da tabela → "mais que dobra entre as pontas da faixa".
+- **Legenda da foto do Bueníssimo:** "estão na lista, não no nome" (o produto se chama "com whey proteine") → "a lista de ingredientes traz proteína do soro do leite e adoçantes".
+- **Preço, 1ª frase (C12):** o capítulo abria na legenda → abre com a conclusão; a legenda desceu para baixo da tabela e ganhou a fórmula e o "fora da conta" (Leite em Pó).
+- **Preço, tabela:** entrou o Cookies n Cream de 600 g (R$ 49,90, R$ 8,32 por 100 g, do briefing 5.1): sem ele, a tabela dava a entender que todo sabor de 600 g da Power One custa R$ 39,90.
+- **Preço, prosa (C6):** saiu a repetição de R$ 23,30 e R$ 53,90; "a conta é sobre a vitrine, não sobre um carrinho de hoje" → "o total de verdade aparece no resumo do carrinho, e é lá que vale conferir". Legenda: "no cartão" saiu (ninguém leu forma de pagamento na Power One).
+- **Quem escolhe o quê:** "não há uma pasta que vença nos três casos" → abertura com o critério; "sem whey nas fichas que lemos" e "4,97 por 100 g" saíram do terceiro perfil; entrou o link de `dr-peanut-qual-tamanho-compensa` e a frase única de médico ou nutricionista (item 2 e anexo de Suplementos-Alimentos).
+- **FAQ:** "não na categoria que lemos" → "Não. Na loja dela, toda pasta leva sabor"; a do whey ganhou a instrução de conferir o rótulo; a do cupom, o nome do campo ("Código").
+- **decision:** os dois `skipIf` tinham "que lemos" → restrição real de perfil, sem bastidor.
+- **editorialNote:** 4 frases → 2 (cabe em 3 linhas no celular), sem repetir "sem link, cupom nem foto".
+- **Briefing (C11):** o item "Como comparamos, sem degustação" do esqueleto (seção 7) ganhou a nota de que não vira capítulo (C7), para o Job 4 não herdar.
+
+Checklist: itens 1 a 10 passam, o 1 com as três leituras abertas abaixo e o 9 com 1 imagem no corpo (a 2 depende de URL; o capítulo de preço ganharia o quadro 3 depois da releitura). C1 a C14 passam: C1 = nenhum valor em reais na resposta rápida; C2 = 1 data; C3 = 0; C4 = 0; C5 = 0 no corpo; C6 = prosa sem valor repetido da tabela; C7 = 0; C8 = foto do Bueníssimo com href, Power One sem foto; C9 = "A loja informa:" 1 vez e "Conta nossa:" 1 vez; C10 = anexo de Suplementos-Alimentos seguido; C12 = os 4 capítulos abrem com conclusão; C13c = `decision` sem R$ e sem markdown; C13d = pergunta literal do cupom no FAQ, campo do código no texto; C14 = nenhum título em pergunta. Leitura em voz alta (resposta rápida e capítulo do preço): soa como pessoa ajudando.
+
+Pontos para o Bruno:
+- **Tabela nutricional da Power One não foi lida.** A linha de proteína e a de açúcares totais dela estão com `[LER NO NAVEGADOR]`. Sem essa leitura, o artigo sai sem comparar proteína, que está no subtítulo ("pela proteína"): ou alguém lê a galeria no navegador, ou a linha vira "não informado na página" e a description perde "pela proteína".
+- **Maltitol na Dr. Peanut:** a leitura de 27/10 põe maltitol nos 12 sabores, e a ficha do Bueníssimo de 30/11 lista só xilitol, sucralose e acessulfame. O texto não afirma maltitol; falta ler a lista de cada sabor.
+- **"Contém lactose" e "os sabores levam adoçantes"** valem para todos os sabores pela leitura de 27/10; em 30/11 só o Bueníssimo foi relido.
+- **Preço da Power One:** o "por" de 30/11 tem riscado de 8% a 33% e pode ser de Cyber Week. Se em 01/12 voltar ao "de", vale o preço de 01/12, e a frase "menos da metade por 100 g" tem de ser reconferida (com R$ 39,90, a integral de 1 kg dá R$ 3,97 por 100 g, e ainda fica abaixo da metade de R$ 8,98).
+- **Cookies n Cream de 600 g** entrou na tabela por decisão da revisão; se preferir a tabela mais curta, sai a linha e a frase "a Power One tem dois preços nesse tamanho".
+- **Imagem 2** (tabela nutricional de um sabor de 600 g) segue sem URL; o Job 6 decide se entra.
+- O `bloqueado_por` do frontmatter ("tabela nutricional da Power One") continua valendo e não foi alterado.
+
+Pendente para 01/12:
+- Reler os 9 preços da lista "Preços a reler em 01/12", refazer as contas e tirar os marcadores `[RELER 01/12]`.
+- Reconferir as frases que dependem da ordem dos preços (lista em "Refazer depois da releitura").
+- Fechar os `[LER NO NAVEGADOR]` antes do Job 4.
