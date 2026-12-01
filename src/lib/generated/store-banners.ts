@@ -156,8 +156,8 @@ export const storeBannersData: StoreBanner[] = [
         "tag": "ATÉ"
       }
     },
-    "source": "Faixa do topo de denavita.com.br (\"Até 40% OFF em todo o site\", \"Frete grátis em compras a partir de R$ 199,90\") e banner Black Friday, lido no navegador em 24/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-24"
+    "source": "Faixa do topo de denavita.com.br (\"Até 40% OFF em todo o site\", \"Frete grátis em compras a partir de R$ 139\") e banner Black Friday da home, com um \"somente hoje\" sem data, lidos no navegador em 01/12/2026, sem data de fim publicada",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "dolce-gusto-maquinas-30-capsulas",
@@ -194,8 +194,8 @@ export const storeBannersData: StoreBanner[] = [
         "tag": "ATÉ"
       }
     },
-    "source": "Carrossel da home de drpeanut.com.br (\"Doctor November – até 20% OFF – Assinatura Doctor\"), lido no navegador em 04/11/2026; reconferido no navegador em 22/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-24"
+    "source": "Carrossel da home de drpeanut.com.br (\"até 20% OFF, Assinatura Doctor\") e /assinaturapro, lido no navegador em 01/12/2026, sem data de fim",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "dr-peanut-comprou-ganhou-2026",
@@ -428,8 +428,8 @@ export const storeBannersData: StoreBanner[] = [
         "tag": "ATÉ"
       }
     },
-    "source": "Carrossel da home e banner de /collections/outlet de letseatit.com.br (\"Black Friday – as melhores ofertas do outlet com até 70% OFF\"), lidos no navegador em 04/11/2026",
-    "verifiedAt": "2026-11-24"
+    "source": "Banner de letseatit.com.br/collections/outlet (\"Black Friday, as melhores ofertas do outlet com até 70% OFF\") e faixa \"Black Friday\" da home, lido no navegador em 01/12/2026, sem data de fim",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "mais-mu-blue-friday-2026",
@@ -486,8 +486,8 @@ export const storeBannersData: StoreBanner[] = [
         "tag": "ATÉ"
       }
     },
-    "source": "Faixa do topo de nestlenutre.com.br (\"COMEÇOU a Semana de Black Friday Nestlé Nutre!\") e banners da home (\"só nesta semana\", até 50% OFF, frete grátis acima de R$ 100 durante a Black Friday), sem data de fim publicada, lidos no navegador em 23/11/2026",
-    "verifiedAt": "2026-11-24"
+    "source": "Faixa do topo de nestlenutre.com.br (\"COMEÇOU a Semana de Black Friday Nestlé Nutre!\") e banner da home (até 50% OFF, frete grátis acima de R$ 100), lidos no navegador em 01/12/2026, sem data de fim publicada",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "oceane-brindes-progressivos-2026",
