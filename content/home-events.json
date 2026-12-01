@@ -123,5 +123,21 @@
         "taca-base-esfera-e-tacas-coloridas"
       ]
     }
+  ],
+  "localeEvents": [
+    {
+      "id": "year-end-2026",
+      "theme": "amarelo",
+      "dayAt": "2026-12-31T00:00:00-03:00",
+      "startsAt": "2026-12-01T00:00:00-03:00",
+      "endsAt": "2027-01-02T00:00:00-03:00",
+      "articleSlugs": [
+        "como-encontrar-cupons-yesstyle-validos",
+        "cupom-hostinger-indicacao",
+        "starlink-viagem-roam-planos-como-funciona",
+        "proton-unlimited-vale-a-pena",
+        "vestido-de-festa-shein"
+      ]
+    }
   ]
 }
