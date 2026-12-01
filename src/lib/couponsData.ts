@@ -7101,7 +7101,17 @@ const STORE_COUPONS: Coupon[] = [
     // A parceria veio sem link com UTM (Bruno, 01/12/2026): o botão abre o site oficial.
     offerUrl: 'https://www.armfitness.com.br/',
     brandIcon: 'AF',
+    brandLogo: '/images/about/partners/arm-fitness.png',
+    brandLogoAlt: 'Marca Arm Fitness',
+    // O letreiro é largo: em branco, ocupa o disco preto quase inteiro, como o da Océane.
+    bubble: { src: '/images/logos/bolinhas/arm-fitness.png', background: '#111111', round: true },
+    brandWatermark: '/images/logos/watermarks/arm-fitness.webp',
     brandColor: '#111111',
+    cartPrint: {
+      src: '/images/reviews/arm-fitness/cupom-arm-fitness-carrinho-com-cupom.webp',
+      alt: 'Carrinho da Arm Fitness com o aviso Cupom aplicado com sucesso, o código EMCASARM, a linha Descontos de R$ 12,44, frete grátis e total de R$ 236,36',
+      aspectRatio: 1.547,
+    },
     code: 'EMCASARM',
     codeFieldLabel: 'Cupom de desconto',
     discount: '5% OFF',

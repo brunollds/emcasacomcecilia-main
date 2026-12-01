@@ -50,6 +50,12 @@ site), em Magazord, com aplicativo.
 
 ## 4. Mídia da Marca
 
-Nenhum arquivo ainda. Faltam, pelo fluxo de `docs/GUIA-MIDIA-EDITORIAL.md`: logo (`/images/about/partners/arm-fitness.png`
-e a entrada em `src/lib/aboutPage.ts`), bolinha, marca-d'água e o print do carrinho (`cartPrint`). Os prints do teste de
-01/12 estão fora do repositório.
+| Arquivo | Origem | Uso | Licença |
+|---|---|---|---|
+| `/images/about/partners/arm-fitness.png` | Logo do cabeçalho do site (`armfitness.cdn.magazord.com.br/resources/logo-arm.png`, 146 × 61 px, baixado em 2026-12-01 com o OK do Bruno), ampliado com a borda refeita, em #111111, 196 px de largura centrado em 256 × 256 sobre branco | Página da loja, cards, imagem de compartilhamento e `/sobre` | Logo da marca, para divulgação do cupom |
+| `/images/logos/bolinhas/arm-fitness.png` | O mesmo letreiro em branco, 400 px de largura em 512 × 512 transparente, sobre o `background` #111111, com `round: true` | Bolinha da vitrine e de /reviews | Idem |
+| `/images/logos/watermarks/arm-fitness.webp` | O mesmo letreiro em #111111, 480 px de largura | Marca-d'água da página e dos cards | Idem |
+| `/images/reviews/arm-fitness/cupom-arm-fitness-carrinho-com-cupom.webp` | Print do carrinho do site com o EMCASARM aplicado (teste pelo Chrome, 01/12/2026), página ampliada a 150% e recortada | `cartPrint` da página | Print próprio |
+
+O logo de origem é pequeno: se a marca mandar o arquivo em vetor, refazer os três com nome novo, conforme
+`docs/GUIA-MIDIA-EDITORIAL.md`.
