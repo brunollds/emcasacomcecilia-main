@@ -1,0 +1,264 @@
+{
+  "id": 1621,
+  "slug": "arm-fitness-e-boa",
+  "locale": "pt",
+  "category": "guias-praticos-utilidade",
+  "reviewKind": "guia",
+  "author": {
+    "name": "Cecília Mauad",
+    "slug": "cecilia-mauad",
+    "role": "Em Casa com Cecília",
+    "initials": "CM",
+    "url": "/sobre"
+  },
+  "publishedAt": "1 de dezembro de 2026",
+  "publishedAtISO": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "draft": false,
+  "isNew": true,
+  "imageFit": "contain",
+  "imageAspect": "landscape",
+  "pros": [],
+  "cons": [],
+  "coupon": "EMCASARM",
+  "affiliate": "arm-fitness",
+  "type": "Guia de Marca",
+  "title": "Arm Fitness é boa? Tecidos das fichas, medidas em cm e preços",
+  "seoTitle": "Arm Fitness é boa? Tecidos, medidas e preços",
+  "description": "Veja para quem a Arm Fitness vale a pena, o que dizem as fichas de composição, a tabela de medidas em cm, os preços por linha e a política de trocas.",
+  "metaDescription": "Arm Fitness é boa? Com o código EMCASARM você ganha 5% OFF no site oficial. Veja tecidos das fichas, tabelas em cm, preços de linha e política de troca.",
+  "image": "/images/reviews/arm-fitness/arm-fitness-e-boa-capa.webp",
+  "imageAlt": "Conjunto fitness básico elite verde oliva e macaquinho preto espresso da Arm Fitness em fotos oficiais. A capa exibe o logo Arm Fitness e a chamada Arm Fitness é boa?",
+  "cta": {
+    "text": "Se as medidas em centímetros atendem ao que você procura, abra o site oficial pelo botão e digite EMCASARM em “Cupom de desconto” no carrinho.",
+    "label": "Ir para a Arm Fitness",
+    "url": "https://www.armfitness.com.br/",
+    "sponsored": true
+  },
+  "editorialNote": "Feito com as fichas técnicas dos produtos e as políticas da Arm Fitness, sem uso das peças. Podemos receber comissão pelo cupom EMCASARM.",
+  "relatedArticles": [
+    {
+      "slug": "arm-fitness-e-confiavel"
+    },
+    {
+      "slug": "arm-fitness-reclame-aqui-nota-reputacao"
+    },
+    {
+      "slug": "cupom-arm-fitness-como-usar"
+    },
+    {
+      "slug": "presente-de-natal-fitness-feminino-arm-fitness"
+    }
+  ],
+  "decision": {
+    "takeIf": [
+      "Você procura legging, top, short ou conjunto de treino e quer conferir composição e medidas em centímetros na ficha.",
+      "Suas medidas de busto, cintura e quadril entram nas faixas P, M ou G publicadas para a linha escolhida.",
+      "Você aceita compra on-line com prazo médio de 72 horas úteis para despacho e troca em até 7 dias com etiqueta intacta."
+    ],
+    "skipIf": [
+      "O modelo desejado não mostra tabela estática em centímetros na página, exibindo apenas provador virtual.",
+      "Suas medidas ficam fora da grade P a G publicada para a peça ou para a tabela de macacões.",
+      "Você tem urgência de prazo, já que atraso na entrega lidera as reclamações registradas no Reclame Aqui."
+    ]
+  },
+  "contentSections": [
+    {
+      "heading": "Resposta rápida",
+      "paragraphs": [
+        "A Arm Fitness publica a composição e as medidas em centímetros das peças consultadas. A grade muda conforme o modelo: a legging Básica Elite e o macaquinho Espresso, por exemplo, têm tabelas diferentes. Não vestimos as roupas, então tecido e compressão aqui reproduzem as fichas oficiais. Use o código EMCASARM para 5% OFF."
+      ]
+    },
+    {
+      "heading": "O que a Arm Fitness vende",
+      "paragraphs": [
+        "A Arm Fitness atua como marca brasileira de moda fitness feminina com loja própria em [armfitness.com.br](https://www.armfitness.com.br/), reunindo [leggings](https://www.armfitness.com.br/feminino/legging), [tops](https://www.armfitness.com.br/feminino/tops), shorts e [conjuntos](https://www.armfitness.com.br/feminino/conjuntos), além de macaquinhos, macacões longos, vestidos esportivos e jaquetas bomber.",
+        "Todas as composições, descrições de tecido, faixas em centímetros e preços deste guia reproduzem as fichas consultadas em 1º de dezembro de 2026 no site oficial."
+      ]
+    },
+    {
+      "heading": "Do que as peças são feitas, pela ficha",
+      "paragraphs": [
+        "A composição muda conforme a linha da Arm Fitness, por isso vale abrir a ficha do modelo escolhido antes de comprar. Enquanto a linha regular Darkness e Elite usa poliéster com elastano na peça principal, linhas de vestido, macacão, jaqueta e conjuntos específicos trazem poliamida."
+      ],
+      "comparisonTable": {
+        "caption": "Amostra de cinco peças de preço cheio lidas no site oficial. A composição segue a descrição da própria ficha.",
+        "headers": [
+          "Peça",
+          "Preço de tabela",
+          "Composição na ficha",
+          "Medidas da modelo na ficha"
+        ],
+        "rows": [
+          [
+            "[Legging Feminina Fitness Básica Elite](https://www.armfitness.com.br/legging-feminina-fitness-basica-elite)",
+            "R$ 99,90",
+            "85% poliéster, 15% elastano",
+            "Busto 79 cm, cintura 61 cm, quadril 89 cm"
+          ],
+          [
+            "[Calça Legging com Bolso Compact Preta](https://www.armfitness.com.br/calca-legging-com-bolso-compact-preta-new-collection)",
+            "R$ 79,90",
+            "85% poliéster, 15% elastano",
+            "Tabela padrão P, M e G"
+          ],
+          [
+            "[Short Feminino Fitness Açaí](https://www.armfitness.com.br/short-feminino-fitness-acai)",
+            "R$ 79,90",
+            "85% poliéster, 15% elastano",
+            "Busto 82 cm, cintura 61 cm, quadril 92 cm"
+          ],
+          [
+            "[Conjunto Feminino Fitness Short + Top Terracota](https://www.armfitness.com.br/conjunto-feminino-fitness-short-top-terracota)",
+            "R$ 109,00",
+            "85% poliéster, 15% elastano (short e top)",
+            "Tabela padrão P, M e G"
+          ],
+          [
+            "[Top Marinho de Alça](https://www.armfitness.com.br/top-marinho-de-alca)",
+            "R$ 59,90",
+            "85% poliéster, 15% elastano; forro 90% poliamida e 10% elastano",
+            "Tabela padrão P, M e G"
+          ]
+        ]
+      },
+      "image": {
+        "src": "/images/reviews/arm-fitness/arm-fitness-legging-basica-elite.webp",
+        "alt": "Legging Feminina Fitness Básica Elite verde em foto oficial da Arm Fitness.",
+        "caption": "Legging Feminina Fitness Básica Elite (R$ 99,90 na consulta): composição informada de 85% poliéster e 15% elastano. Foto: Arm Fitness.",
+        "objectFit": "contain",
+        "aspectRatio": 0.769,
+        "href": "https://www.armfitness.com.br/legging-feminina-fitness-basica-elite"
+      }
+    },
+    {
+      "heading": "Compressão e transparência, como a loja descreve",
+      "paragraphs": [
+        "Na ficha da [Legging Feminina Fitness Básica Elite](https://www.armfitness.com.br/legging-feminina-fitness-basica-elite) (R$ 99,90), a loja informa “alta compressão”, “modela o corpo”, “avesso digitalizado” e “zero transparência”. Já na ficha da [Legging Darkness preta](https://www.armfitness.com.br/calca-legging-darkness-preta) (R$ 79,90), a marca informa “Proteção UV50+”, “Tecnologia Dry”, “Tecido Premium Zero Transparência” e compressão alta.",
+        "Como nossa equipe não vestiu nem testou as peças na prática, inclusive em agachamento, todas essas características devem ser lidas apenas como descrições técnicas da ficha de cada modelo."
+      ],
+      "image": {
+        "src": "/images/reviews/arm-fitness/arm-fitness-conjunto-terracota.webp",
+        "alt": "Conjunto Feminino Fitness Short + Top Terracota da Arm Fitness em foto oficial da loja.",
+        "caption": "Conjunto Short + Top Terracota (R$ 109,00): short e top em 85% poliéster e 15% elastano na ficha. Foto: Arm Fitness.",
+        "objectFit": "contain",
+        "aspectRatio": 0.769,
+        "href": "https://www.armfitness.com.br/conjunto-feminino-fitness-short-top-terracota"
+      }
+    },
+    {
+      "heading": "Tabela de medidas: faixas, não um número",
+      "paragraphs": [
+        "As fichas publicam medidas por faixa em centímetros, e não por número único. Na linha regular de leggings, tops, shorts e conjuntos, a grade padrão aparece assim:"
+      ],
+      "bullets": [
+        "**P (36 a 38):** busto de 77 a 88 cm, cintura de 62 a 70 cm e quadril de 90 a 98 cm.",
+        "**M (38 a 40):** busto de 88 a 99 cm, cintura de 70 a 78 cm e quadril de 98 a 106 cm.",
+        "**G (40 a 42):** busto de 99 a 110 cm, cintura de 78 a 86 cm e quadril de 106 a 114 cm."
+      ],
+      "postParagraphs": [
+        "Atenção porque peças inteiras usam outra grade: no [Macaquinho Preto Espresso](https://www.armfitness.com.br/macaquinho-preto-expresso) e no [Macacão Fitness Alça Larga Poliamida Canelado Preto](https://www.armfitness.com.br/macacao-fitness-alca-larga-poliamida-canelado-preto) (R$ 308,00), a tabela vai a 80 a 88 cm de busto, 64 a 72 cm de cintura e 90 a 96 cm de quadril no P; 88 a 98, 72 a 82 e 96 a 104 cm no M; e 98 a 108, 82 a 88 e 104 a 112 cm no G. Sobre o caimento vertical, a loja informa na ficha do macaquinho e de kits da linha: “Nossas peças são compridas e se assentam muito bem a variadas alturas, tanto se você possui 1,50 ou 1,80.” Mesmo assim, não use altura isolada como critério de tamanho.",
+        "Em peças avulsas da linha PowerSlim sem tabela estática na descrição, o site exibe apenas o botão “Descobrir meu tamanho”."
+      ]
+    },
+    {
+      "heading": "Preço de tabela por linha",
+      "paragraphs": [
+        "Considerando apenas os produtos com preço cheio na consulta de catálogo (sem marcações temporárias), as faixas por categoria ficaram assim: leggings de R$ 79,90 a cerca de R$ 219,00 (mediana próxima de R$ 100,00); tops de R$ 59,90 a R$ 169,00; shorts de R$ 59,90 a R$ 209,00; e conjuntos a partir de R$ 109,00."
+      ],
+      "image": {
+        "src": "/images/reviews/arm-fitness/arm-fitness-top-marinho-alca.webp",
+        "alt": "Top Marinho de Alça da Arm Fitness em foto oficial da loja.",
+        "caption": "Top Marinho de Alça (R$ 59,90), com forro em poliamida e elastano descrito na página do produto. Foto: Arm Fitness.",
+        "objectFit": "contain",
+        "aspectRatio": 0.769,
+        "href": "https://www.armfitness.com.br/top-marinho-de-alca"
+      }
+    },
+    {
+      "heading": "Peças com preço de campanha",
+      "paragraphs": [
+        "Durante a consulta, cerca de 56 entre 380 páginas de produto do catálogo exibiam valor promocional temporário de campanha. Deixamos esses modelos fora das tabelas e recomendações deste guia para não ancorar o custo em promoções passageiras, que também podem seguir regras próprias de troca descritas na loja."
+      ]
+    },
+    {
+      "heading": "Combinações pelas fichas e fotos oficiais",
+      "paragraphs": [
+        "Abaixo estão combinações montadas exclusivamente com base nas descrições técnicas e fotos oficiais de três peças de preço cheio:"
+      ],
+      "styling": {
+        "layout": "tabs",
+        "items": [
+          {
+            "piece": "Legging Feminina Fitness Básica Elite",
+            "url": "https://www.armfitness.com.br/legging-feminina-fitness-basica-elite",
+            "howTo": "Nas fotos oficiais, a legging de 85% poliéster e 15% elastano aparece em look monocromático com o top coordenado da mesma cor ou contrastada com tops neutros, destacando o cós alto descrito na ficha.",
+            "occasion": "Treinos de musculação e exercícios funcionais em academia.",
+            "pairsWith": [
+              {
+                "label": "Top Marinho de Alça",
+                "url": "https://www.armfitness.com.br/top-marinho-de-alca"
+              },
+              {
+                "label": "tênis neutro de treino"
+              }
+            ]
+          },
+          {
+            "piece": "Top Feminino Fitness Básico Elite",
+            "url": "https://www.armfitness.com.br/top-feminino-fitness-basico-fly-t01elti",
+            "howTo": "Na página da marca, o top básico de alça e forro em 90% poliamida com 10% elastano é combinado a leggings e shorts de cintura alta da própria coleção regular.",
+            "occasion": "Rotina de treino indoor e uso sob regatas abertas.",
+            "pairsWith": [
+              {
+                "label": "Legging Darkness preta",
+                "url": "https://www.armfitness.com.br/calca-legging-darkness-preta"
+              },
+              {
+                "label": "Short Feminino Fitness Açaí",
+                "url": "https://www.armfitness.com.br/short-feminino-fitness-acai"
+              }
+            ]
+          },
+          {
+            "piece": "Short Feminino Fitness Açaí",
+            "url": "https://www.armfitness.com.br/short-feminino-fitness-acai",
+            "howTo": "Nas imagens oficiais, o short em 85% poliéster e 15% elastano aparece coordenado ao top da mesma linha ou com tops básicos escuros e meia esportiva aparente.",
+            "occasion": "Treinos em dias quentes, corrida leve e uso casual esportivo.",
+            "pairsWith": [
+              {
+                "label": "Top Feminino Fitness Básico Elite",
+                "url": "https://www.armfitness.com.br/top-feminino-fitness-basico-fly-t01elti"
+              },
+              {
+                "label": "tênis esportivo"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Troca antes de fechar o pedido",
+      "paragraphs": [
+        "Se o tamanho comprado não servir, a Arm Fitness aceita solicitação de troca ou devolução em até 7 dias corridos após o recebimento com a peça nova e etiqueta afixada — confira o passo a passo de postagem, estorno e exceções no guia [se a Arm Fitness é confiável](/reviews/arm-fitness-e-confiavel), além do histórico de entregas (onde atraso aparece como a queixa mais frequente) na análise da [Arm Fitness no Reclame Aqui](/reviews/arm-fitness-reclame-aqui-nota-reputacao)."
+      ]
+    },
+    {
+      "heading": "Onde aplicar o cupom Arm Fitness",
+      "paragraphs": [
+        "Para pagar 5% a menos nos itens elegíveis do site oficial, digite EMCASARM no campo “Cupom de desconto” dentro do carrinho — veja regras resumidas na página do [cupom Arm Fitness](/cupons/arm-fitness)."
+      ]
+    },
+    {
+      "heading": "Perguntas frequentes",
+      "bullets": [
+        "A Arm Fitness é boa para academia? As fichas descrevem peças de treino em poliéster ou poliamida com elastano, com indicações de compressão e proteção informadas pela própria marca. Como não usamos os produtos, toda referência aqui vem das páginas oficiais.",
+        "A legging da Arm Fitness é transparente? A loja informa expressões como “zero transparência” e “avesso digitalizado” nas descrições de linhas como Básica Elite e Darkness, embora nossa equipe não tenha realizado teste físico com as peças.",
+        "Como escolho o tamanho na Arm Fitness? Meça busto, cintura e quadril e compare com a tabela em centímetros da peça desejada. A linha básica segue grade P, M e G própria, enquanto macacão e macaquinho têm outra tabela.",
+        "A Arm Fitness vende macaquinho? Sim, além de macaquinho há opções de macacão longo em poliamida canelada no catálogo, com faixas de medidas específicas na descrição.",
+        "Onde ver a composição de uma peça? Abra a página individual do produto no site oficial da Arm Fitness para conferir os percentuais exatos do tecido principal e do forro."
+      ]
+    }
+  ]
+}

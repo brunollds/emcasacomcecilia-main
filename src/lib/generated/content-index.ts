@@ -150189,7 +150189,7 @@ const reviewsChunk1: unknown[] = [
         "bullets": [
           "Quem já usa creatina ou whey: um kit de R$ 100 a R$ 200. Os mais diretos são o kit de creatina da Probiótica, por R$ 119,78, e o kit de Whey Turbo da Black Skull, por R$ 104,31, que a loja lista como hipercalórico, para quem já usa esse tipo. Confirme o nome e a fórmula do produto antes de escolher.",
           "Quem não sabe o que a pessoa usa: a coqueteleira de 700 ml da Probiótica, por R$ 13,70, ou a camiseta, por R$ 69,90 na Probiótica ou R$ 78,90 na Black Skull.",
-          "Fitness feminino: a Camiseta Feminina Oversized Redemption da Max Titanium, por R$ 107,10, é a peça com tamanhos; o Femini Whey, por R$ 130,00, é o suplemento da lista.",
+          "Fitness feminino: a Camiseta Feminina Oversized Redemption da Max Titanium, por R$ 107,10, é a peça com tamanhos; o Femini Whey, por R$ 130,00, é o suplemento da lista. Para leggings, conjuntos e vestidos de treino, veja também [presente de Natal fitness feminino na Arm Fitness](/reviews/presente-de-natal-fitness-feminino-arm-fitness).",
           "Quem gosta de doce: o kit de 10 alfajores da Dr. Peanut, por R$ 129,90, ou o de 12 wafers, por R$ 130,68, com o rótulo de cada um.",
           "Lembrança de beleza: o Kit Miniaturas Exotic da Skelt, por R$ 59,94."
         ],
@@ -385486,6 +385486,1064 @@ const reviewsChunk3: unknown[] = [
           "O código vale em kit? Na Océane, o EMCASA deu 10% em kit na simulação da sacola; em combo e em pedido com brinde, confira na sacola. As regras de cada loja estão em [cupom Océane](/cupons/oceane) e [cupom BioBio](/cupons/biobio).",
           "Qual tom escolher se a pele é morena ou negra? Pelo tom da lista de cada loja: a Océane tem o recurso “descubra seu tom” no site, e a BioBio mostra os seis tons na página da base.",
           "A Océane tem sombra metalizada? Tem: a Sheen, cobre, e a Sparkle, rosa; o preço está na tabela do iluminado."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1619,
+    "slug": "cupom-arm-fitness-como-usar",
+    "locale": "pt",
+    "category": "cupons-como-usar",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "publishedAt": "1 de dezembro de 2026",
+    "publishedAtISO": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "draft": false,
+    "isNew": true,
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "coupon": "EMCASARM",
+    "affiliate": "arm-fitness",
+    "type": "Guia & Cupons",
+    "title": "Cupom Arm Fitness: como usar o EMCASARM no carrinho e quanto ele tira",
+    "seoTitle": "Cupom EMCASARM Arm Fitness: como usar no carrinho",
+    "description": "Onde digitar o código EMCASARM no carrinho da Arm Fitness, o desconto de 5% no teste sem login, como o cupom soma com promoção e o cálculo do frete.",
+    "metaDescription": "EMCASARM dá 5% OFF na Arm Fitness no site oficial, para cliente novo e antigo. Veja onde digitar no carrinho, o que soma com promoção e como fica o frete.",
+    "image": "/images/reviews/arm-fitness/cupom-arm-fitness-como-usar-capa.webp",
+    "imageAlt": "Conjunto fitness terracota e conjunto legging azul urbana da Arm Fitness em fotos oficiais. A capa exibe o logo Arm Fitness, Cupom da Cecília EMCASARM e 5% OFF.",
+    "cta": {
+      "text": "Abra o site oficial pelo botão, escolha tamanho pela tabela em centímetros e digite EMCASARM em “Cupom de desconto” no carrinho. O link não aplica o código sozinho.",
+      "label": "Ir para a Arm Fitness",
+      "url": "https://www.armfitness.com.br/",
+      "sponsored": true
+    },
+    "editorialNote": "Teste feito no carrinho do site oficial da Arm Fitness, sem concluir compra. Ninguém da equipe vestiu as peças. Podemos receber comissão pelo cupom EMCASARM.",
+    "relatedArticles": [
+      {
+        "slug": "cupom-arm-fitness-primeira-compra"
+      },
+      {
+        "slug": "arm-fitness-e-confiavel"
+      },
+      {
+        "slug": "arm-fitness-e-boa"
+      }
+    ],
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "O código EMCASARM dá 5% de desconto no site oficial da Arm Fitness, para cliente novo e antigo. Você digita o cupom no campo “Cupom de desconto” do carrinho e clica em “Aplicar”, antes do login. No nosso teste de carrinho, o código somou com peça em promoção."
+        ]
+      },
+      {
+        "heading": "Onde digitar o EMCASARM",
+        "paragraphs": [
+          "O desconto entra direto no carrinho, sem precisar abrir conta antes. No navegador, o caminho foi este:"
+        ],
+        "bullets": [
+          "**Escolha a peça e o tamanho.** Confira a tabela em centímetros antes de clicar, como explicamos no guia [se a Arm Fitness é boa](/reviews/arm-fitness-e-boa).",
+          "**Clique em Comprar e depois em Finalizar compra.** O aviso leva você ao carrinho do site oficial.",
+          "**Abra o Resumo da compra.** No carrinho, localize o campo “Cupom de desconto”.",
+          "**Digite EMCASARM e clique em Aplicar.** Confirme a mensagem “Cupom aplicado com sucesso!” e a linha “Descontos” com o botão “Remover cupom”.",
+          "**Só avance depois de conferir o total.** O segundo botão “Finalizar compra” abre a etapa de cadastro ou entrada na conta."
+        ],
+        "image": {
+          "src": "/images/reviews/arm-fitness/cupom-arm-fitness-carrinho-com-cupom.webp",
+          "alt": "Carrinho da Arm Fitness com o código EMCASARM aplicado na linha Descontos e frete grátis ativo para São Paulo.",
+          "caption": "Carrinho do site oficial com o código EMCASARM aplicado em “Descontos”. Print do teste no site.",
+          "objectFit": "contain",
+          "aspectRatio": 1.547,
+          "href": "https://www.armfitness.com.br/checkout/cart"
+        },
+        "postParagraphs": [
+          "O botão desta página abre a loja oficial, mas não aplica o código sozinho: digite EMCASARM no campo do carrinho. Veja também os detalhes resumidos na página do [cupom Arm Fitness](/cupons/arm-fitness)."
+        ]
+      },
+      {
+        "heading": "Quanto ele tira",
+        "paragraphs": [
+          "Em 1º de dezembro de 2026, testamos o EMCASARM em três carrinhos no site oficial, sem login e antes de concluir qualquer pedido. Nos três, o desconto foi de 5% sobre as peças:"
+        ],
+        "bullets": [
+          "**Carrinho 1 (R$ 79,90):** com uma [Legging Darkness preta](https://www.armfitness.com.br/calca-legging-darkness-preta) de preço cheio, o EMCASARM abateu R$ 4,00 e levou o subtotal a R$ 75,90.",
+          "**Carrinho 2 (R$ 168,90):** somando a legging ao [Top Faixa Alça Premium Amarelo Solar](https://www.armfitness.com.br/top-faixa-alca-premium-amarelo-solar) a R$ 89,00, o cupom tirou R$ 8,45 (total de R$ 160,45). Mesmo após aplicar o código, a mensagem da loja mostrava que faltavam R$ 30,10 para o frete grátis de R$ 199,00 — prova direta de que o cálculo da loja usou o valor dos produtos antes do cupom.",
+          "**Carrinho 3 (R$ 248,80):** com duas leggings e o top, o EMCASARM abateu R$ 12,44 (5%) e fechou os produtos em R$ 236,36, com frete grátis ativo para o CEP de São Paulo. Como esse carrinho permaneceu acima de R$ 199,00 mesmo com o desconto, esse terceiro exemplo não esclarece o que acontece quando o cupom derruba um subtotal de pouco acima de R$ 199,00 para baixo desse mínimo."
+        ],
+        "image": {
+          "src": "/images/reviews/arm-fitness/arm-fitness-legging-darkness-preta.webp",
+          "alt": "Legging Darkness preta da Arm Fitness em foto oficial da loja, usada na simulação do cupom no carrinho.",
+          "caption": "Legging Darkness preta, peça de R$ 79,90 testada com o código EMCASARM. Foto: Arm Fitness.",
+          "objectFit": "contain",
+          "aspectRatio": 0.769,
+          "href": "https://www.armfitness.com.br/calca-legging-darkness-preta"
+        }
+      },
+      {
+        "heading": "Soma com promoção",
+        "paragraphs": [
+          "No teste com duas e três peças, o Top Faixa Amarelo Solar estava listado em valor promocional de R$ 89,00 (com referência anterior de R$ 165,00 na página) dentro da campanha ativa na loja. O EMCASARM entrou normalmente sobre todo o subtotal e somou 5% adicionais sobre a peça remarcada.",
+          "Não testamos o código no aplicativo próprio, em caixas como Mystery Box ou Item Misterioso, em combos especiais nem acumulado com outro cupom no mesmo carrinho."
+        ]
+      },
+      {
+        "heading": "Frete e pagamento",
+        "paragraphs": [
+          "A loja informa frete grátis acima de R$ 199 em produtos para todo o Brasil. No carrinho de R$ 168,90 que testamos, o cálculo do mínimo considerou o subtotal antes do desconto; ainda assim, confira sempre a linha Entrega no resumo caso o cupom derrube um valor no limite desse piso. Abaixo de R$ 199, o frete muda conforme o CEP: na nossa simulação para São Paulo (apenas referência), apareceu entre R$ 10,75 e R$ 11,20, com prazo de 9 a 10 dias úteis contados após o despacho, cujo prazo médio informado pela loja é de 72 horas úteis.",
+          "Na [política de pagamento](https://www.armfitness.com.br/politica-de-pagamento) e nas opções do carrinho, o cartão (Visa, Mastercard, American Express, Hipercard e Elo) parcela em até 10x sem juros com parcela mínima de R$ 35, sem aceitar cartão internacional nem dois cartões na mesma compra. No Pix, a confirmação costuma ser imediata (ou em até 10 minutos) e, no carrinho testado, o valor exibido no Pix era igual ao do cartão.",
+          "Caso a roupa chegue pequena ou grande, a política prevê solicitação de troca ou devolução em até 7 dias após o recebimento, salvo exceções como o Item Misterioso — confira prazos completos e condições em [Arm Fitness é confiável](/reviews/arm-fitness-e-confiavel)."
+        ]
+      },
+      {
+        "heading": "Se o código não entrar",
+        "paragraphs": [
+          "Se o carrinho não aceitar o cupom, confira primeiro se você digitou EMCASARM em maiúsculas, sem espaços sobrando, no campo “Cupom de desconto” e clicou em “Aplicar” até aparecer “Cupom aplicado com sucesso!”.",
+          "Vale lembrar que aplicativo, combos especiais e itens sortidos ficaram fora do nosso teste de carrinho. Quem ainda não comprou na loja também pode conferir regras de cadastro e envio em [cupom Arm Fitness na primeira compra](/reviews/cupom-arm-fitness-primeira-compra)."
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Onde coloco o cupom na Arm Fitness? No carrinho, dentro da caixa “Resumo da compra”. Digite EMCASARM no campo “Cupom de desconto” e clique em “Aplicar” até surgir a linha “Descontos” antes de seguir para a etapa de entrada.",
+          "O cupom soma com peça em promoção? No nosso teste de carrinho no site oficial, sim: o EMCASARM aplicou 5% sobre a Legging Darkness de preço cheio e também sobre um top que estava em valor promocional na loja.",
+          "O cupom vale no aplicativo? Não testamos o EMCASARM no aplicativo da Arm Fitness. O teste com o código foi feito apenas no carrinho do site oficial pelo navegador.",
+          "A Arm Fitness tem frete grátis? A loja informa frete grátis para todo o Brasil acima de R$ 199 em produtos. No carrinho de R$ 168,90 que testamos, a mensagem ainda indicava faltarem R$ 30,10 mesmo após o cupom, mas confira a linha Entrega no resumo se o pedido cair abaixo desse piso.",
+          "O cupom funciona no Pix? No carrinho testado, o valor final mostrado para pagamento no Pix era o mesmo do cartão, mantendo o abatimento de 5% do código EMCASARM."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1620,
+    "slug": "cupom-arm-fitness-primeira-compra",
+    "locale": "pt",
+    "category": "cupons-como-usar",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "publishedAt": "1 de dezembro de 2026",
+    "publishedAtISO": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "draft": false,
+    "isNew": true,
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "coupon": "EMCASARM",
+    "affiliate": "arm-fitness",
+    "type": "Guia & Cupons",
+    "title": "Cupom Arm Fitness na primeira compra: 5% com EMCASARM",
+    "seoTitle": "Cupom Arm Fitness na primeira compra: 5% com EMCASARM",
+    "description": "Veja por que o cupom EMCASARM vale tanto na primeira compra quanto nos pedidos seguintes na Arm Fitness, além de frete grátis e troca antes de fechar o pedido.",
+    "metaDescription": "EMCASARM dá 5% OFF na Arm Fitness na primeira compra e nas seguintes, no site oficial. Veja como funciona o desconto, cadastro, frete grátis e troca.",
+    "image": "/images/reviews/arm-fitness/cupom-arm-fitness-primeira-compra-capa.webp",
+    "imageAlt": "Conjunto fitness açaí e conjunto preto com short da Arm Fitness em fotos oficiais. A capa exibe o logo Arm Fitness e a chamada 5% na primeira compra e nas próximas com EMCASARM.",
+    "cta": {
+      "text": "Abra a Arm Fitness pelo botão, aplique o código EMCASARM em “Cupom de desconto” no carrinho e conclua seu cadastro na etapa seguinte.",
+      "label": "Ir para a Arm Fitness",
+      "url": "https://www.armfitness.com.br/",
+      "sponsored": true
+    },
+    "editorialNote": "Teste feito no carrinho do site oficial da Arm Fitness, sem concluir compra. Ninguém da equipe vestiu as peças. Podemos receber comissão pelo cupom EMCASARM.",
+    "relatedArticles": [
+      {
+        "slug": "cupom-arm-fitness-como-usar"
+      },
+      {
+        "slug": "arm-fitness-e-confiavel"
+      },
+      {
+        "slug": "arm-fitness-e-boa"
+      }
+    ],
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "Sim, o cupom EMCASARM dá 5% de desconto na primeira compra na Arm Fitness e também vale nas compras seguintes no site oficial. Você pode aplicar o código no campo “Cupom de desconto” do carrinho e conferir o desconto antes de entrar ou criar uma conta."
+        ]
+      },
+      {
+        "heading": "Vale na primeira compra? E depois?",
+        "paragraphs": [
+          "O EMCASARM aplica os mesmos 5% de desconto tanto para clientes novos quanto para quem já comprou na Arm Fitness, funcionando diretamente sobre as peças elegíveis no carrinho do site oficial.",
+          "Em 1º de dezembro de 2026, aplicamos o EMCASARM no carrinho sem login e ele abateu 5% sobre os produtos elegíveis testados: R$ 4,00 em R$ 79,90, R$ 8,45 em R$ 168,90 e R$ 12,44 em R$ 248,80 (total de R$ 236,36). Você pode conferir o resumo ativo da oferta na página do [cupom Arm Fitness](/cupons/arm-fitness)."
+        ]
+      },
+      {
+        "heading": "O que muda no primeiro pedido",
+        "paragraphs": [
+          "A etapa de identificação aparece só depois que o desconto já está visível no carrinho. Segundo a página Como comprar da loja, quem é cliente novo clica em “CADASTRE-SE” no topo para preencher seus dados, enquanto quem já tem conta informa e-mail e senha em “ENTRAR” antes do pagamento.",
+          "Para o frete, a loja informa gratuidade acima de R$ 199 em produtos para todo o Brasil. No carrinho de R$ 168,90 testado, mesmo com o EMCASARM aplicado (R$ 160,45), o aviso continuou mostrando faltarem R$ 30,10 para atingir o frete grátis; já no teste de R$ 248,80 (R$ 236,36 com desconto), o total permaneceu acima de R$ 199,00, então confira a linha Entrega se o seu pedido ficar perto desse mínimo.",
+          "A marca também informa prazo médio de 72 horas úteis para despachar após a confirmação do pagamento, e o prazo da transportadora ou dos Correios começa a contar depois do despacho."
+        ],
+        "image": {
+          "src": "/images/reviews/arm-fitness/arm-fitness-top-basico-elite.webp",
+          "alt": "Top Feminino Fitness Básico Elite verde da Arm Fitness em foto oficial da loja.",
+          "caption": "Top Feminino Fitness Básico Elite, opção de entrada para estrear pedido no site oficial. Foto: Arm Fitness.",
+          "objectFit": "contain",
+          "aspectRatio": 0.769,
+          "href": "https://www.armfitness.com.br/top-feminino-fitness-basico-fly-t01elti"
+        }
+      },
+      {
+        "heading": "Como escolher o tamanho e pedir troca",
+        "paragraphs": [
+          "Antes de escolher P, M ou G pela primeira vez, confira as medidas em centímetros na página do produto e entenda as três regras de troca informadas na política da marca:",
+          "A loja exige pedido em até 7 dias após o recebimento pelo portal [armfitness.troque.app.br](https://armfitness.troque.app.br/) ou e-mail, com peça nova, sem uso nem lavagem e com a etiqueta afixada — itens com odor, sinal de uso, sem etiqueta ou da opção Item Misterioso não têm troca por gosto, e conjuntos exigem envio completo.",
+          "O frete da troca é pago pela Arm Fitness via código dos Correios, gerando novo pedido ou vale-troca após análise. Em devoluções, a política escrita fala em estorno em até 7 dias depois do recebimento na loja (podendo levar até 60 dias para aparecer na fatura do cartão, enquanto o portal exibe até 10 dias úteis para reembolso). Regras completas e CNPJ estão em [Arm Fitness é confiável](/reviews/arm-fitness-e-confiavel)."
+        ]
+      },
+      {
+        "heading": "Como aplicar",
+        "paragraphs": [
+          "Para ativar o desconto, selecione o tamanho, clique em “Comprar” e em “Finalizar compra” para abrir o carrinho, digite EMCASARM em “Cupom de desconto” e confirme em “Aplicar” até ver “Cupom aplicado com sucesso!” e a linha “Descontos”.",
+          "O passo a passo completo com print do carrinho, simulação por CEP e formas de pagamento está em [como usar o cupom da Arm Fitness](/reviews/cupom-arm-fitness-como-usar)."
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Tem cupom de primeira compra na Arm Fitness? Sim, o código EMCASARM vale na primeira compra e dá 5% de desconto no site oficial, aplicado diretamente no campo “Cupom de desconto” do carrinho.",
+          "O cupom vale para quem já comprou? Sim. O EMCASARM aplica os mesmos 5% de desconto para clientes novos e recorrentes no site oficial.",
+          "Preciso de cadastro para usar o EMCASARM? Você digita e confere o desconto do EMCASARM no carrinho ainda antes do cadastro. A tela de registro (CADASTRE-SE) ou acesso (ENTRAR) vem logo depois, antes de finalizar o pagamento.",
+          "A Arm Fitness tem frete grátis na primeira compra? A regra de frete grátis acima de R$ 199 em produtos vale igualmente para o primeiro pedido e para os seguintes. No carrinho de R$ 168,90 testado, o site seguiu informando faltarem R$ 30,10 mesmo após o cupom, mas confira sempre a linha Entrega no carrinho."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1621,
+    "slug": "arm-fitness-e-boa",
+    "locale": "pt",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "publishedAt": "1 de dezembro de 2026",
+    "publishedAtISO": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "draft": false,
+    "isNew": true,
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "coupon": "EMCASARM",
+    "affiliate": "arm-fitness",
+    "type": "Guia de Marca",
+    "title": "Arm Fitness é boa? Tecidos das fichas, medidas em cm e preços",
+    "seoTitle": "Arm Fitness é boa? Tecidos, medidas e preços",
+    "description": "Veja para quem a Arm Fitness vale a pena, o que dizem as fichas de composição, a tabela de medidas em cm, os preços por linha e a política de trocas.",
+    "metaDescription": "Arm Fitness é boa? Com o código EMCASARM você ganha 5% OFF no site oficial. Veja tecidos das fichas, tabelas em cm, preços de linha e política de troca.",
+    "image": "/images/reviews/arm-fitness/arm-fitness-e-boa-capa.webp",
+    "imageAlt": "Conjunto fitness básico elite verde oliva e macaquinho preto espresso da Arm Fitness em fotos oficiais. A capa exibe o logo Arm Fitness e a chamada Arm Fitness é boa?",
+    "cta": {
+      "text": "Se as medidas em centímetros atendem ao que você procura, abra o site oficial pelo botão e digite EMCASARM em “Cupom de desconto” no carrinho.",
+      "label": "Ir para a Arm Fitness",
+      "url": "https://www.armfitness.com.br/",
+      "sponsored": true
+    },
+    "editorialNote": "Feito com as fichas técnicas dos produtos e as políticas da Arm Fitness, sem uso das peças. Podemos receber comissão pelo cupom EMCASARM.",
+    "relatedArticles": [
+      {
+        "slug": "arm-fitness-e-confiavel"
+      },
+      {
+        "slug": "arm-fitness-reclame-aqui-nota-reputacao"
+      },
+      {
+        "slug": "cupom-arm-fitness-como-usar"
+      },
+      {
+        "slug": "presente-de-natal-fitness-feminino-arm-fitness"
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "Você procura legging, top, short ou conjunto de treino e quer conferir composição e medidas em centímetros na ficha.",
+        "Suas medidas de busto, cintura e quadril entram nas faixas P, M ou G publicadas para a linha escolhida.",
+        "Você aceita compra on-line com prazo médio de 72 horas úteis para despacho e troca em até 7 dias com etiqueta intacta."
+      ],
+      "skipIf": [
+        "O modelo desejado não mostra tabela estática em centímetros na página, exibindo apenas provador virtual.",
+        "Suas medidas ficam fora da grade P a G publicada para a peça ou para a tabela de macacões.",
+        "Você tem urgência de prazo, já que atraso na entrega lidera as reclamações registradas no Reclame Aqui."
+      ]
+    },
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "A Arm Fitness publica a composição e as medidas em centímetros das peças consultadas. A grade muda conforme o modelo: a legging Básica Elite e o macaquinho Espresso, por exemplo, têm tabelas diferentes. Não vestimos as roupas, então tecido e compressão aqui reproduzem as fichas oficiais. Use o código EMCASARM para 5% OFF."
+        ]
+      },
+      {
+        "heading": "O que a Arm Fitness vende",
+        "paragraphs": [
+          "A Arm Fitness atua como marca brasileira de moda fitness feminina com loja própria em [armfitness.com.br](https://www.armfitness.com.br/), reunindo [leggings](https://www.armfitness.com.br/feminino/legging), [tops](https://www.armfitness.com.br/feminino/tops), shorts e [conjuntos](https://www.armfitness.com.br/feminino/conjuntos), além de macaquinhos, macacões longos, vestidos esportivos e jaquetas bomber.",
+          "Todas as composições, descrições de tecido, faixas em centímetros e preços deste guia reproduzem as fichas consultadas em 1º de dezembro de 2026 no site oficial."
+        ]
+      },
+      {
+        "heading": "Do que as peças são feitas, pela ficha",
+        "paragraphs": [
+          "A composição muda conforme a linha da Arm Fitness, por isso vale abrir a ficha do modelo escolhido antes de comprar. Enquanto a linha regular Darkness e Elite usa poliéster com elastano na peça principal, linhas de vestido, macacão, jaqueta e conjuntos específicos trazem poliamida."
+        ],
+        "comparisonTable": {
+          "caption": "Amostra de cinco peças de preço cheio lidas no site oficial. A composição segue a descrição da própria ficha.",
+          "headers": [
+            "Peça",
+            "Preço de tabela",
+            "Composição na ficha",
+            "Medidas da modelo na ficha"
+          ],
+          "rows": [
+            [
+              "[Legging Feminina Fitness Básica Elite](https://www.armfitness.com.br/legging-feminina-fitness-basica-elite)",
+              "R$ 99,90",
+              "85% poliéster, 15% elastano",
+              "Busto 79 cm, cintura 61 cm, quadril 89 cm"
+            ],
+            [
+              "[Calça Legging com Bolso Compact Preta](https://www.armfitness.com.br/calca-legging-com-bolso-compact-preta-new-collection)",
+              "R$ 79,90",
+              "85% poliéster, 15% elastano",
+              "Tabela padrão P, M e G"
+            ],
+            [
+              "[Short Feminino Fitness Açaí](https://www.armfitness.com.br/short-feminino-fitness-acai)",
+              "R$ 79,90",
+              "85% poliéster, 15% elastano",
+              "Busto 82 cm, cintura 61 cm, quadril 92 cm"
+            ],
+            [
+              "[Conjunto Feminino Fitness Short + Top Terracota](https://www.armfitness.com.br/conjunto-feminino-fitness-short-top-terracota)",
+              "R$ 109,00",
+              "85% poliéster, 15% elastano (short e top)",
+              "Tabela padrão P, M e G"
+            ],
+            [
+              "[Top Marinho de Alça](https://www.armfitness.com.br/top-marinho-de-alca)",
+              "R$ 59,90",
+              "85% poliéster, 15% elastano; forro 90% poliamida e 10% elastano",
+              "Tabela padrão P, M e G"
+            ]
+          ]
+        },
+        "image": {
+          "src": "/images/reviews/arm-fitness/arm-fitness-legging-basica-elite.webp",
+          "alt": "Legging Feminina Fitness Básica Elite verde em foto oficial da Arm Fitness.",
+          "caption": "Legging Feminina Fitness Básica Elite (R$ 99,90 na consulta): composição informada de 85% poliéster e 15% elastano. Foto: Arm Fitness.",
+          "objectFit": "contain",
+          "aspectRatio": 0.769,
+          "href": "https://www.armfitness.com.br/legging-feminina-fitness-basica-elite"
+        }
+      },
+      {
+        "heading": "Compressão e transparência, como a loja descreve",
+        "paragraphs": [
+          "Na ficha da [Legging Feminina Fitness Básica Elite](https://www.armfitness.com.br/legging-feminina-fitness-basica-elite) (R$ 99,90), a loja informa “alta compressão”, “modela o corpo”, “avesso digitalizado” e “zero transparência”. Já na ficha da [Legging Darkness preta](https://www.armfitness.com.br/calca-legging-darkness-preta) (R$ 79,90), a marca informa “Proteção UV50+”, “Tecnologia Dry”, “Tecido Premium Zero Transparência” e compressão alta.",
+          "Como nossa equipe não vestiu nem testou as peças na prática, inclusive em agachamento, todas essas características devem ser lidas apenas como descrições técnicas da ficha de cada modelo."
+        ],
+        "image": {
+          "src": "/images/reviews/arm-fitness/arm-fitness-conjunto-terracota.webp",
+          "alt": "Conjunto Feminino Fitness Short + Top Terracota da Arm Fitness em foto oficial da loja.",
+          "caption": "Conjunto Short + Top Terracota (R$ 109,00): short e top em 85% poliéster e 15% elastano na ficha. Foto: Arm Fitness.",
+          "objectFit": "contain",
+          "aspectRatio": 0.769,
+          "href": "https://www.armfitness.com.br/conjunto-feminino-fitness-short-top-terracota"
+        }
+      },
+      {
+        "heading": "Tabela de medidas: faixas, não um número",
+        "paragraphs": [
+          "As fichas publicam medidas por faixa em centímetros, e não por número único. Na linha regular de leggings, tops, shorts e conjuntos, a grade padrão aparece assim:"
+        ],
+        "bullets": [
+          "**P (36 a 38):** busto de 77 a 88 cm, cintura de 62 a 70 cm e quadril de 90 a 98 cm.",
+          "**M (38 a 40):** busto de 88 a 99 cm, cintura de 70 a 78 cm e quadril de 98 a 106 cm.",
+          "**G (40 a 42):** busto de 99 a 110 cm, cintura de 78 a 86 cm e quadril de 106 a 114 cm."
+        ],
+        "postParagraphs": [
+          "Atenção porque peças inteiras usam outra grade: no [Macaquinho Preto Espresso](https://www.armfitness.com.br/macaquinho-preto-expresso) e no [Macacão Fitness Alça Larga Poliamida Canelado Preto](https://www.armfitness.com.br/macacao-fitness-alca-larga-poliamida-canelado-preto) (R$ 308,00), a tabela vai a 80 a 88 cm de busto, 64 a 72 cm de cintura e 90 a 96 cm de quadril no P; 88 a 98, 72 a 82 e 96 a 104 cm no M; e 98 a 108, 82 a 88 e 104 a 112 cm no G. Sobre o caimento vertical, a loja informa na ficha do macaquinho e de kits da linha: “Nossas peças são compridas e se assentam muito bem a variadas alturas, tanto se você possui 1,50 ou 1,80.” Mesmo assim, não use altura isolada como critério de tamanho.",
+          "Em peças avulsas da linha PowerSlim sem tabela estática na descrição, o site exibe apenas o botão “Descobrir meu tamanho”."
+        ]
+      },
+      {
+        "heading": "Preço de tabela por linha",
+        "paragraphs": [
+          "Considerando apenas os produtos com preço cheio na consulta de catálogo (sem marcações temporárias), as faixas por categoria ficaram assim: leggings de R$ 79,90 a cerca de R$ 219,00 (mediana próxima de R$ 100,00); tops de R$ 59,90 a R$ 169,00; shorts de R$ 59,90 a R$ 209,00; e conjuntos a partir de R$ 109,00."
+        ],
+        "image": {
+          "src": "/images/reviews/arm-fitness/arm-fitness-top-marinho-alca.webp",
+          "alt": "Top Marinho de Alça da Arm Fitness em foto oficial da loja.",
+          "caption": "Top Marinho de Alça (R$ 59,90), com forro em poliamida e elastano descrito na página do produto. Foto: Arm Fitness.",
+          "objectFit": "contain",
+          "aspectRatio": 0.769,
+          "href": "https://www.armfitness.com.br/top-marinho-de-alca"
+        }
+      },
+      {
+        "heading": "Peças com preço de campanha",
+        "paragraphs": [
+          "Durante a consulta, cerca de 56 entre 380 páginas de produto do catálogo exibiam valor promocional temporário de campanha. Deixamos esses modelos fora das tabelas e recomendações deste guia para não ancorar o custo em promoções passageiras, que também podem seguir regras próprias de troca descritas na loja."
+        ]
+      },
+      {
+        "heading": "Combinações pelas fichas e fotos oficiais",
+        "paragraphs": [
+          "Abaixo estão combinações montadas exclusivamente com base nas descrições técnicas e fotos oficiais de três peças de preço cheio:"
+        ],
+        "styling": {
+          "layout": "tabs",
+          "items": [
+            {
+              "piece": "Legging Feminina Fitness Básica Elite",
+              "url": "https://www.armfitness.com.br/legging-feminina-fitness-basica-elite",
+              "howTo": "Nas fotos oficiais, a legging de 85% poliéster e 15% elastano aparece em look monocromático com o top coordenado da mesma cor ou contrastada com tops neutros, destacando o cós alto descrito na ficha.",
+              "occasion": "Treinos de musculação e exercícios funcionais em academia.",
+              "pairsWith": [
+                {
+                  "label": "Top Marinho de Alça",
+                  "url": "https://www.armfitness.com.br/top-marinho-de-alca"
+                },
+                {
+                  "label": "tênis neutro de treino"
+                }
+              ]
+            },
+            {
+              "piece": "Top Feminino Fitness Básico Elite",
+              "url": "https://www.armfitness.com.br/top-feminino-fitness-basico-fly-t01elti",
+              "howTo": "Na página da marca, o top básico de alça e forro em 90% poliamida com 10% elastano é combinado a leggings e shorts de cintura alta da própria coleção regular.",
+              "occasion": "Rotina de treino indoor e uso sob regatas abertas.",
+              "pairsWith": [
+                {
+                  "label": "Legging Darkness preta",
+                  "url": "https://www.armfitness.com.br/calca-legging-darkness-preta"
+                },
+                {
+                  "label": "Short Feminino Fitness Açaí",
+                  "url": "https://www.armfitness.com.br/short-feminino-fitness-acai"
+                }
+              ]
+            },
+            {
+              "piece": "Short Feminino Fitness Açaí",
+              "url": "https://www.armfitness.com.br/short-feminino-fitness-acai",
+              "howTo": "Nas imagens oficiais, o short em 85% poliéster e 15% elastano aparece coordenado ao top da mesma linha ou com tops básicos escuros e meia esportiva aparente.",
+              "occasion": "Treinos em dias quentes, corrida leve e uso casual esportivo.",
+              "pairsWith": [
+                {
+                  "label": "Top Feminino Fitness Básico Elite",
+                  "url": "https://www.armfitness.com.br/top-feminino-fitness-basico-fly-t01elti"
+                },
+                {
+                  "label": "tênis esportivo"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "heading": "Troca antes de fechar o pedido",
+        "paragraphs": [
+          "Se o tamanho comprado não servir, a Arm Fitness aceita solicitação de troca ou devolução em até 7 dias corridos após o recebimento com a peça nova e etiqueta afixada — confira o passo a passo de postagem, estorno e exceções no guia [se a Arm Fitness é confiável](/reviews/arm-fitness-e-confiavel), além do histórico de entregas (onde atraso aparece como a queixa mais frequente) na análise da [Arm Fitness no Reclame Aqui](/reviews/arm-fitness-reclame-aqui-nota-reputacao)."
+        ]
+      },
+      {
+        "heading": "Onde aplicar o cupom Arm Fitness",
+        "paragraphs": [
+          "Para pagar 5% a menos nos itens elegíveis do site oficial, digite EMCASARM no campo “Cupom de desconto” dentro do carrinho — veja regras resumidas na página do [cupom Arm Fitness](/cupons/arm-fitness)."
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "A Arm Fitness é boa para academia? As fichas descrevem peças de treino em poliéster ou poliamida com elastano, com indicações de compressão e proteção informadas pela própria marca. Como não usamos os produtos, toda referência aqui vem das páginas oficiais.",
+          "A legging da Arm Fitness é transparente? A loja informa expressões como “zero transparência” e “avesso digitalizado” nas descrições de linhas como Básica Elite e Darkness, embora nossa equipe não tenha realizado teste físico com as peças.",
+          "Como escolho o tamanho na Arm Fitness? Meça busto, cintura e quadril e compare com a tabela em centímetros da peça desejada. A linha básica segue grade P, M e G própria, enquanto macacão e macaquinho têm outra tabela.",
+          "A Arm Fitness vende macaquinho? Sim, além de macaquinho há opções de macacão longo em poliamida canelada no catálogo, com faixas de medidas específicas na descrição.",
+          "Onde ver a composição de uma peça? Abra a página individual do produto no site oficial da Arm Fitness para conferir os percentuais exatos do tecido principal e do forro."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1622,
+    "slug": "arm-fitness-reclame-aqui-nota-reputacao",
+    "locale": "pt",
+    "category": "confianca-reputacao",
+    "reviewKind": "editorial",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "publishedAt": "1 de dezembro de 2026",
+    "publishedAtISO": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "draft": false,
+    "isNew": true,
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "coupon": "EMCASARM",
+    "affiliate": "arm-fitness",
+    "type": "Análise de Reputação",
+    "title": "Arm Fitness no Reclame Aqui: nota 9,2, RA1000 e queixas",
+    "seoTitle": "Arm Fitness no Reclame Aqui: nota e reclamações",
+    "description": "Análise da Arm Fitness no Reclame Aqui: reputação Ótima e RA1000, histórico mensal, principais reclamações, posição da loja e canais antes de abrir queixa.",
+    "metaDescription": "Na Arm Fitness, o código EMCASARM dá 5% OFF. Antes de comprar, veja a nota no Reclame Aqui, as queixas por atraso na entrega e os índices de solução.",
+    "image": "/images/reviews/arm-fitness/arm-fitness-reclame-aqui-nota-reputacao-capa.webp",
+    "imageAlt": "Modelos com conjuntos fitness roxo tanino e avelã da Arm Fitness ao lado do cartão oficial do perfil no Reclame Aqui com Reputação Ótima e Empresa Verificada.",
+    "cta": {
+      "text": "Se você já avaliou os prazos de envio e quer comprar no site oficial, acesse pelo botão e aplique EMCASARM no campo “Cupom de desconto” do carrinho.",
+      "label": "Ir para a Arm Fitness",
+      "url": "https://www.armfitness.com.br/",
+      "sponsored": true
+    },
+    "editorialNote": "Feito com os dados públicos do perfil oficial no Reclame Aqui e as políticas da Arm Fitness, sem compra nem uso das peças. Podemos receber comissão pelo cupom EMCASARM.",
+    "relatedArticles": [
+      {
+        "slug": "arm-fitness-e-confiavel"
+      },
+      {
+        "slug": "arm-fitness-e-boa"
+      },
+      {
+        "slug": "cupom-arm-fitness-como-usar"
+      },
+      {
+        "slug": "cupom-arm-fitness-primeira-compra"
+      }
+    ],
+    "bodyDatesReason": "reclame-aqui",
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "A Arm Fitness tem reputação Ótima no Reclame Aqui (nota 9,2 em seis meses) e RA1000 em doze meses (nota 9,3). De junho a novembro, o portal registrou 96 reclamações: entre as 56 avaliadas, 98,2% foram consideradas resolvidas pelos consumidores, e 13 aguardavam resposta. Atraso na entrega lidera as queixas."
+        ]
+      },
+      {
+        "heading": "A nota em números",
+        "paragraphs": [
+          "Os números abaixo vêm da leitura feita em 1º de dezembro de 2026 no perfil público oficial da Arm Fitness no Reclame Aqui. A tabela compara as duas janelas principais exibidas pelo portal."
+        ],
+        "image": {
+          "src": "/images/reviews/arm-fitness/arm-fitness-reclame-aqui-perfil.webp",
+          "alt": "Cabeçalho oficial do perfil Arm Fitness no Reclame Aqui com selos de Reputação Ótima e Empresa Verificada.",
+          "caption": "Perfil oficial verificado da Arm Fitness no Reclame Aqui. Imagem: captura da página pública.",
+          "objectFit": "contain",
+          "aspectRatio": 2.615,
+          "href": "https://www.reclameaqui.com.br/empresa/arm-fitness/"
+        },
+        "comparisonTable": {
+          "caption": "Indicadores da Arm Fitness no Reclame Aqui nos recortes de 6 meses (01/06 a 30/11/2026) e 12 meses (01/12/2025 a 30/11/2026).",
+          "headers": [
+            "Indicador",
+            "Últimos 6 meses",
+            "Últimos 12 meses"
+          ],
+          "rows": [
+            [
+              "Reputação",
+              "Ótima",
+              "RA1000"
+            ],
+            [
+              "Nota média",
+              "9,2 / 10",
+              "9,3 / 10"
+            ],
+            [
+              "Reclamações recebidas",
+              "96",
+              "191"
+            ],
+            [
+              "Respondidas",
+              "86,5%",
+              "93,2%"
+            ],
+            [
+              "Aguardando resposta",
+              "13",
+              "13"
+            ],
+            [
+              "Índice de solução (entre as avaliadas)",
+              "98,2%",
+              "98,4%"
+            ],
+            [
+              "Voltariam a fazer negócio",
+              "92,9%",
+              "92,1%"
+            ],
+            [
+              "Avaliações recebidas",
+              "56",
+              "126"
+            ],
+            [
+              "Nota do consumidor",
+              "8,88",
+              "8,79"
+            ],
+            [
+              "Tempo médio de resposta",
+              "6 dias e 11 horas",
+              "8 dias e 17 horas"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Como a nota mudou",
+        "paragraphs": [
+          "No histórico mensal dos últimos seis meses exibido no perfil, a Arm Fitness sustentou o selo RA1000 de junho a outubro e passou à reputação Ótima em novembro. A mesma página exibe ainda o selo de melhores empresas para o consumidor em Moda Fitness e Esportiva, com o primeiro lugar nessa categoria."
+        ]
+      },
+      {
+        "heading": "O que mais gera reclamação",
+        "paragraphs": [
+          "Atraso na entrega foi a queixa mais frequente no recorte geral de até três anos do portal, concentrando 33,9% das reclamações categorizadas. Em seguida aparecem Moda Feminina como categoria principal (33,33%) e Moda Fitness como produto mais citado (39,6%).",
+          "Nos dois recortes da tabela, os índices de solução de 98,2% (seis meses) e 98,4% (doze meses) são calculados sobre as 56 e as 126 reclamações avaliadas pelos consumidores — não sobre o total recebido no período — enquanto o tempo médio de resposta supera seis dias e 13 registros aguardavam retorno na consulta."
+        ]
+      },
+      {
+        "heading": "Os dois lados da nota",
+        "paragraphs": [
+          "Na [política de entrega](https://www.armfitness.com.br/politica-de-entrega), a loja informa prazo médio de 72 horas úteis para despachar após a confirmação do pagamento, e o prazo de transporte passa a contar depois do despacho (pedidos em fim de semana ou feriado entram nas 72 horas úteis seguintes). Na troca ou devolução, a solicitação deve ocorrer em até 7 dias do recebimento com etiqueta intacta; itens como o Item Misterioso não têm troca por preferência, e compras na campanha Arm Friday geram voucher na troca e reembolso no valor promocional.",
+          "Já no seu próprio site, em uma página dedicada ao Reclame Aqui, a loja informa expressões como “100% confiável”, “mais de 10 mil visualizações” e baixo índice de ocorrências. Por aqui, registramos essas frases apenas como posicionamento da marca, mantendo os números públicos do portal como referência objetiva."
+        ]
+      },
+      {
+        "heading": "Qual perfil é a Arm Fitness",
+        "paragraphs": [
+          "Só existe uma página oficial da empresa no portal: [arm-fitness no Reclame Aqui](https://www.reclameaqui.com.br/empresa/arm-fitness/), identificada com o selo Empresa Verificada, categoria Moda - E-commerce - Moda, quatro anos de cadastro e CNPJ 30.844.523/0001-85.",
+          "Ao buscar pelo nome no site, aparecem outras 49 empresas homônimas ou parecidas (como Army Fitness, AM Fitness e Air Fitness), nenhuma delas vinculada à fabricante catarinense — sempre confirme o CNPJ antes de consultar histórico ou abrir chamado."
+        ]
+      },
+      {
+        "heading": "Como evitar dor de cabeça",
+        "paragraphs": [
+          "Antes de fechar pedido, some o prazo médio de 72 horas úteis para despachar aos dias úteis de transporte exibidos no carrinho, principalmente antes de datas comemorativas. Confira também as medidas em centímetros para evitar devoluções e revise o endereço de entrega, pois pacote retornado gera novo custo de envio.",
+          "Para ver o CNPJ completo, situação fiscal, condições de reembolso e regras de campanhas como o Item Misterioso e a Arm Friday, leia o dossiê [Arm Fitness é confiável](/reviews/arm-fitness-e-confiavel)."
+        ]
+      },
+      {
+        "heading": "Se der problema",
+        "paragraphs": [
+          "Se precisar trocar tamanho ou devolver dentro dos 7 dias após a entrega, inicie o chamado diretamente pelo portal [armfitness.troque.app.br](https://armfitness.troque.app.br/) ou pelo e-mail de suporte da loja, mantendo a peça sem uso e com etiqueta. Para atraso no envio ou dúvida de rastreio, o perfil no Reclame Aqui indica atendimento oficial por WhatsApp de segunda a sexta, das 8h às 16h30, além do e-mail — só depois de tentar o canal da marca vale registrar no perfil verificado do Reclame Aqui.",
+          "Caso decida seguir para compra no site oficial depois da consulta, o código EMCASARM dá 5% OFF no carrinho para cliente novo e antigo — confira as condições na página de [cupom Arm Fitness](/cupons/arm-fitness)."
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "A Arm Fitness é confiável no Reclame Aqui? O perfil verificado da marca exibe reputação Ótima nos últimos seis meses (nota 9,2) e selo RA1000 no recorte de doze meses (nota 9,3), embora atraso na entrega seja a principal queixa listada.",
+          "A Arm Fitness responde as reclamações? Sim: o índice de resposta é de 86,5% em seis meses e 93,2% em doze meses, com média entre seis e oito dias para retorno e treze ocorrências aguardando resposta no levantamento.",
+          "O que fazer se o pedido da Arm Fitness não chegou? Consulte o código de rastreio enviado por e-mail e acione o atendimento oficial da loja por e-mail ou WhatsApp. Se não houver solução, abra queixa no perfil verificado conferindo o CNPJ 30.844.523/0001-85.",
+          "A Arm Fitness devolve o dinheiro? Pela política da loja, devoluções pedidas em até 7 dias do recebimento, com peça nova e etiqueta intacta, recebem estorno no cartão ou Pix seguindo os prazos da política publicada."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1623,
+    "slug": "arm-fitness-e-confiavel",
+    "locale": "pt",
+    "category": "confianca-reputacao",
+    "reviewKind": "editorial",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "publishedAt": "1 de dezembro de 2026",
+    "publishedAtISO": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "draft": false,
+    "isNew": true,
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "coupon": "EMCASARM",
+    "affiliate": "arm-fitness",
+    "type": "Editorial",
+    "title": "Arm Fitness é confiável? CNPJ, entrega e regras de troca",
+    "seoTitle": "Arm Fitness é confiável? CNPJ, entrega e troca",
+    "description": "Dados cadastrais da Arm Fitness em Gaspar (SC), prazos de despacho e entrega, rastreamento, regras de troca, reembolso e formas de pagamento no site oficial.",
+    "metaDescription": "Com o código EMCASARM você ganha 5% OFF na Arm Fitness. Veja CNPJ ativo em Gaspar (SC), prazos de entrega, rastreio, reembolso e regras de troca.",
+    "image": "/images/reviews/arm-fitness/arm-fitness-e-confiavel-capa.webp",
+    "imageAlt": "Conjuntos fitness azul marinho e verde matcha da Arm Fitness em fotos oficiais. A capa traz o logo Arm Fitness, a pergunta Arm Fitness é confiável? e os selos Reputação Ótima e Empresa Verificada no Reclame Aqui.",
+    "cta": {
+      "text": "Conferiu os dados cadastrais e as políticas de entrega e troca? Abra o site oficial pelo botão e digite EMCASARM no campo “Cupom de desconto” no carrinho.",
+      "label": "Ir para a Arm Fitness",
+      "url": "https://www.armfitness.com.br/",
+      "sponsored": true
+    },
+    "editorialNote": "Feito com consultas cadastrais públicas e as políticas oficiais da Arm Fitness, sem compra nem uso das peças. Podemos receber comissão pelo cupom EMCASARM.",
+    "relatedArticles": [
+      {
+        "slug": "arm-fitness-reclame-aqui-nota-reputacao"
+      },
+      {
+        "slug": "arm-fitness-e-boa"
+      },
+      {
+        "slug": "cupom-arm-fitness-como-usar"
+      }
+    ],
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "A Arm Fitness é uma empresa ativa desde 2018, em Gaspar (SC), com CNPJ confirmado em base pública. A loja informa prazo médio de 72 horas úteis para despachar após a confirmação do pagamento, e a troca vale se pedida em 7 dias da entrega. Não compramos nem vestimos as peças."
+        ]
+      },
+      {
+        "heading": "De quem é a empresa",
+        "paragraphs": [
+          "A operação pertence à razão social Arm Fitness Confeccoes Ltda, nome fantasia Arm Fitness, registrada sob o CNPJ 30.844.523/0001-85 — o mesmo número aparece visível no rodapé do [site oficial](https://www.armfitness.com.br/).",
+          "Nas consultas públicas realizadas em 1º de dezembro de 2026 nas bases publica.cnpj.ws e open.cnpja.com, o cadastro figura com situação Ativa desde 3 de julho de 2018 em Gaspar (SC), atuando na confecção de peças do vestuário com dois sócios registrados. A empresa foi desenquadrada do MEI em 2021 e saiu do Simples Nacional em 2023. Para conferência direta no dia do pedido, o leitor pode validar o CNPJ no portal da Receita Federal."
+        ]
+      },
+      {
+        "heading": "Site e canais",
+        "paragraphs": [
+          "As vendas ocorrem no domínio armfitness.com.br com certificado HTTPS na plataforma Magazord. No código do site oficial, o atendimento aparece informado para dias úteis, das 9h às 12h e das 13h30 às 16h30, por e-mail e WhatsApp oficial, além de páginas no Instagram e Facebook e aplicativos na Google Play e App Store.",
+          "O link “Quem Somos” do rodapé direciona para a página institucional sobre a marca, onde a loja informa mais de 100 mil pedidos entregues e mais de 500 mil peças produzidas — afirmação autodeclarada pela própria empresa em sua página institucional."
+        ],
+        "image": {
+          "src": "/images/reviews/arm-fitness/arm-fitness-kit-2-conjuntos-elite-darkness.webp",
+          "alt": "Kit 2 Conjuntos Elite + Darkness da Arm Fitness em foto oficial da loja.",
+          "caption": "Kit 2 Conjuntos Elite + Darkness: kits e conjuntos exigem envio completo para troca no portal. Foto: Arm Fitness.",
+          "objectFit": "contain",
+          "aspectRatio": 0.769,
+          "href": "https://www.armfitness.com.br/kit-conjuntos-legging-e-top-elite-darkness"
+        }
+      },
+      {
+        "heading": "Entrega",
+        "paragraphs": [
+          "A Arm Fitness informa frete grátis acima de R$ 199 em produtos para todo o Brasil (no teste do carrinho, contado antes do cupom). Abaixo desse limite, o valor muda conforme o CEP — numa simulação para São Paulo capital, ficou entre R$ 10,75 e R$ 11,20, com previsão de 9 a 10 dias úteis.",
+          "Pela [política de entrega](https://www.armfitness.com.br/politica-de-entrega), a loja informa prazo médio de 72 horas úteis para despachar após a confirmação do pagamento, por transportadora ou Correios. O prazo de transporte começa depois do despacho, e pedidos feitos no fim de semana ou feriado entram nas 72 horas úteis seguintes. Se o pacote voltar por endereço incorreto ou destinatário ausente, o reenvio é pago pelo cliente."
+        ]
+      },
+      {
+        "heading": "Rastreamento",
+        "paragraphs": [
+          "Após a postagem, o código de rastreio segue para o e-mail cadastrado e fica acessível na aba “Acompanhar meu pedido” no próprio site. Ao receber a encomenda, a política orienta recusar a entrega caso haja caixa violada, item faltando ou produto em desacordo com o pedido."
+        ]
+      },
+      {
+        "heading": "Troca, devolução e prazos de reembolso",
+        "paragraphs": [
+          "Pela [política de trocas e devoluções](https://www.armfitness.com.br/politica-de-trocas-e-devolucoes), você tem até 7 dias após o recebimento para pedir troca ou devolução pelo portal [armfitness.troque.app.br](https://armfitness.troque.app.br/) ou por e-mail. O texto da loja exige que a peça volte “nova, sem traço de uso ou lavagem, com a etiqueta intacta e afixada” — peças com odor, indício de uso ou sem etiqueta são recusadas.",
+          "Para conjuntos e kits, o portal de trocas determina literalmente: “Para troca desses itens é necessário a postagem do conjunto/kit completo.” O frete da troca é coberto pela loja via código de postagem dos Correios, gerando novo pedido ou vale-troca após conferência.",
+          "No caso de devolução com reembolso, a política escrita informa estorno no cartão ou Pix em até 7 dias depois de a loja receber a roupa, podendo o crédito levar até 60 dias para aparecer na fatura do cartão. Já a tela inicial do portal de trocas exibe prazos próprios de operação: análise em até 2 dias úteis, postagem em até 10 dias após aprovação, troca em até 7 dias úteis e reembolso em até 10 dias úteis, com logística reversa gratuita na primeira devolução do pedido."
+        ]
+      },
+      {
+        "heading": "Quando a troca não sai",
+        "paragraphs": [
+          "Passados 7 dias do recebimento, a política escrita diz que a aceitação fica a critério da loja. Além disso, a peça de opção Item Misterioso não tem troca nem devolução por preferência pessoal, salvo defeito de fabricação.",
+          "Vale redobrar atenção quando houver campanha promocional ativa no site: na [política Arm Friday](https://www.armfitness.com.br/politica-arm-friday), itens comprados na campanha geram apenas voucher no valor pago em caso de troca, sem substituição por produtos fora da promoção, e devoluções estornam o valor promocional pago."
+        ]
+      },
+      {
+        "heading": "Pagamento",
+        "paragraphs": [
+          "A loja aceita cartões Visa, Mastercard, American Express, Hipercard e Elo em até 10x sem juros, com parcela mínima de R$ 35, sem aceitar cartão internacional nem divisão em dois cartões. No Pix, a confirmação costuma ocorrer em instantes (até 10 minutos em casos pontuais) e, na simulação de carrinho, o preço final no Pix foi igual ao do cartão. Clientes logados ainda podem usar saldo de cashback ou vale-troca."
+        ]
+      },
+      {
+        "heading": "A reputação da loja no Reclame Aqui",
+        "paragraphs": [
+          "Na página institucional sobre reputação no próprio site, a marca afirma contar com selo de verificação e alto índice de satisfação — declarações tratadas aqui apenas como discurso da loja. Para consultar indicadores reais por período, histórico de evolução e queixas mais recorrentes, veja a análise completa da [Arm Fitness no Reclame Aqui](/reviews/arm-fitness-reclame-aqui-nota-reputacao)."
+        ]
+      },
+      {
+        "heading": "O que o leitor confere antes de pagar",
+        "bullets": [
+          "**Confirmar o CNPJ 30.844.523/0001-85** na consulta pública da Receita Federal antes de efetuar pagamentos altos.",
+          "**Reler a política de trocas e campanha no dia**, checando prazos, etiqueta intacta e se algum item do carrinho está sujeito a regra promocional de voucher.",
+          "**Conferir a linha “Descontos” e o valor do frete no carrinho**, lembrando que a gratuidade acima de R$ 199 foi calculada antes do cupom no teste."
+        ]
+      },
+      {
+        "heading": "Cupom no fim da compra",
+        "paragraphs": [
+          "Para economizar 5% nos itens elegíveis do site oficial, aplique o código EMCASARM no campo “Cupom de desconto” do carrinho. O passo a passo está em [como usar o cupom da Arm Fitness](/reviews/cupom-arm-fitness-como-usar) e na página do [cupom Arm Fitness](/cupons/arm-fitness)."
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Qual é o CNPJ da Arm Fitness? O CNPJ oficial é 30.844.523/0001-85, registrado sob a razão social Arm Fitness Confeccoes Ltda em Gaspar (SC), número também visível no rodapé do site.",
+          "A Arm Fitness é uma empresa ativa? Sim. As bases públicas consultadas nesta apuração apontam cadastro ativo e abertura registrada em 2018.",
+          "A Arm Fitness tem rastreamento? Sim. O acompanhamento fica disponível na aba “Acompanhar meu pedido” do site oficial e por código enviado ao seu e-mail após o despacho.",
+          "A Arm Fitness troca se não servir? Sim, desde que a solicitação saia em até 7 dias do recebimento pelo portal armfitness.troque.app.br ou e-mail e a peça volte nova, sem uso e com etiqueta intacta, respeitando regras de conjuntos completos e exceções de campanha.",
+          "Como funciona o reembolso? Na devolução aprovada, a loja estorna no cartão ou reembolsa via Pix em até 7 dias após receber o item (com até 60 dias na fatura do cartão segundo a política escrita; o portal informa até 10 dias úteis)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1624,
+    "slug": "presente-de-natal-fitness-feminino-arm-fitness",
+    "locale": "pt",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "publishedAt": "1 de dezembro de 2026",
+    "publishedAtISO": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "draft": false,
+    "isNew": true,
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "coupon": "EMCASARM",
+    "affiliate": "arm-fitness",
+    "type": "Guia de Presentes",
+    "title": "Presente de Natal fitness feminino Arm Fitness: peças e prazo",
+    "seoTitle": "Presente de Natal fitness feminino Arm Fitness",
+    "description": "Sugestões de presentes fitness femininos na Arm Fitness por faixa de preço, data-limite para chegar até o Natal, troca de presente e cupom EMCASARM.",
+    "metaDescription": "EMCASARM dá 5% OFF na Arm Fitness: leggings, conjuntos e vestidos fitness por faixa de preço, com a data-limite de pedido para o Natal.",
+    "image": "/images/reviews/arm-fitness/presente-de-natal-fitness-feminino-arm-fitness-capa.webp",
+    "imageAlt": "Vestido fitness verde verdant e conjunto de legging e top verde oliva da Arm Fitness em fotos oficiais. A capa exibe o logo Arm Fitness e o título Presente de Natal fitness com EMCASARM.",
+    "cta": {
+      "text": "Escolheu a faixa de presente e confirmou o prazo para o CEP? Abra o site oficial pelo botão e digite EMCASARM no campo “Cupom de desconto” no carrinho.",
+      "label": "Ir para a Arm Fitness",
+      "url": "https://www.armfitness.com.br/",
+      "sponsored": true
+    },
+    "editorialNote": "Feito com as fichas dos produtos, o carrinho e as políticas da Arm Fitness, sem uso das peças. Podemos receber comissão pelo cupom EMCASARM.",
+    "relatedArticles": [
+      {
+        "slug": "presente-natal-quem-treina"
+      },
+      {
+        "slug": "cupom-arm-fitness-como-usar"
+      },
+      {
+        "slug": "arm-fitness-e-boa"
+      },
+      {
+        "slug": "arm-fitness-e-confiavel"
+      }
+    ],
+    "bodyDatesReason": "prazo-entrega",
+    "decision": {
+      "takeIf": [
+        "Você sabe as medidas de quem vai ganhar pela tabela da loja, ou a pessoa já usa essa linha, e quer aplicar EMCASARM.",
+        "Você consegue fechar o pedido dentro da margem segura de despacho e entrega estimada para o seu CEP."
+      ],
+      "skipIf": [
+        "Você não tem as medidas em centímetros e não consegue confirmar o tamanho antes da compra.",
+        "Você precisa que a pessoa presenteada solicite a troca por conta própria, pois o portal pede e-mail ou CPF e pedido de quem comprou.",
+        "O prazo simulado no carrinho aperta para o Natal, considerando que atraso na entrega lidera queixas no Reclame Aqui."
+      ]
+    },
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "Na Arm Fitness, há leggings, conjuntos e vestidos para presente de Natal, com 5% OFF pelo cupom EMCASARM no site oficial. Na simulação para um CEP de São Paulo capital, um pedido com pagamento confirmado em 7/12 teria previsão de chegada entre 23 e 24/12. Confira a data para o seu CEP antes de comprar."
+        ]
+      },
+      {
+        "heading": "Antes de escolher: tamanho e troca",
+        "paragraphs": [
+          "Todas as 11 sugestões abaixo estavam com preço cheio na consulta de catálogo que embasa este guia no site oficial, sem depender de promoções temporárias do tipo “de/por” (como o Top Faixa Amarelo Solar, deixado de fora nesta seleção). Também excluímos itens sem escolha ou sem troca por preferência pessoal, como Item Misterioso e Mystery Box.",
+          "Antes de escolher a letra P (36-38), M (38-40) ou G (40-42), meça busto, cintura e quadril para conferir as faixas em centímetros: na tabela padrão da loja, o P veste busto de 77 a 88 cm, cintura de 62 a 70 cm e quadril de 90 a 98 cm; o M veste 88 a 99, 70 a 78 e 98 a 106 cm; e o G, 99 a 110, 78 a 86 e 106 a 114 cm. Modelos PowerSlim avulsos exibem apenas o provador virtual “Descobrir meu tamanho”. Mais detalhes das fichas estão em [se a Arm Fitness é boa](/reviews/arm-fitness-e-boa).",
+          "Quem também cogita suplementos ou camisetas de outras marcas parceiras encontra opções no guia de [presentes para quem treina de outras lojas](/reviews/presente-natal-quem-treina)."
+        ]
+      },
+      {
+        "heading": "Até R$ 100",
+        "paragraphs": [
+          "Nesta faixa estão peças avulsas da linha regular em 85% poliéster e 15% elastano na ficha técnica:"
+        ],
+        "bullets": [
+          "[Legging Darkness preta](https://www.armfitness.com.br/calca-legging-darkness-preta) — **R$ 79,90** (com 5% do EMCASARM no teste de carrinho sem frete, abateu R$ 4,00 e foi a R$ 75,90). Na ficha técnica da peça, tem 85% poliéster e 15% elastano; a loja informa “Proteção UV50+”, “Tecnologia Dry”, “Tecido Premium Zero Transparência” e alta compressão.",
+          "[Top Feminino Fitness Básico Elite](https://www.armfitness.com.br/top-feminino-fitness-basico-fly-t01elti) — **R$ 59,90.** Ficha informa 85% poliéster e 15% elastano, com forro em 90% poliamida e 10% elastano.",
+          "[Short Darkness Preto](https://www.armfitness.com.br/short-darkness-preto) — **R$ 59,90.** Ficha informa 85% poliéster e 15% elastano."
+        ],
+        "image": {
+          "src": "/images/reviews/arm-fitness/arm-fitness-legging-darkness-preta.webp",
+          "alt": "Legging Darkness preta da Arm Fitness em foto oficial da loja.",
+          "caption": "Legging Darkness preta (R$ 79,90): opção abaixo de R$ 100 em 85% poliéster e 15% elastano na ficha. Foto: Arm Fitness.",
+          "objectFit": "contain",
+          "aspectRatio": 0.769,
+          "href": "https://www.armfitness.com.br/calca-legging-darkness-preta"
+        }
+      },
+      {
+        "heading": "De R$ 100 a R$ 200",
+        "paragraphs": [
+          "Conjuntos coordenados e kits fechados entram nessa faixa, com preço cheio de até R$ 199,00:"
+        ],
+        "bullets": [
+          "[Conjunto Fitness Short PowerSlim + Top Alça Digital Açaí](https://www.armfitness.com.br/conjunto-fitness-short-blackout-top-alca-digital-acai) — **R$ 109,00.** Ficha informa 85% poliéster e 15% elastano (a página usa o botão “Descobrir meu tamanho”).",
+          "[Conjunto Dark](https://www.armfitness.com.br/conjunto-dark) — **R$ 119,00.** Ficha informa 85% poliéster e 15% elastano.",
+          "[Kit Conjunto Fitness Legging e Short PowerSlim + Top Alça Digital Elite](https://www.armfitness.com.br/kit-conjunto-fitness-legging-e-short-powerslim-top-alca-digital-elite) — **R$ 169,00.** Conjunto descrito com 3 peças em 85% poliéster e 15% elastano.",
+          "[Kit 2 Conjuntos Legging e top Elite + Darkness](https://www.armfitness.com.br/kit-conjuntos-legging-e-top-elite-darkness) — **R$ 199,00.** Kit com 4 peças no teto da faixa, em 85% poliéster e 15% elastano (forro do top em 90% poliamida e 10% elastano), com tabela padrão P/M/G, medidas das modelos em P (busto 83 a 86 cm, cintura 64 a 65 cm e quadril 91 a 96 cm) e a observação da loja: “Nossas peças são compridas e se assentam muito bem a variadas alturas, tanto se você possui 1,50 ou 1,80.” Lembre-se de que a troca de kits pede a postagem completa."
+        ],
+        "image": {
+          "src": "/images/reviews/arm-fitness/arm-fitness-conjunto-dark.webp",
+          "alt": "Conjunto Dark preto da Arm Fitness composto por top e short justo em foto oficial.",
+          "caption": "Conjunto Dark (R$ 119,00): conjunto na faixa intermediária de presente. Foto: Arm Fitness.",
+          "objectFit": "contain",
+          "aspectRatio": 0.769,
+          "href": "https://www.armfitness.com.br/conjunto-dark"
+        }
+      },
+      {
+        "heading": "Acima de R$ 200",
+        "paragraphs": [
+          "As quatro opções acima de R$ 200 mudam para composições em poliamida com elastano e já superam o piso de R$ 199 do frete grátis antes do cupom:"
+        ],
+        "bullets": [
+          "[Conjunto Fitness Short Tenis com Bolsos + Top Nadador Verde Verdant](https://www.armfitness.com.br/conjunto-fitness-short-tenis-com-bolsos-top-nadador-verde-verdant) — **R$ 218,00.** Top e short com ficha de 84% poliamida e 16% elastano.",
+          "[Vestido Fitness Premium Verde Verdant](https://www.armfitness.com.br/vestido-fitness-premium-verde-verdant) — **R$ 219,00.** Ficha informa 90% poliamida e 10% elastano.",
+          "[Jaqueta Bomber Esportiva Feminina em Poliamida com Bolsos Preta](https://www.armfitness.com.br/jaqueta-bomber-esportiva-feminina-em-poliamida-com-bolsos-preta) — **R$ 229,00.** Ficha informa tecido mini canelado em 78% poliamida e 22% elastano, indicada para corrida e com bolsos.",
+          "[Conjunto Fitness 3 Peças Top Nadador + Short com Bolsos + Jaqueta Bomber Verde Verdant](https://www.armfitness.com.br/conjunto-fitness-3-pecas-top-nadador-short-com-bolsos-jaqueta-bomber-verde-verdant) — **R$ 457,00.** Conjunto de 3 peças (top e short 84% poliamida e 16% elastano; jaqueta 95% poliamida e 5% elastano com forro 90% poliamida e 10% elastano)."
+        ],
+        "image": {
+          "src": "/images/reviews/arm-fitness/arm-fitness-conjunto-tenis-verdant.webp",
+          "alt": "Conjunto Fitness Short Tênis com Bolsos e Top Nadador Verde Verdant da Arm Fitness em foto oficial.",
+          "caption": "Conjunto Verde Verdant com bolsos e top nadador (R$ 218,00): composição em poliamida com elastano. Foto: Arm Fitness.",
+          "objectFit": "contain",
+          "aspectRatio": 0.769,
+          "href": "https://www.armfitness.com.br/conjunto-fitness-short-tenis-com-bolsos-top-nadador-verde-verdant"
+        }
+      },
+      {
+        "heading": "Frete e prazo para o Natal",
+        "paragraphs": [
+          "A Arm Fitness informa frete grátis acima de R$ 199 em produtos (contado antes do cupom no carrinho de R$ 168,90 testado; confira a linha Entrega se ficar no piso) e prazo médio de 72 horas úteis para despachar após a confirmação do pagamento. O prazo de transporte começa depois do despacho — na simulação para São Paulo capital, ficou de 9 a 10 dias úteis (R$ 10,75 a R$ 11,20).",
+          "Peça com folga: no [Reclame Aqui da Arm Fitness](/reviews/arm-fitness-reclame-aqui-nota-reputacao), atraso na entrega lidera as reclamações (33,9%). A conta abaixo serve só como projeção conservadora para São Paulo capital (considerando feriado de Natal, sem feriado municipal):"
+        ],
+        "comparisonTable": {
+          "caption": "Estimativa de chegada para São Paulo somando o prazo médio de 72 horas úteis para despachar antes dos dias úteis de transporte. Consulte o prazo exato no carrinho pelo CEP.",
+          "headers": [
+            "Pedido aprovado até",
+            "Despacho estimado (média 72h úteis)",
+            "Entrega em 9 dias úteis",
+            "Entrega em 10 dias úteis"
+          ],
+          "rows": [
+            [
+              "Segunda, 07/12",
+              "Quinta (3 dias úteis depois)",
+              "23/12",
+              "24/12"
+            ],
+            [
+              "Terça, 08/12",
+              "Sexta (3 dias úteis depois)",
+              "24/12",
+              "28/12 (pós-Natal)"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "A data do artigo não garante a entrega. Sempre confira a previsão exibida para o seu CEP no carrinho antes de concluir o pagamento."
+        ]
+      },
+      {
+        "heading": "Troca de presente",
+        "paragraphs": [
+          "O prazo de sete dias começa na entrega, mesmo que o presente só seja aberto no Natal, segundo a [política de trocas](https://www.armfitness.com.br/politica-de-trocas-e-devolucoes). O portal [armfitness.troque.app.br](https://armfitness.troque.app.br/) pede o e-mail ou CPF de quem comprou e o número do pedido, sem opção separada para presenteado.",
+          "Na prática, se o tamanho não servir, quem comprou precisa abrir a solicitação ou repassar os dados da compra com a peça nova, sem uso nem lavagem e com a etiqueta afixada — e, no caso de kits ou conjuntos, o portal exige “a postagem do conjunto/kit completo”. Regras detalhadas e estorno estão em [Arm Fitness é confiável](/reviews/arm-fitness-e-confiavel)."
+        ]
+      },
+      {
+        "heading": "Treino e passeio",
+        "paragraphs": [
+          "Para montar um presente versátil usando apenas o que mostram as fotos e descrições técnicas oficiais, duas peças combinam com outros itens do guarda-roupa esportivo:"
+        ],
+        "styling": {
+          "layout": "tags",
+          "items": [
+            {
+              "piece": "Conjunto Dark",
+              "url": "https://www.armfitness.com.br/conjunto-dark",
+              "howTo": "Nas imagens oficiais, o conjunto preto de top de alça e short justo em 85% poliéster e 15% elastano aparece com tênis esportivo claro, funcionando como base neutra sob peças soltas.",
+              "occasion": "Academia, musculação e rotina casual esportiva.",
+              "pairsWith": [
+                {
+                  "label": "camiseta básica"
+                }
+              ]
+            },
+            {
+              "piece": "Jaqueta Bomber Esportiva Feminina em Poliamida com Bolsos Preta",
+              "url": "https://www.armfitness.com.br/jaqueta-bomber-esportiva-feminina-em-poliamida-com-bolsos-preta",
+              "howTo": "Pela ficha técnica e fotos oficiais, a jaqueta preta em poliamida mini canelada é indicada para corrida, traz bolsos e fecha o visual sobre legging ou short.",
+              "occasion": "Corrida ao ar livre e deslocamento pós-treino.",
+              "pairsWith": [
+                {
+                  "label": "legging da seção anterior"
+                }
+              ]
+            }
+          ]
+        },
+        "postParagraphs": [
+          "Para ganhar 5% de desconto sobre as peças acima no site oficial, digite EMCASARM em “Cupom de desconto” no carrinho — veja instruções em [como usar o cupom da Arm Fitness](/reviews/cupom-arm-fitness-como-usar) ou acesse o [cupom Arm Fitness](/cupons/arm-fitness)."
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Qual presente fitness feminino até R$ 100 vale na Arm Fitness? A Legging Darkness preta custa R$ 79,90 na tabela cheia, enquanto o Top Feminino Fitness Básico Elite e o Short Darkness Preto custam R$ 59,90 cada, todos com ficha de 85% poliéster e 15% elastano.",
+          "O cupom EMCASARM vale para presente? Sim. Aplicando EMCASARM no campo “Cupom de desconto” do carrinho, você recebe 5% de desconto no site oficial tanto na primeira compra quanto em pedidos seguintes.",
+          "Dá para trocar roupa de presente da Arm Fitness? A troca pode ser pedida em até 7 dias após o recebimento com a etiqueta intacta, mas o portal armfitness.troque.app.br exige o e-mail ou CPF e o número do pedido de quem comprou.",
+          "Até quando pedir para chegar no Natal? Como a loja informa prazo médio de 72 horas úteis para despachar antes de contar os dias úteis de transporte, consulte a tabela estimada acima e confirme a previsão para seu CEP no carrinho com folga.",
+          "O Item Misterioso serve de presente? Não é indicado para presente porque a loja informa que o Produto Misterioso Sortido não tem troca nem devolução por preferência pessoal, salvo defeito de fabricação."
         ]
       }
     ]
