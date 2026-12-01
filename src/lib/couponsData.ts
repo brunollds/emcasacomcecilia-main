@@ -4176,7 +4176,7 @@ const STORE_COUPONS: Coupon[] = [
     hubCategory: 'alimentacao',
     shortDescription: 'todo o site HolyFoods, inclusive nos produtos em promoção',
     longDescription:
-      'O cupom HolyFoods EMCASA dá 15% OFF em todo o site, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços já reduzidos da loja. No nosso teste na Black da Holy, dois Projetos 21 Dias com 30% da campanha caíram de R$ 205,80 para R$ 174,93.',
+      'O cupom HolyFoods EMCASA dá 15% OFF em todo o site, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços já reduzidos da loja. No pedido de 23 itens testado no checkout oficial, o subtotal de R$ 702,17 passou para R$ 596,84.',
     metaTitle: 'Cupom HolyFoods: 15% OFF com o código EMCASA',
     metaTitleMonth: true,
     metaDescription:
@@ -4189,17 +4189,17 @@ const STORE_COUPONS: Coupon[] = [
     combinable: 'Soma com as promoções do site, inclusive com os 30% da Black da Holy, e vale no Pix e no cartão',
     stacking: [
       { benefit: 'promocoes', stacks: 'sim', condition: 'Os 15% entram sobre os produtos que já estão com desconto da loja' },
-      { benefit: 'pix', stacks: 'sim', condition: 'O EMCASA vale no pagamento por Pix; na consulta mais recente, a loja não dava desconto extra no Pix' },
+      { benefit: 'pix', stacks: 'sim', condition: 'O EMCASA vale no Pix. Confira no resumo as condições do pagamento e da campanha' },
       { benefit: 'frete', stacks: 'depende', condition: 'Grátis a partir de R$ 199 em SP, de R$ 249 no RJ, em MG, no DF e no PR e de R$ 289 em GO, SC, ES e RS; nos outros estados, pelo CEP' },
     ],
     paymentPerks: [
       'Até 3x sem juros no cartão',
       'Pix ou cartão de crédito',
     ],
-    lastVerified: '2026-11-22',
-    testedAt: '2026-11-22',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Com a Black da Holy no ar, aplicamos o EMCASA em dois Projetos 21 Dias, R$ 205,80 já com os 30% da campanha: o cupom tirou R$ 30,87 e o total caiu para R$ 174,93, os 15% inteiros por cima do preço da Black. Em 12/11/2026, o checkout abriu com um cupom de campanha da própria loja no campo, e foi preciso removê-lo para colocar o EMCASA; no teste mais recente, o campo veio vazio. Em 05/11/2026, num carrinho de R$ 69,79 com um Pack Sopa da Vovó e duas Sopas Detox, todos já com desconto da loja, o cupom tirou R$ 10,47 e o total caiu para R$ 59,32: os 15% inteiros sobre o preço promocional.',
+      'Em 01/12/2026, o EMCASA foi aceito no checkout oficial da HolyFoods em uma sacola de 23 itens. O pedido incluía os kits Jantar Premium e Almoço Proteico, o Projeto 21 Dias, risotos, massas e sopa. O cupom tirou R$ 105,33 (15%) do subtotal de R$ 702,17 e o resumo mostrou R$ 596,84 de total.',
     codeInstructions: [
       'Copie o código EMCASA no card acima.',
       'Acesse o site oficial da HolyFoods pelo botão indicado, coloque os produtos no carrinho e clique em "Finalizar compra".',
@@ -4277,7 +4277,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com os produtos em promoção?',
         answer:
-          'Sim. Em 22/11/2026, na Black da Holy, dois Projetos 21 Dias já com 30% da loja caíram de R$ 205,80 para R$ 174,93 com o EMCASA.',
+          'Sim. No checkout de 01/12/2026, o EMCASA deu R$ 105,33 de desconto no pedido de R$ 702,17, que incluía kits e avulsos em promoção. O total ficou em R$ 596,84.',
       },
       {
         question: 'Onde coloco o cupom na HolyFoods?',
@@ -4337,7 +4337,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom HolyFoods vale na Black Friday?',
         answer:
-          'Vale. O cupom HolyFoods EMCASA dá 15% OFF e somou com a Black da loja nos nossos testes: o desconto entrou sobre o preço que já tinha os 30% da campanha.',
+          'Na Black da Holy, o EMCASA somou com os preços promocionais no checkout oficial em 01/12/2026. A sacola de 23 itens passou de R$ 702,17 para R$ 596,84.',
       },
       {
         question: 'Comprar com o cupom apoia o Em Casa com Cecília?',
