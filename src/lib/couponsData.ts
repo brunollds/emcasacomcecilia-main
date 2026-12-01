@@ -2553,8 +2553,8 @@ const STORE_COUPONS: Coupon[] = [
       'Frete grátis a partir de R$ 149,90 no Sul e no Sudeste e de R$ 199,90 no Centro-Oeste, no Norte e no Nordeste, segundo a política de frete da loja; o valor conta depois do cupom',
     combinable: 'Soma com as promoções vigentes do site e vale com todas as formas de pagamento',
     stacking: [
-      { benefit: 'promocoes', stacks: 'sim', condition: 'Os 10% entram sobre o preço promocional dos produtos do site' },
-      { benefit: 'pix', stacks: 'sim', condition: 'Soma com os 3% do Pix no checkout, calculados sobre o valor já com o cupom' },
+      { benefit: 'promocoes', stacks: 'sim', condition: 'Os 10% entram sobre o preço promocional dos produtos do site; o brinde do carrinho depende do valor final pago, depois do cupom e do desconto do Pix' },
+      { benefit: 'pix', stacks: 'sim', condition: 'Soma com os 3% do Pix no checkout' },
       { benefit: 'assinatura', stacks: 'sim', condition: 'Soma no primeiro pedido com o desconto progressivo das pastas de 250 g, dando 10% sobre o subtotal' },
       { benefit: 'frete', stacks: 'depende', condition: 'Grátis a partir de R$ 149,90 no Sul e no Sudeste e de R$ 199,90 nas demais regiões; o valor conta depois do cupom' },
     ],
@@ -2572,7 +2572,7 @@ const STORE_COUPONS: Coupon[] = [
         publishedAt: '2026-10-15',
       },
       {
-        title: 'Dr. Peanut: qual o melhor sabor? Os 10 sabores de pasta de amendoim (e os 5 de whey) comparados por rótulo e preço',
+        title: 'Qual é o melhor sabor da Dr. Peanut? Compare pastas e whey',
         url: '/reviews/dr-peanut-melhor-sabor',
         type: 'review',
         publishedAt: '2026-10-16',
@@ -2601,11 +2601,35 @@ const STORE_COUPONS: Coupon[] = [
         type: 'review',
         publishedAt: '2026-10-14',
       },
+      {
+        title: 'Cupom Dr. Peanut primeira compra: DREMCASACOMCECILIA dá 10% OFF e vale nas compras seguintes',
+        url: '/reviews/cupom-dr-peanut-primeira-compra',
+        type: 'review',
+        publishedAt: '2026-11-12',
+      },
+      {
+        title: 'Dr. Peanut é saudável? O que a pasta, o alfajor, a Doctor Bar, a Doctor Wafer e o whey trazem no rótulo',
+        url: '/reviews/dr-peanut-e-saudavel',
+        type: 'review',
+        publishedAt: '2026-10-20',
+      },
+      {
+        title: 'Whey Dr. Peanut: Max Titanium ou Dr. Peanut, onde sai mais barato',
+        url: '/reviews/whey-dr-peanut-max-titanium',
+        type: 'review',
+        publishedAt: '2026-11-05',
+      },
+      {
+        title: 'Dr. Peanut é confiável? De quem é a marca, site oficial, trocas e frete',
+        url: '/reviews/dr-peanut-e-confiavel',
+        type: 'review',
+        publishedAt: '2026-10-14',
+      },
     ],
-    lastVerified: '2026-11-22',
-    testedAt: '2026-11-12',
+    lastVerified: '2026-11-30',
+    testedAt: '2026-11-30',
     testNote:
-      'Aplicamos o DREMCASACOMCECILIA num carrinho com seis pastas de amendoim de R$ 25,89, R$ 155,34 no total, e os itens caíram para R$ 139,80, com R$ 15,54 de desconto, os 10%. Com entrega em São Paulo, o carrinho tinha frete grátis antes do cupom e passou a pagar R$ 12,23 de frete depois dele. Em 11/11/2026, numa pasta sabor avelã de 250 g em promoção, de R$ 28,90 por R$ 25,89, o total caiu para R$ 23,30: os 10% entraram sobre o preço promocional.',
+      'Em 30/11/2026, aplicamos o DREMCASACOMCECILIA num carrinho com seis pastas de amendoim, de R$ 155,34 no total, e os itens caíram para R$ 139,80. Com entrega em São Paulo, o carrinho tinha frete grátis antes do cupom e passou a pagar R$ 14,28 de frete depois dele: o total ficou em R$ 154,08, R$ 1,26 a menos, e um dos brindes saiu do carrinho. Num carrinho com produtos de várias categorias, o total caiu de R$ 389,98 para R$ 350,97. Em 11/11/2026, numa pasta sabor avelã de 250 g em promoção, de R$ 28,90 por R$ 25,89, o total caiu para R$ 23,30: os 10% entraram sobre o preço promocional.',
     aboutBrand:
       'A Dr. Peanut é uma marca paranaense de pastas de amendoim, com sabores doces como Bombom Italiano e linha de alfajores, snacks e whey protein vendidos no site oficial. O cupom DREMCASACOMCECILIA é o benefício da parceria para quem acompanha o Em Casa com Cecília: dá 10% OFF em todo o site, com qualquer forma de pagamento, e soma com as promoções vigentes. A recomendação é conferir o resumo do pedido antes de finalizar.',
     faqs: [
@@ -2631,6 +2655,11 @@ const STORE_COUPONS: Coupon[] = [
         question: 'Qual cupom Dr. Peanut dá 10% para quem já é cliente?',
         answer:
           'O DREMCASACOMCECILIA. Ele dá 10% em todo o site para quem compra pela primeira vez e para quem já comprou.',
+      },
+      {
+        question: 'O DREMCASACOMCECILIA é cupom de influenciadora?',
+        answer:
+          'Sim. É o código da Cecília, do Em Casa com Cecília, testado por nós no checkout. Não testamos a soma com o cupom de outra pessoa; o resumo do pedido mostra qual código ficou aplicado.',
       },
       {
         question: 'Existe cupom Dr. Peanut de 15%?',
@@ -2661,7 +2690,12 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'A Dr. Peanut tem frete grátis?',
         answer:
-          'Sim, com valor mínimo por região: a partir de R$ 149,90 no Sul e no Sudeste e de R$ 199,90 no Centro-Oeste, no Norte e no Nordeste, segundo a política de frete da loja. O valor conta depois do cupom: no nosso teste, com entrega em São Paulo, um carrinho de R$ 155,34 tinha frete grátis e, com o cupom, caiu para R$ 139,80 e passou a pagar R$ 12,23 de frete.',
+          'Sim, com valor mínimo por região: a partir de R$ 149,90 no Sul e no Sudeste e de R$ 199,90 no Centro-Oeste, no Norte e no Nordeste, segundo a política de frete da loja. O valor conta depois do cupom: no nosso teste, com entrega em São Paulo, um carrinho de R$ 155,34 tinha frete grátis e, com o cupom, caiu para R$ 139,80 e passou a pagar R$ 14,28 de frete.',
+      },
+      {
+        question: 'O cupom tira o brinde do carrinho?',
+        answer:
+          'Pode tirar. Pela política de brindes da loja, o brinde depende do valor final pago, depois dos descontos de cupons, do Pix e das demais formas de pagamento. No nosso teste, um carrinho de R$ 155,34 caiu para R$ 139,80 com o cupom e perdeu um dos brindes.',
       },
       {
         question: 'O que fazer se o cupom DREMCASACOMCECILIA não funcionar?',
