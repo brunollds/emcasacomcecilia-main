@@ -386411,6 +386411,305 @@ const reviewsChunk3: unknown[] = [
         ]
       }
     ]
+  },
+  {
+    "id": 1615,
+    "slug": "maquiagem-natal-reveillon-oceane-biobio",
+    "locale": "pt",
+    "title": "Maquiagem para o Natal e o réveillon: pele e iluminado com Océane e BioBio",
+    "seoTitle": "Maquiagem de festas: pele e iluminado com Océane e BioBio",
+    "type": "Guia de Maquiagem",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "Base com FPS, fixador e iluminador para o Natal e o réveillon, com o que cada ficha da Océane e da BioBio declara sobre proteção, fixação e calor, sem prometer o que não diz.",
+    "metaDescription": "Maquiagem para festas com Océane (10% com EMCASA) e BioBio (10% com EMCASABIOBIO): base, fixador, iluminador e o que cada ficha declara.",
+    "publishedAt": "1 de dezembro de 2026",
+    "publishedAtISO": "2026-12-01",
+    "draft": false,
+    "isNew": true,
+    "image": "/images/reviews/maquiagem-natal/maquiagem-natal-reveillon-oceane-biobio-capa.webp",
+    "imageAlt": "Três produtos sobre fundo branco, a Skin Tint da Océane, a base em bastão da BioBio e o iluminador Golden Glow da Océane, com os logos das duas lojas e o título “Maquiagem de festas” na faixa verde.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "decision": {
+      "takeIf": [
+        "Você quer base, fixador e iluminado para a festa e prefere comprar na Océane, com o EMCASA e 10% no pedido.",
+        "Você quer FPS na própria base e um protetor mineral, sem precisar de iluminado: a BioBio tem base em bastão com FPS 33 e protetor mineral FPS 30."
+      ],
+      "skipIf": [
+        "A dúvida é o calor: nenhuma ficha de base ou de pó diz que a maquiagem aguenta, então o teste no dia pesa mais que o nome do produto.",
+        "Você procura iluminador: neste guia ele vem só da Océane."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "affiliate": [
+      "oceane",
+      "biobio"
+    ],
+    "editorialNote": "Podemos receber comissão pelos códigos e pelos links da Océane e da BioBio. Ninguém da equipe usou os produtos.",
+    "relatedArticles": [
+      {
+        "slug": "base-biobio-bastao-cores"
+      },
+      {
+        "slug": "protetor-solar-biobio-e-bom"
+      },
+      {
+        "slug": "bbs-biobio-blush-batom-sombra-fps-63"
+      },
+      {
+        "slug": "oceane-e-boa"
+      },
+      {
+        "slug": "biobio-ou-ollie"
+      },
+      {
+        "slug": "look-natal-reveillon-2026-clea-store"
+      }
+    ],
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "Base e protetor estão na Océane e na BioBio; iluminador, só na Océane. EMCASA dá 10% na Océane e EMCASABIOBIO dá 10% na BioBio. O protetor FPS 70 da Océane declara resistência à água e ao suor, e o protetor mineral FPS 30 da BioBio pede reaplicação depois de suar. Nenhuma base promete aguentar o calor."
+        ]
+      },
+      {
+        "heading": "Festa, pele e tom: o que decide a base",
+        "paragraphs": [
+          "O tom da pele decide a base antes do nome da linha. Nas duas lojas, é na ficha de cada produto que se confere o tom antes de pagar.",
+          "Na Océane, a Skin Tint FPS 30 tem ficha própria para cada tom, e o site tem o recurso “descubra seu tom”. A BioBio vende a base em bastão em seis tons. O link de cada produto leva à lista de tons."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/maquiagem-natal/maquiagem-natal-base-oceane-skin-tint-400m.webp",
+            "alt": "Frasco de 30 ml da Skin Tint FPS 30 da Océane, na cor 400m, com conta-gotas ao lado, em imagem oficial do produto",
+            "caption": "Skin Tint FPS 30, tom 400m, 30 ml. Imagem: Océane.",
+            "href": "https://www.oceane.com.br/base-fluida-com-protecao-fps-30-skin-tint-400m-oceane-edition-30ml-ap2001301co032f/p?utmi_pc=emcasa",
+            "objectFit": "square",
+            "aspectRatio": 1,
+            "store": "oceane"
+          }
+        ]
+      },
+      {
+        "heading": "Pele para a festa: base, protetor e pó",
+        "paragraphs": [
+          "A base com cor e o protetor entram na mesma rotina de festa. A Océane tem a Skin Tint, com FPS 30, e um protetor sem cor com FPS 70. A BioBio tem a base em bastão com FPS 33, um protetor mineral com FPS 30 e um pó com FPS 42."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/biobio/base-biobio-bastao-cores-bastao.webp",
+            "alt": "Base em bastão da BioBio com protetor FPS 33, em embalagem branca com o nome da marca em laranja",
+            "caption": "Base em bastão FPS 33, 14 g. Imagem: BioBio.",
+            "href": "https://biobio.com.br/products/base-multifuncional-em-bastao-com-protetor-solar-fps-33",
+            "objectFit": "square",
+            "aspectRatio": 1,
+            "store": "biobio"
+          }
+        ],
+        "comparisonTable": {
+          "caption": "Preço exibido na leitura; não usamos o preço riscado. O que está entre aspas vem da ficha ou da página da loja.",
+          "headers": [
+            "Produto",
+            "Loja",
+            "Preço exibido",
+            "O que a ficha diz"
+          ],
+          "rows": [
+            [
+              "Skin Tint FPS 30, 30 ml, tom 400m",
+              "Océane",
+              "R$ 49,90",
+              "“acabamento natural”; “cobertura leve, mas que também é ótima para construir camadas”"
+            ],
+            [
+              "Cushion Foundation 12 g, semi-matte, tom 60",
+              "Océane",
+              "R$ 59,90",
+              "“acabamento semi-matte”; “fixação duradoura”"
+            ],
+            [
+              "Protetor Solar Facial FPS 70, Daily Sunscreen, 40 g",
+              "Océane",
+              "R$ 48,90",
+              "“altamente resistente à água e ao suor”; vegano e incolor"
+            ],
+            [
+              "Base Multifuncional em Bastão com Protetor FPS 33, 14 g",
+              "BioBio",
+              "R$ 109,90",
+              "“FPS 33 e UVA 25”; “Toque seco”"
+            ],
+            [
+              "Protetor Solar 100% Físico e Mineral FPS 30, 50 g",
+              "BioBio",
+              "R$ 111,92",
+              "“FPS 30 e UVA 16”; “Toque seco”"
+            ],
+            [
+              "Pó Compacto Translúcido Retouch My Glam, 8 g",
+              "Océane",
+              "R$ 69,90",
+              "“matifica e controla a oleosidade”; “maquiagem blindada que dura muito tempo”"
+            ],
+            [
+              "Pó Translúcido Facial Sunnature FPS 42",
+              "BioBio",
+              "R$ 114,31",
+              "Na página da base, a loja diz que ele “reaplica a proteção sem desmanchar a maquiagem”"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "A Skin Tint já traz FPS 30, mas a própria ficha diz que ela não substitui o protetor: o protetor vai antes, e a base na hora de maquiar. O FPS 70 da Océane tem toque seco, “ideal para aplicar a maquiagem em seguida”. Na BioBio, a página do protetor diz que ele pode ir sob a maquiagem: “Sim. Ele funciona como primer: aplique, espere secar e siga com a maquiagem.”",
+          "A base em bastão da BioBio serve para quem quer FPS na própria base. A página recomenda finalizar com pó para ajudar a fixar, e diz que o pó FPS 42 reaplica a proteção por cima da make. Para os tons, veja [a base em bastão FPS 33](/reviews/base-biobio-bastao-cores); para o protetor, [o protetor solar da BioBio pelo rótulo](/reviews/protetor-solar-biobio-e-bom)."
+        ]
+      },
+      {
+        "heading": "Fixação: o que as fichas prometem",
+        "paragraphs": [
+          "Na Océane, o fixador tem a ficha mais direta. O Make Fix, de 50 ml a R$ 99,90, diz que “após a produção, ele fixa a maquiagem no lugar”, e pode ser usado antes da make, no preparo da pele. O primer Glow Skin Medium, a R$ 49,90, fala em “prolongar a durabilidade da maquiagem”: ele vai antes da base; o fixador vai depois.",
+          "As fichas falam em “por horas” e em “muito tempo”, sem dizer quantas horas. A Sombra Líquida Cobre Metalizada diz que “a make fica impecável por horas”, e o pó Retouch diz que a maquiagem fica “blindada” por muito tempo. Nenhuma delas promete que a maquiagem dura a noite toda."
+        ]
+      },
+      {
+        "heading": "Iluminado: só na Océane",
+        "paragraphs": [
+          "O iluminado fica com a Océane: bastão, líquido, gloss e sombra metalizada. Na tabela, a conta de um item com o EMCASA."
+        ],
+        "comparisonTable": {
+          "caption": "Conta nossa: 10% sobre o preço exibido de um item.",
+          "headers": [
+            "Produto",
+            "Preço exibido",
+            "Com 10%",
+            "O que a ficha diz"
+          ],
+          "rows": [
+            [
+              "Iluminador em bastão Shine Highlight Stick, Golden Glow, 8 g",
+              "R$ 59,90",
+              "R$ 53,91",
+              "“acabamento perolado”; “pode ser aplicado nos lábios, pálpebras e no colo”"
+            ],
+            [
+              "Iluminador em bastão Shine Highlight Stick, Sun Glow, 8 g",
+              "R$ 59,90",
+              "R$ 53,91",
+              "“fixação duradoura”; “acabamento perolado suave”"
+            ],
+            [
+              "Iluminador líquido Liquid Highlight Spotlight, 20 ml",
+              "R$ 73,90",
+              "R$ 66,51",
+              "“pigmentação intensa e durabilidade”; vegano"
+            ],
+            [
+              "Sombra líquida Cobre Metalizada, Liquid Eyeshadow Sheen, 4 g",
+              "R$ 29,90",
+              "R$ 26,91",
+              "“a make fica impecável por horas”"
+            ],
+            [
+              "Sombra líquida Rosa Metalizada, Liquid Eyeshadow Sparkle, 4 g",
+              "R$ 29,90",
+              "R$ 26,91",
+              "“acabamento metalizado”"
+            ],
+            [
+              "Brilho labial Glossy Me Rosé Pink, 4 g",
+              "R$ 39,90",
+              "R$ 35,91",
+              "“um toque de cintilância”"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Para o bastão, a ficha fala em “formato em bastão triangular” e em “ideal para realçar pontos estratégicos do rosto”. Para o líquido, a ficha diz que o produto é vegano, com textura leve e confortável."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/maquiagem-natal/maquiagem-natal-iluminador-oceane-golden-glow.webp",
+            "alt": "Iluminador em bastão Shine Highlight Stick Golden Glow da Océane, dourado, com a tampa ao lado, em imagem oficial do produto",
+            "caption": "Shine Highlight Stick, Golden Glow, 8 g. Imagem: Océane.",
+            "href": "https://www.oceane.com.br/iluminador-em-bastao-dourado-shine-highlight-stick-oceane-edition-golden-glow-8g-ap2001397co129f/p?utmi_pc=emcasa",
+            "objectFit": "square",
+            "aspectRatio": 1,
+            "store": "oceane"
+          }
+        ]
+      },
+      {
+        "heading": "Calor: o que as fichas dizem e o que não dizem",
+        "paragraphs": [
+          "A busca “maquiagem que não derrete” pergunta o que nenhuma ficha responde: se a maquiagem aguenta o calor. O protetor facial da Océane, com FPS 70, é “altamente resistente à água e ao suor”, e a ficha o indica “especialmente nos dias de calor intenso”. Isso fala do protetor, não da base nem do pó.",
+          "Já o protetor mineral FPS 30 da BioBio não é resistente à água nem ao suor: “Não. Reaplique sempre depois de suar ou de molhar o rosto.” Para quem precisa dessa resistência, a mesma página indica outro protetor da casa, o Sunnature Pro FPS 42.",
+          "O protetor FPS 70 da Océane declara resistência à água e ao suor. O protetor mineral FPS 30 da BioBio pede reaplicação depois de suar ou molhar o rosto. Base e pó não falam de calor. Se o calor preocupa, teste o conjunto no seu rosto, num dia quente, antes da festa."
+        ]
+      },
+      {
+        "heading": "Código e conta: uma loja de cada vez",
+        "paragraphs": [
+          "Cada código vale só na loja dele. Na Océane, o EMCASA dá 10% no pedido, no site e no aplicativo, para cliente novo e antigo. Na BioBio, o EMCASABIOBIO dá 10%, também para cliente novo e antigo. Confira o desconto no resumo do pedido antes de pagar.",
+          "Em conta de um item só, o pó FPS 42 da BioBio, de R$ 114,31, sai por R$ 102,88 com o código, e o Make Fix da Océane, de R$ 99,90, sai por R$ 89,91. Em combo “leve X” ou pedido com brinde, confira na sacola se o desconto continua aplicado. Para os dados da loja, veja [a Océane é boa?](/reviews/oceane-e-boa)."
+        ],
+        "comparisonTable": {
+          "headers": [
+            "Loja",
+            "Código",
+            "Desconto",
+            "Regras"
+          ],
+          "rows": [
+            [
+              "Océane",
+              "EMCASA",
+              "10%",
+              "[Cupom Océane](/cupons/oceane)"
+            ],
+            [
+              "BioBio",
+              "EMCASABIOBIO",
+              "10%",
+              "[Cupom BioBio](/cupons/biobio)"
+            ]
+          ]
+        },
+        "links": [
+          {
+            "label": "Ir para a Océane com o EMCASA",
+            "href": "https://www.oceane.com.br/?utmi_pc=emcasa",
+            "sponsored": true,
+            "store": "oceane"
+          },
+          {
+            "label": "Ir para a BioBio com o EMCASABIOBIO",
+            "href": "https://biobio.com.br/",
+            "sponsored": true,
+            "store": "biobio"
+          }
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Existe maquiagem que não derrete no calor? As fichas de base, pó e iluminador não dizem isso. O protetor FPS 70 da Océane declara resistência à água e ao suor. O protetor mineral FPS 30 da BioBio pede reaplicação depois de suar ou molhar o rosto.",
+          "O protetor da BioBio é resistente à água? Não, segundo a própria ficha: é preciso reaplicar depois de suar ou de molhar o rosto.",
+          "O código vale em kit? Na Océane, o EMCASA deu 10% em kit na simulação da sacola; em combo e em pedido com brinde, confira na sacola. As regras de cada loja estão em [cupom Océane](/cupons/oceane) e [cupom BioBio](/cupons/biobio).",
+          "Qual tom escolher se a pele é morena ou negra? Pelo tom da lista de cada loja: a Océane tem o recurso “descubra seu tom” no site, e a BioBio mostra os seis tons na página da base.",
+          "A Océane tem sombra metalizada? Tem: a Sheen, cobre, e a Sparkle, rosa; o preço está na tabela do iluminado."
+        ]
+      }
+    ]
   }
 ];
 

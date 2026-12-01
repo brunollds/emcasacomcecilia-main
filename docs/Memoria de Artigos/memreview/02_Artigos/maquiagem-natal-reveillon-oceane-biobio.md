@@ -11,7 +11,7 @@ reviewKind: "guia"
 type: "Guia de Maquiagem"
 anexo_tipo: "Anexo-Beleza"
 pauta_id: "NT12"
-status: "pauta-aprovada"
+status: "pronto-para-deploy"
 responsavel: "Job-1"
 proxima_acao: "redacao"
 bloqueado_por: null
@@ -209,3 +209,5 @@ Regra: nenhum claim sem "Fonte Exata". "Conta nossa" é aritmética sobre o pre�
 | Estoque ou quantidade | — | Dado de estoque | API com valor padrão | — | Não |
 | Frete grátis, prazo ou chegada até o Natal | — | Política | Não lida nesta pauta | — | Não |
 | Cupom primeira compra, vitrine ou roleta | — | Cupom próprio da loja | Proibido | — | Não |
+
+- 01/12: redigido (várias lojas: Océane EMCASA e BioBio EMCASABIOBIO), BioBio relida em 01/12. Job 3 (Fable) e revisão externa aplicados: FPS 70 da Océane declara água e suor; FPS 30 da BioBio pede reaplicação. Capa aprovada; mídia no CDN; PR aberto. Entra nas datas do Natal e do Réveillon.
