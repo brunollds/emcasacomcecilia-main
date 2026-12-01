@@ -166,3 +166,11 @@ O artigo responde a uma pergunta de escolha: **o que dar para namorado ou marido
 
 - **Score A (autoridade):** 45. Ordena bem uma escolha com regra de troca, sem dado próprio.
 - **Score B (visita e conversão):** 58. Leva ao código das três lojas com a troca, mas o código depende do carrinho do dia (pendente) e a faixa da Barbour's depende da leitura de 28/11.
+
+## Capa e imagens (Job 6, 30/11/2026, aguardando aprovação do Bruno)
+
+Lote `docs/auditoria-capas/lote-20261130-natal-nt8-nt11/` (local, não versionado).
+
+- Capa: `out/presente-de-natal-para-namorado-ou-marido-capa.webp` → `/images/reviews/presentes/presente-de-natal-para-namorado-ou-marido-hero-pt-v1.webp` (1600×900, sha256 `ca84b006a66c…`). Chamada: Presente de / Natal para / namorado / ou marido / body splash, camiseta / e garrafa térmica. Alt: Body splash Bold Homme da Barbour's, camiseta preta da BAW vestida por um modelo e garrafa térmica Flip Pro da Gocase, ao lado do painel verde com o título do guia.
+- Corpo (Até R$ 150): `/images/reviews/presentes/presente-de-natal-para-namorado-ou-marido-garrafa-urban.webp` (644×932). Alt: Garrafa térmica Urban da Gocase, preta, segurada pela alça. Legenda: Garrafa térmica Urban, da Gocase.
+- Corpo (Camiseta da BAW: tamanho e uso): `/images/reviews/presentes/presente-de-natal-para-namorado-ou-marido-camiseta-baw.webp` (551×1163). Alt: Camiseta off-white da BAW vestida por uma modelo, de frente. Legenda: Camiseta da BAW.

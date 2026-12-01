@@ -166,3 +166,12 @@ O artigo responde a uma pergunta de compra: **o que dar a uma criança de 1 a 3 
 
 - **Score A (autoridade):** 40. A loja não tem reputação própria nesta pauta (a CD2 é outra pauta); o texto ganha pela ficha, não pela marca.
 - **Score B (visita e conversão):** 64. Leva ao código com a idade e a faixa, mas o código para brinquedo e o frete dependem do carrinho do dia (pendências 1 e 2).
+
+## Capa e imagens (Job 6, 30/11/2026, aguardando aprovação do Bruno)
+
+Lote `docs/auditoria-capas/lote-20261130-natal-nt8-nt11/` (local, não versionado).
+
+- Capa: `out/presente-de-natal-para-crianca-de-1-a-3-anos-capa.webp` → `/images/reviews/presentes/presente-de-natal-para-crianca-de-1-a-3-anos-hero-pt-v1.webp` (1600×900, sha256 `506219d9db2a…`). Chamada: Presente de / Natal para / criança de / 1 a 3 anos / brinquedos de madeira. Alt: Brinquedos de madeira da Cola e Decora: a Mesa Musical, o Vilarejo e a Cidadela, ao lado do painel verde com o logo da loja.
+- Corpo (Por idade): `/images/reviews/presentes/presente-de-natal-para-crianca-de-1-a-3-anos-aramado-foguete.webp` (1000×1000). Alt: Brinquedo Aramado Foguete da Cola e Decora, de madeira, com arames e contas coloridas. Legenda: Aramado Foguete: a ficha indica 12 meses ou mais.
+- Corpo (Por idade): `/images/reviews/presentes/presente-de-natal-para-crianca-de-1-a-3-anos-floresta-aramada.webp` (1000×901). Alt: Brinquedo Floresta Aramada da Cola e Decora, de madeira, com arames, contas e bichinhos. Legenda: Floresta Aramada: a ficha indica 12 meses.
+- Corpo (Por idade): `/images/reviews/presentes/presente-de-natal-para-crianca-de-1-a-3-anos-super-cafeteria.webp` (1000×849). Alt: Brinquedo Super Cafeteria da Cola e Decora, cafeteira de madeira com xícara e cardápio. Legenda: Super Cafeteria: a ficha indica 3 anos.

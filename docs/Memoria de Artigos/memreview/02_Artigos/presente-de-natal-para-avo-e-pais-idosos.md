@@ -150,3 +150,11 @@ Sem card. Não há peça de roupa nem de beleza no artigo.
 
 - **Score A (autoridade):** 45. Presente sem nota de cliente e sem dado próprio.
 - **Score B (visita e conversão):** 55. Leva ao código das duas lojas, mas o código da IWS depende do carrinho do dia e a máquina depende de leitura pelo Chrome.
+
+## Capa e imagens (Job 6, 30/11/2026, aguardando aprovação do Bruno)
+
+Lote `docs/auditoria-capas/lote-20261130-natal-nt8-nt11/` (local, não versionado).
+
+- Capa: `out/presente-de-natal-para-avo-e-pais-idosos-capa.webp` → `/images/reviews/presentes/presente-de-natal-para-avo-e-pais-idosos-hero-pt-v1.webp` (1600×900, sha256 `eb45a7954864…`). Chamada: Presente de / Natal para / avó e pais / idosos / travesseiro, cobertor / e máquina de café. Alt: Cobertor Igloo da I Wanna Sleep em uso e a máquina Mini Me 2.0 da Dolce Gusto cercada de cápsulas, ao lado do painel verde com o título do guia.
+- Corpo (Até R$ 300): `/images/reviews/presentes/presente-de-natal-para-avo-e-pais-idosos-coluna-relax.webp` (1080×893). Alt: Travesseiro Coluna Relax da I Wanna Sleep com as medidas: 60 por 35 cm, 11 cm na parte mais alta e 7 cm na mais baixa. Legenda: Coluna Relax, com as medidas que a loja publica.
+- Corpo (Até R$ 600): `/images/reviews/presentes/presente-de-natal-para-avo-e-pais-idosos-cobertor-cozy.webp` (713×713). Alt: Mulher sorrindo na cama abraçada ao cobertor Cozy da I Wanna Sleep. Legenda: Cobertor Cozy, da I Wanna Sleep.
