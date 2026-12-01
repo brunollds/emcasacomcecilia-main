@@ -142,25 +142,6 @@ export const storeBannersData: StoreBanner[] = [
     "verifiedAt": "2026-11-30"
   },
   {
-    "id": "clea-store-frete-gratis-2911",
-    "affiliate": "clea-store",
-    "slot": "mid",
-    "href": "https://www.cleastore.com.br/",
-    "art": {
-      "kind": "bag"
-    },
-    "endsAt": "2026-11-29T23:59:59-03:00",
-    "copy": {
-      "pt": {
-        "headline": "Só hoje na Cléa Store: frete grátis em qualquer compra",
-        "text": "Campanha da própria Cléa Store, em 29/11. As condições aparecem no site da loja.",
-        "action": "Ver a campanha"
-      }
-    },
-    "source": "Faixa do topo da home de cleastore.com.br (\"Só hoje: frete grátis + T-shirt grátis em qualquer compra\", contador que termina à meia-noite de 29/11), lida no navegador em 29/11/2026",
-    "verifiedAt": "2026-11-29"
-  },
-  {
     "id": "colaedecora-black-2026",
     "affiliate": "colaedecora",
     "slot": "top",
@@ -197,25 +178,6 @@ export const storeBannersData: StoreBanner[] = [
     },
     "source": "Faixa do topo de denavita.com.br (\"Até 40% OFF em todo o site\", \"Frete grátis em compras a partir de R$ 199,90\") e banner Black Friday, lido no navegador em 24/11/2026, sem data de fim",
     "verifiedAt": "2026-11-24"
-  },
-  {
-    "id": "dolce-gusto-black-friday-2026",
-    "affiliate": "dolce-gusto",
-    "slot": "top",
-    "href": "https://www.nescafe-dolcegusto.com.br/",
-    "art": {
-      "kind": "bag"
-    },
-    "endsAt": "2026-11-29T23:59:59-03:00",
-    "copy": {
-      "pt": {
-        "headline": "Dolce Gusto prorroga a Black Friday: caixas a partir de R$ 15,90",
-        "text": "Campanha da própria Dolce Gusto, com frete grátis nas ofertas de bebidas, que não vale em pedidos com máquina. As ofertas mudam sem aviso; as condições aparecem no site da loja.",
-        "action": "Ver a campanha"
-      }
-    },
-    "source": "Faixa do topo de nescafe-dolcegusto.com.br (\"Black prorrogada\", \"Última chance: frete grátis em todo o site\", contador que termina à meia-noite de 29/11) e /sobre/regulamentos2026 (\"Caixas regulares a partir de R$ 15,90 + frete grátis\", desde 26/11; frete não vale em pedidos com máquina), lidos no navegador em 29/11/2026",
-    "verifiedAt": "2026-11-29"
   },
   {
     "id": "dolce-gusto-maquinas-30-capsulas",
@@ -271,46 +233,6 @@ export const storeBannersData: StoreBanner[] = [
       }
     },
     "source": "Carrossel da home de drpeanut.com.br (\"Comprou, ganhou – 3 alfajores em compras de Dr. Peanut 600 g\"), lido no navegador em 04/11/2026; reconferido no navegador em 22/11/2026, sem data de fim; e no carrossel em 29/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-29"
-  },
-  {
-    "id": "gocase-goblack-week-2026",
-    "affiliate": "gocase",
-    "slot": "top",
-    "href": "https://gocase.gogroup.com.br/emcasacomcecilia",
-    "art": {
-      "kind": "tag",
-      "value": "60%"
-    },
-    "endsAt": "2026-11-29T23:59:59-03:00",
-    "copy": {
-      "pt": {
-        "headline": "GOBlack Weekend da Gocase: até 60% OFF",
-        "text": "Campanha da própria Gocase. Os produtos e as condições aparecem no site da loja.",
-        "action": "Ver a campanha",
-        "tag": "ATÉ"
-      }
-    },
-    "source": "Faixa da home de gocase.com.br (\"GOBlack Weekend prorrogada até domingo!\", \"Até 60% OFF\"; a barra do topo ainda diz \"prorrogado até sábado, 23h59\"), lida no navegador em 29/11/2026, um domingo",
-    "verifiedAt": "2026-11-29"
-  },
-  {
-    "id": "holyfoods-black-2026",
-    "affiliate": "holyfoods",
-    "slot": "mid",
-    "href": "https://www.holyfoods.com.br/?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz",
-    "art": {
-      "kind": "bag"
-    },
-    "endsAt": "2026-11-30T23:59:59-03:00",
-    "copy": {
-      "pt": {
-        "headline": "Black da Holy: 30% OFF e mais 10% no Pix",
-        "text": "Campanha da própria HolyFoods. Os 30% já vêm aplicados nos preços; as condições aparecem no site da loja.",
-        "action": "Ver a campanha"
-      }
-    },
-    "source": "Faixa e banner da home de holyfoods.com.br (\"30% OFF + 10% extra no Pix\", contador que termina à meia-noite de 30/11; \"Black da Holy até 40% OFF no pix\"), lidos no navegador em 29/11/2026",
     "verifiedAt": "2026-11-29"
   },
   {
