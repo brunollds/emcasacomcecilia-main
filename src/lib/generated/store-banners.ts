@@ -82,27 +82,6 @@ export const storeBannersData: StoreBanner[] = [
     "verifiedAt": "2026-11-24"
   },
   {
-    "id": "barbours-black-friday-2026",
-    "affiliate": "barbours",
-    "slot": "top",
-    "href": "https://barbours.gogroup.com.br/emcasacomcecilia",
-    "art": {
-      "kind": "tag",
-      "value": "60%"
-    },
-    "endsAt": "2026-11-29T23:59:59-03:00",
-    "copy": {
-      "pt": {
-        "headline": "Black Friday prorrogada da Barbour's: até 60% OFF no site",
-        "text": "Campanha da própria Barbour's. Os produtos e as condições aparecem no site da loja.",
-        "action": "Ver a campanha",
-        "tag": "ATÉ"
-      }
-    },
-    "source": "Faixa e banners da home de thebarboursbeauty.com.br (\"Black Friday prorrogada!\", contador que termina à meia-noite de 29/11) e aviso da home (\"até 60% OFF no site\"), lidos no navegador em 29/11/2026",
-    "verifiedAt": "2026-11-29"
-  },
-  {
     "id": "baw-black-friday-2026",
     "affiliate": "baw",
     "slot": "top",
@@ -143,27 +122,6 @@ export const storeBannersData: StoreBanner[] = [
     "verifiedAt": "2026-11-24"
   },
   {
-    "id": "biobio-black-month-2026",
-    "affiliate": "biobio",
-    "slot": "top",
-    "href": "https://biobio.com.br/",
-    "art": {
-      "kind": "tag",
-      "value": "70%"
-    },
-    "endsAt": "2026-11-29T23:59:59-03:00",
-    "copy": {
-      "pt": {
-        "headline": "Black Friday da BioBio: até 70% OFF",
-        "text": "Campanha da própria BioBio, com frete grátis no Sul e no Sudeste acima de R$ 279. As condições aparecem no site da loja.",
-        "action": "Ver a campanha",
-        "tag": "ATÉ"
-      }
-    },
-    "source": "Faixa do topo de biobio.com.br (\"Black Friday até 70% OFF\", \"Últimas horas\", contador que termina à meia-noite de 29/11; \"Frete grátis Sul Sudeste, compras acima de 279,00\"), lida no navegador em 29/11/2026",
-    "verifiedAt": "2026-11-29"
-  },
-  {
     "id": "black-skull-black-friday-2026",
     "affiliate": "black-skull",
     "slot": "top",
@@ -182,46 +140,6 @@ export const storeBannersData: StoreBanner[] = [
     },
     "source": "Banner da home de blackskullusa.com.br (\"Últimas oportunidades Cyber Week — A Black Friday ainda não acabou. Produtos com até 40% OFF\") e página /blackfriday, lidos no navegador em 30/11/2026, sem data de fim. O progressivo de /blackfriday2026 seguiu sem entrar na sacola nos testes de 30/11",
     "verifiedAt": "2026-11-30"
-  },
-  {
-    "id": "bold-black-friday-2026",
-    "affiliate": "bold",
-    "slot": "top",
-    "href": "https://www.boldsnacks.com.br/discount/CECILIA15",
-    "art": {
-      "kind": "tag",
-      "value": "60%"
-    },
-    "endsAt": "2026-11-30T12:00:00-03:00",
-    "copy": {
-      "pt": {
-        "headline": "Black Friday da BOLD: até 60% OFF",
-        "text": "Campanha da própria BOLD. Os produtos e as condições aparecem no site da loja.",
-        "action": "Ver a campanha",
-        "tag": "ATÉ"
-      }
-    },
-    "source": "Faixa do topo de boldsnacks.com.br (\"Black Friday com até 60% OFF\", \"Últimas horas\", contador que termina ao meio-dia de 30/11; \"Frete grátis no site todo\"), lida no navegador em 29/11/2026",
-    "verifiedAt": "2026-11-29"
-  },
-  {
-    "id": "clea-store-brinde-tshirt-2026",
-    "affiliate": "clea-store",
-    "slot": "top",
-    "href": "https://www.cleastore.com.br/",
-    "art": {
-      "kind": "bag"
-    },
-    "endsAt": "2026-11-29T23:59:59-03:00",
-    "copy": {
-      "pt": {
-        "headline": "Black Friday da Cléa Store: T-shirt oversized de brinde",
-        "text": "Campanha da própria Cléa Store, em 29/11: uma T-shirt oversized grátis na compra de qualquer peça do site, além de descontos por produto. As condições aparecem no site da loja.",
-        "action": "Ver a campanha"
-      }
-    },
-    "source": "Faixa do topo da home de cleastore.com.br (\"Só hoje: frete grátis + T-shirt grátis em qualquer compra\", contador que termina à meia-noite de 29/11), lida no navegador em 29/11/2026",
-    "verifiedAt": "2026-11-29"
   },
   {
     "id": "clea-store-frete-gratis-2911",
