@@ -394,25 +394,6 @@ export const storeBannersData: StoreBanner[] = [
     "verifiedAt": "2026-11-29"
   },
   {
-    "id": "iws-brindes-progressivos-2026",
-    "affiliate": "i-wanna-sleep",
-    "slot": "mid",
-    "href": "https://www.iwannasleep.com.br",
-    "art": {
-      "kind": "bag"
-    },
-    "endsAt": "2026-11-30T23:59:59-03:00",
-    "copy": {
-      "pt": {
-        "headline": "Brindes progressivos na Black November da I Wanna Sleep",
-        "text": "Campanha da própria I Wanna Sleep: o brinde cresce com o valor do carrinho, durante o mês. As condições aparecem no site da loja.",
-        "action": "Ver a campanha"
-      }
-    },
-    "source": "Condições Black November do programa de afiliados (\"brindes progressivos durante todo o mês\"), passadas pelo Bruno em 04/11/2026",
-    "verifiedAt": "2026-11-04"
-  },
-  {
     "id": "la-ganexa-black-friday-2026",
     "affiliate": "la-ganexa",
     "slot": "top",
@@ -451,45 +432,6 @@ export const storeBannersData: StoreBanner[] = [
     "verifiedAt": "2026-11-27"
   },
   {
-    "id": "lejour-black-november-2026",
-    "affiliate": "lejour",
-    "slot": "top",
-    "href": "https://painel.lejour.com.br/onboarding/inicio?affiliate=emcasacomcecilia&source=the-coachers",
-    "art": {
-      "kind": "bag"
-    },
-    "endsAt": "2026-11-30T23:59:59-03:00",
-    "copy": {
-      "pt": {
-        "headline": "Black November da Lejour: planos Premium e Pro com 50% OFF",
-        "text": "Campanha da própria Lejour até 30/11. No site, o cupom BLACK50 da Lejour dá os 50%; no app, o desconto já aparece no preço.",
-        "action": "Ver a campanha"
-      }
-    },
-    "source": "Página lejour.com.br/black-friday/: \"Black November Lejour · 01 a 30/11\", Premium de R$ 99,90 por R$ 49,95, Pro de R$ 199,90 por R$ 99,95, \"No site: aplique o cupom BLACK50\", \"No app: o desconto já aparece no valor\" (21/11/2026)",
-    "verifiedAt": "2026-11-21"
-  },
-  {
-    "id": "lejour-black-week-2026",
-    "affiliate": "lejour",
-    "slot": "mid",
-    "href": "https://painel.lejour.com.br/onboarding/inicio?affiliate=emcasacomcecilia&source=the-coachers",
-    "art": {
-      "kind": "bag"
-    },
-    "startsAt": "2026-11-23T00:00:00-03:00",
-    "endsAt": "2026-11-29T23:59:59-03:00",
-    "copy": {
-      "pt": {
-        "headline": "Black Week da Lejour: taxa da lista de presentes de 3,89% por 1,99%",
-        "text": "Campanha da própria Lejour, para novos casais elegíveis. Segundo a Lejour, a taxa reduzida vale para toda a vida da lista.",
-        "action": "Ver a campanha"
-      }
-    },
-    "source": "Página lejour.com.br/black-friday/: \"Black Week · 23 a 29/11\", \"de 3,89% 1,99%\", \"para novos casais elegíveis · taxa vitalícia, vale para toda a vida da lista\" (21/11/2026)",
-    "verifiedAt": "2026-11-21"
-  },
-  {
     "id": "letseatit-black-friday-2026",
     "affiliate": "letseatit",
     "slot": "top",
@@ -508,25 +450,6 @@ export const storeBannersData: StoreBanner[] = [
     },
     "source": "Carrossel da home e banner de /collections/outlet de letseatit.com.br (\"Black Friday – as melhores ofertas do outlet com até 70% OFF\"), lidos no navegador em 04/11/2026",
     "verifiedAt": "2026-11-24"
-  },
-  {
-    "id": "magalu-black-das-blacks-2026",
-    "affiliate": "magalu",
-    "slot": "top",
-    "href": "https://www.magazinevoce.com.br/magazineemcasacomcecilia/",
-    "art": {
-      "kind": "bag"
-    },
-    "endsAt": "2026-11-30T23:59:59-03:00",
-    "copy": {
-      "pt": {
-        "headline": "Black das Blacks do Magalu: ofertas de Black Friday o mês todo",
-        "text": "Campanha do próprio Magalu. As condições aparecem na loja.",
-        "action": "Ver a campanha"
-      }
-    },
-    "source": "Página magazineluiza.com.br/lp/black-friday (\"a Black das Blacks Magalu é muito mais do que uma única sexta-feira, é um mês inteiro com ofertas da Black Friday\"), lida no navegador em 04/11/2026 e de novo em 22/11/2026, sem data de fim publicada",
-    "verifiedAt": "2026-11-22"
   },
   {
     "id": "mais-mu-blue-friday-2026",
