@@ -386039,6 +386039,378 @@ const reviewsChunk3: unknown[] = [
         ]
       }
     ]
+  },
+  {
+    "id": 1617,
+    "slug": "sandalia-reveillon-arezzo-schutz-zz-mall",
+    "locale": "pt",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "publishedAt": "1 de dezembro de 2026",
+    "publishedAtISO": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "isNew": true,
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "coupon": "ZZCUPOM43177",
+    "affiliate": "zz-mall",
+    "type": "Guia de Compra",
+    "title": "Sandália para o réveillon na ZZ Mall: branca, dourada, prata e rasteira, com preço e código",
+    "seoTitle": "Sandália de réveillon na ZZ Mall: cor, salto e preço",
+    "description": "Sandálias brancas, douradas, prateadas e rasteiras da Arezzo e da Schutz na ZZ Mall: preço de tabela, material e altura que a loja informa, e o que o código tira.",
+    "metaDescription": "ZZCUPOM43177 dá até 15% OFF em sandálias brancas, douradas, prateadas e rasteiras da Arezzo e da Schutz na ZZ Mall, no preço de tabela.",
+    "image": "/images/reviews/zz-mall/sandalia-reveillon-arezzo-schutz-zz-mall-hero-pt-v2.webp",
+    "imageAlt": "Três sandálias da ZZ Mall em fotos da loja, sobre fundo branco: dourada de salto bloco, branca de salto alto e prateada de tiras com strass. Faixa verde com o título Sandálias para o réveillon e o código ZZCUPOM43177.",
+    "cta": {
+      "text": "Abra a ZZ Mall pelo botão desta página, monte a sacola e, em “Possui voucher?”, digite ZZCUPOM43177 e clique em Aplicar antes de concluir a compra.",
+      "label": "Ir para a ZZ Mall",
+      "url": "https://zzmall.com.br/?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia",
+      "sponsored": true
+    },
+    "editorialNote": "Teste do código na sacola do site da ZZ Mall, sem concluir a compra. Ninguém usou as sandálias. Somos parceiros da ZZ Mall e podemos receber comissão.",
+    "decision": {
+      "takeIf": [
+        "Você quer sandália de salto ou rasteira de Arezzo ou Schutz para a noite, em branca, dourada ou prata, e prefere comprar num só site com o código.",
+        "A altura do salto pesa na escolha e a página traz o número, como nos modelos dourados e na prata de salto fino com 11 cm."
+      ],
+      "skipIf": [
+        "Precisa de material ou de altura em todos os modelos: a página não traz a altura em 8 dos 12 modelos.",
+        "A peça que você quer tem segundo preço na sacola e o código não entra nela."
+      ]
+    },
+    "relatedArticles": [
+      {
+        "slug": "cupom-zz-mall-como-usar"
+      },
+      {
+        "slug": "zz-mall-e-boa"
+      },
+      {
+        "slug": "cupom-arezzo-schutz-vans-zz-mall"
+      },
+      {
+        "slug": "zz-mall-reclame-aqui-nota-reputacao"
+      },
+      {
+        "slug": "look-natal-reveillon-2026-clea-store"
+      }
+    ],
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "Na ZZ Mall, sandálias Arezzo e Schutz para o réveillon vão de R$ 239,90 a R$ 850,00 no preço de tabela. O ZZCUPOM43177 entra no campo “Possui voucher?” da sacola e tira até 15% em peça com preço de tabela. Em peça com segundo preço, o desconto muda de uma para outra; confira cada linha na sacola."
+        ]
+      },
+      {
+        "heading": "Doze modelos em quatro grupos",
+        "paragraphs": [
+          "O código fica na [página do cupom ZZ Mall](/cupons/zz-mall). São 12 modelos de Arezzo e Schutz, três por grupo; a loja tem outras sandálias além dessas."
+        ]
+      },
+      {
+        "heading": "Branca: salto bloco, salto alto e meia-pata",
+        "paragraphs": [
+          "A Isabelli tem salto alto bloco; a sandália de tiras tem salto bloco. A Arlene, da Schutz, é meia-pata, e a descrição da loja a traz com salto bloco também. As três são brancas; o que muda é o salto e o preço."
+        ],
+        "comparisonTable": {
+          "caption": "Material e altura, como estão na página de cada modelo",
+          "headers": [
+            "Modelo",
+            "Marca",
+            "Material",
+            "Altura do salto"
+          ],
+          "rows": [
+            [
+              "Sandália Branca Couro Salto Alto Bloco Isabelli",
+              "Arezzo",
+              "Couro",
+              "Não informada"
+            ],
+            [
+              "Sandália Branca Couro Salto Bloco Tiras",
+              "Arezzo",
+              "Couro",
+              "Não informada"
+            ],
+            [
+              "Sandália Schutz Meia-Pata Arlene Couro Branca",
+              "Schutz",
+              "Não informado (o nome diz couro)",
+              "Não informada"
+            ]
+          ]
+        },
+        "image": {
+          "src": "/images/reviews/zz-mall/sandalia-branca-salto-bloco-tiras-arezzo-zz-mall.webp",
+          "alt": "Sandália Arezzo branca de tiras e salto bloco, em foto oficial da ZZ Mall",
+          "caption": "Foto oficial da ZZ Mall, do modelo de tiras com salto bloco.",
+          "objectFit": "portrait",
+          "aspectRatio": 0.7407
+        }
+      },
+      {
+        "heading": "Dourada: Lizard, strass e Keefa",
+        "paragraphs": [
+          "A dourada tem a Lizard, de salto médio bloco, a Strass, de salto médio fino, e a Keefa, da Schutz, meia-pata com salto grosso. Das três, só a Keefa declara couro no campo de material. A Lizard declara multimaterial, e a Strass deixa o campo vazio.",
+          "Para quem compara altura, este é o grupo em que todos os modelos trazem o número na página. Quem quer o salto mais baixo do grupo fica com a Lizard, de 6 cm; a Keefa é a mais alta."
+        ],
+        "comparisonTable": {
+          "caption": "Material e altura, como estão na página de cada modelo",
+          "headers": [
+            "Modelo",
+            "Marca",
+            "Material",
+            "Altura do salto"
+          ],
+          "rows": [
+            [
+              "Sandália Dourada Lizard Salto Médio Bloco",
+              "Arezzo",
+              "Multimaterial",
+              "6 cm"
+            ],
+            [
+              "Sandália Dourada Salto Médio Fino Strass",
+              "Arezzo",
+              "Não informado",
+              "8 cm"
+            ],
+            [
+              "Sandália Keefa Meia Pata Couro Dourada",
+              "Schutz",
+              "Couro",
+              "10,5 cm"
+            ]
+          ]
+        },
+        "image": {
+          "src": "/images/reviews/zz-mall/sandalia-dourada-strass-arezzo-zz-mall.webp",
+          "alt": "Sandália Arezzo dourada de salto médio fino com strass, em foto oficial da ZZ Mall",
+          "caption": "Foto oficial da ZZ Mall, do modelo dourado com strass.",
+          "objectFit": "portrait",
+          "aspectRatio": 0.7407
+        }
+      },
+      {
+        "heading": "Prata: tira única, strass e salto baixo",
+        "paragraphs": [
+          "A prata junta três formatos. A Tira Única da Arezzo tem salto fino e não traz altura. A Strass de tira curva, também da Arezzo, é a única prata com a altura preenchida na página. A Schutz de bico quadrado é de salto baixo, pelo nome.",
+          "Quem prefere salto baixo fica com a Schutz. Quem quer salto fino tem as duas Arezzo, e a de tira curva é a que mostra a altura."
+        ],
+        "comparisonTable": {
+          "caption": "Material e altura, como estão na página de cada modelo",
+          "headers": [
+            "Modelo",
+            "Marca",
+            "Material",
+            "Altura do salto"
+          ],
+          "rows": [
+            [
+              "Sandália Prateada Salto Fino Tira Única",
+              "Arezzo",
+              "Não informado",
+              "Não informada"
+            ],
+            [
+              "Sandália Prateada Strass Salto Fino Tira Curva",
+              "Arezzo",
+              "Multimaterial",
+              "11 cm"
+            ],
+            [
+              "Sandália Schutz Salto Baixo Bico Quadrado Couro Prata",
+              "Schutz",
+              "Não informado (o nome diz couro)",
+              "Não informada"
+            ]
+          ]
+        },
+        "image": {
+          "src": "/images/reviews/zz-mall/sandalia-prata-salto-baixo-schutz-zz-mall.webp",
+          "alt": "Sandália Schutz prata de salto baixo e bico quadrado, em foto oficial da ZZ Mall",
+          "caption": "Foto oficial da ZZ Mall, do modelo prata de salto baixo.",
+          "objectFit": "portrait",
+          "aspectRatio": 0.6875
+        }
+      },
+      {
+        "heading": "Rasteira: sem altura de salto",
+        "paragraphs": [
+          "Os três modelos de rasteira não trazem altura de salto na página. A Arezzo branca e a prateada com pedrarias são rasteiras pelo nome. A prateada diz “salto rasteiro” na descrição, e a Schutz dourada tem pedras na tira.",
+          "Entre as douradas, a Lizard tem o salto mais baixo com altura informada, de 6 cm. Se prefere rasteira, há opções branca, prateada e dourada."
+        ],
+        "comparisonTable": {
+          "caption": "Material e altura, como estão na página de cada modelo",
+          "headers": [
+            "Modelo",
+            "Marca",
+            "Material",
+            "Altura do salto"
+          ],
+          "rows": [
+            [
+              "Sandália Rasteira Branca Couro Bico Redondo",
+              "Arezzo",
+              "Não informado (o nome diz couro)",
+              "Não informada"
+            ],
+            [
+              "Sandália Rasteira Prateada Bico Redondo Pedrarias",
+              "Arezzo",
+              "Não informado",
+              "Não informada"
+            ],
+            [
+              "Sandália Rasteira Bico Redondo Pedras Dourada",
+              "Schutz",
+              "Multimaterial",
+              "Não informada"
+            ]
+          ]
+        },
+        "image": {
+          "src": "/images/reviews/zz-mall/sandalia-rasteira-dourada-schutz-zz-mall.webp",
+          "alt": "Sandália Schutz rasteira dourada com pedras, em foto oficial da ZZ Mall",
+          "caption": "Foto oficial da ZZ Mall, do modelo rasteiro dourado com pedras.",
+          "objectFit": "portrait",
+          "aspectRatio": 0.6875
+        }
+      },
+      {
+        "heading": "Material e altura: o que a página informa",
+        "paragraphs": [
+          "A loja informa material e altura em campos próprios, e nem todos vêm preenchidos. Nas 12 páginas, seis modelos deixam o material vazio, e oito trazem a altura zerada. Quando o nome diz couro e o campo vem vazio, a tabela mostra as duas coisas.",
+          "A loja não informa largura nem medida da tira nessas páginas."
+        ]
+      },
+      {
+        "heading": "Preço com o código: a conta de 15%",
+        "paragraphs": [
+          "Conta nossa: 15% sobre o preço exibido. Na sacola, a Isabelli saiu por R$ 305,92 e a Lizard, por R$ 288,92; esses dois valores são do carrinho. Os outros são a conta, e os centavos podem sair um a mais ou a menos na sacola."
+        ],
+        "comparisonTable": {
+          "caption": "Preço exibido na página de cada modelo e o valor com o código",
+          "headers": [
+            "Modelo",
+            "Preço exibido",
+            "Com o código (15%)"
+          ],
+          "rows": [
+            [
+              "Isabelli, Arezzo, branca",
+              "R$ 359,90",
+              "R$ 305,92 (visto na sacola)"
+            ],
+            [
+              "Salto bloco com tiras, Arezzo, branca",
+              "R$ 379,90",
+              "R$ 322,92"
+            ],
+            [
+              "Arlene, Schutz, branca",
+              "R$ 850,00",
+              "R$ 722,50"
+            ],
+            [
+              "Lizard, Arezzo, dourada",
+              "R$ 339,90",
+              "R$ 288,92 (visto na sacola)"
+            ],
+            [
+              "Strass, Arezzo, dourada",
+              "R$ 399,90",
+              "R$ 339,92"
+            ],
+            [
+              "Keefa, Schutz, dourada",
+              "R$ 690,00",
+              "R$ 586,50"
+            ],
+            [
+              "Tira Única, Arezzo, prata",
+              "R$ 339,90",
+              "R$ 288,92"
+            ],
+            [
+              "Strass de tira curva, Arezzo, prata",
+              "R$ 399,90",
+              "R$ 339,92"
+            ],
+            [
+              "Salto baixo, Schutz, prata",
+              "R$ 590,00",
+              "R$ 501,50"
+            ],
+            [
+              "Rasteira branca, Arezzo",
+              "R$ 239,90",
+              "R$ 203,92"
+            ],
+            [
+              "Rasteira prateada com pedrarias, Arezzo",
+              "R$ 399,90",
+              "R$ 339,92"
+            ],
+            [
+              "Rasteira dourada com pedras, Schutz",
+              "R$ 490,00",
+              "R$ 416,50"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Segundo preço: o desconto depende da peça",
+        "paragraphs": [
+          "Nenhuma das 12 sandálias mostra segundo preço. A etiqueta “até 40% OFF”, que aparece em várias delas, não tira o código: a Lizard tem a etiqueta e levou os 15% na sacola.",
+          "Com segundo preço, muda de uma peça para outra. No teste de 1º/12, o ZZCUPOM43177 tirou 15% nas peças em que foi aplicado. Entre as remarcadas, uma bolsa Schutz recebeu o desconto e uma sandália Arezzo ficou de fora. Confira a linha de cada peça na sacola."
+        ]
+      },
+      {
+        "heading": "Como aplicar o código na sacola",
+        "bullets": [
+          "**Monte a sacola.** Escolha a peça e o número, e clique em Adicionar à sacola.",
+          "**Abra o campo do voucher.** Na sacola, clique em “Possui voucher?”.",
+          "**Digite o código.** Escreva ZZCUPOM43177 e clique em Aplicar. A sacola mostra “Voucher aplicado”.",
+          "**Confira cada peça.** Veja a linha de desconto e o preço novo de cada item antes de concluir a compra."
+        ],
+        "postParagraphs": [
+          "Mesmo chegando pelo botão desta página, digite o código na sacola. O passo a passo com a sacola aparece no [guia do cupom ZZ Mall](/reviews/cupom-zz-mall-como-usar)."
+        ]
+      },
+      {
+        "heading": "Frete e troca",
+        "paragraphs": [
+          "O frete e o prazo saem pelo CEP, na sacola.",
+          "A central de trocas diz que a troca por outro produto ficou desabilitada, exceto em caso de defeito, com prazo de 90 dias do recebimento. Para os outros motivos, a devolução vale em até 7 dias corridos depois do recebimento, com reembolso ou crédito na loja, e pede nota fiscal. Fora do defeito, o tamanho não se troca: confira a numeração antes de concluir."
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Qual é o cupom da ZZ Mall? É o ZZCUPOM43177, que tira até 15% em peça com preço de tabela. Ele entra no campo “Possui voucher?” da sacola.",
+          "A sandália da ZZ Mall tem a altura do salto informada? Só em parte dos modelos: o capítulo de material e altura diz quais trazem o número e quais deixam o campo zerado.",
+          "O cupom vale em sandália em promoção? Vale na peça com preço de tabela. Se a sandália tiver segundo preço, o desconto depende da peça, e a sacola mostra o valor antes de pagar.",
+          "Quanto fica a sandália com o cupom ZZCUPOM43177? Até 15% sobre o preço exibido, e a tabela do capítulo de preço traz a conta de cada modelo.",
+          "A ZZ Mall tem frete grátis para sandália? O frete e o prazo saem pelo CEP, na sacola. Este texto não conferiu o valor do frete."
+        ],
+        "postParagraphs": [
+          "Para um look completo na mesma noite, o [look de réveillon da Cléa Store](/reviews/look-natal-reveillon-2026-clea-store) mostra roupa de festa. Sobre a loja em si, veja [se a ZZ Mall é confiável](/reviews/zz-mall-e-boa)."
+        ]
+      }
+    ]
   }
 ];
 
