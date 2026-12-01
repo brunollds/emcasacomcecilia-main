@@ -1,7 +1,7 @@
 import type { TranslatedLocale } from '@/lib/couponTranslations';
 
-// Os textos da seção da data comercial nas homes dos 9 idiomas, por edição (o `id` em content/home-events.json): uma
-// data sem textos aqui não aparece fora do PT. `{days}` e `{total}` são trocados pelo número.
+// Os textos da seção da data comercial nas homes dos outros idiomas, por edição (o `id` em content/home-events.json,
+// em events ou localeEvents): uma data sem textos aqui não aparece fora do PT. `{days}` e `{total}` são trocados pelo número.
 export type LocaleEventCopy = {
   title: string;
   countdown: { days: string; tomorrow: string; today: string; last: string };
@@ -83,6 +83,81 @@ const BLACK_FRIDAY_2026: Record<TranslatedLocale, LocaleEventCopy> = {
   },
 };
 
+// A faixa própria de fim de ano (localeEvents): contagem até 31/12; o `last` só aparece em 01/01, o último dia.
+const YEAR_END_2026: Record<TranslatedLocale, LocaleEventCopy> = {
+  en: {
+    title: 'Holiday & Year-End',
+    countdown: { days: '{days} days to New Year’s Eve', tomorrow: 'it’s tomorrow', today: 'it’s today', last: 'last day' },
+    guideSuffix: ', year-end guide',
+    showAll: 'Show all {total} guides',
+    showLess: 'Show less',
+  },
+  es: {
+    title: 'Fiestas y Fin de Año',
+    countdown: { days: 'faltan {days} días para Nochevieja', tomorrow: 'es mañana', today: 'es hoy', last: 'último día' },
+    guideSuffix: ', guía de fin de año',
+    showAll: 'Mostrar las {total} guías',
+    showLess: 'Mostrar menos',
+  },
+  fr: {
+    title: 'Fêtes et fin d’année',
+    countdown: { days: 'encore {days} jours avant la Saint-Sylvestre', tomorrow: 'c’est demain', today: 'c’est aujourd’hui', last: 'dernier jour' },
+    guideSuffix: ', guide de fin d’année',
+    showAll: 'Afficher les {total} guides',
+    showLess: 'Afficher moins',
+  },
+  de: {
+    title: 'Feiertage & Jahresende',
+    countdown: { days: 'noch {days} Tage bis Silvester', tomorrow: 'schon morgen', today: 'heute', last: 'letzter Tag' },
+    guideSuffix: ', Jahresend-Ratgeber',
+    showAll: 'Alle {total} Ratgeber anzeigen',
+    showLess: 'Weniger anzeigen',
+  },
+  it: {
+    title: 'Feste e fine anno',
+    countdown: { days: 'mancano {days} giorni a San Silvestro', tomorrow: 'è domani', today: 'è oggi', last: 'ultimo giorno' },
+    guideSuffix: ', guida di fine anno',
+    showAll: 'Mostra tutte le {total} guide',
+    showLess: 'Mostra meno',
+  },
+  ja: {
+    title: 'ホリデー・年末年始',
+    countdown: { days: '大晦日まであと{days}日', tomorrow: '明日です', today: '今日です', last: '最終日' },
+    guideSuffix: '、年末年始ガイド',
+    showAll: '全{total}件のガイドを表示',
+    showLess: '表示を減らす',
+  },
+  ko: {
+    title: '연말·홀리데이',
+    countdown: { days: '12월 31일까지 {days}일', tomorrow: '내일입니다', today: '오늘입니다', last: '마지막 날' },
+    guideSuffix: ', 연말 가이드',
+    showAll: '가이드 {total}개 모두 보기',
+    showLess: '간략히 보기',
+  },
+  'zh-hant': {
+    title: '歲末節慶',
+    countdown: { days: '距離跨年還有 {days} 天', tomorrow: '就在明天', today: '就是今天', last: '最後一天' },
+    guideSuffix: '，歲末指南',
+    showAll: '顯示全部 {total} 篇指南',
+    showLess: '收合',
+  },
+  'zh-hans': {
+    title: '年末节庆',
+    countdown: { days: '距离跨年还有 {days} 天', tomorrow: '就在明天', today: '就是今天', last: '最后一天' },
+    guideSuffix: '，年末指南',
+    showAll: '显示全部 {total} 篇指南',
+    showLess: '收起',
+  },
+  ar: {
+    title: 'موسم نهاية العام',
+    countdown: { days: 'الأيام المتبقية حتى رأس السنة: {days}', tomorrow: 'غدًا', today: 'اليوم', last: 'اليوم الأخير' },
+    guideSuffix: '، دليل نهاية العام',
+    showAll: 'عرض جميع الأدلة ({total})',
+    showLess: 'عرض أقل',
+  },
+};
+
 export const LOCALE_EVENT_COPY: Record<string, Record<TranslatedLocale, LocaleEventCopy>> = {
   'black-friday-2026': BLACK_FRIDAY_2026,
+  'year-end-2026': YEAR_END_2026,
 };
