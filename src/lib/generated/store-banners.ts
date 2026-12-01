@@ -620,18 +620,18 @@ export const storeBannersData: StoreBanner[] = [
     "href": "https://br.shein.com/ark/5231?test=5051&url_from=affiliate_koc_6177013015&scene=1&ad_type=KOC&language=pt-br&siteuid=br&version_bid=101804616,101804641&version_eid=100693341&landing_page_id=5231&ad_test_id=49940&campaign=picklist&koc_id=6177013015&requestId=903986f526dd9d1c&search_redir=1&src_module=search&ici=s1%60EditSearch%604CW5Y%60_fb%60d1%60PageOthers&src_identifier=st%3D2%60sc%3D4CW5Y%60sr%3D0%60ps%3D1&tv_b=2&src_tab_page_id=page_home1786396601153&search_words=4CW5Y&campaign_id=20",
     "art": {
       "kind": "tag",
-      "value": "95%"
+      "value": "90%"
     },
     "copy": {
       "pt": {
-        "headline": "Black Friday da SHEIN: até 95% OFF",
-        "text": "Campanha da própria SHEIN, que também anuncia frete grátis sem valor mínimo. As condições aparecem no site da SHEIN.",
+        "headline": "Cyber Monday da SHEIN: até 90% OFF",
+        "text": "Campanha da própria SHEIN. As condições aparecem no site da SHEIN.",
         "action": "Ver a campanha",
         "tag": "ATÉ"
       }
     },
-    "source": "Banner da home de br.shein.com (\"Frete grátis sem valor mínimo\", \"até 95% OFF\", selo de Black Friday), lido no navegador em 27/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-27"
+    "source": "Banner da home de br.shein.com (\"Ofertas da Cyber Monday, até 90% OFF\"), lido no navegador em 01/12/2026, sem data de fim",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "shein-novos-usuarios",
@@ -820,46 +820,9 @@ export const storeBannersData: StoreBanner[] = [
         "tag": "ATÉ"
       }
     },
-    "source": "Faixa do topo de skelt.com.br (\"20% OFF em duos e 25% OFF em Kits\", \"+10% OFF no Pix\"), lida no navegador em 27/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-27"
-  },
-  {
-    "id": "toda-up-black-november-2026",
-    "affiliate": "toda-up",
-    "slot": "top",
-    "href": "https://todaup.com/discount/MAUAD?redirect=/collections/squad-toda-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao",
-    "art": {
-      "kind": "tag",
-      "value": "40%"
-    },
-    "copy": {
-      "pt": {
-        "headline": "Black Friday da Toda Up: até 40% OFF no site todo",
-        "text": "Campanha da própria Toda Up: 30% OFF com 1 ou 2 produtos participantes, 35% com 3 ou 4 e 40% com 5 ou mais. Tem frete grátis e 10% de cashback; as condições aparecem no site da loja.",
-        "action": "Ver a campanha",
-        "tag": "ATÉ"
-      }
-    },
-    "source": "/pages/regras-black-week-todos-os-produtos de todaup.com (desde 26/11, às 11h: 1 ou 2 produtos 30%, 3 ou 4 35%, 5 ou mais 40%; \"sem data de encerramento definida\") e home (frete grátis e 10% de cashback), lidos no navegador em 29/11/2026",
-    "verifiedAt": "2026-11-29"
-  },
-  {
-    "id": "toda-up-brinde-protetor-2026",
-    "affiliate": "toda-up",
-    "slot": "mid",
-    "href": "https://todaup.com/discount/MAUAD?redirect=/collections/squad-toda-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao",
-    "art": {
-      "kind": "bag"
-    },
-    "copy": {
-      "pt": {
-        "headline": "Toda Up: Protetor de Silicone de brinde acima de R$ 249,90",
-        "text": "Campanha da própria Toda Up na Black Friday: compras acima de R$ 249,90 ganham um Protetor de Silicone. As condições aparecem no site da loja.",
-        "action": "Ver a campanha"
-      }
-    },
-    "source": "Janela e banner da home de todaup.com (\"Brinde em compras acima de R$ 249,90\", Protetor de Silicone), lidos no navegador em 27/11/2026; regra de 23/11 no quadro das páginas de produto",
-    "verifiedAt": "2026-11-27"
+    "source": "Faixa do topo de skelt.com.br (\"20% OFF em duos e 25% OFF em Kits\", \"+10% OFF no Pix\") e cronômetro \"Últimas horas de desconto!\", que termina à meia-noite de 01/12 e não reinicia a cada visita, lidos no navegador em 01/12/2026",
+    "endsAt": "2026-12-01T23:59:59-03:00",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "yesstyle-black-friday-sale-2026",
