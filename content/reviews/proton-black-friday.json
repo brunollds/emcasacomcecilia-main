@@ -3,8 +3,8 @@
   "slug": "proton-black-friday",
   "locale": "en",
   "translationKey": "proton-black-friday",
-  "title": "Proton Black Friday 2026 is over: what the campaign offered and today's discounts",
-  "seoTitle": "Proton Black Friday 2026 is over: current discounts",
+  "title": "Proton Black Friday 2026: how it went and where to see current offers",
+  "seoTitle": "Proton Black Friday 2026: how it went and current offers",
   "type": "Campaign ended",
   "category": "cupons-como-usar",
   "reviewKind": "guia",
@@ -65,13 +65,13 @@
       "heading": "What happens at renewal",
       "paragraphs": [
         "The campaign price covers the first period only. In the FAQ of its Black Friday pages, Proton says the subscription renews automatically at the standard price every billing cycle unless you cancel.",
-        "In today's prices, VPN Plus renews at $83.88 every 12 months and Proton Unlimited at $119.88. Proton's terms say renewal follows the price in force on that date, so the figure may change by then. To avoid renewing, cancel the renewal in your account dashboard before the date. Write the date down on the day you buy."
+        "After the first period, VPN Plus and Proton Unlimited renew at the price in force on that date, according to Proton's terms, and the figure may change by then. To avoid renewing, cancel the renewal in your account dashboard before the date. Write the date down on the day you buy."
       ]
     },
     {
       "heading": "What the discount is measured against",
       "paragraphs": [
-        "According to Proton, discounts are calculated on the regular monthly price: $9.99 for VPN Plus and $12.99 for Proton Unlimited. That is why the percentage looks big, but what counts is the total billed upfront.",
+        "According to Proton, discounts are calculated on the regular monthly price of each plan. That is why the percentage looks big, but what counts is the total billed upfront.",
         "To decide where to buy, compare the same plan for the same term, always by the 24-month total and the renewal price. The percentages use the monthly plan as their reference, and the totals on each page change over time."
       ]
     },
@@ -86,7 +86,7 @@
       "heading": "VPN Plus alone or Proton Unlimited",
       "paragraphs": [
         "VPN Plus is the paid VPN only: according to Proton, 10 devices at a time, servers in more than 140 countries and an ad and malware blocker. Subscribers keep the free plans for email, cloud storage and passwords.",
-        "Proton Unlimited bundles VPN Plus, Mail Plus, Drive Plus and Pass Plus, with 500 GB of storage. It costs $119.88 a year on the public page, with no first-year discount, and renews at the same price.",
+        "Proton Unlimited bundles VPN Plus, Mail Plus, Drive Plus and Pass Plus, with 500 GB of storage.",
         "If you only need the paid VPN, choose VPN Plus. Proton does not allow multiple Plus subscriptions on the same account. Unlimited brings the paid VPN, email and storage features together with 500 GB in one account; choose it for the features and space you will use, and compare renewal costs."
       ]
     },
@@ -120,8 +120,8 @@
       "heading": "Frequently asked questions",
       "bullets": [
         "Does Proton have a discount coupon? There is no coupon: the discount shows in the price, in your country's currency, with the renewal price next to it. Current discounts are on [Proton's coupons page](/en/coupons/proton).",
-        "How much did Proton VPN cost on Black Friday? The campaign is over, and today's prices are on [Proton's coupons page](/en/coupons/proton), with each plan's renewal price next to it.",
-        "Does the campaign price apply at renewal? No. After the first period, the subscription renews at the standard price. In today's prices, that is $83.88 every 12 months for VPN Plus.",
+        "Where can I see Proton's offers after Black Friday? On [Proton's coupons page](/en/coupons/proton), with each plan's renewal price next to it.",
+        "Does the campaign price apply at renewal? No. After the first period, the subscription renews at the standard price, shown next to each plan on [Proton's coupons page](/en/coupons/proton).",
         "Do existing Proton customers get a discount? The page says the offers are for new users. According to Proton, people who already have an account see their offers after signing in.",
         "Can I ask for a refund? Yes, within 30 days of the initial purchase, through the support form, once per user and for subscriptions made through Proton's official channels."
       ]

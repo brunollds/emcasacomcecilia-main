@@ -206,7 +206,7 @@
         ]
       },
       "postParagraphs": [
-        "Pagar 12 meses seguidos en el mensual costaría $155.88. El año cobrado de una vez sale por $119.88, y la renovación sigue en el mismo valor. El plan de 2 años cuesta $191.76, $48.00 menos que dos años seguidos del plan de 1 año ($239.76). El de 2 años inmoviliza el dinero durante más tiempo.",
+        "Pagar 12 meses seguidos en el mensual costaría $155.88. El año cobrado de una vez sale por $119.88, y la renovación sigue en el mismo valor. El plan de 2 años cuesta $191.76, $48.00 menos que dos años seguidos del plan de 1 año ($239.76). En el de 2 años, pagas los 24 meses de una vez.",
         "La renovación es automática, según el sitio de Proton. Anota la fecha del cobro el día de la compra. En la lectura del 01/12/2026, la página de precios de Proton VPN mostraba el ciclo de 1 mes sin descuento ($12.99 en Unlimited). La oferta de $1.00 el primer mes de Unlimited era de Black Friday y terminó."
       ],
       "image": {
@@ -265,7 +265,7 @@
       "heading": "Preguntas frecuentes",
       "bullets": [
         "¿Se puede contratar VPN Plus y Mail Plus en la misma cuenta? No. Proton dice que una cuenta no puede tener dos planes Plus; para tener los dos de pago, el camino es Unlimited, que incluye la VPN de pago con hasta 10 dispositivos.",
-        "¿Existe cupón de descuento para Proton Unlimited? No hay cupón. El descuento aparece directamente en el precio del plan, calculado sobre el mensual, y el valor de la renovación viene al lado. Con nuestro enlace, Proton anuncia hasta un 30 % de descuento en el primer año.",
+        "¿Existe cupón de descuento para Proton Unlimited? No hay cupón. El descuento aparece directamente en el precio del plan, calculado sobre el mensual, y el valor de la renovación viene al lado.",
         "¿Existe un Proton Unlimited vitalicio? Proton dice que no lo vende. La cuenta vitalicia solo sale en la rifa benéfica de fin de año; en la página de soporte de la empresa, el paquete vitalicio descrito por $199 cubre únicamente Pass y SimpleLogin.",
         "¿Qué pasa con mis archivos si cancelo? Según las preguntas frecuentes de Proton, cancelar es hacer un downgrade en el panel. Mantienes el acceso, pero tienes que borrar lo que exceda el límite del plan nuevo; con el límite lleno, la cuenta no recibe correo ni sube archivos.",
         "¿Cómo funciona el reembolso de 30 días? Según los términos, vale para la compra inicial, una vez por usuario, y la solicitud y la cancelación tienen que hacerse dentro del plazo; la solicitud se hace por el formulario de soporte y solo vale para una suscripción hecha directamente con Proton."
@@ -275,7 +275,7 @@
   "pros": [],
   "cons": [],
   "cta": {
-    "text": "Con nuestro enlace, el Unlimited anual tiene hasta un 30 % de descuento en el primer año, y la renovación sale al precio vigente, hoy $119.88 cada 12 meses. El cobro es por adelantado y la renovación es automática; confirma la moneda y el total en el pago.",
+    "text": "El Unlimited anual cuesta hoy $119.88 en la página pública de Proton, y la renovación sale al precio vigente, hoy el mismo valor. El cobro es por adelantado y la renovación es automática; confirma la moneda y el total en el pago.",
     "label": "Consigue hasta un 80 % de descuento con el enlace",
     "url": "https://go.getproton.me/SH39K",
     "sponsored": true

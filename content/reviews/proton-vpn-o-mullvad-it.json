@@ -37,7 +37,7 @@
     {
       "heading": "Due modelli di prezzo: tariffa fissa o sconto in base alla durata",
       "paragraphs": [
-        "Mullvad indica una sola tariffa: 5 € al mese, sia per 1 mese sia per 1 anno o più, senza piano lungo scontato. Mullvad dice di mantenere i 5 € dal 2009, e la sua pagina mostra l'equivalente di 5,47 $. Proton fa l'opposto: il mensile è il più caro (9,99 $) e lo sconto cresce con la durata, addebitato in un'unica soluzione, prima di rinnovare a un valore più alto.",
+        "Mullvad indica una sola tariffa: 5 € al mese, sia per 1 mese sia per 1 anno o più, senza piano lungo scontato. Mullvad dice di mantenere i 5 € dal 2009, e la sua pagina mostra la conversione in dollari, che cambia con il tasso di cambio; nella nostra lettura erano 5,47 $. Proton fa l'opposto: il mensile è il più caro (9,99 $) e lo sconto cresce con la durata, addebitato in un'unica soluzione, prima di rinnovare a un valore più alto.",
         "Proton pubblica i prezzi in dollari. Mullvad addebita in euro, IVA inclusa, e la sua pagina mostra un equivalente in dollari, che è la cifra con cui le mettiamo a confronto. I prezzi di Proton sono quelli delle pagine dei partner, a cui porta il nostro link. Il conto di 12 e 24 mesi di Mullvad è nostro: mesi per 5,47 $."
       ],
       "comparisonTable": {
@@ -76,7 +76,7 @@
         ]
       },
       "postParagraphs": [
-        "Ci sono due ribaltamenti. Sul mese singolo, Mullvad costa quasi la metà. Nel primo ciclo il conto si inverte: il 1º anno di Proton, con il nostro link, costa 47,88 $ contro i 65,64 $ di Mullvad, e i 24 mesi costano 71,76 $ contro 131,28 $. Al rinnovo si inverte di nuovo: 83,88 $ all'anno con Proton contro 65,64 $ con Mullvad.",
+        "Mullvad costa meno per chi paga mese per mese: quasi la metà. VPN Plus costa meno nei primi 24 mesi con il nostro link: il 1º anno a 47,88 $ contro i 65,64 $ di Mullvad, e i 24 mesi a 71,76 $ contro 131,28 $. Il rinnovo annuale di VPN Plus costa più di 12 mesi di Mullvad: 83,88 $ contro 65,64 $.",
         "Il prezzo di Proton viene dalle pagine dei partner e vale per il primo periodo. Lo sconto è calcolato sul mensile e ogni rinnovo costa il prezzo in vigore in quella data. Mullvad addebita in euro (5 € al mese, IVA inclusa), quindi la cifra in dollari è solo la conversione della sua pagina: ciò che arriva sulla tua carta dipende dal cambio e dalle eventuali commissioni della tua banca.",
         "Sulla pagina pubblica di Proton, il piano di 1 anno costa 53,88 $ il primo anno e quello di 2 anni 83,76 $. Con il nostro link, il piano di 1 anno costa 47,88 $ e quello di 2 anni 71,76 $, cioè 2,99 $ al mese.",
         "Nella lettura del 01/12/2026, il selettore delle pagine pubbliche di Proton mostrava anche i prezzi in euro con le stesse cifre di listino dei piani pubblici in dollari (ad esempio 53,88 € nel primo anno di VPN Plus e 83,88 € al rinnovo annuale); la pagina partner mostra il prezzo da 2 anni con la stessa cifra anche in euro (71,76 €)."

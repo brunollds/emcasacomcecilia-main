@@ -206,7 +206,7 @@
         ]
       },
       "postParagraphs": [
-        "12 Monate hintereinander im Monatstarif zu zahlen, würde 155,88 $ kosten. Das auf einmal berechnete Jahr kommt auf 119,88 $, und die Verlängerung bleibt beim selben Betrag. Der 2-Jahres-Tarif kostet 191,76 $, also 48,00 $ weniger als zwei Jahre hintereinander im 1-Jahres-Tarif (239,76 $). Der 2-Jahres-Tarif bindet das Geld länger.",
+        "12 Monate hintereinander im Monatstarif zu zahlen, würde 155,88 $ kosten. Das auf einmal berechnete Jahr kommt auf 119,88 $, und die Verlängerung bleibt beim selben Betrag. Der 2-Jahres-Tarif kostet 191,76 $, also 48,00 $ weniger als zwei Jahre hintereinander im 1-Jahres-Tarif (239,76 $). Beim 2-Jahres-Tarif zahlen Sie die 24 Monate auf einmal.",
         "Die Verlängerung erfolgt laut Website von Proton automatisch. Notieren Sie sich das Abrechnungsdatum am Tag des Kaufs. Bei der Abfrage am 01.12.2026 zeigte die Preisseite von Proton VPN den 1-Monats-Zyklus ohne Rabatt (12,99 $ bei Unlimited). Das Angebot von 1,00 $ für den ersten Monat von Unlimited gehörte zum Black Friday und ist beendet."
       ],
       "image": {
@@ -265,7 +265,7 @@
       "heading": "Häufige Fragen",
       "bullets": [
         "Kann ich VPN Plus und Mail Plus im selben Konto abonnieren? Nein. Proton sagt, ein Konto könne nicht zwei Plus-Tarife haben; um beide bezahlt zu haben, ist der Weg Unlimited, das das bezahlte VPN mit bis zu 10 Geräten enthält.",
-        "Gibt es einen Rabattgutschein für Proton Unlimited? Es gibt keinen Gutschein. Der Rabatt erscheint direkt im Preis des Tarifs, berechnet auf den Monatspreis, mit dem Verlängerungsbetrag daneben. Über unseren Link bewirbt Proton im ersten Jahr bis zu 30 % Rabatt.",
+        "Gibt es einen Rabattgutschein für Proton Unlimited? Es gibt keinen Gutschein. Der Rabatt erscheint direkt im Preis des Tarifs, berechnet auf den Monatspreis, mit dem Verlängerungsbetrag daneben.",
         "Gibt es ein Proton Unlimited auf Lebenszeit? Proton sagt, es verkaufe keines. Das Lifetime-Konto wird nur bei der Wohltätigkeitsverlosung zum Jahresende vergeben; auf der Support-Seite des Unternehmens deckt das dort beschriebene Lifetime-Paket für 199 $ nur Pass und SimpleLogin ab.",
         "Was passiert mit meinen Dateien, wenn ich kündige? Laut der FAQ von Proton ist Kündigen ein Downgrade im Dashboard. Sie behalten den Zugang, müssen aber löschen, was das Limit des neuen Tarifs übersteigt; bei vollem Limit empfängt das Konto keine E-Mails und lädt keine Dateien hoch.",
         "Wie funktioniert die Erstattung innerhalb von 30 Tagen? Nach den Bedingungen gilt sie für den Erstkauf, einmal pro Nutzer, und sowohl der Antrag als auch die Kündigung müssen innerhalb der Frist erfolgen; der Antrag läuft über das Support-Formular und gilt nur für ein direkt bei Proton abgeschlossenes Abonnement."
@@ -275,7 +275,7 @@
   "pros": [],
   "cons": [],
   "cta": {
-    "text": "Über unseren Link hat Unlimited im Jahrestarif im ersten Jahr bis zu 30 % Rabatt, und die Verlängerung erfolgt zum jeweils gültigen Preis, heute 119,88 $ alle 12 Monate. Die Abrechnung erfolgt im Voraus und die Verlängerung automatisch; prüfen Sie Währung und Gesamtbetrag an der Kasse.",
+    "text": "Unlimited im Jahrestarif kostet heute 119,88 $ auf der öffentlichen Seite von Proton, und die Verlängerung erfolgt zum jeweils gültigen Preis, heute demselben Betrag. Die Abrechnung erfolgt im Voraus und die Verlängerung automatisch; prüfen Sie Währung und Gesamtbetrag an der Kasse.",
     "label": "Bis zu 80 % Rabatt über den Link sichern",
     "url": "https://go.getproton.me/SH39K",
     "sponsored": true

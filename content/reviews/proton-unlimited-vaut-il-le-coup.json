@@ -206,7 +206,7 @@
         ]
       },
       "postParagraphs": [
-        "Payer 12 mois d'affilée au mensuel coûterait 155,88 $. L'année facturée en une fois revient à 119,88 $, et le renouvellement reste au même montant. L'offre de 2 ans coûte 191,76 $, soit 48,00 $ de moins que deux années d'affilée de l'offre d'1 an (239,76 $). Celle de 2 ans immobilise l'argent plus longtemps.",
+        "Payer 12 mois d'affilée au mensuel coûterait 155,88 $. L'année facturée en une fois revient à 119,88 $, et le renouvellement reste au même montant. L'offre de 2 ans coûte 191,76 $, soit 48,00 $ de moins que deux années d'affilée de l'offre d'1 an (239,76 $). Avec celle de 2 ans, vous payez les 24 mois en une fois.",
         "Le renouvellement est automatique, selon le site de Proton. Notez la date de prélèvement le jour de l'achat. Lors de la lecture du 01/12/2026, la page des tarifs de Proton VPN affichait le cycle d'1 mois sans réduction (12,99 $ pour Unlimited). L'offre à 1,00 $ le premier mois d'Unlimited était celle du Black Friday et elle est terminée."
       ],
       "image": {
@@ -265,7 +265,7 @@
       "heading": "Questions fréquentes",
       "bullets": [
         "Peut-on souscrire VPN Plus et Mail Plus sur le même compte ? Non. Proton indique qu'un compte ne peut pas avoir deux offres Plus ; pour avoir les deux payants, la voie est Unlimited, qui inclut le VPN payant avec jusqu'à 10 appareils.",
-        "Existe-t-il un coupon de réduction pour Proton Unlimited ? Il n'y a pas de coupon. La réduction apparaît directement dans le prix de l'offre, calculée sur le mensuel, et le montant du renouvellement figure à côté. Avec notre lien, Proton annonce jusqu'à 30 % de réduction la première année.",
+        "Existe-t-il un coupon de réduction pour Proton Unlimited ? Il n'y a pas de coupon. La réduction apparaît directement dans le prix de l'offre, calculée sur le mensuel, et le montant du renouvellement figure à côté.",
         "Existe-t-il un Proton Unlimited à vie ? Proton dit ne pas en vendre. Le compte à vie ne sort que lors de la tombola caritative de fin d'année ; sur la page d'assistance de l'entreprise, l'offre à vie décrite à 199 $ ne couvre que Pass et SimpleLogin.",
         "Que deviennent mes fichiers si je résilie ? Selon la FAQ de Proton, résilier revient à faire un downgrade dans le tableau de bord. Vous gardez l'accès, mais devez supprimer ce qui dépasse la limite de la nouvelle offre ; avec la limite atteinte, le compte ne reçoit plus d'e-mails ni ne téléverse de fichiers.",
         "Comment fonctionne le remboursement sous 30 jours ? Selon les conditions, il vaut pour l'achat initial, une fois par utilisateur, et la demande comme la résiliation doivent avoir lieu dans le délai ; la demande passe par le formulaire d'assistance et ne vaut que pour un abonnement souscrit directement auprès de Proton."
@@ -275,7 +275,7 @@
   "pros": [],
   "cons": [],
   "cta": {
-    "text": "Avec notre lien, Unlimited annuel bénéficie d'une réduction allant jusqu'à 30 % la première année, et le renouvellement se fait au prix en vigueur, aujourd'hui 119,88 $ tous les 12 mois. La facturation est anticipée et le renouvellement automatique ; vérifiez la devise et le total au paiement.",
+    "text": "Unlimited annuel coûte aujourd'hui 119,88 $ sur la page publique de Proton, et le renouvellement se fait au prix en vigueur, aujourd'hui le même montant. La facturation est anticipée et le renouvellement automatique ; vérifiez la devise et le total au paiement.",
     "label": "Profitez de jusqu’à 80 % de réduction via le lien",
     "url": "https://go.getproton.me/SH39K",
     "sponsored": true

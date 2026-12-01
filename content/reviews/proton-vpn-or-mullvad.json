@@ -37,7 +37,7 @@
     {
       "heading": "Two pricing models: a flat rate or a discount for longer terms",
       "paragraphs": [
-        "Mullvad publishes a single rate: €5 a month, whether you pay for 1 month, 1 year or more, with no discounted long plan. Mullvad says it has kept €5 since 2009, and its page shows the equivalent of $5.47. Proton does the opposite: the monthly plan is the most expensive ($9.99), and the discount grows with the term, charged upfront, before renewing at a higher price.",
+        "Mullvad publishes a single rate: €5 a month, whether you pay for 1 month, 1 year or more, with no discounted long plan. Mullvad says it has kept €5 since 2009, and its page shows the dollar conversion, which changes with the exchange rate; when we read it, it was $5.47. Proton does the opposite: the monthly plan is the most expensive ($9.99), and the discount grows with the term, charged upfront, before renewing at a higher price.",
         "Proton lists its prices in dollars. Mullvad bills in euros, VAT included, and its page shows a dollar equivalent, so that is the figure we use to put them side by side. Proton's prices are the ones on the partners pages, which our link opens. The 12- and 24-month Mullvad totals are our math: months times $5.47."
       ],
       "comparisonTable": {
@@ -76,7 +76,7 @@
         ]
       },
       "postParagraphs": [
-        "There are two flips. On a single month, Mullvad costs about half as much. In the first cycle the math reverses: through our link, Proton's first year costs $47.88 against Mullvad's $65.64, and its 24 months cost $71.76 against $131.28. At renewal it reverses again: $83.88 a year with Proton against $65.64 with Mullvad.",
+        "Mullvad costs less for anyone paying month to month: about half as much. VPN Plus is cheaper over the first 24 months through our link: the first year at $47.88 against Mullvad's $65.64, and 24 months at $71.76 against $131.28. The annual renewal of VPN Plus costs more than 12 months of Mullvad: $83.88 against $65.64.",
         "Proton's price comes from the partners pages and applies to the first term. The discount is calculated off the monthly rate, and each renewal is charged at the price in force on that date. Mullvad bills in euros (€5 a month, VAT included), so the dollar figure is only the conversion on its page: what reaches your card depends on the exchange rate and any fees from your card issuer.",
         "On Proton's public page, the 1-year plan costs $53.88 for the first year and the 2-year plan $83.76. Through our link, the 1-year plan costs $47.88 and the 2-year plan $71.76, or $2.99 a month."
       ],

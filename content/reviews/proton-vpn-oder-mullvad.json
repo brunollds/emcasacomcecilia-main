@@ -37,7 +37,7 @@
     {
       "heading": "Zwei Preismodelle: fester Preis oder Rabatt je nach Laufzeit",
       "paragraphs": [
-        "Mullvad nennt nur einen Preis: 5 € im Monat, egal ob für 1 Monat, 1 Jahr oder länger, ohne rabattierten Langzeittarif. Mullvad gibt an, die 5 € seit 2009 beizubehalten, und zeigt auf seiner Seite den Gegenwert von 5,47 $. Proton macht es umgekehrt: Der Monatstarif ist der teuerste (9,99 $), und der Rabatt wächst mit der Laufzeit, auf einmal abgebucht, bevor es zu einem höheren Preis weiterläuft.",
+        "Mullvad nennt nur einen Preis: 5 € im Monat, egal ob für 1 Monat, 1 Jahr oder länger, ohne rabattierten Langzeittarif. Mullvad gibt an, die 5 € seit 2009 beizubehalten, und zeigt auf seiner Seite die Dollar-Umrechnung, die sich mit dem Wechselkurs ändert; bei unserer Abfrage waren es 5,47 $. Proton macht es umgekehrt: Der Monatstarif ist der teuerste (9,99 $), und der Rabatt wächst mit der Laufzeit, auf einmal abgebucht, bevor es zu einem höheren Preis weiterläuft.",
         "Proton nennt seine Preise in Dollar. Mullvad rechnet in Euro ab, inklusive Mehrwertsteuer, und zeigt auf seiner Seite einen Dollar-Gegenwert; mit dieser Zahl stellen wir beide nebeneinander. Protons Preise sind die der Partnerseiten, die unser Link öffnet. Die Summen für 12 und 24 Monate bei Mullvad haben wir selbst gerechnet: Monate mal 5,47 $."
       ],
       "comparisonTable": {
@@ -76,7 +76,7 @@
         ]
       },
       "postParagraphs": [
-        "Es gibt zwei Wendepunkte. Beim einzelnen Monat kostet Mullvad fast nur die Hälfte. Im ersten Zyklus dreht sich die Rechnung um: Protons 1. Jahr kostet über unseren Link 47,88 $ gegenüber 65,64 $ bei Mullvad, und die 24 Monate kosten 71,76 $ gegenüber 131,28 $. Bei der Verlängerung dreht sie sich wieder um: 83,88 $ pro Jahr bei Proton gegenüber 65,64 $ bei Mullvad.",
+        "Mullvad kostet weniger, wenn man Monat für Monat zahlt: fast nur die Hälfte. VPN Plus ist über unseren Link in den ersten 24 Monaten günstiger: das 1. Jahr für 47,88 $ gegenüber 65,64 $ bei Mullvad, die 24 Monate für 71,76 $ gegenüber 131,28 $. Die jährliche Verlängerung von VPN Plus kostet mehr als 12 Monate Mullvad: 83,88 $ gegenüber 65,64 $.",
         "Protons Preis stammt von den Partnerseiten und gilt für den ersten Zeitraum. Der Rabatt wird auf den Monatspreis berechnet, und jede Verlängerung kostet den an diesem Tag geltenden Preis. Mullvad rechnet in Euro ab (5 € im Monat, inklusive Mehrwertsteuer); der Dollarbetrag ist also nur die Umrechnung auf seiner Seite: Was auf Ihrer Karte landet, hängt vom Wechselkurs und von möglichen Gebühren Ihrer Bank ab.",
         "Auf Protons öffentlicher Seite kostet das 1-Jahres-Paket im ersten Jahr 53,88 $ und das 2-Jahres-Paket 83,76 $. Über unseren Link kostet das 1-Jahres-Paket 47,88 $ und das 2-Jahres-Paket 71,76 $, also 2,99 $ im Monat.",
         "Bei der Abfrage am 01.12.2026 zeigte die Währungsauswahl auf Protons öffentlichen Seiten die öffentlichen Tarife auch in Euro und Schweizer Franken mit denselben Listenbeträgen wie in US-Dollar (etwa 53,88 € bzw. CHF 53.88 im ersten Jahr von VPN Plus und 83,88 € bzw. CHF 83.88 bei der jährlichen Verlängerung); die Partnerseite zeigt den 2-Jahres-Preis ebenfalls mit demselben Betrag (71,76 € bzw. CHF 71.76)."

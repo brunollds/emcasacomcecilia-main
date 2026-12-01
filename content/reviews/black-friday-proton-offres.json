@@ -3,8 +3,8 @@
   "slug": "black-friday-proton-offres",
   "locale": "fr",
   "translationKey": "proton-black-friday",
-  "title": "Black Friday Proton 2026 terminé : ce que proposait la campagne et les réductions actuelles",
-  "seoTitle": "Black Friday Proton 2026 terminé : réductions actuelles",
+  "title": "Black Friday Proton 2026 : comment ça s'est passé et où voir les offres actuelles",
+  "seoTitle": "Black Friday Proton 2026 : bilan et offres actuelles",
   "type": "Campagne terminée",
   "category": "cupons-como-usar",
   "reviewKind": "guia",
@@ -65,13 +65,13 @@
       "heading": "Ce qui se passe au renouvellement",
       "paragraphs": [
         "Le prix de la campagne ne couvre que la première période. Dans la FAQ de ses pages Black Friday, Proton indique que l'abonnement se renouvelle automatiquement au prix normal à chaque cycle de facturation, sauf si vous résiliez.",
-        "Aux prix d'aujourd'hui, le VPN Plus se renouvelle à 83,88 $ tous les 12 mois et Proton Unlimited à 119,88 $. Les conditions de Proton précisent que le renouvellement suit le prix en vigueur à cette date, donc le chiffre peut avoir changé d'ici là. Pour éviter le renouvellement, annulez-le dans le tableau de bord de votre compte avant la date. Notez cette date le jour de l'achat."
+        "Après la première période, VPN Plus et Proton Unlimited se renouvellent au prix en vigueur à cette date, selon les conditions de Proton, et le chiffre peut avoir changé d'ici là. Pour éviter le renouvellement, annulez-le dans le tableau de bord de votre compte avant la date. Notez cette date le jour de l'achat."
       ]
     },
     {
       "heading": "Par rapport à quoi la réduction est calculée",
       "paragraphs": [
-        "Selon Proton, les réductions sont calculées sur le prix mensuel normal : 9,99 $ pour le VPN Plus et 12,99 $ pour Proton Unlimited. Le pourcentage paraît donc élevé, mais ce qui compte, c'est le total facturé en une fois.",
+        "Selon Proton, les réductions sont calculées sur le prix mensuel normal de chaque offre. Le pourcentage paraît donc élevé, mais ce qui compte, c'est le total facturé en une fois.",
         "Pour choisir où acheter, comparez le même abonnement sur la même durée, toujours par le total de 24 mois et par le renouvellement. Les pourcentages prennent le tarif mensuel comme référence, et les totaux de chaque page évoluent avec le temps."
       ]
     },
@@ -86,7 +86,7 @@
       "heading": "VPN Plus seul ou Proton Unlimited",
       "paragraphs": [
         "Le VPN Plus est le VPN payant seul : selon Proton, 10 appareils à la fois, des serveurs dans plus de 140 pays et un bloqueur de publicités et de logiciels malveillants. Les abonnés gardent les offres gratuites pour la messagerie, le stockage en ligne et les mots de passe.",
-        "Proton Unlimited regroupe VPN Plus, Mail Plus, Drive Plus et Pass Plus, avec 500 Go de stockage. Il coûte 119,88 $ par an sur la page publique, sans remise de première année, et se renouvelle au même prix.",
+        "Proton Unlimited regroupe VPN Plus, Mail Plus, Drive Plus et Pass Plus, avec 500 Go de stockage.",
         "Si vous avez seulement besoin du VPN payant, choisissez VPN Plus. Proton ne permet pas plusieurs abonnements Plus sur le même compte. Unlimited réunit VPN, messagerie et stockage payants avec 500 Go dans un compte ; choisissez-le selon les fonctions et l'espace nécessaires, en comparant aussi le renouvellement."
       ]
     },
@@ -120,8 +120,8 @@
       "heading": "Questions fréquentes",
       "bullets": [
         "Proton a-t-il un coupon de réduction ? Il n'y a pas de coupon : la réduction apparaît dans le prix, dans la devise de votre pays, avec le montant du renouvellement à côté. Les réductions actuelles sont sur la [page des coupons de Proton](/fr/coupons/proton).",
-        "Combien coûtait Proton VPN pendant le Black Friday ? La campagne est terminée et les prix d'aujourd'hui sont sur la [page des coupons de Proton](/fr/coupons/proton), avec le renouvellement de chaque offre à côté.",
-        "Le prix de la campagne s'applique-t-il au renouvellement ? Non. Après la première période, l'abonnement se renouvelle au prix normal. Aux prix d'aujourd'hui, c'est 83,88 $ tous les 12 mois pour le VPN Plus.",
+        "Où voir les offres de Proton après le Black Friday ? Sur la [page des coupons de Proton](/fr/coupons/proton), avec le renouvellement de chaque offre à côté.",
+        "Le prix de la campagne s'applique-t-il au renouvellement ? Non. Après la première période, l'abonnement se renouvelle au prix normal, affiché à côté de chaque offre sur la [page des coupons de Proton](/fr/coupons/proton).",
         "Les clients Proton existants ont-ils une réduction ? La page indique que les offres sont destinées aux nouveaux utilisateurs. Selon Proton, les personnes qui ont déjà un compte voient leurs offres après connexion.",
         "Puis-je demander un remboursement ? Oui, dans les 30 jours suivant l'achat initial, via le formulaire d'assistance, une seule fois par utilisateur et pour les abonnements souscrits via les canaux officiels de Proton."
       ]

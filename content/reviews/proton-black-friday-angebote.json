@@ -3,8 +3,8 @@
   "slug": "proton-black-friday-angebote",
   "locale": "de",
   "translationKey": "proton-black-friday",
-  "title": "Proton Black Friday 2026 ist vorbei: was die Aktion bot und welche Rabatte heute gelten",
-  "seoTitle": "Proton Black Friday 2026 vorbei: aktuelle Rabatte",
+  "title": "Proton Black Friday 2026: wie die Aktion lief und wo Sie die aktuellen Angebote sehen",
+  "seoTitle": "Proton Black Friday 2026: Rückblick und aktuelle Angebote",
   "type": "Beendete Aktion",
   "category": "cupons-como-usar",
   "reviewKind": "guia",
@@ -65,13 +65,13 @@
       "heading": "Was bei der Verlängerung passiert",
       "paragraphs": [
         "Der Aktionspreis gilt nur für den ersten Zeitraum. In den FAQ seiner Black-Friday-Seiten schreibt Proton, dass sich das Abonnement in jedem Abrechnungszeitraum automatisch zum Standardpreis verlängert, sofern Sie nicht kündigen.",
-        "Nach den heutigen Preisen verlängert sich VPN Plus zu 83,88 $ alle 12 Monate und Proton Unlimited zu 119,88 $. Laut den Bedingungen von Proton gilt bei der Verlängerung der Preis, der an diesem Tag in Kraft ist, der Betrag kann sich bis dahin also ändern. Um die Verlängerung zu vermeiden, kündigen Sie sie vor dem Datum in Ihrem Konto. Notieren Sie sich das Datum am Tag des Kaufs."
+        "Nach dem ersten Zeitraum verlängern sich VPN Plus und Proton Unlimited laut den Bedingungen von Proton zum Preis, der an diesem Tag gilt, und der Betrag kann sich bis dahin ändern. Um die Verlängerung zu vermeiden, kündigen Sie sie vor dem Datum in Ihrem Konto. Notieren Sie sich das Datum am Tag des Kaufs."
       ]
     },
     {
       "heading": "Worauf sich der Rabatt bezieht",
       "paragraphs": [
-        "Laut Proton werden die Rabatte auf den regulären Monatspreis berechnet: 9,99 $ bei VPN Plus und 12,99 $ bei Proton Unlimited. Deshalb wirkt die Prozentzahl groß, entscheidend ist aber der auf einmal berechnete Gesamtbetrag.",
+        "Laut Proton werden die Rabatte auf den regulären Monatspreis jedes Tarifs berechnet. Deshalb wirkt die Prozentzahl groß, entscheidend ist aber der auf einmal berechnete Gesamtbetrag.",
         "Vergleichen Sie für die Kaufentscheidung denselben Tarif und denselben Zeitraum, immer anhand des 24-Monats-Gesamtbetrags und der Verlängerung. Die Prozentzahlen beziehen sich auf den Monatstarif, und die Gesamtbeträge jeder Seite ändern sich mit der Zeit."
       ]
     },
@@ -86,7 +86,7 @@
       "heading": "VPN Plus allein oder Proton Unlimited",
       "paragraphs": [
         "VPN Plus ist nur das bezahlte VPN: laut Proton 10 Geräte gleichzeitig, Server in mehr als 140 Ländern und ein Blocker für Werbung und Schadsoftware. Abonnenten behalten die kostenlosen Tarife für E-Mail, Cloud-Speicher und Passwörter.",
-        "Proton Unlimited bündelt VPN Plus, Mail Plus, Drive Plus und Pass Plus, mit 500 GB Speicher. Es kostet auf der öffentlichen Seite 119,88 $ pro Jahr, ohne Rabatt im ersten Jahr, und verlängert sich zum selben Preis.",
+        "Proton Unlimited bündelt VPN Plus, Mail Plus, Drive Plus und Pass Plus, mit 500 GB Speicher.",
         "Wenn Sie nur das kostenpflichtige VPN brauchen, wählen Sie VPN Plus. Mehrere Plus-Abonnements im selben Konto lässt Proton nicht zu. Unlimited vereint die kostenpflichtigen VPN-, E-Mail- und Speicherfunktionen mit 500 GB in einem Konto; entscheiden Sie nach den benötigten Funktionen und dem Speicher sowie den Verlängerungskosten."
       ]
     },
@@ -120,8 +120,8 @@
       "heading": "Häufige Fragen",
       "bullets": [
         "Hat Proton einen Rabattgutschein? Es gibt keinen Gutschein: Der Rabatt steht im Preis, in der Währung Ihres Landes, mit dem Verlängerungspreis daneben. Die aktuellen Rabatte stehen auf der [Gutscheinseite von Proton](/de/coupons/proton).",
-        "Wie viel kostete Proton VPN zum Black Friday? Die Aktion ist vorbei, und die heutigen Preise stehen auf der [Gutscheinseite von Proton](/de/coupons/proton), mit dem Verlängerungspreis jedes Tarifs daneben.",
-        "Gilt der Aktionspreis auch bei der Verlängerung? Nein. Nach dem ersten Zeitraum verlängert sich das Abonnement zum Standardpreis. Nach den heutigen Preisen sind das 83,88 $ alle 12 Monate für VPN Plus.",
+        "Wo sehe ich die Angebote von Proton nach dem Black Friday? Auf der [Gutscheinseite von Proton](/de/coupons/proton), mit dem Verlängerungspreis jedes Tarifs daneben.",
+        "Gilt der Aktionspreis auch bei der Verlängerung? Nein. Nach dem ersten Zeitraum verlängert sich das Abonnement zum Standardpreis, der neben jedem Tarif auf der [Gutscheinseite von Proton](/de/coupons/proton) steht.",
         "Bekommen bestehende Proton-Kunden einen Rabatt? Die Seite sagt, die Angebote gelten für neue Nutzer. Laut Proton sehen Personen, die bereits ein Konto haben, ihre Angebote nach der Anmeldung.",
         "Kann ich eine Rückerstattung verlangen? Ja, innerhalb von 30 Tagen nach dem ersten Kauf, über das Support-Formular, einmal pro Nutzer und für Abonnements, die über die offiziellen Kanäle von Proton abgeschlossen wurden."
       ]

@@ -206,7 +206,7 @@
         ]
       },
       "postParagraphs": [
-        "Pagare 12 mesi di fila con il mensile costerebbe $155.88. L'anno addebitato in un'unica soluzione costa $119.88, e il rinnovo resta allo stesso importo. Il piano da 2 anni costa $191.76, $48.00 in meno di due anni di fila del piano da 1 anno ($239.76). Quello da 2 anni vincola il denaro più a lungo.",
+        "Pagare 12 mesi di fila con il mensile costerebbe $155.88. L'anno addebitato in un'unica soluzione costa $119.88, e il rinnovo resta allo stesso importo. Il piano da 2 anni costa $191.76, $48.00 in meno di due anni di fila del piano da 1 anno ($239.76). Con quello da 2 anni, paghi i 24 mesi in un'unica soluzione.",
         "Il rinnovo è automatico, secondo il sito di Proton. Annota la data dell'addebito il giorno dell'acquisto. Nella lettura del 01/12/2026, la pagina dei prezzi di Proton VPN mostrava il ciclo da 1 mese senza sconto ($12.99 per Unlimited). L'offerta di $1.00 per il primo mese di Unlimited era del Black Friday ed è finita."
       ],
       "image": {
@@ -265,7 +265,7 @@
       "heading": "Domande frequenti",
       "bullets": [
         "Posso abbonarmi a VPN Plus e Mail Plus sullo stesso account? No. Proton dice che un account non può avere due piani Plus; per avere entrambi a pagamento, la strada è Unlimited, che include la VPN a pagamento con fino a 10 dispositivi.",
-        "Esiste un coupon di sconto per Proton Unlimited? Non c'è nessun coupon. Lo sconto compare direttamente nel prezzo del piano, calcolato sul mensile, e l'importo del rinnovo è accanto. Con il nostro link, Proton annuncia fino al 30% di sconto sul primo anno.",
+        "Esiste un coupon di sconto per Proton Unlimited? Non c'è nessun coupon. Lo sconto compare direttamente nel prezzo del piano, calcolato sul mensile, e l'importo del rinnovo è accanto.",
         "Esiste un Proton Unlimited a vita? Proton dice di non venderlo. L'account a vita esce solo nella lotteria benefica di fine anno; nella pagina di supporto dell'azienda, il pacchetto a vita descritto a $199 copre soltanto Pass e SimpleLogin.",
         "Cosa succede ai miei file se disdico? Secondo le FAQ di Proton, disdire è fare un downgrade nel pannello. Mantieni l'accesso, ma devi cancellare ciò che supera il limite del nuovo piano; con il limite pieno, l'account non riceve email né carica file.",
         "Come funziona il rimborso di 30 giorni? Secondo i termini, vale per l'acquisto iniziale, una volta per utente, e sia la richiesta sia la disdetta devono avvenire entro il termine; la richiesta passa dal modulo di assistenza e vale solo per un abbonamento fatto direttamente con Proton."
@@ -275,7 +275,7 @@
   "pros": [],
   "cons": [],
   "cta": {
-    "text": "Tramite il nostro link, Unlimited annuale ha fino al 30% di sconto sul primo anno, e il rinnovo avviene al prezzo in vigore, oggi $119.88 ogni 12 mesi. L'addebito è anticipato e il rinnovo è automatico; controlla valuta e totale al pagamento.",
+    "text": "Unlimited annuale costa oggi $119.88 nella pagina pubblica di Proton, e il rinnovo avviene al prezzo in vigore, oggi lo stesso importo. L'addebito è anticipato e il rinnovo è automatico; controlla valuta e totale al pagamento.",
     "label": "Ottieni fino all'80% di sconto con il link",
     "url": "https://go.getproton.me/SH39K",
     "sponsored": true

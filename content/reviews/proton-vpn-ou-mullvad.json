@@ -36,7 +36,7 @@
     {
       "heading": "Dois modelos de preço: tarifa fixa ou desconto por prazo",
       "paragraphs": [
-        "A Mullvad informa uma tarifa só: 5 € por mês, seja para 1 mês, 1 ano ou mais, sem plano longo com desconto. A Mullvad diz que mantém os 5 € desde 2009. A página dela mostra o equivalente de US$ 5,49. A Proton faz o contrário: o mensal é o mais caro (US$ 9,99), e o desconto cresce com o prazo, cobrado de uma vez, antes de renovar por um valor maior.",
+        "A Mullvad informa uma tarifa só: 5 € por mês, seja para 1 mês, 1 ano ou mais, sem plano longo com desconto. A Mullvad diz que mantém os 5 € desde 2009. A página dela mostra a conversão em dólar, que muda com o câmbio; na nossa leitura, eram US$ 5,49. A Proton faz o contrário: o mensal é o mais caro (US$ 9,99), e o desconto cresce com o prazo, cobrado de uma vez, antes de renovar por um valor maior.",
         "A tarifa da Mullvad é em euro, mas as duas páginas mostram o preço em dólar, e é nessa moeda que a conta fica lado a lado. Os valores da Proton são os das páginas de parceiros, que o nosso link abre; a conta de 12 e de 24 meses da Mullvad é nossa: meses vezes US$ 5,49."
       ],
       "comparisonTable": {
@@ -75,7 +75,7 @@
         ]
       },
       "postParagraphs": [
-        "Há duas viradas. No mês avulso, a Mullvad custa quase a metade. No primeiro ciclo a conta inverte: o 1º ano da Proton, pelo nosso link, sai por US$ 47,88 contra US$ 65,88 da Mullvad, e os 24 meses saem por US$ 71,76 contra US$ 131,76. Na renovação ela inverte de novo: US$ 83,88 por ano na Proton contra US$ 65,88 na Mullvad.",
+        "A Mullvad custa menos para quem paga mês a mês: quase a metade. O VPN Plus sai mais barato nos primeiros 24 meses pelo nosso link: o 1º ano por US$ 47,88 contra US$ 65,88 da Mullvad, e os 24 meses por US$ 71,76 contra US$ 131,76. A renovação anual do VPN Plus custa mais que 12 meses de Mullvad: US$ 83,88 contra US$ 65,88.",
         "O preço da Proton vem das páginas de parceiros e vale no primeiro período. O desconto é calculado sobre o mensal, e cada renovação sai pelo preço vigente na data. Já a Mullvad não cobra em real: a cobrança é internacional, em euro, e câmbio e IOF do cartão ficam por conta de quem paga."
       ],
       "image": {

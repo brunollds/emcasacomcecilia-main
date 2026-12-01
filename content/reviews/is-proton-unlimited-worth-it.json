@@ -205,7 +205,7 @@
         ]
       },
       "postParagraphs": [
-        "Paying 12 months in a row on the monthly plan would cost $155.88. The year billed at once comes to $119.88, and the renewal stays at the same amount. The 2-year plan costs $191.76, $48.00 less than two years in a row of the 1-year plan ($239.76). The 2-year plan ties your money up for longer.",
+        "Paying 12 months in a row on the monthly plan would cost $155.88. The year billed at once comes to $119.88, and the renewal stays at the same amount. The 2-year plan costs $191.76, $48.00 less than two years in a row of the 1-year plan ($239.76). On the 2-year plan, you pay all 24 months at once.",
         "Renewal is automatic, according to Proton's site. Write down the billing date on the day you buy. When read on December 1, 2026, Proton VPN's pricing page showed the 1-month cycle with no discount ($12.99 for Unlimited). The $1.00 first-month offer on Unlimited was Black Friday's and has ended."
       ],
       "image": {
@@ -264,7 +264,7 @@
       "heading": "Frequently asked questions",
       "bullets": [
         "Can I subscribe to VPN Plus and Mail Plus on the same account? No. Proton says an account cannot hold two Plus plans; to have both paid, the way is Unlimited, which includes the paid VPN with up to 10 devices.",
-        "Is there a discount coupon for Proton Unlimited? There is no coupon. The discount appears directly in the plan's price, calculated on the monthly price, with the renewal amount next to it. Through our link, Proton advertises up to 30% off in the first year.",
+        "Is there a discount coupon for Proton Unlimited? There is no coupon. The discount appears directly in the plan's price, calculated on the monthly price, with the renewal amount next to it.",
         "Is there a lifetime Proton Unlimited? Proton says it does not sell one. The lifetime account only comes out in the year-end charity raffle; on the company's support page, the $199 lifetime bundle described covers only Pass and SimpleLogin.",
         "What happens to my files if I cancel? According to Proton's FAQ, canceling means downgrading in the dashboard. You keep access, but you have to delete whatever exceeds the new plan's limit; with the limit full, the account cannot receive email or upload files.",
         "How does the 30-day refund work? Under the terms, it applies to the initial purchase, once per user, and both the request and the cancellation must happen within the window; the request goes through the support form and only covers a subscription made directly with Proton."
@@ -274,7 +274,7 @@
   "pros": [],
   "cons": [],
   "cta": {
-    "text": "Through our link, annual Unlimited has up to 30% off the first year, and renewal comes at the current price, today $119.88 every 12 months. Billing is upfront and renewal is automatic; check the currency and the total at checkout.",
+    "text": "Annual Unlimited costs $119.88 today on Proton's public page, and renewal comes at the current price, today the same amount. Billing is upfront and renewal is automatic; check the currency and the total at checkout.",
     "label": "Get up to 80% off via the link",
     "url": "https://go.getproton.me/SH39K",
     "sponsored": true

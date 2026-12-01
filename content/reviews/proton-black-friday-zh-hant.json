@@ -3,8 +3,8 @@
   "slug": "proton-black-friday-zh-hant",
   "locale": "zh-hant",
   "translationKey": "proton-black-friday",
-  "title": "Proton 2026 黑色星期五已結束：活動提供了什麼，以及現在的折扣",
-  "seoTitle": "Proton 2026 黑色星期五已結束：目前折扣",
+  "title": "Proton 2026 黑色星期五：活動回顧與目前優惠在哪看",
+  "seoTitle": "Proton 2026 黑色星期五：回顧與目前優惠",
   "type": "已結束的活動",
   "category": "cupons-como-usar",
   "reviewKind": "guia",
@@ -65,13 +65,13 @@
       "heading": "續訂時會發生什麼事",
       "paragraphs": [
         "活動價只適用於第一個期間。Proton 在黑色星期五頁面的常見問題中說明，除非你取消，訂閱會在每個計費週期按標準價格自動續訂。",
-        "按目前的價格，VPN Plus 每 12 個月以 83.88 美元續訂，Proton Unlimited 為 119.88 美元。Proton 的條款指出，續訂依該日期當時的價格計算，所以金額到時可能有變動。若不想續訂，請在日期之前到帳戶後台取消續訂。購買當天就把日期記下來。"
+        "第一個期間之後，VPN Plus 和 Proton Unlimited 依 Proton 條款以該日期當時的價格續訂，金額到時可能有變動。若不想續訂，請在日期之前到帳戶後台取消續訂。購買當天就把日期記下來。"
       ]
     },
     {
       "heading": "折扣是以什麼為基準",
       "paragraphs": [
-        "據 Proton 說明，折扣是按正常月費計算的：VPN Plus 為 9.99 美元，Proton Unlimited 為 12.99 美元。所以折扣百分比看起來很大，但真正要看的是一次扣款的總額。",
+        "據 Proton 說明，折扣是按每個方案的正常月費計算的。所以折扣百分比看起來很大，但真正要看的是一次扣款的總額。",
         "選擇購買管道時，請比較相同方案和相同期限，始終以 24 個月總額和續訂價為準。百分比以月繳價格為基準，每個頁面的總額也會隨時間變化。"
       ]
     },
@@ -86,7 +86,7 @@
       "heading": "只買 VPN Plus 還是選 Proton Unlimited",
       "paragraphs": [
         "VPN Plus 只含付費 VPN：依 Proton 所述，可同時連線 10 台裝置，伺服器遍布 140 多個國家，並附廣告與惡意軟體攔截功能。訂閱者仍可使用電子郵件、雲端儲存和密碼管理的免費方案。",
-        "Proton Unlimited 整合了 VPN Plus、Mail Plus、Drive Plus 和 Pass Plus，並提供 500 GB 儲存空間。在公開頁面上為每年 119.88 美元，沒有首年折扣，續訂價相同。",
+        "Proton Unlimited 整合了 VPN Plus、Mail Plus、Drive Plus 和 Pass Plus，並提供 500 GB 儲存空間。",
         "如果只需要付費 VPN，選擇 VPN Plus。Proton 不允許同一帳戶訂閱多個 Plus 方案。Unlimited 把付費 VPN、郵件和儲存功能與 500 GB 整合在同一帳戶中，請依實際需要的功能、容量和續訂費用選擇。"
       ]
     },
@@ -120,8 +120,8 @@
       "heading": "常見問題",
       "bullets": [
         "Proton 有折扣優惠碼嗎？沒有優惠碼：折扣體現在價格裡，以你所在國家的幣別顯示，旁邊附有續訂金額。目前折扣請見[Proton 優惠碼頁面](/zh-hant/coupons/proton)。",
-        "Proton VPN 在黑色星期五要多少錢？活動已經結束，現在的價格請見[Proton 優惠碼頁面](/zh-hant/coupons/proton)，每個方案旁邊附有續訂價。",
-        "活動價格在續訂時還適用嗎？不適用。第一個期間之後，訂閱會按標準價格續訂。按目前的價格，VPN Plus 為每 12 個月 83.88 美元。",
+        "黑色星期五之後在哪裡看 Proton 的優惠？在[Proton 優惠碼頁面](/zh-hant/coupons/proton)，每個方案旁邊附有續訂價。",
+        "活動價格在續訂時還適用嗎？不適用。第一個期間之後，訂閱會按標準價格續訂，該價格顯示在[Proton 優惠碼頁面](/zh-hant/coupons/proton)每個方案旁邊。",
         "Proton 的現有客戶有折扣嗎？頁面說明這些優惠適用於新用戶。依 Proton 所述，已有帳戶的人登入後可看到他們的優惠。",
         "我可以申請退款嗎？可以，在首次購買後 30 天內，透過支援表單申請，每位用戶限一次，適用於透過 Proton 官方管道完成的訂閱。"
       ]
