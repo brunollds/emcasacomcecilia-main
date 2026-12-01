@@ -12,7 +12,7 @@ anexo_tipo: "Anexo-Moda"
 status: "briefing"
 responsavel: "Job-1"
 proxima_acao: "redação (Job 2) depois da releitura de preços da Donna Carioca e da Arm Fitness no dia (Black Friday ainda no ar nas duas)"
-bloqueado_por: "-"
+bloqueado_por: "teste do kit no carrinho (item da revisão de 01/12)"
 data_criacao: "2026-12-01"
 pauta_id: "AF7 (GO do Bruno em 01/12/2026)"
 i18n_cluster: null
@@ -121,24 +121,23 @@ Frete grátis acima de R$ 299, confirmado na home de 01/12 ("nas compras acima d
 
 ## Esqueleto
 
-1. **Resposta rápida** (40 a 60 palavras): a Arm Fitness ganha no preço, com a legging Darkness e o conjunto de legging e top com o EMCASARM; a Donna Carioca tem poliamida nas leggings e nos tops mais vendidos; a Arm Fitness tem poliéster nas leggings e nos shorts; a Donna vai ao GG e a Arm Fitness para no G.
+1. **Resposta rápida** (40 a 60 palavras): a conclusão vale só para as peças comparadas. A Arm Fitness ganha no preço da legging Darkness e do conjunto de legging e top com o EMCASARM; no top a diferença é de R$ 3,05 (Básico Elite R$ 56,90 com o código, de poliéster com forro de poliamida, contra o Bold da Donna Carioca a R$ 59,95, de poliamida), e o texto não chama isso de vantagem; a Donna Carioca tem poliamida nas leggings e nos tops mais vendidos; a Arm Fitness tem poliéster nas leggings e nos shorts; a Donna vai ao GG e a Arm Fitness para no G.
 2. **Preço, peça a peça.** Tabela com legging lisa, top, short e conjunto: preço de hoje da Arm Fitness com o código (conta, exceto a Darkness) e da Donna Carioca (exibido hoje, com o "de" só quando é preço de promoção, e a mediana de 18/11 como referência). Sem "de" riscado da Arm Fitness no texto: é preço exibido.
 3. **Tecido pela ficha.** A tabela de composição das duas lojas. "A loja informa:". A leitura do que muda: poliamida (Donna) e poliéster com 15% de elastano (Arm Fitness), sem dizer qual é melhor para o treino.
 4. **Grade.** A Donna Carioca de P ao GG; a Arm Fitness de P ao G, com a tabela de medidas em cm da Arm Fitness e "A loja informa:". Sem dizer que a grade da Arm Fitness "modela" ou "veste bem".
 5. **Troca e frete.** Dois parágrafos: a política de cada loja (7 dias na Donna; 7 dias na Arm Fitness, com o kit ou conjunto inteiro na postagem), e o frete grátis (R$ 299 na Donna, R$ 199 na Arm Fitness, pelo carrinho e rodapé da loja).
-6. **Quando ficar na Donna Carioca.** Um parágrafo curto: a Donna Carioca tem GG, e o Leve 3 Pague 2 (se confirmado) compensa quem leva três peças ou mais com o selo.
-7. **Quando ficar na Arm Fitness.** Um parágrafo curto: o código de 5% de quem compra legging ou conjunto de P a G, e o kit de quatro peças por R$ 189,05 com o código.
+6. **Quando ficar na Donna Carioca.** Um parágrafo curto: a Donna Carioca tem GG nos modelos lidos, e a poliamida nas leggings e nos tops comparados. O Leve 3 Pague 2 só entra se o Job 2 confirmar, numa das peças comparadas, que ela leva o selo; sem essa prova, a promoção sai da abertura, dos capítulos, deste parágrafo e do `decision`.
+7. **Quando ficar na Arm Fitness.** Um parágrafo curto: o código de 5% de quem compra legging ou conjunto de P a G. O kit de quatro peças só entra com o teste no carrinho (ver Conflitos e lacunas): os R$ 189,05 são conta, e o kit custa exatamente R$ 199, o piso do frete grátis.
 8. **Quadro `decision`:** ver abaixo.
 9. **FAQ (3 a 5):** "Arm Fitness ou Donna Carioca: qual é mais barata?"; "A Donna Carioca tem GG e a Arm Fitness tem?"; "A legging da Arm Fitness é de poliamida?"; "Qual loja tem o código EMCASARM?" (resposta: a Arm Fitness, 5%, no carrinho; a Donna Carioca não tem código aqui).
 10. **Links internos:** [[arm-fitness-e-boa]] (ficha de marca), [[arm-fitness-e-confiavel]] (confiança), [[cupom-arm-fitness-como-usar]] (passo a passo), [[alternativas-a-donna-carioca]] (DC1).
 
 ## Quadro `decision` (rascunho)
 
-- **Leve a Arm Fitness se** a conta é o preço de uma legging, de um top ou de um conjunto, e a sua numeração é P, M ou G.
-- **Leve a Arm Fitness se** quer o kit de dois conjuntos (quatro peças) com o código: é a linha com o menor preço por peça da tabela, na conta.
-- **Passe a Arm Fitness se** precisa de GG: a grade dela para no G.
+- **Leve a Arm Fitness se** a conta é o preço de uma legging ou de um conjunto, e a sua numeração é P, M ou G.
+- **Leve a Arm Fitness se** quer o kit de dois conjuntos (quatro peças) com o código. **Só depois do teste do kit no carrinho;** sem ele, a frase sai.
+- **Passe a Arm Fitness se** precisa de GG: nos modelos lidos, a grade dela para no G.
 - **Passe a Arm Fitness se** quer legging de poliamida: as leggings lidas são de poliéster com 15% de elastano.
-- **Passe a Arm Fitness se** leva três peças ou mais da Donna Carioca com o selo de promoção, e a página confirmar o Leve 3 Pague 2.
 
 Sem R$ no quadro. Sem "melhor". Os cinco de cima são dos dois lados.
 
@@ -153,14 +152,17 @@ Sem R$ no quadro. Sem "melhor". Os cinco de cima são dos dois lados.
 
 ## Perguntas para o Bruno
 
-1. A Fila (seção 3, AF7) ainda diz "proposta, sem GO" e o briefing de hoje diz GO de 01/12. Confirmar o GO antes da redação.
+1. GO do Bruno em 01/12, registrado na Fila (seção 1, AF7).
 2. Os links de produto da Arm Fitness: o site oficial (`https://www.armfitness.com.br/`, o `offerUrl`) ou a página de cada peça? Como o domínio da loja entra em `PARTNER_HOSTS` (loja nova em `couponsData.ts`), qualquer link para ele sai com `sponsored`, mesmo sem afiliado. Escolher: página de peça ou só a home.
 3. A DC1 (`alternativas-a-donna-carioca`) ganha a Arm Fitness como quarta loja? (briefing `alternativas-a-donna-carioca-arm-fitness`, já escrito). Sem o OK, o AF7 sai como artigo avulso.
-4. O código EMCASARM está só no PR #1624 (fora da main). O artigo não sai antes do merge da loja em `couponsData.ts`.
+4. A loja e o EMCASARM já estão na `main` (PR #1624, mesclado em 01/12).
 
 ## Conflitos e lacunas
 
-- **Premissa do briefing de hoje, corrigida pela leitura:** "as peças de entrada são 85% poliéster, a linha Verdant é poliamida". Só em parte. A legging PowerSlim Verde Verdant e o short PowerSlim Verde Verdant são 85% poliéster, 15% elastano. A Verdant poliamida é o top Nadador (84% poliamida) e o top Faixa Premium (84%). O texto diz peça por peça, não "a linha".
+- **Revisão de 01/12 (ChatGPT, colada pelo Bruno), já aplicada:** conclusão só das peças comparadas; top com diferença de R$ 3,05, sem chamar de vantagem; grade dita por modelo ("nos modelos lidos"); fibra por peça; Leve 3 Pague 2 fora de todo o texto sem prova numa peça comparada; kit só com teste.
+- **Teste do kit no carrinho (obrigatório antes de fechar o veredito):** `/kit-conjuntos-legging-e-top-elite-darkness`, R$ 199,00. No mesmo carrinho, com um CEP de SP: o EMCASARM entra no kit? O frete grátis de R$ 199 continua depois do código (o dossiê diz que o carrinho conta o valor antes do cupom; confirmar neste caso)? Sem o teste, o kit sai do texto e do `decision`.
+
+- **Fibra por peça (corrigida na revisão de 01/12):** Poliamida na Arm Fitness, pela ficha de 01/12: top Nadador Verdant e top Faixa Premium (84% poliamida), vestido Verdant (90% poliamida, anunciado para beach tennis e tênis, R$ 219), jaqueta bomber (78% poliamida), macaquinho Espresso e macacão canelado. Poliéster (85% com 15% de elastano): as leggings e os shorts lidos (Verdant inclusive), os tops Básico Elite e Elixir (só o forro é poliamida) e os conjuntos de entrada. O texto diz a fibra peça por peça, nunca "a linha" nem "só os tops".
 - **Tops de entrada da Arm Fitness:** o top Básico Elixir e o top Básico Elite são 85% poliéster no tecido principal; só o forro é poliamida (90%). O texto diz isso junto da tabela, para não atribuir a poliamida ao top inteiro.
 - **Troca da Arm Fitness, reembolso:** o portal de trocas (`armfitness.troque.app.br`) diz reembolso em até 10 dias úteis e troca em 7 dias úteis, com análise em 2 dias úteis. A política de trocas do dossiê diz 7 dias do recebimento e reembolso em até 7 dias depois de a loja receber a peça. A fonte que vale é a política; o portal é o formulário. **Confirmar com o Bruno antes de publicar o número.**
 - **Troca de kit e conjunto:** o portal diz que a troca de conjunto e kit exige a postagem do conjunto ou kit completo. Entra no texto de troca.

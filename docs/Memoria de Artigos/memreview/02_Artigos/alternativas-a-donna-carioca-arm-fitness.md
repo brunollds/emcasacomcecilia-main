@@ -7,10 +7,10 @@ artigo_no_ar: "content/reviews/alternativas-a-donna-carioca.json (updatedAt 2026
 category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Comparativo de Moda Fitness"
-status: "proposta"
+status: "briefing"
 responsavel: "Job-1"
-proxima_acao: "GO do Bruno (pergunta 3 do AF7); depois o Job 2 aplica a mudança no JSON, com a regra de gates do fim"
-bloqueado_por: "AF7 (arm-fitness-ou-donna-carioca) publicada antes: o validate:content exige relatedArticles de artigo no ar; e o PR da Arm Fitness em couponsData (#1624) no main"
+proxima_acao: "Job 2 aplica a mudança no JSON (GO do Bruno em 01/12), com a regra de gates do fim"
+bloqueado_por: "só o link em relatedArticles espera a AF7 no ar; a loja já está na main (#1624)"
 data_criacao: "2026-12-01"
 pauta_id: "DC1 (série Alternativas a <marca>; GO de 18/11/2026 para o artigo; proposta de 01/12 para a Arm Fitness)"
 modo_i18n: "somente-pt"
@@ -62,14 +62,18 @@ quadro `decision` e um código no bloco "Os códigos das quatro lojas". O resto 
 | `contentSections[6]`, `links` | Três links | Acrescenta "Cupom Arm Fitness: EMCASARM" para `/cupons/arm-fitness` |
 | `contentSections[7]` "Qual escolher", `paragraphs[0]` | "Para pagar o mínimo por peça, a SHEIN..." | Acrescenta a Arm Fitness no legging e no conjunto de P a G |
 | `contentSections[8]` "Perguntas frequentes", `bullets` | Seis perguntas | Acrescenta a pergunta sobre o GG da Arm Fitness; ajusta a de "parecida e mais barata" (texto abaixo) |
-| `decision.takeIf` | Três itens | Quatro itens: acrescenta "Leve a Arm Fitness se..." (ver abaixo; ver o limite no gate) |
+| `decision.takeIf` | Três itens | Continua com três (o validador aceita até três): o item da SHEIN sobre preço passa a reunir SHEIN e Arm Fitness (ver abaixo) |
 | `decision.skipIf` | Dois itens | Três itens: acrescenta "Passe a Arm Fitness se precisa de GG" |
 | `relatedArticles` | Seis slugs | Acrescenta `arm-fitness-ou-donna-carioca` (só depois de a AF7 estar no ar) |
 | `metaDescription` | "Alternativas à Donna Carioca: onde a legging custa menos, quem faz do PP ao XGG e quem dá 30 dias para trocar. E quando compensa ficar na própria marca." | Ver texto abaixo (cita as quatro lojas, como pede a regra de várias lojas) |
 | `updatedAt` | 2026-11-29 | Data da aplicação (Job 2) |
 | `image`, `imageAlt` | Capa com três fotos (Insider, Toda Up, SHEIN) | **Não muda sem o Bruno** (ver Perguntas) |
 
-Campos que **não** mudam: `title`, `seoTitle`, `description`, `type`, `category`, `reviewKind`, `author`, `publishedAt`,
+| `seoTitle` | "Alternativas à Donna Carioca: 3 lojas de moda fitness" | "Alternativas à Donna Carioca: 4 lojas de moda fitness" |
+| Parágrafo de beach tennis | "nenhuma das três lojas tem essa linha" | A Arm Fitness anuncia o vestido Verdant (90% poliamida, R$ 219) para beach tennis e tênis, e o conjunto de top nadador e short com bolsos para tênis (84% poliamida): reescrever sem "nenhuma", pela ficha, sem dizer que é linha de beach tennis completa |
+| Leve 3 Pague 2 (abertura, capítulos, veredito, `decision`) | Recomendação apoiada na promoção | Só fica se o Job 2 provar, numa peça comparada, que ela leva o selo. Sem prova, sai de todos os trechos, inclusive o `skipIf` da Insider |
+
+Campos que **não** mudam: `title`, `description`, `type`, `category`, `reviewKind`, `author`, `publishedAt`,
 `publishedAtISO`, `isNew`, `editorialNote` (já diz "podemos receber comissão pelos códigos e pelos links", que cobre a Arm Fitness),
 `pros`, `cons`, as seções de motivo 2 (tamanho) e 3 (uma peça), e os `styling` de Insider e Toda Up.
 
@@ -112,8 +116,8 @@ abaixo da Donna Carioca em legging e conjunto, mas não no top."
 
 **`decision` (frases novas, sem R$ e sem markdown):**
 
-- `takeIf`, novo item: "Leve a Arm Fitness se quer legging ou conjunto de P a G pelo menor preço com o código, e a fibra de poliéster serve para você."
-- `skipIf`, novo item: "Passe a Arm Fitness se precisa de GG: a grade dela para no G."
+- `takeIf`, o item da SHEIN vira um só para as duas (até três itens no validador): "Leve a SHEIN ou a Arm Fitness se a conta é o preço: a SHEIN pela peça mais barata, lendo a composição de cada anúncio; a Arm Fitness pela legging ou pelo conjunto de P a G com o código, em poliéster." (o Job 2 enxuga para caber no tom das outras frases)
+- `skipIf`, novo item: "Passe a Arm Fitness se precisa de GG: nos modelos lidos, a grade dela para no G."
 
 **`metaDescription` proposta** (149 caracteres): "Alternativas à Donna Carioca: Insider, Toda Up, SHEIN e Arm Fitness. Onde a
 legging custa menos, quem faz do PP ao XGG e quem dá 30 dias para trocar." Cita as quatro lojas, como pede a regra de várias lojas.
@@ -126,8 +130,7 @@ loja de código comum vale (a Arm Fitness tem código comum, EMCASARM); toda loj
 então nenhuma tradução). Antes do PR:
 
 - `node scripts/content/build-index.mjs` (o JSON foi editado à mão; o `npm run dev` não regenera o índice).
-- `npm run validate:content` (multi-store, `relatedArticles` com slug publicado, `decision` e limite de itens; o `takeIf` com quatro
-  itens pode esbarrar num limite que o validador conhece: conferir antes de fechar o texto).
+- `npm run validate:content` (multi-store, `relatedArticles` com slug publicado, `decision` com até três itens em `takeIf`).
 - `npm run test:review-stores` (lojas da lista: a Arm Fitness é loja de código com página no PT; o bloco do artigo sai com o
   `store` de cada link).
 - `npm run test:partner-hosts` (se houver link para `armfitness.com.br`, o domínio precisa estar em `PARTNER_HOSTS`; vem com a loja
@@ -149,8 +152,8 @@ então nenhuma tradução). Antes do PR:
 
 ## Conflitos e lacunas
 
-- **Fila e este briefing:** a Fila, seção 4, marca a mudança como "proposta, sem GO". O pedido de 01/12 é a mesma mudança. O GO
-  continua sendo da pergunta 1.
+- **GO:** do Bruno em 01/12, registrado na Fila (seção 4).
+- **Revisão de 01/12 (ChatGPT, colada pelo Bruno), já aplicada:** `seoTitle` com 4 lojas, `takeIf` com três itens, parágrafo de beach tennis com a peça da Arm Fitness, Leve 3 Pague 2 fora de todos os trechos sem prova, comparação de conjunto com conjunto (o kit fica fora).
 - **Preço do top na Donna Carioca:** o top Bold em R$ 59,95 é promoção de hoje. Em 18/11, o top estava na mediana de R$ 89,90. Se
   a promoção acabar, o top da Arm Fitness (R$ 56,90 com o código) continua abaixo, mas a leitura do motivo muda: reler no dia do Job 2.
 - **Donna Carioca: Leve 3 Pague 2 e progressivo:** não apareceram no HTML lido em 01/12 (ver AF7). O texto de "Quando ficar na Donna
@@ -162,7 +165,7 @@ então nenhuma tradução). Antes do PR:
   se o Bruno pedir.
 - **Campanha da Arm Fitness:** o top Faixa Premium está em `/sale50off`. Não entra no artigo.
 - **Sem estoque:** nada sobre peça disponível ou faltando em tamanho.
-- **Store page:** `/cupons/arm-fitness` só existe depois do PR #1624. Sem ele, o link do bloco da loja quebra; a mudança não sai antes.
+- **Store page:** `/cupons/arm-fitness` já está no ar (PR #1624).
 
 ## O que NÃO muda (lista para o Job 2 não mexer)
 
