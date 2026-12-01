@@ -96,7 +96,7 @@
     {
       "heading": "O que o cupom fez no nosso teste",
       "paragraphs": [
-        "No teste de checkout de 30/11/2026, feito no CEP 01310-100 sem finalizar a compra e sem dados pessoais, montamos uma sacola na Blue Friday com o Whey Concentrado Paçoquita de 450 g (R$ 135,99), o Exquenta Amora e Melancia de 500 g (R$ 71,99) e dois potes de Creatina 100% Pura sem sabor de 200 g (R$ 116,98 os dois), cruzando a faixa de R$ 299 depois do desconto."
+        "No teste de checkout de 30/11/2026, feito com um CEP de São Paulo, sem finalizar a compra e sem dados pessoais, montamos uma sacola na Blue Friday com o Whey Concentrado Paçoquita de 450 g (R$ 135,99), o Exquenta Amora e Melancia de 500 g (R$ 71,99) e dois potes de Creatina 100% Pura sem sabor de 200 g (R$ 116,98 os dois), um pedido que fica abaixo de R$ 299 depois do desconto."
       ],
       "comparisonTable": {
         "headers": [
@@ -113,7 +113,7 @@
             "- R$ 32,50"
           ],
           [
-            "Custo de frete (campanha no CEP testado)",
+            "Frete (campanha)",
             "Grátis"
           ],
           [
@@ -123,7 +123,7 @@
         ]
       },
       "postParagraphs": [
-        "Os 10% entraram sobre todos os preços promocionais, o envio econômico seguiu grátis para o CEP testado e a garrafa de brinde da campanha continuou no resumo do pedido. Em um segundo carrinho na mesma leitura, com cinco categorias em oferta (acrescentando a caixa mista de 8 Chocowheyfers Max e o snack de parmesão), o subtotal de R$ 357,36 caiu R$ 35,74 e fechou em R$ 321,62. As capturas numeradas acima mostram a tela do campo de cupom em um teste anterior; confira sempre a linha Desconto do cupom no seu pedido."
+        "Os 10% entraram sobre todos os preços promocionais, o envio econômico seguiu grátis e a garrafa de brinde da campanha continuou no resumo do pedido. Em um segundo carrinho na mesma leitura, com cinco categorias em oferta (acrescentando a caixa mista de 8 Chocowheyfers Max e o snack de parmesão), o subtotal de R$ 357,36 caiu R$ 35,74 e fechou em R$ 321,62. As capturas numeradas acima mostram a tela do campo de cupom em um teste anterior; confira sempre a linha Desconto do cupom no seu pedido."
       ],
       "images": [
         {
@@ -158,7 +158,7 @@
         ]
       },
       "postParagraphs": [
-        "Fora de ações específicas de entrega, o frete abaixo desse piso é calculado no checkout. Na sacola de R$ 324,96 que caiu para R$ 292,46 na Blue Friday, o envio seguiu grátis no CEP testado por causa de uma oferta ativa da campanha nos produtos, e os banners também anunciavam faixas de brinde acima de R$ 299 e de R$ 399 conforme o estoque. Como essa isenção abaixo de R$ 299 veio da campanha e a base de cálculo geral dos brindes ainda precisa ser confirmada para outros cenários, confira sempre o frete e o brinde no resumo depois de aplicar o código."
+        "Fora de ações específicas de entrega, o frete abaixo desse piso é calculado no checkout. Na sacola de R$ 324,96 que caiu para R$ 292,46 na Blue Friday, o envio seguiu grátis por causa de uma oferta da campanha nos produtos, e a garrafa de brinde continuou no pedido. Fora de campanha, vale o piso da sua região: confira o frete e o brinde no resumo depois de aplicar o código."
       ]
     },
     {

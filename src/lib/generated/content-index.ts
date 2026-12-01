@@ -126995,7 +126995,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "O que o cupom fez no nosso teste",
         "paragraphs": [
-          "No teste de checkout de 30/11/2026, feito no CEP 01310-100 sem finalizar a compra e sem dados pessoais, montamos uma sacola na Blue Friday com o Whey Concentrado Paçoquita de 450 g (R$ 135,99), o Exquenta Amora e Melancia de 500 g (R$ 71,99) e dois potes de Creatina 100% Pura sem sabor de 200 g (R$ 116,98 os dois), cruzando a faixa de R$ 299 depois do desconto."
+          "No teste de checkout de 30/11/2026, feito com um CEP de São Paulo, sem finalizar a compra e sem dados pessoais, montamos uma sacola na Blue Friday com o Whey Concentrado Paçoquita de 450 g (R$ 135,99), o Exquenta Amora e Melancia de 500 g (R$ 71,99) e dois potes de Creatina 100% Pura sem sabor de 200 g (R$ 116,98 os dois), um pedido que fica abaixo de R$ 299 depois do desconto."
         ],
         "comparisonTable": {
           "headers": [
@@ -127012,7 +127012,7 @@ const reviewsChunk0: unknown[] = [
               "- R$ 32,50"
             ],
             [
-              "Custo de frete (campanha no CEP testado)",
+              "Frete (campanha)",
               "Grátis"
             ],
             [
@@ -127022,7 +127022,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Os 10% entraram sobre todos os preços promocionais, o envio econômico seguiu grátis para o CEP testado e a garrafa de brinde da campanha continuou no resumo do pedido. Em um segundo carrinho na mesma leitura, com cinco categorias em oferta (acrescentando a caixa mista de 8 Chocowheyfers Max e o snack de parmesão), o subtotal de R$ 357,36 caiu R$ 35,74 e fechou em R$ 321,62. As capturas numeradas acima mostram a tela do campo de cupom em um teste anterior; confira sempre a linha Desconto do cupom no seu pedido."
+          "Os 10% entraram sobre todos os preços promocionais, o envio econômico seguiu grátis e a garrafa de brinde da campanha continuou no resumo do pedido. Em um segundo carrinho na mesma leitura, com cinco categorias em oferta (acrescentando a caixa mista de 8 Chocowheyfers Max e o snack de parmesão), o subtotal de R$ 357,36 caiu R$ 35,74 e fechou em R$ 321,62. As capturas numeradas acima mostram a tela do campo de cupom em um teste anterior; confira sempre a linha Desconto do cupom no seu pedido."
         ],
         "images": [
           {
@@ -127057,7 +127057,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Fora de ações específicas de entrega, o frete abaixo desse piso é calculado no checkout. Na sacola de R$ 324,96 que caiu para R$ 292,46 na Blue Friday, o envio seguiu grátis no CEP testado por causa de uma oferta ativa da campanha nos produtos, e os banners também anunciavam faixas de brinde acima de R$ 299 e de R$ 399 conforme o estoque. Como essa isenção abaixo de R$ 299 veio da campanha e a base de cálculo geral dos brindes ainda precisa ser confirmada para outros cenários, confira sempre o frete e o brinde no resumo depois de aplicar o código."
+          "Fora de ações específicas de entrega, o frete abaixo desse piso é calculado no checkout. Na sacola de R$ 324,96 que caiu para R$ 292,46 na Blue Friday, o envio seguiu grátis por causa de uma oferta da campanha nos produtos, e a garrafa de brinde continuou no pedido. Fora de campanha, vale o piso da sua região: confira o frete e o brinde no resumo depois de aplicar o código."
         ]
       },
       {
@@ -127368,7 +127368,7 @@ const reviewsChunk0: unknown[] = [
           "Faixas anunciadas de brinde na Blue Friday (enquanto durar o estoque): garrafa nas compras acima de R$ 299; pote +Mu e uma caixa de Chocowheyfer (sabores sortidos) nas compras acima de R$ 399."
         ],
         "postParagraphs": [
-          "Como o cupom reduz o valor do pedido e a base geral de cálculo dos brindes ainda precisa ser confirmada para outras combinações, confira sempre o frete e o brinde no resumo do checkout depois de aplicar o código. Compra pela internet tem direito de arrependimento de 7 dias a partir do recebimento, pelo Código de Defesa do Consumidor (art. 49)."
+          "O cupom reduz o valor do pedido: confira o frete e o brinde no resumo do checkout depois de aplicar o código. Compra pela internet tem direito de arrependimento de 7 dias a partir do recebimento, pelo Código de Defesa do Consumidor (art. 49)."
         ]
       },
       {
@@ -127401,7 +127401,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "No carrinho, toque em Iniciar compra; no checkout, digite MMEMCASACOMCECILIA em Adicionar cupom de desconto e confira a linha Desconto do cupom. O código dá 10% OFF em todo o site, em todas as formas de pagamento, para conta nova e antiga, e soma com os 3% do Pix.",
-          "No teste de checkout de 30/11, no CEP 01310-100, uma sacola de R$ 324,96 (um Whey Paçoquita de 450 g, um Exquenta Amora e Melancia de 500 g e dois potes de creatina sem sabor de 200 g) recebeu R$ 32,50 de desconto e fechou em R$ 292,46, mantendo a garrafa de brinde e o frete grátis da campanha naquele pedido; em outra sacola com cinco itens (R$ 357,36), o total caiu para R$ 321,62.",
+          "No teste de checkout de 30/11, com um CEP de São Paulo, uma sacola de R$ 324,96 (um Whey Paçoquita de 450 g, um Exquenta Amora e Melancia de 500 g e dois potes de creatina sem sabor de 200 g) recebeu R$ 32,50 de desconto e fechou em R$ 292,46, mantendo a garrafa de brinde e o frete grátis da campanha naquele pedido; em outra sacola com cinco itens (R$ 357,36), o total caiu para R$ 321,62.",
           "A loja não acumula cupons: o crédito do cashback, programa próprio da loja que chega por e-mail como código de cupom, não entra junto com o MMEMCASACOMCECILIA. O cupom também não vale no [Mercado Livre da Mais Mu](https://meli.la/24RjvdP), onde vale o preço do anúncio.",
           "O passo a passo completo com os testes da sacola está em [como usar o cupom MMEMCASACOMCECILIA na Mais Mu](/reviews/cupom-mais-mu-como-usar)."
         ]
@@ -127490,7 +127490,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Nos preços da Blue Friday da Mais Mu, quando os refis maiores estão disponíveis na vitrine, o concentrado de 1,8 kg fica quase igual ao da Growth por grama de proteína pelo peso (e o cupom decide), e o isolado em refil de 900 g sai abaixo da Growth; nos potes de 450 g e no concentrado de 900 g, a Growth leva vantagem. Na creatina sem sabor de 500 g, a Mais Mu custa menos, e a Growth entrega mais proteína por dose."
+          "No whey, a Mais Mu só bate a Growth nos refis grandes, quando estão à venda: o isolado de 900 g sai abaixo, e o concentrado de 1,8 kg empata com o cupom. Nos potes de 450 g e no concentrado de 900 g, a Growth custa menos, e entrega mais proteína por dose. Na creatina sem sabor de 500 g, a Mais Mu sai abaixo."
         ]
       },
       {
@@ -150691,7 +150691,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Na tabela comparada, o refil de 900 g do isolado teve o menor custo por proteína quando em estoque, e entre os concentrados o refil de 900 g de Chocolate. O pote de 450 g serve para conhecer o sabor, e o sachê, para levar; nos isolados adoçados, a ficha mistura isolada, concentrada e hidrolisada, enquanto o Sem Sabor lista isolada e hidrolisada. O código MMEMCASACOMCECILIA dá 10% na Mais Mu."
+          "O refil de 900 g do isolado tem o menor custo por proteína da linha, e entre os concentrados, o refil de 900 g de Chocolate. O pote de 450 g serve para conhecer o sabor, e o sachê, para levar. Os isolados com sabor misturam proteína isolada, concentrada e hidrolisada; o Sem Sabor leva só isolada e hidrolisada. O código MMEMCASACOMCECILIA dá 10% na Mais Mu."
         ]
       },
       {
@@ -151039,7 +151039,7 @@ const reviewsChunk1: unknown[] = [
         "paragraphs": [
           "Não há um formato melhor para todo mundo. O que pesa é quanto você quer pagar por proteína, se precisa levar o pó e se a lactose importa para você. Os preços abaixo são do cartão, com a conta com cupom e Pix ao lado."
         ],
-        "emphasis": "Para gastar menos por grama de proteína quando houver estoque do refil, eu olharia o isolado de 900 g (R$ 28,92 por 100 g na tabela) e, entre os concentrados, o refil de 900 g de Chocolate (R$ 39,56). Se o refil escolhido não estiver disponível no dia, o pote de 450 g mantém a linha ativa.",
+        "emphasis": "Para gastar menos por grama de proteína, eu compraria o refil de 900 g do isolado: R$ 28,92 por 100 g no cartão. Entre os concentrados, eu iria no refil de 900 g de Chocolate, a R$ 39,56. Sem o refil à venda no dia, fica o pote de 450 g.",
         "bullets": [
           "**Quer conhecer o sabor antes de levar um formato maior:** o pote de 450 g, a R$ 135,99, com 12 ou 13 doses; R$ 118,72 com o cupom e o Pix.",
           "**Quer o menor preço por proteína no concentrado:** o refil de 900 g de Chocolate, a R$ 39,56 por 100 g no cartão e R$ 34,54 com cupom e Pix.",
@@ -336799,7 +336799,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto custa a dose: pote, refil e sabor",
         "paragraphs": [
-          "Preço de lista do site, com a conta por dose de 3 g de creatina. Em campanha, a loja baixa o preço, e vale conferir o valor no carrinho. Os seis sabores em pote de 210 g custam o mesmo no preço de lista e trazem 60 doses de 3,5 g; o refil sem sabor traz 167 doses, como a embalagem declara, e o de melancia, 143."
+          "Preço de lista do site, com a conta por dose de 3 g de creatina. Em campanha, a loja baixa o preço, e vale conferir o valor no carrinho. Os potes de 210 g com sabor custam o mesmo no preço de lista e trazem 60 doses de 3,5 g; o refil sem sabor traz 167 doses, como a embalagem declara, e o de melancia, 143."
         ],
         "comparisonTable": {
           "headers": [
@@ -336818,7 +336818,7 @@ const reviewsChunk2: unknown[] = [
               "R$ 1,19"
             ],
             [
-              "Potes com sabor, 210 g: [Limonada](https://www.lojamaismu.com.br/produtos/creatina-limonada-210g/), Tropical, Melancia, Manga, [Azedinha Morango](https://www.lojamaismu.com.br/produtos/creatina-azedinha-morango-210g-13g7n/) e [Lilith Maçã Verde](https://www.lojamaismu.com.br/produtos/creatina-lilith-maca-verde-210g-18rnm/)",
+              "Potes com sabor, 210 g: [Limonada](https://www.lojamaismu.com.br/produtos/creatina-limonada-210g/), Tropical, Melancia, Manga, Pink Lemonade, [Azedinha Morango](https://www.lojamaismu.com.br/produtos/creatina-azedinha-morango-210g-13g7n/) e [Lilith Maçã Verde](https://www.lojamaismu.com.br/produtos/creatina-lilith-maca-verde-210g-18rnm/)",
               "60",
               "R$ 89,99",
               "R$ 1,50",
