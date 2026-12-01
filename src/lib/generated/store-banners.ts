@@ -705,8 +705,26 @@ export const storeBannersData: StoreBanner[] = [
         "tag": "ATÉ"
       }
     },
-    "source": "Banner da home de lojamaismu.com.br (\"A Blue Friday mais esperada chegou! Garanta seus favoritos com até 60% OFF\"), lido no navegador em 24/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-24"
+    "source": "Banner da home de lojamaismu.com.br (\"A Blue Friday mais esperada chegou! Garanta seus favoritos com até 60% OFF\"), lido no navegador em 30/11 e 01/12/2026, sem data de fim",
+    "verifiedAt": "2026-11-30"
+  },
+  {
+    "id": "mais-mu-brindes-blue-friday-2026",
+    "affiliate": "mais-mu",
+    "slot": "mid",
+    "href": "https://www.lojamaismu.com.br/",
+    "art": {
+      "kind": "bag"
+    },
+    "copy": {
+      "pt": {
+        "headline": "Brindes na Blue Friday da Mais Mu",
+        "text": "Campanha da própria Mais Mu: garrafa em compras acima de R$ 299; pote +Mu e caixa de Chocowheyfer acima de R$ 399. Conforme o estoque.",
+        "action": "Ver a campanha"
+      }
+    },
+    "source": "Carrossel da home de lojamaismu.com.br (\"Ganhe uma garrafa nas compras acima de R$ 299\" e \"Ganhe pote +Mu e uma caixa de Chocowheyfer nas compras acima de R$ 399\", ambos conforme durarem os estoques), lido no navegador em 01/12/2026, sem data de fim",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "max-titanium-brinde-meias-2026",
