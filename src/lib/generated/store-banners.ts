@@ -82,27 +82,6 @@ export const storeBannersData: StoreBanner[] = [
     "verifiedAt": "2026-11-24"
   },
   {
-    "id": "barbours-black-friday-2026",
-    "affiliate": "barbours",
-    "slot": "top",
-    "href": "https://barbours.gogroup.com.br/emcasacomcecilia",
-    "art": {
-      "kind": "tag",
-      "value": "60%"
-    },
-    "endsAt": "2026-11-29T23:59:59-03:00",
-    "copy": {
-      "pt": {
-        "headline": "Black Friday prorrogada da Barbour's: até 60% OFF no site",
-        "text": "Campanha da própria Barbour's. Os produtos e as condições aparecem no site da loja.",
-        "action": "Ver a campanha",
-        "tag": "ATÉ"
-      }
-    },
-    "source": "Faixa e banners da home de thebarboursbeauty.com.br (\"Black Friday prorrogada!\", contador que termina à meia-noite de 29/11) e aviso da home (\"até 60% OFF no site\"), lidos no navegador em 29/11/2026",
-    "verifiedAt": "2026-11-29"
-  },
-  {
     "id": "baw-black-friday-2026",
     "affiliate": "baw",
     "slot": "top",
@@ -143,27 +122,6 @@ export const storeBannersData: StoreBanner[] = [
     "verifiedAt": "2026-11-24"
   },
   {
-    "id": "biobio-black-month-2026",
-    "affiliate": "biobio",
-    "slot": "top",
-    "href": "https://biobio.com.br/",
-    "art": {
-      "kind": "tag",
-      "value": "70%"
-    },
-    "endsAt": "2026-11-29T23:59:59-03:00",
-    "copy": {
-      "pt": {
-        "headline": "Black Friday da BioBio: até 70% OFF",
-        "text": "Campanha da própria BioBio, com frete grátis no Sul e no Sudeste acima de R$ 279. As condições aparecem no site da loja.",
-        "action": "Ver a campanha",
-        "tag": "ATÉ"
-      }
-    },
-    "source": "Faixa do topo de biobio.com.br (\"Black Friday até 70% OFF\", \"Últimas horas\", contador que termina à meia-noite de 29/11; \"Frete grátis Sul Sudeste, compras acima de 279,00\"), lida no navegador em 29/11/2026",
-    "verifiedAt": "2026-11-29"
-  },
-  {
     "id": "black-skull-black-friday-2026",
     "affiliate": "black-skull",
     "slot": "top",
@@ -182,65 +140,6 @@ export const storeBannersData: StoreBanner[] = [
     },
     "source": "Banner da home de blackskullusa.com.br (\"Últimas oportunidades Cyber Week — A Black Friday ainda não acabou. Produtos com até 40% OFF\") e página /blackfriday, lidos no navegador em 30/11/2026, sem data de fim. O progressivo de /blackfriday2026 seguiu sem entrar na sacola nos testes de 30/11",
     "verifiedAt": "2026-11-30"
-  },
-  {
-    "id": "bold-black-friday-2026",
-    "affiliate": "bold",
-    "slot": "top",
-    "href": "https://www.boldsnacks.com.br/discount/CECILIA15",
-    "art": {
-      "kind": "tag",
-      "value": "60%"
-    },
-    "endsAt": "2026-11-30T12:00:00-03:00",
-    "copy": {
-      "pt": {
-        "headline": "Black Friday da BOLD: até 60% OFF",
-        "text": "Campanha da própria BOLD. Os produtos e as condições aparecem no site da loja.",
-        "action": "Ver a campanha",
-        "tag": "ATÉ"
-      }
-    },
-    "source": "Faixa do topo de boldsnacks.com.br (\"Black Friday com até 60% OFF\", \"Últimas horas\", contador que termina ao meio-dia de 30/11; \"Frete grátis no site todo\"), lida no navegador em 29/11/2026",
-    "verifiedAt": "2026-11-29"
-  },
-  {
-    "id": "clea-store-brinde-tshirt-2026",
-    "affiliate": "clea-store",
-    "slot": "top",
-    "href": "https://www.cleastore.com.br/",
-    "art": {
-      "kind": "bag"
-    },
-    "endsAt": "2026-11-29T23:59:59-03:00",
-    "copy": {
-      "pt": {
-        "headline": "Black Friday da Cléa Store: T-shirt oversized de brinde",
-        "text": "Campanha da própria Cléa Store, em 29/11: uma T-shirt oversized grátis na compra de qualquer peça do site, além de descontos por produto. As condições aparecem no site da loja.",
-        "action": "Ver a campanha"
-      }
-    },
-    "source": "Faixa do topo da home de cleastore.com.br (\"Só hoje: frete grátis + T-shirt grátis em qualquer compra\", contador que termina à meia-noite de 29/11), lida no navegador em 29/11/2026",
-    "verifiedAt": "2026-11-29"
-  },
-  {
-    "id": "clea-store-frete-gratis-2911",
-    "affiliate": "clea-store",
-    "slot": "mid",
-    "href": "https://www.cleastore.com.br/",
-    "art": {
-      "kind": "bag"
-    },
-    "endsAt": "2026-11-29T23:59:59-03:00",
-    "copy": {
-      "pt": {
-        "headline": "Só hoje na Cléa Store: frete grátis em qualquer compra",
-        "text": "Campanha da própria Cléa Store, em 29/11. As condições aparecem no site da loja.",
-        "action": "Ver a campanha"
-      }
-    },
-    "source": "Faixa do topo da home de cleastore.com.br (\"Só hoje: frete grátis + T-shirt grátis em qualquer compra\", contador que termina à meia-noite de 29/11), lida no navegador em 29/11/2026",
-    "verifiedAt": "2026-11-29"
   },
   {
     "id": "colaedecora-black-2026",
@@ -281,25 +180,6 @@ export const storeBannersData: StoreBanner[] = [
     "verifiedAt": "2026-11-24"
   },
   {
-    "id": "dolce-gusto-black-friday-2026",
-    "affiliate": "dolce-gusto",
-    "slot": "top",
-    "href": "https://www.nescafe-dolcegusto.com.br/",
-    "art": {
-      "kind": "bag"
-    },
-    "endsAt": "2026-11-29T23:59:59-03:00",
-    "copy": {
-      "pt": {
-        "headline": "Dolce Gusto prorroga a Black Friday: caixas a partir de R$ 15,90",
-        "text": "Campanha da própria Dolce Gusto, com frete grátis nas ofertas de bebidas, que não vale em pedidos com máquina. As ofertas mudam sem aviso; as condições aparecem no site da loja.",
-        "action": "Ver a campanha"
-      }
-    },
-    "source": "Faixa do topo de nescafe-dolcegusto.com.br (\"Black prorrogada\", \"Última chance: frete grátis em todo o site\", contador que termina à meia-noite de 29/11) e /sobre/regulamentos2026 (\"Caixas regulares a partir de R$ 15,90 + frete grátis\", desde 26/11; frete não vale em pedidos com máquina), lidos no navegador em 29/11/2026",
-    "verifiedAt": "2026-11-29"
-  },
-  {
     "id": "dolce-gusto-maquinas-30-capsulas",
     "affiliate": "dolce-gusto",
     "slot": "mid",
@@ -314,8 +194,8 @@ export const storeBannersData: StoreBanner[] = [
         "action": "Ver as máquinas"
       }
     },
-    "source": "/sobre/regulamentos2026, \"PROMOÇÃO MÁQUINA - Na compra de 1 máquina da linha ORIGINAL, ganhe 30 cápsulas\" (ativa desde 31/10/2026, sem data de fim publicada), relida no navegador em 27/11/2026",
-    "verifiedAt": "2026-11-27"
+    "source": "/sobre/regulamentos2026, \"PROMOÇÃO MÁQUINA - Na compra de 1 máquina da linha ORIGINAL, ganhe 30 cápsulas\" (ativa desde 31/10/2026, sem data de fim publicada). No carrinho de 01/12/2026, a Mini Me 2.0 Preto Onyx 110 V incluiu 30 cápsulas de brinde mesmo com o CECI aplicado",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "dr-peanut-assinatura-doctor-2026",
@@ -353,46 +233,6 @@ export const storeBannersData: StoreBanner[] = [
       }
     },
     "source": "Carrossel da home de drpeanut.com.br (\"Comprou, ganhou – 3 alfajores em compras de Dr. Peanut 600 g\"), lido no navegador em 04/11/2026; reconferido no navegador em 22/11/2026, sem data de fim; e no carrossel em 29/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-29"
-  },
-  {
-    "id": "gocase-goblack-week-2026",
-    "affiliate": "gocase",
-    "slot": "top",
-    "href": "https://gocase.gogroup.com.br/emcasacomcecilia",
-    "art": {
-      "kind": "tag",
-      "value": "60%"
-    },
-    "endsAt": "2026-11-29T23:59:59-03:00",
-    "copy": {
-      "pt": {
-        "headline": "GOBlack Weekend da Gocase: até 60% OFF",
-        "text": "Campanha da própria Gocase. Os produtos e as condições aparecem no site da loja.",
-        "action": "Ver a campanha",
-        "tag": "ATÉ"
-      }
-    },
-    "source": "Faixa da home de gocase.com.br (\"GOBlack Weekend prorrogada até domingo!\", \"Até 60% OFF\"; a barra do topo ainda diz \"prorrogado até sábado, 23h59\"), lida no navegador em 29/11/2026, um domingo",
-    "verifiedAt": "2026-11-29"
-  },
-  {
-    "id": "holyfoods-black-2026",
-    "affiliate": "holyfoods",
-    "slot": "mid",
-    "href": "https://www.holyfoods.com.br/?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz",
-    "art": {
-      "kind": "bag"
-    },
-    "endsAt": "2026-11-30T23:59:59-03:00",
-    "copy": {
-      "pt": {
-        "headline": "Black da Holy: 30% OFF e mais 10% no Pix",
-        "text": "Campanha da própria HolyFoods. Os 30% já vêm aplicados nos preços; as condições aparecem no site da loja.",
-        "action": "Ver a campanha"
-      }
-    },
-    "source": "Faixa e banner da home de holyfoods.com.br (\"30% OFF + 10% extra no Pix\", contador que termina à meia-noite de 30/11; \"Black da Holy até 40% OFF no pix\"), lidos no navegador em 29/11/2026",
     "verifiedAt": "2026-11-29"
   },
   {
@@ -554,25 +394,6 @@ export const storeBannersData: StoreBanner[] = [
     "verifiedAt": "2026-11-29"
   },
   {
-    "id": "iws-brindes-progressivos-2026",
-    "affiliate": "i-wanna-sleep",
-    "slot": "mid",
-    "href": "https://www.iwannasleep.com.br",
-    "art": {
-      "kind": "bag"
-    },
-    "endsAt": "2026-11-30T23:59:59-03:00",
-    "copy": {
-      "pt": {
-        "headline": "Brindes progressivos na Black November da I Wanna Sleep",
-        "text": "Campanha da própria I Wanna Sleep: o brinde cresce com o valor do carrinho, durante o mês. As condições aparecem no site da loja.",
-        "action": "Ver a campanha"
-      }
-    },
-    "source": "Condições Black November do programa de afiliados (\"brindes progressivos durante todo o mês\"), passadas pelo Bruno em 04/11/2026",
-    "verifiedAt": "2026-11-04"
-  },
-  {
     "id": "la-ganexa-black-friday-2026",
     "affiliate": "la-ganexa",
     "slot": "top",
@@ -609,45 +430,6 @@ export const storeBannersData: StoreBanner[] = [
     },
     "source": "Faixa e banners da home de lamazonie.com.br (\"Começou a Black Friday\", \"Compre 1, leve 2\", \"Você paga R$ 159 e leva 2\", \"2 séruns por R$ 189\", \"frete grátis e 15% de cashback\"), lidos no navegador em 27/11/2026, sem data de fim",
     "verifiedAt": "2026-11-27"
-  },
-  {
-    "id": "lejour-black-november-2026",
-    "affiliate": "lejour",
-    "slot": "top",
-    "href": "https://painel.lejour.com.br/onboarding/inicio?affiliate=emcasacomcecilia&source=the-coachers",
-    "art": {
-      "kind": "bag"
-    },
-    "endsAt": "2026-11-30T23:59:59-03:00",
-    "copy": {
-      "pt": {
-        "headline": "Black November da Lejour: planos Premium e Pro com 50% OFF",
-        "text": "Campanha da própria Lejour até 30/11. No site, o cupom BLACK50 da Lejour dá os 50%; no app, o desconto já aparece no preço.",
-        "action": "Ver a campanha"
-      }
-    },
-    "source": "Página lejour.com.br/black-friday/: \"Black November Lejour · 01 a 30/11\", Premium de R$ 99,90 por R$ 49,95, Pro de R$ 199,90 por R$ 99,95, \"No site: aplique o cupom BLACK50\", \"No app: o desconto já aparece no valor\" (21/11/2026)",
-    "verifiedAt": "2026-11-21"
-  },
-  {
-    "id": "lejour-black-week-2026",
-    "affiliate": "lejour",
-    "slot": "mid",
-    "href": "https://painel.lejour.com.br/onboarding/inicio?affiliate=emcasacomcecilia&source=the-coachers",
-    "art": {
-      "kind": "bag"
-    },
-    "startsAt": "2026-11-23T00:00:00-03:00",
-    "endsAt": "2026-11-29T23:59:59-03:00",
-    "copy": {
-      "pt": {
-        "headline": "Black Week da Lejour: taxa da lista de presentes de 3,89% por 1,99%",
-        "text": "Campanha da própria Lejour, para novos casais elegíveis. Segundo a Lejour, a taxa reduzida vale para toda a vida da lista.",
-        "action": "Ver a campanha"
-      }
-    },
-    "source": "Página lejour.com.br/black-friday/: \"Black Week · 23 a 29/11\", \"de 3,89% 1,99%\", \"para novos casais elegíveis · taxa vitalícia, vale para toda a vida da lista\" (21/11/2026)",
-    "verifiedAt": "2026-11-21"
   },
   {
     "id": "letseatit-black-friday-2026",
@@ -709,46 +491,6 @@ export const storeBannersData: StoreBanner[] = [
     "verifiedAt": "2026-11-24"
   },
   {
-    "id": "max-titanium-brinde-meias-2026",
-    "affiliate": "max-titanium",
-    "slot": "mid",
-    "href": "https://www.maxtitanium.com.br/",
-    "art": {
-      "kind": "bag"
-    },
-    "copy": {
-      "pt": {
-        "headline": "Brindes na Max November: par de meias e caixa de barras",
-        "text": "Campanha da própria Max Titanium: par de meias em compras acima de R$ 199,90 e uma caixa de barras proteicas acima de R$ 199. As condições aparecem no site da loja.",
-        "action": "Ver a campanha"
-      }
-    },
-    "source": "Carrinho de maxtitanium.com.br em 22/11/2026: regras \"Max November | Comprou 199,90 Ganhou Meia - Novembro/2026\" (Meia Max Vegas Preta) e \"Comprou R$199 Ganhou 1 caixa de barras proteicas - Novembro/2026\"; a Max November vai de 01/11 a 30/11 (banner da home)",
-    "verifiedAt": "2026-11-22",
-    "endsAt": "2026-11-30T23:59:59-03:00"
-  },
-  {
-    "id": "max-titanium-max-november-2026",
-    "affiliate": "max-titanium",
-    "slot": "top",
-    "href": "https://www.maxtitanium.com.br/",
-    "art": {
-      "kind": "tag",
-      "value": "50%"
-    },
-    "copy": {
-      "pt": {
-        "headline": "Max November da Max Titanium: até 50% OFF por tempo limitado",
-        "text": "Campanha da própria Max Titanium. As condições aparecem no site da loja.",
-        "action": "Ver a campanha",
-        "tag": "ATÉ"
-      }
-    },
-    "source": "Banner da home de maxtitanium.com.br (\"Max November 01/11 até 30/11\", faixa \"MAIORES DESCONTOS | MAX NOVEMBER | ATÉ 50% OFF\") e página /max-november, lidos no navegador em 22/11/2026",
-    "verifiedAt": "2026-11-22",
-    "endsAt": "2026-11-30T23:59:59-03:00"
-  },
-  {
     "id": "nestle-nutre-black-friday-2026",
     "affiliate": "nestle-nutre",
     "slot": "top",
@@ -769,27 +511,6 @@ export const storeBannersData: StoreBanner[] = [
     "verifiedAt": "2026-11-24"
   },
   {
-    "id": "oceane-black-friday-2026",
-    "affiliate": "oceane",
-    "slot": "top",
-    "href": "https://www.oceane.com.br/?utmi_pc=emcasa",
-    "art": {
-      "kind": "tag",
-      "value": "70%"
-    },
-    "endsAt": "2026-11-30T10:00:00-03:00",
-    "copy": {
-      "pt": {
-        "headline": "Black Friday da Océane: até 70% OFF e mais 5% no Pix",
-        "text": "Campanha da própria Océane, em produtos selecionados, até 30/11 às 10h. As condições aparecem no site da loja.",
-        "action": "Ver a campanha",
-        "tag": "ATÉ"
-      }
-    },
-    "source": "Página /black-friday-oceane de oceane.com.br (\"tudo até 70% OFF + 5% no PIX\", \"Até 70% OFF em produtos selecionados\", \"Promoção válida até 30/11/26 às 10h\"), lida no navegador em 29/11/2026",
-    "verifiedAt": "2026-11-29"
-  },
-  {
     "id": "oceane-brindes-progressivos-2026",
     "affiliate": "oceane",
     "slot": "mid",
@@ -805,48 +526,6 @@ export const storeBannersData: StoreBanner[] = [
       }
     },
     "source": "Página /promocao-progressiva de oceane.com.br (brilho labial acima de R$ 149, caneta delineadora acima de R$ 249 e blush cremoso acima de R$ 349; \"Promoção válida por tempo limitado\") e rodapé (\"as promoções de brindes não são acumulativas, serão aplicadas apenas 1x por pedido\"), lidos no navegador em 29/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-29"
-  },
-  {
-    "id": "petz-friday-2026",
-    "affiliate": "petz",
-    "slot": "top",
-    "href": "https://petz.com.br/parceiro/emcasa",
-    "art": {
-      "kind": "tag",
-      "value": "70%"
-    },
-    "endsAt": "2026-11-30T23:59:59-03:00",
-    "copy": {
-      "pt": {
-        "headline": "Petz Friday: até 70% OFF",
-        "text": "Campanha da própria Petz. As condições aparecem no site da loja.",
-        "action": "Ver a campanha",
-        "tag": "ATÉ"
-      }
-    },
-    "source": "Regulamento da Black Friday Petz 2026 em petz.com.br/especiais/black-friday-2026 (\"no período de 30/10/2026 a 30/11/2026, nas lojas físicas, no site e no aplicativo\") e banner da home (\"Petz Friday até 70% off\"), lidos no navegador em 22/11/2026",
-    "verifiedAt": "2026-11-22"
-  },
-  {
-    "id": "pinkcheeks-black-friday-2026",
-    "affiliate": "pinkcheeks",
-    "slot": "top",
-    "href": "https://pinkcheeks.com.br/",
-    "art": {
-      "kind": "tag",
-      "value": "50%"
-    },
-    "endsAt": "2026-11-29T23:59:59-03:00",
-    "copy": {
-      "pt": {
-        "headline": "Black Friday da Pink Cheeks: até 50% OFF no site todo",
-        "text": "Campanha da própria Pink Cheeks, com mais 5% de desconto no Pix. As condições aparecem no site da loja.",
-        "action": "Ver a campanha",
-        "tag": "ATÉ"
-      }
-    },
-    "source": "Faixa e banner da home de pinkcheeks.com.br (\"Até 50% OFF em todo o site + 5% de desconto extra no pix\", \"Oferta prorrogada\", contador que termina à meia-noite de 29/11), lidos no navegador em 29/11/2026",
     "verifiedAt": "2026-11-29"
   },
   {
