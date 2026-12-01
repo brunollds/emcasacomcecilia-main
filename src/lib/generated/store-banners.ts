@@ -60,8 +60,8 @@ export const storeBannersData: StoreBanner[] = [
         "tag": "ATÉ"
       }
     },
-    "source": "Menu do site bagaggio.com.br (\"Até 70% OFF\", conferido em 22/11/2026); reconferido no navegador em 29/11/2026 em bagaggio.com.br/black-friday (\"Descontos de até 70% OFF!\"), sem data de fim",
-    "verifiedAt": "2026-11-29"
+    "source": "bagaggio.com.br/black-friday (título \"Black Friday Bagaggio: Descontos de até 70% OFF!\"), lido no navegador em 01/12/2026, sem data de fim",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "bagaggio-leve-3-pague-2",
@@ -92,14 +92,14 @@ export const storeBannersData: StoreBanner[] = [
     },
     "copy": {
       "pt": {
-        "headline": "Flash Sale da BAW: até 90% OFF",
+        "headline": "Cyber Monday da BAW: até 90% OFF",
         "text": "Campanha da própria BAW. As peças e as condições aparecem no site da loja.",
         "action": "Ver a campanha",
         "tag": "ATÉ"
       }
     },
-    "source": "Banner da home de bawclothing.com.br (\"Flash Sale até 90% OFF\"), lido no navegador em 29/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-29"
+    "source": "Banner da home de bawclothing.com.br (\"Cyber Monday Pix Night, até 90% OFF\"), lido no navegador em 01/12/2026, sem data de fim",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "black-skull-black-friday-2026",
@@ -212,8 +212,8 @@ export const storeBannersData: StoreBanner[] = [
         "action": "Ver a campanha"
       }
     },
-    "source": "Carrossel da home de drpeanut.com.br (\"Comprou, ganhou – 3 alfajores em compras de Dr. Peanut 600 g\"), lido no navegador em 04/11/2026; reconferido no navegador em 22/11/2026, sem data de fim; e no carrossel em 29/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-29"
+    "source": "Carrossel da home de drpeanut.com.br (\"Comprou, ganhou: 3 alfajores em compras de Dr. Peanut 600g\", brindes sujeitos ao estoque), lido no navegador em 01/12/2026, sem data de fim",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "hostinger-black-friday-2026",
@@ -311,8 +311,9 @@ export const storeBannersData: StoreBanner[] = [
         "action": "Ver a campanha"
       }
     },
-    "source": "Página /collections/ate-99 (\"Produtos a R$ 99\", 19 produtos) e atalho da coleção da Black Friday (\"Best-sellers por R$99\"), sem data de fim publicada, lidos no navegador em 29/11/2026",
-    "verifiedAt": "2026-11-29"
+    "source": "Banner da home de insiderstore.com.br (\"BLACK x7, último dia\", best sellers por R$ 99) e /collections/ate-99, lidos no navegador em 01/12/2026; o \"último dia\" vale como fim",
+    "endsAt": "2026-12-01T23:59:59-03:00",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "insider-black-friday-2026",
