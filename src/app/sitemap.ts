@@ -2,7 +2,7 @@ import type { MetadataRoute } from 'next';
 import homeEventsConfig from '@/../content/home-events.json';
 import { recipes, publishedReviews } from '@/lib/data';
 import { getReviewCanonicalPathname } from '@/lib/content/review-i18n';
-import { getActiveCoupons, getCouponBySlug, getCouponPageUpdatedAt } from '@/lib/couponsData';
+import { getActiveCoupons, getCouponBySlug } from '@/lib/couponsData';
 import { getCouponHubEntries, getCouponHubUpdatedAt, getCouponHubPath } from '@/lib/couponHub';
 import { TRANSLATED_LOCALES, getCouponStorePath, getTranslatedCouponRoutes } from '@/lib/couponTranslations';
 import { getStoreArticlePageSlugs, getStoreArticlesPage, getStoreArticlesPath } from '@/lib/homeStores';
@@ -42,7 +42,7 @@ function newestTimestampDate(dates: readonly (string | undefined)[]) {
 export default function sitemap(): MetadataRoute.Sitemap {
   const ptListedReviews = publishedReviews.filter((review) => isListedInPortuguese(review));
   const latestPtReviewDate = newestDate(ptListedReviews);
-  const latestPtCouponDate = maxIsoDate(...getActiveCoupons().map((coupon) => getCouponPageUpdatedAt(coupon.lastVerified)));
+  const latestPtCouponDate = maxIsoDate(...getActiveCoupons().map((coupon) => coupon.lastVerified));
   const latestVideoDate = newestTimestampDate(videoPages.map((video) => video.uploadDate));
 
   // Só as rotas com fonte real de data levam lastModified (nunca inventar data em receitas ou páginas institucionais).
@@ -111,19 +111,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${BASE_URL}/cupons/${coupon.slug}`,
     priority: 0.75,
     changeFrequency: 'weekly' as const,
-    lastModified: getCouponPageUpdatedAt(coupon.lastVerified),
+    lastModified: coupon.lastVerified,
   }));
 
   // A versão em PT de cada loja já está em couponRoutes.
-  const translatedCouponRoutes: MetadataRoute.Sitemap = getTranslatedCouponRoutes().map(({ locale, slug }) => {
-    const coupon = getCouponBySlug(slug);
-    return {
-      url: `${BASE_URL}${getCouponStorePath(slug, locale)}`,
-      priority: 0.75,
-      changeFrequency: 'weekly',
-      lastModified: coupon && getCouponPageUpdatedAt(coupon.lastVerified),
-    };
-  });
+  const translatedCouponRoutes: MetadataRoute.Sitemap = getTranslatedCouponRoutes().map(({ locale, slug }) => ({
+    url: `${BASE_URL}${getCouponStorePath(slug, locale)}`,
+    priority: 0.75,
+    changeFrequency: 'weekly' as const,
+    lastModified: getCouponBySlug(slug)?.lastVerified,
+  }));
 
   // O hub de cada idioma (/<locale>/coupons), com as lojas traduzidas e a YesStyle.
   const couponHubRoutes: MetadataRoute.Sitemap = TRANSLATED_LOCALES.map((locale) => ({
@@ -167,7 +164,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   // [P1 Centralizado]: Data da verificação mais recente para os 8 hubs internacionais YesStyle
-  const latestYesStyleDate = getCouponPageUpdatedAt(getLatestYesStyleVerifiedAtISO());
+  const latestYesStyleDate = getLatestYesStyleVerifiedAtISO();
 
   // B2: Adicionar os 8 hubs internacionais YesStyle ao sitemap com lastModified = latestYesStyleDate
   const internationalYesStyleHubs: MetadataRoute.Sitemap = Object.values(YESSTYLE_LOCALES)

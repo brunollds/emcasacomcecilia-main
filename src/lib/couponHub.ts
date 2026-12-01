@@ -2,7 +2,7 @@ import type { CouponCardLabels } from '@/components/coupons/CouponCards';
 import { COUPON_STORE_COPY } from '@/components/coupons/couponStoreCopy';
 import { COUPON_HUB_COPY, PT_COUPON_HUB_TEXT, type CouponHubText } from '@/components/coupons/couponHubCopy';
 import { getYesStylePage } from '@/components/coupons/yesstyleCopy';
-import { getCouponBySlug, getCouponPageUpdatedAt, type Coupon } from '@/lib/couponsData';
+import { getCouponBySlug, type Coupon } from '@/lib/couponsData';
 import { getCouponStorePath, getLocalizedCoupon, getTranslatedCouponSlugs, isHubFeaturedStore, type TranslatedLocale } from '@/lib/couponTranslations';
 import { getYesStyleLocaleConfig } from '@/lib/i18n/clusters/yesstyle';
 import { LOCALES, LOCALE_KEYS, type Locale } from '@/lib/i18n/locales';
@@ -93,10 +93,10 @@ export function getCouponHubShelves(locale: TranslatedLocale) {
   return { featured: [yesstyle, ...featured], shelf };
 }
 
-// O hub foi atualizado quando mudou a página mais recente entre as lojas que ele mostra.
+// O hub foi atualizado na conferência mais recente entre as lojas que ele mostra.
 export function getCouponHubUpdatedAt(entries: CouponHubEntry[]): string | undefined {
   return entries
-    .map((entry) => getCouponPageUpdatedAt(entry.coupon.lastVerified))
+    .map((entry) => entry.coupon.lastVerified)
     .sort()
     .pop();
 }

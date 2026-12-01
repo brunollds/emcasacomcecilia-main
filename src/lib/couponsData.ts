@@ -7097,13 +7097,6 @@ const STORE_COUPONS: Coupon[] = [
 
 export const COUPONS: Coupon[] = STORE_COUPONS.map(withMercadoLivreCouponsFaq);
 
-// Data da revisão editorial que atualizou o conteúdo das páginas de cupom.
-const COUPON_PAGES_UPDATED_AT = '2026-12-01';
-
-export function getCouponPageUpdatedAt(lastVerified: string): string {
-  return lastVerified > COUPON_PAGES_UPDATED_AT ? lastVerified : COUPON_PAGES_UPDATED_AT;
-}
-
 export function getActiveCoupons(): Coupon[] {
   return COUPONS.filter((coupon) => coupon.status === 'ativo');
 }

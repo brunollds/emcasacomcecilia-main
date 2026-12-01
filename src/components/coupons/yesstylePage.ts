@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { getCouponBySlug, getCouponPageUpdatedAt } from '@/lib/couponsData';
+import { getCouponBySlug } from '@/lib/couponsData';
 import { getCouponHubPath } from '@/lib/couponHub';
 import { SITE_NAME, SITE_SOCIAL_IMAGE, getStoreSocialImage } from '@/lib/pageSeo';
 import {
@@ -42,7 +42,6 @@ export interface ResolvedYesStylePage {
   couponsLabel: string;
   canonicalUrl: string;
   verifiedAtISO: string;
-  pageUpdatedAt: string;
   formattedDate: string;
   category: string;
   title: string;
@@ -174,8 +173,7 @@ export function resolveYesStylePage(
     ? [reward.verifiedAt, ...promos.map((p) => p.verifiedAt)].reduce((latest, date) => (date > latest ? date : latest), reward.verifiedAt)
     : getLatestYesStyleVerifiedAtISO();
 
-  const pageUpdatedAt = getCouponPageUpdatedAt(latestVerifiedAtISO);
-  const formattedDate = formatIsoDateUTC(pageUpdatedAt, page.language);
+  const formattedDate = formatIsoDateUTC(latestVerifiedAtISO, page.language);
   // O Intl do árabe cerca o número de marcas de direção (U+200E, U+200F, U+061C), que vão parar no texto copiado e
   // no snippet; a página já isola número e código pela direção do bloco.
   const stripBidiMarks = (text: string) => text.replace(/[\u200e\u200f\u061c]/g, '');
@@ -265,7 +263,6 @@ export function resolveYesStylePage(
     couponsLabel: page.couponsLabel,
     canonicalUrl,
     verifiedAtISO: latestVerifiedAtISO,
-    pageUpdatedAt,
     formattedDate,
     category: page.category,
     title: fillPlaceholders(page.titleTemplate, reward, firstPromoCode),

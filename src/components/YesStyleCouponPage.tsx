@@ -45,7 +45,7 @@ export function YesStyleCouponPage({ locale }: { locale: string }) {
     description: resolved.description,
     url: resolved.canonicalUrl,
     inLanguage: resolved.htmlLang,
-    dateModified: resolved.pageUpdatedAt,
+    dateModified: resolved.verifiedAtISO,
   };
 
   const breadcrumbSchema = {
@@ -97,13 +97,7 @@ export function YesStyleCouponPage({ locale }: { locale: string }) {
       <StoreBody>
         <StoreCutout
           label={resolved.rewardCodeLabel}
-          verified={(
-            <time dateTime={resolved.pageUpdatedAt}>
-              {resolved.pageUpdatedAt === resolved.verifiedAtISO
-                ? ui.verifiedOn(resolved.formattedDate)
-                : ui.pageUpdatedOn(resolved.formattedDate)}
-            </time>
-          )}
+          verified={<time dateTime={resolved.verifiedAtISO}>{ui.verifiedOn(resolved.formattedDate)}</time>}
           copyable
         >
           <p className="text-center text-[13px] font-extrabold leading-[18px]">{resolved.rewardCodeLabel}</p>
