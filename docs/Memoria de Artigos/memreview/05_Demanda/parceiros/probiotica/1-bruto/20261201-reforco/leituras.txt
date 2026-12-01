@@ -1,0 +1,165 @@
+# Coleta Consolidada Probiótica (slug: probiotica) - 30/11/2026 e 01/12/2026
+Código da parceria: PRO10EMCASACOMCECILIA (até 10% OFF)
+Domínios oficiais lidos sem UTM de afiliado: https://www.probiotica.com.br e https://secure.probiotica.com.br
+
+================================================================================
+1. GOOGLE SEARCH CONSOLE, BING WEBMASTER TOOLS, TRENDS E META ADS (30/11/2026)
+================================================================================
+
+1.1 Google Search Console (sc-domain:emcasacomcecilia.com, Web, 28 dias: 01/11 a 28/11/2026)
+- Filtro Página +probiotica: 18 cliques, 4.080 impressões, CTR 0,4%, posição média 7,3.
+  Principais URLs em 28 dias:
+  * /reviews/max-titanium-ou-probiotica: 11 cliques, 1.383 imp, CTR 0,8%, pos 4,9
+  * /reviews/probiotica-ou-growth: 3 cliques, 473 imp, CTR 0,6%, pos 5,3
+  * /reviews/probiotica-ou-integralmedica: 1 clique, 342 imp, CTR 0,3%, pos 6,4
+  * /reviews/probiotica-ou-dux: 1 clique, 304 imp, CTR 0,3%, pos 4,8
+  * /reviews/probiotica-e-boa: 1 clique, 263 imp, CTR 0,4%, pos 10,8
+  * /cupons/probiotica: 0 cliques, 244 imp, pos 14,5
+  * /reviews/creatina-probiotica-qual-compensa: 1 clique, 232 imp, CTR 0,4%, pos 9,1
+  * /reviews/cupom-probiotica-como-usar: 0 cliques, 168 imp, pos 21,9
+  * /reviews/whey-probiotica-qual-escolher: 0 cliques, 148 imp, pos 10,2
+  * /reviews/probiotica-e-confiavel: 0 cliques, 134 imp, pos 9,6
+  * /reviews/probiotica-reclame-aqui-nota-reputacao: 0 cliques, 118 imp, pos 8,4
+  * /reviews/cupom-probiotica-primeira-compra: 0 cliques, 108 imp, pos 17,5
+  * /reviews/monodose-probiotica-sache-ou-pote: 0 cliques, 89 imp, pos 7,9
+  * /reviews/black-friday-probiotica: 0 cliques, 74 imp, pos 19,3
+
+- Divisão de impressões em consultas de cupom (28 dias / 7 dias, sem filtro de página):
+  * Regex ~cupom probi[oó]tica (28d): /cupons/probiotica 166 imp pos 15,4 | /reviews/cupom-probiotica-como-usar 102 imp pos 25,2 | /reviews/cupom-probiotica-primeira-compra 63 imp pos 16,4 | /reviews/probiotica-e-boa 7 imp pos 29,1 | /reviews/black-friday-probiotica 1 imp pos 93,0.
+  * Consulta exata !cupom probiotica (28d: 0 cliques, 127 imp, pos 13,8 | 7d: 30 imp, pos 20,8): /cupons/probiotica 73 imp pos 14,0 (7d: 16 imp pos 17,2); /reviews/cupom-probiotica-primeira-compra 31 imp pos 18,2 (7d: 12 imp pos 27,2); /reviews/cupom-probiotica-como-usar 25 imp pos 10,2 (7d: 1 imp pos 16,0); /reviews/probiotica-e-boa 5 imp pos 32,4.
+  * Consulta exata !cupom probiótica (28d: 0 cliques, 168 imp, pos 24,0 | 7d: 18 imp, pos 16,2): /reviews/cupom-probiotica-como-usar 76 imp pos 30,3 (7d: 1 imp pos 23,0); /cupons/probiotica 71 imp pos 18,9 (7d: 6 imp pos 18,5); /reviews/cupom-probiotica-primeira-compra 23 imp pos 16,7 (7d: 11 imp pos 16,2).
+  * Consulta exata !cupom probiotica influencer (28d): 100% em /cupons/probiotica (0 cliques, 5 imp, pos 6,2).
+  * Consultas Zero Lactose (28d): !whey zero lactose probiótica é bom (3 imp, pos 9,7) e !whey probiotica zero lactose é bom (2 imp, pos 10,5), 100% em /reviews/probiotica-e-boa.
+
+1.2 Bing Webmaster Tools (30 dias, 30/11/2026)
+- Domínio com 149 cliques e 6,9 mil impressões (CTR 2,16%); nenhuma URL de probiotica figurava no top páginas de 30 dias nem em AI Performance (Copilot).
+
+1.3 Google Trends (Brasil, Pesquisa na Web, Últimos 90 dias: 30/08 a 30/11/2026)
+- Âncora probiotica (média 48) contra 100 pure whey (3), creatina probiotica (1), massa nitro (<1) e monster pack (1).
+- Em comparação direta com âncora 100 pure whey, whey zero lactose probiotica marcou índice diário de 5 a 8 entre 16/11 e 26/11 frente a 29 a 61 de 100 pure whey (~15%).
+
+1.4 Meta Ads Library (Brasil, anúncios ativos em 30/11/2026, busca "Probiótica")
+- Anúncios ativos da conta oficial Probiótica destacando Iso Protein Blend 900 g (de R$ 121 por R$ 79), Hiper 100% Whey (até 41% OFF) e Linha Endurance (em parceria com criadores), sem divulgação de códigos próprios de desconto na biblioteca lida.
+
+================================================================================
+2. VITRINE E POLÍTICAS OFICIAIS EM 01/12/2026 (17h30-18h48 BRT)
+================================================================================
+
+2.1 Home https://www.probiotica.com.br/ (HTTP 200)
+- Faixa superior: "PARCELAMENTO EM 6X S/JUROS" | "PIX E BOLETO COM ATÉ 5% OFF".
+- Barra de frete: "Adicione R$ 104,00 para FRETE GRÁTIS | São Paulo (Capital)".
+- Carrossel principal (Novembro PRO removido da home): banner principal "Todos os kits da Linha Endurance com até 10% OFF - Energia extra para as últimas provas do ano", acompanhado de banners institucionais e de linha (25PRO, Endurance, Sou Pro).
+- Rodapé oficial: "Supley Lab. de Alimentos e Suplementos Nutricionais Ltda - Endereço: Avenida Jose Pilo, 161 - Matão - SP - CEP: 15991-312 | CNPJ: 07.578.713/0004-29 | Telefones: (16) 3506-2045 / (16) 3506-2046 / 4004-2696 - E-mail: sac@supley.com.br".
+
+2.2 URL direta https://www.probiotica.com.br/novembro-pro (HTTP 200)
+- Segue acessível apenas por URL direta (sem link no carrossel da home), com o banner "Já começou o Novembro PRO - Até 50% OFF" e os mesmos 3 kits de 22/11:
+  * Kit Hiper 100% Whey 900g + Creatina 300g: de R$ 285,49 por R$ 164,80 (R$ 159,86 no Pix)
+  * Kit Iso Protein Blend 900g + Creatina 300g: de R$ 197,09 por R$ 128,90 (R$ 125,03 no Pix)
+  * Kit 2x Whey Protein Concentrado Hiper 100% Pote 900g (1,8 kg): de R$ 420,78 por R$ 249,80 (R$ 237,31 no Pix)
+
+2.3 Transcrição literal do DOM de https://www.probiotica.com.br/politica-de-frete-gratis (HTTP 200)
+"COMO GARANTO FRETE GRÁTIS NO MEU PEDIDO?
+Nós temos política de frete grátis para todo o Brasil, com algumas variações de acordo com a região:
+• São Paulo ( Capital ) : Frete grátis para compras a partir de R$ 104,00
+• Região Sudeste: Frete grátis para compras a partir de R$ 134,00
+• Região Sul : Frete grátis para compras a partir de R$ 249,00
+• Região Centro-Oeste: Frete grátis para compras a partir de R$ 204,00
+• Região Nordeste: Frete grátis para compras a partir de R$ 299,00
+• Região Norte : Frete grátis para compras a partir de R$ 599,00
+Em caso de opção pelo frete via Sedex, o custo passa a ser de responsabilidade do cliente, independente da região de entrega e valor total do pedido.
+A gratificação é concedida automaticamente, sem necessidade de adesão, com base no somatório do valor dos itens inclusos no pedido e no endereço de entrega informado.
+O frete grátis será aplicado na forma de envio de menor valor.
+Vale a atenção para algumas situações:
+Em casos de aplicação de cupom de desconto ou vale-presente, o frete poderá ser cobrado se o valor final ficar abaixo do valor destacado acima da sua Região;
+O valor do frete não deve ser levado em conta no somatório para adquirir isenção do mesmo;
+No caso de erro no endereço (endereço incompleto, destinatário desconhecido no local), assim que a encomenda retornar haverá a cobrança do valor postal para reenvio ou estorno do valor."
+
+2.4 Transcrição literal do DOM de https://www.probiotica.com.br/politica-de-brindes (HTTP 200)
+"Política de Brindes
+Esta política de brindes é aplicável às compras realizadas na loja oficial online da Probiótica.
+A concessão de brindes é determinada de acordo com o valor mínimo de compra (ticket) informado no site.
+Para receber o brinde, o cliente deve atingir o ticket estabelecido após a aplicação de todos os descontos concedidos na compra, incluindo cupons, Pix e demais formas de pagamento. Caso o valor final não atinja o ticket determinado, não haverá direito ao brinde.
+O brinde não pode ser trocado por outro modelo, cor ou tamanho.
+A troca do brinde será realizada somente em caso de defeito de fabricação, comunicado em até 30 (trinta) dias corridos do recebimento para brindes não duráveis (alimentícios) ou em até 90 (noventa) dias corridos para brindes duráveis, como roupas, acessórios e coqueteleiras, e estará sujeita à análise.
+O cliente deverá selecionar o brinde escolhido no carrinho de compra antes de finalizar o pedido. Caso o brinde não seja selecionado, não será possível solicitar o envio posteriormente.
+Os brindes estão sujeitos à disponibilidade de estoque. Caso o item escolhido esteja indisponível, o cliente poderá escolher outro item disponível para brinde.
+A promoção de brindes é válida por tempo limitado e poderá ser encerrada a qualquer momento, sem aviso prévio, conforme as diretrizes da Probiótica."
+
+================================================================================
+3. CATÁLOGO E RÓTULOS LIDOS EM 01/12/2026
+================================================================================
+
+3.1 Preços de catálogo conferidos em 01/12/2026 (idênticos a 22/11 e, nos 5 itens históricos, a 14/10):
+- 100% Pure Whey Pote 900 g (/100-pure-whey-pote-900g/p): R$ 252,49 cartão (6x s/juros) | R$ 244,92 Pix
+- 100% Pure Whey Refil 900 g (/100-pure-whey-refil-900g/p): R$ 235,65 cartão | R$ 228,58 Pix
+- 100% Pure Whey Zero Lactose Pote 900 g (/100--pure-whey-zero-lactose-pote-900g/p): R$ 241,97 cartão | R$ 234,71 Pix (único formato avulso; sem refil nem sachê; 3 sabores: Baunilha, Chocolate e Morango)
+- Hiper 100% Whey Pote 900 g (/hiper-100-whey-900g/p): R$ 124,90 cartão (riscado R$ 210,39) | R$ 121,15 Pix
+- Iso Pro Whey Pote 900 g (/iso-pro-whey-pote-900g/p): R$ 346,28 cartão | R$ 335,89 Pix
+- Iso Protein Blend Pote 900 g (/iso-protein-blend/p): R$ 79,00 cartão (riscado R$ 121,99) | R$ 76,63 Pix
+- 3 Whey Protein Pote 900 g (/3-whey-protein-pote-900g/p): R$ 273,55 cartão | R$ 265,34 Pix (porção de 32 g = 24 g proteína, ~28 porções)
+- Creatina Monohidratada Pura 300 g (/creatina-300g/p): R$ 59,90 cartão (riscado R$ 75,10; no carrinho VTEX soma R$ 59,89 antes do código) | R$ 58,10 Pix
+- Creatina Monohidratada Pura 100 g (/creatina-100g/p): R$ 33,89 cartão | R$ 32,87 Pix
+- Creatina Creapure 150 g (/creatina-creapure--150g/p): R$ 99,89 cartão | R$ 96,89 Pix
+- Creatina Creapure Pure Monster 150 g (/pure-creatina-150g/p): R$ 99,89 cartão (riscado R$ 133,20) | R$ 96,89 Pix
+- Creatina Monodose 30 sachês de 5 g (/creatina-monodose/p): R$ 69,89 cartão | R$ 67,79 Pix
+- Creatina em Cápsulas 180 caps (/creatina-caps-180/p): R$ 47,89 cartão (riscado R$ 63,10) | R$ 46,45 Pix
+- Whey Bar Creamy caixa 12 un. (/whey-bar-creamy/p): R$ 77,89 cartão
+- Pro Collagen 330 g (/pro-collagen/p): R$ 129,89 cartão
+- L-Glutamine 120 g / 300 g: R$ 39,41 / R$ 69,90 cartão
+
+3.2 Tabelas nutricionais e ingredientes do 100% Pure Whey Zero Lactose 900 g (porção 30 g = 2 dosadores, 30 porções):
+- Baunilha (skuId=222, Ref PA.004.001.0143): 124 kcal | Carboidratos 4 g | Açúcares totais 1,7 g | Açúcares adicionados 0 g | Proteínas 22 g (660 g/pote) | Gorduras totais 2,2 g | Gorduras saturadas 0,9 g | Sódio 49 mg | Cálcio 171 mg. Ingredientes: Proteína concentrada do soro do leite sem lactose (WPC), aromatizantes, espessante goma xantana e edulcorante glicosídeos de esteviol (stevia). NÃO CONTÉM GLÚTEN.
+- Chocolate (skuId=40, Ref PA.004.001.0193, sabor aberto por padrão): 127 kcal | Carboidratos 4 g | Açúcares totais 3,1 g | Açúcares adicionados 0,9 g | Proteínas 21 g (630 g/pote) | Gorduras totais 2,9 g | Gorduras saturadas 1,2 g | Gorduras trans 0 g | Fibras 0,6 g | Sódio 43 mg | Cálcio 160 mg. Ingredientes: Proteína concentrada do soro do leite sem lactose (WPC), cacau em pó, proteína de alfarroba, aromatizantes, espessante goma xantana e edulcorantes glicosídeos de esteviol (stevia) e taumatina. NÃO CONTÉM GLÚTEN.
+- Morango (Ref PA.004.001.0195): 124 kcal | Carboidratos 4 g | Açúcares totais 1,8 g | Açúcares adicionados 0 g | Proteínas 22 g (660 g/pote) | Gorduras totais 2,2 g | Gorduras saturadas 0,9 g | Sódio 56 mg | Cálcio 172 mg. Ingredientes: Proteína concentrada do soro do leite sem lactose (WPC), aromatizantes, corante natural vermelho de beterraba, acidulante ácido cítrico, espessante goma xantana, edulcorantes glicosídeos de esteviol (stevia) e taumatina. NÃO CONTÉM GLÚTEN.
+- Declarações comuns na ficha: "LACTOSE: Não contém." | Alergênicos: "CONTÉM DERIVADOS DE LEITE. PODE CONTER SOJA E OVO."
+
+3.3 Leituras de rótulo da Frente B (PB1 Hipercalóricos e PB2 Pré-treinos) em 01/12/2026:
+- PB1 - Hipercalórico Massa Nitro Refil 2,52 kg (/massa-nitro-refil-/p, sabores Baunilha, Chocolate e Morango): R$ 105,89 cartão (6x s/juros) | R$ 102,71 Pix | R$ 103,77 com PRO10EMCASACOMCECILIA. Porção de 120 g (4 dosadores rasos, 21 porções, tabela Baunilha): 456 kcal (380 kcal/100 g; 9.576 kcal na embalagem; R$ 11,06/1.000 kcal no cartão e R$ 10,84/1.000 kcal com código), 95 g carboidratos (79,2 g/100 g), 16 g proteínas (13,3 g/100 g; 336 g na embalagem; R$ 31,51/100 g proteína no cartão e R$ 30,88 com código), 1,2 g gorduras totais, 152 mg sódio. Ingredientes: maltodextrina, WPC, proteína isolada de soja, colágeno hidrolisado, WPI, aromatizantes, lecitina de soja e sucralose (cacau no Chocolate; ácido cítrico e corantes no Morango). Contém lactose; não contém glúten; contém derivados de leite e soja e pode conter ovo.
+- PB1 - Hipercalórico Mass Monster 3200 3 kg (/mass-monster-3200-3kg/p, Morango disponível, Chocolate indisponível em 01/12): R$ 186,40 cartão (riscado R$ 209,90, 6x s/juros) | R$ 177,08 Pix (5% OFF) | R$ 167,76 com PRO10EMCASACOMCECILIA. Porção de 130 g (5 dosadores, ~23 porções, tabela Morango): 492 kcal em água (378,5 kcal/100 g; 11.354 kcal em 3 kg; R$ 16,42/1.000 kcal no cartão e R$ 14,78/1.000 kcal com código; alegação "3200" depende de 5 porções = 650 g diluídas em leite integral), 90 g carboidratos (69,2 g/100 g), 30 g proteínas (23,1 g/100 g; 692,3 g em 3 kg; R$ 26,92/100 g proteína no cartão e R$ 24,23 com código), 1,5 g gorduras totais, 198 mg sódio, 12 vitaminas e 8 minerais. Ingredientes: maltodextrina, clara de ovo desidratada (albumina), WPC, colágeno hidrolisado, frutose, mix de vitaminas, WPI, dextrose, mix de minerais, aromatizantes, lecitina de arroz e soja e sucralose. Contém lactose; não contém glúten; contém derivados de leite, ovo e soja.
+- PB2 - Pré-Treino Epic 300 g (/epic-300g/p, 6 sabores disponíveis: Brazilian Fruits, Frutas Vermelhas, Guaraná com Laranja, Limão, Melancia, Tipo Energético; sem sachê e sem versão sem cafeína): R$ 88,89 cartão (riscado R$ 115,70, 5x s/juros) | R$ 86,22 Pix | R$ 87,11 com PRO10EMCASACOMCECILIA (R$ 1,48/dose no cartão e R$ 1,45/dose com código). Porção de 5 g (1 dosador raso em 150 mL de água, 60 porções): 2.000 mg beta-alanina, 1.200 mg taurina, 200 mg cafeína; valor energético não significativo na tabela de Limão. Lactose: não contém; não contém glúten; pode conter leite, ovo e soja; indicado para maiores de 19 anos; não consumir por gestantes, lactantes e crianças.
+- PB2 - Pré-Treino M5 300 g (/pre-work-out-m5-300g/p, Frutas Vermelhas e Maçã Verde sem estoque em 01/12; preço exibido de R$ 179,90 por R$ 125,90 / R$ 119,61 Pix): porção de 8 g (~37,5 porções), 2.000 mg beta-alanina, 1.200 mg taurina, 1.000 mg arginina, 4 mg L-citrulinilarginina, 200 mg cafeína.
+- PB2 - 100% Pure Beta Alanina 150 g (/100-pure-beta-alanina-150g/p, aminoácido isolado sem cafeína na vitrine de pré-treino): R$ 59,89 cartão (riscado R$ 73,60) | R$ 58,09 Pix; porção de 2 g (75 porções) = 2.000 mg beta-alanina.
+
+================================================================================
+4. TESTES REAIS NO CARRINHO VTEX COM PRO10EMCASACOMCECILIA (01/12/2026)
+================================================================================
+CEP público de referência utilizado nas simulações: 01310-100 (São Paulo, SP, piso de frete grátis R$ 104,00). Carrinho esvaziado a 0 itens ao final.
+
+- Valores unitários observados no carrinho VTEX com PRO10EMCASACOMCECILIA:
+  * Hipercalórico Mass Monster 3200 3 kg: R$ 186,40 -> R$ 167,76 (-R$ 18,64)
+  * Hiper 100% Whey 900 g: R$ 124,90 -> R$ 116,16 (-R$ 8,74)
+  * 100% Pure Whey Pote 900 g: R$ 252,49 -> R$ 247,44 (-R$ 5,05)
+  * 100% Pure Whey Refil 900 g: R$ 235,65 -> R$ 230,94 (-R$ 4,71)
+  * 100% Pure Whey Zero Lactose Pote 900 g: R$ 241,97 -> R$ 237,13 (-R$ 4,84)
+  * Creatina Monohidratada Pura 300 g: R$ 59,89 -> R$ 58,69 (-R$ 1,20)
+  * Creatina Monohidratada Pura 100 g: R$ 33,89 -> R$ 33,21 (-R$ 0,68)
+  * Creatina Monodose 30 sachês de 5 g: R$ 69,89 -> R$ 68,49 (-R$ 1,40)
+  * Hipercalórico Massa Nitro Refil 2,52 kg: R$ 105,89 -> R$ 103,77 (-R$ 2,12)
+  * Pré-Treino Epic 300 g: R$ 88,89 -> R$ 87,11 (-R$ 1,78)
+
+- Teste A (cruzamento do piso de frete grátis de R$ 104,00 em SP capital - uso interno de auditoria):
+  * Sem cupom: Massa Nitro Refil 2,52 kg = R$ 105,89 + Entrega Expresso Grátis + brinde Kit Amostras Surpresa 2 amostras - V5 = Total R$ 105,89.
+  * Com PRO10EMCASACOMCECILIA: Subtotal R$ 105,89, Descontos R$ -2,12 (item a R$ 103,77, abaixo de R$ 104,00), aviso "O valor do frete foi alterado", Entrega Expresso R$ 12,31, brinde V5 mantido = Total R$ 116,08.
+
+- Teste B (cruzamento de faixa de brinde pós-desconto com frete grátis mantido):
+  * Sem cupom: Mass Monster 3200 3 kg (R$ 186,40) + Hiper 100% Whey 900 g (R$ 124,90) = R$ 311,30, Entrega Grátis e 2 brindes ativos (Kit Amostras Surpresa 2 amostras - V5 + Kit Amostras Surpresa + 2 amostras - V4).
+  * Com PRO10EMCASACOMCECILIA: Subtotal R$ 311,30, Descontos R$ -27,38, Total R$ 283,92, Entrega Expresso Grátis mantida, brinde V5 mantido e segundo brinde V4 removido automaticamente ao cair abaixo do piso pós-cupom.
+
+- Teste C (confirmação de Refil 900 g, Creatina 100 g e Creatina Monodose em 01/12):
+  * Com PRO10EMCASACOMCECILIA: Refil 900 g (R$ 230,94) + Creatina 100 g (R$ 33,21) + Creatina Monodose (R$ 68,49) = Subtotal R$ 339,43, Descontos R$ -6,79, Entrega Expresso Grátis, brindes V5 e V4 mantidos, Total R$ 332,64.
+
+================================================================================
+5. RECLAME AQUI EM 01/12/2026 (VIRADA SEMESTRAL CONSOLIDADA)
+================================================================================
+
+5.1 Perfil Probiótica Laboratórios (https://www.reclameaqui.com.br/empresa/probiotica-laboratorios/, 17 anos no RA, sem selo RA1000 nem Empresa Verificada):
+- 6 meses (01/06/2026 até 30/11/2026): Reputação Boa, nota 7,7/10 | 89 reclamações recebidas | 95,5% respondidas | 4 aguardando resposta | 54 avaliadas | 83,3% índice de solução | 66,7% voltariam a fazer negócio | nota média do consumidor 6,63 | tempo médio de resposta 8 dias e 13 horas.
+- 12 meses (01/12/2025 até 30/11/2026): Reputação Boa, nota 7,3/10 | 266 reclamações | 98,5% respondidas | 4 aguardando resposta | 170 avaliadas | 78,2% solução | 60,6% voltariam | nota consumidor 5,81 | tempo médio 7 dias e 14 horas.
+- 2025 (01/01/2025 até 31/12/2025): Reputação Boa, nota 7,7/10 | 318 reclamações | 99,7% respondidas | 0 aguardando | 182 avaliadas | 84,1% solução | 63,2% voltariam | nota consumidor 6,41 | tempo médio 13 dias e 12 horas.
+- 2024 (01/01/2024 até 31/12/2024): Reputação Boa, nota 7,5/10 | 243 reclamações | 98,8% respondidas | 0 aguardando | 128 avaliadas | 85,2% solução | 57% voltariam | nota consumidor 6,09 | tempo médio 21 dias e 11 horas.
+- Geral (02/12/2023 até 01/12/2026): Reputação Boa, nota 7,5/10 | 818 reclamações | 99% respondidas | 4 aguardando | 468 avaliadas | 82,7% solução | 60,9% voltariam | nota consumidor 6,17 | tempo médio 14 dias e 1 hora.
+- Avaliações de compra (/reviews-da-loja/): nota 4,8 de 5 em 342 avaliações verificadas nos últimos 6 meses (2.238 no total).
+- Principais problemas comentados (aba Geral, até 3 anos): Categorias 56,97% Suplementos Alimentares | Problemas 16,38% Atraso na entrega | Produtos 35,21% Whey Protein.
+
+5.2 Perfil Supley Laboratório de Alimentos e Suplementos Nutricionais (https://www.reclameaqui.com.br/empresa/supley-laboratorio-de-alimentos-e-suplementos-nutricionais/, 5 anos no RA, CNPJ 07.578.713/0001-86):
+- 6 meses exibidos em 01/12/2026 (01/05/2026 até 31/10/2026): Reputação Boa, nota 7,4/10 | 49 reclamações | 100% respondidas | 0 aguardando | 30 avaliadas | 80% solução | 60% voltariam | nota consumidor 5,87 | tempo médio 12 dias e 6 horas.
