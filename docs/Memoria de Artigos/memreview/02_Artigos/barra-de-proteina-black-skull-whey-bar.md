@@ -517,3 +517,13 @@ Itens 1 a 10: passam (3 imagens no corpo além da capa; 3 links internos; `edito
 - Estoque fora do texto: a Tabela 2 de disponibilidade saiu; o capítulo vira "Os sete sabores", só com os nomes. A linha com colostro e o FAQ do brownie não citam mais o esgotado.
 - "Quem decide é a restrição" e "o que pesa é a forma de compra" → "A caixa vem com 12 barras do mesmo sabor. No site da Black Skull, a Gourmet Zero é vendida em caixa fechada."
 - Glúten segue no corpo e no FAQ junto do aviso dos cereais.
+
+## Capa e imagens (Job 6, 30/11/2026, aguardando aprovação do Bruno)
+
+Lote `docs/auditoria-capas/lote-20261130-black-skull-bk1-bk3/` (local, não versionado). Modelo do painel verde, fotos oficiais do catálogo público da Black Skull, logo do repositório.
+
+- Capa: `out/barra-de-proteina-black-skull-whey-bar-capa.webp` → `/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-capa.webp` (1600×900, sha256 `b6c9730083fc…`, `imageFit: contain`). Chamada: Whey Bar / Gourmet Zero / 12 g de proteína / caixa com 12 barras. Alt: Caixa aberta da Whey Bar Gourmet Zero sabor chocolate e uma barra sabor cocada, da Black Skull, ao lado do painel verde com o logo da marca.
+- Corpo (Tabela nutricional de uma barra de 45 g): `/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-tabela.webp` (729×713, sha256 `6e67a2dc1859…`). Alt: Tabela nutricional da Whey Bar Gourmet Zero: porção de 45 g, 187 kcal, 12 g de proteína, 4,2 g de açúcares totais e 0 g de adicionados. Legenda: Tabela nutricional de uma barra de 45 g, igual nos sete sabores.
+- Corpo (Os sete sabores): `/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-caixa-pistache.webp` (913×1118, sha256 `fd85ff9b1d3e…`). Alt: Caixa aberta com 12 barras Whey Bar Gourmet Zero sabor pistache, da Black Skull. Legenda: Caixa com 12 barras do mesmo sabor.
+- Corpo (Os sete sabores): `/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-barra-morango.webp` (886×303, sha256 `69460806b87f…`). Alt: Embalagem de uma barra Whey Bar Gourmet Zero sabor morango, de 45 g. Legenda: Barra de 45 g, sabor morango.
+- Origens, URLs e hashes de fonte: `MAPA-3-ROTAS-E-ALTS.json` do lote. Nenhuma foto da capa se repete no corpo.

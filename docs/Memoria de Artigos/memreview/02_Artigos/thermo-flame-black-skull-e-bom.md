@@ -444,3 +444,13 @@ Itens 1 a 10: passam (matriz conferida contra o texto; orientação profissional
 - EFSA: os 400 mg ganharam "distribuídos ao longo do dia", para não serem lidos como dose única.
 - Saiu "conhecer a porção de 2 tabletes" do corpo e do `decision` (podia soar como convite a tomar os dois juntos); o pote de 60 fica com "custa menos na compra avulsa" [RELER 01/12].
 - Kit: "O kit reúne três potes de 60 tabletes, com 90 porções no total."
+
+## Capa e imagens (Job 6, 30/11/2026, aguardando aprovação do Bruno)
+
+Lote `docs/auditoria-capas/lote-20261130-black-skull-bk1-bk3/` (local, não versionado). Modelo do painel verde, fotos oficiais do catálogo público da Black Skull, logo do repositório.
+
+- Capa: `out/thermo-flame-black-skull-e-bom-capa.webp` → `/images/reviews/black-skull/thermo-flame-black-skull-e-bom-capa.webp` (1600×900, sha256 `a7901685a5e6…`, `imageFit: contain`). Chamada: Thermo Flame / 360 mg de / cafeína / por porção de / 2 tabletes. Alt: Potes de 60 e de 120 tabletes do termogênico Thermo Flame, da Black Skull, ao lado do painel verde com o logo da marca.
+- Corpo (Os dois potes lado a lado): `/images/reviews/black-skull/thermo-flame-black-skull-e-bom-tabela-60-tabletes.webp` (1013×932, sha256 `006c9d718622…`). Alt: Tabela nutricional do Thermo Flame de 60 tabletes: porção de 1,6 g (2 tabletes), 30 porções e 360 mg de cafeína. Legenda: Tabela nutricional do pote de 60 tabletes.
+- Corpo (Os dois potes lado a lado): `/images/reviews/black-skull/thermo-flame-black-skull-e-bom-tabela-120-tabletes.webp` (1013×932, sha256 `e200536a361c…`). Alt: Tabela nutricional do Thermo Flame de 120 tabletes: porção de 1,6 g (2 tabletes), 60 porções e 360 mg de cafeína. Legenda: Tabela nutricional do pote de 120 tabletes.
+- Corpo (Kit de três potes): `/images/reviews/black-skull/thermo-flame-black-skull-e-bom-kit-3-potes.webp` (1044×825, sha256 `2cef18b2a9f2…`). Alt: Kit com três potes de 60 tabletes do Thermo Flame, da Black Skull. Legenda: Kit de três potes, cada um com 60 tabletes.
+- Origens, URLs e hashes de fonte: `MAPA-3-ROTAS-E-ALTS.json` do lote. Nenhuma foto da capa se repete no corpo.

@@ -478,3 +478,12 @@ Itens 1 a 10: passam (item 9 com 3 imagens no plano; `editorialNote` curto e sem
 - Resposta rápida abre pela composição (3 aminoácidos em 4 tabletes; 9 em 5 g; 2.400 mg × 2.000 mg nos três em comum); o preço fica na tabela. Saíram "São produtos diferentes", "a lista decide" e a frase de ordem de preço ("cerca de metade"), que dependia da releitura.
 - 9EAA: "a conta fecha em cima do prazo: quem pula dias passa dos 60" → "rende 60 porções, e a marca recomenda consumir em até 60 dias após retirar o lacre".
 - "Qual escolher" decide pela composição e aponta a tabela para o preço.
+
+## Capa e imagens (Job 6, 30/11/2026, aguardando aprovação do Bruno)
+
+Lote `docs/auditoria-capas/lote-20261130-black-skull-bk1-bk3/` (local, não versionado). Modelo do painel verde, fotos oficiais do catálogo público da Black Skull, logo do repositório.
+
+- Capa: `out/bcaa-black-skull-qual-escolher-capa.webp` → `/images/reviews/black-skull/bcaa-black-skull-qual-escolher-capa.webp` (1600×900, sha256 `c00df023ac4f…`, `imageFit: contain`). Chamada: BCAA 2400 / ou 9EAA? / 3 ou 9 aminoácidos. Alt: Pote de BCAA 2400 com 100 tabletes e pote de 9EAA de 300 g sabor limão, da Black Skull, ao lado do painel verde com o logo da marca.
+- Corpo (BCAA 2400 de 100 tabletes): `/images/reviews/black-skull/bcaa-black-skull-qual-escolher-tabela-bcaa-2400.webp` (965×1018, sha256 `45ca2cff0c34…`). Alt: Tabela nutricional do BCAA 2400: porção de 4,8 g (4 tabletes), com 1.200 mg de leucina, 600 mg de valina e 600 mg de isoleucina. Legenda: Tabela nutricional do BCAA 2400, porção de 4 tabletes.
+- Corpo (9EAA de 300 g): `/images/reviews/black-skull/bcaa-black-skull-qual-escolher-tabela-9eaa.webp` (852×1167, sha256 `237295eae3a3…`). Alt: Tabela nutricional do 9EAA: porção de 5 g (1 dosador), com os nove aminoácidos essenciais. Legenda: Tabela nutricional do 9EAA, porção de 5 g.
+- Origens, URLs e hashes de fonte: `MAPA-3-ROTAS-E-ALTS.json` do lote. Nenhuma foto da capa se repete no corpo.
