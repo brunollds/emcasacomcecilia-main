@@ -2,8 +2,8 @@ import type { MetadataRoute } from 'next';
 import homeEventsConfig from '@/../content/home-events.json';
 import { recipes, publishedReviews } from '@/lib/data';
 import { getReviewCanonicalPathname } from '@/lib/content/review-i18n';
-import { getActiveCoupons, getCouponBySlug } from '@/lib/couponsData';
-import { getCouponHubEntries, getCouponHubLastVerified, getCouponHubPath } from '@/lib/couponHub';
+import { getActiveCoupons, getCouponBySlug, getCouponPageUpdatedAt } from '@/lib/couponsData';
+import { getCouponHubEntries, getCouponHubUpdatedAt, getCouponHubPath } from '@/lib/couponHub';
 import { TRANSLATED_LOCALES, getCouponStorePath, getTranslatedCouponRoutes } from '@/lib/couponTranslations';
 import { getStoreArticlePageSlugs, getStoreArticlesPage, getStoreArticlesPath } from '@/lib/homeStores';
 import { getEventHubPage, getEventHubPaths } from '@/lib/homeEvents';
@@ -42,7 +42,7 @@ function newestTimestampDate(dates: readonly (string | undefined)[]) {
 export default function sitemap(): MetadataRoute.Sitemap {
   const ptListedReviews = publishedReviews.filter((review) => isListedInPortuguese(review));
   const latestPtReviewDate = newestDate(ptListedReviews);
-  const latestPtCouponDate = maxIsoDate(...getActiveCoupons().map((coupon) => coupon.lastVerified));
+  const latestPtCouponDate = maxIsoDate(...getActiveCoupons().map((coupon) => getCouponPageUpdatedAt(coupon.lastVerified)));
   const latestVideoDate = newestTimestampDate(videoPages.map((video) => video.uploadDate));
 
   // Só as rotas com fonte real de data levam lastModified (nunca inventar data em receitas ou páginas institucionais).
@@ -111,23 +111,26 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${BASE_URL}/cupons/${coupon.slug}`,
     priority: 0.75,
     changeFrequency: 'weekly' as const,
-    lastModified: coupon.lastVerified,
+    lastModified: getCouponPageUpdatedAt(coupon.lastVerified),
   }));
 
-  // Lojas com página em outros idiomas (hoje só a SHEIN); a versão em PT já está em couponRoutes.
-  const translatedCouponRoutes: MetadataRoute.Sitemap = getTranslatedCouponRoutes().map(({ locale, slug }) => ({
-    url: `${BASE_URL}${getCouponStorePath(slug, locale)}`,
-    priority: 0.75,
-    changeFrequency: 'weekly' as const,
-    lastModified: getCouponBySlug(slug)?.lastVerified,
-  }));
+  // A versão em PT de cada loja já está em couponRoutes.
+  const translatedCouponRoutes: MetadataRoute.Sitemap = getTranslatedCouponRoutes().map(({ locale, slug }) => {
+    const coupon = getCouponBySlug(slug);
+    return {
+      url: `${BASE_URL}${getCouponStorePath(slug, locale)}`,
+      priority: 0.75,
+      changeFrequency: 'weekly',
+      lastModified: coupon && getCouponPageUpdatedAt(coupon.lastVerified),
+    };
+  });
 
   // O hub de cada idioma (/<locale>/coupons), com as lojas traduzidas e a YesStyle.
   const couponHubRoutes: MetadataRoute.Sitemap = TRANSLATED_LOCALES.map((locale) => ({
     url: `${BASE_URL}${getCouponHubPath(locale)}`,
     priority: 0.75,
     changeFrequency: 'weekly' as const,
-    lastModified: getCouponHubLastVerified(getCouponHubEntries(locale)),
+    lastModified: getCouponHubUpdatedAt(getCouponHubEntries(locale)),
   }));
 
   // A página de perguntas de cada idioma (/<locale>/faq); a de português é /faqs, em staticRoutes.
@@ -164,7 +167,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   // [P1 Centralizado]: Data da verificação mais recente para os 8 hubs internacionais YesStyle
-  const latestYesStyleDate = getLatestYesStyleVerifiedAtISO();
+  const latestYesStyleDate = getCouponPageUpdatedAt(getLatestYesStyleVerifiedAtISO());
 
   // B2: Adicionar os 8 hubs internacionais YesStyle ao sitemap com lastModified = latestYesStyleDate
   const internationalYesStyleHubs: MetadataRoute.Sitemap = Object.values(YESSTYLE_LOCALES)
@@ -190,7 +193,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: 'weekly' as const,
     lastModified: maxIsoDate(
       newestDate(publishedReviews.filter((review) => !review.hideFromListings && review.locale === locale)),
-      getCouponHubLastVerified(getCouponHubEntries(locale))
+      getCouponHubUpdatedAt(getCouponHubEntries(locale))
     ),
   }));
 
