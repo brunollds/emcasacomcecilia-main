@@ -274,10 +274,10 @@ const STORE_COUPONS: Coupon[] = [
     paymentPerks: [
       'Até 12x sem juros no cartão, com parcela mínima de R$ 100',
     ],
-    lastVerified: '2026-11-11',
-    testedAt: '2026-11-11',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Aplicamos o CECILIA12 no puff avulso do Sofá Damie Modular, de R$ 1.300,00 por R$ 1.170,00 com o desconto do Pix que o checkout já aplica, e o total caiu para R$ 1.029,60, com R$ 140,40 de desconto: os 12% entraram sobre o preço com o Pix.',
+      'Testamos o CECILIA12 na Poltrona Reclinável Damie 2.0 manual, com base fixa e suede bege. De R$ 2.969,00, ela passou para R$ 2.672,10 com os 10% do Pix que o checkout aplica. Com mais R$ 320,65 de desconto do cupom, o total ficou em R$ 2.351,45 antes do frete.',
     aboutBrand:
       'A DAMIE é uma marca brasileira de móveis estofados premium, com foco em poltronas reclináveis, sofás, camas e soluções de conforto para a casa. A Cecília usa produtos da marca no dia a dia e produziu reviews mostrando montagem, acabamento, conforto e uso real em casa. O cupom CECILIA12 foi criado para quem acompanha o Em Casa com Cecília e quer comprar com desconto direto no checkout. A proposta da parceria é simples: indicar produtos que fazem sentido para uma casa mais confortável, sem esconder que existe relação comercial e comissão de afiliado quando uma compra é feita pelo link ou cupom.',
     faqs: [
@@ -299,7 +299,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O CECILIA12 soma com o desconto do Pix?',
         answer:
-          'Sim. A DAMIE dá 10% no Pix e os 12% do CECILIA12 entram sobre o valor já com o Pix: em 11/11/2026, o puff avulso do Sofá Damie Modular passou de R$ 1.300,00 para R$ 1.170,00 no Pix e caiu para R$ 1.029,60 com o cupom (-R$ 140,40, ou 20,8% no total).',
+          'Sim. Os 12% do CECILIA12 entram sobre o valor já com o Pix. No teste, a Poltrona Reclinável Damie 2.0 manual passou de R$ 2.969,00 para R$ 2.672,10 no Pix e para R$ 2.351,45 com o cupom, antes do frete.',
       },
       {
         question: 'O cupom CECILIA12 é cumulativo com outras promoções?',
@@ -349,7 +349,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Tem cupom DAMIE na Black Friday?',
         answer:
-          'Tem. O cupom DAMIE CECILIA12 dá 12% OFF em todos os produtos do site, em todas as formas de pagamento, e é o mesmo código do resto do ano. A Black Friday da DAMIE vai até 27/11: R$ 1.000 de desconto nas poltronas, já no preço, e massagem, entrada USB e porta-copos de brinde na compra de poltrona.',
+          'Tem. O cupom DAMIE CECILIA12 dá 12% OFF em todos os produtos do site, em todas as formas de pagamento, e é o mesmo código do resto do ano. Confira no carrinho quais ofertas estão vigentes.',
       },
       {
         question: 'O cupom DAMIE vale na Black Friday?',
@@ -444,7 +444,7 @@ const STORE_COUPONS: Coupon[] = [
     hubCategory: 'alimentacao',
     shortDescription: 'cápsulas, máquinas e acessórios da loja oficial',
     longDescription:
-      'O cupom Dolce Gusto CECI dá 10% OFF na loja oficial Nescafé Dolce Gusto em compras a partir de R$ 100, para quem compra pela primeira vez e para quem já é cliente, e soma com as promoções, inclusive nas máquinas. Testado numa Mini Me 2.0 em promoção, de R$ 369,90, com R$ 36,99 de desconto.',
+      'O cupom Dolce Gusto CECI dá 10% OFF na loja oficial Nescafé Dolce Gusto em compras a partir de R$ 100, para quem compra pela primeira vez e para quem já é cliente, e soma com as promoções, inclusive nas máquinas. Testado numa Mini Me 2.0 em promoção, de R$ 359,90, com R$ 35,99 de desconto.',
     metaTitle: 'Cupom Dolce Gusto: 10% OFF com CECI',
     metaTitleMonth: true,
     metaDescription:
@@ -460,28 +460,28 @@ const STORE_COUPONS: Coupon[] = [
       { benefit: 'assinatura', stacks: 'sim', condition: 'Os 10% entram sobre o preço do plano quando o subtotal, já com o desconto da assinatura, passa de R$ 100' },
       { benefit: 'pix', stacks: 'sim', condition: 'Soma com o desconto do Pix, quando a loja oferece; o percentual aparece na hora do pagamento' },
     ],
-    codeFieldLabel: 'Código do voucher',
-    lastVerified: '2026-11-23',
-    testedAt: '2026-11-17',
+    codeFieldLabel: 'Cupom de desconto',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Numa máquina Mini Me 2.0 em promoção, de R$ 599,90 por R$ 369,90, o CECI tirou R$ 36,99, os 10%, e o total caiu para R$ 332,91. Em 12/11/2026, num carrinho de sete caixas de Espresso Intenso, de R$ 19,99 cada, o CECI tirou R$ 13,99 dos R$ 139,93 e o total caiu para R$ 125,94; no mesmo dia, num combo da Black Friday, de R$ 207,20 por R$ 145,04, o CECI tirou R$ 14,50 e o total caiu para R$ 130,54. Em 11/11/2026, em sete caixas de Cappuccino em promoção, de R$ 25,90 por R$ 15,90 cada, o CECI tirou R$ 11,13 dos R$ 111,30. Em 26/10/2026, com o carrinho abaixo de R$ 100, a loja recusou o cupom.',
+      'No carrinho, o CECI tirou R$ 35,99 da Mini Me 2.0 Preto Onyx 110 V. O subtotal de R$ 359,90 caiu para R$ 323,91, com 10% de desconto. As 30 cápsulas grátis continuaram no carrinho.',
     aboutBrand:
       'A Nescafé Dolce Gusto é uma linha de cafés e bebidas em cápsulas da Nestlé, com máquinas e sabores pensados para preparo rápido em casa. A marca combina praticidade com variedade: cafés intensos, bebidas com leite, cappuccinos, chocolates e opções geladas aparecem no catálogo da loja oficial. O cupom CECI entra como benefício para quem acompanha a Cecília e quer economizar em compras na loja oficial. Como em toda parceria comercial, a recomendação deve ser conferida no checkout: o desconto aparece antes da finalização quando a regra da campanha permite.',
     faqs: [
       {
         question: 'Qual é o cupom de desconto da Dolce Gusto?',
         answer:
-          'É o CECI, com 10% OFF na loja oficial e no app da Nescafé Dolce Gusto em compras a partir de R$ 100, em todas as formas de pagamento. No carrinho, clique em "Resgatar códigos promocionais", digite CECI em "Código do voucher" e confira a linha do desconto antes de pagar.',
+          'É o CECI, com 10% OFF na loja oficial e no app da Nescafé Dolce Gusto em compras a partir de R$ 100, em todas as formas de pagamento. No carrinho, abra "Aplicar Cupom de Desconto", digite CECI no campo "Cupom de desconto" e confira a linha do desconto antes de pagar.',
       },
       {
         question: 'O cupom CECI vale para todas as cápsulas Dolce Gusto?',
         answer:
-          'No nosso teste no carrinho, o CECI aplicou 10% OFF no site oficial Dolce Gusto em compras a partir de R$ 100. A elegibilidade pode variar; confirme o desconto no resumo do carrinho antes de finalizar.',
+          'A regra da parceria é de 10% OFF em compras a partir de R$ 100 no site oficial. A elegibilidade pode variar; confirme o desconto no resumo do carrinho antes de finalizar.',
       },
       {
         question: 'O cupom CECI funciona em máquinas Dolce Gusto?',
         answer:
-          'Funciona. No nosso teste, o CECI tirou 10% de uma Mini Me 2.0 que já estava em promoção: R$ 36,99 de desconto, e a máquina de R$ 369,90 saiu por R$ 332,91. O resumo do carrinho mostra a linha "Você ganhou 10% OFF" antes de pagar.',
+          'Funciona. No nosso teste, o CECI tirou 10% de uma Mini Me 2.0 que já estava em promoção: R$ 35,99 de desconto, e a máquina de R$ 359,90 saiu por R$ 323,91. O resumo do carrinho mostra a linha "Você ganhou 10% OFF" antes de pagar.',
       },
       {
         question: 'O cupom CECI vale na primeira compra na Dolce Gusto?',
@@ -506,7 +506,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom CECI está funcionando hoje?',
         answer:
-          'Sim. No teste de checkout mais recente, o CECI aplicou os 10% num carrinho de cápsulas acima de R$ 100. A data e os valores do teste estão em "Como testamos o cupom", nesta página.',
+          'Sim. No teste de checkout mais recente, o CECI deu 10% de desconto numa Mini Me 2.0. A data e os valores do teste estão em "Como testamos o cupom", nesta página.',
       },
       {
         question: 'O cupom CECI vale no Mercado Livre?',
@@ -788,10 +788,10 @@ const STORE_COUPONS: Coupon[] = [
     paymentPerks: [
       'Até 6x sem juros no cartão',
     ],
-    lastVerified: '2026-11-23',
-    testedAt: '2026-11-23',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Num carrinho com a Nutren Creatina Sachet de 300 g por R$ 47,92, já no preço da Semana Black Friday, o CECI aplicou R$ 4,79 de desconto, os 10%, e o total caiu para R$ 43,13.',
+      'Em uma compra única de Nutren Senior Chocolate 740 g, o CECI tirou R$ 18,82. O subtotal de R$ 188,19 caiu para R$ 169,37, com 10% de desconto.',
     aboutBrand:
       'A Nestlé Nutre é uma loja oficial da Nestlé voltada a produtos de nutrição e suplementação, com opções para diferentes rotinas e necessidades alimentares. Os produtos disponíveis podem fazer parte do dia a dia de quem busca praticidade na alimentação, sempre conforme as indicações do rótulo e, quando necessário, com orientação de um profissional de saúde. O cupom CECI foi criado para quem acompanha o Em Casa com Cecília e quer economizar na loja oficial, com exceção de Alfamino e Alfaré. A loja também vende fórmulas infantis NAN para bebês de 0 a 12 meses; nesses produtos o cupom não deve ser usado, porque o art. 5º do Decreto 9.579/2018 proíbe cupons e descontos promocionais em fórmulas para lactentes, inclusive na internet. Como em toda parceria comercial, a recomendação é conferir o desconto aplicado no checkout antes de finalizar a compra.',
     faqs: [
@@ -813,7 +813,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom CECI vale nos produtos Nutren?',
         answer:
-          'Sim. A linha Nutren é vendida na loja Nestlé Nutre, e o CECI vale nela como nos outros produtos da loja, exceto Alfamino, Alfaré e as fórmulas infantis de 0 a 12 meses. No nosso teste mais recente, na Semana Black Friday, a Nutren Creatina de 300 g saiu de R$ 47,92 por R$ 43,13.',
+          'Sim. A linha Nutren é vendida na loja Nestlé Nutre, e o CECI vale nela como nos outros produtos da loja, exceto Alfamino, Alfaré e as fórmulas infantis de 0 a 12 meses. No nosso teste, o Nutren Senior Chocolate de 740 g saiu de R$ 188,19 por R$ 169,37.',
       },
       {
         question: 'O cupom CECI vale para fórmulas infantis NAN?',
@@ -943,7 +943,7 @@ const STORE_COUPONS: Coupon[] = [
     hubCategory: 'casa',
     shortDescription: 'todo o site I Wanna Sleep',
     longDescription:
-      'O cupom I Wanna Sleep CECIEMCASA dá 10% OFF em todo o site (travesseiros, cobertores, pillow top e acessórios), para quem compra pela primeira vez e para quem já é cliente, e soma com as promoções da loja. Testado numa máscara de dormir em promoção.',
+      'O cupom I Wanna Sleep CECIEMCASA dá 10% OFF em todo o site (travesseiros, cobertores, pillow top e acessórios), para quem compra pela primeira vez e para quem já é cliente, e soma com as promoções da loja. Testado numa Caracol Sleep Mask.',
     metaTitle: 'Cupom I Wanna Sleep: CECIEMCASA dá 10% OFF + Pix',
     metaTitleMonth: true,
     metaDescription:
@@ -958,10 +958,10 @@ const STORE_COUPONS: Coupon[] = [
       { benefit: 'promocoes', stacks: 'sim', condition: 'Os 10% entram sobre o preço promocional dos produtos da loja' },
       { benefit: 'pix', stacks: 'sim', condition: 'Soma com os 5% de desconto do Pix, que a loja mostra na página do produto' },
     ],
-    lastVerified: '2026-11-11',
-    testedAt: '2026-11-11',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Aplicamos o CECIEMCASA na Caracol Sleep Mask em promoção, de R$ 177,00 por R$ 160,00, e o total caiu para R$ 144,00, com R$ 16,00 de desconto: os 10% entraram sobre o preço promocional. Em 24/10/2026, num carrinho com um kit Pillow Top Magnum, os 10% também valeram.',
+      'Aplicamos o CECIEMCASA numa Caracol Sleep Mask de R$ 177,00. O resumo mostrou R$ 17,70 de desconto e total de R$ 159,30 antes do frete.',
     aboutBrand:
       'A I Wanna Sleep é uma marca focada em produtos para sono, conforto e bem-estar do quarto, como colchões, travesseiros, lençóis e acessórios pensados para rotinas de descanso. O cupom CECIEMCASA entra como benefício para quem acompanha o Em Casa com Cecília e quer economizar no site oficial. Como regras de desconto, frete e aplicação podem variar por campanha e produto, a recomendação é sempre conferir o desconto no checkout antes de finalizar a compra.',
     relatedContent: [
@@ -1107,7 +1107,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom CECIEMCASA é cumulativo?',
         answer:
-          'Sim. O CECIEMCASA soma com as promoções vigentes da loja oficial e com os 5% do Pix. Em 11/11/2026, a Caracol Sleep Mask em promoção passou de R$ 177,00 para R$ 160,00 na vitrine e caiu para R$ 144,00 com o cupom (-R$ 16,00).',
+          'Sim. O CECIEMCASA soma com as promoções vigentes da loja oficial e com os 5% do Pix.',
       },
       {
         question: 'O link leva para a loja oficial?',
@@ -1188,10 +1188,10 @@ const STORE_COUPONS: Coupon[] = [
       'O código vale em todas as formas de pagamento',
       'No Pix, o desconto da loja muda por produto e aparece na página do item',
     ],
-    lastVerified: '2026-11-11',
-    testedAt: '2026-10-01',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Aplicamos os códigos no checkout da loja Magazine Você da Cecília, pelo navegador, em produtos vendidos e entregues pelo Magalu, e o desconto em reais da faixa alcançada apareceu no resumo do pedido.',
+      'Confirmamos os 10 códigos como ativos no painel de afiliado da Cecília, onde eles são ativados. No checkout da loja Magazine Você da Cecília, pelo navegador, em produtos vendidos e entregues pelo Magalu, o desconto em reais da faixa alcançada aparece no resumo do pedido.',
     aboutBrand:
       'A loja Magazine Você da Cecília faz parte do programa oficial Influenciador Magalu (antigo Magazine Você), mantido pela Magazine Luiza S/A (CNPJ 47.960.950/0001-21). O domínio magazinevoce.com.br pertence à própria Magalu desde 2011, o que significa que quem vende, cobra, entrega e faz o pós-venda é o Magalu — e o login usado na loja é a conta Magalu que você já tem no site e no app. Os códigos desta campanha são criados pela Cecília para a própria loja: estes códigos da Cecília funcionam somente pelo navegador, na loja Magazine Você da Cecília — não no app do Magalu nem no site principal. Comprar por essa loja pode gerar comissão para o Em Casa com Cecília, sem custo extra para você: o preço e o desconto exibidos no checkout são exatamente os da sua faixa.',
     faqs: [
@@ -1248,7 +1248,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Cupom Magalu hoje: está funcionando?',
         answer:
-          'A última confirmação dos 10 códigos foi em 11 de novembro de 2026, no painel de afiliado da Cecília: todos estavam ativos. Esta página é atualizada sempre que algo muda na campanha — se um código deixar de funcionar, o aviso aparece aqui.',
+          'A última confirmação dos 10 códigos foi em 1º de dezembro de 2026, no painel de afiliado da Cecília: todos estavam ativos. Esta página é atualizada sempre que algo muda na campanha — se um código deixar de funcionar, o aviso aparece aqui.',
       },
       {
         question: 'O cupom funciona no celular?',
@@ -1342,10 +1342,10 @@ const STORE_COUPONS: Coupon[] = [
       { benefit: 'promocoes', stacks: 'sim', condition: 'Soma com as promoções do site, inclusive o Outlet e a pré-venda' },
       { benefit: 'pix', stacks: 'sim', condition: 'Soma com os 5% de desconto do Pix que muitos produtos têm' },
     ],
-    lastVerified: '2026-11-22',
-    testedAt: '2026-11-18',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Num jogo de 6 bowls de cerâmica Scalla em promoção, de R$ 610,00 por R$ 366,00, o MAUAD tirou R$ 18,30 e o total caiu para R$ 347,70. Numa caneca Le Creuset de 100 ml sem promoção, de R$ 129,00, o desconto foi de R$ 6,45, e o total ficou em R$ 122,55: os 5% entraram com e sem promoção. Em 12/11/2026, os 5% já tinham entrado num bowl de porcelana da Black November, de R$ 171,50 por R$ 102,90. Em 11/11/2026, num pote de cerâmica Le Creuset em promoção, de R$ 519,00 por R$ 363,30, o total caiu para R$ 345,14. No teste de 02/10/2026, ele já tinha valido num carrinho com um item em pré-venda.',
+      'O MAUAD deu R$ 6,45 de desconto na caneca de cerâmica Cotton Le Creuset de 100 ml, que estava a R$ 129,00. O total ficou em R$ 122,55 antes do frete.',
     aboutBrand:
       "A Let's Eat It é uma loja online brasileira de casa e presentes, com curadoria de marcas como Le Creuset, KitchenAid, Porto Brasil e Bohemia Crystal. O catálogo cobre mesa posta, cozinha, bar, café e chá, decoração, outdoor e eletrodomésticos — itens que conversam com a rotina de quem cozinha e recebe em casa. O cupom MAUAD, com o sobrenome da Cecília, entra como benefício para quem acompanha o Em Casa com Cecília e quer economizar no site oficial. Como regras de desconto, frete e aplicação podem variar por campanha e produto, a recomendação é sempre conferir o desconto no checkout antes de finalizar a compra.",
     relatedContent: [
@@ -1408,7 +1408,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: "Qual é o cupom de desconto da Let's Eat It?",
         answer:
-          "O cupom de desconto da Let's Eat It (também buscada como Lets Eat It ou letseatit) da nossa parceria é o MAUAD, com 5% OFF em todo o site oficial para clientes novos e antigos, em todas as formas de pagamento, somando com promoções, pré-venda e os 5% do Pix. Em 18/11/2026, um jogo de 6 bowls Scalla em promoção caiu de R$ 366,00 para R$ 347,70 (-R$ 18,30) com o código.",
+          "O cupom de desconto da Let's Eat It (também buscada como Lets Eat It ou letseatit) da nossa parceria é o MAUAD, com 5% OFF em todo o site oficial para clientes novos e antigos, em todas as formas de pagamento, somando com promoções, pré-venda e os 5% do Pix. No checkout de 01/12/2026, a caneca Le Creuset de 100 ml saiu de R$ 129,00 por R$ 122,55.",
       },
       {
         question: "O cupom MAUAD vale para todos os produtos da Let's Eat It?",
@@ -1437,7 +1437,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Existe cupom Let\'s Eat It de 10%?',
         answer:
-          'Nos nossos testes, não. Em 18/11/2026, colocamos o DOHER10 e o BEMVINDO10, códigos de 10% que circulam em sites de cupom e em respostas de IA, nos mesmos carrinhos do MAUAD: o DOHER10 deu 5%, o mesmo desconto do MAUAD, tanto nos bowls em promoção de R$ 366,00 quanto na caneca de R$ 129,00 sem promoção, e o BEMVINDO10 foi recusado nos dois, com a mensagem "Insira um código de desconto válido". O teste foi feito sem login e não confirma regras de primeira compra. O MAUAD dá 5% e soma com as promoções e com os 5% de desconto do Pix que muitos produtos têm.',
+          'O código que confirmamos no checkout é o MAUAD, com 5% de desconto. Confira no resumo se o produto também tem desconto no Pix ou preço promocional.',
       },
       {
         question: 'O cupom MAUAD vale no Mercado Livre?',
@@ -1473,7 +1473,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom MAUAD é cumulativo?',
         answer:
-          'Sim. O MAUAD soma com o desconto de 5% do Pix e, em 18/11/2026, entrou em 6 bowls Scalla já em oferta (de R$ 610,00 por R$ 366,00 → R$ 347,70) e numa caneca Le Creuset sem promoção (R$ 129,00 → R$ 122,55), além de já ter valido em item de pré-venda.',
+          'Sim. O MAUAD soma com as promoções elegíveis e com o desconto de 5% do Pix nos produtos que oferecem esse benefício. Confira o total no checkout.',
       },
       {
         question: 'O link leva para a loja oficial?',
@@ -1488,7 +1488,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: "O cupom Let's Eat It vale na Black Friday?",
         answer:
-          "Vale. O cupom Let's Eat It MAUAD dá 5% OFF e soma com os preços da Black November, a campanha da loja: no nosso teste, o desconto entrou sobre um produto da campanha.",
+          "Vale. O cupom Let's Eat It MAUAD dá 5% OFF e soma com os preços promocionais elegíveis. Confira o preço final no checkout durante cada campanha.",
       },
       {
         question: 'Comprar com o cupom apoia o Em Casa com Cecília?',
@@ -1524,27 +1524,27 @@ const STORE_COUPONS: Coupon[] = [
     hubCategory: 'moda',
     shortDescription: 'compras online na Insider, exceto lançamentos',
     longDescription:
-      'O cupom Insider EMCASACOMCECILIA dá 15% OFF na primeira compra e nas seguintes, sem valor mínimo, nos produtos elegíveis da loja online: o desconto não diminui para quem já é cliente. Vale também sobre os preços de Black Friday, no Outlet e nos kits em promoção. Não vale em lançamentos nem na loja física, e a loja aceita um cupom por pedido.',
+      'O cupom Insider EMCASACOMCECILIA dá 15% OFF na primeira compra e nas seguintes, sem valor mínimo, nos produtos elegíveis da loja online: o desconto não diminui para quem já é cliente. Vale também no Outlet e nos kits elegíveis em promoção. Não vale em lançamentos nem na loja física, e a loja aceita um cupom por pedido.',
     metaTitle: 'Cupom Insider: 15% OFF com EMCASACOMCECILIA',
     metaTitleMonth: true,
     metaDescription:
-      'Cupom Insider: EMCASACOMCECILIA dá 15% OFF na primeira compra e nas seguintes, sem mínimo. Soma com a Black Friday e o Outlet. Não vale em lançamentos.',
+      'Cupom Insider: 15% OFF com EMCASACOMCECILIA na primeira compra e nas seguintes, sem mínimo. Vale no Outlet. Não vale em lançamentos.',
     eligibleCategories: 'Produtos da loja online da Insider, exceto lançamentos',
     validity: 'Cupom ativo enquanto a parceria estiver vigente',
     reusable: 'Conforme regras da loja',
     shipping: 'Frete grátis em compras acima de R$ 399, segundo a política de frete da loja; o valor conta depois do cupom',
     combinable:
-      'Soma com as promoções vigentes da loja online, inclusive os preços de Black Friday, o Outlet e os kits com preço promocional; não acumula com outro cupom: a loja aceita um cupom por pedido',
+      'Soma com as promoções vigentes da loja online, inclusive o Outlet e os kits com preço promocional; não acumula com outro cupom: a loja aceita um cupom por pedido',
     stacking: [
-      { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre os preços de Black Friday, do Outlet e dos kits em promoção; lançamentos ficam de fora' },
+      { benefit: 'promocoes', stacks: 'sim', condition: 'Vale no Outlet e nos kits elegíveis em promoção; lançamentos ficam de fora' },
       { benefit: 'pix', stacks: 'sim', condition: 'Soma com o desconto do Pix, quando a loja oferece; o percentual aparece na hora do pagamento' },
       { benefit: 'outro-cupom', stacks: 'nao', condition: 'A loja aceita um cupom por pedido' },
       { benefit: 'frete', stacks: 'depende', condition: 'Grátis em compras acima de R$ 399; o valor conta depois do cupom' },
     ],
-    lastVerified: '2026-11-29',
-    testedAt: '2026-11-29',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Em 29/11/2026, na Black Week, o EMCASACOMCECILIA deu os 15% nos itens que testamos no carrinho: a Tech T-Shirt, de R$ 114,00, saiu por R$ 96,90, e a Daily T-Shirt, masculina e feminina, de R$ 104,00, por R$ 88,40. No Compre e Ganhe, o Casaco Wingsuit, de R$ 499,00, saiu por R$ 424,15, e o The Perfect Top de brinde continuou a R$ 0,00. Em 31/10/2026, uma Calça Pantalona InLounge do Outlet, de R$ 299,00 por R$ 179,00, saiu por R$ 152,15.',
+      'No checkout da Camiseta Premium NEXTECH T-Shirt Masculina Off White tamanho M, o código EMCASACOMCECILIA deu R$ 21,94 de desconto sobre R$ 146,30. O total ficou em R$ 124,36 antes do frete.',
     codeInstructions: [
       'Copie o código EMCASACOMCECILIA no card acima.',
       'Acesse a loja online da Insider pelo botão indicado: o link já leva o cupom para o carrinho.',
@@ -1573,12 +1573,12 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Existe cupom Insider de 20%, 25% ou 30%?',
         answer:
-          'Com código, o maior desconto que testamos na Insider é o do EMCASACOMCECILIA: 15% OFF para clientes novos e antigos, sem valor mínimo, nos produtos elegíveis da loja online, inclusive Outlet, kits e preços de Black Friday. Lançamentos ficam de fora. Ao comparar com percentuais maiores, confira se o desconto anunciado vem de um código, de uma seleção promocional ou da combinação de benefícios.',
+          'Com código, o maior desconto que testamos na Insider é o do EMCASACOMCECILIA: 15% OFF para clientes novos e antigos, sem valor mínimo, nos produtos elegíveis da loja online, inclusive Outlet e kits em promoção. Lançamentos ficam de fora. Ao comparar com percentuais maiores, confira se o desconto anunciado vem de um código, de uma seleção promocional ou da combinação de benefícios.',
       },
       {
         question: 'O cupom EMCASACOMCECILIA está funcionando hoje?',
         answer:
-          'Sim. No teste mais recente, o EMCASACOMCECILIA aplicou os 15% nos itens que testamos, inclusive na Daily T-Shirt. A data e os valores do teste estão em "Como testamos o cupom", nesta página.',
+          'Sim. No teste mais recente, o EMCASACOMCECILIA foi aplicado na Camiseta Premium NEXTECH T-Shirt Masculina. A data e os valores do teste estão em "Como testamos o cupom", nesta página.',
       },
       {
         question: 'O cupom Insider vale na primeira compra? É melhor que o de boas-vindas?',
@@ -1603,7 +1603,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom acumula com produtos em promoção?',
         answer:
-          'Sim. Nos nossos testes, o EMCASACOMCECILIA deu os 15% numa calça do Outlet que já estava 40% mais barata, de R$ 179,00 por R$ 152,15, e num Compre e Ganhe, em que o brinde continuou grátis. Lançamentos podem ficar de fora.',
+          'Sim, nas ofertas elegíveis da loja online. Confira o desconto e a elegibilidade de brindes no resumo do pedido.',
       },
       {
         question: 'Tem cupom Insider na Black Friday?',
@@ -1613,7 +1613,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom Insider vale na Black Friday?',
         answer:
-          'Vale. O cupom Insider EMCASACOMCECILIA dá 15% OFF e entrou sobre os preços da Black Week no nosso teste: a Tech T-Shirt de R$ 114,00 saiu por R$ 96,90. Como a loja aceita um cupom por pedido, compare os 15% com o cupom da campanha da própria Insider antes de pagar.',
+          'O EMCASACOMCECILIA dá 15% nos produtos elegíveis. Durante a Black Friday, confira as regras da oferta e compare o total com o do código da campanha, pois a Insider aceita um cupom por pedido.',
       },
       {
         question: 'O cupom vale nas lojas físicas da Insider?',
@@ -1721,7 +1721,7 @@ const STORE_COUPONS: Coupon[] = [
     reusable: 'Conforme as regras apresentadas pela SHEIN em cada campanha',
     shipping: 'Calculado pela SHEIN conforme endereço, produtos e campanha',
     combinable: 'Pode variar por campanha, conta e produto; confira o valor final antes de pagar',
-    lastVerified: '2026-11-23',
+    lastVerified: '2026-12-01',
     aboutBrand:
       'A SHEIN é uma plataforma internacional de moda, acessórios, beleza e itens para casa. A página reúne o link principal da Cecília, o código de indicação informado pela parceria e campanhas que podem mudar ao longo do tempo. Links de produto específicos pertencem aos artigos de haul e reviews, porque disponibilidade, preço e estoque variam por peça. Compras feitas pelos links indicados podem gerar comissão para o Em Casa com Cecília, sem custo adicional para quem compra.',
     faqs: [
@@ -1777,7 +1777,7 @@ const STORE_COUPONS: Coupon[] = [
       code: '4CW5Y',
       label: 'Código de indicação da Cecília',
       instructions: 'O botão desta página já abre a seleção do 4CW5Y. Se preferir, copie o código e pesquise no app ou no site da SHEIN: ele abre uma página com promoções e descontos escolhidos pela SHEIN.',
-      verifiedAt: '2026-09-01',
+      verifiedAt: '2026-12-01',
     },
     status: 'ativo',
     featured: false,
@@ -1815,7 +1815,7 @@ const STORE_COUPONS: Coupon[] = [
     reusable: 'O link pode ser usado em toda compra',
     shipping: 'Envio padrão: R$ 15 em pedidos abaixo de R$ 69 e grátis a partir de R$ 69; a Temu informa de 17 a 30 dias para a entrega',
     combinable: 'O link não dá desconto próprio: valem as promoções que a Temu mostrar na página do produto e no carrinho',
-    lastVerified: '2026-11-16',
+    lastVerified: '2026-12-01',
     aboutBrand:
       'A Temu é uma loja online internacional que vende moda, itens para casa, eletrônicos e utilidades, com envio para o Brasil. Esta página reúne o link da Cecília e as regras de frete e de devolução publicadas pela loja. Compras feitas pelo link podem gerar comissão para o Em Casa com Cecília, sem custo adicional para quem compra.',
     faqs: [
@@ -1827,7 +1827,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Quanto é o frete da Temu?',
         answer:
-          'Em 16/11/2026, a página de envio da Temu informava R$ 15 no envio padrão para pedidos abaixo de R$ 69 e frete grátis a partir de R$ 69, com entrega em 17 a 30 dias e de 1 a 3 dias para processar o pedido.',
+          'Em 01/12/2026, a página de envio da Temu informava R$ 15 no envio padrão para pedidos abaixo de R$ 69 e frete grátis a partir de R$ 69, com entrega em 17 a 30 dias e de 1 a 3 dias para processar o pedido.',
       },
       {
         question: 'Como funciona a devolução na Temu?',
@@ -1837,12 +1837,12 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Quais formas de pagamento a Temu aceita?',
         answer:
-          'Pela central de ajuda da Temu, lida em 16/11/2026: cartão de crédito e de débito (Visa, Mastercard, Hipercard, Elo, Maestro, American Express, Discover, Diners Club e JCB), Pix, boleto, PayPal, Apple Pay, Google Pay e créditos da Temu.',
+          'Pela central de ajuda da Temu, lida em 01/12/2026: cartão de crédito e de débito (Visa, Mastercard, Hipercard, Elo, Maestro, American Express, Discover, Diners Club e JCB), Pix, boleto, PayPal, Apple Pay, Google Pay e créditos da Temu.',
       },
       {
         question: 'A Temu cobra imposto de importação?',
         answer:
-          'Sim. A Temu participa do Remessa Conforme e cobra os impostos no pedido. Em pedidos de até US$ 50, o imposto de importação é zero e o ICMS vai de 17% a 20%, conforme o estado. Acima de US$ 50 e até US$ 3.000, o imposto de importação é de 60%, com dedução de US$ 30, e o ICMS continua valendo. As regras são da central de ajuda da Temu, lida em 16/11/2026.',
+          'Sim. A Temu participa do Remessa Conforme e cobra os impostos no pedido. Em pedidos de até US$ 50, o imposto de importação é zero e o ICMS vai de 17% a 20%, conforme o estado. Acima de US$ 50 e até US$ 3.000, o imposto de importação é de 60%, com dedução de US$ 30, e o ICMS continua valendo. As regras são da central de ajuda da Temu, lida em 01/12/2026.',
       },
       {
         question: 'Preciso copiar algum código para comprar pelo link?',
@@ -1899,7 +1899,7 @@ const STORE_COUPONS: Coupon[] = [
     reusable: 'O link pode ser usado em toda compra',
     shipping: 'O frete e o prazo de entrega aparecem na página de cada produto e mudam conforme o vendedor e o local de envio',
     combinable: 'O link não dá desconto próprio: valem as promoções que o AliExpress mostrar na página do produto e no carrinho',
-    lastVerified: '2026-11-16',
+    lastVerified: '2026-12-01',
     aboutBrand:
       'O AliExpress é um marketplace internacional do grupo Alibaba, em que vendedores de vários países anunciam eletrônicos, moda, itens para casa e acessórios. Esta página reúne o link da Cecília e as regras de devolução publicadas pela loja. Compras feitas pelo link podem gerar comissão para o Em Casa com Cecília, sem custo adicional para quem compra.',
     faqs: [
@@ -1916,17 +1916,17 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Como funciona a devolução no AliExpress?',
         answer:
-          'Pela política do AliExpress para o Brasil, lida em 16/11/2026, quem desiste da compra tem 7 dias depois da entrega para pedir a devolução. Se o item chega danificado, com defeito ou diferente do anúncio, o prazo é de 30 dias depois da entrega, ou de 90 dias em bens duráveis. Roupa só volta sem uso, sem lavar e com as etiquetas.',
+          'Pela política do AliExpress para o Brasil, quem desiste da compra tem 7 dias depois da entrega para pedir a devolução. Se o item chega danificado, com defeito ou diferente do anúncio, o prazo é de 30 dias depois da entrega, ou de 90 dias em bens duráveis. Roupa só volta sem uso, sem lavar e com as etiquetas.',
       },
       {
         question: 'Quais formas de pagamento o AliExpress aceita?',
         answer:
-          'A lista completa aparece no checkout, depois do login, e não a conferimos. Na página dos produtos, em 16/11/2026, o AliExpress mostrava o preço também dividido em 12 parcelas; as condições do parcelamento aparecem no pagamento.',
+          'A lista completa aparece no checkout, depois do login, e não a conferimos. Na página dos produtos, o AliExpress mostra o preço também dividido em 12 parcelas; as condições do parcelamento aparecem no pagamento.',
       },
       {
         question: 'O AliExpress cobra imposto de importação?',
         answer:
-          'Sim, nas compras internacionais. Pela regra que o AliExpress publica na página do produto, lida em 16/11/2026: em pedidos de até US$ 50 não há imposto de importação, e o ICMS vai de 17% a 20%, conforme o estado. Acima de US$ 50, o imposto de importação é de 60% do pedido, com desconto de US$ 30, e o ICMS incide sobre o pedido mais o imposto. A página do produto mostra o imposto estimado antes da compra.',
+          'Sim, nas compras internacionais. Pela regra que o AliExpress publica na página do produto: em pedidos de até US$ 50 não há imposto de importação, e o ICMS vai de 17% a 20%, conforme o estado. Acima de US$ 50, o imposto de importação é de 60% do pedido, com desconto de US$ 30, e o ICMS incide sobre o pedido mais o imposto. A página do produto mostra o imposto estimado antes da compra.',
       },
       {
         question: 'Preciso copiar algum código para comprar pelo link?',
@@ -1982,7 +1982,7 @@ const STORE_COUPONS: Coupon[] = [
     reusable: 'Os links podem ser usados em toda assinatura',
     shipping: 'Não se aplica: os planos são digitais e liberados na conta Proton',
     combinable: 'Os links da Cecília abrem a Proton com até 75% OFF na Black Friday, sem código para somar',
-    lastVerified: '2026-11-23',
+    lastVerified: '2026-12-01',
     aboutBrand:
       'A Proton é uma empresa suíça de serviços com foco em privacidade e criptografia: VPN, e-mail, gerenciador de senhas, armazenamento em nuvem e o Lumo, um assistente de inteligência artificial. Os produtos têm plano grátis, e os pagos podem ser assinados um a um ou juntos no Proton Unlimited. Esta página reúne os links da Cecília para cada produto. Assinaturas feitas pelos links podem gerar comissão para o Em Casa com Cecília, sem custo adicional para quem assina.',
     productLinks: [
@@ -2027,17 +2027,17 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'A Proton devolve o dinheiro se eu não gostar?',
         answer:
-          'Sim. Pela página de planos do Proton VPN, lida em 17/11/2026, a Proton devolve o valor de qualquer assinatura se o reembolso for pedido em até 30 dias. Pagamentos em dinheiro e por transferência bancária não têm reembolso, segundo a central de ajuda da Proton.',
+          'Sim. Pela página de planos do Proton VPN, lida em 01/12/2026, a Proton devolve o valor de qualquer assinatura se o reembolso for pedido em até 30 dias. Pagamentos em dinheiro e por transferência bancária não têm reembolso, segundo a central de ajuda da Proton.',
       },
       {
         question: 'A Proton tem plano grátis?',
         answer:
-          'Tem. Pelas páginas de planos lidas em 17/11/2026, o Proton VPN grátis protege 1 aparelho por vez, com servidores em 10 países, e a conta grátis inclui e-mail e 5 GB no Proton Drive. Os planos pagos liberam mais aparelhos, espaço e recursos.',
+          'Tem. Pelas páginas de planos lidas em 01/12/2026, o Proton VPN grátis protege 1 aparelho por vez, com servidores em 10 países, e a conta grátis inclui e-mail e 5 GB no Proton Drive. Os planos pagos liberam mais aparelhos, espaço e recursos.',
       },
       {
         question: 'Quais formas de pagamento a Proton aceita?',
         answer:
-          'Pela central de ajuda da Proton, lida em 17/11/2026: cartão de crédito e de débito, PayPal, Apple Pay, Google Pay, Bitcoin, dinheiro e transferência bancária. Os preços aparecem em dólar, euro ou franco suíço.',
+          'Pela central de ajuda da Proton, lida em 01/12/2026: cartão de crédito e de débito, PayPal, Apple Pay, Google Pay, Bitcoin, dinheiro e transferência bancária. As moedas principais são dólar, euro e franco suíço; no Brasil, a Proton também pode cobrar em real no cartão, no PayPal, no Apple Pay e no Google Pay.',
       },
       {
         question: 'O que é o Proton Unlimited?',
@@ -2172,6 +2172,12 @@ const STORE_COUPONS: Coupon[] = [
     ],
     relatedContent: [
       {
+        title: 'Cupom Probiótica primeira compra: PRO10EMCASACOMCECILIA dá até 10% OFF e vale nas compras seguintes',
+        url: '/reviews/cupom-probiotica-primeira-compra',
+        type: 'review',
+        publishedAt: '2026-11-12',
+      },
+      {
         title: 'Como usar o cupom PRO10EMCASACOMCECILIA na Probiótica: até 10% de desconto',
         url: '/reviews/cupom-probiotica-como-usar',
         type: 'review',
@@ -2208,10 +2214,10 @@ const STORE_COUPONS: Coupon[] = [
         publishedAt: '2026-10-14',
       },
     ],
-    lastVerified: '2026-11-22',
-    testedAt: '2026-11-11',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Aplicamos o PRO10EMCASACOMCECILIA num Whey Hiper 100% Whey de 900 g em promoção, de R$ 210,39 por R$ 124,90, e o total caiu para R$ 116,16, com R$ 8,74 de desconto por cima da promoção.',
+      'Aplicamos o PRO10EMCASACOMCECILIA num Hiper 100% Whey de 900 g, sabor baunilha. O preço promocional caiu de R$ 124,90 para R$ 116,16, com R$ 8,74 de desconto extra. O kit de amostras continuou grátis nesse carrinho.',
     aboutBrand:
       'A Probiótica é uma marca brasileira de suplementos alimentares, com linha de whey protein, creatina, colágeno, barras de proteína, pré-treinos e acessórios de treino vendidos no site oficial. O cupom PRO10EMCASACOMCECILIA é o benefício da parceria para quem acompanha o Em Casa com Cecília e dá até 10% OFF. A recomendação é conferir o resumo do pedido antes de finalizar.',
     faqs: [
@@ -2284,7 +2290,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O que fazer se o cupom PRO10EMCASACOMCECILIA não funcionar?',
         answer:
-          'Lembre que o desconto varia por produto: alguns itens recebem menos de 10%, e o resumo do pedido mostra quanto cada um teve. Confira se o código foi colado no campo "Cupom de Desconto" do carrinho, sem espaços, e se a compra é no site oficial, não no Mercado Livre. Se ainda assim não funcionar, avise pelo contato do site para revisarmos a informação.',
+          'Confira o desconto aplicado no resumo do pedido. Se o desconto não aparecer, veja se o código foi colado no campo "Cupom de Desconto" do carrinho, sem espaços, e se a compra é no site oficial, não no Mercado Livre. Se ainda assim não funcionar, avise pelo contato do site para revisarmos a informação.',
       },
       {
         question: 'Tem cupom Probiótica na Black Friday?',
@@ -2330,26 +2336,26 @@ const STORE_COUPONS: Coupon[] = [
     hubCard: 'reduzido',
     shortDescription: 'suplementos no site oficial da Max Titanium',
     longDescription:
-      'O cupom Max Titanium MAX10EMCASACOMCECILIA dá até 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, testado num carrinho com Top Whey em promoção: soma com as promoções, mantém os brindes do carrinho e vale em todas as formas de pagamento.',
+      'O cupom Max Titanium MAX10EMCASACOMCECILIA dá até 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, soma com as promoções e vale em todas as formas de pagamento. O brinde continua se o valor final atingir o mínimo da faixa do brinde.',
     metaTitle: 'Cupom Max Titanium: até 10% OFF com MAX10EMCASACOMCECILIA',
     metaTitleMonth: true,
     metaDescription:
-      'Cupom Max Titanium: MAX10EMCASACOMCECILIA dá até 10% OFF e soma com até 5% no Pix, para cliente novo ou antigo, com os brindes do carrinho.',
+      'Cupom Max Titanium: MAX10EMCASACOMCECILIA dá até 10% OFF para cliente novo ou antigo e soma com o desconto do Pix.',
     eligibleCategories: 'Produtos do site oficial da Max Titanium',
     validity: 'Cupom ativo enquanto a parceria estiver vigente',
     reusable: 'Conforme regras da loja',
     shipping: 'Frete grátis a partir de um mínimo por região, segundo a política de frete da loja: R$ 104 na capital de São Paulo, R$ 134 no Sudeste, R$ 204 no Centro-Oeste, R$ 249 no Sul, R$ 299 no Nordeste e R$ 599 no Norte; o valor conta depois do cupom',
     combinable:
-      'Soma com as promoções vigentes do site e com os brindes do carrinho, e vale com todas as formas de pagamento',
+      'Soma com as promoções vigentes e vale com todas as formas de pagamento. Brindes dependem do valor final do pedido',
     stacking: [
       { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço promocional; o brinde do carrinho continua enquanto o valor final pago, depois do cupom e do desconto do Pix, ficar acima do mínimo da faixa do brinde' },
       { benefit: 'pix', stacks: 'sim', condition: 'Soma com o desconto do Pix, que varia por produto e chega a 5%' },
       { benefit: 'frete', stacks: 'depende', condition: 'Grátis a partir de R$ 104 na capital de São Paulo, R$ 134 no Sudeste, R$ 204 no Centro-Oeste, R$ 249 no Sul, R$ 299 no Nordeste e R$ 599 no Norte, depois do cupom' },
     ],
-    lastVerified: '2026-11-22',
-    testedAt: '2026-11-22',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Testamos o MAX10EMCASACOMCECILIA em dois carrinhos, com 31 produtos. O Top Whey 3W + Sabor de 900 g em promoção caiu de R$ 189,00 para R$ 172,25 (8,9%), e o mesmo percentual apareceu no Whey Pro 1 kg, no Whey Blend, no Kit 2x Whey Pro e no Femini Whey. A meia de brinde continuou no carrinho depois do cupom. Pela política de brindes da loja, o brinde depende do valor final pago, depois dos descontos de cupons, do Pix e das demais formas de pagamento.',
+      'Aplicamos o MAX10EMCASACOMCECILIA no Kit 2x Whey Pro 1 kg, sabor chocolate. O subtotal promocional de R$ 189,90 caiu para R$ 173,08, com R$ 16,82 de desconto. O minicarrinho também mostrava R$ 167,89 à vista no Pix. A etapa de pagamento exige identificação.',
     aboutBrand:
       'A Max Titanium é uma marca brasileira de suplementos alimentares, com linha de whey protein, creatina, pré-treinos, aminoácidos e snacks proteicos vendidos no site oficial. Faz parte do mesmo grupo da Probiótica e da Dr. Peanut. O cupom MAX10EMCASACOMCECILIA é o benefício da parceria para quem acompanha o Em Casa com Cecília e dá até 10% OFF. Ele vale com qualquer forma de pagamento e soma com as promoções do site.',
     faqs: [
@@ -2361,12 +2367,12 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Quanto de desconto o cupom MAX10EMCASACOMCECILIA dá?',
         answer:
-          'Até 10% OFF. No teste de novembro, o Top Whey 3W + Sabor em promoção caiu de R$ 189,00 para R$ 172,25. O resumo do pedido mostra o desconto assim que o código é aceito.',
+          'Até 10% OFF. No nosso teste, o total do Kit 2x Whey Pro caiu de R$ 189,90 para R$ 173,08. O resumo do pedido mostra o desconto aplicado.',
       },
       {
         question: 'Existe cupom Max Titanium de 20% ou 30%?',
         answer:
-          'Com código, o desconto que testamos é o do MAX10EMCASACOMCECILIA: até 10% OFF. Não testamos os códigos de 20% ou 30% que aparecem em sites de cupom. Nos produtos em promoção, o cupom soma, e os brindes do carrinho continuam nele.',
+          'Com código, o desconto que testamos é o do MAX10EMCASACOMCECILIA: até 10% OFF. Não testamos os códigos de 20% ou 30% que aparecem em sites de cupom. O cupom soma com o preço promocional. O brinde continua se o valor final atingir o mínimo da faixa do brinde.',
       },
       {
         question: 'O cupom MAX10EMCASACOMCECILIA vale no Pix, no cartão e em outras formas de pagamento?',
@@ -2401,7 +2407,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com produtos em promoção e com os brindes?',
         answer:
-          'Sim. No nosso teste mais recente, o cupom deu desconto num whey que já estava em promoção, de R$ 189,00 por R$ 172,25. Em outro carrinho, com um whey a preço cheio, a meia de brinde continuou depois do cupom.',
+          'O código deu desconto no Kit 2x Whey Pro já em promoção, de R$ 189,90 por R$ 173,08. Se houver brinde, ele continua enquanto o pedido atingir o mínimo da campanha depois do cupom e do desconto do pagamento.',
       },
       {
         question: 'O cupom MAX10EMCASACOMCECILIA está funcionando hoje?',
@@ -2547,8 +2553,8 @@ const STORE_COUPONS: Coupon[] = [
       'Frete grátis a partir de R$ 149,90 no Sul e no Sudeste e de R$ 199,90 no Centro-Oeste, no Norte e no Nordeste, segundo a política de frete da loja; o valor conta depois do cupom',
     combinable: 'Soma com as promoções vigentes do site e vale com todas as formas de pagamento',
     stacking: [
-      { benefit: 'promocoes', stacks: 'sim', condition: 'Os 10% entram sobre o preço promocional dos produtos do site' },
-      { benefit: 'pix', stacks: 'sim', condition: 'Soma com os 3% do Pix no checkout, calculados sobre o valor já com o cupom' },
+      { benefit: 'promocoes', stacks: 'sim', condition: 'Os 10% entram sobre o preço promocional dos produtos do site; o brinde do carrinho depende do valor final pago, depois do cupom e do desconto do Pix' },
+      { benefit: 'pix', stacks: 'sim', condition: 'Soma com os 3% do Pix no checkout' },
       { benefit: 'assinatura', stacks: 'sim', condition: 'Soma no primeiro pedido com o desconto progressivo das pastas de 250 g, dando 10% sobre o subtotal' },
       { benefit: 'frete', stacks: 'depende', condition: 'Grátis a partir de R$ 149,90 no Sul e no Sudeste e de R$ 199,90 nas demais regiões; o valor conta depois do cupom' },
     ],
@@ -2566,7 +2572,7 @@ const STORE_COUPONS: Coupon[] = [
         publishedAt: '2026-10-15',
       },
       {
-        title: 'Dr. Peanut: qual o melhor sabor? Os 10 sabores de pasta de amendoim (e os 5 de whey) comparados por rótulo e preço',
+        title: 'Qual é o melhor sabor da Dr. Peanut? Compare pastas e whey',
         url: '/reviews/dr-peanut-melhor-sabor',
         type: 'review',
         publishedAt: '2026-10-16',
@@ -2595,11 +2601,35 @@ const STORE_COUPONS: Coupon[] = [
         type: 'review',
         publishedAt: '2026-10-14',
       },
+      {
+        title: 'Cupom Dr. Peanut primeira compra: DREMCASACOMCECILIA dá 10% OFF e vale nas compras seguintes',
+        url: '/reviews/cupom-dr-peanut-primeira-compra',
+        type: 'review',
+        publishedAt: '2026-11-12',
+      },
+      {
+        title: 'Dr. Peanut é saudável? O que a pasta, o alfajor, a Doctor Bar, a Doctor Wafer e o whey trazem no rótulo',
+        url: '/reviews/dr-peanut-e-saudavel',
+        type: 'review',
+        publishedAt: '2026-10-20',
+      },
+      {
+        title: 'Whey Dr. Peanut: Max Titanium ou Dr. Peanut, onde sai mais barato',
+        url: '/reviews/whey-dr-peanut-max-titanium',
+        type: 'review',
+        publishedAt: '2026-11-05',
+      },
+      {
+        title: 'Dr. Peanut é confiável? De quem é a marca, site oficial, trocas e frete',
+        url: '/reviews/dr-peanut-e-confiavel',
+        type: 'review',
+        publishedAt: '2026-10-14',
+      },
     ],
-    lastVerified: '2026-11-22',
-    testedAt: '2026-11-12',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Aplicamos o DREMCASACOMCECILIA num carrinho com seis pastas de amendoim de R$ 25,89, R$ 155,34 no total, e os itens caíram para R$ 139,80, com R$ 15,54 de desconto, os 10%. Com entrega em São Paulo, o carrinho tinha frete grátis antes do cupom e passou a pagar R$ 12,23 de frete depois dele. Em 11/11/2026, numa pasta sabor avelã de 250 g em promoção, de R$ 28,90 por R$ 25,89, o total caiu para R$ 23,30: os 10% entraram sobre o preço promocional.',
+      'Aplicamos o DREMCASACOMCECILIA numa pasta de amendoim sabor avelã de 250 g em promoção, de R$ 28,90 por R$ 25,89, e o total caiu para R$ 23,30: R$ 2,59 a menos, os 10% sobre o preço promocional.',
     aboutBrand:
       'A Dr. Peanut é uma marca paranaense de pastas de amendoim, com sabores doces como Bombom Italiano e linha de alfajores, snacks e whey protein vendidos no site oficial. O cupom DREMCASACOMCECILIA é o benefício da parceria para quem acompanha o Em Casa com Cecília: dá 10% OFF em todo o site, com qualquer forma de pagamento, e soma com as promoções vigentes. A recomendação é conferir o resumo do pedido antes de finalizar.',
     faqs: [
@@ -2625,6 +2655,11 @@ const STORE_COUPONS: Coupon[] = [
         question: 'Qual cupom Dr. Peanut dá 10% para quem já é cliente?',
         answer:
           'O DREMCASACOMCECILIA. Ele dá 10% em todo o site para quem compra pela primeira vez e para quem já comprou.',
+      },
+      {
+        question: 'O DREMCASACOMCECILIA é cupom de influenciadora?',
+        answer:
+          'Sim. É o código da Cecília, do Em Casa com Cecília, testado por nós no checkout. Não testamos a soma com o cupom de outra pessoa; o resumo do pedido mostra qual código ficou aplicado.',
       },
       {
         question: 'Existe cupom Dr. Peanut de 15%?',
@@ -2655,7 +2690,12 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'A Dr. Peanut tem frete grátis?',
         answer:
-          'Sim, com valor mínimo por região: a partir de R$ 149,90 no Sul e no Sudeste e de R$ 199,90 no Centro-Oeste, no Norte e no Nordeste, segundo a política de frete da loja. O valor conta depois do cupom: no nosso teste, com entrega em São Paulo, um carrinho de R$ 155,34 tinha frete grátis e, com o cupom, caiu para R$ 139,80 e passou a pagar R$ 12,23 de frete.',
+          'Sim, com valor mínimo por região: a partir de R$ 149,90 no Sul e no Sudeste e de R$ 199,90 no Centro-Oeste, no Norte e no Nordeste, segundo a política de frete da loja. O valor conta depois do cupom: no nosso teste, com entrega em São Paulo, um carrinho de R$ 155,34 tinha frete grátis e, com o cupom, caiu para R$ 139,80 e passou a pagar R$ 14,28 de frete.',
+      },
+      {
+        question: 'O cupom tira o brinde do carrinho?',
+        answer:
+          'Pode tirar. Pela política de brindes da loja, o brinde depende do valor final pago, depois dos descontos de cupons, do Pix e das demais formas de pagamento. No nosso teste, um carrinho de R$ 155,34 caiu para R$ 139,80 com o cupom e perdeu um dos brindes.',
       },
       {
         question: 'O que fazer se o cupom DREMCASACOMCECILIA não funcionar?',
@@ -2738,10 +2778,10 @@ const STORE_COUPONS: Coupon[] = [
       { title: 'Black Skull no Mercado Livre ou no site: onde sai mais barato', url: '/reviews/black-skull-mercado-livre-ou-site', type: 'review', publishedAt: '2026-10-27' },
       { title: 'Black Skull ou Dark Lab: whey e creatina comparados por dose, proteína e preço', url: '/reviews/black-skull-ou-dark-lab', type: 'review', publishedAt: '2026-10-25' },
     ],
-    lastVerified: '2026-11-30',
-    testedAt: '2026-11-30',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Em 30/11/2026, aplicamos o CECILIA10 numa sacola com 6 itens, e o total caiu de R$ 434,81 para R$ 391,33, com frete grátis para São Paulo. Numa sacola menor, de R$ 213,60, o total foi a R$ 192,24 e ficou abaixo do mínimo do frete grátis: o frete de R$ 13,26 levou o pedido a R$ 205,50. Em 11/11/2026, num kit de 2 wheys Turbo de 907 g em promoção, de R$ 139,80 por R$ 132,81, o total caiu para R$ 119,53: os 10% entraram sobre o preço promocional.',
+      'Aplicamos o CECILIA10 numa sacola com 6 itens, entre wheys e creatinas já em promoção, e o total caiu de R$ 437,71 para R$ 393,94: R$ 43,77 a menos, os 10% sobre os preços promocionais.',
     aboutBrand:
       'A Black Skull é uma marca de suplementos para quem treina, com whey protein, creatina, pré-treinos, aminoácidos como glutamina e roupas de treino vendidos no site oficial. O cupom CECILIA10 é o benefício da parceria para quem acompanha o Em Casa com Cecília: dá 10% OFF em todo o site, com qualquer forma de pagamento, e soma com as promoções vigentes. A recomendação é conferir o resumo do pedido antes de finalizar.',
     faqs: [
@@ -2787,7 +2827,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com produtos em promoção?',
         answer:
-          'Sim. No teste de 11/11/2026, os 10% entraram num kit de whey que já estava em promoção: de R$ 132,81 por R$ 119,53.',
+          'Sim. No nosso teste, os 10% entraram numa sacola de wheys e creatinas que já estavam em promoção: de R$ 437,71 por R$ 393,94.',
       },
       {
         question: 'O cupom CECILIA10 está funcionando hoje?',
@@ -2797,7 +2837,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom dá frete grátis?',
         answer:
-          'O cupom não dá frete grátis. A Black Skull tem frete grátis acima de R$ 199,90 no Sul e no Sudeste, de R$ 249,90 no Centro-Oeste e de R$ 299,90 nas demais regiões, sobre o total do carrinho já com os descontos. No nosso teste, uma sacola de R$ 213,60 ficou em R$ 192,24 com o cupom e pagou R$ 13,26 de frete para São Paulo.',
+          'O cupom não dá frete grátis. A Black Skull tem frete grátis acima de R$ 199,90 no Sul e no Sudeste, de R$ 249,90 no Centro-Oeste e de R$ 299,90 nas demais regiões, sobre o total do carrinho já com os descontos.',
       },
       {
         question: 'O que fazer se o cupom CECILIA10 não funcionar?',
@@ -2859,7 +2899,7 @@ const STORE_COUPONS: Coupon[] = [
     reusable: 'Não se aplica: é um cadastro, não um cupom',
     shipping: 'Não se aplica',
     combinable: 'Não há desconto para somar: o cadastro pelo link é uma indicação, sem benefício extra',
-    lastVerified: '2026-11-21',
+    lastVerified: '2026-12-01',
     linkInstructions: [
       'Abra o cadastro da Lejour pelo botão indicado.',
       'Crie a conta do casal pelo próprio link: a indicação só conta para cadastros feitos por ele.',
@@ -2917,12 +2957,12 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'A lista de casamento da Lejour é grátis?',
         answer:
-          'Sim, no plano Basic. Em 21/11/2026, ele não tinha mensalidade, cobrava até 3,89% de taxa sobre os presentes e dava até 2 saques gratuitos.',
+          'Sim, no plano Basic. O Basic não tem mensalidade. A Lejour informa taxa de 3,89% sobre os presentes e dois saques gratuitos. Do terceiro em diante, cobra R$ 5 por saque.',
       },
       {
         question: 'Quanto custam os planos Premium e Pro da Lejour?',
         answer:
-          'Em 21/11/2026, fora das campanhas, o Premium custava R$ 99,90 e o Pro, R$ 199,90, ambos vitalícios, pagos uma única vez ou em até 12x. A taxa da lista cai para 3,29% no Premium e 2,99% no Pro, os saques ficam ilimitados e o domínio personalizado (.site) vem incluso; no Basic, ele custa R$ 69,90.',
+          'Em 01/12/2026, a página de planos mostrava R$ 99,90 para o Premium e R$ 199,90 para o Pro, em pagamento único ou em até 12x. A taxa da lista é de 3,29% no Premium e de 2,99% no Pro. Ambos incluem saques gratuitos ilimitados e domínio personalizado (.site). Confira o preço no site da Lejour ao escolher o plano.',
       },
       {
         question: 'Como faço o cadastro pela indicação da Cecília?',
@@ -2980,10 +3020,10 @@ const STORE_COUPONS: Coupon[] = [
       'Os Termos de Uso da loja falam em até 12x, sendo até 4x sem juros, com parcela mínima de R$ 10,00',
       'Vale o parcelamento que o checkout mostrar',
     ],
-    lastVerified: '2026-11-29',
-    testedAt: '2026-11-29',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Em 29/11/2026, aplicamos o CSEMCASACOMCECILIA num carrinho com o Kit 3 T-Shirts Oversized Classic, a R$ 258,00, e o Body Regata Second Skin Duplo, a R$ 111,30, os dois em promoção. O subtotal de R$ 369,30 teve R$ 36,93 de desconto e fechou em R$ 332,37. A T-Shirt Oversized de brinde continuou no carrinho a R$ 0,00, e o checkout seguiu indicando o cashback do pedido.',
+      'No carrinho com a Blusa de Renda Regata Assimétrica Bordô tamanho M, em promoção, o CSEMCASACOMCECILIA tirou R$ 14,36. O subtotal de R$ 143,65 caiu para R$ 129,29 antes do frete. A sacola indicou que faltavam R$ 469,71 para o frete grátis, com base no valor após o cupom.',
     aboutBrand:
       'A Cléa Store é uma marca brasileira de moda feminina, com alfaiataria, blusas, camisas, vestidos, conjuntos, t-shirts e acessórios vendidos no site oficial. O cupom CSEMCASACOMCECILIA é o benefício da parceria para quem acompanha o Em Casa com Cecília: dá 10% OFF em todo o site, com qualquer forma de pagamento, e soma com as promoções e com o cashback da loja. A recomendação é conferir o resumo do pedido antes de finalizar.',
     faqs: [
@@ -3029,7 +3069,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com o cashback da Cléa Store?',
         answer:
-          'Sim. No teste de 14/10/2026, o pedido com o cupom aplicado continuou gerando cashback, calculado sobre o valor já com o desconto.',
+          'A Cléa Store calcula o cashback sobre o valor do pedido com o desconto do cupom. Confira o cashback indicado pelo checkout no seu pedido.',
       },
       {
         question: 'O cupom CSEMCASACOMCECILIA está funcionando hoje?',
@@ -3054,7 +3094,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Tem cupom Cléa Store na Black Friday?',
         answer:
-          'Tem. O cupom Cléa Store CSEMCASACOMCECILIA dá 10% OFF em todo o site, em todas as formas de pagamento, e é o mesmo código do resto do ano. Na Black Friday, a loja também dá uma T-shirt Oversized de brinde para quem compra qualquer peça, e o cupom vale no mesmo pedido.',
+          'Tem. O cupom Cléa Store CSEMCASACOMCECILIA dá 10% OFF em todo o site, em todas as formas de pagamento, e é o mesmo código do resto do ano. Brindes da loja seguem as regras e o prazo de cada campanha.',
       },
       {
         question: 'O cupom Cléa Store vale na Black Friday?',
@@ -3103,7 +3143,7 @@ const STORE_COUPONS: Coupon[] = [
     hubCategory: 'alimentacao',
     shortDescription: 'todo o site Belive, com todas as formas de pagamento',
     longDescription:
-      'O cupom Belive MAUAD dá 10% OFF em todo o site, para quem compra pela primeira vez e para quem já é cliente, e soma com as ofertas e com os 5% do Pix. No nosso teste na Black November, um Kit 3 Panetones de R$ 175,90 caiu para R$ 158,31, e para R$ 150,39 no Pix.',
+      'O cupom Belive MAUAD dá 10% OFF em todo o site, para quem compra pela primeira vez e para quem já é cliente, e soma com as ofertas e com os 5% do Pix. No nosso teste, um kit de panetone e chocotones de R$ 165,50 caiu para R$ 148,95, e para R$ 141,50 no Pix.',
     metaTitle: 'Cupom Belive: 10% OFF com MAUAD (+ 5% no Pix)',
     metaTitleMonth: true,
     metaDescription:
@@ -3123,10 +3163,10 @@ const STORE_COUPONS: Coupon[] = [
     paymentPerks: [
       'Até 2x sem juros no cartão',
     ],
-    lastVerified: '2026-11-22',
-    testedAt: '2026-11-22',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Com a Black November no ar, aplicamos o MAUAD num Kit 3 Panetones de R$ 175,90: o cupom tirou R$ 17,59, o total caiu para R$ 158,31 e o total no Pix ficou em R$ 150,39. O frete econômico para São Paulo seguiu grátis depois do cupom, porque o mínimo conta pelo valor dos produtos. Em 11/11/2026, num combo de seis pacotes de pão de batata em oferta, de R$ 125,40 por R$ 106,59, o total caiu para R$ 95,93.',
+      'Aplicamos o MAUAD num kit com 1 Panetone de Frutas e 2 Chocotones Sem Glúten Zero Açúcar em oferta, de R$ 165,50: o cupom tirou R$ 16,55, o total caiu para R$ 148,95 e o total no Pix ficou em R$ 141,50.',
     codeInstructions: [
       'Copie o código MAUAD no card acima.',
       'Acesse o site oficial da Belive pelo botão indicado e coloque os produtos no carrinho.',
@@ -3208,7 +3248,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com produtos em promoção?',
         answer:
-          'Sim. Em 22/11/2026, na Black November, o Kit 3 Panetones de R$ 175,90 caiu para R$ 158,31 com o código (e para R$ 150,39 no Pix).',
+          'Sim. No nosso teste, um kit de panetone e chocotones em oferta, de R$ 165,50, caiu para R$ 148,95 com o código (e para R$ 141,50 no Pix).',
       },
       {
         question: 'O cupom MAUAD vale na primeira compra na Belive?',
@@ -3280,7 +3320,7 @@ const STORE_COUPONS: Coupon[] = [
   {
     offerMode: 'discount-code',
     slug: 'mais-mu',
-    cartPrint: { article: 'cupom-mais-mu-como-usar', src: '/images/reviews/mais-mu/mais-mu-cupom-03-desconto-aplicado.webp', alt: 'Resumo do pedido com o cupom aplicado: subtotal de R$ 239,89, Desconto do cupom de R$ 23,99, total de R$ 215,90 e Cupom MMEMCASACOMCECILIA', aspectRatio: 1.017 },
+    cartPrint: { src: '/images/reviews/mais-mu/mais-mu-checkout-blue-friday-2026-11-30.webp', alt: 'Checkout da Mais Mu com subtotal de R$ 324,96, cupom MMEMCASACOMCECILIA de R$ 32,50, frete grátis, garrafa de brinde e total de R$ 292,46', aspectRatio: 0.62 },
     brand: 'Mais Mu',
     officialUrl: 'https://www.lojamaismu.com.br/',
     offerUrl: 'https://www.lojamaismu.com.br/',
@@ -3298,7 +3338,7 @@ const STORE_COUPONS: Coupon[] = [
     hubCard: 'reduzido',
     shortDescription: 'todo o site Mais Mu, com todas as formas de pagamento',
     longDescription:
-      'O cupom Mais Mu MMEMCASACOMCECILIA dá 10% OFF em todo o site, para quem compra pela primeira vez e para quem já é cliente, soma com as ofertas e com os 3% do Pix, e vale em todas as formas de pagamento. Testado num carrinho com wheys e creatina em promoção.',
+      'O cupom Mais Mu MMEMCASACOMCECILIA dá 10% OFF em todo o site, para quem compra pela primeira vez e para quem já é cliente, soma com as ofertas e com os 3% do Pix, e vale em todas as formas de pagamento. Testado no checkout com o Whey Concentrado Paçoquita em promoção.',
     metaTitle: 'Cupom Mais Mu: 10% OFF com MMEMCASACOMCECILIA',
     metaTitleMonth: true,
     metaDescription:
@@ -3313,17 +3353,17 @@ const STORE_COUPONS: Coupon[] = [
     stacking: [
       { benefit: 'promocoes', stacks: 'sim', condition: 'Os 10% entram sobre os produtos que já estão em promoção' },
       { benefit: 'pix', stacks: 'sim', condition: 'No Pix, a Mais Mu ainda tira os 3% de desconto dela' },
-      { benefit: 'cashback', stacks: 'depende', condition: 'A compra com o cupom gera o cashback da loja, calculado sobre o total já com o desconto; o crédito do cashback não vale junto com o cupom' },
+      { benefit: 'cashback', stacks: 'nao', condition: 'O crédito do programa da Mais Mu é enviado por e-mail com as condições de uso e entra no mesmo campo do cupom' },
       { benefit: 'outro-cupom', stacks: 'nao', condition: 'A loja não acumula cupons no mesmo pedido' },
       { benefit: 'frete', stacks: 'depende', condition: 'Grátis acima de R$ 299 no Sul, Sudeste e Centro-Oeste e acima de R$ 399 no Norte e Nordeste' },
     ],
     paymentPerks: [
       'Até 3x sem juros no cartão',
     ],
-    lastVerified: '2026-11-23',
-    testedAt: '2026-11-23',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Na Blue Friday, aplicamos o MMEMCASACOMCECILIA num carrinho com o Whey Concentrado Baunilha refil de 900 g (R$ 209,25), a creatina refil de 500 g (R$ 74,90) e dois wheys Paçoquita de 450 g (R$ 271,98), todos com preço de campanha. O subtotal de R$ 556,13 teve R$ 55,61 de desconto, os 10%, e o total caiu para R$ 500,52; a creatina de 210 g que a loja dá de brinde na campanha entrou no pedido junto com o cupom.',
+      'Aplicamos o MMEMCASACOMCECILIA no Whey Concentrado Paçoquita de 450 g. O checkout mostrou R$ 13,60 de desconto sobre R$ 135,99, e o total ficou em R$ 122,39 antes do frete.',
     codeInstructions: [
       'Copie o código MMEMCASACOMCECILIA no card acima.',
       'Acesse o site oficial da Mais Mu pelo botão indicado, coloque os produtos no carrinho e clique em "Iniciar compra".',
@@ -3345,7 +3385,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com produtos em promoção?',
         answer:
-          'Sim. No nosso teste mais recente, na Blue Friday, os 10% entraram num carrinho só com produtos em promoção: R$ 556,13 viraram R$ 500,52.',
+          'Sim. No último teste, o Whey Concentrado Paçoquita de 450 g em promoção passou de R$ 135,99 para R$ 122,39 com o MMEMCASACOMCECILIA.',
       },
       {
         question: 'O cupom MMEMCASACOMCECILIA soma com o desconto do Pix?',
@@ -3355,12 +3395,12 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Ganho o cashback da Mais Mu usando o cupom?',
         answer:
-          'O cashback é um programa da própria Mais Mu, com percentual e valor mínimo definidos pela loja, que mudam nas campanhas. No nosso teste, com o cupom aplicado, o checkout calculou o cashback sobre o total já com o desconto. O crédito que ele gera não soma com o cupom numa compra futura.',
+          'O cashback é um programa da própria Mais Mu. Após concluir uma compra elegível, a loja envia por e-mail o código de crédito e as condições de uso.',
       },
       {
         question: 'Posso usar o crédito do cashback junto com o cupom?',
         answer:
-          'Não. O crédito do cashback chega por e-mail como um código para o campo de cupom, e a Mais Mu não acumula cupons no mesmo pedido. O crédito vale 90 dias e pede um pedido mínimo a partir de R$ 200.',
+          'Não. O código de cashback que chega por e-mail entra no mesmo campo do MMEMCASACOMCECILIA. A Mais Mu aceita um código por pedido.',
       },
       {
         question: 'O cupom Mais Mu vale na primeira compra? É melhor que o de boas-vindas?',
@@ -3375,7 +3415,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Existe cupom Mais Mu de 15% ou 20%?',
         answer:
-          'Com código, o desconto que testamos é o do MMEMCASACOMCECILIA: 10% em todo o site. Não testamos os códigos de 15% ou 20% que aparecem em sites de cupom. O cupom soma com as promoções e, no Pix, com os 3% da loja: no teste, os 10% entraram sobre wheys e creatina que já estavam em promoção.',
+          'Com código, o desconto que testamos é o do MMEMCASACOMCECILIA: 10% em todo o site. Não testamos os códigos de 15% ou 20% que aparecem em sites de cupom. O cupom soma com as promoções e, no Pix, com os 3% da loja: no último teste, os 10% entraram sobre o Whey Concentrado Paçoquita em promoção.',
       },
       {
         question: 'O MMEMCASACOMCECILIA é cupom de influenciadora?',
@@ -3420,7 +3460,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom Mais Mu vale na Black Friday?',
         answer:
-          'Vale. O MMEMCASACOMCECILIA dá 10% OFF sobre os preços da Blue Friday e soma com os 3% do Pix. No nosso teste da campanha, o cupom entrou junto com a creatina de 210 g que a loja dá de brinde em qualquer compra, enquanto durar o estoque. Confira a linha Desconto do cupom antes de pagar.',
+          'O MMEMCASACOMCECILIA dá 10% nos produtos em promoção. A faixa regular de frete grátis anunciada pela loja é acima de R$ 299 no Sul, Sudeste e Centro-Oeste e acima de R$ 399 no Norte e Nordeste. A campanha anunciava garrafa acima de R$ 299 e pote com caixa de Chocowheyfer acima de R$ 399. A base de cálculo dos brindes ainda precisa de confirmação da loja.',
       },
       {
         question: 'Comprar com o cupom apoia o Em Casa com Cecília?',
@@ -3430,16 +3470,18 @@ const STORE_COUPONS: Coupon[] = [
     ],
     monthlyHighlight: {
       scope: 'em todo o site',
-      note: 'Soma com as ofertas da Blue Friday e com os 3% do Pix',
+      note: 'Soma com o preço promocional e com os 3% do Pix',
     },
     relatedContent: [
       { title: 'Como usar o cupom MMEMCASACOMCECILIA na Mais Mu e o que ele não cobre', url: '/reviews/cupom-mais-mu-como-usar', type: 'review', publishedAt: '2026-10-20' },
       { title: 'Cupom Mais Mu primeira compra: MMEMCASACOMCECILIA dá 10% OFF e vale nas compras seguintes', url: '/reviews/cupom-mais-mu-primeira-compra', type: 'review', publishedAt: '2026-11-12' },
-      { title: 'Black Friday Mais Mu 2026: Blue Friday com até 50%, qual whey, creatina e barrinha comprar e o cupom MMEMCASACOMCECILIA', url: '/reviews/black-friday-mais-mu', type: 'review', publishedAt: '2026-10-20' },
+      { title: 'Black Friday Mais Mu 2026: Blue Friday com até 60% OFF, brindes e o cupom MMEMCASACOMCECILIA', url: '/reviews/black-friday-mais-mu', type: 'review', publishedAt: '2026-10-20' },
       { title: 'Mais Mu é boa? O whey, o Exquenta, as barras e o que vale comprar da marca', url: '/reviews/mais-mu-e-boa', type: 'review', publishedAt: '2026-11-03' },
       { title: 'Whey Mais Mu: qual sabor e qual versão escolher (pote, refil, sachê e isolado)', url: '/reviews/whey-mais-mu-qual-escolher', type: 'review', publishedAt: '2026-10-25' },
       { title: 'Barrinhas e wafers proteicos da Mais Mu: Mukebar, Crush Bar e Chocowheyfer, qual escolher (proteína, açúcar e preço por unidade)', url: '/reviews/barra-de-proteina-mais-mu-qual-escolher', type: 'review', publishedAt: '2026-10-25' },
-      { title: 'Exquenta Mais Mu: o que o rótulo mostra em cada sabor, sachê e versão sem cafeína', url: '/reviews/pre-treino-exquenta-mais-mu-e-bom', type: 'review', publishedAt: '2026-10-25' },
+      { title: 'Pré-treino Exquenta Mais Mu é bom? Sabores, sachê, versão sem cafeína e dose', url: '/reviews/pre-treino-exquenta-mais-mu-e-bom', type: 'review', publishedAt: '2026-10-25' },
+      { title: 'Creatina Mais Mu é pura? Creapure, rótulo e preço por dose', url: '/reviews/creatina-mais-mu-e-pura', type: 'review', publishedAt: '2026-11-23' },
+      { title: 'Mais Mu é confiável? Empresa, CNPJ, site oficial e trocas', url: '/reviews/mais-mu-e-confiavel', type: 'review', publishedAt: '2026-10-20' },
       { title: 'Mais Mu no Reclame Aqui: nota, reclamações e o que os dados mostram', url: '/reviews/mais-mu-reclame-aqui-nota-reputacao', type: 'review', publishedAt: '2026-10-20' },
     ],
     status: 'ativo',
@@ -3465,7 +3507,7 @@ const STORE_COUPONS: Coupon[] = [
     hubCategory: 'beleza',
     shortDescription: 'todo o site Skelt, com todas as formas de pagamento',
     longDescription:
-      'O cupom Skelt SKEMCASACOMCECILIA dá até 10% OFF em todo o site, para quem compra pela primeira vez e para quem já é cliente, soma com as promoções e com o desconto do Pix, e vale em todas as formas de pagamento. Na Black Friday, tirou desconto extra no Mousse, no Kit Iniciante e no Trio Exotic Trip já remarcados.',
+      'O cupom Skelt SKEMCASACOMCECILIA dá até 10% OFF em todo o site, para quem compra pela primeira vez e para quem já é cliente, soma com as promoções e com o desconto do Pix, e vale em todas as formas de pagamento. No teste da sacola, o cupom deu desconto extra num Body Splash já remarcado.',
     metaTitle: 'Cupom Skelt: até 10% OFF com SKEMCASACOMCECILIA',
     metaTitleMonth: true,
     metaDescription:
@@ -3474,19 +3516,19 @@ const STORE_COUPONS: Coupon[] = [
     validity: 'Cupom ativo enquanto a parceria estiver vigente',
     reusable: 'Conforme regras da loja',
     shipping:
-      'Pela política de frete da loja, é grátis sem valor mínimo no Sul, no Sudeste e no Centro-Oeste e a partir de R$ 199 no Norte e no Nordeste, sobre o valor final do pedido; na Black Friday, a vitrine anuncia frete grátis a partir de R$ 180 — informe o CEP na sacola para conferir',
+      'O valor da entrega e o mínimo para frete grátis aparecem na sacola ao informar o CEP',
     combinable:
       'Soma com as promoções vigentes do site e vale com todas as formas de pagamento; a loja anuncia desconto no Pix na etapa de pagamento (confira o total antes de pagar). Não soma com outro cupom da loja',
     stacking: [
       { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço promocional, inclusive em kits: na Black Friday, o Mousse caiu de R$ 101,92 para R$ 96,82 e o Kit Iniciante de R$ 98,18 para R$ 93,27' },
-      { benefit: 'pix', stacks: 'sim', condition: 'Na Black Friday, a loja anuncia 10% no Pix (em teste anterior eram 5%, somados ao código); confira o total na etapa de pagamento' },
+      { benefit: 'pix', stacks: 'sim', condition: 'O cupom vale pagando no Pix; confira o desconto de pagamento que a Skelt mostrar no checkout' },
       { benefit: 'outro-cupom', stacks: 'nao', condition: 'A loja aceita um cupom por pedido, e aplicar outro código troca o anterior' },
-      { benefit: 'frete', stacks: 'depende', condition: 'Pela política, grátis no Sul, Sudeste e Centro-Oeste e acima de R$ 199 no Norte e Nordeste; na Black Friday, a loja anuncia a partir de R$ 180 — confira pelo CEP' },
+      { benefit: 'frete', stacks: 'depende', condition: 'A sacola mostra o valor da entrega e o mínimo do frete grátis ao informar o CEP' },
     ],
-    lastVerified: '2026-11-26',
-    testedAt: '2026-11-26',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Em 26/11/2026, com a Black Friday e a November Glow no ar, com os itens da loja já remarcados, o SKEMCASACOMCECILIA tirou 5% sobre os preços promocionais em todos os carrinhos testados: o Mousse Autobronzeador caiu de R$ 101,92 para R$ 96,82, o Body Splash Solar Muse de R$ 84,92 para R$ 80,67, a Luva Aplicadora de R$ 29,66 para R$ 28,18, o Kit Iniciante de R$ 98,18 para R$ 93,27 e o Trio Exotic Trip de R$ 253,04 para R$ 240,39 (abaixo dos R$ 249 do brinde Velvet Milano, que saiu da sacola). Na vitrine, a loja anuncia 10% no Pix, mas a sacola não aplica desconto de pagamento antes da identificação: confira o total na etapa de pagamento. Em teste anterior, antes da November Glow, o código tirou 10% num kit com 20% da loja (de R$ 237,60 para R$ 213,84) e, em 21/10/2026, somou com os 5% do Pix então vigentes.',
+      'Na sacola com o Body Splash Amalfi Sunset, o SKEMCASACOMCECILIA tirou R$ 3,50 sobre o preço promocional de R$ 69,93. Os produtos ficaram em R$ 66,43, com 5% de desconto adicional. Para o CEP 01001-000, a entrega selecionada no resumo custava R$ 10,59.',
     codeInstructions: [
       'Copie o código SKEMCASACOMCECILIA no card acima.',
       'Acesse o site oficial da Skelt pelo botão indicado e coloque os produtos no carrinho.',
@@ -3499,12 +3541,12 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Qual é o cupom de desconto da Skelt?',
         answer:
-          'O cupom da Skelt da nossa parceria é SKEMCASACOMCECILIA, com até 10% OFF em todo o site oficial, para cliente novo ou antigo, somando com as promoções. Na Black Friday, a loja anuncia 10% de desconto no Pix; confira o total na etapa de pagamento.',
+          'O cupom da Skelt da nossa parceria é SKEMCASACOMCECILIA, com até 10% OFF em todo o site oficial, para cliente novo ou antigo, somando com as promoções. Confira o total na etapa de pagamento.',
       },
       {
         question: 'Quanto de desconto o cupom SKEMCASACOMCECILIA dá?',
         answer:
-          'Até 10% OFF, segundo a parceria. Em 26/11/2026, com todos os itens em estoque já remarcados na Black Friday / November Glow, o código tirou mais 5% na sacola: o Mousse caiu de R$ 101,92 para R$ 96,82 e o Kit Iniciante de R$ 98,18 para R$ 93,27. Em teste anterior fora dessa campanha, tirou 10% num kit com 20% da loja (de R$ 237,60 para R$ 213,84).',
+          'Até 10% OFF, segundo a parceria. No nosso teste, o Body Splash Amalfi Sunset em promoção caiu de R$ 69,93 para R$ 66,43 com o código.',
       },
       {
         question: 'O cupom SKEMCASACOMCECILIA vale para todos os produtos da Skelt?',
@@ -3518,17 +3560,17 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Existe cupom Skelt de 15%?',
         answer:
-          'Com código, o desconto que testamos é o do SKEMCASACOMCECILIA: até 10% OFF em todo o site, somando com as promoções e com o desconto do Pix anunciado pela loja (5% fora de campanha e 10% na Black Friday).',
+          'Com código, o desconto que testamos é o do SKEMCASACOMCECILIA: até 10% OFF em todo o site, somando com as promoções e com o desconto do Pix anunciado pela loja.',
       },
       {
         question: 'O cupom soma com produtos em promoção?',
         answer:
-          'Sim. Em 26/11/2026, na Black Friday / November Glow, o SKEMCASACOMCECILIA tirou 5% extras sobre os preços já remarcados: o Mousse caiu de R$ 101,92 para R$ 96,82, o Kit Iniciante de R$ 98,18 para R$ 93,27 e o Trio Exotic Trip de R$ 253,04 para R$ 240,39.',
+          'Sim. O SKEMCASACOMCECILIA deu 5% de desconto adicional no Body Splash Amalfi Sunset que já estava em promoção.',
       },
       {
         question: 'O cupom SKEMCASACOMCECILIA soma com o desconto do Pix?',
         answer:
-          'O cupom vale em todas as formas de pagamento. Em 21/10/2026, quando o Pix era de 5%, os dois descontos somaram; na Black Friday, a Skelt anuncia 10% no Pix na etapa de pagamento (fora da sacola testada em 26/11/2026), então confira o total antes de concluir.',
+          'O cupom vale pagando no Pix. Confira o valor do desconto no checkout, na etapa de pagamento.',
       },
       {
         question: 'O SKEMCASACOMCECILIA vale na primeira compra? Soma com o PRIMEIRA5?',
@@ -3568,7 +3610,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'A Skelt tem frete grátis?',
         answer:
-          'Sim. Pela política de frete da loja, é grátis sem valor mínimo no Sul, no Sudeste e no Centro-Oeste e a partir de R$ 199 no Norte e no Nordeste, sobre o valor final do pedido. Na Black Friday, a vitrine anuncia frete grátis a partir de R$ 180; informe o CEP na sacola para conferir a regra aplicada ao seu endereço.',
+          'A Skelt mostra a condição na sacola após você informar o CEP. No nosso teste, a entrega selecionada para o CEP 01001-000 custava R$ 10,59 num pedido de R$ 66,43 em produtos.',
       },
       {
         question: 'O que fazer se o cupom SKEMCASACOMCECILIA não funcionar?',
@@ -3583,7 +3625,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom Skelt vale na Black Friday?',
         answer:
-          'Vale. Em 26/11/2026, com a Black Friday e a November Glow no ar, o SKEMCASACOMCECILIA tirou mais 5% sobre os avulsos e kits já remarcados; a loja anuncia 10% no Pix na etapa de pagamento, então confira o total e eventual brinde antes de concluir.',
+          'Vale enquanto as condições da parceria estiverem vigentes. Confira na sacola o desconto sobre o preço promocional e as regras de cada brinde antes de concluir.',
       },
       {
         question: 'Comprar com o cupom apoia o Em Casa com Cecília?',
@@ -3663,7 +3705,7 @@ const STORE_COUPONS: Coupon[] = [
     hubCard: 'destaque',
     shortDescription: 'todo o site Bagaggio, com todas as formas de pagamento',
     longDescription:
-      'O cupom Bagaggio CECILIA10 dá 10% OFF em malas, mochilas e acessórios no site oficial, para quem compra pela primeira vez e para quem já é cliente, soma com as promoções, o Outlet e os 5% do Pix, e vale em todas as formas de pagamento. Testado em mala, conjunto e mochila.',
+      'O cupom Bagaggio CECILIA10 dá 10% OFF em malas, mochilas e acessórios no site oficial, para quem compra pela primeira vez e para quem já é cliente, soma com as promoções, o Outlet e os 5% do Pix, e vale em todas as formas de pagamento. Testado numa mala de bordo Detroit.',
     metaTitle: 'Cupom Bagaggio: 10% OFF em tudo com CECILIA10',
     metaTitleMonth: true,
     metaDescription:
@@ -3683,10 +3725,10 @@ const STORE_COUPONS: Coupon[] = [
     paymentPerks: [
       'Até 6x sem juros no cartão com parcela mínima de R$ 50, ou até 10x sem juros com parcela mínima de R$ 200',
     ],
-    lastVerified: '2026-11-22',
-    testedAt: '2026-11-22',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Aplicamos o CECILIA10 numa mala de bordo Detroit, de R$ 379,90 por R$ 249,90, e o total caiu para R$ 224,91, com R$ 24,99 de desconto; no Pix, a loja tirou mais 5% depois do código, para R$ 213,66. O código também deu 10% num conjunto de malas Malta P e M e numa mochila Explore. A mala Downtown do print saiu de R$ 179,90 para R$ 161,91. No resumo do pedido, o desconto aparece como "Cupom UGC".',
+      'O CECILIA10 tirou R$ 24,99 da mala de bordo Detroit preta, já em promoção. O subtotal caiu de R$ 249,90 para R$ 224,91 antes da entrega.',
     codeInstructions: [
       'Copie o código CECILIA10 no card acima.',
       'Acesse o site oficial da Bagaggio pelo botão indicado e coloque os produtos no carrinho.',
@@ -3709,12 +3751,12 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com produtos em promoção?',
         answer:
-          'Sim. Em 22/11/2026, a mala de bordo Detroit em oferta passou de R$ 249,90 para R$ 224,91 com o CECILIA10 (-R$ 24,99) e para R$ 213,66 no Pix.',
+          'Sim. No carrinho, a mala de bordo Detroit em oferta passou de R$ 249,90 para R$ 224,91 com o CECILIA10.',
       },
       {
         question: 'O cupom CECILIA10 soma com o desconto do Pix?',
         answer:
-          'Sim. O cupom entra primeiro e os 5% do Pix saem depois: em 22/11/2026, a mala Detroit em oferta passou de R$ 249,90 para R$ 224,91 com o CECILIA10 e para R$ 213,66 no Pix.',
+          'Sim. O cupom entra primeiro, e o desconto do Pix é calculado sobre o valor já com o cupom. Confira o total ao escolher a forma de pagamento.',
       },
       {
         question: 'O CECILIA10 soma com outra promoção que pede cupom?',
@@ -3734,7 +3776,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Existe cupom Bagaggio de 15% ou 20%?',
         answer:
-          'Com código, o desconto que testamos é o do CECILIA10: 10% no site oficial, inclusive no Outlet. Não testamos os códigos de 15% ou 20% que aparecem em sites de cupom. O CECILIA10 soma com as promoções e, no Pix, com os 5% da loja: no teste, os 10% entraram sobre uma mala de bordo com desconto, e o Pix tirou mais 5%.',
+          'Com código, o desconto que testamos é o do CECILIA10: 10% no site oficial, inclusive no Outlet. Não testamos os códigos de 15% ou 20% que aparecem em sites de cupom. O CECILIA10 soma com as promoções e com o desconto do Pix. Na sacola, os 10% entraram sobre uma mala de bordo já em promoção.',
       },
       {
         question: 'O CECILIA10 é cupom de influenciadora?',
@@ -3875,10 +3917,10 @@ const STORE_COUPONS: Coupon[] = [
       { benefit: 'promocoes', stacks: 'depende', condition: 'Entra sobre o preço promocional e sobre a escada da Black Week; não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva' },
       { benefit: 'pix', stacks: 'sim', condition: 'Soma com o desconto do Pix, quando a loja oferece; o percentual aparece na hora do pagamento' },
     ],
-    lastVerified: '2026-11-28',
-    testedAt: '2026-11-28',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Montamos três carrinhos no site oficial. Num Sutiã Comfort Up de R$ 189,90, a escada da campanha tirou 30% (R$ 56,97) e o total foi a R$ 132,93; o MAUAD tirou mais R$ 13,29, e o checkout fechou em R$ 119,64, com frete grátis para São Paulo e para Salvador. No Kit Comfort Up com a Calcinha Biquíni Segunda Pele, de R$ 167,86 depois da escada, o MAUAD tirou R$ 16,78 e o total foi a R$ 151,08. Com dois Sutiãs Comfort Up, a R$ 265,86 depois da escada, o Protetor de Silicone Ultrafino entrou de brinde; com o MAUAD, o total caiu para R$ 239,28 e o brinde saiu: o mínimo de R$ 249,90 do brinde conta depois do cupom.',
+      'Aplicamos o MAUAD num Sutiã Comfort Up que estava a R$ 189,90 no carrinho, já com o desconto do site: o cupom tirou R$ 18,99 e o total caiu para R$ 170,91, os 10%.',
     codeInstructions: [
       'Copie o código MAUAD no card acima.',
       'Acesse o site oficial da Toda Up pelo botão indicado e coloque os produtos no carrinho.',
@@ -3911,7 +3953,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com produtos em promoção?',
         answer:
-          'Sim. Em 23/11/2026, na Black Week, a Fita Up de R$ 116,90 caiu para R$ 87,68 com os 25% da campanha e para R$ 78,92 com os 10% do MAUAD sobre o que sobrou.',
+          'Sim. No nosso teste, o Sutiã Comfort Up já estava com desconto do site no carrinho, a R$ 189,90, e caiu para R$ 170,91 com os 10% do MAUAD.',
       },
       {
         question: 'O cupom MAUAD está funcionando hoje?',
@@ -3921,7 +3963,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O MAUAD dá 15% na Toda Up?',
         answer:
-          'Hoje, dá 10%: no teste de novembro, o checkout mostrou 10%. Em alguns dias de campanha a loja já deu um percentual maior com o código; o que vale é a linha MAUAD no resumo do pedido, antes de pagar.',
+          'Hoje, dá 10%: no nosso teste, o carrinho mostrou 10%. Em alguns dias de campanha a loja já deu um percentual maior com o código; o que vale é a linha MAUAD no resumo do pedido, antes de pagar.',
       },
       {
         question: 'Os cupons MARESSA e BEARAMOS dão 25% e 15% na Toda Up?',
@@ -3956,7 +3998,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom Toda Up vale na Black Friday?',
         answer:
-          'Vale. No teste de novembro, a escada da Black Week entrou primeiro e o MAUAD tirou mais 10% do que sobrou. Ele só não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.',
+          'Vale. No nosso teste na campanha, a escada da Black Week entrou primeiro e o MAUAD tirou mais 10% do que sobrou. Ele só não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.',
       },
       {
         question: 'Comprar com o cupom apoia o Em Casa com Cecília?',
@@ -4062,10 +4104,10 @@ const STORE_COUPONS: Coupon[] = [
         publishedAt: '2026-11-03',
       },
     ],
-    lastVerified: '2026-11-22',
-    testedAt: '2026-11-22',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'No checkout da Clean Friday, com o Hidratante Facial Antioleosidade a R$ 27,00 e o Ultra Sérum Vitamina C a R$ 41,40, o S-EMCASACOMCECILIA tirou R$ 3,42 dos R$ 68,40, 5% do pedido, e o total caiu para R$ 64,98: os 5% entraram sobre os preços já reduzidos. Em testes anteriores, o código deu 5% em 11 kits e 13 produtos avulsos, e o frete grátis a partir de R$ 99 contou depois do desconto: o Trio Body Splashes saiu a R$ 99,50 sem o código, com frete grátis, e a R$ 105,41 com ele, com R$ 10,88 de frete.',
+      'Testamos o S-EMCASACOMCECILIA no Hidratante Facial Antioleosidade. O código deu R$ 1,35 de desconto sobre R$ 27,00 e o total ficou em R$ 25,65 antes do frete.',
     codeInstructions: [
       'Copie o código S-EMCASACOMCECILIA no card acima.',
       'Acesse o site oficial da Simple Organic pelo botão indicado: ele abre a loja com o cupom aplicado. Depois, coloque os produtos no carrinho.',
@@ -4098,7 +4140,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com produtos em promoção?',
         answer:
-          'Sim. Em 22/11/2026, na Clean Friday, o Hidratante Facial Antioleosidade (R$ 27,00) e o Ultra Sérum Vitamina C (R$ 41,40) caíram de R$ 68,40 para R$ 64,98 com o S-EMCASACOMCECILIA, 5% sobre os preços já reduzidos.',
+          'Sim, nos produtos elegíveis em promoção. No teste de 01/12/2026, o Hidratante Facial Antioleosidade passou de R$ 27,00 para R$ 25,65 com o cupom.',
       },
       {
         question: 'O cupom S-EMCASACOMCECILIA está funcionando hoje?',
@@ -4133,7 +4175,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom Simple Organic vale na Black Friday?',
         answer:
-          'Vale. O cupom Simple Organic S-EMCASACOMCECILIA dá 5% OFF e, no nosso teste, entrou em itens com preço da Clean Friday, a campanha da loja. Confira a linha do cupom no carrinho.',
+          'O S-EMCASACOMCECILIA dá 5% nos produtos elegíveis. Durante a Clean Friday, confira o desconto no resumo do pedido.',
       },
       {
         question: 'Comprar com o cupom apoia o Em Casa com Cecília?',
@@ -4168,7 +4210,7 @@ const STORE_COUPONS: Coupon[] = [
     hubCategory: 'alimentacao',
     shortDescription: 'todo o site HolyFoods, inclusive nos produtos em promoção',
     longDescription:
-      'O cupom HolyFoods EMCASA dá 15% OFF em todo o site, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços já reduzidos da loja. No nosso teste na Black da Holy, dois Projetos 21 Dias com 30% da campanha caíram de R$ 205,80 para R$ 174,93.',
+      'O cupom HolyFoods EMCASA dá 15% OFF em todo o site, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços já reduzidos da loja. No pedido de 23 itens testado no checkout oficial, o subtotal de R$ 702,17 passou para R$ 596,84.',
     metaTitle: 'Cupom HolyFoods: 15% OFF com o código EMCASA',
     metaTitleMonth: true,
     metaDescription:
@@ -4181,17 +4223,17 @@ const STORE_COUPONS: Coupon[] = [
     combinable: 'Soma com as promoções do site, inclusive com os 30% da Black da Holy, e vale no Pix e no cartão',
     stacking: [
       { benefit: 'promocoes', stacks: 'sim', condition: 'Os 15% entram sobre os produtos que já estão com desconto da loja' },
-      { benefit: 'pix', stacks: 'sim', condition: 'O EMCASA vale no pagamento por Pix; na consulta mais recente, a loja não dava desconto extra no Pix' },
+      { benefit: 'pix', stacks: 'sim', condition: 'O EMCASA vale no Pix. Confira no resumo as condições do pagamento e da campanha' },
       { benefit: 'frete', stacks: 'depende', condition: 'Grátis a partir de R$ 199 em SP, de R$ 249 no RJ, em MG, no DF e no PR e de R$ 289 em GO, SC, ES e RS; nos outros estados, pelo CEP' },
     ],
     paymentPerks: [
       'Até 3x sem juros no cartão',
       'Pix ou cartão de crédito',
     ],
-    lastVerified: '2026-11-22',
-    testedAt: '2026-11-22',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Com a Black da Holy no ar, aplicamos o EMCASA em dois Projetos 21 Dias, R$ 205,80 já com os 30% da campanha: o cupom tirou R$ 30,87 e o total caiu para R$ 174,93, os 15% inteiros por cima do preço da Black. Em 12/11/2026, o checkout abriu com um cupom de campanha da própria loja no campo, e foi preciso removê-lo para colocar o EMCASA; no teste mais recente, o campo veio vazio. Em 05/11/2026, num carrinho de R$ 69,79 com um Pack Sopa da Vovó e duas Sopas Detox, todos já com desconto da loja, o cupom tirou R$ 10,47 e o total caiu para R$ 59,32: os 15% inteiros sobre o preço promocional.',
+      'Em 01/12/2026, o EMCASA foi aceito no checkout oficial da HolyFoods em uma sacola de 23 itens. O pedido incluía os kits Jantar Premium e Almoço Proteico, o Projeto 21 Dias, risotos, massas e sopa. O cupom tirou R$ 105,33 (15%) do subtotal de R$ 702,17 e o resumo mostrou R$ 596,84 de total.',
     codeInstructions: [
       'Copie o código EMCASA no card acima.',
       'Acesse o site oficial da HolyFoods pelo botão indicado, coloque os produtos no carrinho e clique em "Finalizar compra".',
@@ -4269,7 +4311,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com os produtos em promoção?',
         answer:
-          'Sim. Em 22/11/2026, na Black da Holy, dois Projetos 21 Dias já com 30% da loja caíram de R$ 205,80 para R$ 174,93 com o EMCASA.',
+          'Sim. No checkout de 01/12/2026, o EMCASA deu R$ 105,33 de desconto no pedido de R$ 702,17, que incluía kits e avulsos em promoção. O total ficou em R$ 596,84.',
       },
       {
         question: 'Onde coloco o cupom na HolyFoods?',
@@ -4329,7 +4371,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom HolyFoods vale na Black Friday?',
         answer:
-          'Vale. O cupom HolyFoods EMCASA dá 15% OFF e somou com a Black da loja nos nossos testes: o desconto entrou sobre o preço que já tinha os 30% da campanha.',
+          'Na Black da Holy, o EMCASA somou com os preços promocionais no checkout oficial em 01/12/2026. A sacola de 23 itens passou de R$ 702,17 para R$ 596,84.',
       },
       {
         question: 'Comprar com o cupom apoia o Em Casa com Cecília?',
@@ -4389,10 +4431,10 @@ const STORE_COUPONS: Coupon[] = [
     paymentPerks: [
       'Até 3x sem juros no cartão, com parcela mínima de R$ 80',
     ],
-    lastVerified: '2026-11-12',
-    testedAt: '2026-11-12',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Aplicamos o EMCASA numa sacola com uma Cama Suspensa Cansei de Ser Gato a preço cheio, R$ 319,99: o cupom tirou R$ 32,00 e o total caiu para R$ 287,99, os 10%. Em 11/11/2026, numa sacola com uma ração Golden de R$ 22,99 e dois itens em promoção da Royal Canin, um sachê por R$ 9,90 (de R$ 10,99) e uma ração Maxi 12 kg por R$ 279,99 (de R$ 349,99), a Golden caiu para R$ 20,69; o sachê ficou com os 10% sobre o preço cheio, R$ 9,89; e a ração Maxi manteve os 20% da promoção.',
+      'Aplicamos o EMCASA numa sacola com uma Cama Suspensa Cansei de Ser Gato Preta de Janela a preço cheio, R$ 319,99: o total de descontos foi de R$ 32,00 e o total caiu para R$ 287,99, os 10%.',
     codeInstructions: [
       'Copie o código EMCASA no card acima.',
       'Entre na Petz pelo botão desta página e coloque os produtos na sacola. O botão abre a loja da Cecília na Petz (petz.com.br/parceiro/emcasa), mas não aplica o EMCASA sozinho; os preços 10% menores que aparecem nos produtos são os de assinante.',
@@ -4416,12 +4458,12 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com os produtos em promoção?',
         answer:
-          'Não. Em 11/11/2026, um sachê em promoção por R$ 9,90 (de R$ 10,99) ficou com os 10% sobre o preço cheio, R$ 9,89, e uma ração com 20% OFF manteve o preço da promoção, R$ 279,99. Nos dois casos, a sacola ficou com o desconto maior.',
+          'Não. No nosso teste, um sachê em promoção por R$ 9,90 (de R$ 10,99) ficou com os 10% sobre o preço cheio, R$ 9,89, e uma ração com 20% OFF manteve o preço da promoção, R$ 279,99. Nos dois casos, a sacola ficou com o desconto maior.',
       },
       {
         question: 'O cupom soma com o desconto do Retire na Loja?',
         answer:
-          'Sim. A Petz dá 5% OFF para retirar o pedido na loja em compras acima de R$ 199, no Centro-Oeste, no Sul e no Sudeste, e esse desconto incide sobre o valor já com o EMCASA. Em 11/11/2026, duas rações de R$ 189,99 (R$ 379,98) caíram para R$ 341,98 com o cupom e para R$ 324,88 com o cupom e a retirada: 14,5% no total.',
+          'Sim. A Petz dá 5% OFF para retirar o pedido na loja em compras acima de R$ 199, no Centro-Oeste, no Sul e no Sudeste, e esse desconto incide sobre o valor já com o EMCASA. No nosso teste, duas rações de R$ 189,99 (R$ 379,98) caíram para R$ 341,98 com o cupom e para R$ 324,88 com o cupom e a retirada: 14,5% no total.',
       },
       {
         question: 'Existe cupom Petz de 15%?',
@@ -4540,10 +4582,10 @@ const STORE_COUPONS: Coupon[] = [
     paymentPerks: [
       'Até 10x sem juros no cartão, com parcela mínima de R$ 20',
     ],
-    lastVerified: '2026-11-22',
-    testedAt: '2026-11-22',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Na Black Prohall, o CECILIAMC tirou R$ 19,57 de um carrinho de R$ 279,70, com o kit Force Hair, o Burix One e o Select One em promoção, e o total caiu para R$ 260,13. Em 12/11/2026, num carrinho de quatro itens com o kit Shampoo + Condicionador Absolut One em promoção, de R$ 149,90 por R$ 89,90, o código tirou R$ 26,64 dos R$ 380,70 e o total ficou em R$ 354,06; no mesmo dia, o Force Hair foi de R$ 264,90 para R$ 246,36, e o Kit Completo Absolut One, de R$ 349,90 para R$ 325,41.',
+      'Aplicamos o CECILIAMC num carrinho de R$ 179,80, com o Kit 3 Tônico Capilar Force Hair de 120 ml e o Kit 3 Suplementos em Cápsulas: o código tirou R$ 12,58 e o total caiu para R$ 167,22.',
     aboutBrand:
       'A Prohall é uma marca brasileira de produtos para cabelo, fundada em 2017 em Lençóis Paulista (SP), com escovas antifrizz, shampoos, condicionadores, máscaras, óleos, séruns e finalizadores vendidos no site oficial. O cupom CECILIAMC é o benefício da parceria para quem acompanha o Em Casa com Cecília e dá até 10% OFF no site oficial e no aplicativo, com qualquer forma de pagamento e também sobre os produtos em promoção. O resumo da compra mostra o valor antes de finalizar.',
     faqs: [
@@ -4555,7 +4597,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Quanto de desconto o cupom CECILIAMC dá?',
         answer:
-          'Até 10% OFF, segundo a parceria. No teste de 22/11/2026, o CECILIAMC deu 7% e o carrinho passou de R$ 279,70 para R$ 260,13. O resumo da compra mostra o valor assim que o código é aceito.',
+          'Até 10% OFF, segundo a parceria. No nosso teste, o CECILIAMC deu 7% e o carrinho passou de R$ 179,80 para R$ 167,22. O resumo da compra mostra o valor assim que o código é aceito.',
       },
       {
         question: 'O cupom CECILIAMC vale no Pix, no cartão e em outras formas de pagamento?',
@@ -4723,10 +4765,10 @@ const STORE_COUPONS: Coupon[] = [
     paymentPerks: [
       'Até 3x sem juros no cartão; de 4x a 12x, com juros da operadora',
     ],
-    lastVerified: '2026-11-23',
-    testedAt: '2026-11-23',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'No checkout seguro da loja (seguro.lojalaganexa.com.br), aplicamos o CECILIA nos dois kits que a página de regras marca como não cumulativos com cupom. Só com o Kit 2 Brigadeiro de Colher, o total foi de R$ 83,99 para R$ 75,59; com o Kit 2 Doce de Leite Zero 400g junto, de R$ 211,98 para R$ 190,78, os 10%. O produto surpresa que a loja dá acima de R$ 180 entrou no pedido, contado depois do cupom. Num teste anterior, com quatro itens em promoção, o CECILIA tirou R$ 26,44 de R$ 264,40.',
+      'No checkout seguro da loja (seguro.lojalaganexa.com.br), aplicamos o CECILIA num carrinho com o Kit 2 Brigadeiro de Colher, a R$ 83,99, e o Kit 3 Doce de Leite, a R$ 119,99, os dois em promoção: o cupom tirou R$ 20,40 dos R$ 203,98 e o total caiu para R$ 183,58, os 10%. O checkout avisava que a promoção em dobro não vale com cupom e que, com ele, o pedido sai sem o presente.',
     codeInstructions: [
       'Copie o código CECILIA no card acima.',
       'Monte o carrinho no site oficial da La Ganexa e clique em "Finalizar a compra".',
@@ -4843,7 +4885,7 @@ const STORE_COUPONS: Coupon[] = [
     hubCategory: 'moda',
     shortDescription: 'todo o site e o app da BAW Clothing, com todas as formas de pagamento',
     longDescription:
-      'O cupom BAW Clothing BAWEMCASACOMCECILIA dá 10% OFF em todo o site e no aplicativo, para quem compra pela primeira vez e para quem já é cliente. Na primeira compra, é o mesmo desconto do FIRSTBAW, o cupom de primeira compra da loja. Soma com as promoções e com os 5% do Pix, em qualquer forma de pagamento.',
+      'O cupom BAW Clothing BAWEMCASACOMCECILIA dá 10% OFF em todo o site e no aplicativo, para quem compra pela primeira vez e para quem já é cliente. Na primeira compra, compare a oferta da parceria com o FIRSTBAW no carrinho. Soma com as promoções e com os 5% do Pix, em qualquer forma de pagamento.',
     metaTitle: 'Cupom BAW: 10% OFF com BAWEMCASACOMCECILIA',
     metaTitleMonth: true,
     metaDescription:
@@ -4855,7 +4897,7 @@ const STORE_COUPONS: Coupon[] = [
     combinable:
       'Soma com as promoções vigentes do site e com os 5% de desconto do Pix, e vale com todas as formas de pagamento e no aplicativo; o frete grátis depende do valor do pedido, não do cupom',
     stacking: [
-      { benefit: 'promocoes', stacks: 'sim', condition: 'Soma com as promoções: no teste, o código entrou junto com o "pague 3, leve 4" da Black Week' },
+      { benefit: 'promocoes', stacks: 'sim', condition: 'O código entrou sobre o preço promocional da camiseta testada' },
       { benefit: 'pix', stacks: 'sim', condition: 'No Pix, a loja dá 5% de desconto, que soma com o código' },
       { benefit: 'frete', stacks: 'depende', condition: 'Grátis a partir de R$ 399, segundo o aviso do site; abaixo disso, o frete sai pelo CEP, à parte do cupom' },
     ],
@@ -4863,10 +4905,10 @@ const STORE_COUPONS: Coupon[] = [
       'Até 10x sem juros no cartão, com parcela mínima de R$ 50',
       'Programa de fidelidade BAWPOINTS, com pontos e cashback para quem se cadastra no site',
     ],
-    lastVerified: '2026-11-25',
-    testedAt: '2026-11-25',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Na Black Week, com três camisetas BR Regular em promoção, o BAWEMCASACOMCECILIA tirou R$ 22,70 dos R$ 227,00 e o total caiu para R$ 204,30. Com a quarta camiseta, o "pague 3, leve 4" da loja entrou junto com o código: as quatro, que somavam R$ 306,00 na vitrine, saíram por R$ 213,30. O frete, calculado pelo CEP, ficou de fora do desconto. Em 17/11/2026, o BAWEMCASACOMCECILIA e o FIRSTBAW, o cupom de primeira compra da própria BAW, deram o mesmo desconto no mesmo carrinho, no aplicativo e no site. No site, com a Camiseta Regular Logo e a Camiseta Regular Pima, os dois tiraram R$ 20,80 de R$ 208,00, e o total ficou em R$ 187,20.',
+      'Testamos o BAWEMCASACOMCECILIA na Camiseta Oversized BawEnt Circuit Preto Stoned, tamanho M. O subtotal de R$ 149,00 caiu para R$ 111,75. A linha Cupom mostrou R$ 37,25 de desconto, equivalente a 25% naquele carrinho.',
     codeInstructions: [
       'Copie o código BAWEMCASACOMCECILIA no card acima.',
       'Acesse o site oficial da BAW Clothing pelo botão indicado, escolha o tamanho de cada peça e coloque no carrinho.',
@@ -4884,7 +4926,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Quanto de desconto o cupom BAWEMCASACOMCECILIA dá?',
         answer:
-          '10% OFF em todo o site e no aplicativo da BAW Clothing. No nosso teste, o cupom tirou R$ 22,70 de um carrinho de R$ 227,00, e o resumo mostrou o valor na linha Cupom.',
+          'O desconto da parceria é de 10%. No carrinho testado, a linha Cupom mostrou R$ 37,25 de desconto sobre R$ 149,00. Confira o valor aplicado ao seu item.',
       },
       {
         question: 'O cupom BAWEMCASACOMCECILIA soma com o desconto do Pix?',
@@ -4894,7 +4936,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom BAW vale na primeira compra? É melhor que o FIRSTBAW?',
         answer:
-          'Vale, e o desconto é o mesmo. No nosso teste, o BAWEMCASACOMCECILIA e o FIRSTBAW, o cupom de primeira compra da própria BAW, deram o mesmo desconto no mesmo carrinho, no aplicativo e no site: no site, R$ 20,80 de um carrinho de R$ 208,00, com qualquer um dos dois. A diferença é que o BAWEMCASACOMCECILIA vale também para quem já comprou na loja.',
+          'Vale. O BAWEMCASACOMCECILIA também está disponível para quem já comprou na loja. Na primeira compra, o FIRSTBAW é a opção própria da BAW. Compare os valores no resumo do carrinho.',
       },
       {
         question: 'Qual cupom BAW vale para quem já é cliente?',
@@ -4909,7 +4951,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com produtos em promoção?',
         answer:
-          'Sim. No nosso teste, na Black Week, o cupom tirou R$ 22,70 de três camisetas em promoção que somavam R$ 227,00. Com a quarta camiseta, ele somou com o "pague 3, leve 4" da loja, e as quatro saíram por R$ 213,30.',
+          'Sim. No nosso teste, a Camiseta Oversized BawEnt Circuit em promoção caiu de R$ 149,00 para R$ 111,75.',
       },
       {
         question: 'O cupom BAWEMCASACOMCECILIA está funcionando hoje?',
@@ -4929,17 +4971,17 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Tem cupom BAW Clothing na Black Friday?',
         answer:
-          'Tem. O cupom BAW Clothing BAWEMCASACOMCECILIA dá 10% OFF no site oficial, em todas as formas de pagamento, e é o mesmo código do resto do ano. Na Black Friday, a BAW anuncia peças com até 80% OFF, e os 10% do código somam com a campanha.',
+          'Tem. O cupom BAW Clothing BAWEMCASACOMCECILIA dá 10% OFF no site oficial, em todas as formas de pagamento, e é o mesmo código do resto do ano. Confira as condições de cada campanha na sacola.',
       },
       {
         question: 'O cupom BAW Clothing vale na Black Friday?',
         answer:
-          'Vale. No nosso teste, em novembro, os 10% entraram nas camisetas em promoção da Black Week e somaram com o "pague 3, leve 4" da loja. Confira a linha Cupom no resumo antes de pagar.',
+          'Vale enquanto as condições da parceria estiverem vigentes. Confira a linha Cupom no resumo antes de pagar.',
       },
       {
         question: 'O cupom dá frete grátis?',
         answer:
-          'O cupom não dá frete grátis: o site anuncia frete grátis a partir de R$ 399, e abaixo disso o frete e o prazo saem no carrinho pelo CEP. No nosso teste, com um carrinho abaixo desse valor e um CEP da cidade de São Paulo, o frete foi de R$ 10,62, com entrega em até 4 dias úteis.',
+          'O cupom não dá frete grátis: o site anuncia frete grátis a partir de R$ 399, e abaixo disso o frete e o prazo saem no carrinho pelo CEP.',
       },
       {
         question: 'Como funciona a troca na BAW Clothing?',
@@ -5053,10 +5095,10 @@ const STORE_COUPONS: Coupon[] = [
         publishedAt: '2026-11-16',
       },
     ],
-    lastVerified: '2026-11-22',
-    testedAt: '2026-11-22',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'No checkout seguro.lamazonie.com.br, com a oferta de Black Friday do Sérum para crescimento de Cílios e Sobrancelhas com protetor de brinde, de R$ 159,00, o CECILIA tirou R$ 7,95 e o total caiu para R$ 151,05, 5% do pedido. No teste anterior, os 5% também entraram sobre o Kit 2 Protetores Solares de Tratamento FPS 99 em promoção, de R$ 278,00 por R$ 249,00.',
+      'No checkout seguro.lamazonie.com.br, aplicamos o CECILIA num carrinho de R$ 288,00, com o Sérum para crescimento de Cílios e Sobrancelhas, de R$ 159,00, e o Desodorante Clareador sem Alumínio, de R$ 129,00: o cupom tirou R$ 14,40, 5% do pedido, e o total caiu para R$ 273,60. Os dois brindes do carrinho continuaram no pedido.',
     codeInstructions: [
       'Copie o código CECILIA no card acima.',
       "Acesse o site oficial da L'Amazonie pelo botão indicado, coloque os produtos no carrinho e clique em Finalizar compra.",
@@ -5112,7 +5154,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: "O cupom L'Amazonie vale na Black Friday?",
         answer:
-          'Vale. No nosso teste, em novembro, os 5% entraram num kit que já estava em promoção. Confira a linha Descontos no resumo antes de pagar.',
+          'Vale. No nosso teste, os 5% entraram num kit que já estava em promoção. Confira a linha Descontos no resumo antes de pagar.',
       },
       {
         question: 'O cupom dá frete grátis?',
@@ -5228,10 +5270,10 @@ const STORE_COUPONS: Coupon[] = [
         publishedAt: '2026-11-18',
       },
     ],
-    lastVerified: '2026-11-22',
-    testedAt: '2026-11-22',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Num carrinho com 3 unidades da Fórmula Brain+ 30 dias, de R$ 69,90 cada, o Leve 3, Pague 2 tirou R$ 69,90 dos R$ 209,70, e o EMCASA tirou mais R$ 13,98 dos R$ 139,80: o total caiu para R$ 125,82, e os 10% entraram depois da promoção, mesmo com os 3 produtos iguais. Num teste anterior, com a Capilar Nutri - 30 dias pelo preço cheio de R$ 49,90 e a Fórmula Mov Nutri - 30 dias em promoção, de R$ 149,00 por R$ 69,90, o código tirou R$ 11,98 dos R$ 119,80 e o total caiu para R$ 107,82.',
+      'Aplicamos o EMCASA na Fórmula Brain+ 30 dias, em promoção por R$ 59,90: o cupom tirou R$ 8,99 e o total caiu para R$ 50,92, 15% naquele carrinho, mais do que os 10% do código.',
     codeInstructions: [
       'Copie o código EMCASA no card acima.',
       'Acesse o site oficial da Rituária pelo botão indicado, coloque os produtos no carrinho e siga para o checkout.',
@@ -5302,7 +5344,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom Rituária vale na Black Friday?',
         answer:
-          'Vale. No nosso teste, em novembro, os 10% entraram em fórmulas que já estavam em promoção. Confira a linha Descontos no resumo antes de pagar.',
+          'Vale. No nosso teste, os 10% entraram em fórmulas que já estavam em promoção. Confira a linha Descontos no resumo antes de pagar.',
       },
       {
         question: 'O cupom dá frete grátis?',
@@ -5360,7 +5402,7 @@ const STORE_COUPONS: Coupon[] = [
     hubCard: 'reduzido',
     shortDescription: 'todo o site da Adaptogen, inclusive os produtos em promoção',
     longDescription:
-      'O cupom Adaptogen CECILIA dá 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços em promoção: no nosso teste, os 10% entraram em cima dos preços da Black Friday da loja. Vale em todas as formas de pagamento.',
+      'O cupom Adaptogen CECILIA dá 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços em promoção: no nosso teste, os 10% entraram sobre o preço promocional da Creatina Flavor. Vale em todas as formas de pagamento.',
     metaTitle: 'Cupom Adaptogen: 10% OFF com CECILIA',
     metaTitleMonth: true,
     metaDescription:
@@ -5372,7 +5414,7 @@ const STORE_COUPONS: Coupon[] = [
       'Frete grátis acima de R$ 199 no Sudeste, de R$ 249 no Sul e no Centro-Oeste, de R$ 399 no Nordeste e de R$ 599 no Norte, segundo a política de entrega da loja; abaixo disso, frete e prazo saem no checkout pelo CEP',
     combinable: 'Soma com as promoções vigentes do site e vale com todas as formas de pagamento',
     stacking: [
-      { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço promocional: no teste, os 10% entraram na creatina e no whey com os preços da Black Friday' },
+      { benefit: 'promocoes', stacks: 'sim', condition: 'Os 10% entraram sobre o preço promocional da Creatina Flavor no checkout' },
       { benefit: 'pix', stacks: 'sim', condition: 'No Pix e no boleto, a loja dá 5% de desconto, que soma com o código' },
       { benefit: 'frete', stacks: 'depende', condition: 'Grátis acima de R$ 199 no Sudeste, de R$ 249 no Sul e no Centro-Oeste, de R$ 399 no Nordeste e de R$ 599 no Norte' },
     ],
@@ -5421,10 +5463,10 @@ const STORE_COUPONS: Coupon[] = [
         publishedAt: '2026-11-18',
       },
     ],
-    lastVerified: '2026-11-22',
-    testedAt: '2026-11-22',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Num carrinho com a Creatina Flavor 300 g na Black Friday, de R$ 115,00 por R$ 97,75, o CECILIA tirou R$ 9,78 e o total caiu para R$ 87,97: os 10% entraram por cima do preço promocional. Num teste anterior, com o HIT Protein Bag 900 g, de R$ 173,15 por R$ 147,18, no mesmo carrinho da creatina, os R$ 244,93 ganharam R$ 24,49 de desconto, e o total ficou em R$ 220,44. Os três wheys de 900 g também passaram pelo carrinho com o código: Tasty Iso por R$ 352,59, Tasty Whey 3W por R$ 243,20 e Gold Whey por R$ 201,12.',
+      'A Creatina Flavor 300 g, sabor Limonada, estava em promoção por R$ 92,00. Aplicamos o CECILIA e o checkout mostrou R$ 9,20 de desconto, com subtotal final de R$ 82,80 antes da entrega.',
     codeInstructions: [
       'Copie o código CECILIA no card acima.',
       'Acesse o site oficial da Adaptogen pelo botão indicado, coloque os produtos na sacola e clique em Finalizar Compra.',
@@ -5442,7 +5484,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Quanto de desconto o cupom CECILIA dá na Adaptogen?',
         answer:
-          '10% OFF nos produtos do site oficial. Em 22/11/2026, na Creatina Flavor 300 g em oferta de R$ 115,00 por R$ 97,75, o CECILIA tirou R$ 9,78 e fechou em R$ 87,97, mostrado na linha Cupom.',
+          '10% OFF nos produtos do site oficial. No nosso teste, a Creatina Flavor de 300 g em promoção saiu de R$ 92,00 por R$ 82,80 com o código.',
       },
       {
         question: 'Existe cupom Adaptogen de 20%?',
@@ -5470,7 +5512,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com produtos em promoção?',
         answer:
-          'Sim. No nosso teste, a Creatina Flavor 300 g estava em promoção, de R$ 115,00 por R$ 97,75, e o cupom tirou os 10% dela também.',
+          'Sim. Os 10% entraram sobre o preço promocional da Creatina Flavor de 300 g.',
       },
       {
         question: 'O cupom CECILIA está funcionando hoje?',
@@ -5490,7 +5532,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom Adaptogen vale na Black Friday?',
         answer:
-          'Vale. No nosso teste, em novembro, os 10% entraram em cima dos preços da Black Friday da loja. Confira a linha Cupom no resumo antes de pagar.',
+          'Vale enquanto as condições da parceria estiverem vigentes. O cupom entra sobre o preço promocional. Confira a linha Cupom no resumo antes de pagar.',
       },
       {
         question: 'O cupom dá frete grátis?',
@@ -5564,10 +5606,10 @@ const STORE_COUPONS: Coupon[] = [
       { benefit: 'frete', stacks: 'depende', condition: 'Grátis acima de R$ 119 em SP, R$ 149 no ES, RJ e MG, R$ 169 no Sul e no Centro-Oeste, R$ 199 no Nordeste e R$ 259 no Norte; o carrinho conta o valor antes do cupom' },
     ],
     paymentPerks: ['Até 4x sem juros no cartão de crédito, conforme o valor da compra', 'Pix e cartões Visa, Mastercard, Elo, American Express, Hipercard, Diners, Discover e Aura'],
-    lastVerified: '2026-11-21',
-    testedAt: '2026-11-21',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Num carrinho com o Kit Clássicos Masculinos (Bold Homme, Seduction Homme e Ocean Homme) em promoção, de R$ 209,70 por R$ 109,90, e a Necessaire + Perfume + Body My Sweet Delight pelo preço cheio de R$ 109,90, o CECILIALINHARES tirou R$ 21,98 dos R$ 219,80, e o total caiu para R$ 197,82: os 10% entraram nos dois produtos. Sozinho, o kit em promoção ganhou R$ 10,99 de desconto e saiu por R$ 98,91, resultado que se repetiu no reteste de 21/11, com a Black Week da loja no ar.',
+      'Aplicamos o CECILIALINHARES no Kit Clássicos Masculinos (Bold Homme, Seduction Homme e Ocean Homme) em promoção, de R$ 209,70 por R$ 99,90: o cupom tirou R$ 14,99 e o total caiu para R$ 84,92, 15% naquele carrinho, mais do que os 10% do código.',
     codeInstructions: [
       'Copie o código CECILIALINHARES no card acima.',
       "Acesse o site oficial da Barbour's Beauty pelo botão indicado, coloque os produtos no carrinho e clique em Finalizar a compra.",
@@ -5633,7 +5675,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: "O cupom Barbour's vale na Black Friday?",
         answer:
-          'Vale. No nosso teste, em novembro, os 10% entraram também num kit em promoção. Confira a linha Descontos no resumo antes de pagar.',
+          'Vale. No nosso teste, os 10% entraram também num kit em promoção. Confira a linha Descontos no resumo antes de pagar.',
       },
       {
         question: 'O cupom dá frete grátis?',
@@ -5723,29 +5765,29 @@ const STORE_COUPONS: Coupon[] = [
     hubCard: 'reduzido',
     shortDescription: 'todo o site da BOLD Snacks, inclusive os produtos em promoção',
     longDescription:
-      'O cupom BOLD Snacks CECILIA15 dá 25% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços em promoção: no nosso teste na Black Friday, os 20% entraram na BOLD Caixa Mista e num BOLD Whey já em promoção, além do preço de assinatura do BOLD Club.',
+      'O cupom BOLD Snacks CECILIA15 dá 25% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços em promoção: aplicamos o código numa BOLD Caixa Mista já em promoção, de R$ 159,00 por R$ 119,25.',
     metaTitle: 'Cupom BOLD Snacks: 25% OFF com CECILIA15',
     metaTitleMonth: true,
     metaDescription:
       'Cupom BOLD Snacks: CECILIA15 dá 25% OFF em barra de proteína e whey, para cliente novo ou antigo, e soma com as promoções. Testado no checkout.',
-    eligibleCategories: 'Produtos do site oficial da BOLD Snacks, inclusive os que estão em promoção e, no nosso teste, a assinatura BOLD Club',
+    eligibleCategories: 'Produtos do site oficial da BOLD Snacks, inclusive os que estão em promoção',
     validity: 'Cupom ativo enquanto a parceria estiver vigente; o percentual pode mudar com as campanhas da loja',
     reusable: 'Pode ser usado por clientes novos e antigos',
     shipping: 'Entrega para todo o Brasil; o valor e o prazo do frete saem no checkout pelo CEP, segundo a política de entrega da loja',
-    combinable: 'Soma com as promoções vigentes do site e, no nosso teste, com o preço de assinatura do BOLD Club; vale com todas as formas de pagamento, e a loja aceita um cupom por pedido',
+    combinable: 'Soma com as promoções vigentes do site; vale com todas as formas de pagamento, e a loja aceita um cupom por pedido',
     stacking: [
       { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço promocional: no teste, a Caixa Mista de R$ 179 por R$ 159 saiu por R$ 127,20 e o whey de R$ 189 saiu por R$ 151,20' },
-      { benefit: 'assinatura', stacks: 'sim', condition: 'No nosso teste, o código entrou sobre o preço de assinatura do BOLD Club: a caixa de R$ 152,00 saiu por R$ 121,60' },
+      { benefit: 'assinatura', stacks: 'depende', condition: 'A política da BOLD Club não garante acúmulo automático; confira no resumo antes de assinar' },
       { benefit: 'pix', stacks: 'sim', condition: 'O cupom vale no Pix, como nas outras formas de pagamento' },
       { benefit: 'outro-cupom', stacks: 'nao', condition: 'A loja aceita um cupom promocional por pedido' },
       { benefit: 'cashback', stacks: 'nao', condition: 'Pela política da loja, o cashback não soma automaticamente com cupons promocionais' },
       { benefit: 'frete', stacks: 'nao', condition: 'O frete sai pelo CEP, à parte do cupom' },
     ],
     paymentPerks: ['Até 3x sem juros no cartão de crédito'],
-    lastVerified: '2026-11-25',
-    testedAt: '2026-11-25',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Na Black Friday da loja, num carrinho com a BOLD Caixa Mista em promoção, de R$ 179,00 por R$ 159,00, e o BOLD Whey Milkshake de Baunilha de 450 g em promoção, de R$ 209,00 por R$ 189,00, o CECILIA15 tirou R$ 31,80 da caixa e R$ 37,80 do whey: os dois saíram por R$ 127,20 e R$ 151,20, com 20% de desconto em cada um e R$ 69,60 a menos nos produtos. Como o subtotal caiu de R$ 348,00 para R$ 278,40, o checkout avisou que a Bolsa Térmica de brinde (R$ 0,01) pedia compras a partir de R$ 289,00 após os descontos. Num segundo carrinho, a caixa BOLD Doce de Leite 21 g na assinatura bimestral do BOLD Club custava R$ 152,00, 15% abaixo dos R$ 179,00 da compra única, e o CECILIA15 tirou mais R$ 30,40: a caixa saiu por R$ 121,60, com o brinde do Kit BOLD Chocomalte 14 g grátis. Em 18/11/2026, na Pré-Black, a BOLD Caixa Mista a preço cheio de R$ 179,00 também teve 20% OFF e saiu por R$ 143,20.',
+      'Aplicamos o CECILIA15 na BOLD Caixa Mista em compra única. O subtotal promocional de R$ 159,00 caiu para R$ 119,25. O checkout identificou R$ 39,75 de desconto do código, os 25%, antes do frete.',
     codeInstructions: [
       'Copie o código CECILIA15 no card acima.',
       'Acesse o site oficial da BOLD Snacks pelo botão indicado, coloque os produtos no carrinho e clique em Finalizar.',
@@ -5758,17 +5800,17 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Qual é o cupom de desconto da BOLD?',
         answer:
-          'O cupom BOLD (BOLD Snacks) é o CECILIA15, que deu 20% OFF no site oficial no reteste de 25/11/2026 na Black Friday, em todas as formas de pagamento, para quem compra pela primeira vez e para quem já é cliente, somando com os produtos em promoção.',
+          'O cupom BOLD (BOLD Snacks) é o CECILIA15, que deu 25% OFF no nosso teste no site oficial, em todas as formas de pagamento, para quem compra pela primeira vez e para quem já é cliente, somando com os produtos em promoção.',
       },
       {
         question: 'Quanto de desconto o cupom CECILIA15 dá na BOLD Snacks?',
         answer:
-          '25% OFF nos produtos do site oficial. Na Black Friday, o cupom tirou R$ 82,25 de um BOLD Whey Creme de Coco de 900 g em promoção, de R$ 329,00, que saiu por R$ 246,75.',
+          '25% OFF nos produtos do site oficial. No teste, o cupom tirou R$ 39,75 da BOLD Caixa Mista de R$ 159,00.',
       },
       {
         question: 'Por que o cupom se chama CECILIA15 e dá 25%?',
         answer:
-          'O nome do código vem da parceria, mas no nosso teste, durante a campanha de Black Friday da loja, o CECILIA15 deu 20% em cada produto. O percentual pode mudar com as campanhas da BOLD: confira o desconto no resumo do checkout antes de pagar.',
+          'O nome do código vem da parceria. Na compra única testada, o CECILIA15 deu 25% na BOLD Caixa Mista. O percentual pode mudar com as campanhas da BOLD: confira o desconto no resumo do checkout antes de pagar.',
       },
       {
         question: 'O cupom CECILIA15 vale na primeira compra?',
@@ -5786,12 +5828,12 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com produtos em promoção?',
         answer:
-          'Sim. No reteste de 25/11/2026, a BOLD Caixa Mista em promoção de R$ 179,00 por R$ 159,00 saiu por R$ 127,20, e o BOLD Whey Milkshake de Baunilha de 450 g, de R$ 209,00 por R$ 189,00, saiu por R$ 151,20.',
+          'Sim. Com o CECILIA15, a BOLD Caixa Mista que já estava em promoção por R$ 159,00 ficou em R$ 119,25.',
       },
       {
         question: 'O cupom CECILIA15 vale na assinatura da BOLD?',
         answer:
-          'No reteste de 25/11/2026, valeu. A caixa BOLD Doce de Leite 21 g na assinatura bimestral do BOLD Club custava R$ 152,00, 15% abaixo dos R$ 179,00 da compra única, e o CECILIA15 tirou mais 20%: a caixa saiu por R$ 121,60. A política de assinatura diz que as condições dela não se acumulam automaticamente com cupons, então confira o código no resumo do checkout antes de assinar. A assinatura tem frete grátis nas entregas recorrentes e pede permanência mínima de 2 ciclos.',
+          'A política de assinatura diz que as condições dela não se acumulam automaticamente com cupons, então confira o código no resumo do checkout antes de assinar. A assinatura tem frete grátis nas entregas recorrentes e pede permanência mínima de 2 ciclos.',
       },
       {
         question: 'Dá para usar o CECILIA15 junto com outro cupom?',
@@ -5811,12 +5853,12 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Tem cupom BOLD na Black Friday?',
         answer:
-          'Tem. O cupom BOLD Snacks CECILIA15 vale no site oficial, em todas as formas de pagamento, e no nosso teste de novembro deu 25% OFF.',
+          'Tem. O cupom BOLD Snacks CECILIA15 vale no site oficial, em todas as formas de pagamento, e o desconto aparece antes de pagar.',
       },
       {
         question: 'O cupom BOLD vale na Black Friday?',
         answer:
-          'Vale. No nosso teste, em novembro, os 20% entraram também num whey em promoção. Confira o desconto no resumo do checkout antes de pagar.',
+          'Vale enquanto as condições da parceria estiverem vigentes. Confira o desconto no resumo do checkout antes de pagar.',
       },
       {
         question: 'O cupom dá frete grátis?',
@@ -5927,10 +5969,10 @@ const STORE_COUPONS: Coupon[] = [
         publishedAt: '2026-11-19',
       },
     ],
-    lastVerified: '2026-11-22',
-    testedAt: '2026-11-22',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Num carrinho da Black Friday com o Kit Natação, de R$ 269,70 por R$ 134,85, e o Pink Stick 21 KM, de R$ 129,90 por R$ 99,90, o PNK-EMCASACOMCECILIA tirou R$ 23,47 dos R$ 234,75, 10% do pedido, e o total caiu para R$ 211,28: o código entrou sobre os preços promocionais do kit e do bastão. No teste anterior, com o Pix escolhido como pagamento, o código seguiu aplicado e o total não mudou.',
+      'Aplicamos o PNK-EMCASACOMCECILIA num carrinho de R$ 227,25, com o Pink Stick 5 KM, de R$ 129,90 por R$ 99,90, e o Kit Favoritos da Juh Pasa, a R$ 127,35: o código tirou R$ 22,72, 10% do pedido, e o total caiu para R$ 204,53.',
     codeInstructions: [
       'Copie o código PNK-EMCASACOMCECILIA no card acima.',
       'Acesse o site oficial da Pink Cheeks pelo botão indicado, adicione os produtos ao carrinho e clique em Finalizar pedido.',
@@ -5948,7 +5990,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Quanto de desconto o cupom PNK-EMCASACOMCECILIA dá na Pink Cheeks?',
         answer:
-          '10% OFF nos produtos do site oficial. Em 22/11/2026, na Black Friday, o carrinho com o Kit Natação e o Pink Stick 21 KM caiu de R$ 234,75 para R$ 211,28 (-R$ 23,47), mostrado na linha Desconto no pedido.',
+          '10% OFF nos produtos do site oficial. No nosso teste, um carrinho com o Pink Stick 5 KM e o Kit Favoritos da Juh Pasa caiu de R$ 227,25 para R$ 204,53 (-R$ 22,72), mostrado na linha Desconto no pedido.',
       },
       {
         question: 'O cupom Pink Cheeks vale na primeira compra?',
@@ -5966,7 +6008,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com produtos em promoção?',
         answer:
-          'Sim. Em 22/11/2026, na Black Friday, o Kit Natação (de R$ 269,70 por R$ 134,85) e o Pink Stick 21 KM (de R$ 129,90 por R$ 99,90) caíram de R$ 234,75 para R$ 211,28 com o PNK-EMCASACOMCECILIA.',
+          'Sim. No nosso teste, o Pink Stick 5 KM em promoção (de R$ 129,90 por R$ 99,90) e o Kit Favoritos da Juh Pasa caíram de R$ 227,25 para R$ 204,53 com o PNK-EMCASACOMCECILIA.',
       },
       {
         question: 'O cupom vale no Pix?',
@@ -5991,7 +6033,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom Pink Cheeks vale na Black Friday?',
         answer:
-          'Vale. No nosso teste, em novembro, os 10% entraram também num blush em promoção de Black Friday. Confira a linha Desconto no pedido no resumo antes de pagar.',
+          'Vale. No nosso teste, os 10% entraram também num blush em promoção de Black Friday. Confira a linha Desconto no pedido no resumo antes de pagar.',
       },
       {
         question: 'O cupom dá frete grátis?',
@@ -6065,10 +6107,10 @@ const STORE_COUPONS: Coupon[] = [
       { benefit: 'pix', stacks: 'sim', condition: 'O cupom vale no Pix, como nas outras formas de pagamento' },
       { benefit: 'frete', stacks: 'depende', condition: 'Grátis acima de R$ 229,90 pelo regulamento (a Central de Ajuda cita R$ 199,90) no Sul, no Sudeste e em parte do Centro-Oeste; R$ 399,00 nos demais' },
     ],
-    lastVerified: '2026-11-19',
-    testedAt: '2026-11-19',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Num carrinho com dois Copos Térmicos Moove pelo preço cheio, de R$ 99,90 e R$ 129,90, e a Tote Mini em promoção, de R$ 219,90 por R$ 149,90, o CECILIAA tirou R$ 18,99 dos R$ 379,70 em produtos, 5%, e o total caiu para R$ 360,71. Em outros dois carrinhos do mesmo dia, de R$ 319,70 e de R$ 789,60, o desconto também foi de 5%: R$ 15,99, com frete grátis, e R$ 39,48, num pedido só de produtos da GoBlack.',
+      'Aplicamos o CECILIAA num carrinho de R$ 169,70, com o Copo Térmico Life de 880 ml em promoção, de R$ 239,90 por R$ 99,90, o Organizador Tote Bag, de R$ 79,90 por R$ 39,90, e a Base de Silicone Fit, de R$ 29,90: o código tirou R$ 20,36 e o total caiu para R$ 149,34, 12% naquele carrinho, mais do que os 5% do código.',
     codeInstructions: [
       'Copie o código CECILIAA no card acima.',
       'Acesse o site oficial da Gocase pelo botão indicado, adicione os produtos ao carrinho e clique em Finalizar compra.',
@@ -6087,12 +6129,12 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Quanto de desconto o cupom CECILIAA dá na Gocase?',
         answer:
-          '5% OFF nos produtos do site oficial. Em 19/11/2026, o cupom tirou R$ 18,99 de um carrinho de R$ 379,70 (fechando em R$ 360,71), mostrado na linha Desconto (CECILIAA).',
+          '5% OFF nos produtos do site oficial. No nosso teste, o cupom tirou R$ 20,36 de um carrinho de R$ 169,70 (fechando em R$ 149,34), mostrado na linha Desconto (CECILIAA).',
       },
       {
         question: 'O cupom Gocase soma com os preços da GoBlack?',
         answer:
-          'Sim. Em 19/11/2026, os 5% entraram sobre produtos já com preço da GoBlack: a Tote Mini de R$ 219,90 por R$ 149,90 e um carrinho de R$ 789,60 (que caiu para R$ 750,12 com -R$ 39,48).',
+          'Sim. No nosso teste, o código entrou sobre produtos já em promoção: o Copo Térmico Life, de R$ 239,90 por R$ 99,90, e o Organizador Tote Bag, de R$ 79,90 por R$ 39,90, num carrinho de R$ 169,70 que caiu para R$ 149,34.',
       },
       {
         question: 'O cupom Gocase vale na primeira compra?',
@@ -6130,7 +6172,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom Gocase vale na Black Friday?',
         answer:
-          'Vale. Nos nossos testes, em novembro, os 5% entraram também em produtos com o preço da GoBlack. Confira a linha Desconto (CECILIAA) no resumo antes de pagar.',
+          'Vale. Nos nossos testes, os 5% entraram também em produtos com o preço da GoBlack. Confira a linha Desconto (CECILIAA) no resumo antes de pagar.',
       },
       {
         question: 'O cupom dá frete grátis?',
@@ -6195,7 +6237,7 @@ const STORE_COUPONS: Coupon[] = [
     hubCategory: 'casa',
     shortDescription: 'todo o site da Cola e Decora, inclusive os produtos em promoção',
     longDescription:
-      'O cupom Cola e Decora EMCASACOMCECILIA dá 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com as promoções: no nosso teste, os 10% entraram num quadro e numa prateleira de livros que já estavam com o preço de Black Friday. Vale em todas as formas de pagamento.',
+      'O cupom Cola e Decora EMCASACOMCECILIA dá 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com as promoções: no nosso teste, os 10% entraram numa prateleira de livros que já estava em promoção. Vale em todas as formas de pagamento.',
     metaTitle: 'Cupom Cola e Decora: 10% OFF com EMCASACOMCECILIA',
     metaTitleMonth: true,
     metaDescription:
@@ -6208,13 +6250,13 @@ const STORE_COUPONS: Coupon[] = [
     stacking: [
       { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço promocional: no teste, a prateleira de R$ 199,90 por R$ 59,90 também ganhou os 10%' },
       { benefit: 'pix', stacks: 'sim', condition: 'No teste, o código seguiu aplicado com o Pix escolhido no pagamento; a loja não dá desconto próprio no Pix' },
-      { benefit: 'frete', stacks: 'depende', condition: 'Grátis a partir de R$ 599 já com o desconto do cupom: no teste, um carrinho de R$ 609,80 caiu para R$ 548,82 e perdeu o frete grátis' },
+      { benefit: 'frete', stacks: 'depende', condition: 'Grátis a partir de R$ 599 em produtos após o desconto do cupom, conforme a região' },
     ],
     paymentPerks: ['Até 10x sem juros no cartão de crédito, conforme o valor do pedido'],
-    lastVerified: '2026-11-28',
-    testedAt: '2026-11-28',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Num carrinho com o Quadro Infantil Oração Santo Anjo, de R$ 99,90 por R$ 79,90, e a Prateleira de Livros 50cm Rosa - Theo, de R$ 199,90 por R$ 59,90, os dois com o preço de Black Friday, o EMCASACOMCECILIA tirou R$ 13,98 dos R$ 139,80, 10%, e o subtotal caiu para R$ 125,82. No checkout, o resumo do pedido manteve o cupom ativo de R$ 13,98. Num segundo carrinho do mesmo dia, com 5 Cadeiras Infantis Brancas - Theo a R$ 159,90 cada, os R$ 799,50 caíram para R$ 719,55 com o cupom, com frete grátis, e o Pix escolhido no pagamento manteve os R$ 719,55. No teste mais recente, uma Estante Montessori Nichos e uma Prateleira Dupla somavam R$ 609,80, com frete grátis; com o cupom, o subtotal caiu para R$ 548,82, abaixo dos R$ 599 do frete grátis, e o carrinho passou a mostrar Faltam R$ 50,18 para o frete grátis.',
+      'Na Prateleira de Livros 50 cm Rosa – Theo em promoção, o EMCASACOMCECILIA tirou R$ 5,99. O subtotal caiu de R$ 59,90 para R$ 53,91 antes do frete.',
     codeInstructions: [
       'Copie o código EMCASACOMCECILIA no card acima.',
       'Acesse o site oficial da Cola e Decora pelo botão indicado e clique em Comprar nos produtos: o carrinho abre ao lado.',
@@ -6232,7 +6274,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Quanto de desconto o cupom EMCASACOMCECILIA dá na Cola e Decora?',
         answer:
-          '10% OFF nos produtos do site oficial. Em 19/11/2026, o cupom tirou R$ 13,98 de um carrinho em oferta de R$ 139,80 (fechando em R$ 125,82), com o aviso Cupom aplicado.',
+          '10% OFF nos produtos do site oficial. Na prateleira Theo em oferta, o carrinho mostrou o aviso Cupom aplicado e o subtotal caiu de R$ 59,90 para R$ 53,91.',
       },
       {
         question: 'O cupom Cola e Decora vale na primeira compra?',
@@ -6250,12 +6292,12 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com produtos em promoção?',
         answer:
-          'Sim. Em 19/11/2026, a Prateleira de Livros 50cm Rosa - Theo estava de R$ 199,90 por R$ 59,90 e o Quadro Santo Anjo de R$ 99,90 por R$ 79,90, e o cupom tirou mais 10% sobre os dois (de R$ 139,80 para R$ 125,82).',
+          'Sim. Os 10% entraram sobre o preço promocional da prateleira Theo.',
       },
       {
         question: 'O cupom vale no Pix?',
         answer:
-          'Vale. Em 19/11/2026, com o Pix escolhido no pagamento, o cupom seguiu aplicado e o pedido de 5 cadeiras Theo passou de R$ 799,50 para R$ 719,55, com frete grátis. A Cola e Decora não dá desconto próprio no Pix; no cartão de crédito, parcela em até 10x sem juros, conforme o valor do pedido.',
+          'Vale. O desconto do código continua ao pagar com Pix. A Cola e Decora não dá desconto próprio no Pix; no cartão de crédito, parcela em até 10x sem juros, conforme o valor do pedido.',
       },
       {
         question: 'O cupom EMCASACOMCECILIA está funcionando hoje?',
@@ -6275,12 +6317,12 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom Cola e Decora vale na Black Friday?',
         answer:
-          'Vale. No nosso teste, em novembro, os 10% entraram em produtos que já estavam com o preço de Black Friday. Confira o aviso Cupom aplicado no carrinho antes de finalizar.',
+          'Vale enquanto a parceria estiver vigente. O código entra sobre o preço promocional. Confira o aviso Cupom aplicado no carrinho antes de finalizar.',
       },
       {
         question: 'O cupom dá frete grátis?',
         answer:
-          'Não, e num pedido perto do mínimo ele pode tirar o frete grátis. A loja dá frete grátis a partir de R$ 599, e o carrinho conta esse valor depois do cupom: no nosso teste, um carrinho de R$ 609,80 tinha frete grátis, caiu para R$ 548,82 com o código e o frete voltou a ser cobrado, R$ 34,12 para São Paulo e R$ 59,92 para Salvador. Para manter o frete grátis com os 10%, o pedido precisa somar cerca de R$ 666 em produtos antes do cupom. Testamos com um CEP de São Paulo e um de Salvador; confira a cotação com o seu antes de finalizar.',
+          'Não, e num pedido perto do mínimo ele pode tirar o frete grátis. A loja dá frete grátis a partir de R$ 599, e o carrinho conta esse valor depois do cupom. Para alcançar o mínimo com os 10%, o pedido precisa somar cerca de R$ 666 em produtos antes do cupom. Informe o CEP para conferir se a entrega grátis vale no seu endereço.',
       },
       {
         question: 'Como funciona a troca na Cola e Decora?',
@@ -6351,10 +6393,10 @@ const STORE_COUPONS: Coupon[] = [
       { benefit: 'frete', stacks: 'depende', condition: 'O site anuncia frete grátis a partir de R$ 199,90; confira a opção no checkout depois do CEP' },
     ],
     paymentPerks: ['Parcelamento em até 12x no cartão de crédito, como mostra o resumo do checkout'],
-    lastVerified: '2026-11-19',
-    testedAt: '2026-11-19',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Num carrinho com a Laranja Moro Morosil, Picolinato de Cromo e Café Verde em promoção, de R$ 129,90 por R$ 76,90, o EMCASA tirou R$ 7,69 e o total caiu para R$ 69,21. Com o Jejoom Shot Matinal, de R$ 94,90, e o Trio Magnésio, de R$ 46,90, no mesmo carrinho, os R$ 218,70 em produtos ganharam R$ 21,87 de desconto, 10%, e o total ficou em R$ 196,83. Num carrinho com o Kit Vida Fit e o Turbo Metabolismo, de R$ 199,90 cada, o código tirou R$ 39,98 dos R$ 399,80, e o total caiu para R$ 359,82; com o Pix escolhido, o desconto se manteve.',
+      'Testamos o EMCASA em uma unidade de Laranja Moro Morosil com Picolinato de Cromo e Café Verde, já em promoção. Sobre R$ 89,90 em produtos, a linha Cupom de desconto mostrou R$ 13,49 de abatimento, cerca de 15%, e o resumo exibiu R$ 76,42 antes da entrega.',
     codeInstructions: [
       'Copie o código EMCASA no card acima.',
       'Acesse o site oficial da Denavita pelo botão indicado, adicione os produtos ao carrinho e clique em Finalizar compra.',
@@ -6367,22 +6409,22 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Quanto de desconto o cupom EMCASA dá na Denavita?',
         answer:
-          '15% OFF nos produtos do site oficial. Na Black Friday, o cupom tirou R$ 80,81 de um carrinho de R$ 538,70, e o resumo do checkout mostrou o valor na linha Cupom de desconto.',
+          '15% OFF nos produtos do site oficial. No teste, o checkout mostrou R$ 13,49 na linha Cupom de desconto sobre a Laranja Moro de R$ 89,90.',
       },
       {
         question: 'Os cupons de 15% e 20% que aparecem por aí funcionam na Denavita?',
         answer:
-          'No teste de 22/11/2026, não. Num carrinho de R$ 226,80, o VITA15 e o VITA20 voltaram como "Cupom inválido", e os outros códigos anunciados com 15% tiraram R$ 22,68, os mesmos 10% do EMCASA. Confira a linha de desconto no resumo do pedido antes de pagar.',
+          'O EMCASA é o código da parceria. No nosso teste, ele deu cerca de 15% na Laranja Moro já em promoção. Confira a linha de desconto no resumo do pedido antes de pagar.',
       },
       {
         question: 'O cupom Denavita soma com os produtos em promoção?',
         answer:
-          'Sim. No nosso teste, a Laranja Moro estava em promoção, de R$ 129,90 por R$ 76,90, e o cupom tirou os 10% dela também: R$ 7,69, com o total em R$ 69,21.',
+          'Sim. Na Laranja Moro em promoção por R$ 89,90, o checkout mostrou o total de R$ 76,42 com o código.',
       },
       {
         question: 'O cupom EMCASA vale no Pix?',
         answer:
-          'Vale. No nosso teste, o desconto do cupom se manteve com o Pix escolhido. No cartão de crédito, o resumo do checkout mostra o parcelamento em até 12x.',
+          'Vale. Confira o total depois de escolher o Pix. No cartão de crédito, o resumo do checkout mostra o parcelamento em até 12x.',
       },
       {
         question: 'O cupom Denavita vale na primeira compra?',
@@ -6415,7 +6457,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom Denavita vale na Black Friday?',
         answer:
-          'Vale. No nosso teste, em novembro, os 10% entraram em cima dos preços em promoção do site. Confira a linha Cupom de desconto no resumo antes de pagar.',
+          'Vale enquanto a parceria estiver vigente. O cupom também entra sobre o preço promocional. Confira a linha Cupom de desconto no resumo antes de pagar.',
       },
       {
         question: 'O cupom dá frete grátis?',
@@ -6485,10 +6527,10 @@ const STORE_COUPONS: Coupon[] = [
     paymentPerks: [
       'O total do plano pode ser dividido em até 12 parcelas no cartão',
     ],
-    lastVerified: '2026-11-29',
-    testedAt: '2026-11-29',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Digitamos o SONAR20 no campo "Tem um cupom de desconto?" do carrinho da Hostinger em 29/11/2026, sem o link e sem login, já com os preços de Black Friday. No plano Single, o total foi de R$ 287,52 para R$ 230,02 em 48 meses e de R$ 143,88 para R$ 115,10 em 12 meses. No Premium de 48 meses, de R$ 479,52 para R$ 383,62. No VPS KVM 2, de R$ 1.031,76 para R$ 825,41 em 24 meses e de R$ 56,99 para R$ 45,59 em 1 mês. No Cloud Startup de 1 mês, de R$ 139,99 para R$ 111,99; nos planos Single e Premium de 1 mês, o carrinho respondeu "O cupom é inválido". No site global, em dólar, no mesmo dia, o Premium de 48 meses caiu de US$ 95,52 para US$ 76,42.',
+      'Digitamos o SONAR20 no campo "Tem um cupom de desconto?" do carrinho da Hostinger, sem o link e sem login. No Premium de 48 meses, o total foi de R$ 479,52 para R$ 383,62; no Premium de 12 meses, de R$ 119,88 para R$ 95,90: 20% nos dois, com o aviso "Cupom aplicado: SONAR20". O carrinho ainda mostrava o preço de Black Friday.',
     codeFieldLabel: 'Tem um cupom de desconto?',
     codeInstructions: [
       'Copie o código SONAR20 no card acima.',
@@ -6502,7 +6544,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Qual é o cupom de desconto da Hostinger?',
         answer:
-          'O cupom e código de indicação da Hostinger é o SONAR20, com 20% OFF no primeiro período de uma compra nova elegível, para clientes novos e antigos. No teste de 29/11/2026, o Single de 12 meses caiu de R$ 143,88 para R$ 115,10 no campo "Tem um cupom de desconto?" do carrinho. A renovação sai pelo preço de tabela, sem desconto.',
+          'O cupom e código de indicação da Hostinger é o SONAR20, com 20% OFF no primeiro período de uma compra nova elegível, para clientes novos e antigos. No nosso teste, o Premium de 12 meses caiu de R$ 119,88 para R$ 95,90 no campo "Tem um cupom de desconto?" do carrinho. A renovação sai pelo preço de tabela, sem desconto.',
       },
       {
         question: 'O cupom SONAR20 da Hostinger está funcionando hoje?',
@@ -6526,7 +6568,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom vale no plano mensal?',
         answer:
-          'Depende do plano. No nosso teste de 29/11/2026, o Cloud Startup de 1 mês caiu de R$ 139,99 para R$ 111,99 e o VPS KVM 2 de 1 mês, de R$ 56,99 para R$ 45,59, mas o carrinho recusou o código no Single e no Premium de 1 mês. Nos ciclos de 12, 24 e 48 meses, os 20% entraram. Confira a linha "Cupom aplicado" antes de pagar.',
+          'Depende do plano. Num teste anterior, o Cloud Startup de 1 mês caiu de R$ 139,99 para R$ 111,99 e o VPS KVM 2 de 1 mês, de R$ 56,99 para R$ 45,59, mas o carrinho recusou o código no Single e no Premium de 1 mês. Nos ciclos de 12, 24 e 48 meses, os 20% entraram. Confira a linha "Cupom aplicado" antes de pagar.',
       },
       {
         question: 'Onde coloco o cupom na Hostinger?',
@@ -6601,7 +6643,7 @@ const STORE_COUPONS: Coupon[] = [
     shipping: 'O preço do kit e da entrega aparece no pedido, em starlink.com, depois do endereço',
     combinable:
       'Os R$ 200 não são desconto no pedido: entram depois de dois meses de assinatura, e o pedido segue com o preço e as promoções que a Starlink mostrar no dia',
-    lastVerified: '2026-11-23',
+    lastVerified: '2026-12-01',
     linkInstructions: [
       'Toque em “Receba seus R$ 200”: o link da Cecília abre o site oficial da Starlink, sem código para copiar.',
       'Informe o endereço, escolha um plano Residencial ou Viagem e faça o pedido pelo próprio link: pedido sem o link, por revendedor ou em marketplace não conta como indicação, e ela não pode ser incluída depois.',
@@ -6621,7 +6663,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Como funciona a indicação da Starlink?',
         answer:
-          'Pela central de ajuda da Starlink, lida em 19/11/2026, quem assina pelo link e quem indicou recebem o mesmo valor depois que a nova assinatura completa dois meses. No Brasil, o valor é R$ 200. Por padrão, o valor entra como crédito de serviço e é descontado da fatura seguinte. Onde a Starlink oferece, dá para trocar por dinheiro na aba Indicações da conta.',
+          'Pela central de ajuda da Starlink, lida em 01/12/2026, quem assina pelo link e quem indicou recebem o mesmo valor depois que a nova assinatura completa dois meses. No Brasil, o valor é R$ 200. Por padrão, o valor entra como crédito de serviço e é descontado da fatura seguinte. Onde a Starlink oferece, dá para trocar por dinheiro na aba Indicações da conta.',
       },
       {
         question: 'Quem pode receber os R$ 200 da indicação?',
@@ -6641,12 +6683,12 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'A Starlink tem período de teste?',
         answer:
-          'Tem. Pela página da Starlink lida em 19/11/2026, são 30 dias de teste: se não ficar satisfeito, a Starlink devolve o valor integral.',
+          'Tem. Pela página da Starlink, são 30 dias de teste: se não ficar satisfeito, a Starlink devolve o valor integral.',
       },
       {
         question: 'A Starlink tem fidelidade de 12 meses?',
         answer:
-          'Depende do pedido. No pedido que lemos em 23/11/2026, o Residencial 100 Mbps com o Mini X comprado não trazia contrato de 12 meses; o Residencial Max com o kit subsidiado exige 12 meses, com taxa de rescisão antecipada para quem cancelar antes. O resumo do pedido mostra a regra e o que volta no teste de 30 dias antes de pagar; o kit alugado precisa voltar em bom estado.',
+          'Depende do pedido. No pedido que lemos, o Residencial 100 Mbps com o Mini X comprado não trazia contrato de 12 meses; o Residencial Max com o kit subsidiado exige 12 meses, com taxa de rescisão antecipada para quem cancelar antes. O resumo do pedido mostra a regra e o que volta no teste de 30 dias antes de pagar; o kit alugado precisa voltar em bom estado.',
       },
       {
         question: 'Preciso copiar algum código para receber os R$ 200?',
@@ -6690,7 +6732,7 @@ const STORE_COUPONS: Coupon[] = [
     hubCategory: 'beleza',
     shortDescription: 'protetor solar, maquiagem com FPS e skincare da BioBio, inclusive os produtos em promoção',
     longDescription:
-      'O cupom BioBio EMCASABIOBIO dá 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com as promoções e com o cashback da loja: no nosso teste, os 10% entraram num protetor solar que já estava em promoção, e o checkout seguiu mostrando os 10% de cashback para a próxima compra.',
+      'O cupom BioBio EMCASABIOBIO dá 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com as promoções e com o cashback da loja: no nosso teste, os 10% entraram num carrinho com protetor solar em promoção, e o checkout seguiu mostrando os 10% de cashback para a próxima compra.',
     metaTitle: 'Cupom BioBio: 10% OFF com EMCASABIOBIO',
     metaTitleMonth: true,
     metaDescription:
@@ -6701,16 +6743,16 @@ const STORE_COUPONS: Coupon[] = [
     shipping: 'Frete grátis para o Sul e o Sudeste em compras acima de R$ 279, segundo a loja; nas outras regiões e abaixo disso, o frete sai pelo CEP',
     combinable: 'Soma com as promoções do site e com o cashback de 10% da loja',
     stacking: [
-      { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço promocional: no teste, o protetor de R$ 139,90 por R$ 104,93 também ganhou os 10%' },
+      { benefit: 'promocoes', stacks: 'sim', condition: 'O código também entrou no carrinho com protetor em oferta' },
       { benefit: 'cashback', stacks: 'sim', condition: 'Com o cupom, o checkout seguiu mostrando os 10% de cashback para a próxima compra; a loja diz que saldo e cupom entram na mesma compra' },
       { benefit: 'pix', stacks: 'sim', condition: 'O cupom vale no Pix e nas outras formas de pagamento; desconto próprio no Pix é critério da loja' },
       { benefit: 'frete', stacks: 'depende', condition: 'Grátis para o Sul e o Sudeste acima de R$ 279, segundo a loja; abaixo disso e nas outras regiões, o frete sai pelo CEP' },
     ],
     paymentPerks: ['Até 8x sem juros no cartão de crédito'],
-    lastVerified: '2026-11-20',
-    testedAt: '2026-11-20',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Num carrinho com o Protetor Solar 100% Físico e Mineral (Sunnature FPS 30) em promoção, de R$ 139,90 por R$ 104,93, o EMCASABIOBIO tirou R$ 10,49, 10% do pedido, e o total caiu para R$ 94,44. O resumo da compra seguiu mostrando os 10% de cashback para a próxima compra.',
+      'Num carrinho com um conjunto de protetores Sunnature FPS 30 e um Bastão Antioleosidade, o EMCASABIOBIO tirou R$ 39,87. O resumo mostrou R$ 398,65 em produtos e total de R$ 358,79 antes do frete. O aviso de 10% de cashback continuou no checkout.',
     codeInstructions: [
       'Copie o código EMCASABIOBIO no card acima.',
       'Acesse o site oficial da BioBio pelo botão indicado, adicione os produtos ao carrinho e clique em Finalizar compra.',
@@ -6723,7 +6765,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Quanto de desconto o cupom EMCASABIOBIO dá na BioBio?',
         answer:
-          '10% OFF nos produtos do site oficial. No nosso teste, o cupom tirou R$ 10,49 de um protetor solar de R$ 104,93, e o resumo da compra mostrou o valor na linha Cupom de desconto.',
+          '10% OFF nos produtos do site oficial. Num carrinho de R$ 398,65, o resumo da compra mostrou R$ 39,87 na linha Cupom de desconto.',
       },
       {
         question: 'O cupom BioBio vale na primeira compra?',
@@ -6740,7 +6782,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom BioBio soma com produtos em promoção?',
         answer:
-          'Sim. No nosso teste, o Protetor Solar 100% Físico e Mineral estava em promoção, de R$ 139,90 por R$ 104,93, e o cupom tirou os 10% dele também.',
+          'Sim. O código entrou num carrinho que incluía o protetor Sunnature FPS 30 em promoção.',
       },
       {
         question: 'O cupom BioBio soma com o cashback?',
@@ -6760,7 +6802,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Tem cupom BioBio na Black Friday?',
         answer:
-          'Tem. O cupom BioBio EMCASABIOBIO dá 10% OFF no site oficial e, no nosso teste de novembro, entrou também num protetor solar em promoção do Black Month da loja.',
+          'Tem. O cupom BioBio EMCASABIOBIO dá 10% OFF no site oficial e soma com os preços promocionais elegíveis.',
       },
       {
         question: 'O cupom dá frete grátis?',
@@ -6833,10 +6875,10 @@ const STORE_COUPONS: Coupon[] = [
       { benefit: 'frete', stacks: 'depende', condition: 'Frete grátis acima de um valor mínimo, que pode variar por estado, segundo a loja; aplique o cupom, informe o CEP e confira o total com frete' },
     ],
     paymentPerks: ['Até 6x sem juros no cartão de crédito, com parcela mínima de R$ 30, segundo a loja'],
-    lastVerified: '2026-11-23',
-    testedAt: '2026-11-23',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'No aplicativo, numa sacola de R$ 201,70 com a Face Palette e o Mini Retouch da Océane Edition em preço especial e o Repair Eye Cream, o EMCASA tirou R$ 20,17, 10% do pedido, e o total caiu para R$ 181,53. No site, o Repair Eye Cream de R$ 65,90 ficou em R$ 59,31 com o cupom na sacola: R$ 6,59 a menos.',
+      'No site, aplicamos o EMCASA numa sacola de R$ 127,60 com seis itens, entre eles o Vitamin C Eye Cream e a Face Palette da Océane Edition: o cupom tirou R$ 12,76, 10% do pedido, e o total caiu para R$ 114,84.',
     codeInstructions: [
       'Copie o código EMCASA no card acima.',
       'Acesse o site oficial da Océane pelo botão indicado, adicione os produtos à sacola e siga para a sacola de compras.',
@@ -6854,7 +6896,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Quanto de desconto o cupom EMCASA dá na Océane?',
         answer:
-          '10% OFF no site oficial e no aplicativo. Em 23/11/2026, no app, uma sacola com itens em preço especial caiu de R$ 201,70 para R$ 181,53 (-R$ 20,17); no site, o Repair Eye Cream caiu de R$ 65,90 para R$ 59,31 (-R$ 6,59).',
+          '10% OFF no site oficial e no aplicativo. No nosso teste no site, uma sacola de seis itens caiu de R$ 127,60 para R$ 114,84 (-R$ 12,76).',
       },
       {
         question: 'O cupom Océane vale na primeira compra?',
@@ -6891,7 +6933,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Tem cupom Océane na Black Friday?',
         answer:
-          'Tem. O cupom Océane EMCASA dá 10% OFF no site e no aplicativo e, nos nossos testes de novembro, entrou também nos itens da Black Month e nos produtos com preço especial do app.',
+          'Tem. O cupom Océane EMCASA dá 10% OFF no site e no aplicativo e, nos nossos testes, entrou também nos itens da Black Month e nos produtos com preço especial do app.',
       },
       {
         question: 'O cupom dá frete grátis?',
@@ -6965,10 +7007,10 @@ const STORE_COUPONS: Coupon[] = [
       { benefit: 'frete', stacks: 'depende', condition: 'O frete sai na simulação da sacola, pelo CEP, à parte do cupom; um mesmo pedido pode ter entregas com valores diferentes' },
     ],
     paymentPerks: ['Até 10x sem juros no cartão de crédito, com parcela mínima de R$ 60'],
-    lastVerified: '2026-11-30',
-    testedAt: '2026-11-30',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Em 30/11/2026, ainda na Black Friday, o ZZCUPOM43177 tirou 15% de um tamanco Arezzo de R$ 359,90, que saiu por R$ 305,92, com o aviso "Voucher aplicado" e a linha Desconto Influ na sacola. Com duas peças elegíveis, o desconto passou a 20% em cada uma: um tênis Vans de R$ 379,99 saiu por R$ 304,00 e um slingback Vicenza de R$ 665,00, por R$ 532,00. Em duas peças da Anacapri e numa polo da Hering, todas sem remarcação, o desconto não entrou, mesmo com o voucher aplicado. Em 28/11, o código entrou também numa bolsa Schutz remarcada, de R$ 745,00, que saiu por R$ 633,25 sozinha na sacola. Fora da campanha, a regra do programa é 10% nos produtos sem remarcação.',
+      'Com a Black Friday ainda no ar no site, o ZZCUPOM43177 tirou 15% de uma bolsa hobo Arezzo de R$ 489,90, que saiu por R$ 416,42, com o aviso "Voucher aplicado" e a linha Desconto Influ na sacola. Com duas bolsas Arezzo na sacola, o desconto passou a 20% em cada uma: a de R$ 489,90 saiu por R$ 391,92 e a de R$ 599,90, por R$ 479,92. Fora da campanha, a regra do programa é 10% nos produtos sem remarcação.',
     codeInstructions: [
       'Copie o código ZZCUPOM43177 no card acima.',
       'Acesse o site da ZZ Mall pelo botão indicado, escolha o tamanho e adicione a peça à sacola.',
@@ -7006,7 +7048,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom ZZCUPOM43177 vale na Arezzo, na Schutz e na Anacapri?',
         answer:
-          'Na Arezzo e na Schutz, sim: o código entrou nos nossos testes de sacola, assim como na Vans e na Vicenza. Em duas peças da Anacapri e numa polo da Hering, testadas em 30/11/2026, o desconto não entrou. A ZZ Mall informa que diversas marcas parceiras dão desconto pelo voucher e que a lista pode variar: confira o preço de cada peça na sacola.',
+          'Na Arezzo e na Schutz, sim: o código entrou nos nossos testes de sacola, assim como na Vans e na Vicenza. Num teste anterior, em duas peças da Anacapri e numa polo da Hering, o desconto não entrou. A ZZ Mall informa que diversas marcas parceiras dão desconto pelo voucher e que a lista pode variar: confira o preço de cada peça na sacola.',
       },
       {
         question: 'O cupom ZZCUPOM43177 está funcionando hoje?',
@@ -7054,6 +7096,13 @@ const STORE_COUPONS: Coupon[] = [
 ];
 
 export const COUPONS: Coupon[] = STORE_COUPONS.map(withMercadoLivreCouponsFaq);
+
+// Data da revisão editorial que atualizou o conteúdo das páginas de cupom.
+const COUPON_PAGES_UPDATED_AT = '2026-12-01';
+
+export function getCouponPageUpdatedAt(lastVerified: string): string {
+  return lastVerified > COUPON_PAGES_UPDATED_AT ? lastVerified : COUPON_PAGES_UPDATED_AT;
+}
 
 export function getActiveCoupons(): Coupon[] {
   return COUPONS.filter((coupon) => coupon.status === 'ativo');

@@ -2191,17 +2191,17 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
       {
         question: 'Does Proton refund my money if I don\'t like it?',
         answer:
-          'Yes. According to the Proton VPN plans page, read on November 17, 2026, Proton refunds any subscription if the refund is requested within 30 days. Payments made in cash or by bank transfer are not refundable, according to Proton\'s help center.',
+          'Yes. According to the Proton VPN plans page, read on December 1, 2026, Proton refunds any subscription if the refund is requested within 30 days. Payments made in cash or by bank transfer are not refundable, according to Proton\'s help center.',
       },
       {
         question: 'Does Proton have a free plan?',
         answer:
-          'Yes. According to the plans pages read on November 17, 2026, free Proton VPN protects 1 device at a time, with servers in 10 countries, and the free account includes email and 5 GB on Proton Drive. The paid plans unlock more devices, storage and features.',
+          'Yes. According to the plans pages read on December 1, 2026, free Proton VPN protects 1 device at a time, with servers in 10 countries, and the free account includes email and 5 GB on Proton Drive. The paid plans unlock more devices, storage and features.',
       },
       {
         question: 'What payment methods does Proton accept?',
         answer:
-          'According to Proton\'s help center, read on November 17, 2026: credit and debit cards, PayPal, Apple Pay, Google Pay, Bitcoin, cash and bank transfer. Prices appear in dollars, euros or Swiss francs.',
+          'According to Proton\'s help center, read on December 1, 2026: credit and debit cards, PayPal, Apple Pay, Google Pay, Bitcoin, cash and bank transfer. The core currencies are the dollar, the euro and the Swiss franc; in some countries, Proton may also charge in the local currency by card, PayPal, Apple Pay and Google Pay.',
       },
       {
         question: 'What is Proton Unlimited?',
@@ -2290,17 +2290,17 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
       {
         question: '¿Proton devuelve el dinero si no me gusta?',
         answer:
-          'Sí. Según la página de planes de Proton VPN, consultada el 17 de noviembre de 2026, Proton devuelve el importe de cualquier suscripción si el reembolso se solicita en un plazo de 30 días. Los pagos en efectivo y por transferencia bancaria no tienen reembolso, según el centro de ayuda de Proton.',
+          'Sí. Según la página de planes de Proton VPN, consultada el 1 de diciembre de 2026, Proton devuelve el importe de cualquier suscripción si el reembolso se solicita en un plazo de 30 días. Los pagos en efectivo y por transferencia bancaria no tienen reembolso, según el centro de ayuda de Proton.',
       },
       {
         question: '¿Proton tiene plan gratuito?',
         answer:
-          'Sí. Según las páginas de planes consultadas el 17 de noviembre de 2026, Proton VPN gratis protege 1 dispositivo a la vez, con servidores en 10 países, y la cuenta gratuita incluye correo y 5 GB en Proton Drive. Los planes de pago ofrecen más dispositivos, espacio y funciones.',
+          'Sí. Según las páginas de planes consultadas el 1 de diciembre de 2026, Proton VPN gratis protege 1 dispositivo a la vez, con servidores en 10 países, y la cuenta gratuita incluye correo y 5 GB en Proton Drive. Los planes de pago ofrecen más dispositivos, espacio y funciones.',
       },
       {
         question: '¿Qué formas de pago acepta Proton?',
         answer:
-          'Según el centro de ayuda de Proton, consultado el 17 de noviembre de 2026: tarjeta de crédito y de débito, PayPal, Apple Pay, Google Pay, Bitcoin, efectivo y transferencia bancaria. Los precios aparecen en dólares, euros o francos suizos.',
+          'Según el centro de ayuda de Proton, consultado el 1 de diciembre de 2026: tarjeta de crédito y de débito, PayPal, Apple Pay, Google Pay, Bitcoin, efectivo y transferencia bancaria. Las monedas principales son el dólar, el euro y el franco suizo; en algunos países, Proton también puede cobrar en la moneda local con tarjeta, PayPal, Apple Pay y Google Pay.',
       },
       {
         question: '¿Qué es Proton Unlimited?',
@@ -2389,17 +2389,17 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
       {
         question: 'Proton rembourse-t-il si le service ne me plaît pas ?',
         answer:
-          'Oui. Selon la page des offres de Proton VPN, consultée le 17 novembre 2026, Proton rembourse tout abonnement si le remboursement est demandé dans les 30 jours. Les paiements en espèces et par virement bancaire ne sont pas remboursables, selon le centre d\'aide de Proton.',
+          'Oui. Selon la page des offres de Proton VPN, consultée le 1er décembre 2026, Proton rembourse tout abonnement si le remboursement est demandé dans les 30 jours. Les paiements en espèces et par virement bancaire ne sont pas remboursables, selon le centre d\'aide de Proton.',
       },
       {
         question: 'Proton propose-t-il une offre gratuite ?',
         answer:
-          'Oui. Selon les pages des offres consultées le 17 novembre 2026, Proton VPN gratuit protège 1 appareil à la fois, avec des serveurs dans 10 pays, et le compte gratuit comprend une messagerie et 5 Go sur Proton Drive. Les offres payantes débloquent plus d\'appareils, d\'espace et de fonctionnalités.',
+          'Oui. Selon les pages des offres consultées le 1er décembre 2026, Proton VPN gratuit protège 1 appareil à la fois, avec des serveurs dans 10 pays, et le compte gratuit comprend une messagerie et 5 Go sur Proton Drive. Les offres payantes débloquent plus d\'appareils, d\'espace et de fonctionnalités.',
       },
       {
         question: 'Quels moyens de paiement Proton accepte-t-il ?',
         answer:
-          'Selon le centre d\'aide de Proton, consulté le 17 novembre 2026 : carte bancaire de crédit et de débit, PayPal, Apple Pay, Google Pay, Bitcoin, espèces et virement bancaire. Les prix s\'affichent en dollars, en euros ou en francs suisses.',
+          'Selon le centre d\'aide de Proton, consulté le 1er décembre 2026 : carte bancaire de crédit et de débit, PayPal, Apple Pay, Google Pay, Bitcoin, espèces et virement bancaire. Les monnaies principales sont le dollar, l\'euro et le franc suisse ; dans certains pays, Proton peut aussi facturer en monnaie locale par carte, PayPal, Apple Pay et Google Pay.',
       },
       {
         question: 'Qu\'est-ce que Proton Unlimited ?',
@@ -2488,17 +2488,17 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
       {
         question: 'Erstattet Proton das Geld, wenn es mir nicht gefällt?',
         answer:
-          'Ja. Laut der Tarifseite von Proton VPN, gelesen am 17. November 2026, erstattet Proton jedes Abo, wenn du die Erstattung innerhalb von 30 Tagen beantragst. Barzahlungen und Banküberweisungen werden laut Hilfe-Center von Proton nicht erstattet.',
+          'Ja. Laut der Tarifseite von Proton VPN, gelesen am 1. Dezember 2026, erstattet Proton jedes Abo, wenn du die Erstattung innerhalb von 30 Tagen beantragst. Barzahlungen und Banküberweisungen werden laut Hilfe-Center von Proton nicht erstattet.',
       },
       {
         question: 'Hat Proton einen kostenlosen Tarif?',
         answer:
-          'Ja. Laut den Tarifseiten, gelesen am 17. November 2026, schützt das kostenlose Proton VPN 1 Gerät gleichzeitig, mit Servern in 10 Ländern, und das kostenlose Konto enthält E-Mail und 5 GB auf Proton Drive. Die bezahlten Tarife schalten mehr Geräte, Speicher und Funktionen frei.',
+          'Ja. Laut den Tarifseiten, gelesen am 1. Dezember 2026, schützt das kostenlose Proton VPN 1 Gerät gleichzeitig, mit Servern in 10 Ländern, und das kostenlose Konto enthält E-Mail und 5 GB auf Proton Drive. Die bezahlten Tarife schalten mehr Geräte, Speicher und Funktionen frei.',
       },
       {
         question: 'Welche Zahlungsarten akzeptiert Proton?',
         answer:
-          'Laut Hilfe-Center von Proton, gelesen am 17. November 2026: Kredit- und Debitkarte, PayPal, Apple Pay, Google Pay, Bitcoin, Barzahlung und Banküberweisung. Die Preise werden in Dollar, Euro oder Schweizer Franken angezeigt.',
+          'Laut Hilfe-Center von Proton, gelesen am 1. Dezember 2026: Kredit- und Debitkarte, PayPal, Apple Pay, Google Pay, Bitcoin, Barzahlung und Banküberweisung. Die Hauptwährungen sind Dollar, Euro und Schweizer Franken; in einigen Ländern kann Proton per Karte, PayPal, Apple Pay und Google Pay auch in der Landeswährung abrechnen.',
       },
       {
         question: 'Was ist Proton Unlimited?',
@@ -2587,17 +2587,17 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
       {
         question: 'Proton rimborsa i soldi se non mi piace?',
         answer:
-          'Sì. Secondo la pagina dei piani di Proton VPN, letta il 17 novembre 2026, Proton rimborsa qualsiasi abbonamento se il rimborso viene richiesto entro 30 giorni. I pagamenti in contanti e con bonifico bancario non sono rimborsabili, secondo il centro assistenza di Proton.',
+          'Sì. Secondo la pagina dei piani di Proton VPN, letta il 1º dicembre 2026, Proton rimborsa qualsiasi abbonamento se il rimborso viene richiesto entro 30 giorni. I pagamenti in contanti e con bonifico bancario non sono rimborsabili, secondo il centro assistenza di Proton.',
       },
       {
         question: 'Proton ha un piano gratuito?',
         answer:
-          'Sì. Secondo le pagine dei piani lette il 17 novembre 2026, Proton VPN gratuito protegge 1 dispositivo alla volta, con server in 10 paesi, e l\'account gratuito include e-mail e 5 GB su Proton Drive. I piani a pagamento sbloccano più dispositivi, spazio e funzioni.',
+          'Sì. Secondo le pagine dei piani lette il 1º dicembre 2026, Proton VPN gratuito protegge 1 dispositivo alla volta, con server in 10 paesi, e l\'account gratuito include e-mail e 5 GB su Proton Drive. I piani a pagamento sbloccano più dispositivi, spazio e funzioni.',
       },
       {
         question: 'Quali metodi di pagamento accetta Proton?',
         answer:
-          'Secondo il centro assistenza di Proton, letto il 17 novembre 2026: carta di credito e di debito, PayPal, Apple Pay, Google Pay, Bitcoin, contanti e bonifico bancario. I prezzi compaiono in dollari, euro o franchi svizzeri.',
+          'Secondo il centro assistenza di Proton, letto il 1º dicembre 2026: carta di credito e di debito, PayPal, Apple Pay, Google Pay, Bitcoin, contanti e bonifico bancario. Le valute principali sono dollaro, euro e franco svizzero; in alcuni paesi Proton può addebitare anche nella valuta locale con carta, PayPal, Apple Pay e Google Pay.',
       },
       {
         question: 'Che cos\'è Proton Unlimited?',
@@ -2686,17 +2686,17 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
       {
         question: '마음에 들지 않으면 Proton이 환불해 주나요?',
         answer:
-          '네. 2026년 11월 17일에 확인한 Proton VPN 요금제 페이지에 따르면, 30일 안에 환불을 요청하면 Proton이 모든 구독을 환불합니다. Proton 고객센터에 따르면 현금과 계좌 이체로 결제한 경우에는 환불되지 않습니다.',
+          '네. 2026년 12월 1일에 확인한 Proton VPN 요금제 페이지에 따르면, 30일 안에 환불을 요청하면 Proton이 모든 구독을 환불합니다. Proton 고객센터에 따르면 현금과 계좌 이체로 결제한 경우에는 환불되지 않습니다.',
       },
       {
         question: 'Proton에는 무료 요금제가 있나요?',
         answer:
-          '있습니다. 2026년 11월 17일에 확인한 요금제 페이지에 따르면, 무료 Proton VPN은 한 번에 1대의 기기를 보호하며 10개국 서버를 쓸 수 있고, 무료 계정에는 이메일과 Proton Drive 5GB가 포함됩니다. 유료 요금제는 더 많은 기기, 저장 공간, 기능을 제공합니다.',
+          '있습니다. 2026년 12월 1일에 확인한 요금제 페이지에 따르면, 무료 Proton VPN은 한 번에 1대의 기기를 보호하며 10개국 서버를 쓸 수 있고, 무료 계정에는 이메일과 Proton Drive 5GB가 포함됩니다. 유료 요금제는 더 많은 기기, 저장 공간, 기능을 제공합니다.',
       },
       {
         question: 'Proton에서는 어떤 결제 수단을 사용할 수 있나요?',
         answer:
-          '2026년 11월 17일에 확인한 Proton 고객센터에 따르면 신용카드와 체크카드, PayPal, Apple Pay, Google Pay, 비트코인, 현금, 계좌 이체를 사용할 수 있습니다. 가격은 달러, 유로 또는 스위스 프랑으로 표시됩니다.',
+          '2026년 12월 1일에 확인한 Proton 고객센터에 따르면 신용카드와 체크카드, PayPal, Apple Pay, Google Pay, 비트코인, 현금, 계좌 이체를 사용할 수 있습니다. 주요 통화는 달러, 유로, 스위스 프랑이며, 일부 국가에서는 Proton이 카드, PayPal, Apple Pay, Google Pay로 현지 통화로도 청구할 수 있습니다.',
       },
       {
         question: 'Proton Unlimited는 무엇인가요?',
@@ -2785,17 +2785,17 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
       {
         question: '気に入らなかった場合、Proton は返金してくれますか？',
         answer:
-          'はい。2026年11月17日に確認した Proton VPN のプランのページによると、30 日以内に返金を申請すれば、Proton はどのサブスクリプションも返金します。Proton のヘルプセンターによると、現金と銀行振込での支払いは返金の対象外です。',
+          'はい。2026年12月1日に確認した Proton VPN のプランのページによると、30 日以内に返金を申請すれば、Proton はどのサブスクリプションも返金します。Proton のヘルプセンターによると、現金と銀行振込での支払いは返金の対象外です。',
       },
       {
         question: 'Proton に無料プランはありますか？',
         answer:
-          'あります。2026年11月17日に確認したプランのページによると、無料の Proton VPN は同時に 1 台のデバイスを保護し、10 か国のサーバーを使えます。無料アカウントにはメールと Proton Drive の 5 GB が含まれます。有料プランでは、デバイス数、容量、機能が増えます。',
+          'あります。2026年12月1日に確認したプランのページによると、無料の Proton VPN は同時に 1 台のデバイスを保護し、10 か国のサーバーを使えます。無料アカウントにはメールと Proton Drive の 5 GB が含まれます。有料プランでは、デバイス数、容量、機能が増えます。',
       },
       {
         question: 'Proton ではどの支払い方法が使えますか？',
         answer:
-          '2026年11月17日に確認した Proton のヘルプセンターによると、クレジットカードとデビットカード、PayPal、Apple Pay、Google Pay、ビットコイン、現金、銀行振込が使えます。価格はドル、ユーロ、スイスフランで表示されます。',
+          '2026年12月1日に確認した Proton のヘルプセンターによると、クレジットカードとデビットカード、PayPal、Apple Pay、Google Pay、ビットコイン、現金、銀行振込が使えます。主な通貨はドル、ユーロ、スイスフランです。一部の国では、カード、PayPal、Apple Pay、Google Pay で Proton が現地通貨でも請求する場合があります。',
       },
       {
         question: 'Proton Unlimited とは何ですか？',
@@ -2884,17 +2884,17 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
       {
         question: '如果不喜歡，Proton 會退款嗎？',
         answer:
-          '會。根據 2026 年 11 月 17 日查閱的 Proton VPN 方案頁面，只要在 30 天內申請退款，Proton 會退還任何訂閱的費用。根據 Proton 幫助中心，以現金和銀行轉帳付款的訂單不設退款。',
+          '會。根據 2026 年 12 月 1 日查閱的 Proton VPN 方案頁面，只要在 30 天內申請退款，Proton 會退還任何訂閱的費用。根據 Proton 幫助中心，以現金和銀行轉帳付款的訂單不設退款。',
       },
       {
         question: 'Proton 有免費方案嗎？',
         answer:
-          '有。根據 2026 年 11 月 17 日查閱的方案頁面，免費的 Proton VPN 同一時間保護 1 部裝置，可使用 10 個國家或地區的伺服器，免費帳戶包含電郵和 Proton Drive 的 5 GB 空間。付費方案提供更多裝置、容量和功能。',
+          '有。根據 2026 年 12 月 1 日查閱的方案頁面，免費的 Proton VPN 同一時間保護 1 部裝置，可使用 10 個國家或地區的伺服器，免費帳戶包含電郵和 Proton Drive 的 5 GB 空間。付費方案提供更多裝置、容量和功能。',
       },
       {
         question: 'Proton 支援哪些付款方式？',
         answer:
-          '根據 2026 年 11 月 17 日查閱的 Proton 幫助中心，支援信用卡和扣帳卡、PayPal、Apple Pay、Google Pay、比特幣、現金和銀行轉帳。價格以美元、歐元或瑞士法郎顯示。',
+          '根據 2026 年 12 月 1 日查閱的 Proton 幫助中心，支援信用卡和扣帳卡、PayPal、Apple Pay、Google Pay、比特幣、現金和銀行轉帳。主要貨幣為美元、歐元和瑞士法郎；在部分國家或地區，Proton 也可能透過信用卡、PayPal、Apple Pay 和 Google Pay 以當地貨幣收費。',
       },
       {
         question: '什麼是 Proton Unlimited？',
@@ -2983,17 +2983,17 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
       {
         question: '如果不喜欢，Proton 会退款吗？',
         answer:
-          '会。根据 2026 年 11 月 17 日查阅的 Proton VPN 方案页面，只要在 30 天内申请退款，Proton 会退还任何订阅的费用。根据 Proton 帮助中心，以现金和银行转账付款的订单不设退款。',
+          '会。根据 2026 年 12 月 1 日查阅的 Proton VPN 方案页面，只要在 30 天内申请退款，Proton 会退还任何订阅的费用。根据 Proton 帮助中心，以现金和银行转账付款的订单不设退款。',
       },
       {
         question: 'Proton 有免费方案吗？',
         answer:
-          '有。根据 2026 年 11 月 17 日查阅的方案页面，免费的 Proton VPN 同一时间保护 1 台设备，可使用 10 个国家或地区的服务器，免费账户包含邮箱和 Proton Drive 的 5 GB 空间。付费方案提供更多设备、容量和功能。',
+          '有。根据 2026 年 12 月 1 日查阅的方案页面，免费的 Proton VPN 同一时间保护 1 台设备，可使用 10 个国家或地区的服务器，免费账户包含邮箱和 Proton Drive 的 5 GB 空间。付费方案提供更多设备、容量和功能。',
       },
       {
         question: 'Proton 支持哪些付款方式？',
         answer:
-          '根据 2026 年 11 月 17 日查阅的 Proton 帮助中心，支持信用卡和借记卡、PayPal、Apple Pay、Google Pay、比特币、现金和银行转账。价格以美元、欧元或瑞士法郎显示。',
+          '根据 2026 年 12 月 1 日查阅的 Proton 帮助中心，支持信用卡和借记卡、PayPal、Apple Pay、Google Pay、比特币、现金和银行转账。主要货币为美元、欧元和瑞士法郎；在部分国家或地区，Proton 也可能通过银行卡、PayPal、Apple Pay 和 Google Pay 以当地货币收费。',
       },
       {
         question: '什么是 Proton Unlimited？',
@@ -3082,17 +3082,17 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
       {
         question: 'هل تعيد Proton أموالي إذا لم يعجبني المنتج؟',
         answer:
-          'نعم. بحسب صفحة باقات Proton VPN التي قُرئت في 17 نوفمبر 2026، تعيد Proton قيمة أي اشتراك إذا طُلب الاسترداد خلال 30 يومًا. أما المدفوعات النقدية والتحويلات المصرفية فلا تُسترد، بحسب مركز مساعدة Proton.',
+          'نعم. بحسب صفحة باقات Proton VPN التي قُرئت في 1 ديسمبر 2026، تعيد Proton قيمة أي اشتراك إذا طُلب الاسترداد خلال 30 يومًا. أما المدفوعات النقدية والتحويلات المصرفية فلا تُسترد، بحسب مركز مساعدة Proton.',
       },
       {
         question: 'هل لدى Proton باقة مجانية؟',
         answer:
-          'نعم. بحسب صفحات الباقات التي قُرئت في 17 نوفمبر 2026، تحمي Proton VPN المجانية جهازًا واحدًا في الوقت نفسه، بخوادم في 10 دول، ويشمل الحساب المجاني بريدًا إلكترونيًا و5 غيغابايت على Proton Drive. وتتيح الباقات المدفوعة أجهزة ومساحة وميزات أكثر.',
+          'نعم. بحسب صفحات الباقات التي قُرئت في 1 ديسمبر 2026، تحمي Proton VPN المجانية جهازًا واحدًا في الوقت نفسه، بخوادم في 10 دول، ويشمل الحساب المجاني بريدًا إلكترونيًا و5 غيغابايت على Proton Drive. وتتيح الباقات المدفوعة أجهزة ومساحة وميزات أكثر.',
       },
       {
         question: 'ما وسائل الدفع التي تقبلها Proton؟',
         answer:
-          'بحسب مركز مساعدة Proton، كما قُرئ في 17 نوفمبر 2026: بطاقات الائتمان والخصم وPayPal وApple Pay وGoogle Pay وBitcoin والدفع النقدي والتحويل المصرفي. تظهر الأسعار بالدولار أو اليورو أو الفرنك السويسري.',
+          'بحسب مركز مساعدة Proton، كما قُرئ في 1 ديسمبر 2026: بطاقات الائتمان والخصم وPayPal وApple Pay وGoogle Pay وBitcoin والدفع النقدي والتحويل المصرفي. العملات الرئيسية هي الدولار واليورو والفرنك السويسري؛ وفي بعض البلدان قد تحصّل Proton المبلغ أيضًا بالعملة المحلية عبر البطاقة وPayPal وApple Pay وGoogle Pay.',
       },
       {
         question: 'ما هي Proton Unlimited؟',
@@ -3139,7 +3139,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     reusable: 'Works on new purchases, for new customers and for those who already have a Hostinger account; renewals are not discounted',
     shipping: 'Does not apply',
     combinable:
-      "Works on top of Hostinger's Black Friday price (in our November 29, 2026 test, the 20% came off the sale price); stacking with other coupons has not been tested",
+      "Works on top of Hostinger's sale price (in our December 1, 2026 test, the 20% came off the Cyber Week price); stacking with other coupons has not been tested",
     aboutBrand:
       'Hostinger is a web hosting company offering hosting plans, a website builder, VPS, domains and email. Em Casa com Cecília has run on Hostinger since 2024, as a Node.js app. SONAR20 is the partnership coupon: 20% off the first period of a new purchase, for new and existing customers.',
     brandLogoAlt: 'Hostinger logo',
@@ -3147,12 +3147,12 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'What is the Hostinger 20% off referral and coupon code?',
         answer:
-          'The Hostinger coupon and referral code is SONAR20, taking 20% off the first period of an eligible new purchase for new and existing customers (in our November 29, 2026 test, 48-month Premium dropped from $95.52 to $76.42). Enter SONAR20 in "Have a coupon code?" in the cart and check "Coupon applied" before paying; renewals charge the list price.',
+          'The Hostinger coupon and referral code is SONAR20, taking 20% off the first period of an eligible new purchase for new and existing customers (in our December 1, 2026 test, 48-month Premium dropped from $95.52 to $76.42). Enter SONAR20 in "Have a coupon code?" in the cart and check "Coupon applied" before paying; renewals charge the list price.',
       },
       {
         question: 'Does the Hostinger coupon SONAR20 work today?',
         answer:
-          'Yes. In our November 29, 2026 test, SONAR20 took 20% off the 48-month Premium plan on Hostinger\'s global site. The date and the amounts of the test are in "How we tested the coupon", on this page.',
+          'Yes. In our December 1, 2026 test, SONAR20 took 20% off the 48-month Premium plan on Hostinger\'s global site. The date and the amounts of the test are in "How we tested the coupon", on this page.',
       },
       {
         question: 'Does SONAR20 work for existing Hostinger customers?',
@@ -3167,7 +3167,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Is there a 15% Hostinger coupon?',
         answer:
-          'SONAR20 gives more: 20% off the first period of a new purchase, for new and existing customers. In our test, the 20% came off the Black Friday price Hostinger was already showing.',
+          'SONAR20 gives more: 20% off the first period of a new purchase, for new and existing customers. In our test, the 20% came off the Cyber Week price Hostinger was already showing.',
       },
       {
         question: 'Does the coupon work on monthly plans?',
@@ -3187,7 +3187,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Does the coupon work during Hostinger\'s Black Friday?',
         answer:
-          'Yes. In our November 29, 2026 test, the 20% from SONAR20 came off the Black Friday price Hostinger was already showing in the cart.',
+          'Yes. In our December 1, 2026 test, the 20% from SONAR20 came off the Cyber Week price Hostinger was already showing in the cart.',
       },
       {
         question: 'Does the discount apply to renewals?',
@@ -3207,9 +3207,9 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     ],
     stacking: [{ benefit: 'promocoes', stacks: 'sim', condition: 'The 20% applies on top of the promotional price Hostinger already shows in the cart' }],
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'hostinger-coupon-code-referral', alt: 'Order summary in the Hostinger cart with the Coupon applied line and the SONAR20 tag' },
-    testedAt: '2026-11-29',
+    testedAt: '2026-12-01',
     testNote:
-      'We typed SONAR20 in the "Have a coupon code?" field of Hostinger\'s cart on the global site, in US dollars, without the referral link and without logging in. On the 48-month Premium plan the total went from $95.52 to $76.42, $19.10 less: 20% on top of the Black Friday price Hostinger was already showing. On the 48-month Unlimited plan, from $133.92 to $107.14. On VPS KVM 2, from $210.96 to $168.77 on 24 months and from $13.99 to $11.19 on 1 month.',
+      'We typed SONAR20 in the "Have a coupon code?" field of Hostinger\'s cart on the global site, in US dollars, without the referral link and without logging in. On the 48-month Premium plan the total went from $95.52 to $76.42, $19.10 less: 20% on top of the Cyber Week price Hostinger was already showing.',
     codeFieldLabel: 'Have a coupon code?',
     codeInstructions: [
       'Copy the code SONAR20 from the card above.',
@@ -3238,7 +3238,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     reusable: 'Funciona en compras nuevas, para clientes nuevos y para quienes ya tienen cuenta en Hostinger; la renovación no tiene descuento',
     shipping: 'No aplica',
     combinable:
-      'Funciona sobre el precio de Black Friday de Hostinger (en nuestra prueba del 29 de noviembre de 2026, el 20% se aplicó sobre el precio de oferta); no se ha probado combinarlo con otros cupones',
+      'Funciona sobre el precio de Black Friday de Hostinger (en nuestra prueba del 1 de diciembre de 2026, el 20% se aplicó sobre el precio de oferta); no se ha probado combinarlo con otros cupones',
     aboutBrand:
       'Hostinger es una empresa de hosting web que ofrece planes de hosting, creador de sitios web, VPS, dominios y correo electrónico. Em Casa com Cecília funciona en Hostinger desde 2024, como aplicación Node.js. SONAR20 es el cupón de la colaboración: 20% de descuento en el primer período de una compra nueva, para clientes nuevos y actuales.',
     brandLogoAlt: 'Logotipo de Hostinger',
@@ -3251,7 +3251,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: '¿El cupón de Hostinger SONAR20 funciona hoy?',
         answer:
-          'Sí. En nuestra prueba del 29 de noviembre de 2026, SONAR20 dio un 20% de descuento en el plan Premium de 48 meses en el sitio de Hostinger para España. La fecha y los importes de la prueba están en "Cómo probamos el cupón", en esta página.',
+          'Sí. En nuestra prueba del 1 de diciembre de 2026, SONAR20 dio un 20% de descuento en el plan Premium de 48 meses en el sitio de Hostinger para España. La fecha y los importes de la prueba están en "Cómo probamos el cupón", en esta página.',
       },
       {
         question: '¿SONAR20 funciona para clientes actuales de Hostinger?',
@@ -3286,7 +3286,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: '¿El cupón funciona durante el Black Friday de Hostinger?',
         answer:
-          'Sí. En nuestra prueba del 29 de noviembre de 2026, el 20% de SONAR20 se aplicó sobre el precio de Black Friday que Hostinger ya mostraba en el carrito.',
+          'Sí. En nuestra prueba del 1 de diciembre de 2026, el 20% de SONAR20 se aplicó sobre el precio de Black Friday que Hostinger ya mostraba en el carrito.',
       },
       {
         question: '¿El descuento se aplica a las renovaciones?',
@@ -3306,7 +3306,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     ],
     stacking: [{ benefit: 'promocoes', stacks: 'sim', condition: 'El 20% se aplica sobre el precio promocional que Hostinger ya muestra en el carrito' }],
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'cupon-hostinger-codigo-de-referido', alt: 'Resumen del pedido en el carrito de Hostinger con la línea Coupon applied y la etiqueta SONAR20' },
-    testedAt: '2026-11-29',
+    testedAt: '2026-12-01',
     testNote:
       'Escribimos SONAR20 en el campo del cupón del carrito de Hostinger, sin el enlace de referido y sin iniciar sesión. En el sitio de Hostinger para España, en euros, el plan Premium de 48 meses pasó de 85,92 € a 68,74 € antes de impuestos (17,18 € menos): el 20% sobre el precio de Black Friday que Hostinger ya mostraba. Los precios en otros países de habla hispana son distintos.',
     codeFieldLabel: 'Have a coupon code?',
@@ -3336,7 +3336,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     validity: 'Code promo valable pendant toute la durée du partenariat',
     reusable: `Valable sur les nouveaux achats, pour les nouveaux clients et pour ceux qui ont déjà un compte Hostinger${NBSP}; pas de réduction sur le renouvellement`,
     shipping: 'Sans objet',
-    combinable: `S’applique en plus du prix Black Friday de Hostinger (lors de notre test du 29 novembre 2026, les 20${NBSP}% ont été appliqués au prix soldé)${NBSP}; le cumul avec d’autres codes promo n’a pas été testé`,
+    combinable: `S’applique en plus du prix Black Friday de Hostinger (lors de notre test du 1er décembre 2026, les 20${NBSP}% ont été appliqués au prix soldé)${NBSP}; le cumul avec d’autres codes promo n’a pas été testé`,
     aboutBrand: `Hostinger est un hébergeur web qui propose des offres d’hébergement, un créateur de site, des VPS, des noms de domaine et des e-mails. Em Casa com Cecília est hébergé chez Hostinger depuis 2024, en tant qu’application Node.js. SONAR20 est le code promo du partenariat${NBSP}: 20${NBSP}% de réduction sur la première période d’un nouvel achat, pour les nouveaux clients et les clients existants.`,
     brandLogoAlt: 'Logo Hostinger',
     faqs: [
@@ -3347,7 +3347,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       },
       {
         question: `Le code promo Hostinger SONAR20 fonctionne-t-il aujourd’hui${NBSP}?`,
-        answer: `Oui. Lors de notre test du 29 novembre 2026, SONAR20 a donné 20${NBSP}% de réduction sur l’offre Premium de 48 mois sur le site français de Hostinger. La date et les montants du test figurent dans «${NBSP}Comment nous avons testé le code promo${NBSP}», sur cette page.`,
+        answer: `Oui. Lors de notre test du 1er décembre 2026, SONAR20 a donné 20${NBSP}% de réduction sur l’offre Premium de 48 mois sur le site français de Hostinger. La date et les montants du test figurent dans «${NBSP}Comment nous avons testé le code promo${NBSP}», sur cette page.`,
       },
       {
         question: `SONAR20 fonctionne-t-il pour les clients existants de Hostinger${NBSP}?`,
@@ -3378,7 +3378,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       },
       {
         question: `Le code fonctionne-t-il pendant le Black Friday de Hostinger${NBSP}?`,
-        answer: `Oui. Lors de notre test du 29 novembre 2026, les 20${NBSP}% de SONAR20 se sont appliqués au prix Black Friday que Hostinger affichait déjà dans le panier.`,
+        answer: `Oui. Lors de notre test du 1er décembre 2026, les 20${NBSP}% de SONAR20 se sont appliqués au prix Black Friday que Hostinger affichait déjà dans le panier.`,
       },
       {
         question: `La réduction s’applique-t-elle aux renouvellements${NBSP}?`,
@@ -3395,7 +3395,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     ],
     stacking: [{ benefit: 'promocoes', stacks: 'sim', condition: 'Les 20 % s’appliquent sur le prix promotionnel que Hostinger affiche déjà dans le panier' }],
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'code-promo-hostinger-parrainage', alt: 'Récapitulatif de commande dans le panier Hostinger avec la ligne Coupon applied et l’étiquette SONAR20' },
-    testedAt: '2026-11-29',
+    testedAt: '2026-12-01',
     testNote: `Nous avons saisi SONAR20 dans le champ du code promo du panier de Hostinger, sans le lien de parrainage et sans être connecté. Sur le site français de Hostinger, en euros, l’offre Premium de 48 mois est passée de 95,52${NBSP}€ à 76,42${NBSP}€ avant taxes (19,10${NBSP}€ de moins)${NBSP}: 20${NBSP}% sur le prix Black Friday que Hostinger affichait déjà.`,
     codeFieldLabel: 'Have a coupon code?',
     codeInstructions: [
@@ -3423,7 +3423,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     validity: 'Gutschein gültig, solange die Partnerschaft läuft',
     reusable: 'Gilt bei Neukäufen, für Neukunden und für alle, die bereits ein Hostinger-Konto haben; Verlängerungen sind nicht rabattiert',
     shipping: 'Entfällt',
-    combinable: `Gilt zusätzlich zum Black-Friday-Preis von Hostinger (beim Test am 29. November 2026 wurden die 20${NBSP}% vom Aktionspreis abgezogen); die Kombination mit anderen Gutscheinen wurde nicht getestet`,
+    combinable: `Gilt zusätzlich zum Black-Friday-Preis von Hostinger (beim Test am 1. Dezember 2026 wurden die 20${NBSP}% vom Aktionspreis abgezogen); die Kombination mit anderen Gutscheinen wurde nicht getestet`,
     aboutBrand: `Hostinger ist ein Webhosting-Anbieter mit Hosting-Tarifen, Website-Baukasten, VPS, Domains und E-Mail. Em Casa com Cecília läuft seit 2024 bei Hostinger als Node.js-Anwendung. SONAR20 ist der Partnergutschein: 20${NBSP}% Rabatt auf die erste Laufzeit eines Neukaufs, für Neu- und Bestandskunden.`,
     brandLogoAlt: 'Hostinger-Logo',
     faqs: [
@@ -3434,7 +3434,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       },
       {
         question: `Funktioniert der Gutschein SONAR20 heute?`,
-        answer: `Ja. Beim Test am 29. November 2026 hat SONAR20 auf der deutschen Hostinger-Seite 20${NBSP}% vom Tarif Premium mit 48 Monaten Laufzeit abgezogen. Das Datum und die Beträge des Tests stehen auf dieser Seite unter „So haben wir den Gutschein getestet“.`,
+        answer: `Ja. Beim Test am 1. Dezember 2026 hat SONAR20 auf der deutschen Hostinger-Seite 20${NBSP}% vom Tarif Premium mit 48 Monaten Laufzeit abgezogen. Das Datum und die Beträge des Tests stehen auf dieser Seite unter „So haben wir den Gutschein getestet“.`,
       },
       {
         question: `Gilt SONAR20 auch für bestehende Hostinger-Kunden?`,
@@ -3465,7 +3465,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       },
       {
         question: `Gilt der Gutschein während des Black Friday von Hostinger?`,
-        answer: `Ja. Beim Test am 29. November 2026 wurden die 20${NBSP}% von SONAR20 auf den Black-Friday-Preis abgezogen, den Hostinger im Warenkorb schon anzeigte.`,
+        answer: `Ja. Beim Test am 1. Dezember 2026 wurden die 20${NBSP}% von SONAR20 auf den Black-Friday-Preis abgezogen, den Hostinger im Warenkorb schon anzeigte.`,
       },
       {
         question: `Gilt der Rabatt auch bei Verlängerungen?`,
@@ -3482,7 +3482,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     ],
     stacking: [{ benefit: 'promocoes', stacks: 'sim', condition: 'Die 20 % gelten auf den Aktionspreis, den Hostinger bereits im Warenkorb anzeigt' }],
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'hostinger-gutschein-empfehlungscode', alt: 'Bestellübersicht im Hostinger-Warenkorb mit der Zeile Coupon applied und dem Etikett SONAR20' },
-    testedAt: '2026-11-29',
+    testedAt: '2026-12-01',
     testNote: `Wir haben SONAR20 im Gutscheinfeld im Warenkorb von Hostinger eingegeben, ohne den Empfehlungslink und ohne Anmeldung. Auf der deutschen Hostinger-Seite, in Euro, sank der Tarif Premium mit 48 Monaten Laufzeit vor Steuern von 95,52${NBSP}€ auf 76,42${NBSP}€, also 19,10${NBSP}€ weniger: 20${NBSP}% auf den Black-Friday-Preis, den Hostinger schon anzeigte.`,
     codeFieldLabel: 'Have a coupon code?',
     codeInstructions: [
@@ -3511,7 +3511,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     reusable: 'Vale sui nuovi acquisti, per i nuovi clienti e per chi ha già un account Hostinger; il rinnovo non è scontato',
     shipping: 'Non applicabile',
     combinable:
-      'Vale in aggiunta al prezzo Black Friday di Hostinger (nel nostro test del 29 novembre 2026 il 20% è stato applicato sul prezzo scontato); la combinazione con altri coupon non è stata testata',
+      'Vale in aggiunta al prezzo Black Friday di Hostinger (nel nostro test del 1º dicembre 2026 il 20% è stato applicato sul prezzo scontato); la combinazione con altri coupon non è stata testata',
     aboutBrand:
       'Hostinger è un’azienda di web hosting che offre piani di hosting, website builder, VPS, domini ed e-mail. Em Casa com Cecília è ospitato su Hostinger dal 2024, come applicazione Node.js. SONAR20 è il coupon della partnership: 20% di sconto sul primo periodo di un nuovo acquisto, per clienti nuovi ed esistenti.',
     brandLogoAlt: 'Logo di Hostinger',
@@ -3524,7 +3524,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Il coupon Hostinger SONAR20 funziona oggi?',
         answer:
-          'Sì. Nel nostro test del 29 novembre 2026, SONAR20 ha dato il 20% di sconto sul piano Premium da 48 mesi sul sito italiano di Hostinger. La data e gli importi del test sono in "Come abbiamo testato il coupon", su questa pagina.',
+          'Sì. Nel nostro test del 1º dicembre 2026, SONAR20 ha dato il 20% di sconto sul piano Premium da 48 mesi sul sito italiano di Hostinger. La data e gli importi del test sono in "Come abbiamo testato il coupon", su questa pagina.',
       },
       {
         question: 'SONAR20 vale per i clienti Hostinger già esistenti?',
@@ -3559,7 +3559,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Il coupon funziona durante il Black Friday di Hostinger?',
         answer:
-          'Sì. Nel nostro test del 29 novembre 2026, il 20% di SONAR20 è stato applicato sul prezzo Black Friday che Hostinger già mostrava nel carrello.',
+          'Sì. Nel nostro test del 1º dicembre 2026, il 20% di SONAR20 è stato applicato sul prezzo Black Friday che Hostinger già mostrava nel carrello.',
       },
       {
         question: 'Lo sconto vale anche per i rinnovi?',
@@ -3579,7 +3579,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     ],
     stacking: [{ benefit: 'promocoes', stacks: 'sim', condition: 'Il 20% si applica sul prezzo promozionale che Hostinger mostra già nel carrello' }],
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'coupon-hostinger-codice-invito', alt: 'Riepilogo dell’ordine nel carrello Hostinger con la riga Coupon applied e l’etichetta SONAR20' },
-    testedAt: '2026-11-29',
+    testedAt: '2026-12-01',
     testNote:
       'Abbiamo inserito SONAR20 nel campo del coupon del carrello di Hostinger, senza il link di referral e senza fare il login. Sul sito italiano di Hostinger, in euro, il piano Premium da 48 mesi è passato da 95,52 € a 76,42 € prima delle tasse, 19,10 € in meno: il 20% sul prezzo Black Friday che Hostinger mostrava già.',
     codeFieldLabel: 'Have a coupon code?',
@@ -3609,7 +3609,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     reusable: '신규 구매 시 신규 고객과 이미 Hostinger 계정이 있는 고객 모두 사용 가능(갱신은 할인 없음)',
     shipping: '해당 없음',
     combinable:
-      'Hostinger의 블랙 프라이데이 가격에 추가로 적용됩니다(2026년 11월 29일 테스트에서 20%는 할인가에 적용됨). 다른 쿠폰과의 중복 사용은 테스트하지 않았습니다',
+      'Hostinger의 블랙 프라이데이 가격에 추가로 적용됩니다(2026년 12월 1일 테스트에서 20%는 할인가에 적용됨). 다른 쿠폰과의 중복 사용은 테스트하지 않았습니다',
     aboutBrand:
       'Hostinger는 웹 호스팅 회사로, 호스팅 요금제, 웹사이트 빌더, VPS, 도메인, 이메일을 제공합니다. Em Casa com Cecília는 2024년부터 Node.js 애플리케이션으로 Hostinger에서 운영 중입니다. SONAR20은 파트너십 쿠폰으로, 신규 구매의 첫 결제 기간에 20% 할인되며 신규 및 기존 고객이 사용할 수 있습니다.',
     brandLogoAlt: 'Hostinger 로고',
@@ -3622,7 +3622,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Hostinger 쿠폰 SONAR20은 지금도 작동하나요?',
         answer:
-          '네. 2026년 11월 29일 테스트에서 SONAR20은 Hostinger 한국 사이트의 48개월 Premium 요금제에 20% 할인을 적용했습니다. 테스트 날짜와 금액은 이 페이지의 "쿠폰 테스트 방법"에 있습니다.',
+          '네. 2026년 12월 1일 테스트에서 SONAR20은 Hostinger 한국 사이트의 48개월 Premium 요금제에 20% 할인을 적용했습니다. 테스트 날짜와 금액은 이 페이지의 "쿠폰 테스트 방법"에 있습니다.',
       },
       {
         question: 'SONAR20은 기존 Hostinger 고객도 쓸 수 있나요?',
@@ -3657,7 +3657,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: '쿠폰은 Hostinger 블랙 프라이데이 기간에도 적용되나요?',
         answer:
-          '네. 2026년 11월 29일 테스트에서 SONAR20의 20%는 장바구니에 이미 표시된 블랙 프라이데이 가격에 적용되었습니다.',
+          '네. 2026년 12월 1일 테스트에서 SONAR20의 20%는 장바구니에 이미 표시된 블랙 프라이데이 가격에 적용되었습니다.',
       },
       {
         question: '할인은 갱신에도 적용되나요?',
@@ -3677,7 +3677,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     ],
     stacking: [{ benefit: 'promocoes', stacks: 'sim', condition: 'Hostinger가 장바구니에 이미 보여 주는 프로모션 가격에 20%가 적용됩니다' }],
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'hostinger-referral-code-ko', alt: 'Hostinger 장바구니의 주문 요약. Coupon applied 줄과 SONAR20 라벨이 보입니다' },
-    testedAt: '2026-11-29',
+    testedAt: '2026-12-01',
     testNote:
       '추천 링크 없이, 로그인하지 않은 상태로 Hostinger 장바구니의 쿠폰 입력란에 SONAR20을 입력했습니다. Hostinger 한국 사이트에서 원화 기준으로 48개월 Premium 요금제의 세금 전 금액은 ₩133,392에서 ₩106,714로, ₩26,678 줄었습니다. Hostinger가 이미 보여 주던 블랙 프라이데이 가격에 20%가 추가로 적용된 금액입니다.',
     codeFieldLabel: 'Have a coupon code?',
@@ -3707,7 +3707,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     reusable: '新規購入なら、新規のお客様にも、すでにHostingerのアカウントをお持ちの方にも使えます（更新は割引なし）',
     shipping: '該当なし',
     combinable:
-      'Hostingerのブラックフライデー価格にさらに適用されます（2026年11月29日のテストでは、20%はセール価格から割り引かれました）。他のクーポンとの併用はテストしていません',
+      'Hostingerのブラックフライデー価格にさらに適用されます（2026年12月1日のテストでは、20%はセール価格から割り引かれました）。他のクーポンとの併用はテストしていません',
     aboutBrand:
       'Hostingerは、ホスティングプラン、Webサイトビルダー、VPS、ドメイン、メールを提供するWebホスティング会社です。Em Casa com CecíliaはNode.jsアプリとして2024年からHostingerで運営しています。SONAR20はパートナーシップのクーポンで、新規購入の最初の期間が20%オフになり、新規・既存の顧客が利用できます。',
     brandLogoAlt: 'Hostingerのロゴ',
@@ -3720,7 +3720,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Hostingerのクーポン SONAR20 は今も使えますか？',
         answer:
-          'はい。2026年11月29日のテストでは、SONAR20はHostingerの日本サイトで、48か月のPremiumプランを20%オフにしました。テストの日付と金額は、このページの「クーポンのテスト方法」に載っています。',
+          'はい。2026年12月1日のテストでは、SONAR20はHostingerの日本サイトで、48か月のPremiumプランを20%オフにしました。テストの日付と金額は、このページの「クーポンのテスト方法」に載っています。',
       },
       {
         question: 'SONAR20は既存のHostinger顧客も使えますか？',
@@ -3755,7 +3755,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Hostingerのブラックフライデー期間中もクーポンは使えますか？',
         answer:
-          'はい。2026年11月29日のテストでは、SONAR20の20%は、カートにすでに表示されていたブラックフライデー価格から割り引かれました。',
+          'はい。2026年12月1日のテストでは、SONAR20の20%は、カートにすでに表示されていたブラックフライデー価格から割り引かれました。',
       },
       {
         question: '更新時の料金にも割引は適用されますか？',
@@ -3775,7 +3775,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     ],
     stacking: [{ benefit: 'promocoes', stacks: 'sim', condition: 'Hostingerがカートにすでに表示しているプロモーション価格に、20%が適用されます' }],
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'hostinger-referral-code-ja', alt: 'HostingerのカートにあるCoupon applied行とSONAR20のラベルが表示された注文概要' },
-    testedAt: '2026-11-29',
+    testedAt: '2026-12-01',
     testNote:
       '紹介リンクを使わず、ログインもせずに、Hostingerのカートのクーポン入力欄にSONAR20を入力しました。Hostingerの日本サイトでは、日本円で、48か月のPremiumプランの合計（税別）が14,352円から11,482円になり、2,870円安くなりました。Hostingerがすでに表示していたブラックフライデー価格からさらに20%割り引かれています。',
     codeFieldLabel: 'Have a coupon code?',
@@ -3803,7 +3803,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     reusable: '新購買時，新客與已有 Hostinger 帳戶的客戶皆適用（續約不打折）',
     shipping: '不適用',
     combinable:
-      '可疊加在 Hostinger 的黑色星期五價格上（在 2026 年 11 月 29 日的測試中，20% 是在特價上再打折）；與其他優惠碼併用尚未測試',
+      '可疊加在 Hostinger 的特價上（在 2026 年 12 月 1 日的測試中，20% 是在 Cyber Week 價格上再打折）；與其他優惠碼併用尚未測試',
     aboutBrand:
       'Hostinger 是一家網站主機公司，提供主機方案、網站建置工具、VPS、網域與電子郵件。Em Casa com Cecília 自 2024 年起以 Node.js 應用程式架設在 Hostinger 上。SONAR20 是合作優惠碼：新購買第一個計費期間享 20% 折扣，新客與既有客戶皆可使用。',
     brandLogoAlt: 'Hostinger 標誌',
@@ -3816,7 +3816,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Hostinger 優惠碼 SONAR20 現在還能用嗎？',
         answer:
-          '可以。在 2026 年 11 月 29 日的測試中，SONAR20 在 Hostinger 全球網站為 48 個月期的 Premium 方案打了 20% 折扣。測試日期與金額請見本頁的「我們如何測試優惠碼」。',
+          '可以。在 2026 年 12 月 1 日的測試中，SONAR20 在 Hostinger 全球網站為 48 個月期的 Premium 方案打了 20% 折扣。測試日期與金額請見本頁的「我們如何測試優惠碼」。',
       },
       {
         question: 'SONAR20 適用於既有的 Hostinger 客戶嗎？',
@@ -3831,7 +3831,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Hostinger 有 15% 的優惠碼嗎？',
         answer:
-          'SONAR20 的折扣更多：新購買第一個計費期間打 20% 折扣，新舊客戶都適用。在我們的測試中，這 20% 是在 Hostinger 已顯示的黑色星期五價格上再降的。',
+          'SONAR20 的折扣更多：新購買第一個計費期間打 20% 折扣，新舊客戶都適用。在我們的測試中，這 20% 是在 Hostinger 已顯示的 Cyber Week 價格上再降的。',
       },
       {
         question: '優惠碼適用於月繳方案嗎？',
@@ -3851,7 +3851,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Hostinger 黑色星期五期間也能用嗎？',
         answer:
-          '可以。在 2026 年 11 月 29 日的測試中，SONAR20 的 20% 是疊加在購物車裡已顯示的黑色星期五價格上。',
+          '可以。在 2026 年 12 月 1 日的測試中，SONAR20 的 20% 是疊加在購物車裡已顯示的 Cyber Week 價格上。',
       },
       {
         question: '折扣也適用於續約嗎？',
@@ -3871,9 +3871,9 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     ],
     stacking: [{ benefit: 'promocoes', stacks: 'sim', condition: '20% 折扣會套用在 Hostinger 購物車已顯示的促銷價上' }],
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'hostinger-referral-code-zh-hant', alt: 'Hostinger 購物車中的訂單摘要，顯示 Coupon applied 一行和 SONAR20 標籤' },
-    testedAt: '2026-11-29',
+    testedAt: '2026-12-01',
     testNote:
-      '我們在 Hostinger 全球站的購物車「Have a coupon code?」欄位輸入 SONAR20，以美元計價，未使用推薦連結，也沒有登入。48 個月期 Premium 方案的總額從 $95.52 降到 $76.42，少了 $19.10：也就是在 Hostinger 已顯示的黑色星期五價格上再打 20%。48 個月期 Unlimited 方案從 $133.92 降到 $107.14。VPS KVM 2 在 24 個月期從 $210.96 降到 $168.77，在 1 個月期從 $13.99 降到 $11.19。',
+      '我們在 Hostinger 全球站的購物車「Have a coupon code?」欄位輸入 SONAR20，以美元計價，未使用推薦連結，也沒有登入。48 個月期 Premium 方案的總額從 $95.52 降到 $76.42，少了 $19.10：也就是在 Hostinger 已顯示的 Cyber Week 價格上再打 20%。',
     codeFieldLabel: 'Have a coupon code?',
     codeInstructions: [
       '從上方的卡片複製代碼 SONAR20。',
@@ -3900,7 +3900,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     reusable: '新购买时，新客户和已拥有 Hostinger 账户的客户均可使用（续费不打折）',
     shipping: '不适用',
     combinable:
-      '可叠加在 Hostinger 的黑色星期五价格上（在 2026 年 11 月 29 日的测试中，20% 是在促销价基础上再打折）；与其他优惠码叠加尚未测试',
+      '可叠加在 Hostinger 的促销价上（在 2026 年 12 月 1 日的测试中，20% 是在 Cyber Week 价格基础上再打折）；与其他优惠码叠加尚未测试',
     aboutBrand:
       'Hostinger 是一家网站主机公司，提供主机套餐、建站工具、VPS、域名和电子邮箱。Em Casa com Cecília 自 2024 年起以 Node.js 应用运行在 Hostinger 上。SONAR20 是合作优惠码：新购买第一个计费周期享 20% 折扣，新客户和现有客户均可使用。',
     brandLogoAlt: 'Hostinger 标志',
@@ -3913,7 +3913,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Hostinger 优惠码 SONAR20 现在还能用吗？',
         answer:
-          '可以。在 2026 年 11 月 29 日的测试中，SONAR20 在 Hostinger 全球网站为 48 个月期的 Premium 套餐打了 20% 折扣。测试日期与金额请见本页的“我们如何测试优惠码”。',
+          '可以。在 2026 年 12 月 1 日的测试中，SONAR20 在 Hostinger 全球网站为 48 个月期的 Premium 套餐打了 20% 折扣。测试日期与金额请见本页的“我们如何测试优惠码”。',
       },
       {
         question: 'SONAR20 适用于现有的 Hostinger 客户吗？',
@@ -3928,7 +3928,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Hostinger 有 15% 的优惠码吗？',
         answer:
-          'SONAR20 的折扣更多：新购买第一个计费周期打 20% 折扣，新老客户都适用。在我们的测试中，这 20% 是在 Hostinger 已显示的黑色星期五价格上再降的。',
+          'SONAR20 的折扣更多：新购买第一个计费周期打 20% 折扣，新老客户都适用。在我们的测试中，这 20% 是在 Hostinger 已显示的 Cyber Week 价格上再降的。',
       },
       {
         question: '优惠码适用于月付套餐吗？',
@@ -3948,7 +3948,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Hostinger 黑色星期五期间也能用吗？',
         answer:
-          '可以。在 2026 年 11 月 29 日的测试中，SONAR20 的 20% 是叠加在购物车里已显示的黑色星期五价格上。',
+          '可以。在 2026 年 12 月 1 日的测试中，SONAR20 的 20% 是叠加在购物车里已显示的 Cyber Week 价格上。',
       },
       {
         question: '折扣也适用于续费吗？',
@@ -3968,9 +3968,9 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     ],
     stacking: [{ benefit: 'promocoes', stacks: 'sim', condition: '20% 折扣会应用在 Hostinger 购物车已显示的促销价上' }],
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'hostinger-referral-code-zh-hans', alt: 'Hostinger 购物车中的订单摘要，显示 Coupon applied 一行和 SONAR20 标签' },
-    testedAt: '2026-11-29',
+    testedAt: '2026-12-01',
     testNote:
-      '我们在 Hostinger 全球站的购物车「Have a coupon code?」栏输入了 SONAR20，以美元计价，未使用推荐链接，也没有登录。48 个月期 Premium 套餐的总额从 $95.52 降到 $76.42，少了 $19.10：也就是在 Hostinger 已显示的黑色星期五价格上再打 20%。48 个月期 Unlimited 套餐从 $133.92 降到 $107.14。VPS KVM 2 在 24 个月期从 $210.96 降到 $168.77，在 1 个月期从 $13.99 降到 $11.19。',
+      '我们在 Hostinger 全球站的购物车「Have a coupon code?」栏输入了 SONAR20，以美元计价，未使用推荐链接，也没有登录。48 个月期 Premium 套餐的总额从 $95.52 降到 $76.42，少了 $19.10：也就是在 Hostinger 已显示的 Cyber Week 价格上再打 20%。',
     codeFieldLabel: 'Have a coupon code?',
     codeInstructions: [
       '从上方卡片复制代码 SONAR20。',
@@ -3998,7 +3998,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     reusable: 'يعمل على المشتريات الجديدة، للعملاء الجدد ولمن لديهم حساب على Hostinger بالفعل؛ لا خصم على التجديد',
     shipping: 'لا ينطبق',
     combinable:
-      'يعمل فوق سعر الجمعة البيضاء في Hostinger (في اختبارنا بتاريخ 29 نوفمبر 2026 طُبّق الخصم البالغ 20% على سعر العرض)؛ لم نختبر الجمع مع كوبونات أخرى',
+      'يعمل فوق سعر العرض في Hostinger (في اختبارنا بتاريخ 1 ديسمبر 2026 طُبّق الخصم البالغ 20% على سعر Cyber Week)؛ لم نختبر الجمع مع كوبونات أخرى',
     aboutBrand:
       'Hostinger شركة استضافة مواقع تقدم باقات استضافة ومنشئ مواقع وخوادم VPS ونطاقات وبريدًا إلكترونيًا. يعمل موقع Em Casa com Cecília على Hostinger منذ عام 2024 كتطبيق Node.js. الرمز SONAR20 هو كوبون الشراكة: خصم 20% على الفترة الأولى من الشراء الجديد للعملاء الجدد والحاليين.',
     brandLogoAlt: 'شعار Hostinger',
@@ -4011,7 +4011,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'هل يعمل كوبون Hostinger SONAR20 اليوم؟',
         answer:
-          'نعم. في اختبارنا بتاريخ 29 نوفمبر 2026 خصم SONAR20 نسبة 20% من باقة Premium لمدة 48 شهرًا على موقع Hostinger العالمي. تجد تاريخ الاختبار ومبالغه في قسم «كيف اختبرنا الكوبون» في هذه الصفحة.',
+          'نعم. في اختبارنا بتاريخ 1 ديسمبر 2026 خصم SONAR20 نسبة 20% من باقة Premium لمدة 48 شهرًا على موقع Hostinger العالمي. تجد تاريخ الاختبار ومبالغه في قسم «كيف اختبرنا الكوبون» في هذه الصفحة.',
       },
       {
         question: 'هل يعمل SONAR20 للعملاء الحاليين في Hostinger؟',
@@ -4026,7 +4026,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'هل يوجد كوبون Hostinger بنسبة 15%؟',
         answer:
-          'يمنحك SONAR20 أكثر من ذلك: خصم 20% على الفترة الأولى من الشراء الجديد للعملاء الجدد والحاليين. وفي اختبارنا طُبّق الخصم البالغ 20% على سعر الجمعة البيضاء الذي كانت Hostinger تعرضه بالفعل.',
+          'يمنحك SONAR20 أكثر من ذلك: خصم 20% على الفترة الأولى من الشراء الجديد للعملاء الجدد والحاليين. وفي اختبارنا طُبّق الخصم البالغ 20% على سعر Cyber Week الذي كانت Hostinger تعرضه بالفعل.',
       },
       {
         question: 'هل يعمل الكوبون على الباقات الشهرية؟',
@@ -4046,7 +4046,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'هل يعمل الكوبون خلال الجمعة البيضاء في Hostinger؟',
         answer:
-          'نعم. في اختبارنا بتاريخ 29 نوفمبر 2026 طُبّق خصم SONAR20 البالغ 20% على سعر الجمعة البيضاء الذي كانت Hostinger تعرضه بالفعل في السلة.',
+          'نعم. في اختبارنا بتاريخ 1 ديسمبر 2026 طُبّق خصم SONAR20 البالغ 20% على سعر Cyber Week الذي كانت Hostinger تعرضه بالفعل في السلة.',
       },
       {
         question: 'هل ينطبق الخصم على التجديدات؟',
@@ -4066,9 +4066,9 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     ],
     stacking: [{ benefit: 'promocoes', stacks: 'sim', condition: 'يُطبَّق الخصم البالغ 20% فوق السعر الترويجي الذي تعرضه Hostinger بالفعل في السلة' }],
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'hostinger-referral-code-ar', alt: 'ملخص الطلب في سلة Hostinger مع سطر Coupon applied وعلامة SONAR20' },
-    testedAt: '2026-11-29',
+    testedAt: '2026-12-01',
     testNote:
-      'كتبنا SONAR20 في خانة "Have a coupon code?" في سلة Hostinger على الموقع العالمي، بالدولار الأمريكي، دون رابط الإحالة ودون تسجيل الدخول. في باقة Premium لمدة 48 شهرًا انخفض الإجمالي من $95.52 إلى $76.42، أي بفارق $19.10: خصم 20% فوق سعر الجمعة البيضاء الذي كانت Hostinger تعرضه بالفعل. وفي باقة Unlimited لمدة 48 شهرًا من $133.92 إلى $107.14. وفي VPS KVM 2 من $210.96 إلى $168.77 لمدة 24 شهرًا ومن $13.99 إلى $11.19 لمدة شهر واحد.',
+      'كتبنا SONAR20 في خانة "Have a coupon code?" في سلة Hostinger على الموقع العالمي، بالدولار الأمريكي، دون رابط الإحالة ودون تسجيل الدخول. في باقة Premium لمدة 48 شهرًا انخفض الإجمالي من $95.52 إلى $76.42، أي بفارق $19.10: خصم 20% فوق سعر Cyber Week الذي كانت Hostinger تعرضه بالفعل.',
     codeFieldLabel: 'Have a coupon code?',
     codeInstructions: [
       'انسخ الرمز SONAR20 من البطاقة أعلاه.',
@@ -4218,7 +4218,7 @@ const STARLINK_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation>
       {
         question: 'Does Starlink have a 12-month contract?',
         answer:
-          'It depends on the country and the order. On the order pages we read on November 23, 2026, the US (Nevada) and the UK showed the kit as a rental with no minimum contract (the UK page says “No contracts”), and anyone who cancels returns the rented hardware. Before you pay, the order summary shows the rule and what the 30-day trial refunds; a rented kit has to go back in good condition.',
+          'It depends on the country and the order. On the order pages we read, the US (Nevada) and the UK showed the kit as a rental with no minimum contract (the UK page says “No contracts”), and anyone who cancels returns the rented hardware. Before you pay, the order summary shows the rule and what the 30-day trial refunds; a rented kit has to go back in good condition.',
       },
       {
         question: 'Do I need to copy a code to get the reward?',
@@ -4296,7 +4296,7 @@ const STARLINK_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation>
       {
         question: '¿Starlink tiene permanencia de 12 meses?',
         answer:
-          'Depende del país y del pedido. En las páginas de pedido que leímos el 23 de noviembre de 2026, España (Madrid) ofrecía el kit en alquiler y sin permanencia, y quien cancela devuelve el kit alquilado. En México, el Standard 4 X con descuento exige un “Plazo de 12 meses”, con una tarifa por cancelación anticipada. Antes de pagar, el resumen del pedido muestra la regla y qué se reembolsa en la prueba de 30 días; el kit alquilado debe volver en buen estado.',
+          'Depende del país y del pedido. En las páginas de pedido que leímos, España (Madrid) ofrecía el kit en alquiler y sin permanencia, y quien cancela devuelve el kit alquilado. En México, el Standard 4 X con descuento exige un “Plazo de 12 meses”, con una tarifa por cancelación anticipada. Antes de pagar, el resumen del pedido muestra la regla y qué se reembolsa en la prueba de 30 días; el kit alquilado debe volver en buen estado.',
       },
       {
         question: '¿Necesito copiar un código para recibir la recompensa?',
@@ -4374,7 +4374,7 @@ const STARLINK_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation>
       {
         question: 'Starlink impose-t-il un engagement de 12 mois ?',
         answer:
-          'Cela dépend du pays et de la commande. Sur la page de commande lue le 23 novembre 2026, la France (Paris) proposait le kit en location, sans durée minimale, et celui qui résilie retourne le matériel loué. Avant le paiement, le récapitulatif de la commande affiche la règle et ce que rembourse l’essai de 30 jours ; le kit loué doit être rendu en bon état.',
+          'Cela dépend du pays et de la commande. Sur la page de commande lue, la France (Paris) proposait le kit en location, sans durée minimale, et celui qui résilie retourne le matériel loué. Avant le paiement, le récapitulatif de la commande affiche la règle et ce que rembourse l’essai de 30 jours ; le kit loué doit être rendu en bon état.',
       },
       {
         question: 'Dois-je copier un code pour recevoir la récompense\u00a0?',
@@ -4452,7 +4452,7 @@ const STARLINK_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation>
       {
         question: 'Hat Starlink eine Vertragsbindung von 12 Monaten?',
         answer:
-          'Das hängt vom Land und von der Bestellung ab. Auf der Bestellseite, die wir am 23. November 2026 gelesen haben, gab es in Deutschland (Berlin) das Rental-Kit, mit einem Vertrag von Monat zu Monat auf unbestimmte Zeit; laut Seite ist die Kündigung gebührenfrei, und das gemietete Hardware-Set schickst du zurück. Vor dem Bezahlen zeigt die Bestellübersicht die Regel und was der 30-tägige Test erstattet; das gemietete Kit muss in gutem Zustand zurück.',
+          'Das hängt vom Land und von der Bestellung ab. Auf der Bestellseite, die wir gelesen haben, gab es in Deutschland (Berlin) das Rental-Kit, mit einem Vertrag von Monat zu Monat auf unbestimmte Zeit; laut Seite ist die Kündigung gebührenfrei, und das gemietete Hardware-Set schickst du zurück. Vor dem Bezahlen zeigt die Bestellübersicht die Regel und was der 30-tägige Test erstattet; das gemietete Kit muss in gutem Zustand zurück.',
       },
       {
         question: 'Muss ich einen Code kopieren, um die Prämie zu bekommen?',
@@ -4530,7 +4530,7 @@ const STARLINK_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation>
       {
         question: 'Starlink ha un vincolo di 12 mesi?',
         answer:
-          'Dipende dal paese e dall\'ordine. Nella pagina d\'ordine letta il 23 novembre 2026, l\'Italia (Milano) indicava “Nessun contratto, prova di 30 giorni” e il kit a noleggio; se disdici, restituisci il kit. Prima di pagare, il riepilogo dell\'ordine mostra la regola e cosa rimborsa la prova di 30 giorni; il kit a noleggio va restituito in buono stato.',
+          'Dipende dal paese e dall\'ordine. Nella pagina d\'ordine letta, l\'Italia (Milano) indicava “Nessun contratto, prova di 30 giorni” e il kit a noleggio; se disdici, restituisci il kit. Prima di pagare, il riepilogo dell\'ordine mostra la regola e cosa rimborsa la prova di 30 giorni; il kit a noleggio va restituito in buono stato.',
       },
       {
         question: 'Devo copiare un codice per ricevere il premio?',
@@ -4608,7 +4608,7 @@ const STARLINK_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation>
       {
         question: 'Starlink에는 12개월 약정이 있나요?',
         answer:
-          '국가와 주문에 따라 다릅니다. 2026년 11월 23일에 확인한 한국(서울) 주문 페이지에서는 키트를 구매하는 방식만 있었고, 약정도 임대도 없었습니다. 결제 전에 주문 요약에서 규정과 30일 체험 기간에 환불되는 항목을 확인할 수 있으며, 임대 키트는 좋은 상태로 반납해야 합니다.',
+          '국가와 주문에 따라 다릅니다. 확인한 한국(서울) 주문 페이지에서는 키트를 구매하는 방식만 있었고, 약정도 임대도 없었습니다. 결제 전에 주문 요약에서 규정과 30일 체험 기간에 환불되는 항목을 확인할 수 있으며, 임대 키트는 좋은 상태로 반납해야 합니다.',
       },
       {
         question: '보상을 받으려면 코드를 복사해야 하나요?',
@@ -4686,7 +4686,7 @@ const STARLINK_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation>
       {
         question: 'Starlink には 12 か月の契約期間がありますか？',
         answer:
-          '国と注文内容によります。2026 年 11 月 23 日に確認した日本（東京）の注文ページでは、Mini はレンタルで、契約期間の定めはなく、解約するときはレンタルした機器を返却します。30 日間の無料お試しもあります。支払い前に、注文の概要でルールと 30 日間のお試しで返金される内容を確認できます。レンタルのキットは良好な状態で返却する必要があります。',
+          '国と注文内容によります。確認した日本（東京）の注文ページでは、Mini はレンタルで、契約期間の定めはなく、解約するときはレンタルした機器を返却します。30 日間の無料お試しもあります。支払い前に、注文の概要でルールと 30 日間のお試しで返金される内容を確認できます。レンタルのキットは良好な状態で返却する必要があります。',
       },
       {
         question: '特典を受け取るのにコードをコピーする必要はありますか？',
@@ -4764,7 +4764,7 @@ const STARLINK_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation>
       {
         question: 'Starlink 有 12 個月的合約嗎？',
         answer:
-          '視你地址所在的國家而定。我們在 2026 年 11 月 23 日讀取的訂購頁面有三種情況：購買套件、無合約（例如馬來西亞 100 Mbps、韓國、阿曼）；套件採租用，取消時須退回（例如美國、日本、歐洲、馬來西亞 Max）；或補貼套件並綁定 12 個月（例如巴西 Max、墨西哥 Standard 4 X）。付款前，訂單摘要會顯示規則，以及 30 天試用期內可退還的項目；租用的套件須以良好狀態退回。',
+          '視你地址所在的國家而定。我們讀取的訂購頁面有三種情況：購買套件、無合約（例如馬來西亞 100 Mbps、韓國、阿曼）；套件採租用，取消時須退回（例如美國、日本、歐洲、馬來西亞 Max）；或補貼套件並綁定 12 個月（例如巴西 Max、墨西哥 Standard 4 X）。付款前，訂單摘要會顯示規則，以及 30 天試用期內可退還的項目；租用的套件須以良好狀態退回。',
       },
       {
         question: '領取獎勵需要複製代碼嗎？',
@@ -4842,7 +4842,7 @@ const STARLINK_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation>
       {
         question: 'Starlink 有 12 个月的合约吗？',
         answer:
-          '视你地址所在的国家而定。我们在 2026 年 11 月 23 日读取的订购页面有三种情况：购买套件、无合约（例如马来西亚 100 Mbps、韩国、阿曼）；套件采租用，取消时须退回（例如美国、日本、欧洲、马来西亚 Max）；或补贴套件并绑定 12 个月（例如巴西 Max、墨西哥 Standard 4 X）。付款前，订单摘要会显示规则，以及 30 天试用期内可退还的项目；租用的套件须以良好状态退回。',
+          '视你地址所在的国家而定。我们读取的订购页面有三种情况：购买套件、无合约（例如马来西亚 100 Mbps、韩国、阿曼）；套件采租用，取消时须退回（例如美国、日本、欧洲、马来西亚 Max）；或补贴套件并绑定 12 个月（例如巴西 Max、墨西哥 Standard 4 X）。付款前，订单摘要会显示规则，以及 30 天试用期内可退还的项目；租用的套件须以良好状态退回。',
       },
       {
         question: '领取奖励需要复制代码吗？',
@@ -4920,7 +4920,7 @@ const STARLINK_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation>
       {
         question: 'هل لدى Starlink عقد مدته 12 شهرًا؟',
         answer:
-          'يعتمد ذلك على الطلب. في صفحة الطلب بالواجهة العربية الرسمية التي قرأناها في 23 نوفمبر 2026 (عُمان وقطر)، يُشترى الجهاز مع عبارة «بدون تعاقد» وتجربة مدتها 30 يومًا. قبل الدفع يعرض ملخص الطلب القاعدة وما يُسترد خلال التجربة لمدة 30 يومًا، ويجب إعادة الجهاز المستأجر بحالة جيدة.',
+          'يعتمد ذلك على الطلب. في صفحة الطلب بالواجهة العربية الرسمية التي قرأناها (عُمان وقطر)، يُشترى الجهاز مع عبارة «بدون تعاقد» وتجربة مدتها 30 يومًا. قبل الدفع يعرض ملخص الطلب القاعدة وما يُسترد خلال التجربة لمدة 30 يومًا، ويجب إعادة الجهاز المستأجر بحالة جيدة.',
       },
       {
         question: 'هل أحتاج إلى نسخ رمز للحصول على المكافأة؟',
