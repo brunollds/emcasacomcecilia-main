@@ -18,7 +18,7 @@
   "metaDescription": "O cupom DREMCASACOMCECILIA dá 10% OFF no whey Dr. Peanut, que a Max Titanium também vende. Veja sabores e preço por 100 g nas duas lojas.",
   "publishedAt": "5 de novembro de 2026",
   "publishedAtISO": "2026-11-05",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-11-30",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/dr-peanut/whey-dr-peanut-max-titanium-capa-v2.webp",
@@ -95,13 +95,13 @@
             "Max Titanium",
             "R$ 224,39",
             "R$ 49,86",
-            "Até 10%, e o valor muda por produto: aparece no carrinho"
+            "Até 10% OFF no carrinho com MAX10EMCASACOMCECILIA"
           ]
         ],
-        "caption": "Preço de venda de 22/11, igual nas duas lojas e nos cinco sabores. Proteína pelo rótulo: 20 g por dose de 40 g."
+        "caption": "Preço de venda em 30/11, igual nas duas lojas e nos cinco sabores, com R$ 201,95 confirmados na sacola da Dr. Peanut. Proteína pelo rótulo: 20 g por dose de 40 g."
       },
       "postParagraphs": [
-        "Conta nossa, pelo rótulo e pelo preço da tabela: o pote de 900 g dá 22,5 doses de 40 g, 450 g de proteína, e o preço do pote dividido por 4,5 é o valor por 100 g. Sem cupom, a dose sai a R$ 9,97; com 10%, o pote cai para R$ 201,95 e a dose, para R$ 8,98. O Pix fica fora da conta: o desconto dele aparece só no carrinho."
+        "Conta nossa, pelo rótulo e pelo preço da tabela: o pote de 900 g dá 22,5 doses de 40 g, 450 g de proteína, e o preço do pote dividido por 4,5 é o valor por 100 g. Sem cupom, a dose sai a R$ 9,97; na Dr. Peanut, os 10% levaram o pote para R$ 201,95 no carrinho e a dose para R$ 8,98. O Pix fica fora da conta: o desconto dele aparece na etapa de pagamento."
       ],
       "links": [
         {
@@ -122,8 +122,8 @@
     {
       "heading": "Cupom e Pix em cada loja",
       "paragraphs": [
-        "Na Dr. Peanut, o cupom DREMCASACOMCECILIA dá 10% em todo o site, em todas as formas de pagamento. Cole o código no campo “Código” do carrinho e clique em “Adicionar”: no checkout deste whey ele funcionou e somou com o Pix, que dá 3% sobre o valor já com o cupom. A linha do desconto aparece no carrinho antes de pagar.",
-        "Na Max Titanium, o cupom MAX10EMCASACOMCECILIA também funciona neste pote. Ele dá até 10%, e o percentual muda de produto para produto, então o valor certo aparece no carrinho. Mesmo com percentuais diferentes, Pix e frete podem mudar o total de cada pedido. Antes de fechar, ponha o pote nos dois carrinhos com o cupom de cada uma e compare o total.",
+        "Na Dr. Peanut, o cupom DREMCASACOMCECILIA dá 10% em todo o site, em todas as formas de pagamento, e soma com os 3% no Pix. Cole o código no campo “Código” do carrinho e clique em “Adicionar”: na sacola deste whey, o pote caiu de R$ 224,39 para R$ 201,95 antes de pagar.",
+        "Na Max Titanium, o cupom MAX10EMCASACOMCECILIA dá até 10% OFF e também vale neste pote. Como Pix, frete e faixa de brinde mudam de uma loja para outra, vale colocar o pote nos dois carrinhos com o código correspondente e comparar o total entregue antes de fechar.",
         "O Pix é desconto da própria loja, e cada uma tem o seu. O valor de cada um aparece na tela de pagamento. As regras dos códigos estão em [cupom Dr. Peanut](/cupons/dr-peanut) e [cupons da Max Titanium](/cupons/max-titanium)."
       ]
     },
@@ -139,12 +139,12 @@
         "Com o mesmo pote, os mesmos sabores e o mesmo preço, a loja sai do carrinho, não do produto: o cupom de cada uma, o Pix e o frete."
       ],
       "bullets": [
-        "Quer o cupom da Dr. Peanut somado ao Pix: Dr. Peanut, conferindo o total com frete no carrinho.",
-        "Já compra na Max ou quer levar outro produto dela no mesmo pedido: Max, com o cupom dela, comparando o total dos dois carrinhos.",
-        "Já compra pasta de amendoim na Dr. Peanut: o whey entra no mesmo pedido e ajuda a passar do frete grátis.",
+        "Quer os 10% da Dr. Peanut somados ao Pix: Dr. Peanut, conferindo o total com frete no carrinho.",
+        "Já compra na Max ou quer levar outro suplemento dela no mesmo pedido: Max, com o MAX10EMCASACOMCECILIA, comparando o total dos dois carrinhos.",
+        "Já compra pasta de amendoim na Dr. Peanut: o whey entra no mesmo pedido e mantém a compra acima do frete grátis.",
         "Precisa evitar glúten ou lactose: nenhuma das duas serve, pelo rótulo."
       ],
-      "emphasis": "Com o pote e o preço iguais, o cupom decide: o da Dr. Peanut dá 10% e soma com o Pix; o da Max depende do percentual do carrinho."
+      "emphasis": "Com o pote e o preço iguais, o carrinho decide: na Dr. Peanut o DREMCASACOMCECILIA tira 10% e leva o pote a R$ 201,95 com frete grátis; na Max entra o MAX10EMCASACOMCECILIA, de até 10% OFF."
     },
     {
       "heading": "Perguntas frequentes",
@@ -182,6 +182,9 @@
   "relatedArticles": [
     {
       "slug": "dr-peanut-melhor-sabor"
+    },
+    {
+      "slug": "dr-peanut-e-boa"
     },
     {
       "slug": "cupom-dr-peanut-como-usar"

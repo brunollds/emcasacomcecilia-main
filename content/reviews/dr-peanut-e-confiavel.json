@@ -17,7 +17,7 @@
   "metaDescription": "O cupom DREMCASACOMCECILIA dá 10% OFF no site da Dr. Peanut. A marca é confiável? Veja o CNPJ, de quem ela é, as regras de troca, o frete e o Reclame Aqui.",
   "publishedAt": "14 de outubro de 2026",
   "publishedAtISO": "2026-10-14",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-11-30",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/dr-peanut/dr-peanut-e-confiavel-capa-v2.webp",
@@ -86,7 +86,7 @@
         "**Whey**, inclusive o [100% Whey Dr. Peanut 900g - Max Titanium](https://www.drpeanut.com.br/whey-dr-peanut/p)."
       ],
       "postParagraphs": [
-        "A política de defeito da loja cita roupas, acessórios e coqueteleiras, com prazo de 90 dias (veja a seção de trocas). Isso vem do texto da política, e não confirmamos que a loja venda esses itens hoje."
+        "A política de defeito da loja cita roupas, acessórios e coqueteleiras, com prazo de 90 dias (veja a seção de trocas). Isso vem do texto da política, e não confirmamos que a loja venda esses itens hoje. A leitura completa dos rótulos e preços da linha está em [se a Dr. Peanut é boa](/reviews/dr-peanut-e-boa)."
       ],
       "images": [
         {
@@ -129,7 +129,7 @@
         ]
       },
       "postParagraphs": [
-        "O arrependimento vale só para compras feitas no site oficial, com a embalagem original e o lacre intacto. Para pedir, você escreve para sac@supley.com.br com o número do pedido e a nota fiscal. Se a recusa vier por causa do lacre, peça o motivo por escrito.",
+        "O arrependimento vale só para compras feitas no site oficial, com a embalagem original e o lacre intacto. Pela política de trocas, você escreve para sac@supley.com.br com o número do pedido e a nota fiscal; na [página de contato](https://www.drpeanut.com.br/contato), a loja informa também o e-mail sac@drpeanut.com.br e o telefone 4004-2696, de segunda a sexta, das 10h às 16h. Se a recusa vier por causa do lacre, peça o motivo por escrito.",
         "A troca por outro produto é a linha que costuma pegar de surpresa. Se você comprou um sabor e quer outro, o frete de ida e o de volta são seus. Se você só desistiu da compra, o arrependimento sai sem custo, desde que esteja dentro dos 7 dias.",
         "No defeito, a loja faz uma análise técnica e você escolhe entre a troca, o dinheiro de volta ou um cupom.",
         "Na entrega, confira o pacote antes de aceitar. Se houver avaria, embalagem violada ou item errado, você pode recusar a encomenda e escrever o motivo no verso da nota fiscal. Isso evita abrir o processo de devolução depois.",
@@ -234,6 +234,9 @@
     },
     {
       "slug": "cupom-dr-peanut-como-usar"
+    },
+    {
+      "slug": "cupom-dr-peanut-primeira-compra"
     },
     {
       "slug": "dr-peanut-e-boa"
