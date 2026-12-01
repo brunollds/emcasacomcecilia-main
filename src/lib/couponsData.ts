@@ -7093,6 +7093,142 @@ const STORE_COUPONS: Coupon[] = [
     status: 'ativo',
     featured: false,
   },
+  {
+    offerMode: 'discount-code',
+    slug: 'arm-fitness',
+    brand: 'Arm Fitness',
+    officialUrl: 'https://www.armfitness.com.br/',
+    // A parceria veio sem link com UTM (Bruno, 01/12/2026): o botão abre o site oficial.
+    offerUrl: 'https://www.armfitness.com.br/',
+    brandIcon: 'AF',
+    brandLogo: '/images/about/partners/arm-fitness.png',
+    brandLogoAlt: 'Marca Arm Fitness',
+    // O letreiro é largo: em branco, ocupa o disco preto quase inteiro, como o da Océane.
+    bubble: { src: '/images/logos/bolinhas/arm-fitness.png', background: '#111111', round: true },
+    brandWatermark: '/images/logos/watermarks/arm-fitness.webp',
+    brandColor: '#111111',
+    cartPrint: {
+      src: '/images/reviews/arm-fitness/cupom-arm-fitness-carrinho-com-cupom.webp',
+      alt: 'Carrinho da Arm Fitness com o aviso Cupom aplicado com sucesso, o código EMCASARM, a linha Descontos de R$ 12,44, frete grátis e total de R$ 236,36',
+      aspectRatio: 1.547,
+    },
+    code: 'EMCASARM',
+    codeFieldLabel: 'Cupom de desconto',
+    discount: '5% OFF',
+    discountNumber: 5,
+    category: 'Moda fitness feminina',
+    hubCategory: 'moda',
+    shortDescription: 'leggings, tops, shorts e conjuntos da Arm Fitness, inclusive as peças em promoção',
+    longDescription:
+      'O cupom Arm Fitness EMCASARM dá 5% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com as peças em promoção. No carrinho que testamos, com duas leggings e um top da Black Friday, o pedido de R$ 248,80 passou para R$ 236,36, com frete grátis.',
+    metaTitle: 'Cupom Arm Fitness: 5% OFF com o código EMCASARM',
+    metaTitleMonth: true,
+    metaDescription:
+      'Cupom Arm Fitness: use EMCASARM e ganhe 5% OFF em leggings, tops, shorts e conjuntos, cliente novo ou antigo, somando com as peças em promoção.',
+    eligibleCategories: 'Peças do site oficial da Arm Fitness: leggings, tops, shorts, conjuntos e macaquinhos, inclusive as que estão em promoção',
+    validity: 'Cupom ativo enquanto a parceria estiver vigente',
+    reusable: 'Pode ser usado por clientes novos e antigos',
+    shipping:
+      'Frete grátis para todo o Brasil em pedidos acima de R$ 199, segundo a loja; abaixo disso, o frete sai pelo CEP no carrinho. No nosso teste, o frete grátis continuou depois do cupom, com o pedido em R$ 236,36',
+    combinable: 'Soma com as promoções do site: no teste, os 5% entraram também no top que estava com preço de Black Friday. Vale no Pix e no cartão',
+    stacking: [
+      { benefit: 'promocoes', stacks: 'sim', condition: 'Os 5% entram sobre o preço promocional: no teste, o top de R$ 89 da Black Friday também ganhou o desconto' },
+      { benefit: 'pix', stacks: 'sim', condition: 'O EMCASARM vale no Pix. No carrinho testado, o total no Pix era o mesmo do cartão' },
+      { benefit: 'frete', stacks: 'sim', condition: 'Frete grátis acima de R$ 199 em produtos. No teste, o pedido de R$ 248,80 manteve o frete grátis depois do cupom' },
+    ],
+    paymentPerks: [
+      'Até 10x sem juros no cartão, com parcela mínima de R$ 35, segundo a loja',
+      'Pix ou cartão de crédito',
+    ],
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
+    testNote:
+      'Em 01/12/2026, aplicamos o EMCASARM no carrinho do site da Arm Fitness com duas Leggings Darkness preta (R$ 79,90 cada) e um Top Faixa Alça Premium Amarelo Solar, que estava a R$ 89,00 na Black Friday. O carrinho mostrou "Cupom aplicado com sucesso!", o cupom tirou R$ 12,44 (5%) do subtotal de R$ 248,80 e o total ficou em R$ 236,36, com frete grátis para o CEP de São Paulo que simulamos.',
+    codeInstructions: [
+      'Copie o código EMCASARM no card acima.',
+      'Acesse o site oficial da Arm Fitness pelo botão indicado, escolha o tamanho, clique em "Comprar" e depois em "Finalizar compra".',
+      'No carrinho, em "Resumo da compra", digite o código no campo "Cupom de desconto" e clique em "Aplicar".',
+      'Confira o aviso "Cupom aplicado com sucesso!" e a linha "Descontos" antes de seguir para o pagamento.',
+    ],
+    aboutBrand:
+      'A Arm Fitness é uma marca brasileira de moda fitness feminina, de Gaspar, em Santa Catarina (CNPJ 30.844.523/0001-85), que vende no site oficial e no aplicativo: leggings, tops, shorts, conjuntos e macaquinhos. O cupom EMCASARM é o benefício da parceria para quem acompanha o Em Casa com Cecília: dá 5% OFF e soma com as peças em promoção. A recomendação é conferir a linha "Descontos" no carrinho antes de pagar.',
+    faqs: [
+      {
+        question: 'Qual é o cupom de desconto da Arm Fitness?',
+        answer:
+          'O cupom da Arm Fitness (também buscada como ARM Fitness ou Armfitness) da nossa parceria é o EMCASARM, com 5% OFF no site oficial, para clientes novos e antigos, somando com as peças em promoção.',
+      },
+      {
+        question: 'Quanto de desconto o cupom EMCASARM dá na Arm Fitness?',
+        answer:
+          '5% OFF no site oficial. No nosso teste, um carrinho com duas leggings e um top caiu de R$ 248,80 para R$ 236,36 (-R$ 12,44).',
+      },
+      {
+        question: 'O cupom Arm Fitness vale na primeira compra?',
+        answer: 'Sim. O EMCASARM vale na primeira compra e também para quem já comprou na Arm Fitness.',
+      },
+      {
+        question: 'Qual cupom Arm Fitness vale para quem já é cliente?',
+        answer: 'O EMCASARM. Ele dá 5% no site da Arm Fitness para quem compra pela primeira vez e para quem já comprou.',
+      },
+      {
+        question: 'O EMCASARM é cupom de influenciadora da Arm Fitness?',
+        answer:
+          'Sim. É o código da Cecília, do Em Casa com Cecília, testado por nós no carrinho. Não testamos a soma com o cupom de outra pessoa; o resumo do pedido mostra qual código ficou aplicado.',
+      },
+      {
+        question: 'O cupom Arm Fitness soma com peças em promoção?',
+        answer:
+          'Sim. No nosso teste, o Top Faixa Alça Premium estava a R$ 89,00 na Black Friday da loja, e o cupom tirou os 5% dele também, junto com as leggings a preço normal.',
+      },
+      {
+        question: 'Onde coloco o cupom na Arm Fitness?',
+        answer:
+          'No carrinho, que abre quando você clica em "Finalizar compra" depois de escolher a peça: em "Resumo da compra", digite EMCASARM no campo "Cupom de desconto" e clique em "Aplicar". O desconto aparece na linha "Descontos" antes de você entrar na sua conta.',
+      },
+      {
+        question: 'O cupom EMCASARM está funcionando hoje?',
+        answer:
+          'Sim. No teste de carrinho mais recente, o EMCASARM foi aceito. A data e os valores do teste estão em "Como testamos o cupom", nesta página.',
+      },
+      {
+        question: 'A Arm Fitness tem frete grátis?',
+        answer:
+          'Tem: segundo a loja, o frete é grátis para todo o Brasil em pedidos acima de R$ 199. No nosso teste, o pedido de R$ 248,80 seguiu com frete grátis depois do cupom, quando o total caiu para R$ 236,36. Abaixo de R$ 199, o frete é calculado pelo CEP no carrinho, onde também aparece o prazo.',
+      },
+      {
+        question: 'A Arm Fitness tem desconto no Pix e parcela no cartão?',
+        answer:
+          'A loja aceita Pix e cartão de crédito e, segundo a política de pagamento, parcela em até 10x sem juros, com parcela mínima de R$ 35. No carrinho que testamos, o total no Pix era o mesmo do cartão; o EMCASARM vale nas duas formas de pagamento.',
+      },
+      {
+        question: 'Como funciona a troca na Arm Fitness?',
+        answer:
+          'Pela política da loja, a troca ou a devolução deve ser pedida em até 7 dias depois do recebimento, pelo sistema de trocas do site ou por e-mail, com a peça nova, sem uso ou lavagem e com a etiqueta. O frete de envio da troca é pago pela loja, com código de postagem dos Correios, e o reembolso sai por estorno no cartão ou por Pix. O Item Misterioso das promoções não tem troca, salvo defeito de fabricação.',
+      },
+      {
+        question: 'O site oficial da Arm Fitness é armfitness.com.br?',
+        answer:
+          'Sim. O site oficial é armfitness.com.br, e o carrinho e o pagamento ficam no mesmo endereço. É lá que o EMCASARM dá 5% OFF.',
+      },
+      {
+        question: 'O que fazer se o cupom EMCASARM não funcionar?',
+        answer:
+          'Confira se o código foi digitado inteiro, sem espaços, no campo "Cupom de desconto" do carrinho, e se você clicou em "Aplicar". Se outro cupom já estiver aplicado, clique em "Remover cupom" antes. Se ainda assim não funcionar, avise pelo contato do site para revisarmos a informação.',
+      },
+      {
+        question: 'Comprar com o cupom apoia o Em Casa com Cecília?',
+        answer:
+          'Sim, a compra pode gerar comissão para o Em Casa com Cecília, sem custo extra para você. O desconto aparece no carrinho quando o cupom é aceito.',
+      },
+    ],
+    monthlyHighlight: {
+      scope: 'no site oficial',
+      note: 'Soma com as peças em promoção',
+    },
+    status: 'ativo',
+    featured: false,
+  },
 ];
 
 export const COUPONS: Coupon[] = STORE_COUPONS.map(withMercadoLivreCouponsFaq);
