@@ -4070,10 +4070,10 @@ const STORE_COUPONS: Coupon[] = [
         publishedAt: '2026-11-03',
       },
     ],
-    lastVerified: '2026-11-22',
-    testedAt: '2026-11-22',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'No checkout da Clean Friday, com o Hidratante Facial Antioleosidade a R$ 27,00 e o Ultra Sérum Vitamina C a R$ 41,40, o S-EMCASACOMCECILIA tirou R$ 3,42 dos R$ 68,40, 5% do pedido, e o total caiu para R$ 64,98: os 5% entraram sobre os preços já reduzidos. Em testes anteriores, o código deu 5% em 11 kits e 13 produtos avulsos, e o frete grátis a partir de R$ 99 contou depois do desconto: o Trio Body Splashes saiu a R$ 99,50 sem o código, com frete grátis, e a R$ 105,41 com ele, com R$ 10,88 de frete.',
+      'Testamos o S-EMCASACOMCECILIA no Hidratante Facial Antioleosidade. O código deu R$ 1,35 de desconto sobre R$ 27,00 e o total ficou em R$ 25,65 antes do frete.',
     codeInstructions: [
       'Copie o código S-EMCASACOMCECILIA no card acima.',
       'Acesse o site oficial da Simple Organic pelo botão indicado: ele abre a loja com o cupom aplicado. Depois, coloque os produtos no carrinho.',
@@ -4106,7 +4106,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com produtos em promoção?',
         answer:
-          'Sim. Em 22/11/2026, na Clean Friday, o Hidratante Facial Antioleosidade (R$ 27,00) e o Ultra Sérum Vitamina C (R$ 41,40) caíram de R$ 68,40 para R$ 64,98 com o S-EMCASACOMCECILIA, 5% sobre os preços já reduzidos.',
+          'Sim, nos produtos elegíveis em promoção. No teste de 01/12/2026, o Hidratante Facial Antioleosidade passou de R$ 27,00 para R$ 25,65 com o cupom.',
       },
       {
         question: 'O cupom S-EMCASACOMCECILIA está funcionando hoje?',
@@ -4141,7 +4141,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom Simple Organic vale na Black Friday?',
         answer:
-          'Vale. O cupom Simple Organic S-EMCASACOMCECILIA dá 5% OFF e, no nosso teste, entrou em itens com preço da Clean Friday, a campanha da loja. Confira a linha do cupom no carrinho.',
+          'O S-EMCASACOMCECILIA dá 5% nos produtos elegíveis. Durante a Clean Friday, confira o desconto no resumo do pedido.',
       },
       {
         question: 'Comprar com o cupom apoia o Em Casa com Cecília?',
