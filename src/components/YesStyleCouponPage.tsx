@@ -99,9 +99,7 @@ export function YesStyleCouponPage({ locale }: { locale: string }) {
           label={resolved.rewardCodeLabel}
           verified={(
             <time dateTime={resolved.pageUpdatedAt}>
-              {resolved.pageUpdatedAt === resolved.verifiedAtISO
-                ? ui.verifiedOn(resolved.formattedDate)
-                : ui.pageUpdatedOn(resolved.formattedDate)}
+              {ui.verifiedOn(resolved.formattedDate)}
             </time>
           )}
           copyable

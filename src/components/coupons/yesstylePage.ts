@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { getCouponBySlug, getCouponPageUpdatedAt } from '@/lib/couponsData';
+import { getCouponBySlug } from '@/lib/couponsData';
 import { getCouponHubPath } from '@/lib/couponHub';
 import { SITE_NAME, SITE_SOCIAL_IMAGE, getStoreSocialImage } from '@/lib/pageSeo';
 import {
@@ -174,7 +174,7 @@ export function resolveYesStylePage(
     ? [reward.verifiedAt, ...promos.map((p) => p.verifiedAt)].reduce((latest, date) => (date > latest ? date : latest), reward.verifiedAt)
     : getLatestYesStyleVerifiedAtISO();
 
-  const pageUpdatedAt = getCouponPageUpdatedAt(latestVerifiedAtISO);
+  const pageUpdatedAt = latestVerifiedAtISO;
   const formattedDate = formatIsoDateUTC(pageUpdatedAt, page.language);
   // O Intl do árabe cerca o número de marcas de direção (U+200E, U+200F, U+061C), que vão parar no texto copiado e
   // no snippet; a página já isola número e código pela direção do bloco.

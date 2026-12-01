@@ -8,7 +8,7 @@ artigos de marca parceira e dados externos corretos sem simular frescor editoria
 
 > **Regra que não muda:** uma data de verificação só avança quando a oferta ou o dado foi
 > realmente reconferido. Trocar o mês por rotina, sem testar ou consultar a fonte, cria uma
-> afirmação falsa. O site registra a atualização editorial da página e a verificação da oferta em campos distintos.
+> afirmação falsa e também altera `dateModified` e `<lastmod>` das páginas de cupom.
 
 > **Este documento governa a rotina.** `docs/CUPONS-DATAS-RASTREAMENTO.md` continua útil
 > como inventário histórico de campos e artigos, mas a antiga orientação de definir todos os
@@ -56,11 +56,9 @@ depende do tipo:
     depois de 45 dias sem teste, sinal de que a loja ficou de fora de uma rodada; é prazo operacional
     nosso, não regra de SEO.
   - **Última conferência das condições:** `lastVerified`, que pode vir da página da loja, do painel
-    do programa ou de um aviso da marca, sem checkout. Ela alimenta o "verificado em" do `llms.txt`
-    e só avança com uma conferência real. Nunca é anterior ao `testedAt`.
-  - **Atualização editorial da página:** `getCouponPageUpdatedAt` considera a última conferência
-    e a data da revisão editorial registrada no cadastro. A data mais recente aparece na página,
-    no `dateModified` e no `<lastmod>` do sitemap.
+    do programa ou de um aviso da marca, sem checkout. Ela alimenta o `dateModified`, o `<lastmod>`
+    do sitemap e o "verificado em" do `llms.txt`, e só avança com uma conferência real. Nunca é
+    anterior ao `testedAt`.
   - A `metaDescription` não leva a data do teste (o `test:coupon-offer-modes` barra "testado em
     <data>"): abre com "Cupom <Loja>:", o percentual e o código.
 - **De ciclo (têm data de término real):** `dolce-gusto` e `nestle-nutre` (ambos `CECI`). Em
@@ -161,7 +159,7 @@ Para cada oferta ativa, reconferir:
 - `validity`, `reusable`, `combinable` e restrições;
 - `offerUrl` e links de campanhas;
 - `lastVerified` com a data real (`YYYY-MM-DD`) da última conferência das condições, com ou sem
-  checkout. Vai ao `llms.txt` e entra no cálculo da data pública da página, do schema e do sitemap;
+  checkout. Vai ao `dateModified`, ao sitemap e ao `llms.txt`;
 - `stacking`: as linhas da tabela "O que acumula com o cupom" (promoções, retirada na loja, Pix,
   cashback, outro cupom e frete), logo depois das regras, só em português. Uma linha por benefício e só
   com fato já conferido, na página ou no teste: linha sem fato não entra. A exceção é o Pix: o cupom soma

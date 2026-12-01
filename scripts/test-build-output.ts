@@ -28,7 +28,7 @@ import { getPendingCodeSeasonNotice, storeTakesCodeSeasonNotice, type CodeSeason
 import { getReviewStoreSlugs, getSingleStoreSlug, isMultiStoreReview } from '../src/lib/reviewStores';
 import { getCouponMetaTitle } from '../src/lib/offerMonth';
 import { resolveStoreRelatedContent } from '../src/lib/couponRelatedContent';
-import { getActiveCoupons, getAllActiveCouponSlugs, getCouponBySlug, getCouponHubSections, getCouponPageUpdatedAt, getOtherActiveCoupons, getPendingLimitedCodes, getStoreCodeKind, type Coupon } from '../src/lib/couponsData';
+import { getActiveCoupons, getAllActiveCouponSlugs, getCouponBySlug, getCouponHubSections, getOtherActiveCoupons, getPendingLimitedCodes, getStoreCodeKind, type Coupon } from '../src/lib/couponsData';
 import {
   getCouponLanguageLinks,
   getCouponStorePath,
@@ -868,7 +868,7 @@ for (const { pagePath, store } of couponStorePages) {
   assert.equal(webPage['@id'], `${url}#webpage`, `${pagePath}: @id do WebPage`);
   assert.equal(webPage.isPartOf['@id'], `${SITE_URL}/#website`, `${pagePath}: isPartOf`);
   assert.equal(webPage.publisher['@id'], `${SITE_URL}/#organization`, `${pagePath}: publisher`);
-  const pageUpdatedAt = getCouponPageUpdatedAt(store.lastVerified);
+  const pageUpdatedAt = store.lastVerified;
   assert.equal(webPage.dateModified, pageUpdatedAt, `${pagePath}: dateModified do WebPage`);
   assertCouponPageDate(pagePath, main, pageUpdatedAt);
   const testedAt = store.offerMode === 'discount-code' && store.testNote ? store.testedAt : undefined;
@@ -947,7 +947,7 @@ for (const { locale, hubPath, htmlLang, openGraphLocale } of yesStyleHubs) {
   );
   const schemaOf = (type: string) => schemas.find((schema) => schema['@type'] === type);
   assert.equal(schemaOf('WebPage').inLanguage, htmlLang, `${hubPath}: inLanguage do JSON-LD`);
-  const yesStylePageDate = getCouponPageUpdatedAt(getLatestYesStyleVerifiedAtISO());
+  const yesStylePageDate = getLatestYesStyleVerifiedAtISO();
   assert.equal(schemaOf('WebPage').dateModified, yesStylePageDate, `${hubPath}: data do WebPage`);
   assertCouponPageDate(hubPath, main, yesStylePageDate);
 
