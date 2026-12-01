@@ -11,7 +11,7 @@ type: "Guia de Escolha"
 anexo_tipo: "Anexo-Suplementos-Alimentos"
 status: "em-conformacao-json"
 responsavel: "Claude"
-proxima_acao: "job-6"
+proxima_acao: "job4-json"
 bloqueado_por: ""
 score_autoridade: 64
 score_conversao: 58
@@ -314,7 +314,7 @@ Redator: Job 2, 30/11/2026. Artigo só em PT, `reviewKind: guia`, `category: gui
 
 ## Resposta rápida
 
-A Crisp tem 15 g de proteína em todos os sabores. A Power Protein Bar de 90 g tem de 27 a 29 g. A de 41 g tem 13 g na maioria dos sabores e 15 g no Bom Bom de Avelã com Coco. Menor conta por grama: Crisp, R$ 0,51 [RELER 01/12]. Código MAX10EMCASACOMCECILIA: até 10% OFF.
+A Crisp tem 15 g de proteína em todos os sabores. A Power Protein Bar de 90 g tem de 27 a 29 g. A de 41 g tem 13 g na maioria dos sabores e 15 g no Bom Bom de Avelã com Coco. Menor conta por grama: Crisp, R$ 0,51. Código MAX10EMCASACOMCECILIA: até 10% OFF.
 
 ---
 
@@ -336,13 +336,13 @@ As páginas das três linhas avisam que quem tem alergia ao leite ou intolerânc
 
 A barra de 41 g e a Crisp custam quase o mesmo por barra; a de 90 g sai por quase o dobro e traz cerca do dobro da proteína. A Max só vende caixa fechada, com 12 barras na de 41 g e na Crisp e 8 na de 90 g. Conta nossa: o preço por barra do quadro é o da caixa dividido pelo número de barras. Proteína, calorias e açúcar valem para uma barra inteira, que é a porção da tabela nutricional.
 
-**Tabela 1: as três linhas** (legenda: "Faixas de todos os sabores de cada linha, inclusive os esgotados. Preço do site em 30/11, no cartão, sem cupom e sem frete. Proteína, calorias e açúcar por barra, pela tabela nutricional de cada sabor.")
+**Tabela 1: as três linhas** (legenda: "Faixas de todos os sabores de cada linha, inclusive os esgotados. Preço do site em 01/12, no cartão, sem cupom e sem frete. Proteína, calorias e açúcar por barra, pela tabela nutricional de cada sabor.")
 
 | Linha | Barras por caixa | Proteína por barra | Calorias por barra | Açúcares totais | Açúcar adicionado | Preço da caixa | Preço por barra |
 |---|---|---|---|---|---|---|---|
-| [Power Protein Bar 41 g](https://www.maxtitanium.com.br/power-protein-bar-41g/p) | 12 | 13 g (15 g no Bom Bom de Avelã com Coco) | 168 a 182 kcal | 1,4 a 3,8 g | 0,1 a 3,3 g | R$ 95,67 [RELER 01/12] | R$ 7,97 [RELER 01/12] |
-| [Power Protein Bar 90 g](https://www.maxtitanium.com.br/power-protein-bar-08-un/p) | 8 | 27 a 29 g | 372 a 393 kcal | 1,9 a 7,8 g | 0,1 a 7,1 g | R$ 123,89 [RELER 01/12] | R$ 15,49 [RELER 01/12] |
-| [Power Protein Crisp 44 g](https://www.maxtitanium.com.br/power-protein-crispy/p) | 12 | 15 g | 183 a 191 kcal | 1 a 7,6 g | 0,1 a 0,5 g | R$ 91,46 [RELER 01/12] | R$ 7,62 [RELER 01/12] |
+| [Power Protein Bar 41 g](https://www.maxtitanium.com.br/power-protein-bar-41g/p) | 12 | 13 g (15 g no Bom Bom de Avelã com Coco) | 168 a 182 kcal | 1,4 a 3,8 g | 0,1 a 3,3 g | R$ 95,67 | R$ 7,97 |
+| [Power Protein Bar 90 g](https://www.maxtitanium.com.br/power-protein-bar-08-un/p) | 8 | 27 a 29 g | 372 a 393 kcal | 1,9 a 7,8 g | 0,1 a 7,1 g | R$ 123,89 | R$ 15,49 |
+| [Power Protein Crisp 44 g](https://www.maxtitanium.com.br/power-protein-crispy/p) | 12 | 15 g | 183 a 191 kcal | 1 a 7,6 g | 0,1 a 0,5 g | R$ 91,46 | R$ 7,62 |
 
 O preço por barra não fecha a escolha, porque cada barra entrega uma quantidade diferente de proteína. A conta por grama de proteína está no capítulo de preço, mais abaixo.
 
@@ -410,7 +410,7 @@ O açúcar adicionado fica baixo em todos os sabores, mas o total muda bastante:
 | Dark Chocolate | 15 g | 184 kcal | 2,5 g | 0,1 g | Disponível |
 | Frutas Vermelhas | 15 g | 186 kcal | 2,6 g | 0,4 g | Disponível |
 | Milk Caramel | 15 g | 183 kcal | 1,5 g | 0,1 g | Disponível |
-| Cappuccino | 15 g | 191 kcal | 6 g | 0,5 g | Disponível |
+| Cappuccino | 15 g | 191 kcal | 6 g | 0,5 g | Esgotado |
 | Banoffee | 15 g | 190 kcal | 7,6 g | 0,3 g | Esgotado |
 
 Link do capítulo (sponsored): "Ver a Power Protein Crisp na Max Titanium" → https://www.maxtitanium.com.br/power-protein-crispy/p
@@ -429,7 +429,7 @@ Se o que você acompanha é o açúcar adicionado, leia esse número na tabela d
 
 A Crisp tem a menor conta por grama de proteína, e os oito sabores de 13 g da barra de 41 g, a maior. A conta divide o preço da barra pela proteína do sabor; por isso as barras de 41 g e de 90 g aparecem mais de uma vez no quadro, uma para cada quantidade de proteína.
 
-**Tabela 5: preço por grama de proteína** [RELER 01/12: todos os valores] (legenda: "Preço por barra do primeiro quadro dividido pela proteína de cada sabor. A coluna 'Com o código' é a nossa conta com 10% de desconto sobre o preço do site, não um valor visto no carrinho.")
+**Tabela 5: preço por grama de proteína** (legenda: "Preço por barra do primeiro quadro dividido pela proteína de cada sabor. A coluna 'Com o código' é a nossa conta com 10% de desconto sobre o preço do site, não um valor visto no carrinho.")
 
 | Barra | Proteína por barra | R$ por grama de proteína | Com o código: R$ por grama de proteína |
 |---|---|---|---|
@@ -446,7 +446,7 @@ Olhar só o preço da barra engana: a de 90 g custa quase o dobro da de 41 g, ma
 
 ## Cupom MAX10EMCASACOMCECILIA: até 10% OFF e como aplicar
 
-O [cupom Max Titanium](/cupons/max-titanium) MAX10EMCASACOMCECILIA dá até 10% OFF no site da Max, em todas as formas de pagamento, e soma com as promoções do site. Digite o código no campo "Cupom de Desconto" do carrinho e confira o valor final antes de pagar. Na nossa conta de 10% sobre o preço do site, a barra de 41 g sai por R$ 7,18, a de 90 g por R$ 13,94 e a Crisp por R$ 6,86 [RELER 01/12].
+O [cupom Max Titanium](/cupons/max-titanium) MAX10EMCASACOMCECILIA dá até 10% OFF no site da Max, em todas as formas de pagamento, e soma com as promoções do site. Digite o código no campo "Cupom de Desconto" do carrinho e confira o valor final antes de pagar. Na nossa conta de 10% sobre o preço do site, a barra de 41 g sai por R$ 7,18, a de 90 g por R$ 13,94 e a Crisp por R$ 6,86.
 
 O frete grátis e os brindes da loja contam o valor depois do desconto. Se o carrinho está no limite de um dos dois, confira de novo depois de aplicar o código.
 
@@ -524,7 +524,7 @@ Nenhuma imagem repete a capa; cada foto é de um capítulo e do tema dele.
 
 ## Matriz de claims
 
-Fonte de todas as linhas de rótulo e de catálogo: API pública VTEX da Max e tabelas nutricionais em imagem, lidas em 30/11/2026 (briefing, seções 5 e "Leituras no dia"). Preços são provisórios até a releitura de 01/12.
+Fonte de todas as linhas de rótulo e de catálogo: API pública VTEX da Max e tabelas nutricionais em imagem, lidas em 30/11/2026 (briefing, seções 5 e "Leituras no dia"). Preços relidos em 01/12, sem mudança.
 
 | Afirmação no texto | Tipo | Fonte exata | Localização | Data | Status |
 |---|---|---|---|---|---|
@@ -537,7 +537,7 @@ Fonte de todas as linhas de rótulo e de catálogo: API pública VTEX da Max e t
 | "Tem açúcar": toda tabela traz açúcares totais acima de zero | Conta nossa sobre tabela | Tabelas | Linha "Açúcares totais" | 30/11 | [x] Sem juízo de saúde |
 | Cappuccino Crisp: 6 g totais, 0,5 g adicionado; Dark Truffle 90 g: 7,8 g e 7,1 g | Rótulo | Tabelas `243-*` e `30-*` | Linha "Açúcares" | 30/11 | [x] Aprovado |
 | Caixas de 12 (41 g, Crisp) e de 8 (90 g); sem barra avulsa | Catálogo | Nomes dos itens ("12 Unidades", "8 unidades", "12 unidades de 44g") | `items[].name` | 30/11 | [x] Aprovado |
-| Preço da caixa: R$ 95,67, R$ 123,89, R$ 91,46 | Preço | API VTEX `Price` = `ListPrice` | `commertialOffer` | 30/11 | [x] Provisório, reler 01/12 |
+| Preço da caixa: R$ 95,67, R$ 123,89, R$ 91,46 | Preço | API VTEX `Price` = `ListPrice` | `commertialOffer` | 30/11 e 01/12 | [x] relido 01/12, sem mudança |
 | Preço por barra (tabela 1) e por grama de proteína (tabela 5) | Conta nossa | Caixa ÷ barras ÷ proteína | Aritmética | 30/11 | [x] Refeita pelo Job 3, bate; refazer com preço relido |
 | Com o código: conta de 10% sobre o preço do site (por grama na tabela 5; por barra no capítulo do cupom) | Conta nossa | `couponsData.ts` e decisão do Bruno de 25/11 ("até 10% OFF") | Aritmética | 30/11 | [x] Dita como conta, não como carrinho |
 | Código: campo "Cupom de Desconto"; vale em todas as formas de pagamento e soma com promoções do site | Cupom | Dossiê Max (Bruno, 14/10/2026; teste de checkout 14/10) | Dossiê, seção 1 | 14/10 | [x] Reconferir na revisão |
@@ -547,7 +547,7 @@ Fonte de todas as linhas de rótulo e de catálogo: API pública VTEX da Max e t
 | Alergia ao leite ou intolerância à lactose devem evitar; não é para gestantes, lactantes e crianças | Advertência da ficha | Ficha `Advertências` das três linhas ("ESTE PRODUTO NÃO DEVE SER CONSUMIDO POR GESTANTES, LACTANTES E CRIANÇAS") | Texto | 30/11 | [x] Atribuído à página; conferido no JSON pelo Job 3. "Não substitui dieta equilibrada" saiu do texto (não muda a compra) |
 | Frete grátis e brindes contam o valor depois do desconto do cupom | Regra da loja | Dossiê Max, políticas de frete e de brindes relidas em 30/11 (`max-titanium-reforco-fatos-3011`) | Dossiê, seção 1 | 30/11 | [x] Sem número no texto; acréscimo do Job 3 |
 | Crisp: sabor "Dark Chocolate" | Catálogo | Tabela nutricional `243-1176` diz "Dark Chocolate"; o item da loja se chama "Dark Chocolate Truffle" | Título da tabela | 30/11 | [x] Vale a tabela |
-| Estoque: Morango e Cookies (41 g), Morango e Chocolate com Coco (90 g), Banoffee (Crisp) esgotados | Disponibilidade | API, `AvailableQuantity` | `commertialOffer` | 30/11 | [x] Sem número; reler 01/12 |
+| Estoque: Morango e Cookies (41 g), Morango e Chocolate com Coco (90 g), Banoffee e Cappuccino (Crisp) esgotados | Disponibilidade | API, `AvailableQuantity` | `commertialOffer` | 01/12 | [x] Sem número; relido 01/12 |
 | "Recheio cremoso", "sabor", "textura", "BCAA", "TCM", "auxílio", "recuperação", "desempenho" | Alegação | Ficha | n/a | n/a | [ ] Fora do texto |
 | Top Whey Bar | Outra linha | n/a | n/a | n/a | [ ] Fora (resposta 3) |
 | Campanha de brinde da Black Friday | n/a | n/a | n/a | n/a | [ ] Não citada |
@@ -643,3 +643,9 @@ Lote local: `docs/auditoria-capas/lote-20261130-max-mx5-mx8/` (não versionado).
   - legenda: Power Protein Crisp 44 g, sabor Cookies. Imagem: Max Titanium.
   - origem: url: https://lojamaxtitanium.vteximg.com.br/arquivos/ids/169496/POWER-PROTEIN-CRISP-41G---COOKIES.jpg?v=639264789436200000; pagina: https://www.maxtitanium.com.br/power-protein-crispy/p; data: 2026-11-30; credito: Imagem: Max Titanium (catálogo VTEX público)
 - Quadros de preço do plano: depois da releitura de 01/12.
+
+## Releitura de preços (01/12/2026)
+
+API pública VTEX da Max, `Price`, sem Pix e sem cupom. As três caixas seguem com o preço de 30/11: R$ 95,67 (41 g), R$ 123,89 (90 g) e R$ 91,46 (Crisp), com `Price` igual a `ListPrice`. Tabelas 1 e 5, a resposta rápida e as contas com o código não mudam; saíram as marcas `[RELER 01/12]` do texto e a legenda da tabela 1 passou a 01/12.
+
+Estoque: o Cappuccino da Crisp esgotou desde 30/11 (a tabela da Crisp passou a "Esgotado"). Os demais esgotados são os mesmos de 30/11. Reler o estoque no dia de publicar.

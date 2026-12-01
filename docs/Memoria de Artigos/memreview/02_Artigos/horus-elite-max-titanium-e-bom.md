@@ -11,7 +11,7 @@ type: "Guia de Produto"
 anexo_tipo: "Anexo-Suplementos-Alimentos"
 status: "em-conformacao-json"
 responsavel: "Claude"
-proxima_acao: "job-6"
+proxima_acao: "job4-json"
 bloqueado_por: ""
 score_autoridade: 75
 score_conversao: 60
@@ -370,16 +370,16 @@ O Elite é o pote mais caro e também o de maior porção, então o preço por p
 
 | Produto | Preço do pote | Por porção | Por 100 g de pó |
 |---|---|---|---|
-| Hórus Elite 390 g | R$ 136,74 [RELER 01/12] | R$ 4,56 (30 porções de 13 g) | R$ 35,06 |
-| Hórus 300 g | R$ 88,89 [RELER 01/12] | R$ 2,47 (36 porções de 8,4 g) | R$ 29,63 |
-| Shook 300 g | R$ 109,89 [RELER 01/12] | R$ 2,89 (38 porções de 8 g) | R$ 36,63 |
-| TDZ Force 300 g | R$ 109,89 [RELER 01/12] | R$ 2,89 (38 porções de 8 g) | R$ 36,63 |
+| Hórus Elite 390 g | R$ 136,74 | R$ 4,56 (30 porções de 13 g) | R$ 35,06 |
+| Hórus 300 g | R$ 88,89 | R$ 2,47 (36 porções de 8,4 g) | R$ 29,63 |
+| Shook 300 g | R$ 109,89 | R$ 2,89 (38 porções de 8 g) | R$ 36,63 |
+| TDZ Force 300 g | R$ 109,89 | R$ 2,89 (38 porções de 8 g) | R$ 36,63 |
 
-*Caption:* Preço no cartão, 30/11, sem frete. Preço por porção: preço do pote dividido pelas porções da tabela.
+*Caption:* Preço no cartão, 01/12, sem frete. Preço por porção: preço do pote dividido pelas porções da tabela.
 
 Por porção, o Elite fica no topo; por 100 g de pó, fica entre o Hórus de 300 g e o par Shook e TDZ Force. O Hórus de 300 g é o mais barato nas três medidas: pote, porção e 100 g.
 
-O código MAX10EMCASACOMCECILIA dá até 10% OFF no site da Max Titanium, em todas as formas de pagamento. Ele vai no campo "Cupom de Desconto" do carrinho, e as regras estão na [página do cupom Max Titanium](/cupons/max-titanium). Pela nossa conta, feita sobre o preço do pote: com os 10% cheios, o Elite iria a R$ 123,07 [RELER 01/12] e o Hórus de 300 g a R$ 80,00 [RELER 01/12].
+O código MAX10EMCASACOMCECILIA dá até 10% OFF no site da Max Titanium, em todas as formas de pagamento. Ele vai no campo "Cupom de Desconto" do carrinho, e as regras estão na [página do cupom Max Titanium](/cupons/max-titanium). Pela nossa conta, feita sobre o preço do pote: com os 10% cheios, o Elite iria a R$ 123,07 e o Hórus de 300 g a R$ 80,00.
 
 ---
 
@@ -392,7 +392,7 @@ A escolha é de perfil: mais cafeína por porção, menor porção com menor pre
 - **Meio-termo de cafeína:** Shook ou TDZ Force, na porção de um dosador. Entre os dois muda o sabor.
 - **Entre os sabores do Elite:** o Orange Nitro tem a menor linha de calorias e de açúcares, e é o único que declara sódio.
 
-A diferença objetiva entre os dois Hórus: o Elite declara 400 mg em 13 g de pó, e o Hórus de 300 g, 150 mg em 8,4 g; o Elite custa mais por pote, por porção e por 100 g [RELER 01/12].
+A diferença objetiva entre os dois Hórus: o Elite declara 400 mg em 13 g de pó, e o Hórus de 300 g, 150 mg em 8,4 g; o Elite custa mais por pote, por porção e por 100 g.
 
 **Cartão de destaque (`emphasis`):** Antes de comparar potes, olhe a quantidade de pó: os 400 mg do Elite são 13 g de pó, dois dosadores de 6,5 g, a quantidade diária indicada no rótulo, e não a cafeína de um dosador.
 
@@ -475,11 +475,11 @@ Mídia: seguir o `GUIA-MIDIA-EDITORIAL.md` no Job 6 (comprimir, original preserv
 | Rodapé da tabela do Elite diz "não contém quantidades significativas de açúcares totais, aç adicionados", e a linha traz 2,1 a 2,6 g | Divergência do rótulo | Tabelas Red (163973) e Pink (163976) | Rodapé x linha | 30/11 | [x] uma frase, no capítulo da tabela |
 | O Elite é o pó de maior cafeína por 100 g dos quatro; a razão para o Hórus 300 g é 2,67 por porção e 1,72 por 100 g | Conta nossa | 400÷150; 3.077÷1.786 | Cálculo | 30/11 | [x] |
 | Código no campo "Cupom de Desconto" do carrinho | Checkout | Dossiê, teste de 14/10 | Seção 1 | 30/11 | [x] |
-| Preços de cartão: Elite 136,74; Hórus 300 g 88,89; Shook e TDZ 109,89 | Preço | API VTEX, `Price` | `commertialOffer.Price` | 30/11 | [ ] provisório, [RELER 01/12] |
-| Por porção: 4,56; 2,47; 2,89; por 100 g: 35,06; 29,63; 36,63 | Conta nossa | Preço ÷ porções da tabela; preço ÷ gramas | Cálculo | 30/11 | [ ] refazer com o preço de 01/12 |
+| Preços de cartão: Elite 136,74; Hórus 300 g 88,89; Shook e TDZ 109,89 | Preço | API VTEX, `Price` | `commertialOffer.Price` | 30/11 e 01/12 | [x] relido 01/12, sem mudança |
+| Por porção: 4,56; 2,47; 2,89; por 100 g: 35,06; 29,63; 36,63 | Conta nossa | Preço ÷ porções da tabela; preço ÷ gramas | Cálculo | 30/11 | [x] conferido 01/12 (preços iguais) |
 | Cafeína por 100 g: 3.077; 1.786; 2.500 | Conta nossa | mg por porção ÷ g da porção × 100 | Cálculo | 30/11 | [x] |
 | Cupom MAX10EMCASACOMCECILIA: até 10% OFF, todas as formas de pagamento | Condição comercial | `couponsData.ts` (`max-titanium`); dossiê (Bruno, 14/10 e 25/11) | Dossiê, seção 1 | 30/11 | [x] sem percentual menor |
-| Teto: Elite R$ 123,07 e Hórus 300 g R$ 80,00 | Conta nossa | 136,74 × 0,9; 88,89 × 0,9 | Cálculo, dita como conta sobre o pote | 30/11 | [ ] refazer com o preço de 01/12 |
+| Teto: Elite R$ 123,07 e Hórus 300 g R$ 80,00 | Conta nossa | 136,74 × 0,9; 88,89 × 0,9 | Cálculo, dita como conta sobre o pote | 30/11 | [x] conferido 01/12 (preços iguais) |
 | Sabores à venda do Elite: Pink Lemonade, Red Explosion, Orange Nitro | Catálogo | API VTEX, nomes dos 3 SKUs | `items[].name` | 30/11 | [x] sem "Pink Boost" |
 | Frutas vermelhas é sabor do Hórus 300 g | Catálogo | API VTEX `search/horus/p`, SKU "Frutas Vermelhas" | `items[].name` | 30/11 | [x] sem citar estoque |
 | Não entram | "energia, foco e pump", "maior dose do mercado", "vasodilatação real", "é bom", Pix, estoque, EFSA | Ficha / decisões do Bruno | — | — | [ ] fora |
@@ -578,3 +578,9 @@ Lote local: `docs/auditoria-capas/lote-20261130-max-mx5-mx8/` (não versionado).
   - legenda: TDZ Force 300 g, Purple Lemonade. Imagem: Max Titanium.
   - origem: url: https://lojamaxtitanium.vteximg.com.br/arquivos/ids/160260/TDZ-Force-Zanca---Frente.png?v=639076441488400000; pagina: https://www.maxtitanium.com.br/pre-treino-tdz-force-gabriel-zancanelli-300g/p; data: 2026-11-30; credito: Imagem: Max Titanium (catálogo VTEX público)
 - Quadros de preço do plano: depois da releitura de 01/12.
+
+## Releitura de preços (01/12/2026)
+
+API pública VTEX da Max, `Price`, sem Pix e sem cupom. Os quatro preços seguem os de 30/11: Elite R$ 136,74, Hórus 300 g R$ 88,89, Shook e TDZ Force R$ 109,89. Por porção, por 100 g e o teto de 10% não mudam, e as frases de ordem continuam verdadeiras. Saíram as marcas `[RELER 01/12]` do texto e a legenda passou a 01/12.
+
+Estoque em 01/12 (fora do texto): no Hórus 300 g, Amora, Frutas Vermelhas e Limão Yuzu sem estoque; no Shook, Manga e Pêssego sem estoque. O Elite tem os três sabores.
