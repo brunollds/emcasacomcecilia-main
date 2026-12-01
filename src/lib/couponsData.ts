@@ -1827,7 +1827,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Quanto é o frete da Temu?',
         answer:
-          'Em 16/11/2026, a página de envio da Temu informava R$ 15 no envio padrão para pedidos abaixo de R$ 69 e frete grátis a partir de R$ 69, com entrega em 17 a 30 dias e de 1 a 3 dias para processar o pedido.',
+          'Em 01/12/2026, a página de envio da Temu informava R$ 15 no envio padrão para pedidos abaixo de R$ 69 e frete grátis a partir de R$ 69, com entrega em 17 a 30 dias e de 1 a 3 dias para processar o pedido.',
       },
       {
         question: 'Como funciona a devolução na Temu?',
@@ -1837,12 +1837,12 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Quais formas de pagamento a Temu aceita?',
         answer:
-          'Pela central de ajuda da Temu, lida em 16/11/2026: cartão de crédito e de débito (Visa, Mastercard, Hipercard, Elo, Maestro, American Express, Discover, Diners Club e JCB), Pix, boleto, PayPal, Apple Pay, Google Pay e créditos da Temu.',
+          'Pela central de ajuda da Temu, lida em 01/12/2026: cartão de crédito e de débito (Visa, Mastercard, Hipercard, Elo, Maestro, American Express, Discover, Diners Club e JCB), Pix, boleto, PayPal, Apple Pay, Google Pay e créditos da Temu.',
       },
       {
         question: 'A Temu cobra imposto de importação?',
         answer:
-          'Sim. A Temu participa do Remessa Conforme e cobra os impostos no pedido. Em pedidos de até US$ 50, o imposto de importação é zero e o ICMS vai de 17% a 20%, conforme o estado. Acima de US$ 50 e até US$ 3.000, o imposto de importação é de 60%, com dedução de US$ 30, e o ICMS continua valendo. As regras são da central de ajuda da Temu, lida em 16/11/2026.',
+          'Sim. A Temu participa do Remessa Conforme e cobra os impostos no pedido. Em pedidos de até US$ 50, o imposto de importação é zero e o ICMS vai de 17% a 20%, conforme o estado. Acima de US$ 50 e até US$ 3.000, o imposto de importação é de 60%, com dedução de US$ 30, e o ICMS continua valendo. As regras são da central de ajuda da Temu, lida em 01/12/2026.',
       },
       {
         question: 'Preciso copiar algum código para comprar pelo link?',
@@ -1916,17 +1916,17 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Como funciona a devolução no AliExpress?',
         answer:
-          'Pela política do AliExpress para o Brasil, lida em 16/11/2026, quem desiste da compra tem 7 dias depois da entrega para pedir a devolução. Se o item chega danificado, com defeito ou diferente do anúncio, o prazo é de 30 dias depois da entrega, ou de 90 dias em bens duráveis. Roupa só volta sem uso, sem lavar e com as etiquetas.',
+          'Pela política do AliExpress para o Brasil, quem desiste da compra tem 7 dias depois da entrega para pedir a devolução. Se o item chega danificado, com defeito ou diferente do anúncio, o prazo é de 30 dias depois da entrega, ou de 90 dias em bens duráveis. Roupa só volta sem uso, sem lavar e com as etiquetas.',
       },
       {
         question: 'Quais formas de pagamento o AliExpress aceita?',
         answer:
-          'A lista completa aparece no checkout, depois do login, e não a conferimos. Na página dos produtos, em 16/11/2026, o AliExpress mostrava o preço também dividido em 12 parcelas; as condições do parcelamento aparecem no pagamento.',
+          'A lista completa aparece no checkout, depois do login, e não a conferimos. Na página dos produtos, o AliExpress mostra o preço também dividido em 12 parcelas; as condições do parcelamento aparecem no pagamento.',
       },
       {
         question: 'O AliExpress cobra imposto de importação?',
         answer:
-          'Sim, nas compras internacionais. Pela regra que o AliExpress publica na página do produto, lida em 16/11/2026: em pedidos de até US$ 50 não há imposto de importação, e o ICMS vai de 17% a 20%, conforme o estado. Acima de US$ 50, o imposto de importação é de 60% do pedido, com desconto de US$ 30, e o ICMS incide sobre o pedido mais o imposto. A página do produto mostra o imposto estimado antes da compra.',
+          'Sim, nas compras internacionais. Pela regra que o AliExpress publica na página do produto: em pedidos de até US$ 50 não há imposto de importação, e o ICMS vai de 17% a 20%, conforme o estado. Acima de US$ 50, o imposto de importação é de 60% do pedido, com desconto de US$ 30, e o ICMS incide sobre o pedido mais o imposto. A página do produto mostra o imposto estimado antes da compra.',
       },
       {
         question: 'Preciso copiar algum código para comprar pelo link?',
@@ -2027,17 +2027,17 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'A Proton devolve o dinheiro se eu não gostar?',
         answer:
-          'Sim. Pela página de planos do Proton VPN, lida em 17/11/2026, a Proton devolve o valor de qualquer assinatura se o reembolso for pedido em até 30 dias. Pagamentos em dinheiro e por transferência bancária não têm reembolso, segundo a central de ajuda da Proton.',
+          'Sim. Pela página de planos do Proton VPN, lida em 01/12/2026, a Proton devolve o valor de qualquer assinatura se o reembolso for pedido em até 30 dias. Pagamentos em dinheiro e por transferência bancária não têm reembolso, segundo a central de ajuda da Proton.',
       },
       {
         question: 'A Proton tem plano grátis?',
         answer:
-          'Tem. Pelas páginas de planos lidas em 17/11/2026, o Proton VPN grátis protege 1 aparelho por vez, com servidores em 10 países, e a conta grátis inclui e-mail e 5 GB no Proton Drive. Os planos pagos liberam mais aparelhos, espaço e recursos.',
+          'Tem. Pelas páginas de planos lidas em 01/12/2026, o Proton VPN grátis protege 1 aparelho por vez, com servidores em 10 países, e a conta grátis inclui e-mail e 5 GB no Proton Drive. Os planos pagos liberam mais aparelhos, espaço e recursos.',
       },
       {
         question: 'Quais formas de pagamento a Proton aceita?',
         answer:
-          'Pela central de ajuda da Proton, lida em 17/11/2026: cartão de crédito e de débito, PayPal, Apple Pay, Google Pay, Bitcoin, dinheiro e transferência bancária. Os preços aparecem em dólar, euro ou franco suíço.',
+          'Pela central de ajuda da Proton, lida em 01/12/2026: cartão de crédito e de débito, PayPal, Apple Pay, Google Pay, Bitcoin, dinheiro e transferência bancária. As moedas principais são dólar, euro e franco suíço; no Brasil, a Proton também pode cobrar em real no cartão, no PayPal, no Apple Pay e no Google Pay.',
       },
       {
         question: 'O que é o Proton Unlimited?',
@@ -6663,7 +6663,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Como funciona a indicação da Starlink?',
         answer:
-          'Pela central de ajuda da Starlink, lida em 19/11/2026, quem assina pelo link e quem indicou recebem o mesmo valor depois que a nova assinatura completa dois meses. No Brasil, o valor é R$ 200. Por padrão, o valor entra como crédito de serviço e é descontado da fatura seguinte. Onde a Starlink oferece, dá para trocar por dinheiro na aba Indicações da conta.',
+          'Pela central de ajuda da Starlink, lida em 01/12/2026, quem assina pelo link e quem indicou recebem o mesmo valor depois que a nova assinatura completa dois meses. No Brasil, o valor é R$ 200. Por padrão, o valor entra como crédito de serviço e é descontado da fatura seguinte. Onde a Starlink oferece, dá para trocar por dinheiro na aba Indicações da conta.',
       },
       {
         question: 'Quem pode receber os R$ 200 da indicação?',
@@ -6683,12 +6683,12 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'A Starlink tem período de teste?',
         answer:
-          'Tem. Pela página da Starlink lida em 19/11/2026, são 30 dias de teste: se não ficar satisfeito, a Starlink devolve o valor integral.',
+          'Tem. Pela página da Starlink, são 30 dias de teste: se não ficar satisfeito, a Starlink devolve o valor integral.',
       },
       {
         question: 'A Starlink tem fidelidade de 12 meses?',
         answer:
-          'Depende do pedido. No pedido que lemos em 23/11/2026, o Residencial 100 Mbps com o Mini X comprado não trazia contrato de 12 meses; o Residencial Max com o kit subsidiado exige 12 meses, com taxa de rescisão antecipada para quem cancelar antes. O resumo do pedido mostra a regra e o que volta no teste de 30 dias antes de pagar; o kit alugado precisa voltar em bom estado.',
+          'Depende do pedido. No pedido que lemos, o Residencial 100 Mbps com o Mini X comprado não trazia contrato de 12 meses; o Residencial Max com o kit subsidiado exige 12 meses, com taxa de rescisão antecipada para quem cancelar antes. O resumo do pedido mostra a regra e o que volta no teste de 30 dias antes de pagar; o kit alugado precisa voltar em bom estado.',
       },
       {
         question: 'Preciso copiar algum código para receber os R$ 200?',
