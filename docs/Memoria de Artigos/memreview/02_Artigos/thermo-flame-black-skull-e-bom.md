@@ -9,9 +9,9 @@ category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Guia de Escolha"
 anexo_tipo: "Anexo-Suplementos-Alimentos"
-status: "rascunho"
+status: "revisado"
 responsavel: "Claude"
-proxima_acao: "revisao-job3"
+proxima_acao: "capa-job6"
 bloqueado_por: ""
 score_autoridade: 74
 score_conversao: 60
@@ -233,7 +233,7 @@ Abreviações de fonte: T60 = tabela nutricional do pote de 60 (`166006`); T120 
 
 # Rascunho (Job 2, 30/11/2026)
 
-> Status: rascunho (Job 2, 30/11), aguarda o Job 3. Todo preço e toda conta marcados com [RELER 01/12] vêm da leitura de 30/11 e são provisórios. A marcação sai antes do Job 4. Advertências do verso do rótulo não foram lidas: onde entram, está [PENDENTE: verso do rótulo].
+> Status: revisado (Job 3, 30/11), segue para o Job 6. Todo preço e toda conta marcados com [RELER 01/12] vêm da leitura de 30/11 e são provisórios. A marcação sai antes do Job 4. Advertências do verso do rótulo não foram lidas: onde entram, está [PENDENTE: verso do rótulo].
 
 ## Metadados
 
@@ -250,15 +250,15 @@ Abreviações de fonte: T60 = tabela nutricional do pote de 60 (`166006`); T120 
 
 ## Resposta rápida
 
-O Thermo Flame da Black Skull vem em pote de 60 ou de 120 tabletes, e o rótulo declara 360 mg de cafeína por porção de 2 tabletes nos dois. O que muda a escolha é o preço por porção, que o capítulo de preço compara. Com o código CECILIA10, o site dá 10% OFF.
+O Thermo Flame da Black Skull vem em pote de 60 ou de 120 tabletes, e o rótulo declara 360 mg de cafeína em cada porção de 2 tabletes, nos dois. O que muda entre eles é o preço por porção, menor no pote de 120. Com o código CECILIA10, são 10% OFF em todo o site.
 
-*(55 palavras, 3 frases, sem link, sem negrito, sem lista, sem R$.)*
+*(57 palavras, 3 frases, sem link, sem negrito, sem lista, sem R$. "Menor no pote de 120" depende da releitura: [RELER 01/12].)*
 
 ---
 
 ## Avisos antes dos números
 
-A loja informa: o produto é indicado para maiores de 19 anos, deve ser usado após consultar profissional de saúde, não contém lactose nem glúten, deve ser consumido em até 30 dias depois de retirado o lacre interno e pede local seco, ao abrigo de luz.
+A loja informa: o Thermo Flame é para maiores de 19 anos e pede consulta a um profissional de saúde antes do uso. A página diz ainda que ele não contém lactose nem glúten e que, depois de aberto o lacre interno, o pote deve ser consumido em até 30 dias, guardado em local seco e ao abrigo da luz.
 
 [PENDENTE: verso do rótulo] As advertências de cafeína do verso, com o limite diário e quem não deve usar, entram aqui depois da leitura.
 
@@ -266,15 +266,15 @@ A loja informa: o produto é indicado para maiores de 19 anos, deve ser usado ap
 
 ## Porção de 2 tabletes e a conta por tablete
 
-A porção do rótulo é de 1,6 g, que são 2 tabletes. O pote de 60 tem 30 porções, e o de 120, 60. Em cada porção, o rótulo declara 360 mg de cafeína e zero em calorias, carboidratos, açúcares, proteínas, gorduras, fibras e sódio.
+Cada porção de 2 tabletes tem 360 mg de cafeína, e isso vale para os dois potes. Pelo rótulo, a porção pesa 1,6 g e tem zero de calorias, carboidratos, açúcares, proteínas, gorduras, fibras e sódio.
 
-Conta nossa: 360 mg divididos por 2 tabletes dão 180 mg por tablete.
+Conta nossa: 1 tablete, metade da porção, tem 180 mg.
 
-Pela página do produto, o uso indicado é 1 tablete ao dia. Para atletas, a página indica 1 tablete duas vezes ao dia, uma hora antes do treino. Com 1 tablete, a conta fica em 180 mg; com a porção de 2 tabletes, em 360 mg.
+A página do produto fala em 1 tablete ao dia, ou seja, 180 mg. Para atletas, ela fala em 1 tablete duas vezes ao dia, uma hora antes do treino, o que soma no dia os 360 mg de uma porção do rótulo.
 
-Pela referência da EFSA, a autoridade europeia de segurança alimentar, no parecer de 2015, até 200 mg de uma vez e o total de até 400 mg por dia não levantam preocupação para adultos saudáveis. Para gestantes, o limite é de 200 mg de cafeína por dia, somando todas as fontes.
+Como referência, a EFSA, a autoridade europeia de segurança alimentar, concluiu em parecer de 2015 que doses únicas de até 200 mg e um total de até 400 mg de cafeína por dia não levantam preocupação de segurança para adultos saudáveis. Para gestantes, a EFSA fala em até 200 mg por dia, somando todas as fontes.
 
-O próximo aviso é nosso e não está no rótulo: o Thermo Flame não é para quem tem sensibilidade à cafeína nem para quem toma outros estimulantes. Café e outros produtos com cafeína somam ao total.
+O próximo aviso é nosso e não está no rótulo: o Thermo Flame não é para quem tem sensibilidade à cafeína nem para quem toma outros estimulantes. Café e outros produtos com cafeína somam ao total do dia.
 
 ---
 
@@ -291,47 +291,48 @@ O próximo aviso é nosso e não está no rótulo: o Thermo Flame não é para q
 | Preço por porção | R$ 0,80 [RELER 01/12] | R$ 0,67 [RELER 01/12] |
 | Preço por tablete | R$ 0,40 [RELER 01/12] | R$ 0,33 [RELER 01/12] |
 
-*Caption:* Preço de venda da loja em 30/11, sem o riscado e sem frete. Conta nossa: preço dividido pelas porções e pelos tabletes do rótulo. [RELER 01/12]
+*Caption:* Preços do site em 30/11, sem frete. Por porção e por tablete: o preço dividido pelas porções e pelos tabletes do rótulo. [RELER 01/12]
 
-Por porção, o pote de 120 fica abaixo do de 60 [RELER 01/12]. O de 60 é a compra menor, para conhecer a porção de 2 tabletes antes de um pote maior.
+Por porção, o pote de 120 sai mais barato que o de 60 [RELER 01/12]. O de 60 é a compra menor, para quem quer conhecer a porção de 2 tabletes antes de um pote maior.
 
 ---
 
 ## Kit de três potes
 
-O kit reúne três potes de 60 tabletes: são 180 tabletes e 90 porções. O preço de venda é R$ 68,12 [RELER 01/12], ou R$ 0,76 por porção [RELER 01/12] e R$ 0,38 por tablete [RELER 01/12]. A conta por porção fica entre a do pote de 60 e a do de 120. O kit muda o total pago, não a porção.
+O kit muda o total pago, não a porção: são três potes de 60, com 180 tabletes e 90 porções. Ele custa R$ 68,12 [RELER 01/12], o que dá R$ 0,76 por porção [RELER 01/12] e R$ 0,38 por tablete [RELER 01/12]. Por porção, fica entre o pote de 60 e o de 120 [RELER 01/12].
 
 ---
 
 ## Preço com o código CECILIA10
 
-O CECILIA10 dá 10% OFF em todo o site, em todas as formas de pagamento. Pela nossa conta, sobre o preço de venda do dia: o pote de 60 sai a R$ 21,51 [RELER 01/12], ou R$ 0,72 por porção [RELER 01/12]; o de 120, a R$ 35,91 [RELER 01/12], ou R$ 0,60 por porção [RELER 01/12]; e o kit, a R$ 61,31 [RELER 01/12], ou R$ 0,68 por porção [RELER 01/12]. É uma conta sobre o preço lido, não um carrinho testado.
+O CECILIA10 dá 10% OFF em todo o site, em todas as formas de pagamento. Pela nossa conta, sobre os preços acima: o pote de 60 sai a R$ 21,51 [RELER 01/12], ou R$ 0,72 por porção [RELER 01/12]; o de 120, a R$ 35,91 [RELER 01/12], ou R$ 0,60 por porção [RELER 01/12]; e o kit, a R$ 61,31 [RELER 01/12], ou R$ 0,68 por porção [RELER 01/12]. É conta feita sobre o preço da loja, não um carrinho testado.
 
-O código entra no carrinho da [página da Black Skull](/cupons/black-skull), que reúne as regras do cupom.
+Para usar, digite CECILIA10 no campo "Cupom de Desconto" da sacola do site oficial e clique em Adicionar. As regras do cupom estão na [página da Black Skull](/cupons/black-skull).
 
 ---
 
 ## Qual pote escolher
 
-Quem quer a menor conta por porção pega o pote de 120 [RELER 01/12]. Quem quer comprar menos de uma vez fica com o de 60 e conhece a porção antes de um pote maior. O kit faz sentido para quem já sabe que vai usar três potes; a porção é a mesma.
+Quem quer a menor conta por porção pega o pote de 120 [RELER 01/12]. Quem quer comprar menos de uma vez fica com o de 60. O kit só faz sentido para quem já sabe que vai usar três potes: a porção é a mesma.
 
-Para comparar o preço com o Mercado Livre, veja [Black Skull no Mercado Livre ou no site](/reviews/black-skull-mercado-livre-ou-site). Outro termogênico com cafeína por porção, da Max Titanium, está em [Termogênico Max Titanium: 2Hot, Shot Dry ou Shot Thermo, pela cafeína do rótulo e pelo preço por porção](/reviews/termogenico-max-titanium-qual-escolher). Para pré-treino da marca, o [BOPE e o Bone Crusher](/reviews/pre-treino-black-skull-bope-ou-bone-crusher) estão no guia da linha.
+Para comparar o preço com o Mercado Livre, veja [Black Skull no Mercado Livre ou no site](/reviews/black-skull-mercado-livre-ou-site). Quem quer ver a cafeína por porção de outra marca encontra a mesma conta no guia dos [termogênicos da Max Titanium](/reviews/termogenico-max-titanium-qual-escolher). E quem procura pré-treino da Black Skull tem o [BOPE e o Bone Crusher](/reviews/pre-treino-black-skull-bope-ou-bone-crusher) em outro guia.
 
 ---
 
 ## Perguntas frequentes
 
 - Thermo Flame tem quantos mg de cafeína? O rótulo declara 360 mg por porção de 2 tabletes, nos dois potes; a conta por tablete está no capítulo da porção.
-- Thermo Flame emagrece? Este guia não trata de emagrecimento e não cita efeito sobre peso; a dúvida de peso vai a médico ou nutricionista.
-- Thermo Flame tem efeitos colaterais? A tabela do rótulo não traz efeitos, e não usamos o produto. [PENDENTE: verso do rótulo] As advertências do verso entram aqui depois da leitura.
+- Thermo Flame emagrece? Este guia não trata de emagrecimento: mostra só o que o rótulo declara. Dúvida sobre peso é conversa com médico ou nutricionista.
+- Thermo Flame tem efeitos colaterais? A tabela do rótulo traz só a composição e não lista efeitos. Os avisos da página abrem o guia, e o nosso, sobre sensibilidade à cafeína, está no capítulo da porção. [PENDENTE: verso do rótulo] As advertências do verso entram aqui depois da leitura.
 - Thermo Flame tem sabor? Não: a página do produto diz que é sem sabor.
+- Qual é o cupom da Black Skull? O cupom da nossa parceria é o CECILIA10, com 10% OFF em todo o site oficial, em todas as formas de pagamento.
 
 ---
 
 ## Quadro Leve se / Passe se (`decision`)
 
 - **takeIf:**
-  - "Leve o pote de 120 tabletes se você quer a menor conta por porção da linha, pelo preço de venda do dia."
+  - "Leve o pote de 120 tabletes se você quer a menor conta por porção da linha."
   - "Leve o pote de 60 tabletes se quer comprar menos de uma vez e conhecer a porção de 2 tabletes antes de um pote maior."
 - **skipIf:**
   - "Passe no Thermo Flame se os 360 mg por porção já são mais do que você quer tomar: a porção do rótulo não muda com o tamanho do pote."
@@ -381,13 +382,14 @@ Mídia: seguir o `GUIA-MIDIA-EDITORIAL.md` no Job 6. Nenhuma foto de uso: ningu�
 | Preços de venda R$ 23,90, R$ 39,90 e R$ 68,12 | API VTEX, `Price`, 30/11 | Preço [RELER 01/12] |
 | Preços por porção e por tablete; contas com CECILIA10 | Conta nossa sobre os preços acima | Conta [RELER 01/12] |
 | 10% OFF em todo o site, em todas as formas de pagamento | `couponsData.ts` (black-skull) e dossiê da loja | Condição comercial |
+| Campo "Cupom de Desconto" da sacola e botão Adicionar | Mesmo passo de `pre-treino-black-skull-bope-ou-bone-crusher` e `black-skull-mercado-livre-ou-site`, no ar | Loja (não relido nesta rodada) |
 | Advertências de cafeína, limite diário, quem não deve usar | Verso do rótulo, não lido | [PENDENTE: verso do rótulo] |
 
 ---
 
 ## Preços a reler em 01/12
 
-30/11 é o dia da leitura. Todo número marcado acima vem dela e precisa ser relido no dia da publicação, com o preço de venda (nunca o riscado, nunca Pix, nunca campanha de outro dia). Depois da releitura, refazer a conta por porção e por tablete, o CECILIA10 e a frase "o pote de 120 tem a menor conta por porção".
+30/11 é o dia da leitura. Todo número marcado acima vem dela e precisa ser relido no dia da publicação, com o preço de venda (nunca o riscado, nunca Pix, nunca campanha de outro dia). Depois da releitura, refazer a conta por porção e por tablete e o CECILIA10, e conferir se as frases de ordem continuam verdadeiras: "menor no pote de 120" (resposta rápida), "o pote de 120 sai mais barato que o de 60" (tabela), "fica entre o pote de 60 e o de 120" (kit), "a menor conta por porção" (escolha e `decision`).
 
 | Produto | URL | Número usado (30/11) | Onde aparece |
 |---|---|---|---|
@@ -396,3 +398,41 @@ Mídia: seguir o `GUIA-MIDIA-EDITORIAL.md` no Job 6. Nenhuma foto de uso: ningu�
 | Kit de três potes | https://www.blackskullusa.com.br/termogenico-thermo-flame-60-caps-kit-c-3-unid/p | R$ 68,12 | Capítulo do kit; conta com CECILIA10 (R$ 61,31); por porção (R$ 0,76 e R$ 0,68) |
 
 A data da legenda da tabela passa para a data da releitura. Datas no corpo: 1 (a da legenda) e 1 (a do parecer da EFSA, 2015).
+
+## Revisão (Job 3, 30/11/2026)
+
+**Veredito:** APROVADO COM PENDÊNCIAS (releitura de preço em 01/12 e verso do rótulo, abaixo). Resposta rápida: 57 palavras, 3 frases, não abre com "Sim" (sem uso nosso, a série "é bom" não se aplica; o slug fica o do briefing). Description: 164 caracteres. metaDescription: 140 caracteres, código até o caractere 22, "10% OFF" na 1ª frase, sem R$ e sem data. seoTitle: 52.
+
+Nenhuma fonte foi relida nesta revisão (sem navegação): os números de rótulo e de preço valem pela leitura do briefing e do Job 2. Contas refeitas, todas batem: 23,90 ÷ 30 = 0,80 e ÷ 60 = 0,40; 39,90 ÷ 60 = 0,67 (0,665) e ÷ 120 = 0,33; 68,12 ÷ 90 = 0,76 e ÷ 180 = 0,38; com 10%: 21,51 (0,72 por porção), 35,91 (0,60) e 61,31 (0,68). O kit fica entre os dois potes por porção (0,67 < 0,76 < 0,80).
+
+### O que mudou (antes → depois)
+
+- **Resposta rápida:** "O que muda a escolha é o preço por porção, que o capítulo de preço compara" (bastidor, sem decisão) → "O que muda entre eles é o preço por porção, menor no pote de 120"; "o site dá 10% OFF" → "são 10% OFF em todo o site".
+- **Avisos:** uma frase só, com "indicado para" → duas frases; "é para maiores de 19 anos e pede consulta a um profissional de saúde antes do uso". O rótulo "A loja informa:" segue uma vez.
+- **Capítulo da porção, primeira frase (C12):** "A porção do rótulo é de 1,6 g, que são 2 tabletes" → "Cada porção de 2 tabletes tem 360 mg de cafeína, e isso vale para os dois potes". Saíram da prosa as 30 e 60 porções, que a tabela já traz (C6).
+- **As duas contas:** três frases soltas → a página fala em 1 tablete ao dia (180 mg, conta nossa); para atletas, 1 tablete duas vezes ao dia, que soma no dia os 360 mg de uma porção do rótulo. Saiu "o uso indicado é".
+- **EFSA:** "Pela referência da EFSA… não levantam preocupação" → "a EFSA… concluiu em parecer de 2015 que doses únicas de até 200 mg e um total de até 400 mg de cafeína por dia não levantam preocupação de segurança para adultos saudáveis"; "Para gestantes, o limite é de 200 mg" → "a EFSA fala em até 200 mg por dia" (atribuído, sem virar regra nossa). O texto não diz que 360 mg faz mal nem recomenda o uso.
+- **Aviso nosso:** mantido como nosso; "somam ao total" → "somam ao total do dia".
+- **Legenda da tabela:** "Preço de venda da loja em 30/11, sem o riscado e sem frete. Conta nossa:…" → "Preços do site em 30/11, sem frete. Por porção e por tablete:…". Saiu o "riscado" (bastidor) e o segundo "Conta nossa:" (C9: uma vez por artigo).
+- **Kit (C12):** abria apresentando o kit → abre com "O kit muda o total pago, não a porção"; "fica entre o pote de 60 e o de 120" ganhou [RELER 01/12].
+- **Preço com o código:** "sobre o preço de venda do dia" → "sobre os preços acima" (o texto não fala de preço do dia); "O código entra no carrinho da página da Black Skull" (confuso) → o passo dos artigos da loja no ar: campo "Cupom de Desconto" da sacola e Adicionar (C13d), com o link de `/cupons/black-skull` para as regras.
+- **Qual pote escolher:** saiu a repetição "conhece a porção antes de um pote maior"; a âncora com o título inteiro do guia da Max → "termogênicos da Max Titanium".
+- **FAQ:** saiu "não usamos o produto" (C5: falta de uso só no `editorialNote`); a resposta de efeitos colaterais aponta os avisos da página e o nosso; a de emagrecer ficou em duas frases curtas; entrou "Qual é o cupom da Black Skull?" (C13d).
+- **`decision`:** saiu "pelo preço de venda do dia" do primeiro `takeIf`.
+- **Fontes e releitura:** linha do campo do cupom na tabela de fontes; a lista "Preços a reler em 01/12" agora nomeia as quatro frases de ordem a conferir.
+
+### Checklist
+
+Itens 1 a 10: passam (matriz conferida contra o texto; orientação profissional no aviso da loja e no FAQ de emagrecer, que o briefing pede; `editorialNote` curto e sem data, igual ao de `black-skull-mercado-livre-ou-site`; 4 links internos relativos; `somente-pt`; código chamado de código ou cupom; 4 imagens no plano; resposta rápida com tudo o que diz num capítulo). C1: sem valor na resposta rápida. C2: 2 datas (30/11 na legenda da tabela e o parecer de 2015), nenhuma em título, legenda de foto ou FAQ. C3: 0. C4: 0. C5: 0, corrigido. C6: corrigido. C7: 0 (o capítulo de avisos tem duas frases e cresce com o verso). C8: fotos do pote de 60 e do kit no capítulo deles, com `href` do site oficial; falta a frente do pote de 120 (abaixo). C9: "A loja informa:" 1, "Conta nossa:" 1, corrigido. C10: Anexo-Suplementos-Alimentos seguido; nenhum termo de efeito da página entrou. C12: corrigido na porção e no kit. C13: o fechamento decide por situação, sem efeito. C13b: sem `emphasis`. C13c: `decision` com 2 e 2 frases, sem R$ e sem markdown. C13d: corrigido. C14: nenhum título em pergunta. Fora do texto, conferido por busca: número da Anvisa, alerta de fev/2025, PRIMEIRA10, estoque, Pix, peso líquido, "consumir após o preparo", Black Friday e campanha: zero. Leitura em voz alta (resposta rápida e capítulo da porção): soa como pessoa ajudando; o trecho da EFSA é o mais pesado e ficou em duas frases.
+
+### Fica para o Bruno
+
+- **Preços em 01/12:** reler os três preços, refazer as contas e conferir as quatro frases de ordem da lista "Preços a reler em 01/12"; trocar a data da legenda e tirar os 20 marcadores antes do Job 4.
+- **Verso do rótulo:** não lido. Os dois [PENDENTE: verso do rótulo] ficam (avisos e FAQ de efeitos colaterais). Se o verso trouxer limite diário ou restrição a gestantes, a frase da EFSA sobre gestantes precisa ser relida ao lado dele.
+- **30 dias depois de aberto × duração do pote:** com 1 tablete ao dia, como a página fala, o pote de 60 dura 60 dias e o de 120, 120; a mesma página manda consumir em até 30 dias depois de aberto o lacre. O texto publica os dois dados sem cruzar. A frase dos 30 dias pode ser texto padrão (a página também traz "consumir após o preparo", de pó). Decidir: cruzar no texto, tirar os 30 dias ou deixar como está.
+- **Título:** "cafeína por porção e preço por porção" repete "por porção". Sugestão, não aplicada (o frontmatter não foi tocado além de status e proxima_acao): "Thermo Flame Black Skull: 60 ou 120 tabletes, cafeína e preço por porção".
+- **`editorialNote`:** "comissão pelos links e pelo cupom", igual ao do artigo de Mercado Livre. Como os links deste artigo são do site oficial, sem afiliado, vale confirmar se fica "pelos links".
+- **Campo do cupom:** o passo ("Cupom de Desconto" da sacola, Adicionar) veio dos dois artigos da loja no ar, não de leitura nova.
+- **Job 6:** falta foto de frente do pote de 120 (não lida no Job 1); o plano tem a tabela dele, mas não o pote.
+- **"Como tomar":** está no autocompletar e é respondido no capítulo da porção pelo que a página diz; não virou pergunta do FAQ para não soar como recomendação de uso.
+- O link de volta em `termogenico-max-titanium-qual-escolher` (item da Fila) segue sem executar.
