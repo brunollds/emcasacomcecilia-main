@@ -554,8 +554,8 @@ export const storeBannersData: StoreBanner[] = [
         "action": "شاهد الحملة"
       }
     },
-    "source": "Oferta de até 75% OFF informada pelo Bruno em 18/11/2026; a faixa de proton.me/pt-br/pricing mostrava Black Friday -70% e selo -50% no Mail Plus e no Unlimited em 17/11, sem data de fim. Em 23/11/2026, protonvpn.com/pt-br/black-friday e proton.me/pt-br/black-friday seguiam com a Black Friday no ar (VPN Plus de 1 ano -70%, Mail Plus e Unlimited -50%), sem data de fim",
-    "verifiedAt": "2026-11-23"
+    "source": "Até 75% OFF ainda no painel de afiliado, confirmado pelo Bruno em 01/12/2026. No mesmo dia, proton.me/pt-br/black-friday seguia com a Black Friday no ar (-70% no topo, -50% nos planos anuais, -89% no primeiro mês) e protonvpn.com/black-friday dizia que a Black Friday acabou. Sem data de fim",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "rituaria-black-november-2026",
@@ -673,8 +673,8 @@ export const storeBannersData: StoreBanner[] = [
         "tag": "حتى"
       }
     },
-    "source": "Link e código enviados pelo Bruno em 02/11 (antes no coupon.campaigns da SHEIN); código confirmado ativo pelo Bruno em 23/11/2026",
-    "verifiedAt": "2026-11-23"
+    "source": "Link e código enviados pelo Bruno em 02/11 (antes no coupon.campaigns da SHEIN); código confirmado ativo pelo Bruno em 01/12/2026",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "shein-produtos-selecionados",
@@ -742,8 +742,8 @@ export const storeBannersData: StoreBanner[] = [
         "action": "شاهد الحملة"
       }
     },
-    "source": "coupon.campaigns da SHEIN em couponsData.ts, migrado em 02/11 (verificado em 24/10); código confirmado ativo pelo Bruno em 23/11/2026",
-    "verifiedAt": "2026-11-23"
+    "source": "coupon.campaigns da SHEIN em couponsData.ts, migrado em 02/11 (verificado em 24/10); código confirmado ativo pelo Bruno em 01/12/2026",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "simple-organic-clean-friday-2026",
@@ -865,25 +865,5 @@ export const storeBannersData: StoreBanner[] = [
     },
     "source": "Home de yesstyle.com (\"Cyber Deals Start Now, up to 50% OFF\" e \"Cyber Monday is here! Up to 50% OFF\"; a liquidação de Black Friday saiu), lido no navegador em 01/12/2026, sem data de fim",
     "verifiedAt": "2026-12-01"
-  },
-  {
-    "id": "zz-mall-black-friday-2026",
-    "affiliate": "zz-mall",
-    "slot": "top",
-    "href": "https://zzmall.com.br/?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia",
-    "art": {
-      "kind": "tag",
-      "value": "60%"
-    },
-    "copy": {
-      "pt": {
-        "headline": "Black Friday da ZZ Mall: até 60% OFF",
-        "text": "Campanha da própria ZZ Mall, com marcas como Arezzo, Schutz e Anacapri. As condições aparecem no site da loja.",
-        "action": "Ver a campanha",
-        "tag": "ATÉ"
-      }
-    },
-    "source": "Título e home de zzmall.com.br (\"Black Friday ZZ MALL: Marcas com até 60% OFF\"), lidos no navegador em 29/11/2026, sem data de fim publicada",
-    "verifiedAt": "2026-11-29"
   }
 ];
