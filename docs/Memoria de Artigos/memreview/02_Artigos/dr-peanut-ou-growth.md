@@ -6,10 +6,10 @@ parceiro: "[[Dr-Peanut]]"
 category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Comparativo de Suplemento"
-status: "briefing-proposta"
+status: "briefing"
 responsavel: "Claude"
-proxima_acao: "reler a Dr. Peanut no navegador (PENDENTE: 429 em 30/11) e os preços das duas no dia da redação; reler a Black Friday"
-bloqueado_por: "[PENDENTE: navegador] Dr. Peanut bloqueada (429, Vercel) em 30/11; a leitura de rótulo e preço da Dr. Peanut é de 27/10"
+proxima_acao: "Job 2: ler a ficha de cada sabor da Dr. Peanut no navegador e reler os preços das duas no dia da redação, depois da Cyber Week"
+bloqueado_por: "nada; as tabelas por sabor da Dr. Peanut são de 27/10 e o Job 2 relê"
 score_autoridade: 60
 score_conversao: 72
 score_ponderado_total: 70
@@ -31,7 +31,7 @@ coupon: "DREMCASACOMCECILIA"
 
 ## Estado da leitura (30/11/2026)
 
-- **Dr. Peanut: [PENDENTE: navegador].** `https://www.drpeanut.com.br/pastas-de-amendoim` devolveu 429 com a página "Vercel Security Checkpoint" para o fetch de 30/11/2026. Parei, como manda o roteiro. A leitura de rótulo, sabores e preço da Dr. Peanut usada aqui é a de 27/10/2026 (Chrome, `dr-peanut-melhor-sabor-fatos-2710.md`), com a tabela por sabor lida na imagem da loja naquela data. Antes da redação, reler no navegador: listagem de pastas, as 12 tabelas e o preço do dia.
+- **Dr. Peanut: catálogo, preço e uma ficha lidos em 30/11 no navegador** (seção no fim deste briefing). O script de 30/11 parou no bloqueio: `https://www.drpeanut.com.br/pastas-de-amendoim` devolveu 429 com a página "Vercel Security Checkpoint" para o fetch de 30/11/2026. Parei, como manda o roteiro. A leitura de rótulo, sabores e preço da Dr. Peanut usada aqui é a de 27/10/2026 (Chrome, `dr-peanut-melhor-sabor-fatos-2710.md`), com a tabela por sabor lida na imagem da loja naquela data. Antes da redação, reler no navegador: listagem de pastas, as 12 tabelas e o preço do dia.
 - **Growth: lida em 30/11/2026** por fetch com user-agent de navegador (HTTP 200, sem bloqueio): a categoria `https://www.gsuplementos.com.br/snacks/cremes-e-pastas/pasta-de-amendoim` e as 11 fichas (`/pasta-de-amendoim-...`). As tabelas nutricionais são tabelas HTML da própria ficha, não imagem. Os valores abaixo são os lidos hoje. Preço de 30/11 pode ser de Black Friday: o Job 2 relê no dia.
 - Autocompletar de 30/11 (Fila e Pesquisas de Pauta) mais cinco consultas novas, de 30/11, em `suggestqueries` (pt-BR): "dr peanut ou growth" existe sozinho; "pasta de amendoim dr peanut ou growth" traz "dr peanut growth" e "dr peanut x growth"; "growth ou dr peanut pasta de amendoim" completa com "growth ou dr peanut pasta de amendoim"; "pasta de amendoim growth 1kg" completa com "pasta de amendoim integral torrado 1kg growth supplements".
 
@@ -129,8 +129,8 @@ Frete: banner da ficha, lido em 30/11: "Adicione R$ 250,00 ao carrinho para ter 
 
 ### 5.2 Dr. Peanut (site oficial drpeanut.com.br), lidos em 27/10/2026 (30/11 bloqueado)
 
-- Cupom `DREMCASACOMCECILIA`: 10% em todo o site, todas as formas de pagamento, soma com promoção (dossiê, `couponsData.ts`, consultado em 13/10 e a rever; a data "rever até" de 13/11 já passou, por isso a releitura é obrigatória).
-- Preço, todos os sabores do mesmo tamanho: **250 g R$ 25,89** (de R$ 28,90) e **600 g R$ 59,89** (de R$ 64,90). Pix de 5% não confirmado para somar com o cupom: fora das contas.
+- Cupom `DREMCASACOMCECILIA`: 10% em todo o site, todas as formas de pagamento, soma com promoção; testado no carrinho em 12/11/2026 e conferido em 22/11 (`testedAt` e `lastVerified` do `couponsData.ts`).
+- Preço, todos os sabores do mesmo tamanho: **250 g R$ 25,89** (de R$ 28,90) e **600 g R$ 59,89** (de R$ 64,90). Pix: o Pix da Dr. Peanut é de 3% e soma com o código, calculado sobre o valor já com o cupom (`couponsData.ts`).
 - Sabores em 27/10: 250 g em 9 (Avelã, Bombom Italiano, Brownie, Bueníssimo, Caramelo Salgado, Cookies & Cream, Doce de Leite, Leite em Pó, Pistache); 600 g em 11 (Avelã, Banoffee, Beijinho, Bombom Italiano, Brownie, Bueníssimo, Chocolate Branco, Cookies & Cream, Doce de Leite, Leite em Pó, Pistache). Doze sabores no total.
 - Rótulo por 100 g (27/10; porção de 15 g): proteína **17 a 20 g**; açúcares totais **4,6 a 10 g**; açúcares adicionados **0 g** em todas; polióis **6,4 a 20 g**; sódio **127 a 326 mg** (19 a 49 mg por colher de 15 g). Todas: "CONTÉM LACTOSE" e "NÃO CONTÉM GLÚTEN"; contém amendoim, derivados de leite e soja (mais avelã, pistache, ovo ou castanha conforme o sabor). Adoçantes em todas: maltitol, xilitol, sucralose e acessulfame de potássio (Brownie e Banoffee também estévia).
 - Pasta só de amendoim, integral ou sem leite: **não existe** na listagem de 27/10. Ver "Conflitos e lacunas".
@@ -169,8 +169,8 @@ Introdução curta: "guia sem degustação, conta por rótulo e preço; a Growth
 
 - **Quer pasta só de amendoim, sem leite, sem adoçante:** Growth, o Integral de 1 kg ou o Crocante de 500 g. A Dr. Peanut não tem pasta assim.
 - **Quer sabor de sobremesa em pote pequeno, para testar:** Dr. Peanut, 250 g, com o mesmo preço em todos os sabores; a Growth não tem pote de 250 g.
-- **Quer o pote grande e o menor preço por 100 g em sabor:** Growth, de 500 g e 1 kg (R$ 3,98 a R$ 5,98 à vista). Com cupom, a Dr. Peanut de 600 g fica em R$ 8,98 por 100 g. Pix e cartão mudam a conta da Growth; o texto mostra os dois.
-- **Quer mais proteína por 100 g em sabor doce:** Growth Brigadeiro (24 g) e Chocolate Branco (18 g); a Dr. Peanut vai de 17 a 20 g em todos os sabores.
+- **Quer o menor preço por 100 g em sabor:** Growth, no pote de 500 g (R$ 3,98 a R$ 5,98 à vista). Com cupom, a Dr. Peanut de 600 g fica em R$ 8,98 por 100 g. Pix e cartão mudam a conta da Growth; o texto mostra os dois.
+- **Quer mais proteína por 100 g em sabor doce:** Growth Brigadeiro (24 g). Nos outros sabores a Growth fica entre 16 e 18 g e a Dr. Peanut entre 17 e 20 g.
 - **Quer um sabor específico da Dr. Peanut (Banoffee, Caramelo Salgado, Bombom Italiano):** Dr. Peanut; a Growth não tem.
 - **Quer um sabor específico da Growth (Banana, Chocolate com Morango, Chocolate e Coco, Brigadeiro):** Growth; a Dr. Peanut não tem.
 - **Quer adoçante fora da lista:** Growth Integral e Crocante, sem nenhum; Dr. Peanut com maltitol e xilitol em todos.
@@ -187,7 +187,7 @@ Frase de fechamento (sem vencedora): "Não há vencedora geral. A conta muda com
 | Dr. Peanut 250 g R$ 25,89 e 600 g R$ 59,89; todos os sabores iguais | Preço volátil | `drpeanut.com.br/pastas-de-amendoim`, Chrome | 27/10/2026 | [ ] `[PENDENTE: navegador]`: releitura antes da redação |
 | Tabela por 100 g da Dr. Peanut (17 a 20 g de proteína; 4,6 a 10 g de açúcares; 6,4 a 20 g de polióis; 127 a 326 mg de sódio) | Rótulo | Imagens das tabelas, lidas em 27/10 (`dr-peanut-melhor-sabor-fatos-2710.md`) | 27/10/2026 | [ ] `[PENDENTE: navegador]` |
 | "CONTÉM LACTOSE" nas 12 da Dr. Peanut | Rótulo | Fichas | 27/10/2026 | [ ] releitura |
-| Cupom DREMCASACOMCECILIA: 10%, todas as formas de pagamento, soma com promoção | Condição comercial | `couponsData.ts` (`dr-peanut`); dossiê | rever desde 13/11 | [ ] confirmar no dia |
+| Cupom DREMCASACOMCECILIA: 10%, todas as formas de pagamento, soma com promoção | Condição comercial | `couponsData.ts` (`dr-peanut`): `testedAt` 12/11, `lastVerified` 22/11 | 22/11/2026 | [x] reler no carrinho no dia |
 | Frete Dr. Peanut R$ 149,90 e R$ 199,90 (depois do cupom) | Condição comercial | Política de frete, 27/10 | 27/10/2026 | [ ] confirmar |
 | Frete Growth "acima de R$ 250" | Condição comercial | Banner da ficha | 30/11/2026 | [x] com data |
 | "Sem açúcar adicionado" (Growth e Dr. Peanut) | Rótulo | Tabelas | 30/11 e 27/10 | [x] só como "açúcares adicionados 0 g", com o total ao lado |
@@ -222,9 +222,11 @@ Sem números de estoque. Sem "esgotado" nem "últimas unidades" (o texto não l�
 
 ## Perguntas para o Bruno
 
+**Revisão do Job 1 (30/11):** nenhuma destas volta ao Bruno, salvo decisão contrária dele. A 1 tem regra: um só `affiliate`, a Growth sem link. A 2: a conta compara a mesma forma de pagamento dos dois lados. Na tabela, cartão contra cartão (Dr. Peanut com o código, Growth no preço do cartão, como no `black-skull-ou-growth`); numa frase abaixo, Pix contra Pix (Dr. Peanut com o código e os 3% do Pix, Growth no "à vista"). Pôr o código contra o "à vista" da Growth sem o Pix da Dr. Peanut compara pagamentos diferentes. A 3 está respondida pelos dados: o Pix da Dr. Peanut é de 3% e soma com o código, calculado sobre o valor já com o cupom (`couponsData.ts`). A 4 foi respondida pela leitura de 30/11 (não há pasta integral). A 5 segue a recomendação: combos fora, com link para o `dr-peanut-qual-tamanho-compensa`. Preço da Growth: vale o preço normal; promoção passageira não entra na conta nem no texto (decisão de 09/11), então o Job 2 relê depois da Cyber Week.
+
 1. **Formato:** um só `affiliate` ("dr-peanut") com `coupon`, como as outras séries "X ou Y" da Dr. Peanut (recomendado), ou uma lista de duas lojas (não se aplica: a Growth não é parceira)?
 2. **Growth no preço:** comparar o "à vista" (Pix e boleto, 10% já aplicado pela Growth) com o cupom da Dr. Peanut (cartão ou Pix) como na série Growth (recomendado), mostrando o cartão ao lado?
-3. **Pix da Dr. Peanut (5%):** fica fora das contas, como na La Ganexa (recomendado), até o carrinho confirmar a soma com o cupom?
+3. **Pix da Dr. Peanut (3%, pelo `couponsData.ts`; o briefing dizia 5%):** fica fora das contas, como na La Ganexa (recomendado), até o carrinho confirmar a soma com o cupom?
 4. **Pasta "integral" da Dr. Peanut:** a pauta pede pastas integrais e saborizadas. Na listagem de 27/10 não há pasta sem sabor. Escrever que a Dr. Peanut não tem pasta só de amendoim (recomendado), ou aguardar a releitura de 30/11?
 5. **Combos:** entram no texto com data, ou ficam fora (recomendado: mudam com frequência)?
 
@@ -232,7 +234,9 @@ Sem números de estoque. Sem "esgotado" nem "últimas unidades" (o texto não l�
 
 - **Dr. Peanut não lida em 30/11.** A página da listagem devolveu 429 (checkpoint da Vercel) para o fetch de hoje; parei conforme o roteiro. Rótulo, sabores e preço da Dr. Peanut são de 27/10. `[PENDENTE: navegador]`.
 - **Pasta "integral" da Dr. Peanut não existe** na listagem de 27/10 (12 sabores, todos com lactose, adoçante e derivados de leite). A pauta fala em integral e saborizadas; o texto compara "só amendoim" com a Growth, que tem 1 kg e 500 g de amendoim. Não é erro de leitura: é o que a loja vende.
-- **Cupom DREMCASACOMCECILIA** com "rever até 13/11" vencido no dossiê. Confirmar as condições no site antes de escrever.
+- **Cupom DREMCASACOMCECILIA:** testado no carrinho em 12/11/2026 e conferido em 22/11 (`testedAt` e `lastVerified` do `couponsData.ts`); a data "rever até 13/11" do dossiê estava parada e foi atualizada nesta revisão. O Job 2 relê no carrinho, como em todo artigo.
+- **Maltitol:** a leitura de 27/10 põe maltitol, xilitol, sucralose e acessulfame de potássio nos 12 sabores; a ficha do Bueníssimo lida em 30/11 lista como edulcorantes só xilitol, sucralose e acessulfame de potássio. O Job 2 lê a lista de ingredientes de cada sabor antes de escrever "maltitol em todos".
+- **Preço da Dr. Peanut:** R$ 25,89 e R$ 59,89 são os mesmos de 27/10, 11/11 e 13/11 (dossiê e `testNote`). O riscado é permanente, não é preço de Black Friday.
 - **Frete da Dr. Peanut** (R$ 149,90 e R$ 199,90, de 27/10) e o frete da Growth (R$ 250 sem região) não são comparáveis: não entram na conta.
 - **Growth Brigadeiro**: a ficha não traz a linha "contém lactose" nem "não contém lactose" no alergênico; a lista de ingredientes não tem leite. Escrever "a lista não tem leite", não "sem lactose".
 - **Growth Chocolate Branco, Chocolate com Morango, Chocolate e Coco, Brownie, Chocolate Intenso, Banana:** lidos hoje; o Morango tem acessulfame e sucralose, o Intenso tem acessulfame e sucralose, os outros sucralose. Conferir a lista completa no dia.
