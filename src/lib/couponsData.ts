@@ -959,17 +959,6 @@ const STORE_COUPONS: Coupon[] = [
       { benefit: 'pix', stacks: 'sim', condition: 'Soma com os 5% de desconto do Pix, que a loja mostra na página do produto' },
     ],
     lastVerified: '2026-11-11',
-    limitedCodes: [
-      {
-        // Upgrade de cupom da Black Friday da loja (26 e 27/11), com o mesmo código.
-        code: 'CECIEMCASA15',
-        discount: '15% OFF',
-        startsAt: '2026-11-26T00:00:00-03:00',
-        endsAt: '2026-11-27T23:59:59-03:00',
-        testedAt: '2026-11-04',
-        testNote: 'deu 15% no carrinho inteiro, inclusive no kit em promoção',
-      },
-    ],
     testedAt: '2026-11-11',
     testNote:
       'Aplicamos o CECIEMCASA na Caracol Sleep Mask em promoção, de R$ 177,00 por R$ 160,00, e o total caiu para R$ 144,00, com R$ 16,00 de desconto: os 10% entraram sobre o preço promocional. Em 24/10/2026, num carrinho com um kit Pillow Top Magnum, os 10% também valeram.',
