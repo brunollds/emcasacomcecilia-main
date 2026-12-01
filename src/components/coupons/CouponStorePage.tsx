@@ -7,7 +7,7 @@ import { getArticleCopy } from '@/components/review/articleCopy';
 import { getCouponHubPath } from '@/lib/couponHub';
 import { resolveStoreRelatedContent } from '@/lib/couponRelatedContent';
 import { getCouponLanguageLinks, getCouponStorePath } from '@/lib/couponTranslations';
-import { getOtherActiveCoupons, getPendingLimitedCodes, type Coupon } from '@/lib/couponsData';
+import { getCouponPageUpdatedAt, getOtherActiveCoupons, getPendingLimitedCodes, type Coupon } from '@/lib/couponsData';
 import { LOCALES, LOCALE_KEYS, type Locale } from '@/lib/i18n/locales';
 import { resolveMediaUrl } from '@/lib/resolve-media.mjs';
 import { getCouponMetaTitle, getCurrentOfferMonthDate } from '@/lib/offerMonth';
@@ -161,7 +161,7 @@ function getJsonLd(coupon: Coupon, locale: Locale, copy: CouponStoreCopy) {
     about: { '@id': ids.store },
     mainEntity: { '@id': ids.offer },
     breadcrumb: { '@id': ids.breadcrumb },
-    dateModified: coupon.lastVerified,
+    dateModified: getCouponPageUpdatedAt(coupon.lastVerified),
     // O teste de checkout é da equipe, por isso a revisão vai em nome do site, não de uma pessoa.
     ...(coupon.offerMode === 'discount-code' && coupon.testNote && coupon.testedAt
       ? { lastReviewed: coupon.testedAt, reviewedBy: { '@id': SITE_ORGANIZATION_ID } }
@@ -264,7 +264,8 @@ export function CouponStorePage({ coupon, locale }: { coupon: Coupon; locale: Lo
     ? couponCodeOffer.codeInstructions ||
       copy.instructions.code({ code: couponCodeOffer.code, brand: coupon.brand, discount: coupon.discount })
     : affiliateLinkOffer?.linkInstructions || copy.instructions.link(coupon);
-  const lastVerified = formatLongDate(coupon.lastVerified);
+  const pageUpdatedAt = getCouponPageUpdatedAt(coupon.lastVerified);
+  const pageDate = formatLongDate(pageUpdatedAt);
   const testedAt = couponCodeOffer?.testNote && couponCodeOffer.testedAt ? formatLongDate(couponCodeOffer.testedAt) : null;
   // As duas seções só existem onde o copy do idioma as tem (hoje, o português).
   const stackingCopy = copy.stacking;
@@ -323,10 +324,19 @@ export function CouponStorePage({ coupon, locale }: { coupon: Coupon; locale: Lo
         <StoreCutout
           label={couponCodeOffer ? copy.cutoutLabel.code(offerType, coupon.brand) : copy.cutoutLabel.link(offerType, coupon.brand)}
           // O código da parceria vale enquanto ela durar; a data do teste no carrinho fica em "Como testamos".
-          verified={testedAt ? coupon.validity : copy.verifiedOn(lastVerified)}
+          verified={testedAt ? coupon.validity : (
+            <time dateTime={pageUpdatedAt}>
+              {pageUpdatedAt === coupon.lastVerified ? copy.verifiedOn(pageDate) : copy.pageUpdatedOn(pageDate)}
+            </time>
+          )}
           copyable={Boolean(couponCodeOffer && !tiers)}
           footer={
             <>
+              {testedAt && (
+                <p className="mt-2 text-center text-[13px] leading-[18px] text-marinho">
+                  <time dateTime={pageUpdatedAt}>{copy.pageUpdatedOn(pageDate)}</time>
+                </p>
+              )}
               {limitedCodes.length > 0 && <LimitedCodePointers items={limitedCodes} />}
               {codeNotice && <CodeSeasonNotice notice={codeNotice} className="mt-3.5" />}
             </>

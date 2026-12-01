@@ -3304,7 +3304,7 @@ const STORE_COUPONS: Coupon[] = [
     hubCard: 'reduzido',
     shortDescription: 'todo o site Mais Mu, com todas as formas de pagamento',
     longDescription:
-      'O cupom Mais Mu MMEMCASACOMCECILIA dá 10% OFF em todo o site, para quem compra pela primeira vez e para quem já é cliente, soma com as ofertas e com os 3% do Pix, e vale em todas as formas de pagamento. Testado num carrinho com whey, pré-treino e creatina em promoção.',
+      'O cupom Mais Mu MMEMCASACOMCECILIA dá 10% OFF em todo o site, para quem compra pela primeira vez e para quem já é cliente, soma com as ofertas e com os 3% do Pix, e vale em todas as formas de pagamento. Testado no checkout com o Whey Concentrado Paçoquita em promoção.',
     metaTitle: 'Cupom Mais Mu: 10% OFF com MMEMCASACOMCECILIA',
     metaTitleMonth: true,
     metaDescription:
@@ -3326,10 +3326,10 @@ const STORE_COUPONS: Coupon[] = [
     paymentPerks: [
       'Até 3x sem juros no cartão',
     ],
-    lastVerified: '2026-11-30',
-    testedAt: '2026-11-30',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Em 30/11/2026, testamos o MMEMCASACOMCECILIA no CEP 01310-100 com Whey Concentrado Paçoquita 450 g (R$ 135,99), Exquenta Amora e Melancia 500 g (R$ 71,99) e duas unidades da Creatina 100% Pura Sem Sabor 200 g (R$ 116,98 pelas duas). O cupom tirou R$ 32,50 (10%) do subtotal de R$ 324,96. O pedido ficou em R$ 292,46 e manteve a garrafa de brinde e o frete grátis da campanha.',
+      'Aplicamos o MMEMCASACOMCECILIA no Whey Concentrado Paçoquita de 450 g. O checkout mostrou R$ 13,60 de desconto sobre R$ 135,99, e o total ficou em R$ 122,39 antes do frete.',
     codeInstructions: [
       'Copie o código MMEMCASACOMCECILIA no card acima.',
       'Acesse o site oficial da Mais Mu pelo botão indicado, coloque os produtos no carrinho e clique em "Iniciar compra".',
@@ -3351,7 +3351,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com produtos em promoção?',
         answer:
-          'Sim. No checkout de 30/11/2026, o MMEMCASACOMCECILIA deu R$ 32,50 de desconto no whey, no pré-treino e nas duas creatinas já em promoção. O subtotal de R$ 324,96 caiu para R$ 292,46, com frete grátis e a garrafa de brinde nesse pedido.',
+          'Sim. No último teste, o Whey Concentrado Paçoquita de 450 g em promoção passou de R$ 135,99 para R$ 122,39 com o MMEMCASACOMCECILIA.',
       },
       {
         question: 'O cupom MMEMCASACOMCECILIA soma com o desconto do Pix?',
@@ -3381,7 +3381,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Existe cupom Mais Mu de 15% ou 20%?',
         answer:
-          'Com código, o desconto que testamos é o do MMEMCASACOMCECILIA: 10% em todo o site. Não testamos os códigos de 15% ou 20% que aparecem em sites de cupom. O cupom soma com as promoções e, no Pix, com os 3% da loja: no teste, os 10% entraram sobre whey, pré-treino e creatina já em promoção.',
+          'Com código, o desconto que testamos é o do MMEMCASACOMCECILIA: 10% em todo o site. Não testamos os códigos de 15% ou 20% que aparecem em sites de cupom. O cupom soma com as promoções e, no Pix, com os 3% da loja: no último teste, os 10% entraram sobre o Whey Concentrado Paçoquita em promoção.',
       },
       {
         question: 'O MMEMCASACOMCECILIA é cupom de influenciadora?',
@@ -3426,7 +3426,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom Mais Mu vale na Black Friday?',
         answer:
-          'Na Blue Friday de 30/11/2026, o cupom deu 10% sobre o subtotal de R$ 324,96. No CEP 01310-100, o pedido de R$ 292,46 manteve o frete grátis e a garrafa de brinde. A faixa regular de frete grátis anunciada pela loja é acima de R$ 299 no Sul, Sudeste e Centro-Oeste e acima de R$ 399 no Norte e Nordeste. A campanha anunciava garrafa acima de R$ 299 e pote com caixa de Chocowheyfer acima de R$ 399. A base de cálculo dos brindes ainda precisa de confirmação da loja.',
+          'O MMEMCASACOMCECILIA dá 10% nos produtos em promoção. A faixa regular de frete grátis anunciada pela loja é acima de R$ 299 no Sul, Sudeste e Centro-Oeste e acima de R$ 399 no Norte e Nordeste. A campanha anunciava garrafa acima de R$ 299 e pote com caixa de Chocowheyfer acima de R$ 399. A base de cálculo dos brindes ainda precisa de confirmação da loja.',
       },
       {
         question: 'Comprar com o cupom apoia o Em Casa com Cecília?',
@@ -7062,6 +7062,13 @@ const STORE_COUPONS: Coupon[] = [
 ];
 
 export const COUPONS: Coupon[] = STORE_COUPONS.map(withMercadoLivreCouponsFaq);
+
+// Data da revisão editorial que atualizou o conteúdo das páginas de cupom.
+const COUPON_PAGES_UPDATED_AT = '2026-12-01';
+
+export function getCouponPageUpdatedAt(lastVerified: string): string {
+  return lastVerified > COUPON_PAGES_UPDATED_AT ? lastVerified : COUPON_PAGES_UPDATED_AT;
+}
 
 export function getActiveCoupons(): Coupon[] {
   return COUPONS.filter((coupon) => coupon.status === 'ativo');

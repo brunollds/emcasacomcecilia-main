@@ -124,7 +124,7 @@ export function StoreCutout({
   footer,
 }: {
   label: string;
-  verified: string;
+  verified: ReactNode;
   copyable: boolean;
   children: ReactNode;
   // Depois da data do teste: o aviso do código com prazo (LimitedCodePointers).
