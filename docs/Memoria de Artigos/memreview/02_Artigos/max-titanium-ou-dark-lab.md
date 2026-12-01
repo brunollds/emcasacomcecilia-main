@@ -356,7 +356,7 @@ Na creatina, a conta principal é o preço por 100 g, porque a porção declarad
 
 *Legenda: mesma leitura de preços do quadro do whey, no cartão, sem Pix e sem cupom. R$ por 100 g = preço do pote ÷ gramas do pote × 100. Preço por 5 g = preço do pote ÷ número de porções de 5 g pelo peso.*
 
-A cada 100 g, a Max custa R$ 8,34 a mais que a Dark Lab no pote de 300 g, R$ 8,33 a mais no de 500 g e R$ 3,70 a mais no de 1 kg.
+A cada 100 g, a Max custa R$ 8,34 a mais que a Dark Lab no pote de 300 g, R$ 8,33 a mais no de 500 g e R$ 3,70 a mais no de 1 kg. Os potes da Max estão no site da loja: [300 g](https://www.maxtitanium.com.br/creatina-pote-300g/p), [500 g](https://www.maxtitanium.com.br/creatine-pote-500g/p) e [1 kg](https://www.maxtitanium.com.br/creatina-1kg/p).
 
 Nos ingredientes, a Max declara creatina monohidratada com antiumectante (dióxido de silício) nos potes de 300 g a 1 kg. A Dark Lab vende a dela com o nome Creatina Monoidratada.
 
@@ -543,4 +543,4 @@ Max pela API pública VTEX (`Price`); Dark Lab por `/products.json` do site ofic
 
 O que mudou no texto: quadro da creatina (500 g a R$ 17,51 por 100 g e R$ 0,88 por 5 g; 1 kg a R$ 11,99 e R$ 0,60); a frase das distâncias (R$ 8,34, R$ 8,33 e R$ 3,70); "quem só quer testar" passou a "gasta menos no pote de 300 g, nas duas marcas", porque o 300 g e o 500 g da Max já não custam o mesmo; o perfil "pote de entrada"; o perfil da creatina ("a diferença é menor no pote de 1 kg", porque do 300 g para o 500 g ela quase não muda); a conta com 10% (R$ 15,76 e R$ 10,79). A ordem dos quadros não muda: a Dark Lab sai abaixo nos três potes, com ou sem o código, e o Creapure (R$ 55,96 por 100 g) segue com mais que o dobro de qualquer pote do quadro. Legenda do whey em 01/12; marcas `[RELER 01/12]` fora do texto.
 
-Para o Bruno: a creatina de 500 g da Max está sem estoque hoje. O quadro mantém a linha com o preço de venda; se continuar sem estoque no dia de publicar, a linha pode sair ou ganhar "sem estoque na data".
+Creatina de 500 g da Max sem estoque em 01/12. Decisão do Bruno (01/12): a linha fica no quadro, com o preço de venda, e o texto leva o link do produto mesmo assim (frase com os links dos três potes da Max, logo depois das distâncias). O texto não fala em estoque.

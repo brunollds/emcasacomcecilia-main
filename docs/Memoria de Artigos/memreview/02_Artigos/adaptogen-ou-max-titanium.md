@@ -11,7 +11,7 @@ type: "Comparativo de Suplemento"
 anexo_tipo: "Anexo-Suplementos-Alimentos"
 status: "em-conformacao-json"
 responsavel: "Claude"
-proxima_acao: "job-6"
+proxima_acao: "job4-json"
 bloqueado_por: ""
 score_autoridade: 60
 score_conversao: 65
@@ -300,7 +300,7 @@ Total de URLs lidas (contagem): 27, sendo 2 do catálogo, 9 de produto da Max, 8
 
 ## Resposta rápida
 
-O Tasty Whey 3W da Adaptogen tem 23 sabores. A Max Titanium teve o menor custo por 100 g de proteína nos produtos comparados; o Whey Pro foi o mais barato nessa conta e inclui colágeno hidrolisado [RELER 01/12]. Na Adaptogen, o CECILIA dá 10% OFF; na Max, o MAX10EMCASACOMCECILIA dá até 10% OFF.
+O Tasty Whey 3W da Adaptogen tem 23 sabores. A Max Titanium teve o menor custo por 100 g de proteína nos produtos comparados, e o 100% Whey Refil foi o mais barato nessa conta. Na Adaptogen, o CECILIA dá 10% OFF; na Max, o MAX10EMCASACOMCECILIA dá até 10% OFF.
 
 ---
 
@@ -314,7 +314,7 @@ Este guia compara o Tasty Whey 3W e o Tasty Iso, da Adaptogen, com quatro wheys 
 
 Quem enjoa do shake antes de o pote acabar tem por onde trocar na Adaptogen. A loja informa: o Tasty Whey 3W Gourmet vem em 23 sabores, e o Tasty Iso, em sete. O 3W mistura proteína concentrada, isolada e hidrolisada do soro, e o Iso está na categoria de whey isolado da loja. A página do Iso pede para não passar de três porções por dia.
 
-O Tasty Whey 3W tem 23 sabores e mistura três proteínas do soro. Ele declara lactose: quem precisa evitar olha o Iso, no capítulo de lactose e glúten. O Tasty Iso é o isolado da marca, em sete sabores. Para a conta de proteína por real, passe pelo capítulo de custo: ali a Adaptogen sai mais cara em todos os potes comparados [RELER 01/12].
+O Tasty Whey 3W tem 23 sabores e mistura três proteínas do soro. Ele declara lactose: quem precisa evitar olha o Iso, no capítulo de lactose e glúten. O Tasty Iso é o isolado da marca, em sete sabores. Para a conta de proteína por real, passe pelo capítulo de custo: ali a Adaptogen sai mais cara em todos os potes comparados.
 
 O código CECILIA dá 10% OFF na Adaptogen, em todas as formas de pagamento. As regras estão na página do [cupom Adaptogen](/cupons/adaptogen). O Tasty Iso tem artigo próprio, com o custo por 100 g de proteína: [Tasty Iso da Adaptogen vale a pena?](/reviews/tasty-iso-adaptogen-vale-a-pena).
 
@@ -342,21 +342,19 @@ Mesmo o IsoWhey, o mais caro da Max, fica abaixo do Tasty Whey 3W, o mais barato
 
 **Tabela:** Whey: preço por 100 g de proteína
 
-Legenda: Preços do site em 30/11, no cartão, sem cupom, frete nem Pix. Cada marca usa a dose do próprio rótulo.
+Legenda: Preços do site em 01/12, sem cupom, frete nem Pix. Max: preço no cartão. Adaptogen: preço normal da loja, fora de campanha. Cada marca usa a dose do próprio rótulo.
 
 | Produto | Preço | Proteína por dose | Porções | Proteína no pote | R$ por 100 g de proteína |
 |---|---|---|---|---|---|
-| Adaptogen Tasty Whey 3W 900 g | R$ 317,88 [RELER 01/12] | 24 g em 34 g | cerca de 26 | cerca de 624 g | R$ 50,94 |
-| Adaptogen Tasty Iso 900 g | R$ 460,92 [RELER 01/12] | 25 g em 30 g | 30 | 750 g | R$ 61,46 |
-| Max 100% Whey Pote 900 g | R$ 210,39 [RELER 01/12] | 21 g em 30 g | 30 | 630 g | R$ 33,40 |
-| Max 100% Whey Refil 900 g | R$ 196,39 [RELER 01/12] | 21 g em 30 g | 30 | 630 g | R$ 31,17 |
-| Max Whey Pro 1 kg | R$ 99,90 [RELER 01/12] | 15 g em 40 g | 25 | 375 g | R$ 26,64 |
-| Max Top Whey 3W + Sabor 900 g | R$ 189,00 [RELER 01/12] | 25 g em 40 g | 23 | 575 g | R$ 32,87 |
-| Max IsoWhey 900 g | R$ 326,18 [RELER 01/12] | 26 g em 30 g | 30 | 780 g | R$ 41,82 |
+| Adaptogen Tasty Whey 3W 900 g | R$ 317,90 | 24 g em 34 g | cerca de 26 | cerca de 624 g | R$ 50,95 |
+| Adaptogen Tasty Iso 900 g | R$ 460,90 | 25 g em 30 g | 30 | 750 g | R$ 61,45 |
+| Max 100% Whey Pote 900 g | R$ 210,39 | 21 g em 30 g | 30 | 630 g | R$ 33,40 |
+| Max 100% Whey Refil 900 g | R$ 196,39 | 21 g em 30 g | 30 | 630 g | R$ 31,17 |
+| Max Whey Pro 1 kg | R$ 126,20 | 15 g em 40 g | 25 | 375 g | R$ 33,65 |
+| Max Top Whey 3W + Sabor 900 g | R$ 189,00 | 25 g em 40 g | 23 | 575 g | R$ 32,87 |
+| Max IsoWhey 900 g | R$ 326,18 | 26 g em 30 g | 30 | 780 g | R$ 41,82 |
 
-No Pix, a página da Adaptogen mostra R$ 302,00 [RELER 01/12] no 3W e R$ 437,86 [RELER 01/12] no Iso. A conta cai para R$ 48,40 e R$ 58,38 por 100 g, e a ordem entre as marcas não muda. A tabela usa o cartão nas duas lojas, para comparar igual com igual.
-
-A conta por 100 g não é a conta por shake. O Whey Pro tem o menor valor nas duas, mas cada porção dele leva menos proteína que a dos outros. Para pagar menos por proteína, vale a conta por 100 g; para pagar menos por shake, divida o preço do pote pelas porções.
+A conta por 100 g não é a conta por shake. Por 100 g de proteína, o menor valor é o do 100% Whey Refil; por shake, é o do Whey Pro, porque cada porção dele leva menos proteína que a dos outros. Para pagar menos por proteína, vale a conta por 100 g; para pagar menos por shake, divida o preço do pote pelas porções.
 
 ---
 
@@ -370,15 +368,15 @@ Legenda: Mesmos critérios da tabela de whey. Dose da Max: 5 g; dose da Platinum
 
 | Produto | Preço | Porções | Creatina no pote | R$ por grama | R$ por dose |
 |---|---|---|---|---|---|
-| Adaptogen Platinum Series 100 g | R$ 35,10 [RELER 01/12] | 33 | 100 g | R$ 0,35 | R$ 1,05 |
-| Adaptogen Platinum Series 300 g | R$ 79,00 [RELER 01/12] | 100 | 300 g | R$ 0,26 | R$ 0,79 |
-| Adaptogen Platinum Series 1 kg | R$ 229,00 [RELER 01/12] | cerca de 333 | 1.000 g | R$ 0,23 | R$ 0,69 |
-| Max Creatina 300 g | R$ 59,90 [RELER 01/12] | 60 | 300 g | R$ 0,20 | R$ 1,00 |
-| Max Creatina 500 g | R$ 59,90 [RELER 01/12] | 100 | 500 g | R$ 0,12 | R$ 0,60 |
-| Max Creatina 1 kg | R$ 99,90 [RELER 01/12] | 200 | 1.000 g | R$ 0,10 | R$ 0,50 |
-| Max Creapure 250 g | R$ 139,89 [RELER 01/12] | 50 | 250 g | R$ 0,56 | R$ 2,80 |
+| Adaptogen Platinum Series 100 g | R$ 35,10 | 33 | 100 g | R$ 0,35 | R$ 1,05 |
+| Adaptogen Platinum Series 300 g | R$ 79,00 | 100 | 300 g | R$ 0,26 | R$ 0,79 |
+| Adaptogen Platinum Series 1 kg | R$ 229,00 | cerca de 333 | 1.000 g | R$ 0,23 | R$ 0,69 |
+| Max Creatina 300 g | R$ 59,90 | 60 | 300 g | R$ 0,20 | R$ 1,00 |
+| Max Creatina 500 g | R$ 87,53 | 100 | 500 g | R$ 0,18 | R$ 0,88 |
+| Max Creatina 1 kg | R$ 119,90 | 200 | 1.000 g | R$ 0,12 | R$ 0,60 |
+| Max Creapure 250 g | R$ 139,89 | 50 | 250 g | R$ 0,56 | R$ 2,80 |
 
-A Max declara o selo Creapure só no pote de 250 g [RELER 01/12: reler a ficha]; os potes de 300 g, 500 g e 1 kg não citam. O rótulo da Platinum diz "Creatine 100% Pure" e não cita Creapure. Quem quer o selo no rótulo olha o Creapure da Max e paga por ele, o maior valor por grama da tabela. Quem não faz questão do selo compara os potes de 300 g a 1 kg. Os potes da Platinum estão em [Creatina Adaptogen é boa?](/reviews/creatina-adaptogen-e-boa), e os da Max, em [Creatina Max Titanium: qual pote](/reviews/creatina-max-titanium-qual-pote).
+A Max declara o selo Creapure só no pote de 250 g; os potes de 300 g, 500 g e 1 kg não citam. O rótulo da Platinum diz "Creatine 100% Pure" e não cita Creapure. Quem quer o selo no rótulo olha o Creapure da Max e paga por ele, o maior valor por grama da tabela. Quem não faz questão do selo compara os potes de 300 g a 1 kg. Os potes da Platinum estão em [Creatina Adaptogen é boa?](/reviews/creatina-adaptogen-e-boa), e os da Max, em [Creatina Max Titanium: qual pote](/reviews/creatina-max-titanium-qual-pote).
 
 (imagens: potes da Creatina Platinum Series e da Creatina Creapure 250 g, ver Plano de imagens)
 
@@ -404,18 +402,18 @@ Isolado não quer dizer sem lactose: o IsoWhey da Max declara lactose, como os o
 
 ## Quem escolhe o quê
 
-Na Adaptogen, o que se destaca é o Tasty Whey 3W, com 23 sabores, e o Tasty Iso, isolado com zero lactose na maioria dos sabores. Na Max, é o preço por 100 g de proteína, do Whey Pro ao IsoWhey, e a creatina de 1 kg, a R$ 0,10 o grama [RELER 01/12].
+Na Adaptogen, o que se destaca é o Tasty Whey 3W, com 23 sabores, e o Tasty Iso, isolado com zero lactose na maioria dos sabores. Na Max, é o preço por 100 g de proteína, do 100% Whey Refil ao IsoWhey, e a creatina de 1 kg, a R$ 0,12 o grama.
 
 - Compra pelo sabor, em muitas opções: Tasty Whey 3W, da Adaptogen, com o código CECILIA.
 - Quer isolado e aceita pagar mais por proteína: Tasty Iso, da Adaptogen, ou IsoWhey, da Max. Entre os dois, o da Max sai abaixo por 100 g de proteína.
-- Compra pela conta de proteína: Whey Pro e 100% Whey Refil, da Max, os dois menores valores da tabela, com o código MAX10EMCASACOMCECILIA.
+- Compra pela conta de proteína: 100% Whey Refil e Top Whey 3W + Sabor, da Max, os dois menores valores da tabela, com o código MAX10EMCASACOMCECILIA.
 - Compra creatina por grama, em pote de 300 g a 1 kg: Max. Quem já vai pedir o whey da Adaptogen pode levar a Platinum no mesmo pedido, sabendo que o grama custa mais.
 - Quer o selo Creapure no rótulo: o pote de 250 g da Max.
 - Precisa evitar lactose: Tasty Iso, nos sabores que a loja marca como zero lactose.
 
 Quanto tomar e dúvida sobre intolerância são assunto para médico ou nutricionista.
 
-Emphasis (sugestão): Na conta por 100 g de proteína, os wheys da Max saíram abaixo dos da Adaptogen [RELER 01/12]; no número de sabores, o Tasty Whey 3W tem 23. Divida o preço pelo que o pote entrega de proteína, não pelo peso do pote.
+Emphasis (sugestão): Na conta por 100 g de proteína, os wheys da Max saíram abaixo dos da Adaptogen; no número de sabores, o Tasty Whey 3W tem 23. Divida o preço pelo que o pote entrega de proteína, não pelo peso do pote.
 
 ---
 
@@ -433,7 +431,7 @@ Emphasis (sugestão): Na conta por 100 g de proteína, os wheys da Max saíram a
 
 - **takeIf:**
   1. Leve a Adaptogen se o sabor pesa mais: o Tasty Whey 3W tem 23 sabores, e o Tasty Iso, sete, com zero lactose na maioria deles.
-  2. Leve a Max se a conta é proteína por real: nos potes comparados, ela sai abaixo da Adaptogen por 100 g de proteína, com o Whey Pro no menor valor.
+  2. Leve a Max se a conta é proteína por real: nos potes comparados, ela sai abaixo da Adaptogen por 100 g de proteína, com o 100% Whey Refil no menor valor.
   3. Leve a creatina da Max se o que decide é o preço por grama, nos potes de 300 g a 1 kg.
 - **skipIf:**
   1. Passe na Adaptogen se o preço por 100 g de proteína decide a compra e você não liga para o sabor.
@@ -477,14 +475,14 @@ Nenhuma marca tem link de afiliado de produto neste artigo: foto sem `href`. Pel
 | 100% Whey: página diz "até 20 g", tabela diz 21 g | Divergência dita uma vez | Descrição e tabela (30/11) | Sim; vale a tabela |
 | Refil com a mesma dose do pote | Capítulo da Max | VTEX (mesma dose e porção) | Sim; tabela do refil não relida, reler em 01/12 |
 | 100% Whey é WPC; IsoWhey é WPI; Top Whey 3W junta WPC, WPI e WPH | Rótulo da Max | Artigo no ar `whey-max-titanium-qual-escolher` e fichas | Sim |
-| Preço por 100 g de proteína de cada whey | Conta nossa: | VTEX (30/11) e páginas da Adaptogen (30/11) | Sim, com a data na legenda e todos os preços a reler em 01/12 |
-| Pix da Adaptogen: R$ 302,00 (3W) e R$ 437,86 (Iso) | Página da Adaptogen | Páginas (30/11) | Sim, uma vez, à parte |
+| Preço por 100 g de proteína de cada whey | Conta nossa: | VTEX (01/12) e páginas da Adaptogen (01/12, preço normal riscado na campanha) | Sim, refeito 01/12; Adaptogen pelo preço normal (decisão do Bruno, 01/12) |
+| Pix da Adaptogen | Página da Adaptogen | Páginas (30/11 e 01/12) | Não: o Pix de 01/12 é preço de campanha (R$ 241,60 e R$ 350,28); a frase saiu |
 | A tabela usa o cartão nas duas lojas; Pix da Max fora do texto | Critério da conta | Regra da leva (o site da Max anuncia desconto no Pix, não lido por produto) | Sim; a frase "a Max não mostra Pix" saiu no Job 3 |
 | Whey Pro leva maltodextrina, colágeno hidrolisado e frutose, além das proteínas do soro | Ficha da Max | Artigo no ar `whey-max-titanium-qual-escolher` (ingredientes do Whey Pro) | Sim; reler a ficha em 01/12 |
 | Max: 5 g de creatina por dose; 60, 100, 200 e 50 porções | Rótulo da Max | Tabelas na imagem (30/11) | Sim |
 | Platinum: 3 g por dose, 33 porções (100 g), 100 (300 g); sem Creapure no rótulo | Rótulo da Adaptogen | Imagem do rótulo (26/11) | Sim; reler a ficha em 01/12 |
-| Platinum 300 g R$ 79,00 e 1 kg R$ 229,00 | Preço do site | Preço de tabela (o "de") de 26/11; no cartão, em campanha, eram R$ 67,15 e 3x de R$ 64,88 (`adaptogen-fatos-2611`) | Provisório: reler o preço de cartão em 01/12 |
-| Creapure só no pote de 250 g da Max | Ficha da Max | Ficha (28/10) | Sim; reler a ficha em 01/12 |
+| Platinum 300 g R$ 79,00 e 1 kg R$ 229,00 | Preço do site | Preço de tabela (o "de") de 26/11, igual em 01/12 | Sim: preço normal da loja, o mesmo critério dos wheys da Adaptogen (decisão do Bruno, 01/12) |
+| Creapure só no pote de 250 g da Max | Ficha da Max | Ficha (28/10); API VTEX em 01/12 (só o 250 g cita Creapure) | Sim, relido 01/12 |
 | Zero lactose na maioria dos sabores do Iso | A loja informa | Página (30/11) | Sim, com "na maioria" |
 | Cookies and Cream e Chocolate Maltado do 3W, e Cookies e Cream do Iso, contêm glúten | A loja informa | Páginas (30/11) | Sim |
 | Max: "contém lactose"; 100% Whey "gluten free"; Whey Pro sem citar glúten | Ficha da Max | Fichas (30/11) | Sim |
@@ -580,3 +578,16 @@ Lote local: `docs/auditoria-capas/lote-20261130-max-mx5-mx8/` (não versionado).
   - legenda: Tabela da Creatina Platinum Series, pote de 300 g, da Adaptogen. Imagem: Adaptogen.
   - origem: url: https://adaptogen.fbitsstatic.net/img/p/creatina-platinum-series-150227/336795-5.jpg; pagina: https://www.adaptogen.com.br/produto/creatina-platinum-series-150227; data: 2026-11-30; credito: Imagem: Adaptogen (galeria oficial do produto; recorte da tabela nutricional da foto 5)
 - Quadros de preço do plano: depois da releitura de 01/12.
+
+## Releitura de preços (01/12/2026)
+
+Max pela API pública VTEX (`Price`, cartão); Adaptogen no navegador, sem login e sem carrinho.
+
+- **Adaptogen em campanha em 01/12.** Tasty Whey 3W: R$ 317,90 riscado, R$ 254,32 no cartão (5x de R$ 50,86), R$ 241,60 no Pix. Tasty Iso: R$ 460,90 riscado, R$ 368,72 no cartão (6x de R$ 61,45), R$ 350,28 no Pix. Platinum: R$ 35,10, R$ 79,00 e R$ 229,00 riscados (100 g, 300 g e 1 kg), R$ 28,08, R$ 63,20 e 3x de R$ 61,07 no cartão.
+- **Decisão do Bruno (01/12, opção A):** a Adaptogen entra pelo preço normal (R$ 317,90 e R$ 460,90; Platinum como já estava). Com o preço de campanha, o 3W cairia a R$ 40,76 por 100 g de proteína, abaixo do IsoWhey da Max, e a conclusão do artigo mudaria até o fim da campanha. A frase do Pix saiu, porque o Pix do dia é de campanha.
+- **Max, mudaram:** Whey Pro 1 kg de R$ 99,90 para R$ 126,20 (agora igual ao `ListPrice`); creatina 500 g de R$ 59,90 para R$ 87,53 (sem estoque em 01/12; mantida na tabela, decisão do Bruno); creatina 1 kg de R$ 99,90 para R$ 119,90.
+- **Max, iguais:** 100% Whey pote R$ 210,39 e refil R$ 196,39, Top Whey 3W + Sabor R$ 189,00, IsoWhey R$ 326,18, creatina 300 g R$ 59,90, Creapure R$ 139,89.
+
+O que mudou no texto: o Whey Pro (R$ 33,65 por 100 g de proteína) deixou de ser o mais barato nessa conta; o menor valor é o do 100% Whey Refil (R$ 31,17), seguido do Top Whey 3W + Sabor (R$ 32,87). Mudaram a resposta rápida, o parágrafo da conta por shake (o Whey Pro segue o mais barato por shake, R$ 5,05, e por pote), "Quem escolhe o quê" (abertura e perfil da conta de proteína) e o takeIf 2. Creatina da Max: 500 g a R$ 0,18 o grama e R$ 0,88 a dose; 1 kg a R$ 0,12 e R$ 0,60. As frases de ordem da creatina seguem verdadeiras (Max abaixo da Platinum por grama de 300 g a 1 kg; no pote de 300 g, a dose da Platinum sai mais barata). O IsoWhey (R$ 41,82) segue abaixo do 3W (R$ 50,95).
+
+Selo Creapure relido na API: só o pote de 250 g cita. Ingredientes do Whey Pro (maltodextrina, colágeno, frutose): a API não traz a lista, segue a fonte do artigo no ar.
