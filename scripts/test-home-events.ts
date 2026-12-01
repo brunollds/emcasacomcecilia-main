@@ -603,11 +603,23 @@ const unlisted = getListedPortugueseReviews(publishedReviews)
 if (unlisted.length > 0) {
   console.warn(`⚠️  Guias de Black Friday fora de content/home-events.json (articleSlugs): ${unlisted.join(', ')}`);
 }
-assert.equal(
-  resolveActiveHomeEvent(realConfig, publishedReviews, at('2026-12-01T00:00:00-03:00'), getActiveCoupons()),
-  null,
-  'em 01/12 a Black Friday sai da home'
-);
+// Em 01/12 a Black Friday sai da home e entra o Natal; em 26/12, o Réveillon, até 01/01. Sem boost, os dois mostram os
+// 4 primeiros guias com capa, sem a reta final, e o "Ver tudo" leva à página da data.
+const realAt = (iso: string) => resolveActiveHomeEvent(realConfig, publishedReviews, at(iso), getActiveCoupons());
+for (const [iso, id, hub] of [
+  ['2026-12-01T00:00:00-03:00', 'natal-2026', '/natal'],
+  ['2026-12-25T23:59:59-03:00', 'natal-2026', '/natal'],
+  ['2026-12-26T00:00:00-03:00', 'reveillon-2027', '/reveillon'],
+  ['2027-01-01T23:59:59-03:00', 'reveillon-2027', '/reveillon'],
+] as const) {
+  const active = realAt(iso);
+  assert.equal(active?.id, id, `${iso.slice(0, 10)}: ${id} na home`);
+  assert.equal(active.cards.length, 4, `${id}: 4 guias com capa na home`);
+  assert.equal(active.guides, undefined, `${id}: sem reta final`);
+  assert.equal(active.hubLink?.href, hub, `${id}: "Ver tudo" leva a ${hub}`);
+}
+assert.equal(realAt('2027-01-02T00:00:00-03:00'), null, 'em 02/01 o Réveillon sai da home');
+assert.deepEqual(realHubPaths, ['/black-friday', '/natal', '/reveillon'], 'as três páginas de data no sitemap');
 
 console.log(
   `✅ homeEvents: validação (${invalid.length + invalidBoost.length} casos), janela, contagem, home (dados e HTML), reta final, página da data e a capa dela, rotas e sitemap passaram.`

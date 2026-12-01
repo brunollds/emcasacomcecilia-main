@@ -19,8 +19,8 @@ export const storeBannersData: StoreBanner[] = [
         "tag": "ATÉ"
       }
     },
-    "source": "Banner da home de adaptogen.com.br (\"Black Friday começou, até 50% OFF\"), lido no navegador em 18/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-24"
+    "source": "Banner da home de adaptogen.com.br (\"Black Friday começou, até 50% OFF\"; o menu já traz a aba Cyber Week), lido no navegador em 01/12/2026, sem data de fim",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "aliexpress-black-friday-2026",
@@ -60,8 +60,8 @@ export const storeBannersData: StoreBanner[] = [
         "tag": "ATÉ"
       }
     },
-    "source": "Menu do site bagaggio.com.br (\"Até 70% OFF\", conferido em 22/11/2026); reconferido no navegador em 29/11/2026 em bagaggio.com.br/black-friday (\"Descontos de até 70% OFF!\"), sem data de fim",
-    "verifiedAt": "2026-11-29"
+    "source": "bagaggio.com.br/black-friday (título \"Black Friday Bagaggio: Descontos de até 70% OFF!\"), lido no navegador em 01/12/2026, sem data de fim",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "bagaggio-leve-3-pague-2",
@@ -78,8 +78,8 @@ export const storeBannersData: StoreBanner[] = [
         "action": "Ver a campanha"
       }
     },
-    "source": "Menu do site bagaggio.com.br (\"Leve 3 Pague 2\", conferido em 22/11/2026)",
-    "verifiedAt": "2026-11-24"
+    "source": "bagaggio.com.br/black-friday (atalho \"Leve 3 Pague 2\") e /leve3pague2, lido no navegador em 01/12/2026, sem data de fim",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "baw-black-friday-2026",
@@ -92,34 +92,14 @@ export const storeBannersData: StoreBanner[] = [
     },
     "copy": {
       "pt": {
-        "headline": "Flash Sale da BAW: até 90% OFF",
+        "headline": "Cyber Monday da BAW: até 90% OFF",
         "text": "Campanha da própria BAW. As peças e as condições aparecem no site da loja.",
         "action": "Ver a campanha",
         "tag": "ATÉ"
       }
     },
-    "source": "Banner da home de bawclothing.com.br (\"Flash Sale até 90% OFF\"), lido no navegador em 29/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-29"
-  },
-  {
-    "id": "belive-black-november-2026",
-    "affiliate": "belive",
-    "slot": "top",
-    "href": "https://belivebefree.com.br/",
-    "art": {
-      "kind": "tag",
-      "value": "30%"
-    },
-    "copy": {
-      "pt": {
-        "headline": "Black November da Belive: até 30% OFF em todo o site",
-        "text": "Campanha da própria Belive. As condições aparecem no site da loja.",
-        "action": "Ver a campanha",
-        "tag": "ATÉ"
-      }
-    },
-    "source": "Faixa do topo de belivebefree.com.br (\"Black November: até 30% OFF em todo o site + desconto extra no Pix\"), lida no navegador em 18/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-24"
+    "source": "Banner da home de bawclothing.com.br (\"Cyber Monday Pix Night, até 90% OFF\"), lido no navegador em 01/12/2026, sem data de fim",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "black-skull-black-friday-2026",
@@ -138,8 +118,8 @@ export const storeBannersData: StoreBanner[] = [
         "tag": "ATÉ"
       }
     },
-    "source": "Banner da home de blackskullusa.com.br (\"Últimas oportunidades Cyber Week — A Black Friday ainda não acabou. Produtos com até 40% OFF\") e página /blackfriday, lidos no navegador em 30/11/2026, sem data de fim. O progressivo de /blackfriday2026 seguiu sem entrar na sacola nos testes de 30/11",
-    "verifiedAt": "2026-11-30"
+    "source": "Banner da home de blackskullusa.com.br (\"Últimas oportunidades Cyber Week, produtos com até 40% OFF\") e página /blackfriday, lido no navegador em 01/12/2026, sem data de fim",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "colaedecora-black-2026",
@@ -156,8 +136,8 @@ export const storeBannersData: StoreBanner[] = [
         "action": "Ver a campanha"
       }
     },
-    "source": "Banner \"Black Friday\" da home de lojacolaedecora.com.br e etiquetas Black dos produtos (de -22% a -70%), lido no navegador em 24/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-24"
+    "source": "Menu \"Black Friday\" (/live) e etiquetas Black Friday dos produtos de lojacolaedecora.com.br, com descontos e a etiqueta \"Só hoje\" sem data, lidos no navegador em 01/12/2026",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "denavita-black-friday-2026",
@@ -176,8 +156,8 @@ export const storeBannersData: StoreBanner[] = [
         "tag": "ATÉ"
       }
     },
-    "source": "Faixa do topo de denavita.com.br (\"Até 40% OFF em todo o site\", \"Frete grátis em compras a partir de R$ 199,90\") e banner Black Friday, lido no navegador em 24/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-24"
+    "source": "Faixa do topo de denavita.com.br (\"Até 40% OFF em todo o site\", \"Frete grátis em compras a partir de R$ 139\") e banner Black Friday da home, com um \"somente hoje\" sem data, lidos no navegador em 01/12/2026, sem data de fim publicada",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "dolce-gusto-maquinas-30-capsulas",
@@ -214,8 +194,8 @@ export const storeBannersData: StoreBanner[] = [
         "tag": "ATÉ"
       }
     },
-    "source": "Carrossel da home de drpeanut.com.br (\"Doctor November – até 20% OFF – Assinatura Doctor\"), lido no navegador em 04/11/2026; reconferido no navegador em 22/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-24"
+    "source": "Carrossel da home de drpeanut.com.br (\"até 20% OFF, Assinatura Doctor\") e /assinaturapro, lido no navegador em 01/12/2026, sem data de fim",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "dr-peanut-comprou-ganhou-2026",
@@ -232,8 +212,8 @@ export const storeBannersData: StoreBanner[] = [
         "action": "Ver a campanha"
       }
     },
-    "source": "Carrossel da home de drpeanut.com.br (\"Comprou, ganhou – 3 alfajores em compras de Dr. Peanut 600 g\"), lido no navegador em 04/11/2026; reconferido no navegador em 22/11/2026, sem data de fim; e no carrossel em 29/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-29"
+    "source": "Carrossel da home de drpeanut.com.br (\"Comprou, ganhou: 3 alfajores em compras de Dr. Peanut 600g\", brindes sujeitos ao estoque), lido no navegador em 01/12/2026, sem data de fim",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "hostinger-black-friday-2026",
@@ -331,8 +311,9 @@ export const storeBannersData: StoreBanner[] = [
         "action": "Ver a campanha"
       }
     },
-    "source": "Página /collections/ate-99 (\"Produtos a R$ 99\", 19 produtos) e atalho da coleção da Black Friday (\"Best-sellers por R$99\"), sem data de fim publicada, lidos no navegador em 29/11/2026",
-    "verifiedAt": "2026-11-29"
+    "source": "Banner da home de insiderstore.com.br (\"BLACK x7, último dia\", best sellers por R$ 99) e /collections/ate-99, lidos no navegador em 01/12/2026; o \"último dia\" vale como fim",
+    "endsAt": "2026-12-01T23:59:59-03:00",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "insider-black-friday-2026",
@@ -351,8 +332,9 @@ export const storeBannersData: StoreBanner[] = [
         "tag": "ATÉ"
       }
     },
-    "source": "Slide da home de insiderstore.com.br (\"BLACK x7\", \"Frete grátis + brindes cumulativos\") e atalhos de /collections/black-friday-insider (\"Até 60% OFF\", \"Kits com até 40% OFF\"), sem data de fim publicada, lidos no navegador em 29/11/2026",
-    "verifiedAt": "2026-11-29"
+    "source": "Banner da home de insiderstore.com.br (\"BLACK x7, último dia\": até 60% OFF, kits até 40% OFF, frete grátis e brindes cumulativos) e /collections/black-friday-insider, lidos no navegador em 01/12/2026; o \"último dia\" vale como fim",
+    "endsAt": "2026-12-01T23:59:59-03:00",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "insider-compre-e-ganhe-2026",
@@ -369,67 +351,9 @@ export const storeBannersData: StoreBanner[] = [
         "action": "Ver os kits"
       }
     },
-    "source": "Página /collections/compre-e-ganhe (\"Compre um best-seller e leve outra peça de presente ao montar seu pedido\", 23 kits), sem data de fim publicada, lida no navegador em 29/11/2026; o Combine e Ganhe de 04/11 está encerrado",
-    "verifiedAt": "2026-11-29"
-  },
-  {
-    "id": "iws-black-november-2026",
-    "affiliate": "i-wanna-sleep",
-    "slot": "top",
-    "href": "https://www.iwannasleep.com.br",
-    "art": {
-      "kind": "tag",
-      "value": "30%"
-    },
-    "startsAt": "2026-11-09T00:00:00-03:00",
-    "copy": {
-      "pt": {
-        "headline": "Cyber Monday da I Wanna Sleep: até 30% OFF no site todo",
-        "text": "Campanha da própria I Wanna Sleep, com brindes cumulativos. O até 30% vale para parte dos produtos; as condições aparecem no site da loja.",
-        "action": "Ver a campanha",
-        "tag": "ATÉ"
-      }
-    },
-    "source": "Banner da home de iwannasleep.com.br (\"Cyber Monday\", \"todo o site com até 30% OFF\", \"brindes cumulativos\"), lido no navegador em 29/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-29"
-  },
-  {
-    "id": "la-ganexa-black-friday-2026",
-    "affiliate": "la-ganexa",
-    "slot": "top",
-    "href": "https://lojalaganexa.com.br/",
-    "art": {
-      "kind": "tag",
-      "value": "72%"
-    },
-    "copy": {
-      "pt": {
-        "headline": "Black Friday da La Ganexa: descontos de até 72%",
-        "text": "Campanha da própria La Ganexa. Os produtos e as condições aparecem no site da loja.",
-        "action": "Ver a campanha",
-        "tag": "ATÉ"
-      }
-    },
-    "source": "Faixa do topo da home de lojalaganexa.com.br (\"Black Friday La Ganexa\", \"até 72% de desconto\"), lida no navegador em 29/11/2026; o contador de 15 minutos reinicia a cada visita e não vale como prazo",
-    "verifiedAt": "2026-11-29"
-  },
-  {
-    "id": "lamazonie-black-friday-2026",
-    "affiliate": "lamazonie",
-    "slot": "top",
-    "href": "https://www.lamazonie.com.br/",
-    "art": {
-      "kind": "bag"
-    },
-    "copy": {
-      "pt": {
-        "headline": "Black Friday da L'Amazonie: compre 1, leve 2",
-        "text": "Campanha da própria L'Amazonie: dois séruns para sobrancelhas ou dois protetores solares por R$ 159 e dois séruns de vitamina C por R$ 189, com frete grátis e 15% de cashback.",
-        "action": "Ver a campanha"
-      }
-    },
-    "source": "Faixa e banners da home de lamazonie.com.br (\"Começou a Black Friday\", \"Compre 1, leve 2\", \"Você paga R$ 159 e leva 2\", \"2 séruns por R$ 189\", \"frete grátis e 15% de cashback\"), lidos no navegador em 27/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-27"
+    "source": "Banner da home de insiderstore.com.br (\"BLACK x7, último dia\", compre e ganhe) e /collections/compre-e-ganhe, lidos no navegador em 01/12/2026; o \"último dia\" vale como fim",
+    "endsAt": "2026-12-01T23:59:59-03:00",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "letseatit-black-friday-2026",
@@ -448,8 +372,8 @@ export const storeBannersData: StoreBanner[] = [
         "tag": "ATÉ"
       }
     },
-    "source": "Carrossel da home e banner de /collections/outlet de letseatit.com.br (\"Black Friday – as melhores ofertas do outlet com até 70% OFF\"), lidos no navegador em 04/11/2026",
-    "verifiedAt": "2026-11-24"
+    "source": "Banner de letseatit.com.br/collections/outlet (\"Black Friday, as melhores ofertas do outlet com até 70% OFF\") e faixa \"Black Friday\" da home, lido no navegador em 01/12/2026, sem data de fim",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "mais-mu-blue-friday-2026",
@@ -468,8 +392,26 @@ export const storeBannersData: StoreBanner[] = [
         "tag": "ATÉ"
       }
     },
-    "source": "Banner da home de lojamaismu.com.br (\"A Blue Friday mais esperada chegou! Garanta seus favoritos com até 60% OFF\"), lido no navegador em 24/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-24"
+    "source": "Banner da home de lojamaismu.com.br (\"A Blue Friday mais esperada chegou! Garanta seus favoritos com até 60% OFF\"), lido no navegador em 30/11 e 01/12/2026, sem data de fim",
+    "verifiedAt": "2026-11-30"
+  },
+  {
+    "id": "mais-mu-brindes-blue-friday-2026",
+    "affiliate": "mais-mu",
+    "slot": "mid",
+    "href": "https://www.lojamaismu.com.br/",
+    "art": {
+      "kind": "bag"
+    },
+    "copy": {
+      "pt": {
+        "headline": "Brindes na Blue Friday da Mais Mu",
+        "text": "Campanha da própria Mais Mu: garrafa em compras acima de R$ 299; pote +Mu e caixa de Chocowheyfer acima de R$ 399. Conforme o estoque.",
+        "action": "Ver a campanha"
+      }
+    },
+    "source": "Carrossel da home de lojamaismu.com.br (\"Ganhe uma garrafa nas compras acima de R$ 299\" e \"Ganhe pote +Mu e uma caixa de Chocowheyfer nas compras acima de R$ 399\", ambos conforme durarem os estoques), lido no navegador em 01/12/2026, sem data de fim",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "nestle-nutre-black-friday-2026",
@@ -488,8 +430,8 @@ export const storeBannersData: StoreBanner[] = [
         "tag": "ATÉ"
       }
     },
-    "source": "Faixa do topo de nestlenutre.com.br (\"COMEÇOU a Semana de Black Friday Nestlé Nutre!\") e banners da home (\"só nesta semana\", até 50% OFF, frete grátis acima de R$ 100 durante a Black Friday), sem data de fim publicada, lidos no navegador em 23/11/2026",
-    "verifiedAt": "2026-11-24"
+    "source": "Faixa do topo de nestlenutre.com.br (\"COMEÇOU a Semana de Black Friday Nestlé Nutre!\") e banner da home (até 50% OFF, frete grátis acima de R$ 100), lidos no navegador em 01/12/2026, sem data de fim publicada",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "oceane-brindes-progressivos-2026",
@@ -506,8 +448,8 @@ export const storeBannersData: StoreBanner[] = [
         "action": "Ver a campanha"
       }
     },
-    "source": "Página /promocao-progressiva de oceane.com.br (brilho labial acima de R$ 149, caneta delineadora acima de R$ 249 e blush cremoso acima de R$ 349; \"Promoção válida por tempo limitado\") e rodapé (\"as promoções de brindes não são acumulativas, serão aplicadas apenas 1x por pedido\"), lidos no navegador em 29/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-29"
+    "source": "Carrossel da home de oceane.com.br (\"Black Friday, brindes progressivos\") e /promocao-progressiva (brilho labial acima de R$ 149, caneta delineadora acima de R$ 249 e blush cremoso acima de R$ 349, uma vez por pedido), lido no navegador em 01/12/2026, sem data de fim",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "probiotica-novembro-pro-2026",
@@ -524,8 +466,8 @@ export const storeBannersData: StoreBanner[] = [
         "action": "Ver a campanha"
       }
     },
-    "source": "Página probiotica.com.br/novembro-pro (\"Novembro Pro - Probiótica\", \"Roupas e Acessórios com até 50% OFF\"), ligada pelo carrossel da home (04/11/2026); reconferido no navegador em 22/11/2026, sem data de fim; e em 29/11/2026, ainda sem data de fim",
-    "verifiedAt": "2026-11-29"
+    "source": "probiotica.com.br/novembro-pro (\"Novembro Pro, até 50% OFF\"), ligada pelo carrossel da home, lido no navegador em 01/12/2026, sem data de fim",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "prohall-black-friday-2026",
@@ -544,8 +486,8 @@ export const storeBannersData: StoreBanner[] = [
         "tag": "ATÉ"
       }
     },
-    "source": "Home e coleção /collections/black-friday-prohall-ofertas-imperdiveis de lojaprohall.com.br (\"BLACK PROHALL ATÉ 80% OFF\"), lidas no navegador em 22/11/2026, sem data de fim; as faixas de brinde de R$ 300 a R$ 999 de 18/11 não aparecem mais; reconferido no navegador em 29/11/2026 na home (\"Black até 80% OFF\"), sem data de fim para a Black",
-    "verifiedAt": "2026-11-29"
+    "source": "Home (\"Black até 80% OFF\") e coleção /collections/black-friday-prohall-ofertas-imperdiveis de lojaprohall.com.br, lido no navegador em 01/12/2026, sem data de fim",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "proton-black-friday-2026",
@@ -612,8 +554,8 @@ export const storeBannersData: StoreBanner[] = [
         "action": "شاهد الحملة"
       }
     },
-    "source": "Oferta de até 75% OFF informada pelo Bruno em 18/11/2026; a faixa de proton.me/pt-br/pricing mostrava Black Friday -70% e selo -50% no Mail Plus e no Unlimited em 17/11, sem data de fim. Em 23/11/2026, protonvpn.com/pt-br/black-friday e proton.me/pt-br/black-friday seguiam com a Black Friday no ar (VPN Plus de 1 ano -70%, Mail Plus e Unlimited -50%), sem data de fim",
-    "verifiedAt": "2026-11-23"
+    "source": "Até 75% OFF ainda no painel de afiliado, confirmado pelo Bruno em 01/12/2026. No mesmo dia, proton.me/pt-br/black-friday seguia com a Black Friday no ar (-70% no topo, -50% nos planos anuais, -89% no primeiro mês) e protonvpn.com/black-friday dizia que a Black Friday acabou. Sem data de fim",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "rituaria-black-november-2026",
@@ -630,8 +572,8 @@ export const storeBannersData: StoreBanner[] = [
         "action": "Ver a campanha"
       }
     },
-    "source": "Faixa do topo de rituaria.com.br (\"Começou o Black November • Leve 3, pague 2 nos suplementos\"), lida no navegador em 18/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-24"
+    "source": "Faixa do topo de rituaria.com.br (\"Começou o Black November, leve 3, pague 2 nos suplementos\") e /collections/leve-3-pague-2, lido no navegador em 01/12/2026, sem data de fim",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "shein-black-friday-2026",
@@ -640,18 +582,18 @@ export const storeBannersData: StoreBanner[] = [
     "href": "https://br.shein.com/ark/5231?test=5051&url_from=affiliate_koc_6177013015&scene=1&ad_type=KOC&language=pt-br&siteuid=br&version_bid=101804616,101804641&version_eid=100693341&landing_page_id=5231&ad_test_id=49940&campaign=picklist&koc_id=6177013015&requestId=903986f526dd9d1c&search_redir=1&src_module=search&ici=s1%60EditSearch%604CW5Y%60_fb%60d1%60PageOthers&src_identifier=st%3D2%60sc%3D4CW5Y%60sr%3D0%60ps%3D1&tv_b=2&src_tab_page_id=page_home1786396601153&search_words=4CW5Y&campaign_id=20",
     "art": {
       "kind": "tag",
-      "value": "95%"
+      "value": "90%"
     },
     "copy": {
       "pt": {
-        "headline": "Black Friday da SHEIN: até 95% OFF",
-        "text": "Campanha da própria SHEIN, que também anuncia frete grátis sem valor mínimo. As condições aparecem no site da SHEIN.",
+        "headline": "Cyber Monday da SHEIN: até 90% OFF",
+        "text": "Campanha da própria SHEIN. As condições aparecem no site da SHEIN.",
         "action": "Ver a campanha",
         "tag": "ATÉ"
       }
     },
-    "source": "Banner da home de br.shein.com (\"Frete grátis sem valor mínimo\", \"até 95% OFF\", selo de Black Friday), lido no navegador em 27/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-27"
+    "source": "Banner da home de br.shein.com (\"Ofertas da Cyber Monday, até 90% OFF\"), lido no navegador em 01/12/2026, sem data de fim",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "shein-novos-usuarios",
@@ -731,8 +673,8 @@ export const storeBannersData: StoreBanner[] = [
         "tag": "حتى"
       }
     },
-    "source": "Link e código enviados pelo Bruno em 02/11 (antes no coupon.campaigns da SHEIN); código confirmado ativo pelo Bruno em 23/11/2026",
-    "verifiedAt": "2026-11-23"
+    "source": "Link e código enviados pelo Bruno em 02/11 (antes no coupon.campaigns da SHEIN); código confirmado ativo pelo Bruno em 01/12/2026",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "shein-produtos-selecionados",
@@ -800,8 +742,8 @@ export const storeBannersData: StoreBanner[] = [
         "action": "شاهد الحملة"
       }
     },
-    "source": "coupon.campaigns da SHEIN em couponsData.ts, migrado em 02/11 (verificado em 24/10); código confirmado ativo pelo Bruno em 23/11/2026",
-    "verifiedAt": "2026-11-23"
+    "source": "coupon.campaigns da SHEIN em couponsData.ts, migrado em 02/11 (verificado em 24/10); código confirmado ativo pelo Bruno em 01/12/2026",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "simple-organic-clean-friday-2026",
@@ -820,8 +762,8 @@ export const storeBannersData: StoreBanner[] = [
         "tag": "ATÉ"
       }
     },
-    "source": "Banner da home de simpleorganic.com.br (\"Clean Friday chegou! Tudo com até 70% OFF\"), lido no navegador em 18/11/2026; em 04/11 era \"até 50% OFF\"",
-    "verifiedAt": "2026-11-24"
+    "source": "Banner da home de simpleorganic.com.br (\"Clean Friday chegou! Tudo com até 70% OFF\"), lido no navegador em 01/12/2026, sem data de fim",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "skelt-progressivo-2411",
@@ -840,46 +782,9 @@ export const storeBannersData: StoreBanner[] = [
         "tag": "ATÉ"
       }
     },
-    "source": "Faixa do topo de skelt.com.br (\"20% OFF em duos e 25% OFF em Kits\", \"+10% OFF no Pix\"), lida no navegador em 27/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-27"
-  },
-  {
-    "id": "toda-up-black-november-2026",
-    "affiliate": "toda-up",
-    "slot": "top",
-    "href": "https://todaup.com/discount/MAUAD?redirect=/collections/squad-toda-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao",
-    "art": {
-      "kind": "tag",
-      "value": "40%"
-    },
-    "copy": {
-      "pt": {
-        "headline": "Black Friday da Toda Up: até 40% OFF no site todo",
-        "text": "Campanha da própria Toda Up: 30% OFF com 1 ou 2 produtos participantes, 35% com 3 ou 4 e 40% com 5 ou mais. Tem frete grátis e 10% de cashback; as condições aparecem no site da loja.",
-        "action": "Ver a campanha",
-        "tag": "ATÉ"
-      }
-    },
-    "source": "/pages/regras-black-week-todos-os-produtos de todaup.com (desde 26/11, às 11h: 1 ou 2 produtos 30%, 3 ou 4 35%, 5 ou mais 40%; \"sem data de encerramento definida\") e home (frete grátis e 10% de cashback), lidos no navegador em 29/11/2026",
-    "verifiedAt": "2026-11-29"
-  },
-  {
-    "id": "toda-up-brinde-protetor-2026",
-    "affiliate": "toda-up",
-    "slot": "mid",
-    "href": "https://todaup.com/discount/MAUAD?redirect=/collections/squad-toda-up&utm_campaign=fluxoinfluenciadoras&utm_content=mensagem1&utm_medium=influs&utm_source=influs&utm_term=comissao",
-    "art": {
-      "kind": "bag"
-    },
-    "copy": {
-      "pt": {
-        "headline": "Toda Up: Protetor de Silicone de brinde acima de R$ 249,90",
-        "text": "Campanha da própria Toda Up na Black Friday: compras acima de R$ 249,90 ganham um Protetor de Silicone. As condições aparecem no site da loja.",
-        "action": "Ver a campanha"
-      }
-    },
-    "source": "Janela e banner da home de todaup.com (\"Brinde em compras acima de R$ 249,90\", Protetor de Silicone), lidos no navegador em 27/11/2026; regra de 23/11 no quadro das páginas de produto",
-    "verifiedAt": "2026-11-27"
+    "source": "Faixa do topo de skelt.com.br (\"20% OFF em duos e 25% OFF em Kits\", \"+10% OFF no Pix\") e cronômetro \"Últimas horas de desconto!\", que termina à meia-noite de 01/12 e não reinicia a cada visita, lidos no navegador em 01/12/2026",
+    "endsAt": "2026-12-01T23:59:59-03:00",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "yesstyle-black-friday-sale-2026",
@@ -888,97 +793,77 @@ export const storeBannersData: StoreBanner[] = [
     "href": "https://ystyle.co/rQYQv",
     "art": {
       "kind": "tag",
-      "value": "65%"
+      "value": "50%"
     },
     "copy": {
       "pt": {
-        "headline": "Black Friday Sale da YesStyle: até 65% OFF",
+        "headline": "Cyber Deals da YesStyle: até 50% OFF",
         "text": "Campanha da própria YesStyle. As condições aparecem no site da YesStyle.",
         "action": "Ver a campanha",
         "tag": "ATÉ"
       },
       "en": {
-        "headline": "YesStyle Black Friday Sale: up to 65% off",
+        "headline": "YesStyle Cyber Deals: up to 50% off",
         "text": "Run by YesStyle itself. The terms are on the YesStyle website.",
         "action": "See the offer",
         "tag": "UP TO"
       },
       "es": {
-        "headline": "Black Friday Sale de YesStyle: hasta un 65 % de descuento",
+        "headline": "Cyber Deals de YesStyle: hasta un 50 % de descuento",
         "text": "Una campaña de la propia YesStyle. Las condiciones están en el sitio de YesStyle.",
         "action": "Ver la oferta",
         "tag": "HASTA"
       },
       "fr": {
-        "headline": "Black Friday Sale chez YesStyle : jusqu’à 65 % de réduction",
+        "headline": "Cyber Deals chez YesStyle : jusqu’à 50 % de réduction",
         "text": "Une campagne de YesStyle. Les conditions sont sur le site de YesStyle.",
         "action": "Voir l’offre",
         "tag": "JUSQU’À"
       },
       "it": {
-        "headline": "Black Friday Sale di YesStyle: fino al 65% di sconto",
+        "headline": "Cyber Deals di YesStyle: fino al 50% di sconto",
         "text": "Una campagna di YesStyle. Le condizioni sono sul sito di YesStyle.",
         "action": "Vedi l’offerta",
         "tag": "FINO AL"
       },
       "de": {
-        "headline": "YesStyle Black Friday Sale: bis zu 65 % Rabatt",
+        "headline": "YesStyle Cyber Deals: bis zu 50 % Rabatt",
         "text": "Eine Aktion von YesStyle. Die Bedingungen stehen auf der YesStyle-Website.",
         "action": "Zum Angebot",
         "tag": "BIS ZU"
       },
       "ja": {
-        "headline": "YesStyleのBlack Fridayセール：最大65%オフ",
+        "headline": "YesStyleのCyber Deals：最大50%オフ",
         "text": "YesStyle公式のキャンペーンです。条件はYesStyleのサイトでご確認ください。",
         "action": "キャンペーンを見る",
         "tag": "最大"
       },
       "ko": {
-        "headline": "YesStyle 블랙프라이데이 세일: 최대 65% 할인",
+        "headline": "YesStyle Cyber Deals: 최대 50% 할인",
         "text": "YesStyle 자체 프로모션입니다. 조건은 YesStyle 사이트에서 확인하세요.",
         "action": "혜택 보기",
         "tag": "최대"
       },
       "zh-hans": {
-        "headline": "YesStyle黑色星期五大促：最高可省65%",
+        "headline": "YesStyle Cyber Deals：最高可省50%",
         "text": "YesStyle官方活动，具体条件以YesStyle网站为准。",
         "action": "查看活动",
         "tag": "最高"
       },
       "zh-hant": {
-        "headline": "YesStyle黑色星期五大促：最高可省65%",
+        "headline": "YesStyle Cyber Deals：最高可省50%",
         "text": "YesStyle官方活動，具體條件以YesStyle網站為準。",
         "action": "查看活動",
         "tag": "最高"
       },
       "ar": {
-        "headline": "تخفيضات الجمعة البيضاء من YesStyle: خصم يصل إلى 65%",
+        "headline": "عروض Cyber Deals من YesStyle: خصم يصل إلى 50%",
         "text": "حملة من YesStyle نفسها. الشروط موجودة على موقع YesStyle.",
         "action": "شاهد الحملة",
         "tag": "حتى"
       }
     },
-    "source": "Black Friday Sale até 50% OFF, informado pelo Bruno (02/11/2026); home da YesStyle com \"Black Friday Sale: Up to 67% OFF\" em 18/11/2026 e \"Up to 65% OFF\", lida no navegador em 23/11/2026",
-    "verifiedAt": "2026-11-23"
-  },
-  {
-    "id": "zz-mall-black-friday-2026",
-    "affiliate": "zz-mall",
-    "slot": "top",
-    "href": "https://zzmall.com.br/?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia",
-    "art": {
-      "kind": "tag",
-      "value": "60%"
-    },
-    "copy": {
-      "pt": {
-        "headline": "Black Friday da ZZ Mall: até 60% OFF",
-        "text": "Campanha da própria ZZ Mall, com marcas como Arezzo, Schutz e Anacapri. As condições aparecem no site da loja.",
-        "action": "Ver a campanha",
-        "tag": "ATÉ"
-      }
-    },
-    "source": "Título e home de zzmall.com.br (\"Black Friday ZZ MALL: Marcas com até 60% OFF\"), lidos no navegador em 29/11/2026, sem data de fim publicada",
-    "verifiedAt": "2026-11-29"
+    "source": "Home de yesstyle.com (\"Cyber Deals Start Now, up to 50% OFF\" e \"Cyber Monday is here! Up to 50% OFF\"; a liquidação de Black Friday saiu), lido no navegador em 01/12/2026, sem data de fim",
+    "verifiedAt": "2026-12-01"
   }
 ];

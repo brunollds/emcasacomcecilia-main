@@ -15,6 +15,7 @@
       "tag": "ATÉ"
     }
   },
-  "source": "Faixa do topo de skelt.com.br (\"20% OFF em duos e 25% OFF em Kits\", \"+10% OFF no Pix\"), lida no navegador em 27/11/2026, sem data de fim",
-  "verifiedAt": "2026-11-27"
+  "source": "Faixa do topo de skelt.com.br (\"20% OFF em duos e 25% OFF em Kits\", \"+10% OFF no Pix\") e cronômetro \"Últimas horas de desconto!\", que termina à meia-noite de 01/12 e não reinicia a cada visita, lidos no navegador em 01/12/2026",
+  "endsAt": "2026-12-01T23:59:59-03:00",
+  "verifiedAt": "2026-12-01"
 }
