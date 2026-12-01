@@ -118,8 +118,8 @@ export const storeBannersData: StoreBanner[] = [
         "tag": "ATÉ"
       }
     },
-    "source": "Banner da home de blackskullusa.com.br (\"Últimas oportunidades Cyber Week — A Black Friday ainda não acabou. Produtos com até 40% OFF\") e página /blackfriday, lidos no navegador em 30/11/2026, sem data de fim. O progressivo de /blackfriday2026 seguiu sem entrar na sacola nos testes de 30/11",
-    "verifiedAt": "2026-11-30"
+    "source": "Banner da home de blackskullusa.com.br (\"Últimas oportunidades Cyber Week, produtos com até 40% OFF\") e página /blackfriday, lido no navegador em 01/12/2026, sem data de fim",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "colaedecora-black-2026",
@@ -448,8 +448,8 @@ export const storeBannersData: StoreBanner[] = [
         "action": "Ver a campanha"
       }
     },
-    "source": "Página /promocao-progressiva de oceane.com.br (brilho labial acima de R$ 149, caneta delineadora acima de R$ 249 e blush cremoso acima de R$ 349; \"Promoção válida por tempo limitado\") e rodapé (\"as promoções de brindes não são acumulativas, serão aplicadas apenas 1x por pedido\"), lidos no navegador em 29/11/2026, sem data de fim",
-    "verifiedAt": "2026-11-29"
+    "source": "Carrossel da home de oceane.com.br (\"Black Friday, brindes progressivos\") e /promocao-progressiva (brilho labial acima de R$ 149, caneta delineadora acima de R$ 249 e blush cremoso acima de R$ 349, uma vez por pedido), lido no navegador em 01/12/2026, sem data de fim",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "probiotica-novembro-pro-2026",
@@ -466,8 +466,8 @@ export const storeBannersData: StoreBanner[] = [
         "action": "Ver a campanha"
       }
     },
-    "source": "Página probiotica.com.br/novembro-pro (\"Novembro Pro - Probiótica\", \"Roupas e Acessórios com até 50% OFF\"), ligada pelo carrossel da home (04/11/2026); reconferido no navegador em 22/11/2026, sem data de fim; e em 29/11/2026, ainda sem data de fim",
-    "verifiedAt": "2026-11-29"
+    "source": "probiotica.com.br/novembro-pro (\"Novembro Pro, até 50% OFF\"), ligada pelo carrossel da home, lido no navegador em 01/12/2026, sem data de fim",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "prohall-black-friday-2026",
@@ -486,8 +486,8 @@ export const storeBannersData: StoreBanner[] = [
         "tag": "ATÉ"
       }
     },
-    "source": "Home e coleção /collections/black-friday-prohall-ofertas-imperdiveis de lojaprohall.com.br (\"BLACK PROHALL ATÉ 80% OFF\"), lidas no navegador em 22/11/2026, sem data de fim; as faixas de brinde de R$ 300 a R$ 999 de 18/11 não aparecem mais; reconferido no navegador em 29/11/2026 na home (\"Black até 80% OFF\"), sem data de fim para a Black",
-    "verifiedAt": "2026-11-29"
+    "source": "Home (\"Black até 80% OFF\") e coleção /collections/black-friday-prohall-ofertas-imperdiveis de lojaprohall.com.br, lido no navegador em 01/12/2026, sem data de fim",
+    "verifiedAt": "2026-12-01"
   },
   {
     "id": "proton-black-friday-2026",
