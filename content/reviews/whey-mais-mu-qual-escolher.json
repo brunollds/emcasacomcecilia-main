@@ -17,7 +17,7 @@
   "description": "Pote, refil, sachê e isolado da Mais Mu comparados pela contagem de doses da loja: preço por dose, preço por 100 g de proteína e quanto cai com o cupom e o Pix.",
   "publishedAt": "25 de outubro de 2026",
   "publishedAtISO": "2026-10-25",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-30",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/mais-mu/whey-mais-mu-qual-escolher-capa-v2.webp",
@@ -28,7 +28,7 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "Na Blue Friday, o refil de 900 g do isolado tem o menor preço por proteína da linha, e entre os concentrados o refil de 900 g de Chocolate. O pote de 450 g serve para conhecer o sabor, e o sachê, para levar. A loja não aponta o melhor sabor. O código MMEMCASACOMCECILIA dá 10% na Mais Mu."
+        "Na tabela comparada, o refil de 900 g do isolado teve o menor custo por proteína quando em estoque, e entre os concentrados o refil de 900 g de Chocolate. O pote de 450 g serve para conhecer o sabor, e o sachê, para levar; nos isolados adoçados, a ficha mistura isolada, concentrada e hidrolisada, enquanto o Sem Sabor lista isolada e hidrolisada. O código MMEMCASACOMCECILIA dá 10% na Mais Mu."
       ]
     },
     {
@@ -368,7 +368,7 @@
         "Nos concentrados, o texto da loja traz proteína de soro do leite concentrada, o sabor, goma xantana e sucralose. Alguns citam cloreto de potássio. Os textos dizem “contém lactose”. Os alergênicos são derivados de leite e soja, com “pode conter” amendoim, avelã, castanha-de-caju e ovos.",
         "O refil de Paçoquita de 222 g é o único sem a linha “contém lactose”: a página diz só “Contém amendoim, leite e derivados. Não contém glúten.” Isso não garante que ele seja sem lactose. Confira no rótulo.",
         "Sobre glúten, os textos da Paçoquita não dizem a mesma coisa em todos os formatos. Confira no rótulo do formato que for comprar.",
-        "Sobre o isolado e o vegetal, as descrições dizem “proteína isolada” (no vegetal, do arroz e da ervilha), mas não trazem a lista completa de ingredientes. O isolado Baunilha de 450 g diz “contém lactose” e “não contém glúten”; nos outros sabores, confira o rótulo. O FAQ da loja diz que o isolado tem menos lactose que o concentrado, não que seja sem lactose."
+        "No Whey Isolado, a lista de ingredientes muda conforme a versão: nas páginas dos sabores adoçados lidos (como Baunilha e [Morango de 450 g](https://www.lojamaismu.com.br/produtos/whey-isolado-morango-pote-450g/) e Baunilha de 900 g), o texto traz mistura de proteína isolada, proteína concentrada e proteína hidrolisada do soro do leite, além de aromas, goma xantana, sucralose e lecitina de soja; já o [Isolado Sem Sabor de 450 g](https://www.lojamaismu.com.br/produtos/whey-isolado-sem-sabor-pote-450g/) lista apenas proteína isolada e proteína hidrolisada do soro do leite com lecitina de soja. Em ambos os casos, as fichas declaram “contém lactose” e “não contém glúten”, e o FAQ da loja diz apenas que o isolado tem menos lactose que o concentrado, não que seja sem lactose. Na proteína vegetal, a descrição informa proteína isolada de arroz e de ervilha."
       ]
     },
     {
@@ -376,16 +376,16 @@
       "paragraphs": [
         "Não há um formato melhor para todo mundo. O que pesa é quanto você quer pagar por proteína, se precisa levar o pó e se a lactose importa para você. Os preços abaixo são do cartão, com a conta com cupom e Pix ao lado."
       ],
-      "emphasis": "Para gastar menos por grama de proteína, eu compraria o refil de 900 g do isolado: R$ 28,92 por 100 g no cartão. Entre os concentrados, eu iria no refil de 900 g de Chocolate, a R$ 39,56.",
+      "emphasis": "Para gastar menos por grama de proteína quando houver estoque do refil, eu olharia o isolado de 900 g (R$ 28,92 por 100 g na tabela) e, entre os concentrados, o refil de 900 g de Chocolate (R$ 39,56). Se o refil escolhido não estiver disponível no dia, o pote de 450 g mantém a linha ativa.",
       "bullets": [
         "**Quer conhecer o sabor antes de levar um formato maior:** o pote de 450 g, a R$ 135,99, com 12 ou 13 doses; R$ 118,72 com o cupom e o Pix.",
         "**Quer o menor preço por proteína no concentrado:** o refil de 900 g de Chocolate, a R$ 39,56 por 100 g no cartão e R$ 34,54 com cupom e Pix.",
-        "**Quer o menor preço por proteína em toda a linha:** o isolado refil de 900 g, a R$ 28,92 por 100 g no cartão e R$ 25,25 com cupom e Pix (R$ 183,32 o refil). O isolado de 450 g sai a R$ 51,13 por 100 g.",
+        "**Quer o menor preço por proteína em toda a linha:** o isolado refil de 900 g, quando disponível na vitrine, sai a R$ 28,92 por 100 g no cartão e R$ 25,25 com cupom e Pix (R$ 183,32 o refil); se o refil não estiver à venda no dia, a opção imediata em 900 g é o concentrado de Chocolate, enquanto o isolado de 450 g sai a R$ 51,13 por 100 g.",
         "**Quer levar um pacote pequeno:** o sachê, a R$ 11,19 cada, R$ 167,89 a caixa de 15, perto do que custa uma dose do pote e acima da do refil.",
-        "**Precisa evitar lactose:** leia o rótulo do sabor escolhido. Os concentrados e o isolado Baunilha dizem “contém lactose”."
+        "**Precisa evitar lactose ou quer conferir a fonte proteica:** leia a lista de ingredientes do sabor escolhido. Os concentrados e os isolados declaram “contém lactose”, e os sabores adoçados do isolado misturam proteína isolada, concentrada e hidrolisada (o Sem Sabor de 450 g lista isolada e hidrolisada)."
       ],
       "postParagraphs": [
-        "No carrinho, toque em Iniciar compra; no checkout, digite MMEMCASACOMCECILIA em Adicionar cupom de desconto e confira a linha Desconto do cupom. O código dá 10% em todo o site, em todas as formas de pagamento, inclusive sobre os preços da Blue Friday, e soma com os 3% do Pix. Na campanha, a loja dá uma creatina de pote 210 g na compra de qualquer produto, enquanto durar o estoque; no nosso teste, o brinde seguiu no pedido com o cupom.",
+        "No carrinho, toque em Iniciar compra; no checkout, digite MMEMCASACOMCECILIA em Adicionar cupom de desconto e confira a linha Desconto do cupom. O código dá 10% em todo o site, em todas as formas de pagamento, inclusive sobre preços promocionais, e soma com os 3% do Pix. Nas campanhas, a loja costuma dar brindes por faixa de valor, conforme o estoque; o resumo do checkout mostra o que vale no dia, e nos nossos testes o brinde ativo seguiu no pedido com o cupom.",
         "O cashback é programa da própria loja, e o crédito dele não soma com o cupom, porque a loja não acumula cupons. O código não vale no Mercado Livre, onde vale o preço do anúncio. As regras estão na página do [cupom Mais Mu](/cupons/mais-mu) e o passo a passo, em [Cupom Mais Mu: como usar](/reviews/cupom-mais-mu-como-usar); a campanha está em [Black Friday da Mais Mu](/reviews/black-friday-mais-mu). Meta de saúde, de peso ou de treino: converse com um nutricionista."
       ],
       "links": [
@@ -406,7 +406,7 @@
         "Qual é o cupom da Mais Mu? O cupom da Mais Mu da nossa parceria é MMEMCASACOMCECILIA, com 10% OFF no site oficial, em todas as formas de pagamento. Ele soma com os 3% do Pix.",
         "Qual whey Mais Mu é o mais barato por proteína? No isolado, o refil de 900 g; entre os concentrados com contagem da loja, o refil de 900 g de Chocolate. O refil de 1,8 kg não tem contagem na loja, então não entra na comparação.",
         "Qual sabor da Mais Mu é o melhor? A loja não diz, e este texto também não escolhe. O que dá para comparar é o formato, o preço por dose e a disponibilidade de cada sabor.",
-        "A Mais Mu tem whey sem lactose? Nenhum concentrado da linha se apresenta como sem lactose. Os textos dizem “contém lactose”, e a única exceção é o refil de Paçoquita de 222 g, cuja página não traz essa linha. Isso não garante ausência de lactose, então confira o rótulo. O isolado Baunilha de 450 g também diz “contém lactose”; nos outros sabores do isolado, confira o rótulo.",
+        "A Mais Mu tem whey sem lactose? Nenhum concentrado nem isolado da linha se apresenta como sem lactose. Os textos dos concentrados e dos isolados lidos (com sabor e Sem Sabor) dizem “contém lactose”, com a única exceção do refil de Paçoquita de 222 g, cuja página omite essa linha sem garantir ausência de lactose. Confira sempre o rótulo antes de comprar.",
         "Sachê compensa? Depende do que você precisa. Por dose, o sachê fica perto do pote e acima do refil, e compensa quando levar o pó pesa mais que essa diferença.",
         "O cupom vale no Mercado Livre? Não. O MMEMCASACOMCECILIA vale no site da Mais Mu. No Mercado Livre vale o preço do anúncio."
       ]
@@ -414,13 +414,13 @@
   ],
   "decision": {
     "takeIf": [
-      "Leve o isolado refil de 900 g se você quer o menor preço por proteína da linha, conferindo o preço no dia da compra.",
+      "Leve o isolado refil de 900 g se ele estiver disponível na vitrine e você busca o menor custo por proteína da tabela, conferindo antes a lista de ingredientes do sabor.",
       "Leve o refil de 900 g de Chocolate se você quer concentrado pelo menor preço por proteína.",
       "Leve o pote de 450 g se você quer conhecer o sabor antes de um formato maior."
     ],
     "skipIf": [
       "Passe no sachê se o preço por dose decide: sai acima do refil.",
-      "Passe se você precisa evitar lactose: os concentrados e o isolado Baunilha dizem “contém lactose”."
+      "Passe se você precisa evitar lactose: os concentrados e os isolados da linha declaram “contém lactose”."
     ]
   },
   "pros": [],
@@ -440,6 +440,9 @@
     },
     {
       "slug": "pre-treino-exquenta-mais-mu-e-bom"
+    },
+    {
+      "slug": "creatina-mais-mu-e-pura"
     },
     {
       "slug": "black-friday-mais-mu"

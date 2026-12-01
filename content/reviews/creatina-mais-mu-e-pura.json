@@ -17,7 +17,7 @@
   "description": "Creatina Mais Mu pelo rótulo: o que o nome 100% Pura cobre, o que a loja diz sobre Creapure e laudo, como tomar e quanto custa a dose em pote e refil, com o cupom.",
   "publishedAt": "23 de novembro de 2026",
   "publishedAtISO": "2026-11-23",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-30",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/mais-mu/creatina-mais-mu-e-pura-hero-pt-v2.webp",
@@ -63,6 +63,14 @@
             "creatina monohidratada; aromatizante sintético idêntico ao natural; curcumina e extrato de urucum; ácido cítrico; estévia"
           ],
           [
+            "[Azedinha Morango, pote de 210 g](https://www.lojamaismu.com.br/produtos/creatina-azedinha-morango-210g-13g7n/)",
+            "creatina monohidratada; ácido cítrico; aroma idêntico ao natural de morango; corante natural beterraba; estévia"
+          ],
+          [
+            "[Lilith Maçã Verde, pote de 210 g](https://www.lojamaismu.com.br/produtos/creatina-lilith-maca-verde-210g-18rnm/)",
+            "creatina monohidratada; ácido cítrico; aroma idêntico ao natural de maçã verde; estévia; corantes artificiais amarelo tartrazina e azul brilhante FCF"
+          ],
+          [
             "[Refil Sem Sabor, 500 g](https://www.lojamaismu.com.br/produtos/creatina-refil-sem-sabor-500g/)",
             "só creatina monohidratada"
           ],
@@ -74,7 +82,7 @@
         "caption": "Ingredientes como a loja informa em cada página."
       },
       "postParagraphs": [
-        "Quem quer só creatina escolhe o sem sabor, porque nos de sabor o ácido cítrico, o aroma e a estévia entram na lista. A cor do Tropical e do Manga vem de curcumina e extrato de urucum, e a da Melancia, de beterraba.",
+        "Quem quer só creatina escolhe o sem sabor, porque nos de sabor o ácido cítrico, o aroma e a estévia entram na lista. A cor do Tropical e do Manga vem de curcumina e extrato de urucum; a da Melancia e do Azedinha Morango, de beterraba; já o Lilith Maçã Verde declara corantes artificiais amarelo tartrazina e azul brilhante FCF.",
         "Os alergênicos são os mesmos nos de sabor e no sem sabor: a página diz que pode conter amendoim, avelãs, castanha-de-caju, nozes, leite, soja e ovos, e que não contém glúten."
       ],
       "images": [
@@ -112,7 +120,7 @@
     {
       "heading": "Quanto custa a dose: pote, refil e sabor",
       "paragraphs": [
-        "Preço de lista do site, com a conta por dose de 3 g de creatina. Em campanha, a loja baixa o preço, e vale conferir o valor no carrinho. As quatro creatinas de sabor do pote custam o mesmo e trazem 60 doses de 3,5 g; o refil sem sabor traz 167 doses, como a embalagem declara, e o de melancia, 143."
+        "Preço de lista do site, com a conta por dose de 3 g de creatina. Em campanha, a loja baixa o preço, e vale conferir o valor no carrinho. Os seis sabores em pote de 210 g custam o mesmo no preço de lista e trazem 60 doses de 3,5 g; o refil sem sabor traz 167 doses, como a embalagem declara, e o de melancia, 143."
       ],
       "comparisonTable": {
         "headers": [
@@ -131,7 +139,7 @@
             "R$ 1,19"
           ],
           [
-            "[Limonada, pote de 210 g](https://www.lojamaismu.com.br/produtos/creatina-limonada-210g/)",
+            "Potes com sabor, 210 g: [Limonada](https://www.lojamaismu.com.br/produtos/creatina-limonada-210g/), Tropical, Melancia, Manga, [Azedinha Morango](https://www.lojamaismu.com.br/produtos/creatina-azedinha-morango-210g-13g7n/) e [Lilith Maçã Verde](https://www.lojamaismu.com.br/produtos/creatina-lilith-maca-verde-210g-18rnm/)",
             "60",
             "R$ 89,99",
             "R$ 1,50",
@@ -228,6 +236,9 @@
     },
     {
       "slug": "mais-mu-e-boa"
+    },
+    {
+      "slug": "cupom-mais-mu-como-usar"
     },
     {
       "slug": "creatina-com-sabor-qual-escolher"

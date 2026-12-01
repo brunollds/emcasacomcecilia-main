@@ -126438,7 +126438,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "O cupom MMEMCASACOMCECILIA dá 10% OFF no site da Mais Mu. A marca é confiável? Veja a empresa, o CNPJ, as regras de troca e a reputação no Reclame Aqui.",
     "publishedAt": "20 de outubro de 2026",
     "publishedAtISO": "2026-10-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-30",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/mais-mu/mais-mu-e-confiavel-capa-v2.webp",
@@ -126464,7 +126464,7 @@ const reviewsChunk0: unknown[] = [
         "paragraphs": [
           "O endereço oficial é [lojamaismu.com.br](https://www.lojamaismu.com.br/). Antes de digitar qualquer dado, confira o endereço na barra do navegador, principalmente se você chegou por anúncio ou por mensagem.",
           "O segundo teste é o rodapé, que mostra \"+MU | CNPJ: 21.526.148/0001-34\". Compare o número com a consulta pública do CNPJ.",
-          "A loja não publica telefone no site. O atendimento é pelo formulário da página de contato ou pelo e-mail fala.ai@maismu.com.br, que aparece no rodapé."
+          "A loja não publica telefone nem formulário próprio: o endereço /contato redireciona para a [página de perguntas frequentes](https://www.lojamaismu.com.br/faq/), e o canal público de atendimento indicado lá e no rodapé é o e-mail fala.ai@maismu.com.br."
         ],
         "images": [
           {
@@ -126602,7 +126602,7 @@ const reviewsChunk0: unknown[] = [
           "De qual empresa é a Mais Mu? A loja é operada pela MAIS MU COMÉRCIO DE ALIMENTOS E BEBIDAS S.A., nome que aparece na política de privacidade do site.",
           "Qual é o CNPJ da Mais Mu? O CNPJ é 21.526.148/0001-34, o mesmo do rodapé do site. Nos dados públicos da Receita Federal, ele aparece como ativo.",
           "O site da Mais Mu é o oficial e como conferir? O endereço oficial é lojamaismu.com.br. Confira o endereço na barra do navegador e compare o CNPJ do rodapé com a consulta pública.",
-          "A Mais Mu tem telefone de atendimento? Não. A loja não publica telefone no site. O contato é pelo formulário da página de contato ou pelo e-mail fala.ai@maismu.com.br, do rodapé.",
+          "A Mais Mu tem telefone de atendimento? Não. A loja não publica telefone nem formulário de contato (o endereço de contato redireciona ao FAQ). O atendimento público indicado pela loja é pelo e-mail fala.ai@maismu.com.br.",
           "Quanto tempo tenho para trocar ou devolver um produto da Mais Mu? A compra pela internet tem 7 dias de arrependimento pela lei (CDC, art. 49), e a FAQ da loja não publica prazo próprio. Pela política de troca da loja, o produto precisa estar na embalagem original, fechado e sem sinais de uso; essa condição é da troca, não do prazo de arrependimento.",
           "Em quanto tempo sai o reembolso na Mais Mu? No Pix e no boleto, em até 7 dias úteis depois do envio dos dados bancários. No cartão, o estorno sai em até 48 horas úteis, creditado em até duas faturas.",
           "A Mais Mu tem frete grátis? Sim, acima de um valor mínimo que muda por região: a faixa do site informa um valor para o Sul, o Sudeste e o Centro-Oeste e outro, maior, para as demais regiões. Abaixo disso, o frete é calculado no checkout."
@@ -126628,6 +126628,12 @@ const reviewsChunk0: unknown[] = [
         "slug": "cupom-mais-mu-como-usar"
       },
       {
+        "slug": "cupom-mais-mu-primeira-compra"
+      },
+      {
+        "slug": "mais-mu-e-boa"
+      },
+      {
         "slug": "black-friday-mais-mu"
       }
     ],
@@ -126638,7 +126644,7 @@ const reviewsChunk0: unknown[] = [
       ],
       "skipIf": [
         "Passe se você precisa do pedido com prazo certo: a entrega é a principal queixa no perfil.",
-        "Passe se você só resolve problema por telefone: a loja não publica número, só e-mail e formulário."
+        "Passe se você só resolve problema por telefone: a loja não publica número e concentra o atendimento por e-mail."
       ]
     }
   },
@@ -126910,7 +126916,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Passo a passo para aplicar o MMEMCASACOMCECILIA no checkout da Mais Mu: 10% OFF em todo o site, soma com o Pix e não vale no Mercado Livre.",
     "publishedAt": "20 de outubro de 2026",
     "publishedAtISO": "2026-10-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-30",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/mais-mu/cupom-mais-mu-como-usar-capa-v2.webp",
@@ -126989,7 +126995,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "O que o cupom fez no nosso teste",
         "paragraphs": [
-          "No teste mais recente, feito no checkout sem finalizar a compra e sem dados pessoais, o carrinho tinha o whey concentrado baunilha refil de 900 g (R$ 209,25), a creatina sem sabor refil de 500 g (R$ 74,90) e dois wheys Paçoquita de 450 g (R$ 271,98 os dois). Os preços são os do cartão na Blue Friday."
+          "No teste de checkout de 30/11/2026, feito no CEP 01310-100 sem finalizar a compra e sem dados pessoais, montamos uma sacola na Blue Friday com o Whey Concentrado Paçoquita de 450 g (R$ 135,99), o Exquenta Amora e Melancia de 500 g (R$ 71,99) e dois potes de Creatina 100% Pura sem sabor de 200 g (R$ 116,98 os dois), cruzando a faixa de R$ 299 depois do desconto."
         ],
         "comparisonTable": {
           "headers": [
@@ -126999,26 +127005,30 @@ const reviewsChunk0: unknown[] = [
           "rows": [
             [
               "Subtotal antes do cupom",
-              "R$ 556,13"
+              "R$ 324,96"
             ],
             [
-              "Desconto do cupom",
-              "- R$ 55,61"
+              "Desconto do cupom (10%)",
+              "- R$ 32,50"
+            ],
+            [
+              "Custo de frete (campanha no CEP testado)",
+              "Grátis"
             ],
             [
               "Total depois do cupom",
-              "R$ 500,52"
+              "R$ 292,46"
             ]
           ]
         },
         "postParagraphs": [
-          "Os 10% entraram sobre os preços da campanha, e a creatina de 210 g que a loja dá de brinde na Blue Friday seguiu no pedido, sem custo. As imagens do passo a passo são de um teste anterior, com outro carrinho. Confira a linha do desconto no seu."
+          "Os 10% entraram sobre todos os preços promocionais, o envio econômico seguiu grátis para o CEP testado e a garrafa de brinde da campanha continuou no resumo do pedido. Em um segundo carrinho na mesma leitura, com cinco categorias em oferta (acrescentando a caixa mista de 8 Chocowheyfers Max e o snack de parmesão), o subtotal de R$ 357,36 caiu R$ 35,74 e fechou em R$ 321,62. As capturas numeradas acima mostram a tela do campo de cupom em um teste anterior; confira sempre a linha Desconto do cupom no seu pedido."
         ],
         "images": [
           {
             "src": "/images/reviews/mais-mu/mais-mu-ou-growth-creatina.webp",
             "alt": "Creatina Mais Mu sem sabor, em pote de 200 g e em refil de 500 g, em foto oficial da marca",
-            "caption": "A creatina sem sabor da Mais Mu, em pote de 200 g e refil de 500 g, usada no teste.",
+            "caption": "A creatina sem sabor da Mais Mu, em pote de 200 g e refil de 500 g, testada no checkout.",
             "objectFit": "contain",
             "aspectRatio": 1.7778,
             "href": "https://www.lojamaismu.com.br/produtos/creatina-refil-sem-sabor-500g/"
@@ -127028,7 +127038,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Frete grátis com o cupom",
         "paragraphs": [
-          "O frete grátis depende da região, e o cupom reduz o total do pedido. Estes são os valores da faixa do topo do site:"
+          "O piso regular de frete grátis depende da região, e o cupom reduz o valor do pedido. Estes são os valores publicados na faixa do topo do site:"
         ],
         "comparisonTable": {
           "headers": [
@@ -127047,7 +127057,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Abaixo desse valor, o frete é calculado no checkout. Se o seu pedido estiver perto do mínimo, confira o frete no checkout, depois de aplicar o código, antes de pagar."
+          "Fora de ações específicas de entrega, o frete abaixo desse piso é calculado no checkout. Na sacola de R$ 324,96 que caiu para R$ 292,46 na Blue Friday, o envio seguiu grátis no CEP testado por causa de uma oferta ativa da campanha nos produtos, e os banners também anunciavam faixas de brinde acima de R$ 299 e de R$ 399 conforme o estoque. Como essa isenção abaixo de R$ 299 veio da campanha e a base de cálculo geral dos brindes ainda precisa ser confirmada para outros cenários, confira sempre o frete e o brinde no resumo depois de aplicar o código."
         ]
       },
       {
@@ -127063,7 +127073,7 @@ const reviewsChunk0: unknown[] = [
         "emphasis": "Para comprar na Mais Mu gastando menos, eu iria no site oficial, aplicaria o MMEMCASACOMCECILIA no checkout e conferiria a linha Desconto do cupom antes de pagar.",
         "paragraphs": [
           "Se você já ia comprar na Mais Mu, o cupom vale: 10% em todo o site, em todas as formas de pagamento, sobre os preços da campanha, e soma com o Pix. Antes de pagar, confira a linha do desconto e, se o pedido estiver perto do mínimo do frete grátis da sua região, o total depois do cupom.",
-          "Quer escolher o que levar para o carrinho? Veja o [guia da Black Friday da Mais Mu](/reviews/black-friday-mais-mu) e a análise [Mais Mu é boa?](/reviews/mais-mu-e-boa)."
+          "Quer escolher o que levar para o carrinho ou vai fazer o primeiro pedido? Veja o guia de [primeira compra na Mais Mu](/reviews/cupom-mais-mu-primeira-compra), o [guia da Black Friday da Mais Mu](/reviews/black-friday-mais-mu), a análise [Mais Mu é boa?](/reviews/mais-mu-e-boa) e o guia da [creatina da Mais Mu](/reviews/creatina-mais-mu-e-pura)."
         ],
         "links": [
           {
@@ -127104,16 +127114,19 @@ const reviewsChunk0: unknown[] = [
     "editorialNote": "Cupom testado no checkout oficial. Podemos receber comissão pelo cupom.",
     "relatedArticles": [
       {
+        "slug": "cupom-mais-mu-primeira-compra"
+      },
+      {
         "slug": "black-friday-mais-mu"
       },
       {
         "slug": "mais-mu-e-boa"
       },
       {
-        "slug": "cupom-mais-mu-primeira-compra"
+        "slug": "creatina-mais-mu-e-pura"
       },
       {
-        "slug": "whey-mais-mu-qual-escolher"
+        "slug": "mais-mu-e-confiavel"
       }
     ],
     "decision": {
@@ -127131,7 +127144,7 @@ const reviewsChunk0: unknown[] = [
     "bodyDatesReason": "campanha",
     "id": 531,
     "slug": "black-friday-mais-mu",
-    "title": "Black Friday Mais Mu 2026: Blue Friday com creatina de brinde, qual whey, creatina e barrinha comprar e o cupom MMEMCASACOMCECILIA",
+    "title": "Black Friday Mais Mu 2026: Blue Friday com até 60% OFF, brindes e o cupom MMEMCASACOMCECILIA",
     "seoTitle": "Black Friday Mais Mu 2026: Blue Friday, brinde e cupom",
     "type": "Guia de Black Friday",
     "category": "cupons-como-usar",
@@ -127143,11 +127156,11 @@ const reviewsChunk0: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "A Blue Friday da Mais Mu dá uma creatina de 210 g de brinde em qualquer compra. Veja qual whey, creatina ou barrinha escolher e a conta com o MMEMCASACOMCECILIA e o Pix.",
-    "metaDescription": "Black Friday Mais Mu: cupom MMEMCASACOMCECILIA com 10% OFF. A Blue Friday dá creatina de 210 g de brinde e 3% no Pix.",
+    "description": "A Blue Friday da Mais Mu tem descontos de até 60% OFF e brindes por faixa de compra. Veja qual whey, creatina, pré-treino ou barrinha escolher com o MMEMCASACOMCECILIA e o Pix.",
+    "metaDescription": "O cupom MMEMCASACOMCECILIA dá 10% OFF na Mais Mu. Compare whey, creatina e Exquenta pelos preços observados na Blue Friday.",
     "publishedAt": "20 de outubro de 2026",
     "publishedAtISO": "2026-10-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-30",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/mais-mu/black-friday-mais-mu-capa-v2.webp",
@@ -127158,24 +127171,24 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Blue Friday da Mais Mu está no ar: ao comprar qualquer produto, a creatina de 210 g vem de brinde, enquanto durar o estoque, sem data de fim publicada. O cupom MMEMCASACOMCECILIA dá 10% OFF sobre os preços da campanha e soma com o Pix. O que não entra no mesmo pedido é o crédito de cashback."
+          "A Blue Friday da Mais Mu está no ar com descontos anunciados de até 60% OFF e brindes por faixa de compra na vitrine, conforme durarem os estoques, sem data de fim publicada. O cupom MMEMCASACOMCECILIA dá 10% OFF sobre os preços da campanha e soma com os 3% do Pix. O crédito de cashback não entra no mesmo pedido."
         ]
       },
       {
         "heading": "Quando começa a Black Friday da Mais Mu?",
         "paragraphs": [
-          "Já começou, com outro nome: a Mais Mu chama a campanha de **Blue Friday**. A home anuncia \"Compre qualquer produto no site e ganhe uma Creatina pote 210 g\", de acordo com o estoque, e o Pix segue com 3% de desconto. A loja não publicou data de fim.",
-          "No nosso teste de checkout, a creatina de brinde entrou no pedido sem custo, junto com o cupom MMEMCASACOMCECILIA. O brinde depende do estoque: se o produto esgotar, a loja pode tirá-lo da campanha.",
-          "O calendário é outro assunto: a Black Friday de 2026 cai em 27/11/2026, e a Cyber Monday, em 30/11/2026. São as datas do calendário, não da loja. Se a Mais Mu publicar a data de fim ou novas regras da Blue Friday, elas entram aqui."
+          "A Mais Mu chama a campanha de **Blue Friday**. Na leitura de 30/11, os banners da home anunciam descontos de até 60% OFF e duas faixas anunciadas de brinde, conforme durarem os estoques: uma garrafa nas compras acima de R$ 299 e um pote +Mu mais uma caixa de Chocowheyfer (sabores sortidos) nas compras acima de R$ 399. O Pix segue com 3% de desconto e o cartão parcela em até 3x sem juros, sem data de término publicada.",
+          "Em 23/11, uma fase anterior da mesma campanha anunciava uma creatina de 210 g em qualquer compra, oferta que deixou de aparecer na vitrine e no checkout. Como os brindes mudam conforme o estoque e a etapa da promoção, confira no resumo do pedido qual item gratuito aparece ativo antes de concluir o pagamento.",
+          "O calendário oficial é outro assunto: a Black Friday de 2026 caiu em 27/11/2026, e a Cyber Monday, em 30/11/2026. São as datas do varejo, não o prazo da loja. Se a Mais Mu publicar data de encerramento ou novas regras da Blue Friday, elas entram aqui."
         ]
       },
       {
         "heading": "Preços para comparar",
         "paragraphs": [
-          "Estes são os preços que as páginas dos produtos mostram na Blue Friday: o preço de lista, que a loja risca, o do cartão e o do Pix."
+          "Estes são os preços exibidos nas páginas de produtos em estoque na Blue Friday: o preço de lista riscado pela loja, o valor no cartão e o valor no Pix."
         ],
         "comparisonTable": {
-          "caption": "Preços do site no cartão em 23/11, na Blue Friday, sem frete e sem cupom. O Pix tem 3% de desconto sobre o preço do cartão.",
+          "caption": "Preços lidos no site no cartão em 30/11, na Blue Friday, sem frete e sem cupom. O Pix aplica 3% de desconto sobre o preço do cartão.",
           "headers": [
             "Produto",
             "Preço de lista",
@@ -127184,19 +127197,25 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
+              "[Exquenta Amora e Melancia, pote 500 g](https://www.lojamaismu.com.br/produtos/exquenta-amora-e-melancia-500g/)",
+              "R$ 179,99",
+              "R$ 71,99",
+              "R$ 69,83"
+            ],
+            [
               "[Creatina 100% Pura sem sabor, refil 500 g](https://www.lojamaismu.com.br/produtos/creatina-refil-sem-sabor-500g/)",
               "R$ 119,90",
               "R$ 74,90",
               "R$ 72,65"
             ],
             [
-              "[Whey Isolado baunilha, refil 900 g](https://www.lojamaismu.com.br/produtos/whey-protein-isolado-baunilha-refil-900g/)",
-              "R$ 349,99",
-              "R$ 209,99",
-              "R$ 203,69"
+              "[Whey Concentrado Chocolate, refil 900 g](https://www.lojamaismu.com.br/produtos/whey-concentrado-chocolate-refil-900g/)",
+              "R$ 279,99",
+              "R$ 181,99",
+              "R$ 176,53"
             ],
             [
-              "[Whey Concentrado paçoquita, pote 450 g](https://www.lojamaismu.com.br/produtos/whey-concentrado-pacoquita-pote-450g/)",
+              "[Whey Concentrado Paçoquita, pote 450 g](https://www.lojamaismu.com.br/produtos/whey-concentrado-pacoquita-pote-450g/)",
               "R$ 159,99",
               "R$ 135,99",
               "R$ 131,91"
@@ -127204,7 +127223,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "O desconto da campanha é por produto. Compare o mesmo produto, sabor e tamanho, e confira o total com cupom e frete, porque o preço do site muda sem aviso."
+          "O percentual de remarcação muda por produto e até por sabor dentro da mesma linha. Compare o mesmo tamanho e sabor e confira o total final com cupom e frete no checkout."
         ],
         "images": [
           {
@@ -127220,10 +127239,10 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Whey: pote, refil ou sachê",
         "paragraphs": [
-          "O whey concentrado da Mais Mu tem 20 g de proteína por dose, e o isolado e a proteína vegetal, 22 g. A loja publica a contagem de doses de parte das embalagens, em geral como \"cerca de\", e é com ela que dá para comparar o custo da dose e da proteína. A tabela usa o preço do site no cartão, na Blue Friday, e a conta de 10% do cupom."
+          "O whey concentrado da Mais Mu declara 20 g de proteína por dose, enquanto o isolado e a proteína vegetal declaram 22 g. A tabela reúne os formatos com estoque ativo na leitura mais recente da Blue Friday, usando a contagem de doses publicada pela loja e o desconto de 10% do cupom."
         ],
         "comparisonTable": {
-          "caption": "Whey e proteína vegetal da Mais Mu: preço do site no cartão na Blue Friday e conta com o cupom MMEMCASACOMCECILIA (10%). As contas por dose e por 100 g de proteína usam a contagem de doses publicada pela loja e o valor com o cupom.",
+          "caption": "Whey e proteína vegetal disponíveis na leitura da Blue Friday: preço no cartão e conta com o cupom MMEMCASACOMCECILIA (10%). Os valores por dose e por 100 g de proteína usam a contagem de doses publicada pela loja e o preço com o cupom.",
           "headers": [
             "Embalagem, doses e proteína por dose",
             "No site → com o cupom",
@@ -127232,37 +127251,37 @@ const reviewsChunk0: unknown[] = [
           ],
           "rows": [
             [
-              "[Isolado, refil 900 g](https://www.lojamaismu.com.br/produtos/whey-protein-isolado-baunilha-refil-900g/): 33 porções de 27 g, com 22 g de proteína",
-              "R$ 209,99 → R$ 188,99",
-              "R$ 5,73",
-              "R$ 26,03"
-            ],
-            [
-              "[Proteína vegetal, pote 450 g](https://www.lojamaismu.com.br/produtos/proteina-vegetal-torta-de-banana-com-canela-pote-450g/): 12 doses, com 22 g de proteína cada",
+              "[Proteína vegetal Caramel Macchiato, pote 450 g](https://www.lojamaismu.com.br/produtos/proteina-vegetal-caramel-macchiato-pote-450g/): cerca de 13 doses, com 22 g de proteína cada",
               "R$ 107,99 → R$ 97,19",
-              "R$ 8,10",
-              "R$ 36,81"
+              "R$ 7,48",
+              "R$ 33,98"
             ],
             [
-              "[Concentrado, refil 900 g](https://www.lojamaismu.com.br/produtos/whey-protein-concentrado-baunilha-refil-900g/): cerca de 25 doses, com 20 g de proteína cada",
+              "[Concentrado Chocolate, refil 900 g](https://www.lojamaismu.com.br/produtos/whey-concentrado-chocolate-refil-900g/): cerca de 23 doses, com 20 g de proteína cada",
+              "R$ 181,99 → R$ 163,79",
+              "R$ 7,12",
+              "R$ 35,61"
+            ],
+            [
+              "[Concentrado Baunilha, refil 900 g](https://www.lojamaismu.com.br/produtos/whey-protein-concentrado-baunilha-refil-900g/): cerca de 25 doses, com 20 g de proteína cada",
               "R$ 209,25 → R$ 188,33",
               "R$ 7,53",
               "R$ 37,67"
             ],
             [
-              "[Isolado, pote 450 g](https://www.lojamaismu.com.br/produtos/whey-isolado-baunilha-pote-450g/): 16 doses, com 22 g de proteína cada",
+              "[Isolado Sem Sabor, pote 450 g](https://www.lojamaismu.com.br/produtos/whey-isolado-sem-sabor-pote-450g/): 16 doses de 27 g, com 22 g de proteína cada",
               "R$ 179,99 → R$ 161,99",
               "R$ 10,12",
               "R$ 46,02"
             ],
             [
-              "[Concentrado, pote 450 g](https://www.lojamaismu.com.br/produtos/whey-protein-concentrado-baunilha-pote-450g/): cerca de 13 doses, com 20 g de proteína cada",
+              "[Concentrado Baunilha, pote 450 g](https://www.lojamaismu.com.br/produtos/whey-protein-concentrado-baunilha-pote-450g/): cerca de 13 doses, com 20 g de proteína cada",
               "R$ 135,99 → R$ 122,39",
               "R$ 9,41",
               "R$ 47,07"
             ],
             [
-              "[Concentrado, caixa de 15 sachês](https://www.lojamaismu.com.br/produtos/whey-concentrado-chocolate-com-coco-sache-525g/): 20 g por sachê",
+              "[Concentrado Chocolate com Coco, caixa de 15 sachês](https://www.lojamaismu.com.br/produtos/whey-concentrado-chocolate-com-coco-sache-525g/): 20 g por sachê",
               "R$ 167,89 → R$ 151,10",
               "R$ 10,07",
               "R$ 50,37"
@@ -127270,32 +127289,32 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "bullets": [
-          "**Isolado refil de 900 g:** com 33 porções de 27 g no rótulo, é o menor custo por proteína da tabela nos preços de hoje. Quem prefere concentrado tem o refil de 900 g; o de [Chocolate](https://www.lojamaismu.com.br/produtos/whey-concentrado-chocolate-refil-900g/), a R$ 181,99, com cerca de 23 doses, é o mais barato deles: R$ 35,61 por 100 g de proteína com o cupom.",
-          "**Pote de 450 g:** a menor quantidade para começar ou trocar de sabor. Os potes de parceria (Pistache Borelli, Banoffee Nanica e Brownie do Luiz, de 418 g e 420 g) custam o mesmo que o pote comum, sem contagem de doses publicada.",
-          "**Caixa de 15 sachês:** cada sachê é uma dose, pronta para levar. A praticidade tem preço: é a proteína mais cara da tabela.",
-          "**Isolado de 450 g e vegetal:** o isolado de 450 g está com a proteína no mesmo patamar do concentrado de 450 g, e a proteína vegetal tem o menor custo do pote de 450 g."
+          "**Concentrado refil de 900 g:** entre os wheys de leite disponíveis nesta leitura, o [sabor Chocolate](https://www.lojamaismu.com.br/produtos/whey-concentrado-chocolate-refil-900g/) tem o menor custo por proteína (R$ 181,99 no cartão; R$ 35,61 por 100 g de proteína com o cupom). Os sabores Baunilha, Morango, Cookies'n Cream e Paçoquita saem a R$ 209,25.",
+          "**Refis que esgotaram durante a campanha:** o Whey Isolado refil de 900 g (que abriu a Blue Friday a R$ 209,99, ou R$ 26,03 por 100 g de proteína com o cupom), a Proteína Vegetal refil de 900 g e o Concentrado refil de 1,8 kg estavam sem estoque na leitura mais recente. Vale checar se houve reposição antes de fechar o pedido.",
+          "**Isolado de 450 g (Sem Sabor e Morango):** custa R$ 179,99 no cartão. No [Sem Sabor](https://www.lojamaismu.com.br/produtos/whey-isolado-sem-sabor-pote-450g/), a lista de ingredientes traz proteína isolada e hidrolisada do soro do leite; no [Morango](https://www.lojamaismu.com.br/produtos/whey-isolado-morango-pote-450g/), mistura proteína isolada, concentrada e hidrolisada. Ambos declaram lactose.",
+          "**Potes de parceria e sachês:** os potes de 418 g e 420 g (Pistache Borelli, Banoffee Nanica e Brownie do Luiz) saem aos mesmos R$ 135,99 do pote comum de 450 g, sem contagem de doses publicada, e a caixa de 15 sachês cobra pela dose individual pronta."
         ],
         "postParagraphs": [
-          "Sabores, versões e a conta de cada embalagem estão em [Whey Mais Mu: qual sabor e qual versão escolher](/reviews/whey-mais-mu-qual-escolher). As comparações com outras marcas estão em [Mais Mu ou Growth](/reviews/mais-mu-ou-growth) e [Mais Mu ou Dux](/reviews/mais-mu-ou-dux)."
+          "Sabores, versões e a conta completa da linha estão em [Whey Mais Mu: qual sabor e qual versão escolher](/reviews/whey-mais-mu-qual-escolher). As comparações com outras marcas ficam em [Mais Mu ou Growth](/reviews/mais-mu-ou-growth) e [Mais Mu ou Dux](/reviews/mais-mu-ou-dux)."
         ]
       },
       {
         "heading": "Creatina e pré-treino: o que está em oferta",
         "paragraphs": [
-          "A [Creatina 100% Pura, refil de 500 g](https://www.lojamaismu.com.br/produtos/creatina-refil-sem-sabor-500g/), sem sabor, está a R$ 74,90 no cartão, de R$ 119,90 de lista. Com o cupom, os 10% entram sobre o preço de oferta e o refil sai por R$ 67,41, ou R$ 13,48 por 100 g. A dose do rótulo é de 3 g, e a loja fala em cerca de 167 doses por refil, o que dá perto de R$ 0,40 por dose.",
-          "No pré-treino **Exquenta**, a dose é de 20 g, com 150 mg de cafeína. O [pote de 500 g no sabor Amora e Melancia](https://www.lojamaismu.com.br/produtos/exquenta-amora-e-melancia-500g/) está a R$ 89,99, de R$ 179,99: com o cupom, R$ 80,99, ou R$ 3,24 por dose. O de [300 g no sabor Tropical](https://www.lojamaismu.com.br/produtos/exquenta-tropical-300g/) está a R$ 96,75, e a dose sai por R$ 5,81 com o cupom. Nem todo sabor de 500 g tem o mesmo desconto: o Tropical de 500 g, por exemplo, está a R$ 125,99. Confira o preço do sabor que você quer."
+          "A [Creatina 100% Pura, refil de 500 g](https://www.lojamaismu.com.br/produtos/creatina-refil-sem-sabor-500g/), sem sabor, está a R$ 74,90 no cartão, de R$ 119,90 de lista. Com o cupom, os 10% entram sobre o preço promocional e o refil cai para R$ 67,41, ou R$ 13,48 por 100 g (cerca de R$ 0,40 por dose de 3 g). Os potes de 210 g com sabor, incluindo os lançamentos [Azedinha Morango](https://www.lojamaismu.com.br/produtos/creatina-azedinha-morango-210g-13g7n/) e [Lilith Maçã Verde](https://www.lojamaismu.com.br/produtos/creatina-lilith-maca-verde-210g-18rnm/), saem a R$ 58,49 no cartão (R$ 52,64 com o cupom para 60 doses de 3,5 g, ou R$ 0,88 por dose).",
+          "No pré-treino **Exquenta**, cada dose de 20 g traz 150 mg de cafeína. O maior corte da campanha está no [pote de 500 g sabor Amora e Melancia](https://www.lojamaismu.com.br/produtos/exquenta-amora-e-melancia-500g/), remarcado com 60% de desconto de R$ 179,99 por R$ 71,99 no cartão (R$ 69,83 no Pix): com o cupom, cai para R$ 64,79 no cartão, ou R$ 2,59 por dose. Os sabores Pink Lemonade e Manga de 500 g estão a R$ 89,99 (R$ 3,24 por dose com o cupom), enquanto Tropical, Azedinha Morango e Lilith Maçã Verde de 500 g saem a R$ 125,99, e o pote de [300 g](https://www.lojamaismu.com.br/produtos/exquenta-tropical-300g/), a R$ 96,75 (R$ 5,81 por dose com o cupom)."
         ],
         "postParagraphs": [
-          "O rótulo de cada versão, inclusive as sem cafeína, está em [Exquenta Mais Mu: o que o rótulo mostra em cada sabor, sachê e versão sem cafeína](/reviews/pre-treino-exquenta-mais-mu-e-bom). Se um suplemento faz sentido para você, e em que quantidade, é conversa para ter com um médico ou nutricionista."
+          "Os detalhes de pureza e ingredientes da creatina estão em [Creatina Mais Mu é pura?](/reviews/creatina-mais-mu-e-pura), e a tabela de cada versão do pré-treino está em [Exquenta Mais Mu é bom?](/reviews/pre-treino-exquenta-mais-mu-e-bom). Se um suplemento faz sentido para você, e em que quantidade, é conversa para ter com médico ou nutricionista."
         ]
       },
       {
         "heading": "Barrinhas e wafers: proteína por unidade ou menos calorias",
         "paragraphs": [
-          "As barrinhas e os wafers da Mais Mu são vendidos em caixa. O que separa um do outro é o tamanho da unidade, as calorias e o valor da caixa; na Mukebar, o preço muda com o sabor."
+          "As barrinhas e os wafers da Mais Mu são vendidos em caixa fechada. O que separa cada opção é a proteína por unidade, as calorias e o desembolso da caixa."
         ],
         "comparisonTable": {
-          "caption": "Barrinhas e wafers proteicos da Mais Mu: rótulo por unidade e preço por unidade no site, no cartão, na Blue Friday, com a conta de 10% do cupom MMEMCASACOMCECILIA.",
+          "caption": "Barrinhas e wafers proteicos com estoque ativo na Blue Friday: rótulo por unidade e preço unitário no cartão, com a conta de 10% do cupom MMEMCASACOMCECILIA.",
           "headers": [
             "Produto e caixa",
             "Proteína e calorias por unidade",
@@ -127303,12 +127322,6 @@ const reviewsChunk0: unknown[] = [
             "Por grama de proteína, com o cupom"
           ],
           "rows": [
-            [
-              "[Mukebar 60 g, Chocolate com avelã](https://www.lojamaismu.com.br/produtos/mukebar-barra-de-proteina-chocolate-com-avela-720g/), caixa de 12",
-              "15 g; 234 kcal",
-              "R$ 7,50 → R$ 6,75",
-              "R$ 0,45"
-            ],
             [
               "[Crush Bar 35 g](https://www.lojamaismu.com.br/produtos/crushbar-mu-chocolate-duo-20-caixa-12-unidades-420g/), caixa de 12",
               "10 g; 179 a 181 kcal",
@@ -127322,13 +127335,13 @@ const reviewsChunk0: unknown[] = [
               "R$ 0,67"
             ],
             [
-              "[Chocowheyfer Max 50 g](https://www.lojamaismu.com.br/produtos/chocowheyfer-max-mais-mu-chocolate-caixa-20-unidades-1mr93/), caixa de 20",
+              "[Chocowheyfer Max Misto 50 g](https://www.lojamaismu.com.br/produtos/chocowheyfer-max-mais-mu-misto-caixa-8-unidades-171uf/), caixa de 8 (ou caixa de 20 de sabor único)",
               "12 g; 259 a 264 kcal",
               "R$ 9,68 → R$ 8,71",
               "R$ 0,73"
             ],
             [
-              "[Mukebar 60 g, Chocolate crocante](https://www.lojamaismu.com.br/produtos/mukebar-barra-de-proteina-chocolate-crocante-720g/) e outros sabores de 720 g, caixa de 12",
+              "[Mukebar 60 g, Chocolate crocante](https://www.lojamaismu.com.br/produtos/mukebar-barra-de-proteina-chocolate-crocante-720g/) e demais sabores de 720 g em estoque, caixa de 12",
               "15 g; kcal na tabela do sabor Avelã",
               "R$ 12,74 → R$ 11,47",
               "R$ 0,76"
@@ -127336,42 +127349,41 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "bullets": [
-          "**Mais proteína por unidade:** a Mukebar de 60 g, com 15 g por barra. A caixa de Chocolate com avelã está a R$ 89,94; a de Paçoquita, a R$ 107,93; e a dos outros sabores de 720 g, a R$ 152,90.",
-          "**Menos calorias e menor preço por unidade:** o [Chocowheyfer Sem Cobertura](https://www.lojamaismu.com.br/produtos/chocowheyfer-sem-cobertura-chocolate-rm7ps/), de 25 g. A caixa está a R$ 53,91, a mais barata das caixas da tabela.",
-          "**No meio do caminho:** a Crush Bar, de 35 g e 10 g de proteína, e o [Chocowheyfer Max](https://www.lojamaismu.com.br/produtos/chocowheyfer-max-mais-mu-chocolate-caixa-20-unidades-1mr93/), que vem em caixa de 20 e pede o maior desembolso."
+          "**Menor custo por grama entre os snacks em estoque:** a Crush Bar (R$ 79,12 a caixa de 12 no cartão; R$ 71,21 com o cupom), com 10 g de proteína em 35 g.",
+          "**Menos calorias e menor desembolso por caixa:** o [Chocowheyfer Sem Cobertura](https://www.lojamaismu.com.br/produtos/chocowheyfer-sem-cobertura-chocolate-rm7ps/), de 25 g, a R$ 53,91 a caixa de 12 (R$ 48,52 com o cupom).",
+          "**Lançamento para provar os quatro sabores do Max:** a [caixa mista de 8 unidades do Chocowheyfer Max](https://www.lojamaismu.com.br/produtos/chocowheyfer-max-mais-mu-misto-caixa-8-unidades-171uf/) custa R$ 77,40 no cartão (R$ 69,66 com o cupom) e mantém exatamente o mesmo preço por unidade da caixa de 20 (R$ 193,50).",
+          "**Mais proteína por barra:** a Mukebar de 60 g entrega 15 g por unidade, com caixas de 720 g disponíveis nos sabores Chocolate Crocante, Chocolate Duo, Chocolate com Coco e Cookies'n Cream a R$ 152,90 (os sabores Chocolate com Avelã e Paçoquita 720 g esgotaram durante a campanha; a Paçoquita de 40 g, com 10 g de proteína, sai a R$ 131,75 na caixa de 12)."
         ],
         "postParagraphs": [
-          "O [Veggie Wafer](https://www.lojamaismu.com.br/produtos/chocowheyfer-chocolate-vegetal-300g/) está a R$ 71,29 no cartão. Açúcares, ingredientes e a tabela de cada sabor estão em [Barrinhas e wafers proteicos da Mais Mu: Mukebar, Crush Bar e Chocowheyfer, qual escolher](/reviews/barra-de-proteina-mais-mu-qual-escolher)."
+          "O [Veggie Wafer](https://www.lojamaismu.com.br/produtos/chocowheyfer-chocolate-vegetal-300g/) está a R$ 71,29 no cartão. Açúcares, ingredientes e a tabela nutricional completa de cada linha estão em [Barrinhas e wafers proteicos da Mais Mu: qual escolher](/reviews/barra-de-proteina-mais-mu-qual-escolher)."
         ]
       },
       {
-        "heading": "Frete grátis e entrega",
+        "heading": "Frete grátis, faixas de brinde e entrega",
         "paragraphs": [
-          "A Mais Mu tem frete grátis com valor mínimo por região. A faixa do site informa:"
+          "A faixa superior fixa do site informa o piso regular de frete grátis por região, e os banners da Blue Friday divulgam duas faixas anunciadas de brinde conforme o estoque:"
         ],
         "bullets": [
-          "Sul, Sudeste e Centro-Oeste: frete grátis acima de R$ 299.",
-          "Norte e Nordeste: frete grátis acima de R$ 399."
+          "Frete grátis regular: acima de R$ 299 no Sul, Sudeste e Centro-Oeste, e acima de R$ 399 no Norte e Nordeste.",
+          "Faixas anunciadas de brinde na Blue Friday (enquanto durar o estoque): garrafa nas compras acima de R$ 299; pote +Mu e uma caixa de Chocowheyfer (sabores sortidos) nas compras acima de R$ 399."
         ],
         "postParagraphs": [
-          "Abaixo desses valores, o frete é calculado no checkout. O checkout calcula o frete depois do cupom: se o total com o desconto ficar abaixo do mínimo da sua região, o frete pode ser cobrado, então confira o valor com o código aplicado antes de pagar.",
-          "Compra pela internet tem direito de desistência de 7 dias, contados do recebimento, pelo Código de Defesa do Consumidor (art. 49). Vale para qualquer compra online, em qualquer época do ano."
+          "Como o cupom reduz o valor do pedido e a base geral de cálculo dos brindes ainda precisa ser confirmada para outras combinações, confira sempre o frete e o brinde no resumo do checkout depois de aplicar o código. Compra pela internet tem direito de arrependimento de 7 dias a partir do recebimento, pelo Código de Defesa do Consumidor (art. 49)."
         ]
       },
       {
         "heading": "Qual compra vale mais na Blue Friday da Mais Mu?",
-        "emphasis": "Para gastar menos por grama de proteína, eu escolheria o Whey Isolado refil de 900 g; para quem prefere os sabores do concentrado, eu iria no refil de 900 g de Chocolate. Eu fecharia a compra no site oficial, com o MMEMCASACOMCECILIA aplicado no checkout.",
+        "emphasis": "Nos preços e estoques atuais da Blue Friday, eu priorizaria o Exquenta Amora e Melancia de 500 g com 60% de desconto, a creatina sem sabor em refil de 500 g e, no whey de leite, o concentrado refil de 900 g de Chocolate, fechando no site oficial com o MMEMCASACOMCECILIA.",
         "bullets": [
-          "**Menor custo por proteína:** o [Whey Isolado refil de 900 g](https://www.lojamaismu.com.br/produtos/whey-protein-isolado-baunilha-refil-900g/), a R$ 209,99 no cartão, R$ 26,03 por 100 g de proteína com o cupom.",
-          "**Concentrado:** o [refil de 900 g de Chocolate](https://www.lojamaismu.com.br/produtos/whey-concentrado-chocolate-refil-900g/), a R$ 181,99, R$ 35,61 por 100 g de proteína com o cupom; nos sabores Baunilha e Morango, a R$ 209,25, R$ 37,67.",
-          "**Creatina e pré-treino:** o [refil de 500 g de creatina](https://www.lojamaismu.com.br/produtos/creatina-refil-sem-sabor-500g/), a R$ 74,90, e o [Exquenta Amora e Melancia de 500 g](https://www.lojamaismu.com.br/produtos/exquenta-amora-e-melancia-500g/), a R$ 89,99.",
-          "**Barrinha:** a [Mukebar de Chocolate com avelã](https://www.lojamaismu.com.br/produtos/mukebar-barra-de-proteina-chocolate-com-avela-720g/), a R$ 89,94 a caixa de 12, ou o [Chocowheyfer Sem Cobertura](https://www.lojamaismu.com.br/produtos/chocowheyfer-sem-cobertura-chocolate-rm7ps/) pelo menor valor de caixa."
+          "**Whey:** o [Concentrado refil de 900 g de Chocolate](https://www.lojamaismu.com.br/produtos/whey-concentrado-chocolate-refil-900g/), a R$ 181,99 no cartão (R$ 35,61 por 100 g de proteína com o cupom), ou a [Proteína Vegetal Caramel Macchiato de 450 g](https://www.lojamaismu.com.br/produtos/proteina-vegetal-caramel-macchiato-pote-450g/), a R$ 107,99 (R$ 33,98 por 100 g com o cupom). Se o Whey Isolado refil de 900 g voltar ao estoque, ele retoma o menor custo da marca.",
+          "**Creatina e pré-treino:** o [refil de 500 g de creatina sem sabor](https://www.lojamaismu.com.br/produtos/creatina-refil-sem-sabor-500g/), a R$ 74,90 (R$ 67,41 com o cupom), e o [Exquenta Amora e Melancia de 500 g](https://www.lojamaismu.com.br/produtos/exquenta-amora-e-melancia-500g/), a R$ 71,99 (R$ 64,79 com o cupom, ou R$ 2,59 por dose).",
+          "**Barrinha e wafer:** a [Crush Bar](https://www.lojamaismu.com.br/produtos/crushbar-mu-chocolate-duo-20-caixa-12-unidades-420g/) pelo custo por grama de proteína, o [Chocowheyfer Sem Cobertura](https://www.lojamaismu.com.br/produtos/chocowheyfer-sem-cobertura-chocolate-rm7ps/) pelo menor valor de caixa ou a [caixa mista de 8 Chocowheyfers Max](https://www.lojamaismu.com.br/produtos/chocowheyfer-max-mais-mu-misto-caixa-8-unidades-171uf/), a R$ 77,40."
         ],
         "images": [
           {
             "src": "/images/reviews/mais-mu/mais-mu-cupom-03-desconto-aplicado.webp",
             "alt": "Resumo do pedido com o cupom MMEMCASACOMCECILIA aplicado e a linha Desconto do cupom, em um carrinho de teste anterior",
-            "caption": "O cupom no checkout da Mais Mu, em um carrinho de teste anterior ao da Blue Friday.",
+            "caption": "O campo de cupom no checkout da Mais Mu, em captura de teste anterior.",
             "objectFit": "contain",
             "aspectRatio": 1.017
           }
@@ -127388,30 +127400,30 @@ const reviewsChunk0: unknown[] = [
           }
         ],
         "postParagraphs": [
-          "No carrinho, toque em Iniciar compra; no checkout, digite MMEMCASACOMCECILIA em Adicionar cupom de desconto e confira a linha Desconto do cupom. O cupom dá 10% OFF em todo o site, em todas as formas de pagamento, para conta nova e antiga, e soma com os 3% do Pix.",
-          "No nosso teste de checkout, com o whey concentrado baunilha refil de 900 g, a creatina refil de 500 g e dois wheys Paçoquita de 450 g, o subtotal de R$ 556,13 teve R$ 55,61 de desconto do cupom e fechou em R$ 500,52, com a creatina de brinde no pedido. Os 10% entram sobre os preços da campanha.",
-          "A loja não acumula cupons: o crédito do cashback, programa da própria loja, não soma com o MMEMCASACOMCECILIA. O cupom não vale no [Mercado Livre da Mais Mu](https://meli.la/24RjvdP), onde vale o preço do anúncio.",
-          "O passo a passo com o carrinho está em [Cupom Mais Mu MMEMCASACOMCECILIA: como usar](/reviews/cupom-mais-mu-como-usar)."
+          "No carrinho, toque em Iniciar compra; no checkout, digite MMEMCASACOMCECILIA em Adicionar cupom de desconto e confira a linha Desconto do cupom. O código dá 10% OFF em todo o site, em todas as formas de pagamento, para conta nova e antiga, e soma com os 3% do Pix.",
+          "No teste de checkout de 30/11, no CEP 01310-100, uma sacola de R$ 324,96 (um Whey Paçoquita de 450 g, um Exquenta Amora e Melancia de 500 g e dois potes de creatina sem sabor de 200 g) recebeu R$ 32,50 de desconto e fechou em R$ 292,46, mantendo a garrafa de brinde e o frete grátis da campanha naquele pedido; em outra sacola com cinco itens (R$ 357,36), o total caiu para R$ 321,62.",
+          "A loja não acumula cupons: o crédito do cashback, programa próprio da loja que chega por e-mail como código de cupom, não entra junto com o MMEMCASACOMCECILIA. O cupom também não vale no [Mercado Livre da Mais Mu](https://meli.la/24RjvdP), onde vale o preço do anúncio.",
+          "O passo a passo completo com os testes da sacola está em [como usar o cupom MMEMCASACOMCECILIA na Mais Mu](/reviews/cupom-mais-mu-como-usar)."
         ]
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual é o cupom da Mais Mu? O cupom da Mais Mu da nossa parceria é MMEMCASACOMCECILIA, com 10% OFF no site oficial, em todas as formas de pagamento. Ele vale também na Blue Friday.",
-          "Quando começa e quanto dura a Black Friday da Mais Mu? Já começou: a Mais Mu chama a campanha de Blue Friday, e a creatina de 210 g vem de brinde na compra de qualquer produto, enquanto durar o estoque. A loja não publicou data de fim. A Black Friday do calendário é a última sexta-feira de novembro.",
-          "O cupom vale com produto em promoção? Sim. No nosso teste, os 10% entraram sobre os preços da campanha, e o brinde seguiu no pedido.",
-          "O cupom soma com o desconto do Pix? Sim. O cupom soma com o desconto de 3% que a loja dá no Pix.",
-          "Posso usar o cupom junto com o crédito do cashback? Não. O crédito chega como um código para o campo de cupom, e a loja aceita um cupom por pedido.",
+          "Qual é o cupom da Mais Mu? O cupom da Mais Mu da nossa parceria é MMEMCASACOMCECILIA, com 10% OFF no site oficial, em todas as formas de pagamento, inclusive sobre os preços da Blue Friday.",
+          "Quando começa e quanto dura a Black Friday da Mais Mu? A campanha já está no ar com o nome de Blue Friday, anunciando descontos de até 60% OFF e brindes por faixa de valor conforme durarem os estoques, sem data de encerramento publicada pela loja.",
+          "Quais são os brindes da Blue Friday da Mais Mu? Os banners da vitrine anunciam uma garrafa nas compras acima de R$ 299 e um pote +Mu mais uma caixa de Chocowheyfer nas compras acima de R$ 399, sujeitos ao estoque. Confira no resumo do checkout qual brinde aparece ativo no seu pedido.",
+          "O cupom vale com produto em promoção? Sim. Nos testes de checkout, os 10% entraram sobre todos os itens remarcados da Blue Friday.",
+          "O cupom soma com o desconto do Pix? Sim. O cupom soma com o desconto de 3% que a loja aplica no Pix.",
+          "Posso usar o cupom junto com o crédito do cashback? Não. O crédito chega por e-mail como um código para o mesmo campo de cupom do checkout, e a loja aceita apenas um cupom por pedido.",
           "O cupom vale no Mercado Livre? Não. Lá vale o preço do anúncio, sem o cupom.",
-          "O que é a Blue Friday da Mais Mu? É o nome que a loja dá à Black Friday dela.",
-          "Qual whey da Mais Mu compensa na Black Friday? O Whey Isolado refil de 900 g tem o menor custo por proteína da tabela. Entre os concentrados com contagem de doses publicada, o refil de 900 g sai mais barato por proteína; o pote de 450 g serve para começar com menos, e a caixa de sachês, para levar a dose pronta."
+          "Qual whey da Mais Mu compensa na Black Friday? Entre os wheys de leite disponíveis na leitura mais recente, o Concentrado refil de 900 g sabor Chocolate teve o menor custo por proteína; se o Whey Isolado refil de 900 g voltar ao estoque, ele retoma a liderança por grama de proteína."
         ]
       }
     ],
     "pros": [],
     "cons": [],
     "cta": {
-      "text": "Entre no site oficial da Mais Mu e aplique MMEMCASACOMCECILIA no checkout. Compare o mesmo produto, sabor e tamanho e confira o total com descontos e frete.",
+      "text": "Entre no site oficial da Mais Mu e aplique MMEMCASACOMCECILIA no checkout. Compare o mesmo produto, sabor e tamanho e confira o total com descontos, brinde e frete.",
       "label": "Ir para a Mais Mu com o cupom",
       "url": "https://www.lojamaismu.com.br/",
       "sponsored": true
@@ -127431,15 +127443,18 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "slug": "pre-treino-exquenta-mais-mu-e-bom"
+      },
+      {
+        "slug": "creatina-mais-mu-e-pura"
       }
     ],
     "decision": {
       "takeIf": [
-        "Leve o Whey Isolado refil de 900 g se o menor custo por proteína decide.",
-        "Leve a creatina refil de 500 g e o Exquenta de 500 g se o preço por dose pesa mais que o sabor."
+        "Leve o Whey Concentrado refil de 900 g de Chocolate se busca o menor custo por proteína entre os wheys de leite disponíveis, ou confira se o Isolado refil de 900 g voltou ao estoque.",
+        "Leve a creatina refil de 500 g e o Exquenta Amora e Melancia de 500 g se o menor preço por dose decide a compra."
       ],
       "skipIf": [
-        "Passe no pote de 450 g se vai repor o whey: o refil sai mais barato por dose.",
+        "Passe no pote de 450 g se vai repor o whey concentrado: o refil de 900 g sai mais barato por dose.",
         "Passe nos sachês se o preço por dose decide: são a proteína mais cara da tabela.",
         "Passe se prefere comprar no Mercado Livre: lá o cupom não vale."
       ]
@@ -127464,7 +127479,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "O cupom MMEMCASACOMCECILIA dá 10% OFF na Mais Mu. Mais Mu ou Growth: whey e creatina por 100 g, com preço no cartão, no Pix e com cupom.",
     "publishedAt": "21 de outubro de 2026",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-30",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/mais-mu/mais-mu-ou-growth-capa-v2.webp",
@@ -127683,8 +127698,8 @@ const reviewsChunk0: unknown[] = [
         "heading": "Mais Mu ou Growth: qual eu compraria?",
         "emphasis": "Para gastar menos por grama de proteína no isolado e por grama de creatina, eu compraria na Mais Mu com o cupom; no concentrado, a diferença é de centavos, e eu iria na loja que fechar o menor total com frete.",
         "bullets": [
-          "Quer o menor preço por 100 g de proteína no concentrado: a Growth de 1 kg, a R$ 26,34 no Pix, ou o [refil de 1,8 kg da Mais Mu](https://www.lojamaismu.com.br/produtos/whey-protein-concentrado-mais-mu-baunilha-refil-18kg-e95c1/), a R$ 26,19 com cupom e Pix, pelo peso (conta nossa; a loja não publica a contagem).",
-          "Quer isolado pelo menor preço: o [refil de 900 g da Mais Mu](https://www.lojamaismu.com.br/produtos/whey-protein-isolado-baunilha-refil-900g/), a R$ 25,25 com cupom e Pix, contra R$ 39,27 da Growth no Pix.",
+          "Quer o menor preço por 100 g de proteína no concentrado: a Growth de 1 kg, a R$ 26,34 no Pix, ou, quando disponível na vitrine, o [refil de 1,8 kg da Mais Mu](https://www.lojamaismu.com.br/produtos/whey-protein-concentrado-mais-mu-baunilha-refil-18kg-e95c1/), a R$ 26,19 com cupom e Pix pelo peso (conta nossa; nos refis de 900 g com contagem publicada, o de [Chocolate](https://www.lojamaismu.com.br/produtos/whey-concentrado-chocolate-refil-900g/) sai a R$ 34,54 com cupom e Pix).",
+          "Quer isolado pelo menor preço: quando em estoque, o [refil de 900 g da Mais Mu](https://www.lojamaismu.com.br/produtos/whey-protein-isolado-baunilha-refil-900g/) sai a R$ 25,25 com cupom e Pix, contra R$ 39,27 da Growth no Pix (no pote de 450 g da Mais Mu, a R$ 51,13 no cartão, a Growth leva vantagem).",
           "Quer creatina sem sabor: o [refil de 500 g da Mais Mu](https://www.lojamaismu.com.br/produtos/creatina-refil-sem-sabor-500g/), a R$ 13,08 por 100 g com cupom e Pix.",
           "Quer mais proteína em cada dose de whey: a Growth, com 23 g no concentrado e 27 g no isolado.",
           "Quer creatina com sabor: a [creatina limonada de 210 g](https://www.lojamaismu.com.br/produtos/creatina-limonada-210g/) ou a [creatina refil melancia de 500 g](https://www.lojamaismu.com.br/produtos/creatina-performance-refil-melancia-500g/) da Mais Mu, a R$ 32,49 e a R$ 17,48 por 100 g de creatina no cartão.",
@@ -127692,7 +127707,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "No carrinho, toque em Iniciar compra; no checkout, digite MMEMCASACOMCECILIA em Adicionar cupom de desconto e confira a linha Desconto do cupom. O cupom dá 10% em todas as formas de pagamento e soma com os 3% do Pix; a Growth não tem cupom neste site.",
-          "Na Blue Friday, a loja dá uma creatina de pote 210 g na compra de qualquer produto, enquanto durar o estoque; no nosso teste, o cupom entrou sobre os preços da campanha e o brinde seguiu no pedido. O cashback é programa da própria loja, e o crédito dele não soma com o cupom. Dúvida sobre dose ou sobre suplemento: fale antes com um médico ou um nutricionista. A comparação com a Dux está em [Mais Mu ou Dux](/reviews/mais-mu-ou-dux)."
+          "Nas campanhas, a loja costuma dar brindes por faixa de valor, conforme o estoque; o resumo do checkout mostra o que vale no dia, e nos nossos testes o cupom entrou junto com o brinde ativo. O cashback é programa da própria loja, e o crédito dele não soma com o cupom. Dúvida sobre dose ou sobre suplemento: fale antes com um médico ou um nutricionista. A leitura dedicada da creatina da marca está em [Creatina Mais Mu é pura?](/reviews/creatina-mais-mu-e-pura), e a comparação com a Dux está em [Mais Mu ou Dux](/reviews/mais-mu-ou-dux)."
         ],
         "links": [
           {
@@ -127746,6 +127761,9 @@ const reviewsChunk0: unknown[] = [
         "slug": "mais-mu-ou-dux"
       },
       {
+        "slug": "creatina-mais-mu-e-pura"
+      },
+      {
         "slug": "black-friday-mais-mu"
       },
       {
@@ -127775,7 +127793,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "O cupom MMEMCASACOMCECILIA dá 10% OFF na Mais Mu. Mais Mu ou Dux: whey e creatina por 100 g de proteína e de creatina, com preço e Pix.",
     "publishedAt": "21 de outubro de 2026",
     "publishedAtISO": "2026-10-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-30",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/mais-mu/mais-mu-ou-dux-capa-v2.webp",
@@ -128055,15 +128073,15 @@ const reviewsChunk0: unknown[] = [
         "heading": "Mais Mu ou Dux: qual eu compraria?",
         "emphasis": "Para gastar menos por grama de proteína e por grama de creatina, eu compraria na Mais Mu com o cupom; para o pó mais concentrado em proteína ou o selo Creapure declarado, eu iria na Dux.",
         "bullets": [
-          "Quer o menor preço por 100 g de proteína no whey: o [Whey Concentrado Mais Mu Baunilha Refil 1,8 kg](https://www.lojamaismu.com.br/produtos/whey-protein-concentrado-mais-mu-baunilha-refil-18kg-e95c1/), pelo peso (conta nossa; a loja não publica a contagem), a R$ 30,00 no cartão, R$ 29,10 no Pix e R$ 26,19 com cupom e Pix.",
+          "Quer o menor preço por 100 g de proteína no whey: quando disponível na vitrine, o [Whey Concentrado Mais Mu Baunilha Refil 1,8 kg](https://www.lojamaismu.com.br/produtos/whey-protein-concentrado-mais-mu-baunilha-refil-18kg-e95c1/), pelo peso (conta nossa; a loja não publica a contagem), sai a R$ 30,00 no cartão e R$ 26,19 com cupom e Pix; em 900 g, o refil da Mais Mu também fica abaixo da Dux (R$ 41,85 no Baunilha e R$ 39,56 no [Chocolate](https://www.lojamaismu.com.br/produtos/whey-concentrado-chocolate-refil-900g/) no cartão).",
           "Quer o pó mais concentrado em proteína e não depende de cupom: o concentrado da Dux, com 20 g de proteína em 30 g de pó. O de 900 g sai a R$ 58,41 por 100 g no Pix, e o de 1,8 kg, a R$ 51,29.",
-          "Quer isolado: o [Whey Isolado Mais Mu Baunilha Refil 900 g](https://www.lojamaismu.com.br/produtos/whey-protein-isolado-baunilha-refil-900g/), a R$ 28,92 no cartão, R$ 28,06 no Pix e R$ 25,25 com cupom e Pix. Quer 24 g de proteína por dose: o isolado da Dux, a R$ 77,90 no cartão.",
+          "Quer isolado: o [Whey Isolado Mais Mu Baunilha Refil 900 g](https://www.lojamaismu.com.br/produtos/whey-protein-isolado-baunilha-refil-900g/), quando em estoque, sai a R$ 28,92 no cartão e R$ 25,25 com cupom e Pix, e os potes de 450 g (R$ 51,13 no cartão) também ficam abaixo do isolado da Dux. Quer 24 g de proteína por dose: o isolado da Dux, a R$ 77,90 no cartão.",
           "Quer creatina pelo menor preço por grama: a [Creatina Mais Mu Sem Sabor Refil 500 g](https://www.lojamaismu.com.br/produtos/creatina-refil-sem-sabor-500g/), a R$ 14,98 no cartão, R$ 14,53 no Pix e R$ 13,08 com cupom e Pix.",
           "Quer creatina com o selo Creapure declarado: a Dux de 300 g, a R$ 91,63 por 100 g no cartão e R$ 87,05 no Pix."
         ],
         "postParagraphs": [
           "No carrinho, toque em Iniciar compra; no checkout, digite MMEMCASACOMCECILIA em Adicionar cupom de desconto e confira a linha Desconto do cupom. O cupom soma com os 3% do Pix, e o cashback da loja, que é um programa próprio, não soma com ele.",
-          "Na Blue Friday, a loja dá uma creatina de pote 210 g na compra de qualquer produto, enquanto durar o estoque; no nosso teste, o cupom entrou sobre os preços da campanha e o brinde seguiu no pedido. Dose e uso de suplemento: converse com um médico ou um nutricionista. A comparação com a Growth está em [Mais Mu ou Growth](/reviews/mais-mu-ou-growth)."
+          "Nas campanhas, a loja costuma dar brindes por faixa de valor, conforme o estoque; o resumo do checkout mostra o que vale no dia, e nos nossos testes o cupom entrou junto com o brinde ativo. Dose e uso de suplemento: converse com um médico ou um nutricionista. Veja também [Creatina Mais Mu é pura?](/reviews/creatina-mais-mu-e-pura) e [Mais Mu ou Growth](/reviews/mais-mu-ou-growth)."
         ],
         "links": [
           {
@@ -128116,6 +128134,9 @@ const reviewsChunk0: unknown[] = [
     "relatedArticles": [
       {
         "slug": "mais-mu-ou-growth"
+      },
+      {
+        "slug": "creatina-mais-mu-e-pura"
       },
       {
         "slug": "black-friday-mais-mu"
@@ -150267,7 +150288,7 @@ const reviewsChunk1: unknown[] = [
     "description": "Exquenta Mais Mu em potes de 300 g e 500 g, sachês e versões sem cafeína: cafeína e taurina por dose pelo rótulo, doses por pote e preço por dose na Blue Friday.",
     "publishedAt": "25 de outubro de 2026",
     "publishedAtISO": "2026-10-25",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-30",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/mais-mu/pre-treino-exquenta-mais-mu-e-bom-capa-v2.webp",
@@ -150567,13 +150588,13 @@ const reviewsChunk1: unknown[] = [
         "heading": "Qual Exquenta eu compraria?",
         "emphasis": "Entre os potes de 300 g e 500 g e os sachês, para gastar menos por dose com cafeína eu escolheria o pote de 500 g de Amora e Melancia, Manga ou Pink Lemonade, a R$ 3,60 antes do cupom e do Pix.",
         "bullets": [
-          "**Quer a dose mais barata com cafeína entre os potes de 300 g e 500 g e os sachês:** o pote de 500 g desses três sabores. Os outros três de 500 g, Tropical, Azedinha Morango e Lilith Maçã Verde, custam R$ 125,99 e saem a R$ 5,04 por dose.",
-          "**Quer sem cafeína:** o Sem Cafeína Tropical 450 g, a R$ 3,00 por dose, a mais baixa da tabela, ou o Nitrato 450 g, a R$ 6,93. Nenhum dos dois traz taurina na tabela, e o Nitrato não publica a quantidade de nitrato.",
+          "**Quer a dose mais barata com cafeína entre os potes de 300 g e 500 g e os sachês:** o pote de 500 g desses três sabores, conferindo no site o desconto ativo de cada sabor no dia. Os outros três de 500 g, Tropical, Azedinha Morango e Lilith Maçã Verde, saíram a R$ 125,99 na leitura da tabela, ou R$ 5,04 por dose.",
+          "**Quer sem cafeína:** na tabela lida, o Sem Cafeína Tropical 450 g saiu a R$ 3,00 por dose e o Nitrato 450 g, a R$ 6,93 (a loja também lista versões Sem Cafeína de 500 g, conforme disponibilidade na vitrine). Nenhum dos dois de 450 g traz taurina na tabela, e o Nitrato não publica a quantidade de nitrato.",
           "**Prefere a dose já medida:** o sachê, que é o mais caro por dose, a R$ 8,49."
         ],
         "postParagraphs": [
           "No carrinho, toque em Iniciar compra; no checkout, digite MMEMCASACOMCECILIA em Adicionar cupom de desconto e confira a linha Desconto do cupom. O código dá 10% em todo o site, inclusive em produto em oferta, e soma com os 3% do Pix; no Mercado Livre ele não vale, e o link da marca lá é o [meli.la/24RjvdP](https://meli.la/24RjvdP). As regras estão na página do [cupom Mais Mu](/cupons/mais-mu) e o passo a passo, em [Cupom Mais Mu: como usar](/reviews/cupom-mais-mu-como-usar).",
-          "Na Blue Friday, a loja dá uma creatina de pote 210 g na compra de qualquer produto, enquanto durar o estoque. O cashback é programa da própria loja, e o crédito dele não soma com o cupom. Quem tem condição de saúde fala com um médico ou nutricionista antes de tomar."
+          "Nas campanhas, a loja costuma oferecer brindes por faixa de valor, conforme o estoque; o resumo do checkout mostra o que vale no dia, e nos nossos testes o cupom entrou junto com o brinde ativo. O cashback é programa da própria loja, e o crédito dele não soma com o cupom. Quem tem condição de saúde fala com um médico ou nutricionista antes de tomar."
         ],
         "links": [
           {
@@ -150603,7 +150624,7 @@ const reviewsChunk1: unknown[] = [
     "decision": {
       "takeIf": [
         "Leve o pote de 500 g de Amora e Melancia, Manga ou Pink Lemonade se você quer a dose com cafeína mais barata entre os potes de 300 g e 500 g e os sachês.",
-        "Leve o Sem Cafeína Tropical ou o Nitrato, ambos de 450 g, se você quer a versão sem cafeína.",
+        "Leve a linha Sem Cafeína (como o Tropical ou o Nitrato de 450 g, conferindo a disponibilidade na vitrine) se você quer evitar estimulantes.",
         "Leve o sachê se você prefere a dose já medida para levar."
       ],
       "skipIf": [
@@ -150633,6 +150654,9 @@ const reviewsChunk1: unknown[] = [
         "slug": "whey-mais-mu-qual-escolher"
       },
       {
+        "slug": "creatina-mais-mu-e-pura"
+      },
+      {
         "slug": "pre-treino-black-skull-bope-ou-bone-crusher"
       }
     ]
@@ -150656,7 +150680,7 @@ const reviewsChunk1: unknown[] = [
     "description": "Pote, refil, sachê e isolado da Mais Mu comparados pela contagem de doses da loja: preço por dose, preço por 100 g de proteína e quanto cai com o cupom e o Pix.",
     "publishedAt": "25 de outubro de 2026",
     "publishedAtISO": "2026-10-25",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-30",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/mais-mu/whey-mais-mu-qual-escolher-capa-v2.webp",
@@ -150667,7 +150691,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Na Blue Friday, o refil de 900 g do isolado tem o menor preço por proteína da linha, e entre os concentrados o refil de 900 g de Chocolate. O pote de 450 g serve para conhecer o sabor, e o sachê, para levar. A loja não aponta o melhor sabor. O código MMEMCASACOMCECILIA dá 10% na Mais Mu."
+          "Na tabela comparada, o refil de 900 g do isolado teve o menor custo por proteína quando em estoque, e entre os concentrados o refil de 900 g de Chocolate. O pote de 450 g serve para conhecer o sabor, e o sachê, para levar; nos isolados adoçados, a ficha mistura isolada, concentrada e hidrolisada, enquanto o Sem Sabor lista isolada e hidrolisada. O código MMEMCASACOMCECILIA dá 10% na Mais Mu."
         ]
       },
       {
@@ -151007,7 +151031,7 @@ const reviewsChunk1: unknown[] = [
           "Nos concentrados, o texto da loja traz proteína de soro do leite concentrada, o sabor, goma xantana e sucralose. Alguns citam cloreto de potássio. Os textos dizem “contém lactose”. Os alergênicos são derivados de leite e soja, com “pode conter” amendoim, avelã, castanha-de-caju e ovos.",
           "O refil de Paçoquita de 222 g é o único sem a linha “contém lactose”: a página diz só “Contém amendoim, leite e derivados. Não contém glúten.” Isso não garante que ele seja sem lactose. Confira no rótulo.",
           "Sobre glúten, os textos da Paçoquita não dizem a mesma coisa em todos os formatos. Confira no rótulo do formato que for comprar.",
-          "Sobre o isolado e o vegetal, as descrições dizem “proteína isolada” (no vegetal, do arroz e da ervilha), mas não trazem a lista completa de ingredientes. O isolado Baunilha de 450 g diz “contém lactose” e “não contém glúten”; nos outros sabores, confira o rótulo. O FAQ da loja diz que o isolado tem menos lactose que o concentrado, não que seja sem lactose."
+          "No Whey Isolado, a lista de ingredientes muda conforme a versão: nas páginas dos sabores adoçados lidos (como Baunilha e [Morango de 450 g](https://www.lojamaismu.com.br/produtos/whey-isolado-morango-pote-450g/) e Baunilha de 900 g), o texto traz mistura de proteína isolada, proteína concentrada e proteína hidrolisada do soro do leite, além de aromas, goma xantana, sucralose e lecitina de soja; já o [Isolado Sem Sabor de 450 g](https://www.lojamaismu.com.br/produtos/whey-isolado-sem-sabor-pote-450g/) lista apenas proteína isolada e proteína hidrolisada do soro do leite com lecitina de soja. Em ambos os casos, as fichas declaram “contém lactose” e “não contém glúten”, e o FAQ da loja diz apenas que o isolado tem menos lactose que o concentrado, não que seja sem lactose. Na proteína vegetal, a descrição informa proteína isolada de arroz e de ervilha."
         ]
       },
       {
@@ -151015,16 +151039,16 @@ const reviewsChunk1: unknown[] = [
         "paragraphs": [
           "Não há um formato melhor para todo mundo. O que pesa é quanto você quer pagar por proteína, se precisa levar o pó e se a lactose importa para você. Os preços abaixo são do cartão, com a conta com cupom e Pix ao lado."
         ],
-        "emphasis": "Para gastar menos por grama de proteína, eu compraria o refil de 900 g do isolado: R$ 28,92 por 100 g no cartão. Entre os concentrados, eu iria no refil de 900 g de Chocolate, a R$ 39,56.",
+        "emphasis": "Para gastar menos por grama de proteína quando houver estoque do refil, eu olharia o isolado de 900 g (R$ 28,92 por 100 g na tabela) e, entre os concentrados, o refil de 900 g de Chocolate (R$ 39,56). Se o refil escolhido não estiver disponível no dia, o pote de 450 g mantém a linha ativa.",
         "bullets": [
           "**Quer conhecer o sabor antes de levar um formato maior:** o pote de 450 g, a R$ 135,99, com 12 ou 13 doses; R$ 118,72 com o cupom e o Pix.",
           "**Quer o menor preço por proteína no concentrado:** o refil de 900 g de Chocolate, a R$ 39,56 por 100 g no cartão e R$ 34,54 com cupom e Pix.",
-          "**Quer o menor preço por proteína em toda a linha:** o isolado refil de 900 g, a R$ 28,92 por 100 g no cartão e R$ 25,25 com cupom e Pix (R$ 183,32 o refil). O isolado de 450 g sai a R$ 51,13 por 100 g.",
+          "**Quer o menor preço por proteína em toda a linha:** o isolado refil de 900 g, quando disponível na vitrine, sai a R$ 28,92 por 100 g no cartão e R$ 25,25 com cupom e Pix (R$ 183,32 o refil); se o refil não estiver à venda no dia, a opção imediata em 900 g é o concentrado de Chocolate, enquanto o isolado de 450 g sai a R$ 51,13 por 100 g.",
           "**Quer levar um pacote pequeno:** o sachê, a R$ 11,19 cada, R$ 167,89 a caixa de 15, perto do que custa uma dose do pote e acima da do refil.",
-          "**Precisa evitar lactose:** leia o rótulo do sabor escolhido. Os concentrados e o isolado Baunilha dizem “contém lactose”."
+          "**Precisa evitar lactose ou quer conferir a fonte proteica:** leia a lista de ingredientes do sabor escolhido. Os concentrados e os isolados declaram “contém lactose”, e os sabores adoçados do isolado misturam proteína isolada, concentrada e hidrolisada (o Sem Sabor de 450 g lista isolada e hidrolisada)."
         ],
         "postParagraphs": [
-          "No carrinho, toque em Iniciar compra; no checkout, digite MMEMCASACOMCECILIA em Adicionar cupom de desconto e confira a linha Desconto do cupom. O código dá 10% em todo o site, em todas as formas de pagamento, inclusive sobre os preços da Blue Friday, e soma com os 3% do Pix. Na campanha, a loja dá uma creatina de pote 210 g na compra de qualquer produto, enquanto durar o estoque; no nosso teste, o brinde seguiu no pedido com o cupom.",
+          "No carrinho, toque em Iniciar compra; no checkout, digite MMEMCASACOMCECILIA em Adicionar cupom de desconto e confira a linha Desconto do cupom. O código dá 10% em todo o site, em todas as formas de pagamento, inclusive sobre preços promocionais, e soma com os 3% do Pix. Nas campanhas, a loja costuma dar brindes por faixa de valor, conforme o estoque; o resumo do checkout mostra o que vale no dia, e nos nossos testes o brinde ativo seguiu no pedido com o cupom.",
           "O cashback é programa da própria loja, e o crédito dele não soma com o cupom, porque a loja não acumula cupons. O código não vale no Mercado Livre, onde vale o preço do anúncio. As regras estão na página do [cupom Mais Mu](/cupons/mais-mu) e o passo a passo, em [Cupom Mais Mu: como usar](/reviews/cupom-mais-mu-como-usar); a campanha está em [Black Friday da Mais Mu](/reviews/black-friday-mais-mu). Meta de saúde, de peso ou de treino: converse com um nutricionista."
         ],
         "links": [
@@ -151045,7 +151069,7 @@ const reviewsChunk1: unknown[] = [
           "Qual é o cupom da Mais Mu? O cupom da Mais Mu da nossa parceria é MMEMCASACOMCECILIA, com 10% OFF no site oficial, em todas as formas de pagamento. Ele soma com os 3% do Pix.",
           "Qual whey Mais Mu é o mais barato por proteína? No isolado, o refil de 900 g; entre os concentrados com contagem da loja, o refil de 900 g de Chocolate. O refil de 1,8 kg não tem contagem na loja, então não entra na comparação.",
           "Qual sabor da Mais Mu é o melhor? A loja não diz, e este texto também não escolhe. O que dá para comparar é o formato, o preço por dose e a disponibilidade de cada sabor.",
-          "A Mais Mu tem whey sem lactose? Nenhum concentrado da linha se apresenta como sem lactose. Os textos dizem “contém lactose”, e a única exceção é o refil de Paçoquita de 222 g, cuja página não traz essa linha. Isso não garante ausência de lactose, então confira o rótulo. O isolado Baunilha de 450 g também diz “contém lactose”; nos outros sabores do isolado, confira o rótulo.",
+          "A Mais Mu tem whey sem lactose? Nenhum concentrado nem isolado da linha se apresenta como sem lactose. Os textos dos concentrados e dos isolados lidos (com sabor e Sem Sabor) dizem “contém lactose”, com a única exceção do refil de Paçoquita de 222 g, cuja página omite essa linha sem garantir ausência de lactose. Confira sempre o rótulo antes de comprar.",
           "Sachê compensa? Depende do que você precisa. Por dose, o sachê fica perto do pote e acima do refil, e compensa quando levar o pó pesa mais que essa diferença.",
           "O cupom vale no Mercado Livre? Não. O MMEMCASACOMCECILIA vale no site da Mais Mu. No Mercado Livre vale o preço do anúncio."
         ]
@@ -151053,13 +151077,13 @@ const reviewsChunk1: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "Leve o isolado refil de 900 g se você quer o menor preço por proteína da linha, conferindo o preço no dia da compra.",
+        "Leve o isolado refil de 900 g se ele estiver disponível na vitrine e você busca o menor custo por proteína da tabela, conferindo antes a lista de ingredientes do sabor.",
         "Leve o refil de 900 g de Chocolate se você quer concentrado pelo menor preço por proteína.",
         "Leve o pote de 450 g se você quer conhecer o sabor antes de um formato maior."
       ],
       "skipIf": [
         "Passe no sachê se o preço por dose decide: sai acima do refil.",
-        "Passe se você precisa evitar lactose: os concentrados e o isolado Baunilha dizem “contém lactose”."
+        "Passe se você precisa evitar lactose: os concentrados e os isolados da linha declaram “contém lactose”."
       ]
     },
     "pros": [],
@@ -151079,6 +151103,9 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "pre-treino-exquenta-mais-mu-e-bom"
+      },
+      {
+        "slug": "creatina-mais-mu-e-pura"
       },
       {
         "slug": "black-friday-mais-mu"
@@ -151107,7 +151134,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "O cupom MMEMCASACOMCECILIA dá 10% OFF no site da Mais Mu. Mukebar, Crush Bar, Chocowheyfer e Veggie Wafer: proteína, açúcar, calorias e preço por unidade.",
     "publishedAt": "25 de outubro de 2026",
     "publishedAtISO": "2026-10-25",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-30",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/mais-mu/barra-de-proteina-mais-mu-qual-escolher-capa-v2.webp",
@@ -151118,7 +151145,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Na Blue Friday, a Mukebar 720 g de Chocolate com Avelã tem o menor custo por grama de proteína, com 15 g por barra. O Chocowheyfer Sem Cobertura é a unidade mais barata e tem menos açúcar e calorias que a Mukebar Avelã. O código MMEMCASACOMCECILIA dá 10% no site da Mais Mu, mas não vale no Mercado Livre."
+          "Na tabela comparada, a Mukebar 720 g entrega 15 g de proteína por barra e teve no sabor Chocolate com Avelã o menor custo por grama; confira o desconto do sabor disponível no dia. O Chocowheyfer Sem Cobertura é a unidade mais barata, e o Chocowheyfer Max de 12 g também conta com caixa mista de 8 unidades. O código MMEMCASACOMCECILIA dá 10% no site da Mais Mu, mas não vale no Mercado Livre."
         ]
       },
       {
@@ -151172,7 +151199,7 @@ const reviewsChunk1: unknown[] = [
               "R$ 0,66"
             ],
             [
-              "Chocowheyfer Max 20 unidades: [Chocolate](https://www.lojamaismu.com.br/produtos/chocowheyfer-max-mais-mu-chocolate-caixa-20-unidades-1mr93/), [Morango](https://www.lojamaismu.com.br/produtos/chocowheyfer-max-mais-mu-morango-caixa-20-unidades-30l4u/), [Doce de Leite](https://www.lojamaismu.com.br/produtos/chocowheyfer-max-mais-mu-doce-de-leite-caixa-20-unidades-2fi79/) e [Cookies'n Cream](https://www.lojamaismu.com.br/produtos/chocowheyfer-max-mais-mu-cookiesn-cream-caixa-20-unidades-1pfiy/)",
+              "Chocowheyfer Max: [Misto em caixa de 8](https://www.lojamaismu.com.br/produtos/chocowheyfer-max-mais-mu-misto-caixa-8-unidades-171uf/) e caixa de 20 nos sabores [Chocolate](https://www.lojamaismu.com.br/produtos/chocowheyfer-max-mais-mu-chocolate-caixa-20-unidades-1mr93/), [Morango](https://www.lojamaismu.com.br/produtos/chocowheyfer-max-mais-mu-morango-caixa-20-unidades-30l4u/), [Doce de Leite](https://www.lojamaismu.com.br/produtos/chocowheyfer-max-mais-mu-doce-de-leite-caixa-20-unidades-2fi79/) e [Cookies'n Cream](https://www.lojamaismu.com.br/produtos/chocowheyfer-max-mais-mu-cookiesn-cream-caixa-20-unidades-1pfiy/)",
               "50 g (tabela)",
               "12 g (tabela)",
               "R$ 9,68",
@@ -151209,7 +151236,7 @@ const reviewsChunk1: unknown[] = [
           "**Paçoquita Power (pasta de amendoim).** A loja lista o produto, mas a página mostra \"preço sob consulta\", sem valor publicado. Sem preço, e fora da linha de barras e wafers, ela não entra na conta por unidade."
         ],
         "postParagraphs": [
-          "O Chocowheyfer Max é uma linha da própria Mais Mu, com unidade de 50 g e caixa de 20. O nome não tem ligação com a Max Titanium, outra marca parceira deste site."
+          "O Chocowheyfer Max é uma linha da própria Mais Mu, com unidade de 50 g vendida tanto em caixa mista de 8 unidades (duas de cada sabor, por R$ 77,40 no cartão e R$ 75,08 no Pix) quanto em caixas de 20 unidades de sabor único (R$ 193,50 no cartão), ambas pelo mesmo preço por unidade. O nome não tem ligação com a Max Titanium, outra marca parceira deste site."
         ],
         "images": [
           {
@@ -151392,18 +151419,18 @@ const reviewsChunk1: unknown[] = [
           "Nenhuma das barras e dos wafers ganha em tudo. Por unidade, os números apontam para caminhos diferentes."
         ],
         "bullets": [
-          "**Mais proteína por unidade e menor custo por grama entre estes produtos:** Mukebar 720 g de Chocolate com Avelã, com 15 g numa barra de 60 g e R$ 0,50 por grama de proteína no cartão (R$ 7,50 a barra). Com cupom e Pix, a caixa de 12 sai por R$ 78,52, ou R$ 6,54 a barra e R$ 0,44 por grama. A tabela nutricional é do sabor Chocolate com Avelã; a Paçoquita 720 g sai a R$ 0,60 por grama.",
+          "**Mais proteína por unidade entre estes produtos:** Mukebar 720 g, com 15 g numa barra de 60 g. Na tabela de referência, o sabor Chocolate com Avelã teve o menor custo por grama (R$ 0,50 no cartão, ou R$ 0,44 com cupom e Pix), seguido da Paçoquita 720 g (R$ 0,60) e dos outros sabores de 720 g (R$ 0,85 no cartão, ou R$ 0,74 com cupom e Pix). Como o desconto e a disponibilidade variam por sabor, confira na vitrine quais versões de 720 g estão ativas no dia.",
           "**Menor gasto por unidade entre estes produtos:** Chocowheyfer Sem Cobertura, a R$ 4,49. É um wafer de 25 g com 6 g de proteína, não uma barra do mesmo tamanho da Mukebar.",
           "**Menos açúcar total e calorias por unidade entre os produtos comparados:** Veggie Wafer, de 25 g. Apesar do nome vegetal, contém glúten e pode conter leite.",
           "**Unidade intermediária:** Crush Bar, com 35 g e 10 g de proteína, a R$ 6,59 a unidade e R$ 0,66 por grama; as calorias e o açúcar de cada sabor estão na tabela.",
-          "**Wafer maior, com mais proteína por unidade:** Chocowheyfer Max, com 50 g e 12 g de proteína, a R$ 9,68 a unidade e R$ 0,81 por grama. Os quatro sabores variam em calorias e açúcar, como mostra a tabela."
+          "**Wafer maior, com mais proteína por unidade:** Chocowheyfer Max, com 50 g e 12 g de proteína, a R$ 9,68 a unidade e R$ 0,81 por grama (R$ 8,45 a unidade com cupom e Pix). A [caixa mista de 8 unidades](https://www.lojamaismu.com.br/produtos/chocowheyfer-max-mais-mu-misto-caixa-8-unidades-171uf/) reduz o desembolso inicial para R$ 77,40 no cartão (R$ 69,66 só com o cupom) e traz dois wafers de cada um dos quatro sabores."
         ],
         "postParagraphs": [
-          "No carrinho, toque em Iniciar compra; no checkout, digite MMEMCASACOMCECILIA em Adicionar cupom de desconto e confira a linha Desconto do cupom. O código dá 10% em todo o site, inclusive sobre os preços da Blue Friday, e soma com os 3% do Pix; no Mercado Livre ele não vale. O cashback é programa da própria loja, e o crédito dele não soma com o cupom. As regras estão na página do [cupom Mais Mu](/cupons/mais-mu), e o passo a passo, em [como usar o cupom](/reviews/cupom-mais-mu-como-usar).",
+          "No carrinho, toque em Iniciar compra; no checkout, digite MMEMCASACOMCECILIA em Adicionar cupom de desconto e confira a linha Desconto do cupom. O código dá 10% em todo o site, inclusive sobre preços promocionais, e soma com os 3% do Pix; no Mercado Livre ele não vale. O cashback é programa da própria loja, e o crédito dele não soma com o cupom. As regras estão na página do [cupom Mais Mu](/cupons/mais-mu), e o passo a passo, em [como usar o cupom](/reviews/cupom-mais-mu-como-usar).",
           "Compare a quantidade que pretende comer e as restrições do rótulo. Se há uma restrição alimentar, converse com nutricionista ou médico com a embalagem em mãos.",
-          "Para comparar com outras marcas, veja o [guia de wafer proteico](/reviews/wafer-proteico-qual-escolher) e [barra de proteína: qual escolher](/reviews/barra-de-proteina-qual-escolher)."
+          "Para comparar com outras marcas, veja [BOLD, Bendu ou Mais Mu](/reviews/barra-bold-bendu-ou-mais-mu), o [guia de wafer proteico](/reviews/wafer-proteico-qual-escolher) e [barra de proteína: qual escolher](/reviews/barra-de-proteina-qual-escolher)."
         ],
-        "emphasis": "Para gastar menos por grama de proteína, eu compraria a Mukebar 720 g de Chocolate com Avelã; para gastar menos por unidade, eu iria no Chocowheyfer Sem Cobertura. São critérios diferentes.",
+        "emphasis": "Para ter mais proteína por barra na marca, eu olharia a Mukebar 720 g conferindo o preço do sabor disponível no dia; para gastar menos por unidade, o Chocowheyfer Sem Cobertura; e para provar o wafer de 12 g sem levar 20 unidades, a caixa mista de 8 do Chocowheyfer Max.",
         "links": [
           {
             "label": "Ir para a Mais Mu com o MMEMCASACOMCECILIA",
@@ -151441,6 +151468,9 @@ const reviewsChunk1: unknown[] = [
     "editorialNote": "Dados de tabelas e páginas da loja, sem degustação. Podemos receber comissão pelo cupom.",
     "relatedArticles": [
       {
+        "slug": "barra-bold-bendu-ou-mais-mu"
+      },
+      {
         "slug": "cupom-mais-mu-como-usar"
       },
       {
@@ -151455,11 +151485,11 @@ const reviewsChunk1: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "Leve a Mukebar 720 g de Chocolate com Avelã se você quer mais proteína por unidade com o menor custo por grama.",
-        "Leve o Chocowheyfer Sem Cobertura se você quer o menor preço por unidade."
+        "Leve a Mukebar 720 g se você quer 15 g de proteína por barra, conferindo na vitrine o sabor disponível e o desconto do dia.",
+        "Leve o Chocowheyfer Sem Cobertura se você quer o menor preço por unidade, ou a caixa mista de 8 do Chocowheyfer Max para experimentar o wafer de 12 g sem comprar 20 unidades."
       ],
       "skipIf": [
-        "Passe nos outros sabores da Mukebar 720 g se o custo por grama decide: custam bem mais que a de Chocolate com Avelã.",
+        "Passe nos sabores sem desconto maior da Mukebar 720 g se o custo por grama de proteína decide a compra.",
         "Passe nos wafers se você quer mais proteína por unidade: o Chocowheyfer Max tem 12 g, e a Mukebar, 15 g.",
         "Passe no Veggie Wafer se você procura opção vegetal certificada: a página não mostra selo vegano."
       ]
@@ -202898,7 +202928,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "Whey, Exquenta e barras da Mais Mu pelo rótulo, com o cupom MMEMCASACOMCECILIA de 10% OFF: para quem a marca compensa.",
     "publishedAt": "3 de novembro de 2026",
     "publishedAtISO": "2026-11-03",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-11-30",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/mais-mu/mais-mu-e-boa-capa-v2.webp",
@@ -202993,7 +203023,7 @@ const reviewsChunk1: unknown[] = [
         "postParagraphs": [
           "Conta nossa, com a proteína por dose e a contagem de doses que a loja publica: o pote de 450 g sai de R$ 61,53 a R$ 66,66 por 100 g de proteína, com 13 ou 12 doses conforme o sabor, e a caixa de 15 sachês sai a R$ 79,95. No refil de 900 g de Baunilha, a loja escreve \"cerca de 25 doses\", e a conta sai a R$ 11,20 a dose, sem usar a dose em gramas, que a página não declara. A promoção do dia baixa esses números, e o desconto muda de produto para produto: refaça a conta com o preço da página.",
           "O concentrado é o whey da casa: proteína de soro concentrada, sabor, goma xantana e sucralose, com \"contém lactose\" no texto e leite e soja como alergênicos. Serve para quem quer o whey comum e escolhe pelo sabor, que é onde a marca aposta. Não escolha se você precisa evitar lactose.",
-          "O isolado é a linha Performance, com 22 g por dose. No pote de 450 g é o pó mais caro da marca; no refil de 900 g, que tem 33 porções no rótulo, a dose sai a R$ 10,61 no preço de lista (conta nossa), abaixo da do concentrado de 900 g. A página do Baunilha de 450 g diz \"contém lactose\", e a loja fala só em menos lactose que o concentrado, não em zero. Serve para quem quer mais proteína na dose; não escolha como opção sem lactose.",
+          "O isolado é a linha Performance, com 22 g por dose. No pote de 450 g é o pó mais caro da marca; no refil de 900 g, que tem 33 porções no rótulo, a dose sai a R$ 10,61 no preço de lista (conta nossa), abaixo da do concentrado de 900 g. Nos sabores adoçados lidos, a lista de ingredientes traz mistura de proteína isolada, concentrada e hidrolisada do soro do leite, enquanto o Sem Sabor de 450 g lista proteína isolada e hidrolisada; em ambos os casos, a ficha declara \"contém lactose\", e a loja fala só em menos lactose que o concentrado, não em zero. Serve para quem quer mais proteína na dose; não escolha como opção sem lactose.",
           "A proteína vegetal usa proteína isolada de arroz e de ervilha, com 22 g declarados por dose. Se você precisa evitar leite por alergia, confirme os ingredientes e o aviso de alergênicos do sabor e da embalagem antes de comprar. A origem vegetal da proteína não confirma ausência de contato com leite.",
           "O sabor e o formato certo para cada rotina, com a conta por dose de todos os refis e sachês, estão em [whey Mais Mu: qual sabor e versão escolher](/reviews/whey-mais-mu-qual-escolher)."
         ],
@@ -203143,7 +203173,7 @@ const reviewsChunk1: unknown[] = [
         "postParagraphs": [
           "A Mukebar é a unidade grande e a que mais custa; o Chocowheyfer é o lanche pequeno pelo menor preço, e a Crush Bar e o Max ficam no meio. Nos sabores com tabela, o açúcar adicionado é 0 g e o açúcar total vai de 0,1 g a 3,7 g por unidade; a Mukebar é a que tem mais.",
           "Mukebar e Chocowheyfer dizem CONTÉM GLÚTEN e CONTÉM LACTOSE na página. O snack de parmesão é o único salgado da lista, com \"zero lactose\" no nome, e a proteína dele você confere na embalagem.",
-          "Serve para quem quer o lanche de proteína pronto, na mochila ou na gaveta. Se o que decide é a caloria ou o açúcar, fique no Chocowheyfer; se é a proteína por unidade, na Mukebar. O [guia das barras](/reviews/barra-de-proteina-mais-mu-qual-escolher), com cada sabor, fica nos artigos relacionados."
+          "Serve para quem quer o lanche de proteína pronto, na mochila ou na gaveta. Se o que decide é a caloria ou o açúcar, fique no Chocowheyfer; se é a proteína por unidade, na Mukebar. O [guia das barras](/reviews/barra-de-proteina-mais-mu-qual-escolher) detalha cada sabor, e a comparação de proteína por unidade e lactose entre marcas está em [BOLD, Bendu ou Mais Mu](/reviews/barra-bold-bendu-ou-mais-mu)."
         ],
         "images": [
           {
@@ -203177,7 +203207,7 @@ const reviewsChunk1: unknown[] = [
           "Para lanche de proteína: a Mukebar na unidade grande, o Chocowheyfer na pequena e barata.",
           "Não vale para quem só compra whey depois de ler a tabela nutricional: na maioria dos sabores ela não está publicada.",
           "Não vale para quem precisa evitar lactose: concentrado, isolado e barras declaram que contêm.",
-          "Cupom: o MMEMCASACOMCECILIA dá 10% OFF em todo o site, em todas as formas de pagamento, para conta nova e antiga, e soma com os 3% do Pix. Na Blue Friday, a loja dá uma creatina de 210 g de brinde em qualquer compra, enquanto durar o estoque, sem data de fim; no nosso teste, o cupom entrou sobre os preços da campanha e o brinde seguiu no pedido.",
+          "Cupom: o MMEMCASACOMCECILIA dá 10% OFF em todo o site, em todas as formas de pagamento, para conta nova e antiga, e soma com os 3% do Pix. Nas campanhas, a loja costuma oferecer brindes por faixa de valor, conforme o estoque; o resumo do checkout mostra o que vale no dia, e nos nossos testes o cupom entrou junto com o brinde ativo.",
           "No carrinho, toque em Iniciar compra; no checkout, digite MMEMCASACOMCECILIA em Adicionar cupom de desconto e confira a linha Desconto do cupom antes de pagar.",
           "A loja não acumula cupons: o crédito do cashback, programa da própria loja, não soma com o nosso. O cupom também não vale no [Mercado Livre](https://meli.la/24RjvdP), onde vale o preço do anúncio.",
           "O frete é grátis acima de R$ 299 no Sul, Sudeste e Centro-Oeste e acima de R$ 399 nas outras regiões; abaixo disso, o checkout calcula, depois do cupom. Um pedido perto do mínimo pode perder o frete grátis: olhe o frete com o código aplicado."
@@ -203243,6 +203273,9 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "creatina-mais-mu-e-pura"
+      },
+      {
+        "slug": "barra-bold-bendu-ou-mais-mu"
       }
     ]
   },
@@ -243562,7 +243595,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "Para a primeira compra na Mais Mu, use MMEMCASACOMCECILIA: 10% OFF em todo o site. O mesmo percentual vale para quem já comprou.",
     "publishedAt": "12 de novembro de 2026",
     "publishedAtISO": "2026-11-12",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-30",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/mais-mu/cupom-mais-mu-primeira-compra-capa-v2.webp",
@@ -243589,6 +243622,12 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "mais-mu-e-boa"
+      },
+      {
+        "slug": "mais-mu-e-confiavel"
+      },
+      {
+        "slug": "mais-mu-reclame-aqui-nota-reputacao"
       }
     ],
     "contentSections": [
@@ -243623,10 +243662,10 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Carrinho em oferta: onde entram o código e o Pix",
         "paragraphs": [
-          "O MMEMCASACOMCECILIA entra sobre os preços da campanha. No nosso teste de checkout mais recente, registrado na página do cupom, um carrinho com o whey concentrado baunilha refil de 900 g, a creatina sem sabor refil de 500 g e dois wheys Paçoquita de 450 g fechou com 10% de desconto sobre o subtotal."
+          "O MMEMCASACOMCECILIA entra sobre os preços de campanha. Em um teste de checkout registrado em 23/11/2026, um carrinho com o whey concentrado baunilha refil de 900 g, a creatina sem sabor refil de 500 g e dois wheys Paçoquita de 450 g fechou com 10% de desconto sobre o subtotal."
         ],
         "comparisonTable": {
-          "caption": "Carrinho com um whey, uma creatina e dois wheys Paçoquita, nos preços do cartão da Blue Friday: valores do teste no checkout, antes do Pix e do frete.",
+          "caption": "Carrinho com um whey, uma creatina e dois wheys Paçoquita, nos preços do cartão naquele teste de checkout, antes do Pix e do frete.",
           "headers": [
             "Etapa",
             "Valor"
@@ -243647,7 +243686,7 @@ const reviewsChunk1: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Os 10% entraram sobre o subtotal inteiro, e a creatina de 210 g que a loja dá de brinde na Blue Friday seguiu no pedido. O código soma também com o desconto de 3% do Pix: escolha o Pix no pagamento e confira o total."
+          "Os 10% entraram sobre o subtotal inteiro, e o brinde promocional que a loja oferecia naquela data seguiu no pedido sem custo. Nas campanhas, os brindes costumam mudar por faixa de valor e estoque, então confira no resumo do checkout o que está valendo no dia. O código soma também com o desconto de 3% do Pix: escolha o Pix no pagamento e confira o total."
         ],
         "images": [
           {
@@ -255009,6 +255048,9 @@ const reviewsChunk1: unknown[] = [
         "slug": "barra-de-proteina-mais-mu-qual-escolher"
       },
       {
+        "slug": "barra-bold-bendu-ou-mais-mu"
+      },
+      {
         "slug": "snacks-dr-peanut-qual-escolher"
       },
       {
@@ -255626,6 +255668,9 @@ const reviewsChunk1: unknown[] = [
     "relatedArticles": [
       {
         "slug": "barra-de-proteina-mais-mu-qual-escolher"
+      },
+      {
+        "slug": "barra-bold-bendu-ou-mais-mu"
       },
       {
         "slug": "snacks-dr-peanut-qual-escolher"
@@ -336651,7 +336696,7 @@ const reviewsChunk2: unknown[] = [
     "description": "Creatina Mais Mu pelo rótulo: o que o nome 100% Pura cobre, o que a loja diz sobre Creapure e laudo, como tomar e quanto custa a dose em pote e refil, com o cupom.",
     "publishedAt": "23 de novembro de 2026",
     "publishedAtISO": "2026-11-23",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-11-30",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/mais-mu/creatina-mais-mu-e-pura-hero-pt-v2.webp",
@@ -336697,6 +336742,14 @@ const reviewsChunk2: unknown[] = [
               "creatina monohidratada; aromatizante sintético idêntico ao natural; curcumina e extrato de urucum; ácido cítrico; estévia"
             ],
             [
+              "[Azedinha Morango, pote de 210 g](https://www.lojamaismu.com.br/produtos/creatina-azedinha-morango-210g-13g7n/)",
+              "creatina monohidratada; ácido cítrico; aroma idêntico ao natural de morango; corante natural beterraba; estévia"
+            ],
+            [
+              "[Lilith Maçã Verde, pote de 210 g](https://www.lojamaismu.com.br/produtos/creatina-lilith-maca-verde-210g-18rnm/)",
+              "creatina monohidratada; ácido cítrico; aroma idêntico ao natural de maçã verde; estévia; corantes artificiais amarelo tartrazina e azul brilhante FCF"
+            ],
+            [
               "[Refil Sem Sabor, 500 g](https://www.lojamaismu.com.br/produtos/creatina-refil-sem-sabor-500g/)",
               "só creatina monohidratada"
             ],
@@ -336708,7 +336761,7 @@ const reviewsChunk2: unknown[] = [
           "caption": "Ingredientes como a loja informa em cada página."
         },
         "postParagraphs": [
-          "Quem quer só creatina escolhe o sem sabor, porque nos de sabor o ácido cítrico, o aroma e a estévia entram na lista. A cor do Tropical e do Manga vem de curcumina e extrato de urucum, e a da Melancia, de beterraba.",
+          "Quem quer só creatina escolhe o sem sabor, porque nos de sabor o ácido cítrico, o aroma e a estévia entram na lista. A cor do Tropical e do Manga vem de curcumina e extrato de urucum; a da Melancia e do Azedinha Morango, de beterraba; já o Lilith Maçã Verde declara corantes artificiais amarelo tartrazina e azul brilhante FCF.",
           "Os alergênicos são os mesmos nos de sabor e no sem sabor: a página diz que pode conter amendoim, avelãs, castanha-de-caju, nozes, leite, soja e ovos, e que não contém glúten."
         ],
         "images": [
@@ -336746,7 +336799,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto custa a dose: pote, refil e sabor",
         "paragraphs": [
-          "Preço de lista do site, com a conta por dose de 3 g de creatina. Em campanha, a loja baixa o preço, e vale conferir o valor no carrinho. As quatro creatinas de sabor do pote custam o mesmo e trazem 60 doses de 3,5 g; o refil sem sabor traz 167 doses, como a embalagem declara, e o de melancia, 143."
+          "Preço de lista do site, com a conta por dose de 3 g de creatina. Em campanha, a loja baixa o preço, e vale conferir o valor no carrinho. Os seis sabores em pote de 210 g custam o mesmo no preço de lista e trazem 60 doses de 3,5 g; o refil sem sabor traz 167 doses, como a embalagem declara, e o de melancia, 143."
         ],
         "comparisonTable": {
           "headers": [
@@ -336765,7 +336818,7 @@ const reviewsChunk2: unknown[] = [
               "R$ 1,19"
             ],
             [
-              "[Limonada, pote de 210 g](https://www.lojamaismu.com.br/produtos/creatina-limonada-210g/)",
+              "Potes com sabor, 210 g: [Limonada](https://www.lojamaismu.com.br/produtos/creatina-limonada-210g/), Tropical, Melancia, Manga, [Azedinha Morango](https://www.lojamaismu.com.br/produtos/creatina-azedinha-morango-210g-13g7n/) e [Lilith Maçã Verde](https://www.lojamaismu.com.br/produtos/creatina-lilith-maca-verde-210g-18rnm/)",
               "60",
               "R$ 89,99",
               "R$ 1,50",
@@ -336862,6 +336915,9 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "mais-mu-e-boa"
+      },
+      {
+        "slug": "cupom-mais-mu-como-usar"
       },
       {
         "slug": "creatina-com-sabor-qual-escolher"

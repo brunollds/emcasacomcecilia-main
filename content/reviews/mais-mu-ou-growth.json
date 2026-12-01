@@ -17,7 +17,7 @@
   "metaDescription": "O cupom MMEMCASACOMCECILIA dá 10% OFF na Mais Mu. Mais Mu ou Growth: whey e creatina por 100 g, com preço no cartão, no Pix e com cupom.",
   "publishedAt": "21 de outubro de 2026",
   "publishedAtISO": "2026-10-21",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-30",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/mais-mu/mais-mu-ou-growth-capa-v2.webp",
@@ -236,8 +236,8 @@
       "heading": "Mais Mu ou Growth: qual eu compraria?",
       "emphasis": "Para gastar menos por grama de proteína no isolado e por grama de creatina, eu compraria na Mais Mu com o cupom; no concentrado, a diferença é de centavos, e eu iria na loja que fechar o menor total com frete.",
       "bullets": [
-        "Quer o menor preço por 100 g de proteína no concentrado: a Growth de 1 kg, a R$ 26,34 no Pix, ou o [refil de 1,8 kg da Mais Mu](https://www.lojamaismu.com.br/produtos/whey-protein-concentrado-mais-mu-baunilha-refil-18kg-e95c1/), a R$ 26,19 com cupom e Pix, pelo peso (conta nossa; a loja não publica a contagem).",
-        "Quer isolado pelo menor preço: o [refil de 900 g da Mais Mu](https://www.lojamaismu.com.br/produtos/whey-protein-isolado-baunilha-refil-900g/), a R$ 25,25 com cupom e Pix, contra R$ 39,27 da Growth no Pix.",
+        "Quer o menor preço por 100 g de proteína no concentrado: a Growth de 1 kg, a R$ 26,34 no Pix, ou, quando disponível na vitrine, o [refil de 1,8 kg da Mais Mu](https://www.lojamaismu.com.br/produtos/whey-protein-concentrado-mais-mu-baunilha-refil-18kg-e95c1/), a R$ 26,19 com cupom e Pix pelo peso (conta nossa; nos refis de 900 g com contagem publicada, o de [Chocolate](https://www.lojamaismu.com.br/produtos/whey-concentrado-chocolate-refil-900g/) sai a R$ 34,54 com cupom e Pix).",
+        "Quer isolado pelo menor preço: quando em estoque, o [refil de 900 g da Mais Mu](https://www.lojamaismu.com.br/produtos/whey-protein-isolado-baunilha-refil-900g/) sai a R$ 25,25 com cupom e Pix, contra R$ 39,27 da Growth no Pix (no pote de 450 g da Mais Mu, a R$ 51,13 no cartão, a Growth leva vantagem).",
         "Quer creatina sem sabor: o [refil de 500 g da Mais Mu](https://www.lojamaismu.com.br/produtos/creatina-refil-sem-sabor-500g/), a R$ 13,08 por 100 g com cupom e Pix.",
         "Quer mais proteína em cada dose de whey: a Growth, com 23 g no concentrado e 27 g no isolado.",
         "Quer creatina com sabor: a [creatina limonada de 210 g](https://www.lojamaismu.com.br/produtos/creatina-limonada-210g/) ou a [creatina refil melancia de 500 g](https://www.lojamaismu.com.br/produtos/creatina-performance-refil-melancia-500g/) da Mais Mu, a R$ 32,49 e a R$ 17,48 por 100 g de creatina no cartão.",
@@ -245,7 +245,7 @@
       ],
       "postParagraphs": [
         "No carrinho, toque em Iniciar compra; no checkout, digite MMEMCASACOMCECILIA em Adicionar cupom de desconto e confira a linha Desconto do cupom. O cupom dá 10% em todas as formas de pagamento e soma com os 3% do Pix; a Growth não tem cupom neste site.",
-        "Na Blue Friday, a loja dá uma creatina de pote 210 g na compra de qualquer produto, enquanto durar o estoque; no nosso teste, o cupom entrou sobre os preços da campanha e o brinde seguiu no pedido. O cashback é programa da própria loja, e o crédito dele não soma com o cupom. Dúvida sobre dose ou sobre suplemento: fale antes com um médico ou um nutricionista. A comparação com a Dux está em [Mais Mu ou Dux](/reviews/mais-mu-ou-dux)."
+        "Nas campanhas, a loja costuma dar brindes por faixa de valor, conforme o estoque; o resumo do checkout mostra o que vale no dia, e nos nossos testes o cupom entrou junto com o brinde ativo. O cashback é programa da própria loja, e o crédito dele não soma com o cupom. Dúvida sobre dose ou sobre suplemento: fale antes com um médico ou um nutricionista. A leitura dedicada da creatina da marca está em [Creatina Mais Mu é pura?](/reviews/creatina-mais-mu-e-pura), e a comparação com a Dux está em [Mais Mu ou Dux](/reviews/mais-mu-ou-dux)."
       ],
       "links": [
         {
@@ -297,6 +297,9 @@
   "relatedArticles": [
     {
       "slug": "mais-mu-ou-dux"
+    },
+    {
+      "slug": "creatina-mais-mu-e-pura"
     },
     {
       "slug": "black-friday-mais-mu"

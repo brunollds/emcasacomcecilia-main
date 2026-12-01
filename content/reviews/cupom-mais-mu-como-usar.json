@@ -17,7 +17,7 @@
   "metaDescription": "Passo a passo para aplicar o MMEMCASACOMCECILIA no checkout da Mais Mu: 10% OFF em todo o site, soma com o Pix e não vale no Mercado Livre.",
   "publishedAt": "20 de outubro de 2026",
   "publishedAtISO": "2026-10-20",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-30",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/mais-mu/cupom-mais-mu-como-usar-capa-v2.webp",
@@ -96,7 +96,7 @@
     {
       "heading": "O que o cupom fez no nosso teste",
       "paragraphs": [
-        "No teste mais recente, feito no checkout sem finalizar a compra e sem dados pessoais, o carrinho tinha o whey concentrado baunilha refil de 900 g (R$ 209,25), a creatina sem sabor refil de 500 g (R$ 74,90) e dois wheys Paçoquita de 450 g (R$ 271,98 os dois). Os preços são os do cartão na Blue Friday."
+        "No teste de checkout de 30/11/2026, feito no CEP 01310-100 sem finalizar a compra e sem dados pessoais, montamos uma sacola na Blue Friday com o Whey Concentrado Paçoquita de 450 g (R$ 135,99), o Exquenta Amora e Melancia de 500 g (R$ 71,99) e dois potes de Creatina 100% Pura sem sabor de 200 g (R$ 116,98 os dois), cruzando a faixa de R$ 299 depois do desconto."
       ],
       "comparisonTable": {
         "headers": [
@@ -106,26 +106,30 @@
         "rows": [
           [
             "Subtotal antes do cupom",
-            "R$ 556,13"
+            "R$ 324,96"
           ],
           [
-            "Desconto do cupom",
-            "- R$ 55,61"
+            "Desconto do cupom (10%)",
+            "- R$ 32,50"
+          ],
+          [
+            "Custo de frete (campanha no CEP testado)",
+            "Grátis"
           ],
           [
             "Total depois do cupom",
-            "R$ 500,52"
+            "R$ 292,46"
           ]
         ]
       },
       "postParagraphs": [
-        "Os 10% entraram sobre os preços da campanha, e a creatina de 210 g que a loja dá de brinde na Blue Friday seguiu no pedido, sem custo. As imagens do passo a passo são de um teste anterior, com outro carrinho. Confira a linha do desconto no seu."
+        "Os 10% entraram sobre todos os preços promocionais, o envio econômico seguiu grátis para o CEP testado e a garrafa de brinde da campanha continuou no resumo do pedido. Em um segundo carrinho na mesma leitura, com cinco categorias em oferta (acrescentando a caixa mista de 8 Chocowheyfers Max e o snack de parmesão), o subtotal de R$ 357,36 caiu R$ 35,74 e fechou em R$ 321,62. As capturas numeradas acima mostram a tela do campo de cupom em um teste anterior; confira sempre a linha Desconto do cupom no seu pedido."
       ],
       "images": [
         {
           "src": "/images/reviews/mais-mu/mais-mu-ou-growth-creatina.webp",
           "alt": "Creatina Mais Mu sem sabor, em pote de 200 g e em refil de 500 g, em foto oficial da marca",
-          "caption": "A creatina sem sabor da Mais Mu, em pote de 200 g e refil de 500 g, usada no teste.",
+          "caption": "A creatina sem sabor da Mais Mu, em pote de 200 g e refil de 500 g, testada no checkout.",
           "objectFit": "contain",
           "aspectRatio": 1.7778,
           "href": "https://www.lojamaismu.com.br/produtos/creatina-refil-sem-sabor-500g/"
@@ -135,7 +139,7 @@
     {
       "heading": "Frete grátis com o cupom",
       "paragraphs": [
-        "O frete grátis depende da região, e o cupom reduz o total do pedido. Estes são os valores da faixa do topo do site:"
+        "O piso regular de frete grátis depende da região, e o cupom reduz o valor do pedido. Estes são os valores publicados na faixa do topo do site:"
       ],
       "comparisonTable": {
         "headers": [
@@ -154,7 +158,7 @@
         ]
       },
       "postParagraphs": [
-        "Abaixo desse valor, o frete é calculado no checkout. Se o seu pedido estiver perto do mínimo, confira o frete no checkout, depois de aplicar o código, antes de pagar."
+        "Fora de ações específicas de entrega, o frete abaixo desse piso é calculado no checkout. Na sacola de R$ 324,96 que caiu para R$ 292,46 na Blue Friday, o envio seguiu grátis no CEP testado por causa de uma oferta ativa da campanha nos produtos, e os banners também anunciavam faixas de brinde acima de R$ 299 e de R$ 399 conforme o estoque. Como essa isenção abaixo de R$ 299 veio da campanha e a base de cálculo geral dos brindes ainda precisa ser confirmada para outros cenários, confira sempre o frete e o brinde no resumo depois de aplicar o código."
       ]
     },
     {
@@ -170,7 +174,7 @@
       "emphasis": "Para comprar na Mais Mu gastando menos, eu iria no site oficial, aplicaria o MMEMCASACOMCECILIA no checkout e conferiria a linha Desconto do cupom antes de pagar.",
       "paragraphs": [
         "Se você já ia comprar na Mais Mu, o cupom vale: 10% em todo o site, em todas as formas de pagamento, sobre os preços da campanha, e soma com o Pix. Antes de pagar, confira a linha do desconto e, se o pedido estiver perto do mínimo do frete grátis da sua região, o total depois do cupom.",
-        "Quer escolher o que levar para o carrinho? Veja o [guia da Black Friday da Mais Mu](/reviews/black-friday-mais-mu) e a análise [Mais Mu é boa?](/reviews/mais-mu-e-boa)."
+        "Quer escolher o que levar para o carrinho ou vai fazer o primeiro pedido? Veja o guia de [primeira compra na Mais Mu](/reviews/cupom-mais-mu-primeira-compra), o [guia da Black Friday da Mais Mu](/reviews/black-friday-mais-mu), a análise [Mais Mu é boa?](/reviews/mais-mu-e-boa) e o guia da [creatina da Mais Mu](/reviews/creatina-mais-mu-e-pura)."
       ],
       "links": [
         {
@@ -211,16 +215,19 @@
   "editorialNote": "Cupom testado no checkout oficial. Podemos receber comissão pelo cupom.",
   "relatedArticles": [
     {
+      "slug": "cupom-mais-mu-primeira-compra"
+    },
+    {
       "slug": "black-friday-mais-mu"
     },
     {
       "slug": "mais-mu-e-boa"
     },
     {
-      "slug": "cupom-mais-mu-primeira-compra"
+      "slug": "creatina-mais-mu-e-pura"
     },
     {
-      "slug": "whey-mais-mu-qual-escolher"
+      "slug": "mais-mu-e-confiavel"
     }
   ],
   "decision": {

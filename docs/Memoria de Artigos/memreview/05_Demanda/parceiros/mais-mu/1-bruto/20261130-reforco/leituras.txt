@@ -1,0 +1,84 @@
+# Leituras Brutas — Reforço Mais Mu (`slug: mais-mu`, `MMEMCASACOMCECILIA`, `10% OFF`)
+Data da coleta: 30/11/2026 a 01/12/2026 (00h15 BRT)
+
+## 1. Vitrine, Campanha, Catálogo e Rótulos (`https://www.lojamaismu.com.br/`)
+- Faixa superior fixa (lida em 30/11 e 01/12):
+  - Slide 1: "FRETE GRÁTIS acima de R$299 para Sul, Sudeste e CO e R$399 outras Regiões"
+  - Slide 2: "3X SEM JUROS NO CARTÃO"
+- Carrossel principal da home (Blue Friday ativa em 30/11 e 01/12, sem data de encerramento publicada):
+  - Slide 1: "A BLUE FRIDAY MAIS ESPERADA CHEGOU! GARANTA SEUS FAVORITOS COM ATÉ 60% OFF"
+  - Slide 2: "BLUE FRIDAY — GANHE UMA GARRAFA NAS COMPRAS ACIMA DE R$ 299 (*Promoção válida para compras a partir de R$299. Brinde disponível conforme durarem os estoques.)"
+  - Slide 3: "BLUE FRIDAY — GANHE POTE +MU E UMA CAIXA DE CHOCOWHEYFER NAS COMPRAS ACIMA DE R$ 399 (*Promoção válida para compras acima de R$399,00. Displays de sabores sortidos, disponível conforme durarem os estoques.)"
+  - Slide 4: "EXQUENTA: O PRÉ-TREINO QUE TRANSFORMA SUA ROTINA"
+  - Slide 5: "LANÇAMENTO — CHOCOWHEYFER MAX: MAIS PROTEÍNA, MAIS CROCANTE, MAIS GOSTOSO."
+- Nota histórica: a promoção de 23/11 ("Compre qualquer produto e ganhe uma Creatina pote 210 g") deixou de aparecer na vitrine e no checkout.
+- Contagem pública do catálogo em 30/11 (109 SKUs em 10 páginas):
+  - Hey Mu: 0 itens no catálogo (busca retorna vazia).
+  - Bebidas prontas / garrafinhas / +Mu Pronto: 0 itens avulsos no catálogo.
+  - Lançamentos confirmados com estoque e ficha ativa:
+    1) Chocowheyfer Max Mais Mu - Misto - Caixa 8 Unidades (`/produtos/chocowheyfer-max-mais-mu-misto-caixa-8-unidades-171uf/`): 400 g (8 x 50 g; 2 Chocolate, 2 Cookies'n Cream, 2 Morango, 2 Doce de Leite), 12 g de proteína por unidade, R$ 77,40 no cartão (-25% de R$ 103,20) / R$ 75,08 no Pix (R$ 9,68/un. sem cupom; R$ 8,71/un. com cupom = mesmo preço unitário da caixa de 20 un.).
+    2) Creatina 100% Pura Mais Mu Performance - Azedinha Morango - Pote 210g (`/produtos/creatina-azedinha-morango-210g-13g7n/`): R$ 89,99 de lista, R$ 58,49 no cartão (-35%), R$ 56,74 no Pix; 60 porções de 3,5 g = 3000 mg de creatina monohidratada; ingredientes: creatina monohidratada, acidulante ácido cítrico, aroma idêntico ao natural de morango, corante natural beterraba e edulcorante glicosídeos de esteviol (estévia); não contém glúten.
+    3) Creatina 100% Pura Mais Mu Performance - Lilith Maçã Verde - Pote 210g (`/produtos/creatina-lilith-maca-verde-210g-18rnm/`): R$ 89,99 de lista, R$ 58,49 no cartão (-35%), R$ 56,74 no Pix; 60 porções de 3,5 g = 3000 mg de creatina monohidratada; ingredientes: creatina monohidratada, acidulante ácido cítrico, aroma idêntico ao natural de maçã verde, edulcorante glicosídeos de esteviol (estévia) e corantes artificiais amarelo tartrazina e azul brilhante FCF; não contém glúten.
+  - Alteração relevante de preço na Blue Friday em 30/11:
+    - Exquenta Amora e Melancia 500 g (`/produtos/exquenta-amora-e-melancia-500g/`): caiu de R$ 89,99 (23/11) para R$ 71,99 no cartão (-60% de R$ 179,99) / R$ 69,83 no Pix (com cupom 10%, R$ 64,79 no cartão = R$ 2,59 por dose de 20 g). Pink Lemonade 500 g e Manga 500 g seguiam a R$ 89,99 (-50%); Tropical, Azedinha Morango e Lilith Maçã Verde 500 g a R$ 125,99 (-30%); potes de 300 g a R$ 96,75 (-25%).
+  - Itens sem estoque na leitura de 30/11 (registrados apenas para o guia sazonal e memória interna, sem datar nos guias perenes):
+    - Whey Concentrado Refil 1,8 kg (todos os sabores esgotados em 30/11).
+    - Whey Isolado Refil 900 g (Baunilha e Brownie esgotados em 30/11; disponíveis no pote de 450 g Sem Sabor e Morango a R$ 179,99).
+    - Proteína Vegetal Refil 900 g (esgotada em 30/11; disponível no pote de 450 g Caramel Macchiato a R$ 107,99).
+    - Mukebar 720 g Chocolate com Avelã e Paçoquita (esgotadas em 30/11; disponíveis Chocolate Crocante, Chocolate Duo, Chocolate com Coco e Cookies'n Cream a R$ 152,90 a caixa de 12, além de Mukebar Paçoquita 40 g caixa de 12 a R$ 131,75).
+    - Exquenta Sem Cafeína Tropical 450 g e Nitrato Laranja e Acerola 450 g (esgotados em 30/11; Sem Cafeína 500 g Pink Lemonade e Amora e Melancia apareciam como "Preço sob Consulta").
+  - Composição verificada nas fichas do Whey Isolado (01/12):
+    - Sabores adoçados (`Baunilha 450 g`, `Morango 450 g` e `Baunilha refil 900 g`): lista de ingredientes publicada na página traz mistura das três proteínas do soro do leite (proteína isolada, proteína concentrada e proteína hidrolisada do soro do leite), aromas, goma xantana, sucralose e lecitina de soja; aviso: "CONTÉM DERIVADOS DE LEITE E SOJA", "CONTÉM LACTOSE", "NÃO CONTÉM GLÚTEN".
+    - `Sem Sabor pote 450 g` (`/produtos/whey-isolado-sem-sabor-pote-450g/`): lista de ingredientes traz apenas proteína isolada do soro do leite, proteína hidrolisada do soro do leite e emulsificante lecitina de soja (sem concentrada, sem aromas e sem edulcorantes); aviso: "CONTÉM DERIVADOS DE LEITE E SOJA", "CONTÉM LACTOSE", "NÃO CONTÉM GLÚTEN".
+
+## 2. Testes de Checkout (`MMEMCASACOMCECILIA`, CEP público `01310-100`, sem dados pessoais; carrinho esvaziado a 0 ao final)
+- Teste A (multicategoria, 5 itens em oferta):
+  - Whey Concentrado Paçoquita 450 g (R$ 135,99) + Exquenta Amora e Melancia 500 g (R$ 71,99) + Creatina Sem Sabor 200 g (R$ 58,49) + Chocowheyfer Max Misto 8 un. (R$ 77,40) + Snack Proteico Parmesão avulso (R$ 13,49) + Garrafa Corrida Brinde (Grátis).
+  - Subtotal: R$ 357,36 -> Desconto do cupom (`MMEMCASACOMCECILIA`): - R$ 35,74 (10,00%) -> Frete Mandaê Econômico: Grátis -> Total: R$ 321,62 (brinde Garrafa Corrida mantido).
+- Teste B (cruzando abaixo de R$ 299 após o cupom):
+  - Whey Concentrado Paçoquita 450 g (R$ 135,99) + Exquenta Amora e Melancia 500 g (R$ 71,99) + 2x Creatina Sem Sabor 200 g (R$ 116,98) + Garrafa Corrida Brinde (Grátis).
+  - Subtotal: R$ 324,96 -> Desconto do cupom (`MMEMCASACOMCECILIA`): - R$ 32,50 (10,00%) -> Total: R$ 292,46.
+  - Frete Mandaê Econômico permaneceu Grátis (de R$ 14,09 riscado) por oferta ativa de frete grátis nos produtos durante a campanha (piso regular da faixa do topo segue R$ 299 para Sul/Sudeste/CO e R$ 399 para Norte/Nordeste).
+  - A `Garrafa Corrida Brinde x 1 (Grátis)` permaneceu no pedido mesmo com o total líquido caindo para R$ 292,46; a base geral dos brindes fora desse teste segue a reconfirmar.
+  - Nenhum aviso ou linha de geração de cashback apareceu no resumo do checkout em 30/11.
+
+## 3. Cashback, Páginas Institucionais e Atendimento
+- `/apps/pulse-b-mu/cashback` e `/pulseb-cashback/` (listada no `/sitemap.xml` com lastmod `2026-10-15`) retornam HTTP 404 ("Erro - 404").
+- `/contato/` redireciona diretamente para `https://www.lojamaismu.com.br/faq/`, sem formulário de contato. O canal público de atendimento indicado no `/faq/` e no rodapé é o e-mail `fala.ai@maismu.com.br`.
+- Varredura completa em `/faq/`, `/politica-de-privacidade/`, `/quem-somos/` e `/sitemap.xml` (01/12): zero ocorrências de "90 dias", "R$ 200" ou percentual fixo de cashback.
+- Texto público literal em `https://www.lojamaismu.com.br/faq/`:
+  - "Como usar meu cashback em um novo pedido? Após concluir uma compra, você receberá um e-mail com o código do seu cashback e as condições para utilizá-lo. Quando for fazer um novo pedido, basta inserir esse código no campo 'Cupom de Desconto' no carrinho para aproveitar o benefício!"
+  - "Posso usar o cashback junto com o cupom de desconto? Não é possível usar o cashback e um cupom de desconto ao mesmo tempo, pois ambos são inseridos no mesmo campo do checkout. Mas você pode escolher aquele que trouxer a melhor vantagem para o seu pedido!"
+
+## 4. Reclame Aqui (`https://www.reclameaqui.com.br/empresa/mais-mu/`, conferido em 30/11 e reconferido em 01/12 às 00h15 BRT)
+- Janela de 6 meses ainda em `01/05/2026 até 31/10/2026` (não virou para `01/06–30/11`):
+  - Reputação: Boa 7,1/10 | 109 reclamações | 95,4% respondidas | 0 aguardando | 55 avaliadas | 78,2% resolvidas | 56,4% voltariam | nota média 5,76 | tempo médio 25 dias e 23 horas.
+  - 12 meses (`01/11/2025 a 31/10/2026`): Boa 7,4/10 (299 reclamações, 98,3% respondidas, 78,0% resolvidas, 60,7% voltariam, nota 6,07, 17 dias e 13 horas).
+  - Geral: Boa 7,7/10 (778 reclamações).
+  - Avaliações de compra (RA Reviews): 4,8/5 em 535 avaliações verificadas nos últimos 6 meses.
+
+## 5. GSC, Bing Webmaster Tools, Trends, Autocomplete, SERP e Meta Ads (`30/11/2026`)
+- GSC (`Página: +mais-mu`, 28 dias): 11 cliques, 1.893 impressões, CTR 0,6%, posição média 7,0:
+  - `/reviews/black-friday-mais-mu`: 3 cliques, 168 imp, pos 4,5 (7d: 2 cliques, 89 imp, pos 4,1).
+  - `/reviews/mais-mu-ou-dux`: 2 cliques, 121 imp, pos 4,2.
+  - `/cupons/mais-mu`: 1 clique, 549 imp, pos 8,8 (7d: 185 imp, pos 8,9).
+  - `/reviews/mais-mu-e-boa`: 1 clique, 222 imp, pos 8,1.
+  - `/reviews/barra-de-proteina-mais-mu-qual-escolher`: 1 clique, 171 imp, pos 6,7.
+  - `/reviews/mais-mu-reclame-aqui-nota-reputacao`: 1 clique, 171 imp, pos 6,9.
+  - `/reviews/pre-treino-exquenta-mais-mu-e-bom`: 1 clique, 144 imp, pos 4,8.
+  - `/reviews/whey-mais-mu-qual-escolher`: 1 clique, 130 imp, pos 6,8.
+  - `/reviews/mais-mu-ou-growth`: 0 cliques, 83 imp, pos 6,2.
+  - `/reviews/cupom-mais-mu-como-usar`: 0 cliques, 57 imp, pos 10,8.
+  - `/reviews/mais-mu-e-confiavel`: 0 cliques, 51 imp, pos 8,1.
+  - `/reviews/cupom-mais-mu-primeira-compra`: 0 cliques, 15 imp, pos 16,3.
+  - `/reviews/creatina-mais-mu-e-pura`: 0 cliques, 9 imp, pos 6,9 (publicada em 23/11, já indexada).
+- GSC consulta exata `!cupom mais mu` (28 dias: 0 cliques, 118 imp, pos 10,5):
+  - `/cupons/mais-mu`: 105 imp, pos 10,8 (7d: 40 imp, pos 9,8).
+  - `/reviews/cupom-mais-mu-como-usar`: 16 imp, pos 9,8 (7d: 3 imp, pos 9,0).
+  - `/reviews/cupom-mais-mu-primeira-compra`: 6 imp, pos 22,3 (7d: 1 imp, pos 11,0).
+  - `/reviews/black-friday-mais-mu`: 1 imp, pos 19,0.
+- Bing Webmaster Tools (30 D):
+  - Search Performance (`mais-mu` / `mais mu`): 0 cliques, 0 impressões; URL Inspection mostra `/cupons/mais-mu` indexada (último crawl 23/11) e os reviews descobertos em fila.
+  - AI Performance (Microsoft Copilot, 30 D): `/reviews/pre-treino-exquenta-mais-mu-e-bom` soma 7 citações no Copilot (`exquenta mais mu e bom`, `exquenta pré treino mais mu como tomar`, `pre treino +mu como tomar`).
+- Google Trends (BR, 90d, ancorado em `mais mu` = média 56): `whey mais mu` média 4 (pico 39), `creatina mais mu` média 1, `mukebar` <1, `chocowheyfer` <1; `hey mu` média 2, `proteina vegetal mais mu` <1.
+- Meta Ads Library (`Mais Mu`, BR, anúncios ativos em 30/11): ~240 resultados ativos, criativos de Blue Friday, Exquenta e parcerias de conteúdo sem códigos de cupom exibidos nos textos visíveis.
