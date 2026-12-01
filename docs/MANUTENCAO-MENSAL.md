@@ -57,10 +57,9 @@ depende do tipo:
     nosso, não regra de SEO.
   - **Última conferência das condições:** `lastVerified`, que pode vir da página da loja, do painel
     do programa ou de um aviso da marca, sem checkout. Ela alimenta o "verificado em" do `llms.txt`
-    e só avança com uma conferência real. Nunca é anterior ao `testedAt`.
-  - **Atualização editorial da página:** `getCouponPageUpdatedAt` considera a última conferência
-    e a data da revisão editorial registrada no cadastro. A data mais recente aparece na página,
-    no `dateModified` e no `<lastmod>` do sitemap.
+    e só avança com uma conferência real. Nunca é anterior ao `testedAt`. É também a data da
+    página: o "Conferido em", o `dateModified` e o `<lastmod>` do sitemap saem dela, sem piso fixo,
+    para a página não parecer conferida num dia em que não foi.
   - A `metaDescription` não leva a data do teste (o `test:coupon-offer-modes` barra "testado em
     <data>"): abre com "Cupom <Loja>:", o percentual e o código.
 - **De ciclo (têm data de término real):** `dolce-gusto` e `nestle-nutre` (ambos `CECI`). Em
