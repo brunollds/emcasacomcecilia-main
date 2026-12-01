@@ -67,6 +67,61 @@
           "promocao-insider-selecao-com-cupom": "Seleção da Cecília"
         }
       }
+    },
+    {
+      "id": "natal-2026",
+      "hub": "natal",
+      "title": "Natal",
+      "titleOf": "do Natal",
+      "theme": "laranja",
+      "dayAt": "2026-12-25T00:00:00-03:00",
+      "startsAt": "2026-12-01T00:00:00-03:00",
+      "endsAt": "2026-12-26T00:00:00-03:00",
+      "description": "Ideias de presente, amigo secreto, mesa posta, ceia e looks das lojas parceiras, com os códigos testados de cada uma.",
+      "articleSlugs": [
+        "presente-de-natal-insider-kits-gift-card",
+        "presente-de-natal-para-casa-moveis",
+        "cozinha-infantil-madeira-colaedecora",
+        "mesa-posta-natal-o-que-precisa-quanto-custa",
+        "presente-de-natal-para-pai-poltrona-do-papai",
+        "presente-natal-bagaggio",
+        "kit-skincare-presente-simple-organic",
+        "look-natal-reveillon-2026-clea-store",
+        "panetone-belive-e-bom",
+        "presente-amigo-secreto-masculino",
+        "presente-natal-quem-treina",
+        "presente-natal-quem-gosta-de-cozinhar",
+        "gift-card-insider-como-funciona-cupom",
+        "garrafa-termica-qual-escolher-parceiras",
+        "le-creuset-travessa-qual-escolher"
+      ]
+    },
+    {
+      "id": "reveillon-2027",
+      "hub": "reveillon",
+      "title": "Réveillon",
+      "titleOf": "do Réveillon",
+      "theme": "amarelo",
+      "dayAt": "2026-12-31T00:00:00-03:00",
+      "startsAt": "2026-12-26T00:00:00-03:00",
+      "endsAt": "2027-01-02T00:00:00-03:00",
+      "description": "Looks de Ano Novo, praia e viagem, beleza luminosa e mesa posta para a virada, com os códigos e indicações das lojas parceiras.",
+      "articleSlugs": [
+        "look-natal-reveillon-2026-clea-store",
+        "mala-de-bordo-bagaggio-qual-compensa",
+        "autobronzeador-skelt-qual-escolher",
+        "mesa-posta-ano-novo-o-que-precisa-quanto-custa",
+        "vestido-de-festa-shein",
+        "alfaiataria-verao-clea-store",
+        "sutia-para-decote-profundo-costas-abertas",
+        "iluminador-corporal-skelt-como-usar",
+        "pinkcheeks-glow-booster-pure-gold-ou-rose-gold",
+        "camiseta-que-nao-amassa",
+        "calca-para-viagem-de-aviao",
+        "sandalia-linus-baw",
+        "starlink-viagem-roam-planos-como-funciona",
+        "taca-base-esfera-e-tacas-coloridas"
+      ]
     }
   ]
 }

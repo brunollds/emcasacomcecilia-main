@@ -217,7 +217,7 @@ for (const locale of LOCALE_HOME_LOCALES) {
   assert.doesNotMatch(text, /guia d|Mostrar todos os|faltam|lojas parceiras|Black Friday 2026 das/, `${locale}: texto em português na seção`);
 }
 // Outra edição (outra data ou outro ano) sem textos nos idiomas não aparece fora do PT.
-const otherEdition = { events: homeEventsConfig.events.map((item) => (item === boostedEvent ? { ...item, id: 'natal-2026' } : item)) };
+const otherEdition = { events: homeEventsConfig.events.map((item) => (item === boostedEvent ? { ...item, id: 'outra-edicao-sem-textos' } : item)) };
 for (const locale of LOCALE_HOME_LOCALES) {
   assert.equal(getLocaleHomeEvent(locale, publishedReviews, IN_STRETCH, otherEdition), null, `${locale}: edição sem textos no idioma`);
 }
