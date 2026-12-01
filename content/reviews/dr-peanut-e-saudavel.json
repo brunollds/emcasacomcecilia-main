@@ -73,7 +73,7 @@
             "0,8 a 1,3 g",
             "0",
             "3,4 a 3,7 g",
-            "A loja não publica na ficha"
+            "Contém glúten (FAQ da loja); ficha sem lista de ingredientes"
           ],
           [
             "[Doctor Bar Avelã](https://www.drpeanut.com.br/doctor-bar-8un-de-62g/p)",
@@ -151,7 +151,7 @@
     {
       "heading": "Alfajor: o que a loja publica e o que não publica",
       "paragraphs": [
-        "A página de cada [alfajor](https://www.drpeanut.com.br/alfajor-sabor-leite-em-po-35g/p) traz a tabela nutricional numa imagem e não traz a lista de ingredientes nem o aviso de alérgicos. Sem a lista, não dá para saber o que adoça o alfajor, nem se ele tem lactose ou glúten na página do produto. Quem tem restrição deve conferir a embalagem antes de comer. Na leitura de 30/11/2026, a vitrine de snacks mostrava os sabores [Avelã](https://www.drpeanut.com.br/alfajor-sabor-avela-35g/p) e Leite em Pó; o quadro abaixo reúne também a tabela publicada do Doce de Leite.",
+        "A página de cada [alfajor](https://www.drpeanut.com.br/alfajor-sabor-leite-em-po-35g/p) traz a tabela nutricional numa imagem e não traz a lista de ingredientes nem o aviso completo de alérgicos. Já a [FAQ oficial da loja](https://www.drpeanut.com.br/faq) informa que **os alfajores contêm glúten** (e que a marca não utiliza lactase na produção). Sem a lista de ingredientes na página do produto, ainda não dá para saber o que adoça o alfajor nem os demais alérgicos de cada sabor, então quem tem restrição deve conferir a embalagem física antes de comer. Na leitura de 30/11/2026, a vitrine de snacks mostrava os sabores [Avelã](https://www.drpeanut.com.br/alfajor-sabor-avela-35g/p) e Leite em Pó; o quadro abaixo reúne também a tabela publicada do Doce de Leite.",
         "O que a tabela mostra, por unidade de 35 g:"
       ],
       "comparisonTable": {
@@ -284,11 +284,11 @@
         "O rótulo lista o que a pessoa com restrição precisa conferir:"
       ],
       "bullets": [
-        "Lactose: presente nas pastas, no whey, na Doctor Bar Avelã e na Doctor Wafer Avelã.",
-        "Glúten: presente no whey e nos sabores Avelã da Doctor Bar e da Doctor Wafer; as pastas declaram ausência.",
+        "Lactose: presente nas pastas, no whey, na Doctor Bar Avelã e na Doctor Wafer Avelã (na FAQ oficial, a marca informa também que não usa a enzima lactase na produção).",
+        "Glúten: presente no whey, nos alfajores (conforme a FAQ oficial da loja) e nos sabores Avelã da Doctor Bar e da Doctor Wafer; as pastas declaram ausência.",
         "Edulcorantes: constam nos produtos com lista publicada; nas pastas, na Doctor Bar Avelã e na Doctor Wafer Avelã, também aparecem polióis.",
         "Alérgenos: a Doctor Bar Avelã informa amendoim, leite e soja. As pastas trazem amendoim e derivados de leite em todos os sabores; alguns também levam avelã, castanha-de-caju, pistache, ovo ou soja. A Doctor Wafer Avelã tem amendoim na lista de ingredientes. Confira o aviso do sabor escolhido.",
-        "Alfajor: sem lista de ingredientes nem de alérgicos publicada."
+        "Alfajor: a FAQ oficial informa que contém glúten, mas a página do produto segue sem lista de ingredientes nem aviso completo de alérgicos."
       ],
       "postParagraphs": [
         "Os alérgicos de cada sabor de pasta estão em [qual o melhor sabor da Dr. Peanut](/reviews/dr-peanut-melhor-sabor)."
@@ -327,12 +327,12 @@
         "Use o quadro assim: confira o produto e o sabor, depois a porção e os avisos de alérgenos. Se você tem restrição alimentar ou dúvida sobre o plano alimentar, leve o rótulo ao nutricionista ou médico, que decide o que cabe na sua dieta."
       ],
       "bullets": [
-        "**Glúten fora da mesa:** as pastas declaram não conter glúten; o whey, a Doctor Bar Avelã e a Doctor Wafer Avelã declaram conter.",
+        "**Glúten fora da mesa:** só as pastas declaram não conter glúten; o whey, a Doctor Bar Avelã e a Doctor Wafer Avelã declaram conter no rótulo, e a FAQ da loja informa que os alfajores também contêm glúten.",
         "**Lactose fora da mesa:** nenhum produto com lista publicada serve, porque as pastas, o whey, a Doctor Bar Avelã e a Doctor Wafer Avelã declaram lactose.",
         "**Olhar a linha de açúcar adicionado:** pastas, alfajores e Doctor Wafer marcam 0 g; a Doctor Bar Avelã marca 0,2 g e o whey, de 0 a 0,5 g.",
         "**Mais proteína por porção:** a Doctor Bar Avelã, com 21 g na barra de 62 g, e o whey, com 20 g em 40 g."
       ],
-      "emphasis": "Pelo rótulo, para quem evita glúten a escolha é a pasta, a única linha com lista publicada que declara não conter glúten, e para quem evita lactose nenhum produto com lista publicada serve."
+      "emphasis": "Pelo que a loja publica, para quem evita glúten a única linha que declara ausência é a pasta (whey, barra, wafer e alfajores contêm glúten), e para quem evita lactose nenhum produto com lista publicada serve."
     },
     {
       "heading": "Perguntas frequentes",
@@ -340,7 +340,7 @@
         "Dr. Peanut é saudável? O rótulo não responde isso. Ele mostra o que cada produto tem (açúcares, polióis, lactose, glúten, gordura e calorias), e o capítulo de escolha diz como usar esses números.",
         "Qual é o cupom da Dr. Peanut? É o DREMCASACOMCECILIA, com 10% OFF em todo o site da Dr. Peanut, em todas as formas de pagamento, para cliente novo e antigo. Cole no campo \"Código\" do carrinho e clique em \"Adicionar\"; as regras estão na [página do cupom Dr. Peanut](/cupons/dr-peanut).",
         "Pasta de amendoim Dr. Peanut é saudável? O rótulo da pasta mostra 0 g de açúcares adicionados, de 4,6 a 10 g de açúcares totais e de 6,4 a 20 g de polióis por 100 g, com lactose e sem glúten.",
-        "Alfajor Dr. Peanut é saudável? A loja publica só a tabela nutricional do alfajor, com 158 a 164 kcal por unidade de 35 g, e não publica os ingredientes. Sem a lista, não dá para avaliar a composição.",
+        "Alfajor Dr. Peanut é saudável? A página do produto publica a tabela nutricional, com 158 a 164 kcal por unidade de 35 g, sem a lista de ingredientes, e a FAQ oficial informa que os alfajores contêm glúten. Sem a lista completa, não dá para avaliar toda a composição.",
         "Dr. Peanut engorda? O rótulo mostra as calorias, como 83 a 90 kcal por colher de pasta, mas não diz se engorda. Isso depende do total que você come no dia.",
         "Dr. Peanut é bom para dieta? A loja não promete nada para dieta nas páginas dos produtos.",
         "Dr. Peanut é bom para emagrecer? O rótulo não fala em emagrecimento, e este texto também não.",
@@ -385,7 +385,7 @@
     ],
     "skipIf": [
       "Você evita lactose: pastas, whey, Doctor Bar Avelã e Doctor Wafer Avelã declaram lactose.",
-      "Você precisa da lista de ingredientes do alfajor: a loja não publica."
+      "Você evita glúten ou precisa da lista de ingredientes do alfajor na página: a FAQ informa que os alfajores contêm glúten, e a ficha não publica os ingredientes."
     ]
   }
 }

@@ -93167,7 +93167,7 @@ const reviewsChunk0: unknown[] = [
         "postParagraphs": [
           "O frete grátis vale na opção de entrega mais econômica, e o mínimo conta o valor da compra **depois do cupom**. Pela [política de brindes](https://www.drpeanut.com.br/politica-de-brindes) da loja, o recebimento dos brindes também está condicionado ao valor final pago após os descontos de cupons, Pix e demais formas de pagamento, e cada brinde liberado precisa ser selecionado no carrinho antes de fechar.",
           "No teste de 30/11/2026, com entrega em São Paulo (CEP 01310-100), uma sacola com 6 potes de Pasta Bueníssimo de 250 g somava R$ 155,34, tinha frete grátis e trazia dois brindes selecionados. Com o DREMCASACOMCECILIA, os produtos caíram para R$ 139,80, abaixo do piso de R$ 149,90: a loja passou a cobrar R$ 14,28 de frete, tirou automaticamente um dos brindes da sacola e fechou o pedido em **R$ 154,08**.",
-          "Mesmo pagando o frete, a compra com o código ainda saiu **R$ 1,26 mais barata** do que os R$ 155,34 sem cupom, mas perdeu a entrega grátis e um brinde. Quando o carrinho ficar colado no mínimo, a saída para aproveitar tudo é completar o pedido até voltar ao piso pós-desconto (cerca de R$ 166,56 antes dos 10% no Sul e no Sudeste), recuperando o frete grátis e a faixa de brinde. Na mesma leitura, uma sacola multicategoria com cinco itens (pastas de 250 g e de 600 g, combo Favoritos da Galera, Doctor Wafer e 100% Whey Dr. Peanut) passou de R$ 389,98 para R$ 350,97, com 10% exatos em todos os itens, entrega grátis e os três brindes mantidos."
+          "Mesmo pagando o frete, a compra com o código ainda saiu **R$ 1,26 mais barata** do que os R$ 155,34 sem cupom, mas perdeu a entrega grátis e um brinde. Quando o carrinho ficar colado no limite, completar o pedido para voltar acima de R$ 149,90 após os 10% (cerca de R$ 166,56 antes do código no Sul e no Sudeste) recupera o **frete grátis**; já os **brindes** seguem faixas próprias da campanha ativa, então vale conferir o aviso de brindes da sacola para ver o valor pós-desconto exigido por cada um. Na mesma leitura, uma sacola multicategoria com cinco itens (pastas de 250 g e de 600 g, combo Favoritos da Galera, Doctor Wafer e 100% Whey Dr. Peanut) passou de R$ 389,98 para R$ 350,97, com 10% exatos em todos os itens, entrega grátis e os três brindes mantidos."
         ]
       },
       {
@@ -93213,9 +93213,9 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Vale usar o cupom na Dr. Peanut?",
         "paragraphs": [
-          "O código tira 10% de tudo o que está no carrinho, inclusive do que já está em promoção, e vale em todas as formas de pagamento. Perto do piso regional, até quando o frete volta a ser cobrado o total ainda pode sair mais barato, como nos R$ 1,26 a menos da sacola de seis pastas, mas completar o carrinho para voltar ao mínimo recupera a entrega grátis e os brindes."
+          "O código tira 10% de tudo o que está no carrinho, inclusive do que já está em promoção, e vale em todas as formas de pagamento. Perto do piso regional do frete, até quando a entrega volta a ser cobrada o total ainda pode sair mais barato, como nos R$ 1,26 a menos da sacola de seis pastas; subir o pedido de volta ao mínimo regional pós-desconto recupera o frete grátis, e conferir o aviso da campanha na sacola mostra a faixa exigida para manter cada brinde."
         ],
-        "emphasis": "Para quem já ia comprar no site da Dr. Peanut, o DREMCASACOMCECILIA vale em todo o site: acima do piso regional após os 10%, o desconto entra cheio com frete grátis; perto do limite, confira o total com frete ou suba o carrinho para manter a isenção e os brindes."
+        "emphasis": "Para quem já ia comprar no site da Dr. Peanut, o DREMCASACOMCECILIA vale em todo o site: acima do mínimo regional de frete após os 10%, o desconto entra cheio com entrega grátis; perto do limite, confira o total com frete e as faixas de brinde no carrinho."
       },
       {
         "heading": "Perguntas frequentes",
@@ -98298,7 +98298,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Para repor: pote de 600 g, combos e o frete grátis",
         "paragraphs": [
-          "Para quem já consome a pasta, a conta é o preço por 100 g e o total entregue, com o frete. A loja não vende pote de 1 kg: o equivalente é o combo de 4 potes de 250 g, que deixa variar os sabores. Na leitura de 30/11/2026, o pote de 600 g aparecia em onze sabores ([Avelã](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-avela/p), [Banoffee](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-banoffee/p) em edição especial, [Beijinho](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-beijinho/p), [Bombom Italiano](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-bombom-italiano/p), [Brownie](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-brownie/p), [Bueníssimo](https://www.drpeanut.com.br/pasta-de-amendoim-buenissimo-com-whey-proteine/p), [Chocolate Branco](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-chocolate-branco/p), [Cookies & Cream](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-cookies---cream/p), [Doce de Leite](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-doce-de-leite/p), [Leite em Pó](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-leite-em-po/p) e [Pistache](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-pistache/p)), e a vitrine de [combos](https://www.drpeanut.com.br/combos) reunia tanto linhas fechadas de um sabor só quanto combos mistos de 600 g."
+          "Para quem já consome a pasta, a conta é o preço por 100 g e o total entregue, com o frete. A loja não vende pote de 1 kg: o equivalente é o combo de 4 potes de 250 g, que deixa variar os sabores. Na leitura de 30/11/2026, o pote de 600 g aparecia em onze sabores ([Avelã](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-avela/p), [Banoffee](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-banoffee/p?skuId=124) em edição especial, [Beijinho](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-beijinho/p?skuId=71), [Bombom Italiano](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-bombom-italiano/p), [Brownie](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-brownie/p), [Bueníssimo](https://www.drpeanut.com.br/pasta-de-amendoim-buenissimo-com-whey-proteine/p), [Chocolate Branco](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-chocolate-branco/p), [Cookies & Cream](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-cookies---cream/p), [Doce de Leite](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-doce-de-leite/p), [Leite em Pó](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-leite-em-po/p) e [Pistache](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-pistache/p)), e a vitrine de [combos](https://www.drpeanut.com.br/combos) reunia tanto linhas fechadas de um sabor só quanto combos mistos de 600 g."
         ],
         "comparisonTable": {
           "caption": "Pastas da Dr. Peanut para repor: preço do site na nossa leitura de novembro, conta com o cupom DREMCASACOMCECILIA (10%) e frete grátis em São Paulo capital, Sudeste e Sul, onde o mínimo é de R$ 149,90 depois do cupom.",
@@ -98432,7 +98432,7 @@ const reviewsChunk0: unknown[] = [
           "**Formato intermediário:** o alfajor, com 0,8 g a 1,3 g de açúcares totais por unidade. O display de 12 tem o mesmo preço por unidade do avulso."
         ],
         "postParagraphs": [
-          "Sobre alérgicos: a Doctor Bar e o Doctor Wafer de Avelã declaram glúten e lactose. No alfajor, a loja publica a tabela nutricional, sem a lista de ingredientes nem o aviso de alérgicos em texto: confira a página e a embalagem. Os rótulos lado a lado estão em [Doctor Bar, alfajor e Doctor Wafer: qual snack da Dr. Peanut escolher](/reviews/snacks-dr-peanut-qual-escolher) e em [Dr. Peanut é saudável?](/reviews/dr-peanut-e-saudavel)."
+          "Sobre alérgicos: a Doctor Bar e o Doctor Wafer de Avelã declaram glúten e lactose, e a [FAQ oficial da loja](https://www.drpeanut.com.br/faq) informa que os alfajores também contêm glúten. Na página do alfajor, a loja publica a tabela nutricional sem a lista de ingredientes nem o aviso completo de alérgicos: confira a embalagem. Os rótulos lado a lado estão em [Doctor Bar, alfajor e Doctor Wafer: qual snack da Dr. Peanut escolher](/reviews/snacks-dr-peanut-qual-escolher) e em [Dr. Peanut é saudável?](/reviews/dr-peanut-e-saudavel)."
         ],
         "image": {
           "src": "/images/reviews/dr-peanut/dr-peanut-e-boa-doctor-bar-avela.webp",
@@ -98474,7 +98474,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Frete grátis por região: o mínimo conta depois do cupom",
         "paragraphs": [
-          "O frete grátis da Dr. Peanut vale na entrega mais barata, depende de onde você mora e conta o valor **depois do cupom**; pela [política de brindes](https://www.drpeanut.com.br/politica-de-brindes), os brindes por faixa de compra também exigem manter o valor final pago após cupons, Pix e demais descontos. Num carrinho colado no piso de São Paulo, o DREMCASACOMCECILIA ainda deixou o pedido R$ 1,26 mais barato com o frete cobrado, mas retirou a isenção e um brinde: veja a conta completa e como subir o carrinho de volta ao piso em [como usar o cupom DREMCASACOMCECILIA](/reviews/cupom-dr-peanut-como-usar)."
+          "O frete grátis da Dr. Peanut vale na entrega mais barata, depende de onde você mora e conta o valor **depois do cupom**; pela [política de brindes](https://www.drpeanut.com.br/politica-de-brindes), os brindes seguem faixas próprias de cada campanha, também contadas pelo valor final pago após cupons, Pix e demais descontos. Num carrinho colado no piso de frete de São Paulo, o DREMCASACOMCECILIA ainda deixou o pedido R$ 1,26 mais barato com o frete cobrado, mas retirou a isenção de entrega e um brinde: veja a conta completa e como recuperar o frete grátis em [como usar o cupom DREMCASACOMCECILIA](/reviews/cupom-dr-peanut-como-usar)."
         ],
         "comparisonTable": {
           "caption": "Frete grátis da Dr. Peanut por região: mínimo da loja, sobre o valor depois do cupom.",
@@ -101762,7 +101762,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "Nos dois tamanhos (250 g e 600 g): [Avelã](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-avela/p), [Bombom Italiano](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-bombom-italiano/p), [Bueníssimo](https://www.drpeanut.com.br/pasta-de-amendoim-buenissimo-com-whey-proteine/p), [Cookies & Cream](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-cookies---cream/p), [Doce de Leite](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-doce-de-leite/p), [Leite em Pó](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-leite-em-po/p) e [Pistache](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-pistache/p).",
-          "Só no pote de 600 g: [Banoffee](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-banoffee/p) (edição especial), [Beijinho](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-beijinho/p), [Brownie](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-brownie/p) e [Chocolate Branco](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-chocolate-branco/p).",
+          "Só no pote de 600 g: [Banoffee](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-banoffee/p?skuId=124) (edição especial), [Beijinho](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-beijinho/p?skuId=71), [Brownie](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-brownie/p) e [Chocolate Branco](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-chocolate-branco/p).",
           "Só no pote de 250 g: [Caramelo Salgado](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-caramelo-salgado/p)."
         ],
         "comparisonTable": {
@@ -101901,7 +101901,7 @@ const reviewsChunk0: unknown[] = [
               "587 / 20 g / 5,5 g / 6,4 g"
             ],
             [
-              "[Banoffee](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-banoffee/p)",
+              "[Banoffee](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-banoffee/p?skuId=124)",
               "83",
               "2,5 g",
               "1 g",
@@ -101912,7 +101912,7 @@ const reviewsChunk0: unknown[] = [
               "551 / 17 g / 6,7 g / 18 g"
             ],
             [
-              "[Beijinho](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-beijinho/p)",
+              "[Beijinho](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-beijinho/p?skuId=71)",
               "90",
               "2,8 g",
               "1,5 g",
@@ -102240,7 +102240,7 @@ const reviewsChunk0: unknown[] = [
         "bullets": [
           "**Quer os sabores com combo de 600 g:** além das linhas fechadas de [Cookies & Cream](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-cookies---cream/p) e [Bueníssimo](https://www.drpeanut.com.br/pasta-de-amendoim-buenissimo-com-whey-proteine/p) em Duo, Trio e Quarteto, a vitrine de [combos](https://www.drpeanut.com.br/combos) reúne duplas, trios e quartetos mistos ou de outros sabores, como Best Sellers, Elite, Banoffee Lovers e Dream Team.",
           "**Quer menos açúcar total:** Cookies & Cream (4,6 g por 100 g), [Brownie](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-brownie/p) (4,7 g) e [Chocolate Branco](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-chocolate-branco/p) (5,1 g). Se você também quer menos polióis, o Brownie tem 6,7 g por 100 g, contra 20 g do Cookies & Cream e 19 g do Chocolate Branco.",
-          "**Quer mais proteína:** [Avelã](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-avela/p) e [Leite em Pó](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-leite-em-po/p), com 20 g por 100 g. [Beijinho](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-beijinho/p), Brownie, Bueníssimo e [Pistache](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-pistache/p) vêm logo atrás, com 19 g.",
+          "**Quer mais proteína:** [Avelã](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-avela/p) e [Leite em Pó](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-leite-em-po/p), com 20 g por 100 g. [Beijinho](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-beijinho/p?skuId=71), Brownie, Bueníssimo e [Pistache](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-pistache/p) vêm logo atrás, com 19 g.",
           "**Quer menos gordura saturada:** [Bombom Italiano](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-bombom-italiano/p) e Cookies & Cream, com 1,1 g por colher. O Chocolate Branco vem logo depois, com 1,2 g.",
           "**Quer menos sódio:** Brownie, com 19 mg por colher. O [Caramelo Salgado](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-caramelo-salgado/p) é o de maior sódio da linha, com 49 mg, bem acima dos 29 mg do [Doce de Leite](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-doce-de-leite/p) e do Leite em Pó, os seguintes.",
           "**Quer pagar menos por 100 g:** um combo de potes de 600 g, montado com os sabores que você já conhece. Entre os de 250 g, qualquer combo já sai mais barato por 100 g que o pote de 600 g avulso.",
@@ -123817,7 +123817,7 @@ const reviewsChunk0: unknown[] = [
               "0,8 a 1,3 g",
               "0",
               "3,4 a 3,7 g",
-              "A loja não publica na ficha"
+              "Contém glúten (FAQ da loja); ficha sem lista de ingredientes"
             ],
             [
               "[Doctor Bar Avelã](https://www.drpeanut.com.br/doctor-bar-8un-de-62g/p)",
@@ -123895,7 +123895,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Alfajor: o que a loja publica e o que não publica",
         "paragraphs": [
-          "A página de cada [alfajor](https://www.drpeanut.com.br/alfajor-sabor-leite-em-po-35g/p) traz a tabela nutricional numa imagem e não traz a lista de ingredientes nem o aviso de alérgicos. Sem a lista, não dá para saber o que adoça o alfajor, nem se ele tem lactose ou glúten na página do produto. Quem tem restrição deve conferir a embalagem antes de comer. Na leitura de 30/11/2026, a vitrine de snacks mostrava os sabores [Avelã](https://www.drpeanut.com.br/alfajor-sabor-avela-35g/p) e Leite em Pó; o quadro abaixo reúne também a tabela publicada do Doce de Leite.",
+          "A página de cada [alfajor](https://www.drpeanut.com.br/alfajor-sabor-leite-em-po-35g/p) traz a tabela nutricional numa imagem e não traz a lista de ingredientes nem o aviso completo de alérgicos. Já a [FAQ oficial da loja](https://www.drpeanut.com.br/faq) informa que **os alfajores contêm glúten** (e que a marca não utiliza lactase na produção). Sem a lista de ingredientes na página do produto, ainda não dá para saber o que adoça o alfajor nem os demais alérgicos de cada sabor, então quem tem restrição deve conferir a embalagem física antes de comer. Na leitura de 30/11/2026, a vitrine de snacks mostrava os sabores [Avelã](https://www.drpeanut.com.br/alfajor-sabor-avela-35g/p) e Leite em Pó; o quadro abaixo reúne também a tabela publicada do Doce de Leite.",
           "O que a tabela mostra, por unidade de 35 g:"
         ],
         "comparisonTable": {
@@ -124028,11 +124028,11 @@ const reviewsChunk0: unknown[] = [
           "O rótulo lista o que a pessoa com restrição precisa conferir:"
         ],
         "bullets": [
-          "Lactose: presente nas pastas, no whey, na Doctor Bar Avelã e na Doctor Wafer Avelã.",
-          "Glúten: presente no whey e nos sabores Avelã da Doctor Bar e da Doctor Wafer; as pastas declaram ausência.",
+          "Lactose: presente nas pastas, no whey, na Doctor Bar Avelã e na Doctor Wafer Avelã (na FAQ oficial, a marca informa também que não usa a enzima lactase na produção).",
+          "Glúten: presente no whey, nos alfajores (conforme a FAQ oficial da loja) e nos sabores Avelã da Doctor Bar e da Doctor Wafer; as pastas declaram ausência.",
           "Edulcorantes: constam nos produtos com lista publicada; nas pastas, na Doctor Bar Avelã e na Doctor Wafer Avelã, também aparecem polióis.",
           "Alérgenos: a Doctor Bar Avelã informa amendoim, leite e soja. As pastas trazem amendoim e derivados de leite em todos os sabores; alguns também levam avelã, castanha-de-caju, pistache, ovo ou soja. A Doctor Wafer Avelã tem amendoim na lista de ingredientes. Confira o aviso do sabor escolhido.",
-          "Alfajor: sem lista de ingredientes nem de alérgicos publicada."
+          "Alfajor: a FAQ oficial informa que contém glúten, mas a página do produto segue sem lista de ingredientes nem aviso completo de alérgicos."
         ],
         "postParagraphs": [
           "Os alérgicos de cada sabor de pasta estão em [qual o melhor sabor da Dr. Peanut](/reviews/dr-peanut-melhor-sabor)."
@@ -124071,12 +124071,12 @@ const reviewsChunk0: unknown[] = [
           "Use o quadro assim: confira o produto e o sabor, depois a porção e os avisos de alérgenos. Se você tem restrição alimentar ou dúvida sobre o plano alimentar, leve o rótulo ao nutricionista ou médico, que decide o que cabe na sua dieta."
         ],
         "bullets": [
-          "**Glúten fora da mesa:** as pastas declaram não conter glúten; o whey, a Doctor Bar Avelã e a Doctor Wafer Avelã declaram conter.",
+          "**Glúten fora da mesa:** só as pastas declaram não conter glúten; o whey, a Doctor Bar Avelã e a Doctor Wafer Avelã declaram conter no rótulo, e a FAQ da loja informa que os alfajores também contêm glúten.",
           "**Lactose fora da mesa:** nenhum produto com lista publicada serve, porque as pastas, o whey, a Doctor Bar Avelã e a Doctor Wafer Avelã declaram lactose.",
           "**Olhar a linha de açúcar adicionado:** pastas, alfajores e Doctor Wafer marcam 0 g; a Doctor Bar Avelã marca 0,2 g e o whey, de 0 a 0,5 g.",
           "**Mais proteína por porção:** a Doctor Bar Avelã, com 21 g na barra de 62 g, e o whey, com 20 g em 40 g."
         ],
-        "emphasis": "Pelo rótulo, para quem evita glúten a escolha é a pasta, a única linha com lista publicada que declara não conter glúten, e para quem evita lactose nenhum produto com lista publicada serve."
+        "emphasis": "Pelo que a loja publica, para quem evita glúten a única linha que declara ausência é a pasta (whey, barra, wafer e alfajores contêm glúten), e para quem evita lactose nenhum produto com lista publicada serve."
       },
       {
         "heading": "Perguntas frequentes",
@@ -124084,7 +124084,7 @@ const reviewsChunk0: unknown[] = [
           "Dr. Peanut é saudável? O rótulo não responde isso. Ele mostra o que cada produto tem (açúcares, polióis, lactose, glúten, gordura e calorias), e o capítulo de escolha diz como usar esses números.",
           "Qual é o cupom da Dr. Peanut? É o DREMCASACOMCECILIA, com 10% OFF em todo o site da Dr. Peanut, em todas as formas de pagamento, para cliente novo e antigo. Cole no campo \"Código\" do carrinho e clique em \"Adicionar\"; as regras estão na [página do cupom Dr. Peanut](/cupons/dr-peanut).",
           "Pasta de amendoim Dr. Peanut é saudável? O rótulo da pasta mostra 0 g de açúcares adicionados, de 4,6 a 10 g de açúcares totais e de 6,4 a 20 g de polióis por 100 g, com lactose e sem glúten.",
-          "Alfajor Dr. Peanut é saudável? A loja publica só a tabela nutricional do alfajor, com 158 a 164 kcal por unidade de 35 g, e não publica os ingredientes. Sem a lista, não dá para avaliar a composição.",
+          "Alfajor Dr. Peanut é saudável? A página do produto publica a tabela nutricional, com 158 a 164 kcal por unidade de 35 g, sem a lista de ingredientes, e a FAQ oficial informa que os alfajores contêm glúten. Sem a lista completa, não dá para avaliar toda a composição.",
           "Dr. Peanut engorda? O rótulo mostra as calorias, como 83 a 90 kcal por colher de pasta, mas não diz se engorda. Isso depende do total que você come no dia.",
           "Dr. Peanut é bom para dieta? A loja não promete nada para dieta nas páginas dos produtos.",
           "Dr. Peanut é bom para emagrecer? O rótulo não fala em emagrecimento, e este texto também não.",
@@ -124129,7 +124129,7 @@ const reviewsChunk0: unknown[] = [
       ],
       "skipIf": [
         "Você evita lactose: pastas, whey, Doctor Bar Avelã e Doctor Wafer Avelã declaram lactose.",
-        "Você precisa da lista de ingredientes do alfajor: a loja não publica."
+        "Você evita glúten ou precisa da lista de ingredientes do alfajor na página: a FAQ informa que os alfajores contêm glúten, e a ficha não publica os ingredientes."
       ]
     }
   },
@@ -147905,7 +147905,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Glúten e lactose, e o que a loja não publica",
         "paragraphs": [
           "A página da Doctor Bar Avelã e a da Doctor Wafer Avelã dizem CONTÉM GLÚTEN e CONTÉM LACTOSE. Nos outros sabores, confira o aviso na página de cada um antes de comprar. Na Doctor Bar Speculoos, a loja não publica a tabela, e o aviso dela fica sem confirmação: leia a embalagem.",
-          "O alfajor é diferente. A loja publica a tabela nutricional em imagem, mas não publica a lista de ingredientes nem o aviso de alérgicos. Por isso, este texto não diz o que o alfajor contém, nem se ele tem glúten ou lactose. Quem precisa evitar algum deles deve conferir a embalagem antes de comer."
+          "O alfajor pede leitura em dois lugares. Na página do produto, a loja publica a tabela nutricional em imagem sem a lista de ingredientes nem o aviso completo de alérgicos; já na [FAQ oficial da marca](https://www.drpeanut.com.br/faq), a Dr. Peanut informa que **os alfajores contêm glúten** (e que não utiliza lactase na produção). Quem precisa evitar glúten não deve escolher o alfajor, e quem tem alergia ou restrição a outros ingredientes deve conferir a embalagem física antes de comer."
         ],
         "images": [
           {
@@ -148001,7 +148001,7 @@ const reviewsChunk0: unknown[] = [
       ],
       "skipIf": [
         "Você não quer comprar um display fechado: a Doctor Bar só vem em display de 8 barras.",
-        "Você precisa evitar glúten ou lactose e pensa no alfajor: a loja não publica a lista de ingredientes nem o aviso de alérgicos dele.",
+        "Você precisa evitar glúten ou quer ver a lista completa de ingredientes na ficha: a FAQ da loja informa que os alfajores contêm glúten, e a página do produto não publica os ingredientes.",
         "Você quer proteína perto da de uma barra no wafer: ele tem de 5 a 6 g por unidade, contra 21 g da Doctor Bar."
       ]
     },
@@ -148062,7 +148062,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Entre os kits avulsos, o de 4 potes de 600 g tem o menor custo por 100 g, mas leva 2,4 kg; nos potes de 250 g, a assinatura chega a 20% de desconto com 4 ou mais potes, e com 3 pastas o DREMCASACOMCECILIA somou ao progressivo no carrinho. Para um pote só, o de 600 g custa menos por grama que o de 250 g."
+          "Com o cupom DREMCASACOMCECILIA, os kits de 5 e de 4 potes de 600 g têm o menor custo regular por 100 g (em campanhas como o Leve 8 e Pague 5, confira também os combos promocionais do dia). Sem código, 4 pastas de 250 g na assinatura (20% OFF) já batem os kits avulsos por grama, e num pote só o de 600 g custa menos por 100 g que o de 250 g."
         ]
       },
       {
@@ -148151,6 +148151,14 @@ const reviewsChunk0: unknown[] = [
               "R$ 8,48",
               "R$ 183,27",
               "R$ 7,64"
+            ],
+            [
+              "Kit 5 × 600 g (Onyx, Royale ou Golden em [Combos](https://www.drpeanut.com.br/combos))",
+              "3 kg",
+              "R$ 252,42",
+              "R$ 8,41",
+              "R$ 227,18",
+              "R$ 7,57"
             ]
           ],
           "caption": "Preços do site em 30/11, custo por 100 g e preço com o cupom de 10%, sem desconto do Pix."
@@ -148196,22 +148204,22 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Kits: quanto mais potes, menor o preço por 100 g",
         "paragraphs": [
-          "Nos kits de 250 g, o preço por 100 g cai de R$ 9,53 com 2 potes para R$ 9,11 com 3, R$ 8,80 com 4 e R$ 8,73 com 5. Nos de 600 g, cai de R$ 9,18 com 2 para R$ 8,78 com 3 e R$ 8,48 com 4.",
+          "Nos kits de 250 g, o preço por 100 g cai de R$ 9,53 com 2 potes para R$ 9,11 com 3, R$ 8,80 com 4 e R$ 8,73 com 5. Nos de 600 g, cai de R$ 9,18 com 2 para R$ 8,78 com 3, R$ 8,48 com 4 e R$ 8,41 com 5.",
           "O kit de 2 × 250 g já sai R$ 0,83 mais barato por 100 g que o pote avulso de 250 g. O kit de 2 × 600 g sai R$ 0,80 abaixo do pote avulso de 600 g. O kit de 3 × 250 g (R$ 9,11) fica abaixo do kit de 2 × 600 g (R$ 9,18), mesmo com potes menores.",
-          "Com cupom, o kit de 4 × 600 g cai para R$ 7,64 por 100 g, o menor preço de kit da tabela."
+          "Com o cupom de 10%, o kit de 5 × 600 g cai para R$ 7,57 por 100 g e o de 4 × 600 g para R$ 7,64, os dois menores valores regulares da tabela (fora ações sazonais como o [Leve 8, Pague 5](https://www.drpeanut.com.br/combo-leve-8-pague-5-e-ganhe-brindes-8-pasta-250g--1-wafer-e-1-alfajor/p?skuId=311) em potes de 250 g)."
         ]
       },
       {
         "heading": "800 g e 1 kg: o que a loja vende",
         "paragraphs": [
-          "A loja não tem pote de 800 g nem de 1 kg. Quem busca 1 kg encontra o kit de 4 × 250 g, que soma 1 kg, sai por R$ 88,03 (R$ 79,23 com cupom, ou R$ 7,92 por 100 g) e fica em R$ 8,80 por 100 g sem código. Na assinatura, 4 pastas de 250 g têm 20% de desconto e saem por R$ 82,85 antes de testar o código no carrinho (ver o capítulo da assinatura). Os kits de 600 g somam 1,2 kg, 1,8 kg e 2,4 kg."
+          "A loja não tem pote de 800 g nem de 1 kg. Quem busca 1 kg encontra o kit de 4 × 250 g, que soma 1 kg, sai por R$ 88,03 (R$ 79,23 com cupom, ou R$ 7,92 por 100 g) e fica em R$ 8,80 por 100 g sem código. Na assinatura, 4 pastas de 250 g têm 20% de desconto e saem por R$ 82,85 antes de testar o código no carrinho (R$ 8,29 por 100 g; ver o capítulo da assinatura). Os kits de 600 g somam 1,2 kg, 1,8 kg, 2,4 kg e 3 kg."
         ]
       },
       {
         "heading": "Frete grátis: onde o kit compensa",
         "paragraphs": [
           "O frete é grátis quando o valor do carrinho, depois do cupom, chega a R$ 149,90 em São Paulo (capital), no Sudeste e no Sul, e a R$ 199,90 no Centro-Oeste, no Nordeste e no Norte. Vale para a entrega mais barata. Abaixo desse valor, a loja cobra o frete.",
-          "O mínimo conta o valor depois do cupom, então o desconto pode tirar o frete grátis de quem passa por pouco. Sem o cupom, o [kit de 3 × 600 g](https://www.drpeanut.com.br/combo-cookies-lovers-trio/p) (R$ 158,11) passa o limite do Sudeste e do Sul; com ele, cai para R$ 142,30 e fica abaixo. O [kit de 4 × 600 g](https://www.drpeanut.com.br/combo-cookies-lovers-quarteto/p) (R$ 183,27 com o cupom) passa o limite do Sudeste e do Sul, mas não o das outras regiões."
+          "O mínimo conta o valor depois do cupom, então o desconto pode tirar o frete grátis de quem passa por pouco. Sem o cupom, o [kit de 3 × 600 g](https://www.drpeanut.com.br/combo-cookies-lovers-trio/p) (R$ 158,11) passa o limite do Sudeste e do Sul; com ele, cai para R$ 142,30 e fica abaixo. O [kit de 4 × 600 g](https://www.drpeanut.com.br/combo-cookies-lovers-quarteto/p) (R$ 183,27 com o cupom) passa o limite do Sudeste e do Sul, enquanto o kit de 5 × 600 g (R$ 227,18 com o cupom) alcança o frete grátis em todas as regiões."
         ]
       },
       {
@@ -148282,12 +148290,12 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "heading": "Qual tamanho compensa",
-        "emphasis": "Pelos preços verificados, o kit avulso de 4 × 600 g com o DREMCASACOMCECILIA tem o menor custo confirmado por 100 g, R$ 7,64; nos potes de 250 g, 3 pastas na assinatura com o código saíram a R$ 8,08 por 100 g no carrinho.",
+        "emphasis": "Pelos preços regulares verificados com o DREMCASACOMCECILIA, os kits de 5 × 600 g (R$ 7,57 por 100 g) e de 4 × 600 g (R$ 7,64) têm o menor custo confirmado por 100 g; nos potes de 250 g com cupom confirmado, o kit de 5 × 250 g chega a R$ 7,86 por 100 g, e sem cupom 4 pastas na assinatura saem a R$ 8,29 por 100 g.",
         "paragraphs": [
-          "Entre os kits avulsos, o de 4 × 600 g sai a R$ 8,48 por 100 g sem cupom e R$ 7,64 com o código, e o total passa do mínimo de frete grátis no Sudeste e no Sul mesmo com o cupom, mas não nas outras regiões. Esse resultado favorece o kit se você pretende consumir os 2,4 kg dentro da validade das embalagens.",
+          "Entre os kits avulsos regulares, o de 5 × 600 g sai a R$ 8,41 por 100 g sem cupom e R$ 7,57 com o código (com frete grátis em todo o país), e o de 4 × 600 g fica em R$ 8,48 sem cupom e R$ 7,64 com o código (com frete grátis no Sul e no Sudeste). Esses formatos compensam para quem vai consumir 2,4 kg ou 3 kg dentro da validade; em período de campanha, compare também ofertas sazonais como o Leve 8, Pague 5.",
           "Para levar um único pote, o de 600 g custa menos por 100 g que o de 250 g: R$ 9,98 sem cupom ou R$ 8,98 com o código, antes do frete.",
           "Para testar a pasta, leve 2 × 250 g em vez do pote avulso de 250 g: sai R$ 9,53 por 100 g, 8% abaixo do avulso. O pote de 250 g sozinho só faz sentido se você quer um pote só.",
-          "Para quem busca 1 kg em potes de 250 g, o kit de 4 × 250 g sai por R$ 79,23 com o cupom (R$ 7,92 por 100 g), enquanto 4 pastas na assinatura saem por R$ 82,85 antes de testar o código na sacola. Com 3 pastas de 250 g, a assinatura somada ao cupom fechou em R$ 60,58 no carrinho.",
+          "Nos potes de 250 g com cupom confirmado, os menores custos por 100 g são os kits de 5 × 250 g (R$ 7,86) e de 4 × 250 g (R$ 7,92, somando 1 kg por R$ 79,23). Sem código, 4 pastas na assinatura saem por R$ 82,85 (R$ 8,29 por 100 g, abaixo até do kit de 5 × 600 g sem cupom), e com 3 pastas a assinatura somada ao DREMCASACOMCECILIA fechou em R$ 60,58 no carrinho (R$ 8,08 por 100 g).",
           "O que pesa na escolha é a conta por 100 g e o frete. O sabor de cada tamanho está no [artigo sobre o melhor sabor](/reviews/dr-peanut-melhor-sabor)."
         ],
         "links": [
@@ -148311,8 +148319,8 @@ const reviewsChunk0: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "Considere o kit de 4 × 600 g se pretende consumir os 2,4 kg dentro da validade e o total com frete compensar: ele tem o menor preço por 100 g entre os kits avulsos.",
-        "Considere a assinatura se você quer potes de 250 g todo mês: na faixa testada de 3 pastas com o código, ela saiu abaixo do kit de 3 × 250 g com cupom.",
+        "Considere os kits de 5 × 600 g ou de 4 × 600 g com o código se pretende consumir 2,4 kg a 3 kg dentro da validade e busca o menor preço regular por 100 g.",
+        "Considere a assinatura se você quer potes de 250 g todo mês: sem código, a faixa de 4 pastas já bate os kits avulsos por grama, e com 3 pastas o código somou no carrinho.",
         "Considere o pote de 600 g se quer um único pote e pretende consumir essa quantidade; confira o total com frete."
       ],
       "skipIf": [
@@ -203417,7 +203425,7 @@ const reviewsChunk1: unknown[] = [
           "caption": "Preço no site. A Doctor Bar só se vende em display de 8."
         },
         "postParagraphs": [
-          "Por grama de proteína, a barra sai a R$ 0,73 e o alfajor passa de R$ 2,76: quem compra snack pela proteína fica na barra, quem quer um doce de 35 g fica no alfajor, e o wafer é o menor preço por unidade. A Doctor Bar Avelã e a Doctor Wafer Avelã dizem \"CONTÉM GLÚTEN\" e \"CONTÉM LACTOSE\"; o wafer é de farinha de trigo, e a barra leva maltitol, glicosídeos de esteviol e sucralose. O alfajor é o caso à parte: a loja publica só a tabela nutricional, em imagem, e não publica a lista de ingredientes nem o aviso de alérgicos, sem mostrar a composição na página. Quem tem restrição confere a embalagem antes de comer."
+          "Por grama de proteína, a barra sai a R$ 0,73 e o alfajor passa de R$ 2,76: quem compra snack pela proteína fica na barra, quem quer um doce de 35 g fica no alfajor, e o wafer é o menor preço por unidade. A Doctor Bar Avelã e a Doctor Wafer Avelã dizem \"CONTÉM GLÚTEN\" e \"CONTÉM LACTOSE\"; o wafer é de farinha de trigo, e a barra leva maltitol, glicosídeos de esteviol e sucralose. No alfajor, a [FAQ oficial da loja](https://www.drpeanut.com.br/faq) informa que ele **contém glúten**, mas a página do produto publica só a tabela nutricional em imagem, sem a lista de ingredientes nem os demais alérgicos. Quem tem restrição confere a embalagem antes de comer."
         ],
         "images": [
           {
@@ -203472,7 +203480,7 @@ const reviewsChunk1: unknown[] = [
           "Vale para quem escolhe pasta de amendoim pelo rótulo: sem açúcar adicionado, com a proteína e os polióis declarados, e aceita lactose na lista.",
           "Vale para quem já compra a pasta e quer o whey na mesma loja, com um cupom que vale em todo o site e soma com as promoções.",
           "Não vale para quem precisa evitar lactose: as pastas, o whey, a Doctor Bar Avelã e o wafer Avelã declaram que contêm, e a loja não tem versão sem lactose; no alfajor, confira a embalagem.",
-          "Não vale para quem precisa evitar glúten e quer o whey, a Doctor Bar Avelã ou o wafer Avelã, que dizem conter; o alfajor não publica aviso, então confira a embalagem. Só a pasta diz que não contém.",
+          "Não vale para quem precisa evitar glúten e quer o whey, o alfajor, a Doctor Bar Avelã ou o wafer Avelã: a loja informa glúten neles (no alfajor, pela FAQ oficial), e só a pasta declara que não contém.",
           "Não vale para quem procura produto sem polióis nem edulcorantes: a pasta leva maltitol, xilitol, sucralose e acessulfame de potássio."
         ],
         "emphasis": "Se é para conhecer a marca por um produto só, que seja a pasta: é onde o rótulo mostra tudo, do ingrediente ao poliol, e o whey e os snacks vêm depois."
@@ -203499,7 +203507,7 @@ const reviewsChunk1: unknown[] = [
       ],
       "skipIf": [
         "Você precisa evitar lactose: as pastas, o whey, a Doctor Bar Avelã e o wafer Avelã declaram que contêm, e a loja não tem versão sem lactose; no alfajor, confira a embalagem.",
-        "Você precisa evitar glúten e quer o whey, a Doctor Bar Avelã ou o wafer Avelã, que dizem conter: só a pasta diz que não contém, e o alfajor não publica aviso.",
+        "Você precisa evitar glúten e quer o whey, o alfajor, a Doctor Bar Avelã ou o wafer Avelã: só a pasta declara não conter glúten, e a FAQ da loja informa que os alfajores contêm.",
         "Você quer produto sem polióis nem edulcorantes: a pasta leva maltitol, xilitol, sucralose e acessulfame de potássio."
       ]
     },

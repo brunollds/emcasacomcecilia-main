@@ -253,7 +253,7 @@
       "heading": "Glúten e lactose, e o que a loja não publica",
       "paragraphs": [
         "A página da Doctor Bar Avelã e a da Doctor Wafer Avelã dizem CONTÉM GLÚTEN e CONTÉM LACTOSE. Nos outros sabores, confira o aviso na página de cada um antes de comprar. Na Doctor Bar Speculoos, a loja não publica a tabela, e o aviso dela fica sem confirmação: leia a embalagem.",
-        "O alfajor é diferente. A loja publica a tabela nutricional em imagem, mas não publica a lista de ingredientes nem o aviso de alérgicos. Por isso, este texto não diz o que o alfajor contém, nem se ele tem glúten ou lactose. Quem precisa evitar algum deles deve conferir a embalagem antes de comer."
+        "O alfajor pede leitura em dois lugares. Na página do produto, a loja publica a tabela nutricional em imagem sem a lista de ingredientes nem o aviso completo de alérgicos; já na [FAQ oficial da marca](https://www.drpeanut.com.br/faq), a Dr. Peanut informa que **os alfajores contêm glúten** (e que não utiliza lactase na produção). Quem precisa evitar glúten não deve escolher o alfajor, e quem tem alergia ou restrição a outros ingredientes deve conferir a embalagem física antes de comer."
       ],
       "images": [
         {
@@ -349,7 +349,7 @@
     ],
     "skipIf": [
       "Você não quer comprar um display fechado: a Doctor Bar só vem em display de 8 barras.",
-      "Você precisa evitar glúten ou lactose e pensa no alfajor: a loja não publica a lista de ingredientes nem o aviso de alérgicos dele.",
+      "Você precisa evitar glúten ou quer ver a lista completa de ingredientes na ficha: a FAQ da loja informa que os alfajores contêm glúten, e a página do produto não publica os ingredientes.",
       "Você quer proteína perto da de uma barra no wafer: ele tem de 5 a 6 g por unidade, contra 21 g da Doctor Bar."
     ]
   },

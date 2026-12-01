@@ -172,7 +172,7 @@
         "caption": "Preço no site. A Doctor Bar só se vende em display de 8."
       },
       "postParagraphs": [
-        "Por grama de proteína, a barra sai a R$ 0,73 e o alfajor passa de R$ 2,76: quem compra snack pela proteína fica na barra, quem quer um doce de 35 g fica no alfajor, e o wafer é o menor preço por unidade. A Doctor Bar Avelã e a Doctor Wafer Avelã dizem \"CONTÉM GLÚTEN\" e \"CONTÉM LACTOSE\"; o wafer é de farinha de trigo, e a barra leva maltitol, glicosídeos de esteviol e sucralose. O alfajor é o caso à parte: a loja publica só a tabela nutricional, em imagem, e não publica a lista de ingredientes nem o aviso de alérgicos, sem mostrar a composição na página. Quem tem restrição confere a embalagem antes de comer."
+        "Por grama de proteína, a barra sai a R$ 0,73 e o alfajor passa de R$ 2,76: quem compra snack pela proteína fica na barra, quem quer um doce de 35 g fica no alfajor, e o wafer é o menor preço por unidade. A Doctor Bar Avelã e a Doctor Wafer Avelã dizem \"CONTÉM GLÚTEN\" e \"CONTÉM LACTOSE\"; o wafer é de farinha de trigo, e a barra leva maltitol, glicosídeos de esteviol e sucralose. No alfajor, a [FAQ oficial da loja](https://www.drpeanut.com.br/faq) informa que ele **contém glúten**, mas a página do produto publica só a tabela nutricional em imagem, sem a lista de ingredientes nem os demais alérgicos. Quem tem restrição confere a embalagem antes de comer."
       ],
       "images": [
         {
@@ -227,7 +227,7 @@
         "Vale para quem escolhe pasta de amendoim pelo rótulo: sem açúcar adicionado, com a proteína e os polióis declarados, e aceita lactose na lista.",
         "Vale para quem já compra a pasta e quer o whey na mesma loja, com um cupom que vale em todo o site e soma com as promoções.",
         "Não vale para quem precisa evitar lactose: as pastas, o whey, a Doctor Bar Avelã e o wafer Avelã declaram que contêm, e a loja não tem versão sem lactose; no alfajor, confira a embalagem.",
-        "Não vale para quem precisa evitar glúten e quer o whey, a Doctor Bar Avelã ou o wafer Avelã, que dizem conter; o alfajor não publica aviso, então confira a embalagem. Só a pasta diz que não contém.",
+        "Não vale para quem precisa evitar glúten e quer o whey, o alfajor, a Doctor Bar Avelã ou o wafer Avelã: a loja informa glúten neles (no alfajor, pela FAQ oficial), e só a pasta declara que não contém.",
         "Não vale para quem procura produto sem polióis nem edulcorantes: a pasta leva maltitol, xilitol, sucralose e acessulfame de potássio."
       ],
       "emphasis": "Se é para conhecer a marca por um produto só, que seja a pasta: é onde o rótulo mostra tudo, do ingrediente ao poliol, e o whey e os snacks vêm depois."
@@ -254,7 +254,7 @@
     ],
     "skipIf": [
       "Você precisa evitar lactose: as pastas, o whey, a Doctor Bar Avelã e o wafer Avelã declaram que contêm, e a loja não tem versão sem lactose; no alfajor, confira a embalagem.",
-      "Você precisa evitar glúten e quer o whey, a Doctor Bar Avelã ou o wafer Avelã, que dizem conter: só a pasta diz que não contém, e o alfajor não publica aviso.",
+      "Você precisa evitar glúten e quer o whey, o alfajor, a Doctor Bar Avelã ou o wafer Avelã: só a pasta declara não conter glúten, e a FAQ da loja informa que os alfajores contêm.",
       "Você quer produto sem polióis nem edulcorantes: a pasta leva maltitol, xilitol, sucralose e acessulfame de potássio."
     ]
   },
