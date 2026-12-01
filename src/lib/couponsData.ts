@@ -7173,7 +7173,8 @@ const STORE_COUPONS: Coupon[] = [
       },
       {
         question: 'O EMCASARM é cupom de influenciadora da Arm Fitness?',
-        answer: 'Sim. EMCASARM é o cupom do Em Casa com Cecília na Arm Fitness e dá 5% OFF no site oficial.',
+        answer:
+          'Sim. É o código da Cecília, do Em Casa com Cecília, testado por nós no carrinho. Não testamos a soma com o cupom de outra pessoa; o resumo do pedido mostra qual código ficou aplicado.',
       },
       {
         question: 'O cupom Arm Fitness soma com peças em promoção?',
