@@ -76621,6 +76621,52 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/gocase/gocase-bolsa-fruit-pro-clear-oficial.webp",
+      "local_url": "/images/reviews/gocase/gocase-bolsa-fruit-pro-clear-oficial.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 16606,
+      "sha256": "209c56461b615e2732783e32735b45316baf38e9441b8a94c3dcf2e175650fa8",
+      "width": 800,
+      "height": 800,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "gocase-bolsa-fruit-pro-clear-oficial.webp",
+      "storage_filename": "gocase-bolsa-fruit-pro-clear-oficial.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/presente-personalizado-amigo-secreto-natal-gocase.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/presente-personalizado-amigo-secreto-natal-gocase.json",
+          "line": 196,
+          "column": 19,
+          "literal": "/images/reviews/gocase/gocase-bolsa-fruit-pro-clear-oficial.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 288528,
+          "column": 21,
+          "literal": "/images/reviews/gocase/gocase-bolsa-fruit-pro-clear-oficial.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/209c56461b615e2732783e32735b45316baf38e9441b8a94c3dcf2e175650fa8/gocase-bolsa-fruit-pro-clear-oficial.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/209c56461b615e2732783e32735b45316baf38e9441b8a94c3dcf2e175650fa8/gocase-bolsa-fruit-pro-clear-oficial.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T16:10:52.748Z",
+      "verification_etag_or_digest": "209c56461b615e2732783e32735b45316baf38e9441b8a94c3dcf2e175650fa8",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/gocase/gocase-bolsa-joy-pro-aberta.webp",
       "local_url": "/images/reviews/gocase/gocase-bolsa-joy-pro-aberta.webp",
       "media_kind": "image",
@@ -76726,6 +76772,98 @@
       "uploaded_at": null,
       "verified_at": "2026-11-23T00:47:38.536Z",
       "verification_etag_or_digest": "9527a35f4eb2b8bb54150fd03498b6220a2092393e253911c562842395deae1f",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/gocase/gocase-capinha-run-club-oficial.webp",
+      "local_url": "/images/reviews/gocase/gocase-capinha-run-club-oficial.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 16366,
+      "sha256": "b30751cf86901add5e550682ef08f8b797b4b43316745e22d1137a33b1a3cdd2",
+      "width": 800,
+      "height": 800,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "gocase-capinha-run-club-oficial.webp",
+      "storage_filename": "gocase-capinha-run-club-oficial.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/presente-personalizado-amigo-secreto-natal-gocase.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/presente-personalizado-amigo-secreto-natal-gocase.json",
+          "line": 160,
+          "column": 19,
+          "literal": "/images/reviews/gocase/gocase-capinha-run-club-oficial.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 288492,
+          "column": 21,
+          "literal": "/images/reviews/gocase/gocase-capinha-run-club-oficial.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/b30751cf86901add5e550682ef08f8b797b4b43316745e22d1137a33b1a3cdd2/gocase-capinha-run-club-oficial.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/b30751cf86901add5e550682ef08f8b797b4b43316745e22d1137a33b1a3cdd2/gocase-capinha-run-club-oficial.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T16:10:52.748Z",
+      "verification_etag_or_digest": "b30751cf86901add5e550682ef08f8b797b4b43316745e22d1137a33b1a3cdd2",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/gocase/gocase-copo-lemon-fruit-oficial.webp",
+      "local_url": "/images/reviews/gocase/gocase-copo-lemon-fruit-oficial.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 14660,
+      "sha256": "35f8241c0e87e639c8ede2e165d8c59b3ebbccd41e536580a8726ea927861e6c",
+      "width": 800,
+      "height": 800,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "gocase-copo-lemon-fruit-oficial.webp",
+      "storage_filename": "gocase-copo-lemon-fruit-oficial.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/presente-personalizado-amigo-secreto-natal-gocase.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/presente-personalizado-amigo-secreto-natal-gocase.json",
+          "line": 180,
+          "column": 19,
+          "literal": "/images/reviews/gocase/gocase-copo-lemon-fruit-oficial.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 288512,
+          "column": 21,
+          "literal": "/images/reviews/gocase/gocase-copo-lemon-fruit-oficial.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/35f8241c0e87e639c8ede2e165d8c59b3ebbccd41e536580a8726ea927861e6c/gocase-copo-lemon-fruit-oficial.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/35f8241c0e87e639c8ede2e165d8c59b3ebbccd41e536580a8726ea927861e6c/gocase-copo-lemon-fruit-oficial.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T16:10:52.748Z",
+      "verification_etag_or_digest": "35f8241c0e87e639c8ede2e165d8c59b3ebbccd41e536580a8726ea927861e6c",
       "verification_status": "verified"
     },
     {
@@ -77091,6 +77229,52 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/gocase/gocase-garrafa-flow-500ml-oficial.webp",
+      "local_url": "/images/reviews/gocase/gocase-garrafa-flow-500ml-oficial.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 6550,
+      "sha256": "0d93cb58d03e33b6486683ff8225af7d871c99be1ad3fce98836fbfad5a9b519",
+      "width": 800,
+      "height": 800,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "gocase-garrafa-flow-500ml-oficial.webp",
+      "storage_filename": "gocase-garrafa-flow-500ml-oficial.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/presente-personalizado-amigo-secreto-natal-gocase.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/presente-personalizado-amigo-secreto-natal-gocase.json",
+          "line": 152,
+          "column": 19,
+          "literal": "/images/reviews/gocase/gocase-garrafa-flow-500ml-oficial.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 288484,
+          "column": 21,
+          "literal": "/images/reviews/gocase/gocase-garrafa-flow-500ml-oficial.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/0d93cb58d03e33b6486683ff8225af7d871c99be1ad3fce98836fbfad5a9b519/gocase-garrafa-flow-500ml-oficial.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/0d93cb58d03e33b6486683ff8225af7d871c99be1ad3fce98836fbfad5a9b519/gocase-garrafa-flow-500ml-oficial.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T16:10:52.748Z",
+      "verification_etag_or_digest": "0d93cb58d03e33b6486683ff8225af7d871c99be1ad3fce98836fbfad5a9b519",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/gocase/gocase-garrafa-fresh-650-quadrada.webp",
       "local_url": "/images/reviews/gocase/gocase-garrafa-fresh-650-quadrada.webp",
       "media_kind": "image",
@@ -77142,6 +77326,52 @@
       "uploaded_at": null,
       "verified_at": "2026-11-23T00:47:39.297Z",
       "verification_etag_or_digest": "50ba01f40ffe4dc220a55f70eaa1a7f0a199ee0bb3cd5a8ecee15cd92f4445ee",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/gocase/gocase-garrafa-fresh-ebook-oficial.webp",
+      "local_url": "/images/reviews/gocase/gocase-garrafa-fresh-ebook-oficial.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 4066,
+      "sha256": "b99d21287ebef3bb7e84d150f7dd58871c10c0b386302ce3b7ceab2df1f1ed8a",
+      "width": 800,
+      "height": 800,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "gocase-garrafa-fresh-ebook-oficial.webp",
+      "storage_filename": "gocase-garrafa-fresh-ebook-oficial.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/presente-personalizado-amigo-secreto-natal-gocase.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/presente-personalizado-amigo-secreto-natal-gocase.json",
+          "line": 188,
+          "column": 19,
+          "literal": "/images/reviews/gocase/gocase-garrafa-fresh-ebook-oficial.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 288520,
+          "column": 21,
+          "literal": "/images/reviews/gocase/gocase-garrafa-fresh-ebook-oficial.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/b99d21287ebef3bb7e84d150f7dd58871c10c0b386302ce3b7ceab2df1f1ed8a/gocase-garrafa-fresh-ebook-oficial.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/b99d21287ebef3bb7e84d150f7dd58871c10c0b386302ce3b7ceab2df1f1ed8a/gocase-garrafa-fresh-ebook-oficial.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T16:10:52.748Z",
+      "verification_etag_or_digest": "b99d21287ebef3bb7e84d150f7dd58871c10c0b386302ce3b7ceab2df1f1ed8a",
       "verification_status": "verified"
     },
     {
@@ -77288,6 +77518,52 @@
       "uploaded_at": null,
       "verified_at": "2026-11-23T00:47:39.535Z",
       "verification_etag_or_digest": "0a8ab0b9f720e3e87286023bf972a54b6f00e51f2e230d9d42000f66722af27c",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/gocase/gocase-mala-trip-clear-oficial.webp",
+      "local_url": "/images/reviews/gocase/gocase-mala-trip-clear-oficial.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 20986,
+      "sha256": "b6fb9ff11b5796c996e10d0d6a61146b52da94fdbdb830e8c8ab6623ad947468",
+      "width": 800,
+      "height": 800,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "gocase-mala-trip-clear-oficial.webp",
+      "storage_filename": "gocase-mala-trip-clear-oficial.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/presente-personalizado-amigo-secreto-natal-gocase.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/presente-personalizado-amigo-secreto-natal-gocase.json",
+          "line": 204,
+          "column": 19,
+          "literal": "/images/reviews/gocase/gocase-mala-trip-clear-oficial.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 288536,
+          "column": 21,
+          "literal": "/images/reviews/gocase/gocase-mala-trip-clear-oficial.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/b6fb9ff11b5796c996e10d0d6a61146b52da94fdbdb830e8c8ab6623ad947468/gocase-mala-trip-clear-oficial.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/b6fb9ff11b5796c996e10d0d6a61146b52da94fdbdb830e8c8ab6623ad947468/gocase-mala-trip-clear-oficial.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T16:10:52.748Z",
+      "verification_etag_or_digest": "b6fb9ff11b5796c996e10d0d6a61146b52da94fdbdb830e8c8ab6623ad947468",
       "verification_status": "verified"
     },
     {
@@ -77504,6 +77780,67 @@
       "uploaded_at": null,
       "verified_at": "2026-11-23T00:47:39.788Z",
       "verification_etag_or_digest": "d436813b165727a65eb00c30e74a04e2f7736791d379d746d74976c2e3849a18",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/gocase/presente-personalizado-amigo-secreto-natal-gocase-capa.webp",
+      "local_url": "/images/reviews/gocase/presente-personalizado-amigo-secreto-natal-gocase-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 45482,
+      "sha256": "b02478eb10f55be04f536ab2aa526334e66909c94567679968143b1f809807ec",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "presente-personalizado-amigo-secreto-natal-gocase-capa.webp",
+      "storage_filename": "presente-personalizado-amigo-secreto-natal-gocase-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/presente-personalizado-amigo-secreto-natal-gocase.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/presente-personalizado-amigo-secreto-natal-gocase.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/presente-personalizado-amigo-secreto-natal-gocase.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/gocase/presente-personalizado-amigo-secreto-natal-gocase-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/presente-personalizado-amigo-secreto-natal-gocase.md",
+          "line": 245,
+          "column": 343,
+          "literal": "public/images/reviews/gocase/presente-personalizado-amigo-secreto-natal-gocase-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/presente-personalizado-amigo-secreto-natal-gocase.md",
+          "line": 245,
+          "column": 349,
+          "literal": "/images/reviews/gocase/presente-personalizado-amigo-secreto-natal-gocase-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 288362,
+          "column": 15,
+          "literal": "/images/reviews/gocase/presente-personalizado-amigo-secreto-natal-gocase-capa.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/b02478eb10f55be04f536ab2aa526334e66909c94567679968143b1f809807ec/presente-personalizado-amigo-secreto-natal-gocase-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/b02478eb10f55be04f536ab2aa526334e66909c94567679968143b1f809807ec/presente-personalizado-amigo-secreto-natal-gocase-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T16:10:52.748Z",
+      "verification_etag_or_digest": "b02478eb10f55be04f536ab2aa526334e66909c94567679968143b1f809807ec",
       "verification_status": "verified"
     },
     {

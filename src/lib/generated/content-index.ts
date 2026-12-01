@@ -288331,6 +288331,257 @@ const reviewsChunk2: unknown[] = [
     ]
   },
   {
+    "id": 1614,
+    "slug": "presente-personalizado-amigo-secreto-natal-gocase",
+    "locale": "pt",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "publishedAt": "1 de dezembro de 2026",
+    "publishedAtISO": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "isNew": true,
+    "bodyDatesReason": "prazo-entrega",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "coupon": "CECILIAA",
+    "affiliate": "gocase",
+    "type": "Guia de Presentes",
+    "title": "Presente personalizado da Gocase para o amigo secreto e o Natal: o que dá para gravar e se chega a tempo",
+    "seoTitle": "Gocase personalizada para o Natal: prazo e troca",
+    "description": "Presente personalizado da Gocase para o amigo secreto e o Natal: o que dá para gravar, quanto custa, o prazo de produção declarado e como conferir a entrega.",
+    "metaDescription": "CECILIAA dá 5% OFF na Gocase. Copo e capinha com nome grátis, garrafa Fresh e capinhas com foto, e o prazo de produção de cada item.",
+    "image": "/images/reviews/gocase/presente-personalizado-amigo-secreto-natal-gocase-capa.webp",
+    "imageAlt": "Garrafa Fresh branca, copo Lemon Fruit com o texto Seu Nome e capinha Run Club da Gocase, em fotos oficiais da loja, com o logo Gocase e o título Presente personalizado para o Natal na faixa verde.",
+    "cta": {
+      "text": "Abra o site pelo botão, monte o carrinho e confira o frete do seu CEP antes de pagar. No checkout, o código entra depois do e-mail e do CPF, no campo Tem um cupom?.",
+      "label": "Ir para a Gocase",
+      "url": "https://gocase.gogroup.com.br/emcasacomcecilia",
+      "sponsored": true
+    },
+    "editorialNote": "Não usamos os produtos. Somos afiliados da Gocase e podemos receber comissão.",
+    "relatedArticles": [
+      {
+        "slug": "gocase-e-confiavel"
+      },
+      {
+        "slug": "gocase-e-boa"
+      },
+      {
+        "slug": "cupom-gocase-como-usar"
+      },
+      {
+        "slug": "presente-amigo-secreto-masculino"
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "Você quer nome grátis no copo ou na capinha e consegue pagar até 11 de dezembro.",
+        "O carrinho do seu CEP mostra chegada com alguns dias de folga antes do Natal."
+      ],
+      "skipIf": [
+        "O pagamento vai ficar para depois de 15 de dezembro: pelos prazos da loja, a postagem já passa do dia 18.",
+        "A pessoa pode não gostar do que recebeu: personalizado não troca por arrependimento."
+      ]
+    },
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "O copo Lemon Fruit e a capinha Run Club levam nome grátis. Com foto, há capinhas e as garrafas Fresh e Urban. Para saber se chega antes do Natal, ponha no carrinho todos os itens e digite o seu CEP: a previsão de entrega aparece antes de pagar."
+        ]
+      },
+      {
+        "heading": "Como saber se chega antes do Natal",
+        "paragraphs": [
+          "Digite seu CEP no carrinho com todos os itens que pretende comprar. No teste de 1º/12, para o CEP 01310-100, a Flow sozinha aparecia com entrega até 8/12. Com o copo no mesmo pedido, a previsão passou para 10/12.",
+          "A loja informa que a produção começa depois da confirmação do pagamento e conta em dias úteis, por produto. Depois de postado, o rastreio pode levar até quatro dias úteis para atualizar, segundo o FAQ da própria loja sobre personalizados.",
+          "Pela estimativa da loja, com o pagamento confirmado até 11 de dezembro (copo e capinha) ou até 15 de dezembro (Flow, bolsa e mala), a postagem sai até 18 de dezembro. Isso é só a estimativa de postagem, não garantia de chegada. A previsão que vale é a que o carrinho do seu CEP mostra."
+        ]
+      },
+      {
+        "heading": "O que cada produto grava, por quanto e em quantos dias",
+        "paragraphs": [
+          "Copo e capinha levam até cinco dias úteis de produção; garrafa Flow, bolsa e mala, até três. A cor muda o valor em alguns modelos, e a data que vale é a do carrinho."
+        ],
+        "comparisonTable": {
+          "caption": "Preço e prazo como aparecem nas páginas dos produtos.",
+          "headers": [
+            "Produto",
+            "Preço exibido",
+            "Prazo de produção",
+            "O que grava"
+          ],
+          "rows": [
+            [
+              "Garrafa Térmica Fresh + Ebook Clear, 650 ml ou 950 ml",
+              "A partir de R$ 139,90, conforme a cor",
+              "Não consta na página",
+              "Nome, iniciais ou arte própria"
+            ],
+            [
+              "Garrafa Flow 500 ml",
+              "R$ 29,90",
+              "Até 3 dias úteis",
+              "Sem personalização na página"
+            ],
+            [
+              "Copo Térmico Lemon Fruit + Ebook, 470 ml",
+              "R$ 79,90 (verde: R$ 119,90)",
+              "Até 5 dias úteis",
+              "Nome, grátis"
+            ],
+            [
+              "Capinha Run Club",
+              "R$ 49,90",
+              "Até 5 dias úteis",
+              "Nome, grátis"
+            ],
+            [
+              "Bolsa Térmica Fruit Pro Clear",
+              "R$ 179,90",
+              "Até 3 dias úteis",
+              "Nome, segundo a página do produto"
+            ],
+            [
+              "Mala de Bordo Trip Clear",
+              "R$ 449,90",
+              "Até 3 dias úteis",
+              "Área de personalização no centro"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "A página da Fresh não informa o prazo de produção: confira no produto antes de pagar, porque é esse prazo que decide se ela chega no Natal.",
+          "A coleção com foto cobre as capinhas, a garrafa Fresh e a garrafa Urban. A própria página manda montar a arte no site e ver como fica antes de comprar: [coleção com foto da Gocase](https://www.gocase.com.br/lp/sua-foto)."
+        ]
+      },
+      {
+        "heading": "Quanto custa personalizar",
+        "paragraphs": [
+          "Nome no copo Lemon Fruit e na capinha Run Club é grátis, pela página de cada um.",
+          "O [cupom Gocase](/cupons/gocase) CECILIAA dá 5% OFF no site oficial e vale em todas as formas de pagamento, inclusive sobre produtos em promoção. Pela conta do preço de vitrine, sai cerca de R$ 4 no copo de R$ 79,90 e cerca de R$ 9 na bolsa de R$ 179,90. O código vai no campo Tem um cupom? do checkout, depois que você informa e-mail e CPF: antes disso, o campo não aceita o código, que tem dois A no fim.",
+          "As páginas da mala, da bolsa e da garrafa Fresh não mostram preço separado para a versão com nome: o valor final é o do carrinho.",
+          "Se o presente for kit, a garrafa Flow aparece em kit com a bolsa Daily, e a página diz que os itens extras do kit vão sem personalização."
+        ]
+      },
+      {
+        "heading": "Para o amigo secreto: itens até cinquenta reais",
+        "paragraphs": [
+          "Dois itens ficam nessa faixa. A capinha Run Club sai por R$ 49,90 com nome grátis. A garrafa Flow, por R$ 29,90, não tem personalização na página, então entra só como presente sem gravação.",
+          "A capinha leva até cinco dias úteis de produção, e a garrafa, até três. No carrinho, um pedido com itens diferentes mostra uma data só, a do item que demora mais."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/gocase/gocase-garrafa-flow-500ml-oficial.webp",
+            "alt": "Garrafa Térmica Flow 500 ml da Gocase, na cor preta, em foto oficial da loja sobre fundo branco",
+            "caption": "Garrafa Flow 500 ml, foto oficial da Gocase na cor preta. Sem personalização na página.",
+            "href": "https://www.gocase.com.br/garrafa-flow-500ml/p",
+            "objectFit": "contain",
+            "aspectRatio": 1
+          },
+          {
+            "src": "/images/reviews/gocase/gocase-capinha-run-club-oficial.webp",
+            "alt": "Capinha Run Club da Gocase para celular, com o texto Seu Nome no lugar do nome, em foto oficial da loja",
+            "caption": "Capinha Run Club, em foto oficial da Gocase. O texto Seu Nome marca o lugar do nome gravado.",
+            "href": "https://www.gocase.com.br/capinha-para-celular-run-club/p",
+            "objectFit": "contain",
+            "aspectRatio": 1
+          }
+        ]
+      },
+      {
+        "heading": "Presente de Natal, acima dessa faixa",
+        "paragraphs": [
+          "O copo Lemon Fruit, de R$ 79,90, leva nome grátis e tem até cinco dias úteis de produção. Serve para quem usa copo térmico no dia a dia e quer algo com nome. Não serve para quem não usa copo térmico; e o verde custa mais, como mostra a tabela.",
+          "A Fresh grava nome, iniciais ou arte própria, e custa a partir de R$ 139,90 conforme a cor. A coleção com foto também inclui a Fresh. Serve para quem quer uma garrafa de maior tamanho com o nome gravado. Não serve para quem está em cima da data: veja o aviso de prazo abaixo da tabela.",
+          "A bolsa térmica Fruit Pro Clear custa R$ 179,90 e tem prazo de até três dias úteis. Traz o nome, segundo a página do produto. Não serve para amigo secreto de valor combinado: fica bem acima da faixa.",
+          "A mala de bordo Trip Clear custa R$ 449,90 e tem área de personalização no centro. Pedido com mala de bordo fica fora do frete grátis da loja. Serve para um presente grande, de uso frequente em viagem. Não serve se a pessoa quase não viaja.",
+          "A bolsa Joy Pro também aceita iniciais e nome; preço e prazo estão na página do produto."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/gocase/gocase-copo-lemon-fruit-oficial.webp",
+            "alt": "Copo térmico Lemon Fruit da Gocase, branco com estampa de limões e o texto Seu Nome, em foto oficial da loja",
+            "caption": "Copo Lemon Fruit, foto oficial da Gocase. O texto Seu Nome marca o lugar do nome gravado.",
+            "href": "https://www.gocase.com.br/copo-termico-ebook-lemon-fruit/p",
+            "objectFit": "contain",
+            "aspectRatio": 1
+          },
+          {
+            "src": "/images/reviews/gocase/gocase-garrafa-fresh-ebook-oficial.webp",
+            "alt": "Garrafa Térmica Fresh da Gocase, branca, em foto oficial da loja sobre fundo branco",
+            "caption": "Garrafa Fresh, foto oficial da Gocase na cor branca. Grava nome, iniciais ou foto.",
+            "href": "https://www.gocase.com.br/garrafa-termica-fresh-ebook-clear/p",
+            "objectFit": "contain",
+            "aspectRatio": 1
+          },
+          {
+            "src": "/images/reviews/gocase/gocase-bolsa-fruit-pro-clear-oficial.webp",
+            "alt": "Bolsa térmica Fruit Pro Clear da Gocase, rosa, com alça de ombro, em foto oficial da loja",
+            "caption": "Bolsa Fruit Pro Clear, foto oficial da Gocase na cor rosa.",
+            "href": "https://www.gocase.com.br/bolsa-termica-fruit-pro-clear/p",
+            "objectFit": "contain",
+            "aspectRatio": 1
+          },
+          {
+            "src": "/images/reviews/gocase/gocase-mala-trip-clear-oficial.webp",
+            "alt": "Mala de bordo Trip Clear da Gocase, preta, com rodinhas, em foto oficial da loja",
+            "caption": "Mala Trip Clear, foto oficial da Gocase na cor preta.",
+            "href": "https://www.gocase.com.br/mala-de-bordo-trip-clear/p",
+            "objectFit": "contain",
+            "aspectRatio": 1
+          }
+        ]
+      },
+      {
+        "heading": "Troca de personalizado: o que a loja diz",
+        "paragraphs": [
+          "Pela política que a loja publica para personalizados, nome, foto ou estampa são feitos para cada pedido e não têm troca por arrependimento. Com defeito de fabricação ou diferença no pedido, a loja pede fotos, vídeo e uma explicação para analisar.",
+          "Depois que a produção começa, a loja não cancela nem altera o pedido. Antes de pagar, confira o modelo do celular, o nome e a estampa, porque é aí que ainda dá para corrigir.",
+          "A garantia muda por produto. Estes são os prazos que a loja publica:"
+        ],
+        "bullets": [
+          "Fresh: 1 ano contra defeito de fabricação e 6 meses contra descascamento.",
+          "Copo Lemon Fruit: 1 ano contra defeito de fabricação e 90 dias para os outros defeitos em uso.",
+          "Garrafa Flow: 90 dias contra defeito de fabricação.",
+          "Capinha Run Club: 6 meses contra descascamento e amarelamento.",
+          "Bolsa Fruit Pro: 90 dias contra defeito de fabricação e 6 meses contra defeito de personalização.",
+          "Mala Trip: 1 ano contra defeitos de fabricação."
+        ],
+        "postParagraphs": [
+          "A loja não promete troca por erro de digitação no nome, por isso a conferência antes de pagar pesa mais que qualquer regra. Para o que vale em todos os produtos, leia o [guia de confiança da Gocase](/reviews/gocase-e-confiavel), que trata de entrega e devolução."
+        ]
+      },
+      {
+        "heading": "Quando o personalizado vale para o Natal",
+        "paragraphs": [
+          "Vale se o pagamento sai antes da data-limite do produto e o carrinho do seu CEP mostra chegada com folga antes do Natal. Se o pagamento ficar para depois de 15 de dezembro, passe: pela estimativa da loja, a postagem já passa do dia 18.",
+          "Para o amigo secreto, a capinha tem nome grátis e custa R$ 49,90. Ela leva até cinco dias úteis de produção, então pague antes da data-limite."
+        ],
+        "emphasis": "Para o Natal, o copo com nome é a escolha que eu faria: o nome sai grátis, e o prazo dele é de até cinco dias úteis. Confira a previsão do seu CEP antes de pagar."
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Qual é o cupom da Gocase? É o CECILIAA, com dois A no fim, que dá 5% OFF no site oficial, em todas as formas de pagamento.",
+          "Dá para personalizar com nome na Gocase? Sim. O copo Lemon Fruit e a capinha Run Club levam nome grátis, e a garrafa Fresh grava nome, iniciais ou arte própria.",
+          "Chega a tempo do Natal? Depende do pagamento até a data-limite do produto e do frete do seu CEP, que aparece no carrinho antes de pagar.",
+          "Dá para trocar se errar o nome? Não por arrependimento. Com defeito ou diferença no pedido, a loja analisa com fotos e vídeo, por isso confira o nome antes de pagar.",
+          "O cupom desconta o frete? O CECILIAA entra nos produtos; o frete do seu CEP aparece no carrinho antes de pagar."
+        ]
+      }
+    ]
+  },
+  {
     "id": 1107,
     "slug": "cupom-colaedecora-como-usar",
     "locale": "pt",
@@ -371289,7 +371540,10 @@ const reviewsChunk2: unknown[] = [
         ]
       }
     ]
-  },
+  }
+];
+
+const reviewsChunk3: unknown[] = [
   {
     "id": 1530,
     "slug": "cozinha-infantil-madeira-colaedecora",
@@ -371606,10 +371860,7 @@ const reviewsChunk2: unknown[] = [
         ]
       }
     ]
-  }
-];
-
-const reviewsChunk3: unknown[] = [
+  },
   {
     "id": 1560,
     "slug": "starlink-viagem-roam-planos-como-funciona",
