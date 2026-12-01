@@ -260,7 +260,7 @@ O Thermo Flame da Black Skull vem em pote de 60 ou de 120 tabletes, e o rótulo 
 
 A loja informa: o Thermo Flame é para maiores de 19 anos e pede consulta a um profissional de saúde antes do uso. A página diz ainda que ele não contém lactose nem glúten e que, depois de aberto o lacre interno, o pote deve ser consumido em até 30 dias, guardado em local seco e ao abrigo da luz.
 
-[PENDENTE: verso do rótulo] As advertências de cafeína do verso, com o limite diário e quem não deve usar, entram aqui depois da leitura.
+As fotos da loja mostram a frente do pote e a tabela nutricional, sem o verso. Leia as advertências no rótulo do pote que chegar.
 
 ---
 
@@ -323,7 +323,7 @@ Para comparar o preço com o Mercado Livre, veja [Black Skull no Mercado Livre o
 
 - Thermo Flame tem quantos mg de cafeína? O rótulo declara 360 mg por porção de 2 tabletes, nos dois potes; a conta por tablete está no capítulo da porção.
 - Thermo Flame emagrece? Este guia não trata de emagrecimento: mostra só o que o rótulo declara. Dúvida sobre peso é conversa com médico ou nutricionista.
-- Thermo Flame tem efeitos colaterais? A tabela do rótulo traz só a composição e não lista efeitos. Os avisos da página abrem o guia, e o nosso, sobre sensibilidade à cafeína, está no capítulo da porção. [PENDENTE: verso do rótulo] As advertências do verso entram aqui depois da leitura.
+- Thermo Flame tem efeitos colaterais? A tabela do rótulo traz só a composição e não lista efeitos. Os avisos da página abrem o guia, e o nosso, sobre sensibilidade à cafeína, está no capítulo da porção. As advertências do verso não aparecem nas fotos da loja: leia-as no rótulo do pote que chegar.
 - Thermo Flame tem sabor? Não: a página do produto diz que é sem sabor.
 - Qual é o cupom da Black Skull? O cupom da nossa parceria é o CECILIA10, com 10% OFF em todo o site oficial, em todas as formas de pagamento.
 
@@ -383,7 +383,7 @@ Mídia: seguir o `GUIA-MIDIA-EDITORIAL.md` no Job 6. Nenhuma foto de uso: ningu�
 | Preços por porção e por tablete; contas com CECILIA10 | Conta nossa sobre os preços acima | Conta refeita 01/12 |
 | 10% OFF em todo o site, em todas as formas de pagamento | `couponsData.ts` (black-skull) e dossiê da loja | Condição comercial |
 | Campo "Cupom de Desconto" da sacola e botão Adicionar | Mesmo passo de `pre-treino-black-skull-bope-ou-bone-crusher` e `black-skull-mercado-livre-ou-site`, no ar | Loja (não relido nesta rodada) |
-| Advertências de cafeína, limite diário, quem não deve usar | Verso do rótulo, não lido | [PENDENTE: verso do rótulo] |
+| Advertências do verso: o texto manda ler no pote | Galerias dos três produtos (VTEX, 01/12): frente, tabela, vitrine e logo, sem verso | Sem citar advertência do verso |
 
 ---
 
@@ -464,3 +464,9 @@ API pública VTEX (`products/search/<slug>/p`), campo `Price`, sem login e sem c
 - Kit de três potes de 60: R$ 68,12 (riscado de R$ 89,70 fora), mas com `AvailableQuantity` 0. As contas não mudam (R$ 0,76 por porção; R$ 61,31 e R$ 0,68 com o código).
 - As frases de ordem continuam verdadeiras: o pote de 120 tem a menor conta por porção (R$ 0,67), o kit fica entre os dois (R$ 0,76) e o de 60 custa menos na compra avulsa (R$ 34,90 contra R$ 39,90).
 - Verso do rótulo: a imagem nova da galeria (id 166007) mostra só a frente do pote; os dois [PENDENTE: verso do rótulo] seguem abertos. A frente traz "60 comprimidos" e "Peso Líq. 36 g". Pela tabela (1,6 g a cada 2 tabletes), o pote somaria 48 g. A divergência fica registrada aqui e não entra no texto, que cita só a porção da tabela.
+
+## Decisões do Bruno sobre a releitura (01/12/2026)
+
+- **Kit de três potes sem estoque:** o capítulo fica.
+- **Verso do rótulo:** o Bruno não tem o produto, e a loja não publica o verso. Conferi as galerias dos três produtos na API VTEX (60 tabletes: 166005 a 166008; 120: 166009 a 166012; kit: 166262 a 166265): só frente, tabela nutricional, vitrine e logo. As duas marcas `[PENDENTE: verso do rótulo]` saíram. No lugar delas, o texto diz que as fotos da loja não mostram o verso e manda ler as advertências no pote que chegar. Os avisos da ficha ("adultos acima de 19 anos", consultar profissional) e a referência da EFSA já estavam no texto e não mudam.
+- **Peso líquido:** a frente do pote de 120 diz "Peso Líq. 72 g" (0,6 g por tablete, a mesma proporção dos 36 g do pote de 60). A tabela diz 1,6 g a cada 2 tabletes (0,8 g por tablete). A divergência fica só aqui; o texto não cita peso líquido.
