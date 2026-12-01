@@ -32,7 +32,10 @@ Domínios oficiais lidos sem UTM de afiliado: https://www.probiotica.com.br e ht
   * Consultas Zero Lactose (28d): !whey zero lactose probiótica é bom (3 imp, pos 9,7) e !whey probiotica zero lactose é bom (2 imp, pos 10,5), 100% em /reviews/probiotica-e-boa.
 
 1.2 Bing Webmaster Tools (30 dias, 30/11/2026)
-- Domínio com 149 cliques e 6,9 mil impressões (CTR 2,16%); nenhuma URL de probiotica figurava no top páginas de 30 dias nem em AI Performance (Copilot).
+- Domínio com 149 cliques e 6,9 mil impressões (CTR 2,16%).
+- Search Performance (30 dias): nenhuma URL contendo "probiotica" figurou no PageTrafficReport (top páginas); no KeywordReport, a consulta "whei probiotica x whei dux diferenças" registrou 1 clique, 1 impressão, CTR 100% e posição média 3.
+- AI Performance (Copilot Grounding Pages, AIPageStatsReport): o comparativo multi-loja https://emcasacomcecilia.com/reviews/max-titanium-ou-probiotica somou 22 citações em 30 dias (17 citações na janela de 7 dias); nenhuma URL exclusiva de probiotica apareceu no relatório de páginas citadas.
+- IndexNow (IndexNowSubmittedUrls): as 13 URLs publicadas até 25/11/2026 (/cupons/probiotica e 12 reviews, incluindo max-titanium-ou-probiotica, probiotica-ou-dux e probiotica-ou-integralmedica) constam submetidas entre 16/11 e 25/11/2026.
 
 1.3 Google Trends (Brasil, Pesquisa na Web, Últimos 90 dias: 30/08 a 30/11/2026)
 - Âncora probiotica (média 48) contra 100 pure whey (3), creatina probiotica (1), massa nitro (<1) e monster pack (1).
@@ -125,17 +128,17 @@ A promoção de brindes é válida por tempo limitado e poderá ser encerrada a 
 ================================================================================
 CEP público de referência utilizado nas simulações: 01310-100 (São Paulo, SP, piso de frete grátis R$ 104,00). Carrinho esvaziado a 0 itens ao final.
 
-- Valores unitários observados no carrinho VTEX com PRO10EMCASACOMCECILIA:
-  * Hipercalórico Mass Monster 3200 3 kg: R$ 186,40 -> R$ 167,76 (-R$ 18,64)
-  * Hiper 100% Whey 900 g: R$ 124,90 -> R$ 116,16 (-R$ 8,74)
-  * 100% Pure Whey Pote 900 g: R$ 252,49 -> R$ 247,44 (-R$ 5,05)
-  * 100% Pure Whey Refil 900 g: R$ 235,65 -> R$ 230,94 (-R$ 4,71)
-  * 100% Pure Whey Zero Lactose Pote 900 g: R$ 241,97 -> R$ 237,13 (-R$ 4,84)
-  * Creatina Monohidratada Pura 300 g: R$ 59,89 -> R$ 58,69 (-R$ 1,20)
-  * Creatina Monohidratada Pura 100 g: R$ 33,89 -> R$ 33,21 (-R$ 0,68)
-  * Creatina Monodose 30 sachês de 5 g: R$ 69,89 -> R$ 68,49 (-R$ 1,40)
-  * Hipercalórico Massa Nitro Refil 2,52 kg: R$ 105,89 -> R$ 103,77 (-R$ 2,12)
-  * Pré-Treino Epic 300 g: R$ 88,89 -> R$ 87,11 (-R$ 1,78)
+- Valores unitários observados no carrinho VTEX com PRO10EMCASACOMCECILIA (com o sabor/versão exato do SKU adicionado):
+  * Hipercalórico Mass Monster 3200 3 kg (Morango): R$ 186,40 -> R$ 167,76 (-R$ 18,64)
+  * Hiper 100% Whey 900 g (Baunilha): R$ 124,90 -> R$ 116,16 (-R$ 8,74)
+  * 100% Pure Whey Pote 900 g (Baunilha): R$ 252,49 -> R$ 247,44 (-R$ 5,05)
+  * 100% Pure Whey Refil 900 g (Baunilha): R$ 235,65 -> R$ 230,94 (-R$ 4,71)
+  * 100% Pure Whey Zero Lactose Pote 900 g (Chocolate, skuId=40, mesmo preço de catálogo R$ 241,97 de Baunilha e Morango): R$ 241,97 -> R$ 237,13 (-R$ 4,84)
+  * Creatina Monohidratada Pura 300 g (Monohidratada): R$ 59,89 -> R$ 58,69 (-R$ 1,20)
+  * Creatina Monohidratada Pura 100 g (Monohidratada): R$ 33,89 -> R$ 33,21 (-R$ 0,68)
+  * Creatina Monodose 30 sachês de 5 g (Monohidratada): R$ 69,89 -> R$ 68,49 (-R$ 1,40)
+  * Hipercalórico Massa Nitro Refil 2,52 kg (Baunilha): R$ 105,89 -> R$ 103,77 (-R$ 2,12)
+  * Pré-Treino Epic 300 g (Limão): R$ 88,89 -> R$ 87,11 (-R$ 1,78)
 
 - Teste A (cruzamento do piso de frete grátis de R$ 104,00 em SP capital - uso interno de auditoria):
   * Sem cupom: Massa Nitro Refil 2,52 kg = R$ 105,89 + Entrega Expresso Grátis + brinde Kit Amostras Surpresa 2 amostras - V5 = Total R$ 105,89.
@@ -163,3 +166,27 @@ CEP público de referência utilizado nas simulações: 01310-100 (São Paulo, S
 
 5.2 Perfil Supley Laboratório de Alimentos e Suplementos Nutricionais (https://www.reclameaqui.com.br/empresa/supley-laboratorio-de-alimentos-e-suplementos-nutricionais/, 5 anos no RA, CNPJ 07.578.713/0001-86):
 - 6 meses exibidos em 01/12/2026 (01/05/2026 até 31/10/2026): Reputação Boa, nota 7,4/10 | 49 reclamações | 100% respondidas | 0 aguardando | 30 avaliadas | 80% solução | 60% voltariam | nota consumidor 5,87 | tempo médio 12 dias e 6 horas.
+
+================================================================================
+6. CONFERÊNCIA DE CONTRAPARTE INTEGRALMÉDICA EM 01/12/2026 (19h50-20h02 BRT)
+================================================================================
+Domínio oficial lido sem links de afiliado e sem submissão de cupons ou dados pessoais: https://www.integralmedica.com.br (carrinho esvaziado a 0 itens ao final).
+
+6.1 Política de frete grátis e entrega (home + /institucional/politica-de-entrega):
+- Piso nacional uniforme de frete grátis: R$ 280,00 ("Frete grátis p/ todo Brasil - Em compras acima de R$280,00"), aplicável na modalidade Normal, confirmado na barra de progresso da sacola (em R$ 218,00: "Faltam R$ 62,00 para ganhar frete grátis!"; em R$ 53,00: "Faltam R$ 227,00 para ganhar frete grátis!").
+- Prazos estimados por região em /institucional/politica-de-entrega: São Paulo capital e região metropolitana 0 a 4 dias úteis | Interior de SP 2 a 5 dias úteis | AM, MA e RR até 9 dias úteis | Demais estados 2 a 8 dias úteis.
+
+6.2 Preços no cartão, Pix, estoque por sabor e tabelas nutricionais em 01/12/2026:
+- Whey Protein Concentrado Pouch 900 g (/whey-protein-concentrado-pouch-900g/p): R$ 218,00 no cartão em até 4x de R$ 54,50 (riscado R$ 371,90; sem desconto separado de Pix na ficha ou na sacola) -> R$ 34,60 por 100 g de proteína e R$ 7,27 por porção. Estoque: disponível em Baunilha, Chocolate, Cookies And Cream e Gelato Di Latte; indisponível em Morango. Tabela Baunilha: porção 30 g (30 porções), 122 kcal, 21 g proteína (630 g/pacote), 5,1 g carboidratos (3,8 g açúcares totais, 0 g adicionados), 1,9 g gorduras totais, 65 mg sódio.
+- Whey Protein Concentrado Pouch 1,8 kg (/whey-protein-concentrado-pouch-1-8kg/p): R$ 366,00 no cartão em até 6x de R$ 61,00 (riscado R$ 659,90; R$ 347,70 no Pix com 5% OFF) -> R$ 29,05 por 100 g de proteína e R$ 6,10 por porção no cartão. Estoque: indisponível ("Avise-me quando voltar") em todos os 4 sabores listados (Baunilha, Chocolate, Cookies And Cream e Morango). Tabela Baunilha: porção 30 g (60 porções), 21 g proteína (1.260 g/pacote).
+- Whey Protein Concentrado Pote 900 g (/whey-protein-concentrado-900g/p): R$ 229,00 no cartão em até 4x de R$ 57,25 (riscado R$ 386,90; R$ 217,55 no Pix) -> R$ 36,35 por 100 g de proteína no cartão. Estoque: disponível apenas em Baunilha (demais 4 sabores indisponíveis). Tabela Baunilha publicada na ficha: 21 g proteína em 30 g (30 porções).
+- Whey Protein Isolado 900 g / Iso Triple Zero (/whey-protein-isolado-900g/p): R$ 423,00 no cartão em até 6x de R$ 70,50 (riscado R$ 625,90; sem desconto separado de Pix). Estoque: disponível nos 3 sabores (Chocolate, Baunilha e Morango). Tabela Baunilha: 26 g proteína em 30 g (Chocolate: 25 g em 30 g).
+- Creatina 100% Pura Hardcore 300 g (/creatina-100-pura-300g-integralmedica/p): R$ 53,00 no cartão (riscado R$ 79,90; R$ 50,35 no Pix com 5% OFF) -> R$ 17,67 por 100 g e R$ 0,88 por dose de 5 g no cartão. Estoque: disponível (Neutro, 60 porções de 5 g = 5.000 mg).
+- Creatina Hardcore Pote 500 g (/creatina-hardcore-500g-pote/p): R$ 79,00 no cartão (riscado R$ 109,90; sem desconto separado de Pix na ficha) -> R$ 15,80 por 100 g e R$ 0,79 por dose de 5 g no cartão (menor custo por grama em estoque). Estoque: disponível (Neutro, tabela publicada na ficha: porção 5 g = 5.000 mg, 100 porções; não contém glúten; pode conter leite, soja e ovo).
+- Creatina 100% Pura Pouch 1 kg (/creatina-100-pura-1kg/p): R$ 161,00 no cartão em até 3x de R$ 53,67 (riscado R$ 209,00; R$ 152,95 no Pix) -> R$ 16,10 por 100 g e R$ 0,81 por dose de 5 g no cartão. Estoque: indisponível ("Avise-me quando voltar").
+
+6.3 Simulações de frete para CEP público de referência (01310-100, São Paulo - SP) em /cart:
+- 1x Whey Protein Concentrado Pouch 900 g Baunilha (R$ 218,00, abaixo do piso de R$ 280,00): Normal R$ 12,21 (total R$ 230,21; R$ 36,54/100 g de proteína) | Expresso (pré-selecionado) R$ 16,43 (total R$ 234,43; R$ 37,21/100 g de proteína). Ponto de virada contra o Refil 900 g da Probiótica com código (R$ 230,94 com frete grátis em SP capital >= R$ 104, Sudeste >= R$ 134 e Centro-Oeste >= R$ 204): frete > R$ 12,94 no desembolso do pedido, e frete > R$ 24,49 (total > R$ 242,49) no custo por 100 g de proteína (630 g vs. 600 g de proteína no pacote).
+- 2x Whey Protein Concentrado Pouch 900 g (R$ 436,00, acima de R$ 280,00): Normal Grátis | Expresso R$ 16,43.
+- 1x Creatina 100% Pura 300 g (R$ 53,00 cartão): Normal R$ 9,81 | Expresso R$ 15,60.
+- Carrinho esvaziado a 0 itens ao final ("Seu carrinho está vazio").

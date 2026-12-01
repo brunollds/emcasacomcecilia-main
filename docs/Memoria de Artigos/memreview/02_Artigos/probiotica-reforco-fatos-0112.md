@@ -26,9 +26,9 @@ Registro consolidado da coleta em `probiotica.com.br` e `secure.probiotica.com.b
 4. **Valores reais com `PRO10EMCASACOMCECILIA` no carrinho VTEX (`01/12/2026`):**
    - `Mass Monster 3200 3 kg`: `R$ 186,40 -> R$ 167,76` (`-R$ 18,64`, `10,00%` exato no item; uso interno da porcentagem).
    - `Hiper 100% Whey 900 g`: `R$ 124,90 -> R$ 116,16` (`-R$ 8,74`).
-   - `100% Pure Whey Pote 900 g`: `R$ 252,49 -> R$ 247,44` (`R$ 41,24` por 100 g de proteína).
-   - `100% Pure Whey Refil 900 g`: `R$ 235,65 -> R$ 230,94` (`R$ 38,49` por 100 g de proteína).
-   - `100% Pure Whey Zero Lactose Pote 900 g`: `R$ 241,97 -> R$ 237,13` (`R$ 35,93` por 100 g de proteína em Baunilha/Morango `22 g`; `R$ 37,64` no Chocolate `21 g`).
+   - `100% Pure Whey Pote 900 g` (`Baunilha`): `R$ 252,49 -> R$ 247,44` (`R$ 41,24` por 100 g de proteína).
+   - `100% Pure Whey Refil 900 g` (`Baunilha`): `R$ 235,65 -> R$ 230,94` (`R$ 38,49` por 100 g de proteína).
+   - `100% Pure Whey Zero Lactose Pote 900 g` (testado no sabor `Chocolate`, `skuId=40`, mesmo preço de catálogo de `R$ 241,97` dos três sabores): `R$ 241,97 -> R$ 237,13` (`R$ 37,64` por 100 g de proteína no `Chocolate` de `21 g`/dose; no mesmo `R$ 237,13`, equivale a `R$ 35,93` em `Baunilha`/`Morango` de `22 g`/dose).
    - `Creatina Monohidratada Pura 300 g`: `R$ 59,89 -> R$ 58,69` (`R$ 19,56` por 100 g; `R$ 0,98` por dose).
    - `Creatina Monohidratada Pura 100 g`: `R$ 33,89 -> R$ 33,21` (`R$ 33,21` por 100 g; `R$ 1,66` por dose).
    - `Creatina Monodose 30 sachês`: `R$ 69,89 -> R$ 68,49` (`R$ 45,66` por 100 g; `R$ 2,28` por sachê).
@@ -77,7 +77,12 @@ Registro consolidado da coleta em `probiotica.com.br` e `secure.probiotica.com.b
   - Sabores no catálogo (`6`): `Brazilian Fruits`, `Frutas Vermelhas`, `Guaraná com Laranja`, `Limão`, `Melancia` e `Tipo Energético`.
   - Avisos do rótulo: indicado para maiores de `19` anos; não deve ser consumido por gestantes, lactantes e crianças; `"LACTOSE: Não contém"`, `"NÃO CONTÉM GLÚTEN"`, `"PODE CONTER LEITE, OVO E SOJA"`; edulcorante sucralose e corantes artificiais conforme o sabor (amarelo tartrazina no Limão).
 
-## 6. Handoffs Registrados (Aguardando Liberação do Bruno)
+## 6. Contraparte Integralmédica em `01/12/2026` (`probiotica-ou-integralmedica`)
+
+- **Frete grátis oficial (`integralmedica.com.br`):** piso nacional único de **`R$ 280,00`** na modalidade `Normal`. Em um CEP de São Paulo (`01310-100`), `1x Pouch 900 g` (`R$ 218,00`) cobrou `R$ 12,21` no `Normal` (`R$ 230,21`) e `R$ 16,43` no `Expresso` pré-selecionado (`R$ 234,43`). Contra o `Refil 900 g` da Probiótica com código (`R$ 230,94` e frete grátis em SP capital `>= R$ 104`, Sudeste `>= R$ 134` e Centro-Oeste `>= R$ 204`), o ponto de virada é frete **`> R$ 12,94`** no desembolso do pedido e **`> R$ 24,49`** (total `> R$ 242,49`) no custo por 100 g de proteína (`630 g` vs. `600 g`).
+- **Preços no cartão e estoque em `01/12/2026`:** `Whey Pouch 900 g` **`R$ 218,00`** (`R$ 34,60/100 g` de proteína, em estoque em 4 de 5 sabores, incluindo `Baunilha`); `Whey Pouch 1,8 kg` **`R$ 366,00`** (`R$ 347,70` Pix, `R$ 29,05/100 g` no cartão, **sem estoque** nos 4 sabores); `Whey Pote 900 g` **`R$ 229,00`** (`R$ 217,55` Pix, `R$ 36,35/100 g`, disponível em `Baunilha`); `Whey Isolado 900 g` **`R$ 423,00`** (em estoque); `Creatina 300 g` **`R$ 53,00`** (`R$ 50,35` Pix, `R$ 17,67/100 g`, em estoque); `Creatina 500 g pote` **`R$ 79,00`** (**`R$ 15,80/100 g`**, menor valor da tabela e em estoque); `Creatina 1 kg pouch` **`R$ 161,00`** (`R$ 152,95` Pix, `R$ 16,10/100 g`, **sem estoque**).
+
+## 7. Handoffs Registrados (Aguardando Liberação do Bruno)
 
 1. **Sessão de Cupons (`src/lib/couponsData.ts`, bloco `probiotica`):**
    - O `#1621` já atualizou `lastVerified` e `testedAt` para `2026-12-01` e incluiu `cupom-probiotica-primeira-compra` em `relatedContent`.
