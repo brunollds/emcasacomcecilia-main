@@ -143139,6 +143139,168 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/maquiagem-natal/maquiagem-natal-base-oceane-skin-tint-400m.webp",
+      "local_url": "/images/reviews/maquiagem-natal/maquiagem-natal-base-oceane-skin-tint-400m.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 14270,
+      "sha256": "322e7e1b690c106a9a3c4726790520fb296223e184af6ffd45138391d4e2a1c5",
+      "width": 800,
+      "height": 800,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "maquiagem-natal-base-oceane-skin-tint-400m.webp",
+      "storage_filename": "maquiagem-natal-base-oceane-skin-tint-400m.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/maquiagem-natal-reveillon-oceane-biobio.json",
+        "src/lib/generated/content-index.ts",
+        "src/lib/generated/media-delivery-map.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/maquiagem-natal-reveillon-oceane-biobio.json",
+          "line": 79,
+          "column": 19,
+          "literal": "/images/reviews/maquiagem-natal/maquiagem-natal-base-oceane-skin-tint-400m.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386493,
+          "column": 21,
+          "literal": "/images/reviews/maquiagem-natal/maquiagem-natal-base-oceane-skin-tint-400m.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/media-delivery-map.json",
+          "line": 4067,
+          "column": 4,
+          "literal": "/images/reviews/maquiagem-natal/maquiagem-natal-base-oceane-skin-tint-400m.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/322e7e1b690c106a9a3c4726790520fb296223e184af6ffd45138391d4e2a1c5/maquiagem-natal-base-oceane-skin-tint-400m.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/322e7e1b690c106a9a3c4726790520fb296223e184af6ffd45138391d4e2a1c5/maquiagem-natal-base-oceane-skin-tint-400m.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T17:16:46.950Z",
+      "verification_etag_or_digest": "322e7e1b690c106a9a3c4726790520fb296223e184af6ffd45138391d4e2a1c5",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/maquiagem-natal/maquiagem-natal-iluminador-oceane-golden-glow.webp",
+      "local_url": "/images/reviews/maquiagem-natal/maquiagem-natal-iluminador-oceane-golden-glow.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 14292,
+      "sha256": "8f1d7c49a12096e3afe3b32125f4effcda90caa5c278e6c83e9263a07001e43f",
+      "width": 800,
+      "height": 800,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "maquiagem-natal-iluminador-oceane-golden-glow.webp",
+      "storage_filename": "maquiagem-natal-iluminador-oceane-golden-glow.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/maquiagem-natal-reveillon-oceane-biobio.json",
+        "src/lib/generated/content-index.ts",
+        "src/lib/generated/media-delivery-map.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/maquiagem-natal-reveillon-oceane-biobio.json",
+          "line": 227,
+          "column": 19,
+          "literal": "/images/reviews/maquiagem-natal/maquiagem-natal-iluminador-oceane-golden-glow.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386641,
+          "column": 21,
+          "literal": "/images/reviews/maquiagem-natal/maquiagem-natal-iluminador-oceane-golden-glow.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/media-delivery-map.json",
+          "line": 4068,
+          "column": 4,
+          "literal": "/images/reviews/maquiagem-natal/maquiagem-natal-iluminador-oceane-golden-glow.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/8f1d7c49a12096e3afe3b32125f4effcda90caa5c278e6c83e9263a07001e43f/maquiagem-natal-iluminador-oceane-golden-glow.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/8f1d7c49a12096e3afe3b32125f4effcda90caa5c278e6c83e9263a07001e43f/maquiagem-natal-iluminador-oceane-golden-glow.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T17:16:46.951Z",
+      "verification_etag_or_digest": "8f1d7c49a12096e3afe3b32125f4effcda90caa5c278e6c83e9263a07001e43f",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/maquiagem-natal/maquiagem-natal-reveillon-oceane-biobio-capa.webp",
+      "local_url": "/images/reviews/maquiagem-natal/maquiagem-natal-reveillon-oceane-biobio-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 37564,
+      "sha256": "9f80720e4760643af9b4718c3b10effd0d055f2cfb6b61977d122c53e0942134",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "maquiagem-natal-reveillon-oceane-biobio-capa.webp",
+      "storage_filename": "maquiagem-natal-reveillon-oceane-biobio-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/maquiagem-natal-reveillon-oceane-biobio.json",
+        "src/lib/generated/content-index.ts",
+        "src/lib/generated/media-delivery-map.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/maquiagem-natal-reveillon-oceane-biobio.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/maquiagem-natal/maquiagem-natal-reveillon-oceane-biobio-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386437,
+          "column": 15,
+          "literal": "/images/reviews/maquiagem-natal/maquiagem-natal-reveillon-oceane-biobio-capa.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/media-delivery-map.json",
+          "line": 4069,
+          "column": 4,
+          "literal": "/images/reviews/maquiagem-natal/maquiagem-natal-reveillon-oceane-biobio-capa.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/9f80720e4760643af9b4718c3b10effd0d055f2cfb6b61977d122c53e0942134/maquiagem-natal-reveillon-oceane-biobio-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/9f80720e4760643af9b4718c3b10effd0d055f2cfb6b61977d122c53e0942134/maquiagem-natal-reveillon-oceane-biobio-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-01T17:16:46.951Z",
+      "verification_etag_or_digest": "9f80720e4760643af9b4718c3b10effd0d055f2cfb6b61977d122c53e0942134",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/max-titanium/bcaa-max-titanium-qual-escolher-411.webp",
       "local_url": "/images/reviews/max-titanium/bcaa-max-titanium-qual-escolher-411.webp",
       "media_kind": "image",
