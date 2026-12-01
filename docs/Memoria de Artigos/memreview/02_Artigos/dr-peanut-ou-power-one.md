@@ -271,7 +271,7 @@ No rótulo, a diferença é de receita: a Dr. Peanut soma proteína do soro do l
 | Lactose | contém | 0 g |
 | Adoçantes | maltitol, xilitol, sucralose e acessulfame de potássio; no Bueníssimo, o maltitol vem na lista do creme, antes dos outros | nenhum na lista |
 
-*Legenda: Dr. Peanut pela faixa entre os sabores, na tabela do pote de 600 g (leitura de 27/10). Power One Integral 1,005 kg pela tabela nutricional da página do produto, lida em 30/11. [RELER 01/12]*
+*Legenda: Dr. Peanut pela faixa entre os sabores, na tabela de cada sabor (relida em 30/11). Power One Integral 1,005 kg pela tabela nutricional da página do produto, lida em 30/11. [RELER 01/12]*
 
 A Power One Integral tem 27 g de proteína por 100 g, contra 17 a 20 g da Dr. Peanut, e 4 g de açúcar total, abaixo da faixa dela. Entre os sabores da Dr. Peanut, o açúcar total é o que mais muda: mais que dobra entre as pontas da faixa. Cada sabor está em [Dr. Peanut, sabor por sabor](/reviews/dr-peanut-melhor-sabor). Na Power One, o que pesa é a lista curta: um ingrediente e nenhum adoçante.
 
@@ -347,7 +347,7 @@ Capa (Job 6): só a Dr. Peanut, um pote de sabor com a marca, sem sabor de resul
 | # | Seção | Mostra | Origem | Alt sugerido | Legenda sugerida | href |
 |---|---|---|---|---|---|---|
 | 1 | O rótulo por 100 g | Pote de 250 g da Dr. Peanut, sabor Bueníssimo | Foto oficial da loja (ficha lida em 30/11) | Pote de 250 g da pasta de amendoim Dr. Peanut, sabor Bueníssimo | O Bueníssimo de 250 g: a lista de ingredientes traz proteína do soro do leite e adoçantes. Imagem: Dr. Peanut. | https://www.drpeanut.com.br/pasta-de-amendoim-buenissimo-com-whey-proteine/p (sponsored) |
-| 2 | O rótulo por 100 g | Tabela nutricional de um sabor Dr. Peanut de 600 g | Imagem da loja [LER NO NAVEGADOR: URL da tabela do sabor] | Tabela nutricional de um sabor da pasta Dr. Peanut de 600 g | Tabela do pote de 600 g: a proteína e os polióis estão aqui. Imagem: Dr. Peanut. | ficha do sabor (sponsored) [LER NO NAVEGADOR] |
+| 2 | O rótulo por 100 g | Tabela nutricional de um sabor Dr. Peanut de 600 g | Imagem da loja, tabela do sabor Avelã 600 g (https://drpeanut.vteximg.com.br/arquivos/ids/157231/Avela-600G.png) | Tabela nutricional de um sabor da pasta Dr. Peanut de 600 g | Tabela do pote de 600 g: a proteína e os polióis estão aqui. Imagem: Dr. Peanut. | ficha do sabor (sponsored) |
 | 3 | Quanto custa cada 100 g | Quadro de preços nosso, só texto, só depois da releitura de 01/12 | Montagem nossa | Quadro com o preço por 100 g das pastas das duas marcas | O preço por 100 g, pote a pote | nenhum |
 
 ## Matriz de claims
@@ -364,7 +364,7 @@ Capa (Job 6): só a Dr. Peanut, um pote de sabor com a marca, sem sabor de resul
 | Power One Integral 1,005 kg, por 100 g: 27 g de proteína, 4 g de açúcares totais, 0 g de açúcares adicionados, 0 g de lactose | Rótulo | Tabela nutricional da página do produto, 30/11 | lido |
 | Dr. Peanut: R$ 25,89 (250 g) e R$ 59,89 (600 g), por; riscado fora | Preço | Categoria `/pastas-de-amendoim`, 30/11 | [RELER 01/12] |
 | Dr. Peanut: todas as pastas da categoria são saborizadas | Catálogo | Categoria, 30/11 (19 produtos em 250 g e 600 g) | [RELER 01/12] |
-| Dr. Peanut: proteína 17 a 20 g, açúcares 4,6 a 10 g, polióis 6,4 a 20 g, açúcar adicionado 0 g | Rótulo | Tabela do pote de 600 g, leitura de 27/10 (briefing, 5.2) | [RELER 01/12] |
+| Dr. Peanut: proteína 17 a 20 g, açúcares 4,6 a 10 g, polióis 6,4 a 20 g, açúcar adicionado 0 g | Rótulo | Tabelas dos 12 sabores, relidas em 30/11 (seção "Releitura dos rótulos") | lido |
 | Dr. Peanut: os sabores levam proteína do soro do leite, lactose e adoçantes | Ficha | 12 fichas oficiais de sabor, 30/11 (lactose e maltitol); proteína do soro: leitura de 27/10 (briefing, 5.2) e Bueníssimo relido em 30/11 | lactose e adoçantes lidos; proteína do soro nos demais sabores segue da leitura de 27/10 |
 | Dr. Peanut: maltitol na composição dos 12 sabores; no Bueníssimo, na lista do creme, antes de xilitol, sucralose e acessulfame de potássio | Ficha | 12 fichas oficiais, 30/11 | lido; o conflito de 27/10 com a ficha do Bueníssimo fica resolvido |
 | DREMCASACOMCECILIA: 10%, todo o site, todas as formas de pagamento, soma com promoções, campo "Código" do carrinho | Condição comercial | `src/lib/couponsData.ts` (`dr-peanut`) | verificado |
@@ -381,7 +381,7 @@ Dr. Peanut (site oficial, preço exibido, sem Pix e sem cupom; leitura de 30/11)
 - Contas com DREMCASACOMCECILIA: R$ 23,30 (250 g, R$ 9,32 por 100 g) e R$ 53,90 (600 g, R$ 8,98 por 100 g)
 - Por 100 g sem o código: R$ 10,36 (250 g) e R$ 9,98 (600 g)
 - Catálogo: se a categoria segue só com pasta de sabor (frase "toda pasta leva sabor", no capítulo 1 e no FAQ)
-- Faixas do rótulo (17 a 20 g de proteína, 4,6 a 10 g de açúcares totais, 6,4 a 20 g de polióis): são da leitura de 27/10
+- Faixas do rótulo (17 a 20 g de proteína, 4,6 a 10 g de açúcares totais, 6,4 a 20 g de polióis): relidas em 30/11, sem diferença
 - Frete grátis da Dr. Peanut (dossiê, não relido em 30/11): conferir o mínimo no carrinho antes de citar
 
 Power One (listagem `loja.power1one.com.br/pastas-de-amendoim`, leitura de 30/11):
@@ -395,7 +395,7 @@ Power One (listagem `loja.power1one.com.br/pastas-de-amendoim`, leitura de 30/11
 Refazer depois da releitura: todas as contas por 100 g; "custa menos da metade por 100 g" (resposta rápida e capítulo de preço); "entre as pastas de sabor das duas marcas, a distância é bem menor"; "a Power One tem dois preços nesse tamanho"; "a menor conta por 100 g da tabela" e "o pote de 600 g sai abaixo do de 250 g, com ou sem o código" (quem escolhe o quê); e a conta com o código.
 
 Lacunas que seguem abertas e não entram no texto como fato:
-- [LER NO NAVEGADOR: URL da imagem da tabela do sabor de 600 g da Dr. Peanut]
+- Imagem 2: tabela do Avelã 600 g (id 157231), lida em 30/11.
 - Fichas da Power One não lidas: integral 500 g, crocante 500 g, Beijinho e Brigadeiro 500 g. Os sabores de 600 g estão com ingredientes cortados.
 - Sabor Leite em Pó da Power One: fora da tabela, por conflito entre a listagem (600 g, R$ 49,90) e a ficha (120 g, R$ 19,90).
 
@@ -454,3 +454,24 @@ Lote `docs/auditoria-capas/lote-20261130-dr-peanut-dp1-dp2/` (local, não versio
 - Frase de proteína e açúcar da Power One acrescentada à leitura do rótulo.
 - Resposta rápida reescrita para 58 palavras (sem o marcador de preço).
 - Capa refeita após a revisão externa (30/11): chamada Dr. Peanut / ou Power One? / Integral ou saborizada?; mesmas fotos; sha256 `62940011bcf5…`. A versão anterior está em `rejeitadas/v1/` do lote.
+
+## Releitura dos rótulos (30/11/2026, navegador)
+
+Tabelas nutricionais dos 12 sabores lidas nas imagens oficiais da galeria de cada ficha (drpeanut.vteximg.com.br, ids 157219, 156145, 157210, 157231, 156350, 156294, 157201, 156149, 156340, 156377, 156373 e 156691; cópias em `docs/auditoria-capas/lote-20261130-dr-peanut-dp1-dp2/rotulos-3011/`). Por 100 g:
+
+| Sabor | Proteína | Açúcares totais | Adicionados | Polióis | Sódio |
+|---|---|---|---|---|---|
+| Bueníssimo | 19 g | 6,6 g | 0 g | 6,7 g | 139 mg |
+| Chocolate Branco | 17 g | 5,1 g | 0 g | 19 g | 167 mg |
+| Bombom Italiano | 17 g | 7,4 g | 0 g | 17 g | 151 mg |
+| Avelã | 20 g | 5,5 g | 0 g | 6,4 g | 160 mg |
+| Cookies & Cream | 17 g | 4,6 g | 0 g | 20 g | 151 mg |
+| Leite em Pó | 20 g | 8,5 g | 0 g | 8,4 g | 193 mg |
+| Brownie | 19 g | 4,7 g | 0 g | 6,7 g | 127 mg |
+| Doce de Leite | 18 g | 9 g | 0 g | 12 g | 193 mg |
+| Pistache | 19 g | 7,6 g | 0 g | 16 g | 147 mg |
+| Banoffee | 17 g | 6,7 g | 0 g | 18 g | 147 mg |
+| Beijinho | 19 g | 10 g | 0 g | 8 g | 187 mg |
+| Caramelo Salgado (250 g) | 17 g | 8,7 g | 0 g | 19 g | 326 mg |
+
+Sem diferença em relação à leitura de 27/10: proteína 17 a 20 g, açúcares totais 4,6 a 10 g, adicionados 0 g, polióis 6,4 a 20 g, sódio 127 a 326 mg. As faixas do texto ficam como estão, agora com fonte de 30/11.

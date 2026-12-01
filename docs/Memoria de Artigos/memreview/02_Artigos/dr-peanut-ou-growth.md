@@ -285,7 +285,7 @@ Beijinho, Brownie e Chocolate Branco existem nas duas marcas. Banana, Brigadeiro
 
 ## Proteína e açúcar por 100 g
 
-A maior proteína por 100 g está em três pastas da Growth: a Integral, a Crocante e o Brigadeiro, com 24 g. Nos outros sabores as duas marcas ficam perto: a tabela abaixo mostra os da Growth, e os da Dr. Peanut vão de 17 a 20 g [LER NO NAVEGADOR: tabela de cada um dos 12 sabores da Dr. Peanut, proteína, açúcar e sódio; as faixas vêm da leitura anterior].
+A maior proteína por 100 g está em três pastas da Growth: a Integral, a Crocante e o Brigadeiro, com 24 g. Nos outros sabores as duas marcas ficam perto: a tabela abaixo mostra os da Growth, e os da Dr. Peanut vão de 17 a 20 g.
 
 No açúcar total, a Dr. Peanut vai de 4,6 a 10 g por 100 g, abaixo da maioria dos sabores da Growth. De açúcar adicionado, a Dr. Peanut declara 0 g em todos os sabores, e a Growth, de 0 a 0,3 g.
 
@@ -390,7 +390,7 @@ Nenhuma foto, print ou logo da Growth. Nenhuma tabela da Growth em imagem: os n�
 | Dr. Peanut só vende pasta com sabor (12 sabores, 250 g e 600 g) | Listagem `drpeanut.com.br/pastas-de-amendoim`, leitura do navegador | 30/11/2026 | lido |
 | Pix da Dr. Peanut, 3% sobre o valor com cupom | `couponsData.ts`, `stacking` do `dr-peanut` | 22/11/2026 | conferir no carrinho na releitura |
 | 10% do DREMCASACOMCECILIA, todas as formas de pagamento, soma com promoções; campo "Código" e botão Adicionar | `couponsData.ts`; teste de carrinho de 12/11, de outros produtos | 22/11/2026 | conta, não carrinho testado nesta pauta |
-| Tabela por 100 g da Dr. Peanut (proteína 17 a 20 g, açúcar 4,6 a 10 g, açúcar adicionado 0 g, sódio 127 a 326 mg) | Tabelas e fichas dos 12 sabores, leitura de 27/10/2026 | 27/10/2026 | [LER NO NAVEGADOR: tabela por sabor] |
+| Tabela por 100 g da Dr. Peanut (proteína 17 a 20 g, açúcar 4,6 a 10 g, açúcar adicionado 0 g, sódio 127 a 326 mg) | Tabelas dos 12 sabores, relidas no navegador | 30/11/2026 | lido |
 | Dr. Peanut: lactose declarada e maltitol na composição dos 12 sabores | Fichas oficiais `drpeanut.com.br/pastas-de-amendoim` e `/pasta-de-amendoim-buenissimo-com-whey-proteine/p` | 30/11/2026 | lido |
 | Growth Brigadeiro: "pode conter" leite; sucralose na lista; lactose não declarada | Ficha `gsuplementos.com.br/pasta-de-amendoim-sabor-brigadeiro-500gr-growth-supplements-p988070` | 30/11/2026 | lido |
 | Growth: preço de cartão e à vista, por ficha | Fichas `gsuplementos.com.br/pasta-de-amendoim-...` | 30/11/2026 | [RELER 01/12] |
@@ -480,3 +480,24 @@ Lote `docs/auditoria-capas/lote-20261130-dr-peanut-dp1-dp2/` (local, não versio
 - "Em todos os potes" trocado por "nos potes avulsos comparados" no preço, no veredito e na lista de frases dependentes da ordem; marcado com [RELER 01/12]. "Em qualquer pote" do veredito também trocado.
 - Fontes: linhas de lactose/maltitol e do Brigadeiro na tabela de fontes; a linha da tabela por sabor da Dr. Peanut ficou só com proteína, açúcar e sódio.
 - Capa refeita após a revisão externa (30/11): chamada Dr. Peanut / ou Growth? / Proteína e preço / por 100 g; mesmas fotos; sha256 `f68f2540b8df…`. A versão anterior está em `rejeitadas/v1/` do lote.
+
+## Releitura dos rótulos (30/11/2026, navegador)
+
+Tabelas nutricionais dos 12 sabores lidas nas imagens oficiais da galeria de cada ficha (drpeanut.vteximg.com.br, ids 157219, 156145, 157210, 157231, 156350, 156294, 157201, 156149, 156340, 156377, 156373 e 156691; cópias em `docs/auditoria-capas/lote-20261130-dr-peanut-dp1-dp2/rotulos-3011/`). Por 100 g:
+
+| Sabor | Proteína | Açúcares totais | Adicionados | Polióis | Sódio |
+|---|---|---|---|---|---|
+| Bueníssimo | 19 g | 6,6 g | 0 g | 6,7 g | 139 mg |
+| Chocolate Branco | 17 g | 5,1 g | 0 g | 19 g | 167 mg |
+| Bombom Italiano | 17 g | 7,4 g | 0 g | 17 g | 151 mg |
+| Avelã | 20 g | 5,5 g | 0 g | 6,4 g | 160 mg |
+| Cookies & Cream | 17 g | 4,6 g | 0 g | 20 g | 151 mg |
+| Leite em Pó | 20 g | 8,5 g | 0 g | 8,4 g | 193 mg |
+| Brownie | 19 g | 4,7 g | 0 g | 6,7 g | 127 mg |
+| Doce de Leite | 18 g | 9 g | 0 g | 12 g | 193 mg |
+| Pistache | 19 g | 7,6 g | 0 g | 16 g | 147 mg |
+| Banoffee | 17 g | 6,7 g | 0 g | 18 g | 147 mg |
+| Beijinho | 19 g | 10 g | 0 g | 8 g | 187 mg |
+| Caramelo Salgado (250 g) | 17 g | 8,7 g | 0 g | 19 g | 326 mg |
+
+Sem diferença em relação à leitura de 27/10: proteína 17 a 20 g, açúcares totais 4,6 a 10 g, adicionados 0 g, polióis 6,4 a 20 g, sódio 127 a 326 mg. As faixas do texto ficam como estão, agora com fonte de 30/11.
