@@ -1777,7 +1777,7 @@ const STORE_COUPONS: Coupon[] = [
       code: '4CW5Y',
       label: 'Código de indicação da Cecília',
       instructions: 'O botão desta página já abre a seleção do 4CW5Y. Se preferir, copie o código e pesquise no app ou no site da SHEIN: ele abre uma página com promoções e descontos escolhidos pela SHEIN.',
-      verifiedAt: '2026-09-01',
+      verifiedAt: '2026-12-01',
     },
     status: 'ativo',
     featured: false,
