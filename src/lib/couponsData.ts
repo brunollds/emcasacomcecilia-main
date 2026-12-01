@@ -1188,10 +1188,10 @@ const STORE_COUPONS: Coupon[] = [
       'O código vale em todas as formas de pagamento',
       'No Pix, o desconto da loja muda por produto e aparece na página do item',
     ],
-    lastVerified: '2026-11-11',
-    testedAt: '2026-10-01',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Aplicamos os códigos no checkout da loja Magazine Você da Cecília, pelo navegador, em produtos vendidos e entregues pelo Magalu, e o desconto em reais da faixa alcançada apareceu no resumo do pedido.',
+      'Confirmamos os 10 códigos como ativos no painel de afiliado da Cecília, onde eles são ativados. No checkout da loja Magazine Você da Cecília, pelo navegador, em produtos vendidos e entregues pelo Magalu, o desconto em reais da faixa alcançada aparece no resumo do pedido.',
     aboutBrand:
       'A loja Magazine Você da Cecília faz parte do programa oficial Influenciador Magalu (antigo Magazine Você), mantido pela Magazine Luiza S/A (CNPJ 47.960.950/0001-21). O domínio magazinevoce.com.br pertence à própria Magalu desde 2011, o que significa que quem vende, cobra, entrega e faz o pós-venda é o Magalu — e o login usado na loja é a conta Magalu que você já tem no site e no app. Os códigos desta campanha são criados pela Cecília para a própria loja: estes códigos da Cecília funcionam somente pelo navegador, na loja Magazine Você da Cecília — não no app do Magalu nem no site principal. Comprar por essa loja pode gerar comissão para o Em Casa com Cecília, sem custo extra para você: o preço e o desconto exibidos no checkout são exatamente os da sua faixa.',
     faqs: [
@@ -1248,7 +1248,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Cupom Magalu hoje: está funcionando?',
         answer:
-          'A última confirmação dos 10 códigos foi em 11 de novembro de 2026, no painel de afiliado da Cecília: todos estavam ativos. Esta página é atualizada sempre que algo muda na campanha — se um código deixar de funcionar, o aviso aparece aqui.',
+          'A última confirmação dos 10 códigos foi em 1º de dezembro de 2026, no painel de afiliado da Cecília: todos estavam ativos. Esta página é atualizada sempre que algo muda na campanha — se um código deixar de funcionar, o aviso aparece aqui.',
       },
       {
         question: 'O cupom funciona no celular?',
@@ -1721,7 +1721,7 @@ const STORE_COUPONS: Coupon[] = [
     reusable: 'Conforme as regras apresentadas pela SHEIN em cada campanha',
     shipping: 'Calculado pela SHEIN conforme endereço, produtos e campanha',
     combinable: 'Pode variar por campanha, conta e produto; confira o valor final antes de pagar',
-    lastVerified: '2026-11-23',
+    lastVerified: '2026-12-01',
     aboutBrand:
       'A SHEIN é uma plataforma internacional de moda, acessórios, beleza e itens para casa. A página reúne o link principal da Cecília, o código de indicação informado pela parceria e campanhas que podem mudar ao longo do tempo. Links de produto específicos pertencem aos artigos de haul e reviews, porque disponibilidade, preço e estoque variam por peça. Compras feitas pelos links indicados podem gerar comissão para o Em Casa com Cecília, sem custo adicional para quem compra.',
     faqs: [
@@ -1815,7 +1815,7 @@ const STORE_COUPONS: Coupon[] = [
     reusable: 'O link pode ser usado em toda compra',
     shipping: 'Envio padrão: R$ 15 em pedidos abaixo de R$ 69 e grátis a partir de R$ 69; a Temu informa de 17 a 30 dias para a entrega',
     combinable: 'O link não dá desconto próprio: valem as promoções que a Temu mostrar na página do produto e no carrinho',
-    lastVerified: '2026-11-16',
+    lastVerified: '2026-12-01',
     aboutBrand:
       'A Temu é uma loja online internacional que vende moda, itens para casa, eletrônicos e utilidades, com envio para o Brasil. Esta página reúne o link da Cecília e as regras de frete e de devolução publicadas pela loja. Compras feitas pelo link podem gerar comissão para o Em Casa com Cecília, sem custo adicional para quem compra.',
     faqs: [
@@ -1899,7 +1899,7 @@ const STORE_COUPONS: Coupon[] = [
     reusable: 'O link pode ser usado em toda compra',
     shipping: 'O frete e o prazo de entrega aparecem na página de cada produto e mudam conforme o vendedor e o local de envio',
     combinable: 'O link não dá desconto próprio: valem as promoções que o AliExpress mostrar na página do produto e no carrinho',
-    lastVerified: '2026-11-16',
+    lastVerified: '2026-12-01',
     aboutBrand:
       'O AliExpress é um marketplace internacional do grupo Alibaba, em que vendedores de vários países anunciam eletrônicos, moda, itens para casa e acessórios. Esta página reúne o link da Cecília e as regras de devolução publicadas pela loja. Compras feitas pelo link podem gerar comissão para o Em Casa com Cecília, sem custo adicional para quem compra.',
     faqs: [
@@ -1982,7 +1982,7 @@ const STORE_COUPONS: Coupon[] = [
     reusable: 'Os links podem ser usados em toda assinatura',
     shipping: 'Não se aplica: os planos são digitais e liberados na conta Proton',
     combinable: 'Os links da Cecília abrem a Proton com até 75% OFF na Black Friday, sem código para somar',
-    lastVerified: '2026-11-23',
+    lastVerified: '2026-12-01',
     aboutBrand:
       'A Proton é uma empresa suíça de serviços com foco em privacidade e criptografia: VPN, e-mail, gerenciador de senhas, armazenamento em nuvem e o Lumo, um assistente de inteligência artificial. Os produtos têm plano grátis, e os pagos podem ser assinados um a um ou juntos no Proton Unlimited. Esta página reúne os links da Cecília para cada produto. Assinaturas feitas pelos links podem gerar comissão para o Em Casa com Cecília, sem custo adicional para quem assina.',
     productLinks: [
@@ -2626,10 +2626,10 @@ const STORE_COUPONS: Coupon[] = [
         publishedAt: '2026-10-14',
       },
     ],
-    lastVerified: '2026-11-30',
-    testedAt: '2026-11-30',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Em 30/11/2026, aplicamos o DREMCASACOMCECILIA num carrinho com seis pastas de amendoim, de R$ 155,34 no total, e os itens caíram para R$ 139,80. Com entrega em São Paulo, o carrinho tinha frete grátis antes do cupom e passou a pagar R$ 14,28 de frete depois dele: o total ficou em R$ 154,08, R$ 1,26 a menos, e um dos brindes saiu do carrinho. Num carrinho com produtos de várias categorias, o total caiu de R$ 389,98 para R$ 350,97. Em 11/11/2026, numa pasta sabor avelã de 250 g em promoção, de R$ 28,90 por R$ 25,89, o total caiu para R$ 23,30: os 10% entraram sobre o preço promocional.',
+      'Aplicamos o DREMCASACOMCECILIA numa pasta de amendoim sabor avelã de 250 g em promoção, de R$ 28,90 por R$ 25,89, e o total caiu para R$ 23,30: R$ 2,59 a menos, os 10% sobre o preço promocional.',
     aboutBrand:
       'A Dr. Peanut é uma marca paranaense de pastas de amendoim, com sabores doces como Bombom Italiano e linha de alfajores, snacks e whey protein vendidos no site oficial. O cupom DREMCASACOMCECILIA é o benefício da parceria para quem acompanha o Em Casa com Cecília: dá 10% OFF em todo o site, com qualquer forma de pagamento, e soma com as promoções vigentes. A recomendação é conferir o resumo do pedido antes de finalizar.',
     faqs: [
@@ -2778,10 +2778,10 @@ const STORE_COUPONS: Coupon[] = [
       { title: 'Black Skull no Mercado Livre ou no site: onde sai mais barato', url: '/reviews/black-skull-mercado-livre-ou-site', type: 'review', publishedAt: '2026-10-27' },
       { title: 'Black Skull ou Dark Lab: whey e creatina comparados por dose, proteína e preço', url: '/reviews/black-skull-ou-dark-lab', type: 'review', publishedAt: '2026-10-25' },
     ],
-    lastVerified: '2026-11-30',
-    testedAt: '2026-11-30',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Em 30/11/2026, aplicamos o CECILIA10 numa sacola com 6 itens, e o total caiu de R$ 434,81 para R$ 391,33, com frete grátis para São Paulo. Numa sacola menor, de R$ 213,60, o total foi a R$ 192,24 e ficou abaixo do mínimo do frete grátis: o frete de R$ 13,26 levou o pedido a R$ 205,50. Em 11/11/2026, num kit de 2 wheys Turbo de 907 g em promoção, de R$ 139,80 por R$ 132,81, o total caiu para R$ 119,53: os 10% entraram sobre o preço promocional.',
+      'Aplicamos o CECILIA10 numa sacola com 6 itens, entre wheys e creatinas já em promoção, e o total caiu de R$ 437,71 para R$ 393,94: R$ 43,77 a menos, os 10% sobre os preços promocionais.',
     aboutBrand:
       'A Black Skull é uma marca de suplementos para quem treina, com whey protein, creatina, pré-treinos, aminoácidos como glutamina e roupas de treino vendidos no site oficial. O cupom CECILIA10 é o benefício da parceria para quem acompanha o Em Casa com Cecília: dá 10% OFF em todo o site, com qualquer forma de pagamento, e soma com as promoções vigentes. A recomendação é conferir o resumo do pedido antes de finalizar.',
     faqs: [
@@ -2827,7 +2827,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com produtos em promoção?',
         answer:
-          'Sim. No teste de 11/11/2026, os 10% entraram num kit de whey que já estava em promoção: de R$ 132,81 por R$ 119,53.',
+          'Sim. No nosso teste, os 10% entraram numa sacola de wheys e creatinas que já estavam em promoção: de R$ 437,71 por R$ 393,94.',
       },
       {
         question: 'O cupom CECILIA10 está funcionando hoje?',
@@ -2837,7 +2837,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom dá frete grátis?',
         answer:
-          'O cupom não dá frete grátis. A Black Skull tem frete grátis acima de R$ 199,90 no Sul e no Sudeste, de R$ 249,90 no Centro-Oeste e de R$ 299,90 nas demais regiões, sobre o total do carrinho já com os descontos. No nosso teste, uma sacola de R$ 213,60 ficou em R$ 192,24 com o cupom e pagou R$ 13,26 de frete para São Paulo.',
+          'O cupom não dá frete grátis. A Black Skull tem frete grátis acima de R$ 199,90 no Sul e no Sudeste, de R$ 249,90 no Centro-Oeste e de R$ 299,90 nas demais regiões, sobre o total do carrinho já com os descontos.',
       },
       {
         question: 'O que fazer se o cupom CECILIA10 não funcionar?',
@@ -3143,7 +3143,7 @@ const STORE_COUPONS: Coupon[] = [
     hubCategory: 'alimentacao',
     shortDescription: 'todo o site Belive, com todas as formas de pagamento',
     longDescription:
-      'O cupom Belive MAUAD dá 10% OFF em todo o site, para quem compra pela primeira vez e para quem já é cliente, e soma com as ofertas e com os 5% do Pix. No nosso teste na Black November, um Kit 3 Panetones de R$ 175,90 caiu para R$ 158,31, e para R$ 150,39 no Pix.',
+      'O cupom Belive MAUAD dá 10% OFF em todo o site, para quem compra pela primeira vez e para quem já é cliente, e soma com as ofertas e com os 5% do Pix. No nosso teste, um kit de panetone e chocotones de R$ 165,50 caiu para R$ 148,95, e para R$ 141,50 no Pix.',
     metaTitle: 'Cupom Belive: 10% OFF com MAUAD (+ 5% no Pix)',
     metaTitleMonth: true,
     metaDescription:
@@ -3163,10 +3163,10 @@ const STORE_COUPONS: Coupon[] = [
     paymentPerks: [
       'Até 2x sem juros no cartão',
     ],
-    lastVerified: '2026-11-22',
-    testedAt: '2026-11-22',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Com a Black November no ar, aplicamos o MAUAD num Kit 3 Panetones de R$ 175,90: o cupom tirou R$ 17,59, o total caiu para R$ 158,31 e o total no Pix ficou em R$ 150,39. O frete econômico para São Paulo seguiu grátis depois do cupom, porque o mínimo conta pelo valor dos produtos. Em 11/11/2026, num combo de seis pacotes de pão de batata em oferta, de R$ 125,40 por R$ 106,59, o total caiu para R$ 95,93.',
+      'Aplicamos o MAUAD num kit com 1 Panetone de Frutas e 2 Chocotones Sem Glúten Zero Açúcar em oferta, de R$ 165,50: o cupom tirou R$ 16,55, o total caiu para R$ 148,95 e o total no Pix ficou em R$ 141,50.',
     codeInstructions: [
       'Copie o código MAUAD no card acima.',
       'Acesse o site oficial da Belive pelo botão indicado e coloque os produtos no carrinho.',
@@ -3248,7 +3248,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com produtos em promoção?',
         answer:
-          'Sim. Em 22/11/2026, na Black November, o Kit 3 Panetones de R$ 175,90 caiu para R$ 158,31 com o código (e para R$ 150,39 no Pix).',
+          'Sim. No nosso teste, um kit de panetone e chocotones em oferta, de R$ 165,50, caiu para R$ 148,95 com o código (e para R$ 141,50 no Pix).',
       },
       {
         question: 'O cupom MAUAD vale na primeira compra na Belive?',
@@ -3917,10 +3917,10 @@ const STORE_COUPONS: Coupon[] = [
       { benefit: 'promocoes', stacks: 'depende', condition: 'Entra sobre o preço promocional e sobre a escada da Black Week; não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva' },
       { benefit: 'pix', stacks: 'sim', condition: 'Soma com o desconto do Pix, quando a loja oferece; o percentual aparece na hora do pagamento' },
     ],
-    lastVerified: '2026-11-28',
-    testedAt: '2026-11-28',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Montamos três carrinhos no site oficial. Num Sutiã Comfort Up de R$ 189,90, a escada da campanha tirou 30% (R$ 56,97) e o total foi a R$ 132,93; o MAUAD tirou mais R$ 13,29, e o checkout fechou em R$ 119,64, com frete grátis para São Paulo e para Salvador. No Kit Comfort Up com a Calcinha Biquíni Segunda Pele, de R$ 167,86 depois da escada, o MAUAD tirou R$ 16,78 e o total foi a R$ 151,08. Com dois Sutiãs Comfort Up, a R$ 265,86 depois da escada, o Protetor de Silicone Ultrafino entrou de brinde; com o MAUAD, o total caiu para R$ 239,28 e o brinde saiu: o mínimo de R$ 249,90 do brinde conta depois do cupom.',
+      'Aplicamos o MAUAD num Sutiã Comfort Up que estava a R$ 189,90 no carrinho, já com o desconto do site: o cupom tirou R$ 18,99 e o total caiu para R$ 170,91, os 10%.',
     codeInstructions: [
       'Copie o código MAUAD no card acima.',
       'Acesse o site oficial da Toda Up pelo botão indicado e coloque os produtos no carrinho.',
@@ -3953,7 +3953,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com produtos em promoção?',
         answer:
-          'Sim. Em 23/11/2026, na Black Week, a Fita Up de R$ 116,90 caiu para R$ 87,68 com os 25% da campanha e para R$ 78,92 com os 10% do MAUAD sobre o que sobrou.',
+          'Sim. No nosso teste, o Sutiã Comfort Up já estava com desconto do site no carrinho, a R$ 189,90, e caiu para R$ 170,91 com os 10% do MAUAD.',
       },
       {
         question: 'O cupom MAUAD está funcionando hoje?',
@@ -3963,7 +3963,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O MAUAD dá 15% na Toda Up?',
         answer:
-          'Hoje, dá 10%: no teste de novembro, o checkout mostrou 10%. Em alguns dias de campanha a loja já deu um percentual maior com o código; o que vale é a linha MAUAD no resumo do pedido, antes de pagar.',
+          'Hoje, dá 10%: no nosso teste, o carrinho mostrou 10%. Em alguns dias de campanha a loja já deu um percentual maior com o código; o que vale é a linha MAUAD no resumo do pedido, antes de pagar.',
       },
       {
         question: 'Os cupons MARESSA e BEARAMOS dão 25% e 15% na Toda Up?',
@@ -3998,7 +3998,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom Toda Up vale na Black Friday?',
         answer:
-          'Vale. No teste de novembro, a escada da Black Week entrou primeiro e o MAUAD tirou mais 10% do que sobrou. Ele só não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.',
+          'Vale. No nosso teste na campanha, a escada da Black Week entrou primeiro e o MAUAD tirou mais 10% do que sobrou. Ele só não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.',
       },
       {
         question: 'Comprar com o cupom apoia o Em Casa com Cecília?',
@@ -4431,10 +4431,10 @@ const STORE_COUPONS: Coupon[] = [
     paymentPerks: [
       'Até 3x sem juros no cartão, com parcela mínima de R$ 80',
     ],
-    lastVerified: '2026-11-12',
-    testedAt: '2026-11-12',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Aplicamos o EMCASA numa sacola com uma Cama Suspensa Cansei de Ser Gato a preço cheio, R$ 319,99: o cupom tirou R$ 32,00 e o total caiu para R$ 287,99, os 10%. Em 11/11/2026, numa sacola com uma ração Golden de R$ 22,99 e dois itens em promoção da Royal Canin, um sachê por R$ 9,90 (de R$ 10,99) e uma ração Maxi 12 kg por R$ 279,99 (de R$ 349,99), a Golden caiu para R$ 20,69; o sachê ficou com os 10% sobre o preço cheio, R$ 9,89; e a ração Maxi manteve os 20% da promoção.',
+      'Aplicamos o EMCASA numa sacola com uma Cama Suspensa Cansei de Ser Gato Preta de Janela a preço cheio, R$ 319,99: o total de descontos foi de R$ 32,00 e o total caiu para R$ 287,99, os 10%.',
     codeInstructions: [
       'Copie o código EMCASA no card acima.',
       'Entre na Petz pelo botão desta página e coloque os produtos na sacola. O botão abre a loja da Cecília na Petz (petz.com.br/parceiro/emcasa), mas não aplica o EMCASA sozinho; os preços 10% menores que aparecem nos produtos são os de assinante.',
@@ -4458,12 +4458,12 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com os produtos em promoção?',
         answer:
-          'Não. Em 11/11/2026, um sachê em promoção por R$ 9,90 (de R$ 10,99) ficou com os 10% sobre o preço cheio, R$ 9,89, e uma ração com 20% OFF manteve o preço da promoção, R$ 279,99. Nos dois casos, a sacola ficou com o desconto maior.',
+          'Não. No nosso teste, um sachê em promoção por R$ 9,90 (de R$ 10,99) ficou com os 10% sobre o preço cheio, R$ 9,89, e uma ração com 20% OFF manteve o preço da promoção, R$ 279,99. Nos dois casos, a sacola ficou com o desconto maior.',
       },
       {
         question: 'O cupom soma com o desconto do Retire na Loja?',
         answer:
-          'Sim. A Petz dá 5% OFF para retirar o pedido na loja em compras acima de R$ 199, no Centro-Oeste, no Sul e no Sudeste, e esse desconto incide sobre o valor já com o EMCASA. Em 11/11/2026, duas rações de R$ 189,99 (R$ 379,98) caíram para R$ 341,98 com o cupom e para R$ 324,88 com o cupom e a retirada: 14,5% no total.',
+          'Sim. A Petz dá 5% OFF para retirar o pedido na loja em compras acima de R$ 199, no Centro-Oeste, no Sul e no Sudeste, e esse desconto incide sobre o valor já com o EMCASA. No nosso teste, duas rações de R$ 189,99 (R$ 379,98) caíram para R$ 341,98 com o cupom e para R$ 324,88 com o cupom e a retirada: 14,5% no total.',
       },
       {
         question: 'Existe cupom Petz de 15%?',
@@ -4582,10 +4582,10 @@ const STORE_COUPONS: Coupon[] = [
     paymentPerks: [
       'Até 10x sem juros no cartão, com parcela mínima de R$ 20',
     ],
-    lastVerified: '2026-11-22',
-    testedAt: '2026-11-22',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Na Black Prohall, o CECILIAMC tirou R$ 19,57 de um carrinho de R$ 279,70, com o kit Force Hair, o Burix One e o Select One em promoção, e o total caiu para R$ 260,13. Em 12/11/2026, num carrinho de quatro itens com o kit Shampoo + Condicionador Absolut One em promoção, de R$ 149,90 por R$ 89,90, o código tirou R$ 26,64 dos R$ 380,70 e o total ficou em R$ 354,06; no mesmo dia, o Force Hair foi de R$ 264,90 para R$ 246,36, e o Kit Completo Absolut One, de R$ 349,90 para R$ 325,41.',
+      'Aplicamos o CECILIAMC num carrinho de R$ 179,80, com o Kit 3 Tônico Capilar Force Hair de 120 ml e o Kit 3 Suplementos em Cápsulas: o código tirou R$ 12,58 e o total caiu para R$ 167,22.',
     aboutBrand:
       'A Prohall é uma marca brasileira de produtos para cabelo, fundada em 2017 em Lençóis Paulista (SP), com escovas antifrizz, shampoos, condicionadores, máscaras, óleos, séruns e finalizadores vendidos no site oficial. O cupom CECILIAMC é o benefício da parceria para quem acompanha o Em Casa com Cecília e dá até 10% OFF no site oficial e no aplicativo, com qualquer forma de pagamento e também sobre os produtos em promoção. O resumo da compra mostra o valor antes de finalizar.',
     faqs: [
@@ -4597,7 +4597,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Quanto de desconto o cupom CECILIAMC dá?',
         answer:
-          'Até 10% OFF, segundo a parceria. No teste de 22/11/2026, o CECILIAMC deu 7% e o carrinho passou de R$ 279,70 para R$ 260,13. O resumo da compra mostra o valor assim que o código é aceito.',
+          'Até 10% OFF, segundo a parceria. No nosso teste, o CECILIAMC deu 7% e o carrinho passou de R$ 179,80 para R$ 167,22. O resumo da compra mostra o valor assim que o código é aceito.',
       },
       {
         question: 'O cupom CECILIAMC vale no Pix, no cartão e em outras formas de pagamento?',
@@ -4765,10 +4765,10 @@ const STORE_COUPONS: Coupon[] = [
     paymentPerks: [
       'Até 3x sem juros no cartão; de 4x a 12x, com juros da operadora',
     ],
-    lastVerified: '2026-11-23',
-    testedAt: '2026-11-23',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'No checkout seguro da loja (seguro.lojalaganexa.com.br), aplicamos o CECILIA nos dois kits que a página de regras marca como não cumulativos com cupom. Só com o Kit 2 Brigadeiro de Colher, o total foi de R$ 83,99 para R$ 75,59; com o Kit 2 Doce de Leite Zero 400g junto, de R$ 211,98 para R$ 190,78, os 10%. O produto surpresa que a loja dá acima de R$ 180 entrou no pedido, contado depois do cupom. Num teste anterior, com quatro itens em promoção, o CECILIA tirou R$ 26,44 de R$ 264,40.',
+      'No checkout seguro da loja (seguro.lojalaganexa.com.br), aplicamos o CECILIA num carrinho com o Kit 2 Brigadeiro de Colher, a R$ 83,99, e o Kit 3 Doce de Leite, a R$ 119,99, os dois em promoção: o cupom tirou R$ 20,40 dos R$ 203,98 e o total caiu para R$ 183,58, os 10%. O checkout avisava que a promoção em dobro não vale com cupom e que, com ele, o pedido sai sem o presente.',
     codeInstructions: [
       'Copie o código CECILIA no card acima.',
       'Monte o carrinho no site oficial da La Ganexa e clique em "Finalizar a compra".',
@@ -5095,10 +5095,10 @@ const STORE_COUPONS: Coupon[] = [
         publishedAt: '2026-11-16',
       },
     ],
-    lastVerified: '2026-11-22',
-    testedAt: '2026-11-22',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'No checkout seguro.lamazonie.com.br, com a oferta de Black Friday do Sérum para crescimento de Cílios e Sobrancelhas com protetor de brinde, de R$ 159,00, o CECILIA tirou R$ 7,95 e o total caiu para R$ 151,05, 5% do pedido. No teste anterior, os 5% também entraram sobre o Kit 2 Protetores Solares de Tratamento FPS 99 em promoção, de R$ 278,00 por R$ 249,00.',
+      'No checkout seguro.lamazonie.com.br, aplicamos o CECILIA num carrinho de R$ 288,00, com o Sérum para crescimento de Cílios e Sobrancelhas, de R$ 159,00, e o Desodorante Clareador sem Alumínio, de R$ 129,00: o cupom tirou R$ 14,40, 5% do pedido, e o total caiu para R$ 273,60. Os dois brindes do carrinho continuaram no pedido.',
     codeInstructions: [
       'Copie o código CECILIA no card acima.',
       "Acesse o site oficial da L'Amazonie pelo botão indicado, coloque os produtos no carrinho e clique em Finalizar compra.",
@@ -5154,7 +5154,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: "O cupom L'Amazonie vale na Black Friday?",
         answer:
-          'Vale. No nosso teste, em novembro, os 5% entraram num kit que já estava em promoção. Confira a linha Descontos no resumo antes de pagar.',
+          'Vale. No nosso teste, os 5% entraram num kit que já estava em promoção. Confira a linha Descontos no resumo antes de pagar.',
       },
       {
         question: 'O cupom dá frete grátis?',
@@ -5270,10 +5270,10 @@ const STORE_COUPONS: Coupon[] = [
         publishedAt: '2026-11-18',
       },
     ],
-    lastVerified: '2026-11-22',
-    testedAt: '2026-11-22',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Num carrinho com 3 unidades da Fórmula Brain+ 30 dias, de R$ 69,90 cada, o Leve 3, Pague 2 tirou R$ 69,90 dos R$ 209,70, e o EMCASA tirou mais R$ 13,98 dos R$ 139,80: o total caiu para R$ 125,82, e os 10% entraram depois da promoção, mesmo com os 3 produtos iguais. Num teste anterior, com a Capilar Nutri - 30 dias pelo preço cheio de R$ 49,90 e a Fórmula Mov Nutri - 30 dias em promoção, de R$ 149,00 por R$ 69,90, o código tirou R$ 11,98 dos R$ 119,80 e o total caiu para R$ 107,82.',
+      'Aplicamos o EMCASA na Fórmula Brain+ 30 dias, em promoção por R$ 59,90: o cupom tirou R$ 8,99 e o total caiu para R$ 50,92, 15% naquele carrinho, mais do que os 10% do código.',
     codeInstructions: [
       'Copie o código EMCASA no card acima.',
       'Acesse o site oficial da Rituária pelo botão indicado, coloque os produtos no carrinho e siga para o checkout.',
@@ -5344,7 +5344,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom Rituária vale na Black Friday?',
         answer:
-          'Vale. No nosso teste, em novembro, os 10% entraram em fórmulas que já estavam em promoção. Confira a linha Descontos no resumo antes de pagar.',
+          'Vale. No nosso teste, os 10% entraram em fórmulas que já estavam em promoção. Confira a linha Descontos no resumo antes de pagar.',
       },
       {
         question: 'O cupom dá frete grátis?',
@@ -5606,10 +5606,10 @@ const STORE_COUPONS: Coupon[] = [
       { benefit: 'frete', stacks: 'depende', condition: 'Grátis acima de R$ 119 em SP, R$ 149 no ES, RJ e MG, R$ 169 no Sul e no Centro-Oeste, R$ 199 no Nordeste e R$ 259 no Norte; o carrinho conta o valor antes do cupom' },
     ],
     paymentPerks: ['Até 4x sem juros no cartão de crédito, conforme o valor da compra', 'Pix e cartões Visa, Mastercard, Elo, American Express, Hipercard, Diners, Discover e Aura'],
-    lastVerified: '2026-11-21',
-    testedAt: '2026-11-21',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Num carrinho com o Kit Clássicos Masculinos (Bold Homme, Seduction Homme e Ocean Homme) em promoção, de R$ 209,70 por R$ 109,90, e a Necessaire + Perfume + Body My Sweet Delight pelo preço cheio de R$ 109,90, o CECILIALINHARES tirou R$ 21,98 dos R$ 219,80, e o total caiu para R$ 197,82: os 10% entraram nos dois produtos. Sozinho, o kit em promoção ganhou R$ 10,99 de desconto e saiu por R$ 98,91, resultado que se repetiu no reteste de 21/11, com a Black Week da loja no ar.',
+      'Aplicamos o CECILIALINHARES no Kit Clássicos Masculinos (Bold Homme, Seduction Homme e Ocean Homme) em promoção, de R$ 209,70 por R$ 99,90: o cupom tirou R$ 14,99 e o total caiu para R$ 84,92, 15% naquele carrinho, mais do que os 10% do código.',
     codeInstructions: [
       'Copie o código CECILIALINHARES no card acima.',
       "Acesse o site oficial da Barbour's Beauty pelo botão indicado, coloque os produtos no carrinho e clique em Finalizar a compra.",
@@ -5675,7 +5675,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: "O cupom Barbour's vale na Black Friday?",
         answer:
-          'Vale. No nosso teste, em novembro, os 10% entraram também num kit em promoção. Confira a linha Descontos no resumo antes de pagar.',
+          'Vale. No nosso teste, os 10% entraram também num kit em promoção. Confira a linha Descontos no resumo antes de pagar.',
       },
       {
         question: 'O cupom dá frete grátis?',
@@ -5969,10 +5969,10 @@ const STORE_COUPONS: Coupon[] = [
         publishedAt: '2026-11-19',
       },
     ],
-    lastVerified: '2026-11-22',
-    testedAt: '2026-11-22',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Num carrinho da Black Friday com o Kit Natação, de R$ 269,70 por R$ 134,85, e o Pink Stick 21 KM, de R$ 129,90 por R$ 99,90, o PNK-EMCASACOMCECILIA tirou R$ 23,47 dos R$ 234,75, 10% do pedido, e o total caiu para R$ 211,28: o código entrou sobre os preços promocionais do kit e do bastão. No teste anterior, com o Pix escolhido como pagamento, o código seguiu aplicado e o total não mudou.',
+      'Aplicamos o PNK-EMCASACOMCECILIA num carrinho de R$ 227,25, com o Pink Stick 5 KM, de R$ 129,90 por R$ 99,90, e o Kit Favoritos da Juh Pasa, a R$ 127,35: o código tirou R$ 22,72, 10% do pedido, e o total caiu para R$ 204,53.',
     codeInstructions: [
       'Copie o código PNK-EMCASACOMCECILIA no card acima.',
       'Acesse o site oficial da Pink Cheeks pelo botão indicado, adicione os produtos ao carrinho e clique em Finalizar pedido.',
@@ -5990,7 +5990,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Quanto de desconto o cupom PNK-EMCASACOMCECILIA dá na Pink Cheeks?',
         answer:
-          '10% OFF nos produtos do site oficial. Em 22/11/2026, na Black Friday, o carrinho com o Kit Natação e o Pink Stick 21 KM caiu de R$ 234,75 para R$ 211,28 (-R$ 23,47), mostrado na linha Desconto no pedido.',
+          '10% OFF nos produtos do site oficial. No nosso teste, um carrinho com o Pink Stick 5 KM e o Kit Favoritos da Juh Pasa caiu de R$ 227,25 para R$ 204,53 (-R$ 22,72), mostrado na linha Desconto no pedido.',
       },
       {
         question: 'O cupom Pink Cheeks vale na primeira compra?',
@@ -6008,7 +6008,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com produtos em promoção?',
         answer:
-          'Sim. Em 22/11/2026, na Black Friday, o Kit Natação (de R$ 269,70 por R$ 134,85) e o Pink Stick 21 KM (de R$ 129,90 por R$ 99,90) caíram de R$ 234,75 para R$ 211,28 com o PNK-EMCASACOMCECILIA.',
+          'Sim. No nosso teste, o Pink Stick 5 KM em promoção (de R$ 129,90 por R$ 99,90) e o Kit Favoritos da Juh Pasa caíram de R$ 227,25 para R$ 204,53 com o PNK-EMCASACOMCECILIA.',
       },
       {
         question: 'O cupom vale no Pix?',
@@ -6033,7 +6033,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom Pink Cheeks vale na Black Friday?',
         answer:
-          'Vale. No nosso teste, em novembro, os 10% entraram também num blush em promoção de Black Friday. Confira a linha Desconto no pedido no resumo antes de pagar.',
+          'Vale. No nosso teste, os 10% entraram também num blush em promoção de Black Friday. Confira a linha Desconto no pedido no resumo antes de pagar.',
       },
       {
         question: 'O cupom dá frete grátis?',
@@ -6107,10 +6107,10 @@ const STORE_COUPONS: Coupon[] = [
       { benefit: 'pix', stacks: 'sim', condition: 'O cupom vale no Pix, como nas outras formas de pagamento' },
       { benefit: 'frete', stacks: 'depende', condition: 'Grátis acima de R$ 229,90 pelo regulamento (a Central de Ajuda cita R$ 199,90) no Sul, no Sudeste e em parte do Centro-Oeste; R$ 399,00 nos demais' },
     ],
-    lastVerified: '2026-11-19',
-    testedAt: '2026-11-19',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Num carrinho com dois Copos Térmicos Moove pelo preço cheio, de R$ 99,90 e R$ 129,90, e a Tote Mini em promoção, de R$ 219,90 por R$ 149,90, o CECILIAA tirou R$ 18,99 dos R$ 379,70 em produtos, 5%, e o total caiu para R$ 360,71. Em outros dois carrinhos do mesmo dia, de R$ 319,70 e de R$ 789,60, o desconto também foi de 5%: R$ 15,99, com frete grátis, e R$ 39,48, num pedido só de produtos da GoBlack.',
+      'Aplicamos o CECILIAA num carrinho de R$ 169,70, com o Copo Térmico Life de 880 ml em promoção, de R$ 239,90 por R$ 99,90, o Organizador Tote Bag, de R$ 79,90 por R$ 39,90, e a Base de Silicone Fit, de R$ 29,90: o código tirou R$ 20,36 e o total caiu para R$ 149,34, 12% naquele carrinho, mais do que os 5% do código.',
     codeInstructions: [
       'Copie o código CECILIAA no card acima.',
       'Acesse o site oficial da Gocase pelo botão indicado, adicione os produtos ao carrinho e clique em Finalizar compra.',
@@ -6129,12 +6129,12 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Quanto de desconto o cupom CECILIAA dá na Gocase?',
         answer:
-          '5% OFF nos produtos do site oficial. Em 19/11/2026, o cupom tirou R$ 18,99 de um carrinho de R$ 379,70 (fechando em R$ 360,71), mostrado na linha Desconto (CECILIAA).',
+          '5% OFF nos produtos do site oficial. No nosso teste, o cupom tirou R$ 20,36 de um carrinho de R$ 169,70 (fechando em R$ 149,34), mostrado na linha Desconto (CECILIAA).',
       },
       {
         question: 'O cupom Gocase soma com os preços da GoBlack?',
         answer:
-          'Sim. Em 19/11/2026, os 5% entraram sobre produtos já com preço da GoBlack: a Tote Mini de R$ 219,90 por R$ 149,90 e um carrinho de R$ 789,60 (que caiu para R$ 750,12 com -R$ 39,48).',
+          'Sim. No nosso teste, o código entrou sobre produtos já em promoção: o Copo Térmico Life, de R$ 239,90 por R$ 99,90, e o Organizador Tote Bag, de R$ 79,90 por R$ 39,90, num carrinho de R$ 169,70 que caiu para R$ 149,34.',
       },
       {
         question: 'O cupom Gocase vale na primeira compra?',
@@ -6172,7 +6172,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom Gocase vale na Black Friday?',
         answer:
-          'Vale. Nos nossos testes, em novembro, os 5% entraram também em produtos com o preço da GoBlack. Confira a linha Desconto (CECILIAA) no resumo antes de pagar.',
+          'Vale. Nos nossos testes, os 5% entraram também em produtos com o preço da GoBlack. Confira a linha Desconto (CECILIAA) no resumo antes de pagar.',
       },
       {
         question: 'O cupom dá frete grátis?',
@@ -6527,10 +6527,10 @@ const STORE_COUPONS: Coupon[] = [
     paymentPerks: [
       'O total do plano pode ser dividido em até 12 parcelas no cartão',
     ],
-    lastVerified: '2026-11-29',
-    testedAt: '2026-11-29',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Digitamos o SONAR20 no campo "Tem um cupom de desconto?" do carrinho da Hostinger em 29/11/2026, sem o link e sem login, já com os preços de Black Friday. No plano Single, o total foi de R$ 287,52 para R$ 230,02 em 48 meses e de R$ 143,88 para R$ 115,10 em 12 meses. No Premium de 48 meses, de R$ 479,52 para R$ 383,62. No VPS KVM 2, de R$ 1.031,76 para R$ 825,41 em 24 meses e de R$ 56,99 para R$ 45,59 em 1 mês. No Cloud Startup de 1 mês, de R$ 139,99 para R$ 111,99; nos planos Single e Premium de 1 mês, o carrinho respondeu "O cupom é inválido". No site global, em dólar, no mesmo dia, o Premium de 48 meses caiu de US$ 95,52 para US$ 76,42.',
+      'Digitamos o SONAR20 no campo "Tem um cupom de desconto?" do carrinho da Hostinger, sem o link e sem login. No Premium de 48 meses, o total foi de R$ 479,52 para R$ 383,62; no Premium de 12 meses, de R$ 119,88 para R$ 95,90: 20% nos dois, com o aviso "Cupom aplicado: SONAR20". O carrinho ainda mostrava o preço de Black Friday.',
     codeFieldLabel: 'Tem um cupom de desconto?',
     codeInstructions: [
       'Copie o código SONAR20 no card acima.',
@@ -6544,7 +6544,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Qual é o cupom de desconto da Hostinger?',
         answer:
-          'O cupom e código de indicação da Hostinger é o SONAR20, com 20% OFF no primeiro período de uma compra nova elegível, para clientes novos e antigos. No teste de 29/11/2026, o Single de 12 meses caiu de R$ 143,88 para R$ 115,10 no campo "Tem um cupom de desconto?" do carrinho. A renovação sai pelo preço de tabela, sem desconto.',
+          'O cupom e código de indicação da Hostinger é o SONAR20, com 20% OFF no primeiro período de uma compra nova elegível, para clientes novos e antigos. No nosso teste, o Premium de 12 meses caiu de R$ 119,88 para R$ 95,90 no campo "Tem um cupom de desconto?" do carrinho. A renovação sai pelo preço de tabela, sem desconto.',
       },
       {
         question: 'O cupom SONAR20 da Hostinger está funcionando hoje?',
@@ -6568,7 +6568,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom vale no plano mensal?',
         answer:
-          'Depende do plano. No nosso teste de 29/11/2026, o Cloud Startup de 1 mês caiu de R$ 139,99 para R$ 111,99 e o VPS KVM 2 de 1 mês, de R$ 56,99 para R$ 45,59, mas o carrinho recusou o código no Single e no Premium de 1 mês. Nos ciclos de 12, 24 e 48 meses, os 20% entraram. Confira a linha "Cupom aplicado" antes de pagar.',
+          'Depende do plano. Num teste anterior, o Cloud Startup de 1 mês caiu de R$ 139,99 para R$ 111,99 e o VPS KVM 2 de 1 mês, de R$ 56,99 para R$ 45,59, mas o carrinho recusou o código no Single e no Premium de 1 mês. Nos ciclos de 12, 24 e 48 meses, os 20% entraram. Confira a linha "Cupom aplicado" antes de pagar.',
       },
       {
         question: 'Onde coloco o cupom na Hostinger?',
@@ -6643,7 +6643,7 @@ const STORE_COUPONS: Coupon[] = [
     shipping: 'O preço do kit e da entrega aparece no pedido, em starlink.com, depois do endereço',
     combinable:
       'Os R$ 200 não são desconto no pedido: entram depois de dois meses de assinatura, e o pedido segue com o preço e as promoções que a Starlink mostrar no dia',
-    lastVerified: '2026-11-23',
+    lastVerified: '2026-12-01',
     linkInstructions: [
       'Toque em “Receba seus R$ 200”: o link da Cecília abre o site oficial da Starlink, sem código para copiar.',
       'Informe o endereço, escolha um plano Residencial ou Viagem e faça o pedido pelo próprio link: pedido sem o link, por revendedor ou em marketplace não conta como indicação, e ela não pode ser incluída depois.',
@@ -6875,10 +6875,10 @@ const STORE_COUPONS: Coupon[] = [
       { benefit: 'frete', stacks: 'depende', condition: 'Frete grátis acima de um valor mínimo, que pode variar por estado, segundo a loja; aplique o cupom, informe o CEP e confira o total com frete' },
     ],
     paymentPerks: ['Até 6x sem juros no cartão de crédito, com parcela mínima de R$ 30, segundo a loja'],
-    lastVerified: '2026-11-23',
-    testedAt: '2026-11-23',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'No aplicativo, numa sacola de R$ 201,70 com a Face Palette e o Mini Retouch da Océane Edition em preço especial e o Repair Eye Cream, o EMCASA tirou R$ 20,17, 10% do pedido, e o total caiu para R$ 181,53. No site, o Repair Eye Cream de R$ 65,90 ficou em R$ 59,31 com o cupom na sacola: R$ 6,59 a menos.',
+      'No site, aplicamos o EMCASA numa sacola de R$ 127,60 com seis itens, entre eles o Vitamin C Eye Cream e a Face Palette da Océane Edition: o cupom tirou R$ 12,76, 10% do pedido, e o total caiu para R$ 114,84.',
     codeInstructions: [
       'Copie o código EMCASA no card acima.',
       'Acesse o site oficial da Océane pelo botão indicado, adicione os produtos à sacola e siga para a sacola de compras.',
@@ -6896,7 +6896,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Quanto de desconto o cupom EMCASA dá na Océane?',
         answer:
-          '10% OFF no site oficial e no aplicativo. Em 23/11/2026, no app, uma sacola com itens em preço especial caiu de R$ 201,70 para R$ 181,53 (-R$ 20,17); no site, o Repair Eye Cream caiu de R$ 65,90 para R$ 59,31 (-R$ 6,59).',
+          '10% OFF no site oficial e no aplicativo. No nosso teste no site, uma sacola de seis itens caiu de R$ 127,60 para R$ 114,84 (-R$ 12,76).',
       },
       {
         question: 'O cupom Océane vale na primeira compra?',
@@ -6933,7 +6933,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Tem cupom Océane na Black Friday?',
         answer:
-          'Tem. O cupom Océane EMCASA dá 10% OFF no site e no aplicativo e, nos nossos testes de novembro, entrou também nos itens da Black Month e nos produtos com preço especial do app.',
+          'Tem. O cupom Océane EMCASA dá 10% OFF no site e no aplicativo e, nos nossos testes, entrou também nos itens da Black Month e nos produtos com preço especial do app.',
       },
       {
         question: 'O cupom dá frete grátis?',
@@ -7007,10 +7007,10 @@ const STORE_COUPONS: Coupon[] = [
       { benefit: 'frete', stacks: 'depende', condition: 'O frete sai na simulação da sacola, pelo CEP, à parte do cupom; um mesmo pedido pode ter entregas com valores diferentes' },
     ],
     paymentPerks: ['Até 10x sem juros no cartão de crédito, com parcela mínima de R$ 60'],
-    lastVerified: '2026-11-30',
-    testedAt: '2026-11-30',
+    lastVerified: '2026-12-01',
+    testedAt: '2026-12-01',
     testNote:
-      'Em 30/11/2026, ainda na Black Friday, o ZZCUPOM43177 tirou 15% de um tamanco Arezzo de R$ 359,90, que saiu por R$ 305,92, com o aviso "Voucher aplicado" e a linha Desconto Influ na sacola. Com duas peças elegíveis, o desconto passou a 20% em cada uma: um tênis Vans de R$ 379,99 saiu por R$ 304,00 e um slingback Vicenza de R$ 665,00, por R$ 532,00. Em duas peças da Anacapri e numa polo da Hering, todas sem remarcação, o desconto não entrou, mesmo com o voucher aplicado. Em 28/11, o código entrou também numa bolsa Schutz remarcada, de R$ 745,00, que saiu por R$ 633,25 sozinha na sacola. Fora da campanha, a regra do programa é 10% nos produtos sem remarcação.',
+      'Com a Black Friday ainda no ar no site, o ZZCUPOM43177 tirou 15% de uma bolsa hobo Arezzo de R$ 489,90, que saiu por R$ 416,42, com o aviso "Voucher aplicado" e a linha Desconto Influ na sacola. Com duas bolsas Arezzo na sacola, o desconto passou a 20% em cada uma: a de R$ 489,90 saiu por R$ 391,92 e a de R$ 599,90, por R$ 479,92. Fora da campanha, a regra do programa é 10% nos produtos sem remarcação.',
     codeInstructions: [
       'Copie o código ZZCUPOM43177 no card acima.',
       'Acesse o site da ZZ Mall pelo botão indicado, escolha o tamanho e adicione a peça à sacola.',
@@ -7048,7 +7048,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom ZZCUPOM43177 vale na Arezzo, na Schutz e na Anacapri?',
         answer:
-          'Na Arezzo e na Schutz, sim: o código entrou nos nossos testes de sacola, assim como na Vans e na Vicenza. Em duas peças da Anacapri e numa polo da Hering, testadas em 30/11/2026, o desconto não entrou. A ZZ Mall informa que diversas marcas parceiras dão desconto pelo voucher e que a lista pode variar: confira o preço de cada peça na sacola.',
+          'Na Arezzo e na Schutz, sim: o código entrou nos nossos testes de sacola, assim como na Vans e na Vicenza. Num teste anterior, em duas peças da Anacapri e numa polo da Hering, o desconto não entrou. A ZZ Mall informa que diversas marcas parceiras dão desconto pelo voucher e que a lista pode variar: confira o preço de cada peça na sacola.',
       },
       {
         question: 'O cupom ZZCUPOM43177 está funcionando hoje?',

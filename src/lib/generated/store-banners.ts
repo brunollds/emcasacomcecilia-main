@@ -452,25 +452,6 @@ export const storeBannersData: StoreBanner[] = [
     "verifiedAt": "2026-11-24"
   },
   {
-    "id": "magalu-black-das-blacks-2026",
-    "affiliate": "magalu",
-    "slot": "top",
-    "href": "https://www.magazinevoce.com.br/magazineemcasacomcecilia/",
-    "art": {
-      "kind": "bag"
-    },
-    "endsAt": "2026-11-30T23:59:59-03:00",
-    "copy": {
-      "pt": {
-        "headline": "Black das Blacks do Magalu: ofertas de Black Friday o mês todo",
-        "text": "Campanha do próprio Magalu. As condições aparecem na loja.",
-        "action": "Ver a campanha"
-      }
-    },
-    "source": "Página magazineluiza.com.br/lp/black-friday (\"a Black das Blacks Magalu é muito mais do que uma única sexta-feira, é um mês inteiro com ofertas da Black Friday\"), lida no navegador em 04/11/2026 e de novo em 22/11/2026, sem data de fim publicada",
-    "verifiedAt": "2026-11-22"
-  },
-  {
     "id": "mais-mu-blue-friday-2026",
     "affiliate": "mais-mu",
     "slot": "top",
@@ -843,26 +824,6 @@ export const storeBannersData: StoreBanner[] = [
     "verifiedAt": "2026-11-24"
   },
   {
-    "id": "skelt-black-friday-2026",
-    "affiliate": "skelt",
-    "slot": "mid",
-    "href": "https://www.skelt.com.br/?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz",
-    "art": {
-      "kind": "bag"
-    },
-    "startsAt": "2026-11-27T00:00:00-03:00",
-    "endsAt": "2026-11-29T23:59:59-03:00",
-    "copy": {
-      "pt": {
-        "headline": "Black Friday da Skelt prorrogada",
-        "text": "Campanha da própria Skelt, até 29/11. As condições aparecem no site da loja.",
-        "action": "Ver a campanha"
-      }
-    },
-    "source": "Home de skelt.com.br (\"Descontos da Black Skelt prorrogado!\", \"Prorrogamos os descontos da Black Skelt\", contador que termina à meia-noite de 29/11), lida no navegador em 29/11/2026",
-    "verifiedAt": "2026-11-29"
-  },
-  {
     "id": "skelt-progressivo-2411",
     "affiliate": "skelt",
     "slot": "top",
@@ -881,75 +842,6 @@ export const storeBannersData: StoreBanner[] = [
     },
     "source": "Faixa do topo de skelt.com.br (\"20% OFF em duos e 25% OFF em Kits\", \"+10% OFF no Pix\"), lida no navegador em 27/11/2026, sem data de fim",
     "verifiedAt": "2026-11-27"
-  },
-  {
-    "id": "starlink-black-friday-2026",
-    "affiliate": "starlink",
-    "slot": "top",
-    "href": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
-    "art": {
-      "kind": "bag"
-    },
-    "endsAt": "2026-12-01T05:00:00-03:00",
-    "copy": {
-      "pt": {
-        "headline": "Black Friday da Starlink: 50% na mensalidade Residencial nos primeiros 6 meses",
-        "text": "Campanha da própria Starlink para novos clientes, só em áreas selecionadas. A disponibilidade e as condições aparecem no site dela.",
-        "action": "Ver a campanha"
-      },
-      "en": {
-        "headline": "Starlink Black Friday: 50% off Residential service for the first 6 months",
-        "text": "Run by Starlink itself for new customers, in select areas only. Check availability and terms on its website.",
-        "action": "See the offer"
-      },
-      "es": {
-        "headline": "Black Friday de Starlink: 50 % de descuento en el servicio residencial durante los primeros 6 meses",
-        "text": "Una campaña de la propia Starlink para nuevos clientes, solo en zonas seleccionadas. La disponibilidad y las condiciones están en su sitio.",
-        "action": "Ver la oferta"
-      },
-      "fr": {
-        "headline": "Black Friday Starlink : 50 % de réduction sur le service Résidentiel pendant les 6 premiers mois",
-        "text": "Une campagne de Starlink pour les nouveaux clients, uniquement dans des zones sélectionnées. La disponibilité et les conditions sont sur son site.",
-        "action": "Voir l’offre"
-      },
-      "it": {
-        "headline": "Black Friday di Starlink: 50% di sconto sul servizio Residenziale per i primi 6 mesi",
-        "text": "Una campagna di Starlink per i nuovi clienti, solo in aree selezionate. Disponibilità e condizioni sono sul suo sito.",
-        "action": "Vedi l’offerta"
-      },
-      "de": {
-        "headline": "Starlink Black Friday: 50 % Rabatt auf den Privathaushalt-Service in den ersten 6 Monaten",
-        "text": "Eine Aktion von Starlink für Neukunden, nur in ausgewählten Gebieten. Verfügbarkeit und Bedingungen stehen auf der Starlink-Website.",
-        "action": "Zum Angebot"
-      },
-      "ja": {
-        "headline": "Starlink ブラックフライデー：新規向けにサービスプランとキット本体が50%オフ（11月30日まで）",
-        "text": "Starlink公式のキャンペーンで、一部地域限定です。対象かどうかと条件はStarlinkのサイトでご確認ください。",
-        "action": "キャンペーンを見る"
-      },
-      "ko": {
-        "headline": "Starlink 블랙 프라이데이: 신규 고객 대상 서비스 플랜과 하드웨어 50% 할인(11월 30일까지)",
-        "text": "Starlink 자체 프로모션으로, 일부 지역에서만 적용됩니다. 적용 여부와 조건은 Starlink 사이트에서 확인하세요.",
-        "action": "혜택 보기"
-      },
-      "zh-hans": {
-        "headline": "Starlink 黑色星期五：新用户住宅服务前6个月5折",
-        "text": "Starlink官方活动，仅限部分地区；你所在地区是否适用及具体条件，以Starlink网站为准。",
-        "action": "查看活动"
-      },
-      "zh-hant": {
-        "headline": "Starlink 黑色星期五：新用戶住宅服務前6個月5折",
-        "text": "Starlink官方活動，僅限部分地區；你所在地區是否適用及詳細條件，以Starlink網站為準。",
-        "action": "查看活動"
-      },
-      "ar": {
-        "headline": "الجمعة البيضاء من Starlink: خصم 50% على الخدمة المنزلية لأول 6 أشهر للعملاء الجدد",
-        "text": "حملة من Starlink نفسها، في مناطق مختارة فقط، وقد لا تتوفر في بلدك. تحقق من توفرها وشروطها على موقعها.",
-        "action": "شاهد الحملة"
-      }
-    },
-    "source": "Regulamento starlink.com/br/support/article/be9ce4fe-c3c1-d256-2d5f-52f2ab20ed15 (\"Novos clientes que se cadastrarem em um plano Residencial ganham 50% de desconto na mensalidade pelos primeiros 6 meses\"; de 27/11 05:00 UTC a 01/12 08:00 UTC; 12 países, sem o Japão) e homes starlink.com/jp e /kr (50% no plano e no kit até 30/11), lidos no navegador em 29/11/2026; as homes dos demais países falam em 30/11",
-    "verifiedAt": "2026-11-29"
   },
   {
     "id": "toda-up-black-november-2026",
