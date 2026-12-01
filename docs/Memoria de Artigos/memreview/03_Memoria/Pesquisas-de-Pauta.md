@@ -640,3 +640,16 @@ Relatório colado pelo Bruno em 30/11 (Trends, SERP e Meta Ads; números do rela
 - "dr peanut mercado livre": whey, avelã, cupom, pasta, 600g, alfajor, pistache, buenissimo.
 
 Viraram as propostas DP1 (Power One) e DP2 (Growth) na Fila; a M6 ganhou a nota do link.
+
+## Onda 2 de dezembro: réveillon e Natal (01/12/2026)
+
+Lista colada pelo Bruno em 01/12 (sessão das datas comerciais). Autocompletar conferido em 01/12 (presença, não volume):
+
+- "sandalia reveillon": 2025, masculina, 2026, feminina, branca, dourada, rasteira, plataforma, prata. "sandalia dourada": salto bloco, salto fino, salto baixo, arezzo, santa lolla.
+- "bolsa presente natal" e "bolsa arezzo presente": sem variações.
+- "maquiagem reveillon": 2026, pele morena, pele negra, simples, dourada, olhos, fácil. "maquiagem natal": natalina, infantil, simples, 2026. "maquiagem que não derrete": no calor, como fazer.
+- "gocase personalizada": garrafa, bolsa, com foto, com nome, capinha, logo, copo, empresa, mala. "presente personalizado amigo secreto": sem variações.
+- "cachorro medo de fogos": o que fazer, sintomas, remédio, como acalmar, faixa. "abafador de som para cachorro": funciona, caseiro, pequeno, cobasi, fogos, petz, grande.
+- "yesstyle gift set": gift sets, makeup, skincare, full size, black friday. "yesstyle holiday": advent calendar, holidays, holiday set. "kit presente coreano": sem variações.
+
+No acervo em 01/12: `presente-amigo-secreto-feminino` é a NT1 (branch `feat/natal-nt1-nt2`); `look-natal-reveillon-2026-clea-store` já cobre roupa de festa (não sapato); nenhum artigo sobre sandália, maquiagem de festa, personalizado da Gocase, fogos ou kits da YesStyle.
