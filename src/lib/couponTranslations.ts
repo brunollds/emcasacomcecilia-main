@@ -2130,22 +2130,22 @@ const ALIEXPRESS_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslatio
 // Os mesmos 5 links de afiliado do PT, um por produto: a Proton é global e leva o visitante ao site no idioma dele.
 const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> = {
   en: {
-    discount: 'Up to 75% off',
+    discount: 'Up to 80% off',
     offerTypeLabel: 'offer',
     offerTypeLabelPlural: 'offers',
-    offerActionLabel: 'Get up to 75% off via the link',
+    offerActionLabel: 'Get up to 80% off via the link',
     category: 'VPN, email, passwords and cloud storage with privacy',
-    shortDescription: 'up to 75% off Proton VPN, Mail, Pass, Drive and Lumo through Cecília\'s links',
+    shortDescription: 'up to 80% off monthly Proton Mail, Pass and Drive plans and up to 70% off VPN through Cecília\'s links',
     longDescription:
-      'On Black Friday, Proton has up to 75% off on every line through Cecília\'s links: Proton VPN, Mail, Pass, Drive, Lumo and Proton Unlimited. Just tap the button for the product, pick the plan and subscribe, with no code to copy. And if you don\'t like it, Proton refunds the subscription if the refund is requested within 30 days.',
-    metaTitle: 'Proton Black Friday: up to 75% off with Cecília\'s link',
+      'Proton has up to 80% off through Cecília\'s links, and the discount changes with the product and the term: Mail, Pass and Drive go up to 80% off on the monthly plan, Proton VPN up to 70% off on the 2-year plan, Proton Unlimited up to 30% off on the 1-year plan and Lumo up to 23% off on the 1-year plan. Just tap the button for the product, pick the plan and subscribe, with no code to copy. And if you don\'t like it, Proton refunds the subscription if the refund is requested within 30 days.',
+    metaTitle: 'Proton coupon? Up to 80% off with Cecília\'s link',
     metaDescription:
-      'Proton with up to 75% off on Black Friday through Cecília\'s links: VPN, Mail, Pass, Drive and Lumo, no code to copy and a refund within 30 days.',
+      'Proton: up to 80% off monthly Mail, Pass and Drive plans and up to 70% off VPN through Cecília\'s links. No code, and a refund within 30 days.',
     eligibleCategories: 'Paid plans of Proton VPN, Proton Mail, Proton Pass, Proton Drive, Lumo and Proton Unlimited',
-    validity: 'Proton\'s Black Friday promotion, with no announced end date; the final price is what Proton shows at checkout on the day you subscribe',
+    validity: 'No announced end date; the discount changes with the product and the term, and the final price is what Proton shows at checkout on the day you subscribe',
     reusable: 'The links can be used on every subscription',
     shipping: 'Not applicable: the plans are digital and activated in your Proton account',
-    combinable: 'Cecília\'s links open Proton with up to 75% off on Black Friday, with no code to add on top',
+    combinable: 'Cecília\'s links open Proton with up to 80% off, depending on the product and the term, with no code to add on top',
     aboutBrand:
       'Proton is a Swiss company focused on privacy and encryption: VPN, email, a password manager, cloud storage and Lumo, an artificial intelligence assistant. The products have a free plan, and the paid ones can be subscribed to one by one or together in Proton Unlimited. This page gathers Cecília\'s links for each product. Subscriptions made through the links may earn Em Casa com Cecília a commission, at no extra cost to the subscriber.',
     brandLogoAlt: 'Proton logo',
@@ -2154,39 +2154,39 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
         name: 'Proton VPN',
         url: 'https://go.getproton.me/SH39K',
         description:
-          'Up to 75% off through Cecília\'s link. VPN with a free plan and VPN Plus, for up to 10 devices and servers in more than 140 countries. The link also leads to Proton Unlimited.',
+          'Up to 70% off the 2-year plan and up to 60% off the 1-year plan through Cecília\'s link. VPN with a free plan and VPN Plus, for up to 10 devices and servers in more than 140 countries. The link also leads to Proton Unlimited, with up to 30% off the 1-year plan.',
       },
       {
         name: 'Proton Mail',
         url: 'https://go.getproton.me/SH39L',
-        description: 'Up to 75% off through Cecília\'s link. End-to-end encrypted email, with a free plan and paid plans with more storage and addresses.',
+        description: 'Up to 80% off the monthly plan and up to 40% off the yearly plan through Cecília\'s link. End-to-end encrypted email, with a free plan and paid plans with more storage and addresses.',
       },
       {
         name: 'Proton Pass',
         url: 'https://go.getproton.me/SH39M',
-        description: 'Up to 75% off through Cecília\'s link. Encrypted password manager for storing passwords, cards and notes and filling in logins in the browser and on your phone.',
+        description: 'Up to 80% off the monthly plan, up to 60% off the 2-year plan and up to 40% off the 1-year plan through Cecília\'s link. Encrypted password manager for storing passwords, cards and notes and filling in logins in the browser and on your phone.',
       },
       {
         name: 'Proton Drive',
         url: 'https://go.getproton.me/SH39N',
-        description: 'Up to 75% off through Cecília\'s link. End-to-end encrypted cloud storage for photos and documents, with a free plan.',
+        description: 'Up to 80% off the monthly plan and up to 40% off the yearly plan through Cecília\'s link. End-to-end encrypted cloud storage for photos and documents, with a free plan.',
       },
       {
         name: 'Lumo',
         url: 'https://go.getproton.me/SH39O',
-        description: 'Up to 75% off through Cecília\'s link. Proton\'s artificial intelligence assistant, built for chatting without giving up your privacy.',
+        description: 'Up to 23% off the 1-year plan through Cecília\'s link. Proton\'s artificial intelligence assistant, built for chatting without giving up your privacy.',
       },
     ],
     faqs: [
       {
-        question: 'How big is Proton\'s Black Friday discount?',
+        question: 'How big is Proton\'s discount?',
         answer:
-          'Up to 75% off on every line through Cecília\'s links: Proton VPN, Mail, Pass, Drive, Lumo and Proton Unlimited. The discount on each plan appears on the plans page the link opens, and the final price at checkout.',
+          'Through Cecília\'s links: Mail, Pass and Drive have up to 80% off the monthly plan and up to 40% off the yearly plan (Pass goes up to 60% off the 2-year plan); Proton VPN has up to 70% off the 2-year plan and up to 60% off the 1-year plan; and on the 1-year plan, Proton Unlimited has up to 30% off and Lumo up to 23% off. These are the percentages provided by Proton on December 1, 2026; the final price and the renewal price show at checkout.',
       },
       {
         question: 'Does Cecília have a Proton coupon?',
         answer:
-          'No coupon needed: on Black Friday, Cecília\'s links already open Proton with up to 75% off. Just tap the button for the product you want, pick the plan and subscribe, with no code to paste at checkout.',
+          'No coupon needed: Cecília\'s links already open Proton with the discount, up to 80% off depending on the product and the term. Just tap the button for the product you want, pick the plan and subscribe, with no code to paste at checkout.',
       },
       {
         question: 'Does Proton refund my money if I don\'t like it?',
@@ -2220,31 +2220,31 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
       },
     ],
     linkInstructions: [
-      'Pick the product under “Proton links by product” or tap “Get up to 75% off via the link”: Cecília\'s link opens the official site, with nothing to copy.',
-      'Compare the plans: the products have a free plan and paid plans, monthly or yearly.',
-      'Create a Proton account, or log in to yours, and check the price at checkout, in the currency Proton shows.',
+      'Pick the product under “Proton links by product” or tap “Get up to 80% off via the link”: Cecília\'s link opens the official site, with nothing to copy.',
+      'Compare the plans: the products have a free plan and paid plans, and the discount changes with the term.',
+      'Create a Proton account, or log in to yours, and at checkout check the price, in the currency Proton shows, and the renewal price.',
       'If you don\'t like it, ask for a refund within the first 30 days.',
     ],
     linkNote:
-      'On Black Friday, Cecília\'s links open Proton with up to 75% off, with no code to copy: the discount on each plan appears on the plans page, and the final price at checkout.',
+      'Cecília\'s links open Proton with up to 80% off, with no code to copy: the discount changes with the product and the term, and the final price shows at checkout.',
   },
   es: {
-    discount: 'Hasta un 75 % de descuento',
+    discount: 'Hasta un 80 % de descuento',
     offerTypeLabel: 'oferta',
     offerTypeLabelPlural: 'ofertas',
-    offerActionLabel: 'Consigue hasta un 75 % de descuento con el enlace',
+    offerActionLabel: 'Consigue hasta un 80 % de descuento con el enlace',
     category: 'VPN, correo, contraseñas y nube con privacidad',
-    shortDescription: 'hasta un 75 % de descuento en Proton VPN, Mail, Pass, Drive y Lumo con los enlaces de Cecília',
+    shortDescription: 'hasta un 80 % de descuento en el plan mensual de Proton Mail, Pass y Drive y hasta un 70 % en la VPN con los enlaces de Cecília',
     longDescription:
-      'En el Black Friday, Proton tiene hasta un 75 % de descuento en todas las líneas con los enlaces de Cecília: Proton VPN, Mail, Pass, Drive, Lumo y Proton Unlimited. Solo tienes que tocar el botón del producto, elegir el plan y suscribirte, sin ningún código que copiar. Y, si no te gusta, Proton devuelve el importe de la suscripción si pides el reembolso en un plazo de 30 días.',
-    metaTitle: 'Proton Black Friday: hasta un 75 % con el enlace de Cecília',
+      'Proton tiene hasta un 80 % de descuento con los enlaces de Cecília, y el descuento cambia según el producto y la duración: Mail, Pass y Drive llegan hasta el 80 % en el plan mensual, Proton VPN hasta el 70 % en el de 2 años, Proton Unlimited hasta el 30 % en el de 1 año y Lumo hasta el 23 % en el de 1 año. Solo tienes que tocar el botón del producto, elegir el plan y suscribirte, sin ningún código que copiar. Y, si no te gusta, Proton devuelve el importe de la suscripción si pides el reembolso en un plazo de 30 días.',
+    metaTitle: '¿Cupón Proton? Hasta un 80 % con el enlace de Cecília',
     metaDescription:
-      'Proton con hasta un 75 % de descuento en el Black Friday con los enlaces de Cecília: VPN, Mail, Pass, Drive y Lumo, sin código y con reembolso en 30 días.',
+      'Proton: hasta un 80 % menos en el plan mensual de Mail, Pass y Drive y hasta un 70 % en VPN con los enlaces de Cecília. Sin código, reembolso en 30 días.',
     eligibleCategories: 'Planes de pago de Proton VPN, Proton Mail, Proton Pass, Proton Drive, Lumo y Proton Unlimited',
-    validity: 'Promoción de Black Friday de Proton, sin fecha de fin anunciada; el precio final es el que Proton muestra en el pago el día de la suscripción',
+    validity: 'Sin fecha de fin anunciada; el descuento cambia según el producto y la duración, y el precio final es el que Proton muestra en el pago el día de la suscripción',
     reusable: 'Los enlaces se pueden usar en cualquier suscripción',
     shipping: 'No se aplica: los planes son digitales y se activan en tu cuenta de Proton',
-    combinable: 'Los enlaces de Cecília abren Proton con hasta un 75 % de descuento en el Black Friday, sin código que sumar',
+    combinable: 'Los enlaces de Cecília abren Proton con hasta un 80 % de descuento, según el producto y la duración, sin código que sumar',
     aboutBrand:
       'Proton es una empresa suiza centrada en la privacidad y el cifrado: VPN, correo, gestor de contraseñas, almacenamiento en la nube y Lumo, un asistente de inteligencia artificial. Los productos tienen un plan gratuito, y los de pago se pueden contratar uno a uno o juntos en Proton Unlimited. Esta página reúne los enlaces de Cecília para cada producto. Las suscripciones hechas con los enlaces pueden generar una comisión para Em Casa com Cecília, sin coste adicional para quien se suscribe.',
     brandLogoAlt: 'Logotipo de Proton',
@@ -2253,39 +2253,39 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
         name: 'Proton VPN',
         url: 'https://go.getproton.me/SH39K',
         description:
-          'Hasta un 75 % de descuento con el enlace de Cecília. VPN con plan gratuito y VPN Plus, para hasta 10 dispositivos y servidores en más de 140 países. El enlace lleva también a Proton Unlimited.',
+          'Hasta un 70 % de descuento en el plan de 2 años y hasta un 60 % en el de 1 año con el enlace de Cecília. VPN con plan gratuito y VPN Plus, para hasta 10 dispositivos y servidores en más de 140 países. El enlace lleva también a Proton Unlimited, con hasta un 30 % de descuento en el plan de 1 año.',
       },
       {
         name: 'Proton Mail',
         url: 'https://go.getproton.me/SH39L',
-        description: 'Hasta un 75 % de descuento con el enlace de Cecília. Correo con cifrado de extremo a extremo, con plan gratuito y planes de pago con más espacio y direcciones.',
+        description: 'Hasta un 80 % de descuento en el plan mensual y hasta un 40 % en el anual con el enlace de Cecília. Correo con cifrado de extremo a extremo, con plan gratuito y planes de pago con más espacio y direcciones.',
       },
       {
         name: 'Proton Pass',
         url: 'https://go.getproton.me/SH39M',
-        description: 'Hasta un 75 % de descuento con el enlace de Cecília. Gestor de contraseñas con cifrado, para guardar contraseñas, tarjetas y notas y rellenar inicios de sesión en el navegador y en el móvil.',
+        description: 'Hasta un 80 % de descuento en el plan mensual, hasta un 60 % en el de 2 años y hasta un 40 % en el de 1 año con el enlace de Cecília. Gestor de contraseñas con cifrado, para guardar contraseñas, tarjetas y notas y rellenar inicios de sesión en el navegador y en el móvil.',
       },
       {
         name: 'Proton Drive',
         url: 'https://go.getproton.me/SH39N',
-        description: 'Hasta un 75 % de descuento con el enlace de Cecília. Almacenamiento en la nube con cifrado de extremo a extremo para fotos y documentos, con plan gratuito.',
+        description: 'Hasta un 80 % de descuento en el plan mensual y hasta un 40 % en el anual con el enlace de Cecília. Almacenamiento en la nube con cifrado de extremo a extremo para fotos y documentos, con plan gratuito.',
       },
       {
         name: 'Lumo',
         url: 'https://go.getproton.me/SH39O',
-        description: 'Hasta un 75 % de descuento con el enlace de Cecília. El asistente de inteligencia artificial de Proton, creado para conversar sin renunciar a la privacidad.',
+        description: 'Hasta un 23 % de descuento en el plan de 1 año con el enlace de Cecília. El asistente de inteligencia artificial de Proton, creado para conversar sin renunciar a la privacidad.',
       },
     ],
     faqs: [
       {
-        question: '¿Cuánto descuento da Proton en el Black Friday?',
+        question: '¿Cuánto descuento da Proton?',
         answer:
-          'Hasta un 75 % de descuento en todas las líneas con los enlaces de Cecília: Proton VPN, Mail, Pass, Drive, Lumo y Proton Unlimited. El descuento de cada plan aparece en la página de planes que abre el enlace, y el precio final, en el pago.',
+          'Con los enlaces de Cecília: Mail, Pass y Drive tienen hasta un 80 % de descuento en el plan mensual y hasta un 40 % en el anual (Pass llega hasta el 60 % en el de 2 años); Proton VPN, hasta un 70 % en el de 2 años y hasta un 60 % en el de 1 año; y, en el plan de 1 año, Proton Unlimited tiene hasta un 30 % y Lumo hasta un 23 %. Son los porcentajes facilitados por Proton el 1 de diciembre de 2026; el precio final y el de la renovación aparecen en el pago.',
       },
       {
         question: '¿Cecília tiene un cupón de Proton?',
         answer:
-          'No hace falta cupón: en el Black Friday, los enlaces de Cecília ya abren Proton con hasta un 75 % de descuento. Solo tienes que tocar el botón del producto que quieres, elegir el plan y suscribirte, sin ningún código que pegar en el pago.',
+          'No hace falta cupón: los enlaces de Cecília ya abren Proton con el descuento, de hasta un 80 % según el producto y la duración. Solo tienes que tocar el botón del producto que quieres, elegir el plan y suscribirte, sin ningún código que pegar en el pago.',
       },
       {
         question: '¿Proton devuelve el dinero si no me gusta?',
@@ -2319,31 +2319,31 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
       },
     ],
     linkInstructions: [
-      'Elige el producto en «Enlaces de Proton por producto» o pulsa «Consigue hasta un 75 % de descuento con el enlace»: el enlace de Cecília abre el sitio oficial, sin copiar nada.',
-      'Compara los planes: los productos tienen plan gratuito y planes de pago, mensuales o anuales.',
-      'Crea tu cuenta de Proton, o entra en la que ya tienes, y comprueba el precio en el pago, en la moneda que muestre Proton.',
+      'Elige el producto en «Enlaces de Proton por producto» o pulsa «Consigue hasta un 80 % de descuento con el enlace»: el enlace de Cecília abre el sitio oficial, sin copiar nada.',
+      'Compara los planes: los productos tienen plan gratuito y planes de pago, y el descuento cambia según la duración.',
+      'Crea tu cuenta de Proton, o entra en la que ya tienes, y comprueba en el pago el precio, en la moneda que muestre Proton, y el importe de la renovación.',
       'Si no te gusta, pide el reembolso en los primeros 30 días.',
     ],
     linkNote:
-      'En el Black Friday, los enlaces de Cecília abren Proton con hasta un 75 % de descuento, sin código que copiar: el descuento de cada plan aparece en la página de planes, y el precio final, en el pago.',
+      'Los enlaces de Cecília abren Proton con hasta un 80 % de descuento, sin código que copiar: el descuento cambia según el producto y la duración, y el precio final aparece en el pago.',
   },
   fr: {
-    discount: 'Jusqu\'à 75 % de réduction',
+    discount: 'Jusqu\'à 80 % de réduction',
     offerTypeLabel: 'offre',
     offerTypeLabelPlural: 'offres',
-    offerActionLabel: 'Profitez de jusqu’à 75 % de réduction via le lien',
+    offerActionLabel: 'Profitez de jusqu’à 80 % de réduction via le lien',
     category: 'VPN, e-mail, mots de passe et cloud respectueux de la vie privée',
-    shortDescription: 'jusqu\'à 75 % de réduction sur Proton VPN, Mail, Pass, Drive et Lumo avec les liens de Cecília',
+    shortDescription: 'jusqu\'à 80 % de réduction sur les offres mensuelles de Proton Mail, Pass et Drive et jusqu\'à 70 % sur le VPN avec les liens de Cecília',
     longDescription:
-      'Pour le Black Friday, Proton propose jusqu\'à 75 % de réduction sur toutes ses gammes avec les liens de Cecília : Proton VPN, Mail, Pass, Drive, Lumo et Proton Unlimited. Il suffit d\'appuyer sur le bouton du produit, de choisir l\'offre et de vous abonner, sans code à copier. Et si le service ne vous plaît pas, Proton rembourse l\'abonnement si le remboursement est demandé dans les 30 jours.',
-    metaTitle: 'Proton Black Friday : jusqu\'à 75 % avec le lien de Cecília',
+      'Proton propose jusqu\'à 80 % de réduction avec les liens de Cecília, et la réduction varie selon le produit et la durée : Mail, Pass et Drive vont jusqu\'à 80 % sur l\'offre mensuelle, Proton VPN jusqu\'à 70 % sur l\'offre de 2 ans, Proton Unlimited jusqu\'à 30 % sur l\'offre d\'un an et Lumo jusqu\'à 23 % sur l\'offre d\'un an. Il suffit d\'appuyer sur le bouton du produit, de choisir l\'offre et de vous abonner, sans code à copier. Et si le service ne vous plaît pas, Proton rembourse l\'abonnement si le remboursement est demandé dans les 30 jours.',
+    metaTitle: 'Code promo Proton ? Jusqu\'à 80 % avec le lien de Cecília',
     metaDescription:
-      'Proton jusqu\'à 75 % de réduction pour le Black Friday avec les liens de Cecília : VPN, Mail, Pass, Drive et Lumo, sans code et remboursement sous 30 jours.',
+      'Proton : jusqu\'à 80 % sur Mail, Pass et Drive au mois et jusqu\'à 70 % sur le VPN avec les liens de Cecília. Sans code, remboursement sous 30 jours.',
     eligibleCategories: 'Offres payantes de Proton VPN, Proton Mail, Proton Pass, Proton Drive, Lumo et Proton Unlimited',
-    validity: 'Promotion Black Friday de Proton, sans date de fin annoncée ; le prix final est celui que Proton affiche au paiement le jour de l\'abonnement',
+    validity: 'Sans date de fin annoncée ; la réduction varie selon le produit et la durée, et le prix final est celui que Proton affiche au paiement le jour de l\'abonnement',
     reusable: 'Les liens peuvent être utilisés pour chaque abonnement',
     shipping: 'Sans objet : les offres sont numériques et activées dans votre compte Proton',
-    combinable: 'Les liens de Cecília ouvrent Proton avec jusqu\'à 75 % de réduction pour le Black Friday, sans code à cumuler',
+    combinable: 'Les liens de Cecília ouvrent Proton avec jusqu\'à 80 % de réduction, selon le produit et la durée, sans code à cumuler',
     aboutBrand:
       'Proton est une entreprise suisse spécialisée dans la confidentialité et le chiffrement : VPN, e-mail, gestionnaire de mots de passe, stockage dans le cloud et Lumo, un assistant d\'intelligence artificielle. Les produits ont une offre gratuite, et les offres payantes peuvent être souscrites une à une ou ensemble avec Proton Unlimited. Cette page réunit les liens de Cecília pour chaque produit. Les abonnements souscrits via les liens peuvent rapporter une commission à Em Casa com Cecília, sans surcoût pour l\'abonné.',
     brandLogoAlt: 'Logo Proton',
@@ -2352,39 +2352,39 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
         name: 'Proton VPN',
         url: 'https://go.getproton.me/SH39K',
         description:
-          'Jusqu\'à 75 % de réduction avec le lien de Cecília. VPN avec offre gratuite et VPN Plus, pour jusqu\'à 10 appareils et des serveurs dans plus de 140 pays. Le lien mène aussi à Proton Unlimited.',
+          'Jusqu\'à 70 % de réduction sur l\'offre de 2 ans et jusqu\'à 60 % sur celle d\'un an avec le lien de Cecília. VPN avec offre gratuite et VPN Plus, pour jusqu\'à 10 appareils et des serveurs dans plus de 140 pays. Le lien mène aussi à Proton Unlimited, avec jusqu\'à 30 % de réduction sur l\'offre d\'un an.',
       },
       {
         name: 'Proton Mail',
         url: 'https://go.getproton.me/SH39L',
-        description: 'Jusqu\'à 75 % de réduction avec le lien de Cecília. E-mail chiffré de bout en bout, avec une offre gratuite et des offres payantes offrant plus d\'espace et d\'adresses.',
+        description: 'Jusqu\'à 80 % de réduction sur l\'offre mensuelle et jusqu\'à 40 % sur l\'offre annuelle avec le lien de Cecília. E-mail chiffré de bout en bout, avec une offre gratuite et des offres payantes offrant plus d\'espace et d\'adresses.',
       },
       {
         name: 'Proton Pass',
         url: 'https://go.getproton.me/SH39M',
-        description: 'Jusqu\'à 75 % de réduction avec le lien de Cecília. Gestionnaire de mots de passe chiffré, pour enregistrer mots de passe, cartes et notes et remplir les identifiants dans le navigateur et sur le téléphone.',
+        description: 'Jusqu\'à 80 % de réduction sur l\'offre mensuelle, jusqu\'à 60 % sur celle de 2 ans et jusqu\'à 40 % sur celle d\'un an avec le lien de Cecília. Gestionnaire de mots de passe chiffré, pour enregistrer mots de passe, cartes et notes et remplir les identifiants dans le navigateur et sur le téléphone.',
       },
       {
         name: 'Proton Drive',
         url: 'https://go.getproton.me/SH39N',
-        description: 'Jusqu\'à 75 % de réduction avec le lien de Cecília. Stockage dans le cloud chiffré de bout en bout pour photos et documents, avec une offre gratuite.',
+        description: 'Jusqu\'à 80 % de réduction sur l\'offre mensuelle et jusqu\'à 40 % sur l\'offre annuelle avec le lien de Cecília. Stockage dans le cloud chiffré de bout en bout pour photos et documents, avec une offre gratuite.',
       },
       {
         name: 'Lumo',
         url: 'https://go.getproton.me/SH39O',
-        description: 'Jusqu\'à 75 % de réduction avec le lien de Cecília. L\'assistant d\'intelligence artificielle de Proton, conçu pour discuter sans renoncer à la confidentialité.',
+        description: 'Jusqu\'à 23 % de réduction sur l\'offre d\'un an avec le lien de Cecília. L\'assistant d\'intelligence artificielle de Proton, conçu pour discuter sans renoncer à la confidentialité.',
       },
     ],
     faqs: [
       {
-        question: 'Quelle réduction Proton propose-t-il pour le Black Friday ?',
+        question: 'Quelle réduction Proton propose-t-il ?',
         answer:
-          'Jusqu\'à 75 % de réduction sur toutes les gammes avec les liens de Cecília : Proton VPN, Mail, Pass, Drive, Lumo et Proton Unlimited. La réduction de chaque offre apparaît sur la page des offres que le lien ouvre, et le prix final, au paiement.',
+          'Avec les liens de Cecília : Mail, Pass et Drive vont jusqu\'à 80 % de réduction sur l\'offre mensuelle et jusqu\'à 40 % sur l\'offre annuelle (Pass va jusqu\'à 60 % sur celle de 2 ans) ; Proton VPN, jusqu\'à 70 % sur l\'offre de 2 ans et jusqu\'à 60 % sur celle d\'un an ; et, sur l\'offre d\'un an, Proton Unlimited va jusqu\'à 30 % et Lumo jusqu\'à 23 %. Ce sont les pourcentages communiqués par Proton le 1er décembre 2026 ; le prix final et le prix du renouvellement s\'affichent au paiement.',
       },
       {
         question: 'Cecília a-t-elle un code promo Proton ?',
         answer:
-          'Pas besoin de code promo : pour le Black Friday, les liens de Cecília ouvrent déjà Proton avec jusqu\'à 75 % de réduction. Il suffit d\'appuyer sur le bouton du produit souhaité, de choisir l\'offre et de vous abonner, sans code à coller au paiement.',
+          'Pas besoin de code promo : les liens de Cecília ouvrent déjà Proton avec la réduction, jusqu\'à 80 % selon le produit et la durée. Il suffit d\'appuyer sur le bouton du produit souhaité, de choisir l\'offre et de vous abonner, sans code à coller au paiement.',
       },
       {
         question: 'Proton rembourse-t-il si le service ne me plaît pas ?',
@@ -2418,31 +2418,31 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
       },
     ],
     linkInstructions: [
-      'Choisissez le produit dans « Liens Proton par produit » ou appuyez sur « Profitez de jusqu’à 75 % de réduction via le lien » : le lien de Cecília ouvre le site officiel, sans rien copier.',
-      'Comparez les offres : les produits ont une offre gratuite et des offres payantes, au mois ou à l\'année.',
-      'Créez votre compte Proton, ou connectez-vous au vôtre, et vérifiez le prix au paiement, dans la devise affichée par Proton.',
+      'Choisissez le produit dans « Liens Proton par produit » ou appuyez sur « Profitez de jusqu’à 80 % de réduction via le lien » : le lien de Cecília ouvre le site officiel, sans rien copier.',
+      'Comparez les offres : les produits ont une offre gratuite et des offres payantes, et la réduction varie selon la durée.',
+      'Créez votre compte Proton, ou connectez-vous au vôtre, et vérifiez au paiement le prix, dans la devise affichée par Proton, et le montant du renouvellement.',
       'Si le service ne vous plaît pas, demandez le remboursement dans les 30 premiers jours.',
     ],
     linkNote:
-      'Pour le Black Friday, les liens de Cecília ouvrent Proton avec jusqu\'à 75 % de réduction, sans code à copier : la réduction de chaque offre apparaît sur la page des offres, et le prix final, au paiement.',
+      'Les liens de Cecília ouvrent Proton avec jusqu\'à 80 % de réduction, sans code à copier : la réduction varie selon le produit et la durée, et le prix final s\'affiche au paiement.',
   },
   de: {
-    discount: 'Bis zu 75 % Rabatt',
+    discount: 'Bis zu 80 % Rabatt',
     offerTypeLabel: 'Angebot',
     offerTypeLabelPlural: 'Angebote',
-    offerActionLabel: 'Bis zu 75 % Rabatt über den Link sichern',
+    offerActionLabel: 'Bis zu 80 % Rabatt über den Link sichern',
     category: 'VPN, E-Mail, Passwörter und Cloud mit Datenschutz',
-    shortDescription: 'bis zu 75 % Rabatt auf Proton VPN, Mail, Pass, Drive und Lumo über Cecílias Links',
+    shortDescription: 'bis zu 80 % Rabatt im Monatstarif von Proton Mail, Pass und Drive und bis zu 70 % auf das VPN über Cecílias Links',
     longDescription:
-      'Zum Black Friday gibt Proton über Cecílias Links bis zu 75 % Rabatt auf alle Produktlinien: Proton VPN, Mail, Pass, Drive, Lumo und Proton Unlimited. Tippe einfach auf den Button des Produkts, wähle den Tarif und schließe das Abo ab, ganz ohne Code zum Kopieren. Und wenn es dir nicht gefällt, erstattet Proton das Abo, wenn du die Erstattung innerhalb von 30 Tagen beantragst.',
-    metaTitle: 'Proton Black Friday: bis zu 75 % mit Cecílias Link',
+      'Über Cecílias Links gibt es bei Proton bis zu 80 % Rabatt, und der Rabatt hängt vom Produkt und von der Laufzeit ab: Bei Mail, Pass und Drive sind es bis zu 80 % im Monatstarif, bei Proton VPN bis zu 70 % im 2-Jahres-Tarif, bei Proton Unlimited bis zu 30 % im 1-Jahres-Tarif und bei Lumo bis zu 23 % im 1-Jahres-Tarif. Tippe einfach auf den Button des Produkts, wähle den Tarif und schließe das Abo ab, ganz ohne Code zum Kopieren. Und wenn es dir nicht gefällt, erstattet Proton das Abo, wenn du die Erstattung innerhalb von 30 Tagen beantragst.',
+    metaTitle: 'Proton Gutschein? Bis zu 80 % Rabatt über Cecílias Link',
     metaDescription:
-      'Proton mit bis zu 75 % Rabatt zum Black Friday über Cecílias Links: VPN, Mail, Pass, Drive und Lumo, ohne Code und mit Erstattung innerhalb von 30 Tagen.',
+      'Proton: bis zu 80 % Rabatt im Monatstarif von Mail, Pass und Drive und bis zu 70 % aufs VPN über Cecílias Links. Ohne Code, Erstattung in 30 Tagen.',
     eligibleCategories: 'Bezahlte Tarife von Proton VPN, Proton Mail, Proton Pass, Proton Drive, Lumo und Proton Unlimited',
-    validity: 'Black-Friday-Aktion von Proton, ohne angekündigtes Ende; der Endpreis ist der, den Proton am Tag des Abschlusses an der Kasse anzeigt',
+    validity: 'Ohne angekündigtes Ende; der Rabatt hängt vom Produkt und von der Laufzeit ab, und der Endpreis ist der, den Proton am Tag des Abschlusses an der Kasse anzeigt',
     reusable: 'Die Links können bei jedem Abo genutzt werden',
     shipping: 'Entfällt: Die Tarife sind digital und werden in deinem Proton-Konto freigeschaltet',
-    combinable: 'Cecílias Links öffnen Proton mit bis zu 75 % Rabatt zum Black Friday, ohne Code zum Draufrechnen',
+    combinable: 'Cecílias Links öffnen Proton mit bis zu 80 % Rabatt, je nach Produkt und Laufzeit, ohne Code zum Draufrechnen',
     aboutBrand:
       'Proton ist ein Schweizer Unternehmen mit Schwerpunkt auf Datenschutz und Verschlüsselung: VPN, E-Mail, Passwortmanager, Cloud-Speicher und Lumo, ein Assistent mit künstlicher Intelligenz. Die Produkte haben einen kostenlosen Tarif, und die bezahlten lassen sich einzeln oder gemeinsam in Proton Unlimited abonnieren. Diese Seite bündelt Cecílias Links für jedes Produkt. Abos über die Links können Em Casa com Cecília eine Provision einbringen – ohne Mehrkosten für dich.',
     brandLogoAlt: 'Proton-Logo',
@@ -2451,39 +2451,39 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
         name: 'Proton VPN',
         url: 'https://go.getproton.me/SH39K',
         description:
-          'Bis zu 75 % Rabatt über Cecílias Link. VPN mit kostenlosem Tarif und VPN Plus, für bis zu 10 Geräte und Server in mehr als 140 Ländern. Der Link führt auch zu Proton Unlimited.',
+          'Bis zu 70 % Rabatt im 2-Jahres-Tarif und bis zu 60 % im 1-Jahres-Tarif über Cecílias Link. VPN mit kostenlosem Tarif und VPN Plus, für bis zu 10 Geräte und Server in mehr als 140 Ländern. Der Link führt auch zu Proton Unlimited, mit bis zu 30 % Rabatt im 1-Jahres-Tarif.',
       },
       {
         name: 'Proton Mail',
         url: 'https://go.getproton.me/SH39L',
-        description: 'Bis zu 75 % Rabatt über Cecílias Link. Ende-zu-Ende-verschlüsselte E-Mail, mit kostenlosem Tarif und bezahlten Tarifen mit mehr Speicher und Adressen.',
+        description: 'Bis zu 80 % Rabatt im Monatstarif und bis zu 40 % im Jahrestarif über Cecílias Link. Ende-zu-Ende-verschlüsselte E-Mail, mit kostenlosem Tarif und bezahlten Tarifen mit mehr Speicher und Adressen.',
       },
       {
         name: 'Proton Pass',
         url: 'https://go.getproton.me/SH39M',
-        description: 'Bis zu 75 % Rabatt über Cecílias Link. Verschlüsselter Passwortmanager zum Speichern von Passwörtern, Karten und Notizen und zum Ausfüllen von Logins im Browser und auf dem Handy.',
+        description: 'Bis zu 80 % Rabatt im Monatstarif, bis zu 60 % im 2-Jahres-Tarif und bis zu 40 % im 1-Jahres-Tarif über Cecílias Link. Verschlüsselter Passwortmanager zum Speichern von Passwörtern, Karten und Notizen und zum Ausfüllen von Logins im Browser und auf dem Handy.',
       },
       {
         name: 'Proton Drive',
         url: 'https://go.getproton.me/SH39N',
-        description: 'Bis zu 75 % Rabatt über Cecílias Link. Ende-zu-Ende-verschlüsselter Cloud-Speicher für Fotos und Dokumente, mit kostenlosem Tarif.',
+        description: 'Bis zu 80 % Rabatt im Monatstarif und bis zu 40 % im Jahrestarif über Cecílias Link. Ende-zu-Ende-verschlüsselter Cloud-Speicher für Fotos und Dokumente, mit kostenlosem Tarif.',
       },
       {
         name: 'Lumo',
         url: 'https://go.getproton.me/SH39O',
-        description: 'Bis zu 75 % Rabatt über Cecílias Link. Protons Assistent mit künstlicher Intelligenz, gemacht zum Chatten, ohne auf Datenschutz zu verzichten.',
+        description: 'Bis zu 23 % Rabatt im 1-Jahres-Tarif über Cecílias Link. Protons Assistent mit künstlicher Intelligenz, gemacht zum Chatten, ohne auf Datenschutz zu verzichten.',
       },
     ],
     faqs: [
       {
-        question: 'Wie viel Rabatt gibt Proton am Black Friday?',
+        question: 'Wie viel Rabatt gibt Proton?',
         answer:
-          'Bis zu 75 % Rabatt auf alle Produktlinien über Cecílias Links: Proton VPN, Mail, Pass, Drive, Lumo und Proton Unlimited. Der Rabatt für jeden Tarif steht auf der Tarifseite, die der Link öffnet, und der Endpreis an der Kasse.',
+          'Über Cecílias Links: Mail, Pass und Drive mit bis zu 80 % Rabatt im Monatstarif und bis zu 40 % im Jahrestarif (Pass bis zu 60 % im 2-Jahres-Tarif); Proton VPN mit bis zu 70 % im 2-Jahres-Tarif und bis zu 60 % im 1-Jahres-Tarif; im 1-Jahres-Tarif außerdem Proton Unlimited mit bis zu 30 % und Lumo mit bis zu 23 %. Das sind die Prozentsätze, die Proton am 1. Dezember 2026 mitgeteilt hat; der Endpreis und der Verlängerungspreis stehen an der Kasse.',
       },
       {
         question: 'Hat Cecília einen Gutscheincode für Proton?',
         answer:
-          'Einen Gutscheincode brauchst du nicht: Zum Black Friday öffnen Cecílias Links Proton schon mit bis zu 75 % Rabatt. Tippe einfach auf den Button des Produkts, das du möchtest, wähle den Tarif und schließe das Abo ab, ohne Code, den du an der Kasse einfügen musst.',
+          'Einen Gutscheincode brauchst du nicht: Cecílias Links öffnen Proton schon mit dem Rabatt, je nach Produkt und Laufzeit bis zu 80 %. Tippe einfach auf den Button des Produkts, das du möchtest, wähle den Tarif und schließe das Abo ab, ohne Code, den du an der Kasse einfügen musst.',
       },
       {
         question: 'Erstattet Proton das Geld, wenn es mir nicht gefällt?',
@@ -2517,31 +2517,31 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
       },
     ],
     linkInstructions: [
-      'Wähle das Produkt unter „Proton-Links nach Produkt“ oder tippe auf „Bis zu 75 % Rabatt über den Link sichern“: Cecílias Link öffnet die offizielle Website, du musst nichts kopieren.',
-      'Vergleiche die Tarife: Die Produkte haben einen kostenlosen Tarif und bezahlte Tarife, monatlich oder jährlich.',
-      'Erstelle ein Proton-Konto oder melde dich in deinem an und prüfe den Preis an der Kasse, in der Währung, die Proton anzeigt.',
+      'Wähle das Produkt unter „Proton-Links nach Produkt“ oder tippe auf „Bis zu 80 % Rabatt über den Link sichern“: Cecílias Link öffnet die offizielle Website, du musst nichts kopieren.',
+      'Vergleiche die Tarife: Die Produkte haben einen kostenlosen Tarif und bezahlte Tarife, und der Rabatt hängt von der Laufzeit ab.',
+      'Erstelle ein Proton-Konto oder melde dich in deinem an und prüfe an der Kasse den Preis, in der Währung, die Proton anzeigt, und den Verlängerungspreis.',
       'Wenn es dir nicht gefällt, fordere die Erstattung in den ersten 30 Tagen an.',
     ],
     linkNote:
-      'Zum Black Friday öffnen Cecílias Links Proton mit bis zu 75 % Rabatt, ohne Code zum Kopieren: Der Rabatt für jeden Tarif steht auf der Tarifseite und der Endpreis an der Kasse.',
+      'Cecílias Links öffnen Proton mit bis zu 80 % Rabatt, ohne Code zum Kopieren: Der Rabatt hängt vom Produkt und von der Laufzeit ab, und der Endpreis steht an der Kasse.',
   },
   it: {
-    discount: 'Fino al 75% di sconto',
+    discount: 'Fino all\'80% di sconto',
     offerTypeLabel: 'offerta',
     offerTypeLabelPlural: 'offerte',
-    offerActionLabel: 'Ottieni fino al 75% di sconto con il link',
+    offerActionLabel: 'Ottieni fino all\'80% di sconto con il link',
     category: 'VPN, e-mail, password e cloud con privacy',
-    shortDescription: 'fino al 75% di sconto su Proton VPN, Mail, Pass, Drive e Lumo con i link di Cecília',
+    shortDescription: 'fino all\'80% di sconto sul piano mensile di Proton Mail, Pass e Drive e fino al 70% sulla VPN con i link di Cecília',
     longDescription:
-      'Per il Black Friday, Proton offre fino al 75% di sconto su tutte le linee con i link di Cecília: Proton VPN, Mail, Pass, Drive, Lumo e Proton Unlimited. Basta toccare il pulsante del prodotto, scegliere il piano e abbonarsi, senza alcun codice da copiare. E, se non ti piace, Proton rimborsa l\'abbonamento se il rimborso viene richiesto entro 30 giorni.',
-    metaTitle: 'Proton Black Friday: fino al 75% con il link di Cecília',
+      'Proton offre fino all\'80% di sconto con i link di Cecília, e lo sconto cambia secondo il prodotto e la durata: Mail, Pass e Drive arrivano fino all\'80% sul piano mensile, Proton VPN fino al 70% su quello di 2 anni, Proton Unlimited fino al 30% su quello di 1 anno e Lumo fino al 23% su quello di 1 anno. Basta toccare il pulsante del prodotto, scegliere il piano e abbonarsi, senza alcun codice da copiare. E, se non ti piace, Proton rimborsa l\'abbonamento se il rimborso viene richiesto entro 30 giorni.',
+    metaTitle: 'Coupon Proton? Fino all\'80% con il link di Cecília',
     metaDescription:
-      'Proton con fino al 75% di sconto per il Black Friday con i link di Cecília: VPN, Mail, Pass, Drive e Lumo, senza codice e con rimborso entro 30 giorni.',
+      'Proton: fino all\'80% di sconto sul mensile di Mail, Pass e Drive e fino al 70% sulla VPN con i link di Cecília. Senza codice, rimborso entro 30 giorni.',
     eligibleCategories: 'Piani a pagamento di Proton VPN, Proton Mail, Proton Pass, Proton Drive, Lumo e Proton Unlimited',
-    validity: 'Promozione Black Friday di Proton, senza data di fine annunciata; il prezzo finale è quello che Proton mostra al pagamento il giorno dell\'abbonamento',
+    validity: 'Senza data di fine annunciata; lo sconto cambia secondo il prodotto e la durata, e il prezzo finale è quello che Proton mostra al pagamento il giorno dell\'abbonamento',
     reusable: 'I link possono essere usati a ogni abbonamento',
     shipping: 'Non si applica: i piani sono digitali e vengono attivati nel tuo account Proton',
-    combinable: 'I link di Cecília aprono Proton con fino al 75% di sconto per il Black Friday, senza codice da sommare',
+    combinable: 'I link di Cecília aprono Proton con fino all\'80% di sconto, secondo il prodotto e la durata, senza codice da sommare',
     aboutBrand:
       'Proton è un\'azienda svizzera focalizzata su privacy e crittografia: VPN, e-mail, gestore di password, archiviazione cloud e Lumo, un assistente di intelligenza artificiale. I prodotti hanno un piano gratuito, e quelli a pagamento si possono sottoscrivere uno alla volta o insieme in Proton Unlimited. Questa pagina raccoglie i link di Cecília per ogni prodotto. Gli abbonamenti fatti con i link possono generare una commissione per Em Casa com Cecília, senza costi aggiuntivi per chi si abbona.',
     brandLogoAlt: 'Logo Proton',
@@ -2550,39 +2550,39 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
         name: 'Proton VPN',
         url: 'https://go.getproton.me/SH39K',
         description:
-          'Fino al 75% di sconto con il link di Cecília. VPN con piano gratuito e VPN Plus, per un massimo di 10 dispositivi e server in più di 140 paesi. Il link porta anche a Proton Unlimited.',
+          'Fino al 70% di sconto sul piano di 2 anni e fino al 60% su quello di 1 anno con il link di Cecília. VPN con piano gratuito e VPN Plus, per un massimo di 10 dispositivi e server in più di 140 paesi. Il link porta anche a Proton Unlimited, con fino al 30% di sconto sul piano di 1 anno.',
       },
       {
         name: 'Proton Mail',
         url: 'https://go.getproton.me/SH39L',
-        description: 'Fino al 75% di sconto con il link di Cecília. E-mail con crittografia end-to-end, con piano gratuito e piani a pagamento con più spazio e indirizzi.',
+        description: 'Fino all\'80% di sconto sul piano mensile e fino al 40% su quello annuale con il link di Cecília. E-mail con crittografia end-to-end, con piano gratuito e piani a pagamento con più spazio e indirizzi.',
       },
       {
         name: 'Proton Pass',
         url: 'https://go.getproton.me/SH39M',
-        description: 'Fino al 75% di sconto con il link di Cecília. Gestore di password con crittografia, per conservare password, carte e note e compilare i login nel browser e sul telefono.',
+        description: 'Fino all\'80% di sconto sul piano mensile, fino al 60% su quello di 2 anni e fino al 40% su quello di 1 anno con il link di Cecília. Gestore di password con crittografia, per conservare password, carte e note e compilare i login nel browser e sul telefono.',
       },
       {
         name: 'Proton Drive',
         url: 'https://go.getproton.me/SH39N',
-        description: 'Fino al 75% di sconto con il link di Cecília. Archiviazione cloud con crittografia end-to-end per foto e documenti, con piano gratuito.',
+        description: 'Fino all\'80% di sconto sul piano mensile e fino al 40% su quello annuale con il link di Cecília. Archiviazione cloud con crittografia end-to-end per foto e documenti, con piano gratuito.',
       },
       {
         name: 'Lumo',
         url: 'https://go.getproton.me/SH39O',
-        description: 'Fino al 75% di sconto con il link di Cecília. L\'assistente di intelligenza artificiale di Proton, pensato per conversare senza rinunciare alla privacy.',
+        description: 'Fino al 23% di sconto sul piano di 1 anno con il link di Cecília. L\'assistente di intelligenza artificiale di Proton, pensato per conversare senza rinunciare alla privacy.',
       },
     ],
     faqs: [
       {
-        question: 'Quanto sconto offre Proton per il Black Friday?',
+        question: 'Quanto sconto offre Proton?',
         answer:
-          'Fino al 75% di sconto su tutte le linee con i link di Cecília: Proton VPN, Mail, Pass, Drive, Lumo e Proton Unlimited. Lo sconto di ogni piano compare nella pagina dei piani che il link apre, e il prezzo finale, al pagamento.',
+          'Con i link di Cecília: Mail, Pass e Drive hanno fino all\'80% di sconto sul piano mensile e fino al 40% su quello annuale (Pass arriva fino al 60% su quello di 2 anni); Proton VPN fino al 70% su quello di 2 anni e fino al 60% su quello di 1 anno; e, sul piano di 1 anno, Proton Unlimited fino al 30% e Lumo fino al 23%. Sono le percentuali comunicate da Proton il 1º dicembre 2026; il prezzo finale e quello del rinnovo compaiono al pagamento.',
       },
       {
         question: 'Cecília ha un coupon Proton?',
         answer:
-          'Non serve alcun coupon: per il Black Friday, i link di Cecília aprono già Proton con fino al 75% di sconto. Basta toccare il pulsante del prodotto che vuoi, scegliere il piano e abbonarti, senza alcun codice da incollare al pagamento.',
+          'Non serve alcun coupon: i link di Cecília aprono già Proton con lo sconto, fino all\'80% secondo il prodotto e la durata. Basta toccare il pulsante del prodotto che vuoi, scegliere il piano e abbonarti, senza alcun codice da incollare al pagamento.',
       },
       {
         question: 'Proton rimborsa i soldi se non mi piace?',
@@ -2616,31 +2616,31 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
       },
     ],
     linkInstructions: [
-      'Scegli il prodotto in “Link di Proton per prodotto” oppure tocca “Ottieni fino al 75% di sconto con il link”: il link di Cecília apre il sito ufficiale, senza copiare nulla.',
-      'Confronta i piani: i prodotti hanno un piano gratuito e piani a pagamento, mensili o annuali.',
-      'Crea un account Proton, o accedi al tuo, e controlla il prezzo al pagamento, nella valuta che Proton mostra.',
+      'Scegli il prodotto in “Link di Proton per prodotto” oppure tocca “Ottieni fino all\'80% di sconto con il link”: il link di Cecília apre il sito ufficiale, senza copiare nulla.',
+      'Confronta i piani: i prodotti hanno un piano gratuito e piani a pagamento, e lo sconto cambia secondo la durata.',
+      'Crea un account Proton, o accedi al tuo, e controlla al pagamento il prezzo, nella valuta che Proton mostra, e l\'importo del rinnovo.',
       'Se non ti piace, chiedi il rimborso nei primi 30 giorni.',
     ],
     linkNote:
-      'Per il Black Friday, i link di Cecília aprono Proton con fino al 75% di sconto, senza codice da copiare: lo sconto di ogni piano compare nella pagina dei piani, e il prezzo finale, al pagamento.',
+      'I link di Cecília aprono Proton con fino all\'80% di sconto, senza codice da copiare: lo sconto cambia secondo il prodotto e la durata, e il prezzo finale compare al pagamento.',
   },
   ko: {
-    discount: '최대 75% 할인',
+    discount: '최대 80% 할인',
     offerTypeLabel: '혜택',
     offerTypeLabelPlural: '혜택',
-    offerActionLabel: '링크로 최대 75% 할인 받기',
+    offerActionLabel: '링크로 최대 80% 할인 받기',
     category: '개인정보를 지키는 VPN, 이메일, 비밀번호, 클라우드',
-    shortDescription: 'Cecília의 링크로 Proton VPN, Mail, Pass, Drive, Lumo 최대 75% 할인',
+    shortDescription: 'Cecília의 링크로 Proton Mail, Pass, Drive 월간 요금제 최대 80% 할인, VPN 최대 70% 할인',
     longDescription:
-      '블랙 프라이데이 기간 동안 Cecília의 링크로 Proton의 모든 제품군이 최대 75% 할인됩니다: Proton VPN, Mail, Pass, Drive, Lumo, Proton Unlimited. 제품 버튼을 누르고 요금제를 선택해 구독하기만 하면 되며, 복사할 코드는 없습니다. 마음에 들지 않으면 30일 이내에 환불을 신청할 경우 Proton이 구독 금액을 환불해 줍니다.',
-    metaTitle: 'Proton 블랙 프라이데이: Cecília 링크로 최대 75% 할인',
+      'Cecília의 링크로 Proton을 최대 80% 할인받을 수 있으며, 할인율은 제품과 구독 기간에 따라 다릅니다: Mail, Pass, Drive는 월간 요금제 최대 80%, Proton VPN은 2년 요금제 최대 70%, Proton Unlimited는 1년 요금제 최대 30%, Lumo는 1년 요금제 최대 23% 할인입니다. 제품 버튼을 누르고 요금제를 선택해 구독하기만 하면 되며, 복사할 코드는 없습니다. 마음에 들지 않으면 30일 이내에 환불을 신청할 경우 Proton이 구독 금액을 환불해 줍니다.',
+    metaTitle: 'Proton 쿠폰? Cecília 링크로 최대 80% 할인',
     metaDescription:
-      'Cecília의 링크로 블랙 프라이데이 Proton 최대 75% 할인: VPN, Mail, Pass, Drive, Lumo. 코드 없이, 30일 이내 환불 가능.',
+      'Cecília의 링크로 Proton Mail, Pass, Drive 월간 요금제 최대 80%, VPN 최대 70% 할인. 코드 없이, 30일 이내 환불 가능.',
     eligibleCategories: 'Proton VPN, Proton Mail, Proton Pass, Proton Drive, Lumo, Proton Unlimited의 유료 요금제',
-    validity: 'Proton의 블랙 프라이데이 프로모션으로, 종료일은 발표되지 않았습니다. 최종 가격은 구독하는 날 Proton이 결제 화면에 표시하는 금액입니다',
+    validity: '종료일은 발표되지 않았습니다. 할인율은 제품과 구독 기간에 따라 다르며, 최종 가격은 구독하는 날 Proton이 결제 화면에 표시하는 금액입니다',
     reusable: '링크는 구독할 때마다 사용할 수 있습니다',
     shipping: '해당 없음: 요금제는 디지털 상품이며 Proton 계정에서 바로 적용됩니다',
-    combinable: 'Cecília의 링크는 블랙 프라이데이 최대 75% 할인이 적용된 Proton을 엽니다. 추가로 더할 코드는 없습니다',
+    combinable: 'Cecília의 링크는 제품과 구독 기간에 따라 최대 80% 할인이 적용된 Proton을 엽니다. 추가로 더할 코드는 없습니다',
     aboutBrand:
       'Proton은 개인정보 보호와 암호화에 집중하는 스위스 기업으로, VPN, 이메일, 비밀번호 관리자, 클라우드 저장소, 그리고 인공지능 어시스턴트 Lumo를 제공합니다. 제품마다 무료 요금제가 있으며, 유료 요금제는 하나씩 구독하거나 Proton Unlimited로 함께 구독할 수 있습니다. 이 페이지에는 제품별 Cecília의 링크를 모았습니다. 링크로 구독하면 Em Casa com Cecília가 수수료를 받을 수 있으며, 구독자에게 추가 비용은 없습니다.',
     brandLogoAlt: 'Proton 로고',
@@ -2649,39 +2649,39 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
         name: 'Proton VPN',
         url: 'https://go.getproton.me/SH39K',
         description:
-          'Cecília의 링크로 최대 75% 할인. 무료 요금제와 최대 10대 기기, 140개국 이상 서버를 지원하는 VPN Plus가 있는 VPN. 이 링크는 Proton Unlimited로도 연결됩니다.',
+          'Cecília의 링크로 2년 요금제 최대 70%, 1년 요금제 최대 60% 할인. 무료 요금제와 최대 10대 기기, 140개국 이상 서버를 지원하는 VPN Plus가 있는 VPN. 이 링크는 Proton Unlimited로도 연결되며, Proton Unlimited는 1년 요금제가 최대 30% 할인됩니다.',
       },
       {
         name: 'Proton Mail',
         url: 'https://go.getproton.me/SH39L',
-        description: 'Cecília의 링크로 최대 75% 할인. 종단 간 암호화 이메일. 무료 요금제와 저장 공간과 주소가 더 많은 유료 요금제가 있습니다.',
+        description: 'Cecília의 링크로 월간 요금제 최대 80%, 연간 요금제 최대 40% 할인. 종단 간 암호화 이메일. 무료 요금제와 저장 공간과 주소가 더 많은 유료 요금제가 있습니다.',
       },
       {
         name: 'Proton Pass',
         url: 'https://go.getproton.me/SH39M',
-        description: 'Cecília의 링크로 최대 75% 할인. 비밀번호, 카드, 메모를 보관하고 브라우저와 휴대폰에서 로그인 정보를 자동으로 입력해 주는 암호화 비밀번호 관리자입니다.',
+        description: 'Cecília의 링크로 월간 요금제 최대 80%, 2년 요금제 최대 60%, 1년 요금제 최대 40% 할인. 비밀번호, 카드, 메모를 보관하고 브라우저와 휴대폰에서 로그인 정보를 자동으로 입력해 주는 암호화 비밀번호 관리자입니다.',
       },
       {
         name: 'Proton Drive',
         url: 'https://go.getproton.me/SH39N',
-        description: 'Cecília의 링크로 최대 75% 할인. 사진과 문서를 위한 종단 간 암호화 클라우드 저장소. 무료 요금제가 있습니다.',
+        description: 'Cecília의 링크로 월간 요금제 최대 80%, 연간 요금제 최대 40% 할인. 사진과 문서를 위한 종단 간 암호화 클라우드 저장소. 무료 요금제가 있습니다.',
       },
       {
         name: 'Lumo',
         url: 'https://go.getproton.me/SH39O',
-        description: 'Cecília의 링크로 최대 75% 할인. 개인정보를 포기하지 않고 대화할 수 있도록 만든 Proton의 인공지능 어시스턴트입니다.',
+        description: 'Cecília의 링크로 1년 요금제 최대 23% 할인. 개인정보를 포기하지 않고 대화할 수 있도록 만든 Proton의 인공지능 어시스턴트입니다.',
       },
     ],
     faqs: [
       {
-        question: 'Proton은 블랙 프라이데이에 얼마나 할인해 주나요?',
+        question: 'Proton은 얼마나 할인해 주나요?',
         answer:
-          'Cecília의 링크로 Proton VPN, Mail, Pass, Drive, Lumo, Proton Unlimited 등 모든 제품군이 최대 75% 할인됩니다. 각 요금제의 할인은 링크가 여는 요금제 페이지에 표시되고, 최종 가격은 결제 화면에서 확인할 수 있습니다.',
+          'Cecília의 링크 기준으로 Mail, Pass, Drive는 월간 요금제 최대 80%, 연간 요금제 최대 40% 할인되며(Pass는 2년 요금제 최대 60%), Proton VPN은 2년 요금제 최대 70%, 1년 요금제 최대 60% 할인됩니다. 1년 요금제 기준으로 Proton Unlimited는 최대 30%, Lumo는 최대 23% 할인됩니다. 2026년 12월 1일에 Proton이 알려 준 할인율이며, 최종 가격과 갱신 가격은 결제 화면에 표시됩니다.',
       },
       {
         question: 'Cecília에게 Proton 쿠폰이 있나요?',
         answer:
-          '쿠폰은 필요 없습니다. 블랙 프라이데이 기간에는 Cecília의 링크가 이미 최대 75% 할인이 적용된 Proton을 엽니다. 원하는 제품의 버튼을 누르고 요금제를 선택해 구독하기만 하면 되며, 결제 화면에 붙여넣을 코드는 없습니다.',
+          '쿠폰은 필요 없습니다. Cecília의 링크는 이미 할인이 적용된 Proton을 열며, 할인율은 제품과 구독 기간에 따라 최대 80%입니다. 원하는 제품의 버튼을 누르고 요금제를 선택해 구독하기만 하면 되며, 결제 화면에 붙여넣을 코드는 없습니다.',
       },
       {
         question: '마음에 들지 않으면 Proton이 환불해 주나요?',
@@ -2715,31 +2715,31 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
       },
     ],
     linkInstructions: [
-      '“제품별 Proton 링크”에서 제품을 고르거나 “링크로 최대 75% 할인 받기”를 누르세요. Cecília의 링크로 공식 사이트가 열리며, 복사할 것은 없습니다.',
-      '요금제를 비교하세요. 제품마다 무료 요금제와 월간 또는 연간 유료 요금제가 있습니다.',
-      'Proton 계정을 만들거나 기존 계정으로 로그인한 뒤, Proton이 표시하는 통화로 결제 화면의 가격을 확인하세요.',
+      '“제품별 Proton 링크”에서 제품을 고르거나 “링크로 최대 80% 할인 받기”를 누르세요. Cecília의 링크로 공식 사이트가 열리며, 복사할 것은 없습니다.',
+      '요금제를 비교하세요. 제품마다 무료 요금제와 유료 요금제가 있으며, 할인율은 구독 기간에 따라 다릅니다.',
+      'Proton 계정을 만들거나 기존 계정으로 로그인한 뒤, 결제 화면에서 Proton이 표시하는 통화의 가격과 갱신 금액을 확인하세요.',
       '마음에 들지 않으면 처음 30일 안에 환불을 요청하세요.',
     ],
     linkNote:
-      '블랙 프라이데이 기간에는 Cecília의 링크가 최대 75% 할인이 적용된 Proton을 엽니다. 복사할 코드는 없으며, 각 요금제의 할인은 요금제 페이지에, 최종 가격은 결제 화면에 표시됩니다.',
+      'Cecília의 링크는 최대 80% 할인이 적용된 Proton을 엽니다. 복사할 코드는 없으며, 할인율은 제품과 구독 기간에 따라 다르고 최종 가격은 결제 화면에 표시됩니다.',
   },
   ja: {
-    discount: '最大75%オフ',
+    discount: '最大80%オフ',
     offerTypeLabel: 'オファー',
     offerTypeLabelPlural: 'オファー',
-    offerActionLabel: 'リンクから最大75%オフを手に入れる',
+    offerActionLabel: 'リンクから最大80%オフを手に入れる',
     category: 'プライバシーを守る VPN、メール、パスワード、クラウド',
-    shortDescription: 'Cecília のリンクから Proton VPN、Mail、Pass、Drive、Lumo が最大75%オフ',
+    shortDescription: 'Cecília のリンクから Proton Mail、Pass、Drive の月払いプランが最大80%オフ、VPN が最大70%オフ',
     longDescription:
-      'ブラックフライデーの間、Cecília のリンクから Proton の全ラインが最大75%オフです：Proton VPN、Mail、Pass、Drive、Lumo、Proton Unlimited。製品のボタンをタップしてプランを選び、契約するだけで、コピーするコードは必要ありません。気に入らなかった場合も、30日以内に返金を申請すれば Proton が契約料金を返金します。',
-    metaTitle: 'Proton ブラックフライデー：Cecília のリンクで最大75%オフ',
+      'Cecília のリンクから Proton が最大80%オフです。割引は製品と契約期間によって異なります：Mail、Pass、Drive は月払いプランが最大80%オフ、Proton VPN は 2 年プランが最大70%オフ、Proton Unlimited は 1 年プランが最大30%オフ、Lumo は 1 年プランが最大23%オフです。製品のボタンをタップしてプランを選び、契約するだけで、コピーするコードは必要ありません。気に入らなかった場合も、30日以内に返金を申請すれば Proton が契約料金を返金します。',
+    metaTitle: 'Proton クーポン？Cecília のリンクで最大80%オフ',
     metaDescription:
-      'Cecília のリンクから Proton がブラックフライデーで最大75%オフ：VPN、Mail、Pass、Drive、Lumo。コード不要、30日以内なら返金可能です。',
+      'Cecília のリンクから Proton Mail、Pass、Drive の月払いプランが最大80%オフ、VPN が最大70%オフ。コード不要、30日以内なら返金可能です。',
     eligibleCategories: 'Proton VPN、Proton Mail、Proton Pass、Proton Drive、Lumo、Proton Unlimited の有料プラン',
-    validity: 'Proton のブラックフライデー特典で、終了日は発表されていません。最終価格は、契約日に Proton がチェックアウトで表示する金額です',
+    validity: '終了日は発表されていません。割引は製品と契約期間によって異なり、最終価格は契約日に Proton がチェックアウトで表示する金額です',
     reusable: 'リンクは契約のたびに使えます',
     shipping: '該当しません。プランはデジタル商品で、Proton アカウントですぐに使えます',
-    combinable: 'Cecília のリンクからは、ブラックフライデーの最大75%オフで Proton が開きます。上乗せするコードはありません',
+    combinable: 'Cecília のリンクからは、製品と契約期間に応じて最大80%オフで Proton が開きます。上乗せするコードはありません',
     aboutBrand:
       'Proton は、プライバシーと暗号化に力を入れるスイスの企業で、VPN、メール、パスワードマネージャー、クラウドストレージ、そして AI アシスタントの Lumo を提供しています。どの製品にも無料プランがあり、有料プランは 1 つずつでも、Proton Unlimited でまとめても契約できます。このページでは製品ごとの Cecília のリンクをまとめています。リンクから契約すると Em Casa com Cecília に報酬が入ることがありますが、契約者の追加負担はありません。',
     brandLogoAlt: 'Proton のロゴ',
@@ -2748,39 +2748,39 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
         name: 'Proton VPN',
         url: 'https://go.getproton.me/SH39K',
         description:
-          'Cecília のリンクから最大75%オフ。 無料プランと、最大 10 台のデバイスと 140 か国以上のサーバーに対応する VPN Plus がある VPN。このリンクは Proton Unlimited にもつながります。',
+          'Cecília のリンクから、2 年プランが最大70%オフ、1 年プランが最大60%オフ。 無料プランと、最大 10 台のデバイスと 140 か国以上のサーバーに対応する VPN Plus がある VPN。このリンクは Proton Unlimited にもつながり、Proton Unlimited の 1 年プランは最大30%オフです。',
       },
       {
         name: 'Proton Mail',
         url: 'https://go.getproton.me/SH39L',
-        description: 'Cecília のリンクから最大75%オフ。 エンドツーエンド暗号化のメール。無料プランと、容量とアドレスが増える有料プランがあります。',
+        description: 'Cecília のリンクから、月払いプランが最大80%オフ、年払いプランが最大40%オフ。 エンドツーエンド暗号化のメール。無料プランと、容量とアドレスが増える有料プランがあります。',
       },
       {
         name: 'Proton Pass',
         url: 'https://go.getproton.me/SH39M',
-        description: 'Cecília のリンクから最大75%オフ。 パスワード、カード、メモを保管し、ブラウザとスマートフォンでログイン情報を自動入力できる、暗号化パスワードマネージャーです。',
+        description: 'Cecília のリンクから、月払いプランが最大80%オフ、2 年プランが最大60%オフ、1 年プランが最大40%オフ。 パスワード、カード、メモを保管し、ブラウザとスマートフォンでログイン情報を自動入力できる、暗号化パスワードマネージャーです。',
       },
       {
         name: 'Proton Drive',
         url: 'https://go.getproton.me/SH39N',
-        description: 'Cecília のリンクから最大75%オフ。 写真や書類のためのエンドツーエンド暗号化クラウドストレージ。無料プランがあります。',
+        description: 'Cecília のリンクから、月払いプランが最大80%オフ、年払いプランが最大40%オフ。 写真や書類のためのエンドツーエンド暗号化クラウドストレージ。無料プランがあります。',
       },
       {
         name: 'Lumo',
         url: 'https://go.getproton.me/SH39O',
-        description: 'Cecília のリンクから最大75%オフ。 プライバシーを手放さずに会話できるよう作られた、Proton の AI アシスタントです。',
+        description: 'Cecília のリンクから、1 年プランが最大23%オフ。 プライバシーを手放さずに会話できるよう作られた、Proton の AI アシスタントです。',
       },
     ],
     faqs: [
       {
-        question: 'Proton のブラックフライデーの割引はどのくらいですか？',
+        question: 'Proton の割引はどのくらいですか？',
         answer:
-          'Cecília のリンクから、Proton VPN、Mail、Pass、Drive、Lumo、Proton Unlimited の全ラインが最大75%オフです。各プランの割引はリンク先のプランページに表示され、最終価格はチェックアウトで確認できます。',
+          'Cecília のリンクからの場合、Mail、Pass、Drive は月払いプランが最大80%オフ、年払いプランが最大40%オフです（Pass の 2 年プランは最大60%オフ）。Proton VPN は 2 年プランが最大70%オフ、1 年プランが最大60%オフです。1 年プランでは、Proton Unlimited が最大30%オフ、Lumo が最大23%オフです。これは2026年12月1日に Proton から提供された割引率で、最終価格と更新時の価格はチェックアウトに表示されます。',
       },
       {
         question: 'Cecília に Proton のクーポンはありますか？',
         answer:
-          'クーポンは不要です。ブラックフライデーの間は、Cecília のリンクから開くだけで Proton が最大75%オフになります。ご希望の製品のボタンをタップしてプランを選び、契約するだけで、チェックアウトで貼り付けるコードはありません。',
+          'クーポンは不要です。Cecília のリンクから開くだけで、割引が適用された状態の Proton が表示されます。割引は製品と契約期間に応じて最大80%オフです。ご希望の製品のボタンをタップしてプランを選び、契約するだけで、チェックアウトで貼り付けるコードはありません。',
       },
       {
         question: '気に入らなかった場合、Proton は返金してくれますか？',
@@ -2814,31 +2814,31 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
       },
     ],
     linkInstructions: [
-      '「製品別の Proton リンク」から製品を選ぶか、「リンクから最大75%オフを手に入れる」をタップします。Cecília のリンクで公式サイトが開くので、コピーするものはありません。',
-      'プランを比べます。どの製品にも無料プランと、月払いまたは年払いの有料プランがあります。',
-      'Proton アカウントを作成するか、お持ちのアカウントにログインし、Proton が表示する通貨で決済画面の価格を確認します。',
+      '「製品別の Proton リンク」から製品を選ぶか、「リンクから最大80%オフを手に入れる」をタップします。Cecília のリンクで公式サイトが開くので、コピーするものはありません。',
+      'プランを比べます。どの製品にも無料プランと有料プランがあり、割引は契約期間によって異なります。',
+      'Proton アカウントを作成するか、お持ちのアカウントにログインし、決済画面で Proton が表示する通貨の価格と、更新時の金額を確認します。',
       '気に入らなかった場合は、最初の 30 日以内に返金を申請します。',
     ],
     linkNote:
-      'ブラックフライデーの間、Cecília のリンクから最大75%オフで Proton が開きます。コピーするコードはありません。各プランの割引はプランページに表示され、最終価格はチェックアウトで確認できます。',
+      'Cecília のリンクから最大80%オフで Proton が開きます。コピーするコードはありません。割引は製品と契約期間によって異なり、最終価格はチェックアウトで確認できます。',
   },
   'zh-hant': {
-    discount: '最高 75% 折扣',
+    discount: '最高 80% 折扣',
     offerTypeLabel: '優惠',
     offerTypeLabelPlural: '優惠',
-    offerActionLabel: '透過連結領取最高 75% 折扣',
+    offerActionLabel: '透過連結領取最高 80% 折扣',
     category: '注重私隱的 VPN、電郵、密碼及雲端儲存',
-    shortDescription: '透過 Cecília 的連結，Proton VPN、Mail、Pass、Drive 和 Lumo 最高 75% 折扣',
+    shortDescription: '透過 Cecília 的連結，Proton Mail、Pass 和 Drive 月付方案最高 80% 折扣，VPN 最高 70% 折扣',
     longDescription:
-      '黑色星期五期間，透過 Cecília 的連結，Proton 全線產品最高享 75% 折扣：Proton VPN、Mail、Pass、Drive、Lumo 和 Proton Unlimited。只需點擊產品按鈕，選擇方案並訂閱即可，無需複製任何代碼。如果不喜歡，在 30 天內申請退款，Proton 會退還訂閱費用。',
-    metaTitle: 'Proton 黑色星期五：透過 Cecília 連結最高 75% 折扣',
+      '透過 Cecília 的連結，Proton 最高享 80% 折扣，折扣因產品和訂閱期限而異：Mail、Pass 和 Drive 的月付方案最高 80% 折扣，Proton VPN 的 2 年方案最高 70% 折扣，Proton Unlimited 的 1 年方案最高 30% 折扣，Lumo 的 1 年方案最高 23% 折扣。只需點擊產品按鈕，選擇方案並訂閱即可，無需複製任何代碼。如果不喜歡，在 30 天內申請退款，Proton 會退還訂閱費用。',
+    metaTitle: 'Proton 優惠碼？透過 Cecília 連結最高 80% 折扣',
     metaDescription:
-      '透過 Cecília 的連結，Proton 黑色星期五最高 75% 折扣：VPN、Mail、Pass、Drive 和 Lumo，無需代碼，30 天內可退款。',
+      '透過 Cecília 的連結，Proton Mail、Pass 和 Drive 月付方案最高 80% 折扣，VPN 最高 70% 折扣。無需代碼，30 天內可退款。',
     eligibleCategories: 'Proton VPN、Proton Mail、Proton Pass、Proton Drive、Lumo 和 Proton Unlimited 的付費方案',
-    validity: 'Proton 的黑色星期五優惠，尚未公布結束日期；最終價格以訂閱當天 Proton 在結帳頁顯示的為準',
+    validity: '尚未公布結束日期；折扣因產品和訂閱期限而異，最終價格以訂閱當天 Proton 在結帳頁顯示的為準',
     reusable: '連結可用於每一次訂閱',
     shipping: '不適用：方案均為數碼產品，會在你的 Proton 帳戶中啟用',
-    combinable: 'Cecília 的連結會以黑色星期五最高 75% 折扣開啟 Proton，無需疊加任何代碼',
+    combinable: 'Cecília 的連結開啟的 Proton 帶有最高 80% 折扣，視產品和訂閱期限而定，無需疊加任何代碼',
     aboutBrand:
       'Proton 是一家專注於私隱和加密的瑞士公司，提供 VPN、電郵、密碼管理器、雲端儲存，以及人工智能助手 Lumo。各產品均設有免費方案，付費方案可逐一訂閱，也可透過 Proton Unlimited 一併訂閱。此頁面整合了 Cecília 為各產品提供的連結。透過連結訂閱，Em Casa com Cecília 可能會獲得佣金，訂閱者無需支付額外費用。',
     brandLogoAlt: 'Proton 標誌',
@@ -2847,39 +2847,39 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
         name: 'Proton VPN',
         url: 'https://go.getproton.me/SH39K',
         description:
-          '透過 Cecília 的連結最高 75% 折扣。 提供免費方案及 VPN Plus 的 VPN，VPN Plus 最多可用於 10 部裝置，伺服器遍及 140 多個國家或地區。此連結亦會帶你前往 Proton Unlimited。',
+          '透過 Cecília 的連結，2 年方案最高 70% 折扣，1 年方案最高 60% 折扣。 提供免費方案及 VPN Plus 的 VPN，VPN Plus 最多可用於 10 部裝置，伺服器遍及 140 多個國家或地區。此連結亦會帶你前往 Proton Unlimited，其 1 年方案最高 30% 折扣。',
       },
       {
         name: 'Proton Mail',
         url: 'https://go.getproton.me/SH39L',
-        description: '透過 Cecília 的連結最高 75% 折扣。 端對端加密電郵，提供免費方案，以及容量和地址更多的付費方案。',
+        description: '透過 Cecília 的連結，月付方案最高 80% 折扣，年付方案最高 40% 折扣。 端對端加密電郵，提供免費方案，以及容量和地址更多的付費方案。',
       },
       {
         name: 'Proton Pass',
         url: 'https://go.getproton.me/SH39M',
-        description: '透過 Cecília 的連結最高 75% 折扣。 加密密碼管理器，可儲存密碼、卡片和筆記，並在瀏覽器和手機上自動填入登入資料。',
+        description: '透過 Cecília 的連結，月付方案最高 80% 折扣，2 年方案最高 60% 折扣，1 年方案最高 40% 折扣。 加密密碼管理器，可儲存密碼、卡片和筆記，並在瀏覽器和手機上自動填入登入資料。',
       },
       {
         name: 'Proton Drive',
         url: 'https://go.getproton.me/SH39N',
-        description: '透過 Cecília 的連結最高 75% 折扣。 為相片和文件提供端對端加密的雲端儲存，設有免費方案。',
+        description: '透過 Cecília 的連結，月付方案最高 80% 折扣，年付方案最高 40% 折扣。 為相片和文件提供端對端加密的雲端儲存，設有免費方案。',
       },
       {
         name: 'Lumo',
         url: 'https://go.getproton.me/SH39O',
-        description: '透過 Cecília 的連結最高 75% 折扣。 Proton 的人工智能助手，讓你在對話時不必犧牲私隱。',
+        description: '透過 Cecília 的連結，1 年方案最高 23% 折扣。 Proton 的人工智能助手，讓你在對話時不必犧牲私隱。',
       },
     ],
     faqs: [
       {
-        question: 'Proton 在黑色星期五有多少折扣？',
+        question: 'Proton 有多少折扣？',
         answer:
-          '透過 Cecília 的連結，Proton 全線產品最高 75% 折扣：Proton VPN、Mail、Pass、Drive、Lumo 和 Proton Unlimited。每個方案的折扣顯示在連結開啟的方案頁面上，最終價格在結帳時顯示。',
+          '透過 Cecília 的連結：Mail、Pass 和 Drive 的月付方案最高 80% 折扣，年付方案最高 40% 折扣（Pass 的 2 年方案最高 60% 折扣）；Proton VPN 的 2 年方案最高 70% 折扣，1 年方案最高 60% 折扣；1 年方案方面，Proton Unlimited 最高 30% 折扣，Lumo 最高 23% 折扣。以上是 Proton 於 2026 年 12 月 1 日提供的折扣百分比；最終價格和續訂價格在結帳時顯示。',
       },
       {
         question: 'Cecília 有 Proton 的優惠碼嗎？',
         answer:
-          '不需要優惠碼：黑色星期五期間，Cecília 的連結開啟的 Proton 已帶有最高 75% 折扣。只需點擊你想要的產品按鈕，選擇方案並訂閱，無需在結帳時貼上任何代碼。',
+          '不需要優惠碼：Cecília 的連結開啟的 Proton 已帶有折扣，視產品和訂閱期限而定，最高 80%。只需點擊你想要的產品按鈕，選擇方案並訂閱，無需在結帳時貼上任何代碼。',
       },
       {
         question: '如果不喜歡，Proton 會退款嗎？',
@@ -2913,31 +2913,31 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
       },
     ],
     linkInstructions: [
-      '在「Proton 各產品連結」選擇產品，或點選「透過連結領取最高 75% 折扣」：Cecília 的連結會開啟官方網站，無需複製任何內容。',
-      '比較各方案：每個產品都有免費方案，以及按月或按年計費的付費方案。',
-      '建立 Proton 帳戶，或登入你現有的帳戶，並在結帳時確認價格，貨幣以 Proton 顯示的為準。',
+      '在「Proton 各產品連結」選擇產品，或點選「透過連結領取最高 80% 折扣」：Cecília 的連結會開啟官方網站，無需複製任何內容。',
+      '比較各方案：每個產品都有免費方案和付費方案，折扣因訂閱期限而異。',
+      '建立 Proton 帳戶，或登入你現有的帳戶，並在結帳時確認價格（貨幣以 Proton 顯示的為準）和續訂金額。',
       '如果不喜歡，請在最初 30 天內申請退款。',
     ],
     linkNote:
-      '黑色星期五期間，Cecília 的連結會以最高 75% 折扣開啟 Proton，無需複製代碼：每個方案的折扣顯示在方案頁面上，最終價格在結帳時顯示。',
+      'Cecília 的連結會以最高 80% 折扣開啟 Proton，無需複製代碼：折扣因產品和訂閱期限而異，最終價格在結帳時顯示。',
   },
   'zh-hans': {
-    discount: '最高 75% 折扣',
+    discount: '最高 80% 折扣',
     offerTypeLabel: '优惠',
     offerTypeLabelPlural: '优惠',
-    offerActionLabel: '通过链接领取最高 75% 折扣',
+    offerActionLabel: '通过链接领取最高 80% 折扣',
     category: '注重隐私的 VPN、邮箱、密码和云存储',
-    shortDescription: '通过 Cecília 的链接，Proton VPN、Mail、Pass、Drive 和 Lumo 最高 75% 折扣',
+    shortDescription: '通过 Cecília 的链接，Proton Mail、Pass 和 Drive 月付方案最高 80% 折扣，VPN 最高 70% 折扣',
     longDescription:
-      '黑色星期五期间，通过 Cecília 的链接，Proton 全线产品最高享 75% 折扣：Proton VPN、Mail、Pass、Drive、Lumo 和 Proton Unlimited。只需点击产品按钮，选择方案并订阅即可，无需复制任何代码。如果不喜欢，在 30 天内申请退款，Proton 会退还订阅费用。',
-    metaTitle: 'Proton 黑色星期五：通过 Cecília 链接最高 75% 折扣',
+      '通过 Cecília 的链接，Proton 最高享 80% 折扣，折扣因产品和订阅期限而异：Mail、Pass 和 Drive 的月付方案最高 80% 折扣，Proton VPN 的 2 年方案最高 70% 折扣，Proton Unlimited 的 1 年方案最高 30% 折扣，Lumo 的 1 年方案最高 23% 折扣。只需点击产品按钮，选择方案并订阅即可，无需复制任何代码。如果不喜欢，在 30 天内申请退款，Proton 会退还订阅费用。',
+    metaTitle: 'Proton 优惠码？通过 Cecília 链接最高 80% 折扣',
     metaDescription:
-      '通过 Cecília 的链接，Proton 黑色星期五最高 75% 折扣：VPN、Mail、Pass、Drive 和 Lumo，无需代码，30 天内可退款。',
+      '通过 Cecília 的链接，Proton Mail、Pass 和 Drive 月付方案最高 80% 折扣，VPN 最高 70% 折扣。无需代码，30 天内可退款。',
     eligibleCategories: 'Proton VPN、Proton Mail、Proton Pass、Proton Drive、Lumo 和 Proton Unlimited 的付费方案',
-    validity: 'Proton 的黑色星期五优惠，暂未公布结束日期；最终价格以订阅当天 Proton 在结账页显示的为准',
+    validity: '暂未公布结束日期；折扣因产品和订阅期限而异，最终价格以订阅当天 Proton 在结账页显示的为准',
     reusable: '链接可用于每一次订阅',
     shipping: '不适用：方案均为数字产品，会在你的 Proton 账户中开通',
-    combinable: 'Cecília 的链接会以黑色星期五最高 75% 折扣打开 Proton，无需叠加任何代码',
+    combinable: 'Cecília 的链接打开的 Proton 带有最高 80% 折扣，视产品和订阅期限而定，无需叠加任何代码',
     aboutBrand:
       'Proton 是一家专注于隐私和加密的瑞士公司，提供 VPN、邮箱、密码管理器、云存储，以及人工智能助手 Lumo。各产品均设有免费方案，付费方案可逐一订阅，也可通过 Proton Unlimited 一并订阅。本页汇总了 Cecília 为各产品提供的链接。通过链接订阅，Em Casa com Cecília 可能会获得佣金，订阅者无需支付额外费用。',
     brandLogoAlt: 'Proton 标志',
@@ -2946,39 +2946,39 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
         name: 'Proton VPN',
         url: 'https://go.getproton.me/SH39K',
         description:
-          '通过 Cecília 的链接最高 75% 折扣。 提供免费方案和 VPN Plus 的 VPN，VPN Plus 最多可用于 10 台设备，服务器遍布 140 多个国家或地区。此链接也会带你前往 Proton Unlimited。',
+          '通过 Cecília 的链接，2 年方案最高 70% 折扣，1 年方案最高 60% 折扣。 提供免费方案和 VPN Plus 的 VPN，VPN Plus 最多可用于 10 台设备，服务器遍布 140 多个国家或地区。此链接也会带你前往 Proton Unlimited，其 1 年方案最高 30% 折扣。',
       },
       {
         name: 'Proton Mail',
         url: 'https://go.getproton.me/SH39L',
-        description: '通过 Cecília 的链接最高 75% 折扣。 端到端加密邮箱，提供免费方案，以及容量和地址更多的付费方案。',
+        description: '通过 Cecília 的链接，月付方案最高 80% 折扣，年付方案最高 40% 折扣。 端到端加密邮箱，提供免费方案，以及容量和地址更多的付费方案。',
       },
       {
         name: 'Proton Pass',
         url: 'https://go.getproton.me/SH39M',
-        description: '通过 Cecília 的链接最高 75% 折扣。 加密密码管理器，可保存密码、银行卡和笔记，并在浏览器和手机上自动填写登录信息。',
+        description: '通过 Cecília 的链接，月付方案最高 80% 折扣，2 年方案最高 60% 折扣，1 年方案最高 40% 折扣。 加密密码管理器，可保存密码、银行卡和笔记，并在浏览器和手机上自动填写登录信息。',
       },
       {
         name: 'Proton Drive',
         url: 'https://go.getproton.me/SH39N',
-        description: '通过 Cecília 的链接最高 75% 折扣。 为照片和文档提供端到端加密的云存储，设有免费方案。',
+        description: '通过 Cecília 的链接，月付方案最高 80% 折扣，年付方案最高 40% 折扣。 为照片和文档提供端到端加密的云存储，设有免费方案。',
       },
       {
         name: 'Lumo',
         url: 'https://go.getproton.me/SH39O',
-        description: '通过 Cecília 的链接最高 75% 折扣。 Proton 的人工智能助手，让你在对话时不必牺牲隐私。',
+        description: '通过 Cecília 的链接，1 年方案最高 23% 折扣。 Proton 的人工智能助手，让你在对话时不必牺牲隐私。',
       },
     ],
     faqs: [
       {
-        question: 'Proton 在黑色星期五有多少折扣？',
+        question: 'Proton 有多少折扣？',
         answer:
-          '通过 Cecília 的链接，Proton 全线产品最高 75% 折扣：Proton VPN、Mail、Pass、Drive、Lumo 和 Proton Unlimited。每个方案的折扣显示在链接打开的方案页面上，最终价格在结账时显示。',
+          '通过 Cecília 的链接：Mail、Pass 和 Drive 的月付方案最高 80% 折扣，年付方案最高 40% 折扣（Pass 的 2 年方案最高 60% 折扣）；Proton VPN 的 2 年方案最高 70% 折扣，1 年方案最高 60% 折扣；1 年方案方面，Proton Unlimited 最高 30% 折扣，Lumo 最高 23% 折扣。以上是 Proton 于 2026 年 12 月 1 日提供的折扣百分比；最终价格和续订价格在结账时显示。',
       },
       {
         question: 'Cecília 有 Proton 的优惠码吗？',
         answer:
-          '不需要优惠码：黑色星期五期间，Cecília 的链接打开的 Proton 已带有最高 75% 折扣。只需点击你想要的产品按钮，选择方案并订阅，无需在结账时粘贴任何代码。',
+          '不需要优惠码：Cecília 的链接打开的 Proton 已带有折扣，视产品和订阅期限而定，最高 80%。只需点击你想要的产品按钮，选择方案并订阅，无需在结账时粘贴任何代码。',
       },
       {
         question: '如果不喜欢，Proton 会退款吗？',
@@ -3012,31 +3012,31 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
       },
     ],
     linkInstructions: [
-      '在“Proton 各产品链接”选择产品，或点击“通过链接领取最高 75% 折扣”：Cecília 的链接会打开官方网站，无需复制任何内容。',
-      '比较各方案：每个产品都有免费方案，以及按月或按年计费的付费方案。',
-      '创建 Proton 账户，或登录你现有的账户，并在结账时确认价格，货币以 Proton 显示的为准。',
+      '在“Proton 各产品链接”选择产品，或点击“通过链接领取最高 80% 折扣”：Cecília 的链接会打开官方网站，无需复制任何内容。',
+      '比较各方案：每个产品都有免费方案和付费方案，折扣因订阅期限而异。',
+      '创建 Proton 账户，或登录你现有的账户，并在结账时确认价格（货币以 Proton 显示的为准）和续订金额。',
       '如果不喜欢，请在最初 30 天内申请退款。',
     ],
     linkNote:
-      '黑色星期五期间，Cecília 的链接会以最高 75% 折扣打开 Proton，无需复制代码：每个方案的折扣显示在方案页面上，最终价格在结账时显示。',
+      'Cecília 的链接会以最高 80% 折扣打开 Proton，无需复制代码：折扣因产品和订阅期限而异，最终价格在结账时显示。',
   },
   ar: {
-    discount: 'خصم يصل إلى 75%',
+    discount: 'خصم يصل إلى 80%',
     offerTypeLabel: 'عرض',
     offerTypeLabelPlural: 'عروض',
-    offerActionLabel: 'احصل على خصم يصل إلى 75% عبر الرابط',
+    offerActionLabel: 'احصل على خصم يصل إلى 80% عبر الرابط',
     category: 'الشبكات الافتراضية الخاصة والبريد وكلمات المرور والتخزين السحابي مع حماية الخصوصية',
-    shortDescription: 'خصم يصل إلى 75% على Proton VPN وMail وPass وDrive وLumo عبر روابط سيسيليا',
+    shortDescription: 'خصم يصل إلى 80% على الباقة الشهرية في Proton Mail وPass وDrive وإلى 70% على VPN عبر روابط سيسيليا',
     longDescription:
-      'في الجمعة البيضاء (بلاك فرايدي)، تقدم Proton خصمًا يصل إلى 75% على جميع منتجاتها عبر روابط سيسيليا: Proton VPN وMail وPass وDrive وLumo وProton Unlimited. يكفي أن تضغط على زر المنتج وتختار الباقة وتشترك، دون أي رمز تنسخه. وإن لم يعجبك المنتج، تعيد Proton قيمة الاشتراك إذا طُلب الاسترداد خلال 30 يومًا.',
-    metaTitle: 'Proton الجمعة البيضاء: خصم يصل إلى 75% مع رابط سيسيليا',
+      'تقدم Proton خصمًا يصل إلى 80% عبر روابط سيسيليا، ويختلف الخصم بحسب المنتج ومدة الاشتراك: يصل في Mail وPass وDrive إلى 80% على الباقة الشهرية، وفي Proton VPN إلى 70% على باقة السنتين، وفي Proton Unlimited إلى 30% على باقة السنة الواحدة، وفي Lumo إلى 23% على باقة السنة الواحدة. يكفي أن تضغط على زر المنتج وتختار الباقة وتشترك، دون أي رمز تنسخه. وإن لم يعجبك المنتج، تعيد Proton قيمة الاشتراك إذا طُلب الاسترداد خلال 30 يومًا.',
+    metaTitle: 'كوبون Proton؟ خصم يصل إلى 80% مع رابط سيسيليا',
     metaDescription:
-      'Proton بخصم يصل إلى 75% في الجمعة البيضاء عبر روابط سيسيليا: VPN وMail وPass وDrive وLumo، دون رمز تنسخه ومع استرداد خلال 30 يومًا.',
+      'Proton بخصم يصل إلى 80% على الباقة الشهرية في Mail وPass وDrive وإلى 70% على VPN عبر روابط سيسيليا، دون رمز ومع استرداد خلال 30 يومًا.',
     eligibleCategories: 'الباقات المدفوعة من Proton VPN وProton Mail وProton Pass وProton Drive وLumo وProton Unlimited',
-    validity: 'عرض الجمعة البيضاء من Proton، دون موعد انتهاء معلن؛ السعر النهائي هو ما تعرضه Proton عند الدفع يوم الاشتراك',
+    validity: 'دون موعد انتهاء معلن؛ يختلف الخصم بحسب المنتج ومدة الاشتراك، والسعر النهائي هو ما تعرضه Proton عند الدفع يوم الاشتراك',
     reusable: 'يمكن استخدام الروابط في كل اشتراك',
     shipping: 'لا ينطبق: الباقات رقمية وتُفعَّل في حسابك على Proton',
-    combinable: 'تفتح روابط سيسيليا موقع Proton بخصم يصل إلى 75% في الجمعة البيضاء، دون رمز يضاف فوقه',
+    combinable: 'تفتح روابط سيسيليا موقع Proton بخصم يصل إلى 80% بحسب المنتج ومدة الاشتراك، دون رمز يضاف فوقه',
     aboutBrand:
       'Proton شركة سويسرية متخصصة في الخصوصية والتشفير: شبكة افتراضية خاصة (VPN) وبريد إلكتروني ومدير كلمات مرور وتخزين سحابي وLumo، وهو مساعد بالذكاء الاصطناعي. لمنتجاتها باقة مجانية، ويمكن الاشتراك في المدفوعة منها كل على حدة أو معًا في Proton Unlimited. تجمع هذه الصفحة روابط سيسيليا لكل منتج. قد تحصل Em Casa com Cecília على عمولة من الاشتراكات التي تتم عبر الروابط، دون أي تكلفة إضافية على المشترك.',
     brandLogoAlt: 'شعار Proton',
@@ -3045,39 +3045,39 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
         name: 'Proton VPN',
         url: 'https://go.getproton.me/SH39K',
         description:
-          'خصم يصل إلى 75% عبر رابط سيسيليا. شبكة افتراضية خاصة بباقة مجانية وباقة VPN Plus، لما يصل إلى 10 أجهزة وبخوادم في أكثر من 140 دولة. يقود الرابط أيضًا إلى Proton Unlimited.',
+          'خصم يصل إلى 70% على باقة السنتين وإلى 60% على باقة السنة الواحدة عبر رابط سيسيليا. شبكة افتراضية خاصة بباقة مجانية وباقة VPN Plus، لما يصل إلى 10 أجهزة وبخوادم في أكثر من 140 دولة. يقود الرابط أيضًا إلى Proton Unlimited، بخصم يصل إلى 30% على باقة السنة الواحدة.',
       },
       {
         name: 'Proton Mail',
         url: 'https://go.getproton.me/SH39L',
-        description: 'خصم يصل إلى 75% عبر رابط سيسيليا. بريد إلكتروني بتشفير من طرف إلى طرف، بباقة مجانية وباقات مدفوعة بمساحة وعناوين أكثر.',
+        description: 'خصم يصل إلى 80% على الباقة الشهرية وإلى 40% على الباقة السنوية عبر رابط سيسيليا. بريد إلكتروني بتشفير من طرف إلى طرف، بباقة مجانية وباقات مدفوعة بمساحة وعناوين أكثر.',
       },
       {
         name: 'Proton Pass',
         url: 'https://go.getproton.me/SH39M',
-        description: 'خصم يصل إلى 75% عبر رابط سيسيليا. مدير كلمات مرور مشفر لحفظ كلمات المرور والبطاقات والملاحظات وتعبئة بيانات الدخول في المتصفح وعلى الهاتف.',
+        description: 'خصم يصل إلى 80% على الباقة الشهرية وإلى 60% على باقة السنتين وإلى 40% على باقة السنة الواحدة عبر رابط سيسيليا. مدير كلمات مرور مشفر لحفظ كلمات المرور والبطاقات والملاحظات وتعبئة بيانات الدخول في المتصفح وعلى الهاتف.',
       },
       {
         name: 'Proton Drive',
         url: 'https://go.getproton.me/SH39N',
-        description: 'خصم يصل إلى 75% عبر رابط سيسيليا. تخزين سحابي بتشفير من طرف إلى طرف للصور والمستندات، مع باقة مجانية.',
+        description: 'خصم يصل إلى 80% على الباقة الشهرية وإلى 40% على الباقة السنوية عبر رابط سيسيليا. تخزين سحابي بتشفير من طرف إلى طرف للصور والمستندات، مع باقة مجانية.',
       },
       {
         name: 'Lumo',
         url: 'https://go.getproton.me/SH39O',
-        description: 'خصم يصل إلى 75% عبر رابط سيسيليا. مساعد Proton بالذكاء الاصطناعي، مصمم للمحادثة دون التخلي عن خصوصيتك.',
+        description: 'خصم يصل إلى 23% على باقة السنة الواحدة عبر رابط سيسيليا. مساعد Proton بالذكاء الاصطناعي، مصمم للمحادثة دون التخلي عن خصوصيتك.',
       },
     ],
     faqs: [
       {
-        question: 'كم يبلغ خصم الجمعة البيضاء من Proton؟',
+        question: 'كم يبلغ خصم Proton؟',
         answer:
-          'خصم يصل إلى 75% على جميع المنتجات عبر روابط سيسيليا: Proton VPN وMail وPass وDrive وLumo وProton Unlimited. يظهر خصم كل باقة في صفحة الباقات التي يفتحها الرابط، ويظهر السعر النهائي عند الدفع.',
+          'عبر روابط سيسيليا: يصل الخصم في Mail وPass وDrive إلى 80% على الباقة الشهرية وإلى 40% على الباقة السنوية (ويصل في Pass إلى 60% على باقة السنتين)؛ وفي Proton VPN إلى 70% على باقة السنتين وإلى 60% على باقة السنة الواحدة؛ وعلى باقة السنة الواحدة يصل إلى 30% في Proton Unlimited وإلى 23% في Lumo. هذه هي النسب التي قدمتها Proton في 1 ديسمبر 2026؛ ويظهر السعر النهائي وسعر التجديد عند الدفع.',
       },
       {
         question: 'هل لدى سيسيليا كوبون لـ Proton؟',
         answer:
-          'لا حاجة إلى كوبون: في الجمعة البيضاء تفتح روابط سيسيليا موقع Proton بخصم يصل إلى 75%. يكفي أن تضغط على زر المنتج الذي تريده وتختار الباقة وتشترك، دون أي رمز تلصقه عند الدفع.',
+          'لا حاجة إلى كوبون: تفتح روابط سيسيليا موقع Proton والخصم مطبق، وهو يصل إلى 80% بحسب المنتج ومدة الاشتراك. يكفي أن تضغط على زر المنتج الذي تريده وتختار الباقة وتشترك، دون أي رمز تلصقه عند الدفع.',
       },
       {
         question: 'هل تعيد Proton أموالي إذا لم يعجبني المنتج؟',
@@ -3111,13 +3111,13 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
       },
     ],
     linkInstructions: [
-      'اختر المنتج من «روابط Proton بحسب المنتج» أو اضغط على «احصل على خصم يصل إلى 75% عبر الرابط»: يفتح رابط سيسيليا الموقع الرسمي ولا يوجد شيء تنسخه.',
-      'قارن بين الباقات: لمنتجات Proton باقة مجانية وباقات مدفوعة، شهرية أو سنوية.',
-      'أنشئ حسابًا على Proton أو سجّل الدخول إلى حسابك، وراجع السعر عند الدفع بالعملة التي تعرضها Proton.',
+      'اختر المنتج من «روابط Proton بحسب المنتج» أو اضغط على «احصل على خصم يصل إلى 80% عبر الرابط»: يفتح رابط سيسيليا الموقع الرسمي ولا يوجد شيء تنسخه.',
+      'قارن بين الباقات: لمنتجات Proton باقة مجانية وباقات مدفوعة، ويختلف الخصم بحسب مدة الاشتراك.',
+      'أنشئ حسابًا على Proton أو سجّل الدخول إلى حسابك، وراجع عند الدفع السعر بالعملة التي تعرضها Proton وقيمة التجديد.',
       'إن لم يعجبك المنتج، اطلب الاسترداد خلال الأيام الثلاثين الأولى.',
     ],
     linkNote:
-      'في الجمعة البيضاء تفتح روابط سيسيليا موقع Proton بخصم يصل إلى 75%، دون رمز تنسخه: يظهر خصم كل باقة في صفحة الباقات، ويظهر السعر النهائي عند الدفع.',
+      'تفتح روابط سيسيليا موقع Proton بخصم يصل إلى 80%، دون رمز تنسخه: يختلف الخصم بحسب المنتج ومدة الاشتراك، ويظهر السعر النهائي عند الدفع.',
   },
 };
 
