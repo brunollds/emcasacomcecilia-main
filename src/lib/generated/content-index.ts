@@ -123895,7 +123895,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Alfajor: o que a loja publica e o que não publica",
         "paragraphs": [
-          "A página de cada [alfajor](https://www.drpeanut.com.br/alfajor-sabor-leite-em-po-35g/p) traz a tabela nutricional numa imagem e não traz a lista de ingredientes nem o aviso completo de alérgicos. Já a [FAQ oficial da loja](https://www.drpeanut.com.br/faq) informa que **os alfajores contêm glúten** (e que a marca não utiliza lactase na produção). Sem a lista de ingredientes na página do produto, ainda não dá para saber o que adoça o alfajor nem os demais alérgicos de cada sabor, então quem tem restrição deve conferir a embalagem física antes de comer. Na leitura de 30/11/2026, a vitrine de snacks mostrava os sabores [Avelã](https://www.drpeanut.com.br/alfajor-sabor-avela-35g/p) e Leite em Pó; o quadro abaixo reúne também a tabela publicada do Doce de Leite.",
+          "A página de cada [alfajor](https://www.drpeanut.com.br/alfajor-sabor-leite-em-po-35g/p) traz a tabela nutricional numa imagem e não traz a lista de ingredientes nem o aviso completo de alérgicos. Já a [FAQ oficial da loja](https://www.drpeanut.com.br/faq) informa que **os alfajores contêm glúten**. Sem a lista de ingredientes na página do produto, ainda não dá para saber o que adoça o alfajor nem os demais alérgicos de cada sabor, então quem tem restrição deve conferir a embalagem física antes de comer. Na leitura de 30/11/2026, a vitrine de snacks mostrava os sabores [Avelã](https://www.drpeanut.com.br/alfajor-sabor-avela-35g/p) e Leite em Pó; o quadro abaixo reúne também a tabela publicada do Doce de Leite.",
           "O que a tabela mostra, por unidade de 35 g:"
         ],
         "comparisonTable": {
@@ -124076,7 +124076,7 @@ const reviewsChunk0: unknown[] = [
           "**Olhar a linha de açúcar adicionado:** pastas, alfajores e Doctor Wafer marcam 0 g; a Doctor Bar Avelã marca 0,2 g e o whey, de 0 a 0,5 g.",
           "**Mais proteína por porção:** a Doctor Bar Avelã, com 21 g na barra de 62 g, e o whey, com 20 g em 40 g."
         ],
-        "emphasis": "Pelo que a loja publica, para quem evita glúten a única linha que declara ausência é a pasta (whey, barra, wafer e alfajores contêm glúten), e para quem evita lactose nenhum produto com lista publicada serve."
+        "emphasis": "Pelo que a loja publica, para quem evita glúten a única linha que declara ausência é a pasta (o whey, os alfajores e os sabores Avelã da barra e do wafer informam glúten), e para quem evita lactose nenhum produto com lista publicada serve."
       },
       {
         "heading": "Perguntas frequentes",
@@ -147905,7 +147905,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Glúten e lactose, e o que a loja não publica",
         "paragraphs": [
           "A página da Doctor Bar Avelã e a da Doctor Wafer Avelã dizem CONTÉM GLÚTEN e CONTÉM LACTOSE. Nos outros sabores, confira o aviso na página de cada um antes de comprar. Na Doctor Bar Speculoos, a loja não publica a tabela, e o aviso dela fica sem confirmação: leia a embalagem.",
-          "O alfajor pede leitura em dois lugares. Na página do produto, a loja publica a tabela nutricional em imagem sem a lista de ingredientes nem o aviso completo de alérgicos; já na [FAQ oficial da marca](https://www.drpeanut.com.br/faq), a Dr. Peanut informa que **os alfajores contêm glúten** (e que não utiliza lactase na produção). Quem precisa evitar glúten não deve escolher o alfajor, e quem tem alergia ou restrição a outros ingredientes deve conferir a embalagem física antes de comer."
+          "O alfajor pede leitura em dois lugares. Na página do produto, a loja publica a tabela nutricional em imagem sem a lista de ingredientes nem o aviso completo de alérgicos; já na [FAQ oficial da marca](https://www.drpeanut.com.br/faq), a Dr. Peanut informa que **os alfajores contêm glúten**. Quem precisa evitar glúten não deve escolher o alfajor, e quem tem alergia ou restrição a outros ingredientes deve conferir a embalagem física antes de comer."
         ],
         "images": [
           {
@@ -148062,7 +148062,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Com o cupom DREMCASACOMCECILIA, os kits de 5 e de 4 potes de 600 g têm o menor custo regular por 100 g (em campanhas como o Leve 8 e Pague 5, confira também os combos promocionais do dia). Sem código, 4 pastas de 250 g na assinatura (20% OFF) já batem os kits avulsos por grama, e num pote só o de 600 g custa menos por 100 g que o de 250 g."
+          "Entre os kits avulsos, o de 5 potes de 600 g tem o menor custo por 100 g, mas leva 3 kg; a assinatura de 4 pastas de 250 g com o cupom sai ainda abaixo. Para um pote só, o de 600 g custa menos por grama que o de 250 g. O código DREMCASACOMCECILIA dá 10% OFF."
         ]
       },
       {
@@ -148206,13 +148206,13 @@ const reviewsChunk0: unknown[] = [
         "paragraphs": [
           "Nos kits de 250 g, o preço por 100 g cai de R$ 9,53 com 2 potes para R$ 9,11 com 3, R$ 8,80 com 4 e R$ 8,73 com 5. Nos de 600 g, cai de R$ 9,18 com 2 para R$ 8,78 com 3, R$ 8,48 com 4 e R$ 8,41 com 5.",
           "O kit de 2 × 250 g já sai R$ 0,83 mais barato por 100 g que o pote avulso de 250 g. O kit de 2 × 600 g sai R$ 0,80 abaixo do pote avulso de 600 g. O kit de 3 × 250 g (R$ 9,11) fica abaixo do kit de 2 × 600 g (R$ 9,18), mesmo com potes menores.",
-          "Com o cupom de 10%, o kit de 5 × 600 g cai para R$ 7,57 por 100 g e o de 4 × 600 g para R$ 7,64, os dois menores valores regulares da tabela (fora ações sazonais como o [Leve 8, Pague 5](https://www.drpeanut.com.br/combo-leve-8-pague-5-e-ganhe-brindes-8-pasta-250g--1-wafer-e-1-alfajor/p?skuId=311) em potes de 250 g)."
+          "Com o cupom de 10%, o kit de 5 × 600 g cai para R$ 7,57 por 100 g e o de 4 × 600 g para R$ 7,64, os dois menores preços de kit da tabela."
         ]
       },
       {
         "heading": "800 g e 1 kg: o que a loja vende",
         "paragraphs": [
-          "A loja não tem pote de 800 g nem de 1 kg. Quem busca 1 kg encontra o kit de 4 × 250 g, que soma 1 kg, sai por R$ 88,03 (R$ 79,23 com cupom, ou R$ 7,92 por 100 g) e fica em R$ 8,80 por 100 g sem código. Na assinatura, 4 pastas de 250 g têm 20% de desconto e saem por R$ 82,85 antes de testar o código no carrinho (R$ 8,29 por 100 g; ver o capítulo da assinatura). Os kits de 600 g somam 1,2 kg, 1,8 kg, 2,4 kg e 3 kg."
+          "A loja não tem pote de 800 g nem de 1 kg. Quem busca 1 kg encontra o kit de 4 × 250 g, que soma 1 kg, sai por R$ 88,03 (R$ 79,23 com cupom) e fica em R$ 8,80 por 100 g. Na assinatura, 4 pastas de 250 g com o cupom saem por R$ 72,49, R$ 7,25 por 100 g (ver o capítulo da assinatura). Os kits de 600 g somam 1,2 kg, 1,8 kg, 2,4 kg e 3 kg."
         ]
       },
       {
@@ -148223,53 +148223,48 @@ const reviewsChunk0: unknown[] = [
         ]
       },
       {
-        "heading": "Assinatura: o desconto progressivo nos potes de 250 g",
+        "heading": "Assinatura: com o cupom, o menor preço nos potes de 250 g",
         "paragraphs": [
           "A [assinatura](https://www.drpeanut.com.br/assinaturapro) (\"Monte sua assinatura\") só tem pastas de 250 g, com entrega mensal, bimestral ou trimestral. O desconto sobe com a quantidade: 4% com 1 pasta, 8% com 2, 12% com 3 e 20% com 4 ou mais. Sem cupom, o total é R$ 24,85 com 1 pasta, R$ 47,64 com 2 e R$ 68,35 com 3, os mesmos valores dos kits de 250 g, e R$ 82,85 com 4, abaixo dos R$ 88,03 do kit de 4 × 250 g. A campanha Doctor November anuncia a assinatura com até 20% OFF.",
-          "No teste de carrinho com 3 pastas a R$ 25,89, o DREMCASACOMCECILIA entrou na assinatura e somou ao desconto progressivo de 12%: o subtotal de R$ 77,67 teve R$ 9,32 do progressivo e R$ 7,77 do cupom, fechando em R$ 60,58, ou R$ 20,19 por pasta e R$ 8,08 por 100 g."
+          "O cupom DREMCASACOMCECILIA entra na assinatura e soma com o desconto progressivo. Os 10% saem sobre o subtotal, não sobre o valor já descontado. No nosso teste de carrinho, com 3 pastas a R$ 25,89, o subtotal era R$ 77,67, o desconto de 12% tirou R$ 9,32, o cupom tirou R$ 7,77 e o total ficou em R$ 60,58, ou R$ 20,19 por pasta e R$ 8,08 por 100 g."
         ],
         "comparisonTable": {
           "headers": [
             "Pastas de 250 g",
             "Peso",
-            "Na assinatura (sem código)",
-            "Por 100 g na assinatura",
-            "Teste no carrinho com DREMCASACOMCECILIA"
+            "Total com cupom",
+            "Por 100 g"
           ],
           "rows": [
             [
               "1",
               "250 g",
-              "R$ 24,85 (4% OFF)",
-              "R$ 9,94",
-              "A conferir no carrinho"
+              "R$ 22,26",
+              "R$ 8,90"
             ],
             [
               "2",
               "500 g",
-              "R$ 47,64 (8% OFF)",
-              "R$ 9,53",
-              "A conferir no carrinho"
+              "R$ 42,46",
+              "R$ 8,49"
             ],
             [
               "3",
               "750 g",
-              "R$ 68,35 (12% OFF)",
-              "R$ 9,11",
-              "R$ 60,58 (R$ 8,08 por 100 g)"
+              "R$ 60,58",
+              "R$ 8,08"
             ],
             [
               "4 ou mais",
               "1 kg ou mais",
-              "R$ 82,85 com 4 (20% OFF)",
-              "R$ 8,29",
-              "A conferir no carrinho"
+              "R$ 72,49 com 4 (R$ 18,12 por pasta)",
+              "R$ 7,25"
             ]
           ],
-          "caption": "Faixas oficiais da página da assinatura e resultado observado no carrinho para 3 pastas."
+          "caption": "Assinatura com cupom de 10%, sobre o subtotal e com o desconto progressivo de cada quantidade (conta nossa)."
         },
         "postParagraphs": [
-          "Na faixa testada de 3 pastas, os R$ 60,58 na assinatura com o código ficaram R$ 0,94 abaixo do kit de 3 × 250 g com cupom (R$ 61,52). Na faixa de 4 pastas, os 20% da própria assinatura já baixam o ciclo para R$ 82,85 sem código; teste o DREMCASACOMCECILIA na sacola para ver se ele também acumula nessa faixa e confira na contratação o valor das renovações.",
+          "Por isso a assinatura com cupom sai abaixo do kit de 250 g com cupom nas quantidades comparadas: R$ 42,46 contra R$ 42,88 com 2, R$ 60,58 contra R$ 61,52 com 3 e R$ 72,49 contra R$ 79,23 com 4, ou seja, R$ 0,42, R$ 0,94 e R$ 6,74 a menos por ciclo. A partir de 4 pastas, R$ 7,25 por 100 g fica abaixo até do kit de 5 × 600 g com cupom (R$ 7,57). Confira na contratação o valor e as condições das próximas cobranças.",
           "O frete da assinatura é grátis a partir de R$ 149,90 no Sul e no Sudeste e de R$ 199,90 nas demais regiões. O mínimo conta o valor depois do cupom. Na assinatura, o aviso do carrinho mostra quando o pedido chega lá."
         ],
         "links": [
@@ -148290,12 +148285,12 @@ const reviewsChunk0: unknown[] = [
       },
       {
         "heading": "Qual tamanho compensa",
-        "emphasis": "Pelos preços regulares verificados com o DREMCASACOMCECILIA, os kits de 5 × 600 g (R$ 7,57 por 100 g) e de 4 × 600 g (R$ 7,64) têm o menor custo confirmado por 100 g; nos potes de 250 g com cupom confirmado, o kit de 5 × 250 g chega a R$ 7,86 por 100 g, e sem cupom 4 pastas na assinatura saem a R$ 8,29 por 100 g.",
+        "emphasis": "Pelos preços da tabela, a assinatura de 4 pastas de 250 g com o cupom tem o menor custo por 100 g, R$ 7,25, e entre os kits avulsos o de 5 × 600 g, com R$ 7,57.",
         "paragraphs": [
-          "Entre os kits avulsos regulares, o de 5 × 600 g sai a R$ 8,41 por 100 g sem cupom e R$ 7,57 com o código (com frete grátis em todo o país), e o de 4 × 600 g fica em R$ 8,48 sem cupom e R$ 7,64 com o código (com frete grátis no Sul e no Sudeste). Esses formatos compensam para quem vai consumir 2,4 kg ou 3 kg dentro da validade; em período de campanha, compare também ofertas sazonais como o Leve 8, Pague 5.",
+          "Entre os kits avulsos, o de 5 × 600 g sai a R$ 8,41 por 100 g sem cupom e R$ 7,57 com o código, e o total com o cupom passa do mínimo de frete grátis em todas as regiões. O de 4 × 600 g fica em R$ 8,48 e R$ 7,64 e passa do mínimo só no Sudeste e no Sul. Os dois favorecem quem pretende consumir 2,4 kg ou 3 kg dentro da validade das embalagens. Em campanha, a loja monta combos como o Leve 8, Pague 5, e a conta deles vale só enquanto durarem.",
           "Para levar um único pote, o de 600 g custa menos por 100 g que o de 250 g: R$ 9,98 sem cupom ou R$ 8,98 com o código, antes do frete.",
           "Para testar a pasta, leve 2 × 250 g em vez do pote avulso de 250 g: sai R$ 9,53 por 100 g, 8% abaixo do avulso. O pote de 250 g sozinho só faz sentido se você quer um pote só.",
-          "Nos potes de 250 g com cupom confirmado, os menores custos por 100 g são os kits de 5 × 250 g (R$ 7,86) e de 4 × 250 g (R$ 7,92, somando 1 kg por R$ 79,23). Sem código, 4 pastas na assinatura saem por R$ 82,85 (R$ 8,29 por 100 g, abaixo até do kit de 5 × 600 g sem cupom), e com 3 pastas a assinatura somada ao DREMCASACOMCECILIA fechou em R$ 60,58 no carrinho (R$ 8,08 por 100 g).",
+          "Para quem busca 1 kg, ou quer potes de 250 g todo mês, a assinatura com o cupom: 4 pastas saem por R$ 72,49, R$ 7,25 por 100 g, abaixo do kit de 4 × 250 g com cupom (R$ 79,23). Sem assinatura, o kit de 4 × 250 g.",
           "O que pesa na escolha é a conta por 100 g e o frete. O sabor de cada tamanho está no [artigo sobre o melhor sabor](/reviews/dr-peanut-melhor-sabor)."
         ],
         "links": [
@@ -148319,8 +148314,8 @@ const reviewsChunk0: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "Considere os kits de 5 × 600 g ou de 4 × 600 g com o código se pretende consumir 2,4 kg a 3 kg dentro da validade e busca o menor preço regular por 100 g.",
-        "Considere a assinatura se você quer potes de 250 g todo mês: sem código, a faixa de 4 pastas já bate os kits avulsos por grama, e com 3 pastas o código somou no carrinho.",
+        "Considere o kit de 5 × 600 g se pretende consumir os 3 kg dentro da validade: ele tem o menor preço por 100 g entre os kits avulsos, e o de 4 × 600 g vem logo atrás.",
+        "Leve a assinatura com cupom se você quer potes de 250 g todo mês: ela sai abaixo do kit de 250 g com cupom.",
         "Considere o pote de 600 g se quer um único pote e pretende consumir essa quantidade; confira o total com frete."
       ],
       "skipIf": [
@@ -215750,7 +215745,7 @@ const reviewsChunk1: unknown[] = [
           "Com o mesmo pote, os mesmos sabores e o mesmo preço, a loja sai do carrinho, não do produto: o cupom de cada uma, o Pix e o frete."
         ],
         "bullets": [
-          "Quer os 10% fixos da Dr. Peanut somados ao Pix e frete grátis garantido no pote avulso: Dr. Peanut, conferindo o total no carrinho.",
+          "Quer os 10% da Dr. Peanut somados ao Pix: Dr. Peanut, conferindo o total com frete no carrinho.",
           "Já compra na Max ou quer levar outro suplemento dela no mesmo pedido: Max, com o MAX10EMCASACOMCECILIA, comparando o total dos dois carrinhos.",
           "Já compra pasta de amendoim na Dr. Peanut: o whey entra no mesmo pedido e mantém a compra acima do frete grátis.",
           "Precisa evitar glúten ou lactose: nenhuma das duas serve, pelo rótulo."
