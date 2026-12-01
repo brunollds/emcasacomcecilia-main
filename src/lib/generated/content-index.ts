@@ -364136,10 +364136,10 @@ const reviewsChunk2: unknown[] = [
         "heading": "Preço à vista, meses cobertos e renovação",
         "paragraphs": [
           "O valor \"por mês\" das duas páginas esconde dois detalhes: a cobrança é do período inteiro, de uma vez, e o plano renova por ano depois. Por isso a tabela mostra o total pago, os meses cobertos e a renovação. A coluna \"por mês efetivo\" é conta nossa, o total dividido pelos meses cobertos. O par é o VPN Plus, da Proton, e o Básico, da NordVPN, que é só a VPN.",
-          "Os preços da NordVPN aqui são os de campanha, que a empresa chama de “preços de introdução”; confira no site dela antes de comparar. A Proton calcula o desconto sobre o plano mensal de R$ 34,99. A NordVPN mostra riscados R$ 861,30 no plano de 2 anos e R$ 478,50 no de 1 ano. A página de preços da NordVPN no Brasil não traz plano mensal."
+          "A NordVPN chama os valores de 1 e 2 anos de “preços de introdução”. A Proton calcula o desconto sobre o plano mensal de R$ 34,99. A NordVPN mostra riscados R$ 861,30 no plano de 2 anos e R$ 478,50 no de 1 ano. No plano mensal, sem desconto, a NordVPN cobra R$ 64,90."
         ],
         "comparisonTable": {
-          "caption": "VPN Plus (Proton) lido em 01/12/2026 e Básico (NordVPN) nas páginas de preços em reais, em 26/11/2026. Confira a moeda e o total no checkout.",
+          "caption": "VPN Plus (Proton) e Básico (NordVPN) lidos nas páginas de preços em reais, em 01/12/2026. Confira a moeda e o total no checkout.",
           "headers": [
             "Plano",
             "Total pago de uma vez",
@@ -364175,6 +364175,13 @@ const reviewsChunk2: unknown[] = [
               "24",
               "R$ 12,29",
               "R$ 293,88"
+            ],
+            [
+              "NordVPN Básico, mensal",
+              "R$ 64,90",
+              "1",
+              "R$ 64,90",
+              "R$ 64,90 todo mês"
             ],
             [
               "NordVPN Básico, 1 ano",
@@ -379815,7 +379822,7 @@ const reviewsChunk3: unknown[] = [
     "cons": [],
     "cta": {
       "text": "O plano de 12 meses do Mail Plus é cobrado de uma vez e renova sozinho por um valor maior que o do primeiro ano. Confira a moeda e o total no checkout.",
-      "label": "Ver os planos do Proton Mail",
+      "label": "Pegar até 80% OFF pelo link",
       "url": "https://go.getproton.me/SH39L",
       "sponsored": true
     },
@@ -379964,7 +379971,7 @@ const reviewsChunk3: unknown[] = [
         ],
         "links": [
           {
-            "label": "Ver o preço do Mail Plus e da renovação",
+            "label": "Pegar até 80% OFF pelo link",
             "href": "https://go.getproton.me/SH39L",
             "sponsored": true
           }
@@ -380014,7 +380021,7 @@ const reviewsChunk3: unknown[] = [
         ],
         "links": [
           {
-            "label": "Ver os planos do Proton Mail",
+            "label": "Pegar até 80% OFF pelo link",
             "href": "https://go.getproton.me/SH39L",
             "sponsored": true
           }
