@@ -11,7 +11,7 @@ type: "Guia de Escolha"
 anexo_tipo: "Anexo-Suplementos-Alimentos"
 status: "em-conformacao-json"
 responsavel: "Claude"
-proxima_acao: "releitura-precos-0112"
+proxima_acao: "job4-json"
 bloqueado_por: ""
 score_autoridade: 74
 score_conversao: 60
@@ -252,7 +252,7 @@ Abreviações de fonte: T60 = tabela nutricional do pote de 60 (`166006`); T120 
 
 O Thermo Flame da Black Skull vem em pote de 60 ou de 120 tabletes, e o rótulo declara 360 mg de cafeína em cada porção de 2 tabletes, nos dois. O que muda entre eles é o preço por porção, menor no pote de 120. Com o código CECILIA10, são 10% OFF em todo o site.
 
-*(57 palavras, 3 frases, sem link, sem negrito, sem lista, sem R$. "Menor no pote de 120" depende da releitura: [RELER 01/12].)*
+*(57 palavras, 3 frases, sem link, sem negrito, sem lista, sem R$. "Menor no pote de 120" conferido na releitura de 01/12.)*
 
 ---
 
@@ -285,25 +285,25 @@ O próximo aviso é nosso e não está no rótulo: o Thermo Flame não é para q
 | Cafeína por porção | 360 mg | 360 mg |
 | Cafeína por tablete | 180 mg | 180 mg |
 | Calorias por porção | zero | zero |
-| Preço de venda | R$ 23,90 [RELER 01/12] | R$ 39,90 [RELER 01/12] |
-| Preço por porção | R$ 0,80 [RELER 01/12] | R$ 0,67 [RELER 01/12] |
-| Preço por tablete | R$ 0,40 [RELER 01/12] | R$ 0,33 [RELER 01/12] |
+| Preço de venda | R$ 34,90 | R$ 39,90 |
+| Preço por porção | R$ 1,16 | R$ 0,67 |
+| Preço por tablete | R$ 0,58 | R$ 0,33 |
 
-*Caption:* Preços do site em 30/11, sem frete. Por porção e por tablete: o preço dividido pelas porções e pelos tabletes do rótulo. [RELER 01/12]
+*Caption:* Preços do site em 01/12, sem frete. Por porção e por tablete: o preço dividido pelas porções e pelos tabletes do rótulo.
 
-Por porção, o pote de 120 sai mais barato que o de 60 [RELER 01/12]. O de 60 custa menos na compra avulsa [RELER 01/12].
+Por porção, o pote de 120 sai mais barato que o de 60. O de 60 custa menos na compra avulsa.
 
 ---
 
 ## Kit de três potes
 
-O kit reúne três potes de 60 tabletes, com 90 porções no total. Ele custa R$ 68,12 [RELER 01/12], o que dá R$ 0,76 por porção [RELER 01/12] e R$ 0,38 por tablete [RELER 01/12]. Por porção, fica entre o pote de 60 e o de 120 [RELER 01/12].
+O kit reúne três potes de 60 tabletes, com 90 porções no total. Ele custa R$ 68,12, o que dá R$ 0,76 por porção e R$ 0,38 por tablete. Por porção, fica entre o pote de 60 e o de 120.
 
 ---
 
 ## Preço com o código CECILIA10
 
-O CECILIA10 dá 10% OFF em todo o site, em todas as formas de pagamento. Pela nossa conta, sobre os preços acima: o pote de 60 sai a R$ 21,51 [RELER 01/12], ou R$ 0,72 por porção [RELER 01/12]; o de 120, a R$ 35,91 [RELER 01/12], ou R$ 0,60 por porção [RELER 01/12]; e o kit, a R$ 61,31 [RELER 01/12], ou R$ 0,68 por porção [RELER 01/12]. É conta feita sobre o preço da loja, não um carrinho testado.
+O CECILIA10 dá 10% OFF em todo o site, em todas as formas de pagamento. Pela nossa conta, sobre os preços acima: o pote de 60 sai a R$ 31,41, ou R$ 1,05 por porção; o de 120, a R$ 35,91, ou R$ 0,60 por porção; e o kit, a R$ 61,31, ou R$ 0,68 por porção. É conta feita sobre o preço da loja, não um carrinho testado.
 
 Para usar, digite CECILIA10 no campo "Cupom de Desconto" da sacola do site oficial e clique em Adicionar. As regras do cupom estão na [página da Black Skull](/cupons/black-skull).
 
@@ -311,7 +311,7 @@ Para usar, digite CECILIA10 no campo "Cupom de Desconto" da sacola do site ofici
 
 ## Qual pote escolher
 
-Quem quer a menor conta por porção pega o pote de 120 [RELER 01/12]. Quem quer comprar menos de uma vez fica com o de 60. O kit só faz sentido para quem já sabe que vai usar três potes.
+Quem quer a menor conta por porção pega o pote de 120. Quem quer comprar menos de uma vez fica com o de 60. O kit só faz sentido para quem já sabe que vai usar três potes.
 
 A um tablete por dia, os potes renderiam 60 e 120 dias. A página da Black Skull recomenda consumir o produto em até 30 dias após retirar o lacre. Confira esse prazo na embalagem antes de escolher o tamanho.
 
@@ -379,8 +379,8 @@ Mídia: seguir o `GUIA-MIDIA-EDITORIAL.md` no Job 6. Nenhuma foto de uso: ningu�
 | Kit com 90 porções | Página do kit (produto 129), campo de porções | Loja (sem a lista de ingredientes do kit) |
 | EFSA: 200 mg de uma vez e 400 mg por dia para adultos saudáveis; 200 mg por dia para gestantes; parecer de 2015 | https://www.efsa.europa.eu/en/topics/topic/caffeine, lida em 30/11 | Referência externa |
 | Sensibilidade à cafeína, outros estimulantes, café e outros produtos somam | Decisão do Bruno de 30/11 (pergunta 2) | Aviso nosso (não é do rótulo) |
-| Preços de venda R$ 23,90, R$ 39,90 e R$ 68,12 | API VTEX, `Price`, 30/11 | Preço [RELER 01/12] |
-| Preços por porção e por tablete; contas com CECILIA10 | Conta nossa sobre os preços acima | Conta [RELER 01/12] |
+| Preços de venda R$ 34,90, R$ 39,90 e R$ 68,12 | API VTEX, `Price`, 01/12 (em 30/11, o pote de 60 estava a R$ 23,90) | Preço relido 01/12 |
+| Preços por porção e por tablete; contas com CECILIA10 | Conta nossa sobre os preços acima | Conta refeita 01/12 |
 | 10% OFF em todo o site, em todas as formas de pagamento | `couponsData.ts` (black-skull) e dossiê da loja | Condição comercial |
 | Campo "Cupom de Desconto" da sacola e botão Adicionar | Mesmo passo de `pre-treino-black-skull-bope-ou-bone-crusher` e `black-skull-mercado-livre-ou-site`, no ar | Loja (não relido nesta rodada) |
 | Advertências de cafeína, limite diário, quem não deve usar | Verso do rótulo, não lido | [PENDENTE: verso do rótulo] |
@@ -414,7 +414,7 @@ Nenhuma fonte foi relida nesta revisão (sem navegação): os números de rótul
 - **EFSA:** "Pela referência da EFSA… não levantam preocupação" → "a EFSA… concluiu em parecer de 2015 que doses únicas de até 200 mg e um total de até 400 mg de cafeína por dia não levantam preocupação de segurança para adultos saudáveis"; "Para gestantes, o limite é de 200 mg" → "a EFSA fala em até 200 mg por dia" (atribuído, sem virar regra nossa). O texto não diz que 360 mg faz mal nem recomenda o uso.
 - **Aviso nosso:** mantido como nosso; "somam ao total" → "somam ao total do dia".
 - **Legenda da tabela:** "Preço de venda da loja em 30/11, sem o riscado e sem frete. Conta nossa:…" → "Preços do site em 30/11, sem frete. Por porção e por tablete:…". Saiu o "riscado" (bastidor) e o segundo "Conta nossa:" (C9: uma vez por artigo).
-- **Kit (C12):** abria apresentando o kit → abre com "O kit muda o total pago, não a porção"; "fica entre o pote de 60 e o de 120" ganhou [RELER 01/12].
+- **Kit (C12):** abria apresentando o kit → abre com "O kit muda o total pago, não a porção"; "fica entre o pote de 60 e o de 120" ganhou.
 - **Preço com o código:** "sobre o preço de venda do dia" → "sobre os preços acima" (o texto não fala de preço do dia); "O código entra no carrinho da página da Black Skull" (confuso) → o passo dos artigos da loja no ar: campo "Cupom de Desconto" da sacola e Adicionar (C13d), com o link de `/cupons/black-skull` para as regras.
 - **Qual pote escolher:** saiu a repetição "conhece a porção antes de um pote maior"; a âncora com o título inteiro do guia da Max → "termogênicos da Max Titanium".
 - **FAQ:** saiu "não usamos o produto" (C5: falta de uso só no `editorialNote`); a resposta de efeitos colaterais aponta os avisos da página e o nosso; a de emagrecer ficou em duas frases curtas; entrou "Qual é o cupom da Black Skull?" (C13d).
@@ -442,7 +442,7 @@ Itens 1 a 10: passam (matriz conferida contra o texto; orientação profissional
 - 30 dias após o lacre × rendimento dos potes: cruzados no capítulo "Qual pote escolher", atribuídos à página da Black Skull (60 e 120 tabletes conferidos pelo revisor externo), com "confira esse prazo na embalagem".
 - Capítulo da porção abre pela diferença entre a porção (360 mg em 2 tabletes) e o modo de uso (180 mg, 1 tablete ao dia).
 - EFSA: os 400 mg ganharam "distribuídos ao longo do dia", para não serem lidos como dose única.
-- Saiu "conhecer a porção de 2 tabletes" do corpo e do `decision` (podia soar como convite a tomar os dois juntos); o pote de 60 fica com "custa menos na compra avulsa" [RELER 01/12].
+- Saiu "conhecer a porção de 2 tabletes" do corpo e do `decision` (podia soar como convite a tomar os dois juntos); o pote de 60 fica com "custa menos na compra avulsa".
 - Kit: "O kit reúne três potes de 60 tabletes, com 90 porções no total."
 
 ## Capa e imagens (Job 6, aprovado por Bruno em 30/11/2026)
@@ -454,3 +454,13 @@ Lote `docs/auditoria-capas/lote-20261130-black-skull-bk1-bk3/` (local, não vers
 - Corpo (Os dois potes lado a lado): `/images/reviews/black-skull/thermo-flame-black-skull-e-bom-tabela-120-tabletes.webp` (1013×932, sha256 `e200536a361c…`). Alt: Tabela nutricional do Thermo Flame de 120 tabletes: porção de 1,6 g (2 tabletes), 60 porções e 360 mg de cafeína. Legenda: Tabela nutricional do pote de 120 tabletes.
 - Corpo (Kit de três potes): `/images/reviews/black-skull/thermo-flame-black-skull-e-bom-kit-3-potes.webp` (1044×825, sha256 `2cef18b2a9f2…`). Alt: Kit com três potes de 60 tabletes do Thermo Flame, da Black Skull. Legenda: Kit de três potes, cada um com 60 tabletes.
 - Origens, URLs e hashes de fonte: `MAPA-3-ROTAS-E-ALTS.json` do lote. Nenhuma foto da capa se repete no corpo.
+
+## Releitura de preços (01/12/2026)
+
+API pública VTEX (`products/search/<slug>/p`), campo `Price`, sem login e sem carrinho.
+
+- Pote de 60 tabletes: subiu para R$ 34,90, igual ao preço de lista (em 30/11, R$ 23,90). Contas refeitas: R$ 1,16 por porção (34,90 ÷ 30), R$ 0,58 por tablete (34,90 ÷ 60); com o CECILIA10, R$ 31,41, ou R$ 1,05 por porção.
+- Pote de 120 tabletes: R$ 39,90 (riscado de R$ 49,90 fora). Sem mudança: R$ 0,67 por porção e R$ 0,33 por tablete; com o código, R$ 35,91 e R$ 0,60.
+- Kit de três potes de 60: R$ 68,12 (riscado de R$ 89,70 fora), mas com `AvailableQuantity` 0. As contas não mudam (R$ 0,76 por porção; R$ 61,31 e R$ 0,68 com o código).
+- As frases de ordem continuam verdadeiras: o pote de 120 tem a menor conta por porção (R$ 0,67), o kit fica entre os dois (R$ 0,76) e o de 60 custa menos na compra avulsa (R$ 34,90 contra R$ 39,90).
+- Verso do rótulo: a imagem nova da galeria (id 166007) mostra só a frente do pote; os dois [PENDENTE: verso do rótulo] seguem abertos. A frente traz "60 comprimidos" e "Peso Líq. 36 g". Pela tabela (1,6 g a cada 2 tabletes), o pote somaria 48 g. A divergência fica registrada aqui e não entra no texto, que cita só a porção da tabela.

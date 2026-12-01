@@ -10,7 +10,7 @@ type: "Guia de Escolha"
 anexo_tipo: "Anexo-Suplementos-Alimentos"
 status: "em-conformacao-json"
 responsavel: "Claude"
-proxima_acao: "releitura-precos-0112"
+proxima_acao: "job4-json"
 bloqueado_por: null
 pauta_id: "BK2"
 affiliate: "black-skull"
@@ -352,10 +352,10 @@ Os dois trazem a mesma recomendação: são para adultos acima de 19 anos e deve
 
 | Produto | Porção do rótulo | Porções | Preço do site | R$ por porção | Com CECILIA10 |
 |---|---|---|---|---|---|
-| BCAA 2400, 100 tabletes | 4 tabletes (4,8 g) | 25 | R$ 39,90 [RELER 01/12] | R$ 1,60 [RELER 01/12] | R$ 35,91, a R$ 1,44 por porção [RELER 01/12] |
-| 9EAA, 300 g | 1 dosador (5 g) | 60 | R$ 49,95 [RELER 01/12] | R$ 0,83 [RELER 01/12] | R$ 44,96, a R$ 0,75 por porção [RELER 01/12] |
+| BCAA 2400, 100 tabletes | 4 tabletes (4,8 g) | 25 | R$ 39,90 | R$ 1,60 | R$ 35,91, a R$ 1,44 por porção |
+| 9EAA, 300 g | 1 dosador (5 g) | 60 | R$ 99,90 | R$ 1,67 | R$ 89,91, a R$ 1,50 por porção |
 
-*Legenda: preços de venda do site em 30/11 [RELER 01/12], sem cupom e sem frete. R$ por porção = preço ÷ porções do rótulo. A coluna "Com CECILIA10" é a conta de 10% sobre o preço do site.*
+*Legenda: preços de venda do site em 01/12, sem cupom e sem frete. R$ por porção = preço ÷ porções do rótulo. A coluna "Com CECILIA10" é a conta de 10% sobre o preço do site.*
 
 O CECILIA10 dá 10% OFF em todo o site, em todas as formas de pagamento. Digite o código no campo "Cupom de Desconto" da sacola e clique em Adicionar; o valor final é o que aparece no resumo do pedido. As outras regras, como a do frete grátis, estão na [página do cupom Black Skull](/cupons/black-skull).
 
@@ -487,3 +487,12 @@ Lote `docs/auditoria-capas/lote-20261130-black-skull-bk1-bk3/` (local, não vers
 - Corpo (BCAA 2400 de 100 tabletes): `/images/reviews/black-skull/bcaa-black-skull-qual-escolher-tabela-bcaa-2400.webp` (965×1018, sha256 `45ca2cff0c34…`). Alt: Tabela nutricional do BCAA 2400: porção de 4,8 g (4 tabletes), com 1.200 mg de leucina, 600 mg de valina e 600 mg de isoleucina. Legenda: Tabela nutricional do BCAA 2400, porção de 4 tabletes.
 - Corpo (9EAA de 300 g): `/images/reviews/black-skull/bcaa-black-skull-qual-escolher-tabela-9eaa.webp` (852×1167, sha256 `237295eae3a3…`). Alt: Tabela nutricional do 9EAA: porção de 5 g (1 dosador), com os nove aminoácidos essenciais. Legenda: Tabela nutricional do 9EAA, porção de 5 g.
 - Origens, URLs e hashes de fonte: `MAPA-3-ROTAS-E-ALTS.json` do lote. Nenhuma foto da capa se repete no corpo.
+
+## Releitura de preços (01/12/2026)
+
+API pública VTEX (`products/search/<slug>/p`), campo `Price`, sem login e sem carrinho.
+
+- BCAA 2400, 100 tabletes: R$ 39,90 (riscado de R$ 49,90 fora). Sem mudança.
+- 9EAA, 300 g: voltou a R$ 99,90, igual ao preço de lista (em 30/11, R$ 49,95). Na tabela de preço: R$ 1,67 por porção e, com o CECILIA10 como conta, R$ 89,91, ou R$ 1,50 por porção. A legenda passou para 01/12.
+- O texto não tem frase de ordem de preço (a de "cerca de metade" saiu no Job 3), então só a tabela mudou. Agora a porção do 9EAA sai um pouco acima da do BCAA 2400 (R$ 1,67 contra R$ 1,60).
+- Ponto 2 para o Bruno (publicar com o preço de 30/11 ou reler no dia): resolvido pela releitura.

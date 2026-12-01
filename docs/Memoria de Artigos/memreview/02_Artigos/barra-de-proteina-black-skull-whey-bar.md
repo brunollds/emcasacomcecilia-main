@@ -11,7 +11,7 @@ type: "Guia de Escolha"
 anexo_tipo: "Anexo-Suplementos-Alimentos"
 status: "em-conformacao-json"
 responsavel: "Claude"
-proxima_acao: "releitura-precos-0112"
+proxima_acao: "job4-json"
 bloqueado_por: ""
 score_autoridade: 64
 score_conversao: 56
@@ -360,7 +360,7 @@ A outra barra da marca, a Whey Bar Gourmet com colostro, fica fora deste guia: a
 
 A Black Skull não vende barra avulsa, então o preço da barra é sempre o da caixa dividido por 12. Conta nossa: a caixa dividida pelas 12 barras, e cada barra pelos 12 g de proteína da tabela.
 
-**Tabela 3: preço da caixa, da barra e do grama de proteína** (legenda: "Preço de venda da caixa no site em 30/11. A linha do código é a nossa conta de 10% sobre esse preço, não um valor visto no carrinho.") [RELER 01/12]
+**Tabela 3: preço da caixa, da barra e do grama de proteína** (legenda: "Preço de venda da caixa no site em 01/12. A linha do código é a nossa conta de 10% sobre esse preço, não um valor visto no carrinho.")
 
 | | Caixa de 12 | Por barra | Por grama de proteína |
 |---|---|---|---|
@@ -443,7 +443,7 @@ Nenhuma imagem repete a capa. A foto 1 leva o `href` do produto; as outras não 
 | Sete sabores e cinco disponíveis | Itens 1317 a 1323, `AvailableQuantity` | 30/11 |
 | Colostro esgotado no dia; nenhuma tabela nutricional entre as imagens da loja (o acordeão "Tabela Nutricional" da página não foi aberto no navegador) | Produto 159 (API e HTML da página) | 30/11 |
 | Brownie só na linha com colostro | Lista de sabores dos produtos 466 e 159 | 30/11 |
-| R$ 79,90 a caixa | Campo `price` da API VTEX | 30/11 [RELER 01/12] |
+| R$ 79,90 a caixa | Campo `price` da API VTEX | 30/11 e 01/12 |
 | CECILIA10, 10% OFF em todas as formas de pagamento | Decisão do Bruno para este rascunho e `couponsData.ts` | 30/11 |
 | Código no campo "Cupom de Desconto" da sacola | `cupom-black-skull-como-usar` (no ar) | 30/11 |
 
@@ -504,7 +504,7 @@ Itens 1 a 10: passam (3 imagens no corpo além da capa; 3 links internos; `edito
 
 ### Pendente para 01/12
 
-- Reler o preço da caixa, refazer a Tabela 3 e os dois valores da resposta rápida, trocar a data da legenda e tirar os marcadores [RELER 01/12] antes do Job 4.
+- Reler o preço da caixa, refazer a Tabela 3 e os dois valores da resposta rápida, trocar a data da legenda e tirar os marcadores antes do Job 4.
 - Reler o estoque dos sete sabores e da linha com colostro; se a de colostro voltar, a frase do capítulo de sabores e o FAQ do brownie mudam.
 - Abrir no navegador o acordeão "Tabela Nutricional" da página do colostro (pendência do briefing); até lá, a frase diz só o que foi visto.
 - A linha de volta no BP1 (`barra-de-proteina-qual-escolher`) segue para quando o artigo for ao ar.
@@ -527,3 +527,11 @@ Lote `docs/auditoria-capas/lote-20261130-black-skull-bk1-bk3/` (local, não vers
 - Corpo (Os sete sabores): `/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-caixa-pistache.webp` (913×1118, sha256 `fd85ff9b1d3e…`). Alt: Caixa aberta com 12 barras Whey Bar Gourmet Zero sabor pistache, da Black Skull. Legenda: Caixa com 12 barras do mesmo sabor.
 - Corpo (Os sete sabores): `/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-barra-morango.webp` (886×303, sha256 `69460806b87f…`). Alt: Embalagem de uma barra Whey Bar Gourmet Zero sabor morango, de 45 g. Legenda: Barra de 45 g, sabor morango.
 - Origens, URLs e hashes de fonte: `MAPA-3-ROTAS-E-ALTS.json` do lote. Nenhuma foto da capa se repete no corpo.
+
+## Releitura de preços (01/12/2026)
+
+API pública VTEX (`products/search/<slug>/p`), campo `Price`, sem login e sem carrinho.
+
+- Whey Bar Gourmet Zero, caixa de 12: R$ 79,90 nos sete sabores (riscado de R$ 109,90 fora). Sem mudança; Tabela 3 e resposta rápida ficam como estão, com a data da legenda em 01/12.
+- Estoque: Morango e Chocolate com `AvailableQuantity` 0; os outros cinco disponíveis. O capítulo traz só os nomes, sem estoque, e não muda.
+- Linha com colostro (produto 159): os 11 displays seguem esgotados, sem tabela nutricional entre as imagens. Sem mudança.
