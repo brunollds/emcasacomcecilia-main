@@ -1,7 +1,7 @@
 ---
 slug: ""
 title: "" # H1: a dúvida do leitor ou a resposta do artigo; o método vai na description
-seo_title: "" # título do resultado: 43 caracteres ou mais e até 590 px (em geral, até 55 caracteres); opcional se for igual ao title e couber
+seo_title: "" # título do resultado: até 590 px (medir com npm run title:width; em geral, até 55 caracteres); opcional se for igual ao title e couber
 description: ""
 category: "" # guias-praticos-utilidade | produtos-experiencias | cupons-como-usar | confianca-reputacao
 reviewKind: "" # guia | produto | editorial
