@@ -12,7 +12,7 @@ anexo_tipo: "Anexo-Moda"
 status: "pronta"
 id_artigo: 1636
 responsavel: "Job-1"
-proxima_acao: "merge do PR (feat/arm-fitness-af7-dc1) e inclusão do link em alternativas-a-donna-carioca.relatedArticles após publicação"
+proxima_acao: "deploy (merge #1655 em 02/12; link da DC1 para a AF7 em fix/dc1-related-af7, no mesmo deploy)"
 bloqueado_por: null
 data_criacao: "2026-12-01"
 pauta_id: "AF7 (GO do Bruno em 01/12/2026)"

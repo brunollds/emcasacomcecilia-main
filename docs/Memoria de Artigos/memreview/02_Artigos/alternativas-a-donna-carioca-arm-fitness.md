@@ -9,8 +9,8 @@ reviewKind: "guia"
 type: "Comparativo de Moda Fitness"
 status: "pronta"
 responsavel: "Job-1"
-proxima_acao: "merge do PR (feat/arm-fitness-af7-dc1) e adição de arm-fitness-ou-donna-carioca em relatedArticles após publicação"
-bloqueado_por: "só o link em relatedArticles espera a AF7 no ar; a loja já está na main (#1624)"
+proxima_acao: "deploy (mudança mesclada no #1655; arm-fitness-ou-donna-carioca em relatedArticles por fix/dc1-related-af7, no mesmo deploy da AF7)"
+bloqueado_por: null
 data_criacao: "2026-12-01"
 pauta_id: "DC1 (série Alternativas a <marca>; GO de 18/11/2026 para o artigo; proposta de 01/12 para a Arm Fitness)"
 modo_i18n: "somente-pt"
@@ -185,4 +185,4 @@ então nenhuma tradução). Antes do PR:
 - **`affiliate` atualizado para 4 lojas:** `["insider", "toda-up", "shein", "arm-fitness"]`, com revisão ChatGPT (`01/12`) aplicada (`title`, abertura concreta sem sugerir conjunto na SHEIN, título do capítulo `Para ter mais tempo para trocar: Insider e Toda Up`, comparativo exato `R$ 143,65` vs `R$ 139,90` tabela / `R$ 99,95` oferta, `em até 21 dias corridos após o recebimento`, `8 de 57 combinações de cor e tamanho`).
 - **Capa `-v3` (origem: peças oficiais Insider/Toda Up/SHEIN/Arm Fitness):** `/images/reviews/insider/alternativas-a-donna-carioca-capa-v3.webp` (`1600×900`, `ar=1.778`, `89.616 B`, 4 colunas com logos em destaque). Capa anterior `-v2.webp` não desce para o corpo.
 - **Regra de `Leve 3 Pague 2` / progressivo:** zero selos ativos nas peças comparadas em `01/12/2026` → promoção removida de todo o JSON.
-- **`relatedArticles`:** mantido com os 6 slugs originais; `arm-fitness-ou-donna-carioca` entra apenas depois que `AF7` for publicada.
+- **`relatedArticles`:** `arm-fitness-ou-donna-carioca` acrescentado em 02/12, depois do merge da AF7 (#1655). As duas vão ao ar no mesmo deploy, então o link nunca aponta para página ausente.
