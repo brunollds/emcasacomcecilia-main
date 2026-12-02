@@ -73,7 +73,7 @@
         "Sabores diferentes da mesma linha podem ter preços do dia diferentes, por isso há faixas."
       ],
       "comparisonTable": {
-        "caption": "Preço cheio da caixa e preço do dia em 26/11, sem frete. Por unidade e por grama de proteína são contas nossas; a coluna com código aplica 20% (CECILIA15, na BOLD) ou 10% (MMEMCASACOMCECILIA, na Mais Mu) sobre a tabela. A Bendu não tem desconto na página nem código nosso.",
+        "caption": "Preço cheio da caixa e preço do dia em 26/11, sem frete. Por unidade e por grama de proteína são contas nossas; a coluna com código aplica 10% sobre a tabela (CECILIA15, na BOLD, e MMEMCASACOMCECILIA, na Mais Mu). A Bendu não tem desconto na página nem código nosso.",
         "headers": [
           "Produto (caixa)",
           "Unidade e proteína",
@@ -91,7 +91,7 @@
             "R$ 179,00",
             "R$ 149 a R$ 159",
             "R$ 0,71",
-            "R$ 0,57"
+            "R$ 0,64"
           ],
           [
             "BOLD Barra 14 g, 12 un.",
@@ -100,7 +100,7 @@
             "R$ 129,00",
             "R$ 99 a R$ 109",
             "R$ 0,77",
-            "R$ 0,61"
+            "R$ 0,69"
           ],
           [
             "BOLD Crunch, 12 un.",
@@ -109,7 +109,7 @@
             "R$ 179,00",
             "R$ 159",
             "R$ 0,83",
-            "R$ 0,66"
+            "R$ 0,75"
           ],
           [
             "BOLD Wafer e Tube, 12 un.",
@@ -118,7 +118,7 @@
             "R$ 119,00",
             "R$ 89 a R$ 109",
             "R$ 0,99",
-            "R$ 0,79"
+            "R$ 0,89"
           ],
           [
             "Mais Mu Mukebar, 12 un.",
@@ -289,7 +289,7 @@
     {
       "heading": "Como comprar com código na BOLD e na Mais Mu",
       "paragraphs": [
-        "Cada código vale só na loja dele. Na BOLD, o CECILIA15 dá 20%, apesar do 15 no nome, e o link abaixo já leva o código; as regras estão em [cupom BOLD](/cupons/bold). Na Mais Mu, o MMEMCASACOMCECILIA dá 10%, digitado no checkout; as regras estão em [cupom Mais Mu](/cupons/mais-mu). Os dois códigos entram sobre o preço em promoção, então o valor no carrinho fica abaixo do da coluna \"Com o código\" da tabela. Na Mais Mu, o Pix tira mais 3%.",
+        "Cada código vale só na loja dele. Na BOLD, o CECILIA15 deu 10% no nosso teste mais recente, apesar do 15 no nome, e o link abaixo já leva o código; as regras estão em [cupom BOLD](/cupons/bold). Na Mais Mu, o MMEMCASACOMCECILIA dá 10%, digitado no checkout; as regras estão em [cupom Mais Mu](/cupons/mais-mu). Os dois códigos entram sobre o preço em promoção, então o valor no carrinho fica abaixo do da coluna \"Com o código\" da tabela. Na Mais Mu, o Pix tira mais 3%.",
         "Na Mais Mu, a faixa do site anuncia frete grátis acima de R$ 299 em Sul, Sudeste e Centro-Oeste. Na BOLD, o frete sai pelo CEP no carrinho."
       ],
       "links": [
@@ -326,9 +326,10 @@
         "Qual barra é zero lactose entre BOLD, Bendu e Mais Mu? Só as duas linhas da Bendu declaram: a Soft Bar, com 12 g de proteína, e o Crispy Wafer, com 10 g. As linhas da BOLD, a Mukebar e o Chocowheyfer declaram lactose. O Veggie Wafer da Mais Mu não leva leite na receita, mas o alerta diz que pode conter.",
         "Quanto custa o grama de proteína em cada barra? Pela tabela de cada loja, vai de menos de um real nas barras da BOLD e na Soft Bar a perto de R$ 1,40 no Veggie Wafer e no Crispy Wafer. A conta produto a produto, com e sem código, está na primeira tabela.",
         "Entre o wafer da Mais Mu, da BOLD e da Bendu, qual muda mais no rótulo? A proteína por unidade vai de 5 g a 12 g, e o peso, de 25 g a 50 g. A BOLD e o Chocowheyfer contêm lactose e glúten, o Crispy Wafer da Bendu contém glúten e declara zero lactose, e o Veggie Wafer é sem leite na receita, mas pode conter leite.",
-        "Os códigos CECILIA15 (BOLD) e MMEMCASACOMCECILIA (Mais Mu) valem em caixas fechadas? Sim. O CECILIA15 entrou numa Caixa Mista em promoção no nosso teste, e o MMEMCASACOMCECILIA vale em todo o site da Mais Mu. Cada código vale só na loja dele; as regras estão em [cupom BOLD](/cupons/bold) e [cupom Mais Mu](/cupons/mais-mu)."
+        "Os códigos CECILIA15 (BOLD) e MMEMCASACOMCECILIA (Mais Mu) valem em caixas fechadas? Sim. O CECILIA15 entrou numa Caixa Mista e num whey em promoção no nosso teste, e o MMEMCASACOMCECILIA vale em todo o site da Mais Mu. Cada código vale só na loja dele; as regras estão em [cupom BOLD](/cupons/bold) e [cupom Mais Mu](/cupons/mais-mu).",
+        "Por que o CECILIA15 dá 10% e não 15%? O 15 vem da faixa anterior da parceria. Na Black Friday o código chegou a 20%, e percentuais maiores podem voltar em novas ações da loja; o valor que vale é o do resumo do checkout."
       ]
     }
   ],
-  "updatedAt": "2026-11-27"
+  "updatedAt": "2026-12-02"
 }

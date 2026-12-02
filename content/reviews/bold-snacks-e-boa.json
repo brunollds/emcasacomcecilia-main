@@ -14,7 +14,7 @@
   },
   "publishedAt": "25 de novembro de 2026",
   "publishedAtISO": "2026-11-25",
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-12-02",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/bold/bold-snacks-e-boa-hero-pt.webp",
@@ -28,7 +28,7 @@
   "title": "BOLD Snacks é boa? O que comprar entre barras, wafers, tubes e whey",
   "seoTitle": "BOLD Snacks é boa? Barras, wafers, tubes e whey",
   "description": "Como montar seu primeiro pedido na BOLD Snacks entre barras, wafers, tubes e whey, quanto custa cada formato com o CECILIA15 e o que conferir no rótulo.",
-  "metaDescription": "O CECILIA15 deu 20% OFF na BOLD Snacks no teste. Compare barras, wafers, tubes e whey para escolher o que vai no primeiro pedido.",
+  "metaDescription": "O CECILIA15 deu 10% OFF na BOLD Snacks no teste. Compare barras, wafers, tubes e whey para escolher o que vai no primeiro pedido.",
   "cta": {
     "label": "Ir para a BOLD Snacks",
     "text": "Escolha os formatos para o seu primeiro pedido no site oficial da BOLD Snacks e digite CECILIA15 no campo Código de desconto ou cartão-presente no checkout.",
@@ -72,7 +72,7 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "Sim, a BOLD Snacks é boa para quem busca variedade entre snacks prontos (barras de 21 g e 14 g, Crunch, Wafer e Tube) e whey em sachês ou pacote. O cupom CECILIA15 deu 20% OFF no teste do site oficial, para cliente novo e antigo. Veja abaixo qual formato cabe no primeiro pedido."
+        "Sim, a BOLD Snacks é boa para quem busca variedade entre snacks prontos (barras de 21 g e 14 g, Crunch, Wafer e Tube) e whey em sachês ou pacote. O cupom CECILIA15 deu 10% OFF no nosso teste mais recente no site oficial, para cliente novo e antigo. Veja abaixo qual formato cabe no primeiro pedido."
       ]
     },
     {
@@ -123,70 +123,70 @@
         "As caixas mistas de Wafer, Tube e da barra de 14 g pedem o menor desembolso inicial, enquanto a barra de 21 g e o whey em pacote reduzem o custo quando você olha para uma porção maior de proteína por unidade ou dose."
       ],
       "comparisonTable": {
-        "caption": "Preços de vitrine e testes no checkout do site oficial em 25/11/2026 para o CEP 01310-100, antes do frete. Caixa Mista 21 g, Wafer Caixa Mista e Whey 450 g passaram pelo carrinho com o cupom CECILIA15; os demais itens usam simulação de 20% sobre o preço de vitrine.",
+        "caption": "Preços de vitrine do site oficial, antes do frete. A Caixa Mista de 21 g e o whey de 450 g passaram pelo carrinho com o CECILIA15 a 10%; os demais itens são simulação de 10% sobre a vitrine.",
         "headers": [
           "Produto e apresentação",
           "Vitrine",
-          "Com CECILIA15 (20%)",
+          "Com CECILIA15 (10%)",
           "Por unidade ou dose",
           "Origem do dado"
         ],
         "rows": [
           [
             "BOLD Caixa Mista (12 barras 60 g, 21 g proteína)",
-            "R$ 159,00",
-            "R$ 127,20",
-            "R$ 10,60 / barra",
+            "R$ 179,00",
+            "R$ 161,10",
+            "R$ 13,43 / barra",
             "Testado no carrinho"
           ],
           [
             "BOLD Caixa Mista 14g (12 barras 40 g, 14 g proteína)",
-            "R$ 109,00",
-            "R$ 87,20",
-            "R$ 7,27 / barra",
-            "Simulação de 20%"
+            "R$ 129,00",
+            "R$ 116,10",
+            "R$ 9,68 / barra",
+            "Simulação de 10%"
           ],
           [
             "BOLD Crunch Caixa Mista (12 barras 60 g, 18 g proteína)",
             "R$ 159,00",
-            "R$ 127,20",
-            "R$ 10,60 / barra",
-            "Simulação de 20%"
+            "R$ 143,10",
+            "R$ 11,93 / barra",
+            "Simulação de 10%"
           ],
           [
             "BOLD Wafer Caixa Mista (12 un., 10 g proteína)",
-            "R$ 109,00",
-            "R$ 87,20",
-            "R$ 7,27 / un.",
-            "Testado no carrinho"
+            "R$ 119,00",
+            "R$ 107,10",
+            "R$ 8,93 / un.",
+            "Simulação de 10%"
           ],
           [
             "BOLD Tube Caixa Mista (12 un., 10 g proteína)",
-            "R$ 109,00",
-            "R$ 87,20",
-            "R$ 7,27 / un.",
-            "Simulação de 20%"
+            "R$ 119,00",
+            "R$ 107,10",
+            "R$ 8,93 / un.",
+            "Simulação de 10%"
           ],
           [
             "BOLD Whey Caixa Mista (10 sachês 30 g, 5 sabores, 22 g proteína)",
             "R$ 139,00",
-            "R$ 111,20",
-            "R$ 11,12 / dose",
-            "Simulação de 20%"
+            "R$ 125,10",
+            "R$ 12,51 / dose",
+            "Simulação de 10%"
           ],
           [
             "BOLD Whey Chocolate ao Leite 450g (15 doses 30 g, 22 g proteína)",
             "R$ 189,00",
-            "R$ 151,20",
-            "R$ 10,08 / dose",
+            "R$ 170,10",
+            "R$ 11,34 / dose",
             "Testado no carrinho"
           ]
         ]
       },
       "postParagraphs": [
-        "Conta nossa: no carrinho testado, a Caixa Mista de 21 g e o pacote de Whey 450 g juntos caíram de R$ 348,00 para R$ 278,40 com o CECILIA15, com entrega grátis pela Mandaê Econômico.",
-        "Entre as caixas, a de 21 g custa R$ 40,00 a mais que as de 14 g, Wafer e Tube depois do desconto, mas traz 252 g de proteína na caixa, contra 168 g na de 14 g e 120 g em Wafer e Tube.",
-        "No whey, o pacote de 450 g sai R$ 40,00 acima da caixa de sachês, rende cinco doses a mais e baixa o custo em R$ 1,04 por preparo."
+        "No teste mais recente, a Caixa Mista de 21 g caiu de R$ 179,00 para R$ 161,10 com o CECILIA15. O whey de 450 g, em promoção na vitrine de R$ 209,00 por R$ 189,00, saiu por R$ 170,10 no mesmo teste: o código entra sobre o preço promocional.",
+        "Entre as caixas, depois do desconto, a de 21 g custa R$ 45,00 a mais que a de 14 g e R$ 54,00 a mais que Wafer e Tube, mas traz 252 g de proteína na caixa, contra 168 g na de 14 g e 120 g em Wafer e Tube.",
+        "No whey, o pacote de 450 g sai R$ 45,00 acima da caixa de sachês, rende cinco doses a mais e baixa o custo em R$ 1,17 por preparo."
       ]
     },
     {
@@ -202,9 +202,9 @@
     {
       "heading": "Onde o cupom CECILIA15 muda o pedido, frete e cashback",
       "paragraphs": [
-        "O cupom CECILIA15 tirou 20% sobre os preços de venda atuais nos nossos testes de carrinho, embora leve 15 no nome por conta do identificador da parceria. Ele vale no site oficial para clientes novos e antigos, em todas as formas de pagamento, com limite de um cupom por pedido.",
-        "Como o percentual aplicado pode mudar com as campanhas da loja, confira sempre o desconto exibido no resumo antes de pagar. Já o cashback da loja (de até 10% de crédito para a compra seguinte, com validade de 60 a 120 dias e limite de abatimento de até 30%) não vale em itens em promoção nem acumula automaticamente com cupons, pelas regras da política de cashback do site. Regra prática, sem teste nosso: pelo regulamento da loja, trate os 20% do cupom como o abatimento imediato do pedido e não conte com saldo de cashback somado na mesma compra.",
-        "No frete, valor e prazo saem pelo CEP no checkout. A loja exibia frete grátis acima de R$ 99, e no teste com uma única caixa de Wafer a entrega continuou grátis mesmo depois de o cupom baixar o total para R$ 87,20. Como essa faixa é promocional, simule o seu CEP no carrinho já com o código aplicado. Se precisar desistir ou trocar, a loja prevê devolução em até 7 dias a contar da entrega, com embalagem original de lacre intacto e todos os itens do pedido."
+        "O cupom CECILIA15 tirou 10% sobre o preço de venda no nosso teste mais recente, embora leve 15 no nome por conta do identificador da parceria; na Black Friday, chegou a 20%. Ele vale no site oficial para clientes novos e antigos, em todas as formas de pagamento, com limite de um cupom por pedido.",
+        "Como o percentual aplicado pode mudar com as campanhas da loja, confira sempre o desconto exibido no resumo antes de pagar. Já o cashback da loja (de até 10% de crédito para a compra seguinte, com validade de 60 a 120 dias e limite de abatimento de até 30%) não vale em itens em promoção nem acumula automaticamente com cupons, pelas regras da política de cashback do site. Regra prática, sem teste nosso: pelo regulamento da loja, trate os 10% do cupom como o abatimento imediato do pedido e não conte com saldo de cashback somado na mesma compra.",
+        "No frete, valor e prazo saem pelo CEP no checkout. O cupom não dá frete grátis; a faixa do site anuncia frete grátis acima de R$ 249, e no teste mais recente um pedido de R$ 268,00 (a Caixa Mista com a creatina de 300 g) caiu para R$ 241,20 e manteve a entrega grátis num CEP de São Paulo. Como essa faixa é promocional, simule o seu CEP no carrinho já com o código aplicado. Se precisar desistir ou trocar, a loja prevê devolução em até 7 dias a contar da entrega, com embalagem original de lacre intacto e todos os itens do pedido."
       ],
       "bullets": [
         "No site oficial, adicione os produtos ao carrinho e clique em FINALIZAR na gaveta (feche eventual popup de pré-venda).",
@@ -218,7 +218,7 @@
         {
           "src": "/images/reviews/bold/cupom-bold-checkout-com-cupom.webp",
           "alt": "Resumo do checkout da BOLD Snacks com o cupom CECILIA15 aplicado embaixo de cada produto e o desconto exibido no total",
-          "caption": "Exemplo anterior no checkout da BOLD Snacks: o código CECILIA15 aparece embaixo de cada item com o valor abatido.",
+          "caption": "Print do teste da Black Friday, com o código a 20%: o CECILIA15 aparece embaixo de cada item com o valor abatido.",
           "objectFit": "contain",
           "aspectRatio": 0.9165
         }
@@ -227,7 +227,7 @@
     {
       "heading": "Por que vale a pena comprar na BOLD Snacks e para quem indicamos",
       "paragraphs": [
-        "A BOLD Snacks vale a pena para quem quer montar uma rotina prática de lanches proteicos prontos ou complementar o pedido com whey em pó direto do site oficial, usando os 20% testados com o CECILIA15 em cima dos preços de vitrine.",
+        "A BOLD Snacks vale a pena para quem quer montar uma rotina prática de lanches proteicos prontos ou complementar o pedido com whey em pó direto do site oficial, usando os 10% testados com o CECILIA15 sobre o preço de venda.",
         "Para experimentar sabores no primeiro pedido, a Caixa Mista de 21 g entrega mais proteína declarada por barra, enquanto as caixas de 14 g, Wafer e Tube reduzem o desembolso de entrada por caixa; no whey, o display com 10 sachês evita arriscar um pacote fechado de um único sabor, e o pacote de 450 g diminui o valor por dose para quem já escolheu o sabor fixo. Antes de fechar, valide glúten, lactose, açúcares totais e o frete pelo CEP com o [cupom BOLD](/cupons/bold)."
       ],
       "emphasis": "Nossa indicação: para uma primeira cesta equilibrada, combine uma caixa mista no formato que cabe no seu orçamento com os 10 sachês de whey se quiser testar sabores ou o pacote de 450 g se já definiu um sabor, sempre conferindo rótulo e frete após o CECILIA15.",
@@ -246,11 +246,12 @@
     {
       "heading": "Perguntas frequentes",
       "bullets": [
-        "A BOLD Snacks é boa? Sim, compensa para quem busca variedade de snacks proteicos em caixas mistas (barras de 21 g e 14 g, Crunch, Wafer e Tube) e whey em sachês ou pacote, com tabelas publicadas por sabor e 20% OFF testados com o cupom CECILIA15. O cuidado principal é conferir os avisos de glúten e lactose e simular o frete pelo CEP.",
-        "Qual é o cupom da BOLD Snacks? O cupom da parceria é o CECILIA15, que aplicou 20% OFF nos nossos testes no site oficial, para clientes novos e antigos e em todas as formas de pagamento. Embora tenha 15 no nome, o percentual pode variar com as campanhas da loja, com limite de um cupom por pedido.",
+        "A BOLD Snacks é boa? Sim, compensa para quem busca variedade de snacks proteicos em caixas mistas (barras de 21 g e 14 g, Crunch, Wafer e Tube) e whey em sachês ou pacote, com tabelas publicadas por sabor e 10% OFF testados com o cupom CECILIA15. O cuidado principal é conferir os avisos de glúten e lactose e simular o frete pelo CEP.",
+        "Qual é o cupom da BOLD Snacks? O cupom da parceria é o CECILIA15, que deu 10% OFF no nosso teste mais recente no site oficial, para clientes novos e antigos e em todas as formas de pagamento, com limite de um cupom por pedido.",
+        "Por que o CECILIA15 dá 10% e não 15%? O 15 vem da faixa anterior da parceria. Na Black Friday o código chegou a 20%, e percentuais maiores podem voltar em novas ações da loja; o valor que vale é o do resumo do checkout.",
         "O que escolher primeiro entre caixa mista de barras, Wafer, Tube e whey? As caixas mistas de Wafer, Tube e da barra de 14 g pedem o menor desembolso inicial por caixa de 12 unidades, enquanto a de 21 g entrega mais proteína por barra. No whey, a caixa com 10 sachês serve para provar cinco sabores, e o pacote de 450 g reduz o custo por dose para quem já fechou um sabor, como mostra a tabela acima.",
         "Os produtos da BOLD Snacks têm glúten, lactose e açúcar? Os itens lidos nas páginas oficiais declaram que contêm glúten e lactose, além de leite e soja na maioria das versões. Mesmo nos produtos anunciados como zero açúcar adicionado, a tabela traz açúcares totais por porção, e dúvidas de consumo vão ao médico ou nutricionista.",
-        "O cupom CECILIA15 acumula com cashback ou tira o frete grátis? Pela política da loja, o cashback de até 10% para a próxima compra não vale em itens em promoção nem acumula automaticamente com cupons. O frete grátis depende da faixa promocional e do CEP; no nosso teste, ele continuou valendo depois do desconto."
+        "O cupom CECILIA15 acumula com cashback ou tira o frete grátis? Pela política da loja, o cashback de até 10% para a próxima compra não vale em itens em promoção nem acumula automaticamente com cupons. O cupom não dá frete grátis: ele depende da faixa do site e do CEP. No nosso teste mais recente, um pedido acima da faixa manteve a entrega grátis depois do desconto."
       ]
     }
   ]
