@@ -98,27 +98,32 @@ O `seoTitle` abre pelo código, que é o que a pessoa precisa ler no resultado m
 (`Use CECILIA15: 10% OFF na 1ª compra da BOLD Snacks`), e o `Use ` sai quando o código é longo
 (`MAX10EMCASACOMCECILIA na 1ª compra da Max Titanium`).
 
-Duas medidas, as duas obrigatórias:
+Duas medidas:
 
-- **43 caracteres ou mais.** Com 42 ou menos, o `getReviewDocumentTitle`
-  (`src/lib/reviewDocumentTitle.ts`) anexa ` - Em Casa com Cecília` ao `<title>` nos idiomas de
-  alfabeto latino, e o título estoura a largura.
-- **Até ~600 px em Google Sans 22 px**, a largura do título no resultado do Google. Acima
-  disso o Bing corta e o Google troca o título pelo H1, e o código some do resultado. Na
-  prática, com código em maiúsculas, o teto fica em 50 caracteres.
+- **43 caracteres ou mais, obrigatório nos idiomas de alfabeto latino.** Com 42 ou menos, o
+  `getReviewDocumentTitle` (`src/lib/reviewDocumentTitle.ts`) anexa ` - Em Casa com Cecília` ao
+  `<title>`, e o título estoura a largura.
+- **Cerca de 50 caracteres em português, como referência.** O Google corta o título pelo espaço
+  que tem no resultado (por volta de 600 px em Google Sans 22 px), não por número de caracteres,
+  e pode montar o título com outras fontes da página, o H1 inclusive. Com código longo em
+  maiúsculas, 50 caracteres já chegam perto desse espaço. Título com código curto pode passar:
+  o de primeira compra da YesStyle tem 53. O que não pode é o código ficar no trecho cortado.
 
 Só o `seoTitle` muda: `title` (H1), slug, datas e `metaDescription` ficam como estão. O guia
 de aplicação (`como-usar`) continua com "Como usar…", pela regra acima.
 
 ### Fora do português
 
-O teto de 50 caracteres vale para o português, em que o código costuma ser longo e em
+A referência de 50 caracteres vale para o português, em que o código costuma ser longo e em
 maiúsculas. Nas famílias em outros idiomas, o que manda é o código na abertura: se o resultado
-cortar, o corte come o fim do título, e o código continua à vista.
+cortar, o corte come o fim do título, e o código continua à vista. As faixas abaixo são as que
+a série de primeira compra usou, e servem de referência para as próximas:
 
 - **en, es, fr, de e it:** de 43 a 57 caracteres.
 - **ko, ja, zh-hant e zh-hans:** de 18 a 28 caracteres. Ideograma e hangul ocupam o dobro da
   largura de uma letra latina, e o título curto não ganha o sufixo da marca nesses idiomas.
+  Título com muito texto latino (o código, o nome da loja) pode passar de 28: o da YesStyle em
+  coreano tem 36, com 9 em hangul.
 - **ar:** até 52 caracteres, também sem o sufixo.
 
 O CECILIA010 da YesStyle e o 4CW5Y da SHEIN não são cupons: nenhuma palavra de cupom ou de

@@ -11,15 +11,15 @@ enquanto faltar qualquer uma dessas peças, então o trabalho fica num branch de
 
 - `src/lib/i18n/locale-keys.mjs`: a chave.
 - `src/lib/i18n/locales.ts`: `LOCALES.<chave>` com `htmlLang`, `hreflang`, `openGraphLocale`, `label` (o nome no
-  próprio idioma), `shortLabel`, `flag`, `dir` (`'ltr'` ou `'rtl'`) e, quando o `Intl` do idioma troca os algarismos
+  próprio idioma), `shortLabel`, `flag`, `dir` (`'ltr'` ou `'rtl'`), `script` (a escrita do idioma) e, quando o `Intl` do idioma troca os algarismos
   ou insere marcas, `intlLocale` (no árabe, `ar-u-nu-latn`, para sair "20%" e "2026" como no texto). Quem formata
   data ou número usa `getIntlLocale(locale)`, nunca o `htmlLang`.
 - Rotas estáticas: `src/app/(<chave>)/layout.tsx` e `src/app/(<chave>)/<chave>/coupons/yesstyle/page.tsx`, copiadas
   de um idioma existente.
-- `src/lib/reviewDocumentTitle.ts`: idioma de alfabeto latino entra em `LATIN_SCRIPT_LOCALES`, a lista dos idiomas em
-  que o título curto do artigo ganha ` - Em Casa com Cecília`. A lista é escrita à mão: idioma latino fora dela fica
-  sem o sufixo sem nenhum teste avisar. As medidas do `seoTitle` por escrita estão na seção 3 do
-  `docs/CONTRATO-ARTIGO-AFILIADO.md`.
+- O `script` decide o sufixo da marca no `<title>` dos artigos (`src/lib/reviewDocumentTitle.ts`): só o idioma com
+  `script: 'latin'` ganha ` - Em Casa com Cecília` no título curto. O campo é obrigatório, então o idioma novo não
+  compila sem ele, e o `test:review-i18n` confere a regra em todo idioma de `LOCALES`. As medidas do `seoTitle` por
+  escrita estão na seção 3 do `docs/CONTRATO-ARTIGO-AFILIADO.md`.
 
 ## 2. Fonte
 
