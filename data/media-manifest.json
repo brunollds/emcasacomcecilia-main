@@ -16498,6 +16498,60 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/arm-fitness/arm-fitness-conjunto-legging-top-terracota.webp",
+      "local_url": "/images/reviews/arm-fitness/arm-fitness-conjunto-legging-top-terracota.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 50574,
+      "sha256": "0eb5274339f36de362d81116aa60746cf7cec119ad44f795889ded056af23c01",
+      "width": 1000,
+      "height": 1300,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "arm-fitness-conjunto-legging-top-terracota.webp",
+      "storage_filename": "arm-fitness-conjunto-legging-top-terracota.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/arm-fitness-ou-donna-carioca.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/arm-fitness-ou-donna-carioca.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/arm-fitness-ou-donna-carioca.json",
+          "line": 112,
+          "column": 17,
+          "literal": "/images/reviews/arm-fitness/arm-fitness-conjunto-legging-top-terracota.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/arm-fitness-ou-donna-carioca.md",
+          "line": 208,
+          "column": 17,
+          "literal": "/images/reviews/arm-fitness/arm-fitness-conjunto-legging-top-terracota.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 391090,
+          "column": 19,
+          "literal": "/images/reviews/arm-fitness/arm-fitness-conjunto-legging-top-terracota.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/0eb5274339f36de362d81116aa60746cf7cec119ad44f795889ded056af23c01/arm-fitness-conjunto-legging-top-terracota.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/0eb5274339f36de362d81116aa60746cf7cec119ad44f795889ded056af23c01/arm-fitness-conjunto-legging-top-terracota.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T02:55:46.456Z",
+      "verification_etag_or_digest": "0eb5274339f36de362d81116aa60746cf7cec119ad44f795889ded056af23c01",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/arm-fitness/arm-fitness-conjunto-tenis-verdant.webp",
       "local_url": "/images/reviews/arm-fitness/arm-fitness-conjunto-tenis-verdant.webp",
       "media_kind": "image",
@@ -16926,6 +16980,60 @@
       "uploaded_at": null,
       "verified_at": "2026-12-01T18:18:51.193Z",
       "verification_etag_or_digest": "42dd6a907bf3793b2a181401d8f851393ff3128dabb507bd47e11194bb780f02",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/arm-fitness/arm-fitness-ou-donna-carioca-capa.webp",
+      "local_url": "/images/reviews/arm-fitness/arm-fitness-ou-donna-carioca-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 47976,
+      "sha256": "432d244d008d9e02f66682f0f27d24bccb4214ef3910e55f1abe3bac5877c660",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "arm-fitness-ou-donna-carioca-capa.webp",
+      "storage_filename": "arm-fitness-ou-donna-carioca-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/arm-fitness-ou-donna-carioca.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/arm-fitness-ou-donna-carioca.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/arm-fitness-ou-donna-carioca.json",
+          "line": 30,
+          "column": 13,
+          "literal": "/images/reviews/arm-fitness/arm-fitness-ou-donna-carioca-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/arm-fitness-ou-donna-carioca.md",
+          "line": 207,
+          "column": 11,
+          "literal": "/images/reviews/arm-fitness/arm-fitness-ou-donna-carioca-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 391008,
+          "column": 15,
+          "literal": "/images/reviews/arm-fitness/arm-fitness-ou-donna-carioca-capa.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/432d244d008d9e02f66682f0f27d24bccb4214ef3910e55f1abe3bac5877c660/arm-fitness-ou-donna-carioca-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/432d244d008d9e02f66682f0f27d24bccb4214ef3910e55f1abe3bac5877c660/arm-fitness-ou-donna-carioca-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T02:55:46.457Z",
+      "verification_etag_or_digest": "432d244d008d9e02f66682f0f27d24bccb4214ef3910e55f1abe3bac5877c660",
       "verification_status": "verified"
     },
     {
@@ -109069,6 +109177,60 @@
       "uploaded_at": null,
       "verified_at": "2026-11-19T17:12:13.267Z",
       "verification_etag_or_digest": "1444f97bc79d854e985dd007216b54c03d36942fe09c36100a5a270acb91ff95",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/insider/alternativas-a-donna-carioca-capa-v3.webp",
+      "local_url": "/images/reviews/insider/alternativas-a-donna-carioca-capa-v3.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 89616,
+      "sha256": "30cb0238eda90288221ad88cfaa23f2df76af4872b6ab608413885b71dad8c6c",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "alternativas-a-donna-carioca-capa-v3.webp",
+      "storage_filename": "alternativas-a-donna-carioca-capa-v3.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/alternativas-a-donna-carioca.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/alternativas-a-donna-carioca-arm-fitness.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/alternativas-a-donna-carioca.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/insider/alternativas-a-donna-carioca-capa-v3.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/alternativas-a-donna-carioca-arm-fitness.md",
+          "line": 186,
+          "column": 79,
+          "literal": "/images/reviews/insider/alternativas-a-donna-carioca-capa-v3.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 278676,
+          "column": 15,
+          "literal": "/images/reviews/insider/alternativas-a-donna-carioca-capa-v3.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/30cb0238eda90288221ad88cfaa23f2df76af4872b6ab608413885b71dad8c6c/alternativas-a-donna-carioca-capa-v3.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/30cb0238eda90288221ad88cfaa23f2df76af4872b6ab608413885b71dad8c6c/alternativas-a-donna-carioca-capa-v3.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T02:55:46.458Z",
+      "verification_etag_or_digest": "30cb0238eda90288221ad88cfaa23f2df76af4872b6ab608413885b71dad8c6c",
       "verification_status": "verified"
     },
     {

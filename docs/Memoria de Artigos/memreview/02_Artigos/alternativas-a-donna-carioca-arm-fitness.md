@@ -7,9 +7,9 @@ artigo_no_ar: "content/reviews/alternativas-a-donna-carioca.json (updatedAt 2026
 category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Comparativo de Moda Fitness"
-status: "briefing"
+status: "pronta"
 responsavel: "Job-1"
-proxima_acao: "Job 2 aplica a mudança no JSON (GO do Bruno em 01/12), com a regra de gates do fim"
+proxima_acao: "merge do PR (feat/arm-fitness-af7-dc1) e adição de arm-fitness-ou-donna-carioca em relatedArticles após publicação"
 bloqueado_por: "só o link em relatedArticles espera a AF7 no ar; a loja já está na main (#1624)"
 data_criacao: "2026-12-01"
 pauta_id: "DC1 (série Alternativas a <marca>; GO de 18/11/2026 para o artigo; proposta de 01/12 para a Arm Fitness)"
@@ -177,3 +177,12 @@ então nenhuma tradução). Antes do PR:
 - Nenhum link de afiliado novo: a Arm Fitness aparece com o cupom e o link interno de `/cupons/arm-fitness`. Sem `cta`, sem `coupon`
   no artigo (é de várias lojas, sem loja principal).
 - Nada da Donna Carioca: sem link, foto, print, cupom nem reputação, e a negativa de afiliação não entra no texto.
+
+---
+
+## Execução em 01/12/2026 (`id: 1074`, branch `feat/arm-fitness-af7-dc1`, aprovada pelo Bruno)
+
+- **`affiliate` atualizado para 4 lojas:** `["insider", "toda-up", "shein", "arm-fitness"]`, com revisão ChatGPT (`01/12`) aplicada (`title`, abertura concreta sem sugerir conjunto na SHEIN, título do capítulo `Para ter mais tempo para trocar: Insider e Toda Up`, comparativo exato `R$ 143,65` vs `R$ 139,90` tabela / `R$ 99,95` oferta, `em até 21 dias corridos após o recebimento`, `8 de 57 combinações de cor e tamanho`).
+- **Capa `-v3` (origem: peças oficiais Insider/Toda Up/SHEIN/Arm Fitness):** `/images/reviews/insider/alternativas-a-donna-carioca-capa-v3.webp` (`1600×900`, `ar=1.778`, `89.616 B`, 4 colunas com logos em destaque). Capa anterior `-v2.webp` não desce para o corpo.
+- **Regra de `Leve 3 Pague 2` / progressivo:** zero selos ativos nas peças comparadas em `01/12/2026` → promoção removida de todo o JSON.
+- **`relatedArticles`:** mantido com os 6 slugs originais; `arm-fitness-ou-donna-carioca` entra apenas depois que `AF7` for publicada.

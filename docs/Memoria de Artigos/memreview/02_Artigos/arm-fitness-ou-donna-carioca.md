@@ -9,10 +9,11 @@ category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Comparativo"
 anexo_tipo: "Anexo-Moda"
-status: "briefing"
+status: "pronta"
+id_artigo: 1636
 responsavel: "Job-1"
-proxima_acao: "redação (Job 2) depois da releitura de preços da Donna Carioca e da Arm Fitness no dia (Black Friday ainda no ar nas duas)"
-bloqueado_por: "teste do kit no carrinho (item da revisão de 01/12)"
+proxima_acao: "merge do PR (feat/arm-fitness-af7-dc1) e inclusão do link em alternativas-a-donna-carioca.relatedArticles após publicação"
+bloqueado_por: null
 data_criacao: "2026-12-01"
 pauta_id: "AF7 (GO do Bruno em 01/12/2026)"
 i18n_cluster: null
@@ -193,3 +194,17 @@ Sem R$ no quadro. Sem "melhor". Os cinco de cima são dos dois lados.
 | Arm Fitness: frete grátis acima de R$ 199 | A loja informa: | Rodapé e carrinho, 01/12 | Alta |
 | Qualidade, conforto, transparência, caimento, "veste bem" | - | - | **não escrever** |
 | Reputação da Donna Carioca (qualquer) | - | - | **não escrever** |
+
+---
+
+## Execução em 01/12/2026 (`id: 1636`, branch `feat/arm-fitness-af7-dc1`)
+
+- **Leituras ao vivo (`[[arm-fitness-af7-leituras-0112]]`), revisão ChatGPT e aprovação do Bruno (`01/12/2026`):**
+  - **Teste real do Kit (`R$ 199,00`, CEP `01310-100`, sem login):** `EMCASARM` descontou **`- R$ 9,96`** → total **`R$ 189,04`** (`5x de R$ 37,81`, `R$ 47,26`/peça), concedendo o frete grátis exatamente em `R$ 199,00` e mantendo-o ativo (`Smart2c`, `9 a 10 dias úteis`). Kit entrou apenas em `Quando ficar na Arm Fitness` e em `decision.takeIf`.
+  - **Conferência visual na Donna Carioca:** zero selos `Leve 3 Pague 2` ou desconto progressivo nas 4 peças comparadas, no menu ou nos 7 banners da home; todas as menções saíram do texto e do `decision`. `Short Poliamida` disponível `SS0313_004` (`R$ 89,90`) entrou no lugar do `Short Flex` esgotado. Frete barra `R$ 299` (banner data `R$ 99`), `5% OFF no Pix à vista`, `7 dias corridos` / `90 dias` defeito em `/politica`.
+  - **Ajustes da revisão ChatGPT (`01/12`):** título atualizado para `Compare preços, tecidos e tamanhos`; resposta rápida reescrita em abertura direta; troca separada do frete com estorno no cartão/Pix e frete de reenvio da Donna Carioca detalhados; parágrafo do kit reescrito sem promessa comparativa e explicando a regra vs. pedido real em `R$ 199,00`.
+- **Capa e imagens (aprovadas pelo Bruno em `01/12/2026`, origem: site oficial Arm Fitness `armfitness.com.br`):**
+  - Capa `/images/reviews/arm-fitness/arm-fitness-ou-donna-carioca-capa.webp` (`1600×900`, `ar=1.778`, `47.976 B`, com selo **`Looks da Arm Fitness`**; alt: `Duas modelos de corpo inteiro vestem conjuntos de top e short da Arm Fitness em estúdio claro, preto Darkness à esquerda e bordô à direita, com o selo Looks da Arm Fitness no topo e faixa verde com o logo Arm Fitness e o título Arm Fitness ou Donna Carioca?`)
+  - Corpo novo `/images/reviews/arm-fitness/arm-fitness-conjunto-legging-top-terracota.webp` (`1000×1300`, `ar=0.769`, `50.574 B`; seção *Preço peça por peça com EMCASARM*)
+  - Corpo reusado `/images/reviews/arm-fitness/arm-fitness-legging-darkness-preta.webp` (`1000×1300`, `ar=0.769`; seção *Tecido peça por peça nas duas lojas*) e `/images/reviews/arm-fitness/arm-fitness-kit-2-conjuntos-elite-darkness.webp` (`1000×1300`, `ar=0.769`; seção *Quando ficar na Arm Fitness*)
+  - Card `styling`: capítulo `Como combinar no treino e na rotina` registrado em `scripts/styling-required.json`.
