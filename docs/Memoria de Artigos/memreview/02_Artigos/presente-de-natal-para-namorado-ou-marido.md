@@ -11,9 +11,9 @@ reviewKind: "guia"
 type: "Guia de Presentes"
 anexo_tipo: "Anexo-Beleza"
 pauta_id: "NT8"
-status: "pauta-aprovada"
+status: "pronto-para-deploy"
 responsavel: "Job-1"
-proxima_acao: "redacao"
+proxima_acao: "deploy-com-go-do-bruno"
 bloqueado_por: null
 score_autoridade: 45
 score_conversao: 58
@@ -166,3 +166,15 @@ O artigo responde a uma pergunta de escolha: **o que dar para namorado ou marido
 
 - **Score A (autoridade):** 45. Ordena bem uma escolha com regra de troca, sem dado próprio.
 - **Score B (visita e conversão):** 58. Leva ao código das três lojas com a troca, mas o código depende do carrinho do dia (pendente) e a faixa da Barbour's depende da leitura de 28/11.
+
+## Capa e imagens (Job 6, aprovado por Bruno em 01/12/2026)
+
+Lote `docs/auditoria-capas/lote-20261130-natal-nt8-nt11/` (local, não versionado).
+
+- Capa: `out/presente-de-natal-para-namorado-ou-marido-capa.webp` → `/images/reviews/presentes/presente-de-natal-para-namorado-ou-marido-hero-pt-v1.webp` (1600×900, sha256 `ca84b006a66c…`). Chamada: Presente de / Natal para / namorado / ou marido / body splash, camiseta / e garrafa térmica. Alt: Body splash Bold Homme da Barbour's, camiseta preta da BAW vestida por um modelo e garrafa térmica Flip Pro da Gocase, ao lado do painel verde com o título do guia.
+- Corpo (Até R$ 150): `/images/reviews/presentes/presente-de-natal-para-namorado-ou-marido-garrafa-urban.webp` (644×932). Alt: Garrafa térmica Urban da Gocase, preta, segurada pela alça. Legenda: Garrafa térmica Urban, da Gocase.
+- Corpo (Camiseta da BAW: tamanho e uso): `/images/reviews/presentes/presente-de-natal-para-namorado-ou-marido-camiseta-baw.webp` (551×1163). Alt: Camiseta off-white da BAW vestida por uma modelo, de frente. Legenda: Camiseta da BAW.
+
+## Jobs 4 e 5 (02/12/2026)
+
+Imagens: capa e corpo do lote `lote-20261130-natal-nt8-nt11` (hash conferido) copiadas para `public/`, no `data/media-manifest.json` (só inserções), no CDN por FTPS, verificadas por HTTPS e no mapa de entrega. As imagens do corpo entraram no JSON nas seções da nota, com `aspectRatio` do lote e crédito da loja na legenda ("Imagem: <loja>."). Códigos conferidos contra `couponsData.ts` (testados entre 11 e 25/11 nas páginas de cupom); o teste no carrinho não bloqueia a publicação. Gates: `build-index`, `typecheck`, `validate:content` (sem erro), `test-delivery-integration`, `phase5-export --check`, `npm run build` e `test-review-delivery-html` passaram. Pronto para deploy, com GO do Bruno.

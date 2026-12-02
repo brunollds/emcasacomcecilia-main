@@ -11,9 +11,9 @@ reviewKind: "guia"
 type: "Guia de Presentes"
 anexo_tipo: "Anexo-Moda"
 pauta_id: "NT11"
-status: "pauta-aprovada"
+status: "pronto-para-deploy"
 responsavel: "Job-1"
-proxima_acao: "redacao"
+proxima_acao: "deploy-com-go-do-bruno"
 bloqueado_por: null
 score_autoridade: 45
 score_conversao: 65
@@ -181,3 +181,15 @@ O artigo responde a uma pergunta de escolha: **o que dar para um adolescente nes
 
 - **Score A (autoridade):** 45. Sem experiência própria, só fontes de loja e de catálogo.
 - **Score B (visita e conversão):** 65. Leva ao código das três lojas com a troca; o código depende do carrinho do dia.
+
+## Capa e imagens (Job 6, aprovado por Bruno em 01/12/2026)
+
+Lote `docs/auditoria-capas/lote-20261130-natal-nt8-nt11/` (local, não versionado).
+
+- Capa: `out/presente-de-natal-para-adolescente-capa.webp` → `/images/reviews/presentes/presente-de-natal-para-adolescente-hero-pt-v1.webp` (1600×900, sha256 `c8a497424784…`). Chamada: Presente de / Natal para / adolescente / capinha, garrafa / e maquiagem. Alt: Capinha de celular da Gocase, Ultra Balm com cor e kit de iluminador em bastão da Pink Cheeks, ao lado do painel verde com o título do guia.
+- Corpo (Até R$ 150): `/images/reviews/presentes/presente-de-natal-para-adolescente-pink-stick.webp` (507×937). Alt: Pink Stick da Pink Cheeks, protetor solar em bastão FPS 90, com a textura ao lado. Legenda: Pink Stick, da Pink Cheeks.
+- Corpo (Até R$ 100): `/images/reviews/presentes/presente-de-natal-para-adolescente-kit-ameixa-lip-case.webp` (804×712). Alt: Kit Ameixa da Pink Cheeks: Ultra Balm com cor e o Lip Case laranja com chaveiro. Legenda: Kit Ameixa com Lip Case.
+
+## Jobs 4 e 5 (02/12/2026)
+
+Imagens: capa e corpo do lote `lote-20261130-natal-nt8-nt11` (hash conferido) copiadas para `public/`, no `data/media-manifest.json` (só inserções), no CDN por FTPS, verificadas por HTTPS e no mapa de entrega. As imagens do corpo entraram no JSON nas seções da nota, com `aspectRatio` do lote e crédito da loja na legenda ("Imagem: <loja>."). Códigos conferidos contra `couponsData.ts` (testados entre 11 e 25/11 nas páginas de cupom); o teste no carrinho não bloqueia a publicação. Gates: `build-index`, `typecheck`, `validate:content` (sem erro), `test-delivery-integration`, `phase5-export --check`, `npm run build` e `test-review-delivery-html` passaram. Pronto para deploy, com GO do Bruno.
