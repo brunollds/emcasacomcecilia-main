@@ -386592,6 +386592,2689 @@ const reviewsChunk3: unknown[] = [
         ]
       }
     ]
+  },
+  {
+    "id": 1625,
+    "slug": "dr-peanut-ou-power-one",
+    "locale": "pt",
+    "title": "Dr. Peanut ou Power One: qual pasta de amendoim escolher (rótulo e preço por 100 g)",
+    "seoTitle": "Dr. Peanut ou Power One: qual pasta de amendoim escolher",
+    "type": "Comparativo de Suplemento",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "Dr. Peanut com proteína do soro e Power One de um ingrediente só, comparadas pelo rótulo, pela proteína, pelos adoçantes e pelo preço por 100 g, com o código da Dr. Peanut.",
+    "metaDescription": "DREMCASACOMCECILIA dá 10% OFF na Dr. Peanut. Pasta com proteína do soro ou só amendoim da Power One: rótulo e preço por 100 g.",
+    "publishedAt": "1 de dezembro de 2026",
+    "publishedAtISO": "2026-12-01",
+    "draft": false,
+    "isNew": true,
+    "image": "/images/reviews/dr-peanut/dr-peanut-ou-power-one-capa.webp",
+    "imageAlt": "Potes de 600 g da pasta de amendoim Dr. Peanut nos sabores Bueníssimo e Pistache, ao lado do painel verde com o logo da marca.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "Depende do que você quer no pote. A Dr. Peanut só vende pasta de sabor, com proteína do soro e lactose, e o código DREMCASACOMCECILIA dá 10%. A Power One integral leva só amendoim e, no pote de 1 kg, custa menos da metade por 100 g. Sabor de sobremesa ou só amendoim: é isso que decide."
+        ]
+      },
+      {
+        "heading": "Pasta de um ingrediente ou pasta de sabor",
+        "paragraphs": [
+          "Quem quer pasta de amendoim e nada mais, sem lactose nem adoçante no rótulo, procura a Power One. Quem quer sabor de sobremesa com proteína procura a Dr. Peanut, e é aí que as duas se separam.",
+          "A Power One vende as pastas integral e crocante só com amendoim torrado e moído, em 500 g e 1,005 kg. A loja informa: \"apenas 1 ingrediente\", zero adição de açúcares, zero lactose e vegana. A Dr. Peanut não tem pasta só de amendoim: na loja dela, toda pasta leva sabor, em 250 g ou 600 g.",
+          "Na Dr. Peanut, a proteína do soro do leite entra na receita dos sabores, e a página do Bueníssimo de 250 g avisa \"CONTÉM LACTOSE\". As fichas oficiais dos 12 sabores listados declaram lactose e trazem maltitol na composição; no Bueníssimo, o maltitol aparece na lista de ingredientes do creme, antes dos edulcorantes citados no fim: xilitol, sucralose e acessulfame de potássio. A Power One também tem pastas de sabor, mas a loja mostra a lista de ingredientes delas cortada. No trecho que aparece não há whey; quem precisa da lista inteira confere o rótulo do sabor antes de comprar.",
+          "A Power One Integral leva só amendoim torrado e moído. A Dr. Peanut vende pastas saborizadas com proteína do soro do leite, em potes de 250 g e 600 g. Na Dr. Peanut, o cupom DREMCASACOMCECILIA dá 10% OFF."
+        ],
+        "image": {
+          "src": "/images/reviews/dr-peanut/dr-peanut-ou-power-one-sabores.webp",
+          "alt": "Os potes de pasta de amendoim saborizada da Dr. Peanut lado a lado, um por sabor.",
+          "caption": "A linha saborizada da Dr. Peanut. Imagem: Dr. Peanut.",
+          "aspectRatio": 2.166,
+          "objectFit": "contain"
+        }
+      },
+      {
+        "heading": "O rótulo por 100 g",
+        "paragraphs": [
+          "No rótulo, a diferença é de receita: a Dr. Peanut soma proteína do soro do leite e adoçantes ao amendoim, e a Power One integral declara amendoim e mais nada."
+        ],
+        "comparisonTable": {
+          "caption": "Dr. Peanut pela faixa entre os sabores, na tabela de cada sabor. Power One Integral 1,005 kg pela tabela nutricional da página do produto, lida em 30/11.",
+          "headers": [
+            "Por 100 g",
+            "Dr. Peanut, sabores",
+            "Power One Integral 1,005 kg"
+          ],
+          "rows": [
+            [
+              "Proteína",
+              "17 a 20 g",
+              "27 g"
+            ],
+            [
+              "Açúcares totais",
+              "4,6 a 10 g",
+              "4 g"
+            ],
+            [
+              "Açúcares adicionados",
+              "0 g",
+              "0 g"
+            ],
+            [
+              "Polióis",
+              "6,4 a 20 g",
+              "nenhum adoçante na lista"
+            ],
+            [
+              "Lactose",
+              "contém",
+              "0 g"
+            ],
+            [
+              "Adoçantes",
+              "maltitol, xilitol, sucralose e acessulfame de potássio; no Bueníssimo, o maltitol vem na lista do creme, antes dos outros",
+              "nenhum na lista"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "A Power One Integral tem 27 g de proteína por 100 g, contra 17 a 20 g da Dr. Peanut, e 4 g de açúcar total, abaixo da faixa dela. Entre os sabores da Dr. Peanut, o açúcar total é o que mais muda: mais que dobra entre as pontas da faixa. Cada sabor está em [Dr. Peanut, sabor por sabor](/reviews/dr-peanut-melhor-sabor). Na Power One, o que pesa é a lista curta: um ingrediente e nenhum adoçante."
+        ]
+      },
+      {
+        "heading": "Quanto custa cada 100 g",
+        "paragraphs": [
+          "Nos potes saborizados de 600 g, a Power One sai a R$ 7,15 por 100 g, e a Dr. Peanut custa R$ 9,98, ou R$ 8,98 com o código. Quem quer levar mais pasta de um ingrediente só encontra a integral de 1,005 kg, a R$ 3,64 por 100 g, menos da metade de qualquer pote da Dr. Peanut, mesmo com o código."
+        ],
+        "comparisonTable": {
+          "caption": "Preços do site de cada marca em 01/12, sem Pix e sem frete. Por 100 g = preço ÷ peso do pote em gramas × 100 (a integral de 1,005 kg usa 1.005 g). Fora da conta: o sabor Leite em Pó da Power One, com tamanho divergente na loja.",
+          "headers": [
+            "Pote",
+            "Preço exibido",
+            "Por 100 g"
+          ],
+          "rows": [
+            [
+              "Power One sabor, 600 g (sete sabores, como Morango Trufado, Cheesecake e Cookies n Cream)",
+              "R$ 42,90",
+              "R$ 7,15"
+            ],
+            [
+              "Dr. Peanut sabor, 600 g",
+              "R$ 59,89",
+              "R$ 9,98"
+            ],
+            [
+              "Dr. Peanut sabor, 600 g, com DREMCASACOMCECILIA",
+              "R$ 53,90",
+              "R$ 8,98"
+            ],
+            [
+              "Power One integral, 1,005 kg",
+              "R$ 36,55",
+              "R$ 3,64"
+            ],
+            [
+              "Power One chocolate e avelã, 1,005 kg",
+              "R$ 49,90",
+              "R$ 4,97"
+            ],
+            [
+              "Power One integral, 500 g",
+              "R$ 29,90",
+              "R$ 5,98"
+            ],
+            [
+              "Dr. Peanut sabor, 250 g",
+              "R$ 25,89",
+              "R$ 10,36"
+            ],
+            [
+              "Dr. Peanut sabor, 250 g, com DREMCASACOMCECILIA",
+              "R$ 23,30",
+              "R$ 9,32"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "O preço da Dr. Peanut é igual em todos os sabores do mesmo tamanho. Conta nossa: os 10% do DREMCASACOMCECILIA saem do preço exibido, antes do Pix e do frete. O código vale em todas as formas de pagamento e soma com as promoções do site; o total de verdade aparece no resumo do carrinho, e é lá que vale conferir.",
+          "O pote de 1 kg da Power One integral não é o pote de sabor, e a diferença por 100 g entre ele e a Dr. Peanut é diferença de produto, não de loja. Entre os potes de sabor de 600 g, a comparação é direta: cada marca cobra o mesmo preço em todos os sabores desse tamanho."
+        ]
+      },
+      {
+        "heading": "Quem escolhe o quê",
+        "paragraphs": [
+          "A escolha sai do rótulo antes do preço: só amendoim é Power One, sabor de sobremesa com proteína do soro é Dr. Peanut."
+        ],
+        "bullets": [
+          "**Pasta só de amendoim, sem lactose nem adoçante, em pote grande:** a Power One integral de 1,005 kg. É a menor conta por 100 g da tabela, e a loja diz o que ela não leva.",
+          "**Sabor de sobremesa com proteína do soro, com lactose e adoçante aceitos:** a Dr. Peanut, com o código. O pote de 600 g sai abaixo do de 250 g por 100 g, com ou sem o código; os kits estão em [qual tamanho da Dr. Peanut compensa](/reviews/dr-peanut-qual-tamanho-compensa).",
+          "**Pasta de sabor em pote grande, sem a proteína do soro como critério:** a Power One chocolate e avelã de 1,005 kg. É outra linha, não um equivalente da Dr. Peanut."
+        ],
+        "postParagraphs": [
+          "Na dúvida entre as duas, comece pela lactose e pelos adoçantes: se algum deles é problema, a tabela do rótulo já decide. Restrição a lactose, a adoçante ou alergia é conversa com médico ou nutricionista; o rótulo só diz o que a pasta leva."
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Qual é o cupom da Dr. Peanut? DREMCASACOMCECILIA dá 10% OFF em todo o site, com todas as formas de pagamento; ele entra no campo \"Código\" do carrinho, e as regras estão na [página da loja](/cupons/dr-peanut).",
+          "A Power One tem cupom? Não temos cupom da Power One. A conta dela usa o preço que a loja exibe, sem desconto.",
+          "A Dr. Peanut tem pasta integral? Não. Na loja dela, toda pasta leva sabor.",
+          "Tem whey na Power One? A integral e a crocante levam só amendoim. Nos sabores, a loja mostra a lista de ingredientes cortada, e no trecho que aparece não há whey; confira o rótulo do sabor antes de comprar.",
+          "Quanto custa o frete? Depende do CEP e do valor do carrinho. A Dr. Peanut mostra o frete e o mínimo para frete grátis no carrinho, antes do pagamento."
+        ]
+      }
+    ],
+    "pros": [],
+    "cons": [],
+    "decision": {
+      "takeIf": [
+        "Leve a Power One integral se quer pasta de um ingrediente só, sem lactose e sem adoçante, em pote de 1 kg.",
+        "Leve a Dr. Peanut se quer sabor de sobremesa com proteína do soro, aceita lactose e adoçante, e vai usar o DREMCASACOMCECILIA de 10%."
+      ],
+      "skipIf": [
+        "Passe da Dr. Peanut se o rótulo precisa ser sem lactose ou sem adoçante: os sabores dela levam os dois.",
+        "Passe da Power One se quer sabor de sobremesa com proteína do soro do leite: essa é a linha da Dr. Peanut."
+      ]
+    },
+    "coupon": "DREMCASACOMCECILIA",
+    "affiliate": "dr-peanut",
+    "editorialNote": "Podemos receber comissão pela Dr. Peanut; a Power One não é parceira. Ninguém da equipe usou as pastas: comparamos rótulo e preço no site de cada marca.",
+    "relatedArticles": [
+      {
+        "slug": "dr-peanut-melhor-sabor"
+      },
+      {
+        "slug": "dr-peanut-qual-tamanho-compensa"
+      },
+      {
+        "slug": "dr-peanut-e-saudavel"
+      },
+      {
+        "slug": "dr-peanut-ou-la-ganexa"
+      }
+    ]
+  },
+  {
+    "id": 1626,
+    "slug": "dr-peanut-ou-growth",
+    "locale": "pt",
+    "title": "Dr. Peanut ou Growth: qual pasta de amendoim escolher (rótulo, proteína e preço por 100 g)",
+    "seoTitle": "Dr. Peanut ou Growth: qual pasta de amendoim escolher",
+    "type": "Comparativo de Suplemento",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "Dr. Peanut ou Growth: a pasta de amendoim de cada loja comparada pelo rótulo, pela proteína e pelo preço por 100 g, do sabor de sobremesa à pasta só de amendoim.",
+    "metaDescription": "DREMCASACOMCECILIA dá 10% OFF na Dr. Peanut. Pasta de amendoim comparada com a Growth pelo rótulo, pela proteína e pelo preço por 100 g.",
+    "publishedAt": "1 de dezembro de 2026",
+    "publishedAtISO": "2026-12-01",
+    "draft": false,
+    "isNew": true,
+    "image": "/images/reviews/dr-peanut/dr-peanut-ou-growth-capa.webp",
+    "imageAlt": "Potes de 600 g e de 250 g da pasta de amendoim Dr. Peanut sabor Avelã, ao lado do painel verde com o logo da marca.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "Depende do que você procura. A Growth vende pasta feita só de amendoim nas versões Integral e Crocante. As duas trazem aviso de que podem conter leite. A Dr. Peanut tem opções saborizadas em potes de 250 g, com 10% OFF usando DREMCASACOMCECILIA."
+        ]
+      },
+      {
+        "heading": "O que muda entre as duas",
+        "paragraphs": [
+          "A diferença que mais pesa é o tipo de pasta: a Dr. Peanut só vende pasta com sabor, e a Growth também tem pasta só de amendoim. Na Dr. Peanut são 12 sabores, em potes de 250 g e de 600 g. Na Growth são 11 pastas: nove sabores em pote de 500 g e duas só de amendoim, a Integral de 1 kg e a Crocante de 500 g. As duas declaram porção de 15 g."
+        ],
+        "comparisonTable": {
+          "headers": [
+            "Ponto",
+            "Dr. Peanut",
+            "Growth"
+          ],
+          "rows": [
+            [
+              "Pasta só de amendoim",
+              "Não vende",
+              "Integral 1 kg e Crocante 500 g"
+            ],
+            [
+              "Potes",
+              "250 g e 600 g",
+              "500 g, e 1 kg na Integral"
+            ],
+            [
+              "Lactose",
+              "\"Contém lactose\" em todos os sabores",
+              "Declarada em oito sabores; não declarada em Integral, Crocante e Brigadeiro"
+            ],
+            [
+              "Adoçante",
+              "Maltitol na composição (no Bueníssimo, antes de xilitol, sucralose e acessulfame de potássio)",
+              "Nenhum em Integral e Crocante; sucralose em nove sabores e acessulfame de potássio em dois"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Beijinho, Brownie e Chocolate Branco existem nas duas marcas. Banana, Brigadeiro, Chocolate com Morango e Chocolate e Coco são só da Growth. Banoffee, Bombom Italiano, Caramelo Salgado e os sabores de avelã e pistache são só da Dr. Peanut, e nem todo sabor dela sai nos dois tamanhos: a ficha de cada um mostra os potes à venda. Para escolher entre os sabores da marca, veja [o melhor sabor da Dr. Peanut](/reviews/dr-peanut-melhor-sabor)."
+        ]
+      },
+      {
+        "heading": "Proteína e açúcar por 100 g",
+        "paragraphs": [
+          "A maior proteína por 100 g está em três pastas da Growth: a Integral, a Crocante e o Brigadeiro, com 24 g. Nos outros sabores as duas marcas ficam perto: a tabela abaixo mostra os da Growth, e os da Dr. Peanut vão de 17 a 20 g.",
+          "No açúcar total, a Dr. Peanut vai de 4,6 a 10 g por 100 g, abaixo da maioria dos sabores da Growth. De açúcar adicionado, a Dr. Peanut declara 0 g em todos os sabores, e a Growth, de 0 a 0,3 g."
+        ],
+        "comparisonTable": {
+          "headers": [
+            "Growth (por 100 g)",
+            "Proteína",
+            "Açúcares totais",
+            "Sódio",
+            "Lactose"
+          ],
+          "rows": [
+            [
+              "Integral, 1 kg",
+              "24 g",
+              "5 g",
+              "6 mg",
+              "não declara"
+            ],
+            [
+              "Crocante, 500 g",
+              "24 g",
+              "4,9 g",
+              "6 mg",
+              "não declara"
+            ],
+            [
+              "Brigadeiro, 500 g",
+              "24 g",
+              "5,1 g",
+              "6 mg",
+              "a ficha não declara"
+            ],
+            [
+              "Cookies, 500 g",
+              "17 g",
+              "11 g",
+              "113 mg",
+              "contém"
+            ],
+            [
+              "Beijinho, 500 g",
+              "17 g",
+              "12 g",
+              "109 mg",
+              "contém"
+            ],
+            [
+              "Chocolate Branco, 500 g",
+              "18 g",
+              "11 g",
+              "116 mg",
+              "contém"
+            ],
+            [
+              "Chocolate com Morango, 500 g",
+              "17 g",
+              "14 g",
+              "112 mg",
+              "contém"
+            ],
+            [
+              "Chocolate e Coco, 500 g",
+              "16 g",
+              "12 g",
+              "111 mg",
+              "contém"
+            ],
+            [
+              "Brownie, 500 g",
+              "17 g",
+              "11 g",
+              "94 mg",
+              "contém"
+            ],
+            [
+              "Chocolate Intenso, 500 g",
+              "18 g",
+              "12 g",
+              "95 mg",
+              "contém"
+            ],
+            [
+              "Banana, 500 g",
+              "17 g",
+              "13 g",
+              "93 mg",
+              "contém"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "No sódio, a distância é maior: os sabores da Dr. Peanut vão de 127 a 326 mg por 100 g, acima de todas as pastas da Growth."
+        ]
+      },
+      {
+        "heading": "Lactose, glúten e adoçantes",
+        "paragraphs": [
+          "A Integral e a Crocante são as duas pastas da Growth sem leite na lista de ingredientes: só têm amendoim torrado. As duas trazem \"pode conter\" soja, leite, amêndoa, avelãs, castanhas e pistache. Quem tem alergia ao leite não encontra garantia na lista: o aviso vale para as duas, e essa conversa é com o médico. Os outros oito sabores da Growth têm leite em pó e soro de leite na lista, e declaram lactose. O Brigadeiro tem leite no aviso de \"pode conter\" e sucralose na lista de ingredientes; a ficha não declara lactose.",
+          "A Dr. Peanut declara \"contém lactose\" em todos os sabores. Nas duas, a ficha diz \"não contém glúten\".",
+          "Em adoçante, as duas pastas só de amendoim da Growth não levam nenhum, e os nove sabores dela levam sucralose. Os sabores da Dr. Peanut levam maltitol na composição, além de xilitol, sucralose e acessulfame de potássio: no Bueníssimo, o maltitol aparece na lista de ingredientes do creme, antes dos edulcorantes citados no fim. Os alergênicos de cada pote estão na embalagem que chegar."
+        ]
+      },
+      {
+        "heading": "Preço por 100 g",
+        "paragraphs": [
+          "Por 100 g, a Growth custa menos que a Dr. Peanut nos potes avulsos comparados, mesmo com o código de 10%. O quadro compara cartão com cartão, o preço que cada loja mostra na vitrine. Na Dr. Peanut, o DREMCASACOMCECILIA vale em todas as formas de pagamento e soma com as promoções do site: cole o código no campo \"Código\" do carrinho, clique em Adicionar e confira o desconto no resumo. O frete fica de fora: o mínimo para frete grátis muda de loja para loja e de região para região, e o carrinho mostra o seu."
+        ],
+        "comparisonTable": {
+          "caption": "Preços do site de cada loja em 01/12/2026, no cartão, sem frete. As colunas com o código tiram 10% do preço exibido. Fora da conta: os kits e combos da Dr. Peanut.",
+          "headers": [
+            "Pote",
+            "Preço no cartão",
+            "Por 100 g",
+            "Com o código, no cartão",
+            "Com o código, por 100 g"
+          ],
+          "rows": [
+            [
+              "Dr. Peanut 250 g",
+              "R$ 25,89",
+              "R$ 10,36",
+              "R$ 23,30",
+              "R$ 9,32"
+            ],
+            [
+              "Dr. Peanut 600 g",
+              "R$ 59,89",
+              "R$ 9,98",
+              "R$ 53,90",
+              "R$ 8,98"
+            ],
+            [
+              "Growth 500 g, sabores e Crocante",
+              "R$ 22,11 a R$ 33,22",
+              "R$ 4,42 a R$ 6,64",
+              "não se aplica",
+              "não se aplica"
+            ],
+            [
+              "Growth 1 kg, Integral",
+              "R$ 36,55",
+              "R$ 3,66",
+              "não se aplica",
+              "não se aplica"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "No Pix, as duas ficam mais baratas e a ordem não muda. Conta nossa: a Dr. Peanut de 600 g, com o código e os 3% do Pix sobre o valor já com o cupom, fica em R$ 52,28, ou R$ 8,71 por 100 g. Na Growth, o preço à vista, por Pix ou boleto, já vem com os 10% que a própria loja desconta: de R$ 3,98 a R$ 5,98 por 100 g nos potes de 500 g e R$ 3,29 no Integral de 1 kg.",
+          "Quem pensa em kit ou combo da Dr. Peanut encontra a conta no [guia de tamanho](/reviews/dr-peanut-qual-tamanho-compensa), que mostra como o preço por 100 g muda entre os potes. As regras do código estão na [página do cupom](/cupons/dr-peanut)."
+        ],
+        "image": {
+          "src": "/images/reviews/dr-peanut/dr-peanut-ou-growth-pote-avela-250g.webp",
+          "alt": "Pote de 250 g da pasta de amendoim Dr. Peanut sabor Avelã",
+          "caption": "Pote de 250 g, sabor Avelã. Imagem: Dr. Peanut.",
+          "aspectRatio": 0.6326,
+          "objectFit": "contain"
+        }
+      },
+      {
+        "heading": "Qual escolher em cada caso",
+        "paragraphs": [
+          "Não há vencedora geral. Cada pasta atende a um uso."
+        ],
+        "bullets": [
+          "**Pasta só de amendoim, sem adoçante na lista:** Growth, a Integral de 1 kg ou a Crocante de 500 g. A Dr. Peanut não vende pasta assim. Para alergia ao leite, o aviso de \"pode conter\" vale para as duas, e a decisão é do médico.",
+          "**Sabor de sobremesa em pote pequeno, para testar:** Dr. Peanut, no de 250 g, com o mesmo preço em todos os sabores e 10% OFF no código DREMCASACOMCECILIA. A Growth não tem pote de 250 g.",
+          "**Sabor que só uma das duas tem:** Dr. Peanut para Banoffee, Caramelo Salgado e Bombom Italiano. Growth para Banana, Chocolate com Morango, Chocolate e Coco e Brigadeiro.",
+          "**Mais proteína por 100 g:** Growth, na Integral, na Crocante e no Brigadeiro. Nos outros sabores, as duas marcas ficam na mesma faixa.",
+          "**Menor preço por 100 g:** Growth, nos potes avulsos comparados, no cartão ou no Pix; a Integral de 1 kg tem o menor. Na Dr. Peanut, o menor é o pote de 600 g com o código, a R$ 8,98 por 100 g."
+        ],
+        "postParagraphs": [
+          "Quanto comer por dia e se a pasta cabe numa dieta é pergunta para nutricionista ou médico."
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Qual é o cupom da Dr. Peanut? DREMCASACOMCECILIA dá 10% OFF em todo o site, em todas as formas de pagamento, e soma com as promoções. Cole o código no campo \"Código\" do carrinho e clique em Adicionar.",
+          "Qual pasta de amendoim tem mais proteína por 100 g? Growth Integral, Crocante e Brigadeiro, com 24 g cada. Nenhum sabor da Dr. Peanut passa de 20 g. Os números de cada pasta estão no capítulo de proteína.",
+          "Qual pasta de amendoim não tem adoçante na lista de ingredientes? Growth Integral de 1 kg e Crocante de 500 g. Todos os outros sabores das duas marcas levam adoçante.",
+          "A Dr. Peanut tem pasta só de amendoim? Não. Todas as pastas da marca têm sabor, em potes de 250 g e de 600 g."
+        ]
+      }
+    ],
+    "pros": [],
+    "cons": [],
+    "decision": {
+      "takeIf": [
+        "Leve a Dr. Peanut se quer sabor de sobremesa no pote de 250 g, com o mesmo preço em todos os sabores e o DREMCASACOMCECILIA, com 10% OFF.",
+        "Leve a Growth se quer pasta só de amendoim, sem adoçante na lista, ou se o menor preço por 100 g decide a compra."
+      ],
+      "skipIf": [
+        "Passe na Dr. Peanut se procura pasta só de amendoim ou sem lactose declarada: todos os sabores dela levam adoçante e declaram lactose.",
+        "Passe na Growth se quer um pote de 250 g para testar ou um sabor que só a Dr. Peanut tem, como Banoffee, Caramelo Salgado e Bombom Italiano."
+      ]
+    },
+    "coupon": "DREMCASACOMCECILIA",
+    "affiliate": "dr-peanut",
+    "editorialNote": "Podemos receber comissão pela Dr. Peanut. A Growth não é parceira. Ninguém da equipe usou os produtos.",
+    "relatedArticles": [
+      {
+        "slug": "dr-peanut-melhor-sabor"
+      },
+      {
+        "slug": "dr-peanut-qual-tamanho-compensa"
+      },
+      {
+        "slug": "dr-peanut-ou-la-ganexa"
+      },
+      {
+        "slug": "cupom-dr-peanut-como-usar"
+      }
+    ]
+  },
+  {
+    "id": 1627,
+    "slug": "barra-de-proteina-black-skull-whey-bar",
+    "locale": "pt",
+    "title": "Whey Bar Gourmet Zero Black Skull: lactose, açúcar, sabores e preço por barra",
+    "seoTitle": "Whey Bar Gourmet Zero Black Skull: sabores, tabela e preço",
+    "type": "Guia de Escolha",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "Whey Bar Gourmet Zero da Black Skull: a caixa de 12 barras de 45 g, o que o rótulo declara sobre lactose, glúten e açúcar, os sabores à venda e o preço por barra.",
+    "metaDescription": "Com o código CECILIA10, 10% OFF na Black Skull. Whey Bar Gourmet Zero: 12 g de proteína, açúcar pela tabela, sabores e preço por barra.",
+    "publishedAt": "1 de dezembro de 2026",
+    "publishedAtISO": "2026-12-01",
+    "draft": false,
+    "isNew": true,
+    "image": "/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-capa.webp",
+    "imageAlt": "Caixa aberta da Whey Bar Gourmet Zero sabor chocolate e uma barra sabor cocada, da Black Skull, ao lado do painel verde com o logo da marca.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "decision": {
+      "takeIf": [
+        "Leve se você quer uma barra de 45 g com 12 g de proteína, aceita a lactose declarada e compra a caixa de 12.",
+        "Leve se a conta que você faz é a do açúcar adicionado, que a tabela declara em 0 g."
+      ],
+      "skipIf": [
+        "Passe se precisa de barra sem lactose ou sem soja, porque o rótulo declara as duas.",
+        "Passe se quer comprar uma unidade só, porque a Black Skull não vende barra avulsa."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "Veja a Whey Bar Gourmet Zero na Black Skull e aplique o cupom CECILIA10 no carrinho.",
+      "label": "Ir para a Black Skull",
+      "url": "https://www.blackskullusa.com.br/",
+      "sponsored": true
+    },
+    "coupon": "CECILIA10",
+    "affiliate": "black-skull",
+    "editorialNote": "Podemos receber comissão pelo CECILIA10. Ninguém da equipe provou as barras.",
+    "relatedArticles": [
+      {
+        "slug": "barra-de-proteina-qual-escolher"
+      },
+      {
+        "slug": "whey-black-skull-qual-escolher"
+      },
+      {
+        "slug": "black-skull-e-boa"
+      },
+      {
+        "slug": "black-skull-mercado-livre-ou-site"
+      },
+      {
+        "slug": "cupom-black-skull-como-usar"
+      },
+      {
+        "slug": "black-friday-black-skull"
+      }
+    ],
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "Cada barra de 45 g da Whey Bar Gourmet Zero tem 12 g de proteína, 4,2 g de açúcares totais e 0 g de açúcares adicionados. O rótulo declara lactose e derivados de leite e soja. A loja vende a caixa com 12 barras. Com o código CECILIA10, 10% OFF em todo o site."
+        ]
+      },
+      {
+        "heading": "Lactose, glúten e alergênicos: o que o rótulo declara",
+        "paragraphs": [
+          "A Gourmet Zero contém lactose, e a página do produto repete a declaração na lista de alergênicos. Restrição alimentar ou médica, de lactose ou de açúcar, é conversa com o nutricionista antes da compra.",
+          "Os outros alergênicos vêm no mesmo aviso. A loja informa: a barra contém derivados de soja e de leite. Sobre glúten, a declaração é “não contém glúten”, e o mesmo aviso diz que a barra pode conter trigo, centeio, cevada e aveia. Leia as duas frases juntas: quem evita esses cereais confere a embalagem antes de comprar. A lista de traços inclui ainda amendoim, ovos, amêndoa, avelã, castanhas, nozes, pecãs, pistache, pinoli, látex natural, crustáceos e peixes.",
+          "O modo de consumo do rótulo indica a barra para adultos acima de 19 anos. Depois de retirar o lacre interno da caixa, o prazo é de até 30 dias."
+        ]
+      },
+      {
+        "heading": "Whey bar Black Skull tem açúcar?",
+        "paragraphs": [
+          "Tem: a tabela traz 4,2 g de açúcares totais por barra e 0 g de açúcares adicionados. A página diz “zero adição de açúcares”, e esse é o número do adicionado; para quem conta açúcar, o que vale é o total. Os ingredientes trazem três edulcorantes: maltitol, eritritol e sorbitol."
+        ]
+      },
+      {
+        "heading": "Tabela nutricional de uma barra de 45 g",
+        "paragraphs": [
+          "A tabela é uma só para os sete sabores: trocar de sabor não muda proteína, açúcar nem caloria. A porção é a barra inteira, de 45 g, então não há conta a fazer. A fibra aparece com dois números na loja: a tabela do rótulo traz 5 g por barra, e o texto da página do produto diz 1,1 g. Aqui vale a tabela; confira a embalagem que chegar."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-tabela.webp",
+            "alt": "Tabela nutricional da Whey Bar Gourmet Zero: porção de 45 g, 187 kcal, 12 g de proteína, 4,2 g de açúcares totais e 0 g de adicionados.",
+            "caption": "Tabela nutricional de uma barra de 45 g, igual nos sete sabores. Imagem: Black Skull.",
+            "objectFit": "contain",
+            "aspectRatio": 1.0224
+          }
+        ],
+        "comparisonTable": {
+          "caption": "Por porção de 45 g, uma barra. Tabela do rótulo, igual nos sete sabores.",
+          "headers": [
+            "Item",
+            "Por 45 g",
+            "% VD"
+          ],
+          "rows": [
+            [
+              "Valor energético",
+              "187 kcal",
+              "9%"
+            ],
+            [
+              "Carboidratos",
+              "16 g",
+              "5%"
+            ],
+            [
+              "Açúcares totais",
+              "4,2 g",
+              "—"
+            ],
+            [
+              "Açúcares adicionados",
+              "0 g",
+              "0%"
+            ],
+            [
+              "Proteínas",
+              "12 g",
+              "24%"
+            ],
+            [
+              "Gorduras totais",
+              "10 g",
+              "15%"
+            ],
+            [
+              "Gorduras saturadas",
+              "6 g",
+              "32%"
+            ],
+            [
+              "Gorduras trans",
+              "0 g",
+              "0%"
+            ],
+            [
+              "Fibras alimentares",
+              "5 g",
+              "20%"
+            ],
+            [
+              "Sódio",
+              "130 mg",
+              "7%"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Os sete sabores",
+        "paragraphs": [
+          "A Gourmet Zero tem sete sabores: café, chocolate, chocolate branco, cocada, cookies e cream, morango e pistache. A tabela nutricional é a mesma nos sete.",
+          "A outra barra da marca, a Whey Bar Gourmet com colostro, fica fora deste guia: a loja não traz a tabela nutricional dela entre as imagens do produto."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-caixa-pistache.webp",
+            "alt": "Caixa aberta com 12 barras Whey Bar Gourmet Zero sabor pistache, da Black Skull.",
+            "caption": "Caixa com 12 barras do mesmo sabor. Imagem: Black Skull.",
+            "objectFit": "contain",
+            "aspectRatio": 0.8166
+          },
+          {
+            "src": "/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-barra-morango.webp",
+            "alt": "Embalagem de uma barra Whey Bar Gourmet Zero sabor morango, de 45 g.",
+            "caption": "Barra de 45 g, sabor morango. Imagem: Black Skull.",
+            "objectFit": "contain",
+            "aspectRatio": 2.9241
+          }
+        ]
+      },
+      {
+        "heading": "Quanto sai a barra, e quanto cai com o código",
+        "paragraphs": [
+          "A Black Skull não vende barra avulsa, então o preço da barra é sempre o da caixa dividido por 12. Conta nossa: a caixa dividida pelas 12 barras, e cada barra pelos 12 g de proteína da tabela."
+        ],
+        "comparisonTable": {
+          "caption": "Preço de venda da caixa no site em 01/12. A linha do código é a nossa conta de 10% sobre esse preço, não um valor visto no carrinho.",
+          "headers": [
+            "Preço",
+            "Caixa de 12",
+            "Por barra",
+            "Por grama de proteína"
+          ],
+          "rows": [
+            [
+              "Preço do site",
+              "R$ 79,90",
+              "R$ 6,66",
+              "R$ 0,55"
+            ],
+            [
+              "Com o código CECILIA10",
+              "R$ 71,91",
+              "R$ 5,99",
+              "R$ 0,50"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "O CECILIA10 dá 10% OFF no site da Black Skull, em todas as formas de pagamento. Ele vai no campo “Cupom de Desconto” da sacola, antes de fechar o pedido. As regras do código estão na página do [cupom Black Skull](/cupons/black-skull)."
+        ],
+        "links": [
+          {
+            "label": "Ver a Whey Bar Gourmet Zero na Black Skull",
+            "href": "https://www.blackskullusa.com.br/barra-de-proteina-whey-bar-gourmet-zero-caixa-12-unidades/p",
+            "sponsored": true
+          }
+        ]
+      },
+      {
+        "heading": "Para quem a Gourmet Zero serve, e para quem não serve",
+        "paragraphs": [
+          "A caixa vem com 12 barras do mesmo sabor. No site da Black Skull, a Gourmet Zero é vendida em caixa fechada. Ela serve para quem quer uma barra com 12 g de proteína, com o açúcar adicionado zerado na tabela, e leva a caixa inteira. Não serve para quem quer provar uma unidade antes: são 12 barras de um sabor só por compra.",
+          "Para comparar com barras de outras lojas, com preço por grama de proteína, veja [barra de proteína: qual escolher](/reviews/barra-de-proteina-qual-escolher). Quem busca o whey em pó da mesma marca encontra o comparativo em [whey Black Skull: qual escolher](/reviews/whey-black-skull-qual-escolher)."
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Qual é o cupom da Black Skull? É o CECILIA10, com 10% OFF no site da Black Skull, em todas as formas de pagamento. A conta com o código está na tabela do capítulo de preço.",
+          "A whey bar Black Skull é zero lactose? Não: o rótulo da Gourmet Zero declara que a barra contém lactose. O capítulo de lactose traz as outras declarações.",
+          "A whey bar Black Skull tem glúten? O rótulo declara “não contém glúten” e, no mesmo aviso, que a barra pode conter trigo, centeio, cevada e aveia.",
+          "Quantas barras vêm na caixa? Doze, de 45 g cada. A Black Skull não vende barra avulsa.",
+          "A Black Skull tem brownie na barra? Só na linha com colostro, que este guia não cobre. Entre os sete sabores da Gourmet Zero não há brownie."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1628,
+    "slug": "bcaa-black-skull-qual-escolher",
+    "locale": "pt",
+    "title": "BCAA 2400 ou 9EAA Black Skull: aminoácidos, tabela e preço por porção",
+    "seoTitle": "BCAA 2400 ou 9EAA Black Skull: tabela e preço por porção",
+    "type": "Guia de Escolha",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "O BCAA 2400 em tabletes e o 9EAA em pó da Black Skull, lado a lado: os aminoácidos que cada rótulo declara, como tomar, os avisos da loja e o preço por porção.",
+    "metaDescription": "Com o código CECILIA10, 10% OFF na Black Skull. BCAA 2400 em tabletes e 9EAA em pó: os aminoácidos de cada rótulo e o preço por porção.",
+    "publishedAt": "1 de dezembro de 2026",
+    "publishedAtISO": "2026-12-01",
+    "draft": false,
+    "isNew": true,
+    "image": "/images/reviews/black-skull/bcaa-black-skull-qual-escolher-capa.webp",
+    "imageAlt": "Pote de BCAA 2400 com 100 tabletes e pote de 9EAA de 300 g sabor limão, da Black Skull, ao lado do painel verde com o logo da marca.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "decision": {
+      "takeIf": [
+        "Leve o BCAA 2400 se você quer só leucina, isoleucina e valina, em tablete, sem preparar bebida.",
+        "Leve o 9EAA se a lista que você procura são os nove aminoácidos essenciais, em pó, num dosador de 5 g."
+      ],
+      "skipIf": [
+        "Passe no 9EAA se você quer só os três de cadeia ramificada: no 9EAA, eles vêm junto com outros seis.",
+        "Passe no BCAA se a sua busca é pela lista dos nove essenciais: o tablete não traz os outros seis."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "Veja o BCAA 2400 e o 9EAA na Black Skull e aplique o cupom CECILIA10 no carrinho.",
+      "label": "Ir para a Black Skull",
+      "url": "https://www.blackskullusa.com.br/",
+      "sponsored": true
+    },
+    "coupon": "CECILIA10",
+    "affiliate": "black-skull",
+    "editorialNote": "Podemos receber comissão pelo cupom CECILIA10. Ninguém da equipe usou os produtos.",
+    "relatedArticles": [
+      {
+        "slug": "glutamina-qual-escolher-black-skull-max-probiotica"
+      },
+      {
+        "slug": "creatina-black-skull-qual-escolher"
+      },
+      {
+        "slug": "whey-black-skull-qual-escolher"
+      },
+      {
+        "slug": "bcaa-max-titanium-qual-escolher"
+      }
+    ],
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "O BCAA 2400 tem leucina, isoleucina e valina em 4 tabletes. O 9EAA reúne esses três e outros seis aminoácidos em uma porção de 5 g de pó. Somando só os três que ambos têm, são 2.400 mg no BCAA e 2.000 mg no 9EAA. Com o código CECILIA10, 10% OFF em todo o site."
+        ]
+      },
+      {
+        "heading": "Dois produtos, duas listas",
+        "paragraphs": [
+          "O 9EAA não é BCAA. O BCAA 2400 declara três aminoácidos de cadeia ramificada: leucina, isoleucina e valina. O 9EAA declara esses três e mais seis, os nove aminoácidos essenciais."
+        ],
+        "comparisonTable": {
+          "caption": "Quantidades por porção, da tabela nutricional de cada produto.",
+          "headers": [
+            "Aminoácido",
+            "BCAA 2400 (porção de 4 tabletes)",
+            "9EAA (porção de 5 g)"
+          ],
+          "rows": [
+            [
+              "Leucina",
+              "1.200 mg",
+              "1.000 mg"
+            ],
+            [
+              "Isoleucina",
+              "600 mg",
+              "500 mg"
+            ],
+            [
+              "Valina",
+              "600 mg",
+              "500 mg"
+            ],
+            [
+              "Lisina",
+              "não tem",
+              "315 mg"
+            ],
+            [
+              "Fenilalanina",
+              "não tem",
+              "265 mg"
+            ],
+            [
+              "Histidina",
+              "não tem",
+              "250 mg"
+            ],
+            [
+              "Triptofano",
+              "não tem",
+              "250 mg"
+            ],
+            [
+              "Treonina",
+              "não tem",
+              "200 mg"
+            ],
+            [
+              "Metionina",
+              "não tem",
+              "200 mg"
+            ],
+            [
+              "Total declarado",
+              "2.400 mg",
+              "3.480 mg"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Somando só os três de cadeia ramificada, a porção do BCAA 2400 traz mais: 2.400 mg, contra 2.000 mg na porção do 9EAA.",
+          "A Black Skull não vende hoje BCAA em pó nem pote de 30 tabletes. O BCAA do site é o 2400 de 100 tabletes. Glutamina é outro aminoácido e tem [guia próprio](/reviews/glutamina-qual-escolher-black-skull-max-probiotica)."
+        ]
+      },
+      {
+        "heading": "BCAA 2400 de 100 tabletes: três aminoácidos, sem preparo",
+        "paragraphs": [
+          "Serve para quem quer só leucina, isoleucina e valina, em tablete, sem preparar bebida. Passe se você procura os nove essenciais: o tablete não traz os outros seis.",
+          "O [BCAA 2400](https://www.blackskullusa.com.br/bcaa-2400--aminoacidos--100-tablets/p) tem porção de 4 tabletes (4,8 g), e o pote de 100 tabletes rende 25 porções. A tabela declara 0 kcal, 0 g de carboidrato, 0 g de proteína e 0 g de gordura por porção.",
+          "Além dos três aminoácidos, a lista de ingredientes traz celulose, PVP, dióxido de silício, HPMC e triacetina. A página do produto diz que ele não contém glúten."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/black-skull/bcaa-black-skull-qual-escolher-tabela-bcaa-2400.webp",
+            "alt": "Tabela nutricional do BCAA 2400: porção de 4,8 g (4 tabletes), com 1.200 mg de leucina, 600 mg de valina e 600 mg de isoleucina.",
+            "caption": "Tabela nutricional do BCAA 2400, porção de 4 tabletes. Imagem: Black Skull.",
+            "objectFit": "contain",
+            "aspectRatio": 0.948
+          }
+        ]
+      },
+      {
+        "heading": "9EAA de 300 g: nove aminoácidos em pó",
+        "paragraphs": [
+          "Serve para quem quer os nove aminoácidos essenciais e não se importa de preparar a bebida. Passe se você quer só os três de cadeia ramificada: no 9EAA, eles vêm em quantidade menor e junto com outros seis.",
+          "O [9EAA](https://www.blackskullusa.com.br/9eaa-black-skull/p) tem porção de 5 g (1 dosador), e o pote de 300 g rende 60 porções. A porção tem 2 kcal e 0,6 g de carboidrato; açúcares, proteína e gordura aparecem zerados.",
+          "Olhe os ingredientes antes de comprar: além dos aminoácidos, o pó leva maltodextrina, sucralose, clorofila e aromatizantes. A página do produto diz que ele não contém lactose nem glúten, e a lista não traz cafeína. O único sabor é limão."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/black-skull/bcaa-black-skull-qual-escolher-tabela-9eaa.webp",
+            "alt": "Tabela nutricional do 9EAA: porção de 5 g (1 dosador), com os nove aminoácidos essenciais.",
+            "caption": "Tabela nutricional do 9EAA, porção de 5 g. Imagem: Black Skull.",
+            "objectFit": "contain",
+            "aspectRatio": 0.7301
+          }
+        ]
+      },
+      {
+        "heading": "Como tomar e até quando consumir",
+        "paragraphs": [
+          "A loja informa: o BCAA 2400 é tomado em 4 tabletes, uma vez ao dia, com água; o 9EAA, em 1 dosador (5 g) dissolvido em 150 mL de água gelada.",
+          "Conta nossa: com uma porção por dia, o pote do BCAA dura 25 dias, e o do 9EAA, 60. Depois de aberto, o BCAA deve ser consumido em até 30 dias, guardado em local seco e ao abrigo da luz. O pote de 9EAA rende 60 porções, e a marca recomenda consumir o produto em até 60 dias após retirar o lacre.",
+          "Os dois trazem a mesma recomendação: são para adultos acima de 19 anos e devem ser consumidos com orientação de profissional de saúde. Quem tem condição de saúde ou já toma outros suplementos acerta a quantidade com médico ou nutricionista."
+        ]
+      },
+      {
+        "heading": "Preço por porção e a conta com o código",
+        "comparisonTable": {
+          "caption": "Preços de venda do site em 01/12, sem cupom e sem frete. R$ por porção = preço ÷ porções do rótulo. A coluna “Com CECILIA10” é a conta de 10% sobre o preço do site.",
+          "headers": [
+            "Produto",
+            "Porção do rótulo",
+            "Porções",
+            "Preço do site",
+            "R$ por porção",
+            "Com CECILIA10"
+          ],
+          "rows": [
+            [
+              "BCAA 2400, 100 tabletes",
+              "4 tabletes (4,8 g)",
+              "25",
+              "R$ 39,90",
+              "R$ 1,60",
+              "R$ 35,91, a R$ 1,44 por porção"
+            ],
+            [
+              "9EAA, 300 g",
+              "1 dosador (5 g)",
+              "60",
+              "R$ 99,90",
+              "R$ 1,67",
+              "R$ 89,91, a R$ 1,50 por porção"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "O CECILIA10 dá 10% OFF em todo o site, em todas as formas de pagamento. Digite o código no campo “Cupom de Desconto” da sacola e clique em Adicionar; o valor final é o que aparece no resumo do pedido. As outras regras, como a do frete grátis, estão na [página do cupom Black Skull](/cupons/black-skull)."
+        ]
+      },
+      {
+        "heading": "Qual escolher",
+        "emphasis": "BCAA e 9EAA não são a mesma lista. Escolha pela tabela do rótulo, e só depois pelo preço da porção.",
+        "paragraphs": [
+          "Quem quer só os três de cadeia ramificada, em tablete e sem preparar bebida, fica com o BCAA 2400. Quem quer os nove essenciais, em pó, fica com o 9EAA. O preço de cada porção, com e sem o código, está na tabela acima."
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "BCAA Black Skull para que serve? Para quem quer leucina, isoleucina e valina em tablete, sem preparar bebida. O rótulo declara só esses três aminoácidos; as quantidades estão na primeira tabela.",
+          "9EAA é BCAA? Não. O 9EAA declara nove aminoácidos essenciais, e os três do BCAA são parte deles; a comparação está na primeira tabela.",
+          "Quanto tomar de BCAA? O rótulo traz a porção de 4 tabletes, uma vez ao dia, com água. Os avisos estão na seção “Como tomar e até quando consumir”.",
+          "BCAA engorda? A tabela do BCAA 2400 declara 0 kcal por porção de 4 tabletes.",
+          "9EAA tem cafeína? A lista de ingredientes não traz cafeína.",
+          "Qual é o cupom da Black Skull? É o CECILIA10, com 10% OFF em todo o site e em todas as formas de pagamento."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1629,
+    "slug": "thermo-flame-black-skull-e-bom",
+    "locale": "pt",
+    "title": "Thermo Flame Black Skull: 60 ou 120 tabletes, cafeína por porção e preço por porção",
+    "seoTitle": "Thermo Flame Black Skull: cafeína por porção e preço",
+    "type": "Guia de Escolha",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "O Thermo Flame declara 360 mg de cafeína em cada porção de 2 tabletes, nos potes de 60 e de 120. Veja a conta por tablete, o preço por porção e os avisos da página.",
+    "metaDescription": "Com o código CECILIA10, 10% OFF na Black Skull. O Thermo Flame declara 360 mg de cafeína por porção de 2 tabletes, nos potes de 60 e de 120.",
+    "publishedAt": "1 de dezembro de 2026",
+    "publishedAtISO": "2026-12-01",
+    "draft": false,
+    "isNew": true,
+    "image": "/images/reviews/black-skull/thermo-flame-black-skull-e-bom-capa.webp",
+    "imageAlt": "Potes de 60 e de 120 tabletes do termogênico Thermo Flame, da Black Skull, ao lado do painel verde com o logo da marca.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "decision": {
+      "takeIf": [
+        "Leve o pote de 120 tabletes se você quer a menor conta por porção da linha.",
+        "Leve o pote de 60 tabletes se quer o menor valor na compra avulsa."
+      ],
+      "skipIf": [
+        "Passe no Thermo Flame se os 360 mg por porção já são mais do que você quer tomar: a porção do rótulo não muda com o tamanho do pote.",
+        "Passe no kit se um pote já cobre a sua rotina: o kit reúne três potes de 60 tabletes."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "Digite CECILIA10 no carrinho: 10% OFF em todo o site, em todas as formas de pagamento.",
+      "label": "Ir para a Black Skull",
+      "url": "https://www.blackskullusa.com.br/",
+      "sponsored": true
+    },
+    "coupon": "CECILIA10",
+    "affiliate": "black-skull",
+    "editorialNote": "Podemos receber comissão pelo cupom CECILIA10. Ninguém da equipe usou os produtos.",
+    "relatedArticles": [
+      {
+        "slug": "black-skull-mercado-livre-ou-site"
+      },
+      {
+        "slug": "termogenico-max-titanium-qual-escolher"
+      },
+      {
+        "slug": "pre-treino-black-skull-bope-ou-bone-crusher"
+      }
+    ],
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "O Thermo Flame da Black Skull vem em pote de 60 ou de 120 tabletes, e o rótulo declara 360 mg de cafeína em cada porção de 2 tabletes, nos dois. O que muda entre eles é o preço por porção, menor no pote de 120. Com o código CECILIA10, são 10% OFF em todo o site."
+        ]
+      },
+      {
+        "heading": "Avisos antes dos números",
+        "paragraphs": [
+          "A loja informa: o Thermo Flame é para maiores de 19 anos e pede consulta a um profissional de saúde antes do uso. A página diz ainda que ele não contém lactose nem glúten e que, depois de aberto o lacre interno, o pote deve ser consumido em até 30 dias, guardado em local seco e ao abrigo da luz.",
+          "As fotos da loja mostram a frente do pote e a tabela nutricional, sem o verso. Leia as advertências no rótulo do pote que chegar."
+        ]
+      },
+      {
+        "heading": "Porção de 2 tabletes e a conta por tablete",
+        "paragraphs": [
+          "A tabela nutricional declara 360 mg de cafeína em 2 tabletes, nos dois potes. Conta nossa: isso equivale a 180 mg por tablete, a quantidade que a página indica no modo de consumo diário, de 1 tablete ao dia. Para atletas, a página fala em 1 tablete duas vezes ao dia, uma hora antes do treino, o que soma no dia os 360 mg da porção do rótulo.",
+          "Pelo rótulo, a porção de 2 tabletes pesa 1,6 g e tem zero de calorias, carboidratos, açúcares, proteínas, gorduras, fibras e sódio.",
+          "Como referência, a EFSA, a autoridade europeia de segurança alimentar, concluiu em parecer de 2015 que doses únicas de até 200 mg e um total de até 400 mg de cafeína por dia, distribuídos ao longo do dia, não levantam preocupação de segurança para adultos saudáveis. Para gestantes, a EFSA fala em até 200 mg por dia, somando todas as fontes.",
+          "O próximo aviso é nosso e não está no rótulo: o Thermo Flame não é para quem tem sensibilidade à cafeína nem para quem toma outros estimulantes. Café e outros produtos com cafeína somam ao total do dia."
+        ]
+      },
+      {
+        "heading": "Os dois potes lado a lado",
+        "images": [
+          {
+            "src": "/images/reviews/black-skull/thermo-flame-black-skull-e-bom-tabela-60-tabletes.webp",
+            "alt": "Tabela nutricional do Thermo Flame de 60 tabletes: porção de 1,6 g (2 tabletes), 30 porções e 360 mg de cafeína.",
+            "caption": "Tabela nutricional do pote de 60 tabletes. Imagem: Black Skull.",
+            "objectFit": "contain",
+            "aspectRatio": 1.0871
+          },
+          {
+            "src": "/images/reviews/black-skull/thermo-flame-black-skull-e-bom-tabela-120-tabletes.webp",
+            "alt": "Tabela nutricional do Thermo Flame de 120 tabletes: porção de 1,6 g (2 tabletes), 60 porções e 360 mg de cafeína.",
+            "caption": "Tabela nutricional do pote de 120 tabletes. Imagem: Black Skull.",
+            "objectFit": "contain",
+            "aspectRatio": 1.0871
+          }
+        ],
+        "comparisonTable": {
+          "caption": "Preços do site em 01/12, sem frete. Por porção e por tablete: o preço dividido pelas porções e pelos tabletes do rótulo.",
+          "headers": [
+            "Item",
+            "Pote de 60 tabletes",
+            "Pote de 120 tabletes"
+          ],
+          "rows": [
+            [
+              "Tabletes",
+              "60",
+              "120"
+            ],
+            [
+              "Porções de 2 tabletes",
+              "30",
+              "60"
+            ],
+            [
+              "Cafeína por porção",
+              "360 mg",
+              "360 mg"
+            ],
+            [
+              "Cafeína por tablete",
+              "180 mg",
+              "180 mg"
+            ],
+            [
+              "Calorias por porção",
+              "zero",
+              "zero"
+            ],
+            [
+              "Preço de venda",
+              "R$ 34,90",
+              "R$ 39,90"
+            ],
+            [
+              "Preço por porção",
+              "R$ 1,16",
+              "R$ 0,67"
+            ],
+            [
+              "Preço por tablete",
+              "R$ 0,58",
+              "R$ 0,33"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Por porção, o pote de 120 sai mais barato que o de 60. O de 60 custa menos na compra avulsa."
+        ],
+        "links": [
+          {
+            "label": "Ver o pote de 60 tabletes na Black Skull",
+            "href": "https://www.blackskullusa.com.br/termogenico-thermo-flame--60-tabletes/p",
+            "sponsored": true
+          },
+          {
+            "label": "Ver o pote de 120 tabletes na Black Skull",
+            "href": "https://www.blackskullusa.com.br/termogenico-thermo-flame--120-tabletes/p",
+            "sponsored": true
+          }
+        ]
+      },
+      {
+        "heading": "Kit de três potes",
+        "paragraphs": [
+          "O kit reúne três potes de 60 tabletes, com 90 porções no total. Ele custa R$ 68,12, o que dá R$ 0,76 por porção e R$ 0,38 por tablete. Por porção, fica entre o pote de 60 e o de 120."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/black-skull/thermo-flame-black-skull-e-bom-kit-3-potes.webp",
+            "alt": "Kit com três potes de 60 tabletes do Thermo Flame, da Black Skull.",
+            "caption": "Kit de três potes, cada um com 60 tabletes. Imagem: Black Skull.",
+            "objectFit": "contain",
+            "aspectRatio": 1.2655
+          }
+        ],
+        "links": [
+          {
+            "label": "Ver o kit de três potes na Black Skull",
+            "href": "https://www.blackskullusa.com.br/termogenico-thermo-flame-60-caps-kit-c-3-unid/p",
+            "sponsored": true
+          }
+        ]
+      },
+      {
+        "heading": "Preço com o código CECILIA10",
+        "paragraphs": [
+          "O CECILIA10 dá 10% OFF em todo o site, em todas as formas de pagamento. Pela nossa conta, sobre os preços acima: o pote de 60 sai a R$ 31,41, ou R$ 1,05 por porção; o de 120, a R$ 35,91, ou R$ 0,60 por porção; e o kit, a R$ 61,31, ou R$ 0,68 por porção. É conta feita sobre o preço da loja, não um carrinho testado.",
+          "Para usar, digite CECILIA10 no campo “Cupom de Desconto” da sacola do site oficial e clique em Adicionar. As regras do cupom estão na [página da Black Skull](/cupons/black-skull)."
+        ]
+      },
+      {
+        "heading": "Qual pote escolher",
+        "paragraphs": [
+          "Quem quer a menor conta por porção pega o pote de 120. Quem quer comprar menos de uma vez fica com o de 60. O kit só faz sentido para quem já sabe que vai usar três potes.",
+          "A um tablete por dia, os potes renderiam 60 e 120 dias. A página da Black Skull recomenda consumir o produto em até 30 dias após retirar o lacre. Confira esse prazo na embalagem antes de escolher o tamanho.",
+          "Para comparar o preço com o Mercado Livre, veja [Black Skull no Mercado Livre ou no site](/reviews/black-skull-mercado-livre-ou-site). Quem quer ver a cafeína por porção de outra marca encontra a mesma conta no guia dos [termogênicos da Max Titanium](/reviews/termogenico-max-titanium-qual-escolher)."
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Thermo Flame tem quantos mg de cafeína? O rótulo declara 360 mg por porção de 2 tabletes, nos dois potes; a conta por tablete está no capítulo da porção.",
+          "Thermo Flame emagrece? Este guia não trata de emagrecimento: mostra só o que o rótulo declara. Dúvida sobre peso é conversa com médico ou nutricionista.",
+          "Thermo Flame tem efeitos colaterais? A tabela do rótulo traz só a composição e não lista efeitos. Os avisos da página abrem o guia, e o nosso, sobre sensibilidade à cafeína, está no capítulo da porção. As advertências do verso não aparecem nas fotos da loja: leia-as no rótulo do pote que chegar.",
+          "Thermo Flame tem sabor? Não: a página do produto diz que é sem sabor.",
+          "Qual é o cupom da Black Skull? O cupom da nossa parceria é o CECILIA10, com 10% OFF em todo o site oficial, em todas as formas de pagamento."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1630,
+    "slug": "adaptogen-ou-max-titanium",
+    "locale": "pt",
+    "title": "Adaptogen ou Max Titanium: whey gourmet, proteína mais barata e creatina por grama",
+    "seoTitle": "Adaptogen ou Max Titanium: whey gourmet e proteína barata",
+    "type": "Comparativo de Suplemento",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "Tasty Whey 3W e Tasty Iso, da Adaptogen, e quatro wheys e a creatina da Max Titanium: sabores, lactose, preço por 100 g de proteína e por grama de creatina.",
+    "metaDescription": "MAX10EMCASACOMCECILIA dá até 10% OFF na Max Titanium; CECILIA, 10% OFF na Adaptogen. Whey e creatina pelo rótulo e pelo preço.",
+    "publishedAt": "1 de dezembro de 2026",
+    "publishedAtISO": "2026-12-01",
+    "draft": false,
+    "isNew": true,
+    "image": "/images/reviews/adaptogen/adaptogen-ou-max-titanium-capa.webp",
+    "imageAlt": "À esquerda, com o logo da Adaptogen: pote do Tasty Whey 3W de 900 g e pote preto de creatina da marca. À direita, com o logo da Max Titanium: pote do Iso Whey de 900 g sabor baunilha e pote da Creatina Creapure de 250 g.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "O Tasty Whey 3W da Adaptogen tem 23 sabores. A Max Titanium teve o menor custo por 100 g de proteína nos produtos comparados, e o 100% Whey Refil foi o mais barato nessa conta. Na Adaptogen, o CECILIA dá 10% OFF; na Max, o MAX10EMCASACOMCECILIA dá até 10% OFF."
+        ]
+      },
+      {
+        "heading": "O que este guia compara",
+        "paragraphs": [
+          "Este guia compara o Tasty Whey 3W e o Tasty Iso, da Adaptogen, com quatro wheys da Max: 100% Whey, Whey Pro, Top Whey 3W + Sabor e IsoWhey. Na creatina, a Platinum Series da Adaptogen fica ao lado dos potes de 300 g, 500 g e 1 kg da Max e do Creapure de 250 g. O código de cada loja está no capítulo dela."
+        ]
+      },
+      {
+        "heading": "Adaptogen: 23 sabores no Tasty Whey 3W e sete no Tasty Iso",
+        "paragraphs": [
+          "Quem enjoa do shake antes de o pote acabar tem por onde trocar na Adaptogen. A loja informa: o Tasty Whey 3W Gourmet vem em 23 sabores, e o Tasty Iso, em sete. O 3W mistura proteína concentrada, isolada e hidrolisada do soro, e o Iso está na categoria de whey isolado da loja. A página do Iso pede para não passar de três porções por dia.",
+          "O Tasty Whey 3W tem 23 sabores e mistura três proteínas do soro. Ele declara lactose: quem precisa evitar olha o Iso, no capítulo de lactose e glúten. O Tasty Iso é o isolado da marca, em sete sabores. Para a conta de proteína por real, passe pelo capítulo de custo: ali a Adaptogen sai mais cara em todos os potes comparados.",
+          "O código CECILIA dá 10% OFF na Adaptogen, em todas as formas de pagamento. As regras estão na página do [cupom Adaptogen](/cupons/adaptogen). O Tasty Iso tem artigo próprio, com o custo por 100 g de proteína: [Tasty Iso da Adaptogen vale a pena?](/reviews/tasty-iso-adaptogen-vale-a-pena)."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/adaptogen/adaptogen-ou-max-titanium-tasty-iso-900g.webp",
+            "alt": "Pote de 900 g do Tasty Iso da Adaptogen, sabor banana.",
+            "caption": "Tasty Iso 900 g. Imagem: Adaptogen.",
+            "objectFit": "contain",
+            "aspectRatio": 0.5552
+          }
+        ]
+      },
+      {
+        "heading": "Max Titanium: quatro wheys pela proporção de proteína",
+        "paragraphs": [
+          "Na Max, o que muda de um pote para o outro é quanto do pó é proteína. No Whey Pro, menos da metade de cada porção; no IsoWhey, quase 90%. O 100% Whey e o Top Whey 3W + Sabor ficam no meio. O 100% Whey é concentrado do soro, o IsoWhey é isolado, e o Top Whey 3W junta concentrado, isolado e hidrolisado. O Whey Pro leva também maltodextrina, colágeno hidrolisado e frutose, então a proteína da tabela dele não vem só do soro.",
+          "A descrição da página do 100% Whey diz \"até 20 g\" por dose, e a tabela diz 21 g: vale a tabela. O refil de 900 g tem a mesma dose do pote.",
+          "O Whey Pro serve a quem quer o pote de menor preço e aceita menos proteína por porção; não é para quem quer só proteína do soro. O IsoWhey serve a quem quer o isolado da marca e aceita o pote mais caro dos quatro. O Top Whey 3W + Sabor é o meio-termo, com três proteínas do soro.",
+          "O código MAX10EMCASACOMCECILIA dá até 10% OFF na Max Titanium, vale em todas as formas de pagamento e soma com as promoções do site. Digite no campo de cupom do carrinho. As regras estão na página do [cupom Max Titanium](/cupons/max-titanium). A linha completa de whey da Max está em [Whey Max Titanium: qual escolher](/reviews/whey-max-titanium-qual-escolher)."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/adaptogen/adaptogen-ou-max-titanium-top-whey-3w-tabela.webp",
+            "alt": "Tabela nutricional do Top Whey 3W + Sabor 900 g da Max Titanium, sabor brigadeiro: porção de 40 g com 25 g de proteína.",
+            "caption": "Tabela nutricional do Top Whey 3W + Sabor. Imagem: Max Titanium.",
+            "objectFit": "contain",
+            "aspectRatio": 0.6627
+          }
+        ]
+      },
+      {
+        "heading": "Quanto custa 100 g de proteína em cada whey",
+        "paragraphs": [
+          "Mesmo o IsoWhey, o mais caro da Max, fica abaixo do Tasty Whey 3W, o mais barato da Adaptogen, quando a conta é por 100 g de proteína. Conta nossa: o preço do site dividido pela proteína do pote (porções × proteína por dose, as duas do rótulo), vezes 100."
+        ],
+        "comparisonTable": {
+          "caption": "Preços do site em 01/12, sem cupom, frete nem Pix. Max: preço no cartão. Adaptogen: preço normal da loja, fora de campanha. Cada marca usa a dose do próprio rótulo.",
+          "headers": [
+            "Produto",
+            "Preço",
+            "Proteína por dose",
+            "Porções",
+            "Proteína no pote",
+            "R$ por 100 g de proteína"
+          ],
+          "rows": [
+            [
+              "Adaptogen Tasty Whey 3W 900 g",
+              "R$ 317,90",
+              "24 g em 34 g",
+              "cerca de 26",
+              "cerca de 624 g",
+              "R$ 50,95"
+            ],
+            [
+              "Adaptogen Tasty Iso 900 g",
+              "R$ 460,90",
+              "25 g em 30 g",
+              "30",
+              "750 g",
+              "R$ 61,45"
+            ],
+            [
+              "Max 100% Whey Pote 900 g",
+              "R$ 210,39",
+              "21 g em 30 g",
+              "30",
+              "630 g",
+              "R$ 33,40"
+            ],
+            [
+              "Max 100% Whey Refil 900 g",
+              "R$ 196,39",
+              "21 g em 30 g",
+              "30",
+              "630 g",
+              "R$ 31,17"
+            ],
+            [
+              "Max Whey Pro 1 kg",
+              "R$ 126,20",
+              "15 g em 40 g",
+              "25",
+              "375 g",
+              "R$ 33,65"
+            ],
+            [
+              "Max Top Whey 3W + Sabor 900 g",
+              "R$ 189,00",
+              "25 g em 40 g",
+              "23",
+              "575 g",
+              "R$ 32,87"
+            ],
+            [
+              "Max IsoWhey 900 g",
+              "R$ 326,18",
+              "26 g em 30 g",
+              "30",
+              "780 g",
+              "R$ 41,82"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "A conta por 100 g não é a conta por shake. Por 100 g de proteína, o menor valor é o do 100% Whey Refil; por shake, é o do Whey Pro, porque cada porção dele leva menos proteína que a dos outros. Para pagar menos por proteína, vale a conta por 100 g; para pagar menos por shake, divida o preço do pote pelas porções."
+        ]
+      },
+      {
+        "heading": "Creatina: a conta é por grama, não por dose",
+        "paragraphs": [
+          "Por grama, a Max sai abaixo da Adaptogen nos potes de 300 g a 1 kg. Por dose a comparação engana, porque a Max usa 5 g por dosador, e a Platinum Series da Adaptogen, 3 g (meio dosador): no pote de 300 g, a dose da Platinum sai mais barata que a da Max, mas o grama sai mais caro. A tabela traz as duas contas, com a dose de cada rótulo."
+        ],
+        "comparisonTable": {
+          "caption": "Mesmos critérios da tabela de whey. Dose da Max: 5 g; dose da Platinum: 3 g. Fora da conta: as creatinas com sabor e a Creatina Pro, da Adaptogen, que leva carboidrato.",
+          "headers": [
+            "Produto",
+            "Preço",
+            "Porções",
+            "Creatina no pote",
+            "R$ por grama",
+            "R$ por dose"
+          ],
+          "rows": [
+            [
+              "Adaptogen Platinum Series 100 g",
+              "R$ 35,10",
+              "33",
+              "100 g",
+              "R$ 0,35",
+              "R$ 1,05"
+            ],
+            [
+              "Adaptogen Platinum Series 300 g",
+              "R$ 79,00",
+              "100",
+              "300 g",
+              "R$ 0,26",
+              "R$ 0,79"
+            ],
+            [
+              "Adaptogen Platinum Series 1 kg",
+              "R$ 229,00",
+              "cerca de 333",
+              "1.000 g",
+              "R$ 0,23",
+              "R$ 0,69"
+            ],
+            [
+              "Max Creatina 300 g",
+              "R$ 59,90",
+              "60",
+              "300 g",
+              "R$ 0,20",
+              "R$ 1,00"
+            ],
+            [
+              "Max Creatina 500 g",
+              "R$ 87,53",
+              "100",
+              "500 g",
+              "R$ 0,18",
+              "R$ 0,88"
+            ],
+            [
+              "Max Creatina 1 kg",
+              "R$ 119,90",
+              "200",
+              "1.000 g",
+              "R$ 0,12",
+              "R$ 0,60"
+            ],
+            [
+              "Max Creapure 250 g",
+              "R$ 139,89",
+              "50",
+              "250 g",
+              "R$ 0,56",
+              "R$ 2,80"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "A Max declara o selo Creapure só no pote de 250 g; os potes de 300 g, 500 g e 1 kg não citam. O rótulo da Platinum diz \"Creatine 100% Pure\" e não cita Creapure. Quem quer o selo no rótulo olha o Creapure da Max e paga por ele, o maior valor por grama da tabela. Quem não faz questão do selo compara os potes de 300 g a 1 kg. Os potes da Platinum estão em [Creatina Adaptogen é boa?](/reviews/creatina-adaptogen-e-boa), e os da Max, em [Creatina Max Titanium: qual pote](/reviews/creatina-max-titanium-qual-pote)."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/adaptogen/adaptogen-ou-max-titanium-creatina-platinum-tabela-300g.webp",
+            "alt": "Tabela nutricional da Creatina Platinum Series da Adaptogen, pote de 300 g: porção de 3 g (1/2 dosador), 100 porções por embalagem e 3.000 mg de creatina por porção.",
+            "caption": "Tabela da Creatina Platinum Series, pote de 300 g, da Adaptogen. Imagem: Adaptogen.",
+            "objectFit": "contain",
+            "aspectRatio": 2.165
+          }
+        ]
+      },
+      {
+        "heading": "Lactose e glúten: o que cada rótulo diz",
+        "paragraphs": [
+          "Whey zero lactose, entre as duas marcas, só o Tasty Iso, e nos sabores que a loja marca assim; os wheys da Max declaram lactose. A tabela mostra o que as páginas dizem de cada um. Sabor e embalagem mudam, então confira a embalagem que chegar."
+        ],
+        "comparisonTable": {
+          "headers": [
+            "Whey",
+            "Lactose",
+            "Glúten"
+          ],
+          "rows": [
+            [
+              "Adaptogen Tasty Whey 3W",
+              "Contém lactose",
+              "Sem glúten, exceto nos sabores Cookies and Cream e Chocolate Maltado"
+            ],
+            [
+              "Adaptogen Tasty Iso",
+              "Zero lactose na maioria dos sabores",
+              "O Cookies e Cream contém glúten"
+            ],
+            [
+              "Max 100% Whey",
+              "Contém lactose",
+              "A página diz \"gluten free\""
+            ],
+            [
+              "Max Whey Pro",
+              "Contém lactose",
+              "A ficha não cita glúten"
+            ],
+            [
+              "Max Top Whey 3W + Sabor e IsoWhey",
+              "Contém lactose",
+              "Confira a embalagem que chegar"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Isolado não quer dizer sem lactose: o IsoWhey da Max declara lactose, como os outros wheys dela. O \"Zero Lactose\" do menu da Max é o Mass Titanium 17500, um hipercalórico, não um whey."
+        ]
+      },
+      {
+        "heading": "Quem escolhe o quê",
+        "paragraphs": [
+          "Na Adaptogen, o que se destaca é o Tasty Whey 3W, com 23 sabores, e o Tasty Iso, isolado com zero lactose na maioria dos sabores. Na Max, é o preço por 100 g de proteína, do 100% Whey Refil ao IsoWhey, e a creatina de 1 kg, a R$ 0,12 o grama."
+        ],
+        "bullets": [
+          "Compra pelo sabor, em muitas opções: Tasty Whey 3W, da Adaptogen, com o código CECILIA.",
+          "Quer isolado e aceita pagar mais por proteína: Tasty Iso, da Adaptogen, ou IsoWhey, da Max. Entre os dois, o da Max sai abaixo por 100 g de proteína.",
+          "Compra pela conta de proteína: 100% Whey Refil e Top Whey 3W + Sabor, da Max, os dois menores valores da tabela, com o código MAX10EMCASACOMCECILIA.",
+          "Compra creatina por grama, em pote de 300 g a 1 kg: Max. Quem já vai pedir o whey da Adaptogen pode levar a Platinum no mesmo pedido, sabendo que o grama custa mais.",
+          "Quer o selo Creapure no rótulo: o pote de 250 g da Max.",
+          "Precisa evitar lactose: Tasty Iso, nos sabores que a loja marca como zero lactose."
+        ],
+        "postParagraphs": [
+          "Quanto tomar e dúvida sobre intolerância são assunto para médico ou nutricionista."
+        ],
+        "emphasis": "Na conta por 100 g de proteína, os wheys da Max saíram abaixo dos da Adaptogen; no número de sabores, o Tasty Whey 3W tem 23. Divida o preço pelo que o pote entrega de proteína, não pelo peso do pote."
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Qual é o cupom da Adaptogen? É o CECILIA, com 10% OFF em todas as formas de pagamento. As regras estão no capítulo da Adaptogen, acima.",
+          "Qual é o cupom da Max Titanium? É o MAX10EMCASACOMCECILIA, com até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento. As regras estão no capítulo da Max, acima.",
+          "Qual whey rende mais proteína por real, Adaptogen ou Max? Os da Max: por 100 g de proteína, eles ficam abaixo dos da Adaptogen em todos os potes comparados. Os números estão na tabela de custo.",
+          "Qual creatina sai mais barata por grama? A da Max, nos potes de 300 g a 1 kg. Compare sempre por grama: a dose do rótulo é de 5 g na Max e de 3 g na Platinum, e o preço por dose engana.",
+          "A Adaptogen e a Max têm whey sem lactose? A Adaptogen marca zero lactose na maioria dos sabores do Tasty Iso, e os rótulos da Max declaram lactose em todos os wheys. A tabela de lactose e glúten mostra cada um."
+        ]
+      }
+    ],
+    "pros": [],
+    "cons": [],
+    "affiliate": [
+      "adaptogen",
+      "max-titanium"
+    ],
+    "editorialNote": "Podemos receber comissão pelos cupons e links. Ninguém da equipe usou os produtos.",
+    "relatedArticles": [
+      {
+        "slug": "tasty-iso-adaptogen-vale-a-pena"
+      },
+      {
+        "slug": "creatina-adaptogen-e-boa"
+      },
+      {
+        "slug": "whey-max-titanium-qual-escolher"
+      },
+      {
+        "slug": "creatina-max-titanium-qual-pote"
+      },
+      {
+        "slug": "adaptogen-ou-growth"
+      },
+      {
+        "slug": "max-titanium-ou-growth"
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "Leve a Adaptogen se o sabor pesa mais: o Tasty Whey 3W tem 23 sabores, e o Tasty Iso, sete, com zero lactose na maioria deles.",
+        "Leve a Max se a conta é proteína por real: nos potes comparados, ela sai abaixo da Adaptogen por 100 g de proteína, com o 100% Whey Refil no menor valor.",
+        "Leve a creatina da Max se o que decide é o preço por grama, nos potes de 300 g a 1 kg."
+      ],
+      "skipIf": [
+        "Passe na Adaptogen se o preço por 100 g de proteína decide a compra e você não liga para o sabor.",
+        "Passe na Max se você precisa de whey zero lactose: os wheys dela declaram lactose."
+      ]
+    }
+  },
+  {
+    "id": 1631,
+    "slug": "barra-de-proteina-max-titanium-power-protein-bar",
+    "locale": "pt",
+    "title": "Barra de proteína Max Titanium: Power Protein Bar 41 g, 90 g e Crisp, com proteína, açúcar e preço por grama",
+    "seoTitle": "Barra de proteína Max Titanium: proteína e preço por grama",
+    "type": "Guia de Escolha",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "Power Protein Bar de 41 g e 90 g e Power Protein Crisp, da Max Titanium: proteína e açúcar de cada sabor, e quanto custa o grama de proteína de cada linha.",
+    "metaDescription": "Com o código MAX10EMCASACOMCECILIA, até 10% OFF na Max Titanium. Power Protein Bar 41 g e 90 g e Crisp: proteína, açúcar e preço por grama.",
+    "publishedAt": "1 de dezembro de 2026",
+    "publishedAtISO": "2026-12-01",
+    "draft": false,
+    "isNew": true,
+    "image": "/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-capa.webp",
+    "imageAlt": "Caixa da Power Protein Bar 41 g sabor Dark Chocolate Truffle e display da Power Protein Bar 90 g, ambas da Max Titanium, com a barra da Power Protein Crisp 44 g abaixo.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "A Crisp tem 15 g de proteína em todos os sabores. A Power Protein Bar de 90 g tem de 27 a 29 g. A de 41 g tem 13 g na maioria dos sabores e 15 g no Bom Bom de Avelã com Coco. Na conta por grama, a Crisp fica na frente. Código MAX10EMCASACOMCECILIA: até 10% OFF."
+        ]
+      },
+      {
+        "heading": "Lactose e soja: o que a loja declara",
+        "paragraphs": [
+          "Se você evita lactose ou soja, não dá para decidir por uma página só da Max: cada linha declara o seu, e as de 41 g e de 90 g se contradizem na mesma página.",
+          "Na página da Power Protein Bar de 41 g, a loja informa: a lista de alergênicos traz \"contém lactose\" e o aviso do produto, \"não contém lactose\". Os destaques dizem \"sem proteína de soja\", e os alergênicos, \"contém derivados de leite e soja\". Também contém glúten.",
+          "Na página da Power Protein Bar de 90 g, a declaração é a mesma: os alergênicos trazem \"contém lactose\" e o aviso do produto, \"não contém lactose\"; os destaques dizem \"sem proteína de soja\", e os alergênicos, \"contém derivados de leite e soja\". Também contém glúten.",
+          "Na página da Power Protein Crisp, não há campo de alergênicos. O aviso diz \"não contém lactose\", mas os ingredientes listam soro de leite e caseína, e os crispies levam proteína isolada de soja. Também contém glúten.",
+          "As páginas das três linhas avisam que quem tem alergia ao leite ou intolerância à lactose deve evitar o consumo, e que o produto não é para gestantes, lactantes e crianças. Se é o seu caso, converse com um nutricionista antes de comprar e confira o rótulo da caixa que chegar."
+        ]
+      },
+      {
+        "heading": "As três linhas lado a lado",
+        "paragraphs": [
+          "A barra de 41 g e a Crisp custam quase o mesmo por barra; a de 90 g sai por quase o dobro e traz cerca do dobro da proteína. A Max só vende caixa fechada, com 12 barras na de 41 g e na Crisp e 8 na de 90 g. Conta nossa: o preço por barra do quadro é o da caixa dividido pelo número de barras. Proteína, calorias e açúcar valem para uma barra inteira, que é a porção da tabela nutricional."
+        ],
+        "comparisonTable": {
+          "caption": "Faixas de todos os sabores de cada linha, inclusive os esgotados. Preço do site em 01/12, no cartão, sem cupom e sem frete. Proteína, calorias e açúcar por barra, pela tabela nutricional de cada sabor.",
+          "headers": [
+            "Linha",
+            "Barras por caixa",
+            "Proteína por barra",
+            "Calorias por barra",
+            "Açúcares totais",
+            "Açúcar adicionado",
+            "Preço da caixa",
+            "Preço por barra"
+          ],
+          "rows": [
+            [
+              "[Power Protein Bar 41 g](https://www.maxtitanium.com.br/power-protein-bar-41g/p)",
+              "12",
+              "13 g (15 g no Bom Bom de Avelã com Coco)",
+              "168 a 182 kcal",
+              "1,4 a 3,8 g",
+              "0,1 a 3,3 g",
+              "R$ 95,67",
+              "R$ 7,97"
+            ],
+            [
+              "[Power Protein Bar 90 g](https://www.maxtitanium.com.br/power-protein-bar-08-un/p)",
+              "8",
+              "27 a 29 g",
+              "372 a 393 kcal",
+              "1,9 a 7,8 g",
+              "0,1 a 7,1 g",
+              "R$ 123,89",
+              "R$ 15,49"
+            ],
+            [
+              "[Power Protein Crisp 44 g](https://www.maxtitanium.com.br/power-protein-crispy/p)",
+              "12",
+              "15 g",
+              "183 a 191 kcal",
+              "1 a 7,6 g",
+              "0,1 a 0,5 g",
+              "R$ 91,46",
+              "R$ 7,62"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "O preço por barra não fecha a escolha, porque cada barra entrega uma quantidade diferente de proteína. A conta por grama de proteína está no capítulo de preço, mais abaixo."
+        ]
+      },
+      {
+        "heading": "Power Protein Bar 41 g: 13 g por barra, e 15 g num sabor",
+        "paragraphs": [
+          "Na barra de 41 g, só um sabor foge da regra: o Bom Bom de Avelã com Coco tem 2 g de proteína a mais que os outros oito. A página do produto fala em \"até 13 g\", mas a tabela nutricional desse sabor traz 15 g, e é a tabela que vale. O açúcar muda mais que a proteína: o Dark Chocolate Truffle tem o maior açúcar total e o maior adicionado da linha.",
+          "Vale para quem quer uma barra pequena, de lanche. Nos oito sabores de 13 g, o grama de proteína é o mais caro deste guia; se a conta por grama decide, vá de Bom Bom de Avelã com Coco ou troque de linha."
+        ],
+        "comparisonTable": {
+          "caption": "Por barra de 41 g, pela tabela nutricional de cada sabor. Estoque muda: confira no site.",
+          "headers": [
+            "Sabor",
+            "Proteína",
+            "Calorias",
+            "Açúcares totais",
+            "Açúcar adicionado",
+            "No site"
+          ],
+          "rows": [
+            [
+              "Dark Chocolate Truffle",
+              "13 g",
+              "177 kcal",
+              "3,8 g",
+              "3,3 g",
+              "Disponível"
+            ],
+            [
+              "Milk Caramel",
+              "13 g",
+              "172 kcal",
+              "1,5 g",
+              "1,1 g",
+              "Disponível"
+            ],
+            [
+              "Morango Sensation",
+              "13 g",
+              "168 kcal",
+              "1,5 g",
+              "0,1 g",
+              "Esgotado"
+            ],
+            [
+              "Peanut Butter",
+              "13 g",
+              "177 kcal",
+              "1,5 g",
+              "1 g",
+              "Disponível"
+            ],
+            [
+              "Napolitano",
+              "13 g",
+              "178 kcal",
+              "1,6 g",
+              "1,1 g",
+              "Disponível"
+            ],
+            [
+              "Chocolate com Coco",
+              "13 g",
+              "178 kcal",
+              "1,5 g",
+              "1,2 g",
+              "Disponível"
+            ],
+            [
+              "Cookies",
+              "13 g",
+              "182 kcal",
+              "1,4 g",
+              "1,2 g",
+              "Esgotado"
+            ],
+            [
+              "Bom Bom de Avelã com Coco",
+              "15 g",
+              "181 kcal",
+              "1,5 g",
+              "1,1 g",
+              "Disponível"
+            ],
+            [
+              "Frutas Vermelhas",
+              "13 g",
+              "168 kcal",
+              "2,5 g",
+              "0,3 g",
+              "Disponível"
+            ]
+          ]
+        },
+        "images": [
+          {
+            "src": "/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-41g-barra.webp",
+            "alt": "Barra da Power Protein Bar 41 g da Max Titanium, sabor Dark Chocolate Truffle.",
+            "caption": "Power Protein Bar 41 g, sabor Dark Chocolate Truffle. Imagem: Max Titanium.",
+            "objectFit": "contain",
+            "aspectRatio": 2.7526,
+            "href": "https://www.maxtitanium.com.br/power-protein-bar-41g/p"
+          },
+          {
+            "src": "/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-41g-tabela-bom-bom.webp",
+            "alt": "Tabela nutricional da Power Protein Bar 41 g sabor Bom Bom de Avelã com Coco: porção de 41 g com 15 g de proteína.",
+            "caption": "Tabela nutricional do Bom Bom de Avelã com Coco, 41 g. Imagem: Max Titanium.",
+            "objectFit": "contain",
+            "aspectRatio": 2.2473
+          }
+        ],
+        "links": [
+          {
+            "label": "Ver a Power Protein Bar 41 g na Max Titanium",
+            "href": "https://www.maxtitanium.com.br/power-protein-bar-41g/p",
+            "sponsored": true
+          }
+        ]
+      },
+      {
+        "heading": "Power Protein Bar 90 g: 27 a 29 g numa barra só",
+        "paragraphs": [
+          "Não existe barra de 28 g da Max: 28 g é a proteína da Power Protein Bar de 90 g em cinco sabores. O Bom Bom de Avelã com Coco fica 1 g abaixo, e Milk Caramel, Napolitano e Frutas Vermelhas, 1 g acima.",
+          "É a linha para quem quer mais proteína numa barra só e aceita a caixa de 8, com cada barra custando quase o dobro da de 41 g. Se 90 g é barra demais para um lanche, fique na de 41 g ou na Crisp. No açúcar, olhe o sabor: o Dark Chocolate Truffle tem bem mais açúcar adicionado que os outros."
+        ],
+        "comparisonTable": {
+          "caption": "Por barra de 90 g, pela tabela nutricional de cada sabor. Estoque muda: confira no site.",
+          "headers": [
+            "Sabor",
+            "Proteína",
+            "Calorias",
+            "Açúcares totais",
+            "Açúcar adicionado",
+            "No site"
+          ],
+          "rows": [
+            [
+              "Dark Chocolate Truffle",
+              "28 g",
+              "388 kcal",
+              "7,8 g",
+              "7,1 g",
+              "Disponível"
+            ],
+            [
+              "Milk Caramel",
+              "29 g",
+              "380 kcal",
+              "2,5 g",
+              "2,1 g",
+              "Disponível"
+            ],
+            [
+              "Morango Sensation",
+              "28 g",
+              "372 kcal",
+              "2,7 g",
+              "0,2 g",
+              "Esgotado"
+            ],
+            [
+              "Peanut Butter",
+              "28 g",
+              "388 kcal",
+              "2,7 g",
+              "2,2 g",
+              "Disponível"
+            ],
+            [
+              "Napolitano",
+              "29 g",
+              "393 kcal",
+              "1,9 g",
+              "0,1 g",
+              "Disponível"
+            ],
+            [
+              "Chocolate com Coco",
+              "28 g",
+              "392 kcal",
+              "3,7 g",
+              "2,8 g",
+              "Esgotado"
+            ],
+            [
+              "Cookies",
+              "28 g",
+              "385 kcal",
+              "3,2 g",
+              "2,6 g",
+              "Disponível"
+            ],
+            [
+              "Bom Bom de Avelã com Coco",
+              "27 g",
+              "381 kcal",
+              "3,5 g",
+              "2,7 g",
+              "Disponível"
+            ],
+            [
+              "Frutas Vermelhas",
+              "29 g",
+              "375 kcal",
+              "5,6 g",
+              "0,7 g",
+              "Disponível"
+            ]
+          ]
+        },
+        "images": [
+          {
+            "src": "/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-90g-unidade.webp",
+            "alt": "Barra da Power Protein Bar 90 g da Max Titanium, sabor Dark Chocolate Truffle.",
+            "caption": "Power Protein Bar 90 g. Imagem: Max Titanium.",
+            "objectFit": "contain",
+            "aspectRatio": 2.6559,
+            "href": "https://www.maxtitanium.com.br/power-protein-bar-08-un/p"
+          }
+        ],
+        "links": [
+          {
+            "label": "Ver a Power Protein Bar 90 g na Max Titanium",
+            "href": "https://www.maxtitanium.com.br/power-protein-bar-08-un/p",
+            "sponsored": true
+          }
+        ]
+      },
+      {
+        "heading": "Power Protein Crisp 44 g: 15 g em todos os sabores",
+        "paragraphs": [
+          "Na Crisp, a proteína não depende do sabor: os seis têm a mesma, numa barra de 44 g. É a linha de quem decide pela conta por grama, a mais baixa do guia, e não quer conferir sabor por sabor. Se você quer mais de 15 g numa barra só, só a de 90 g chega lá.",
+          "O açúcar adicionado fica baixo em todos os sabores, mas o total muda bastante: Cappuccino e Banoffee têm várias vezes o açúcar total do Cookies. E os crispies levam proteína isolada de soja, o que pesa para quem evita soja."
+        ],
+        "comparisonTable": {
+          "caption": "Por barra de 44 g, pela tabela nutricional de cada sabor. Estoque muda: confira no site.",
+          "headers": [
+            "Sabor",
+            "Proteína",
+            "Calorias",
+            "Açúcares totais",
+            "Açúcar adicionado",
+            "No site"
+          ],
+          "rows": [
+            [
+              "Cookies",
+              "15 g",
+              "188 kcal",
+              "1 g",
+              "0,2 g",
+              "Disponível"
+            ],
+            [
+              "Dark Chocolate",
+              "15 g",
+              "184 kcal",
+              "2,5 g",
+              "0,1 g",
+              "Disponível"
+            ],
+            [
+              "Frutas Vermelhas",
+              "15 g",
+              "186 kcal",
+              "2,6 g",
+              "0,4 g",
+              "Disponível"
+            ],
+            [
+              "Milk Caramel",
+              "15 g",
+              "183 kcal",
+              "1,5 g",
+              "0,1 g",
+              "Disponível"
+            ],
+            [
+              "Cappuccino",
+              "15 g",
+              "191 kcal",
+              "6 g",
+              "0,5 g",
+              "Esgotado"
+            ],
+            [
+              "Banoffee",
+              "15 g",
+              "190 kcal",
+              "7,6 g",
+              "0,3 g",
+              "Esgotado"
+            ]
+          ]
+        },
+        "images": [
+          {
+            "src": "/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-crisp-44g.webp",
+            "alt": "Display de caixas da Power Protein Crisp 44 g da Max Titanium, sabor Cookies, com barras na frente.",
+            "caption": "Power Protein Crisp 44 g, sabor Cookies. Imagem: Max Titanium.",
+            "objectFit": "contain",
+            "aspectRatio": 1.0886,
+            "href": "https://www.maxtitanium.com.br/power-protein-crispy/p"
+          }
+        ],
+        "links": [
+          {
+            "label": "Ver a Power Protein Crisp na Max Titanium",
+            "href": "https://www.maxtitanium.com.br/power-protein-crispy/p",
+            "sponsored": true
+          }
+        ]
+      },
+      {
+        "heading": "Barra de proteína Max Titanium tem açúcar?",
+        "paragraphs": [
+          "Tem, nas três linhas: nenhuma tabela traz açúcar zero. O que muda é quanto, e a tabela separa dois números que não andam juntos, os açúcares totais e o açúcar adicionado. Na Crisp Cappuccino, quase nada do açúcar total é adicionado; no Dark Chocolate Truffle de 90 g, quase tudo é.",
+          "Se o que você acompanha é o açúcar adicionado, leia esse número na tabela do sabor, não o total. A Crisp tem as menores faixas de adicionado, e a barra de 90 g, a maior. Para restrição médica de açúcar vale o mesmo que para a lactose: a conversa com o nutricionista vem antes da compra."
+        ]
+      },
+      {
+        "heading": "Preço por grama de proteína: a Crisp tem a menor conta",
+        "paragraphs": [
+          "A Crisp tem a menor conta por grama de proteína, e os oito sabores de 13 g da barra de 41 g, a maior. A conta divide o preço da barra pela proteína do sabor; por isso as barras de 41 g e de 90 g aparecem mais de uma vez no quadro, uma para cada quantidade de proteína."
+        ],
+        "comparisonTable": {
+          "caption": "Preço por barra do primeiro quadro dividido pela proteína de cada sabor. A coluna \"Com o código\" é a nossa conta com 10% de desconto sobre o preço do site, não um valor visto no carrinho.",
+          "headers": [
+            "Barra",
+            "Proteína por barra",
+            "R$ por grama de proteína",
+            "Com o código: R$ por grama de proteína"
+          ],
+          "rows": [
+            [
+              "Power Protein Crisp 44 g, todos os sabores",
+              "15 g",
+              "R$ 0,51",
+              "R$ 0,46"
+            ],
+            [
+              "Power Protein Bar 41 g, Bom Bom de Avelã com Coco",
+              "15 g",
+              "R$ 0,53",
+              "R$ 0,48"
+            ],
+            [
+              "Power Protein Bar 90 g, Milk Caramel, Napolitano e Frutas Vermelhas",
+              "29 g",
+              "R$ 0,53",
+              "R$ 0,48"
+            ],
+            [
+              "Power Protein Bar 90 g, cinco sabores de 28 g",
+              "28 g",
+              "R$ 0,55",
+              "R$ 0,50"
+            ],
+            [
+              "Power Protein Bar 90 g, Bom Bom de Avelã com Coco",
+              "27 g",
+              "R$ 0,57",
+              "R$ 0,52"
+            ],
+            [
+              "Power Protein Bar 41 g, os outros oito sabores",
+              "13 g",
+              "R$ 0,61",
+              "R$ 0,55"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Olhar só o preço da barra engana: a de 90 g custa quase o dobro da de 41 g, mas por grama de proteína a diferença é pequena, e o Bom Bom de Avelã com Coco de 41 g empata com os sabores de 29 g da de 90 g. Tirando os oito sabores de 13 g, as linhas ficam a poucos centavos umas das outras por grama."
+        ]
+      },
+      {
+        "heading": "Cupom MAX10EMCASACOMCECILIA: até 10% OFF e como aplicar",
+        "paragraphs": [
+          "O [cupom Max Titanium](/cupons/max-titanium) MAX10EMCASACOMCECILIA dá até 10% OFF no site da Max, em todas as formas de pagamento, e soma com as promoções do site. Digite o código no campo \"Cupom de Desconto\" do carrinho e confira o valor final antes de pagar. Na nossa conta de 10% sobre o preço do site, a barra de 41 g sai por R$ 7,18, a de 90 g por R$ 13,94 e a Crisp por R$ 6,86.",
+          "O frete grátis e os brindes da loja contam o valor depois do desconto. Se o carrinho está no limite de um dos dois, confira de novo depois de aplicar o código."
+        ],
+        "links": [
+          {
+            "label": "Ir para a Max Titanium",
+            "href": "https://www.maxtitanium.com.br/",
+            "sponsored": true
+          }
+        ]
+      },
+      {
+        "heading": "Qual barra escolher",
+        "paragraphs": [
+          "A Crisp leva quem decide pela conta por grama, a de 90 g, quem quer mais proteína numa barra só, e a de 41 g, quem quer a barra pequena."
+        ],
+        "bullets": [
+          "Menor conta por grama de proteína: Power Protein Crisp, com 15 g em qualquer sabor.",
+          "Mais proteína numa barra só: Power Protein Bar de 90 g; Milk Caramel, Napolitano e Frutas Vermelhas são os sabores com mais.",
+          "Barra pequena: Power Protein Bar de 41 g; no Bom Bom de Avelã com Coco, a conta por grama empata com a mais baixa da de 90 g.",
+          "Açúcar adicionado baixo: Crisp, em qualquer sabor; nas outras duas, confira a tabela do sabor.",
+          "Restrição de lactose, soja ou açúcar: comece pelo capítulo de lactose e soja, no início."
+        ],
+        "postParagraphs": [
+          "Para comparar barras de outras lojas, veja [barra de proteína: qual escolher](/reviews/barra-de-proteina-qual-escolher)."
+        ],
+        "emphasis": "Na hora de escolher barra, o nome da linha diz menos que a tabela do sabor: a proteína e o açúcar mudam de um sabor para outro."
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Qual é o cupom da Max Titanium? É o MAX10EMCASACOMCECILIA, com até 10% OFF no site da Max, em todas as formas de pagamento. As regras estão na página do [cupom Max Titanium](/cupons/max-titanium).",
+          "A Max Titanium tem barra de proteína de 28 g? Não. 28 g é a proteína da Power Protein Bar de 90 g em cinco sabores; a tabela dessa barra vai de 27 a 29 g conforme o sabor.",
+          "Qual barra da Max Titanium tem mais proteína? A Power Protein Bar de 90 g. Os sabores com mais proteína estão no quadro do capítulo dela.",
+          "A barra da Max Titanium é zero lactose? Não dá para afirmar nas barras de 41 g e de 90 g: a página de cada uma traz \"contém lactose\" nos alergênicos e \"não contém lactose\" no aviso. Na Crisp, o aviso diz \"não contém lactose\", mas os ingredientes listam soro de leite e caseína. O capítulo de lactose e soja mostra o que cada página declara.",
+          "Qual barra da Max tem a menor conta por grama de proteína? A Power Protein Crisp, pelo preço do site. A ordem completa está no capítulo de preço por grama."
+        ]
+      }
+    ],
+    "pros": [],
+    "cons": [],
+    "coupon": "MAX10EMCASACOMCECILIA",
+    "affiliate": "max-titanium",
+    "editorialNote": "Ninguém da equipe provou as barras. Podemos receber comissão pelo código MAX10EMCASACOMCECILIA.",
+    "relatedArticles": [
+      {
+        "slug": "barra-de-proteina-qual-escolher"
+      },
+      {
+        "slug": "max-titanium-e-boa"
+      },
+      {
+        "slug": "whey-max-titanium-qual-escolher"
+      },
+      {
+        "slug": "pre-treino-max-titanium-horus-ou-egide"
+      },
+      {
+        "slug": "creatina-max-titanium-qual-pote"
+      },
+      {
+        "slug": "cupom-max-titanium-como-usar"
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "Leve a Power Protein Crisp se a conta por grama de proteína decide e 15 g por barra bastam, em qualquer sabor.",
+        "Leve a Power Protein Bar de 90 g se quer mais proteína numa barra só: são de 27 a 29 g, conforme o sabor.",
+        "Leve a Power Protein Bar de 41 g se prefere a barra pequena, com 13 g de proteína, ou 15 g no Bom Bom de Avelã com Coco."
+      ],
+      "skipIf": [
+        "Passe nas três linhas se precisa de produto sem lactose ou sem soja: as páginas da Max declaram lactose, leite e soja de formas que se contradizem, e a escolha pede o rótulo da caixa e a orientação de um nutricionista.",
+        "Passe nos sabores de 13 g da barra de 41 g se a conta por grama de proteína decide: é a mais alta do guia."
+      ]
+    }
+  },
+  {
+    "id": 1632,
+    "slug": "horus-elite-max-titanium-e-bom",
+    "locale": "pt",
+    "title": "Hórus Elite Max Titanium: 390 g, tabela nutricional e 400 mg de cafeína",
+    "seoTitle": "Hórus Elite Max Titanium: 390 g, tabela e 400 mg de cafeína",
+    "type": "Guia de Produto",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "O Hórus Elite declara 400 mg de cafeína em 13 g de pó, e o Hórus 300 g, 150 mg em 8,4 g. Veja a tabela de cada sabor, o preço por porção e os avisos do rótulo.",
+    "metaDescription": "Use MAX10EMCASACOMCECILIA: até 10% OFF na Max Titanium. O Hórus Elite de 390 g declara 400 mg de cafeína em 13 g de pó, na tabela do rótulo.",
+    "publishedAt": "1 de dezembro de 2026",
+    "publishedAtISO": "2026-12-01",
+    "draft": false,
+    "isNew": true,
+    "image": "/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-capa.webp",
+    "imageAlt": "Pote do pré-treino Hórus Elite 390 g da Max Titanium, sabor Red Explosion, de frente, ao lado do painel verde com o logo da marca.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "O Hórus Elite da Max Titanium declara 400 mg de cafeína em 13 g de pó, o que corresponde a dois dosadores de 6,5 g, a quantidade diária indicada no rótulo. O Hórus de 300 g declara 150 mg em 8,4 g. O código MAX10EMCASACOMCECILIA dá até 10% OFF. O rótulo indica o Elite para maiores de 19 anos."
+        ]
+      },
+      {
+        "heading": "Avisos do rótulo antes dos números",
+        "paragraphs": [
+          "O Hórus Elite é pré-treino para adulto: o verso do pote traz \"indicado para maiores de 19 anos\" e diz que gestantes, lactantes e crianças não devem consumir. A loja informa: \"este produto não é um medicamento\"; \"não exceder a recomendação diária de consumo indicada na embalagem\"; \"mantenha fora do alcance de crianças\"; \"contém citrulina\"; \"este produto não deve ser consumido por gestantes, lactantes e crianças\"; e, em alérgicos, \"pode conter leite, ovo e soja\". Os três sabores trazem os mesmos avisos.",
+          "O verso não dá um limite de cafeína em miligramas: manda só não passar da recomendação diária da embalagem, que são os 400 mg do capítulo seguinte. Dúvida sobre cafeína ou sobre o seu caso é pergunta para médico ou nutricionista, antes da compra.",
+          "O próximo aviso é nosso e não está no rótulo. Café e outros produtos com cafeína somam ao total."
+        ]
+      },
+      {
+        "heading": "13 g de pó: o que são os 400 mg",
+        "paragraphs": [
+          "A tabela do Hórus Elite declara 400 mg de cafeína em 13 g de pó. Essa quantidade corresponde a dois dosadores de 6,5 g, que juntos somam a quantidade diária indicada no rótulo: o verso sugere 2 dosadores de 6,5 g ao dia, preferencialmente uma hora antes do exercício. A tabela indica cerca de 30 porções de 13 g por pote, e o preparo indicado é 6,5 g (1 dosador raso) em 150 mL de água gelada.",
+          "Conta nossa: cada dosador de 6,5 g tem metade, 200 mg de cafeína e 1.000 mg de taurina, de arginina e de beta-alanina.",
+          "O verso avisa que a quantidade que cabe no dosador varia com a densidade do pó."
+        ]
+      },
+      {
+        "heading": "Tabela nutricional por sabor",
+        "paragraphs": [
+          "A cafeína é a mesma nos três sabores; o que muda é caloria, açúcar e sódio. A tabela abaixo é a de cada sabor, para 13 g de pó."
+        ],
+        "comparisonTable": {
+          "caption": "Tabela nutricional de cada sabor do Hórus Elite 390 g, para 13 g de pó (2 dosadores), como está no rótulo.",
+          "headers": [
+            "Item (por 13 g)",
+            "Pink Lemonade",
+            "Red Explosion",
+            "Orange Nitro"
+          ],
+          "rows": [
+            [
+              "Valor energético",
+              "22 kcal",
+              "22 kcal",
+              "20 kcal"
+            ],
+            [
+              "Carboidratos",
+              "5,4 g",
+              "5,5 g",
+              "4,9 g"
+            ],
+            [
+              "Açúcares totais",
+              "2,5 g",
+              "2,6 g",
+              "2,1 g"
+            ],
+            [
+              "Açúcares adicionados (%VD)",
+              "2,5 g (5%)",
+              "2,6 g (5%)",
+              "2,1 g (4%)"
+            ],
+            [
+              "Proteínas",
+              "0 g",
+              "0 g",
+              "0 g"
+            ],
+            [
+              "Cafeína",
+              "400 mg",
+              "400 mg",
+              "400 mg"
+            ],
+            [
+              "Taurina",
+              "2.000 mg",
+              "2.000 mg",
+              "2.000 mg"
+            ],
+            [
+              "Arginina",
+              "2.000 mg",
+              "2.000 mg",
+              "2.000 mg"
+            ],
+            [
+              "Beta-alanina",
+              "2.000 mg",
+              "2.000 mg",
+              "2.000 mg"
+            ],
+            [
+              "L-citrulinilarginina",
+              "4 mg",
+              "4 mg",
+              "4 mg"
+            ],
+            [
+              "Sódio",
+              "sem quantidade significativa",
+              "sem quantidade significativa",
+              "6 mg"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Para quem confere açúcar, o Red Explosion tem a maior linha e o Orange Nitro a menor, com décimos de grama de diferença; só o Orange declara sódio. A nota de rodapé da mesma tabela diz que o produto não tem quantidade significativa de açúcares, embora a linha traga o número: confira a embalagem que chegar. Esses três são os sabores à venda na página do produto."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-tabela-red-explosion.webp",
+            "alt": "Tabela nutricional do Hórus Elite Red Explosion: porção de 13 g, cerca de 30 porções, 22 kcal, 400 mg de cafeína e 2.000 mg de taurina.",
+            "caption": "Tabela nutricional do Hórus Elite, sabor Red Explosion. Imagem: Max Titanium.",
+            "objectFit": "contain",
+            "aspectRatio": 0.7404
+          }
+        ]
+      },
+      {
+        "heading": "Ingredientes: o que o verso lista",
+        "paragraphs": [
+          "O Elite leva sucralose e corante artificial, e é por esta lista que confere quem evita os dois. O verso traz isomaltulose, beta-alanina, taurina, L-arginina, cafeína, alga Chondrus crispus invernal, aromatizantes, ácido cítrico, ácido málico, estearato de magnésio e sucralose, mais um corante que muda com o sabor: no Red Explosion, o vermelho allura AC. O rótulo diz \"não contém glúten\"."
+        ]
+      },
+      {
+        "heading": "Elite, Hórus 300 g, Shook e TDZ Force: porção e cafeína",
+        "paragraphs": [
+          "Para comparar cafeína entre potes, olhe a porção de cada um: ela não é do mesmo tamanho. A tabela põe o Elite ao lado de três pré-treinos com cafeína da Max."
+        ],
+        "comparisonTable": {
+          "caption": "Tabela nutricional e verso de cada pote (Hórus 300 g, sabor Amora; Shook, sabor Uva; TDZ Force, Purple Lemonade). Cafeína por 100 g: mg da tabela dividido pelos gramas da porção, vezes 100.",
+          "headers": [
+            "Produto",
+            "Porção da tabela",
+            "Porções por pote",
+            "Cafeína por porção",
+            "Cafeína por 100 g de pó",
+            "Sugestão diária do verso"
+          ],
+          "rows": [
+            [
+              "[Hórus Elite 390 g](https://www.maxtitanium.com.br/horus-elite-390g/p)",
+              "13 g (2 dosadores)",
+              "cerca de 30",
+              "400 mg",
+              "3.077 mg",
+              "2 dosadores de 6,5 g"
+            ],
+            [
+              "[Hórus 300 g](https://www.maxtitanium.com.br/horus/p)",
+              "8,4 g (1 dosador e meio)",
+              "cerca de 36",
+              "150 mg",
+              "1.786 mg",
+              "1 porção de 8,4 g"
+            ],
+            [
+              "[Shook 300 g](https://www.maxtitanium.com.br/pre-treino-shook-rafael-brandao-300g/p)",
+              "8 g (1 dosador)",
+              "cerca de 38",
+              "200 mg",
+              "2.500 mg",
+              "1 porção de 8 g"
+            ],
+            [
+              "[TDZ Force 300 g](https://www.maxtitanium.com.br/pre-treino-tdz-force-gabriel-zancanelli-300g/p)",
+              "8 g (1 dosador)",
+              "cerca de 38",
+              "200 mg",
+              "2.500 mg",
+              "1 porção de 8 g"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "O Elite tem a maior cafeína por porção por dois motivos: a porção dele é a maior e o pó é o mais concentrado dos quatro. Por 100 g, que é a medida que compara pó com pó, a distância para o Hórus de 300 g cai de mais de duas vezes e meia para menos do dobro.",
+          "Shook e TDZ Force têm a mesma tabela; só os carboidratos mudam com o sabor, 2,4 g no Shook Uva e 2,6 g no TDZ Force Purple Lemonade. Os versos dos dois sugerem uma porção ao dia, uma hora antes do exercício, em 300 mL de água gelada, e repetem os avisos do Elite, a idade mínima de 19 anos inclusive.",
+          "Égide e Night Train, também da Max, estão em [Pré-treino Max Titanium: Hórus, Égide ou Night Train](/reviews/pre-treino-max-titanium-horus-ou-egide), e o Shook aparece também em [Max Titanium ou Dux](/reviews/max-titanium-ou-dux)."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-horus-300g-amora.webp",
+            "alt": "Pote do pré-treino Hórus 300 g da Max Titanium, sabor Amora, de frente.",
+            "caption": "Hórus 300 g, sabor Amora. Imagem: Max Titanium.",
+            "objectFit": "contain",
+            "aspectRatio": 0.8786,
+            "href": "https://www.maxtitanium.com.br/horus/p"
+          },
+          {
+            "src": "/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-shook-300g-uva.webp",
+            "alt": "Pote do pré-treino Shook 300 g da linha Rafael Brandão, da Max Titanium, sabor Uva, de frente.",
+            "caption": "Shook Pré-treino Rafael Brandão 300 g, sabor Uva. Imagem: Max Titanium.",
+            "objectFit": "contain",
+            "aspectRatio": 0.9614,
+            "href": "https://www.maxtitanium.com.br/pre-treino-shook-rafael-brandao-300g/p"
+          },
+          {
+            "src": "/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-tdz-force-300g.webp",
+            "alt": "Pote do pré-treino TDZ Force 300 g da Max Titanium, sabor Purple Lemonade, de frente.",
+            "caption": "TDZ Force 300 g, Purple Lemonade. Imagem: Max Titanium.",
+            "objectFit": "contain",
+            "aspectRatio": 0.8784,
+            "href": "https://www.maxtitanium.com.br/pre-treino-tdz-force-gabriel-zancanelli-300g/p"
+          }
+        ]
+      },
+      {
+        "heading": "Preço por pote, por porção e por 100 g",
+        "paragraphs": [
+          "O Elite é o pote mais caro e também o de maior porção, então o preço por porção e o preço por 100 g contam histórias diferentes. A conta é a mesma da cafeína: preço do pote no cartão dividido pelas porções da tabela, e pelos gramas do pote."
+        ],
+        "comparisonTable": {
+          "caption": "Preço no cartão, 01/12, sem frete. Preço por porção: preço do pote dividido pelas porções da tabela.",
+          "headers": [
+            "Produto",
+            "Preço do pote",
+            "Por porção",
+            "Por 100 g de pó"
+          ],
+          "rows": [
+            [
+              "Hórus Elite 390 g",
+              "R$ 136,74",
+              "R$ 4,56 (30 porções de 13 g)",
+              "R$ 35,06"
+            ],
+            [
+              "Hórus 300 g",
+              "R$ 88,89",
+              "R$ 2,47 (36 porções de 8,4 g)",
+              "R$ 29,63"
+            ],
+            [
+              "Shook 300 g",
+              "R$ 109,89",
+              "R$ 2,89 (38 porções de 8 g)",
+              "R$ 36,63"
+            ],
+            [
+              "TDZ Force 300 g",
+              "R$ 109,89",
+              "R$ 2,89 (38 porções de 8 g)",
+              "R$ 36,63"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Por porção, o Elite fica no topo; por 100 g de pó, fica entre o Hórus de 300 g e o par Shook e TDZ Force. O Hórus de 300 g é o mais barato nas três medidas: pote, porção e 100 g.",
+          "O código MAX10EMCASACOMCECILIA dá até 10% OFF no site da Max Titanium, em todas as formas de pagamento. Ele vai no campo \"Cupom de Desconto\" do carrinho, e as regras estão na [página do cupom Max Titanium](/cupons/max-titanium). Pela nossa conta, feita sobre o preço do pote: com os 10% cheios, o Elite iria a R$ 123,07 e o Hórus de 300 g a R$ 80,00."
+        ]
+      },
+      {
+        "heading": "Qual escolher",
+        "paragraphs": [
+          "A escolha é de perfil: mais cafeína por porção, menor porção com menor preço, ou o meio-termo de 8 g."
+        ],
+        "bullets": [
+          "Mais cafeína por porção: Hórus Elite, com os 400 mg em dois dosadores. Só para maiores de 19 anos, depois de ler os avisos do início.",
+          "Menor preço por porção: Hórus de 300 g, que também é o de menor cafeína por porção entre os quatro.",
+          "Meio-termo de cafeína: Shook ou TDZ Force, na porção de um dosador. Entre os dois muda o sabor.",
+          "Entre os sabores do Elite: o Orange Nitro tem a menor linha de calorias e de açúcares, e é o único que declara sódio."
+        ],
+        "postParagraphs": [
+          "A diferença objetiva entre os dois Hórus: o Elite declara 400 mg em 13 g de pó, e o Hórus de 300 g, 150 mg em 8,4 g; o Elite custa mais por pote, por porção e por 100 g."
+        ],
+        "emphasis": "Antes de comparar potes, olhe a quantidade de pó: os 400 mg do Elite são 13 g de pó, dois dosadores de 6,5 g, a quantidade diária indicada no rótulo, e não a cafeína de um dosador.",
+        "links": [
+          {
+            "label": "Ver o Hórus Elite na Max Titanium",
+            "href": "https://www.maxtitanium.com.br/horus-elite-390g/p",
+            "sponsored": true
+          }
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Qual é o cupom da Max Titanium? É o MAX10EMCASACOMCECILIA, com até 10% OFF, em todas as formas de pagamento; as regras estão no capítulo de preço.",
+          "Hórus Elite tem quantos mg de cafeína? A tabela declara 400 mg em 13 g de pó, nos três sabores; são dois dosadores de 6,5 g, a quantidade diária indicada no rótulo. A tabela por sabor está acima.",
+          "Hórus Elite tem 390 g? Sim: o pote é de 390 g, e a tabela indica cerca de 30 porções de 13 g de pó.",
+          "Hórus Elite tem tabela nutricional por sabor? Tem: Pink Lemonade, Red Explosion e Orange Nitro. A cafeína é igual nos três, e mudam calorias, açúcares e sódio.",
+          "Hórus Elite tem sabor de frutas vermelhas? Não: os sabores do Elite são Pink Lemonade, Red Explosion e Orange Nitro. Frutas vermelhas é um sabor do Hórus de 300 g."
+        ]
+      }
+    ],
+    "pros": [],
+    "cons": [],
+    "coupon": "MAX10EMCASACOMCECILIA",
+    "affiliate": "max-titanium",
+    "editorialNote": "Não usamos os produtos. Podemos receber comissão pelo cupom MAX10EMCASACOMCECILIA.",
+    "relatedArticles": [
+      {
+        "slug": "pre-treino-max-titanium-horus-ou-egide"
+      },
+      {
+        "slug": "max-titanium-ou-dux"
+      },
+      {
+        "slug": "whey-max-titanium-qual-escolher"
+      },
+      {
+        "slug": "cupom-max-titanium-como-usar"
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "Leve o Hórus Elite se a cafeína por porção da tabela decide e você tem mais de 19 anos: são 400 mg em 13 g de pó, contra 150 mg em 8,4 g no Hórus de 300 g.",
+        "Leve o Hórus de 300 g se você quer a menor porção e o menor preço por porção entre os quatro, pelo preço do cartão."
+      ],
+      "skipIf": [
+        "Passe no Elite se você quer menos cafeína por porção ou o menor preço por porção: o Hórus de 300 g tem menos cafeína e custa menos por porção.",
+        "Passe no Elite se você tem menos de 19 anos, está grávida ou amamentando: o rótulo indica o pote para maiores de 19 anos e diz que não deve ser consumido por gestantes, lactantes e crianças."
+      ]
+    }
+  },
+  {
+    "id": 1633,
+    "slug": "max-titanium-ou-dark-lab",
+    "locale": "pt",
+    "title": "Max Titanium ou Dark Lab: whey e creatina, proteína e preço por 100 g",
+    "seoTitle": "Max Titanium ou Dark Lab: whey e creatina, preço por 100 g",
+    "type": "Comparativo de Suplemento",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "Whey de 900 g e creatina da Max Titanium e da Dark Lab comparados por proteína e preço por 100 g, com o preço do site de cada loja e o cupom de até 10% da Max.",
+    "metaDescription": "MAX10EMCASACOMCECILIA dá até 10% OFF na Max Titanium. Whey e creatina da Max e da Dark Lab: proteína e preço por 100 g.",
+    "publishedAt": "1 de dezembro de 2026",
+    "publishedAtISO": "2026-12-01",
+    "draft": false,
+    "isNew": true,
+    "image": "/images/reviews/max-titanium/max-titanium-ou-dark-lab-capa.webp",
+    "imageAlt": "Pote de 900 g do 100% Whey da Max Titanium, sabor baunilha, ao lado do pote de creatina de 300 g da mesma marca.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "No whey de 900 g, as duas marcas declaram 21 g de proteína em 30 g de pó, e a Dark Lab custa menos por 100 g de proteína. Na creatina, a Dark Lab também sai abaixo por 100 g nos três potes. A Max tem o selo Creapure num pote e até 10% OFF com o MAX10EMCASACOMCECILIA."
+        ]
+      },
+      {
+        "heading": "Whey de 900 g: a mesma proteína em 30 g de pó, o preço por 100 g de proteína não",
+        "paragraphs": [
+          "No whey de 900 g, as duas marcas declaram 21 g de proteína em 30 g de pó, então quem decide é o preço, e nele a Dark Lab sai abaixo da Max no refil e no pote. A loja informa: a tabela nutricional da Max, no sabor baunilha, traz 30 g por dose com 21 g de proteína, tanto no pote quanto no refil. A página da Dark Lab diz o mesmo."
+        ],
+        "comparisonTable": {
+          "caption": "Preços do site em 01/12, no cartão, sem Pix e sem cupom. Max: dose e proteína pela tabela da baunilha. Dark Lab: dose e proteína pelo texto da página. Fora da conta: o concentrado de 1 kg da Dark Lab, que não traz a proteína por dose na página.",
+          "headers": [
+            "Produto",
+            "Preço do site",
+            "Doses no pote",
+            "Proteína no pote",
+            "R$ por dose",
+            "R$ por 100 g de proteína"
+          ],
+          "rows": [
+            [
+              "Max 100% Whey Refil 900 g",
+              "R$ 196,39",
+              "30",
+              "630 g",
+              "R$ 6,55",
+              "R$ 31,17"
+            ],
+            [
+              "Max 100% Whey Pote 900 g",
+              "R$ 210,39",
+              "30",
+              "630 g",
+              "R$ 7,01",
+              "R$ 33,40"
+            ],
+            [
+              "Dark Lab 100% Whey Refil 900 g",
+              "R$ 129,89",
+              "30",
+              "630 g",
+              "R$ 4,33",
+              "R$ 20,62"
+            ],
+            [
+              "Dark Lab 100% Whey Pote 900 g",
+              "R$ 169,89",
+              "30",
+              "630 g",
+              "R$ 5,66",
+              "R$ 26,97"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Conta nossa, pelo preço do site e pela proteína de cada embalagem: a cada 100 g de proteína, o refil da Dark Lab sai R$ 10,55 abaixo do refil da Max, e o pote dela, R$ 6,43 abaixo do pote da Max. Nas duas marcas o pote custa mais que o refil e traz a mesma proteína: escolha o pote pela embalagem, não pela conta.",
+          "A medida da dose de 30 g muda de uma embalagem para outra: o pote da Max pede 2 dosadores, o refil pede 3 colheres de sopa cheias, e a Dark Lab fala em 1 dosador.",
+          "Quem tem alergia olha o sabor antes do preço. A Max declara que o whey contém derivados de leite e de soja, contém lactose e pode conter ovo. Baunilha e chocolate não têm glúten, mas o Cookies & Cream contém trigo. Na Dark Lab, confira a tabela e os alergênicos na embalagem que chegar.",
+          "Quem procura outro whey da Max (Whey Pro, Top Whey 3W, IsoWhey ou Super Whey) acha a linha inteira no [guia de whey da Max](/reviews/whey-max-titanium-qual-escolher)."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/max-titanium/max-titanium-ou-dark-lab-whey-tabela-baunilha.webp",
+            "alt": "Tabela nutricional do 100% Whey Pote 900 g da Max Titanium, sabor baunilha: porção de 30 g com 21 g de proteína.",
+            "caption": "Tabela da baunilha, a que decide a proteína por dose. Imagem: Max Titanium.",
+            "objectFit": "contain",
+            "aspectRatio": 0.695,
+            "href": "https://www.maxtitanium.com.br/100-whey-pote-900g/p"
+          }
+        ]
+      },
+      {
+        "heading": "Creatina: o preço por 100 g primeiro, porque a porção pode mudar por pote",
+        "paragraphs": [
+          "Na creatina, a conta principal é o preço por 100 g, porque a porção declarada pode mudar de uma embalagem para outra. Por 100 g, a Dark Lab sai abaixo da Max nos três tamanhos, e nas duas marcas o pote maior baixa o preço. A tabela da Max traz 5 g (5.000 mg) por porção nos três potes. Na Dark Lab, as páginas dos potes de 300 g e de 1 kg também falam em 5 g, e a do pote de 500 g fala em 3 g. A coluna \"Preço por 5 g\" usa 5 g nos seis potes; confira a porção da embalagem que chegar."
+        ],
+        "comparisonTable": {
+          "caption": "Mesma leitura de preços do quadro do whey, no cartão, sem Pix e sem cupom. R$ por 100 g = preço do pote ÷ gramas do pote × 100. Preço por 5 g = preço do pote ÷ número de porções de 5 g pelo peso.",
+          "headers": [
+            "Pote",
+            "Max: preço",
+            "Max: R$ por 100 g",
+            "Max: Preço por 5 g",
+            "Dark Lab: preço",
+            "Dark Lab: R$ por 100 g",
+            "Dark Lab: Preço por 5 g"
+          ],
+          "rows": [
+            [
+              "300 g (60 porções de 5 g)",
+              "R$ 59,90",
+              "R$ 19,97",
+              "R$ 1,00",
+              "R$ 34,89",
+              "R$ 11,63",
+              "R$ 0,58"
+            ],
+            [
+              "500 g (100 porções de 5 g)",
+              "R$ 87,53",
+              "R$ 17,51",
+              "R$ 0,88",
+              "R$ 45,89",
+              "R$ 9,18",
+              "R$ 0,46"
+            ],
+            [
+              "1 kg (200 porções de 5 g)",
+              "R$ 119,90",
+              "R$ 11,99",
+              "R$ 0,60",
+              "R$ 82,89",
+              "R$ 8,29",
+              "R$ 0,41"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "A cada 100 g, a Max custa R$ 8,34 a mais que a Dark Lab no pote de 300 g, R$ 8,33 a mais no de 500 g e R$ 3,70 a mais no de 1 kg. Os potes da Max estão no site da loja: [300 g](https://www.maxtitanium.com.br/creatina-pote-300g/p), [500 g](https://www.maxtitanium.com.br/creatine-pote-500g/p) e [1 kg](https://www.maxtitanium.com.br/creatina-1kg/p).",
+          "Nos ingredientes, a Max declara creatina monohidratada com antiumectante (dióxido de silício) nos potes de 300 g a 1 kg. A Dark Lab vende a dela com o nome Creatina Monoidratada.",
+          "Quem toma uma porção por dia e já sabe que vai continuar fica com o pote de 1 kg, o mais barato por 100 g nas duas marcas: dura 200 dias, contra 60 do pote de 300 g. Quem só quer testar a marca gasta menos no pote de 300 g, nas duas marcas."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/max-titanium/max-titanium-ou-dark-lab-creatina-tabela-300g.webp",
+            "alt": "Tabela nutricional da Creatina 300 g da Max Titanium: porção de 5 g, 60 porções por embalagem.",
+            "caption": "Tabela do pote de creatina de 300 g. Imagem: Max Titanium.",
+            "objectFit": "contain",
+            "aspectRatio": 1.5856,
+            "href": "https://www.maxtitanium.com.br/creatina-pote-300g/p"
+          }
+        ]
+      },
+      {
+        "heading": "Creapure: o selo aparece só em um pote da Max",
+        "paragraphs": [
+          "A Max declara o selo Creapure no pote de 250 g, com creatina produzida na Alemanha pela Alzchem; os potes de 300 g, 500 g e 1 kg não declaram. O de 250 g tem 50 porções de 5 g e custa R$ 139,89, ou R$ 55,96 por 100 g, mais que o dobro de qualquer pote do quadro acima. A página da Dark Lab não cita Creapure em nenhuma das três creatinas.",
+          "O selo diz de onde vem a matéria-prima; a porção do rótulo segue em 5 g. Quem quer o selo escrito no pote tem uma opção, e ela está na Max. Quem decide só pelo preço por 100 g deixa o Creapure de lado."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/max-titanium/max-titanium-ou-dark-lab-creapure-250g.webp",
+            "alt": "Pote de 250 g da Creatina Creapure da Max Titanium, de frente.",
+            "caption": "O Creapure 250 g, o único pote da Max com o selo declarado. Imagem: Max Titanium.",
+            "objectFit": "contain",
+            "aspectRatio": 0.8773,
+            "href": "https://www.maxtitanium.com.br/creatina-creapure-250g/p"
+          }
+        ]
+      },
+      {
+        "heading": "Cupom da Max: o que o MAX10EMCASACOMCECILIA muda na conta",
+        "paragraphs": [
+          "O MAX10EMCASACOMCECILIA dá até 10% OFF na Max Titanium, vale em todas as formas de pagamento, em conta nova e antiga, e soma com as promoções do site. O código vai no campo \"Cupom de Desconto\" do carrinho; as regras estão na [página da loja](/cupons/max-titanium). A Dark Lab não tem cupom nosso.",
+          "O código encurta a distância, sem inverter a ordem dos quadros. Com 10% sobre o preço do site, o refil da Max iria a R$ 28,06 por 100 g de proteína, e a creatina, a R$ 17,97, R$ 15,76 e R$ 10,79 por 100 g nos potes de 300 g, 500 g e 1 kg, contra R$ 11,63, R$ 9,18 e R$ 8,29 da Dark Lab. É conta sobre o preço do site, não o valor de um carrinho.",
+          "Frete grátis e brinde contam sobre o valor final, depois do cupom. O mínimo do frete grátis vai de R$ 104 na capital de São Paulo a R$ 599 no Norte: num carrinho no limite, confira se o frete e o brinde continuam lá depois de aplicar o código."
+        ]
+      },
+      {
+        "heading": "Quem escolhe o quê",
+        "paragraphs": [
+          "Sem uma vencedora geral: cada perfil pesa uma coisa."
+        ],
+        "bullets": [
+          "Menor preço por 100 g de proteína no whey de 900 g: a Dark Lab, no refil e no pote, pelos preços do quadro (R$ 20,62 contra R$ 31,17 nos refis).",
+          "Menor preço por 100 g na creatina: a Dark Lab nos três tamanhos; a diferença é menor no pote de 1 kg.",
+          "Pote de entrada para testar a marca: o de 300 g, nas duas marcas; o da Dark Lab custa menos.",
+          "Selo Creapure escrito no pote: a Max, no de 250 g; a Dark Lab não cita o selo.",
+          "Quem já compra na Max: o MAX10EMCASACOMCECILIA dá até 10% OFF, e na creatina o pote de 1 kg é o menor preço por 100 g da marca."
+        ],
+        "postParagraphs": [
+          "Quanto tomar, ou se um suplemento cabe no seu caso, é pergunta para médico ou nutricionista; aqui entra só o que o rótulo e a página declaram."
+        ],
+        "emphasis": "O que separa as duas marcas é o preço por 100 g e o que você quer ver escrito no pote. Quem decide pela conta acha a resposta no quadro; quem decide pelo selo ou pelo cupom acha na Max."
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Dark Lab ou Max Titanium: qual o melhor? Depende do critério. No preço por 100 g de proteína do whey e no preço por 100 g da creatina, a Dark Lab sai abaixo nos quadros acima; no selo Creapure e no cupom, a Max.",
+          "Qual é o cupom da Max Titanium? MAX10EMCASACOMCECILIA, com até 10% OFF. Ele vai no campo \"Cupom de Desconto\" do carrinho e vale em todas as formas de pagamento.",
+          "A creatina de 300 g da Max rende quantas doses? São 60 porções de 5 g, pela tabela nutricional do pote. O preço de cada tamanho, por 100 g e por 5 g, está no quadro da creatina.",
+          "Qual creatina é mais pura: Dark Lab ou Max Titanium? O que dá para comparar é o que está escrito: a Max declara o selo Creapure só no pote de 250 g, e a página da Dark Lab não cita selo em nenhuma das três creatinas."
+        ]
+      }
+    ],
+    "pros": [],
+    "cons": [],
+    "coupon": "MAX10EMCASACOMCECILIA",
+    "affiliate": "max-titanium",
+    "editorialNote": "Podemos receber comissão pelo cupom MAX10EMCASACOMCECILIA. Ninguém da equipe usou os produtos.",
+    "relatedArticles": [
+      {
+        "slug": "whey-max-titanium-qual-escolher"
+      },
+      {
+        "slug": "creatina-max-titanium-qual-pote"
+      },
+      {
+        "slug": "black-skull-ou-dark-lab"
+      },
+      {
+        "slug": "cupom-max-titanium-como-usar"
+      },
+      {
+        "slug": "kit-max-titanium-quando-compensa"
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "Leve a Dark Lab se o menor preço por 100 g de proteína no whey de 900 g e o menor preço por 100 g na creatina decidem a compra, nos três tamanhos de pote.",
+        "Leve a Max se você quer o selo Creapure declarado no pote de 250 g ou se a compra já é da Max e vai usar o MAX10EMCASACOMCECILIA, com até 10% OFF."
+      ],
+      "skipIf": [
+        "Passe na Dark Lab se o selo Creapure escrito no pote é o que você procura: nenhuma das três creatinas dela cita o selo.",
+        "Passe na Max se o menor preço por 100 g é o único critério: nos quadros, ela fica atrás da Dark Lab no whey e nos três potes de creatina, mesmo com os 10% do cupom."
+      ]
+    }
   }
 ];
 

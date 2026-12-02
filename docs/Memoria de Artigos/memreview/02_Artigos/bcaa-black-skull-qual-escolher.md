@@ -8,9 +8,9 @@ category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Guia de Escolha"
 anexo_tipo: "Anexo-Suplementos-Alimentos"
-status: "briefing"
+status: "pronto-para-deploy"
 responsavel: "Claude"
-proxima_acao: "decisao-do-bruno"
+proxima_acao: "deploy-com-go-do-bruno"
 bloqueado_por: null
 pauta_id: "BK2"
 affiliate: "black-skull"
@@ -280,3 +280,238 @@ Se o 9EAA voltar ao preço de lista (R$ 99,90 no site), a dose passa a R$ 1,67 (
 - **Frete e prazo:** as regras de frete são de 12/11 (dossiê). Reler no dia.
 - **Mídia:** as fotos e tabelas estão em `scratchpad\bk\`, não na pasta de imagens do projeto. Para virar mídia, seguir `GUIA-MIDIA-EDITORIAL.md` e o hook de commit.
 - **Pontuação:** scores são estimativa de Claude, para o Bruno ajustar.
+
+# Rascunho (Job 2, 30/11/2026)
+
+**title:** BCAA 2400 ou 9EAA Black Skull: aminoácidos, tabela e preço por porção
+**seoTitle:** BCAA 2400 ou 9EAA Black Skull: tabela e preço por porção
+**metaDescription:** Com o código CECILIA10, 10% OFF na Black Skull. BCAA 2400 em tabletes e 9EAA em pó: os aminoácidos de cada rótulo e o preço por porção.
+**description:** O BCAA 2400 em tabletes e o 9EAA em pó da Black Skull, lado a lado: os aminoácidos que cada rótulo declara, como tomar, os avisos da loja e o preço por porção.
+**category:** guias-praticos-utilidade | **reviewKind:** guia | **type:** Guia de Escolha | **affiliate:** black-skull | **coupon:** CECILIA10 | **somente-pt**
+
+Convenção do rascunho: `[RELER 01/12]` marca cada preço, cada conta e cada frase de ordem que depende do preço de 30/11. As marcas saem do texto final depois da releitura.
+
+## Resposta rápida
+
+O BCAA 2400 tem leucina, isoleucina e valina em 4 tabletes. O 9EAA reúne esses três e outros seis aminoácidos em uma porção de 5 g de pó. Somando só os três que ambos têm, são 2.400 mg no BCAA e 2.000 mg no 9EAA. Com o código CECILIA10, 10% OFF em todo o site.
+
+## Dois produtos, duas listas
+
+O 9EAA não é BCAA. O BCAA 2400 declara três aminoácidos de cadeia ramificada: leucina, isoleucina e valina. O 9EAA declara esses três e mais seis, os nove aminoácidos essenciais.
+
+| Aminoácido | BCAA 2400 (porção de 4 tabletes) | 9EAA (porção de 5 g) |
+|---|---|---|
+| Leucina | 1.200 mg | 1.000 mg |
+| Isoleucina | 600 mg | 500 mg |
+| Valina | 600 mg | 500 mg |
+| Lisina | não tem | 315 mg |
+| Fenilalanina | não tem | 265 mg |
+| Histidina | não tem | 250 mg |
+| Triptofano | não tem | 250 mg |
+| Treonina | não tem | 200 mg |
+| Metionina | não tem | 200 mg |
+| Total declarado | 2.400 mg | 3.480 mg |
+
+*Legenda: quantidades por porção, da tabela nutricional de cada produto.*
+
+Somando só os três de cadeia ramificada, a porção do BCAA 2400 traz mais: 2.400 mg, contra 2.000 mg na porção do 9EAA.
+
+A Black Skull não vende hoje BCAA em pó nem pote de 30 tabletes. O BCAA do site é o 2400 de 100 tabletes. Glutamina é outro aminoácido e tem [guia próprio](/reviews/glutamina-qual-escolher-black-skull-max-probiotica).
+
+## BCAA 2400 de 100 tabletes: três aminoácidos, sem preparo
+
+Serve para quem quer só leucina, isoleucina e valina, em tablete, sem preparar bebida. Passe se você procura os nove essenciais: o tablete não traz os outros seis.
+
+O [BCAA 2400](https://www.blackskullusa.com.br/bcaa-2400--aminoacidos--100-tablets/p) tem porção de 4 tabletes (4,8 g), e o pote de 100 tabletes rende 25 porções. A tabela declara 0 kcal, 0 g de carboidrato, 0 g de proteína e 0 g de gordura por porção.
+
+[Imagem 1 do plano: tabela nutricional do BCAA 2400, com a porção de 4 tabletes]
+
+Além dos três aminoácidos, a lista de ingredientes traz celulose, PVP, dióxido de silício, HPMC e triacetina. A página do produto diz que ele não contém glúten.
+
+## 9EAA de 300 g: nove aminoácidos em pó
+
+Serve para quem quer os nove aminoácidos essenciais e não se importa de preparar a bebida. Passe se você quer só os três de cadeia ramificada: no 9EAA, eles vêm em quantidade menor e junto com outros seis.
+
+[Imagem 2 do plano: pote do 9EAA de 300 g]
+
+O [9EAA](https://www.blackskullusa.com.br/9eaa-black-skull/p) tem porção de 5 g (1 dosador), e o pote de 300 g rende 60 porções. A porção tem 2 kcal e 0,6 g de carboidrato; açúcares, proteína e gordura aparecem zerados.
+
+[Imagem 3 do plano: tabela nutricional do 9EAA de 300 g, com a porção de 5 g]
+
+Olhe os ingredientes antes de comprar: além dos aminoácidos, o pó leva maltodextrina, sucralose, clorofila e aromatizantes. A página do produto diz que ele não contém lactose nem glúten, e a lista não traz cafeína. O único sabor é limão.
+
+## Como tomar e até quando consumir
+
+A loja informa: o BCAA 2400 é tomado em 4 tabletes, uma vez ao dia, com água; o 9EAA, em 1 dosador (5 g) dissolvido em 150 mL de água gelada.
+
+Conta nossa: com uma porção por dia, o pote do BCAA dura 25 dias, e o do 9EAA, 60. Depois de aberto, o BCAA deve ser consumido em até 30 dias, guardado em local seco e ao abrigo da luz. O pote de 9EAA rende 60 porções, e a marca recomenda consumir o produto em até 60 dias após retirar o lacre.
+
+Os dois trazem a mesma recomendação: são para adultos acima de 19 anos e devem ser consumidos com orientação de profissional de saúde. Quem tem condição de saúde ou já toma outros suplementos acerta a quantidade com médico ou nutricionista.
+
+## Preço por porção e a conta com o código
+
+| Produto | Porção do rótulo | Porções | Preço do site | R$ por porção | Com CECILIA10 |
+|---|---|---|---|---|---|
+| BCAA 2400, 100 tabletes | 4 tabletes (4,8 g) | 25 | R$ 39,90 | R$ 1,60 | R$ 35,91, a R$ 1,44 por porção |
+| 9EAA, 300 g | 1 dosador (5 g) | 60 | R$ 99,90 | R$ 1,67 | R$ 89,91, a R$ 1,50 por porção |
+
+*Legenda: preços de venda do site em 01/12, sem cupom e sem frete. R$ por porção = preço ÷ porções do rótulo. A coluna "Com CECILIA10" é a conta de 10% sobre o preço do site.*
+
+O CECILIA10 dá 10% OFF em todo o site, em todas as formas de pagamento. Digite o código no campo "Cupom de Desconto" da sacola e clique em Adicionar; o valor final é o que aparece no resumo do pedido. As outras regras, como a do frete grátis, estão na [página do cupom Black Skull](/cupons/black-skull).
+
+## Qual escolher
+
+Quem quer só os três de cadeia ramificada, em tablete e sem preparar bebida, fica com o BCAA 2400. Quem quer os nove essenciais, em pó, fica com o 9EAA. O preço de cada porção, com e sem o código, está na tabela acima.
+
+> **Emphasis (assinado):** BCAA e 9EAA não são a mesma lista. Escolha pela tabela do rótulo, e só depois pelo preço da porção.
+
+## Perguntas frequentes
+
+BCAA Black Skull para que serve? Para quem quer leucina, isoleucina e valina em tablete, sem preparar bebida. O rótulo declara só esses três aminoácidos; as quantidades estão na primeira tabela.
+
+9EAA é BCAA? Não. O 9EAA declara nove aminoácidos essenciais, e os três do BCAA são parte deles; a comparação está na primeira tabela.
+
+Quanto tomar de BCAA? O rótulo traz a porção de 4 tabletes, uma vez ao dia, com água. Os avisos estão na seção "Como tomar e até quando consumir".
+
+BCAA engorda? A tabela do BCAA 2400 declara 0 kcal por porção de 4 tabletes.
+
+9EAA tem cafeína? A lista de ingredientes não traz cafeína.
+
+Qual é o cupom da Black Skull? É o CECILIA10, com 10% OFF em todo o site e em todas as formas de pagamento.
+
+## editorialNote
+
+Podemos receber comissão pelo cupom CECILIA10. Ninguém da equipe usou os produtos.
+
+## decision
+
+- **takeIf:**
+  1. Leve o BCAA 2400 se você quer só leucina, isoleucina e valina, em tablete, sem preparar bebida.
+  2. Leve o 9EAA se a lista que você procura são os nove aminoácidos essenciais, em pó, num dosador de 5 g.
+- **skipIf:**
+  1. Passe no 9EAA se você quer só os três de cadeia ramificada: no 9EAA, eles vêm junto com outros seis.
+  2. Passe no BCAA se a sua busca é pela lista dos nove essenciais: o tablete não traz os outros seis.
+
+## relatedArticles sugeridos (só slug)
+
+`glutamina-qual-escolher-black-skull-max-probiotica`, `creatina-black-skull-qual-escolher`, `whey-black-skull-qual-escolher`, `bcaa-max-titanium-qual-escolher`
+
+Links internos no corpo (2): `/cupons/black-skull` (página da loja, uma vez) e `/reviews/glutamina-qual-escolher-black-skull-max-probiotica` (uma frase). O guia do BCAA da Max Titanium fica só nos relacionados, fora do corpo (briefing). Links de produto (o nome do produto no capítulo dele e o `href` da foto do pote) e botão: site oficial da Black Skull, com `sponsored`, como nos outros artigos da loja no ar. Não há link de afiliado; o `cta.url` é o `offerUrl` (`https://www.blackskullusa.com.br/`).
+
+## Plano de imagens
+
+Capa (Job 6): foto oficial do pote do BCAA 2400 de 100 tabletes, da loja. Sem IA; a licença e o uso da foto ficam para confirmar pelo `GUIA-MIDIA-EDITORIAL.md` [PENDENTE: licença].
+
+| # | Seção | Mostra | Origem | Alt sugerido | Legenda sugerida | href |
+|---|---|---|---|---|---|---|
+| 1 | BCAA 2400 de 100 tabletes | Tabela nutricional do BCAA 2400 (porção de 4 tabletes, 25 porções, leucina, isoleucina e valina) | Imagem da loja, `ids/165594` (`scratchpad\bk\bcaa2400-tabela.jpg`) | Tabela nutricional do BCAA 2400 Black Skull: porção de 4 tabletes, com leucina, isoleucina e valina | Tabela nutricional do BCAA 2400. Imagem: Black Skull. | nenhum |
+| 2 | 9EAA de 300 g | Pote do 9EAA de 300 g, sabor limão, de frente | Foto oficial da página do produto, a baixar no Job 6 [PENDENTE: mídia] | Pote do 9EAA Black Skull de 300 g, sabor limão, de frente | 9EAA de 300 g, sabor limão. Imagem: Black Skull. | `https://www.blackskullusa.com.br/9eaa-black-skull/p` (sponsored) |
+| 3 | 9EAA de 300 g | Tabela nutricional do 9EAA (porção de 5 g, nove aminoácidos essenciais) | Imagem da loja, `ids/165590` (`scratchpad\bk\9eaa-tabela.jpg`) | Tabela nutricional do 9EAA Black Skull de 300 g: porção de 5 g, com nove aminoácidos essenciais | Tabela nutricional do 9EAA de 300 g. Imagem: Black Skull. | nenhum |
+
+O pote do BCAA 2400 é a capa e não repete no corpo; o capítulo dele fica com a tabela. Nenhuma tabela entra no ar sem o Bruno escolher (pergunta 4 do briefing). Caminhos em `/images/reviews/black-skull/` são sugestão; o nome final sai do Job 6.
+
+## Preços a reler em 01/12
+
+Preços lidos na API VTEX (`products/search`) em 30/11, de venda do site, sem cupom:
+- BCAA 2400, 100 tabletes, `https://www.blackskullusa.com.br/bcaa-2400--aminoacidos--100-tablets/p`: R$ 39,90. Se voltar a R$ 49,90, a porção passa a R$ 2,00, e com o CECILIA10 como conta, a R$ 1,80.
+- 9EAA, 300 g, `https://www.blackskullusa.com.br/9eaa-black-skull/p`: R$ 49,95. Se voltar a R$ 99,90, a porção passa a R$ 1,67, e com o CECILIA10 como conta, a R$ 1,50.
+- Frete: os mínimos de frete grátis (dossiê de 12/11) saíram do corpo no Job 3; o texto só aponta a página do cupom. Nada a reler aqui.
+
+O preço de 30/11 pode ser de campanha; a releitura de 01/12 decide o número final. Refazer depois da releitura: a resposta rápida, a tabela de preço (porção, código e coluna por grama), a data da legenda, os dois números do "Qual escolher" e a primeira frase do capítulo de preço ("o 9EAA custa cerca de metade do BCAA 2400"), que só vale enquanto a ordem dos preços se mantiver.
+
+## Fontes por afirmação
+
+| Afirmação | Fonte |
+|---|---|
+| Porção, porções, aminoácidos, kcal e zeros do BCAA 2400 | Tabela nutricional em imagem, `ids/165594`, 30/11 |
+| Porção, porções, aminoácidos, kcal e carboidrato do 9EAA | Tabela nutricional em imagem, `ids/165590`, 30/11 |
+| 2.000 mg de cadeia ramificada na porção do 9EAA | Soma nossa de leucina, isoleucina e valina da mesma tabela (1.000 + 500 + 500) |
+| Ingredientes, "não contém glúten" (BCAA), "não contém lactose nem glúten" e sem cafeína (9EAA) | Ficha de cada produto, API `products/search/<slug>`, 30/11 |
+| Modo de uso, adultos acima de 19 anos, consulta profissional e prazo após o lacre | Ficha de cada produto, 30/11 |
+| Sabor limão como único do 9EAA; sem BCAA em pó nem de 30 tabletes à venda | API de catálogo e sitemap de produtos (80 itens), 30/11 |
+| Preços de venda de 30/11 | API VTEX, `products/search`, 30/11 |
+| CECILIA10: 10% OFF em todo o site, todas as formas de pagamento | Decisão do Bruno de 13/10 e 14/10 |
+| Campo "Cupom de Desconto" da sacola e botão Adicionar | `creatina-black-skull-qual-escolher` e `cupom-black-skull-como-usar` (no ar); teste de sacola registrado em `couponsData.ts` |
+
+## Revisão (Job 3, 30/11/2026)
+
+**Veredito:** APROVADO COM PENDÊNCIAS (releitura de preço em 01/12 e três pontos para o Bruno, abaixo). Resposta rápida: 59 palavras. Description: 159 caracteres. metaDescription: 135 caracteres, código terminando no caractere 22, sem R$ e sem data. Title: 69 caracteres; seoTitle: 56. Datas no corpo: 1 (legenda da tabela de preço). `decision`: sem R$ e sem markdown.
+
+Revisão feita sobre o briefing e o rascunho, sem reabrir a loja: os números de rótulo foram conferidos contra a matriz de claims do briefing, não contra as imagens. Contas refeitas, todas batem: 39,90 ÷ 25 = 1,60; 49,95 ÷ 60 = 0,83; com 10%, 35,91 (1,44 por porção) e 44,96 (0,75 por porção); por grama, 0,67 e 0,24; somas de 2.400 mg e 3.480 mg; cenários de volta ao preço de lista (2,00 e 1,80; 1,67 e 1,50).
+
+### O que mudou (antes → depois)
+
+- **"Dose":** "preço por dose", "R$ por dose", "a dose sai a" no título, seoTitle, metaDescription, description, resposta rápida, tabela, veredito e cartão → "porção", com a quantidade dita ("porção de 4 tabletes", "porção de 5 g"). O rótulo fala em porção; zero "dose" no texto do leitor.
+- **Link da Max no corpo:** a frase "Quem procura BCAA de outra marca encontra o guia do BCAA da Max Titanium" saiu (o briefing tira a Max do corpo); o slug segue nos relacionados. Links internos no corpo: 3 → 2.
+- **Glutamina:** frase de encaminho no veredito → uma frase em "Dois produtos, duas listas".
+- **Frete:** o parágrafo dos mínimos (R$ 199,90 a R$ 299,90, do dossiê de 12/11) saiu; não decide entre os dois produtos. Ficou "As outras regras, como a do frete grátis, estão na página do cupom".
+- **Rótulos (C9):** "A loja informa:" 3 vezes → 1 (no "Como tomar"); "Conta nossa:" 1, agora com as duas durações de pote juntas.
+- **"Ficha" (voz, regra 18):** "a ficha diz", "a ficha indica", "a ficha pede", "avisos da ficha" → "a página do produto diz", "o rótulo traz", "avisos da loja".
+- **Lista de números em prosa:** os dois parágrafos com mg de cada aminoácido → uma tabela lado a lado na primeira seção, e uma frase com o que ela mostra: nos três de cadeia ramificada, a porção do BCAA traz 2.400 mg contra 2.000 mg na do 9EAA (soma da tabela).
+- **Prazo depois de aberto, novo:** 60 porções e 60 dias no 9EAA: "a conta fecha em cima do prazo: quem pula dias passa dos 60".
+- **Aviso de idade:** "a ficha indica o produto para adultos" → "são para adultos acima de 19 anos e devem ser consumidos com orientação de profissional de saúde"; a orientação profissional saiu do FAQ e ficou uma vez.
+- **Data (C2):** "Os preços são de venda no site em 30/11" na prosa → a data foi para a legenda da tabela de preço.
+- **Número repetido (C6):** o capítulo de preço repetia os quatro valores da tabela antes dela → uma frase que decide ("o 9EAA custa cerca de metade do BCAA 2400", marcada para reler). Veredito: seis valores → dois, o da porção com o código de cada produto.
+- **Cupom (C13d):** entrou onde digitar (campo "Cupom de Desconto" da sacola, Adicionar), como nos artigos da loja no ar.
+- **FAQ:** "A ficha traz efeitos no corpo que este texto não repete" (bastidor) → resposta pela situação; entrou "BCAA engorda?" (estava no esqueleto), só com as 0 kcal da tabela.
+- **Títulos de capítulo:** "Preço por dose: o que a loja cobra hoje" → "Preço por porção e a conta com o código"; capítulos de produto sem repetir "por porção".
+- **Resposta rápida:** abre com "São produtos diferentes" e fecha com a instrução ("Escolha pela lista de aminoácidos antes do preço").
+- **Links de produto e imagens:** o nome de cada produto ganhou link para a página dele no site oficial (sponsored); o plano ganhou a foto do pote do 9EAA com `href` (C8) e passou a 3 imagens; legendas trocadas por "Tabela nutricional do …. Imagem: Black Skull.".
+
+### Checklist
+
+Itens 1 a 10: passam (item 9 com 3 imagens no plano; `editorialNote` curto e sem data; 2 links internos, relativos). C1: valores com R$, todos na tabela de preço, sem conta passo a passo. C2: 1 data. C3: 0. C4: 0. C5: 0 no corpo. C6: corrigido. C7: 0. C8: foto do 9EAA no capítulo dele, com `href`; o pote do BCAA é a capa. C9: "A loja informa:" 1, "Conta nossa:" 1. C10: Anexo-Suplementos-Alimentos seguido. C11: sem conflito. C12: corrigido no capítulo de preço. C13: o veredito decide pela lista, sem vencedora geral. C13b: 1 cartão, com julgamento. C13c: `decision` sem R$, sem primeira pessoa e sem efeito. C13d: pergunta literal do cupom no FAQ e checkout no corpo. C14: nenhum título em pergunta. Leitura em voz alta (resposta rápida e "Como tomar"): soa como pessoa ajudando.
+
+### Para o Bruno
+
+- **Releitura de 01/12:** refazer a resposta rápida, a tabela de preço, os dois números do veredito e a data da legenda, e tirar os marcadores. A frase "o 9EAA custa cerca de metade do BCAA 2400" só vale com os preços de 30/11: se o 9EAA voltar a R$ 99,90 e o BCAA ficar em R$ 39,90, a ordem inverte (R$ 1,67 contra R$ 1,60 por porção).
+- **Coluna "R$ por grama de aminoácido":** soma aminoácidos de listas diferentes (três contra nove). Ficou só na tabela, com a legenda da conta, e saiu do veredito. Se preferir, sai inteira.
+- **Frontmatter e briefing não foram tocados** (só `status` e `proxima_acao`): `titulo_provisorio`, `seo_title` e `meta_description` ainda dizem "por dose". Alinhar com o rascunho na conversão para o JSON.
+- **Mídia:** falta baixar a foto do pote do 9EAA (Job 6); a licença da capa e a escolha das tabelas como imagem seguem pendentes (pergunta 4 do briefing).
+- **Aviso de idade:** a loja escreve "recomendação para adultos acima de 19 anos"; o texto diz "são para adultos acima de 19 anos".
+- A linha de volta no guia do BCAA da Max (seção 4 da Fila) segue sem executar.
+
+- Aplicado por Claude (30/11): a coluna "R$ por grama de aminoácido" saiu da tabela e da legenda (somava listas de 3 e de 9 aminoácidos).
+
+## Revisão externa aplicada (30/11/2026)
+
+- Resposta rápida abre pela composição (3 aminoácidos em 4 tabletes; 9 em 5 g; 2.400 mg × 2.000 mg nos três em comum); o preço fica na tabela. Saíram "São produtos diferentes", "a lista decide" e a frase de ordem de preço ("cerca de metade"), que dependia da releitura.
+- 9EAA: "a conta fecha em cima do prazo: quem pula dias passa dos 60" → "rende 60 porções, e a marca recomenda consumir em até 60 dias após retirar o lacre".
+- "Qual escolher" decide pela composição e aponta a tabela para o preço.
+
+## Capa e imagens (Job 6, aprovado por Bruno em 30/11/2026)
+
+Lote `docs/auditoria-capas/lote-20261130-black-skull-bk1-bk3/` (local, não versionado). Modelo do painel verde, fotos oficiais do catálogo público da Black Skull, logo do repositório.
+
+- Capa: `out/bcaa-black-skull-qual-escolher-capa.webp` → `/images/reviews/black-skull/bcaa-black-skull-qual-escolher-capa.webp` (1600×900, sha256 `c00df023ac4f…`, `imageFit: contain`). Chamada: BCAA 2400 / ou 9EAA? / 3 ou 9 aminoácidos. Alt: Pote de BCAA 2400 com 100 tabletes e pote de 9EAA de 300 g sabor limão, da Black Skull, ao lado do painel verde com o logo da marca.
+- Corpo (BCAA 2400 de 100 tabletes): `/images/reviews/black-skull/bcaa-black-skull-qual-escolher-tabela-bcaa-2400.webp` (965×1018, sha256 `45ca2cff0c34…`). Alt: Tabela nutricional do BCAA 2400: porção de 4,8 g (4 tabletes), com 1.200 mg de leucina, 600 mg de valina e 600 mg de isoleucina. Legenda: Tabela nutricional do BCAA 2400, porção de 4 tabletes.
+- Corpo (9EAA de 300 g): `/images/reviews/black-skull/bcaa-black-skull-qual-escolher-tabela-9eaa.webp` (852×1167, sha256 `237295eae3a3…`). Alt: Tabela nutricional do 9EAA: porção de 5 g (1 dosador), com os nove aminoácidos essenciais. Legenda: Tabela nutricional do 9EAA, porção de 5 g.
+- Origens, URLs e hashes de fonte: `MAPA-3-ROTAS-E-ALTS.json` do lote. Nenhuma foto da capa se repete no corpo.
+
+## Releitura de preços (01/12/2026)
+
+API pública VTEX (`products/search/<slug>/p`), campo `Price`, sem login e sem carrinho.
+
+- BCAA 2400, 100 tabletes: R$ 39,90 (riscado de R$ 49,90 fora). Sem mudança.
+- 9EAA, 300 g: voltou a R$ 99,90, igual ao preço de lista (em 30/11, R$ 49,95). Na tabela de preço: R$ 1,67 por porção e, com o CECILIA10 como conta, R$ 89,91, ou R$ 1,50 por porção. A legenda passou para 01/12.
+- O texto não tem frase de ordem de preço (a de "cerca de metade" saiu no Job 3), então só a tabela mudou. Agora a porção do 9EAA sai um pouco acima da do BCAA 2400 (R$ 1,67 contra R$ 1,60).
+- Ponto 2 para o Bruno (publicar com o preço de 30/11 ou reler no dia): resolvido pela releitura.
+
+## Job 4 (01/12/2026)
+
+- **id:** 1628. Arquivo: `content/reviews/bcaa-black-skull-qual-escolher.json`. `isNew: true`, `draft: false`, `locale: "pt"`, `publishedAt` "1 de dezembro de 2026", `publishedAtISO` "2026-12-01".
+- **Texto:** rascunho revisado com a releitura de 01/12 já aplicada (9EAA a R$ 99,90: R$ 1,67 por porção; com o código, R$ 89,91, R$ 1,50). Sem "[RELER" no JSON.
+- **Imagens:** capa e as duas tabelas do corpo (BCAA na seção do BCAA; 9EAA na seção do 9EAA). O pote do 9EAA do plano de imagens não está aprovado no Job 6 e ficou de fora.
+- **Decisões de conversão:**
+  - Os marcadores "[Imagem N do plano]" do rascunho viraram as imagens aprovadas no Job 6 dentro das seções.
+  - Links de produto ficaram em markdown no texto (sem flag sponsored, como nos JSONs existentes); o botão da loja está no `cta`.
+  - `cta.text` escrito a partir da frase do rascunho ("aplique o cupom CECILIA10 no carrinho"), sem claim novo.
+  - `emphasis` do "Qual escolher" recebeu a ênfase assinada do rascunho.
+- **Relacionados:** quatro slugs do rascunho, todos existentes.
+- **validate:content:** sem aviso nem erro para este slug.
+
+## Job 5 (01/12/2026)
+
+Ajuste da sessão principal: crédito "Imagem: Black Skull." nas duas legendas do corpo.
+
+Lote combinado na branch `feat/lote-0112-dp-bk-mx` (DP1, DP2, BK1 a BK3, MX5 a MX8). Mídia: as 33 imagens aprovadas no Job 6 foram copiadas com o hash conferido para `public/`, entraram no `data/media-manifest.json` (só inserções), subiram ao CDN por FTPS (GO do Bruno em 01/12: "pode concluir os jobs que faltam"), foram verificadas por HTTPS (`verified`) e entraram no mapa de entrega. Gates: `build-index`, `typecheck`, `validate:content` (sem erro; aviso do "17500" na MX5, que é nome de produto), `test-delivery-integration`, `phase5-export --check`, `npm run build` (todos os testes) e `test-review-delivery-html` passaram. A página da MX8 foi aberta no navegador (servidor local): capa, sumário, cupom e imagens pelo CDN. Status: pronto para deploy, que depende do GO do Bruno.
