@@ -16,6 +16,10 @@ enquanto faltar qualquer uma dessas peças, então o trabalho fica num branch de
   data ou número usa `getIntlLocale(locale)`, nunca o `htmlLang`.
 - Rotas estáticas: `src/app/(<chave>)/layout.tsx` e `src/app/(<chave>)/<chave>/coupons/yesstyle/page.tsx`, copiadas
   de um idioma existente.
+- `src/lib/reviewDocumentTitle.ts`: idioma de alfabeto latino entra em `LATIN_SCRIPT_LOCALES`, a lista dos idiomas em
+  que o título curto do artigo ganha ` - Em Casa com Cecília`. A lista é escrita à mão: idioma latino fora dela fica
+  sem o sufixo sem nenhum teste avisar. As medidas do `seoTitle` por escrita estão na seção 3 do
+  `docs/CONTRATO-ARTIGO-AFILIADO.md`.
 
 ## 2. Fonte
 
