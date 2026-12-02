@@ -18,7 +18,7 @@
   "metaDescription": "O EMCASA dá 15% OFF na HolyFoods. Projeto 21 Dias: o que vem no kit, a tabela de cada sachê, o preço por sachê e como preparar.",
   "publishedAt": "20 de novembro de 2026",
   "publishedAtISO": "2026-11-20",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-02",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/holyfoods/holyfoods-projeto-21-dias-capa-v2.webp",
@@ -69,7 +69,7 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "O Projeto 21 Dias reúne sete sachês de cada sopa: Vovó, Low Carb e Canja da Mamãe. Na oferta, o pack de um sabor e o Projeto 30 Dias custam menos por sachê. O de 21 exige um gasto menor para levar os três sabores. Todos levam água quente e preparo no fogão. No site oficial, o cupom EMCASA dá 15% OFF."
+        "O Projeto 21 Dias reúne sete sachês de cada sopa: Vovó, Low Carb e Canja da Mamãe. O pack de um sabor e o Projeto 30 Dias custam menos por sachê. O de 21 exige um gasto menor para levar os três sabores. Todos levam água quente e preparo no fogão. No site oficial, o cupom EMCASA dá 15% OFF."
       ]
     },
     {
@@ -94,10 +94,10 @@
         "O Projeto 21 Dias tem o menor total entre as duas opções com três sabores. O Projeto 30 Dias custa mais no pedido, mas cobra menos por sachê e traz dez unidades de cada sabor."
       ],
       "comparisonTable": {
-        "caption": "Preços de 22/11, sem frete. No Projeto 21 Dias, o valor com EMCASA é o total que o checkout mostrou; no pack e no Projeto 30 Dias, é a conta de 15% sobre o preço da campanha.",
+        "caption": "Preços de 22/11, na Black da HolyFoods, sem frete. No Projeto 21 Dias, o valor com EMCASA é o total que o checkout mostrou; no pack e no Projeto 30 Dias, é a conta de 15% sobre o preço da campanha.",
         "headers": [
           "Opção",
-          "Preço da campanha",
+          "Preço na Black",
           "Por sachê",
           "Com EMCASA"
         ],
@@ -123,8 +123,8 @@
         ]
       },
       "postParagraphs": [
-        "No teste no checkout, o Projeto 21 Dias fechou em R$ 87,47 com o EMCASA, R$ 4,17 por sachê. No pack e no Projeto 30 Dias, os mesmos 15% dariam R$ 3,56 por sachê. Confira no checkout quanto o código tira do seu pedido e quanto fica com o frete.",
-        "Preço de lista por sachê: R$ 7,00 no Projeto 21 Dias e R$ 5,99 no pack e no Projeto 30 Dias. O kit maior empata por sachê com o pack de um sabor.",
+        "No teste no checkout, na Black da loja, o Projeto 21 Dias fechou em R$ 87,47 com o EMCASA, R$ 4,17 por sachê. No pack e no Projeto 30 Dias, os mesmos 15% davam R$ 3,56 por sachê. Confira no checkout quanto o código tira do seu pedido e quanto fica com o frete.",
+        "Preço de lista por sachê: R$ 7,00 no Projeto 21 Dias e R$ 5,99 no pack e no Projeto 30 Dias. Com os 15% do EMCASA sobre a lista, a conta dá R$ 5,95 e R$ 5,09. O kit maior empata por sachê com o pack de um sabor.",
         "Se você quer começar por uma sopa, o [guia da HolyFoods](/reviews/holyfoods-e-boa) compara as versões avulsas."
       ],
       "images": [
@@ -219,7 +219,7 @@
       "heading": "Perguntas frequentes",
       "bullets": [
         "O que o 21 Dias do nome quer dizer? É o número de sachês do kit, sete de cada sopa, e o nome não promete resultado. A tabela mostra de 111 a 175 kcal por sachê seco, e só. A orientação sobre alimentação é de nutricionista ou médico.",
-        "O cupom EMCASA entra no Projeto 21 Dias? Entra. No teste no checkout, o código tirou 15% do preço do kit, que já estava com os 30% da campanha. Digite em Inserir cupom de desconto, na tela Finalizar compra, e confira a linha de desconto antes de pagar.",
+        "O cupom EMCASA entra no Projeto 21 Dias? Entra. No teste no checkout, o código tirou 15% do preço do kit, que já estava com os 30% da Black da loja. Digite em Inserir cupom de desconto, na tela Finalizar compra, e confira a linha de desconto antes de pagar.",
         "Dá para comprar um sabor só do Projeto 21 Dias? No kit, não: ele traz sete sachês de cada um dos três sabores. Para um sabor só, a loja vende o pack de sopa, com dez sachês.",
         "Precisa de sal na sopa do Projeto 21 Dias? A loja indica sal a gosto na panela. Como o sal muda o sódio do prato, a tabela do sachê não cobre o que você acrescentar."
       ]

@@ -309746,7 +309746,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "O EMCASA dá 15% OFF na HolyFoods. Projeto 21 Dias: o que vem no kit, a tabela de cada sachê, o preço por sachê e como preparar.",
     "publishedAt": "20 de novembro de 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/holyfoods/holyfoods-projeto-21-dias-capa-v2.webp",
@@ -309797,7 +309797,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O Projeto 21 Dias reúne sete sachês de cada sopa: Vovó, Low Carb e Canja da Mamãe. Na oferta, o pack de um sabor e o Projeto 30 Dias custam menos por sachê. O de 21 exige um gasto menor para levar os três sabores. Todos levam água quente e preparo no fogão. No site oficial, o cupom EMCASA dá 15% OFF."
+          "O Projeto 21 Dias reúne sete sachês de cada sopa: Vovó, Low Carb e Canja da Mamãe. O pack de um sabor e o Projeto 30 Dias custam menos por sachê. O de 21 exige um gasto menor para levar os três sabores. Todos levam água quente e preparo no fogão. No site oficial, o cupom EMCASA dá 15% OFF."
         ]
       },
       {
@@ -309822,10 +309822,10 @@ const reviewsChunk2: unknown[] = [
           "O Projeto 21 Dias tem o menor total entre as duas opções com três sabores. O Projeto 30 Dias custa mais no pedido, mas cobra menos por sachê e traz dez unidades de cada sabor."
         ],
         "comparisonTable": {
-          "caption": "Preços de 22/11, sem frete. No Projeto 21 Dias, o valor com EMCASA é o total que o checkout mostrou; no pack e no Projeto 30 Dias, é a conta de 15% sobre o preço da campanha.",
+          "caption": "Preços de 22/11, na Black da HolyFoods, sem frete. No Projeto 21 Dias, o valor com EMCASA é o total que o checkout mostrou; no pack e no Projeto 30 Dias, é a conta de 15% sobre o preço da campanha.",
           "headers": [
             "Opção",
-            "Preço da campanha",
+            "Preço na Black",
             "Por sachê",
             "Com EMCASA"
           ],
@@ -309851,8 +309851,8 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "No teste no checkout, o Projeto 21 Dias fechou em R$ 87,47 com o EMCASA, R$ 4,17 por sachê. No pack e no Projeto 30 Dias, os mesmos 15% dariam R$ 3,56 por sachê. Confira no checkout quanto o código tira do seu pedido e quanto fica com o frete.",
-          "Preço de lista por sachê: R$ 7,00 no Projeto 21 Dias e R$ 5,99 no pack e no Projeto 30 Dias. O kit maior empata por sachê com o pack de um sabor.",
+          "No teste no checkout, na Black da loja, o Projeto 21 Dias fechou em R$ 87,47 com o EMCASA, R$ 4,17 por sachê. No pack e no Projeto 30 Dias, os mesmos 15% davam R$ 3,56 por sachê. Confira no checkout quanto o código tira do seu pedido e quanto fica com o frete.",
+          "Preço de lista por sachê: R$ 7,00 no Projeto 21 Dias e R$ 5,99 no pack e no Projeto 30 Dias. Com os 15% do EMCASA sobre a lista, a conta dá R$ 5,95 e R$ 5,09. O kit maior empata por sachê com o pack de um sabor.",
           "Se você quer começar por uma sopa, o [guia da HolyFoods](/reviews/holyfoods-e-boa) compara as versões avulsas."
         ],
         "images": [
@@ -309947,7 +309947,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "O que o 21 Dias do nome quer dizer? É o número de sachês do kit, sete de cada sopa, e o nome não promete resultado. A tabela mostra de 111 a 175 kcal por sachê seco, e só. A orientação sobre alimentação é de nutricionista ou médico.",
-          "O cupom EMCASA entra no Projeto 21 Dias? Entra. No teste no checkout, o código tirou 15% do preço do kit, que já estava com os 30% da campanha. Digite em Inserir cupom de desconto, na tela Finalizar compra, e confira a linha de desconto antes de pagar.",
+          "O cupom EMCASA entra no Projeto 21 Dias? Entra. No teste no checkout, o código tirou 15% do preço do kit, que já estava com os 30% da Black da loja. Digite em Inserir cupom de desconto, na tela Finalizar compra, e confira a linha de desconto antes de pagar.",
           "Dá para comprar um sabor só do Projeto 21 Dias? No kit, não: ele traz sete sachês de cada um dos três sabores. Para um sabor só, a loja vende o pack de sopa, com dez sachês.",
           "Precisa de sal na sopa do Projeto 21 Dias? A loja indica sal a gosto na panela. Como o sal muda o sódio do prato, a tabela do sachê não cobre o que você acrescentar."
         ]
@@ -309970,11 +309970,11 @@ const reviewsChunk2: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "Sopa, risoto e mac das duas marcas na mesma base: porção, proteína, sódio e preço por 100 g de mistura, com e sem a campanha da HolyFoods e com o EMCASA.",
+    "description": "Sopa, risoto e mac das duas marcas na mesma base: porção, proteína, sódio e preço por 100 g de mistura, a preço de lista e na Black da HolyFoods, com o EMCASA.",
     "metaDescription": "O EMCASA dá 15% OFF na HolyFoods. HolyFoods ou Mexidona? Sopa, risoto e mac pelo rótulo: porção, proteína, sódio e preço por 100 g de mistura.",
     "publishedAt": "20 de novembro de 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/holyfoods/holyfoods-ou-mexidona-capa-v2.webp",
@@ -309985,14 +309985,14 @@ const reviewsChunk2: unknown[] = [
     "cons": [],
     "decision": {
       "takeIf": [
-        "Leve a HolyFoods se você quer a proteína declarada mais barata com a campanha no ar e prefere uma embalagem que já é uma refeição.",
+        "Leve a HolyFoods se você quer o risoto com a proteína declarada mais barata e prefere uma embalagem que já é uma refeição.",
         "Leve a Mexidona se você quer o risoto de queijo anunciado como zero lactose ou o mac com mais proteína e menos sódio na tabela.",
         "Leve a Mexidona também se você prefere um pacote que rende várias porções e um mac de preparo curto."
       ],
       "skipIf": [
         "Passe o Risoto de Queijo e o Mac Queijo da HolyFoods se você evita lactose: os dois levam leite.",
-        "Passe a Mexidona se a sua conta é o preço por proteína com a campanha da HolyFoods no ar.",
-        "Passe a HolyFoods se você vai comprar o risoto depois da campanha: a preço de lista, o da Mexidona sai mais barato."
+        "Passe a Mexidona se a sua conta é o preço por proteína declarada no risoto: com o EMCASA, o da HolyFoods sai mais barato.",
+        "Passe a HolyFoods se a sua conta no risoto é o peso da mistura: a preço de lista, o da Mexidona sai mais barato."
       ]
     },
     "cta": {
@@ -310025,7 +310025,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Com o EMCASA e a campanha, a HolyFoods sai mais barata por 100 g de mistura nos pares comparados. Fora da campanha, a Mexidona ganha nessa conta no risoto. O Mac Frango da Mexidona declara mais proteína por pacote. A Mexidona declara zero lactose no seu risoto sabor queijo."
+          "A preço de lista e com o EMCASA, a HolyFoods sai mais barata por 100 g de mistura na sopa e no mac, e a Mexidona ganha nessa conta no risoto. O Mac Frango da Mexidona declara mais proteína por pacote, e a Mexidona declara zero lactose no seu risoto sabor queijo."
         ]
       },
       {
@@ -310205,18 +310205,18 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "Quanto custa com a campanha da HolyFoods",
+        "heading": "Quanto custava na Black da HolyFoods",
         "paragraphs": [
-          "A HolyFoods está com a Black da Holy, que a loja anuncia como 30% de desconto no site todo, já aplicado nos preços e sem cupom. Nessa conta, sopa, risoto e mac avulsos saem a R$ 13,93, contra R$ 19,90 de lista, e o cartão parcela em até 3x sem juros. A loja não publica data de fim da campanha.",
-          "O EMCASA entra por cima: na tela Finalizar compra, em Inserir cupom de desconto, ele tira 15% do preço que já está com a Black, e o avulso de R$ 13,93 passa a R$ 11,84. O código não entra no carrinho lateral nem no link da loja. Se aparecer outro código já aplicado no checkout, remova e cole o EMCASA. Hoje a loja não mostra desconto extra no Pix, então a conta não soma Pix ao cupom.",
+          "Na Black da Holy, a loja anunciou 30% de desconto no site todo, já aplicado nos preços e sem cupom. Nessa conta, sopa, risoto e mac avulsos saíam a R$ 13,93, contra R$ 19,90 de lista. O cartão parcela em até 3x sem juros.",
+          "O EMCASA entrou por cima: na tela Finalizar compra, em Inserir cupom de desconto, ele tirou 15% do preço que já estava com a Black, e o avulso de R$ 13,93 passou a R$ 11,84. O código não entra no carrinho lateral nem no link da loja. Se aparecer outro código já aplicado no checkout, remova e cole o EMCASA. Nos nossos testes a loja não mostrava desconto extra no Pix, então a conta não soma Pix ao cupom.",
           "Os pares comparados são Vovó e Sopa Amarela, os dois risotos de queijo e Mac Queijo e Mac Frango. Do lado da Mexidona, a conta usa o preço no Pix."
         ],
         "comparisonTable": {
-          "caption": "Preços de 20/11, em R$, antes do frete. A conta simula 15% de EMCASA na HolyFoods e 5% de Pix na Mexidona. Os preços são arredondados por pacote antes da divisão.",
+          "caption": "Preços de 20/11, na Black da HolyFoods, em R$, antes do frete. A conta simula 15% de EMCASA na HolyFoods e 5% de Pix na Mexidona. Os preços são arredondados por pacote antes da divisão.",
           "headers": [
             "Conta",
-            "HolyFoods em oferta",
-            "Oferta + EMCASA",
+            "HolyFoods na Black",
+            "Black + EMCASA",
             "Mexidona no Pix"
           ],
           "rows": [
@@ -310253,7 +310253,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Com o EMCASA, o risoto da HolyFoods fica abaixo do da Mexidona no Pix mesmo por 100 g de mistura. Sem o código, a Mexidona ganha nessa unidade."
+          "Na Black, com o EMCASA, o risoto da HolyFoods ficava abaixo do da Mexidona no Pix mesmo por 100 g de mistura. Sem o código, a Mexidona ganhava nessa unidade."
         ],
         "links": [
           {
@@ -310265,7 +310265,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto custa sem a campanha da HolyFoods",
         "paragraphs": [
-          "Os preços de lista permitem ver o que muda se a campanha acabar e o EMCASA continuar disponível."
+          "Os preços de lista mostram a conta sem a campanha, com o EMCASA ativo."
         ],
         "comparisonTable": {
           "caption": "Em R$, antes do frete. A conta usa o preço de lista da HolyFoods, com e sem 15% de EMCASA, e simula 5% de Pix na Mexidona. Arredondamento por pacote.",
@@ -310328,19 +310328,19 @@ const reviewsChunk2: unknown[] = [
           "Escolha pelo formato, pelas informações do rótulo e pelo preço do dia."
         ],
         "bullets": [
-          "Quer pagar menos por 20 g de proteína declarada no risoto: HolyFoods com EMCASA, inclusive na simulação sem campanha.",
+          "Quer pagar menos por 20 g de proteína declarada no risoto: HolyFoods com EMCASA, também a preço de lista.",
           "Quer uma embalagem que já é uma refeição: HolyFoods. A Mexidona vende pacote de três porções no risoto e na sopa.",
           "Quer evitar lactose no risoto de queijo: Mexidona, que anuncia zero lactose; confira a embalagem.",
           "Quer o mac com menos sódio e mais proteína na tabela, e o preparo mais curto: Mexidona.",
-          "Vai comprar fora da campanha: com EMCASA, a Mexidona ganha por 100 g no risoto e por 20 g de proteína declarada no mac."
+          "Compara pelo preço de lista: com EMCASA, a Mexidona ganha por 100 g no risoto e por 20 g de proteína declarada no mac."
         ],
-        "emphasis": "Com EMCASA fora da campanha, o risoto da Mexidona custa menos por peso da mistura. O risoto da HolyFoods custa menos por 20 g de proteína declarada."
+        "emphasis": "Com EMCASA e a preço de lista, o risoto da Mexidona custa menos por peso da mistura. O risoto da HolyFoods custa menos por 20 g de proteína declarada."
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
           "A Mexidona é saudável? O rótulo mostra calorias, proteína, fibra e sódio por porção, e isso não basta para avaliar uma dieta. Para orientação individual, converse com nutricionista ou médico.",
-          "A HolyFoods é melhor que a Mexidona? Com a campanha e o EMCASA, a HolyFoods custa menos por peso da mistura nos três pares. A Mexidona declara mais proteína no Mac Frango e anuncia zero lactose no risoto sabor queijo.",
+          "A HolyFoods é melhor que a Mexidona? A preço de lista e com o EMCASA, a HolyFoods custa menos por peso da mistura na sopa e no mac, e a Mexidona, no risoto. A Mexidona declara mais proteína no Mac Frango e anuncia zero lactose no risoto sabor queijo.",
           "O cupom EMCASA vale na Mexidona? Não. O EMCASA é o código da HolyFoods, com 15% OFF, digitado na tela Finalizar compra da própria HolyFoods.",
           "Quanta proteína tem nos produtos da Mexidona? A tabela do risoto de queijo declara 7 g por porção de 60 g, e a loja informa 20 g no pacote. O Mac Frango declara 24 g no pacote, que rende um prato."
         ]
