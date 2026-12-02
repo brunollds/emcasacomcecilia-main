@@ -83,7 +83,10 @@ rodada usa as mesmas etapas, arquivos e ids do programa, acrescentando seis chec
    (incluindo *AI Performance* quando disponível), levando apenas mudanças já publicadas à fila de deploy e `IndexNow`.
 4. **Trava de maturidade nas melhorias de snippet:** não reescrever `seoTitle` nem `metaDescription` de páginas com
    menos de **30 dias de dados** (e observar a nota de 60 dias na seção 4 para reescrita de foco), salvo erro de fato,
-   desambiguação obrigatória de código ou ampliação de capítulo e links internos.
+   desambiguação obrigatória de código, ampliação de capítulo e links internos, ou `seoTitle` cujo `<title>` final
+   passa de 600 px ou aparece cortado no resultado (`REGRAS-GLOBAIS.md`, seção 2). Exceção única, de 02/12/2026: o
+   lote 1 da força-tarefa de títulos (`docs/auditoria-copy-artigos/titulos/lote-1.md`) trocou o `seoTitle` de artigos
+   com menos de 30 dias para a busca prometer o mesmo que o H1 novo; nesses artigos a trava conta da data da troca.
 5. **Escolha de formato sem canibalização (Etapa 5):** seguir nesta ordem: (a) se as consultas trazem resultados
    parecidos e a mesma decisão de uma URL no ar, ampliar capítulo ou link interno no artigo existente; (b) se há busca
    literal do par (`<marca/produto> ou <outra>`) e evidência factual para diferenciar, fazer duelo `X ou Y` (um
