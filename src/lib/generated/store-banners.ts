@@ -452,24 +452,6 @@ export const storeBannersData: StoreBanner[] = [
     "verifiedAt": "2026-12-01"
   },
   {
-    "id": "probiotica-novembro-pro-2026",
-    "affiliate": "probiotica",
-    "slot": "top",
-    "href": "https://www.probiotica.com.br?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi",
-    "art": {
-      "kind": "bag"
-    },
-    "copy": {
-      "pt": {
-        "headline": "Novembro Pro da Probiótica: kits, roupas e acessórios com desconto",
-        "text": "Campanha da própria Probiótica. As condições aparecem no site da loja.",
-        "action": "Ver a campanha"
-      }
-    },
-    "source": "probiotica.com.br/novembro-pro (\"Novembro Pro, até 50% OFF\"), ligada pelo carrossel da home, lido no navegador em 01/12/2026, sem data de fim",
-    "verifiedAt": "2026-12-01"
-  },
-  {
     "id": "prohall-black-friday-2026",
     "affiliate": "prohall",
     "slot": "top",
