@@ -9,9 +9,9 @@ category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Guia de Escolha"
 anexo_tipo: "Anexo-Suplementos-Alimentos"
-status: "briefing"
+status: "em-conformacao-json"
 responsavel: "Claude"
-proxima_acao: "decisao-do-bruno"
+proxima_acao: "job4-json"
 bloqueado_por: ""
 score_autoridade: 64
 score_conversao: 56
@@ -289,3 +289,249 @@ Todas com user-agent de navegador, sem login, sem carrinho e sem link de afiliad
 
 ---
 
+# Rascunho (Job 2, 30/11/2026)
+
+Redator: Job 2, 30/11/2026. Artigo só em PT, `reviewKind: guia`, `category: guias-praticos-utilidade`, `type: Guia de Escolha`. Os preços levam [RELER 01/12]; a lista deles e a conta alternativa estão em "Preços a reler em 01/12", no fim.
+
+## Metadados
+
+- **title (H1):** Whey Bar Gourmet Zero Black Skull: lactose, açúcar, sabores e preço por barra
+- **seoTitle:** Whey Bar Gourmet Zero Black Skull: sabores, tabela e preço
+- **metaDescription:** Com o código CECILIA10, 10% OFF na Black Skull. Whey Bar Gourmet Zero: 12 g de proteína, açúcar pela tabela, sabores e preço por barra.
+- **description (subtítulo):** Whey Bar Gourmet Zero da Black Skull: a caixa de 12 barras de 45 g, o que o rótulo declara sobre lactose, glúten e açúcar, os sabores à venda e o preço por barra.
+- **slug:** barra-de-proteina-black-skull-whey-bar
+- **affiliate:** black-skull · **coupon:** CECILIA10
+- **editorialNote:** Podemos receber comissão pelo CECILIA10. Ninguém da equipe provou as barras.
+
+---
+
+## Resposta rápida
+
+Cada barra de 45 g da Whey Bar Gourmet Zero tem 12 g de proteína, 4,2 g de açúcares totais e 0 g de açúcares adicionados. O rótulo declara lactose e derivados de leite e soja. A loja vende a caixa com 12 barras. Com o código CECILIA10, 10% OFF em todo o site.
+
+---
+
+## Lactose, glúten e alergênicos: o que o rótulo declara
+
+A Gourmet Zero contém lactose, e a página do produto repete a declaração na lista de alergênicos. Restrição alimentar ou médica, de lactose ou de açúcar, é conversa com o nutricionista antes da compra.
+
+Os outros alergênicos vêm no mesmo aviso. A loja informa: a barra contém derivados de soja e de leite. Sobre glúten, a declaração é "não contém glúten", e o mesmo aviso diz que a barra pode conter trigo, centeio, cevada e aveia. Leia as duas frases juntas: quem evita esses cereais confere a embalagem antes de comprar. A lista de traços inclui ainda amendoim, ovos, amêndoa, avelã, castanhas, nozes, pecãs, pistache, pinoli, látex natural, crustáceos e peixes.
+
+O modo de consumo do rótulo indica a barra para adultos acima de 19 anos. Depois de retirar o lacre interno da caixa, o prazo é de até 30 dias.
+
+---
+
+## Whey bar Black Skull tem açúcar?
+
+Tem: a tabela traz 4,2 g de açúcares totais por barra e 0 g de açúcares adicionados. A página diz "zero adição de açúcares", e esse é o número do adicionado; para quem conta açúcar, o que vale é o total. Os ingredientes trazem três edulcorantes: maltitol, eritritol e sorbitol.
+
+---
+
+## Tabela nutricional de uma barra de 45 g
+
+A tabela é uma só para os sete sabores: trocar de sabor não muda proteína, açúcar nem caloria. A porção é a barra inteira, de 45 g, então não há conta a fazer. A fibra aparece com dois números na loja: a tabela do rótulo traz 5 g por barra, e o texto da página do produto diz 1,1 g. Aqui vale a tabela; confira a embalagem que chegar.
+
+**Tabela 1: por barra de 45 g** (legenda: "Por porção de 45 g, uma barra. Tabela do rótulo, igual nos sete sabores.")
+
+| Item | Por 45 g | % VD |
+|---|---|---|
+| Valor energético | 187 kcal | 9% |
+| Carboidratos | 16 g | 5% |
+| Açúcares totais | 4,2 g | — |
+| Açúcares adicionados | 0 g | 0% |
+| Proteínas | 12 g | 24% |
+| Gorduras totais | 10 g | 15% |
+| Gorduras saturadas | 6 g | 32% |
+| Gorduras trans | 0 g | 0% |
+| Fibras alimentares | 5 g | 20% |
+| Sódio | 130 mg | 7% |
+
+---
+
+## Os sete sabores
+
+A Gourmet Zero tem sete sabores: café, chocolate, chocolate branco, cocada, cookies e cream, morango e pistache. A tabela nutricional é a mesma nos sete.
+
+A outra barra da marca, a Whey Bar Gourmet com colostro, fica fora deste guia: a loja não traz a tabela nutricional dela entre as imagens do produto.
+
+---
+
+## Quanto sai a barra, e quanto cai com o código
+
+A Black Skull não vende barra avulsa, então o preço da barra é sempre o da caixa dividido por 12. Conta nossa: a caixa dividida pelas 12 barras, e cada barra pelos 12 g de proteína da tabela.
+
+**Tabela 3: preço da caixa, da barra e do grama de proteína** (legenda: "Preço de venda da caixa no site em 01/12. A linha do código é a nossa conta de 10% sobre esse preço, não um valor visto no carrinho.")
+
+| | Caixa de 12 | Por barra | Por grama de proteína |
+|---|---|---|---|
+| Preço do site | R$ 79,90 | R$ 6,66 | R$ 0,55 |
+| Com o código CECILIA10 | R$ 71,91 | R$ 5,99 | R$ 0,50 |
+
+O CECILIA10 dá 10% OFF no site da Black Skull, em todas as formas de pagamento. Ele vai no campo "Cupom de Desconto" da sacola, antes de fechar o pedido. As regras do código estão na página do [cupom Black Skull](/cupons/black-skull).
+
+Link do capítulo (sponsored): "Ver a Whey Bar Gourmet Zero na Black Skull" → https://www.blackskullusa.com.br/barra-de-proteina-whey-bar-gourmet-zero-caixa-12-unidades/p
+
+---
+
+## Para quem a Gourmet Zero serve, e para quem não serve
+
+A caixa vem com 12 barras do mesmo sabor. No site da Black Skull, a Gourmet Zero é vendida em caixa fechada. Ela serve para quem quer uma barra com 12 g de proteína, com o açúcar adicionado zerado na tabela, e leva a caixa inteira. Não serve para quem quer provar uma unidade antes: são 12 barras de um sabor só por compra.
+
+Para comparar com barras de outras lojas, com preço por grama de proteína, veja [barra de proteína: qual escolher](/reviews/barra-de-proteina-qual-escolher). Quem busca o whey em pó da mesma marca encontra o comparativo em [whey Black Skull: qual escolher](/reviews/whey-black-skull-qual-escolher).
+
+---
+
+## Perguntas frequentes
+
+- Qual é o cupom da Black Skull? É o CECILIA10, com 10% OFF no site da Black Skull, em todas as formas de pagamento. A conta com o código está na tabela do capítulo de preço.
+- A whey bar Black Skull é zero lactose? Não: o rótulo da Gourmet Zero declara que a barra contém lactose. O capítulo de lactose traz as outras declarações.
+- A whey bar Black Skull tem glúten? O rótulo declara "não contém glúten" e, no mesmo aviso, que a barra pode conter trigo, centeio, cevada e aveia.
+- Quantas barras vêm na caixa? Doze, de 45 g cada. A Black Skull não vende barra avulsa.
+- A Black Skull tem brownie na barra? Só na linha com colostro, que este guia não cobre. Entre os sete sabores da Gourmet Zero não há brownie.
+
+---
+
+## decision
+
+- **takeIf:**
+  - Leve se você quer uma barra de 45 g com 12 g de proteína, aceita a lactose declarada e compra a caixa de 12.
+  - Leve se a conta que você faz é a do açúcar adicionado, que a tabela declara em 0 g.
+- **skipIf:**
+  - Passe se precisa de barra sem lactose ou sem soja, porque o rótulo declara as duas.
+  - Passe se quer comprar uma unidade só, porque a Black Skull não vende barra avulsa.
+
+---
+
+## relatedArticles sugeridos (6, todos publicados; só `{ slug }`)
+
+1. `barra-de-proteina-qual-escolher`
+2. `whey-black-skull-qual-escolher`
+3. `black-skull-e-boa`
+4. `black-skull-mercado-livre-ou-site`
+5. `cupom-black-skull-como-usar`
+6. `black-friday-black-skull`
+
+Links internos do corpo (três, no limite): `/cupons/black-skull`, `/reviews/barra-de-proteina-qual-escolher`, `/reviews/whey-black-skull-qual-escolher`. Botão da loja (sponsored, sem afiliado): https://www.blackskullusa.com.br/. Links de produto (sponsored): a Gourmet Zero, no capítulo de preço. Sem link de afiliado: o `offerUrl` é o site oficial.
+
+---
+
+## Plano de imagens
+
+Origem das fotos: catálogo oficial da própria loja (VTEX, `blackskullusa.vteximg.com.br`), crédito "Imagem: Black Skull". Buscar, comprimir, montar a capa e subir ao CDN é o Job 6.
+
+| # | Onde | O que mostra | Origem | alt sugerido | legenda sugerida | href |
+|---|---|---|---|---|---|---|
+| Capa | topo | Caixa da Gourmet Zero com uma barra na frente, sem texto de preço | foto oficial da caixa (id a buscar no Job 6) | "Caixa da Whey Bar Gourmet Zero da Black Skull, com 12 barras de 45 g." | (sem legenda na capa) | n/a |
+| 1 | cap. "Quanto sai a barra, e quanto cai com o código" | Caixa de 12 da Gourmet Zero | foto oficial | "Caixa com 12 barras da Whey Bar Gourmet Zero, da Black Skull." | "Whey Bar Gourmet Zero: caixa de 12 barras de 45 g. Imagem: Black Skull." | link do produto |
+| 2 | cap. "Tabela nutricional de uma barra de 45 g" | Tabela do rótulo (id 166184; a mesma em 166188 a 166208) | imagem oficial da tabela | "Tabela nutricional da Whey Bar Gourmet Zero, porção de 45 g: 12 g de proteína, 4,2 g de açúcares totais e 0 g de adicionados." | "Tabela nutricional por barra de 45 g. Imagem: Black Skull." | sem href |
+| 3 | cap. "Lactose, glúten e alergênicos: o que o rótulo declara" | Recorte da declaração de alergênicos da página do produto, sem barras de campanha | print da página oficial | "Declaração de alergênicos da Whey Bar Gourmet Zero: contém lactose, não contém glúten e pode conter trigo, centeio, cevada e aveia." | "Alergênicos na página da Gourmet Zero. Imagem: Black Skull." | sem href |
+
+Nenhuma imagem repete a capa. A foto 1 leva o `href` do produto; as outras não têm link.
+
+---
+
+## Matriz de fontes (por afirmação)
+
+| Afirmação no texto | Fonte exata | Data |
+|---|---|---|
+| Caixa de 12 barras de 45 g, sem venda unitária | Nome e unidade do produto 466 na API VTEX | 30/11 |
+| 187 kcal, 12 g de proteína, 4,2 g de açúcares totais, 0 g de adicionados, 10 g de gorduras (6 g saturadas), 5 g de fibras, 130 mg de sódio | Tabela nutricional em imagem, id 166184 | 30/11 |
+| Fibra de 1,1 g no texto da página | Página do produto 466, "Destaques nutricionais" | 30/11 |
+| Contém lactose; derivados de soja e de leite; não contém glúten, mas pode conter trigo, centeio, cevada e aveia; traços | Alergênicos da página do produto 466 | 30/11 |
+| Edulcorantes: maltitol, eritritol e sorbitol | Campo `ingredientes` da página do produto 466 | 30/11 |
+| Adultos acima de 19 anos; até 30 dias depois do lacre interno | Campo "Modo de Consumo" da página do produto 466 | 30/11 |
+| Sete sabores e cinco disponíveis | Itens 1317 a 1323, `AvailableQuantity` | 30/11 |
+| Colostro esgotado no dia; nenhuma tabela nutricional entre as imagens da loja (o acordeão "Tabela Nutricional" da página não foi aberto no navegador) | Produto 159 (API e HTML da página) | 30/11 |
+| Brownie só na linha com colostro | Lista de sabores dos produtos 466 e 159 | 30/11 |
+| R$ 79,90 a caixa | Campo `price` da API VTEX | 30/11 e 01/12 |
+| CECILIA10, 10% OFF em todas as formas de pagamento | Decisão do Bruno para este rascunho e `couponsData.ts` | 30/11 |
+| Código no campo "Cupom de Desconto" da sacola | `cupom-black-skull-como-usar` (no ar) | 30/11 |
+
+---
+
+## Preços a reler em 01/12
+
+Os valores vêm da API pública VTEX da Black Skull, no preço de venda (campo `price`, sem riscado, sem Pix e sem cupom). Reler antes da publicação e refazer cada conta.
+
+| Produto | URL | Número usado | Onde aparece |
+|---|---|---|---|
+| Whey Bar Gourmet Zero, caixa de 12 | https://www.blackskullusa.com.br/barra-de-proteina-whey-bar-gourmet-zero-caixa-12-unidades/p | R$ 79,90 (R$ 6,66 por barra; R$ 0,55 por grama de proteína) | resposta rápida (caixa e barra) e Tabela 3 |
+
+Conta com o código: R$ 71,91 (R$ 5,99 por barra; R$ 0,50 por grama), na Tabela 3.
+
+Se o preço relido for R$ 109,90: a barra vai a R$ 9,16 (R$ 0,76 por grama de proteína). Com o código, a caixa fica em R$ 98,91, a barra em R$ 8,24 e o grama em R$ 0,69. Trocar os números na resposta rápida e na Tabela 3 e a data da legenda da Tabela 3; o resto do texto fica igual, porque nenhuma frase fala de campanha.
+
+Reler também se os sete sabores continuam no site (o capítulo traz só os nomes, sem estoque) e se a linha com colostro ganhou tabela nutricional.
+
+---
+
+## Revisão (Job 3, 30/11/2026)
+
+**Veredito:** APROVADO COM PENDÊNCIAS (releitura de preço e de estoque em 01/12 e três pontos para o Bruno, abaixo). Resposta rápida: 59 palavras. Description: 162 caracteres. metaDescription: 135 caracteres, código até o caractere 22. seoTitle: 58 caracteres.
+
+Revisão feita só sobre o briefing e o rascunho, sem reabrir a loja. Contas refeitas: 79,90 ÷ 12 = 6,658 (R$ 6,66); 79,90 ÷ 144 = 0,5549 (R$ 0,55); 79,90 × 0,9 = 71,91; 71,91 ÷ 12 = 5,9925 (R$ 5,99); 71,91 ÷ 144 = 0,4994 (R$ 0,50). Alternativa de R$ 109,90: 9,16, 0,76, 98,91, 8,24 e 0,69. Todas batem.
+
+### O que mudou (antes → depois)
+
+- **Frase de campanha:** "É o preço de venda de campanha de fim de novembro, que pode mudar depois da Black Friday." → saiu. Nenhuma frase do leitor fala de campanha; a nota de releitura foi ajustada.
+- **Preço em tabela (anexo de suplementos):** quatro valores e duas contas passo a passo em prosa → Tabela 3 (site e com o código; caixa, barra e grama de proteína), com a data da leitura na legenda. A prosa ficou com o que a tabela não diz: sem barra avulsa, como a conta é feita e onde o código entra.
+- **Data:** "lida em 30/11" na legenda da tabela nutricional → saiu dali; a única data do corpo é a da legenda da tabela de preço.
+- **Colostro:** "não tem tabela nutricional publicada" → "sem tabela nutricional entre as imagens da loja" (só o que foi visto). A matriz de fontes diz que o acordeão da página não foi aberto no navegador.
+- **Rótulo "A loja informa:":** três usos soltos ("A loja informa que…", "A loja informa derivados…", no FAQ) → o rótulo exato uma vez; os outros viraram "o rótulo declara" e "a página do produto".
+- **Nutricionista:** a mesma frase em dois capítulos → uma vez, no capítulo de lactose, cobrindo lactose e açúcar.
+- **Glúten:** entrou "Leia as duas frases juntas: quem evita esses cereais confere a embalagem antes de comprar"; a declaração e o "pode conter" seguem na mesma frase, também no FAQ novo.
+- **Modo de consumo:** estava no capítulo de sabores → foi para o capítulo das declarações do rótulo.
+- **Primeira frase dos capítulos (C12):** "A porção da tabela é uma barra de 45 g…" → "A tabela é uma só para os sete sabores: trocar de sabor não muda proteína, açúcar nem caloria."; "A linha Gourmet Zero tem sete sabores com a mesma tabela." → "Dos sete sabores da Gourmet Zero, cinco estavam disponíveis e dois esgotados no dia da leitura."
+- **Fibra:** "O artigo usa a tabela, com 5 g, e deixa o outro número para a página." (bastidor) → "Aqui vale a tabela; confira a embalagem que chegar."
+- **Veredito (C6):** repetia 45 g, 12 g, caixa de 12 e 4,2 g → ficou só o número decisivo (12 g de proteína) e um critério novo: são 12 barras de um sabor só por compra.
+- **Cupom (C13d):** entrou onde colar, o campo "Cupom de Desconto" da sacola, como no `cupom-black-skull-como-usar`.
+- **FAQ:** "tem lactose?" → "é zero lactose?" com resposta "Não" (a busca do briefing); entrou a pergunta do glúten; a do cupom aponta a tabela.
+- **Resposta rápida:** "açúcar total, 0 g adicionado" → "açúcares totais, com 0 g de adicionados"; "quem evita leite, veja o capítulo de lactose" → "O rótulo declara lactose e soja: quem evita uma das duas deve passar."
+- **Título de capítulo e legenda:** "o que a loja informa" → "o que o rótulo declara"; "sem número" saiu da legenda da Tabela 2 (bastidor).
+- **editorialNote:** ordem igual à do `black-skull-e-boa` ("Podemos receber comissão pelo CECILIA10. Ninguém da equipe provou as barras.").
+- **Matriz de fontes:** entraram edulcorantes, brownie e o campo do cupom.
+
+### Checklist
+
+Itens 1 a 10: passam (3 imagens no corpo além da capa; 3 links internos; `editorialNote` curto e sem data; veredito antes do FAQ). C1: dois valores na resposta rápida, os dois na Tabela 3, sem conta passo a passo. C2: 1 data (legenda da Tabela 3). C3: 0. C4: 0. C5: 0. C6: corrigido. C7: 0. C8: foto da caixa no capítulo de preço, com `href` do produto (site oficial, sponsored). C9: "A loja informa:" 1, "Conta nossa:" 1. C10: Anexo-Suplementos-Alimentos seguido (orientação profissional uma vez, sem efeito no corpo). C11: sem conflito. C12: corrigido. C13: passa. C13b: sem `emphasis`. C13c: `decision` com 2 frases de cada lado, sem R$ e sem markdown. C13d: pergunta literal do cupom no FAQ e campo do cupom no corpo. C14: "Whey bar Black Skull tem açúcar?" está no banco do briefing. Fora do texto, conferido: número e alerta da Anvisa, PRIMEIRA10, número de estoque, Pix, peso do pote, "consumir após o preparo", preço riscado e percentual, "zero lactose" como afirmação, "sem açúcar", "até 10%", sabor e efeito. Leitura em voz alta (resposta rápida e capítulo do açúcar): soa como pessoa ajudando.
+
+### Para o Bruno
+
+- **FAQ "é zero lactose?":** a pergunta usa o termo da busca e responde "Não". Se preferir que o termo não apareça nem em pergunta, volta a "tem lactose?".
+- **"Deve evitar":** a frase "Quem tem alergia ao leite ou intolerância à lactose deve evitar a barra, pela própria declaração do produto" veio do briefing. O briefing registra o "contém lactose", mas não a frase de evitar no rótulo. Se o rótulo não diz isso, cortar a frase e deixar a declaração e o nutricionista.
+- **Campo do cupom:** "Cupom de Desconto" da sacola saiu do `cupom-black-skull-como-usar`, sem reabrir a loja nesta revisão.
+- **Frontmatter:** o `titulo_provisorio` difere do H1 do rascunho (não mexi: só status e proxima_acao). Vale o H1 na conversão.
+
+### Pendente para 01/12
+
+- Reler o preço da caixa, refazer a Tabela 3 e os dois valores da resposta rápida, trocar a data da legenda e tirar os marcadores antes do Job 4.
+- Reler o estoque dos sete sabores e da linha com colostro; se a de colostro voltar, a frase do capítulo de sabores e o FAQ do brownie mudam.
+- Abrir no navegador o acordeão "Tabela Nutricional" da página do colostro (pendência do briefing); até lá, a frase diz só o que foi visto.
+- A linha de volta no BP1 (`barra-de-proteina-qual-escolher`) segue para quando o artigo for ao ar.
+
+- Aplicado por Claude (30/11): saiu "deve evitar a barra, pela própria declaração do produto" (a frase de evitar não foi lida no rótulo); ficam a declaração e o nutricionista.
+
+## Revisão externa aplicada (30/11/2026)
+
+- Resposta rápida abre pelo "Zero" (12 g de proteína, 4,2 g de açúcares totais, 0 g adicionados), com lactose e derivados de leite e soja e a caixa de 12. Saiu "quem evita uma das duas deve passar" e o preço (fica na Tabela 3).
+- Estoque fora do texto: a Tabela 2 de disponibilidade saiu; o capítulo vira "Os sete sabores", só com os nomes. A linha com colostro e o FAQ do brownie não citam mais o esgotado.
+- "Quem decide é a restrição" e "o que pesa é a forma de compra" → "A caixa vem com 12 barras do mesmo sabor. No site da Black Skull, a Gourmet Zero é vendida em caixa fechada."
+- Glúten segue no corpo e no FAQ junto do aviso dos cereais.
+
+## Capa e imagens (Job 6, aprovado por Bruno em 30/11/2026)
+
+Lote `docs/auditoria-capas/lote-20261130-black-skull-bk1-bk3/` (local, não versionado). Modelo do painel verde, fotos oficiais do catálogo público da Black Skull, logo do repositório.
+
+- Capa: `out/barra-de-proteina-black-skull-whey-bar-capa.webp` → `/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-capa.webp` (1600×900, sha256 `b6c9730083fc…`, `imageFit: contain`). Chamada: Whey Bar / Gourmet Zero / 12 g de proteína / caixa com 12 barras. Alt: Caixa aberta da Whey Bar Gourmet Zero sabor chocolate e uma barra sabor cocada, da Black Skull, ao lado do painel verde com o logo da marca.
+- Corpo (Tabela nutricional de uma barra de 45 g): `/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-tabela.webp` (729×713, sha256 `6e67a2dc1859…`). Alt: Tabela nutricional da Whey Bar Gourmet Zero: porção de 45 g, 187 kcal, 12 g de proteína, 4,2 g de açúcares totais e 0 g de adicionados. Legenda: Tabela nutricional de uma barra de 45 g, igual nos sete sabores.
+- Corpo (Os sete sabores): `/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-caixa-pistache.webp` (913×1118, sha256 `fd85ff9b1d3e…`). Alt: Caixa aberta com 12 barras Whey Bar Gourmet Zero sabor pistache, da Black Skull. Legenda: Caixa com 12 barras do mesmo sabor.
+- Corpo (Os sete sabores): `/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-barra-morango.webp` (886×303, sha256 `69460806b87f…`). Alt: Embalagem de uma barra Whey Bar Gourmet Zero sabor morango, de 45 g. Legenda: Barra de 45 g, sabor morango.
+- Origens, URLs e hashes de fonte: `MAPA-3-ROTAS-E-ALTS.json` do lote. Nenhuma foto da capa se repete no corpo.
+
+## Releitura de preços (01/12/2026)
+
+API pública VTEX (`products/search/<slug>/p`), campo `Price`, sem login e sem carrinho.
+
+- Whey Bar Gourmet Zero, caixa de 12: R$ 79,90 nos sete sabores (riscado de R$ 109,90 fora). Sem mudança; Tabela 3 e resposta rápida ficam como estão, com a data da legenda em 01/12.
+- Estoque: Morango e Chocolate com `AvailableQuantity` 0; os outros cinco disponíveis. O capítulo traz só os nomes, sem estoque, e não muda.
+- Linha com colostro (produto 159): os 11 displays seguem esgotados, sem tabela nutricional entre as imagens. Sem mudança.
