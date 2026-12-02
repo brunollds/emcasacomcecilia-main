@@ -52,6 +52,7 @@
     "test:site-search": "node scripts/test-site-search.mjs",
     "test:review-i18n": "tsx scripts/test-review-i18n.ts",
     "test:title-width": "tsx scripts/test-title-width.ts",
+    "title:width": "tsx scripts/title-width.ts",
     "test:styling-required": "tsx scripts/test-styling-required.ts",
     "test:review-hubs": "tsx scripts/test-review-hubs.ts",
     "test:review-discovery": "tsx scripts/test-review-discovery.ts",
