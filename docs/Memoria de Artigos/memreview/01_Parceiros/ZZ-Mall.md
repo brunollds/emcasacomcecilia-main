@@ -55,7 +55,7 @@ loja de 10% a 20%.
 
 ## Página
 
-- Destaque "Até 20% OFF" enquanto durar a Black Friday (Bruno, 28/11/2026); depois, voltar a 10% (`discount`, `discountNumber`, título, descrição, abertura, FAQ do desconto, destaque do mês e a linha da trava em `scripts/test-coupon-offer-modes.ts`).
+- Destaque "Até 15% OFF" desde 01/12/2026, pelo reteste da sacola sem login: 15% em cada uma de três bolsas Arezzo (R$ 489,90 por R$ 416,42; R$ 599,90 por R$ 509,92; tiracolo remarcada de R$ 1.179,90 para R$ 819,90, por R$ 696,92), com a mensagem "Você ganhou 15% off com o meu cupom". O degrau de 20% com duas peças, da Black Friday, não apareceu mais. Na Black Friday o destaque foi "Até 20% OFF" (Bruno, 28/11/2026). Se o percentual mudar, ajustar (`discount`, `discountNumber`, título, descrição, abertura, FAQ do desconto, destaque do mês e a linha da trava em `scripts/test-coupon-offer-modes.ts`).
 - Vale para clientes novos e antigos, sem diferença de percentual (Bruno, 28/11/2026).
 
 ## Reforço de 30/11/2026 ([[zz-mall-reforco-fatos-3011]])
