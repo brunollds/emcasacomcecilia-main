@@ -669,6 +669,26 @@ assert.deepEqual(
   const manualItem = { title: 'Curado', url: '/reviews/curado', type: 'review' as const, publishedAt: '2026-10-01' };
   const curatedPt = resolveStoreRelatedContent({ slug: 'loja-teste', relatedContent: [manualItem] }, 'pt', synthetic);
   assert.deepEqual(curatedPt.items, [manualItem], 'relatedContent manual deve prevalecer sobre o fallback');
+
+  // Item curado sem title: mostra o H1 atual do artigo em português da url; com title, o rótulo escrito.
+  const untitled = { url: '/reviews/exclusivo-2', type: 'review' as const, publishedAt: '2026-11-12' };
+  assert.deepEqual(
+    resolveStoreRelatedContent({ slug: 'loja-teste', relatedContent: [untitled, manualItem] }, 'pt', synthetic).items,
+    [{ ...untitled, title: 'Título exclusivo-2' }, manualItem],
+    'item curado sem title deve ganhar o H1 do artigo'
+  );
+  for (const url of ['/reviews/nao-existe', '/reviews/rascunho', '/reviews/ingles-1', '/en/reviews/ingles-1', '/cupons/loja-teste']) {
+    assert.throws(
+      () =>
+        resolveStoreRelatedContent(
+          { slug: 'loja-teste', relatedContent: [{ url, type: 'review', publishedAt: '2026-11-01' }] },
+          'pt',
+          synthetic
+        ),
+      /relatedContent de "loja-teste"/,
+      `item curado sem title e sem artigo publicado em português (${url}) deve parar o build`
+    );
+  }
   assert.equal(curatedPt.articlesHref, '/reviews/loja/loja-teste', 'loja curada com >= 3 artigos segue com link para /reviews/loja/<marca>');
 
   const twoOnly = resolveStoreRelatedContent({ slug: 'loja-teste' }, 'pt', synthetic.slice(1, 3));
@@ -682,6 +702,15 @@ assert.deepEqual(
     'página em inglês só lista artigos do idioma'
   );
   assert.equal(autoEn.articlesHref, undefined, 'fora do PT não existe /reviews/loja/<marca>');
+}
+
+// O "Leia antes de comprar" curado de cada loja de verdade: todo item sem title resolve para um artigo publicado em
+// português (senão o resolvedor lança, e o build para), e nenhum item sai sem título.
+for (const coupon of COUPONS) {
+  if (!coupon.relatedContent?.length) continue;
+  for (const item of resolveStoreRelatedContent(coupon, 'pt').items) {
+    assert.ok(item.title.trim(), `${coupon.slug}: item do "Leia antes de comprar" sem título (${item.url})`);
+  }
 }
 
 console.log("✅ coupon offer modes: SHEIN, Let's Eat It, Insider, Probiótica, Max Titanium, Dr. Peanut, Black Skull, Lejour, Cléa Store, Belive, Mais Mu, Skelt, Bagaggio, Toda Up, Simple Organic, HolyFoods, Petz, Prohall, La Ganexa, BAW Clothing, L'Amazonie, Rituária, Adaptogen, Barbour's Beauty, BOLD Snacks, Pink Cheeks, Gocase, Cola e Decora, Denavita, Hostinger, Starlink, BioBio, Océane e prateleiras do hub conferidos.");
