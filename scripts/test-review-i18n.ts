@@ -19,10 +19,24 @@ import { getStylingCopy } from '@/components/review/stylingCopy';
 import { getCouponBySlug } from '@/lib/couponsData';
 import { getCouponStorePath, getLocalizedCoupon, isTranslatedLocale } from '@/lib/couponTranslations';
 import { LOCALE_KEYS, type Locale } from '@/lib/i18n/locales';
+import { getReviewDocumentTitle } from '@/lib/reviewDocumentTitle';
 import { getCouponBrandFromHref, getInternalHref, isCouponPageLink } from '@/lib/internalLinks';
 import { getFaqItems, isFaqHeading, parseFaqBullet } from '@/lib/faq';
 import { resolveRelatedArticleLinks } from '@/lib/review-template-props';
 import { getSingleStoreSlug, type ReviewAffiliate } from '@/lib/reviewStores';
+
+// O sufixo da marca no <title> do artigo: só em título curto e só nos idiomas de alfabeto latino.
+const SHORT_TITLE = 'Título curto de quarenta e dois caracteres';
+assert.equal(SHORT_TITLE.length, 42);
+for (const locale of LOCALE_KEYS) {
+  const latin = ['pt', 'en', 'es', 'fr', 'de', 'it'].includes(locale);
+  assert.equal(
+    getReviewDocumentTitle(SHORT_TITLE, locale),
+    latin ? `${SHORT_TITLE} - Em Casa com Cecília` : SHORT_TITLE,
+    `${locale}: sufixo da marca no título curto`
+  );
+  assert.equal(getReviewDocumentTitle(`${SHORT_TITLE}!`, locale), `${SHORT_TITLE}!`, `${locale}: título de 43 sem sufixo`);
+}
 
 interface ReviewSource {
   slug: string;
