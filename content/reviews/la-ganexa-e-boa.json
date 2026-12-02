@@ -18,7 +18,7 @@
   "metaDescription": "CECILIA dá 10% OFF na La Ganexa. Veja para quem a marca vale, as pastas só de amendoim, os sabores de sobremesa e o preço por 100 g.",
   "publishedAt": "13 de novembro de 2026",
   "publishedAtISO": "2026-11-13",
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-12-01",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/laganexa/la-ganexa-e-boa-capa-v2.webp",
@@ -76,7 +76,7 @@
         "O grupo do produto já orienta o rótulo e o custo por 100 g: a pasta só de amendoim tem lista curta e preço menor por grama, enquanto as versões de sobremesa e os doces levam adoçantes específicos."
       ],
       "comparisonTable": {
-        "caption": "Preço lido em 23 de novembro de 2026, com o Esquenta Black Friday no site. O preço com o cupom é o do dia menos 10%, e a campanha pode mudar. Fora da conta: suspiro, panqueca, alfajor e brigadeiro de colher.",
+        "caption": "Preços conferidos no site em 01/12/2026. O preço com o cupom é o valor exibido menos 10%, e promoções podem mudar. Fora desta tabela: suspiro, panqueca, alfajor e brigadeiro de colher.",
         "headers": [
           "Tipo",
           "O que o rótulo declara",
@@ -118,7 +118,7 @@
         "Na página, Natural e Crocante são vendidas como veganas e sem lactose, e não têm adição de açúcar; a tabela mostra os açúcares totais ao lado."
       ],
       "comparisonTable": {
-        "caption": "Por 100 g, pela tabela publicada na página ou no kit de cada sabor. A loja publica a mesma tabela para Natural e Crocante. Fora: Mousse de Brigadeiro, sem tabela na página, e Cookies, com números diferentes nos potes de 450 g e de 1 kg.",
+        "caption": "Por 100 g, pela tabela publicada na página ou no kit de cada sabor. A loja publica a mesma tabela para Natural e Crocante. Fora: Cookies, com números diferentes nas imagens dos potes de 450 g e de 1 kg.",
         "headers": [
           "Pasta",
           "Proteína",
@@ -167,6 +167,12 @@
             "21 g",
             "13 g",
             "139 mg"
+          ],
+          [
+            "Mousse de Brigadeiro",
+            "19 g",
+            "10 g",
+            "109 mg"
           ],
           [
             "Pistache",
@@ -258,17 +264,53 @@
           [
             "Leitinho Black, 1 kg",
             "8,4 g"
+          ],
+          [
+            "Mousse de Brigadeiro",
+            "8,5 g"
           ]
         ]
       }
     },
     {
-      "heading": "O doce de leite zero e os outros doces",
+      "heading": "Doce de leite zero: tabela, polióis e qual embalagem compensa",
       "paragraphs": [
-        "No Doce de Leite Zero, o que pede atenção são os polióis: a página fala em 28 g por 100 g, ao lado de 11 g de açúcares que ela diz serem do próprio leite.",
-        "A lista traz leite integral, sorbitol, eritritol e sucralose. A página diz zero lactose, pela enzima lactase, mas também diz que o produto não é vegano, porque leva leite integral.",
-        "A loja informa: a validade é de um ano e, depois de aberto, o pote fica na geladeira, entre 4 °C e 7 °C, por até 7 dias.",
-        "Suspiro, panqueca, alfajor e brigadeiro de colher têm kit de degustação no site; antes de levar, abra a tabela na página de cada um."
+        "O [Doce de Leite Zero](https://lojalaganexa.com.br/products/doce-de-leite-zero-400g) leva leite integral, polidextrose, sal, edulcorantes sorbitol, eritritol e sucralose, enzima lactase, citrato de sódio e sorbato de potássio. Na tabela por 100 g (porção de 20 g, uma colher de sopa, 39 kcal), são 204 kcal, 39 g de carboidratos, 28 g de polióis totais, 8 g de proteínas, 6,2 g de gorduras totais (3,3 g saturadas), 7,5 g de fibras e 169 mg de sódio.",
+        "A ficha declara 0 g de açúcares adicionados e 0 g de lactose, mas registra 11 g de açúcares totais por 100 g (5,5 g de galactose e 5,5 g de glicose gerados pela lactase). O rótulo avisa que contém leite, pode conter nozes, não contém glúten e não é vegano.",
+        "O prazo de consumo pesa na escolha do tamanho: fechado, o pote vale por um ano; depois de aberto, fica na geladeira entre 4 °C e 7 °C por até 7 dias. A loja não vende o pote de 250 g avulso, apenas no kit de três unidades."
+      ],
+      "comparisonTable": {
+        "caption": "Embalagens de Doce de Leite Zero, com o preço do site e sem frete. A última coluna aplica os 10% do CECILIA.",
+        "headers": [
+          "Opção",
+          "Peso total",
+          "Preço no site",
+          "Por 100 g com CECILIA"
+        ],
+        "rows": [
+          [
+            "[Pote avulso de 400 g](https://lojalaganexa.com.br/products/doce-de-leite-zero-400g)",
+            "400 g",
+            "R$ 69,99",
+            "R$ 15,75"
+          ],
+          [
+            "[Kit 3 Doce de Leite 250 g](https://lojalaganexa.com.br/products/kit-3-doce-de-leite-250g)",
+            "750 g (3 × 250 g)",
+            "R$ 119,99",
+            "R$ 14,40"
+          ],
+          [
+            "[Kit 2 Doce de Leite Zero 400 g](https://lojalaganexa.com.br/products/kit-2-doce-de-leite-zero-400g)",
+            "800 g (2 × 400 g)",
+            "R$ 104,99",
+            "R$ 11,81"
+          ]
+        ]
+      },
+      "postParagraphs": [
+        "O Kit 2 de 400 g tem o menor custo por 100 g (R$ 94,49 no total com o código), enquanto o kit com potes menores de 250 g facilita abrir um pote por vez dentro dos 7 dias de geladeira. Pela regra escrita da loja, o Kit 2 não acumula com cupom nem entra no cálculo do frete grátis, mas o checkout aceitou o CECILIA no nosso teste: confira a linha Descontos e o envio antes de pagar.",
+        "Suspiro, panqueca, alfajor e brigadeiro de colher também têm versões avulsas e kits no site; veja a conta em [kit ou avulso na La Ganexa](/reviews/kit-la-ganexa-ou-avulso-qual-sai-mais-barato)."
       ],
       "images": [
         {
@@ -284,7 +326,7 @@
       "heading": "Calorias, açúcares e polióis: o que o rótulo mostra",
       "paragraphs": [
         "“Sem adição de açúcar” não garante alimento pouco calórico nem ausência de açúcares totais, então a comparação precisa olhar as três linhas da tabela nutricional juntas.",
-        "As pastas da tabela ficam entre 543 e 597 kcal por 100 g, o que dá de 109 a 119 kcal na porção de 20 g. O Doce de Leite Zero tem 204 kcal por 100 g, e a página dele avisa: “Este não é um alimento baixo ou reduzido em valor energético”.",
+        "As pastas da tabela ficam entre 518 e 597 kcal por 100 g, o que dá de 104 a 119 kcal na porção de 20 g. O Doce de Leite Zero tem 204 kcal por 100 g, e a página dele avisa: “Este não é um alimento baixo ou reduzido em valor energético”.",
         "A tabela traz os açúcares adicionados numa linha e os totais em outra, e em alguns sabores há ainda a linha de polióis; confira sempre o rótulo do pote que chegar."
       ]
     },

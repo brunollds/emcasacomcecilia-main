@@ -119,7 +119,7 @@
     {
       "heading": "No lugar do doce de leite: Doce de Leite Zero da La Ganexa",
       "paragraphs": [
-        "O Doce de Leite Zero da La Ganexa vem em pote de 400 g, quase o dobro do pote de 230 g da Bendu, e a loja o declara zero lactose, zero açúcar e zero glúten. Com o CECILIA, ele custa menos por 100 g que um pote da Bendu, mesmo no Pix."
+        "O Doce de Leite Zero da La Ganexa vem em pote de 400 g, quase o dobro do pote de 230 g da Bendu, e a loja o declara zero lactose, sem adição de açúcares e zero glúten. Com o CECILIA, ele custa menos por 100 g que um pote da Bendu, mesmo no Pix."
       ],
       "comparisonTable": {
         "headers": [
@@ -139,7 +139,7 @@
             "[Doce de Leite Zero La Ganexa](https://lojalaganexa.com.br/products/doce-de-leite-zero-400g)",
             "400 g",
             "R$ 19,12; em oferta, R$ 15,75",
-            "Zero lactose; zero açúcar; zero glúten"
+            "Zero lactose; sem adição de açúcares; zero glúten"
           ]
         ]
       },
@@ -334,5 +334,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-22"
+  "updatedAt": "2026-12-01"
 }

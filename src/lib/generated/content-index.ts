@@ -149360,7 +149360,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "DREMCASACOMCECILIA (10%) na Dr. Peanut e CECILIA (10%) na La Ganexa: qual pasta de amendoim escolher pelo rótulo e pelo preço por 100 g.",
     "publishedAt": "25 de outubro de 2026",
     "publishedAtISO": "2026-10-25",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-01",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/dr-peanut/dr-peanut-ou-la-ganexa-capa-v3.webp",
@@ -149371,7 +149371,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Sem vencedora: a La Ganexa anuncia zero lactose em três pastas; a Dr. Peanut, preço igual entre sabores. Com DREMCASACOMCECILIA (Dr. Peanut) e CECILIA (La Ganexa), a Dr. Peanut de 250 g custa menos por 100 g que as sobremesas de 450 g; no 1 kg, a La Ganexa vence a de 600 g em sete de dez sabores."
+          "Sem vencedora: a La Ganexa anuncia zero lactose em três pastas; a Dr. Peanut cobra o mesmo preço entre sabores do mesmo tamanho. Com DREMCASACOMCECILIA (Dr. Peanut) e CECILIA (La Ganexa), a Dr. Peanut de 250 g custa menos por 100 g que as sobremesas de 450 g; no 1 kg, a La Ganexa vence na maioria dos sabores."
         ]
       },
       {
@@ -149387,19 +149387,14 @@ const reviewsChunk1: unknown[] = [
           ],
           "rows": [
             [
-              "Sabores de pasta à venda",
-              "11",
-              "13"
-            ],
-            [
               "Pasta só de amendoim",
               "Não tem",
               "Natural e Crocante, com amendoim torrado na lista"
             ],
             [
               "Lactose, pela página",
-              "Os 11 sabores: a página diz “CONTÉM LACTOSE”",
-              "Natural, Crocante e Avelã Vegana: a página diz “zero lactose”; as outras dizem que contêm lactose, e a página da Mousse não traz a lista de ingredientes"
+              "Os sabores da marca: a página diz “CONTÉM LACTOSE”",
+              "Natural, Crocante e Avelã Vegana: a página diz “zero lactose”; as outras dizem que contêm lactose"
             ],
             [
               "Adoçantes na lista",
@@ -149419,7 +149414,7 @@ const reviewsChunk1: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Na Dr. Peanut, Banoffee e Chocolate Branco saem só no pote de 600 g; Avelã, Bombom Italiano, Caramelo Salgado, Doce de Leite e Leite em Pó, só no de 250 g. Na La Ganexa, Mousse de Brigadeiro, Pistache e Caramelo e Flor de Sal existem só em 450 g. A Dr. Peanut não vende 1 kg, e a La Ganexa não vende pasta de 250 g nem de 600 g."
+          "Na Dr. Peanut, Banoffee, Beijinho e Chocolate Branco saem só no pote de 600 g; Avelã, Bombom Italiano, Caramelo Salgado, Doce de Leite e Leite em Pó, só no de 250 g. Na La Ganexa, Mousse de Brigadeiro, Pistache e Caramelo e Flor de Sal saem em 450 g. A Dr. Peanut não vende 1 kg, e a La Ganexa não vende pasta de 250 g nem de 600 g."
         ],
         "links": [
           {
@@ -149454,7 +149449,7 @@ const reviewsChunk1: unknown[] = [
           "Os sabores ficam bem próximos em proteína, e o açúcar total muda mais de um para outro. Os sabores um a um estão em [Dr. Peanut, sabor por sabor](/reviews/dr-peanut-melhor-sabor)."
         ],
         "comparisonTable": {
-          "caption": "Tabela publicada pela Dr. Peanut, por 100 g, dos 11 sabores à venda.",
+          "caption": "Tabela publicada pela Dr. Peanut, por 100 g, dos sabores comparados.",
           "headers": [
             "Sabor",
             "Proteína",
@@ -149471,11 +149466,18 @@ const reviewsChunk1: unknown[] = [
               "160 mg"
             ],
             [
-              "Banoffee",
+              "[Banoffee](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-banoffee/p?skuId=124)",
               "17 g",
               "6,7 g",
               "18 g",
               "147 mg"
+            ],
+            [
+              "[Beijinho](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-beijinho/p?skuId=71)",
+              "19 g",
+              "10 g",
+              "8 g",
+              "187 mg"
             ],
             [
               "[Bombom Italiano](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-bombom-italiano/p)",
@@ -149563,7 +149565,7 @@ const reviewsChunk1: unknown[] = [
           "Na La Ganexa, a proteína muda mais de um sabor para outro: Natural, Crocante e Avelã Vegana ficam no topo, e o Caramelo e Flor de Sal, no fim. Os sabores um a um estão em [La Ganexa é boa?](/reviews/la-ganexa-e-boa)."
         ],
         "comparisonTable": {
-          "caption": "Tabela publicada pela La Ganexa, por 100 g. A loja publica a mesma tabela para a Natural e a Crocante. A Mousse de Brigadeiro fica fora, porque a página não traz tabela; o Cookies também, porque o pote de 450 g e o de 1 kg trazem tabelas com valores diferentes. “Não informa”: a tabela não traz a linha.",
+          "caption": "Tabela publicada pela La Ganexa, por 100 g. A loja publica a mesma tabela para a Natural e a Crocante. O sabor Cookies fica de fora porque os potes de 450 g e de 1 kg exibem tabelas com valores diferentes. “Não informa”: a tabela não traz a linha.",
           "headers": [
             "Sabor",
             "Proteína",
@@ -149622,6 +149624,13 @@ const reviewsChunk1: unknown[] = [
               "139 mg"
             ],
             [
+              "[Mousse de Brigadeiro](https://lojalaganexa.com.br/products/mousse-de-brigadeiro)",
+              "19 g",
+              "10 g",
+              "8,5 g",
+              "109 mg"
+            ],
+            [
               "[Pistache](https://lojalaganexa.com.br/products/pistache-com-whey-protein)",
               "19 g",
               "7 g",
@@ -149662,7 +149671,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Lactose, glúten e adoçantes",
         "paragraphs": [
-          "Entre as duas marcas, a La Ganexa oferece opções anunciadas como zero lactose: Natural, Crocante e Avelã Vegana. As páginas dos 11 sabores da Dr. Peanut declaram “CONTÉM LACTOSE” e “NÃO CONTÉM GLÚTEN”.",
+          "Entre as duas marcas, a La Ganexa oferece opções anunciadas como zero lactose: Natural, Crocante e Avelã Vegana. As páginas dos sabores da Dr. Peanut declaram “CONTÉM LACTOSE” e “NÃO CONTÉM GLÚTEN”.",
           "A La Ganexa diz que todos os sabores são feitos sem glúten. Os adoçantes de cada marca estão no quadro do começo: mudam de pote para pote, então leia a lista do sabor que escolher."
         ]
       },
@@ -149672,7 +149681,7 @@ const reviewsChunk1: unknown[] = [
           "Os potes têm pesos diferentes, então a comparação é pelo preço por 100 g, já com os 10% de cada código."
         ],
         "comparisonTable": {
-          "caption": "Preços lidos nos sites em 13 de novembro de 2026. A última coluna é calculada com 10% de desconto, sem frete. As duas lojas estavam em campanha.",
+          "caption": "Preços conferidos no site da Dr. Peanut em 30/11/2026 e no da La Ganexa em 01/12/2026. A última coluna é calculada com 10% de desconto de cada código, sem frete.",
           "headers": [
             "Marca e tamanho",
             "Preço do pote no site",
@@ -149713,7 +149722,7 @@ const reviewsChunk1: unknown[] = [
           "Com os dois códigos aplicados, Natural e Crocante de 450 g da La Ganexa custam menos por 100 g que os potes de 250 g e de 600 g da Dr. Peanut. São pastas só de amendoim; a Dr. Peanut não oferece essa opção. Entre as pastas de sobremesa, a de 250 g da Dr. Peanut custa menos por 100 g que as de 450 g da La Ganexa."
         ],
         "bullets": [
-          "No pote de 1 kg, a La Ganexa fica abaixo da Dr. Peanut de 600 g em sete dos dez sabores: Natural, Crocante, Avelã Vegana, Chocolate Branco Crocante, Chocrante, Doce de Leite com Castanha de Caju e Cookies (este entra pelo preço; só a tabela de rótulo dele ficou de fora). Leitinho e Leitinho Black ficam um centavo acima, e o Creme de Avelã, bem acima.",
+          "No pote de 1 kg, a La Ganexa fica abaixo da Dr. Peanut de 600 g na maioria dos sabores: Natural, Crocante, Avelã Vegana, Chocolate Branco Crocante, Chocrante, Doce de Leite com Castanha de Caju e Cookies (este entra pelo preço; só a tabela de rótulo dele ficou de fora). Leitinho e Leitinho Black ficam um centavo acima, e o Creme de Avelã, bem acima.",
           "Mousse de Brigadeiro, Pistache e Caramelo e Flor de Sal, com o código, ficam acima das duas Dr. Peanut."
         ],
         "images": [
@@ -149746,7 +149755,7 @@ const reviewsChunk1: unknown[] = [
         "bullets": [
           "**Quer pasta sem adoçante na lista:** Natural ou Crocante, da La Ganexa. A Avelã Vegana, da mesma marca, tem sucralose.",
           "**Quer pote pequeno de sobremesa, com o mesmo preço em todos os sabores:** a Dr. Peanut de 250 g. Na La Ganexa, os de 450 g de sobremesa começam em R$ 10,00 por 100 g, com o código.",
-          "**Quer pasta que a página diz sem lactose:** Natural, Crocante ou Avelã Vegana, da La Ganexa. Os 11 sabores da Dr. Peanut dizem que contêm lactose.",
+          "**Quer pasta que a página diz sem lactose:** Natural, Crocante ou Avelã Vegana, da La Ganexa. Os sabores da Dr. Peanut dizem que contêm lactose.",
           "**Quer chegar ao frete grátis com um pedido menor:** a Dr. Peanut, com o mínimo mais baixo nas duas faixas de região.",
           "**Quer mais proteína por 100 g:** Natural, Crocante ou Avelã Vegana, da La Ganexa, com 24 g. Na Dr. Peanut, a Avelã e o Leite em Pó chegam a 20 g.",
           "**Quer menos açúcares totais:** Cookies & Cream e Brownie, da Dr. Peanut; na La Ganexa, a Avelã Vegana, quase empatada.",
@@ -149755,8 +149764,8 @@ const reviewsChunk1: unknown[] = [
         ],
         "postParagraphs": [
           "Cada código vale só na loja dele. Na La Ganexa, monte o carrinho no site, clique em Finalizar a compra e, no checkout seguro da loja (seguro.lojalaganexa.com.br), toque em Inserir cupom de desconto, digite CECILIA e confira a linha Descontos. Na Dr. Peanut, digite o DREMCASACOMCECILIA no campo de cupom e confira o desconto no resumo do pedido.",
-          "A La Ganexa informa que o Kit 2 Doce de Leite e o Kit 2 Brigadeiro de Colher não acumulam com cupom, mas no nosso teste o checkout aceitou o CECILIA nos dois. Confira a linha Descontos antes de pagar.",
-          "Os preços são de campanha nas duas lojas e mudam. Refaça a conta com o preço do dia antes de comprar, e confira o frete no carrinho. Com restrição ou dúvida sobre dieta, fale com nutricionista ou médico."
+          "A La Ganexa informa que o Kit 2 Doce de Leite e o Kit 2 Brigadeiro de Colher não acumulam com cupom, mas no nosso teste o checkout aceitou o CECILIA nos dois juntos. Confira a linha Descontos antes de pagar.",
+          "Preços e promoções mudam nas duas lojas. Refaça a conta com o valor exibido na página antes de comprar, e confira o frete no carrinho. Com restrição ou dúvida sobre dieta, fale com nutricionista ou médico."
         ],
         "links": [
           {
@@ -149778,9 +149787,9 @@ const reviewsChunk1: unknown[] = [
         "bullets": [
           "Qual é o cupom da Dr. Peanut e o da La Ganexa? O cupom da Dr. Peanut é DREMCASACOMCECILIA e o da La Ganexa é CECILIA, os dois com 10% OFF no site oficial de cada loja, em todas as formas de pagamento. Cada código vale só na loja dele, em pedidos separados.",
           "Dr. Peanut ou La Ganexa, qual é melhor? Depende do que você procura: a La Ganexa tem três pastas anunciadas como zero lactose, duas delas só de amendoim, e a Dr. Peanut tem pote pequeno de sobremesa com o mesmo preço em todos os sabores. Os perfis estão no capítulo do veredito.",
-          "Qual pasta de amendoim não tem lactose? Natural, Crocante e Avelã Vegana, da La Ganexa, cuja página diz “zero lactose”. Os 11 sabores da Dr. Peanut dizem que contêm.",
-          "Qual sai mais barata por 100 g? Com 10% nas duas lojas, a Natural e a Crocante, nos dois tamanhos da La Ganexa, são as mais baratas da lista. No 1 kg, a La Ganexa fica abaixo da Dr. Peanut de 600 g em sete dos dez sabores. Entre as sobremesas, a Dr. Peanut de 250 g fica abaixo das de 450 g da La Ganexa. Frete à parte.",
-          "Os cupons somam com a promoção? Nos testes, sim. A La Ganexa informa que o Kit 2 Doce de Leite e o Kit 2 Brigadeiro de Colher não acumulam com cupom, mas no nosso teste o checkout aceitou o CECILIA nos dois. Confira a linha “Descontos” antes de pagar."
+          "Qual pasta de amendoim não tem lactose? Natural, Crocante e Avelã Vegana, da La Ganexa, cuja página diz “zero lactose”. Os sabores da Dr. Peanut dizem que contêm.",
+          "Qual sai mais barata por 100 g? Com 10% nas duas lojas, a Natural e a Crocante, nos dois tamanhos da La Ganexa, são as mais baratas da lista. No 1 kg, a La Ganexa fica abaixo da Dr. Peanut de 600 g na maioria dos sabores. Entre as sobremesas, a Dr. Peanut de 250 g fica abaixo das de 450 g da La Ganexa. Frete à parte.",
+          "Os cupons somam com a promoção? Nos testes, sim. A La Ganexa informa que o Kit 2 Doce de Leite e o Kit 2 Brigadeiro de Colher não acumulam com cupom, mas no nosso teste o checkout aceitou o CECILIA nos dois juntos. Confira a linha “Descontos” antes de pagar."
         ]
       }
     ],
@@ -149791,7 +149800,7 @@ const reviewsChunk1: unknown[] = [
         "La Ganexa: você quer pasta só de amendoim, pasta que a página diz sem lactose ou o pote de 1 kg, mais barato por 100 g na maioria dos sabores."
       ],
       "skipIf": [
-        "Dr. Peanut: você precisa de pasta sem lactose; os 11 sabores dizem que contêm.",
+        "Dr. Peanut: você precisa de pasta sem lactose; os sabores da marca dizem que contêm.",
         "La Ganexa: você quer pasta de sobremesa em pote pequeno; as de 450 g saem mais caras por 100 g que a Dr. Peanut de 250 g, com os dois códigos.",
         "As duas: você evita maltitol e sucralose e quer pasta de sobremesa; as de sobremesa com lista na página levam ao menos um dos dois."
       ]
@@ -247452,7 +247461,7 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "13 de novembro de 2026",
     "publishedAtISO": "2026-11-13",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-01",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -247542,7 +247551,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Promoção, kits e Pix: o que soma",
         "bullets": [
           "**Promoção do site.** Soma. O desconto entra sobre o preço promocional, como no carrinho do teste.",
-          "**Kit 2 Doce de Leite e Kit 2 Brigadeiro de Colher.** A página de regras das promoções da loja diz que esses dois kits não acumulam com cupom. No nosso teste, o checkout aceitou o CECILIA nos dois: o Kit 2 Brigadeiro foi de R$ 83,99 para R$ 75,59, e o Kit 2 Doce de Leite, de R$ 127,99 para R$ 115,19. Como a regra escrita e o checkout não dizem a mesma coisa, confira a linha “Descontos” antes de pagar.",
+          "**Kit 2 Doce de Leite e Kit 2 Brigadeiro de Colher.** A página de regras das promoções da loja diz que esses dois kits não acumulam com cupom. No nosso teste no checkout, o CECILIA entrou nos dois juntos: o Kit 2 Doce de Leite (R$ 104,99) e o Kit 2 Brigadeiro (R$ 83,99) somaram R$ 188,98 e caíram para R$ 170,08, com R$ 18,90 de desconto. Como a regra escrita e o checkout não dizem a mesma coisa, confira a linha “Descontos” antes de pagar.",
           "**Forma de pagamento.** O cupom vale em todas as formas de pagamento do checkout, e a loja não dá desconto a mais no Pix. No cartão, parcela em até 3 vezes sem juros; de 4 a 12 vezes, com juros da operadora."
         ]
       },
@@ -247613,9 +247622,10 @@ const reviewsChunk1: unknown[] = [
     "id": 938,
     "slug": "black-friday-la-ganexa",
     "locale": "pt",
-    "title": "Black Friday La Ganexa 2026: o que está em oferta e como o cupom entra",
+    "title": "Black Friday La Ganexa 2026: como foi o Esquenta e quanto o cupom CECILIA tira",
     "seoTitle": "Black Friday La Ganexa 2026: ofertas e cupom CECILIA",
     "type": "Guia de Black Friday",
+    "bodyDatesReason": "campanha",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
     "author": {
@@ -247627,7 +247637,7 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "13 de novembro de 2026",
     "publishedAtISO": "2026-11-13",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-01",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -247636,14 +247646,14 @@ const reviewsChunk1: unknown[] = [
     "cons": [],
     "coupon": "CECILIA",
     "affiliate": "la-ganexa",
-    "description": "O Esquenta está no site da La Ganexa, sem data de fim publicada. Veja os preços lidos, o teste do CECILIA em produtos em promoção e as regras dos kits, do frete e do brinde.",
+    "description": "O Esquenta saiu da vitrine da La Ganexa, mas a maior parte dos preços seguiu igual e o Kit 2 Doce de Leite baixou. Veja o balanço com o CECILIA, o frete e o brinde.",
     "metaDescription": "CECILIA dá 10% OFF na La Ganexa. Nos testes, entrou em produtos em promoção; veja os preços e as regras dos kits na Black Friday.",
     "image": "/images/reviews/laganexa/black-friday-la-ganexa-capa-v3.webp",
     "imageAlt": "Pote de Doce de Leite Zero da La Ganexa sobre superfície clara, em foto oficial da loja, com logo da marca, “Black Friday La Ganexa” e cupom CECILIA.",
     "decision": {
       "takeIf": [
-        "O produto que você já conhece está no Esquenta e o carrinho passa do mínimo do frete grátis da sua região já com o cupom.",
-        "Você ainda não escolheu o sabor: os kits de degustação de pasta e de cookies da tabela estão com preço da campanha."
+        "O produto que você já conhece manteve o preço promocional na página e o carrinho passa do mínimo do frete grátis da sua região já com o cupom.",
+        "Você ainda não escolheu o sabor: os kits de degustação de pasta e de cookies da tabela seguiram nos mesmos valores da campanha."
       ],
       "skipIf": [
         "Você mora fora do Sul e do Sudeste e o carrinho não chega ao mínimo maior do frete grátis da região, já com o cupom."
@@ -247674,30 +247684,30 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O Esquenta Black Friday da La Ganexa está no site, sem data de fim publicada. Nos produtos em promoção que testamos, o CECILIA deu mais 10% de desconto, e o checkout aceitou o código até nos dois kits que a loja diz não acumularem com cupom. O mínimo do frete grátis conta depois do cupom."
+          "O Esquenta Black Friday saiu da vitrine principal da La Ganexa em 1º de dezembro, mas a maior parte dos itens acompanhados manteve o preço e o Kit 2 Doce de Leite baixou. O [cupom La Ganexa](/cupons/la-ganexa) CECILIA segue dando 10% OFF no checkout, e o mínimo do frete grátis conta depois do código."
         ]
       },
       {
-        "heading": "O Esquenta Black Friday já está no ar",
+        "heading": "Como foi o Esquenta Black Friday na La Ganexa",
         "paragraphs": [
-          "O Esquenta Black Friday está no site da La Ganexa: a home abre com a faixa da campanha, com “ofertas quentes” e “descontos por tempo limitado”, e parte dos produtos leva a etiqueta “Oferta Black”.",
-          "A La Ganexa não informa datas de início e de fim da campanha. Como ofertas e preços podem mudar, o preço que vale é o da página no dia da compra."
+          "Durante novembro, a página inicial da La Ganexa abriu com a faixa do Esquenta Black Friday e a etiqueta “Oferta Black” em parte do catálogo, sem datas de início ou de encerramento publicadas.",
+          "Em 1º de dezembro, o Esquenta saiu do destaque da home e a coleção própria de ofertas da Black deixou de abrir. Mesmo assim, a maior parte dos produtos acompanhados seguiu no mesmo preço promocional, e o Kit 2 Doce de Leite Zero de 400 g recuou de R$ 127,99 para R$ 104,99."
         ]
       },
       {
-        "heading": "O cupom soma com o preço da campanha, com regra própria nos kits",
+        "heading": "O cupom soma com o preço promocional, com regra própria nos kits",
         "paragraphs": [
           "Nos produtos testados, o CECILIA soma com o preço promocional e dá 10% OFF. No teste da página do [cupom La Ganexa](/cupons/la-ganexa), em 13 de novembro de 2026, um carrinho de quatro itens com preço promocional caiu de R$ 264,40 para R$ 237,96.",
-          "A loja informa que o Kit 2 Doce de Leite e o Kit 2 Brigadeiro de Colher não acumulam com cupom. No nosso teste, o checkout aceitou o CECILIA nos dois: o Kit 2 Doce de Leite foi de R$ 127,99 para R$ 115,19, e o Kit 2 Brigadeiro, de R$ 83,99 para R$ 75,59. Confira a linha de descontos antes de pagar. O passo a passo está em [como usar o cupom CECILIA na La Ganexa](/reviews/cupom-la-ganexa-como-usar)."
+          "A loja informa que o Kit 2 Doce de Leite e o Kit 2 Brigadeiro de Colher não acumulam com cupom. Em 1º de dezembro, o checkout aceitou o CECILIA nos dois juntos: o Kit 2 Doce de Leite (R$ 104,99) e o Kit 2 Brigadeiro (R$ 83,99) somaram R$ 188,98 e saíram por R$ 170,08, com R$ 18,90 de desconto. Confira a linha de descontos antes de pagar. O passo a passo está em [como usar o cupom CECILIA na La Ganexa](/reviews/cupom-la-ganexa-como-usar)."
         ]
       },
       {
-        "heading": "O que está em oferta, com o preço lido",
+        "heading": "Os preços acompanhados depois da campanha",
         "paragraphs": [
           "A última coluna mostra cada preço com 10% a menos. A pasta de 1 kg não estava no carrinho do teste: nela, confira o desconto no checkout."
         ],
         "comparisonTable": {
-          "caption": "Preços lidos no site da La Ganexa em 23/11/2026, com o Esquenta no ar. A última coluna tira 10% do preço, pela nossa conta; os quatro primeiros itens formaram o carrinho do teste.",
+          "caption": "Preços conferidos no site da La Ganexa em 01/12/2026, iguais aos de 13/11 e 23/11 nestes cinco itens. A última coluna tira 10% do preço, pela nossa conta; os quatro primeiros itens formaram o carrinho de novembro.",
           "headers": [
             "Produto",
             "Preço lido",
@@ -247732,8 +247742,8 @@ const reviewsChunk1: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "A tabela não traz o preço riscado da loja: mostra o preço lido no dia, e não um histórico. Para saber se uma oferta baixou, compare o preço da página com o da tabela, ou com o que você pagou da última vez.",
-          "Um item da tabela pode esgotar durante a campanha."
+          "A tabela não traz o preço riscado da loja: mostra o preço conferido no site. Os cinco itens mantiveram o valor de novembro.",
+          "Preços e estoque podem mudar a qualquer momento; compare o valor exibido na página antes de fechar."
         ],
         "images": [
           {
@@ -247767,7 +247777,7 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "Frete, brinde e entrega na campanha",
+        "heading": "Frete, brinde e entrega",
         "paragraphs": [
           "O frete grátis vale acima de R$ 250 no Sul e no Sudeste e de R$ 350 nas demais regiões, e o mínimo conta depois do cupom. Por exemplo: um carrinho de R$ 270 no Sudeste cai para R$ 243 com o código e fica sem o frete grátis. Aplique o código, informe o CEP e confira o frete antes de pagar. Pela regra da loja, o Kit 2 Doce de Leite não conta para o mínimo.",
           "Nas compras acima de R$ 180, a loja manda um brinde surpresa, por tempo limitado ou enquanto durarem os estoques. Esse valor também é contado depois de descontos e cupons.",
@@ -247792,12 +247802,12 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "Vale comprar na La Ganexa na Black Friday?",
+        "heading": "Perdeu a Black Friday da La Ganexa: ainda vale comprar?",
         "paragraphs": [
-          "Vale quando o produto já estava na sua lista e o carrinho passa do mínimo do frete grátis ou do brinde já com o cupom. Se a compra é só pelo selo de desconto, compare o preço da página com o de outro dia antes de decidir.",
+          "A maior parte dos produtos acompanhados manteve o preço promocional de novembro, e o Kit 2 Doce de Leite ficou mais barato. O CECILIA continua ativo, com 10% OFF. Quem perdeu o Esquenta encontra, nesses itens, o mesmo preço ou um preço menor.",
           "Para pagar com o CECILIA, monte o carrinho no site, clique em Finalizar a compra e, no checkout seguro da loja (seguro.lojalaganexa.com.br), toque em Inserir cupom de desconto, digite CECILIA e confira a linha Descontos."
         ],
-        "emphasis": "Eu compraria no Esquenta o que já estava na lista, depois de aplicar o CECILIA e conferir se o carrinho ainda passa do mínimo do frete grátis da minha região.",
+        "emphasis": "Com a maior parte dos preços mantida depois do Esquenta e o CECILIA ativo, vale comprar o que já estava na lista, conferindo se o carrinho ainda passa do mínimo do frete grátis da região após o desconto.",
         "links": [
           {
             "label": "Ir para a La Ganexa com o CECILIA",
@@ -247813,11 +247823,11 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual é o cupom da La Ganexa? O cupom da La Ganexa da nossa parceria é CECILIA, com 10% OFF no site oficial da loja, em todas as formas de pagamento. Vale no Esquenta Black Friday, que está no ar no site.",
-          "O cupom soma com a Black Friday da La Ganexa? Soma com o Esquenta, a campanha que está no ar: no nosso teste, o CECILIA tirou 10% de produtos com preço promocional. Confira o desconto de cada item no checkout.",
-          "Quando acaba a Black Friday da La Ganexa? A loja diz que os descontos são por tempo limitado e não publica data de fim.",
-          "Tem frete grátis na Black Friday da La Ganexa? Tem, acima de um valor mínimo que muda por região e conta depois do cupom.",
-          "O cupom vale nos kits da Black Friday? A loja diz que o Kit 2 Doce de Leite e o Kit 2 Brigadeiro de Colher não acumulam com cupom. No nosso teste, o checkout aceitou o CECILIA nos dois. Confira a linha “Descontos” antes de pagar."
+          "Qual é o cupom da La Ganexa? O cupom da La Ganexa da nossa parceria é CECILIA, com 10% OFF no site oficial da loja, em todas as formas de pagamento. Ele valeu durante o Esquenta Black Friday e segue ativo depois da campanha.",
+          "O cupom somou com a Black Friday da La Ganexa? Sim: nos testes de novembro e da virada para dezembro, o CECILIA tirou 10% sobre produtos e kits com preço promocional. Confira o desconto de cada item no checkout.",
+          "O Esquenta Black Friday da La Ganexa ainda está na vitrine? Não. Em dezembro, o Esquenta saiu do destaque da página inicial e a coleção de ofertas da Black deixou de abrir, mas a maior parte dos preços promocionais seguiu ativa.",
+          "Tem frete grátis na La Ganexa? Tem, acima de R$ 250 no Sul e no Sudeste e de R$ 350 nas demais regiões, contando o valor depois do cupom.",
+          "O cupom vale nos kits da La Ganexa? A loja diz que o Kit 2 Doce de Leite e o Kit 2 Brigadeiro de Colher não acumulam com cupom. Nos nossos testes, o checkout aceitou o CECILIA nos dois juntos, reduzindo R$ 188,98 para R$ 170,08. Confira a linha “Descontos” antes de pagar."
         ]
       }
     ]
@@ -247841,7 +247851,7 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "13 de novembro de 2026",
     "publishedAtISO": "2026-11-13",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-01",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -247879,7 +247889,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A La Ganexa tem reputação Ótima e nota 9,2 no Reclame Aqui nos seis meses de maio a outubro de 2026, com selo Empresa Verificada e as 40 reclamações respondidas. O ponto de atenção é o atraso na entrega, o problema mais citado no histórico de três anos. O cupom CECILIA dá 10% OFF no site oficial."
+          "A La Ganexa tem reputação Ótima e nota 9,0 no Reclame Aqui nos seis meses de junho a novembro de 2026, com selo Empresa Verificada e as 29 reclamações respondidas. O ponto de atenção é o atraso na entrega, o problema mais citado em três anos. O cupom CECILIA dá 10% OFF no site oficial."
         ]
       },
       {
@@ -247888,7 +247898,7 @@ const reviewsChunk1: unknown[] = [
           "A tabela traz os indicadores da aba de seis meses do perfil La Ganexa Produtos Alimentícios. Nesse período, a empresa respondeu todas as reclamações, em pouco mais de um dia."
         ],
         "comparisonTable": {
-          "caption": "Perfil La Ganexa Produtos Alimentícios no Reclame Aqui, aba de 6 meses (maio a outubro de 2026), conferida em 23 de novembro de 2026.",
+          "caption": "Perfil La Ganexa Produtos Alimentícios no Reclame Aqui, aba de 6 meses (junho a novembro de 2026), conferida em 1º de dezembro de 2026.",
           "headers": [
             "Indicador",
             "6 meses"
@@ -247900,11 +247910,11 @@ const reviewsChunk1: unknown[] = [
             ],
             [
               "Nota",
-              "9,2"
+              "9,0"
             ],
             [
               "Reclamações recebidas",
-              "40"
+              "29"
             ],
             [
               "Respondidas",
@@ -247912,23 +247922,23 @@ const reviewsChunk1: unknown[] = [
             ],
             [
               "Resolvidas",
-              "93,5%"
+              "90,5%"
             ],
             [
               "Voltariam a fazer negócio",
-              "90,3%"
+              "85,7%"
             ],
             [
               "Reclamações avaliadas",
-              "32"
+              "22"
             ],
             [
               "Nota média do consumidor",
-              "8,68"
+              "8,67"
             ],
             [
               "Tempo médio de resposta",
-              "1 dia e 5 horas"
+              "1 dia e 9 horas"
             ]
           ]
         },
@@ -247940,14 +247950,14 @@ const reviewsChunk1: unknown[] = [
         "heading": "O que a nota e o selo medem, e o que não medem",
         "paragraphs": [
           "A nota do Reclame Aqui mede como a empresa trata as reclamações dentro da plataforma: se responde, se resolve e como o consumidor avalia o atendimento. Ela não mede o sabor nem a qualidade do pote, e muda com o tempo.",
-          "No perfil há três coisas diferentes. A reputação (Ótima ou RA1000) e a nota 9,2 vêm do atendimento na plataforma. A média de 8,68 é a que os consumidores deram nas 32 reclamações avaliadas. O selo Empresa Verificada aparece no topo do perfil e não é uma nota."
+          "No perfil há três coisas diferentes. A reputação (Ótima ou RA1000) e a nota 9,0 vêm do atendimento na plataforma. A média de 8,67 é a que os consumidores deram nas 22 reclamações avaliadas. O selo Empresa Verificada aparece no topo do perfil e não é uma nota."
         ]
       },
       {
         "heading": "Como a nota mudou",
         "paragraphs": [
           "O ano mais fraco foi 2024, com a menor nota e a menor taxa de resolvidas entre as abas.",
-          "Em 2025 a nota passou de 9, e segue assim nos últimos doze meses. A aba Geral, de três anos, ainda inclui 2024.",
+          "Em 2025 a nota passou de 9, ficou em 9,0 nos seis meses mais recentes e em 9,1 nos últimos doze meses. A aba Geral, de três anos, ainda inclui 2024.",
           "As abas de 12 meses, 2025 e Geral mostram RA1000; as de seis meses e 2024, reputação Ótima. O histórico mensal traz seis meses, todos com reputação Ótima."
         ],
         "comparisonTable": {
@@ -247961,9 +247971,9 @@ const reviewsChunk1: unknown[] = [
           "rows": [
             [
               "12 meses",
-              "9,2",
-              "70",
-              "94,6%"
+              "9,1",
+              "71",
+              "94,7%"
             ],
             [
               "2025",
@@ -247979,9 +247989,9 @@ const reviewsChunk1: unknown[] = [
             ],
             [
               "Geral",
-              "8,8",
-              "363",
-              "91,2%"
+              "8,9",
+              "356",
+              "91,8%"
             ]
           ]
         }
@@ -247991,17 +248001,17 @@ const reviewsChunk1: unknown[] = [
         "bullets": [
           "**Reputação e selos.** Reputação Ótima nos seis meses, RA1000 nas abas de 12 meses, 2025 e Geral, e o selo Empresa Verificada no topo do perfil.",
           "**Tempo de perfil.** A La Ganexa está no Reclame Aqui há quatro anos.",
-          "**Resposta.** Todas as 40 reclamações do semestre foram respondidas, em 1 dia e 5 horas em média.",
-          "**Solução e volta.** 93,5% aparecem como resolvidas e 90,3% dos consumidores voltariam a fazer negócio. Os dois índices valem para as reclamações finalizadas e avaliadas, não para todos os clientes.",
-          "**Nota dos consumidores.** A média foi 8,68 nas 32 avaliadas.",
-          "**Histórico.** De 2025 para cá, a nota ficou acima de 9, depois dos 8,5 de 2024."
+          "**Resposta.** Todas as 29 reclamações do semestre foram respondidas, em 1 dia e 9 horas em média.",
+          "**Solução e volta.** 90,5% aparecem como resolvidas e 85,7% dos consumidores voltariam a fazer negócio. Os dois índices valem para as reclamações finalizadas e avaliadas, não para todos os clientes.",
+          "**Nota dos consumidores.** A média foi 8,67 nas 22 avaliadas.",
+          "**Histórico.** De 2025 para cá, a nota ficou de 9,0 para cima, depois dos 8,5 de 2024."
         ]
       },
       {
         "heading": "Pontos que merecem atenção",
         "paragraphs": [
-          "Atraso na entrega é o problema mais citado: 35,54% dos problemas comentados na aba Geral, que cobre três anos. É a classificação das reclamações publicadas, não um percentual dos pedidos.",
-          "Os 40 registros do semestre são um número absoluto. Sem o total de pedidos da loja, ele não vira taxa de reclamação, e 32 avaliadas é uma base pequena para generalizar.",
+          "Atraso na entrega é o problema mais citado: 35,39% dos problemas comentados na aba Geral, que cobre três anos. É a classificação das reclamações publicadas, não um percentual dos pedidos.",
+          "Os 29 registros do semestre são um número absoluto. Sem o total de pedidos da loja, ele não vira taxa de reclamação, e 22 avaliadas é uma base pequena para generalizar.",
           "Nas reclamações mais recentes, o que se repete é produto que chega aberto ou com problema: pasta e embalagem abertas na entrega e sabor estragado ao abrir, sem causa apontada. Em uma delas, a empresa diz que usa caixas reforçadas e que a avaria pode ter ocorrido no transporte. Em outra, diz que a compra foi feita em outro canal de venda, cuja plataforma cuida da embalagem e do transporte.",
           "Também há pedido marcado como entregue que não chegou ao consumidor. No caso lido, a loja abriu contestação com a transportadora e prometeu reenvio ou estorno; o consumidor relatou depois que os produtos chegaram.",
           "Uma reclamação recente contesta o preço “de” de uma oferta de Black Friday, e a loja diz que as promoções são progressivas ao longo do mês. O [guia da campanha](/reviews/black-friday-la-ganexa) mostra o preço lido em cada oferta.",
@@ -248058,7 +248068,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da La Ganexa? O cupom da La Ganexa da nossa parceria é CECILIA, com 10% OFF no site oficial da loja, em todas as formas de pagamento. Digite o código no checkout, em “Inserir cupom de desconto”.",
-          "A La Ganexa tem boa nota no Reclame Aqui? Tem reputação Ótima e nota 9,2 na aba de seis meses, e o perfil traz o selo Empresa Verificada. Os números do período estão na tabela do capítulo da nota.",
+          "A La Ganexa tem boa nota no Reclame Aqui? Tem reputação Ótima e nota 9,0 na aba de seis meses, e o perfil traz o selo Empresa Verificada. Os números do período estão na tabela do capítulo da nota.",
           "A La Ganexa responde às reclamações? Sim. Em todas as abas lidas, o perfil aparece com 100% das reclamações respondidas, e o tempo médio de resposta muda de uma aba para outra.",
           "O que fazer se o pedido da La Ganexa chegou aberto? Fotografe a embalagem e fale com a loja. A política pede aviso de avaria em até 48 horas e, para troca, orienta não abrir a embalagem. Os prazos estão no capítulo sobre o que conferir antes de comprar.",
           "Em quanto tempo a La Ganexa entrega? A loja diz que o pedido sai em até 24 horas úteis depois do pagamento e que a entrega leva, em média, de 2 a 5 dias úteis depois da postagem, podendo variar por região."
@@ -248094,7 +248104,7 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "13 de novembro de 2026",
     "publishedAtISO": "2026-11-13",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-01",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -248191,8 +248201,8 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "O que dizem os clientes",
         "paragraphs": [
-          "No Reclame Aqui, a La Ganexa tem selo de empresa verificada e reputação Ótima nos últimos seis meses, de maio a outubro de 2026, com nota 9,2 e todas as reclamações respondidas.",
-          "O ano mais fraco foi 2024, com nota 8,5. De 2025 para cá, ela ficou acima de 9.",
+          "No Reclame Aqui, a La Ganexa tem selo de empresa verificada e reputação Ótima nos seis meses de junho a novembro de 2026, com nota 9,0 e todas as 29 reclamações respondidas.",
+          "O ano mais fraco foi 2024, com nota 8,5. De 2025 para cá, ela ficou de 9,0 para cima.",
           "O problema mais citado é o atraso na entrega, cerca de um terço dos problemas comentados nos últimos três anos. Também aparecem embalagem que chegou aberta e pedido que constava como entregue sem ter chegado.",
           "Uma queixa sobre a pasta Leitinho de 1 kg diz que o pote não tem as gotas de chocolate que aparecem nos anúncios. A loja respondeu que a informação estava na descrição do produto e negou omissão. Essa reclamação, sozinha, não diz quem tem razão, então vale ler a descrição antes de pagar.",
           "O resumo de cada tipo de queixa e o que a loja respondeu está em [La Ganexa no Reclame Aqui](/reviews/la-ganexa-reclame-aqui-nota-reputacao)."
@@ -248260,7 +248270,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "Na primeira compra na La Ganexa, use o CECILIA: 10% OFF, inclusive em promoção, em todas as formas de pagamento. Vale também para quem já comprou.",
     "publishedAt": "13 de novembro de 2026",
     "publishedAtISO": "2026-11-13",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-01",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/laganexa/cupom-la-ganexa-primeira-compra-capa-v2.webp",
@@ -248314,7 +248324,7 @@ const reviewsChunk1: unknown[] = [
         ],
         "bullets": [
           "**Pagamento.** Vale em todas as formas de pagamento. A loja não dá desconto extra no Pix, e no cartão parcela em até 3 vezes sem juros.",
-          "**Promoção e kits.** Soma: o desconto entra sobre o preço promocional do site, como aconteceu no nosso teste. A loja marca dois kits como não cumulativos com cupom, o Kit 2 Doce de Leite e o Kit 2 Brigadeiro de Colher, mas o checkout aceitou o CECILIA nos dois: o Doce de Leite foi de R$ 127,99 para R$ 115,19, e o Brigadeiro, de R$ 83,99 para R$ 75,59. Confira a linha “Descontos” antes de pagar.",
+          "**Promoção e kits.** Soma: o desconto entra sobre o preço promocional do site, como aconteceu no nosso teste. A loja marca dois kits como não cumulativos com cupom, o Kit 2 Doce de Leite e o Kit 2 Brigadeiro de Colher, mas o checkout aceitou o CECILIA nos dois juntos: o Doce de Leite (R$ 104,99) e o Brigadeiro (R$ 83,99) somaram R$ 188,98 e caíram para R$ 170,08, com R$ 18,90 de desconto. Confira a linha “Descontos” antes de pagar.",
           "**Frete grátis.** Acima de R$ 250 no Sul e no Sudeste, e acima de R$ 350 nas demais regiões. O mínimo conta depois do cupom: por exemplo, um carrinho de R$ 270 no Sudeste cai para R$ 243 e perde o frete grátis. A loja diz que o Kit 2 Doce de Leite não entra na conta do mínimo."
         ],
         "postParagraphs": [
@@ -248422,7 +248432,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "CECILIA dá 10% OFF na La Ganexa. Veja para quem a marca vale, as pastas só de amendoim, os sabores de sobremesa e o preço por 100 g.",
     "publishedAt": "13 de novembro de 2026",
     "publishedAtISO": "2026-11-13",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-01",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/laganexa/la-ganexa-e-boa-capa-v2.webp",
@@ -248480,7 +248490,7 @@ const reviewsChunk1: unknown[] = [
           "O grupo do produto já orienta o rótulo e o custo por 100 g: a pasta só de amendoim tem lista curta e preço menor por grama, enquanto as versões de sobremesa e os doces levam adoçantes específicos."
         ],
         "comparisonTable": {
-          "caption": "Preço lido em 23 de novembro de 2026, com o Esquenta Black Friday no site. O preço com o cupom é o do dia menos 10%, e a campanha pode mudar. Fora da conta: suspiro, panqueca, alfajor e brigadeiro de colher.",
+          "caption": "Preços conferidos no site em 01/12/2026. O preço com o cupom é o valor exibido menos 10%, e promoções podem mudar. Fora desta tabela: suspiro, panqueca, alfajor e brigadeiro de colher.",
           "headers": [
             "Tipo",
             "O que o rótulo declara",
@@ -248522,7 +248532,7 @@ const reviewsChunk1: unknown[] = [
           "Na página, Natural e Crocante são vendidas como veganas e sem lactose, e não têm adição de açúcar; a tabela mostra os açúcares totais ao lado."
         ],
         "comparisonTable": {
-          "caption": "Por 100 g, pela tabela publicada na página ou no kit de cada sabor. A loja publica a mesma tabela para Natural e Crocante. Fora: Mousse de Brigadeiro, sem tabela na página, e Cookies, com números diferentes nos potes de 450 g e de 1 kg.",
+          "caption": "Por 100 g, pela tabela publicada na página ou no kit de cada sabor. A loja publica a mesma tabela para Natural e Crocante. Fora: Cookies, com números diferentes nas imagens dos potes de 450 g e de 1 kg.",
           "headers": [
             "Pasta",
             "Proteína",
@@ -248571,6 +248581,12 @@ const reviewsChunk1: unknown[] = [
               "21 g",
               "13 g",
               "139 mg"
+            ],
+            [
+              "Mousse de Brigadeiro",
+              "19 g",
+              "10 g",
+              "109 mg"
             ],
             [
               "Pistache",
@@ -248662,17 +248678,53 @@ const reviewsChunk1: unknown[] = [
             [
               "Leitinho Black, 1 kg",
               "8,4 g"
+            ],
+            [
+              "Mousse de Brigadeiro",
+              "8,5 g"
             ]
           ]
         }
       },
       {
-        "heading": "O doce de leite zero e os outros doces",
+        "heading": "Doce de leite zero: tabela, polióis e qual embalagem compensa",
         "paragraphs": [
-          "No Doce de Leite Zero, o que pede atenção são os polióis: a página fala em 28 g por 100 g, ao lado de 11 g de açúcares que ela diz serem do próprio leite.",
-          "A lista traz leite integral, sorbitol, eritritol e sucralose. A página diz zero lactose, pela enzima lactase, mas também diz que o produto não é vegano, porque leva leite integral.",
-          "A loja informa: a validade é de um ano e, depois de aberto, o pote fica na geladeira, entre 4 °C e 7 °C, por até 7 dias.",
-          "Suspiro, panqueca, alfajor e brigadeiro de colher têm kit de degustação no site; antes de levar, abra a tabela na página de cada um."
+          "O [Doce de Leite Zero](https://lojalaganexa.com.br/products/doce-de-leite-zero-400g) leva leite integral, polidextrose, sal, edulcorantes sorbitol, eritritol e sucralose, enzima lactase, citrato de sódio e sorbato de potássio. Na tabela por 100 g (porção de 20 g, uma colher de sopa, 39 kcal), são 204 kcal, 39 g de carboidratos, 28 g de polióis totais, 8 g de proteínas, 6,2 g de gorduras totais (3,3 g saturadas), 7,5 g de fibras e 169 mg de sódio.",
+          "A ficha declara 0 g de açúcares adicionados e 0 g de lactose, mas registra 11 g de açúcares totais por 100 g (5,5 g de galactose e 5,5 g de glicose gerados pela lactase). O rótulo avisa que contém leite, pode conter nozes, não contém glúten e não é vegano.",
+          "O prazo de consumo pesa na escolha do tamanho: fechado, o pote vale por um ano; depois de aberto, fica na geladeira entre 4 °C e 7 °C por até 7 dias. A loja não vende o pote de 250 g avulso, apenas no kit de três unidades."
+        ],
+        "comparisonTable": {
+          "caption": "Embalagens de Doce de Leite Zero, com o preço do site e sem frete. A última coluna aplica os 10% do CECILIA.",
+          "headers": [
+            "Opção",
+            "Peso total",
+            "Preço no site",
+            "Por 100 g com CECILIA"
+          ],
+          "rows": [
+            [
+              "[Pote avulso de 400 g](https://lojalaganexa.com.br/products/doce-de-leite-zero-400g)",
+              "400 g",
+              "R$ 69,99",
+              "R$ 15,75"
+            ],
+            [
+              "[Kit 3 Doce de Leite 250 g](https://lojalaganexa.com.br/products/kit-3-doce-de-leite-250g)",
+              "750 g (3 × 250 g)",
+              "R$ 119,99",
+              "R$ 14,40"
+            ],
+            [
+              "[Kit 2 Doce de Leite Zero 400 g](https://lojalaganexa.com.br/products/kit-2-doce-de-leite-zero-400g)",
+              "800 g (2 × 400 g)",
+              "R$ 104,99",
+              "R$ 11,81"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "O Kit 2 de 400 g tem o menor custo por 100 g (R$ 94,49 no total com o código), enquanto o kit com potes menores de 250 g facilita abrir um pote por vez dentro dos 7 dias de geladeira. Pela regra escrita da loja, o Kit 2 não acumula com cupom nem entra no cálculo do frete grátis, mas o checkout aceitou o CECILIA no nosso teste: confira a linha Descontos e o envio antes de pagar.",
+          "Suspiro, panqueca, alfajor e brigadeiro de colher também têm versões avulsas e kits no site; veja a conta em [kit ou avulso na La Ganexa](/reviews/kit-la-ganexa-ou-avulso-qual-sai-mais-barato)."
         ],
         "images": [
           {
@@ -248688,7 +248740,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Calorias, açúcares e polióis: o que o rótulo mostra",
         "paragraphs": [
           "“Sem adição de açúcar” não garante alimento pouco calórico nem ausência de açúcares totais, então a comparação precisa olhar as três linhas da tabela nutricional juntas.",
-          "As pastas da tabela ficam entre 543 e 597 kcal por 100 g, o que dá de 109 a 119 kcal na porção de 20 g. O Doce de Leite Zero tem 204 kcal por 100 g, e a página dele avisa: “Este não é um alimento baixo ou reduzido em valor energético”.",
+          "As pastas da tabela ficam entre 518 e 597 kcal por 100 g, o que dá de 104 a 119 kcal na porção de 20 g. O Doce de Leite Zero tem 204 kcal por 100 g, e a página dele avisa: “Este não é um alimento baixo ou reduzido em valor energético”.",
           "A tabela traz os açúcares adicionados numa linha e os totais em outra, e em alguns sabores há ainda a linha de polióis; confira sempre o rótulo do pote que chegar."
         ]
       },
@@ -254827,7 +254879,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "No lugar do doce de leite: Doce de Leite Zero da La Ganexa",
         "paragraphs": [
-          "O Doce de Leite Zero da La Ganexa vem em pote de 400 g, quase o dobro do pote de 230 g da Bendu, e a loja o declara zero lactose, zero açúcar e zero glúten. Com o CECILIA, ele custa menos por 100 g que um pote da Bendu, mesmo no Pix."
+          "O Doce de Leite Zero da La Ganexa vem em pote de 400 g, quase o dobro do pote de 230 g da Bendu, e a loja o declara zero lactose, sem adição de açúcares e zero glúten. Com o CECILIA, ele custa menos por 100 g que um pote da Bendu, mesmo no Pix."
         ],
         "comparisonTable": {
           "headers": [
@@ -254847,7 +254899,7 @@ const reviewsChunk1: unknown[] = [
               "[Doce de Leite Zero La Ganexa](https://lojalaganexa.com.br/products/doce-de-leite-zero-400g)",
               "400 g",
               "R$ 19,12; em oferta, R$ 15,75",
-              "Zero lactose; zero açúcar; zero glúten"
+              "Zero lactose; sem adição de açúcares; zero glúten"
             ]
           ]
         },
@@ -255042,7 +255094,7 @@ const reviewsChunk1: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-22"
+    "updatedAt": "2026-12-01"
   },
   {
     "id": 978,
@@ -257758,7 +257810,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "O cupom CECILIA dá 10% OFF também nos kits La Ganexa. Veja a conta de kit contra pote avulso nos mais vendidos e onde o kit não compensa.",
     "publishedAt": "15 de novembro de 2026",
     "publishedAtISO": "2026-11-15",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-01",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/laganexa/kit-la-ganexa-ou-avulso-qual-sai-mais-barato-capa-v2.webp",
@@ -257810,11 +257862,11 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "O cupom CECILIA vale em kit?",
         "paragraphs": [
-          "Vale. No checkout seguro da loja, o [cupom La Ganexa](/cupons/la-ganexa) foi aceito nos dois kits que a página de regras diz não acumularem com cupom: o Kit 2 Brigadeiro de Colher foi de R$ 83,99 para R$ 75,59, e o Kit 2 Doce de Leite, de R$ 127,99 para R$ 115,19. O desconto é de 10% nos kits e nos avulsos, então o cupom não muda quem ganha a comparação: kit e avulso caem na mesma proporção.",
-          "A página do Kit 2 Brigadeiro repete a regra e diz que o desconto já está aplicado. Como a regra escrita e o checkout não dizem a mesma coisa, confira a linha Descontos antes de pagar. O cupom vale em todas as formas de pagamento, e a loja não dá desconto extra no Pix."
+          "Vale. No checkout seguro da loja, o [cupom La Ganexa](/cupons/la-ganexa) foi aceito nos dois kits que a página de regras diz não acumularem com cupom: o Kit 2 Doce de Leite Zero (R$ 104,99) e o Kit 2 Brigadeiro de Colher (R$ 83,99) somaram R$ 188,98 e caíram para R$ 170,08, o que dá R$ 94,49 e R$ 75,59 por kit. O desconto é de 10% nos kits e nos avulsos, então o cupom não muda quem ganha a comparação: kit e avulso caem na mesma proporção.",
+          "A página do Kit 2 Brigadeiro repete a regra e diz que o desconto já está aplicado, e a regra escrita avisa que o Kit 2 Doce de Leite não conta para o mínimo do frete grátis. Como a regra escrita e o checkout divergem no desconto, confira a linha Descontos antes de pagar. O cupom vale em todas as formas de pagamento, e a loja não dá desconto extra no Pix."
         ],
         "comparisonTable": {
-          "caption": "Preços das páginas da La Ganexa em 23/11/2026, com o Esquenta Black Friday no ar, sem frete. O Kit 2 Brigadeiro e o Kit 2 Doce de Leite com o CECILIA foram lidos no checkout; nos demais, 10% sobre o preço da página.",
+          "caption": "Preços das páginas da La Ganexa em 01/12/2026, sem frete. O Kit 2 Brigadeiro e o Kit 2 Doce de Leite foram testados juntos no checkout com o CECILIA; nos demais, 10% sobre o preço da página.",
           "headers": [
             "Kit",
             "Preço da página",
@@ -257833,8 +257885,8 @@ const reviewsChunk1: unknown[] = [
             ],
             [
               "[Kit 2 Doce de Leite Zero 400 g](https://lojalaganexa.com.br/products/kit-2-doce-de-leite-zero-400g)",
-              "R$ 127,99",
-              "R$ 115,19"
+              "R$ 104,99",
+              "R$ 94,49"
             ],
             [
               "[Kit 2 Pastas sabor Leitinho 450 g](https://lojalaganexa.com.br/products/kit-2-pastas-sabor-leitinho-450g)",
@@ -257879,9 +257931,9 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "Kit de potes iguais: o kit ganha, e mais ainda no de quatro",
+        "heading": "Kit de potes iguais: o kit ganha, com empate no topo",
         "paragraphs": [
-          "Nos kits de dois ou quatro potes iguais, o kit saiu mais barato que os mesmos potes comprados avulsos. A diferença cresce com a quantidade: no Brigadeiro de Colher, o kit de quatro economiza quase seis vezes o que o kit de dois economiza."
+          "Nos kits de dois ou quatro potes iguais, o kit saiu mais barato que os mesmos potes comprados avulsos. O Kit 2 Doce de Leite Zero e o Kit 4 Brigadeiro de Colher empatam na maior economia sobre os avulsos; no Brigadeiro de Colher, o kit de quatro economiza quase seis vezes o que o kit de dois economiza."
         ],
         "comparisonTable": {
           "caption": "Mesmo produto, sabor, tamanho e número de potes nos dois lados, com o CECILIA e sem frete. Preços unitários antes do cupom: Brigadeiro de Colher 250 g, R$ 44,99; Doce de Leite Zero 400 g, R$ 69,99; pasta Leitinho 450 g, R$ 59,99.",
@@ -257906,9 +257958,9 @@ const reviewsChunk1: unknown[] = [
             ],
             [
               "[Kit 2 Doce de Leite Zero 400 g](https://lojalaganexa.com.br/products/kit-2-doce-de-leite-zero-400g)",
-              "R$ 115,19",
+              "R$ 94,49",
               "R$ 125,98",
-              "R$ 10,79"
+              "R$ 31,49"
             ],
             [
               "[Kit 2 Pastas sabor Leitinho 450 g](https://lojalaganexa.com.br/products/kit-2-pastas-sabor-leitinho-450g)",
@@ -257934,7 +257986,7 @@ const reviewsChunk1: unknown[] = [
           "Nos suspiros, o kit custa o mesmo que a opção de mesma quantidade da página do produto: o Kit 10 Suspiros sai pelo preço da opção de 10 unidades, e o Kit 3, pelo da opção de 3. Tanto faz comprar pelo kit ou pela página do sabor; perto do mínimo do frete grátis, confira no carrinho se o kit conta."
         ],
         "comparisonTable": {
-          "caption": "Mesmas condições da primeira tabela. Os suspiros de Tradicional, Caramelo e Pistache têm os mesmos preços.",
+          "caption": "Mesmas condições da primeira tabela. Os suspiros de Tradicional, Caramelo, Pistache, Bala de Coco e Maracujá têm os mesmos preços.",
           "headers": [
             "Opção",
             "Preço da página",
@@ -258122,7 +258174,7 @@ const reviewsChunk1: unknown[] = [
           "O kit só compensa quando junta potes iguais ou itens que a página não vende em opção de quantidade. Pelas contas acima:"
         ],
         "bullets": [
-          "**Potes iguais:** o [Kit 4 Brigadeiro de Colher 250 g](https://lojalaganexa.com.br/products/kit-4-brigadeiro-de-colher-250g) é o que mais economiza, R$ 31,47 sobre os quatro potes avulsos; o [Kit 2 Pastas sabor Leitinho 450 g](https://lojalaganexa.com.br/products/kit-2-pastas-sabor-leitinho-450g) poupa R$ 15,29.",
+          "**Potes iguais:** o [Kit 2 Doce de Leite Zero 400 g](https://lojalaganexa.com.br/products/kit-2-doce-de-leite-zero-400g) e o [Kit 4 Brigadeiro de Colher 250 g](https://lojalaganexa.com.br/products/kit-4-brigadeiro-de-colher-250g) empatam na maior economia da tabela (R$ 31,49 e R$ 31,47 sobre os potes avulsos); o [Kit 2 Pastas sabor Leitinho 450 g](https://lojalaganexa.com.br/products/kit-2-pastas-sabor-leitinho-450g) poupa R$ 15,29.",
           "**Provar sabores:** o [Kit Degustação de Alfajores](https://lojalaganexa.com.br/products/kit-alfajor-todos-sabores-50g) economiza R$ 14,83 sobre os seis alfajores avulsos, e o [Kit Degustação Xagadinho](https://lojalaganexa.com.br/products/kit-degustacao-1-xagadinho-pizza-e-1-xagadinho-cebola-e-salsa), R$ 6,21.",
           "**Suspiros e cookies:** o kit custa o mesmo que a opção de mesma quantidade; compre por onde a página do sabor oferecer.",
           "**Pasta de amendoim:** o [Kit Degustação Pasta de Amendoim](https://lojalaganexa.com.br/products/kit-degustacao-com-6-pastas-de-150g-un-1-leitinho-1-pistache-1-caramelo-1-creme-de-avela-1-chocrante-e-1-cookies) custa mais por 100 g que os potes de 450 g de Leitinho, Cookies e Chocrante, e serve para provar seis sabores."
@@ -258130,7 +258182,7 @@ const reviewsChunk1: unknown[] = [
         "postParagraphs": [
           "Para pagar com o CECILIA, monte o carrinho no site, clique em Finalizar a compra e, no checkout seguro da loja (seguro.lojalaganexa.com.br), toque em Inserir cupom de desconto, digite CECILIA e confira a linha Descontos."
         ],
-        "emphasis": "Para gastar menos, eu compraria o Kit 4 Brigadeiro de Colher, que economiza R$ 31,47 sobre os quatro potes avulsos; nos suspiros e nos cookies, eu compraria só a quantidade de que preciso, sem esperar vantagem do kit.",
+        "emphasis": "Em potes iguais, o Kit 2 Doce de Leite Zero e o Kit 4 Brigadeiro de Colher dão a maior economia sobre os avulsos; nos suspiros e nos cookies, compre só a quantidade de que precisa, sem esperar vantagem do kit.",
         "links": [
           {
             "label": "Ir para a La Ganexa com o CECILIA",

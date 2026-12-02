@@ -1,0 +1,194 @@
+# Coleta Consolidada La Ganexa (slug: la-ganexa) - 01/12/2026 (21h10-22h49 BRT)
+Código da parceria: CECILIA (10% OFF; colisão de código com L'Amazonie 5% OFF e Adaptogen 10% OFF)
+Domínios oficiais lidos sem UTM/afiliado e sem dados pessoais: https://lojalaganexa.com.br e https://seguro.lojalaganexa.com.br (carrinho esvaziado a 0 itens nas duas leituras)
+
+================================================================================
+1. GOOGLE SEARCH CONSOLE, BING WEBMASTER TOOLS, TRENDS, SERP E META ADS (01/12/2026)
+================================================================================
+
+1.1 Google Search Console (sc-domain:emcasacomcecilia.com, Web, 28 dias e 7 dias)
+- Filtro Página *ganexa (28d): 7 cliques, 621 impressões, CTR 1,1%, posição média 6,5 (7d: 1 clique, 268 imp, CTR 0,4%, pos 7,2).
+  URLs em 28 dias:
+  * /reviews/dr-peanut-ou-la-ganexa: 6 cliques, 221 imp, CTR 2,7%, pos 4,8
+  * /cupons/la-ganexa: 0 cliques, 99 imp, pos 8,1
+  * /reviews/la-ganexa-e-boa: 1 clique, 86 imp, CTR 1,2%, pos 5,3
+  * /reviews/cupom-la-ganexa-primeira-compra: 0 cliques, 84 imp, pos 8,4
+  * /reviews/la-ganexa-e-confiavel: 0 cliques, 56 imp, pos 7,0
+  * /reviews/la-ganexa-reclame-aqui-nota-reputacao: 0 cliques, 30 imp, pos 8,0
+  * /reviews/black-friday-la-ganexa: 0 cliques, 27 imp, pos 6,4
+  * /reviews/cupom-la-ganexa-como-usar: 0 cliques, 16 imp, pos 12,2
+  * /reviews/kit-la-ganexa-ou-avulso-qual-sai-mais-barato: 0 cliques, 2 imp, pos 6,0
+- Filtro Página *alternativas-a-bendu (28d): 0 cliques, 29 imp, pos 6,3 (consultas omitidas por limite de privacidade).
+- Parcela com vs. sem marca em Página *ganexa (28d):
+  * Com filtro Consulta +ganexa: 0 cliques, 164 imp (26,4%), pos 8,5 (cupom laganexa 58, cupom la ganexa 31, cupom de desconto la ganexa 22, la ganexa é confiavel 16, la ganexa é bom 10, pasta de amendoim la ganexa é boa 4 na pos 2,0).
+  * Residual sem marca / omitido: 7 cliques (100%), 457 imp (73,6%), liderado por prompts longos comparativos de Dr. Peanut (67 imp somadas) e buscas genéricas (melhor pasta de amendoim).
+- Divisão em consultas de cupom (~cupom.*ganexa|ganexa.*cupom, sem filtro de página):
+  * 28d (0 cliques, 104 imp, pos 8,5): /cupons/la-ganexa 69 imp pos 8,3 | /reviews/cupom-la-ganexa-primeira-compra 37 imp pos 9,3 | /reviews/cupom-la-ganexa-como-usar 5 imp pos 21,8.
+  * 7d (0 cliques, 40 imp, pos 9,2): /reviews/cupom-la-ganexa-primeira-compra 30 imp pos 9,5 | /cupons/la-ganexa 11 imp pos 9,2 | /reviews/cupom-la-ganexa-como-usar 2 imp pos 23,5.
+- Divisão em ganexa é confiavel (28d: 13 imp, pos 10,1): /reviews/la-ganexa-reclame-aqui-nota-reputacao 8 imp pos 9,1 | /reviews/la-ganexa-e-confiavel 6 imp pos 9,8 | /reviews/la-ganexa-e-boa 2 imp pos 22,5.
+- Inspeção de URLs no Google (somente leitura; 10 de 10 URLs indexadas com canonical próprio):
+  1. /cupons/la-ganexa: Indexada (Last Crawl: 16/11/2026 05:58:57)
+  2. /reviews/cupom-la-ganexa-como-usar: Indexada (Last Crawl: 01/12/2026 05:56:45)
+  3. /reviews/cupom-la-ganexa-primeira-compra: Indexada (Last Crawl: 30/11/2026 22:14:51)
+  4. /reviews/black-friday-la-ganexa: Indexada (Last Crawl: 01/12/2026 19:28:31)
+  5. /reviews/kit-la-ganexa-ou-avulso-qual-sai-mais-barato: Indexada (Last Crawl: 16/11/2026 05:35:12)
+  6. /reviews/la-ganexa-e-boa: Indexada (Last Crawl: 01/12/2026 18:32:44)
+  7. /reviews/la-ganexa-e-confiavel: Indexada (Last Crawl: 27/11/2026 08:03:55)
+  8. /reviews/la-ganexa-reclame-aqui-nota-reputacao: Indexada (Last Crawl: 16/11/2026 08:12:35)
+  9. /reviews/dr-peanut-ou-la-ganexa: Indexada (Last Crawl: 28/11/2026 23:12:19)
+  10. /reviews/alternativas-a-bendu: Indexada (Last Crawl: 14/11/2026 22:38:11)
+
+1.2 Bing Webmaster Tools (30 dias e 7 dias: 01/11 a 30/11/2026)
+- Domínio com 150 cliques e 7 mil impressões em 30d (CTR 2,15%) e 4.300 citações totais em AI Performance (30d).
+- Search Performance (KeywordReport e PageTrafficReport, 30d e 7d): 0 linhas contendo "ganexa", "bendu" ou "dr-peanut".
+- AI Performance (AISearchQueriesReport e AIPageStatsReport, 30d e 7d): 0 citações para qualquer URL de la-ganexa, dr-peanut-ou-la-ganexa ou alternativas-a-bendu.
+- Fechamento individual das 10 URLs inspecionadas no Bing URL Inspection (somente leitura: 3 indexadas + 7 descobertas sem rastreamento = 10 URLs):
+  * Indexadas no Bing (3 de 10):
+    1. https://emcasacomcecilia.com/reviews/kit-la-ganexa-ou-avulso-qual-sai-mais-barato (Indexed successfully)
+    2. https://emcasacomcecilia.com/reviews/dr-peanut-ou-la-ganexa (Indexed successfully)
+    3. https://emcasacomcecilia.com/reviews/alternativas-a-bendu (Indexed successfully)
+  * Descobertas mas ainda não rastreadas ("Discovered but not crawled", 7 de 10; prioridade para /cupons/la-ganexa na próxima inspeção):
+    4. https://emcasacomcecilia.com/cupons/la-ganexa (Discovered 13 Nov 2026, not crawled)
+    5. https://emcasacomcecilia.com/reviews/cupom-la-ganexa-como-usar (Discovered 13 Nov 2026, not crawled)
+    6. https://emcasacomcecilia.com/reviews/cupom-la-ganexa-primeira-compra (Discovered 13 Nov 2026, not crawled)
+    7. https://emcasacomcecilia.com/reviews/black-friday-la-ganexa (Discovered 13 Nov 2026, not crawled)
+    8. https://emcasacomcecilia.com/reviews/la-ganexa-e-boa (Discovered, not crawled)
+    9. https://emcasacomcecilia.com/reviews/la-ganexa-e-confiavel (Discovered 13 Nov 2026, not crawled)
+    10. https://emcasacomcecilia.com/reviews/la-ganexa-reclame-aqui-nota-reputacao (Discovered 13 Nov 2026, not crawled)
+
+1.3 Google Autocomplete, Google Trends (90d) e SERP / AI Overviews (01/12/2026)
+- Autocompletar (principais sugestões literais em 4 baterias):
+  * Identidade/cupom: "cupom la ganexa primeira compra", "cupom la ganexa", "cupom la ganexa 20", "cupom desconto la ganexa", "la ganexa frete gratis", "la ganexa onde comprar", "la ganexa mercado livre".
+  * Intenção funcional/produto: "la ganexa é boa", "la ganexa é confiavel", "la ganexa é saudável", "la ganexa tem acucar", "la ganexa tem lactose", "la ganexa tem gluten", "doce de leite la ganexa zero", "doce de leite la ganexa 250g", "doce de leite la ganexa tabela nutricional", "doce de leite la ganexa ingredientes", "pasta de amendoim la ganexa 1kg", "pasta de amendoim la ganexa qual melhor sabor".
+  * Entidades e colisões: "kit degustação la ganexa", "brigadeiro de colher la ganexa", "suspiro la ganexa", "panqueca la ganexa", "alfajor la ganexa"; xagadinho autocorrigido para "salgadinho la ganexa"; colisão fonética de "ganexa " com Ganesha.
+  * Duelos: "la ganexa ou dr peanut", "la ganexa ou hey mu", "doce de leite la ganexa ou hey mu", "pasta de amendoim la ganexa ou dr peanut".
+- Google Trends (Brasil, Pesquisa na Web, Últimos 90 dias, âncora la ganexa):
+  * Grupo 1: la ganexa média 6,86 (picos 100 em 24/09, 99 em 09/10 e 37 na Black Friday 27/11; patamar 17-37 de 18/11 a 01/12) | pasta de amendoim la ganexa 0,66 (~10% da marca) | doce de leite la ganexa 0,29 (~4,3% da marca) | cupom la ganexa 0 | suspiro la ganexa 0. Consultas em ascensão: "pasta de amendoim la ganexa é boa" (Aumento repentino), "pasta de amendoim la ganexa 1kg" (+30%).
+- SERP e AI Overviews (01/12/2026):
+  * cupom la ganexa: AI Overview cita códigos de redes sociais (20%) e /pages/cupons; /reviews/cupom-la-ganexa-como-usar ranqueia na página 1 orgânica (~pos 7).
+  * kit degustação la ganexa e doce de leite la ganexa tabela nutricional: página 1 ocupada por páginas de produto/coleção da loja, Shopee, FatSecret e redes sociais, sem guia editorial independente comparando preço por unidade/100 g.
+
+1.4 Meta Ads Library (Brasil, anúncios ativos em 01/12/2026)
+- Página oficial La Ganexa (@pastalaganexa / @laganexa): ~69 anúncios ativos (todos iniciados entre 05/11 e 27/11/2026, 27 deles em 24/11; zero novos entre 28/11 e 01/12).
+- Criativos ativos destacam Doce de Leite Zero (400 g e kits), Kit 4 Brigadeiro de Colher, lançamento Leitinho Morango Cravejado, Kit Degustação 6 Pastas, Suspiros (5 sabores) e Kit 10 Xagadinhos, sem código textual visível na copy (apenas parâmetro promocode em URL antiga de Esquenta).
+
+================================================================================
+2. VITRINE, CAMPANHAS E POLÍTICAS OFICIAIS EM 01/12/2026 (1ª LEITURA 21h10 E 2ª LEITURA 22h47 BRT)
+================================================================================
+
+2.1 Home https://lojalaganexa.com.br/ e /collections/ofertas-black
+- "Esquenta Black Friday" removido da barra superior e do carrossel da home em 01/12/2026.
+- Barra superior literal: "DOCE DE LEITE ZERO AÇÚCAR • BRIGADEIRO DE COLHER • PRODUTO SUPRESA DISPONÍVEL ACIMA DE R$180* • SUSPIRO DE MARACUJÁ • COOKIE SAUDÁVEL • FRETE GRÁTIS ACIMA DE R$250 PARA SUL E SUDESTE •".
+- Carrossel principal: Slide 1 "GANHE 1 PRODUTO SURPRESA! NAS COMPRAS ACIMA DE R$180" | Slide 2 Doce de Leite Zero | Slide 3 Brigadeiro de Colher Zero; card flutuante de lançamento limitado "Leitinho Morango Cravejado R$ 59,99 (de R$ 85,99)". (Na gaveta lateral do carrinho restou apenas a linha residual "Black Friday: os descontos já estão aplicados").
+- URL https://lojalaganexa.com.br/collections/ofertas-black (conferida na 2ª leitura às 22h48 BRT): retorna HTTP 404 Not Found ("404 - Página não encontrada - Desculpe! A página que você está procurando esgotou!").
+- Rodapé: Rua Dr. Primo Fazzini, 980, Balneário Três Marias, Peruíbe - SP, 11772-330 | WhatsApp +55 13 99630-5971 | CNPJ 31.315.158/0001-84.
+
+2.2 Transcrição literal de https://lojalaganexa.com.br/pages/regras-das-promocoes (HTTP 200)
+"KIT 2 DOCE DE LEITE
+O Kit de 2 Doce de Leite já possui um desconto de R$20 aplicado diretamente no valor do kit, equivalente a quase 18% de desconto.
+Por conta disso, essa oferta não é cumulativa com outras promoções, cupons ou descontos e não contabiliza para a regra de frete grátis.
+
+KIT 2 BRIGADEIROS DE COLHER
+O Kit de 2 Brigadeiros de Colher possui uma condição promocional especial, com desconto já aplicado diretamente no valor do kit.
+Atenção:
+- Não cumulativo com outras promoções, cupons ou descontos.
+- O benefício promocional já está incluso no preço anunciado.
+- Oferta válida por tempo limitado ou enquanto durarem os estoques.
+
+BRINDE SURPRESA NAS COMPRAS ACIMA DE R$180
+Nas compras acima de R$180, você ganha 1 produto surpresa como brinde especial da La Ganexa!
+Atenção às regras da promoção:
+- O brinde é válido exclusivamente para compras com valor total pago superior a R$180.
+- O valor mínimo é considerado após a aplicação de todos os descontos, cupons e ofertas promocionais.
+- Pedidos cujo valor final dos produtos seja igual ou inferior a R$180 não são elegíveis ao recebimento do brinde.
+- O produto surpresa será definido pela La Ganexa, conforme disponibilidade de estoque.
+- Promoção válida por tempo limitado ou enquanto durarem os estoques.
+Exemplo: Se o carrinho totalizar R$200, mas após aplicar um cupom de desconto o valor dos produtos cair para R$170, o pedido não terá direito ao brinde, pois não atingiu o valor mínimo exigido após os descontos.
+
+FRETE GRÁTIS PARA TODO O BRASIL
+Aproveite frete grátis nas compras acima de:
+- R$250 para Sul e Sudeste
+- R$350 para demais regiões
+Atenção:
+- O valor mínimo para frete grátis considera as condições promocionais aplicáveis ao pedido.
+- Não cumulativo com outras promoções ou condições especiais.
+- Kits promocionais que não participam da regra de frete grátis não são contabilizados para atingir o valor mínimo exigido."
+
+2.3 Demais políticas (/pages/politica-de-frete, /pages/politica-de-troca-e-devolucao e /pages/perguntas-frequentes)
+- Envio em até 24 horas úteis após confirmação do pagamento (FAQ cita 1 a 2 dias úteis); entrega em média de 2 a 5 dias úteis após a postagem; até 3 tentativas de entrega; ressarcimento integral dos produtos em caso de extravio.
+- Devolução/troca em até 7 dias corridos após o recebimento (sem uso, embalagem original e nota fiscal); avaria deve ser comunicada em até 48h com fotos e sem abrir a embalagem; análise em até 15 dias úteis para devolução (5 dias úteis para troca).
+- Pagamento: Pix (sem desconto extra) ou cartão em até 3x sem juros (4x a 12x com juros da operadora).
+- FAQ declara produção em fábrica sem uso de glúten; opções veganas/zero lactose citadas: pastas Natural, Crocante e Avelã Vegana e suspiros Pistache e Tradicional (Doce de Leite Zero é zero lactose via enzima lactase, mas contém leite e não é vegano).
+
+================================================================================
+3. CATÁLOGO COMPLETO (/products.json, 133 PRODUTOS), RÓTULOS E 2ª LEITURA (01/12/2026)
+================================================================================
+
+3.1 Pastas de Amendoim (14 sabores à venda em 01/12/2026, todos disponíveis):
+- Natural (/products/natural e /pasta-sabor-natural): 450 g R$ 39,99 (de R$ 49,99) | 1 kg R$ 59,99 (de R$ 69,99)
+- Crocante (/products/crocante e /pasta-sabor-crocante): 450 g R$ 39,99 (de R$ 49,99) | 1 kg R$ 59,99 (de R$ 69,99)
+- Avelã Vegana (/products/com-avela): 450 g R$ 49,99 (de R$ 59,99) | 1 kg R$ 74,90 (de R$ 84,90)
+- Chocolate ao Leite Crocante - Chocrante (/products/chocrante): 450 g R$ 49,99 (de R$ 59,99) | 1 kg R$ 74,90 (de R$ 84,90)
+- Doce de Leite com Castanha de Caju (/products/doce-de-leite-com-castanha-de-caju): 450 g R$ 54,90 (de R$ 64,90) | 1 kg R$ 79,91 (de R$ 89,91)
+- Chocolate Branco (/products/chocolate-branco-crocante): 450 g R$ 59,99 (de R$ 69,99) | 1 kg R$ 74,90 (de R$ 84,90)
+- Cookies (/products/cookies-cream e /pasta-sabor-cookies): 450 g R$ 59,99 (de R$ 69,99) | 1 kg R$ 79,91 (de R$ 89,91). Tabelas divergentes nas imagens: 450 g traz porção 15 g (549 kcal/100 g, carbos 25 g/100 g, açúcares totais 10 g/100 g) e 1 kg traz porção 20 g (534 kcal/100 g, proteína 21 g/100 g, carbos 27 g/100 g).
+- Leitinho (/products/leitinho e /pasta-de-leitinho-com-whey-protein-1kg): 450 g R$ 59,99 (de R$ 69,99) | 1 kg R$ 99,91 (de R$ 109,91)
+- Leitinho Black (/products/leitinho-black-com-whey-protein): 450 g R$ 59,99 (de R$ 69,99) | 1 kg R$ 99,91 (de R$ 109,99)
+- Mousse de Brigadeiro (/products/mousse-de-brigadeiro): 450 g R$ 59,99 (de R$ 69,99; sem versão de 1 kg). Tabela nutricional HTML publicada na ficha em 01/12: porção 20 g (~23 porções), 518 kcal/100 g (104 kcal/20 g), carboidratos 31 g/100 g, açúcares totais 10 g/100 g, açúcares adicionados 0 g, polióis (maltitol) 8,5 g/100 g, proteínas 19 g/100 g, gorduras totais 35 g/100 g (saturadas 7,3 g, trans 0 g), fibras 6,4 g/100 g, sódio 109 mg/100 g.
+- Leitinho sabor Morango Cravejado (/products/pasta-de-amendoim-leitinho-sabor-morango-cravejado, lançamento edição limitada de 27/11): 450 g R$ 59,99 (de R$ 85,99)
+- Creme de Avelã (/products/copia-de-leitinho-com-whey-protein): 450 g R$ 69,99 (de R$ 79,99) | 1 kg R$ 114,99 (de R$ 125,99)
+- Pistache (/products/pistache-com-whey-protein): 450 g R$ 79,99 (de R$ 89,99; só 450 g)
+- Caramelo e Flor de Sal (/products/caramelo-flor-de-sal): 450 g R$ 79,99 (de R$ 89,99; só 450 g)
+
+3.2 Doce de Leite Zero, Brigadeiro de Colher e Rótulo Completo do Doce de Leite Zero:
+- Doce de Leite Zero 400 g avulso (/products/doce-de-leite-zero-400g): R$ 69,99 (de R$ 84,99; não existe pote avulso de 250 g nem de 1 kg).
+  * Tabela nutricional oficial (20 porções de 20 g = 1 colher de sopa): 204 kcal/100 g (39 kcal/20 g) | Carboidratos 39 g/100 g (7,9 g/20 g) | Açúcares totais 11 g/100 g (2,2 g/20 g: galactose 5,5 g/100 g e glicose 5,5 g/100 g) | Açúcares adicionados 0 g | Lactose 0 g | Polióis totais 28 g/100 g (5,6 g/20 g) | Proteínas 8 g/100 g (1,6 g/20 g) | Gorduras totais 6,2 g/100 g (saturadas 3,3 g, trans 0 g) | Fibras 7,5 g/100 g (1,5 g/20 g) | Sódio 169 mg/100 g (34 mg/20 g).
+  * Ingredientes: leite integral, polidextrose, cloreto de sódio (sal), edulcorantes sorbitol, eritritol e sucralose, enzima lactase, estabilizante citrato de sódio e conservante sorbato de potássio.
+  * Alergênicos e avisos: contém leite; pode conter nozes; não contém glúten; não contém lactose; zero amido; não é vegano; "Este não é um alimento baixo ou reduzido em valor energético".
+  * Validade e conservação: 1 ano fechado; após aberto, manter refrigerado entre 4 °C e 7 °C e consumir em até 7 dias.
+- Kit 2 Doce de Leite Zero 400 g (/products/kit-2-doce-de-leite-zero-400g, 800 g totais): R$ 104,99 (de R$ 169,99, 3x de R$ 34,99, R$ 52,50/pote), confirmado em 1ª leitura (21h25 BRT) e 2ª leitura independente (22h47 BRT) em 01/12/2026! (Caiu frente aos R$ 127,99 de 13/11-23/11).
+- Kit 3 Doces de Leite 400 g (/products/kit-3-doces-de-leite, 1,2 kg): R$ 194,97 (de R$ 254,97).
+- Kit 3 Doce de Leite 250 g (/products/kit-3-doce-de-leite-250g, 750 g totais): R$ 119,99 (de R$ 164,99).
+- Brigadeiro de Colher 250 g avulso (/products/brigadeiro-de-colher-250g): R$ 44,99 (de R$ 54,99) | Kit 2: R$ 83,99 (de R$ 109,99) | Kit 4: R$ 144,99 (de R$ 219,99) | Novo Kit 1 Doce de Leite + 1 Brigadeiro (criado em 01/12): R$ 114,99 (de R$ 139,99).
+
+3.3 Suspiros, Alfajores, Cookies, Xagadinhos e Coleção de Degustação (insumos LG8 e LG9):
+- Suspiros 30 g (5 sabores em 01/12: Tradicional, Caramelo, Pistache, Bala de Coco e Maracujá): 1 un. R$ 15,99 | 3 un. / Kit 3 R$ 44,37 | 6 un. R$ 77,94 | 8 un. R$ 91,92 | 10 un. / Kit 10 R$ 99,90.
+- Alfajores 50 g: Leitinho, Creme de Avelã, Cookies e Brigadeiro (1 un. R$ 15,00 | 2 un. R$ 28,78 | Kit 3 R$ 35,99 | 6 un. R$ 77,94 | 12 un. R$ 136,99); Pistache e Caramelo e Flor de Sal (1 un. R$ 17,99 | 2 un. R$ 35,98 | Kit 3 R$ 40,47 | 6 un. R$ 96,00 | 12 un. R$ 142,99).
+- Cookies 50 g (Cacau e Baunilha): avulso R$ 18,14 (de R$ 32,90) | Kit Degustação 2x50 g R$ 36,28 (de R$ 65,80).
+- Xagadinhos 45 g (Pizza e Cebola e Salsa): avulso R$ 15,90 | Kit Degustação 2x45 g R$ 24,90 (de R$ 31,80) | Kit 10 R$ 108,99.
+- Todos os kits de degustação ativos em 01/12/2026 (/collections/degustacao + URL direta):
+  1. Kit Degustação Pasta de Amendoim - 6 Sabores (/products/kit-degustacao-com-6-pastas-de-150g-un-1-leitinho-1-pistache-1-caramelo-1-creme-de-avela-1-chocrante-e-1-cookies, 6 x 150 g = 900 g): R$ 139,99 (de R$ 149,99). Ficha lista Leitinho, Creme de Avelã, Pistache, Cookies, Leitinho Black e Caramelo e Flor de Sal, com aviso ativo em 01/12: por ruptura temporária do Leitinho Black, o kit envia Chocolate Crocante ao Leite (Chocrante) no lugar dele.
+  2. Kit Degustação 4 sabores (/products/kit-degustacao-4-sabores, publicado em 01/12/2026 às 17h40 BRT, fora da coleção /degustacao mas HTTP 200 e disponível, 4 x 150 g = 600 g): R$ 99,99 (de R$ 109,99), com Leitinho, Creme de Avelã, Caramelo e Flor de Sal e Pistache.
+  3. Kit Degustação de Alfajores - 6 sabores (/products/kit-alfajor-todos-sabores-50g, 6 x 50 g = 300 g): R$ 79,50 (de R$ 93,54).
+  4. Kit Degustação Suspiros - 3 sabores (/products/kit-suspiro-1-suspiro-tradicional-30g-un-1-suspiro-caramelo-30g-un-e-1-suspiro-pistache-30g-un-la-ganexa, 3 x 30 g = 90 g): R$ 35,99 (de R$ 47,97), com Tradicional, Caramelo e Pistache.
+  5. Kit Degustação Suspiros - 5 sabores (/products/kit-degustacao-suspiros-3-sabores-copia, 5 x 30 g = 150 g): R$ 59,95 (de R$ 63,96), com os 5 sabores.
+  6. Kit Degustação Suspiros - 8un (/products/kit-degustacao-suspiros-4-sabores-copia, 8 x 30 g = 240 g): R$ 99,77 (de R$ 127,92), com 2x Maracujá, 2x Caramelo, 2x Tradicional e 2x Pistache.
+  7. Kit Degustação Cookies de Cacau e de Baunilha (/products/kit-degustacao-biscoito-de-cacau-e-de-baunilha, 2 x 50 g = 100 g): R$ 36,28 (de R$ 65,80).
+  8. Kit Degustação - 1 Xagadinho Pizza e 1 Xagadinho Cebola e Salsa (/products/kit-degustacao-1-xagadinho-pizza-e-1-xagadinho-cebola-e-salsa, 2 x 45 g = 90 g): R$ 24,90 (de R$ 31,80).
+  9. Kit Degustação de 3 Panquecas garrafa - 2 sabores (/products/kit-3-panquecas-proteicas, 300 g): R$ 71,97 (de R$ 109,97, disponível).
+  10. Kit Degustação de Panquecas - 3 sabores pouch (/products/kit-3-panquecas-proteicas-pouch-600g-leitinho-pistache-speculoos, 1,8 kg): R$ 246,99 (esgotado em 01/12, pois o sabor Pistache estava sem estoque avulso).
+
+================================================================================
+4. TESTES REAIS NO CHECKOUT YAMPI (seguro.lojalaganexa.com.br, 01/12/2026)
+================================================================================
+Sem dados pessoais submetidos (Etapa 2 Entrega exige identificação prévia e não foi aberta). Carrinho esvaziado a 0 itens ao final.
+
+- Teste 1 (dois kits marcados como não cumulativos em /pages/regras-das-promocoes):
+  * Itens: 1x Kit 2 Doce de Leite Zero 400 g (R$ 104,99) + 1x Kit 2 Brigadeiro de Colher 250 g (R$ 83,99) = Produtos (2): R$ 188,98.
+  * Com CECILIA aplicado: aviso "Cupom adicionado.", Descontos: - R$ 18,90 (10%), Total: R$ 170,08. Nenhum aviso de "promoção em dobro" ou perda de presente por uso de cupom apareceu antes ou depois do código (confirmando o encerramento da ação da madrugada de Cyber Monday).
+
+- Teste 2 (itens avulsos cruzando o piso de frete grátis de R$ 250 do Sul/Sudeste - uso interno / repasse a Cupons):
+  * Itens: 2x Doce de Leite Zero 400 g (R$ 139,98) + 2x Pasta sabor Cookies 450 g (R$ 119,98) = Produtos (4): R$ 259,96.
+  * Com CECILIA aplicado: aviso "Cupom adicionado.", Descontos: - R$ 26,00 (10%), Total: R$ 233,96 (subtotal cai abaixo de R$ 250, com a entrega ainda por cotar na etapa 2; mantido acima de R$ 180 e sem aviso de "promoção em dobro").
+  * Simulador da ficha (SIMULE SEU FRETE, CEP 01310-100): cotou Envio Econômico 4 dias úteis R$ 10,93 e Expresso 3 dias úteis R$ 11,26 tanto em R$ 139,98 quanto em R$ 279,96 (o widget da ficha não aplica a regra de frete grátis de R$ 250, que roda no checkout após identificação).
+
+================================================================================
+5. RECLAME AQUI EM 01/12/2026 (VIRADA SEMESTRAL CONSOLIDADA)
+================================================================================
+Perfil: LA GANEXA PRODUTOS ALIMENTICIOS (https://www.reclameaqui.com.br/empresa/la-ganexa-produtos-alimenticios/, CNPJ 31.315.158/0001-84, selo Empresa Verificada, 4 anos no RA).
+- 6 meses (01/06/2026 até 30/11/2026): Reputação Ótima, nota 9,0/10 | 29 reclamações recebidas | 100% respondidas | 0 aguardando resposta | 22 avaliadas | 90,5% resolvidas | 85,7% voltariam a fazer negócio | nota média do consumidor 8,67 | tempo médio de resposta 1 dia e 9 horas.
+- 12 meses (01/12/2025 até 30/11/2026): Reputação RA1000, nota 9,1/10 | 71 reclamações | 100% respondidas | 0 aguardando | 58 avaliadas | 94,7% resolvidas | 87,7% voltariam | nota consumidor 8,4 | tempo médio 1 dia e 4 horas.
+- 2025 (01/01/2025 até 31/12/2025): Reputação RA1000, nota 9,1/10 | 144 reclamações | 100% respondidas | 0 aguardando | 100 avaliadas | 94,8% resolvidas | 88,5% voltariam | nota consumidor 8,29 | tempo médio 18 horas.
+- 2024 (01/01/2024 até 31/12/2024): Reputação Ótima, nota 8,5/10 | 141 reclamações | 100% respondidas | 0 aguardando | 102 avaliadas | 87,1% resolvidas | 81,2% voltariam | nota consumidor 7,54 | tempo médio 5 dias e 6 horas.
+- Geral (02/12/2023 até 01/12/2026): Reputação RA1000, nota 8,9/10 | 356 reclamações | 100% respondidas | 0 aguardando | 261 avaliadas | 91,8% resolvidas | 85,5% voltariam | nota consumidor 8,05 | tempo médio 2 dias e 14 horas.
+- Principais problemas comentados (aba Geral, até 3 anos): Atraso na entrega 35,39% (126 de 356).
