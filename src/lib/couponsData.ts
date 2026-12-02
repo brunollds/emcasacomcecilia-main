@@ -4236,12 +4236,12 @@ const STORE_COUPONS: Coupon[] = [
     validity: 'Cupom ativo enquanto a parceria estiver vigente',
     reusable: 'Conforme regras da loja',
     shipping:
-      'Frete grátis a partir de R$ 199 em SP, de R$ 249 no RJ, em MG, no DF e no PR e de R$ 289 em GO, SC, ES e RS; nos outros estados, o frete sai pelo CEP no checkout. O carrinho mostra quanto falta para a sua região, e o prazo aparece no checkout',
-    combinable: 'Soma com as promoções do site, inclusive com os 30% da Black da Holy, e vale no Pix e no cartão',
+      'O frete e o prazo de entrega são calculados pelo CEP no checkout, na etapa Entrega, depois da identificação. A loja leva até 3 dias úteis para preparar e postar o pedido',
+    combinable: 'Soma com as promoções ativas do site e vale no Pix e no cartão',
     stacking: [
       { benefit: 'promocoes', stacks: 'sim', condition: 'Os 15% entram sobre os produtos que já estão com desconto da loja' },
       { benefit: 'pix', stacks: 'sim', condition: 'O EMCASA vale no Pix. Confira no resumo as condições do pagamento e da campanha' },
-      { benefit: 'frete', stacks: 'depende', condition: 'Grátis a partir de R$ 199 em SP, de R$ 249 no RJ, em MG, no DF e no PR e de R$ 289 em GO, SC, ES e RS; nos outros estados, pelo CEP' },
+      { benefit: 'frete', stacks: 'depende', condition: 'O valor e qualquer condição de frete grátis saem pelo CEP no checkout. O EMCASA desconta 15% só sobre os produtos' },
     ],
     paymentPerks: [
       'Até 3x sem juros no cartão',
@@ -4254,8 +4254,8 @@ const STORE_COUPONS: Coupon[] = [
     codeInstructions: [
       'Copie o código EMCASA no card acima.',
       'Acesse o site oficial da HolyFoods pelo botão indicado, coloque os produtos no carrinho e clique em "Finalizar compra".',
-      'No resumo da compra, clique em "Inserir cupom de desconto", cole o código no campo "Código do cupom" e clique em "Adicionar". Se outro código já estiver aplicado, remova-o antes.',
-      'Confira a linha "Cupom de desconto" no resumo da compra antes de pagar.',
+      'No resumo da compra, clique em "Inserir cupom de desconto", cole o código no campo "Cupom (opcional)" e clique em "Adicionar". Se outro código já estiver aplicado, remova-o antes.',
+      'Confira a linha "Descontos" no resumo da compra antes de pagar.',
     ],
     aboutBrand:
       'A HolyFoods é uma marca brasileira de refeições prontas para preparar em casa: sopas, macarrões, risotos e kits, vendidos no site oficial, da Holy Group Ltda (CNPJ 50.874.415/0001-62). O cupom EMCASA é o benefício da parceria para quem acompanha o Em Casa com Cecília: dá 15% OFF em todo o site e soma com os preços que já estão em promoção. A recomendação é conferir o resumo da compra antes de pagar.',
@@ -4279,7 +4279,7 @@ const STORE_COUPONS: Coupon[] = [
         publishedAt: '2026-11-05',
       },
       {
-        title: 'HolyFoods é boa? Sopas, risotos e macs pelo rótulo, um a um',
+        title: 'HolyFoods é boa? Sopas, risotos, macarrões, preços e cupom',
         url: '/reviews/holyfoods-e-boa',
         type: 'review',
         publishedAt: '2026-11-10',
@@ -4333,7 +4333,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Onde coloco o cupom na HolyFoods?',
         answer:
-          'Na tela "Finalizar compra", que abre depois do carrinho: clique em "Inserir cupom de desconto", cole o EMCASA no campo "Código do cupom" e clique em "Adicionar". O desconto aparece no resumo da compra.',
+          'Na tela "Finalizar compra", que abre depois do carrinho: clique em "Inserir cupom de desconto", cole o EMCASA no campo "Cupom (opcional)" e clique em "Adicionar". O desconto aparece na linha "Descontos" do resumo da compra.',
       },
       {
         question: 'O site oficial da HolyFoods é holyfoods.com.br?',
@@ -4358,7 +4358,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'A HolyFoods tem frete grátis?',
         answer:
-          'Sim, com valor mínimo por região: a partir de R$ 199 em SP, de R$ 249 no RJ, em MG, no DF e no PR e de R$ 289 em GO, SC, ES e RS. Nos outros estados, o frete é calculado pelo CEP no checkout, onde também aparece o prazo.',
+          'O frete da HolyFoods é calculado pelo CEP no checkout, na etapa Entrega: é lá que aparecem o valor, o prazo e, quando houver, a condição de frete grátis para a sua região. A loja leva até 3 dias úteis para preparar e postar o pedido. O EMCASA dá 15% sobre os produtos, não sobre o frete.',
       },
       {
         question: 'E se eu não gostar dos produtos?',
@@ -4378,7 +4378,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O que fazer se o cupom EMCASA não funcionar?',
         answer:
-          'Confira se o código foi colado no campo "Código do cupom" da tela "Finalizar compra", sem espaços, e se você clicou em "Adicionar". O campo "Cartão-presente" não aceita cupons. Se ainda assim não funcionar, avise pelo contato do site para revisarmos a informação.',
+          'Confira se o código foi colado no campo "Cupom (opcional)" da tela "Finalizar compra", sem espaços, e se você clicou em "Adicionar". Se ainda assim não funcionar, avise pelo contato do site para revisarmos a informação.',
       },
       {
         question: 'Tem cupom HolyFoods na Black Friday?',
