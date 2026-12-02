@@ -394,25 +394,25 @@ const STORE_COUPONS: Coupon[] = [
         title: 'Minha experiência: Poltronas Reclináveis DAMIE',
         url: '/reviews/poltronas-reclinaveis-damie-vale-o-investimento',
         type: 'review',
-        publishedAt: '2025-04-17',
+        publishedAt: '2026-04-17',
       },
       {
         title: 'Review: Sofá Modular DAMIE',
         url: '/reviews/sofa-damie-na-caixa-vale-a-pena-o-modular',
         type: 'review',
-        publishedAt: '2026-04-29',
+        publishedAt: '2026-04-18',
       },
       {
         title: 'Review: Poltrona Moon DAMIE',
         url: '/reviews/poltrona-moon-design-que-parece-obra-de-arte',
         type: 'review',
-        publishedAt: '2026-04-29',
+        publishedAt: '2026-04-18',
       },
       {
         title: 'Review: Poltrona Levita DAMIE',
         url: '/reviews/poltrona-levita-o-topo-da-tecnologia-e-conforto',
         type: 'review',
-        publishedAt: '2026-04-29',
+        publishedAt: '2026-04-18',
       },
     ],
     monthlyHighlight: {
@@ -5217,18 +5217,18 @@ const STORE_COUPONS: Coupon[] = [
     brandColor: '#8E7396',
     code: 'EMCASA',
     codeFieldLabel: 'Tem um cupom?',
-    discount: '15% OFF',
-    discountNumber: 15,
+    discount: '10% OFF',
+    discountNumber: 10,
     category: 'Suplementos, superfoods e skincare: magnésio, complexo B, colágeno, prebióticos e maca peruana',
     hubCategory: 'saude',
     hubCard: 'reduzido',
     shortDescription: 'todo o site da Rituária, inclusive os produtos em promoção',
     longDescription:
-      'O cupom Rituária EMCASA dá 15% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços em promoção: no nosso teste, os 10% entraram também em fórmulas que já estavam com desconto. Vale em todas as formas de pagamento.',
-    metaTitle: 'Cupom Rituária: EMCASA 15% OFF',
+      'O cupom Rituária EMCASA dá 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços em promoção: no nosso teste, os 10% entraram também em fórmulas que já estavam com desconto. Vale em todas as formas de pagamento.',
+    metaTitle: 'Cupom Rituária: EMCASA 10% OFF',
     metaTitleMonth: true,
     metaDescription:
-      'Cupom Rituária: EMCASA dá 15% OFF em suplementos e skincare, para cliente novo ou antigo, e soma com as promoções do site. Testado no checkout.',
+      'Cupom Rituária: EMCASA dá 10% OFF em suplementos e skincare, para cliente novo ou antigo, e soma com as promoções do site. Testado no checkout.',
     eligibleCategories: 'Produtos do site oficial da Rituária, inclusive os que estão em promoção',
     validity: 'Cupom ativo enquanto a parceria estiver vigente',
     reusable: 'Pode ser usado por clientes novos e antigos',
@@ -5269,7 +5269,7 @@ const STORE_COUPONS: Coupon[] = [
         publishedAt: '2026-11-21',
       },
       {
-        title: 'Cupom Rituária primeira compra: EMCASA dá 15% OFF e vale nas compras seguintes',
+        title: 'Cupom Rituária primeira compra: EMCASA dá 10% OFF e vale nas compras seguintes',
         url: '/reviews/cupom-rituaria-primeira-compra',
         type: 'review',
         publishedAt: '2026-11-18',
@@ -5298,22 +5298,22 @@ const STORE_COUPONS: Coupon[] = [
       'Confira o aviso Desconto em verde e a linha Descontos no resumo antes de pagar.',
     ],
     aboutBrand:
-      'A Rituária é uma marca brasileira de suplementos, superfoods e dermocosméticos, criada em 2021, com a proposta de cuidado de dentro para fora: fórmulas de magnésio, complexo B, colágeno e prebióticos, maca peruana e produtos de skincare, vendidos no site oficial. O cupom EMCASA é o benefício da parceria para quem acompanha o Em Casa com Cecília: 15% OFF, com qualquer forma de pagamento e também sobre os produtos em promoção.',
+      'A Rituária é uma marca brasileira de suplementos, superfoods e dermocosméticos, criada em 2021, com a proposta de cuidado de dentro para fora: fórmulas de magnésio, complexo B, colágeno e prebióticos, maca peruana e produtos de skincare, vendidos no site oficial. O cupom EMCASA é o benefício da parceria para quem acompanha o Em Casa com Cecília: 10% OFF, com qualquer forma de pagamento e também sobre os produtos em promoção.',
     faqs: [
       {
         question: 'Qual é o cupom de desconto da Rituária?',
         answer:
-          'O cupom da Rituária da nossa parceria é o EMCASA, com 15% OFF em todo o site oficial, em todas as formas de pagamento, para clientes novos e antigos, somando com as promoções. A loja anuncia 5% de desconto no Pix; confira o total no checkout antes de pagar.',
+          'O cupom da Rituária da nossa parceria é o EMCASA, com 10% OFF em todo o site oficial, em todas as formas de pagamento, para clientes novos e antigos, somando com as promoções. A loja anuncia 5% de desconto no Pix; confira o total no checkout antes de pagar.',
       },
       {
         question: 'Quanto de desconto o cupom EMCASA dá na Rituária?',
         answer:
-          '15% OFF nos produtos do site oficial. Na Black Friday, numa Fórmula Greens e Superfood de R$ 59,90, o EMCASA tirou R$ 8,99 e o total ficou em R$ 50,92, mostrado na linha Descontos.',
+          '10% OFF nos produtos do site oficial. Na Black Friday, numa Fórmula Greens e Superfood de R$ 59,90, o EMCASA tirou R$ 8,99, mais do que os 10% do código, e o total ficou em R$ 50,92, mostrado na linha Descontos.',
       },
       {
         question: 'Existe cupom Rituária de 20%?',
         answer:
-          'Sites de cupom anunciam códigos com percentuais maiores, que nós não testamos. O cupom da Cecília é o EMCASA: 15% OFF, aceito no checkout no nosso teste mais recente, inclusive sobre os produtos em promoção.',
+          'Sites de cupom anunciam códigos com percentuais maiores, que nós não testamos. O cupom da Cecília é o EMCASA: 10% OFF, aceito no checkout no nosso teste mais recente, inclusive sobre os produtos em promoção.',
       },
       {
         question: 'O cupom EMCASA soma com o desconto do Pix na Rituária?',
@@ -5326,12 +5326,12 @@ const STORE_COUPONS: Coupon[] = [
       },
       {
         question: 'Qual cupom Rituária vale para quem já é cliente?',
-        answer: 'O EMCASA. Ele dá 15% no site oficial para quem compra pela primeira vez e para quem já comprou.',
+        answer: 'O EMCASA. Ele dá 10% no site oficial para quem compra pela primeira vez e para quem já comprou.',
       },
       {
         question: 'O EMCASA é cupom de influenciadora da Rituária?',
         answer:
-          'Sim. EMCASA é o cupom do Em Casa com Cecília na Rituária e dá 15% OFF no site oficial para clientes novos e antigos.',
+          'Sim. EMCASA é o cupom do Em Casa com Cecília na Rituária e dá 10% OFF no site oficial para clientes novos e antigos.',
       },
       {
         question: 'O cupom soma com produtos em promoção?',
@@ -5356,7 +5356,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Tem cupom Rituária na Black Friday?',
         answer:
-          'Tem. O cupom Rituária EMCASA dá 15% OFF no site oficial, em todas as formas de pagamento, e é o mesmo código do resto do ano.',
+          'Tem. O cupom Rituária EMCASA dá 10% OFF no site oficial, em todas as formas de pagamento, e é o mesmo código do resto do ano.',
       },
       {
         question: 'O cupom Rituária vale na Black Friday?',
@@ -5600,17 +5600,17 @@ const STORE_COUPONS: Coupon[] = [
     },
     code: 'CECILIALINHARES',
     codeFieldLabel: 'Cupom (opcional)',
-    discount: '15% OFF',
-    discountNumber: 15,
+    discount: '10% OFF',
+    discountNumber: 10,
     category: 'Fragrâncias para o corpo: body splash, perfume para cabelo, hidratantes, óleo de banho e a linha masculina Homme',
     hubCategory: 'beleza',
     shortDescription: "todo o site da Barbour's Beauty, inclusive os kits em promoção",
     longDescription:
-      "O cupom Barbour's Beauty CECILIALINHARES dá 15% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços em promoção: no nosso teste, os 10% entraram num kit em promoção e num produto pelo preço cheio. Vale em todas as formas de pagamento.",
-    metaTitle: "Cupom Barbour's: CECILIALINHARES 15% OFF",
+      "O cupom Barbour's Beauty CECILIALINHARES dá 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços em promoção: no nosso teste, os 10% entraram num kit em promoção e num produto pelo preço cheio. Vale em todas as formas de pagamento.",
+    metaTitle: "Cupom Barbour's: CECILIALINHARES 10% OFF",
     metaTitleMonth: true,
     metaDescription:
-      "Cupom Barbour's: CECILIALINHARES dá 15% OFF em body splash e perfume capilar, para cliente novo ou antigo, e soma com as promoções. Testado no checkout.",
+      "Cupom Barbour's: CECILIALINHARES dá 10% OFF em body splash e perfume capilar, para cliente novo ou antigo, e soma com as promoções. Testado no checkout.",
     eligibleCategories: "Produtos do site oficial da Barbour's Beauty, inclusive os kits em promoção",
     validity: 'Cupom ativo enquanto a parceria estiver vigente',
     reusable: 'Pode ser usado por clientes novos e antigos',
@@ -5634,17 +5634,17 @@ const STORE_COUPONS: Coupon[] = [
       'Confira a linha Descontos e o total no resumo antes de pagar.',
     ],
     aboutBrand:
-      "A Barbour's Beauty é uma marca brasileira de fragrâncias para o corpo: body splash, perfume para cabelo, geleias e cremes hidratantes, óleo de banho, iluminador corporal e a linha masculina Homme, vendidos em unidades e em kits no site oficial, thebarboursbeauty.com.br. O cupom CECILIALINHARES é o benefício da parceria para quem acompanha o Em Casa com Cecília: 15% OFF, com qualquer forma de pagamento e também sobre os kits em promoção.",
+      "A Barbour's Beauty é uma marca brasileira de fragrâncias para o corpo: body splash, perfume para cabelo, geleias e cremes hidratantes, óleo de banho, iluminador corporal e a linha masculina Homme, vendidos em unidades e em kits no site oficial, thebarboursbeauty.com.br. O cupom CECILIALINHARES é o benefício da parceria para quem acompanha o Em Casa com Cecília: 10% OFF, com qualquer forma de pagamento e também sobre os kits em promoção.",
     faqs: [
       {
         question: "Quanto de desconto o cupom CECILIALINHARES dá na Barbour's?",
         answer:
-          '15% OFF nos produtos do site oficial. Na Black Friday, o cupom tirou R$ 17,97 de dois body splashes que somavam R$ 119,80, e o resumo da compra mostrou o valor na linha Descontos.',
+          '10% OFF nos produtos do site oficial. Na Black Friday, o cupom tirou R$ 17,97 de dois body splashes que somavam R$ 119,80, mais do que os 10% do código, e o resumo da compra mostrou o valor na linha Descontos.',
       },
       {
         question: "Existe cupom Barbour's de 20%?",
         answer:
-          'Sites de cupom anunciam códigos com percentuais maiores, que nós não testamos. O cupom da Cecília é o CECILIALINHARES: 15% OFF, aceito no checkout no nosso teste mais recente, inclusive sobre os kits em promoção.',
+          'Sites de cupom anunciam códigos com percentuais maiores, que nós não testamos. O cupom da Cecília é o CECILIALINHARES: 10% OFF, aceito no checkout no nosso teste mais recente, inclusive sobre os kits em promoção.',
       },
       {
         question: "O cupom CECILIALINHARES vale no Pix na Barbour's?",
@@ -5657,17 +5657,17 @@ const STORE_COUPONS: Coupon[] = [
       },
       {
         question: "Qual cupom Barbour's vale para quem já é cliente?",
-        answer: 'O CECILIALINHARES. Ele dá 15% no site oficial para quem compra pela primeira vez e para quem já comprou.',
+        answer: 'O CECILIALINHARES. Ele dá 10% no site oficial para quem compra pela primeira vez e para quem já comprou.',
       },
       {
         question: "O CECILIALINHARES é cupom de influenciadora da Barbour's?",
         answer:
-          "Sim. CECILIALINHARES é o cupom do Em Casa com Cecília na Barbour's Beauty e dá 15% OFF no site oficial para clientes novos e antigos.",
+          "Sim. CECILIALINHARES é o cupom do Em Casa com Cecília na Barbour's Beauty e dá 10% OFF no site oficial para clientes novos e antigos.",
       },
       {
         question: "Cupom Barbours e cupom Barbour's Beauty são o mesmo?",
         answer:
-          "São. Barbours, Barbour's e The Barbours Beauty são a mesma loja, no site thebarboursbeauty.com.br, e o cupom é um só: CECILIALINHARES, com 15% OFF.",
+          "São. Barbours, Barbour's e The Barbours Beauty são a mesma loja, no site thebarboursbeauty.com.br, e o cupom é um só: CECILIALINHARES, com 10% OFF.",
       },
       {
         question: 'O cupom soma com produtos em promoção?',
@@ -5687,7 +5687,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: "Tem cupom Barbour's na Black Friday?",
         answer:
-          "Tem. O cupom Barbour's CECILIALINHARES dá 15% OFF no site oficial, em todas as formas de pagamento, e é o mesmo código do resto do ano.",
+          "Tem. O cupom Barbour's CECILIALINHARES dá 10% OFF no site oficial, em todas as formas de pagamento, e é o mesmo código do resto do ano.",
       },
       {
         question: "O cupom Barbour's vale na Black Friday?",
@@ -5729,7 +5729,7 @@ const STORE_COUPONS: Coupon[] = [
         publishedAt: '2026-11-18',
       },
       {
-        title: "Cupom Barbour's primeira compra: CECILIALINHARES dá 15% OFF e vale nas compras seguintes",
+        title: "Cupom Barbour's primeira compra: CECILIALINHARES dá 10% OFF e vale nas compras seguintes",
         url: '/reviews/cupom-barbours-primeira-compra',
         type: 'review',
         publishedAt: '2026-11-18',
@@ -6379,18 +6379,18 @@ const STORE_COUPONS: Coupon[] = [
     },
     code: 'EMCASA',
     codeFieldLabel: 'Tem um cupom?',
-    discount: '15% OFF',
-    discountNumber: 15,
+    discount: '10% OFF',
+    discountNumber: 10,
     category: 'Vitaminas e suplementos: laranja moro, magnésio, ômega 3, colágeno, creatina e kits',
     hubCategory: 'saude',
     hubCard: 'reduzido',
     shortDescription: 'todo o site da Denavita, inclusive os produtos em promoção',
     longDescription:
-      'O cupom Denavita EMCASA dá 15% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços em promoção: nos nossos testes, os 10% entraram sobre vitaminas, suplementos e kits que já estavam com desconto. Vale em todas as formas de pagamento, inclusive no Pix.',
-    metaTitle: 'Cupom Denavita: EMCASA 15% OFF',
+      'O cupom Denavita EMCASA dá 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços em promoção: nos nossos testes, os 10% entraram sobre vitaminas, suplementos e kits que já estavam com desconto. Vale em todas as formas de pagamento, inclusive no Pix.',
+    metaTitle: 'Cupom Denavita: EMCASA 10% OFF',
     metaTitleMonth: true,
     metaDescription:
-      'Cupom Denavita: EMCASA dá 15% OFF em vitaminas e suplementos, para cliente novo ou antigo, e soma com as promoções do site. Testado no checkout.',
+      'Cupom Denavita: EMCASA dá 10% OFF em vitaminas e suplementos, para cliente novo ou antigo, e soma com as promoções do site. Testado no checkout.',
     eligibleCategories: 'Produtos do site oficial da Denavita, inclusive os que estão em promoção',
     validity: 'Cupom ativo enquanto a parceria estiver vigente',
     reusable: 'Pode ser usado por clientes novos e antigos',
@@ -6407,7 +6407,7 @@ const STORE_COUPONS: Coupon[] = [
     lastVerified: '2026-12-01',
     testedAt: '2026-12-01',
     testNote:
-      'Testamos o EMCASA em uma unidade de Laranja Moro Morosil com Picolinato de Cromo e Café Verde, já em promoção. Sobre R$ 89,90 em produtos, a linha Cupom de desconto mostrou R$ 13,49 de abatimento, cerca de 15%, e o resumo exibiu R$ 76,42 antes da entrega.',
+      'Testamos o EMCASA em uma unidade de Laranja Moro Morosil com Picolinato de Cromo e Café Verde, já em promoção. Sobre R$ 89,90 em produtos, a linha Cupom de desconto mostrou R$ 13,49 de abatimento, cerca de 15%, mais do que os 10% do código, e o resumo exibiu R$ 76,42 antes da entrega.',
     codeInstructions: [
       'Copie o código EMCASA no card acima.',
       'Acesse o site oficial da Denavita pelo botão indicado, adicione os produtos ao carrinho e clique em Finalizar compra.',
@@ -6415,12 +6415,12 @@ const STORE_COUPONS: Coupon[] = [
       'Confira a linha Cupom de desconto, em Descontos, antes de seguir para a entrega e o pagamento.',
     ],
     aboutBrand:
-      'A Denavita é uma marca de vitaminas e suplementos vendida pelo site oficial, com cápsulas de laranja moro, magnésio, ômega 3, coenzima Q10, colágeno tipo II, NAC com polivitamínico, vinagre de maçã em gomas, creatina, colágeno em pó e kits. O cupom EMCASA é o benefício da parceria para quem acompanha o Em Casa com Cecília: 15% OFF, com qualquer forma de pagamento e também sobre os produtos em promoção.',
+      'A Denavita é uma marca de vitaminas e suplementos vendida pelo site oficial, com cápsulas de laranja moro, magnésio, ômega 3, coenzima Q10, colágeno tipo II, NAC com polivitamínico, vinagre de maçã em gomas, creatina, colágeno em pó e kits. O cupom EMCASA é o benefício da parceria para quem acompanha o Em Casa com Cecília: 10% OFF, com qualquer forma de pagamento e também sobre os produtos em promoção.',
     faqs: [
       {
         question: 'Quanto de desconto o cupom EMCASA dá na Denavita?',
         answer:
-          '15% OFF nos produtos do site oficial. No teste, o checkout mostrou R$ 13,49 na linha Cupom de desconto sobre a Laranja Moro de R$ 89,90.',
+          '10% OFF nos produtos do site oficial. No teste, o checkout mostrou R$ 13,49 na linha Cupom de desconto sobre a Laranja Moro de R$ 89,90, mais do que os 10% do código.',
       },
       {
         question: 'Os cupons de 15% e 20% que aparecem por aí funcionam na Denavita?',
@@ -6443,12 +6443,12 @@ const STORE_COUPONS: Coupon[] = [
       },
       {
         question: 'Qual cupom Denavita vale para quem já é cliente?',
-        answer: 'O EMCASA. Ele dá 15% no site oficial para quem compra pela primeira vez e para quem já comprou.',
+        answer: 'O EMCASA. Ele dá 10% no site oficial para quem compra pela primeira vez e para quem já comprou.',
       },
       {
         question: 'O EMCASA é cupom de influenciadora da Denavita?',
         answer:
-          'Sim. EMCASA é o cupom do Em Casa com Cecília na Denavita e dá 15% OFF no site oficial para clientes novos e antigos.',
+          'Sim. EMCASA é o cupom do Em Casa com Cecília na Denavita e dá 10% OFF no site oficial para clientes novos e antigos.',
       },
       {
         question: 'O cupom EMCASA está funcionando hoje?',
@@ -6463,7 +6463,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Tem cupom Denavita na Black Friday?',
         answer:
-          'Tem. O cupom Denavita EMCASA dá 15% OFF no site oficial, em todas as formas de pagamento, e é o mesmo código do resto do ano.',
+          'Tem. O cupom Denavita EMCASA dá 10% OFF no site oficial, em todas as formas de pagamento, e é o mesmo código do resto do ano.',
       },
       {
         question: 'O cupom Denavita vale na Black Friday?',
