@@ -391321,7 +391321,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "barra-bold-ou-yopro",
     "locale": "pt",
     "title": "Barra de proteína BOLD ou YoPRO: qual tem o melhor custo-benefício?",
-    "seoTitle": "BOLD ou YoPRO: barra de proteína, rótulo e preço",
+    "seoTitle": "BOLD ou YoPRO: qual barra tem melhor custo-benefício?",
     "type": "Comparativo de Snacks",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
