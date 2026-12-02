@@ -9,7 +9,7 @@ reviewKind: "guia"
 type: "Guia de Produto"
 status: "briefing"
 responsavel: "Job-1"
-proxima_acao: "GO do Bruno para o Job 2 (pergunta sobre a conta do Kit 2 × 400 g, na seção de perguntas)"
+proxima_acao: "Job 2: checkout do CECILIA nos kits de doce de leite (Kit 2 × 400 g primeiro) e preços do dia"
 bloqueado_por: "-"
 data_criacao: "2026-12-01"
 pauta_id: "LG10"
@@ -108,8 +108,10 @@ Presença, não volume. Um artigo só para "é bom"; "tabela nutricional", "ingr
 7. **Versões e preço pelo valor exibido (01/12).** Pote de 400 g: R$ 69,99, ou R$ 17,50 por 100 g; com o CECILIA, R$ 62,99
    (R$ 15,75 por 100 g), conta já testada no carrinho em 13/11. Kit 2 × 400 g: R$ 104,99, ou R$ 13,12 por 100 g. Kit 3 ×
    250 g: R$ 119,99, ou R$ 16,00 por 100 g (zero; a versão de 250 g da loja). Kit 3 × 400 g: R$ 194,97, ou R$ 16,25 por 100 g.
-   **Os kits saem sem conta com o CECILIA**: a ficha do Kit 2 diz que não acumula com outras promoções e cupons. A
-   linha do kit no texto diz isso e manda conferir o preço no carrinho.
+   **Kits com o CECILIA só com checkout no dia (decisão do Bruno, 02/12, padrão da LG8):** se o checkout aceitar o
+   código no Kit 2 × 400 g, a conta entra dizendo que a página do kit avisa que não acumula com cupons e que o checkout
+   aceitou no teste. Se recusar, o kit fica pelo preço exibido e o texto diz que o código não entra nele. Os Kits 3
+   seguem a mesma regra: conta com o código só com o checkout aceitando no dia.
 8. **Validade e conservação, pela ficha.** Fechado: 1 ano. Depois de aberto: refrigerado entre 4 °C e 7 °C, para consumir
    em até 7 dias.
 9. **Quadro `decision`**: ver Metadados.
@@ -120,9 +122,9 @@ Presença, não volume. Um artigo só para "é bom"; "tabela nutricional", "ingr
 ## Leituras no dia (Job 2)
 
 1. Preço do dia do pote de 400 g e dos três kits, pela página do produto (Black Friday).
-2. Teste opcional do CECILIA no Kit 2 × 400 g: carrinho → Finalizar a compra → Inserir cupom de desconto → linha
-   "Descontos". Sem finalizar. Se o checkout aceitar, a conta do kit entra só no padrão da LG8, com a pergunta ao Bruno
-   (seção de perguntas) respondida. Sem a resposta, o kit fica só pelo preço exibido.
+2. Teste obrigatório do CECILIA no Kit 2 × 400 g e nos Kits 3: carrinho → Finalizar a compra → Inserir cupom de
+   desconto → linha "Descontos". Sem finalizar. Checkout aceitou: conta no padrão da LG8 (a página avisa que não
+   acumula; o checkout aceitou no dia). Recusou: preço exibido e a frase de que o código não entra no kit.
 3. Gorduras e sódio na tabela do rótulo, se a imagem ou a ficha trouxer.
 4. Frete: a regra escrita diz que o Kit 2 Doce de Leite não conta para o frete grátis; confirmar no carrinho.
 
@@ -153,9 +155,7 @@ Presença, não volume. Um artigo só para "é bom"; "tabela nutricional", "ingr
 
 ## Perguntas para o Bruno
 
-1. Se o Job 2 testar o CECILIA no Kit 2 × 400 g e o checkout aceitar, a conta do kit entra no mesmo padrão da LG8 (a
-   página do kit avisa que não acumula, e o checkout aceitou no dia)? Ou o kit fica só pelo preço exibido? Sem resposta,
-   fica só pelo preço exibido.
+1. Respondida em 02/12: "Padrão da LG8 se o checkout aceitar". Ver o item 7 do esqueleto e o item 2 das leituras.
 
 ## Conflitos e lacunas
 
@@ -178,7 +178,7 @@ Presença, não volume. Um artigo só para "é bom"; "tabela nutricional", "ingr
 | Pote 400 g a R$ 69,99 exibido (01/12) | ficha e catálogo, `lg-navegador-0112.md` | verificado no dia; reler no Job 2 |
 | Com CECILIA no pote: R$ 62,99, R$ 15,75 por 100 g | conta; carrinho de 13/11 aceitou no pote | conta; reler |
 | Kit 2 × 400 g a R$ 104,99 exibido, R$ 13,12 por 100 g | ficha e catálogo, 01/12 | verificado no dia; sem conta com cupom |
-| Kit 2 × 400 g: "não acumula com outras promoções/cupons" | ficha do produto, 01/12 | verificado; a conta com cupom depende da pergunta ao Bruno |
+| Kit 2 × 400 g: "não acumula com outras promoções/cupons" | ficha do produto, 01/12 | verificado; conta com cupom só com checkout aceitando no dia (Bruno, 02/12) |
 | Kit 3 × 250 g zero a R$ 119,99 exibido; não há pote de 250 g avulso | catálogo e ficha, 01/12 | verificado no dia |
 | Kit 3 × 400 g a R$ 194,97 exibido | catálogo, 01/12 | verificado no dia |
 | Ingredientes: leite integral, polidextrose, sal, sorbitol, eritritol, sucralose, lactase, citrato de sódio, sorbato de potássio | ficha, 01/12 | verificado |
