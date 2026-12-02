@@ -1956,7 +1956,8 @@ const STORE_COUPONS: Coupon[] = [
     brand: 'Proton',
     officialUrl: 'https://proton.me',
     // Links de afiliado como vieram do Bruno (17/11/2026), um por produto; o do botão principal é o do Proton VPN, que
-    // leva aos planos VPN Plus e Proton Unlimited. A Proton é global: os links valem para quem assina de qualquer país.
+    // leva só à oferta do VPN Plus (lido em 01/12/2026: nenhum link leva ao Proton Unlimited com desconto). A Proton é
+    // global: os links valem para quem assina de qualquer país.
     // Não editar nem conferir clicando: o clique registra atribuição.
     offerUrl: 'https://go.getproton.me/SH39K',
     brandIcon: 'P',
@@ -1973,11 +1974,11 @@ const STORE_COUPONS: Coupon[] = [
     hubCategory: 'diversos',
     shortDescription: 'até 80% OFF no plano mensal do Proton Mail, Pass e Drive e até 70% no VPN pelos links da Cecília',
     longDescription:
-      'A Proton tem até 80% OFF pelos links da Cecília, e o desconto muda com o produto e o prazo: Mail, Pass e Drive chegam a 80% no plano mensal, o Proton VPN a 70% no de 2 anos, o Proton Unlimited a 30% no de 1 ano e o Lumo a 23% no de 1 ano. É só tocar no botão do produto, escolher o plano e assinar, sem código para copiar. E, se não gostar, a Proton devolve o valor da assinatura se o reembolso for pedido em até 30 dias.',
+      'A Proton tem até 80% OFF pelos links da Cecília, e o desconto muda com o produto e o prazo: Mail, Pass e Drive chegam a 80% no plano mensal, o Proton VPN a 70% no de 2 anos e o Lumo a 23% no de 1 ano. É só tocar no botão do produto, escolher o plano e assinar, sem código para copiar. E, se não gostar, a Proton devolve o valor da assinatura se o reembolso for pedido em até 30 dias.',
     metaTitle: 'Cupom Proton? Até 80% OFF pelo link da Cecília',
     metaDescription:
       'Proton com até 80% OFF no mensal de Mail, Pass e Drive e até 70% no VPN pelos links da Cecília, sem código e com reembolso em até 30 dias.',
-    eligibleCategories: 'Planos pagos do Proton VPN, Proton Mail, Proton Pass, Proton Drive, Lumo e Proton Unlimited',
+    eligibleCategories: 'Planos pagos do Proton VPN, Proton Mail, Proton Pass, Proton Drive e Lumo',
     validity: 'Sem data de fim anunciada; o desconto muda com o produto e o prazo, e o preço final é o que a Proton mostra no checkout no dia da assinatura',
     reusable: 'Os links podem ser usados em toda assinatura',
     shipping: 'Não se aplica: os planos são digitais e liberados na conta Proton',
@@ -1990,7 +1991,7 @@ const STORE_COUPONS: Coupon[] = [
         name: 'Proton VPN',
         url: 'https://go.getproton.me/SH39K',
         description:
-          'Até 70% OFF no plano de 2 anos e até 60% no de 1 ano pelo link da Cecília. VPN com plano grátis e o VPN Plus, para até 10 aparelhos e servidores em mais de 140 países. O link leva também ao Proton Unlimited, com até 30% OFF no de 1 ano.',
+          'Até 70% OFF no plano de 2 anos e até 60% no de 1 ano pelo link da Cecília. VPN com plano grátis e o VPN Plus, para até 10 aparelhos e servidores em mais de 140 países.',
       },
       {
         name: 'Proton Mail',
@@ -2017,7 +2018,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Quanto a Proton dá de desconto?',
         answer:
-          'Pelos links da Cecília: Mail, Pass e Drive com até 80% OFF no plano mensal e até 40% no anual (o Pass chega a 60% no de 2 anos); Proton VPN com até 70% no de 2 anos e até 60% no de 1 ano; Proton Unlimited com até 30% e Lumo com até 23% no de 1 ano. São os percentuais informados pela Proton em 01/12/2026; o preço final e o da renovação aparecem no checkout.',
+          'Pelos links da Cecília: Mail, Pass e Drive com até 80% OFF no plano mensal e até 40% no anual (o Pass chega a 60% no de 2 anos); Proton VPN com até 70% no de 2 anos e até 60% no de 1 ano; Lumo com até 23% no de 1 ano. São os percentuais informados pela Proton em 01/12/2026; o preço final e o da renovação aparecem no checkout.',
       },
       {
         question: 'Tem cupom de desconto da Proton?',
@@ -2042,7 +2043,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O que é o Proton Unlimited?',
         answer:
-          'É o plano que junta os produtos pagos da Proton numa assinatura só. O link do Proton VPN, nesta página, leva aos planos VPN Plus e Proton Unlimited.',
+          'É o plano que junta os produtos pagos da Proton numa assinatura só. Nenhum link desta página leva ao Unlimited com desconto: ele é assinado na página de planos da Proton, pelo preço que ela mostra.',
       },
       {
         question: 'Preciso copiar algum código para assinar pelo link?',
