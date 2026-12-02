@@ -110537,7 +110537,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "No preço de venda do site, a Growth tem o menor custo por 100 g de proteína no whey concentrado comum, e a Probiótica de 300 g fica na frente na creatina no cartão. O [cupom Probiótica](/cupons/probiotica) PRO10EMCASACOMCECILIA, com até 10% OFF, não inverte o whey concentrado. O Pix muda a conta da creatina; veja o capítulo de cupom, Pix e frete."
+          "No preço do site, a Growth tem o menor custo por 100 g de proteína no whey concentrado comum, e a Probiótica de 300 g fica na frente na creatina no cartão. O [cupom Probiótica](/cupons/probiotica) PRO10EMCASACOMCECILIA, com até 10% OFF, não inverte o whey concentrado. O Pix muda a conta da creatina; veja o capítulo de cupom, Pix e frete."
         ]
       },
       {
@@ -110586,7 +110586,7 @@ const reviewsChunk0: unknown[] = [
           "caption": "Preços dos sites oficiais em 18/10/2026 (reconfirmados na Probiótica em 01/12/2026), no cartão, sem frete e sem cupom. Conta nossa: preço ÷ (porções × proteína por porção) × 100. Probiótica: tabelas do sabor Baunilha; Growth: 23 g por porção conforme a página, cerca de 33 porções."
         },
         "postParagraphs": [
-          "Com o PRO10EMCASACOMCECILIA aplicado no carrinho sobre o preço do cartão, o pote de Baunilha (R$ 247,44), o refil de Baunilha (R$ 230,94) e o Zero Lactose testado no sabor Chocolate (R$ 237,13, mesmo preço de catálogo dos três sabores) ficam em R$ 41,24, R$ 38,49 e R$ 37,64 por 100 g de proteína (21 g por dose no Chocolate, ante R$ 38,41 sem código; no mesmo R$ 237,13, o Baunilha de 22 g por dose equivale a R$ 35,93 por 100 g).",
+          "Com o PRO10EMCASACOMCECILIA no carrinho, sobre o preço do cartão, o pote sai a R$ 247,44, o refil a R$ 230,94 e o Zero Lactose a R$ 237,13 (pote de Chocolate; os três sabores têm o mesmo preço). Por 100 g de proteína, ficam em R$ 41,24, R$ 38,49 e, no Zero Lactose, R$ 37,64 no Chocolate, de 21 g por dose, ou R$ 35,93 em Baunilha e Morango, de 22 g.",
           "O Pix muda por item e por dia. Na leitura de outubro, com 3% de Pix no whey da Probiótica e sem cupom, a conta por 100 g de proteína ficava em R$ 40,82 no pote, R$ 38,10 no refil e R$ 35,56 no Zero Lactose Baunilha, contra R$ 26,34 na Growth.",
           "A Growth fica abaixo nas linhas concentradas comuns desta tabela. Por dose, no Pix daquela leitura, o refil da Probiótica (R$ 7,62) e o pote (R$ 8,16) ficam acima da Growth (R$ 6,06). Pelo preço por proteína, a diferença é maior, porque a Probiótica entrega menos proteína por dose."
         ],
@@ -167160,7 +167160,7 @@ const reviewsChunk1: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "A Integralmédica sai mais barata na creatina e no whey em estoque antes do frete, mesmo com o PRO10EMCASACOMCECILIA (até 10% OFF). Veja rótulos, estoque e a virada do frete.",
+    "description": "A Integralmédica sai mais barata na creatina e no whey antes do frete, mesmo com o PRO10EMCASACOMCECILIA (até 10% OFF). Veja rótulos, preços e quando o frete inverte a conta.",
     "metaDescription": "Probiótica ou Integralmédica, com o PRO10EMCASACOMCECILIA e até 10% OFF na Probiótica: whey e creatina pelo rótulo e pelo preço por 100 g.",
     "publishedAt": "28 de outubro de 2026",
     "updatedAt": "2026-12-01",
@@ -167175,7 +167175,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Na creatina (com destaque para o pote de 500 g em estoque) e no whey concentrado antes do frete, a Integralmédica tem o menor custo por grama, mesmo aplicando o [cupom Probiótica](/cupons/probiotica) PRO10EMCASACOMCECILIA (até 10% OFF) no carrinho. Já os pouches maiores da Integralmédica dependem de reposição de estoque, e a Probiótica entra na disputa no par de 900 g quando o frete grátis regional compensa a entrega cobrada na outra loja."
+          "Antes do frete, a Integralmédica sai mais barata na creatina e no whey concentrado, mesmo com o [cupom Probiótica](/cupons/probiotica) PRO10EMCASACOMCECILIA, de até 10% OFF. No whey de 900 g, a conta pode virar, porque a Probiótica dá frete grátis a partir de um valor menor. Veja em \"Qual escolher\" quanto o frete precisa custar para isso."
         ]
       },
       {
@@ -167189,7 +167189,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Creatina: preço por 100 g de produto",
         "paragraphs": [
-          "Entram os tamanhos equivalentes entre as duas marcas, pelo mesmo critério de [Black Skull ou Integralmédica](/reviews/black-skull-ou-integralmedica): creatina de 300 g, o pote de 500 g e o pouch de 1 kg da Integralmédica. As linhas com Creapure no nome ficam de fora. Por 100 g no cartão, a Integralmédica sai mais barata nos três tamanhos: R$ 15,80 no pote de 500 g (menor valor da tabela e disponível para compra), R$ 16,10 no pouch de 1 kg (sem estoque na leitura) e R$ 17,67 no pote de 300 g, contra R$ 19,97 da Probiótica de 300 g. \"100% Pura\" é o nome do produto da Integralmédica, e \"Pura\" faz parte do nome do produto da Probiótica: nenhum dos dois é selo de pureza, então o texto não usa a palavra como qualidade. Os preços da tabela são no cartão, sem desconto de Pix (que na Integralmédica reduz apenas os tamanhos de 300 g e 1 kg em 5%). A Probiótica de 300 g trazia preço riscado de R$ 75,10; na Integralmédica, os riscados eram R$ 79,90 (300 g), R$ 109,90 (500 g) e R$ 209,00 (1 kg)."
+          "Entram os tamanhos equivalentes entre as duas marcas, pelo mesmo critério de [Black Skull ou Integralmédica](/reviews/black-skull-ou-integralmedica): creatina de 300 g, o pote de 500 g e o pouch de 1 kg da Integralmédica. As linhas com Creapure no nome ficam de fora. Por 100 g no cartão, a Integralmédica sai mais barata nos três tamanhos: R$ 15,80 no pote de 500 g, o menor valor da tabela, R$ 16,10 no pouch de 1 kg, que estava indisponível na consulta, e R$ 17,67 no pote de 300 g, contra R$ 19,97 da Probiótica de 300 g. \"100% Pura\" é o nome do produto da Integralmédica, e \"Pura\" faz parte do nome do produto da Probiótica: nenhum dos dois é selo de pureza, então o texto não usa a palavra como qualidade. Os preços da tabela são no cartão, sem desconto de Pix (que na Integralmédica reduz apenas os tamanhos de 300 g e 1 kg em 5%). A Probiótica de 300 g trazia preço riscado de R$ 75,10; na Integralmédica, os riscados eram R$ 79,90 (300 g), R$ 109,90 (500 g) e R$ 209,00 (1 kg)."
         ],
         "images": [
           {
@@ -167234,7 +167234,7 @@ const reviewsChunk1: unknown[] = [
               "R$ 15,80"
             ],
             [
-              "Integralmédica Creatina 100% Pura pouch (sem estoque na leitura)",
+              "Integralmédica Creatina 100% Pura pouch (indisponível na consulta)",
               "1 kg",
               "R$ 161,00",
               "R$ 16,10"
@@ -167243,7 +167243,7 @@ const reviewsChunk1: unknown[] = [
           "caption": "Preços dos sites oficiais em 01/12/2026, no cartão, sem frete, sem desconto de Pix e sem cupom. Dose e porções vêm da tabela nutricional de cada ficha."
         },
         "postParagraphs": [
-          "Com o PRO10EMCASACOMCECILIA aplicado no carrinho, a Probiótica de 300 g saiu a R$ 58,69 (R$ 19,56 por 100 g), e a de 100 g, a R$ 33,21 (R$ 33,21 por 100 g). As duas seguem acima das opções em estoque da Integralmédica na tabela (R$ 15,80 no pote de 500 g e R$ 17,67 no de 300 g). O código vale só na Probiótica.",
+          "Com o PRO10EMCASACOMCECILIA aplicado no carrinho, a Probiótica de 300 g saiu a R$ 58,69 (R$ 19,56 por 100 g), e a de 100 g, a R$ 33,21 (R$ 33,21 por 100 g). As duas seguem acima dos potes de 500 g e de 300 g da Integralmédica (R$ 15,80 e R$ 17,67). O código vale só na Probiótica.",
           "Por dose de 5 g (5.000 mg de creatina na tabela nutricional), a Probiótica de 300 g fica em R$ 1,00 no cartão (60 porções) e em R$ 0,98 no carrinho com o código; na Integralmédica, o pote de 500 g sai a R$ 0,79 por dose (100 porções), o de 300 g a R$ 0,88 e o pouch de 1 kg, quando disponível, a R$ 0,81."
         ],
         "links": [
@@ -167257,7 +167257,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Whey: preço por 100 g de proteína",
         "paragraphs": [
-          "Entram os wheys concentrados de 900 g e de 1,8 kg. Os isolados ficam de fora: o [Iso Pro Whey de 900 g](https://www.probiotica.com.br/iso-pro-whey-pote-900g/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi) da Probiótica saía por R$ 346,28 e o Whey Protein Isolado de 900 g da Integralmédica, por R$ 423,00 no cartão. A conta divide o preço pela proteína total da embalagem (proteína por porção vezes o número de porções da tabela nutricional). Na Probiótica, usamos a tabela do sabor Baunilha do 100% Pure Whey: 20 g de proteína em 30 g, com 30 porções no pote e no refil de 900 g (a frente do pote estampa \"21 g de proteína\" e a página fala em \"de 20 g a 24 g\" conforme o sabor; o cálculo segue a tabela). O kit de 1,8 kg da Probiótica reúne dois refis de 900 g. Na Integralmédica, os pouches de 900 g e de 1,8 kg declaram 21 g de proteína em 30 g, com 30 e 60 porções; na leitura da tabela, o pouch de 900 g tinha estoque em quatro dos cinco sabores (incluindo Baunilha, todos a R$ 218,00), enquanto o pouch de 1,8 kg estava indisponível em todos os sabores."
+          "Entram os wheys concentrados de 900 g e de 1,8 kg. Os isolados ficam de fora: o [Iso Pro Whey de 900 g](https://www.probiotica.com.br/iso-pro-whey-pote-900g/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi) da Probiótica saía por R$ 346,28 e o Whey Protein Isolado de 900 g da Integralmédica, por R$ 423,00 no cartão. A conta divide o preço pela proteína total da embalagem (proteína por porção vezes o número de porções da tabela nutricional). Na Probiótica, usamos a tabela do sabor Baunilha do 100% Pure Whey: 20 g de proteína em 30 g, com 30 porções no pote e no refil de 900 g (a frente do pote estampa \"21 g de proteína\" e a página fala em \"de 20 g a 24 g\" conforme o sabor; o cálculo segue a tabela). O kit de 1,8 kg da Probiótica reúne dois refis de 900 g. Na Integralmédica, os pouches de 900 g e de 1,8 kg declaram 21 g de proteína em 30 g, com 30 e 60 porções. O pouch de 1,8 kg estava indisponível na consulta, em todos os sabores."
         ],
         "images": [
           {
@@ -167307,7 +167307,7 @@ const reviewsChunk1: unknown[] = [
               "R$ 34,60"
             ],
             [
-              "Integralmédica Whey Protein Concentrado pouch (sem estoque na leitura)",
+              "Integralmédica Whey Protein Concentrado pouch (indisponível na consulta)",
               "1,8 kg",
               "30 g, 21 g de proteína, 60 porções",
               "R$ 366,00",
@@ -167317,8 +167317,8 @@ const reviewsChunk1: unknown[] = [
           "caption": "Preços da mesma leitura, no cartão, sem cupom e sem Pix. Conta nossa: preço ÷ (proteína por porção × porções) × 100."
         },
         "postParagraphs": [
-          "Com o PRO10EMCASACOMCECILIA no carrinho, sem frete, o pote de 900 g da Probiótica no sabor Baunilha saiu a R$ 247,44 (R$ 41,24 por 100 g de proteína), o refil de 900 g a R$ 230,94 (R$ 38,49 por 100 g de proteína) e o kit de dois refis a R$ 461,87 (R$ 38,49 por 100 g de proteína). Mesmo com o código, o pouch de 900 g da Integralmédica em estoque segue abaixo antes do frete (R$ 34,60 por 100 g de proteína). Para levar 1,8 kg, o menor valor da tabela (R$ 29,05 por 100 g no cartão, ou R$ 347,70 no Pix) depende da reposição do pouch de 1,8 kg; sem ele, dois pouches avulsos de 900 g na Integralmédica somam R$ 436,00 (os mesmos R$ 34,60 por 100 g de proteína, já com frete grátis nacional) e ainda ficam abaixo do kit da Probiótica.",
-          "Por porção de 30 g, no cartão, o pote da Probiótica fica em R$ 8,42 (R$ 8,25 com o código) e o refil em R$ 7,86 (R$ 7,70 com o código); na Integralmédica, o pouch de 900 g sai a R$ 7,27 por dose e o de 1,8 kg, quando disponível, a R$ 6,10. A Integralmédica também vende o pote rígido de 900 g por R$ 229,00 no cartão (R$ 36,35 por 100 g de proteína, disponível apenas em Baunilha na leitura e com R$ 217,55 no Pix)."
+          "Com o PRO10EMCASACOMCECILIA no carrinho, sem frete, o pote de 900 g da Probiótica saiu a R$ 247,44 (R$ 41,24 por 100 g de proteína) e o refil, a R$ 230,94 (R$ 38,49); dois refis somam R$ 461,88. Mesmo com o código, o pouch de 900 g da Integralmédica segue abaixo antes do frete, a R$ 34,60 por 100 g de proteína. Em 1,8 kg, o menor valor da tabela é o do pouch da Integralmédica (R$ 29,05 por 100 g no cartão, ou R$ 347,70 no Pix), que estava indisponível. Sem ele, dois pouches de 900 g somam R$ 436,00, com frete grátis, e ainda ficam abaixo dos dois refis da Probiótica.",
+          "Por porção de 30 g, no cartão, o pote da Probiótica fica em R$ 8,42 (R$ 8,25 com o código) e o refil em R$ 7,86 (R$ 7,70 com o código); na Integralmédica, o pouch de 900 g sai a R$ 7,27 por dose e o de 1,8 kg, quando disponível, a R$ 6,10. A Integralmédica também vende o pote rígido de 900 g por R$ 229,00 no cartão (R$ 36,35 por 100 g de proteína; R$ 217,55 no Pix)."
         ]
       },
       {
@@ -167354,16 +167354,16 @@ const reviewsChunk1: unknown[] = [
         "heading": "Qual escolher",
         "emphasis": "Pelos preços das tabelas antes do frete, a Integralmédica vence na creatina e no whey concentrado mesmo depois do código; no par de 900 g, a Probiótica vira opção quando o frete grátis regional compensa a entrega cobrada abaixo do piso de R$ 280 da outra loja.",
         "paragraphs": [
-          "**Creatina: a Integralmédica, pelo preço.** Entre os itens em estoque, o pote de 500 g sai por R$ 15,80 por 100 g no cartão e o de 300 g por R$ 17,67 (o pouch de 1 kg, sem estoque na leitura, marcava R$ 16,10). A Probiótica de 300 g fica em R$ 19,97 no cartão e em R$ 19,56 no carrinho com o PRO10EMCASACOMCECILIA: acima da Integralmédica nos tamanhos comparados.",
-          "**Whey: a Integralmédica vence antes do frete; confira estoque em 1,8 kg e o ponto de virada da entrega em 900 g.**"
+          "**Creatina: a Integralmédica, pelo preço.** O pote de 500 g sai por R$ 15,80 por 100 g no cartão e o de 300 g, por R$ 17,67; o pouch de 1 kg, a R$ 16,10, estava indisponível na consulta. A Probiótica de 300 g fica em R$ 19,97 no cartão e em R$ 19,56 no carrinho com o PRO10EMCASACOMCECILIA: acima da Integralmédica nos tamanhos comparados.",
+          "**Whey: a Integralmédica, antes do frete. Em 900 g, o frete pode inverter a conta.**"
         ],
         "bullets": [
-          "Em 1,8 kg, o pouch da Integralmédica marca R$ 29,05 por 100 g de proteína no cartão quando está em estoque; sem ele disponível, dois pouches avulsos de 900 g somam R$ 436,00 (R$ 34,60 por 100 g, já com frete grátis nacional) contra R$ 461,87 (R$ 38,49 por 100 g) do kit de dois refis da Probiótica com o cupom.",
-          "No tamanho avulso de 900 g, o pouch da Integralmédica em estoque sai por R$ 34,60 por 100 g de proteína (R$ 218,00), enquanto o refil da Probiótica fica em R$ 39,28 sem código e em R$ 38,49 (R$ 230,94) com o PRO10EMCASACOMCECILIA no carrinho, antes do frete.",
+          "Em 1,8 kg, o pouch da Integralmédica marca R$ 29,05 por 100 g de proteína no cartão, mas estava indisponível na consulta. Sem ele, dois pouches de 900 g somam R$ 436,00 (R$ 34,60 por 100 g, com frete grátis), contra R$ 461,88 (R$ 38,49 por 100 g) de dois refis da Probiótica com o cupom.",
+          "No tamanho avulso de 900 g, o pouch da Integralmédica sai por R$ 34,60 por 100 g de proteína (R$ 218,00), enquanto o refil da Probiótica fica em R$ 39,28 sem código e em R$ 38,49 (R$ 230,94) com o PRO10EMCASACOMCECILIA no carrinho, antes do frete.",
           "O pote de 900 g da Probiótica é o maior valor da tabela: R$ 42,08 por 100 g de proteína no cartão, ou R$ 41,24 (R$ 247,44) com o cupom."
         ],
         "postParagraphs": [
-          "No par avulso de 900 g, o frete define o resultado final porque a Integralmédica só libera entrega grátis a partir de R$ 280,00 em todo o Brasil (no envio Normal), enquanto o refil da Probiótica com o código (R$ 230,94) já atinge o frete grátis na capital de São Paulo (piso de R$ 104), no Sudeste (R$ 134) e no Centro-Oeste (R$ 204). A diferença antes da entrega é de R$ 12,94 (R$ 230,94 contra R$ 218,00): no desembolso total do pedido, o refil da Probiótica sai mais barato quando o frete cobrado na Integralmédica passa de R$ 12,94 (em um CEP da capital paulista na leitura, o envio Normal ficou em R$ 12,21, somando R$ 230,21, e o Expresso pré-selecionado em R$ 16,43, levando o total a R$ 234,43). Já pelo custo por 100 g de proteína com entrega, como o pouch da Integralmédica traz 630 g de proteína no pacote contra 600 g do refil da Probiótica, a virada só acontece se o frete da Integralmédica passar de R$ 24,49 (total acima de R$ 242,49). No Sul (R$ 249), Nordeste (R$ 299) e Norte (R$ 599), um pacote avulso de 900 g paga envio nas duas lojas. Na própria Probiótica, há ainda o Hiper 100% Whey em promoção e o Zero Lactose, comparados em [Whey Probiótica: qual escolher](/reviews/whey-probiotica-qual-escolher).",
+          "No par de 900 g, o frete decide. A Integralmédica só dá frete grátis a partir de R$ 280,00, em todo o Brasil e no envio Normal; o refil da Probiótica com o código (R$ 230,94) já passa do mínimo de frete grátis na capital de São Paulo (R$ 104), no Sudeste (R$ 134) e no Centro-Oeste (R$ 204). Sem a entrega, o pouch custa R$ 12,94 a menos. Nessas regiões, portanto, o refil da Probiótica sai mais barato no total do pedido quando o frete da Integralmédica passa de R$ 12,94. Para um CEP da capital paulista, o envio Normal custou R$ 12,21 e o Expresso, que vem selecionado, R$ 16,43. Por 100 g de proteína a conta é outra, porque o pouch traz 630 g de proteína e o refil, 600 g: a Probiótica só passa à frente se o frete da Integralmédica passar de R$ 24,49. No Sul (R$ 249), no Nordeste (R$ 299) e no Norte (R$ 599), um pacote de 900 g paga frete nas duas lojas. Na própria Probiótica, há ainda o Hiper 100% Whey em promoção e o Zero Lactose, comparados em [Whey Probiótica: qual escolher](/reviews/whey-probiotica-qual-escolher).",
           "A série compara a Probiótica com uma marca por vez: [Probiótica ou Growth](/reviews/probiotica-ou-growth), [Probiótica ou Dux](/reviews/probiotica-ou-dux) e [Max Titanium ou Probiótica](/reviews/max-titanium-ou-probiotica) seguem o mesmo método.",
           "Quem tem alguma condição de saúde ou dúvida sobre usar suplemento deve falar antes com o médico ou o nutricionista."
         ],
@@ -167378,9 +167378,9 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Probiótica ou Integralmédica, qual whey compensa? Antes do frete, a Integralmédica vence: R$ 34,60 por 100 g de proteína no pouch de 900 g em estoque (R$ 218,00) e R$ 29,05 no pouch de 1,8 kg quando disponível, contra R$ 38,49 do refil de 900 g da Probiótica com o PRO10EMCASACOMCECILIA (R$ 230,94). Em 900 g, nas regiões onde a Probiótica já dá frete grátis, ela passa à frente no desembolso do pedido se o frete da Integralmédica superar R$ 12,94, e no custo por grama de proteína se superar R$ 24,49.",
+          "Probiótica ou Integralmédica, qual whey compensa? Antes do frete, a Integralmédica vence: R$ 34,60 por 100 g de proteína no pouch de 900 g (R$ 218,00) e R$ 29,05 no pouch de 1,8 kg, indisponível na consulta, contra R$ 38,49 do refil de 900 g da Probiótica com o PRO10EMCASACOMCECILIA (R$ 230,94). Em 900 g, nas regiões onde a Probiótica já dá frete grátis, ela passa à frente no desembolso do pedido se o frete da Integralmédica superar R$ 12,94, e no custo por grama de proteína se superar R$ 24,49.",
           "Qual é o cupom da Probiótica? É o PRO10EMCASACOMCECILIA, com até 10% OFF no site oficial da Probiótica, em todas as formas de pagamento. Cole no campo \"Cupom de Desconto\" do carrinho e clique em \"Adicionar\"; as regras estão na página do [cupom Probiótica](/cupons/probiotica).",
-          "Creatina Probiótica ou Integralmédica, qual compensa? Pelo preço por 100 g de produto, a Integralmédica. Em estoque, o pote de 500 g sai por R$ 15,80 por 100 g (R$ 79,00) e o de 300 g por R$ 17,67 (R$ 53,00); a Probiótica de 300 g sai por R$ 19,97 no cartão, ou R$ 19,56 (R$ 58,69) no carrinho com o código.",
+          "Creatina Probiótica ou Integralmédica, qual compensa? Pelo preço por 100 g de produto, a Integralmédica. O pote de 500 g sai por R$ 15,80 por 100 g (R$ 79,00) e o de 300 g por R$ 17,67 (R$ 53,00); a Probiótica de 300 g sai por R$ 19,97 no cartão, ou R$ 19,56 (R$ 58,69) no carrinho com o código.",
           "A Probiótica é da Integralmédica? Não. Nas fontes oficiais, são empresas diferentes: a Probiótica é do Grupo Supley, e o site da Integralmédica lista as marcas do Grupo BRG, sem a Probiótica entre elas.",
           "Quantos gramas de proteína tem o whey da Probiótica? A tabela nutricional do 100% Pure Whey Baunilha de 900 g traz 20 g de proteína em cada porção de 30 g. A página diz que o número varia de 20 g a 24 g por porção, conforme o sabor.",
           "A Integralmédica tem cupom aqui? Não. A Integralmédica não é parceira do site, e o PRO10EMCASACOMCECILIA vale só na Probiótica."
@@ -167400,7 +167400,7 @@ const reviewsChunk1: unknown[] = [
     "editorialNote": "Podemos receber comissão pelas compras feitas com o cupom PRO10EMCASACOMCECILIA. A Integralmédica não é parceira. Ninguém da equipe usou os produtos.",
     "decision": {
       "takeIf": [
-        "Leve a Integralmédica se quer o menor custo por 100 g de creatina ou de proteína nos tamanhos em estoque da tabela antes do frete.",
+        "Leve a Integralmédica se quer o menor custo por 100 g de creatina ou de proteína antes do frete.",
         "Leve o refil da Probiótica se no seu CEP o frete grátis da loja deixar o total final do pedido abaixo do pouch da Integralmédica com entrega."
       ],
       "skipIf": [
@@ -216887,7 +216887,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Zero Lactose: o que o rótulo declara",
         "paragraphs": [
-          "O [100% Pure Whey Zero Lactose](https://www.probiotica.com.br/100--pure-whey-zero-lactose-pote-900g/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi) é vendido apenas no pote de 900 g (30 porções de 30 g, sem refil nem sachê), em três sabores: Baunilha, Chocolate e Morango. No carrinho com o PRO10EMCASACOMCECILIA, o pote testado no sabor Chocolate foi de R$ 241,97 (mesmo preço de catálogo dos três sabores) para R$ 237,13.",
+          "O [100% Pure Whey Zero Lactose](https://www.probiotica.com.br/100--pure-whey-zero-lactose-pote-900g/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi) é vendido apenas no pote de 900 g (30 porções de 30 g, sem refil nem sachê), em três sabores: Baunilha, Chocolate e Morango. No carrinho com o PRO10EMCASACOMCECILIA, o pote de Chocolate foi de R$ 241,97 para R$ 237,13, e os três sabores têm o mesmo preço.",
           "A proteína declarada muda por sabor na tabela nutricional oficial: Baunilha e Morango entregam 22 g de proteína em 30 g (124 kcal, 4 g de carboidratos, 1,7 g a 1,8 g de açúcares totais, zero açúcares adicionados, 2,2 g de gorduras totais e 49 mg a 56 mg de sódio), equivalendo a R$ 35,93 por 100 g de proteína no mesmo R$ 237,13; já o Chocolate entrega 21 g de proteína em 30 g (127 kcal, 4 g de carboidratos, 3,1 g de açúcares totais, 0,9 g adicionados, 2,9 g de gorduras, 0,6 g de fibras e 43 mg de sódio), saindo a R$ 37,64 com o código.",
           "A lista de ingredientes usa proteína concentrada do soro do leite sem lactose (WPC), goma xantana e edulcorante stevia, somada a taumatina no Chocolate e no Morango, sem sucralose. A ficha declara \"lactose: não contém\" e \"não contém glúten\", mas traz \"contém derivados de leite\" (e pode conter soja e ovo), por isso não atende quem tem alergia às proteínas do leite.",
           "Para ver como esse pote se sai frente ao zero lactose de outra marca, confira o capítulo correspondente em [Alternativas ao whey da Growth](/reviews/alternativas-a-growth-whey)."
