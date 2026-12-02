@@ -144,7 +144,7 @@
     {
       "heading": "Entrega e frete",
       "paragraphs": [
-        "Tanto o valor do frete quanto o prazo de entrega só fecham no checkout, pelo CEP, na etapa Entrega, depois de preencher a identificação: a loja retirou do site a tabela fixa de frete grátis por estado que esteve no ar na Black Friday, e a sacola lateral não exibe cálculo nem barra de frete. Depois da aprovação do pagamento, a loja leva até 3 dias úteis para preparar e postar o pedido, e o transporte, por transportadora contratada, soma a isso. O pagamento é por Pix ou cartão de crédito, com parcelamento em até 3x sem juros no cartão; hoje a loja não mostra desconto extra no Pix.",
+        "O prazo só fecha no checkout, pelo CEP. Depois da aprovação do pagamento, a loja leva até 3 dias úteis para preparar e postar o pedido, e o transporte, por transportadora contratada, soma a isso. O frete também é calculado pelo CEP, na etapa Entrega do checkout, depois da identificação: é lá que aparece o valor para a sua região. O pagamento é por Pix ou cartão de crédito, com parcelamento em até 3x sem juros no cartão; nos nossos testes a loja não mostrava desconto extra no Pix.",
         "Esse é o ponto que mais pesa. No Reclame Aqui, o problema mais citado na aba Geral do perfil da HolyFoods, que soma até 3 anos, é \"produto não recebido\", e as reclamações recentes falam de atraso, pedido marcado como entregue sem ter chegado, mercadoria faltando e cancelamento com reembolso. O que fazer:"
       ],
       "bullets": [
@@ -183,8 +183,8 @@
       "heading": "Parceria e cupom",
       "paragraphs": [
         "O Em Casa com Cecília tem parceria com a HolyFoods e pode receber comissão pelas compras com o código EMCASA, que dá 15% OFF em todo o site da loja online. As condições vigentes estão na página do [cupom HolyFoods](/cupons/holyfoods).",
-        "O código entra só na tela \"Finalizar compra\", clicando em \"Inserir cupom de desconto\" e digitando no campo \"Cupom (opcional)\", e não no carrinho. O link da parceria, que leva ao site da loja, não aplica o código: copie o EMCASA e digite nessa tela. Se aparecer outro código já aplicado no resumo, clique em \"Remover\" e digite o EMCASA. O passo a passo com as telas está no artigo de como usar o cupom, entre os relacionados.",
-        "A loja está com a Black da Holy, 30% de desconto no site todo, enquanto a campanha estiver no ar. Em carrinhos de sopas, risotos e macarrões avulsos e em packs, o EMCASA entrou por cima dos 30% e tirou exatos 15% do total. O kit da Black entra na sacola como itens avulsos, e fora da campanha a loja tem desconto progressivo por quantidade; nesses dois casos, confira a linha de desconto antes de pagar, e se o EMCASA não aparecer, não conte com ele. Os 30% e os kits estão no [artigo da Black Friday da HolyFoods](/reviews/black-friday-holyfoods)."
+        "O código entra só na tela \"Finalizar compra\", em \"Inserir cupom de desconto\", e não no carrinho. O link da parceria, que leva ao site da loja, não aplica o código: copie o EMCASA e cole nessa tela. Se aparecer outro código já aplicado no resumo, remova-o e cole o EMCASA. O passo a passo com as telas está no artigo de como usar o cupom, entre os relacionados.",
+        "Na Black da Holy, a loja deu 30% de desconto no site todo. Em carrinhos de sopas, risotos e macarrões avulsos e em packs, o EMCASA entrou por cima dos 30% e tirou exatos 15% do total. Fora da campanha, não testamos o EMCASA com o desconto progressivo por quantidade que a loja tinha antes dela: confira a linha \"Descontos\" antes de pagar, e se o EMCASA não aparecer, não conte com ele. Os preços e os kits da Black estão no [artigo da Black Friday da HolyFoods](/reviews/black-friday-holyfoods)."
       ]
     },
     {
