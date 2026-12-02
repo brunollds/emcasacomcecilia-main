@@ -172065,6 +172065,61 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/probiotica/hipercalorico-probiotica-massa-nitro-ou-mass-monster-capa.webp",
+      "local_url": "/images/reviews/probiotica/hipercalorico-probiotica-massa-nitro-ou-mass-monster-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 98152,
+      "sha256": "9c33503eaa249936eafc7247721b7a9ba7903c75778623902b8666b1b136eb37",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "hipercalorico-probiotica-massa-nitro-ou-mass-monster-capa.webp",
+      "storage_filename": "hipercalorico-probiotica-massa-nitro-ou-mass-monster-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hipercalorico-probiotica-massa-nitro-ou-mass-monster.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/hipercalorico-probiotica-massa-nitro-ou-mass-monster.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hipercalorico-probiotica-massa-nitro-ou-mass-monster.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/probiotica/hipercalorico-probiotica-massa-nitro-ou-mass-monster-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/hipercalorico-probiotica-massa-nitro-ou-mass-monster.md",
+          "line": 259,
+          "column": 22,
+          "literal": "/images/reviews/probiotica/hipercalorico-probiotica-massa-nitro-ou-mass-monster-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386574,
+          "column": 15,
+          "literal": "/images/reviews/probiotica/hipercalorico-probiotica-massa-nitro-ou-mass-monster-capa.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/9c33503eaa249936eafc7247721b7a9ba7903c75778623902b8666b1b136eb37/hipercalorico-probiotica-massa-nitro-ou-mass-monster-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/9c33503eaa249936eafc7247721b7a9ba7903c75778623902b8666b1b136eb37/hipercalorico-probiotica-massa-nitro-ou-mass-monster-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:24:54.045Z",
+      "verification_etag_or_digest": "9c33503eaa249936eafc7247721b7a9ba7903c75778623902b8666b1b136eb37",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
       "source_path": "public/images/reviews/probiotica/monodose-probiotica-sache-ou-pote-capa-v2.webp",
       "local_url": "/images/reviews/probiotica/monodose-probiotica-sache-ou-pote-capa-v2.webp",
       "media_kind": "image",
@@ -172439,6 +172494,116 @@
       "verified_at": "2026-10-29T02:03:56.501Z",
       "verification_etag_or_digest": "6c5f7800ccd8a15aab39aed681f66cd738d0fc98fe1d90ef0f45a1636c8ba4fd",
       "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/probiotica/pre-treino-probiotica-epic-e-bom-capa.webp",
+      "local_url": "/images/reviews/probiotica/pre-treino-probiotica-epic-e-bom-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 72838,
+      "sha256": "a624dcf910f9e40d36dcd8c9cb44771bce090d154da9371371cff50569c0bd77",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "pre-treino-probiotica-epic-e-bom-capa.webp",
+      "storage_filename": "pre-treino-probiotica-epic-e-bom-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/pre-treino-probiotica-epic-e-bom.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/pre-treino-probiotica-epic-e-bom.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/pre-treino-probiotica-epic-e-bom.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/probiotica/pre-treino-probiotica-epic-e-bom-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/pre-treino-probiotica-epic-e-bom.md",
+          "line": 233,
+          "column": 22,
+          "literal": "/images/reviews/probiotica/pre-treino-probiotica-epic-e-bom-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386785,
+          "column": 15,
+          "literal": "/images/reviews/probiotica/pre-treino-probiotica-epic-e-bom-capa.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/a624dcf910f9e40d36dcd8c9cb44771bce090d154da9371371cff50569c0bd77/pre-treino-probiotica-epic-e-bom-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/a624dcf910f9e40d36dcd8c9cb44771bce090d154da9371371cff50569c0bd77/pre-treino-probiotica-epic-e-bom-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:24:54.046Z",
+      "verification_etag_or_digest": "a624dcf910f9e40d36dcd8c9cb44771bce090d154da9371371cff50569c0bd77",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
+      "source_path": "public/images/reviews/probiotica/probiotica-100-pure-beta-alanina-150g.webp",
+      "local_url": "/images/reviews/probiotica/probiotica-100-pure-beta-alanina-150g.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 69816,
+      "sha256": "825a4247c829dad06ec67d01fd3f2c0296712c345a022e90789beb24dacb00bd",
+      "width": 801,
+      "height": 859,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "probiotica-100-pure-beta-alanina-150g.webp",
+      "storage_filename": "probiotica-100-pure-beta-alanina-150g.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/pre-treino-probiotica-epic-e-bom.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/pre-treino-probiotica-epic-e-bom.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/pre-treino-probiotica-epic-e-bom.json",
+          "line": 162,
+          "column": 17,
+          "literal": "/images/reviews/probiotica/probiotica-100-pure-beta-alanina-150g.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/pre-treino-probiotica-epic-e-bom.md",
+          "line": 236,
+          "column": 35,
+          "literal": "/images/reviews/probiotica/probiotica-100-pure-beta-alanina-150g.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386923,
+          "column": 19,
+          "literal": "/images/reviews/probiotica/probiotica-100-pure-beta-alanina-150g.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/825a4247c829dad06ec67d01fd3f2c0296712c345a022e90789beb24dacb00bd/probiotica-100-pure-beta-alanina-150g.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/825a4247c829dad06ec67d01fd3f2c0296712c345a022e90789beb24dacb00bd/probiotica-100-pure-beta-alanina-150g.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:24:54.046Z",
+      "verification_etag_or_digest": "825a4247c829dad06ec67d01fd3f2c0296712c345a022e90789beb24dacb00bd",
+      "verification_status": "verified",
+      "staged": true
     },
     {
       "source_path": "public/images/reviews/probiotica/probiotica-confiavel-capa-discover.webp",
@@ -172939,6 +173104,226 @@
       "verified_at": "2026-11-11T17:10:05.129Z",
       "verification_etag_or_digest": "3d953923b748dc0200d76260d89af1248deec77f3a8644e9ec26ce323fefdd82",
       "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/probiotica/probiotica-epic-300g-tabela-limao.webp",
+      "local_url": "/images/reviews/probiotica/probiotica-epic-300g-tabela-limao.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 89656,
+      "sha256": "43266688b675874177c53e36151aaa698969a029cb82569fe217a0c416a9acc3",
+      "width": 1018,
+      "height": 822,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "probiotica-epic-300g-tabela-limao.webp",
+      "storage_filename": "probiotica-epic-300g-tabela-limao.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/pre-treino-probiotica-epic-e-bom.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/pre-treino-probiotica-epic-e-bom.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/pre-treino-probiotica-epic-e-bom.json",
+          "line": 108,
+          "column": 17,
+          "literal": "/images/reviews/probiotica/probiotica-epic-300g-tabela-limao.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/pre-treino-probiotica-epic-e-bom.md",
+          "line": 235,
+          "column": 29,
+          "literal": "/images/reviews/probiotica/probiotica-epic-300g-tabela-limao.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386869,
+          "column": 19,
+          "literal": "/images/reviews/probiotica/probiotica-epic-300g-tabela-limao.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/43266688b675874177c53e36151aaa698969a029cb82569fe217a0c416a9acc3/probiotica-epic-300g-tabela-limao.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/43266688b675874177c53e36151aaa698969a029cb82569fe217a0c416a9acc3/probiotica-epic-300g-tabela-limao.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:24:54.046Z",
+      "verification_etag_or_digest": "43266688b675874177c53e36151aaa698969a029cb82569fe217a0c416a9acc3",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
+      "source_path": "public/images/reviews/probiotica/probiotica-hipercaloricos-tabelas-nutricionais.webp",
+      "local_url": "/images/reviews/probiotica/probiotica-hipercaloricos-tabelas-nutricionais.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 208680,
+      "sha256": "da721de75e0b60b57c5bb6a2ea5e87ecb1c69950a4942ccffb1a2481405be28f",
+      "width": 1358,
+      "height": 1336,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "probiotica-hipercaloricos-tabelas-nutricionais.webp",
+      "storage_filename": "probiotica-hipercaloricos-tabelas-nutricionais.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hipercalorico-probiotica-massa-nitro-ou-mass-monster.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/hipercalorico-probiotica-massa-nitro-ou-mass-monster.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hipercalorico-probiotica-massa-nitro-ou-mass-monster.json",
+          "line": 167,
+          "column": 17,
+          "literal": "/images/reviews/probiotica/probiotica-hipercaloricos-tabelas-nutricionais.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/hipercalorico-probiotica-massa-nitro-ou-mass-monster.md",
+          "line": 262,
+          "column": 30,
+          "literal": "/images/reviews/probiotica/probiotica-hipercaloricos-tabelas-nutricionais.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386717,
+          "column": 19,
+          "literal": "/images/reviews/probiotica/probiotica-hipercaloricos-tabelas-nutricionais.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/da721de75e0b60b57c5bb6a2ea5e87ecb1c69950a4942ccffb1a2481405be28f/probiotica-hipercaloricos-tabelas-nutricionais.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/da721de75e0b60b57c5bb6a2ea5e87ecb1c69950a4942ccffb1a2481405be28f/probiotica-hipercaloricos-tabelas-nutricionais.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:24:54.046Z",
+      "verification_etag_or_digest": "da721de75e0b60b57c5bb6a2ea5e87ecb1c69950a4942ccffb1a2481405be28f",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
+      "source_path": "public/images/reviews/probiotica/probiotica-mass-monster-3200-morango-verso.webp",
+      "local_url": "/images/reviews/probiotica/probiotica-mass-monster-3200-morango-verso.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 40044,
+      "sha256": "0bc008c9c0ae118d375bebbc3d19675e59605c199f59ee1e2890d10af009ef5f",
+      "width": 624,
+      "height": 256,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "probiotica-mass-monster-3200-morango-verso.webp",
+      "storage_filename": "probiotica-mass-monster-3200-morango-verso.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hipercalorico-probiotica-massa-nitro-ou-mass-monster.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/hipercalorico-probiotica-massa-nitro-ou-mass-monster.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hipercalorico-probiotica-massa-nitro-ou-mass-monster.json",
+          "line": 108,
+          "column": 17,
+          "literal": "/images/reviews/probiotica/probiotica-mass-monster-3200-morango-verso.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/hipercalorico-probiotica-massa-nitro-ou-mass-monster.md",
+          "line": 261,
+          "column": 35,
+          "literal": "/images/reviews/probiotica/probiotica-mass-monster-3200-morango-verso.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386658,
+          "column": 19,
+          "literal": "/images/reviews/probiotica/probiotica-mass-monster-3200-morango-verso.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/0bc008c9c0ae118d375bebbc3d19675e59605c199f59ee1e2890d10af009ef5f/probiotica-mass-monster-3200-morango-verso.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/0bc008c9c0ae118d375bebbc3d19675e59605c199f59ee1e2890d10af009ef5f/probiotica-mass-monster-3200-morango-verso.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:24:54.046Z",
+      "verification_etag_or_digest": "0bc008c9c0ae118d375bebbc3d19675e59605c199f59ee1e2890d10af009ef5f",
+      "verification_status": "verified",
+      "staged": true
+    },
+    {
+      "source_path": "public/images/reviews/probiotica/probiotica-massa-nitro-refil-baunilha.webp",
+      "local_url": "/images/reviews/probiotica/probiotica-massa-nitro-refil-baunilha.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 77972,
+      "sha256": "d91fb751b6e72ad454d1d8a2416577ca181a797f6fdb735792133a9351e54881",
+      "width": 624,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "probiotica-massa-nitro-refil-baunilha.webp",
+      "storage_filename": "probiotica-massa-nitro-refil-baunilha.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/hipercalorico-probiotica-massa-nitro-ou-mass-monster.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/hipercalorico-probiotica-massa-nitro-ou-mass-monster.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/hipercalorico-probiotica-massa-nitro-ou-mass-monster.json",
+          "line": 85,
+          "column": 17,
+          "literal": "/images/reviews/probiotica/probiotica-massa-nitro-refil-baunilha.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/hipercalorico-probiotica-massa-nitro-ou-mass-monster.md",
+          "line": 260,
+          "column": 34,
+          "literal": "/images/reviews/probiotica/probiotica-massa-nitro-refil-baunilha.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386635,
+          "column": 19,
+          "literal": "/images/reviews/probiotica/probiotica-massa-nitro-refil-baunilha.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/d91fb751b6e72ad454d1d8a2416577ca181a797f6fdb735792133a9351e54881/probiotica-massa-nitro-refil-baunilha.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/d91fb751b6e72ad454d1d8a2416577ca181a797f6fdb735792133a9351e54881/probiotica-massa-nitro-refil-baunilha.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:24:54.046Z",
+      "verification_etag_or_digest": "d91fb751b6e72ad454d1d8a2416577ca181a797f6fdb735792133a9351e54881",
+      "verification_status": "verified",
+      "staged": true
     },
     {
       "source_path": "public/images/reviews/probiotica/probiotica-ou-dux-capa-discover.webp",
@@ -173829,6 +174214,61 @@
       "verified_at": "2026-10-29T02:03:56.501Z",
       "verification_etag_or_digest": "aecf8b4678222da763edde74b04a8bd90afec1cf3bb76001604d370241b80a5e",
       "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/probiotica/probiotica-pre-treino-epic-300g-limao.webp",
+      "local_url": "/images/reviews/probiotica/probiotica-pre-treino-epic-300g-limao.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 76142,
+      "sha256": "dbb3dd1e6e817dc3698a4d06581d5ac2f5b5f7e57a10210f5bb51ef57c09a454",
+      "width": 1000,
+      "height": 1054,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "probiotica-pre-treino-epic-300g-limao.webp",
+      "storage_filename": "probiotica-pre-treino-epic-300g-limao.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/pre-treino-probiotica-epic-e-bom.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/pre-treino-probiotica-epic-e-bom.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/pre-treino-probiotica-epic-e-bom.json",
+          "line": 78,
+          "column": 17,
+          "literal": "/images/reviews/probiotica/probiotica-pre-treino-epic-300g-limao.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/pre-treino-probiotica-epic-e-bom.md",
+          "line": 234,
+          "column": 33,
+          "literal": "/images/reviews/probiotica/probiotica-pre-treino-epic-300g-limao.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386839,
+          "column": 19,
+          "literal": "/images/reviews/probiotica/probiotica-pre-treino-epic-300g-limao.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/dbb3dd1e6e817dc3698a4d06581d5ac2f5b5f7e57a10210f5bb51ef57c09a454/probiotica-pre-treino-epic-300g-limao.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/dbb3dd1e6e817dc3698a4d06581d5ac2f5b5f7e57a10210f5bb51ef57c09a454/probiotica-pre-treino-epic-300g-limao.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:24:54.046Z",
+      "verification_etag_or_digest": "dbb3dd1e6e817dc3698a4d06581d5ac2f5b5f7e57a10210f5bb51ef57c09a454",
+      "verification_status": "verified",
+      "staged": true
     },
     {
       "source_path": "public/images/reviews/probiotica/probiotica-reclame-aqui-aba-12-meses.webp",
