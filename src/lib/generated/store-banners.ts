@@ -317,65 +317,6 @@ export const storeBannersData: StoreBanner[] = [
     "verifiedAt": "2026-11-23"
   },
   {
-    "id": "insider-black-99-2026",
-    "affiliate": "insider",
-    "slot": "end",
-    "href": "https://www.insiderstore.com.br/discount/EMCASACOMCECILIA?redirect=/collections/ate-99?utm_source=influmkt&utm_medium=3c994aaa&utm_campaign=EMCASACOMCECILIA&cupom=EMCASACOMCECILIA",
-    "art": {
-      "kind": "bag"
-    },
-    "copy": {
-      "pt": {
-        "headline": "Black 99 na Insider: best sellers por R$ 99",
-        "text": "Campanha da própria Insider. As condições aparecem no site da loja.",
-        "action": "Ver a campanha"
-      }
-    },
-    "source": "Banner da home de insiderstore.com.br (\"BLACK x7, último dia\", best sellers por R$ 99) e /collections/ate-99, lidos no navegador em 01/12/2026; o \"último dia\" vale como fim",
-    "endsAt": "2026-12-01T23:59:59-03:00",
-    "verifiedAt": "2026-12-01"
-  },
-  {
-    "id": "insider-black-friday-2026",
-    "affiliate": "insider",
-    "slot": "top",
-    "href": "https://www.insiderstore.com.br/discount/EMCASACOMCECILIA?redirect=/collections/black-friday-insider?utm_source=influmkt&utm_medium=3c994aaa&utm_campaign=EMCASACOMCECILIA&cupom=EMCASACOMCECILIA",
-    "art": {
-      "kind": "tag",
-      "value": "60%"
-    },
-    "copy": {
-      "pt": {
-        "headline": "Black Week da Insider: até 60% OFF em itens selecionados",
-        "text": "Campanha da própria Insider, com kits de até 40% OFF. O até 60% vale só para itens selecionados; as condições aparecem no site da loja.",
-        "action": "Ver a campanha",
-        "tag": "ATÉ"
-      }
-    },
-    "source": "Banner da home de insiderstore.com.br (\"BLACK x7, último dia\": até 60% OFF, kits até 40% OFF, frete grátis e brindes cumulativos) e /collections/black-friday-insider, lidos no navegador em 01/12/2026; o \"último dia\" vale como fim",
-    "endsAt": "2026-12-01T23:59:59-03:00",
-    "verifiedAt": "2026-12-01"
-  },
-  {
-    "id": "insider-compre-e-ganhe-2026",
-    "affiliate": "insider",
-    "slot": "mid",
-    "href": "https://www.insiderstore.com.br/discount/EMCASACOMCECILIA?redirect=/collections/compre-e-ganhe?utm_source=influmkt&utm_medium=3c994aaa&utm_campaign=EMCASACOMCECILIA&cupom=EMCASACOMCECILIA",
-    "art": {
-      "kind": "bag"
-    },
-    "copy": {
-      "pt": {
-        "headline": "Compre e Ganhe na Insider: um best-seller e outra peça de presente",
-        "text": "Campanha da própria Insider, nos kits da coleção Compre e Ganhe. As condições aparecem no site da loja.",
-        "action": "Ver os kits"
-      }
-    },
-    "source": "Banner da home de insiderstore.com.br (\"BLACK x7, último dia\", compre e ganhe) e /collections/compre-e-ganhe, lidos no navegador em 01/12/2026; o \"último dia\" vale como fim",
-    "endsAt": "2026-12-01T23:59:59-03:00",
-    "verifiedAt": "2026-12-01"
-  },
-  {
     "id": "letseatit-black-friday-2026",
     "affiliate": "letseatit",
     "slot": "top",
@@ -697,27 +638,6 @@ export const storeBannersData: StoreBanner[] = [
       }
     },
     "source": "Banner da home de simpleorganic.com.br (\"Clean Friday chegou! Tudo com até 70% OFF\"), lido no navegador em 01/12/2026, sem data de fim",
-    "verifiedAt": "2026-12-01"
-  },
-  {
-    "id": "skelt-progressivo-2411",
-    "affiliate": "skelt",
-    "slot": "top",
-    "href": "https://www.skelt.com.br/?utm_source=creators&utm_medium=SKEMCASACOMCECILIA&utm_campaign=inbazz",
-    "art": {
-      "kind": "tag",
-      "value": "25%"
-    },
-    "copy": {
-      "pt": {
-        "headline": "Skelt: 20% OFF em duos e 25% OFF em kits",
-        "text": "Campanha da própria Skelt, com mais 10% OFF no Pix. As condições aparecem no site da loja.",
-        "action": "Ver a campanha",
-        "tag": "ATÉ"
-      }
-    },
-    "source": "Faixa do topo de skelt.com.br (\"20% OFF em duos e 25% OFF em Kits\", \"+10% OFF no Pix\") e cronômetro \"Últimas horas de desconto!\", que termina à meia-noite de 01/12 e não reinicia a cada visita, lidos no navegador em 01/12/2026",
-    "endsAt": "2026-12-01T23:59:59-03:00",
     "verifiedAt": "2026-12-01"
   },
   {
