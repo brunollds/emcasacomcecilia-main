@@ -389392,6 +389392,13 @@ const reviewsChunk3: unknown[] = [
               "BAWEMCASACOMCECILIA"
             ]
           ]
+        },
+        "image": {
+          "src": "/images/reviews/presentes/presente-de-natal-para-namorado-ou-marido-garrafa-urban.webp",
+          "alt": "Garrafa térmica Urban da Gocase, preta, segurada pela alça.",
+          "caption": "Garrafa térmica Urban, da Gocase. Imagem: Gocase.",
+          "objectFit": "contain",
+          "aspectRatio": 0.691
         }
       },
       {
@@ -389464,6 +389471,13 @@ const reviewsChunk3: unknown[] = [
               ]
             }
           ]
+        },
+        "image": {
+          "src": "/images/reviews/presentes/presente-de-natal-para-namorado-ou-marido-camiseta-baw.webp",
+          "alt": "Camiseta off-white da BAW vestida por uma modelo, de frente.",
+          "caption": "Camiseta da BAW. Imagem: BAW.",
+          "objectFit": "contain",
+          "aspectRatio": 0.4738
         }
       },
       {
@@ -389675,7 +389689,30 @@ const reviewsChunk3: unknown[] = [
               "Até R$ 400"
             ]
           ]
-        }
+        },
+        "images": [
+          {
+            "src": "/images/reviews/presentes/presente-de-natal-para-crianca-de-1-a-3-anos-aramado-foguete.webp",
+            "alt": "Brinquedo Aramado Foguete da Cola e Decora, de madeira, com arames e contas coloridas.",
+            "caption": "Aramado Foguete: a ficha indica 12 meses ou mais. Imagem: Cola e Decora.",
+            "objectFit": "contain",
+            "aspectRatio": 1
+          },
+          {
+            "src": "/images/reviews/presentes/presente-de-natal-para-crianca-de-1-a-3-anos-floresta-aramada.webp",
+            "alt": "Brinquedo Floresta Aramada da Cola e Decora, de madeira, com arames, contas e bichinhos.",
+            "caption": "Floresta Aramada: a ficha indica 12 meses. Imagem: Cola e Decora.",
+            "objectFit": "contain",
+            "aspectRatio": 1.1099
+          },
+          {
+            "src": "/images/reviews/presentes/presente-de-natal-para-crianca-de-1-a-3-anos-super-cafeteria.webp",
+            "alt": "Brinquedo Super Cafeteria da Cola e Decora, cafeteira de madeira com xícara e cardápio.",
+            "caption": "Super Cafeteria: a ficha indica 3 anos. Imagem: Cola e Decora.",
+            "objectFit": "contain",
+            "aspectRatio": 1.1779
+          }
+        ]
       },
       {
         "heading": "Sem idade na ficha",
@@ -389908,7 +389945,14 @@ const reviewsChunk3: unknown[] = [
             "sponsored": true,
             "store": "i-wanna-sleep"
           }
-        ]
+        ],
+        "image": {
+          "src": "/images/reviews/presentes/presente-de-natal-para-avo-e-pais-idosos-coluna-relax.webp",
+          "alt": "Travesseiro Coluna Relax da I Wanna Sleep com as medidas: 60 por 35 cm, 11 cm na parte mais alta e 7 cm na mais baixa.",
+          "caption": "Coluna Relax, com as medidas que a loja publica. Imagem: I Wanna Sleep.",
+          "objectFit": "contain",
+          "aspectRatio": 1.2094
+        }
       },
       {
         "heading": "Até R$ 500",
@@ -389982,7 +390026,14 @@ const reviewsChunk3: unknown[] = [
             "sponsored": true,
             "store": "dolce-gusto"
           }
-        ]
+        ],
+        "image": {
+          "src": "/images/reviews/presentes/presente-de-natal-para-avo-e-pais-idosos-cobertor-cozy.webp",
+          "alt": "Mulher sorrindo na cama abraçada ao cobertor Cozy da I Wanna Sleep.",
+          "caption": "Cobertor Cozy, da I Wanna Sleep. Imagem: I Wanna Sleep.",
+          "objectFit": "contain",
+          "aspectRatio": 1
+        }
       },
       {
         "heading": "Acima de R$ 600",
@@ -390265,6 +390316,13 @@ const reviewsChunk3: unknown[] = [
               "R$ 65,80"
             ]
           ]
+        },
+        "image": {
+          "src": "/images/reviews/presentes/presente-de-natal-para-adolescente-kit-ameixa-lip-case.webp",
+          "alt": "Kit Ameixa da Pink Cheeks: Ultra Balm com cor e o Lip Case laranja com chaveiro.",
+          "caption": "Kit Ameixa com Lip Case. Imagem: Pink Cheeks.",
+          "objectFit": "contain",
+          "aspectRatio": 1.1292
         }
       },
       {
@@ -390291,6 +390349,13 @@ const reviewsChunk3: unknown[] = [
               "R$ 129,90"
             ]
           ]
+        },
+        "image": {
+          "src": "/images/reviews/presentes/presente-de-natal-para-adolescente-pink-stick.webp",
+          "alt": "Pink Stick da Pink Cheeks, protetor solar em bastão FPS 90, com a textura ao lado.",
+          "caption": "Pink Stick, da Pink Cheeks. Imagem: Pink Cheeks.",
+          "objectFit": "contain",
+          "aspectRatio": 0.5411
         }
       },
       {

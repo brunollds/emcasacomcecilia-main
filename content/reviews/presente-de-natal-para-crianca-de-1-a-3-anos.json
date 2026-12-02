@@ -47,17 +47,85 @@
           "Faixa"
         ],
         "rows": [
-          ["Aramado Foguete", "12 meses ou mais", "R$ 229,90", "Até R$ 250"],
-          ["Mesa Musical", "12 meses", "R$ 399,90", "Até R$ 400"],
-          ["Floresta Aramada", "12 meses", "R$ 399,90", "Até R$ 400"],
-          ["Vilarejo", "18 meses", "R$ 199,90", "Até R$ 200"],
-          ["Cidadela", "18 meses", "R$ 399,90", "Até R$ 400"],
-          ["Carretinha de Encaixe", "Acima de 3 anos", "R$ 249,90", "Até R$ 250"],
-          ["Kit Batedeira", "3 anos", "R$ 299,90", "Até R$ 300"],
-          ["Caixa Registradora", "3 anos", "R$ 399,90", "Até R$ 400"],
-          ["Super Cafeteria", "3 anos", "R$ 399,90", "Até R$ 400"]
+          [
+            "Aramado Foguete",
+            "12 meses ou mais",
+            "R$ 229,90",
+            "Até R$ 250"
+          ],
+          [
+            "Mesa Musical",
+            "12 meses",
+            "R$ 399,90",
+            "Até R$ 400"
+          ],
+          [
+            "Floresta Aramada",
+            "12 meses",
+            "R$ 399,90",
+            "Até R$ 400"
+          ],
+          [
+            "Vilarejo",
+            "18 meses",
+            "R$ 199,90",
+            "Até R$ 200"
+          ],
+          [
+            "Cidadela",
+            "18 meses",
+            "R$ 399,90",
+            "Até R$ 400"
+          ],
+          [
+            "Carretinha de Encaixe",
+            "Acima de 3 anos",
+            "R$ 249,90",
+            "Até R$ 250"
+          ],
+          [
+            "Kit Batedeira",
+            "3 anos",
+            "R$ 299,90",
+            "Até R$ 300"
+          ],
+          [
+            "Caixa Registradora",
+            "3 anos",
+            "R$ 399,90",
+            "Até R$ 400"
+          ],
+          [
+            "Super Cafeteria",
+            "3 anos",
+            "R$ 399,90",
+            "Até R$ 400"
+          ]
         ]
-      }
+      },
+      "images": [
+        {
+          "src": "/images/reviews/presentes/presente-de-natal-para-crianca-de-1-a-3-anos-aramado-foguete.webp",
+          "alt": "Brinquedo Aramado Foguete da Cola e Decora, de madeira, com arames e contas coloridas.",
+          "caption": "Aramado Foguete: a ficha indica 12 meses ou mais. Imagem: Cola e Decora.",
+          "objectFit": "contain",
+          "aspectRatio": 1.0
+        },
+        {
+          "src": "/images/reviews/presentes/presente-de-natal-para-crianca-de-1-a-3-anos-floresta-aramada.webp",
+          "alt": "Brinquedo Floresta Aramada da Cola e Decora, de madeira, com arames, contas e bichinhos.",
+          "caption": "Floresta Aramada: a ficha indica 12 meses. Imagem: Cola e Decora.",
+          "objectFit": "contain",
+          "aspectRatio": 1.1099
+        },
+        {
+          "src": "/images/reviews/presentes/presente-de-natal-para-crianca-de-1-a-3-anos-super-cafeteria.webp",
+          "alt": "Brinquedo Super Cafeteria da Cola e Decora, cafeteira de madeira com xícara e cardápio.",
+          "caption": "Super Cafeteria: a ficha indica 3 anos. Imagem: Cola e Decora.",
+          "objectFit": "contain",
+          "aspectRatio": 1.1779
+        }
+      ]
     },
     {
       "heading": "Sem idade na ficha",
@@ -72,20 +140,76 @@
           "Faixa"
         ],
         "rows": [
-          ["Carrinho Jacaré", "R$ 89,90", "Até R$ 150"],
-          ["Carrinho Dinossauro", "R$ 89,90", "Até R$ 150"],
-          ["Alfabeto de Encaixe", "R$ 119,90", "Até R$ 150"],
-          ["Alfabeto Crocodilo", "R$ 119,90", "Até R$ 150"],
-          ["Cavalo", "R$ 129,90", "Até R$ 150"],
-          ["Linha Cortando", "R$ 149,90", "Até R$ 150"],
-          ["Chocalho de Ursinho", "R$ 169,90", "Até R$ 200"],
-          ["Bichos de puxar", "R$ 199,90", "Até R$ 200"],
-          ["Temperos e Saladas", "R$ 229,90", "Até R$ 250"],
-          ["Frutas Diversas", "R$ 229,90", "Até R$ 250"],
-          ["Minha Horta", "R$ 259,90", "Até R$ 300"],
-          ["Kit Feirinha", "R$ 259,90", "Até R$ 300"],
-          ["Kit Pizzaiolo", "R$ 299,90", "Até R$ 300"],
-          ["Bolo de Aniversário", "R$ 299,90", "Até R$ 300"]
+          [
+            "Carrinho Jacaré",
+            "R$ 89,90",
+            "Até R$ 150"
+          ],
+          [
+            "Carrinho Dinossauro",
+            "R$ 89,90",
+            "Até R$ 150"
+          ],
+          [
+            "Alfabeto de Encaixe",
+            "R$ 119,90",
+            "Até R$ 150"
+          ],
+          [
+            "Alfabeto Crocodilo",
+            "R$ 119,90",
+            "Até R$ 150"
+          ],
+          [
+            "Cavalo",
+            "R$ 129,90",
+            "Até R$ 150"
+          ],
+          [
+            "Linha Cortando",
+            "R$ 149,90",
+            "Até R$ 150"
+          ],
+          [
+            "Chocalho de Ursinho",
+            "R$ 169,90",
+            "Até R$ 200"
+          ],
+          [
+            "Bichos de puxar",
+            "R$ 199,90",
+            "Até R$ 200"
+          ],
+          [
+            "Temperos e Saladas",
+            "R$ 229,90",
+            "Até R$ 250"
+          ],
+          [
+            "Frutas Diversas",
+            "R$ 229,90",
+            "Até R$ 250"
+          ],
+          [
+            "Minha Horta",
+            "R$ 259,90",
+            "Até R$ 300"
+          ],
+          [
+            "Kit Feirinha",
+            "R$ 259,90",
+            "Até R$ 300"
+          ],
+          [
+            "Kit Pizzaiolo",
+            "R$ 299,90",
+            "Até R$ 300"
+          ],
+          [
+            "Bolo de Aniversário",
+            "R$ 299,90",
+            "Até R$ 300"
+          ]
         ]
       }
     },

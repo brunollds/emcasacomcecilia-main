@@ -11,9 +11,9 @@ reviewKind: "guia"
 type: "Guia de Presentes"
 anexo_tipo: "nenhum"
 pauta_id: "NT10"
-status: "em-conformacao-json"
+status: "pronto-para-deploy"
 responsavel: "Job-1"
-proxima_acao: "releitura-precos-0112"
+proxima_acao: "deploy-com-go-do-bruno"
 bloqueado_por: null
 score_autoridade: 45
 score_conversao: 55
@@ -158,3 +158,7 @@ Lote `docs/auditoria-capas/lote-20261130-natal-nt8-nt11/` (local, não versionad
 - Capa: `out/presente-de-natal-para-avo-e-pais-idosos-capa.webp` → `/images/reviews/presentes/presente-de-natal-para-avo-e-pais-idosos-hero-pt-v1.webp` (1600×900, sha256 `eb45a7954864…`). Chamada: Presente de / Natal para / avó e pais / idosos / travesseiro, cobertor / e máquina de café. Alt: Cobertor Igloo da I Wanna Sleep em uso e a máquina Mini Me 2.0 da Dolce Gusto cercada de cápsulas, ao lado do painel verde com o título do guia.
 - Corpo (Até R$ 300): `/images/reviews/presentes/presente-de-natal-para-avo-e-pais-idosos-coluna-relax.webp` (1080×893). Alt: Travesseiro Coluna Relax da I Wanna Sleep com as medidas: 60 por 35 cm, 11 cm na parte mais alta e 7 cm na mais baixa. Legenda: Coluna Relax, com as medidas que a loja publica.
 - Corpo (Até R$ 600): `/images/reviews/presentes/presente-de-natal-para-avo-e-pais-idosos-cobertor-cozy.webp` (713×713). Alt: Mulher sorrindo na cama abraçada ao cobertor Cozy da I Wanna Sleep. Legenda: Cobertor Cozy, da I Wanna Sleep.
+
+## Jobs 4 e 5 (02/12/2026)
+
+Imagens: capa e corpo do lote `lote-20261130-natal-nt8-nt11` (hash conferido) copiadas para `public/`, no `data/media-manifest.json` (só inserções), no CDN por FTPS, verificadas por HTTPS e no mapa de entrega. As imagens do corpo entraram no JSON nas seções da nota, com `aspectRatio` do lote e crédito da loja na legenda ("Imagem: <loja>."). Códigos conferidos contra `couponsData.ts` (testados entre 11 e 25/11 nas páginas de cupom); o teste no carrinho não bloqueia a publicação. Gates: `build-index`, `typecheck`, `validate:content` (sem erro), `test-delivery-integration`, `phase5-export --check`, `npm run build` e `test-review-delivery-html` passaram. Pronto para deploy, com GO do Bruno.

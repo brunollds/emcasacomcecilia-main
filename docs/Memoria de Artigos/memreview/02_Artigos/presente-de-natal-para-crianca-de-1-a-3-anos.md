@@ -11,9 +11,9 @@ reviewKind: "guia"
 type: "Guia de Presentes"
 anexo_tipo: "sem-anexo"
 pauta_id: "NT9"
-status: "em-conformacao-json"
+status: "pronto-para-deploy"
 responsavel: "Job-1"
-proxima_acao: "releitura-precos-0112"
+proxima_acao: "deploy-com-go-do-bruno"
 bloqueado_por: null
 score_autoridade: 40
 score_conversao: 64
@@ -175,3 +175,7 @@ Lote `docs/auditoria-capas/lote-20261130-natal-nt8-nt11/` (local, não versionad
 - Corpo (Por idade): `/images/reviews/presentes/presente-de-natal-para-crianca-de-1-a-3-anos-aramado-foguete.webp` (1000×1000). Alt: Brinquedo Aramado Foguete da Cola e Decora, de madeira, com arames e contas coloridas. Legenda: Aramado Foguete: a ficha indica 12 meses ou mais.
 - Corpo (Por idade): `/images/reviews/presentes/presente-de-natal-para-crianca-de-1-a-3-anos-floresta-aramada.webp` (1000×901). Alt: Brinquedo Floresta Aramada da Cola e Decora, de madeira, com arames, contas e bichinhos. Legenda: Floresta Aramada: a ficha indica 12 meses.
 - Corpo (Por idade): `/images/reviews/presentes/presente-de-natal-para-crianca-de-1-a-3-anos-super-cafeteria.webp` (1000×849). Alt: Brinquedo Super Cafeteria da Cola e Decora, cafeteira de madeira com xícara e cardápio. Legenda: Super Cafeteria: a ficha indica 3 anos.
+
+## Jobs 4 e 5 (02/12/2026)
+
+Imagens: capa e corpo do lote `lote-20261130-natal-nt8-nt11` (hash conferido) copiadas para `public/`, no `data/media-manifest.json` (só inserções), no CDN por FTPS, verificadas por HTTPS e no mapa de entrega. As imagens do corpo entraram no JSON nas seções da nota, com `aspectRatio` do lote e crédito da loja na legenda ("Imagem: <loja>."). Códigos conferidos contra `couponsData.ts` (testados entre 11 e 25/11 nas páginas de cupom); o teste no carrinho não bloqueia a publicação. Gates: `build-index`, `typecheck`, `validate:content` (sem erro), `test-delivery-integration`, `phase5-export --check`, `npm run build` e `test-review-delivery-html` passaram. Pronto para deploy, com GO do Bruno.

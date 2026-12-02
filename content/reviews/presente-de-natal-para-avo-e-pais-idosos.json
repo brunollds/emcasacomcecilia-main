@@ -76,7 +76,14 @@
           "sponsored": true,
           "store": "i-wanna-sleep"
         }
-      ]
+      ],
+      "image": {
+        "src": "/images/reviews/presentes/presente-de-natal-para-avo-e-pais-idosos-coluna-relax.webp",
+        "alt": "Travesseiro Coluna Relax da I Wanna Sleep com as medidas: 60 por 35 cm, 11 cm na parte mais alta e 7 cm na mais baixa.",
+        "caption": "Coluna Relax, com as medidas que a loja publica. Imagem: I Wanna Sleep.",
+        "objectFit": "contain",
+        "aspectRatio": 1.2094
+      }
     },
     {
       "heading": "Até R$ 500",
@@ -150,7 +157,14 @@
           "sponsored": true,
           "store": "dolce-gusto"
         }
-      ]
+      ],
+      "image": {
+        "src": "/images/reviews/presentes/presente-de-natal-para-avo-e-pais-idosos-cobertor-cozy.webp",
+        "alt": "Mulher sorrindo na cama abraçada ao cobertor Cozy da I Wanna Sleep.",
+        "caption": "Cobertor Cozy, da I Wanna Sleep. Imagem: I Wanna Sleep.",
+        "objectFit": "contain",
+        "aspectRatio": 1.0
+      }
     },
     {
       "heading": "Acima de R$ 600",
