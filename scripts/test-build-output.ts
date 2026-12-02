@@ -22,7 +22,8 @@ import { cardDecorAt, couponCardDecorAt } from '../src/components/ui/cardDecor';
 import { brandLinks, socialMedias } from '../src/lib/brandLinks';
 import { CECILIA_FULL_NAME } from '../src/lib/ceciliaCredentials';
 import { generateSectionIds, inferReviewKind, type EditorialNoteData, type Recommendation } from '../src/lib/content';
-import { getReviewCanonicalPathname } from '../src/lib/content/review-i18n';
+import { getReviewCanonicalPathname, resolveReviewLocale } from '../src/lib/content/review-i18n';
+import { getReviewDocumentTitle, getReviewSeoTitle } from '../src/lib/reviewDocumentTitle';
 import { getArticleStoreBlock, getArticleStoreBlocks, type ArticleLimitedCode, type ArticleStoreBlock } from '../src/lib/articleStore';
 import { getPendingCodeSeasonNotice, storeTakesCodeSeasonNotice, type CodeSeasonNotice } from '../src/lib/codeSeasonNotice';
 import { getReviewStoreSlugs, getSingleStoreSlug, isMultiStoreReview } from '../src/lib/reviewStores';
@@ -2575,6 +2576,20 @@ for (const review of publishedReviews) {
   assert.deepEqual(limitedCodeLineProblems(bodyOf(html), html, own, ALL_LIMITED_CODES), [], `${pagePath}: faixa do código com prazo (fora do sitemap)`);
   if (own.length > 0) limitedCodeArticles++;
 }
+// O <title> de todo artigo publicado, no sitemap ou fora dele, é o da regra: o título de busca, com o nome do site só
+// quando o conjunto cabe em 590 px (src/lib/reviewDocumentTitle.ts).
+let titlesWithBrand = 0;
+for (const review of publishedReviews) {
+  const pagePath = getReviewCanonicalPathname(review);
+  const file = builtFile(new URL(pagePath, SITE_URL).href);
+  assert.ok(file, `${pagePath}: artigo publicado sem página no build`);
+  const shown = decodeHtml(headOf(read(file)).match(/<title>([^<]*)<\/title>/)?.[1] ?? '');
+  const seoTitle = getReviewSeoTitle(review);
+  const expected = getReviewDocumentTitle(seoTitle, resolveReviewLocale(review.locale));
+  assert.equal(shown, expected, `${pagePath}: <title> fora da regra do nome do site`);
+  if (expected !== seoTitle) titlesWithBrand++;
+}
+assert.ok(titlesWithBrand > 0, 'nenhum artigo com o nome do site no <title>: a conferência passaria à toa');
 // Sem nenhum artigo com nota, a conferência da nota editorial passaria à toa.
 assert.ok(notedArticles > 0, 'nenhum artigo com nota editorial');
 assert.ok(faqArticles > 0, 'nenhum artigo com FAQ');
