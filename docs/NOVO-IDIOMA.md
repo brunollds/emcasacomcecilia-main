@@ -16,10 +16,14 @@ enquanto faltar qualquer uma dessas peças, então o trabalho fica num branch de
   data ou número usa `getIntlLocale(locale)`, nunca o `htmlLang`.
 - Rotas estáticas: `src/app/(<chave>)/layout.tsx` e `src/app/(<chave>)/<chave>/coupons/yesstyle/page.tsx`, copiadas
   de um idioma existente.
-- O `script` decide o sufixo da marca no `<title>` dos artigos (`src/lib/reviewDocumentTitle.ts`): só o idioma com
-  `script: 'latin'` ganha ` - Em Casa com Cecília` no título curto. O campo é obrigatório, então o idioma novo não
-  compila sem ele, e o `test:review-i18n` confere a regra em todo idioma de `LOCALES`. As medidas do `seoTitle` por
-  escrita estão na seção 3 do `docs/CONTRATO-ARTIGO-AFILIADO.md`.
+- O `script` decide o nome do site no `<title>` dos artigos (`src/lib/reviewDocumentTitle.ts`): só no idioma com
+  `script: 'latin'` o título ganha ` - Em Casa com Cecília`, e só quando cabe com ele em 590 px no resultado do Google.
+  O campo é obrigatório, então o idioma novo não compila sem ele, e o `test:review-i18n` confere a regra em todo idioma
+  de `LOCALES`. As medidas do `seoTitle` por escrita estão na seção 3 do `docs/CONTRATO-ARTIGO-AFILIADO.md`.
+- Idioma novo de alfabeto latino (turco, polonês): a largura do título vem da tabela de `src/lib/googleTitleWidth.ts`,
+  e letra fora dela conta 22 px, quase o dobro de uma letra comum. Sem as letras novas, o título pode perder o nome do
+  site ou passar de 600 px sem estar largo. Antes de publicar no idioma, medir as letras novas pelo método do
+  comentário do módulo e acrescentá-las à tabela; o `npm run title:width` avisa quais faltam.
 
 ## 2. Fonte
 

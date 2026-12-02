@@ -84,7 +84,7 @@ Se o artigo é instrucional — slug terminando em `como-usar`, por exemplo — 
 abrir com `Cupom <Marca> <CÓDIGO>`, que é o mesmo início da página de cupom. As duas URLs
 disputam a mesma intenção e dividem sinal.
 
-Use `seoTitle` (`src/lib/content/types.ts:384`) para recuar **só o título da SERP**;
+Use `seoTitle` (`src/lib/content/types.ts:521`) para recuar **só o título da SERP**;
 `ReviewPageContainer` faz `seoTitle || title` na metadata, e o H1 continua vindo de `title`.
 Um campo, sem tocar em slug nem em cabeçalho visível.
 
@@ -96,35 +96,30 @@ de cupom estiver a até ~3 posições dele.
 O `seoTitle` abre pelo código, que é o que a pessoa precisa ler no resultado mesmo sem clicar:
 `Use <CÓDIGO> na 1ª compra da <Marca>`. O percentual entra depois do código quando cabe
 (`Use CECILIA15: 10% OFF na 1ª compra da BOLD Snacks`), e o `Use ` sai quando o código é longo
-(`MAX10EMCASACOMCECILIA na 1ª compra da Max Titanium`).
+(`MAX10EMCASACOMCECILIA na 1ª compra da Max Titanium`, 595 px: passa no build e fica 5 px acima
+da régua, e mostra o peso de um código longo em maiúsculas).
 
-Duas medidas:
-
-- **43 caracteres ou mais, obrigatório nos idiomas de alfabeto latino.** Com 42 ou menos, o
-  `getReviewDocumentTitle` (`src/lib/reviewDocumentTitle.ts`) anexa ` - Em Casa com Cecília` ao
-  `<title>`, e o título estoura a largura.
-- **Cerca de 50 caracteres em português, como referência.** O Google corta o título pelo espaço
-  que tem no resultado (por volta de 600 px em Google Sans 22 px), não por número de caracteres,
-  e pode montar o título com outras fontes da página, o H1 inclusive. Com código longo em
-  maiúsculas, 50 caracteres já chegam perto desse espaço. Título com código curto pode passar:
-  o de primeira compra da YesStyle tem 53. O que não pode é o código ficar no trecho cortado.
+Uma medida só: **até 590 px**, conferida com `npm run title:width -- "<título>"`. O Google corta o
+título pela largura que ele ocupa no resultado (Google Sans 22 px), e não pelo número de
+caracteres, e pode montar o título com outras fontes da página, o H1 inclusive. O nome do site
+entra sozinho no `<title>` quando o título com ele cabe em 590 px (`getReviewDocumentTitle`, em
+`src/lib/reviewDocumentTitle.ts`): quem escreve confere só a largura do próprio título. O que
+não pode é o código ficar no trecho cortado.
 
 Só o `seoTitle` muda: `title` (H1), slug, datas e `metaDescription` ficam como estão. O guia
 de aplicação (`como-usar`) continua com "Como usar…", pela regra acima.
 
 ### Fora do português
 
-A referência de 50 caracteres vale para o português, em que o código costuma ser longo e em
-maiúsculas. Nas famílias em outros idiomas, o que manda é o código na abertura: se o resultado
-cortar, o corte come o fim do título, e o código continua à vista. As faixas abaixo são as que
-a série de primeira compra usou, e servem de referência para as próximas:
+Nas famílias em outros idiomas, o que manda é o código na abertura: se o resultado cortar, o
+corte come o fim do título, e o código continua à vista.
 
-- **en, es, fr, de e it:** de 43 a 57 caracteres.
+- **en, es, fr, de e it:** a mesma medida do português, até 590 px com o `npm run title:width`.
 - **ko, ja, zh-hant e zh-hans:** de 18 a 28 caracteres. Ideograma e hangul ocupam o dobro da
-  largura de uma letra latina, e o título curto não ganha o sufixo da marca nesses idiomas.
+  largura de uma letra latina, e nesses idiomas o título nunca ganha o nome do site.
   Título com muito texto latino (o código, o nome da loja) pode passar de 28: o da YesStyle em
   coreano tem 36, com 9 em hangul.
-- **ar:** até 52 caracteres, também sem o sufixo.
+- **ar:** até 52 caracteres, também sem o nome do site.
 
 O CECILIA010 da YesStyle e o 4CW5Y da SHEIN não são cupons: nenhuma palavra de cupom ou de
 desconto fica colada neles no título, em nenhum idioma. A palavra só aparece longe do código,
