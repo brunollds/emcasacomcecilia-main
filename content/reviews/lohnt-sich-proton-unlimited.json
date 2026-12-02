@@ -19,7 +19,7 @@
   "metaDescription": "Lohnt sich Proton Unlimited? Was enthalten ist, warum Proton zwei Plus-Tarife nicht in einem Konto zulässt und was das Paket bei der Verlängerung kostet.",
   "publishedAt": "27. November 2026",
   "publishedAtISO": "2026-11-27",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-01",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -31,7 +31,7 @@
     {
       "heading": "Kurzantwort",
       "paragraphs": [
-        "Ja, wenn Sie bezahlte E-Mail und bezahltes VPN im selben Konto wollen oder drei Proton-Dienste und mehr: Proton erlaubt nicht zwei Plus-Tarife in einem Konto, und Unlimited ist der Weg. Für nur das VPN, nur die E-Mail oder VPN mit Passwörtern gibt es einen günstigeren Tarif. Die Verlängerung liegt deutlich über dem ersten Jahr."
+        "Ja, wenn Sie bezahlte E-Mail und bezahltes VPN im selben Konto wollen oder drei Proton-Dienste und mehr: Proton erlaubt nicht zwei Plus-Tarife in einem Konto, und Unlimited ist der Weg. Für nur das VPN, nur die E-Mail oder VPN mit Passwörtern gibt es einen günstigeren Tarif. Das Jahresabo kostet auf der öffentlichen Seite 119,88 $ und verlängert sich zum selben Betrag."
       ]
     },
     {
@@ -109,11 +109,11 @@
       "heading": "Die Rechnung: ein Plus-Tarif, das Paket VPN und Pass oder Unlimited",
       "paragraphs": [
         "Vor der Rechnung die Regel: Proton erlaubt nicht zwei Plus-Tarife im selben Konto. Das Hilfecenter von Proton VPN nennt das Beispiel VPN Plus mit Mail Plus und verweist auf Unlimited für alle, die die bezahlten Funktionen mehrerer Dienste wollen. In einem einzigen Konto fällt die Wahl zwischen einem Plus, dem Paket VPN x Pass Plus von der Angebotsseite und Unlimited.",
-        "Die Preise unten stammen von den Seiten von Proton, in US-Dollar, mit dem Black-Friday-Preis des ersten Jahres und dem Verlängerungsbetrag daneben. Jeder Tarif wird für den gesamten Zeitraum auf einmal abgerechnet, und der Rabatt wird auf den Monatspreis berechnet.",
-        "Bei der Abfrage am 29.11.2026 zeigte die Währungsauswahl auf Protons öffentlichen Seiten die öffentlichen Tarife auch in Euro und Schweizer Franken mit denselben Listenbeträgen wie in US-Dollar (etwa 77,88 € bzw. CHF 77.88 im ersten Jahr von Unlimited und 119,88 € bzw. CHF 119.88 bei der jährlichen Verlängerung); der 2-Jahres-Preis für VPN Plus auf der Partnerseite wurde nur in US-Dollar und Real gelesen."
+        "Die Preise unten stammen von den öffentlichen Seiten von Proton, in US-Dollar, abgelesen am 01.12.2026, mit dem Verlängerungsbetrag daneben. Jeder Tarif wird für den gesamten Zeitraum auf einmal abgerechnet.",
+        "Bei der Abfrage am 01.12.2026 zeigte die Währungsauswahl auf Protons öffentlichen Seiten die Tarife auch in Euro und Schweizer Franken mit denselben Beträgen wie in US-Dollar (etwa 119,88 € bzw. CHF 119.88 für Unlimited im Jahr, im ersten Jahr wie bei der Verlängerung)."
       ],
       "comparisonTable": {
-        "caption": "Preise vom 27.11.2026, Black Friday, mit der Verlängerung daneben. Summen von Einzeltarifen sind unsere Rechnung und setzen getrennte Konten voraus.",
+        "caption": "Öffentliche Preise, abgelesen am 01.12.2026, in US-Dollar, mit der Verlängerung daneben. Summen von Einzeltarifen sind unsere Rechnung und setzen getrennte Konten voraus.",
         "headers": [
           "Was Sie abonnieren",
           "Erster Zeitraum",
@@ -122,54 +122,49 @@
         "rows": [
           [
             "Nur Pass Plus (1 Jahr)",
-            "23,88 $",
+            "35,88 $",
             "35,88 $"
           ],
           [
             "Nur Mail Plus oder nur Drive Plus (1 Jahr)",
-            "29,88 $",
+            "47,88 $",
             "47,88 $"
           ],
           [
             "Nur VPN Plus (1 Jahr)",
-            "35,88 $",
+            "53,88 $",
             "83,88 $"
           ],
           [
-            "Paket VPN x Pass Plus (24 Monate, Angebotsseite)",
-            "119,76 $ für die 24 Monate",
-            "107,88 $"
-          ],
-          [
             "VPN Plus + Mail Plus, in getrennten Konten",
-            "65,76 $",
+            "101,76 $",
             "131,76 $"
           ],
           [
             "Mail Plus + Drive Plus + Pass Plus, in getrennten Konten",
-            "83,64 $",
+            "131,64 $",
             "131,64 $"
           ],
           [
             "Alle vier Einzeltarife, in getrennten Konten",
-            "119,52 $",
+            "185,52 $",
             "215,52 $"
           ],
           [
             "Proton Unlimited (1 Jahr)",
-            "77,88 $",
+            "119,88 $",
             "119,88 $"
           ]
         ]
       },
       "postParagraphs": [
-        "Ein einzelner Dienst ist immer günstiger als Unlimited, im ersten Jahr und bei der Verlängerung. Für VPN und Passwörter verkauft Proton das Paket VPN x Pass Plus: Auf der Angebotsseite verlängert es sich für 107,88 $ im Jahr, unter der Verlängerung von Unlimited. Über 24 Monate kostet das Paket 119,76 $ und Unlimited mit 2 Jahren 191,76 $. Für bezahlte E-Mail zusammen mit dem VPN ist der Einzeltarif im selben Konto Unlimited.",
-        "Mit zwei Diensten in getrennten Konten kosten VPN Plus und Mail Plus im ersten Jahr weniger als Unlimited und bei der Verlängerung mehr. Die Zeilen mit zwei, drei und vier Einzeldiensten sind unsere eigenen Summen und gibt es nur mit getrennten Konten, jedes mit eigenem Login. Trotzdem übersteigt die Summe ab dem dritten Dienst in beiden Zeiträumen Unlimited: Alle vier zusammen kosten im ersten Jahr 41,64 $ mehr und bei der Verlängerung 95,64 $ mehr.",
-        "Wer nur das VPN will, geht einen anderen Weg. Über den Partnerlink erscheint das VPN Plus für 2 Jahre mit 59,76 $ für die ersten 24 Monate und verlängert sich für 83,88 $ alle 12 Monate. Die vollständige Rechnung steht in [Lohnt sich Proton VPN?](/de/reviews/lohnt-sich-proton-vpn)."
+        "Ein einzelner Dienst ist immer günstiger als Unlimited, im ersten Jahr und bei der Verlängerung. Für VPN und Passwörter gibt es auf einer anderen Seite von Proton ein Paket VPN x Pass Plus; seinen Preis haben wir an diesem Datum nicht gelesen, deshalb steht es nicht in der Tabelle. Für bezahlte E-Mail zusammen mit dem VPN ist der Einzeltarif im selben Konto Unlimited.",
+        "Mit zwei Diensten in getrennten Konten kosten VPN Plus und Mail Plus im ersten Jahr weniger als Unlimited und bei der Verlängerung mehr. Die Zeilen mit zwei, drei und vier Einzeldiensten sind unsere eigenen Summen und gibt es nur mit getrennten Konten, jedes mit eigenem Login. Trotzdem übersteigt die Summe ab dem dritten Dienst in beiden Zeiträumen Unlimited: Alle vier zusammen kosten im ersten Jahr 65,64 $ mehr und bei der Verlängerung 95,64 $ mehr.",
+        "Wer nur das VPN will, geht einen anderen Weg. Über den Partnerlink erscheint das VPN Plus für 2 Jahre mit 71,76 $ für die ersten 24 Monate und verlängert sich für 83,88 $ alle 12 Monate. Die vollständige Rechnung steht in [Lohnt sich Proton VPN?](/de/reviews/lohnt-sich-proton-vpn)."
       ],
       "links": [
         {
-          "label": "Die Tarife von Proton ansehen",
+          "label": "Bis zu 80 % Rabatt über den Link sichern",
           "href": "https://go.getproton.me/SH39K",
           "sponsored": true
         }
@@ -178,11 +173,11 @@
     {
       "heading": "Laufzeit von 1 Monat, 1 Jahr oder 2 Jahren",
       "paragraphs": [
-        "Monatlich ist die kleinste Ausgabe zum Einstieg, und der 1-Jahres-Tarif hat den niedrigsten Preis pro Monat; der 2-Jahres-Tarif liegt nur um 6,00 $ insgesamt vor ihm.",
+        "Monatlich ist die kleinste Ausgabe zum Einstieg. Pro Monat ist der 2-Jahres-Tarif am günstigsten (7,99 $); der 1-Jahres-Tarif kommt auf 9,99 $.",
         "Unlimited hat auf der Preisseite drei Laufzeiten. Die Abrechnung erfolgt bei allen im Voraus, und der hervorgehobene Betrag (das „pro Monat“) ist nur die Aufteilung der Gesamtsumme."
       ],
       "comparisonTable": {
-        "caption": "Proton Unlimited je Laufzeit, in US-Dollar. Prüfen Sie Währung und Gesamtbetrag an der Kasse.",
+        "caption": "Proton Unlimited je Laufzeit, in US-Dollar, abgelesen am 01.12.2026. Prüfen Sie Währung und Gesamtbetrag an der Kasse.",
         "headers": [
           "Laufzeit",
           "Pro Monat",
@@ -198,8 +193,8 @@
           ],
           [
             "1 Jahr",
-            "6,49 $",
-            "77,88 $",
+            "9,99 $",
+            "119,88 $",
             "119,88 $ alle 12 Monate"
           ],
           [
@@ -211,13 +206,13 @@
         ]
       },
       "postParagraphs": [
-        "12 Monate hintereinander im Monatstarif zu zahlen, würde 155,88 $ kosten. Das auf einmal berechnete Jahr kommt auf 77,88 $, aber die Verlängerung steigt um 42,00 $ auf 119,88 $. Der 2-Jahres-Tarif kostet 191,76 $; ein Jahr plus eine Verlängerung ergäbe 197,76 $, also 6,00 $ mehr. Der 2-Jahres-Tarif bindet das Geld länger.",
-        "Die Verlängerung erfolgt laut Website von Proton automatisch. Notieren Sie sich das Abrechnungsdatum am Tag des Kaufs. Wer zuerst das VPN testen will: Die Preisseite von Proton VPN bewirbt Unlimited mit 1,00 $ für den ersten Monat, danach verlängert es sich für 12,99 $ im Monat."
+        "12 Monate hintereinander im Monatstarif zu zahlen, würde 155,88 $ kosten. Das auf einmal berechnete Jahr kommt auf 119,88 $, und die Verlängerung bleibt beim selben Betrag. Der 2-Jahres-Tarif kostet 191,76 $, also 48,00 $ weniger als zwei Jahre hintereinander im 1-Jahres-Tarif (239,76 $). Beim 2-Jahres-Tarif zahlen Sie die 24 Monate auf einmal.",
+        "Die Verlängerung erfolgt laut Website von Proton automatisch. Notieren Sie sich das Abrechnungsdatum am Tag des Kaufs. Bei der Abfrage am 01.12.2026 zeigte die Preisseite von Proton VPN den 1-Monats-Zyklus ohne Rabatt (12,99 $ bei Unlimited). Das Angebot von 1,00 $ für den ersten Monat von Unlimited gehörte zum Black Friday und ist beendet."
       ],
       "image": {
         "src": "/images/reviews/proton/proton-unlimited-vale-a-pena-precos-usd.webp",
-        "alt": "Preisseite von Proton auf Englisch, in US-Dollar: die Unlimited-Karte für 1 Jahr mit durchgestrichenen 12,99 $, 6,49 $ pro Monat, 50 % OFF, abgerechnet mit 77,88 $ für die ersten 12 Monate und Verlängerung zu 119,88 $ alle 12 Monate.",
-        "caption": "Preisseite von Proton in Dollar, 27.11.2026."
+        "alt": "Screenshot der Unlimited-Karte auf der Preisseite von Proton, aufgenommen während des Black Friday, mit dem 1-Jahres-Tarif und der jährlichen Verlängerung.",
+        "caption": "Screenshot aus der Aktion, die inzwischen beendet ist. Die heutigen Preise stehen in der Tabelle oben."
       }
     },
     {
@@ -225,14 +220,14 @@
       "paragraphs": [
         "Wer mit einer weiteren Person teilen will: Duo kostet pro Person bei der Verlängerung weniger als Unlimited.",
         "Duo und Family stehen auf der Tarifseite für Familien. Duo ist für bis zu 2 Nutzer, hat 2 TB und kostet 14,99 $ im Monat oder 179,88 $, alle 12 Monate abgerechnet. Family ist für bis zu 6 Personen, die zusammenwohnen, hat 3 TB und kostet 23,99 $ im Monat oder 287,88 $ alle 12 Monate.",
-        "Unlimited ist ein Einzelkonto für 1 Nutzer. Duo ist sinnvoll, um das Paket mit einer weiteren Person zu teilen: Pro Person kommt es auf 89,94 $ im Jahr, unter den 119,88 $ von Unlimited bei der Verlängerung und über den 77,88 $ des ersten Jahres (unsere Rechnung). Wir haben nicht verglichen, was jeder Dienst in Duo und Family gegenüber Unlimited leistet, nur Preis und Speicherplatz; prüfen Sie die Seite vor dem Wechsel.",
+        "Unlimited ist ein Einzelkonto für 1 Nutzer. Duo ist sinnvoll, um das Paket mit einer weiteren Person zu teilen: Pro Person kommt es auf 89,94 $ im Jahr, unter den 119,88 $ von Unlimited (unsere Rechnung). Wir haben nicht verglichen, was jeder Dienst in Duo und Family gegenüber Unlimited leistet, nur Preis und Speicherplatz; prüfen Sie die Seite vor dem Wechsel.",
         "Einen Lifetime-Tarif für Unlimited verkauft Proton nicht. In einem Blogbeitrag zum Lifetime-Konto sagt das Unternehmen, das Konto sei nicht käuflich und werde nur bei der Wohltätigkeitsverlosung zum Jahresende vergeben. Bei der Prüfung am 29.11.2026 bot Protons Support-Seite das Paket Proton Pass + SimpleLogin Lifetime gegen eine Einmalzahlung von 199 $ an (verfügbar in US-Dollar, Euro oder Schweizer Franken für Einzelkonten); es deckt nur Pass und SimpleLogin ab, nicht Unlimited."
       ]
     },
     {
       "heading": "Was dagegen spricht",
       "bullets": [
-        "**Die Verlängerung ist deutlich höher.** Das zweite Jahr von Unlimited kostet etwa die Hälfte mehr als das erste; die Beträge stehen in der Tabelle der Laufzeiten.",
+        "**Die Verlängerung hat keinen Rabatt.** Das Jahresabo verlängert sich zum selben Betrag wie im ersten Jahr, 119,88 $; die Zahlen stehen in der Tabelle der Laufzeiten.",
         "**Die Abrechnung erfolgt im Voraus.** Das Jahr oder die 2 Jahre werden auf einmal abgebucht, und die Verlängerung ist automatisch.",
         "**Die Zahlungsmöglichkeiten sind begrenzt.** Proton nennt Visa, Mastercard, American Express und PayPal; Guthaben per Bargeld, Überweisung oder Bitcoin erst nach dem Anlegen des Kontos.",
         "**Kündigen ist ein Downgrade.** Was das Limit des neuen Tarifs übersteigt, muss gelöscht werden; die Einzelheiten stehen in den häufigen Fragen.",
@@ -248,11 +243,11 @@
       "bullets": [
         "**Sie nutzen nur die E-Mail, und der kostenlose Tarif reicht:** bleiben Sie beim kostenlosen. So halten wir es.",
         "**Sie wollen nur das VPN:** Das einzelne VPN Plus kostet in beiden Zeiträumen weniger als Unlimited. Die Rechnung steht in [Lohnt sich Proton VPN?](/de/reviews/lohnt-sich-proton-vpn). Wenn Sie es mit NordVPN vergleichen, lesen Sie [Proton VPN oder NordVPN](/de/reviews/proton-vpn-oder-nordvpn).",
-        "**Sie wollen VPN und Passwörter:** Vergleichen Sie das Paket VPN x Pass Plus, das sich unter Unlimited verlängert.",
+        "**Sie wollen VPN und Passwörter:** Sehen Sie sich auch das Paket VPN x Pass Plus auf der Angebotsseite von Proton an und vergleichen Sie seinen Preis mit dem von Unlimited.",
         "**Sie wollen bezahlte E-Mail und VPN:** In einem einzigen Konto ist es Unlimited.",
         "**Sie wollen drei oder vier Dienste oder 15 Adressen und 3 Domains:** Unlimited bündelt alles in einem Konto und kostet weniger als die Summe der Einzeltarife.",
         "**Sie wollen mit einer weiteren Person teilen:** Schauen Sie sich Duo an.",
-        "**Sie wollen den niedrigsten Preis des Tages:** Black Friday steckt in den Tarifen; lesen Sie den [Black-Friday-Ratgeber zu Proton](/de/reviews/proton-black-friday-angebote)."
+        "**Sie wollen den niedrigsten Preis von heute:** Vergleichen Sie die aktuellen Rabatte auf der [Gutscheinseite zu Proton](/de/coupons/proton)."
       ],
       "emphasis": "In einem einzigen Konto lässt Proton nicht zwei Plus-Tarife zu. Wer bezahlte E-Mail und VPN will, wählt Unlimited; wer nur einen Dienst will, fährt mit dessen Plus in beiden Zeiträumen günstiger.",
       "postParagraphs": [
@@ -260,7 +255,7 @@
       ],
       "links": [
         {
-          "label": "Das Jahresangebot von Proton Unlimited ansehen",
+          "label": "Bis zu 80 % Rabatt über den Link sichern",
           "href": "https://go.getproton.me/SH39K",
           "sponsored": true
         }
@@ -280,8 +275,8 @@
   "pros": [],
   "cons": [],
   "cta": {
-    "text": "Über unseren Link kostet Unlimited im Jahrestarif im ersten Jahr 77,88 $ und verlängert sich alle 12 Monate zu 119,88 $. Die Abrechnung erfolgt im Voraus und die Verlängerung automatisch; prüfen Sie Währung und Gesamtbetrag an der Kasse.",
-    "label": "Das Jahresangebot von Proton Unlimited ansehen",
+    "text": "Unlimited im Jahrestarif kostet heute 119,88 $ auf der öffentlichen Seite von Proton, und die Verlängerung erfolgt zum jeweils gültigen Preis, heute demselben Betrag. Die Abrechnung erfolgt im Voraus und die Verlängerung automatisch; prüfen Sie Währung und Gesamtbetrag an der Kasse.",
+    "label": "Bis zu 80 % Rabatt über den Link sichern",
     "url": "https://go.getproton.me/SH39K",
     "sponsored": true
   },
@@ -310,7 +305,7 @@
       "Sie drei oder vier bezahlte Proton-Dienste nutzen oder nutzen werden oder mehrere Adressen und eigene Domains brauchen."
     ],
     "skipIf": [
-      "Sie nur das VPN oder VPN und Passwörter wollen: VPN Plus und das Paket VPN x Pass Plus kosten weniger.",
+      "Sie wollen nur das VPN: VPN Plus allein kostet weniger, im ersten Jahr und bei der Verlängerung.",
       "der kostenlose Mail-Tarif Ihre Nutzung abdeckt oder der Verlängerungsbetrag nicht in Ihr Budget passt."
     ]
   }

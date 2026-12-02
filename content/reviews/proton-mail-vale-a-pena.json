@@ -34,7 +34,7 @@
   "metaDescription": "Proton Mail vale a pena? Veja o que o plano grátis entrega, o que só o Mail Plus libera, quanto ele renova e como usar junto com o Gmail.",
   "publishedAt": "29 de novembro de 2026",
   "publishedAtISO": "2026-11-29",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-01",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/proton/proton-mail-vale-a-pena-hero-pt.webp",
@@ -45,7 +45,7 @@
   "cons": [],
   "cta": {
     "text": "O plano de 12 meses do Mail Plus é cobrado de uma vez e renova sozinho por um valor maior que o do primeiro ano. Confira a moeda e o total no checkout.",
-    "label": "Ver os planos do Proton Mail",
+    "label": "Pegar até 80% OFF pelo link",
     "url": "https://go.getproton.me/SH39L",
     "sponsored": true
   },
@@ -164,7 +164,7 @@
         "**Os 15 GB.** Faz diferença para quem guarda anexos por anos ou vai importar uma caixa grande do Gmail. O espaço é dividido com o Proton Drive."
       ],
       "comparisonTable": {
-        "caption": "Preços de 29/11/2026, em reais, na página de planos da Proton, com a renovação ao lado.",
+        "caption": "Preços lidos em 01/12/2026, em reais, na página de planos da Proton e no nosso link, com a renovação ao lado.",
         "headers": [
           "Plano",
           "Primeiro período",
@@ -173,28 +173,28 @@
         "rows": [
           [
             "Mail Plus, mês a mês",
-            "R$ 17,49",
+            "R$ 5,00 no 1º mês pelo nosso link; R$ 17,49 depois",
             "R$ 17,49 por mês"
           ],
           [
-            "Mail Plus, 12 meses",
-            "R$ 105,48",
+            "Mail Plus, 12 meses, pelo nosso link",
+            "R$ 125,88",
             "R$ 167,88 a cada 12 meses"
           ],
           [
             "Proton Unlimited, 12 meses",
-            "R$ 273,48",
+            "R$ 419,88",
             "R$ 419,88 a cada 12 meses"
           ]
         ]
       },
       "postParagraphs": [
-        "O plano de 12 meses é cobrado de uma vez, e a renovação é automática. Conta nossa, pelos preços da tabela: dois anos no plano de 12 meses somam R$ 273,36; mês a mês, os mesmos dois anos somam R$ 419,76, se a mensalidade não mudar.",
+        "Pelo nosso link, o mensal tem até 80% de desconto, só no primeiro mês: em reais, a primeira mensalidade de R$ 5,00 fica 71% abaixo dos R$ 17,49. O plano de 12 meses, com até 40% de desconto no primeiro ano, é cobrado de uma vez, e a renovação é automática. Conta nossa, pelos preços da tabela: dois anos no plano de 12 meses somam R$ 293,76 (R$ 125,88 mais a renovação de R$ 167,88); mês a mês, 24 mensalidades de R$ 17,49 somam R$ 419,76, e com o primeiro mês de R$ 5,00 pelo nosso link, o total fica em R$ 407,27.",
         "Quem quer também a VPN, o gerenciador de senhas ou a nuvem pagos da Proton olha o Unlimited, porque a Proton não junta dois planos Plus na mesma conta. A conta completa está em [Proton Unlimited vale a pena?](/reviews/proton-unlimited-vale-a-pena)."
       ],
       "links": [
         {
-          "label": "Ver o preço do Mail Plus e da renovação",
+          "label": "Pegar até 80% OFF pelo link",
           "href": "https://go.getproton.me/SH39L",
           "sponsored": true
         }
@@ -244,7 +244,7 @@
       ],
       "links": [
         {
-          "label": "Ver os planos do Proton Mail",
+          "label": "Pegar até 80% OFF pelo link",
           "href": "https://go.getproton.me/SH39L",
           "sponsored": true
         }

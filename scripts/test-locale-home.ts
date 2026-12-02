@@ -150,23 +150,40 @@ const ptGuideFamilies = boostedEvent.articleSlugs.map(
 const PT_EVENT = { suffix: ', guia da Black Friday', showLess: 'Mostrar menos' };
 // Árabe: كوبون, قسيمة/قسائم e كود/رمز (ال)خصم.
 const COUPON_WORDS = /cup[oó]n|coupon|gutschein|クーポン|쿠폰|優惠券|优惠券|كوبون|قسيمة|قسائم|(كود|رمز) (ال)?خصم/i;
-for (const locale of LOCALE_HOME_LOCALES) {
-  const copy = LOCALE_EVENT_COPY[boostedEvent.id][locale];
-  for (const text of [copy.title, copy.guideSuffix, copy.showAll, copy.showLess, ...Object.values(copy.countdown)]) {
-    assert.ok(text.trim(), `${locale}: texto da Black Friday vazio`);
-    assert.doesNotMatch(text, COUPON_WORDS, `${locale}: a seção chama de cupom o que pode ser código de recompensa ou indicação`);
-    assert.doesNotMatch(text, /bra[sz]il|브라질|ブラジル|巴西|البرازيل/i, `${locale}: a seção cita o Brasil`);
-  }
-  assert.notEqual(copy.guideSuffix, PT_EVENT.suffix, `${locale}: trecho do leitor de tela igual ao do PT`);
-  // O espanhol escreve "Mostrar menos" como o português.
-  if (locale !== 'es') assert.notEqual(copy.showLess, PT_EVENT.showLess, `${locale}: "Mostrar menos" igual ao do PT`);
-  assert.match(copy.countdown.days, /\{days\}/, `${locale}: contagem sem {days}`);
-  assert.match(copy.showAll, /\{total\}/, `${locale}: botão sem {total}`);
-  if (locale === 'de') {
-    for (const text of [copy.showAll, copy.showLess]) {
-      assert.doesNotMatch(text, /\b(du|dein\w*|euch)\b/i, 'de: "du" na Black Friday');
+// Os textos de toda edição, nos idiomas que ela tem. A Black Friday e o fim de ano de 2026 têm os 10.
+const FULL_EDITIONS = ['black-friday-2026', 'year-end-2026'];
+for (const [edition, byLocale] of Object.entries(LOCALE_EVENT_COPY)) {
+  for (const locale of LOCALE_HOME_LOCALES) {
+    const copy = byLocale[locale];
+    if (!copy) {
+      assert.ok(!FULL_EDITIONS.includes(edition), `${edition}: sem texto em ${locale}`);
+      continue;
+    }
+    for (const text of [copy.title, copy.guideSuffix, copy.showAll, copy.showLess, ...Object.values(copy.countdown)]) {
+      assert.ok(text.trim(), `${edition}/${locale}: texto vazio`);
+      assert.doesNotMatch(text, COUPON_WORDS, `${edition}/${locale}: a seção chama de cupom o que pode ser código de recompensa ou indicação`);
+      assert.doesNotMatch(text, /bra[sz]il|브라질|ブラジル|巴西|البرازيل/i, `${edition}/${locale}: a seção cita o Brasil`);
+    }
+    assert.notEqual(copy.guideSuffix, PT_EVENT.suffix, `${edition}/${locale}: trecho do leitor de tela igual ao do PT`);
+    // O espanhol escreve "Mostrar menos" como o português.
+    if (locale !== 'es') assert.notEqual(copy.showLess, PT_EVENT.showLess, `${edition}/${locale}: "Mostrar menos" igual ao do PT`);
+    assert.match(copy.countdown.days, /\{days\}/, `${edition}/${locale}: contagem sem {days}`);
+    assert.match(copy.showAll, /\{total\}/, `${edition}/${locale}: botão sem {total}`);
+    if (locale === 'de') {
+      for (const text of [copy.title, copy.guideSuffix, copy.showAll, copy.showLess, ...Object.values(copy.countdown)]) {
+        assert.doesNotMatch(text, /\b(du|dein\w*|euch)\b/i, `${edition}/de: "du"`);
+      }
+    }
+    if (locale === 'fr') {
+      for (const text of [copy.title, copy.guideSuffix, ...Object.values(copy.countdown)]) {
+        assert.doesNotMatch(text, /[^ ][;:!?]/, `${edition}/fr: pontuação dupla sem o espaço fino`);
+      }
     }
   }
+}
+for (const locale of LOCALE_HOME_LOCALES) {
+  const copy = LOCALE_EVENT_COPY[boostedEvent.id]?.[locale];
+  assert.ok(copy, `${locale}: sem o texto da Black Friday`);
 
   // Os guias esperados: as famílias da lista PT com versão listada no idioma e loja com página no hub.
   const listed = getPublishedReviewsForLocale(locale, publishedReviews);
@@ -196,12 +213,11 @@ for (const locale of LOCALE_HOME_LOCALES) {
     assert.equal(guide.discount, tab?.discount, `${locale}/${guide.slug}: desconto diferente do da aba (o do hub)`);
   }
   assert.equal(event.hubLink, undefined, `${locale}: "Ver tudo" sem página de Black Friday no idioma`);
-  assert.equal(event.countdownLabel, copy.countdown.days.replace('{days}', '5'), `${locale}: contagem em 25/11`);
-  assert.equal(getLocaleHomeEvent(locale, publishedReviews, at('2026-11-29T12:00:00-03:00'))?.countdownLabel, copy.countdown.tomorrow);
-  assert.equal(getLocaleHomeEvent(locale, publishedReviews, at('2026-11-30T12:00:00-03:00'))?.countdownLabel, copy.countdown.today);
-  assert.equal(getLocaleHomeEvent(locale, publishedReviews, at('2026-11-30T23:59:59-03:00'))?.countdownLabel, copy.countdown.today);
-  assert.equal(getLocaleHomeEvent(locale, publishedReviews, at('2026-12-01T00:00:00-03:00')), null, `${locale}: a Black Friday segue depois de 30/11`);
-  assert.equal(getLocaleHomeContent(locale, publishedReviews, at('2026-12-01T00:00:00-03:00')).event, null);
+  assert.equal(event.countdownLabel, copy.countdown.days.replace('{days}', '2'), `${locale}: contagem em 25/11`);
+  assert.equal(getLocaleHomeEvent(locale, publishedReviews, at('2026-11-26T12:00:00-03:00'))?.countdownLabel, copy.countdown.tomorrow);
+  assert.equal(getLocaleHomeEvent(locale, publishedReviews, at('2026-11-27T12:00:00-03:00'))?.countdownLabel, copy.countdown.today);
+  assert.equal(getLocaleHomeEvent(locale, publishedReviews, at('2026-11-30T23:59:59-03:00'))?.countdownLabel, copy.countdown.last);
+  assert.equal(getLocaleHomeEvent(locale, publishedReviews, at('2026-12-01T00:00:00-03:00'))?.id, 'year-end-2026', `${locale}: a Black Friday segue depois de 30/11`);
 
   // O HTML: um link por guia, no idioma, sem botão (os guias cabem no celular), sem "Ver tudo", sem a aba do PT e
   // sem texto em português.
@@ -217,9 +233,74 @@ for (const locale of LOCALE_HOME_LOCALES) {
   assert.doesNotMatch(text, /guia d|Mostrar todos os|faltam|lojas parceiras|Black Friday 2026 das/, `${locale}: texto em português na seção`);
 }
 // Outra edição (outra data ou outro ano) sem textos nos idiomas não aparece fora do PT.
-const otherEdition = { events: homeEventsConfig.events.map((item) => (item === boostedEvent ? { ...item, id: 'natal-2026' } : item)) };
+const otherEdition = { events: homeEventsConfig.events.map((item) => (item === boostedEvent ? { ...item, id: 'outra-edicao-sem-textos' } : item)) };
 for (const locale of LOCALE_HOME_LOCALES) {
   assert.equal(getLocaleHomeEvent(locale, publishedReviews, IN_STRETCH, otherEdition), null, `${locale}: edição sem textos no idioma`);
+}
+
+// A faixa de fim de ano (localeEvents), de 01/12 às 00h de 02/01, sem boost no PT: os 5 guias, um por loja, no
+// idioma, com a contagem até 31/12. Fecha às 00h de 02/01 (Brasília). Sem texto no idioma, não aparece.
+const yearEnd = homeEventsConfig.localeEvents?.find((item) => item.id === 'year-end-2026');
+assert.ok(yearEnd, 'content/home-events.json sem a faixa de fim de ano');
+const IN_YEAR_END = at('2026-12-10T12:00:00-03:00');
+for (const locale of LOCALE_HOME_LOCALES) {
+  const copy = LOCALE_EVENT_COPY[yearEnd.id]?.[locale];
+  assert.ok(copy, `${locale}: sem o texto do fim de ano`);
+  const event = getLocaleHomeEvent(locale, publishedReviews, IN_YEAR_END);
+  assert.equal(event?.id, yearEnd.id, `${locale}: sem a faixa de fim de ano em 10/12`);
+  assert.equal(event.theme, 'amarelo');
+  assert.equal(event.title, copy.title);
+  assert.ok(event.guides, `${locale}: faixa sem guias`);
+  assert.equal(event.guides.length, yearEnd.articleSlugs.length, `${locale}: um guia por loja da faixa`);
+  const listed = getPublishedReviewsForLocale(locale, publishedReviews);
+  const families = yearEnd.articleSlugs.map((slug) => publishedReviews.find((review) => review.slug === slug)?.translationKey);
+  for (const guide of event.guides) {
+    const review = listed.find((item) => item.slug === guide.slug);
+    assert.ok(review && families.includes(review.translationKey), `${locale}/${guide.slug}: guia fora da faixa`);
+    assert.ok(guide.href.startsWith(`/${locale}/reviews/`), `${locale}/${guide.slug}: link fora do idioma`);
+  }
+  const names = event.guides.map(({ name }) => name);
+  const featured = getCouponHubShelves(locale)
+    .featured.map(({ coupon }) => coupon.brand)
+    .filter((name) => names.includes(name));
+  assert.deepEqual(names.slice(0, featured.length), featured, `${locale}: os destaques do hub não vêm primeiro, na ordem dele`);
+  assert.equal(event.hubLink, undefined, `${locale}: "Ver tudo" na faixa`);
+
+  const countdown = (iso: string) => getLocaleHomeEvent(locale, publishedReviews, at(iso))?.countdownLabel;
+  assert.equal(countdown('2026-12-01T00:00:00-03:00'), copy.countdown.days.replace('{days}', '30'), `${locale}: contagem em 01/12`);
+  assert.equal(countdown('2026-12-30T12:00:00-03:00'), copy.countdown.tomorrow);
+  assert.equal(countdown('2026-12-31T12:00:00-03:00'), copy.countdown.today);
+  assert.equal(countdown('2027-01-01T23:59:59-03:00'), copy.countdown.last, `${locale}: 01/01 é o último dia`);
+  assert.equal(getLocaleHomeEvent(locale, publishedReviews, at('2027-01-02T00:00:00-03:00')), null, `${locale}: a faixa fecha às 00h de 02/01`);
+  assert.equal(getLocaleHomeContent(locale, publishedReviews, at('2027-01-02T00:00:00-03:00')).event, null);
+
+  const html = render(createElement(HomeEvent, { event }));
+  const text = decode(html.replace(/<[^>]+>/g, ' '));
+  assert.equal(html.match(new RegExp(`href="/${locale}/reviews/`, 'g'))?.length, event.guides.length, `${locale}: links da faixa`);
+  assert.equal(html.match(/href="/g)?.length, event.guides.length, `${locale}: link a mais na faixa`);
+  assert.equal(text.split(copy.guideSuffix).length - 1, event.guides.length, `${locale}: trecho do leitor de tela da faixa`);
+  assert.doesNotMatch(text, /guia d|Mostrar todos os|faltam|lojas parceiras|Natal|Réveillon/, `${locale}: texto em português na faixa`);
+}
+// Aberta e sem texto no idioma, a faixa não aparece, e a home não cai na reta final do PT.
+const yearEndWithoutCopy = {
+  ...homeEventsConfig,
+  localeEvents: homeEventsConfig.localeEvents?.map((item) => ({ ...item, id: 'faixa-sem-textos' })),
+};
+for (const locale of LOCALE_HOME_LOCALES) {
+  assert.equal(getLocaleHomeEvent(locale, publishedReviews, IN_YEAR_END, yearEndWithoutCopy), null, `${locale}: faixa sem textos no idioma`);
+}
+// Sem texto num idioma só: a home desse idioma fica sem a seção, e as outras seguem com ela, tanto na faixa própria
+// quanto na reta final do PT.
+for (const [edition, when] of [[yearEnd.id, IN_YEAR_END], [boostedEvent.id, IN_STRETCH]] as const) {
+  const byLocale = LOCALE_EVENT_COPY[edition];
+  const french = byLocale.fr;
+  delete byLocale.fr;
+  try {
+    assert.equal(getLocaleHomeEvent('fr', publishedReviews, when), null, `${edition}: /fr sem texto mostrou a seção`);
+    assert.equal(getLocaleHomeEvent('en', publishedReviews, when)?.id, edition, `${edition}: /en perdeu a seção`);
+  } finally {
+    byLocale.fr = french;
+  }
 }
 
 assert.equal(getHomeLanguageLinks()['x-default'], `${SITE_URL}/en`);
@@ -229,4 +310,4 @@ assert.deepEqual(
   'os idiomas do site, na ordem do registro'
 );
 
-console.log(`✅ test-locale-home: ${LOCALE_HOME_LOCALES.length} homes de idioma, ${CHROME_KEYS.length} textos de interface cada, abas, painel, HTML e a Black Friday conferidos`);
+console.log(`✅ test-locale-home: ${LOCALE_HOME_LOCALES.length} homes de idioma, ${CHROME_KEYS.length} textos de interface cada, abas, painel, HTML, a Black Friday e a faixa de fim de ano conferidos`);

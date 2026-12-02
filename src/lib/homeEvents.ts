@@ -36,6 +36,11 @@ export type HomeEventEntry = {
   boost?: HomeEventBoost;
 };
 
+// A faixa das homes dos outros idiomas com calendário próprio (o fim de ano de 2026), em `localeEvents`. Não aparece
+// na home em português nem ganha página. Aberta, vale no lugar da reta final do PT; sem ela, as homes seguem a reta
+// final, como na Black Friday. Os textos ficam em localeEventCopy.ts, pelo `id`.
+export type LocaleHomeEventEntry = Pick<HomeEventEntry, 'id' | 'theme' | 'dayAt' | 'startsAt' | 'endsAt' | 'articleSlugs'>;
+
 // Reta final da data (a Black Friday de 2026, até 30/11): até `endsAt`, a home sobe a seção para logo abaixo da
 // vitrine, tira as Receitas e mostra todos os guias em cards compactos. Depois, tudo volta sozinho, sem deploy.
 // `labels` distingue os guias de uma loja com mais de um e nomeia o guia sem loja ativa.
@@ -118,6 +123,7 @@ export type EventHubPageData = {
 const HOME_CARD_LIMIT = 4;
 const REQUIRED_KEYS = ['id', 'title', 'titleOf', 'theme', 'dayAt', 'startsAt', 'endsAt', 'description', 'articleSlugs'];
 const OPTIONAL_KEYS = ['hub', 'boost'];
+const LOCALE_KEYS = ['id', 'theme', 'dayAt', 'startsAt', 'endsAt', 'articleSlugs'];
 const BOOST_KEYS = ['endsAt', 'labels'];
 const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const ISO_WITH_OFFSET_RE = /^(\d{4}-\d{2}-\d{2})T(?:[01]\d|2[0-3]):[0-5]\d:[0-5]\d(?:\.\d+)?(Z|[+-]\d{2}:\d{2})$/;
@@ -234,33 +240,88 @@ function parseBoost(value: unknown, context: string, startsAt: number, endsAt: n
   return { endsAt: boost.endsAt as string, labels: trimmed };
 }
 
-// Valida o arquivo inteiro. Um erro aqui para o build: a home e o test:home-events chamam isto.
-export function parseHomeEvents(config: unknown, reviews: readonly StoreReview[]): HomeEventEntry[] {
-  if (config === null || typeof config !== 'object' || Array.isArray(config)) fail('configuração inválida');
-  const root = config as Record<string, unknown>;
-  const extras = Object.keys(root).filter((key) => key !== 'events');
-  if (extras.length > 0) fail(`chaves não permitidas (${extras.join(', ')})`);
-  if (!Array.isArray(root.events)) fail('events precisa ser uma lista');
+function parseLocaleEntry(candidate: unknown, index: number): LocaleHomeEventEntry {
+  const context = `localeEvents[${index}]`;
+  if (candidate === null || typeof candidate !== 'object' || Array.isArray(candidate)) {
+    fail(`${context}: objeto inválido`);
+  }
+  const entry = candidate as Record<string, unknown>;
+  const keys = Object.keys(entry);
+  const extras = keys.filter((key) => !LOCALE_KEYS.includes(key));
+  const missing = LOCALE_KEYS.filter((key) => !keys.includes(key));
+  if (extras.length > 0) fail(`${context}: chaves não permitidas (${extras.join(', ')})`);
+  if (missing.length > 0) fail(`${context}: chaves faltando (${missing.join(', ')})`);
 
-  const events = root.events.map(parseEntry);
-  const ids = events.map(({ id }) => id);
-  const repeated = ids.find((id, index) => ids.indexOf(id) !== index);
-  if (repeated) fail(`id repetido: ${repeated}`);
+  const { id, theme, articleSlugs } = entry;
+  if (typeof id !== 'string' || !SLUG_RE.test(id)) fail(`${context}.id inválido`);
+  if (!EVENT_THEMES.includes(theme as EventTheme)) fail(`${context}.theme deve ser ${EVENT_THEMES.join(', ')}`);
+  if (!Array.isArray(articleSlugs) || articleSlugs.length === 0) {
+    fail(`${context}.articleSlugs precisa de pelo menos 1 artigo`);
+  }
+  if (!articleSlugs.every(isNonEmptyString)) fail(`${context}.articleSlugs inválido`);
+  if (new Set(articleSlugs).size !== articleSlugs.length) fail(`${context}.articleSlugs repetido`);
 
-  const byStart = [...events].sort((a, b) => Date.parse(a.startsAt) - Date.parse(b.startsAt));
+  const startsAt = parseInstant(entry.startsAt, `${context}.startsAt`);
+  const endsAt = parseInstant(entry.endsAt, `${context}.endsAt`);
+  const dayAt = parseInstant(entry.dayAt, `${context}.dayAt`);
+  if (startsAt >= endsAt) fail(`${context}: startsAt precisa vir antes de endsAt`);
+  if (dayAt < startsAt || dayAt >= endsAt) fail(`${context}: dayAt fora da janela`);
+
+  return {
+    id,
+    theme: theme as EventTheme,
+    dayAt: entry.dayAt as string,
+    startsAt: entry.startsAt as string,
+    endsAt: entry.endsAt as string,
+    articleSlugs: articleSlugs as string[],
+  };
+}
+
+// Cada calendário sem janelas sobrepostas e com os guias na vitrine em português. Os dois calendários podem se
+// sobrepor entre si: a faixa dos idiomas de fim de ano corre junto com o Natal e o Réveillon do PT.
+function checkCalendar(entries: readonly LocaleHomeEventEntry[], listed: ReadonlySet<string>) {
+  const byStart = [...entries].sort((a, b) => Date.parse(a.startsAt) - Date.parse(b.startsAt));
   byStart.slice(1).forEach((current, index) => {
     const previous = byStart[index];
     if (Date.parse(previous.endsAt) > Date.parse(current.startsAt)) {
       fail(`janelas sobrepostas: ${previous.id} e ${current.id}`);
     }
   });
-
-  const listed = new Set(reviews.filter(isListedInPortuguese).map(({ slug }) => slug));
-  for (const current of events) {
+  for (const current of entries) {
     const missing = current.articleSlugs.find((slug) => !listed.has(slug));
     if (missing) fail(`${current.id}: artigo não encontrado ou fora da vitrine em português (${missing})`);
   }
-  return events;
+}
+
+// Valida o arquivo inteiro. Um erro aqui para o build: a home e o test:home-events chamam isto.
+function parseConfig(config: unknown, reviews: readonly StoreReview[]) {
+  if (config === null || typeof config !== 'object' || Array.isArray(config)) fail('configuração inválida');
+  const root = config as Record<string, unknown>;
+  const extras = Object.keys(root).filter((key) => key !== 'events' && key !== 'localeEvents');
+  if (extras.length > 0) fail(`chaves não permitidas (${extras.join(', ')})`);
+  if (!Array.isArray(root.events)) fail('events precisa ser uma lista');
+  if (root.localeEvents !== undefined && !Array.isArray(root.localeEvents)) fail('localeEvents precisa ser uma lista');
+
+  const events = root.events.map(parseEntry);
+  const localeEvents = ((root.localeEvents as unknown[] | undefined) ?? []).map(parseLocaleEntry);
+  // Um id só nos dois calendários: os textos dos idiomas são achados por ele.
+  const ids = [...events, ...localeEvents].map(({ id }) => id);
+  const repeated = ids.find((id, index) => ids.indexOf(id) !== index);
+  if (repeated) fail(`id repetido: ${repeated}`);
+
+  const listed = new Set(reviews.filter(isListedInPortuguese).map(({ slug }) => slug));
+  checkCalendar(events, listed);
+  checkCalendar(localeEvents, listed);
+  return { events, localeEvents };
+}
+
+export function parseHomeEvents(config: unknown, reviews: readonly StoreReview[]): HomeEventEntry[] {
+  return parseConfig(config, reviews).events;
+}
+
+// A faixa própria dos idiomas aberta agora, já validada (o arquivo inteiro passa pela validação).
+export function getOpenLocaleHomeEvent(config: unknown, reviews: readonly StoreReview[], now: Date): LocaleHomeEventEntry | null {
+  return parseConfig(config, reviews).localeEvents.find((item) => isOpen(item, now)) ?? null;
 }
 
 // Dia do calendário em São Paulo. A contagem compara dias, não horas.
@@ -399,7 +460,7 @@ function getSocialImage(cards: readonly HomeEventCard[], reviews: readonly Store
   return card?.image ? { url: absoluteMediaUrl(card.image), alt: card.title } : SITE_SOCIAL_IMAGE;
 }
 
-function isOpen(event: HomeEventEntry, now: Date): boolean {
+function isOpen(event: Pick<HomeEventEntry, 'startsAt' | 'endsAt'>, now: Date): boolean {
   return Date.parse(event.startsAt) <= now.getTime() && now.getTime() < Date.parse(event.endsAt);
 }
 

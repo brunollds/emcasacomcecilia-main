@@ -71,7 +71,7 @@ import { getYoutubeEmbedUrl, getYoutubeVideoId } from '../src/lib/video-metadata
 import { videoPages } from '../src/lib/video-pages';
 import { VIDEOS_TRAIL, getVideoPageContent, getVideosHubContent, type VideoPageContent } from '../src/lib/videosHub';
 import { YOUTUBE_SUBSCRIBE_URL, videoMorphName } from '../src/lib/videosShelf';
-import { getPrimaryRewardCode } from '../src/lib/yesstyleCoupons';
+import { getLatestYesStyleVerifiedAtISO, getPrimaryRewardCode } from '../src/lib/yesstyleCoupons';
 import { getConsentCopy } from '../src/components/consent/consentCopy';
 import {
   FESTIVAL_BANNER_STRIPS,
@@ -831,6 +831,12 @@ function assertShareImage(pagePath: string, head: string, expected: SocialImage)
 // Página de cada loja ativa, em português e nos outros idiomas: a imagem de compartilhamento é a da loja
 // (getStoreSocialImage), e o WebPage do JSON-LD aponta para a mesma. A YesStyle tem página própria,
 // conferida mais abaixo.
+function assertCouponPageDate(pagePath: string, main: string, date: string) {
+  assert.ok(main.toLowerCase().includes(`<time datetime="${date}">`), `${pagePath}: data da página no HTML`);
+  const sitemapEntry = sitemapBody.split('<url>').find((chunk) => chunk.includes(`<loc>${SITE_URL}${pagePath}</loc>`));
+  assert.equal(sitemapEntry?.match(/<lastmod>([^<]+)<\/lastmod>/)?.[1], date, `${pagePath}: lastmod do sitemap`);
+}
+
 const couponStorePages = [
   ...getAllActiveCouponSlugs()
     .filter((slug) => slug !== 'yesstyle')
@@ -862,7 +868,10 @@ for (const { pagePath, store } of couponStorePages) {
   assert.equal(webPage['@id'], `${url}#webpage`, `${pagePath}: @id do WebPage`);
   assert.equal(webPage.isPartOf['@id'], `${SITE_URL}/#website`, `${pagePath}: isPartOf`);
   assert.equal(webPage.publisher['@id'], `${SITE_URL}/#organization`, `${pagePath}: publisher`);
-  assert.equal(webPage.dateModified, store!.lastVerified, `${pagePath}: dateModified do WebPage`);
+  assert.equal(webPage.dateModified, store.lastVerified, `${pagePath}: dateModified do WebPage`);
+  assertCouponPageDate(pagePath, main, store.lastVerified);
+  const testedAt = store.offerMode === 'discount-code' && store.testNote ? store.testedAt : undefined;
+  assert.equal(webPage.lastReviewed, testedAt, `${pagePath}: data do teste no carrinho`);
   // O Offer só com o que o schema.org define para ele: o código e o desconto vão em additionalProperty e também no
   // texto da página; nada de couponCode, discount, dateModified nem priceCurrency sem price.
   const offer = nodeOf('Offer');
@@ -937,6 +946,9 @@ for (const { locale, hubPath, htmlLang, openGraphLocale } of yesStyleHubs) {
   );
   const schemaOf = (type: string) => schemas.find((schema) => schema['@type'] === type);
   assert.equal(schemaOf('WebPage').inLanguage, htmlLang, `${hubPath}: inLanguage do JSON-LD`);
+  const yesStylePageDate = getLatestYesStyleVerifiedAtISO();
+  assert.equal(schemaOf('WebPage').dateModified, yesStylePageDate, `${hubPath}: data do WebPage`);
+  assertCouponPageDate(hubPath, main, yesStylePageDate);
 
   // A trilha e as perguntas do JSON-LD são as que aparecem na página, na mesma ordem. Em todo idioma a
   // trilha passa pelo hub de cupons (/cupons ou /<locale>/coupons) antes da YesStyle.

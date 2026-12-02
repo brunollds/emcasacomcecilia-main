@@ -8,6 +8,7 @@ export const PARTNER_HOSTS: readonly string[] = [
   'adaptogen.com.br',
   'aliexpress.com',
   'amazon.com.br',
+  'armfitness.com.br',
   'bagaggio.com.br',
   'bawclothing.com.br',
   'belivebefree.com.br',

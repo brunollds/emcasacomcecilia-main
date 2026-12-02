@@ -2130,22 +2130,22 @@ const ALIEXPRESS_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslatio
 // Os mesmos 5 links de afiliado do PT, um por produto: a Proton é global e leva o visitante ao site no idioma dele.
 const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> = {
   en: {
-    discount: 'Up to 75% off',
+    discount: 'Up to 80% off',
     offerTypeLabel: 'offer',
     offerTypeLabelPlural: 'offers',
-    offerActionLabel: 'Get up to 75% off via the link',
+    offerActionLabel: 'Get up to 80% off via the link',
     category: 'VPN, email, passwords and cloud storage with privacy',
-    shortDescription: 'up to 75% off Proton VPN, Mail, Pass, Drive and Lumo through Cecília\'s links',
+    shortDescription: 'up to 80% off monthly Proton Mail, Pass and Drive plans and up to 70% off VPN through Cecília\'s links',
     longDescription:
-      'On Black Friday, Proton has up to 75% off on every line through Cecília\'s links: Proton VPN, Mail, Pass, Drive, Lumo and Proton Unlimited. Just tap the button for the product, pick the plan and subscribe, with no code to copy. And if you don\'t like it, Proton refunds the subscription if the refund is requested within 30 days.',
-    metaTitle: 'Proton Black Friday: up to 75% off with Cecília\'s link',
+      'Proton has up to 80% off through Cecília\'s links, and the discount changes with the product and the term: Mail, Pass and Drive go up to 80% off on the monthly plan, Proton VPN up to 70% off on the 2-year plan, Proton Unlimited up to 30% off on the 1-year plan and Lumo up to 23% off on the 1-year plan. Just tap the button for the product, pick the plan and subscribe, with no code to copy. And if you don\'t like it, Proton refunds the subscription if the refund is requested within 30 days.',
+    metaTitle: 'Proton coupon? Up to 80% off with Cecília\'s link',
     metaDescription:
-      'Proton with up to 75% off on Black Friday through Cecília\'s links: VPN, Mail, Pass, Drive and Lumo, no code to copy and a refund within 30 days.',
+      'Proton: up to 80% off monthly Mail, Pass and Drive plans and up to 70% off VPN through Cecília\'s links. No code, and a refund within 30 days.',
     eligibleCategories: 'Paid plans of Proton VPN, Proton Mail, Proton Pass, Proton Drive, Lumo and Proton Unlimited',
-    validity: 'Proton\'s Black Friday promotion, with no announced end date; the final price is what Proton shows at checkout on the day you subscribe',
+    validity: 'No announced end date; the discount changes with the product and the term, and the final price is what Proton shows at checkout on the day you subscribe',
     reusable: 'The links can be used on every subscription',
     shipping: 'Not applicable: the plans are digital and activated in your Proton account',
-    combinable: 'Cecília\'s links open Proton with up to 75% off on Black Friday, with no code to add on top',
+    combinable: 'Cecília\'s links open Proton with up to 80% off, depending on the product and the term, with no code to add on top',
     aboutBrand:
       'Proton is a Swiss company focused on privacy and encryption: VPN, email, a password manager, cloud storage and Lumo, an artificial intelligence assistant. The products have a free plan, and the paid ones can be subscribed to one by one or together in Proton Unlimited. This page gathers Cecília\'s links for each product. Subscriptions made through the links may earn Em Casa com Cecília a commission, at no extra cost to the subscriber.',
     brandLogoAlt: 'Proton logo',
@@ -2154,54 +2154,54 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
         name: 'Proton VPN',
         url: 'https://go.getproton.me/SH39K',
         description:
-          'Up to 75% off through Cecília\'s link. VPN with a free plan and VPN Plus, for up to 10 devices and servers in more than 140 countries. The link also leads to Proton Unlimited.',
+          'Up to 70% off the 2-year plan and up to 60% off the 1-year plan through Cecília\'s link. VPN with a free plan and VPN Plus, for up to 10 devices and servers in more than 140 countries. The link also leads to Proton Unlimited, with up to 30% off the 1-year plan.',
       },
       {
         name: 'Proton Mail',
         url: 'https://go.getproton.me/SH39L',
-        description: 'Up to 75% off through Cecília\'s link. End-to-end encrypted email, with a free plan and paid plans with more storage and addresses.',
+        description: 'Up to 80% off the monthly plan and up to 40% off the yearly plan through Cecília\'s link. End-to-end encrypted email, with a free plan and paid plans with more storage and addresses.',
       },
       {
         name: 'Proton Pass',
         url: 'https://go.getproton.me/SH39M',
-        description: 'Up to 75% off through Cecília\'s link. Encrypted password manager for storing passwords, cards and notes and filling in logins in the browser and on your phone.',
+        description: 'Up to 80% off the monthly plan, up to 60% off the 2-year plan and up to 40% off the 1-year plan through Cecília\'s link. Encrypted password manager for storing passwords, cards and notes and filling in logins in the browser and on your phone.',
       },
       {
         name: 'Proton Drive',
         url: 'https://go.getproton.me/SH39N',
-        description: 'Up to 75% off through Cecília\'s link. End-to-end encrypted cloud storage for photos and documents, with a free plan.',
+        description: 'Up to 80% off the monthly plan and up to 40% off the yearly plan through Cecília\'s link. End-to-end encrypted cloud storage for photos and documents, with a free plan.',
       },
       {
         name: 'Lumo',
         url: 'https://go.getproton.me/SH39O',
-        description: 'Up to 75% off through Cecília\'s link. Proton\'s artificial intelligence assistant, built for chatting without giving up your privacy.',
+        description: 'Up to 23% off the 1-year plan through Cecília\'s link. Proton\'s artificial intelligence assistant, built for chatting without giving up your privacy.',
       },
     ],
     faqs: [
       {
-        question: 'How big is Proton\'s Black Friday discount?',
+        question: 'How big is Proton\'s discount?',
         answer:
-          'Up to 75% off on every line through Cecília\'s links: Proton VPN, Mail, Pass, Drive, Lumo and Proton Unlimited. The discount on each plan appears on the plans page the link opens, and the final price at checkout.',
+          'Through Cecília\'s links: Mail, Pass and Drive have up to 80% off the monthly plan and up to 40% off the yearly plan (Pass goes up to 60% off the 2-year plan); Proton VPN has up to 70% off the 2-year plan and up to 60% off the 1-year plan; and on the 1-year plan, Proton Unlimited has up to 30% off and Lumo up to 23% off. These are the percentages provided by Proton on December 1, 2026; the final price and the renewal price show at checkout.',
       },
       {
         question: 'Does Cecília have a Proton coupon?',
         answer:
-          'No coupon needed: on Black Friday, Cecília\'s links already open Proton with up to 75% off. Just tap the button for the product you want, pick the plan and subscribe, with no code to paste at checkout.',
+          'No coupon needed: Cecília\'s links already open Proton with the discount, up to 80% off depending on the product and the term. Just tap the button for the product you want, pick the plan and subscribe, with no code to paste at checkout.',
       },
       {
         question: 'Does Proton refund my money if I don\'t like it?',
         answer:
-          'Yes. According to the Proton VPN plans page, read on November 17, 2026, Proton refunds any subscription if the refund is requested within 30 days. Payments made in cash or by bank transfer are not refundable, according to Proton\'s help center.',
+          'Yes. According to the Proton VPN plans page, read on December 1, 2026, Proton refunds any subscription if the refund is requested within 30 days. Payments made in cash or by bank transfer are not refundable, according to Proton\'s help center.',
       },
       {
         question: 'Does Proton have a free plan?',
         answer:
-          'Yes. According to the plans pages read on November 17, 2026, free Proton VPN protects 1 device at a time, with servers in 10 countries, and the free account includes email and 5 GB on Proton Drive. The paid plans unlock more devices, storage and features.',
+          'Yes. According to the plans pages read on December 1, 2026, free Proton VPN protects 1 device at a time, with servers in 10 countries, and the free account includes email and 5 GB on Proton Drive. The paid plans unlock more devices, storage and features.',
       },
       {
         question: 'What payment methods does Proton accept?',
         answer:
-          'According to Proton\'s help center, read on November 17, 2026: credit and debit cards, PayPal, Apple Pay, Google Pay, Bitcoin, cash and bank transfer. Prices appear in dollars, euros or Swiss francs.',
+          'According to Proton\'s help center, read on December 1, 2026: credit and debit cards, PayPal, Apple Pay, Google Pay, Bitcoin, cash and bank transfer. The core currencies are the dollar, the euro and the Swiss franc; in some countries, Proton may also charge in the local currency by card, PayPal, Apple Pay and Google Pay.',
       },
       {
         question: 'What is Proton Unlimited?',
@@ -2220,31 +2220,31 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
       },
     ],
     linkInstructions: [
-      'Pick the product under “Proton links by product” or tap “Get up to 75% off via the link”: Cecília\'s link opens the official site, with nothing to copy.',
-      'Compare the plans: the products have a free plan and paid plans, monthly or yearly.',
-      'Create a Proton account, or log in to yours, and check the price at checkout, in the currency Proton shows.',
+      'Pick the product under “Proton links by product” or tap “Get up to 80% off via the link”: Cecília\'s link opens the official site, with nothing to copy.',
+      'Compare the plans: the products have a free plan and paid plans, and the discount changes with the term.',
+      'Create a Proton account, or log in to yours, and at checkout check the price, in the currency Proton shows, and the renewal price.',
       'If you don\'t like it, ask for a refund within the first 30 days.',
     ],
     linkNote:
-      'On Black Friday, Cecília\'s links open Proton with up to 75% off, with no code to copy: the discount on each plan appears on the plans page, and the final price at checkout.',
+      'Cecília\'s links open Proton with up to 80% off, with no code to copy: the discount changes with the product and the term, and the final price shows at checkout.',
   },
   es: {
-    discount: 'Hasta un 75 % de descuento',
+    discount: 'Hasta un 80 % de descuento',
     offerTypeLabel: 'oferta',
     offerTypeLabelPlural: 'ofertas',
-    offerActionLabel: 'Consigue hasta un 75 % de descuento con el enlace',
+    offerActionLabel: 'Consigue hasta un 80 % de descuento con el enlace',
     category: 'VPN, correo, contraseñas y nube con privacidad',
-    shortDescription: 'hasta un 75 % de descuento en Proton VPN, Mail, Pass, Drive y Lumo con los enlaces de Cecília',
+    shortDescription: 'hasta un 80 % de descuento en el plan mensual de Proton Mail, Pass y Drive y hasta un 70 % en la VPN con los enlaces de Cecília',
     longDescription:
-      'En el Black Friday, Proton tiene hasta un 75 % de descuento en todas las líneas con los enlaces de Cecília: Proton VPN, Mail, Pass, Drive, Lumo y Proton Unlimited. Solo tienes que tocar el botón del producto, elegir el plan y suscribirte, sin ningún código que copiar. Y, si no te gusta, Proton devuelve el importe de la suscripción si pides el reembolso en un plazo de 30 días.',
-    metaTitle: 'Proton Black Friday: hasta un 75 % con el enlace de Cecília',
+      'Proton tiene hasta un 80 % de descuento con los enlaces de Cecília, y el descuento cambia según el producto y la duración: Mail, Pass y Drive llegan hasta el 80 % en el plan mensual, Proton VPN hasta el 70 % en el de 2 años, Proton Unlimited hasta el 30 % en el de 1 año y Lumo hasta el 23 % en el de 1 año. Solo tienes que tocar el botón del producto, elegir el plan y suscribirte, sin ningún código que copiar. Y, si no te gusta, Proton devuelve el importe de la suscripción si pides el reembolso en un plazo de 30 días.',
+    metaTitle: '¿Cupón Proton? Hasta un 80 % con el enlace de Cecília',
     metaDescription:
-      'Proton con hasta un 75 % de descuento en el Black Friday con los enlaces de Cecília: VPN, Mail, Pass, Drive y Lumo, sin código y con reembolso en 30 días.',
+      'Proton: hasta un 80 % menos en el plan mensual de Mail, Pass y Drive y hasta un 70 % en VPN con los enlaces de Cecília. Sin código, reembolso en 30 días.',
     eligibleCategories: 'Planes de pago de Proton VPN, Proton Mail, Proton Pass, Proton Drive, Lumo y Proton Unlimited',
-    validity: 'Promoción de Black Friday de Proton, sin fecha de fin anunciada; el precio final es el que Proton muestra en el pago el día de la suscripción',
+    validity: 'Sin fecha de fin anunciada; el descuento cambia según el producto y la duración, y el precio final es el que Proton muestra en el pago el día de la suscripción',
     reusable: 'Los enlaces se pueden usar en cualquier suscripción',
     shipping: 'No se aplica: los planes son digitales y se activan en tu cuenta de Proton',
-    combinable: 'Los enlaces de Cecília abren Proton con hasta un 75 % de descuento en el Black Friday, sin código que sumar',
+    combinable: 'Los enlaces de Cecília abren Proton con hasta un 80 % de descuento, según el producto y la duración, sin código que sumar',
     aboutBrand:
       'Proton es una empresa suiza centrada en la privacidad y el cifrado: VPN, correo, gestor de contraseñas, almacenamiento en la nube y Lumo, un asistente de inteligencia artificial. Los productos tienen un plan gratuito, y los de pago se pueden contratar uno a uno o juntos en Proton Unlimited. Esta página reúne los enlaces de Cecília para cada producto. Las suscripciones hechas con los enlaces pueden generar una comisión para Em Casa com Cecília, sin coste adicional para quien se suscribe.',
     brandLogoAlt: 'Logotipo de Proton',
@@ -2253,54 +2253,54 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
         name: 'Proton VPN',
         url: 'https://go.getproton.me/SH39K',
         description:
-          'Hasta un 75 % de descuento con el enlace de Cecília. VPN con plan gratuito y VPN Plus, para hasta 10 dispositivos y servidores en más de 140 países. El enlace lleva también a Proton Unlimited.',
+          'Hasta un 70 % de descuento en el plan de 2 años y hasta un 60 % en el de 1 año con el enlace de Cecília. VPN con plan gratuito y VPN Plus, para hasta 10 dispositivos y servidores en más de 140 países. El enlace lleva también a Proton Unlimited, con hasta un 30 % de descuento en el plan de 1 año.',
       },
       {
         name: 'Proton Mail',
         url: 'https://go.getproton.me/SH39L',
-        description: 'Hasta un 75 % de descuento con el enlace de Cecília. Correo con cifrado de extremo a extremo, con plan gratuito y planes de pago con más espacio y direcciones.',
+        description: 'Hasta un 80 % de descuento en el plan mensual y hasta un 40 % en el anual con el enlace de Cecília. Correo con cifrado de extremo a extremo, con plan gratuito y planes de pago con más espacio y direcciones.',
       },
       {
         name: 'Proton Pass',
         url: 'https://go.getproton.me/SH39M',
-        description: 'Hasta un 75 % de descuento con el enlace de Cecília. Gestor de contraseñas con cifrado, para guardar contraseñas, tarjetas y notas y rellenar inicios de sesión en el navegador y en el móvil.',
+        description: 'Hasta un 80 % de descuento en el plan mensual, hasta un 60 % en el de 2 años y hasta un 40 % en el de 1 año con el enlace de Cecília. Gestor de contraseñas con cifrado, para guardar contraseñas, tarjetas y notas y rellenar inicios de sesión en el navegador y en el móvil.',
       },
       {
         name: 'Proton Drive',
         url: 'https://go.getproton.me/SH39N',
-        description: 'Hasta un 75 % de descuento con el enlace de Cecília. Almacenamiento en la nube con cifrado de extremo a extremo para fotos y documentos, con plan gratuito.',
+        description: 'Hasta un 80 % de descuento en el plan mensual y hasta un 40 % en el anual con el enlace de Cecília. Almacenamiento en la nube con cifrado de extremo a extremo para fotos y documentos, con plan gratuito.',
       },
       {
         name: 'Lumo',
         url: 'https://go.getproton.me/SH39O',
-        description: 'Hasta un 75 % de descuento con el enlace de Cecília. El asistente de inteligencia artificial de Proton, creado para conversar sin renunciar a la privacidad.',
+        description: 'Hasta un 23 % de descuento en el plan de 1 año con el enlace de Cecília. El asistente de inteligencia artificial de Proton, creado para conversar sin renunciar a la privacidad.',
       },
     ],
     faqs: [
       {
-        question: '¿Cuánto descuento da Proton en el Black Friday?',
+        question: '¿Cuánto descuento da Proton?',
         answer:
-          'Hasta un 75 % de descuento en todas las líneas con los enlaces de Cecília: Proton VPN, Mail, Pass, Drive, Lumo y Proton Unlimited. El descuento de cada plan aparece en la página de planes que abre el enlace, y el precio final, en el pago.',
+          'Con los enlaces de Cecília: Mail, Pass y Drive tienen hasta un 80 % de descuento en el plan mensual y hasta un 40 % en el anual (Pass llega hasta el 60 % en el de 2 años); Proton VPN, hasta un 70 % en el de 2 años y hasta un 60 % en el de 1 año; y, en el plan de 1 año, Proton Unlimited tiene hasta un 30 % y Lumo hasta un 23 %. Son los porcentajes facilitados por Proton el 1 de diciembre de 2026; el precio final y el de la renovación aparecen en el pago.',
       },
       {
         question: '¿Cecília tiene un cupón de Proton?',
         answer:
-          'No hace falta cupón: en el Black Friday, los enlaces de Cecília ya abren Proton con hasta un 75 % de descuento. Solo tienes que tocar el botón del producto que quieres, elegir el plan y suscribirte, sin ningún código que pegar en el pago.',
+          'No hace falta cupón: los enlaces de Cecília ya abren Proton con el descuento, de hasta un 80 % según el producto y la duración. Solo tienes que tocar el botón del producto que quieres, elegir el plan y suscribirte, sin ningún código que pegar en el pago.',
       },
       {
         question: '¿Proton devuelve el dinero si no me gusta?',
         answer:
-          'Sí. Según la página de planes de Proton VPN, consultada el 17 de noviembre de 2026, Proton devuelve el importe de cualquier suscripción si el reembolso se solicita en un plazo de 30 días. Los pagos en efectivo y por transferencia bancaria no tienen reembolso, según el centro de ayuda de Proton.',
+          'Sí. Según la página de planes de Proton VPN, consultada el 1 de diciembre de 2026, Proton devuelve el importe de cualquier suscripción si el reembolso se solicita en un plazo de 30 días. Los pagos en efectivo y por transferencia bancaria no tienen reembolso, según el centro de ayuda de Proton.',
       },
       {
         question: '¿Proton tiene plan gratuito?',
         answer:
-          'Sí. Según las páginas de planes consultadas el 17 de noviembre de 2026, Proton VPN gratis protege 1 dispositivo a la vez, con servidores en 10 países, y la cuenta gratuita incluye correo y 5 GB en Proton Drive. Los planes de pago ofrecen más dispositivos, espacio y funciones.',
+          'Sí. Según las páginas de planes consultadas el 1 de diciembre de 2026, Proton VPN gratis protege 1 dispositivo a la vez, con servidores en 10 países, y la cuenta gratuita incluye correo y 5 GB en Proton Drive. Los planes de pago ofrecen más dispositivos, espacio y funciones.',
       },
       {
         question: '¿Qué formas de pago acepta Proton?',
         answer:
-          'Según el centro de ayuda de Proton, consultado el 17 de noviembre de 2026: tarjeta de crédito y de débito, PayPal, Apple Pay, Google Pay, Bitcoin, efectivo y transferencia bancaria. Los precios aparecen en dólares, euros o francos suizos.',
+          'Según el centro de ayuda de Proton, consultado el 1 de diciembre de 2026: tarjeta de crédito y de débito, PayPal, Apple Pay, Google Pay, Bitcoin, efectivo y transferencia bancaria. Las monedas principales son el dólar, el euro y el franco suizo; en algunos países, Proton también puede cobrar en la moneda local con tarjeta, PayPal, Apple Pay y Google Pay.',
       },
       {
         question: '¿Qué es Proton Unlimited?',
@@ -2319,31 +2319,31 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
       },
     ],
     linkInstructions: [
-      'Elige el producto en «Enlaces de Proton por producto» o pulsa «Consigue hasta un 75 % de descuento con el enlace»: el enlace de Cecília abre el sitio oficial, sin copiar nada.',
-      'Compara los planes: los productos tienen plan gratuito y planes de pago, mensuales o anuales.',
-      'Crea tu cuenta de Proton, o entra en la que ya tienes, y comprueba el precio en el pago, en la moneda que muestre Proton.',
+      'Elige el producto en «Enlaces de Proton por producto» o pulsa «Consigue hasta un 80 % de descuento con el enlace»: el enlace de Cecília abre el sitio oficial, sin copiar nada.',
+      'Compara los planes: los productos tienen plan gratuito y planes de pago, y el descuento cambia según la duración.',
+      'Crea tu cuenta de Proton, o entra en la que ya tienes, y comprueba en el pago el precio, en la moneda que muestre Proton, y el importe de la renovación.',
       'Si no te gusta, pide el reembolso en los primeros 30 días.',
     ],
     linkNote:
-      'En el Black Friday, los enlaces de Cecília abren Proton con hasta un 75 % de descuento, sin código que copiar: el descuento de cada plan aparece en la página de planes, y el precio final, en el pago.',
+      'Los enlaces de Cecília abren Proton con hasta un 80 % de descuento, sin código que copiar: el descuento cambia según el producto y la duración, y el precio final aparece en el pago.',
   },
   fr: {
-    discount: 'Jusqu\'à 75 % de réduction',
+    discount: 'Jusqu\'à 80 % de réduction',
     offerTypeLabel: 'offre',
     offerTypeLabelPlural: 'offres',
-    offerActionLabel: 'Profitez de jusqu’à 75 % de réduction via le lien',
+    offerActionLabel: 'Profitez de jusqu’à 80 % de réduction via le lien',
     category: 'VPN, e-mail, mots de passe et cloud respectueux de la vie privée',
-    shortDescription: 'jusqu\'à 75 % de réduction sur Proton VPN, Mail, Pass, Drive et Lumo avec les liens de Cecília',
+    shortDescription: 'jusqu\'à 80 % de réduction sur les offres mensuelles de Proton Mail, Pass et Drive et jusqu\'à 70 % sur le VPN avec les liens de Cecília',
     longDescription:
-      'Pour le Black Friday, Proton propose jusqu\'à 75 % de réduction sur toutes ses gammes avec les liens de Cecília : Proton VPN, Mail, Pass, Drive, Lumo et Proton Unlimited. Il suffit d\'appuyer sur le bouton du produit, de choisir l\'offre et de vous abonner, sans code à copier. Et si le service ne vous plaît pas, Proton rembourse l\'abonnement si le remboursement est demandé dans les 30 jours.',
-    metaTitle: 'Proton Black Friday : jusqu\'à 75 % avec le lien de Cecília',
+      'Proton propose jusqu\'à 80 % de réduction avec les liens de Cecília, et la réduction varie selon le produit et la durée : Mail, Pass et Drive vont jusqu\'à 80 % sur l\'offre mensuelle, Proton VPN jusqu\'à 70 % sur l\'offre de 2 ans, Proton Unlimited jusqu\'à 30 % sur l\'offre d\'un an et Lumo jusqu\'à 23 % sur l\'offre d\'un an. Il suffit d\'appuyer sur le bouton du produit, de choisir l\'offre et de vous abonner, sans code à copier. Et si le service ne vous plaît pas, Proton rembourse l\'abonnement si le remboursement est demandé dans les 30 jours.',
+    metaTitle: 'Code promo Proton ? Jusqu\'à 80 % avec le lien de Cecília',
     metaDescription:
-      'Proton jusqu\'à 75 % de réduction pour le Black Friday avec les liens de Cecília : VPN, Mail, Pass, Drive et Lumo, sans code et remboursement sous 30 jours.',
+      'Proton : jusqu\'à 80 % sur Mail, Pass et Drive au mois et jusqu\'à 70 % sur le VPN avec les liens de Cecília. Sans code, remboursement sous 30 jours.',
     eligibleCategories: 'Offres payantes de Proton VPN, Proton Mail, Proton Pass, Proton Drive, Lumo et Proton Unlimited',
-    validity: 'Promotion Black Friday de Proton, sans date de fin annoncée ; le prix final est celui que Proton affiche au paiement le jour de l\'abonnement',
+    validity: 'Sans date de fin annoncée ; la réduction varie selon le produit et la durée, et le prix final est celui que Proton affiche au paiement le jour de l\'abonnement',
     reusable: 'Les liens peuvent être utilisés pour chaque abonnement',
     shipping: 'Sans objet : les offres sont numériques et activées dans votre compte Proton',
-    combinable: 'Les liens de Cecília ouvrent Proton avec jusqu\'à 75 % de réduction pour le Black Friday, sans code à cumuler',
+    combinable: 'Les liens de Cecília ouvrent Proton avec jusqu\'à 80 % de réduction, selon le produit et la durée, sans code à cumuler',
     aboutBrand:
       'Proton est une entreprise suisse spécialisée dans la confidentialité et le chiffrement : VPN, e-mail, gestionnaire de mots de passe, stockage dans le cloud et Lumo, un assistant d\'intelligence artificielle. Les produits ont une offre gratuite, et les offres payantes peuvent être souscrites une à une ou ensemble avec Proton Unlimited. Cette page réunit les liens de Cecília pour chaque produit. Les abonnements souscrits via les liens peuvent rapporter une commission à Em Casa com Cecília, sans surcoût pour l\'abonné.',
     brandLogoAlt: 'Logo Proton',
@@ -2352,54 +2352,54 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
         name: 'Proton VPN',
         url: 'https://go.getproton.me/SH39K',
         description:
-          'Jusqu\'à 75 % de réduction avec le lien de Cecília. VPN avec offre gratuite et VPN Plus, pour jusqu\'à 10 appareils et des serveurs dans plus de 140 pays. Le lien mène aussi à Proton Unlimited.',
+          'Jusqu\'à 70 % de réduction sur l\'offre de 2 ans et jusqu\'à 60 % sur celle d\'un an avec le lien de Cecília. VPN avec offre gratuite et VPN Plus, pour jusqu\'à 10 appareils et des serveurs dans plus de 140 pays. Le lien mène aussi à Proton Unlimited, avec jusqu\'à 30 % de réduction sur l\'offre d\'un an.',
       },
       {
         name: 'Proton Mail',
         url: 'https://go.getproton.me/SH39L',
-        description: 'Jusqu\'à 75 % de réduction avec le lien de Cecília. E-mail chiffré de bout en bout, avec une offre gratuite et des offres payantes offrant plus d\'espace et d\'adresses.',
+        description: 'Jusqu\'à 80 % de réduction sur l\'offre mensuelle et jusqu\'à 40 % sur l\'offre annuelle avec le lien de Cecília. E-mail chiffré de bout en bout, avec une offre gratuite et des offres payantes offrant plus d\'espace et d\'adresses.',
       },
       {
         name: 'Proton Pass',
         url: 'https://go.getproton.me/SH39M',
-        description: 'Jusqu\'à 75 % de réduction avec le lien de Cecília. Gestionnaire de mots de passe chiffré, pour enregistrer mots de passe, cartes et notes et remplir les identifiants dans le navigateur et sur le téléphone.',
+        description: 'Jusqu\'à 80 % de réduction sur l\'offre mensuelle, jusqu\'à 60 % sur celle de 2 ans et jusqu\'à 40 % sur celle d\'un an avec le lien de Cecília. Gestionnaire de mots de passe chiffré, pour enregistrer mots de passe, cartes et notes et remplir les identifiants dans le navigateur et sur le téléphone.',
       },
       {
         name: 'Proton Drive',
         url: 'https://go.getproton.me/SH39N',
-        description: 'Jusqu\'à 75 % de réduction avec le lien de Cecília. Stockage dans le cloud chiffré de bout en bout pour photos et documents, avec une offre gratuite.',
+        description: 'Jusqu\'à 80 % de réduction sur l\'offre mensuelle et jusqu\'à 40 % sur l\'offre annuelle avec le lien de Cecília. Stockage dans le cloud chiffré de bout en bout pour photos et documents, avec une offre gratuite.',
       },
       {
         name: 'Lumo',
         url: 'https://go.getproton.me/SH39O',
-        description: 'Jusqu\'à 75 % de réduction avec le lien de Cecília. L\'assistant d\'intelligence artificielle de Proton, conçu pour discuter sans renoncer à la confidentialité.',
+        description: 'Jusqu\'à 23 % de réduction sur l\'offre d\'un an avec le lien de Cecília. L\'assistant d\'intelligence artificielle de Proton, conçu pour discuter sans renoncer à la confidentialité.',
       },
     ],
     faqs: [
       {
-        question: 'Quelle réduction Proton propose-t-il pour le Black Friday ?',
+        question: 'Quelle réduction Proton propose-t-il ?',
         answer:
-          'Jusqu\'à 75 % de réduction sur toutes les gammes avec les liens de Cecília : Proton VPN, Mail, Pass, Drive, Lumo et Proton Unlimited. La réduction de chaque offre apparaît sur la page des offres que le lien ouvre, et le prix final, au paiement.',
+          'Avec les liens de Cecília : Mail, Pass et Drive vont jusqu\'à 80 % de réduction sur l\'offre mensuelle et jusqu\'à 40 % sur l\'offre annuelle (Pass va jusqu\'à 60 % sur celle de 2 ans) ; Proton VPN, jusqu\'à 70 % sur l\'offre de 2 ans et jusqu\'à 60 % sur celle d\'un an ; et, sur l\'offre d\'un an, Proton Unlimited va jusqu\'à 30 % et Lumo jusqu\'à 23 %. Ce sont les pourcentages communiqués par Proton le 1er décembre 2026 ; le prix final et le prix du renouvellement s\'affichent au paiement.',
       },
       {
         question: 'Cecília a-t-elle un code promo Proton ?',
         answer:
-          'Pas besoin de code promo : pour le Black Friday, les liens de Cecília ouvrent déjà Proton avec jusqu\'à 75 % de réduction. Il suffit d\'appuyer sur le bouton du produit souhaité, de choisir l\'offre et de vous abonner, sans code à coller au paiement.',
+          'Pas besoin de code promo : les liens de Cecília ouvrent déjà Proton avec la réduction, jusqu\'à 80 % selon le produit et la durée. Il suffit d\'appuyer sur le bouton du produit souhaité, de choisir l\'offre et de vous abonner, sans code à coller au paiement.',
       },
       {
         question: 'Proton rembourse-t-il si le service ne me plaît pas ?',
         answer:
-          'Oui. Selon la page des offres de Proton VPN, consultée le 17 novembre 2026, Proton rembourse tout abonnement si le remboursement est demandé dans les 30 jours. Les paiements en espèces et par virement bancaire ne sont pas remboursables, selon le centre d\'aide de Proton.',
+          'Oui. Selon la page des offres de Proton VPN, consultée le 1er décembre 2026, Proton rembourse tout abonnement si le remboursement est demandé dans les 30 jours. Les paiements en espèces et par virement bancaire ne sont pas remboursables, selon le centre d\'aide de Proton.',
       },
       {
         question: 'Proton propose-t-il une offre gratuite ?',
         answer:
-          'Oui. Selon les pages des offres consultées le 17 novembre 2026, Proton VPN gratuit protège 1 appareil à la fois, avec des serveurs dans 10 pays, et le compte gratuit comprend une messagerie et 5 Go sur Proton Drive. Les offres payantes débloquent plus d\'appareils, d\'espace et de fonctionnalités.',
+          'Oui. Selon les pages des offres consultées le 1er décembre 2026, Proton VPN gratuit protège 1 appareil à la fois, avec des serveurs dans 10 pays, et le compte gratuit comprend une messagerie et 5 Go sur Proton Drive. Les offres payantes débloquent plus d\'appareils, d\'espace et de fonctionnalités.',
       },
       {
         question: 'Quels moyens de paiement Proton accepte-t-il ?',
         answer:
-          'Selon le centre d\'aide de Proton, consulté le 17 novembre 2026 : carte bancaire de crédit et de débit, PayPal, Apple Pay, Google Pay, Bitcoin, espèces et virement bancaire. Les prix s\'affichent en dollars, en euros ou en francs suisses.',
+          'Selon le centre d\'aide de Proton, consulté le 1er décembre 2026 : carte bancaire de crédit et de débit, PayPal, Apple Pay, Google Pay, Bitcoin, espèces et virement bancaire. Les monnaies principales sont le dollar, l\'euro et le franc suisse ; dans certains pays, Proton peut aussi facturer en monnaie locale par carte, PayPal, Apple Pay et Google Pay.',
       },
       {
         question: 'Qu\'est-ce que Proton Unlimited ?',
@@ -2418,31 +2418,31 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
       },
     ],
     linkInstructions: [
-      'Choisissez le produit dans « Liens Proton par produit » ou appuyez sur « Profitez de jusqu’à 75 % de réduction via le lien » : le lien de Cecília ouvre le site officiel, sans rien copier.',
-      'Comparez les offres : les produits ont une offre gratuite et des offres payantes, au mois ou à l\'année.',
-      'Créez votre compte Proton, ou connectez-vous au vôtre, et vérifiez le prix au paiement, dans la devise affichée par Proton.',
+      'Choisissez le produit dans « Liens Proton par produit » ou appuyez sur « Profitez de jusqu’à 80 % de réduction via le lien » : le lien de Cecília ouvre le site officiel, sans rien copier.',
+      'Comparez les offres : les produits ont une offre gratuite et des offres payantes, et la réduction varie selon la durée.',
+      'Créez votre compte Proton, ou connectez-vous au vôtre, et vérifiez au paiement le prix, dans la devise affichée par Proton, et le montant du renouvellement.',
       'Si le service ne vous plaît pas, demandez le remboursement dans les 30 premiers jours.',
     ],
     linkNote:
-      'Pour le Black Friday, les liens de Cecília ouvrent Proton avec jusqu\'à 75 % de réduction, sans code à copier : la réduction de chaque offre apparaît sur la page des offres, et le prix final, au paiement.',
+      'Les liens de Cecília ouvrent Proton avec jusqu\'à 80 % de réduction, sans code à copier : la réduction varie selon le produit et la durée, et le prix final s\'affiche au paiement.',
   },
   de: {
-    discount: 'Bis zu 75 % Rabatt',
+    discount: 'Bis zu 80 % Rabatt',
     offerTypeLabel: 'Angebot',
     offerTypeLabelPlural: 'Angebote',
-    offerActionLabel: 'Bis zu 75 % Rabatt über den Link sichern',
+    offerActionLabel: 'Bis zu 80 % Rabatt über den Link sichern',
     category: 'VPN, E-Mail, Passwörter und Cloud mit Datenschutz',
-    shortDescription: 'bis zu 75 % Rabatt auf Proton VPN, Mail, Pass, Drive und Lumo über Cecílias Links',
+    shortDescription: 'bis zu 80 % Rabatt im Monatstarif von Proton Mail, Pass und Drive und bis zu 70 % auf das VPN über Cecílias Links',
     longDescription:
-      'Zum Black Friday gibt Proton über Cecílias Links bis zu 75 % Rabatt auf alle Produktlinien: Proton VPN, Mail, Pass, Drive, Lumo und Proton Unlimited. Tippe einfach auf den Button des Produkts, wähle den Tarif und schließe das Abo ab, ganz ohne Code zum Kopieren. Und wenn es dir nicht gefällt, erstattet Proton das Abo, wenn du die Erstattung innerhalb von 30 Tagen beantragst.',
-    metaTitle: 'Proton Black Friday: bis zu 75 % mit Cecílias Link',
+      'Über Cecílias Links gibt es bei Proton bis zu 80 % Rabatt, und der Rabatt hängt vom Produkt und von der Laufzeit ab: Bei Mail, Pass und Drive sind es bis zu 80 % im Monatstarif, bei Proton VPN bis zu 70 % im 2-Jahres-Tarif, bei Proton Unlimited bis zu 30 % im 1-Jahres-Tarif und bei Lumo bis zu 23 % im 1-Jahres-Tarif. Tippe einfach auf den Button des Produkts, wähle den Tarif und schließe das Abo ab, ganz ohne Code zum Kopieren. Und wenn es dir nicht gefällt, erstattet Proton das Abo, wenn du die Erstattung innerhalb von 30 Tagen beantragst.',
+    metaTitle: 'Proton Gutschein? Bis zu 80 % Rabatt über Cecílias Link',
     metaDescription:
-      'Proton mit bis zu 75 % Rabatt zum Black Friday über Cecílias Links: VPN, Mail, Pass, Drive und Lumo, ohne Code und mit Erstattung innerhalb von 30 Tagen.',
+      'Proton: bis zu 80 % Rabatt im Monatstarif von Mail, Pass und Drive und bis zu 70 % aufs VPN über Cecílias Links. Ohne Code, Erstattung in 30 Tagen.',
     eligibleCategories: 'Bezahlte Tarife von Proton VPN, Proton Mail, Proton Pass, Proton Drive, Lumo und Proton Unlimited',
-    validity: 'Black-Friday-Aktion von Proton, ohne angekündigtes Ende; der Endpreis ist der, den Proton am Tag des Abschlusses an der Kasse anzeigt',
+    validity: 'Ohne angekündigtes Ende; der Rabatt hängt vom Produkt und von der Laufzeit ab, und der Endpreis ist der, den Proton am Tag des Abschlusses an der Kasse anzeigt',
     reusable: 'Die Links können bei jedem Abo genutzt werden',
     shipping: 'Entfällt: Die Tarife sind digital und werden in deinem Proton-Konto freigeschaltet',
-    combinable: 'Cecílias Links öffnen Proton mit bis zu 75 % Rabatt zum Black Friday, ohne Code zum Draufrechnen',
+    combinable: 'Cecílias Links öffnen Proton mit bis zu 80 % Rabatt, je nach Produkt und Laufzeit, ohne Code zum Draufrechnen',
     aboutBrand:
       'Proton ist ein Schweizer Unternehmen mit Schwerpunkt auf Datenschutz und Verschlüsselung: VPN, E-Mail, Passwortmanager, Cloud-Speicher und Lumo, ein Assistent mit künstlicher Intelligenz. Die Produkte haben einen kostenlosen Tarif, und die bezahlten lassen sich einzeln oder gemeinsam in Proton Unlimited abonnieren. Diese Seite bündelt Cecílias Links für jedes Produkt. Abos über die Links können Em Casa com Cecília eine Provision einbringen – ohne Mehrkosten für dich.',
     brandLogoAlt: 'Proton-Logo',
@@ -2451,54 +2451,54 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
         name: 'Proton VPN',
         url: 'https://go.getproton.me/SH39K',
         description:
-          'Bis zu 75 % Rabatt über Cecílias Link. VPN mit kostenlosem Tarif und VPN Plus, für bis zu 10 Geräte und Server in mehr als 140 Ländern. Der Link führt auch zu Proton Unlimited.',
+          'Bis zu 70 % Rabatt im 2-Jahres-Tarif und bis zu 60 % im 1-Jahres-Tarif über Cecílias Link. VPN mit kostenlosem Tarif und VPN Plus, für bis zu 10 Geräte und Server in mehr als 140 Ländern. Der Link führt auch zu Proton Unlimited, mit bis zu 30 % Rabatt im 1-Jahres-Tarif.',
       },
       {
         name: 'Proton Mail',
         url: 'https://go.getproton.me/SH39L',
-        description: 'Bis zu 75 % Rabatt über Cecílias Link. Ende-zu-Ende-verschlüsselte E-Mail, mit kostenlosem Tarif und bezahlten Tarifen mit mehr Speicher und Adressen.',
+        description: 'Bis zu 80 % Rabatt im Monatstarif und bis zu 40 % im Jahrestarif über Cecílias Link. Ende-zu-Ende-verschlüsselte E-Mail, mit kostenlosem Tarif und bezahlten Tarifen mit mehr Speicher und Adressen.',
       },
       {
         name: 'Proton Pass',
         url: 'https://go.getproton.me/SH39M',
-        description: 'Bis zu 75 % Rabatt über Cecílias Link. Verschlüsselter Passwortmanager zum Speichern von Passwörtern, Karten und Notizen und zum Ausfüllen von Logins im Browser und auf dem Handy.',
+        description: 'Bis zu 80 % Rabatt im Monatstarif, bis zu 60 % im 2-Jahres-Tarif und bis zu 40 % im 1-Jahres-Tarif über Cecílias Link. Verschlüsselter Passwortmanager zum Speichern von Passwörtern, Karten und Notizen und zum Ausfüllen von Logins im Browser und auf dem Handy.',
       },
       {
         name: 'Proton Drive',
         url: 'https://go.getproton.me/SH39N',
-        description: 'Bis zu 75 % Rabatt über Cecílias Link. Ende-zu-Ende-verschlüsselter Cloud-Speicher für Fotos und Dokumente, mit kostenlosem Tarif.',
+        description: 'Bis zu 80 % Rabatt im Monatstarif und bis zu 40 % im Jahrestarif über Cecílias Link. Ende-zu-Ende-verschlüsselter Cloud-Speicher für Fotos und Dokumente, mit kostenlosem Tarif.',
       },
       {
         name: 'Lumo',
         url: 'https://go.getproton.me/SH39O',
-        description: 'Bis zu 75 % Rabatt über Cecílias Link. Protons Assistent mit künstlicher Intelligenz, gemacht zum Chatten, ohne auf Datenschutz zu verzichten.',
+        description: 'Bis zu 23 % Rabatt im 1-Jahres-Tarif über Cecílias Link. Protons Assistent mit künstlicher Intelligenz, gemacht zum Chatten, ohne auf Datenschutz zu verzichten.',
       },
     ],
     faqs: [
       {
-        question: 'Wie viel Rabatt gibt Proton am Black Friday?',
+        question: 'Wie viel Rabatt gibt Proton?',
         answer:
-          'Bis zu 75 % Rabatt auf alle Produktlinien über Cecílias Links: Proton VPN, Mail, Pass, Drive, Lumo und Proton Unlimited. Der Rabatt für jeden Tarif steht auf der Tarifseite, die der Link öffnet, und der Endpreis an der Kasse.',
+          'Über Cecílias Links: Mail, Pass und Drive mit bis zu 80 % Rabatt im Monatstarif und bis zu 40 % im Jahrestarif (Pass bis zu 60 % im 2-Jahres-Tarif); Proton VPN mit bis zu 70 % im 2-Jahres-Tarif und bis zu 60 % im 1-Jahres-Tarif; im 1-Jahres-Tarif außerdem Proton Unlimited mit bis zu 30 % und Lumo mit bis zu 23 %. Das sind die Prozentsätze, die Proton am 1. Dezember 2026 mitgeteilt hat; der Endpreis und der Verlängerungspreis stehen an der Kasse.',
       },
       {
         question: 'Hat Cecília einen Gutscheincode für Proton?',
         answer:
-          'Einen Gutscheincode brauchst du nicht: Zum Black Friday öffnen Cecílias Links Proton schon mit bis zu 75 % Rabatt. Tippe einfach auf den Button des Produkts, das du möchtest, wähle den Tarif und schließe das Abo ab, ohne Code, den du an der Kasse einfügen musst.',
+          'Einen Gutscheincode brauchst du nicht: Cecílias Links öffnen Proton schon mit dem Rabatt, je nach Produkt und Laufzeit bis zu 80 %. Tippe einfach auf den Button des Produkts, das du möchtest, wähle den Tarif und schließe das Abo ab, ohne Code, den du an der Kasse einfügen musst.',
       },
       {
         question: 'Erstattet Proton das Geld, wenn es mir nicht gefällt?',
         answer:
-          'Ja. Laut der Tarifseite von Proton VPN, gelesen am 17. November 2026, erstattet Proton jedes Abo, wenn du die Erstattung innerhalb von 30 Tagen beantragst. Barzahlungen und Banküberweisungen werden laut Hilfe-Center von Proton nicht erstattet.',
+          'Ja. Laut der Tarifseite von Proton VPN, gelesen am 1. Dezember 2026, erstattet Proton jedes Abo, wenn du die Erstattung innerhalb von 30 Tagen beantragst. Barzahlungen und Banküberweisungen werden laut Hilfe-Center von Proton nicht erstattet.',
       },
       {
         question: 'Hat Proton einen kostenlosen Tarif?',
         answer:
-          'Ja. Laut den Tarifseiten, gelesen am 17. November 2026, schützt das kostenlose Proton VPN 1 Gerät gleichzeitig, mit Servern in 10 Ländern, und das kostenlose Konto enthält E-Mail und 5 GB auf Proton Drive. Die bezahlten Tarife schalten mehr Geräte, Speicher und Funktionen frei.',
+          'Ja. Laut den Tarifseiten, gelesen am 1. Dezember 2026, schützt das kostenlose Proton VPN 1 Gerät gleichzeitig, mit Servern in 10 Ländern, und das kostenlose Konto enthält E-Mail und 5 GB auf Proton Drive. Die bezahlten Tarife schalten mehr Geräte, Speicher und Funktionen frei.',
       },
       {
         question: 'Welche Zahlungsarten akzeptiert Proton?',
         answer:
-          'Laut Hilfe-Center von Proton, gelesen am 17. November 2026: Kredit- und Debitkarte, PayPal, Apple Pay, Google Pay, Bitcoin, Barzahlung und Banküberweisung. Die Preise werden in Dollar, Euro oder Schweizer Franken angezeigt.',
+          'Laut Hilfe-Center von Proton, gelesen am 1. Dezember 2026: Kredit- und Debitkarte, PayPal, Apple Pay, Google Pay, Bitcoin, Barzahlung und Banküberweisung. Die Hauptwährungen sind Dollar, Euro und Schweizer Franken; in einigen Ländern kann Proton per Karte, PayPal, Apple Pay und Google Pay auch in der Landeswährung abrechnen.',
       },
       {
         question: 'Was ist Proton Unlimited?',
@@ -2517,31 +2517,31 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
       },
     ],
     linkInstructions: [
-      'Wähle das Produkt unter „Proton-Links nach Produkt“ oder tippe auf „Bis zu 75 % Rabatt über den Link sichern“: Cecílias Link öffnet die offizielle Website, du musst nichts kopieren.',
-      'Vergleiche die Tarife: Die Produkte haben einen kostenlosen Tarif und bezahlte Tarife, monatlich oder jährlich.',
-      'Erstelle ein Proton-Konto oder melde dich in deinem an und prüfe den Preis an der Kasse, in der Währung, die Proton anzeigt.',
+      'Wähle das Produkt unter „Proton-Links nach Produkt“ oder tippe auf „Bis zu 80 % Rabatt über den Link sichern“: Cecílias Link öffnet die offizielle Website, du musst nichts kopieren.',
+      'Vergleiche die Tarife: Die Produkte haben einen kostenlosen Tarif und bezahlte Tarife, und der Rabatt hängt von der Laufzeit ab.',
+      'Erstelle ein Proton-Konto oder melde dich in deinem an und prüfe an der Kasse den Preis, in der Währung, die Proton anzeigt, und den Verlängerungspreis.',
       'Wenn es dir nicht gefällt, fordere die Erstattung in den ersten 30 Tagen an.',
     ],
     linkNote:
-      'Zum Black Friday öffnen Cecílias Links Proton mit bis zu 75 % Rabatt, ohne Code zum Kopieren: Der Rabatt für jeden Tarif steht auf der Tarifseite und der Endpreis an der Kasse.',
+      'Cecílias Links öffnen Proton mit bis zu 80 % Rabatt, ohne Code zum Kopieren: Der Rabatt hängt vom Produkt und von der Laufzeit ab, und der Endpreis steht an der Kasse.',
   },
   it: {
-    discount: 'Fino al 75% di sconto',
+    discount: 'Fino all\'80% di sconto',
     offerTypeLabel: 'offerta',
     offerTypeLabelPlural: 'offerte',
-    offerActionLabel: 'Ottieni fino al 75% di sconto con il link',
+    offerActionLabel: 'Ottieni fino all\'80% di sconto con il link',
     category: 'VPN, e-mail, password e cloud con privacy',
-    shortDescription: 'fino al 75% di sconto su Proton VPN, Mail, Pass, Drive e Lumo con i link di Cecília',
+    shortDescription: 'fino all\'80% di sconto sul piano mensile di Proton Mail, Pass e Drive e fino al 70% sulla VPN con i link di Cecília',
     longDescription:
-      'Per il Black Friday, Proton offre fino al 75% di sconto su tutte le linee con i link di Cecília: Proton VPN, Mail, Pass, Drive, Lumo e Proton Unlimited. Basta toccare il pulsante del prodotto, scegliere il piano e abbonarsi, senza alcun codice da copiare. E, se non ti piace, Proton rimborsa l\'abbonamento se il rimborso viene richiesto entro 30 giorni.',
-    metaTitle: 'Proton Black Friday: fino al 75% con il link di Cecília',
+      'Proton offre fino all\'80% di sconto con i link di Cecília, e lo sconto cambia secondo il prodotto e la durata: Mail, Pass e Drive arrivano fino all\'80% sul piano mensile, Proton VPN fino al 70% su quello di 2 anni, Proton Unlimited fino al 30% su quello di 1 anno e Lumo fino al 23% su quello di 1 anno. Basta toccare il pulsante del prodotto, scegliere il piano e abbonarsi, senza alcun codice da copiare. E, se non ti piace, Proton rimborsa l\'abbonamento se il rimborso viene richiesto entro 30 giorni.',
+    metaTitle: 'Coupon Proton? Fino all\'80% con il link di Cecília',
     metaDescription:
-      'Proton con fino al 75% di sconto per il Black Friday con i link di Cecília: VPN, Mail, Pass, Drive e Lumo, senza codice e con rimborso entro 30 giorni.',
+      'Proton: fino all\'80% di sconto sul mensile di Mail, Pass e Drive e fino al 70% sulla VPN con i link di Cecília. Senza codice, rimborso entro 30 giorni.',
     eligibleCategories: 'Piani a pagamento di Proton VPN, Proton Mail, Proton Pass, Proton Drive, Lumo e Proton Unlimited',
-    validity: 'Promozione Black Friday di Proton, senza data di fine annunciata; il prezzo finale è quello che Proton mostra al pagamento il giorno dell\'abbonamento',
+    validity: 'Senza data di fine annunciata; lo sconto cambia secondo il prodotto e la durata, e il prezzo finale è quello che Proton mostra al pagamento il giorno dell\'abbonamento',
     reusable: 'I link possono essere usati a ogni abbonamento',
     shipping: 'Non si applica: i piani sono digitali e vengono attivati nel tuo account Proton',
-    combinable: 'I link di Cecília aprono Proton con fino al 75% di sconto per il Black Friday, senza codice da sommare',
+    combinable: 'I link di Cecília aprono Proton con fino all\'80% di sconto, secondo il prodotto e la durata, senza codice da sommare',
     aboutBrand:
       'Proton è un\'azienda svizzera focalizzata su privacy e crittografia: VPN, e-mail, gestore di password, archiviazione cloud e Lumo, un assistente di intelligenza artificiale. I prodotti hanno un piano gratuito, e quelli a pagamento si possono sottoscrivere uno alla volta o insieme in Proton Unlimited. Questa pagina raccoglie i link di Cecília per ogni prodotto. Gli abbonamenti fatti con i link possono generare una commissione per Em Casa com Cecília, senza costi aggiuntivi per chi si abbona.',
     brandLogoAlt: 'Logo Proton',
@@ -2550,54 +2550,54 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
         name: 'Proton VPN',
         url: 'https://go.getproton.me/SH39K',
         description:
-          'Fino al 75% di sconto con il link di Cecília. VPN con piano gratuito e VPN Plus, per un massimo di 10 dispositivi e server in più di 140 paesi. Il link porta anche a Proton Unlimited.',
+          'Fino al 70% di sconto sul piano di 2 anni e fino al 60% su quello di 1 anno con il link di Cecília. VPN con piano gratuito e VPN Plus, per un massimo di 10 dispositivi e server in più di 140 paesi. Il link porta anche a Proton Unlimited, con fino al 30% di sconto sul piano di 1 anno.',
       },
       {
         name: 'Proton Mail',
         url: 'https://go.getproton.me/SH39L',
-        description: 'Fino al 75% di sconto con il link di Cecília. E-mail con crittografia end-to-end, con piano gratuito e piani a pagamento con più spazio e indirizzi.',
+        description: 'Fino all\'80% di sconto sul piano mensile e fino al 40% su quello annuale con il link di Cecília. E-mail con crittografia end-to-end, con piano gratuito e piani a pagamento con più spazio e indirizzi.',
       },
       {
         name: 'Proton Pass',
         url: 'https://go.getproton.me/SH39M',
-        description: 'Fino al 75% di sconto con il link di Cecília. Gestore di password con crittografia, per conservare password, carte e note e compilare i login nel browser e sul telefono.',
+        description: 'Fino all\'80% di sconto sul piano mensile, fino al 60% su quello di 2 anni e fino al 40% su quello di 1 anno con il link di Cecília. Gestore di password con crittografia, per conservare password, carte e note e compilare i login nel browser e sul telefono.',
       },
       {
         name: 'Proton Drive',
         url: 'https://go.getproton.me/SH39N',
-        description: 'Fino al 75% di sconto con il link di Cecília. Archiviazione cloud con crittografia end-to-end per foto e documenti, con piano gratuito.',
+        description: 'Fino all\'80% di sconto sul piano mensile e fino al 40% su quello annuale con il link di Cecília. Archiviazione cloud con crittografia end-to-end per foto e documenti, con piano gratuito.',
       },
       {
         name: 'Lumo',
         url: 'https://go.getproton.me/SH39O',
-        description: 'Fino al 75% di sconto con il link di Cecília. L\'assistente di intelligenza artificiale di Proton, pensato per conversare senza rinunciare alla privacy.',
+        description: 'Fino al 23% di sconto sul piano di 1 anno con il link di Cecília. L\'assistente di intelligenza artificiale di Proton, pensato per conversare senza rinunciare alla privacy.',
       },
     ],
     faqs: [
       {
-        question: 'Quanto sconto offre Proton per il Black Friday?',
+        question: 'Quanto sconto offre Proton?',
         answer:
-          'Fino al 75% di sconto su tutte le linee con i link di Cecília: Proton VPN, Mail, Pass, Drive, Lumo e Proton Unlimited. Lo sconto di ogni piano compare nella pagina dei piani che il link apre, e il prezzo finale, al pagamento.',
+          'Con i link di Cecília: Mail, Pass e Drive hanno fino all\'80% di sconto sul piano mensile e fino al 40% su quello annuale (Pass arriva fino al 60% su quello di 2 anni); Proton VPN fino al 70% su quello di 2 anni e fino al 60% su quello di 1 anno; e, sul piano di 1 anno, Proton Unlimited fino al 30% e Lumo fino al 23%. Sono le percentuali comunicate da Proton il 1º dicembre 2026; il prezzo finale e quello del rinnovo compaiono al pagamento.',
       },
       {
         question: 'Cecília ha un coupon Proton?',
         answer:
-          'Non serve alcun coupon: per il Black Friday, i link di Cecília aprono già Proton con fino al 75% di sconto. Basta toccare il pulsante del prodotto che vuoi, scegliere il piano e abbonarti, senza alcun codice da incollare al pagamento.',
+          'Non serve alcun coupon: i link di Cecília aprono già Proton con lo sconto, fino all\'80% secondo il prodotto e la durata. Basta toccare il pulsante del prodotto che vuoi, scegliere il piano e abbonarti, senza alcun codice da incollare al pagamento.',
       },
       {
         question: 'Proton rimborsa i soldi se non mi piace?',
         answer:
-          'Sì. Secondo la pagina dei piani di Proton VPN, letta il 17 novembre 2026, Proton rimborsa qualsiasi abbonamento se il rimborso viene richiesto entro 30 giorni. I pagamenti in contanti e con bonifico bancario non sono rimborsabili, secondo il centro assistenza di Proton.',
+          'Sì. Secondo la pagina dei piani di Proton VPN, letta il 1º dicembre 2026, Proton rimborsa qualsiasi abbonamento se il rimborso viene richiesto entro 30 giorni. I pagamenti in contanti e con bonifico bancario non sono rimborsabili, secondo il centro assistenza di Proton.',
       },
       {
         question: 'Proton ha un piano gratuito?',
         answer:
-          'Sì. Secondo le pagine dei piani lette il 17 novembre 2026, Proton VPN gratuito protegge 1 dispositivo alla volta, con server in 10 paesi, e l\'account gratuito include e-mail e 5 GB su Proton Drive. I piani a pagamento sbloccano più dispositivi, spazio e funzioni.',
+          'Sì. Secondo le pagine dei piani lette il 1º dicembre 2026, Proton VPN gratuito protegge 1 dispositivo alla volta, con server in 10 paesi, e l\'account gratuito include e-mail e 5 GB su Proton Drive. I piani a pagamento sbloccano più dispositivi, spazio e funzioni.',
       },
       {
         question: 'Quali metodi di pagamento accetta Proton?',
         answer:
-          'Secondo il centro assistenza di Proton, letto il 17 novembre 2026: carta di credito e di debito, PayPal, Apple Pay, Google Pay, Bitcoin, contanti e bonifico bancario. I prezzi compaiono in dollari, euro o franchi svizzeri.',
+          'Secondo il centro assistenza di Proton, letto il 1º dicembre 2026: carta di credito e di debito, PayPal, Apple Pay, Google Pay, Bitcoin, contanti e bonifico bancario. Le valute principali sono dollaro, euro e franco svizzero; in alcuni paesi Proton può addebitare anche nella valuta locale con carta, PayPal, Apple Pay e Google Pay.',
       },
       {
         question: 'Che cos\'è Proton Unlimited?',
@@ -2616,31 +2616,31 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
       },
     ],
     linkInstructions: [
-      'Scegli il prodotto in “Link di Proton per prodotto” oppure tocca “Ottieni fino al 75% di sconto con il link”: il link di Cecília apre il sito ufficiale, senza copiare nulla.',
-      'Confronta i piani: i prodotti hanno un piano gratuito e piani a pagamento, mensili o annuali.',
-      'Crea un account Proton, o accedi al tuo, e controlla il prezzo al pagamento, nella valuta che Proton mostra.',
+      'Scegli il prodotto in “Link di Proton per prodotto” oppure tocca “Ottieni fino all\'80% di sconto con il link”: il link di Cecília apre il sito ufficiale, senza copiare nulla.',
+      'Confronta i piani: i prodotti hanno un piano gratuito e piani a pagamento, e lo sconto cambia secondo la durata.',
+      'Crea un account Proton, o accedi al tuo, e controlla al pagamento il prezzo, nella valuta che Proton mostra, e l\'importo del rinnovo.',
       'Se non ti piace, chiedi il rimborso nei primi 30 giorni.',
     ],
     linkNote:
-      'Per il Black Friday, i link di Cecília aprono Proton con fino al 75% di sconto, senza codice da copiare: lo sconto di ogni piano compare nella pagina dei piani, e il prezzo finale, al pagamento.',
+      'I link di Cecília aprono Proton con fino all\'80% di sconto, senza codice da copiare: lo sconto cambia secondo il prodotto e la durata, e il prezzo finale compare al pagamento.',
   },
   ko: {
-    discount: '최대 75% 할인',
+    discount: '최대 80% 할인',
     offerTypeLabel: '혜택',
     offerTypeLabelPlural: '혜택',
-    offerActionLabel: '링크로 최대 75% 할인 받기',
+    offerActionLabel: '링크로 최대 80% 할인 받기',
     category: '개인정보를 지키는 VPN, 이메일, 비밀번호, 클라우드',
-    shortDescription: 'Cecília의 링크로 Proton VPN, Mail, Pass, Drive, Lumo 최대 75% 할인',
+    shortDescription: 'Cecília의 링크로 Proton Mail, Pass, Drive 월간 요금제 최대 80% 할인, VPN 최대 70% 할인',
     longDescription:
-      '블랙 프라이데이 기간 동안 Cecília의 링크로 Proton의 모든 제품군이 최대 75% 할인됩니다: Proton VPN, Mail, Pass, Drive, Lumo, Proton Unlimited. 제품 버튼을 누르고 요금제를 선택해 구독하기만 하면 되며, 복사할 코드는 없습니다. 마음에 들지 않으면 30일 이내에 환불을 신청할 경우 Proton이 구독 금액을 환불해 줍니다.',
-    metaTitle: 'Proton 블랙 프라이데이: Cecília 링크로 최대 75% 할인',
+      'Cecília의 링크로 Proton을 최대 80% 할인받을 수 있으며, 할인율은 제품과 구독 기간에 따라 다릅니다: Mail, Pass, Drive는 월간 요금제 최대 80%, Proton VPN은 2년 요금제 최대 70%, Proton Unlimited는 1년 요금제 최대 30%, Lumo는 1년 요금제 최대 23% 할인입니다. 제품 버튼을 누르고 요금제를 선택해 구독하기만 하면 되며, 복사할 코드는 없습니다. 마음에 들지 않으면 30일 이내에 환불을 신청할 경우 Proton이 구독 금액을 환불해 줍니다.',
+    metaTitle: 'Proton 쿠폰? Cecília 링크로 최대 80% 할인',
     metaDescription:
-      'Cecília의 링크로 블랙 프라이데이 Proton 최대 75% 할인: VPN, Mail, Pass, Drive, Lumo. 코드 없이, 30일 이내 환불 가능.',
+      'Cecília의 링크로 Proton Mail, Pass, Drive 월간 요금제 최대 80%, VPN 최대 70% 할인. 코드 없이, 30일 이내 환불 가능.',
     eligibleCategories: 'Proton VPN, Proton Mail, Proton Pass, Proton Drive, Lumo, Proton Unlimited의 유료 요금제',
-    validity: 'Proton의 블랙 프라이데이 프로모션으로, 종료일은 발표되지 않았습니다. 최종 가격은 구독하는 날 Proton이 결제 화면에 표시하는 금액입니다',
+    validity: '종료일은 발표되지 않았습니다. 할인율은 제품과 구독 기간에 따라 다르며, 최종 가격은 구독하는 날 Proton이 결제 화면에 표시하는 금액입니다',
     reusable: '링크는 구독할 때마다 사용할 수 있습니다',
     shipping: '해당 없음: 요금제는 디지털 상품이며 Proton 계정에서 바로 적용됩니다',
-    combinable: 'Cecília의 링크는 블랙 프라이데이 최대 75% 할인이 적용된 Proton을 엽니다. 추가로 더할 코드는 없습니다',
+    combinable: 'Cecília의 링크는 제품과 구독 기간에 따라 최대 80% 할인이 적용된 Proton을 엽니다. 추가로 더할 코드는 없습니다',
     aboutBrand:
       'Proton은 개인정보 보호와 암호화에 집중하는 스위스 기업으로, VPN, 이메일, 비밀번호 관리자, 클라우드 저장소, 그리고 인공지능 어시스턴트 Lumo를 제공합니다. 제품마다 무료 요금제가 있으며, 유료 요금제는 하나씩 구독하거나 Proton Unlimited로 함께 구독할 수 있습니다. 이 페이지에는 제품별 Cecília의 링크를 모았습니다. 링크로 구독하면 Em Casa com Cecília가 수수료를 받을 수 있으며, 구독자에게 추가 비용은 없습니다.',
     brandLogoAlt: 'Proton 로고',
@@ -2649,54 +2649,54 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
         name: 'Proton VPN',
         url: 'https://go.getproton.me/SH39K',
         description:
-          'Cecília의 링크로 최대 75% 할인. 무료 요금제와 최대 10대 기기, 140개국 이상 서버를 지원하는 VPN Plus가 있는 VPN. 이 링크는 Proton Unlimited로도 연결됩니다.',
+          'Cecília의 링크로 2년 요금제 최대 70%, 1년 요금제 최대 60% 할인. 무료 요금제와 최대 10대 기기, 140개국 이상 서버를 지원하는 VPN Plus가 있는 VPN. 이 링크는 Proton Unlimited로도 연결되며, Proton Unlimited는 1년 요금제가 최대 30% 할인됩니다.',
       },
       {
         name: 'Proton Mail',
         url: 'https://go.getproton.me/SH39L',
-        description: 'Cecília의 링크로 최대 75% 할인. 종단 간 암호화 이메일. 무료 요금제와 저장 공간과 주소가 더 많은 유료 요금제가 있습니다.',
+        description: 'Cecília의 링크로 월간 요금제 최대 80%, 연간 요금제 최대 40% 할인. 종단 간 암호화 이메일. 무료 요금제와 저장 공간과 주소가 더 많은 유료 요금제가 있습니다.',
       },
       {
         name: 'Proton Pass',
         url: 'https://go.getproton.me/SH39M',
-        description: 'Cecília의 링크로 최대 75% 할인. 비밀번호, 카드, 메모를 보관하고 브라우저와 휴대폰에서 로그인 정보를 자동으로 입력해 주는 암호화 비밀번호 관리자입니다.',
+        description: 'Cecília의 링크로 월간 요금제 최대 80%, 2년 요금제 최대 60%, 1년 요금제 최대 40% 할인. 비밀번호, 카드, 메모를 보관하고 브라우저와 휴대폰에서 로그인 정보를 자동으로 입력해 주는 암호화 비밀번호 관리자입니다.',
       },
       {
         name: 'Proton Drive',
         url: 'https://go.getproton.me/SH39N',
-        description: 'Cecília의 링크로 최대 75% 할인. 사진과 문서를 위한 종단 간 암호화 클라우드 저장소. 무료 요금제가 있습니다.',
+        description: 'Cecília의 링크로 월간 요금제 최대 80%, 연간 요금제 최대 40% 할인. 사진과 문서를 위한 종단 간 암호화 클라우드 저장소. 무료 요금제가 있습니다.',
       },
       {
         name: 'Lumo',
         url: 'https://go.getproton.me/SH39O',
-        description: 'Cecília의 링크로 최대 75% 할인. 개인정보를 포기하지 않고 대화할 수 있도록 만든 Proton의 인공지능 어시스턴트입니다.',
+        description: 'Cecília의 링크로 1년 요금제 최대 23% 할인. 개인정보를 포기하지 않고 대화할 수 있도록 만든 Proton의 인공지능 어시스턴트입니다.',
       },
     ],
     faqs: [
       {
-        question: 'Proton은 블랙 프라이데이에 얼마나 할인해 주나요?',
+        question: 'Proton은 얼마나 할인해 주나요?',
         answer:
-          'Cecília의 링크로 Proton VPN, Mail, Pass, Drive, Lumo, Proton Unlimited 등 모든 제품군이 최대 75% 할인됩니다. 각 요금제의 할인은 링크가 여는 요금제 페이지에 표시되고, 최종 가격은 결제 화면에서 확인할 수 있습니다.',
+          'Cecília의 링크 기준으로 Mail, Pass, Drive는 월간 요금제 최대 80%, 연간 요금제 최대 40% 할인되며(Pass는 2년 요금제 최대 60%), Proton VPN은 2년 요금제 최대 70%, 1년 요금제 최대 60% 할인됩니다. 1년 요금제 기준으로 Proton Unlimited는 최대 30%, Lumo는 최대 23% 할인됩니다. 2026년 12월 1일에 Proton이 알려 준 할인율이며, 최종 가격과 갱신 가격은 결제 화면에 표시됩니다.',
       },
       {
         question: 'Cecília에게 Proton 쿠폰이 있나요?',
         answer:
-          '쿠폰은 필요 없습니다. 블랙 프라이데이 기간에는 Cecília의 링크가 이미 최대 75% 할인이 적용된 Proton을 엽니다. 원하는 제품의 버튼을 누르고 요금제를 선택해 구독하기만 하면 되며, 결제 화면에 붙여넣을 코드는 없습니다.',
+          '쿠폰은 필요 없습니다. Cecília의 링크는 이미 할인이 적용된 Proton을 열며, 할인율은 제품과 구독 기간에 따라 최대 80%입니다. 원하는 제품의 버튼을 누르고 요금제를 선택해 구독하기만 하면 되며, 결제 화면에 붙여넣을 코드는 없습니다.',
       },
       {
         question: '마음에 들지 않으면 Proton이 환불해 주나요?',
         answer:
-          '네. 2026년 11월 17일에 확인한 Proton VPN 요금제 페이지에 따르면, 30일 안에 환불을 요청하면 Proton이 모든 구독을 환불합니다. Proton 고객센터에 따르면 현금과 계좌 이체로 결제한 경우에는 환불되지 않습니다.',
+          '네. 2026년 12월 1일에 확인한 Proton VPN 요금제 페이지에 따르면, 30일 안에 환불을 요청하면 Proton이 모든 구독을 환불합니다. Proton 고객센터에 따르면 현금과 계좌 이체로 결제한 경우에는 환불되지 않습니다.',
       },
       {
         question: 'Proton에는 무료 요금제가 있나요?',
         answer:
-          '있습니다. 2026년 11월 17일에 확인한 요금제 페이지에 따르면, 무료 Proton VPN은 한 번에 1대의 기기를 보호하며 10개국 서버를 쓸 수 있고, 무료 계정에는 이메일과 Proton Drive 5GB가 포함됩니다. 유료 요금제는 더 많은 기기, 저장 공간, 기능을 제공합니다.',
+          '있습니다. 2026년 12월 1일에 확인한 요금제 페이지에 따르면, 무료 Proton VPN은 한 번에 1대의 기기를 보호하며 10개국 서버를 쓸 수 있고, 무료 계정에는 이메일과 Proton Drive 5GB가 포함됩니다. 유료 요금제는 더 많은 기기, 저장 공간, 기능을 제공합니다.',
       },
       {
         question: 'Proton에서는 어떤 결제 수단을 사용할 수 있나요?',
         answer:
-          '2026년 11월 17일에 확인한 Proton 고객센터에 따르면 신용카드와 체크카드, PayPal, Apple Pay, Google Pay, 비트코인, 현금, 계좌 이체를 사용할 수 있습니다. 가격은 달러, 유로 또는 스위스 프랑으로 표시됩니다.',
+          '2026년 12월 1일에 확인한 Proton 고객센터에 따르면 신용카드와 체크카드, PayPal, Apple Pay, Google Pay, 비트코인, 현금, 계좌 이체를 사용할 수 있습니다. 주요 통화는 달러, 유로, 스위스 프랑이며, 일부 국가에서는 Proton이 카드, PayPal, Apple Pay, Google Pay로 현지 통화로도 청구할 수 있습니다.',
       },
       {
         question: 'Proton Unlimited는 무엇인가요?',
@@ -2715,31 +2715,31 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
       },
     ],
     linkInstructions: [
-      '“제품별 Proton 링크”에서 제품을 고르거나 “링크로 최대 75% 할인 받기”를 누르세요. Cecília의 링크로 공식 사이트가 열리며, 복사할 것은 없습니다.',
-      '요금제를 비교하세요. 제품마다 무료 요금제와 월간 또는 연간 유료 요금제가 있습니다.',
-      'Proton 계정을 만들거나 기존 계정으로 로그인한 뒤, Proton이 표시하는 통화로 결제 화면의 가격을 확인하세요.',
+      '“제품별 Proton 링크”에서 제품을 고르거나 “링크로 최대 80% 할인 받기”를 누르세요. Cecília의 링크로 공식 사이트가 열리며, 복사할 것은 없습니다.',
+      '요금제를 비교하세요. 제품마다 무료 요금제와 유료 요금제가 있으며, 할인율은 구독 기간에 따라 다릅니다.',
+      'Proton 계정을 만들거나 기존 계정으로 로그인한 뒤, 결제 화면에서 Proton이 표시하는 통화의 가격과 갱신 금액을 확인하세요.',
       '마음에 들지 않으면 처음 30일 안에 환불을 요청하세요.',
     ],
     linkNote:
-      '블랙 프라이데이 기간에는 Cecília의 링크가 최대 75% 할인이 적용된 Proton을 엽니다. 복사할 코드는 없으며, 각 요금제의 할인은 요금제 페이지에, 최종 가격은 결제 화면에 표시됩니다.',
+      'Cecília의 링크는 최대 80% 할인이 적용된 Proton을 엽니다. 복사할 코드는 없으며, 할인율은 제품과 구독 기간에 따라 다르고 최종 가격은 결제 화면에 표시됩니다.',
   },
   ja: {
-    discount: '最大75%オフ',
+    discount: '最大80%オフ',
     offerTypeLabel: 'オファー',
     offerTypeLabelPlural: 'オファー',
-    offerActionLabel: 'リンクから最大75%オフを手に入れる',
+    offerActionLabel: 'リンクから最大80%オフを手に入れる',
     category: 'プライバシーを守る VPN、メール、パスワード、クラウド',
-    shortDescription: 'Cecília のリンクから Proton VPN、Mail、Pass、Drive、Lumo が最大75%オフ',
+    shortDescription: 'Cecília のリンクから Proton Mail、Pass、Drive の月払いプランが最大80%オフ、VPN が最大70%オフ',
     longDescription:
-      'ブラックフライデーの間、Cecília のリンクから Proton の全ラインが最大75%オフです：Proton VPN、Mail、Pass、Drive、Lumo、Proton Unlimited。製品のボタンをタップしてプランを選び、契約するだけで、コピーするコードは必要ありません。気に入らなかった場合も、30日以内に返金を申請すれば Proton が契約料金を返金します。',
-    metaTitle: 'Proton ブラックフライデー：Cecília のリンクで最大75%オフ',
+      'Cecília のリンクから Proton が最大80%オフです。割引は製品と契約期間によって異なります：Mail、Pass、Drive は月払いプランが最大80%オフ、Proton VPN は 2 年プランが最大70%オフ、Proton Unlimited は 1 年プランが最大30%オフ、Lumo は 1 年プランが最大23%オフです。製品のボタンをタップしてプランを選び、契約するだけで、コピーするコードは必要ありません。気に入らなかった場合も、30日以内に返金を申請すれば Proton が契約料金を返金します。',
+    metaTitle: 'Proton クーポン？Cecília のリンクで最大80%オフ',
     metaDescription:
-      'Cecília のリンクから Proton がブラックフライデーで最大75%オフ：VPN、Mail、Pass、Drive、Lumo。コード不要、30日以内なら返金可能です。',
+      'Cecília のリンクから Proton Mail、Pass、Drive の月払いプランが最大80%オフ、VPN が最大70%オフ。コード不要、30日以内なら返金可能です。',
     eligibleCategories: 'Proton VPN、Proton Mail、Proton Pass、Proton Drive、Lumo、Proton Unlimited の有料プラン',
-    validity: 'Proton のブラックフライデー特典で、終了日は発表されていません。最終価格は、契約日に Proton がチェックアウトで表示する金額です',
+    validity: '終了日は発表されていません。割引は製品と契約期間によって異なり、最終価格は契約日に Proton がチェックアウトで表示する金額です',
     reusable: 'リンクは契約のたびに使えます',
     shipping: '該当しません。プランはデジタル商品で、Proton アカウントですぐに使えます',
-    combinable: 'Cecília のリンクからは、ブラックフライデーの最大75%オフで Proton が開きます。上乗せするコードはありません',
+    combinable: 'Cecília のリンクからは、製品と契約期間に応じて最大80%オフで Proton が開きます。上乗せするコードはありません',
     aboutBrand:
       'Proton は、プライバシーと暗号化に力を入れるスイスの企業で、VPN、メール、パスワードマネージャー、クラウドストレージ、そして AI アシスタントの Lumo を提供しています。どの製品にも無料プランがあり、有料プランは 1 つずつでも、Proton Unlimited でまとめても契約できます。このページでは製品ごとの Cecília のリンクをまとめています。リンクから契約すると Em Casa com Cecília に報酬が入ることがありますが、契約者の追加負担はありません。',
     brandLogoAlt: 'Proton のロゴ',
@@ -2748,54 +2748,54 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
         name: 'Proton VPN',
         url: 'https://go.getproton.me/SH39K',
         description:
-          'Cecília のリンクから最大75%オフ。 無料プランと、最大 10 台のデバイスと 140 か国以上のサーバーに対応する VPN Plus がある VPN。このリンクは Proton Unlimited にもつながります。',
+          'Cecília のリンクから、2 年プランが最大70%オフ、1 年プランが最大60%オフ。 無料プランと、最大 10 台のデバイスと 140 か国以上のサーバーに対応する VPN Plus がある VPN。このリンクは Proton Unlimited にもつながり、Proton Unlimited の 1 年プランは最大30%オフです。',
       },
       {
         name: 'Proton Mail',
         url: 'https://go.getproton.me/SH39L',
-        description: 'Cecília のリンクから最大75%オフ。 エンドツーエンド暗号化のメール。無料プランと、容量とアドレスが増える有料プランがあります。',
+        description: 'Cecília のリンクから、月払いプランが最大80%オフ、年払いプランが最大40%オフ。 エンドツーエンド暗号化のメール。無料プランと、容量とアドレスが増える有料プランがあります。',
       },
       {
         name: 'Proton Pass',
         url: 'https://go.getproton.me/SH39M',
-        description: 'Cecília のリンクから最大75%オフ。 パスワード、カード、メモを保管し、ブラウザとスマートフォンでログイン情報を自動入力できる、暗号化パスワードマネージャーです。',
+        description: 'Cecília のリンクから、月払いプランが最大80%オフ、2 年プランが最大60%オフ、1 年プランが最大40%オフ。 パスワード、カード、メモを保管し、ブラウザとスマートフォンでログイン情報を自動入力できる、暗号化パスワードマネージャーです。',
       },
       {
         name: 'Proton Drive',
         url: 'https://go.getproton.me/SH39N',
-        description: 'Cecília のリンクから最大75%オフ。 写真や書類のためのエンドツーエンド暗号化クラウドストレージ。無料プランがあります。',
+        description: 'Cecília のリンクから、月払いプランが最大80%オフ、年払いプランが最大40%オフ。 写真や書類のためのエンドツーエンド暗号化クラウドストレージ。無料プランがあります。',
       },
       {
         name: 'Lumo',
         url: 'https://go.getproton.me/SH39O',
-        description: 'Cecília のリンクから最大75%オフ。 プライバシーを手放さずに会話できるよう作られた、Proton の AI アシスタントです。',
+        description: 'Cecília のリンクから、1 年プランが最大23%オフ。 プライバシーを手放さずに会話できるよう作られた、Proton の AI アシスタントです。',
       },
     ],
     faqs: [
       {
-        question: 'Proton のブラックフライデーの割引はどのくらいですか？',
+        question: 'Proton の割引はどのくらいですか？',
         answer:
-          'Cecília のリンクから、Proton VPN、Mail、Pass、Drive、Lumo、Proton Unlimited の全ラインが最大75%オフです。各プランの割引はリンク先のプランページに表示され、最終価格はチェックアウトで確認できます。',
+          'Cecília のリンクからの場合、Mail、Pass、Drive は月払いプランが最大80%オフ、年払いプランが最大40%オフです（Pass の 2 年プランは最大60%オフ）。Proton VPN は 2 年プランが最大70%オフ、1 年プランが最大60%オフです。1 年プランでは、Proton Unlimited が最大30%オフ、Lumo が最大23%オフです。これは2026年12月1日に Proton から提供された割引率で、最終価格と更新時の価格はチェックアウトに表示されます。',
       },
       {
         question: 'Cecília に Proton のクーポンはありますか？',
         answer:
-          'クーポンは不要です。ブラックフライデーの間は、Cecília のリンクから開くだけで Proton が最大75%オフになります。ご希望の製品のボタンをタップしてプランを選び、契約するだけで、チェックアウトで貼り付けるコードはありません。',
+          'クーポンは不要です。Cecília のリンクから開くだけで、割引が適用された状態の Proton が表示されます。割引は製品と契約期間に応じて最大80%オフです。ご希望の製品のボタンをタップしてプランを選び、契約するだけで、チェックアウトで貼り付けるコードはありません。',
       },
       {
         question: '気に入らなかった場合、Proton は返金してくれますか？',
         answer:
-          'はい。2026年11月17日に確認した Proton VPN のプランのページによると、30 日以内に返金を申請すれば、Proton はどのサブスクリプションも返金します。Proton のヘルプセンターによると、現金と銀行振込での支払いは返金の対象外です。',
+          'はい。2026年12月1日に確認した Proton VPN のプランのページによると、30 日以内に返金を申請すれば、Proton はどのサブスクリプションも返金します。Proton のヘルプセンターによると、現金と銀行振込での支払いは返金の対象外です。',
       },
       {
         question: 'Proton に無料プランはありますか？',
         answer:
-          'あります。2026年11月17日に確認したプランのページによると、無料の Proton VPN は同時に 1 台のデバイスを保護し、10 か国のサーバーを使えます。無料アカウントにはメールと Proton Drive の 5 GB が含まれます。有料プランでは、デバイス数、容量、機能が増えます。',
+          'あります。2026年12月1日に確認したプランのページによると、無料の Proton VPN は同時に 1 台のデバイスを保護し、10 か国のサーバーを使えます。無料アカウントにはメールと Proton Drive の 5 GB が含まれます。有料プランでは、デバイス数、容量、機能が増えます。',
       },
       {
         question: 'Proton ではどの支払い方法が使えますか？',
         answer:
-          '2026年11月17日に確認した Proton のヘルプセンターによると、クレジットカードとデビットカード、PayPal、Apple Pay、Google Pay、ビットコイン、現金、銀行振込が使えます。価格はドル、ユーロ、スイスフランで表示されます。',
+          '2026年12月1日に確認した Proton のヘルプセンターによると、クレジットカードとデビットカード、PayPal、Apple Pay、Google Pay、ビットコイン、現金、銀行振込が使えます。主な通貨はドル、ユーロ、スイスフランです。一部の国では、カード、PayPal、Apple Pay、Google Pay で Proton が現地通貨でも請求する場合があります。',
       },
       {
         question: 'Proton Unlimited とは何ですか？',
@@ -2814,31 +2814,31 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
       },
     ],
     linkInstructions: [
-      '「製品別の Proton リンク」から製品を選ぶか、「リンクから最大75%オフを手に入れる」をタップします。Cecília のリンクで公式サイトが開くので、コピーするものはありません。',
-      'プランを比べます。どの製品にも無料プランと、月払いまたは年払いの有料プランがあります。',
-      'Proton アカウントを作成するか、お持ちのアカウントにログインし、Proton が表示する通貨で決済画面の価格を確認します。',
+      '「製品別の Proton リンク」から製品を選ぶか、「リンクから最大80%オフを手に入れる」をタップします。Cecília のリンクで公式サイトが開くので、コピーするものはありません。',
+      'プランを比べます。どの製品にも無料プランと有料プランがあり、割引は契約期間によって異なります。',
+      'Proton アカウントを作成するか、お持ちのアカウントにログインし、決済画面で Proton が表示する通貨の価格と、更新時の金額を確認します。',
       '気に入らなかった場合は、最初の 30 日以内に返金を申請します。',
     ],
     linkNote:
-      'ブラックフライデーの間、Cecília のリンクから最大75%オフで Proton が開きます。コピーするコードはありません。各プランの割引はプランページに表示され、最終価格はチェックアウトで確認できます。',
+      'Cecília のリンクから最大80%オフで Proton が開きます。コピーするコードはありません。割引は製品と契約期間によって異なり、最終価格はチェックアウトで確認できます。',
   },
   'zh-hant': {
-    discount: '最高 75% 折扣',
+    discount: '最高 80% 折扣',
     offerTypeLabel: '優惠',
     offerTypeLabelPlural: '優惠',
-    offerActionLabel: '透過連結領取最高 75% 折扣',
+    offerActionLabel: '透過連結領取最高 80% 折扣',
     category: '注重私隱的 VPN、電郵、密碼及雲端儲存',
-    shortDescription: '透過 Cecília 的連結，Proton VPN、Mail、Pass、Drive 和 Lumo 最高 75% 折扣',
+    shortDescription: '透過 Cecília 的連結，Proton Mail、Pass 和 Drive 月付方案最高 80% 折扣，VPN 最高 70% 折扣',
     longDescription:
-      '黑色星期五期間，透過 Cecília 的連結，Proton 全線產品最高享 75% 折扣：Proton VPN、Mail、Pass、Drive、Lumo 和 Proton Unlimited。只需點擊產品按鈕，選擇方案並訂閱即可，無需複製任何代碼。如果不喜歡，在 30 天內申請退款，Proton 會退還訂閱費用。',
-    metaTitle: 'Proton 黑色星期五：透過 Cecília 連結最高 75% 折扣',
+      '透過 Cecília 的連結，Proton 最高享 80% 折扣，折扣因產品和訂閱期限而異：Mail、Pass 和 Drive 的月付方案最高 80% 折扣，Proton VPN 的 2 年方案最高 70% 折扣，Proton Unlimited 的 1 年方案最高 30% 折扣，Lumo 的 1 年方案最高 23% 折扣。只需點擊產品按鈕，選擇方案並訂閱即可，無需複製任何代碼。如果不喜歡，在 30 天內申請退款，Proton 會退還訂閱費用。',
+    metaTitle: 'Proton 優惠碼？透過 Cecília 連結最高 80% 折扣',
     metaDescription:
-      '透過 Cecília 的連結，Proton 黑色星期五最高 75% 折扣：VPN、Mail、Pass、Drive 和 Lumo，無需代碼，30 天內可退款。',
+      '透過 Cecília 的連結，Proton Mail、Pass 和 Drive 月付方案最高 80% 折扣，VPN 最高 70% 折扣。無需代碼，30 天內可退款。',
     eligibleCategories: 'Proton VPN、Proton Mail、Proton Pass、Proton Drive、Lumo 和 Proton Unlimited 的付費方案',
-    validity: 'Proton 的黑色星期五優惠，尚未公布結束日期；最終價格以訂閱當天 Proton 在結帳頁顯示的為準',
+    validity: '尚未公布結束日期；折扣因產品和訂閱期限而異，最終價格以訂閱當天 Proton 在結帳頁顯示的為準',
     reusable: '連結可用於每一次訂閱',
     shipping: '不適用：方案均為數碼產品，會在你的 Proton 帳戶中啟用',
-    combinable: 'Cecília 的連結會以黑色星期五最高 75% 折扣開啟 Proton，無需疊加任何代碼',
+    combinable: 'Cecília 的連結開啟的 Proton 帶有最高 80% 折扣，視產品和訂閱期限而定，無需疊加任何代碼',
     aboutBrand:
       'Proton 是一家專注於私隱和加密的瑞士公司，提供 VPN、電郵、密碼管理器、雲端儲存，以及人工智能助手 Lumo。各產品均設有免費方案，付費方案可逐一訂閱，也可透過 Proton Unlimited 一併訂閱。此頁面整合了 Cecília 為各產品提供的連結。透過連結訂閱，Em Casa com Cecília 可能會獲得佣金，訂閱者無需支付額外費用。',
     brandLogoAlt: 'Proton 標誌',
@@ -2847,54 +2847,54 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
         name: 'Proton VPN',
         url: 'https://go.getproton.me/SH39K',
         description:
-          '透過 Cecília 的連結最高 75% 折扣。 提供免費方案及 VPN Plus 的 VPN，VPN Plus 最多可用於 10 部裝置，伺服器遍及 140 多個國家或地區。此連結亦會帶你前往 Proton Unlimited。',
+          '透過 Cecília 的連結，2 年方案最高 70% 折扣，1 年方案最高 60% 折扣。 提供免費方案及 VPN Plus 的 VPN，VPN Plus 最多可用於 10 部裝置，伺服器遍及 140 多個國家或地區。此連結亦會帶你前往 Proton Unlimited，其 1 年方案最高 30% 折扣。',
       },
       {
         name: 'Proton Mail',
         url: 'https://go.getproton.me/SH39L',
-        description: '透過 Cecília 的連結最高 75% 折扣。 端對端加密電郵，提供免費方案，以及容量和地址更多的付費方案。',
+        description: '透過 Cecília 的連結，月付方案最高 80% 折扣，年付方案最高 40% 折扣。 端對端加密電郵，提供免費方案，以及容量和地址更多的付費方案。',
       },
       {
         name: 'Proton Pass',
         url: 'https://go.getproton.me/SH39M',
-        description: '透過 Cecília 的連結最高 75% 折扣。 加密密碼管理器，可儲存密碼、卡片和筆記，並在瀏覽器和手機上自動填入登入資料。',
+        description: '透過 Cecília 的連結，月付方案最高 80% 折扣，2 年方案最高 60% 折扣，1 年方案最高 40% 折扣。 加密密碼管理器，可儲存密碼、卡片和筆記，並在瀏覽器和手機上自動填入登入資料。',
       },
       {
         name: 'Proton Drive',
         url: 'https://go.getproton.me/SH39N',
-        description: '透過 Cecília 的連結最高 75% 折扣。 為相片和文件提供端對端加密的雲端儲存，設有免費方案。',
+        description: '透過 Cecília 的連結，月付方案最高 80% 折扣，年付方案最高 40% 折扣。 為相片和文件提供端對端加密的雲端儲存，設有免費方案。',
       },
       {
         name: 'Lumo',
         url: 'https://go.getproton.me/SH39O',
-        description: '透過 Cecília 的連結最高 75% 折扣。 Proton 的人工智能助手，讓你在對話時不必犧牲私隱。',
+        description: '透過 Cecília 的連結，1 年方案最高 23% 折扣。 Proton 的人工智能助手，讓你在對話時不必犧牲私隱。',
       },
     ],
     faqs: [
       {
-        question: 'Proton 在黑色星期五有多少折扣？',
+        question: 'Proton 有多少折扣？',
         answer:
-          '透過 Cecília 的連結，Proton 全線產品最高 75% 折扣：Proton VPN、Mail、Pass、Drive、Lumo 和 Proton Unlimited。每個方案的折扣顯示在連結開啟的方案頁面上，最終價格在結帳時顯示。',
+          '透過 Cecília 的連結：Mail、Pass 和 Drive 的月付方案最高 80% 折扣，年付方案最高 40% 折扣（Pass 的 2 年方案最高 60% 折扣）；Proton VPN 的 2 年方案最高 70% 折扣，1 年方案最高 60% 折扣；1 年方案方面，Proton Unlimited 最高 30% 折扣，Lumo 最高 23% 折扣。以上是 Proton 於 2026 年 12 月 1 日提供的折扣百分比；最終價格和續訂價格在結帳時顯示。',
       },
       {
         question: 'Cecília 有 Proton 的優惠碼嗎？',
         answer:
-          '不需要優惠碼：黑色星期五期間，Cecília 的連結開啟的 Proton 已帶有最高 75% 折扣。只需點擊你想要的產品按鈕，選擇方案並訂閱，無需在結帳時貼上任何代碼。',
+          '不需要優惠碼：Cecília 的連結開啟的 Proton 已帶有折扣，視產品和訂閱期限而定，最高 80%。只需點擊你想要的產品按鈕，選擇方案並訂閱，無需在結帳時貼上任何代碼。',
       },
       {
         question: '如果不喜歡，Proton 會退款嗎？',
         answer:
-          '會。根據 2026 年 11 月 17 日查閱的 Proton VPN 方案頁面，只要在 30 天內申請退款，Proton 會退還任何訂閱的費用。根據 Proton 幫助中心，以現金和銀行轉帳付款的訂單不設退款。',
+          '會。根據 2026 年 12 月 1 日查閱的 Proton VPN 方案頁面，只要在 30 天內申請退款，Proton 會退還任何訂閱的費用。根據 Proton 幫助中心，以現金和銀行轉帳付款的訂單不設退款。',
       },
       {
         question: 'Proton 有免費方案嗎？',
         answer:
-          '有。根據 2026 年 11 月 17 日查閱的方案頁面，免費的 Proton VPN 同一時間保護 1 部裝置，可使用 10 個國家或地區的伺服器，免費帳戶包含電郵和 Proton Drive 的 5 GB 空間。付費方案提供更多裝置、容量和功能。',
+          '有。根據 2026 年 12 月 1 日查閱的方案頁面，免費的 Proton VPN 同一時間保護 1 部裝置，可使用 10 個國家或地區的伺服器，免費帳戶包含電郵和 Proton Drive 的 5 GB 空間。付費方案提供更多裝置、容量和功能。',
       },
       {
         question: 'Proton 支援哪些付款方式？',
         answer:
-          '根據 2026 年 11 月 17 日查閱的 Proton 幫助中心，支援信用卡和扣帳卡、PayPal、Apple Pay、Google Pay、比特幣、現金和銀行轉帳。價格以美元、歐元或瑞士法郎顯示。',
+          '根據 2026 年 12 月 1 日查閱的 Proton 幫助中心，支援信用卡和扣帳卡、PayPal、Apple Pay、Google Pay、比特幣、現金和銀行轉帳。主要貨幣為美元、歐元和瑞士法郎；在部分國家或地區，Proton 也可能透過信用卡、PayPal、Apple Pay 和 Google Pay 以當地貨幣收費。',
       },
       {
         question: '什麼是 Proton Unlimited？',
@@ -2913,31 +2913,31 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
       },
     ],
     linkInstructions: [
-      '在「Proton 各產品連結」選擇產品，或點選「透過連結領取最高 75% 折扣」：Cecília 的連結會開啟官方網站，無需複製任何內容。',
-      '比較各方案：每個產品都有免費方案，以及按月或按年計費的付費方案。',
-      '建立 Proton 帳戶，或登入你現有的帳戶，並在結帳時確認價格，貨幣以 Proton 顯示的為準。',
+      '在「Proton 各產品連結」選擇產品，或點選「透過連結領取最高 80% 折扣」：Cecília 的連結會開啟官方網站，無需複製任何內容。',
+      '比較各方案：每個產品都有免費方案和付費方案，折扣因訂閱期限而異。',
+      '建立 Proton 帳戶，或登入你現有的帳戶，並在結帳時確認價格（貨幣以 Proton 顯示的為準）和續訂金額。',
       '如果不喜歡，請在最初 30 天內申請退款。',
     ],
     linkNote:
-      '黑色星期五期間，Cecília 的連結會以最高 75% 折扣開啟 Proton，無需複製代碼：每個方案的折扣顯示在方案頁面上，最終價格在結帳時顯示。',
+      'Cecília 的連結會以最高 80% 折扣開啟 Proton，無需複製代碼：折扣因產品和訂閱期限而異，最終價格在結帳時顯示。',
   },
   'zh-hans': {
-    discount: '最高 75% 折扣',
+    discount: '最高 80% 折扣',
     offerTypeLabel: '优惠',
     offerTypeLabelPlural: '优惠',
-    offerActionLabel: '通过链接领取最高 75% 折扣',
+    offerActionLabel: '通过链接领取最高 80% 折扣',
     category: '注重隐私的 VPN、邮箱、密码和云存储',
-    shortDescription: '通过 Cecília 的链接，Proton VPN、Mail、Pass、Drive 和 Lumo 最高 75% 折扣',
+    shortDescription: '通过 Cecília 的链接，Proton Mail、Pass 和 Drive 月付方案最高 80% 折扣，VPN 最高 70% 折扣',
     longDescription:
-      '黑色星期五期间，通过 Cecília 的链接，Proton 全线产品最高享 75% 折扣：Proton VPN、Mail、Pass、Drive、Lumo 和 Proton Unlimited。只需点击产品按钮，选择方案并订阅即可，无需复制任何代码。如果不喜欢，在 30 天内申请退款，Proton 会退还订阅费用。',
-    metaTitle: 'Proton 黑色星期五：通过 Cecília 链接最高 75% 折扣',
+      '通过 Cecília 的链接，Proton 最高享 80% 折扣，折扣因产品和订阅期限而异：Mail、Pass 和 Drive 的月付方案最高 80% 折扣，Proton VPN 的 2 年方案最高 70% 折扣，Proton Unlimited 的 1 年方案最高 30% 折扣，Lumo 的 1 年方案最高 23% 折扣。只需点击产品按钮，选择方案并订阅即可，无需复制任何代码。如果不喜欢，在 30 天内申请退款，Proton 会退还订阅费用。',
+    metaTitle: 'Proton 优惠码？通过 Cecília 链接最高 80% 折扣',
     metaDescription:
-      '通过 Cecília 的链接，Proton 黑色星期五最高 75% 折扣：VPN、Mail、Pass、Drive 和 Lumo，无需代码，30 天内可退款。',
+      '通过 Cecília 的链接，Proton Mail、Pass 和 Drive 月付方案最高 80% 折扣，VPN 最高 70% 折扣。无需代码，30 天内可退款。',
     eligibleCategories: 'Proton VPN、Proton Mail、Proton Pass、Proton Drive、Lumo 和 Proton Unlimited 的付费方案',
-    validity: 'Proton 的黑色星期五优惠，暂未公布结束日期；最终价格以订阅当天 Proton 在结账页显示的为准',
+    validity: '暂未公布结束日期；折扣因产品和订阅期限而异，最终价格以订阅当天 Proton 在结账页显示的为准',
     reusable: '链接可用于每一次订阅',
     shipping: '不适用：方案均为数字产品，会在你的 Proton 账户中开通',
-    combinable: 'Cecília 的链接会以黑色星期五最高 75% 折扣打开 Proton，无需叠加任何代码',
+    combinable: 'Cecília 的链接打开的 Proton 带有最高 80% 折扣，视产品和订阅期限而定，无需叠加任何代码',
     aboutBrand:
       'Proton 是一家专注于隐私和加密的瑞士公司，提供 VPN、邮箱、密码管理器、云存储，以及人工智能助手 Lumo。各产品均设有免费方案，付费方案可逐一订阅，也可通过 Proton Unlimited 一并订阅。本页汇总了 Cecília 为各产品提供的链接。通过链接订阅，Em Casa com Cecília 可能会获得佣金，订阅者无需支付额外费用。',
     brandLogoAlt: 'Proton 标志',
@@ -2946,54 +2946,54 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
         name: 'Proton VPN',
         url: 'https://go.getproton.me/SH39K',
         description:
-          '通过 Cecília 的链接最高 75% 折扣。 提供免费方案和 VPN Plus 的 VPN，VPN Plus 最多可用于 10 台设备，服务器遍布 140 多个国家或地区。此链接也会带你前往 Proton Unlimited。',
+          '通过 Cecília 的链接，2 年方案最高 70% 折扣，1 年方案最高 60% 折扣。 提供免费方案和 VPN Plus 的 VPN，VPN Plus 最多可用于 10 台设备，服务器遍布 140 多个国家或地区。此链接也会带你前往 Proton Unlimited，其 1 年方案最高 30% 折扣。',
       },
       {
         name: 'Proton Mail',
         url: 'https://go.getproton.me/SH39L',
-        description: '通过 Cecília 的链接最高 75% 折扣。 端到端加密邮箱，提供免费方案，以及容量和地址更多的付费方案。',
+        description: '通过 Cecília 的链接，月付方案最高 80% 折扣，年付方案最高 40% 折扣。 端到端加密邮箱，提供免费方案，以及容量和地址更多的付费方案。',
       },
       {
         name: 'Proton Pass',
         url: 'https://go.getproton.me/SH39M',
-        description: '通过 Cecília 的链接最高 75% 折扣。 加密密码管理器，可保存密码、银行卡和笔记，并在浏览器和手机上自动填写登录信息。',
+        description: '通过 Cecília 的链接，月付方案最高 80% 折扣，2 年方案最高 60% 折扣，1 年方案最高 40% 折扣。 加密密码管理器，可保存密码、银行卡和笔记，并在浏览器和手机上自动填写登录信息。',
       },
       {
         name: 'Proton Drive',
         url: 'https://go.getproton.me/SH39N',
-        description: '通过 Cecília 的链接最高 75% 折扣。 为照片和文档提供端到端加密的云存储，设有免费方案。',
+        description: '通过 Cecília 的链接，月付方案最高 80% 折扣，年付方案最高 40% 折扣。 为照片和文档提供端到端加密的云存储，设有免费方案。',
       },
       {
         name: 'Lumo',
         url: 'https://go.getproton.me/SH39O',
-        description: '通过 Cecília 的链接最高 75% 折扣。 Proton 的人工智能助手，让你在对话时不必牺牲隐私。',
+        description: '通过 Cecília 的链接，1 年方案最高 23% 折扣。 Proton 的人工智能助手，让你在对话时不必牺牲隐私。',
       },
     ],
     faqs: [
       {
-        question: 'Proton 在黑色星期五有多少折扣？',
+        question: 'Proton 有多少折扣？',
         answer:
-          '通过 Cecília 的链接，Proton 全线产品最高 75% 折扣：Proton VPN、Mail、Pass、Drive、Lumo 和 Proton Unlimited。每个方案的折扣显示在链接打开的方案页面上，最终价格在结账时显示。',
+          '通过 Cecília 的链接：Mail、Pass 和 Drive 的月付方案最高 80% 折扣，年付方案最高 40% 折扣（Pass 的 2 年方案最高 60% 折扣）；Proton VPN 的 2 年方案最高 70% 折扣，1 年方案最高 60% 折扣；1 年方案方面，Proton Unlimited 最高 30% 折扣，Lumo 最高 23% 折扣。以上是 Proton 于 2026 年 12 月 1 日提供的折扣百分比；最终价格和续订价格在结账时显示。',
       },
       {
         question: 'Cecília 有 Proton 的优惠码吗？',
         answer:
-          '不需要优惠码：黑色星期五期间，Cecília 的链接打开的 Proton 已带有最高 75% 折扣。只需点击你想要的产品按钮，选择方案并订阅，无需在结账时粘贴任何代码。',
+          '不需要优惠码：Cecília 的链接打开的 Proton 已带有折扣，视产品和订阅期限而定，最高 80%。只需点击你想要的产品按钮，选择方案并订阅，无需在结账时粘贴任何代码。',
       },
       {
         question: '如果不喜欢，Proton 会退款吗？',
         answer:
-          '会。根据 2026 年 11 月 17 日查阅的 Proton VPN 方案页面，只要在 30 天内申请退款，Proton 会退还任何订阅的费用。根据 Proton 帮助中心，以现金和银行转账付款的订单不设退款。',
+          '会。根据 2026 年 12 月 1 日查阅的 Proton VPN 方案页面，只要在 30 天内申请退款，Proton 会退还任何订阅的费用。根据 Proton 帮助中心，以现金和银行转账付款的订单不设退款。',
       },
       {
         question: 'Proton 有免费方案吗？',
         answer:
-          '有。根据 2026 年 11 月 17 日查阅的方案页面，免费的 Proton VPN 同一时间保护 1 台设备，可使用 10 个国家或地区的服务器，免费账户包含邮箱和 Proton Drive 的 5 GB 空间。付费方案提供更多设备、容量和功能。',
+          '有。根据 2026 年 12 月 1 日查阅的方案页面，免费的 Proton VPN 同一时间保护 1 台设备，可使用 10 个国家或地区的服务器，免费账户包含邮箱和 Proton Drive 的 5 GB 空间。付费方案提供更多设备、容量和功能。',
       },
       {
         question: 'Proton 支持哪些付款方式？',
         answer:
-          '根据 2026 年 11 月 17 日查阅的 Proton 帮助中心，支持信用卡和借记卡、PayPal、Apple Pay、Google Pay、比特币、现金和银行转账。价格以美元、欧元或瑞士法郎显示。',
+          '根据 2026 年 12 月 1 日查阅的 Proton 帮助中心，支持信用卡和借记卡、PayPal、Apple Pay、Google Pay、比特币、现金和银行转账。主要货币为美元、欧元和瑞士法郎；在部分国家或地区，Proton 也可能通过银行卡、PayPal、Apple Pay 和 Google Pay 以当地货币收费。',
       },
       {
         question: '什么是 Proton Unlimited？',
@@ -3012,31 +3012,31 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
       },
     ],
     linkInstructions: [
-      '在“Proton 各产品链接”选择产品，或点击“通过链接领取最高 75% 折扣”：Cecília 的链接会打开官方网站，无需复制任何内容。',
-      '比较各方案：每个产品都有免费方案，以及按月或按年计费的付费方案。',
-      '创建 Proton 账户，或登录你现有的账户，并在结账时确认价格，货币以 Proton 显示的为准。',
+      '在“Proton 各产品链接”选择产品，或点击“通过链接领取最高 80% 折扣”：Cecília 的链接会打开官方网站，无需复制任何内容。',
+      '比较各方案：每个产品都有免费方案和付费方案，折扣因订阅期限而异。',
+      '创建 Proton 账户，或登录你现有的账户，并在结账时确认价格（货币以 Proton 显示的为准）和续订金额。',
       '如果不喜欢，请在最初 30 天内申请退款。',
     ],
     linkNote:
-      '黑色星期五期间，Cecília 的链接会以最高 75% 折扣打开 Proton，无需复制代码：每个方案的折扣显示在方案页面上，最终价格在结账时显示。',
+      'Cecília 的链接会以最高 80% 折扣打开 Proton，无需复制代码：折扣因产品和订阅期限而异，最终价格在结账时显示。',
   },
   ar: {
-    discount: 'خصم يصل إلى 75%',
+    discount: 'خصم يصل إلى 80%',
     offerTypeLabel: 'عرض',
     offerTypeLabelPlural: 'عروض',
-    offerActionLabel: 'احصل على خصم يصل إلى 75% عبر الرابط',
+    offerActionLabel: 'احصل على خصم يصل إلى 80% عبر الرابط',
     category: 'الشبكات الافتراضية الخاصة والبريد وكلمات المرور والتخزين السحابي مع حماية الخصوصية',
-    shortDescription: 'خصم يصل إلى 75% على Proton VPN وMail وPass وDrive وLumo عبر روابط سيسيليا',
+    shortDescription: 'خصم يصل إلى 80% على الباقة الشهرية في Proton Mail وPass وDrive وإلى 70% على VPN عبر روابط سيسيليا',
     longDescription:
-      'في الجمعة البيضاء (بلاك فرايدي)، تقدم Proton خصمًا يصل إلى 75% على جميع منتجاتها عبر روابط سيسيليا: Proton VPN وMail وPass وDrive وLumo وProton Unlimited. يكفي أن تضغط على زر المنتج وتختار الباقة وتشترك، دون أي رمز تنسخه. وإن لم يعجبك المنتج، تعيد Proton قيمة الاشتراك إذا طُلب الاسترداد خلال 30 يومًا.',
-    metaTitle: 'Proton الجمعة البيضاء: خصم يصل إلى 75% مع رابط سيسيليا',
+      'تقدم Proton خصمًا يصل إلى 80% عبر روابط سيسيليا، ويختلف الخصم بحسب المنتج ومدة الاشتراك: يصل في Mail وPass وDrive إلى 80% على الباقة الشهرية، وفي Proton VPN إلى 70% على باقة السنتين، وفي Proton Unlimited إلى 30% على باقة السنة الواحدة، وفي Lumo إلى 23% على باقة السنة الواحدة. يكفي أن تضغط على زر المنتج وتختار الباقة وتشترك، دون أي رمز تنسخه. وإن لم يعجبك المنتج، تعيد Proton قيمة الاشتراك إذا طُلب الاسترداد خلال 30 يومًا.',
+    metaTitle: 'كوبون Proton؟ خصم يصل إلى 80% مع رابط سيسيليا',
     metaDescription:
-      'Proton بخصم يصل إلى 75% في الجمعة البيضاء عبر روابط سيسيليا: VPN وMail وPass وDrive وLumo، دون رمز تنسخه ومع استرداد خلال 30 يومًا.',
+      'Proton بخصم يصل إلى 80% على الباقة الشهرية في Mail وPass وDrive وإلى 70% على VPN عبر روابط سيسيليا، دون رمز ومع استرداد خلال 30 يومًا.',
     eligibleCategories: 'الباقات المدفوعة من Proton VPN وProton Mail وProton Pass وProton Drive وLumo وProton Unlimited',
-    validity: 'عرض الجمعة البيضاء من Proton، دون موعد انتهاء معلن؛ السعر النهائي هو ما تعرضه Proton عند الدفع يوم الاشتراك',
+    validity: 'دون موعد انتهاء معلن؛ يختلف الخصم بحسب المنتج ومدة الاشتراك، والسعر النهائي هو ما تعرضه Proton عند الدفع يوم الاشتراك',
     reusable: 'يمكن استخدام الروابط في كل اشتراك',
     shipping: 'لا ينطبق: الباقات رقمية وتُفعَّل في حسابك على Proton',
-    combinable: 'تفتح روابط سيسيليا موقع Proton بخصم يصل إلى 75% في الجمعة البيضاء، دون رمز يضاف فوقه',
+    combinable: 'تفتح روابط سيسيليا موقع Proton بخصم يصل إلى 80% بحسب المنتج ومدة الاشتراك، دون رمز يضاف فوقه',
     aboutBrand:
       'Proton شركة سويسرية متخصصة في الخصوصية والتشفير: شبكة افتراضية خاصة (VPN) وبريد إلكتروني ومدير كلمات مرور وتخزين سحابي وLumo، وهو مساعد بالذكاء الاصطناعي. لمنتجاتها باقة مجانية، ويمكن الاشتراك في المدفوعة منها كل على حدة أو معًا في Proton Unlimited. تجمع هذه الصفحة روابط سيسيليا لكل منتج. قد تحصل Em Casa com Cecília على عمولة من الاشتراكات التي تتم عبر الروابط، دون أي تكلفة إضافية على المشترك.',
     brandLogoAlt: 'شعار Proton',
@@ -3045,54 +3045,54 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
         name: 'Proton VPN',
         url: 'https://go.getproton.me/SH39K',
         description:
-          'خصم يصل إلى 75% عبر رابط سيسيليا. شبكة افتراضية خاصة بباقة مجانية وباقة VPN Plus، لما يصل إلى 10 أجهزة وبخوادم في أكثر من 140 دولة. يقود الرابط أيضًا إلى Proton Unlimited.',
+          'خصم يصل إلى 70% على باقة السنتين وإلى 60% على باقة السنة الواحدة عبر رابط سيسيليا. شبكة افتراضية خاصة بباقة مجانية وباقة VPN Plus، لما يصل إلى 10 أجهزة وبخوادم في أكثر من 140 دولة. يقود الرابط أيضًا إلى Proton Unlimited، بخصم يصل إلى 30% على باقة السنة الواحدة.',
       },
       {
         name: 'Proton Mail',
         url: 'https://go.getproton.me/SH39L',
-        description: 'خصم يصل إلى 75% عبر رابط سيسيليا. بريد إلكتروني بتشفير من طرف إلى طرف، بباقة مجانية وباقات مدفوعة بمساحة وعناوين أكثر.',
+        description: 'خصم يصل إلى 80% على الباقة الشهرية وإلى 40% على الباقة السنوية عبر رابط سيسيليا. بريد إلكتروني بتشفير من طرف إلى طرف، بباقة مجانية وباقات مدفوعة بمساحة وعناوين أكثر.',
       },
       {
         name: 'Proton Pass',
         url: 'https://go.getproton.me/SH39M',
-        description: 'خصم يصل إلى 75% عبر رابط سيسيليا. مدير كلمات مرور مشفر لحفظ كلمات المرور والبطاقات والملاحظات وتعبئة بيانات الدخول في المتصفح وعلى الهاتف.',
+        description: 'خصم يصل إلى 80% على الباقة الشهرية وإلى 60% على باقة السنتين وإلى 40% على باقة السنة الواحدة عبر رابط سيسيليا. مدير كلمات مرور مشفر لحفظ كلمات المرور والبطاقات والملاحظات وتعبئة بيانات الدخول في المتصفح وعلى الهاتف.',
       },
       {
         name: 'Proton Drive',
         url: 'https://go.getproton.me/SH39N',
-        description: 'خصم يصل إلى 75% عبر رابط سيسيليا. تخزين سحابي بتشفير من طرف إلى طرف للصور والمستندات، مع باقة مجانية.',
+        description: 'خصم يصل إلى 80% على الباقة الشهرية وإلى 40% على الباقة السنوية عبر رابط سيسيليا. تخزين سحابي بتشفير من طرف إلى طرف للصور والمستندات، مع باقة مجانية.',
       },
       {
         name: 'Lumo',
         url: 'https://go.getproton.me/SH39O',
-        description: 'خصم يصل إلى 75% عبر رابط سيسيليا. مساعد Proton بالذكاء الاصطناعي، مصمم للمحادثة دون التخلي عن خصوصيتك.',
+        description: 'خصم يصل إلى 23% على باقة السنة الواحدة عبر رابط سيسيليا. مساعد Proton بالذكاء الاصطناعي، مصمم للمحادثة دون التخلي عن خصوصيتك.',
       },
     ],
     faqs: [
       {
-        question: 'كم يبلغ خصم الجمعة البيضاء من Proton؟',
+        question: 'كم يبلغ خصم Proton؟',
         answer:
-          'خصم يصل إلى 75% على جميع المنتجات عبر روابط سيسيليا: Proton VPN وMail وPass وDrive وLumo وProton Unlimited. يظهر خصم كل باقة في صفحة الباقات التي يفتحها الرابط، ويظهر السعر النهائي عند الدفع.',
+          'عبر روابط سيسيليا: يصل الخصم في Mail وPass وDrive إلى 80% على الباقة الشهرية وإلى 40% على الباقة السنوية (ويصل في Pass إلى 60% على باقة السنتين)؛ وفي Proton VPN إلى 70% على باقة السنتين وإلى 60% على باقة السنة الواحدة؛ وعلى باقة السنة الواحدة يصل إلى 30% في Proton Unlimited وإلى 23% في Lumo. هذه هي النسب التي قدمتها Proton في 1 ديسمبر 2026؛ ويظهر السعر النهائي وسعر التجديد عند الدفع.',
       },
       {
         question: 'هل لدى سيسيليا كوبون لـ Proton؟',
         answer:
-          'لا حاجة إلى كوبون: في الجمعة البيضاء تفتح روابط سيسيليا موقع Proton بخصم يصل إلى 75%. يكفي أن تضغط على زر المنتج الذي تريده وتختار الباقة وتشترك، دون أي رمز تلصقه عند الدفع.',
+          'لا حاجة إلى كوبون: تفتح روابط سيسيليا موقع Proton والخصم مطبق، وهو يصل إلى 80% بحسب المنتج ومدة الاشتراك. يكفي أن تضغط على زر المنتج الذي تريده وتختار الباقة وتشترك، دون أي رمز تلصقه عند الدفع.',
       },
       {
         question: 'هل تعيد Proton أموالي إذا لم يعجبني المنتج؟',
         answer:
-          'نعم. بحسب صفحة باقات Proton VPN التي قُرئت في 17 نوفمبر 2026، تعيد Proton قيمة أي اشتراك إذا طُلب الاسترداد خلال 30 يومًا. أما المدفوعات النقدية والتحويلات المصرفية فلا تُسترد، بحسب مركز مساعدة Proton.',
+          'نعم. بحسب صفحة باقات Proton VPN التي قُرئت في 1 ديسمبر 2026، تعيد Proton قيمة أي اشتراك إذا طُلب الاسترداد خلال 30 يومًا. أما المدفوعات النقدية والتحويلات المصرفية فلا تُسترد، بحسب مركز مساعدة Proton.',
       },
       {
         question: 'هل لدى Proton باقة مجانية؟',
         answer:
-          'نعم. بحسب صفحات الباقات التي قُرئت في 17 نوفمبر 2026، تحمي Proton VPN المجانية جهازًا واحدًا في الوقت نفسه، بخوادم في 10 دول، ويشمل الحساب المجاني بريدًا إلكترونيًا و5 غيغابايت على Proton Drive. وتتيح الباقات المدفوعة أجهزة ومساحة وميزات أكثر.',
+          'نعم. بحسب صفحات الباقات التي قُرئت في 1 ديسمبر 2026، تحمي Proton VPN المجانية جهازًا واحدًا في الوقت نفسه، بخوادم في 10 دول، ويشمل الحساب المجاني بريدًا إلكترونيًا و5 غيغابايت على Proton Drive. وتتيح الباقات المدفوعة أجهزة ومساحة وميزات أكثر.',
       },
       {
         question: 'ما وسائل الدفع التي تقبلها Proton؟',
         answer:
-          'بحسب مركز مساعدة Proton، كما قُرئ في 17 نوفمبر 2026: بطاقات الائتمان والخصم وPayPal وApple Pay وGoogle Pay وBitcoin والدفع النقدي والتحويل المصرفي. تظهر الأسعار بالدولار أو اليورو أو الفرنك السويسري.',
+          'بحسب مركز مساعدة Proton، كما قُرئ في 1 ديسمبر 2026: بطاقات الائتمان والخصم وPayPal وApple Pay وGoogle Pay وBitcoin والدفع النقدي والتحويل المصرفي. العملات الرئيسية هي الدولار واليورو والفرنك السويسري؛ وفي بعض البلدان قد تحصّل Proton المبلغ أيضًا بالعملة المحلية عبر البطاقة وPayPal وApple Pay وGoogle Pay.',
       },
       {
         question: 'ما هي Proton Unlimited؟',
@@ -3111,13 +3111,13 @@ const PROTON_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation> =
       },
     ],
     linkInstructions: [
-      'اختر المنتج من «روابط Proton بحسب المنتج» أو اضغط على «احصل على خصم يصل إلى 75% عبر الرابط»: يفتح رابط سيسيليا الموقع الرسمي ولا يوجد شيء تنسخه.',
-      'قارن بين الباقات: لمنتجات Proton باقة مجانية وباقات مدفوعة، شهرية أو سنوية.',
-      'أنشئ حسابًا على Proton أو سجّل الدخول إلى حسابك، وراجع السعر عند الدفع بالعملة التي تعرضها Proton.',
+      'اختر المنتج من «روابط Proton بحسب المنتج» أو اضغط على «احصل على خصم يصل إلى 80% عبر الرابط»: يفتح رابط سيسيليا الموقع الرسمي ولا يوجد شيء تنسخه.',
+      'قارن بين الباقات: لمنتجات Proton باقة مجانية وباقات مدفوعة، ويختلف الخصم بحسب مدة الاشتراك.',
+      'أنشئ حسابًا على Proton أو سجّل الدخول إلى حسابك، وراجع عند الدفع السعر بالعملة التي تعرضها Proton وقيمة التجديد.',
       'إن لم يعجبك المنتج، اطلب الاسترداد خلال الأيام الثلاثين الأولى.',
     ],
     linkNote:
-      'في الجمعة البيضاء تفتح روابط سيسيليا موقع Proton بخصم يصل إلى 75%، دون رمز تنسخه: يظهر خصم كل باقة في صفحة الباقات، ويظهر السعر النهائي عند الدفع.',
+      'تفتح روابط سيسيليا موقع Proton بخصم يصل إلى 80%، دون رمز تنسخه: يختلف الخصم بحسب المنتج ومدة الاشتراك، ويظهر السعر النهائي عند الدفع.',
   },
 };
 
@@ -3139,7 +3139,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     reusable: 'Works on new purchases, for new customers and for those who already have a Hostinger account; renewals are not discounted',
     shipping: 'Does not apply',
     combinable:
-      "Works on top of Hostinger's Black Friday price (in our November 29, 2026 test, the 20% came off the sale price); stacking with other coupons has not been tested",
+      "Works on top of Hostinger's sale price (in our December 1, 2026 test, the 20% came off the Cyber Week price); stacking with other coupons has not been tested",
     aboutBrand:
       'Hostinger is a web hosting company offering hosting plans, a website builder, VPS, domains and email. Em Casa com Cecília has run on Hostinger since 2024, as a Node.js app. SONAR20 is the partnership coupon: 20% off the first period of a new purchase, for new and existing customers.',
     brandLogoAlt: 'Hostinger logo',
@@ -3147,12 +3147,12 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'What is the Hostinger 20% off referral and coupon code?',
         answer:
-          'The Hostinger coupon and referral code is SONAR20, taking 20% off the first period of an eligible new purchase for new and existing customers (in our November 29, 2026 test, 48-month Premium dropped from $95.52 to $76.42). Enter SONAR20 in "Have a coupon code?" in the cart and check "Coupon applied" before paying; renewals charge the list price.',
+          'The Hostinger coupon and referral code is SONAR20, taking 20% off the first period of an eligible new purchase for new and existing customers (in our December 1, 2026 test, 48-month Premium dropped from $95.52 to $76.42). Enter SONAR20 in "Have a coupon code?" in the cart and check "Coupon applied" before paying; renewals charge the list price.',
       },
       {
         question: 'Does the Hostinger coupon SONAR20 work today?',
         answer:
-          'Yes. In our November 29, 2026 test, SONAR20 took 20% off the 48-month Premium plan on Hostinger\'s global site. The date and the amounts of the test are in "How we tested the coupon", on this page.',
+          'Yes. In our December 1, 2026 test, SONAR20 took 20% off the 48-month Premium plan on Hostinger\'s global site. The date and the amounts of the test are in "How we tested the coupon", on this page.',
       },
       {
         question: 'Does SONAR20 work for existing Hostinger customers?',
@@ -3167,7 +3167,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Is there a 15% Hostinger coupon?',
         answer:
-          'SONAR20 gives more: 20% off the first period of a new purchase, for new and existing customers. In our test, the 20% came off the Black Friday price Hostinger was already showing.',
+          'SONAR20 gives more: 20% off the first period of a new purchase, for new and existing customers. In our test, the 20% came off the Cyber Week price Hostinger was already showing.',
       },
       {
         question: 'Does the coupon work on monthly plans?',
@@ -3187,7 +3187,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Does the coupon work during Hostinger\'s Black Friday?',
         answer:
-          'Yes. In our November 29, 2026 test, the 20% from SONAR20 came off the Black Friday price Hostinger was already showing in the cart.',
+          'Yes. In our December 1, 2026 test, the 20% from SONAR20 came off the Cyber Week price Hostinger was already showing in the cart.',
       },
       {
         question: 'Does the discount apply to renewals?',
@@ -3207,9 +3207,9 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     ],
     stacking: [{ benefit: 'promocoes', stacks: 'sim', condition: 'The 20% applies on top of the promotional price Hostinger already shows in the cart' }],
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'hostinger-coupon-code-referral', alt: 'Order summary in the Hostinger cart with the Coupon applied line and the SONAR20 tag' },
-    testedAt: '2026-11-29',
+    testedAt: '2026-12-01',
     testNote:
-      'We typed SONAR20 in the "Have a coupon code?" field of Hostinger\'s cart on the global site, in US dollars, without the referral link and without logging in. On the 48-month Premium plan the total went from $95.52 to $76.42, $19.10 less: 20% on top of the Black Friday price Hostinger was already showing. On the 48-month Unlimited plan, from $133.92 to $107.14. On VPS KVM 2, from $210.96 to $168.77 on 24 months and from $13.99 to $11.19 on 1 month.',
+      'We typed SONAR20 in the "Have a coupon code?" field of Hostinger\'s cart on the global site, in US dollars, without the referral link and without logging in. On the 48-month Premium plan the total went from $95.52 to $76.42, $19.10 less: 20% on top of the Cyber Week price Hostinger was already showing.',
     codeFieldLabel: 'Have a coupon code?',
     codeInstructions: [
       'Copy the code SONAR20 from the card above.',
@@ -3238,7 +3238,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     reusable: 'Funciona en compras nuevas, para clientes nuevos y para quienes ya tienen cuenta en Hostinger; la renovación no tiene descuento',
     shipping: 'No aplica',
     combinable:
-      'Funciona sobre el precio de Black Friday de Hostinger (en nuestra prueba del 29 de noviembre de 2026, el 20% se aplicó sobre el precio de oferta); no se ha probado combinarlo con otros cupones',
+      'Funciona sobre el precio de Black Friday de Hostinger (en nuestra prueba del 1 de diciembre de 2026, el 20% se aplicó sobre el precio de oferta); no se ha probado combinarlo con otros cupones',
     aboutBrand:
       'Hostinger es una empresa de hosting web que ofrece planes de hosting, creador de sitios web, VPS, dominios y correo electrónico. Em Casa com Cecília funciona en Hostinger desde 2024, como aplicación Node.js. SONAR20 es el cupón de la colaboración: 20% de descuento en el primer período de una compra nueva, para clientes nuevos y actuales.',
     brandLogoAlt: 'Logotipo de Hostinger',
@@ -3251,7 +3251,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: '¿El cupón de Hostinger SONAR20 funciona hoy?',
         answer:
-          'Sí. En nuestra prueba del 29 de noviembre de 2026, SONAR20 dio un 20% de descuento en el plan Premium de 48 meses en el sitio de Hostinger para España. La fecha y los importes de la prueba están en "Cómo probamos el cupón", en esta página.',
+          'Sí. En nuestra prueba del 1 de diciembre de 2026, SONAR20 dio un 20% de descuento en el plan Premium de 48 meses en el sitio de Hostinger para España. La fecha y los importes de la prueba están en "Cómo probamos el cupón", en esta página.',
       },
       {
         question: '¿SONAR20 funciona para clientes actuales de Hostinger?',
@@ -3286,7 +3286,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: '¿El cupón funciona durante el Black Friday de Hostinger?',
         answer:
-          'Sí. En nuestra prueba del 29 de noviembre de 2026, el 20% de SONAR20 se aplicó sobre el precio de Black Friday que Hostinger ya mostraba en el carrito.',
+          'Sí. En nuestra prueba del 1 de diciembre de 2026, el 20% de SONAR20 se aplicó sobre el precio de Black Friday que Hostinger ya mostraba en el carrito.',
       },
       {
         question: '¿El descuento se aplica a las renovaciones?',
@@ -3306,7 +3306,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     ],
     stacking: [{ benefit: 'promocoes', stacks: 'sim', condition: 'El 20% se aplica sobre el precio promocional que Hostinger ya muestra en el carrito' }],
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'cupon-hostinger-codigo-de-referido', alt: 'Resumen del pedido en el carrito de Hostinger con la línea Coupon applied y la etiqueta SONAR20' },
-    testedAt: '2026-11-29',
+    testedAt: '2026-12-01',
     testNote:
       'Escribimos SONAR20 en el campo del cupón del carrito de Hostinger, sin el enlace de referido y sin iniciar sesión. En el sitio de Hostinger para España, en euros, el plan Premium de 48 meses pasó de 85,92 € a 68,74 € antes de impuestos (17,18 € menos): el 20% sobre el precio de Black Friday que Hostinger ya mostraba. Los precios en otros países de habla hispana son distintos.',
     codeFieldLabel: 'Have a coupon code?',
@@ -3336,7 +3336,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     validity: 'Code promo valable pendant toute la durée du partenariat',
     reusable: `Valable sur les nouveaux achats, pour les nouveaux clients et pour ceux qui ont déjà un compte Hostinger${NBSP}; pas de réduction sur le renouvellement`,
     shipping: 'Sans objet',
-    combinable: `S’applique en plus du prix Black Friday de Hostinger (lors de notre test du 29 novembre 2026, les 20${NBSP}% ont été appliqués au prix soldé)${NBSP}; le cumul avec d’autres codes promo n’a pas été testé`,
+    combinable: `S’applique en plus du prix Black Friday de Hostinger (lors de notre test du 1er décembre 2026, les 20${NBSP}% ont été appliqués au prix soldé)${NBSP}; le cumul avec d’autres codes promo n’a pas été testé`,
     aboutBrand: `Hostinger est un hébergeur web qui propose des offres d’hébergement, un créateur de site, des VPS, des noms de domaine et des e-mails. Em Casa com Cecília est hébergé chez Hostinger depuis 2024, en tant qu’application Node.js. SONAR20 est le code promo du partenariat${NBSP}: 20${NBSP}% de réduction sur la première période d’un nouvel achat, pour les nouveaux clients et les clients existants.`,
     brandLogoAlt: 'Logo Hostinger',
     faqs: [
@@ -3347,7 +3347,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       },
       {
         question: `Le code promo Hostinger SONAR20 fonctionne-t-il aujourd’hui${NBSP}?`,
-        answer: `Oui. Lors de notre test du 29 novembre 2026, SONAR20 a donné 20${NBSP}% de réduction sur l’offre Premium de 48 mois sur le site français de Hostinger. La date et les montants du test figurent dans «${NBSP}Comment nous avons testé le code promo${NBSP}», sur cette page.`,
+        answer: `Oui. Lors de notre test du 1er décembre 2026, SONAR20 a donné 20${NBSP}% de réduction sur l’offre Premium de 48 mois sur le site français de Hostinger. La date et les montants du test figurent dans «${NBSP}Comment nous avons testé le code promo${NBSP}», sur cette page.`,
       },
       {
         question: `SONAR20 fonctionne-t-il pour les clients existants de Hostinger${NBSP}?`,
@@ -3378,7 +3378,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       },
       {
         question: `Le code fonctionne-t-il pendant le Black Friday de Hostinger${NBSP}?`,
-        answer: `Oui. Lors de notre test du 29 novembre 2026, les 20${NBSP}% de SONAR20 se sont appliqués au prix Black Friday que Hostinger affichait déjà dans le panier.`,
+        answer: `Oui. Lors de notre test du 1er décembre 2026, les 20${NBSP}% de SONAR20 se sont appliqués au prix Black Friday que Hostinger affichait déjà dans le panier.`,
       },
       {
         question: `La réduction s’applique-t-elle aux renouvellements${NBSP}?`,
@@ -3395,7 +3395,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     ],
     stacking: [{ benefit: 'promocoes', stacks: 'sim', condition: 'Les 20 % s’appliquent sur le prix promotionnel que Hostinger affiche déjà dans le panier' }],
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'code-promo-hostinger-parrainage', alt: 'Récapitulatif de commande dans le panier Hostinger avec la ligne Coupon applied et l’étiquette SONAR20' },
-    testedAt: '2026-11-29',
+    testedAt: '2026-12-01',
     testNote: `Nous avons saisi SONAR20 dans le champ du code promo du panier de Hostinger, sans le lien de parrainage et sans être connecté. Sur le site français de Hostinger, en euros, l’offre Premium de 48 mois est passée de 95,52${NBSP}€ à 76,42${NBSP}€ avant taxes (19,10${NBSP}€ de moins)${NBSP}: 20${NBSP}% sur le prix Black Friday que Hostinger affichait déjà.`,
     codeFieldLabel: 'Have a coupon code?',
     codeInstructions: [
@@ -3423,7 +3423,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     validity: 'Gutschein gültig, solange die Partnerschaft läuft',
     reusable: 'Gilt bei Neukäufen, für Neukunden und für alle, die bereits ein Hostinger-Konto haben; Verlängerungen sind nicht rabattiert',
     shipping: 'Entfällt',
-    combinable: `Gilt zusätzlich zum Black-Friday-Preis von Hostinger (beim Test am 29. November 2026 wurden die 20${NBSP}% vom Aktionspreis abgezogen); die Kombination mit anderen Gutscheinen wurde nicht getestet`,
+    combinable: `Gilt zusätzlich zum Black-Friday-Preis von Hostinger (beim Test am 1. Dezember 2026 wurden die 20${NBSP}% vom Aktionspreis abgezogen); die Kombination mit anderen Gutscheinen wurde nicht getestet`,
     aboutBrand: `Hostinger ist ein Webhosting-Anbieter mit Hosting-Tarifen, Website-Baukasten, VPS, Domains und E-Mail. Em Casa com Cecília läuft seit 2024 bei Hostinger als Node.js-Anwendung. SONAR20 ist der Partnergutschein: 20${NBSP}% Rabatt auf die erste Laufzeit eines Neukaufs, für Neu- und Bestandskunden.`,
     brandLogoAlt: 'Hostinger-Logo',
     faqs: [
@@ -3434,7 +3434,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       },
       {
         question: `Funktioniert der Gutschein SONAR20 heute?`,
-        answer: `Ja. Beim Test am 29. November 2026 hat SONAR20 auf der deutschen Hostinger-Seite 20${NBSP}% vom Tarif Premium mit 48 Monaten Laufzeit abgezogen. Das Datum und die Beträge des Tests stehen auf dieser Seite unter „So haben wir den Gutschein getestet“.`,
+        answer: `Ja. Beim Test am 1. Dezember 2026 hat SONAR20 auf der deutschen Hostinger-Seite 20${NBSP}% vom Tarif Premium mit 48 Monaten Laufzeit abgezogen. Das Datum und die Beträge des Tests stehen auf dieser Seite unter „So haben wir den Gutschein getestet“.`,
       },
       {
         question: `Gilt SONAR20 auch für bestehende Hostinger-Kunden?`,
@@ -3465,7 +3465,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       },
       {
         question: `Gilt der Gutschein während des Black Friday von Hostinger?`,
-        answer: `Ja. Beim Test am 29. November 2026 wurden die 20${NBSP}% von SONAR20 auf den Black-Friday-Preis abgezogen, den Hostinger im Warenkorb schon anzeigte.`,
+        answer: `Ja. Beim Test am 1. Dezember 2026 wurden die 20${NBSP}% von SONAR20 auf den Black-Friday-Preis abgezogen, den Hostinger im Warenkorb schon anzeigte.`,
       },
       {
         question: `Gilt der Rabatt auch bei Verlängerungen?`,
@@ -3482,7 +3482,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     ],
     stacking: [{ benefit: 'promocoes', stacks: 'sim', condition: 'Die 20 % gelten auf den Aktionspreis, den Hostinger bereits im Warenkorb anzeigt' }],
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'hostinger-gutschein-empfehlungscode', alt: 'Bestellübersicht im Hostinger-Warenkorb mit der Zeile Coupon applied und dem Etikett SONAR20' },
-    testedAt: '2026-11-29',
+    testedAt: '2026-12-01',
     testNote: `Wir haben SONAR20 im Gutscheinfeld im Warenkorb von Hostinger eingegeben, ohne den Empfehlungslink und ohne Anmeldung. Auf der deutschen Hostinger-Seite, in Euro, sank der Tarif Premium mit 48 Monaten Laufzeit vor Steuern von 95,52${NBSP}€ auf 76,42${NBSP}€, also 19,10${NBSP}€ weniger: 20${NBSP}% auf den Black-Friday-Preis, den Hostinger schon anzeigte.`,
     codeFieldLabel: 'Have a coupon code?',
     codeInstructions: [
@@ -3511,7 +3511,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     reusable: 'Vale sui nuovi acquisti, per i nuovi clienti e per chi ha già un account Hostinger; il rinnovo non è scontato',
     shipping: 'Non applicabile',
     combinable:
-      'Vale in aggiunta al prezzo Black Friday di Hostinger (nel nostro test del 29 novembre 2026 il 20% è stato applicato sul prezzo scontato); la combinazione con altri coupon non è stata testata',
+      'Vale in aggiunta al prezzo Black Friday di Hostinger (nel nostro test del 1º dicembre 2026 il 20% è stato applicato sul prezzo scontato); la combinazione con altri coupon non è stata testata',
     aboutBrand:
       'Hostinger è un’azienda di web hosting che offre piani di hosting, website builder, VPS, domini ed e-mail. Em Casa com Cecília è ospitato su Hostinger dal 2024, come applicazione Node.js. SONAR20 è il coupon della partnership: 20% di sconto sul primo periodo di un nuovo acquisto, per clienti nuovi ed esistenti.',
     brandLogoAlt: 'Logo di Hostinger',
@@ -3524,7 +3524,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Il coupon Hostinger SONAR20 funziona oggi?',
         answer:
-          'Sì. Nel nostro test del 29 novembre 2026, SONAR20 ha dato il 20% di sconto sul piano Premium da 48 mesi sul sito italiano di Hostinger. La data e gli importi del test sono in "Come abbiamo testato il coupon", su questa pagina.',
+          'Sì. Nel nostro test del 1º dicembre 2026, SONAR20 ha dato il 20% di sconto sul piano Premium da 48 mesi sul sito italiano di Hostinger. La data e gli importi del test sono in "Come abbiamo testato il coupon", su questa pagina.',
       },
       {
         question: 'SONAR20 vale per i clienti Hostinger già esistenti?',
@@ -3559,7 +3559,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Il coupon funziona durante il Black Friday di Hostinger?',
         answer:
-          'Sì. Nel nostro test del 29 novembre 2026, il 20% di SONAR20 è stato applicato sul prezzo Black Friday che Hostinger già mostrava nel carrello.',
+          'Sì. Nel nostro test del 1º dicembre 2026, il 20% di SONAR20 è stato applicato sul prezzo Black Friday che Hostinger già mostrava nel carrello.',
       },
       {
         question: 'Lo sconto vale anche per i rinnovi?',
@@ -3579,7 +3579,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     ],
     stacking: [{ benefit: 'promocoes', stacks: 'sim', condition: 'Il 20% si applica sul prezzo promozionale che Hostinger mostra già nel carrello' }],
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'coupon-hostinger-codice-invito', alt: 'Riepilogo dell’ordine nel carrello Hostinger con la riga Coupon applied e l’etichetta SONAR20' },
-    testedAt: '2026-11-29',
+    testedAt: '2026-12-01',
     testNote:
       'Abbiamo inserito SONAR20 nel campo del coupon del carrello di Hostinger, senza il link di referral e senza fare il login. Sul sito italiano di Hostinger, in euro, il piano Premium da 48 mesi è passato da 95,52 € a 76,42 € prima delle tasse, 19,10 € in meno: il 20% sul prezzo Black Friday che Hostinger mostrava già.',
     codeFieldLabel: 'Have a coupon code?',
@@ -3609,7 +3609,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     reusable: '신규 구매 시 신규 고객과 이미 Hostinger 계정이 있는 고객 모두 사용 가능(갱신은 할인 없음)',
     shipping: '해당 없음',
     combinable:
-      'Hostinger의 블랙 프라이데이 가격에 추가로 적용됩니다(2026년 11월 29일 테스트에서 20%는 할인가에 적용됨). 다른 쿠폰과의 중복 사용은 테스트하지 않았습니다',
+      'Hostinger의 블랙 프라이데이 가격에 추가로 적용됩니다(2026년 12월 1일 테스트에서 20%는 할인가에 적용됨). 다른 쿠폰과의 중복 사용은 테스트하지 않았습니다',
     aboutBrand:
       'Hostinger는 웹 호스팅 회사로, 호스팅 요금제, 웹사이트 빌더, VPS, 도메인, 이메일을 제공합니다. Em Casa com Cecília는 2024년부터 Node.js 애플리케이션으로 Hostinger에서 운영 중입니다. SONAR20은 파트너십 쿠폰으로, 신규 구매의 첫 결제 기간에 20% 할인되며 신규 및 기존 고객이 사용할 수 있습니다.',
     brandLogoAlt: 'Hostinger 로고',
@@ -3622,7 +3622,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Hostinger 쿠폰 SONAR20은 지금도 작동하나요?',
         answer:
-          '네. 2026년 11월 29일 테스트에서 SONAR20은 Hostinger 한국 사이트의 48개월 Premium 요금제에 20% 할인을 적용했습니다. 테스트 날짜와 금액은 이 페이지의 "쿠폰 테스트 방법"에 있습니다.',
+          '네. 2026년 12월 1일 테스트에서 SONAR20은 Hostinger 한국 사이트의 48개월 Premium 요금제에 20% 할인을 적용했습니다. 테스트 날짜와 금액은 이 페이지의 "쿠폰 테스트 방법"에 있습니다.',
       },
       {
         question: 'SONAR20은 기존 Hostinger 고객도 쓸 수 있나요?',
@@ -3657,7 +3657,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: '쿠폰은 Hostinger 블랙 프라이데이 기간에도 적용되나요?',
         answer:
-          '네. 2026년 11월 29일 테스트에서 SONAR20의 20%는 장바구니에 이미 표시된 블랙 프라이데이 가격에 적용되었습니다.',
+          '네. 2026년 12월 1일 테스트에서 SONAR20의 20%는 장바구니에 이미 표시된 블랙 프라이데이 가격에 적용되었습니다.',
       },
       {
         question: '할인은 갱신에도 적용되나요?',
@@ -3677,7 +3677,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     ],
     stacking: [{ benefit: 'promocoes', stacks: 'sim', condition: 'Hostinger가 장바구니에 이미 보여 주는 프로모션 가격에 20%가 적용됩니다' }],
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'hostinger-referral-code-ko', alt: 'Hostinger 장바구니의 주문 요약. Coupon applied 줄과 SONAR20 라벨이 보입니다' },
-    testedAt: '2026-11-29',
+    testedAt: '2026-12-01',
     testNote:
       '추천 링크 없이, 로그인하지 않은 상태로 Hostinger 장바구니의 쿠폰 입력란에 SONAR20을 입력했습니다. Hostinger 한국 사이트에서 원화 기준으로 48개월 Premium 요금제의 세금 전 금액은 ₩133,392에서 ₩106,714로, ₩26,678 줄었습니다. Hostinger가 이미 보여 주던 블랙 프라이데이 가격에 20%가 추가로 적용된 금액입니다.',
     codeFieldLabel: 'Have a coupon code?',
@@ -3707,7 +3707,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     reusable: '新規購入なら、新規のお客様にも、すでにHostingerのアカウントをお持ちの方にも使えます（更新は割引なし）',
     shipping: '該当なし',
     combinable:
-      'Hostingerのブラックフライデー価格にさらに適用されます（2026年11月29日のテストでは、20%はセール価格から割り引かれました）。他のクーポンとの併用はテストしていません',
+      'Hostingerのブラックフライデー価格にさらに適用されます（2026年12月1日のテストでは、20%はセール価格から割り引かれました）。他のクーポンとの併用はテストしていません',
     aboutBrand:
       'Hostingerは、ホスティングプラン、Webサイトビルダー、VPS、ドメイン、メールを提供するWebホスティング会社です。Em Casa com CecíliaはNode.jsアプリとして2024年からHostingerで運営しています。SONAR20はパートナーシップのクーポンで、新規購入の最初の期間が20%オフになり、新規・既存の顧客が利用できます。',
     brandLogoAlt: 'Hostingerのロゴ',
@@ -3720,7 +3720,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Hostingerのクーポン SONAR20 は今も使えますか？',
         answer:
-          'はい。2026年11月29日のテストでは、SONAR20はHostingerの日本サイトで、48か月のPremiumプランを20%オフにしました。テストの日付と金額は、このページの「クーポンのテスト方法」に載っています。',
+          'はい。2026年12月1日のテストでは、SONAR20はHostingerの日本サイトで、48か月のPremiumプランを20%オフにしました。テストの日付と金額は、このページの「クーポンのテスト方法」に載っています。',
       },
       {
         question: 'SONAR20は既存のHostinger顧客も使えますか？',
@@ -3755,7 +3755,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Hostingerのブラックフライデー期間中もクーポンは使えますか？',
         answer:
-          'はい。2026年11月29日のテストでは、SONAR20の20%は、カートにすでに表示されていたブラックフライデー価格から割り引かれました。',
+          'はい。2026年12月1日のテストでは、SONAR20の20%は、カートにすでに表示されていたブラックフライデー価格から割り引かれました。',
       },
       {
         question: '更新時の料金にも割引は適用されますか？',
@@ -3775,7 +3775,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     ],
     stacking: [{ benefit: 'promocoes', stacks: 'sim', condition: 'Hostingerがカートにすでに表示しているプロモーション価格に、20%が適用されます' }],
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'hostinger-referral-code-ja', alt: 'HostingerのカートにあるCoupon applied行とSONAR20のラベルが表示された注文概要' },
-    testedAt: '2026-11-29',
+    testedAt: '2026-12-01',
     testNote:
       '紹介リンクを使わず、ログインもせずに、Hostingerのカートのクーポン入力欄にSONAR20を入力しました。Hostingerの日本サイトでは、日本円で、48か月のPremiumプランの合計（税別）が14,352円から11,482円になり、2,870円安くなりました。Hostingerがすでに表示していたブラックフライデー価格からさらに20%割り引かれています。',
     codeFieldLabel: 'Have a coupon code?',
@@ -3803,7 +3803,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     reusable: '新購買時，新客與已有 Hostinger 帳戶的客戶皆適用（續約不打折）',
     shipping: '不適用',
     combinable:
-      '可疊加在 Hostinger 的黑色星期五價格上（在 2026 年 11 月 29 日的測試中，20% 是在特價上再打折）；與其他優惠碼併用尚未測試',
+      '可疊加在 Hostinger 的特價上（在 2026 年 12 月 1 日的測試中，20% 是在 Cyber Week 價格上再打折）；與其他優惠碼併用尚未測試',
     aboutBrand:
       'Hostinger 是一家網站主機公司，提供主機方案、網站建置工具、VPS、網域與電子郵件。Em Casa com Cecília 自 2024 年起以 Node.js 應用程式架設在 Hostinger 上。SONAR20 是合作優惠碼：新購買第一個計費期間享 20% 折扣，新客與既有客戶皆可使用。',
     brandLogoAlt: 'Hostinger 標誌',
@@ -3816,7 +3816,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Hostinger 優惠碼 SONAR20 現在還能用嗎？',
         answer:
-          '可以。在 2026 年 11 月 29 日的測試中，SONAR20 在 Hostinger 全球網站為 48 個月期的 Premium 方案打了 20% 折扣。測試日期與金額請見本頁的「我們如何測試優惠碼」。',
+          '可以。在 2026 年 12 月 1 日的測試中，SONAR20 在 Hostinger 全球網站為 48 個月期的 Premium 方案打了 20% 折扣。測試日期與金額請見本頁的「我們如何測試優惠碼」。',
       },
       {
         question: 'SONAR20 適用於既有的 Hostinger 客戶嗎？',
@@ -3831,7 +3831,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Hostinger 有 15% 的優惠碼嗎？',
         answer:
-          'SONAR20 的折扣更多：新購買第一個計費期間打 20% 折扣，新舊客戶都適用。在我們的測試中，這 20% 是在 Hostinger 已顯示的黑色星期五價格上再降的。',
+          'SONAR20 的折扣更多：新購買第一個計費期間打 20% 折扣，新舊客戶都適用。在我們的測試中，這 20% 是在 Hostinger 已顯示的 Cyber Week 價格上再降的。',
       },
       {
         question: '優惠碼適用於月繳方案嗎？',
@@ -3851,7 +3851,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Hostinger 黑色星期五期間也能用嗎？',
         answer:
-          '可以。在 2026 年 11 月 29 日的測試中，SONAR20 的 20% 是疊加在購物車裡已顯示的黑色星期五價格上。',
+          '可以。在 2026 年 12 月 1 日的測試中，SONAR20 的 20% 是疊加在購物車裡已顯示的 Cyber Week 價格上。',
       },
       {
         question: '折扣也適用於續約嗎？',
@@ -3871,9 +3871,9 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     ],
     stacking: [{ benefit: 'promocoes', stacks: 'sim', condition: '20% 折扣會套用在 Hostinger 購物車已顯示的促銷價上' }],
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'hostinger-referral-code-zh-hant', alt: 'Hostinger 購物車中的訂單摘要，顯示 Coupon applied 一行和 SONAR20 標籤' },
-    testedAt: '2026-11-29',
+    testedAt: '2026-12-01',
     testNote:
-      '我們在 Hostinger 全球站的購物車「Have a coupon code?」欄位輸入 SONAR20，以美元計價，未使用推薦連結，也沒有登入。48 個月期 Premium 方案的總額從 $95.52 降到 $76.42，少了 $19.10：也就是在 Hostinger 已顯示的黑色星期五價格上再打 20%。48 個月期 Unlimited 方案從 $133.92 降到 $107.14。VPS KVM 2 在 24 個月期從 $210.96 降到 $168.77，在 1 個月期從 $13.99 降到 $11.19。',
+      '我們在 Hostinger 全球站的購物車「Have a coupon code?」欄位輸入 SONAR20，以美元計價，未使用推薦連結，也沒有登入。48 個月期 Premium 方案的總額從 $95.52 降到 $76.42，少了 $19.10：也就是在 Hostinger 已顯示的 Cyber Week 價格上再打 20%。',
     codeFieldLabel: 'Have a coupon code?',
     codeInstructions: [
       '從上方的卡片複製代碼 SONAR20。',
@@ -3900,7 +3900,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     reusable: '新购买时，新客户和已拥有 Hostinger 账户的客户均可使用（续费不打折）',
     shipping: '不适用',
     combinable:
-      '可叠加在 Hostinger 的黑色星期五价格上（在 2026 年 11 月 29 日的测试中，20% 是在促销价基础上再打折）；与其他优惠码叠加尚未测试',
+      '可叠加在 Hostinger 的促销价上（在 2026 年 12 月 1 日的测试中，20% 是在 Cyber Week 价格基础上再打折）；与其他优惠码叠加尚未测试',
     aboutBrand:
       'Hostinger 是一家网站主机公司，提供主机套餐、建站工具、VPS、域名和电子邮箱。Em Casa com Cecília 自 2024 年起以 Node.js 应用运行在 Hostinger 上。SONAR20 是合作优惠码：新购买第一个计费周期享 20% 折扣，新客户和现有客户均可使用。',
     brandLogoAlt: 'Hostinger 标志',
@@ -3913,7 +3913,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Hostinger 优惠码 SONAR20 现在还能用吗？',
         answer:
-          '可以。在 2026 年 11 月 29 日的测试中，SONAR20 在 Hostinger 全球网站为 48 个月期的 Premium 套餐打了 20% 折扣。测试日期与金额请见本页的“我们如何测试优惠码”。',
+          '可以。在 2026 年 12 月 1 日的测试中，SONAR20 在 Hostinger 全球网站为 48 个月期的 Premium 套餐打了 20% 折扣。测试日期与金额请见本页的“我们如何测试优惠码”。',
       },
       {
         question: 'SONAR20 适用于现有的 Hostinger 客户吗？',
@@ -3928,7 +3928,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Hostinger 有 15% 的优惠码吗？',
         answer:
-          'SONAR20 的折扣更多：新购买第一个计费周期打 20% 折扣，新老客户都适用。在我们的测试中，这 20% 是在 Hostinger 已显示的黑色星期五价格上再降的。',
+          'SONAR20 的折扣更多：新购买第一个计费周期打 20% 折扣，新老客户都适用。在我们的测试中，这 20% 是在 Hostinger 已显示的 Cyber Week 价格上再降的。',
       },
       {
         question: '优惠码适用于月付套餐吗？',
@@ -3948,7 +3948,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'Hostinger 黑色星期五期间也能用吗？',
         answer:
-          '可以。在 2026 年 11 月 29 日的测试中，SONAR20 的 20% 是叠加在购物车里已显示的黑色星期五价格上。',
+          '可以。在 2026 年 12 月 1 日的测试中，SONAR20 的 20% 是叠加在购物车里已显示的 Cyber Week 价格上。',
       },
       {
         question: '折扣也适用于续费吗？',
@@ -3968,9 +3968,9 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     ],
     stacking: [{ benefit: 'promocoes', stacks: 'sim', condition: '20% 折扣会应用在 Hostinger 购物车已显示的促销价上' }],
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'hostinger-referral-code-zh-hans', alt: 'Hostinger 购物车中的订单摘要，显示 Coupon applied 一行和 SONAR20 标签' },
-    testedAt: '2026-11-29',
+    testedAt: '2026-12-01',
     testNote:
-      '我们在 Hostinger 全球站的购物车「Have a coupon code?」栏输入了 SONAR20，以美元计价，未使用推荐链接，也没有登录。48 个月期 Premium 套餐的总额从 $95.52 降到 $76.42，少了 $19.10：也就是在 Hostinger 已显示的黑色星期五价格上再打 20%。48 个月期 Unlimited 套餐从 $133.92 降到 $107.14。VPS KVM 2 在 24 个月期从 $210.96 降到 $168.77，在 1 个月期从 $13.99 降到 $11.19。',
+      '我们在 Hostinger 全球站的购物车「Have a coupon code?」栏输入了 SONAR20，以美元计价，未使用推荐链接，也没有登录。48 个月期 Premium 套餐的总额从 $95.52 降到 $76.42，少了 $19.10：也就是在 Hostinger 已显示的 Cyber Week 价格上再打 20%。',
     codeFieldLabel: 'Have a coupon code?',
     codeInstructions: [
       '从上方卡片复制代码 SONAR20。',
@@ -3998,7 +3998,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     reusable: 'يعمل على المشتريات الجديدة، للعملاء الجدد ولمن لديهم حساب على Hostinger بالفعل؛ لا خصم على التجديد',
     shipping: 'لا ينطبق',
     combinable:
-      'يعمل فوق سعر الجمعة البيضاء في Hostinger (في اختبارنا بتاريخ 29 نوفمبر 2026 طُبّق الخصم البالغ 20% على سعر العرض)؛ لم نختبر الجمع مع كوبونات أخرى',
+      'يعمل فوق سعر العرض في Hostinger (في اختبارنا بتاريخ 1 ديسمبر 2026 طُبّق الخصم البالغ 20% على سعر Cyber Week)؛ لم نختبر الجمع مع كوبونات أخرى',
     aboutBrand:
       'Hostinger شركة استضافة مواقع تقدم باقات استضافة ومنشئ مواقع وخوادم VPS ونطاقات وبريدًا إلكترونيًا. يعمل موقع Em Casa com Cecília على Hostinger منذ عام 2024 كتطبيق Node.js. الرمز SONAR20 هو كوبون الشراكة: خصم 20% على الفترة الأولى من الشراء الجديد للعملاء الجدد والحاليين.',
     brandLogoAlt: 'شعار Hostinger',
@@ -4011,7 +4011,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'هل يعمل كوبون Hostinger SONAR20 اليوم؟',
         answer:
-          'نعم. في اختبارنا بتاريخ 29 نوفمبر 2026 خصم SONAR20 نسبة 20% من باقة Premium لمدة 48 شهرًا على موقع Hostinger العالمي. تجد تاريخ الاختبار ومبالغه في قسم «كيف اختبرنا الكوبون» في هذه الصفحة.',
+          'نعم. في اختبارنا بتاريخ 1 ديسمبر 2026 خصم SONAR20 نسبة 20% من باقة Premium لمدة 48 شهرًا على موقع Hostinger العالمي. تجد تاريخ الاختبار ومبالغه في قسم «كيف اختبرنا الكوبون» في هذه الصفحة.',
       },
       {
         question: 'هل يعمل SONAR20 للعملاء الحاليين في Hostinger؟',
@@ -4026,7 +4026,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'هل يوجد كوبون Hostinger بنسبة 15%؟',
         answer:
-          'يمنحك SONAR20 أكثر من ذلك: خصم 20% على الفترة الأولى من الشراء الجديد للعملاء الجدد والحاليين. وفي اختبارنا طُبّق الخصم البالغ 20% على سعر الجمعة البيضاء الذي كانت Hostinger تعرضه بالفعل.',
+          'يمنحك SONAR20 أكثر من ذلك: خصم 20% على الفترة الأولى من الشراء الجديد للعملاء الجدد والحاليين. وفي اختبارنا طُبّق الخصم البالغ 20% على سعر Cyber Week الذي كانت Hostinger تعرضه بالفعل.',
       },
       {
         question: 'هل يعمل الكوبون على الباقات الشهرية؟',
@@ -4046,7 +4046,7 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
       {
         question: 'هل يعمل الكوبون خلال الجمعة البيضاء في Hostinger؟',
         answer:
-          'نعم. في اختبارنا بتاريخ 29 نوفمبر 2026 طُبّق خصم SONAR20 البالغ 20% على سعر الجمعة البيضاء الذي كانت Hostinger تعرضه بالفعل في السلة.',
+          'نعم. في اختبارنا بتاريخ 1 ديسمبر 2026 طُبّق خصم SONAR20 البالغ 20% على سعر Cyber Week الذي كانت Hostinger تعرضه بالفعل في السلة.',
       },
       {
         question: 'هل ينطبق الخصم على التجديدات؟',
@@ -4066,9 +4066,9 @@ const HOSTINGER_TRANSLATIONS: Record<TranslatedLocale, CodeOfferTranslation> = {
     ],
     stacking: [{ benefit: 'promocoes', stacks: 'sim', condition: 'يُطبَّق الخصم البالغ 20% فوق السعر الترويجي الذي تعرضه Hostinger بالفعل في السلة' }],
     cartPrint: { ...HOSTINGER_GLOBAL_PRINT, article: 'hostinger-referral-code-ar', alt: 'ملخص الطلب في سلة Hostinger مع سطر Coupon applied وعلامة SONAR20' },
-    testedAt: '2026-11-29',
+    testedAt: '2026-12-01',
     testNote:
-      'كتبنا SONAR20 في خانة "Have a coupon code?" في سلة Hostinger على الموقع العالمي، بالدولار الأمريكي، دون رابط الإحالة ودون تسجيل الدخول. في باقة Premium لمدة 48 شهرًا انخفض الإجمالي من $95.52 إلى $76.42، أي بفارق $19.10: خصم 20% فوق سعر الجمعة البيضاء الذي كانت Hostinger تعرضه بالفعل. وفي باقة Unlimited لمدة 48 شهرًا من $133.92 إلى $107.14. وفي VPS KVM 2 من $210.96 إلى $168.77 لمدة 24 شهرًا ومن $13.99 إلى $11.19 لمدة شهر واحد.',
+      'كتبنا SONAR20 في خانة "Have a coupon code?" في سلة Hostinger على الموقع العالمي، بالدولار الأمريكي، دون رابط الإحالة ودون تسجيل الدخول. في باقة Premium لمدة 48 شهرًا انخفض الإجمالي من $95.52 إلى $76.42، أي بفارق $19.10: خصم 20% فوق سعر Cyber Week الذي كانت Hostinger تعرضه بالفعل.',
     codeFieldLabel: 'Have a coupon code?',
     codeInstructions: [
       'انسخ الرمز SONAR20 من البطاقة أعلاه.',
@@ -4218,7 +4218,7 @@ const STARLINK_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation>
       {
         question: 'Does Starlink have a 12-month contract?',
         answer:
-          'It depends on the country and the order. On the order pages we read on November 23, 2026, the US (Nevada) and the UK showed the kit as a rental with no minimum contract (the UK page says “No contracts”), and anyone who cancels returns the rented hardware. Before you pay, the order summary shows the rule and what the 30-day trial refunds; a rented kit has to go back in good condition.',
+          'It depends on the country and the order. On the order pages we read, the US (Nevada) and the UK showed the kit as a rental with no minimum contract (the UK page says “No contracts”), and anyone who cancels returns the rented hardware. Before you pay, the order summary shows the rule and what the 30-day trial refunds; a rented kit has to go back in good condition.',
       },
       {
         question: 'Do I need to copy a code to get the reward?',
@@ -4296,7 +4296,7 @@ const STARLINK_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation>
       {
         question: '¿Starlink tiene permanencia de 12 meses?',
         answer:
-          'Depende del país y del pedido. En las páginas de pedido que leímos el 23 de noviembre de 2026, España (Madrid) ofrecía el kit en alquiler y sin permanencia, y quien cancela devuelve el kit alquilado. En México, el Standard 4 X con descuento exige un “Plazo de 12 meses”, con una tarifa por cancelación anticipada. Antes de pagar, el resumen del pedido muestra la regla y qué se reembolsa en la prueba de 30 días; el kit alquilado debe volver en buen estado.',
+          'Depende del país y del pedido. En las páginas de pedido que leímos, España (Madrid) ofrecía el kit en alquiler y sin permanencia, y quien cancela devuelve el kit alquilado. En México, el Standard 4 X con descuento exige un “Plazo de 12 meses”, con una tarifa por cancelación anticipada. Antes de pagar, el resumen del pedido muestra la regla y qué se reembolsa en la prueba de 30 días; el kit alquilado debe volver en buen estado.',
       },
       {
         question: '¿Necesito copiar un código para recibir la recompensa?',
@@ -4374,7 +4374,7 @@ const STARLINK_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation>
       {
         question: 'Starlink impose-t-il un engagement de 12 mois ?',
         answer:
-          'Cela dépend du pays et de la commande. Sur la page de commande lue le 23 novembre 2026, la France (Paris) proposait le kit en location, sans durée minimale, et celui qui résilie retourne le matériel loué. Avant le paiement, le récapitulatif de la commande affiche la règle et ce que rembourse l’essai de 30 jours ; le kit loué doit être rendu en bon état.',
+          'Cela dépend du pays et de la commande. Sur la page de commande lue, la France (Paris) proposait le kit en location, sans durée minimale, et celui qui résilie retourne le matériel loué. Avant le paiement, le récapitulatif de la commande affiche la règle et ce que rembourse l’essai de 30 jours ; le kit loué doit être rendu en bon état.',
       },
       {
         question: 'Dois-je copier un code pour recevoir la récompense\u00a0?',
@@ -4452,7 +4452,7 @@ const STARLINK_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation>
       {
         question: 'Hat Starlink eine Vertragsbindung von 12 Monaten?',
         answer:
-          'Das hängt vom Land und von der Bestellung ab. Auf der Bestellseite, die wir am 23. November 2026 gelesen haben, gab es in Deutschland (Berlin) das Rental-Kit, mit einem Vertrag von Monat zu Monat auf unbestimmte Zeit; laut Seite ist die Kündigung gebührenfrei, und das gemietete Hardware-Set schickst du zurück. Vor dem Bezahlen zeigt die Bestellübersicht die Regel und was der 30-tägige Test erstattet; das gemietete Kit muss in gutem Zustand zurück.',
+          'Das hängt vom Land und von der Bestellung ab. Auf der Bestellseite, die wir gelesen haben, gab es in Deutschland (Berlin) das Rental-Kit, mit einem Vertrag von Monat zu Monat auf unbestimmte Zeit; laut Seite ist die Kündigung gebührenfrei, und das gemietete Hardware-Set schickst du zurück. Vor dem Bezahlen zeigt die Bestellübersicht die Regel und was der 30-tägige Test erstattet; das gemietete Kit muss in gutem Zustand zurück.',
       },
       {
         question: 'Muss ich einen Code kopieren, um die Prämie zu bekommen?',
@@ -4530,7 +4530,7 @@ const STARLINK_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation>
       {
         question: 'Starlink ha un vincolo di 12 mesi?',
         answer:
-          'Dipende dal paese e dall\'ordine. Nella pagina d\'ordine letta il 23 novembre 2026, l\'Italia (Milano) indicava “Nessun contratto, prova di 30 giorni” e il kit a noleggio; se disdici, restituisci il kit. Prima di pagare, il riepilogo dell\'ordine mostra la regola e cosa rimborsa la prova di 30 giorni; il kit a noleggio va restituito in buono stato.',
+          'Dipende dal paese e dall\'ordine. Nella pagina d\'ordine letta, l\'Italia (Milano) indicava “Nessun contratto, prova di 30 giorni” e il kit a noleggio; se disdici, restituisci il kit. Prima di pagare, il riepilogo dell\'ordine mostra la regola e cosa rimborsa la prova di 30 giorni; il kit a noleggio va restituito in buono stato.',
       },
       {
         question: 'Devo copiare un codice per ricevere il premio?',
@@ -4608,7 +4608,7 @@ const STARLINK_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation>
       {
         question: 'Starlink에는 12개월 약정이 있나요?',
         answer:
-          '국가와 주문에 따라 다릅니다. 2026년 11월 23일에 확인한 한국(서울) 주문 페이지에서는 키트를 구매하는 방식만 있었고, 약정도 임대도 없었습니다. 결제 전에 주문 요약에서 규정과 30일 체험 기간에 환불되는 항목을 확인할 수 있으며, 임대 키트는 좋은 상태로 반납해야 합니다.',
+          '국가와 주문에 따라 다릅니다. 확인한 한국(서울) 주문 페이지에서는 키트를 구매하는 방식만 있었고, 약정도 임대도 없었습니다. 결제 전에 주문 요약에서 규정과 30일 체험 기간에 환불되는 항목을 확인할 수 있으며, 임대 키트는 좋은 상태로 반납해야 합니다.',
       },
       {
         question: '보상을 받으려면 코드를 복사해야 하나요?',
@@ -4686,7 +4686,7 @@ const STARLINK_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation>
       {
         question: 'Starlink には 12 か月の契約期間がありますか？',
         answer:
-          '国と注文内容によります。2026 年 11 月 23 日に確認した日本（東京）の注文ページでは、Mini はレンタルで、契約期間の定めはなく、解約するときはレンタルした機器を返却します。30 日間の無料お試しもあります。支払い前に、注文の概要でルールと 30 日間のお試しで返金される内容を確認できます。レンタルのキットは良好な状態で返却する必要があります。',
+          '国と注文内容によります。確認した日本（東京）の注文ページでは、Mini はレンタルで、契約期間の定めはなく、解約するときはレンタルした機器を返却します。30 日間の無料お試しもあります。支払い前に、注文の概要でルールと 30 日間のお試しで返金される内容を確認できます。レンタルのキットは良好な状態で返却する必要があります。',
       },
       {
         question: '特典を受け取るのにコードをコピーする必要はありますか？',
@@ -4764,7 +4764,7 @@ const STARLINK_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation>
       {
         question: 'Starlink 有 12 個月的合約嗎？',
         answer:
-          '視你地址所在的國家而定。我們在 2026 年 11 月 23 日讀取的訂購頁面有三種情況：購買套件、無合約（例如馬來西亞 100 Mbps、韓國、阿曼）；套件採租用，取消時須退回（例如美國、日本、歐洲、馬來西亞 Max）；或補貼套件並綁定 12 個月（例如巴西 Max、墨西哥 Standard 4 X）。付款前，訂單摘要會顯示規則，以及 30 天試用期內可退還的項目；租用的套件須以良好狀態退回。',
+          '視你地址所在的國家而定。我們讀取的訂購頁面有三種情況：購買套件、無合約（例如馬來西亞 100 Mbps、韓國、阿曼）；套件採租用，取消時須退回（例如美國、日本、歐洲、馬來西亞 Max）；或補貼套件並綁定 12 個月（例如巴西 Max、墨西哥 Standard 4 X）。付款前，訂單摘要會顯示規則，以及 30 天試用期內可退還的項目；租用的套件須以良好狀態退回。',
       },
       {
         question: '領取獎勵需要複製代碼嗎？',
@@ -4842,7 +4842,7 @@ const STARLINK_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation>
       {
         question: 'Starlink 有 12 个月的合约吗？',
         answer:
-          '视你地址所在的国家而定。我们在 2026 年 11 月 23 日读取的订购页面有三种情况：购买套件、无合约（例如马来西亚 100 Mbps、韩国、阿曼）；套件采租用，取消时须退回（例如美国、日本、欧洲、马来西亚 Max）；或补贴套件并绑定 12 个月（例如巴西 Max、墨西哥 Standard 4 X）。付款前，订单摘要会显示规则，以及 30 天试用期内可退还的项目；租用的套件须以良好状态退回。',
+          '视你地址所在的国家而定。我们读取的订购页面有三种情况：购买套件、无合约（例如马来西亚 100 Mbps、韩国、阿曼）；套件采租用，取消时须退回（例如美国、日本、欧洲、马来西亚 Max）；或补贴套件并绑定 12 个月（例如巴西 Max、墨西哥 Standard 4 X）。付款前，订单摘要会显示规则，以及 30 天试用期内可退还的项目；租用的套件须以良好状态退回。',
       },
       {
         question: '领取奖励需要复制代码吗？',
@@ -4920,7 +4920,7 @@ const STARLINK_TRANSLATIONS: Record<TranslatedLocale, AffiliateOfferTranslation>
       {
         question: 'هل لدى Starlink عقد مدته 12 شهرًا؟',
         answer:
-          'يعتمد ذلك على الطلب. في صفحة الطلب بالواجهة العربية الرسمية التي قرأناها في 23 نوفمبر 2026 (عُمان وقطر)، يُشترى الجهاز مع عبارة «بدون تعاقد» وتجربة مدتها 30 يومًا. قبل الدفع يعرض ملخص الطلب القاعدة وما يُسترد خلال التجربة لمدة 30 يومًا، ويجب إعادة الجهاز المستأجر بحالة جيدة.',
+          'يعتمد ذلك على الطلب. في صفحة الطلب بالواجهة العربية الرسمية التي قرأناها (عُمان وقطر)، يُشترى الجهاز مع عبارة «بدون تعاقد» وتجربة مدتها 30 يومًا. قبل الدفع يعرض ملخص الطلب القاعدة وما يُسترد خلال التجربة لمدة 30 يومًا، ويجب إعادة الجهاز المستأجر بحالة جيدة.',
       },
       {
         question: 'هل أحتاج إلى نسخ رمز للحصول على المكافأة؟',

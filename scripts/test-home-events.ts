@@ -19,6 +19,7 @@ import {
   getCountdownLabel,
   getEventHubPage,
   getEventHubPaths,
+  getOpenLocaleHomeEvent,
   parseHomeEvents,
   resolveActiveHomeEvent,
 } from '@/lib/homeEvents';
@@ -139,6 +140,43 @@ const invalid: Array<[string, unknown, RegExp]> = [
 for (const [name, value, message] of invalid) {
   assert.throws(() => parseHomeEvents(value, reviews), message, name);
 }
+
+// A faixa própria dos idiomas (localeEvents): as mesmas regras de janela e de guias, sem título, página nem reta final.
+// Pode correr junto com uma data do PT, mas não com outra faixa dos idiomas, e o id não se repete entre os dois.
+function localeEvent(overrides: Record<string, unknown> = {}) {
+  return {
+    id: 'year-end-2026',
+    theme: 'amarelo',
+    dayAt: '2026-12-31T00:00:00-03:00',
+    startsAt: '2026-12-01T00:00:00-03:00',
+    endsAt: '2027-01-02T00:00:00-03:00',
+    articleSlugs: ['bf-damie', 'bf-dolce'],
+    ...overrides,
+  };
+}
+const NATAL_WINDOW = { id: 'natal-2026', startsAt: '2026-12-01T00:00:00-03:00', dayAt: '2026-12-25T00:00:00-03:00', endsAt: '2026-12-26T00:00:00-03:00' };
+const withLocale = (...localeEvents: unknown[]) => ({ events: [event(NATAL_WINDOW)], localeEvents });
+const invalidLocale: Array<[string, unknown, RegExp]> = [
+  ['localeEvents fora de lista', { events: [], localeEvents: {} }, /localeEvents precisa ser uma lista/],
+  ['chave da data do PT na faixa', withLocale(localeEvent({ hub: 'fim-de-ano' })), /localeEvents\[0\]: chaves não permitidas \(hub\)/],
+  ['faixa sem dayAt', withLocale({ ...localeEvent(), dayAt: undefined }), /localeEvents\[0\]: chaves faltando|dayAt/],
+  ['tema da faixa', withLocale(localeEvent({ theme: 'branco' })), /localeEvents\[0\]\.theme/],
+  ['dia fora da faixa', withLocale(localeEvent({ dayAt: '2027-01-02T00:00:00-03:00' })), /localeEvents\[0\]: dayAt fora da janela/],
+  ['faixas sobrepostas', withLocale(localeEvent(), localeEvent({ id: 'outra-faixa' })), /janelas sobrepostas: (year-end-2026|outra-faixa)/],
+  ['id da faixa igual ao de uma data', withLocale(localeEvent({ id: 'natal-2026' })), /id repetido: natal-2026/],
+  ['guia da faixa fora da vitrine', withLocale(localeEvent({ articleSlugs: ['escondido'] })), /year-end-2026: artigo não encontrado .*\(escondido\)/],
+];
+for (const [name, value, message] of invalidLocale) {
+  assert.throws(() => parseHomeEvents(value, reviews), message, name);
+}
+assert.equal(parseHomeEvents(withLocale(localeEvent()), reviews).length, 1, 'a faixa corre junto com o Natal do PT');
+assert.equal(getOpenLocaleHomeEvent(withLocale(localeEvent()), reviews, at('2026-11-30T23:59:59-03:00')), null, 'faixa antes de abrir');
+assert.equal(getOpenLocaleHomeEvent(withLocale(localeEvent()), reviews, at('2026-12-01T00:00:00-03:00'))?.id, 'year-end-2026');
+assert.equal(getOpenLocaleHomeEvent(withLocale(localeEvent()), reviews, at('2027-01-01T23:59:59-03:00'))?.id, 'year-end-2026');
+assert.equal(getOpenLocaleHomeEvent(withLocale(localeEvent()), reviews, at('2027-01-02T00:00:00-03:00')), null, 'faixa fecha às 00h de 02/01');
+// A faixa não muda a home em português nem as páginas de data.
+assert.equal(resolveActiveHomeEvent(withLocale(localeEvent()), reviews, at('2026-12-10T12:00:00-03:00'), stores)?.id, 'natal-2026');
+assert.deepEqual(getEventHubPaths(withLocale(localeEvent()), reviews), ['/black-friday']);
 assert.equal(parseHomeEvents({ events: [without('hub')] }, reviews)[0].hub, undefined, 'hub pode faltar');
 assert.equal(parseHomeEvents(config, reviews).length, 2, 'Natal começa no instante em que a Black Friday acaba');
 assert.throws(
@@ -603,13 +641,25 @@ const unlisted = getListedPortugueseReviews(publishedReviews)
 if (unlisted.length > 0) {
   console.warn(`⚠️  Guias de Black Friday fora de content/home-events.json (articleSlugs): ${unlisted.join(', ')}`);
 }
-assert.equal(
-  resolveActiveHomeEvent(realConfig, publishedReviews, at('2026-12-01T00:00:00-03:00'), getActiveCoupons()),
-  null,
-  'em 01/12 a Black Friday sai da home'
-);
+// Em 01/12 a Black Friday sai da home e entra o Natal; em 26/12, o Réveillon, até 01/01. Sem boost, os dois mostram os
+// 4 primeiros guias com capa, sem a reta final, e o "Ver tudo" leva à página da data.
+const realAt = (iso: string) => resolveActiveHomeEvent(realConfig, publishedReviews, at(iso), getActiveCoupons());
+for (const [iso, id, hub] of [
+  ['2026-12-01T00:00:00-03:00', 'natal-2026', '/natal'],
+  ['2026-12-25T23:59:59-03:00', 'natal-2026', '/natal'],
+  ['2026-12-26T00:00:00-03:00', 'reveillon-2027', '/reveillon'],
+  ['2027-01-01T23:59:59-03:00', 'reveillon-2027', '/reveillon'],
+] as const) {
+  const active = realAt(iso);
+  assert.equal(active?.id, id, `${iso.slice(0, 10)}: ${id} na home`);
+  assert.equal(active.cards.length, 4, `${id}: 4 guias com capa na home`);
+  assert.equal(active.guides, undefined, `${id}: sem reta final`);
+  assert.equal(active.hubLink?.href, hub, `${id}: "Ver tudo" leva a ${hub}`);
+}
+assert.equal(realAt('2027-01-02T00:00:00-03:00'), null, 'em 02/01 o Réveillon sai da home');
+assert.deepEqual(realHubPaths, ['/black-friday', '/natal', '/reveillon'], 'as três páginas de data no sitemap');
 
 console.log(
-  `✅ homeEvents: validação (${invalid.length + invalidBoost.length} casos), janela, contagem, home (dados e HTML), reta final, página da data e a capa dela, rotas e sitemap passaram.`
+  `✅ homeEvents: validação (${invalid.length + invalidLocale.length + invalidBoost.length} casos), janela, contagem, home (dados e HTML), faixa dos idiomas, reta final, página da data e a capa dela, rotas e sitemap passaram.`
 );
 

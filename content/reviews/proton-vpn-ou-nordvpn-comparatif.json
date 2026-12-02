@@ -19,7 +19,7 @@
   "metaDescription": "Proton VPN ou NordVPN ? Comparez offre gratuite, total payé d’avance, renouvellement, juridiction et remboursement sous 30 jours avant de vous abonner.",
   "publishedAt": "27 novembre 2026",
   "publishedAtISO": "2026-11-27",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-01",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -31,7 +31,7 @@
     {
       "heading": "Réponse rapide",
       "paragraphs": [
-        "Proton VPN convient à qui veut essayer gratuitement et payer le moins sur une offre VPN seule : avec notre lien, 2 ans coûtent 59,76 $, contre 80,73 $ pour les 27 mois de NordVPN, et le renouvellement coûte moins. NordVPN l’emporte avec ses trois mois offerts et ses offres avec antivirus et stockage cloud."
+        "Proton VPN convient à qui veut essayer gratuitement et à qui veut payer moins au premier prélèvement de l’offre VPN seule : avec notre lien, la formule 2 ans coûte 71,76 $, soit 8,97 $ de moins que les 80,73 $ de NordVPN. NordVPN couvre 27 mois au même prix par mois (2,99 $) ; au renouvellement, Proton coûte moins. NordVPN l’emporte avec ses trois mois offerts et ses offres avec antivirus et stockage cloud."
       ]
     },
     {
@@ -46,10 +46,10 @@
       "heading": "Prix payé d’avance, mois couverts et renouvellement",
       "paragraphs": [
         "Le prix « par mois » des deux pages cache deux détails : le paiement couvre la période entière, en une fois, et l’abonnement se renouvelle ensuite chaque année. Le tableau montre donc le total payé, les mois couverts et le renouvellement. La colonne « par mois effectif » est notre calcul : le total divisé par les mois couverts. La paire est VPN Plus, de Proton, et Basic, de NordVPN, qui est la VPN seule.",
-        "Ce sont des prix de Black Friday, que NordVPN appelle « prix d’introduction ». Proton calcule sa remise sur l’abonnement mensuel à 9,99 $. Les montants en dollars de NordVPN viennent de publications qui ont lu sa page américaine pendant le Black Friday (jusqu’au 9 décembre, selon elles), avant taxes ; une publication affiche Basic à 3,49 $ par mois, soit le prix catalogue d’avant l’opération. Vérifiez le total dans votre devise au paiement."
+        "NordVPN appelle « prix d’introduction » les montants des formules 1 an et 2 ans. Proton calcule sa remise sur l’abonnement mensuel à 9,99 $. Les montants en dollars de NordVPN viennent de publications qui ont lu sa page américaine pendant le Black Friday (jusqu’au 9 décembre, selon elles), avant taxes ; une publication affiche Basic à 3,49 $ par mois, soit le prix catalogue d’avant l’opération. Vérifiez le total dans votre devise au paiement."
       ],
       "comparisonTable": {
-        "caption": "VPN Plus (Proton) et Basic (NordVPN). Proton d’après ses pages de tarifs en dollars américains, lues le 27 novembre 2026 ; NordVPN d’après des publications sur sa page américaine. Vérifiez devise et total au paiement.",
+        "caption": "VPN Plus (Proton) et Basic (NordVPN). Proton d’après ses pages de tarifs en dollars américains, lues le 1er décembre 2026 ; NordVPN d’après des publications sur sa page américaine. Vérifiez devise et total au paiement.",
         "headers": [
           "Formule",
           "Total payé d’avance",
@@ -66,17 +66,17 @@
             "9,99 $ chaque mois"
           ],
           [
-            "Proton VPN Plus, 1 an",
-            "35,88 $",
+            "Proton VPN Plus, 1 an via notre lien",
+            "47,88 $",
             "12",
-            "2,99 $",
+            "3,99 $",
             "83,88 $"
           ],
           [
             "Proton VPN Plus, 2 ans via notre lien",
-            "59,76 $",
+            "71,76 $",
             "24",
-            "2,49 $",
+            "2,99 $",
             "83,88 $"
           ],
           [
@@ -96,19 +96,19 @@
         ]
       },
       "postParagraphs": [
-        "Sur la formule 2 ans, Basic de NordVPN coûte 20,97 $ de plus que Proton via notre lien, mais couvre 3 mois de plus. Ces mois offerts sont un vrai avantage et entrent dans la colonne du prix par mois. Malgré cela, via notre lien, VPN Plus revient moins cher par mois (2,49 $ contre 2,99 $). La formule 1 an de NordVPN annonce 4,99 $ par mois avec 3 mois offerts, mais nous n’avons pas pu confirmer son total ; elle ne figure donc pas dans le tableau.",
+        "Sur la formule 2 ans, Basic de NordVPN coûte 8,97 $ de plus que Proton via notre lien, mais couvre 3 mois de plus. Ces mois offerts sont un vrai avantage et entrent dans la colonne du prix par mois. Via notre lien, VPN Plus 2 ans revient à 2,99 $ par mois, soit le même montant que NordVPN, qui l’atteint sur 27 mois. La formule 1 an de NordVPN annonce 4,99 $ par mois avec 3 mois offerts, mais nous n’avons pas pu confirmer son total ; elle ne figure donc pas dans le tableau.",
         "Le renouvellement pèse plus lourd. Après la première période, Proton annonce 83,88 $ pour 12 mois, soit l’équivalent de 6,99 $ par mois, et NordVPN 139,08 $ pour 12 mois, soit 11,59 $ par mois. Cela fait 55,20 $ d’écart par an, aux prix annoncés. Le prix peut changer d’ici là, et les deux pages annoncent déjà le montant du renouvellement.",
-        "Les 59,76 $ du tableau viennent de la page partenaires de Proton, celle qu’ouvre notre bouton : cela fait 24,00 $ de moins que les 83,76 $ de la même formule 2 ans sur sa page publique, avec le même renouvellement annoncé de 83,88 $ par an. Aux prix de la page publique, la formule 2 ans de NordVPN reviendrait moins cher (80,73 $), et la formule 1 an de Proton (35,88 $) resterait le total le plus bas du tableau. Plus d’infos sur les offres de la campagne dans [Black Friday de Proton](/fr/reviews/black-friday-proton-offres).",
-        "Lors de la lecture du 29/11/2026, le sélecteur des pages publiques de Proton affichait aussi les tarifs en euros avec les mêmes montants catalogue que les offres publiques en dollars (par exemple 35,88 € la première année de VPN Plus et 83,88 € au renouvellement annuel) ; le tarif de 2 ans de la page partenaires n'a été lu qu'en dollars et en réaux."
+        "Les 71,76 $ du tableau viennent de la page partenaires de Proton, celle qu’ouvre notre bouton : cela fait 12,00 $ de moins que les 83,76 $ de la même formule 2 ans sur sa page publique, avec le même renouvellement annoncé de 83,88 $ par an. Aux prix de la page publique, la formule 2 ans de NordVPN reviendrait moins cher (80,73 $), et la formule 1 an de Proton (53,88 $) resterait le total le plus bas. La campagne Black Friday de Proton est terminée ; son récapitulatif est dans [Black Friday de Proton](/fr/reviews/black-friday-proton-offres).",
+        "Lors de la lecture du 01/12/2026, le sélecteur des pages publiques de Proton affichait aussi les tarifs en euros avec les mêmes montants catalogue que les offres publiques en dollars (par exemple 83,88 € au renouvellement annuel de VPN Plus) ; la page partenaires affiche aussi le tarif de 2 ans avec le même montant en euros (71,76 €)."
       ],
       "image": {
         "src": "/images/reviews/proton/proton-vpn-ou-nordvpn-precos-usd.webp",
-        "alt": "Carte VPN Plus 2 ans sur la page d’offres partenaires de Proton VPN, à 2,49 $ par mois, 59,76 $ pour les 24 premiers mois puis renouvelé à 83,88 $ tous les 12 mois.",
-        "caption": "Le VPN Plus 2 ans sur la page partenaires de Proton, celle qu’ouvre notre bouton, le 27 novembre 2026 : le total couvre 24 mois, puis le renouvellement devient annuel."
+        "alt": "Capture de la page partenaires de Proton prise pendant le Black Friday, avec VPN Plus 2 ans et le renouvellement annuel annoncé.",
+        "caption": "Capture de la campagne, désormais terminée ; les montants actuels sont dans le tableau."
       },
       "links": [
         {
-          "label": "Voir VPN Plus",
+          "label": "Profitez de jusqu’à 80 % de réduction via le lien",
           "href": "https://go.getproton.me/SH39K",
           "sponsored": true
         }
@@ -207,7 +207,7 @@
       "emphasis": "Regardez le total payé, les mois couverts et le renouvellement, pas le prix par mois : NordVPN couvre 3 mois de plus, et Proton se renouvelle 55,20 $ moins cher par an.",
       "links": [
         {
-          "label": "Voir VPN Plus",
+          "label": "Profitez de jusqu’à 80 % de réduction via le lien",
           "href": "https://go.getproton.me/SH39K",
           "sponsored": true
         }
@@ -216,7 +216,7 @@
     {
       "heading": "Questions fréquentes",
       "bullets": [
-        "Lequel est le moins cher sur 2 ans : Proton VPN ou NordVPN ? Via notre lien, la formule 2 ans de Proton coûte moins au total et par mois ; celle de NordVPN couvre 3 mois de plus. Au renouvellement, Proton annonce aussi le montant le plus bas. Les chiffres sont dans le tableau des prix.",
+        "Lequel est le moins cher sur 2 ans : Proton VPN ou NordVPN ? Via notre lien, la formule 2 ans de Proton coûte moins au total ; par mois, les deux reviennent au même montant, 2,99 $, et celle de NordVPN couvre 3 mois de plus. Au renouvellement, Proton annonce aussi le montant le plus bas. Les chiffres sont dans le tableau des prix.",
         "NordVPN a-t-elle une offre gratuite comme Proton VPN ? Non : elle propose un essai de 7 jours dans certains pays seulement et, sur Android, 3 jours via Google Play, alors que Proton a une offre gratuite sans carte.",
         "Lequel des deux a le port forwarding ? Proton l’inclut dans toutes les offres payantes, dans les applications Windows, macOS et Linux ; NordVPN seulement avec l’option Dedicated Server.",
         "Faut-il un code promo pour obtenir la remise de Proton VPN ? Non. Proton n’utilise pas de code : la remise apparaît déjà dans le prix, et notre lien ouvre l’offre partenaires de sa page. Les règles sont sur la [page de Proton sur notre site](/fr/coupons/proton).",
@@ -228,7 +228,7 @@
   "cons": [],
   "cta": {
     "text": "Pour utiliser VPN Plus pendant deux ans, notre lien ouvre l’offre partenaires de Proton, avec paiement d’avance des 24 mois. Ensuite, le renouvellement annoncé est annuel, sous réserve du tarif en vigueur. Vérifiez la devise et le total au paiement.",
-    "label": "Voir VPN Plus via le lien",
+    "label": "Profitez de jusqu’à 80 % de réduction via le lien",
     "url": "https://go.getproton.me/SH39K",
     "sponsored": true
   },

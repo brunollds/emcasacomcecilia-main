@@ -17,7 +17,7 @@
   "metaDescription": "O cupom CECILIA10 dá 10% OFF na Black Skull. A marca é confiável? Veja de quem ela é, o CNPJ, o site oficial, as regras de troca e o frete grátis.",
   "publishedAt": "14 de outubro de 2026",
   "publishedAtISO": "2026-10-14",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-11-30",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/black-skull/black-skull-e-confiavel-capa-v2.webp",
@@ -152,7 +152,7 @@
         "**Entrega não reconhecida:** a política pede contestação em até dez dias.",
         "**Item errado:** avise a loja em até sete dias, conforme a política.",
         "**Cartão:** Amex, Visa, Mastercard, Hipercard, Elo e Diners; até oito parcelas sem juros, com mínimo de R$ 50 por parcela. Em pedido pequeno, o número de parcelas sem juros que aparece no checkout depende do total do carrinho.",
-        "**Outros meios publicados:** Pix, Pix parcelado em quatro vezes sem juros e boleto à vista."
+        "**Outros meios publicados:** Pix, Pix parcelado em quatro vezes sem juros e boleto à vista, conforme a [política de pagamento](https://www.blackskullusa.com.br/institucional/politica-de-pagamento)."
       ]
     },
     {
@@ -169,13 +169,13 @@
       "postParagraphs": [
         "Para guardar o registro do que foi combinado, o e-mail serve melhor: você tem o texto do pedido e a resposta da loja por escrito.",
         "Um detalhe da página de contato: ela mostra um número de WhatsApp, mas ele é de revenda, para quem quer vender os produtos, e não um canal de atendimento ao cliente. Se você precisa resolver um pedido, use o SAC, o telefone ou o e-mail acima.",
-        "As políticas (entrega, trocas e devoluções, pagamento e contato) ficam em páginas da área institucional do site. Alguns links do rodapé, como \"Trocas e Devoluções\", \"Sobre Nós\" e \"Fale Conosco\", não abriam a página certa. Se acontecer com você, fale com o SAC."
+        "As políticas de entrega, trocas e devoluções, pagamento e contato ficam em páginas próprias da área institucional do site oficial."
       ]
     },
     {
       "heading": "Parceria e cupom da Black Skull",
       "paragraphs": [
-        "O Em Casa com Cecília tem parceria com a Black Skull e pode receber comissão pelas compras feitas com o código **CECILIA10**, que dá 10% de desconto em todo o site. Digite o código no campo \"Cupom de Desconto\" da sacola do site oficial e clique em Adicionar: a linha \"Descontos\" mostra o abatido. Ele vale também no app Black Skull USA e não vale no Mercado Livre.",
+        "O Em Casa com Cecília tem parceria com a Black Skull e pode receber comissão pelas compras feitas com o código **CECILIA10**, que dá 10% de desconto em todo o site. Digite o código no campo \"Cupom de Desconto\" da sacola do site oficial e clique em Adicionar: a linha \"Descontos\" mostra o abatido. Ele vale também no app Black Skull USA e não vale no Mercado Livre. Veja onde cada canal compensa em [Black Skull no Mercado Livre ou no site](/reviews/black-skull-mercado-livre-ou-site).",
         "As regras do cupom na parceria:"
       ],
       "bullets": [
@@ -193,13 +193,13 @@
     {
       "heading": "Vale a pena comprar no site da Black Skull?",
       "paragraphs": [
-        "Do ponto de vista da confiança, sim. A loja é de uma empresa com CNPJ ativo desde 2014, publica as regras de entrega, pagamento, troca e atendimento, e tem canais de contato por telefone e e-mail. O que dá para verificar em fontes públicas é a empresa e as regras de compra; a qualidade do produto não entra aqui.",
+        "Do ponto de vista da confiança, sim. A loja é de uma empresa com CNPJ ativo desde 2014, publica as regras de entrega, pagamento, troca e atendimento, e tem canais de contato por telefone e e-mail. O que dá para verificar em fontes públicas é a empresa e as regras de compra; para ver os produtos pelo rótulo, confira [se a Black Skull é boa](/reviews/black-skull-e-boa).",
         "Três cuidados antes de fechar o pedido:"
       ],
       "bullets": [
         "Veja as faixas de frete grátis da sua região e confira o carrinho depois de aplicar o cupom, porque o mínimo conta o valor já com desconto.",
         "Lembre que a troca comum (por gosto ou por escolher o item errado) tem a postagem e o reenvio por sua conta. Só arrependimento e defeito saem sem custo de postagem para você.",
-        "Reputação no Reclame Aqui: Regular, nota 6,0 nos últimos 6 meses, com 98,9% das reclamações respondidas e solução de 52,6% entre as avaliadas. Guarde número do pedido, e-mails e protocolos do SAC."
+        "Reputação no Reclame Aqui: Regular, nota 6,0 nos últimos 6 meses, com 98,9% das reclamações respondidas e solução de 52,6% entre as avaliadas; os indicadores estão na [análise da Black Skull no Reclame Aqui](/reviews/black-skull-reclame-aqui-nota-reputacao). Guarde número do pedido, e-mails e protocolos do SAC."
       ],
       "postParagraphs": [
         "Se você já decidiu comprar, use o código CECILIA10 no carrinho e confira o desconto item por item antes de pagar."
@@ -247,6 +247,12 @@
     },
     {
       "slug": "cupom-black-skull-como-usar"
+    },
+    {
+      "slug": "black-skull-mercado-livre-ou-site"
+    },
+    {
+      "slug": "black-skull-e-boa"
     }
   ]
 }

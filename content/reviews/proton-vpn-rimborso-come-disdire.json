@@ -19,7 +19,7 @@
   "metaDescription": "Come disdire Proton VPN e chiedere il rimborso: la finestra di 30 giorni, le condizioni che bloccano la richiesta e come evitare l'addebito del rinnovo.",
   "publishedAt": "17 novembre 2026",
   "publishedAtISO": "2026-11-17",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-01",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -31,7 +31,7 @@
     {
       "heading": "Risposta rapida",
       "paragraphs": [
-        "Per chiedere un rimborso [Proton VPN](/it/coupons/proton), controlla chi ha addebitato il pagamento e la data dell'acquisto iniziale. Per acquisti diretti, disdici e contatta l'assistenza entro 30 giorni, secondo i termini. Google Play e Apple seguono i percorsi spiegati sotto; la sola disdetta non restituisce il pagamento."
+        "Se Proton ha addebitato l'abbonamento a [Proton VPN](/it/coupons/proton), disdici e chiedi il rimborso con il modulo dell'assistenza entro 30 giorni dal primo acquisto, secondo i termini. Se l'addebito arriva da Google Play o dall'App Store, segui il percorso dello store indicato nella ricevuta, spiegato sotto. La sola disdetta non restituisce il pagamento."
       ]
     },
     {
@@ -50,7 +50,7 @@
     {
       "heading": "Come disdire il rinnovo sul sito",
       "paragraphs": [
-        "Il percorso qui sotto viene dal [centro assistenza di Proton VPN](https://protonvpn.com/support/cancel-vpn-subscription), che abbiamo letto il 17 novembre 2026. I nomi dei pulsanti sono riportati come compaiono in quella pagina."
+        "Il percorso qui sotto viene dal [centro assistenza di Proton VPN](https://protonvpn.com/support/cancel-vpn-subscription), che abbiamo letto il 1° dicembre 2026. I nomi dei pulsanti sono riportati come compaiono in quella pagina."
       ],
       "bullets": [
         "Accedi al tuo account su account.protonvpn.com.",
@@ -139,7 +139,7 @@
     {
       "heading": "Come evitare di farsi sorprendere dal rinnovo",
       "paragraphs": [
-        "Il rinnovo segue il ciclo indicato nell'offerta e nella ricevuta, che può essere diverso dal periodo iniziale. I termini dicono che ti viene addebitato il prezzo in vigore al momento del rinnovo, e che un prezzo promozionale copre solo il primo periodo. Nella pagina partner di Proton in dollari statunitensi, il piano VPN Plus da 2 anni veniva addebitato a $59.76 per i primi 24 mesi e poi si rinnovava a $83.88 ogni 12 mesi. I prezzi cambiano con il paese e la valuta.",
+        "Il rinnovo segue il ciclo indicato nell'offerta e nella ricevuta, che può essere diverso dal periodo iniziale. I termini dicono che ti viene addebitato il prezzo in vigore al momento del rinnovo, e che un prezzo promozionale copre solo il primo periodo. Nella pagina dei prezzi di Proton che abbiamo letto oggi, il piano VPN Plus da 1 anno costa $53.88 il primo anno e si rinnova a $83.88 ogni 12 mesi. I prezzi cambiano con il paese e la valuta.",
         "Con VPN Plus, per fermare il rinnovo, i termini chiedono di disdire prima della data di rinnovo. Non serve aspettare il giorno prima. Poiché il piano a pagamento dura fino alla fine del periodo già addebitato, puoi disdire subito dopo l'abbonamento e usare comunque tutto ciò che hai pagato.",
         "Segna sul calendario la prossima data di addebito, con qualche giorno di anticipo. Se ti sei abbonato tramite lo store del telefono, controlla la data negli abbonamenti dello store."
       ],
@@ -161,7 +161,7 @@
     {
       "heading": "Domande frequenti",
       "bullets": [
-        "Proton ha un codice sconto? Non c'è nessun codice: lo sconto del Black Friday, fino al 75% di sconto, si apre dai link di Cecília, e il prezzo compare sul sito di Proton, nella valuta del tuo paese, con il prezzo del rinnovo accanto.",
+        "Proton ha un codice sconto? Non c'è nessun codice: lo sconto compare nel prezzo, nella valuta del tuo paese, con il prezzo del rinnovo accanto. Gli sconti attuali sono nei [codici sconto Proton](/it/coupons/proton).",
         "Proton VPN restituisce i soldi? Per acquisti diretti da Proton, i termini prevedono il rimborso integrale se disdetta e richiesta avvengono entro 30 giorni dall'acquisto iniziale, una volta per utente e con restrizioni sui pagamenti. Per Google Play e App Store, segui il percorso specifico nel capitolo corrispondente.",
         "Come disdico Proton VPN? Sul sito, accedi, apri Subscription, vai su Cancel subscription e segui i passaggi fino a inviare il motivo. Se ti sei abbonato tramite Google Play o App Store, disdici negli abbonamenti dello store.",
         "Ho disdetto e mi hanno addebitato comunque, cosa faccio? Controlla prima chi ha effettuato l'addebito. Un abbonamento acquistato nello store del telefono si disdice nello store. Se l'addebito è arrivato da Proton dopo una disdetta completata, scrivi all'assistenza con le date e la ricevuta.",
@@ -187,7 +187,7 @@
   },
   "cta": {
     "text": "Se stai ancora valutando un abbonamento, apri l'offerta Proton dal nostro link e controlla totale e rinnovo. Per una disdetta o un rimborso in corso, usa il canale indicato in questa guida.",
-    "label": "Ottieni fino al 75% di sconto con il link",
+    "label": "Ottieni fino all'80% di sconto con il link",
     "url": "https://go.getproton.me/SH39K",
     "sponsored": true
   },

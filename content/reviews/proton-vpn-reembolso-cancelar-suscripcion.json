@@ -19,7 +19,7 @@
   "metaDescription": "Cómo cancelar Proton VPN y pedir el reembolso: el plazo de 30 días, las condiciones que hunden una solicitud y cómo evitar el cobro de la renovación.",
   "publishedAt": "17 de noviembre de 2026",
   "publishedAtISO": "2026-11-17",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-01",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -31,7 +31,7 @@
     {
       "heading": "Respuesta rápida",
       "paragraphs": [
-        "Para pedir un reembolso de [Proton VPN](/es/coupons/proton), comprueba quién cobró y cuándo hiciste la compra inicial. En compras directas, cancela y escribe al soporte dentro de los 30 días posteriores a la compra, según los términos. Si pagaste por Google Play o Apple, sigue el recorrido específico de abajo; cancelar la suscripción por sí solo no devuelve el dinero."
+        "Si Proton cobró la suscripción de [Proton VPN](/es/coupons/proton), cancela y pide el reembolso por el formulario de soporte dentro de los 30 días posteriores a la primera compra, según los términos. Si el cobro vino de Google Play o de la App Store, sigue el recorrido de la tienda indicada en el recibo, explicado abajo. Cancelar la suscripción por sí solo no devuelve el dinero."
       ]
     },
     {
@@ -50,7 +50,7 @@
     {
       "heading": "Cómo cancelar la renovación en el sitio web",
       "paragraphs": [
-        "El recorrido de abajo sale del [centro de ayuda de Proton VPN](https://protonvpn.com/support/cancel-vpn-subscription), que leímos el 17 de noviembre de 2026. Los nombres de los botones se dan tal como aparecen en esa página."
+        "El recorrido de abajo sale del [centro de ayuda de Proton VPN](https://protonvpn.com/support/cancel-vpn-subscription), que leímos el 1 de diciembre de 2026. Los nombres de los botones se dan tal como aparecen en esa página."
       ],
       "bullets": [
         "Inicia sesión en tu cuenta en account.protonvpn.com.",
@@ -139,7 +139,7 @@
     {
       "heading": "Cómo evitar que te pille la renovación",
       "paragraphs": [
-        "La renovación sigue el ciclo indicado en la oferta y el recibo, que puede ser distinto del periodo inicial. Los términos dicen que se te cobra el precio vigente en el momento de la renovación, y que un precio promocional solo cubre el primer periodo. En la página de socios de Proton en dólares estadounidenses, el plan VPN Plus de 2 años se cobraba a $59.76 por los primeros 24 meses y después se renovaba a $83.88 cada 12 meses. Los precios cambian según el país y la moneda.",
+        "La renovación sigue el ciclo indicado en la oferta y el recibo, que puede ser distinto del periodo inicial. Los términos dicen que se te cobra el precio vigente en el momento de la renovación, y que un precio promocional solo cubre el primer periodo. En la página de precios de Proton que leímos hoy, el plan VPN Plus de 1 año cuesta $53.88 el primer año y se renueva a $83.88 cada 12 meses. Los precios cambian según el país y la moneda.",
         "En VPN Plus, para detener la renovación, los términos piden cancelar antes de la fecha de renovación. No hace falta esperar al día anterior. Como el plan de pago dura hasta el final del periodo ya cobrado, puedes cancelar justo después de suscribirte y seguir usando todo lo que pagaste.",
         "Apunta en tu calendario la próxima fecha de cobro, con unos días de margen. Si te suscribiste a través de la tienda de aplicaciones del teléfono, mira la fecha en las suscripciones de la tienda."
       ],
@@ -161,7 +161,7 @@
     {
       "heading": "Preguntas frecuentes",
       "bullets": [
-        "¿Proton tiene cupón de descuento? No hay cupón: el descuento del Black Friday, de hasta un 75 % de descuento, se abre con los enlaces de Cecília, y el precio aparece en el sitio de Proton, en la moneda de tu país, con el valor de la renovación al lado.",
+        "¿Proton tiene cupón de descuento? No hay cupón: el descuento aparece en el precio, en la moneda de tu país, con el valor de la renovación al lado. Los descuentos actuales están en [cupones de Proton](/es/coupons/proton).",
         "¿Proton VPN devuelve el dinero? En compras directas a Proton, los términos prevén el reembolso íntegro si cancelas y lo pides dentro de los 30 días posteriores a la compra inicial, una vez por usuario y con restricciones de pago. Para Google Play y App Store, sigue el recorrido específico de ese capítulo.",
         "¿Cómo cancelo Proton VPN? En el sitio web, inicia sesión, abre Subscription, entra en Cancel subscription y sigue los pasos hasta enviar el motivo. Si te suscribiste a través de Google Play o de la App Store, cancela en las suscripciones de la tienda.",
         "Cancelé y aun así me cobraron, ¿qué hago? Primero comprueba quién te cobró. Una suscripción comprada en la tienda de aplicaciones del teléfono se cancela en la tienda. Si el cargo vino de Proton después de una cancelación completada, escribe al soporte con las fechas y el recibo.",
@@ -187,7 +187,7 @@
   },
   "cta": {
     "text": "Si aún valoras suscribirte, abre la oferta de Proton con nuestro enlace y comprueba total y renovación. Para cancelar o pedir el reembolso de una suscripción que ya tienes, usa el canal indicado en esta guía.",
-    "label": "Consigue hasta un 75 % de descuento con el enlace",
+    "label": "Consigue hasta un 80 % de descuento con el enlace",
     "url": "https://go.getproton.me/SH39K",
     "sponsored": true
   },

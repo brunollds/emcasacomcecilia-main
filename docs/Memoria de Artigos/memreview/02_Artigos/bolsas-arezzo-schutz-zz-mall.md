@@ -9,7 +9,7 @@ category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Guia de Compra"
 anexo_tipo: "Anexo-Moda"
-status: "pauta-aprovada"
+status: "pronto-para-deploy"
 responsavel: "Job-1"
 proxima_acao: "redação (Job 2) depois do reteste de 01/12"
 bloqueado_por: "reteste do voucher em 01/12 (peça de tabela e peça remarcada, em bolsa)"
@@ -119,6 +119,19 @@ Leitura de cor: a ficha só declara a cor em alguns modelos; onde não declara, 
 
 **Card de estilo:** fora deste briefing. Decisão do Bruno (ver perguntas): o link de produto com o voucher não existe.
 
+## Seção para presente de Natal (ZM11, GO do Bruno em 01/12/2026)
+
+A pauta `bolsa-presente-natal-arezzo-schutz-zz-mall` (Onda 2 de dezembro) entra aqui como seção, não como URL nova: as bolsas são as mesmas desta leitura e a busca própria é fraca ("bolsa presente natal" e "bolsa arezzo presente", sem variações, no autocompletar de 01/12). O artigo ganha um título de seção "Para dar de presente de Natal" depois do item 6 do esqueleto, e entra na página `/natal` (home-events) quando sair.
+
+- **Faixas pelo preço de tabela desta leitura** (reler no dia): até R$ 600 (Arezzo de R$ 469,90 em diante e a tote média Schutz Essence de R$ 590,00); de R$ 600 a R$ 900 (as shopping Schutz Essence de R$ 790,00 e as Arezzo dessa faixa); acima de R$ 900 (o tiracolo Arezzo de R$ 1.179,90). Cada faixa com o preço com o código em produto sem remarcação, se o reteste de 01/12 confirmar.
+- **Troca de presente:** a política dá desistência em 7 dias e defeito em 90, contados do recebimento. Ler no dia se a ZZ Mall aceita troca por quem ganhou o presente (sem a compradora), troca em loja física da Arezzo ou da Schutz e se há prazo estendido de Natal. Sem fonte, o texto diz só o que a política diz.
+- **Prazo para chegar antes de 24/12:** ler no dia, num CEP de capital e num do interior, o prazo da sacola. Sem promessa de entrega até o Natal: o texto dá a data que a loja mostra e manda conferir na sacola.
+- **Embalagem e nota de presente:** ler se a loja oferece; se não houver, o texto não fala disso.
+- **Sem "a bolsa que ela vai amar"** nem gosto presumido: a seção organiza por preço e por linha, como o resto do artigo.
+- **Metadados:** não mudam por causa da seção; se o Job 3 quiser o Natal no seoTitle, é decisão do Bruno (pergunta abaixo).
+
+Pergunta para o Bruno (ZM11): o seoTitle da ZM8 ganha "presente" em dezembro (ex.: "Bolsa Arezzo ou Schutz de presente? Preço na ZZ Mall com o código") e volta depois do Natal, ou fica como está?
+
 ## Metadados sugeridos
 
 - **seoTitle:** Bolsa Arezzo ou Schutz? Linhas e preço na ZZ Mall com o código (62 caracteres).
@@ -161,3 +174,5 @@ Leitura de cor: a ficha só declara a cor em alguns modelos; onde não declara, 
 | Voucher entra em bolsa remarcada | - | conflito 2 | não escrever até o reteste |
 | Código no app, cashback, dois vouchers | - | não testado | não escrever |
 | Qualidade, conforto, durabilidade, "vale a pena" | - | sem uso nosso | não escrever |
+
+- 01/12: redigido com a ZM11 como seção "Para dar de presente de Natal" (não é URL nova). Reteste do ZZCUPOM43177 em 01/12: 15% nas peças aplicadas; entre as remarcadas, bolsa Schutz Abby levou e sandália Arezzo ficou de fora. Devolução: 7 dias do recebimento (arrependimento) e 90 dias do recebimento (defeito), pelos termos de uso; a central de trocas diz "da compra". Capa aprovada; mídia no CDN; PR aberto. Entra na data do Natal.

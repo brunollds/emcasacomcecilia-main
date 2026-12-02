@@ -19,7 +19,7 @@
   "metaDescription": "Is Proton VPN safe? See who the company is, what the audits checked, whether the free plan can be trusted and what a VPN does not protect you from.",
   "publishedAt": "November 17, 2026",
   "publishedAtISO": "2026-11-17",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-01",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -31,7 +31,7 @@
     {
       "heading": "Quick answer",
       "paragraphs": [
-        "The official [Proton VPN](/en/coupons/proton) has verifiable trust signals: an identified Swiss company, open-source apps and independent no-logs audits. These findings do not guarantee anonymity or protection from every scam. Download from official sources; according to Proton, the free plan has no ads or data limit, while paid features and billing conditions are explained below."
+        "The official [Proton VPN](/en/coupons/proton) has an identified Swiss company, open-source apps and published independent audits of its no-logs policy. These findings do not guarantee anonymity or protection from every scam. Download from official sources; according to Proton, the free plan has no ads or data limit, while paid features and billing conditions are explained below."
       ]
     },
     {
@@ -135,7 +135,7 @@
     {
       "heading": "Frequently asked questions",
       "bullets": [
-        "Does Proton have a discount coupon? There is no coupon: the Black Friday discount, up to 75% off, opens through Cecília's links, and the price appears on Proton's website in your country's currency, with the renewal price next to it.",
+        "Does Proton have a discount coupon? There is no coupon: the discount appears in the price, in your country's currency, with the renewal price next to it. Current discounts are on [Proton's coupons page](/en/coupons/proton).",
         "Is Proton VPN safe? Verifiable trust signals are favorable: an identified company, public app code and annual Securitum audits of the no-logs policy, with published reports. These findings do not guarantee anonymity or protection from every scam.",
         "Is the free Proton VPN trustworthy? Proton says the free plan keeps no activity logs, has no ads and no data limit, and that it is funded by subscribers. The limits are 1 device and fewer countries.",
         "Is Proton VPN a virus? No. The official app is on Google Play and the App Store with Proton AG as the developer. The risk lies in third-party installers and modified versions.",
@@ -160,8 +160,8 @@
     ]
   },
   "cta": {
-    "text": "If you want Proton VPN's paid features, open the offer through our link and check the upfront total and renewal. The related Black Friday guide compares the prices.",
-    "label": "Get up to 75% off via the link",
+    "text": "If you want Proton VPN's paid features, open the offer through our link and check the upfront total and renewal. The related VPN Plus guide compares the prices.",
+    "label": "Get up to 80% off via the link",
     "url": "https://go.getproton.me/SH39K",
     "sponsored": true
   },

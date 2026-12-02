@@ -34,7 +34,7 @@
   "metaDescription": "Proton Mail 值得用吗？看免费套餐能做什么、只有 Mail Plus 才有的功能、续订价格，以及如何与 Gmail 并用。",
   "publishedAt": "2026年11月29日",
   "publishedAtISO": "2026-11-29",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-01",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -46,7 +46,7 @@
   "cons": [],
   "cta": {
     "text": "Mail Plus 的 12 个月套餐一次收费，并以高于第一年的金额自动续订。请在结账时确认币种与总额。",
-    "label": "查看 Proton Mail 套餐",
+    "label": "通过链接领取最高 80% 折扣",
     "url": "https://go.getproton.me/SH39L",
     "sponsored": true
   },
@@ -165,7 +165,7 @@
         "**15 GB。** 对于把附件存好几年，或要导入很大的 Gmail 邮箱的人才有差别。这个空间与 Proton Drive 共用。"
       ],
       "comparisonTable": {
-        "caption": "2026 年 11 月 29 日 Proton 套餐页面上的美元价格，旁附续订金额。",
+        "caption": "2026 年 12 月 1 日在 Proton 套餐页面和我们的链接上读到的美元价格，旁附续订金额。",
         "headers": [
           "套餐",
           "第一期",
@@ -174,28 +174,28 @@
         "rows": [
           [
             "Mail Plus，按月付费",
-            "$4.99",
+            "通过我们的链接，第 1 个月 $1.00；之后 $4.99",
             "每月 $4.99"
           ],
           [
-            "Mail Plus，12 个月",
-            "$29.88",
+            "Mail Plus，12 个月，通过我们的链接",
+            "$35.88",
             "每 12 个月 $47.88"
           ],
           [
             "Proton Unlimited，12 个月",
-            "$77.88",
+            "$119.88",
             "每 12 个月 $119.88"
           ]
         ]
       },
       "postParagraphs": [
-        "12 个月套餐一次收费，续订是自动的。我们用表中的价格算：12 个月套餐的两年共 $77.76；按月付费的同样两年共 $119.76（若月费不变）。",
+        "通过我们的链接，月付最高享 80% 折扣，仅限第一个月：首次付款 $1.00，比 $4.99 低 80%。12 个月套餐第一年最高享 40% 折扣，一次收费，续订是自动的。我们用表中的价格算：12 个月套餐的两年共 $83.76（$35.88 加上续订的 $47.88）；按月付费 24 次、每次 $4.99，共 $119.76，通过我们的链接第一个月付 $1.00，总计为 $115.77。",
         "想要 Proton 付费的 VPN、密码管理器或云存储的人，看 Unlimited，因为 Proton 不让同一账号并用两个 Plus 套餐。完整的计算在 [Proton Unlimited 值得买吗？](/zh-hans/reviews/proton-unlimited-worth-it-zh-hans)。"
       ],
       "links": [
         {
-          "label": "查看 Mail Plus 与续订的价格",
+          "label": "通过链接领取最高 80% 折扣",
           "href": "https://go.getproton.me/SH39L",
           "sponsored": true
         }
@@ -245,7 +245,7 @@
       ],
       "links": [
         {
-          "label": "查看 Proton Mail 套餐",
+          "label": "通过链接领取最高 80% 折扣",
           "href": "https://go.getproton.me/SH39L",
           "sponsored": true
         }
