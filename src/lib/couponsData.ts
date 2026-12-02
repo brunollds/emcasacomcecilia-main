@@ -3170,7 +3170,7 @@ const STORE_COUPONS: Coupon[] = [
     validity: 'Cupom ativo enquanto a parceria estiver vigente',
     reusable: 'Conforme regras da loja',
     shipping:
-      'Frete grátis por região, segundo as regras de frete da loja: acima de R$ 170 em SP, MG, RJ, DF e GO, de R$ 250 no Sul e de R$ 300 nos demais estados. O mínimo conta pelo valor dos produtos antes do cupom: no nosso teste, um pedido de R$ 175,90 seguiu com frete grátis em SP depois do MAUAD. Abaixo disso, o frete é calculado no checkout',
+      'Frete grátis por região, segundo as regras de frete da loja: acima de R$ 170 em SP, MG, RJ, DF e GO, de R$ 250 no Sul e de R$ 300 nos demais estados. O mínimo conta pelo valor dos produtos antes do cupom: no nosso teste, três panetones de R$ 179,70 caíram para R$ 161,73 com o MAUAD e seguiram com frete grátis em SP. Abaixo disso, o frete é calculado no checkout',
     combinable:
       'Soma com as promoções vigentes do site e com os 5% de desconto do Pix, e vale com todas as formas de pagamento',
     stacking: [
@@ -3181,8 +3181,8 @@ const STORE_COUPONS: Coupon[] = [
     paymentPerks: [
       'Até 2x sem juros no cartão',
     ],
-    lastVerified: '2026-12-01',
-    testedAt: '2026-12-01',
+    lastVerified: '2026-12-02',
+    testedAt: '2026-12-02',
     testNote:
       'Aplicamos o MAUAD num kit com 1 Panetone de Frutas e 2 Chocotones Sem Glúten Zero Açúcar em oferta, de R$ 165,50: o cupom tirou R$ 16,55, o total caiu para R$ 148,95 e o total no Pix ficou em R$ 141,50.',
     codeInstructions: [
@@ -3207,7 +3207,7 @@ const STORE_COUPONS: Coupon[] = [
         publishedAt: '2026-11-12',
       },
       {
-        title: 'Black Friday Belive 2026: o que comprar na Black November, avulso ou kit, e quanto fica com o cupom MAUAD',
+        title: 'Black Friday Belive 2026: como foi a Black November e quanto fica com o cupom MAUAD',
         url: '/reviews/black-friday-belive',
         type: 'review',
         publishedAt: '2026-10-16',
@@ -3320,7 +3320,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom Belive vale na Black Friday?',
         answer:
-          'Vale. O cupom Belive MAUAD dá 10% OFF e soma com os preços da Black November, a campanha da loja: no nosso teste, entrou sobre um produto da campanha, e o Pix ainda deu os 5% dele.',
+          'Valeu. Na Black November da loja, o cupom Belive MAUAD tirou 10% sobre o preço em oferta no nosso teste, e o Pix ainda deu os 5% dele sobre o valor restante. Fora da campanha, o mesmo código segue ativo em todo o site.',
       },
       {
         question: 'Comprar com o cupom apoia o Em Casa com Cecília?',
