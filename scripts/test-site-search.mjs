@@ -246,7 +246,8 @@ for (const locale of translatedLocales) {
   localeCounts.push(`${locale} ${generated.length}`);
 }
 
-// Termos reais dos títulos de hoje: um latino sem acento, um japonês e um coreano.
+// Termos reais dos títulos de hoje: um latino sem acento, um japonês e um coreano. A página de loja pode vir na
+// frente (os títulos da Temu e do AliExpress citam frete); o que se cobra é o artigo entre os resultados.
 const realCases = [
   ['es', 'envios'],
   ['ja', '配送'],
@@ -255,7 +256,7 @@ const realCases = [
 for (const [locale, query] of realCases) {
   const found = getRankedSearchResults(JSON.parse(readFileSync(path.join('public', getSearchIndexPath(locale)), 'utf8')), query);
   assert.ok(found.length > 0, `${locale}: "${query}" sem resultado`);
-  assert.ok(found[0].href.startsWith(`/${locale}/reviews/`), `${locale}: "${query}" não trouxe um artigo`);
+  assert.ok(found.some((item) => item.href.startsWith(`/${locale}/reviews/`)), `${locale}: "${query}" não trouxe um artigo`);
   assert.ok(foldSearchText(found[0].title).includes(foldSearchText(query)), `${locale}: "${query}" não casou no título`);
 }
 

@@ -19,6 +19,7 @@ import { getCouponStorePath, getTranslatedCouponSlugs } from '../src/lib/couponT
 import { getCouponCardLabels, getCouponHubAlternates, getCouponHubEntries, getCouponHubItemName } from '../src/lib/couponHub';
 import { COUPON_HUB_COPY } from '../src/components/coupons/couponHubCopy';
 import { getYesStylePage } from '../src/components/coupons/yesstyleCopy';
+import { resolveYesStylePage } from '../src/components/coupons/yesstylePage';
 import { getYesStyleLocaleConfig } from '../src/lib/i18n/clusters/yesstyle';
 import { INTERNATIONAL_STORES } from '../src/lib/storeBanners';
 import { getPrimaryRewardCode } from '../src/lib/yesstyleCoupons';
@@ -35,6 +36,27 @@ const leaves = (value: unknown, path = ''): [string, string][] => {
 const isUrl = (text: string) => /^https?:\/\//.test(text);
 
 const routes = getTranslatedCouponRoutes();
+
+// Título de busca: até 60 caracteres em toda página de loja traduzida e nas 11 da YesStyle. Na Hostinger, o SONAR20
+// está no título de todo idioma e, nos de escrita latina, termina até o caractere 42 (docs/MANUTENCAO-MENSAL.md).
+const TITLE_MAX_LENGTH = 60;
+const TITLE_CODE_END = 42;
+const LATIN_TITLE_LOCALES = ['en', 'es', 'fr', 'de', 'it'];
+for (const { slug, locale } of routes) {
+  const title = getLocalizedCoupon(slug, locale)!.metaTitle;
+  assert.ok([...title].length <= TITLE_MAX_LENGTH, `${slug}/${locale}: metaTitle com ${[...title].length} caracteres (máximo ${TITLE_MAX_LENGTH})`);
+  if (slug === 'hostinger') {
+    assert.ok(title.includes('SONAR20'), `hostinger/${locale}: metaTitle sem o SONAR20`);
+    if (LATIN_TITLE_LOCALES.includes(locale)) {
+      const codeEnd = [...title.slice(0, title.indexOf('SONAR20'))].length + 'SONAR20'.length;
+      assert.ok(codeEnd <= TITLE_CODE_END, `hostinger/${locale}: o SONAR20 termina no caractere ${codeEnd} do metaTitle (máximo ${TITLE_CODE_END})`);
+    }
+  }
+}
+for (const locale of LOCALE_KEYS) {
+  const title = resolveYesStylePage(locale)!.title;
+  assert.ok([...title].length <= TITLE_MAX_LENGTH, `yesstyle/${locale}: título com ${[...title].length} caracteres (máximo ${TITLE_MAX_LENGTH})`);
+}
 const translatedSlugs = [...new Set(routes.map((route) => route.slug))];
 assert.ok(translatedSlugs.includes('shein'), 'SHEIN deve ter páginas em outros idiomas');
 

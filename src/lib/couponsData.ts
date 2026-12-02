@@ -663,7 +663,7 @@ const STORE_COUPONS: Coupon[] = [
     // O mesmo título da página /cupons/yesstyle (titleTemplate do PT em yesstyleCopy.ts).
     get metaTitle() {
       const r = getPrimaryRewardCode();
-      return `Cupom YesStyle + código de recompensa ${r.code}: até ${r.newCustomerDiscount}%`;
+      return `Cupom YesStyle + Reward Code ${r.code}: até ${r.newCustomerDiscount}%`;
     },
     get metaDescription() {
       const r = getPrimaryRewardCode();
@@ -1710,7 +1710,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'link principal, código de indicação e campanhas vigentes',
     longDescription:
       'O 4CW5Y é o código de indicação da Cecília: abre uma seleção da SHEIN com promoções e descontos. O botão abaixo já leva até ela; se preferir, copie o código e pesquise no app ou no site. Outras campanhas estão disponíveis abaixo.',
-    metaTitle: 'SHEIN: 4CW5Y na busca (ofertas) e K49L457 (50% para novos)',
+    metaTitle: 'SHEIN: 4CW5Y na busca e cupom K49L457 (50% para novos)',
     metaDescription:
       'Indicação SHEIN 4CW5Y: use o link da Cecília ou pesquise 4CW5Y na busca para ver a seleção de ofertas. Campanha K49L457: cupom de 50% para novos.',
     eligibleCategories:
@@ -1805,7 +1805,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'link da Cecília para as promoções da loja',
     longDescription:
       'O Em Casa com Cecília não tem cupom na Temu: o botão abaixo abre a loja pelo link da Cecília, com as promoções que estiverem no ar. O preço e o desconto de cada produto são os que a Temu mostra na página e no carrinho.',
-    metaTitle: 'Cupom Temu? Promoções no link da Cecília, frete e devolução',
+    metaTitle: 'Cupom Temu? Ofertas ativas, frete e devolução',
     metaDescription:
       'Link da Cecília para a Temu: promoções da loja, frete grátis a partir de R$ 69 e devolução em até 90 dias da compra. Não há cupom nosso na Temu.',
     eligibleCategories: 'Todas as categorias da Temu; cada promoção vale para os produtos que a loja indicar',
@@ -1889,7 +1889,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'link da Cecília para as promoções da loja',
     longDescription:
       'O Em Casa com Cecília não tem cupom no AliExpress: o botão abaixo abre a loja pelo link da Cecília, com as promoções que estiverem no ar. O preço, o frete e o prazo de cada produto são os que o AliExpress mostra na página dele.',
-    metaTitle: 'Cupom AliExpress? Promoções pelo link da Cecília e devolução',
+    metaTitle: 'Cupom AliExpress? Ofertas ativas, frete e devolução',
     metaDescription:
       'Link da Cecília para o AliExpress: promoções da loja, frete e prazo na página de cada produto e as regras de devolução. Não há cupom nosso no AliExpress.',
     eligibleCategories: 'Todas as categorias do AliExpress; cada promoção vale para os produtos que a loja indicar',
@@ -1973,7 +1973,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'até 80% OFF no plano mensal do Proton Mail, Pass e Drive e até 70% no VPN pelos links da Cecília',
     longDescription:
       'A Proton tem até 80% OFF pelos links da Cecília, e o desconto muda com o produto e o prazo: Mail, Pass e Drive chegam a 80% no plano mensal, o Proton VPN a 70% no de 2 anos e o Lumo a 23% no de 1 ano. É só tocar no botão do produto, escolher o plano e assinar, sem código para copiar. E, se não gostar, a Proton devolve o valor da assinatura se o reembolso for pedido em até 30 dias.',
-    metaTitle: 'Cupom Proton? Até 80% OFF pelo link da Cecília',
+    metaTitle: 'Cupom Proton? Até 80% OFF em Mail e Drive, 70% em VPN',
     metaDescription:
       'Proton com até 80% OFF no mensal de Mail, Pass e Drive e até 70% no VPN pelos links da Cecília, sem código e com reembolso em até 30 dias.',
     eligibleCategories: 'Planos pagos do Proton VPN, Proton Mail, Proton Pass, Proton Drive e Lumo',
@@ -6522,7 +6522,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'compra nova de planos da Hostinger, para clientes novos e antigos',
     longDescription:
       'O cupom Hostinger SONAR20 dá 20% OFF no primeiro período de uma compra nova, para quem está chegando e para quem já é cliente. Nos planos de 12, 24 e 48 meses ele entra; no de 1 mês, depende do plano. Cole o código no campo de cupom do carrinho e confira a linha "Cupom aplicado". O Em Casa com Cecília roda na Hostinger desde 2024.',
-    metaTitle: 'Cupom e indicação Hostinger: SONAR20 com 20% OFF',
+    metaTitle: 'Cupom e indicação Hostinger: SONAR20 20% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom e indicação Hostinger SONAR20: 20% OFF na compra nova para quem chega e para quem já é cliente, inclusive na Black Friday (12 a 48 meses).',
@@ -6644,7 +6644,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'cliente novo: receba R$ 200 do programa oficial de indicação da Starlink pelo link da Cecília',
     longDescription:
       'Cliente novo: receba R$ 200 do programa oficial de indicação da Starlink assinando pelo link da Cecília. A indicação só conta no pedido feito pelo link, em starlink.com, nos planos Residencial e Viagem, e o valor entra depois de dois meses de assinatura, por padrão como crédito na fatura. A Starlink dá 30 dias de teste com reembolso integral.',
-    metaTitle: 'Starlink: bônus de R$ 200 por indicação após dois meses',
+    metaTitle: 'Cupom Starlink? Bônus de R$ 200 por indicação',
     metaDescription:
       'Bônus por indicação Starlink: R$ 200 após dois meses de assinatura para novos clientes pelo link da Cecília, em crédito na fatura. Residencial e Viagem.',
     eligibleCategories:
