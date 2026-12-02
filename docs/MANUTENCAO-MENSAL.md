@@ -204,7 +204,10 @@ Para cada oferta ativa, reconferir:
 - `metaTitle` e `metaDescription` quando contiverem código ou percentual. Desde 24/10/2026 o título
   segue a ordem que sobrevive ao corte do Google: loja, percentual, código e o mês no fim, como
   `(nov/2026)`, só quando cabe em 60 caracteres (com código longo, o mês sai). Desde 11/11/2026 o mês
-  vem do calendário: o `metaTitle` não leva mês e a loja marca `metaTitleMonth: true`. A descrição abre
+  vem do calendário: o `metaTitle` não leva mês e a loja marca `metaTitleMonth: true`. Exceção de código longo
+  (Bruno, 02/12/2026): na Cola e Decora o código vem antes do percentual e o título fica sem mês
+  (`Cupom Cola e Decora: EMCASACOMCECILIA 10% OFF`, `metaTitleMonth: false`), porque o Google cortava
+  o título antes do código; a rodada mensal não volta à ordem padrão nessa loja. A descrição abre
   com "Cupom <Loja>:", sem a data do teste, e fica em até 155 caracteres;
 - `monthlyHighlight`, FAQs e instruções quando repetirem uma regra alterada;
 - `status`: `ativo`, `pausado` ou `expirado` conforme a condição real.

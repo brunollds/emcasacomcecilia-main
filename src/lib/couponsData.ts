@@ -6256,8 +6256,8 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site da Cola e Decora, inclusive os produtos em promoção',
     longDescription:
       'O cupom Cola e Decora EMCASACOMCECILIA dá 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com as promoções: no nosso teste, os 10% entraram numa prateleira de livros que já estava em promoção. Vale em todas as formas de pagamento.',
-    metaTitle: 'Cupom Cola e Decora: 10% OFF com EMCASACOMCECILIA',
-    metaTitleMonth: true,
+    metaTitle: 'Cupom Cola e Decora: EMCASACOMCECILIA 10% OFF',
+    metaTitleMonth: false,
     metaDescription:
       'Cupom Cola e Decora: EMCASACOMCECILIA dá 10% OFF em decoração infantil, quadros e móveis e soma com as promoções. Testado no carrinho.',
     eligibleCategories: 'Produtos do site oficial da Cola e Decora, inclusive os que estão em promoção',
