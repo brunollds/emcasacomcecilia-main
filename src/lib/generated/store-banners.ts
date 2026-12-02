@@ -102,6 +102,26 @@ export const storeBannersData: StoreBanner[] = [
     "verifiedAt": "2026-12-01"
   },
   {
+    "id": "belive-panetones-2026",
+    "affiliate": "belive",
+    "slot": "top",
+    "href": "https://belivebefree.com.br/categoria/panetone-sem-gluten-belive/",
+    "art": {
+      "kind": "tag",
+      "value": "15%"
+    },
+    "copy": {
+      "pt": {
+        "headline": "Temporada de panetones da Belive: até 15% OFF",
+        "text": "Campanha da própria Belive, com o desconto nos kits de panetone. As condições aparecem no site da loja.",
+        "action": "Ver os panetones",
+        "tag": "ATÉ"
+      }
+    },
+    "source": "Home (\"Panetone Sem Glúten Zero Açúcar da Belive: temporada aberta\") e categoria /categoria/panetone-sem-gluten-belive/ de belivebefree.com.br, lidas no navegador em 02/12/2026 (kits de 3 a 15%, de 2 a 12%, avulso a 8%), sem data de fim",
+    "verifiedAt": "2026-12-02"
+  },
+  {
     "id": "black-skull-black-friday-2026",
     "affiliate": "black-skull",
     "slot": "top",
