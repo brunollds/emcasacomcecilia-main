@@ -18,6 +18,7 @@
   "metaDescription": "Com o PRO10EMCASACOMCECILIA, até 10% OFF na Probiótica: creatina monodose ou pote de 300 g, pelo preço por 100 g e por dose de 5 g.",
   "publishedAt": "28 de outubro de 2026",
   "publishedAtISO": "2026-10-28",
+  "updatedAt": "2026-12-01",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/probiotica/monodose-probiotica-sache-ou-pote-capa-v2.webp",
@@ -76,7 +77,7 @@
       },
       "postParagraphs": [
         "A monodose custa 133% a mais por grama que o pote de 300 g (R$ 46,59 contra R$ 19,97 por 100 g) e 37% a mais que o pote de 100 g (R$ 33,89). Por dose, são R$ 2,33 no sachê, R$ 1,69 no pote pequeno e R$ 1,00 no pote de 300 g, que estava de R$ 75,10 por R$ 59,90.",
-        "Com o cupom PRO10EMCASACOMCECILIA, de até 10% OFF, a conta muda, mas a ordem não: com 10% de desconto, o pote de 300 g iria a R$ 53,91 e a monodose a R$ 62,90. As regras do cupom estão em \"Cupom da Probiótica\"."
+        "Com o cupom PRO10EMCASACOMCECILIA, de até 10% OFF, os valores caem no carrinho, mas a ordem não muda: no teste, o pote de 300 g saiu a R$ 58,69 (R$ 0,98 por dose), o pote de 100 g a R$ 33,21 (R$ 1,66 por dose) e a monodose a R$ 68,49 (R$ 2,28 por sachê). As regras do cupom estão no capítulo \"Cupom da Probiótica\"."
       ],
       "images": [
         {
@@ -189,6 +190,9 @@
     },
     {
       "slug": "whey-probiotica-qual-escolher"
+    },
+    {
+      "slug": "probiotica-ou-integralmedica"
     }
   ],
   "decision": {

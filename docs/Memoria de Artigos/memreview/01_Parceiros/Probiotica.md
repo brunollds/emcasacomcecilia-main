@@ -3,13 +3,12 @@ parceiro: "Probiótica"
 slug_cupom: "probiotica"
 fonte_dados_comerciais: "src/lib/couponsData.ts"
 status_parceria: "ativo"
-revisao_geral_ate: "2027-01-13"
+revisao_geral_ate: "2027-03-01"
 ---
 
 # Dossiê Factual: Probiótica
 
-Parceria iniciada em 13/10/2026 com a página `/cupons/probiotica`, ainda sem artigo. A Probiótica
-é do Grupo Supley, o mesmo da Dr. Peanut e da Max Titanium (ver [[Dr-Peanut]]).
+Parceria iniciada em 13/10/2026 com a página `/cupons/probiotica` e hoje com 18 artigos vinculados (12 dedicados + 6 multi-loja). A Probiótica é do Grupo Supley, o mesmo da Dr. Peanut e da Max Titanium (ver [[Dr-Peanut]]). Reforço completo `v1.2` consolidado em `01/12/2026` em [[probiotica-reforco-fatos-0112]] e `05_Demanda/parceiros/probiotica/1-bruto/20261201-reforco/`.
 
 ---
 
@@ -17,17 +16,15 @@ Parceria iniciada em 13/10/2026 com a página `/cupons/probiotica`, ainda sem ar
 
 | Fato / Condição Comercial | Tipo | Fonte Canônica | Consultado Em | Rever Até | Escopo / Regras | Confiança |
 |---|---|---|---|---|---|---|
-| Cupom `PRO10EMCASACOMCECILIA`: até 10% OFF | condicao_comercial_volatil | `src/lib/couponsData.ts` (slug: `probiotica`) | 2026-10-13 | 2026-11-13 | O percentual varia por produto: nem todo item recebe 10% | Alta |
-| Link de parceria com UTM | condicao_comercial_volatil | `offerUrl` em `src/lib/couponsData.ts` | 2026-10-13 | 2026-11-13 | `utm_source=creators`, `utm_medium=PRO10EMCASACOMCECILIA`, `utm_campaign=probi`; manter exatamente como veio | Alta |
+| Cupom `PRO10EMCASACOMCECILIA`: até 10% OFF | condicao_comercial_volatil | `src/lib/couponsData.ts` (slug: `probiotica`) e carrinho VTEX | 2026-12-01 | 2027-01-01 | Regra de 25/11: nos artigos, dizer apenas `"até 10% OFF"` e usar valores reais em reais no carrinho (nunca escrever `2%`, `7%` ou `"varia por produto"`) | Alta |
+| Link de parceria com UTM | condicao_comercial_volatil | `offerUrl` em `src/lib/couponsData.ts` | 2026-12-01 | 2027-01-01 | `utm_source=creators`, `utm_medium=PRO10EMCASACOMCECILIA`, `utm_campaign=probi`; manter exatamente como veio | Alta |
+| Política de brindes (`/politica-de-brindes`) | regra_oficial | `probiotica.com.br/politica-de-brindes` e carrinho VTEX | 2026-12-01 | 2027-03-01 | Ticket mínimo medido após todos os descontos (cupons, Pix e demais formas); selecionar no carrinho antes de finalizar; troca por defeito em 30d (alimentícios) ou 90d (duráveis) | Alta |
 
-Teste de checkout em 2026-10-13 (prints do Bruno, guardados para o futuro artigo de como usar):
-carrinho de R$ 659,35 com kit de colágeno, creatina em promoção, camiseta e barra de proteína; com o
-cupom, R$ 54,75 de desconto e total de R$ 604,60 (cerca de 8,3% no carrinho). O campo no carrinho
-se chama "Cupom de Desconto".
+Testes de carrinho registrados:
+- `2026-10-13`: carrinho de R$ 659,35 com kit de colágeno, creatina em promoção, camiseta e barra de proteína; com o cupom, R$ 54,75 de desconto e total de R$ 604,60. O campo no carrinho se chama `"Cupom de Desconto"`.
+- `2026-12-01` ([[probiotica-reforco-fatos-0112]]): `Mass Monster 3200 3 kg` Morango (`R$ 186,40 -> R$ 167,76`), `Hiper 100% Whey 900 g` Baunilha (`R$ 124,90 -> R$ 116,16`), `100% Pure Whey Pote 900 g` Baunilha (`R$ 252,49 -> R$ 247,44`), `Refil 900 g` Baunilha (`R$ 235,65 -> R$ 230,94`), `Zero Lactose 900 g` Chocolate (`R$ 241,97 -> R$ 237,13`), `Creatina 300 g` (`R$ 59,89 -> R$ 58,69`), `Creatina 100 g` (`R$ 33,89 -> R$ 33,21`), `Creatina Monodose 30 sachês` (`R$ 69,89 -> R$ 68,49`), `Massa Nitro 2,52 kg` Baunilha (`R$ 105,89 -> R$ 103,77`) e `Epic 300 g` Limão (`R$ 88,89 -> R$ 87,11`). Na sacola `Mass Monster + Hiper` (`R$ 311,30 -> R$ 283,92`), o frete grátis seguiu mantido em SP e a segunda faixa de amostras (`V4`) saiu ao cair abaixo do ticket pós-desconto.
 
-Decisão do Bruno (13/10/2026): o título e o número da página dizem 10% OFF, pela concorrência na
-busca, e o aviso "chega a 10% e pode ser menor em alguns produtos" fica separado, no destaque, nas
-regras e na FAQ. O `test:coupon-offer-modes` falha se o aviso sumir do destaque.
+Decisão do Bruno (13/10/2026 e 25/11/2026): em `/cupons/probiotica` o destaque mantém o aviso exigido por `test:coupon-offer-modes`; já nos **artigos publicados** (`#1457`, `#1458`, `#1460`), o código é apresentado sempre como `"até 10% OFF"` sem citar percentuais menores nem `"varia por produto"`, e toda conta com cupom usa o valor observado em reais no carrinho (nunca simulação hipotética de 10%).
 
 Bruno (14/10/2026): o cupom vale em **todas as formas de pagamento** e vale para conta nova e para
 quem já comprou. Prints do teste em
@@ -55,9 +52,8 @@ Pagamento e frete publicados pela loja, lidos no site dela em 2026-11-12 pela se
 
 ## 3. Alertas Editoriais
 
-- **Leitura no Chrome (23/10/2026):** a extensão não tinha permissão para ler `probiotica.com.br` (página e captura de tela recusadas); as tabelas do 3W, do Monster e do sachê monodose seguem sem leitura. Antes da próxima rodada no Chrome, o Bruno libera o domínio na extensão.
-Nos artigos deste parceiro, usar `affiliate: "probiotica"` e link relativo para `/cupons/probiotica`,
-conforme `docs/CONTRATO-ARTIGO-AFILIADO.md`. Nunca prometer 10% em todo produto.
+- **Tabelas lidas em `01/12/2026` ([[probiotica-reforco-fatos-0112]]):** lidas no navegador as tabelas nutricionais de `100% Pure Whey Zero Lactose 900 g` nos três sabores (`Baunilha` e `Morango` com `22 g` de proteína em `30 g`, stevia/taumatina sem sucralose; `Chocolate` com `21 g` de proteína em `30 g`), `3 Whey Protein 900 g` (`24 g` em `32 g`, `~28` doses), `Massa Nitro 2,52 kg`, `Mass Monster 3200 3 kg`, `Epic 300 g` e `M5 300 g`, além do Reclame Aqui consolidado em `01/06 a 30/11/2026` (`Boa 7,7/10`, `89` reclamações, `95,5%` respondidas, `83,3%` de solução).
+Nos artigos deste parceiro, usar `affiliate: "probiotica"` e link relativo para `/cupons/probiotica` (único destino da âncora exata `"cupom Probiótica"`), conforme `docs/CONTRATO-ARTIGO-AFILIADO.md`. Nunca prometer 10% em todo produto nem citar percentuais menores (`2%`, `7%`) no texto publicado.
 
 ---
 
