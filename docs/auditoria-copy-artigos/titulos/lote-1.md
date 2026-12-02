@@ -1,5 +1,7 @@
 # Força-tarefa de títulos: regra nova e tabela do lote 1
 
+> **Registro.** O lote 1 foi aplicado pelo #1692. O `largura-titulo.cjs` e o `aplicar-lote-1.cjs`, citados abaixo, saíram no PR da largura dos títulos: o medidor agora é o `npm run title:width -- "<título>"`, com a tabela em `src/lib/googleTitleWidth.ts`.
+
 Tabela fechada em 02/12/2026, depois de dois pareceres (ChatGPT e Gemini) sobre a versão entregue no mesmo dia. Nenhum artigo foi editado e nada foi commitado: quem aplica é a sessão de artigos, num PR só com o vault e o lote 1. Base: `main` em 74d5d2a85, já com os PRs de títulos #1681 a #1686.
 
 O documento tem três partes: a redação nova da seção 2 de `REGRAS-GLOBAIS.md` e das linhas de título dos templates do vault; a tabela do lote 1, com 78 artigos mais os 3 exemplos do Bruno que ficam fora do recorte; e o que o PR leva junto. A mesma tabela está em `lote-1.json`, e o `aplicar-lote-1.cjs` grava os títulos nos artigos a partir dela, sem redigitar.

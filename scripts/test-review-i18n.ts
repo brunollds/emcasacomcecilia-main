@@ -25,18 +25,30 @@ import { getFaqItems, isFaqHeading, parseFaqBullet } from '@/lib/faq';
 import { resolveRelatedArticleLinks } from '@/lib/review-template-props';
 import { getSingleStoreSlug, type ReviewAffiliate } from '@/lib/reviewStores';
 
-// O sufixo da marca no <title> do artigo: só em título curto e só nos idiomas de alfabeto latino, pela
-// `script` de LOCALES. O português e o coreano ficam escritos aqui para a regra não depender só do dado.
-const SHORT_TITLE = 'Título curto de quarenta e dois caracteres';
-assert.equal(SHORT_TITLE.length, 42);
+// O nome do site no <title> do artigo: só quando o título com ele cabe em 590 px no resultado do Google, e só
+// nos idiomas de alfabeto latino, pela `script` de LOCALES. O número de caracteres não decide: 45 letras "i"
+// levam o nome e 20 letras "M" não. O português e o coreano ficam escritos aqui para a regra não depender só
+// do dado.
+const WITH_BRAND = [
+  'Salgadinho proteico: qual escolher', // 342 px; 569 com o nome
+  'i'.repeat(45), // 224 px; 451 com o nome
+];
+const WITHOUT_BRAND = [
+  'Calcinha Insider: qual modelo escolher?', // 39 caracteres; 392 px; 619 com o nome
+  'M'.repeat(20), // 381 px; 608 com o nome
+];
 for (const locale of LOCALE_KEYS) {
   const latin = LOCALES[locale].script === 'latin';
-  assert.equal(
-    getReviewDocumentTitle(SHORT_TITLE, locale),
-    latin ? `${SHORT_TITLE} - Em Casa com Cecília` : SHORT_TITLE,
-    `${locale}: sufixo da marca no título curto`
-  );
-  assert.equal(getReviewDocumentTitle(`${SHORT_TITLE}!`, locale), `${SHORT_TITLE}!`, `${locale}: título de 43 sem sufixo`);
+  for (const title of WITH_BRAND) {
+    assert.equal(
+      getReviewDocumentTitle(title, locale),
+      latin ? `${title} - Em Casa com Cecília` : title,
+      `${locale}: nome do site em "${title}"`
+    );
+  }
+  for (const title of WITHOUT_BRAND) {
+    assert.equal(getReviewDocumentTitle(title, locale), title, `${locale}: "${title}" sem o nome do site`);
+  }
 }
 assert.equal(LOCALES.pt.script, 'latin');
 assert.notEqual(LOCALES.ko.script, 'latin');
