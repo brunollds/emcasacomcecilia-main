@@ -42,7 +42,7 @@
     {
       "heading": "Como ler as faixas",
       "paragraphs": [
-        "A faixa vale pelo preço de tabela da loja, não pelo preço de um dia de promoção. Na Barbour's, a faixa usa o que a loja cobra fora de campanha. Os valores das tabelas abaixo são os lidos em 27/11, e cada um deve ser conferido de novo antes da compra. Os preços da tabela são sem código. CECILIALINHARES na Barbour's dá 15%, BAWEMCASACOMCECILIA na BAW, 10%, e CECILIAA na Gocase, 5%."
+        "A faixa vale pelo preço de tabela da loja, não pelo preço de um dia de promoção. Na Barbour's, a faixa usa o que a loja cobra fora de campanha. Os valores das tabelas abaixo são os lidos em 01/12, e cada um deve ser conferido de novo antes da compra. Os preços da tabela são sem código. CECILIALINHARES na Barbour's dá 15%, BAWEMCASACOMCECILIA na BAW, 10%, e CECILIAA na Gocase, 5%."
       ]
     },
     {
@@ -119,10 +119,10 @@
     {
       "heading": "Acima de R$ 150",
       "paragraphs": [
-        "Esta faixa tem kit de 3 e kit de 6 body splash, garrafas térmicas Fresh e Flip Pro, e as camisetas da BAW de tabela mais alta, que chegam a R$ 159 na leitura por categoria. O kit de 6 faz sentido quando o presente é para quem já usa a linha Homme da Barbour's."
+        "Esta faixa tem kit de 3 e kit de 6 body splash, garrafas térmicas Fresh e Flip Pro, e as camisetas da BAW de tabela acima de R$ 150, com preço que muda de peça para peça. O kit de 6 faz sentido quando o presente é para quem já usa a linha Homme da Barbour's."
       ],
       "comparisonTable": {
-        "caption": "Preço de tabela. Camisetas da BAW por categoria, acima de R$ 150 e até R$ 159; confira a peça antes de comprar.",
+        "caption": "Preço de tabela. Camisetas da BAW: confira o preço de cada peça antes de comprar.",
         "headers": [
           "Presente",
           "Loja",
@@ -157,7 +157,7 @@
           [
             "Camisetas de tabela mais alta",
             "BAW",
-            "acima de R$ 150, até R$ 159",
+            "acima de R$ 150",
             "BAWEMCASACOMCECILIA"
           ]
         ]

@@ -33,3 +33,9 @@ Pink Cheeks na busca). Preço "de" ou "normal" = tabela, que decide a faixa. Com
   campanha ainda não dá para ler. Decisão do Bruno.
 - **BAW:** Black Friday ainda no ar em /camisetas. Há camisetas com "de" de 169, 179, 229 e 299; a frase "chegam a
   R$ 159" não fecha com a vitrine de hoje. Decisão do Bruno.
+
+## Decisões do Bruno (01/12, opção A nos três)
+
+- **Pink Cheeks (NT11):** o Kit Dupla Blush virou "Dupla Blush + Pink Stick para presente" (R$ 179,90, sem riscado no catálogo), e o Kit Make Completa saiu da tabela "Acima de R$ 150". A frase passou de "três kits" para os dois kits.
+- **Barbour's (NT8):** ficam os valores normais, os mesmos que a loja mostra riscados na campanha de Natal (69,90; 139,80; 209,70; 419,40). Esse é o mesmo critério da MX5 com a Adaptogen. A data das tabelas no texto passou para 01/12.
+- **BAW (NT8):** saiu o teto de R$ 159. O texto diz "acima de R$ 150, com preço que muda de peça para peça", e a legenda manda conferir o preço de cada peça.
