@@ -277289,6 +277289,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "18 de novembro de 2026",
     "publishedAtISO": "2026-11-18",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -277298,10 +277299,10 @@ const reviewsChunk2: unknown[] = [
     "coupon": "CECILIA15",
     "affiliate": "bold",
     "title": "Como usar o cupom CECILIA15 na BOLD Snacks: onde aplicar e o que ele soma",
-    "seoTitle": "Como usar o cupom CECILIA15 na BOLD Snacks, 20% OFF",
+    "seoTitle": "Como usar o cupom CECILIA15 na BOLD Snacks, 10% OFF",
     "type": "Guia & Cupons",
     "description": "Onde digitar o CECILIA15 na BOLD Snacks, a conta do nosso carrinho, a soma com preço promocional, um cupom por pedido, o cashback e o que conferir se o código não entrar.",
-    "metaDescription": "O cupom CECILIA15 dá 20% OFF na BOLD Snacks e entra no checkout. Veja onde digitar, a conta do teste e o que soma com promoção.",
+    "metaDescription": "O cupom CECILIA15 dá 10% OFF na BOLD Snacks e entra no checkout. Veja onde digitar, a conta do teste e o que soma com promoção.",
     "image": "/images/reviews/bold/cupom-bold-snacks-como-usar-capa-v2.webp",
     "imageAlt": "Embalagem BOLD Whey Chocolate ao Leite de 450 g, com copo de bebida e barras sobre bancada, em cena promocional oficial com luz de janela. A capa traz o logo BOLD Snacks, a chamada “Como usar o cupom” e o cupom CECILIA15.",
     "cta": {
@@ -277329,7 +277330,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O [cupom BOLD](/cupons/bold) CECILIA15 deu 20% OFF no teste da Black Friday, para cliente novo e antigo, embora o nome tenha 15. No checkout, confira se o código já aparece aplicado; se precisar, digite-o em Código de desconto ou cartão-presente e clique em Aplicar. Abaixo estão a compra única e o resultado observado na adesão à assinatura."
+          "O [cupom BOLD](/cupons/bold) CECILIA15 deu 10% OFF no nosso teste mais recente, para cliente novo e antigo, embora o nome tenha 15. No checkout, confira se o código já aparece aplicado; se precisar, digite-o em Código de desconto ou cartão-presente e clique em Aplicar. Abaixo estão a compra única e a assinatura."
         ]
       },
       {
@@ -277350,7 +277351,7 @@ const reviewsChunk2: unknown[] = [
           {
             "src": "/images/reviews/bold/cupom-bold-checkout-com-cupom.webp",
             "alt": "Resumo do checkout da BOLD Snacks com o cupom CECILIA15 aplicado e o código mostrado embaixo de cada produto, com o valor do desconto",
-            "caption": "O CECILIA15 aplicado no checkout. O código aparece embaixo de cada produto, com o valor abatido.",
+            "caption": "O CECILIA15 aplicado no checkout, no teste da Black Friday, com 20%. O código aparece embaixo de cada produto, com o valor abatido.",
             "objectFit": "contain",
             "aspectRatio": 0.916
           }
@@ -277359,47 +277360,47 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto o cupom tira: a conta do carrinho",
         "paragraphs": [
-          "No carrinho de 18/11, o CECILIA15 tirou 20% do preço de venda de cada item. Conta nossa: 20% de R$ 179,00 é R$ 35,80."
+          "No carrinho de 02/12, o CECILIA15 tirou 10% do preço de venda de cada item. Conta nossa: 10% de R$ 179,00 é R$ 17,90."
         ],
         "comparisonTable": {
           "caption": "Carrinho de teste",
           "headers": [
             "Item",
             "Preço de venda",
-            "Desconto (20%)",
+            "Desconto (10%)",
             "Com o CECILIA15"
           ],
           "rows": [
             [
               "BOLD Caixa Mista",
               "R$ 179,00",
-              "- R$ 35,80",
-              "R$ 143,20"
+              "- R$ 17,90",
+              "R$ 161,10"
             ],
             [
               "BOLD Whey Chocolate ao Leite 450 g",
               "R$ 189,00 (de R$ 209,00)",
-              "- R$ 37,80",
-              "R$ 151,20"
+              "- R$ 18,90",
+              "R$ 170,10"
             ]
           ]
         },
         "postParagraphs": [
-          "O frete sai pelo CEP, no checkout, e fica fora dessa conta."
+          "O frete sai pelo CEP, no checkout, e fica fora dessa conta. O código não dá frete grátis. No teste, um pedido de R$ 268,00 (a Caixa Mista com a creatina de 300 g) caiu para R$ 241,20 e manteve a entrega grátis num CEP de São Paulo; a faixa do site anuncia frete grátis acima de R$ 249."
         ]
       },
       {
-        "heading": "Por que o código se chama CECILIA15 e dá 20%",
+        "heading": "Por que o código se chama CECILIA15 e dá 10%",
         "paragraphs": [
-          "CECILIA15 é o nome do código da parceria. No nosso teste, durante a campanha da loja, o desconto foi de 20%.",
-          "A loja publica a Pré-Black até 22/11, e o percentual pode mudar depois da campanha. Confira o valor no resumo do checkout antes de pagar; o desconto que vale para você é o que aparece lá."
+          "CECILIA15 é o nome do código da parceria, e o 15 vem da faixa anterior dela. Na Black Friday, o código chegou a 20% no nosso teste; depois da campanha, deu 10%.",
+          "Percentuais maiores podem voltar em novas ações da loja. Confira o valor no resumo do checkout antes de pagar; o desconto que vale para você é o que aparece lá."
         ]
       },
       {
         "heading": "Soma com preço promocional",
         "paragraphs": [
-          "No nosso teste, somou. O whey de 450 g estava em promoção, de R$ 209,00 por R$ 189,00, e os 20% entraram sobre o preço promocional: R$ 151,20.",
-          "A loja informa, no regulamento da campanha, que o cupom entra sobre o preço de venda, também nos itens com preço promocional. Em outro produto, confira o resumo antes de pagar."
+          "No nosso teste, somou. O whey de 450 g estava em promoção, de R$ 209,00 por R$ 189,00, e os 10% entraram sobre o preço promocional: R$ 170,10.",
+          "O regulamento da Black Friday dizia que o cupom entrava sobre o preço de venda, também nos itens com preço promocional, e o teste depois da campanha deu o mesmo resultado. Em outro produto, confira o resumo antes de pagar."
         ]
       },
       {
@@ -277407,14 +277408,14 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "A loja informa que cada pedido aceita um cupom promocional. Com outro código no pedido, só um deles vale.",
           "O cashback da loja devolve até 10% do valor da compra para a próxima compra, segundo a loja. Pela política dela, o cashback não se usa junto com outros cupons e não vale em produto em promoção. Num pedido com o CECILIA15, não conte com o cashback como abatimento.",
-          "No print do nosso teste, a caixa BOLD Mousse de Maracujá aparece com frequência de 2 meses e preço de assinatura de R$ 152,00. O CECILIA15 abate R$ 30,40, deixando subtotal de R$ 121,60, com um brinde do BOLD Club grátis. A compra única estava em R$ 179,00 na vitrine.",
+          "No teste mais recente, a Caixa Mista na assinatura mensal estava em R$ 152,00, e o CECILIA15 abateu R$ 15,20: subtotal de R$ 136,80. A compra única da mesma caixa estava em R$ 179,00. O print abaixo é do teste da Black Friday, com o código a 20%.",
           "O print mostra a aplicação no resumo de adesão; as cobranças seguintes seguem as regras da assinatura. A política prevê dois ciclos mínimos após o prazo de arrependimento, e o cancelamento deve ser pedido com antecedência mínima de 5 dias da data prevista para o próximo ciclo. Confira as condições antes de aderir."
         ],
         "images": [
           {
             "src": "/images/reviews/bold/cupom-bold-assinatura-com-cupom.webp",
             "alt": "Resumo de uma assinatura BOLD Club da caixa BOLD Mousse de Maracujá a cada 2 meses, com R$ 152,00, o cupom CECILIA15 tirando R$ 30,40 e o subtotal de R$ 121,60",
-            "caption": "Print do nosso teste: CECILIA15 aplicado na adesão ao BOLD Club, com subtotal de R$ 121,60.",
+            "caption": "Print do teste da Black Friday, com o código a 20%: CECILIA15 aplicado na adesão ao BOLD Club.",
             "objectFit": "contain"
           }
         ]
@@ -277437,15 +277438,16 @@ const reviewsChunk2: unknown[] = [
           "**Outro cupom no pedido.** A loja aceita um cupom por pedido; tire o outro e aplique o CECILIA15 de novo."
         ],
         "postParagraphs": [
-          "Para brindes e calendário da campanha, veja o guia da [Black Friday da BOLD Snacks](/reviews/black-friday-bold-snacks). Para a primeira compra, veja o [guia da primeira compra na BOLD Snacks](/reviews/cupom-bold-snacks-primeira-compra)."
+          "O que a loja fez na Black Friday está no guia da [Black Friday da BOLD Snacks](/reviews/black-friday-bold-snacks). Para a primeira compra, veja o [guia da primeira compra na BOLD Snacks](/reviews/cupom-bold-snacks-primeira-compra)."
         ]
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
           "Onde coloco o cupom na BOLD Snacks? No checkout, em Código de desconto ou cartão-presente. Digite CECILIA15, clique em Aplicar e confira o valor abatido; se o código já estiver no resumo, confira o desconto antes de pagar.",
-          "O cupom CECILIA15 vale para quem já é cliente? Sim. Ele vale para cliente novo e antigo no site oficial e deu 20% OFF no teste da Pré-Black.",
-          "O cupom soma com produto em promoção? No nosso teste, sim: o whey de 450 g estava em promoção e levou os 20% sobre o preço promocional. Confira o resumo de cada pedido.",
+          "O cupom CECILIA15 vale para quem já é cliente? Sim. Ele vale para cliente novo e antigo no site oficial e deu 10% OFF no nosso teste mais recente.",
+          "Por que o CECILIA15 dá 10% e não 15%? O 15 vem da faixa anterior da parceria. Na Black Friday o código chegou a 20%, e percentuais maiores podem voltar em novas ações da loja; o valor que vale é o do resumo do checkout.",
+          "O cupom soma com produto em promoção? No nosso teste, sim: o whey de 450 g estava em promoção e levou os 10% sobre o preço promocional. Confira o resumo de cada pedido.",
           "O cupom BOLD vale no Mercado Livre? O CECILIA15 é do site oficial da BOLD Snacks. Para usar o código, a compra é pelo checkout do site.",
           "Posso usar mais de um cupom? Não. A loja informa um cupom promocional por pedido, e o cashback, pela política dela, não se usa junto com outros cupons."
         ]
@@ -278088,6 +278090,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "18 de novembro de 2026",
     "publishedAtISO": "2026-11-18",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -278096,11 +278099,11 @@ const reviewsChunk2: unknown[] = [
     "cons": [],
     "coupon": "CECILIA15",
     "affiliate": "bold",
-    "title": "Cupom BOLD Snacks primeira compra: CECILIA15 dá 20% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom BOLD Snacks primeira compra: 20% OFF com CECILIA15",
+    "title": "Cupom BOLD Snacks primeira compra: CECILIA15 dá 10% OFF e vale nas compras seguintes",
+    "seoTitle": "Cupom BOLD Snacks primeira compra: 10% OFF com CECILIA15",
     "type": "Guia & Cupons",
     "description": "O código que vale no primeiro pedido na BOLD Snacks e nos seguintes, a conta do nosso teste, onde digitar o código e o que conferir no total antes de pagar.",
-    "metaDescription": "Na primeira compra da BOLD Snacks, use CECILIA15: 20% OFF no site oficial. Vale para quem já comprou e, no nosso teste, entrou sobre preço em promoção.",
+    "metaDescription": "Na primeira compra da BOLD Snacks, use CECILIA15: 10% OFF no site oficial. Vale para quem já comprou e, no nosso teste, entrou sobre preço em promoção.",
     "image": "/images/reviews/bold/cupom-bold-snacks-primeira-compra-capa-v2.webp",
     "imageAlt": "Mulher sorrindo enquanto segura duas caixas de produtos BOLD numa cena oficial da marca. A capa traz o logo BOLD Snacks, a chamada “Cupom na primeira compra” e o cupom CECILIA15.",
     "cta": {
@@ -278125,21 +278128,21 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Na primeira compra da BOLD Snacks, o [cupom BOLD](/cupons/bold) CECILIA15 deu 20% OFF no teste da Black Friday, embora o nome tenha 15. Ele também vale para quem já comprou, com um cupom por pedido. Confira o código no resumo do checkout; abaixo estão o teste com compra única e os cuidados antes de aderir à assinatura."
+          "Na primeira compra da BOLD Snacks, o [cupom BOLD](/cupons/bold) CECILIA15 deu 10% OFF no nosso teste mais recente, embora o nome tenha 15. Ele também vale para quem já comprou, com um cupom por pedido. Confira o código no resumo do checkout; abaixo estão o teste com compra única e os cuidados antes de aderir à assinatura."
         ]
       },
       {
         "heading": "Qual cupom usar na primeira compra da BOLD Snacks",
         "paragraphs": [
           "A BOLD Snacks vende barras de proteína, whey e creatina. Se ainda está conhecendo a loja, confira os dados da empresa e do atendimento em [BOLD Snacks é confiável?](/reviews/bold-snacks-e-confiavel). No primeiro pedido e nos seguintes, use CECILIA15 no site oficial e confira o percentual aplicado no resumo.",
-          "Os 20% do nosso teste saíram durante a campanha da loja. Como o percentual pode mudar depois dela, o número certo é o que aparece no resumo do checkout.",
+          "Os 10% do nosso teste saíram depois da Black Friday, quando o código chegou a 20%. O 15 do nome vem da faixa anterior da parceria, e percentuais maiores podem voltar em novas ações; o número certo é o que aparece no resumo do checkout.",
           "As condições em vigor ficam na página do cupom BOLD. No checkout, confira se CECILIA15 aparece aplicado e quanto saiu do pedido."
         ]
       },
       {
         "heading": "Quanto o cupom tira: a conta do teste",
         "paragraphs": [
-          "No nosso teste, no checkout de 18/11, o CECILIA15 tirou 20% de cada produto, inclusive do whey, que já estava em promoção: o código entrou sobre o preço promocional.",
+          "No nosso teste, no checkout de 02/12, o CECILIA15 tirou 10% de cada produto, inclusive do whey, que já estava em promoção: o código entrou sobre o preço promocional.",
           "O preço de vitrine muda, então a conta do seu pedido é a do resumo do checkout."
         ],
         "comparisonTable": {
@@ -278147,21 +278150,21 @@ const reviewsChunk2: unknown[] = [
           "headers": [
             "Produto",
             "Preço antes do código",
-            "Desconto do CECILIA15 (20%)",
+            "Desconto do CECILIA15 (10%)",
             "Preço com o código"
           ],
           "rows": [
             [
               "BOLD Caixa Mista (12 barras)",
               "R$ 179,00",
-              "R$ 35,80",
-              "R$ 143,20"
+              "R$ 17,90",
+              "R$ 161,10"
             ],
             [
               "BOLD Whey Chocolate ao Leite 450 g (de R$ 209,00 por R$ 189,00)",
               "R$ 189,00",
-              "R$ 37,80",
-              "R$ 151,20"
+              "R$ 18,90",
+              "R$ 170,10"
             ]
           ]
         },
@@ -278169,7 +278172,7 @@ const reviewsChunk2: unknown[] = [
           {
             "src": "/images/reviews/bold/cupom-bold-checkout-com-cupom.webp",
             "alt": "Resumo do checkout da BOLD Snacks com o código CECILIA15 aplicado: o whey de 450 g sai por R$ 151,20 e a Caixa Mista por R$ 143,20",
-            "caption": "O CECILIA15 aplicado no checkout da BOLD Snacks, no nosso teste. O código aparece embaixo de cada produto.",
+            "caption": "O CECILIA15 aplicado no checkout da BOLD Snacks, no teste da Black Friday, com 20%. O código aparece embaixo de cada produto.",
             "objectFit": "contain",
             "aspectRatio": 0.9165085388994307
           }
@@ -278193,11 +278196,11 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "O que pedir na primeira caixa",
         "paragraphs": [
-          "A primeira escolha é o formato e o tamanho da barra. A tabela mostra o custo com os 20% observados no teste; só a Caixa Mista de 21 g passou pelo carrinho, e as demais linhas são cálculos sobre os preços de vitrine.",
+          "A primeira escolha é o formato e o tamanho da barra. A tabela mostra o custo com os 10% do teste sobre o preço de tabela de cada caixa; só a Caixa Mista de 21 g passou pelo carrinho, e as demais linhas são cálculos.",
           "O BOLD 21 g tem o menor custo por proteína declarada entre essas linhas. Esse total inclui as fontes da fórmula: 21 g, 14 g e Crunch trazem colágeno, sem proporção informada. Wafer e Tube não o citam nos ingredientes. A tabela não mede qualidade nem equivalência entre essas proteínas."
         ],
         "comparisonTable": {
-          "caption": "Caixas de 12 unidades. Cálculo com 20% sobre a vitrine da Pré-Black, sem frete; teste individual apenas com a Caixa Mista de 21 g. Proteína total declarada, não apenas proteína do leite.",
+          "caption": "Caixas de 12 unidades. Cálculo com 10% sobre o preço de tabela, sem frete; teste individual apenas com a Caixa Mista de 21 g. Proteína total declarada, não apenas proteína do leite.",
           "headers": [
             "Linha",
             "Proteína por barra",
@@ -278208,26 +278211,26 @@ const reviewsChunk2: unknown[] = [
             [
               "BOLD 21 g",
               "21 g",
-              "R$ 143,20",
-              "R$ 56,83"
+              "R$ 161,10",
+              "R$ 63,93"
             ],
             [
               "BOLD 14 g",
               "14 g",
-              "R$ 103,20",
-              "R$ 61,43"
+              "R$ 116,10",
+              "R$ 69,11"
             ],
             [
               "Crunch",
               "18 g",
-              "R$ 143,20",
-              "R$ 66,30"
+              "R$ 161,10",
+              "R$ 74,58"
             ],
             [
               "Wafer e Tube",
               "10 g",
-              "R$ 95,20",
-              "R$ 79,33"
+              "R$ 107,10",
+              "R$ 89,25"
             ]
           ]
         },
@@ -278240,14 +278243,14 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "Na segunda compra você digita o mesmo CECILIA15, no mesmo campo do checkout.",
           "O BOLD Club é uma compra recorrente, mensal ou a cada 2 meses. Após o prazo de arrependimento, há permanência mínima de dois ciclos; o desconto promocional visto na adesão não confirma o preço das cobranças seguintes.",
-          "No print do nosso teste, a caixa BOLD Mousse de Maracujá aparece com frequência de 2 meses e preço de assinatura de R$ 152,00. O CECILIA15 abate R$ 30,40, deixando subtotal de R$ 121,60, com um brinde do BOLD Club grátis. A compra única estava em R$ 179,00 na vitrine.",
+          "No teste mais recente, a Caixa Mista na assinatura mensal estava em R$ 152,00, e o CECILIA15 abateu R$ 15,20: subtotal de R$ 136,80. A compra única da mesma caixa estava em R$ 179,00. O print abaixo é do teste da Black Friday, com o código a 20%.",
           "O cashback da loja, até 10% do valor da compra de volta como cupom para a próxima, é outra vantagem. Pela política, ele não se usa junto com outros cupons nem vale em produto em promoção. O site aceita um cupom por pedido."
         ],
         "images": [
           {
             "src": "/images/reviews/bold/cupom-bold-assinatura-com-cupom.webp",
             "alt": "Resumo de uma assinatura da caixa BOLD Mousse de Maracujá com frequência de 2 meses: R$ 152,00, o código CECILIA15 tirando R$ 30,40 e o subtotal de R$ 121,60",
-            "caption": "Print do nosso teste: CECILIA15 aplicado na adesão ao BOLD Club.",
+            "caption": "Print do teste da Black Friday, com o código a 20%: CECILIA15 aplicado na adesão ao BOLD Club.",
             "objectFit": "contain"
           }
         ]
@@ -278266,11 +278269,12 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Como encontrar desconto na primeira compra da BOLD Snacks? Use o CECILIA15, que deu 20% OFF no teste da Pré-Black no site oficial. Confira o código no resumo do checkout; ele também vale para quem já comprou.",
+          "Como encontrar desconto na primeira compra da BOLD Snacks? Use o CECILIA15, que deu 10% OFF no nosso teste mais recente no site oficial. Confira o código no resumo do checkout; ele também vale para quem já comprou.",
           "Qual cupom vale para quem já é cliente? O mesmo CECILIA15, sem trocar de código.",
-          "O cupom soma com produto em promoção? No nosso teste, sim: o whey de 450 g, que estava de R$ 209,00 por R$ 189,00, saiu por R$ 151,20 com o CECILIA15. O site aceita um cupom por pedido.",
+          "O cupom soma com produto em promoção? No nosso teste, sim: o whey de 450 g, que estava de R$ 209,00 por R$ 189,00, saiu por R$ 170,10 com o CECILIA15. O site aceita um cupom por pedido.",
+          "Por que o CECILIA15 dá 10% e não 15%? O 15 vem da faixa anterior da parceria. Na Black Friday o código chegou a 20%, e percentuais maiores podem voltar em novas ações da loja; o valor que vale é o do resumo do checkout.",
           "Onde coloco o cupom na primeira compra? No campo “Código de desconto ou cartão-presente” do checkout, depois de clicar em Finalizar na gaveta do carrinho. O passo a passo completo está em [como usar o cupom CECILIA15 na BOLD Snacks](/reviews/cupom-bold-snacks-como-usar).",
-          "O cupom vale na assinatura? Sim. No nosso teste, o CECILIA15 deu 20% na adesão ao BOLD Club, sobre o preço da assinatura. As cobranças seguintes seguem as regras da assinatura; confira o compromisso mínimo antes de aderir."
+          "O cupom vale na assinatura? Sim. No nosso teste, o CECILIA15 deu 10% na adesão ao BOLD Club, sobre o preço da assinatura. As cobranças seguintes seguem as regras da assinatura; confira o compromisso mínimo antes de aderir."
         ]
       }
     ]
