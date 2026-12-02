@@ -279056,6 +279056,9 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "slug": "skinup-ou-cotton-up-toda-up"
+      },
+      {
+        "slug": "arm-fitness-ou-donna-carioca"
       }
     ]
   },
