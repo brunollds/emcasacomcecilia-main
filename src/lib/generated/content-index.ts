@@ -103228,7 +103228,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Quem vende a Belive, o CNPJ, as trocas e o frete, com o cupom MAUAD de 10% OFF no site oficial.",
     "publishedAt": "16 de outubro de 2026",
     "publishedAtISO": "2026-10-16",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/belive/belive-e-confiavel-capa-v2.webp",
@@ -103238,7 +103238,7 @@ const reviewsChunk0: unknown[] = [
     "pros": [
       "CNPJ ativo nos dados públicos, o mesmo do rodapé do site, com matriz e filial em Uberaba (MG)",
       "7 dias corridos para desistir da compra, com o frete de devolução por conta da Belive",
-      "Reputação Ótima no Reclame Aqui na aba de 6 meses, com nota 8,2, e Boa em 12 meses",
+      "Reputação Ótima no Reclame Aqui na aba de 6 meses, com nota 8,5, e Boa em 12 meses",
       "Frete grátis a partir de R$ 170 em SP, MG, RJ, DF e GO, contado sem o cupom",
       "Pix com 5% de desconto, que soma com o cupom MAUAD"
     ],
@@ -103273,7 +103273,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Belive é operada pela NHD Foods e tem CNPJ ativo. No Reclame Aqui, a reputação é Ótima na aba de 6 meses, com nota 8,2, e Boa em 12 meses. Antes de pagar, confira as faixas de frete da sua região e as condições de devolução. O cupom Belive MAUAD dá 10% OFF no site oficial."
+          "A Belive é operada pela NHD Foods e tem CNPJ ativo. No Reclame Aqui, a reputação é Ótima na aba de 6 meses, com nota 8,5, e Boa em 12 meses. Antes de pagar, confira as faixas de frete da sua região e as condições de devolução. O cupom Belive MAUAD dá 10% OFF no site oficial."
         ]
       },
       {
@@ -103377,15 +103377,15 @@ const reviewsChunk0: unknown[] = [
         },
         "postParagraphs": [
           "O limite conta o valor sem o cupom: aplicar o MAUAD não faz o pedido perder o frete grátis. Se a FAQ do site mostrar outra faixa, vale a página de regras de frete. Confirme o valor no checkout antes de pagar.",
-          "No pagamento, a loja aceita Visa, Mastercard, Hipercard, American Express e Elo, em até 2x sem juros e mais parcelas a partir de R$ 30. Também aceita boleto e Pix com 5% de desconto. O processamento é do parceiro Pagar.me/Stone. Se a operadora não autorizar o pagamento, o pedido é cancelado."
+          "No pagamento, a loja aceita Visa, Mastercard, Hipercard, American Express e Elo, em até 2x sem juros e mais parcelas a partir de R$ 35. Também aceita boleto e Pix com 5% de desconto. O processamento é do parceiro Pagar.me/Stone. Se a operadora não autorizar o pagamento, o pedido é cancelado."
         ]
       },
       {
         "heading": "E a reputação no Reclame Aqui?",
         "paragraphs": [
-          "No perfil Belive Be Free, a reputação é Ótima na aba de 6 meses, com nota 8,2, e Boa na aba de 12 meses, com nota 7,6. A Belive respondeu 100% das reclamações nas quatro abas do perfil, e o tempo médio de resposta no semestre foi de 1 dia e 6 horas.",
-          "Entre as reclamações finalizadas e avaliadas, 81,3% aparecem como resolvidas no semestre e 77,4% em 12 meses. Esses índices valem só para quem avaliou: são 16 avaliadas no semestre e 31 em 12 meses, base pequena. As 37 reclamações do semestre e as 71 de 12 meses são números absolutos, e sem o total de pedidos não viram proporção.",
-          "O perfil está no Reclame Aqui há 10 anos e não tem os selos Empresa Verificada nem RA1000. Na aba Geral, que soma até três anos, a categoria mais citada é \"Não encontrei meu problema\", com 30,12%, e o atraso na entrega aparece com 4,22% entre os problemas nomeados.",
+          "No perfil Belive Be Free, a reputação é Ótima na aba de 6 meses, com nota 8,5, e Boa na aba de 12 meses, com nota 7,5. A Belive respondeu 100% das reclamações nas quatro abas do perfil, e o tempo médio de resposta no semestre foi de 1 dia e 8 horas.",
+          "Entre as reclamações finalizadas e avaliadas, 85,7% aparecem como resolvidas no semestre e 76,7% em 12 meses. Esses índices valem só para quem avaliou: são 14 avaliadas no semestre e 30 em 12 meses, base pequena. As 37 reclamações do semestre e as 74 de 12 meses são números absolutos, e sem o total de pedidos não viram proporção.",
+          "O perfil está no Reclame Aqui há 10 anos e não tem os selos Empresa Verificada nem RA1000. Na aba Geral, que soma até três anos, a categoria mais citada é \"Não encontrei meu problema\", com 29,88%, e o atraso na entrega aparece com 4,88% entre os problemas nomeados.",
           "A tabela completa, com as quatro abas, está no [artigo sobre a reputação da Belive no Reclame Aqui](/reviews/belive-reclame-aqui-nota-reputacao)."
         ]
       },
@@ -103441,11 +103441,11 @@ const reviewsChunk0: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "Reputação Ótima e nota 8,2 na aba de 6 meses, Boa e 7,6 em 12 meses: o que o Reclame Aqui mostra da Belive, o que gera queixa e o que conferir antes de comprar.",
-    "metaDescription": "O cupom Belive MAUAD dá 10% OFF no site oficial. Veja a nota 8,2 da Belive no Reclame Aqui, a resposta às reclamações e as principais queixas.",
+    "description": "Reputação Ótima na aba de 6 meses e Boa em 12 meses: o que o Reclame Aqui mostra da Belive, o que gera queixa e o que conferir antes de comprar.",
+    "metaDescription": "O cupom Belive MAUAD dá 10% OFF no site oficial. Veja a reputação da Belive no Reclame Aqui, as principais queixas e como a loja responde.",
     "publishedAt": "16 de outubro de 2026",
     "publishedAtISO": "2026-10-16",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/belive/belive-reclame-aqui-nota-reputacao-capa-v2.webp",
@@ -103453,15 +103453,15 @@ const reviewsChunk0: unknown[] = [
     "imageFit": "contain",
     "imageAspect": "landscape",
     "pros": [
-      "Reputação Ótima, nota 8,2, na aba de 6 meses",
+      "Reputação Ótima, nota 8,5, na aba de 6 meses",
       "100% das reclamações respondidas nas quatro abas, com nenhuma aguardando resposta",
-      "Tempo médio de resposta de 1 dia e 6 horas no semestre",
-      "Perfil com 10 anos no Reclame Aqui e 7º lugar entre as melhores de Alimentos Diet e Light"
+      "Tempo médio de resposta de 1 dia e 8 horas no semestre",
+      "Perfil com 10 anos no Reclame Aqui e 6º lugar entre as melhores de Alimentos Diet e Light"
     ],
     "cons": [
-      "Em 12 meses a reputação é Boa, com nota 7,6 e 67,7% de quem avaliou dizendo que voltaria a comprar",
-      "A nota média dos consumidores (7,06 no semestre, 6,42 em 12 meses) fica abaixo da nota da plataforma",
-      "Base pequena: só 16 reclamações avaliadas no semestre",
+      "Em 12 meses a reputação é Boa, com nota 7,5 e 66,7% de quem avaliou dizendo que voltaria a comprar",
+      "A nota média dos consumidores (7,5 no semestre, 6,3 em 12 meses) fica abaixo da nota da plataforma",
+      "Base pequena: só 14 reclamações avaliadas no semestre",
       "O perfil não tem o selo Empresa Verificada nem o RA1000"
     ],
     "cta": {
@@ -103488,7 +103488,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Belive tem reputação Ótima no Reclame Aqui na aba de 6 meses, com nota 8,2, e Boa em 12 meses, com nota 7,6. Respondeu 100% das reclamações nas quatro abas, mas a base de avaliadas é pequena. O perfil não tem Empresa Verificada nem RA1000. O cupom Belive MAUAD dá 10% OFF no site oficial."
+          "A Belive tem reputação Ótima no Reclame Aqui na aba de 6 meses, com nota 8,5, e Boa em 12 meses, com nota 7,5. Respondeu 100% das reclamações nas quatro abas, mas a base de avaliadas é pequena. O perfil não tem Empresa Verificada nem RA1000. O cupom Belive MAUAD dá 10% OFF no site oficial."
         ]
       },
       {
@@ -103497,7 +103497,7 @@ const reviewsChunk0: unknown[] = [
           "A tabela reúne os indicadores do [perfil Belive Be Free](https://www.reclameaqui.com.br/empresa/belive-be-free/) em quatro abas do Reclame Aqui. Cada coluna é uma janela diferente, descrita na legenda, e as janelas se sobrepõem em parte: os números de uma coluna não se somam com os de outra."
         ],
         "comparisonTable": {
-          "caption": "Perfil Belive Be Free no Reclame Aqui. Janelas: 6 meses, de maio a outubro de 2026; 12 meses, de novembro de 2025 a outubro de 2026; 2025, de janeiro a dezembro de 2025; Geral, de novembro de 2023 a novembro de 2026. Os índices de solução e de quem voltaria a fazer negócio são calculados pela plataforma sobre as reclamações finalizadas e avaliadas, não sobre todas as recebidas.",
+          "caption": "Perfil Belive Be Free no Reclame Aqui. Janelas: 6 meses, de junho a novembro de 2026; 12 meses, de dezembro de 2025 a novembro de 2026; 2025, de janeiro a dezembro de 2025; Geral, de dezembro de 2023 a dezembro de 2026. Os índices de solução e de quem voltaria a fazer negócio são calculados pela plataforma sobre as reclamações finalizadas e avaliadas, não sobre todas as recebidas.",
           "headers": [
             "Indicador",
             "6 meses",
@@ -103515,17 +103515,17 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "Nota",
-              "8,2",
-              "7,6",
+              "8,5",
               "7,5",
-              "7,5"
+              "7,5",
+              "7,6"
             ],
             [
               "Reclamações recebidas",
               "37",
-              "71",
+              "74",
               "59",
-              "165"
+              "164"
             ],
             [
               "Respondidas",
@@ -103543,38 +103543,38 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "Tempo médio de resposta",
-              "1 dia e 6 horas",
+              "1 dia e 8 horas",
               "1 dia e 15 horas",
               "1 dia e 23 horas",
-              "3 dias e 18 horas"
+              "3 dias e 19 horas"
             ],
             [
               "Avaliadas",
-              "16",
-              "31",
+              "14",
+              "30",
               "32",
-              "89"
+              "86"
             ],
             [
               "Resolvidas, entre as avaliadas",
-              "81,3%",
-              "77,4%",
+              "85,7%",
+              "76,7%",
               "75%",
-              "77,5%"
+              "76,7%"
             ],
             [
               "Voltariam a fazer negócio, entre as avaliadas",
-              "81,3%",
-              "67,7%",
+              "85,7%",
+              "66,7%",
               "68,8%",
-              "66,3%"
+              "68,6%"
             ],
             [
               "Nota média do consumidor",
-              "7,06",
-              "6,42",
+              "7,5",
+              "6,3",
               "6,22",
-              "6,29"
+              "6,3"
             ]
           ]
         },
@@ -103588,8 +103588,8 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "O que a nota e a reputação medem, e o que não medem",
         "paragraphs": [
-          "A nota mede como a empresa atende as reclamações feitas na plataforma: se responde, se resolve e como o consumidor avalia o atendimento. Ela não mede a qualidade nem o sabor dos produtos, e muda com o tempo. A faixa Ótima, com nota 8,2, aparece só na janela de 6 meses; nos 12 meses, em 2025 e na aba Geral, a faixa é Boa, com notas entre 7,5 e 7,6. Cada reputação vale para a sua janela.",
-          "A nota da plataforma também não é a nota média do consumidor. Esta é a média que quem reclamou deu ao atendimento depois de finalizar a reclamação: 7,06 no semestre, 6,42 em 12 meses, 6,22 em 2025 e 6,29 na aba Geral, abaixo da nota da plataforma em todas as janelas.",
+          "A nota mede como a empresa atende as reclamações feitas na plataforma: se responde, se resolve e como o consumidor avalia o atendimento. Ela não mede a qualidade nem o sabor dos produtos, e muda com o tempo. A faixa Ótima, com nota 8,5, aparece só na janela de 6 meses; nos 12 meses, em 2025 e na aba Geral, a faixa é Boa, com notas entre 7,5 e 7,6. Cada reputação vale para a sua janela.",
+          "A nota da plataforma também não é a nota média do consumidor. Esta é a média que quem reclamou deu ao atendimento depois de finalizar a reclamação: 7,5 no semestre, 6,3 em 12 meses, 6,22 em 2025 e 6,3 na aba Geral, abaixo da nota da plataforma em todas as janelas.",
           "O perfil não tem o selo Empresa Verificada nem o RA1000, a reputação mais alta do Reclame Aqui. Por isso este artigo não mostra recorte de selo: o que o perfil prova está na tabela."
         ]
       },
@@ -103599,28 +103599,28 @@ const reviewsChunk0: unknown[] = [
           "O perfil mostra estes pontos a favor da Belive:"
         ],
         "bullets": [
-          "Reputação Ótima, com nota 8,2, na aba de 6 meses.",
+          "Reputação Ótima, com nota 8,5, na aba de 6 meses.",
           "A empresa respondeu 100% das reclamações nas quatro abas, e nenhuma aguardava resposta.",
-          "O tempo médio de resposta no semestre foi de 1 dia e 6 horas.",
-          "No semestre, 81,3% das reclamações finalizadas e avaliadas aparecem como resolvidas, e 81,3% de quem avaliou diz que voltaria a fazer negócio. Os dois índices valem só para as 16 avaliadas, não para todos os clientes.",
-          "O perfil está no Reclame Aqui há 10 anos e aparece em 7º lugar no ranking de melhor empresa na categoria Alimentos Diet e Light."
+          "O tempo médio de resposta no semestre foi de 1 dia e 8 horas.",
+          "No semestre, 85,7% das reclamações finalizadas e avaliadas aparecem como resolvidas, e 85,7% de quem avaliou diz que voltaria a fazer negócio. Os dois índices valem só para as 14 avaliadas, não para todos os clientes.",
+          "O perfil está no Reclame Aqui há 10 anos e aparece em 6º lugar no ranking de melhor empresa na categoria Alimentos Diet e Light."
         ],
         "postParagraphs": [
-          "As 37 reclamações do semestre, as 71 de 12 meses, as 59 de 2025 e as 165 da aba Geral são números absolutos. Sem o total de pedidos da Belive, eles não viram proporção, e este artigo não diz que são poucas nem muitas. A base de avaliadas também é pequena: 16 no semestre e 31 em 12 meses, o que faz um ou dois casos mexerem nos percentuais."
+          "As 37 reclamações do semestre, as 74 de 12 meses, as 59 de 2025 e as 164 da aba Geral são números absolutos. Sem o total de pedidos da Belive, eles não viram proporção, e este artigo não diz que são poucas nem muitas. A base de avaliadas também é pequena: 14 no semestre e 30 em 12 meses, o que faz um ou dois casos mexerem nos percentuais."
         ]
       },
       {
         "heading": "Pontos de atenção e principais queixas",
         "paragraphs": [
-          "Na aba de 12 meses, a reputação é Boa, com nota 7,6. Nessa janela, o perfil mostra 31 reclamações avaliadas, com 77,4% de solução e 67,7% de quem avaliou dizendo que voltaria a fazer negócio. Responder todas não significa resolver todas: entre as avaliadas, a solução ficou entre 75% e 81,3% nas três primeiras abas.",
-          "O tempo de resposta também varia: 1 dia e 6 horas no semestre, 1 dia e 15 horas em 12 meses, 1 dia e 23 horas em 2025 e 3 dias e 18 horas na aba Geral.",
-          "Os motivos mais citados saem da aba Geral, que soma até três anos e não é a mesma janela dos números acima. Nela, a categoria mais citada é \"Não encontrei meu problema\", com 30,12% das reclamações, e entre os problemas nomeados o atraso na entrega aparece com 4,22%. A categoria mais citada não diz qual foi o problema."
+          "Na aba de 12 meses, a reputação é Boa, com nota 7,5. Nessa janela, o perfil mostra 30 reclamações avaliadas, com 76,7% de solução e 66,7% de quem avaliou dizendo que voltaria a fazer negócio. Responder todas não significa resolver todas: entre as avaliadas, a solução ficou entre 75% e 85,7% nas três primeiras abas.",
+          "O tempo de resposta também varia: 1 dia e 8 horas no semestre, 1 dia e 15 horas em 12 meses, 1 dia e 23 horas em 2025 e 3 dias e 19 horas na aba Geral.",
+          "Os motivos mais citados saem da aba Geral, que soma até três anos e não é a mesma janela dos números acima. Nela, a categoria mais citada é \"Não encontrei meu problema\", com 29,88% das reclamações, e entre os problemas nomeados o atraso na entrega aparece com 4,88%. A categoria mais citada não diz qual foi o problema."
         ],
         "images": [
           {
             "src": "/images/reviews/belive/belive-reclame-aqui-principais-problemas-2026-11.webp",
-            "alt": "Principais problemas comentados no perfil Belive Be Free no Reclame Aqui, na aba Geral: categoria Não encontrei meu problema com 30,12% e atraso na entrega com 4,22%",
-            "caption": "Principais problemas comentados no perfil, na aba Geral, que soma até três anos: \"Não encontrei meu problema\", com 30,12%, e atraso na entrega, com 4,22%. Fonte: Reclame Aqui.",
+            "alt": "Quadro de principais problemas comentados no perfil Belive Be Free no Reclame Aqui, na aba Geral, com Não encontrei meu problema e Atraso na entrega",
+            "caption": "Quadro de principais problemas do perfil Belive Be Free no Reclame Aqui, na aba Geral, numa consulta anterior à da leitura atual. Fonte: Reclame Aqui.",
             "objectFit": "contain",
             "aspectRatio": 1.5218
           }
@@ -103643,17 +103643,17 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Vale a pena comprar na Belive?",
         "paragraphs": [
-          "De um lado, a Belive tem reputação Ótima no semestre, respondeu todas as reclamações em pouco mais de um dia em média e resolveu 81,3% das avaliadas. Do outro, em 12 meses a reputação é Boa, só 67,7% de quem avaliou voltaria a comprar e a base de avaliadas é pequena.",
+          "De um lado, a Belive tem reputação Ótima no semestre, respondeu todas as reclamações em pouco mais de um dia em média e resolveu 85,7% das avaliadas. Do outro, em 12 meses a reputação é Boa, 66,7% de quem avaliou voltaria a comprar e a base de avaliadas é pequena.",
           "Para quem já decidiu pelos produtos, o caminho é comprar no site oficial, conferir o frete pelo CEP e guardar nota e número do pedido. O [cupom Belive](/cupons/belive) MAUAD dá 10% OFF em todo o site, e o passo a passo está em [como usar o cupom MAUAD na Belive](/reviews/cupom-belive-como-usar)."
         ]
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual a nota da Belive no Reclame Aqui? Na aba de 6 meses, 8,2, com reputação Ótima. Na aba de 12 meses, 7,6, com reputação Boa. A nota muda com o tempo, então confira o perfil.",
+          "Qual a nota da Belive no Reclame Aqui? Na aba de 6 meses, 8,5, com reputação Ótima. Na aba de 12 meses, 7,5, com reputação Boa. A nota muda com o tempo, então confira o perfil.",
           "A Belive tem selo RA1000 ou Empresa Verificada? Não. O perfil Belive Be Free mostra reputação Ótima no semestre e Boa nas outras janelas, sem os dois selos.",
-          "A Belive responde e resolve as reclamações? Respondeu 100% nas quatro abas, em 1 dia e 6 horas em média no semestre. Entre as reclamações finalizadas e avaliadas, 81,3% aparecem como resolvidas no semestre e 77,4% em 12 meses.",
-          "Qual é a principal reclamação da Belive? Na aba Geral, que soma até três anos, a categoria mais citada é \"Não encontrei meu problema\", com 30,12%. Entre os problemas nomeados, o atraso na entrega aparece com 4,22%.",
+          "A Belive responde e resolve as reclamações? Respondeu 100% nas quatro abas, em 1 dia e 8 horas em média no semestre. Entre as reclamações finalizadas e avaliadas, 85,7% aparecem como resolvidas no semestre e 76,7% em 12 meses.",
+          "Qual é a principal reclamação da Belive? Na aba Geral, que soma até três anos, a categoria mais citada é \"Não encontrei meu problema\", com 29,88%. Entre os problemas nomeados, o atraso na entrega aparece com 4,88%.",
           "Existe cupom para a Belive? Sim, o [cupom Belive](/cupons/belive) MAUAD dá 10% OFF no site oficial, para cliente novo e antigo, e soma com o desconto do Pix. Não vale no Mercado Livre."
         ]
       }
@@ -103678,7 +103678,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "O código MAUAD dá 10% OFF em todo o site da Belive. Veja como aplicar, quanto sai com o Pix e o frete grátis por região.",
     "publishedAt": "16 de outubro de 2026",
     "publishedAtISO": "2026-10-16",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/belive/cupom-belive-como-usar-capa-v2.webp",
@@ -103706,6 +103706,9 @@ const reviewsChunk0: unknown[] = [
     "affiliate": "belive",
     "editorialNote": "Cupom testado no carrinho oficial. Podemos receber comissão pelo MAUAD.",
     "relatedArticles": [
+      {
+        "slug": "cupom-belive-primeira-compra"
+      },
       {
         "slug": "belive-e-confiavel"
       },
@@ -103768,7 +103771,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Quanto sai com o cupom: a conta do nosso teste",
         "paragraphs": [
-          "Refizemos o teste em 11/11/2026: num [combo de seis pacotes de pão de batata](https://belivebefree.com.br/produto/combo-pao-de-batata-sem-gluten-sem-leite-sem-lactose-belive-6-pacotes-2/) em oferta, de R$ 106,59, o MAUAD tirou R$ 10,66 e o total caiu para R$ 95,93. A tabela mostra o primeiro teste, com quatro itens e o Pix:"
+          "Num [combo de seis pacotes de pão de batata](https://belivebefree.com.br/produto/combo-pao-de-batata-sem-gluten-sem-leite-sem-lactose-belive-6-pacotes-2/) em oferta, de R$ 106,59, o MAUAD tirou R$ 10,66 e o total caiu para R$ 95,93. A tabela mostra o primeiro teste, com quatro itens e o Pix:"
         ],
         "comparisonTable": {
           "caption": "Teste de checkout do cupom MAUAD no site da Belive",
@@ -103819,7 +103822,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "O Pix dá mais 5% sobre o total já com cupom",
         "paragraphs": [
           "O desconto de 5% do Pix entra depois dos 10% do MAUAD, sobre o valor que sobrou. Os dois são sucessivos: 0,90 vezes 0,95 dá 0,855, ou seja, 14,5% de desconto sobre o valor dos produtos, e não 15%, como daria a soma simples. No carrinho do teste, R$ 576,82 viraram R$ 493,18.",
-          "Num teste mais recente, o [Kit 3 Panetones](https://belivebefree.com.br/produto/oferta-especial-kit-3-panetones-sem-gluten-zero-acucar-frutas-belive/) custava R$ 175,90. Com o MAUAD, caiu R$ 17,59, para R$ 158,31, e o total no Pix, com os 5%, ficou em R$ 150,39."
+          "Em 02/12/2026, o [Kit 1 Panetone de Frutas + 2 Chocotones](https://belivebefree.com.br/produto/kit-panetone-chocotones-sem-gluten-zero-acucar-belive/) estava em oferta por R$ 165,50 (de R$ 194,70). Com o MAUAD, caiu R$ 16,55, para R$ 148,95, e o total no Pix, com os 5%, ficou em R$ 141,50."
         ]
       },
       {
@@ -103849,7 +103852,7 @@ const reviewsChunk0: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "O limite conta o valor do carrinho sem o cupom. Aplicar o MAUAD baixa o total, mas não tira o frete grátis que o carrinho já tinha: no teste de 22/11, com CEP de São Paulo, o Kit 3 Panetones de R$ 175,90 caiu para R$ 158,31 com o cupom, abaixo dos R$ 170, e o frete econômico seguiu grátis. A faixa \"frete grátis a partir de R$170\" que aparece na home vale só para SP, MG, RJ, DF e GO. Confira o frete com o seu CEP no carrinho antes de pagar."
+          "O limite conta o valor do carrinho sem o cupom. Aplicar o MAUAD baixa o total, mas não tira o frete grátis que o carrinho já tinha: no teste de 02/12/2026, com CEP de São Paulo, três panetones avulsos de R$ 179,70 caíram para R$ 161,73 com o cupom, abaixo dos R$ 170, e seguiram com frete grátis. A faixa \"frete grátis a partir de R$170\" que aparece na home vale só para SP, MG, RJ, DF e GO. Confira o frete com o seu CEP no carrinho antes de pagar."
         ]
       },
       {
@@ -103898,7 +103901,8 @@ const reviewsChunk0: unknown[] = [
         "heading": "Promoções, primeira compra e Mercado Livre",
         "bullets": [
           "**Promoções:** o cupom soma com as promoções do site. No teste, entrou em quatro combos e kits que já estavam em oferta. O valor que vale é o do resumo do pedido.",
-          "**Primeira compra:** o cupom vale na primeira compra e também para quem já comprou.",
+          "**Um código por pedido:** o carrinho aceita apenas um cupom por compra.",
+          "**Primeira compra:** o cupom vale na primeira compra e também para quem já comprou; veja os detalhes em [cupom Belive primeira compra](/reviews/cupom-belive-primeira-compra).",
           "**Mercado Livre:** a Belive também vende no Mercado Livre, onde é a loja oficial. O cupom não vale lá: o preço é o do [anúncio da Belive no Mercado Livre](https://meli.la/2xDjP2k)."
         ]
       },
@@ -103931,8 +103935,8 @@ const reviewsChunk0: unknown[] = [
     "id": 452,
     "slug": "black-friday-belive",
     "bodyDatesReason": "campanha",
-    "title": "Black Friday Belive 2026: o que comprar na Black November, avulso ou kit, e quanto fica com o cupom MAUAD",
-    "seoTitle": "Black Friday Belive 2026: o que comprar e cupom MAUAD",
+    "title": "Black Friday Belive 2026: como foi a Black November e quanto fica com o cupom MAUAD",
+    "seoTitle": "Black Friday Belive 2026: como foi e cupom MAUAD",
     "type": "Guia de Black Friday",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -103943,11 +103947,11 @@ const reviewsChunk0: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "A Black November da Belive anuncia até 30% OFF no site. Veja o que levar em doces, salgadinhos, pães e panetone, avulso ou kit, e a conta com o cupom MAUAD e o Pix.",
-    "metaDescription": "O cupom MAUAD dá 10% OFF na Belive e soma com o Pix. Black Friday 2026: o que comprar em doces, salgadinhos, pães e panetone, avulso ou em kit.",
+    "description": "A Black November da Belive saiu da vitrine, mas kits, pães e panetones seguem em oferta. Veja o balanço dos preços e quanto fica com o cupom MAUAD e o Pix.",
+    "metaDescription": "O cupom MAUAD dá 10% OFF na Belive e soma com o Pix. Veja como foi a Black Friday 2026 em doces, salgadinhos, pães e panetone e quanto sai hoje.",
     "publishedAt": "16 de outubro de 2026",
     "publishedAtISO": "2026-10-16",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/belive/black-friday-belive-capa-v2.webp",
@@ -103958,13 +103962,13 @@ const reviewsChunk0: unknown[] = [
       "O cupom MAUAD dá 10% em todo o site, em qualquer forma de pagamento",
       "Soma com o Pix de 5%: os dois, um depois do outro, tiram 14,5% do valor dos produtos",
       "Kits e combos de doces, snacks e pães saem cerca de 7% mais baratos que as unidades somadas",
-      "O frete grátis conta o valor antes do cupom: o Kit 3 Panetones seguiu com frete zero depois do MAUAD",
+      "O frete grátis conta o valor antes do cupom: três panetones avulsos seguiram com frete zero depois do MAUAD",
       "Cartão em até 2x sem juros, boleto e Pix"
     ],
     "cons": [
-      "O \"até 30%\" da campanha é o teto: o desconto muda de produto para produto",
-      "A loja não publicou data de fim nem regra da Black November",
-      "No kit de 3 panetones, a economia sobre três avulsos é pequena",
+      "O \"até 30%\" da Black November era o teto: o desconto variou de produto para produto",
+      "A loja não publicou regulamento nem data de encerramento durante a campanha",
+      "Com o kit de 3 panetones a R$ 165,50, o pedido sozinho fica abaixo do piso de R$ 170 do frete grátis",
       "Frete grátis só a partir de R$ 250 no Sul e R$ 300 nos demais estados"
     ],
     "cta": {
@@ -103991,24 +103995,24 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Black November da Belive anuncia até 30% OFF em todo o site e desconto extra no Pix. Com o [cupom Belive](/cupons/belive) MAUAD (10% OFF) e o Pix, o preço já em oferta caiu mais 14,5% no nosso teste. Na tabela, os kits de 10 pães de mel ou brownies saem cerca de 7% mais baratos que dez unidades."
+          "A Black November da Belive saiu da vitrine principal, mas os kits de 10 doces, os pães e os panetones seguiram com desconto na releitura pós-campanha. Com o [cupom Belive](/cupons/belive) MAUAD (10% OFF) e o Pix (5%), o valor em oferta cai mais 14,5% em sequência no site oficial."
         ]
       },
       {
-        "heading": "O que está no ar na Black November da Belive",
+        "heading": "Como foi a Black November e o que mudou depois",
         "paragraphs": [
-          "A faixa do site da Belive anuncia a Black November: até 30% OFF em todo o site e desconto extra no Pix. A loja não publicou data de fim nem regra da campanha; a Black Friday do calendário é em 27 de novembro. O \"até 30%\" é o teto, e o desconto muda por produto.",
-          "Os preços deste artigo são os de página dos produtos, na consulta de 22/11. A campanha pode baixar o valor na sacola, e o total final, com cupom e Pix, aparece nela antes do pagamento."
+          "Em novembro, a faixa do site da Belive anunciou a Black November com até 30% OFF e desconto extra no Pix, sem regulamento nem data de fim publicados; a Black Friday do calendário caiu em 27 de novembro. Na releitura de 02/12, a Black November já havia saído do ar.",
+          "Os doces e salgadinhos mantiveram em 02/12 os mesmos preços de 22/11 (cerca de 7% de desconto nos kits de 10). Já os pães entraram em oferta de 10% a 25%, e os kits de 3 panetones baixaram de R$ 175,90 para R$ 165,50."
         ],
         "image": {
           "src": "/images/reviews/belive/belive-black-november-pagina-2026-10-19.webp",
           "alt": "Página Black November do site da Belive, com o logo e a faixa Receba ofertas exclusivas na Black November da Belive",
-          "caption": "A página Black November da Belive em outubro: o convite para receber as ofertas, antes de a campanha entrar no ar.",
+          "caption": "A página Black November da Belive antes de a campanha entrar no ar.",
           "objectFit": "contain",
           "aspectRatio": 3.3333
         },
         "postParagraphs": [
-          "Em outubro, a página Black November era só um cadastro para receber as ofertas, sem preços nem datas."
+          "Em outubro, antes da campanha, a página da Black November era apenas um cadastro de e-mail para receber as ofertas."
         ]
       },
       {
@@ -104111,8 +104115,8 @@ const reviewsChunk0: unknown[] = [
         "bullets": [
           "[Bolinho sem açúcar, 40 g](https://belivebefree.com.br/produto/bolinho-de-chocolate-fit-sem-acucar-sem-gluten-sem-leite-belive/): R$ 5,39 a unidade e R$ 50,13 o [kit de 10](https://belivebefree.com.br/produto/kit-10-bolinhos-de-chocolate-fit-sem-acucar-sem-gluten-sem-leite-belive/). Com MAUAD e Pix, o kit sai por R$ 42,86, ou R$ 4,29 por bolinho.",
           "[Kit Lanche Escolar com 25 bolinhos](https://belivebefree.com.br/produto/kit-lanche-escolar-bolinho-sem-gluten-belive/): R$ 124,90 e R$ 106,79 com MAUAD e Pix, R$ 4,27 por bolinho. O preço por unidade é quase o do kit de 10: escolha pela quantidade que a lancheira consome antes do vencimento.",
-          "[Pão sem glúten Tradicional](https://belivebefree.com.br/produto/pao-sem-gluten-sem-lactose-sem-leite-tradicional-belive/) ou [Multigrãos](https://belivebefree.com.br/produto/pao-sem-gluten-sem-lactose-sem-leite-multigraos-belive/): R$ 22,90 o pacote, ou R$ 19,58 com MAUAD e Pix. O [combo de 4 pacotes tradicionais](https://belivebefree.com.br/produto/combo-pao-sem-gluten-sem-lactose-sem-leite-tradicionais-belive/) custa R$ 83,90, contra R$ 91,60 de quatro avulsos.",
-          "[Panetone de frutas](https://belivebefree.com.br/produto/panetone-zero-acucar-sem-gluten-zero-lactose-frutas-cristalizadas-belive/) ou [de chocolate](https://belivebefree.com.br/produto/panetone-sem-gluten-zero-acucar-zero-lactose-chocolate-belive/), 420 g: R$ 59,90 cada, ou R$ 51,21 com MAUAD e Pix. O [kit de 3 panetones](https://belivebefree.com.br/produto/oferta-especial-kit-3-panetones-sem-gluten-zero-acucar-frutas-belive/), o [de 3 chocotones](https://belivebefree.com.br/produto/oferta-especial-kit-3-chocotones-sem-gluten-sem-acucar-sem-leite-belive/) e o [kit de 1 panetone e 2 chocotones](https://belivebefree.com.br/produto/kit-panetone-chocotones-sem-gluten-zero-acucar-belive/) custam R$ 175,90, R$ 3,80 a menos que três avulsos. O kit também passa do mínimo de R$ 170 do frete grátis em SP, MG, RJ, DF e GO."
+          "[Pão sem glúten Tradicional](https://belivebefree.com.br/produto/pao-sem-gluten-sem-lactose-sem-leite-tradicional-belive/) ou [Multigrãos](https://belivebefree.com.br/produto/pao-sem-gluten-sem-lactose-sem-leite-multigraos-belive/): R$ 20,61 o pacote em oferta (de R$ 22,90), ou R$ 17,62 com MAUAD e Pix. O [combo de 4 pacotes tradicionais](https://belivebefree.com.br/produto/combo-pao-sem-gluten-sem-lactose-sem-leite-tradicionais-belive/) tem tabela cheia de R$ 83,90.",
+          "[Panetone de frutas](https://belivebefree.com.br/produto/panetone-zero-acucar-sem-gluten-zero-lactose-frutas-cristalizadas-belive/) ou [de chocolate](https://belivebefree.com.br/produto/panetone-sem-gluten-zero-acucar-zero-lactose-chocolate-belive/), 420 g: R$ 59,90 cada (de R$ 64,90), ou R$ 51,21 com MAUAD e Pix. Os kits de 2 saem a R$ 114,22, e o [kit de 3 panetones](https://belivebefree.com.br/produto/oferta-especial-kit-3-panetones-sem-gluten-zero-acucar-frutas-belive/), o [de 3 chocotones](https://belivebefree.com.br/produto/oferta-especial-kit-3-chocotones-sem-gluten-sem-acucar-sem-leite-belive/) e o [kit de 1 panetone e 2 chocotones](https://belivebefree.com.br/produto/kit-panetone-chocotones-sem-gluten-zero-acucar-belive/) baixaram para R$ 165,50, R$ 14,20 a menos que três avulsos. Sozinho, porém, o kit de 3 fica abaixo do mínimo de R$ 170 do frete grátis em SP, MG, RJ, DF e GO."
         ],
         "images": [
           {
@@ -104146,10 +104150,10 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Preços de referência",
         "paragraphs": [
-          "A tabela registra os preços de página na consulta de 22/11, com o preço riscado entre parênteses quando havia. A coluna Pix aplica 5%; a coluna MAUAD aplica 10%; a última aplica primeiro o cupom e depois o Pix, como no teste de checkout."
+          "A tabela registra os preços de página na releitura de 02/12, com o preço riscado entre parênteses quando havia. A coluna Pix aplica 5%; a coluna MAUAD aplica 10%; a última aplica primeiro o cupom e depois o Pix, como no teste de checkout."
         ],
         "comparisonTable": {
-          "caption": "Preços de página dos produtos da Belive na consulta de 22/11, com Pix, MAUAD e os dois sucessivos.",
+          "caption": "Preços de página dos produtos da Belive na consulta de 02/12, com Pix, MAUAD e os dois sucessivos.",
           "headers": [
             "Produto",
             "Preço de página",
@@ -104174,17 +104178,17 @@ const reviewsChunk0: unknown[] = [
             ],
             [
               "[Pão sem glúten tradicional](https://belivebefree.com.br/produto/pao-sem-gluten-sem-lactose-sem-leite-tradicional-belive/) (pão de forma)",
-              "R$ 22,90",
-              "R$ 21,76",
-              "R$ 20,61",
-              "R$ 19,58"
+              "R$ 20,61 (de R$ 22,90)",
+              "R$ 19,58",
+              "R$ 18,55",
+              "R$ 17,62"
             ],
             [
               "[Pãozinho de batata sem glúten](https://belivebefree.com.br/produto/pao-de-batata-sem-gluten-sem-leite-sem-lactose-paozinho-belive/), pacote",
-              "R$ 20,90",
-              "R$ 19,86",
-              "R$ 18,81",
-              "R$ 17,87"
+              "R$ 18,81 (de R$ 20,90)",
+              "R$ 17,87",
+              "R$ 16,93",
+              "R$ 16,08"
             ],
             [
               "[Bolinho de chocolate fit sem açúcar](https://belivebefree.com.br/produto/bolinho-de-chocolate-fit-sem-acucar-sem-gluten-sem-leite-belive/), 1 un.",
@@ -104231,35 +104235,35 @@ const reviewsChunk0: unknown[] = [
         "heading": "Quanto fica com o MAUAD e com o Pix",
         "paragraphs": [
           "O cupom MAUAD dá 10% em todo o site, em qualquer forma de pagamento, para cliente novo e antigo. Ele soma com as ofertas do site e com o Pix de 5%, e não vale no Mercado Livre, onde a Belive também vende.",
-          "Os dois descontos são sucessivos: 10% sobre o preço e depois 5% sobre o que sobrou, 0,90 vezes 0,95, que dá 14,5% sobre o valor dos produtos. No carrinho de 22/11, o [Kit 3 Panetones](https://belivebefree.com.br/produto/oferta-especial-kit-3-panetones-sem-gluten-zero-acucar-frutas-belive/) ficou assim:"
+          "Os dois descontos são sucessivos: 10% sobre o preço e depois 5% sobre o que sobrou, 0,90 vezes 0,95, que dá 14,5% sobre o valor dos produtos. Na releitura pós-campanha, o [Kit 1 Panetone de Frutas + 2 Chocotones](https://belivebefree.com.br/produto/kit-panetone-chocotones-sem-gluten-zero-acucar-belive/) ficou assim:"
         ],
         "comparisonTable": {
-          "caption": "Teste de checkout do cupom MAUAD no site da Belive, com o Kit 3 Panetones.",
+          "caption": "Teste de carrinho do cupom MAUAD no site da Belive, com o Kit 1 Panetone de Frutas + 2 Chocotones.",
           "headers": [
             "Etapa",
             "Valor"
           ],
           "rows": [
             [
-              "Kit 3 Panetones, preço do site",
-              "R$ 175,90"
+              "Kit 1 Panetone + 2 Chocotones, em oferta (de R$ 194,70)",
+              "R$ 165,50"
             ],
             [
               "Desconto do MAUAD, 10%",
-              "-R$ 17,59"
+              "-R$ 16,55"
             ],
             [
               "Total com o MAUAD",
-              "R$ 158,31"
+              "R$ 148,95"
             ],
             [
               "Total no Pix, com os 5% sobre o valor restante",
-              "R$ 150,39"
+              "R$ 141,50"
             ]
           ]
         },
         "postParagraphs": [
-          "O cupom entrou sobre o preço do kit, e o \"Total no PIX (5% de desconto)\" do carrinho mostrou o valor da última linha. As regras atuais do cupom ficam na [página do cupom da Belive](/cupons/belive), e o passo a passo no carrinho está em [Cupom Belive: como usar o MAUAD](/reviews/cupom-belive-como-usar)."
+          "O cupom entrou sobre o preço em oferta do kit, e o \"Total no PIX (5% de desconto)\" do carrinho mostrou o valor da última linha. As regras atuais do cupom ficam na [página do cupom da Belive](/cupons/belive), e o passo a passo no carrinho está em [Cupom Belive: como usar o MAUAD](/reviews/cupom-belive-como-usar)."
         ]
       },
       {
@@ -104273,16 +104277,16 @@ const reviewsChunk0: unknown[] = [
           "Demais estados: a partir de R$ 300."
         ],
         "postParagraphs": [
-          "O mínimo conta o valor da sacola antes do cupom. No teste de 22/11, com um CEP de São Paulo, o Kit 3 Panetones de R$ 175,90 tinha frete grátis; com o MAUAD, o total caiu para R$ 158,31, e o frete econômico seguiu grátis.",
+          "O mínimo conta o valor da sacola antes do cupom. No teste pós-campanha com CEP de São Paulo, três panetones avulsos somaram R$ 179,70 e tinham frete grátis; com o MAUAD, o total caiu para R$ 161,73, e o frete seguiu grátis. Já o kit de 3 panetones sozinho, a R$ 165,50, ficou abaixo do piso de R$ 170 e cobrou R$ 17,41 de frete no mesmo CEP; ao somar um bolinho de R$ 5,39 (subtotal bruto de R$ 170,89, caindo para R$ 153,80 com o MAUAD), o frete voltou a ficar grátis.",
           "A faixa do topo do site fala em frete grátis a partir de R$ 170: esse valor vale para SP, MG, RJ, DF e GO. Confira o frete do seu CEP no carrinho, e só complete a sacola para chegar ao mínimo com produto que já estava na sua lista.",
           "A loja aceita cartão em até 2x sem juros, boleto e Pix."
         ]
       },
       {
-        "heading": "Na Black November: o que conferir",
+        "heading": "Depois da Black November: o que conferir",
         "bullets": [
-          "Coloque o produto na sacola para ver o preço final: o da campanha pode ser menor que o da página.",
-          "Compare a unidade avulsa com o kit ou combo, pelo preço por unidade.",
+          "Coloque o produto na sacola para ver o preço vigente e compare com o valor cheio.",
+          "Compare a unidade avulsa com o kit ou combo, pelo preço por unidade e pelo impacto no frete.",
           "Digite o MAUAD e confira a linha de descontos.",
           "Confira o frete pelo CEP antes de pagar.",
           "Escolha o Pix por último, para ver o total final."
@@ -104295,15 +104299,15 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Quando começa e quanto dura a Black Friday da Belive? A Black November já está no ar, com até 30% OFF em todo o site e desconto extra no Pix, segundo a faixa da loja. A loja não publicou data de fim; a Black Friday do calendário é a última sexta-feira de novembro.",
-          "O cupom MAUAD vale na Black Friday? Vale. O cupom Belive MAUAD dá 10% em todas as formas de pagamento e soma com as ofertas do site e com o Pix. Ele tira 10% do total, já com os preços da campanha.",
-          "O MAUAD soma com o Pix? Sim. No teste de checkout, o Pix de 5% entrou depois do cupom: no total, 14,5% sobre o valor dos produtos.",
+          "A Black November da Belive já acabou? Sim. A faixa da Black November, que anunciava até 30% OFF em novembro sem data de fim publicada, já saiu do site, mas kits, pães e panetones continuam com descontos próprios na vitrine.",
+          "O cupom MAUAD valeu na Black Friday e segue funcionando? Sim. O cupom Belive MAUAD tirou 10% sobre os preços da campanha e continua ativo em todo o site oficial, somando com as ofertas vigentes e com o Pix.",
+          "O MAUAD soma com o Pix? Sim. No teste de carrinho, o Pix de 5% entrou depois do cupom: no total, 14,5% sobre o valor dos produtos.",
           "O MAUAD vale no Mercado Livre? Não. Lá a Belive também vende, mas o cupom não vale.",
-          "Quanto é o desconto da Black November da Belive? Até 30% em todo o site, mais desconto extra no Pix, segundo a faixa da loja. O percentual muda por produto, então confira o preço final na sacola.",
-          "Kit da Belive compensa na Black Friday? Pelos preços de página, sim, mas pouco: o kit ou combo de doces, snacks e pães sai cerca de 7% mais barato que as unidades somadas, e o kit de 3 panetones, R$ 3,80 mais barato que três avulsos.",
-          "Tem panetone à venda? Tem. Os panetones de frutas e de chocolate custam R$ 59,90 cada, e o kit de 3, R$ 175,90.",
+          "Quanto foi o desconto da Black November da Belive? A faixa da loja anunciou até 30% em todo o site, mais os 5% do Pix, variando conforme o produto.",
+          "Kit da Belive compensa fora da Black Friday? Nos doces e snacks, o kit ou combo sai cerca de 7% mais barato que as unidades somadas. Nos panetones, o kit de 3 por R$ 165,50 economiza R$ 14,20 sobre três avulsos, mas pede atenção ao mínimo do frete grátis.",
+          "Tem panetone à venda? Tem. Os panetones de frutas e de chocolate saem por R$ 59,90 cada, os kits de 2 por R$ 114,22 e os kits de 3 por R$ 165,50.",
           "Os produtos da Belive servem para quem tem alergia? Depende da alergia e do produto. A loja declara os produtos sem glúten, sem leite e sem lactose, mas o bloco de alérgicos de cada rótulo lista soja, ovo e, nos panetones, amêndoas. Leia a frase \"ALÉRGICOS\" do sabor que vai comprar.",
-          "O cupom tira o frete grátis? No nosso teste, não: o mínimo contou o valor antes do cupom. O Kit 3 Panetones, de R$ 175,90, seguiu com frete grátis na capital paulista depois de cair para R$ 158,31 com o MAUAD."
+          "O cupom tira o frete grátis? No nosso teste, não: o mínimo contou o valor antes do cupom. Três panetones avulsos de R$ 179,70 seguiram com frete grátis na capital paulista depois de caírem para R$ 161,73 com o MAUAD."
         ]
       }
     ]
@@ -109126,7 +109130,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "O cupom Belive MAUAD dá 10% OFF em todo o site. Bolinho sem açúcar, Belive ou Suavipan: rótulo de cada um, adoçantes, glúten, leite e preço por unidade.",
     "publishedAt": "17 de outubro de 2026",
     "publishedAtISO": "2026-10-17",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/belive/bolinho-sem-acucar-belive-ou-suavipan-capa-v2.webp",
@@ -109147,7 +109151,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "bullets": [
           "**Belive:** [Bolinho de Chocolate Sem Açúcar Sem Glúten Sem Leite](https://belivebefree.com.br/produto/bolinho-de-chocolate-fit-sem-acucar-sem-gluten-sem-leite-belive/), no site oficial da marca, em unidade e em [kit de 10](https://belivebefree.com.br/produto/kit-10-bolinhos-de-chocolate-fit-sem-acucar-sem-gluten-sem-leite-belive/).",
-          "**Suavipan:** Bolinho Zero Chocolate com Recheio de Chocolate, em kit de 12 no site oficial da marca e em unidade nas farmácias."
+          "**Suavipan:** Bolinho Zero Chocolate com Recheio de Chocolate, em kit de 12 na loja oficial da marca no Mercado Livre e em unidade nas farmácias."
         ],
         "postParagraphs": [
           "Os dois aparecem juntos na busca por \"bolinho sem açúcar\" e por \"bolinho zero açúcar\". A Belive tem outros sabores na mesma linha, como baunilha, coco, laranja e banana, todos com 40 g."
@@ -109165,15 +109169,8 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Os dois lado a lado",
         "paragraphs": [
-          "Dados das páginas oficiais e, no caso da Suavipan, da página do produto na Drogasil."
+          "Dados da página oficial da Belive, da loja oficial da Suavipan no Mercado Livre e, na unidade avulsa, da Drogasil."
         ],
-        "image": {
-          "src": "/images/reviews/suavipan/suavipan-kit-12-bolinhos-zero-chocolate-pagina-2026-10-19.webp",
-          "alt": "Página do Kit 12 Bolinhos Zero Adição de Açúcar sabor Chocolate no site da Suavipan, com as fotos da embalagem, o preço de R$ 62,90 e o botão Comprar",
-          "caption": "A página do kit de 12 bolinhos Zero de chocolate no site da Suavipan, por R$ 62,90.",
-          "objectFit": "contain",
-          "aspectRatio": 2.459
-        },
         "comparisonTable": {
           "headers": [
             "",
@@ -109189,7 +109186,7 @@ const reviewsChunk0: unknown[] = [
             [
               "Tabela nutricional",
               "Publicada: 0 g de açúcares totais e adicionados",
-              "Publicada no site da marca, sem a linha de açúcares"
+              "Publicada pela marca, sem a linha de açúcares"
             ],
             [
               "Calorias e carboidratos por bolinho de 40 g",
@@ -109224,7 +109221,7 @@ const reviewsChunk0: unknown[] = [
             [
               "Preço no kit, por unidade",
               "R$ 5,01 (kit de 10)",
-              "R$ 5,24 (kit de 12)"
+              "R$ 6,08 (kit de 12)"
             ]
           ]
         },
@@ -109349,7 +109346,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Preço por unidade",
         "paragraphs": [
-          "Os preços da Belive são os do site oficial na consulta de 22/11. Os da Suavipan, o kit no site da marca e a unidade na Drogasil, são de outubro de 2026 e não foram reconsultados: confira antes de comparar. Conta nossa, com o preço de cada kit dividido pelas unidades: entre os kits, a Belive tinha o menor preço por unidade, e a unidade da Suavipan na Drogasil custava menos que a da Belive."
+          "Os preços da Belive no site oficial e do kit da Suavipan na loja oficial do Mercado Livre foram lidos em 02/12. O da unidade avulsa na Drogasil é de outubro de 2026 e não foi reconsultado: confira antes de comparar. Conta nossa, com o preço de cada kit dividido pelas unidades: entre os kits, a Belive tem o menor preço por unidade, e a unidade da Suavipan na Drogasil custava menos que a da Belive."
         ],
         "comparisonTable": {
           "headers": [
@@ -109384,10 +109381,10 @@ const reviewsChunk0: unknown[] = [
               "R$ 4,29"
             ],
             [
-              "Suavipan, site oficial",
+              "Suavipan, loja oficial no Mercado Livre",
               "Kit de 12",
-              "R$ 62,90",
-              "R$ 5,24"
+              "R$ 72,90",
+              "R$ 6,08"
             ],
             [
               "Drogasil",
@@ -109397,8 +109394,14 @@ const reviewsChunk0: unknown[] = [
             ]
           ]
         },
+        "links": [
+          {
+            "label": "Ver kit de 12 na loja oficial da Suavipan no Mercado Livre →",
+            "href": "https://www.mercadolivre.com.br/kit-12-bolinhos-zero-adicao-de-acucar-chocolate-suavipan/up/MLBU732234812"
+          }
+        ],
         "postParagraphs": [
-          "Na Drogasil, a disponibilidade e o preço dependem do CEP. A Suavipan dava 5% no Pix no site oficial e frete grátis a partir de R$ 399 na consulta que fizemos. Os R$ 4,61 são os R$ 5,39 com o cupom e o Pix aplicados; compare o total com frete no carrinho.",
+          "Na Drogasil, a disponibilidade e o preço dependem do CEP. No Mercado Livre, o frete depende do CEP e da conta do comprador. Os R$ 4,61 são os R$ 5,39 com o cupom e o Pix aplicados; compare o total com frete no carrinho.",
           "Na Belive, o cupom Belive **MAUAD** dá 10% OFF em todo o site, em todas as formas de pagamento, e soma com as ofertas e com os 5% do Pix, em sequência: 10% e depois 5% sobre o que sobrou, ou 14,5% sobre o valor dos produtos. As condições estão na [página do cupom da Belive](/cupons/belive). O frete é grátis acima de R$ 170 em SP, MG, RJ, DF e GO, acima de R$ 250 no Sul e acima de R$ 300 nos demais estados, e o mínimo conta antes do cupom. A Suavipan não tem cupom nosso."
         ]
       },
@@ -155638,7 +155641,7 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "28 de outubro de 2026",
     "publishedAtISO": "2026-10-28",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
     "description": "Cookies sem açúcar da Belive comparados por 100 g: rótulo, adoçantes, alérgenos, kits de 10, preço e o cupom Belive MAUAD, a partir da loja oficial.",
@@ -155755,8 +155758,8 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Quanto sai cada um",
         "paragraphs": [
-          "Na consulta de 22/11, cada pacote custava R$ 8,97 nos quatro sabores, no cartão. O kit traz 10 pacotes de um só sabor, com 4 cookies cada, e custa R$ 83,42 no cartão (de R$ 89,70), ou R$ 79,25 no Pix. Dá cerca de R$ 8,34 por pacote, contra R$ 8,97 do pacote avulso. Os kits de 10: [chocolate](https://belivebefree.com.br/produto/kit-10-cookies-de-chocolate-fit-sem-gluten-sem-acucar-sem-leite-belive/), [baunilha e chocolate](https://belivebefree.com.br/produto/kit-10-cookies-fit-baunilha-e-chocolate-sem-gluten-sem-acucar-sem-leite-belive/), [chocolate e avelã](https://belivebefree.com.br/produto/kit-10-cookies-de-chocolate-avela-sem-gluten-sem-acucar-sem-leite-belive/) e [castanhas e chocolate](https://belivebefree.com.br/produto/kit-10-cookies-sem-gluten-sem-acucar-sem-leite-castanhas-e-chocolate-belive/).",
-          "O cupom Belive MAUAD tira mais 10% do pacote e do kit. O site anuncia a campanha Black November, com \"até 30%\" em todo o site. Os preços podem mudar; confira o total no carrinho."
+          "Na consulta de 02/12, cada pacote custava R$ 8,97 nos quatro sabores, no cartão. O kit traz 10 pacotes de um só sabor, com 4 cookies cada, e custa R$ 83,42 no cartão (de R$ 89,70), ou R$ 79,25 no Pix. Dá cerca de R$ 8,34 por pacote, contra R$ 8,97 do pacote avulso. Os kits de 10: [chocolate](https://belivebefree.com.br/produto/kit-10-cookies-de-chocolate-fit-sem-gluten-sem-acucar-sem-leite-belive/), [baunilha e chocolate](https://belivebefree.com.br/produto/kit-10-cookies-fit-baunilha-e-chocolate-sem-gluten-sem-acucar-sem-leite-belive/), [chocolate e avelã](https://belivebefree.com.br/produto/kit-10-cookies-de-chocolate-avela-sem-gluten-sem-acucar-sem-leite-belive/) e [castanhas e chocolate](https://belivebefree.com.br/produto/kit-10-cookies-sem-gluten-sem-acucar-sem-leite-castanhas-e-chocolate-belive/).",
+          "O cupom Belive MAUAD tira mais 10% do pacote e do kit. Os preços podem mudar; confira o total no carrinho."
         ]
       },
       {
@@ -155917,10 +155920,10 @@ const reviewsChunk1: unknown[] = [
     },
     "publishedAt": "28 de outubro de 2026",
     "publishedAtISO": "2026-10-28",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": false,
-    "description": "Os oito sabores dos snacks proteicos e de arroz da Belive, com preço, rótulo, ingredientes e a conta por grama de proteína, em 22/11/2026.",
+    "description": "Os oito sabores dos snacks proteicos e de arroz da Belive, com preço, rótulo, ingredientes e a conta por grama de proteína.",
     "metaDescription": "Snack proteico ou de arroz da Belive, com o cupom MAUAD de 10% OFF: o proteico tem 10 g de proteína por pacote e o preço por grama.",
     "image": "/images/reviews/belive/snack-proteico-ou-snack-de-arroz-belive-capa-v2.webp",
     "imageAlt": "Montagem de duas fotos oficiais Belive: snack proteico em tigela amarela à esquerda e snack de arroz em tigela branca à direita.",
@@ -155968,7 +155971,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Os oito sabores e o preço",
         "paragraphs": [
-          "No cartão, na consulta de 22/11/2026, o proteico de 35 g sai a R$ 7,97 e o de arroz a R$ 5,19."
+          "No cartão, na consulta de 02/12/2026, o proteico de 35 g sai a R$ 7,97 e o de arroz a R$ 5,19."
         ],
         "comparisonTable": {
           "headers": [
@@ -156056,7 +156059,7 @@ const reviewsChunk1: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "No Pix, o proteico sai por R$ 7,57 e o de arroz por R$ 4,93. O [cupom MAUAD da Belive](/cupons/belive) tira mais 10% e soma com o desconto do Pix. A faixa do site anuncia \"Black November, até 30%\", então confira o preço antes de pagar.",
+          "No Pix, o proteico sai por R$ 7,57 e o de arroz por R$ 4,93. O [cupom MAUAD da Belive](/cupons/belive) tira mais 10% e soma com o desconto do Pix. Confira o preço no carrinho antes de pagar.",
           "A Belive também tem o Com Vitaminas e o GoodSoy, de 25 g."
         ],
         "image": {
@@ -156316,7 +156319,7 @@ const reviewsChunk1: unknown[] = [
           "Os preços abaixo são os de cartão no site da Belive."
         ],
         "comparisonTable": {
-          "caption": "Preço de cartão no site da Belive, conferido em 22/11",
+          "caption": "Preço de cartão no site da Belive, conferido em 02/12",
           "headers": [
             "Item",
             "Peso",
@@ -156371,8 +156374,7 @@ const reviewsChunk1: unknown[] = [
         },
         "postParagraphs": [
           "O morango tem o mesmo preço do brigadeiro, na unidade e no kit de 10. O [bolinho adulto Special de chocolate](https://belivebefree.com.br/produto/bolinho-de-chocolate-com-cobertura-sem-gluten-sem-acucar-sem-leite-belive/), com cobertura e 45 g, também custa R$ 6,97.",
-          "No Pix, a página mostra R$ 6,62 para a unidade de 45 g, R$ 61,58 para o kit de 10 e R$ 118,66 para o kit de 25. O cupom MAUAD dá mais 10% no site da Belive e soma com o desconto do Pix. O passo a passo está em [como usar o cupom da Belive](/reviews/cupom-belive-como-usar), e as condições do mês, na [página do cupom](/cupons/belive).",
-          "A loja anuncia \"Black November, até 30%\" na página inicial. Confira se o desconto vale para estes bolinhos antes de comprar."
+          "No Pix, a página mostra R$ 6,62 para a unidade de 45 g, R$ 61,58 para o kit de 10 e R$ 118,66 para o kit de 25. O cupom MAUAD dá mais 10% no site da Belive e soma com o desconto do Pix. O passo a passo está em [como usar o cupom da Belive](/reviews/cupom-belive-como-usar), e as condições do mês, na [página do cupom](/cupons/belive)."
         ],
         "image": {
           "src": "/images/reviews/belive/bolinho-kids-belive-fotos-2810.webp",
@@ -156414,7 +156416,7 @@ const reviewsChunk1: unknown[] = [
         ]
       }
     ],
-    "updatedAt": "2026-11-22"
+    "updatedAt": "2026-12-02"
   },
   {
     "id": 630,
@@ -203631,7 +203633,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "O cupom MAUAD dá 10% OFF em todo o site da Belive. Doces, snacks e pães sem glúten pelo rótulo, preço e frete por região: para quem compensa.",
     "publishedAt": "3 de novembro de 2026",
     "publishedAtISO": "2026-11-03",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/belive/belive-e-boa-capa-v2.webp",
@@ -203652,8 +203654,8 @@ const reviewsChunk1: unknown[] = [
           "As linhas, com o capítulo de cada uma abaixo:"
         ],
         "bullets": [
-          "**Doces sem açúcar:** brownies comuns e proteicos, pão de mel, bolinhos (inclusive os infantis), cookies e dois bolos inteiros.",
-          "**Panetone e chocotone:** dois panetones zero açúcar e os kits de 3, de época.",
+          "**Doces sem açúcar:** brownies comuns e proteicos, pão de mel, bolinhos (inclusive os infantis), cookies e bolos inteiros.",
+          "**Panetone e chocotone:** panetones zero açúcar de chocolate e de frutas, avulsos ou em kits de 2 e de 3, de época.",
           "**Salgadinhos e snacks:** o snack proteico, o snack de arroz, o salgadinho de milho de 25 g, os GoodSoy e os chips de batata-doce e de mandioca.",
           "**Pães:** pão de forma tradicional, multigrãos e de batata-doce, pãezinhos de batata, cebola, cenoura e brioche de coco, e bisnaguinha.",
           "**Combos e kits:** caixas de 10, combos de 4 pacotes de pão, kits de lanche escolar (como o [Kit Lanche Escolar de 25 bolinhos](https://belivebefree.com.br/produto/kit-lanche-escolar-bolinho-sem-gluten-belive/)) e os combos de doces, de 16 a 40 unidades, como o [Combo Doces 16](https://belivebefree.com.br/produto/combo-doces-sem-acucar-sem-gluten-sem-lactose-sem-leite-belive/) e o [Combo Doces Completão 30](https://belivebefree.com.br/produto/combo-doces-sem-acucar-sem-gluten-sem-lactose-sem-leite-completao-belive/)."
@@ -203727,10 +203729,10 @@ const reviewsChunk1: unknown[] = [
               "[Bolo de Chocolate, inteiro](https://belivebefree.com.br/produto/bolo-de-chocolate-sem-gluten-sem-acucar-sem-leite-sem-lactose-belive/)",
               "1 bolo",
               "R$ 31,90",
-              "—"
+              "sem kit"
             ]
           ],
-          "caption": "Preços do site na consulta de 22/11, sem o MAUAD e sem o desconto do Pix."
+          "caption": "Preços cheios de página na consulta de 02/12, sem ofertas relâmpago, sem o MAUAD e sem o desconto do Pix."
         },
         "postParagraphs": [
           "Pelos preços da tabela, o kit de 10 sai cerca de 7% mais barato por unidade que o avulso: no brownie de chocolate, 10 unidades avulsas somam R$ 69,70 e o kit custa R$ 64,82. Vale levar a caixa quando você já ia comprar essa quantidade.",
@@ -203749,9 +203751,23 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
+        "heading": "Bolos inteiros sem açúcar",
+        "paragraphs": [
+          "A Belive não vende misturas em pó para bolo: a linha de bolos tamanho família é de bolo pronto para fatiar, declarado sem glúten, sem leite, sem lactose e zero açúcar. As opções do catálogo são o [Bolo de Chocolate](https://belivebefree.com.br/produto/bolo-de-chocolate-sem-gluten-sem-acucar-sem-leite-sem-lactose-belive/), com preço de tabela de R$ 31,90, e o [Bolo de Cenoura com Cobertura de Chocolate](https://belivebefree.com.br/produto/bolo-de-cenoura-com-cobertura-de-chocolate-sem-gluten-sem-acucar-sem-leite-belive/), de 290 g e preço de tabela de R$ 34,90.",
+          "No Bolo de Chocolate, a massa combina farinha de arroz, amido modificado, farinha integral de soja, farinha de quinoa e fécula de mandioca, com gotas sabor chocolate amargo, cacau em pó, polidextrose e edulcorantes maltitol e glicosídeos de esteviol, além de sorbitol e glicerol. Na porção de 60 g (duas fatias), a tabela nutricional informa 182 kcal, 24 g de carboidratos, 0 g de açúcares totais e adicionados, 3,3 g de proteínas, 4,5 g de gorduras saturadas e 3,5 g de fibras. A embalagem traz a lupa frontal de alto em gordura saturada, e a lista de alérgenos marca ovo e derivados de soja."
+        ]
+      },
+      {
+        "heading": "Combos e kits de doces: quando compensam",
+        "paragraphs": [
+          "Enquanto as caixas de 10 unidades repetem um único sabor com cerca de 7% de desconto sobre o avulso, os combos mistos reúnem vários doces sem açúcar num pacote só. O [Combo Doces 16](https://belivebefree.com.br/produto/combo-doces-sem-acucar-sem-gluten-sem-lactose-sem-leite-belive/) custa R$ 104,90 (R$ 6,56 por item) e junta pão de mel, brownies de chocolate e de nozes, bolinhos fit e cookies; com o MAUAD e o Pix em sequência, cai para R$ 89,69, ou R$ 5,61 por unidade.",
+          "Para quem divide em casa ou quer testar quase toda a vitrine doce, o [Combo Doces Completão 30](https://belivebefree.com.br/produto/combo-doces-sem-acucar-sem-gluten-sem-lactose-sem-leite-completao-belive/) custa R$ 179,90 (R$ 6,00 por unidade), distribuídos entre pão de mel, quatro sabores de brownie, seis sabores de bolinho fit, três de bolinho com cobertura e dois de cookie. Com o código e o Pix, sai por R$ 153,81 (R$ 5,13 por item) e, pelo valor bruto acima de R$ 170, já alcança sozinho o piso de frete grátis em SP, MG, RJ, DF e GO. Quem prefere misturar doces, salgadinhos e pães encontra também o [Combo Experimentação Completão](https://belivebefree.com.br/produto/combo-experimentacao-completao-produtos-sem-gluten-sem-lactose-sem-leite-belive-e-goodsoy/), por R$ 217,90."
+        ]
+      },
+      {
         "heading": "Panetone e chocotone sem glúten",
         "paragraphs": [
-          "O panetone da Belive é de época e vem em dois sabores: chocolate, com recheio de brownie, gotas de chocolate 42% cacau e cobertura sabor chocolate; e frutas cristalizadas, com uva-passa e amêndoas laminadas. Os dois são declarados sem glúten, sem leite e sem lactose, com zero de açúcares adicionados e adoçados com maltitol e glicosídeos de esteviol. O de frutas tem 1,5 g de açúcares totais por 100 g. A frase “zero risco de contaminação cruzada” é uma declaração da fabricante na página desse sabor. Há kits de três unidades, iguais ou mistos. A comparação completa está em [panetone Belive é bom?](/reviews/panetone-belive-e-bom)."
+          "O panetone da Belive é de época e vem nos sabores de chocolate, com recheio de brownie, gotas de chocolate 42% cacau e cobertura sabor chocolate, e de frutas cristalizadas, com uva-passa e amêndoas laminadas. Os dois são declarados sem glúten, sem leite e sem lactose, com zero de açúcares adicionados e adoçados com maltitol e glicosídeos de esteviol. O de frutas tem 1,5 g de açúcares totais por 100 g. A frase “zero risco de contaminação cruzada” é uma declaração da fabricante na página desse sabor. Há kits de duas e de três unidades, iguais ou mistos. A comparação completa está em [panetone Belive é bom?](/reviews/panetone-belive-e-bom)."
         ],
         "comparisonTable": {
           "headers": [
@@ -203768,16 +203784,28 @@ const reviewsChunk1: unknown[] = [
               "R$ 59,90"
             ],
             [
+              "[Kit 1 Panetone de Frutas + 1 Chocotone](https://belivebefree.com.br/produto/kit-1-panetone-frutas-1-chocotone-sem-gluten-zero-acucar-sem-leite-belive/)",
+              "R$ 114,22"
+            ],
+            [
+              "[Kit 2 Chocotones](https://belivebefree.com.br/produto/kit-2-chocotones-sem-gluten-zero-acucar-zero-lactose-belive/)",
+              "R$ 114,22"
+            ],
+            [
+              "[Kit 2 Panetones de Frutas](https://belivebefree.com.br/produto/kit-2-panetones-sem-gluten-zero-acucar-sem-leite-frutas-cristalizadas-belive/)",
+              "R$ 114,22"
+            ],
+            [
               "[Kit 3 Chocotones](https://belivebefree.com.br/produto/oferta-especial-kit-3-chocotones-sem-gluten-sem-acucar-sem-leite-belive/)",
-              "R$ 175,90"
+              "R$ 165,50"
             ],
             [
               "[Kit 1 Panetone de Frutas + 2 Chocotones](https://belivebefree.com.br/produto/kit-panetone-chocotones-sem-gluten-zero-acucar-belive/)",
-              "R$ 175,90"
+              "R$ 165,50"
             ],
             [
               "[Kit 3 Panetones de Frutas](https://belivebefree.com.br/produto/oferta-especial-kit-3-panetones-sem-gluten-zero-acucar-frutas-belive/)",
-              "R$ 175,90"
+              "R$ 165,50"
             ]
           ]
         },
@@ -203789,7 +203817,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Salgadinhos e snacks",
         "paragraphs": [
           "O salgadinho da Belive se escolhe pela proteína e pelo tamanho do pacote, não pelas calorias: as cinco linhas ficam entre 100 kcal e 139 kcal por pacote nas que declaram o número. O snack proteico de 35 g traz 10 g de proteína, e ela é isolada de soja, não whey. O snack de arroz, do mesmo tamanho, tem 3 g de proteína e, em média, menos sódio; o sódio é o que mais separa as duas linhas depois da proteína, de 180 mg a 310 mg no proteico contra 87 mg a 209 mg no de arroz.",
-          "As outras três linhas são de lanche pequeno. O salgadinho de milho de 25 g é o da lancheira: a página o declara assado, 100% vegetal e com 9 vitaminas e minerais. O GoodSoy, também de 25 g, é a bolinha de soja da marca irmã, que a página declara com 100 kcal por pacote. Os chips de batata-doce e de mandioca, de 50 g, são fatias crocantes com temperos da BR Spices (sal rosa, chimichurri, lemon pepper, barbecue, sweet chilli), feitos em Minas Gerais."
+          "Nos pacotes pequenos de 25 g, há duas propostas pelo mesmo preço avulso (R$ 3,97). O salgadinho de milho é voltado à lancheira, assado, 100% vegetal e enriquecido com 9 vitaminas e minerais, em sabores como Queijo, Presunto, Requeijão, Queijo Nacho e Legumes (com combo de 30 unidades a R$ 131,90 e kit escolar a R$ 109,90). Já o GoodSoy, da marca irmã fabricada no mesmo grupo, é uma bolinha assada de soja e arroz que declara 100 kcal por pacote e traz derivados de soja nos alérgenos, em sabores como Queijo, Peito de Peru, Requeijão, Bacon, Ervas Finas e Churrasco (combo de 20 por R$ 74,90, ou R$ 3,75 cada). Acima deles, os chips de batata-doce e de mandioca de 50 g usam temperos da BR Spices (sal rosa, lemon pepper, barbecue, sweet chilli), feitos em Minas Gerais."
         ],
         "comparisonTable": {
           "headers": [
@@ -203800,31 +203828,31 @@ const reviewsChunk1: unknown[] = [
           ],
           "rows": [
             [
-              "[Snack Proteico, 4 sabores](https://belivebefree.com.br/produto/snack-proteico-sabor-queijo-salgadinho-sem-gluten-sem-leite-zero-lactose-belive-35g/)",
+              "[Snack Proteico](https://belivebefree.com.br/produto/snack-proteico-sabor-queijo-salgadinho-sem-gluten-sem-leite-zero-lactose-belive-35g/)",
               "35 g",
               "R$ 7,97",
               "[16 por R$ 119,90](https://belivebefree.com.br/produto/combo-snacks-proteicos-salgadinhos-sem-gluten-sem-leite-zero-lactose-belive-35g-16-unid/)"
             ],
             [
-              "[Snack de Arroz, 4 sabores](https://belivebefree.com.br/produto/salgadinho-de-queijo-sem-gluten-sem-leite-snack-de-arroz-belive/)",
+              "[Snack de Arroz](https://belivebefree.com.br/produto/salgadinho-de-queijo-sem-gluten-sem-leite-snack-de-arroz-belive/)",
               "35 g",
               "R$ 5,19",
               "[20 por R$ 95,90](https://belivebefree.com.br/produto/combo-salgadinhos-sem-gluten-sem-leite-snacks-de-arroz-belive/)"
             ],
             [
-              "[Salgadinho de milho com vitaminas, 4 sabores](https://belivebefree.com.br/produto/salgadinho-de-queijo-sem-gluten-sem-leite-com-vitaminas-belive-25g/)",
+              "[Salgadinho de milho com vitaminas](https://belivebefree.com.br/produto/salgadinho-de-queijo-sem-gluten-sem-leite-com-vitaminas-belive-25g/)",
               "25 g",
               "R$ 3,97",
               "[30 por R$ 131,90](https://belivebefree.com.br/produto/combo-salgadinhos-sem-gluten-sem-lactose-sem-leite-belive-30-unid/)"
             ],
             [
-              "[GoodSoy, 7 sabores](https://belivebefree.com.br/produto/goodsoy-snacks-salgadinho-de-queijo-sem-gluten-sem-leite-sem-lactose/)",
+              "[GoodSoy](https://belivebefree.com.br/produto/goodsoy-snacks-salgadinho-de-queijo-sem-gluten-sem-leite-sem-lactose/)",
               "25 g",
               "R$ 3,97",
               "[20 por R$ 74,90](https://belivebefree.com.br/produto/combo-salgadinhos-sem-gluten-snacks-goodsoy/)"
             ],
             [
-              "[Chips de batata-doce e de mandioca, 5 sabores](https://belivebefree.com.br/produto/chips-de-batata-doce-sem-gluten-belive-temperados-com-sal-rosa-do-himalaia/)",
+              "[Chips de batata-doce e de mandioca](https://belivebefree.com.br/produto/chips-de-batata-doce-sem-gluten-belive-temperados-com-sal-rosa-do-himalaia/)",
               "50 g",
               "R$ 7,97",
               "[18 por R$ 131,90](https://belivebefree.com.br/produto/combo-chips-de-batata-doce-e-mandioca-sem-gluten-com-temperos-naturais-belive/)"
@@ -203924,7 +203952,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Quanto custa com o código, e onde comprar",
         "paragraphs": [
           "Com o código da Belive, todo o site sai 10% mais barato, em todas as formas de pagamento, na primeira compra e nas seguintes, e o desconto soma com as promoções da loja e com os 5% do Pix. No teste do cupom, um carrinho com quatro combos em oferta, de R$ 576,82, caiu para R$ 519,14 com o código e para R$ 493,18 no Pix. O código vai no campo \"Código do cupom\" do carrinho, com o botão \"Aplicar cupom\"; a página do [cupom Belive](/cupons/belive) tem o passo a passo e as regras.",
-          "O frete grátis muda por região: acima de R$ 170 em SP, MG, RJ, DF e GO, acima de R$ 250 no Sul e acima de R$ 300 nos demais estados. Abaixo disso, o frete é calculado no checkout. O frete grátis considera o subtotal antes do código. Compare o custo do frete com o de acrescentar produtos que você realmente vai consumir.",
+          "O frete grátis muda por região: acima de R$ 170 em SP, MG, RJ, DF e GO, acima de R$ 250 no Sul e acima de R$ 300 nos demais estados. Abaixo disso, o frete é calculado no checkout. O frete grátis considera o subtotal antes do código: no nosso teste, três panetones de R$ 179,70 caíram para R$ 161,73 com o MAUAD e mantiveram o frete grátis em São Paulo. Compare o custo do frete com o de acrescentar produtos que você realmente vai consumir.",
           "A Belive também vende no [Mercado Livre](https://meli.la/2xDjP2k), onde o código não vale e o preço é o do anúncio. Compare a mesma quantidade e os mesmos produtos, incluindo frete. No site oficial, aplique o código e a condição de pagamento escolhida antes de comparar o total."
         ]
       },
@@ -204369,7 +204397,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "O cupom Belive MAUAD dá 10% OFF no panetone. Chocolate e frutas pelo rótulo: ingredientes, tabela nutricional, o que é o chocotone e o preço dos kits.",
     "publishedAt": "4 de novembro de 2026",
     "publishedAtISO": "2026-11-04",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/belive/panetone-belive-e-bom-capa-v2.webp",
@@ -204380,13 +204408,13 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "É bom, sim: pelo rótulo, os dois panetones da Belive são sem glúten, sem leite de vaca e sem açúcar adicionado, opção para quem evita esses ingredientes na ceia e quer tabela clara. O chocotone é o de chocolate nos kits. Compare abaixo carboidratos e gorduras com o nutricionista; o cupom Belive MAUAD dá 10% OFF."
+          "É bom, sim: pelo rótulo, os dois panetones da Belive são sem glúten, sem leite de vaca e sem açúcar adicionado, opção para quem evita esses ingredientes na ceia e quer tabela clara. O chocotone é o de chocolate em parte dos kits. Compare abaixo carboidratos e gorduras com o nutricionista; o cupom Belive MAUAD dá 10% OFF."
         ]
       },
       {
         "heading": "O que a Belive vende em panetone, e o que é o chocotone",
         "paragraphs": [
-          "São dois panetones e três kits, e nada mais: não existe chocotone avulso. O panetone de chocolate tem recheio de brownie, gotas de chocolate 42% cacau e cobertura sabor chocolate; o de frutas cristalizadas leva uva-passa e amêndoas laminadas. Os dois vêm em caixa de 420 g. Nos kits de 3, a loja chama o de chocolate de \"chocotone\": [Kit 3 Chocotones](https://belivebefree.com.br/produto/oferta-especial-kit-3-chocotones-sem-gluten-sem-acucar-sem-leite-belive/), [Kit 1 Panetone Frutas + 2 Chocotones](https://belivebefree.com.br/produto/kit-panetone-chocotones-sem-gluten-zero-acucar-belive/) e [Kit 3 Panetones Frutas](https://belivebefree.com.br/produto/oferta-especial-kit-3-panetones-sem-gluten-zero-acucar-frutas-belive/). Quem procura \"chocotone Belive\" está procurando o panetone de chocolate, e a página dele é a mesma.",
+          "A linha parte dos panetones avulsos de chocolate e de frutas cristalizadas, ambos em caixa de 420 g: não existe chocotone avulso. O panetone de chocolate tem recheio de brownie, gotas de chocolate 42% cacau e cobertura sabor chocolate; o de frutas cristalizadas leva uva-passa e amêndoas laminadas. Nos kits da loja, o sabor de chocolate aparece como \"chocotone\" em parte dos nomes: [Kit 2 Chocotones](https://belivebefree.com.br/produto/kit-2-chocotones-sem-gluten-zero-acucar-zero-lactose-belive/), [Kit 1 Panetone Frutas + 1 Chocotone](https://belivebefree.com.br/produto/kit-1-panetone-frutas-1-chocotone-sem-gluten-zero-acucar-sem-leite-belive/), [Kit 2 Panetones Frutas](https://belivebefree.com.br/produto/kit-2-panetones-sem-gluten-zero-acucar-sem-leite-frutas-cristalizadas-belive/), [Kit 3 Chocotones](https://belivebefree.com.br/produto/oferta-especial-kit-3-chocotones-sem-gluten-sem-acucar-sem-leite-belive/), [Kit 1 Panetone Frutas + 2 Chocotones](https://belivebefree.com.br/produto/kit-panetone-chocotones-sem-gluten-zero-acucar-belive/) e [Kit 3 Panetones Frutas](https://belivebefree.com.br/produto/oferta-especial-kit-3-panetones-sem-gluten-zero-acucar-frutas-belive/). Quem procura \"chocotone Belive\" está procurando o panetone de chocolate, e a página dele é a mesma.",
           "Para servir, a marca sugere aquecer a fatia no micro-ondas ou na frigideira."
         ]
       },
@@ -204471,7 +204499,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Os kits: quanto custa cada panetone",
         "paragraphs": [
-          "O kit de três sai um pouco mais barato que três avulsos: R$ 175,90 contra R$ 179,70, uma diferença de R$ 3,80. O misto traz os dois sabores. A vantagem de frete depende do subtotal e da região."
+          "Nos preços da temporada, os kits de 2 e de 3 reduzem o valor por caixa sobre o avulso: o kit de 2 sai a R$ 114,22 (R$ 57,11 por panetone) e o de 3 sai a R$ 165,50 (R$ 55,17 por panetone, ou R$ 14,20 a menos que três avulsos de R$ 59,90, que somam R$ 179,70). Os kits mistos trazem os dois sabores."
         ],
         "comparisonTable": {
           "headers": [
@@ -204483,40 +204511,55 @@ const reviewsChunk1: unknown[] = [
             [
               "[Panetone Zero Açúcar de Chocolate](https://belivebefree.com.br/produto/panetone-sem-gluten-zero-acucar-zero-lactose-chocolate-belive/)",
               "1, de 420 g",
-              "R$ 59,90"
+              "R$ 59,90 (de R$ 64,90)"
             ],
             [
               "[Panetone Zero Açúcar de Frutas Cristalizadas](https://belivebefree.com.br/produto/panetone-zero-acucar-sem-gluten-zero-lactose-frutas-cristalizadas-belive/)",
               "1, de 420 g",
-              "R$ 59,90"
+              "R$ 59,90 (de R$ 64,90)"
+            ],
+            [
+              "[Kit 2 Chocotones](https://belivebefree.com.br/produto/kit-2-chocotones-sem-gluten-zero-acucar-zero-lactose-belive/)",
+              "2 de chocolate",
+              "R$ 114,22 (de R$ 129,80)"
+            ],
+            [
+              "[Kit 1 Panetone de Frutas + 1 Chocotone](https://belivebefree.com.br/produto/kit-1-panetone-frutas-1-chocotone-sem-gluten-zero-acucar-sem-leite-belive/)",
+              "1 de frutas e 1 de chocolate",
+              "R$ 114,22 (de R$ 129,80)"
+            ],
+            [
+              "[Kit 2 Panetones de Frutas](https://belivebefree.com.br/produto/kit-2-panetones-sem-gluten-zero-acucar-sem-leite-frutas-cristalizadas-belive/)",
+              "2 de frutas",
+              "R$ 114,22 (de R$ 129,80)"
             ],
             [
               "[Kit 3 Chocotones](https://belivebefree.com.br/produto/oferta-especial-kit-3-chocotones-sem-gluten-sem-acucar-sem-leite-belive/)",
               "3 de chocolate",
-              "R$ 175,90"
+              "R$ 165,50 (de R$ 194,70)"
             ],
             [
               "[Kit 1 Panetone de Frutas + 2 Chocotones](https://belivebefree.com.br/produto/kit-panetone-chocotones-sem-gluten-zero-acucar-belive/)",
               "1 de frutas e 2 de chocolate",
-              "R$ 175,90"
+              "R$ 165,50 (de R$ 194,70)"
             ],
             [
               "[Kit 3 Panetones de Frutas](https://belivebefree.com.br/produto/oferta-especial-kit-3-panetones-sem-gluten-zero-acucar-frutas-belive/)",
               "3 de frutas",
-              "R$ 175,90"
+              "R$ 165,50 (de R$ 194,70)"
             ]
           ],
-          "caption": "Preço da página de cada produto na consulta de 22/11, sem o cupom. O preço riscado era R$ 64,90 nos panetones avulsos e R$ 194,70 nos kits."
+          "caption": "Preço da página de cada produto na consulta de 02/12, sem o cupom e sem o Pix."
         },
         "postParagraphs": [
-          "Para um panetone só, compre o avulso, a R$ 59,90. O kit faz sentido para quem quer três unidades: por panetone, sai a R$ 58,63, e o misto leva um de frutas e dois de chocolate."
+          "Para um panetone só, compre o avulso, a R$ 59,90. Para duas unidades, o kit de 2 sai a R$ 57,11 por caixa; para três, o kit de 3 baixa para R$ 55,17 por unidade, e os mistos permitem combinar frutas e chocolate."
         ]
       },
       {
         "heading": "Quanto custa com o código, e o frete",
         "paragraphs": [
-          "Com o cupom Belive MAUAD, o panetone sai 10% mais barato, em todas as formas de pagamento. O desconto soma com o do Pix: são dois descontos em sequência, 10% e depois 5% sobre o que sobrou, o que dá 14,5% sobre o valor dos produtos. O código vai no campo \"Código do cupom\" do carrinho, e a página do [cupom Belive](/cupons/belive) tem o passo a passo e as regras.",
-          "O frete grátis muda por região: acima de R$ 170 em SP, MG, RJ, DF e GO, acima de R$ 250 no Sul e acima de R$ 300 nos demais estados. O frete grátis considera o subtotal antes do código. O mínimo conta antes do cupom: no nosso teste, o Kit 3 Panetones (R$ 175,90) foi a R$ 158,31 com o MAUAD e o frete econômico seguiu grátis na faixa dos cinco estados. No Sul e no resto do país, o kit sozinho não chega ao mínimo, e o carrinho pede mais itens. Compare o frete com o custo de itens extras antes de aumentar o pedido. Os doces, os pães e os salgadinhos estão no guia [Belive é boa?](/reviews/belive-e-boa)."
+          "Com o cupom Belive MAUAD, o panetone sai 10% mais barato, em todas as formas de pagamento. O desconto soma com o do Pix: são dois descontos em sequência, 10% e depois 5% sobre o que sobrou, o que dá 14,5% sobre o valor dos produtos. No teste de 02/12, o Kit 1 Panetone de Frutas + 2 Chocotones caiu de R$ 165,50 para R$ 148,95 com o MAUAD e para R$ 141,50 no Pix. O código vai no campo \"Código do cupom\" do carrinho, e a página do [cupom Belive](/cupons/belive) tem o passo a passo e as regras.",
+          "O frete grátis muda por região: acima de R$ 170 em SP, MG, RJ, DF e GO, acima de R$ 250 no Sul e acima de R$ 300 nos demais estados. O mínimo conta antes do cupom: no nosso teste, três panetones avulsos somaram R$ 179,70, caíram para R$ 161,73 com o MAUAD e mantiveram o frete grátis em São Paulo. Já o kit de 3 sozinho fica um pouco abaixo do mínimo do frete grátis desses cinco estados, e incluir um item pequeno completa o pedido. No Sul e no resto do país, o kit também pede mais itens para chegar ao mínimo: compare o frete cobrado com o custo de itens extras antes de aumentar a sacola. Os doces, os pães e os salgadinhos estão no guia [Belive é boa?](/reviews/belive-e-boa)."
         ]
       },
       {
@@ -204528,19 +204571,19 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Qual levar: chocolate ou frutas",
         "paragraphs": [
-          "Pelos números da tabela, quem escolhe pela gordura saturada fica no de frutas, porque ele tem pouco mais da metade da do de chocolate com quase a mesma quantidade de carboidrato; quem escolhe pela sobremesa fica no de chocolate, porque é o recheado. Para quem conta carboidrato, nenhum dos dois é a resposta sozinho: são 42 g a 43 g por 100 g, e a conta é com o nutricionista. Se você quer três unidades e os dois sabores, há o kit misto."
+          "Pelos números da tabela, quem escolhe pela gordura saturada fica no de frutas, porque ele tem pouco mais da metade da do de chocolate com quase a mesma quantidade de carboidrato; quem escolhe pela sobremesa fica no de chocolate, porque é o recheado. Para quem conta carboidrato, nenhum dos dois é a resposta sozinho: são 42 g a 43 g por 100 g, e a conta é com o nutricionista. Se você quer os dois sabores, há kits mistos com duas ou três unidades."
         ],
-        "emphasis": "Para quem quer três panetones, o kit com um de frutas e dois de chocolate reúne os dois sabores e sai um pouco mais barato por unidade que os avulsos."
+        "emphasis": "Para quem quer três panetones, o kit com um de frutas e dois de chocolate reúne os dois sabores e reduz o preço por unidade em relação aos avulsos."
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
           "O panetone Belive é bom? É bom, sim: pelo rótulo, os dois sabores são sem glúten, sem leite de vaca e sem açúcar adicionado, com ingredientes e tabela nutricional publicados na página; compare os números por 100 g na tabela acima.",
-          "O chocotone da Belive é o de chocolate? É: \"chocotone\" é o nome que a loja dá ao panetone de chocolate nos kits de 3, e não existe chocotone avulso.",
+          "O chocotone da Belive é o de chocolate? É: \"chocotone\" é o nome que a loja usa para o panetone de chocolate em parte dos kits, e não existe chocotone avulso.",
           "A Belive tem panetone sem açúcar? Tem, nos dois sabores: zero açúcar adicionado, adoçados com maltitol e glicosídeos de esteviol; o de frutas tem o açúcar da própria fruta, como mostra o capítulo dele.",
           "O panetone Belive tem leite ou glúten? O rótulo diz \"não contém glúten\" e a marca declara os dois sem leite e sem lactose; os dois levam leite de coco em pó e trazem amêndoas, ovo e soja na lista de alérgenos.",
           "O panetone Belive é saudável? O rótulo não responde isso: ele mostra calorias, carboidratos, açúcares e gordura de cada sabor, e a conta para o seu caso é com o nutricionista ou o médico.",
-          "Onde comprar o panetone Belive? No site oficial, avulso ou em kit de 3, com o cupom Belive MAUAD de 10%; o frete grátis muda por região, como mostra o capítulo do preço."
+          "Onde comprar o panetone Belive? No site oficial, avulso ou em kits de 2 e de 3 unidades, com o cupom Belive MAUAD de 10%; o frete grátis muda por região, como mostra o capítulo do preço."
         ]
       }
     ],
@@ -244932,7 +244975,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "MAUAD dá 10% OFF em todo o site da Belive na primeira compra. O mesmo código vale para quem já comprou e soma com as ofertas e com os 5% do Pix.",
     "publishedAt": "12 de novembro de 2026",
     "publishedAtISO": "2026-11-12",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/belive/cupom-belive-primeira-compra-capa-v2.webp",
@@ -245000,7 +245043,7 @@ const reviewsChunk1: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Abaixo desses valores, o frete é calculado no checkout. O mínimo conta o valor do carrinho antes do cupom: aplicar o MAUAD não tira o frete grátis que o pedido já tinha. A compra é pelo site oficial: a Belive não tem aplicativo, e o código não vale no Mercado Livre.",
+          "Abaixo desses valores, o frete é calculado no checkout. O mínimo conta o valor do carrinho antes do cupom: no teste de 02/12/2026, três panetones de R$ 179,70 caíram para R$ 161,73 com o MAUAD e mantiveram o frete grátis em São Paulo. A compra é pelo site oficial: a Belive não tem aplicativo, e o código não vale no Mercado Livre.",
           "Pedido perto do valor da sua região? Aplique o código, informe o CEP e confira no resumo se há cobrança de frete."
         ]
       },

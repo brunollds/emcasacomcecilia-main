@@ -1,0 +1,109 @@
+# Leituras consolidadas do reforco v1.2 - Belive (02/12/2026)
+
+Data da coleta: 2026-12-02 (10:05-11:15 BRT)
+Parceiro: Belive (slug: belive | codigo: MAUAD | 10% OFF + 5% no Pix | https://belivebefree.com.br/)
+Empresa: NHD Foods Industria, Comercio, Importacao e Exportacao Ltda. (CNPJ filial rodape 21.541.988/0002-57; matriz 21.541.988/0001-76; Uberaba/MG)
+Regra de seguranca cumprida: link meli.la/2xDjP2k jamais aberto; zero dados pessoais; nenhum pedido finalizado; carrinho WooCommerce esvaziado para 0 itens ao final.
+
+======================================================================
+1. GOOGLE SEARCH CONSOLE (sc-domain:emcasacomcecilia.com, 02/12/2026)
+======================================================================
+- Recorte cluster completo (regex Pagina: belive|doces-sem-acucar-para-diabeticos|salgadinho-proteico-qual-escolher|alternativas-a-bendu):
+  * Ultimos 28 dias: 15 cliques | 1.491 impressoes | CTR 1,0% | posicao media 6,5 (18 paginas com imp > 0)
+  * Ultimos 3 meses: 15 cliques | 1.806 impressoes | CTR 0,8% | posicao media 6,5 (18 paginas com imp > 0)
+- Paginas (28d | 3m):
+  1. /reviews/panetone-belive-e-bom -> 28d: 5 cliques, 400 imp, 1,2%, pos 6,7 | 3m: 5 cliques, 400 imp, pos 6,7
+  2. /reviews/belive-e-boa -> 28d: 3 cliques, 140 imp, 2,1%, pos 6,5 | 3m: 3 cliques, 140 imp, pos 6,5
+  3. /cupons/belive -> 28d: 2 cliques, 244 imp, 0,8%, pos 5,2 | 3m: 2 cliques, 337 imp, pos 4,9
+  4. /reviews/cupom-belive-primeira-compra -> 28d: 2 cliques, 149 imp, 1,3%, pos 5,3 | 3m: 2 cliques, 149 imp, pos 5,3
+  5. /reviews/salgadinho-proteico-qual-escolher -> 28d: 2 cliques, 30 imp, 6,7%, pos 4,6 | 3m: 2 cliques, 30 imp, pos 4,6
+  6. /reviews/belive-reclame-aqui-nota-reputacao -> 28d: 1 clique, 93 imp, 1,1%, pos 7,2 | 3m: 1 clique, 135 imp, pos 6,6
+  7. /reviews/cupom-belive-como-usar -> 28d: 0 cliques, 92 imp, pos 8,0 | 3m: 173 imp, pos 7,7
+  8. /reviews/belive-e-confiavel -> 28d: 0 cliques, 77 imp, pos 7,2 | 3m: 129 imp, pos 7,7
+  9. /reviews/black-friday-belive -> 28d: 0 cliques, 48 imp, pos 6,2 | 3m: 52 imp, pos 6,2
+  10. /reviews/pao-de-mel-sem-acucar-belive -> 28d: 0 cliques, 38 imp, pos 8,3 | 3m: 56 imp, pos 8,0
+  11. /reviews/brownie-sem-acucar-belive -> 28d: 0 cliques, 37 imp, pos 8,9 | 3m: 43 imp, pos 8,7
+  12. /reviews/alternativas-a-bendu -> 28d: 0 cliques, 30 imp, pos 6,4 | 3m: 30 imp, pos 6,4
+  13. /reviews/bolinho-sem-acucar-belive-ou-suavipan -> 28d: 0 cliques, 27 imp, pos 6,1 | 3m: 31 imp, pos 6,2
+  14. /reviews/bolinho-kids-belive-lancheira -> 28d: 0 cliques, 24 imp, pos 7,2 | 3m: 27 imp, pos 7,4
+  15. /reviews/doces-sem-acucar-para-diabeticos -> 28d: 0 cliques, 18 imp, pos 6,3 | 3m: 27 imp, pos 7,3
+  16. /reviews/snack-proteico-ou-snack-de-arroz-belive -> 28d: 0 cliques, 18 imp, pos 7,4 | 3m: 19 imp, pos 7,5
+  17. /reviews/cookies-sem-acucar-belive -> 28d: 0 cliques, 18 imp, pos 8,8 | 3m: 18 imp, pos 8,8
+  18. /reviews/loja/belive -> 28d: 0 cliques, 8 imp, pos 11,6 | 3m: 10 imp, pos 10,6
+- Recorte isolado Pagina contem belive (15 paginas exclusivas, 28d): 13 cliques | 1.413 impressoes | CTR 0,9% | pos 6,6.
+- Marca vs Nao-Marca e grafia belive vs believe (28d sobre Pagina contem belive):
+  * Consulta regex beliv|nhd|mauad: 167 imp visiveis (nhd e mauad = 0 imp; cupom belive 113, cupom belive primeira compra 22, produtos belive sao saudaveis 5, panetone belive sem gluten 4, chocotone belive sem gluten 4, panettone belive 3, etc.).
+  * Consulta contem believe (com e): 31 imp (cupom believe 27 imp na pos 4,6; panetone believe 4 imp na pos 11,0).
+- Comparativo 7d vs 7d anteriores (cluster): 6 cliques (vs 3) | 434 imp (vs 410) | pos 6,5 (vs 6,7). Destaque sazonal: /reviews/panetone-belive-e-bom subiu de 0 para 4 cliques e de 114 para 168 imp (+54 imp).
+- Busca por cupom (Consulta regex cupom.*beliv|beliv.*cupom|desconto.*beliv|codigo.*beliv|mauad, 28d):
+  * Propriedade agregada: 0 cliques | 87 imp | pos 3,9 (cupom belive: 75 imp pos 4,2; cupom belive primeira compra: 12 imp pos 1,8; 0 imp para mauad, sem colisao com toda-up ou letseatit).
+  * Tres URLs aparecem na aba Paginas (agregacao por URL no GSC): /cupons/belive (59 imp, pos 4,4), /reviews/cupom-belive-primeira-compra (51 imp, pos 5,3) e /reviews/cupom-belive-como-usar (25 imp, pos 9,6).
+- Inspecao individual no Google: 18/18 URLs indexadas (O URL esta no Google).
+
+======================================================================
+2. BING WEBMASTER TOOLS (https://emcasacomcecilia.com/, 02/12/2026)
+======================================================================
+- Search Performance (30 D: 01/11 a 30/11/2026):
+  * Keywords do cluster: cupom belive (4 imp, 1 clique, CTR 25%, pos 4,25); panetone belive sem glute ingredientes (1 imp, 0 cliques, pos 7,00).
+  * Paginas do cluster: /cupons/belive (1 imp, 1 clique, CTR 100%, pos 3,00).
+- Search Performance (7 D: 24/11 a 30/11/2026): cupom belive (2 imp, 0 cliques, pos 2,00); 0 URLs do cluster no CSV de paginas 7 D.
+- AI Performance / Copilot Citations (30 D e 3 M ate 30/11/2026):
+  * /reviews/doces-sem-acucar-para-diabeticos: 7 citacoes em 30 D e 7 citacoes em 3 M (0 grounding queries detalhadas no drilldown da pagina e nos CSVs gerais).
+  * Demais 17 URLs do cluster: 0 citacoes em 30 D e 3 M.
+- Inspecao individual no Bing (18 URLs):
+  * 17/18 Indexed successfully (incluindo /cupons/belive rastreada em 02 Dec 2026 00:14, /reviews/belive-e-boa em 23 Nov, /reviews/cookies-sem-acucar-belive em 24 Nov, /reviews/pao-de-mel-sem-acucar-belive em 23 Nov, /reviews/snack-proteico-ou-snack-de-arroz-belive em 22 Nov, /reviews/doces-sem-acucar-para-diabeticos em 18 Nov, /reviews/panetone-belive-e-bom em 04 Nov).
+  * 1/18 pendente: /reviews/cupom-belive-primeira-compra em Discovered but not crawled (Discovered on 12 Nov 2026, CrawledDate: null).
+
+======================================================================
+3. AUTOCOMPLETAR, TRENDS, SERP, SUAVIPAN E META ADS (02/12/2026)
+======================================================================
+- Google Autocomplete (pt-BR, BR, 25 sementes em 4 baterias):
+  * Marca/cupom/reputacao: belive -> belive salgadinho, belive sem gluten, belive brownie, belive bolinho, belive protein, belive protein brownie, belive cookies; belive be free -> cnpj, cupom belive be free, reclame aqui; believe sem gluten -> pao, paes sem gluten, bolo sem gluten, bisnaguinha sem gluten, panetone sem gluten, pao de batata sem gluten; cupom belive -> cupom believe, cupom belive be free, belive cupom primeira compra; belive e -> confiavel, saudavel, bom, vegano, seguro para aplv, panetone belive e bom; nhd foods -> cnpj, uberaba mg, belive, produtos.
+  * Sazonal/paes/restricoes: panetone belive -> sem gluten, zero, chocolate, zero lactose, 2026, tabela nutricional, ingredientes, e bom; chocotone belive -> zero, zero acucar, tabela nutricional, e bom; pao sem gluten belive -> tabela nutricional, ingredientes, e bom, bisnaguinha, calorias, multigraos, batata, cebola, tradicional 400g; belive zero -> acucar, gluten, lactose, bolinho, cookies, brownie, panetone, bolo.
+  * Linhas: brownie belive (protein, tabela nutricional, calorias, zero acucar, ingredientes, double chocolate); cookie belive (sem gluten, tabela nutricional, ingredientes, sem acucar, baunilha, avela); pao de mel belive (tabela nutricional, protein, zero, 45g); bolinho belive (chocolate, tabela nutricional, kids, zero acucar, morango, cenoura); bolo belive (cenoura, zero acucar, sem gluten, chocolate, fuba, laranja); salgadinho belive (queijo, e saudavel, presunto, tabela nutricional, cebola e salsa, requeijao); goodsoy (snacks, tabela nutricional, queijo, ervas finas, requeijao, bacon, legumes).
+  * Duelos com ou: panetone belive ou bauducco; belive ou suavipan diferenca; belive ou wickbold qual o melhor; pao sem gluten belive ou (sem marca rival sugerida).
+- Google Trends (BR, 90d, Pesquisa na Web):
+  * Grupo 1 (belive, panetone belive, brownie belive, cupom belive, belive sem gluten): belive media ~42 (inclui ruido ortografico de believe); panetone belive subiu +650% nas queries em ascensao, saindo de 0 (set a 17/11) para pontuar continuamente de 18/11 a 02/12 (pico 9 em 27/11, 7 em 02/12).
+  * Grupo 2 (belive, schar, suavipan, aminna, goodsoy): grafico carregou (belive ~11-12, schar ~3, demais ~0-1), mas os cards relatedsearches de schar/goodsoy retornaram HTTP 429 -> Trends encerrado imediatamente conforme PROGRAMA.md secao 7.
+- Google SERP e AI Overviews (02/12/2026):
+  1. bolinho sem acucar belive ou suavipan -> #1 organico + citado nominalmente na abertura do AI Overview ("avaliacoes de rotulo como a do blog Em Casa com Cecilia").
+  2. belive e boa -> #2 (/reviews/belive-e-boa) e #5 (/reviews/belive-reclame-aqui-nota-reputacao).
+  3. panetone belive e bom -> #3 (/reviews/panetone-belive-e-bom).
+  4. cupom belive -> #5 (/reviews/cupom-belive-primeira-compra); concorrentes e AI Overview listam codigos de 10% OFF (incluindo MAUAD).
+  5. brownie sem acucar belive -> #11 continuo (topo da Pag 2, atras de 6 URLs da propria belivebefree.com.br e 2 lojas).
+  6. doces sem acucar para diabeticos -> fora do Top 20.
+- Concorrente Suavipan (02/12/2026):
+  * Dominio proprio suavipan.com.br redirecionando para /password/ ("Estamos reformando a loja"); loja.suavipan.com.br com erro SSL.
+  * Loja Oficial Suavipan no Mercado Livre (https://www.mercadolivre.com.br/loja/suavipan): Kit 12 Bolinhos Zero Adicao De Acucar - Chocolate Suavipan (URL canonica https://www.mercadolivre.com.br/kit-12-bolinhos-zero-adicao-de-acucar-chocolate-suavipan/up/MLBU732234812) anunciado a R$ 72,90 (R$ 6,08 por unidade, FULL SUPER).
+- Meta Ads Library (BR, anuncios ativos da pagina oficial Belive @belivebefree em 02/12/2026):
+  * ~27 resultados ativos: 4 criativos de Natal (Panetone Frutas, Chocotone e Kits), kits de experimentacao/lanche escolar, combos de paes sem gluten (incluindo criativo "Esquenta de ferias" iniciado em 01/12 com ate 25% OFF + 5% Pix) e codigos proprios de frete da loja (mantidos fora dos artigos).
+
+======================================================================
+4. LOJA OFICIAL BELIVE, CARRINHO WOOCOMMERCE E RECLAME AQUI (02/12/2026)
+======================================================================
+- Vitrine de 02/12/2026:
+  * Barra superior: COMPRE NO PIX COM 5% DE DESCONTO | FRETE GRATIS A PARTIR DE R$170 | PARCELE SUAS COMPRAS EM ATE 2X SEM JUROS.
+  * Black November (ate 30% OFF) encerrada. Banners ativos: Temporada Aberta Panetones 15% off; Oferta Relampago ate 25% em paes sem gluten; Kits com Super Desconto.
+  * Mais vendidos (/loja-belive/?orderby=popularity): #1 Salgadinho Presunto 25g (R$ 3,97), #2 Requeijao 25g (R$ 3,97), #3 Queijo 25g (R$ 3,97), #4 Snack de Arroz Cebola e Salsa 35g (R$ 5,19), #5 Pao de Mel Sem Acucar (R$ 7,97), #6 Brownie Chocolate Sem Acucar (R$ 6,97), #7 Bolinho Chocolate Fit 40g (R$ 5,39).
+  * Politicas: /regras-de-frete/ -> R$ 170 (SP, MG, RJ, DF, GO), R$ 250 (Sul), R$ 300 (demais estados). /faq/ -> ate 2x sem juros e parcelas seguintes a partir de R$ 35; divergencia mantida no texto da /faq/ que lista RJ em R$ 300 (refutada ao vivo no carrinho, que aplica R$ 170 no RJ). /onde-tem-belive/ -> 47 redes de supermercados e 3 drogarias.
+- Precos conferidos em 02/12/2026:
+  * Panetones (8 SKUs): Avulsos Chocolate e Frutas 420g R$ 59,90 (de R$ 64,90, Pix R$ 56,91); Kits de 2 (2 Chocotones, 1 Frutas + 1 Chocotone, 2 Frutas) R$ 114,22 (de R$ 129,80, Pix R$ 108,51); Kits de 3 (3 Chocotones, 1 Frutas + 2 Chocotones, 3 Frutas) R$ 165,50 (de R$ 194,70, Pix R$ 157,22).
+  * Brownies: 8 sabores sem acucar (Chocolate/Coco/Doce de Leite R$ 6,97 e Kit 10 R$ 64,82; Nozes R$ 7,49 e Kit 10 R$ 69,66; 4 Proteicos R$ 7,97 e Kit 10 R$ 74,12) + 1 Double Chocolate Sem Lactose c/ acucar (R$ 7,49 e Kit 10 R$ 69,66).
+  * Cookies: 4 sabores sem acucar (R$ 8,97 e Kit 10 R$ 83,42) + 3 sabores sem lactose c/ acucar (R$ 8,49 e Kit 10 R$ 78,96).
+  * Pao de Mel: Comum R$ 7,97 (Kit 10 R$ 74,12) | Proteico R$ 8,49 (Kit 10 R$ 78,96).
+  * Bolinhos e Bolos: Fit 40g (6 sabores) R$ 5,39 / Kit 10 R$ 50,13; Special 45g (3 sabores) e Kids 45g (2 sabores) R$ 6,97 / Kit 10 R$ 64,82; Kit Lanche Escolar 25 un. R$ 124,90; zero misturas para bolo; 2 bolos prontos zero acucar: Bolo de Chocolate (tabela R$ 31,90; oferta -10% R$ 28,71) e Bolo de Cenoura c/ Cobertura 290g (tabela R$ 34,90; -10% R$ 31,41).
+  * Salgados: Milho 25g (5 sabores) R$ 3,97 / Combo 30 un. R$ 131,90 / Kit Lanche Escolar R$ 109,90; GoodSoy 25g (6 sabores) R$ 3,97 / Combo 20 un. R$ 74,90; Snack de Arroz 35g (4 sabores) R$ 5,19 / Combo 20 un. R$ 95,90; Snack Proteico 35g (4 sabores) R$ 7,97 / Combo 16 un. R$ 119,90; Chips 50g (6 sabores) R$ 7,97 / Combo 18 un. R$ 131,90.
+  * Paes sem gluten: tabela cheia R$ 22,90 forma 400g (combo 4 un. R$ 83,90) e R$ 20,90 paezinhos/bisnaguinha ~200g (combo 4 un. R$ 76,90); em 02/12 em oferta relampago de -10% a -25% (R$ 20,61 forma tradicional/multigraos, R$ 17,18 forma batata-doce, R$ 18,81 pao de batata, R$ 16,72 cebola, R$ 15,68 cenoura e brioche de coco, R$ 17,77 bisnaguinha, R$ 166,00 Kit Paes Completao de R$ 182,90).
+  * Combos de doces: Combo Doces 16 un. R$ 104,90 | Combo Doces COMPLETAO 30 un. R$ 179,90 | Combo Experimentacao R$ 185,90 | Combo Experimentacao COMPLETAO R$ 217,90.
+- Testes de carrinho WooCommerce com MAUAD em 02/12/2026:
+  1. Kit 1 Panetone Frutas + 2 Chocotones (R$ 165,50) + MAUAD (-R$ 16,55) = R$ 148,95 (Pix R$ 141,50). No CEP 01310-100 (SP), sozinho cobrou R$ 17,41 de frete economico (R$ 166,36 total / R$ 158,91 no Pix).
+  2. Kit 1 Panetone Frutas + 2 Chocotones (R$ 165,50) + 1x Bolinho Chocolate 40g (R$ 5,39) = R$ 170,89 bruto -> com MAUAD (-R$ 17,09) = R$ 153,80 (Pix R$ 146,11) e frete economico R$ 0,00 em SP (01310-100).
+  3. 3x Panetone Chocolate 420g = R$ 179,70 bruto -> com MAUAD (-R$ 17,97) = R$ 161,73 liquido (Pix R$ 153,64) e frete economico R$ 0,00 tanto em SP (01310-100) quanto no RJ (20040-020). Contraprova: 1x Panetone (R$ 59,90) cobrou R$ 14,85 em SP.
+- Reclame Aqui (https://www.reclameaqui.com.br/empresa/belive-be-free/, 02/12/2026; nhd-foods = 404):
+  * 10 anos no RA | 6o lugar Melhor empresa em Alimentos Diet e Light | sem selos Empresa Verificada ou RA1000.
+  * 6 meses (01/06/2026 - 30/11/2026): Otima 8,5/10 | 37 rec | 100% resp | 0 aguard | solucao 85,7% | voltariam 85,7% | 14 avaliadas | nota consumidor 7,5 | tempo medio 1 dia e 8 horas.
+  * 12 meses (01/12/2025 - 30/11/2026): Boa 7,5/10 | 74 rec | 100% resp | 0 aguard | solucao 76,7% | voltariam 66,7% | 30 avaliadas | nota consumidor 6,3 | tempo medio 1 dia e 15 horas.
+  * 2025 (01/01/2025 - 31/12/2025): Boa 7,5/10 | 59 rec | 100% resp | 0 aguard | solucao 75% | voltariam 68,8% | 32 avaliadas | nota consumidor 6,22 | tempo medio 1 dia e 23 horas.
+  * 2024 (01/01/2024 - 31/12/2024): Boa 7,8/10 | 33 rec | 100% resp | 0 aguard | solucao 78,3% | voltariam 73,9% | 23 avaliadas | nota consumidor 6,52 | tempo medio 11 dias e 22 horas.
+  * Geral (02/12/2023 - 01/12/2026): Boa 7,6/10 | 164 rec | 100% resp | 0 aguard | solucao 76,7% | voltariam 68,6% | 86 avaliadas | nota consumidor 6,3 | tempo medio 3 dias e 19 horas.
+  * Principais problemas (aba Geral): Nao encontrei meu problema = 29,88% (49); Consorcios = 1; Atraso na entrega = 4,88% (8); Produto errado = 3.

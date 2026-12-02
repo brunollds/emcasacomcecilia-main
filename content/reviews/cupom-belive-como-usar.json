@@ -17,7 +17,7 @@
   "metaDescription": "O código MAUAD dá 10% OFF em todo o site da Belive. Veja como aplicar, quanto sai com o Pix e o frete grátis por região.",
   "publishedAt": "16 de outubro de 2026",
   "publishedAtISO": "2026-10-16",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-02",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/belive/cupom-belive-como-usar-capa-v2.webp",
@@ -45,6 +45,9 @@
   "affiliate": "belive",
   "editorialNote": "Cupom testado no carrinho oficial. Podemos receber comissão pelo MAUAD.",
   "relatedArticles": [
+    {
+      "slug": "cupom-belive-primeira-compra"
+    },
     {
       "slug": "belive-e-confiavel"
     },
@@ -107,7 +110,7 @@
     {
       "heading": "Quanto sai com o cupom: a conta do nosso teste",
       "paragraphs": [
-        "Refizemos o teste em 11/11/2026: num [combo de seis pacotes de pão de batata](https://belivebefree.com.br/produto/combo-pao-de-batata-sem-gluten-sem-leite-sem-lactose-belive-6-pacotes-2/) em oferta, de R$ 106,59, o MAUAD tirou R$ 10,66 e o total caiu para R$ 95,93. A tabela mostra o primeiro teste, com quatro itens e o Pix:"
+        "Num [combo de seis pacotes de pão de batata](https://belivebefree.com.br/produto/combo-pao-de-batata-sem-gluten-sem-leite-sem-lactose-belive-6-pacotes-2/) em oferta, de R$ 106,59, o MAUAD tirou R$ 10,66 e o total caiu para R$ 95,93. A tabela mostra o primeiro teste, com quatro itens e o Pix:"
       ],
       "comparisonTable": {
         "caption": "Teste de checkout do cupom MAUAD no site da Belive",
@@ -158,7 +161,7 @@
       "heading": "O Pix dá mais 5% sobre o total já com cupom",
       "paragraphs": [
         "O desconto de 5% do Pix entra depois dos 10% do MAUAD, sobre o valor que sobrou. Os dois são sucessivos: 0,90 vezes 0,95 dá 0,855, ou seja, 14,5% de desconto sobre o valor dos produtos, e não 15%, como daria a soma simples. No carrinho do teste, R$ 576,82 viraram R$ 493,18.",
-        "Num teste mais recente, o [Kit 3 Panetones](https://belivebefree.com.br/produto/oferta-especial-kit-3-panetones-sem-gluten-zero-acucar-frutas-belive/) custava R$ 175,90. Com o MAUAD, caiu R$ 17,59, para R$ 158,31, e o total no Pix, com os 5%, ficou em R$ 150,39."
+        "Em 02/12/2026, o [Kit 1 Panetone de Frutas + 2 Chocotones](https://belivebefree.com.br/produto/kit-panetone-chocotones-sem-gluten-zero-acucar-belive/) estava em oferta por R$ 165,50 (de R$ 194,70). Com o MAUAD, caiu R$ 16,55, para R$ 148,95, e o total no Pix, com os 5%, ficou em R$ 141,50."
       ]
     },
     {
@@ -188,7 +191,7 @@
         ]
       },
       "postParagraphs": [
-        "O limite conta o valor do carrinho sem o cupom. Aplicar o MAUAD baixa o total, mas não tira o frete grátis que o carrinho já tinha: no teste de 22/11, com CEP de São Paulo, o Kit 3 Panetones de R$ 175,90 caiu para R$ 158,31 com o cupom, abaixo dos R$ 170, e o frete econômico seguiu grátis. A faixa \"frete grátis a partir de R$170\" que aparece na home vale só para SP, MG, RJ, DF e GO. Confira o frete com o seu CEP no carrinho antes de pagar."
+        "O limite conta o valor do carrinho sem o cupom. Aplicar o MAUAD baixa o total, mas não tira o frete grátis que o carrinho já tinha: no teste de 02/12/2026, com CEP de São Paulo, três panetones avulsos de R$ 179,70 caíram para R$ 161,73 com o cupom, abaixo dos R$ 170, e seguiram com frete grátis. A faixa \"frete grátis a partir de R$170\" que aparece na home vale só para SP, MG, RJ, DF e GO. Confira o frete com o seu CEP no carrinho antes de pagar."
       ]
     },
     {
@@ -237,7 +240,8 @@
       "heading": "Promoções, primeira compra e Mercado Livre",
       "bullets": [
         "**Promoções:** o cupom soma com as promoções do site. No teste, entrou em quatro combos e kits que já estavam em oferta. O valor que vale é o do resumo do pedido.",
-        "**Primeira compra:** o cupom vale na primeira compra e também para quem já comprou.",
+        "**Um código por pedido:** o carrinho aceita apenas um cupom por compra.",
+        "**Primeira compra:** o cupom vale na primeira compra e também para quem já comprou; veja os detalhes em [cupom Belive primeira compra](/reviews/cupom-belive-primeira-compra).",
         "**Mercado Livre:** a Belive também vende no Mercado Livre, onde é a loja oficial. O cupom não vale lá: o preço é o do [anúncio da Belive no Mercado Livre](https://meli.la/2xDjP2k)."
       ]
     },
