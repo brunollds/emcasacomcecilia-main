@@ -6084,8 +6084,8 @@ const STORE_COUPONS: Coupon[] = [
     slug: 'gocase',
     brand: 'Gocase',
     officialUrl: 'https://www.gocase.com.br/',
-    // Link de afiliado da GoGroup (Bruno, 19/11/2026). Nunca abrir para conferir. A página de entrada anuncia faixas de
-    // R$ 15, R$ 30 e R$ 45 ("15%"), mas nos três testes de 19/11 o CECILIAA deu 5%, pelo link e direto no site.
+    // Link de afiliado da GoGroup (Bruno, 19/11/2026). Nunca abrir para conferir. Desde 02/12/2026 o painel da parceria
+    // informa 12% em compras a partir de R$ 99,90, o que bate com o teste de 01/12 (R$ 20,36 de R$ 169,70).
     offerUrl: 'https://gocase.gogroup.com.br/emcasacomcecilia',
     brandIcon: 'G',
     brandLogo: '/images/about/partners/gocase.png',
@@ -6101,32 +6101,32 @@ const STORE_COUPONS: Coupon[] = [
     },
     code: 'CECILIAA',
     codeFieldLabel: 'Tem um cupom?',
-    discount: '5% OFF',
-    discountNumber: 5,
+    discount: '12% OFF',
+    discountNumber: 12,
     category: 'Capinhas de celular, garrafas e copos térmicos, bolsas, mochilas, malas e acessórios',
     hubCategory: 'diversos',
     shortDescription: 'todo o site da Gocase, inclusive os preços da GoBlack',
     longDescription:
-      'O cupom Gocase CECILIAA dá 5% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços de Black Friday da GoBlack: nos nossos testes, os 5% entraram sobre bolsas, garrafas e copos térmicos que já estavam em promoção. Vale em todas as formas de pagamento.',
-    metaTitle: 'Cupom Gocase: 5% OFF com CECILIAA',
+      'O cupom Gocase CECILIAA dá 12% OFF no site oficial em compras a partir de R$ 99,90, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços em promoção: no nosso teste, um carrinho de R$ 169,70 com um copo térmico e um organizador já em promoção caiu para R$ 149,34. Vale em todas as formas de pagamento.',
+    metaTitle: 'Cupom Gocase: 12% OFF com CECILIAA',
     metaTitleMonth: true,
     metaDescription:
-      'Cupom Gocase: CECILIAA dá 5% OFF em capinhas, garrafas térmicas e bolsas e soma com os preços da GoBlack. Testado no checkout.',
+      'Cupom Gocase: CECILIAA dá 12% OFF em capinhas, garrafas térmicas e bolsas, em compras a partir de R$ 99,90, e soma com as promoções. Testado no checkout.',
     eligibleCategories: 'Produtos do site oficial da Gocase, inclusive os que estão em promoção',
-    validity: 'Cupom ativo enquanto a parceria estiver vigente',
+    validity: 'Cupom ativo enquanto a parceria estiver vigente, em compras a partir de R$ 99,90',
     reusable: 'Pode ser usado por clientes novos e antigos',
     shipping:
       'Frete grátis na entrega Normal pelo valor final com os descontos: o regulamento e a faixa do site informam R$ 229,90 no DF, ES, GO, MG, MS, PR, RJ, RS, SC e SP, enquanto a Central de Ajuda cita R$ 199,90 para esses estados; nos demais, R$ 399,00. Pedidos com mala de bordo ou mochila de rodinhas ficam fora, e o valor que vale para o seu estado aparece no carrinho',
     combinable: 'Soma com as promoções vigentes do site, inclusive os preços da GoBlack, e vale com todas as formas de pagamento. A exceção é o Compre 1 e Leve 2 das capinhas, que pelo regulamento não soma com cupom',
     stacking: [
-      { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço da GoBlack: no teste, a Tote Mini de R$ 219,90 por R$ 149,90 também ganhou os 5%. O Compre 1 e Leve 2 das capinhas não soma com cupom' },
+      { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço promocional: no teste, um copo de R$ 239,90 por R$ 99,90 entrou nos 12%. O Compre 1 e Leve 2 das capinhas não soma com cupom' },
       { benefit: 'pix', stacks: 'sim', condition: 'O cupom vale no Pix, como nas outras formas de pagamento' },
       { benefit: 'frete', stacks: 'depende', condition: 'Grátis acima de R$ 229,90 pelo regulamento (a Central de Ajuda cita R$ 199,90) no Sul, no Sudeste e em parte do Centro-Oeste; R$ 399,00 nos demais' },
     ],
     lastVerified: '2026-12-01',
     testedAt: '2026-12-01',
     testNote:
-      'Aplicamos o CECILIAA num carrinho de R$ 169,70, com o Copo Térmico Life de 880 ml em promoção, de R$ 239,90 por R$ 99,90, o Organizador Tote Bag, de R$ 79,90 por R$ 39,90, e a Base de Silicone Fit, de R$ 29,90: o código tirou R$ 20,36 e o total caiu para R$ 149,34, 12% naquele carrinho, mais do que os 5% do código.',
+      'Aplicamos o CECILIAA num carrinho de R$ 169,70, com o Copo Térmico Life de 880 ml em promoção, de R$ 239,90 por R$ 99,90, o Organizador Tote Bag, de R$ 79,90 por R$ 39,90, e a Base de Silicone Fit, de R$ 29,90: o código tirou R$ 20,36 e o total caiu para R$ 149,34, os 12%.',
     codeInstructions: [
       'Copie o código CECILIAA no card acima.',
       'Acesse o site oficial da Gocase pelo botão indicado, adicione os produtos ao carrinho e clique em Finalizar compra.',
@@ -6135,17 +6135,17 @@ const STORE_COUPONS: Coupon[] = [
       'Confira o aviso Cupom CECILIAA aplicado e a linha Desconto (CECILIAA) antes de pagar.',
     ],
     aboutBrand:
-      'A Gocase é uma marca brasileira com mais de 10 anos de capinhas de celular, garrafas e copos térmicos, bolsas, mochilas, malas, acessórios e linha pet, muitos deles personalizáveis, vendidos no site oficial e em lojas em Fortaleza, Brasília e São Paulo. O cupom CECILIAA é o benefício da parceria para quem acompanha o Em Casa com Cecília: 5% OFF, com qualquer forma de pagamento e também sobre os preços em promoção.',
+      'A Gocase é uma marca brasileira com mais de 10 anos de capinhas de celular, garrafas e copos térmicos, bolsas, mochilas, malas, acessórios e linha pet, muitos deles personalizáveis, vendidos no site oficial e em lojas em Fortaleza, Brasília e São Paulo. O cupom CECILIAA é o benefício da parceria para quem acompanha o Em Casa com Cecília: 12% OFF em compras a partir de R$ 99,90, com qualquer forma de pagamento e também sobre os preços em promoção.',
     faqs: [
       {
         question: 'Qual é o cupom de desconto da Gocase?',
         answer:
-          'O cupom da Gocase (também buscada como Go Case) é o CECILIAA, com dois A no fim, que dá 5% OFF no site oficial, em todas as formas de pagamento, para clientes novos e antigos, somando com os preços da GoBlack. No checkout, informe o e-mail e o CPF antes de digitar o código no campo Tem um cupom?.',
+          'O cupom da Gocase (também buscada como Go Case) é o CECILIAA, com dois A no fim, que dá 12% OFF no site oficial em compras a partir de R$ 99,90, em todas as formas de pagamento, para clientes novos e antigos, somando com as promoções. No checkout, informe o e-mail e o CPF antes de digitar o código no campo Tem um cupom?.',
       },
       {
         question: 'Quanto de desconto o cupom CECILIAA dá na Gocase?',
         answer:
-          '5% OFF nos produtos do site oficial. No nosso teste, o cupom tirou R$ 20,36 de um carrinho de R$ 169,70 (fechando em R$ 149,34), mostrado na linha Desconto (CECILIAA).',
+          '12% OFF nos produtos do site oficial, em compras a partir de R$ 99,90. No nosso teste, o cupom tirou R$ 20,36 de um carrinho de R$ 169,70 (fechando em R$ 149,34), mostrado na linha Desconto (CECILIAA).',
       },
       {
         question: 'O cupom Gocase soma com os preços da GoBlack?',
@@ -6158,12 +6158,12 @@ const STORE_COUPONS: Coupon[] = [
       },
       {
         question: 'Qual cupom Gocase vale para quem já é cliente?',
-        answer: 'O CECILIAA. Ele dá 5% no site oficial para quem compra pela primeira vez e para quem já comprou.',
+        answer: 'O CECILIAA. Ele dá 12% no site oficial, em compras a partir de R$ 99,90, para quem compra pela primeira vez e para quem já comprou.',
       },
       {
         question: 'O CECILIAA é cupom de influenciadora da Gocase?',
         answer:
-          'Sim. CECILIAA, com dois A no fim, é o cupom do Em Casa com Cecília na Gocase e dá 5% OFF no site oficial para clientes novos e antigos.',
+          'Sim. CECILIAA, com dois A no fim, é o cupom do Em Casa com Cecília na Gocase e dá 12% OFF no site oficial, em compras a partir de R$ 99,90, para clientes novos e antigos.',
       },
       {
         question: 'O cupom CECILIAA está funcionando hoje?',
@@ -6183,12 +6183,12 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Tem cupom Gocase na Black Friday?',
         answer:
-          'Tem. O cupom Gocase CECILIAA dá 5% OFF no site oficial, em todas as formas de pagamento, e soma com os preços da GoBlack.',
+          'Tem. O cupom Gocase CECILIAA dá 12% OFF no site oficial em compras a partir de R$ 99,90, em todas as formas de pagamento, e soma com os preços da GoBlack.',
       },
       {
         question: 'O cupom Gocase vale na Black Friday?',
         answer:
-          'Vale. Nos nossos testes, os 5% entraram também em produtos com o preço da GoBlack. Confira a linha Desconto (CECILIAA) no resumo antes de pagar.',
+          'Vale. Nos nossos testes, o desconto entrou também em produtos com o preço da GoBlack. Confira a linha Desconto (CECILIAA) no resumo antes de pagar.',
       },
       {
         question: 'O cupom dá frete grátis?',
@@ -6213,7 +6213,7 @@ const STORE_COUPONS: Coupon[] = [
     ],
     monthlyHighlight: {
       scope: 'no site oficial',
-      note: 'Soma com os preços da GoBlack',
+      note: 'Em compras a partir de R$ 99,90; soma com as promoções',
     },
     relatedContent: [
       { title: 'Cupom Gocase: como aplicar o CECILIAA no checkout e com o que ele soma', url: '/reviews/cupom-gocase-como-usar', type: 'review', publishedAt: '2026-11-19' },
