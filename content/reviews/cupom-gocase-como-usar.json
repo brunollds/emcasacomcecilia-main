@@ -13,7 +13,7 @@
   },
   "publishedAt": "19 de novembro de 2026",
   "publishedAtISO": "2026-11-19",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-02",
   "draft": false,
   "isNew": true,
   "imageFit": "contain",
@@ -24,9 +24,9 @@
   "affiliate": "gocase",
   "type": "Guia & Cupons",
   "title": "Cupom Gocase: como aplicar o CECILIAA no checkout e com o que ele soma",
-  "seoTitle": "Como usar o cupom CECILIAA na Gocase, 5% OFF",
-  "description": "Saiba onde digitar o CECILIAA na Gocase, veja os três carrinhos em que o cupom deu 5% e confira a exceção da oferta de capinhas e a regra do frete grátis.",
-  "metaDescription": "O cupom CECILIAA dá 5% OFF na Gocase, para cliente novo e antigo, e somou com os preços da Black Friday. Veja onde digitar e a conta dos testes.",
+  "seoTitle": "Como usar o cupom CECILIAA na Gocase, 12% OFF",
+  "description": "Saiba onde digitar o CECILIAA na Gocase, veja o carrinho em que o cupom deu 12% e confira o valor mínimo, a exceção da oferta de capinhas e a regra do frete grátis.",
+  "metaDescription": "O cupom CECILIAA dá 12% OFF na Gocase em compras a partir de R$ 99,90, para cliente novo e antigo. Veja onde digitar e a conta do nosso teste.",
   "image": "/images/reviews/gocase/cupom-gocase-como-usar-capa-v2.webp",
   "imageAlt": "Três copos térmicos Life da Gocase, em lavanda, branco e preto, sobre fundo azul em imagem oficial. A capa traz o logo Gocase e a chamada “Como usar o cupom”, com o cupom CECILIAA.",
   "cta": {
@@ -49,7 +49,7 @@
   ],
   "decision": {
     "takeIf": [
-      "Você vai comprar no site oficial da Gocase e quer 5% a menos, mesmo em produto que já está em promoção.",
+      "Você vai comprar no site oficial da Gocase e quer 12% a menos, mesmo em produto que já está em promoção.",
       "Você é cliente novo ou antigo: o código vale para os dois."
     ],
     "skipIf": [
@@ -61,7 +61,7 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "Use o [cupom Gocase](/cupons/gocase) CECILIAA, com dois A no fim, para ter 5% OFF no site oficial da Gocase, na primeira compra ou nas seguintes. No checkout, informe e-mail e CPF e cole o código em “Tem um cupom?”. Nos nossos testes, o desconto também entrou sobre os preços da Black Friday."
+        "Use o [cupom Gocase](/cupons/gocase) CECILIAA, com dois A no fim, para ter 12% OFF no site oficial da Gocase em compras a partir de R$ 99,90, na primeira compra ou nas seguintes. No checkout, informe e-mail e CPF e cole o código em “Tem um cupom?”. No nosso teste, o desconto também entrou sobre produtos em promoção."
       ]
     },
     {
@@ -79,54 +79,58 @@
         {
           "src": "/images/reviews/gocase/cupom-gocase-checkout-com-cupom.webp",
           "alt": "Resumo do checkout da Gocase com o cupom CECILIAA aplicado: desconto de R$ 18,99 sobre R$ 379,70 em produtos e total de R$ 360,71",
-          "caption": "O CECILIAA aplicado no resumo do checkout. A linha de desconto mostra quanto o cupom tirou do pedido.",
+          "caption": "O CECILIAA aplicado no resumo do checkout, num teste de novembro, quando o código dava 5%. A linha de desconto mostra quanto o cupom tirou do pedido.",
           "objectFit": "contain",
           "aspectRatio": 0.65
         }
       ]
     },
     {
-      "heading": "Quanto o CECILIAA descontou nos nossos carrinhos",
+      "heading": "Quanto o CECILIAA descontou no nosso carrinho",
       "paragraphs": [
-        "Testamos três carrinhos. O CECILIAA tirou 5% do valor dos produtos em todos eles."
+        "No teste mais recente, o CECILIAA tirou 12% do valor dos produtos, num carrinho com dois itens em promoção."
       ],
       "comparisonTable": {
-        "caption": "Carrinhos testados, com 5% sobre o total dos produtos",
+        "caption": "Carrinho testado, com 12% sobre o total dos produtos",
         "headers": [
-          "Carrinho",
-          "Produtos",
-          "Desconto (5%)",
-          "Produtos com o cupom"
+          "Item do carrinho",
+          "Valor"
         ],
         "rows": [
           [
-            "Quatro produtos com preço da GoBlack",
-            "R$ 789,60",
-            "− R$ 39,48",
-            "R$ 750,12"
+            "Copo Térmico Life de 880 ml, em promoção",
+            "R$ 99,90"
           ],
           [
-            "Dois [Copos Térmicos Moove](https://www.gocase.com.br/copo-termico-moove-clear/p/14346) a preço cheio e a [Tote Mini](https://www.gocase.com.br/tote-mini-clear/p/7894) em promoção",
-            "R$ 379,70",
-            "− R$ 18,99",
-            "R$ 360,71"
+            "Organizador Tote Bag, em promoção",
+            "R$ 39,90"
           ],
           [
-            "Pedido com frete grátis",
-            "R$ 319,70",
-            "− R$ 15,99",
-            "R$ 303,71"
+            "Base de Silicone Fit",
+            "R$ 29,90"
+          ],
+          [
+            "Total dos produtos",
+            "R$ 169,70"
+          ],
+          [
+            "Desconto (CECILIAA)",
+            "− R$ 20,36"
+          ],
+          [
+            "Produtos com o cupom",
+            "R$ 149,34"
           ]
         ]
       },
       "postParagraphs": [
-        "No seu pedido, vale o que aparece na linha Desconto (CECILIAA) do checkout."
+        "O cupom vale em compras a partir de R$ 99,90. Em novembro, com 5%, o desconto também entrou nos três carrinhos que testamos. No seu pedido, vale o que aparece na linha Desconto (CECILIAA) do checkout."
       ],
       "images": [
         {
           "src": "/images/reviews/gocase/gocase-copo-termico-moove.webp",
           "alt": "Copo Térmico Moove Clear da Gocase, em foto oficial da loja",
-          "caption": "Copo Térmico Moove, um dos itens do segundo carrinho. Foto da loja.",
+          "caption": "Copo Térmico Moove, um dos itens do carrinho de novembro que aparece no print. Foto da loja.",
           "href": "https://www.gocase.com.br/copo-termico-moove-clear/p/14346",
           "objectFit": "contain",
           "aspectRatio": 1
@@ -134,11 +138,11 @@
       ]
     },
     {
-      "heading": "O cupom soma com a Black Friday e com promoção?",
+      "heading": "O cupom soma com promoção e somou com a Black Friday?",
       "paragraphs": [
-        "Nos nossos testes, sim. No primeiro carrinho, todos os produtos eram da GoBlack, a campanha de Black Friday da loja, e os 5% saíram sobre o preço deles. No segundo, a Tote Mini estava em promoção, de R$ 219,90 por R$ 149,90, e também ganhou o desconto.",
+        "Nos nossos testes, sim. No carrinho mais recente, o Copo Térmico Life, de R$ 239,90 por R$ 99,90, e o Organizador Tote Bag, de R$ 79,90 por R$ 39,90, estavam em promoção e entraram no desconto. Em novembro, o código também entrou sobre os preços da GoBlack, a campanha de Black Friday da loja, e sobre a Tote Mini em promoção, de R$ 219,90 por R$ 149,90.",
         "O [regulamento do Compre 1 e Leve 2](https://gocase.goconnect360.com.br/hc/gocase/articles/1752173798-promocao-compre-1-e-leve-2-entenda-como-funciona) exclui o uso de cupons nessa oferta de capinhas. Na vitrine ela aparece como “Leve 2, Pague 1”.",
-        "Para quem nunca comprou na loja, veja o [cupom na primeira compra](/reviews/cupom-gocase-primeira-compra). Para a campanha, veja [Black Friday na Gocase](/reviews/black-friday-gocase)."
+        "Para quem nunca comprou na loja, veja o [cupom na primeira compra](/reviews/cupom-gocase-primeira-compra). Para a campanha de novembro, veja [Black Friday na Gocase](/reviews/black-friday-gocase)."
       ]
     },
     {
@@ -152,10 +156,11 @@
     {
       "heading": "Se o código não entrar",
       "paragraphs": [
-        "Se o desconto não aparecer, confira três coisas antes de pagar."
+        "Se o desconto não aparecer, confira quatro coisas antes de pagar."
       ],
       "bullets": [
         "**A grafia.** CECILIAA, com dois A, tudo junto e sem espaço antes ou depois.",
+        "**O valor mínimo.** O código vale em compras a partir de R$ 99,90.",
         "**A identificação.** O campo só aceita o código depois da identificação no checkout.",
         "**A linha de desconto.** Ela aparece no resumo do pedido, como Desconto (CECILIAA), quando o cupom entra."
       ],
@@ -166,9 +171,9 @@
     {
       "heading": "Vale usar o CECILIAA?",
       "paragraphs": [
-        "Nos três carrinhos, o código deu 5% sobre os produtos, inclusive sobre preços da GoBlack e sobre uma bolsa em promoção. A exceção é o Compre 1 e Leve 2 das capinhas, que não soma com cupom."
+        "No nosso carrinho, o código deu 12% sobre os produtos, inclusive sobre os que estavam em promoção. Ele pede compra a partir de R$ 99,90, e a exceção é o Compre 1 e Leve 2 das capinhas, que não soma com cupom."
       ],
-      "emphasis": "Para garrafa, copo ou bolsa, eu usaria o CECILIAA em todo pedido do site oficial, deixaria de fora o Compre 1 e Leve 2 das capinhas e conferiria a linha Desconto (CECILIAA) antes de pagar.",
+      "emphasis": "Para garrafa, copo ou bolsa, eu usaria o CECILIAA em todo pedido do site oficial a partir de R$ 99,90, deixaria de fora o Compre 1 e Leve 2 das capinhas e conferiria a linha Desconto (CECILIAA) antes de pagar.",
       "links": [
         {
           "label": "Ver o Copo Térmico Moove na Gocase",
@@ -180,11 +185,11 @@
     {
       "heading": "Perguntas frequentes",
       "bullets": [
-        "Qual é o cupom da Gocase? O cupom da Gocase é o CECILIAA, com dois A no fim, que dá 5% OFF no site oficial, em todas as formas de pagamento, e soma com os preços da GoBlack. No checkout, informe e-mail e CPF antes de digitar o código.",
-        "Onde coloco o cupom na Gocase? Clique em “Finalizar compra”, identifique-se e cole CECILIAA em “Tem um cupom?”. Clique em “Aplicar” e confira os 5% no resumo do pedido.",
-        "O cupom Gocase soma com a Black Friday? Nos nossos testes, sim: os 5% entraram sobre produtos da GoBlack e sobre uma bolsa em promoção. A promoção de capinhas Compre 1 e Leve 2 fica de fora, pela regra da loja.",
-        "O cupom vale para quem já comprou? Sim. O CECILIAA dá 5% OFF no site oficial para cliente novo e antigo.",
-        "O cupom Gocase dá frete grátis? O CECILIAA dá 5% OFF nos produtos do site oficial. O frete grátis da entrega Normal segue o valor do pedido depois dos descontos e a regra para o seu CEP. Confira o total antes de pagar.",
+        "Qual é o cupom da Gocase? O cupom da Gocase é o CECILIAA, com dois A no fim, que dá 12% OFF no site oficial em compras a partir de R$ 99,90, em todas as formas de pagamento, e soma com as promoções. No checkout, informe e-mail e CPF antes de digitar o código.",
+        "Onde coloco o cupom na Gocase? Clique em “Finalizar compra”, identifique-se e cole CECILIAA em “Tem um cupom?”. Clique em “Aplicar” e confira a linha Desconto (CECILIAA) no resumo do pedido.",
+        "O cupom Gocase soma com a Black Friday? Nos nossos testes de novembro, sim: o desconto entrou sobre produtos da GoBlack e sobre uma bolsa em promoção. A promoção de capinhas Compre 1 e Leve 2 fica de fora, pela regra da loja.",
+        "O cupom vale para quem já comprou? Sim. O CECILIAA dá 12% OFF no site oficial, em compras a partir de R$ 99,90, para cliente novo e antigo.",
+        "O cupom Gocase dá frete grátis? O CECILIAA dá 12% OFF nos produtos do site oficial, em compras a partir de R$ 99,90. O frete grátis da entrega Normal segue o valor do pedido depois dos descontos e a regra para o seu CEP. Confira o total antes de pagar.",
         "O cupom vale no Mercado Livre? O CECILIAA é um código do site oficial da Gocase e entra no checkout de lá. Não conferimos marketplaces nem o TikTok Shop."
       ]
     }
