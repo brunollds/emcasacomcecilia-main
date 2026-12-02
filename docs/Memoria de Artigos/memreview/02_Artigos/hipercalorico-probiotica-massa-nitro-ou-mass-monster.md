@@ -10,9 +10,9 @@ category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Guia de Escolha"
 anexo_tipo: "Anexo-Suplementos-Alimentos"
-status: "briefing"
-responsavel: "Claude"
-proxima_acao: "decisao-do-bruno"
+status: "pronto-para-deploy"
+responsavel: "Gemini"
+proxima_acao: "abrir-pr-e-merge"
 bloqueado_por: ""
 score_autoridade: 68
 score_conversao: 66
@@ -245,4 +245,18 @@ Fonte das linhas de rótulo e de preço: fichas e rótulos lidos em 01/12/2026 (
 ---
 
 ## Decisões do Bruno (30/11 e 01/12/2026)
-*(Preenchido depois das respostas. Com esta seção, `status` passa a `pauta-aprovada` e `proxima_acao` a `redacao`.)*
+- GO de pauta em 30/11 e liberação dos Jobs 2 a 6 em 01/12 (`PRO10EMCASACOMCECILIA`, `"até 10% OFF"` em todas as formas de pagamento; apenas valores em reais do carrinho, sem percentual por item).
+- `Massa Nitro` R$ 103,77 e `Mass Monster 3200` R$ 167,76 com o código; Teste B combinado (`Mass Monster` + `Hiper 100% Whey`) de `R$ 311,30` para `R$ 283,92` incluído; caso do piso de frete (`R$ 104`) mantido fora.
+- Tabelas nutricionais em imagem dos três sabores disponíveis da `Massa Nitro` (`Baunilha`, `Chocolate`, `Morango`) e do `Mass Monster Morango` lidas diretamente em `01/12/2026` (`Chocolate` marca `459 kcal`, `1 g` gordura, `1 g` fibra, `189 mg` sódio e `96 g` carboidratos; `Mass Monster Morango` marca `94 g` carboidratos e `443 mg` sódio) — registradas em `[[probiotica-pb1-pb2-leituras-0112]]`.
+- Cross-link adicionado em `content/reviews/probiotica-e-boa.json` (`Hipercalórico, monodose e glutamina`); sem menção de estoque ou `"esgotado"` no Chocolate da Mass Monster; sem menção à Max Titanium; fechamento com orientação a nutricionista ou médico.
+
+---
+
+## Capa e Imagens (Job 6 — aprovado pelo Bruno e verificado no CDN em 01/12/2026)
+
+| Papel | Caminho local (`public/`) | Dimensões (`aspectRatio`) | `alt` / `caption` | Origem |
+|---|---|---|---|---|
+| **Capa (Hero)** | `/images/reviews/probiotica/hipercalorico-probiotica-massa-nitro-ou-mass-monster-capa.webp` | `1600×900` (`1.778`, `imageFit: "contain"`) | Refil de Massa Nitro Chocolate e pacote de Mass Monster 3200 Morango da Probiótica. A capa exibe o logo Probiótica e o código PRO10EMCASACOMCECILIA até 10% OFF. | Montagem `covers/render.mjs` sobre fotos oficiais `ids/159489` e `ids/158278` + `probiotica.png` (`01/12/2026`) |
+| **Corpo 1 (`Massa Nitro`)** | `/images/reviews/probiotica/probiotica-massa-nitro-refil-baunilha.webp` | `624×900` (`0.693`) | **Alt:** Refil azul de 2,52 kg do hipercalórico Massa Nitro Probiótica sabor Baunilha, de frente. **Legenda:** Massa Nitro Refil 2,52 kg no sabor Baunilha. Foto: Probiótica. | PDP oficial (`ids/158958`, recorte justo, `href` com UTM) |
+| **Corpo 2 (`Mass Monster`)** | `/images/reviews/probiotica/probiotica-mass-monster-3200-morango-verso.webp` | `624×256` (`2.438`) | **Alt:** Recorte do verso da embalagem da Mass Monster 3200 sabor Morango destacando a sugestão de uso de 5 porções (650 g) com leite integral para obter até 3.200 calorias diárias. **Legenda:** Detalhe do verso da Mass Monster 3200 Morango com a indicação das 5 porções (650 g) em leite integral. Foto: Probiótica. | PDP oficial (`ids/158280`, recorte no bloco de uso/3.200 kcal, `href` com UTM) |
+| **Corpo 3 (`Tabelas`)** | `/images/reviews/probiotica/probiotica-hipercaloricos-tabelas-nutricionais.webp` | `1358×1336` (`1.016`) | **Alt:** Comparação lado a lado das tabelas nutricionais oficiais da Massa Nitro Baunilha 2,52 kg e da Mass Monster 3200 Morango 3 kg. **Legenda:** Tabelas nutricionais oficiais: Massa Nitro Baunilha à esquerda e Mass Monster 3200 Morango à direita. Imagens: Probiótica. | Composto das imagens oficiais de tabela `ids/162095` e `ids/161926` |

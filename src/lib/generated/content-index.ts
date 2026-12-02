@@ -201628,7 +201628,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "O cupom PRO10EMCASACOMCECILIA dá até 10% OFF na Probiótica. Whey, creatina e glutamina pelo rótulo, com o preço por 100 g e para quem a marca compensa.",
     "publishedAt": "2 de novembro de 2026",
     "publishedAtISO": "2026-11-02",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-01",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/probiotica/probiotica-e-boa-capa-v2.webp",
@@ -201812,7 +201812,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Hipercalórico, monodose e glutamina",
         "paragraphs": [
-          "Hipercalórico: a Probiótica vende o [Mass Monster 3200](https://www.probiotica.com.br/mass-monster-3200-3kg/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi), de 3 kg, e o [Massa Nitro](https://www.probiotica.com.br/massa-nitro-refil-/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi), em refil de 2,52 kg. Para decidir entre os dois, a conta é por 100 g de proteína e de carboidrato na tabela do sabor. Hipercalórico serve para quem procura dose grande de calorias; quem quer só proteína fica no whey.",
+          "Hipercalórico: a Probiótica vende o [Mass Monster 3200](https://www.probiotica.com.br/mass-monster-3200-3kg/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi), de 3 kg, e o [Massa Nitro](https://www.probiotica.com.br/massa-nitro-refil-/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi), em refil de 2,52 kg. Para decidir pelas calorias, proteína por 100 g, lactose e valor com cupom, veja o comparativo em [hipercalórico Probiótica: Massa Nitro ou Mass Monster 3200](/reviews/hipercalorico-probiotica-massa-nitro-ou-mass-monster). Hipercalórico serve para quem procura dose grande de calorias; quem quer só proteína fica no whey.",
           "Monodose: o sachê de creatina traz 5 g por sachê, uma dose pronta para levar na mochila, e custa mais que o dobro por grama do pote de 300 g. Compensa só se a praticidade vale a diferença, e a conta está em [monodose Probiótica: sachê ou pote](/reviews/monodose-probiotica-sache-ou-pote).",
           "Glutamina: a L-Glutamine tem [pote de 300 g](https://www.probiotica.com.br/l-glutamine-pote-300/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi) e [pote de 120 g](https://www.probiotica.com.br/l-glutamine-pote-120g/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi), os dois com 5 g de L-glutamina por dose no rótulo. O de 300 g sai a R$ 23,30 por 100 g e o de 120 g, a R$ 32,84; quem usa com regularidade fica com o grande. A conta completa está no [guia de glutamina](/reviews/glutamina-qual-escolher-black-skull-max-probiotica)."
         ]
@@ -386544,6 +386544,413 @@ const reviewsChunk3: unknown[] = [
           "Dá para trocar roupa de presente da Arm Fitness? A troca pode ser pedida em até 7 dias após o recebimento com a etiqueta intacta, mas o portal armfitness.troque.app.br exige o e-mail ou CPF e o número do pedido de quem comprou.",
           "Até quando pedir para chegar no Natal? Como a loja informa prazo médio de 72 horas úteis para despachar antes de contar os dias úteis de transporte, consulte a tabela estimada acima e confirme a previsão para seu CEP no carrinho com folga.",
           "O Item Misterioso serve de presente? Não é indicado para presente porque a loja informa que o Produto Misterioso Sortido não tem troca nem devolução por preferência pessoal, salvo defeito de fabricação."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1625,
+    "slug": "hipercalorico-probiotica-massa-nitro-ou-mass-monster",
+    "locale": "pt",
+    "title": "Hipercalórico Probiótica: Massa Nitro ou Mass Monster 3200?",
+    "seoTitle": "Hipercalórico Probiótica: Massa Nitro ou Mass Monster 3200",
+    "type": "Guia de Escolha",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "A Massa Nitro entrega calorias por menos reais, e a Mass Monster 3200 concentra mais proteína por 100 g. Compare tabelas por sabor, lactose e valores com o cupom.",
+    "metaDescription": "Com PRO10EMCASACOMCECILIA, até 10% OFF na Probiótica. Massa Nitro ou Mass Monster 3200: calorias, proteína por 100 g e custo pelo rótulo.",
+    "publishedAt": "1 de dezembro de 2026",
+    "publishedAtISO": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "draft": false,
+    "isNew": true,
+    "image": "/images/reviews/probiotica/hipercalorico-probiotica-massa-nitro-ou-mass-monster-capa.webp",
+    "imageAlt": "Refil de Massa Nitro Chocolate e pacote de Mass Monster 3200 Morango da Probiótica. A capa exibe o logo Probiótica e o código PRO10EMCASACOMCECILIA até 10% OFF.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "decision": {
+      "takeIf": [
+        "Leve a Massa Nitro se você prioriza o menor custo por caloria: ela fica em vantagem na conta por 1.000 kcal com o código.",
+        "Leve a Mass Monster 3200 se você busca mais proteína por porção e por 100 g, somada às 12 vitaminas e 8 minerais listados na tabela."
+      ],
+      "skipIf": [
+        "Passe nos dois hipercalóricos se você precisa de fórmula sem lactose: os dois rótulos declaram presença de lactose.",
+        "Não escolha esperando ganho de peso automático ou sem orientação: a adequação das porções depende da dieta acompanhada por nutricionista ou médico."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "Veja os hipercalóricos na loja oficial da Probiótica e aplique PRO10EMCASACOMCECILIA para até 10% OFF no carrinho.",
+      "label": "Ir para a Probiótica",
+      "url": "https://www.probiotica.com.br?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi",
+      "sponsored": true
+    },
+    "coupon": "PRO10EMCASACOMCECILIA",
+    "affiliate": "probiotica",
+    "editorialNote": "Podemos receber comissão pelo cupom e pelos links. Ninguém da equipe provou os produtos.",
+    "relatedArticles": [
+      {
+        "slug": "probiotica-e-boa"
+      },
+      {
+        "slug": "whey-probiotica-qual-escolher"
+      },
+      {
+        "slug": "cupom-probiotica-como-usar"
+      },
+      {
+        "slug": "hipercalorico-black-skull-qual-escolher"
+      }
+    ],
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "A Massa Nitro custa menos por 1.000 kcal, enquanto a Mass Monster 3200 tem mais proteína por 100 g de pó e custa menos por 100 g de proteína. As duas contêm lactose. Na Probiótica, o cupom PRO10EMCASACOMCECILIA dá até 10% OFF; veja sabores e restrições nas tabelas abaixo."
+        ]
+      },
+      {
+        "heading": "Para quem serve e quando evitar os hipercalóricos",
+        "paragraphs": [
+          "Quem escolhe entre Massa Nitro e Mass Monster 3200 busca alta carga de carboidratos com proteína no mesmo pó, não um suplemento proteico puro. Para foco exclusivo em proteína por porção, o whey faz mais sentido.",
+          "Se você tem condição clínica, alergia alimentar, está grávida ou amamentando, procure um nutricionista ou médico antes de incluir hipercalórico na rotina."
+        ]
+      },
+      {
+        "heading": "Massa Nitro Refil 2,52 kg: calorias e diferenças entre os sabores",
+        "paragraphs": [
+          "A Massa Nitro custa menos por 1.000 kcal e mantém 16 g de proteína por porção de 120 g nos três sabores à venda: Baunilha, Chocolate e Morango.",
+          "No sabor Chocolate, o cacau alcalino muda levemente o quadro nutricional: a porção marca 459 kcal, 1 g de gorduras totais, 1 g de fibras alimentares e 189 mg de sódio, com 6 g de açúcares adicionados. Em Baunilha e Morango, são 456 kcal, zero fibra e 195 mg ou 196 mg de sódio.",
+          "Os carboidratos ficam em 96 g nos três pacotes, com base de maltodextrina somada a proteína concentrada e isolada do soro do leite, proteína isolada de soja e colágeno hidrolisado, além do edulcorante sucralose e sem mix de vitaminas. A loja informa: misture quatro dosadores rasos em 250 mL de água gelada ou leite desnatado uma vez ao dia, seguindo orientação profissional."
+        ],
+        "image": {
+          "src": "/images/reviews/probiotica/probiotica-massa-nitro-refil-baunilha.webp",
+          "alt": "Refil azul de 2,52 kg do hipercalórico Massa Nitro Probiótica sabor Baunilha, de frente.",
+          "caption": "Massa Nitro Refil 2,52 kg no sabor Baunilha. Foto: Probiótica.",
+          "objectFit": "contain",
+          "aspectRatio": 0.693,
+          "href": "https://www.probiotica.com.br/massa-nitro-refil-/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi"
+        },
+        "links": [
+          {
+            "label": "Ver Massa Nitro Refil 2,52 kg na Probiótica",
+            "href": "https://www.probiotica.com.br/massa-nitro-refil-/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi",
+            "sponsored": true
+          }
+        ]
+      },
+      {
+        "heading": "Mass Monster 3200 3 kg: proteína concentrada, vitaminas e a conta do \"3200\"",
+        "paragraphs": [
+          "A Mass Monster 3200 entrega concentração maior de proteína por grama de pó e acrescenta clara de ovo desidratada, 12 vitaminas e 8 minerais à fórmula.",
+          "O verso da embalagem associa as \"até 3.200 kcal\" a cinco porções preparadas com leite integral. No sabor Morango, cada porção de pó tem 492 kcal. Cinco porções preparadas com água somariam 2.460 kcal.",
+          "A tabela do sabor Morango declara ainda 94 g de carboidratos, zero gordura e 443 mg de sódio na porção de 130 g. Na composição proteica entram albumina, soro do leite concentrado e isolado e colágeno hidrolisado, adoçados com sucralose. O modo de preparo pede cinco dosadores em 250 mL de água, leite integral ou desnatado; ajuste quantidades apenas com acompanhamento profissional."
+        ],
+        "image": {
+          "src": "/images/reviews/probiotica/probiotica-mass-monster-3200-morango-verso.webp",
+          "alt": "Recorte do verso da embalagem da Mass Monster 3200 sabor Morango destacando a sugestão de uso de 5 porções (650 g) com leite integral para obter até 3.200 calorias diárias.",
+          "caption": "Detalhe do verso da Mass Monster 3200 Morango com a indicação das 5 porções (650 g) em leite integral. Foto: Probiótica.",
+          "objectFit": "contain",
+          "aspectRatio": 2.438,
+          "href": "https://www.probiotica.com.br/mass-monster-3200-3kg/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi"
+        },
+        "links": [
+          {
+            "label": "Ver Mass Monster 3200 3 kg na Probiótica",
+            "href": "https://www.probiotica.com.br/mass-monster-3200-3kg/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi",
+            "sponsored": true
+          }
+        ]
+      },
+      {
+        "heading": "Tabela comparativa e valores com o cupom no carrinho",
+        "paragraphs": [
+          "Na comparação por 100 g de pó, a Massa Nitro sai na frente por caloria e a Mass Monster 3200 vence pelo custo da proteína.",
+          "Conta nossa: dividimos o peso líquido da embalagem pela porção declarada na tabela nutricional para chegar ao total de energia e proteína de cada pacote, aplicando o preço exibido no cartão e o valor em reais com PRO10EMCASACOMCECILIA no carrinho."
+        ],
+        "comparisonTable": {
+          "caption": "Preços no cartão em 01/12/2026 e totais em reais com PRO10EMCASACOMCECILIA no carrinho, sem preço riscado de referência. O Chocolate declara 1 g de fibra por porção.",
+          "headers": [
+            "Produto e sabor",
+            "Porção e rendimento",
+            "Por 100 g (kcal / carb / prot)",
+            "Cartão / com código",
+            "Por 1.000 kcal (cartão / código)",
+            "Por 100 g proteína (cartão / código)"
+          ],
+          "rows": [
+            [
+              "[Massa Nitro 2,52 kg (Baunilha e Morango)](https://www.probiotica.com.br/massa-nitro-refil-/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi)",
+              "120 g (21 porções)",
+              "380 kcal / 80,0 g / 13,3 g",
+              "R$ 105,89 / R$ 103,77",
+              "R$ 11,06 / R$ 10,84",
+              "R$ 31,51 / R$ 30,88"
+            ],
+            [
+              "[Massa Nitro 2,52 kg (Chocolate)](https://www.probiotica.com.br/massa-nitro-refil-/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi)",
+              "120 g (21 porções)",
+              "382,5 kcal / 80,0 g / 13,3 g",
+              "R$ 105,89 / R$ 103,77",
+              "R$ 10,99 / R$ 10,77",
+              "R$ 31,51 / R$ 30,88"
+            ],
+            [
+              "[Mass Monster 3200 3 kg (Morango)](https://www.probiotica.com.br/mass-monster-3200-3kg/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi)",
+              "130 g (~23 porções)",
+              "378,5 kcal / 72,3 g / 23,1 g",
+              "R$ 186,40 / R$ 167,76",
+              "R$ 16,42 / R$ 14,78",
+              "R$ 26,92 / R$ 24,23"
+            ]
+          ]
+        },
+        "image": {
+          "src": "/images/reviews/probiotica/probiotica-hipercaloricos-tabelas-nutricionais.webp",
+          "alt": "Comparação lado a lado das tabelas nutricionais oficiais da Massa Nitro Baunilha 2,52 kg e da Mass Monster 3200 Morango 3 kg.",
+          "caption": "Tabelas nutricionais oficiais: Massa Nitro Baunilha à esquerda e Mass Monster 3200 Morango à direita. Imagens: Probiótica.",
+          "objectFit": "contain",
+          "aspectRatio": 1.016
+        },
+        "postParagraphs": [
+          "No pagamento à vista no Pix (antes do código), a Massa Nitro sai por R$ 102,71 e a Mass Monster 3200 por R$ 177,08.",
+          "Com o [cupom Probiótica](/cupons/probiotica) PRO10EMCASACOMCECILIA (até 10% OFF em todas as formas de pagamento), cada item chega aos valores da quarta coluna; ao juntar a Mass Monster 3200 com o [Hiper 100% Whey 900 g](https://www.probiotica.com.br/hiper-100-whey-900g/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi) no mesmo carrinho, o subtotal caiu de R$ 311,30 para R$ 283,92 mantendo frete grátis em São Paulo. Pela regra de frete da loja, o mínimo regional considera o total já com desconto — veja o passo a passo completo em [como usar o cupom da Probiótica](/reviews/cupom-probiotica-como-usar)."
+        ]
+      },
+      {
+        "heading": "Calorias por porção e o que os rótulos respondem sobre engordar",
+        "paragraphs": [
+          "Nenhum dos dois produtos promete ganho de peso isolado: o efeito na balança depende do saldo calórico inteiro do dia, não de um único suplemento.",
+          "Preparadas apenas em água, as porções entregam carga energética parecida entre as duas fórmulas; o salto calórico aparece ao bater o pó com leite integral ou somar mais porções diárias. Defina quantidades e metas com um nutricionista ou médico."
+        ]
+      },
+      {
+        "heading": "Lactose, alergênicos e alternativa zero lactose no catálogo",
+        "paragraphs": [
+          "Quem precisa cortar lactose deve descartar os dois hipercalóricos, pois ambos declaram presença de lactose no rótulo e nos avisos obrigatórios.",
+          "A Massa Nitro avisa derivados de leite e soja, podendo conter ovo; a Mass Monster 3200 declara derivados de leite, ovo e soja. Quem procura whey zero lactose na marca encontra o 100% Pure Whey Zero Lactose 900 g (que ainda cita derivados de leite para alérgicos) — confira as tabelas por sabor no [guia do whey da Probiótica](/reviews/whey-probiotica-qual-escolher). Para alergias, leia sempre a embalagem entregue."
+        ]
+      },
+      {
+        "heading": "Qual escolher entre Massa Nitro e Mass Monster 3200",
+        "paragraphs": [
+          "Fique com a Massa Nitro Refil 2,52 kg para pagar menos por 1.000 kcal e escolher entre três sabores; escolha a Mass Monster 3200 se você prefere 23,1 g de proteína por 100 g, albumina na fórmula e 12 vitaminas com 8 minerais.",
+          "Para olhar o hipercalórico de outra marca parceira na mesma proposta, veja também o [guia de hipercalórico Black Skull](/reviews/hipercalorico-black-skull-qual-escolher). Procure um nutricionista ou médico antes de começar o uso e aplique o [cupom Probiótica](/cupons/probiotica) PRO10EMCASACOMCECILIA no carrinho antes de pagar."
+        ],
+        "emphasis": "A Massa Nitro entrega calorias mais baratas (R$ 10,84 por 1.000 kcal no Baunilha e Morango e R$ 10,77 no Chocolate); a Mass Monster 3200 só compensa o valor maior quando a prioridade é proteína mais alta por 100 g e mix de vitaminas."
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Massa Nitro ou Mass Monster: qual vale mais por caloria? A Massa Nitro vence no custo por 1.000 kcal no comparativo acima, enquanto a Mass Monster 3200 vence em proteína por 100 g e mix de vitaminas.",
+          "Qual é o cupom da Probiótica? É o PRO10EMCASACOMCECILIA, com até 10% OFF no site oficial em todas as formas de pagamento, somando com promoções do catálogo; veja as regras na página do [cupom Probiótica](/cupons/probiotica).",
+          "Hipercalórico da Probiótica engorda? Os rótulos não prometem ganho de peso isolado e apenas informam as calorias de cada porção na tabela acima; consulte um nutricionista ou médico para ajustar a dieta.",
+          "A Probiótica tem hipercalórico zero lactose? Os dois hipercalóricos comparados contêm lactose. Quem procura whey sem lactose da marca pode conferir o [guia do whey da Probiótica](/reviews/whey-probiotica-qual-escolher).",
+          "Por que a Mass Monster leva 3200 no nome? Como explica o verso da embalagem, o número considera cinco porções diárias batidas com leite integral; veja a comparação com o preparo em água no capítulo da Mass Monster."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1626,
+    "slug": "pre-treino-probiotica-epic-e-bom",
+    "locale": "pt",
+    "title": "Pré-treino Probiótica Epic: 200 mg de cafeína por porção, sabores e custo por dose",
+    "seoTitle": "Pré-treino Probiótica Epic: 200 mg de cafeína por porção",
+    "type": "Guia de Produto",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "Pelo rótulo, o Epic 300 g traz 200 mg de cafeína, 2.000 mg de beta-alanina e 1.200 mg de taurina em 5 g. Veja corantes nos 6 sabores, preparo e preço por dose.",
+    "metaDescription": "Com PRO10EMCASACOMCECILIA, até 10% OFF na Probiótica. Pré-treino Epic 300 g: 200 mg de cafeína em 5 g, preparo, sabores e custo por dose.",
+    "publishedAt": "1 de dezembro de 2026",
+    "publishedAtISO": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "draft": false,
+    "isNew": true,
+    "image": "/images/reviews/probiotica/pre-treino-probiotica-epic-e-bom-capa.webp",
+    "imageAlt": "Potes de 300 g do pré-treino Epic da Probiótica nos sabores Melancia e Tipo Energético. A capa mostra o logo Probiótica e o cupom PRO10EMCASACOMCECILIA até 10% OFF.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "decision": {
+      "takeIf": [
+        "Leve o Epic 300 g se você busca pré-treino em pote com 200 mg de cafeína, 2.000 mg de beta-alanina e 1.200 mg de taurina na porção de 5 g.",
+        "Leve a Beta Alanina 100% Pure 150 g se você procura apenas o aminoácido isolado sem cafeína, sem taurina e sem corantes na fórmula."
+      ],
+      "skipIf": [
+        "Passe no Epic se você evita cafeína, está gestante, amamentando ou tem menos de 19 anos: o rótulo traz restrições claras e não há versão descafeinada do produto.",
+        "Passe nos sabores com amarelo tartrazina se você restringe esse corante: ele aparece nos rótulos de Limão e Tipo Energético."
+      ]
+    },
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "Confira o pré-treino Epic 300 g no site oficial da Probiótica com o cupom PRO10EMCASACOMCECILIA (até 10% OFF).",
+      "label": "Ir para a Probiótica",
+      "url": "https://www.probiotica.com.br?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi",
+      "sponsored": true
+    },
+    "coupon": "PRO10EMCASACOMCECILIA",
+    "affiliate": "probiotica",
+    "editorialNote": "Podemos receber comissão pelo cupom e pelos links. Ninguém da equipe provou os produtos.",
+    "relatedArticles": [
+      {
+        "slug": "probiotica-e-boa"
+      },
+      {
+        "slug": "probiotica-e-confiavel"
+      },
+      {
+        "slug": "cupom-probiotica-como-usar"
+      },
+      {
+        "slug": "pre-treino-exquenta-mais-mu-e-bom"
+      }
+    ],
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "O Epic 300 g rende 60 porções de 5 g com 200 mg de cafeína (R$ 1,45 por dose, até 10% OFF), ficando em R$ 87,11 no teste do carrinho com PRO10EMCASACOMCECILIA. No site, o Pix sem cupom aparecia a R$ 86,22. O teste do cupom foi feito sobre o cartão; veja sabores e restrições abaixo."
+        ]
+      },
+      {
+        "heading": "Composição do Epic 300 g: ativos, preparo e advertências",
+        "paragraphs": [
+          "Indicado apenas para maiores de 19 anos sem restrição à cafeína, o Epic declara nos seis sabores 200 mg de cafeína, 2 g de beta-alanina e 1,2 g de taurina por porção de 5 g. O rótulo orienta que gestantes, lactantes e crianças não o consumam.",
+          "A loja informa: dilua um dosador raso em 150 mL de água gelada e consuma uma porção ao dia antes do treino, respeitando o limite diário da embalagem.",
+          "As embalagens informam ausência de glúten e de lactose, com alerta de que o pó pode conter leite, ovo e soja. Quem tem sensibilidade a estimulantes, hipertensão ou qualquer condição clínica deve procurar um nutricionista ou médico antes do uso."
+        ],
+        "image": {
+          "src": "/images/reviews/probiotica/probiotica-pre-treino-epic-300g-limao.webp",
+          "alt": "Pote azul de 300 g do pré-treino Epic Probiótica sabor Limão, de frente.",
+          "caption": "Pré-Treino Epic 300 g no sabor Limão. Foto: Probiótica.",
+          "objectFit": "contain",
+          "aspectRatio": 0.949,
+          "href": "https://www.probiotica.com.br/epic-300g/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi"
+        },
+        "links": [
+          {
+            "label": "Ver Pré-Treino Epic 300 g na Probiótica",
+            "href": "https://www.probiotica.com.br/epic-300g/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi",
+            "sponsored": true
+          }
+        ]
+      },
+      {
+        "heading": "Tabela nutricional e diferenças de ingredientes entre os 6 sabores",
+        "paragraphs": [
+          "Os corantes artificiais, os açúcares e a presença de isomaltulose mudam de um sabor para outro, enquanto a concentração dos três ativos principais permanece igual nos seis potes.",
+          "Os seis sabores levam sucralose como edulcorante, sem quantidades significativas de gorduras, fibras ou sódio. Confira o que muda na lista de ingredientes:"
+        ],
+        "bullets": [
+          "**Limão:** 5 kcal e 1,2 g de carboidrato (0,6 g de açúcares totais e adicionados), com isomaltulose e corantes artificiais amarelo tartrazina (INS 102) e azul brilhante FCF.",
+          "**Tipo Energético:** 4 kcal e 1,1 g de carboidrato (0,4 g de açúcares totais e adicionados), com isomaltulose e corante artificial tartrazina (INS 102).",
+          "**Melancia:** 5 kcal e 1,2 g de carboidrato (1,1 g de açúcares totais e 0,6 g adicionados), com isomaltulose e corante artificial vermelho 40.",
+          "**Brazilian Fruits:** 5 kcal e 1,2 g de carboidrato (0,8 g de açúcares totais e adicionados), com isomaltulose e corantes artificiais amaranto e azul brilhante FCF.",
+          "**Guaraná com Laranja:** 4 kcal e 1,1 g de carboidrato (0,3 g de açúcares totais e adicionados), sem isomaltulose declarada e com corante artificial caramelo IV.",
+          "**Frutas Vermelhas:** 5 kcal e 1,2 g de carboidrato (0,1 g de açúcares totais e adicionados), sem isomaltulose declarada e com corantes artificiais amaranto e azul brilhante FCF."
+        ],
+        "image": {
+          "src": "/images/reviews/probiotica/probiotica-epic-300g-tabela-limao.webp",
+          "alt": "Tabela nutricional oficial do pré-treino Epic 300 g sabor Limão mostrando 60 porções de 5 g, 2.000 mg de beta-alanina, 200 mg de cafeína e 1.200 mg de taurina.",
+          "caption": "Tabela nutricional oficial do Epic 300 g no sabor Limão. Imagem: Probiótica.",
+          "objectFit": "contain",
+          "aspectRatio": 1.238
+        }
+      },
+      {
+        "heading": "Quanto custa o Epic por porção",
+        "paragraphs": [
+          "Nos valores registrados, o Pix à vista sem cupom ficou R$ 0,89 abaixo do teste no carrinho sobre o cartão com código, mantendo a dose abaixo de R$ 1,50 nos seis sabores.",
+          "Conta nossa: dividimos o preço do pote pelo número de doses declarado no rótulo para comparar quanto sai cada porção nas três leituras."
+        ],
+        "comparisonTable": {
+          "caption": "Preços no cartão, no Pix à vista e no carrinho com PRO10EMCASACOMCECILIA em 01/12/2026; conta sobre 60 porções de 5 g por pote de 300 g, sem considerar frete nem preço riscado.",
+          "headers": [
+            "Modalidade de pagamento",
+            "Valor do pote de 300 g",
+            "Rendimento",
+            "Custo por dose"
+          ],
+          "rows": [
+            [
+              "Cartão no site (exibido)",
+              "R$ 88,89",
+              "60 doses",
+              "R$ 1,48"
+            ],
+            [
+              "Carrinho com PRO10EMCASACOMCECILIA",
+              "R$ 87,11",
+              "60 doses",
+              "R$ 1,45"
+            ],
+            [
+              "À vista no Pix (exibido)",
+              "R$ 86,22",
+              "60 doses",
+              "R$ 1,44"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "O [cupom Probiótica](/cupons/probiotica) PRO10EMCASACOMCECILIA dá até 10% OFF em todas as formas de pagamento e abateu R$ 1,78 no teste feito sobre o valor de cartão no carrinho, sem avançar até a seleção de Pix no pagamento.",
+          "Veja onde colar o código e conferir a linha de descontos antes de pagar no guia de [como usar o cupom da Probiótica](/reviews/cupom-probiotica-como-usar)."
+        ]
+      },
+      {
+        "heading": "Versão sem cafeína, sachê e sabor maçã verde: o que existe no catálogo",
+        "paragraphs": [
+          "O Epic é vendido apenas em pote com estimulante e não possui versão sem cafeína, sachê individual nem sabor maçã verde nessa linha.",
+          "Para quem evita cafeína, a loja vende separadamente a [100% Pure Beta Alanina 150 g](https://www.probiotica.com.br/100-pure-beta-alanina-150g/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi), suplemento de ingrediente isolado que traz apenas beta-alanina e dióxido de silício no rótulo oficial (sem cafeína, taurina, corantes ou lactose). O pote rende 75 porções de 2 g diluídas em 300 mL de água gelada e custa R$ 59,89 no cartão (R$ 0,80 por porção) ou R$ 58,09 no Pix, sem valor de cupom simulado."
+        ],
+        "image": {
+          "src": "/images/reviews/probiotica/probiotica-100-pure-beta-alanina-150g.webp",
+          "alt": "Pote azul de 150 g do suplemento 100% Pure Beta Alanina da Probiótica, sem cafeína.",
+          "caption": "100% Pure Beta Alanina 150 g, suplemento isolado sem cafeína vendido pela marca. Foto: Probiótica.",
+          "objectFit": "contain",
+          "aspectRatio": 0.932,
+          "href": "https://www.probiotica.com.br/100-pure-beta-alanina-150g/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi"
+        },
+        "links": [
+          {
+            "label": "Ver 100% Pure Beta Alanina 150 g na Probiótica",
+            "href": "https://www.probiotica.com.br/100-pure-beta-alanina-150g/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi",
+            "sponsored": true
+          }
+        ]
+      },
+      {
+        "heading": "Quem escolhe o Epic e quem passa para outra opção",
+        "paragraphs": [
+          "Escolha o Epic 300 g se você procura pré-treino em pote com custo de R$ 1,45 por dose usando o código; passe se você evita estimulantes, tem restrições do rótulo para idade ou gestação ou rejeita corantes artificiais como a tartrazina de Limão e Tipo Energético.",
+          "Para conhecer outras linhas e atendimento da loja, veja [Probiótica é boa?](/reviews/probiotica-e-boa) e [Probiótica é confiável?](/reviews/probiotica-e-confiavel). Quem olha opções de outras parceiras sem disputa direta pode ler [pré-treino Exquenta Mais Mu](/reviews/pre-treino-exquenta-mais-mu-e-bom) e [pré-treino Black Skull BOPE ou Bone Crusher](/reviews/pre-treino-black-skull-bope-ou-bone-crusher). Antes de iniciar o uso, procure um nutricionista ou médico e aplique o [cupom Probiótica](/cupons/probiotica) PRO10EMCASACOMCECILIA no carrinho."
+        ],
+        "emphasis": "No Epic 300 g, os três ativos e o preço não mudam entre os seis sabores: o que decide a compra é tolerar estimulantes e escolher um sabor sem tartrazina quando houver restrição."
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Epic Probiótica tem quantos mg de cafeína? O rótulo declara 200 mg de cafeína por porção de 5 g nos seis sabores; veja a tabela nutricional e o preparo acima.",
+          "Qual é o cupom da Probiótica? É o PRO10EMCASACOMCECILIA, válido em todas as formas de pagamento com até 10% OFF no site oficial; confira as regras na página do [cupom Probiótica](/cupons/probiotica).",
+          "Existe Epic Probiótica sem cafeína? Os seis sabores do Epic têm cafeína. A Probiótica também vende beta-alanina isolada, cuja lista de ingredientes não inclui cafeína.",
+          "O pré-treino Epic é vendido em sachê ou sabor maçã verde? Não: a linha é comercializada apenas em pote único nos seis sabores listados na seção de ingredientes acima.",
+          "Qual sabor do Epic contém tartrazina? As embalagens de Limão e Tipo Energético listam corante artificial amarelo tartrazina nos ingredientes; confira a lista completa dos seis sabores acima."
         ]
       }
     ]
