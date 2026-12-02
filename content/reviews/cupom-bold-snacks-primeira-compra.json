@@ -66,7 +66,7 @@
       "heading": "Quanto o cupom tira: a conta do teste",
       "paragraphs": [
         "No nosso teste, no checkout de 02/12, o CECILIA15 tirou 10% de cada produto, inclusive do whey, que já estava em promoção: o código entrou sobre o preço promocional.",
-        "O preço de vitrine muda, então a conta do seu pedido é a do resumo do checkout."
+        "Somados, os dois itens caíram de R$ 368,00 para R$ 331,20, com entrega grátis no resumo. O preço de vitrine muda, então a conta do seu pedido é a do resumo do checkout."
       ],
       "comparisonTable": {
         "caption": "Os dois produtos do carrinho de teste na BOLD Snacks, sem frete. O frete sai pelo CEP no checkout.",
@@ -120,7 +120,7 @@
       "heading": "O que pedir na primeira caixa",
       "paragraphs": [
         "A primeira escolha é o formato e o tamanho da barra. A tabela mostra o custo com os 10% do teste sobre o preço de tabela de cada caixa; só a Caixa Mista de 21 g passou pelo carrinho, e as demais linhas são cálculos.",
-        "O BOLD 21 g tem o menor custo por proteína declarada entre essas linhas. Esse total inclui as fontes da fórmula: 21 g, 14 g e Crunch trazem colágeno, sem proporção informada. Wafer e Tube não o citam nos ingredientes. A tabela não mede qualidade nem equivalência entre essas proteínas."
+        "O BOLD 21 g tem o menor custo por proteína declarada entre essas linhas. Fora da tabela, a Crunch Caixa Mista estava em oferta na vitrine, por R$ 159,00: com o código, R$ 143,10, ou R$ 66,25 por 100 g de proteína. Esse total inclui as fontes da fórmula: 21 g, 14 g e Crunch trazem colágeno, sem proporção informada. Wafer e Tube não o citam nos ingredientes. A tabela não mede qualidade nem equivalência entre essas proteínas."
       ],
       "comparisonTable": {
         "caption": "Caixas de 12 unidades. Cálculo com 10% sobre o preço de tabela, sem frete; teste individual apenas com a Caixa Mista de 21 g. Proteína total declarada, não apenas proteína do leite.",
@@ -166,7 +166,7 @@
       "paragraphs": [
         "Na segunda compra você digita o mesmo CECILIA15, no mesmo campo do checkout.",
         "O BOLD Club é uma compra recorrente, mensal ou a cada 2 meses. Após o prazo de arrependimento, há permanência mínima de dois ciclos; o desconto promocional visto na adesão não confirma o preço das cobranças seguintes.",
-        "No teste mais recente, a Caixa Mista na assinatura mensal estava em R$ 152,00, e o CECILIA15 abateu R$ 15,20: subtotal de R$ 136,80. A compra única da mesma caixa estava em R$ 179,00. O print abaixo é do teste da Black Friday, com o código a 20%.",
+        "No teste mais recente, a Caixa Mista na assinatura mensal estava em R$ 152,00, e o CECILIA15 abateu R$ 15,20: subtotal de R$ 136,80, com frete grátis e um brinde do clube. A compra única da mesma caixa estava em R$ 179,00. O print abaixo é do teste da Black Friday, com o código a 20%.",
         "O cashback da loja, até 10% do valor da compra de volta como cupom para a próxima, é outra vantagem. Pela política, ele não se usa junto com outros cupons nem vale em produto em promoção. O site aceita um cupom por pedido."
       ],
       "images": [
@@ -181,7 +181,7 @@
     {
       "heading": "Primeiro pedido: o que conferir",
       "bullets": [
-        "**Total com o frete.** O frete sai pelo CEP no checkout e entra no total que você paga.",
+        "**Total com o frete.** O frete sai pelo CEP no checkout e entra no total que você paga. A faixa do site anuncia frete grátis acima de R$ 249; no nosso teste, um pedido de R$ 268,00 que caiu para R$ 241,20 com o código manteve a entrega grátis.",
         "**Desistência.** A loja informa que você pode desistir em até 7 dias da entrega, com a embalagem original sem violação do lacre, a nota fiscal e todos os produtos do pedido.",
         "**Rastreio e reenvio.** O rastreio chega por e-mail, e a loja informa reenvio sem custo em erro da transportadora ou da loja, extravio ou roubo."
       ],

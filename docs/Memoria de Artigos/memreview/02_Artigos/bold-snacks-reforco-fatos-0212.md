@@ -1,0 +1,38 @@
+# BOLD Snacks: fatos e handoffs do reforço (02/12/2026)
+
+Rodada consolidada `v1.2` do programa `05_Demanda` para a **BOLD Snacks** (`slug: bold`, código `CECILIA15`, `10% OFF` confirmado pelo Bruno em `02/12/2026`). Brutos e hashes `SHA-256` em `docs/Memoria de Artigos/memreview/05_Demanda/parceiros/bold/1-bruto/20261202-reforco/FONTE.md`.
+
+## 1. Condição comercial e vitrine pós-campanha (`02/12/2026`)
+- **Percentual atual do `CECILIA15`:** **`10% OFF`** nos quatro testes reais no checkout Shopify em `02/12/2026` (após encerramento da Black BOLD; na campanha de novembro o código aplicou `20%` e `25%`, e o `15` no nome remete à faixa anterior da parceria).
+- **Vitrine e regulamento:** o item `BLACK BOLD` saiu do menu superior da loja e os brindes automáticos por faixa (`R$ 249,01` coqueteleira, `R$ 359,01` térmica e `R$ 699,01` bolsa) encerraram no carrinho e no checkout. Em `/pages/politicas-promocoes`, a loja manteve o texto antigo da Pré-Black (`18/11 a 22/11/2026`) sem publicar regulamento de dezembro.
+- **Faixa de frete grátis:** o topo do site anuncia `"FRETE GRÁTIS ACIMA DE R$ 249"` (a política escrita só informa cálculo pelo CEP).
+- **Quatro testes reais no checkout Shopify (`02/12/2026`, sem abrir `/discount/CECILIA15` e sem dados pessoais):**
+  1. **Teste A (compra única, 1 item):** `1x BOLD Caixa Mista` (`21 g`, `12 un.`) de **`R$ 179,00` por `R$ 161,10`** (`-R$ 17,90`, `10% OFF`, frete de `R$ 10,40` no CEP testado).
+  2. **Teste B (compra única, 2 itens, somando com promoção):** `1x BOLD Caixa Mista` (`R$ 179,00` -> `R$ 161,10`) + `1x BOLD Whey Chocolate ao Leite 450 g` já em oferta (de `R$ 209,00` por `R$ 189,00` -> `R$ 170,10`) = **`R$ 368,00` -> `R$ 331,20`** (`-R$ 36,80`), com **Frete Grátis** e zero brinde de campanha.
+  3. **Teste de piso do Frete Grátis (`R$ 249`):** `1x BOLD Caixa Mista` (`R$ 179,00`) + `1x BOLD Creatina 300 g` (`R$ 89,00`) = **`R$ 268,00` bruto -> `R$ 241,20` pós-cupom** (`-R$ 26,80`), mantendo **Frete Grátis** no checkout (avaliado antes do cupom no teste).
+  4. **Teste C (Assinatura BOLD Club Mensal):** `1x BOLD Caixa Mista` mensal (`R$ 152,00`) + `CECILIA15` = **`R$ 136,80`** (`-R$ 15,20`, `10%`) + brinde do clube (`KIT BOLD CHOCOMALTE 14G` grátis) + Frete Grátis (permanência mínima de 2 ciclos; a política escrita não garante acúmulo automático).
+
+## 2. Preços regulares, assinatura e rótulos (`02/12/2026`)
+- **Barras (caixas de 12 unidades):**
+  - `BOLD 21 g` (`60 g`, `21 g` prot.): **`R$ 179,00`** (`R$ 14,92`/barra; `R$ 71,03`/`100 g` prot.); com `10%`: **`R$ 161,10`** (`R$ 13,43`/barra; **`R$ 63,93`/`100 g` prot.**; `R$ 0,64`/g). Sabor `Mousse de Maracujá` em oferta a `R$ 159,00` (`R$ 143,10` com `10%`).
+  - `BOLD 14 g` (`40 g`, `14 g` prot.): **`R$ 129,00`** (`R$ 10,75`/barra; `R$ 76,79`/`100 g` prot.); com `10%`: **`R$ 116,10`** (`R$ 9,68`/barra; **`R$ 69,11`/`100 g` prot.**; `R$ 0,69`/g). `Cookies Black 14 g` tem tabela HTML publicada (`157 kcal`, `14 g` prot., `2,5 g` açúcares totais).
+  - `BOLD Crunch` (`60 g`, `18 g` prot.): **`R$ 179,00`** nos sabores avulsos (`R$ 161,10` com `10%`; **`R$ 74,58`/`100 g` prot.**; `R$ 0,75`/g) e **`R$ 159,00`** na `Crunch Caixa Mista` (`R$ 143,10` com `10%`; `R$ 11,93`/barra; **`R$ 66,25`/`100 g` prot.**).
+  - `BOLD Wafer` e `BOLD Tube` (`40 g`, `10 g` prot.): **`R$ 119,00`** (`R$ 9,92`/und.; `R$ 99,17`/`100 g` prot.); com `10%`: **`R$ 107,10`** (`R$ 8,93`/und.; **`R$ 89,25`/`100 g` prot.**; `R$ 0,89`/g). Sabor `Speculoos` a `R$ 109,00` nos dois (`R$ 98,10` com `10%`).
+  - `BOLD Caixa Mix` (12 un. em 6 sabores entre `21 g`, `Crunch` e `Tube`): **`R$ 139,00`** (de `R$ 159,00`; `R$ 125,10` com `10%`).
+- **Assinatura BOLD Club (`/pages/bold-club`, modal oficial em `02/12/2026`):** `BOLD 21 g` `R$ 152,00` | `BOLD 14 g` `R$ 109,00` | `Crunch` `R$ 152,00` | `Wafer` **`R$ 101,00`** (`R$ 8,42`/und., caiu dos `R$ 114,90` de novembro) | `Tube` `R$ 101,00` (`R$ 8,42`/und.) | `Whey 900 g` `R$ 279,65` (5 sabores no modal; `Creme de Coco` ainda fora).
+- **Whey BOLD 3W (`30 g` dose, `22 g` proteína):**
+  - `Pacote 900 g` (`30 doses`): `R$ 329,00` -> **`R$ 296,10`** com `10%` (`R$ 9,87`/dose; **`R$ 44,86`/`100 g` prot.**). Novo sabor **`Creme de Coco`** (`/products/bold-whey-coco-900g`, só em `900 g` e combo): `122 kcal`, `3,9 g` carb, `2,3 g` açúcares totais (`0 g` adicionados), `22 g` proteínas, `2 g` gorduras totais (`1,2 g` saturadas), `0,2 g` fibra, `45 mg` sódio; leva `leite de coco em pó` e declara derivados de leite e soja (instantaneização), lactose e glúten.
+  - `Pacote 450 g` (`15 doses`): `R$ 189,00` -> **`R$ 170,10`** no carrinho com `10%` (`R$ 11,34`/dose; **`R$ 51,55`/`100 g` prot.**).
+  - `Kit 10 sachês 30 g` (`10 doses`): `R$ 139,00` -> **`R$ 125,10`** com `10%` (`R$ 12,51`/sachê; **`R$ 56,86`/`100 g` prot.**).
+- **Creatina BOLD 300 g (`/products/bold-creatina`):** `R$ 89,00` (`R$ 80,10` com `10%`), sem tabela nutricional HTML, sem lista de ingredientes, sem selo Creapure e sem laudo publicado (pauta segue bloqueada no estoque).
+
+## 3. Reclame Aqui (`02/12/2026`) e acordo Ferrero
+- **Janela de 6 meses (`01/06/2026 a 30/11/2026`):** reputação **Boa**, nota **`7,6/10`**, **`127`** reclamações recebidas, **`100%`** respondidas (`0` aguardando), **`47`** avaliadas, **`80,9%`** resolvidas, **`63,8%`** voltariam a fazer negócio (`36,2%` não voltariam), nota do consumidor **`6,45`**, tempo médio **`6 dias e 1 hora`**.
+- **12 meses (`01/12/2025 a 30/11/2026`):** Boa **`7,7/10`**, `362` reclamações, `100%` respondidas, `82,7%` resolvidas, `63,6%` voltariam, `4 dias e 19 horas`.
+- **Geral (`02/12/2023 a 01/12/2026`):** Boa **`7,7/10`**, `844` reclamações, `100%` respondidas, `79,8%` resolvidas, `65,9%` voltariam, `4 dias e 4 horas`; `Atraso na entrega` lidera com `22,13%` (`187` queixas). Alerta contra golpes (`"48 barras de proteína por 99,90"`) e CNPJ `28.866.724/0001-31` mantidos.
+- **Ferrero / CADE:** acordo anunciado pela Ferrero em `18/03/2026`, sem confirmação pública de fechamento nas fontes primárias consultadas; `in.gov.br` rejeitou leitura direta do DOU por WAF (`Support ID 572286198714900906`), então o texto retira `"depende da aprovação do Cade"` sem citar agregador secundário.
+
+## 4. Handoffs prontos (aguardando execução das sessões donas)
+1. **Sessão de Cupons (`/cupons/bold` em `src/lib/couponsData.ts`):** atualizar `discount` para `'10% OFF'` (`discountNumber: 10`, `lastVerified` / `testedAt: '2026-12-02'`), `metaTitle`, `longDescription`, `metaDescription`, `aboutBrand`, `testNote` (com os testes A/B/piso/C de `02/12`), corrigir `stacking[0]` (`R$ 179,00 -> R$ 161,10` e `Whey 450 g` `R$ 189,00 -> R$ 170,10`), registrar a faixa de frete grátis acima de `R$ 249` (`R$ 268,00 -> R$ 241,20` com entrega grátis no teste) e incluir na FAQ do nome `CECILIA15` a referência aos `15%` anteriores e aos `20%`/`25%` da Black Friday que podem voltar em novas ações, valendo o resumo do checkout no momento da compra.
+2. **Sessão de Campanhas:** remover o arquivo de campanha encerrada `bold-black-friday-2026.json`.
+3. **Sessão de Pautas / Job 1 (`BO10` - `barra-bold-ou-yopro`):** em `https://loja.nutrata.com.br/barras-de-proteina/nutrata-yopro` (Nutrata, CNPJ `17.103.570/0001-00`) constam 2 sabores oficiais de `55 g` a **`R$ 150,00`** no display c/ 12 (`R$ 12,50`/barra; **`R$ 83,33`/`100 g` prot.**), ambos com **`15 g` de proteína**, **`2,7 g` de açúcares totais** (`0 g` adicionados), `11 g` gorduras (`8,5 g` saturadas), `5 g` fibras, `99 mg` sódio e **`CONTÉM LACTOSE. NÃO CONTÉM GLÚTEN`**: **Chocolate** (`229 kcal`, `15 g` carb) e **Morango com Chocolate Branco** (`233 kcal`, `16 g` carb). Prints das embalagens oficiais verificados em `1-bruto/20261202-reforco/`.

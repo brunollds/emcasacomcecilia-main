@@ -73,7 +73,7 @@
         "Sabores diferentes da mesma linha podem ter preços do dia diferentes, por isso há faixas."
       ],
       "comparisonTable": {
-        "caption": "Preço cheio da caixa e preço do dia em 26/11, sem frete. Por unidade e por grama de proteína são contas nossas; a coluna com código aplica 10% sobre a tabela (CECILIA15, na BOLD, e MMEMCASACOMCECILIA, na Mais Mu). A Bendu não tem desconto na página nem código nosso.",
+        "caption": "Preço cheio da caixa e preço do dia (BOLD em 02/12; Mais Mu e Bendu em 26/11), sem frete. Por unidade e por grama de proteína são contas nossas; a coluna com código aplica 10% sobre a tabela (CECILIA15, na BOLD, e MMEMCASACOMCECILIA, na Mais Mu). A Bendu não tem desconto na página nem código nosso.",
         "headers": [
           "Produto (caixa)",
           "Unidade e proteína",
@@ -89,7 +89,7 @@
             "60 g; 21 g",
             "Contém",
             "R$ 179,00",
-            "R$ 149 a R$ 159",
+            "R$ 159 a R$ 179",
             "R$ 0,71",
             "R$ 0,64"
           ],
@@ -98,7 +98,7 @@
             "40 g; 14 g",
             "Contém",
             "R$ 129,00",
-            "R$ 99 a R$ 109",
+            "R$ 129,00",
             "R$ 0,77",
             "R$ 0,69"
           ],
@@ -107,7 +107,7 @@
             "60 g; 18 g",
             "Contém",
             "R$ 179,00",
-            "R$ 159",
+            "R$ 159 a R$ 179",
             "R$ 0,83",
             "R$ 0,75"
           ],
@@ -116,7 +116,7 @@
             "40 g; 10 g",
             "Contém",
             "R$ 119,00",
-            "R$ 89 a R$ 109",
+            "R$ 109 a R$ 119",
             "R$ 0,99",
             "R$ 0,89"
           ],
@@ -290,7 +290,7 @@
       "heading": "Como comprar com código na BOLD e na Mais Mu",
       "paragraphs": [
         "Cada código vale só na loja dele. Na BOLD, o CECILIA15 deu 10% no nosso teste mais recente, apesar do 15 no nome, e o link abaixo já leva o código; as regras estão em [cupom BOLD](/cupons/bold). Na Mais Mu, o MMEMCASACOMCECILIA dá 10%, digitado no checkout; as regras estão em [cupom Mais Mu](/cupons/mais-mu). Os dois códigos entram sobre o preço em promoção, então o valor no carrinho fica abaixo do da coluna \"Com o código\" da tabela. Na Mais Mu, o Pix tira mais 3%.",
-        "Na Mais Mu, a faixa do site anuncia frete grátis acima de R$ 299 em Sul, Sudeste e Centro-Oeste. Na BOLD, o frete sai pelo CEP no carrinho."
+        "Na Mais Mu, a faixa do site anuncia frete grátis acima de R$ 299 em Sul, Sudeste e Centro-Oeste. Na BOLD, a faixa do topo anuncia frete grátis acima de R$ 249, e o frete sai pelo CEP no checkout."
       ],
       "links": [
         {
