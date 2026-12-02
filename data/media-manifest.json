@@ -32186,6 +32186,168 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/belive/pao-sem-gluten-belive-alergenicos.webp",
+      "local_url": "/images/reviews/belive/pao-sem-gluten-belive-alergenicos.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 47800,
+      "sha256": "39e34a54c00258fa076789c9c5979cf0b41e2a7c298b59c4f7b154ade8d16235",
+      "width": 1070,
+      "height": 511,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "pao-sem-gluten-belive-alergenicos.webp",
+      "storage_filename": "pao-sem-gluten-belive-alergenicos.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/pao-sem-gluten-belive.json",
+        "src/lib/generated/content-index.ts",
+        "src/lib/generated/media-delivery-map.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/pao-sem-gluten-belive.json",
+          "line": 402,
+          "column": 17,
+          "literal": "/images/reviews/belive/pao-sem-gluten-belive-alergenicos.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 392532,
+          "column": 19,
+          "literal": "/images/reviews/belive/pao-sem-gluten-belive-alergenicos.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/media-delivery-map.json",
+          "line": 4171,
+          "column": 4,
+          "literal": "/images/reviews/belive/pao-sem-gluten-belive-alergenicos.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/39e34a54c00258fa076789c9c5979cf0b41e2a7c298b59c4f7b154ade8d16235/pao-sem-gluten-belive-alergenicos.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/39e34a54c00258fa076789c9c5979cf0b41e2a7c298b59c4f7b154ade8d16235/pao-sem-gluten-belive-alergenicos.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T14:58:37.528Z",
+      "verification_etag_or_digest": "39e34a54c00258fa076789c9c5979cf0b41e2a7c298b59c4f7b154ade8d16235",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/belive/pao-sem-gluten-belive-capa.webp",
+      "local_url": "/images/reviews/belive/pao-sem-gluten-belive-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 88624,
+      "sha256": "009f81fa0add5baf74604418019775ceb303170d1fe2653853fd23a29994d2a4",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "pao-sem-gluten-belive-capa.webp",
+      "storage_filename": "pao-sem-gluten-belive-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/pao-sem-gluten-belive.json",
+        "src/lib/generated/content-index.ts",
+        "src/lib/generated/media-delivery-map.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/pao-sem-gluten-belive.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/belive/pao-sem-gluten-belive-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 392154,
+          "column": 15,
+          "literal": "/images/reviews/belive/pao-sem-gluten-belive-capa.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/media-delivery-map.json",
+          "line": 4172,
+          "column": 4,
+          "literal": "/images/reviews/belive/pao-sem-gluten-belive-capa.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/009f81fa0add5baf74604418019775ceb303170d1fe2653853fd23a29994d2a4/pao-sem-gluten-belive-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/009f81fa0add5baf74604418019775ceb303170d1fe2653853fd23a29994d2a4/pao-sem-gluten-belive-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T14:58:37.529Z",
+      "verification_etag_or_digest": "009f81fa0add5baf74604418019775ceb303170d1fe2653853fd23a29994d2a4",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/belive/pao-sem-gluten-belive-pacotes.webp",
+      "local_url": "/images/reviews/belive/pao-sem-gluten-belive-pacotes.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 190934,
+      "sha256": "5613584075403e087101f8d4f87f491efea32a38f61bde0a6a273814544964c5",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "pao-sem-gluten-belive-pacotes.webp",
+      "storage_filename": "pao-sem-gluten-belive-pacotes.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/pao-sem-gluten-belive.json",
+        "src/lib/generated/content-index.ts",
+        "src/lib/generated/media-delivery-map.json"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/pao-sem-gluten-belive.json",
+          "line": 172,
+          "column": 17,
+          "literal": "/images/reviews/belive/pao-sem-gluten-belive-pacotes.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 392302,
+          "column": 19,
+          "literal": "/images/reviews/belive/pao-sem-gluten-belive-pacotes.webp",
+          "authority": "generated"
+        },
+        {
+          "file": "src/lib/generated/media-delivery-map.json",
+          "line": 4173,
+          "column": 4,
+          "literal": "/images/reviews/belive/pao-sem-gluten-belive-pacotes.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/5613584075403e087101f8d4f87f491efea32a38f61bde0a6a273814544964c5/pao-sem-gluten-belive-pacotes.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/5613584075403e087101f8d4f87f491efea32a38f61bde0a6a273814544964c5/pao-sem-gluten-belive-pacotes.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T14:58:37.529Z",
+      "verification_etag_or_digest": "5613584075403e087101f8d4f87f491efea32a38f61bde0a6a273814544964c5",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/belive/salgadinho-proteico-qual-escolher-belive-snack-proteico.webp",
       "local_url": "/images/reviews/belive/salgadinho-proteico-qual-escolher-belive-snack-proteico.webp",
       "media_kind": "image",

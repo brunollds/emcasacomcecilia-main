@@ -9,8 +9,8 @@ coupon: "MAUAD"
 category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Guia de Compra"
-status: "briefing"
-proxima_acao: "Job 2: reler preços de tabela no dia e conferir no rótulo o sódio da cebola, as porções da batata-doce e a validade dos pãozinhos"
+status: "pronto-para-deploy"
+proxima_acao: "Deploy (GO do Bruno); depois, a frase com link no belive-e-boa (seção 4 da Fila)"
 bloqueado_por: "-"
 responsavel: "Claude"
 data_criacao: "2026-12-02"
@@ -20,6 +20,16 @@ idioma_fonte: "pt"
 idiomas_alvo: []
 status_i18n: "nao-aplicavel"
 ---
+
+## Job 2 (02/12/2026, tarde)
+
+- Preços de tabela relidos na Store API: iguais aos do briefing (forma R$ 22,90; pãozinho e bisnaguinha R$ 20,90; combos R$ 91,60, R$ 83,60 e R$ 125,40; kit R$ 207,50). Os avulsos já estavam sem oferta; os combos e o kit seguiam com preço de oferta, que não entra no texto.
+- Kit COMPLETÃO: a descrição da ficha lista 11 pacotes (2 forma tradicional, 1 multigrãos, 1 batata-doce, 2 pãozinho de batata, 1 cebola, 1 cenoura, 1 brioche, 1 bisnaguinha tradicional, 1 multigrãos). Avulsos pelo preço de tabela: R$ 237,90; o kit sai R$ 30,40 abaixo. O "10 pacotes" do texto e da URL é sobra.
+- As nove tabelas nutricionais foram relidas nas imagens das fichas e batem com o briefing. A imagem do pãozinho de cebola traz mesmo 187 mg por 100 g e 193 mg por 50 g: o texto usa só o de 100 g e avisa da inconsistência. A da forma de batata-doce diz 4 porções de 50 g: o texto não cita porções.
+- Validade dos pãozinhos e das bisnaguinhas: nem a ficha nem as fotos oficiais mostram o prazo. O texto diz que a data vem no pacote.
+- Tabela de alergênicos da Belive (`Tabela-de-Alergenicos-JUL2026`): nos pães, ovo e soja em todos e "outras castanhas" só no multigrãos; nenhum "pode conter". Um recorte dela vai no corpo.
+- Frete (página de regras, relida): R$ 170, R$ 250 e R$ 300, iguais.
+- Artigo: `content/reviews/pao-sem-gluten-belive.json` (id 1640). Capa e duas imagens de corpo com fotos oficiais.
 
 # Briefing BL1: Pão sem glúten da Belive, pelo rótulo e pelo preço com o cupom
 
