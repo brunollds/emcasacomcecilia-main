@@ -214240,7 +214240,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "O que a loja vende",
         "paragraphs": [
-          "A loja vende refeições de despensa, como sopas, macarrões e risotos, em avulsos, packs e kits. A Super Aveia, nos dois sabores, estava esgotada na consulta mais recente e por isso não tem link de compra aqui. As refeições exigem preparo; confira o modo e o tempo na embalagem de cada produto. O quadro mostra as linhas e os rendimentos publicados. Os preços estão na loja e, para a campanha, no artigo de Black Friday entre os relacionados."
+          "A loja vende refeições de despensa, como sopas, macarrões e risotos, em avulsos, packs e kits. A Super Aveia, nos dois sabores, estava esgotada na consulta mais recente e por isso não tem link de compra aqui. As refeições exigem preparo; confira o modo e o tempo na embalagem de cada produto. O quadro mostra as linhas e os rendimentos publicados. Os preços estão na loja e, para a Black, no artigo de Black Friday entre os relacionados."
         ],
         "comparisonTable": {
           "headers": [
@@ -214301,7 +214301,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Entrega e frete",
         "paragraphs": [
-          "O prazo só fecha no checkout, pelo CEP. Depois da aprovação do pagamento, a loja leva até 3 dias úteis para preparar e postar o pedido, e o transporte, por transportadora contratada, soma a isso. Na Black, o frete grátis depende de um mínimo de compra que muda por estado: R$ 199 em SP, R$ 249 em RJ, MG, DF e PR e R$ 289 em GO, SC, ES e RS; nos outros estados, o frete sai pelo CEP no checkout. O pagamento é por Pix ou cartão de crédito, com parcelamento em até 3x sem juros no cartão; hoje a loja não mostra desconto extra no Pix.",
+          "O prazo só fecha no checkout, pelo CEP. Depois da aprovação do pagamento, a loja leva até 3 dias úteis para preparar e postar o pedido, e o transporte, por transportadora contratada, soma a isso. O frete também é calculado pelo CEP, na etapa Entrega do checkout, depois da identificação: é lá que aparece o valor para a sua região. O pagamento é por Pix ou cartão de crédito, com parcelamento em até 3x sem juros no cartão; nos nossos testes a loja não mostrava desconto extra no Pix.",
           "Esse é o ponto que mais pesa. No Reclame Aqui, o problema mais citado na aba Geral do perfil da HolyFoods, que soma até 3 anos, é \"produto não recebido\", e as reclamações recentes falam de atraso, pedido marcado como entregue sem ter chegado, mercadoria faltando e cancelamento com reembolso. O que fazer:"
         ],
         "bullets": [
@@ -214341,7 +214341,7 @@ const reviewsChunk1: unknown[] = [
         "paragraphs": [
           "O Em Casa com Cecília tem parceria com a HolyFoods e pode receber comissão pelas compras com o código EMCASA, que dá 15% OFF em todo o site da loja online. As condições vigentes estão na página do [cupom HolyFoods](/cupons/holyfoods).",
           "O código entra só na tela \"Finalizar compra\", em \"Inserir cupom de desconto\", e não no carrinho. O link da parceria, que leva ao site da loja, não aplica o código: copie o EMCASA e cole nessa tela. Se aparecer outro código já aplicado no resumo, remova-o e cole o EMCASA. O passo a passo com as telas está no artigo de como usar o cupom, entre os relacionados.",
-          "A loja está com a Black da Holy, 30% de desconto no site todo, enquanto a campanha estiver no ar. Em carrinhos de sopas, risotos e macarrões avulsos e em packs, o EMCASA entrou por cima dos 30% e tirou exatos 15% do total. O kit da Black entra na sacola como itens avulsos, e fora da campanha a loja tem desconto progressivo por quantidade; nesses dois casos, confira a linha de desconto antes de pagar, e se o EMCASA não aparecer, não conte com ele. Os 30% e os kits estão no [artigo da Black Friday da HolyFoods](/reviews/black-friday-holyfoods)."
+          "Na Black da Holy, a loja deu 30% de desconto no site todo. Em carrinhos de sopas, risotos e macarrões avulsos e em packs, o EMCASA entrou por cima dos 30% e tirou exatos 15% do total. Fora da campanha, não testamos o EMCASA com o desconto progressivo por quantidade que a loja tinha antes dela: confira a linha \"Descontos\" antes de pagar, e se o EMCASA não aparecer, não conte com ele. Os preços e os kits da Black estão no [artigo da Black Friday da HolyFoods](/reviews/black-friday-holyfoods)."
         ]
       },
       {
@@ -214398,7 +214398,7 @@ const reviewsChunk1: unknown[] = [
       }
     ],
     "youtubeUrl": "https://youtube.com/shorts/cSGGCKqv4VU",
-    "updatedAt": "2026-11-22"
+    "updatedAt": "2026-12-02"
   },
   {
     "bodyDatesReason": "reclame-aqui",
@@ -214670,30 +214670,30 @@ const reviewsChunk1: unknown[] = [
         "heading": "O que é o EMCASA",
         "paragraphs": [
           "Se a compra é no site oficial da HolyFoods, o cupom HolyFoods da parceria é o EMCASA: 15% OFF em todo o site, de sopa e macarrão a risoto e pack. A HolyFoods vende refeições para preparar em casa, que se guardam fechadas na despensa; o cupom é o benefício para quem acompanha o Em Casa com Cecília.",
-          "O cupom vale para tudo o que a loja vende: as sopas [Canja da Mamãe](https://www.holyfoods.com.br/products/canja-da-mamae?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz), [Sopa da Vovó](https://www.holyfoods.com.br/products/sopa-da-vovo?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz) e [Sopa Low Carb](https://www.holyfoods.com.br/products/sopa-low-carb?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz), os macs [Queijo](https://www.holyfoods.com.br/products/novo-mac-queijo?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz), [Alfredo](https://www.holyfoods.com.br/products/novo-mac-alfredo?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz), [Bolonha](https://www.holyfoods.com.br/products/mac-bolonha?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz) e [Caipira](https://www.holyfoods.com.br/products/mac-caipira?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz), os risotos [Funghi](https://www.holyfoods.com.br/products/risoto-funghi?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz), [de Queijo](https://www.holyfoods.com.br/products/risoto-de-queijo?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz) e [Al Mare](https://www.holyfoods.com.br/products/risoto-al-mare?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz) e os packs de sopa, como o [Pack Canja da Mamãe](https://www.holyfoods.com.br/products/pack-canja-da-mamae?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz) e o [Pack Sopa Low Carb](https://www.holyfoods.com.br/products/pack-sopa-low-carb?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz). Na consulta mais recente, cada avulso estava por R$ 13,93 e cada pack por R$ 41,93, já com os 30% da campanha da loja.",
+          "O cupom vale para tudo o que a loja vende: as sopas [Canja da Mamãe](https://www.holyfoods.com.br/products/canja-da-mamae?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz), [Sopa da Vovó](https://www.holyfoods.com.br/products/sopa-da-vovo?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz) e [Sopa Low Carb](https://www.holyfoods.com.br/products/sopa-low-carb?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz), os macs [Queijo](https://www.holyfoods.com.br/products/novo-mac-queijo?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz), [Alfredo](https://www.holyfoods.com.br/products/novo-mac-alfredo?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz), [Bolonha](https://www.holyfoods.com.br/products/mac-bolonha?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz) e [Caipira](https://www.holyfoods.com.br/products/mac-caipira?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz), os risotos [Funghi](https://www.holyfoods.com.br/products/risoto-funghi?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz), [de Queijo](https://www.holyfoods.com.br/products/risoto-de-queijo?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz) e [Al Mare](https://www.holyfoods.com.br/products/risoto-al-mare?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz) e os packs de sopa, como o [Pack Canja da Mamãe](https://www.holyfoods.com.br/products/pack-canja-da-mamae?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz) e o [Pack Sopa Low Carb](https://www.holyfoods.com.br/products/pack-sopa-low-carb?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz). Na Black da loja, cada avulso estava por R$ 13,93 e cada pack por R$ 41,93, já com os 30% da campanha.",
           "Quem busca cupom de primeira compra encontra aqui o nosso código e nenhum outro: o EMCASA é o que a parceria dá, e é o que a linha de desconto vai mostrar. O botão desta página leva à loja, mas não aplica o código: você copia o EMCASA e digita na hora de finalizar.",
-          "O desconto sai do preço que está no carrinho. Nos dois testes da Black, os 15% foram aplicados ao preço que já tinha a promoção da loja. Confira o valor descontado e o total antes de pagar.",
+          "O desconto sai do preço que está no carrinho. Nos dois testes, feitos na Black da loja, os 15% foram aplicados ao preço que já tinha a promoção. Confira o valor descontado e o total antes de pagar.",
           "No vídeo do fim do artigo, a Cecília prepara o Mac Queijo na panela."
         ]
       },
       {
         "heading": "1. Monte o carrinho e clique em \"Finalizar compra\"",
         "paragraphs": [
-          "Escolha o que quer e abra o carrinho. O carrinho lateral mostra os itens, o aviso da promoção da loja e o frete, mas não tem campo de cupom. O código é digitado na tela seguinte.",
+          "Escolha o que quer e abra o carrinho. O carrinho lateral mostra os itens, mas não tem campo de cupom nem o valor do frete. O código é digitado na tela seguinte.",
           "Clique em \"Finalizar compra\". O endereço muda para seguro.holyfoods.com.br, e é assim mesmo: o checkout é da própria loja, com o mesmo carrinho."
         ]
       },
       {
         "heading": "2. Digite o EMCASA e clique em \"Adicionar\"",
         "paragraphs": [
-          "Na tela da loja, procure \"Inserir cupom de desconto\" no resumo do pedido. Ao clicar, abre o campo \"Código do cupom\": digite EMCASA, sem espaço antes ou depois, e clique em \"Adicionar\". Copiar pelo botão desta página evita erro de digitação. Não use o campo \"Cartão-presente\": ele não aceita o EMCASA.",
+          "Na tela da loja, procure \"Inserir cupom de desconto\" no resumo do pedido. Ao clicar, abre o campo \"Cupom (opcional)\": digite EMCASA, sem espaço antes ou depois, e clique em \"Adicionar\". Copiar pelo botão desta página evita erro de digitação.",
           "Se aparecer outro código já aplicado no resumo, remova-o e cole o EMCASA. No nosso teste mais recente, a tela não trazia nenhum código pré-preenchido; em outro, a loja abriu com um cupom de campanha no campo, e foi preciso tirá-lo."
         ]
       },
       {
         "heading": "3. Confira o desconto antes de pagar",
         "paragraphs": [
-          "Confira três coisas no resumo do pedido: a linha de desconto (nos nossos testes, \"Cupom de desconto\" ou \"Descontos\"), o valor de cada item e o total. Quando o código entra, a linha mostra 15% sobre os produtos e o total acompanha. Se a linha não aparece, o preço é o de antes: volte ao passo 2 antes de pagar."
+          "Confira três coisas no resumo do pedido: a linha \"Descontos\", o valor de cada item e o total. Quando o código entra, a linha mostra 15% sobre os produtos e o total acompanha. Se a linha não aparece, o preço é o de antes: volte ao passo 2 antes de pagar."
         ],
         "image": "/images/reviews/holyfoods/cupom-holyfoods-checkout-com-cupom.webp",
         "imageAlt": "Resumo da compra na HolyFoods com a linha Descontos e o aviso Cupom EMCASA adicionado",
@@ -214704,14 +214704,14 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Por que o carrinho não aceita o código",
         "paragraphs": [
-          "O campo de cupom não está no carrinho porque a HolyFoods tem a vitrine numa página e o pagamento em outra. No carrinho lateral, o que existe é o aviso da promoção e o frete; o cupom só é lido na tela \"Finalizar compra\". O link da parceria, que só abre a loja, também não leva o código junto.",
+          "O campo de cupom não está no carrinho porque a HolyFoods tem a vitrine numa página e o pagamento em outra. O carrinho lateral só lista os itens; o cupom só é lido na tela \"Finalizar compra\". O link da parceria, que só abre a loja, também não leva o código junto.",
           "Na dúvida, o caminho é sempre o mesmo: carrinho, \"Finalizar compra\", \"Inserir cupom de desconto\", EMCASA, \"Adicionar\"."
         ]
       },
       {
         "heading": "Onde o código valeu",
         "paragraphs": [
-          "Nos dois carrinhos de teste, o EMCASA entrou sobre produtos que já estavam com 30% OFF da Black da loja. A tabela mostra o total antes do cupom, o desconto que o checkout mostrou e o total final."
+          "Nos dois carrinhos de teste, feitos na Black da loja, o EMCASA entrou sobre produtos que já estavam com 30% OFF. A tabela mostra o total antes do cupom, o desconto que o checkout mostrou e o total final."
         ],
         "comparisonTable": {
           "headers": [
@@ -214728,7 +214728,7 @@ const reviewsChunk1: unknown[] = [
               "R$ 59,32"
             ],
             [
-              "Dois packs de sopa + 18 massas e risotos, a composição do [Despensa Cheia](https://www.holyfoods.com.br/?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz), com frete grátis",
+              "Dois packs de sopa + 18 massas e risotos, a composição do [Despensa Cheia](https://www.holyfoods.com.br/?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz)",
               "R$ 334,60",
               "−R$ 50,19",
               "R$ 284,41"
@@ -214750,17 +214750,17 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "Soma com a Black; o desconto progressivo não foi testado",
+        "heading": "Somou com a Black; o desconto progressivo não foi testado",
         "paragraphs": [
-          "Com a Black, somou: nos dois testes, o código entrou por cima dos 30% que já estavam no preço. Nesta campanha, os 30% ficam no lugar do desconto progressivo por quantidade.",
-          "Fora da Black, o desconto progressivo volta, e se o EMCASA soma com ele não foi testado. Se você comprar depois da campanha, a linha de desconto no checkout é quem diz: o que ela mostrar vale mais que este texto."
+          "Com a Black, somou: nos dois testes, o código entrou por cima dos 30% que já estavam no preço. Na campanha, os 30% ficaram no lugar do desconto progressivo por quantidade.",
+          "Fora da Black, não testamos o EMCASA com o desconto progressivo por quantidade que a loja tinha antes dela. Se você comprar depois da campanha, a linha \"Descontos\" no checkout é quem diz: o que ela mostrar vale mais que este texto."
         ]
       },
       {
-        "heading": "Frete grátis e kits",
+        "heading": "Frete e kits",
         "paragraphs": [
-          "O cupom não dá frete grátis: o frete grátis é da loja, por um mínimo de cada região, e o EMCASA só tira 15% dos produtos. A loja informa: na Black, o frete é grátis a partir de R$ 199 em SP; R$ 249 em RJ, MG, DF e PR; R$ 289 em GO, SC, ES e RS. Nos demais estados, o frete e o prazo aparecem no checkout. Não conseguimos confirmar se o mínimo conta o valor antes ou depois do EMCASA: o frete só aparece depois de CPF e endereço, e o valor para o seu CEP está no checkout.",
-          "Os kits da Black (Descoberta, Rotina Resolvida e Despensa Cheia) não têm página de produto: o botão da home põe cada item avulso no carrinho. O segundo teste da tabela tem exatamente a composição e o preço do Despensa Cheia, e o código entrou. Os outros dois kits entram do mesmo jeito, como itens avulsos, mas não passaram pelo nosso checkout: a linha de desconto é quem confirma."
+          "O cupom não dá frete grátis: o EMCASA só tira 15% dos produtos. O frete e o prazo são calculados pelo CEP no checkout, na etapa Entrega, depois da identificação. É lá que aparece o valor para a sua região. A loja leva até 3 dias úteis para preparar e postar o pedido.",
+          "Os kits da Black (Descoberta, Rotina Resolvida e Despensa Cheia) não tinham página de produto: o botão da home punha cada item avulso no carrinho. O segundo teste da tabela tinha exatamente a composição e o preço do Despensa Cheia, e o código entrou. Em kit que entra no carrinho como itens avulsos, a linha \"Descontos\" é quem confirma o cupom."
         ],
         "images": [
           {
@@ -214776,7 +214776,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Pix e parcelamento",
         "paragraphs": [
           "A HolyFoods aceita Pix e cartão de crédito. No cartão, o parcelamento vai até 3x sem juros: num pedido de R$ 205,80, por exemplo, o checkout mostrou 3x de R$ 68,60 sem juros.",
-          "Hoje a loja não mostra desconto extra no Pix, então não some um Pix ao EMCASA: o desconto do seu pedido é o dos 15% do cupom, mais a promoção que já estiver no preço. Se a loja passar a mostrar um desconto no Pix, ele aparece na hora do pagamento, e a conta vale o que o checkout mostrar."
+          "Nos nossos testes a loja não mostrava desconto extra no Pix, então não some um Pix ao EMCASA: o desconto do seu pedido é o dos 15% do cupom, mais a promoção que já estiver no preço. Se a loja passar a mostrar um desconto no Pix, ele aparece na hora do pagamento, e a conta vale o que o checkout mostrar."
         ]
       },
       {
@@ -214792,11 +214792,10 @@ const reviewsChunk1: unknown[] = [
         ],
         "bullets": [
           "**Digitou no carrinho.** O carrinho lateral não tem campo de cupom. Vá em \"Finalizar compra\" e use \"Inserir cupom de desconto\".",
-          "**Colou no campo \"Cartão-presente\".** Ele só aceita cartão-presente. O EMCASA vai em \"Inserir cupom de desconto\", no campo \"Código do cupom\".",
           "**Esqueceu de clicar em \"Adicionar\".** Só digitar não basta: o desconto aparece no resumo depois do clique.",
           "**Código com espaço.** Digite EMCASA sem espaço antes ou depois. O botão de copiar desta página evita isso.",
           "**Entrou pelo link da parceria e esperou o código pronto.** O link abre a loja, mas não aplica o cupom: copie o EMCASA e digite no checkout.",
-          "**Outro código já aplicado.** Se o resumo mostrar um cupom que você não digitou, remova-o e cole o EMCASA em \"Código do cupom\".",
+          "**Outro código já aplicado.** Se o resumo mostrar um cupom que você não digitou, remova-o e cole o EMCASA em \"Cupom (opcional)\".",
           "**Aviso de uso.** Se o checkout mostrar aviso de que o cupom já foi usado, a recusa vem da loja: não prometemos que o código vale mais de uma vez no mesmo e-mail.",
           "**Loja física, revenda ou Mercado Livre.** O código é da loja online."
         ],
@@ -214807,7 +214806,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Quando o cupom vale a pena",
         "paragraphs": [
-          "Na compra pelo site oficial, o EMCASA dá 15% de desconto sobre os produtos. Aplique na tela de finalizar e confira o desconto. Os preços e os kits da campanha estão no [guia de Black Friday da HolyFoods](/reviews/black-friday-holyfoods).",
+          "Na compra pelo site oficial, o EMCASA dá 15% de desconto sobre os produtos. Aplique na tela de finalizar e confira o desconto. Os preços e os kits da Black estão no [guia de Black Friday da HolyFoods](/reviews/black-friday-holyfoods).",
           "Passe do cupom quando a compra é na loja física, na revenda ou no Mercado Livre, ou quando o checkout não mostra a linha do desconto. Para quem compra pela primeira vez, a garantia de satisfação de 30 dias da loja aceita uma unidade aberta, desde que as demais estejam fechadas."
         ],
         "emphasis": "Nos dois testes, o EMCASA descontou R$ 10,47 e R$ 50,19. Para o seu pedido, compare o total com produtos e frete depois de aplicar o código."
@@ -214816,11 +214815,11 @@ const reviewsChunk1: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Tem cupom de primeira compra na HolyFoods? O nosso é o EMCASA: 15% OFF em todo o site, digitado na tela \"Finalizar compra\". Não prometemos outro código; o passo a passo está acima.",
-          "O cupom EMCASA soma com a Black da HolyFoods? Nos nossos testes, sim: o código entrou sobre os 30% da campanha. Os números estão em \"Onde o código valeu\".",
-          "O EMCASA vale nos kits da HolyFoods? Os kits entram no carrinho como itens avulsos, e um carrinho com a composição do Despensa Cheia aceitou o código. Confira a linha de desconto no checkout.",
-          "O que faço se já aparecer outro cupom no checkout? Remova o código que estiver aplicado, abra \"Inserir cupom de desconto\", cole o EMCASA em \"Código do cupom\" e clique em \"Adicionar\".",
+          "O cupom EMCASA soma com a Black da HolyFoods? Nos nossos testes, somou: o código entrou sobre os 30% da campanha. Os números estão em \"Onde o código valeu\".",
+          "O EMCASA vale nos kits da HolyFoods? Os kits da Black entravam no carrinho como itens avulsos, e um carrinho com a composição do Despensa Cheia aceitou o código. Confira a linha de desconto no checkout.",
+          "O que faço se já aparecer outro cupom no checkout? Remova o código que estiver aplicado, abra \"Inserir cupom de desconto\", cole o EMCASA em \"Cupom (opcional)\" e clique em \"Adicionar\".",
           "Onde coloco o cupom na HolyFoods? Na tela \"Finalizar compra\", em \"Inserir cupom de desconto\". O carrinho lateral não tem esse campo.",
-          "Posso pagar no Pix ou parcelar na HolyFoods? A loja aceita Pix e cartão de crédito, com parcelamento em até 3x sem juros no cartão. Hoje ela não mostra desconto extra no Pix, então não conte com um Pix somado ao EMCASA.",
+          "Posso pagar no Pix ou parcelar na HolyFoods? A loja aceita Pix e cartão de crédito, com parcelamento em até 3x sem juros no cartão. Nos nossos testes ela não mostrava desconto extra no Pix, então não conte com um Pix somado ao EMCASA.",
           "O cupom vale na loja física ou no Mercado Livre? Não: o EMCASA é da loja online. No Mercado Livre vale o preço do anúncio, que você vê [pelo link da marca](https://meli.la/2mjWEVp)."
         ]
       }
@@ -214858,7 +214857,7 @@ const reviewsChunk1: unknown[] = [
       }
     ],
     "youtubeUrl": "https://youtube.com/shorts/EFJy5dJudpw",
-    "updatedAt": "2026-11-22"
+    "updatedAt": "2026-12-02"
   },
   {
     "id": 829,
@@ -214876,11 +214875,11 @@ const reviewsChunk1: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "A Black da HolyFoods dá 30% no site todo, e o cupom EMCASA tirou mais 15% por cima nos três kits. Veja o que levar, a conta das sopas por 100 g e o mínimo do frete grátis.",
-    "metaDescription": "Black Friday HolyFoods: use o cupom EMCASA e tire mais 15% por cima dos 30% do site, na tela de finalizar a compra. Veja os kits, o frete e a garantia.",
+    "description": "A Black da HolyFoods deu 30% no site todo, e o cupom EMCASA tirou mais 15% por cima nos três kits. Veja os kits da campanha, a conta das sopas por 100 g e como era o frete.",
+    "metaDescription": "O cupom EMCASA tirou mais 15% por cima dos 30% da Black Friday da HolyFoods, na tela de finalizar a compra. Veja os kits da campanha, o frete e a garantia.",
     "publishedAt": "5 de novembro de 2026",
     "publishedAtISO": "2026-11-05",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/holyfoods/black-friday-holyfoods-capa-v2.webp",
@@ -214891,21 +214890,21 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A HolyFoods está na Black: são 30% no site todo, já aplicados nos preços, sem cupom. O [cupom HolyFoods](/cupons/holyfoods) EMCASA tira mais 15% e, nos nossos testes, somou com esses 30%, mas só entra na tela de finalizar a compra. A loja não publicou o fim da campanha, então o que decide é qual kit levar: veja a comparação abaixo."
+          "A Black da HolyFoods, com 30% no site todo já aplicados nos preços, foi até 03/12. O [cupom HolyFoods](/cupons/holyfoods) EMCASA segue ativo, com 15% OFF em todo o site, e nos nossos testes somou com esses 30% na tela de finalizar a compra. Os preços e os kits abaixo são o registro da campanha."
         ]
       },
       {
-        "heading": "O que é a Black da Holy e até quando vale",
+        "heading": "O que foi a Black da Holy",
         "paragraphs": [
-          "A Black da Holy já está no ar e não pede cupom: a faixa do topo da loja anuncia 30% OFF no site todo, e os 30% já estão no preço, nos avulsos e nos kits. Na sacola aparece o aviso \"30% OFF já aplicado nos preços\".",
-          "A loja informa: nesta campanha, os 30% substituem o desconto progressivo por quantidade que ela tem fora da Black. Ou seja, o preço das tabelas abaixo já é o da Black; o que se soma por cima é o EMCASA, no capítulo do cupom.",
-          "A faixa traz um contador, mas ele não marca data, e a loja não publicou o fim: a Black vale enquanto a campanha estiver no ar. Quem precisa do pedido até um dia certo confere o preço na loja na hora de fechar."
+          "A Black da Holy não pedia cupom: a faixa do topo da loja anunciava 30% OFF no site todo, e os 30% já estavam no preço, nos avulsos e nos kits. Na sacola aparecia o aviso \"30% OFF já aplicado nos preços\".",
+          "A loja informou que, na campanha, os 30% ficaram no lugar do desconto progressivo por quantidade que ela tinha fora da Black. Ou seja, o preço das tabelas abaixo é o da Black; o que se somou por cima foi o EMCASA, no capítulo do cupom. Não testamos o EMCASA com o desconto progressivo.",
+          "A faixa trazia um contador sem data. Com a campanha encerrada, o preço que vale é o que a loja mostra na hora de fechar o pedido."
         ]
       },
       {
-        "heading": "Os kits da Black: o que vem em cada um e quanto custa por refeição",
+        "heading": "Os kits da Black: o que vinha em cada um e quanto custava por refeição",
         "paragraphs": [
-          "Kit maior não é desconto maior: os três custam a soma dos avulsos já com os 30%, e o que muda é a quantidade e se vem sopa. Eles ficam na home da loja, na seção \"Escolha seu kit da Black\", e para quem nunca pediu a loja indica o Descoberta. O nome de cada kit abaixo leva à página de kits da loja, e cada item entra na sacola como avulso. O link não aplica o cupom."
+          "Kit maior não era desconto maior: os três custavam a soma dos avulsos já com os 30%, e o que mudava era a quantidade e se vinha sopa. Eles ficavam na home da loja, na seção \"Escolha seu kit da Black\", e para quem nunca tinha pedido a loja indicava o Descoberta. O nome de cada kit abaixo leva à página de kits da loja, e cada item entrava na sacola como avulso. O link não aplica o cupom."
         ],
         "comparisonTable": {
           "headers": [
@@ -214941,16 +214940,16 @@ const reviewsChunk1: unknown[] = [
           "caption": "Preços da loja no começo de novembro, iguais em meados do mês, já com os 30%; o \"de\" é o preço de lista e o \"por refeição\" é a conta da loja, que conta cada sachê de pack como uma refeição."
         },
         "postParagraphs": [
-          "Conta nossa, pelos preços da tabela: multiplique o avulso pelo número de itens e chega no preço de cada kit, nem um centavo a menos. Massa e risoto custam R$ 13,93 a unidade em qualquer kit, e cada unidade é uma refeição.",
-          "A média de R$ 8,81 do Despensa Cheia mistura duas coisas. Dos R$ 334,60, R$ 250,74 são as 18 massas e risotos, a R$ 13,93 cada, e R$ 83,86 são os dois packs de sopa, com 20 sachês a R$ 4,19. Quem não quer sopa não ganha nada no kit grande; quem quer sopa pode comprar só os packs.",
-          "A home da loja também mostra o [Projeto 30 Dias](https://www.holyfoods.com.br/products/projeto-30-dias?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz), com três packs de sopa: são 30 sachês por R$ 125,79, os mesmos R$ 4,19 por sachê do pack avulso.",
-          "O Mac Queijo vem nos três kits; no vídeo do fim do artigo, a Cecília prepara um na panela."
+          "Conta nossa, pelos preços da tabela: multiplique o avulso pelo número de itens e chega no preço de cada kit, nem um centavo a menos. Massa e risoto custavam R$ 13,93 a unidade em qualquer kit, e cada unidade é uma refeição.",
+          "A média de R$ 8,81 do Despensa Cheia misturava duas coisas. Dos R$ 334,60, R$ 250,74 eram as 18 massas e risotos, a R$ 13,93 cada, e R$ 83,86 eram os dois packs de sopa, com 20 sachês a R$ 4,19. Quem não queria sopa não ganhava nada no kit grande; quem queria sopa podia comprar só os packs.",
+          "A home da loja também mostrava o [Projeto 30 Dias](https://www.holyfoods.com.br/products/projeto-30-dias?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz), com três packs de sopa: eram 30 sachês por R$ 125,79, os mesmos R$ 4,19 por sachê do pack avulso.",
+          "O Mac Queijo vinha nos três kits; no vídeo do fim do artigo, a Cecília prepara um na panela."
         ],
         "images": [
           {
             "src": "/images/reviews/holyfoods/black-friday-holyfoods-risoto-funghi.webp",
             "alt": "Prato de Risoto Funghi da HolyFoods com a caixa do produto ao fundo, em foto oficial da loja",
-            "caption": "Risoto Funghi servido, um dos sabores dos kits da Black. Foto oficial da HolyFoods.",
+            "caption": "Risoto Funghi servido, um dos sabores que vinham nos kits da Black. Foto oficial da HolyFoods.",
             "objectFit": "square",
             "href": "https://www.holyfoods.com.br/products/risoto-funghi?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz"
           }
@@ -214959,7 +214958,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Avulsos e packs: o que cada embalagem rende",
         "paragraphs": [
-          "Fora dos kits, as sopas avulsas, o risoto e o mac custam o mesmo na Black, então o que decide é o que cada embalagem rende."
+          "Fora dos kits, as sopas avulsas, o risoto e o mac custavam o mesmo na Black, então o que decidia era o que cada embalagem rende."
         ],
         "comparisonTable": {
           "headers": [
@@ -215021,8 +215020,8 @@ const reviewsChunk1: unknown[] = [
           "caption": "Preços da loja no começo de novembro, iguais em meados do mês, com os 30% já no preço; o rendimento é o da página de cada produto."
         },
         "postParagraphs": [
-          "Sopa avulsa e pack não se comparam pela porção, porque as porções têm tamanhos diferentes: a avulsa rende 4 porções de 250 g, a R$ 3,48 cada, e o sachê do pack rende uma porção de 350 ml, a R$ 4,19. A régua que vale é o peso da mistura seca. A Sopa da Vovó avulsa traz 130 g de mistura e o pack, 430 g: por 100 g, a avulsa sai a R$ 10,72 e o pack, a R$ 9,75, cerca de 9% a menos. Pelo rendimento preparado, a conta aponta para o mesmo lado: R$ 13,93 por litro na avulsa e R$ 11,98 por litro no pack.",
-          "O pack só compensa para quem vai tomar os dez sachês; para provar um sabor, a avulsa custa um terço do pack. A conta por sabor está em [HolyFoods é boa?](/reviews/holyfoods-e-boa).",
+          "Sopa avulsa e pack não se comparam pela porção, porque as porções têm tamanhos diferentes: a avulsa rende 4 porções de 250 g, a R$ 3,48 cada na campanha, e o sachê do pack rende uma porção de 350 ml, a R$ 4,19. A régua que vale é o peso da mistura seca. A Sopa da Vovó avulsa traz 130 g de mistura e o pack, 430 g: por 100 g, a avulsa saía a R$ 10,72 e o pack, a R$ 9,75, cerca de 9% a menos. Pelo rendimento preparado, a conta aponta para o mesmo lado: R$ 13,93 por litro na avulsa e R$ 11,98 por litro no pack.",
+          "O pack só compensa para quem vai tomar os dez sachês; para provar um sabor, a avulsa custava um terço do pack. A conta por sabor está em [HolyFoods é boa?](/reviews/holyfoods-e-boa).",
           "Risoto e mac são uma refeição por embalagem, com 20 g de proteína. Ficam fechados na despensa, sem congelador, e o preparo é de 15 a 20 minutos no fogão."
         ],
         "images": [
@@ -215050,20 +215049,20 @@ const reviewsChunk1: unknown[] = [
           "[Risoto de Queijo](https://www.holyfoods.com.br/products/risoto-de-queijo?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz): \"ALÉRGICOS: CONTÉM DERIVADOS DE LEITE. PODE CONTER DERIVADOS DE SOJA, OVOS, PEIXES, CRUSTÁCEOS (CAMARÃO), AVEIA (SEM GLÚTEN) E AMENDOIM. NÃO CONTÉM GLÚTEN. CONTÉM LACTOSE.\""
         ],
         "postParagraphs": [
-          "Isso pesa na escolha do kit: os três trazem Mac Queijo, Mac Alfredo e Risoto Al Mare, e a Rotina Resolvida ainda traz o Risoto de Queijo. Quem evita leite, lactose, peixe ou camarão monta o pedido pelos avulsos, que custam o mesmo."
+          "Isso pesava na escolha do kit: os três traziam Mac Queijo, Mac Alfredo e Risoto Al Mare, e a Rotina Resolvida ainda trazia o Risoto de Queijo. Quem evita leite, lactose, peixe ou camarão monta o pedido pelos avulsos."
         ]
       },
       {
         "heading": "O cupom EMCASA na Black: o que os testes mostraram",
         "paragraphs": [
-          "O EMCASA tirou 15% por cima dos 30% da Black nos cinco testes que fizemos, e só entra numa tela: a de finalizar a compra, no endereço seguro.holyfoods.com.br, que é o checkout da própria loja. No carrinho ele não entra, e o link da parceria também não o aplica: ele abre a loja, mas o código você copia e cola.",
+          "O EMCASA tirou 15% por cima dos 30% da Black nos cinco testes que fizemos. Ele só entra numa tela: a de finalizar a compra, no endereço seguro.holyfoods.com.br, que é o checkout da própria loja. No carrinho ele não entra, e o link da parceria também não o aplica: ele abre a loja, mas o código você copia e cola.",
           "Os cinco testes feitos nessa tela estão na tabela, e o passo a passo vem logo abaixo:"
         ],
         "bullets": [
           "Monte o carrinho com os itens ou com o kit e clique em \"Finalizar compra\".",
           "Na tela seguinte, procure \"Inserir cupom de desconto\".",
           "Se aparecer outro código já aplicado no resumo, remova-o antes de colar o EMCASA.",
-          "Cole o EMCASA em \"Código do cupom\" e clique em \"Adicionar\".",
+          "Cole o EMCASA em \"Cupom (opcional)\" e clique em \"Adicionar\".",
           "Confira a linha \"Descontos\" antes de pagar."
         ],
         "comparisonTable": {
@@ -215114,15 +215113,15 @@ const reviewsChunk1: unknown[] = [
           "caption": "Testes na tela \"Finalizar compra\", em novembro, com os 30% da Black já nos preços. Os carrinhos de sopas e do Despensa Cheia são do começo do mês; os do Descoberta, da Rotina Resolvida e do Projeto 21 Dias, de meados em diante."
         },
         "postParagraphs": [
-          "Nos cinco, o desconto foi de 15% sobre o preço que já tinha os 30%. Como todo kit entra na sacola como itens avulsos, o cupom age do mesmo jeito num kit ou num carrinho montado por você. Com o EMCASA, a massa ou o risoto sai por R$ 11,84 a unidade, e o sachê do pack de sopa, por R$ 3,56. Confira a linha \"Descontos\" no checkout antes de pagar.",
-          "Pagamento: a loja aceita Pix ou cartão de crédito, com parcelamento em até 3x sem juros no cartão. Hoje a loja não mostra desconto extra no Pix, então a conta com o cupom é só a dos 15%: não some um Pix ao EMCASA.",
-          "Os dois descontos não dão 45%: o preço final fica 40,5% abaixo do de lista. As condições do dia estão na página do [cupom HolyFoods](/cupons/holyfoods), e o passo a passo com as soluções para o código que não entra, em [Como usar o cupom da HolyFoods](/reviews/cupom-holyfoods-como-usar). O EMCASA é da loja online: no Mercado Livre vale o preço do anúncio."
+          "Nos cinco, o desconto foi de 15% sobre o preço que já tinha os 30%. Como todo kit entrava na sacola como itens avulsos, o cupom agiu do mesmo jeito num kit ou num carrinho montado à mão. Com o EMCASA, a massa ou o risoto saiu por R$ 11,84 a unidade, e o sachê do pack de sopa, por R$ 3,56. Confira a linha \"Descontos\" no checkout antes de pagar.",
+          "Pagamento: a loja aceita Pix ou cartão de crédito, com parcelamento em até 3x sem juros no cartão. Nos nossos testes ela não mostrava desconto extra no Pix, então a conta com o cupom é só a dos 15%: não some um Pix ao EMCASA.",
+          "Os dois descontos não davam 45%: o preço final ficava 40,5% abaixo do de lista. As condições do dia estão na página do [cupom HolyFoods](/cupons/holyfoods), e o passo a passo com as soluções para o código que não entra, em [Como usar o cupom da HolyFoods](/reviews/cupom-holyfoods-como-usar). O EMCASA é da loja online: no Mercado Livre vale o preço do anúncio."
         ]
       },
       {
-        "heading": "Frete grátis na Black: o mínimo de cada região",
+        "heading": "Frete: os mínimos da Black e a regra de hoje",
         "paragraphs": [
-          "O frete grátis da Black depende do estado e do valor do pedido. Os mínimos, pelo FAQ da home da loja:"
+          "Hoje o frete e o prazo são calculados pelo CEP no checkout, na etapa Entrega, depois da identificação: a loja desativou a tabela de frete grátis por estado. Na Black, o frete grátis dependia do estado e do valor do pedido. Os mínimos da campanha, pelo FAQ da home da loja, eram:"
         ],
         "comparisonTable": {
           "headers": [
@@ -215147,12 +215146,12 @@ const reviewsChunk1: unknown[] = [
               "Frete e prazo no checkout"
             ]
           ],
-          "caption": "Mínimos da campanha da Black, no FAQ da home da loja."
+          "caption": "Mínimos da campanha da Black, no FAQ da home da loja. A tabela não vale mais."
         },
         "postParagraphs": [
-          "Pelos preços de tabela, o Descoberta fica abaixo dos três mínimos, a Rotina Resolvida passa só o de SP e a Despensa Cheia passa os três. O que não conseguimos confirmar é se o mínimo conta o valor antes ou depois do EMCASA: a loja só mostra o frete depois de CPF e endereço, e nos nossos testes o carrinho não chegou a essa etapa. O valor do frete para o seu CEP aparece no checkout.",
-          "Decida pelo total entregue, com produtos, cupom e frete. Um carrinho pouco abaixo do mínimo pode sair mais caro que o mesmo carrinho com um item a mais, mas só complete com o que você vai comer: no checkout, veja o frete e a linha \"Descontos\" antes de pagar.",
-          "Frete grátis não é prazo. A política da loja diz que a preparação para postagem leva até 3 dias úteis depois da aprovação do pagamento, e o transporte soma a isso; o prazo para o seu CEP aparece no checkout. Guarde o número do pedido, use o \"Rastrear pedido\" do menu da loja e, ao receber, confira a caixa e as quantidades."
+          "Pelos preços da campanha, o Descoberta ficava abaixo dos três mínimos, a Rotina Resolvida passava só o de SP e a Despensa Cheia passava os três. Não conseguimos confirmar se o mínimo contava o valor antes ou depois do EMCASA: a loja só mostra o frete depois de CPF e endereço, e nos nossos testes o carrinho não chegou a essa etapa. O valor do frete para o seu CEP aparece no checkout.",
+          "Decida pelo total entregue, com produtos, cupom e frete: no checkout, veja o frete e a linha \"Descontos\" antes de pagar.",
+          "Frete não é prazo. A política da loja diz que a preparação para postagem leva até 3 dias úteis depois da aprovação do pagamento, e o transporte soma a isso; o prazo para o seu CEP aparece no checkout. Guarde o número do pedido, use o \"Rastrear pedido\" do menu da loja e, ao receber, confira a caixa e as quantidades."
         ]
       },
       {
@@ -215165,13 +215164,13 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "Qual kit levar na Black",
+        "heading": "Qual kit valia levar na Black",
         "paragraphs": [
           "Pelos números das tabelas, o perfil decide:",
-          "**Primeira vez na loja:** o Descoberta. É o menor, a loja o indica para conhecer, e a garantia cobre a unidade aberta. Com o EMCASA, saiu por R$ 94,72 no nosso teste. Ele fica abaixo dos três mínimos publicados do frete grátis, então some o frete na conta.",
-          "**Massa e risoto para o mês:** a Rotina Resolvida, com 15 refeições e sem sopa, por R$ 177,61 com o EMCASA. Só vale para quem vai comer as 15: a unidade custa o mesmo no avulso, então dá para montar um carrinho menor com os sabores que você prefere.",
-          "**Massa, risoto e sopa:** o Despensa Cheia, por R$ 284,41 com o EMCASA. Antes do cupom, é o que passa os três mínimos publicados do frete grátis. A média por refeição menor vem das sopas.",
-          "**Só sopa:** os packs. Por 100 g de mistura, o pack sai cerca de 9% abaixo da sopa avulsa, e a avulsa serve para provar o sabor antes.",
+          "**Primeira vez na loja:** o Descoberta. Era o menor, a loja o indicava para conhecer, e a garantia cobre a unidade aberta. Com o EMCASA, saiu por R$ 94,72 no nosso teste. É o pedido menor, então some o frete do seu CEP na conta.",
+          "**Massa e risoto para o mês:** a Rotina Resolvida, com 15 refeições e sem sopa, por R$ 177,61 com o EMCASA no nosso teste. Só valia para quem ia comer as 15: a unidade custava o mesmo no avulso, então dava para montar um carrinho menor com os sabores preferidos.",
+          "**Massa, risoto e sopa:** o Despensa Cheia, por R$ 284,41 com o EMCASA no nosso teste. A média por refeição menor vinha das sopas.",
+          "**Só sopa:** os packs. Por 100 g de mistura, o pack saía cerca de 9% abaixo da sopa avulsa, e a avulsa serve para provar o sabor antes.",
           "Antes de pagar:"
         ],
         "bullets": [
@@ -215180,21 +215179,21 @@ const reviewsChunk1: unknown[] = [
           "Veja a linha \"Descontos\" e o frete antes de pagar.",
           "Guarde o número do pedido: você vai precisar dele no rastreio e na garantia."
         ],
-        "emphasis": "Massa e risoto custam o mesmo em qualquer kit e no avulso. O tamanho do pedido se decide pelo que você vai comer e pelo frete, e não pela média por refeição.",
+        "emphasis": "Massa e risoto custavam o mesmo em qualquer kit e no avulso. O tamanho do pedido se decide pelo que você vai comer e pelo frete, e não pela média por refeição.",
         "emphasisAfterParagraph": 1
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Precisa de cupom para ter os 30% da Black da HolyFoods? Não: os 30% já estão no preço, nos avulsos e nos kits. O EMCASA é um desconto a mais, na tela de finalizar a compra.",
-          "Até quando vai a Black Friday da HolyFoods? A loja não publicou a data de fim: vale enquanto a campanha estiver no ar, e o capítulo da campanha diz como conferir.",
-          "O cupom EMCASA vale na Black Friday? Vale. Nos nossos testes, o cupom HolyFoods EMCASA somou com a Black: 15% sobre o preço que já tinha os 30%. O capítulo do cupom traz os cinco carrinhos.",
-          "O cupom EMCASA vale nos kits da Black da HolyFoods? Vale. Nos nossos testes na tela de finalizar a compra, ele tirou 15% do Descoberta, da Rotina Resolvida e de um carrinho igual ao Despensa Cheia, sobre o preço que já tinha os 30%.",
-          "Qual kit da Black da HolyFoods escolher para começar? A loja indica o Descoberta para conhecer a linha; a comparação dos três está no capítulo \"Qual kit levar\".",
-          "A HolyFoods tem frete grátis na Black? Tem, a partir de um mínimo que muda por estado; a tabela está no capítulo do frete.",
-          "Preciso remover algum cupom antes de colar o EMCASA? Se aparecer outro código já aplicado no resumo da compra, remova-o e cole o EMCASA em \"Código do cupom\". No nosso teste mais recente, a tela não trazia nenhum código pré-preenchido.",
-          "Dá para pagar no Pix ou parcelar na HolyFoods? A loja aceita Pix e cartão de crédito, com parcelamento em até 3x sem juros no cartão. Hoje ela não mostra desconto extra no Pix, então o desconto do pedido é o dos 30% da Black mais os 15% do EMCASA.",
-          "Pack de sopa ou sopa avulsa da HolyFoods: qual sai mais em conta? Por 100 g de mistura seca, o pack sai cerca de 9% abaixo da avulsa. A porção do sachê é maior que a da avulsa, então a comparação por porção engana.",
+          "Precisava de cupom para ter os 30% da Black da HolyFoods? Não: os 30% já estavam no preço, nos avulsos e nos kits. O EMCASA foi um desconto a mais, na tela de finalizar a compra.",
+          "Até quando foi a Black Friday da HolyFoods? A campanha foi até o começo de dezembro e já saiu do ar. O cupom EMCASA segue ativo, com 15% OFF em todo o site.",
+          "O cupom EMCASA valeu na Black Friday? Valeu. Nos nossos testes, o cupom HolyFoods EMCASA somou com a Black: 15% sobre o preço que já tinha os 30%. O capítulo do cupom traz os cinco carrinhos.",
+          "O cupom EMCASA valeu nos kits da Black da HolyFoods? Valeu. Nos nossos testes na tela de finalizar a compra, ele tirou 15% do Descoberta, da Rotina Resolvida e de um carrinho igual ao Despensa Cheia, sobre o preço que já tinha os 30%.",
+          "Qual kit da Black da HolyFoods era o de começar? A loja indicava o Descoberta para conhecer a linha; a comparação dos três está no capítulo \"Qual kit valia levar na Black\".",
+          "A HolyFoods tinha frete grátis na Black? Tinha, a partir de um mínimo que mudava por estado. Hoje o frete e o prazo saem pelo CEP no checkout, na etapa Entrega.",
+          "Preciso remover algum cupom antes de colar o EMCASA? Se aparecer outro código já aplicado no resumo da compra, remova-o e cole o EMCASA em \"Cupom (opcional)\". No nosso teste mais recente, a tela não trazia nenhum código pré-preenchido.",
+          "Dá para pagar no Pix ou parcelar na HolyFoods? A loja aceita Pix e cartão de crédito, com parcelamento em até 3x sem juros no cartão. Nos nossos testes ela não mostrava desconto extra no Pix, então o desconto do pedido é o dos 15% do EMCASA.",
+          "Pack de sopa ou sopa avulsa da HolyFoods: qual sai mais em conta? Por 100 g de mistura seca, o pack saía cerca de 9% abaixo da avulsa nos preços da campanha. A porção do sachê é maior que a da avulsa, então a comparação por porção engana.",
           "Qual a diferença entre a garantia de 30 dias da HolyFoods e o direito de arrependimento? O arrependimento é da lei: 7 dias corridos do recebimento para desistir da compra online. A garantia é da loja: 30 dias, com uma unidade aberta e as demais fechadas."
         ]
       }
@@ -215203,12 +215202,12 @@ const reviewsChunk1: unknown[] = [
     "cons": [],
     "decision": {
       "takeIf": [
-        "Você vai pedir massas, risotos e sopas em quantidade e quer o EMCASA por cima dos 30%, aplicado na tela de finalizar a compra.",
+        "Você vai pedir massas, risotos e sopas em quantidade e quer os 15% do EMCASA, aplicado na tela de finalizar a compra.",
         "É a sua primeira vez na loja: a garantia de 30 dias deixa abrir uma unidade e devolver as outras fechadas."
       ],
       "skipIf": [
         "Você espera que o cupom entre pelo carrinho ou pelo link da parceria: o código só entra na tela de finalizar, e você precisa copiá-lo.",
-        "Não quer sopa: a média por refeição menor do Despensa Cheia vem dos sachês de sopa. Massa e risoto custam o mesmo em qualquer kit e no avulso.",
+        "Não quer sopa: a média por refeição menor do Despensa Cheia vinha dos sachês de sopa. Massa e risoto custavam o mesmo em qualquer kit e no avulso.",
         "Precisa da entrega num dia certo: a preparação leva até 3 dias úteis e o transporte soma a isso."
       ]
     },
@@ -238129,7 +238128,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "O cupom EMCASA dá 15% OFF na HolyFoods. Veja sopas, risotos e macs com proteína, calorias, sódio, ingredientes e preço calculado pelo código.",
     "publishedAt": "10 de novembro de 2026",
     "publishedAtISO": "2026-11-10",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/holyfoods/holyfoods-e-boa-capa-v2.webp",
@@ -238416,11 +238415,11 @@ const reviewsChunk1: unknown[] = [
           "O EMCASA tira 15% também do preço em promoção. O quadro mostra o valor da compra e o que cada embalagem rende. Para comparar os dois formatos da mesma sopa, o capítulo seguinte usa o peso da mistura."
         ],
         "comparisonTable": {
-          "caption": "Preços de 22/11, com os 30% da campanha da loja e os 15% do EMCASA, sem frete.",
+          "caption": "Preços de 22/11, com os 30% da Black da loja e os 15% do EMCASA, sem frete.",
           "headers": [
             "Produto",
             "Embalagem e rendimento informado",
-            "Preço com o código"
+            "Na Black, com o código"
           ],
           "rows": [
             [
@@ -238451,8 +238450,8 @@ const reviewsChunk1: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Esses preços valem com a campanha no ar. Se os produtos voltarem aos preços de referência que a loja mostra e o EMCASA continuar válido, o avulso sairia por cerca de R$ 16,92 e o pack por cerca de R$ 50,92. O preço depois da campanha depende da oferta que estiver no site.",
-          "Para aplicar o código, clique em \"Finalizar compra\", abra \"Inserir cupom de desconto\", cole EMCASA em \"Código do cupom\" e clique em \"Adicionar\". Na garantia de 30 dias da loja, dá para provar uma unidade e devolver as outras fechadas sem custo. O frete entra à parte: confira o total para o seu CEP antes de pagar."
+          "Esses preços são os da Black da loja. A preço de lista, de R$ 19,90 o avulso e R$ 59,90 o pack, os 15% do EMCASA dão cerca de R$ 16,92 e R$ 50,92. Fora da campanha, o preço depende da oferta que estiver no site.",
+          "Para aplicar o código, clique em \"Finalizar compra\", abra \"Inserir cupom de desconto\", cole EMCASA em \"Cupom (opcional)\" e clique em \"Adicionar\". Na garantia de 30 dias da loja, dá para provar uma unidade e devolver as outras fechadas sem custo. O frete entra à parte e é calculado pelo CEP no checkout: confira o total antes de pagar."
         ],
         "links": [
           {
@@ -238521,8 +238520,8 @@ const reviewsChunk1: unknown[] = [
         "bullets": [
           "A HolyFoods é boa? Compensa, sim, para quem busca sopas, risotos e macarrões de preparo rápido na despensa, sem depender de freezer, comparando proteína, sódio e ingredientes pelo rótulo com 15% OFF no código EMCASA.",
           "HolyFoods é saudável? A resposta depende da receita e de como ela entra na sua alimentação. O rótulo mostra ingredientes e nutrientes, mas ausência de conservantes e presença de proteína não bastam para avaliar uma dieta. Para orientação individual, converse com nutricionista ou médico.",
-          "Qual é o cupom da HolyFoods? É o EMCASA, com 15% OFF em todo o site ao inserir o código em \"Código do cupom\" na tela Finalizar compra; as regras completas estão na página do [cupom HolyFoods](/cupons/holyfoods).",
-          "O cupom EMCASA soma com a promoção da loja? Soma: nos testes no checkout, os 15% saíram do preço que já estava com os 30% da campanha. Confira a linha de desconto antes de pagar.",
+          "Qual é o cupom da HolyFoods? É o EMCASA, com 15% OFF em todo o site ao inserir o código em \"Cupom (opcional)\" na tela Finalizar compra; as regras completas estão na página do [cupom HolyFoods](/cupons/holyfoods).",
+          "O cupom EMCASA soma com a promoção da loja? Soma: nos testes no checkout, os 15% saíram do preço que já estava com os 30% da Black da loja. Confira a linha \"Descontos\" antes de pagar.",
           "Dá para fazer HolyFoods no micro-ondas? A ficha de risotos e macs traz o preparo no micro-ondas. Para as sopas, a loja indica o fogão.",
           "HolyFoods tem glúten? As listas dos onze produtos declaram não conter glúten. Para outras alergias ou restrições, confira as linhas contém e pode conter na embalagem escolhida."
         ]
@@ -245143,7 +245142,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "EMCASA dá 15% OFF em todo o site da HolyFoods na primeira compra, inclusive em produtos já em promoção. O mesmo código vale para quem já comprou.",
     "publishedAt": "12 de novembro de 2026",
     "publishedAtISO": "2026-11-12",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/holyfoods/cupom-holyfoods-primeira-compra-capa-v2.webp",
@@ -245173,7 +245172,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Para a primeira compra na HolyFoods, use o [cupom HolyFoods](/cupons/holyfoods) EMCASA: 15% OFF em todo o site oficial, inclusive em avulsos e kits em promoção. O mesmo código vale para quem já comprou, com todas as formas de pagamento. Aplique na tela “Finalizar compra”, no campo de cupom; o campo “Cartão-presente” não aceita EMCASA."
+          "Para a primeira compra na HolyFoods, use o [cupom HolyFoods](/cupons/holyfoods) EMCASA: 15% OFF em todo o site oficial, inclusive em avulsos e kits em promoção. O mesmo código vale para quem já comprou, com todas as formas de pagamento. Aplique na tela “Finalizar compra”, em “Inserir cupom de desconto”."
         ]
       },
       {
@@ -245191,8 +245190,8 @@ const reviewsChunk1: unknown[] = [
         ],
         "bullets": [
           "**Na tela “Finalizar compra”.** É nela que o campo do cupom aparece. O botão desta página abre a loja sem aplicar o código.",
-          "**Campo certo.** Clique em “Inserir cupom de desconto”. O campo “Cartão-presente” não aceita o código.",
-          "**Frete grátis por estado.** Na campanha da Black, o mínimo é de R$ 199 em SP, R$ 249 em RJ, MG, DF e PR e R$ 289 em GO, SC, ES e RS. Nos outros estados, o frete sai pelo CEP no checkout.",
+          "**Campo certo.** Clique em “Inserir cupom de desconto” e cole o código em “Cupom (opcional)”.",
+          "**Frete pelo CEP.** O frete e o prazo aparecem no checkout, na etapa Entrega, depois da identificação. A loja leva até 3 dias úteis para preparar e postar o pedido.",
           "**Só no site oficial.** O código não vale no Mercado Livre."
         ],
         "postParagraphs": [
@@ -245200,7 +245199,7 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "Sopas em promoção: preço com o EMCASA",
+        "heading": "Sopas na Black: preço com o EMCASA",
         "paragraphs": [
           "O EMCASA entra sobre o preço que a loja já baixou. No teste do cupom de 05/11/2026, registrado na nossa página de cupom, um Pack Sopa da Vovó e duas [Sopas Detox](https://www.holyfoods.com.br/products/sopa-detox?utm_source=afiliados&utm_medium=emcasacomcecilia&utm_campaign=inbazz), os três com desconto da loja, ficaram assim:"
         ],
@@ -245226,7 +245225,7 @@ const reviewsChunk1: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Os 15% saíram inteiros do preço promocional. A loja aceita Pix e cartão de crédito, em até 3x sem juros no cartão, e o código vale nas duas formas. Hoje a loja não mostra desconto extra no Pix, então a conta do pedido é a dos 15%. Confira o total antes de pagar."
+          "Os 15% saíram inteiros do preço promocional. A loja aceita Pix e cartão de crédito, em até 3x sem juros no cartão, e o código vale nas duas formas. Nos nossos testes a loja não mostrava desconto extra no Pix, então a conta do pedido é a dos 15%. Confira o total antes de pagar."
         ],
         "images": [
           {
@@ -245242,7 +245241,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "E na segunda compra?",
         "paragraphs": [
           "O EMCASA vale de novo para quem já comprou, com os mesmos 15%. O código não é só de primeira compra: a nossa página de cupom o traz tanto para quem pede pela primeira vez quanto para quem já é cliente, e é o mesmo código nos dois casos.",
-          "Na segunda compra, o caminho é o mesmo: carrinho, \"Finalizar compra\", \"Inserir cupom de desconto\", EMCASA no campo \"Código do cupom\" e \"Adicionar\". Serve para repor a sopa preferida, provar outro sabor ou fechar um pack depois de testar a sopa avulsa.",
+          "Na segunda compra, o caminho é o mesmo: carrinho, \"Finalizar compra\", \"Inserir cupom de desconto\", EMCASA no campo \"Cupom (opcional)\" e \"Adicionar\". Serve para repor a sopa preferida, provar outro sabor ou fechar um pack depois de testar a sopa avulsa.",
           "Quanto ao número de usos, vale a regra da loja. Se o checkout recusar o código, a recusa vem da loja, e a linha de desconto no resumo é quem confirma se ele entrou. Como em qualquer pedido, o EMCASA só vale no site oficial, e não no Mercado Livre."
         ]
       },
@@ -245253,7 +245252,7 @@ const reviewsChunk1: unknown[] = [
         ],
         "bullets": [
           "Coloque os produtos no carrinho do site oficial e siga até a tela “Finalizar compra”.",
-          "Clique em “Inserir cupom de desconto”. Se já houver outro código aplicado, remova-o; no campo “Código do cupom”, digite EMCASA e clique em “Adicionar”.",
+          "Clique em “Inserir cupom de desconto”. Se já houver outro código aplicado, remova-o; no campo “Cupom (opcional)”, digite EMCASA e clique em “Adicionar”.",
           "Confira no resumo se o EMCASA foi adicionado e se o desconto apareceu antes de pagar."
         ],
         "postParagraphs": [
@@ -309747,7 +309746,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "O EMCASA dá 15% OFF na HolyFoods. Projeto 21 Dias: o que vem no kit, a tabela de cada sachê, o preço por sachê e como preparar.",
     "publishedAt": "20 de novembro de 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/holyfoods/holyfoods-projeto-21-dias-capa-v2.webp",
@@ -309798,7 +309797,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O Projeto 21 Dias reúne sete sachês de cada sopa: Vovó, Low Carb e Canja da Mamãe. Na oferta, o pack de um sabor e o Projeto 30 Dias custam menos por sachê. O de 21 exige um gasto menor para levar os três sabores. Todos levam água quente e preparo no fogão. No site oficial, o cupom EMCASA dá 15% OFF."
+          "O Projeto 21 Dias reúne sete sachês de cada sopa: Vovó, Low Carb e Canja da Mamãe. O pack de um sabor e o Projeto 30 Dias custam menos por sachê, e o de 21 pede um gasto menor para levar os três sabores. Todos levam água quente e preparo no fogão, e no site oficial o cupom EMCASA dá 15% OFF."
         ]
       },
       {
@@ -309823,12 +309822,12 @@ const reviewsChunk2: unknown[] = [
           "O Projeto 21 Dias tem o menor total entre as duas opções com três sabores. O Projeto 30 Dias custa mais no pedido, mas cobra menos por sachê e traz dez unidades de cada sabor."
         ],
         "comparisonTable": {
-          "caption": "Preços de 22/11, sem frete. No Projeto 21 Dias, o valor com EMCASA é o total que o checkout mostrou; no pack e no Projeto 30 Dias, é a conta de 15% sobre o preço da campanha.",
+          "caption": "Preços de 22/11, na Black da HolyFoods, sem frete. No Projeto 21 Dias, o valor com EMCASA é o total que o checkout mostrou; no pack e no Projeto 30 Dias, é a conta de 15% sobre o preço da campanha.",
           "headers": [
             "Opção",
-            "Preço da campanha",
+            "Preço na Black",
             "Por sachê",
-            "Com EMCASA"
+            "Black + EMCASA"
           ],
           "rows": [
             [
@@ -309852,8 +309851,8 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "No teste no checkout, o Projeto 21 Dias fechou em R$ 87,47 com o EMCASA, R$ 4,17 por sachê. No pack e no Projeto 30 Dias, os mesmos 15% dariam R$ 3,56 por sachê. Confira no checkout quanto o código tira do seu pedido e quanto fica com o frete.",
-          "Preço de lista por sachê: R$ 7,00 no Projeto 21 Dias e R$ 5,99 no pack e no Projeto 30 Dias. O kit maior empata por sachê com o pack de um sabor.",
+          "No teste no checkout, na Black da loja, o Projeto 21 Dias fechou em R$ 87,47 com o EMCASA, R$ 4,17 por sachê. No pack e no Projeto 30 Dias, os mesmos 15% davam R$ 3,56 por sachê. Confira no checkout quanto o código tira do seu pedido e quanto fica com o frete.",
+          "Preço de lista por sachê: R$ 7,00 no Projeto 21 Dias e R$ 5,99 no pack e no Projeto 30 Dias, o kit maior, que empata por sachê com o pack de um sabor. Com os 15% do EMCASA sobre a lista, a conta dá R$ 5,95 e R$ 5,09.",
           "Se você quer começar por uma sopa, o [guia da HolyFoods](/reviews/holyfoods-e-boa) compara as versões avulsas."
         ],
         "images": [
@@ -309948,7 +309947,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "O que o 21 Dias do nome quer dizer? É o número de sachês do kit, sete de cada sopa, e o nome não promete resultado. A tabela mostra de 111 a 175 kcal por sachê seco, e só. A orientação sobre alimentação é de nutricionista ou médico.",
-          "O cupom EMCASA entra no Projeto 21 Dias? Entra. No teste no checkout, o código tirou 15% do preço do kit, que já estava com os 30% da campanha. Digite em Inserir cupom de desconto, na tela Finalizar compra, e confira a linha de desconto antes de pagar.",
+          "O cupom EMCASA entra no Projeto 21 Dias? Entra. No teste no checkout, o código tirou 15% do preço do kit, que já estava com os 30% da Black da loja. Digite em Inserir cupom de desconto, na tela Finalizar compra, e confira a linha de desconto antes de pagar.",
           "Dá para comprar um sabor só do Projeto 21 Dias? No kit, não: ele traz sete sachês de cada um dos três sabores. Para um sabor só, a loja vende o pack de sopa, com dez sachês.",
           "Precisa de sal na sopa do Projeto 21 Dias? A loja indica sal a gosto na panela. Como o sal muda o sódio do prato, a tabela do sachê não cobre o que você acrescentar."
         ]
@@ -309971,11 +309970,11 @@ const reviewsChunk2: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "Sopa, risoto e mac das duas marcas na mesma base: porção, proteína, sódio e preço por 100 g de mistura, com e sem a campanha da HolyFoods e com o EMCASA.",
+    "description": "Sopa, risoto e mac das duas marcas na mesma base: porção, proteína, sódio e preço por 100 g de mistura, a preço de lista e na Black da HolyFoods, com o EMCASA.",
     "metaDescription": "O EMCASA dá 15% OFF na HolyFoods. HolyFoods ou Mexidona? Sopa, risoto e mac pelo rótulo: porção, proteína, sódio e preço por 100 g de mistura.",
     "publishedAt": "20 de novembro de 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/holyfoods/holyfoods-ou-mexidona-capa-v2.webp",
@@ -309986,14 +309985,14 @@ const reviewsChunk2: unknown[] = [
     "cons": [],
     "decision": {
       "takeIf": [
-        "Leve a HolyFoods se você quer a proteína declarada mais barata com a campanha no ar e prefere uma embalagem que já é uma refeição.",
+        "Leve a HolyFoods se você quer o risoto com a proteína declarada mais barata e prefere uma embalagem que já é uma refeição.",
         "Leve a Mexidona se você quer o risoto de queijo anunciado como zero lactose ou o mac com mais proteína e menos sódio na tabela.",
         "Leve a Mexidona também se você prefere um pacote que rende várias porções e um mac de preparo curto."
       ],
       "skipIf": [
         "Passe o Risoto de Queijo e o Mac Queijo da HolyFoods se você evita lactose: os dois levam leite.",
-        "Passe a Mexidona se a sua conta é o preço por proteína com a campanha da HolyFoods no ar.",
-        "Passe a HolyFoods se você vai comprar o risoto depois da campanha: a preço de lista, o da Mexidona sai mais barato."
+        "Passe a Mexidona se a sua conta é o preço por proteína declarada no risoto: com o EMCASA, o da HolyFoods sai mais barato.",
+        "Passe a HolyFoods se a sua conta no risoto é o peso da mistura: a preço de lista, o da Mexidona sai mais barato."
       ]
     },
     "cta": {
@@ -310026,7 +310025,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Com o EMCASA e a campanha, a HolyFoods sai mais barata por 100 g de mistura nos pares comparados. Fora da campanha, a Mexidona ganha nessa conta no risoto. O Mac Frango da Mexidona declara mais proteína por pacote. A Mexidona declara zero lactose no seu risoto sabor queijo."
+          "A preço de lista e com o EMCASA, a HolyFoods sai mais barata por 100 g de mistura na sopa e no mac, e a Mexidona ganha nessa conta no risoto. O Mac Frango da Mexidona declara mais proteína por pacote, e a Mexidona declara zero lactose no seu risoto sabor queijo."
         ]
       },
       {
@@ -310206,18 +310205,18 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "Quanto custa com a campanha da HolyFoods",
+        "heading": "Quanto custava na Black da HolyFoods",
         "paragraphs": [
-          "A HolyFoods está com a Black da Holy, que a loja anuncia como 30% de desconto no site todo, já aplicado nos preços e sem cupom. Nessa conta, sopa, risoto e mac avulsos saem a R$ 13,93, contra R$ 19,90 de lista, e o cartão parcela em até 3x sem juros. A loja não publica data de fim da campanha.",
-          "O EMCASA entra por cima: na tela Finalizar compra, em Inserir cupom de desconto, ele tira 15% do preço que já está com a Black, e o avulso de R$ 13,93 passa a R$ 11,84. O código não entra no carrinho lateral nem no link da loja. Se aparecer outro código já aplicado no checkout, remova e cole o EMCASA. Hoje a loja não mostra desconto extra no Pix, então a conta não soma Pix ao cupom.",
+          "Na Black da Holy, a loja anunciou 30% de desconto no site todo, já aplicado nos preços e sem cupom. Nessa conta, sopa, risoto e mac avulsos saíam a R$ 13,93, contra R$ 19,90 de lista. O cartão parcela em até 3x sem juros.",
+          "O EMCASA entrou por cima: na tela Finalizar compra, em Inserir cupom de desconto, ele tirou 15% do preço que já estava com a Black, e o avulso de R$ 13,93 passou a R$ 11,84. O código não entra no carrinho lateral nem no link da loja. Se aparecer outro código já aplicado no checkout, remova e cole o EMCASA. Nos nossos testes a loja não mostrava desconto extra no Pix, então a conta não soma Pix ao cupom.",
           "Os pares comparados são Vovó e Sopa Amarela, os dois risotos de queijo e Mac Queijo e Mac Frango. Do lado da Mexidona, a conta usa o preço no Pix."
         ],
         "comparisonTable": {
-          "caption": "Preços de 20/11, em R$, antes do frete. A conta simula 15% de EMCASA na HolyFoods e 5% de Pix na Mexidona. Os preços são arredondados por pacote antes da divisão.",
+          "caption": "Preços de 20/11, na Black da HolyFoods, em R$, antes do frete. A conta simula 15% de EMCASA na HolyFoods e 5% de Pix na Mexidona. Os preços são arredondados por pacote antes da divisão.",
           "headers": [
             "Conta",
-            "HolyFoods em oferta",
-            "Oferta + EMCASA",
+            "HolyFoods na Black",
+            "Black + EMCASA",
             "Mexidona no Pix"
           ],
           "rows": [
@@ -310254,7 +310253,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Com o EMCASA, o risoto da HolyFoods fica abaixo do da Mexidona no Pix mesmo por 100 g de mistura. Sem o código, a Mexidona ganha nessa unidade."
+          "Na Black, com o EMCASA, o risoto da HolyFoods ficava abaixo do da Mexidona no Pix mesmo por 100 g de mistura. Sem o código, a Mexidona ganhava nessa unidade."
         ],
         "links": [
           {
@@ -310266,7 +310265,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto custa sem a campanha da HolyFoods",
         "paragraphs": [
-          "Os preços de lista permitem ver o que muda se a campanha acabar e o EMCASA continuar disponível."
+          "A conta abaixo usa o preço de lista, sem a campanha, com os 15% do EMCASA."
         ],
         "comparisonTable": {
           "caption": "Em R$, antes do frete. A conta usa o preço de lista da HolyFoods, com e sem 15% de EMCASA, e simula 5% de Pix na Mexidona. Arredondamento por pacote.",
@@ -310329,19 +310328,19 @@ const reviewsChunk2: unknown[] = [
           "Escolha pelo formato, pelas informações do rótulo e pelo preço do dia."
         ],
         "bullets": [
-          "Quer pagar menos por 20 g de proteína declarada no risoto: HolyFoods com EMCASA, inclusive na simulação sem campanha.",
+          "Quer pagar menos por 20 g de proteína declarada no risoto: HolyFoods com EMCASA, também a preço de lista.",
           "Quer uma embalagem que já é uma refeição: HolyFoods. A Mexidona vende pacote de três porções no risoto e na sopa.",
           "Quer evitar lactose no risoto de queijo: Mexidona, que anuncia zero lactose; confira a embalagem.",
           "Quer o mac com menos sódio e mais proteína na tabela, e o preparo mais curto: Mexidona.",
-          "Vai comprar fora da campanha: com EMCASA, a Mexidona ganha por 100 g no risoto e por 20 g de proteína declarada no mac."
+          "Compare pelo preço de lista: com EMCASA, a Mexidona ganha por 100 g no risoto e por 20 g de proteína declarada no mac."
         ],
-        "emphasis": "Com EMCASA fora da campanha, o risoto da Mexidona custa menos por peso da mistura. O risoto da HolyFoods custa menos por 20 g de proteína declarada."
+        "emphasis": "Com EMCASA e a preço de lista, o risoto da Mexidona custa menos por peso da mistura. O risoto da HolyFoods custa menos por 20 g de proteína declarada."
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
           "A Mexidona é saudável? O rótulo mostra calorias, proteína, fibra e sódio por porção, e isso não basta para avaliar uma dieta. Para orientação individual, converse com nutricionista ou médico.",
-          "A HolyFoods é melhor que a Mexidona? Com a campanha e o EMCASA, a HolyFoods custa menos por peso da mistura nos três pares. A Mexidona declara mais proteína no Mac Frango e anuncia zero lactose no risoto sabor queijo.",
+          "A HolyFoods é melhor que a Mexidona? A preço de lista e com o EMCASA, a HolyFoods custa menos por peso da mistura na sopa e no mac, e a Mexidona, no risoto. A Mexidona declara mais proteína no Mac Frango e anuncia zero lactose no risoto sabor queijo.",
           "O cupom EMCASA vale na Mexidona? Não. O EMCASA é o código da HolyFoods, com 15% OFF, digitado na tela Finalizar compra da própria HolyFoods.",
           "Quanta proteína tem nos produtos da Mexidona? A tabela do risoto de queijo declara 7 g por porção de 60 g, e a loja informa 20 g no pacote. O Mac Frango declara 24 g no pacote, que rende um prato."
         ]
