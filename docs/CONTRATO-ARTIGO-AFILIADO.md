@@ -101,7 +101,8 @@ da régua, e mostra o peso de um código longo em maiúsculas).
 
 Uma medida só: **até 590 px**, conferida com `npm run title:width -- "<título>"`. O Google corta o
 título pela largura que ele ocupa no resultado (Google Sans 22 px), e não pelo número de
-caracteres, e pode montar o título com outras fontes da página, o H1 inclusive. O nome do site
+caracteres, e pode montar o título com outras fontes da página, o H1 inclusive. O build barra
+acima de 600 px (`validate:content`). O nome do site
 entra sozinho no `<title>` quando o título com ele cabe em 590 px (`getReviewDocumentTitle`, em
 `src/lib/reviewDocumentTitle.ts`): quem escreve confere só a largura do próprio título. O que
 não pode é o código ficar no trecho cortado.
