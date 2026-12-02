@@ -8,9 +8,9 @@ category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Guia de Escolha"
 anexo_tipo: "Anexo-Suplementos-Alimentos"
-status: "em-conformacao-json"
+status: "pronto-para-deploy"
 responsavel: "Claude"
-proxima_acao: "job4-json"
+proxima_acao: "deploy-com-go-do-bruno"
 bloqueado_por: null
 pauta_id: "BK2"
 affiliate: "black-skull"
@@ -496,3 +496,22 @@ API pública VTEX (`products/search/<slug>/p`), campo `Price`, sem login e sem c
 - 9EAA, 300 g: voltou a R$ 99,90, igual ao preço de lista (em 30/11, R$ 49,95). Na tabela de preço: R$ 1,67 por porção e, com o CECILIA10 como conta, R$ 89,91, ou R$ 1,50 por porção. A legenda passou para 01/12.
 - O texto não tem frase de ordem de preço (a de "cerca de metade" saiu no Job 3), então só a tabela mudou. Agora a porção do 9EAA sai um pouco acima da do BCAA 2400 (R$ 1,67 contra R$ 1,60).
 - Ponto 2 para o Bruno (publicar com o preço de 30/11 ou reler no dia): resolvido pela releitura.
+
+## Job 4 (01/12/2026)
+
+- **id:** 1628. Arquivo: `content/reviews/bcaa-black-skull-qual-escolher.json`. `isNew: true`, `draft: false`, `locale: "pt"`, `publishedAt` "1 de dezembro de 2026", `publishedAtISO` "2026-12-01".
+- **Texto:** rascunho revisado com a releitura de 01/12 já aplicada (9EAA a R$ 99,90: R$ 1,67 por porção; com o código, R$ 89,91, R$ 1,50). Sem "[RELER" no JSON.
+- **Imagens:** capa e as duas tabelas do corpo (BCAA na seção do BCAA; 9EAA na seção do 9EAA). O pote do 9EAA do plano de imagens não está aprovado no Job 6 e ficou de fora.
+- **Decisões de conversão:**
+  - Os marcadores "[Imagem N do plano]" do rascunho viraram as imagens aprovadas no Job 6 dentro das seções.
+  - Links de produto ficaram em markdown no texto (sem flag sponsored, como nos JSONs existentes); o botão da loja está no `cta`.
+  - `cta.text` escrito a partir da frase do rascunho ("aplique o cupom CECILIA10 no carrinho"), sem claim novo.
+  - `emphasis` do "Qual escolher" recebeu a ênfase assinada do rascunho.
+- **Relacionados:** quatro slugs do rascunho, todos existentes.
+- **validate:content:** sem aviso nem erro para este slug.
+
+## Job 5 (01/12/2026)
+
+Ajuste da sessão principal: crédito "Imagem: Black Skull." nas duas legendas do corpo.
+
+Lote combinado na branch `feat/lote-0112-dp-bk-mx` (DP1, DP2, BK1 a BK3, MX5 a MX8). Mídia: as 33 imagens aprovadas no Job 6 foram copiadas com o hash conferido para `public/`, entraram no `data/media-manifest.json` (só inserções), subiram ao CDN por FTPS (GO do Bruno em 01/12: "pode concluir os jobs que faltam"), foram verificadas por HTTPS (`verified`) e entraram no mapa de entrega. Gates: `build-index`, `typecheck`, `validate:content` (sem erro; aviso do "17500" na MX5, que é nome de produto), `test-delivery-integration`, `phase5-export --check`, `npm run build` (todos os testes) e `test-review-delivery-html` passaram. A página da MX8 foi aberta no navegador (servidor local): capa, sumário, cupom e imagens pelo CDN. Status: pronto para deploy, que depende do GO do Bruno.

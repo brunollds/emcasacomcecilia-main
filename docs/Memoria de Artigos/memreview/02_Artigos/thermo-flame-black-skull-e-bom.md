@@ -9,9 +9,9 @@ category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Guia de Escolha"
 anexo_tipo: "Anexo-Suplementos-Alimentos"
-status: "em-conformacao-json"
+status: "pronto-para-deploy"
 responsavel: "Claude"
-proxima_acao: "job4-json"
+proxima_acao: "deploy-com-go-do-bruno"
 bloqueado_por: ""
 score_autoridade: 74
 score_conversao: 60
@@ -470,3 +470,22 @@ API pública VTEX (`products/search/<slug>/p`), campo `Price`, sem login e sem c
 - **Kit de três potes sem estoque:** o capítulo fica.
 - **Verso do rótulo:** o Bruno não tem o produto, e a loja não publica o verso. Conferi as galerias dos três produtos na API VTEX (60 tabletes: 166005 a 166008; 120: 166009 a 166012; kit: 166262 a 166265): só frente, tabela nutricional, vitrine e logo. As duas marcas `[PENDENTE: verso do rótulo]` saíram. No lugar delas, o texto diz que as fotos da loja não mostram o verso e manda ler as advertências no pote que chegar. Os avisos da ficha ("adultos acima de 19 anos", consultar profissional) e a referência da EFSA já estavam no texto e não mudam.
 - **Peso líquido:** a frente do pote de 120 diz "Peso Líq. 72 g" (0,6 g por tablete, a mesma proporção dos 36 g do pote de 60). A tabela diz 1,6 g a cada 2 tabletes (0,8 g por tablete). A divergência fica só aqui; o texto não cita peso líquido.
+
+## Job 4 (01/12/2026)
+
+- **id:** 1629. Arquivo: `content/reviews/thermo-flame-black-skull-e-bom.json`. `isNew: true`, `draft: false`, `locale: "pt"`, `publishedAt` "1 de dezembro de 2026", `publishedAtISO` "2026-12-01".
+- **Texto:** rascunho revisado com a releitura de 01/12 (potes de R$ 34,90 e R$ 39,90; kit R$ 68,12). As duas marcas "[PENDENTE: verso do rótulo]" já estavam trocadas por frase final e não aparecem no JSON; nenhum "[RELER" no JSON.
+- **Imagens:** capa; tabelas dos dois potes na seção "Os dois potes lado a lado" (carrossel); foto do kit na seção do kit. A frente do pote de 60 do plano não está aprovada no Job 6 e ficou de fora.
+- **Decisões de conversão:**
+  - Limite de três links internos no corpo (CONTRATOS): a frase final de "Qual pote escolher" que citava o pré-treino (`pre-treino-black-skull-bope-ou-bone-crusher`) saiu do corpo. O slug continua em `relatedArticles`. Menor mudança possível para passar na regra.
+  - Os links de produto (potes de 60 e 120, kit) entraram como botões sponsored nas próprias seções, porque o rascunho os listava sem posição.
+  - Kit: a releitura de 01/12 mostrou `AvailableQuantity` 0; o Bruno decidiu manter o capítulo, e o texto segue sem menção a estoque.
+  - `editorialNote` ("pelos links e pelo cupom") veio do rascunho. Ponto em aberto do Job 3: confirmar se fica "pelos links", já que os links são do site oficial sem afiliado.
+- **Relacionados:** três slugs, todos existentes.
+- **validate:content:** sem aviso nem erro para este slug.
+
+## Job 5 (01/12/2026)
+
+Ajustes da sessão principal: crédito "Imagem: Black Skull." nas três legendas do corpo; `editorialNote` passou a "Podemos receber comissão pelo cupom CECILIA10.", porque os links da Black Skull vão ao site oficial, sem afiliado (a comissão vem só do cupom).
+
+Lote combinado na branch `feat/lote-0112-dp-bk-mx` (DP1, DP2, BK1 a BK3, MX5 a MX8). Mídia: as 33 imagens aprovadas no Job 6 foram copiadas com o hash conferido para `public/`, entraram no `data/media-manifest.json` (só inserções), subiram ao CDN por FTPS (GO do Bruno em 01/12: "pode concluir os jobs que faltam"), foram verificadas por HTTPS (`verified`) e entraram no mapa de entrega. Gates: `build-index`, `typecheck`, `validate:content` (sem erro; aviso do "17500" na MX5, que é nome de produto), `test-delivery-integration`, `phase5-export --check`, `npm run build` (todos os testes) e `test-review-delivery-html` passaram. A página da MX8 foi aberta no navegador (servidor local): capa, sumário, cupom e imagens pelo CDN. Status: pronto para deploy, que depende do GO do Bruno.

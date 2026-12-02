@@ -6,9 +6,9 @@ parceiro: "[[Dr-Peanut]]"
 category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Comparativo de Suplemento"
-status: "em-conformacao-json"
+status: "pronto-para-deploy"
 responsavel: "Claude"
-proxima_acao: "job4-json"
+proxima_acao: "deploy-com-go-do-bruno"
 bloqueado_por: "nada; as tabelas por sabor da Dr. Peanut são de 27/10 e o Job 2 relê"
 score_autoridade: 60
 score_conversao: 72
@@ -511,3 +511,18 @@ Dr. Peanut pelo Chrome (a loja devolve 429 a script) e Growth por `fetch` da lis
 - Aplicado no texto: só a data da legenda (01/12/2026) e a retirada das marcas. A ordem de preço por 100 g não muda.
 - A seção 5 com os preços de 30/11 fica como registro daquela leitura; Brigadeiro e Cookies valem pelos números acima.
 - Não relido: os 3% do Pix da Dr. Peanut no carrinho. O texto dá esse valor como "Conta nossa", com base no `couponsData.ts`.
+
+## Job 4 (01/12/2026)
+
+- **Arquivo:** `content/reviews/dr-peanut-ou-growth.json`, id 1626, `isNew: true`, `draft: false`, `locale: "pt"`, publishedAt "1 de dezembro de 2026" (ISO 2026-12-01). Sem `cta`, `pros` e `cons` vazios como no modelo.
+- **Texto:** o do rascunho após a revisão de 30/11 e a releitura de preços de 01/12 (Growth Brigadeiro e Cookies subiram para R$ 29,90 à vista; as faixas do texto não mudam). Sem marcadores `[RELER]` nem `[LER NO NAVEGADOR]`. Growth sem link, cupom, foto ou avaliação no JSON.
+- **Imagens (Job 6 aprovado):** capa `/images/reviews/dr-peanut/dr-peanut-ou-growth-capa.webp` (`imageFit: contain`, `imageAspect: landscape`); corpo `/images/reviews/dr-peanut/dr-peanut-ou-growth-pote-avela-250g.webp` na seção "Preço por 100 g" (`image` do objeto, com alt e legenda aprovados). Sem `objectFit`/`aspectRatio` pelo mesmo motivo do DP1. Sem `href`: o link do plano de imagens (Bueníssimo) não foi aprovado.
+- **Interpretação:** o cabeçalho da primeira coluna da tabela "O que muda" estava vazio no rascunho; ficou "Ponto" (rótulo, sem texto novo). A legenda "Legenda do quadro:" virou `caption` sem o prefixo.
+- **Pendente antes do gate:** `_manifest.json` (não editado), `build-index`, a nota de crédito na legenda da foto do corpo (mesma decisão do DP1) e a releitura de Pix (3%, carrinho) que o rascunho já marca como não relida.
+- **Validação:** `npm run validate:content` passou para os dois slugs (sem erro nem aviso para eles); o erro da YESBF26 não apareceu nesta rodada.
+
+## Job 5 (01/12/2026)
+
+Ajustes da sessão principal: crédito "Imagem: Dr. Peanut." na legenda da foto do corpo e `aspectRatio` pelas dimensões do lote.
+
+Lote combinado na branch `feat/lote-0112-dp-bk-mx` (DP1, DP2, BK1 a BK3, MX5 a MX8). Mídia: as 33 imagens aprovadas no Job 6 foram copiadas com o hash conferido para `public/`, entraram no `data/media-manifest.json` (só inserções), subiram ao CDN por FTPS (GO do Bruno em 01/12: "pode concluir os jobs que faltam"), foram verificadas por HTTPS (`verified`) e entraram no mapa de entrega. Gates: `build-index`, `typecheck`, `validate:content` (sem erro; aviso do "17500" na MX5, que é nome de produto), `test-delivery-integration`, `phase5-export --check`, `npm run build` (todos os testes) e `test-review-delivery-html` passaram. A página da MX8 foi aberta no navegador (servidor local): capa, sumário, cupom e imagens pelo CDN. Status: pronto para deploy, que depende do GO do Bruno.

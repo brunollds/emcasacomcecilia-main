@@ -9,9 +9,9 @@ category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Guia de Escolha"
 anexo_tipo: "Anexo-Suplementos-Alimentos"
-status: "em-conformacao-json"
+status: "pronto-para-deploy"
 responsavel: "Claude"
-proxima_acao: "job4-json"
+proxima_acao: "deploy-com-go-do-bruno"
 bloqueado_por: ""
 score_autoridade: 64
 score_conversao: 56
@@ -535,3 +535,22 @@ API pública VTEX (`products/search/<slug>/p`), campo `Price`, sem login e sem c
 - Whey Bar Gourmet Zero, caixa de 12: R$ 79,90 nos sete sabores (riscado de R$ 109,90 fora). Sem mudança; Tabela 3 e resposta rápida ficam como estão, com a data da legenda em 01/12.
 - Estoque: Morango e Chocolate com `AvailableQuantity` 0; os outros cinco disponíveis. O capítulo traz só os nomes, sem estoque, e não muda.
 - Linha com colostro (produto 159): os 11 displays seguem esgotados, sem tabela nutricional entre as imagens. Sem mudança.
+
+## Job 4 (01/12/2026)
+
+- **id:** 1627. Arquivo: `content/reviews/barra-de-proteina-black-skull-whey-bar.json`. `isNew: true`, `draft: false`, `locale: "pt"`, `publishedAt` "1 de dezembro de 2026", `publishedAtISO` "2026-12-01".
+- **Texto:** o rascunho revisado foi usado como está (com a releitura de 01/12 já aplicada: R$ 79,90, R$ 6,66, R$ 0,55; conta do código R$ 71,91, R$ 5,99, R$ 0,50). Nenhum "[RELER" ou "[PENDENTE" foi para o JSON.
+- **Imagens:** capa e três imagens do corpo, conforme a seção "Capa e imagens" (Job 6): tabela na seção da tabela; caixa de pistache e barra de morango como carrossel em "Os sete sabores". Caminhos locais, sem href.
+- **Decisões de conversão:**
+  - Cabeçalho da tabela de preço: a primeira coluna era vazia no rascunho; usei "Preço".
+  - Botão de produto ("Ver a Whey Bar Gourmet Zero na Black Skull") foi para `links` da seção de preço, sponsored.
+  - `cta.text` tirado do texto do próprio botão do capítulo, sem novo claim.
+  - `updatedAt` não entrou (o campo não estava na lista do Job 4 para este lote).
+- **Relacionados:** seis slugs do rascunho, todos existentes.
+- **validate:content:** sem aviso nem erro para este slug.
+
+## Job 5 (01/12/2026)
+
+Ajuste da sessão principal: crédito "Imagem: Black Skull." nas três legendas do corpo.
+
+Lote combinado na branch `feat/lote-0112-dp-bk-mx` (DP1, DP2, BK1 a BK3, MX5 a MX8). Mídia: as 33 imagens aprovadas no Job 6 foram copiadas com o hash conferido para `public/`, entraram no `data/media-manifest.json` (só inserções), subiram ao CDN por FTPS (GO do Bruno em 01/12: "pode concluir os jobs que faltam"), foram verificadas por HTTPS (`verified`) e entraram no mapa de entrega. Gates: `build-index`, `typecheck`, `validate:content` (sem erro; aviso do "17500" na MX5, que é nome de produto), `test-delivery-integration`, `phase5-export --check`, `npm run build` (todos os testes) e `test-review-delivery-html` passaram. A página da MX8 foi aberta no navegador (servidor local): capa, sumário, cupom e imagens pelo CDN. Status: pronto para deploy, que depende do GO do Bruno.

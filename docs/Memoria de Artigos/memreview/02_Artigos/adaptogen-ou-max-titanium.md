@@ -9,9 +9,9 @@ category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Comparativo de Suplemento"
 anexo_tipo: "Anexo-Suplementos-Alimentos"
-status: "em-conformacao-json"
+status: "pronto-para-deploy"
 responsavel: "Claude"
-proxima_acao: "job4-json"
+proxima_acao: "deploy-com-go-do-bruno"
 bloqueado_por: ""
 score_autoridade: 60
 score_conversao: 65
@@ -591,3 +591,17 @@ Max pela API pública VTEX (`Price`, cartão); Adaptogen no navegador, sem login
 O que mudou no texto: o Whey Pro (R$ 33,65 por 100 g de proteína) deixou de ser o mais barato nessa conta; o menor valor é o do 100% Whey Refil (R$ 31,17), seguido do Top Whey 3W + Sabor (R$ 32,87). Mudaram a resposta rápida, o parágrafo da conta por shake (o Whey Pro segue o mais barato por shake, R$ 5,05, e por pote), "Quem escolhe o quê" (abertura e perfil da conta de proteína) e o takeIf 2. Creatina da Max: 500 g a R$ 0,18 o grama e R$ 0,88 a dose; 1 kg a R$ 0,12 e R$ 0,60. As frases de ordem da creatina seguem verdadeiras (Max abaixo da Platinum por grama de 300 g a 1 kg; no pote de 300 g, a dose da Platinum sai mais barata). O IsoWhey (R$ 41,82) segue abaixo do 3W (R$ 50,95).
 
 Selo Creapure relido na API: só o pote de 250 g cita. Ingredientes do Whey Pro (maltodextrina, colágeno, frutose): a API não traz a lista, segue a fonte do artigo no ar.
+
+## Job 4 (01/12/2026)
+
+- **Arquivo e id:** `content/reviews/adaptogen-ou-max-titanium.json`, id 1630. `locale` pt, `isNew` true, `draft` false, `publishedAt` "1 de dezembro de 2026", `publishedAtISO` "2026-12-01". Pauta MX8 no frontmatter (o pedido do Job 4 chamava de MX5; o MX5 é o Hórus Elite).
+- **Afiliado:** `affiliate` em lista (`["adaptogen", "max-titanium"]`), sem `coupon` no cabeçalho, como no rascunho. Os dois códigos ficam no texto e no capítulo de cada loja (CECILIA 10% OFF; MAX10EMCASACOMCECILIA até 10% OFF). Sem `cta` e sem `store`: não há link externo de loja no corpo (só os internos `/cupons/adaptogen` e `/cupons/max-titanium`). Se o Bruno quiser botão de loja no fim, é decisão de artigo de várias lojas.
+- **Imagens:** capa do Job 6 (`contain`, 16:9, `landscape`). Corpo, 3 fotos, sem `href` (o plano pede foto sem link): Tasty Iso em "Adaptogen: 23 sabores"; tabela do Top Whey 3W + Sabor em "Max Titanium: quatro wheys"; tabela da Platinum 300 g em "Creatina: a conta é por grama". A seção de cada foto vem do campo `secao` de `docs/auditoria-capas/lote-20261130-max-mx5-mx8/MAPA-4-ROTAS-E-ALTS.json`.
+- **Texto:** saíram as marcas de tabela ("**Tabela:**") e os marcadores "(imagens: ...)"; a legenda de cada tabela virou `caption`; o "Emphasis (sugestão)" virou `emphasis` de "Quem escolhe o quê". Nenhum número, claim ou frase novos. Preços do rascunho já com a releitura de 01/12 (Adaptogen pelo preço normal, decisão do Bruno).
+- **Resposta rápida:** 50 palavras, sem R$.
+- **Relacionados:** 6, todos publicados em PT (existem em `content/reviews`).
+- **Pontos de interpretação:** nenhum além dos acima.
+
+## Job 5 (01/12/2026)
+
+Lote combinado na branch `feat/lote-0112-dp-bk-mx` (DP1, DP2, BK1 a BK3, MX5 a MX8). Mídia: as 33 imagens aprovadas no Job 6 foram copiadas com o hash conferido para `public/`, entraram no `data/media-manifest.json` (só inserções), subiram ao CDN por FTPS (GO do Bruno em 01/12: "pode concluir os jobs que faltam"), foram verificadas por HTTPS (`verified`) e entraram no mapa de entrega. Gates: `build-index`, `typecheck`, `validate:content` (sem erro; aviso do "17500" na MX5, que é nome de produto), `test-delivery-integration`, `phase5-export --check`, `npm run build` (todos os testes) e `test-review-delivery-html` passaram. A página da MX8 foi aberta no navegador (servidor local): capa, sumário, cupom e imagens pelo CDN. Status: pronto para deploy, que depende do GO do Bruno.

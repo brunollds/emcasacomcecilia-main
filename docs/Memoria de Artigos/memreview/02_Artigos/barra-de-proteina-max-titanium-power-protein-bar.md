@@ -9,9 +9,9 @@ category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Guia de Escolha"
 anexo_tipo: "Anexo-Suplementos-Alimentos"
-status: "em-conformacao-json"
+status: "pronto-para-deploy"
 responsavel: "Claude"
-proxima_acao: "job4-json"
+proxima_acao: "deploy-com-go-do-bruno"
 bloqueado_por: ""
 score_autoridade: 64
 score_conversao: 58
@@ -649,3 +649,16 @@ Lote local: `docs/auditoria-capas/lote-20261130-max-mx5-mx8/` (não versionado).
 API pública VTEX da Max, `Price`, sem Pix e sem cupom. As três caixas seguem com o preço de 30/11: R$ 95,67 (41 g), R$ 123,89 (90 g) e R$ 91,46 (Crisp), com `Price` igual a `ListPrice`. Tabelas 1 e 5, a resposta rápida e as contas com o código não mudam; saíram as marcas `[RELER 01/12]` do texto e a legenda da tabela 1 passou a 01/12.
 
 Estoque: o Cappuccino da Crisp esgotou desde 30/11 (a tabela da Crisp passou a "Esgotado"). Os demais esgotados são os mesmos de 30/11. Reler o estoque no dia de publicar.
+
+## Job 4 (01/12/2026)
+
+- **Arquivo e id:** `content/reviews/barra-de-proteina-max-titanium-power-protein-bar.json`, id 1631. Mesmos campos de data e `isNew` do Job 4 da MX8.
+- **Afiliado:** `affiliate` "max-titanium" e `coupon` MAX10EMCASACOMCECILIA. Sem `cta`: o link "Ir para a Max Titanium" do rascunho ficou em `links` da seção do cupom, como botão sponsored.
+- **Resposta rápida:** saiu "R$ 0,51" (regra da resposta rápida: sem R$); a frase ficou "Na conta por grama, a Crisp fica na frente." 59 palavras. A conta de 0,51 continua na tabela 5.
+- **Imagens:** o plano do rascunho (caixa de 41 g e display de 90 g) foi trocado pelo que o Job 6 aprovou (`corpo/` do lote e `MAPA-4-ROTAS-E-ALTS.json`): barra de 41 g e tabela do Bom Bom na seção "Power Protein Bar 41 g" (2 fotos em `images`), barra de 90 g na sua seção, display da Crisp na sua. Foto da barra de 41 g, de 90 g e da Crisp com `href` para o produto (plano); tabela do Bom Bom sem `href`. Capa do Job 6.
+- **Relacionados:** 6, todos publicados em PT.
+- **Pontos de interpretação:** nenhum outro. Preços e estoque do rascunho já com a releitura de 01/12 (Crisp Cappuccino esgotado).
+
+## Job 5 (01/12/2026)
+
+Lote combinado na branch `feat/lote-0112-dp-bk-mx` (DP1, DP2, BK1 a BK3, MX5 a MX8). Mídia: as 33 imagens aprovadas no Job 6 foram copiadas com o hash conferido para `public/`, entraram no `data/media-manifest.json` (só inserções), subiram ao CDN por FTPS (GO do Bruno em 01/12: "pode concluir os jobs que faltam"), foram verificadas por HTTPS (`verified`) e entraram no mapa de entrega. Gates: `build-index`, `typecheck`, `validate:content` (sem erro; aviso do "17500" na MX5, que é nome de produto), `test-delivery-integration`, `phase5-export --check`, `npm run build` (todos os testes) e `test-review-delivery-html` passaram. A página da MX8 foi aberta no navegador (servidor local): capa, sumário, cupom e imagens pelo CDN. Status: pronto para deploy, que depende do GO do Bruno.

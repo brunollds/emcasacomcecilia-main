@@ -9,9 +9,9 @@ category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Comparativo de Suplemento"
 anexo_tipo: "Anexo-Suplementos-Alimentos"
-status: "em-conformacao-json"
+status: "pronto-para-deploy"
 responsavel: "Claude"
-proxima_acao: "job4-json"
+proxima_acao: "deploy-com-go-do-bruno"
 bloqueado_por: "nenhum: Dark Lab relida no navegador do app em 30/11 (ver \"Leitura da Dark Lab em 30/11\"); reler os preços das duas marcas no dia da redação, porque 30/11 é fim de Black Friday"
 data_criacao: "2026-11-30"
 i18n_cluster: null
@@ -544,3 +544,20 @@ Max pela API pública VTEX (`Price`); Dark Lab por `/products.json` do site ofic
 O que mudou no texto: quadro da creatina (500 g a R$ 17,51 por 100 g e R$ 0,88 por 5 g; 1 kg a R$ 11,99 e R$ 0,60); a frase das distâncias (R$ 8,34, R$ 8,33 e R$ 3,70); "quem só quer testar" passou a "gasta menos no pote de 300 g, nas duas marcas", porque o 300 g e o 500 g da Max já não custam o mesmo; o perfil "pote de entrada"; o perfil da creatina ("a diferença é menor no pote de 1 kg", porque do 300 g para o 500 g ela quase não muda); a conta com 10% (R$ 15,76 e R$ 10,79). A ordem dos quadros não muda: a Dark Lab sai abaixo nos três potes, com ou sem o código, e o Creapure (R$ 55,96 por 100 g) segue com mais que o dobro de qualquer pote do quadro. Legenda do whey em 01/12; marcas `[RELER 01/12]` fora do texto.
 
 Creatina de 500 g da Max sem estoque em 01/12. Decisão do Bruno (01/12): a linha fica no quadro, com o preço de venda, e o texto leva o link do produto mesmo assim (frase com os links dos três potes da Max, logo depois das distâncias). O texto não fala em estoque.
+
+## Job 4 (01/12/2026)
+
+- **Arquivo e id:** `content/reviews/max-titanium-ou-dark-lab.json`, id 1633. Mesmos campos de data e `isNew` do Job 4 da MX8. `type` "Comparativo de Suplemento".
+- **Concorrente:** nenhum link, cupom ou foto da Dark Lab no JSON. Os links de loja são da Max (inline: cupom, guia de whey, potes de 300 g, 500 g e 1 kg; e `href` nas três fotos, como pede o plano). `affiliate` "max-titanium" e `coupon` MAX10EMCASACOMCECILIA. Sem `cta`.
+- **Resposta rápida:** 58 palavras, sem R$.
+- **Imagens:** 3 do Job 6 (`MAPA-4-ROTAS-E-ALTS.json`): tabela da baunilha em "Whey de 900 g"; tabela da creatina de 300 g em "Creatina"; Creapure 250 g em "Creapure". A capa é a do Job 6.
+- **Título de seção corrigido na leitura (conferir):** o rascunho trazia "Whey de 900 g: a mesma proteína em 30 g de pó, o preço por 100 g de proteína não" (frase cortada). Escrevi "Whey de 900 g: a mesma proteína em 30 g de pó, então o preço decide", que é o que o parágrafo seguinte diz ("então quem decide é o preço"). Se o Bruno tiver outra frase em mente, troca só o título.
+- **Emphasis:** o "Emphasis (assinado)" do rascunho virou `emphasis` de "Quem escolhe o quê".
+- **Relacionados:** 5, todos publicados em PT. Mantive `black-skull-ou-dark-lab`: é o artigo de Black Skull contra Dark Lab, não um link para a loja da Dark Lab. Se não couber num artigo de concorrente, tira-se a entrada.
+- **Estoque:** a creatina de 500 g está sem estoque em 01/12. Decisão do Bruno: fica no quadro e com o link. O texto não fala em estoque.
+
+Ajuste da sessão principal (01/12): o título do capítulo do whey voltou ao texto aprovado, "Whey de 900 g: a mesma proteína em 30 g de pó, o preço por 100 g de proteína não". A frase não estava cortada: é elíptica de propósito (a proteína é a mesma, o preço não).
+
+## Job 5 (01/12/2026)
+
+Lote combinado na branch `feat/lote-0112-dp-bk-mx` (DP1, DP2, BK1 a BK3, MX5 a MX8). Mídia: as 33 imagens aprovadas no Job 6 foram copiadas com o hash conferido para `public/`, entraram no `data/media-manifest.json` (só inserções), subiram ao CDN por FTPS (GO do Bruno em 01/12: "pode concluir os jobs que faltam"), foram verificadas por HTTPS (`verified`) e entraram no mapa de entrega. Gates: `build-index`, `typecheck`, `validate:content` (sem erro; aviso do "17500" na MX5, que é nome de produto), `test-delivery-integration`, `phase5-export --check`, `npm run build` (todos os testes) e `test-review-delivery-html` passaram. A página da MX8 foi aberta no navegador (servidor local): capa, sumário, cupom e imagens pelo CDN. Status: pronto para deploy, que depende do GO do Bruno.

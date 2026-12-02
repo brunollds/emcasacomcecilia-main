@@ -7,9 +7,9 @@ concorrente: "Power One (NUT Ingredientes), sem link, cupom, foto ou reputação
 category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Comparativo de Suplemento"
-status: "em-conformacao-json"
+status: "pronto-para-deploy"
 responsavel: "Claude"
-proxima_acao: "job4-json"
+proxima_acao: "deploy-com-go-do-bruno"
 bloqueado_por: "[PENDENTE: tabela] a tabela nutricional da Power One não está no HTML da loja"
 data_criacao: "2026-11-30"
 pauta_id: "DP1 (Frente B, GO do Bruno em 30/11/2026)"
@@ -484,3 +484,18 @@ Dr. Peanut pelo Chrome (a loja devolve 429 a script) e Power One por `fetch` com
 - Aplicado no texto: a frase do capítulo de preço ("sai a R$ 7,15 por 100 g"), as duas linhas da tabela viraram uma, a legenda passou a 01/12, e "a Power One tem dois preços nesse tamanho" deu lugar a "cada marca cobra o mesmo preço em todos os sabores desse tamanho". As demais contas foram refeitas sem diferença, e a integral de 1 kg segue abaixo da metade do menor preço por 100 g da Dr. Peanut (R$ 3,64 contra R$ 4,49).
 - Leite em Pó 600 g da Power One: a listagem mostra R$ 42,90; segue fora da tabela pelo conflito com a ficha (120 g).
 - Não relido: frete grátis da Dr. Peanut no carrinho (o texto não cita valor).
+
+## Job 4 (01/12/2026)
+
+- **Arquivo:** `content/reviews/dr-peanut-ou-power-one.json`, id 1625, `isNew: true`, `draft: false`, `locale: "pt"`, publishedAt "1 de dezembro de 2026" (ISO 2026-12-01). Sem `cta` (a loja entra pelo bloco da loja, `affiliate: "dr-peanut"`), `pros` e `cons` vazios como no modelo.
+- **Texto:** o do rascunho após a revisão de 30/11 e a releitura de preços de 01/12, sem marcador `[RELER]` nem `[LER NO NAVEGADOR]`. Decisão e FAQ: versão da seção "Revisão"/rascunho (não a do bloco de metadados, que é anterior à revisão).
+- **Imagens (Job 6 aprovado):** capa `/images/reviews/dr-peanut/dr-peanut-ou-power-one-capa.webp` (`imageFit: contain`, `imageAspect: landscape`); corpo `/images/reviews/dr-peanut/dr-peanut-ou-power-one-sabores.webp` na seção "Pasta de um ingrediente ou pasta de sabor" (`image` do objeto, com alt e legenda aprovados). Sem `objectFit`/`aspectRatio`: as dimensões do arquivo do corpo não foram verificadas (não está em `out/` do lote nem em `public/`). Sem `href`: o plano de imagens tinha foto do Bueníssimo com link, mas não foi aprovado no Job 6. Imagem do Bueníssimo e tabela de Avelã 600 g ficaram de fora.
+- **Interpretação:** a legenda "Legenda: ..." da tabela virou `caption` sem o prefixo. Os cabeçalhos de tabela são os do rascunho ("Por 100 g", "Pote", "Preço exibido").
+- **Mudança mínima:** nenhuma no texto para passar nas regras. `validate:content` passou para este slug (datas em legenda de tabela não foram barradas).
+- **Pendente antes do gate:** `_manifest.json` (não editado nesta rodada, por ordem), `build-index` e a nota de crédito ("Imagem: Dr. Peanut") na legenda da foto do corpo, que a Job 6 não trouxe (decisão do Bruno).
+
+## Job 5 (01/12/2026)
+
+Ajustes da sessão principal: crédito "Imagem: Dr. Peanut." na legenda da foto do corpo e `aspectRatio` pelas dimensões do lote; saiu "(relida em 30/11)" da legenda da tabela de rótulos, porque o corpo passava de 2 datas.
+
+Lote combinado na branch `feat/lote-0112-dp-bk-mx` (DP1, DP2, BK1 a BK3, MX5 a MX8). Mídia: as 33 imagens aprovadas no Job 6 foram copiadas com o hash conferido para `public/`, entraram no `data/media-manifest.json` (só inserções), subiram ao CDN por FTPS (GO do Bruno em 01/12: "pode concluir os jobs que faltam"), foram verificadas por HTTPS (`verified`) e entraram no mapa de entrega. Gates: `build-index`, `typecheck`, `validate:content` (sem erro; aviso do "17500" na MX5, que é nome de produto), `test-delivery-integration`, `phase5-export --check`, `npm run build` (todos os testes) e `test-review-delivery-html` passaram. A página da MX8 foi aberta no navegador (servidor local): capa, sumário, cupom e imagens pelo CDN. Status: pronto para deploy, que depende do GO do Bruno.

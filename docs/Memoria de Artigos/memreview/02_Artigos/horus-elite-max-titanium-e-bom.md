@@ -9,9 +9,9 @@ category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Guia de Produto"
 anexo_tipo: "Anexo-Suplementos-Alimentos"
-status: "em-conformacao-json"
+status: "pronto-para-deploy"
 responsavel: "Claude"
-proxima_acao: "job4-json"
+proxima_acao: "deploy-com-go-do-bruno"
 bloqueado_por: ""
 score_autoridade: 75
 score_conversao: 60
@@ -584,3 +584,17 @@ Lote local: `docs/auditoria-capas/lote-20261130-max-mx5-mx8/` (não versionado).
 API pública VTEX da Max, `Price`, sem Pix e sem cupom. Os quatro preços seguem os de 30/11: Elite R$ 136,74, Hórus 300 g R$ 88,89, Shook e TDZ Force R$ 109,89. Por porção, por 100 g e o teto de 10% não mudam, e as frases de ordem continuam verdadeiras. Saíram as marcas `[RELER 01/12]` do texto e a legenda passou a 01/12.
 
 Estoque em 01/12 (fora do texto): no Hórus 300 g, Amora, Frutas Vermelhas e Limão Yuzu sem estoque; no Shook, Manga e Pêssego sem estoque. O Elite tem os três sabores.
+
+## Job 4 (01/12/2026)
+
+- **Arquivo e id:** `content/reviews/horus-elite-max-titanium-e-bom.json`, id 1632. Mesmos campos de data e `isNew` do Job 4 da MX8. `type` "Guia de Produto" mantido do rascunho.
+- **Afiliado:** `affiliate` "max-titanium" e `coupon` MAX10EMCASACOMCECILIA. Sem `cta`; o link "Ver o Hórus Elite na Max Titanium" do capítulo "Qual escolher" ficou em `links`, sponsored.
+- **Resposta rápida:** 59 palavras, sem R$.
+- **Imagens:** 4 do Job 6 (`MAPA-4-ROTAS-E-ALTS.json`): tabela do Red Explosion em "Tabela nutricional por sabor"; Hórus 300 g, Shook e TDZ Force em "Elite, Hórus 300 g, Shook e TDZ Force". A frente do pote Red Explosion que o plano listava não entrou: o Job 6 não a aprovou para o corpo. Fotos dos três potes com `href` para o produto (plano); tabela sem `href`.
+- **Relacionados:** 4, todos publicados em PT.
+- **Fora deste Job:** o rascunho sugere uma frase de volta em `pre-treino-max-titanium-horus-ou-egide` com o link do Elite. Não editei o outro artigo; fica para quem cuida dele.
+- **Pontos de interpretação:** nenhum além dos acima.
+
+## Job 5 (01/12/2026)
+
+Lote combinado na branch `feat/lote-0112-dp-bk-mx` (DP1, DP2, BK1 a BK3, MX5 a MX8). Mídia: as 33 imagens aprovadas no Job 6 foram copiadas com o hash conferido para `public/`, entraram no `data/media-manifest.json` (só inserções), subiram ao CDN por FTPS (GO do Bruno em 01/12: "pode concluir os jobs que faltam"), foram verificadas por HTTPS (`verified`) e entraram no mapa de entrega. Gates: `build-index`, `typecheck`, `validate:content` (sem erro; aviso do "17500" na MX5, que é nome de produto), `test-delivery-integration`, `phase5-export --check`, `npm run build` (todos os testes) e `test-review-delivery-html` passaram. A página da MX8 foi aberta no navegador (servidor local): capa, sumário, cupom e imagens pelo CDN. Status: pronto para deploy, que depende do GO do Bruno.
