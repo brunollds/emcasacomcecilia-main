@@ -95,8 +95,10 @@ interface CouponBase {
   // Tira a loja só da vitrine da home em português (a bolinha e o painel dela). Ela segue em /cupons, na página
   // dela, nas bolinhas de /reviews, na subpágina /reviews/loja, nas homes dos outros idiomas e nos artigos.
   hideFromPortugueseHome?: true;
+  // "Leia antes de comprar" curado. Sem `title`, o item mostra o H1 atual do artigo em português, achado pelo slug
+  // da `url` (/reviews/<slug>), e acompanha quando o título muda; `title` só para um rótulo próprio, mais curto que o H1.
   relatedContent?: {
-    title: string;
+    title?: string;
     url: string;
     type: 'review' | 'post';
     publishedAt: string;

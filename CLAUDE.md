@@ -612,7 +612,9 @@ O árabe (`ar`, rota `/ar`) é o 11º idioma e escreve da direita para a esquerd
   de recompensa, sem data nem valor. Loja de link não tem código no carrinho: o `cartPrint` dela leva `caption` própria (a SHEIN,
   com o 4CW5Y na busca), e o `test:coupon-offer-modes` cobra. A seção "Leia antes de comprar" (`#leia-antes`) de
   `CouponStorePage.tsx` usa `resolveStoreRelatedContent` (`src/lib/couponRelatedContent.ts`): preserva o
-  `relatedContent` curado da loja quando existe e, sem ele (inclusive nas páginas traduzidas `/<locale>/coupons/<marca>`),
+  `relatedContent` curado da loja quando existe (o item sem `title` mostra o H1 atual do artigo em português da `url`,
+  como os relacionados dos artigos; `title` só para rótulo próprio, e a `url` que não é de artigo publicado em PT para
+  o build) e, sem ele (inclusive nas páginas traduzidas `/<locale>/coupons/<marca>`),
   lista até 6 artigos publicados da loja no idioma da página (exclusivos da loja antes de comparativos de várias lojas),
   mais o link "Todos os N artigos" para `/reviews/loja/<marca>` em PT quando a loja tem 3+ artigos; a `YesStyleCouponPage`
   mantém a seção própria dela.
