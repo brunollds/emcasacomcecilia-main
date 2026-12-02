@@ -4236,7 +4236,7 @@ const STORE_COUPONS: Coupon[] = [
     validity: 'Cupom ativo enquanto a parceria estiver vigente',
     reusable: 'Conforme regras da loja',
     shipping:
-      'O frete e o prazo de entrega são calculados pelo CEP no checkout, na etapa Entrega, depois da identificação. A loja leva até 3 dias úteis para preparar e postar o pedido',
+      'O frete e o prazo de entrega são calculados pelo CEP no checkout, na etapa Entrega, depois da identificação. Após a aprovação do pagamento, a preparação para postagem leva até 3 dias úteis',
     combinable: 'Soma com as promoções ativas do site e vale no Pix e no cartão',
     stacking: [
       { benefit: 'promocoes', stacks: 'sim', condition: 'Os 15% entram sobre os produtos que já estão com desconto da loja' },
@@ -4358,7 +4358,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'A HolyFoods tem frete grátis?',
         answer:
-          'O frete da HolyFoods é calculado pelo CEP no checkout, na etapa Entrega: é lá que aparecem o valor, o prazo e, quando houver, a condição de frete grátis para a sua região. A loja leva até 3 dias úteis para preparar e postar o pedido. O EMCASA dá 15% sobre os produtos, não sobre o frete.',
+          'O frete da HolyFoods é calculado pelo CEP no checkout, na etapa Entrega: é lá que aparecem o valor, o prazo e, quando houver, a condição de frete grátis para a sua região. Após a aprovação do pagamento, a preparação para postagem leva até 3 dias úteis. O EMCASA dá 15% sobre os produtos, não sobre o frete.',
       },
       {
         question: 'E se eu não gostar dos produtos?',
