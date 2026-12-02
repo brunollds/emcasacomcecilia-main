@@ -278654,8 +278654,8 @@ const reviewsChunk2: unknown[] = [
     "id": 1074,
     "slug": "alternativas-a-donna-carioca",
     "locale": "pt",
-    "title": "Alternativas à Donna Carioca: peças mais baratas, variedade de modelos e mais tamanhos",
-    "seoTitle": "Alternativas à Donna Carioca: 3 lojas de moda fitness",
+    "title": "Alternativas à Donna Carioca: 4 lojas para comparar preços, modelos e tamanhos",
+    "seoTitle": "Alternativas à Donna Carioca: 4 lojas de moda fitness",
     "type": "Comparativo de Moda Fitness",
     "category": "guias-praticos-utilidade",
     "reviewKind": "guia",
@@ -278666,41 +278666,42 @@ const reviewsChunk2: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "Três motivos para olhar outra loja de moda fitness: pagar menos, achar o tamanho que a Donna Carioca não faz ou comprar uma peça só. E quando ficar nela compensa mais.",
-    "metaDescription": "Alternativas à Donna Carioca: onde a legging custa menos, quem faz do PP ao XGG e quem dá 30 dias para trocar. E quando compensa ficar na própria marca.",
+    "description": "Três motivos para olhar outra loja de moda fitness: pagar menos, achar o tamanho que a Donna Carioca não faz ou ter mais tempo para trocar. E quando ficar nela compensa.",
+    "metaDescription": "Alternativas à Donna Carioca: Insider, Toda Up, SHEIN e Arm Fitness. Onde a legging custa menos, quem faz do PP ao XGG e quem dá 30 dias para trocar.",
     "publishedAt": "19 de novembro de 2026",
     "publishedAtISO": "2026-11-19",
-    "updatedAt": "2026-11-29",
+    "updatedAt": "2026-12-01",
     "draft": false,
     "isNew": true,
-    "image": "/images/reviews/insider/alternativas-a-donna-carioca-capa-v2.webp",
-    "imageAlt": "Capa com a chamada “Alternativas à Donna Carioca”. Três fotos mostram a Legging Easy roxa da Insider em cenário ilustrativo de estúdio, o Top Segunda Pele SkinUp claro da Toda Up e a legging marrom Musera Sport vendida na SHEIN. Cada foto traz o logo da loja correspondente.",
+    "image": "/images/reviews/insider/alternativas-a-donna-carioca-capa-v3.webp",
+    "imageAlt": "Capa com o título Alternativas à Donna Carioca e o subtítulo das quatro lojas. Quatro fotos verticais lado a lado mostram a Legging Easy roxa da Insider, o Top Segunda Pele SkinUp claro da Toda Up, a legging marrom Musera Sport na SHEIN e o conjunto verde Verdant da Arm Fitness, com os quatro logos abaixo.",
     "imageFit": "contain",
     "imageAspect": "landscape",
     "contentSections": [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Para pagar menos, a SHEIN tem legging por cerca de metade do preço de tabela da Donna Carioca. Para outro tamanho, a Insider vai do PP ao XGG; a Donna Carioca, do P ao GG. A Toda Up dá 30 dias para trocar top e calcinha. Para três peças ou mais, a Donna Carioca sai mais barata que a Insider."
+          "Para economizar na legging, veja a SHEIN e a Arm Fitness; na Arm Fitness, o cupom EMCASARM também deixa o conjunto Terracota abaixo do Bold da Donna Carioca. A Insider tem modelos do PP ao XGG. Para comprar top ou calcinha avulsos, a Toda Up dá 30 dias para troca."
         ]
       },
       {
         "heading": "Antes de trocar: o que a Donna Carioca entrega",
         "paragraphs": [
           "A Donna Carioca vende legging, top, short, macaquinho e roupa de beach tennis, do P ao GG. As leggings e os tops mais vendidos declaram 84% de poliamida e 16% de elastano.",
-          "O preço cai quando se leva mais de uma peça: nas peças com o selo de promoção há Leve 3 Pague 2 e desconto progressivo de 15% com duas peças a 30% acima de quatro, e o frete é grátis acima de R$ 299. A troca vale por 7 dias corridos, e o defeito, por 90 dias.",
-          "Os motivos para olhar outra loja são três: pagar menos por peça, achar um tamanho fora do P ao GG ou comprar uma peça só, com mais prazo para trocar."
+          "Nos preços consultados, os descontos da Donna Carioca aparecem nas peças remarcadas e com 5% OFF no Pix à vista. A marca exibe frete grátis acima de R$ 299 na barra superior (e banner promocional acima de R$ 99 na data), troca em 7 dias corridos e defeito em 90 dias.",
+          "Os motivos para olhar outra loja são três: pagar menos por peça, achar um tamanho fora do P ao GG ou ter mais tempo para trocar."
         ]
       },
       {
-        "heading": "Para pagar menos: SHEIN",
+        "heading": "Para pagar menos: SHEIN e Arm Fitness",
         "paragraphs": [
-          "Na SHEIN, as quatro leggings da tabela custam de R$ 52,76 a R$ 86,28. A legging mais vendida da Donna Carioca custa R$ 139,90 na tabela, e um dos modelos dela estava em promoção por R$ 99,95. No top a diferença quase some: o da SHEIN sai por R$ 61,66, e os da Donna Carioca iam de R$ 59,95, em promoção, a R$ 109,90. Cada peça é de uma marca diferente vendida na plataforma, e a fibra muda de uma para outra."
+          "Na SHEIN, as quatro leggings da tabela custam de R$ 52,76 a R$ 86,28. A legging mais vendida da Donna Carioca custa R$ 139,90 na tabela, e um dos modelos dela estava em promoção por R$ 99,95. No top a diferença quase some: o da SHEIN sai por R$ 61,66, e os da Donna Carioca iam de R$ 59,95, em promoção, a R$ 109,90. Cada peça é de uma marca diferente vendida na plataforma, e a fibra muda de uma para outra.",
+          "Entre as marcas brasileiras, a Arm Fitness entra com o código EMCASARM de 5% OFF: em 01/12/2026, a Legging Darkness preta saiu por R$ 75,90 no teste do carrinho (ante R$ 99,95 em promoção e R$ 139,90 na tabela da Donna Carioca), e o Conjunto Feminino Fitness Legging + Top Básico Terracota fica em R$ 113,05 na conta (ante R$ 159,90 do Conjunto Sem Costura Bold da Donna Carioca). No top básico avulso, não há vantagem relevante de preço: o Top Básico Elite cai para R$ 56,90 na conta com o código, diferença de R$ 3,05 frente ao Top Bold em promoção a R$ 59,95."
         ],
         "comparisonTable": {
-          "caption": "Preço da página no dia da leitura, já com o desconto da SHEIN, e composição como a ficha de cada peça declara. O preço muda com frequência.",
+          "caption": "Preço da página na leitura de cada loja, já com o desconto exibido na SHEIN e a conta ou teste de 5% com EMCASARM na Arm Fitness. Os valores promocionais mudam sem aviso.",
           "headers": [
-            "Peça da SHEIN",
+            "Peça e loja",
             "Composição",
             "Tamanhos",
             "Preço"
@@ -278735,6 +278736,18 @@ const reviewsChunk2: unknown[] = [
               "90% poliamida, 10% elastano",
               "XS a XL",
               "R$ 61,66 (de R$ 64,90)"
+            ],
+            [
+              "Arm Fitness — Legging Darkness preta ([cupom EMCASARM](/cupons/arm-fitness))",
+              "85% poliéster, 15% elastano",
+              "P a G",
+              "R$ 75,90 com o código (de R$ 79,90)"
+            ],
+            [
+              "Arm Fitness — Conjunto Legging + Top Básico Terracota ([cupom EMCASARM](/cupons/arm-fitness))",
+              "85% poliéster, 15% elastano",
+              "P a G",
+              "R$ 113,05 com o código (de R$ 119,00)"
             ]
           ]
         },
@@ -278750,7 +278763,7 @@ const reviewsChunk2: unknown[] = [
           }
         ],
         "postParagraphs": [
-          "Três das quatro leggings da tabela são de poliamida, como as da Donna Carioca, e a Easithlete é de poliéster. O elastano vai de 10% a 25%, e o das mais vendidas dela é 16%. Leia a composição de cada peça, porque ela muda de uma marca para outra dentro da SHEIN. As fichas da Musera, da Sodalemon e do top VVX marcam \"translúcido: não\", segundo a SHEIN.",
+          "Na SHEIN, três das quatro leggings da tabela são de poliamida, como as peças comparadas da Donna Carioca, e a Easithlete é de poliéster, com elastano entre 10% e 25%. Na Arm Fitness, a loja informa 85% de poliéster e 15% de elastano nas leggings, nos shorts e nos conjuntos de entrada (os tops básicos usam 90% de poliamida só no forro), enquanto outras linhas da marca — como os tops Nadador e Faixa Premium, o vestido Verdant, a jaqueta bomber, o macaquinho e o macacão — levam poliamida.",
           "Além do preço, mudam três coisas. Cada peça tem a sua grade, e as medidas da página valem mais que a letra. O vendedor e a avaliação mudam de um anúncio para outro. E a entrega pode vir do exterior. Para acertar a medida, veja [como escolher o tamanho na SHEIN](/reviews/tamanho-shein-brasil)."
         ]
       },
@@ -278836,9 +278849,9 @@ const reviewsChunk2: unknown[] = [
         }
       },
       {
-        "heading": "Para comprar uma peça só: Insider e Toda Up",
+        "heading": "Para ter mais tempo para trocar: Insider e Toda Up",
         "paragraphs": [
-          "Na Donna Carioca, o desconto vem de levar várias peças. Na Insider e na Toda Up, a peça avulsa tem ficha com a composição e prazos de troca diferentes.",
+          "Quem quer mais prazo para trocar ou devolver encontra condições mais longas na Insider e na Toda Up do que os 7 dias corridos da Donna Carioca. Nas duas marcas, os itens comparados informam a composição e prazos maiores.",
           "As peças de entrada da Insider declaram 77% de poliamida e 23% de elastano, e o Top Segunda Pele SkinUp da Toda Up, 76,5% e 23,5%. Nas mais vendidas da Donna Carioca, a ficha diz 84% e 16%. A ficha não mostra qual segura mais no treino: use o número para comparar com a etiqueta de uma peça que você já tem."
         ],
         "comparisonTable": {
@@ -278897,8 +278910,8 @@ const reviewsChunk2: unknown[] = [
           }
         ],
         "postParagraphs": [
-          "No preço de tabela, a Insider custa cerca do dobro da Donna Carioca. Em novembro, a campanha leva a Easy e os tops para perto do preço dela. O motivo para escolher a Insider aqui é a grade e o prazo de troca; o preço perto do dela vale só durante a campanha.",
-          "A troca muda de uma loja para outra. A Toda Up dá 30 dias para trocar, com frete grátis na primeira troca. Na Donna Carioca e na Insider, o arrependimento vale por 7 dias corridos; a diferença da Insider é somar 21 dias corridos por insatisfação e 180 dias por defeito. Numa peça só, o frete pesa: a Insider dá frete grátis acima de R$ 399, e a Toda Up, acima de R$ 199. A Toda Up não vende legging: dela entram o top e a calcinha, que estão em [calcinha para academia](/reviews/calcinha-para-academia)."
+          "Fora de promoção, a Legging Easy parte de R$ 295 na Insider, acima dos R$ 139,90 de tabela da legging mais vendida da Donna Carioca. Na Black Week, a Easy saiu por R$ 143,65 com o cupom EMCASACOMCECILIA — perto dos R$ 139,90 de tabela da Donna Carioca, mas ainda R$ 43,70 acima da oferta de R$ 99,95 citada neste guia. O motivo para escolher a Insider aqui continua sendo a grade e o prazo de devolução.",
+          "A troca muda de uma loja para outra. A Toda Up dá 30 dias para trocar, com frete grátis na primeira troca. Na Donna Carioca, o arrependimento e a troca valem por 7 dias corridos após o recebimento. A Insider aceita pedidos de troca ou devolução por insatisfação em até 21 dias corridos após o recebimento, além de informar 180 dias por defeito. Numa peça só, o frete pesa: a Insider dá frete grátis acima de R$ 399, e a Toda Up, acima de R$ 199. A Toda Up não vende legging: dela entram o top e a calcinha, que estão em [calcinha para academia](/reviews/calcinha-para-academia)."
         ],
         "styling": {
           "layout": "tabs",
@@ -278933,18 +278946,19 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quando ficar na Donna Carioca",
         "paragraphs": [
-          "Para três peças ou mais com o selo de promoção, o Leve 3 Pague 2 e o progressivo deixam a Donna Carioca mais barata que a Insider, com frete grátis acima de R$ 299. Se as três leggings de R$ 139,90 tiverem o selo, saem por R$ 93,27 cada no Leve 3 Pague 2, contra R$ 143,65 da Legging Easy com o código. Para roupa de beach tennis da própria marca, como short saia e vestido, nenhuma das três lojas tem essa linha; a SHEIN vende saias e vestidos de outras marcas."
+          "Vale ficar na Donna Carioca quando você usa do P ao GG e busca leggings, tops, shorts e conjuntos em 84% de poliamida e 16% de elastano a preços abaixo da tabela cheia da Insider (cuja Legging Easy parte de R$ 295 fora de campanha), já que nos modelos lidos a Arm Fitness para no G e adota poliéster nas leggings e conjuntos de entrada. A Donna Carioca oferece frete grátis exibido acima de R$ 299 na barra fixa (e banner promocional acima de R$ 99 na data). Para roupa de beach tennis com categoria dedicada na loja, a Donna Carioca vende short saia e vestidos próprios; a Arm Fitness anuncia peças pontuais de quadra em poliamida — a loja informa 90% de poliamida no Vestido Fitness Premium Verde Verdant (R$ 219,00) e 84% de poliamida no Conjunto Short Tênis com Bolsos e Top Nadador (R$ 218,00) —, sem linha exclusiva de beach tennis, e a SHEIN reúne saias e vestidos de várias marcas."
         ]
       },
       {
-        "heading": "Os códigos das três lojas",
+        "heading": "Os códigos das quatro lojas",
         "paragraphs": [
           "Cada loja tem o seu código da parceria, e ele só vale nela."
         ],
         "bullets": [
           "Insider: o [cupom Insider](/cupons/insider) EMCASACOMCECILIA dá 15% OFF em todas as formas de pagamento. No carrinho de teste, valeu na Legging Easy e no Top Action. O botão da loja já leva o cupom; se preferir, cole o código no campo \"Cupom de desconto ou Gift Card\" e confira a linha do código em cada item. Ele não vale em lançamentos, na loja física, no Mercado Livre nem em pedido pago com saldo de gift card, e a loja aceita um cupom por pedido.",
           "Toda Up: MAUAD, 10%. No carrinho de teste, entrou no Top Segunda Pele. Não vale nos produtos Black VIP: use a página comum da peça.",
-          "SHEIN: 4CW5Y é o código de indicação da Cecília, sem percentual fixo. Pesquise o código no app ou no site da SHEIN para abrir a seleção com promoções. As peças deste guia abrem pelos links da tabela, sem precisar dele."
+          "SHEIN: 4CW5Y é o código de indicação da Cecília, sem percentual fixo. Pesquise o código no app ou no site da SHEIN para abrir a seleção com promoções. As peças deste guia abrem pelos links da tabela, sem precisar dele.",
+          "Arm Fitness: o [cupom Arm Fitness](/cupons/arm-fitness) EMCASARM dá 5% OFF para clientes novos e antigos. No teste de carrinho sem login, descontou direto na Legging Darkness preta; a página do cupom reúne as demais condições."
         ],
         "links": [
           {
@@ -278958,15 +278972,19 @@ const reviewsChunk2: unknown[] = [
           {
             "label": "SHEIN: código de indicação 4CW5Y",
             "href": "/cupons/shein"
+          },
+          {
+            "label": "Cupom Arm Fitness: EMCASARM",
+            "href": "/cupons/arm-fitness"
           }
         ]
       },
       {
         "heading": "Qual escolher",
         "paragraphs": [
-          "Para pagar o mínimo por peça, a SHEIN, lendo a composição de cada anúncio. Para o PP ou o XGG, a Insider, depois de conferir o estoque do seu tamanho. Para top ou calcinha avulsos com 30 dias de troca, a Toda Up. Para três peças ou mais com o selo de promoção, fique na Donna Carioca."
+          "Para pagar o mínimo na legging, olhe a SHEIN conferindo a composição de cada anúncio. Se prefere loja brasileira em legging ou no conjunto Terracota do P ao G e aceita poliéster com elastano, a Arm Fitness com EMCASARM baixa a conta frente à Donna Carioca. Para o PP ou o XGG — ou até 21 dias corridos para devolver —, escolha a Insider depois de checar o estoque: na Black Week, a Legging Easy a R$ 143,65 com cupom ficou perto dos R$ 139,90 de tabela da Donna Carioca, mas R$ 43,70 acima da oferta de R$ 99,95. Para top ou calcinha avulsos com 30 dias de troca, vá na Toda Up; para vestir P a GG em poliamida, fique na Donna Carioca."
         ],
-        "emphasis": "Para uma legging só, eu iria na Insider na campanha; para gastar o mínimo, na SHEIN, lendo a composição antes de pagar.",
+        "emphasis": "Para gastar menos na legging, olhe a SHEIN ou a Arm Fitness com EMCASARM; escolha a Insider quando precisar do PP ao XGG ou dos 21 dias para devolver, sabendo que na campanha a Easy ficou perto da tabela da Donna Carioca, mas acima da oferta de R$ 99,95.",
         "links": [
           {
             "label": "Ver Legging Easy na Insider",
@@ -278989,24 +279007,26 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual é o cupom de cada loja? Insider: [EMCASACOMCECILIA](/cupons/insider), 15% OFF. Toda Up: [MAUAD](/cupons/toda-up), 10% OFF. SHEIN: o código de indicação 4CW5Y, que se pesquisa no app ou no site da [SHEIN](/cupons/shein) e não tem percentual fixo.",
-          "Qual loja é parecida com a Donna Carioca e mais barata? A SHEIN tem legging por cerca de metade do preço de tabela dela. No top, a diferença é pequena quando a Donna Carioca está em promoção. Leia a composição de cada peça: entre as leggings da tabela, há poliamida e poliéster.",
+          "Qual é o cupom de cada loja? Insider: [EMCASACOMCECILIA](/cupons/insider), 15% OFF. Toda Up: [MAUAD](/cupons/toda-up), 10% OFF. Arm Fitness: [EMCASARM](/cupons/arm-fitness), 5% OFF. SHEIN: o código de indicação 4CW5Y, que se pesquisa no app ou no site da [SHEIN](/cupons/shein) e não tem percentual fixo.",
+          "Qual loja é parecida com a Donna Carioca e mais barata? A SHEIN tem legging por cerca de metade do preço de tabela dela. Entre as lojas nacionais, a Arm Fitness com EMCASARM fica mais barata na legging e no conjunto de entrada em poliéster, mas praticamente empata no top básico. Leia a composição de cada peça: entre os modelos da tabela, há poliamida e poliéster.",
           "Qual marca de moda fitness tem plus size? Na Insider, as peças de entrada vão do PP ao XGG. Na SHEIN, a Legging Easithlete tem grade plus de 1XL a 3XL. A Donna Carioca vai do P ao GG.",
-          "A Insider é mais cara que a Donna Carioca? Na tabela, sim: cerca do dobro na legging e quase o dobro no top. Na campanha de novembro, a Legging Easy e os tops chegam perto do preço da Donna Carioca.",
-          "Dá para trocar legging se o tamanho não servir? Dá. Na Donna Carioca e na Insider, o arrependimento vale por 7 dias corridos, e a Insider dá ainda 21 dias corridos por insatisfação. A Toda Up dá 30 dias, mas não vende legging.",
-          "A Donna Carioca tem loja física? Não, segundo a central de ajuda dela: as vendas são pelo site."
+          "A Insider é mais cara que a Donna Carioca? Sim. Fora de promoção, a Legging Easy custa R$ 295 na Insider, acima dos R$ 139,90 de tabela da legging mais vendida da Donna Carioca. Na Black Week, a Easy saiu por R$ 143,65 com o cupom EMCASACOMCECILIA, perto dos R$ 139,90 de tabela da Donna Carioca, mas ainda R$ 43,70 acima da oferta de R$ 99,95.",
+          "Dá para trocar legging se o tamanho não servir? Dá. Na Donna Carioca, a troca ou devolução vale por 7 dias corridos após o recebimento. A Insider aceita pedidos de troca ou devolução por insatisfação em até 21 dias corridos após o recebimento. A Toda Up dá 30 dias, mas não vende legging.",
+          "A Donna Carioca tem loja física? Não, segundo a central de ajuda dela: as vendas são pelo site.",
+          "A Arm Fitness tem GG? Nos modelos lidos, não: a grade vai do P ao G, enquanto a Donna Carioca vai do P ao GG e a Insider chega ao XGG nas peças de entrada."
         ]
       }
     ],
     "decision": {
       "takeIf": [
-        "Leve a SHEIN se a conta é o preço da peça e você lê a composição e as medidas de cada anúncio.",
-        "Leve a Insider se veste PP ou XGG, ou quer uma peça avulsa com 21 dias para devolver por insatisfação.",
+        "Leve a SHEIN ou a Arm Fitness se a conta é o preço: a SHEIN pela peça mais barata conferindo o tecido de cada anúncio; a Arm Fitness pela legging ou conjunto de entrada do P ao G em poliéster com EMCASARM.",
+        "Leve a Insider se veste PP ou XGG, ou quer até 21 dias corridos após o recebimento para trocar ou devolver por insatisfação.",
         "Leve a Toda Up se quer top ou calcinha com 30 dias para trocar."
       ],
       "skipIf": [
-        "Passe a Insider se vai levar três peças ou mais com o selo de promoção da Donna Carioca: o Leve 3 Pague 2 e o progressivo deixam a conta menor que a da Insider.",
-        "Passe a Insider se o seu tamanho não estiver na Legging Easy: na consulta de novembro ela tinha só 8 de 57 tamanhos em estoque."
+        "Passe a Arm Fitness se precisa de GG: nos modelos lidos, a grade dela para no G.",
+        "Passe a Insider fora de campanha se veste do P ao GG e quer pagar menos por peça de poliamida sem buscar 21 dias de troca.",
+        "Passe a Insider se o seu tamanho não estiver na Legging Easy: em novembro ela tinha só 8 de 57 combinações de cor e tamanho em estoque."
       ]
     },
     "pros": [],
@@ -279014,7 +279034,8 @@ const reviewsChunk2: unknown[] = [
     "affiliate": [
       "insider",
       "toda-up",
-      "shein"
+      "shein",
+      "arm-fitness"
     ],
     "editorialNote": "Feito com as fichas e as políticas das lojas e o teste dos códigos no carrinho, sem uso das peças. Podemos receber comissão pelos códigos e pelos links.",
     "relatedArticles": [
@@ -390952,6 +390973,303 @@ const reviewsChunk3: unknown[] = [
       },
       {
         "slug": "black-friday-gocase"
+      }
+    ]
+  },
+  {
+    "id": 1636,
+    "slug": "arm-fitness-ou-donna-carioca",
+    "locale": "pt",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "publishedAt": "1 de dezembro de 2026",
+    "publishedAtISO": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "draft": false,
+    "isNew": true,
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "coupon": "EMCASARM",
+    "affiliate": "arm-fitness",
+    "type": "Comparativo",
+    "title": "Arm Fitness ou Donna Carioca? Compare preços, tecidos e tamanhos",
+    "seoTitle": "Arm Fitness ou Donna Carioca? Preços, tecidos e tamanhos",
+    "description": "Comparativo entre Arm Fitness e Donna Carioca nas peças equivalentes: preço com EMCASARM, composição peça por peça, grade até o G ou GG e troca.",
+    "metaDescription": "EMCASARM dá 5% OFF na Arm Fitness. Arm Fitness ou Donna Carioca: legging, top, short e conjunto lado a lado, com tecido, grade e troca.",
+    "image": "/images/reviews/arm-fitness/arm-fitness-ou-donna-carioca-capa.webp",
+    "imageAlt": "Duas modelos de corpo inteiro vestem conjuntos de top e short da Arm Fitness em estúdio claro, preto Darkness à esquerda e bordô à direita, com o selo Looks da Arm Fitness no topo e faixa verde com o logo Arm Fitness e o título Arm Fitness ou Donna Carioca?",
+    "cta": {
+      "text": "Conferiu a peça, a composição e a tabela em centímetros? Abra a Arm Fitness pelo botão e aplique EMCASARM no campo Cupom de desconto do carrinho.",
+      "label": "Ir para a Arm Fitness",
+      "url": "https://www.armfitness.com.br/",
+      "sponsored": true
+    },
+    "editorialNote": "Feito com as páginas de produto, as tabelas de medidas, as políticas publicadas pelas lojas e testes de carrinho do cupom EMCASARM sem login, sem uso das peças. Somos parceiros da Arm Fitness e podemos receber comissão pelo código; não há link de afiliado nem cupom da Donna Carioca.",
+    "relatedArticles": [
+      {
+        "slug": "alternativas-a-donna-carioca"
+      },
+      {
+        "slug": "arm-fitness-e-boa"
+      },
+      {
+        "slug": "arm-fitness-e-confiavel"
+      },
+      {
+        "slug": "cupom-arm-fitness-como-usar"
+      }
+    ],
+    "decision": {
+      "takeIf": [
+        "Leve a Arm Fitness se a conta decisiva é o preço de legging ou conjunto de entrada no tamanho P, M ou G e você aceita poliéster com elastano.",
+        "Leve a Arm Fitness se quer o kit de dois conjuntos com quatro peças aplicando EMCASARM antes do fechamento, mantendo o frete grátis ativo em CEP de São Paulo."
+      ],
+      "skipIf": [
+        "Passe a Arm Fitness se usa GG: nos modelos lidos, a grade da loja termina no G, enquanto a Donna Carioca vai até o GG.",
+        "Passe a Arm Fitness se faz questão de legging ou short em poliamida ou se vai comprar só um top básico, onde a diferença frente ao modelo em promoção da Donna Carioca é pequena."
+      ]
+    },
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "Na comparação, a legging Darkness e o conjunto Terracota da Arm Fitness custam menos com o cupom EMCASARM, de 5%; no top básico, a diferença é de só R$ 3,05. A Donna Carioca chega ao GG e usa poliamida nas peças comparadas. Na Arm Fitness, os modelos da tabela vão até o G e têm tecido principal de poliéster."
+        ]
+      },
+      {
+        "heading": "Preço peça por peça com EMCASARM",
+        "paragraphs": [
+          "Na leitura de 01/12/2026, comparamos modelos equivalentes lisos disponíveis nas duas lojas. Na Arm Fitness, o valor da Legging Darkness preta vem de teste real no carrinho antes do login (R$ 79,90 menos R$ 4,00); os demais valores com EMCASARM representam a conta exata de 5% sobre o preço exibido na página. Na Donna Carioca, os valores vêm da página oficial na mesma data, quando a loja exibia campanha Black Donna e informava 5% OFF no Pix à vista no detalhe dos itens.",
+          "A conclusão de preço vale apenas para esse recorte de modelos: enquanto a Legging Darkness em 85% poliéster cai para R$ 75,90 com o código, a Legging Básica Elite fica em R$ 94,90 na conta (diferença de R$ 5,05 para a legging em promoção na Donna Carioca), e o Top Básico Elite a R$ 56,90 fica apenas R$ 3,05 abaixo do Top Bold em 84% poliamida — diferença estreita demais em fibras diferentes para chamar de vantagem."
+        ],
+        "comparisonTable": {
+          "caption": "Peças lisas comparadas por categoria, com a composição declarada ao lado do preço. Na Arm Fitness, o desconto de 5% é com EMCASARM.",
+          "headers": [
+            "Peça e tecido",
+            "Arm Fitness (página / com EMCASARM)",
+            "Donna Carioca (página / referência)"
+          ],
+          "rows": [
+            [
+              "Legging lisa: Darkness (Arm, 85% poliéster, 15% elastano) x Sem Gancho Frontal Flex (Donna, 84% poliamida, 16% elastano)",
+              "R$ 79,90 / R$ 75,90 no teste do carrinho",
+              "R$ 99,95 (de R$ 139,90)"
+            ],
+            [
+              "Legging intermediária: Básica Elite (Arm, 85% poliéster, 15% elastano) x mesma Flex (Donna, 84% poliamida, 16% elastano)",
+              "R$ 99,90 / R$ 94,90 na conta",
+              "R$ 99,95 (de R$ 139,90)"
+            ],
+            [
+              "Top liso: Básico Elite (Arm, 85% poliéster e forro 90% poliamida) x Bold Flex (Donna, 84% poliamida, 16% elastano)",
+              "R$ 59,90 / R$ 56,90 na conta",
+              "R$ 59,95 (de R$ 79,90)"
+            ],
+            [
+              "Short liso: Darkness ou Açaí (Arm, 85% poliéster, 15% elastano) x Sem Gancho Frontal Poliamida (Donna, 84% poliamida, 16% elastano)",
+              "R$ 56,90 (Darkness) ou R$ 75,90 (Açaí) na conta",
+              "R$ 89,90 (sem remarcação na data)"
+            ],
+            [
+              "Conjunto legging + top: Terracota (Arm, 85% poliéster, 15% elastano) x Sem Costura Bold (Donna, 84% poliamida, 16% elastano)",
+              "R$ 119,00 / R$ 113,05 na conta",
+              "R$ 159,90 (de R$ 219,80)"
+            ]
+          ]
+        },
+        "image": {
+          "src": "/images/reviews/arm-fitness/arm-fitness-conjunto-legging-top-terracota.webp",
+          "alt": "Modelo veste o Conjunto Feminino Fitness Legging e Top Básico Terracota da Arm Fitness em foto oficial de estúdio.",
+          "caption": "Conjunto Terracota da Arm Fitness (R$ 113,05 na conta de 5% com EMCASARM, 85% poliéster e 15% elastano). Foto: Arm Fitness.",
+          "objectFit": "contain",
+          "aspectRatio": 0.769,
+          "href": "https://www.armfitness.com.br/conjunto-feminino-fitness-legging-top-basico-terracota"
+        },
+        "postParagraphs": [
+          "Nos 50 itens mais vendidos de cada busca pública da Donna Carioca na data da leitura, as medianas de vitrine ficaram em R$ 159,90 para leggings, R$ 68,68 para tops (puxada por modelos promocionais a R$ 59,95), R$ 98,91 para shorts e R$ 199,85 para conjuntos. Na Arm Fitness, o valor no Pix e no cartão segue o mesmo preço de página antes do cupom EMCASARM."
+        ]
+      },
+      {
+        "heading": "Tecido peça por peça nas duas lojas",
+        "paragraphs": [
+          "A equipe não vestiu as peças das duas marcas, então toda a leitura de tecido vem apenas das composições descritas nas páginas de produto. Na Arm Fitness, o material muda de modelo para modelo e não segue uma fibra única em todo o catálogo."
+        ],
+        "comparisonTable": {
+          "caption": "Composições textuais informadas por modelo nas páginas oficiais. Sem teste físico de transparência ou compressão.",
+          "headers": [
+            "Peça e loja",
+            "Composição declarada"
+          ],
+          "rows": [
+            [
+              "Arm Fitness — Leggings Darkness, Básica Elite e PowerSlim Verde Verdant",
+              "A loja informa: \"85% poliéster, 15% elastano\""
+            ],
+            [
+              "Arm Fitness — Shorts Darkness, Açaí e PowerSlim Verde Verdant",
+              "A loja informa: \"85% poliéster, 15% elastano\""
+            ],
+            [
+              "Arm Fitness — Conjuntos Terracota e PowerSlim Top Alça Digital",
+              "A loja informa: \"85% poliéster, 15% elastano\""
+            ],
+            [
+              "Arm Fitness — Tops Básico Elite e Básico Elixir",
+              "A loja informa: \"85% poliéster, 15% elastano\" no tecido principal e \"90% poliamida, 10% elastano\" no forro"
+            ],
+            [
+              "Arm Fitness — Top Nadador Verde Verdant e Top Faixa Alça Premium",
+              "A loja informa: \"84% poliamida, 16% elastano\""
+            ],
+            [
+              "Arm Fitness — Vestido Verdant, Jaqueta Bomber, Macaquinho Espresso e Macacão Canelado",
+              "A loja informa: \"90% poliamida, 10% elastano\" no vestido e no macacão; \"78% poliamida, 22% elastano\" na jaqueta; \"84% poliamida, 16% elastano\" no macaquinho"
+            ],
+            [
+              "Donna Carioca — Legging Sem Gancho Flex, Top Bold Flex, Short Poliamida e Conjunto Bold",
+              "A loja informa: \"84% poliamida, 16% elastano\""
+            ]
+          ]
+        },
+        "image": {
+          "src": "/images/reviews/arm-fitness/arm-fitness-legging-darkness-preta.webp",
+          "alt": "Modelo veste a Legging Darkness preta de cós alto da Arm Fitness em foto oficial.",
+          "caption": "Legging Darkness preta da Arm Fitness (R$ 75,90 no teste do carrinho com EMCASARM, em poliéster com elastano). Foto: Arm Fitness.",
+          "objectFit": "contain",
+          "aspectRatio": 0.769,
+          "href": "https://www.armfitness.com.br/calca-legging-darkness-preta"
+        },
+        "postParagraphs": [
+          "Nos modelos comparados de entrada (leggings, shorts e conjuntos), a diferença clara é poliéster na Arm Fitness contra poliamida na Donna Carioca, ambos com elastano perto de 15% a 16%. Mesmo dentro da Arm Fitness, os tops Básico Elite e Elixir trazem poliamida apenas no forro; para comprar poliamida no tecido externo dessa loja, é preciso ir a itens específicos, como o Top Faixa Alça Premium (em campanha a R$ 89,00 de R$ 165,00, caindo para R$ 84,55 na conta de 5%), o Top Nadador Verdant (R$ 169,00 ou R$ 160,55 na conta), o Vestido Verdant (R$ 219,00), a Jaqueta Bomber (R$ 229,00), o Macaquinho Espresso (R$ 161,10 de R$ 179,00) ou o Macacão Canelado (R$ 308,00)."
+        ]
+      },
+      {
+        "heading": "Grade e medidas nos modelos lidos",
+        "paragraphs": [
+          "Nos modelos lidos, a Donna Carioca oferece quatro numerações (P, M, G e GG) nas leggings, tops, shorts e conjuntos comparados. Já na Arm Fitness, todas as 13 páginas consultadas de leggings, shorts, tops, conjuntos e kit vão apenas de P (36-38) a G (40-42), sem PP e sem GG."
+        ],
+        "comparisonTable": {
+          "caption": "A loja informa: tabela padrão em centímetros exibida pela Arm Fitness nas leggings, tops básicos, shorts e conjuntos de entrada.",
+          "headers": [
+            "Tamanho (Arm Fitness)",
+            "Busto",
+            "Cintura",
+            "Quadril"
+          ],
+          "rows": [
+            [
+              "P (36-38)",
+              "77-88 cm",
+              "62-70 cm",
+              "90-98 cm"
+            ],
+            [
+              "M (38-40)",
+              "88-99 cm",
+              "70-78 cm",
+              "98-106 cm"
+            ],
+            [
+              "G (40-42)",
+              "99-110 cm",
+              "78-86 cm",
+              "106-114 cm"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "A página da Arm Fitness também registra que modelos inteiriços, como o Macaquinho Espresso e o Macacão Canelado, seguem outra grade em centímetros (busto 80-88, cintura 64-72 e quadril 90-96 no P até 98-108, 82-88 e 104-112 no G). Mais detalhes sobre catálogo e variação de medidas estão no guia [Arm Fitness é boa](/reviews/arm-fitness-e-boa)."
+        ]
+      },
+      {
+        "heading": "Como combinar no treino e na rotina",
+        "paragraphs": [
+          "Mantendo o recorte estrito nas descrições técnicas e imagens oficiais da Arm Fitness, duas opções combinam peças básicas com sobreposições da própria marca:"
+        ],
+        "styling": {
+          "layout": "tags",
+          "items": [
+            {
+              "piece": "Conjunto Feminino Fitness Legging + Top Básico Terracota",
+              "url": "https://www.armfitness.com.br/conjunto-feminino-fitness-legging-top-basico-terracota",
+              "howTo": "Nas fotos oficiais da loja, o conjunto de cós alto e alças finas aparece usado com meias de cano médio e tênis esportivo claro.",
+              "occasion": "Musculação, treinos em academia e rotina diária para quem veste do P ao G.",
+              "pairsWith": [
+                {
+                  "label": "tênis esportivo claro"
+                },
+                {
+                  "label": "Jaqueta Bomber Preta",
+                  "url": "https://www.armfitness.com.br/jaqueta-bomber-esportiva-feminina-em-poliamida-com-bolsos-preta",
+                  "note": "78% poliamida com bolsos"
+                }
+              ]
+            },
+            {
+              "piece": "Jaqueta Bomber Esportiva Feminina em Poliamida com Bolsos Preta",
+              "url": "https://www.armfitness.com.br/jaqueta-bomber-esportiva-feminina-em-poliamida-com-bolsos-preta",
+              "howTo": "De acordo com a página oficial, tem tecido mini canelado em poliamida com bolsos laterais para usar aberta ou fechada sobre top e legging.",
+              "occasion": "Corrida leve ao ar livre e deslocamento antes ou depois do treino.",
+              "pairsWith": [
+                {
+                  "label": "Legging Darkness preta",
+                  "url": "https://www.armfitness.com.br/calca-legging-darkness-preta",
+                  "note": "cós alto em poliéster"
+                },
+                {
+                  "label": "regata solta de treino"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "heading": "Troca, devolução e frete grátis",
+        "paragraphs": [
+          "As duas lojas aceitam pedido de troca ou devolução em até 7 dias corridos após a entrega. Na Arm Fitness, a solicitação passa pelo portal armfitness.troque.app.br ou por e-mail, com a peça sem uso e com etiqueta; na primeira devolução do pedido, a loja cobre a postagem de volta. Kits e conjuntos precisam voltar completos, e itens de promoção exclusiva ou sortidos — caso do Top Faixa Alça Premium em liquidação — não têm troca por preferência pessoal, mantidos os direitos do CDC. A política da Arm Fitness informa até sete dias após receber a devolução para efetuar o estorno no cartão ou o reembolso no Pix.",
+          "Na Donna Carioca, a política publicada também dá até 7 dias corridos após o recebimento para troca ou devolução, além de 90 dias para defeito de fabricação. Na primeira troca, a loja paga o envio da peça de volta. Você paga o frete da nova peça.",
+          "No envio da compra, a Arm Fitness informa despacho médio em até 72 horas úteis após a confirmação do pagamento e anuncia frete grátis acima de R$ 199 (veja mais detalhes de CNPJ e entregas em [Arm Fitness é confiável](/reviews/arm-fitness-e-confiavel)). Na Donna Carioca, a barra superior do site anuncia frete grátis acima de R$ 299, enquanto um banner da campanha exibia envio gratuito acima de R$ 99 na data."
+        ]
+      },
+      {
+        "heading": "Quando ficar na Donna Carioca",
+        "paragraphs": [
+          "Fique na Donna Carioca se você veste GG, porque nos modelos lidos da Arm Fitness a numeração para no G, ou se prefere legging, short e conjunto em 84% de poliamida sem abrir mão dessa fibra na faixa de R$ 89,90 a R$ 159,90. Também faz pouco sentido trocar de loja para comprar só um top básico, já que a diferença de R$ 3,05 frente ao Top Bold em promoção não compensa mudar de material quando você já quer poliamida."
+        ]
+      },
+      {
+        "heading": "Quando ficar na Arm Fitness",
+        "paragraphs": [
+          "Escolha a Arm Fitness se a sua numeração está entre P e G e o objetivo é pagar menos na legging lisa (R$ 75,90 no teste com EMCASARM), no short básico ou no conjunto de entrada em poliéster (R$ 113,05 na conta de 5%).",
+          "O Kit 2 Conjuntos Legging e Top Elite + Darkness vem com duas leggings e dois tops (85% poliéster no tecido principal e 90% poliamida no forro dos tops). No teste com o EMCASARM antes do login, saiu de R$ 199,00 por R$ 189,04 no cartão (até 5x de R$ 37,81 sem juros), o equivalente a R$ 47,26 por peça. Embora a loja anuncie frete grátis acima de R$ 199, naquele pedido o carrinho concedeu o benefício com subtotal de exatos R$ 199,00 e manteve o frete grátis para o CEP 01310-100, em São Paulo, após o desconto de R$ 9,96. Veja o passo a passo em [como usar o cupom Arm Fitness](/reviews/cupom-arm-fitness-como-usar) ou compare outras marcas em [alternativas à Donna Carioca](/reviews/alternativas-a-donna-carioca)."
+        ],
+        "image": {
+          "src": "/images/reviews/arm-fitness/arm-fitness-kit-2-conjuntos-elite-darkness.webp",
+          "alt": "Modelo veste o conjunto verde Elite de top e legging do kit de quatro peças da Arm Fitness, com tênis claro em estúdio.",
+          "caption": "Kit 2 Conjuntos Elite + Darkness (R$ 189,04 no teste do carrinho com EMCASARM e frete grátis mantido para CEP de São Paulo). Foto: Arm Fitness.",
+          "objectFit": "contain",
+          "aspectRatio": 0.769,
+          "href": "https://www.armfitness.com.br/kit-conjuntos-legging-e-top-elite-darkness"
+        }
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Arm Fitness ou Donna Carioca: qual é mais barata? Nas peças comparadas com o código EMCASARM, a Arm Fitness fica mais barata na Legging Darkness, nos shorts lisos e no conjunto terracota de entrada; no top básico avulso, os preços praticamente empatam frente ao modelo promocional da Donna Carioca.",
+          "A Donna Carioca tem GG e a Arm Fitness tem? Nos modelos lidos, a Donna Carioca vai do P ao GG, enquanto a Arm Fitness atende apenas do P ao G.",
+          "A legging da Arm Fitness é de poliamida? As leggings comparadas da Arm Fitness (Darkness, Básica Elite e PowerSlim Verde Verdant) informam 85% de poliéster e 15% de elastano. Na loja, a poliamida aparece em itens específicos, como tops Nadador e Faixa Premium, vestido Verdant, jaqueta bomber, macaquinho e macacão.",
+          "Qual loja tem o código EMCASARM? O cupom EMCASARM vale no site oficial da Arm Fitness e dá 5% de desconto em clientes novos e antigos. A Donna Carioca não usa esse código nem possui cupom parceiro ativo aqui."
+        ]
       }
     ]
   }
