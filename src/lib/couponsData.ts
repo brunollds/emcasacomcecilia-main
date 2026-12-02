@@ -6109,7 +6109,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site da Gocase, inclusive os produtos em promoção',
     longDescription:
       'O cupom Gocase CECILIAA dá 12% OFF no site oficial em compras a partir de R$ 99,90, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços em promoção: no nosso teste, um carrinho de R$ 169,70 com um copo térmico e um organizador já em promoção caiu para R$ 149,34. Vale em todas as formas de pagamento.',
-    metaTitle: 'Cupom Gocase: CECILIAA 12% OFF a partir de R$ 99,90',
+    metaTitle: 'Cupom Gocase: CECILIAA 12% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Gocase: CECILIAA dá 12% OFF em capinhas, garrafas térmicas e bolsas, em compras a partir de R$ 99,90, e soma com as promoções. Testado no checkout.',

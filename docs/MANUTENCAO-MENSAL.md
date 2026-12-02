@@ -217,8 +217,6 @@ Para cada oferta ativa, reconferir:
     Pink Cheeks levam o mês (58 caracteres), porque no computador o Google omite o parêntese e mantém o resto;
   - exceção única do mês: a Max Titanium fica com `metaTitleMonth: false`, porque com o mês o título iria a
     60 caracteres e cerca de 708 px, e o corte comeria o percentual;
-  - condição da oferta, como o valor mínimo, entra depois do desconto quando cabe: `Cupom Gocase: CECILIAA 12%
-    OFF a partir de R$ 99,90` (51 caracteres, sem o mês);
   - lojas de mecânica própria (YesStyle, SHEIN, Lejour, Starlink, Magalu, Temu, AliExpress e Proton) têm
     título próprio, fora dessa ordem.
 
