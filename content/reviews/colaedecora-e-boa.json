@@ -13,7 +13,7 @@
   },
   "publishedAt": "24 de novembro de 2026",
   "publishedAtISO": "2026-11-24",
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-11-28",
   "draft": false,
   "isNew": true,
   "imageFit": "contain",
@@ -35,8 +35,17 @@
     "url": "https://www.lojacolaedecora.com.br/",
     "sponsored": true
   },
-  "editorialNote": "Feito com as páginas da loja e dois testes de carrinho; não usamos os móveis. Podemos receber comissão pelo cupom.",
+  "editorialNote": "Feito com as páginas da loja e testes reais de carrinho e CEP; não usamos os móveis. Podemos receber comissão pelo cupom.",
   "relatedArticles": [
+    {
+      "slug": "mesa-cadeira-escrivaninha-infantil-colaedecora"
+    },
+    {
+      "slug": "bicama-infantil-colaedecora-theo-nina"
+    },
+    {
+      "slug": "cozinha-infantil-madeira-colaedecora"
+    },
     {
       "slug": "cama-montessoriana-colaedecora"
     },
@@ -44,22 +53,13 @@
       "slug": "colaedecora-e-confiavel"
     },
     {
-      "slug": "colaedecora-reclame-aqui-nota-reputacao"
-    },
-    {
       "slug": "cupom-colaedecora-como-usar"
-    },
-    {
-      "slug": "cupom-colaedecora-primeira-compra"
-    },
-    {
-      "slug": "black-friday-colaedecora"
     }
   ],
   "decision": {
     "takeIf": [
       "Você quer montar o quarto infantil inteiro num mesmo estilo, combinando camas, prateleiras e mesa no mesmo pedido.",
-      "Você já passou do mínimo do frete grátis da loja e quer somar os 10% do cupom em cima do preço em oferta.",
+      "Seu pedido continua acima do piso do frete grátis da loja mesmo depois de aplicar os 10% do cupom sobre o preço em oferta.",
       "Você compra com folga no calendário e aceita montar os móveis em casa com manual e ferragens."
     ],
     "skipIf": [
@@ -94,7 +94,7 @@
         "**Decorar e completar:** quadros individuais e kits, móbiles, almofadas, tapetes (inclusive de nylon), bastidores e pelúcias."
       ],
       "postParagraphs": [
-        "O material varia conforme a peça: há modelos em pinus maciço, outros que combinam estrutura em pinus com MDF laqueado e itens em MDF, então confira a descrição oficial de cada produto antes de misturar acabamentos. Se a dúvida principal for a cama, a comparação de medidas externas, altura do chão, colchão e carga máxima fica em [cama montessoriana Cola e Decora](/reviews/cama-montessoriana-colaedecora)."
+        "O material varia conforme a peça: há modelos em pinus maciço, outros que combinam estrutura em pinus com MDF laqueado e itens em MDF, então confira a descrição oficial de cada produto antes de misturar acabamentos. Na busca do site em 28/11, o móvel de degrau que aparece para quem procura torre de aprendizagem é a [Escadinha Infantil Montessori](https://www.lojacolaedecora.com.br/escadinha-infantil-montessori-branco) (os demais resultados de “torre” são brinquedos de empilhar). Se a dúvida principal for a cama, a comparação de medidas externas, altura do chão, colchão e carga máxima fica em [cama montessoriana Cola e Decora](/reviews/cama-montessoriana-colaedecora) e em [bicamas Theo e Nina](/reviews/bicama-infantil-colaedecora-theo-nina); para brinquedos grandes, veja também o guia de [cozinha infantil e mercadinho de madeira](/reviews/cozinha-infantil-madeira-colaedecora)."
       ]
     },
     {
@@ -116,7 +116,7 @@
     {
       "heading": "Linha Theo, prateleiras e quadros para completar o quarto",
       "paragraphs": [
-        "Quem quer montar cantinhos combinando encontra na linha Theo uma entrada mais acessível: Cama Pinus Theo (R$ 1.099,00), Bicama Theo em cinco cores (R$ 1.299,00), Mesa Theo, [Cadeira Infantil Branca Theo](https://www.lojacolaedecora.com.br/cadeira-infantil-branca-theo) e [Prateleira de Livros 50 cm Theo](https://www.lojacolaedecora.com.br/prateleira-de-livros-50cm-rosa). Na descrição oficial da cadeira branca Theo, a marca detalha estrutura em madeira maciça pinus com assento e encosto em MDF laqueado fosco, cantos arredondados e capacidade para até 50 kg.",
+        "Quem quer montar cantinhos combinando encontra na linha Theo uma entrada mais acessível: Cama Pinus Theo (R$ 1.099,00), Bicama Theo em várias cores (R$ 1.299,00), Mesa Theo, [Cadeira Infantil Branca Theo](https://www.lojacolaedecora.com.br/cadeira-infantil-branca-theo) e [Prateleira de Livros 50 cm Theo](https://www.lojacolaedecora.com.br/prateleira-de-livros-50cm-rosa). Na descrição oficial da cadeira branca Theo, a marca detalha estrutura em madeira maciça pinus com assento e encosto em MDF laqueado fosco, cantos arredondados e capacidade para até 50 kg. Ao montar conjuntos como mesa com duas cadeiras ou kits de quadros, vale somar as peças avulsas e comparar no carrinho contra o combo pronto junto com o frete — fizemos essa conta em [mesa, cadeira e escrivaninha infantil Cola e Decora](/reviews/mesa-cadeira-escrivaninha-infantil-colaedecora).",
         "Para aproveitar paredes e completar o pedido, a Prateleira de Livros 50 cm Theo mede 18 × 50 × 8,5 cm, comporta de 6 a 12 livros infantis até 5 kg e une MDF com acabamento frontal em pinus. Já o [Quadro Infantil Oração Santo Anjo](https://www.lojacolaedecora.com.br/quadro-infantil-oracao-santo-anjo) tem versões Média (24 × 34 cm, A4) e Grande (34 × 44 cm, A3), com moldura de madeira de 2 cm (Branco ou Pinus), fundo em Eucatex, gancho e sem vidro."
       ],
       "images": [
@@ -147,8 +147,8 @@
     {
       "heading": "Quanto custa com o cupom EMCASACOMCECILIA",
       "paragraphs": [
-        "O código da parceria é o EMCASACOMCECILIA, com 10% OFF no site oficial para clientes novos e antigos, em todas as formas de pagamento. Em dois testes de carrinho registrados em 19/11/2026, o código somou com preços já promocionais: num pedido com o Quadro Santo Anjo e a Prateleira de Livros 50 cm Theo, o subtotal caiu de R$ 139,80 para R$ 125,82 (desconto de R$ 13,98); noutro, com cinco cadeiras Theo, foi de R$ 799,50 para R$ 719,55 com Pix selecionado, sem desconto extra sobre o cupom.",
-        "Conta nossa: somando a Penteadeira com Regulagem e a Cadeira Infantil Branca Theo pelos preços do site, o pedido passa dos R$ 599 do frete grátis, mas com os 10% do EMCASACOMCECILIA o total fica abaixo desse valor (última linha da tabela)."
+        "O código da parceria é o EMCASACOMCECILIA, com 10% OFF no site oficial para clientes novos e antigos, em todas as formas de pagamento. Nos testes de carrinho que registramos na loja, o código somou com preços já promocionais: num pedido com o Quadro Santo Anjo e a Prateleira de Livros 50 cm Theo, o subtotal caiu de R$ 139,80 para R$ 125,82 (desconto de R$ 13,98); noutro, com cinco cadeiras Theo, foi de R$ 799,50 para R$ 719,55 com Pix selecionado, sem desconto extra sobre o cupom.",
+        "Conta nossa: somando a Penteadeira com Regulagem e a Cadeira Infantil Branca Theo pelos preços do site, o pedido passa dos R$ 599 antes do código, mas com os 10% do EMCASACOMCECILIA cai para R$ 566,82 e perde a entrega gratuita (última linha da tabela)."
       ],
       "comparisonTable": {
         "caption": "Preços de venda lidos no site em 24/11/2026 e estimativa com 10% do EMCASACOMCECILIA, antes do frete; ofertas mudam sem aviso.",
@@ -191,7 +191,7 @@
         ]
       },
       "postParagraphs": [
-        "Fique atento ao frete grátis: a página da loja anuncia entrega gratuita acima de R$ 599 para todo o Brasil, mas o carrinho lateral mostrou a regra só para Sul e Sudeste. Por isso, aplique o código primeiro, informe o CEP e confira o frete no carrinho antes de pagar.",
+        "Fique atento ao frete grátis: a página da loja anuncia entrega gratuita acima de R$ 599 para todo o Brasil, e nos dois CEPs que testamos (São Paulo e Salvador) o carrinho liberou o envio grátis quando o subtotal ficou acima desse piso, mas calculando a regra depois do desconto — o que exige pelo menos R$ 665,56 (cerca de R$ 666) em produtos antes dos 10% OFF. Num carrinho de R$ 609,80 com frete grátis nas duas capitais, aplicar o EMCASACOMCECILIA baixou os produtos para R$ 548,82 e fez o frete voltar: o total entregue ficou em R$ 582,94 em São Paulo (economia de R$ 26,86) e em R$ 608,74 em Salvador (economia de R$ 1,06). Sempre confira o total entregue pelo seu CEP.",
         "Se quiser ver o passo a passo completo, consulte [como usar o cupom Cola e Decora](/reviews/cupom-colaedecora-como-usar) e [cupom na primeira compra](/reviews/cupom-colaedecora-primeira-compra). Os preços de campanha da loja ficam em [Ofertas da Live da Cola e Decora](/reviews/black-friday-colaedecora)."
       ],
       "checklist": {
@@ -244,7 +244,8 @@
         "Qual é o cupom da Cola e Decora? É o EMCASACOMCECILIA, com 10% OFF no site oficial para clientes novos e antigos, em todas as formas de pagamento. Ele entra no campo “Tem um cupom?” do carrinho lateral.",
         "O cupom da Cola e Decora soma com as ofertas? Sim. Nos testes registrados pela equipe no carrinho do site oficial, os 10% foram aplicados sobre itens que já estavam em oferta na vitrine.",
         "A penteadeira com regulagem vem montada ou com banqueta? Não. A descrição oficial confirma que a penteadeira vai desmontada com manual, traz espelho incluso e não acompanha cadeira nem banqueta.",
-        "Como funciona o frete grátis e quanto tempo demora a entrega? A página de frete grátis anuncia entrega gratuita acima de 599 reais para todo o Brasil, mas o carrinho lateral já mostrou a regra só para Sul e Sudeste. Como o prazo sai só pelo CEP na etapa de pagamento e pode variar por peça, simule com o cupom aplicado e peça com antecedência.",
+        "Como funciona o frete grátis com o cupom e quanto tempo demora a entrega? A página de frete anuncia entrega grátis acima de R$ 599 para o Brasil, e nos nossos testes em São Paulo e em Salvador o carrinho considerou o subtotal depois do desconto: some pelo menos R$ 665,56 (cerca de R$ 666) em produtos antes dos 10% do EMCASACOMCECILIA para manter a entrega gratuita. Abaixo disso, compare o total entregue pelo seu CEP e peça com antecedência.",
+        "A Cola e Decora tem torre de aprendizagem? Na busca do site oficial, o móvel de degrau que aparece é a [Escadinha Infantil Montessori](https://www.lojacolaedecora.com.br/escadinha-infantil-montessori-branco) (os demais resultados com “Torre” são brinquedos de empilhar). Confira na busca da loja as peças disponíveis no dia.",
         "A Cola e Decora é a mesma loja dos adesivos de envelopamento? Não. A loja infantil de Gaspar (SC) pertence a outra empresa e não tem relação com a marca homônima de envelopamento."
       ]
     }

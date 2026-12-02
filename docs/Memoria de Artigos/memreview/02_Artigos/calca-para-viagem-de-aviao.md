@@ -125,9 +125,9 @@ foto do bolso com zíper.
 | EMCASACOMCECILIA na Hybrid Jogger | — | a testar |
 | Calça troca por tamanho em 21 dias | [[Insider]], seção 3 | verificado |
 
-## Perguntas para o Bruno (não travam a redação; vale a sugestão)
-1. **Masculina e feminina no mesmo artigo?** A busca não tem gênero ("calça para viagem de avião"), e as variações
-   são masculinas. Sugestão: as duas, em tabelas separadas, com a masculina primeiro.
-2. **Bagaggio:** sugestão de link interno para os guias de mochila e de mala de bordo, com o artigo de uma loja só.
+## Perguntas para o Bruno
+1. **Masculina e feminina no mesmo artigo?** **Respondida em 29/11/2026: os dois gêneros,** em tabelas separadas,
+   com a masculina primeiro.
+2. **Bagaggio (sem resposta; vale a sugestão e não trava):** sugestão de link interno para os guias de mochila e de mala de bordo, com o artigo de uma loja só.
    A alternativa é o artigo de duas lojas (Insider e Bagaggio), com a linha do CECILIA10 no topo; aí a mochila
    precisa de capítulo próprio com preço.

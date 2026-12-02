@@ -32,7 +32,7 @@
     ],
     "skipIf": [
       "Passe nos kits que custam o mesmo que os avulsos se você quer outro sabor ou tamanho: o avulso dá a mesma conta com mais escolha.",
-      "Passe no kit com Top Whey 3W + Sabor se vai usar o cupom: o avulso desse whey recebeu 8,9% no teste de novembro e a vantagem do kit some.",
+      "Passe no kit com Top Whey 3W + Sabor se vai usar o cupom: com o código, o avulso desse whey fica mais barato e a vantagem do kit some.",
       "Passe no kit se o seu pedido não chega ao frete grátis da sua região: o kit não muda essa regra, o valor do pedido muda."
     ]
   },
@@ -62,6 +62,9 @@
     },
     {
       "slug": "max-titanium-e-boa"
+    },
+    {
+      "slug": "bcaa-max-titanium-qual-escolher"
     }
   ],
   "contentSections": [
@@ -211,10 +214,10 @@
       }
     },
     {
-      "heading": "Cupom nos kits e nos avulsos: o que o carrinho deu",
+      "heading": "Cupom nos kits e nos avulsos: o que o carrinho mostrou",
       "paragraphs": [
-        "O código MAX10EMCASACOMCECILIA dá até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento, e o percentual varia por produto. No teste de novembro, o desconto foi de 2% nos kits de Whey Pro 1 kg com Creatina 500 g (R$ 159,80 para R$ 156,60), de Creatina 500 g com Hórus de brinde (R$ 69,90 para R$ 68,50) e de Creatina 300 g com Shot Dry (R$ 149,78 para R$ 146,78), e de 8,9% no Kit 2x Whey Pro 1 kg (R$ 189,90 para R$ 173,08).",
-        "Conta nossa, com o carrinho: o Whey Pro 1 kg avulso foi de R$ 109,90 para R$ 100,17 (8,9%) e a Creatina 500 g, de R$ 69,90 para R$ 68,50 (2%). Os dois somam R$ 168,67 contra R$ 156,60 do kit: com o cupom, a economia do kit cai de R$ 20,00 para R$ 12,07, e ele segue mais barato. Quem mais ganha com o cupom é o whey avulso: o Top Whey 3W + Sabor e o Whey Blend também deram 8,9%. Simulação, sem teste: se o kit de Top Whey 3W + Sabor com Creatina 300 g desse 2%, sairia a R$ 234,12, contra R$ 230,95 dos avulsos com cupom (R$ 172,25 e R$ 58,70).",
+        "O código MAX10EMCASACOMCECILIA dá até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento. No carrinho de novembro, o kit de Whey Pro 1 kg com Creatina 500 g foi de R$ 159,80 para R$ 156,60, o de Creatina 500 g com Hórus de brinde, de R$ 69,90 para R$ 68,50, o de Creatina 300 g com Shot Dry, de R$ 149,78 para R$ 146,78, e o Kit 2x Whey Pro 1 kg, de R$ 189,90 para R$ 173,08.",
+        "Conta nossa, com o carrinho: o Whey Pro 1 kg avulso foi de R$ 109,90 para R$ 100,17 e a Creatina 500 g, de R$ 69,90 para R$ 68,50. Os dois somam R$ 168,67 contra R$ 156,60 do kit: com o cupom, a economia do kit cai de R$ 20,00 para R$ 12,07, e ele segue mais barato. Quem mais ganha com o cupom é o whey avulso, como o Top Whey 3W + Sabor (de R$ 189,00 para R$ 172,25) e o Whey Blend.",
         "Para colar o código: carrinho, “Adicionar cupom de desconto”, campo Código, “Adicionar”; o desconto aparece na linha Descontos do resumo. As regras estão em [cupom Max Titanium](/cupons/max-titanium), e o guia de [como usar o cupom](/reviews/cupom-max-titanium-como-usar) explica o carrinho."
       ]
     },
@@ -272,7 +275,7 @@
       "bullets": [
         "Quer whey e creatina juntos: o kit de Whey Pro 1 kg com Creatina 500 g é o que mais economiza na conta de hoje.",
         "Já ia comprar a creatina de 500 g e usa pré-treino: o kit com o Hórus de 150 g de brinde sai pelo preço da creatina.",
-        "Quer dois wheys iguais: o Kit 2x Whey Pro 1 kg sai por menos que os dois avulsos, e o cupom deu 8,9% nele.",
+        "Quer dois wheys iguais: o Kit 2x Whey Pro 1 kg sai por menos que os dois avulsos, e o cupom também vale nele.",
         "Quer outro whey da linha, outro sabor ou outro tamanho: compre avulso. Nos kits iguais à soma, o avulso dá a mesma conta.",
         "Mora fora do Sudeste: some o pedido inteiro antes de decidir, porque o frete grátis depende do valor do carrinho.",
         "Dúvida sobre dose, alergênicos ou uso: leia o rótulo da embalagem que chegar e fale com médico ou nutricionista."
@@ -295,7 +298,7 @@
       "bullets": [
         "Qual é o cupom da Max Titanium? É o MAX10EMCASACOMCECILIA, com até 10% OFF no site oficial e no aplicativo, em todas as formas de pagamento. Cole no carrinho, em “Adicionar cupom de desconto”, no campo Código. As regras estão no [cupom Max Titanium](/cupons/max-titanium).",
         "Kit Max Titanium é mais barato que comprar separado? Em seis combinações de whey e creatina, sim; a diferença de cada uma está na primeira tabela. Em outros kits, a soma dos avulsos dá o mesmo valor. A conta usa o avulso do dia, não o preço riscado.",
-        "O cupom vale no kit? Vale. No teste de novembro, o carrinho aplicou 2% nos kits de whey com creatina e de creatina com pré-treino e 8,9% no Kit 2x Whey Pro; confira no resumo do pedido.",
+        "O cupom vale no kit? Vale. No carrinho de novembro, o código entrou nos kits de whey com creatina, de creatina com pré-treino e no Kit 2x Whey Pro; confira o valor no resumo do pedido.",
         "O kit tem frete grátis? O frete grátis depende do valor do pedido na sua região, depois do cupom. O kit não muda a regra, e a tabela de mínimos está no guia.",
         "Tem kit com BCAA? Não. Nenhum kit da Max tem BCAA, e não há um kit chamado completo com whey, creatina e BCAA. Monte o carrinho com os avulsos.",
         "O kit com Hórus de brinde cobra o Hórus? Não. O carrinho mostrou para o kit o mesmo preço da creatina de 500 g sozinha. Confira o sabor e o total antes de pagar."

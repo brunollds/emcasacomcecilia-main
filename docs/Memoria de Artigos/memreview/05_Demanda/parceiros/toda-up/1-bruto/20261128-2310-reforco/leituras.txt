@@ -1,0 +1,596 @@
+COLETA DE REFORÇO TODA UP (toda-up, código MAUAD 10% OFF) — 28/11/2026 (22h00–23h18 -03:00)
+Regra de afiliado cumprida integralmente: nenhuma URL /discount/MAUAD ou utm_source=influs foi aberta; testes de carrinho/checkout sem login, sem dados pessoais, encerrados antes da identificação/pagamento e com sacola esvaziada ao final.
+
+================================================================================
+PARTE 1 — LOJA OFICIAL (todaup.com), REGULAMENTO DA CAMPANHA, CATÁLOGO, CHECKOUT E RECLAME AQUI
+================================================================================
+
+---
+
+### 1. Campanha Atual, Regras da Loja e Políticas (`28/11/2026` noite)
+
+- **Temporizador & Headline**: Contagem regressiva contínua **até a meia-noite** (`BLACK FRIDAY Toda up · ACABA EM: 00h...` — cronômetro diário rodando até 23h59m59s de 28/11/2026). Não há menção a "Cyber Monday" ou "Black November" na home; toda a comunicação ativa usa **"BLACK FRIDAY"** / **"Black Week"**.
+- **Top Announcement Bar (3 slides rotativos)**:
+  1. `"30% OFF NO SITE TODO 🔥"`
+  2. `"FRETE GRÁTIS EM TODO O SITE 🚚"`
+  3. `"ATÉ 3X SEM JUROS 🛍️"`
+- **Marquee da Home**: `"FRETE GRÁTIS EM TODO O SITE · ATÉ 3X SEM JUROS · BLACK FRIDAY COM 40% OFF · 10% DE CASHBACK"`
+- **Hero Banners (2 slides)**:
+  1. `"BLACK FRIDAY no mínimo 30% OFF em todo o site *enquanto durarem os estoques"` (com selo de até `40% OFF`).
+  2. `"GANHE protetor de silicone DE BRINDE em compras acima de R$249,90 / Os melhores preços do ano / ver produtos ->"` (link para `protetor-de-silicone-ultrafino`).
+- **Popup inicial & Cupom da loja (auditoria interna)**:
+  - Popup Black Friday: `"BLACK FRIDAY começou / PROMO PROGRESSIVA E MUITO MAIS!"`, `"FRETE GRÁTIS / BRINDE em compras acima de R$249,90 / 3X SEM JUROS"`.
+  - Popup de 1ª compra em PDPs: `"Raspe para revelar seu cupom de primeira compra"` + formulário no rodapé (`"Quer um cupom para a primeira compra?"`).
+  - **Regras oficiais da Black Week** (`https://todaup.com/pages/regras-black-week-todos-os-produtos`):
+    - **Vigência**: Iniciada em `21/11/2026`, sem data de encerramento definida; a partir de `26/11/2026 às 11h`, a escada progressiva passou a **30% OFF (1–2 produtos)**, **35% OFF (3–4 produtos)** e **40% OFF (5+ produtos)**. Cada kit/conjunto conta como **1 produto**.
+    - **Cupom da própria loja citado nas regras**: **`[código-próprio-loja-5%]`** (`5% OFF extra, aplicado com um clique no carrinho em pedidos só com produtos das páginas principais`; soma com a faixa da Black Week e com desconto de kit). *Observação prática*: no carrinho drawer durante os testes de 28/11 (`step_45`–`step_75`), **não** apareceu botão exibindo `[código-próprio-loja-5%]` nem cupom automático nos cards — apenas o campo `"Tem um cupom? Adicionar"`.
+    - **Cupons de influenciadoras (ex.: `MAUAD`)**: As regras oficiais declaram que *"cupons de influenciadoras e o cupom [código-próprio-loja-5%]... podem ser usados junto com o desconto do kit"*. Confirmado ao vivo no carrinho e checkout!
+- **Brinde, Frete, Parcelamento, Pix e Cashback**:
+  - **Brinde**: **Protetor de Silicone Ultrafino grátis** em compras **acima de R$ 249,90 APÓS os descontos** (confirmado nas regras e no teste ao vivo).
+  - **Frete**: `"FRETE GRÁTIS EM TODO O SITE"` em todos os pedidos (sem valor mínimo, substituindo qualquer regra anterior de frete fixo R$ 9,90).
+  - **Parcelamento**: `até 3x sem juros` no cartão de crédito (campanha Black Week; FAQ geral menciona cartão até 12x, Pix e boleto).
+  - **Pix**: Aceito como forma de pagamento, **sem desconto extra anunciado no Pix** em nenhum ponto da loja ou checkout.
+  - **Cashback**: Marquee e rodapé do carrinho exibem **`10% de cashback`** (algumas descrições antigas de acessórios ainda citam `5%` ou `12% de cashback na próxima compra`).
+- **Política de Frete** (`https://todaup.com/policies/shipping-policy`):
+  - **Transportadoras**: **Sedex**, **Loggi** e **Jadlog**.
+  - **Prazo de despacho**: **até 3 dias úteis** após confirmação do pagamento (detalhado como: até 1 dia útil confirmação pagamento + até 1 dia útil faturamento + até 2 dias úteis coleta/despacho). Duas tentativas de entrega; reenvio por ausência/endereço errado cobrado da cliente após despacho.
+- **Política de Trocas & Devoluções** (`https://todaup.com/policies/refund-policy`, atualizada em `17/11/2026`):
+  - **Portal**: Portal de Trocas e Devoluções (`todaup.troque.app.br` / via CPF + nº do pedido).
+  - **Prazo**: **30 dias corridos** após recebimento tanto para troca (modelo/tamanho/cor) quanto para devolução por arrependimento (amplia os 7 dias legais). Defeitos aparentes: 90 dias corridos.
+  - **Frete da troca**: **1ª troca grátis**; a partir da 2ª troca, frete por conta da cliente. Postagem em até 7 dias corridos; envio da nova peça ou liberação de vale-troca (validade 90 dias, não cumulativo) ocorre automaticamente quando os Correios registram postagem em trânsito.
+  - **Lacre / Higiene**: Peça com etiquetas originais afixadas, sem sinais de uso/lavagem/odores/resíduos e **sem `"Adesivo íntimo violado, quando aplicável"`** (nas regras da Black Week: *"Itens de uso íntimo precisam estar lacrados e com a embalagem íntegra"*).
+  - **Brindes em devolução**: Se devolver o pedido integralmente, precisa devolver o brinde (ou o valor do brinde é descontado). Se devolver parcialmente e cair abaixo de R$ 249,90 ou de faixa progressiva, há ajuste no reembolso conforme regras da campanha.
+
+---
+
+### 2. Catálogo Público, Coleções, "Mais Vendidos" e Novidades (`28/11/2026`)
+
+- **Coleção oficial "Mais Vendidos"**:
+  - URL oficial: **`https://todaup.com/collections/mais-vendidos`** (título `"Mais vendidos - Oficial Site"`, `id: 414288969941`; idêntica em grade principal a `/collections/all?sort_by=best-selling` e `/pages/produtos-toda-up`).
+  - **Ordem exibida no bloco "Mais vendidos"** (14 itens no grid principal, seguidos de sub-blocos *Linha Cotton Up* e *Acessórios*):
+    1. `Protetor de Silicone Ultrafino` — R$ 41,93 (de R$ 59,90)
+    2. `Sutiã de Silicone Invisível` — R$ 104,93 (de R$ 149,90)
+    3. `Sutiã Comfort Slim` — R$ 132,93 (de R$ 189,90)
+    4. `Sutiã Comfort Up` — R$ 132,93 (de R$ 189,90)
+    5. `Sutiã Comfort Line` — R$ 132,93 (de R$ 189,90)
+    6. `Clássico Segunda Pele` — R$ 146,23 (de R$ 208,90)
+    7. `Top Segunda Pele` — R$ 118,93 (de R$ 169,90)
+    8. `Sutiã Top Alça Fina Segunda Pele` — R$ 146,93 (de R$ 209,90)
+    9. `Calcinha Biquíni Segunda Pele` — R$ 34,93 (de R$ 49,90)
+    10. `Calcinha Cós Alto Segunda Pele` — R$ 34,93 (de R$ 49,90)
+    11. `Calcinha Fio Dental Cós Alto Segunda Pele` — R$ 34,93 (de R$ 49,90)
+    12. `Calcinha Fio Dental Segunda Pele` — R$ 34,93 (de R$ 49,90)
+    13. `Case Protetor de Silicone` — R$ 34,93 (de R$ 49,90)
+    14. `Fita Up` — R$ 81,83 (de R$ 116,90)
+    *(Obs.: nas coleções de `/collections/produtos-toda-up`, `Fita Up` aparece abaixo em "Outros Produtos" junto com Cotton Up.)*
+
+- **Coleções públicas no menu** (`/pages/produtos-toda-up`, `/collections/sutias`, `/collections/calcinhas`, `/collections/adesivos`, `/collections/conjuntos`, `/collections/acessorios-1`):
+  - **Exclusão de canais privados auditada em `collections.json` (161 coleções) e `products.json` (245 SKUs)**:
+    - Tags/sufixos privados identificados para excluir sempre: `Black VIP` (`*-black-vip`), `Black` / `Black Friday` / `[tag-interna-campanha]` (`*-black`, `*-black-friday`), `Todalovers` / `Lover` (`*-todalovers`, `*-lover`), `Influ` (`*-influ`), `Oferta Exclusiva` / `Oferta Especial` (`*-oferta-exclusiva`), `Cliente VIP` / `Exclusivo Clientes` / `*-cliente`, `*-cp`, `*-aniver`, `Upsell` (`*-exclusivo`), `BRINDE` (`presente-*`), `[Interno]`, `TESTE` (`*-secreta`), `QUEIMA DE ESTOQUE` (`conjunto-pijaminha-cotton-up` oculto das coleções principais).
+  - **Verificação de novos produtos / categorias não cobertos**:
+    - **Calcinhas avulsas (5 modelos públicos em `/collections/calcinhas`)**: **Biquíni Segunda Pele**, **Cós Alto Segunda Pele**, **Fio Dental Segunda Pele**, **Fio Dental Cós Alto Segunda Pele** e **Calcinha Biquíni Cotton Up**. **Não** há Tanga, Boyshort nem Short Antiatrito.
+    - **Bodys / Regatas / Blusas**: **Não** existem no catálogo público.
+    - **Novos modelos de sutiã (além de Comfort Up, Line, Slim e SkinUp Top/Alça Fina/Clássico)**: Há os **2 tops da linha Cotton Up** (`Top Faixa Cotton Up` e `Top Triangular Cotton Up` — 8 sutiãs/tops ao todo em `/collections/sutias`).
+    - **Acessórios (`/collections/acessorios-1` + `/collections/adesivos`)**: `Fitinha Dupla-Face` (fashion tape, já existe), `Extensor de Sutiã`, `Clipe Ajustador de Sutiã`, `Saquinho de lavagem Comfort`, `Botão Mágico`, `10 Protetores de Seios` (descartáveis), `Case Protetor de Silicone`. **Não** há removedor/óleo nem outros acessórios novos.
+
+- **Tabela de Produtos Públicos — Preços (`de`/`por` com 30% Black Friday), Tamanhos e Composição**:
+  - **Sutiãs & Tops**:
+    - **Sutiã Comfort Up** (`/products/sutia-comfort-up`): **R$ 132,93** (de R$ 189,90; compare-at no cart drawer R$ 199,90) | `PP (34-36)` a `G3 (54-56)` | Cores: Rose, Preto, Caramelo, Baunilha, Avelã | **76,5% Nylon / 76,6% Poliamida e 23,5% Elastano** (bojo removível, sem aro, corte a laser).
+    - **Sutiã Comfort Slim** (`/products/sutia-comfort-slim`): **R$ 132,93** (de R$ 189,90) | `PP (34-36)` a `GG (44-46)` | 5 cores | **76,5% Nylon e 23,5% Elastano**.
+    - **Sutiã Comfort Line** (`/products/sutia-comfort-line`): **R$ 132,93** (de R$ 189,90) | `P (38-40)` a `G1 (46-48)` | 5 cores | **76,5% Nylon e 23,5% Elastano** (tomara-que-caia com alças finas inclusas).
+    - **Top Segunda Pele SkinUp** (`/products/top-segunda-pele-skin-up`): **R$ 118,93** (de R$ 169,90; kit "Compre 1" exibido a R$ 107,04 de R$ 152,91 na PDP) | `P (38-40)` a `G1 (46-48)` | 5 cores | **76,5% Poliamida e 23,5% Elastano**.
+    - **Sutiã Top Alça Fina Segunda Pele SkinUp** (`/products/top-alca-fina-segunda-pele-skinup`): **R$ 146,93** (de R$ 209,90) | `PP (34-36)` a `GG (44-46)` | Baunilha, Rose, Preto | Tecido **Fresh Tech** (toque geladinho, antiodor, duplo, sem aro, bojo removível leve, fecho 4 níveis, +200 lavagens).
+    - **Clássico Segunda Pele SkinUp** (`/products/classico-segunda-pele-skinup`): **R$ 146,23** (de R$ 208,90; compare-at original R$ 219,90) | `P (38-40)` a `G1 (46-48)` | Preto, Caramelo | **Poliamida e Elastano** (bojo fixo em espuma leve push-up sem aro, corte a laser, fecho 4 níveis, +200 lavagens).
+    - **Top Faixa Cotton Up** (`/products/top-faixa-cotton-up`): **R$ 93,03** (de R$ 132,90; também "Compre 2 leve 3") | `P (36-38)` a `G1 (50-52)` | Preto, Branco, Cinza | **Algodão premium com tratamento Polygiene (antibacteriano) e certificação OEKO-TEX**.
+    - **Top Triangular Cotton Up** (`/products/top-triangular-cotton-up`): **R$ 93,03** (de R$ 132,90; também "Compre 2 leve 3") | `P (36-38)` a `G1 (50-52)` | Branco, Preto, Cinza | **Algodão premium Polygiene + OEKO-TEX**.
+  - **Calcinhas (todas as modelagens públicas)**:
+    - **Calcinha Biquíni Segunda Pele SkinUp** (`/products/calcinha-biquini-segunda-pele-skin-up`): **R$ 34,93** (de R$ 49,90) | `P` a `G1` | 5 cores | **95% fibra de celulose regenerada (forro GraphCare com 23,7% grafeno) e 5% elastano**.
+    - **Calcinha Cós Alto Segunda Pele SkinUp** (`/products/calcinha-cos-alto-segunda-pele-skin-up`): **R$ 34,93** (de R$ 49,90) | `P` a `G1` | 5 cores | Mesma composição SkinUp / GraphCare.
+    - **Calcinha Fio Dental Segunda Pele SkinUp** (`/products/calcinha-fio-dental-segunda-pele-skinup`): **R$ 34,93** (de R$ 49,90) | `P` a `G1` | 5 cores | Mesma composição SkinUp / GraphCare.
+    - **Calcinha Fio Dental Cós Alto Segunda Pele SkinUp** (`/products/calcinha-fio-dental-cos-alto-segunda-pele-skinup`): **R$ 34,93** (de R$ 49,90) | `P` a `G1` | 5 cores | Mesma composição SkinUp / GraphCare.
+    - **Calcinha Biquíni Cotton Up** (`/products/calcinha-biquini-cotton-up`): **R$ 27,93** (de R$ 39,90) | `P` a `G1` | Branco, Preto, Cinza | Algodão premium Polygiene + OEKO-TEX.
+  - **Adesivos & Acessórios**:
+    - **Fita Up** (`/products/fita-up`): **R$ 81,83** (de R$ 116,90) | Larguras `P`, `M`, `G` | Bege, Marrom, Preto | **98,50% poliéster e 1,5% elastano**, adesivo acrílico à base de água hipoalergênico.
+    - **Sutiã de Silicone Invisível** (`/products/sutia-de-silicone-invisivel`): **R$ 104,93** (de R$ 149,90) | `P (38/40)`, `M (42/44)`, `G (44/48)` | Silicone hipoalergênico reutilizável (adesivo, efeito push-up).
+    - **Protetor de Silicone Ultrafino** (`/products/protetor-de-silicone-ultrafino`): **R$ 41,93** (de R$ 59,90) | `P (8 cm)`, `M (10 cm)`, `G (12 cm)` | Creme, Caramelo, Avelã | Silicone ultrafino reutilizável hipoalergênico.
+    - **Case Protetor de Silicone**: **R$ 34,93** (de R$ 49,90).
+    - **Fitinha Dupla-Face**: **R$ 22,34** (de R$ 31,92; 18 tiras; também 36/72 tiras).
+    - **10 Protetores de Seios** (descartáveis): **R$ 20,93** (de R$ 29,90) | **61,70% poliéster e 38% polipropileno**.
+    - **Extensor de Sutiã**: **R$ 20,93** (de R$ 29,90) | **Saquinho de lavagem Comfort**: **R$ 20,93** (de R$ 29,90) | **Botão Mágico**: **R$ 16,74** (de R$ 23,92) | **Clipe Ajustador de Sutiã**: **R$ 11,14** (de R$ 15,92).
+  - **Principais Kits / Conjuntos (`/collections/conjuntos`) vs. Soma de Avulsos**:
+    - **Kit Comfort Up / Slim / Line + Calcinha Segunda Pele**: Card exibe **R$ 146,93** (de R$ 209,90; compare-at cheio R$ 259,80 ou R$ 239,80). **Descoberta importante no carrinho/checkout (`step_75` / `step_80`)**: ao clicar em `"Comprar conjunto"`, o kit se desmembra nas 2 peças avulsas com 30% OFF cada (**R$ 132,93 + R$ 34,93 = R$ 167,86**, exatamente igual à soma dos dois avulsos em Black Friday, contra R$ 239,80 normal / R$ 259,80 riscado).
+    - **Kit Top + Calcinha (Biquíni ou Cós Alto) Segunda Pele**: Card exibe **R$ 139,93** (de R$ 199,90; soma avulsos na BF = `118,93 + 34,93 = R$ 153,86`; preço regular avulsos = `169,90 + 49,90 = R$ 219,80`).
+    - **Kit Top (Faixa ou Triangular) + Calcinha Biquíni Cotton Up**: **R$ 108,86** (de R$ 155,52; soma avulsos na BF = `93,03 + 27,93 = R$ 120,96`, economia extra de ~10% sobre os avulsos!).
+
+---
+
+### 3. Testes Ao Vivo no Carrinho e Checkout (`MAUAD`)
+
+- **Comportamento de entrada no carrinho (`Comprar agora` vs. `Adicionar`)**:
+  - Nas PDPs de sutiãs/tops, existe apenas o botão **`"Comprar agora"`** (que vem com `"Compre 2"` pré-selecionado por padrão!) e **não** vai direto ao checkout: abre o **cart drawer lateral**. Nas grades de coleção há o botão `"Adicionar"`.
+  - O bug de `23/11` não ocorreu em `28/11`: a escada da Black Week (`30%` / `35%` / `40% OFF`) dispara automaticamente no cart drawer e no checkout após ~1–2 segundos de atualização de script/desconto. (Atenção: nos primeiros ~500ms após adicionar, o drawer mostra brevemente `R$ 189,90` antes de aplicar `-R$ 56,97` para `R$ 132,93`.)
+- **Teste A (1 item — `Sutiã Comfort Up`, Rose/M)**:
+  - **Subtotal tabela / riscado**: R$ 189,90 (cart drawer exibe compare-at R$ 199,90)
+  - **Desconto automático Black Week (30% OFF)**: `-R$ 56,97` → **Subtotal antes de `MAUAD` = R$ 132,93**
+  - **Aplicando `MAUAD` manualmente**: **`-R$ 13,29`** (**exatos 10,00% acumulados sobre os R$ 132,93**!) → **Total = R$ 119,64** (`ECONOMIA TOTAL R$ 70,26` / ~37% sobre R$ 189,90).
+  - **Cotação de frete nos 2 CEPs públicos (etapa Informações do checkout, antes e depois de `MAUAD`)**:
+    - **`01310-100` (Av. Paulista, Bela Vista, São Paulo - SP)**: **Frete Grátis** tanto antes (`R$ 132,93`) quanto depois de `MAUAD` (`R$ 119,64`).
+    - **`40020-000` (Rua Chile, Centro, Salvador - BA)**: **Frete Grátis** tanto antes (`R$ 132,93`) quanto depois de `MAUAD` (`R$ 119,64`). *(Nota técnica: o CEP `40020-000` mostrou aviso de autocomplete `"Não encontramos o CEP 40020-000 na base dos Correios"`, mas o cálculo de frete do checkout exibiu **Frete Grátis** normalmente.)*
+- **Teste B (Kit + Limiar do Brinde de R$ 249,90)**:
+  - **Kit + `MAUAD`**: Testamos `Kit Comfort Up e Calcinha Biquíni Segunda Pele`. Antes de `MAUAD`: **R$ 167,86** (`R$ 132,93 + R$ 34,93` com `BLACK WEEK 30% OFF`). Com **`MAUAD`**: aplicou **`-R$ 16,78`** (**10% acumulativo sobre o conjunto!**), caindo para **Total = R$ 151,08** (`ECONOMIA TOTAL R$ 88,72`). **Não** houve bloqueio pela regra do maior desconto — confirma a exceção oficial das regras para cupons de influenciadoras.
+  - **Limiar do Brinde (`R$ 249,90`) — antes vs. depois de `MAUAD`**:
+    - Com **2 × `Sutiã Comfort Up`** = **R$ 265,86** (`> R$ 249,90`): abriu o modal **`"Presente desbloqueado: Você ganhou um Protetor de Silicone de presente!"`** e o `Protetor de Silicone Ultrafino GRÁTIS` (valor R$ 69,90) entrou no carrinho.
+    - Ao aplicar **`MAUAD`** nesse mesmo carrinho (`-R$ 26,58`): o total líquido caiu para **R$ 239,28** (`< R$ 249,90`) e **o brinde foi removido automaticamente** do carrinho! Confirmado empiricamente: **o mínimo de R$ 249,90 para o brinde conta APÓS o cupom `MAUAD`**.
+- **Screenshots gerados (sem nenhum dado pessoal)**:
+
+---
+
+### 4. Reclame Aqui (`https://www.reclameaqui.com.br/empresa/toda-up/`)
+
+- **Status da empresa**: **Empresa Verificada** | **13º lugar** no ranking *Melhor empresa* da categoria *Moda - Roupas íntimas, Pijamas e Meias* | CNPJ `40.159.443/0001-44` | Há 5 anos no Reclame Aqui.
+- **Métricas por período**:
+  - **Últimos 6 meses (`01/05/2026 até 31/10/2026`)**:
+    - Reputação: **Ótima** (Nota média: **8,2 / 10**) *(caiu temporariamente de RA1000 para Ótima no recorte de 6 meses)*
+    - Reclamações recebidas: **383**
+    - Respondidas: **100%** (0 aguardando resposta; tempo médio de resposta: **1 dia e 7 horas**)
+    - Índice de solução: **89,1%**
+    - Voltariam a fazer negócio: **70,3%**
+    - Avaliadas: **229** | Nota do consumidor: **7,0**
+  - **Últimos 12 meses (`01/11/2025 até 31/10/2026`)**:
+    - Reputação: **RA1000** (Nota média: **8,3 / 10**)
+    - 950 reclamações | 100% respondidas | 91,1% resolvidas | 72,5% voltariam a fazer negócio | 539 avaliadas | Nota do consumidor: **7,11** | Tempo médio: **1 dia e 3 horas**.
+  - **Geral (`29/11/2023 até 28/11/2026`)**:
+    - Reputação: **RA1000** (Nota média: **8,5 / 10**)
+    - 1.472 reclamações | 99,5% respondidas (3 aguardando) | 91,5% resolvidas | 74,9% voltariam a fazer negócio | 837 avaliadas | Nota do consumidor: **7,45** | Tempo médio: **5 dias e 21 horas**.
+  - *(Histórico anual: 2025 foi RA1000 com 8,7/10; 2024 foi RA1000 com 8,6/10.)*
+- **Principais problemas comentados (últimos 3 anos — aba Geral)**:
+  1. **Atraso na entrega**: **282 reclamações (19,14%)**
+  2. **Qualidade do produto**: **221 reclamações** *(ex.: reclamações recentes sobre perda de aderência/cola em sutiã autocolante e dificuldade de uso/aderência da Fita Up comprada em varejo)*
+  3. **Produto não recebido**: **216 reclamações** *(incluindo divergência de itens enviados em kits/promos e rastreio constando como entregue)*
+  4. **Troca / Devolução de produto**: **158 reclamações**
+  5. **Estorno do valor pago**: **124 reclamações**
+  6. Outros: *Propaganda enganosa* (104), *Má qualidade* (61), *Produto errado* (23), *Mau atendimento no SAC* (20), *Não consigo cancelar* (15).
+
+================================================================================
+PARTE 2 — GOOGLE SEARCH CONSOLE (sc-domain:emcasacomcecilia.com) E BING WEBMASTER TOOLS
+================================================================================
+
+---
+
+### 1. Google Search Console (`https://search.google.com`, property `sc-domain:emcasacomcecilia.com`)
+
+#### A) 28-Day Window (`2026-10-30` to `2026-11-26`, Web Search)
+Page regex filter: `toda-up|fita-up|skinup|sutia-de-silicone-invisivel|protetor-de-silicone-mamilo|sutia-para-decote-profundo`
+
+- **Summary Card Totals**:
+  - Total clicks: **26**
+  - Total impressions: **5.413**
+  - Average CTR: **0,5%**
+  - Average position: **7,5**
+  - *(Site-wide 28-day baseline observed prior to filtering: 3.236 clicks, 472.516 impressions, 0,7% CTR, 7,2 avg position)*
+
+- **All 25 URL Rows (Pages Table — 1–25 of 25)**:
+  - Sum across all 25 rows: **26 clicks** and **5.413 impressions** (exact match with summary card; **0** multi-URL SERP impression delta).
+  1. `https://emcasacomcecilia.com/reviews/protetor-de-silicone-mamilo-como-usar` — 4 clicks | 119 impr | 3,4% CTR | pos 6,1
+  2. `https://emcasacomcecilia.com/reviews/fita-up-cuidados-cola-pele-agua` — 3 clicks | 174 impr | 1,7% CTR | pos 5,0
+  3. `https://emcasacomcecilia.com/reviews/fita-up-como-usar` — 2 clicks | 364 impr | 0,5% CTR | pos 8,1
+  4. `https://emcasacomcecilia.com/reviews/tamanho-toda-up-como-escolher` — 2 clicks | 194 impr | 1% CTR | pos 6,4
+  5. `https://emcasacomcecilia.com/reviews/fita-up-ou-trifil-up` — 2 clicks | 189 impr | 1,1% CTR | pos 7,4
+  6. `https://emcasacomcecilia.com/reviews/toda-up-e-boa` — 2 clicks | 171 impr | 1,2% CTR | pos 7,9
+  7. `https://emcasacomcecilia.com/reviews/sutia-toda-up-qual-escolher` — 2 clicks | 153 impr | 1,3% CTR | pos 7,5
+  8. `https://emcasacomcecilia.com/reviews/toda-up-ou-hope-sutia-adesivo` — 2 clicks | 87 impr | 2,3% CTR | pos 6,5
+  9. `https://emcasacomcecilia.com/reviews/cupom-toda-up-primeira-compra` — 1 click | 849 impr | 0,1% CTR | pos 6,8
+  10. `https://emcasacomcecilia.com/reviews/cupom-toda-up-como-usar` — 1 click | 521 impr | 0,2% CTR | pos 8,0
+  11. `https://emcasacomcecilia.com/reviews/black-friday-toda-up` — 1 click | 129 impr | 0,8% CTR | pos 6,5
+  12. `https://emcasacomcecilia.com/reviews/fita-up-ou-blumi-ou-lib` — 1 click | 119 impr | 0,8% CTR | pos 7,5
+  13. `https://emcasacomcecilia.com/reviews/toda-up-ou-lupo-sutia-adesivo` — 1 click | 89 impr | 1,1% CTR | pos 8,4
+  14. `https://emcasacomcecilia.com/reviews/toda-up-ou-intimissimi` — 1 click | 59 impr | 1,7% CTR | pos 9,2
+  15. `https://emcasacomcecilia.com/reviews/skinup-marca-na-roupa` — 1 click | 19 impr | 5,3% CTR | pos 8,4
+  16. `https://emcasacomcecilia.com/cupons/toda-up` — 0 clicks | 818 impr | 0% CTR | pos 6,8
+  17. `https://emcasacomcecilia.com/reviews/toda-up-reclame-aqui-nota-reputacao` — 0 clicks | 600 impr | 0% CTR | pos 9,5
+  18. `https://emcasacomcecilia.com/reviews/toda-up-e-confiavel` — 0 clicks | 257 impr | 0% CTR | pos 6,9
+  19. `https://emcasacomcecilia.com/reviews/fita-up-onde-comprar-original` — 0 clicks | 256 impr | 0% CTR | pos 8,0
+  20. `https://emcasacomcecilia.com/reviews/sutia-de-silicone-invisivel-como-usar` — 0 clicks | 146 impr | 0% CTR | pos 8,1
+  21. `https://emcasacomcecilia.com/reviews/skinup-ou-cotton-up-toda-up` — 0 clicks | 40 impr | 0% CTR | pos 8,7
+  22. `https://emcasacomcecilia.com/reviews/toda-up-ou-zee-rucci` — 0 clicks | 35 impr | 0% CTR | pos 7,6
+  23. `https://emcasacomcecilia.com/reviews/sutia-para-decote-profundo-costas-abertas` — 0 clicks | 10 impr | 0% CTR | pos 9,1
+  24. `https://emcasacomcecilia.com/reviews/loja/toda-up` — 0 clicks | 9 impr | 0% CTR | pos 7,3
+  25. `https://emcasacomcecilia.com/reviews/kit-toda-up-quando-compensa` — 0 clicks | 6 impr | 0% CTR | pos 6,0
+
+- **Top 60 Queries (of 117 visible queries on the same Page filter + 28-day period)**:
+  1. `cupom toda up` — 1 | 595 | 0,2% | 7,4
+  2. `fita up como usar tomara que caia` — 1 | 143 | 0,7% | 8,1
+  3. `todaup é confiável` — 0 | 195 | 0% | 9,5
+  4. `toda up cupom` — 0 | 172 | 0% | 8,1
+  5. `cupom de desconto toda up` — 0 | 155 | 0% | 7,1
+  6. `toda up é confiável` — 0 | 128 | 0% | 10,2
+  7. `cupom desconto toda up` — 0 | 97 | 0% | 7,4
+  8. `cupom primeira compra toda up` — 0 | 72 | 0% | 5,8
+  9. `toda up cupom primeira compra` — 0 | 68 | 0% | 6,6
+  10. `cupom todaup` — 0 | 65 | 0% | 7,1
+  11. `toda up cupom de desconto` — 0 | 53 | 0% | 8,0
+  12. `sutiã toda up é bom` — 0 | 49 | 0% | 9,3
+  13. `site toda up é confiável` — 0 | 34 | 0% | 10,5
+  14. `cupom fita up` — 0 | 31 | 0% | 7,8
+  15. `codigo de desconto toda up` — 0 | 30 | 0% | 7,2
+  16. `loja toda up é confiável` — 0 | 28 | 0% | 10,7
+  17. `cupom toda up primeira compra` — 0 | 24 | 0% | 7,3
+  18. `onde comprar fita up loja física` — 0 | 23 | 0% | 7,8
+  19. `toda up primeira compra` — 0 | 21 | 0% | 6,8
+  20. `lib fita up` — 0 | 21 | 0% | 7,9
+  21. `primeira compra toda up` — 0 | 20 | 0% | 6,2
+  22. `40.159.443/0001-44` — 0 | 20 | 0% | 8,4
+  23. `fita up como usar` — 0 | 20 | 0% | 10,5
+  24. `fita up reclame aqui` — 0 | 18 | 0% | 12,2
+  25. `cupom desconto todaup` — 0 | 15 | 0% | 7,3
+  26. `cotton up` — 0 | 15 | 0% | 8,0
+  27. `como usar fita up com tomara que caia` — 0 | 15 | 0% | 8,1
+  28. `como usar sutiã de silicone` — 0 | 15 | 0% | 10,5
+  29. `codigo desconto toda up` — 0 | 13 | 0% | 7,7
+  30. `cupom de desconto fita up` — 0 | 12 | 0% | 8,8
+  31. `cupom desconto fita up` — 0 | 11 | 0% | 7,3
+  32. `como usar fita up` — 0 | 11 | 0% | 10,5
+  33. `como colocar fita up tomara que caia` — 0 | 10 | 0% | 8,2
+  34. `fita sustentação trifil` — 0 | 9 | 0% | 11,0
+  35. `toda up logo` — 0 | 8 | 0% | 1,0
+  36. `sutiã adesivo lupo resenha` — 0 | 8 | 0% | 6,6
+  37. `todaup.com é confiável` — 0 | 8 | 0% | 10,3
+  38. `logo toda up` — 0 | 7 | 0% | 1,0
+  39. `cupom primeira compra todaup` — 0 | 7 | 0% | 5,4
+  40. `cupom de desconto todaup` — 0 | 7 | 0% | 6,1
+  41. `comfort line toda up` — 0 | 6 | 0% | 8,8
+  42. `fita up cupom` — 0 | 6 | 0% | 10,7
+  43. `como colocar sutiã de silicone` — 0 | 5 | 0% | 8,8
+  44. `cupom zee rucci` — 0 | 5 | 0% | 9,6
+  45. `fita up tomara que caia` — 0 | 5 | 0% | 10,2
+  46. `cupom primeira compra fita up` — 0 | 4 | 0% | 10,3
+  47. `toda up tem loja fisica` — 0 | 4 | 0% | 10,3
+  48. `como colocar o sutiã de silicone` — 0 | 4 | 0% | 10,5
+  49. `sutiã que cola lupo` — 0 | 4 | 0% | 10,5
+  50. `toda up é confiavel` — 0 | 4 | 0% | 10,8
+  51. `sutiã fita up é bom` — 0 | 4 | 0% | 31,8
+  52. `como usar fita up com decote` — 0 | 3 | 0% | 3,3
+  53. `toda up reclame aqui` — 0 | 3 | 0% | 4,0
+  54. `fita up loja fisica` — 0 | 3 | 0% | 4,3
+  55. `toda up troca` — 0 | 3 | 0% | 4,3
+  56. `fita up drogasil` — 0 | 3 | 0% | 6,3
+  57. `toda up site` — 0 | 3 | 0% | 6,7
+  58. `toda up sutiã` — 0 | 3 | 0% | 9,0
+  59. `como usar a fita up` — 0 | 3 | 0% | 9,7
+  60. `fita up única testada e aprovada levanta seios loja oficial br alfa p regular bege` — 0 | 2 | 0% | 1,0
+
+- **Branded vs Non-Branded Split (same Page regex + 28-day period)**:
+  Query regex: `toda\s?up|fita\s?up|todaup|fitaup|skin\s?up|cotton\s?up|comfort\s?(up|line|slim)|mauad`
+  - **Branded (Corresponde à regex)**: **2 clicks**, **2,29 mil impressions** (GSC abbreviated card total), **0,1% CTR**, **8 avg position**.
+  - **Non-Branded (Não corresponde à regex)**: **0 clicks**, **107 impressions**, **0% CTR**, **9 avg position**.
+  - **Anonymized Queries Omitted**: When any query filter is applied, GSC excludes anonymized queries — **24 of 26 clicks** (92.3% of clicks) and roughly **~3.016 of 5.413 impressions** (55.7%) are omitted across both splits (`2 + 0 = 2` clicks vs `26` total; `~2.290 + 107 = ~2.397` impressions vs `5.413` total).
+
+---
+
+#### B) Two Closed Weeks Comparison (Page Regex Only, No Query Filter)
+- **Date Ranges**: **2026-11-20 to 2026-11-26** (*Últimos 7 dias*) vs **2026-11-13 to 2026-11-19** (*7 dias anteriores*)
+- **Summary Card Totals**:
+  - Clicks: **8** vs **7** (delta **+1**, +14.3%)
+  - Impressions: **2.114** vs **1.506** (delta **+608**, +40.4%)
+  - Average CTR: **0,4%** vs **0,5%** (delta **-0,1 p.p.**)
+  - Average Position: **7,5** vs **7,1** (delta **+0,4** worse)
+
+- **Top 20 URLs (of 25, Current 7d vs Previous 7d | Delta)**:
+  1. `cupom-toda-up-primeira-compra`: Clicks 1 vs 0 (+1) | Impr 587 vs 262 (+325) | CTR 0,2% vs 0% (+0,2%) | Pos 7,1 vs 6,1 (+1)
+  2. `tamanho-toda-up-como-escolher`: Clicks 1 vs 0 (+1) | Impr 112 vs 48 (+64) | CTR 0,9% vs 0% (+0,9%) | Pos 6,2 vs 6,9 (-0,7)
+  3. `toda-up-e-boa`: Clicks 1 vs 0 (+1) | Impr 102 vs 41 (+61) | CTR 1% vs 0% (+1%) | Pos 7,3 vs 9,1 (-1,8)
+  4. `fita-up-cuidados-cola-pele-agua`: Clicks 1 vs 2 (-1) | Impr 60 vs 74 (-14) | CTR 1,7% vs 2,7% (-1%) | Pos 5,4 vs 4,2 (+1,2)
+  5. `toda-up-ou-lupo-sutia-adesivo`: Clicks 1 vs 0 (+1) | Impr 53 vs 21 (+32) | CTR 1,9% vs 0% (+1,9%) | Pos 8,1 vs 9 (-0,9)
+  6. `protetor-de-silicone-mamilo-como-usar`: Clicks 1 vs 1 (0) | Impr 45 vs 33 (+12) | CTR 2,2% vs 3% (-0,8%) | Pos 6,4 vs 5,4 (+1)
+  7. `cupom-toda-up-como-usar`: Clicks 1 vs 0 (+1) | Impr 41 vs 48 (-7) | CTR 2,4% vs 0% (+2,4%) | Pos 7,4 vs 7,9 (-0,5)
+  8. `skinup-marca-na-roupa`: Clicks 1 vs 0 (+1) | Impr 13 vs 2 (+11) | CTR 7,7% vs 0% (+7,7%) | Pos 8,2 vs 10,5 (-2,3)
+  9. `cupons/toda-up`: Clicks 0 vs 0 (0) | Impr 239 vs 286 (-47) | CTR 0% vs 0% (0%) | Pos 7,2 vs 6,1 (+1,1)
+  10. `toda-up-reclame-aqui-nota-reputacao`: Clicks 0 vs 0 (0) | Impr 160 vs 115 (+45) | CTR 0% vs 0% (0%) | Pos 9,9 vs 10 (-0,2)
+  11. `fita-up-como-usar`: Clicks 0 vs 0 (0) | Impr 147 vs 95 (+52) | CTR 0% vs 0% (0%) | Pos 8,7 vs 8 (+0,7)
+  12. `sutia-de-silicone-invisivel-como-usar`: Clicks 0 vs 0 (0) | Impr 106 vs 40 (+66) | CTR 0% vs 0% (0%) | Pos 8,1 vs 7,9 (+0,3)
+  13. `toda-up-e-confiavel`: Clicks 0 vs 0 (0) | Impr 86 vs 72 (+14) | CTR 0% vs 0% (0%) | Pos 7 vs 6,9 (+0,1)
+  14. `sutia-toda-up-qual-escolher`: Clicks 0 vs 1 (-1) | Impr 79 vs 31 (+48) | CTR 0% vs 3,2% (-3,2%) | Pos 7,8 vs 7,9 (-0)
+  15. `fita-up-ou-trifil-up`: Clicks 0 vs 1 (-1) | Impr 77 vs 66 (+11) | CTR 0% vs 1,5% (-1,5%) | Pos 7,8 vs 6,9 (+0,9)
+  16. `fita-up-onde-comprar-original`: Clicks 0 vs 0 (0) | Impr 73 vs 106 (-33) | CTR 0% vs 0% (0%) | Pos 8 vs 8 (-0)
+  17. `fita-up-ou-blumi-ou-lib`: Clicks 0 vs 0 (0) | Impr 31 vs 49 (-18) | CTR 0% vs 0% (0%) | Pos 6,6 vs 7,6 (-1)
+  18. `black-friday-toda-up`: Clicks 0 vs 1 (-1) | Impr 28 vs 44 (-16) | CTR 0% vs 2,3% (-2,3%) | Pos 7,9 vs 7,5 (+0,4)
+  19. `toda-up-ou-intimissimi`: Clicks 0 vs 1 (-1) | Impr 22 vs 22 (0) | CTR 0% vs 4,5% (-4,5%) | Pos 9,6 vs 8,7 (+0,9)
+  20. `toda-up-ou-zee-rucci`: Clicks 0 vs 0 (0) | Impr 20 vs 6 (+14) | CTR 0% vs 0% (0%) | Pos 7,1 vs 9 (-1,9)
+
+- **Top 20 Queries (of 101, Current 7d vs Previous 7d | Delta)**:
+  1. `cupom toda up`: Clicks 1 vs 0 (+1) | Impr 218 vs 175 (+43) | CTR 0,5% vs 0% (+0,5%) | Pos 7,8 vs 6,8 (+1,1)
+  2. `toda up cupom`: Clicks 0 vs 0 (0) | Impr 68 vs 35 (+33) | CTR 0% vs 0% (0%) | Pos 8,3 vs 6,9 (+1,4)
+  3. `cupom de desconto toda up`: Clicks 0 vs 0 (0) | Impr 65 vs 42 (+23) | CTR 0% vs 0% (0%) | Pos 7,3 vs 6 (+1,3)
+  4. `fita up como usar tomara que caia`: Clicks 0 vs 0 (0) | Impr 50 vs 33 (+17) | CTR 0% vs 0% (0%) | Pos 8,3 vs 8,6 (-0,3)
+  5. `toda up é confiável`: Clicks 0 vs 0 (0) | Impr 43 vs 22 (+21) | CTR 0% vs 0% (0%) | Pos 10,8 vs 10 (+0,8)
+  6. `todaup é confiável`: Clicks 0 vs 0 (0) | Impr 40 vs 34 (+6) | CTR 0% vs 0% (0%) | Pos 9,9 vs 10,2 (-0,3)
+  7. `toda up cupom primeira compra`: Clicks 0 vs 0 (0) | Impr 39 vs 26 (+13) | CTR 0% vs 0% (0%) | Pos 6,5 vs 6,4 (+0,1)
+  8. `cupom todaup`: Clicks 0 vs 0 (0) | Impr 37 vs 17 (+20) | CTR 0% vs 0% (0%) | Pos 6,9 vs 6,6 (+0,3)
+  9. `cupom desconto toda up`: Clicks 0 vs 0 (0) | Impr 37 vs 25 (+12) | CTR 0% vs 0% (0%) | Pos 7,6 vs 6,1 (+1,4)
+  10. `cupom primeira compra toda up`: Clicks 0 vs 0 (0) | Impr 36 vs 27 (+9) | CTR 0% vs 0% (0%) | Pos 5,9 vs 4,3 (+1,6)
+  11. `sutiã toda up é bom`: Clicks 0 vs 0 (0) | Impr 34 vs 12 (+22) | CTR 0% vs 0% (0%) | Pos 9,4 vs 9,3 (+0,1)
+  12. `toda up cupom de desconto`: Clicks 0 vs 0 (0) | Impr 21 vs 9 (+12) | CTR 0% vs 0% (0%) | Pos 8,8 vs 5,9 (+2,9)
+  13. `fita up como usar`: Clicks 0 vs 0 (0) | Impr 17 vs 2 (+15) | CTR 0% vs 0% (0%) | Pos 10,5 vs 11 (-0,5)
+  14. `cupom toda up primeira compra`: Clicks 0 vs 0 (0) | Impr 13 vs 2 (+11) | CTR 0% vs 0% (0%) | Pos 5,7 vs 4 (+1,7)
+  15. `toda up primeira compra`: Clicks 0 vs 0 (0) | Impr 13 vs 7 (+6) | CTR 0% vs 0% (0%) | Pos 7,2 vs 6 (+1,2)
+  16. `como usar sutiã de silicone`: Clicks 0 vs 0 (0) | Impr 13 vs 2 (+11) | CTR 0% vs 0% (0%) | Pos 10,6 vs 10 (+0,6)
+  17. `codigo de desconto toda up`: Clicks 0 vs 0 (0) | Impr 12 vs 13 (-1) | CTR 0% vs 0% (0%) | Pos 8,3 vs 6,3 (+2)
+  18. `como usar fita up`: Clicks 0 vs 0 (0) | Impr 11 vs 0 (+11) | CTR 0% vs 0% (0%) | Pos 10,5 vs 0 (+10,5)
+  19. `site toda up é confiável`: Clicks 0 vs 0 (0) | Impr 10 vs 11 (-1) | CTR 0% vs 0% (0%) | Pos 10,3 vs 10,1 (+0,2)
+  20. `primeira compra toda up`: Clicks 0 vs 0 (0) | Impr 9 vs 10 (-1) | CTR 0% vs 0% (0%) | Pos 6,9 vs 5,5 (+1,4)
+
+---
+
+#### C) Multi-Store URLs & Coupon Cannibalization Check (28 Days)
+- **Multi-Store URLs** (`alternativas-a-donna-carioca|calcinha-para-academia`):
+  - Summary: **0 clicks**, **158 impressions**, **0% CTR**, **4,6 avg position**.
+  - Pages breakdown (2 of 2):
+    - `https://emcasacomcecilia.com/reviews/calcinha-para-academia`: 0 clicks | 103 impr | 0% CTR | pos 4,3
+    - `https://emcasacomcecilia.com/reviews/alternativas-a-donna-carioca`: 0 clicks | 55 impr | 0% CTR | pos 5,1
+  - Top Queries (1–10 of 12):
+    - `calcinha para academia`: 0 | 23 | 0% | 2,0
+    - `calcinha academia`: 0 | 10 | 0% | 2,7
+    - `calcinha de academia`: 0 | 4 | 0% | 1,0
+    - `donna carioca tem loja fisica`: 0 | 4 | 0% | 5,0
+    - `insider academia`: 0 | 4 | 0% | 10,0
+    - `calcinha para malhar`: 0 | 3 | 0% | 1,0
+    - `calcinha pra academia`: 0 | 3 | 0% | 1,0
+    - `calcinha para usar na academia`: 0 | 2 | 0% | 1,0
+    - `calcinhas para academia`: 0 | 2 | 0% | 1,0
+    - `calcinha pra malhar`: 0 | 1 | 0% | 1,0
+
+- **Site-Wide Coupon Cannibalization** (Query regex `cupom\s+(toda\s?up|fita\s?up)|(toda\s?up|fita\s?up)\s+cupom`, no Page filter, 28 days):
+  - Summary: **1 click**, **957 impressions**, **0,1% CTR**, **7,4 avg position** (10 matching queries):
+    1. `cupom toda up` — 1 | 539 | 0,2% | 7,2
+    2. `toda up cupom` — 0 | 170 | 0% | 8,0
+    3. `toda up cupom primeira compra` — 0 | 66 | 0% | 6,6
+    4. `cupom todaup` — 0 | 65 | 0% | 7,1
+    5. `toda up cupom de desconto` — 0 | 53 | 0% | 8,0
+    6. `cupom fita up` — 0 | 31 | 0% | 7,8
+    7. `cupom toda up primeira compra` — 0 | 24 | 0% | 7,3
+    8. `fita up cupom` — 0 | 6 | 0% | 10,7
+    9. `todaup cupom` — 0 | 2 | 0% | 9,0
+    10. `fita up cupom de desconto` — 0 | 1 | 0% | 11,0
+  - **Drilldown — `cupom toda up` (1 click, 539 impr, 0,2% CTR, pos 7,2) → Pages**:
+    - `https://emcasacomcecilia.com/reviews/cupom-toda-up-primeira-compra`: **1 click | 232 impr | 0,4% CTR | pos 7,7**
+    - `https://emcasacomcecilia.com/cupons/toda-up`: **0 clicks | 243 impr | 0% CTR | pos 6,6**
+    - `https://emcasacomcecilia.com/reviews/cupom-toda-up-como-usar`: **0 clicks | 120 impr | 0% CTR | pos 8,6**
+    - *(Note: `black-friday-toda-up` received 0 impressions for `cupom toda up`; severe 3-way split between `/cupons/toda-up`, `cupom-toda-up-primeira-compra`, and `cupom-toda-up-como-usar` — row impression sum = 595 vs 539 query total due to multi-URL SERP overlap).*
+  - **Drilldown — `cupom fita up` (0 clicks, 31 impr, 0% CTR, pos 7,8) → Pages**:
+    - `https://emcasacomcecilia.com/reviews/cupom-toda-up-como-usar`: **0 clicks | 23 impr | 0% CTR | pos 7,0**
+    - `https://emcasacomcecilia.com/reviews/fita-up-onde-comprar-original`: **0 clicks | 6 impr | 0% CTR | pos 10,0**
+    - `https://emcasacomcecilia.com/reviews/toda-up-ou-intimissimi`: **0 clicks | 2 impr | 0% CTR | pos 10,5**
+
+---
+
+#### D) GSC URL Inspection (`Último rastreamento` vs `updatedAt: 2026-11-23 / 24`)
+All 4 URLs returned **O URL está no Google · A página está indexada**, crawled by **Googlebot Smartphone**, with Google-selected canonical = **URL inspecionado**:
+1. `https://emcasacomcecilia.com/cupons/toda-up`:
+   - `Último rastreamento`: **26 de nov. de 2026, 13:46:49** (post-2026-11-23/24 update)
+2. `https://emcasacomcecilia.com/reviews/black-friday-toda-up`:
+   - `Último rastreamento`: **27 de nov. de 2026, 14:57:00** (post-2026-11-23/24 update)
+3. `https://emcasacomcecilia.com/reviews/toda-up-e-boa`:
+   - `Último rastreamento`: **25 de nov. de 2026, 06:51:35** (post-2026-11-23/24 update)
+4. `https://emcasacomcecilia.com/reviews/fita-up-como-usar`:
+   - `Último rastreamento`: **28 de nov. de 2026, 02:20:30** (post-2026-11-23/24 update)
+
+---
+
+### 2. Bing Webmaster Tools (`https://www.bing.com`, site `https://emcasacomcecilia.com/`)
+
+#### A) Search Performance (Last 30 Days: `2026-10-29` to `2026-11-27`)
+- **Site-wide 30D baseline**: **148 clicks**, **6.8K impressions**, **2.17% Avg. CTR** (exported CSVs: 629 keywords, 197 pages).
+- **Matching Pages** (filtered for `toda-up`, `fita-up`, `skinup`, `silicone`, `mamilo`, `decote`):
+  1. `https://emcasacomcecilia.com/reviews/sutia-toda-up-qual-escolher` — **1 click** | **2 impr** | **50% CTR** | **3.5 avg pos**
+  2. `https://emcasacomcecilia.com/reviews/sutia-para-decote-profundo-costas-abertas` — **0 clicks** | **2 impr** | **0% CTR** | **3 avg pos**
+  3. `https://emcasacomcecilia.com/reviews/black-friday-toda-up` — **0 clicks** | **1 impr** | **0% CTR** | **5 avg pos**
+  4. `https://emcasacomcecilia.com/reviews/toda-up-ou-intimissimi` — **0 clicks** | **1 impr** | **0% CTR** | **10 avg pos**
+- **Matching Keywords** (filtered for `toda up`, `fita up`, `skinup`, `silicone`, `decote`, `topa up`):
+  1. `toda up reclame aqui` — **0 clicks** | **4 impr** | **0% CTR** | **5.75 avg pos**
+  2. `toda up` — **0 clicks** | **2 impr** | **0% CTR** | **7.5 avg pos**
+  3. `cupom primeira compra toda up` — **1 click** | **2 impr** | **50% CTR** | **5 avg pos**
+  4. `sutiã comfort da topa up` *(typo)* — **1 click** | **1 impr** | **100% CTR** | **3 avg pos**
+  5. `o que usar com um decote mais forte` — **0 clicks** | **1 impr** | **0% CTR** | **2 avg pos**
+
+#### B) AI Performance / Copilot Citations (Last 30 Days: `2026-10-29` to `2026-11-27`)
+- **Site-wide 30D baseline** (Microsoft Copilots and Partners): **4.6K Total Citations**, **23 Avg. Cited Pages** (58 grounding queries, 152 cited pages exported).
+- **Toda Up / Fita Up / Silicone / Mamilo / Decote Matches**:
+  - **Cited Pages**: **1 matching URL** — `https://emcasacomcecilia.com/reviews/sutia-toda-up-qual-escolher` with **6 citations**.
+  - **Grounding Queries**: **0 matching queries** among the 58 reported grounding queries.
+
+#### C) Bing URL Inspection
+1. `https://emcasacomcecilia.com/cupons/toda-up`:
+   - Status: **Indexed successfully · URL can appear on Bing**
+   - Discovered on: **26 Oct 2026** | Last crawl attempted: **02 Nov 2026 at 17:03**
+   - Crawl/Fetch/Indexing allowed: **Yes / Successful / Yes** (1 SEO/GEO notice: missing alt attribute on 21 images)
+2. `https://emcasacomcecilia.com/reviews/black-friday-toda-up`:
+   - Status: **Indexed successfully · URL can appear on Bing**
+   - Discovered on: **26 Oct 2026** | Last crawl attempted: **26 Nov 2026 at 13:03**
+   - Crawl/Fetch/Indexing allowed: **Yes / Successful / Yes** (1 SEO/GEO notice: missing alt attribute on 8 images)
+
+================================================================================
+PARTE 3 — GOOGLE AUTOCOMPLETE (4 BATERIAS), GOOGLE TRENDS (ÂNCORA FIXA toda up), SERP E META ADS
+================================================================================
+
+---
+
+## 1. Google Autocomplete (`google.com`, `hl=pt-BR`, `gl=BR`) — 4 Baterias (37 seeds)
+
+### Bateria 1 — Identidade e Cupom
+- **`toda up `**: `toda up reclame aqui`, `toda up cupom`, `toda up loja`, `toda up é confiável`, `toda up site`, `toda up cupom primeira compra`, `toda up sutiã`, `toda up loja fisica`, `toda up mercado livre`, `toda up protetor de silicone`
+- **`toda up é `**: `toda up é confiável`, `toda up é bom`, `sutiã toda up é bom`, `toda up é fita up`, `toda upa é publica`, `to upando`, `toda upa é 24 horas`, `to up`, `tô up` *(contaminação por "toda upa" a partir da 5ª posição)*
+- **`cupom toda up `**: `cupom top up primeira compra`, `cupom 30 toda up`, `cupom toda hora`, `cupom toda vez`, `cupom toda frida`, `cupom toda moda`, `cupom toda frida primeira compra`
+- **`fita up `**: `fita up como usar`, `fita up como usar tomara que caia`, `fita up comprar`, `fita up sutiã`, `fita up original`, `fita up tomara que caia`, `fita up protetor de mamilo`, `fita up site`, `fita up araujo`, `fita up reclame aqui`
+- **`fita up é `**: `fita up é confiável`, `fita up é bom`, `fita up é boa`, `fita up é reutilizável`, `fita up é seguro`, `fita.up é de onde`, `fita up é um banco`, `fita up é golpe`, `sutiã fita up é bom`, `site fita up é confiável`
+- **`cupom fita up `**: `cupom fita up primeira compra`, `cupom fita up 30`, `cupom fita up`, `cupom fita up mercado livre`, `cupom fita up shopee`, `cupom desconto fita up`, `cupom joana costa fita up`, `cupom de desconto fita up primeira compra`
+
+### Bateria 2 — Intenção Funcional / Problema
+- **`fita up como `**: `fita up como usar`, `fita up como usar tomara que caia`, `fita up como colocar`, `fita up como lavar`, `fita up como tirar`, `fita up como funciona`, `fita up como escolher tamanho`, `fita up sutiã como usar`, `fita push up como usar`, `fita up gota como usar`
+- **`fita up para que `**: `fita up para que serve`, `fita up para tomara que caia`, `fita up o que é`, `como usar fita up para tomara que caia`, `como colocar fita up para tomara que caia`, `fita up para roupa`, `fita up qual o melhor`
+- **`fita up funciona`**: `fita up funciona`, `fita up funciona reclame aqui`, `fita boob up funciona`, `fita up nao funciona`, `fita up funciona mesmo`, `fita up funciona resenha`, `fita up vale a pena`
+- **`fita para decote `**: `fita para decote dupla face`, `fita para decote`, `fita para decote profundo`, `fita para decote hope`, `fita para decote that girl`, `fita para decote roupa`, `fita para decote de vestido`, `fita para decote lupo`, `fita para decote drogasil`, `fita adesiva para decote` *(Fita Up não aparece no autocomplete genérico de `fita para decote`)*
+- **`sutia adesivo `**: `sutiã adesivo hope`, `sutiã adesivo lupo`, `sutiã adesivo ricca`, `sutiã adesivo silicone`, `sutiã adesivo zee rucci`, `sutiã adesivo preço`, `sutiã adesivo aderente`
+- **`sutia invisivel `**: `sutiã invisivel hope`, `sutiã invisivel`, `sutiã invisível lupo`, `sutiã invisível fita up`, `sutiã invisível silicone`, `sutiã invisível trifil`, `sutiã invisivel plus size`, `sutiã invisível adesivo`, `sutiã invisível push up`, `sutiã invisivel tomara que caia` *(Fita Up aparece em 4º!)*
+- **`protetor de mamilo `**: `protetor de mamilo de silicone`, `protetor de mamilo amamentação`, `protetor de mamilo adesivo`, `protetor de mamilo de silicone 10 cm`, `protetor de mamilo de silicone 12 cm`, `protetor de mamilo fita up`, `protetor de mamilo mam tamanho 1`, `protetor de mamilo mam`, `protetor de mamilo que nao marca na roupa`, `protetor de mamilo masculino` *(Fita Up aparece em 6º!)*
+- **`sutia sem costura `**: `sutiã sem costura com bojo`, `sutiã sem costura`, `sutiã sem costura lupo`, `sutiã sem costura hope`, `sutiã sem costura plus size`, `sutiã sem costura na shopee`, `sutiã sem costura trifil`, `sutiã sem costura sustentação`, `sutiã sem costura zee rucci`, `sutiã sem costura tomara que caia`
+- **`calcinha sem costura `**: `[]` *(API `/complete/s` retornou HTTP 200 vazio — supressão/filtro de sugestão para a palavra-raiz)*
+- **`calcinha corte a laser `**: `[]` *(API `/complete/s` retornou HTTP 200 vazio — mesmo comportamento)*
+
+### Bateria 3 — Produto a Produto e Linhas da Marca
+- **`sutia toda up `**: `[]` *(vazio direto em `/complete/s`, apesar de aparecer invertido como `toda up sutiã` na Bateria 1)*
+- **`comfort up `**: `comfort up sutiã` (1º remete ao sutiã!), seguido de colisão homônima com cadeirinha infantil Kinderkraft (`comfort up 2 plus i-size`, `comfort up`, `comfort up i size`, `comfort up i size kinderkraft`, `comfort up kinderkraft`, `comfort up 2 kinderkraft`, `comfort up kindersitz`, `comfort up 15 14 b pm`, `comfort up 2 plus`)
+- **`skinup `**: 100% dominado por homônimos (`skinup analisador de pele`, `skinup app`, `skinup fruit` Mamoncillo, `skinup pro`, `skinup chile`, `skinup funciona`, `skinup aesthetics`, `skinup pro reseñas`, `skinup tucuman`, `skinup lab`)
+- **`cotton up `**: 100% dominado por homônimos em inglês/varejo (`cotton up clothing`, `cotton up store`, `cotton up close`, `cotton up to`, `cotton up dubai`, `cotton up meaning`, `cotton up uae`, `cotton up kids`, `cotton up down shirt for women`, `cotton zip up hoodie`)
+- **`calcinha toda up `**: `[]` *(vazio em `/complete/s`)*
+- **`kit toda up `**: fallback de cauda em `up` (`up para carro`, `up tem starlink`, `up starlink`)
+- **`short toda up `**: fallback de cauda em `up` (`up altas aventuras`, `up para carro`, `up`, `up tradução`, `up baby`, `up meaning`, `up training`, `up academia`, `up line`, `up shaper`)
+- **`body toda up `**: fallback de cauda em `up` (`up altas aventuras`, `up para carro`, `up`, `up tradução`, `up baby`, `up day`, `up traduçao`, `up traducao`, `up baby tamanho 1`, `up shaper`)
+- **`regata toda up `**: fallback de cauda em `up` (`up altas aventuras`, `up tsi`, `up`, `up baby`)
+
+### Bateria 4 — Duelos `ou` e Concorrentes
+- **`toda up ou `**: `[]`
+- **`fita up ou `**: `fita up ou lib`, `fita up ou nada`, `fita up onde achar`, `fita up onde vende`, `fita up o que é`, `fita up onde comprar`
+- **`sutia toda up ou `**: `[]`
+- **`calcinha sem costura lupo ou `**: `[]`
+- **`fita up ou boob tape`**: `[]`
+- **`toda up ou hope` / `liz` / `lupo` / `loungerie` / `intimissimi` / `marcyn` / `insider`**: Nenhuma sugestão comparativa direta `toda up ou <marca>` — todas caíram em fallback de cauda sobre a marca concorrente (`loungerie qual o melhor`, `lupo qual o melhor`, `intimissimi qual o melhor`, `insider qual o melhor`, `lizze extreme`/`lizard`, `marcynho sensação`, `hope for`/`hope ur`).
+
+---
+
+## 2. Google Trends (`trends.google.com.br`, `geo=BR`, Web Search, `2026-08-29` a `2026-11-29` — 93 dias)
+
+**Âncora fixa selecionada**: **`toda up`** (empatada com `fita up` no Grupo 1, porém mais limpa como marca principal atual; `toda up` apresentou média de `19,65` vs `19,51` de `fita up` nos 90 dias). Todos os valores abaixo foram calculados exatamente sobre os CSVs diários (`multiTimeline.csv`) baixados diretamente do Google Trends:
+
+### Grupo 1 — Marca e Core Adesivos (`toda up`, `fita up`, `sutia adesivo`, `sutia invisivel`, `protetor de mamilo`)
+| Termo | Média exata (90d) | Barra Média UI | Pico (90d) | Data do Pico |
+|---|---:|---:|---:|---|
+| **`toda up` (Âncora)** | **19,65** | 20 | **87** | 2026-11-27 (Black Friday) |
+| **`fita up`** | **19,51** | 20 | **100** | 2026-11-07 (BF pico 61 em 28/11) |
+| **`protetor de mamilo`** | **3,02** | 3 | **44** | 2026-10-08 |
+| **`sutia adesivo`** | **1,35** | 1 | **13** | 2026-11-28 |
+| **`sutia invisivel`** | **1,17** | 1 | **50** | 2026-10-28 |
+
+### Grupo 2 — Categorias Sem Costura (`toda up` + 4 categorias)
+| Termo | Média exata (90d) | Barra Média UI | Pico (90d) | Razão vs Âncora |
+|---|---:|---:|---:|---:|
+| **`toda up` (Âncora)** | **19,53** | 20 | **86** (27/11) | 1,00x |
+| **`calcinha sem costura`** | **41,28** | ~41 | **100** (30/10 e 07/11; 86 em 27/11) | **2,11x** |
+| **`sutia sem costura`** | **2,05** | 2 | **69** (12/10) | 0,11x |
+| **`calcinha corte a laser`** | **1,38** | 1 | **47** (10/09) | 0,07x |
+| **`short antiatrito`** | **0,00** | <1 | **0** | <0,01x |
+
+### Grupo 3 — Concorrentes de Lingerie/Adesivos (`toda up` + 4 marcas)
+| Termo | Média exata (90d) | Barra Média UI | Pico (90d) | Razão vs Âncora |
+|---|---:|---:|---:|---:|
+| **`toda up` (Âncora)** | **4,60** | ~4–5 | **20** (11/09 e 27/11) | 1,00x |
+| **`loungerie`** | **36,08** | 36 | **100** (20/09; 98 em 27/11) | **7,84x** |
+| **`zee rucci`** | **1,85** | 2 | **16** (31/10) | 0,40x |
+| **`hope lingerie`** | **1,68** | 2 | **24** (06/10) | 0,37x |
+| **`liz lingerie`** | **0,68** | 1 | **14** (27/09) | 0,15x |
+
+### Grupo 4 — Rivais Diretos / Massa (`toda up` + 4 termos)
+| Termo | Média exata (90d) | Barra Média UI | Pico (90d) | Razão vs Âncora | Nota de Ambiguidade |
+|---|---:|---:|---:|---:|---|
+| **`toda up` (Âncora)** | **0,97** | 1 | **4** (27–28/11) | 1,00x | — |
+| **`lupo`** | **54,45** | ~54 | **100** (27/11) | **56,1x** | **Alta ambiguidade**: inclui meias, cuecas, Lupo Sport e lingerie |
+| **`trifil`** | **3,11** | 3 | **7** (23/09) | 3,21x | **Ambiguidade média**: inclui meias-calças, modeladores e sem costura |
+| **`blumi`** | **0,28** | <1 | **3** (21/10, 11/11) | 0,29x | Concorrente direta de adesivos |
+| **`boob tape`** | **~0,08** | <1 | **1** (28/11) | ~0,08x | Termo genérico de categoria |
+
+### Consultas Relacionadas (`toda up` e `fita up` — 90 dias e 12 meses)
+- **`toda up` (90 dias)**:
+  - **Principais**: `sutia` (100), `fita up` (60), `todaup` (25), `hope` (19), `sem costura` (13), `fita up sutiã` (12), `top up` (9), `lupo` (8), `sutiã tomara que caia` (7), `insider` (2), `sutia tomara que caia` (1).
+  - **Em ascensão**: `sem costura` (Aumento repentino), `top up` (Aumento repentino), `lupo` (Aumento repentino), `sutiã tomara que caia` (Aumento repentino), `insider` (Aumento repentino), `sutia tomara que caia` (Aumento repentino), `todaup` (+50%), `sutia` (+40%).
+- **`fita up` (90 dias)**:
+  - **Principais**: `sutiã fita up` (100), `toda up` (38), `como usar fita up` (23), `cupom fita up` (13), `protetor de mamilo` (12), `fita de led` (12 — ruído), `fita push up` (12), `fita up onde comprar` (9), `fita up original` (9), `hope` (8), `fit up` (7), `protetor de seio` (7), `como usar a fita up` (5), `sutiã invisivel` (1).
+  - **Em ascensão**: `sutiã invisivel` (Aumento repentino), `fita up original` (+90%), `como usar a fita up` (+50%).
+- **`toda up` (12 meses — 29/11/2025 a 29/11/2026)**:
+  - **Principais**: 1. `sutia` (100), 2. `fita up` (69), 3. `todaup` (33), 4. `hope` (19), 5. `renner` (19), 6. `fita up sutiã` (17), 7. `top up` (17), 8. `sem costura` (12), 9. `sutia tomara que caia` (10), 10. `insider` (8).
+  - **Em ascensão**: 1–8 todos com **Aumento repentino** (`sutia`, `fita up`, `todaup`, `hope`, `renner`, `sem costura`, `sutia tomara que caia`, `insider`).
+- **`fita up` (12 meses)**:
+  - **Principais**: 1. `sutiã fita up` (100), 2. `como usar fita up` (20), 3. `protetor de silicone` (14), 4. `fita adesiva` (13), 5. `toda up` (13), 6. `onde comprar fita up` (13), 7. `fita up reclame aqui` (12), 8. `push up` (12), 9. `fita push up` (12), 10. `hope` (11), 11. `sutiã adesivo` (10), 12. `sutiã de silicone` (10), 13. `renner` (10), 14. `fita up renner` (10), 15. `fitaup` (9), 16. `fita para peito` (8), 17. `sem costura` (6), 18. `protetor de seio` (6), 19. `tapa seio` (2).
+  - **Em ascensão**: `sem costura` (Aumento repentino), `tapa seio` (Aumento repentino), `toda up` (+1.650%), `protetor de seio` (+450%), `fita para peito` (+150%), `sutiã fita up` (+50%), `sutiã adesivo` (+50%).
+
+---
+
+## 3. Leitura de SERP Orgânica (`google.com`, `hl=pt-BR`, `gl=BR`)
+
+### 1) `cupom toda up`
+- **AI Overview**: **Presente** (cita `todaup.com/pages/cupons`, `euamocupons.com.br`, `todaup.com/collections/exclusivo-clientes`; lista `[código-terceiro-A]` 10%–15% OFF, `[código-terceiro-D]` 10% OFF cumulativo, `[código-terceiro-B]` 15% OFF, `[código-próprio-loja]` e `10% OFF` 1ª compra via e-mail/WhatsApp). *(Nota: no Google logado da conta, exibiu box do Search Console para `emcasacomcecilia.com`: 217 impressões, 1 clique, pos. média 7,8 nos últimos 7 dias.)*
+- **Top 6 orgânicos**:
+  1. `todaup.com` — *Os Melhores Cupons de Desconto Fita UP* (`todaup.com/pages/cupons`) — "Garanta cupons de desconto exclusivos na Fita UP e aproveite ofertas especiais..."
+  2. `euamocupons.com.br` — *Cupom Toda Up. Até 30% OFF | Novembro 2026* (`há 1 dia`)
+  3. `cupomtiff.com.br` — *Cupom Toda Up é [código-terceiro-A]. Verificado em 2026.* (`16 de nov. de 2026` — "15% de desconto em produtos elegíveis da Toda Up")
+  4. `todaup.com` — *Toda Up | TODA MULHER PODE.* ("Quer um cupom para a primeira compra? ... Raspe para revelar seu cupom de primeira compra")
+  5. `carpemundi.com.br` — *Cupom de desconto Toda Up para 15% off [2026]* (`23 de set. de 2026` — "cupom `[código-terceiro-C]`, que dá 15% de desconto em todo o site... cumulativo")
+  6. `instagram.com/reel/...` (`familiatiff`, `há 5 dias`) — *️ Cupom Toda Up ativo ? Use o código oficial* ("`[código-terceiro-A]` para garantir + 10% OFF no site da Toda Up")
+  *(7º: `todaup.br-cupom.com` — "Black Friday 30% OFF"; 8º: `todaup.com/collections/exclusivo-clientes`)*
+
+### 2) `cupom fita up`
+- **AI Overview**: **Presente** (cita Toda Up, `instagram.com` (`livia.apereira`, `Ana Luiza Palhares`) e `carpemundi.com.br`; destaca `[código-terceiro-B]` 15% OFF, `[código-terceiro-E]` 10% OFF, `[código-terceiro-F]` cumulativo Black Friday, `[código-terceiro-D]` 10% OFF extra, `[código-terceiro-C]` 15% OFF e `[código-terceiro-G]` 15% OFF exceto kits).
+- **Top 6 orgânicos**:
+  1. `todaup.com` — *Os Melhores Cupons de Desconto Fita UP* (`todaup.com/pages/cupons`)
+  2. `adorocupom.com` — *Cupom FITA UP VÁLIDOS HOJE* ("5% OFF · Até 30% OFF + Frete Grátis")
+  3. `mineralis.cetem.gov.br` — *Fita Up Cupom de Desconto: Economia Garantida - mineralis* (parasite SEO em domínio `.gov.br`)
+  4. `gad.caubr.gov.br` — *cupom de desconto fita up: economize em suas compras* (`13 de nov. de 2026` — parasite SEO em `.gov.br`)
+  5. `facebook.com` — *35% de desconto no site da Fita Up agora é Toda Up usando o ...* (`cupom [código-terceiro-G]`)
+  6. `todaup.com` — *Toda Up | TODA MULHER PODE.* ("O que mudou de verdade? (Fita UP x Toda Up)")
+
+### 3) `toda up é boa`
+- **AI Overview**: **Presente** (cita Reclame AQUI, Toda Up, `viajandocomlivia.com.br`; informa nota **8,2/10 — Ótima** no Reclame AQUI de 01/05/2026 a 31/10/2026, 100% respondidas, tempo médio 1d 7h, índice de solução 89,1%, elogia conforto e aponta dúvidas pontuais de fixação/numeração).
+- **Top 6 orgânicos**:
+  1. `reclameaqui.com.br` — *Toda Up* (`/empresa/toda-up/` — nota média 6 meses 8,2/10, Ótima)
+  2. `todaup.com` — *Avaliações de Clientes* (`/pages/avaliacoes`)
+  3. `viajandocomlivia.com.br` — *Toda Up é boa? Vale a pena? – Confira a review completa ...* (`6 de out. de 2026`)
+  4. `reclameaqui.com.br` — *Lista de reclamações: Toda Up*
+  5. `instagram.com` (`fernnandafonseca`) — *Sim, é tudo isso mesmo! Os sutiãs da @fitaup , que agora é ...* (cita cupom `MARESSA` 10% OFF)
+  6. `todaup.com` — *Toda Up | TODA MULHER PODE.*
+
+### 4) `calcinha toda up`
+- **AI Overview**: **Presente** (cita Toda Up, Instagram `ANNA GODOI` e Mercado Livre; detalha linhas **Skin Up** [corte a laser, sem costura, biquíni/fio dental/cós alto] e **Cotton Up** [algodão, tratamento antibacteriano Polygiene, OEKO-TEX]).
+- **Top 6 orgânicos**:
+  1. `todaup.com` — *Calcinhas* (`/collections/calcinhas` — Frete grátis)
+  2. `todaup.com` — *Calcinha Biquíni Segunda Pele Skin Up* ("95% fibra de celulose regenerada contendo 23,7% de grafeno e 5% elastano")
+  3. `todaup.com` — *Todos os produtos* (`/pages/produtos-toda-up`)
+  4. `todaup.com` — *Toda Up | TODA MULHER PODE.*
+  5. `todaup.com` — *Calcinha Cós Alto Segunda Pele* (`/products/calcinha-cos-alto-segunda-pele-skin-up`)
+  6. `instagram.com/todaup/` — *Fita Up agora é Toda Up (@todaup)* ("BLACK FRIDAY: até 40%OFF em todo o site e 50% OFF em produtos selecionados")
+  *(7º: `shopee.com.br` — Calcinha Segunda Pele Cós Alto Skin UP Sem Costura com Grafeno)*
+
+### 5) `toda up ou loungerie` (vs `toda up ou liz`)
+- `toda up ou liz`: **Sem AI Overview**; quase todos os resultados são só de Toda Up com aviso `Não inclui: liz` (1. `viajandocomlivia.com.br`, 2. `todaup.com/pages/avaliacoes`, 3. TikTok Toda Up, 4. Reclame AQUI, 5. YouTube Shorts Mayara Pessanha, 6. `todaup.com`, 7. Instagram `@todaup`, 8. `liz.com.br/sutias`).
+- `toda up ou loungerie`: **AI Overview presente!** (compara foco em conforto diário/praticidade/grade P ao G3 da Toda Up vs pegada clássica/sensual/rendas da Loungerie, citando Toda Up, Instagram e Reclame AQUI 8,2/10).
+  - **Top 6 orgânicos (`toda up ou loungerie`)**:
+    1. `todaup.com` — *Avaliações de Clientes*
+    2. `todaup.com` — *Toda Up | TODA MULHER PODE.* (`Não inclui: loungerie`)
+    3. `instagram.com` (`rezendeisis`) — *os melhor produtos são aqueles que você esquece que está ...*
+    4. `instagram.com/loungerie/` — *Loungerie (@loungerie) • Instagram photos and videos* (781,9 mil seguidores)
+    5. `instagram.com` (`jessicaducati.consultoriaa`) — *Uma das melhores calcinhas que já usei Calcinha Skin Up ...* (cita cupom `MARESSA`)
+    6. `fashionunited.com.br` — *Fita UP passa por reposicionamento e agora é Toda Up* (`27 de mar. de 2026`)
+
+---
+
+## 4. Biblioteca de Anúncios da Meta (`facebook.com/ads/library`, `BR`, Ativos)
+
+- **Página oficial**: **Fita UP** (`@fitaupbr` — 12,4 mil seguidores no FB | `@todaup` — 888,3 mil seguidores no IG | Categoria: Vestuário (marca) | `view_all_page_id=101890961600458` | domínios `todaup.com` e `fitaup.com`).
+- **Total de anúncios ativos no Brasil**: **`~780 resultados`**.
+- **Distribuição por linha/tema (filtros exatos na página oficial)**:
+  - **`Silicone`**: **`~250 resultados`** (destaque para **Sutiã de Silicone Invisível** `/products/sutia-de-silicone-invisivel`, **Protetor de Silicone Ultrafino** `/products/protetor-de-silicone-ultrafino` e **Comfort Line** "Silicone antideslizante e invisível").
+  - **`Comfort`**: **`~240 resultados`** (**Sutiã Comfort Slim** — maior concentração de repetições por criativo nos anúncios de topo por impressões: grupos de 5, 3 e 2 anúncios usando o mesmo criativo e texto — e **Sutiã Comfort Line**).
+  - **`Kit`**: **`~200 resultados`** (puxados pela mecânica de "Monte seu kit" com desconto progressivo na Black Week/Black Friday e kits da linha Skin Up).
+  - **`Cupom`**: **`~170 resultados`**.
+  - **`Black Friday`**: **`~160 resultados`**.
+  - **`Skin`**: **`~110 resultados`** (Linha **Skin Up** com forte foco em **Calcinha Cós Alto Segunda Pele Skin Up**, **Calcinha Fio Dental Segunda Pele SkinUp**, **Calcinha Biquíni Segunda Pele Skin Up**, **Sutiã Top Alça Fina Segunda Pele SkinUp** e **Sutiã Clássico Skin Up**).
+  - **`Cyber`**: **`0` resultados** ("Nenhum anúncio corresponde aos seus critérios de pesquisa" até o momento da coleta em 28/11/2026).
+- **Ofertas e campanhas anunciadas verbatim**:
+  - **Black Week / Black Friday 2026 (`todaup.com/collections/oferta-black-2026`, veiculação iniciada em 18–26 de nov de 2026)** — desconto progressivo por quantidade (2 variações):
+    - *"Black Week Toda Up: a melhor oferta do ano chegou 🏷️ Quanto mais peças, maior o desconto. Simples assim. ✨ 1 ou 2 peças: 25% OFF ✨ 3 ou 4 peças: 30% OFF ✨ 5+ peças: 35% OFF Monte seu kit, escolha suas cores favoritas e renove a gaveta inteira pagando menos 🖤"*
+    - *"Black Friday Toda Up: a melhor oferta do ano chegou 🏷️ Quanto mais peças, maior o desconto. Simples assim. ✨ 1 ou 2 peças: 30% OFF ✨ 3 ou 4 peças: 35% OFF ✨ 5+ peças: 40% OFF Monte seu kit..."*
+  - **Black Friday Antecipada (`todaup.com/collections/oferta-exclusiva`, out de 2026)**:
+    - *"A Black Friday Antecipada da Toda Up já está no ar com 25% OFF em QUALQUER produto. 🏷️ Cupom liberado: `[código-campanha-loja]`"* (botão/headline associado: *"Use: `[código-aniversário-30]` e ganhe 30% OFF!"*)
+    - *"Seu 3º produto sai DE GRAÇA! 🎁✨ Na Black Friday Antecipada Toda Up, você escolhe 3 peças queridinhas do site e paga só por 2."*
+  - **Black Friday fora de época / Aniversário Toda Up (`todaup.com/collections/black-de-aniversario-oferta`, jul de 2026, ainda ativo)**:
+    - *"Garanta até 35% de desconto usando os cupons de aniversário: 🎟️ `[código-aniversário-30]` | 30% OFF em todo o site. 🎟️ `[código-aniversário-35]` | 35% OFF + Frete Grátis (compras acima de R$349)."*
+- **Cupons exibidos explicitamente nos anúncios ativos**:
+  - Campanha/Site: **`[código-campanha-loja]`** (25% OFF), **`[código-aniversário-30]`** (30% OFF), **`[código-aniversário-35]`** (35% OFF + Frete Grátis acima de R$ 349), **`[código-próprio-loja-10]`** (*"use `[código-próprio-loja-10]` e compre hoje por R$170,90"* no Comfort Slim), além de menção a **15% OFF no lançamento** em anúncio legado.
+  - Influenciadoras (em títulos/copy de anúncios de parceria): **`[código-terceiro-H]`** (`🏷️CUPOM: [código-terceiro-H]`) e **`[código-terceiro-I]`** (`🏷️ CUPOM: [código-terceiro-I]`).

@@ -93,8 +93,8 @@ export function getCouponHubShelves(locale: TranslatedLocale) {
   return { featured: [yesstyle, ...featured], shelf };
 }
 
-// A data do mês da oferta é a conferência mais recente entre as lojas que o hub mostra.
-export function getCouponHubLastVerified(entries: CouponHubEntry[]): string | undefined {
+// O hub foi atualizado na conferência mais recente entre as lojas que ele mostra.
+export function getCouponHubUpdatedAt(entries: CouponHubEntry[]): string | undefined {
   return entries
     .map((entry) => entry.coupon.lastVerified)
     .sort()

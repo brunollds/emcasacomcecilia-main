@@ -17,7 +17,7 @@
   "metaDescription": "O cupom EMCASACOMCECILIA dá 15% OFF na compra do gift card da Insider. Veja por que ele não vale no pedido pago com o saldo e quando o cartão compensa.",
   "publishedAt": "9 de novembro de 2026",
   "publishedAtISO": "2026-11-09",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/insider/gift-card-insider-como-funciona-cupom-capa-v2.webp",
@@ -34,7 +34,7 @@
     {
       "heading": "Como funciona o gift card da Insider",
       "paragraphs": [
-        "O gift card da Insider chega no e-mail de quem compra, não no de quem vai ganhar, e só serve para comprar no site da loja. O [Gift Card Virtual](https://creators.insiderstore.com.br/C9yDnLB) tem estas regras:"
+        "O gift card da Insider — também buscado como vale-presente ou cartão-presente da marca — chega no e-mail de quem compra, não no de quem vai ganhar, e só serve para comprar no site da loja. O [Gift Card Virtual](https://creators.insiderstore.com.br/C9yDnLB) tem estas regras:"
       ],
       "comparisonTable": {
         "headers": ["Regra", "Como é"],
@@ -133,7 +133,7 @@
       "heading": "Perguntas frequentes",
       "bullets": [
         "Qual é o cupom da Insider? É o EMCASACOMCECILIA, com 15% OFF no site oficial da Insider, sem valor mínimo e em todas as formas de pagamento. Não vale em lançamentos, na loja física, no Mercado Livre nem em pedido pago com saldo de gift card, e a loja aceita um cupom por pedido.",
-        "Cupom vale no gift card da Insider? Vale na compra do cartão: no nosso teste, o EMCASACOMCECILIA tirou 15%. No pedido pago com o saldo, não vale: pelos termos da Insider, nenhum cupom entra, nem quando o saldo cobre só uma parte. O quadro das duas compras mostra a diferença.",
+        "Cupom vale no gift card (vale-presente) da Insider? Vale na compra do cartão-presente: no nosso teste, o EMCASACOMCECILIA tirou 15%. No pedido pago com o saldo, não vale: pelos termos da Insider, nenhum cupom entra, nem quando o saldo cobre só uma parte. O quadro das duas compras mostra a diferença.",
         "O desconto do Pix vale no gift card? Não na compra do cartão. Na parte de um pedido paga fora do saldo, confira no carrinho antes de pagar.",
         "Como mando o gift card para outra pessoa? O cartão chega no e-mail de quem compra, depois da confirmação do pagamento. É só encaminhar o e-mail à pessoa.",
         "Quanto tempo o gift card da Insider vale? 12 meses a partir do recebimento do e-mail. Dá para desistir em 7 dias, contados do recebimento, se o saldo não foi usado; depois disso, não há reembolso."
@@ -162,9 +162,20 @@
   "affiliate": "insider",
   "editorialNote": "Podemos receber comissão pelos links e pelo cupom EMCASACOMCECILIA. Testamos o cupom na compra do cartão, não o pagamento com o saldo.",
   "relatedArticles": [
-    { "slug": "presente-de-natal-insider-kits-gift-card" },
-    { "slug": "cupom-emcasacomcecilia-insider-store-como-usar" },
-    { "slug": "black-friday-insider" },
-    { "slug": "kit-insider-quando-compensa" }
+    {
+      "slug": "presente-de-natal-insider-kits-gift-card"
+    },
+    {
+      "slug": "cupom-emcasacomcecilia-insider-store-como-usar"
+    },
+    {
+      "slug": "black-friday-insider"
+    },
+    {
+      "slug": "kit-insider-quando-compensa"
+    },
+    {
+      "slug": "presente-amigo-secreto-masculino"
+    }
   ]
 }

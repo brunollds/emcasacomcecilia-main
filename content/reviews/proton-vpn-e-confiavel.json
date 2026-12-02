@@ -19,7 +19,7 @@
   "metaDescription": "Proton VPN é confiável? Veja quem é a empresa, o que as auditorias conferiram, se o plano grátis é seguro e como ler as reclamações no Reclame Aqui.",
   "publishedAt": "17 de novembro de 2026",
   "publishedAtISO": "2026-11-17",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-01",
   "draft": false,
   "isNew": true,
   "bodyDatesReason": "reclame-aqui",
@@ -31,7 +31,7 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "Há evidências favoráveis para confiar no [Proton VPN](/cupons/proton) oficial: empresa identificada, aplicativos de código aberto e auditoria independente da política de registros. Isso não garante anonimato nem proteção contra todo golpe. No perfil brasileiro do Reclame Aqui consultado, as 14 reclamações estavam sem resposta; para atendimento, use o canal oficial da Proton."
+        "O [Proton VPN](/cupons/proton) oficial tem empresa identificada, aplicativos de código aberto e auditorias independentes publicadas sobre a política de registros. Isso não garante anonimato nem proteção contra todo golpe. No perfil brasileiro do Reclame Aqui consultado, as 14 reclamações estavam sem resposta; para atendimento, use o canal oficial da Proton."
       ]
     },
     {
@@ -140,7 +140,7 @@
     {
       "heading": "Perguntas frequentes",
       "bullets": [
-        "A Proton tem cupom de desconto? Não há cupom: o desconto da Black Friday, de até 75% OFF, abre pelos links da Cecília, e o preço aparece no site da Proton, na moeda do seu país, com o valor da renovação ao lado.",
+        "A Proton tem cupom de desconto? Não há cupom: o desconto aparece no preço, na moeda do seu país, e o valor da renovação fica ao lado. Os descontos atuais estão em [cupons da Proton](/cupons/proton).",
         "O Proton VPN é seguro? Os sinais verificáveis são favoráveis: empresa identificada, código dos aplicativos público e auditoria anual da política de registros pela Securitum, com relatório publicado. Essas evidências não garantem anonimato nem proteção contra todos os golpes.",
         "O Proton VPN grátis é confiável? A Proton diz que o plano grátis não guarda registros de atividade, não tem anúncios nem limite de dados, e que ele é financiado pelos assinantes. Os limites são 1 dispositivo e menos países.",
         "O Proton VPN é vírus? Não. O aplicativo oficial está na Google Play e na App Store com a Proton AG como desenvolvedora. O risco está em instaladores de terceiros e em versões modificadas.",
@@ -165,8 +165,8 @@
     ]
   },
   "cta": {
-    "text": "Se você procura os recursos pagos do Proton VPN, abra a oferta pelo nosso link. Confira o total cobrado de uma vez e a renovação; a comparação de preços está no guia de Black Friday relacionado.",
-    "label": "Pegar até 75% OFF pelo link",
+    "text": "Se você procura os recursos pagos do Proton VPN, abra a oferta pelo nosso link. Confira o total cobrado de uma vez e a renovação; a comparação de preços está no guia do VPN Plus relacionado.",
+    "label": "Pegar até 80% OFF pelo link",
     "url": "https://go.getproton.me/SH39K",
     "sponsored": true
   },
@@ -174,13 +174,19 @@
   "editorialNote": "Feito com as páginas e os relatórios publicados pela Proton e os dados do Reclame Aqui. Nosso uso próprio é só do Proton Mail. O link é de afiliado e pode gerar comissão.",
   "relatedArticles": [
     {
+      "slug": "proton-vpn-vale-a-pena"
+    },
+    {
+      "slug": "proton-vpn-ou-mullvad"
+    },
+    {
+      "slug": "proton-vpn-ou-nordvpn"
+    },
+    {
       "slug": "proton-vpn-reembolso-como-cancelar"
     },
     {
       "slug": "black-friday-proton"
-    },
-    {
-      "slug": "proton-vpn-vale-a-pena"
     }
   ]
 }

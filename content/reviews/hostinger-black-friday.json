@@ -34,7 +34,7 @@
   "metaDescription": "Hostinger Black Friday: SONAR20 gives an extra 20% on eligible plans. Compare the initial total and the renewal; on monthly billing, check it applies.",
   "publishedAt": "October 19, 2026",
   "publishedAtISO": "2026-10-19",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -46,14 +46,14 @@
     {
       "heading": "Quick answer",
       "paragraphs": [
-        "[Hostinger](/en/coupons/hostinger)'s Black Friday runs until December 14, 2026. The campaign price applies automatically, and **SONAR20** gives an extra 20% on eligible new plans. On the 48-month Cloud Startup, the total went from US$ 383.52 to US$ 306.82. On 1-month plans acceptance depends on the plan, so check the “Coupon applied” line in the cart before paying. Compare the initial total and the renewal before choosing the term."
+        "[Hostinger](/en/coupons/hostinger)'s Black Friday runs until December 14, 2026. The campaign price applies automatically, and **SONAR20** gives an extra 20% on eligible new plans — taking 48-month Premium from US$ 95.52 to US$ 76.42 and 24-month VPS KVM 2 from US$ 210.96 to US$ 168.77. On 1-month plans acceptance depends on the plan, so check the “Coupon applied” line in the cart before paying. Compare the initial total and the renewal before choosing the term."
       ]
     },
     {
       "heading": "Has Hostinger's Black Friday started?",
       "paragraphs": [
-        "It has. Hostinger's official FAQ says: “Hostinger's Black Friday sale runs from October 19 to December 14, 2026.” The global page in English gives the same date.",
-        "On November 23, the global campaign page shows up to 85% off web hosting and up to 67% off VPS. Those are banner figures, calculated on each plan's full price: what you actually pay, plan by plan, is in the tables below."
+        "It has. Hostinger's official FAQ says: “Hostinger's Black Friday sale runs from October 19 to December 14, 2026.” As of November 29, 2026, there is no separate Cyber Monday price table (/cyber-monday returns 404): the same campaign continues through December 14.",
+        "On November 29, the global campaign page shows up to 85% off web hosting and up to 67% off VPS, with a 2x Hostinger credits bonus on annual plans instead of extra free months. Those percentages are banner figures against list rates: what you actually pay, plan by plan, is in the tables below."
       ]
     },
     {
@@ -62,7 +62,7 @@
         "Hostinger charges the whole period at once and shows the price divided by month. What leaves your pocket at sign-up is the total: the monthly equivalent is only for comparing plans."
       ],
       "comparisonTable": {
-        "caption": "Hostinger's global site in English, in US dollars, read in mid-November, on the 48-month plan. We checked the Cloud Startup in the cart; for the others, the total with SONAR20 is the same 20% calculation on the total.",
+        "caption": "Hostinger's global site in English, in US dollars, verified on November 29, 2026 on the 48-month plan. We tested Premium and Unlimited (and earlier Cloud Startup) directly in the cart with SONAR20.",
         "headers": [
           "Plan",
           "Total without SONAR20",
@@ -91,9 +91,9 @@
         ]
       },
       "postParagraphs": [
-        "Some regional pages sell a Single plan (1 site, 10 GB). The global page in English did not show it on November 16, 2026, so it is not in the tables.",
-        "The prices are from Hostinger's global site in English on November 16, 2026, in US dollars. Before a billing address was entered, the cart showed estimated tax of 0%, so local tax may be added later. Converting to another currency is only an estimate. The total with SONAR20 is the period total minus 20%, rounded to the cent. Working from the rounded monthly price gives a few cents less and does not match the charge.",
-        "We checked the 48-month Cloud Startup in the cart, without logging in: the total went from US$ 383.52 to US$ 306.82, with the line “Coupon savings applied: US$ 76.70”. On the other plans, the column is the same 20% calculation on the total the page shows. The cart shows the discount before payment: check yours."
+        "Some regional pages sell a Single plan (1 site, 10 GB). The global page in English did not list it on November 29, 2026, so it is not in the tables.",
+        "The prices come from Hostinger's global site in English on November 29, 2026, in US dollars. Before a billing address was entered, the cart showed US$ 0 in taxes, so local tax may be added at checkout. The total with SONAR20 is the period total minus 20%, rounded to the cent: in the cart without logging in, 48-month Premium dropped from US$ 95.52 to US$ 76.42 (-US$ 19.10) and 48-month Unlimited dropped from US$ 133.92 to US$ 107.14 (-US$ 26.78), with “Coupon applied: SONAR20”.",
+        "On 48-month Cloud Startup, our earlier cart check went from US$ 383.52 to US$ 306.82 (-US$ 76.70). Always confirm the discount line in your own cart before paying."
       ],
       "links": [
         {
@@ -109,7 +109,7 @@
         "On the VPS, the campaign term we read is the 24-month one, also charged at once."
       ],
       "comparisonTable": {
-        "caption": "Hostinger's global site in English, in US dollars, read in mid-November, on the 24-month plan. For all plans, the total with SONAR20 is the 20% calculation on the total the page shows.",
+        "caption": "Hostinger's global site in English, in US dollars, verified on November 29, 2026 on the 24-month plan. We tested VPS KVM 2 in the cart; the other rows apply the same 20% calculation to the page total.",
         "headers": [
           "Plan",
           "Total without SONAR20",
@@ -144,7 +144,7 @@
         ]
       },
       "postParagraphs": [
-        "**Shorter cycles.** A shorter term costs more per month and renews higher: compare the monthly price and the renewal in the renewal table below. On 12-, 24- and 48-month terms the 20% goes in; on 1-month plans acceptance depends on the plan, so check the “Coupon applied” line in the cart before paying."
+        "**Shorter cycles and 1-month test.** On November 29, 2026, typing SONAR20 in the global cart reduced VPS KVM 2 from US$ 210.96 to US$ 168.77 on 24 months, from US$ 119.88 to US$ 95.90 on 12 months, and from US$ 13.99 to US$ 11.19 on the 1-month cycle. Because entry shared-hosting 1-month plans can reject the coupon, always check the “Coupon applied” line in the cart before paying."
       ]
     },
     {
@@ -153,7 +153,7 @@
         "Renewal gets neither the campaign discount nor the code's. Compare the two columns before you choose: it is the difference between what you pay now and what you will pay to keep going."
       ],
       "comparisonTable": {
-        "caption": "Monthly price advertised on Hostinger's global site in mid-November: the campaign one, without the code, and the renewal one.",
+        "caption": "Monthly price advertised on Hostinger's global site on November 29, 2026: the campaign rate without the code, and the renewal rate.",
         "headers": [
           "Plan",
           "Campaign monthly equivalent, without code",
@@ -198,13 +198,13 @@
         ]
       },
       "postParagraphs": [
-        "**Renewal.** The 20% from SONAR20 applies to new eligible plans, also for existing customers who buy a new eligible plan. On the renewal of a plan you already have, and on standalone domain registration, the code gives no discount. The 24-month KVM 1, for example, renews at US$ 11.99 per month for the same period. We did not read the renewal cycle of the other plans. The full renewal math is in [Hostinger renewal price and SONAR20](/en/reviews/hostinger-renewal-price-coupon-sonar20).",
+        "**Renewal.** The 20% from SONAR20 applies to new eligible plans, including for existing customers buying a new plan; renewals and standalone domain registrations get no discount. In our November 29, 2026 cart check, 48-month Premium renewed at US$ 10.99/mo billed every 12 months, whereas 48-month Unlimited renewed for 48 months (US$ 16.99/mo) and 24-month KVM 2 renewed for 24 months (US$ 14.99/mo). See [Hostinger renewal price and SONAR20](/en/reviews/hostinger-renewal-price-coupon-sonar20).",
         "Where to paste the code, step by step, is in [Hostinger SONAR20 coupon](/en/reviews/hostinger-coupon-code-referral)."
       ],
       "image": {
-        "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en.webp",
-        "alt": "Bar chart with the monthly price of Hostinger plans in the first period and on renewal: Premium, Unlimited and Cloud Startup on hosting, and KVM 1, 2, 4 and 8 on VPS; on every one, renewal costs more",
-        "caption": "Each plan in two bars: the monthly price in the first period and on renewal. Chart by Em Casa com Cecília, from the prices on Hostinger's page.",
+        "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+        "alt": "Bar chart comparing the monthly price of Hostinger global plans in the first period and at renewal (Premium, Unlimited, Cloud Startup, and VPS KVM 1 to 8), noting to check in the cart how many months each cycle bills",
+        "caption": "Each plan in two bars: the monthly price in the first period and at renewal on Hostinger's global site, without a coupon. Chart by Em Casa com Cecília.",
         "objectFit": "contain",
         "aspectRatio": 1
       }

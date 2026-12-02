@@ -17,7 +17,7 @@
   "metaDescription": "O cupom MMEMCASACOMCECILIA dá 10% OFF no site da Mais Mu. A marca é confiável? Veja a empresa, o CNPJ, as regras de troca e a reputação no Reclame Aqui.",
   "publishedAt": "20 de outubro de 2026",
   "publishedAtISO": "2026-10-20",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-30",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/mais-mu/mais-mu-e-confiavel-capa-v2.webp",
@@ -43,7 +43,7 @@
       "paragraphs": [
         "O endereço oficial é [lojamaismu.com.br](https://www.lojamaismu.com.br/). Antes de digitar qualquer dado, confira o endereço na barra do navegador, principalmente se você chegou por anúncio ou por mensagem.",
         "O segundo teste é o rodapé, que mostra \"+MU | CNPJ: 21.526.148/0001-34\". Compare o número com a consulta pública do CNPJ.",
-        "A loja não publica telefone no site. O atendimento é pelo formulário da página de contato ou pelo e-mail fala.ai@maismu.com.br, que aparece no rodapé."
+        "A loja não publica telefone nem formulário próprio: o endereço /contato redireciona para a [página de perguntas frequentes](https://www.lojamaismu.com.br/faq/), e o canal público de atendimento indicado lá e no rodapé é o e-mail fala.ai@maismu.com.br."
       ],
       "images": [
         {
@@ -181,7 +181,7 @@
         "De qual empresa é a Mais Mu? A loja é operada pela MAIS MU COMÉRCIO DE ALIMENTOS E BEBIDAS S.A., nome que aparece na política de privacidade do site.",
         "Qual é o CNPJ da Mais Mu? O CNPJ é 21.526.148/0001-34, o mesmo do rodapé do site. Nos dados públicos da Receita Federal, ele aparece como ativo.",
         "O site da Mais Mu é o oficial e como conferir? O endereço oficial é lojamaismu.com.br. Confira o endereço na barra do navegador e compare o CNPJ do rodapé com a consulta pública.",
-        "A Mais Mu tem telefone de atendimento? Não. A loja não publica telefone no site. O contato é pelo formulário da página de contato ou pelo e-mail fala.ai@maismu.com.br, do rodapé.",
+        "A Mais Mu tem telefone de atendimento? Não. A loja não publica telefone nem formulário de contato (o endereço de contato redireciona ao FAQ). O atendimento público indicado pela loja é pelo e-mail fala.ai@maismu.com.br.",
         "Quanto tempo tenho para trocar ou devolver um produto da Mais Mu? A compra pela internet tem 7 dias de arrependimento pela lei (CDC, art. 49), e a FAQ da loja não publica prazo próprio. Pela política de troca da loja, o produto precisa estar na embalagem original, fechado e sem sinais de uso; essa condição é da troca, não do prazo de arrependimento.",
         "Em quanto tempo sai o reembolso na Mais Mu? No Pix e no boleto, em até 7 dias úteis depois do envio dos dados bancários. No cartão, o estorno sai em até 48 horas úteis, creditado em até duas faturas.",
         "A Mais Mu tem frete grátis? Sim, acima de um valor mínimo que muda por região: a faixa do site informa um valor para o Sul, o Sudeste e o Centro-Oeste e outro, maior, para as demais regiões. Abaixo disso, o frete é calculado no checkout."
@@ -207,6 +207,12 @@
       "slug": "cupom-mais-mu-como-usar"
     },
     {
+      "slug": "cupom-mais-mu-primeira-compra"
+    },
+    {
+      "slug": "mais-mu-e-boa"
+    },
+    {
       "slug": "black-friday-mais-mu"
     }
   ],
@@ -217,7 +223,7 @@
     ],
     "skipIf": [
       "Passe se você precisa do pedido com prazo certo: a entrega é a principal queixa no perfil.",
-      "Passe se você só resolve problema por telefone: a loja não publica número, só e-mail e formulário."
+      "Passe se você só resolve problema por telefone: a loja não publica número e concentra o atendimento por e-mail."
     ]
   }
 }

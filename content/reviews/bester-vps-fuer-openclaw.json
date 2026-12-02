@@ -30,11 +30,11 @@
       "initials": "BL"
     }
   ],
-  "description": "OpenClaw veröffentlicht keinen allgemeinen RAM-Mindestwert. Sehen Sie, was jedes Szenario verlangt und welcher KVM-Tarif von Hostinger passt.",
+  "description": "OpenClaw veröffentlicht keinen allgemeinen RAM-Mindestwert. Sehen Sie, was die Dokumentation je Szenario sagt, mit KI-Modell beim Anbieter oder lokal, und die KVM-Tarife.",
   "metaDescription": "Bester VPS für OpenClaw ohne offiziellen RAM-Mindestwert: der KVM-Tarif je Szenario, mit Cloud- oder lokalem Modell.",
   "publishedAt": "21. Oktober 2026",
   "publishedAtISO": "2026-10-21",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/hostinger/melhor-vps-para-openclaw-capa-de-v2.webp",
@@ -45,7 +45,7 @@
     {
       "heading": "Kurze Antwort",
       "paragraphs": [
-        "Liegt das KI-Modell beim Anbieter, über Ihren API-Schlüssel oder das KI-Guthaben von [Hostinger](/de/coupons/hostinger), ist der KVM 1 mit 4 GB der Ausgangspunkt. Bei einem lokalen Modell verlangt das kleinste Rezept 8 GiB, und der KVM 4 mit 16 GB ist der erste Tarif mit Reserve. Der Code SONAR20 gibt 20 % auf einen neuen VPS, nicht auf die Verlängerung."
+        "Liegt das KI-Modell beim Anbieter, über Ihren API-Schlüssel oder das KI-Guthaben von [Hostinger](/de/coupons/hostinger), ist der KVM 1 mit 4 GB der Ausgangspunkt. Bei einem lokalen Modell hängt der Speicher vom Modell und vom Kontext ab, und die Dokumentation nennt keinen Tarif. Der Code SONAR20 gibt 20 % auf einen neuen VPS, nicht auf die Verlängerung."
       ]
     },
     {
@@ -56,12 +56,12 @@
       ],
       "bullets": [
         "**Node-Version.** Die stabile OpenClaw-Version verlangt Node 24.22.1 oder neuer in der Linie 24, oder Node 26.12.1 oder neuer; Node 25 wird nicht unterstützt. Node ist das Programm, das OpenClaw ausführt, und die Installation über npm setzt diese Version voraus. Die Seite empfiehlt Node 26. Ist Node nicht installiert, bringt der offizielle Installer die Version mit (Node 26 unter macOS und Node 24 LTS unter Linux).",
-        "**Lokales Modell.** Für das kleinste Rezept, das die Dokumentation selbst anbietet, liegt die Untergrenze bei 8 GiB Host-Speicher, mit 64K Kontext. Die Seite sagt, diese Untergrenzen „garantieren weder, dass das Modell hineinpasst, noch, dass es schnell läuft“.",
+        "**Lokales Modell.** Die llama.cpp-Seite nennt 8 GiB Host-Speicher als Untergrenze, um Qwen3.5 4B (Q4_K_M) mit 64K Kontext auszuführen, und sagt, diese Untergrenzen „garantieren weder, dass das Modell hineinpasst, noch, dass es schnell läuft“. Die Seite zu lokalen Modellen sagt, der Speicher hänge vom Modell, vom Kontext, vom Programm, das das Modell ausführt, und von allem anderen auf dem Server ab.",
         "**VPS von Hostinger.** Hostinger installiert OpenClaw auf dem VPS mit Docker, einem Programm, das jede Anwendung isoliert in einem Container ausführt. Der VPS ist ein gemieteter virtueller Server; mit Root-Zugriff haben Sie die volle Kontrolle darüber."
       ],
       "postParagraphs": [
         "Sie nennt keinen Wert für RAM, Prozessor (vCPU) oder Festplatte für OpenClaw ohne lokales Modell und auch keinen Server-Mindestwert für das Szenario mit API-Schlüssel oder Guthaben.",
-        "Ein Rechendetail: 8 GiB entsprechen etwa 8,6 GB. Der KVM 2 wird mit 8 GB beworben, also etwa 7,5 GiB, etwas unter der Untergrenze, und das noch ohne den Speicher, den System und Docker belegen. Die Dokumentation sagt nicht, ob dieser Einheitenunterschied für die Untergrenze zählt."
+        "Die Untergrenze gilt für dieses Modell, in diesem Programm und mit diesem Kontext. Bei einem anderen Modell, mit Ollama oder mit einem anderen Kontext ändert sich die Rechnung, und die Dokumentation nennt für diese Fälle keine Zahl."
       ]
     },
     {
@@ -82,14 +82,14 @@
             "Kein offizieller Wert. Der KVM 1 ist der Ausgangspunkt."
           ],
           [
-            "Lokales Modell, das kleinste offizielle Rezept",
+            "Lokales Modell, Qwen3.5 4B (Q4_K_M) in llama.cpp",
             "Untergrenze von 8 GiB Host-Speicher, mit 64K Kontext. Garantiert weder Passform noch Geschwindigkeit.",
-            "Der KVM 1 (4 GB) liegt unter der Untergrenze. Der KVM 2 (8 GB) liegt an der Grenze. Der KVM 4 (16 GB) ist der erste mit Reserve."
+            "Gilt nur für dieses Modell, in diesem Programm und mit diesem Kontext. Nennt keinen Tarif."
           ],
           [
-            "Lokales Modell, größere Rezepte",
-            "Die Seite sagt, sie brauchen mehr Speicher, ohne Zahl.",
-            "Keine offizielle Rechnung. Wählen Sie nach der Größe des Modells, das Sie betreiben wollen."
+            "Lokales Modell, andere Modelle oder Ollama",
+            "Der Speicher hängt vom Modell, vom Kontext, vom Programm und von allem anderen auf dem Server ab, ohne Zahl.",
+            "Keine offizielle Rechnung. Wählen Sie nach dem Speicher, den das Modell braucht, mit Reserve für das System."
           ]
         ]
       },
@@ -104,8 +104,8 @@
         "Der passende Tarif folgt dem Ort, an dem das Modell läuft. KVM ist der Name der virtuellen Server von Hostinger, und die Tabelle zeigt alle vier. Lesen Sie jeden Tarif im Licht der Dokumentation; es ist eine Deutung, keine Messung:"
       ],
       "image": {
-        "src": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-pt.webp",
-        "alt": "Übersicht mit drei Zeilen: Modell außerhalb des Servers (API-Schlüssel oder Guthaben) führt zum KVM 1; kleines lokales Modell führt zum KVM 2, an der Grenze, oder zum KVM 4; lokales Modell mit mehr Kontext oder weiteren Programmen führt zum KVM 4 oder KVM 8",
+        "src": "/images/reviews/hostinger/melhor-vps-para-openclaw-qual-kvm-v2-de.webp",
+        "alt": "Übersicht mit zwei Zeilen: Modell beim Anbieter (API-Schlüssel oder Guthaben) führt zum KVM 1 für den Anfang; lokales Modell führt zum Tarif mit dem Speicher, den das Modell braucht, mit Reserve",
         "caption": "Nach der OpenClaw-Dokumentation; ohne Leistungsmessung."
       },
       "comparisonTable": {
@@ -143,13 +143,29 @@
         ]
       },
       "bullets": [
-        "**KVM 1 (4 GB).** Ausgangspunkt für das Szenario mit API-Schlüssel oder Guthaben. Für ein lokales Modell liegt er unter der Untergrenze von 8 GiB des kleinsten Rezepts.",
-        "**KVM 2 (8 GB).** Mit API-Schlüssel gibt es reichlich Spielraum. Mit lokalem Modell liegt er genau an der Untergrenze, ohne Reserve für das System.",
-        "**KVM 4 (16 GB).** Der erste Tarif mit Reserve über der Untergrenze von 8 GiB des kleinsten lokalen Rezepts. Die Dokumentation sagt nicht, wie viel er mit einem lokalen Modell leistet.",
-        "**KVM 8 (32 GB).** Sinnvoll nur mit einem größeren lokalen Modell. Die Dokumentation sagt nicht, wie viel Speicher jedes große Rezept braucht."
+        "**KVM 1 (4 GB).** Ausgangspunkt für das Szenario mit API-Schlüssel oder Guthaben. Für ein lokales Modell bleibt wenig Speicher.",
+        "**KVM 2 (8 GB).** Mit API-Schlüssel gibt es reichlich Spielraum, auch für andere Programme auf demselben Server.",
+        "**KVM 4 (16 GB).** Mehr Speicher für ein lokales Modell. Die Dokumentation sagt nicht, wie viel er mit einem lokalen Modell leistet.",
+        "**KVM 8 (32 GB).** Der Tarif mit dem meisten Speicher. Bei einem lokalen Modell gilt dasselbe Kriterium: der Speicher, den das Modell braucht, mit Reserve, den die Dokumentation nicht festlegt."
       ],
       "postParagraphs": [
         "SONAR20: 20 % im ersten Zeitraum eines berechtigten Neukaufs, auch mit bestehendem Konto. Domainregistrierung und Verlängerung sind ausgeschlossen; Tarif im Warenkorb prüfen. Die Schritte stehen unter [So nutzen Sie den Gutschein SONAR20](/de/reviews/hostinger-gutschein-empfehlungscode), die Aktionsdetails unter [Hostinger Black Friday](/de/reviews/hostinger-black-friday-angebote)."
+      ]
+    },
+    {
+      "heading": "Ollama auf dem VPS, ohne Grafikkarte",
+      "paragraphs": [
+        "Ollama ist das Programm, das das KI-Modell auf dem Server selbst ausführt, und der VPS-Warenkorb von Hostinger bietet eine fertige Vorlage mit ihm. Die KVM-Tarife haben keine Grafikkarte (GPU): Das Modell läuft auf Prozessor und Speicher des Servers, und der Befehl `ollama ps` zeigt das als „100% CPU“. OpenClaw und Hermes Agent nutzen dieses lokale Modell so:"
+      ],
+      "bullets": [
+        "**Speicher:** Die Dokumentation von Ollama sagt, dass ein größerer Kontext mehr Speicher braucht und gleichzeitige Anfragen ihren Kontext addieren. Eine Tabelle mit Speicher pro Modellgröße gibt sie nicht.",
+        "**Kontext:** Ohne GPU startet Ollama mit 4.000 Tokens, wenig für einen Assistenten. Die Ollama-Seite zu OpenClaw empfiehlt mit einem lokalen Modell mindestens 64.000 Tokens; für die lokalen Modelle von Ollama setzt OpenClaw eine Obergrenze von 32.768 Tokens Kontext.",
+        "**OpenClaw:** verbindet sich mit Ollama über die native Adresse `http://host:11434`, ohne das `/v1`.",
+        "**Hermes Agent:** kommt als benutzerdefinierter Endpunkt über die OpenAI-kompatible Adresse `http://127.0.0.1:11434/v1`. Die Dokumentation von Hermes warnt, dass ein lokales Modell bei großem Kontext Minuten brauchen kann, bis es zu antworten beginnt."
+      ],
+      "postParagraphs": [
+        "Keine der Dokumentationen misst die Geschwindigkeit ohne GPU, und wir haben nicht getestet. Ohne Grafikkarte hängt jede Antwort vom Prozessor ab, und ein Assistent mit langem Kontext wird langsam. Für schnelle Antworten bleibt das Modell beim Anbieter (API-Schlüssel oder Guthaben) der Weg. Das lokale Modell dient dem Datenschutz oder zum Testen, auf einem Tarif mit reichlich Speicher für das gewählte Modell: Die Dokumentation von OpenClaw sagt, dass der Speicher vom Modell, vom Kontext, vom Programm, das das Modell ausführt, und von allem anderen auf dem Server abhängt.",
+        "Beim verwalteten Tarif sagt das Hilfecenter von Hostinger, dass sich Ollama ausführen lässt, rät aber davon ab."
       ]
     },
     {
@@ -170,13 +186,13 @@
             "Hostinger installiert und pflegt den Assistenten"
           ],
           [
-            "Root-Zugriff und andere Programme auf demselben Server, etwa eine Website oder n8n",
+            "Weitere Programme auf demselben Server installieren, etwa eine Website oder n8n, und die Konfiguration selbst übernehmen",
             "VPS",
             "Sie haben die volle Kontrolle. Server-Updates und Sicherheit liegen bei Ihnen"
           ],
           [
             "KI-Modell auf dem Server selbst, ohne Anbieter-Schlüssel",
-            "VPS mit größerem Tarif oder Heim-Computer mit viel Speicher",
+            "VPS mit dem Speicher, den das Modell braucht, mit Reserve, oder Heim-Computer mit viel Speicher",
             "Der Speicher entscheidet alles. Die Rechnung zum Speicher des lokalen Modells steht in diesem Artikel"
           ],
           [
@@ -218,11 +234,11 @@
       ],
       "bullets": [
         "Modell in der Cloud, über den API-Schlüssel oder das KI-Guthaben von Hostinger: KVM 1 mit 4 GB als Ausgangspunkt.",
-        "Lokales Modell: KVM 4 mit 16 GB, der erste Tarif mit Reserve über der Untergrenze von 8 GiB des kleinsten lokalen Rezepts; die Leistung hängt von Modell und Kontext ab. Der KVM 8 mit 32 GB ist nur mit einem größeren lokalen Modell sinnvoll.",
+        "Lokales Modell: der Tarif mit Speicher übrig für das gewählte Modell; Speicher und Leistung hängen vom Modell, vom Kontext und vom Programm ab, das das Modell ausführt.",
         "Wer sich nicht um einen Server kümmern will: der verwaltete Weg, bei dem Hostinger den Assistenten installiert und aktualisiert.",
         "Zum Testen ohne Bezahlung: Oracle Always Free, mit dem Wissen, dass Oracle eine ungenutzte Instanz zurückholen kann."
       ],
-      "emphasis": "Laut Tabelle ist für alle, die das KI-Modell beim Anbieter laufen lassen, der KVM 1 mit 4 GB die richtige Wahl; für ein lokales Modell ist es der KVM 4 mit 16 GB, weil er der erste Tarif mit Reserve über der Untergrenze von 8 GiB des kleinsten lokalen Rezepts ist."
+      "emphasis": "Laut Tabelle ist für alle, die das KI-Modell beim Anbieter laufen lassen, der KVM 1 mit 4 GB die richtige Wahl; bei einem lokalen Modell ergibt sich der Tarif aus dem Speicher, den das Modell braucht und den die Dokumentation nicht festlegt."
     },
     {
       "heading": "Gutschein SONAR20",
@@ -235,8 +251,8 @@
       "heading": "Häufige Fragen",
       "bullets": [
         "Wie lautet der Hostinger-Gutschein? Der Hostinger-Gutschein ist SONAR20, mit 20 % Rabatt auf den ersten Zeitraum eines berechtigten Neukaufs: Geben Sie den Code im Feld „Have a coupon code?“ im Warenkorb ein und prüfen Sie vor der Zahlung die Zeile „Coupon applied“. Die Verlängerung wird zum Listenpreis berechnet, ohne Rabatt.",
-        "Was ist der Mindestserver für OpenClaw? Die offizielle Dokumentation nennt keine Mindestwerte für RAM, CPU oder Festplatte; die stabile Version verlangt Node 24.22.1 oder neuer (oder 26.12.1). Mit API-Schlüssel oder Guthaben ist der KVM 1 der Ausgangspunkt. Mit lokalem Modell gilt die Untergrenze von 8 GiB nur für das kleinste Rezept, und der KVM 4 ist dafür der erste mit Reserve.",
-        "Geht es ohne API-Schlüssel? Ja, mit lokalem Modell, aber dann ist der Speicher das Problem: Die Dokumentation nennt 8 GiB als Untergrenze für das kleinste lokale Rezept mit 64K Kontext und warnt, dass das weder garantiert, dass das Modell passt, noch, dass es gut läuft. Mit dem Guthaben von Hostinger brauchen Sie kein Konto bei einem KI-Anbieter, zahlen aber nach Nutzung.",
+        "Was ist der Mindestserver für OpenClaw? Die offizielle Dokumentation nennt keine Mindestwerte für RAM, CPU oder Festplatte; die stabile Version verlangt Node 24.22.1 oder neuer (oder 26.12.1). Mit API-Schlüssel oder Guthaben ist der KVM 1 der Ausgangspunkt. Bei einem lokalen Modell nennt die Dokumentation 8 GiB als Untergrenze nur für Qwen3.5 4B in llama.cpp, mit 64K Kontext, und nennt keinen Tarif.",
+        "Geht es ohne API-Schlüssel? Ja, mit lokalem Modell, aber dann ist der Speicher das Problem: Die Dokumentation nennt 8 GiB als Untergrenze für Qwen3.5 4B in llama.cpp mit 64K Kontext und warnt, dass das weder garantiert, dass das Modell passt, noch, dass es gut läuft. Mit dem Guthaben von Hostinger brauchen Sie kein Konto bei einem KI-Anbieter, zahlen aber nach Nutzung.",
         "Ist Oracle wirklich kostenlos? Das kann es sein, innerhalb der Always-Free-Grenzen und je nach regionaler Verfügbarkeit. Oracle kann eine ungenutzte Instanz anhand der Kriterien zur Auslastung von CPU, Netzwerk und, bei den A1, Speicher zurückholen, die Oracle veröffentlicht. Die Ressourcen und Bedingungen finden Sie oben.",
         "Mac mini oder VPS? Das hängt davon ab, ob der Computer 24 Stunden laufen kann. Wenn ja, spart der Betrieb zu Hause die Servergebühr; wenn nein, wählen Sie VPS oder den verwalteten Weg.",
         "Gilt SONAR20 auch für Personen, die schon Hostinger-Kunden sind? Ja, bei einem Neukauf: Wer bereits ein Konto hat und einen neuen Tarif oder ein neues Produkt abschließt, erhält ebenfalls die 20 %, außer bei der Domainregistrierung. Die Verlängerung eines Tarifs, den Sie schon haben, wird zum Listenpreis berechnet, ohne Rabatt."
@@ -269,12 +285,12 @@
   "decision": {
     "takeIf": [
       "das KI-Modell beim Anbieter bleibt, über den API-Schlüssel oder das KI-Guthaben von Hostinger: Der KVM 1 mit 4 GB reicht.",
-      "Sie ein lokales Modell betreiben: Der KVM 4 mit 16 GB ist der erste Tarif mit Reserve über der Untergrenze von 8 GiB des kleinsten lokalen Rezepts."
+      "Sie ein lokales Modell betreiben und den Tarif nach dem Speicher wählen, den das Modell braucht, mit Reserve für das System."
     ],
     "skipIf": [
-      "Sie ein lokales Modell betreiben und an den KVM 1 denken: 4 GB liegen unter der Untergrenze von 8 GiB des kleinsten lokalen Rezepts.",
+      "Sie ein lokales Modell betreiben und einen von der Dokumentation genannten Tarif erwarten: Sie nennt keinen.",
       "Sie sich nicht um einen Server kümmern wollen: Sehen Sie sich den verwalteten Weg an, bei dem Hostinger den Assistenten installiert und aktualisiert.",
-      "Sie kein größeres lokales Modell nutzen, denn der KVM 8 ist nur mit einem solchen sinnvoll."
+      "Sie für ein lokales Modell an den KVM 8 denken, ohne zu wissen, wie viel Speicher das Modell braucht."
     ]
   }
 }

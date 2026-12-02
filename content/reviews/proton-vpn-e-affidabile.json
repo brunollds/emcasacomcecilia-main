@@ -19,7 +19,7 @@
   "metaDescription": "Proton VPN è affidabile? Chi è l'azienda, cosa hanno controllato gli audit, se il piano gratuito è credibile e da cosa una VPN non ti protegge.",
   "publishedAt": "17 novembre 2026",
   "publishedAtISO": "2026-11-17",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-01",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -31,7 +31,7 @@
     {
       "heading": "Risposta rapida",
       "paragraphs": [
-        "[Proton VPN](/it/coupons/proton) ufficiale offre segnali verificabili di affidabilità: azienda svizzera identificata, app open source e audit indipendenti della politica senza log. Questo non garantisce anonimato né protezione da ogni truffa. Scarica dalle fonti ufficiali; secondo Proton, il piano gratuito non ha pubblicità né limiti di dati, mentre sotto spieghiamo condizioni e funzioni a pagamento."
+        "[Proton VPN](/it/coupons/proton) ufficiale ha un'azienda svizzera identificata, app open source e audit indipendenti pubblicati sulla politica senza log. Questo non garantisce anonimato né protezione da ogni truffa. Scarica dalle fonti ufficiali; secondo Proton, il piano gratuito non ha pubblicità né limiti di dati, mentre sotto spieghiamo condizioni e funzioni a pagamento."
       ]
     },
     {
@@ -120,7 +120,8 @@
       "heading": "Come contattare l'assistenza di Proton",
       "paragraphs": [
         "Proton gestisce l'assistenza tramite il [modulo di assistenza](https://protonvpn.com/support/contact) sul suo sito. Il centro assistenza dice che i piani a pagamento includono assistenza prioritaria e chat.",
-        "Per le questioni di fatturazione, scrivi dall'indirizzo email dell'account che ha l'abbonamento e conserva la prova d'acquisto. Se ti sei abbonato dentro l'app del telefono, lo store che ha effettuato l'addebito è quello che gestisce la disdetta."
+        "Per le questioni di fatturazione, scrivi dall'indirizzo email dell'account che ha l'abbonamento e conserva la prova d'acquisto. Se ti sei abbonato dentro l'app del telefono, lo store che ha effettuato l'addebito è quello che gestisce la disdetta.",
+        "Su Trustpilot, il profilo protonvpn.com consultato il 29/11/2026 mostrava un punteggio di 2,0 su 5 su circa mille recensioni. È un profilo rivendicato (da luglio 2019) che invita i clienti a lasciare recensioni e ha risposto al 98% di quelle negative, di solito entro 24 ore; questa percentuale misura le risposte pubblicate sulla piattaforma, non i casi risolti, e riflette segnalazioni su assistenza, app e addebiti distinte dall'audit tecnico dei log."
       ]
     },
     {
@@ -134,7 +135,7 @@
     {
       "heading": "Domande frequenti",
       "bullets": [
-        "Proton ha un codice sconto? Non c'è nessun codice: lo sconto del Black Friday, fino al 75% di sconto, si apre dai link di Cecília, e il prezzo compare sul sito di Proton, nella valuta del tuo paese, con il prezzo del rinnovo accanto.",
+        "Proton ha un codice sconto? Non c'è nessun codice: lo sconto compare nel prezzo, nella valuta del tuo paese, con il prezzo del rinnovo accanto. Gli sconti attuali sono nella pagina [coupon di Proton](/it/coupons/proton).",
         "Proton VPN è affidabile? I segnali verificabili sono favorevoli: azienda identificata, codice pubblico e audit annuali di Securitum sulla politica senza log, con report pubblicati. Queste prove non garantiscono anonimato né protezione da ogni truffa.",
         "Proton VPN gratis è affidabile? Proton dice che il piano gratuito non conserva log di attività, non ha pubblicità né limiti di dati, e che è finanziato dagli abbonati. I limiti sono 1 dispositivo e meno paesi.",
         "Proton VPN è un virus? No. L'app ufficiale è su Google Play e App Store con Proton AG come sviluppatore. Il rischio sta negli installer di terze parti e nelle versioni modificate.",
@@ -159,22 +160,28 @@
     ]
   },
   "cta": {
-    "text": "Se cerchi le funzioni a pagamento di Proton VPN, apri l'offerta dal nostro link e controlla totale iniziale e rinnovo. La guida Black Friday collegata confronta i prezzi.",
-    "label": "Ottieni fino al 75% di sconto con il link",
+    "text": "Se cerchi le funzioni a pagamento di Proton VPN, apri l'offerta dal nostro link e controlla totale iniziale e rinnovo. La guida VPN Plus collegata confronta i prezzi.",
+    "label": "Ottieni fino all'80% di sconto con il link",
     "url": "https://go.getproton.me/SH39K",
     "sponsored": true
   },
   "affiliate": "proton",
-  "editorialNote": "Scritto a partire dalle pagine e dai report pubblicati da Proton. Il nostro uso personale è limitato a Proton Mail. Il link è di affiliazione e può generare una commissione.",
+  "editorialNote": "Scritto a partire dalle pagine e dai report pubblicati da Proton e dai dati di Trustpilot. Il nostro uso personale è limitato a Proton Mail. Il link è di affiliazione e può generare una commissione.",
   "relatedArticles": [
+    {
+      "slug": "proton-vpn-conviene"
+    },
+    {
+      "slug": "proton-vpn-o-mullvad-it"
+    },
+    {
+      "slug": "proton-vpn-o-nordvpn-confronto"
+    },
     {
       "slug": "proton-vpn-rimborso-come-disdire"
     },
     {
       "slug": "black-friday-proton-offerte"
-    },
-    {
-      "slug": "proton-vpn-conviene"
     }
   ]
 }

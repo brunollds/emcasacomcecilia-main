@@ -19,7 +19,7 @@
   "metaDescription": "Proton VPN 安全吗？看公司是谁、审计检查了什么、免费套餐能不能信任，以及 VPN 无法防范哪些风险。",
   "publishedAt": "2026年11月17日",
   "publishedAtISO": "2026-11-17",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-01",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -31,7 +31,7 @@
     {
       "heading": "快速回答",
       "paragraphs": [
-        "[Proton VPN](/zh-hans/coupons/proton) 官方版有可核实的信任依据：瑞士运营公司、公开的应用源代码，以及无日志政策的独立审计。这些并不保证匿名或防住所有骗局。请从官方渠道下载，并结合 Proton 关于免费版无广告、无流量限制的说明，以及付费功能和收费条件来选择。"
+        "[Proton VPN](/zh-hans/coupons/proton) 官方版有瑞士运营公司、公开的应用源代码，以及已公布的无日志政策独立审计。这些并不保证匿名或防住所有骗局。请从官方渠道下载，并结合 Proton 关于免费版无广告、无流量限制的说明，以及付费功能和收费条件来选择。"
       ]
     },
     {
@@ -120,7 +120,8 @@
       "heading": "如何联系 Proton 客服",
       "paragraphs": [
         "Proton 通过其网站上的[支持表单](https://protonvpn.com/support/contact)处理客服。帮助中心表示付费套餐包含优先支持和聊天。",
-        "遇到账单问题，请用持有该订阅的账户所使用的电子邮件地址写信，并保留购买凭证。如果你是在手机应用内订阅的，取消要由向你收款的应用商店处理。"
+        "遇到账单问题，请用持有该订阅的账户所使用的电子邮件地址写信，并保留购买凭证。如果你是在手机应用内订阅的，取消要由向你收款的应用商店处理。",
+        "在 Trustpilot 上，2026 年 11 月 29 日查阅的 protonvpn.com 主页在约一千条评价中得分为 2.0/5。该主页自 2019 年 7 月起已由企业认领，会邀请客户评价，并对 98% 的差评作出了回复（通常在 24 小时内）；这一比例统计的是平台上的回复率而非问题解决率，反映的是客服、应用和扣费方面的投诉，与无日志技术审计分属不同维度。"
       ]
     },
     {
@@ -134,7 +135,7 @@
     {
       "heading": "常见问题",
       "bullets": [
-        "Proton 有优惠码吗？ 没有优惠码：最高 75% 折扣的黑色星期五优惠，通过 Cecília 的链接开启，价格会以你所在国家的货币显示在 Proton 网站上，旁边并列续订价格。",
+        "Proton 有优惠码吗？ 没有优惠码：折扣体现在价格里，以你所在国家的货币显示，旁边并列续订价格。当前折扣见 [Proton 优惠页面](/zh-hans/coupons/proton)。",
         "Proton VPN 安全吗？运营公司身份明确、应用代码公开，以及 Securitum 对无日志政策的年度审计和公开报告，都是可核实的正面依据。这些不保证匿名或防住所有骗局。",
         "免费的 Proton VPN 可以信任吗？按 Proton 的说法，免费套餐不记录活动日志，没有广告，也没有流量限制，并由付费用户出资支撑。局限是只能连 1 台设备，国家也较少。",
         "Proton VPN 是病毒吗？不是。官方应用在 Google Play 和 App Store 上架，开发者是 Proton AG。风险出在第三方安装包和修改过的版本。",
@@ -159,22 +160,28 @@
     ]
   },
   "cta": {
-    "text": "如果你需要 Proton VPN 的付费功能，请通过我们的链接打开优惠，确认首次付款总额和续订费用。相关黑色星期五指南比较了价格。",
-    "label": "通过链接领取最高 75% 折扣",
+    "text": "如果你需要 Proton VPN 的付费功能，请通过我们的链接打开优惠，确认首次付款总额和续订费用。相关 VPN Plus 指南比较了价格。",
+    "label": "通过链接领取最高 80% 折扣",
     "url": "https://go.getproton.me/SH39K",
     "sponsored": true
   },
   "affiliate": "proton",
-  "editorialNote": "本文依据 Proton 公布的页面与报告撰写。我们自己只使用过 Proton Mail。这个链接是联盟链接，可能为我们带来佣金。",
+  "editorialNote": "本文依据 Proton 公布的页面与报告以及 Trustpilot 的数据撰写。我们自己只使用过 Proton Mail。这个链接是联盟链接，可能为我们带来佣金。",
   "relatedArticles": [
+    {
+      "slug": "proton-vpn-worth-it-zh-hans"
+    },
+    {
+      "slug": "proton-vpn-or-mullvad-zh-hans"
+    },
+    {
+      "slug": "proton-vpn-vs-nordvpn-zh-hans"
+    },
     {
       "slug": "proton-vpn-refund-zh-hans"
     },
     {
       "slug": "proton-black-friday-zh-hans"
-    },
-    {
-      "slug": "proton-vpn-worth-it-zh-hans"
     }
   ]
 }

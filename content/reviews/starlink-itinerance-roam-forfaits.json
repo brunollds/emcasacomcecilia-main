@@ -1,0 +1,236 @@
+{
+  "id": 1563,
+  "slug": "starlink-itinerance-roam-forfaits",
+  "translationKey": "starlink-viagem-roam",
+  "locale": "fr",
+  "title": "Starlink Itinérance (Roam) : 100 Go ou illimité, usage en voiture, pause et parrainage",
+  "seoTitle": "Starlink Itinérance (Roam) : forfaits, voiture et pause",
+  "type": "Guide pratique",
+  "category": "guias-praticos-utilidade",
+  "reviewKind": "guia",
+  "author": {
+    "name": "Bruno Luiz",
+    "slug": "bruno-luiz",
+    "role": "Edição e análise",
+    "initials": "BL"
+  },
+  "authors": [
+    {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "Edição e análise",
+      "initials": "BL"
+    }
+  ],
+  "description": "Le 100 Go vaut dans votre pays ou votre région, l’Illimité va plus loin. Voyez ce que Starlink autorise en voiture et comment la pause touche le crédit de parrainage.",
+  "metaDescription": "Starlink Itinérance : 100 Go dans votre région, Illimité dans plus de 160 pays. Usage en mouvement jusqu’à 160 km/h là où c’est autorisé ; pause payante.",
+  "publishedAt": "28 novembre 2026",
+  "publishedAtISO": "2026-11-28",
+  "updatedAt": "2026-11-28",
+  "draft": false,
+  "isNew": true,
+  "hideFromPortugueseListings": true,
+  "image": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-fr.webp",
+  "imageAlt": "Van avec une antenne Starlink sur le toit, sur une piste entre rochers et montagnes. La couverture demande « Itinérance : 100 Go ou illimité ? ».",
+  "imageFit": "contain",
+  "imageAspect": "landscape",
+  "contentSections": [
+    {
+      "heading": "Réponse rapide",
+      "paragraphs": [
+        "Le forfait Starlink Itinérance 100 Go, à partir de 45 € par mois en France, convient aux trajets dans votre pays ou dans la région européenne ; au-delà, seul l’Illimité fonctionne, à partir de 95 €. Le nouveau client qui commande par le lien reçoit 45 € de bonus en France (crédit sur la facture) après avoir activé le kit et passé 60 jours d’affilée sur un forfait haut débit, et la pause pendant cette période interrompt le parrainage."
+      ],
+      "links": [
+        {
+          "label": "Voir les forfaits Itinérance et le bonus de 45 € (France)",
+          "href": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
+          "sponsored": true
+        }
+      ]
+    },
+    {
+      "heading": "Itinérance 100 Go ou Illimité : ce qui change entre les forfaits",
+      "paragraphs": [
+        "Votre région tranche entre les deux forfaits. Le 100 Go sert dans votre pays d’origine enregistré ou dans sa région regroupée (en Europe, la liste de Starlink comprend notamment l’Espagne, la France, l’Allemagne, l’Italie, le Portugal, la Suisse et le Royaume-Uni) ; l’Illimité est le seul forfait Itinérance qui fonctionne au-delà, dans plus de 160 pays et territoires, jusqu’à 30 jours à la fois.",
+        "Les deux annoncent jusqu’à 300 Mbit/s ou plus, sans garantie de débit. La différence tient à ce qui se passe après les 100 Go : Starlink indique que la connexion continue à bas débit, suffisant pour les e-mails, les messages et les appels, tandis que le streaming, les gros téléchargements et la visioconférence sont limités. La page elle-même estime que les 100 Go durent environ une semaine d’usage courant. Un week-end par mois à la campagne ou sur la route tient dans les 100 Go ; selon le calcul de Starlink, qui travaille depuis la route tout le mois dépasse.",
+        "Dans la région regroupée, l’Illimité n’a pas la limite de 30 jours, mais Starlink peut demander le transfert du compte si l’usage prolongé a lieu dans un autre pays. Hors de la région, l’Illimité exige de faire l’enregistrement de voyage avant d’utiliser Starlink hors du pays ou de la région du compte et, passés 30 jours à l’étranger, il reste trois issues : revenir dans votre pays ou région (le compteur repart à zéro), transférer le compte vers le nouveau pays ou passer à un forfait professionnel mondial. L’Itinérance 300 Go figure dans la liste des forfaits du parrainage, mais la page française ne vend que le 100 Go et l’Illimité."
+      ],
+      "comparisonTable": {
+        "caption": "Page Starlink Itinérance de la France et centre d’aide, consultés le 28/11/2026.",
+        "headers": [
+          "Ce qui change",
+          "Itinérance 100 Go",
+          "Itinérance Illimité"
+        ],
+        "rows": [
+          [
+            "Mensualité en France",
+            "À partir de 45 €",
+            "À partir de 95 €"
+          ],
+          [
+            "Données haut débit",
+            "100 Go par mois (environ une semaine d’usage courant, selon Starlink)",
+            "Illimitées"
+          ],
+          [
+            "Après les 100 Go",
+            "Internet illimité à bas débit (e-mails, messages et appels)",
+            "Pas de limite de données"
+          ],
+          [
+            "Hors de votre pays",
+            "Seulement dans le pays d’origine enregistré ou sa région regroupée (en France, l’Europe)",
+            "Plus de 160 pays, jusqu’à 30 jours d’affilée hors de la région, avec enregistrement de voyage"
+          ],
+          [
+            "En voiture, en mouvement",
+            "Oui, jusqu’à 160 km/h, là où c’est permis",
+            "Oui, jusqu’à 160 km/h, là où c’est permis"
+          ],
+          [
+            "Sur l’eau",
+            "Rivières, lacs et jusqu’à 12 milles nautiques de la côte",
+            "Rivières, lacs et côte ; haute mer avec le mode maritime, payé à part"
+          ],
+          [
+            "Pause",
+            "Mode veille avec frais mensuels",
+            "Mode veille avec frais mensuels"
+          ],
+          [
+            "Crédit de parrainage",
+            "Oui, pour les nouveaux clients",
+            "Oui, pour les nouveaux clients"
+          ]
+        ]
+      },
+      "image": {
+        "src": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+        "alt": "Un canoë sur une rivière à l’eau claire, sur une photo officielle de Starlink",
+        "caption": "Les forfaits Itinérance couvrent les rivières, les lacs et la côte. Photo officielle de Starlink.",
+        "objectFit": "contain",
+        "aspectRatio": 1.5429
+      }
+    },
+    {
+      "heading": "Starlink en voiture : ce que Starlink autorise en mouvement",
+      "paragraphs": [
+        "Pour utiliser l’antenne voiture en marche, le forfait doit être Itinérance. Starlink interdit l’usage en mouvement sur tous les forfaits Résidentiels, au nom de sa politique d’utilisation équitable : l’antenne de la maison ne peut donc pas prendre la route sans changer de forfait.",
+        "Sur les forfaits Itinérance, Starlink autorise l’usage en mouvement jusqu’à 160 km/h, là où c’est autorisé. Dans plusieurs pays, l’usage en mouvement sur terre est interdit et ne vaut qu’en mer : le centre d’aide cite le Japon, la Corée du Sud, l’Espagne, le Mexique, la Malaisie, l’Indonésie, les Émirats arabes unis et Oman, entre autres, et la liste complète est au lien ci-dessous. En Europe, le 100 Go peut couvrir la région européenne, mais en Espagne l’usage en mouvement sur terre est interdit. Côté antennes, la liste de Starlink pour l’usage en mouvement comprend la Mini, la Standard 4 et la Standard 4 X, ainsi que les Performance. Starlink ne recommande pas les modèles motorisés qui s’orientent seuls vers le ciel, et prévient qu’une installation incorrecte peut annuler la garantie.",
+        "Pour alimenter la Mini en voiture, la boutique Starlink vend un adaptateur voiture pour la Mini, qui se branche sur la prise de 12 à 24 V et rejoint l’antenne par un câble USB-C de 5 m ; vérifiez le prix dans la boutique de votre pays. Notre recommandation : l’antenne bien fixée, jamais posée en vrac sur le tableau de bord ou le siège.",
+        "Avec le forfait en pause, l’antenne ne peut pas être utilisée en mouvement, selon Starlink."
+      ],
+      "image": {
+        "src": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+        "alt": "Deux personnes autour d’un feu de camp à côté d’un van ouvert, avec l’antenne Starlink posée au sol au premier plan",
+        "caption": "Antenne installée au sol du campement, van à l’arrêt. Photo officielle de Starlink.",
+        "objectFit": "contain",
+        "aspectRatio": 2.1419
+      },
+      "links": [
+        {
+          "label": "Liste Starlink : où l’usage en mouvement est autorisé",
+          "href": "https://starlink.com/support/article/4497c64e-d214-803a-bd8d-1f0c957b894d"
+        }
+      ]
+    },
+    {
+      "heading": "Mettre en pause avec le mode veille et le crédit de parrainage",
+      "paragraphs": [
+        "Mettre l’Itinérance en pause ne remet pas le compte à zéro. Starlink remplace le forfait par le mode veille, qui coûte de petits frais mensuels et ne laisse qu’un internet lent pour les messages d’urgence et la réactivation dans les zones sans couverture.",
+        "La pause et la reprise se font depuis le compte sur starlink.com, dans Abonnements, avec l’option Gérer. Vous pouvez payer le forfait complet seulement les mois de voyage et les frais du mode veille les autres mois.",
+        "La pause compte pour qui est arrivé par le parrainage. Les conditions du programme demandent que le client parrainé active le kit et reste au moins 60 jours d’affilée sur un forfait haut débit, et le mode veille ne compte pas. D’après ces conditions, qui met en pause ou résilie avant interrompt l’abonnement continu et le parrainage ne se conclut pas. Notre calcul, avec les prix de la page française : deux mois d’affilée sur le 100 Go font à partir de 90 € de mensualités, et sur l’Illimité, à partir de 190 € ; le crédit de 45 € arrive ensuite, sur la facture, et ne réduit pas le prix du kit.",
+        "Le parrainage ne vaut que pour les nouveaux clients, avec la commande passée sur starlink.com par le lien. Une antenne achetée en magasin ou sur une place de marché, ou un compte transféré, est exclue. Les étapes de la commande sont sur la page du [lien de parrainage Starlink](/fr/coupons/starlink)."
+      ],
+      "links": [
+        {
+          "label": "Comment utiliser le parrainage Starlink",
+          "href": "/fr/reviews/starlink-lien-parrainage"
+        }
+      ]
+    },
+    {
+      "heading": "Mini ou Standard pour voyager",
+      "paragraphs": [
+        "Pour voyager en voiture, la Mini est l’antenne logique : elle pèse 1,10 kg, consomme de 25 à 40 W et fonctionne en 12 à 48 V ou en USB-C 100 W avec le câble officiel. La Standard consomme de 75 à 100 W sur une prise ordinaire, ce qui demande un onduleur ou une station d’énergie bien plus grosse.",
+        "Le prix du kit n’apparaît pas sur la page Itinérance ; la commande montre l’antenne et le prix pour votre adresse. La comparaison complète est dans le guide [Starlink Mini ou Standard](/fr/reviews/starlink-mini-ou-standard-quel-kit-choisir).",
+        "La Mini X que nous avons utilisée est restée à la maison, sur un forfait Résidentiel, et n’est pas montée en voiture. Ce qu’elle a donné en signal, en appli et en routeur est dans le [test à la maison de la Mini X](/fr/reviews/starlink-mini-x-test-maison-premieres-impressions)."
+      ],
+      "image": {
+        "src": "/images/reviews/starlink/starlink-mini-x-conteudo-caixa.webp",
+        "alt": "Antenne Starlink Mini X sortie de sa boîte, avec l’alimentation et le câble à côté",
+        "caption": "La Mini X utilisée à la maison, sur un forfait Résidentiel : antenne, alimentation et câble de la boîte.",
+        "objectFit": "contain",
+        "aspectRatio": 1.561
+      }
+    },
+    {
+      "heading": "Avant de souscrire Starlink Itinérance",
+      "checklist": {
+        "title": "Avant de valider la commande",
+        "items": [
+          "Le voyage sort-il de votre pays ou de la région regroupée ? Alors c’est l’Illimité ; le 100 Go ne fonctionne pas au-delà.",
+          "Vais-je faire de la visio ou du streaming sur la route plus d’une semaine par mois ? Alors le 100 Go ne suffit pas.",
+          "Est-ce que je sais que mettre en pause ou résilier avant 60 jours interrompt le parrainage ?",
+          "Ai-je ouvert la commande sur starlink.com par le lien de parrainage, et non dans un magasin ou sur une place de marché ?"
+        ]
+      }
+    },
+    {
+      "heading": "Quel forfait Itinérance choisir",
+      "paragraphs": [
+        "Pour voyager quelques fois par an dans votre pays ou votre région, l’Itinérance 100 Go suffit et coûte moins de la moitié de l’Illimité. Qui doit sortir de la région, ou a besoin de vidéo tous les jours sur la route, prend l’Illimité.",
+        "Si l’antenne reste à une seule adresse, l’Itinérance est de l’argent perdu : la voie est un forfait Résidentiel, expliqué dans le guide [Résidentiel 100, 200 Mbit/s ou Max](/fr/reviews/forfaits-starlink-100-200-mbps-ou-max). Pour la haute mer, aucun des deux ne suffit seul ; il faut Starlink Maritime ou le mode maritime de l’Illimité."
+      ],
+      "emphasis": "Pour la plupart des voyages dans votre pays ou votre région, le 100 Go suffit. L’Illimité ne se justifie qu’au-delà de la région ou pour du travail vidéo quotidien."
+    },
+    {
+      "heading": "Questions fréquentes",
+      "bullets": [
+        "Quel forfait Starlink utiliser en voiture ? Un forfait Itinérance, le 100 Go ou l’Illimité, avec usage en mouvement jusqu’à 160 km/h là où c’est autorisé. Les forfaits Résidentiels ne le permettent pas.",
+        "Que se passe-t-il après les 100 Go ? Internet continue à bas débit, suffisant pour les e-mails, les messages et les appels, mais la vidéo et les gros téléchargements sont limités.",
+        "Le Starlink Itinérance 100 Go fonctionne-t-il à l’étranger ? Seulement dans votre pays d’origine enregistré ou sa région regroupée (en Europe, toute la région). Au-delà, il faut l’Illimité, jusqu’à 30 jours à la fois.",
+        "Combien coûte la mise en pause du Starlink Itinérance ? Starlink facture de petits frais mensuels pour le mode veille, qui garde un internet lent pour les urgences et facilite la réactivation.",
+        "Existe-t-il un code promo pour le Starlink Itinérance ? Il n’y a pas de code promo. Ce qui existe, c’est le parrainage : le nouveau client qui commande par le lien reçoit 45 € de crédit sur la facture en France après deux mois d’affilée sur un forfait haut débit."
+      ]
+    }
+  ],
+  "decision": {
+    "takeIf": [
+      "vous voyagez quelques fois par an dans votre pays ou votre région et acceptez un internet lent après les 100 Go : le 100 Go suffit.",
+      "vous allez sortir de la région regroupée ou avez besoin de vidéo tous les jours sur la route : c’est l’Illimité."
+    ],
+    "skipIf": [
+      "l’antenne va rester à une seule adresse : le bon forfait est le Résidentiel.",
+      "vous avez besoin d’internet en haute mer : l’Itinérance couvre les rivières, les lacs et la côte, pas l’océan."
+    ]
+  },
+  "pros": [],
+  "cons": [],
+  "affiliate": "starlink",
+  "editorialNote": "Rédigé par Bruno Luiz d’après la page Starlink Itinérance, le centre d’aide et les conditions du parrainage. Nous n’avons pas testé l’Itinérance en voiture. Nous participons au parrainage et pouvons recevoir une récompense.",
+  "relatedArticles": [
+    {
+      "slug": "starlink-mini-ou-standard-quel-kit-choisir"
+    },
+    {
+      "slug": "starlink-mini-x-test-maison-premieres-impressions"
+    },
+    {
+      "slug": "forfaits-starlink-100-200-mbps-ou-max"
+    },
+    {
+      "slug": "starlink-lien-parrainage"
+    },
+    {
+      "slug": "starlink-engagement-resilier"
+    }
+  ],
+  "cta": {
+    "text": "La commande s’ouvre sur starlink.com par le lien de parrainage, avec les forfaits Itinérance et l’antenne prévue à votre adresse. Les 45 € de crédit arrivent sur la facture après deux mois d’affilée sur un forfait haut débit.",
+    "label": "Voir les forfaits Itinérance et le bonus de 45 € (France)",
+    "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
+    "sponsored": true
+  }
+}

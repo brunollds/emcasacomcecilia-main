@@ -170,6 +170,9 @@
   "editorialNote": "公式サイト、ヘルプセンター、Trustpilotの公開ページをもとに作成しています。当サイトは不安定な光回線の代わり・バックアップの回線として Starlink を契約しています。Starlinkの紹介プログラムに参加しており、リンクから申し込んで条件を満たすと報酬を受け取ることがあります。",
   "relatedArticles": [
     {
+      "slug": "starlink-mini-x-home-test-ja"
+    },
+    {
       "slug": "starlink-trustpilot-ja"
     },
     {

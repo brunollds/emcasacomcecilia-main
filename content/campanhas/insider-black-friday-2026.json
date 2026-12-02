@@ -15,6 +15,7 @@
       "tag": "ATÉ"
     }
   },
-  "source": "Banner da home de insiderstore.com.br (\"Já começou\", \"Black Week até 60% OFF\") e carrossel de /collections/black-friday-insider (\"Última chance até 60% OFF\", \"Kits com até 40% OFF\"), sem data de fim publicada, lidos no navegador em 23/11/2026",
-  "verifiedAt": "2026-11-23"
+  "source": "Banner da home de insiderstore.com.br (\"BLACK x7, último dia\": até 60% OFF, kits até 40% OFF, frete grátis e brindes cumulativos) e /collections/black-friday-insider, lidos no navegador em 01/12/2026; o \"último dia\" vale como fim",
+  "endsAt": "2026-12-01T23:59:59-03:00",
+  "verifiedAt": "2026-12-01"
 }

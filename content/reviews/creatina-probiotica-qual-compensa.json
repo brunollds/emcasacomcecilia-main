@@ -18,7 +18,7 @@
   "metaDescription": "O cupom PRO10EMCASACOMCECILIA dá até 10% OFF na Probiótica. Creatina de 300 g, 100 g, Creapure e monodose: qual compensa pelo preço por 100 g e por dose.",
   "publishedAt": "28 de outubro de 2026",
   "publishedAtISO": "2026-10-28",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-01",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/probiotica/creatina-probiotica-qual-compensa-capa-v2.webp",
@@ -83,7 +83,7 @@
         ]
       },
       "postParagraphs": [
-        "O pote de 300 g sai de R$ 75,10 de tabela por R$ 59,90, e é essa promoção que abre a distância para as outras versões. Sem ela, o pote ficaria em R$ 25,03 por 100 g, ainda o mais barato da linha. Com o cupom PRO10EMCASACOMCECILIA, até 10% (pode ser menos em alguns produtos), a conta de todas as versões cai um pouco; o cupom soma com as promoções da loja.",
+        "O pote de 300 g sai de R$ 75,10 de tabela por R$ 59,90, e é essa promoção que abre a distância para as outras versões. Sem ela, o pote ficaria em R$ 25,03 por 100 g, ainda o mais barato da linha. Com o cupom PRO10EMCASACOMCECILIA, de até 10% OFF, a conta de todas as versões cai; o cupom soma com as promoções da loja.",
         "A Pure Creatina da linha Monster fica fora desta tabela porque a porção dela é de 3 g, e não de 5 g. Ela está em \"Pure Creatina Monster: porção de 3 g\", com a conta própria."
       ]
     },
@@ -232,7 +232,7 @@
     {
       "heading": "Cupom PRO10EMCASACOMCECILIA",
       "paragraphs": [
-        "O PRO10EMCASACOMCECILIA dá até 10% OFF no site da Probiótica, com o percentual variando por produto: nem todo item recebe 10%. Cole o código no campo \"Cupom de Desconto\" do carrinho, clique em \"Adicionar\" e confira a linha \"Descontos\" no resumo. Vale em todas as formas de pagamento, para conta nova e antiga, e soma com as promoções da loja, inclusive o preço promocional do pote de 300 g, e com o desconto do Pix. Nos testes de novembro, o desconto nas creatinas foi de 2%, então as contas com 10% são o teto. O passo a passo está em [como usar o cupom da Probiótica](/reviews/cupom-probiotica-como-usar), e as regras do mês na [página do cupom Probiótica](/cupons/probiotica)."
+        "O PRO10EMCASACOMCECILIA dá até 10% OFF no site da Probiótica. Cole o código no campo \"Cupom de Desconto\" do carrinho, clique em \"Adicionar\" e confira a linha \"Descontos\" no resumo. Vale em todas as formas de pagamento, para conta nova e antiga, e soma com as promoções da loja, inclusive o preço promocional do pote de 300 g, e com o desconto do Pix. Com o código, os preços de todas as versões caem no carrinho. O passo a passo está em [como usar o cupom da Probiótica](/reviews/cupom-probiotica-como-usar), e as regras do mês na [página do cupom Probiótica](/cupons/probiotica)."
       ]
     },
     {
@@ -244,7 +244,7 @@
         "**Prefere dose pronta:** a [monodose de 30 sachês](https://www.probiotica.com.br/creatina-monodose/p?utm_source=creators&utm_medium=PRO10EMCASACOMCECILIA&utm_campaign=probi), a R$ 2,33 por dose. Custa mais que o dobro do pote de 300 g pela mesma creatina."
       ],
       "postParagraphs": [
-        "Quem tem objetivo de saúde, usa medicamento ou tem restrição alimentar fala com um nutricionista ou médico antes de escolher. Para comparar a creatina da Probiótica com a de outras marcas, veja [creatina com sabor: qual escolher](/reviews/creatina-com-sabor-qual-escolher) e o [guia da creatina Black Skull](/reviews/creatina-black-skull-qual-escolher), que usa a mesma conta por grama."
+        "Quem tem objetivo de saúde, usa medicamento ou tem restrição alimentar fala com um nutricionista ou médico antes de escolher. Para comparar a creatina da Probiótica com a de outras marcas pelo preço por 100 g, veja [Probiótica ou Integralmédica: whey e creatina pelo rótulo](/reviews/probiotica-ou-integralmedica), [creatina com sabor: qual escolher](/reviews/creatina-com-sabor-qual-escolher) e o [guia da creatina Black Skull](/reviews/creatina-black-skull-qual-escolher)."
       ],
       "emphasis": "Pelos números da tabela, para quem toma uma porção por dia a escolha é o pote de 300 g, porque tem o menor custo por grama, cerca de R$ 1 por porção de 5 g."
     },
@@ -275,6 +275,9 @@
   "affiliate": "probiotica",
   "editorialNote": "Guia pelo rótulo e pelo preço do dia; não usamos os produtos. Podemos receber comissão pela Probiótica.",
   "relatedArticles": [
+    {
+      "slug": "probiotica-ou-integralmedica"
+    },
     {
       "slug": "creatina-com-sabor-qual-escolher"
     },

@@ -34,7 +34,7 @@
   "metaDescription": "OpenClaw o Hermes Agent: interfaccia, memoria, costi IA, gestito o VPS. SONAR20: 20% sul primo periodo di un nuovo acquisto idoneo.",
   "publishedAt": "21 ottobre 2026",
   "publishedAtISO": "2026-10-21",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/hostinger/openclaw-ou-hermes-agent-capa-it-v2.webp",
@@ -45,7 +45,7 @@
     {
       "heading": "Risposta rapida",
       "paragraphs": [
-        "Scegli OpenClaw se vuoi molti canali di messaggistica e app native per telefono e computer, e Hermes Agent se vuoi un agente che impara dall'uso. Il software è gratuito in entrambi, e il piano gestito di [Hostinger](/it/coupons/hostinger) va bene per tutti e due. Con il codice SONAR20 hai il 20% di sconto sull'acquisto nuovo, non su rinnovi né domini."
+        "Scegli OpenClaw se vuoi molti canali di messaggistica e app native per telefono e computer, e Hermes Agent se vuoi un agente che impara dall'uso. Il software è gratuito in entrambi, e il piano gestito di [Hostinger](/it/coupons/hostinger) va bene per tutti e due. Nel nostro test nel carrello brasiliano, SONAR20 ha dato il 20% sul VPS ed è stato rifiutato sul gestito."
       ]
     },
     {
@@ -130,7 +130,7 @@
       ],
       "bullets": [
         "**Server o piano gestito.** Puoi eseguire l'agente sul tuo computer, affittare un VPS e amministrarlo tu, oppure affidarti all'installazione e alla manutenzione gestite. Confronta risorse e responsabilità operativa: la RAM da sola non garantisce che un carico giri senza bloccarsi.",
-        "**Su Hostinger.** OpenClaw e Hermes Agent compaiono nello stesso piano, «App di automazione con IA». Le opzioni di piano sono nella tabella qui sotto.",
+        "**Su Hostinger.** OpenClaw e Hermes Agent usano gli stessi piani di app gestite (APP 1 a APP 4), un'app per piano. Le opzioni di piano sono nella tabella qui sotto.",
         "**Modello IA.** L'assistente usa un modello esterno per rispondere. Il costo dipende dal modello scelto e dal numero di conversazioni, e i modi di pagare sono in «Prima di installare». Su Nous Portal, il prezzo non è indicato nella pagina del progetto."
       ],
       "postParagraphs": [
@@ -186,7 +186,7 @@
     {
       "heading": "Dove farlo girare su Hostinger",
       "paragraphs": [
-        "Il gestito va bene per entrambi. La tabella mostra il server di ogni opzione; i prezzi cambiano con la campagna del Black Friday, quindi controlla nel carrello."
+        "I piani gestiti vanno bene per entrambi, un'app per piano. La tabella mostra il server di ogni opzione; sul gestito SONAR20 è stato rifiutato nel nostro test nel carrello, e i prezzi cambiano con la campagna del Black Friday, quindi controlla nel carrello."
       ],
       "comparisonTable": {
         "headers": [
@@ -195,7 +195,7 @@
         ],
         "rows": [
           [
-            "Gestito (App di automazione con IA)",
+            "Gestito (APP 1 a APP 4)",
             "Hostinger installa, aggiorna e mantiene"
           ],
           [
@@ -225,7 +225,7 @@
     {
       "heading": "Coupon SONAR20",
       "paragraphs": [
-        "Inserisci **SONAR20** nel campo \"Have a coupon code?\" del carrello: 20% sul primo periodo di un nuovo acquisto idoneo, anche con account esistente. Sui cicli da 12, 24 e 48 mesi il 20% si applica; sui piani da 1 mese l'accettazione dipende dal piano, quindi controlla la riga \"Coupon applied\" nel carrello prima di pagare. La registrazione di domini è esclusa e il rinnovo si paga al prezzo di listino, senza sconto. Consulta le condizioni nella [pagina Hostinger](/it/coupons/hostinger).",
+        "Inserisci **SONAR20** nel campo \"Have a coupon code?\" del carrello: 20% sul primo periodo di un nuovo acquisto idoneo, anche con account esistente. Sui cicli da 12, 24 e 48 mesi il 20% si applica; sui piani da 1 mese l'accettazione dipende dal piano, quindi controlla la riga \"Coupon applied\" nel carrello prima di pagare. La registrazione di domini è esclusa e il rinnovo si paga al prezzo di listino, senza sconto. Sul gestito, il codice è stato rifiutato nel nostro test nel carrello brasiliano dell'APP 1 da 24 mesi. Consulta le condizioni nella [pagina Hostinger](/it/coupons/hostinger).",
         "Dove incollare il codice è spiegato in [come usare il coupon SONAR20](/it/reviews/coupon-hostinger-codice-invito)."
       ]
     },
@@ -238,6 +238,7 @@
         "Serve saper programmare? Per avviare il gestito no: scegli i canali e incolli il token. Nel VPS serve conoscere le basi dei server, come root, Docker e aggiornamenti. Programmare entra in gioco solo se vuoi mettere mano al codice del progetto.",
         "È sicuro? Dipende da come lo usi. Le due politiche di sicurezza chiedono la stessa cautela: uso da parte di una persona o di un team che si fida a vicenda, senza esposizione diretta a internet e con controllo di ciò che installi da terzi.",
         "Quale scegliere se uso già Claude Code? Claude Code è uno strumento per programmare nel terminale e non sostituisce nessuno dei due. Entrambi accettano la chiave di Anthropic: OpenClaw elenca Anthropic tra i provider, e il README di Hermes Agent riporta la chiave di Anthropic tra i segreti. Se vuoi un agente che impara dall'uso, Hermes Agent si adatta meglio. Se vuoi molti canali e un'app sul telefono, OpenClaw.",
+        "SONAR20 vale sul gestito? Non nel nostro test: nel carrello brasiliano dell'APP 1 da 24 mesi, il codice è tornato come non valido. Sul VPS, il 20% è stato applicato.",
         "Un cliente Hostinger esistente può usare SONAR20? Sì, su un nuovo acquisto idoneo con lo stesso account; il rinnovo del servizio attuale è escluso. Offre il 20% sul primo periodo, e anche la registrazione di dominio è esclusa. Controlla il totale nel carrello."
       ]
     }

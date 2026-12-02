@@ -67,7 +67,12 @@ chamar de cupom; 20% só no primeiro período e sem somar com outros cupons.
 
 **Agentes de IA (21/10/2026).** São quatro briefings em 10 idiomas: [[openclaw-hostinger-gerenciado-ou-vps]], [[melhor-vps-para-openclaw]], [[openclaw-ou-hermes-agent]] e [[paperclip-ai-hostinger]].
 
-**Hostinger ou GoDaddy (06/11/2026).** [[hostinger-ou-godaddy]] sai nos 10 idiomas (`translationKey` `hostinger-ou-godaddy`). Fora do PT, os preços são os do mercado internacional em dólar e a comparação usa o Premium, porque o Single não existe no site internacional.
+**Hostinger ou GoDaddy (06/11/2026).** [[hostinger-ou-godaddy]] sai nos 11 idiomas (`translationKey` `hostinger-ou-godaddy`). Fora do PT, os preços da comparação com a GoDaddy são os do mercado internacional em dólar (com quadros `-barras-` próprios em `US$`) e usam o Premium, porque o Single não existe no site internacional.
+
+**Vitrines regionais, renovação de 12 meses e cancelamento (reforço de 29/11/2026, [[hostinger-reforco-fatos-2911]]).**
+- **Escada de moeda por idioma:** vitrines regionais oficiais em `/br` (`BRL`), global (`USD`), `/es` (`EUR`) + `/mx` (`MXN`), `/fr` (`EUR`), `/de` (`EUR`), `/it/hosting` e `/it/vps` (`EUR` — `/it/hosting-web` dá erro e `/it/hosting-vps` dá `404`), `/jp` (`JPY`, sem banner de Black Friday na home), `/kr` (`KRW`), `/hk` (`zh-CN` em `CNY`; `/tw` e `/cn` dão `404`, então `zh-hant` usa o global em `USD`) e `/eg` (`E£`) + `/ma` (`MAD`) como referências árabes ao lado do global em `USD`.
+- **Ciclo real da renovação no carrinho:** o card da vitrine fala em "pelo mesmo período", mas em todas as vitrines testadas em `29/11/2026` o `Single` e o `Premium` de 48 meses renovaram **a cada 12 meses** (`R$ 23,99/mês` e `R$ 38,99/mês` no `/br`; `$10.99/mo` no global), enquanto o `Unlimited` de 48 meses renovou por 48 meses e o `VPS KVM 2` de 24 meses por 24 meses. Nunca multiplicar mensalidade por `12` ou `48` (regra de 19/11).
+- **Cancelamento da renovação automática:** pela ajuda oficial em inglês (`support/1583234`, atualizada em nov/2026), o caminho é `Perfil → Faturamento → Assinaturas → Gerenciar → Cancelar assinatura` (`Manage → Cancel subscription`). A página em português (`br/support/1583234`) seguia defasada havia 7 meses (mostrando `Faturas → Serviços → três pontinhos`).
 - Ninguém do site usa OpenClaw, Hermes ou Paperclip.
 - O OpenClaw e o Hermes gerenciados trazem créditos de IA. O Paperclip gerenciado não traz: o cliente usa as próprias chaves.
 
@@ -89,3 +94,35 @@ conforme `docs/GUIA-MIDIA-EDITORIAL.md`.
 - **Tela de pagamento:** cartão, Google Pay, PayPal, Apple Pay, Pix por QR Code, boleto, NuPay e Coingate.
 - **Uso real:** usamos a hospedagem, o e-mail e o VPS da Hostinger, e este site roda lá. Não precisa perguntar de novo nos briefings. Sem números de velocidade ou tempo no ar, que não medimos.
 - **Nota fiscal (ajuda da Hostinger, 10/11):** "tax-compliant invoices" só na UE e Irlanda do Norte, na Índia e na Indonésia.
+
+## Testes de 29/11/2026 (SONAR20 digitado no carrinho, sem link e sem login)
+
+Preços de Black Friday; os 20% saíram do preço que o carrinho já mostrava.
+
+| Site | Plano | Antes | Depois |
+|---|---|---|---|
+| /br (coleta passada pelo Bruno) | Single 48 meses | R$ 287,52 | R$ 230,02 |
+| /br | Single 12 meses | R$ 143,88 | R$ 115,10 |
+| /br | Premium 48 meses | R$ 479,52 | R$ 383,62 |
+| /br | VPS KVM 2, 24 meses | R$ 1.031,76 | R$ 825,41 |
+| /br | VPS KVM 2, 12 meses | R$ 599,88 | R$ 479,90 |
+| /br | VPS KVM 2, 1 mês | R$ 56,99 | R$ 45,59 |
+| /br | Cloud Startup 1 mês | R$ 139,99 | R$ 111,99 |
+| /br | Single e Premium 1 mês | R$ 29,99 e R$ 48,99 | "O cupom é inválido" |
+| global, USD (coleta passada pelo Bruno) | Premium 48 meses | $95.52 | $76.42 |
+| global, USD | Unlimited 48 meses | $133.92 | $107.14 |
+| global, USD | VPS KVM 2, 24 meses | $210.96 | $168.77 |
+| global, USD | VPS KVM 2, 1 mês | $13.99 | $11.19 |
+| /es, EUR (sessão de cupons, Chrome) | Premium 48 meses | 85,92 € | 68,74 € |
+| /fr, /de e /it, EUR | Premium 48 meses | 95,52 € | 76,42 € |
+| /jp, JPY | Premium 48 meses | 14.352 ienes | 11.482 ienes |
+| /kr, KRW | Premium 48 meses | ₩133.392 | ₩106.714 |
+| /br (sessão H20/H21) | VPS KVM 1, 24 meses | R$ 719,76 | R$ 575,81 (R$ 23,99/mês); renova R$ 59,99/mês |
+| /br (sessão H20/H21) | Aplicativos gerenciados APP 1 (n8n e OpenClaw), 24 meses | R$ 647,76 (R$ 26,99/mês; renova R$ 49,99/mês) | "O cupom é inválido" |
+| /br (sessão H20/H21) | APP 1 12 meses e 1 mês; APP 2 24 meses | R$ 359,88, R$ 44,99 e R$ 935,76 | "O cupom é inválido" |
+
+- **Gerenciado sem o SONAR20:** os Aplicativos gerenciados (APP 1 a APP 4, os mesmos do OpenClaw, do Hermes Agent, do Paperclip e do n8n) recusaram o código em todo período testado. Corrigido nas famílias `openclaw-hostinger-gerenciado-ou-vps` e `melhor-vps-para-openclaw`, que diziam R$ 19,99/mês com o cupom (teste de 21/10). Reler fora da Black Friday.
+
+- Regionais: a moeda sai do cookie `currency_code` (o seletor "Moneda" do /es oferece EUR e USD); visto do Brasil, a linha de impostos ficou em zero. O /es em dólar mostrava o Premium a US$ 100,32, acima do global.
+- Sem site regional para chinês tradicional nem árabe (/tw, /cn e /ae-ar não existem; /ar é a Argentina, em espanhol; /hk existe em chinês simplificado): essas páginas seguem com o dólar do global.
+- `metaTitle` e `metaDescription` não mudam (pedido do Bruno: /en/coupons/hostinger subiu em "hostinger 20% off referral").

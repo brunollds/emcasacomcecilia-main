@@ -1,0 +1,79 @@
+# Dr. Peanut (slug: dr-peanut) — Leituras Brutas Consolidadas v1.2 (30/11/2026)
+
+Data da coleta: 2026-11-30 (America/Sao_Paulo)
+URL limpa: https://www.drpeanut.com.br/ (sem parâmetros de afiliado, sem login, sem dados pessoais; carrinho esvaziado para 0 itens ao final)
+Higiene: Nenhum código próprio da loja ou de criadores/terceiros foi reproduzido neste arquivo ou nas capturas.
+
+================================================================================
+1. VITRINE, CAMPANHA ATIVA, POLÍTICAS E CATÁLOGO VTEX (30/11/2026)
+================================================================================
+- Faixa de topo: "FRETE GRÁTIS PARA AS REGIÕES SUL E SUDESTE, EM COMPRAS ACIMA DE R$ 149,90 | DEMAIS REGIÕES, PARA COMPRAS ACIMA DE R$ 199,90. APROVEITE!"
+- Campanha ativa na home (Doctor November, sem data de término impressa):
+  * Slide 1 (/assinaturapro): "DOCTOR NOVEMBER | ATÉ 20% OFF ASSINATURA DOCTOR | INDIQUE E GANHE + 5% OFF ADICIONAL NAS ASSINATURAS" (1 pasta 250 g = 4%, 2 = 8%, 3 = 12%, 4+ = 20%; exclusivo 250 g).
+  * Slide 2 (/combo-leve-8-pague-5-e-ganhe-brindes-8-pasta-250g--1-wafer-e-1-alfajor/p): "LEVE 8 PAGUE 5 | *BRINDES: 1 ALFAJOR + 1 WAFER + 1 PASTA" (R$ 129,45).
+  * Slide 3 (/busca/pasta-600g?map=ft): "COMPROU, GANHOU! | 3 ALFAJORES EM COMPRAS DE DR. PEANUT 600G".
+  * Slide 4 (/combos): institucional "DR. PEANUT PASTA DE AMENDOIM Nº 1 NO BRASIL".
+- Contagens operacionais de catálogo em 30/11 (apenas registro bruto, fora do texto publicado): /black-friday, /blackfriday e /mais-vendidos retornam 0 itens ("Categoria não encontrada"); /promocoes lista 4 combos; /combos lista 68 itens; /pastas-de-amendoim lista 19 potes distribuídos em 12 sabores únicos.
+- Sabores de pasta de amendoim à venda em 30/11 (12 sabores únicos; 250 g R$ 25,89 de R$ 28,90; 600 g R$ 59,89 de R$ 64,90; Pix com 3% de desconto no modal "Ver todas as condições"; parcelamento até 4x sem juros):
+  * Em 250 g (8 sabores): Avelã, Bombom Italiano, Bueníssimo, Caramelo Salgado (exclusivo 250 g), Cookies & Cream, Doce de Leite, Leite em Pó e Pistache.
+  * Em 600 g (11 sabores): Avelã, Banoffee (https://www.drpeanut.com.br/pasta-de-amendoim-sabor-banoffee/p — título "Uma edição especial irresistível 600g" e selo "EDIÇÃO ESPECIAL" / "SPECIAL EDITION", botão Adicionar ao Carrinho ativo), Beijinho (https://www.drpeanut.com.br/pasta-de-amendoim-sabor-beijinho/p — linha regular, botão Adicionar ao Carrinho ativo), Bombom Italiano, Brownie, Bueníssimo, Chocolate Branco, Cookies & Cream, Doce de Leite, Leite em Pó e Pistache.
+  * Combos de 600 g em /combos: além de Cookies Lovers e Bueníssimo (Duo R$ 110,20, Trio R$ 158,11, Quarteto R$ 203,63), há combos mistos e de outros sabores como Combo Best Sellers (Avelã, Bueníssimo e Cookies & Cream 600 g, R$ 158,11), Combo Elite (Cookies & Cream, Bombom Italiano e Brownie 600 g, R$ 158,11), Combo Banoffee Lovers 600 g (R$ 110,20) e Combo Dream Team 600 g (R$ 203,63).
+- Snacks (/snacks) e Whey (/whey-protein) em 30/11:
+  * Doctor Bar (display 8 x 62 g, R$ 122,03): 5 sabores (Avelã, Cookies & Cream, Doce de Leite, Chocolate com Coco e Speculoos).
+  * Doctor Wafer (25 g): avulso (Cookies & Cream e Doce de Leite, R$ 11,46), display de 12 (Avelã, Cookies & Cream e Doce de Leite, R$ 137,52), Kit Sortido 6 Wafers (R$ 65,34) e Kit Sortido 12 Wafers (R$ 130,68).
+  * Alfajor (35 g): vistos na vitrine de 30/11 nos sabores Avelã (https://www.drpeanut.com.br/alfajor-sabor-avela-35g/p, R$ 12,99 avulso e Display 12 un. por R$ 155,88) e Leite em Pó (R$ 12,99 avulso). Tabela nutricional publicada na galeria do Alfajor Avelã (35 g): 158 kcal, carboidratos 15 g, açúcares totais 0,8 g, açúcares adicionados 0 g (sem linha de polióis), proteínas 4,6 g, gorduras totais 9 g, gorduras saturadas 3,7 g, fibras 2 g e sódio 41 mg (por 100 g: 449 kcal, 13 g proteína, 2,4 g açúcares totais, 11 g saturadas, 117 mg sódio). As páginas dos alfajores continuam sem lista de ingredientes nem aviso de alérgicos em texto (/faq informa que os alfajores contêm glúten).
+  * 100% Whey Dr. Peanut - Max Titanium (900 g, R$ 224,39): 5 sabores em estoque (Doce de Leite, Paçoca, Bueníssimo, Avelã e Bombom Italiano).
+- Políticas institucionais:
+  * /politica-de-frete-gratis: R$ 149,90 em SP capital, Sudeste e Sul; R$ 199,90 em Centro-Oeste, Nordeste e Norte; calculado após cupom de desconto ou vale-presente na modalidade mais econômica.
+  * /politica-de-brindes: "O recebimento do brinde está condicionado ao valor final pago após os descontos de cupons, Pix e demais formas de pagamento." Exige seleção no carrinho antes de finalizar; troca apenas por defeito (30 dias alimentos / 90 dias duráveis).
+  * /politica-de-troca-e-devolucoes e /contato: arrependimento em 7 dias corridos (frete pela loja, lacre intacto); troca comum com frete de ida e volta pelo cliente; defeito em 30 dias (alimentícios) ou 90 dias (duráveis); SAC sac@supley.com.br (trocas) e sac@drpeanut.com.br / 4004-2696 seg. a sex. 10h–16h (/contato).
+
+================================================================================
+2. TESTES REAIS NA SACOLA VTEX (/checkout/#/cart, CEP 01310-100, BOTÃO COMPRAR)
+================================================================================
+2.1. Teste A — Multicategoria (5 itens via botão Adicionar ao Carrinho, CEP 01310-100):
+- Pasta Bueníssimo 250 g: R$ 25,89 -> R$ 23,30 (-10,00%)
+- Pasta Avelã 600 g: R$ 59,89 -> R$ 53,90 (-10,00%)
+- Combo os Favoritos da Galera 250 g: R$ 68,35 -> R$ 61,51 (-10,01%)
+- Doctor Wafer Cookies & Cream 25 g: R$ 11,46 -> R$ 10,31 (-10,03%)
+- 100% Whey Dr. Peanut 900 g Doce de Leite: R$ 224,39 -> R$ 201,95 (-10,00%)
+- Totais: Subtotal R$ 389,98 | Descontos R$ -39,01 (10% em todos os itens) | Entrega Grátis (Mais econômica, até 8 dias úteis) | 3 brindes mantidos (Doctor Wafer Avelã 25 g, Kit 2 Doctor Wafer Cookies & Cream 25 g e Kit 3 Alfajores Avelã) | Total R$ 350,97.
+
+2.2. Teste B — Cruzamento do piso de frete grátis e faixa de brinde (6x Pasta Bueníssimo 250 g via botão Adicionar ao Carrinho, CEP 01310-100):
+- Antes do DREMCASACOMCECILIA: Subtotal R$ 155,34 | Entrega Grátis (Mais econômica, até 8 dias úteis) | 2 brindes selecionados (Doctor Wafer Avelã 25 g + Kit 2 Doctor Wafer Cookies & Cream 25 g) | Total R$ 155,34.
+- Com DREMCASACOMCECILIA: Subtotal R$ 155,34 | Descontos R$ -15,54 (produtos = R$ 139,80, abaixo de R$ 149,90) | Entrega R$ 14,28 (Mais econômica, até 8 dias úteis) | Brinde Doctor Wafer Avelã 25 g removido automaticamente (permaneceu Kit 2 Doctor Wafer Cookies & Cream 25 g) | Total R$ 154,08 (economia em dinheiro de R$ 1,26 frente ao pedido sem cupom, porém com cobrança de frete e perda de um brinde; subir o carrinho para voltar ao mínimo de R$ 149,90 pós-desconto recupera ambos).
+
+================================================================================
+3. RECLAME AQUI (30/11/2026 — https://www.reclameaqui.com.br/empresa/dr-peanut/)
+================================================================================
+- 6 meses (01/05/2026 a 31/10/2026): Boa 7,9/10 | 51 reclamações | 100% respondidas | 0 aguardando | 85,3% resolvidas | 64,7% voltariam | 34 avaliadas | nota 6,76 | 9 dias e 6 horas (idêntico a 22/11/2026; avaliações verificadas de compra: 4,7/5 em 96 avaliações).
+- 12 meses (01/11/2025 a 31/10/2026): Boa 7,9/10 | 172 reclamações | 100% respondidas | 87,6% resolvidas | 65,2% voltariam | 89 avaliadas | nota 6,72 | 9 dias e 9 horas.
+- Geral: Boa 7,3/10 | 1.242 reclamações | 99,1% respondidas | 9 aguardando | 81% resolvidas | 59,8% voltariam | 647 avaliadas | nota 5,67 | 7 dias e 4 horas.
+- Ação: aguardar a virada semestral em 01–02/12/2026 para atualizar juntos dr-peanut-reclame-aqui-nota-reputacao e dr-peanut-e-confiavel.
+
+================================================================================
+4. SEARCH CONSOLE, BING/COPILOT, TRAVAS DE 30 DIAS E ACERVO PT (17 ARTIGOS)
+================================================================================
+- GSC 28d (+dr-peanut, 14 URLs): 17 cliques | 1.862 impressões | CTR 0,9% | posição média 7,2 (+5 multi-loja sem dr-peanut no slug: +2 cliques, +452 imp).
+- GSC 7d vs 7d anterior (+dr-peanut): 3 vs 3 cliques | 523 vs 491 impressões (+6,5%) | posição 7,4 vs 7,3.
+- Top páginas 28d:
+  1) /reviews/dr-peanut-melhor-sabor: 9 cliques | 641 imp | pos 5,5 (#2 orgânico no Google BR para "dr peanut melhor sabor"; 7d: 212 vs 124 imp)
+  2) /reviews/dr-peanut-ou-la-ganexa: 6 cliques | 217 imp | pos 4,6
+  3) /cupons/dr-peanut: 0 cliques | 244 imp | pos 9,9 (em !cupom dr peanut: 81 imp na pos 9,6; em !cupom dr. peanut: 28 imp na pos 10,7 — líder clara da consulta exata)
+  4) /reviews/dr-peanut-e-saudavel: 1 clique | 190 imp | pos 7,5
+  5) /reviews/dr-peanut-e-boa: 0 cliques | 153 imp | pos 8,8
+  6) /reviews/whey-dr-peanut-max-titanium: 0 cliques | 142 imp | pos 7,3
+  7) /reviews/cupom-dr-peanut-primeira-compra: 1 clique | 53 imp | pos 12,3
+- Bing Webmaster Tools (30D/7D) e Copilot: 0 impressões, 0 cliques e 0 citações nos relatórios exportados.
+- 17 artigos em PT (11 exclusivos + 6 multi-loja) com seoTitle e metaDescription travados até 03–23/12/2026 (nenhum seoTitle/metaDescription alterado neste PR).
+
+================================================================================
+5. DEMANDA EXTERNA PARA A FRENTE B (SEM GO — AGUARDANDO JOB 1)
+================================================================================
+- Google Trends (Brasil, âncora "dr peanut" = 70,57 em 12m / 53,35 em 90d):
+  * Produtos: "pasta de amendoim dr peanut" 25,13 (12m) / 13,28 (90d); "whey dr peanut" 9,25 (12m) / 2,51 (90d); "alfajor dr peanut" 0,26 (12m).
+  * Concorrentes de pasta: "la ganexa" 15,21 (12m) / 4,80 (90d); "pasta de amendoim growth" 3,57 (12m) / 0,78 (90d); "power one pasta de amendoim" 3,49 (12m) / 1,12 (90d); "pasta de amendoim nutrata" 1,04 (12m).
+- Candidatos de Frente B (sem GO ainda):
+  1) Dr. Peanut ou Power1One (reserva A5, formato X ou Y, uma marca concorrente sem link/cupom/foto): #1 duelo não coberto em "pasta de amendoim dr peanut ou ", permite comparar a integral 100% amendoim e o sabor Beijinho das duas marcas, e a SERP não tem AI Overview nem duelo dedicado.
+  2) Dr. Peanut ou Growth (reserva A5, pasta de amendoim pelo rótulo e preço por 100 g).
+  3) Doctor Bar (ampliação futura do guia snacks-dr-peanut-qual-escolher quando Speculoos publicar tabela completa; wafers Morango e Pistache vistos na Meta Ads aguardam entrada no site) e M6 (Dr. Peanut no Mercado Livre ou no site, sujeita ao GO do Bruno e confirmação do link no painel).

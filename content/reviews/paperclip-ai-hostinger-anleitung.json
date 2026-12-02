@@ -34,7 +34,7 @@
   "metaDescription": "Paperclip AI: was es ist, wer es pflegt, was sich überprüfen lässt und wie Sie es bei Hostinger betreiben, verwaltet oder als VPS.",
   "publishedAt": "21. Oktober 2026",
   "publishedAtISO": "2026-10-21",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/hostinger/paperclip-ai-hostinger-capa-de-v2.webp",
@@ -45,7 +45,7 @@
     {
       "heading": "Kurze Antwort",
       "paragraphs": [
-        "Paperclip organisiert Teams aus KI-Agenten mit Rollen, Zielen, Budgets und Freigaben, verbunden mit den Modellen über Ihre eigenen Konten. Bei [Hostinger](/de/coupons/hostinger) entscheidet vor allem die Serververwaltung: Hostinger im verwalteten Tarif oder Sie selbst beim VPS. Der Code SONAR20 gibt 20 % auf Neukäufe, nicht auf Verlängerungen oder Domains."
+        "Paperclip organisiert Teams aus KI-Agenten mit Rollen, Zielen, Budgets und Freigaben, verbunden mit den Modellen über Ihre eigenen Konten. Bei [Hostinger](/de/coupons/hostinger) entscheidet vor allem die Serververwaltung: Hostinger im verwalteten Tarif oder Sie selbst beim VPS. In unserem Test im brasilianischen Warenkorb gab SONAR20 20 % auf den VPS und wurde bei der verwalteten Option abgelehnt."
       ]
     },
     {
@@ -122,7 +122,7 @@
           ],
           [
             "Backups",
-            "Hostinger, laut der Seite des verwalteten Angebots",
+            "Erscheinen in der Hilfe der verwalteten Apps als „demnächst“",
             "Wöchentlich, laut der VPS-Seite"
           ],
           [
@@ -143,7 +143,7 @@
         ]
       },
       "postParagraphs": [
-        "**Das verwaltete Angebot passt zu Ihnen, wenn** Sie Paperclip laufen haben wollen, ohne etwas zu installieren, nicht wissen, was Root oder Docker ist, und es vorziehen, dass Hostinger sich um Datenbank, Updates und Backups kümmert.",
+        "**Das verwaltete Angebot passt zu Ihnen, wenn** Sie Paperclip laufen haben wollen, ohne etwas zu installieren, nicht wissen, was Root oder Docker ist, und es vorziehen, dass Hostinger sich um Datenbank und Updates kümmert (das Backup der verwalteten Option erscheint in der Hilfe als „demnächst“).",
         "**Der VPS passt zu Ihnen, wenn** Sie andere Programme auf demselben Server betreiben wollen, etwa eine Website oder n8n (ein Automatisierungswerkzeug), sich mit Servern auskennen oder es lernen wollen und Datenbank und Konfiguration unter Ihrer Kontrolle haben möchten.",
         "Zur Erstattung: Die 180-Tage-Regel für VPS ist dieselbe wie im [Artikel über das Vertrauen in Hostinger](/de/reviews/ist-hostinger-serioes), der die Richtlinie des Unternehmens liest. Für frühere VPS-Erstattungen gilt ein Intervall von 180 Tagen; prüfen Sie Bedingungen und Ausschlüsse in der [Erstattungsrichtlinie](https://www.hostinger.com/legal/refund-policy) vor dem Kauf."
       ],
@@ -159,14 +159,14 @@
     {
       "heading": "Gutscheincode SONAR20",
       "paragraphs": [
-        "Geben Sie **SONAR20** im Feld \"Have a coupon code?\" im Warenkorb ein: 20 % im ersten Zeitraum eines berechtigten Neukaufs, auch mit bestehendem Konto. Bei Laufzeiten von 12, 24 und 48 Monaten greifen die 20 %; bei Tarifen mit 1 Monat hängt die Annahme vom Tarif ab, prüfen Sie daher vor der Zahlung die Zeile \"Coupon applied\" im Warenkorb. Domainregistrierung ist ausgeschlossen, und die Verlängerung wird zum Listenpreis ohne Rabatt berechnet. Bedingungen stehen auf der [Hostinger-Seite](/de/coupons/hostinger). Wo Sie den Code einfügen, steht unter [so verwenden Sie den Code SONAR20](/de/reviews/hostinger-gutschein-empfehlungscode)."
+        "Geben Sie **SONAR20** im Feld \"Have a coupon code?\" im Warenkorb ein: 20 % im ersten Zeitraum eines berechtigten Neukaufs, auch mit bestehendem Konto. Bei Laufzeiten von 12, 24 und 48 Monaten greifen die 20 %; bei Tarifen mit 1 Monat hängt die Annahme vom Tarif ab, prüfen Sie daher vor der Zahlung die Zeile \"Coupon applied\" im Warenkorb. Domainregistrierung ist ausgeschlossen, und die Verlängerung wird zum Listenpreis ohne Rabatt berechnet. Bei der verwalteten Option wurde der Code in unserem Test im brasilianischen Warenkorb für APP 1 mit 24 Monaten abgelehnt. Bedingungen stehen auf der [Hostinger-Seite](/de/coupons/hostinger). Wo Sie den Code einfügen, steht unter [so verwenden Sie den Code SONAR20](/de/reviews/hostinger-gutschein-empfehlungscode)."
       ]
     },
     {
       "heading": "Drei Möglichkeiten zum Start: Wählen Sie eine aus",
       "bullets": [
         "**Auf Ihrem Computer betreiben.** Die offizielle README verlangt Node.js 24.11 oder neuer. Prüfen Sie die Version mit dem Befehl node -v im Terminal und führen Sie dann npx paperclipai@latest onboard --yes aus. Die Oberfläche öffnet sich unter http://localhost:3100, und die Postgres-Datenbank wird von selbst angelegt. Es entstehen keine Serverkosten, aber Paperclip läuft nur, solange der Computer eingeschaltet ist. Wenn Sie Claude oder Codex abonniert haben, erlaubt die README auch die Anmeldung über das Abonnement, ohne API-Schlüssel, mit installiertem Python 3 und dem Programm des Anbieters.",
-        "**Das verwaltete Angebot buchen.** Bestellen Sie den Plan „KI-Automatisierungs-Apps“ mit 24 Monaten und dem Code SONAR20 im Warenkorb. Nach der Bestellung bereitet Hostinger die Instanz und die Datenbank vor. Sie melden sich im Panel an, verbinden Ihre Agenten und tragen einen KI-Schlüssel ein (oder nutzen das ChatGPT-Abonnement).",
+        "**Das verwaltete Angebot buchen.** Bestellen Sie einen verwalteten App-Tarif (APP 1 ist der kleinste) mit 24 Monaten; SONAR20 wurde dafür in unserem Test abgelehnt. Nach der Bestellung bereitet Hostinger die Instanz und die Datenbank vor. Sie melden sich im Panel an, verbinden Ihre Agenten und tragen einen KI-Schlüssel ein (oder nutzen das ChatGPT-Abonnement).",
         "**Oder einen VPS mit Docker buchen.** Wählen Sie einen KVM-Tarif (der KVM 1 ist der günstigste) und in der Liste der Anwendungen Paperclip, das Hostinger mit einem Klick installiert. Im Docker Manager des Panels öffnen Sie Paperclip, tragen die Schlüssel ein und aktualisieren die Version per Button. Die Sicherheit des Servers, die Passwörter und die Systemupdates bleiben bei Ihnen."
       ]
     },
@@ -184,6 +184,7 @@
         "Ist Paperclip vertrauenswürdig? Überprüfen lässt sich, dass der Code öffentlich ist, dass das Repository das Paperclip-Team (Paperclip Labs, Inc. im Copyright-Hinweis) als Verantwortlichen nennt und dass Sicherheitslücken über einen offiziellen Kanal auf GitHub gemeldet werden.",
         "Braucht man einen API-Schlüssel? In den meisten Fällen ja. Beim verwalteten Angebot akzeptiert Hostinger einen API-Schlüssel von OpenAI, Anthropic, Gemini oder Cursor oder ein aktives ChatGPT-Abonnement. Beim VPS verlangt die Seite, dass man eigene Schlüssel mitbringt. Auf dem Computer akzeptiert die README auch das Abonnement von Claude oder Codex, ohne API-Schlüssel.",
         "Läuft es mit Ollama? Das hängt vom Agenten ab, den Sie verbinden. Die README von Paperclip nennt Ollama nicht, ein Programm, um ein KI-Modell auf dem eigenen Computer auszuführen. OpenClaw dokumentiert zum Beispiel lokale Modelle; bei Paperclip liegt das Modell beim Agenten, den Sie verbinden.",
+        "Gilt SONAR20 bei der verwalteten Option? In unserem Test nicht: Im brasilianischen Warenkorb für APP 1 mit 24 Monaten kam der Code als ungültig zurück. Beim VPS wurden die 20 % angewendet.",
         "Gilt SONAR20 auch für Personen, die schon Hostinger-Kunden sind? Ja, bei einem Neukauf: Wer bereits ein Konto hat und einen neuen Tarif oder ein neues Produkt abschließt, erhält ebenfalls die 20 %. Die Verlängerung eines Tarifs, den Sie schon haben, wird zum Listenpreis berechnet, ohne Rabatt."
       ]
     }
@@ -191,7 +192,7 @@
   "pros": [],
   "cons": [],
   "cta": {
-    "text": "Verwenden Sie den Code SONAR20 im Gutscheinfeld des Warenkorbs oder öffnen Sie den Link: 20 % im ersten Zeitraum. Die 20 % gelten für jeden Neukauf; die Verlängerung wird zum Listenpreis berechnet, ohne Rabatt.",
+    "text": "Verwenden Sie den Code SONAR20 im Gutscheinfeld des Warenkorbs oder öffnen Sie den Link: 20 % im ersten Zeitraum eines berechtigten Neukaufs, wie beim VPS. Bei der verwalteten Option wurde der Code in unserem Test abgelehnt; die Verlängerung wird zum Listenpreis berechnet, ohne Rabatt.",
     "label": "Die Tarife mit SONAR20 ansehen",
     "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
     "sponsored": true
@@ -213,7 +214,7 @@
   "hideFromPortugueseListings": true,
   "decision": {
     "takeIf": [
-      "Sie Paperclip laufen haben wollen, ohne etwas zu installieren, und es vorziehen, dass Hostinger sich um Datenbank, Updates und Backups kümmert: dann passt das verwaltete Angebot.",
+      "Sie Paperclip laufen haben wollen, ohne etwas zu installieren, und es vorziehen, dass Hostinger sich um Datenbank und Updates kümmert, im Wissen, dass das Backup der verwalteten Option noch als „demnächst“ erscheint: dann passt das verwaltete Angebot.",
       "Sie nicht wissen, was Root oder Docker ist: das verwaltete Angebot nimmt Ihnen das ab."
     ],
     "skipIf": [

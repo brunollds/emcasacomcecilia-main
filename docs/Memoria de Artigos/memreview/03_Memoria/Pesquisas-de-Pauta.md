@@ -587,3 +587,81 @@ São 44 artigos, de 20/01 a 06/11/2026, em 5 páginas ([categoria](https://cupom
 - **Viraram** as propostas NT8 a NT11, a seção da professora dentro da NT2 (NT2+) e o FAQ de presente da Gocase (GC+), na
   [[Fila-de-Pautas]] (seção 3), sem GO.
 - **Ficou de fora:** pet, sogro, cesta de Natal, panetone sem açúcar, lembrancinha e bebê (motivos na Fila).
+
+## ZZ Mall: pacote inicial (28/11/2026)
+
+- **Gatilho:** parceria aprovada pelo ZZInflu em 28/11; o Bruno pediu os artigos de como usar, primeira compra e "é boa?" (dossiê [[ZZ-Mall]], PR #1542).
+- **Autocompletar e leitura do site:** em [[zz-mall-fatos-2811]]. "É boa" e "vale a pena" não têm sugestão; "é confiável", "é original", "é da arezzo" e "reclame aqui" têm.
+- **Viraram** a ZM1 a ZM5, na seção 1 da [[Fila-de-Pautas]]: ZM4 (cupom das marcas na ZZ Mall, pela busca "arezzo/schutz/vans zz mall") e ZM5 (Reclame Aqui: Regular, 6,7 de maio a outubro de 2026) com GO do Bruno no mesmo dia.
+- **Trava:** o % muda com a Black Friday (15% e 20% no teste de 28/11; a regra é 10% em produto sem remarcação). Redação só depois do reteste de dezembro.
+
+## ZZ Mall: segunda leva (30/11/2026)
+
+- **Origem:** relatório colado pelo Bruno em 30/11 (Trends 12 meses com âncora "zz mall", anúncios da loja na Meta, sacola com Vans). As buscas pelas marcas vendidas superam a do nome da loja.
+- **Conferido aqui:** só o autocompletar de 30/11 das buscas citadas; todas aparecem, salvo "vans ultrarange vale a pena".
+- **Viraram** as propostas ZM6 a ZM9 na seção 3 da [[Fila-de-Pautas]], sem GO.
+
+## Max Titanium: segunda leva (30/11/2026)
+
+Relatório colado pelo Bruno em 30/11 (Trends de novembro, SERP, anúncios da Max na Meta, estoque); só o autocompletar foi relido aqui, em 30/11. Propostas MX5 a MX8 na [[Fila-de-Pautas]].
+
+- **Autocompletar, 30/11:** "horus elite" → max titanium, pré treino, 390g, tabela nutricional, "hórus elite 390g pré treino 400mg cafeína max titanium". "horus max titanium" → 150g, 300g, é bom, composição, sabores. "barra de proteína max titanium" → crisp, dark chocolate truffle, tem açúcar, tabela nutricional, 90g, 41g, cookies, 28g. "power protein bar" → max titanium, 90g, 41g, tabela nutricional, dark chocolate truffle. "max titanium ou dark lab" → creatina, whey, "qual melhor creatina", "qual melhor whey", "dark lab ou max titanium qual o melhor". "adaptogen ou max titanium" → whey, creatina, "qual melhor whey", "qual creatina é melhor"; o inverso também sugere.
+- **Do relatório, não relido:** SERP de "horus elite" sem artigo editorial no Top 5 (página da Max, ML, Amazon, Reel e Shopee); anúncios de parceria ativos da Power Protein Crispy; Dark Lab atrás só de Growth e Integralmédica entre os duelos no Trends de 12 meses, com "whey protein dark lab" em aumento repentino; os três sabores do Hórus Elite e os três formatos de barra em estoque; Multimax sem estoque.
+- **Artigos no ar que tocam o tema:** `pre-treino-max-titanium-horus-ou-egide` (Hórus, Égide, Night Train; sem o Elite), `barra-de-proteina-qual-escolher` (Max só citada), `black-skull-ou-dark-lab`, `max-titanium-ou-growth`, `-ou-integralmedica`, `-ou-dux`, `-ou-probiotica`.
+
+## Probiótica: Frente B, hipercalórico e pré-treino (30/11/2026)
+
+Relatório colado pelo Bruno em 30/11; autocompletar relido aqui em 30/11. Propostas PB1 e PB2 na [[Fila-de-Pautas]].
+
+- "massa nitro probiotica" → é boa, engorda, é whey, para que serve, é hipercalórico, baunilha, tabela nutricional, chocolate, morango.
+- "hipercalórico probiotica" → 3200, 3kg, massa nitro, zero lactose, como tomar, é bom, tabela nutricional, morango. "mass monster probiotica" → 3200. "massa nitro ou mass monster": sem sugestão.
+- "epic probiotica" → para que serve, pré treino, frutas vermelhas, tabela nutricional, 300g, "pre workout epic probiotica".
+- "pré treino probiotica" → frutas vermelhas, epic, sachê, maçã verde, melancia, é bom, tabela nutricional, sem cafeína, 300g.
+- No ar: `probiotica-e-boa` cita o Mass Monster 3200 (3 kg) e o Massa Nitro (refil) num parágrafo de hipercalórico; nenhum artigo cita o Epic.
+
+## Black Skull: Frente B, termogênico, aminoácidos e barra (30/11/2026)
+
+Relatório colado pelo Bruno em 30/11 (catálogo VTEX, Trends e SERP; números do relatório, não relidos aqui). Autocompletar conferido aqui em 30/11:
+
+- "thermo flame black skull": para que serve, é bom, como tomar, efeitos colaterais, tabela nutricional, emagrece, composição, 60 caps. "thermo flame": 120 caps, composição.
+- "bcaa black skull": como tomar, é bom, para que serve, 30 cápsulas, em pó, 100 cápsulas, 2400, 30 tablets. "9eaa black skull": para que serve, como tomar, 300g.
+- "whey bar black skull": zero lactose, tem açúcar, tabela nutricional, brownie, morango, 45g, pistache, chocolate. "barra black skull": zero lactose, brownie, pistache, gourmet, tabela nutricional. "gourmet zero black skull" puxa o whey Gourmet Zero Lactose, não a barra.
+
+No acervo em 30/11: nenhum artigo sobre o Thermo Flame (só citado em `black-skull-mercado-livre-ou-site`), nenhum sobre BCAA ou 9EAA da Black Skull, e a Whey Bar só no comparativo `barra-de-proteina-qual-escolher`. Viraram as propostas BK1 a BK3 na Fila.
+
+## Dr. Peanut: Frente B, duelos da pasta de amendoim (30/11/2026)
+
+Relatório colado pelo Bruno em 30/11 (Trends, SERP e Meta Ads; números do relatório, não relidos aqui). Autocompletar conferido em 30/11:
+
+- "pasta de amendoim dr peanut ou ": power one, la ganexa, growth, nutrata (e "engorda ou emagrece", geladeira, antes ou depois do treino, doce de leite).
+- "dr peanut ou growth" existe sozinho; "dr peanut ou power one" só na forma com "pasta de amendoim".
+- "power one pasta de amendoim": integral, é boa, tabela nutricional, chocolate com avelã, ingredientes, 1kg, crocante.
+- "doctor bar": dr peanut, speculoos, chocolate com coco, doce de leite.
+- "dr peanut mercado livre": whey, avelã, cupom, pasta, 600g, alfajor, pistache, buenissimo.
+
+Viraram as propostas DP1 (Power One) e DP2 (Growth) na Fila; a M6 ganhou a nota do link.
+
+## Onda 2 de dezembro: réveillon e Natal (01/12/2026)
+
+Lista colada pelo Bruno em 01/12 (sessão das datas comerciais). Autocompletar conferido em 01/12 (presença, não volume):
+
+- "sandalia reveillon": 2025, masculina, 2026, feminina, branca, dourada, rasteira, plataforma, prata. "sandalia dourada": salto bloco, salto fino, salto baixo, arezzo, santa lolla.
+- "bolsa presente natal" e "bolsa arezzo presente": sem variações.
+- "maquiagem reveillon": 2026, pele morena, pele negra, simples, dourada, olhos, fácil. "maquiagem natal": natalina, infantil, simples, 2026. "maquiagem que não derrete": no calor, como fazer.
+- "gocase personalizada": garrafa, bolsa, com foto, com nome, capinha, logo, copo, empresa, mala. "presente personalizado amigo secreto": sem variações.
+- "cachorro medo de fogos": o que fazer, sintomas, remédio, como acalmar, faixa. "abafador de som para cachorro": funciona, caseiro, pequeno, cobasi, fogos, petz, grande.
+- "yesstyle gift set": gift sets, makeup, skincare, full size, black friday. "yesstyle holiday": advent calendar, holidays, holiday set. "kit presente coreano": sem variações.
+
+No acervo em 01/12: `presente-amigo-secreto-feminino` é a NT1 (branch `feat/natal-nt1-nt2`); `look-natal-reveillon-2026-clea-store` já cobre roupa de festa (não sapato); nenhum artigo sobre sandália, maquiagem de festa, personalizado da Gocase, fogos ou kits da YesStyle.
+
+## Arm Fitness: pacote de entrada (01/12/2026)
+
+Loja nova (PR #1624). Autocompletar de 01/12 (presença, não volume):
+
+- "arm fitness": reclame aqui, é bom, é confiável, cupom, cupom primeira compra, rastreamento, é boa, mercado livre, atacado.
+- "cupom arm fitness": primeira compra, 15, app, mercado livre, desconto.
+- "arm fitness é boa": legging arm fitness é boa, roupa fitness arm é boa. "arm fitness reclame aqui": oficial, loja.
+- "arm fitness legging": com bolso. "arm fitness ou": movie fitness, outlet.
+- Natal: "presente de natal fitness" e "kit fitness feminino presente" sem variações; "presente para quem treina mulher", "presente natal roupa de academia" e "legging de presente" sem sugestão.
+
+No acervo em 01/12: nenhum artigo da Arm Fitness; `presente-natal-quem-treina` (25/10, sem a Arm Fitness) cobre presente para quem treina, com outras lojas.

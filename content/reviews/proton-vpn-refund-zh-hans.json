@@ -19,7 +19,7 @@
   "metaDescription": "如何取消 Proton VPN 并申请退款：30 天期限、会让申请被拒的条件，以及如何避免续订扣款。",
   "publishedAt": "2026年11月17日",
   "publishedAtISO": "2026-11-17",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-01",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -31,7 +31,7 @@
     {
       "heading": "快速回答",
       "paragraphs": [
-        "申请 [Proton VPN](/zh-hans/coupons/proton) 退款前，请先确认收款方和首次购买日期。直接向 Proton 购买时，须按条款条件在 30 天内取消并向客服申请退款。Google Play 或 Apple 付款请走下文的专门流程；只取消订阅不会退回款项。"
+        "如果 Proton 收取了 [Proton VPN](/zh-hans/coupons/proton) 的订阅费用，请先取消，并在首次购买后 30 天内通过客服表单申请退款，须符合条款条件。如果扣款来自 Google Play 或 App Store，请按收据上注明的应用商店流程处理，详见下文。只取消订阅不会退回款项。"
       ]
     },
     {
@@ -50,7 +50,7 @@
     {
       "heading": "如何在网站上取消续订",
       "paragraphs": [
-        "以下步骤来自 [Proton VPN 帮助中心](https://protonvpn.com/support/cancel-vpn-subscription)，我们在 2026 年 11 月 17 日阅读过。按钮名称按该页面上的显示列出。"
+        "以下步骤来自 [Proton VPN 帮助中心](https://protonvpn.com/support/cancel-vpn-subscription)，我们在 2026 年 12 月 1 日阅读过。按钮名称按该页面上的显示列出。"
       ],
       "bullets": [
         "到 account.protonvpn.com 登录你的账户。",
@@ -139,7 +139,7 @@
     {
       "heading": "如何避免被续订扣款",
       "paragraphs": [
-        "续订周期以优惠说明和收据为准，可能与最初的合同期限不同。条款说明，你会按续订当时有效的价格被收费，而促销价只涵盖第一个周期。在 Proton 以美元计价的合作伙伴页面上，2 年 VPN Plus 套餐前 24 个月收费 59.76 美元，之后每 12 个月以 83.88 美元续订。价格会随国家和币种而变。",
+        "续订周期以优惠说明和收据为准，可能与最初的合同期限不同。条款说明，你会按续订当时有效的价格被收费，而促销价只涵盖第一个周期。在我们今天阅读的 Proton 价格页面上，1 年 VPN Plus 套餐第一年收费 53.88 美元，之后每 12 个月以 83.88 美元续订。价格会随国家和币种而变。",
         "以下适用于 VPN Plus：要停止续订，条款要求你在续订日之前取消。不必等到前一天。因为付费套餐会持续到已付款周期结束，你可以订阅后立刻取消，仍然能用完你付费的所有内容。",
         "把下一个扣款日记在日历上，并提前几天提醒自己。如果你是通过手机应用商店订阅的，请在应用商店的订阅页面查看日期。"
       ],
@@ -161,7 +161,7 @@
     {
       "heading": "常见问题",
       "bullets": [
-        "Proton 有优惠码吗？ 没有优惠码：最高 75% 折扣的黑色星期五优惠，通过 Cecília 的链接开启，价格会以你所在国家的货币显示在 Proton 网站上，旁边并列续订价格。",
+        "Proton 有优惠码吗？ 没有优惠码：折扣体现在价格里，以你所在国家的货币显示，旁边并列续订价格。当前折扣见 [Proton 优惠码](/zh-hans/coupons/proton)。",
         "Proton VPN 会退款吗？直接向 Proton 购买时，条款规定首次购买后 30 天内取消并申请可获全额退款，每位用户限一次，并受付款方式限制。Google Play 和 App Store 付款请按对应章节的专门流程办理。",
         "如何取消 Proton VPN？在网站上登录，打开 Subscription，进入 Cancel subscription，按步骤完成到提交原因为止。如果你是通过 Google Play 或 App Store 订阅的，请在应用商店的订阅页面取消。",
         "我已经取消却还是被扣款，该怎么办？先确认是谁向你收款。通过手机应用商店购买的订阅，要在应用商店取消。如果在完成取消之后，款项仍来自 Proton，请附上日期和收据给客服写信。",
@@ -187,7 +187,7 @@
   },
   "cta": {
     "text": "如果你还在考虑订阅，请通过我们的链接打开 Proton 优惠，确认总额和续订费用。已有订阅的取消或退款，请使用本指南所列的对应渠道。",
-    "label": "通过链接领取最高 75% 折扣",
+    "label": "通过链接领取最高 80% 折扣",
     "url": "https://go.getproton.me/SH39K",
     "sponsored": true
   },
@@ -198,10 +198,13 @@
       "slug": "proton-vpn-trust-zh-hans"
     },
     {
-      "slug": "proton-black-friday-zh-hans"
+      "slug": "proton-unlimited-worth-it-zh-hans"
     },
     {
       "slug": "proton-vpn-worth-it-zh-hans"
+    },
+    {
+      "slug": "proton-black-friday-zh-hans"
     }
   ]
 }

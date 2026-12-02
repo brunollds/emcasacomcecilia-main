@@ -299,6 +299,9 @@
   "editorialNote": "本指南依據 Starlink 公開訂購頁、官方性能規格（DOC-1470-99699-90 與 DOC-1414-37800-64）及說明中心文件（886607c4 等）編寫。我們參與 Starlink 推薦計畫，透過本頁連結註冊並符合規則時可能獲得獎勵。",
   "relatedArticles": [
     {
+      "slug": "starlink-mini-x-home-test-zh-hant"
+    },
+    {
       "slug": "starlink-cancel-zh-hant"
     },
     {

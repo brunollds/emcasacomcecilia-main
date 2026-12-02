@@ -3,7 +3,7 @@ import homeEventsConfig from '@/../content/home-events.json';
 import { recipes, publishedReviews } from '@/lib/data';
 import { getReviewCanonicalPathname } from '@/lib/content/review-i18n';
 import { getActiveCoupons, getCouponBySlug } from '@/lib/couponsData';
-import { getCouponHubEntries, getCouponHubLastVerified, getCouponHubPath } from '@/lib/couponHub';
+import { getCouponHubEntries, getCouponHubUpdatedAt, getCouponHubPath } from '@/lib/couponHub';
 import { TRANSLATED_LOCALES, getCouponStorePath, getTranslatedCouponRoutes } from '@/lib/couponTranslations';
 import { getStoreArticlePageSlugs, getStoreArticlesPage, getStoreArticlesPath } from '@/lib/homeStores';
 import { getEventHubPage, getEventHubPaths } from '@/lib/homeEvents';
@@ -114,7 +114,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: coupon.lastVerified,
   }));
 
-  // Lojas com página em outros idiomas (hoje só a SHEIN); a versão em PT já está em couponRoutes.
+  // A versão em PT de cada loja já está em couponRoutes.
   const translatedCouponRoutes: MetadataRoute.Sitemap = getTranslatedCouponRoutes().map(({ locale, slug }) => ({
     url: `${BASE_URL}${getCouponStorePath(slug, locale)}`,
     priority: 0.75,
@@ -127,7 +127,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${BASE_URL}${getCouponHubPath(locale)}`,
     priority: 0.75,
     changeFrequency: 'weekly' as const,
-    lastModified: getCouponHubLastVerified(getCouponHubEntries(locale)),
+    lastModified: getCouponHubUpdatedAt(getCouponHubEntries(locale)),
   }));
 
   // A página de perguntas de cada idioma (/<locale>/faq); a de português é /faqs, em staticRoutes.
@@ -190,7 +190,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: 'weekly' as const,
     lastModified: maxIsoDate(
       newestDate(publishedReviews.filter((review) => !review.hideFromListings && review.locale === locale)),
-      getCouponHubLastVerified(getCouponHubEntries(locale))
+      getCouponHubUpdatedAt(getCouponHubEntries(locale))
     ),
   }));
 

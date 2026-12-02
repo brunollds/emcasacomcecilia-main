@@ -1,0 +1,100 @@
+# Leituras brutas — Cléa Store (`slug: clea-store`) — Reforço `v1.2` (`2026-11-29`)
+
+Coleta somente-leitura realizada em `2026-11-29` (`America/Sao_Paulo`) no site oficial `https://www.cleastore.com.br/`, perfil público `https://www.reclameaqui.com.br/empresa/clea-store/`, Google Search Console (`sc-domain:emcasacomcecilia.com`), Bing Webmaster Tools (`emcasacomcecilia.com`), Google Autocomplete (`hl=pt-BR&gl=BR`), Google Trends (`geo=BR`), SERPs orgânicas do Google Brasil e Biblioteca de Anúncios da Meta (`view_all_page_id=898103703614709`). Nenhum dado pessoal foi inserido no checkout e o carrinho terminou esvaziado (`0` itens).
+
+---
+
+## 1. Vitrine, campanha de `29/11/2026`, rodapé e políticas institucionais (`cleastore.com.br`)
+
+- **Faixa superior (`29/11/2026`)**: `"🔥 SÓ HOJE: FRETE GRÁTIS + T-SHIRT GRÁTIS EM QUALQUER COMPRA!"` com contador regressivo apontando para meia-noite de `29/11` e botão `"Ver Produtos"` (`/black-friday`).
+- **Marquee**: `"🔥 BLACK FRIDAY CLÉA STORE • SÓ HOJE: FRETE GRÁTIS + T-SHIRT OVERSIZED GRÁTIS EM TODAS AS COMPRAS DO SITE •"`.
+- **Cyber Monday**: sem menção na home, cabeçalho ou rodapé; `/cyber-monday` resolve para `/busca?q=cyber-monday` sem produtos correspondentes.
+- **Rodapé institucional (`cleastore.com.br`)**:
+  - Bloco `Pagamento`: exibe apenas o texto `"Cartão de crédito ou PIX"` e 7 ícones (`Visa`, `Mastercard`, `Diners Club`, `Elo`, `Hipercard`, `American Express` e `Pix`), **sem mencionar número de parcelas** (não traz `"6x"`, `"4x"` nem `"3x"`).
+  - Selo Trustvox / Reclame Aqui (`#trust-seal`): `4.8` (`AVALIAÇÕES CONFIÁVEIS`).
+  - Sub-rodapé: `CLÉA STORE CNPJ: 27.310.985/0001-08` (plataforma Vnda / Olist).
+  - Endereço da sede (rodapé de `/checkout`, `/p/privacidade` e `/p/termos-de-uso`): `Rua Erwino Menegotti, 1589 - Água Verde, Jaraguá do Sul - SC, CEP 89254-565` (`Clea Store LTDA`). Não há endereço de loja física publicado em `/p/sobre-a-marca` nem em `/p/central-atendimento`.
+  - Atendimento (`/p/fale-com-atendente`): WhatsApp `(47) 99269-5656`, `"Seg à Sex das 8h às 18h e Sábado das 8h às 12h"`; DPO em `/p/privacidade`: `privacidade@cleastore.com.br`.
+  - Perfis oficiais (`/p/perfil-oficial`): Instagram `@Clea.Store`, TikTok `@Cleastore` e Pinterest (sem link para Shopee).
+- **Divergência institucional sobre parcelamento (`29/11/2026`)**:
+  - `/p/formas-de-pagamento`: `"As compras com cartão podem ser parceladas em até 3 sem juros. A parcela mínima permitida é de R$ 50,00."` | Pix: `"O prazo para a confirmação do pagamento via PIX é de 1 hora."` (sem desconto extra de Pix).
+  - `/p/termos-de-uso`: prevê parcelamento em até `12x`, sendo até `4x sem juros`, com parcela mínima de `R$ 10`, além de `"Cada cliente pode utilizar apenas um voucher por pedido"` e `"Atualmente, o nosso site foi projetado para atender exclusivamente a compras realizadas por pessoas físicas"`.
+- **Entrega (`/p/politica-de-entrega`)**: não fixa piso numérico de frete grátis no texto da política (remete à simulação por CEP no carrinho; prazo de expedição de até `1` a `3` dias úteis após aprovação do pagamento). Fora da ação `"só hoje"` de `29/11`, a faixa anterior anunciava `frete grátis acima de R$ 599` (reconferir em `01/12/2026`).
+- **Troca e devolução (`/p/troca-e-devolucao` e `/p/termos-de-uso`)**:
+  - Arrependimento: `7 dias corridos` após o recebimento; devolução grátis: `30 dias corridos` após o recebimento; defeito: `90 dias corridos` após o recebimento; código de postagem Correios válido por `7 dias corridos`.
+  - Reembolso: crédito/vale na loja (validade `360 dias`, liberado no sábado seguinte ao recebimento segundo `/p/troca-e-devolucao`, ou até `7 dias` em `/p/termos-de-uso`), Pix em até `6 dias úteis` na mesma conta ou estorno no cartão em `30 a 60 dias` (`CLEASTORE` na fatura). `"O valor do frete será adicionado em seu estorno se todos os produtos do pedido forem devolvidos, os valores creditados como bônus (cashback, cupons e frete grátis) não serão reembolsados."` Em compras com brinde, a devolução integral exige devolver o brinde (ou desconto do valor dele no reembolso).
+- **Cashback (`/p/cashback`)**: `10%` do valor da compra em créditos automáticos, liberados em até `1 dia útil`, validade de `30 dias`, cumulativos, usados no campo `"Utilize seu saldo de créditos"` na etapa de pagamento.
+
+---
+
+## 2. Catálogo, `/bestseller` e fichas de produto (`29/11/2026`)
+
+- **Ordem em `https://www.cleastore.com.br/bestseller` (top 15 em `29/11/2026`)**:
+  1. `Camiseta Comfort Algodão Peruano` (`/produto/camiseta-comfort-algodao-peruano-4434`) — de `R$ 199,90` por `R$ 139,93` (`-30%`, `2x de R$ 69,97 sem juros`);
+  2. `Kit 3 T-Shirts Oversized Classic` (`/produto/kit-3-t-shirts-oversized-classic-3951`) — de `R$ 387,00` por `R$ 258,00` (`-33%`, `3x de R$ 86,00`, `MARROM/PRETO/OFF-WHITE`);
+  3. `Kit 3 T-Shirts Oversized Colorful` (`/produto/kit-3-t-shirts-oversized-colorful-4421`) — de `R$ 387,00` por `R$ 258,00` (`-33%`, `ROSA CLARO/VERDE OLIVA/CARAMELO`);
+  4. `Kit 3 T-Shirts Oversized Intense` (`/produto/kit-3-t-shirts-oversized-intense-4422`) — de `R$ 387,00` por `R$ 258,00` (`-33%`, `CHUMBO/BEGE/VINHO`);
+  5. `Kit 3 T-Shirts Essenciais | Monte Seu Kit` (`/produto/kit-3-t-shirts-essenciais-monte-seu-kit-4229`) — de `R$ 387,00` por `R$ 258,00` (`-33%`);
+  6. `Calça Barrel Jeans Cintura Alta Azul Escuro` (`/produto/calca-barrel-jeans-cintura-alta-azul-escuro-4433`) — de `R$ 379,00` por `R$ 265,30` (`-30%`, grade `36` a `42`);
+  7. `T-Shirts Oversized Algodão` (`/produto/t-shirts-oversized-algodao-4189`) — de `R$ 129,00` por `R$ 103,20` (`-20%`, `2x de R$ 51,60 sem juros`);
+  8. `Body Gola Alta Manga Longa Second Skin` (`/produto/body-gola-alta-manga-longa-second-skin-4047`) — de `R$ 169,00` por `R$ 118,30` (`-30%`);
+  9. `Body Regata Second Skin Duplo` (`/produto/body-regata-second-skin-duplo-4045`) — de `R$ 159,00` por `R$ 111,30` (`-30%`);
+  10. `Body Tule Gola Alta Second Skin – Tule` (`/produto/body-tule-gola-alta-second-skin-tule-4019`) — de `R$ 159,00` por `R$ 111,30` (`-30%`);
+  11. `Kit 3 Body Regata Second Skin Duplo` (`4046`) — de `R$ 477,00` por `R$ 286,20` (`-40%`, `R$ 95,40/un`);
+  12. `Kit 3 Bodies Gola Alta Manga Longa Second Skin` (`4048`) — de `R$ 507,00` por `R$ 304,20` (`-40%`, `R$ 101,40/un`);
+  13. `Kit 3 Bodies Tule Gola Alta Second Skin – Tule` (`4027`) — de `R$ 477,00` por `R$ 286,20` (`-40%`, `R$ 95,40/un`);
+  14. `Calça Barrel Jeans Cintura Alta Azul Claro` (`4439`) — `Esgotado` (lista `R$ 379,00`);
+  15. `Calça Jeans Wide Leg Cintura Alta Azul Médio` (`4436`) — `Esgotado` (lista `R$ 379,00`).
+- **11 cores cadastradas em `T-Shirts Oversized Algodão` (`4189`) e no seletor de brinde**:
+  - `azul claro`, `azul marinho`, `azul turquesa` (11ª cor adicionada), `caramelo`, `marrom`, `off white`, `preto`, `rosa claro`, `verde oliva`, `vermelho` e `vinho`, nos tamanhos `P`, `M` e `G` (`4.9` em `1.343` avaliações Trustvox).
+- **Ficha completa de `Body Tule Gola Alta Second Skin – Tule` (`4019`) e `Kit 3 Bodies Tule Gola Alta Second Skin – Tule` (`4027`)**:
+  - URL avulso: `https://www.cleastore.com.br/produto/body-tule-gola-alta-second-skin-tule-4019` (`<title>`: `Body Feminino de Tule Gola Alta com Top Incluso | Cléa Store`).
+  - Preço em `29/11/2026`: lista **`R$ 159,00`**, promocional `R$ 111,30` (`-30%`, `2x de R$ 55,65 sem juros`). Seletor `"3 unid."` aponta para `/produto/kit-3-bodies-tule-gola-alta-second-skin-tule-4027`, com lista **`R$ 477,00`** e promocional `R$ 286,20` (`-40%`, `R$ 95,40/un`, `3x de R$ 95,40 sem juros`).
+  - Composição publicada em `4019`: **Body em `90% Poliéster` e `10% Elastano`** (tule leve com transparência, sem forro costurado) + **Top incluso em `94% Viscose` e `6% Elastano`**.
+  - Cores cadastradas (`4`): `Amarelo`, `Marrom Escuro`, `Preto` e `Vinho`; tamanhos `P`, `M` e `G` (em `29/11`, apenas `Vinho` disponível em estoque).
+  - Avaliações Trustvox na página: **`4.7` (`110 reviews`, `94% dos clientes recomendam este produto`)**.
+  - Particularidades da ficha: sem bloco publicado de cuidados/lavagem; `Descrição` menciona `"fechamento por gancho"`, enquanto `Características` lista `"Fechamento por botões de pressão"` e `"Acompanha top"`; iframe `Tabela de Medidas` (`Sizebay` ref `103457048`) retornou `HTTP 404` em `29/11`.
+- **Checagens de catálogo para alertas editoriais**: continuam fora de estoque/inexistentes `calça branca`, `peça dourada` (`Saia Jacquard` esgotada) e `colete/blazer vermelho`; nenhuma camiseta em modal ou poliamida (`0` resultados em `/busca?q=modal` e `/busca?q=amassa`).
+
+---
+
+## 3. Simulação real de sacola e `/checkout` com `CSEMCASACOMCECILIA` (`29/11/2026`)
+
+- **Itens testados**: `Kit 3 T-Shirts Oversized Classic` (`P`, `MARROM/PRETO/OFF-WHITE`, `R$ 258,00` de `R$ 387,00`) + `Body Regata Second Skin Duplo` (`Preto`, `M`, `R$ 111,30` de `R$ 159,00`) + brinde liberado na gaveta (`T-Shirts Oversized Algodão`, `Preto`, `M`, de `R$ 129,00` por **`R$ 0,00`**).
+- **Resumo em `/checkout` após aplicar `CSEMCASACOMCECILIA`**:
+  - `Subtotal do pedido`: **`R$ 369,30`**
+  - `Desconto` (`Cupom aplicado CSEMCASACOMCECILIA`): **`-R$ 36,93`** (`10% OFF` sobre kit promocional + peça com `-30%`, mantendo a camiseta brinde a `R$ 0,00`)
+  - `Total`: **`R$ 332,37`**
+  - Linha de parcelamento exibida abaixo do total em `/checkout`: **`"Em até 7x de R$ 52,66"`** (`7 × R$ 52,66 = R$ 368,62`, evidenciando incidência de juros em `7x`).
+  - Mensagens literais de cashback exibidas na tela `/checkout`: barra superior `"Seu pedido vai gerar cashback!"`, linha `"Receba até R$ 25,80 de cashback"` abaixo do `Kit 3 T-Shirts Oversized Classic` e linha `"Receba até R$ 7,44 de cashback"` abaixo do `Body Regata Second Skin Duplo` (soma das duas linhas: `R$ 33,24`).
+- **Simulação de frete no `CEP 01310-100` (`29/11/2026`, ação `"só hoje"`)**:
+  - No pedido de `R$ 332,37` pós-cupom: `PAC Grátis` (`R$ 0,00`, até `11 dias úteis`), `SEDEX R$ 22,54` (`6 dias úteis`), `Entrega Econômica R$ 28,86` (`8 dias úteis`), `Entrega Expressa R$ 37,25` (`7 dias úteis`).
+  - Acima de `R$ 599` (`Subtotal R$ 885,30`, `CSEMCASACOMCECILIA -R$ 88,53`, `Total R$ 796,77`, `"ou 12x R$ 79,29"` na gaveta): `PAC Grátis` (`11 dias úteis`), `SEDEX R$ 23,33`.
+
+---
+
+## 4. Reclame Aqui (`https://www.reclameaqui.com.br/empresa/clea-store/`, `29/11/2026`)
+
+- **Selo e avaliações de compra**: `Empresa verificada` (`5 anos` no Reclame Aqui, CNPJ `27.310.985/0001-08`); `Avaliações de compra`: **`4.8 / 5`** (`559 avaliações verificadas` nos últimos 6 meses).
+- **Aba `6 meses` (`01/05/2026` a `31/10/2026`)**: reputação **`BOA`**, nota **`7.1 / 10`**, `96` reclamações recebidas, `100%` respondidas (`0` aguardando), `81,1%` resolvidas, `56,6%` voltariam a fazer negócio, `53` reclamações avaliadas, nota média do consumidor `5,06`, tempo médio de resposta `2 dias e 18 horas`.
+- **Aba `12 meses` (`01/11/2025` a `31/10/2026`)**: reputação **`Boa`**, nota **`7.2 / 10`**, `171` reclamações, `100%` respondidas, `78,9%` resolvidas, `56,7%` voltariam a fazer negócio, `90` avaliadas, nota do consumidor `5,6`, resposta média `2 dias e 2 horas`.
+- **Aba `Geral` (`29/11/2023` a `28/11/2026`)**: reputação **`Boa`**, nota **`7.4 / 10`**, `229` reclamações, `99,1%` respondidas, `82,1%` resolvidas, `61,5%` voltariam a fazer negócio; principais problemas listados: `Produto não recebido` (`33,62%` — `77`) e `Atraso na entrega` (`41`).
+
+---
+
+## 5. Google Search Console, Bing/Copilot, Autocomplete, Trends, SERPs e Meta Ads (`29/11/2026`)
+
+- **Google Search Console (`sc-domain:emcasacomcecilia.com`, Web, `31/10–27/11/2026`, regex `(clea-store|looks-com-camiseta-basica-feminina)`)**:
+  - Totais `28d`: **`13` cliques**, **`2.206` impressões**, CTR média **`0,6%`**, posição média **`8,0`** em `17` URLs (`looks-com-camiseta-basica-feminina` teve `0` impressões).
+  - Top URLs por cliques: `clea-store-e-boa` (`5` cliques / `280` imp / pos `8,8`), `clea-store-tabela-de-medidas-como-escolher-tamanho` (`3` / `98` / pos `3,6`), `clea-store-e-confiavel` (`2` / `394` / pos `9,5`), `camiseta-clea-store-e-boa` (`1` / `220` / pos `8,6`), `clea-store-ou-hering-camiseta-feminina` (`1` / `62` / pos `6,6`), `body-clea-store-second-skin-qual-escolher` (`1` / `22` / pos `8,6`); `/cupons/clea-store` liderou impressões (`0` cliques / `405` imp / pos `6,7`), seguida por `clea-store-reclame-aqui-nota-reputacao` (`0` / `184` / pos `10,0`), `cupom-clea-store-primeira-compra` (`0` / `151` / pos `6,0`) e `look-natal-reveillon-2026-clea-store` (`0` / `128` / pos `5,8`).
+  - Evolução `7d` (`21–27/11` vs `14–20/11`): `5` vs `0` cliques (`+5`), `573` vs `539` imp (`+6,3%`); semanas fechadas (`20–26/11` vs `13–19/11`): `3` vs `0` cliques, `524` vs `553` imp (`-5,2%`).
+  - Inspeção de URL: `/cupons/clea-store` (crawl `20/11`), `cupom-clea-store-como-usar` (`25/11`), `clea-store-e-confiavel` (`24/11`) e `black-friday-clea-store` (`28/10`) todas indexadas com canônica alinhada.
+- **Bing Webmaster Tools (`Last 30 days: 29 Oct – 27 Nov 2026`)**:
+  - Busca orgânica: `2` cliques e `8` impressões em 3 URLs (`/cupons/clea-store` `1/3` pos `4,0`; `clea-store-e-confiavel` `1/2` pos `3,0`; `clea-store-reclame-aqui-nota-reputacao` `0/3` pos `5,67`).
+  - **AI Performance (`30D`, filtro `clea`)**: **`2` citações** no Copilot (`clea-store-reclame-aqui-nota-reputacao`: `1`; `clea-store-e-confiavel`: `1`).
+- **Google AI Overview (`29/11/2026`, `hl=pt-BR&gl=BR`)**: para `cupom clea store`, o AI Overview cita nominalmente o código **`CSEMCASACOMCECILIA`** (`10% de desconto`, atribuído ao portal *Em Casa com Cecília*) e traz `cupom-clea-store-primeira-compra` na 3ª posição orgânica.
+- **Google Autocomplete (`29/11/2026`)**: destaques em produtos sem guia próprio ou seção dedicada: `body tule clea store` (2ª sugestão em `body clea store`) e `calça clea store` -> `["calça clea store", "calca aladim clea store", "calca jeans clea store"]`, além de `vestido clea store`, `blazer clea store`, `conjunto clea store` e `saia clea store`. Em `clea ou `, todas as 10 sugestões colidem com fio de crochê (`linha Cléa` / `Anne`).
+- **Google Trends (`geo=BR`, `29/11/2026`)**:
+  - `12 meses`: `clea store` média **`42,04`** e pico **`100`** na semana de `29/11/2026` (`97` em `17/05/2026`, `87` em `08/11/2026`); `cupom clea store` média `0,09` (pico `5` em `15/11/2026`); `t-shirt clea store`, `body clea store` e `vestido clea store` = `0`; UF líder: Santa Catarina (`1º`).
+  - `90 dias`: `clea store` média `4,41` (pico `70` em `15/10` e `28` em `27/11`), `body poliamida` `3,34`, `t-shirt oversized feminina` `1,08`, `black friday clea store` `0`, `clea store cyber monday` `0`.
+- **Meta Ads Library (`Brasil`, `29/11/2026`, `view_all_page_id=898103703614709`)**: **`~350` anúncios ativos** (`T-Shirt` `~170`, `Black Friday` `~120`, `Brinde` `~64`, `Body` `~47`, `Frete` `~27`, `Alfaiataria` `~26`, `Vestido` `~1`, `Cyber Monday` `0`, `Natal` `0`), com foco em Algodão Peruano (`4434`), T-shirt de brinde + frete grátis, códigos `+10%` de criadoras, `Body Regata Second Skin Duplo`, `Body Tule Gola Alta Second Skin` e linha `THE ESSENTIALS Denim`.

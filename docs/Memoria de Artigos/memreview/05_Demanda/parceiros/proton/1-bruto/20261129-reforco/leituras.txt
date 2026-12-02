@@ -1,0 +1,95 @@
+# Leituras extraídas — Reforço Proton (29/11/2026)
+Coleta 100% em URLs públicas e ferramentas oficiais de busca/anúncios em 29/11/2026 (`02:15–03:00` e complemento visual `13:40 -03:00`).
+Nenhum link de afiliado (`go.getproton.me`) nem página `noindex` de parceiro foi aberto; nenhum código promocional interno da Proton ou de terceiros é reproduzido.
+
+---
+
+## 1. Campanha, Vitrines, Moedas e Ciclo Mensal em BRL (29/11/2026)
+
+### 1.1 Estado da Black Friday vs. Cyber Monday
+- `https://proton.me/black-friday` e `https://proton.me/pt-br/black-friday` — HTTP 200: `Proton Black Friday deals` / `Proton Ofertas de Black Friday`, sem cronômetro e sem data de término publicada nas páginas nem nos FAQs expandidos.
+- `https://protonvpn.com/black-friday` e `https://protonvpn.com/pt-br/black-friday` — HTTP 200: `Best Black Friday VPN deal` / `A melhor oferta de VPN na Black Friday`, sem data de encerramento publicada.
+- `https://proton.me/cyber-monday` e `https://protonvpn.com/cyber-monday` — HTTP 404 (`Page not found`).
+
+### 1.2 Seletor de moedas e equivalência numérica (`BRL`, `CHF`, `EUR`, `USD`)
+- Tags `hreflang` nas páginas de preços: 27 idiomas + `x-default`.
+- Seletor de moedas nas páginas públicas B2C (`proton.me/pricing`, `protonvpn.com/pricing`, `proton.me/family`, `proton.me/lumo`, `proton.me/black-friday`): apenas `BRL`, `CHF`, `EUR` e `USD` (em `proton.me/student`: `GBP`, `USD` e `EUR`).
+- Nos planos individuais e familiares das páginas públicas, `USD`, `EUR` e `CHF` exibem exatamente os mesmos dígitos numéricos de tabela:
+  - `VPN Plus`: 1 mês `9.99` (`$9.99` / `€9.99` / `CHF 9.99`); 1 ano (`-70%`) `2.99/mo`, cobrado `35.88` nos primeiros 12 meses e renovando por `83.88` a cada 12 meses; 2 anos público (`protonvpn.com/pricing`, `-65%`) `3.49/mo`, cobrado `83.76` nos primeiros 24 meses e renovando por `83.88` a cada 12 meses.
+  - `Proton Unlimited`: 1 mês padrão `12.99`; boas-vindas de 1 mês (`-92%`) `1.00`, renovando por `12.99` todo mês; 1 ano (`-50%`) `6.49/mo`, cobrado `77.88` nos primeiros 12 meses e renovando por `119.88` a cada 12 meses; 2 anos (`-38%`) `7.99/mo`, cobrado `191.76` nos primeiros 24 meses e renovando por `119.88` a cada 12 meses.
+  - `Mail Plus` e `Drive Plus`: 1 mês `4.99`; 1 ano (`-50%`) `2.49/mo`, cobrado `29.88` nos primeiros 12 meses e renovando por `47.88` a cada 12 meses.
+  - `Pass Plus`: 1 mês `4.99`; 1 ano (`-60%`) `1.99/mo`, cobrado `23.88` nos primeiros 12 meses e renovando por `35.88` a cada 12 meses.
+  - `Proton Duo` (2 usuários, 2 TB): 1 mês `19.99`; 1 ano (`-25%`) `14.99/mo`, cobrado `179.88` a cada 12 meses.
+  - `Proton Family` (até 6 usuários, 3 TB): 1 mês `29.99`; 1 ano (`-20%`) `23.99/mo`, cobrado `287.88` a cada 12 meses.
+
+### 1.3 Conferência dos cartões de `1 mês` em `BRL` (`29/11/2026`)
+1. `https://protonvpn.com/pt-br/pricing` (toggle `1 mês`, moeda `BRL`):
+   - `VPN Plus` (`-0%`): `R$ 34,99/mês` — `"Cobrado a R$ 34,99 no primeiro mês, depois renova por R$ 34,99 todo mês."`
+   - `Proton Unlimited` (`-0%`): `R$ 45,49/mês` — `"Cobrado a R$ 45,49 no primeiro mês, depois renova por R$ 45,49 todo mês."`
+   - `Proton Free`: `R$ 0,00/mês` — `"Não requer cartão de crédito"`, 1 dispositivo por vez, servidores em 10 países selecionados aleatoriamente.
+2. `https://protonvpn.com/pt-br/black-friday` e `https://proton.me/pt-br/black-friday` (moeda `BRL`):
+   - `Proton Unlimited` (`Oferta de boas-vindas de 1 mês`, `-89%`): de `R$ 45,49` por `R$ 5,00 no primeiro mês` — `"Cobrado a R$ 5,00 no primeiro mês, depois renova por R$ 45,49 todo mês."`
+   - `VPN Plus` nessas páginas aparece apenas no ciclo de `1 ano` (`-70%`, `R$ 10,49/mês`, `"Cobrado a R$ 125,88 pelos primeiros 12 meses, depois renova por R$ 293,88 a cada 12 meses."`).
+3. `https://protonvpn.com/pricing` (interface em inglês com seletor trocado para `BRL`, toggle `1 month`):
+   - `VPN Plus` (`0% off`): `R$34.99/month` — `"Billed at R$34.99 for the first month, then renews at R$34.99 every month."`
+   - `Proton Unlimited` (`89% off`): `R$5.00/month` (de `R$45.49`) — `"Billed at R$5.00 for the first month, then renews at R$45.49 every month."`
+
+---
+
+## 2. Lumo AI e Proton Pass + SimpleLogin Lifetime (29/11/2026)
+
+### 2.1 Lumo AI (`https://proton.me/lumo` e tabela `Compare our plans` em `https://proton.me/pricing`)
+- Na tabela comparativa de `proton.me/pricing` (`Free`, `Unlimited` e `Duo`), os três planos trazem apenas `Limited` em `Max model usage`, `Messages and chat history` e `Image generations`. O `Lumo Plus` não faz parte do `Proton Unlimited` nem do `Proton Duo`; é vendido como assinatura separada (e em planos empresariais `Workspace` entra apenas no `Workspace Premium` ou como opcional).
+- Preços lidos em `proton.me/lumo` em `29/11/2026`:
+  - `Lumo Free`: `R$ 0,00` / `$0.00` / `€0.00` / `CHF 0.00`.
+  - `Lumo Plus`: `BRL` mensal `R$ 45,49/mês`, anual (`-23%`) `R$ 34,99/mês` (`Billed at R$419.88 every 12 months.`); `USD / EUR / CHF` mensal `12.99/mo`, anual (`-23%`) `9.99/mo` (`Billed at 119.88 every 12 months.`).
+
+### 2.2 Proton Pass + SimpleLogin Lifetime (`https://proton.me/support/pass-lifetime` e `/pt-br/support/pass-lifetime`)
+- Ambas as páginas responderam HTTP 200 em `29/11/2026`, com botão ativo de compra para `account.proton.me/pass/signup?plan=passlifetime2024&currency=USD`.
+- Preço: pagamento único de `US$ 199` (`$199`), cobrindo `Proton Pass Plus` e `SimpleLogin Premium`.
+- Moedas aceitas segundo a própria página de suporte: apenas `CHF`, `USD` ou `EUR` (*"Make sure your currency is set to CHF, USD, or EUR. This plan is only available in these currencies, and it won't appear if another currency is selected"* — não aparece em `BRL`).
+- Elegibilidade: contas individuais (gratuitas ou pagas, exceto administradores/membros mudando diretamente de planos multiusuário como Duo/Family/Business; quem quiser acumular o Lifetime com `Unlimited` ou `Duo` precisa assinar o Lifetime primeiro). Reembolso de 30 dias, uma única compra por conta, não acumulável com outras promoções.
+
+---
+
+## 3. Reputação Externa (29/11/2026)
+
+### 3.1 Trustpilot — `https://www.trustpilot.com/review/protonvpn.com`
+- Perfil reivindicado (`Claimed profile • Jul 2019`, `Paid Trustpilot subscription`).
+- Nota (`TrustScore`): `2.0 / 5` (`Poor`) em `1,052` avaliações totais (`309` nos últimos 12 meses).
+- Distribuição por estrelas: `5★ 23%` | `4★ 5%` | `3★ 4%` | `2★ 8%` | `1★ 60%`.
+- Atividade da empresa: `Asks customers to review` (convida clientes, positivos ou negativos); `Replied to 98% of negative reviews`, `Typically replies within 24 hours` (`May use AI-assist with replies`).
+- *(Referência complementar — `https://www.trustpilot.com/review/proton.me/mail`: perfil reivindicado em out/2025, `2.0 / 5` em `1,840` avaliações, sem histórico recente de convites, respondeu a `97%` das negativas em até 48h.)*
+
+### 3.2 Reclame Aqui — `https://www.reclameaqui.com.br/empresa/proton-vpn/`
+- `Empresa não verificada`, há 2 anos no site.
+- Reputação: `Não Recomendada` em `12 meses` (`14` reclamações, `0%` respondidas) e no `Geral` (`30` reclamações de `29/11/2023` a `28/11/2026`, `0%` respondidas); `Sem Reputação` nos últimos `6 meses` (`6` reclamações, `0%` respondidas, menos de 10 avaliadas).
+- Nota: `/empresa/proton/` no Reclame Aqui pertence a empresa brasileira homônima de engenharia (`protoncd.com.br`), sem relação com a Proton AG.
+
+### 3.3 Concorrentes (`PN6` e `PN7`) em `29/11/2026`
+- `https://mullvad.net/en/pricing`: tarifa fixa de `5 €/mês` (`$5.47` equivalente exibido em `29/11`), `10%` de desconto em cripto (BTC/BCH/XMR), `14` dias de reembolso (exceto dinheiro vivo), `5` dispositivos, sem promoções sazonais.
+- `https://nordvpn.com/pt-br/pricing/`: segue em campanha de Black Friday (`27` meses: `Básico R$ 267,30` / renova `R$ 382,80/ano`; `Completo R$ 348,30` / renova `R$ 586,80/ano`; `Completo Max R$ 510,30` / renova `R$ 934,80/ano`).
+
+---
+
+## 4. Google Search Console, Bing Webmaster Tools, Trends, Autocomplete e Meta Ads (29/11/2026)
+
+### 4.1 Google Search Console (`sc-domain:emcasacomcecilia.com`, Web, `31/10–27/11/2026`, `page=~proton`)
+- Total (`52/88` URLs com impressões em `86` países, `11` idiomas): `60` cliques | `4.742` impressões | `1,27%` CTR | pos. média `11,6` (primeiras impressões em `17/11`: `3` imp.; `18–27/11`: `60` cliques e `4.739` imp.).
+- Comparativo de 2 semanas fechadas (`20–26/11` vs `13–19/11`): cliques `5 → 46` (`+820,0%`), impressões `293 → 3.790` (`+1.193,5%`), posição `13,4 → 11,9`.
+- Janela fresca de 24h (`28/11/2026`): `7` cliques | `328` impressões | `2,1%` CTR | pos. `10,3`, já com impressões iniciais da leva de `27/11` (`/reviews/proton-unlimited-vale-a-pena` `12` imp. pos. `7,6`; `/reviews/proton-vpn-ou-mullvad` `4` imp. pos. `9,3`; `/reviews/proton-vpn-ou-nordvpn` `1` imp.).
+- Por idioma (`28d`): `zh-hans` `10c/186i` (`5,38%`), `pt` `8c/455i` (`1,76%`), `ja` `8c/392i` (`2,04%`), `en` `6c/1.656i` (`0,36%`), `es` `6c/622i` (`0,96%`), `de` `6c/429i` (`1,40%`), `zh-hant` `6c/238i` (`2,52%`), `ko` `5c/51i` (`9,80%`), `ar` `3c/75i` (`4,00%`), `it` `2c/301i` (`0,66%`), `fr` `0c/337i` (`0,00%`).
+- Por família (`28d`): `black-friday` `20c/1.657i`, `refund/cancel` `16c/1.247i`, `vpn-worth-it` `10c/1.170i`, `coupons` `8c/175i` (`4,57%`), `vpn-trust/safe` `6c/490i`, `vs-mullvad` `0c/2i`, `/reviews/loja/proton` `0c/1i`.
+- Recorte com/sem marca: com marca `7c/1.323i` (pos. `21,0`), sem marca `0c/41i` (pos. `9,6`, destaque `$59.76` com `15` imp. pos. `8,3`); omitidos por privacidade: `53` cliques (`88,3%`) e `3.378` impressões (`71,2%`). Zero canibalização fora das URLs `proton`; query `proton lumo black friday` registrou `19` imp. na pos. `8,1`.
+- Inspeção de URL (4/4 indexadas): `/cupons/proton` (`21/11 23:03`), `/reviews/black-friday-proton` (`28/11 15:29`), `/en/reviews/proton-black-friday` (`18/11 15:39`) e `/reviews/proton-unlimited-vale-a-pena` (`27/11 22:20`).
+
+### 4.2 Bing Webmaster Tools (`29/10–27/11/2026`) e AI Performance (Copilot)
+- Busca orgânica (`30D`): `7` páginas da Proton com `2` cliques e `52` impressões (`/fr/reviews/black-friday-proton-offres` `17i`, `/ja/reviews/proton-black-friday-ja` `10i`, `/zh-hans/reviews/proton-black-friday-zh-hans` `1c/10i` pos. `5,8`, `/de/reviews/proton-black-friday-angebote` `1c/7i` pos. `7,7`, `/en/reviews/proton-black-friday` `4i`, `/es/reviews/black-friday-proton-ofertas` `2i`, `/en/reviews/proton-vpn-refund-how-to-cancel` `2i`); queries incluem `protondrive black friday` (`5i` pos. `8,2`), `protonpass black friday` (`4i` pos. `9,0`) e `proton mail plus 2 jahre` (`1c/1i` pos. `6,0`).
+- AI Performance (`30D`): `21` citações distribuídas em `/zh-hans/reviews/proton-black-friday-zh-hans` (`9`), `/reviews/proton-vpn-reembolso-como-cancelar` (`8`) e `/ja/reviews/proton-black-friday-ja` (`4`).
+
+### 4.3 Google Trends (`7d` e `90d`, âncora fixa `proton vpn`), Autocomplete (8 idiomas) e Meta Ads
+- `7d` (`22–29/11`): `proton cyber monday` = média `0,00` nos EUA, `0,02` WW e `0,05` BR; `proton black friday` teve pico na sexta `27/11`–`28/11` (`9` WW, `22` US) e arrefeceu em `29/11`.
+- `90d` Suíte (`WW` / `BR` frente à âncora `proton vpn` `72,11` WW / `30,34` BR): `proton mail` `29,54` WW / `4,44` BR; `proton drive` `8,85` WW / `0,62` BR; `proton pass` `7,11` WW / `0,31` BR; `proton unlimited` `1,14` WW / `0,24` BR; `lumo ai` `~2,58` WW / `~0,01` BR; `proton lumo` `0,80` WW / `0,01` BR.
+- Autocomplete (duelos principais nos 5 idiomas ocidentais): `Pass` → `bitwarden` `#1` em `PT-BR`, `EN-US`, `DE`, `FR` e `ES`; `Mail` → `gmail` `#1`, `tuta` `#2` em `US/BR/ES` (`posteo`/`mailbox.org` em `DE`, `infomaniak` em `FR`); `VPN` → `nordvpn`, `surfshark`, `mullvad`; `Unlimited` → `proton duo` `#1`, `vpn plus` `#2`, além de `lumo ai proton unlimited`.
+- SERP BR ao vivo (`proton vpn black friday`): `emcasacomcecilia.com/reviews/black-friday-proton` já posicionado em `#8` na 1ª página orgânica.
+- Meta Ads (`@Proton`, `page_id=232990460221636`; `@ProtonVPN` `557495427749529` tem `0` anúncios): `~9` anúncios ativos no Brasil (100% Proton VPN iOS) e `~82` nos EUA (`~79` VPN, `~9` Workspace/Drive, `~2` Lumo AI), com `0` anúncios de Black Friday e `0` de Cyber Monday.

@@ -16,10 +16,10 @@
     "url": "/sobre"
   },
   "description": "Was Proton VPN Free abdeckt, was nur Plus bietet, was Plus im ersten Zeitraum und bei der Verlängerung kostet und wann sich Proton Unlimited lohnt.",
-  "metaDescription": "Lohnt sich Proton VPN? Free oder Plus: Unser Link bietet 24 Monate für 59,76 $, danach 83,88 $ jährlich. Funktionen und Bedingungen vergleichen.",
+  "metaDescription": "Lohnt sich Proton VPN? Free oder Plus: Unser Link bietet 24 Monate für 71,76 $, danach 83,88 $ jährlich. Funktionen und Bedingungen vergleichen.",
   "publishedAt": "17. November 2026",
   "publishedAtISO": "2026-11-17",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-01",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -31,7 +31,7 @@
     {
       "heading": "Kurzantwort",
       "paragraphs": [
-        "Ja, es lohnt sich: Der kostenlose Tarif bietet bereits grundlegende Privatsphäre ohne Datenlimit für alle, die nur ein Gerät nutzen, während sich Plus für die Länderwahl, bis zu zehn Geräte oder NetShield rechnet. Beim Zweijahresplan öffnet unser Link bessere Konditionen als die Preistabelle, danach erfolgt die Verlängerung jährlich."
+        "Ja, es lohnt sich: Der kostenlose Tarif bietet bereits grundlegende Privatsphäre ohne Datenlimit für alle, die nur ein Gerät nutzen, während sich Plus für die Länderwahl, bis zu zehn Geräte oder NetShield rechnet. Beim Zweijahresplan kosten die 24 Monate über unseren Link 71,76 $, also 12,00 $ weniger als auf der öffentlichen Preisseite; danach verlängert sich der Tarif jährlich."
       ]
     },
     {
@@ -113,10 +113,11 @@
     {
       "heading": "Was VPN Plus kostet",
       "paragraphs": [
-        "Das waren die Preise auf den Seiten von Proton am 17. November 2026, mit der Währung auf US-Dollar eingestellt. Die große Zahl ist die „pro Monat“, abgebucht wird aber der ganze Zeitraum im Voraus. Der 1-Jahres-Tarif galt zum Preis der Black-Friday-Aktion."
+        "Das sind die Preise auf den Seiten von Proton, abgelesen am 1. Dezember 2026, mit der Währung auf US-Dollar eingestellt. Die große Zahl ist die „pro Monat“, abgebucht wird aber der ganze Zeitraum im Voraus. Die Tarife der Partnerseite sind die, die unser Button öffnet.",
+        "Bei der Abfrage am 01.12.2026 zeigte die Währungsauswahl auf Protons öffentlichen Seiten die öffentlichen Tarife auch in Euro und Schweizer Franken mit denselben Listenbeträgen wie in US-Dollar (etwa 53,88 € bzw. CHF 53.88 im ersten Jahr von VPN Plus und 83,88 € bzw. CHF 83.88 bei der jährlichen Verlängerung); die Beträge der Partnerseite sind in diesen drei Währungen dieselben."
       ],
       "comparisonTable": {
-        "caption": "VPN Plus auf Protons Preis-, öffentlicher Angebots- und Partnerseite, in US-Dollar. Prüfen Sie Währung und Beträge an der Kasse.",
+        "caption": "VPN Plus auf Protons Preis- und Partnerseite, in US-Dollar. Prüfen Sie Währung und Beträge an der Kasse.",
         "headers": [
           "Tarif",
           "Pro Monat",
@@ -131,43 +132,43 @@
             "9,99 $ jeden Monat"
           ],
           [
-            "1 Jahr",
-            "2,99 $",
-            "35,88 $",
+            "1 Jahr, öffentliche Seite",
+            "4,49 $",
+            "53,88 $",
             "83,88 $ alle 12 Monate"
           ],
           [
-            "2 Jahre",
+            "1 Jahr, über unseren Link",
+            "3,99 $",
+            "47,88 $",
+            "83,88 $ alle 12 Monate"
+          ],
+          [
+            "2 Jahre, öffentliche Seite",
             "3,49 $",
             "83,76 $",
             "83,88 $ alle 12 Monate"
           ],
           [
-            "2 Jahre, öffentliche Angebotsseite",
+            "2 Jahre, auf der Partnerseite (die, die unser Link öffnet)",
             "2,99 $",
             "71,76 $",
-            "83,88 $ alle 12 Monate"
-          ],
-          [
-            "2 Jahre, auf der Partnerseite (die, die unser Link öffnet)",
-            "2,49 $",
-            "59,76 $",
             "83,88 $ alle 12 Monate"
           ]
         ]
       },
       "postParagraphs": [
-        "Das Partnerangebot berechnet die ersten 24 Monate im Voraus. Danach verlängert es sich jährlich zum geltenden Preis, derzeit mit 83,88 $ für 12 Monate angegeben. Ein Jahr plus eine Verlängerung ergäbe nach den erfassten Preisen 119,76 $ für die ersten zwei Jahre; diese Rechnung verwendet den heutigen Verlängerungspreis und garantiert keinen künftigen Preis.",
-        "Nach den erfassten Preisen spart das Partnerangebot 12 $ gegenüber 71,76 $ auf der öffentlichen Angebotsseite für dieselben 24 Monate VPN Plus. Gegenüber 83,76 $ auf der Preisseite sind es 24 $. Alle drei nennen dieselbe Verlängerung: 83,88 $ alle 12 Monate. Unser Button öffnet das Partnerangebot; siehe den [Proton-Black-Friday-Ratgeber](/de/reviews/proton-black-friday-angebote)."
+        "Das Partnerangebot berechnet die ersten 24 Monate im Voraus. Danach verlängert es sich jährlich zum geltenden Preis, derzeit mit 83,88 $ für 12 Monate angegeben. Ein Jahr über unseren Link (47,88 $) plus eine Verlängerung ergäbe in 24 Monaten 131,76 $; diese Rechnung verwendet den heutigen Verlängerungspreis und garantiert keinen künftigen Preis.",
+        "Nach den erfassten Preisen kostet das Partnerangebot 12 $ weniger als die 83,76 $ der öffentlichen Seite für dieselben 24 Monate VPN Plus. Beide nennen dieselbe Verlängerung: 83,88 $ alle 12 Monate. Unser Button öffnet das Partnerangebot. Die Black-Friday-Aktion von Proton ist beendet; ihre Dokumentation steht im [Proton-Black-Friday-Ratgeber](/de/reviews/proton-black-friday-angebote)."
       ],
       "image": {
         "src": "/images/reviews/proton/proton-vpn-vale-a-pena-precos-usd.webp",
-        "alt": "Die VPN-Plus-Karte auf Protons Preisseite, mit dem 1-Jahres-Tarif zu 2,99 $ pro Monat, abgerechnet mit 35,88 $ für die ersten 12 Monate und verlängert zu 83,88 $ alle 12 Monate.",
-        "caption": "Die VPN-Plus-Karte für 1 Jahr auf Protons Preisseite, mit Gesamtbetrag und Verlängerung im Kleingedruckten."
+        "alt": "Screenshot der VPN-Plus-Karte für 1 Jahr auf Protons Preisseite, aufgenommen während des Black Friday, mit der angegebenen jährlichen Verlängerung.",
+        "caption": "Screenshot aus der inzwischen beendeten Aktion. Die heutigen Beträge stehen in der Tabelle oben."
       },
       "links": [
         {
-          "label": "VPN Plus ansehen",
+          "label": "Bis zu 80 % Rabatt über den Link sichern",
           "href": "https://go.getproton.me/SH39K",
           "sponsored": true
         }
@@ -176,35 +177,35 @@
     {
       "heading": "VPN Plus oder Proton Unlimited",
       "paragraphs": [
-        "Proton Unlimited vereint die kostenpflichtigen Funktionen von VPN, E-Mail, Cloud-Speicher und Passwortmanager in einem Konto. Auf derselben Seite kostete der 1-Jahres-Tarif 77,88 $ und verlängerte sich zu 119,88 $ alle 12 Monate.",
-        "Wenn Sie VPN Plus abonnieren, behalten Sie die kostenlosen Tarife der anderen Dienste, und das Hilfe-Center sagt, dass man nicht mehrere Plus-Tarife im selben Konto haben kann. Ziehen Sie Unlimited in Betracht, wenn Ihnen auch die kostenpflichtigen Funktionen der anderen Dienste nützen; dass Sie zwei Dienste brauchen, macht Unlimited allein noch nicht zur günstigsten Wahl. Proton bewirbt auch ein Paket aus VPN und Pass, das Sie vergleichen sollten, wenn Sie VPN und Passwortmanager brauchen. Wenn Sie nur das VPN möchten, kostet Plus für 1 Jahr im ersten Zeitraum weniger als die Hälfte (35,88 $ gegenüber 77,88 $) und bleibt bei der Verlängerung günstiger (83,88 $ gegenüber 119,88 $).",
+        "Proton Unlimited vereint die kostenpflichtigen Funktionen von VPN, E-Mail, Cloud-Speicher und Passwortmanager in einem Konto. Der 1-Jahres-Tarif von Unlimited kostet auf der öffentlichen Seite 119,88 $, ohne Rabatt, und verlängert sich zum selben Betrag.",
+        "Wenn Sie VPN Plus abonnieren, behalten Sie die kostenlosen Tarife der anderen Dienste, und das Hilfe-Center sagt, dass man nicht mehrere Plus-Tarife im selben Konto haben kann. Ziehen Sie Unlimited in Betracht, wenn Ihnen auch die kostenpflichtigen Funktionen der anderen Dienste nützen; dass Sie zwei Dienste brauchen, macht Unlimited allein noch nicht zur günstigsten Wahl. Proton bewirbt auch ein Paket aus VPN und Pass, das Sie vergleichen sollten, wenn Sie VPN und Passwortmanager brauchen. Wenn Sie nur das VPN möchten, kostet Plus für 1 Jahr über unseren Link im ersten Zeitraum weniger als die Hälfte (47,88 $ gegenüber 119,88 $) und bleibt bei der Verlängerung günstiger (83,88 $ gegenüber 119,88 $).",
         "Wir nutzen Proton Mail, von derselben Firma, im kostenlosen Tarif seit fast zehn Jahren. Wenn Ihnen die kostenlose E-Mail reicht, brauchen Sie Unlimited nicht, um das kostenpflichtige VPN zu haben."
       ],
-      "emphasis": "Nach den Zahlen der Tabelle ist für alle, die nur das kostenpflichtige VPN möchten, VPN Plus für 1 Jahr die richtige Wahl, weil es im ersten Zeitraum 35,88 $ kostet gegenüber 77,88 $ für Unlimited und sich für 83,88 $ statt 119,88 $ verlängert."
+      "emphasis": "Nach den Zahlen der Tabelle ist für alle, die nur das kostenpflichtige VPN möchten, VPN Plus für 1 Jahr die richtige Wahl, weil es im ersten Zeitraum 47,88 $ kostet gegenüber 119,88 $ für Unlimited und sich für 83,88 $ statt 119,88 $ verlängert."
     },
     {
       "heading": "Was dagegen spricht",
       "bullets": [
-        "**Der rechnerische Monatspreis steigt bei der Verlängerung, die jährlich erfolgt.** Das Partnerangebot deckt 24 Monate für 59,76 $ ab; danach sind 83,88 $ alle 12 Monate angekündigt, vorbehaltlich des geltenden Preises. Die Zahlungen decken unterschiedliche Zeiträume ab.",
+        "**Der rechnerische Monatspreis steigt bei der Verlängerung, die jährlich erfolgt.** Das Partnerangebot deckt 24 Monate für 71,76 $ ab; danach sind 83,88 $ alle 12 Monate angekündigt, vorbehaltlich des geltenden Preises. Die Zahlungen decken unterschiedliche Zeiträume ab.",
         "**Der Support beginnt mit einem Formular.** Protons Support läuft über das Kontaktformular auf der Website, und Live-Chat ist nur im kostenpflichtigen Tarif aufgeführt. Mehr dazu in [Ist Proton VPN seriös?](/de/reviews/ist-proton-vpn-serioes).",
-        "**Das Angebot unseres Links verlangt die Vorauszahlung von 24 Monaten.** Bei kurzem Bedarf vergleichen Sie die monatliche und jährliche Zahlung, bevor Sie sich für zwei Jahre binden."
+        "**Beim Zweijahresplan zahlen Sie die 24 Monate auf einmal.** Bei kurzem Bedarf vergleichen Sie die monatliche und jährliche Zahlung, bevor Sie sich für zwei Jahre binden."
       ]
     },
     {
       "heading": "So abonnieren Sie und so steigen Sie wieder aus",
       "paragraphs": [
         "Es gibt keinen Gutschein und keinen Code zum Eingeben. Der Button öffnet die Partnerseite mit dem 2-Jahres-VPN-Plus; der 1-Jahres- und der Monatstarif stehen auf Protons Preisseite. Die Kasse zeigt Währung und Gesamtbetrag vor der Zahlung. Notieren Sie sich das Verlängerungsdatum am Tag des Kaufs.",
-        "Laut Proton gelten die Aktionsangebote für „alle neuen Nutzer“. Wenn Sie schon ein Konto haben, sehen Sie dessen Angebote nach der Anmeldung, und wir haben sie nicht gelesen, weil sie eine Anmeldung erfordern. Wenn Sie zuerst den kostenlosen Tarif ausprobieren möchten, prüfen Sie den Preis in Ihrem Konto an dem Tag, an dem Sie abonnieren.",
+        "Laut Proton gelten die Partnerangebote für „alle neuen Nutzer“. Wenn Sie schon ein Konto haben, sehen Sie dessen Angebote nach der Anmeldung, und wir haben sie nicht gelesen, weil sie eine Anmeldung erfordern. Wenn Sie zuerst den kostenlosen Tarif ausprobieren möchten, prüfen Sie den Preis in Ihrem Konto an dem Tag, an dem Sie abonnieren.",
         "Protons Bedingungen sehen eine Rückerstattung vor für alle, die innerhalb von 30 Tagen nach dem ersten Kauf kündigen und das Geld zurückverlangen, einmal pro Nutzer und nur für ein direkt bei Proton gekauftes Abonnement. Die Schritte stehen unter [Proton VPN kündigen und Rückerstattung beantragen](/de/reviews/proton-vpn-kuendigen-rueckerstattung)."
       ]
     },
     {
       "heading": "Häufige Fragen",
       "bullets": [
-        "Hat Proton einen Rabattgutschein? Es gibt keinen Gutschein: Der Black-Friday-Rabatt von bis zu 75 % Rabatt öffnet sich über die Links von Cecília, und der Preis steht auf der Website von Proton, in der Währung Ihres Landes, mit dem Verlängerungspreis daneben.",
+        "Hat Proton einen Rabattgutschein? Es gibt keinen Gutschein: Der Rabatt steht im Preis, in der Währung Ihres Landes, mit dem Verlängerungspreis daneben. Die aktuellen Rabatte finden Sie unter [Proton-Gutscheine](/de/coupons/proton).",
         "Ist Proton VPN kostenlos? Es hat einen kostenlosen Tarif, ohne Karte, und kostenpflichtige Tarife. Laut Proton hat der kostenlose Tarif keine Werbung und kein Datenlimit und verbindet 1 Gerät gleichzeitig.",
         "Hat Proton VPN Free ein Datenlimit? Proton sagt nein. Die Grenzen des kostenlosen Tarifs sind 1 Gerät gleichzeitig und Server in 10 Ländern, die die App auswählt.",
-        "Wie viel kostet Proton VPN Plus? Beim erfassten Vergleich in US-Dollar kostete ein Jahr 35,88 $ und das Partnerangebot unseres Links 59,76 $ für die ersten 24 Monate, jeweils im Voraus. Danach waren 83,88 $ alle 12 Monate angekündigt; prüfen Sie Währung, Teilnahmebedingungen und geltenden Preis.",
+        "Wie viel kostet Proton VPN Plus? Heute kostet der 1-Jahres-Tarif über unseren Link 47,88 $ und der 2-Jahres-Tarif 71,76 $ für die ersten 24 Monate, jeweils im Voraus. Danach sind 83,88 $ alle 12 Monate angekündigt; prüfen Sie Währung, Teilnahmebedingungen und geltenden Preis.",
         "Was ist der Unterschied zwischen VPN Plus und Proton Unlimited? VPN Plus ist nur das kostenpflichtige VPN. Unlimited enthält zusätzlich die kostenpflichtigen Funktionen von E-Mail, Cloud-Speicher und Passwortmanager, für einen höheren Preis.",
         "Kann ich Plus ausprobieren und mein Geld zurückbekommen? Die Bedingungen sehen eine Rückerstattung innerhalb von 30 Tagen nach dem ersten Kauf vor, einmal pro Nutzer, für alle, die direkt bei Proton abonniert haben und innerhalb der Frist gekündigt und die Rückerstattung beantragt haben."
       ],
@@ -216,8 +217,8 @@
   "pros": [],
   "cons": [],
   "cta": {
-    "text": "Für zwei Jahre Plus öffnet unser Link das Angebot zu 59,76 $ für die ersten 24 Monate, beim Preisvergleich 12 $ unter der öffentlichen Angebotsseite. Sie zahlen im Voraus; danach verlängert es sich zu 83,88 $ alle 12 Monate, vorbehaltlich des geltenden Preises. Prüfen Sie Währung und Gesamtbetrag vor dem Abschluss.",
-    "label": "Bis zu 75 % Rabatt über den Link sichern",
+    "text": "Für zwei Jahre Plus öffnet unser Link das Angebot zu 71,76 $ für die ersten 24 Monate, 12 $ unter der öffentlichen Preisseite. Sie zahlen im Voraus; danach verlängert es sich zu 83,88 $ alle 12 Monate, vorbehaltlich des geltenden Preises. Prüfen Sie Währung und Gesamtbetrag vor dem Abschluss.",
+    "label": "Bis zu 80 % Rabatt über den Link sichern",
     "url": "https://go.getproton.me/SH39K",
     "sponsored": true
   },
@@ -225,13 +226,19 @@
   "editorialNote": "Verfasst auf Grundlage von Protons Tarifseiten und Bedingungen, ohne eigenen Test. Der Link ist ein Affiliate-Link und kann uns eine Provision einbringen.",
   "relatedArticles": [
     {
-      "slug": "ist-proton-vpn-serioes"
+      "slug": "lohnt-sich-proton-unlimited"
+    },
+    {
+      "slug": "proton-vpn-oder-nordvpn"
+    },
+    {
+      "slug": "proton-vpn-oder-mullvad"
     },
     {
       "slug": "proton-black-friday-angebote"
     },
     {
-      "slug": "proton-vpn-kuendigen-rueckerstattung"
+      "slug": "ist-proton-vpn-serioes"
     }
   ],
   "decision": {

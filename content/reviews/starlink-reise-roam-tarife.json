@@ -1,0 +1,236 @@
+{
+  "id": 1564,
+  "slug": "starlink-reise-roam-tarife",
+  "translationKey": "starlink-viagem-roam",
+  "locale": "de",
+  "title": "Starlink Reise-Tarif (Roam): 100 GB oder unbegrenzt, Nutzung im Auto, Pause und Empfehlung",
+  "seoTitle": "Starlink Reise-Tarif (Roam): Tarife, Auto und Pause",
+  "type": "Praxisratgeber",
+  "category": "guias-praticos-utilidade",
+  "reviewKind": "guia",
+  "author": {
+    "name": "Bruno Luiz",
+    "slug": "bruno-luiz",
+    "role": "Edição e análise",
+    "initials": "BL"
+  },
+  "authors": [
+    {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "Edição e análise",
+      "initials": "BL"
+    }
+  ],
+  "description": "Der 100-GB-Tarif gilt in Ihrem Land oder Ihrer Region, Unbegrenzt reicht weiter. Was Starlink im fahrenden Auto erlaubt und wie die Pause die Empfehlungsgutschrift trifft.",
+  "metaDescription": "Starlink Reise-Tarif: 100 GB gelten in Ihrer Region, Unbegrenzt in über 160 Ländern. Nutzung in Bewegung bis 160 km/h, wo erlaubt; Pause kostenpflichtig.",
+  "publishedAt": "28. November 2026",
+  "publishedAtISO": "2026-11-28",
+  "updatedAt": "2026-11-28",
+  "draft": false,
+  "isNew": true,
+  "hideFromPortugueseListings": true,
+  "image": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-de.webp",
+  "imageAlt": "Ein Van mit Starlink-Antenne auf dem Dach auf einer Schotterpiste zwischen Felsen und Bergen. Auf dem Titelbild steht „Reise-Tarif: 100 GB oder unbegrenzt?“.",
+  "imageFit": "contain",
+  "imageAspect": "landscape",
+  "contentSections": [
+    {
+      "heading": "Schnelle Antwort",
+      "paragraphs": [
+        "Der Starlink Reise-Tarif 100 GB, ab 45 € im Monat in Deutschland, passt zu Fahrten innerhalb Ihres Landes oder der europäischen Region; darüber hinaus geht nur Unbegrenzt, ab 95 €. Ein Neukunde, der über den Link bestellt, erhält in Deutschland 45 € Bonus (Gutschrift auf der Rechnung), nachdem er das Kit aktiviert und 60 Tage am Stück in einem Hochgeschwindigkeits-Tarif geblieben ist; eine Pause in dieser Zeit unterbricht die Empfehlung."
+      ],
+      "links": [
+        {
+          "label": "Reise-Tarife und den 45-€-Bonus (Deutschland) ansehen",
+          "href": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
+          "sponsored": true
+        }
+      ]
+    },
+    {
+      "heading": "Reise 100 GB oder Unbegrenzt: Was die Tarife unterscheidet",
+      "paragraphs": [
+        "Ihre Region entscheidet zwischen den beiden Tarifen. Der 100-GB-Tarif gilt im registrierten Heimatland oder in dessen zusammengefasster Region (in Europa nennt die Starlink-Liste unter anderem Spanien, Frankreich, Deutschland, Italien, Portugal, die Schweiz und das Vereinigte Königreich); Unbegrenzt ist der einzige Reise-Tarif, der darüber hinaus funktioniert, in mehr als 160 Ländern und Gebieten, jeweils bis zu 30 Tage.",
+        "Beide werben mit bis zu 300 Mbit/s oder mehr, ohne Geschwindigkeitsgarantie. Der Unterschied liegt in dem, was nach den 100 GB passiert: Laut Starlink läuft die Verbindung mit niedriger Geschwindigkeit weiter, genug für E-Mail, Nachrichten und Anrufe, während Streaming, große Downloads und Videoanrufe eingeschränkt sind. Die Seite selbst schätzt, dass 100 GB für etwa eine Woche normaler Nutzung reichen. Ein Wochenende im Monat auf dem Land oder unterwegs passt in die 100 GB; nach Starlinks eigener Rechnung kommt, wer den ganzen Monat von unterwegs arbeitet, nicht damit aus.",
+        "Innerhalb der zusammengefassten Region hat Unbegrenzt keine 30-Tage-Grenze, doch Starlink kann die Übertragung des Kontos verlangen, wenn die längere Nutzung in einem anderen Land stattfindet. Außerhalb der Region verlangt Unbegrenzt die Reiseregistrierung, bevor Sie Starlink außerhalb des Landes oder der Region des Kontos nutzen, und nach 30 Tagen im Ausland gibt es drei Auswege: ins Heimatland oder die Region zurückkehren (die Zählung beginnt neu), das Konto ins neue Land übertragen oder auf einen globalen Business-Tarif wechseln. Der Reise-Tarif 300 GB steht in der Liste der Empfehlungs-Tarife, doch die deutsche Seite verkauft nur 100 GB und Unbegrenzt."
+      ],
+      "comparisonTable": {
+        "caption": "Starlink-Reise-Tarif-Seite für Deutschland und Hilfecenter, gelesen am 28.11.2026.",
+        "headers": [
+          "Was sich ändert",
+          "Reise 100 GB",
+          "Reise Unbegrenzt"
+        ],
+        "rows": [
+          [
+            "Monatspreis in Deutschland",
+            "Ab 45 €",
+            "Ab 95 €"
+          ],
+          [
+            "Daten mit hoher Geschwindigkeit",
+            "100 GB pro Monat (etwa eine Woche normaler Nutzung, laut Starlink)",
+            "Unbegrenzt"
+          ],
+          [
+            "Nach dem Datenvolumen",
+            "Unbegrenztes Internet mit niedriger Geschwindigkeit (E-Mail, Nachrichten und Anrufe)",
+            "Kein Datenlimit"
+          ],
+          [
+            "Außerhalb Ihres Landes",
+            "Nur im registrierten Heimatland oder in dessen zusammengefasster Region (in Deutschland: Europa)",
+            "Über 160 Länder, bis zu 30 Tage am Stück außerhalb der Region, mit Reiseregistrierung"
+          ],
+          [
+            "Im fahrenden Auto",
+            "Ja, bis 160 km/h, wo erlaubt",
+            "Ja, bis 160 km/h, wo erlaubt"
+          ],
+          [
+            "Auf dem Wasser",
+            "Flüsse, Seen und bis 12 Seemeilen vor der Küste",
+            "Flüsse, Seen und Küste; hohe See mit dem Seemodus, separat kostenpflichtig"
+          ],
+          [
+            "Pause",
+            "Standby-Modus mit Monatsgebühr",
+            "Standby-Modus mit Monatsgebühr"
+          ],
+          [
+            "Empfehlungsgutschrift",
+            "Ja, nur für Neukunden",
+            "Ja, nur für Neukunden"
+          ]
+        ]
+      },
+      "image": {
+        "src": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+        "alt": "Ein Kanu auf einem Fluss mit klarem Wasser, auf einem offiziellen Starlink-Foto",
+        "caption": "Die Reise-Tarife decken Flüsse, Seen und die Küste ab. Offizielles Starlink-Foto.",
+        "objectFit": "contain",
+        "aspectRatio": 1.5429
+      }
+    },
+    {
+      "heading": "Starlink im Auto: Was Starlink in Bewegung erlaubt",
+      "paragraphs": [
+        "Um die Antenne bei fahrendem Auto zu nutzen, muss der Tarif ein Reise-Tarif sein. Starlink verbietet die Nutzung in Bewegung in jedem Wohnkunden-Tarif, nach seiner Fair-Use-Regel; die Antenne vom Haus darf also ohne Tarifwechsel nicht auf die Straße.",
+        "In den Reise-Tarifen erlaubt Starlink die Nutzung in Bewegung bis 160 km/h, wo sie genehmigt ist. In mehreren Ländern ist die Nutzung in Bewegung an Land verboten und nur auf See erlaubt: Das Hilfecenter nennt unter anderem Japan, Südkorea, Spanien, Mexiko, Malaysia, Indonesien, die Vereinigten Arabischen Emirate und Oman; die vollständige Liste steht unter dem Link unten. In Europa kann der 100-GB-Tarif die europäische Region abdecken, in Spanien ist die Nutzung in Bewegung an Land aber verboten. Bei den Antennen führt Starlinks Liste für die Nutzung in Bewegung die Mini, die Standard 4 und die Standard 4 X auf, dazu die Performance-Modelle. Starlink rät von den motorisierten Modellen ab, die sich selbst zum Himmel ausrichten, und warnt, dass eine falsche Montage die Garantie erlöschen lassen kann.",
+        "Zur Stromversorgung der Mini im Auto verkauft der Starlink-Shop einen Autoadapter für die Mini, der in die 12-bis-24-V-Buchse kommt und die Antenne über ein 5 m langes USB-C-Kabel erreicht; den Preis sehen Sie im Shop Ihres Landes. Unsere Empfehlung: die Antenne fest montieren, nie lose auf dem Armaturenbrett oder dem Sitz.",
+        "Bei pausiertem Tarif darf die Antenne laut Starlink nicht in Bewegung genutzt werden."
+      ],
+      "image": {
+        "src": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+        "alt": "Zwei Personen am Lagerfeuer neben einem geöffneten Van, im Vordergrund die Starlink-Antenne auf dem Boden",
+        "caption": "Antenne auf dem Boden des Lagerplatzes aufgestellt, der Van steht. Offizielles Starlink-Foto.",
+        "objectFit": "contain",
+        "aspectRatio": 2.1419
+      },
+      "links": [
+        {
+          "label": "Starlink-Liste: wo die Nutzung in Bewegung erlaubt ist",
+          "href": "https://starlink.com/support/article/4497c64e-d214-803a-bd8d-1f0c957b894d"
+        }
+      ]
+    },
+    {
+      "heading": "Pausieren mit dem Standby-Modus und die Empfehlungsgutschrift",
+      "paragraphs": [
+        "Das Pausieren des Reise-Tarifs setzt das Konto nicht zurück. Starlink ersetzt den Tarif durch den Standby-Modus, der eine kleine Monatsgebühr kostet und nur ein langsames Internet für Notfallnachrichten und für die Reaktivierung in Gebieten ohne Abdeckung lässt.",
+        "Pausieren und Fortsetzen erledigen Sie im Konto auf starlink.com, unter Abonnements, über die Option Verwalten. Sie können den vollen Tarif nur in den Reisemonaten zahlen und in den übrigen Monaten die Standby-Gebühr.",
+        "Die Pause fällt ins Gewicht, wenn Sie über eine Empfehlung gekommen sind. Die Programmbedingungen verlangen, dass der geworbene Kunde das Kit aktiviert und mindestens 60 Tage am Stück in einem Hochgeschwindigkeits-Tarif bleibt; der Standby-Modus zählt nicht. Nach den Bedingungen unterbricht, wer vorher pausiert oder kündigt, das durchgehende Abonnement, und die Empfehlung wird nicht abgeschlossen. Unsere Rechnung mit den Preisen der deutschen Seite: Zwei Monate am Stück im 100-GB-Tarif ergeben ab 90 € Monatsgebühren, im Unbegrenzt-Tarif ab 190 €; die 45 € Gutschrift kommen danach auf die Rechnung und senken den Kit-Preis nicht.",
+        "Die Empfehlung gilt nur für Neukunden, mit der Bestellung auf starlink.com über den Link. Eine im Laden oder auf einem Marktplatz gekaufte Antenne oder ein übertragenes Konto bleibt außen vor. Die Bestellschritte stehen auf der Seite zum [Starlink-Empfehlungslink](/de/coupons/starlink)."
+      ],
+      "links": [
+        {
+          "label": "So nutzen Sie den Starlink-Empfehlungslink",
+          "href": "/de/reviews/starlink-empfehlungslink"
+        }
+      ]
+    },
+    {
+      "heading": "Mini oder Standard für die Reise",
+      "paragraphs": [
+        "Für Reisen mit dem Auto ist die Mini die sinnvolle Antenne: Sie wiegt 1,10 kg, braucht 25 bis 40 W und läuft mit 12 bis 48 V oder mit 100-W-USB-C und dem Original-Kabel. Die Standard braucht 75 bis 100 W an einer normalen Steckdose, was einen Wechselrichter oder eine deutlich größere Powerstation verlangt.",
+        "Der Kit-Preis steht nicht auf der Reise-Tarif-Seite; die Bestellung zeigt die Antenne und den Preis für Ihre Adresse. Den ganzen Vergleich finden Sie im Ratgeber [Starlink Mini oder Standard](/de/reviews/starlink-mini-oder-standard-vergleich).",
+        "Die Mini X, die wir genutzt haben, blieb zu Hause, im Wohnkunden-Tarif, und kam nicht ins Auto. Was sie bei Signal, App und Router zeigte, steht im [Mini-X-Test zu Hause](/de/reviews/starlink-mini-x-test-zuhause-erste-eindruecke)."
+      ],
+      "image": {
+        "src": "/images/reviews/starlink/starlink-mini-x-conteudo-caixa.webp",
+        "alt": "Starlink-Mini-X-Antenne ausgepackt, daneben Netzteil und Stromkabel",
+        "caption": "Die Mini X, die wir zu Hause im Wohnkunden-Tarif genutzt haben: Antenne, Netzteil und Kabel aus dem Karton.",
+        "objectFit": "contain",
+        "aspectRatio": 1.561
+      }
+    },
+    {
+      "heading": "Bevor Sie den Starlink Reise-Tarif abschließen",
+      "checklist": {
+        "title": "Bevor Sie die Bestellung abschließen",
+        "items": [
+          "Verlässt die Reise Ihr Land oder die zusammengefasste Region? Dann ist es Unbegrenzt; die 100 GB funktionieren außerhalb nicht.",
+          "Werde ich unterwegs länger als eine Woche im Monat streamen oder Videoanrufe führen? Dann reichen die 100 GB nicht.",
+          "Weiß ich, dass Pausieren oder Kündigen vor 60 Tagen die Empfehlung unterbricht?",
+          "Habe ich die Bestellung auf starlink.com über den Empfehlungslink geöffnet und nicht im Laden oder auf einem Marktplatz?"
+        ]
+      }
+    },
+    {
+      "heading": "Welchen Reise-Tarif wählen",
+      "paragraphs": [
+        "Für Fahrten innerhalb Ihres Landes oder Ihrer Region einige Male im Jahr genügt der Reise-Tarif 100 GB und kostet weniger als die Hälfte von Unbegrenzt. Wer die Region verlässt oder täglich Video unterwegs braucht, nimmt Unbegrenzt.",
+        "Bleibt die Antenne an einer Adresse, ist der Reise-Tarif rausgeworfenes Geld: Der Weg ist ein Wohnkunden-Tarif, erklärt im Ratgeber [Starlink-Tarife 100, 200 Mbit/s oder Max](/de/reviews/starlink-tarife-100-200-mbits-oder-max). Für die hohe See reicht keiner der beiden allein; es braucht Starlink Maritime oder den Seemodus von Unbegrenzt."
+      ],
+      "emphasis": "Für die meisten Reisen innerhalb Ihres Landes oder Ihrer Region reichen die 100 GB. Unbegrenzt lohnt sich nur über die Region hinaus oder für tägliche Videoarbeit."
+    },
+    {
+      "heading": "Häufige Fragen",
+      "bullets": [
+        "Welchen Starlink-Tarif nutze ich im Auto? Einen Reise-Tarif, 100 GB oder Unbegrenzt, mit Nutzung in Bewegung bis 160 km/h, wo sie genehmigt ist. Die Wohnkunden-Tarife erlauben das nicht.",
+        "Was passiert nach den 100 GB? Das Internet läuft mit niedriger Geschwindigkeit weiter, genug für E-Mail, Nachrichten und Anrufe, schränkt aber Video und große Downloads ein.",
+        "Funktioniert der Starlink Reise-Tarif 100 GB im Ausland? Nur im registrierten Heimatland oder in dessen zusammengefasster Region (in Europa: die ganze Region). Darüber hinaus braucht es Unbegrenzt, jeweils bis zu 30 Tage.",
+        "Was kostet das Pausieren des Starlink Reise-Tarifs? Starlink berechnet eine kleine Monatsgebühr für den Standby-Modus, der ein langsames Internet für Notfälle behält und die Reaktivierung erleichtert.",
+        "Gibt es einen Gutscheincode für den Starlink Reise-Tarif? Es gibt keinen Gutscheincode. Es gibt die Empfehlung: Ein Neukunde, der über den Link bestellt, erhält in Deutschland 45 € Gutschrift auf der Rechnung, nachdem er zwei Monate am Stück in einem Hochgeschwindigkeits-Tarif war."
+      ]
+    }
+  ],
+  "decision": {
+    "takeIf": [
+      "Sie einige Male im Jahr innerhalb Ihres Landes oder Ihrer Region reisen und nach den 100 GB ein langsames Internet in Kauf nehmen: Die 100 GB genügen.",
+      "Sie die zusammengefasste Region verlassen oder täglich Video unterwegs brauchen: Dann ist es Unbegrenzt."
+    ],
+    "skipIf": [
+      "die Antenne an einer Adresse bleibt: Der richtige Tarif ist der Wohnkunden-Tarif.",
+      "Sie Internet auf hoher See brauchen: Der Reise-Tarif deckt Flüsse, Seen und die Küste ab, nicht den Ozean."
+    ]
+  },
+  "pros": [],
+  "cons": [],
+  "affiliate": "starlink",
+  "editorialNote": "Erstellt von Bruno Luiz anhand der Starlink-Reise-Tarif-Seite, des Hilfecenters und der Empfehlungsbedingungen. Den Reise-Tarif haben wir nicht im Auto getestet. Wir nehmen am Empfehlungsprogramm teil und erhalten ggf. eine Prämie.",
+  "relatedArticles": [
+    {
+      "slug": "starlink-mini-oder-standard-vergleich"
+    },
+    {
+      "slug": "starlink-mini-x-test-zuhause-erste-eindruecke"
+    },
+    {
+      "slug": "starlink-tarife-100-200-mbits-oder-max"
+    },
+    {
+      "slug": "starlink-empfehlungslink"
+    },
+    {
+      "slug": "starlink-vertrag-kuendigen"
+    }
+  ],
+  "cta": {
+    "text": "Die Bestellung öffnet sich auf starlink.com über den Empfehlungslink, mit den Reise-Tarifen und der Antenne für Ihre Adresse. Die 45 € Gutschrift kommen auf die Rechnung, nachdem Sie zwei Monate am Stück in einem Hochgeschwindigkeits-Tarif waren.",
+    "label": "Reise-Tarife und den 45-€-Bonus (Deutschland) ansehen",
+    "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
+    "sponsored": true
+  }
+}

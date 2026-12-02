@@ -35,7 +35,7 @@
   "metaDescription": "Hostinger no Reclame Aqui, com o cupom SONAR20 de 20% OFF: nota 8,4 e 86,6% das reclamações resolvidas nos 6 meses até out/2026.",
   "publishedAt": "19 de outubro de 2026",
   "publishedAtISO": "2026-10-19",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/hostinger/hostinger-reclame-aqui-nota-reputacao-capa-pt-v2.webp",
@@ -175,14 +175,14 @@
     {
       "heading": "Como desligar a renovação automática",
       "paragraphs": [
-        "A central de ajuda da Hostinger dá este caminho:"
+        "A central de ajuda da Hostinger, em inglês, descreve este caminho:"
       ],
       "bullets": [
         "No hPanel, abra o perfil e vá em **Faturamento** (Billing).",
         "Escolha **Assinaturas** (Subscriptions).",
-        "Localize o serviço que você quer alterar.",
-        "Clique na chave (toggle) ao lado do serviço. Abre uma página com os riscos e avisos daquele tipo de produto.",
-        "Leia as informações e confirme a escolha."
+        "Localize o serviço e clique em **Gerenciar** (Manage).",
+        "No fim dos detalhes da assinatura, clique em **Cancelar assinatura** (Cancel subscription).",
+        "Leia os avisos sobre aquele produto e confirme."
       ],
       "images": [
         {
@@ -194,7 +194,7 @@
         }
       ],
       "postParagraphs": [
-        "Quando a opção estiver desligada, o produto segue ativo até a data de vencimento. Para ligar de novo, clique na mesma chave outra vez. Desligar não devolve cobranças já processadas. Os nomes dos menus podem mudar; se mudarem, procure \"renovação automática\" na área de faturamento."
+        "Quando a renovação automática é cancelada, o produto segue ativo até a data de vencimento e não gera nova cobrança. Esse procedimento não devolve cobranças já processadas. Atenção: na nossa conferência do fim de novembro, a página de ajuda em português da Hostinger seguia desatualizada havia sete meses e ainda mostrava o caminho antigo (Faturas → Serviços → botão de três pontinhos → Configurações de Renovação)."
       ]
     },
     {
@@ -259,7 +259,7 @@
         "A Hostinger tem nota boa no Reclame Aqui? Nos 6 meses até outubro, a reputação era Ótima: nota 8,4 nos últimos 6 meses, nos últimos 12 meses e no geral.",
         "Quais são as reclamações mais comuns da Hostinger? No ranking de problemas do Reclame Aqui (aba geral, até 3 anos), cobrança indevida aparece com 21,75%, o item mais citado.",
         "A Hostinger responde reclamações? Sim. 99,9% das reclamações dos últimos 6 meses foram respondidas, e 1 aguardava resposta.",
-        "Como desligar a renovação automática da Hostinger? No hPanel, abra o perfil, vá em Faturamento e depois em Assinaturas, localize o serviço e clique na chave ao lado. Leia os avisos e confirme. O produto segue ativo até o vencimento.",
+        "Como desligar a renovação automática da Hostinger? Pela central de ajuda da Hostinger em inglês, abra o perfil no hPanel, vá em Faturamento e depois em Assinaturas, clique em Gerenciar no serviço e escolha Cancelar assinatura. Leia os avisos e confirme; o produto segue ativo até o vencimento.",
         "O SONAR20 vale para quem já é cliente da Hostinger? Sim, em compra nova: quem já tem conta e contrata um plano ou produto novo também ganha os 20% (o registro de domínio fica de fora). A renovação de um plano que você já tem sai pelo preço de tabela, sem desconto."
       ]
     }
@@ -289,7 +289,7 @@
   "decision": {
     "takeIf": [
       "vai usar o Reclame Aqui e o Trustpilot só como ponto de partida e ler as respostas e as queixas mais citadas antes de contratar",
-      "vai manter a renovação automática sob controle, com a data de vencimento anotada e a chave de Assinaturas à mão"
+      "vai manter a renovação automática sob controle, com a data de vencimento anotada e o menu de Assinaturas à mão"
     ],
     "skipIf": [
       "quer decidir só pela nota, sem olhar o tipo de queixa nem o tempo de resposta",

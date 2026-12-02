@@ -13,6 +13,7 @@
   },
   "publishedAt": "19 de novembro de 2026",
   "publishedAtISO": "2026-11-19",
+  "updatedAt": "2026-11-28",
   "draft": false,
   "isNew": true,
   "imageFit": "contain",
@@ -36,6 +37,9 @@
   },
   "editorialNote": "Preços lidos no site oficial e cupom testado no carrinho. Somos parceiros da Cola e Decora e podemos receber comissão pelo cupom.",
   "relatedArticles": [
+    {
+      "slug": "colaedecora-e-boa"
+    },
     {
       "slug": "cupom-colaedecora-como-usar"
     },
@@ -217,9 +221,9 @@
     {
       "heading": "Frete e prazo para comprar com data certa",
       "paragraphs": [
-        "Segundo a página de frete da loja, compras acima de R$ 599 em produtos têm frete grátis para todo o Brasil. No nosso teste com cinco cadeiras Theo, o carrinho mostrou o frete grátis. Em compras menores, o valor da entrega depende do CEP.",
+        "Segundo a página de frete da loja, compras acima de R$ 599 têm entrega grátis para todo o Brasil, mas nos testes de carrinho em 28/11 (em São Paulo e em Salvador) esse piso contou sobre o subtotal depois do cupom: para manter o frete grátis junto com os 10% do EMCASACOMCECILIA, some pelo menos R$ 665,56 (cerca de R$ 666) em produtos antes do código. Nas cinco cadeiras Theo (R$ 799,50 → R$ 719,55), o frete continuou grátis; já num carrinho de R$ 609,80 que caiu para R$ 548,82 com o código, o frete voltou (total entregue de R$ 582,94 em São Paulo, economia de R$ 26,86, e R$ 608,74 em Salvador, economia de R$ 1,06).",
         "Informe o CEP antes de pagar: o frete e o prazo da sua região saem na cotação, e é nela que a opção de frete grátis aparece. Para móvel com data marcada, reserve também um tempo para a montagem. O pagamento no cartão pode ser parcelado em até 10x sem juros, e a desistência sem uso vale por até 7 dias corridos do recebimento.",
-        "Se a compra for uma cama, veja antes as medidas e o colchão no [guia das camas montessorianas](/reviews/cama-montessoriana-colaedecora)."
+        "Se a compra for uma cama, veja antes as medidas e o colchão no [guia das camas montessorianas](/reviews/cama-montessoriana-colaedecora) ou o panorama completo do catálogo em [Cola e Decora é boa?](/reviews/colaedecora-e-boa)."
       ]
     },
     {
@@ -238,7 +242,7 @@
       "bullets": [
         "A Cola e Decora tem Black Friday? No período que consultamos, a página inicial destacava as “Ofertas da Live”. Veja a [vitrine da Live](https://www.lojacolaedecora.com.br/live) para conferir os produtos do dia.",
         "O cupom vale nas Ofertas da Live? No nosso teste, o EMCASACOMCECILIA deu 10% OFF sobre o preço de oferta de um quadro e uma prateleira. Confira o aviso de desconto no carrinho do seu produto.",
-        "Qual é o frete grátis da Cola e Decora? Compras acima de R$ 599 em produtos, para todo o Brasil, segundo a página de frete da loja. Abaixo disso, o valor sai pelo CEP, na cotação.",
+        "Qual é o frete grátis da Cola e Decora? A página de frete anuncia entrega grátis acima de R$ 599 para o Brasil, e nos nossos testes no carrinho o piso contou sobre o subtotal depois do desconto: some ao menos R$ 665,56 (cerca de R$ 666) em produtos antes dos 10% do EMCASACOMCECILIA para manter a entrega gratuita, conferindo sempre o total pelo seu CEP.",
         "Quanto tempo demora a entrega? O prazo sai pelo CEP, na cotação do checkout. Simule antes de pagar: o caminho está em [como usar o cupom](/reviews/cupom-colaedecora-como-usar). Se for uma cama, confira também as medidas no [guia das camas montessorianas](/reviews/cama-montessoriana-colaedecora).",
         "O Pix tem desconto extra? No nosso teste, não: o valor com o Pix foi o mesmo do carrinho com o cupom."
       ]

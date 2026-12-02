@@ -1,0 +1,105 @@
+{
+  "id": 1620,
+  "slug": "cupom-arm-fitness-primeira-compra",
+  "locale": "pt",
+  "category": "cupons-como-usar",
+  "reviewKind": "guia",
+  "author": {
+    "name": "Cecília Mauad",
+    "slug": "cecilia-mauad",
+    "role": "Em Casa com Cecília",
+    "initials": "CM",
+    "url": "/sobre"
+  },
+  "publishedAt": "1 de dezembro de 2026",
+  "publishedAtISO": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "draft": false,
+  "isNew": true,
+  "imageFit": "contain",
+  "imageAspect": "landscape",
+  "pros": [],
+  "cons": [],
+  "coupon": "EMCASARM",
+  "affiliate": "arm-fitness",
+  "type": "Guia & Cupons",
+  "title": "Cupom Arm Fitness na primeira compra: 5% com EMCASARM",
+  "seoTitle": "Cupom Arm Fitness na primeira compra: 5% com EMCASARM",
+  "description": "Veja por que o cupom EMCASARM vale tanto na primeira compra quanto nos pedidos seguintes na Arm Fitness, além de frete grátis e troca antes de fechar o pedido.",
+  "metaDescription": "EMCASARM dá 5% OFF na Arm Fitness na primeira compra e nas seguintes, no site oficial. Veja como funciona o desconto, cadastro, frete grátis e troca.",
+  "image": "/images/reviews/arm-fitness/cupom-arm-fitness-primeira-compra-hero-pt-v2.webp",
+  "imageAlt": "Modelo ajusta o cós da legging enquanto veste o Top Básico Elite verde-oliva. Ao lado, um detalhe do top. O painel mostra o logo Arm Fitness e o cupom EMCASARM.",
+  "cta": {
+    "text": "Abra a Arm Fitness pelo botão, aplique o código EMCASARM em “Cupom de desconto” no carrinho e conclua seu cadastro na etapa seguinte.",
+    "label": "Ir para a Arm Fitness",
+    "url": "https://www.armfitness.com.br/",
+    "sponsored": true
+  },
+  "editorialNote": "Teste feito no carrinho do site oficial da Arm Fitness, sem concluir compra. Ninguém da equipe vestiu as peças. Podemos receber comissão pelo cupom EMCASARM.",
+  "relatedArticles": [
+    {
+      "slug": "cupom-arm-fitness-como-usar"
+    },
+    {
+      "slug": "arm-fitness-e-confiavel"
+    },
+    {
+      "slug": "arm-fitness-e-boa"
+    }
+  ],
+  "contentSections": [
+    {
+      "heading": "Resposta rápida",
+      "paragraphs": [
+        "Sim, o cupom EMCASARM dá 5% de desconto na primeira compra na Arm Fitness e também vale nas compras seguintes no site oficial. Você pode aplicar o código no campo “Cupom de desconto” do carrinho e conferir o desconto antes de entrar ou criar uma conta."
+      ]
+    },
+    {
+      "heading": "Vale na primeira compra? E depois?",
+      "paragraphs": [
+        "O EMCASARM aplica os mesmos 5% de desconto tanto para clientes novos quanto para quem já comprou na Arm Fitness, funcionando diretamente sobre as peças elegíveis no carrinho do site oficial.",
+        "Em 1º de dezembro de 2026, aplicamos o EMCASARM no carrinho sem login e ele abateu 5% sobre os produtos elegíveis testados: R$ 4,00 em R$ 79,90, R$ 8,45 em R$ 168,90 e R$ 12,44 em R$ 248,80 (total de R$ 236,36). Você pode conferir o resumo ativo da oferta na página do [cupom Arm Fitness](/cupons/arm-fitness)."
+      ]
+    },
+    {
+      "heading": "O que muda no primeiro pedido",
+      "paragraphs": [
+        "A etapa de identificação aparece só depois que o desconto já está visível no carrinho. Segundo a página Como comprar da loja, quem é cliente novo clica em “CADASTRE-SE” no topo para preencher seus dados, enquanto quem já tem conta informa e-mail e senha em “ENTRAR” antes do pagamento.",
+        "Para o frete, a loja informa gratuidade acima de R$ 199 em produtos para todo o Brasil. No carrinho de R$ 168,90 testado, mesmo com o EMCASARM aplicado (R$ 160,45), o aviso continuou mostrando faltarem R$ 30,10 para atingir o frete grátis; já no teste de R$ 248,80 (R$ 236,36 com desconto), o total permaneceu acima de R$ 199,00, então confira a linha Entrega se o seu pedido ficar perto desse mínimo.",
+        "A marca também informa prazo médio de 72 horas úteis para despachar após a confirmação do pagamento, e o prazo da transportadora ou dos Correios começa a contar depois do despacho."
+      ],
+      "image": {
+        "src": "/images/reviews/arm-fitness/arm-fitness-top-basico-elite.webp",
+        "alt": "Top Feminino Fitness Básico Elite verde da Arm Fitness em foto oficial da loja.",
+        "caption": "Top Feminino Fitness Básico Elite, opção de entrada para estrear pedido no site oficial. Foto: Arm Fitness.",
+        "objectFit": "contain",
+        "aspectRatio": 0.769,
+        "href": "https://www.armfitness.com.br/top-feminino-fitness-basico-fly-t01elti"
+      }
+    },
+    {
+      "heading": "Como escolher o tamanho e pedir troca",
+      "paragraphs": [
+        "Antes de escolher P, M ou G pela primeira vez, confira as medidas em centímetros na página do produto e entenda as três regras de troca informadas na política da marca:",
+        "A loja exige pedido em até 7 dias após o recebimento pelo portal [armfitness.troque.app.br](https://armfitness.troque.app.br/) ou e-mail, com peça nova, sem uso nem lavagem e com a etiqueta afixada — itens com odor, sinal de uso, sem etiqueta ou da opção Item Misterioso não têm troca por gosto, e conjuntos exigem envio completo.",
+        "O frete da troca é pago pela Arm Fitness via código dos Correios, gerando novo pedido ou vale-troca após análise. Em devoluções, a política escrita fala em estorno em até 7 dias depois do recebimento na loja (podendo levar até 60 dias para aparecer na fatura do cartão, enquanto o portal exibe até 10 dias úteis para reembolso). Regras completas e CNPJ estão em [Arm Fitness é confiável](/reviews/arm-fitness-e-confiavel)."
+      ]
+    },
+    {
+      "heading": "Como aplicar",
+      "paragraphs": [
+        "Para ativar o desconto, selecione o tamanho, clique em “Comprar” e em “Finalizar compra” para abrir o carrinho, digite EMCASARM em “Cupom de desconto” e confirme em “Aplicar” até ver “Cupom aplicado com sucesso!” e a linha “Descontos”.",
+        "O passo a passo completo com print do carrinho, simulação por CEP e formas de pagamento está em [como usar o cupom da Arm Fitness](/reviews/cupom-arm-fitness-como-usar)."
+      ]
+    },
+    {
+      "heading": "Perguntas frequentes",
+      "bullets": [
+        "Tem cupom de primeira compra na Arm Fitness? Sim, o código EMCASARM vale na primeira compra e dá 5% de desconto no site oficial, aplicado diretamente no campo “Cupom de desconto” do carrinho.",
+        "O cupom vale para quem já comprou? Sim. O EMCASARM aplica os mesmos 5% de desconto para clientes novos e recorrentes no site oficial.",
+        "Preciso de cadastro para usar o EMCASARM? Você digita e confere o desconto do EMCASARM no carrinho ainda antes do cadastro. A tela de registro (CADASTRE-SE) ou acesso (ENTRAR) vem logo depois, antes de finalizar o pagamento.",
+        "A Arm Fitness tem frete grátis na primeira compra? A regra de frete grátis acima de R$ 199 em produtos vale igualmente para o primeiro pedido e para os seguintes. No carrinho de R$ 168,90 testado, o site seguiu informando faltarem R$ 30,10 mesmo após o cupom, mas confira sempre a linha Entrega no carrinho."
+      ]
+    }
+  ]
+}

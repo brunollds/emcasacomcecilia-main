@@ -34,7 +34,7 @@
   "metaDescription": "Black Friday Hostinger: SONAR20 da un 20 % extra en planes elegibles. Compara total inicial y renovación; en el plan mensual, comprueba la aplicación.",
   "publishedAt": "19 de octubre de 2026",
   "publishedAtISO": "2026-10-19",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -46,14 +46,14 @@
     {
       "heading": "Respuesta rápida",
       "paragraphs": [
-        "La Black Friday de [Hostinger](/es/coupons/hostinger) va hasta el 14 de diciembre de 2026. El precio de la campaña se aplica solo y el código **SONAR20** da un 20 % adicional en planes nuevos elegibles. En el Cloud Startup de 48 meses, el total pasó de US$ 383,52 a US$ 306,82. En los planes de 1 mes, que el código entre depende del plan: comprueba la línea «Coupon applied» en el carrito antes de pagar. Compara el total inicial y la renovación antes de elegir el plazo."
+        "La Black Friday de [Hostinger](/es/coupons/hostinger) sigue activa hasta el 14 de diciembre de 2026. El precio promocional entra solo y el código **SONAR20** descuenta un 20 % adicional en planes nuevos elegibles: en España (EUR), el Premium de 48 meses baja de 85,92 € a 68,74 € antes de impuestos (y en México, de MXN 1,583.52 a MXN 1,266.82). En ciclos de 1 mes la aceptación depende del plan, así que revisa «Cupón aplicado» en el carrito antes de pagar."
       ]
     },
     {
       "heading": "¿Ya empezó la Black Friday de Hostinger?",
       "paragraphs": [
-        "Ya empezó. La FAQ oficial de Hostinger dice: «La promoción Black Friday de Hostinger va del 19 de octubre al 14 de diciembre de 2026». La página global en inglés indica la misma fecha.",
-        "El 23 de noviembre de 2026, la página global muestra hasta un 85 % de descuento en hosting web y hasta un 67 % en VPS. Son las cifras de los banners, calculadas sobre el precio de lista de cada plan: lo que pagas, plan por plan, está en los cuadros de abajo."
+        "Ya empezó. La FAQ oficial de Hostinger indica: «La promoción Black Friday de Hostinger va del 19 de octubre al 14 de diciembre de 2026». Al 29 de noviembre de 2026 no existe una tabla separada de Cyber Monday: es la misma campaña continua hasta el 14 de diciembre.",
+        "El 29 de noviembre de 2026, la portada de Hostinger España anuncia hasta un 87 % de descuento y bonificación de 2x créditos de Hostinger. Esos porcentajes se calculan sobre el precio de lista: lo que pagas realmente, plan por plan, está en las tablas de abajo."
       ]
     },
     {
@@ -62,7 +62,7 @@
         "Hostinger cobra el período completo de una vez y muestra el valor dividido por mes. Lo que sale de tu bolsillo al contratar es el total: el equivalente mensual sirve solo para comparar planes."
       ],
       "comparisonTable": {
-        "caption": "Sitio global de Hostinger en inglés, en dólares, leído a mediados de noviembre, en el plan de 48 meses. Comprobamos en el carrito el Cloud Startup; en los demás, el total con SONAR20 es la misma cuenta del 20 % sobre el total.",
+        "caption": "Sitio de Hostinger España (hostinger.com/es), en euros y antes de impuestos, leído el 29 de noviembre de 2026 en el plazo de 48 meses. El total con SONAR20 aplica el 20 % sobre el importe del período.",
         "headers": [
           "Plan",
           "Total sin SONAR20",
@@ -71,29 +71,34 @@
         ],
         "rows": [
           [
+            "[Single](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48 meses",
+            "71,52 €",
+            "57,22 €",
+            "1,19 €"
+          ],
+          [
             "[Premium](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48 meses",
-            "US$ 95,52",
-            "US$ 76,42",
-            "US$ 1,59"
+            "85,92 €",
+            "68,74 €",
+            "1,43 €"
           ],
           [
             "[Unlimited](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48 meses",
-            "US$ 133,92",
-            "US$ 107,14",
-            "US$ 2,23"
+            "119,52 €",
+            "95,62 €",
+            "1,99 €"
           ],
           [
             "[Cloud Startup](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48 meses",
-            "US$ 383,52",
-            "US$ 306,82",
-            "US$ 6,39"
+            "383,52 €",
+            "306,82 €",
+            "6,39 €"
           ]
         ]
       },
       "postParagraphs": [
-        "Algunas páginas regionales venden el plan Single (1 sitio y 10 GB). La página global en inglés no lo mostraba el 16 de noviembre de 2026, por eso no está en los cuadros.",
-        "Los precios son del sitio global en inglés, leídos el 16 de noviembre de 2026, en dólares. Antes de poner la dirección de facturación, el carrito mostraba un impuesto estimado del 0 %, así que el impuesto local puede añadirse después. Convertir a otra moneda es solo una estimación. El total con SONAR20 es el total del período menos un 20 %, redondeado al centavo. Hacer la cuenta con la mensualidad redondeada da unos centavos de diferencia y no coincide con el cobro.",
-        "Lo comprobamos en el carrito, sin iniciar sesión, en el Cloud Startup de 48 meses: el total pasó de US$ 383,52 a US$ 306,82, con la línea «Coupon savings applied: US$ 76,70». En los demás planes, el valor de la columna es la misma cuenta del 20 % sobre el total que muestra la página. El carrito muestra el descuento antes del pago: comprueba el tuyo."
+        "Los importes de la tabla corresponden a Hostinger España (EUR) el 29 de noviembre de 2026 antes de impuestos (el carrito muestra 0 € de impuestos antes de indicar la dirección de facturación, y permite elegir moneda entre EUR y USD). Con SONAR20, el Premium de 48 meses pasa de 85,92 € a 68,74 € (-17,18 €).",
+        "En América Latina los importes cambian según el país: el 29 de noviembre probamos también el carrito de Hostinger México (hostinger.com/mx), donde el Plan Premium de 48 meses bajó de MXN 1,583.52 a MXN 1,266.82 (-MXN 316.70, equivalente a MXN 26.39/mes) con «Cupón aplicado: SONAR20», mientras que en el sitio global en dólares bajó de US$ 95,52 a US$ 76,42. Comprueba siempre el descuento en tu propio carrito antes de pagar."
       ],
       "links": [
         {
@@ -109,7 +114,7 @@
         "En el VPS, el plazo de la campaña que leímos es el de 24 meses, también cobrado de una vez."
       ],
       "comparisonTable": {
-        "caption": "Sitio global de Hostinger en inglés, en dólares, leído a mediados de noviembre, en el plan de 24 meses. En todos los planes, el total con SONAR20 es la cuenta del 20 % sobre el total de la página.",
+        "caption": "Hostinger España (hostinger.com/es/servidor-vps), en euros antes de impuestos, leído el 29 de noviembre de 2026 en el plazo de 24 meses.",
         "headers": [
           "Plan",
           "Total sin SONAR20",
@@ -119,32 +124,32 @@
         "rows": [
           [
             "[VPS KVM 1](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 meses",
-            "US$ 155,76",
-            "US$ 124,61",
-            "US$ 5,19"
+            "131,76 €",
+            "105,41 €",
+            "4,39 €"
           ],
           [
             "[VPS KVM 2](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 meses",
-            "US$ 210,96",
-            "US$ 168,77",
-            "US$ 7,03"
+            "186,96 €",
+            "149,57 €",
+            "6,23 €"
           ],
           [
             "[VPS KVM 4](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 meses",
-            "US$ 311,76",
-            "US$ 249,41",
-            "US$ 10,39"
+            "263,76 €",
+            "211,01 €",
+            "8,79 €"
           ],
           [
             "[VPS KVM 8](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 meses",
-            "US$ 623,76",
-            "US$ 499,01",
-            "US$ 20,79"
+            "527,76 €",
+            "422,21 €",
+            "17,59 €"
           ]
         ]
       },
       "postParagraphs": [
-        "**Ciclos más cortos.** Un plazo menor cuesta más por mes y se renueva más caro: compara el precio mensual y la renovación en el cuadro de renovación de abajo. En los plazos de 12, 24 y 48 meses entra el 20 %; en los planes de 1 mes, que el código entre depende del plan, así que comprueba la línea «Coupon applied» en el carrito antes de pagar."
+        "**Ciclos más cortos y prueba de 1 mes.** En el sitio global, el VPS KVM 2 aceptó SONAR20 tanto en 24 meses (de US$ 210,96 a US$ 168,77) como en 1 mes (de US$ 13,99 a US$ 11,19; en México, los VPS de 24 meses parten de MXN 104.99/mes en KVM 1 y MXN 150.99/mes en KVM 2 antes del cupón). Como en hosting compartido de 1 mes los planes básicos pueden rechazar el código, revisa siempre la línea «Cupón aplicado» en el carrito antes de pagar."
       ]
     },
     {
@@ -153,7 +158,7 @@
         "La renovación no tiene el descuento de la campaña ni el del código. Compara las dos columnas antes de elegir: es la diferencia entre lo que pagas ahora y lo que pagarás para seguir."
       ],
       "comparisonTable": {
-        "caption": "Precio por mes anunciado en el sitio global de Hostinger a mediados de noviembre: el de la campaña, sin el código, y el de la renovación.",
+        "caption": "Precio mensual anunciado en Hostinger España (EUR) el 29 de noviembre de 2026: el de campaña sin código y el de renovación.",
         "headers": [
           "Plan",
           "Equivalente mensual de la campaña, sin código",
@@ -161,50 +166,55 @@
         ],
         "rows": [
           [
+            "[Single](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48 meses",
+            "1,49 €",
+            "6,99 €"
+          ],
+          [
             "[Premium](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48 meses",
-            "US$ 1,99",
-            "US$ 10,99"
+            "1,79 €",
+            "9,99 €"
           ],
           [
             "[Unlimited](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48 meses",
-            "US$ 2,79",
-            "US$ 16,99"
+            "2,49 €",
+            "16,99 €"
           ],
           [
             "[Cloud Startup](https://www.hostinger.com/web-hosting?REFERRALCODE=SONAR20), 48 meses",
-            "US$ 7,99",
-            "US$ 25,99"
+            "7,99 €",
+            "23,99 €"
           ],
           [
             "[VPS KVM 1](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 meses",
-            "US$ 6,49",
-            "US$ 11,99"
+            "5,49 €",
+            "11,99 €"
           ],
           [
             "[VPS KVM 2](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 meses",
-            "US$ 8,79",
-            "US$ 14,99"
+            "7,79 €",
+            "14,99 €"
           ],
           [
             "[VPS KVM 4](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 meses",
-            "US$ 12,99",
-            "US$ 28,99"
+            "10,99 €",
+            "27,99 €"
           ],
           [
             "[VPS KVM 8](https://www.hostinger.com/vps-hosting?REFERRALCODE=SONAR20), 24 meses",
-            "US$ 25,99",
-            "US$ 49,99"
+            "21,99 €",
+            "49,99 €"
           ]
         ]
       },
       "postParagraphs": [
-        "**Renovación.** El 20 % de SONAR20 vale en planes nuevos elegibles, también para quien ya es cliente y contrata un plan nuevo elegible. En la renovación de un plan que ya tienes y en el registro suelto de un dominio, el código no da descuento. Por ejemplo, el KVM 1 de 24 meses se renueva a US$ 11,99 al mes por el mismo período. No leímos el ciclo de renovación de los demás planes. La cuenta completa está en [Renovación de Hostinger y SONAR20](/es/reviews/hostinger-renovacion-cupon-sonar20).",
+        "**Renovación.** El 20 % de SONAR20 vale en planes nuevos elegibles, también para clientes actuales que contratan un plan nuevo; la renovación y los dominios sueltos no llevan descuento. En nuestras pruebas de carrito del 29 de noviembre, el Premium de 48 meses mostró renovación por ciclos de 12 meses (en México, MXN 149.99/mes por 12 meses; en el global, US$ 10,99/mes por 12 meses), mientras que Unlimited de 48 meses renovó por 48 meses y el VPS KVM 2 de 24 meses, por 24 meses. El detalle completo está en [Renovación de Hostinger y SONAR20](/es/reviews/hostinger-renovacion-cupon-sonar20).",
         "Dónde pegar el código, paso a paso, está en [Cupón Hostinger SONAR20](/es/reviews/cupon-hostinger-codigo-de-referido)."
       ],
       "image": {
-        "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-es.webp",
-        "alt": "Gráfico de barras con el precio por mes de los planes de Hostinger en el primer período y en la renovación: Premium, Unlimited y Cloud Startup en hosting, y KVM 1, 2, 4 y 8 en VPS; en todos, la renovación es más cara",
-        "caption": "Cada plan en dos barras: el precio por mes en el primer período y en la renovación. Cuadro de Em Casa com Cecília, con los precios de la página de Hostinger.",
+        "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-es-v2.webp",
+        "alt": "Gráfico de barras con el precio mensual de los planes de Hostinger España en euros en el primer período y en la renovación (Single, Premium, Unlimited, Cloud Startup y VPS KVM 1 a 8), indicando revisar en el carrito cuántos meses se cobran por ciclo",
+        "caption": "Cada plan en dos barras: el precio mensual en el primer período y en la renovación en Hostinger España (EUR), sin cupón. Cuadro de Em Casa com Cecília.",
         "objectFit": "contain",
         "aspectRatio": 1
       }
@@ -264,7 +274,7 @@
         "Si puedes esperar, ten en cuenta que la campaña dura hasta mediados de diciembre, pero ningún precio está garantizado hasta entonces. El 20 % de SONAR20 sale del precio de la campaña: si la campaña cambia, el total cambia con ella.",
         "Si ya eres cliente, revisa las ofertas de mejora de tu cuenta: la FAQ dice que los clientes actuales pueden recibir ofertas aparte. SONAR20 también vale para un plan nuevo elegible."
       ],
-      "emphasis": "Por los números de las tablas, para quien mantendrá un sitio 48 meses, la elección es el plan de menor total con SONAR20 que ya traiga lo que el proyecto necesita, porque la renovación, de US$ 10,99 a US$ 25,99 al mes, sale sin descuento."
+      "emphasis": "Por los números de las tablas, para quien mantendrá un sitio 48 meses, la elección es el plan de menor total con SONAR20 que ya incluya lo que el proyecto necesita, porque la renovación, de 6,99 € a 23,99 € al mes en España, se cobra sin descuento."
     },
     {
       "heading": "Cómo comprobarlo antes de pagar",

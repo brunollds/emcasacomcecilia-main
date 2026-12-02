@@ -180,9 +180,9 @@
         "Economy 一年期购买的下一期年度主机续费，GoDaddy 购物车报价为 US$ 143.88，比 Premium 的年度续费报价多 US$ 12。"
       ],
       "image": {
-        "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hans.webp",
-        "alt": "Hostinger 各套餐每月价格的柱状图，比较首期与续费：主机有 Premium、Unlimited、Cloud Startup，VPS 有 KVM 1、2、4、8；每个套餐的续费价都更高",
-        "caption": "每个套餐两根柱子：首期与续费的每月价格。由 Em Casa com Cecília 依据 Hostinger 页面上的价格制作的图表。",
+        "src": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-zh-hans.webp",
+        "alt": "Hostinger 全球站各套餐首期与续费每月价格（美元）柱状图：包含主机 Premium、Unlimited、Cloud Startup 与 VPS KVM 1 至 8，并提示在购物车确认每次续费按几个月扣款",
+        "caption": "每个套餐两根柱子：Hostinger 全球站（美元）首期与续费的每月价格。由 Em Casa com Cecília 制作的图表。",
         "objectFit": "contain",
         "aspectRatio": 1
       }

@@ -180,9 +180,9 @@
         "Economy 1년 구매 기준으로 GoDaddy 장바구니에 안내된 다음 연간 호스팅 갱신가는 US$ 143.88로, Premium의 안내된 연간 갱신가보다 US$ 12 높습니다."
       ],
       "image": {
-        "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-ko.webp",
-        "alt": "호스팅어 플랜의 월 가격을 첫 기간과 갱신으로 비교한 막대그래프: 호스팅은 Premium, Unlimited, Cloud Startup, VPS는 KVM 1, 2, 4, 8이며 모든 플랜에서 갱신이 더 비쌉니다",
-        "caption": "플랜마다 막대 두 개: 첫 기간과 갱신의 월 가격. 호스팅어 페이지의 가격을 바탕으로 Em Casa com Cecília가 만든 차트입니다.",
+        "src": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-ko.webp",
+        "alt": "Hostinger 글로벌 사이트 플랜의 월 가격(US$)을 첫 기간과 갱신으로 비교한 막대그래프(Premium, Unlimited, Cloud Startup, VPS KVM 1~8). 주기당 몇 개월분이 청구되는지는 장바구니에서 확인하도록 안내",
+        "caption": "플랜마다 막대 두 개: Hostinger 글로벌 사이트(US$)의 첫 기간과 갱신 월 가격. Em Casa com Cecília가 만든 차트입니다.",
         "objectFit": "contain",
         "aspectRatio": 1
       }

@@ -17,7 +17,7 @@
   "metaDescription": "DREMCASACOMCECILIA dá 10% OFF em todo o site da Dr. Peanut na primeira compra. O mesmo código vale para quem já comprou e soma com as promoções.",
   "publishedAt": "12 de novembro de 2026",
   "publishedAtISO": "2026-11-12",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-11-30",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/dr-peanut/cupom-dr-peanut-primeira-compra-capa-v2.webp",
@@ -40,10 +40,13 @@
       "slug": "cupom-dr-peanut-como-usar"
     },
     {
-      "slug": "dr-peanut-qual-tamanho-compensa"
+      "slug": "dr-peanut-e-confiavel"
     },
     {
-      "slug": "black-friday-dr-peanut"
+      "slug": "dr-peanut-reclame-aqui-nota-reputacao"
+    },
+    {
+      "slug": "dr-peanut-qual-tamanho-compensa"
     }
   ],
   "contentSections": [
@@ -75,7 +78,7 @@
       ],
       "bullets": [
         "**Frete grátis por região.** A loja informa: a partir de R$ 149,90 no Sul e no Sudeste e de R$ 199,90 no Centro-Oeste, no Norte e no Nordeste.",
-        "**O mínimo conta depois do desconto.** Se o código deixar o pedido abaixo do valor da sua região, o frete é cobrado.",
+        "**O mínimo do frete e dos brindes conta depois do desconto.** Se o código deixar o pedido abaixo do valor da sua região ou da faixa de brinde, a loja cobra o frete e ajusta os brindes pela política vigente.",
         "**Só no site oficial.** A Dr. Peanut não tem aplicativo, e o código não vale no Mercado Livre."
       ],
       "postParagraphs": [

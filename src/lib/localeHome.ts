@@ -24,6 +24,7 @@ import { TRANSLATED_LOCALES } from '@/lib/couponTranslations';
 import {
   getBoostedHomeEvent,
   getCountdownDays,
+  getOpenLocaleHomeEvent,
   type HomeEventGuide,
   type ResolvedHomeEvent,
 } from '@/lib/homeEvents';
@@ -199,7 +200,8 @@ function getLocaleCeciliaPanel(locale: LocaleHomeLocale, facts: ReturnType<typeo
   };
 }
 
-// A seção da data comercial na reta final (o boost do content/home-events.json). Os guias saem da lista do PT: de
+// A seção da data comercial: a faixa própria dos idiomas (localeEvents do content/home-events.json), quando aberta,
+// ou a reta final do PT (o boost). Os guias saem da lista da edição, com slugs do PT: de
 // cada guia PT, a versão do idioma (mesma translationKey, entre os listados no idioma), uma por família. Fica de
 // fora o guia sem versão no idioma e o de loja sem página no hub do idioma (escolha editorial: a seção só mostra loja
 // com página no idioma); nada cai de volta no PT. Ordem: os destaques do hub, na ordem dele, e depois a loja do
@@ -210,7 +212,7 @@ export function getLocaleHomeEvent(
   now: Date,
   config: unknown = homeEventsConfig
 ): ResolvedHomeEvent | null {
-  const event = getBoostedHomeEvent(config, reviews, now);
+  const event = getOpenLocaleHomeEvent(config, reviews, now) ?? getBoostedHomeEvent(config, reviews, now);
   // A edição sem textos nos idiomas (outra data, outro ano) não aparece fora do PT.
   const copy = event ? LOCALE_EVENT_COPY[event.id]?.[locale] : undefined;
   if (!event || !copy) return null;

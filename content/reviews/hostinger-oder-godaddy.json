@@ -180,9 +180,9 @@
         "Beim Einjahreskauf des Economy nennt der Warenkorb von GoDaddy die nächste jährliche Hosting-Verlängerung mit 143,88 US$, also 12 US$ mehr als die jährliche Verlängerung des Premium."
       ],
       "image": {
-        "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-de.webp",
-        "alt": "Balkendiagramm mit dem Monatspreis der Hostinger-Tarife im ersten Zeitraum und in der Verlängerung: Premium, Unlimited und Cloud Startup beim Hosting sowie KVM 1, 2, 4 und 8 beim VPS; bei allen ist die Verlängerung teurer",
-        "caption": "Jeder Tarif in zwei Balken: der Monatspreis im ersten Zeitraum und in der Verlängerung. Grafik von Em Casa com Cecília, nach den Preisen auf der Hostinger-Seite.",
+        "src": "/images/reviews/hostinger/hostinger-ou-godaddy-sonar20-barras-de.webp",
+        "alt": "Balkendiagramm mit dem Monatspreis in US-Dollar der Tarife auf der globalen Hostinger-Seite im ersten Zeitraum und bei Verlängerung (Premium, Unlimited, Cloud Startup sowie VPS KVM 1 bis 8), mit dem Hinweis, im Warenkorb die abgerechneten Monate pro Zyklus zu prüfen",
+        "caption": "Jeder Tarif in zwei Balken: der Monatspreis im ersten Zeitraum und in der Verlängerung auf der globalen Hostinger-Seite (US$). Grafik von Em Casa com Cecília.",
         "objectFit": "contain",
         "aspectRatio": 1
       }

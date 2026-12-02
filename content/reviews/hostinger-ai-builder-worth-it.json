@@ -34,7 +34,7 @@
   "metaDescription": "Hostinger Horizons is now the AI Builder. Is it worth it, or should you use WordPress? A table by project type, a comparison with Wix and Lovable, and AI credits.",
   "publishedAt": "October 28, 2026",
   "publishedAtISO": "2026-10-28",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -174,10 +174,72 @@
       ]
     },
     {
-      "heading": "AI Builder or Wix (and Lovable)",
+      "heading": "AI Builder or Wix",
       "paragraphs": [
-        "Wix is the traditional drag-and-drop builder, with its own hosting. It has a free plan on a Wix address, and a custom domain needs a paid plan. If you want a pure visual editor, Wix does the job. If what matters is being able to take the project away later, compare by what each page guarantees: the AI Builder's page says the code can be exported, and WordPress is free software that moves to any host.",
-        "Lovable is another vibe-coding tool, the same idea as the AI Builder's AI mode: you describe, the AI codes. The difference is in the package. Lovable charges by credits, per message, and has a free plan with a few credits a day; it is the tool for building, and you sort out domain and email separately. At Hostinger, hosting, domain and email come in the same plan, and the mode without AI uses no credits. For someone who already codes and wants only the AI, Lovable is comparable; for someone who wants everything in one place, Hostinger."
+        "Wix is the traditional drag-and-drop builder, with its own hosting. It has a free plan on a Wix address, and a custom domain needs a paid plan. If you want a pure visual editor, Wix does the job. If what matters is being able to take the project away later, compare by what each page guarantees: the AI Builder's page says the code can be exported, and WordPress is free software that moves to any host."
+      ]
+    },
+    {
+      "heading": "AI Builder, Lovable, Bolt or Replit",
+      "paragraphs": [
+        "Lovable, Bolt and Replit are vibe-coding tools, like the AI Builder's AI mode: you describe the app, and the AI writes the code. The difference is in what comes in the package and how each one charges for AI use. From the official pricing pages, read at the end of November 2026:"
+      ],
+      "comparisonTable": {
+        "headers": [
+          "",
+          "AI Builder (Hostinger)",
+          "Lovable",
+          "Bolt",
+          "Replit"
+        ],
+        "rows": [
+          [
+            "Entry paid plan",
+            "Premium: $1.99/mo, on a 48-month plan paid upfront",
+            "Pro: from 100 credits a month; price in your region's currency on Lovable's page",
+            "Pro: $25/mo",
+            "Core: $20/mo ($18 on the annual plan)"
+          ],
+          [
+            "How AI is charged",
+            "Gift credits, one time only: 250 on Premium",
+            "100 credits a month, plus 5 a day",
+            "10 million tokens a month",
+            "$20 in credits a month, which pay for the AI, publishing and the database"
+          ],
+          [
+            "Free plan",
+            "Not on the page",
+            "Yes: 5 credits a day, up to 30 a month",
+            "Yes: 1 million tokens a month, up to 300 thousand a day",
+            "Starter closed to new sign-ups; Core with a 3-day trial for eligible new users"
+          ],
+          [
+            "Custom domain",
+            "Free for 1 year",
+            "On Pro",
+            "On Pro",
+            "Not on the pricing page"
+          ],
+          [
+            "Email",
+            "2 mailboxes per site on Premium, free for 1 year",
+            "Not on the pricing page",
+            "Not on the pricing page",
+            "Not on the pricing page"
+          ],
+          [
+            "Code",
+            "Editor and export included",
+            "The page says the code is yours",
+            "Not on the pricing page",
+            "Not on the pricing page"
+          ]
+        ]
+      },
+      "postParagraphs": [
+        "How each one charges changes the choice. The AI Builder charges hosting, domain and email upfront and brings a balance of AI credits that the page calls a one-time gift, without saying what a top-up costs. Lovable, Bolt and Replit charge monthly and renew the AI allowance every month, in your local currency on Lovable and in dollars on Bolt and Replit, which warns that tax depends on the country.",
+        "Anyone who will ask the AI for changes every week uses the monthly tools' allowance well. Anyone who wants to publish a site, tweak it little afterwards and keep domain and email in one place pays less at Hostinger. For someone who already codes and wants only the AI, Lovable, Bolt and Replit compare among themselves, by the way of charging that fits your use."
       ]
     },
     {

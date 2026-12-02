@@ -1,0 +1,29 @@
+# Capítulos da Frente B (29/11/2026): leituras
+
+Dois capítulos novos em artigos no ar (regra 5a, 11 idiomas): Criador com IA × ferramentas de vibe coding em
+`hostinger-horizons-vale-a-pena` (key `hostinger-ai-builder`) e Ollama local em `melhor-vps-para-openclaw`
+(key `hostinger-openclaw-melhor-vps`). Só páginas oficiais. Sem link para Lovable, Bolt ou Replit.
+
+## Vibe coding: páginas oficiais de preço (29/11)
+- **Lovable** (lovable.dev/pricing; a página mostra a moeda da região do visitante: do Brasil, em real, mesmo em /en):
+  - Free R$ 0: "Não é necessário cartão de crédito"; "5 domínios lovable.app"; "Publicação apenas para convidados". Créditos: "a daily grant of 5 build credits (up to 30 a month)".
+  - Pro R$ 129/mês (mensal; anual com "2 meses grátis"): "100 créditos mensais", e "Pro and Business subscriptions include a daily grant of 5 build credits" (os 5 por dia valem também no pago); "Domínios personalizados"; "Remover o selo da Lovable"; "Recargas de créditos sob demanda"; "Suporte por e-mail". Business R$ 259/mês.
+  - Medição: créditos; "Plan Mode: 1 credit per message"; no modo padrão "credits vary based on task complexity"; créditos do plano vencem dois meses depois. Hospedagem pelo Lovable Cloud: para apps pequenos, "hosting ... does not cost anything". "You own your code."
+- **Bolt** (bolt.new/pricing, em dólar): Free $0, "1M tokens per month" e "300K tokens daily limit", hospedagem com a marca Bolt. Pro $25/mês (mensal): "Start at 10M tokens per month", "No daily token limit", "Custom domain support"; tokens não usados rolam por até dois meses. Teams $30 por membro/mês. Anual "Save up to 28%". "Tokens are how Bolt measures the work it does on your project."
+- **Replit** (replit.com/pricing, em dólar): Core $20/mês ($18/mês no anual), "Para projetos pessoais e apps simples", inclui $20 para modelos mais poderosos. Pro $100/mês ($90 no anual), para builds comerciais, até 15 colaboradores. Cobrança por créditos e "Effort-Based Pricing (pay-as-you-go)". "Prices are subject to tax depending on your location." Sem plano Free em card (só "modo Free" dentro do Core).
+- Nenhuma das três vende caixa de e-mail nas páginas de preço.
+- **Hostinger, Criador com IA** (/ai-website-builder e /br/criador-de-sites-com-ia, Black Friday): planos Premium, Unlimited e Cloud Startup de 48 meses. Global: $1.99/mês (renova $10.99), $2.79 (renova $16.99), $7.99 (renova $25.99). BR: R$ 9,99/mês (total R$ 479,52), R$ 12,99 (R$ 623,52), R$ 39,99 (R$ 1.919,52). Créditos de IA "presente único": 250, 500 e 1.000 (dobrados na Black Friday). "Editor de código e exportação": incluído nos três. Domínio grátis por 1 ano; e-mail: 2 contas por site no Premium, ilimitadas nos outros, grátis por 1 ano. Modos: agêntico (vibe coding) e manual.
+
+## Ollama local num VPS sem GPU (29/11)
+- Ollama (docs.ollama.com): o README e a página de hardware não dão mais uma tabela de RAM por tamanho de modelo; a página de GPU trata só de placas. "Setting a larger context length will increase the amount of memory required to run a model." Contexto padrão pela VRAM: "< 24 GiB VRAM: 4k context" (num servidor sem GPU, o menor). "Tasks which require large context like web search, agents, and coding tools should be set to at least 64000 tokens." `ollama ps` mostra "100% CPU" quando o modelo está todo na memória do sistema. Pedidos em paralelo multiplicam o contexto ("a 2K context with 4 parallel requests will result in an 8K context").
+- Ollama, página de integração com o OpenClaw: "It is recommended to use a context window of at least 64k tokens if using local models."
+- OpenClaw (docs.openclaw.ai/providers/ollama/recipes): o setup usa "a 32,768-token runtime context, or the model's native window if smaller". A URL do Ollama é a nativa, "http://host:11434" (sem /v1). Nenhuma recomendação de GPU. (O artigo no ar cita o piso de 8 GiB e 64K da documentação de 21/10; a releitura de hoje não achou o 8 GiB nas páginas do OpenClaw: não repetir no capítulo novo e avisar o Bruno.)
+- Hermes Agent: Ollama entra como "Custom endpoint (self-hosted, Ollama...)"; pela página do Ollama, a URL é a compatível com OpenAI, `http://127.0.0.1:11434/v1`. A documentação do Hermes avisa: "Local LLMs can take minutes for prefill on large contexts before producing the first token." Sem mínimo de contexto nem de hardware.
+- Hostinger: o carrinho do VPS tem o modelo "Ollama" entre os aplicativos (29/11); a central já dizia que dá para rodar o Ollama nos Aplicativos gerenciados, mas que a Hostinger não recomenda. Os KVM não listam GPU. /vps/ollama-hosting dá 404.
+
+## Revisão externa (29/11) e conferência nas fontes
+- Hostinger, central do n8n gerenciado (/support/hostinger-managed-apps-how-to-set-up-and-manage-n8n/): o banco do n8n é PostgreSQL ("`N8N_POSTGRES_PASSWORD` for the n8n database"); "runs n8n ... on its own dedicated microVM"; SSH no painel. Backup e queue mode: a página não fala. Consequência: o PostgreSQL deixa de ser motivo para escolher o VPS.
+- Replit Starter (docs.replit.com/billing/plans/starter-plan): "As of November 2026, the Starter plan is no longer available to new builders"; "you can try Replit with a 3-day free trial of Replit Core after signup" (se elegível).
+- Replit Core (docs.replit.com/billing/plans/replit-core): os créditos mensais pagam "Replit AI work, publishing, network transfer, database storage, and Replit AI Integrations".
+- OpenClaw, plugin llama.cpp (docs.openclaw.ai/plugins/llama-cpp): o piso de 8 GiB é o da receita "Qwen3.5 4B Q4_K_M | About 2.7 GB | 8 GiB", com "a 65,536-token context", rodando num `llama-server` gerenciado; "These are selection floors, not guaranteed fit or speed."
+- OpenClaw, modelos locais (docs.openclaw.ai/gateway/local-models): "Discovered local Ollama models default to half of the 32,768-token local context cap (16,384 output tokens)"; "Memory requirements depend on the model weights, context size, runtime, and other work on the host."

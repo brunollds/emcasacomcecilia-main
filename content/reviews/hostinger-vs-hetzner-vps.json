@@ -1,0 +1,188 @@
+{
+  "id": 1583,
+  "slug": "hostinger-vs-hetzner-vps",
+  "locale": "en",
+  "translationKey": "hostinger-ou-hetzner-vps",
+  "title": "Hostinger or Hetzner VPS: price, region and what comes ready",
+  "seoTitle": "Hostinger or Hetzner: which VPS is worth it",
+  "type": "Comparison Guide",
+  "category": "guias-praticos-utilidade",
+  "reviewKind": "guia",
+  "author": {
+    "name": "Bruno Luiz",
+    "slug": "bruno-luiz",
+    "role": "Editing and analysis",
+    "initials": "BL"
+  },
+  "authors": [
+    {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "Editing and analysis",
+      "initials": "BL"
+    }
+  ],
+  "description": "Hostinger has n8n and OpenClaw in one click and costs less in the CPX pairs on the 24-month offer; Hetzner bills by the hour, with no term, and has more vCPU and traffic.",
+  "metaDescription": "Hostinger or Hetzner? SONAR20 gives 20% OFF Hostinger VPS. Pairs by the same memory size, 24-month price, renewal and region.",
+  "publishedAt": "November 29, 2026",
+  "publishedAtISO": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "draft": false,
+  "isNew": true,
+  "hideFromPortugueseListings": true,
+  "image": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-hero-en.webp",
+  "imageAlt": "Cover with the Hostinger logo and the texts «Hostinger or Hetzner?» and SONAR20.",
+  "imageFit": "contain",
+  "imageAspect": "landscape",
+  "contentSections": [
+    {
+      "heading": "Quick answer",
+      "paragraphs": [
+        "In the pairs compared, at the same memory size, Hostinger wins: it installs n8n and OpenClaw in one click and charges less than the CPX pairs on the 24-month offer; at renewal, the euro example (KVM 2 against CPX32) still favors Hostinger. Hetzner pays off if you want to pay by the hour, with no minimum term. Both have servers in the US, but Hetzner includes only 1 to 5 TB of traffic there. SONAR20 gives 20% off the first period of Hostinger's VPS."
+      ]
+    },
+    {
+      "heading": "The pairs by the same memory size",
+      "paragraphs": [
+        "Hostinger sells KVM plans; Hetzner, the Regular Performance cloud plan (CPX). We matched the two by memory, to compare plans of the same size; vCPU is the virtual processor core. Hostinger's prices are from its global site in US dollars during Black Friday, on 24-month plans (check the price of the day); Hetzner's are in euros, excluding European VAT, with IPv4 (the server's internet address), read on the official site on November 29, 2026:"
+      ],
+      "comparisonTable": {
+        "headers": [
+          "Memory",
+          "Hostinger (global site, 24 months)",
+          "Hetzner Europe (per month)",
+          "Hetzner USA (per month)"
+        ],
+        "rows": [
+          [
+            "4 GB",
+            "KVM 1: 1 vCPU, 50 GB, 4 TB. $6.49/mo ($155.76 for the term); renews at $11.99/mo",
+            "CPX22: 2 vCPU, 80 GB, 20 TB. €16.99 (Helsinki) to €19.99 (Nuremberg)",
+            "CPX21: 3 vCPU, 80 GB, 2 TB. €32.49"
+          ],
+          [
+            "8 GB",
+            "KVM 2: 2 vCPU, 100 GB, 8 TB. $8.79/mo ($210.96); with SONAR20, $168.77; renews at $14.99/mo",
+            "CPX32: 4 vCPU, 160 GB, 20 TB. €30.49 to €35.99",
+            "CPX31: 4 vCPU, 160 GB, 3 TB. €62.99"
+          ],
+          [
+            "16 GB",
+            "KVM 4: 4 vCPU, 200 GB, 16 TB. $12.99/mo ($311.76); renews at $28.99/mo",
+            "CPX42: 8 vCPU, 320 GB, 20 TB. From €59.49",
+            "CPX41: 8 vCPU, 240 GB, 4 TB. €120.99"
+          ]
+        ]
+      },
+      "postParagraphs": [
+        "The pairs have the same RAM; the CPX plans bring more shared vCPU, more disk and, in Europe, 20 TB of traffic. Hostinger charges less on the 24-month offer, with the entry price tied to 24 months and a pricier renewal. To compare without exchange rates, use Hostinger's European site: there, the KVM 2 is €7.79/mo over 24 months and renews at €14.99/mo, also excluding VAT, against €30.49 to €35.99 for the CPX32."
+      ]
+    },
+    {
+      "heading": "What it really costs",
+      "paragraphs": [
+        "Hostinger charges the whole period upfront; Hetzner, by the hour, with no term. At Hostinger, you pay in one go, in your local currency: the entry price holds for the 24 months, and then the plan renews at the list price, which is higher. Hetzner bills by the hour, up to a monthly cap, and sends the invoice the month after use. It does not accept prepayment and charges for the server for as long as it exists, on or off.",
+        "Anyone who stays 24 months pays the term in one go at Hostinger and locks in the entry price. At Hetzner, the bill comes every month, in euros or dollars, at the list price. For someone who wants a server for a few weeks, to test, Hetzner makes more sense: delete the server, stop paying."
+      ],
+      "bullets": [
+        "**Payment at Hostinger:** in your local currency.",
+        "**Payment at Hetzner:** credit card (Visa, Mastercard, Amex and UnionPay), PayPal, SEPA debit (European bank debit, only on a euro account) and bank transfer. The documentation warns that not every method works in every country. The account is in euros or dollars, chosen at sign-up and not changeable afterwards."
+      ]
+    },
+    {
+      "heading": "Region and traffic",
+      "paragraphs": [
+        "Both have servers in the US. In Hostinger's cart, the list is the USA, France, the UK, Germany, Lithuania, India, Indonesia, Malaysia and Brazil. Hetzner has servers in Germany, Finland, the USA (Oregon and Virginia) and Singapore.",
+        "Hetzner's included traffic also changes with the region: 20 TB a month in Europe, 1 to 5 TB in the US and 0.5 to 5 TB in Singapore, depending on the plan. In the US, that means 3 TB on the CPX31, where Hostinger's KVM 2 includes 8 TB. At Hostinger, traffic runs from 4 TB on the KVM 1 to 32 TB on the KVM 8."
+      ],
+      "image": {
+        "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-en.webp",
+        "alt": "Chart with the server locations: Hostinger in the USA, France, the UK, Germany, Lithuania, India, Indonesia, Malaysia and Brazil; Hetzner in Germany, Finland, the USA and Singapore.",
+        "caption": "From Hostinger's cart and Hetzner's official site."
+      }
+    },
+    {
+      "heading": "What comes ready",
+      "paragraphs": [
+        "At Hostinger, the VPS ships with the program you pick at purchase. The cart list has n8n (with queue mode versions, the queue mode for many executions at once, and with an AI assistant), OpenClaw, Hermes Agent, Ollama, PostgreSQL and Docker with Traefik, among others.",
+        "Hetzner has a shorter list of one-click apps: Docker CE, Coolify, WordPress, Nextcloud, GitLab, Jitsi, WireGuard and a few more. n8n, OpenClaw and Ollama are not on it. To have n8n on Hetzner, the installation is yours, on a server with Docker or Coolify."
+      ],
+      "bullets": [
+        "**Backup at Hostinger:** weekly and free, restored from the panel; daily is a paid add-on.",
+        "**Backup at Hetzner:** a paid extra, daily, with 7 copies per server, from €1.098 a month, excluding VAT, depending on the server.",
+        "**Support at Hetzner:** by email, every day, 24 hours, with a 99.9% SLA (uptime commitment). It does not support Windows."
+      ]
+    },
+    {
+      "heading": "Who each one suits",
+      "paragraphs": [
+        "**Choose Hostinger if:**"
+      ],
+      "bullets": [
+        "you want n8n, OpenClaw or Ollama installed at purchase;",
+        "you will stay 24 months and want the lowest total, paid in your local currency;",
+        "you want the server near your audience in one of Hostinger's locations, such as the US, Germany or France."
+      ],
+      "postParagraphs": [
+        "**Choose Hetzner if:** you want to pay by the hour, with no minimum term, or need more vCPU or 20 TB of traffic on a European server. Billing is in euros or dollars, and installing the programs is up to you."
+      ],
+      "emphasis": "By the table prices, for a VPS with n8n or OpenClaw ready at purchase, the choice is Hostinger: the KVM 2 with SONAR20 comes to an estimated $168.77 over 24 months, with the program installed; Hetzner makes sense if you want to pay by the hour with no term."
+    },
+    {
+      "heading": "SONAR20 coupon and renewal",
+      "paragraphs": [
+        "Enter **SONAR20** in the \"Have a coupon code?\" field in the VPS cart and check the \"Coupon applied\" line before paying. In our test on November 29, 2026, on the Brazilian cart, it took 20% off the 24-month KVM 2; the total in your currency (about $42.19 off) is an estimate. Renewal is charged at the list price, without the coupon. See [how to use SONAR20](/en/reviews/hostinger-coupon-code-referral) and the [Hostinger page](/en/coupons/hostinger).",
+        "To choose between the managed plan and the VPS for n8n, see [n8n on Hostinger: managed or VPS](/en/reviews/n8n-hostinger-managed-or-vps)."
+      ]
+    },
+    {
+      "heading": "Frequently asked questions",
+      "bullets": [
+        "What is the Hostinger coupon code? It is SONAR20: 20% off the first period of a new purchase, entered in the VPS cart. Renewal is charged at the list price.",
+        "Does Hetzner have a server in the US? Yes, in Oregon and Virginia, but the included traffic there is 1 to 5 TB, against 20 TB in Europe. Hetzner also lists Germany, Finland and Singapore.",
+        "Does Hetzner have a renewal price? No. It bills by the hour up to a monthly cap, with no term or promotional price, and the amount only changes if Hetzner's list changes.",
+        "Can I run n8n on Hetzner? Yes, but the installation is yours: n8n is not on Hetzner's one-click app list, and the way is Docker or Coolify. At Hostinger, n8n comes installed when you buy the VPS.",
+        "Which costs less over 24 months? In the pairs compared, Hostinger, on the 24-month offer. At renewal, the euro example is the KVM 2 against the CPX32: the KVM 2 renews at €14.99/mo, below the CPX32.",
+        "Do Hetzner's prices include tax? The ones on the page exclude European VAT. The tax on your invoice depends on the country of the account."
+      ]
+    }
+  ],
+  "decision": {
+    "takeIf": [
+      "you want n8n or OpenClaw installed at purchase and the lowest 24-month total among the compared pairs (Hostinger).",
+      "you want to pay by the hour, with no minimum term, and need more vCPU and traffic in Europe (Hetzner)."
+    ],
+    "skipIf": [
+      "you do not want to pay the term upfront or the pricier renewal: Hostinger's entry price is the 24-month plan price.",
+      "you need to pay in a currency other than euros or dollars: Hetzner bills in only those two."
+    ]
+  },
+  "pros": [],
+  "cons": [],
+  "cta": {
+    "text": "Use SONAR20 in the VPS cart: 20% off the first period of a new purchase. Renewal is charged at the list price; check the total before paying.",
+    "label": "See the VPS plans with SONAR20",
+    "url": "https://www.hostinger.com/?REFERRALCODE=SONAR20",
+    "sponsored": true
+  },
+  "coupon": "SONAR20",
+  "affiliate": "hostinger",
+  "editorialNote": "I may earn a commission from SONAR20 and the Hostinger link. Hetzner has no link from us.",
+  "relatedArticles": [
+    {
+      "slug": "n8n-hostinger-managed-or-vps"
+    },
+    {
+      "slug": "best-vps-for-openclaw"
+    },
+    {
+      "slug": "hostinger-coupon-code-referral"
+    },
+    {
+      "slug": "vps-or-shared-hosting-which-to-choose"
+    },
+    {
+      "slug": "is-hostinger-good"
+    }
+  ]
+}

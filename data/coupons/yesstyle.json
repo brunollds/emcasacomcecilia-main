@@ -5,7 +5,7 @@
     "type": "reward",
     "newCustomerDiscount": 5,
     "returningCustomerDiscount": 2,
-    "verifiedAt": "2026-11-23",
+    "verifiedAt": "2026-12-01",
     "officialSourceUrl": "https://www.yesstyle.com/en/influencers.html",
     "affiliateUrl": "https://ystyle.co/rQYQv",
     "status": "active",
@@ -596,9 +596,26 @@
       "value": 15
     },
     "startsAt": "2026-11-27",
-    "expiresAt": "2026-11-29",
-    "verifiedAt": "2026-11-28",
+    "expiresAt": "2026-11-30",
+    "verifiedAt": "2026-11-30",
     "officialSourceUrl": "https://www.yesstyle.com/en/help/section.html/hsi.2914",
+    "affiliateUrl": "https://ystyle.co/rQYQv",
+    "membersOnly": true,
+    "status": "expired",
+    "regions": ["GLOBAL"]
+  },
+  {
+    "id": "cyber26-promo",
+    "code": "CYBER26",
+    "type": "coupon",
+    "discount": {
+      "kind": "percentage",
+      "value": 15
+    },
+    "startsAt": "2026-11-30",
+    "expiresAt": "2026-12-02",
+    "verifiedAt": "2026-12-01",
+    "officialSourceUrl": "https://www.yesstyle.com/en/help/section.html/hsi.2917",
     "affiliateUrl": "https://ystyle.co/rQYQv",
     "membersOnly": true,
     "status": "active",

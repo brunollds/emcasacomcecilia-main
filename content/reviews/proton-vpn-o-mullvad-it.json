@@ -19,7 +19,7 @@
   "metaDescription": "Proton VPN o Mullvad? Confronta la tariffa fissa di 5 € con i piani di Proton, dispositivi, port forwarding, piano gratuito e rimborso.",
   "publishedAt": "27 novembre 2026",
   "publishedAtISO": "2026-11-27",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-01",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -37,11 +37,11 @@
     {
       "heading": "Due modelli di prezzo: tariffa fissa o sconto in base alla durata",
       "paragraphs": [
-        "Mullvad indica una sola tariffa: 5 € al mese, sia per 1 mese sia per 1 anno o più, senza piano lungo scontato. Mullvad dice di mantenere i 5 € dal 2009, e la sua pagina mostra l'equivalente di 5,47 $. Proton fa l'opposto: il mensile è il più caro (9,99 $) e lo sconto cresce con la durata, addebitato in un'unica soluzione, prima di rinnovare a un valore più alto.",
-        "Proton pubblica i prezzi in dollari. Mullvad addebita in euro, IVA inclusa, e la sua pagina mostra un equivalente in dollari, che è la cifra con cui le mettiamo a confronto. I prezzi di Proton sono di campagna Black Friday; quello di 2 anni è della pagina dei partner, quella a cui porta il nostro link. Il conto di 12 e 24 mesi di Mullvad è nostro: mesi per 5,47 $."
+        "Mullvad indica una sola tariffa: 5 € al mese, sia per 1 mese sia per 1 anno o più, senza piano lungo scontato. Mullvad dice di mantenere i 5 € dal 2009, e la sua pagina mostra la conversione in dollari, che cambia con il tasso di cambio; nella nostra lettura erano 5,47 $. Proton fa l'opposto: il mensile è il più caro (9,99 $) e lo sconto cresce con la durata, addebitato in un'unica soluzione, prima di rinnovare a un valore più alto.",
+        "Proton pubblica i prezzi in dollari. Mullvad addebita in euro, IVA inclusa, e la sua pagina mostra un equivalente in dollari, che è la cifra con cui le mettiamo a confronto. I prezzi di Proton sono quelli delle pagine dei partner, a cui porta il nostro link. Il conto di 12 e 24 mesi di Mullvad è nostro: mesi per 5,47 $."
       ],
       "comparisonTable": {
-        "caption": "Mullvad e Proton VPN Plus in dollari. Proton è in campagna Black Friday; il piano di 2 anni è quello della pagina dei partner. Le cifre in dollari di Mullvad sono la conversione mostrata dalla sua pagina. Controlla la valuta e il totale al checkout.",
+        "caption": "Mullvad e Proton VPN Plus in dollari, letti il 01/12/2026. I prezzi di Proton sono quelli delle pagine dei partner. Le cifre in dollari di Mullvad sono la conversione mostrata dalla sua pagina. Controlla la valuta e il totale al checkout.",
         "headers": [
           "Durata",
           "Mullvad",
@@ -58,13 +58,13 @@
           [
             "12 mesi",
             "65,64 $",
-            "35,88 $ il 1º anno",
+            "47,88 $ il 1º anno, con il nostro link",
             "Proton VPN, nel 1º anno"
           ],
           [
             "24 mesi",
             "131,28 $",
-            "59,76 $ per 2 anni (partner)",
+            "71,76 $ per 2 anni, con il nostro link",
             "Proton VPN"
           ],
           [
@@ -76,9 +76,10 @@
         ]
       },
       "postParagraphs": [
-        "Ci sono due ribaltamenti. Sul mese singolo, Mullvad costa quasi la metà. Nel primo ciclo il conto si inverte: i 24 mesi di Proton costano meno della metà dei 24 mesi di Mullvad. Al rinnovo si inverte di nuovo: 83,88 $ all'anno con Proton contro 65,64 $ con Mullvad.",
-        "Il prezzo di Proton è di campagna. Lo sconto è calcolato sul mensile e ogni rinnovo costa il prezzo in vigore in quella data. Mullvad addebita in euro (5 € al mese, IVA inclusa), quindi la cifra in dollari è solo la conversione della sua pagina: ciò che arriva sulla tua carta dipende dal cambio e dalle eventuali commissioni della tua banca.",
-        "Sulla pagina pubblica delle offerte di Proton, il piano di 1 anno costa meno al mese (2,99 $) di quello di 2 anni (3,49 $). È l'offerta dei partner a rendere i 2 anni i più economici (2,49 $ al mese)."
+        "Mullvad costa meno per chi paga mese per mese: quasi la metà. VPN Plus costa meno nei primi 24 mesi con il nostro link: il 1º anno a 47,88 $ contro i 65,64 $ di Mullvad, e i 24 mesi a 71,76 $ contro 131,28 $. Il rinnovo annuale di VPN Plus costa più di 12 mesi di Mullvad: 83,88 $ contro 65,64 $.",
+        "Il prezzo di Proton viene dalle pagine dei partner e vale per il primo periodo. Lo sconto è calcolato sul mensile e ogni rinnovo costa il prezzo in vigore in quella data. Mullvad addebita in euro (5 € al mese, IVA inclusa), quindi la cifra in dollari è solo la conversione della sua pagina: ciò che arriva sulla tua carta dipende dal cambio e dalle eventuali commissioni della tua banca.",
+        "Sulla pagina pubblica di Proton, il piano di 1 anno costa 53,88 $ il primo anno e quello di 2 anni 83,76 $. Con il nostro link, il piano di 1 anno costa 47,88 $ e quello di 2 anni 71,76 $, cioè 2,99 $ al mese.",
+        "Nella lettura del 01/12/2026, il selettore delle pagine pubbliche di Proton mostrava anche i prezzi in euro con le stesse cifre di listino dei piani pubblici in dollari (ad esempio 53,88 € nel primo anno di VPN Plus e 83,88 € al rinnovo annuale); la pagina partner mostra il prezzo da 2 anni con la stessa cifra anche in euro (71,76 €)."
       ],
       "image": "/images/reviews/proton/proton-vpn-ou-mullvad-precos-usd.webp",
       "imageAlt": "Pagina dei prezzi di Proton in inglese e in dollari, con il piano mensile VPN Plus: 9,99 $ al mese, addebitati per il primo mese, poi rinnovo a 9,99 $ ogni mese, senza sconto.",
@@ -86,7 +87,7 @@
       "imageFit": "contain",
       "links": [
         {
-          "label": "Vedi VPN Plus da 2 anni",
+          "label": "Ottieni fino all'80% di sconto con il link",
           "href": "https://go.getproton.me/SH39K",
           "sponsored": true
         }
@@ -165,7 +166,7 @@
       "emphasis": "A decidere è la durata: 1 mese, 2 anni o per sempre. Sul mese singolo e al rinnovo, Mullvad costa meno. Nei primi due anni, Proton costa meno.",
       "links": [
         {
-          "label": "Vedi Proton VPN",
+          "label": "Ottieni fino all'80% di sconto con il link",
           "href": "https://go.getproton.me/SH39K",
           "sponsored": true
         }
@@ -185,7 +186,7 @@
   "cons": [],
   "cta": {
     "text": "Per due anni di VPN Plus, il nostro link apre la pagina dei partner di Proton, con il piano di 2 anni addebitato in un'unica soluzione e rinnovo annuale al prezzo standard. Controlla la valuta e il totale prima di abbonarti.",
-    "label": "Vedi Proton VPN",
+    "label": "Ottieni fino all'80% di sconto con il link",
     "url": "https://go.getproton.me/SH39K",
     "sponsored": true
   },
@@ -193,13 +194,16 @@
   "editorialNote": "Scritto a partire dalle pagine dei prezzi e delle funzioni di Proton e Mullvad, senza prova d'uso delle due VPN. Il link è di affiliazione e può generare una commissione.",
   "relatedArticles": [
     {
+      "slug": "proton-vpn-o-nordvpn-confronto"
+    },
+    {
       "slug": "proton-vpn-conviene"
     },
     {
-      "slug": "proton-vpn-e-affidabile"
+      "slug": "proton-unlimited-conviene"
     },
     {
-      "slug": "proton-vpn-rimborso-come-disdire"
+      "slug": "proton-vpn-e-affidabile"
     },
     {
       "slug": "black-friday-proton-offerte"

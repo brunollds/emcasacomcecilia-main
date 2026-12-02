@@ -19,7 +19,7 @@
   "metaDescription": "Proton Unlimited 值得买吗？包含内容、为何 Proton 不让两个 Plus 套餐放在同一账号，以及续订价格。",
   "publishedAt": "2026年11月27日",
   "publishedAtISO": "2026-11-27",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-01",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -31,7 +31,7 @@
     {
       "heading": "快速回答",
       "paragraphs": [
-        "是的，如果你想在同一账号使用付费邮箱和 VPN，或要用三项以上的 Proton 服务，就值得。Proton 不让两个 Plus 套餐放在同一账号，路只有 Unlimited。只要 VPN、只要邮箱，或只要 VPN 加密码管理，另有更便宜的套餐。续订价格明显高于第一年。"
+        "是的，如果你想在同一账号使用付费邮箱和 VPN，或要用三项以上的 Proton 服务，就值得。Proton 不让两个 Plus 套餐放在同一账号，路只有 Unlimited。只要 VPN、只要邮箱，或只要 VPN 加密码管理，另有更便宜的套餐。年付套餐在公开页面为 119.88 美元，续订价格相同。"
       ]
     },
     {
@@ -101,6 +101,7 @@
         ]
       },
       "postParagraphs": [
+        "在 Proton 的套餐对比表中，AI 助手 Lumo Plus 单独销售；Proton Unlimited 和 Duo 仅包含受限的免费额度。",
         "我们自己的使用量不大：Proton Mail 用免费套餐，已经将近十年。"
       ]
     },
@@ -108,10 +109,10 @@
       "heading": "算一算：一个 Plus 套餐、VPN 加 Pass 组合，还是 Unlimited",
       "paragraphs": [
         "算之前先看规则：Proton 不让同一账号有两个 Plus 套餐。Proton VPN 帮助中心以 VPN Plus 加 Mail Plus 为例，并建议想要多项服务付费功能的人选 Unlimited。在单一账号中，选择是一个 Plus、优惠页面的 VPN x Pass Plus 组合，或 Unlimited。",
-        "以下价格取自 Proton 的页面，以美元计，含第一年的黑色星期五价格，旁边附上续订金额。每个套餐都按整段期间一次收费，折扣以月费为基准计算。"
+        "以下价格取自 Proton 的公开页面，以美元计，读取于 2026 年 12 月 1 日，旁边附上续订金额。每个套餐都按整段期间一次收费。"
       ],
       "comparisonTable": {
-        "caption": "2026 年 11 月 27 日黑色星期五价格，旁附续订金额。单项套餐的加总是我们的计算，需要分开的账号。",
+        "caption": "2026 年 12 月 1 日读取的公开价格，以美元计，旁附续订金额。单项套餐的加总是我们的计算，需要分开的账号。",
         "headers": [
           "你订阅的内容",
           "第一期",
@@ -120,54 +121,49 @@
         "rows": [
           [
             "仅 Pass Plus（1 年）",
-            "23.88 美元",
+            "35.88 美元",
             "35.88 美元"
           ],
           [
             "仅 Mail Plus 或仅 Drive Plus（1 年）",
-            "29.88 美元",
+            "47.88 美元",
             "47.88 美元"
           ],
           [
             "仅 VPN Plus（1 年）",
-            "35.88 美元",
+            "53.88 美元",
             "83.88 美元"
           ],
           [
-            "VPN x Pass Plus 组合（24 个月，优惠页面）",
-            "24 个月共 119.76 美元",
-            "107.88 美元"
-          ],
-          [
             "VPN Plus + Mail Plus，分开的账号",
-            "65.76 美元",
+            "101.76 美元",
             "131.76 美元"
           ],
           [
             "Mail Plus + Drive Plus + Pass Plus，分开的账号",
-            "83.64 美元",
+            "131.64 美元",
             "131.64 美元"
           ],
           [
             "四个单项套餐全包，分开的账号",
-            "119.52 美元",
+            "185.52 美元",
             "215.52 美元"
           ],
           [
             "Proton Unlimited（1 年）",
-            "77.88 美元",
+            "119.88 美元",
             "119.88 美元"
           ]
         ]
       },
       "postParagraphs": [
-        "只买一项服务，第一年和续订时都比 Unlimited 便宜。VPN 加密码管理，Proton 卖的是 VPN x Pass Plus 组合：在优惠页面上每年续订 107.88 美元，低于 Unlimited 的续订价。24 个月下来，组合是 119.76 美元，两年的 Unlimited 是 191.76 美元。要把付费邮箱和 VPN 放在同一账号，个人套餐就是 Unlimited。",
-        "两项服务分开账号订阅时，VPN Plus 加 Mail Plus 第一年比 Unlimited 便宜，续订时更贵。两项、三项、四项单项套餐的行是我们自己加总的，只有分开的账号（各有各的登录）才成立。即便如此，从第三项服务起，两段期间的加总都超过 Unlimited：四项合计第一年多 41.64 美元，续订时多 95.64 美元。",
-        "只想要 VPN 的人，路不一样。通过合作伙伴链接，两年的 VPN Plus 前 24 个月为 59.76 美元，之后每 12 个月续订 83.88 美元。完整算法请见[Proton VPN 值得买吗？](/zh-hans/reviews/proton-vpn-worth-it-zh-hans)。"
+        "只买一项服务，第一年和续订时都比 Unlimited 便宜。VPN 加密码管理，Proton 在另一个页面有 VPN x Pass Plus 组合；我们在这个日期没有读到它的价格，所以没有放进表格。要把付费邮箱和 VPN 放在同一账号，个人套餐就是 Unlimited。",
+        "两项服务分开账号订阅时，VPN Plus 加 Mail Plus 第一年比 Unlimited 便宜，续订时更贵。两项、三项、四项单项套餐的行是我们自己加总的，只有分开的账号（各有各的登录）才成立。即便如此，从第三项服务起，两段期间的加总都超过 Unlimited：四项合计第一年多 65.64 美元，续订时多 95.64 美元。",
+        "只想要 VPN 的人，路不一样。通过合作伙伴链接，两年的 VPN Plus 前 24 个月为 71.76 美元，之后每 12 个月续订 83.88 美元。完整算法请见[Proton VPN 值得买吗？](/zh-hans/reviews/proton-vpn-worth-it-zh-hans)。"
       ],
       "links": [
         {
-          "label": "查看 Proton 的套餐",
+          "label": "通过链接领取最高 80% 折扣",
           "href": "https://go.getproton.me/SH39K",
           "sponsored": true
         }
@@ -176,11 +172,11 @@
     {
       "heading": "1 个月、1 年或 2 年的周期",
       "paragraphs": [
-        "月付一开始的支出最小，1 年套餐的每月价格最低；2 年套餐只比它多省 6.00 美元。",
+        "月付一开始的支出最小。按每月计算，2 年套餐最便宜（7.99 美元）；1 年套餐是 9.99 美元。",
         "Unlimited 在价格页面有三种周期。全部都是预付，显眼的数字（“每月”）只是总额除出来的结果。"
       ],
       "comparisonTable": {
-        "caption": "各周期的 Proton Unlimited，以美元计。请在结账时确认币种与总额。",
+        "caption": "各周期的 Proton Unlimited，以美元计，读取于 2026 年 12 月 1 日。请在结账时确认币种与总额。",
         "headers": [
           "周期",
           "每月",
@@ -196,8 +192,8 @@
           ],
           [
             "1 年",
-            "6.49 美元",
-            "77.88 美元",
+            "9.99 美元",
+            "119.88 美元",
             "每 12 个月 119.88 美元"
           ],
           [
@@ -209,13 +205,13 @@
         ]
       },
       "postParagraphs": [
-        "月付连续付 12 个月要 155.88 美元。一次收费的一年是 77.88 美元，但续订涨 42.00 美元，变成 119.88 美元。2 年套餐是 191.76 美元；一年加一次续订合计 197.76 美元，也就是多 6.00 美元。2 年套餐把钱绑得更久。",
-        "据 Proton 网站介绍，续订是自动的。购买当天请记下扣款日。想先试 VPN 的话，Proton VPN 的价格页面标示 Unlimited 第一个月 1.00 美元，之后每月续订 12.99 美元。"
+        "月付连续付 12 个月要 155.88 美元。一次收费的一年是 119.88 美元，续订金额不变。2 年套餐是 191.76 美元，比连续两年买 1 年套餐（239.76 美元）少 48.00 美元。2 年套餐要一次付清 24 个月。",
+        "据 Proton 网站介绍，续订是自动的。购买当天请记下扣款日。2026 年 12 月 1 日读取时，Proton VPN 的价格页面上 1 个月周期没有折扣（Unlimited 为 12.99 美元）。Unlimited 第一个月 1.00 美元的优惠属于黑色星期五，已经结束。"
       ],
       "image": {
         "src": "/images/reviews/proton/proton-unlimited-vale-a-pena-precos-usd.webp",
-        "alt": "以美元显示的英文版 Proton 价格页面。Unlimited 卡片上定价 $12.99 被划掉，每月 $6.49，50% OFF，前 12 个月收 $77.88，之后每 12 个月续订 $119.88。",
-        "caption": "以美元显示的 Proton 价格页面，2026 年 11 月 27 日。"
+        "alt": "黑色星期五期间截取的 Proton 价格页面中 Unlimited 卡片的截图，显示 1 年套餐和年度续订。",
+        "caption": "已结束活动的截图。今天的价格见上方表格。"
       }
     },
     {
@@ -223,14 +219,14 @@
       "paragraphs": [
         "想与另一个人分摊，续订时 Duo 的每人费用比 Unlimited 低。",
         "Duo 和 Family 在家庭套餐页面。Duo 最多 2 位用户，2 TB，每月 14.99 美元，每 12 个月收 179.88 美元。Family 最多 6 位同住的人，3 TB，每月 23.99 美元，每 12 个月 287.88 美元。",
-        "Unlimited 是 1 位用户的个人账号。Duo 适合与另一个人分摊套餐：每人每年 89.94 美元，低于 Unlimited 续订时的 119.88 美元，高于第一年的 77.88 美元（我们的计算）。我们没有比较 Duo 和 Family 各项服务与 Unlimited 的差异，只比了价格和空间；切换前请先在页面上确认。",
-        "Proton 不卖 Unlimited 的终身套餐。在一篇谈终身账号的博客文章中，该公司表示这种账号不开放购买，只在年底慈善抽奖中送出。在售的是 Proton Pass + SimpleLogin Lifetime（199 美元），涵盖 Pass 和 SimpleLogin，不是 Unlimited。"
+        "Unlimited 是 1 位用户的个人账号。Duo 适合与另一个人分摊套餐：每人每年 89.94 美元，低于 Unlimited 的 119.88 美元（我们的计算）。我们没有比较 Duo 和 Family 各项服务与 Unlimited 的差异，只比了价格和空间；切换前请先在页面上确认。",
+        "Proton 不卖 Unlimited 的终身套餐。在一篇谈终身账号的博客文章中，该公司表示这种账号不开放购买，只在年底慈善抽奖中送出。按 2026 年 11 月 29 日查阅的 Proton 支持页面，当时提供的是面向个人账户的 Proton Pass + SimpleLogin Lifetime，一次性付款 199 美元（支持美元、欧元或瑞士法郎），仅涵盖 Pass 和 SimpleLogin，不包括 Unlimited。"
       ]
     },
     {
       "heading": "不利的地方",
       "bullets": [
-        "**续订价高出很多。** Unlimited 第二年的费用比第一年多约一半；金额见周期表。",
+        "**续订没有折扣。** 年付按与第一年相同的 119.88 美元续订，金额见周期表。",
         "**预付。** 一年或两年的费用一次扣款，续订是自动的。",
         "**付款方式有限。** Proton 列出 Visa、Mastercard、American Express 和 PayPal；现金充值、转账或 Bitcoin 要创建账号后才能用。",
         "**取消就是降级。** 超出新套餐上限的内容必须删除；细节见常见问题。",
@@ -246,11 +242,11 @@
       "bullets": [
         "**只用邮箱，免费就够：** 留在免费套餐。我们就是这样。",
         "**只想要 VPN：** 单买 VPN Plus 在两段期间都比 Unlimited 便宜。算法见[Proton VPN 值得买吗？](/zh-hans/reviews/proton-vpn-worth-it-zh-hans)。如果你在与 NordVPN 比较，请看[Proton VPN 与 NordVPN](/zh-hans/reviews/proton-vpn-vs-nordvpn-zh-hans)。",
-        "**想要 VPN 加密码管理：** 比较 VPN x Pass Plus 组合，其续订价低于 Unlimited。",
+        "**想要 VPN 加密码管理：** 也看看 Proton 优惠页面上的 VPN x Pass Plus 组合，并把它的价格与 Unlimited 比较。",
         "**想要付费邮箱和 VPN：** 在单一账号中，就是 Unlimited。",
         "**想要三、四项服务，或 15 个地址和 3 个域名：** Unlimited 把一切放进一个账号，比单项套餐的加总便宜。",
         "**想与另一个人分摊：** 看看 Duo。",
-        "**想要今天最低价：** 黑色星期五已体现在套餐中；请看 [Proton 黑色星期五指南](/zh-hans/reviews/proton-black-friday-zh-hans)。"
+        "**想要今天最低价：** 请在 [Proton 优惠码页面](/zh-hans/coupons/proton)比较当前的折扣。"
       ],
       "emphasis": "在单一账号中，Proton 不让两个 Plus 套餐并存。想要付费邮箱和 VPN，就选 Unlimited；只要一项服务，该服务的 Plus 在两段期间都比较便宜。",
       "postParagraphs": [
@@ -258,7 +254,7 @@
       ],
       "links": [
         {
-          "label": "查看 Proton Unlimited 年付优惠",
+          "label": "通过链接领取最高 80% 折扣",
           "href": "https://go.getproton.me/SH39K",
           "sponsored": true
         }
@@ -269,7 +265,7 @@
       "bullets": [
         "可以在同一账号订阅 VPN Plus 和 Mail Plus 吗？不行。Proton 表示一个账号不能有两个 Plus 套餐；想两者都付费，做法是 Unlimited，它包含最多 10 台设备的付费 VPN。",
         "Proton Unlimited 有折扣优惠码吗？没有优惠码。折扣直接显示在套餐价格上，以月费为基准计算，续订金额就在旁边。",
-        "Proton Unlimited 有终身套餐吗？Proton 表示不销售。终身账号只在年底慈善抽奖中送出，在售的 Lifetime 仅限 Pass 和 SimpleLogin。",
+        "Proton Unlimited 有终身套餐吗？Proton 表示不销售。终身账号只在年底慈善抽奖中送出；该公司支持页面介绍的 199 美元 Lifetime 仅限 Pass 和 SimpleLogin。",
         "取消后我的文件会怎样？据 Proton 的常见问题，取消就是在控制台降级。你仍可访问，但超出新套餐上限的内容必须删除；额度满了，账号就收不到邮件，也无法上传文件。",
         "30 天退款如何运作？依条款，仅适用于首次购买、每位用户一次，申请与取消都必须在期限内；申请通过支持表单，且只适用于直接向 Proton 订阅的套餐。"
       ]
@@ -278,8 +274,8 @@
   "pros": [],
   "cons": [],
   "cta": {
-    "text": "通过我们的链接，Unlimited 年付第一年为 77.88 美元，之后每 12 个月以 119.88 美元续订。预付，续订是自动的；请在结账时确认币种与总额。",
-    "label": "查看 Proton Unlimited 年付优惠",
+    "text": "Unlimited 年付目前在 Proton 公开页面为 119.88 美元，续订按届时价格计算，目前金额相同。预付，续订是自动的；请在结账时确认币种与总额。",
+    "label": "通过链接领取最高 80% 折扣",
     "url": "https://go.getproton.me/SH39K",
     "sponsored": true
   },
@@ -291,6 +287,9 @@
     },
     {
       "slug": "proton-black-friday-zh-hans"
+    },
+    {
+      "slug": "proton-vpn-vs-nordvpn-zh-hans"
     },
     {
       "slug": "proton-vpn-refund-zh-hans"
@@ -305,7 +304,7 @@
       "你正在使用或打算使用三、四项 Proton 付费服务，或需要多个地址和自定义域名。"
     ],
     "skipIf": [
-      "你只要 VPN，或只要 VPN 加密码管理：VPN Plus 和 VPN x Pass Plus 组合比较便宜。",
+      "你只想要 VPN：单买 VPN Plus 更便宜，第一年和续订时都是。",
       "免费的 Mail 套餐已够用，或续订金额超出你的预算。"
     ]
   }

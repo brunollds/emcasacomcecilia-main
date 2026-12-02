@@ -1,0 +1,236 @@
+{
+  "id": 1565,
+  "slug": "starlink-roam-viaggio-piani",
+  "translationKey": "starlink-viagem-roam",
+  "locale": "it",
+  "title": "Starlink Roaming (Roam): 100 GB o Illimitato, uso in auto, pausa e invito",
+  "seoTitle": "Starlink Roaming (Roam): piani, uso in auto e pausa",
+  "type": "Guida pratica",
+  "category": "guias-praticos-utilidade",
+  "reviewKind": "guia",
+  "author": {
+    "name": "Bruno Luiz",
+    "slug": "bruno-luiz",
+    "role": "Redazione e analisi",
+    "initials": "BL"
+  },
+  "authors": [
+    {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "Redazione e analisi",
+      "initials": "BL"
+    }
+  ],
+  "description": "Il 100 GB vale solo nel tuo paese o in Europa, l'Illimitato porta l'antenna anche fuori. Cosa permette Starlink in auto in movimento e come la pausa tocca il credito invito.",
+  "metaDescription": "Starlink Roaming: il 100 GB vale in Italia ed Europa, l'Illimitato in oltre 160 paesi. Uso in movimento dove autorizzato; la pausa è a pagamento.",
+  "publishedAt": "28 novembre 2026",
+  "publishedAtISO": "2026-11-28",
+  "updatedAt": "2026-11-28",
+  "draft": false,
+  "isNew": true,
+  "hideFromPortugueseListings": true,
+  "image": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-it.webp",
+  "imageAlt": "Furgone con antenna Starlink sul tetto su una strada sterrata tra rocce e montagne. La copertina chiede «Roaming: 100 GB o illimitato?».",
+  "imageFit": "contain",
+  "imageAspect": "landscape",
+  "contentSections": [
+    {
+      "heading": "Risposta rapida",
+      "paragraphs": [
+        "Lo Starlink Roaming 100 GB, da 45 € al mese in Italia, va bene se viaggi in Italia o nella regione europea raggruppata; per uscirne serve l'Illimitato, da 95 €, fino a 30 giorni per volta. Il nuovo cliente che ordina dal link riceve 45 € di bonus in Italia (credito in fattura) dopo aver attivato il kit e restato 60 giorni consecutivi su un piano ad alta velocità, e mettere in pausa in quel periodo interrompe l'invito."
+      ],
+      "links": [
+        {
+          "label": "Vedi i piani Roaming e il bonus da 45 € (Italia)",
+          "href": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
+          "sponsored": true
+        }
+      ]
+    },
+    {
+      "heading": "Roaming 100 GB o Illimitato: cosa cambia tra i piani",
+      "paragraphs": [
+        "A decidere tra i due piani è il confine. Il 100 GB è per muoversi nel proprio paese di origine e nella regione europea raggruppata, che comprende tra gli altri Austria, Francia, Germania, Italia, Portogallo, Spagna, Svizzera e Regno Unito; l'Illimitato è l'unico piano Roaming che funziona anche fuori da quella regione, in oltre 160 paesi e territori, fino a 30 giorni per volta.",
+        "Entrambi annunciano fino a 300 Mbps o più, senza velocità garantita. La differenza sta in cosa succede dopo i 100 GB: Starlink dice che la connessione continua a bassa velocità, sufficiente per e-mail, messaggi e chiamate, mentre streaming, download grandi e videochiamate vengono limitati. La stessa pagina calcola che i 100 GB durino circa una settimana di uso normale. Chi passa un weekend al mese in campagna o in giro rientra nei 100 GB; secondo il calcolo di Starlink, chi lavora dalla strada tutto il mese supera la soglia.",
+        "Per usare l'Illimitato fuori dalla regione, Starlink chiede di fare la registrazione di viaggio prima di usare Starlink fuori dal paese o dalla regione dell'account. Dentro la regione europea l'Illimitato non ha il limite dei 30 giorni, anche se Starlink può chiedere il trasferimento dell'account se l'uso prolungato avviene in un altro paese. Passati i 30 giorni fuori regione le strade sono tre: tornare nel paese di origine (il conteggio si azzera), trasferire l'account nel nuovo paese o passare a un piano business globale. Il Roaming 300 GB compare nell'elenco dei piani dell'invito, ma la pagina italiana vende solo il 100 GB e l'Illimitato."
+      ],
+      "comparisonTable": {
+        "caption": "Pagina Starlink Roaming per l'Italia e centro assistenza, consultati il 28/11/2026.",
+        "headers": [
+          "Cosa cambia",
+          "Roaming 100 GB",
+          "Roaming Illimitato"
+        ],
+        "rows": [
+          [
+            "Canone in Italia",
+            "Da 45 €",
+            "Da 95 €"
+          ],
+          [
+            "Dati ad alta velocità",
+            "100 GB al mese (circa una settimana di uso normale, secondo Starlink)",
+            "Illimitati"
+          ],
+          [
+            "Dopo la soglia",
+            "Internet illimitato a bassa velocità (e-mail, messaggi e chiamate)",
+            "Nessuna soglia"
+          ],
+          [
+            "Fuori dall'Italia",
+            "Vale in tutta la regione europea raggruppata, non fuori",
+            "Oltre 160 paesi, fino a 30 giorni di fila con registrazione di viaggio; nella regione europea senza il limite dei 30 giorni"
+          ],
+          [
+            "In auto in movimento",
+            "Sì, fino a 160 km/h, dove è consentito",
+            "Sì, fino a 160 km/h, dove è consentito"
+          ],
+          [
+            "In acqua",
+            "Fiumi, laghi e fino a 12 miglia nautiche dalla costa",
+            "Fiumi, laghi e costa; alto mare con la modalità marittima a pagamento a parte"
+          ],
+          [
+            "Pausa",
+            "Modalità standby con tariffa mensile",
+            "Modalità standby con tariffa mensile"
+          ],
+          [
+            "Credito invito",
+            "Sì, per i nuovi clienti",
+            "Sì, per i nuovi clienti"
+          ]
+        ]
+      },
+      "image": {
+        "src": "/images/reviews/starlink/starlink-viagem-canoa-rio-oficial.webp",
+        "alt": "Canoa su un fiume dall'acqua limpida, in una foto ufficiale Starlink",
+        "caption": "I piani Roaming coprono fiumi, laghi e coste. Foto ufficiale Starlink.",
+        "objectFit": "contain",
+        "aspectRatio": 1.5429
+      }
+    },
+    {
+      "heading": "Starlink in auto: cosa permette Starlink in movimento",
+      "paragraphs": [
+        "Per usare l'antenna con l'auto in marcia il piano deve essere Roaming. Starlink vieta l'uso in movimento su qualsiasi piano Residenziale, per la politica di uso corretto, quindi l'antenna di casa non va in viaggio senza cambiare piano.",
+        "Nei piani Roaming Starlink consente l'uso in movimento fino a 160 km/h, nei luoghi in cui è autorizzato. In diversi paesi l'uso in movimento a terra è vietato e vale solo in mare: il centro assistenza cita Giappone, Corea del Sud, Spagna, Messico, Malesia, Indonesia, Emirati Arabi Uniti e Oman, tra gli altri, e l'elenco completo è nel link qui sotto. In Europa il 100 GB può coprire la regione europea, ma in Spagna l'uso in movimento a terra è vietato. Tra le antenne, l'elenco di Starlink per l'uso in movimento comprende Mini, Standard 4 e Standard 4 X, oltre alle Performance. Starlink sconsiglia i modelli motorizzati, che si orientano da soli verso il cielo, e avverte che un'installazione scorretta può invalidare la garanzia.",
+        "Per alimentare la Mini in auto, lo store Starlink vende un adattatore per auto che si collega alla presa da 12 a 24 V dell'accendisigari e arriva all'antenna con un cavo USB-C da 5 m; il prezzo è sul sito del tuo paese. Consiglio nostro: l'antenna deve stare ben fissata, mai appoggiata sul cruscotto o sul sedile.",
+        "Con il piano in pausa l'antenna non può essere usata in movimento, secondo Starlink."
+      ],
+      "image": {
+        "src": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+        "alt": "Due persone intorno a un falò accanto a un furgone aperto, con l'antenna Starlink a terra in primo piano",
+        "caption": "Antenna montata a terra nel campeggio, con il furgone fermo. Foto ufficiale Starlink.",
+        "objectFit": "contain",
+        "aspectRatio": 2.1419
+      },
+      "links": [
+        {
+          "label": "Elenco Starlink: dove l'uso in movimento è consentito",
+          "href": "https://starlink.com/support/article/4497c64e-d214-803a-bd8d-1f0c957b894d"
+        }
+      ]
+    },
+    {
+      "heading": "Mettere in pausa con la modalità standby e il credito dell'invito",
+      "paragraphs": [
+        "Mettere in pausa il Roaming non azzera l'account. Starlink sostituisce il piano con la modalità standby, che costa una piccola tariffa mensile e lascia solo una connessione lenta per i messaggi di emergenza e per riattivare il servizio in zone senza copertura.",
+        "Per mettere in pausa e riprendere si usa l'account su starlink.com, nella sezione degli abbonamenti, con l'opzione di gestione. Si può pagare il piano intero solo nei mesi di viaggio e la tariffa standby negli altri.",
+        "La pausa pesa per chi è entrato con l'invito. I termini del programma chiedono che il cliente invitato attivi il kit e resti almeno 60 giorni consecutivi su un piano ad alta velocità, e la modalità standby non conta. Secondo i termini, chi mette in pausa o disdice prima interrompe l'abbonamento continuativo e l'invito non si completa. Conto nostro, sui prezzi della pagina: due mesi di fila sul 100 GB fanno da 90 € di canone, sull'Illimitato da 190 €; il credito da 45 € arriva dopo, in fattura, e non riduce il prezzo del kit.",
+        "L'invito vale solo per i nuovi clienti, con l'ordine fatto su starlink.com dal link. L'antenna comprata in negozio o su un marketplace, o l'account trasferito, ne resta fuori. I passaggi dell'ordine sono nella [pagina del link di invito Starlink](/it/coupons/starlink)."
+      ],
+      "links": [
+        {
+          "label": "Come usare l'invito Starlink",
+          "href": "/it/reviews/starlink-link-invito"
+        }
+      ]
+    },
+    {
+      "heading": "Mini o Standard per viaggiare",
+      "paragraphs": [
+        "Per viaggiare in auto ha senso la Mini: pesa 1,10 kg, assorbe da 25 a 40 W e si alimenta a 12-48 V o via USB-C da 100 W con il cavo ufficiale. La Standard assorbe da 75 a 100 W da una presa normale, e questo richiede un inverter o una power station molto più grandi.",
+        "Il prezzo del kit non compare nella pagina del Roaming: l'ordine mostra l'antenna e il costo per il tuo indirizzo. Il confronto completo tra le due è nella guida [Starlink Mini o Standard](/it/reviews/starlink-mini-o-standard-quale-scegliere).",
+        "La Mini X che abbiamo usato è rimasta a casa, sul piano Residenziale, e non è andata in auto. Cosa ha mostrato su segnale, app e router è nella [prova a casa della Mini X](/it/reviews/starlink-mini-x-prova-a-casa-prime-impressioni)."
+      ],
+      "image": {
+        "src": "/images/reviews/starlink/starlink-mini-x-conteudo-caixa.webp",
+        "alt": "Antenna Starlink Mini X fuori dalla scatola, con alimentatore e cavo di alimentazione accanto",
+        "caption": "La Mini X che abbiamo usato a casa, sul piano Residenziale: antenna, alimentatore e cavo della scatola.",
+        "objectFit": "contain",
+        "aspectRatio": 1.561
+      }
+    },
+    {
+      "heading": "Prima di abbonarti a Starlink Roaming",
+      "checklist": {
+        "title": "Prima di chiudere l'ordine",
+        "items": [
+          "Il viaggio esce dalla regione europea? Allora serve l'Illimitato; il 100 GB non funziona fuori da Italia e regione raggruppata.",
+          "Farò videochiamate o streaming in viaggio per più di una settimana al mese? Allora il 100 GB non basta.",
+          "So che mettere in pausa o disdire prima di 60 giorni interrompe l'invito?",
+          "Ho aperto l'ordine su starlink.com dal link di invito, e non in un negozio o su un marketplace?"
+        ]
+      }
+    },
+    {
+      "heading": "Quale piano Roaming scegliere",
+      "paragraphs": [
+        "Per viaggiare in Italia e in Europa qualche volta all'anno il Roaming 100 GB basta e costa poco più della metà dell'Illimitato. Chi esce dalla regione europea, o ha bisogno di video ogni giorno in viaggio, resta con l'Illimitato.",
+        "Se l'antenna resta a un indirizzo solo, il Roaming è denaro sprecato: la strada è un piano Residenziale, spiegato nella guida [Residenziale 100, 200 Mbps o Max](/it/reviews/piani-starlink-100-200-mbps-o-max). Per l'alto mare nessuno dei due basta da solo: serve Starlink Marittimo o la modalità marittima dell'Illimitato."
+      ],
+      "emphasis": "Per la maggior parte dei viaggi in Italia e in Europa il 100 GB basta. L'Illimitato si ripaga solo fuori regione o con il lavoro quotidiano in video."
+    },
+    {
+      "heading": "Domande frequenti",
+      "bullets": [
+        "Quale piano Starlink usare in auto? Un piano Roaming, il 100 GB o l'Illimitato, con uso in movimento fino a 160 km/h dove è autorizzato. I piani Residenziali non lo permettono.",
+        "Cosa succede dopo i 100 GB? La connessione continua a bassa velocità, sufficiente per e-mail, messaggi e chiamate, ma limita video e download grandi.",
+        "Lo Starlink Roaming 100 GB funziona fuori dall'Italia? Solo nella regione europea raggruppata, non oltre. Per viaggiare fuori da quella regione serve l'Illimitato, fino a 30 giorni per volta.",
+        "Quanto costa mettere in pausa lo Starlink Roaming? Starlink applica una piccola tariffa mensile per la modalità standby, che mantiene una connessione lenta per le emergenze e rende più facile riattivare.",
+        "Esiste un codice sconto per lo Starlink Roaming? No, non c'è. Esiste l'invito: il nuovo cliente che ordina dal link riceve 45 € di credito in fattura dopo due mesi di fila su un piano ad alta velocità."
+      ]
+    }
+  ],
+  "decision": {
+    "takeIf": [
+      "viaggi in Italia e in Europa qualche volta all'anno e accetti internet lento dopo la soglia: il 100 GB basta.",
+      "esci dalla regione europea o ti serve video ogni giorno in viaggio: allora è l'Illimitato."
+    ],
+    "skipIf": [
+      "l'antenna resterà a un indirizzo solo: il piano giusto è il Residenziale.",
+      "ti serve internet in alto mare: il Roaming copre fiumi, laghi e costa, non l'oceano."
+    ]
+  },
+  "pros": [],
+  "cons": [],
+  "affiliate": "starlink",
+  "editorialNote": "Realizzato da Bruno Luiz con la pagina Starlink Roaming, il centro assistenza e i termini dell'invito. Non abbiamo provato il Roaming in auto. Partecipiamo al programma invito e possiamo ricevere una ricompensa.",
+  "relatedArticles": [
+    {
+      "slug": "starlink-mini-o-standard-quale-scegliere"
+    },
+    {
+      "slug": "starlink-mini-x-prova-a-casa-prime-impressioni"
+    },
+    {
+      "slug": "piani-starlink-100-200-mbps-o-max"
+    },
+    {
+      "slug": "starlink-link-invito"
+    },
+    {
+      "slug": "starlink-contratto-disdetta"
+    }
+  ],
+  "cta": {
+    "text": "L'ordine si apre su starlink.com dal link di invito, con i piani Roaming e l'antenna per il tuo indirizzo. Il credito da 45 € arriva in fattura dopo due mesi di fila su un piano ad alta velocità.",
+    "label": "Vedi i piani Roaming e il bonus da 45 € (Italia)",
+    "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
+    "sponsored": true
+  }
+}

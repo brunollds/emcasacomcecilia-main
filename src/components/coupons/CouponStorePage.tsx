@@ -323,10 +323,15 @@ export function CouponStorePage({ coupon, locale }: { coupon: Coupon; locale: Lo
         <StoreCutout
           label={couponCodeOffer ? copy.cutoutLabel.code(offerType, coupon.brand) : copy.cutoutLabel.link(offerType, coupon.brand)}
           // O código da parceria vale enquanto ela durar; a data do teste no carrinho fica em "Como testamos".
-          verified={testedAt ? coupon.validity : copy.verifiedOn(lastVerified)}
+          verified={testedAt ? coupon.validity : <time dateTime={coupon.lastVerified}>{copy.verifiedOn(lastVerified)}</time>}
           copyable={Boolean(couponCodeOffer && !tiers)}
           footer={
             <>
+              {testedAt && (
+                <p className="mt-2 text-center text-[13px] leading-[18px] text-marinho">
+                  <time dateTime={coupon.lastVerified}>{copy.verifiedOn(lastVerified)}</time>
+                </p>
+              )}
               {limitedCodes.length > 0 && <LimitedCodePointers items={limitedCodes} />}
               {codeNotice && <CodeSeasonNotice notice={codeNotice} className="mt-3.5" />}
             </>

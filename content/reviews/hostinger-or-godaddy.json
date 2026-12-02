@@ -180,9 +180,9 @@
         "For Economy's one-year purchase, GoDaddy's cart quoted the next annual hosting renewal at US$143.88, US$12 more than Premium's quoted annual renewal."
       ],
       "image": {
-        "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en.webp",
-        "alt": "Bar chart with the monthly price of Hostinger plans in the first period and on renewal: Premium, Unlimited and Cloud Startup on hosting, and KVM 1, 2, 4 and 8 on VPS; on every one, renewal costs more",
-        "caption": "Each plan in two bars: the monthly price in the first period and on renewal. Chart by Em Casa com Cecília, from the prices on Hostinger's page.",
+        "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-en-v2.webp",
+        "alt": "Bar chart with the monthly price of Hostinger global plans in the first period and at renewal (Premium, Unlimited, Cloud Startup, and VPS KVM 1 to 8), noting to check in the cart how many months each cycle bills",
+        "caption": "Each plan in two bars: the monthly price in the first period and on renewal. Chart by Em Casa com Cecília, from the prices on Hostinger's global page.",
         "objectFit": "contain",
         "aspectRatio": 1
       }

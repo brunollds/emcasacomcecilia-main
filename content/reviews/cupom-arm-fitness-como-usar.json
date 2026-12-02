@@ -1,0 +1,133 @@
+{
+  "id": 1619,
+  "slug": "cupom-arm-fitness-como-usar",
+  "locale": "pt",
+  "category": "cupons-como-usar",
+  "reviewKind": "guia",
+  "author": {
+    "name": "Cecília Mauad",
+    "slug": "cecilia-mauad",
+    "role": "Em Casa com Cecília",
+    "initials": "CM",
+    "url": "/sobre"
+  },
+  "publishedAt": "1 de dezembro de 2026",
+  "publishedAtISO": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "draft": false,
+  "isNew": true,
+  "imageFit": "contain",
+  "imageAspect": "landscape",
+  "pros": [],
+  "cons": [],
+  "coupon": "EMCASARM",
+  "affiliate": "arm-fitness",
+  "type": "Guia & Cupons",
+  "title": "Cupom Arm Fitness: como usar o EMCASARM no carrinho e quanto ele tira",
+  "seoTitle": "Cupom EMCASARM Arm Fitness: como usar no carrinho",
+  "description": "Onde digitar o código EMCASARM no carrinho da Arm Fitness, o desconto de 5% no teste sem login, como o cupom soma com promoção e o cálculo do frete.",
+  "metaDescription": "EMCASARM dá 5% OFF na Arm Fitness no site oficial, para cliente novo e antigo. Veja onde digitar no carrinho, o que soma com promoção e como fica o frete.",
+  "image": "/images/reviews/arm-fitness/cupom-arm-fitness-como-usar-hero-pt-v2.webp",
+  "imageAlt": "Modelo veste a legging Darkness preta de frente, ao lado de um recorte do cós e da parte traseira. Fotos oficiais da Arm Fitness, com logo e cupom EMCASARM no painel verde.",
+  "cta": {
+    "text": "Abra o site oficial pelo botão, escolha tamanho pela tabela em centímetros e digite EMCASARM em “Cupom de desconto” no carrinho. O link não aplica o código sozinho.",
+    "label": "Ir para a Arm Fitness",
+    "url": "https://www.armfitness.com.br/",
+    "sponsored": true
+  },
+  "editorialNote": "Teste feito no carrinho do site oficial da Arm Fitness, sem concluir compra. Ninguém da equipe vestiu as peças. Podemos receber comissão pelo cupom EMCASARM.",
+  "relatedArticles": [
+    {
+      "slug": "cupom-arm-fitness-primeira-compra"
+    },
+    {
+      "slug": "arm-fitness-e-confiavel"
+    },
+    {
+      "slug": "arm-fitness-e-boa"
+    }
+  ],
+  "contentSections": [
+    {
+      "heading": "Resposta rápida",
+      "paragraphs": [
+        "O código EMCASARM dá 5% de desconto no site oficial da Arm Fitness, para cliente novo e antigo. Você digita o cupom no campo “Cupom de desconto” do carrinho e clica em “Aplicar”, antes do login. No nosso teste de carrinho, o código somou com peça em promoção."
+      ]
+    },
+    {
+      "heading": "Onde digitar o EMCASARM",
+      "paragraphs": [
+        "O desconto entra direto no carrinho, sem precisar abrir conta antes. No navegador, o caminho foi este:"
+      ],
+      "bullets": [
+        "**Escolha a peça e o tamanho.** Confira a tabela em centímetros antes de clicar, como explicamos no guia [se a Arm Fitness é boa](/reviews/arm-fitness-e-boa).",
+        "**Clique em Comprar e depois em Finalizar compra.** O aviso leva você ao carrinho do site oficial.",
+        "**Abra o Resumo da compra.** No carrinho, localize o campo “Cupom de desconto”.",
+        "**Digite EMCASARM e clique em Aplicar.** Confirme a mensagem “Cupom aplicado com sucesso!” e a linha “Descontos” com o botão “Remover cupom”.",
+        "**Só avance depois de conferir o total.** O segundo botão “Finalizar compra” abre a etapa de cadastro ou entrada na conta."
+      ],
+      "image": {
+        "src": "/images/reviews/arm-fitness/cupom-arm-fitness-carrinho-com-cupom.webp",
+        "alt": "Carrinho da Arm Fitness com o código EMCASARM aplicado na linha Descontos e frete grátis ativo para São Paulo.",
+        "caption": "Carrinho do site oficial com o código EMCASARM aplicado em “Descontos”. Print do teste no site.",
+        "objectFit": "contain",
+        "aspectRatio": 1.547,
+        "href": "https://www.armfitness.com.br/checkout/cart"
+      },
+      "postParagraphs": [
+        "O botão desta página abre a loja oficial, mas não aplica o código sozinho: digite EMCASARM no campo do carrinho. Veja também os detalhes resumidos na página do [cupom Arm Fitness](/cupons/arm-fitness)."
+      ]
+    },
+    {
+      "heading": "Quanto ele tira",
+      "paragraphs": [
+        "Em 1º de dezembro de 2026, testamos o EMCASARM em três carrinhos no site oficial, sem login e antes de concluir qualquer pedido. Nos três, o desconto foi de 5% sobre as peças:"
+      ],
+      "bullets": [
+        "**Carrinho 1 (R$ 79,90):** com uma [Legging Darkness preta](https://www.armfitness.com.br/calca-legging-darkness-preta) de preço cheio, o EMCASARM abateu R$ 4,00 e levou o subtotal a R$ 75,90.",
+        "**Carrinho 2 (R$ 168,90):** somando a legging ao [Top Faixa Alça Premium Amarelo Solar](https://www.armfitness.com.br/top-faixa-alca-premium-amarelo-solar) a R$ 89,00, o cupom tirou R$ 8,45 (total de R$ 160,45). Mesmo após aplicar o código, a mensagem da loja mostrava que faltavam R$ 30,10 para o frete grátis de R$ 199,00 — prova direta de que o cálculo da loja usou o valor dos produtos antes do cupom.",
+        "**Carrinho 3 (R$ 248,80):** com duas leggings e o top, o EMCASARM abateu R$ 12,44 (5%) e fechou os produtos em R$ 236,36, com frete grátis ativo para o CEP de São Paulo. Como esse carrinho permaneceu acima de R$ 199,00 mesmo com o desconto, esse terceiro exemplo não esclarece o que acontece quando o cupom derruba um subtotal de pouco acima de R$ 199,00 para baixo desse mínimo."
+      ],
+      "image": {
+        "src": "/images/reviews/arm-fitness/arm-fitness-legging-darkness-preta.webp",
+        "alt": "Legging Darkness preta da Arm Fitness em foto oficial da loja, usada na simulação do cupom no carrinho.",
+        "caption": "Legging Darkness preta, peça de R$ 79,90 testada com o código EMCASARM. Foto: Arm Fitness.",
+        "objectFit": "contain",
+        "aspectRatio": 0.769,
+        "href": "https://www.armfitness.com.br/calca-legging-darkness-preta"
+      }
+    },
+    {
+      "heading": "Soma com promoção",
+      "paragraphs": [
+        "No teste com duas e três peças, o Top Faixa Amarelo Solar estava listado em valor promocional de R$ 89,00 (com referência anterior de R$ 165,00 na página) dentro da campanha ativa na loja. O EMCASARM entrou normalmente sobre todo o subtotal e somou 5% adicionais sobre a peça remarcada.",
+        "Não testamos o código no aplicativo próprio, em caixas como Mystery Box ou Item Misterioso, em combos especiais nem acumulado com outro cupom no mesmo carrinho."
+      ]
+    },
+    {
+      "heading": "Frete e pagamento",
+      "paragraphs": [
+        "A loja informa frete grátis acima de R$ 199 em produtos para todo o Brasil. No carrinho de R$ 168,90 que testamos, o cálculo do mínimo considerou o subtotal antes do desconto; ainda assim, confira sempre a linha Entrega no resumo caso o cupom derrube um valor no limite desse piso. Abaixo de R$ 199, o frete muda conforme o CEP: na nossa simulação para São Paulo (apenas referência), apareceu entre R$ 10,75 e R$ 11,20, com prazo de 9 a 10 dias úteis contados após o despacho, cujo prazo médio informado pela loja é de 72 horas úteis.",
+        "Na [política de pagamento](https://www.armfitness.com.br/politica-de-pagamento) e nas opções do carrinho, o cartão (Visa, Mastercard, American Express, Hipercard e Elo) parcela em até 10x sem juros com parcela mínima de R$ 35, sem aceitar cartão internacional nem dois cartões na mesma compra. No Pix, a confirmação costuma ser imediata (ou em até 10 minutos) e, no carrinho testado, o valor exibido no Pix era igual ao do cartão.",
+        "Caso a roupa chegue pequena ou grande, a política prevê solicitação de troca ou devolução em até 7 dias após o recebimento, salvo exceções como o Item Misterioso — confira prazos completos e condições em [Arm Fitness é confiável](/reviews/arm-fitness-e-confiavel)."
+      ]
+    },
+    {
+      "heading": "Se o código não entrar",
+      "paragraphs": [
+        "Se o carrinho não aceitar o cupom, confira primeiro se você digitou EMCASARM em maiúsculas, sem espaços sobrando, no campo “Cupom de desconto” e clicou em “Aplicar” até aparecer “Cupom aplicado com sucesso!”.",
+        "Vale lembrar que aplicativo, combos especiais e itens sortidos ficaram fora do nosso teste de carrinho. Quem ainda não comprou na loja também pode conferir regras de cadastro e envio em [cupom Arm Fitness na primeira compra](/reviews/cupom-arm-fitness-primeira-compra)."
+      ]
+    },
+    {
+      "heading": "Perguntas frequentes",
+      "bullets": [
+        "Onde coloco o cupom na Arm Fitness? No carrinho, dentro da caixa “Resumo da compra”. Digite EMCASARM no campo “Cupom de desconto” e clique em “Aplicar” até surgir a linha “Descontos” antes de seguir para a etapa de entrada.",
+        "O cupom soma com peça em promoção? No nosso teste de carrinho no site oficial, sim: o EMCASARM aplicou 5% sobre a Legging Darkness de preço cheio e também sobre um top que estava em valor promocional na loja.",
+        "O cupom vale no aplicativo? Não testamos o EMCASARM no aplicativo da Arm Fitness. O teste com o código foi feito apenas no carrinho do site oficial pelo navegador.",
+        "A Arm Fitness tem frete grátis? A loja informa frete grátis para todo o Brasil acima de R$ 199 em produtos. No carrinho de R$ 168,90 que testamos, a mensagem ainda indicava faltarem R$ 30,10 mesmo após o cupom, mas confira a linha Entrega no resumo se o pedido cair abaixo desse piso.",
+        "O cupom funciona no Pix? No carrinho testado, o valor final mostrado para pagamento no Pix era o mesmo do cartão, mantendo o abatimento de 5% do código EMCASARM."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "id": 1560,
+  "slug": "starlink-viagem-roam-planos-como-funciona",
+  "translationKey": "starlink-viagem-roam",
+  "locale": "pt",
+  "title": "Starlink Viagem (Roam): 100 GB ou Ilimitado, uso no carro, pausa e indicação",
+  "seoTitle": "Starlink Viagem (Roam): planos, uso no carro e pausa",
+  "type": "Guia Prático",
+  "category": "guias-praticos-utilidade",
+  "reviewKind": "guia",
+  "author": {
+    "name": "Bruno Luiz",
+    "slug": "bruno-luiz",
+    "role": "Edição e análise",
+    "initials": "BL"
+  },
+  "authors": [
+    {
+      "name": "Bruno Luiz",
+      "slug": "bruno-luiz",
+      "role": "Edição e análise",
+      "initials": "BL"
+    }
+  ],
+  "description": "O 100 GB só vale dentro do país e o Ilimitado leva a antena para fora. Veja o que a Starlink permite no carro em movimento e como a pausa mexe no crédito da indicação.",
+  "metaDescription": "Starlink Viagem: o 100 GB só vale no Brasil, o Ilimitado vale em mais de 160 países. Uso em movimento até 160 km/h onde é autorizado e pausa paga.",
+  "publishedAt": "28 de novembro de 2026",
+  "publishedAtISO": "2026-11-28",
+  "updatedAt": "2026-11-28",
+  "draft": false,
+  "isNew": true,
+  "image": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-pt.webp",
+  "imageAlt": "Caminhonete com barraca no teto acampada à noite e antena Starlink no chão ao lado de uma pessoa trabalhando no notebook. A capa diz “Viagem: 100 GB ou Ilimitado?”.",
+  "imageFit": "contain",
+  "imageAspect": "landscape",
+  "contentSections": [
+    {
+      "heading": "Resposta rápida",
+      "paragraphs": [
+        "O Starlink Viagem 100 GB, a partir de R$ 339 por mês, serve para viagens pelo Brasil; para cruzar a fronteira, só o Ilimitado, a partir de R$ 619. O cliente novo que pede pelo link recebe R$ 200 de bônus depois de 60 dias seguidos num plano de alta velocidade, e pausar nesse período interrompe a indicação."
+      ],
+      "links": [
+        {
+          "label": "Ver planos Viagem e o bônus de R$ 200",
+          "href": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
+          "sponsored": true
+        }
+      ]
+    },
+    {
+      "heading": "Viagem 100 GB ou Ilimitado: o que muda entre os planos",
+      "paragraphs": [
+        "A fronteira decide entre os dois planos. O 100 GB é para rodar dentro do seu país; o Ilimitado é o único plano Viagem que funciona fora dele, em mais de 160 países e territórios, por até 30 dias de cada vez.",
+        "Os dois anunciam até 300 Mbps ou mais, sem garantia de velocidade. A diferença está no que acontece depois dos 100 GB: a Starlink informa que a conexão continua, em baixa velocidade, que dá para e-mail, mensagem e chamada e limita streaming, download grande e videochamada. A própria página calcula que os 100 GB duram cerca de uma semana de uso comum. Quem passa um fim de semana por mês no sítio ou na estrada cabe no 100 GB; pela conta da Starlink, quem trabalha da estrada o mês inteiro passa da franquia.",
+        "Para usar o Ilimitado no exterior, é preciso fazer o registro de viagem antes de usar a Starlink fora do país da conta. Passados os 30 dias fora, há três saídas: voltar ao Brasil (a contagem zera), transferir a conta para o novo país ou trocar por um plano empresarial global. O Viagem 300 GB aparece na lista de planos da indicação, mas a página brasileira vende só o 100 GB e o Ilimitado."
+      ],
+      "comparisonTable": {
+        "caption": "Página do Starlink Viagem no Brasil e central de ajuda, lidas em 28/11/2026.",
+        "headers": [
+          "O que muda",
+          "Viagem 100 GB",
+          "Viagem Ilimitado"
+        ],
+        "rows": [
+          [
+            "Mensalidade no Brasil",
+            "A partir de R$ 339",
+            "A partir de R$ 619"
+          ],
+          [
+            "Dados em alta velocidade",
+            "100 GB por mês (cerca de uma semana de uso comum, segundo a Starlink)",
+            "Ilimitados"
+          ],
+          [
+            "Depois da franquia",
+            "Internet ilimitada em baixa velocidade (e-mail, mensagem e chamada)",
+            "Não tem franquia"
+          ],
+          [
+            "Fora do Brasil",
+            "Não vale",
+            "Mais de 160 países, até 30 dias seguidos, com registro de viagem"
+          ],
+          [
+            "No carro em movimento",
+            "Sim, até 160 km/h, onde é permitido",
+            "Sim, até 160 km/h, onde é permitido"
+          ],
+          [
+            "Na água",
+            "Rios, lagos e até 12 milhas náuticas da costa",
+            "Rios, lagos e costa; alto-mar com o modo marítimo pago à parte"
+          ],
+          [
+            "Pausa",
+            "Modo de espera com taxa mensal",
+            "Modo de espera com taxa mensal"
+          ],
+          [
+            "Crédito de indicação",
+            "Sim, para cliente novo",
+            "Sim, para cliente novo"
+          ]
+        ]
+      },
+      "image": {
+        "src": "/images/reviews/starlink/starlink-br-planos-viagem.webp",
+        "alt": "Cartões dos planos Viagem 100 GB, a partir de R$ 339 por mês, e Viagem Ilimitado, a partir de R$ 619 por mês, na página da Starlink no Brasil",
+        "caption": "Os dois planos Viagem que a página brasileira vende. O Ilimitado é o único com viagem internacional.",
+        "objectFit": "contain",
+        "aspectRatio": 3.24
+      }
+    },
+    {
+      "heading": "Starlink no carro: o que a Starlink permite em movimento",
+      "paragraphs": [
+        "Para usar a antena com o carro andando, o plano tem de ser Viagem. A Starlink proíbe o uso em movimento em qualquer plano Residencial, pela política de uso justo, por isso a antena de casa não serve para a estrada sem trocar de plano.",
+        "Nos planos Viagem, a Starlink permite o uso em movimento até 160 km/h, nos lugares em que isso é autorizado. Em vários países o uso em movimento em terra é proibido e só vale no mar: a central de ajuda cita Japão, Coreia do Sul, Espanha, México, Malásia, Indonésia, Emirados Árabes Unidos e Omã, entre outros, e a lista completa está no link abaixo. Nas antenas, a lista da Starlink para uso em movimento tem a Mini, a Standard 4 e a Standard 4 X, além das Performance. A Starlink não recomenda os modelos com motor, que se viram sozinhos para o céu, e avisa que a instalação incorreta pode anular a garantia.",
+        "Para alimentar a Mini no carro, a loja brasileira da Starlink vende o Adaptador para carros, que liga na tomada de 12 a 24 V do acendedor e chega à antena por um cabo USB-C de 5 m; na página, ele sai por R$ 385, com o frete incluído. Recomendação nossa: a antena fica bem presa, nunca solta no painel ou no banco.",
+        "Com o plano pausado, a antena não pode ser usada em movimento, segundo a Starlink."
+      ],
+      "image": {
+        "src": "/images/reviews/starlink/starlink-viagem-van-acampamento-oficial.webp",
+        "alt": "Duas pessoas em volta de uma fogueira ao lado de uma van aberta, com a antena Starlink no chão em primeiro plano",
+        "caption": "Antena montada no chão do acampamento, com a van parada. Foto oficial da Starlink.",
+        "objectFit": "contain",
+        "aspectRatio": 2.1419
+      },
+      "links": [
+        {
+          "label": "Lista da Starlink: onde o uso em movimento é permitido",
+          "href": "https://starlink.com/br/support/article/4497c64e-d214-803a-bd8d-1f0c957b894d"
+        }
+      ]
+    },
+    {
+      "heading": "Pausar com o modo de espera e o crédito da indicação",
+      "paragraphs": [
+        "No Brasil, pausar o Viagem não zera a conta. A Starlink troca o plano pelo modo de espera, que custa uma pequena taxa mensal e deixa só uma internet lenta para mensagem de emergência e para reativar em áreas sem cobertura.",
+        "Pausar e voltar se faz pela conta em starlink.com, em Assinaturas, na opção Gerenciar. Dá para pagar o plano cheio só nos meses de viagem e a taxa do modo de espera nos outros.",
+        "A pausa pesa para quem entrou pela indicação. Os termos do programa pedem que o cliente indicado ative o kit e fique pelo menos 60 dias seguidos num plano de alta velocidade, e o modo de espera não conta. Pelos termos, quem pausa ou cancela antes disso interrompe a assinatura contínua, e a indicação não se completa. Conta nossa, pelos preços da página: dois meses seguidos no 100 GB somam a partir de R$ 678 de mensalidade, e no Ilimitado, a partir de R$ 1.238; o crédito de R$ 200 entra depois disso, na fatura, e não abate o preço do kit.",
+        "A indicação vale só para cliente novo, com o pedido feito em starlink.com pelo link. Antena comprada em loja ou marketplace, ou conta transferida, fica fora. O passo a passo do pedido está na página do [link de indicação da Starlink](/cupons/starlink)."
+      ],
+      "links": [
+        {
+          "label": "Como usar a indicação da Starlink",
+          "href": "/reviews/starlink-indicacao-como-usar"
+        }
+      ]
+    },
+    {
+      "heading": "Mini ou Padrão para viajar",
+      "paragraphs": [
+        "Para viajar de carro, a Mini é a antena que faz sentido: pesa 1,10 kg, gasta de 25 a 40 W e liga em 12 a 48 V ou em USB-C de 100 W com o cabo oficial. A Padrão gasta de 75 a 100 W em tomada comum, o que pede um inversor ou uma estação de energia bem maior.",
+        "O preço do kit não aparece na página do Viagem; o pedido mostra a antena e o valor para o seu endereço. A comparação completa entre as duas está no guia [Starlink Mini ou Padrão](/reviews/starlink-mini-ou-padrao-qual-escolher).",
+        "A Mini X que usamos ficou em casa, no plano Residencial, e não foi para o carro. O que ela mostrou de sinal, aplicativo e roteador está no [teste em casa da Mini X](/reviews/starlink-mini-x-teste-em-casa-primeiras-impressoes)."
+      ],
+      "image": {
+        "src": "/images/reviews/starlink/starlink-mini-x-conteudo-caixa.webp",
+        "alt": "Antena Starlink Mini X fora da caixa, com a fonte e o cabo de alimentação ao lado",
+        "caption": "A Mini X que usamos em casa, no plano Residencial: antena, fonte e cabo da caixa.",
+        "objectFit": "contain",
+        "aspectRatio": 1.561
+      }
+    },
+    {
+      "heading": "Antes de assinar o Starlink Viagem",
+      "checklist": {
+        "title": "Antes de fechar o pedido",
+        "items": [
+          "A viagem passa da fronteira? Então é o Ilimitado; o 100 GB não funciona fora do Brasil.",
+          "Vou fazer videochamada ou streaming na estrada por mais de uma semana no mês? Então o 100 GB não basta.",
+          "Sei que pausar ou cancelar antes de 60 dias interrompe a indicação?",
+          "Abri o pedido em starlink.com pelo link de indicação, e não numa loja ou marketplace?"
+        ]
+      }
+    },
+    {
+      "heading": "Qual plano Viagem escolher",
+      "paragraphs": [
+        "Para viagem dentro do Brasil algumas vezes por ano, o Viagem 100 GB resolve e custa pouco mais da metade do Ilimitado. Quem vai cruzar a fronteira, ou precisa de vídeo todo dia na estrada, fica com o Ilimitado.",
+        "Se a antena vai ficar num endereço só, o Viagem é dinheiro jogado fora: o caminho é um plano Residencial, explicado no guia [Residencial 100, 200 Mbps ou Max](/reviews/planos-starlink-100-200-mbps-ou-max). Para alto-mar, nenhum dos dois basta sozinho; é a Starlink Marítima ou o modo marítimo do Ilimitado."
+      ],
+      "emphasis": "Para a maioria das viagens pelo Brasil, o 100 GB basta. O Ilimitado só se paga na fronteira ou no trabalho diário em vídeo."
+    },
+    {
+      "heading": "Perguntas frequentes",
+      "bullets": [
+        "Qual plano da Starlink usar no carro? Um plano Viagem, o 100 GB ou o Ilimitado, com uso em movimento até 160 km/h onde é autorizado. Os planos Residenciais não permitem.",
+        "O que acontece depois dos 100 GB? A internet continua em baixa velocidade, que dá para e-mail, mensagem e chamada, mas limita vídeo e download grande.",
+        "O Starlink Viagem 100 GB funciona fora do Brasil? Não. Ele vale só no país da conta; para viajar ao exterior, é preciso o Ilimitado, por até 30 dias de cada vez.",
+        "Quanto custa pausar o Starlink Viagem? A Starlink cobra uma pequena taxa mensal pelo modo de espera, que mantém uma internet lenta para emergência e facilita reativar.",
+        "Existe cupom para o Starlink Viagem? Não há cupom. O que existe é a indicação: o cliente novo que pede pelo link recebe R$ 200 de crédito na fatura depois de dois meses seguidos num plano de alta velocidade."
+      ]
+    }
+  ],
+  "decision": {
+    "takeIf": [
+      "você viaja dentro do Brasil algumas vezes por ano e aceita internet lenta depois da franquia: o 100 GB resolve.",
+      "você vai cruzar a fronteira ou precisa de vídeo todo dia na estrada: aí é o Ilimitado."
+    ],
+    "skipIf": [
+      "a antena vai ficar num endereço só: o plano certo é o Residencial.",
+      "você precisa de internet em alto-mar: o Viagem cobre rios, lagos e a costa, não o oceano."
+    ]
+  },
+  "pros": [],
+  "cons": [],
+  "affiliate": "starlink",
+  "editorialNote": "Feito por Bruno Luiz com a página do Starlink Viagem, a central de ajuda e os termos da indicação. Não testamos o Viagem no carro. Participamos da indicação e podemos receber recompensa.",
+  "relatedArticles": [
+    {
+      "slug": "starlink-mini-ou-padrao-qual-escolher"
+    },
+    {
+      "slug": "starlink-mini-x-teste-em-casa-primeiras-impressoes"
+    },
+    {
+      "slug": "planos-starlink-100-200-mbps-ou-max"
+    },
+    {
+      "slug": "starlink-indicacao-como-usar"
+    },
+    {
+      "slug": "starlink-fidelidade-como-cancelar"
+    }
+  ],
+  "cta": {
+    "text": "O pedido abre em starlink.com pelo link de indicação, com os planos Viagem e a antena do seu endereço. O crédito de R$ 200 entra na fatura depois de dois meses seguidos num plano de alta velocidade.",
+    "label": "Ver planos Viagem e o bônus de R$ 200",
+    "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
+    "sponsored": true
+  }
+}

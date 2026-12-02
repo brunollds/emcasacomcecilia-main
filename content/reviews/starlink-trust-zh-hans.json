@@ -170,6 +170,9 @@
   "editorialNote": "依据官网、帮助中心和 Trustpilot 公开页面整理。我们因当地光纤不稳定而申装 Starlink，作为替代与备用网络。我们参加了 Starlink 推荐计划；如果你通过我们的链接订阅并符合规则，我们可能获得奖励。",
   "relatedArticles": [
     {
+      "slug": "starlink-mini-x-home-test-zh-hans"
+    },
+    {
       "slug": "starlink-trustpilot-zh-hans"
     },
     {

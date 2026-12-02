@@ -8,6 +8,7 @@ export const PARTNER_HOSTS: readonly string[] = [
   'adaptogen.com.br',
   'aliexpress.com',
   'amazon.com.br',
+  'armfitness.com.br',
   'bagaggio.com.br',
   'bawclothing.com.br',
   'belivebefree.com.br',
@@ -66,6 +67,7 @@ export const PARTNER_HOSTS: readonly string[] = [
   'todaup.com',
   'yesstyle.com',
   'ystyle.co',
+  'zzmall.com.br',
 ];
 
 export function hostMatches(host: string, domain: string): boolean {

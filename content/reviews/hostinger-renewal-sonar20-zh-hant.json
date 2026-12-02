@@ -34,7 +34,7 @@
   "metaDescription": "SONAR20 優惠碼可讓新的 Hostinger 方案享 20% 折扣；續訂則按價目表計價。看看各方案續訂多少錢，以及退款期限。",
   "publishedAt": "2026年11月5日",
   "publishedAtISO": "2026-11-05",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -84,10 +84,10 @@
     {
       "heading": "各方案續訂要多少錢",
       "paragraphs": [
-        "入門價只在首期有效，之後要算的是續訂價。展示的低價只涵蓋所簽的期限，主機是 48 個月，VPS 是 24 個月。期限結束後，Hostinger 會以相同期限、按最後一欄的價格續訂。"
+        "入門低價只在首期有效，之後要算的是續約價。頁面展示的低月價涵蓋所簽的首期期限：主機 48 個月、VPS 24 個月。雖然方案卡片寫著「依相同期限」續約，但購物車會顯示每個方案實際收取幾個月費用——兩者不一致時，以購物車顯示為準。"
       ],
       "comparisonTable": {
-        "caption": "Hostinger 11 月 4 日的價格，以美元計，未使用優惠碼。",
+        "caption": "2026 年 11 月 29 日 Hostinger 全球站價格，以美元計價，未使用優惠碼（Hostinger 未設繁體中文專屬站；香港站 /hk 以簡體中文與人民幣計價）。",
         "headers": [
           "方案",
           "首期（每月）",
@@ -148,13 +148,13 @@
         ]
       },
       "postParagraphs": [
-        "我們的計算：按價目表，Premium 再續訂 48 個月要 US$ 527.52，是首期所付 US$ 95.52 的五倍多。",
-        "除了需要的功能，也要比較預計使用期間的首期總額與續訂總額。價目表顯示，續訂可能大幅改變預算；決定前請到帳戶確認續訂金額與付款方式。"
+        "在 2026 年 11 月 29 日的購物車實測中，全球站 48 個月 Premium 方案顯示「Renews after 48 months at $10.99/mo for 12 months. Cancel anytime.」（若在 /hk 站以人民幣結帳，48 個月首期為 ¥719.52，續訂同樣顯示為 12 個月、每月 ¥80.99）。相對地，48 個月 Unlimited 顯示續約 48 個月，24 個月 VPS KVM 2 顯示續約 24 個月。由於 Hostinger 的年繳續約並非其他週期月價的固定倍數，結帳前請務必確認購物車顯示的續約週期與金額。",
+        "除了需要的功能，也請一併比較首期總額與續約月價及扣款週期。決定前可先到帳戶的「訂閱」頁面確認續約金額與付款方式。"
       ],
       "image": {
-        "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hant.webp",
-        "alt": "Hostinger 各方案每月價格的長條圖，比較首期與續訂：主機有 Premium、Unlimited、Cloud Startup，VPS 有 KVM 1、2、4、8；每個方案的續訂價都更高",
-        "caption": "每個方案兩根長條：首期與續訂的每月價格。由 Em Casa com Cecília 依 Hostinger 頁面上的價格製作的表格。",
+        "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-zh-hant-v2.webp",
+        "alt": "Hostinger 全球站各方案首期與續約每月價格（美元）長條圖：包含主機 Premium、Unlimited、Cloud Startup 與 VPS KVM 1 至 8，並提示在購物車確認每次續約收取幾個月費用",
+        "caption": "每個方案兩根長條：Hostinger 全球站（美元，未用優惠碼）首期與續約的每月價格。Em Casa com Cecília 製表。",
         "objectFit": "contain",
         "aspectRatio": 1
       }
@@ -191,13 +191,13 @@
     {
       "heading": "如何關閉自動續訂",
       "paragraphs": [
-        "自動續訂要逐項服務關閉，方案在到期前仍會正常運作。步驟如下："
+        "自動續訂可依服務逐一關閉，關閉後方案在到期前仍會維持運作。Hostinger 英文幫助中心說明的路徑如下："
       ],
       "bullets": [
-        "在 Hostinger 面板開啟個人資料，進入「帳單」。",
-        "開啟「訂閱」。",
-        "找到該服務，關閉旁邊的開關。",
-        "閱讀 Hostinger 針對該產品開啟的提示頁並確認。想重新開啟，再按一次開關即可。"
+        "在 Hostinger 面板開啟個人檔案，進入「帳單（Billing）」。",
+        "開啟「訂閱（Subscriptions）」。",
+        "找到該服務，點擊「管理（Manage）」。",
+        "在訂閱詳情底部點擊「取消訂閱（Cancel subscription）」，閱讀提示後確認。"
       ],
       "postParagraphs": [
         "關閉不會改變服務狀態：它在到期前仍然有效，也不會再被扣款。已經扣的款不會因此退回；退款有自己的規則，見下一章。月繳方案若有未付帳單，帳單會被取消，訂閱在週期結束時到期。若帳單只付了一部分、已套用點數，或週期為一年以上，可能需要透過 Hostinger 的 AI 助理聯絡客服。",
@@ -254,7 +254,7 @@
       "bullets": [
         "Hostinger 的優惠碼是什麼？Hostinger 的優惠碼是 SONAR20，對符合條件的新購買首期享 20% 折扣：在購物車的「Have a coupon code?」欄輸入代碼，付款前確認「Coupon applied」一行。續訂按價目表計價，沒有折扣。",
         "Hostinger 優惠碼適用於續訂嗎？不適用：SONAR20 讓新購買享 20% 折扣，續訂按價目表計價。SONAR20 一章說明了優惠碼用在哪裡。",
-        "如何取消 Hostinger 的自動續訂？在「帳單」的「訂閱」中關閉該服務的開關；服務在到期前仍然有效。步驟見關閉自動續訂一章。",
+        "如何取消 Hostinger 的自動續訂？依 Hostinger 英文幫助中心的說明，在「帳單」→「訂閱」中點開該服務的「管理」，再選擇「取消訂閱」；服務在到期前仍然有效。步驟見關閉自動續訂一章。",
         "Hostinger 會退還續訂費用嗎？會，符合資格的主機與 VPS KVM 在扣款日起 30 天內可以；網域續訂不能退款。例外見退款一章。",
         "Hostinger 何時扣自動續訂的費用？年繳方案在到期前 14 天，月繳在到期當天；網域有自己的時間，見何時扣款一章。",
         "Hostinger 方案到期會怎樣？網站會下線，方案卡片上有提示。要避免這種情況，請在到期前續訂，或保持自動續訂開啟。"

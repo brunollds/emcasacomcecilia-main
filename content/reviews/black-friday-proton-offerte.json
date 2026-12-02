@@ -3,9 +3,9 @@
   "slug": "black-friday-proton-offerte",
   "locale": "it",
   "translationKey": "proton-black-friday",
-  "title": "Proton Black Friday 2026: dove il piano VPN Plus da 2 anni costa meno",
-  "seoTitle": "Proton Black Friday 2026: VPN Plus 2 anni a $59.76",
-  "type": "Guida al Black Friday",
+  "title": "Black Friday di Proton 2026: com'è andata e dove vedere le offerte attuali",
+  "seoTitle": "Black Friday Proton 2026: com'è andata e offerte attuali",
+  "type": "Campagna conclusa",
   "category": "cupons-como-usar",
   "reviewKind": "guia",
   "author": {
@@ -15,119 +15,49 @@
     "initials": "CM",
     "url": "/sobre"
   },
-  "description": "VPN Plus a $59.76 per i primi 24 mesi con il nostro link, con la differenza rispetto alle altre pagine di Proton, il pagamento anticipato e il rinnovo annunciato.",
-  "metaDescription": "Con il nostro link, VPN Plus costa $59.76 per i primi 24 mesi. Confrontalo con $71.76 nella pagina offerte di Proton e controlla il rinnovo annunciato.",
+  "description": "Il Black Friday 2026 di Proton è finito. Questo registro conserva ciò che offriva la campagna e rimanda agli sconti attuali di Proton.",
+  "metaDescription": "Il Black Friday 2026 di Proton è finito. Scopri cosa offriva la campagna e dove trovare gli sconti attuali di Proton, nella pagina dei coupon.",
   "publishedAt": "17 novembre 2026",
   "publishedAtISO": "2026-11-17",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-01",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
   "image": "/images/reviews/proton/black-friday-proton-hero-it-v2.webp",
-  "imageAlt": "Eclissi con alone viola della campagna Black Friday di Proton VPN. La copertina chiede «Black Friday: dove costa meno?».",
+  "imageAlt": "Eclissi con alone viola, grafica del Black Friday 2026 di Proton VPN, campagna ormai conclusa. La copertina chiede «Black Friday: dove costa meno?».",
   "imageFit": "contain",
   "imageAspect": "landscape",
   "contentSections": [
     {
       "heading": "Risposta rapida",
       "paragraphs": [
-        "Per i nuovi clienti, il nostro link mostrava due anni di VPN Plus a $59.76, contro $71.76 nella pagina offerte di [Proton](/it/coupons/proton) per la stessa durata. Si paga subito e il rinnovo annunciato è di $83.88 all'anno, al prezzo allora vigente. Apri l'offerta dal pulsante e controlla la valuta prima di pagare."
+        "Il Black Friday 2026 di Proton è finito. Questa pagina resta come registro di ciò che offriva la campagna, senza prezzi in offerta. Gli sconti validi oggi sono nella [pagina dei coupon di Proton](/it/coupons/proton)."
       ]
     },
     {
-      "heading": "Perché aprire l'offerta VPN Plus da 2 anni dal nostro link",
+      "heading": "Cosa offriva la campagna su VPN Plus",
       "paragraphs": [
-        "Proton offre VPN, email, archiviazione cloud e gestione delle password. Per i nuovi clienti, il nostro link mostrava VPN Plus a $59.76 per i primi 24 mesi; la pagina pubblica delle offerte mostrava $71.76 per lo stesso piano e periodo. Fra queste due opzioni, il nostro link costava quindi $12 in meno. Controlla valuta e totale al pagamento."
-      ],
-      "comparisonTable": {
-        "caption": "La pagina partner di Proton, in dollari statunitensi. L'importo cambia con il tuo paese e la tua valuta, quindi controllalo al momento del pagamento.",
-        "headers": [
-          "Piano",
-          "Al mese (etichetta nella pagina)",
-          "Si paga subito",
-          "Poi si rinnova a"
-        ],
-        "rows": [
-          [
-            "VPN Plus, 2 anni",
-            "$2.49 (prima $9.99, 75% di sconto)",
-            "$59.76 per i primi 24 mesi",
-            "$83.88 ogni 12 mesi"
-          ],
-          [
-            "Proton Unlimited, 1 anno",
-            "$6.49 (prima $12.99, 50% di sconto)",
-            "$77.88 per i primi 12 mesi",
-            "$119.88 ogni 12 mesi"
-          ]
-        ]
-      },
-      "postParagraphs": [
-        "Non c'è nessun coupon né codice da copiare. Lo sconto è già nella pagina che apre il pulsante, e il totale compare al momento del pagamento, prima di confermare. Il pulsante apre la pagina partner di Proton, e altri siti partner possono mostrare la stessa offerta. Le regole del link sono nella [nostra pagina su Proton](/it/coupons/proton)."
+        "Proton offre VPN, email, archiviazione cloud e gestione delle password. VPN Plus è il piano a pagamento della VPN e Proton Unlimited riunisce i servizi in un unico pacchetto.",
+        "Durante la campagna, il link partner aveva il totale più basso tra i percorsi che abbiamo confrontato per il piano VPN Plus da due anni. La campagna è finita e gli importi sono cambiati; quelli attuali sono nella [pagina dei coupon di Proton](/it/coupons/proton)."
       ],
       "image": {
         "src": "/images/reviews/proton/black-friday-proton-pagina-parceiros-usd.webp",
-        "alt": "Pagina partner di Proton con il piano VPN Plus da 2 anni al 75% di sconto, a $2.49 al mese, e Proton Unlimited al 50% di sconto, con il totale addebitato e il prezzo di rinnovo sotto ogni piano",
-        "caption": "I due piani della pagina partner di Proton, in dollari statunitensi. La riga sotto ogni piano mostra il totale addebitato e il prezzo di rinnovo.",
+        "alt": "Screenshot della pagina partner di Proton fatto durante il Black Friday 2026, con i piani VPN e Unlimited e il totale di ciascuno. La campagna è conclusa.",
+        "caption": "Screenshot della campagna, ormai conclusa. Non è il prezzo di oggi.",
         "objectFit": "contain",
         "aspectRatio": 1.565
-      },
-      "links": [
-        {
-          "label": "Ottieni fino al 75% di sconto con il link",
-          "href": "https://go.getproton.me/SH39K",
-          "sponsored": true
-        }
-      ]
+      }
     },
     {
-      "heading": "Cosa è in offerta nelle pagine pubbliche",
+      "heading": "Cosa aveva la campagna nelle pagine pubbliche",
       "paragraphs": [
-        "Chi arriva su Proton senza un link partner vede il Black Friday pubblico, costruito sui piani da 1 anno. Questi erano gli sconti annunciati lo stesso giorno:"
-      ],
-      "comparisonTable": {
-        "caption": "Le pagine pubbliche del Black Friday di Proton, piani da 1 anno. Le percentuali sono quelle di Proton, calcolate rispetto al prezzo mensile. Controlla l'importo nella tua valuta nella pagina.",
-        "headers": [
-          "Piano",
-          "Sconto annunciato",
-          "Dopo il primo anno"
-        ],
-        "rows": [
-          [
-            "VPN Plus",
-            "70% di sconto",
-            "Si rinnova al prezzo annuale standard"
-          ],
-          [
-            "Proton Unlimited",
-            "50% di sconto",
-            "Si rinnova al prezzo annuale standard"
-          ],
-          [
-            "Mail Plus",
-            "50% di sconto",
-            "Si rinnova al prezzo annuale standard"
-          ],
-          [
-            "Drive Plus",
-            "50% di sconto",
-            "Si rinnova al prezzo annuale standard"
-          ],
-          [
-            "Pass Plus",
-            "60% di sconto",
-            "Si rinnova al prezzo annuale standard"
-          ]
-        ]
-      },
-      "postParagraphs": [
-        "C'è anche un'offerta di benvenuto per Proton Unlimited, con un prezzo molto basso per il primo mese. È un piano mensile e, dal secondo mese in poi, si rinnova al prezzo mensile pieno. Serve per provare il pacchetto per un mese. Per tenerlo un anno, il piano annuale costa meno."
+        "Chi andava direttamente sul sito di Proton vedeva piani da 1 anno in offerta e un'offerta di benvenuto di Proton Unlimited per il primo mese. Quelle offerte sono finite e il sito è tornato ai prezzi standard."
       ]
     },
     {
       "heading": "Paghi l'intero periodo in anticipo",
       "paragraphs": [
-        "Il prezzo in evidenza nelle pagine è \"al mese\", ma l'intero periodo viene addebitato in una volta sola. Nel piano VPN Plus da 2 anni della pagina partner, $2.49 al mese significano $59.76 sull'estratto conto della carta.",
+        "Il prezzo in evidenza nelle pagine è \"al mese\", ma l'intero periodo viene addebitato in una volta sola. Vale per i piani annuali e da due anni, in offerta o no.",
         "La riga piccola sotto ogni piano mostra quel totale e il prezzo di rinnovo. Leggila prima di cliccare e ricontrolla il totale al momento del pagamento."
       ]
     },
@@ -135,63 +65,28 @@
       "heading": "Cosa succede al rinnovo",
       "paragraphs": [
         "Il prezzo della campagna copre solo il primo periodo. Nelle domande frequenti delle sue pagine Black Friday, Proton dice che l'abbonamento si rinnova automaticamente al prezzo standard a ogni ciclo di fatturazione, a meno che tu non lo annulli.",
-        "Nei prezzi che abbiamo letto, VPN Plus si rinnova a $83.88 ogni 12 mesi e Proton Unlimited a $119.88. I termini di Proton dicono che il rinnovo segue il prezzo in vigore in quella data, quindi la cifra di oggi potrebbe cambiare. Per evitare il rinnovo, annullalo dal pannello del tuo account prima della scadenza. Segnati la data il giorno in cui acquisti."
+        "Dopo il primo periodo, VPN Plus e Proton Unlimited si rinnovano al prezzo in vigore in quella data, secondo i termini di Proton, e la cifra potrebbe cambiare. Per evitare il rinnovo, annullalo dal pannello del tuo account prima della scadenza. Segnati la data il giorno in cui acquisti."
       ]
     },
     {
       "heading": "Rispetto a cosa è calcolato lo sconto",
       "paragraphs": [
-        "Secondo Proton, tutti gli sconti sono calcolati sul normale prezzo mensile, che era $9.99 per VPN Plus e $12.99 per Proton Unlimited. Il 75% del piano da 2 anni confronta $59.76 con 24 pagamenti mensili da $9.99, per un totale di $239.76.",
-        "Per scegliere dove comprare, confronta lo stesso piano e periodo. Il nostro link mostrava $59.76 per 24 mesi, contro $71.76 nella pagina offerte di Proton: $12 in meno. Il 75% annunciato prende come riferimento il piano mensile, non questa offerta da 24 mesi."
+        "Secondo Proton, gli sconti sono calcolati sul normale prezzo mensile di ciascun piano. Per questo la percentuale sembra alta, ma conta il totale addebitato in una volta.",
+        "Per scegliere dove comprare, confronta lo stesso piano per lo stesso periodo, sempre sul totale di 24 mesi e sul rinnovo. Le percentuali usano il piano mensile come riferimento, e i totali di ogni pagina cambiano nel tempo."
       ]
     },
     {
-      "heading": "1 anno o 2 anni: somma 24 mesi",
+      "heading": "Durate: 1 anno o 2 anni",
       "paragraphs": [
-        "Lo stesso piano VPN Plus mostrava prezzi diversi in pagine diverse di Proton. Per confrontarli, somma quanto costa ogni percorso nell'arco di 24 mesi."
-      ],
-      "comparisonTable": {
-        "caption": "VPN Plus per 24 mesi, in dollari USA. Il piano annuale pubblico costava $35.88; il secondo anno usa il rinnovo annunciato oggi di $83.88. È una simulazione: il prezzo al rinnovo può cambiare.",
-        "headers": [
-          "Percorso",
-          "Da dove viene il prezzo",
-          "Totale in 24 mesi"
-        ],
-        "rows": [
-          [
-            "Piano da 2 anni",
-            "Pagina partner (quella che apre il nostro link)",
-            "$59.76"
-          ],
-          [
-            "Piano da 2 anni",
-            "Pagina delle offerte di Proton",
-            "$71.76"
-          ],
-          [
-            "Piano da 2 anni",
-            "Pagina dei prezzi di Proton",
-            "$83.76"
-          ],
-          [
-            "Piano Black Friday da 1 anno + 1 rinnovo",
-            "Pagina pubblica del Black Friday",
-            "$119.76 ($35.88 + $83.88)"
-          ]
-        ]
-      },
-      "postParagraphs": [
-        "Il piano da 1 anno chiede meno soldi oggi e va bene per chi vuole provare il servizio a pagamento e magari annullare prima del rinnovo. Se l'abbonamento arriva a un secondo anno, il solo rinnovo costa più dell'intero piano da 2 anni della pagina partner.",
-        "Il piano da due anni è adatto a chi vuole le funzioni a pagamento di Plus e prevede di usarle per tutta la durata. Per questo profilo, il nostro link aveva il totale più basso fra le opzioni confrontate; il piano gratuito resta un'opzione per chi non ha bisogno di quelle funzioni.",
-        "Per Proton Unlimited, la pagina partner offriva il piano da 1 anno a $77.88, con rinnovo a $119.88 ogni 12 mesi."
-      ],
-      "emphasis": "Dai numeri della tabella, per chi vuole VPN Plus per i due anni interi, la scelta è il piano da 2 anni dal nostro link, perché somma $59.76 in 24 mesi, contro $119.76 del piano da 1 anno con un rinnovo."
+        "Per confrontare le durate, somma il totale di ciascuna per l'intero periodo e considera il rinnovo annunciato, che vale dopo il primo periodo.",
+        "Il piano da 1 anno ha il costo iniziale più basso. Chi pensa di tenere il servizio per due anni confronta il totale di 24 mesi con il rinnovo di ciascun piano."
+      ]
     },
     {
       "heading": "VPN Plus da solo o Proton Unlimited",
       "paragraphs": [
         "VPN Plus è solo la VPN a pagamento: secondo Proton, 10 dispositivi alla volta, server in più di 140 paesi e un sistema di blocco di pubblicità e malware. Gli abbonati mantengono i piani gratuiti per email, archiviazione cloud e password.",
-        "Proton Unlimited riunisce VPN Plus, Mail Plus, Drive Plus e Pass Plus, con 500 GB di spazio. Nella pagina partner costava $77.88 il primo anno e si rinnovava a $119.88.",
+        "Proton Unlimited riunisce VPN Plus, Mail Plus, Drive Plus e Pass Plus, con 500 GB di spazio.",
         "Se ti serve solo la VPN a pagamento, scegli VPN Plus. Proton non permette più abbonamenti Plus sullo stesso account. Unlimited riunisce VPN, email e spazio a pagamento con 500 GB in un account; sceglilo per le funzioni e lo spazio che userai, confrontando anche il rinnovo."
       ]
     },
@@ -199,13 +94,13 @@
       "heading": "Chi può ottenerlo",
       "paragraphs": [
         "Le domande frequenti della pagina partner e delle pagine pubbliche dicono che le offerte sono per tutti i nuovi utenti. Secondo le pagine pubbliche, chi ha già un account accede per vedere le proprie offerte speciali. Quelle non si vedono senza effettuare l'accesso.",
-        "Proton non pubblica la data di fine della campagna, né nella pagina pubblica né in quella partner. Non contare su una scadenza. Controlla il prezzo il giorno in cui ti abboni."
+        "La campagna è finita. Chi arriva ora vede i prezzi standard e gli sconti di oggi nella [pagina dei coupon di Proton](/it/coupons/proton)."
       ]
     },
     {
-      "heading": "Come abbonarti tramite il link",
+      "heading": "Come abbonarti oggi",
       "bullets": [
-        "Apri Proton con il pulsante di questa pagina. Non c'è nessun codice da digitare.",
+        "Per gli sconti attuali, vai alla [pagina dei coupon di Proton](/it/coupons/proton). Non c'è nessun codice da digitare.",
         "Scegli il piano e leggi la riga che mostra il totale addebitato e il prezzo di rinnovo.",
         "Al pagamento, controlla la valuta e il totale prima di confermare.",
         "Segnati la data di rinnovo e, se non vuoi rinnovare, annulla prima dal pannello del tuo account."
@@ -224,9 +119,9 @@
     {
       "heading": "Domande frequenti",
       "bullets": [
-        "Proton ha un coupon sconto? Non c'è nessun coupon: lo sconto del Black Friday, fino al 75% di sconto, si apre dai link di Cecília, e il prezzo compare sul sito di Proton, nella valuta del tuo paese, con l'importo del rinnovo accanto.",
-        "Quanto costa Proton VPN al Black Friday? Nella pagina partner, il piano VPN Plus da 2 anni costava $59.76, addebitati in anticipo, e si rinnova a $83.88 ogni 12 mesi. Gli importi cambiano con il tuo paese e la tua valuta.",
-        "Il prezzo del Black Friday vale anche al rinnovo? No. Dopo il primo periodo, l'abbonamento si rinnova al prezzo standard. Nei prezzi che abbiamo letto, sono $83.88 ogni 12 mesi per VPN Plus.",
+        "Proton ha un coupon sconto? Non c'è nessun coupon: lo sconto compare nel prezzo, nella valuta del tuo paese, con l'importo del rinnovo accanto. Gli sconti attuali sono nella [pagina dei coupon di Proton](/it/coupons/proton).",
+        "Dove vedere le offerte di Proton dopo il Black Friday? Nella [pagina dei coupon di Proton](/it/coupons/proton), con il rinnovo di ogni piano accanto.",
+        "Il prezzo della campagna vale anche al rinnovo? No. Dopo il primo periodo, l'abbonamento si rinnova al prezzo standard, che compare accanto a ogni piano nella [pagina dei coupon di Proton](/it/coupons/proton).",
         "I clienti Proton esistenti hanno uno sconto? La pagina dice che le offerte sono per i nuovi utenti. Secondo Proton, chi ha già un account vede le proprie offerte dopo aver effettuato l'accesso.",
         "Posso chiedere il rimborso? Sì, entro 30 giorni dall'acquisto iniziale, tramite il modulo di assistenza, una sola volta per utente e per abbonamenti fatti dai canali ufficiali di Proton."
       ]
@@ -235,32 +130,38 @@
   "pros": [],
   "cons": [],
   "cta": {
-    "text": "Per i nuovi clienti, il nostro link mostrava due anni di VPN Plus a $59.76, contro $71.76 nella pagina offerte di Proton per la stessa durata. Si paga subito e il rinnovo annunciato è di $83.88 all'anno, al prezzo allora vigente. Apri l'offerta dal pulsante e controlla la valuta prima di pagare.",
-    "label": "Ottieni fino al 75% di sconto con il link",
-    "url": "https://go.getproton.me/SH39K",
-    "sponsored": true
+    "text": "Il Black Friday 2026 di Proton è finito. Per gli sconti validi oggi, vai alla pagina dei coupon di Proton, con il totale addebitato in una volta e il rinnovo di ogni piano.",
+    "label": "Vedi gli sconti attuali di Proton",
+    "url": "/it/coupons/proton",
+    "sponsored": false
   },
   "affiliate": "proton",
-  "editorialNote": "Scritto a partire dalle pagine dei prezzi e dai termini di Proton. Non abbiamo un coupon nostro. Il link è di affiliazione e può generare una commissione.",
+  "editorialNote": "Registro scritto a partire dalle pagine dei prezzi e dai termini di Proton. Non abbiamo un coupon nostro. Il link di affiliazione è nella pagina dei coupon e può generare una commissione.",
   "relatedArticles": [
+    {
+      "slug": "proton-unlimited-conviene"
+    },
+    {
+      "slug": "proton-vpn-conviene"
+    },
+    {
+      "slug": "proton-vpn-o-nordvpn-confronto"
+    },
     {
       "slug": "proton-vpn-e-affidabile"
     },
     {
       "slug": "proton-vpn-rimborso-come-disdire"
-    },
-    {
-      "slug": "proton-vpn-conviene"
     }
   ],
   "decision": {
     "takeIf": [
-      "rientri nell'offerta per nuovi utenti e hai già deciso di usare VPN Plus per due anni.",
-      "vuoi bloccare il primo periodo al prezzo della campagna e ti segnerai la data di rinnovo."
+      "vuoi sapere cosa offriva la campagna Black Friday 2026, per confrontarla con i prezzi di oggi.",
+      "vuoi gli sconti attuali di Proton, non il prezzo della campagna conclusa."
     ],
     "skipIf": [
-      "il piano gratuito copre già quello che fai.",
-      "il prezzo di rinnovo non rientra nel tuo budget."
+      "cerchi un prezzo da Black Friday per comprare adesso: la campagna è finita.",
+      "il piano gratuito copre già quello che fai."
     ]
   }
 }

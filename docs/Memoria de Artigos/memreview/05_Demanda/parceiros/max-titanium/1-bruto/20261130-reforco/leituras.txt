@@ -1,0 +1,131 @@
+# Leituras brutas — Max Titanium (`slug: max-titanium`) — Reforço `v1.2` (`2026-11-30`)
+
+Coleta somente-leitura realizada em `2026-11-30` (`America/Sao_Paulo`) no site oficial `https://www.maxtitanium.com.br/` (URL limpa, sem parâmetros de afiliado e sem login), carrinho `https://www.maxtitanium.com.br/checkout/#/cart` (interrompido antes de qualquer dado pessoal e esvaziado para `0` itens ao final), perfil público `https://www.reclameaqui.com.br/empresa/max-titanium-suplementos/`, Google Search Console (`sc-domain:emcasacomcecilia.com`), Bing Webmaster Tools (`emcasacomcecilia.com/`), Google Autocomplete (`hl=pt-BR&gl=BR`), Google Trends (`geo=BR`), SERPs orgânicas do Google Brasil e Biblioteca de Anúncios da Meta (`view_all_page_id=368416663251864`). Códigos próprios da loja e de atletas/terceiros foram omitidos deste registro e das capturas.
+
+---
+
+## 1. Vitrine, campanha em `30/11/2026` e políticas oficiais (`maxtitanium.com.br`)
+
+- **Campanha ativa em `30/11/2026`:** `Max November` no ar na home (`MAX-BANNER-HOME-E-CATEGORIA-BLACK-FRIDAY-1920x496.jpg`, `"DESCONTOS DE ATÉ 50% POR TEMPO LIMITADO"`) e em `/max-november`, sem página própria em `/cyber-monday` (retorna `"Página não encontrada"`) e sem contador regressivo exibido. Alguns kits e acessórios exibem até `55% OFF`.
+- **Condições comerciais na vitrine:**
+  - **Parcelamento:** faixa superior exibe `PARCELAMENTO EM 6X S/JUROS` (nos cards: `R$ 59,90` em `1x`, `R$ 88,89` em `2x`, `R$ 99,90` em `3x`, `R$ 136,74` em `4x`, `R$ 189,00` em `6x`).
+  - **Pix e boleto:** faixa superior anuncia `PIX E BOLETO COM 5% OFF` e sub-barra `PIX E BOLETO COM ATÉ 5% OFF` / `1X NO CARTÃO COM ATÉ 5% OFF`. Nos itens verificados da API pública VTEX, suplementos aplicavam `3% OFF` no Pix e acessórios/vestuário `5% OFF` no Pix.
+  - **Programa Elite Member (`/politicas/politica-elite-member`):** cashback de `4%` (Bronze `>= R$ 150`) até `8%` (Black `> R$ 4.500`), resgate mínimo `100 pts = R$ 1,00`, teto de `20%` do pedido seguinte, validade `60 dias`, não cumulativo com o desconto de Pix.
+- **Política de frete (`/politicas/politica-de-frete`):** pisos regionais de frete grátis inalterados — **São Paulo (Capital) `R$ 104,00`**, **Sudeste `R$ 134,00`**, **Centro-Oeste `R$ 204,00`**, **Sul `R$ 249,00`**, **Nordeste `R$ 299,00`**, **Norte `R$ 599,00`**, aplicável à modalidade de menor valor (Sedex não elegível) e calculado **após** cupons/descontos.
+- **Política de brindes (`https://www.maxtitanium.com.br/politica-de-brindes`):** declara literalmente que *"O recebimento do brinde está condicionado ao valor final pago após os descontos de cupons, Pix e demais formas de pagamento"*, devendo o brinde estar selecionado no carrinho e sem direito a troca por outro modelo, cor ou tamanho, salvo defeito.
+- **Trocas e devoluções (`/politicas/troca-e-devolucao` e `/politicas/termos-e-condicoes`):** arrependimento em até `7 dias corridos` do recebimento (embalagem original com lacre intacto e DANFE, reembolso integral incluindo frete); vício/defeito em até `30 dias corridos` (suplementos/não duráveis) e `90 dias corridos` (roupas/acessórios/duráveis), análise no CD em até `30 dias corridos`.
+
+---
+
+## 2. Catálogo VTEX e `/mais-vendidos` em `30/11/2026` (último dia de Max November)
+
+- **Proteínas:**
+  - `Top Whey 3W + Sabor 900g` (`ID 43`, `SKU 69`): disponível (`6/6` sabores) — cartão `R$ 189,00` (de `R$ 273,55`, `6x R$ 31,50`) | Pix `R$ 183,33`
+  - `Top Whey 3W + Performance 900g` (`ID 46`, `SKU 106`): disponível (`4/5`) — cartão `R$ 273,55` (`6x R$ 45,59`) | Pix `R$ 265,34`
+  - `Top Whey 3W + Performance 1,8kg` (`ID 47`, `SKU 1536`): disponível (`3/3`) — cartão `R$ 519,86` (`6x R$ 86,64`) | Pix `R$ 504,26`
+  - `100% Whey Pote 900g` (`ID 49`, `SKU 114`): disponível (`7/7`) — cartão `R$ 210,39` | Pix `R$ 204,08`
+  - `100% Whey Refil 900g` (`ID 50`, `SKU 1495`): disponível (`4/4`) — cartão `R$ 196,39` | Pix `R$ 190,50`
+  - `Whey Pro 1kg` (`ID 52`, `SKU 123`): disponível (`4/4`) — cartão `R$ 99,90` (de `R$ 126,20`, `3x R$ 33,30`) | Pix `R$ 96,90` *(preço de último dia da campanha; em `22/11` estava `R$ 109,90`)*
+  - `Whey Blend 900g Nova Fórmula` (`ID 105`, `SKU 229`): disponível (`3/4`) — cartão `R$ 79,00` (de `R$ 121,99`) | Pix `R$ 76,63` (`1,8kg` `ID 106`: `R$ 149,00` / Pix `R$ 144,53`)
+  - `IsoWhey 900g` (`ID 41`, `SKU 64`): disponível (`2/2`) — cartão `R$ 326,18` | Pix `R$ 316,39`
+  - `Femini Whey 900g` (`ID 39`, `SKU 56`): disponível (`3/3`) — cartão `R$ 130,00` (de `R$ 147,25`) | Pix `R$ 126,10`
+- **Creatinas:**
+  - `Creatina 100g` (`ID 24`, `SKU 29`): indisponível (`availCount: 0`; ref. `R$ 33,89`, de `R$ 39,90`)
+  - `Creatina 150g` (`ID 25`, `SKU 30`): disponível — cartão `R$ 38,89` (de `R$ 47,52`) | Pix `R$ 37,72`
+  - `Creatina 300g` (`ID 26`, `SKU 31`): disponível — cartão `R$ 59,90` | Pix `R$ 56,02` (`Creatina 7Belo 300g` `ID 469`: `R$ 66,17` / Pix `R$ 64,18`)
+  - `Creatina 500g` (`ID 372`, `SKU 2148`): disponível — cartão `R$ 59,90` (de `R$ 115,60`) | Pix `R$ 58,10` *(preço de último dia da campanha; em `22/11` estava `R$ 69,90`)*
+  - `Creatina 1kg` (`ID 521`, `SKU 3008`): disponível — cartão `R$ 99,90` (de `R$ 119,90`, `3x R$ 33,30`) | Pix `R$ 96,90` *(em `20–22/11` estava `R$ 109,90`)*
+  - `Creatina Creapure 250g` (`ID 245`, `SKU 1180`): disponível — cartão `R$ 139,89` (de `R$ 147,20`) | Pix `R$ 135,69` (`Linha Dino` `ID 244` e `Rafael Brandão` `ID 305`: `R$ 156,73` / Pix `R$ 152,03`)
+- **Pré-treinos, barras e demais linhas:**
+  - `Hórus 150g` (`ID 103`): disponível (`4/7`) — cartão `R$ 46,89` (de `R$ 79,90`) | Pix `R$ 45,48`
+  - `Hórus 300g` (`ID 35`): disponível (`6/7`) — cartão `R$ 88,89` (de `R$ 115,70`) | Pix `R$ 86,22` (`7Belo` `ID 470`: `R$ 93,52`)
+  - `Hórus Elite 390g` (`ID 461`, `SKUs 2737/2738/2739`): disponível nos 3 sabores (`Red Explosion`, `Pink Lemonade` — frente do pote exibe `Sabor Pink Boost` / `Sabor Pink Lemonade` — e `Orange Nitro`) — cartão `R$ 136,74` (`4x R$ 34,18`, **preço cheio sem remarcação `"De"`**) | Pix `R$ 132,64`
+  - `Égide 150g` (`ID 145`) e `Égide 300g` (`ID 138`): indisponíveis em `30/11` (`availCount: 0`)
+  - `TDZ Force Gabriel Zancanelli 300g` (`ID 356`, `R$ 109,89`), `Shook Rafael Brandão 300g` (`ID 357`, `R$ 109,89`), `All Day Jorlan Vieira 300g` (`ID 303`, `R$ 84,09`), `Tropa Tenente Breno 300g` (`ID 438`, `R$ 149,83`): disponíveis
+  - `Multimax Complex 90 cápsulas` (`ID 67`, `SKU 87`): indisponível em `30/11` (`availCount: 0`)
+  - `Power Protein Bar`: `41g` display 12 un. (`ID 32`, disponível, `R$ 95,67` / Pix `R$ 92,80`), `90g` display 8 un. (`ID 30`, disponível, `R$ 123,89` / Pix `R$ 120,17`), `Power Protein Crisp` 12 un. (`ID 243`, disponível, `R$ 91,46` / Pix `R$ 88,72`)
+  - `Mass Titanium Refil 3kg` (`ID 36`, `R$ 118,89`), `Mass Titanium 17500 Zero Lactose 2,4kg` (`ID 99`, `R$ 129,89`), `2Hot 200g` (`ID 9`, `R$ 69,90`), `Fire Black 60 Caps` (`ID 11`, `R$ 43,04`): disponíveis
+
+---
+
+## 3. Rótulo e tabela nutricional oficial do `Hórus Elite 390g` (`/horus-elite-390g/p`)
+
+- **Tabela Nutricional (`INFORMAÇÃO NUTRICIONAL / SUPPLEMENT FACTS`):**
+  - `Porções por embalagem`: `Cerca de 30`
+  - `Porção`: `13 g (2 dosadores)` — coluna única de `13 g` + coluna `%VD*`
+  - **Ativos comuns aos 3 sabores por porção de `13 g`:** Arginina `2.000 mg`, Beta-alanina `2.000 mg`, Cafeína `400 mg`, Taurina `2.000 mg`, L-citrulinilarginina `4 mg`, Proteínas `0 g` (sem tirosina).
+  - **Variação energética/carboidratos por sabor em `13 g`:**
+    - `Pink Lemonade` (`SKU 2738`): `22 kcal` (`1% VD`), Carboidratos `5,4 g` (`2% VD`), Açúcares totais `2,5 g`, Açúcares adicionados `2,5 g` (`5% VD`), sódio não significativo em nota de rodapé.
+    - `Red Explosion` (`SKU 2737`): `22 kcal` (`1% VD`), Carboidratos `5,5 g` (`2% VD`), Açúcares totais `2,6 g`, Açúcares adicionados `2,6 g` (`5% VD`), sódio não significativo em nota de rodapé.
+    - `Orange Nitro` (`SKU 2739`): `20 kcal` (`1% VD`), Carboidratos `4,9 g` (`2% VD`), Açúcares totais `2,1 g`, Açúcares adicionados `2,1 g` (`4% VD`), Sódio `6 mg` (`0% VD`).
+- **Modo de preparo e sugestão de uso (`VERSO1` da embalagem e página):**
+  - `MODO DE PREPARO: Diluir 6,5g (1 dosador raso*) em 150mL de água gelada. *A quantidade da porção no dosador pode variar em função da densidade e outras características do produto.`
+  - `SUGESTÃO DE USO: Consumir 2 porções de 6,5g (1 dosador) ao dia, preferencialmente uma hora antes do exercício.`
+- **Ingredientes:**
+  - `Pink Lemonade`: `Isomaltulose, beta-alanina, taurina, L-arginina, cafeína, alga chondrus crispus invernal, aromatizantes, acidulante ácido cítrico, regulador de acidez ácido málico, antiumectante estearato de magnésio, edulcorante sucralose e corantes amaranto e azul brilhante FCF. NÃO CONTÉM GLÚTEN.` (`Red Explosion` troca o corante por `vermelho allura AC`; `Orange Nitro` por `amarelo crepúsculo FCF`.)
+- **Alergênicos e advertências impressas no verso (`VERSO1`):**
+  - `ALÉRGICOS: PODE CONTER LEITE, OVO E SOJA.` | `NÃO CONTÉM GLÚTEN.`
+  - `Indicado para maiores de 19 anos.` (página escreve `Indicado para atletas maiores de 19 anos.`)
+  - Quadro de destaque: `"ESTE PRODUTO NÃO É UM MEDICAMENTO." "NÃO EXCEDER A RECOMENDAÇÃO DIÁRIA DE CONSUMO INDICADA NA EMBALAGEM." "MANTENHA FORA DO ALCANCE DE CRIANÇAS." "CONTÉM CITRULINA." "ESTE PRODUTO NÃO DEVE SER CONSUMIDO POR GESTANTES, LACTANTES E CRIANÇAS."`
+  - Fabricante no rótulo: `SUPLEY Laboratório de Alimentos e Suplementos Nutricionais Ltda. Via Augusto Bambozzi, 1890 – Setor Industrial / Matão/SP – CNPJ: 07.578.713/0001-86`; `Alimento notificado na ANVISA: 25351040608202585`.
+
+---
+
+## 4. Teste real no carrinho VTEX (`/checkout/#/cart`) com `MAX10EMCASACOMCECILIA` (`30/11/2026`)
+
+- **Desconto por item com `MAX10EMCASACOMCECILIA`:**
+  - `Top Whey 3W + Sabor 900g` (`SKU 69`): `R$ 189,00` -> `R$ 172,25` (`-R$ 16,75`, `-8,86%`, soma `2% + 7%`)
+  - `Whey Pro 1kg` (`SKU 123`): `R$ 99,90` -> `R$ 91,05` (`-R$ 8,85`, `-8,86%`, soma `2% + 7%`)
+  - `Kit 2x Whey Pro 1kg` (`SKU 1431`): `R$ 189,90` -> `R$ 173,08` (`-R$ 16,82`, `-8,86%`, soma `2% + 7%`)
+  - `Coqueteleira Rosa 700ML` (`SKU 197`): `R$ 13,29` -> `R$ 11,96` (`-R$ 1,33`, `-10,00%`)
+  - `100% Whey Refil 900g` (`SKU 1495`): `R$ 196,39` -> `R$ 192,46` (`-R$ 3,93`, `-2,00%`)
+  - `Creatina 500g` (`SKU 2148`): `R$ 59,90` -> `R$ 58,70` (`-R$ 1,20`, `-2,00%`)
+  - `Creatina 300g` (`SKU 31`): `R$ 59,90` -> `R$ 58,70` (`-R$ 1,20`, `-2,00%`)
+  - `Hórus Elite 390g` (`SKU 2738`): `R$ 136,74` -> `R$ 134,01` (`-R$ 2,73`, `-2,00%`)
+  - `Hórus 300g` (`SKU 407`): `R$ 88,89` -> `R$ 87,11` (`-R$ 1,78`, `-2,00%`)
+  - `Kit Top Whey 3W + Creatina 300g` (`SKU 2931`): `R$ 238,90` -> `R$ 234,12` (`-R$ 4,78`, `-2,00%`)
+- **Brindes observados no carrinho em `30/11/2026` e prova pós-desconto:**
+  - A caixa de `12x Power Protein Bar 41g` (`> R$ 199` em `22/11`) **não** entrou em nenhuma faixa testada até `R$ 468,24`.
+  - Brindes observados em `30/11`: `Meia Max Vegas Preta` em carrinhos de `R$ 203,19` e `R$ 234,12` (mínimo conhecido `R$ 199,90`); `Meia Max Vegas Preta` + `Galão 2,2L Preto` observado em `R$ 268,02` (mínimo exato da faixa do galão não lido); `+ Coqueteleira Tritan Max Titanium` observada em `R$ 468,24` (mínimo exato da faixa não lido).
+  - **Remoção automática pós-cupom:** no carrinho `Kit 2x Whey Pro 1kg + Coqueteleira Rosa`, sem cupom o total era `R$ 203,19` (`>= R$ 199,90`) com `Meia Max Vegas Preta` selecionada (`R$ 0,00`); ao aplicar `MAX10EMCASACOMCECILIA`, o total caiu para `R$ 185,04` (`< R$ 199,90`) e o brinde saiu automaticamente.
+- **Frete grátis regional e prova pós-cupom:**
+  - No `CEP 01310-100` (SP Capital, mínimo `R$ 104,00`), o carrinho `Whey Pro 1kg + Coqueteleira Rosa` sem cupom somou `R$ 113,19` com entrega `Grátis` (total `R$ 113,19`); ao aplicar `MAX10EMCASACOMCECILIA`, os produtos caíram para `R$ 103,01` (`< R$ 104,00`), passou a cobrar `R$ 12,58` de frete e o total com entrega subiu para `R$ 115,59`.
+  - Mantendo o total pós-cupom acima do piso regional (`R$ 234,12`), a modalidade econômica ficou `Grátis` tanto em `01310-100` (SP Capital) quanto em `22041-001` (RJ Sudeste, piso `R$ 134,00`).
+
+---
+
+## 5. Reclame Aqui (`max-titanium-suplementos`, lido em `30/11/2026`)
+
+- **Últimos 6 meses (`01/05/2026–31/10/2026`):** Reputação **BOA `7.8/10`** | Reclamações: `399` | Respondidas: `99,7%` | Aguardando resposta: `0` | Avaliadas: `210` | Índice de solução: `84,8%` | Voltariam a fazer negócio: `64,8%` | Nota do consumidor: `6,68` | Tempo médio de resposta: `8 dias e 13 horas` | RA Reviews (avaliações de compra verificadas): `4,8 / 5` (`1.716` avaliações).
+- **Últimos 12 meses (`01/11/2025–31/10/2026`):** Reputação **BOA `7.3/10`** | Reclamações: `1.031` | Respondidas: `99,9%` | Aguardando: `0` | Avaliadas: `523` | Solução: `81,6%` | Voltariam: `56%` | Nota consumidor: `5,8` | Tempo médio: `7 dias e 20 horas`.
+- **Geral (`30/11/2023–29/11/2026`):** Reputação **BOA `7.5/10`** | Reclamações: `4.706` | Respondidas: `99,3%` | Aguardando: `18` | Avaliadas: `2.368` | Solução: `83,7%` | Voltariam: `60,9%` | Nota consumidor: `6,04` | Tempo médio: `12 dias e 12 horas`.
+
+---
+
+## 6. Google Search Console (`sc-domain:emcasacomcecilia.com`) e Bing Webmaster Tools
+
+- **GSC `28 dias` (`Página contém max-titanium`, 21 URLs):** `43` cliques | `13.847` impressões | CTR `0,3%` | posição média `7,4`.
+  - Top páginas por cliques (`28d`): `/reviews/max-titanium-ou-probiotica` (`11` cliques, `1.383` imp, pos `4,9`), `/reviews/black-skull-ou-max-titanium` (`9` cliques, `950` imp, pos `3,9`), `/reviews/whey-max-titanium-qual-escolher` (`7` cliques, `2.787` imp, pos `6,0`), `/reviews/pre-treino-max-titanium-horus-ou-egide` (`5` cliques, `963` imp, pos `6,5`), `/reviews/max-titanium-ou-growth` (`4` cliques, `2.956` imp, pos `7,5`), `/reviews/max-titanium-ou-dux` (`2` cliques, `1.621` imp, pos `7,1`), `/reviews/max-titanium-ou-integralmedica` (`2` cliques, `591` imp, pos `8,1`), `/reviews/creatina-max-titanium-qual-pote` (`1` clique, `392` imp, pos `6,6`), `/reviews/max-titanium-reclame-aqui-nota-reputacao` (`1` clique, `38` imp, pos `7,8`), `/reviews/loja/max-titanium` (`1` clique, `4` imp, pos `6,8`), `/reviews/max-titanium-e-boa` (`0` cliques, `495` imp, pos `12,4`), `/cupons/max-titanium` (`0` cliques, `279` imp, pos `20,9`), `/reviews/cupom-max-titanium-primeira-compra` (`0` cliques, `277` imp, pos `11,4`), `/reviews/black-friday-max-titanium` (`0` cliques, `271` imp, pos `8,0`), `/reviews/max-titanium-e-confiavel` (`0` cliques, `215` imp, pos `8,6`), `/reviews/cupom-max-titanium-como-usar` (`0` cliques, `177` imp, pos `24,9`), `/reviews/hipercalorico-max-titanium-mass-17500` (`0` cliques, `170` imp, pos `7,3`), `/reviews/whey-dr-peanut-max-titanium` (`0` cliques, `142` imp, pos `7,3`), `/reviews/termogenico-max-titanium-qual-escolher` (`0` cliques, `85` imp, pos `6,2`), `/reviews/bcaa-max-titanium-qual-escolher` (`0` cliques, `31` imp, pos `10,9`), `/reviews/kit-max-titanium-quando-compensa` (`0` cliques, `20` imp, pos `6,9`).
+  - Páginas multi-loja adicionais sem `max-titanium` no slug (`28d`): `alternativas-a-growth-whey` (`1` clique, `291` imp, pos `6,6`), `melhor-whey-qual-escolher-por-objetivo` (`1` clique, `193` imp, pos `8,1`), `alternativas-a-creatina-da-growth` (`0` cliques, `26` imp, pos `7,0`), `glutamina-qual-escolher-black-skull-max-probiotica` (`0` cliques, `25` imp, pos `6,8`).
+- **Limitação do recorte com/sem marca (`28d` sobre `Página contém max-titanium`):** `Consulta contém max` = `2` cliques / `2.432` imp (pos `11,7`); `Consulta não contém max` = `1` clique / `290` imp (pos `6,8`). Como o GSC omite consultas anonimizadas (`40` dos `43` cliques e `11.125` das `13.847` impressões) ao aplicar filtro de consulta, o recorte não serve como sinal estatístico de parcela sem marca.
+- **Comparação `7 dias` (`22–28/11` vs `15–21/11` em `Página contém max-titanium`):** cliques `17` vs `8` (`+112,5%`), impressões `5.369` vs `3.121` (`+72,0%`), pos `6,6` vs `6,7`.
+- **Canibalização em `cupom max titanium` (`28d` e `7d`, sem filtro de página):**
+  - Busca exata `!cupom max titanium` (`28d`: `0` cliques, `245` imp, pos `34,8`): `/cupons/max-titanium` (`115` imp, pos `34,8`; `7d`: `6` imp, pos `31,7`), `/reviews/cupom-max-titanium-como-usar` (`73` imp, pos `47,8`; `7d`: `0` imp), `/reviews/cupom-max-titanium-primeira-compra` (`45` imp, pos `13,8`; `7d`: `11` imp, pos `18,5`), `/reviews/max-titanium-e-boa` (`15` imp, pos `34,7`), `/reviews/max-titanium-ou-integralmedica` (`10` imp, pos `22,3`), `/reviews/black-friday-max-titanium` (`6` imp, pos `76,2`).
+  - Busca ampla `*cupom max titanium` (`28d`: `0` cliques, `287` imp, pos `31,4`): `/cupons/max-titanium` (`116` imp, pos `34,6`; `7d`: `7` imp, pos `28,4`), `/reviews/cupom-max-titanium-primeira-compra` (`80` imp, pos `11,8`; `7d`: `32` imp, pos `11,8`), `/reviews/cupom-max-titanium-como-usar` (`78` imp, pos `45,4`; `7d`: `0` imp).
+- **Inspeção de URL (somente leitura):** `/cupons/max-titanium` (crawl `18/11`), `hipercalorico-max-titanium-mass-17500` (`20/11`), `termogenico-max-titanium-qual-escolher` (`20/11`), `kit-max-titanium-quando-compensa` (`29/11`) e `bcaa-max-titanium-qual-escolher` (`20/11`) todas indexadas (`O URL está no Google`), e conferidas em produção (`HTTP 200`) junto com `max-titanium-ou-probiotica` (`B1`).
+- **Bing Webmaster Tools (`30D`: `30/10–28/11`):** Search Performance registrou `max-titanium-ou-growth` (`1` clique, `1` imp, pos `9,0`) e `max-titanium-ou-integralmedica` (`0` cliques, `1` imp, pos `2,0`), além da keyword `max titanium e confiavel` (`1` clique, pos `8,0`). Em AI Performance (`Copilot`), `max-titanium-ou-probiotica` somou `17` citações em `30D` e `max-titanium-ou-growth` somou `11` citações em `30D`/`7D`.
+
+---
+
+## 7. Demanda externa (`30/11/2026` — Autocomplete, Google Trends, SERPs e Meta Ads)
+
+- **Google Autocomplete (`pt-BR`, `BR`):**
+  - Marca/cupom/confiança: `cupom max titanium influencer`, `cupom max titanium mercado livre`, `cupom max titanium primeira compra`, `max titanium é confiavel`, `laudo max titanium creatina`.
+  - Produtos em destaque e lacunas: `horus elite max titanium`, `horus elite 390g`, `horus elite tabela nutricional`, `horus elite 400mg cafeína`, `power protein bar max titanium`, `power protein bar 90g`, `power protein bar 41g`, `power protein bar tabela nutricional`, `multimax complex 90 caps`, `creatina max titanium 300g`, `creatina max titanium 500g`, `top whey 3w 1 8kg`.
+  - Duelos: `max titanium ou growth`, `max titanium ou integralmedica`, `max titanium ou dark lab`, `max titanium ou probiotica`, `max titanium ou dux`, `max titanium ou black skull`, `creatina max titanium ou dark lab`, `creatina max titanium ou soldiers`.
+- **Google Trends (`geo=BR`):**
+  - Grupo 1 (`90d` / `12m`, âncora `max titanium` média `55,9` / `73,3`): `top whey 3w` (`0,2` / `1,8`), `horus max titanium` (`0,15` / `1,0`), `power protein bar` (`0,01` / `0,2`), `multimax complex` (`0,1` / `~0`); em ascensão `12m`: `iso clear whey max titanium` (`+650%`), `top whey 3w max titanium 1 8kg` (`+130%`).
+  - Grupo 2 (`90d`, âncora `top whey 3w` média `8,1` nos últimos 15d): `mass titanium 17500` (`3,9`), `femini whey` (`1,9`), `horus elite` (`1,2`).
+  - Grupo 3 (`12m`, âncora `max titanium ou growth` média `7,0`): `max titanium ou integralmedica` (`0,4`), `max titanium ou dark lab` (`0,25`, com `whey protein dark lab` em aumento repentino), `max titanium ou soldiers` (`0,08`), `max titanium ou adaptogen` (`0`).
+- **Leituras únicas de SERP (`hl=pt-BR&gl=BR`, registro pontual e não sinal isolado):** AI Overview ativa nas 6 consultas verificadas; registro pontual mostrou `whey-max-titanium-qual-escolher` na 1ª página de `whey max titanium qual o melhor`, `max-titanium-e-boa` na 2ª página de `creatina max titanium é boa`, `cupom-max-titanium-primeira-compra` na 2ª página de `cupom max titanium`, e ausência de guias editoriais concorrentes no Top 5 de `horus elite max titanium` e `power protein bar max titanium é boa` (dominados por PDP da loja e marketplaces).
+- **Meta Ads Library (`maxtitaniumsuplementos`, `30/11/2026`):** `~56` anúncios ativos em `Max November` / `Max Week` (zero criativos nomeando `Cyber Monday`), com foco em `Creatina 500g` e lançamento `Creatina 1kg` (`19` anúncios), `Whey Pro 2kg` (`13` anúncios), `Top Whey 3W + Sabor`, `Whey Blend`, `Fruit Juice Protein`, `Hórus 7Belo`, `Power Protein Crispy` (parceria) e `2Hot`. Observados `1` criativo próprio com código genérico da loja e anúncios de parceria com códigos individuais de atletas/criadores (todos omitidos deste registro e das capturas).

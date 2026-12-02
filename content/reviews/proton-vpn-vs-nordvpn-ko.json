@@ -19,7 +19,7 @@
   "metaDescription": "Proton VPN과 NordVPN 비교: 무료 플랜, 선결제 총액, 연 갱신, 관할권, 30일 환불을 가입 전에 확인하세요.",
   "publishedAt": "2026년 11월 27일",
   "publishedAtISO": "2026-11-27",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-01",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -31,7 +31,7 @@
     {
       "heading": "빠른 답",
       "paragraphs": [
-        "Proton VPN은 무료로 먼저 써 보고 싶거나 VPN 전용 플랜을 가장 싸게 쓰려는 분께 맞습니다. 저희 링크로 2년이 $59.76으로, NordVPN 27개월 $80.73보다 낮고 갱신도 더 쌉니다. NordVPN은 3개월 추가와 백신·클라우드가 든 플랜이 강점입니다."
+        "Proton VPN은 무료로 먼저 써 보고 싶거나 VPN 전용 플랜의 첫 결제액을 줄이려는 분께 맞습니다. 저희 링크로 2년이 $71.76으로, NordVPN의 $80.73보다 $8.97 낮습니다. NordVPN은 27개월을 적용하며 월 가격은 같은 $2.99이고, 갱신 때는 Proton이 더 적게 냅니다. NordVPN은 3개월 추가와 백신·클라우드가 든 플랜이 강점입니다."
       ]
     },
     {
@@ -46,10 +46,10 @@
       "heading": "선결제 가격, 적용 개월 수, 갱신",
       "paragraphs": [
         "두 페이지의 “월” 가격에는 두 가지가 가려져 있습니다. 결제는 전체 기간 분을 한 번에 하고, 이후 플랜은 매년 갱신됩니다. 그래서 표에는 총 결제액, 적용 개월 수, 갱신가를 담았습니다. “실질 월 가격” 열은 저희가 총액을 적용 개월 수로 나눈 계산입니다. 비교 대상은 Proton의 VPN Plus와 VPN만 있는 NordVPN의 Basic입니다.",
-        "모두 블랙프라이데이 가격이며 NordVPN은 이를 “도입 가격”이라 부릅니다. Proton은 월 $9.99 플랜을 기준으로 할인율을 계산합니다. NordVPN의 달러 금액은 블랙프라이데이 중 미국 페이지를 확인한 보도에서 가져온 것으로(보도에 따르면 12월 9일까지), 세금 별도입니다. 한 보도는 Basic을 월 $3.49로 적었는데, 이는 세일 전 정가입니다. 결제 시 본인 통화의 총액을 확인하세요."
+        "NordVPN은 1년·2년 금액을 “도입 가격”이라 부릅니다. Proton은 월 $9.99 플랜을 기준으로 할인율을 계산합니다. NordVPN의 달러 금액은 블랙프라이데이 중 미국 페이지를 확인한 보도에서 가져온 것으로(보도에 따르면 12월 9일까지), 세금 별도입니다. 한 보도는 Basic을 월 $3.49로 적었는데, 이는 세일 전 정가입니다. 결제 시 본인 통화의 총액을 확인하세요."
       ],
       "comparisonTable": {
-        "caption": "VPN Plus(Proton)와 Basic(NordVPN). Proton은 2026년 11월 27일에 확인한 달러 가격 페이지, NordVPN은 미국 페이지를 다룬 보도 기준입니다. 결제 시 통화와 총액을 확인하세요.",
+        "caption": "VPN Plus(Proton)와 Basic(NordVPN). Proton은 2026년 12월 1일에 확인한 달러 가격 페이지, NordVPN은 미국 페이지를 다룬 보도 기준입니다. 결제 시 통화와 총액을 확인하세요.",
         "headers": [
           "플랜",
           "선결제 총액",
@@ -66,17 +66,17 @@
             "매월 $9.99"
           ],
           [
-            "Proton VPN Plus, 1년",
-            "$35.88",
+            "Proton VPN Plus, 1년(저희 링크)",
+            "$47.88",
             "12",
-            "$2.99",
+            "$3.99",
             "$83.88"
           ],
           [
             "Proton VPN Plus, 2년(저희 링크)",
-            "$59.76",
+            "$71.76",
             "24",
-            "$2.49",
+            "$2.99",
             "$83.88"
           ],
           [
@@ -96,18 +96,18 @@
         ]
       },
       "postParagraphs": [
-        "2년 플랜에서 NordVPN Basic은 저희 링크의 Proton보다 $20.97 더 내지만 3개월을 더 적용합니다. 이 추가 개월은 실질적인 장점이고 월 가격 열에 반영되어 있습니다. 그래도 저희 링크로는 VPN Plus가 월 기준으로 더 쌉니다($2.49 대 $2.99). NordVPN 1년 플랜은 월 $4.99에 3개월 추가를 내세우지만 총액을 확인하지 못해 표에서 뺐습니다.",
+        "2년 플랜에서 NordVPN Basic은 저희 링크의 Proton보다 $8.97 더 내지만 3개월을 더 적용합니다. 이 추가 개월은 실질적인 장점이고 월 가격 열에 반영되어 있습니다. 저희 링크로 2년 VPN Plus는 월 $2.99로 NordVPN과 같은 금액이지만, NordVPN은 27개월에 걸쳐 그 금액이 됩니다. NordVPN 1년 플랜은 월 $4.99에 3개월 추가를 내세우지만 총액을 확인하지 못해 표에서 뺐습니다.",
         "갱신가가 더 크게 작용합니다. 첫 기간이 끝나면 Proton은 12개월 $83.88(월 $6.99 상당), NordVPN은 12개월 $139.08(월 $11.59)을 안내합니다. 안내 가격 기준으로 연 $55.20 차이입니다. 그때까지 가격이 바뀔 수 있으며 두 페이지 모두 이미 갱신가를 공개하고 있습니다.",
-        "표의 $59.76은 저희 버튼이 여는 Proton 파트너 페이지의 가격입니다. 공개 가격 페이지의 같은 2년 플랜 $83.76보다 $24.00 저렴하고, 안내된 갱신가는 연 $83.88로 같습니다. 공개 가격 페이지의 가격으로 비교하면 NordVPN 2년($80.73)이 더 싸지만, Proton 1년($35.88)은 여전히 표에서 가장 낮은 총액입니다. 캠페인 혜택은 [Proton 블랙프라이데이](/ko/reviews/proton-black-friday-ko)에서 더 볼 수 있습니다."
+        "표의 $71.76은 저희 버튼이 여는 Proton 파트너 페이지의 가격입니다. 공개 가격 페이지의 같은 2년 플랜 $83.76보다 $12.00 저렴하고, 안내된 갱신가는 연 $83.88로 같습니다. 공개 가격 페이지의 가격으로 비교하면 NordVPN 2년($80.73)이 더 싸지만, Proton 1년($53.88)은 여전히 가장 낮은 총액입니다. Proton의 블랙프라이데이 캠페인은 끝났습니다. 기록은 [Proton 블랙프라이데이](/ko/reviews/proton-black-friday-ko)에서 볼 수 있습니다."
       ],
       "image": {
         "src": "/images/reviews/proton/proton-vpn-ou-nordvpn-precos-usd.webp",
-        "alt": "Proton VPN 파트너 혜택 페이지의 2년 VPN Plus 카드: 월 $2.49, 첫 24개월 $59.76, 이후 12개월마다 $83.88로 갱신.",
-        "caption": "Proton 파트너 페이지(저희 버튼이 여는 페이지)의 2년 VPN Plus, 2026년 11월 27일: 총액은 24개월분이며 갱신부터는 연 단위가 됩니다."
+        "alt": "블랙프라이데이 때 찍은 Proton 파트너 페이지 캡처: 2년 VPN Plus와 안내된 연 단위 갱신.",
+        "caption": "종료된 캠페인의 캡처입니다. 현재 금액은 표에 있습니다."
       },
       "links": [
         {
-          "label": "VPN Plus 보기",
+          "label": "링크로 최대 80% 할인 받기",
           "href": "https://go.getproton.me/SH39K",
           "sponsored": true
         }
@@ -206,7 +206,7 @@
       "emphasis": "월 가격이 아니라 총 결제액, 적용 개월 수, 갱신가를 보세요. NordVPN은 3개월을 더 주고, Proton은 갱신가가 연 $55.20 낮습니다.",
       "links": [
         {
-          "label": "VPN Plus 보기",
+          "label": "링크로 최대 80% 할인 받기",
           "href": "https://go.getproton.me/SH39K",
           "sponsored": true
         }
@@ -215,7 +215,7 @@
     {
       "heading": "자주 묻는 질문",
       "bullets": [
-        "2년 기준으로 더 싼 쪽은 Proton VPN과 NordVPN 중 어디인가요? 저희 링크로는 Proton 2년 플랜이 총액도 월 가격도 낮고, NordVPN은 3개월을 더 적용합니다. 갱신가도 Proton이 더 낮게 안내됩니다. 숫자는 가격 표에 있습니다.",
+        "2년 기준으로 더 싼 쪽은 Proton VPN과 NordVPN 중 어디인가요? 저희 링크로는 Proton 2년 플랜이 총액이 더 낮고, 월 가격은 둘 다 $2.99이며 NordVPN은 3개월을 더 적용합니다. 갱신가도 Proton이 더 낮게 안내됩니다. 숫자는 가격 표에 있습니다.",
         "NordVPN에도 Proton VPN 같은 무료 플랜이 있나요? 아니요. 7일 체험은 일부 국가에서만, 안드로이드는 Google Play 3일이며, Proton은 카드 없이 쓰는 무료 플랜이 있습니다.",
         "둘 중 포트 포워딩이 있는 쪽은요? Proton은 모든 유료 플랜의 Windows·macOS·Linux 앱에 포함하고, NordVPN은 Dedicated Server 추가 상품에서만 됩니다.",
         "Proton VPN 할인을 받으려면 쿠폰이 필요한가요? 아니요. Proton은 코드를 쓰지 않고 할인이 가격에 이미 반영되며, 저희 링크는 Proton 페이지의 파트너 혜택을 엽니다. 규칙은 [저희 사이트의 Proton 페이지](/ko/coupons/proton)에 있습니다.",
@@ -227,7 +227,7 @@
   "cons": [],
   "cta": {
     "text": "VPN Plus를 2년 쓰려면 저희 링크가 Proton의 파트너 혜택을 열며, 24개월 분을 선결제합니다. 이후 안내된 갱신은 연 단위이고 당시 유효한 가격이 적용됩니다. 결제 시 통화와 총액을 확인하세요.",
-    "label": "링크로 VPN Plus 보기",
+    "label": "링크로 최대 80% 할인 받기",
     "url": "https://go.getproton.me/SH39K",
     "sponsored": true
   },
@@ -235,13 +235,16 @@
   "editorialNote": "두 회사의 플랜 및 도움말 페이지를 바탕으로 작성했으며 속도 테스트는 하지 않았습니다. Proton 링크는 제휴 링크이며 수수료를 받을 수 있습니다.",
   "relatedArticles": [
     {
+      "slug": "proton-vpn-or-mullvad-ko"
+    },
+    {
       "slug": "proton-vpn-worth-it-ko"
     },
     {
-      "slug": "proton-vpn-trust-ko"
+      "slug": "proton-unlimited-worth-it-ko"
     },
     {
-      "slug": "proton-vpn-refund-ko"
+      "slug": "proton-vpn-trust-ko"
     },
     {
       "slug": "proton-black-friday-ko"

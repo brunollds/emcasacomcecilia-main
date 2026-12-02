@@ -286,6 +286,9 @@
   "editorialNote": "我们为了替代并备用不稳定的光纤而办理了 Starlink。本指南的价格和硬件条件取自官方公开的订购页面。我们参加 Starlink 推荐计划，如果你通过我们的链接订购并符合规则，我们可能获得奖励。",
   "relatedArticles": [
     {
+      "slug": "starlink-mini-x-home-test-zh-hans"
+    },
+    {
       "slug": "starlink-cancel-zh-hans"
     },
     {

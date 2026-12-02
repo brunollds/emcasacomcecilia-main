@@ -177,8 +177,8 @@
       "heading": "Cupons e Pix",
       "paragraphs": [
         "**Black Skull:** o [cupom Black Skull](/cupons/black-skull) CECILIA10 dá 10% em todo o site, soma com as promoções da loja e vale em todas as formas de pagamento. Digite CECILIA10 no campo \"Cupom de Desconto\" da sacola do site oficial e clique em Adicionar; a linha \"Descontos\" mostra o abatido. Vale também no app Black Skull USA e não vale no Mercado Livre. Na página, a Black Skull não mostra desconto no Pix.",
-        "**Max Titanium:** o MAX10EMCASACOMCECILIA dá até 10%, e o percentual varia por produto: nem todo item recebe 10%. Soma com as promoções do site. O site anuncia PIX e boleto com até 5% OFF; na 7Belo, o Pix sai a R$ 64,18 contra R$ 66,17 no cartão. O cupom vale em todas as formas de pagamento, Pix inclusive. Se o desconto do Pix também se mantém junto com o cupom, confira no carrinho. As regras estão na [página do cupom Max Titanium](/cupons/max-titanium).",
-        "**Probiótica:** o PRO10EMCASACOMCECILIA dá até 10%, com o percentual variando por produto, soma com as promoções do site e vale em todas as formas de pagamento. Na página, a Pura 300 g sai R$ 56,90 no Pix (5% de desconto) contra R$ 59,90 no cartão."
+        "**Max Titanium:** o MAX10EMCASACOMCECILIA dá até 10% OFF. Soma com as promoções do site. O site anuncia PIX e boleto com até 5% OFF; na 7Belo, o Pix sai a R$ 64,18 contra R$ 66,17 no cartão. O cupom vale em todas as formas de pagamento, Pix inclusive. Se o desconto do Pix também se mantém junto com o cupom, confira no carrinho. As regras estão na [página do cupom Max Titanium](/cupons/max-titanium).",
+        "**Probiótica:** o PRO10EMCASACOMCECILIA dá até 10% OFF, soma com as promoções do site e vale em todas as formas de pagamento. Na página, a Pura 300 g sai R$ 56,90 no Pix (5% de desconto) contra R$ 59,90 no cartão."
       ]
     },
     {
@@ -245,6 +245,12 @@
     },
     {
       "slug": "cupom-black-skull-como-usar"
+    },
+    {
+      "slug": "glutamina-qual-escolher-black-skull-max-probiotica"
+    },
+    {
+      "slug": "barra-de-proteina-qual-escolher"
     }
   ]
 }

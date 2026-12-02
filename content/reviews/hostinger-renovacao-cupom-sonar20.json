@@ -34,7 +34,7 @@
   "metaDescription": "O cupom SONAR20 dá 20% OFF num plano novo da Hostinger; a renovação sai pelo preço da tabela. Veja quanto custa renovar cada plano e o reembolso.",
   "publishedAt": "5 de novembro de 2026",
   "publishedAtISO": "2026-11-05",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-capa-v2.webp",
@@ -83,10 +83,10 @@
     {
       "heading": "Quanto custa renovar cada plano",
       "paragraphs": [
-        "O preço de entrada vale só no primeiro período; depois, a conta que fica é a da renovação. O valor baixo da vitrine cobre o prazo contratado, 48 meses na hospedagem e 24 no VPS. No fim dele, a Hostinger renova pelo mesmo prazo, pelo preço da última coluna."
+        "O preço de entrada vale só no primeiro período; depois, a conta que fica é a da renovação. O valor baixo da vitrine cobre o prazo contratado, 48 meses na hospedagem e 24 no VPS. O card da página de planos fala em renovação \"pelo mesmo período\", mas o carrinho mostra quantos meses serão cobrados de fato em cada plano — e, quando os dois divergem, vale o que o carrinho mostra."
       ],
       "comparisonTable": {
-        "caption": "Preços da Hostinger em 04/11, em reais, sem cupom.",
+        "caption": "Preços da Hostinger Brasil em 29/11/2026, em reais, sem cupom.",
         "headers": [
           "Plano",
           "Primeiro período (por mês)",
@@ -154,13 +154,13 @@
         ]
       },
       "postParagraphs": [
-        "Conta nossa, pelos preços da tabela: renovar o Premium por mais 48 meses custa R$ 1.871,52, quase quatro vezes o que se pagou no primeiro período.",
-        "Compare o custo total do primeiro período com o da renovação para o prazo que pretende manter, além dos recursos de que precisa. No exemplo da tabela, a renovação muda bastante o orçamento. A página oferece o total em até 12 parcelas na compra; na renovação, confira as formas de pagamento no resumo antes de contar com parcelamento."
+        "No carrinho conferido no fim de novembro, o Single de 48 meses trouxe a linha \"Renova após 48 meses por R$ 23,99/mês a cada 12 meses. Cancele quando quiser.\", e o Premium de 48 meses mostrou \"Renova após 48 meses por R$ 38,99/mês a cada 12 meses. Cancele quando quiser.\". Já o VPS KVM 2 de 24 meses exibiu renovação a cada 24 meses (por R$ 77,99/mês), e no site global o Unlimited de 48 meses renovou por 48 meses. Como o anual da Hostinger não é uma multiplicação fixa da mensalidade de outro prazo, confira sempre o ciclo e o valor que o seu carrinho mostra.",
+        "Compare o total do primeiro período com a mensalidade e o ciclo da renovação para o tempo que pretende manter o projeto, além dos recursos de que precisa. A página brasileira oferece o total em até 12 parcelas na compra; na renovação, confira as formas de pagamento no resumo antes de contar com parcelamento."
       ],
       "image": {
-        "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-pt.webp",
-        "alt": "Gráfico de barras com o preço por mês dos planos da Hostinger no primeiro período e na renovação: Single, Premium, Unlimited e Cloud Startup na hospedagem, e KVM 1, 2, 4 e 8 no VPS; em todos, a renovação é mais cara",
-        "caption": "Cada plano em duas barras: o preço por mês no primeiro período e na renovação. Quadro do Em Casa com Cecília, pelos preços da página da Hostinger.",
+        "src": "/images/reviews/hostinger/hostinger-renovacao-cupom-sonar20-barras-pt-v2.webp",
+        "alt": "Gráfico de barras com o preço por mês dos planos da Hostinger Brasil no primeiro período e na renovação: Single, Premium, Unlimited e Cloud Startup na hospedagem, e KVM 1, 2, 4 e 8 no VPS; aviso na base manda conferir no carrinho quantos meses serão cobrados por ciclo",
+        "caption": "Cada plano em duas barras: o preço mensal no primeiro período e na renovação, sem cupom, na página brasileira da Hostinger. Quadro do Em Casa com Cecília.",
         "objectFit": "contain",
         "aspectRatio": 1
       }
@@ -197,16 +197,16 @@
     {
       "heading": "Como desligar a renovação automática",
       "paragraphs": [
-        "A renovação automática se desliga serviço por serviço, e o plano segue no ar até o vencimento. O caminho:"
+        "A renovação automática se desliga serviço por serviço, e o plano segue no ar até o vencimento. A ajuda da Hostinger, em inglês, descreve este caminho:"
       ],
       "bullets": [
-        "No painel da Hostinger, abra o perfil e entre em Faturamento.",
-        "Abra Assinaturas.",
-        "Ache o serviço e desligue a chave ao lado dele.",
-        "Leia a página de avisos que a Hostinger abre para aquele produto e confirme. Para religar, é só clicar de novo na chave."
+        "No painel da Hostinger, abra o perfil e entre em Faturamento (Billing).",
+        "Abra Assinaturas (Subscriptions).",
+        "Localize o serviço e clique em Gerenciar (Manage).",
+        "No fim dos detalhes da assinatura, clique em Cancelar assinatura (Cancel subscription), leia os avisos e confirme."
       ],
       "postParagraphs": [
-        "Desligar não muda o estado do serviço: ele fica ativo até o vencimento e não é cobrado de novo. O que já foi cobrado não volta por esse caminho; o reembolso tem regra própria, no capítulo seguinte. No plano mensal com fatura pendente, a fatura é cancelada e a assinatura vence no fim do ciclo. Com fatura paga em parte, com créditos aplicados ou com ciclo de um ano ou mais, pode ser preciso falar com o suporte, pelo assistente de IA da Hostinger.",
+        "Desligar não muda o estado do serviço: ele fica ativo até o vencimento e não é cobrado de novo. O que já foi cobrado não volta por esse caminho; o reembolso tem regra própria, no capítulo seguinte. No plano mensal com fatura pendente, a fatura é cancelada e a assinatura vence no fim do ciclo. Com fatura paga em parte, com créditos aplicados ou com ciclo de um ano ou mais, pode ser preciso falar com o suporte, pelo assistente de IA da Hostinger. Atenção ao idioma do tutorial oficial: na nossa conferência de 29/11/2026, a página de ajuda em português da Hostinger seguia sem atualização havia sete meses e ainda mostrava o caminho antigo (Faturas → Serviços → botão de três pontinhos → Configurações de Renovação).",
         "Para trocar o prazo do plano na renovação, a renovação automática precisa estar ligada. Se o plano vencer, os sites podem sair do ar, como avisa o cartão do serviço. Escolha entre manter a cobrança automática ou renovar manualmente, considerando o preço e a data; se desligar a chave e quiser continuar, programe a renovação antes do vencimento."
       ]
     },
@@ -260,7 +260,7 @@
       "bullets": [
         "Qual é o cupom da Hostinger? O cupom da Hostinger é o SONAR20, com 20% OFF no primeiro período de uma compra nova elegível: digite o código no campo \"Tem um cupom de desconto?\" do carrinho e confira a linha \"Cupom aplicado\" antes de pagar. A renovação sai pelo preço de tabela, sem desconto.",
         "O cupom da Hostinger vale na renovação? Não: o SONAR20 dá 20% numa compra nova, e a renovação sai pelo preço da tabela. O capítulo do SONAR20 explica onde o código entra.",
-        "Como cancelar a renovação automática da Hostinger? Em Faturamento, Assinaturas, desligue a chave do serviço; ele segue ativo até o vencimento. O passo a passo está no capítulo de como desligar.",
+        "Como cancelar a renovação automática da Hostinger? Pela central de ajuda em inglês da Hostinger, abra Faturamento, depois Assinaturas, entre em Gerenciar no serviço e clique em Cancelar assinatura; o plano segue ativo até o vencimento. O passo a passo está no capítulo de como desligar.",
         "A Hostinger reembolsa a renovação? Sim, em até 30 dias da cobrança, na hospedagem e no VPS KVM elegíveis; a renovação de domínio não tem reembolso. As exceções estão no capítulo do reembolso.",
         "Quando a Hostinger cobra a renovação automática? No plano anual, 14 dias antes do vencimento; no mensal, no dia do vencimento. O domínio tem prazo próprio, no capítulo de quando a Hostinger cobra.",
         "O que acontece se o plano da Hostinger vencer? Os sites saem do ar, como avisa o cartão do plano. Para não chegar a isso, renove antes do vencimento ou deixe a renovação automática ligada."

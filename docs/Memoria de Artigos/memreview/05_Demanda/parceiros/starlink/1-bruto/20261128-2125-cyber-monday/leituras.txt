@@ -1,0 +1,115 @@
+# Leituras brutas — Reforço internacional Starlink (Black Friday -> Cyber Monday, 28/11/2026)
+
+Data/hora das leituras: 2026-11-28 20:30–21:11 BRT (America/Sao_Paulo, UTC-3)
+Regra cumprida: nenhum link de indicação (`?referral=...`) foi aberto; todas as simulações de tela de pedido usaram apenas endereços públicos de referência, sem login, sem dados pessoais e sem submissão de compra.
+
+================================================================================
+1. REGULAMENTO OFICIAL E BANNERS POR PAÍS EM STARLINK.COM (28/11/2026)
+================================================================================
+
+### 1.1 Artigo oficial da Central de Ajuda (`be9ce4fe-c3c1-d256-2d5f-52f2ab20ed15`)
+- URLs lidas:
+  - PT-BR: `https://www.starlink.com/br/support/article/be9ce4fe-c3c1-d256-2d5f-52f2ab20ed15`
+  - EN-US: `https://www.starlink.com/us/support/article/be9ce4fe-c3c1-d256-2d5f-52f2ab20ed15`
+- Trechos literais (PT-BR):
+  - Título: `"Promoção de Serviços Residenciais na Black Friday"`
+  - Desconto e duração: `"Novos clientes que se cadastrarem em um plano Residencial ganham 50 % de desconto na mensalidade pelos primeiros 6 meses. O desconto se aplica apenas ao serviço."`
+  - Janela exata: `"A promoção vai de 27/11/2026 às 05:00 UTC (21:00 PT em 26/11) até 01/12/2026 às 08:00 UTC (00:00 PT em 01/12)."` (equivalente a 05:00 de Brasília de 01/12/2026).
+  - Elegibilidade: `"Não. A promoção Black Friday é apenas para novos clientes. Clientes existentes não podem contratar, adicionar a promoção à sua conta ou obter correspondência de preço."`
+  - Planos e canais: `"Os planos elegíveis são o Residencial 100 Mbps, Residencial 200 Mbps, Residencial Max e suas respectivas opções de locação. Compras de um revendedor ou loja também são elegíveis."`
+  - Países participantes: `"A promoção está disponível nos Estados Unidos (exceto o Alasca), Canadá, Austrália, Nova Zelândia, Reino Unido, Alemanha, Brasil, França, Itália, Espanha, México e Chile. Não está disponível no Japão."`
+  - Pós-6 meses (EN): `"Your discount lasts for the first 6 months of service. After that, your service is billed at the standard price for your plan... You will lose the promotional price if you change to a non-Residential plan, pause your service, or cancel."`
+
+### 1.2 Banners nas homes residenciais (`starlink.com/<pais>`, 28/11/2026)
+- `BR` (`/br`): `"PARA A BLACK FRIDAY / 50% de desconto no serviço Residencial / Em áreas selecionadas. / A OFERTA TERMINA EM 30 DE NOVEMBRO"`
+- `US` (`/us`): `"FOR BLACK FRIDAY / 50% off Residential service / In select areas. / OFFER ENDS NOVEMBER 30"`
+- `GB` (`/gb`): `"For Black Friday / 50% off Residential service / In select areas. / Offer ends 30 November"`
+- `ES` (`/es`): `"Para el Black Friday / 50% de descuento en el servicio Residential / En zonas seleccionadas. / La oferta finaliza el 30 de noviembre"`
+- `FR` (`/fr`): `"Pour le Black Friday / 50% de réduction sur le service Résidentiel / Dans des zones sélectionnées. / L'offre se termine le 30 novembre"`
+- `DE` (`/de`): `"Zum Black Friday / 50% Rabatt auf Privathaushalt Service / In ausgewählten Gebieten. / Angebot endet am 30. November"`
+- `IT` (`/it`): `"Per il Black Friday / 50% di sconto su servizio Residenziale / In aree selezionate. / L'offerta termina il 30 novembre"`
+- `MX` (`/mx`): `"Para el Black Friday / 50% de descuento en el servicio Residencial / En áreas seleccionadas. / La oferta finaliza el 30 de noviembre"`
+- `JP` (`/jp`, campanha local própria): `"高速で手頃な価格のインターネット / Starlinkのサービスプランとキット本体が50%オフ。オファーは11月30日まで。"` (50% no plano e no kit até 30/11, sem rótulo Black Friday/Cyber Monday)
+- `KR` (`/kr`, campanha local própria): `"빠르고 저렴한 인터넷 / Starlink 서비스 플랜과 하드웨어 50% 할인. 오퍼는 11월 30일에 종료됩니다."` (50% no plano e no hardware até 30/11, sem rótulo Black Friday/Cyber Monday)
+
+================================================================================
+2. TELAS DE PEDIDO AO VIVO POR ENDEREÇO PÚBLICO (`starlink.com/order`, 28/11)
+================================================================================
+
+1. **Brasil — Endereço A (`GO-118, km 163 - Alto Paraíso de Goiás, GO, 73770-000`)**:
+   - Cabeçalho da oferta: `"50% de desconto em planos Residenciais. Oferta disponível apenas da Black Friday até a Cyber Monday. Desconto disponível nos primeiros seis meses."`
+   - Planos exibidos: `Max` e `100 Mbps`.
+   - `Residencial Max`: `R$ 124,50/mês` (primeiros 6 meses; base cheia de referência `R$ 249,00/mês`) | Equipamento: `R$ 49` (`Prazo de 12 meses obrigatório. 30 DIAS PARA DEVOLVER. Taxa de rescisão antecipada de até R$ 1,099.`, `Instalação profissional incluída`) | `Mini Roteador` opcional: `R$ 290` | `Total a pagar hoje`: `R$ 49`.
+     - Somas verificadas: Kit + 1º mês = `R$ 173,50`; Kit + 2 primeiros ciclos = `R$ 298,00` (antes de eventuais taxas e antes do crédito de `R$ 200` após 2 ciclos); 12 meses (`R$ 49 + 6×124,50 + 6×249,00`) = `R$ 2.290,00` sem indicação (`R$ 2.090,00` considerando os `R$ 200` de crédito).
+   - `Residencial 100 Mbps`: `R$ 94,50/mês` (primeiros 6 meses; base cheia de referência `R$ 189,00/mês`) | Equipamento: `Mini X R$ 299` (sem cláusula de 12 meses no bloco do equipamento) | `Total a pagar hoje`: `R$ 299`.
+     - Somas verificadas: Kit + 1º mês = `R$ 393,50`; Kit + 2 primeiros ciclos = `R$ 488,00`; 12 meses (`R$ 299 + 6×94,50 + 6×189,00`) = `R$ 2.000,00` sem indicação (`R$ 1.800,00` com os `R$ 200`).
+
+2. **Brasil — Endereço B (`Av. Paulista, 1578 - Bela Vista, São Paulo - SP, 01310-200`)**:
+   - Cabeçalho igual (`50%` nos primeiros 6 meses, `"da Black Friday até a Cyber Monday"` — em 23/11 estava em pré-venda sem desconto).
+   - `Residencial Max`: `R$ 136,95/mês` (base cheia `R$ 273,90/mês`) | Equipamento `R$ 49` (contrato 12 meses, multa até `R$ 1.099`, instalação incluída) | `Total a pagar hoje`: `R$ 49` (`12 meses`: `R$ 2.514,10` sem indicação; `R$ 2.314,10` com `R$ 200`).
+   - `Residencial 100 Mbps`: `R$ 103,95/mês` (base cheia `R$ 207,90/mês`) | `Mini X R$ 299`.
+
+3. **EUA (`201 N Carson St, Carson City, NV 89701, USA`)**:
+   - Cabeçalho: `"50% off Residential service plans. Offer available Black Friday through Cyber Monday only. Discount available for the first six months."`
+   - `Residential 100 Mbps`: `$27.50/mo` (primeiros 6 meses; base `$55/mo`), instalação prof. opcional `$99`.
+   - `Residential 200 Mbps`: `$42.50/mo` (base `$85/mo`), instalação prof. `$0`.
+   - `Residential Max`: `$65/mo` (base `$130/mo`), instalação prof. `$0`, `Router Mini` opcional `$0`.
+   - Hardware: Kit em aluguel (`$0` inicial, `$0/mo`, devolução ao cancelar); `Total Due Today`: `$21.52` (envio/impostos).
+
+4. **Reino Unido (`203 High St, Exeter EX4 3EB, UK`)**:
+   - Cabeçalho: `"50% off Residential service plans. Offer available Black Friday through Cyber Monday only. Discount available for the first six months. No contracts."`
+   - `100 Mbps`: `£20/mo` (base `£40/mo`, instalação opcional `£74`) | `200 Mbps`: `£30/mo` (base `£60/mo`) | `Max`: `£40/mo` (base `£80/mo`, instalação `£0`, `Router Mini` opcional `£0`).
+   - Kit em aluguel: `£0` inicial e `£0/mo`; `Total Due Today`: `£19`.
+
+5. **Espanha (`Torico Plaza, 44001 Teruel, Spain`)**:
+   - Cabeçalho: `"50% de descuento en los planes Residencial. Oferta disponible solo del Black Friday al Cyber Monday. Descuento disponible durante los primeros seis meses."`
+   - `100 Mbps`: `17,50 €/mes` (base `35 €`, instalação opcional `172 €`) | `200 Mbps`: `22,50 €/mes` (base `45 €`) | `Máx.`: `32,50 €/mes` (base `65 €`, instalação `0 €`, `Router Mini` opcional `0 €`).
+   - Kit em aluguel: `0 €` inicial e `0 €/mes`; `Total a pagar hoy`: `19 €`.
+
+6. **França (`Pl. Bonnyaud, 23000 Guéret, France`)**:
+   - Cabeçalho: `"50 % de réduction sur les forfaits Résidentiel. Offre disponible uniquement du Black Friday au Cyber Monday. Réduction disponible pendant les six premiers mois."`
+   - `100 Mbit/s`: `17,50 €/mois` (base `35 €`, instalação opcional `172 €`) | `200 Mbit/s`: `22,50 €/mois` (base `45 €`) | `Max`: `32,50 €/mois` (base `65 €`, instalação `0 €`, `Routeur Mini` optionnel `0 €`).
+   - Kit em aluguel: `0 €` inicial e `0 €/mois`; `Total à payer aujourd'hui`: `19 €`.
+
+7. **Viagem / Roam (`starlink.com/br/roam` e `starlink.com/us/roam`, 28/11)**:
+   - Brasil (`/br/roam`): `Viagem - 100 GB` `R$ 339/mês`, `Viagem - Ilimitado` `R$ 619/mês`, `Mini X` `R$ 299` (sem desconto Black Friday/Cyber Monday na mensalidade).
+   - EUA (`/us/roam`): `Roam - 100GB` `$55/mo`, `Roam - 300GB` `$80/mo`, `Roam - Unlimited` `$175/mo`; hardware em promoção: `"Starlink Mini for $99 (typically $249) or $8.25/mo for 12 months."`
+
+================================================================================
+3. SEARCH CONSOLE GLOBAL E BING + RECONCILIAÇÃO EXATA POR IDIOMA (28/11/2026)
+================================================================================
+
+- **Search Console (`sc-domain:emcasacomcecilia.com`, Web, `&page=*starlink`, Todos os países, 28d `30/10`–`26/11/2026`)**:
+  - Cartão superior e soma exata das `105` URLs na aba `Páginas`: **`183` cliques | `11.785` impressões | CTR `1,6%` | posição média `7,4`** (100% concentrados entre `20/11` e `26/11`, atingindo `50` cliques e `4.277` impressões só em `26/11`).
+  - **Soma exata reconciliada por idioma (`105` URLs = `183` cliques / `11.785` impressões, `0` divergência; a soma manual preliminar de `11.822` tinha erro aritmético nos subtotais de `pt`/`it`)**:
+  - `pt`: `11` URLs | `61` cliques | `4557` impressões
+  - `it`: `10` URLs | `38` cliques | `1721` impressões
+  - `ja`: `10` URLs | `31` cliques | `505` impressões
+  - `ko`: `10` URLs | `29` cliques | `310` impressões
+  - `es`: `10` URLs | `6` cliques | `1131` impressões
+  - `zh-hant`: `9` URLs | `5` cliques | `118` impressões
+  - `en`: `10` URLs | `4` cliques | `1830` impressões
+  - `de`: `10` URLs | `4` cliques | `1009` impressões
+  - `fr`: `9` URLs | `2` cliques | `372` impressões
+  - `zh-hans`: `9` URLs | `2` cliques | `147` impressões
+  - `ar`: `7` URLs | `1` cliques | `85` impressões
+  - Nota metodológica: comparações de CTR entre idiomas misturam posições médias, consultas e mercados distintos; a atualização da `SL2` fundamenta-se na correção factual da oferta vigente (`50%` por `6 meses`), sem atribuir diferença de CTR ao título.
+  - **Marca vs. sem marca sobre `&page=*starlink` (`618` consultas visíveis = `40` cliques / `3.215` imp.; `8.570` impressões omitidas = `72,72%`)**:
+    - `&query=*starlink`: `31` cliques | `2.958` impressões (`503` linhas).
+    - `&query=-starlink`: `9` cliques | `257` impressões (`115` linhas — majoritariamente grafias em outros alfabetos como `スターリンク` e `스타링크` + `star link`, além de consultas sem marca como `y los costos?` `1`/`1` pos. `6,0`, `qual a multa?` pos. `2,5`, `senza fibra` pos. `2,0`, `residential 100 mbps` e `standard 4 vs mini x`).
+  - **Recorte Brasil (`&page=*starlink&country=bra`, 28d)**: `10` cliques | `923` impressões | CTR `1,1%` | pos. `7,5` (destaque sem clique: `qual a diferença da starlink mini para starlink mini x` `27` imp. pos. `8,4` + `diferenca starlink mini e mini x` `18` imp. pos. `7,5`).
+- **Bing Webmaster Tools (`30 D`: `29/10`–`27/11/2026`)**:
+  - `20` URLs da Starlink: **`7` cliques | `82` impressões | CTR `8,54%` | pos. média `5,13`** (incluindo `1` clique em `de/reviews/starlink-mini-x-test-zuhause-erste-eindruecke` para `starlink mini x testbericht`, pos. `2,00`).
+  - **Bing AI Performance (Copilot)**: **`97` citações** em `10` URLs da Starlink (`/cupons/starlink` `37`, `starlink-indicacao-como-usar` `14`, `de/starlink-black-friday-angebot` `8`, `es/starlink-enlace-referido-como-funciona` `8`, `es/starlink-vale-la-pena` `7`, `it/starlink-contratto-disdetta` `7`, `black-friday-starlink` `7`, `de/ist-starlink-serioes` `4`, `fr/starlink-black-friday-offre` `3`, `zh-hans/starlink-cancel-zh-hans` `2`).
+  - `Last crawl` no Bing de `black-friday-starlink` e `en/reviews/starlink-black-friday-deal`: `20/11/2026` (acionar `IndexNow` após o deploy).
+
+================================================================================
+4. TRENDS (ÂNCORA FIXA `starlink mini`), AUTOCOMPLETAR E META ADS (28/11/2026)
+================================================================================
+
+- **Google Trends (`12m`, âncora fixa `starlink mini`)**:
+  - Brasil (`geo=BR`): `starlink mini` `61,70` | `starlink para carro` `7,85` | `starlink residencial` `7,64` | `starlink viagem` `2,98` | `starlink rural` `1,94` | `starlink black friday` `0,14` (pico `9` na janela horária de 7d em `27/11`). Em ascensão: `mini roteador starlink (+130%)`, `starlink mini black friday (+300% 7d)`.
+  - EUA (`geo=US`): `starlink mini` `54,11` | `starlink roam` `6,68` | `starlink mini router` `3,77` (pico `23` em 7d) | `starlink rental` `3,21` | `starlink black friday` `0,48` (pico `36` em `27/11`). Em ascensão (7d): `starlink mini $99` / `99 dollars (+850%)`, `starlink mini vs mini x (Breakout)`.
+- **Meta Ads Library (`facebook.com/ads/library`, `@StarlinkBySpaceX`, `103443322472862`)**:
+  - `BR` (`~14` resultados ativos): 2 anúncios de `50% DE DESCONTO no serviço Residencial / Da Black Friday à Cyber Monday / A partir de R$ 94,00/mês` (`Cadastre-se até 30 de novembro`), 4 institucionais (`11.000 satélites / obstruções parciais`) e 8 de quiosques físicos (Campinas, SJC, Ribeirão Preto, Uberlândia).
+  - `US` (`~28` resultados ativos): `$99 for the Mini Kit (previously $249)` (`/us/roam`), `Get 50% off Starlink Residential service. Sign up by November 30th` (`/us/residential`), ofertas locais sem custo inicial de hardware e campanhas Enterprise/SLA.

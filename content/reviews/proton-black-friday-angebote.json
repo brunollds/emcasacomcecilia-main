@@ -3,9 +3,9 @@
   "slug": "proton-black-friday-angebote",
   "locale": "de",
   "translationKey": "proton-black-friday",
-  "title": "Proton Black Friday 2026: wo der 2-Jahres-Tarif VPN Plus günstiger ist",
-  "seoTitle": "Proton Black Friday 2026: VPN Plus 2 Jahre für 59,76 $",
-  "type": "Black-Friday-Ratgeber",
+  "title": "Proton Black Friday 2026: wie die Aktion lief und wo Sie die aktuellen Angebote sehen",
+  "seoTitle": "Proton Black Friday 2026: Rückblick und aktuelle Angebote",
+  "type": "Beendete Aktion",
   "category": "cupons-como-usar",
   "reviewKind": "guia",
   "author": {
@@ -15,119 +15,49 @@
     "initials": "CM",
     "url": "/sobre"
   },
-  "description": "VPN Plus für 59,76 $ in den ersten 24 Monaten über unseren Link, mit dem Unterschied zu Protons anderen Seiten, der Vorauszahlung und der angekündigten Verlängerung.",
-  "metaDescription": "Über unseren Link kostet VPN Plus 59,76 $ für die ersten 24 Monate. Vergleichen Sie mit 71,76 $ auf Protons Angebotsseite und prüfen Sie die Verlängerung.",
+  "description": "Protons Black Friday 2026 ist vorbei. Dieser Rückblick hält fest, was die Aktion bot, und führt zu den aktuellen Rabatten von Proton.",
+  "metaDescription": "Protons Black Friday 2026 ist vorbei. Sehen Sie, was die Aktion bot und wo die aktuellen Proton-Rabatte stehen, auf der Gutscheinseite.",
   "publishedAt": "17. November 2026",
   "publishedAtISO": "2026-11-17",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-01",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
   "image": "/images/reviews/proton/black-friday-proton-hero-de-v2.webp",
-  "imageAlt": "Eine Finsternis mit violettem Leuchtring aus der Black-Friday-Kampagne von Proton VPN. Auf dem Titelbild steht „Black Friday: Wo ist es günstiger?“.",
+  "imageAlt": "Eine Finsternis mit violettem Leuchtring, Motiv des Black Friday 2026 von Proton VPN, einer bereits beendeten Aktion. Auf dem Titelbild steht „Black Friday: Wo ist es günstiger?“.",
   "imageFit": "contain",
   "imageAspect": "landscape",
   "contentSections": [
     {
       "heading": "Kurzantwort",
       "paragraphs": [
-        "Für Neukunden zeigte unser Link VPN Plus für zwei Jahre zu einmalig 59,76 $, gegenüber 71,76 $ auf Protons Angebotsseite für dieselbe Laufzeit. Die angekündigte Verlängerung kostet 83,88 $ jährlich, vorbehaltlich des dann geltenden Preises. Öffnen Sie das Angebot über den Button und prüfen Sie vor dem Bezahlen die Währung."
+        "Protons Black Friday 2026 ist vorbei. Diese Seite bleibt als Rückblick darauf, was die Aktion bot, ohne Angebotspreise. Die heute gültigen Rabatte stehen auf der [Gutscheinseite von Proton](/de/coupons/proton)."
       ]
     },
     {
-      "heading": "Warum Sie das 2-Jahres-Angebot für VPN Plus über unseren Link öffnen sollten",
+      "heading": "Was die Aktion bei VPN Plus bot",
       "paragraphs": [
-        "Proton bietet VPN, E-Mail, Cloud-Speicher und Passwortverwaltung. Für Neukunden zeigte unser Link VPN Plus für die ersten 24 Monate zu 59,76 $; Protons öffentliche Angebotsseite zeigte 71,76 $ für denselben Tarif und Zeitraum. Unser Link war damit von diesen beiden Möglichkeiten 12 $ günstiger. Prüfen Sie Währung und Gesamtbetrag an der Kasse."
-      ],
-      "comparisonTable": {
-        "caption": "Protons Partnerseite, in US-Dollar. Der Betrag hängt von Ihrem Land und Ihrer Währung ab, prüfen Sie ihn deshalb an der Kasse.",
-        "headers": [
-          "Tarif",
-          "Pro Monat (Hinweis auf der Seite)",
-          "Im Voraus berechnet",
-          "Danach Verlängerung zu"
-        ],
-        "rows": [
-          [
-            "VPN Plus, 2 Jahre",
-            "2,49 $ (statt 9,99 $, 75 % Rabatt)",
-            "59,76 $ für die ersten 24 Monate",
-            "83,88 $ alle 12 Monate"
-          ],
-          [
-            "Proton Unlimited, 1 Jahr",
-            "6,49 $ (statt 12,99 $, 50 % Rabatt)",
-            "77,88 $ für die ersten 12 Monate",
-            "119,88 $ alle 12 Monate"
-          ]
-        ]
-      },
-      "postParagraphs": [
-        "Es gibt keinen Gutschein und keinen Code zum Kopieren. Der Rabatt ist schon auf der Seite, die der Button öffnet, und der Gesamtbetrag erscheint an der Kasse, bevor Sie zahlen. Der Button öffnet Protons Partnerseite, und andere Partner-Websites können dasselbe Angebot zeigen. Die Regeln des Links stehen auf [unserer Proton-Seite](/de/coupons/proton)."
+        "Proton bietet VPN, E-Mail, Cloud-Speicher und Passwortverwaltung. VPN Plus ist der kostenpflichtige VPN-Tarif, und Proton Unlimited bündelt die Dienste in einem Paket.",
+        "Während der Aktion hatte der Partner-Link den niedrigsten Gesamtbetrag unter den Wegen, die wir für den 2-Jahres-Tarif von VPN Plus verglichen haben. Die Aktion ist vorbei und die Beträge haben sich geändert; die aktuellen stehen auf der [Gutscheinseite von Proton](/de/coupons/proton)."
       ],
       "image": {
         "src": "/images/reviews/proton/black-friday-proton-pagina-parceiros-usd.webp",
-        "alt": "Proton-Partnerseite mit dem 2-Jahres-Tarif VPN Plus zu 75 % Rabatt, 2,49 $ pro Monat, und Proton Unlimited zu 50 % Rabatt, mit dem berechneten Gesamtbetrag und dem Verlängerungspreis unter jedem Tarif",
-        "caption": "Die zwei Tarife auf Protons Partnerseite, in US-Dollar. Die Zeile unter jedem Tarif zeigt den berechneten Gesamtbetrag und den Verlängerungspreis.",
+        "alt": "Screenshot der Partnerseite von Proton, aufgenommen während des Black Friday 2026, mit den Tarifen VPN und Unlimited und dem Gesamtbetrag jedes Tarifs. Die Aktion ist beendet.",
+        "caption": "Screenshot aus der Aktion, die inzwischen beendet ist. Kein heutiger Preis.",
         "objectFit": "contain",
         "aspectRatio": 1.565
-      },
-      "links": [
-        {
-          "label": "Bis zu 75 % Rabatt über den Link sichern",
-          "href": "https://go.getproton.me/SH39K",
-          "sponsored": true
-        }
-      ]
+      }
     },
     {
-      "heading": "Was auf den öffentlichen Seiten im Angebot ist",
+      "heading": "Was die Aktion auf den öffentlichen Seiten bot",
       "paragraphs": [
-        "Wer ohne Partnerlink zu Proton kommt, sieht die öffentliche Black-Friday-Aktion, die auf 1-Jahres-Tarifen beruht. Das waren am selben Tag die beworbenen Rabatte:"
-      ],
-      "comparisonTable": {
-        "caption": "Protons öffentliche Black-Friday-Seiten, 1-Jahres-Tarife. Die Prozentwerte stammen von Proton und beziehen sich auf den Monatspreis. Prüfen Sie den Betrag in Ihrer Währung auf der Seite.",
-        "headers": [
-          "Tarif",
-          "Beworbener Rabatt",
-          "Nach dem ersten Jahr"
-        ],
-        "rows": [
-          [
-            "VPN Plus",
-            "70 % Rabatt",
-            "Verlängert sich zum regulären Jahrespreis"
-          ],
-          [
-            "Proton Unlimited",
-            "50 % Rabatt",
-            "Verlängert sich zum regulären Jahrespreis"
-          ],
-          [
-            "Mail Plus",
-            "50 % Rabatt",
-            "Verlängert sich zum regulären Jahrespreis"
-          ],
-          [
-            "Drive Plus",
-            "50 % Rabatt",
-            "Verlängert sich zum regulären Jahrespreis"
-          ],
-          [
-            "Pass Plus",
-            "60 % Rabatt",
-            "Verlängert sich zum regulären Jahrespreis"
-          ]
-        ]
-      },
-      "postParagraphs": [
-        "Es gibt außerdem ein Willkommensangebot für Proton Unlimited mit einem sehr niedrigen Preis für den ersten Monat. Es ist ein Monatstarif und verlängert sich ab dem zweiten Monat zum vollen Monatspreis. Er eignet sich, um das Paket einen Monat auszuprobieren. Wer es ein Jahr behalten will, fährt mit dem Jahrestarif günstiger."
+        "Wer direkt auf die Website von Proton ging, sah 1-Jahres-Tarife im Angebot und ein Willkommensangebot für Proton Unlimited im ersten Monat. Diese Angebote sind beendet, und die Website zeigt wieder die Standardpreise."
       ]
     },
     {
       "heading": "Sie zahlen den gesamten Zeitraum im Voraus",
       "paragraphs": [
-        "Der groß angezeigte Preis auf den Seiten gilt „pro Monat“, doch der gesamte Zeitraum wird auf einmal berechnet. Beim 2-Jahres-Tarif VPN Plus der Partnerseite bedeuten 2,49 $ pro Monat 59,76 $ auf Ihrer Kartenabrechnung.",
+        "Der groß angezeigte Preis auf den Seiten gilt „pro Monat“, doch der gesamte Zeitraum wird auf einmal berechnet. Das gilt für Jahres- und 2-Jahres-Tarife, ob im Angebot oder nicht.",
         "Die kleine Zeile unter jedem Tarif zeigt diesen Gesamtbetrag und den Verlängerungspreis. Lesen Sie diese Zeile, bevor Sie klicken, und prüfen Sie den Gesamtbetrag an der Kasse noch einmal."
       ]
     },
@@ -135,63 +65,28 @@
       "heading": "Was bei der Verlängerung passiert",
       "paragraphs": [
         "Der Aktionspreis gilt nur für den ersten Zeitraum. In den FAQ seiner Black-Friday-Seiten schreibt Proton, dass sich das Abonnement in jedem Abrechnungszeitraum automatisch zum Standardpreis verlängert, sofern Sie nicht kündigen.",
-        "Nach den von uns gelesenen Preisen verlängert sich VPN Plus zu 83,88 $ alle 12 Monate und Proton Unlimited zu 119,88 $. Laut den Bedingungen von Proton gilt bei der Verlängerung der Preis, der an diesem Tag in Kraft ist, die heutige Zahl kann sich bis dahin also ändern. Um die Verlängerung zu vermeiden, kündigen Sie sie vor dem Datum in Ihrem Konto. Notieren Sie sich das Datum am Tag des Kaufs."
+        "Nach dem ersten Zeitraum verlängern sich VPN Plus und Proton Unlimited laut den Bedingungen von Proton zum Preis, der an diesem Tag gilt, und der Betrag kann sich bis dahin ändern. Um die Verlängerung zu vermeiden, kündigen Sie sie vor dem Datum in Ihrem Konto. Notieren Sie sich das Datum am Tag des Kaufs."
       ]
     },
     {
       "heading": "Worauf sich der Rabatt bezieht",
       "paragraphs": [
-        "Laut Proton werden alle Rabatte auf den regulären Monatspreis berechnet, der bei VPN Plus 9,99 $ und bei Proton Unlimited 12,99 $ betrug. Die 75 % beim 2-Jahres-Tarif vergleichen 59,76 $ mit 24 Monatszahlungen zu je 9,99 $, zusammen 239,76 $.",
-        "Vergleichen Sie für die Kaufentscheidung denselben Tarif und Zeitraum. Unser Link zeigte 59,76 $ für 24 Monate gegenüber 71,76 $ auf Protons Angebotsseite, also 12 $ weniger. Die beworbenen 75 % beziehen sich auf den Monatstarif, nicht auf dieses 24-Monats-Angebot."
+        "Laut Proton werden die Rabatte auf den regulären Monatspreis jedes Tarifs berechnet. Deshalb wirkt die Prozentzahl groß, entscheidend ist aber der auf einmal berechnete Gesamtbetrag.",
+        "Vergleichen Sie für die Kaufentscheidung denselben Tarif und denselben Zeitraum, immer anhand des 24-Monats-Gesamtbetrags und der Verlängerung. Die Prozentzahlen beziehen sich auf den Monatstarif, und die Gesamtbeträge jeder Seite ändern sich mit der Zeit."
       ]
     },
     {
-      "heading": "1 Jahr oder 2 Jahre: 24 Monate zusammenrechnen",
+      "heading": "Laufzeiten: 1 Jahr oder 2 Jahre",
       "paragraphs": [
-        "Derselbe VPN-Plus-Tarif zeigte auf verschiedenen Proton-Seiten unterschiedliche Preise. Um sie zu vergleichen, rechnen Sie zusammen, was jeder Weg über 24 Monate kostet."
-      ],
-      "comparisonTable": {
-        "caption": "VPN Plus über 24 Monate, in US-Dollar. Der öffentliche Jahrestarif kostete 35,88 $; für das zweite Jahr ist der heute angekündigte Verlängerungspreis von 83,88 $ angesetzt. Der tatsächlich geltende Preis kann sich ändern.",
-        "headers": [
-          "Weg",
-          "Woher der Preis stammt",
-          "Gesamt über 24 Monate"
-        ],
-        "rows": [
-          [
-            "2-Jahres-Tarif",
-            "Partnerseite (die, die unser Link öffnet)",
-            "59,76 $"
-          ],
-          [
-            "2-Jahres-Tarif",
-            "Protons Angebotsseite",
-            "71,76 $"
-          ],
-          [
-            "2-Jahres-Tarif",
-            "Protons Preisseite",
-            "83,76 $"
-          ],
-          [
-            "1-Jahres-Black-Friday-Tarif + 1 Verlängerung",
-            "Öffentliche Black-Friday-Seite",
-            "119,76 $ (35,88 $ + 83,88 $)"
-          ]
-        ]
-      },
-      "postParagraphs": [
-        "Der 1-Jahres-Tarif verlangt heute am wenigsten Geld und passt zu jemandem, der den bezahlten Dienst ausprobieren möchte und vor der Verlängerung kündigen kann. Läuft das Abonnement in ein zweites Jahr, kostet allein die Verlängerung mehr als der gesamte 2-Jahres-Tarif auf der Partnerseite.",
-        "Der Zweijahrestarif passt zu Personen, die die kostenpflichtigen Plus-Funktionen über die gesamte Laufzeit nutzen möchten. Für diese Käufer zeigte unser Link den niedrigeren Gesamtpreis der verglichenen Optionen; wer diese Funktionen nicht braucht, kann beim kostenlosen Tarif bleiben.",
-        "Für Proton Unlimited bot die Partnerseite den 1-Jahres-Tarif zu 77,88 $ an, mit Verlängerung zu 119,88 $ alle 12 Monate."
-      ],
-      "emphasis": "Nach den Zahlen der Tabelle ist für alle, die VPN Plus die vollen zwei Jahre nutzen wollen, der 2-Jahres-Tarif über unseren Link die richtige Wahl, weil er in 24 Monaten 59,76 $ kostet, gegenüber 119,76 $ für den 1-Jahres-Tarif mit einer Verlängerung."
+        "Um die Laufzeiten zu vergleichen, rechnen Sie den Gesamtbetrag jeder Laufzeit für den ganzen Zeitraum zusammen und berücksichtigen Sie die angekündigte Verlängerung, die nach dem ersten Zeitraum gilt.",
+        "Der 1-Jahres-Tarif verlangt auf einmal am wenigsten Geld. Wer den Dienst zwei Jahre behalten will, vergleicht den 24-Monats-Gesamtbetrag mit der Verlängerung des jeweiligen Tarifs."
+      ]
     },
     {
       "heading": "VPN Plus allein oder Proton Unlimited",
       "paragraphs": [
         "VPN Plus ist nur das bezahlte VPN: laut Proton 10 Geräte gleichzeitig, Server in mehr als 140 Ländern und ein Blocker für Werbung und Schadsoftware. Abonnenten behalten die kostenlosen Tarife für E-Mail, Cloud-Speicher und Passwörter.",
-        "Proton Unlimited bündelt VPN Plus, Mail Plus, Drive Plus und Pass Plus, mit 500 GB Speicher. Auf der Partnerseite kostete es im ersten Jahr 77,88 $ und verlängerte sich zu 119,88 $.",
+        "Proton Unlimited bündelt VPN Plus, Mail Plus, Drive Plus und Pass Plus, mit 500 GB Speicher.",
         "Wenn Sie nur das kostenpflichtige VPN brauchen, wählen Sie VPN Plus. Mehrere Plus-Abonnements im selben Konto lässt Proton nicht zu. Unlimited vereint die kostenpflichtigen VPN-, E-Mail- und Speicherfunktionen mit 500 GB in einem Konto; entscheiden Sie nach den benötigten Funktionen und dem Speicher sowie den Verlängerungskosten."
       ]
     },
@@ -199,13 +94,13 @@
       "heading": "Wer das Angebot nutzen kann",
       "paragraphs": [
         "Die FAQ auf der Partnerseite und auf den öffentlichen Seiten sagen, dass die Angebote für alle neuen Nutzer gelten. Laut den öffentlichen Seiten melden sich Personen, die bereits ein Konto haben, an, um ihre eigenen Sonderangebote zu sehen. Ohne Anmeldung sind diese nicht sichtbar.",
-        "Proton veröffentlicht das Enddatum der Aktion weder auf der öffentlichen Seite noch auf der Partnerseite. Rechnen Sie nicht mit einer Frist. Prüfen Sie den Preis an dem Tag, an dem Sie abonnieren."
+        "Die Aktion ist vorbei. Wer jetzt kommt, sieht die Standardpreise und die heutigen Rabatte auf der [Gutscheinseite von Proton](/de/coupons/proton)."
       ]
     },
     {
-      "heading": "So abonnieren Sie über den Link",
+      "heading": "So abonnieren Sie heute",
       "bullets": [
-        "Öffnen Sie Proton mit dem Button auf dieser Seite. Es ist kein Code einzugeben.",
+        "Die aktuellen Rabatte finden Sie auf der [Gutscheinseite von Proton](/de/coupons/proton). Es ist kein Code einzugeben.",
         "Wählen Sie den Tarif und lesen Sie die Zeile mit dem berechneten Gesamtbetrag und dem Verlängerungspreis.",
         "Prüfen Sie an der Kasse Währung und Gesamtbetrag, bevor Sie zahlen.",
         "Notieren Sie das Verlängerungsdatum und kündigen Sie, falls Sie nicht verlängern möchten, vorher in Ihrem Konto."
@@ -224,9 +119,9 @@
     {
       "heading": "Häufige Fragen",
       "bullets": [
-        "Hat Proton einen Rabattgutschein? Es gibt keinen Gutschein: Der Black-Friday-Rabatt von bis zu 75 % Rabatt öffnet sich über die Links von Cecília, und der Preis steht auf der Website von Proton, in der Währung Ihres Landes, mit dem Verlängerungspreis daneben.",
-        "Wie viel kostet Proton VPN zum Black Friday? Auf der Partnerseite kostete der 2-Jahres-Tarif VPN Plus 59,76 $, im Voraus berechnet, und verlängert sich zu 83,88 $ alle 12 Monate. Die Beträge hängen von Ihrem Land und Ihrer Währung ab.",
-        "Gilt der Black-Friday-Preis auch bei der Verlängerung? Nein. Nach dem ersten Zeitraum verlängert sich das Abonnement zum Standardpreis. Nach den von uns gelesenen Preisen sind das 83,88 $ alle 12 Monate für VPN Plus.",
+        "Hat Proton einen Rabattgutschein? Es gibt keinen Gutschein: Der Rabatt steht im Preis, in der Währung Ihres Landes, mit dem Verlängerungspreis daneben. Die aktuellen Rabatte stehen auf der [Gutscheinseite von Proton](/de/coupons/proton).",
+        "Wo sehe ich die Angebote von Proton nach dem Black Friday? Auf der [Gutscheinseite von Proton](/de/coupons/proton), mit dem Verlängerungspreis jedes Tarifs daneben.",
+        "Gilt der Aktionspreis auch bei der Verlängerung? Nein. Nach dem ersten Zeitraum verlängert sich das Abonnement zum Standardpreis, der neben jedem Tarif auf der [Gutscheinseite von Proton](/de/coupons/proton) steht.",
         "Bekommen bestehende Proton-Kunden einen Rabatt? Die Seite sagt, die Angebote gelten für neue Nutzer. Laut Proton sehen Personen, die bereits ein Konto haben, ihre Angebote nach der Anmeldung.",
         "Kann ich eine Rückerstattung verlangen? Ja, innerhalb von 30 Tagen nach dem ersten Kauf, über das Support-Formular, einmal pro Nutzer und für Abonnements, die über die offiziellen Kanäle von Proton abgeschlossen wurden."
       ]
@@ -235,32 +130,38 @@
   "pros": [],
   "cons": [],
   "cta": {
-    "text": "Für Neukunden zeigte unser Link VPN Plus für zwei Jahre zu einmalig 59,76 $, gegenüber 71,76 $ auf Protons Angebotsseite für dieselbe Laufzeit. Die angekündigte Verlängerung kostet 83,88 $ jährlich, vorbehaltlich des dann geltenden Preises. Öffnen Sie das Angebot über den Button und prüfen Sie vor dem Bezahlen die Währung.",
-    "label": "Bis zu 75 % Rabatt über den Link sichern",
-    "url": "https://go.getproton.me/SH39K",
-    "sponsored": true
+    "text": "Protons Black Friday 2026 ist vorbei. Die heute gültigen Rabatte finden Sie auf der Gutscheinseite von Proton, mit dem auf einmal berechneten Gesamtbetrag und dem Verlängerungspreis jedes Tarifs.",
+    "label": "Aktuelle Proton-Rabatte ansehen",
+    "url": "/de/coupons/proton",
+    "sponsored": false
   },
   "affiliate": "proton",
-  "editorialNote": "Verfasst auf Grundlage der Preisseiten und Bedingungen von Proton. Wir haben keinen eigenen Gutschein. Der Link ist ein Affiliate-Link und kann uns eine Provision einbringen.",
+  "editorialNote": "Rückblick auf Grundlage der Preisseiten und Bedingungen von Proton. Wir haben keinen eigenen Gutschein. Der Affiliate-Link steht auf der Gutscheinseite und kann uns eine Provision einbringen.",
   "relatedArticles": [
+    {
+      "slug": "lohnt-sich-proton-unlimited"
+    },
+    {
+      "slug": "lohnt-sich-proton-vpn"
+    },
+    {
+      "slug": "proton-vpn-oder-nordvpn"
+    },
     {
       "slug": "ist-proton-vpn-serioes"
     },
     {
       "slug": "proton-vpn-kuendigen-rueckerstattung"
-    },
-    {
-      "slug": "lohnt-sich-proton-vpn"
     }
   ],
   "decision": {
     "takeIf": [
-      "Sie sind für das Neukundenangebot berechtigt und haben sich bereits für zwei Jahre VPN Plus entschieden.",
-      "Sie möchten den ersten Zeitraum zum Aktionspreis sichern und sich das Verlängerungsdatum notieren."
+      "Sie möchten wissen, was die Black-Friday-Aktion 2026 bot, um sie mit den heutigen Preisen zu vergleichen.",
+      "Sie möchten die aktuellen Rabatte von Proton, nicht den Preis der beendeten Aktion."
     ],
     "skipIf": [
-      "Der kostenlose Tarif deckt bereits ab, was Sie brauchen.",
-      "Der Verlängerungspreis passt nicht in Ihr Budget."
+      "Sie suchen einen Black-Friday-Preis zum Kaufen: Die Aktion ist vorbei.",
+      "Der kostenlose Tarif deckt bereits ab, was Sie brauchen."
     ]
   }
 }

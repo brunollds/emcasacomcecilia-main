@@ -34,7 +34,7 @@
   "metaDescription": "OpenClaw vs Hermes Agent: interfaces, memory, AI costs and managed or VPS hosting. SONAR20 gives 20% off the first period of an eligible new purchase.",
   "publishedAt": "October 21, 2026",
   "publishedAtISO": "2026-10-21",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -46,7 +46,7 @@
     {
       "heading": "Quick answer",
       "paragraphs": [
-        "Choose OpenClaw if you want many messaging channels and native apps for phone and computer, and Hermes Agent if you want an agent that learns from use. The software is free for both, and [Hostinger](/en/coupons/hostinger)'s managed plan serves either. With the code SONAR20, a new purchase gets 20% off, but renewals and domains do not."
+        "Choose OpenClaw if you want many messaging channels and native apps for phone and computer, and Hermes Agent if you want an agent that learns from use. The software is free for both, and [Hostinger](/en/coupons/hostinger)'s managed plan serves either. In our test in the Brazilian cart, SONAR20 gave 20% on the VPS and was rejected on managed."
       ]
     },
     {
@@ -131,7 +131,7 @@
       ],
       "bullets": [
         "**Server or managed plan.** You can run the agent on your own computer, rent a VPS and manage it yourself, or hire managed installation and maintenance. Compare resources and operating responsibility: RAM alone does not guarantee that a workload runs without stalling.",
-        "**On Hostinger.** OpenClaw and Hermes Agent appear in the same AI automation apps plan. Plan options are in the table below.",
+        "**On Hostinger.** OpenClaw and Hermes Agent use the same managed apps plans (APP 1 to APP 4), one app per plan. Plan options are in the table below.",
         "**AI model.** The assistant uses an external model to reply. The cost depends on the model you choose and on how many conversations you have, and the ways to pay are under Before you install. On Nous Portal, the price is not stated on the project page."
       ],
       "postParagraphs": [
@@ -187,7 +187,7 @@
     {
       "heading": "Where to run it on Hostinger",
       "paragraphs": [
-        "The managed plan works for both. The table shows the server in each option; prices change with the Black Friday campaign, so check the cart."
+        "The managed plans work for both, one app per plan. The table shows the server in each option; on managed, SONAR20 was rejected in our test in the cart, and prices change with the Black Friday campaign, so check the cart."
       ],
       "comparisonTable": {
         "headers": [
@@ -196,7 +196,7 @@
         ],
         "rows": [
           [
-            "Managed (AI automation apps)",
+            "Managed (APP 1 to APP 4)",
             "Hostinger installs, updates and maintains"
           ],
           [
@@ -226,7 +226,7 @@
     {
       "heading": "SONAR20 coupon",
       "paragraphs": [
-        "Enter **SONAR20** in the \"Have a coupon code?\" field in the cart: 20% off the first period of an eligible new purchase, including with an existing account. On 12-, 24- and 48-month terms the 20% applies; on 1-month plans acceptance depends on the plan, so check the \"Coupon applied\" line in the cart before paying. Domain registration is excluded and renewal is charged at the list price, with no discount. See the [Hostinger coupon page](/en/coupons/hostinger) for conditions.",
+        "Enter **SONAR20** in the \"Have a coupon code?\" field in the cart: 20% off the first period of an eligible new purchase, including with an existing account. On 12-, 24- and 48-month terms the 20% applies; on 1-month plans acceptance depends on the plan, so check the \"Coupon applied\" line in the cart before paying. Domain registration is excluded and renewal is charged at the list price, with no discount. On managed, the code was rejected in our test in the Brazilian cart for APP 1 on a 24-month term. See the [Hostinger coupon page](/en/coupons/hostinger) for conditions.",
         "Where to paste the code is in [how to use the SONAR20 coupon](/en/reviews/hostinger-coupon-code-referral)."
       ]
     },
@@ -239,6 +239,7 @@
         "Do you need to know how to code? To set up the managed plan, no: you choose the channels and paste the token. On a VPS, you need the basics of servers, such as root, Docker and updates. Coding only comes in if you want to change the project's code.",
         "Is it safe? It depends on how you use it. Both security policies ask for the same care: use by one trusted person or a team that trusts each other, no direct exposure to the internet, and a review of whatever you install from third parties.",
         "Which one should I choose if I already use Claude Code? Claude Code is a tool for coding in the terminal and does not replace either of them. Both accept an Anthropic key: OpenClaw lists Anthropic among its providers, and the Hermes Agent README lists the Anthropic key among its secrets. If you want an agent that learns from use, Hermes Agent fits better. If you want many channels and a phone app, OpenClaw.",
+        "Does SONAR20 work on managed? Not in our test: in the Brazilian cart for APP 1 on a 24-month term, the code came back as invalid. On the VPS, the 20% applied.",
         "Can existing Hostinger customers use SONAR20? Yes, on an eligible new purchase with the same account; renewal of the current service is excluded. It gives 20% off the first term, and domain registration is also excluded. Check the cart total."
       ]
     }

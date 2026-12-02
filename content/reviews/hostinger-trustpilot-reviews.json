@@ -34,7 +34,7 @@
   "metaDescription": "Hostinger on Trustpilot (November 2026): TrustScore 4.6 from 74,384 reviews, 99% of negative ones answered, and billing and renewal among the top complaints. See how to turn off renewal.",
   "publishedAt": "October 19, 2026",
   "publishedAtISO": "2026-10-19",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-29",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -201,17 +201,17 @@
     {
       "heading": "How to turn off automatic renewal",
       "paragraphs": [
-        "According to Hostinger’s help center, the path is this:"
+        "Hostinger’s help center, in English, describes this path:"
       ],
       "bullets": [
         "In your account, open your profile and go to Billing.",
         "Select Subscriptions.",
-        "Find the service you want to update.",
-        "Click the toggle switch next to it. A page opens with the risks and warnings for that product type.",
-        "Review the information and confirm your choice."
+        "Find the service you want to update and click Manage.",
+        "At the bottom of the subscription details, click Cancel subscription.",
+        "Review the warnings for that product type and confirm."
       ],
       "postParagraphs": [
-        "With the option off, the product stays active until the expiry date. To turn it back on, click the same toggle switch again. Turning it off does not refund charges that were already processed. Menu names can change, so look for the automatic renewal option in the billing area."
+        "Once cancelled, the service stays active until the expiry date and is not billed again. Cancelling auto-renewal does not refund charges that were already processed. Menu names can change, so look for the subscription management option in the billing area."
       ]
     },
     {
@@ -252,7 +252,7 @@
         "Are Hostinger’s Trustpilot reviews reliable? The profile is claimed and managed by the company, which invites customers to review. In our sample, 78 of the 100 most recent five-star reviews were invited, and 92 of the 100 most recent one-star reviews were organic. Trustpilot says it does not check reviews one by one.",
         "What do Hostinger customers complain about on Trustpilot? Among the 86 complaints in the 100 most recent one-star reviews, the main themes were AI support and not reaching a person (about 45), billing and renewal (about 38) and domains (about 27).",
         "Does Hostinger answer negative reviews? Yes. The page says the company responds to 99% of negative reviews, on average in under 1 day, and may use AI in the replies. In our sample, 80 of 86 complaints had a reply.",
-        "How do I turn off Hostinger’s automatic renewal? In your profile, open Billing, then Subscriptions, find the service and click the toggle switch next to it. Review the warnings and confirm. The product stays active until the expiry date.",
+        "How do I turn off Hostinger’s automatic renewal? As Hostinger’s English help center describes, open your profile, go to Billing and then Subscriptions, click Manage on the service and select Cancel subscription. Review the warnings and confirm; the product stays active until the expiry date.",
         "Does SONAR20 work for people who are already Hostinger customers? Yes, on a new purchase: if you already have an account and buy a new plan or product, you also get the 20%, except on domain registration. The renewal of a plan you already have is charged at the list price, with no discount."
       ]
     }
@@ -282,7 +282,7 @@
   "decision": {
     "takeIf": [
       "you will use Trustpilot only as a starting point and read the replies and the most cited complaints on the profile before buying",
-      "you will keep automatic renewal under control, with the expiry date noted and the Subscriptions toggle within reach"
+      "you will keep automatic renewal under control, with the expiry date noted and the Subscriptions menu within reach"
     ],
     "skipIf": [
       "you want to decide on the score alone, without looking at the kind of complaint or at how the score is built",
