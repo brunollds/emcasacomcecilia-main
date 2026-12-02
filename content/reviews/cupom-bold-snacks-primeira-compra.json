@@ -66,7 +66,7 @@
       "heading": "Quanto o cupom tira: a conta do teste",
       "paragraphs": [
         "No nosso teste, no checkout de 02/12, o CECILIA15 tirou 10% de cada produto, inclusive do whey, que já estava em promoção: o código entrou sobre o preço promocional.",
-        "O preço de vitrine muda, então a conta do seu pedido é a do resumo do checkout."
+        "Juntos na mesma sacola, os dois itens caíram de R$ 368,00 para R$ 331,20, com entrega grátis no resumo. Como o preço de vitrine muda, a conta do seu pedido é sempre a do checkout."
       ],
       "comparisonTable": {
         "caption": "Os dois produtos do carrinho de teste na BOLD Snacks, sem frete. O frete sai pelo CEP no checkout.",
@@ -181,7 +181,7 @@
     {
       "heading": "Primeiro pedido: o que conferir",
       "bullets": [
-        "**Total com o frete.** O frete sai pelo CEP no checkout e entra no total que você paga.",
+        "**Total com o frete.** O frete sai pelo CEP no checkout e entra no total que você paga. A faixa do topo anuncia frete grátis acima de R$ 249; no nosso teste, uma sacola de R$ 268,00 que caiu para R$ 241,20 com o código manteve a entrega grátis no CEP testado.",
         "**Desistência.** A loja informa que você pode desistir em até 7 dias da entrega, com a embalagem original sem violação do lacre, a nota fiscal e todos os produtos do pedido.",
         "**Rastreio e reenvio.** O rastreio chega por e-mail, e a loja informa reenvio sem custo em erro da transportadora ou da loja, extravio ou roubo."
       ],

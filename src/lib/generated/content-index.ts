@@ -28873,7 +28873,7 @@ const reviewsChunk0: unknown[] = [
           "Sabores diferentes da mesma linha podem ter preços do dia diferentes, por isso há faixas."
         ],
         "comparisonTable": {
-          "caption": "Preço cheio da caixa e preço do dia em 26/11, sem frete. Por unidade e por grama de proteína são contas nossas; a coluna com código aplica 10% sobre a tabela (CECILIA15, na BOLD, e MMEMCASACOMCECILIA, na Mais Mu). A Bendu não tem desconto na página nem código nosso.",
+          "caption": "Preço cheio da caixa e preço do dia (BOLD conferida em 02/12; Mais Mu e Bendu, em 26/11), sem frete. Por unidade e por grama de proteína são contas nossas; a coluna com código aplica 10% sobre a tabela (CECILIA15, na BOLD, e MMEMCASACOMCECILIA, na Mais Mu). A Bendu não tem desconto na página nem código nosso.",
           "headers": [
             "Produto (caixa)",
             "Unidade e proteína",
@@ -28889,7 +28889,7 @@ const reviewsChunk0: unknown[] = [
               "60 g; 21 g",
               "Contém",
               "R$ 179,00",
-              "R$ 149 a R$ 159",
+              "R$ 159 a R$ 179",
               "R$ 0,71",
               "R$ 0,64"
             ],
@@ -28898,7 +28898,7 @@ const reviewsChunk0: unknown[] = [
               "40 g; 14 g",
               "Contém",
               "R$ 129,00",
-              "R$ 99 a R$ 109",
+              "R$ 129,00",
               "R$ 0,77",
               "R$ 0,69"
             ],
@@ -28907,7 +28907,7 @@ const reviewsChunk0: unknown[] = [
               "60 g; 18 g",
               "Contém",
               "R$ 179,00",
-              "R$ 159",
+              "R$ 159 a R$ 179",
               "R$ 0,83",
               "R$ 0,75"
             ],
@@ -28916,7 +28916,7 @@ const reviewsChunk0: unknown[] = [
               "40 g; 10 g",
               "Contém",
               "R$ 119,00",
-              "R$ 89 a R$ 109",
+              "R$ 109 a R$ 119",
               "R$ 0,99",
               "R$ 0,89"
             ],
@@ -29090,7 +29090,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Como comprar com código na BOLD e na Mais Mu",
         "paragraphs": [
           "Cada código vale só na loja dele. Na BOLD, o CECILIA15 deu 10% no nosso teste mais recente, apesar do 15 no nome, e o link abaixo já leva o código; as regras estão em [cupom BOLD](/cupons/bold). Na Mais Mu, o MMEMCASACOMCECILIA dá 10%, digitado no checkout; as regras estão em [cupom Mais Mu](/cupons/mais-mu). Os dois códigos entram sobre o preço em promoção, então o valor no carrinho fica abaixo do da coluna \"Com o código\" da tabela. Na Mais Mu, o Pix tira mais 3%.",
-          "Na Mais Mu, a faixa do site anuncia frete grátis acima de R$ 299 em Sul, Sudeste e Centro-Oeste. Na BOLD, o frete sai pelo CEP no carrinho."
+          "Na Mais Mu, a faixa do site anuncia frete grátis acima de R$ 299 em Sul, Sudeste e Centro-Oeste. Na BOLD, a faixa do topo anuncia frete grátis acima de R$ 249, e o cálculo sai pelo CEP no checkout (no nosso teste, uma sacola de R$ 268,00 que caiu para R$ 241,20 com o código manteve a entrega grátis)."
         ],
         "links": [
           {
@@ -277118,7 +277118,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "A campanha da BOLD teve fases",
         "paragraphs": [
           "A campanha foi a Black BOLD 2026. A fase que conferimos, a Fase 3: Pré-Black, valia só no site oficial, até 22/11, às 23h59 de Brasília, pelo regulamento.",
-          "Cada fase tinha condições próprias, independentes das outras, e a loja dizia que não havia prorrogação automática. A Black Friday acabou; numa nova ação da loja, vale o regulamento dela."
+          "Cada fase tinha condições próprias, independentes das outras, e a loja dizia que não havia prorrogação automática. Na leitura pós-campanha, o item Black BOLD saiu do menu superior da loja, os brindes automáticos por faixa deixaram de entrar no checkout e as caixas voltaram ao preço de tabela, mantendo descontos pontuais em sabores e caixas selecionadas."
         ]
       },
       {
@@ -277168,7 +277168,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "A conta com o cupom na campanha",
         "paragraphs": [
-          "A tabela registra em que faixa cada carrinho caía depois dos 20% da campanha. No teste mais recente, com 10%, a Caixa Mista de 21 g saiu de R$ 179,00 por R$ 161,10."
+          "A tabela registra em que faixa cada carrinho caía depois dos 20% da campanha. Nos testes mais recentes, com 10% fora da campanha, a Caixa Mista de 21 g saiu de R$ 179,00 por R$ 161,10, e a sacola com Caixa Mista e whey de 450 g caiu de R$ 368,00 para R$ 331,20, com frete grátis e sem brinde de faixa."
         ],
         "comparisonTable": {
           "caption": "Valor dos produtos após os 20% da campanha, sem frete e sem eventuais centavos cobrados por brindes. Apenas Caixa Mista e whey de 450 g passaram pelo carrinho; os outros cenários são cálculos. A coluna de brindes seguia o regulamento, não uma garantia de checkout.",
@@ -277256,7 +277256,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Prazo de entrega e o que conferir",
         "paragraphs": [
-          "A loja entrega em todo o Brasil, e o prazo e o frete saem pelo CEP no checkout. Durante a campanha, o regulamento avisava que a demanda de Black Friday podia causar atrasos.",
+          "A loja entrega em todo o Brasil, e o prazo e o frete saem pelo CEP no checkout. A faixa do topo do site anuncia frete grátis acima de R$ 249; no teste pós-campanha, uma sacola de R$ 268,00 que caiu para R$ 241,20 com o código manteve a entrega grátis no CEP testado. Durante a campanha, o regulamento avisava que a demanda de Black Friday podia causar atrasos.",
           "Segundo o perfil da marca no Reclame Aqui, o atraso na entrega é o problema mais frequente. O quadro completo está em [BOLD Snacks no Reclame Aqui: nota e reclamações](/reviews/bold-snacks-reclame-aqui-nota-reputacao)."
         ],
         "bullets": [
@@ -277274,7 +277274,8 @@ const reviewsChunk2: unknown[] = [
           "O CECILIA15 vale na assinatura? Sim. No teste mais recente, deu 10% na adesão ao BOLD Club, sobre o preço da assinatura. As cobranças seguintes seguem as regras da assinatura; confira a recorrência e o compromisso mínimo antes de assinar."
         ]
       }
-    ]
+    ],
+    "bodyDatesReason": "campanha"
   },
   {
     "id": 1068,
@@ -277388,7 +277389,8 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "O frete sai pelo CEP, no checkout, e fica fora dessa conta. O código não dá frete grátis. No teste, um pedido de R$ 268,00 (a Caixa Mista com a creatina de 300 g) caiu para R$ 241,20 e manteve a entrega grátis num CEP de São Paulo; a faixa do site anuncia frete grátis acima de R$ 249."
+          "Somados na mesma sacola, os dois itens passaram de R$ 368,00 para R$ 331,20 (- R$ 36,80), com frete grátis exibido no resumo.",
+          "O frete sai pelo CEP, no checkout, e o código não dá frete grátis por conta própria. A faixa do site anuncia frete grátis acima de R$ 249 e, em outro teste, um pedido de R$ 268,00 (a Caixa Mista com a creatina de 300 g) caiu para R$ 241,20 e manteve a entrega grátis no CEP testado."
         ]
       },
       {
@@ -277510,61 +277512,81 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A BOLD Snacks tinha reputação Boa e nota 7,9 no semestre consultado, com todas as 147 reclamações respondidas. Entre as avaliadas, 83,1% constavam como resolvidas; atraso na entrega liderava a aba geral, de outro período. Se decidir comprar, o cupom BOLD CECILIA15 deu 10% OFF no nosso teste mais recente."
+          "A BOLD Snacks tem reputação Boa e nota 7,6 na janela de seis meses consultada, com todas as 127 reclamações respondidas. Entre as avaliadas, 80,9% constam como resolvidas, e atraso na entrega lidera a aba geral. Se decidir comprar, o cupom BOLD CECILIA15 deu 10% OFF no nosso teste mais recente."
         ]
       },
       {
         "heading": "A nota em números",
         "paragraphs": [
-          "Os números abaixo valem para a janela da legenda. Os índices de resolvidas, de quem voltaria a fazer negócio e a nota do consumidor consideram só as 65 reclamações avaliadas, das 147 recebidas."
+          "Os indicadores principais valem para a janela de seis meses da legenda. Os índices de resolvidas, de quem voltaria a fazer negócio e a nota do consumidor consideram só as 47 reclamações avaliadas, das 127 recebidas no semestre."
         ],
         "comparisonTable": {
-          "caption": "Perfil da Bold Snacks no Reclame Aqui, de 01/05/2026 a 31/10/2026.",
+          "caption": "Perfil da Bold Snacks no Reclame Aqui nas janelas de seis meses (01/06/2026 a 30/11/2026), doze meses e geral.",
           "headers": [
             "Indicador",
-            "Seis meses"
+            "Seis meses",
+            "Doze meses",
+            "Geral"
           ],
           "rows": [
             [
               "Reputação",
+              "Boa",
+              "Boa",
               "Boa"
             ],
             [
               "Nota média",
-              "7,9"
+              "7,6",
+              "7,7",
+              "7,7"
             ],
             [
               "Reclamações recebidas",
-              "147"
+              "127",
+              "362",
+              "844"
             ],
             [
               "Respondidas, segundo o perfil",
-              "100% (nenhuma aguardando)"
+              "100% (nenhuma aguardando)",
+              "100%",
+              "100%"
             ],
             [
               "Resolvidas, entre as avaliadas",
-              "83,1%"
+              "80,9%",
+              "82,7%",
+              "79,8%"
             ],
             [
-              "Voltariam a fazer negócio, entre as avaliadas",
-              "69,2%"
+              "Voltariam a fazer negócio",
+              "63,8%",
+              "63,6%",
+              "65,9%"
             ],
             [
               "Avaliadas",
-              "65"
+              "47",
+              "173",
+              "405"
             ],
             [
               "Nota média do consumidor",
-              "6,69"
+              "6,45",
+              "6,35",
+              "6,57"
             ],
             [
               "Tempo médio de resposta",
-              "6 dias"
+              "6 dias e 1 hora",
+              "4 dias e 19 horas",
+              "4 dias e 4 horas"
             ]
           ]
         },
         "postParagraphs": [
-          "A nota de 7,9 é o indicador calculado pela plataforma com vários critérios. A média de 6,69 vem das notas dadas pelos consumidores que avaliaram o atendimento. As duas descrevem reclamações na plataforma, não a qualidade das barras."
+          "A nota de 7,6 é o indicador calculado pela plataforma com vários critérios. A média de 6,45 vem das notas dadas pelos consumidores que avaliaram o atendimento no semestre. As duas descrevem reclamações na plataforma, não a qualidade das barras."
         ],
         "images": [
           {
@@ -277578,15 +277600,15 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Como a reputação evoluiu",
         "paragraphs": [
-          "A reputação ficou estável. O perfil apareceu como Boa em todos os meses de maio a outubro.",
-          "As 147 reclamações do período são um número absoluto, e o perfil não informa quantos pedidos a loja entregou."
+          "A reputação segue na faixa Boa nos recortes de seis meses (7,6), doze meses (7,7) e geral (7,7); no fechado de 2025, o perfil registrou selo Ótima com nota 8,2.",
+          "As 127 reclamações do semestre são um número absoluto, e o perfil não informa quantos pedidos a loja entregou."
         ]
       },
       {
         "heading": "O que mais gera reclamação",
         "paragraphs": [
-          "A entrega lidera. Na aba geral do perfil, que soma até três anos e tem janela diferente da usada na tabela, o problema “Atraso na entrega” aparece em 22,49% das reclamações.",
-          "Nos títulos das cinco reclamações mais recentes da lista, os temas se repetem:"
+          "A entrega lidera. Na aba geral do perfil, que soma até três anos, o problema “Atraso na entrega” aparece em 22,13% das reclamações classificadas (187 registros), seguido por “Produto não recebido” (160) e “Propaganda enganosa” (135); em produtos, “Barra de Proteína” concentra 49,82% (421).",
+          "Nos títulos das reclamações públicas da lista, os temas recorrentes se repetem:"
         ],
         "bullets": [
           "Atraso de entrega, inclusive em compra feita fora do site.",
@@ -277602,16 +277624,9 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Os dois lados da nota",
         "paragraphs": [
-          "Do lado bom, segundo o perfil, todas as reclamações da janela tiveram resposta e mais de 8 em cada 10 avaliadas constam como resolvidas.",
-          "Do outro lado, a resposta leva 6 dias em média, e 69,2% de quem avaliou voltaria a fazer negócio. Conta nossa: 100% menos 69,2% dá 30,8%, ou cerca de 3 em cada 10 que não voltariam.",
-          "O atraso na entrega lidera as queixas na aba geral do perfil, e isso pesa numa compra de Black Friday. Confira o prazo pelo CEP no checkout antes de pagar, e veja como a promoção funciona no [guia da Black Friday na BOLD Snacks](/reviews/black-friday-bold-snacks)."
-        ]
-      },
-      {
-        "heading": "Onde a BOLD fica no ranking da categoria",
-        "paragraphs": [
-          "Em 18 de novembro de 2026, a BOLD Snacks estava em 44º lugar em “Melhor empresa” na categoria Suplementos Alimentares e Fórmulas do Reclame Aqui.",
-          "Ranking e nota podem mudar. Para comparar consultas, guarde o período dos indicadores e confira o perfil atualizado."
+          "Do lado bom, segundo o perfil, todas as reclamações das três janelas tiveram resposta e cerca de 8 em cada 10 avaliadas no semestre constam como resolvidas (80,9%).",
+          "Do outro lado, a resposta leva 6 dias e 1 hora em média no semestre, e 63,8% de quem avaliou voltaria a fazer negócio. Conta nossa: 100% menos 63,8% dá 36,2% que não voltariam.",
+          "Como o atraso na entrega lidera as queixas na aba geral do perfil, confira o prazo pelo CEP no checkout antes de pagar."
         ]
       },
       {
@@ -277648,9 +277663,9 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "A BOLD Snacks é confiável no Reclame Aqui? A reputação do perfil é Boa no recorte de seis meses. Ela descreve o atendimento às reclamações, e os números estão no capítulo A nota em números.",
-          "A BOLD Snacks responde às reclamações? Segundo o perfil, todas as reclamações do recorte de seis meses tiveram resposta. O tempo de resposta e o índice de solução estão no capítulo Os dois lados da nota.",
-          "O que fazer se o pedido da BOLD Snacks não chegou? Confira o rastreio e fale com a loja pela central de ajuda, guardando o número do pedido. Se não houver solução, procure o Reclame Aqui ou o Procon. O passo a passo está no capítulo Antes de reclamar.",
+          "A BOLD Snacks é confiável no Reclame Aqui? A reputação do perfil é Boa nos recortes de seis meses (nota 7,6), doze meses (7,7) e geral (7,7). Ela descreve o atendimento às reclamações, e os números estão no capítulo A nota em números.",
+          "A BOLD Snacks responde às reclamações? Segundo o perfil, todas as reclamações dos recortes de seis e doze meses tiveram resposta. O tempo de resposta e o índice de solução estão no capítulo Os dois lados da nota.",
+          "O que fazer se o pedido da BOLD Snacks não chegou? Confira o rastreio e fale com a loja pela central de ajuda, guardando o número do pedido. Se não houver solução, procure o Reclame Aqui ou o Procon.",
           "O Reclame Aqui do whey é separado do das barras? Não, o perfil é da empresa e reúne todos os produtos. O capítulo Qual perfil é o da BOLD explica como reconhecer o perfil e o aviso de golpe.",
           "Por que o CECILIA15 dá 10% e não 15%? O 15 vem da faixa anterior da parceria. Na Black Friday o código chegou a 20%, e percentuais maiores podem voltar em novas ações da loja; o valor que vale é o do resumo do checkout."
         ]
@@ -277725,16 +277740,16 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "A BOLD e a Ferrero",
         "paragraphs": [
-          "Em seu [comunicado de aquisição](https://www.prnewswire.com/news-releases/ferrero-group-acquires-bold-snacks-a-leading-brazilian-protein-snack-company-302717436.html), a Ferrero informa que assinou um acordo para comprar a BOLD, com fechamento esperado nos meses seguintes e sujeito às condições usuais. O anúncio inclui o escritório e a fábrica de Divinópolis e cerca de 300 funcionários; Gabriel Ferreira é identificado como fundador e CEO.",
-          "O Nosso Meio escreve que o negócio depende da aprovação do Cade. O comunicado da Ferrero anuncia o acordo, sem confirmar o fechamento, e esse anúncio, sozinho, não permite concluir quem controla a empresa hoje.",
+          "Em março de 2026, em seu [comunicado de aquisição](https://www.prnewswire.com/news-releases/ferrero-group-acquires-bold-snacks-a-leading-brazilian-protein-snack-company-302717436.html), a Ferrero informa que assinou um acordo para comprar a BOLD, com fechamento sujeito às condições usuais. O anúncio inclui o escritório e a fábrica de Divinópolis e cerca de 300 funcionários; Gabriel Ferreira é identificado como fundador e CEO.",
+          "O fechamento da operação segue sem confirmação pública nas fontes primárias consultadas, e esse anúncio, sozinho, não permite concluir quem controla a empresa hoje.",
           "A página Sobre nós do site não cita a Ferrero. Nenhuma das fontes diz o que muda em receita, fábrica ou preço para quem compra."
         ]
       },
       {
         "heading": "O que o Reclame Aqui mostra",
         "paragraphs": [
-          "No semestre de maio a outubro de 2026, o perfil mostrava reputação Boa, nota 7,9 e empresa verificada. Todas as 147 reclamações tinham resposta; o índice de solução de 83,1% se refere às finalizadas e avaliadas.",
-          "Do outro lado, a resposta leva, em média, 6 dias, e o atraso na entrega é o problema mais citado na aba geral do perfil.",
+          "No semestre de junho a novembro de 2026, o perfil mostrava reputação Boa, nota 7,6 e empresa verificada. Todas as 127 reclamações tinham resposta; o índice de solução de 80,9% se refere às finalizadas e avaliadas.",
+          "Do outro lado, a resposta leva, em média, 6 dias e 1 hora no semestre, e o atraso na entrega é o problema mais citado na aba geral do perfil (22,13%).",
           "Os números completos estão na [nota da BOLD Snacks no Reclame Aqui](/reviews/bold-snacks-reclame-aqui-nota-reputacao)."
         ]
       },
@@ -277756,7 +277771,7 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "A loja informa que a desistência vale em até 7 dias da entrega, com a embalagem original sem violação do lacre, a nota fiscal e todos os produtos do pedido. Troca e cancelamento passam pelo atendimento.",
           "O [artigo 49 do Código de Defesa do Consumidor](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm) dá sete dias para desistir de compra feita fora do estabelecimento comercial, e a compra pela internet entra nesse caso.",
-          "Pela política de frete, a entrega é para todo o Brasil, por transportadora ou Correios (Sedex e PAC, à escolha no checkout). O prazo conta da confirmação do pagamento, e o valor do frete sai pelo CEP no checkout.",
+          "Pela política de frete, a entrega é para todo o Brasil, por transportadora ou Correios (Sedex e PAC, à escolha no checkout). O prazo conta da confirmação do pagamento, e o valor do frete sai pelo CEP no checkout; a faixa do topo anuncia frete grátis acima de R$ 249 (no nosso teste, uma sacola de R$ 268,00 que caiu para R$ 241,20 com o código manteve a entrega grátis).",
           "O rastreio chega por e-mail e também está em boldsnacks.com.br/pages/rastreio. A política prevê até duas tentativas de entrega, reenvio sem custo em erro da transportadora ou da loja, extravio ou roubo, e estorno em até 30 dias quando devido.",
           "Para falar com a empresa, o perfil no Reclame Aqui traz telefone e WhatsApp, (11) 92000-2393, de segunda a sexta, das 9h às 17h, e a política de frete dá o e-mail contato@boldsnacks.com.br."
         ]
@@ -277805,7 +277820,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "A BOLD Snacks é confiável? A empresa tem CNPJ ativo em Divinópolis (MG), reputação Boa no Reclame Aqui e regras de troca e entrega publicadas. O ponto fraco, segundo o perfil, é o atraso na entrega, e a marca avisa que há anúncios falsos em seu nome.",
-          "A BOLD Snacks foi vendida para a Ferrero? A Ferrero anunciou no início de 2026 um acordo para comprar a marca. O Nosso Meio e a TV Sim Brasil escrevem que a operação depende do Cade, e nenhuma fonte confirma a conclusão.",
+          "A BOLD Snacks foi vendida para a Ferrero? A Ferrero anunciou no início de 2026 que assinou acordo para comprar a marca, mas o fechamento da operação segue sem confirmação pública nas fontes primárias consultadas.",
           "A BOLD Snacks é brasileira? O CNPJ é de Divinópolis (MG), e o comunicado da Ferrero fala no escritório e na fábrica da cidade.",
           "A BOLD Snacks vende no Mercado Livre? Não conferimos se a marca tem loja oficial lá. Antes de comprar, veja quem é o vendedor do anúncio. O código CECILIA15 é do site oficial.",
           "O whey BOLD é aprovado pela Anvisa? As páginas do site não mostram número de registro nem de notificação do whey ou das barras. Quem confirma é o rótulo, com a frase de regularização e o número, e a consulta pública da Anvisa.",
@@ -277927,25 +277942,25 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
-              "BOLD 21 g (barra de 60 g), 7 sabores",
+              "BOLD 21 g (barra de 60 g)",
               "21 g",
               "215 a 239 kcal",
               "1,8 g a 5,3 g"
             ],
             [
-              "BOLD 14 g (barra de 40 g), 6 sabores",
+              "BOLD 14 g (barra de 40 g)",
               "14 g",
               "151 a 161 kcal",
               "1,6 g a 3,6 g"
             ],
             [
-              "Crunch, 3 sabores",
+              "Crunch (barra de 60 g)",
               "18 g",
               "209 a 215 kcal",
               "1,8 g a 2,2 g"
             ],
             [
-              "Wafer, 4 sabores",
+              "Wafer (barra de 40 g)",
               "10 g",
               "192 a 202 kcal",
               "2,1 g a 2,8 g"
@@ -278048,7 +278063,7 @@ const reviewsChunk2: unknown[] = [
         ],
         "postParagraphs": [
           "O BOLD 21 g tem o menor custo por proteína declarada nos preços da tabela e custa mais por unidade que o BOLD 14 g. Wafer e Tube são os mais baratos por unidade. A ordem de preço não transforma leite, soja e colágeno em fontes equivalentes, nem responde qual sabor você vai preferir.",
-          "Em 23/11, na Black Friday da loja, as caixas de 21 g custavam de R$ 149 a R$ 159 e as de 14 g, de R$ 99 a R$ 109, conforme o sabor. Com preços assim, a diferença por proteína entre as duas linhas encolhe, e vale refazer a conta com o preço do sabor que você vai comprar.",
+          "Sabores ou caixas mistas em oferta pontual na vitrine reduzem a distância entre as linhas: a Crunch Caixa Mista e o Mousse de Maracujá 21 g a R$ 159,00 saem a R$ 143,10 com 10% (R$ 66,25 e R$ 56,79 por 100 g de proteína), então vale refazer a conta com o preço do sabor escolhido.",
           "O [cupom BOLD](/cupons/bold) CECILIA15 vale no site oficial, para cliente novo e antigo. O nome tem 15. Na Black Friday da loja o código chegou a 20%, e no teste mais recente, fora da campanha, deu 10%: no carrinho, a Caixa Mista do BOLD 21 g foi de R$ 179,00 para R$ 161,10. Confira o resumo antes de pagar. Vale um cupom por pedido.",
           "Para comparar com outras marcas, veja o guia [barra de proteína: qual escolher](/reviews/barra-de-proteina-qual-escolher)."
         ]
@@ -278150,7 +278165,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Quanto o cupom tira: a conta do teste",
         "paragraphs": [
           "No nosso teste, no checkout de 02/12, o CECILIA15 tirou 10% de cada produto, inclusive do whey, que já estava em promoção: o código entrou sobre o preço promocional.",
-          "O preço de vitrine muda, então a conta do seu pedido é a do resumo do checkout."
+          "Juntos na mesma sacola, os dois itens caíram de R$ 368,00 para R$ 331,20, com entrega grátis no resumo. Como o preço de vitrine muda, a conta do seu pedido é sempre a do checkout."
         ],
         "comparisonTable": {
           "caption": "Os dois produtos do carrinho de teste na BOLD Snacks, sem frete. O frete sai pelo CEP no checkout.",
@@ -278265,7 +278280,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Primeiro pedido: o que conferir",
         "bullets": [
-          "**Total com o frete.** O frete sai pelo CEP no checkout e entra no total que você paga.",
+          "**Total com o frete.** O frete sai pelo CEP no checkout e entra no total que você paga. A faixa do topo anuncia frete grátis acima de R$ 249; no nosso teste, uma sacola de R$ 268,00 que caiu para R$ 241,20 com o código manteve a entrega grátis no CEP testado.",
           "**Desistência.** A loja informa que você pode desistir em até 7 dias da entrega, com a embalagem original sem violação do lacre, a nota fiscal e todos os produtos do pedido.",
           "**Rastreio e reenvio.** O rastreio chega por e-mail, e a loja informa reenvio sem custo em erro da transportadora ou da loja, extravio ou roubo."
         ],
@@ -308613,7 +308628,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "450 g, 900 g ou sachê: qual compensa",
         "paragraphs": [
-          "A loja informa: o pacote de 900 g tem 30 doses e custa R$ 329,00; o de 450 g tem 15 doses e custa R$ 189,00; o kit com 10 sachês de 30 g custa R$ 139,00. Os valores são de compra única, em 20/11. A própria loja mostra R$ 10,97 por dose no 900 g e R$ 12,60 no 450 g, e a conta bate."
+          "A loja informa: o pacote de 900 g tem 30 doses e custa R$ 329,00; o de 450 g tem 15 doses e custa R$ 189,00; o kit com 10 sachês de 30 g custa R$ 139,00. Os valores são de compra única. A própria loja mostra R$ 10,97 por dose no 900 g e R$ 12,60 no 450 g, e a conta bate."
         ],
         "comparisonTable": {
           "caption": "Compra única, sem frete e sem código. A dose é de 30 g, com 22 g de proteína. Por 100 g de proteína: preço ÷ (doses × 22) × 100.",
@@ -308754,17 +308769,17 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Sem código, o pacote de 900 g da BOLD fica acima do Max Titanium, da Probiótica e do Black Skull da tabela, em pote ou refil,, no mesmo valor do Dr. Peanut e abaixo do refil da Mais Mu. No pacote de 450 g e no sachê, a BOLD custa menos por proteína que os formatos equivalentes da Mais Mu.",
+          "Sem código, o pacote de 900 g da BOLD fica acima do Max Titanium, da Probiótica e do Black Skull da tabela, em pote ou refil, no mesmo valor do Dr. Peanut e abaixo do refil da Mais Mu. No pacote de 450 g e no sachê, a BOLD custa menos por proteína que os formatos equivalentes da Mais Mu.",
           "Com os 10% do CECILIA15, o pacote de 900 g cai para R$ 44,86 por 100 g de proteína. As outras lojas também têm código nosso, de até 10%, e as contas com eles estão no [melhor whey em 2026](/reviews/melhor-whey-qual-escolher-por-objetivo)."
         ]
       },
       {
-        "heading": "Os cinco sabores do whey BOLD",
+        "heading": "Os sabores do whey BOLD",
         "paragraphs": [
-          "A loja vende o pacote de 900 g em cinco sabores, todos com 22 g de proteína em 30 g. A página traz a tabela de cada um, e elas diferem em calorias, carboidratos e gorduras."
+          "Os sabores do pacote de 900 g declaram 22 g de proteína em 30 g, diferindo em calorias, carboidratos, gorduras e sódio. O sabor Creme de Coco aparece no pacote de 900 g (e em combo com creatina), sem versão avulsa em 450 g ou em sachê na vitrine consultada."
         ],
         "comparisonTable": {
-          "caption": "Tabela da dose de 30 g de cada sabor do pacote de 900 g, segundo a página da loja. Açúcares adicionados: 0 g em todos.",
+          "caption": "Tabela da dose de 30 g de cada sabor do pacote de 900 g na loja oficial (no Creme de Coco, lida da imagem oficial do rótulo). Açúcares adicionados: 0 g em todos.",
           "headers": [
             "Sabor",
             "Calorias",
@@ -308792,6 +308807,15 @@ const reviewsChunk2: unknown[] = [
               "22 g",
               "2,1 g",
               "49 mg"
+            ],
+            [
+              "Creme de Coco",
+              "122 kcal",
+              "3,9 g",
+              "2,3 g",
+              "22 g",
+              "2 g",
+              "45 mg"
             ],
             [
               "Doce de Leite",
@@ -308823,13 +308847,13 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Os ingredientes mudam pouco: o Chocolate leva cacau em pó; o Cookies & Cream, biscoito triturado de cacau zero açúcares; o Doce de Leite, os corantes caramelo IV e amarelo crepúsculo; o Mousse de Morango, morango desidratado, o corante carmim e ácido cítrico. Todos usam sucralose."
+          "Os ingredientes mudam conforme o sabor: o Chocolate leva cacau em pó; o Cookies & Cream, biscoito triturado de cacau zero açúcares; o Creme de Coco, leite de coco em pó (e o mesmo aviso de soja usada na instantaneização visto no Doce de Leite); o Doce de Leite, os corantes caramelo IV e amarelo crepúsculo; o Mousse de Morango, morango desidratado, carmim e ácido cítrico. Todos usam sucralose."
         ]
       },
       {
         "heading": "O whey BOLD na assinatura BOLD Club",
         "paragraphs": [
-          "No BOLD Club, o pacote de 900 g custa R$ 279,65, com entrega mensal ou a cada 2 meses. Pela nossa conta, são R$ 9,32 por dose e R$ 42,37 por 100 g de proteína, sem código. A loja pede permanência mínima de 2 ciclos. O 450 g e os sachês não mostram preço de assinatura.",
+          "No BOLD Club, o pacote de 900 g custa R$ 279,65, com entrega mensal ou a cada 2 meses (Creme de Coco ainda não constava no modal da assinatura na consulta). Pela nossa conta, são R$ 9,32 por dose e R$ 42,37 por 100 g de proteína, sem código. A loja pede permanência mínima de 2 ciclos. O 450 g e os sachês não mostram preço de assinatura.",
           "Comparar a assinatura com a compra única pede atenção: o pacote de 900 g com os 10% do CECILIA15, pela nossa conta, sai a R$ 296,10, acima do preço da assinatura. Não testamos o CECILIA15 na assinatura do whey. Se for assinar, confira o resumo do carrinho para ver se o código entrou."
         ]
       },
@@ -309561,15 +309585,15 @@ const reviewsChunk2: unknown[] = [
         },
         "postParagraphs": [
           "Com o código, a barra sai a R$ 13,43 na 21 g e no Crunch, R$ 9,68 na 14 g e R$ 8,93 no Wafer e no Tube. A ordem entre as linhas não muda.",
-          "Em 23/11, na Black Friday da loja, as caixas de 21 g custavam de R$ 149 a R$ 159 e as de 14 g, de R$ 99 a R$ 109, conforme o sabor; Crunch, a R$ 159; Wafer, de R$ 93 a R$ 109; Tube, de R$ 89 a R$ 109. Com a 21 g e a 14 g nessas faixas, a diferença por proteína entre as duas encolhe, e vale refazer a conta com o preço do sabor que você vai comprar.",
+          "Descontos pontuais da vitrine mudam alguns sabores: o Mousse de Maracujá 21 g e a Crunch Caixa Mista saíam a R$ 159,00 (R$ 143,10 com 10%, ou R$ 56,79 e R$ 66,25 por 100 g de proteína), e o Speculoos em Wafer e Tube estava a R$ 109,00 (R$ 98,10 com 10%). Vale conferir o preço do sabor que você vai comprar.",
           "Quem compara com outras marcas pode ver o guia [barra de proteína: qual escolher](/reviews/barra-de-proteina-qual-escolher)."
         ]
       },
       {
         "heading": "Caixa avulsa, mista ou assinatura",
         "paragraphs": [
-          "A compra avulsa tem o preço da tabela acima, e a loja vende as linhas em caixas por sabor e em caixas mistas. A Caixa Mista da 21 g e a da 14 g seguem o preço da linha. A Caixa Mix, que junta linhas diferentes, custava R$ 139,00 na Black Friday da loja, ou R$ 11,58 por barra; como mistura proteínas diferentes, não calculamos o preço por proteína.",
-          "A assinatura da loja, o BOLD Club, tem entrega mensal ou a cada dois meses. A loja informa 15% sobre os produtos e permanência mínima de dois ciclos de cobrança depois do prazo de arrependimento. No Wafer, o preço de assinatura da página, R$ 114,90, fica cerca de 3% abaixo da compra única, não 15%. Os preços de assinatura por caixa estão na tabela:"
+          "A compra avulsa segue a tabela acima, e a loja vende as linhas em caixas por sabor e em caixas mistas. A Caixa Mista da 21 g e a da 14 g acompanham o preço de tabela da linha, enquanto a Crunch Caixa Mista estava remarcada para R$ 159,00. A Caixa Mix, a R$ 139,00 na vitrine (de R$ 159,00; R$ 125,10 com 10%), reúne 12 unidades entre dois sabores de 21 g, dois de Crunch e dois de Tube.",
+          "A assinatura da loja, o BOLD Club, tem entrega mensal ou a cada dois meses. A loja informa 15% sobre os produtos, frete grátis nas recorrências e permanência mínima de dois ciclos de cobrança depois do prazo de arrependimento. Os preços exibidos no configurador da assinatura estão na tabela:"
         ],
         "comparisonTable": {
           "caption": "Preço da caixa de 12 unidades na assinatura. O por barra é cálculo nosso, sem código.",
@@ -309601,8 +309625,8 @@ const reviewsChunk2: unknown[] = [
             [
               "Wafer",
               "R$ 119,00",
-              "R$ 114,90",
-              "R$ 9,58"
+              "R$ 101,00",
+              "R$ 8,42"
             ],
             [
               "Tube",
@@ -352595,7 +352619,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Como surgiu a BOLD Snacks e onde conferir a reputação",
         "paragraphs": [
           "A BOLD Snacks é uma marca brasileira criada em 2018 em Divinópolis (MG) e vende direto ao consumidor pelo site oficial. A loja informa: a marca reúne hoje mais de 20.000 pontos de venda e estrutura própria, da produção à distribuição.",
-          "Em 2026, o Grupo Ferrero anunciou um acordo para comprar a BOLD; a operação ainda depende de aprovações, e a loja não publicou mudança nos produtos. Para consultar CNPJ, políticas de entrega e trocas, como identificar o site verdadeiro e os números de atendimento, veja [BOLD Snacks é confiável?](/reviews/bold-snacks-e-confiavel) e a análise da [BOLD Snacks no Reclame Aqui](/reviews/bold-snacks-reclame-aqui-nota-reputacao)."
+          "Em 2026, o Grupo Ferrero anunciou um acordo para comprar a BOLD; o fechamento da operação segue sem confirmação pública nas fontes primárias consultadas, e a loja não publicou mudança nos produtos. Para consultar CNPJ, políticas de entrega e trocas, como identificar o site verdadeiro e os números de atendimento, veja [BOLD Snacks é confiável?](/reviews/bold-snacks-e-confiavel) e a análise da [BOLD Snacks no Reclame Aqui](/reviews/bold-snacks-reclame-aqui-nota-reputacao)."
         ]
       },
       {
@@ -352700,7 +352724,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "No teste mais recente, a Caixa Mista de 21 g caiu de R$ 179,00 para R$ 161,10 com o CECILIA15. O whey de 450 g, em promoção na vitrine de R$ 209,00 por R$ 189,00, saiu por R$ 170,10 no mesmo teste: o código entra sobre o preço promocional.",
+          "No teste mais recente, a Caixa Mista de 21 g caiu de R$ 179,00 para R$ 161,10 com o CECILIA15, e o whey de 450 g (em promoção de R$ 209,00 por R$ 189,00) saiu por R$ 170,10; juntos na mesma sacola, somaram R$ 368,00 e caíram para R$ 331,20, com frete grátis.",
           "Entre as caixas, depois do desconto, a de 21 g custa R$ 45,00 a mais que a de 14 g e R$ 54,00 a mais que Wafer e Tube, mas traz 252 g de proteína na caixa, contra 168 g na de 14 g e 120 g em Wafer e Tube.",
           "No whey, o pacote de 450 g sai R$ 45,00 acima da caixa de sachês, rende cinco doses a mais e baixa o custo em R$ 1,17 por preparo."
         ]
@@ -352720,7 +352744,7 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "O cupom CECILIA15 tirou 10% sobre o preço de venda no nosso teste mais recente, embora leve 15 no nome por conta do identificador da parceria; na Black Friday, chegou a 20%. Ele vale no site oficial para clientes novos e antigos, em todas as formas de pagamento, com limite de um cupom por pedido.",
           "Como o percentual aplicado pode mudar com as campanhas da loja, confira sempre o desconto exibido no resumo antes de pagar. Já o cashback da loja (de até 10% de crédito para a compra seguinte, com validade de 60 a 120 dias e limite de abatimento de até 30%) não vale em itens em promoção nem acumula automaticamente com cupons, pelas regras da política de cashback do site. Regra prática, sem teste nosso: pelo regulamento da loja, trate os 10% do cupom como o abatimento imediato do pedido e não conte com saldo de cashback somado na mesma compra.",
-          "No frete, valor e prazo saem pelo CEP no checkout. O cupom não dá frete grátis; a faixa do site anuncia frete grátis acima de R$ 249, e no teste mais recente um pedido de R$ 268,00 (a Caixa Mista com a creatina de 300 g) caiu para R$ 241,20 e manteve a entrega grátis num CEP de São Paulo. Como essa faixa é promocional, simule o seu CEP no carrinho já com o código aplicado. Se precisar desistir ou trocar, a loja prevê devolução em até 7 dias a contar da entrega, com embalagem original de lacre intacto e todos os itens do pedido."
+          "No frete, valor e prazo saem pelo CEP no checkout. O cupom não dá frete grátis; a faixa do site anuncia frete grátis acima de R$ 249, e no teste mais recente um pedido de R$ 268,00 (a Caixa Mista com a creatina de 300 g) caiu para R$ 241,20 e manteve a entrega grátis no CEP testado. Como essa faixa é promocional, simule o seu CEP no carrinho já com o código aplicado. Se precisar desistir ou trocar, a loja prevê devolução em até 7 dias a contar da entrega, com embalagem original de lacre intacto e todos os itens do pedido."
         ],
         "bullets": [
           "No site oficial, adicione os produtos ao carrinho e clique em FINALIZAR na gaveta (feche eventual popup de pré-venda).",

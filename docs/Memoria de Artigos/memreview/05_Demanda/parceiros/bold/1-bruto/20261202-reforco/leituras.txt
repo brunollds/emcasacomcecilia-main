@@ -1,0 +1,139 @@
+# Coleta consolidada v1.2 - BOLD Snacks (slug: bold, codigo CECILIA15)
+Data e janela da coleta: 2026-12-02 (00h00 a 01h05 BRT), no navegador autenticado (GSC e Bing) e em sessao limpa sem login nem dados pessoais (boldsnacks.com.br, checkout Shopify, Reclame Aqui, Autocompletar, SERP, Meta Ads e loja.nutrata.com.br).
+Regra respeitada: o link /discount/CECILIA15 nunca foi aberto; zero lacos em /products.json; zero dados pessoais preenchidos; nenhum pedido finalizado; carrinho esvaziado e confirmado visualmente em 0 itens nas duas passagens pela loja.
+
+========================================================================
+1. NOSSOS DADOS - GOOGLE SEARCH CONSOLE (sc-domain:emcasacomcecilia.com)
+========================================================================
+Periodo exibido (28 dias): 02/11/2026 a 29/11/2026 (primeiras impressoes da BOLD a partir de 18/11/2026).
+Filtro base: Pagina contem "bold" (Web).
+Totais (13 paginas retornadas, todas da BOLD Snacks):
+- Cliques: 8 | Impressoes: 1.583 | CTR media: 0,5% | Posicao media: 8,5
+
+Paginas (28d, Pagina: +bold):
+1. /reviews/black-friday-bold-snacks -> 2 cliques | 226 imp | 0,9% | pos 7,7
+2. /reviews/barra-bold-21g-ou-14g -> 2 cliques | 196 imp | 1,0% | pos 8,4
+3. /reviews/barra-bold-e-boa -> 1 clique | 351 imp | 0,3% | pos 6,8
+4. /reviews/barra-bold-saudavel-rotulo -> 1 clique | 232 imp | 0,4% | pos 5,5
+5. /reviews/bold-snacks-e-confiavel -> 1 clique | 57 imp | 1,8% | pos 10,5
+6. /cupons/bold -> 1 clique | 25 imp | 4,0% | pos 12,9
+7. /reviews/cupom-bold-snacks-primeira-compra -> 0 cliques | 313 imp | 0% | pos 9,3
+8. /reviews/whey-bold-e-bom -> 0 cliques | 61 imp | 0% | pos 8,1
+9. /reviews/bold-snacks-reclame-aqui-nota-reputacao -> 0 cliques | 45 imp | 0% | pos 9,8
+10. /reviews/cupom-bold-snacks-como-usar -> 0 cliques | 41 imp | 0% | pos 14,4
+11. /reviews/bold-snacks-e-boa -> 0 cliques | 15 imp | 0% | pos 33,8
+12. /reviews/loja/bold -> 0 cliques | 11 imp | 0% | pos 34,3
+13. /reviews/barra-bold-bendu-ou-mais-mu -> 0 cliques | 10 imp | 0% | pos 12,2 (publicado em 27/11)
+
+Parcela com/sem marca na mesma base (Pagina: +bold, 28d):
+- Base (Pagina: +bold): 8 cliques | 1.583 imp | CTR 0,5% | pos 8,5 | 71 consultas visiveis
+- Com filtro Consulta: +bold: 1 clique | 482 imp | CTR 0,2% | pos 10,2 | 58 consultas visiveis
+- Diferenca (sem "bold" + consultas omitidas pelo GSC): 7 cliques (87,5%) e 1.101 imp (69,55%); as 13 consultas visiveis sem "bold" (snack friday, snacks black friday, grupo ferrero, barra, avaliacoes, etc.) somam ~16 imp e 0 cliques, logo o grosso da diferenca vem de consultas anonimizadas pelo GSC.
+- Com Pais: Brasil sobre Pagina: +bold: 1 clique | 490 imp | CTR 0,2% | pos 9,9.
+- Evolucao 7d vs 7d anteriores (Pagina: +bold): 23/11-29/11 teve 4 cliques e 1.348 imp (pos 8,4) vs 16/11-22/11 com 4 cliques e 235 imp (pos 8,8), alta de +473,6% nas impressoes.
+- Pistas de IA (hipotese, pos alta e 0 clique): 3 consultas longas com sufixo "envie-me os urls do brasil" somam 9 impressoes entre pos 5,0 e 13,0.
+
+Canibalizacao de cupom (28d, site todo, Regex: cupom.*bold|bold.*cupom|cecilia15):
+- Totais: 0 cliques | 163 imp | pos 11,7 (nenhuma consulta com "cecilia15" pontuou ainda).
+- Consultas: cupom bold (64 imp, pos 13,2), cupom bold snacks (49 imp, pos 12,9), cupom de desconto bold (22 imp, pos 9,1), cupom primeira compra bold (11 imp, pos 6,4), bold cupom (6 imp, pos 7,8), cupom desconto bold (6 imp, pos 12,8), cupom bold snacks primeira compra (5 imp, pos 7,2).
+- Paginas dividindo impressoes: /reviews/cupom-bold-snacks-primeira-compra (143 imp, pos 10,4), /reviews/black-friday-bold-snacks (18 imp, pos 22,1), /reviews/cupom-bold-snacks-como-usar (9 imp, pos 28,9), /reviews/loja/bold (8 imp, pos 28,0), /cupons/bold (4 imp, pos 38,5), /reviews/barra-bold-21g-ou-14g (2 imp, pos 8,5), /reviews/bold-snacks-e-boa (1 imp, pos 60,0), /reviews/bold-snacks-reclame-aqui-nota-reputacao (1 imp, pos 68,0).
+
+Inspecao de URL no Google (13/13 indexadas):
+- /cupons/bold -> Indexada | Last crawl: 19/11/2026 01:41:19
+- /reviews/barra-bold-21g-ou-14g -> Indexada | Last crawl: 20/11/2026 18:20:08
+- /reviews/barra-bold-bendu-ou-mais-mu -> Indexada | Last crawl: 27/11/2026 09:39:29
+- /reviews/barra-bold-e-boa -> Indexada | Last crawl: 28/11/2026 21:39:23
+- /reviews/barra-bold-saudavel-rotulo -> Indexada | Last crawl: 30/11/2026 22:14:49
+- /reviews/black-friday-bold-snacks -> Indexada | Last crawl: 26/11/2026 02:47:14
+- /reviews/bold-snacks-e-boa -> Indexada | Last crawl: 25/11/2026 13:27:19
+- /reviews/bold-snacks-e-confiavel -> Indexada | Last crawl: 01/12/2026 20:40:57
+- /reviews/bold-snacks-reclame-aqui-nota-reputacao -> Indexada | Last crawl: 19/11/2026 13:52:45
+- /reviews/cupom-bold-snacks-como-usar -> Indexada | Last crawl: 19/11/2026 13:33:53
+- /reviews/cupom-bold-snacks-primeira-compra -> Indexada | Last crawl: 24/11/2026 00:23:56
+- /reviews/whey-bold-e-bom -> Indexada | Last crawl: 20/11/2026 17:44:35
+- /reviews/loja/bold -> Indexada | Last crawl: 01/12/2026 18:55:59
+
+========================================================================
+2. NOSSOS DADOS - BING WEBMASTER TOOLS (emcasacomcecilia.com)
+========================================================================
+- Search Performance (30 D: 01/11 a 30/11/2026 e 7 D: 24/11 a 30/11/2026): CSVs completos exportados (206 paginas e 657 keywords em 30 D; 84 paginas e 176 keywords em 7 D) -> 0 paginas e 0 keywords contendo "bold" (0 cliques, 0 impressoes).
+- AI Performance / Copilot Citations (30 D, 3 M e 6 M ate 30/11/2026): dominio totalizou 4.6K citacoes em 30 D e 11.7K em 3 M, mas a busca por "bold" em Pages e Grounding Queries retornou 0 linhas (0 citacoes).
+- URL Inspection individual das 12 URLs no Bing (12/12 "Indexed successfully"):
+  1. /cupons/bold -> Indexed | Discovered 18 Nov 2026 | Last crawl 18 Nov 2026 18:27
+  2. /reviews/barra-bold-21g-ou-14g -> Indexed | Discovered 20 Nov 2026 | Last crawl 20 Nov 2026 17:04
+  3. /reviews/barra-bold-bendu-ou-mais-mu -> Indexed | Discovered 27 Nov 2026 | Last crawl 27 Nov 2026 07:58
+  4. /reviews/barra-bold-e-boa -> Indexed | Discovered 18 Nov 2026 | Last crawl 18 Nov 2026 19:33 (defasado vs updatedAt 24/11)
+  5. /reviews/barra-bold-saudavel-rotulo -> Indexed | Discovered 24 Nov 2026 | Last crawl 24 Nov 2026 00:08
+  6. /reviews/black-friday-bold-snacks -> Indexed | Discovered 18 Nov 2026 | Last crawl 30 Nov 2026 13:06
+  7. /reviews/bold-snacks-e-boa -> Indexed | Discovered 25 Nov 2026 | Last crawl 25 Nov 2026 10:39
+  8. /reviews/bold-snacks-e-confiavel -> Indexed | Discovered 18 Nov 2026 | Last crawl 18 Nov 2026 19:38
+  9. /reviews/bold-snacks-reclame-aqui-nota-reputacao -> Indexed | Discovered 18 Nov 2026 | Last crawl 18 Nov 2026 19:33
+  10. /reviews/cupom-bold-snacks-como-usar -> Indexed | Discovered 18 Nov 2026 | Last crawl 18 Nov 2026 19:33
+  11. /reviews/cupom-bold-snacks-primeira-compra -> Indexed | Discovered 18 Nov 2026 | Last crawl 18 Nov 2026 19:33
+  12. /reviews/whey-bold-e-bom -> Indexed | Discovered 20 Nov 2026 | Last crawl 29 Nov 2026 14:06
+
+========================================================================
+3. INTERESSE EXTERNO (AUTOCOMPLETAR, TRENDS, SERP, META ADS, CADE, YOPRO)
+========================================================================
+- Google Autocomplete (30/30 prefixos, hl=pt-BR, gl=BR):
+  * Bateria 1: "cupom bold " mostra forte colisao com o app Bolt (7 de 10 sugestoes), mas traz "cupom bold snacks", "cupom bold mercado livre" e "cupom bold influencer"; "cupom bold snacks " traz "primeira compra" e "cupom desconto bold snacks"; "bold snacks e " traz "saudavel", "brasileira", "de onde", "bom", "confiavel", "vendida", "quem e o dono"; "bold ferrero " traz 10 sugestoes sobre valor e compra.
+  * Bateria 2: "barra bold " (21g, proteina, 40g, 14g, doce de leite, 60g, cookies and cream, crunch, wafer); "barra bold tem " (acucar, lactose, quantas calorias, gluten, whey, leite); "whey bold " (900g, e bom, morango, baunilha, chocolate, cookies, tabela nutricional, sache, 450g); "creatina bold " (e boa, 300g, e pura, tabela nutricional, tem selo creapure).
+  * Bateria 3: linhas Crunch, Tube (pistache, avela 40g, speculoos), Wafer (40g 10g proteina), 21g, Caixa Mista, Pistache, Ovomaltine e Chocomalte.
+  * Bateria 4 (duelos): "barra de proteina bold ou yopro", "barra nutrata ou bold", "whey bold ou growth / dux / adaptogen / integralmedica / max titanium", "adaptogen ou bold"; sem duelo formado em "bold ou mais mu" e "bold ou dr peanut".
+- Google Trends (Brasil, 90d, ancora "barra bold"): BLOQUEADO por HTTP 429 em /trends/api/widgetdata/* (parada imediata conforme PROGRAMA.md secao 7; print salvo em trends-bold-429-erro-0212.webp).
+- Google SERP e AI Overviews (02/12/2026):
+  * "cupom bold snacks": AI Overview ativo citando codigos de campanha da propria loja; emcasacomcecilia.com ja aparece em #6 organico (/reviews/cupom-bold-snacks-primeira-compra).
+  * "barra bold e boa": emcasacomcecilia.com ja aparece em #5 organico (/reviews/barra-bold-e-boa).
+  * "whey bold e bom", "creatina bold e boa" e "barra de proteina bold ou yopro": todas com AI Overview ativo.
+- Acordo Ferrero + BOLD Snacks (Barrind) no CADE:
+  * Sem anuncio oficial de fechamento (closing) entre 18/11 e 02/12/2026; /pages/sobre-nos continua sem citar a Ferrero.
+  * Na busca secundaria ("barrind" ferrero cade), o agregador Atlas Publico (06/04/2026) indexou despacho de 02/04/2026 no DOU aprovando sem restricoes o ato entre Ferrero do Brasil e Barrind, mas a fonte primaria in.gov.br rejeitou a leitura por WAF (Support ID 572286198714900906). Por regra editorial, o texto publicado retira "depende da aprovacao do Cade" sem citar o agregador secundario.
+- Ficha oficial da barra Nutrata YoPRO (BO10 - loja.nutrata.com.br em 02/12/2026):
+  * Em yopro.com.br/produtos/ (Danone) constam apenas bebidas e iogurtes.
+  * Em https://loja.nutrata.com.br/barras-de-proteina/nutrata-yopro (MMC Industria de Produtos Nutraceuticos Ltda., CNPJ 17.103.570/0001-00) ha 2 SKUs ativos (sem Cappuccino), ambos em display c/ 12 barras de 55 g por R$ 150,00 (R$ 12,50/barra; R$ 83,33 por 100 g de proteina):
+    1) Chocolate (55 g, 4a imagem oficial da embalagem, NOVA FORMULA): 229 kcal, 15 g carb (2,7 g acucares totais, 0 g adicionados), 15 g proteinas, 11 g gorduras totais (8,5 g saturadas, 0 g trans), 5 g fibras, 99 mg sodio. CONTEM LACTOSE. NAO CONTEM GLUTEN.
+    2) Morango com Chocolate Branco (55 g, 4a imagem oficial da embalagem): 233 kcal, 16 g carb (2,7 g acucares totais, 0 g adicionados), 15 g proteinas, 11 g gorduras totais (8,5 g saturadas, 0 g trans), 5 g fibras, 99 mg sodio. CONTEM LACTOSE. NAO CONTEM GLUTEN.
+- Meta Ads Library (02/12/2026, pagina oficial BOLD Snacks): ~62 anuncios ativos; nova leva iniciada em 01/12 foca em Monte sua Caixa, combos e nova BOLD Chocomalte.
+
+========================================================================
+4. VITRINE, PRECOS, ROTULOS E ASSINATURA (boldsnacks.com.br em 02/12/2026)
+========================================================================
+- Home e menu: faixa do topo anuncia "FRETE GRATIS ACIMA DE R$ 249"; item "BLACK BOLD" saiu do menu superior (ficaram LINHAS, COLECOES, PROMOS, CONTATO e B CLUB). Cards de preco cheio estampam selo proprio da loja de 10% (nao citado nos nossos textos).
+- /pages/politicas-promocoes: pagina deixada pela loja ainda com o cabecalho da "Fase 3: Pre-Black (18/11/2026 a 22/11/2026)" + regras permanentes de BOLD BOX progressivo; sem regulamento de dezembro e sem brindes por faixa no checkout.
+- Top 12 Mais Vendidos (/collections/mais-vendidos): (1) BOLD Caixa Mista R$ 179,00; (2) Wafer Caixa Mista R$ 119,00; (3) Tube Caixa Mista R$ 119,00; (4) Caixa Mista 14g R$ 129,00; (5) Wafer Chocolate ao Leite R$ 119,00; (6) Crunch Caixa Mista R$ 159,00 (de R$ 179,00); (7) BOLD Caixa Mix R$ 139,00 (de R$ 159,00); (8-10) Whey 900g Chocolate ao Leite, Cookies & Cream e Milkshake de Baunilha a R$ 329,00 (de R$ 349,00); (11) Bombom Crocante 14g R$ 129,00; (12) Doce de Leite 21g R$ 179,00.
+- Precos de compra unica em 02/12/2026:
+  * BOLD 21 g (60 g, 12 un.): R$ 179,00 na Caixa Mista e em 6 sabores; Mousse de Maracuja a R$ 159,00 (de R$ 179,00). Chocomalte 21 g exibe 6,3 g de saturadas na tabela HTML, mas ainda repete "46,3g" no texto corrido.
+  * BOLD 14 g (40 g, 12 un.): R$ 129,00 na Caixa Mista 14g e nos 6 sabores. Cookies Black 14 g possui tabela HTML publicada (157 kcal, 11 g carb, 2,5 g acucares totais, 0 g adicionados, 14 g proteina, 7,1 g gorduras, 4,4 g saturadas, 2,6 g fibras, 72 mg sodio; foto secundaria da galeria ainda mostra Chocomalte).
+  * BOLD Crunch (60 g, 18 g prot., 12 un.): R$ 179,00 nos 3 sabores avulsos (Brigadeiro, Cookies & Cream, Morango & Chantilly) e R$ 159,00 na Caixa Mista.
+  * BOLD Wafer (40 g, 10 g prot., 12 un.): R$ 119,00 na Caixa Mista, Chocolate ao Leite, Chocolate Branco e Avela; Speculoos a R$ 109,00.
+  * BOLD Tube (40 g, 10 g prot., 12 un.): R$ 119,00 na Caixa Mista, Trufa de Chocolate, Avela e Pistache; Speculoos a R$ 109,00; Pacoca esgotado na consulta (R$ 109,00).
+  * BOLD Caixa Mix (12 un. em 6 sabores: 2 de 21 g, 2 de Crunch e 2 de Tube): R$ 139,00 (de R$ 159,00).
+  * BOLD Whey 3W (dose 30 g, 22 g prot.):
+    - Pacote 900 g (30 doses): R$ 329,00 (de R$ 349,00). Sabores ativos: Chocolate ao Leite, Cookies & Cream, Doce de Leite, Milkshake de Baunilha, Mousse de Morango e novidade Creme de Coco (/products/bold-whey-coco-900g: 122 kcal, 3,9 g carb, 2,3 g acucares totais, 0 g adicionados, 22 g proteinas, 2 g gorduras totais, 1,2 g saturadas, 0,2 g fibra, 45 mg sodio; leva leite de coco em po; contem derivados de leite e soja da instantaneizacao, contem lactose e contem gluten; so existe em 900 g e no combo com creatina a R$ 299,00).
+    - Pacote 450 g (15 doses): R$ 189,00 (de R$ 209,00), sem Creme de Coco.
+    - Kit 10 saches 30 g: R$ 139,00 (de R$ 159,00), sem Creme de Coco.
+  * Creatina BOLD 300 g (/products/bold-creatina): R$ 89,00, em estoque; frente da embalagem diz "Creatina Monohidratada 100% Pura, 3g por dose, 100 doses, 300g", mas a pagina nao traz tabela nutricional HTML, lista de ingredientes, selo Creapure nem laudo de pureza.
+- Precos de assinatura no modal oficial de /pages/bold-club em 02/12/2026:
+  * BOLD 21 g: R$ 152,00 | BOLD 14 g: R$ 109,00 | Crunch: R$ 152,00 | Wafer: R$ 101,00 (caiu dos R$ 114,90 de novembro!) | Tube: R$ 101,00 | BOLD Mix: R$ 135,00 | Whey 900 g: R$ 279,65 (Creme de Coco ainda fora do modal).
+
+========================================================================
+5. QUATRO TESTES REAIS NO CHECKOUT SHOPIFY COM CECILIA15 (02/12/2026)
+========================================================================
+1) Teste A (Compra unica, 1 item):
+   - 1x BOLD Caixa Mista (21 g): R$ 179,00 -> CECILIA15 (-R$ 17,90, 10% OFF) -> Subtotal R$ 161,10 (Frete R$ 10,40 no CEP preenchido -> Total R$ 171,50).
+2) Teste B (Compra unica, 2 itens, acumulando sobre promocao):
+   - 1x BOLD Caixa Mista (R$ 179,00 -> -R$ 17,90 -> R$ 161,10) + 1x BOLD Whey Chocolate ao Leite 450 g (de R$ 209,00 por R$ 189,00 -> -R$ 18,90 -> R$ 170,10) = R$ 368,00 -> Subtotal R$ 331,20 (-R$ 36,80, 10% OFF), Frete GRATIS e zero brinde automatico.
+3) Teste de piso do Frete Gratis (R$ 249):
+   - 1x BOLD Caixa Mista (R$ 179,00 -> -R$ 17,90 -> R$ 161,10) + 1x BOLD Creatina 300 g (R$ 89,00 -> -R$ 8,90 -> R$ 80,10) = R$ 268,00 bruto -> Subtotal R$ 241,20 (-R$ 26,80), mantendo Frete GRATIS no checkout (Total R$ 241,20).
+4) Teste C (Assinatura BOLD Club Mensal):
+   - 1x BOLD Caixa Mista Mensal (R$ 152,00) + 1x BRINDE - KIT BOLD CHOCOMALTE 14G (GRATIS) -> CECILIA15 (-R$ 15,20, 10% OFF) -> Subtotal R$ 136,80, Frete GRATIS, Total R$ 136,80 (Economia total R$ 15,21).
+
+========================================================================
+6. RECLAME AQUI (reclameaqui.com.br/empresa/bold-snacks/ em 02/12/2026)
+========================================================================
+- Empresa verificada, CNPJ 28.866.724/0001-31, 6 anos na plataforma, alerta contra golpe "48 barras de proteina por 99,90" mantido.
+- 6 meses (01/06/2026 a 30/11/2026): Reputacao BOA | Nota 7,6/10 | 127 reclamacoes | 100% respondidas (0 aguardando) | 47 avaliadas | 80,9% resolvidas | 63,8% voltariam | Nota consumidor 6,45 | Tempo medio 6 dias e 1 hora.
+- 12 meses (01/12/2025 a 30/11/2026): Reputacao BOA | Nota 7,7/10 | 362 reclamacoes | 100% respondidas | 173 avaliadas | 82,7% resolvidas | 63,6% voltariam | Nota consumidor 6,35 | Tempo medio 4 dias e 19 horas.
+- 2025: Otima 8,2/10 (195 rec., 81,3% resolvidas). 2024: Boa 7,4/10 (299 rec., 74,8% resolvidas).
+- Geral (02/12/2023 a 01/12/2026): Reputacao BOA | Nota 7,7/10 | 844 reclamacoes | 100% respondidas | 405 avaliadas | 79,8% resolvidas | 65,9% voltariam | Nota consumidor 6,57 | Tempo medio 4 dias e 4 horas.
+- Principais problemas (aba Geral): Atraso na entrega 22,13% (187), Produto nao recebido (160), Propaganda enganosa (135), Ma qualidade (85); Produto Barra de Proteina 49,82% (421); Categoria Alimentos Diet e Light 40,59% (343).

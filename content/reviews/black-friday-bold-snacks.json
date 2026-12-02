@@ -73,7 +73,7 @@
       "heading": "A campanha da BOLD teve fases",
       "paragraphs": [
         "A campanha foi a Black BOLD 2026. A fase que conferimos, a Fase 3: Pré-Black, valia só no site oficial, até 22/11, às 23h59 de Brasília, pelo regulamento.",
-        "Cada fase tinha condições próprias, independentes das outras, e a loja dizia que não havia prorrogação automática. A Black Friday acabou; numa nova ação da loja, vale o regulamento dela."
+        "Cada fase tinha condições próprias, independentes das outras, e a loja dizia que não havia prorrogação automática. Na leitura pós-campanha, o item Black BOLD saiu do menu superior da loja, os brindes automáticos por faixa deixaram de entrar no checkout e as caixas voltaram ao preço de tabela, mantendo descontos pontuais em sabores e caixas selecionadas."
       ]
     },
     {
@@ -123,7 +123,7 @@
     {
       "heading": "A conta com o cupom na campanha",
       "paragraphs": [
-        "A tabela registra em que faixa cada carrinho caía depois dos 20% da campanha. No teste mais recente, com 10%, a Caixa Mista de 21 g saiu de R$ 179,00 por R$ 161,10."
+        "A tabela registra em que faixa cada carrinho caía depois dos 20% da campanha. Nos testes mais recentes, com 10% fora da campanha, a Caixa Mista de 21 g saiu de R$ 179,00 por R$ 161,10, e a sacola com Caixa Mista e whey de 450 g caiu de R$ 368,00 para R$ 331,20, com frete grátis e sem brinde de faixa."
       ],
       "comparisonTable": {
         "caption": "Valor dos produtos após os 20% da campanha, sem frete e sem eventuais centavos cobrados por brindes. Apenas Caixa Mista e whey de 450 g passaram pelo carrinho; os outros cenários são cálculos. A coluna de brindes seguia o regulamento, não uma garantia de checkout.",
@@ -211,7 +211,7 @@
     {
       "heading": "Prazo de entrega e o que conferir",
       "paragraphs": [
-        "A loja entrega em todo o Brasil, e o prazo e o frete saem pelo CEP no checkout. Durante a campanha, o regulamento avisava que a demanda de Black Friday podia causar atrasos.",
+        "A loja entrega em todo o Brasil, e o prazo e o frete saem pelo CEP no checkout. A faixa do topo do site anuncia frete grátis acima de R$ 249; no teste pós-campanha, uma sacola de R$ 268,00 que caiu para R$ 241,20 com o código manteve a entrega grátis no CEP testado. Durante a campanha, o regulamento avisava que a demanda de Black Friday podia causar atrasos.",
         "Segundo o perfil da marca no Reclame Aqui, o atraso na entrega é o problema mais frequente. O quadro completo está em [BOLD Snacks no Reclame Aqui: nota e reclamações](/reviews/bold-snacks-reclame-aqui-nota-reputacao)."
       ],
       "bullets": [
@@ -229,5 +229,6 @@
         "O CECILIA15 vale na assinatura? Sim. No teste mais recente, deu 10% na adesão ao BOLD Club, sobre o preço da assinatura. As cobranças seguintes seguem as regras da assinatura; confira a recorrência e o compromisso mínimo antes de assinar."
       ]
     }
-  ]
+  ],
+  "bodyDatesReason": "campanha"
 }
