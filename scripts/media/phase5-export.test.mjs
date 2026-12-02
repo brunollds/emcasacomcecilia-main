@@ -6,7 +6,7 @@ import path from 'node:path';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import test from 'node:test';
-import { formatReport, gitAttributesPattern, validatePhase5 } from './phase5-export.mjs';
+import { formatReport, gitAttributesPattern, newRecoveryCommits, validatePhase5 } from './phase5-export.mjs';
 
 const execFileAsync = promisify(execFile);
 
@@ -322,6 +322,29 @@ test('mídia verificada fora do mapa sai do manifesto só pelo registro, mesmo s
 
     const retiredValue = { version: 1, retired: [retiredEntry(eames, { wasMapped: false, recoveryCommit, reason: 'original fora do Git; bytes no commit antigo' })] };
     await assert.doesNotReject(validatePhase5({ repoRoot: fixture.root, retiredValue }));
+  } finally {
+    await rm(fixture.root, { recursive: true, force: true });
+  }
+});
+
+test('--base compara com a base do PR: o candidato já commitado não serve de base para ele mesmo', async () => {
+  const fixture = await makeFixture();
+  try {
+    const base = await headSha(fixture.root);
+    await writeFixtureState(fixture, { ...fixture.manifest, assets: [] }, {});
+    await rm(path.join(fixture.root, fixture.first.source_path));
+    await execFileAsync('git', ['add', '-A'], { cwd: fixture.root });
+    await execFileAsync('git', ['commit', '--quiet', '-m', 'tira a mídia sem registro'], { cwd: fixture.root });
+    await assert.doesNotReject(validatePhase5({ repoRoot: fixture.root }));
+    await assert.rejects(validatePhase5({ repoRoot: fixture.root, baseRevision: base }), /previously exported (?:manifest )?entry removed/);
+    await assert.rejects(validatePhase5({ repoRoot: fixture.root, baseRevision: 'nao-existe' }), /cannot resolve Git baseline nao-existe/);
+
+    await retireFirst(fixture, [retiredEntry(fixture.first, { recoveryCommit: base })]);
+    await execFileAsync('git', ['add', '-A'], { cwd: fixture.root });
+    await execFileAsync('git', ['commit', '--quiet', '-m', 'registra a aposentadoria'], { cwd: fixture.root });
+    await assert.doesNotReject(validatePhase5({ repoRoot: fixture.root, baseRevision: base }));
+    assert.deepEqual(await newRecoveryCommits({ repoRoot: fixture.root, baseRevision: base }), [base]);
+    assert.deepEqual(await newRecoveryCommits({ repoRoot: fixture.root }), []);
   } finally {
     await rm(fixture.root, { recursive: true, force: true });
   }

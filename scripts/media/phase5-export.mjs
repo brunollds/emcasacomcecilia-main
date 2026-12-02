@@ -15,13 +15,15 @@ const START_MARKER = '# BEGIN MANAGED PHASE5 CDN EXPORT ALLOWLIST';
 const END_MARKER = '# END MANAGED PHASE5 CDN EXPORT ALLOWLIST';
 
 function parseArgs(argv) {
-  const options = { check: false, write: false, json: false };
+  const options = { check: false, write: false, json: false, recoveryCommits: false };
   for (let index = 0; index < argv.length; index += 1) {
     const argument = argv[index];
     if (argument === '--check') options.check = true;
     else if (argument === '--write') options.write = true;
     else if (argument === '--json') options.json = true;
     else if (argument === '--repo-root') options.repoRoot = argv[++index];
+    else if (argument === '--base') options.base = argv[++index];
+    else if (argument === '--recovery-commits') options.recoveryCommits = true;
     else if (argument === '--help' || argument === '-h') options.help = true;
     else throw new Error(`Unknown argument: ${argument}`);
   }
@@ -86,15 +88,15 @@ function gitPath(relativePath) {
   return relativePath;
 }
 
-async function gitHeadSha(repoRoot) {
+async function resolveCommit(repoRoot, revision) {
   try {
-    const { stdout } = await execFileAsync('git', ['rev-parse', '--verify', 'HEAD^{commit}'], {
+    const { stdout } = await execFileAsync('git', ['rev-parse', '--verify', '--end-of-options', `${revision}^{commit}`], {
       cwd: repoRoot,
       encoding: 'utf8',
     });
     return stdout.trim();
   } catch (error) {
-    fail(`cannot resolve Git HEAD: ${error.message}`);
+    fail(`cannot resolve Git baseline ${revision}: ${error.message}`);
   }
 }
 
@@ -107,7 +109,7 @@ async function readHeadJson(repoRoot, headSha, relativePath) {
     });
     return JSON.parse(stdout);
   } catch (error) {
-    fail(`cannot read Git HEAD baseline ${relativePath}: ${error.message}`);
+    fail(`cannot read Git baseline ${relativePath}: ${error.message}`);
   }
 }
 
@@ -236,7 +238,7 @@ function readHeadJsonOptional(repoRoot, headSha, relativePath, fallback) {
   try {
     return JSON.parse(execFileSync('git', ['show', `${headSha}:${gitPath(relativePath)}`], { cwd: repoRoot, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024, stdio: ['ignore', 'pipe', 'ignore'] }));
   } catch (error) {
-    if (error instanceof SyntaxError) fail(`Git HEAD baseline ${relativePath} is not valid JSON`);
+    if (error instanceof SyntaxError) fail(`Git baseline ${relativePath} is not valid JSON`);
     return fallback;
   }
 }
@@ -262,12 +264,13 @@ function assertMonotonicBaseline(currentMap, currentManifest, baselineMap, basel
   }
 }
 
+// baseRevision: contra o que comparar (o HEAD no commit local; no CI, a base do PR, porque lá o HEAD é o próprio candidato).
 // presenceRoot: onde conferir que o original aposentado saiu (o disco, ou a árvore extraída do candidato).
-export async function validatePhase5({ repoRoot = DEFAULT_REPO_ROOT, manifestPath = 'data/media-manifest.json', mapPath = 'src/lib/generated/media-delivery-map.json', attributesPath = '.gitattributes', fallbackPath = 'scripts/media/local-fallback-media.json', retiredPath = RETIRED_LEDGER_PATH, manifestValue, mapValue, attributesValue, fallbackValue, retiredValue, presenceRoot } = {}) {
+export async function validatePhase5({ repoRoot = DEFAULT_REPO_ROOT, baseRevision = 'HEAD', manifestPath = 'data/media-manifest.json', mapPath = 'src/lib/generated/media-delivery-map.json', attributesPath = '.gitattributes', fallbackPath = 'scripts/media/local-fallback-media.json', retiredPath = RETIRED_LEDGER_PATH, manifestValue, mapValue, attributesValue, fallbackValue, retiredValue, presenceRoot } = {}) {
   const resolvedRoot = path.resolve(repoRoot);
   const manifest = manifestValue ?? await readJson(resolvedRoot, manifestPath);
   const map = mapValue ?? await readJson(resolvedRoot, mapPath);
-  const headSha = await gitHeadSha(resolvedRoot);
+  const headSha = await resolveCommit(resolvedRoot, baseRevision);
   const baselineManifest = await readHeadJson(resolvedRoot, headSha, manifestPath);
   const baselineMap = await readHeadJson(resolvedRoot, headSha, mapPath);
   let fallback = fallbackValue;
@@ -362,6 +365,24 @@ export async function validatePhase5({ repoRoot = DEFAULT_REPO_ROOT, manifestPat
   };
 }
 
+// Os commits de recuperação das entradas que o registro ganhou desde a base: o CI os busca antes do --check,
+// porque o checkout raso não traz o histórico.
+export async function newRecoveryCommits({ repoRoot = DEFAULT_REPO_ROOT, baseRevision = 'HEAD', retiredPath = RETIRED_LEDGER_PATH } = {}) {
+  const resolvedRoot = path.resolve(repoRoot);
+  const baseSha = await resolveCommit(resolvedRoot, baseRevision);
+  let current;
+  try {
+    current = JSON.parse(await readFile(path.join(resolvedRoot, retiredPath), 'utf8'));
+  } catch (error) {
+    if (error.code !== 'ENOENT') fail(`cannot read retired ledger: ${error.message}`);
+    return [];
+  }
+  const baseline = readHeadJsonOptional(resolvedRoot, baseSha, retiredPath, emptyRetiredLedger());
+  assertRetiredShape(current, 'current');
+  assertRetiredShape(baseline, 'baseline');
+  return [...new Set(current.retired.slice(baseline.retired.length).map((entry) => entry.recovery_commit))];
+}
+
 function assertNoBroadPublicRules(attributes) {
   const outsideManaged = attributes.replace(/# BEGIN MANAGED PHASE5 CDN EXPORT ALLOWLIST[\s\S]*?# END MANAGED PHASE5 CDN EXPORT ALLOWLIST\s*/g, '');
   for (const line of outsideManaged.split(/\r?\n/)) {
@@ -386,10 +407,14 @@ export function formatReport(result) {
 async function main() {
   const options = parseArgs(process.argv.slice(2));
   if (options.help) {
-    process.stdout.write('Usage: node scripts/media/phase5-export.mjs [--check|--write] [--json] [--repo-root PATH]\n');
+    process.stdout.write('Usage: node scripts/media/phase5-export.mjs [--check|--write|--recovery-commits] [--json] [--repo-root PATH] [--base REV]\n');
     return;
   }
-  const result = await validatePhase5({ repoRoot: options.repoRoot });
+  if (options.recoveryCommits) {
+    for (const sha of await newRecoveryCommits({ repoRoot: options.repoRoot, baseRevision: options.base })) process.stdout.write(`${sha}\n`);
+    return;
+  }
+  const result = await validatePhase5({ repoRoot: options.repoRoot, baseRevision: options.base });
   if (options.write) {
     const { writeFile } = await import('node:fs/promises');
     await writeFile(path.join(path.resolve(options.repoRoot ?? DEFAULT_REPO_ROOT), '.gitattributes'), result.expectedAttributes, 'utf8');

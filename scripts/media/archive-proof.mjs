@@ -5,6 +5,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { createMediaResolver } from '../../src/lib/media-delivery.mjs';
 import { validateMediaAssetAvailability } from './video-asset-proof.mjs';
+import { RETIRED_LEDGER_PATH, emptyRetiredLedger, gitBlobDigest, validateRetiredLedger } from './phase5-export.mjs';
 
 // Unmapped leftovers from 9cd4f16, not a growable exception for future articles.
 const legacy = JSON.parse(readFileSync(new URL('./legacy-archive-media.json', import.meta.url), 'utf8'));
@@ -39,15 +40,32 @@ function readGitJson(repoDir, revision, relativePath, fallback) {
   }
 }
 
+function inRevision(repoDir, revision, relativePath) {
+  return spawnSync('git', ['cat-file', '-e', `${revision}:${relativePath}`], { cwd: repoDir, stdio: 'ignore' }).status === 0;
+}
+
+// Entre o que está no ar (baseline) e o que vai (target), uma mídia só sai do mapa pela política
+// local explícita ou pelo registro de aposentadoria do target, validado contra o baseline.
 export function assertGitMediaTransition(repoDir, baselineRevision, targetRevision) {
   const baselineMap = readGitJson(repoDir, baselineRevision, 'src/lib/generated/media-delivery-map.json');
   const baselineManifest = readGitJson(repoDir, baselineRevision, 'data/media-manifest.json');
   const targetMap = readGitJson(repoDir, targetRevision, 'src/lib/generated/media-delivery-map.json');
   const targetManifest = readGitJson(repoDir, targetRevision, 'data/media-manifest.json');
   const fallback = readGitJson(repoDir, targetRevision, 'scripts/media/local-fallback-media.json', {});
+  const retiredByUrl = validateRetiredLedger({
+    retired: readGitJson(repoDir, targetRevision, RETIRED_LEDGER_PATH, emptyRetiredLedger()),
+    baselineRetired: readGitJson(repoDir, baselineRevision, RETIRED_LEDGER_PATH, emptyRetiredLedger()),
+    map: targetMap,
+    manifest: targetManifest,
+    baselineMap,
+    baselineManifest,
+    isPresent: (sourcePath) => inRevision(repoDir, targetRevision, sourcePath),
+    recoveryDigest: (commit, sourcePath) => gitBlobDigest(repoDir, commit, sourcePath),
+  });
   const baselineAssets = new Map(baselineManifest.assets.map((entry) => [entry.local_url, entry]));
   const targetAssets = new Map(targetManifest.assets.map((entry) => [entry.local_url, entry]));
   for (const [localUrl, remoteUrl] of Object.entries(baselineMap)) {
+    if (retiredByUrl.has(localUrl)) continue;
     const before = baselineAssets.get(localUrl);
     const after = targetAssets.get(localUrl);
     if (targetMap[localUrl] === remoteUrl && before && after && before.sha256 === after.sha256) continue;

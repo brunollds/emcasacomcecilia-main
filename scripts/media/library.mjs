@@ -59,7 +59,7 @@ const EXPECTED_MIMES = new Map([
 ]);
 
 const IGNORED_REFERENCE_DIRS = new Set(['.git', '.next', 'node_modules', 'tmp']);
-const TEXT_REFERENCE_EXTENSIONS = new Set(['.css', '.html', '.htm', '.js', '.jsx', '.json', '.md', '.mdx', '.mjs', '.scss', '.ts', '.tsx', '.txt', '.xml', '.yaml', '.yml']);
+export const TEXT_REFERENCE_EXTENSIONS = new Set(['.css', '.html', '.htm', '.js', '.jsx', '.json', '.md', '.mdx', '.mjs', '.scss', '.ts', '.tsx', '.txt', '.xml', '.yaml', '.yml']);
 
 export function toPosix(value) {
   return value.replaceAll(path.sep, '/').replaceAll('\\', '/');
