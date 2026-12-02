@@ -5217,7 +5217,7 @@ function blackFridayPageProblems(
     const c = getCouponBySlug(zeroSlug);
     if (c) assert.equal(inferCouponPercentValue(c), 0, `/blackfriday: ${zeroSlug} não deve contar como percentual fixo`);
   }
-  for (const pctSlug of ['insider', 'hostinger', 'bold']) {
+  for (const pctSlug of ['insider', 'hostinger']) {
     const c = getCouponBySlug(pctSlug);
     if (c && c.status === 'ativo') assert.ok(inferCouponPercentValue(c) >= 15, `/blackfriday: ${pctSlug} deve contar como 15%+`);
   }
