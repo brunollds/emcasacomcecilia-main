@@ -149681,7 +149681,7 @@ const reviewsChunk1: unknown[] = [
           "Os potes têm pesos diferentes, então a comparação é pelo preço por 100 g, já com os 10% de cada código."
         ],
         "comparisonTable": {
-          "caption": "Preços conferidos nos sites em 01/12/2026. A última coluna é calculada com 10% de desconto de cada código, sem frete.",
+          "caption": "Preços conferidos no site da Dr. Peanut em 30/11/2026 e no da La Ganexa em 01/12/2026. A última coluna é calculada com 10% de desconto de cada código, sem frete.",
           "headers": [
             "Marca e tamanho",
             "Preço do pote no site",
@@ -247698,7 +247698,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "O cupom soma com o preço promocional, com regra própria nos kits",
         "paragraphs": [
           "Nos produtos testados, o CECILIA soma com o preço promocional e dá 10% OFF. No teste da página do [cupom La Ganexa](/cupons/la-ganexa), em 13 de novembro de 2026, um carrinho de quatro itens com preço promocional caiu de R$ 264,40 para R$ 237,96.",
-          "A loja informa que o Kit 2 Doce de Leite e o Kit 2 Brigadeiro de Colher não acumulam com cupom. Na conferência de 1º de dezembro de 2026, o checkout aceitou o CECILIA nos dois juntos: o Kit 2 Doce de Leite (R$ 104,99) e o Kit 2 Brigadeiro (R$ 83,99) somaram R$ 188,98 e saíram por R$ 170,08, com R$ 18,90 de desconto. Confira a linha de descontos antes de pagar. O passo a passo está em [como usar o cupom CECILIA na La Ganexa](/reviews/cupom-la-ganexa-como-usar)."
+          "A loja informa que o Kit 2 Doce de Leite e o Kit 2 Brigadeiro de Colher não acumulam com cupom. Em 1º de dezembro, o checkout aceitou o CECILIA nos dois juntos: o Kit 2 Doce de Leite (R$ 104,99) e o Kit 2 Brigadeiro (R$ 83,99) somaram R$ 188,98 e saíram por R$ 170,08, com R$ 18,90 de desconto. Confira a linha de descontos antes de pagar. O passo a passo está em [como usar o cupom CECILIA na La Ganexa](/reviews/cupom-la-ganexa-como-usar)."
         ]
       },
       {
@@ -247742,7 +247742,7 @@ const reviewsChunk1: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "A tabela não traz o preço riscado da loja: mostra o preço conferido no site. Os cinco itens acima mantiveram o mesmo valor de novembro na abertura de dezembro, enquanto o Kit 2 Doce de Leite Zero de 400 g passou de R$ 127,99 para R$ 104,99.",
+          "A tabela não traz o preço riscado da loja: mostra o preço conferido no site. Os cinco itens mantiveram o valor de novembro.",
           "Preços e estoque podem mudar a qualquer momento; compare o valor exibido na página antes de fechar."
         ],
         "images": [
@@ -247777,7 +247777,7 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "Frete, brinde e entrega na campanha",
+        "heading": "Frete, brinde e entrega",
         "paragraphs": [
           "O frete grátis vale acima de R$ 250 no Sul e no Sudeste e de R$ 350 nas demais regiões, e o mínimo conta depois do cupom. Por exemplo: um carrinho de R$ 270 no Sudeste cai para R$ 243 com o código e fica sem o frete grátis. Aplique o código, informe o CEP e confira o frete antes de pagar. Pela regra da loja, o Kit 2 Doce de Leite não conta para o mínimo.",
           "Nas compras acima de R$ 180, a loja manda um brinde surpresa, por tempo limitado ou enquanto durarem os estoques. Esse valor também é contado depois de descontos e cupons.",
@@ -247804,7 +247804,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Perdeu a Black Friday da La Ganexa: ainda vale comprar?",
         "paragraphs": [
-          "Como a maior parte dos produtos acompanhados manteve os preços promocionais de novembro, o Kit 2 Doce de Leite ficou mais barato na virada para dezembro e o CECILIA continua ativo com 10% OFF, quem perdeu o Esquenta segue encontrando condições próximas ou melhores nos itens conferidos.",
+          "A maior parte dos produtos acompanhados manteve o preço promocional de novembro, e o Kit 2 Doce de Leite ficou mais barato. O CECILIA continua ativo, com 10% OFF. Quem perdeu o Esquenta encontra, nesses itens, o mesmo preço ou um preço menor.",
           "Para pagar com o CECILIA, monte o carrinho no site, clique em Finalizar a compra e, no checkout seguro da loja (seguro.lojalaganexa.com.br), toque em Inserir cupom de desconto, digite CECILIA e confira a linha Descontos."
         ],
         "emphasis": "Com a maior parte dos preços mantida depois do Esquenta e o CECILIA ativo, vale comprar o que já estava na lista, conferindo se o carrinho ainda passa do mínimo do frete grátis da região após o desconto.",
@@ -248694,7 +248694,7 @@ const reviewsChunk1: unknown[] = [
           "O prazo de consumo pesa na escolha do tamanho: fechado, o pote vale por um ano; depois de aberto, fica na geladeira entre 4 °C e 7 °C por até 7 dias. A loja não vende o pote de 250 g avulso, apenas no kit de três unidades."
         ],
         "comparisonTable": {
-          "caption": "Embalagens de Doce de Leite Zero da mesma leitura, sem frete. A última coluna aplica os 10% do CECILIA.",
+          "caption": "Embalagens de Doce de Leite Zero, com o preço do site e sem frete. A última coluna aplica os 10% do CECILIA.",
           "headers": [
             "Opção",
             "Peso total",
@@ -248723,7 +248723,7 @@ const reviewsChunk1: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "O Kit 2 de 400 g tem o menor custo por 100 g (R$ 94,49 no total com o código), enquanto o kit com potes menores de 250 g facilita abrir um pote por vez dentro dos 7 dias de geladeira. Pela regra escrita da loja, o Kit 2 não acumula com cupom nem entra no cálculo do frete grátis, mas o checkout aceitou o CECILIA nos testes: confira a linha Descontos e o envio antes de pagar.",
+          "O Kit 2 de 400 g tem o menor custo por 100 g (R$ 94,49 no total com o código), enquanto o kit com potes menores de 250 g facilita abrir um pote por vez dentro dos 7 dias de geladeira. Pela regra escrita da loja, o Kit 2 não acumula com cupom nem entra no cálculo do frete grátis, mas o checkout aceitou o CECILIA no nosso teste: confira a linha Descontos e o envio antes de pagar.",
           "Suspiro, panqueca, alfajor e brigadeiro de colher também têm versões avulsas e kits no site; veja a conta em [kit ou avulso na La Ganexa](/reviews/kit-la-ganexa-ou-avulso-qual-sai-mais-barato)."
         ],
         "images": [
@@ -257862,7 +257862,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "O cupom CECILIA vale em kit?",
         "paragraphs": [
-          "Vale. No checkout seguro da loja, o [cupom La Ganexa](/cupons/la-ganexa) foi aceito nos dois kits que a página de regras diz não acumularem com cupom: o Kit 2 Doce de Leite Zero (R$ 104,99) e o Kit 2 Brigadeiro de Colher (R$ 83,99) somaram R$ 188,98 e caíram para R$ 170,08, equivalendo a R$ 94,49 e R$ 75,59. O desconto é de 10% nos kits e nos avulsos, então o cupom não muda quem ganha a comparação: kit e avulso caem na mesma proporção.",
+          "Vale. No checkout seguro da loja, o [cupom La Ganexa](/cupons/la-ganexa) foi aceito nos dois kits que a página de regras diz não acumularem com cupom: o Kit 2 Doce de Leite Zero (R$ 104,99) e o Kit 2 Brigadeiro de Colher (R$ 83,99) somaram R$ 188,98 e caíram para R$ 170,08, o que dá R$ 94,49 e R$ 75,59 por kit. O desconto é de 10% nos kits e nos avulsos, então o cupom não muda quem ganha a comparação: kit e avulso caem na mesma proporção.",
           "A página do Kit 2 Brigadeiro repete a regra e diz que o desconto já está aplicado, e a regra escrita avisa que o Kit 2 Doce de Leite não conta para o mínimo do frete grátis. Como a regra escrita e o checkout divergem no desconto, confira a linha Descontos antes de pagar. O cupom vale em todas as formas de pagamento, e a loja não dá desconto extra no Pix."
         ],
         "comparisonTable": {
@@ -258182,7 +258182,7 @@ const reviewsChunk1: unknown[] = [
         "postParagraphs": [
           "Para pagar com o CECILIA, monte o carrinho no site, clique em Finalizar a compra e, no checkout seguro da loja (seguro.lojalaganexa.com.br), toque em Inserir cupom de desconto, digite CECILIA e confira a linha Descontos."
         ],
-        "emphasis": "Para gastar menos em potes iguais, o Kit 2 Doce de Leite Zero e o Kit 4 Brigadeiro de Colher empatam na maior economia sobre os avulsos; nos suspiros e nos cookies, compre só a quantidade de que precisa, sem esperar vantagem do kit.",
+        "emphasis": "Em potes iguais, o Kit 2 Doce de Leite Zero e o Kit 4 Brigadeiro de Colher dão a maior economia sobre os avulsos; nos suspiros e nos cookies, compre só a quantidade de que precisa, sem esperar vantagem do kit.",
         "links": [
           {
             "label": "Ir para a La Ganexa com o CECILIA",

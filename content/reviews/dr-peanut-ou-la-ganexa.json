@@ -339,7 +339,7 @@
         "Os potes têm pesos diferentes, então a comparação é pelo preço por 100 g, já com os 10% de cada código."
       ],
       "comparisonTable": {
-        "caption": "Preços conferidos nos sites em 01/12/2026. A última coluna é calculada com 10% de desconto de cada código, sem frete.",
+        "caption": "Preços conferidos no site da Dr. Peanut em 30/11/2026 e no da La Ganexa em 01/12/2026. A última coluna é calculada com 10% de desconto de cada código, sem frete.",
         "headers": [
           "Marca e tamanho",
           "Preço do pote no site",
