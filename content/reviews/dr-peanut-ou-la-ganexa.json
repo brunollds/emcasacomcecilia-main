@@ -18,7 +18,7 @@
   "metaDescription": "DREMCASACOMCECILIA (10%) na Dr. Peanut e CECILIA (10%) na La Ganexa: qual pasta de amendoim escolher pelo rótulo e pelo preço por 100 g.",
   "publishedAt": "25 de outubro de 2026",
   "publishedAtISO": "2026-10-25",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-01",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/dr-peanut/dr-peanut-ou-la-ganexa-capa-v3.webp",
@@ -29,7 +29,7 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "Sem vencedora: a La Ganexa anuncia zero lactose em três pastas; a Dr. Peanut, preço igual entre sabores. Com DREMCASACOMCECILIA (Dr. Peanut) e CECILIA (La Ganexa), a Dr. Peanut de 250 g custa menos por 100 g que as sobremesas de 450 g; no 1 kg, a La Ganexa vence a de 600 g em sete de dez sabores."
+        "Sem vencedora: a La Ganexa anuncia zero lactose em três pastas; a Dr. Peanut cobra o mesmo preço entre sabores do mesmo tamanho. Com DREMCASACOMCECILIA (Dr. Peanut) e CECILIA (La Ganexa), a Dr. Peanut de 250 g custa menos por 100 g que as sobremesas de 450 g; no 1 kg, a La Ganexa vence na maioria dos sabores."
       ]
     },
     {
@@ -45,19 +45,14 @@
         ],
         "rows": [
           [
-            "Sabores de pasta à venda",
-            "11",
-            "13"
-          ],
-          [
             "Pasta só de amendoim",
             "Não tem",
             "Natural e Crocante, com amendoim torrado na lista"
           ],
           [
             "Lactose, pela página",
-            "Os 11 sabores: a página diz “CONTÉM LACTOSE”",
-            "Natural, Crocante e Avelã Vegana: a página diz “zero lactose”; as outras dizem que contêm lactose, e a página da Mousse não traz a lista de ingredientes"
+            "Os sabores da marca: a página diz “CONTÉM LACTOSE”",
+            "Natural, Crocante e Avelã Vegana: a página diz “zero lactose”; as outras dizem que contêm lactose"
           ],
           [
             "Adoçantes na lista",
@@ -77,7 +72,7 @@
         ]
       },
       "postParagraphs": [
-        "Na Dr. Peanut, Banoffee e Chocolate Branco saem só no pote de 600 g; Avelã, Bombom Italiano, Caramelo Salgado, Doce de Leite e Leite em Pó, só no de 250 g. Na La Ganexa, Mousse de Brigadeiro, Pistache e Caramelo e Flor de Sal existem só em 450 g. A Dr. Peanut não vende 1 kg, e a La Ganexa não vende pasta de 250 g nem de 600 g."
+        "Na Dr. Peanut, Banoffee, Beijinho e Chocolate Branco saem só no pote de 600 g; Avelã, Bombom Italiano, Caramelo Salgado, Doce de Leite e Leite em Pó, só no de 250 g. Na La Ganexa, Mousse de Brigadeiro, Pistache e Caramelo e Flor de Sal saem em 450 g. A Dr. Peanut não vende 1 kg, e a La Ganexa não vende pasta de 250 g nem de 600 g."
       ],
       "links": [
         {
@@ -112,7 +107,7 @@
         "Os sabores ficam bem próximos em proteína, e o açúcar total muda mais de um para outro. Os sabores um a um estão em [Dr. Peanut, sabor por sabor](/reviews/dr-peanut-melhor-sabor)."
       ],
       "comparisonTable": {
-        "caption": "Tabela publicada pela Dr. Peanut, por 100 g, dos 11 sabores à venda.",
+        "caption": "Tabela publicada pela Dr. Peanut, por 100 g, dos sabores comparados.",
         "headers": [
           "Sabor",
           "Proteína",
@@ -129,11 +124,18 @@
             "160 mg"
           ],
           [
-            "Banoffee",
+            "[Banoffee](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-banoffee/p?skuId=124)",
             "17 g",
             "6,7 g",
             "18 g",
             "147 mg"
+          ],
+          [
+            "[Beijinho](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-beijinho/p?skuId=71)",
+            "19 g",
+            "10 g",
+            "8 g",
+            "187 mg"
           ],
           [
             "[Bombom Italiano](https://www.drpeanut.com.br/pasta-de-amendoim-sabor-bombom-italiano/p)",
@@ -221,7 +223,7 @@
         "Na La Ganexa, a proteína muda mais de um sabor para outro: Natural, Crocante e Avelã Vegana ficam no topo, e o Caramelo e Flor de Sal, no fim. Os sabores um a um estão em [La Ganexa é boa?](/reviews/la-ganexa-e-boa)."
       ],
       "comparisonTable": {
-        "caption": "Tabela publicada pela La Ganexa, por 100 g. A loja publica a mesma tabela para a Natural e a Crocante. A Mousse de Brigadeiro fica fora, porque a página não traz tabela; o Cookies também, porque o pote de 450 g e o de 1 kg trazem tabelas com valores diferentes. “Não informa”: a tabela não traz a linha.",
+        "caption": "Tabela publicada pela La Ganexa, por 100 g. A loja publica a mesma tabela para a Natural e a Crocante. O sabor Cookies fica de fora porque os potes de 450 g e de 1 kg exibem tabelas com valores diferentes. “Não informa”: a tabela não traz a linha.",
         "headers": [
           "Sabor",
           "Proteína",
@@ -280,6 +282,13 @@
             "139 mg"
           ],
           [
+            "[Mousse de Brigadeiro](https://lojalaganexa.com.br/products/mousse-de-brigadeiro)",
+            "19 g",
+            "10 g",
+            "8,5 g",
+            "109 mg"
+          ],
+          [
             "[Pistache](https://lojalaganexa.com.br/products/pistache-com-whey-protein)",
             "19 g",
             "7 g",
@@ -320,7 +329,7 @@
     {
       "heading": "Lactose, glúten e adoçantes",
       "paragraphs": [
-        "Entre as duas marcas, a La Ganexa oferece opções anunciadas como zero lactose: Natural, Crocante e Avelã Vegana. As páginas dos 11 sabores da Dr. Peanut declaram “CONTÉM LACTOSE” e “NÃO CONTÉM GLÚTEN”.",
+        "Entre as duas marcas, a La Ganexa oferece opções anunciadas como zero lactose: Natural, Crocante e Avelã Vegana. As páginas dos sabores da Dr. Peanut declaram “CONTÉM LACTOSE” e “NÃO CONTÉM GLÚTEN”.",
         "A La Ganexa diz que todos os sabores são feitos sem glúten. Os adoçantes de cada marca estão no quadro do começo: mudam de pote para pote, então leia a lista do sabor que escolher."
       ]
     },
@@ -330,7 +339,7 @@
         "Os potes têm pesos diferentes, então a comparação é pelo preço por 100 g, já com os 10% de cada código."
       ],
       "comparisonTable": {
-        "caption": "Preços lidos nos sites em 13 de novembro de 2026. A última coluna é calculada com 10% de desconto, sem frete. As duas lojas estavam em campanha.",
+        "caption": "Preços conferidos nos sites em 01/12/2026. A última coluna é calculada com 10% de desconto de cada código, sem frete.",
         "headers": [
           "Marca e tamanho",
           "Preço do pote no site",
@@ -371,7 +380,7 @@
         "Com os dois códigos aplicados, Natural e Crocante de 450 g da La Ganexa custam menos por 100 g que os potes de 250 g e de 600 g da Dr. Peanut. São pastas só de amendoim; a Dr. Peanut não oferece essa opção. Entre as pastas de sobremesa, a de 250 g da Dr. Peanut custa menos por 100 g que as de 450 g da La Ganexa."
       ],
       "bullets": [
-        "No pote de 1 kg, a La Ganexa fica abaixo da Dr. Peanut de 600 g em sete dos dez sabores: Natural, Crocante, Avelã Vegana, Chocolate Branco Crocante, Chocrante, Doce de Leite com Castanha de Caju e Cookies (este entra pelo preço; só a tabela de rótulo dele ficou de fora). Leitinho e Leitinho Black ficam um centavo acima, e o Creme de Avelã, bem acima.",
+        "No pote de 1 kg, a La Ganexa fica abaixo da Dr. Peanut de 600 g na maioria dos sabores: Natural, Crocante, Avelã Vegana, Chocolate Branco Crocante, Chocrante, Doce de Leite com Castanha de Caju e Cookies (este entra pelo preço; só a tabela de rótulo dele ficou de fora). Leitinho e Leitinho Black ficam um centavo acima, e o Creme de Avelã, bem acima.",
         "Mousse de Brigadeiro, Pistache e Caramelo e Flor de Sal, com o código, ficam acima das duas Dr. Peanut."
       ],
       "images": [
@@ -404,7 +413,7 @@
       "bullets": [
         "**Quer pasta sem adoçante na lista:** Natural ou Crocante, da La Ganexa. A Avelã Vegana, da mesma marca, tem sucralose.",
         "**Quer pote pequeno de sobremesa, com o mesmo preço em todos os sabores:** a Dr. Peanut de 250 g. Na La Ganexa, os de 450 g de sobremesa começam em R$ 10,00 por 100 g, com o código.",
-        "**Quer pasta que a página diz sem lactose:** Natural, Crocante ou Avelã Vegana, da La Ganexa. Os 11 sabores da Dr. Peanut dizem que contêm lactose.",
+        "**Quer pasta que a página diz sem lactose:** Natural, Crocante ou Avelã Vegana, da La Ganexa. Os sabores da Dr. Peanut dizem que contêm lactose.",
         "**Quer chegar ao frete grátis com um pedido menor:** a Dr. Peanut, com o mínimo mais baixo nas duas faixas de região.",
         "**Quer mais proteína por 100 g:** Natural, Crocante ou Avelã Vegana, da La Ganexa, com 24 g. Na Dr. Peanut, a Avelã e o Leite em Pó chegam a 20 g.",
         "**Quer menos açúcares totais:** Cookies & Cream e Brownie, da Dr. Peanut; na La Ganexa, a Avelã Vegana, quase empatada.",
@@ -413,8 +422,8 @@
       ],
       "postParagraphs": [
         "Cada código vale só na loja dele. Na La Ganexa, monte o carrinho no site, clique em Finalizar a compra e, no checkout seguro da loja (seguro.lojalaganexa.com.br), toque em Inserir cupom de desconto, digite CECILIA e confira a linha Descontos. Na Dr. Peanut, digite o DREMCASACOMCECILIA no campo de cupom e confira o desconto no resumo do pedido.",
-        "A La Ganexa informa que o Kit 2 Doce de Leite e o Kit 2 Brigadeiro de Colher não acumulam com cupom, mas no nosso teste o checkout aceitou o CECILIA nos dois. Confira a linha Descontos antes de pagar.",
-        "Os preços são de campanha nas duas lojas e mudam. Refaça a conta com o preço do dia antes de comprar, e confira o frete no carrinho. Com restrição ou dúvida sobre dieta, fale com nutricionista ou médico."
+        "A La Ganexa informa que o Kit 2 Doce de Leite e o Kit 2 Brigadeiro de Colher não acumulam com cupom, mas no nosso teste o checkout aceitou o CECILIA nos dois juntos. Confira a linha Descontos antes de pagar.",
+        "Preços e promoções mudam nas duas lojas. Refaça a conta com o valor exibido na página antes de comprar, e confira o frete no carrinho. Com restrição ou dúvida sobre dieta, fale com nutricionista ou médico."
       ],
       "links": [
         {
@@ -436,9 +445,9 @@
       "bullets": [
         "Qual é o cupom da Dr. Peanut e o da La Ganexa? O cupom da Dr. Peanut é DREMCASACOMCECILIA e o da La Ganexa é CECILIA, os dois com 10% OFF no site oficial de cada loja, em todas as formas de pagamento. Cada código vale só na loja dele, em pedidos separados.",
         "Dr. Peanut ou La Ganexa, qual é melhor? Depende do que você procura: a La Ganexa tem três pastas anunciadas como zero lactose, duas delas só de amendoim, e a Dr. Peanut tem pote pequeno de sobremesa com o mesmo preço em todos os sabores. Os perfis estão no capítulo do veredito.",
-        "Qual pasta de amendoim não tem lactose? Natural, Crocante e Avelã Vegana, da La Ganexa, cuja página diz “zero lactose”. Os 11 sabores da Dr. Peanut dizem que contêm.",
-        "Qual sai mais barata por 100 g? Com 10% nas duas lojas, a Natural e a Crocante, nos dois tamanhos da La Ganexa, são as mais baratas da lista. No 1 kg, a La Ganexa fica abaixo da Dr. Peanut de 600 g em sete dos dez sabores. Entre as sobremesas, a Dr. Peanut de 250 g fica abaixo das de 450 g da La Ganexa. Frete à parte.",
-        "Os cupons somam com a promoção? Nos testes, sim. A La Ganexa informa que o Kit 2 Doce de Leite e o Kit 2 Brigadeiro de Colher não acumulam com cupom, mas no nosso teste o checkout aceitou o CECILIA nos dois. Confira a linha “Descontos” antes de pagar."
+        "Qual pasta de amendoim não tem lactose? Natural, Crocante e Avelã Vegana, da La Ganexa, cuja página diz “zero lactose”. Os sabores da Dr. Peanut dizem que contêm.",
+        "Qual sai mais barata por 100 g? Com 10% nas duas lojas, a Natural e a Crocante, nos dois tamanhos da La Ganexa, são as mais baratas da lista. No 1 kg, a La Ganexa fica abaixo da Dr. Peanut de 600 g na maioria dos sabores. Entre as sobremesas, a Dr. Peanut de 250 g fica abaixo das de 450 g da La Ganexa. Frete à parte.",
+        "Os cupons somam com a promoção? Nos testes, sim. A La Ganexa informa que o Kit 2 Doce de Leite e o Kit 2 Brigadeiro de Colher não acumulam com cupom, mas no nosso teste o checkout aceitou o CECILIA nos dois juntos. Confira a linha “Descontos” antes de pagar."
       ]
     }
   ],
@@ -449,7 +458,7 @@
       "La Ganexa: você quer pasta só de amendoim, pasta que a página diz sem lactose ou o pote de 1 kg, mais barato por 100 g na maioria dos sabores."
     ],
     "skipIf": [
-      "Dr. Peanut: você precisa de pasta sem lactose; os 11 sabores dizem que contêm.",
+      "Dr. Peanut: você precisa de pasta sem lactose; os sabores da marca dizem que contêm.",
       "La Ganexa: você quer pasta de sobremesa em pote pequeno; as de 450 g saem mais caras por 100 g que a Dr. Peanut de 250 g, com os dois códigos.",
       "As duas: você evita maltitol e sucralose e quer pasta de sobremesa; as de sobremesa com lista na página levam ao menos um dos dois."
     ]

@@ -16,7 +16,7 @@
   },
   "publishedAt": "13 de novembro de 2026",
   "publishedAtISO": "2026-11-13",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-01",
   "draft": false,
   "isNew": true,
   "imageFit": "contain",
@@ -106,7 +106,7 @@
       "heading": "Promoção, kits e Pix: o que soma",
       "bullets": [
         "**Promoção do site.** Soma. O desconto entra sobre o preço promocional, como no carrinho do teste.",
-        "**Kit 2 Doce de Leite e Kit 2 Brigadeiro de Colher.** A página de regras das promoções da loja diz que esses dois kits não acumulam com cupom. No nosso teste, o checkout aceitou o CECILIA nos dois: o Kit 2 Brigadeiro foi de R$ 83,99 para R$ 75,59, e o Kit 2 Doce de Leite, de R$ 127,99 para R$ 115,19. Como a regra escrita e o checkout não dizem a mesma coisa, confira a linha “Descontos” antes de pagar.",
+        "**Kit 2 Doce de Leite e Kit 2 Brigadeiro de Colher.** A página de regras das promoções da loja diz que esses dois kits não acumulam com cupom. No nosso teste no checkout, o CECILIA entrou nos dois juntos: o Kit 2 Doce de Leite (R$ 104,99) e o Kit 2 Brigadeiro (R$ 83,99) somaram R$ 188,98 e caíram para R$ 170,08, com R$ 18,90 de desconto. Como a regra escrita e o checkout não dizem a mesma coisa, confira a linha “Descontos” antes de pagar.",
         "**Forma de pagamento.** O cupom vale em todas as formas de pagamento do checkout, e a loja não dá desconto a mais no Pix. No cartão, parcela em até 3 vezes sem juros; de 4 a 12 vezes, com juros da operadora."
       ]
     },

@@ -17,7 +17,7 @@
   "metaDescription": "O cupom CECILIA dá 10% OFF também nos kits La Ganexa. Veja a conta de kit contra pote avulso nos mais vendidos e onde o kit não compensa.",
   "publishedAt": "15 de novembro de 2026",
   "publishedAtISO": "2026-11-15",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-01",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/laganexa/kit-la-ganexa-ou-avulso-qual-sai-mais-barato-capa-v2.webp",
@@ -69,11 +69,11 @@
     {
       "heading": "O cupom CECILIA vale em kit?",
       "paragraphs": [
-        "Vale. No checkout seguro da loja, o [cupom La Ganexa](/cupons/la-ganexa) foi aceito nos dois kits que a página de regras diz não acumularem com cupom: o Kit 2 Brigadeiro de Colher foi de R$ 83,99 para R$ 75,59, e o Kit 2 Doce de Leite, de R$ 127,99 para R$ 115,19. O desconto é de 10% nos kits e nos avulsos, então o cupom não muda quem ganha a comparação: kit e avulso caem na mesma proporção.",
-        "A página do Kit 2 Brigadeiro repete a regra e diz que o desconto já está aplicado. Como a regra escrita e o checkout não dizem a mesma coisa, confira a linha Descontos antes de pagar. O cupom vale em todas as formas de pagamento, e a loja não dá desconto extra no Pix."
+        "Vale. No checkout seguro da loja, o [cupom La Ganexa](/cupons/la-ganexa) foi aceito nos dois kits que a página de regras diz não acumularem com cupom: o Kit 2 Doce de Leite Zero (R$ 104,99) e o Kit 2 Brigadeiro de Colher (R$ 83,99) somaram R$ 188,98 e caíram para R$ 170,08, equivalendo a R$ 94,49 e R$ 75,59. O desconto é de 10% nos kits e nos avulsos, então o cupom não muda quem ganha a comparação: kit e avulso caem na mesma proporção.",
+        "A página do Kit 2 Brigadeiro repete a regra e diz que o desconto já está aplicado, e a regra escrita avisa que o Kit 2 Doce de Leite não conta para o mínimo do frete grátis. Como a regra escrita e o checkout divergem no desconto, confira a linha Descontos antes de pagar. O cupom vale em todas as formas de pagamento, e a loja não dá desconto extra no Pix."
       ],
       "comparisonTable": {
-        "caption": "Preços das páginas da La Ganexa em 23/11/2026, com o Esquenta Black Friday no ar, sem frete. O Kit 2 Brigadeiro e o Kit 2 Doce de Leite com o CECILIA foram lidos no checkout; nos demais, 10% sobre o preço da página.",
+        "caption": "Preços das páginas da La Ganexa em 01/12/2026, sem frete. O Kit 2 Brigadeiro e o Kit 2 Doce de Leite foram testados juntos no checkout com o CECILIA; nos demais, 10% sobre o preço da página.",
         "headers": [
           "Kit",
           "Preço da página",
@@ -92,8 +92,8 @@
           ],
           [
             "[Kit 2 Doce de Leite Zero 400 g](https://lojalaganexa.com.br/products/kit-2-doce-de-leite-zero-400g)",
-            "R$ 127,99",
-            "R$ 115,19"
+            "R$ 104,99",
+            "R$ 94,49"
           ],
           [
             "[Kit 2 Pastas sabor Leitinho 450 g](https://lojalaganexa.com.br/products/kit-2-pastas-sabor-leitinho-450g)",
@@ -138,9 +138,9 @@
       ]
     },
     {
-      "heading": "Kit de potes iguais: o kit ganha, e mais ainda no de quatro",
+      "heading": "Kit de potes iguais: o kit ganha, com empate no topo",
       "paragraphs": [
-        "Nos kits de dois ou quatro potes iguais, o kit saiu mais barato que os mesmos potes comprados avulsos. A diferença cresce com a quantidade: no Brigadeiro de Colher, o kit de quatro economiza quase seis vezes o que o kit de dois economiza."
+        "Nos kits de dois ou quatro potes iguais, o kit saiu mais barato que os mesmos potes comprados avulsos. O Kit 2 Doce de Leite Zero e o Kit 4 Brigadeiro de Colher empatam na maior economia sobre os avulsos; no Brigadeiro de Colher, o kit de quatro economiza quase seis vezes o que o kit de dois economiza."
       ],
       "comparisonTable": {
         "caption": "Mesmo produto, sabor, tamanho e número de potes nos dois lados, com o CECILIA e sem frete. Preços unitários antes do cupom: Brigadeiro de Colher 250 g, R$ 44,99; Doce de Leite Zero 400 g, R$ 69,99; pasta Leitinho 450 g, R$ 59,99.",
@@ -165,9 +165,9 @@
           ],
           [
             "[Kit 2 Doce de Leite Zero 400 g](https://lojalaganexa.com.br/products/kit-2-doce-de-leite-zero-400g)",
-            "R$ 115,19",
+            "R$ 94,49",
             "R$ 125,98",
-            "R$ 10,79"
+            "R$ 31,49"
           ],
           [
             "[Kit 2 Pastas sabor Leitinho 450 g](https://lojalaganexa.com.br/products/kit-2-pastas-sabor-leitinho-450g)",
@@ -193,7 +193,7 @@
         "Nos suspiros, o kit custa o mesmo que a opção de mesma quantidade da página do produto: o Kit 10 Suspiros sai pelo preço da opção de 10 unidades, e o Kit 3, pelo da opção de 3. Tanto faz comprar pelo kit ou pela página do sabor; perto do mínimo do frete grátis, confira no carrinho se o kit conta."
       ],
       "comparisonTable": {
-        "caption": "Mesmas condições da primeira tabela. Os suspiros de Tradicional, Caramelo e Pistache têm os mesmos preços.",
+        "caption": "Mesmas condições da primeira tabela. Os suspiros de Tradicional, Caramelo, Pistache, Bala de Coco e Maracujá têm os mesmos preços.",
         "headers": [
           "Opção",
           "Preço da página",
@@ -381,7 +381,7 @@
         "O kit só compensa quando junta potes iguais ou itens que a página não vende em opção de quantidade. Pelas contas acima:"
       ],
       "bullets": [
-        "**Potes iguais:** o [Kit 4 Brigadeiro de Colher 250 g](https://lojalaganexa.com.br/products/kit-4-brigadeiro-de-colher-250g) é o que mais economiza, R$ 31,47 sobre os quatro potes avulsos; o [Kit 2 Pastas sabor Leitinho 450 g](https://lojalaganexa.com.br/products/kit-2-pastas-sabor-leitinho-450g) poupa R$ 15,29.",
+        "**Potes iguais:** o [Kit 2 Doce de Leite Zero 400 g](https://lojalaganexa.com.br/products/kit-2-doce-de-leite-zero-400g) e o [Kit 4 Brigadeiro de Colher 250 g](https://lojalaganexa.com.br/products/kit-4-brigadeiro-de-colher-250g) empatam na maior economia da tabela (R$ 31,49 e R$ 31,47 sobre os potes avulsos); o [Kit 2 Pastas sabor Leitinho 450 g](https://lojalaganexa.com.br/products/kit-2-pastas-sabor-leitinho-450g) poupa R$ 15,29.",
         "**Provar sabores:** o [Kit Degustação de Alfajores](https://lojalaganexa.com.br/products/kit-alfajor-todos-sabores-50g) economiza R$ 14,83 sobre os seis alfajores avulsos, e o [Kit Degustação Xagadinho](https://lojalaganexa.com.br/products/kit-degustacao-1-xagadinho-pizza-e-1-xagadinho-cebola-e-salsa), R$ 6,21.",
         "**Suspiros e cookies:** o kit custa o mesmo que a opção de mesma quantidade; compre por onde a página do sabor oferecer.",
         "**Pasta de amendoim:** o [Kit Degustação Pasta de Amendoim](https://lojalaganexa.com.br/products/kit-degustacao-com-6-pastas-de-150g-un-1-leitinho-1-pistache-1-caramelo-1-creme-de-avela-1-chocrante-e-1-cookies) custa mais por 100 g que os potes de 450 g de Leitinho, Cookies e Chocrante, e serve para provar seis sabores."
@@ -389,7 +389,7 @@
       "postParagraphs": [
         "Para pagar com o CECILIA, monte o carrinho no site, clique em Finalizar a compra e, no checkout seguro da loja (seguro.lojalaganexa.com.br), toque em Inserir cupom de desconto, digite CECILIA e confira a linha Descontos."
       ],
-      "emphasis": "Para gastar menos, eu compraria o Kit 4 Brigadeiro de Colher, que economiza R$ 31,47 sobre os quatro potes avulsos; nos suspiros e nos cookies, eu compraria só a quantidade de que preciso, sem esperar vantagem do kit.",
+      "emphasis": "Para gastar menos em potes iguais, o Kit 2 Doce de Leite Zero e o Kit 4 Brigadeiro de Colher empatam na maior economia sobre os avulsos; nos suspiros e nos cookies, compre só a quantidade de que precisa, sem esperar vantagem do kit.",
       "links": [
         {
           "label": "Ir para a La Ganexa com o CECILIA",
