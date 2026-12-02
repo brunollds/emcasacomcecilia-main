@@ -1,0 +1,247 @@
+{
+  "id": 1638,
+  "slug": "kit-degustacao-la-ganexa",
+  "locale": "pt",
+  "title": "Kit degustação La Ganexa: o que vem em cada um e quanto sai com o CECILIA",
+  "seoTitle": "Kit degustação La Ganexa: o que vem em cada um",
+  "type": "Guia de Compra",
+  "category": "guias-praticos-utilidade",
+  "reviewKind": "guia",
+  "author": {
+    "name": "Cecília Mauad",
+    "slug": "cecilia-mauad",
+    "role": "Em Casa com Cecília",
+    "initials": "CM",
+    "url": "/sobre"
+  },
+  "description": "Sabores, pesos e preços dos sete kits de degustação da La Ganexa, com o cupom CECILIA aplicado no checkout, custo por unidade e por 100 g e ingredientes.",
+  "metaDescription": "CECILIA dá 10% OFF nos kits de degustação La Ganexa. Veja os sete kits da loja, os sabores incluídos e o preço por unidade e por 100 g.",
+  "publishedAt": "2 de dezembro de 2026",
+  "publishedAtISO": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "draft": false,
+  "isNew": true,
+  "image": "/images/reviews/laganexa/kit-degustacao-la-ganexa-capa.webp",
+  "imageAlt": "Cinco sachês de suspiro proteico e dois pacotes de Xagadinho da La Ganexa, com logo da marca e o título Kit degustação La Ganexa",
+  "imageFit": "contain",
+  "imageAspect": "landscape",
+  "pros": [],
+  "cons": [],
+  "decision": {
+    "takeIf": [
+      "Você quer provar sabores variados da La Ganexa no mesmo pedido antes de escolher um sabor único.",
+      "Você busca menor desembolso inicial em pasta de amendoim com os potes de 150 g, que não existem avulsos na loja.",
+      "Você quer comparar rapidamente peso líquido, alergênicos e custo por unidade e por 100 g com 10% OFF."
+    ],
+    "skipIf": [
+      "Você evita lactose ou alergênicos como amendoim, leite, soja, ovo e pistache: confira os ingredientes e os alergênicos de cada sabor antes de comprar.",
+      "Você conta com o frete grátis sem olhar o carrinho: o mínimo de pedido grátis é apurado depois do cupom."
+    ]
+  },
+  "cta": {
+    "text": "Se um kit de degustação da La Ganexa faz sentido para o seu pedido, abra a loja oficial e aplique CECILIA no checkout seguro.",
+    "label": "Ir para a La Ganexa",
+    "url": "https://lojalaganexa.com.br/",
+    "sponsored": true
+  },
+  "coupon": "CECILIA",
+  "affiliate": "la-ganexa",
+  "editorialNote": "Preços e testes no carrinho feitos na loja pública, sem uso dos produtos. Podemos receber comissão.",
+  "relatedArticles": [
+    {
+      "slug": "la-ganexa-e-boa"
+    },
+    {
+      "slug": "kit-la-ganexa-ou-avulso-qual-sai-mais-barato"
+    },
+    {
+      "slug": "cupom-la-ganexa-como-usar"
+    },
+    {
+      "slug": "dr-peanut-ou-la-ganexa"
+    },
+    {
+      "slug": "black-friday-la-ganexa"
+    }
+  ],
+  "contentSections": [
+    {
+      "heading": "Resposta rápida",
+      "paragraphs": [
+        "O cupom CECILIA deu 10% OFF nos sete kits de degustação da La Ganexa testados no checkout. O Xagadinho teve o menor preço total, e o kit com três suspiros foi o doce mais barato. Para provar seis sabores de uma vez, há kits de pasta de amendoim e de alfajores."
+      ]
+    },
+    {
+      "heading": "Os sete kits de degustação e o teste do CECILIA no checkout",
+      "paragraphs": [
+        "Nas páginas da La Ganexa conferidas em 02/12/2026, todos os sete kits de degustação estavam disponíveis e todos aceitaram individualmente o cupom CECILIA no checkout seguro (seguro.lojalaganexa.com.br), com 10% OFF sem desconto extra no Pix.",
+        "Pela regra publicada pela loja, apenas kits específicos de doce de leite e de brigadeiro trazem restrição de acúmulo, mas mesmo assim vale conferir a linha Descontos antes de concluir o pagamento. A conta por unidade e por 100 g da tabela abaixo divide exatamente o valor após o CECILIA pelo conteúdo de cada embalagem."
+      ],
+      "comparisonTable": {
+        "caption": "Preços e descontos conferidos individualmente no site e no checkout em 02/12/2026, sem frete. Custos por unidade e por 100 g arredondados ao centavo.",
+        "headers": [
+          "Kit de degustação",
+          "Conteúdo",
+          "Preço na página",
+          "Com CECILIA",
+          "Por unidade",
+          "Por 100 g"
+        ],
+        "rows": [
+          [
+            "[Pasta de Amendoim, 6 sabores](https://lojalaganexa.com.br/products/kit-degustacao-com-6-pastas-de-150g-un-1-leitinho-1-pistache-1-caramelo-1-creme-de-avela-1-chocrante-e-1-cookies)",
+            "6 potes de 150 g (900 g)",
+            "R$ 139,99",
+            "R$ 125,99",
+            "R$ 21,00",
+            "R$ 14,00"
+          ],
+          [
+            "[Alfajores, 6 sabores](https://lojalaganexa.com.br/products/kit-alfajor-todos-sabores-50g)",
+            "6 un. de 50 g (300 g)",
+            "R$ 79,50",
+            "R$ 71,55",
+            "R$ 11,93",
+            "R$ 23,85"
+          ],
+          [
+            "[Suspiros, 3 sabores](https://lojalaganexa.com.br/products/kit-suspiro-1-suspiro-tradicional-30g-un-1-suspiro-caramelo-30g-un-e-1-suspiro-pistache-30g-un-la-ganexa)",
+            "3 un. de 30 g (90 g)",
+            "R$ 35,99",
+            "R$ 32,39",
+            "R$ 10,80",
+            "R$ 35,99"
+          ],
+          [
+            "[Suspiros, 5 sabores](https://lojalaganexa.com.br/products/kit-degustacao-suspiros-3-sabores-copia)",
+            "5 un. de 30 g (150 g)",
+            "R$ 59,95",
+            "R$ 53,96",
+            "R$ 10,79",
+            "R$ 35,97"
+          ],
+          [
+            "[Suspiros, 4 sabores](https://lojalaganexa.com.br/products/kit-degustacao-suspiros-4-sabores-copia)",
+            "8 un. no título / 4 no seletor",
+            "R$ 99,77",
+            "R$ 89,79",
+            "R$ 11,22 (se 8 un.)",
+            "R$ 37,41 (em 240 g)"
+          ],
+          [
+            "[Cookies Cacau e Baunilha](https://lojalaganexa.com.br/products/kit-degustacao-biscoito-de-cacau-e-de-baunilha)",
+            "2 caixas de 50 g (100 g)",
+            "R$ 36,28",
+            "R$ 32,65",
+            "R$ 16,33",
+            "R$ 32,65"
+          ],
+          [
+            "[Xagadinho, 2 sabores](https://lojalaganexa.com.br/products/kit-degustacao-1-xagadinho-pizza-e-1-xagadinho-cebola-e-salsa)",
+            "2 pacotes (90 g estimados pelos pacotes avulsos)",
+            "R$ 24,90",
+            "R$ 22,41",
+            "R$ 11,21",
+            "R$ 24,90 (estimado)"
+          ]
+        ]
+      },
+      "postParagraphs": [
+        "O passo a passo para aplicar o código na caixa certa do checkout está em [como usar o cupom La Ganexa](/reviews/cupom-la-ganexa-como-usar). Nenhuma das sete páginas publicava tabela nutricional em texto HTML na aba de especificações: seis trazem a imagem do rótulo na galeria de fotos e o kit de Xagadinho não exibia tabela nem nas fotos."
+      ]
+    },
+    {
+      "heading": "Pasta de amendoim em 6 sabores (6 × 150 g)",
+      "paragraphs": [
+        "O kit reúne seis potes de 150 g (900 g ao todo), tamanho que a loja não vende separado no catálogo avulso: Leitinho, Creme de Avelã, Pistache, Cookies, Caramelo e Flor de Sal e Leitinho Black. Na página do produto, um aviso ativo informa que o Leitinho Black está em substituição temporária pelo sabor Chocolate Crocante ao Leite (Chocrante).",
+        "No teste do checkout, o kit foi de R$ 139,99 para R$ 125,99 com o CECILIA (- R$ 14,00), o que dá R$ 21,00 por pote e R$ 14,00 por 100 g. A loja informa: nos blocos de ingredientes listados na página, todas as pastas partem de amendoim torrado, contêm lactose, não contêm glúten e listam amendoim, leite e derivados de soja entre os alergênicos, variando entre sucralose, maltitol e estévia nos adoçantes."
+      ],
+      "images": [
+        {
+          "src": "/images/reviews/laganexa/kit-la-ganexa-degustacao-pasta-6-sabores.webp",
+          "alt": "Seis potes de 150 g do Kit Degustação Pasta de Amendoim da La Ganexa empilhados em duas fileiras",
+          "caption": "Kit Degustação Pasta de Amendoim, 6 × 150 g. Imagem: La Ganexa.",
+          "objectFit": "square",
+          "href": "https://lojalaganexa.com.br/products/kit-degustacao-com-6-pastas-de-150g-un-1-leitinho-1-pistache-1-caramelo-1-creme-de-avela-1-chocrante-e-1-cookies"
+        }
+      ]
+    },
+    {
+      "heading": "Alfajores em 6 sabores (6 × 50 g)",
+      "paragraphs": [
+        "A caixa de 300 g vem com seis alfajores de 50 g nos sabores Leitinho, Creme de Avelã, Caramelo e Flor de Sal, Brigadeiro, Cookies e Pistache. A loja informa no topo da página os selos de linha \"Zero Açúcar\", \"Zero Glúten\" e \"Com Whey\", enquanto a aba de ingredientes traz cinco blocos descritivos e inclui pistache na linha de alergênicos.",
+        "Com o CECILIA no checkout, o preço caiu de R$ 79,50 para R$ 71,55 (- R$ 7,95), equivalente a R$ 11,93 por alfajor e R$ 23,85 por 100 g. A loja informa: a massa usa maltitol, polidextrose, amido de mandioca e farinha de arroz com recheios das pastas da marca; os sabores não contêm glúten, contêm lactose e apontam leite, soja e amendoim nos alergênicos."
+      ],
+      "images": [
+        {
+          "src": "/images/reviews/laganexa/kit-la-ganexa-degustacao-alfajores.webp",
+          "alt": "Seis alfajores da La Ganexa de sabores variados dispostos sobre mesa, em foto da loja oficial",
+          "caption": "Kit Degustação de Alfajores, 6 × 50 g. Imagem: La Ganexa.",
+          "objectFit": "square",
+          "href": "https://lojalaganexa.com.br/products/kit-alfajor-todos-sabores-50g"
+        }
+      ]
+    },
+    {
+      "heading": "Suspiros de degustação: 3 e 5 sabores e o kit com divergência na página",
+      "paragraphs": [
+        "A loja vende três kits degustação de suspiro em sachês de 30 g, todos aceitos com 10% OFF pelo CECILIA no checkout:",
+        "No [kit de suspiros de quatro sabores](https://lojalaganexa.com.br/products/kit-degustacao-suspiros-4-sabores-copia), o título, a descrição, o peso de 240 g e o resumo do carrinho indicam oito sachês (dois de cada sabor), mas o seletor da página mostra quatro (\"240g (4 un./1 de cada)\") e exibe \"= R$ 24,94 por unidade\" antes do desconto. A R$ 89,79 com o cupom, são R$ 11,22 por sachê se vierem oito (ou R$ 22,45 se vierem quatro). Confirme a quantidade com a loja antes de pedir."
+      ],
+      "bullets": [
+        "**Kit 3 sabores (90 g):** Tradicional, Caramelo e Pistache — R$ 35,99 na página, R$ 32,39 com o CECILIA (R$ 10,80 por sachê e R$ 35,99 por 100 g).",
+        "**Kit 5 sabores (150 g):** Maracujá, Tradicional, Caramelo, Pistache e Bala de Coco — R$ 59,95 na página, R$ 53,96 com o CECILIA (R$ 10,79 por sachê e R$ 35,97 por 100 g).",
+        "**Kit 4 sabores (240 g declarados):** Maracujá, Tradicional, Caramelo e Pistache — R$ 99,77 na página, R$ 89,79 com o CECILIA (R$ 11,22 por sachê se vierem oito, e R$ 37,41 por 100 g em 240 g; confirme a quantidade antes de pedir)."
+      ],
+      "postParagraphs": [
+        "A loja informa: todos os sabores levam polidextrose, clara de ovo em pó, isomalto-oligossacarídeo e sucralose, sem glúten e com derivados de ovo nos alergênicos. Porém o sabor Caramelo e Flor de Sal declara que contém lactose e leite (granulado caramelo), e o sabor Pistache declara corantes tartrazina e azul brilhante FCF."
+      ]
+    },
+    {
+      "heading": "Cookies Cacau e Baunilha e Xagadinho (2 sabores cada)",
+      "paragraphs": [
+        "Os outros dois kits de degustação ficam abaixo de R$ 40 antes do código e atendem quem busca biscoito doce ou salgadinho assado sem glúten.",
+        "No [Kit Degustação Cookies](https://lojalaganexa.com.br/products/kit-degustacao-biscoito-de-cacau-e-de-baunilha), vêm duas caixas de 50 g (100 g no total: uma de Cacau e uma de Baunilha). O preço caiu de R$ 36,28 para R$ 32,65 com o CECILIA (- R$ 3,63), ou R$ 16,33 por caixa (R$ 32,65 por 100 g). A loja informa: os biscoitos levam farinha de aveia sem glúten, polidextrose, farinha de amendoim, clara de ovo e gotas com maltitol e sucralose, não contêm lactose e não contêm glúten.",
+        "No [Kit Degustação Xagadinho](https://lojalaganexa.com.br/products/kit-degustacao-1-xagadinho-pizza-e-1-xagadinho-cebola-e-salsa), vêm dois pacotes: 1 Pizza e 1 Cebola e Salsa. A variante na página informa apenas \"1 unidade de cada sabor\", sem exibir peso; considerando 90 g estimados pelos pacotes avulsos de 45 g da linha, o valor cai de R$ 24,90 para R$ 22,41 com o CECILIA (- R$ 2,49), ou R$ 11,21 por pacote e R$ 24,90 por 100 g estimados. A loja informa: snacks assados com farinha de arroz integral e milho (51% integrais), sem adição de açúcares e sem glúten, com derivados de soja."
+      ],
+      "images": [
+        {
+          "src": "/images/reviews/laganexa/black-friday-la-ganexa-kit-degustacao-cookies.webp",
+          "alt": "Duas caixas de 50 g de Cookies Cacau e Baunilha da La Ganexa com biscoitos sobre a mesa",
+          "caption": "Kit Degustação Cookies Cacau e Baunilha, 2 × 50 g. Imagem: La Ganexa.",
+          "objectFit": "square",
+          "href": "https://lojalaganexa.com.br/products/kit-degustacao-biscoito-de-cacau-e-de-baunilha"
+        }
+      ]
+    },
+    {
+      "heading": "Onde ver kit contra avulso, brinde e frete grátis",
+      "paragraphs": [
+        "A conta do kit contra o avulso e contra os potes maiores está detalhada no guia sobre [kit ou avulso na La Ganexa](/reviews/kit-la-ganexa-ou-avulso-qual-sai-mais-barato), e o restante da linha, incluindo o doce de leite zero e as pastas em tabela por 100 g, aparece em [La Ganexa é boa](/reviews/la-ganexa-e-boa).",
+        "Nas regras publicadas pela marca, o brinde surpresa acima de R$ 180 (por tempo limitado) e o frete grátis acima de R$ 250 no Sul e no Sudeste (R$ 350 nas demais regiões) são calculados sobre o valor já reduzido pelo cupom. Como um único kit de degustação fica abaixo desses pisos, confira o valor final e o frete por CEP no carrinho.",
+        "Antes de pagar, verifique sempre na página do [cupom La Ganexa](/cupons/la-ganexa) as condições vigentes do código CECILIA e confirme a linha Descontos no resumo da compra."
+      ],
+      "emphasis": "Nos kits de degustação da La Ganexa, o menor custo por 100 g está nas pastas (R$ 14,00) e nos alfajores (R$ 23,85), enquanto o kit de 5 suspiros sai por R$ 10,79 a unidade com o cupom CECILIA no checkout.",
+      "links": [
+        {
+          "label": "Ir para a La Ganexa com o CECILIA",
+          "href": "https://lojalaganexa.com.br/",
+          "sponsored": true
+        },
+        {
+          "label": "Ver o cupom La Ganexa",
+          "href": "/cupons/la-ganexa"
+        }
+      ]
+    },
+    {
+      "heading": "Perguntas frequentes",
+      "bullets": [
+        "O cupom CECILIA vale no kit de degustação da La Ganexa? Sim: nos sete kits testados individualmente no checkout seguro da loja, o código CECILIA aplicou 10% OFF sem desconto extra no Pix.",
+        "Quanto sai cada unidade nos kits de degustação com o CECILIA? Com o código aplicado, sai por R$ 21,00 cada pote de pasta de 150 g, R$ 11,93 cada alfajor, R$ 10,80 cada suspiro no kit de 3 sabores e R$ 10,79 no de 5 sabores, R$ 16,33 cada caixa de cookies e R$ 11,21 cada pacote de Xagadinho. No kit de suspiros de 4 sabores (R$ 89,79 com o cupom), são R$ 11,22 por sachê se vierem oito como dizem o título e o carrinho, mas o seletor da página mostra quatro: confirme a quantidade com a loja antes de pedir.",
+        "A La Ganexa dá desconto no Pix além do CECILIA? Não: a loja não dá abatimento adicional no Pix, e o código de 10% vale em todas as formas de pagamento.",
+        "Os kits e sabores têm estoque garantido o ano todo? A disponibilidade aparece em tempo real na página de cada kit, e alguns sabores podem passar por substituição temporária avisada na descrição, como ocorreu entre o Leitinho Black e o Chocrante no kit de seis pastas."
+      ]
+    }
+  ]
+}
