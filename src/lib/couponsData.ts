@@ -253,7 +253,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todos os produtos, com todas as formas de pagamento',
     longDescription:
       'O cupom DAMIE CECILIA12 dá 12% OFF em todos os produtos do site, para quem compra pela primeira vez e para quem já é cliente, e soma com os 10% do Pix e com as promoções do site; não soma com outro cupom. Testado no carrinho.',
-    metaTitle: 'Cupom DAMIE: 12% OFF com CECILIA12, soma com Pix',
+    metaTitle: 'Cupom DAMIE: CECILIA12 12% OFF, soma com Pix',
     metaTitleMonth: true,
     metaDescription:
       'Cupom DAMIE: CECILIA12 dá 12% OFF em todos os produtos para cliente novo ou antigo, soma com os 10% do Pix e com as promoções; não soma com outro cupom.',
@@ -445,7 +445,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'cápsulas, máquinas e acessórios da loja oficial',
     longDescription:
       'O cupom Dolce Gusto CECI dá 10% OFF na loja oficial Nescafé Dolce Gusto em compras a partir de R$ 100, para quem compra pela primeira vez e para quem já é cliente, e soma com as promoções, inclusive nas máquinas. Testado numa Mini Me 2.0 em promoção, de R$ 359,90, com R$ 35,99 de desconto.',
-    metaTitle: 'Cupom Dolce Gusto: 10% OFF com CECI',
+    metaTitle: 'Cupom Dolce Gusto: CECI 10% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Dolce Gusto: CECI dá 10% OFF na loja oficial em compras a partir de R$ 100, para cliente novo ou antigo, e soma com as promoções.',
@@ -769,7 +769,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'produtos Nestlé Nutre, como a linha Nutren, exceto Alfamino, Alfaré e fórmulas infantis de 0 a 12 meses',
     longDescription:
       'O cupom Nestlé Nutre CECI dá 10% OFF na loja oficial, em linhas como a Nutren, para quem compra pela primeira vez e para quem já é cliente, e soma com as promoções; não vale em Alfamino, Alfaré nem fórmulas infantis de 0 a 12 meses. Testado na Semana Black Friday: entrou sobre o preço da campanha, com 10% a menos no total.',
-    metaTitle: 'Cupom Nestlé Nutre: 10% OFF com CECI',
+    metaTitle: 'Cupom Nestlé Nutre: CECI 10% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Nestlé Nutre: CECI dá 10% OFF para cliente novo ou antigo e soma com as promoções. Fora Alfamino, Alfaré e fórmulas infantis de 0 a 12 meses.',
@@ -942,7 +942,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site I Wanna Sleep',
     longDescription:
       'O cupom I Wanna Sleep CECIEMCASA dá 10% OFF em todo o site (travesseiros, cobertores, pillow top e acessórios), para quem compra pela primeira vez e para quem já é cliente, e soma com as promoções da loja. Testado numa Caracol Sleep Mask.',
-    metaTitle: 'Cupom I Wanna Sleep: CECIEMCASA dá 10% OFF + Pix',
+    metaTitle: 'Cupom I Wanna Sleep: CECIEMCASA 10% OFF + Pix',
     metaTitleMonth: true,
     metaDescription:
       'Cupom I Wanna Sleep (IWS): CECIEMCASA dá 10% OFF em todo o site oficial para cliente novo ou antigo, somando com promoções e os 5% do Pix.',
@@ -1326,7 +1326,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: "todo o site Let's Eat It",
     longDescription:
       'O cupom Let\'s Eat It MAUAD dá 5% OFF no site, para quem compra pela primeira vez e para quem já é cliente, soma com as promoções, a pré-venda e os 5% do Pix, e vale em todas as formas de pagamento. Testado no carrinho.',
-    metaTitle: "Cupom Let's Eat It: 5% OFF com MAUAD + Pix",
+    metaTitle: "Cupom Let's Eat It: MAUAD 5% OFF + Pix",
     metaTitleMonth: true,
     metaDescription:
       'Cupom Let\'s Eat It: MAUAD dá 5% OFF no site oficial para cliente novo ou antigo, somando com promoções, pré-venda e os 5% do Pix.',
@@ -1523,7 +1523,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'compras online na Insider, exceto lançamentos',
     longDescription:
       'O cupom Insider EMCASACOMCECILIA dá 15% OFF na primeira compra e nas seguintes, sem valor mínimo, nos produtos elegíveis da loja online: o desconto não diminui para quem já é cliente. Vale também no Outlet e nos kits elegíveis em promoção. Não vale em lançamentos nem na loja física, e a loja aceita um cupom por pedido.',
-    metaTitle: 'Cupom Insider: 15% OFF com EMCASACOMCECILIA',
+    metaTitle: 'Cupom Insider: EMCASACOMCECILIA 15% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Insider: 15% OFF com EMCASACOMCECILIA na primeira compra e nas seguintes, sem mínimo. Vale no Outlet. Não vale em lançamentos.',
@@ -1805,7 +1805,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'link da Cecília para as promoções da loja',
     longDescription:
       'O Em Casa com Cecília não tem cupom na Temu: o botão abaixo abre a loja pelo link da Cecília, com as promoções que estiverem no ar. O preço e o desconto de cada produto são os que a Temu mostra na página e no carrinho.',
-    metaTitle: 'Cupom Temu? Promoções pelo link da Cecília, frete e devolução',
+    metaTitle: 'Cupom Temu? Promoções no link da Cecília, frete e devolução',
     metaDescription:
       'Link da Cecília para a Temu: promoções da loja, frete grátis a partir de R$ 69 e devolução em até 90 dias da compra. Não há cupom nosso na Temu.',
     eligibleCategories: 'Todas as categorias da Temu; cada promoção vale para os produtos que a loja indicar',
@@ -2083,7 +2083,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'chocolates, presentes e produtos da loja',
     longDescription:
       'Código da Cecília para economizar em compras de chocolates, presentes e produtos da Kopenhagen.',
-    metaTitle: 'Cupom Kopenhagen 10% OFF • CECILIA10 ativo • Em Casa com Cecília',
+    metaTitle: 'Cupom Kopenhagen: CECILIA10 10% OFF',
     metaDescription:
       'Cupom Kopenhagen com 10% OFF. Use CECILIA10 no checkout para economizar em chocolates, presentes e produtos da loja.',
     eligibleCategories:
@@ -2152,7 +2152,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'suplementos no site oficial da Probiótica',
     longDescription:
       'O cupom Probiótica PRO10EMCASACOMCECILIA dá até 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, soma com as promoções e vale em todas as formas de pagamento. No nosso teste, o Hiper 100% Whey de 900 g em promoção caiu de R$ 124,90 para R$ 116,16.',
-    metaTitle: 'Cupom Probiótica: até 10% OFF com PRO10EMCASACOMCECILIA',
+    metaTitle: 'Cupom Probiótica: PRO10EMCASACOMCECILIA até 10%',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Probiótica: PRO10EMCASACOMCECILIA dá até 10% OFF no site oficial e soma com até 5% no Pix, para cliente novo ou antigo.',
@@ -2353,8 +2353,9 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'suplementos no site oficial da Max Titanium',
     longDescription:
       'O cupom Max Titanium MAX10EMCASACOMCECILIA dá até 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, soma com as promoções e vale em todas as formas de pagamento. O brinde continua se o valor final atingir o mínimo da faixa do brinde.',
-    metaTitle: 'Cupom Max Titanium: até 10% OFF com MAX10EMCASACOMCECILIA',
-    metaTitleMonth: true,
+    metaTitle: 'Cupom Max Titanium: MAX10EMCASACOMCECILIA até 10%',
+    // Sem mês: com ele o título vai a 60 caracteres e ~708 px, e o corte do Google (~610 px) comeria o percentual.
+    metaTitleMonth: false,
     metaDescription:
       'Cupom Max Titanium: MAX10EMCASACOMCECILIA dá até 10% OFF para cliente novo ou antigo e soma com o desconto do Pix.',
     eligibleCategories: 'Produtos do site oficial da Max Titanium',
@@ -2558,7 +2559,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site Dr. Peanut, com todas as formas de pagamento',
     longDescription:
       'O cupom Dr. Peanut DREMCASACOMCECILIA dá 10% OFF em todo o site, para quem compra pela primeira vez e para quem já é cliente, testado com uma pasta de amendoim em promoção: soma com as promoções e vale em todas as formas de pagamento.',
-    metaTitle: 'Cupom Dr. Peanut: 10% OFF com DREMCASACOMCECILIA',
+    metaTitle: 'Cupom Dr. Peanut: DREMCASACOMCECILIA 10% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Dr. Peanut: DREMCASACOMCECILIA dá 10% OFF em todo o site para cliente novo ou antigo, inclusive em promoção, e vale em todas as formas de pagamento.',
@@ -2763,7 +2764,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site Black Skull, com todas as formas de pagamento',
     longDescription:
       'O cupom Black Skull CECILIA10 dá 10% OFF em todo o site, para quem compra pela primeira vez e para quem já é cliente, testado com um kit de whey em promoção: soma com as promoções e vale em todas as formas de pagamento.',
-    metaTitle: 'Cupom Black Skull: 10% OFF em tudo com CECILIA10',
+    metaTitle: 'Cupom Black Skull: CECILIA10 10% OFF em tudo',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Black Skull: CECILIA10 dá 10% OFF em todo o site para cliente novo ou antigo, inclusive em promoção, em todas as formas de pagamento.',
@@ -3015,7 +3016,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site Cléa Store, com todas as formas de pagamento',
     longDescription:
       'O cupom Cléa Store CSEMCASACOMCECILIA dá 10% OFF em todo o site (alfaiataria, blusas, vestidos e t-shirts), para quem compra pela primeira vez e para quem já é cliente, testado num kit em promoção: o desconto soma com a promoção.',
-    metaTitle: 'Cupom Cléa Store: 10% OFF com CSEMCASACOMCECILIA',
+    metaTitle: 'Cupom Cléa Store: CSEMCASACOMCECILIA 10% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Cléa Store: CSEMCASACOMCECILIA dá 10% OFF em todo o site para cliente novo ou antigo, soma com promoções e cashback e vale no Pix e no cartão.',
@@ -3160,7 +3161,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site Belive, com todas as formas de pagamento',
     longDescription:
       'O cupom Belive MAUAD dá 10% OFF em todo o site, para quem compra pela primeira vez e para quem já é cliente, e soma com as ofertas e com os 5% do Pix. No nosso teste, um kit de panetone e chocotones de R$ 165,50 caiu para R$ 148,95, e para R$ 141,50 no Pix.',
-    metaTitle: 'Cupom Belive: 10% OFF com MAUAD (+ 5% no Pix)',
+    metaTitle: 'Cupom Belive: MAUAD 10% OFF + 5% no Pix',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Belive: use MAUAD e ganhe 10% OFF em todo o site, cliente novo ou antigo, somando com as ofertas e com os 5% de desconto do Pix.',
@@ -3355,7 +3356,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site Mais Mu, com todas as formas de pagamento',
     longDescription:
       'O cupom Mais Mu MMEMCASACOMCECILIA dá 10% OFF em todo o site, para quem compra pela primeira vez e para quem já é cliente, soma com as ofertas e com os 3% do Pix, e vale em todas as formas de pagamento. Testado no checkout com o Whey Concentrado Paçoquita em promoção.',
-    metaTitle: 'Cupom Mais Mu: 10% OFF com MMEMCASACOMCECILIA',
+    metaTitle: 'Cupom Mais Mu: MMEMCASACOMCECILIA 10% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Mais Mu: MMEMCASACOMCECILIA dá 10% OFF em todo o site para cliente novo ou antigo, soma com as ofertas e com os 3% do Pix.',
@@ -3524,7 +3525,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site Skelt, com todas as formas de pagamento',
     longDescription:
       'O cupom Skelt SKEMCASACOMCECILIA dá até 10% OFF em todo o site, para quem compra pela primeira vez e para quem já é cliente, soma com as promoções e com o desconto do Pix, e vale em todas as formas de pagamento. No teste da sacola, o cupom deu desconto extra num Body Splash já remarcado.',
-    metaTitle: 'Cupom Skelt: até 10% OFF com SKEMCASACOMCECILIA',
+    metaTitle: 'Cupom Skelt: SKEMCASACOMCECILIA até 10% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Skelt: SKEMCASACOMCECILIA dá até 10% OFF no site oficial para cliente novo ou antigo, soma com as promoções e com o desconto do Pix.',
@@ -3722,7 +3723,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site Bagaggio, com todas as formas de pagamento',
     longDescription:
       'O cupom Bagaggio CECILIA10 dá 10% OFF em malas, mochilas e acessórios no site oficial, para quem compra pela primeira vez e para quem já é cliente, soma com as promoções, o Outlet e os 5% do Pix, e vale em todas as formas de pagamento. Testado numa mala de bordo Detroit.',
-    metaTitle: 'Cupom Bagaggio: 10% OFF em tudo com CECILIA10',
+    metaTitle: 'Cupom Bagaggio: CECILIA10 10% OFF em tudo',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Bagaggio: CECILIA10 dá 10% OFF em malas e mochilas para cliente novo ou antigo, somando com as promoções, o Outlet e os 5% do Pix.',
@@ -3918,7 +3919,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site Toda Up, inclusive nos produtos em promoção',
     longDescription:
       'O cupom Toda Up MAUAD dá 10% OFF em sutiãs, tops, calcinhas e adesivos no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com as promoções do site, inclusive com a escada de desconto da Black Week. Ele não vale nos itens marcados como Black VIP, Todalovers, Influ ou Oferta Exclusiva.',
-    metaTitle: 'Cupom Toda Up: MAUAD dá 10% OFF',
+    metaTitle: 'Cupom Toda Up: MAUAD 10% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Toda Up: MAUAD dá 10% OFF em sutiãs, tops, calcinhas e adesivos para cliente novo ou antigo e soma com as promoções do site.',
@@ -4063,7 +4064,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site Simple Organic, inclusive nos produtos em promoção e nos kits',
     longDescription:
       'O cupom Simple Organic S-EMCASACOMCECILIA dá 5% OFF em séruns, hidratantes, limpeza facial, maquiagem e body splash no site oficial, para quem compra pela primeira vez e para quem já é cliente, e entra também nos produtos que já estão em promoção e nos kits. Testado num carrinho com kit, produto em promoção e produto a preço cheio.',
-    metaTitle: 'Cupom Simple Organic: 5% OFF com S-EMCASACOMCECILIA',
+    metaTitle: 'Cupom Simple Organic: S-EMCASACOMCECILIA 5% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Simple Organic: S-EMCASACOMCECILIA dá 5% OFF em séruns, hidratantes e maquiagem para cliente novo ou antigo, inclusive em promoção e nos kits.',
@@ -4227,7 +4228,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site HolyFoods, inclusive nos produtos em promoção',
     longDescription:
       'O cupom HolyFoods EMCASA dá 15% OFF em todo o site, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços já reduzidos da loja. No pedido de 23 itens testado no checkout oficial, o subtotal de R$ 702,17 passou para R$ 596,84.',
-    metaTitle: 'Cupom HolyFoods: 15% OFF com o código EMCASA',
+    metaTitle: 'Cupom HolyFoods: EMCASA 15% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom HolyFoods: use EMCASA e ganhe 15% OFF em sopas, macarrões, risotos e kits, cliente novo ou antigo, somando com os produtos em promoção.',
@@ -4426,7 +4427,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'compras no site e no app da Petz',
     longDescription:
       'O cupom Petz EMCASA dá 10% OFF nas compras no site e no app, para quem compra pela primeira vez e para quem já é cliente, e soma com os 5% do Retire na Loja: 14,5% no total, em compras acima de R$ 199 no Centro-Oeste, no Sul e no Sudeste. Num produto que já está em oferta, o cupom não soma: a sacola fica com o desconto maior. Testado no carrinho.',
-    metaTitle: 'Cupom Petz: 10% OFF com EMCASA + 5% na retirada',
+    metaTitle: 'Cupom Petz: EMCASA 10% OFF + 5% na retirada',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Petz: use EMCASA e ganhe 10% OFF no site e no app. Com os 5% do Retire na Loja, o total foi 14,5% no nosso teste. Em promoção, vale o desconto maior.',
@@ -4579,7 +4580,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'produtos para cabelo no site oficial da Prohall',
     longDescription:
       'O cupom Prohall CECILIAMC dá até 10% OFF no site oficial e no aplicativo, para quem compra pela primeira vez e para quem já é cliente, soma com as promoções e vale em todas as formas de pagamento. No nosso teste na Black Prohall, um carrinho com itens em promoção caiu de R$ 279,70 para R$ 260,13.',
-    metaTitle: 'Cupom Prohall: até 10% OFF com CECILIAMC',
+    metaTitle: 'Cupom Prohall: CECILIAMC até 10% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Prohall: CECILIAMC dá até 10% OFF no site e no app, para cliente novo ou antigo, e soma com as promoções em todas as formas de pagamento.',
@@ -4763,7 +4764,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'pastas de amendoim e doces zero açúcar no site oficial da La Ganexa',
     longDescription:
       'O cupom La Ganexa CECILIA dá 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com as promoções: no nosso teste, tirou 10% de um carrinho só com produtos em promoção. Vale em todas as formas de pagamento.',
-    metaTitle: 'Cupom La Ganexa: 10% OFF com CECILIA',
+    metaTitle: 'Cupom La Ganexa: CECILIA 10% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom La Ganexa: CECILIA dá 10% OFF para cliente novo ou antigo, soma com as promoções e vale em todas as formas de pagamento. Testado no checkout.',
@@ -4902,7 +4903,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site e o app da BAW Clothing, com todas as formas de pagamento',
     longDescription:
       'O cupom BAW Clothing BAWEMCASACOMCECILIA dá 10% OFF em todo o site e no aplicativo, para quem compra pela primeira vez e para quem já é cliente. Na primeira compra, compare a oferta da parceria com o FIRSTBAW no carrinho. Soma com as promoções e com os 5% do Pix, em qualquer forma de pagamento.',
-    metaTitle: 'Cupom BAW: 10% OFF com BAWEMCASACOMCECILIA',
+    metaTitle: 'Cupom BAW: BAWEMCASACOMCECILIA 10% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom BAW Clothing: BAWEMCASACOMCECILIA dá 10% OFF em todo o site e no app, para cliente novo ou antigo, e soma com as promoções e os 5% do Pix.',
@@ -5053,7 +5054,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: "todo o site da L'Amazonie, com todas as formas de pagamento",
     longDescription:
       "O cupom L'Amazonie CECILIA dá 5% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com as promoções e com os 3% do Pix: no nosso teste, os 5% entraram também num kit de protetores em promoção. Vale em todas as formas de pagamento.",
-    metaTitle: "Cupom L'Amazonie: 5% OFF com CECILIA",
+    metaTitle: "Cupom L'Amazonie: CECILIA 5% OFF",
     metaTitleMonth: true,
     metaDescription:
       "Cupom L'Amazonie: CECILIA dá 5% OFF para cliente novo ou antigo e soma com as promoções e os 3% do Pix. Testado no checkout.",
@@ -5224,7 +5225,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site da Rituária, inclusive os produtos em promoção',
     longDescription:
       'O cupom Rituária EMCASA dá 15% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços em promoção: no nosso teste, os 10% entraram também em fórmulas que já estavam com desconto. Vale em todas as formas de pagamento.',
-    metaTitle: 'Cupom Rituária: 15% OFF com EMCASA',
+    metaTitle: 'Cupom Rituária: EMCASA 15% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Rituária: EMCASA dá 15% OFF em suplementos e skincare, para cliente novo ou antigo, e soma com as promoções do site. Testado no checkout.',
@@ -5419,7 +5420,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site da Adaptogen, inclusive os produtos em promoção',
     longDescription:
       'O cupom Adaptogen CECILIA dá 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços em promoção: no nosso teste, os 10% entraram sobre o preço promocional da Creatina Flavor. Vale em todas as formas de pagamento.',
-    metaTitle: 'Cupom Adaptogen: 10% OFF com CECILIA',
+    metaTitle: 'Cupom Adaptogen: CECILIA 10% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Adaptogen: CECILIA dá 10% OFF em whey, creatina e pré-treino, para cliente novo ou antigo, e soma com as promoções do site. Testado no checkout.',
@@ -5606,7 +5607,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: "todo o site da Barbour's Beauty, inclusive os kits em promoção",
     longDescription:
       "O cupom Barbour's Beauty CECILIALINHARES dá 15% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços em promoção: no nosso teste, os 10% entraram num kit em promoção e num produto pelo preço cheio. Vale em todas as formas de pagamento.",
-    metaTitle: "Cupom Barbour's: 15% OFF com CECILIALINHARES",
+    metaTitle: "Cupom Barbour's: CECILIALINHARES 15% OFF",
     metaTitleMonth: true,
     metaDescription:
       "Cupom Barbour's: CECILIALINHARES dá 15% OFF em body splash e perfume capilar, para cliente novo ou antigo, e soma com as promoções. Testado no checkout.",
@@ -5782,7 +5783,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site da BOLD Snacks, inclusive os produtos em promoção',
     longDescription:
       'O cupom BOLD Snacks CECILIA15 dá 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços em promoção: aplicamos o código num BOLD Whey Chocolate ao Leite 450 g já em promoção, de R$ 189,00 por R$ 170,10.',
-    metaTitle: 'Cupom BOLD Snacks: 10% OFF com CECILIA15',
+    metaTitle: 'Cupom BOLD Snacks: CECILIA15 10% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom BOLD Snacks: CECILIA15 dá 10% OFF em barra de proteína e whey, para cliente novo ou antigo, e soma com as promoções. Testado no checkout.',
@@ -5932,7 +5933,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site da Pink Cheeks, inclusive os produtos em promoção',
     longDescription:
       'O cupom Pink Cheeks PNK-EMCASACOMCECILIA dá 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com as promoções: no nosso teste na Black Friday, um carrinho com o Kit Natação e o Pink Stick 21 KM caiu de R$ 234,75 para R$ 211,28. Vale em todas as formas de pagamento.',
-    metaTitle: 'Cupom Pink Cheeks: 10% OFF com PNK-EMCASACOMCECILIA',
+    metaTitle: 'Cupom Pink Cheeks: PNK-EMCASACOMCECILIA 10% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Pink Cheeks: PNK-EMCASACOMCECILIA dá 10% OFF em protetor solar e maquiagem com FPS, para cliente novo ou antigo. Testado no checkout.',
@@ -6102,7 +6103,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site da Gocase em compras a partir de R$ 99,90, inclusive os produtos em promoção',
     longDescription:
       'O cupom Gocase CECILIAA dá 12% OFF no site oficial em compras a partir de R$ 99,90, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços em promoção: no nosso teste, um carrinho de R$ 169,70 com um copo térmico e um organizador já em promoção caiu para R$ 149,34. Vale em todas as formas de pagamento.',
-    metaTitle: 'Cupom Gocase: 12% OFF com CECILIAA',
+    metaTitle: 'Cupom Gocase: CECILIAA 12% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Gocase: CECILIAA dá 12% OFF em capinhas, garrafas térmicas e bolsas, em compras a partir de R$ 99,90, e soma com as promoções. Testado no checkout.',
@@ -6249,7 +6250,7 @@ const STORE_COUPONS: Coupon[] = [
     longDescription:
       'O cupom Cola e Decora EMCASACOMCECILIA dá 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com as promoções: no nosso teste, os 10% entraram numa prateleira de livros que já estava em promoção. Vale em todas as formas de pagamento.',
     metaTitle: 'Cupom Cola e Decora: EMCASACOMCECILIA 10% OFF',
-    metaTitleMonth: false,
+    metaTitleMonth: true,
     metaDescription:
       'Cupom Cola e Decora: EMCASACOMCECILIA dá 10% OFF em decoração infantil, quadros e móveis e soma com as promoções. Testado no carrinho.',
     eligibleCategories: 'Produtos do site oficial da Cola e Decora, inclusive os que estão em promoção',
@@ -6386,7 +6387,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'todo o site da Denavita, inclusive os produtos em promoção',
     longDescription:
       'O cupom Denavita EMCASA dá 15% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços em promoção: nos nossos testes, os 10% entraram sobre vitaminas, suplementos e kits que já estavam com desconto. Vale em todas as formas de pagamento, inclusive no Pix.',
-    metaTitle: 'Cupom Denavita: 15% OFF com EMCASA',
+    metaTitle: 'Cupom Denavita: EMCASA 15% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Denavita: EMCASA dá 15% OFF em vitaminas e suplementos, para cliente novo ou antigo, e soma com as promoções do site. Testado no checkout.',
@@ -6743,7 +6744,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'protetor solar, maquiagem com FPS e skincare da BioBio, inclusive os produtos em promoção',
     longDescription:
       'O cupom BioBio EMCASABIOBIO dá 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com as promoções e com o cashback da loja: no nosso teste, os 10% entraram num carrinho com protetor solar em promoção, e o checkout seguiu mostrando os 10% de cashback para a próxima compra.',
-    metaTitle: 'Cupom BioBio: 10% OFF com EMCASABIOBIO',
+    metaTitle: 'Cupom BioBio: EMCASABIOBIO 10% OFF + cashback',
     metaTitleMonth: true,
     metaDescription:
       'Cupom BioBio: EMCASABIOBIO dá 10% OFF em protetor solar e maquiagem com FPS, soma com promoção e com o cashback da loja. Testado no checkout.',
@@ -6870,7 +6871,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'maquiagem, skincare e cabelos da Océane, no site e no app, inclusive os produtos com preço especial',
     longDescription:
       'O cupom Océane EMCASA dá 10% OFF no site oficial e no aplicativo, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços especiais: no nosso teste no app, os 10% entraram em duas peças da Océane Edition que já estavam com preço especial.',
-    metaTitle: 'Cupom Océane: 10% OFF com EMCASA no site e app',
+    metaTitle: 'Cupom Océane: EMCASA 10% OFF no site e app',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Océane: EMCASA dá 10% OFF em maquiagem e skincare, no site e no app, e soma com os preços especiais. Vale para clientes novos e antigos.',
@@ -7000,7 +7001,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'sapatos, bolsas e roupas de Arezzo, Schutz, Vans e Vicenza no site da ZZ Mall',
     longDescription:
       'O cupom ZZ Mall ZZCUPOM43177 dá até 15% OFF nas peças elegíveis de marcas como Arezzo, Schutz, Vans e Vicenza, para quem compra pela primeira vez e para quem já é cliente. Nem toda marca do site dá desconto pelo voucher. O código vai no campo "Possui voucher?" da sacola, e o desconto aparece em cada peça antes do pagamento. O parcelamento vai até 10x sem juros no cartão.',
-    metaTitle: 'Cupom ZZ Mall: até 15% OFF com ZZCUPOM43177',
+    metaTitle: 'Cupom ZZ Mall: ZZCUPOM43177 até 15% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom ZZ Mall: ZZCUPOM43177 dá até 15% OFF em Arezzo, Schutz, Vans e Vicenza, para cliente novo ou antigo. O código vai no campo de voucher da sacola.',
@@ -7140,7 +7141,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'leggings, tops, shorts e conjuntos da Arm Fitness, inclusive as peças em promoção',
     longDescription:
       'O cupom Arm Fitness EMCASARM dá 5% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com as peças em promoção. No carrinho que testamos, com duas leggings e um top da Black Friday, o pedido de R$ 248,80 passou para R$ 236,36, com frete grátis.',
-    metaTitle: 'Cupom Arm Fitness: 5% OFF com o código EMCASARM',
+    metaTitle: 'Cupom Arm Fitness: EMCASARM 5% OFF',
     metaTitleMonth: true,
     metaDescription:
       'Cupom Arm Fitness: use EMCASARM e ganhe 5% OFF em leggings, tops, shorts e conjuntos, cliente novo ou antigo, somando com as peças em promoção.',

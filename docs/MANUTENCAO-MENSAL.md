@@ -201,14 +201,27 @@ Para cada oferta ativa, reconferir:
   do método na `/sobre` (`#titulo-como-testamos`; `testFooter`, em `couponStoreCopy.tsx`); o canal de
   aviso no `/contato` fica na seção seguinte, "Por que o cupom não funcionou?" (`failed`, no mesmo
   arquivo), que toda loja de código tem; `test:coupon-offer-modes` falha se uma loja com código ficar sem eles;
-- `metaTitle` e `metaDescription` quando contiverem código ou percentual. Desde 24/10/2026 o título
-  segue a ordem que sobrevive ao corte do Google: loja, percentual, código e o mês no fim, como
-  `(nov/2026)`, só quando cabe em 60 caracteres (com código longo, o mês sai). Desde 11/11/2026 o mês
-  vem do calendário: o `metaTitle` não leva mês e a loja marca `metaTitleMonth: true`. Exceção de código longo
-  (Bruno, 02/12/2026): na Cola e Decora o código vem antes do percentual e o título fica sem mês
-  (`Cupom Cola e Decora: EMCASACOMCECILIA 10% OFF`, `metaTitleMonth: false`), porque o Google cortava
-  o título antes do código; a rodada mensal não volta à ordem padrão nessa loja. A descrição abre
-  com "Cupom <Loja>:", sem a data do teste, e fica em até 155 caracteres;
+- `metaTitle` e `metaDescription` quando contiverem código ou percentual. Desde 02/12/2026 (Bruno) o título das
+  lojas de código único segue a ordem loja, código e benefício: `Cupom <Loja>: <CÓDIGO> <benefício>`, sem "com" e
+  sem travessão, como em `Cupom Insider: EMCASACOMCECILIA 15% OFF`. Ela troca a ordem de 24/10/2026 (loja,
+  percentual, código), em que o Google cortava o título antes do código. Regras:
+  - o Google corta pela largura, perto de 610 px em Google Sans de 22 px, e não pelo número de caracteres;
+  - o código vem logo depois de `<Loja>: ` e termina até o caractere 42;
+  - loja com desconto que varia mantém o "até" (Max Titanium, Probiótica, Skelt, Prohall e ZZ Mall);
+  - benefício extra já confirmado (Pix, cashback, retirada) só entra depois do desconto, e só se o título sem
+    o mês ficar em até cerca de 585 px;
+  - nenhum `metaTitle` passa de 60 caracteres, em nenhuma loja;
+  - o mês vem do calendário: o `metaTitle` não leva mês, a loja marca `metaTitleMonth: true` e o
+    `getCouponMetaTitle` põe o `(nov/2026)` no fim só quando o título inteiro fica em até 60 caracteres;
+  - com o mês, o título pode passar dos 610 px mesmo dentro dos 60 caracteres: Probiótica, Simple Organic e
+    Pink Cheeks levam o mês (58 caracteres), porque no computador o Google omite o parêntese e mantém o resto;
+  - exceção única do mês: a Max Titanium fica com `metaTitleMonth: false`, porque com o mês o título iria a
+    60 caracteres e cerca de 708 px, e o corte comeria o percentual;
+  - lojas de mecânica própria (YesStyle, SHEIN, Lejour, Starlink, Magalu, Temu, AliExpress e Proton) têm
+    título próprio, fora dessa ordem.
+
+  O `test:coupon-offer-modes` confere os 60 caracteres, o código logo depois da loja e a posição dele. A
+  descrição abre com "Cupom <Loja>:", sem a data do teste, e fica em até 155 caracteres;
 - `monthlyHighlight`, FAQs e instruções quando repetirem uma regra alterada;
 - `status`: `ativo`, `pausado` ou `expirado` conforme a condição real.
 

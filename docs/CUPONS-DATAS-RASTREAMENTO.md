@@ -15,9 +15,10 @@ Este é o contrato principal dos cupons. Verificar para cada cupom ativo:
 
 - `lastVerified` (ISO 8601: `YYYY-MM-DD`): vira "Cupom testado em" nas lojas com código
 - `testNote`: o texto do teste de checkout, que precisa continuar verdadeiro com a data nova
-- `metaTitle`: leva o mês da oferta no fim, como `(nov/2026)`, quando cabe em 60 caracteres. Desde
-  31/10/2026, Dolce Gusto, Nestlé Nutre e Dr. Peanut também (o Dr. Peanut sem o "em tudo"); com código
-  longo, Probiótica e Max Titanium ficam sem mês, e o Magalu também, até o teste das faixas. O mês é o
+- `metaTitle`: leva o mês da oferta no fim, como `(nov/2026)`, quando o título inteiro cabe em 60
+  caracteres (`getCouponMetaTitle`). Desde 02/12/2026 a ordem é loja, código e benefício, e a Max Titanium
+  é a única loja de código único sem mês (`metaTitleMonth: false`, pela largura); o Magalu segue sem mês
+  até o teste das faixas. A regra completa está em `docs/MANUTENCAO-MENSAL.md`. O mês é o
   de `getOfferMonth` (`src/lib/offerMonth.ts`): teste do dia 20 em diante vale para o mês seguinte, e o
   `test:coupon-offer-modes` barra título com outro mês. Trocar o mês só nas ofertas reconferidas.
 - `metaDescription` e `longDescription`: abrem com "Cupom <Loja> testado em dd/mm/aaaa" (a descrição)

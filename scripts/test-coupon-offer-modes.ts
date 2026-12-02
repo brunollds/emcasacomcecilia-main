@@ -19,6 +19,9 @@ import { getBrasiliaDate, getCouponMetaTitle, getOfferMonth, META_TITLE_MAX_LENG
 import { foldSearchText } from '../src/lib/reviewsShelf';
 import { parseActiveCouponSlugsFromSource } from './submit-indexnow.mjs';
 
+// Até onde o código pode terminar no título para não cair no corte do Google.
+const META_TITLE_CODE_END = 42;
+
 const shein = COUPONS.find((coupon) => coupon.slug === 'shein');
 assert.ok(shein && shein.offerMode === 'affiliate-link', 'SHEIN deve existir como affiliate-link');
 assert.equal('code' in shein, false, 'SHEIN não pode expor referral como coupon.code');
@@ -402,9 +405,16 @@ assert.equal(getCouponMetaTitle({ metaTitle: 'A'.repeat(49), metaTitleMonth: tru
 assert.equal(getCouponMetaTitle({ metaTitle: 'A'.repeat(50), metaTitleMonth: true }, Date.parse('2026-12-01T15:00:00Z')), 'A'.repeat(50));
 for (const coupon of COUPONS) {
   assert.doesNotMatch(coupon.metaTitle, /\([a-z]{3}\/\d{4}\)$/, `${coupon.slug}: mês fixo no título; use metaTitleMonth`);
-  // Com metaTitleMonth, o mês nunca leva o título além de 60 caracteres.
-  if (coupon.metaTitleMonth && coupon.metaTitle.length <= META_TITLE_MAX_LENGTH) {
-    assert.ok(getCouponMetaTitle(coupon).length <= META_TITLE_MAX_LENGTH, `${coupon.slug}: o mês levou o título além de ${META_TITLE_MAX_LENGTH} caracteres`);
+  // Nenhum título passa de 60 caracteres, e não há lista de exceções. O mês só entra quando cabe (getCouponMetaTitle).
+  assert.ok(coupon.metaTitle.length <= META_TITLE_MAX_LENGTH, `${coupon.slug}: metaTitle com ${coupon.metaTitle.length} caracteres (máximo ${META_TITLE_MAX_LENGTH})`);
+  // Loja de código único: "Cupom <Loja>: <CÓDIGO> <benefício>". O código vem logo depois dos dois-pontos e termina
+  // até o caractere 42, para aparecer inteiro no resultado da busca (docs/MANUTENCAO-MENSAL.md).
+  if (coupon.offerMode === 'discount-code' && !coupon.codeKind && !coupon.tiers?.length) {
+    assert.ok(coupon.metaTitle.includes(`: ${coupon.code} `), `${coupon.slug}: o código não vem logo depois de "<Loja>: " no metaTitle`);
+    assert.ok(
+      coupon.metaTitle.indexOf(coupon.code) + coupon.code.length <= META_TITLE_CODE_END,
+      `${coupon.slug}: o código termina depois do caractere ${META_TITLE_CODE_END} do metaTitle`,
+    );
   }
   // A data do teste no carrinho fica em "Como testamos", não no snippet.
   assert.doesNotMatch(coupon.metaDescription, /testad[oa] em \d/i, `${coupon.slug}: data do teste na metaDescription`);
