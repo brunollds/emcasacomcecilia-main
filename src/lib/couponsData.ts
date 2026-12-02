@@ -5776,36 +5776,36 @@ const STORE_COUPONS: Coupon[] = [
     },
     code: 'CECILIA15',
     codeFieldLabel: 'Código de desconto ou cartão-presente',
-    discount: '25% OFF',
-    discountNumber: 25,
+    discount: '10% OFF',
+    discountNumber: 10,
     category: 'Barras de proteína, whey protein, creatina e snacks proteicos (Crunch, Tube e Wafer)',
     hubCategory: 'saude',
     hubCard: 'reduzido',
     shortDescription: 'todo o site da BOLD Snacks, inclusive os produtos em promoção',
     longDescription:
-      'O cupom BOLD Snacks CECILIA15 dá 25% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços em promoção: aplicamos o código numa BOLD Caixa Mista já em promoção, de R$ 159,00 por R$ 119,25.',
-    metaTitle: 'Cupom BOLD Snacks: 25% OFF com CECILIA15',
+      'O cupom BOLD Snacks CECILIA15 dá 10% OFF no site oficial, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços em promoção: aplicamos o código num BOLD Whey Chocolate ao Leite 450 g já em promoção, de R$ 189,00 por R$ 170,10.',
+    metaTitle: 'Cupom BOLD Snacks: 10% OFF com CECILIA15',
     metaTitleMonth: true,
     metaDescription:
-      'Cupom BOLD Snacks: CECILIA15 dá 25% OFF em barra de proteína e whey, para cliente novo ou antigo, e soma com as promoções. Testado no checkout.',
+      'Cupom BOLD Snacks: CECILIA15 dá 10% OFF em barra de proteína e whey, para cliente novo ou antigo, e soma com as promoções. Testado no checkout.',
     eligibleCategories: 'Produtos do site oficial da BOLD Snacks, inclusive os que estão em promoção',
     validity: 'Cupom ativo enquanto a parceria estiver vigente; o percentual pode mudar com as campanhas da loja',
     reusable: 'Pode ser usado por clientes novos e antigos',
-    shipping: 'Entrega para todo o Brasil; o valor e o prazo do frete saem no checkout pelo CEP, segundo a política de entrega da loja',
+    shipping: 'Entrega para todo o Brasil; o valor e o prazo do frete saem no checkout pelo CEP, segundo a política de entrega da loja. O cupom não dá frete grátis; a faixa do topo do site anuncia frete grátis acima de R$ 249',
     combinable: 'Soma com as promoções vigentes do site; vale com todas as formas de pagamento, e a loja aceita um cupom por pedido',
     stacking: [
-      { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço promocional: no teste, a Caixa Mista de R$ 179 por R$ 159 saiu por R$ 127,20 e o whey de R$ 189 saiu por R$ 151,20' },
-      { benefit: 'assinatura', stacks: 'depende', condition: 'A política da BOLD Club não garante acúmulo automático; confira no resumo antes de assinar' },
+      { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço promocional: no teste, o BOLD Whey 450 g, de R$ 209 por R$ 189, saiu por R$ 170,10; no mesmo pedido, a Caixa Mista de R$ 179 saiu por R$ 161,10' },
+      { benefit: 'assinatura', stacks: 'depende', condition: 'No teste, tirou 10% da Caixa Mista mensal (R$ 152,00 por R$ 136,80); a política da BOLD Club não garante o acúmulo, confira no resumo' },
       { benefit: 'pix', stacks: 'sim', condition: 'O cupom vale no Pix, como nas outras formas de pagamento' },
       { benefit: 'outro-cupom', stacks: 'nao', condition: 'A loja aceita um cupom promocional por pedido' },
       { benefit: 'cashback', stacks: 'nao', condition: 'Pela política da loja, o cashback não soma automaticamente com cupons promocionais' },
-      { benefit: 'frete', stacks: 'nao', condition: 'O frete sai pelo CEP, à parte do cupom' },
+      { benefit: 'frete', stacks: 'nao', condition: 'O cupom não dá frete grátis; no teste, um pedido de R$ 268,00 que caiu para R$ 241,20 manteve a entrega grátis do site num CEP de São Paulo' },
     ],
     paymentPerks: ['Até 3x sem juros no cartão de crédito'],
-    lastVerified: '2026-12-01',
-    testedAt: '2026-12-01',
+    lastVerified: '2026-12-02',
+    testedAt: '2026-12-02',
     testNote:
-      'Aplicamos o CECILIA15 na BOLD Caixa Mista em compra única. O subtotal promocional de R$ 159,00 caiu para R$ 119,25. O checkout identificou R$ 39,75 de desconto do código, os 25%, antes do frete.',
+      'Aplicamos o CECILIA15 no checkout em três pedidos de compra única. Na BOLD Caixa Mista, os R$ 179,00 caíram para R$ 161,10, R$ 17,90 a menos, os 10%, antes do frete. Com a Caixa Mista e o BOLD Whey Chocolate ao Leite 450 g, em promoção por R$ 189,00, o pedido de R$ 368,00 saiu por R$ 331,20, com frete grátis. Com a Caixa Mista e a BOLD Creatina 300 g, o pedido de R$ 268,00 saiu por R$ 241,20 e manteve o frete grátis num CEP de São Paulo. Na assinatura mensal da Caixa Mista, o código tirou R$ 15,20 dos R$ 152,00.',
     codeInstructions: [
       'Copie o código CECILIA15 no card acima.',
       'Acesse o site oficial da BOLD Snacks pelo botão indicado, coloque os produtos no carrinho e clique em Finalizar.',
@@ -5813,22 +5813,22 @@ const STORE_COUPONS: Coupon[] = [
       'Confira o código CECILIA15 embaixo de cada produto, com o valor do desconto, e o total antes de pagar.',
     ],
     aboutBrand:
-      'A BOLD Snacks é uma marca brasileira de snacks proteicos criada em 2018: barras de proteína BOLD em caixas de um sabor ou mistas, as linhas Crunch, Tube e Wafer, whey protein em potes e sachês e creatina, vendidos no site oficial. O cupom CECILIA15 é o benefício da parceria para quem acompanha o Em Casa com Cecília: 25% OFF no nosso teste, com qualquer forma de pagamento e também sobre os produtos em promoção.',
+      'A BOLD Snacks é uma marca brasileira de snacks proteicos criada em 2018: barras de proteína BOLD em caixas de um sabor ou mistas, as linhas Crunch, Tube e Wafer, whey protein em potes e sachês e creatina, vendidos no site oficial. O cupom CECILIA15 é o benefício da parceria para quem acompanha o Em Casa com Cecília: 10% OFF no nosso teste, com qualquer forma de pagamento e também sobre os produtos em promoção.',
     faqs: [
       {
         question: 'Qual é o cupom de desconto da BOLD?',
         answer:
-          'O cupom BOLD (BOLD Snacks) é o CECILIA15, que deu 25% OFF no nosso teste no site oficial, em todas as formas de pagamento, para quem compra pela primeira vez e para quem já é cliente, somando com os produtos em promoção.',
+          'O cupom BOLD (BOLD Snacks) é o CECILIA15, que deu 10% OFF no nosso teste no site oficial, em todas as formas de pagamento, para quem compra pela primeira vez e para quem já é cliente, somando com os produtos em promoção.',
       },
       {
         question: 'Quanto de desconto o cupom CECILIA15 dá na BOLD Snacks?',
         answer:
-          '25% OFF nos produtos do site oficial. No teste, o cupom tirou R$ 39,75 da BOLD Caixa Mista de R$ 159,00.',
+          '10% OFF nos produtos do site oficial. No teste, o cupom tirou R$ 17,90 da BOLD Caixa Mista de R$ 179,00, que saiu por R$ 161,10.',
       },
       {
-        question: 'Por que o cupom se chama CECILIA15 e dá 25%?',
+        question: 'Por que o cupom se chama CECILIA15 e dá 10%?',
         answer:
-          'O nome do código vem da parceria. Na compra única testada, o CECILIA15 deu 25% na BOLD Caixa Mista. O percentual pode mudar com as campanhas da BOLD: confira o desconto no resumo do checkout antes de pagar.',
+          'O 15 do nome vem da faixa anterior da parceria. Na Black Friday, o código chegou a dar 20%, e 25% no pico da campanha. No teste atual, fora de campanha, ele dá 10% OFF. Percentuais maiores, como 15% e 20%, podem voltar em novas ações promocionais da loja: vale sempre o desconto que aparece no resumo do checkout na hora da compra.',
       },
       {
         question: 'O cupom CECILIA15 vale na primeira compra?',
@@ -5836,22 +5836,22 @@ const STORE_COUPONS: Coupon[] = [
       },
       {
         question: 'Qual cupom BOLD vale para quem já é cliente?',
-        answer: 'O CECILIA15. Ele dá 25% no site oficial para quem compra pela primeira vez e para quem já comprou.',
+        answer: 'O CECILIA15. Ele dá 10% no site oficial para quem compra pela primeira vez e para quem já comprou.',
       },
       {
         question: 'O CECILIA15 é cupom de influenciadora da BOLD?',
         answer:
-          'Sim. CECILIA15 é o cupom do Em Casa com Cecília na BOLD Snacks e deu 25% OFF no site oficial no nosso teste, para clientes novos e antigos.',
+          'Sim. CECILIA15 é o cupom do Em Casa com Cecília na BOLD Snacks e deu 10% OFF no site oficial no nosso teste, para clientes novos e antigos.',
       },
       {
         question: 'O cupom soma com produtos em promoção?',
         answer:
-          'Sim. Com o CECILIA15, a BOLD Caixa Mista que já estava em promoção por R$ 159,00 ficou em R$ 119,25.',
+          'Sim. Com o CECILIA15, o BOLD Whey Chocolate ao Leite 450 g que já estava em promoção, de R$ 209,00 por R$ 189,00, ficou em R$ 170,10.',
       },
       {
         question: 'O cupom CECILIA15 vale na assinatura da BOLD?',
         answer:
-          'A política de assinatura diz que as condições dela não se acumulam automaticamente com cupons, então confira o código no resumo do checkout antes de assinar. A assinatura tem frete grátis nas entregas recorrentes e pede permanência mínima de 2 ciclos.',
+          'No nosso teste, valeu: na assinatura mensal da BOLD Caixa Mista, de R$ 152,00, o CECILIA15 tirou R$ 15,20 e o valor ficou em R$ 136,80. A política de assinatura diz que as condições dela não se acumulam automaticamente com cupons, então confira o código no resumo do checkout antes de assinar. A assinatura tem frete grátis nas entregas recorrentes e pede permanência mínima de 2 ciclos.',
       },
       {
         question: 'Dá para usar o CECILIA15 junto com outro cupom?',
@@ -5871,17 +5871,17 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Tem cupom BOLD na Black Friday?',
         answer:
-          'Tem. O cupom BOLD Snacks CECILIA15 vale no site oficial, em todas as formas de pagamento, e o desconto aparece antes de pagar.',
+          'A campanha de Black Friday de novembro terminou, e o cupom BOLD Snacks CECILIA15 continua ativo no site oficial, em todas as formas de pagamento. Na campanha, o código chegou a dar 25%; no teste atual, dá 10%, e o desconto aparece antes de pagar.',
       },
       {
         question: 'O cupom BOLD vale na Black Friday?',
         answer:
-          'Vale enquanto as condições da parceria estiverem vigentes. Confira o desconto no resumo do checkout antes de pagar.',
+          'Valeu na Black Friday de novembro, que já terminou, e segue ativo no site oficial enquanto a parceria estiver vigente. Confira o desconto no resumo do checkout antes de pagar.',
       },
       {
         question: 'O cupom dá frete grátis?',
         answer:
-          'Não. O cupom não mexe no frete: a BOLD entrega em todo o Brasil, e o valor e o prazo aparecem no checkout depois do CEP.',
+          'Não por conta própria. A BOLD entrega em todo o Brasil, e o valor e o prazo aparecem no checkout depois do CEP. A faixa do topo do site anuncia frete grátis acima de R$ 249; no nosso teste, num CEP de São Paulo, um pedido de R$ 268,00 que caiu para R$ 241,20 com o código manteve a entrega grátis.',
       },
       {
         question: 'Como funciona a troca na BOLD?',

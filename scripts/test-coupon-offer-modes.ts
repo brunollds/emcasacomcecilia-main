@@ -107,7 +107,7 @@ const newPartners = [
   { slug: 'rituaria', code: 'EMCASA', discountNumber: 15, hubCategory: 'saude', offerUrl: 'https://www.rituaria.com.br/' },
   { slug: 'adaptogen', code: 'CECILIA', discountNumber: 10, hubCategory: 'saude', offerUrl: 'https://www.adaptogen.com.br/?parceiro=CECILIA' },
   { slug: 'barbours', code: 'CECILIALINHARES', discountNumber: 15, hubCategory: 'beleza', offerUrl: 'https://barbours.gogroup.com.br/emcasacomcecilia' },
-  { slug: 'bold', code: 'CECILIA15', discountNumber: 25, hubCategory: 'saude', offerUrl: 'https://www.boldsnacks.com.br/discount/CECILIA15' },
+  { slug: 'bold', code: 'CECILIA15', discountNumber: 10, hubCategory: 'saude', offerUrl: 'https://www.boldsnacks.com.br/discount/CECILIA15' },
   { slug: 'pinkcheeks', code: 'PNK-EMCASACOMCECILIA', discountNumber: 10, hubCategory: 'beleza', offerUrl: 'https://pinkcheeks.com.br/' },
   { slug: 'gocase', code: 'CECILIAA', discountNumber: 5, hubCategory: 'diversos', offerUrl: 'https://gocase.gogroup.com.br/emcasacomcecilia' },
   { slug: 'colaedecora', code: 'EMCASACOMCECILIA', discountNumber: 10, hubCategory: 'casa', offerUrl: 'https://www.lojacolaedecora.com.br/' },
