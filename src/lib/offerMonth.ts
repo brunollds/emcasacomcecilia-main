@@ -22,9 +22,14 @@ export function getCurrentOfferMonthDate(now = Date.now()): Date {
   return new Date(year, month - 1, 15, 12);
 }
 
-// O título em PT das lojas com metaTitleMonth ganha o mês da oferta no fim: "(nov/2026)".
+// Tamanho que o Google mostra do título sem cortar (docs/MANUTENCAO-MENSAL.md: o mês só entra quando cabe).
+export const META_TITLE_MAX_LENGTH = 60;
+
+// O título em PT das lojas com metaTitleMonth ganha o mês da oferta no fim, "(nov/2026)", só quando o título
+// inteiro fica em até 60 caracteres; acima disso, sai sem o mês, para o corte não comer o código.
 export function getCouponMetaTitle(coupon: { metaTitle: string; metaTitleMonth?: boolean }, now = Date.now()): string {
   if (!coupon.metaTitleMonth) return coupon.metaTitle;
   const { year, month } = getOfferMonth(getBrasiliaDate(now));
-  return `${coupon.metaTitle} (${TITLE_MONTHS[month - 1]}/${year})`;
+  const withMonth = `${coupon.metaTitle} (${TITLE_MONTHS[month - 1]}/${year})`;
+  return withMonth.length <= META_TITLE_MAX_LENGTH ? withMonth : coupon.metaTitle;
 }
