@@ -6106,7 +6106,7 @@ const STORE_COUPONS: Coupon[] = [
     discountNumber: 12,
     category: 'Capinhas de celular, garrafas e copos térmicos, bolsas, mochilas, malas e acessórios',
     hubCategory: 'diversos',
-    shortDescription: 'todo o site da Gocase, inclusive os preços da GoBlack',
+    shortDescription: 'todo o site da Gocase, inclusive os produtos em promoção',
     longDescription:
       'O cupom Gocase CECILIAA dá 12% OFF no site oficial em compras a partir de R$ 99,90, para quem compra pela primeira vez e para quem já é cliente, e soma com os preços em promoção: no nosso teste, um carrinho de R$ 169,70 com um copo térmico e um organizador já em promoção caiu para R$ 149,34. Vale em todas as formas de pagamento.',
     metaTitle: 'Cupom Gocase: CECILIAA 12% OFF a partir de R$ 99,90',
@@ -6118,7 +6118,7 @@ const STORE_COUPONS: Coupon[] = [
     reusable: 'Pode ser usado por clientes novos e antigos',
     shipping:
       'Frete grátis na entrega Normal pelo valor final com os descontos: o regulamento e a faixa do site informam R$ 229,90 no DF, ES, GO, MG, MS, PR, RJ, RS, SC e SP, enquanto a Central de Ajuda cita R$ 199,90 para esses estados; nos demais, R$ 399,00. Pedidos com mala de bordo ou mochila de rodinhas ficam fora, e o valor que vale para o seu estado aparece no carrinho',
-    combinable: 'Soma com as promoções vigentes do site, inclusive os preços da GoBlack, e vale com todas as formas de pagamento. A exceção é o Compre 1 e Leve 2 das capinhas, que pelo regulamento não soma com cupom',
+    combinable: 'Soma com as promoções vigentes do site e vale com todas as formas de pagamento. A exceção é o Compre 1 e Leve 2 das capinhas, que pelo regulamento não soma com cupom',
     stacking: [
       { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço promocional: no teste, um copo de R$ 239,90 por R$ 99,90 entrou nos 12%. O Compre 1 e Leve 2 das capinhas não soma com cupom' },
       { benefit: 'pix', stacks: 'sim', condition: 'O cupom vale no Pix, como nas outras formas de pagamento' },
@@ -6149,9 +6149,9 @@ const STORE_COUPONS: Coupon[] = [
           '12% OFF nos produtos do site oficial, em compras a partir de R$ 99,90. No nosso teste, o cupom tirou R$ 20,36 de um carrinho de R$ 169,70 (fechando em R$ 149,34), mostrado na linha Desconto (CECILIAA).',
       },
       {
-        question: 'O cupom Gocase soma com os preços da GoBlack?',
+        question: 'O cupom Gocase somou com os preços da GoBlack?',
         answer:
-          'Sim. No nosso teste, o código entrou sobre produtos já em promoção: o Copo Térmico Life, de R$ 239,90 por R$ 99,90, e o Organizador Tote Bag, de R$ 79,90 por R$ 39,90, num carrinho de R$ 169,70 que caiu para R$ 149,34.',
+          'Somou. Na GoBlack, a campanha de Black Friday da loja, que já terminou, o código entrou sobre os preços da campanha nos nossos testes. Fora dela, ele soma com as promoções do site: no teste mais recente, entrou sobre produtos já em promoção, o Copo Térmico Life, de R$ 239,90 por R$ 99,90, e o Organizador Tote Bag, de R$ 79,90 por R$ 39,90, num carrinho de R$ 169,70 que caiu para R$ 149,34.',
       },
       {
         question: 'O cupom Gocase vale na primeira compra?',
@@ -6179,17 +6179,17 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com o Compre 1 e Leve 2 das capinhas?',
         answer:
-          'Não. Pelo regulamento da Gocase, a promoção Compre 1 e Leve 2 das capinhas não soma com cupom. Nas outras promoções do site, como os preços da GoBlack, o CECILIAA entra normalmente.',
+          'Não. Pelo regulamento da Gocase, a promoção Compre 1 e Leve 2 das capinhas não soma com cupom. Nas outras promoções do site, o CECILIAA entra normalmente.',
       },
       {
         question: 'Tem cupom Gocase na Black Friday?',
         answer:
-          'Tem. O cupom Gocase CECILIAA dá 12% OFF no site oficial em compras a partir de R$ 99,90, em todas as formas de pagamento, e soma com os preços da GoBlack.',
+          'Teve. Na Black Friday de novembro, que já terminou, o cupom Gocase CECILIAA somou com os preços da GoBlack, a campanha da loja. O código segue ativo no site oficial, em todas as formas de pagamento, e soma com as promoções.',
       },
       {
         question: 'O cupom Gocase vale na Black Friday?',
         answer:
-          'Vale. Nos nossos testes, o desconto entrou também em produtos com o preço da GoBlack. Confira a linha Desconto (CECILIAA) no resumo antes de pagar.',
+          'Valeu. Nos nossos testes, o desconto entrou também em produtos com o preço da GoBlack, que já terminou. Fora da campanha, o código segue ativo: confira a linha Desconto (CECILIAA) no resumo antes de pagar.',
       },
       {
         question: 'O cupom dá frete grátis?',
