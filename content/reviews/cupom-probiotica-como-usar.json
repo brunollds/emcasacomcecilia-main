@@ -17,7 +17,7 @@
   "metaDescription": "Como usar o PRO10EMCASACOMCECILIA na Probiótica: até 10% OFF, onde colar no carrinho, a linha Descontos e o frete grátis por região.",
   "publishedAt": "14 de outubro de 2026",
   "publishedAtISO": "2026-10-14",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-01",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/probiotica/cupom-probiotica-como-usar-capa-v2.webp",
@@ -44,6 +44,9 @@
     },
     {
       "slug": "cupom-probiotica-primeira-compra"
+    },
+    {
+      "slug": "probiotica-e-confiavel"
     }
   ],
   "contentSections": [
@@ -92,9 +95,9 @@
       "heading": "3. Confira a linha \"Descontos\" antes de pagar",
       "paragraphs": [
         "Depois do clique, o resumo do pedido muda. O código aparece no lugar do campo, com um X ao lado, e surge uma linha nova, \"Descontos\", entre o subtotal e o total, com o valor abatido em reais e com sinal de menos.",
-        "No teste, a linha \"Descontos\" mostrou R$ 54,75 sobre um subtotal de R$ 659,35, num carrinho com uma creatina em promoção no meio dos itens.",
-        "Em outro teste, de 11/11, o Hiper 100% Whey de 900 g saiu de R$ 124,90 em promoção para R$ 116,16 com o código.",
-        "Confira a linha \"Descontos\" e o total antes de pagar. Compare o valor abatido com o subtotal para ver quanto o código abateu no seu carrinho."
+        "No teste do print, a linha \"Descontos\" mostrou R$ 54,75 sobre um subtotal de R$ 659,35, num carrinho com uma creatina em promoção no meio dos itens.",
+        "Nos testes mais recentes, o hipercalórico Mass Monster 3200 de 3 kg foi de R$ 186,40 em promoção para R$ 167,76 com o código, e o Hiper 100% Whey de 900 g saiu de R$ 124,90 para R$ 116,16. Somados numa mesma sacola, os dois passaram de R$ 311,30 para R$ 283,92, com R$ 27,38 abatidos na linha \"Descontos\" e frete grátis mantido para um CEP de São Paulo.",
+        "Confira a linha \"Descontos\" e o total antes de pagar. Compare o valor abatido com o subtotal para ver quanto o código tirou no seu carrinho."
       ],
       "image": "/images/reviews/probiotica/probiotica-cupom-03-desconto-aplicado.webp",
       "imageAlt": "Resumo do pedido da Probiótica depois do cupom, com o código no lugar do campo e a linha Descontos com sinal de menos entre o subtotal e o total",
@@ -142,16 +145,16 @@
       },
       "postParagraphs": [
         "A política vale para a entrega mais barata do site e não vale para Sedex.",
-        "O ponto que pesa com o cupom: se o desconto deixar o total do pedido abaixo do valor da sua região, o frete volta a ser cobrado. Exemplo de conta, não um valor de produto: no Sudeste, um carrinho de R$ 140 passa do mínimo de R$ 134 sem cupom, mas, se o cupom tirasse 10%, o total ficaria em R$ 126 e o frete deixaria de ser grátis.",
-        "Por isso, quem está perto do mínimo deve olhar o total depois do cupom, e não o subtotal. Se o total depois do cupom ficou abaixo do mínimo da sua região, o frete será cobrado. Esses valores mudam com o tempo; confirme o do seu CEP no carrinho antes de fechar."
+        "O ponto que pesa com o cupom é que o frete grátis conta o total final dos produtos já com o código aplicado, a partir de R$ 104 na capital de São Paulo. Se o desconto deixar o pedido abaixo do piso da sua região, o frete volta a ser cobrado.",
+        "Por isso, quem está com o carrinho encostado no mínimo da região deve olhar o total depois do cupom, e não só o subtotal: vale completar a sacola antes de fechar ou conferir o valor da entrega no resumo. Esses pisos podem mudar; confirme o do seu CEP no carrinho."
       ]
     },
     {
       "heading": "Pix, primeira compra e brindes",
       "paragraphs": [
-        "O PRO10EMCASACOMCECILIA vale em **todas as formas de pagamento** da loja. A faixa do site anuncia parcelamento em até 6 vezes sem juros no cartão e até 5% de desconto no Pix e no boleto. Esse percentual é da loja e varia por produto: em alguns carrinhos de novembro, o Pix saiu igual ao cartão. Confira o valor na hora de pagar.",
-        "Também não importa se é a sua primeira compra. O cupom vale para conta nova e para quem já comprou, na primeira compra e nas seguintes.",
-        "Se o pedido tiver brinde, a loja conta o valor final pago, já com o desconto do cupom: a squeeze aparece por volta de R$ 235, e o galão, a toalha e a monodose, acima de R$ 299,90."
+        "O PRO10EMCASACOMCECILIA vale em **todas as formas de pagamento** da loja. A faixa do site anuncia parcelamento em até 6 vezes sem juros no cartão e até 5% de desconto no Pix e no boleto. Esse percentual é da loja e muda por produto; confira o valor final na hora de pagar.",
+        "Também não importa se é o seu primeiro pedido. O cupom vale para conta nova e para quem já comprou, na primeira compra e nas seguintes, como mostramos no [guia de primeira compra da Probiótica](/reviews/cupom-probiotica-primeira-compra).",
+        "Pela política de brindes publicada pela loja, o valor mínimo exigido para receber brinde é calculado depois de todos os descontos concedidos na compra, incluindo cupons e Pix, e o brinde disponível precisa ser selecionado no carrinho antes de finalizar o pedido. Na sacola de R$ 311,30 que caiu para R$ 283,92 com o código, o primeiro brinde permaneceu marcado e a segunda faixa saiu do resumo ao ficar abaixo do piso pós-desconto."
       ]
     },
     {
@@ -211,10 +214,11 @@
       "heading": "Perguntas frequentes",
       "bullets": [
         "Qual é o cupom da Probiótica? É o PRO10EMCASACOMCECILIA, com até 10% OFF no site oficial, probiotica.com.br. Cole o código no campo \"Cupom de Desconto\" do carrinho e clique em \"Adicionar\"; as condições estão na [página do cupom da Probiótica](/cupons/probiotica).",
-        "Tem cupom de primeira compra na Probiótica? Sim: o mesmo código vale na primeira compra e nas seguintes, tanto para conta nova quanto para quem já comprou.",
-        "O cupom vale em todas as formas de pagamento? Sim. O desconto de até 5% no Pix e no boleto anunciado no site é da própria Probiótica e varia por produto.",
+        "Tem cupom de primeira compra na Probiótica? Sim: o mesmo código vale na primeira compra e nas seguintes, tanto para conta nova quanto para quem já comprou; veja os detalhes no [guia de primeira compra da Probiótica](/reviews/cupom-probiotica-primeira-compra).",
+        "O cupom vale em todas as formas de pagamento? Sim. O desconto de até 5% no Pix e no boleto anunciado no site é da própria Probiótica e muda por produto.",
         "O cupom vale em todos os produtos? Sim: o PRO10EMCASACOMCECILIA dá até 10% OFF em todo o site. A linha \"Descontos\" mostra o valor abatido no seu pedido, antes de pagar.",
-        "O cupom da Probiótica dá frete grátis? Não. O frete grátis é uma regra da loja, que depende do valor do pedido e da região, de R$ 104 na capital de São Paulo a R$ 599 no Norte, e não vale no Sedex. Se o cupom deixar o total abaixo do mínimo da sua região, o frete volta a ser cobrado.",
+        "O cupom da Probiótica dá frete grátis? Não. O frete grátis é uma regra da loja, que depende do valor do pedido após o cupom e da região, de R$ 104 na capital de São Paulo a R$ 599 no Norte, e não vale no Sedex. Perto do piso da sua região, complete a sacola ou confira o frete no resumo.",
+        "O cupom muda o brinde do carrinho? Pela política de brindes da Probiótica, o ticket mínimo do brinde conta o valor final pago após todos os descontos, incluindo cupons e Pix, e o item precisa ser selecionado no carrinho antes de fechar.",
         "Tem cupom para whey da Probiótica? Sim: o código vale no site oficial, que tem a categoria Whey Protein no menu. No teste, o Hiper 100% Whey de 900 g saiu de R$ 124,90 em promoção para R$ 116,16 com o código; confira a linha \"Descontos\" no carrinho.",
         "Onde o cupom vale? No site oficial da Probiótica, o probiotica.com.br, onde o código é digitado no carrinho."
       ]
