@@ -7,9 +7,9 @@ parceiro_slug: "la-ganexa"
 category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Guia de Produto"
-status: "briefing"
-responsavel: "Job-1"
-proxima_acao: "Job 2: checkout do CECILIA nos kits de doce de leite (Kit 2 × 400 g primeiro) e preços do dia"
+status: "pronto-para-merge"
+responsavel: "Execução"
+proxima_acao: "Deploy Hostinger e IndexNow pós-merge"
 bloqueado_por: "-"
 data_criacao: "2026-12-01"
 pauta_id: "LG10"
@@ -189,3 +189,14 @@ Presença, não volume. Um artigo só para "é bom"; "tabela nutricional", "ingr
 | Sem aviso de efeito laxativo na ficha | ficha, 01/12 | verificado na ficha; rótulo em imagem não lido |
 | Brinde acima de R$ 180 e frete grátis contam depois do cupom | regras da loja, dossiê (13/11) | verificado; reler |
 | Sabor, textura, "gostoso", "cremoso", efeito no corpo | nenhuma fonte nossa | não escrever |
+
+## Registro de execução e aprovação (`02/12/2026`)
+
+- **ID / Arquivo:** `1639` (`content/reviews/doce-de-leite-zero-la-ganexa-e-bom.json`).
+- **Aprovação do Bruno (`02/12/2026`):** Folha de Aprovação e revisão editorial aprovadas (`"Aprovado"`), com subtítulo de capa ajustado para `"Rótulo e preço do pote e dos kits"`, capítulos separados de diabetes (`"procure um médico ou nutricionista"`) e validade (`7 dias` delimitada à página do pote de `400 g`) e valores calóricos da tabela (`39 kcal` em `20 g` e `204 kcal` em `100 g`) atribuídos à marca.
+- **Leituras ao vivo (`02/12/2026`, `la-ganexa-lg9-lg10-leituras-0212.md`):** tabela nutricional completa incluindo gorduras totais (`6,2 g`), saturadas (`3,3 g`), trans (`0 g`) e sódio (`169 mg`), e testes individuais no checkout Yampi aceitando `CECILIA` nos 4 SKUs (`Pote 400 g`, `Kit 2 × 400 g`, `Kit 3 × 250 g`, `Kit 3 × 400 g`).
+- **Capa e imagens:**
+  - `/images/reviews/laganexa/doce-de-leite-zero-la-ganexa-e-bom-capa.webp` (`1600×900`, `contain`, `landscape`) — origem: fotos oficiais de `Doce de Leite Zero 400 g` e `Kit 3 Doce de Leite 250 g` (`lojalaganexa.com.br`, `02/12/2026`) + logo `laganexa.png`, montada em `scripts/media/covers/render.mjs`.
+  - `/images/reviews/laganexa/doce-de-leite-zero-la-ganexa-textura.webp` (`1024×1024`, `square`) — foto oficial da loja (`WhatsApp_Image_2026-10-23_at_14.27.03_2.jpg`, `02/12/2026`).
+  - `/images/reviews/laganexa/doce-de-leite-zero-la-ganexa-tabela.webp` (`1024×1024`, `square`) — arte oficial de Informação Nutricional (`eceb9355-18cc-4f14-8ab9-28ca9f8dcb59_1.png`, `02/12/2026`).
+  - `/images/reviews/laganexa/doce-de-leite-zero-la-ganexa-kits.webp` (`1200×675`, `contain`, `aspectRatio: 1.78`) — díptico oficial `Kit 2 × 400 g` e `Kit 3 × 400 g` (`lojalaganexa.com.br`, `02/12/2026`).

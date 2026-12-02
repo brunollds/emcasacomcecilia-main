@@ -248433,7 +248433,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "CECILIA dá 10% OFF na La Ganexa. Veja para quem a marca vale, as pastas só de amendoim, os sabores de sobremesa e o preço por 100 g.",
     "publishedAt": "13 de novembro de 2026",
     "publishedAtISO": "2026-11-13",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/laganexa/la-ganexa-e-boa-capa-v2.webp",
@@ -248474,6 +248474,12 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "dr-peanut-ou-la-ganexa"
+      },
+      {
+        "slug": "doce-de-leite-zero-la-ganexa-e-bom"
+      },
+      {
+        "slug": "kit-degustacao-la-ganexa"
       }
     ],
     "contentSections": [
@@ -248724,7 +248730,7 @@ const reviewsChunk1: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "O Kit 2 de 400 g tem o menor custo por 100 g (R$ 94,49 no total com o código), enquanto o kit com potes menores de 250 g facilita abrir um pote por vez dentro dos 7 dias de geladeira. Pela regra escrita da loja, o Kit 2 não acumula com cupom nem entra no cálculo do frete grátis, mas o checkout aceitou o CECILIA no nosso teste: confira a linha Descontos e o envio antes de pagar.",
+          "O kit de dois potes de 400 g teve o menor preço por 100 g no teste, R$ 11,81 com CECILIA (R$ 94,49 no total), enquanto o Kit 3 Doce de Leite de 250 g facilita abrir um pote menor por vez. Tanto a página do Kit 2 de 400 g quanto a regra escrita dizem que ele não acumula com cupom nem entra no cálculo do frete grátis, mas o checkout aceitou o CECILIA tanto no Kit 2 de 400 g quanto no Kit 3 de 250 g: confira a linha Descontos e o envio antes de pagar, e veja a análise completa em [Doce de Leite Zero La Ganexa é bom](/reviews/doce-de-leite-zero-la-ganexa-e-bom).",
           "Suspiro, panqueca, alfajor e brigadeiro de colher também têm versões avulsas e kits no site; veja a conta em [kit ou avulso na La Ganexa](/reviews/kit-la-ganexa-ou-avulso-qual-sai-mais-barato)."
         ],
         "images": [
@@ -248749,7 +248755,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Qual versão da La Ganexa compensa levar primeiro",
         "paragraphs": [
           "Para pasta só de amendoim, a [Natural de 1 kg](https://lojalaganexa.com.br/products/natural) entrega lista limpa só de amendoim torrado e o menor preço por 100 g da primeira tabela. Se preferir uma versão de sobremesa, confirme se você aceita maltitol ou sucralose antes de escolher o sabor e confira a lista do pote.",
-          "Conta nossa, pelo preço do site com o cupom: o [kit de degustação de seis pastas de 150 g](https://lojalaganexa.com.br/products/kit-degustacao-com-6-pastas-de-150g-un-1-leitinho-1-pistache-1-caramelo-1-creme-de-avela-1-chocrante-e-1-cookies) sai por R$ 125,99, cerca de R$ 14,00 por 100 g. É mais caro por grama que o pote de 1 kg; o que ele compra é a chance de provar seis sabores antes de escolher.",
+          "Conta nossa, pelo preço do site com o cupom: o [kit de degustação de seis pastas de 150 g](https://lojalaganexa.com.br/products/kit-degustacao-com-6-pastas-de-150g-un-1-leitinho-1-pistache-1-caramelo-1-creme-de-avela-1-chocrante-e-1-cookies) sai por R$ 125,99, cerca de R$ 14,00 por 100 g. O kit custa mais por 100 g que o pote de 1 kg e permite provar seis sabores, como detalha o guia de [kit degustação La Ganexa](/reviews/kit-degustacao-la-ganexa).",
           "A troca e a devolução pedem produto sem indícios de uso, na embalagem original, em até 7 dias corridos depois do recebimento. O pagamento aceita Pix (sem desconto extra) e cartão em até 3x sem juros; o frete grátis começa acima de R$ 250 no Sul e no Sudeste e acima de R$ 350 nas outras regiões, e o mínimo conta depois do cupom, como detalhamos em [como usar o cupom La Ganexa](/reviews/cupom-la-ganexa-como-usar).",
           "Dúvida de porção ou de saúde vai para o médico ou o nutricionista. A comparação com a Dr. Peanut, pelo rótulo e pelo preço por 100 g, está em [Dr. Peanut ou La Ganexa](/reviews/dr-peanut-ou-la-ganexa).",
           "Para pagar com o CECILIA (10% OFF em todas as formas de pagamento), monte o carrinho no site, clique em Finalizar a compra e, no checkout seguro da loja (seguro.lojalaganexa.com.br), toque em Inserir cupom de desconto, digite CECILIA e confira a linha Descontos, especialmente no Kit 2 Doce de Leite e no Kit 2 Brigadeiros de Colher, onde a regra escrita não prevê acúmulo, mas o checkout aceitou nos testes. As regras completas ficam na página do [cupom La Ganexa](/cupons/la-ganexa)."
@@ -257811,7 +257817,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "O cupom CECILIA dá 10% OFF também nos kits La Ganexa. Veja a conta de kit contra pote avulso nos mais vendidos e onde o kit não compensa.",
     "publishedAt": "15 de novembro de 2026",
     "publishedAtISO": "2026-11-15",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/laganexa/kit-la-ganexa-ou-avulso-qual-sai-mais-barato-capa-v2.webp",
@@ -257851,6 +257857,12 @@ const reviewsChunk1: unknown[] = [
       },
       {
         "slug": "dr-peanut-ou-la-ganexa"
+      },
+      {
+        "slug": "kit-degustacao-la-ganexa"
+      },
+      {
+        "slug": "doce-de-leite-zero-la-ganexa-e-bom"
       }
     ],
     "contentSections": [
@@ -257864,7 +257876,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "O cupom CECILIA vale em kit?",
         "paragraphs": [
           "Vale. No checkout seguro da loja, o [cupom La Ganexa](/cupons/la-ganexa) foi aceito nos dois kits que a página de regras diz não acumularem com cupom: o Kit 2 Doce de Leite Zero (R$ 104,99) e o Kit 2 Brigadeiro de Colher (R$ 83,99) somaram R$ 188,98 e caíram para R$ 170,08, o que dá R$ 94,49 e R$ 75,59 por kit. O desconto é de 10% nos kits e nos avulsos, então o cupom não muda quem ganha a comparação: kit e avulso caem na mesma proporção.",
-          "A página do Kit 2 Brigadeiro repete a regra e diz que o desconto já está aplicado, e a regra escrita avisa que o Kit 2 Doce de Leite não conta para o mínimo do frete grátis. Como a regra escrita e o checkout divergem no desconto, confira a linha Descontos antes de pagar. O cupom vale em todas as formas de pagamento, e a loja não dá desconto extra no Pix."
+          "As páginas do Kit 2 Brigadeiro e do [Kit 2 de Doce de Leite Zero](/reviews/doce-de-leite-zero-la-ganexa-e-bom) avisam que o desconto já está aplicado e não acumula com cupons. Testamos o Kit 2 de Doce de Leite sozinho. O checkout aceitou CECILIA e baixou o preço de R$ 104,99 para R$ 94,49, apesar do aviso na página. Já na regra escrita de entrega, a loja exclui esse kit do cálculo do valor mínimo para frete grátis. Como o aviso e o checkout divergem no desconto, confira a linha Descontos e o frete antes de pagar; o cupom vale em todas as formas de pagamento, sem desconto extra no Pix."
         ],
         "comparisonTable": {
           "caption": "Preços das páginas da La Ganexa em 01/12/2026, sem frete. O Kit 2 Brigadeiro e o Kit 2 Doce de Leite foram testados juntos no checkout com o CECILIA; nos demais, 10% sobre o preço da página.",
@@ -258144,6 +258156,9 @@ const reviewsChunk1: unknown[] = [
             "objectFit": "square",
             "href": "https://lojalaganexa.com.br/products/kit-alfajor-todos-sabores-50g"
           }
+        ],
+        "postParagraphs": [
+          "A lista completa de sabores, gramaturas e preços por unidade dos sete kits de degustação (incluindo os de suspiro) está no guia de [kit degustação La Ganexa](/reviews/kit-degustacao-la-ganexa)."
         ]
       },
       {
@@ -391552,6 +391567,563 @@ const reviewsChunk3: unknown[] = [
           "O que significam 55 g e 15 g na YoPRO? 55 g é o peso da barra, e 15 g, a proteína. Na BOLD, o 21 g e o 14 g são a proteína, em barras de 60 g e 40 g.",
           "Qual é mais barata, BOLD ou YoPRO? Por grama de proteína, as duas barras da BOLD, com ou sem o código; por barra, a BOLD de 14 g. A conta está no capítulo do preço por 100 g de proteína.",
           "A YoPRO tem glúten? Os dois sabores comparados declaram não conter glúten. A BOLD declara que contém, e todas as barras comparadas contêm lactose."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1638,
+    "slug": "kit-degustacao-la-ganexa",
+    "locale": "pt",
+    "title": "Kit degustação La Ganexa: o que vem em cada um e quanto sai com o CECILIA",
+    "seoTitle": "Kit degustação La Ganexa: o que vem em cada um",
+    "type": "Guia de Compra",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "Sabores, pesos e preços dos sete kits de degustação da La Ganexa, com o cupom CECILIA aplicado no checkout, custo por unidade e por 100 g e ingredientes.",
+    "metaDescription": "CECILIA dá 10% OFF nos kits de degustação La Ganexa. Veja os sete kits da loja, os sabores incluídos e o preço por unidade e por 100 g.",
+    "publishedAt": "2 de dezembro de 2026",
+    "publishedAtISO": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "draft": false,
+    "isNew": true,
+    "image": "/images/reviews/laganexa/kit-degustacao-la-ganexa-capa.webp",
+    "imageAlt": "Cinco sachês de suspiro proteico e dois pacotes de Xagadinho da La Ganexa, com logo da marca e o título Kit degustação La Ganexa",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "decision": {
+      "takeIf": [
+        "Você quer provar sabores variados da La Ganexa no mesmo pedido antes de escolher um sabor único.",
+        "Você busca menor desembolso inicial em pasta de amendoim com os potes de 150 g, que não existem avulsos na loja.",
+        "Você quer comparar rapidamente peso líquido, alergênicos e custo por unidade e por 100 g com 10% OFF."
+      ],
+      "skipIf": [
+        "Você evita lactose ou alergênicos como amendoim, leite, soja, ovo e pistache: confira os ingredientes e os alergênicos de cada sabor antes de comprar.",
+        "Você conta com o frete grátis sem olhar o carrinho: o mínimo de pedido grátis é apurado depois do cupom."
+      ]
+    },
+    "cta": {
+      "text": "Se um kit de degustação da La Ganexa faz sentido para o seu pedido, abra a loja oficial e aplique CECILIA no checkout seguro.",
+      "label": "Ir para a La Ganexa",
+      "url": "https://lojalaganexa.com.br/",
+      "sponsored": true
+    },
+    "coupon": "CECILIA",
+    "affiliate": "la-ganexa",
+    "editorialNote": "Preços e testes no carrinho feitos na loja pública, sem uso dos produtos. Podemos receber comissão.",
+    "relatedArticles": [
+      {
+        "slug": "la-ganexa-e-boa"
+      },
+      {
+        "slug": "kit-la-ganexa-ou-avulso-qual-sai-mais-barato"
+      },
+      {
+        "slug": "cupom-la-ganexa-como-usar"
+      },
+      {
+        "slug": "dr-peanut-ou-la-ganexa"
+      },
+      {
+        "slug": "black-friday-la-ganexa"
+      }
+    ],
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "O cupom CECILIA deu 10% OFF nos sete kits de degustação da La Ganexa testados no checkout. O Xagadinho teve o menor preço total, e o kit com três suspiros foi o doce mais barato. Para provar seis sabores de uma vez, há kits de pasta de amendoim e de alfajores."
+        ]
+      },
+      {
+        "heading": "Os sete kits de degustação e o teste do CECILIA no checkout",
+        "paragraphs": [
+          "Nas páginas da La Ganexa conferidas em 02/12/2026, todos os sete kits de degustação estavam disponíveis e todos aceitaram individualmente o cupom CECILIA no checkout seguro (seguro.lojalaganexa.com.br), com 10% OFF sem desconto extra no Pix.",
+          "Pela regra publicada pela loja, apenas kits específicos de doce de leite e de brigadeiro trazem restrição de acúmulo, mas mesmo assim vale conferir a linha Descontos antes de concluir o pagamento. A conta por unidade e por 100 g da tabela abaixo divide exatamente o valor após o CECILIA pelo conteúdo de cada embalagem."
+        ],
+        "comparisonTable": {
+          "caption": "Preços e descontos conferidos individualmente no site e no checkout em 02/12/2026, sem frete. Custos por unidade e por 100 g arredondados ao centavo.",
+          "headers": [
+            "Kit de degustação",
+            "Conteúdo",
+            "Preço na página",
+            "Com CECILIA",
+            "Por unidade",
+            "Por 100 g"
+          ],
+          "rows": [
+            [
+              "[Pasta de Amendoim, 6 sabores](https://lojalaganexa.com.br/products/kit-degustacao-com-6-pastas-de-150g-un-1-leitinho-1-pistache-1-caramelo-1-creme-de-avela-1-chocrante-e-1-cookies)",
+              "6 potes de 150 g (900 g)",
+              "R$ 139,99",
+              "R$ 125,99",
+              "R$ 21,00",
+              "R$ 14,00"
+            ],
+            [
+              "[Alfajores, 6 sabores](https://lojalaganexa.com.br/products/kit-alfajor-todos-sabores-50g)",
+              "6 un. de 50 g (300 g)",
+              "R$ 79,50",
+              "R$ 71,55",
+              "R$ 11,93",
+              "R$ 23,85"
+            ],
+            [
+              "[Suspiros, 3 sabores](https://lojalaganexa.com.br/products/kit-suspiro-1-suspiro-tradicional-30g-un-1-suspiro-caramelo-30g-un-e-1-suspiro-pistache-30g-un-la-ganexa)",
+              "3 un. de 30 g (90 g)",
+              "R$ 35,99",
+              "R$ 32,39",
+              "R$ 10,80",
+              "R$ 35,99"
+            ],
+            [
+              "[Suspiros, 5 sabores](https://lojalaganexa.com.br/products/kit-degustacao-suspiros-3-sabores-copia)",
+              "5 un. de 30 g (150 g)",
+              "R$ 59,95",
+              "R$ 53,96",
+              "R$ 10,79",
+              "R$ 35,97"
+            ],
+            [
+              "[Suspiros, 4 sabores](https://lojalaganexa.com.br/products/kit-degustacao-suspiros-4-sabores-copia)",
+              "8 un. no título / 4 no seletor",
+              "R$ 99,77",
+              "R$ 89,79",
+              "R$ 11,22 (se 8 un.)",
+              "R$ 37,41 (em 240 g)"
+            ],
+            [
+              "[Cookies Cacau e Baunilha](https://lojalaganexa.com.br/products/kit-degustacao-biscoito-de-cacau-e-de-baunilha)",
+              "2 caixas de 50 g (100 g)",
+              "R$ 36,28",
+              "R$ 32,65",
+              "R$ 16,33",
+              "R$ 32,65"
+            ],
+            [
+              "[Xagadinho, 2 sabores](https://lojalaganexa.com.br/products/kit-degustacao-1-xagadinho-pizza-e-1-xagadinho-cebola-e-salsa)",
+              "2 pacotes (90 g estimados pelos pacotes avulsos)",
+              "R$ 24,90",
+              "R$ 22,41",
+              "R$ 11,21",
+              "R$ 24,90 (estimado)"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "O passo a passo para aplicar o código na caixa certa do checkout está em [como usar o cupom La Ganexa](/reviews/cupom-la-ganexa-como-usar). Nenhuma das sete páginas publicava tabela nutricional em texto HTML na aba de especificações: seis trazem a imagem do rótulo na galeria de fotos e o kit de Xagadinho não exibia tabela nem nas fotos."
+        ]
+      },
+      {
+        "heading": "Pasta de amendoim em 6 sabores (6 × 150 g)",
+        "paragraphs": [
+          "O kit reúne seis potes de 150 g (900 g ao todo), tamanho que a loja não vende separado no catálogo avulso: Leitinho, Creme de Avelã, Pistache, Cookies, Caramelo e Flor de Sal e Leitinho Black. Na página do produto, um aviso ativo informa que o Leitinho Black está em substituição temporária pelo sabor Chocolate Crocante ao Leite (Chocrante).",
+          "No teste do checkout, o kit foi de R$ 139,99 para R$ 125,99 com o CECILIA (- R$ 14,00), o que dá R$ 21,00 por pote e R$ 14,00 por 100 g. A loja informa: nos blocos de ingredientes listados na página, todas as pastas partem de amendoim torrado, contêm lactose, não contêm glúten e listam amendoim, leite e derivados de soja entre os alergênicos, variando entre sucralose, maltitol e estévia nos adoçantes."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/laganexa/kit-la-ganexa-degustacao-pasta-6-sabores.webp",
+            "alt": "Seis potes de 150 g do Kit Degustação Pasta de Amendoim da La Ganexa empilhados em duas fileiras",
+            "caption": "Kit Degustação Pasta de Amendoim, 6 × 150 g. Imagem: La Ganexa.",
+            "objectFit": "square",
+            "href": "https://lojalaganexa.com.br/products/kit-degustacao-com-6-pastas-de-150g-un-1-leitinho-1-pistache-1-caramelo-1-creme-de-avela-1-chocrante-e-1-cookies"
+          }
+        ]
+      },
+      {
+        "heading": "Alfajores em 6 sabores (6 × 50 g)",
+        "paragraphs": [
+          "A caixa de 300 g vem com seis alfajores de 50 g nos sabores Leitinho, Creme de Avelã, Caramelo e Flor de Sal, Brigadeiro, Cookies e Pistache. A loja informa no topo da página os selos de linha \"Zero Açúcar\", \"Zero Glúten\" e \"Com Whey\", enquanto a aba de ingredientes traz cinco blocos descritivos e inclui pistache na linha de alergênicos.",
+          "Com o CECILIA no checkout, o preço caiu de R$ 79,50 para R$ 71,55 (- R$ 7,95), equivalente a R$ 11,93 por alfajor e R$ 23,85 por 100 g. A loja informa: a massa usa maltitol, polidextrose, amido de mandioca e farinha de arroz com recheios das pastas da marca; os sabores não contêm glúten, contêm lactose e apontam leite, soja e amendoim nos alergênicos."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/laganexa/kit-la-ganexa-degustacao-alfajores.webp",
+            "alt": "Seis alfajores da La Ganexa de sabores variados dispostos sobre mesa, em foto da loja oficial",
+            "caption": "Kit Degustação de Alfajores, 6 × 50 g. Imagem: La Ganexa.",
+            "objectFit": "square",
+            "href": "https://lojalaganexa.com.br/products/kit-alfajor-todos-sabores-50g"
+          }
+        ]
+      },
+      {
+        "heading": "Suspiros de degustação: 3 e 5 sabores e o kit com divergência na página",
+        "paragraphs": [
+          "A loja vende três kits degustação de suspiro em sachês de 30 g, todos aceitos com 10% OFF pelo CECILIA no checkout:",
+          "No [kit de suspiros de quatro sabores](https://lojalaganexa.com.br/products/kit-degustacao-suspiros-4-sabores-copia), o título, a descrição, o peso de 240 g e o resumo do carrinho indicam oito sachês (dois de cada sabor), mas o seletor da página mostra quatro (\"240g (4 un./1 de cada)\") e exibe \"= R$ 24,94 por unidade\" antes do desconto. A R$ 89,79 com o cupom, são R$ 11,22 por sachê se vierem oito (ou R$ 22,45 se vierem quatro). Confirme a quantidade com a loja antes de pedir."
+        ],
+        "bullets": [
+          "**Kit 3 sabores (90 g):** Tradicional, Caramelo e Pistache — R$ 35,99 na página, R$ 32,39 com o CECILIA (R$ 10,80 por sachê e R$ 35,99 por 100 g).",
+          "**Kit 5 sabores (150 g):** Maracujá, Tradicional, Caramelo, Pistache e Bala de Coco — R$ 59,95 na página, R$ 53,96 com o CECILIA (R$ 10,79 por sachê e R$ 35,97 por 100 g).",
+          "**Kit 4 sabores (240 g declarados):** Maracujá, Tradicional, Caramelo e Pistache — R$ 99,77 na página, R$ 89,79 com o CECILIA (R$ 11,22 por sachê se vierem oito, e R$ 37,41 por 100 g em 240 g; confirme a quantidade antes de pedir)."
+        ],
+        "postParagraphs": [
+          "A loja informa: todos os sabores levam polidextrose, clara de ovo em pó, isomalto-oligossacarídeo e sucralose, sem glúten e com derivados de ovo nos alergênicos. Porém o sabor Caramelo e Flor de Sal declara que contém lactose e leite (granulado caramelo), e o sabor Pistache declara corantes tartrazina e azul brilhante FCF."
+        ]
+      },
+      {
+        "heading": "Cookies Cacau e Baunilha e Xagadinho (2 sabores cada)",
+        "paragraphs": [
+          "Os outros dois kits de degustação ficam abaixo de R$ 40 antes do código e atendem quem busca biscoito doce ou salgadinho assado sem glúten.",
+          "No [Kit Degustação Cookies](https://lojalaganexa.com.br/products/kit-degustacao-biscoito-de-cacau-e-de-baunilha), vêm duas caixas de 50 g (100 g no total: uma de Cacau e uma de Baunilha). O preço caiu de R$ 36,28 para R$ 32,65 com o CECILIA (- R$ 3,63), ou R$ 16,33 por caixa (R$ 32,65 por 100 g). A loja informa: os biscoitos levam farinha de aveia sem glúten, polidextrose, farinha de amendoim, clara de ovo e gotas com maltitol e sucralose, não contêm lactose e não contêm glúten.",
+          "No [Kit Degustação Xagadinho](https://lojalaganexa.com.br/products/kit-degustacao-1-xagadinho-pizza-e-1-xagadinho-cebola-e-salsa), vêm dois pacotes: 1 Pizza e 1 Cebola e Salsa. A variante na página informa apenas \"1 unidade de cada sabor\", sem exibir peso; considerando 90 g estimados pelos pacotes avulsos de 45 g da linha, o valor cai de R$ 24,90 para R$ 22,41 com o CECILIA (- R$ 2,49), ou R$ 11,21 por pacote e R$ 24,90 por 100 g estimados. A loja informa: snacks assados com farinha de arroz integral e milho (51% integrais), sem adição de açúcares e sem glúten, com derivados de soja."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/laganexa/black-friday-la-ganexa-kit-degustacao-cookies.webp",
+            "alt": "Duas caixas de 50 g de Cookies Cacau e Baunilha da La Ganexa com biscoitos sobre a mesa",
+            "caption": "Kit Degustação Cookies Cacau e Baunilha, 2 × 50 g. Imagem: La Ganexa.",
+            "objectFit": "square",
+            "href": "https://lojalaganexa.com.br/products/kit-degustacao-biscoito-de-cacau-e-de-baunilha"
+          }
+        ]
+      },
+      {
+        "heading": "Onde ver kit contra avulso, brinde e frete grátis",
+        "paragraphs": [
+          "A conta do kit contra o avulso e contra os potes maiores está detalhada no guia sobre [kit ou avulso na La Ganexa](/reviews/kit-la-ganexa-ou-avulso-qual-sai-mais-barato), e o restante da linha, incluindo o doce de leite zero e as pastas em tabela por 100 g, aparece em [La Ganexa é boa](/reviews/la-ganexa-e-boa).",
+          "Nas regras publicadas pela marca, o brinde surpresa acima de R$ 180 (por tempo limitado) e o frete grátis acima de R$ 250 no Sul e no Sudeste (R$ 350 nas demais regiões) são calculados sobre o valor já reduzido pelo cupom. Como um único kit de degustação fica abaixo desses pisos, confira o valor final e o frete por CEP no carrinho.",
+          "Antes de pagar, verifique sempre na página do [cupom La Ganexa](/cupons/la-ganexa) as condições vigentes do código CECILIA e confirme a linha Descontos no resumo da compra."
+        ],
+        "emphasis": "Nos kits de degustação da La Ganexa, o menor custo por 100 g está nas pastas (R$ 14,00) e nos alfajores (R$ 23,85), enquanto o kit de 5 suspiros sai por R$ 10,79 a unidade com o cupom CECILIA no checkout.",
+        "links": [
+          {
+            "label": "Ir para a La Ganexa com o CECILIA",
+            "href": "https://lojalaganexa.com.br/",
+            "sponsored": true
+          },
+          {
+            "label": "Ver o cupom La Ganexa",
+            "href": "/cupons/la-ganexa"
+          }
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "O cupom CECILIA vale no kit de degustação da La Ganexa? Sim: nos sete kits testados individualmente no checkout seguro da loja, o código CECILIA aplicou 10% OFF sem desconto extra no Pix.",
+          "Quanto sai cada unidade nos kits de degustação com o CECILIA? Com o código aplicado, sai por R$ 21,00 cada pote de pasta de 150 g, R$ 11,93 cada alfajor, R$ 10,80 cada suspiro no kit de 3 sabores e R$ 10,79 no de 5 sabores, R$ 16,33 cada caixa de cookies e R$ 11,21 cada pacote de Xagadinho. No kit de suspiros de 4 sabores (R$ 89,79 com o cupom), são R$ 11,22 por sachê se vierem oito como dizem o título e o carrinho, mas o seletor da página mostra quatro: confirme a quantidade com a loja antes de pedir.",
+          "A La Ganexa dá desconto no Pix além do CECILIA? Não: a loja não dá abatimento adicional no Pix, e o código de 10% vale em todas as formas de pagamento.",
+          "Os kits e sabores têm estoque garantido o ano todo? A disponibilidade aparece em tempo real na página de cada kit, e alguns sabores podem passar por substituição temporária avisada na descrição, como ocorreu entre o Leitinho Black e o Chocrante no kit de seis pastas."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1639,
+    "slug": "doce-de-leite-zero-la-ganexa-e-bom",
+    "locale": "pt",
+    "title": "Doce de Leite Zero La Ganexa é bom? Tabela nutricional, ingredientes e preço com cupom",
+    "seoTitle": "Doce de Leite Zero La Ganexa é bom? Rótulo e preço",
+    "type": "Guia de Produto",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "Tabela nutricional completa, ingredientes, polióis e conservação do Doce de Leite Zero La Ganexa, com o preço do pote de 400 g com o cupom CECILIA e dos kits.",
+    "metaDescription": "CECILIA dá 10% OFF no Doce de Leite Zero La Ganexa. Veja a tabela nutricional, os ingredientes e o preço por 100 g do pote de 400 g com o cupom.",
+    "publishedAt": "2 de dezembro de 2026",
+    "publishedAtISO": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "draft": false,
+    "isNew": true,
+    "image": "/images/reviews/laganexa/doce-de-leite-zero-la-ganexa-e-bom-capa.webp",
+    "imageAlt": "Pote de vidro de 400 g e kit com três potes de 250 g de Doce de Leite Zero La Ganexa, com logo da marca e título do artigo",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "pros": [],
+    "cons": [],
+    "decision": {
+      "takeIf": [
+        "Você quer um doce de leite sem amido e sem adição de açúcar, com leite integral e enzima lactase para zerar a lactose.",
+        "Você aceita polióis e sucralose na lista de ingredientes e pretende consumir o pote de 400 g aberto em até sete dias sob refrigeração, pela orientação dessa versão.",
+        "Você procura a versão de 250 g para porções menores, disponível apenas no kit com três potes plásticos."
+      ],
+      "skipIf": [
+        "Você evita sorbitol, eritritol ou polióis no rótulo: o produto declara 28 g de polióis por 100 g.",
+        "Você precisa de doce sem leite ou vegano: o primeiro ingrediente é leite integral e a alergia a leite se aplica."
+      ]
+    },
+    "cta": {
+      "text": "Se o Doce de Leite Zero da La Ganexa atende ao que você busca no rótulo, abra a loja oficial e aplique o código CECILIA antes de pagar.",
+      "label": "Ir para a La Ganexa",
+      "url": "https://lojalaganexa.com.br/",
+      "sponsored": true
+    },
+    "coupon": "CECILIA",
+    "affiliate": "la-ganexa",
+    "editorialNote": "Análise feita com o rótulo, as páginas oficiais e testes no checkout, sem uso do produto. Podemos receber comissão.",
+    "relatedArticles": [
+      {
+        "slug": "la-ganexa-e-boa"
+      },
+      {
+        "slug": "kit-la-ganexa-ou-avulso-qual-sai-mais-barato"
+      },
+      {
+        "slug": "cupom-la-ganexa-como-usar"
+      },
+      {
+        "slug": "kit-degustacao-la-ganexa"
+      }
+    ],
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "O Doce de Leite Zero da La Ganexa é feito com leite integral. O rótulo declara zero lactose, zero açúcar adicionado e 11 g de açúcares totais por 100 g. No teste com CECILIA, o pote de 400 g saiu por R$ 62,99. O kit de dois potes teve o menor preço por 100 g."
+        ]
+      },
+      {
+        "heading": "O que vem no pote: ingredientes, alergênicos e lactase",
+        "paragraphs": [
+          "A resposta sobre se o [Doce de Leite Zero 400 g](https://lojalaganexa.com.br/products/doce-de-leite-zero-400g) atende à sua rotina começa pela composição, já que a equipe não provou nem testou o doce na cozinha. A loja informa os ingredientes completos: leite integral, polidextrose, cloreto de sódio (sal), edulcorantes sorbitol, eritritol e sucralose, enzima lactase, estabilizante citrato de sódio e conservante sorbato de potássio.",
+          "Nos alergênicos, o rótulo declara: contém leite, pode conter nozes, não contém glúten e não contém lactose. Como leva leite integral logo na abertura da fórmula, o doce não é vegano nem indicado para quem tem alergia às proteínas do leite — a ausência de lactose vem da enzima lactase adicionada. A página também alerta que cor e consistência podem variar de lote para lote por ser um alimento sem amido.",
+          "Vale não confundir este produto com a Pasta de Amendoim sabor Doce de Leite com Castanha de Caju nem com o Kit Doce de Leite com Você!, que têm receitas diferentes e ficam fora deste guia."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/laganexa/doce-de-leite-zero-la-ganexa-textura.webp",
+            "alt": "Colher retirando Doce de Leite Zero do pote aberto de 400 g da La Ganexa com indicações de zero adição de açúcares, zero lactose, zero glúten e zero amido",
+            "caption": "Doce de Leite Zero 400 g. Imagem: La Ganexa.",
+            "objectFit": "square",
+            "href": "https://lojalaganexa.com.br/products/doce-de-leite-zero-400g"
+          }
+        ]
+      },
+      {
+        "heading": "Tabela nutricional completa, açúcares, polióis e calorias",
+        "paragraphs": [
+          "Pelo rótulo e pela aba técnica da página do pote de 400 g (que rende 20 porções de 20 g, equivalentes a 1 colher de sopa), estes são todos os valores nutricionais publicados:"
+        ],
+        "comparisonTable": {
+          "caption": "Valores declarados pela La Ganexa na tabela nutricional oficial do Doce de Leite Zero 400 g.",
+          "headers": [
+            "Nutriente",
+            "Em 100 g",
+            "Na porção de 20 g",
+            "%VD* (porção)"
+          ],
+          "rows": [
+            [
+              "Valor energético",
+              "204 kcal",
+              "39 kcal",
+              "2%"
+            ],
+            [
+              "Carboidratos totais",
+              "39 g",
+              "7,9 g",
+              "3%"
+            ],
+            [
+              "Açúcares totais",
+              "11 g",
+              "2,2 g",
+              "—"
+            ],
+            [
+              "Açúcares adicionados",
+              "0 g",
+              "0 g",
+              "0%"
+            ],
+            [
+              "Lactose",
+              "0 g",
+              "0 g",
+              "—"
+            ],
+            [
+              "Galactose",
+              "5,5 g",
+              "1 g",
+              "—"
+            ],
+            [
+              "Glicose",
+              "5,5 g",
+              "1 g",
+              "—"
+            ],
+            [
+              "Polióis totais",
+              "28 g",
+              "5,6 g",
+              "—"
+            ],
+            [
+              "Proteínas",
+              "8 g",
+              "1,6 g",
+              "3%"
+            ],
+            [
+              "Gorduras totais",
+              "6,2 g",
+              "1,2 g",
+              "2%"
+            ],
+            [
+              "Gorduras saturadas",
+              "3,3 g",
+              "0,7 g",
+              "4%"
+            ],
+            [
+              "Gorduras trans",
+              "0 g",
+              "0 g",
+              "0%"
+            ],
+            [
+              "Fibras alimentares",
+              "7,5 g",
+              "1,5 g",
+              "6%"
+            ],
+            [
+              "Sódio",
+              "169 mg",
+              "34 mg",
+              "2%"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "Sem adição de açúcar não significa sem açúcar nem comida de baixa caloria. Dos 39 g de carboidratos por 100 g, 11 g são açúcares totais próprios do leite quebrados pela lactase (5,5 g de galactose e 5,5 g de glicose; 1 g de cada na porção de 20 g) e 28 g são polióis (sorbitol e eritritol), enquanto a polidextrose entrega 7,5 g de fibra alimentar.",
+          "Nas calorias, a tabela publicada pela marca informa 39 kcal na porção de 20 g e 204 kcal em 100 g — valores declarados assim na própria tabela, que não fecham na conversão direta —, além do aviso obrigatório na embalagem: \"Este não é um alimento baixo ou reduzido em valor energético.\""
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/laganexa/doce-de-leite-zero-la-ganexa-tabela.webp",
+            "alt": "Tabela de informação nutricional oficial do Doce de Leite Zero da La Ganexa com colunas de 100 g e 20 g",
+            "caption": "Informação nutricional oficial do Doce de Leite Zero 400 g. Imagem: La Ganexa.",
+            "objectFit": "square",
+            "href": "https://lojalaganexa.com.br/products/doce-de-leite-zero-400g"
+          }
+        ]
+      },
+      {
+        "heading": "O que a loja diz para quem tem diabetes",
+        "paragraphs": [
+          "A loja informa, nas perguntas frequentes da página do pote de 400 g: \"Não há adição de açúcares na formulação, mas o produto contém 11 g de açúcares próprios do leite e 28 g de polióis por 100 g. Confira a tabela nutricional e converse com seu médico ou nutricionista antes de incluir na sua rotina.\" Se você convive com diabetes ou controle glicêmico estrito, procure um médico ou nutricionista antes de comprar."
+        ]
+      },
+      {
+        "heading": "Prazo de validade e conservação depois de aberto",
+        "paragraphs": [
+          "Na página do pote de 400 g, a loja informa validade de 1 ano para o produto fechado em local seco, fresco e protegido do sol, e orienta conservar na geladeira entre 4 °C e 7 °C para consumo em até 7 dias depois de aberto. Essa orientação de até sete dias está confirmada na página do pote de 400 g; na página do Kit 3 de 250 g constam os mesmos ingredientes e alergênicos, mas a aba de tabela nutricional aparecia vazia em HTML e sem selo de validade publicado, então confira o prazo impresso em cada pote ao receber."
+        ]
+      },
+      {
+        "heading": "Versões à venda e preços testados com o cupom CECILIA",
+        "paragraphs": [
+          "A tabela abaixo reúne todas as versões do Doce de Leite Zero disponíveis no site oficial em 02/12/2026 e o resultado individual de cada uma no checkout seguro (seguro.lojalaganexa.com.br) com o código CECILIA (10% OFF em todas as formas de pagamento, sem abatimento extra no Pix):",
+          "Na página do [Pote de 400 g](https://lojalaganexa.com.br/products/doce-de-leite-zero-400g), o preço exibido no topo e cobrado no carrinho é R$ 69,99 (embora um trecho antigo do texto descritivo ainda cite R$ 64,99); com o CECILIA, ele vai a R$ 62,99 (R$ 15,75 por 100 g).",
+          "No [Kit 2 × 400 g](https://lojalaganexa.com.br/products/kit-2-doce-de-leite-zero-400g) e no [Kit 3 × 400 g](https://lojalaganexa.com.br/products/kit-3-doces-de-leite), aparece o aviso em destaque de que o desconto já está aplicado no produto e não acumula com outras promoções ou cupons — além da regra escrita que deixa o Kit 2 fora do piso do frete grátis. Ainda assim, nos nossos testes individuais no checkout, o CECILIA entrou nos três kits. Como regra escrita e sistema do checkout podem divergir ou mudar, confira sempre a linha Descontos e o valor do frete antes de finalizar o pedido; a comparação detalhada com os kits da marca está em [kit ou avulso na La Ganexa](/reviews/kit-la-ganexa-ou-avulso-qual-sai-mais-barato)."
+        ],
+        "comparisonTable": {
+          "caption": "Preços na página e no teste individual do checkout com CECILIA em 02/12/2026, sem frete.",
+          "headers": [
+            "Versão",
+            "Peso total",
+            "Preço na página",
+            "Com CECILIA",
+            "Por pote",
+            "Por 100 g"
+          ],
+          "rows": [
+            [
+              "[Pote 400 g](https://lojalaganexa.com.br/products/doce-de-leite-zero-400g)",
+              "400 g",
+              "R$ 69,99",
+              "R$ 62,99",
+              "R$ 62,99",
+              "R$ 15,75"
+            ],
+            [
+              "[Kit 2 × 400 g](https://lojalaganexa.com.br/products/kit-2-doce-de-leite-zero-400g)",
+              "800 g",
+              "R$ 104,99",
+              "R$ 94,49",
+              "R$ 47,25",
+              "R$ 11,81"
+            ],
+            [
+              "[Kit 3 × 250 g](https://lojalaganexa.com.br/products/kit-3-doce-de-leite-250g)",
+              "750 g",
+              "R$ 119,99",
+              "R$ 107,99",
+              "R$ 36,00",
+              "R$ 14,40"
+            ],
+            [
+              "[Kit 3 × 400 g](https://lojalaganexa.com.br/products/kit-3-doces-de-leite)",
+              "1,2 kg",
+              "R$ 194,97",
+              "R$ 175,47",
+              "R$ 58,49",
+              "R$ 14,62"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "O pote plástico de 250 g não é vendido avulso na loja oficial: ele existe somente no [Kit 3 × 250 g](https://lojalaganexa.com.br/products/kit-3-doce-de-leite-250g), cuja página não traz aviso de não acúmulo com cupom. Repare também que o [Kit 3 × 400 g](https://lojalaganexa.com.br/products/kit-3-doces-de-leite) sai mais caro por 100 g que o Kit 2 × 400 g e até que o Kit 3 × 250 g. Para conferir outras pastas e doces da marca, veja [La Ganexa é boa](/reviews/la-ganexa-e-boa) e as condições vigentes no [cupom La Ganexa](/cupons/la-ganexa)."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/laganexa/doce-de-leite-zero-la-ganexa-kits.webp",
+            "alt": "Comparação visual lado a lado entre o Kit 2 potes de 400 g à esquerda e o Kit 3 potes de 400 g à direita de Doce de Leite Zero La Ganexa",
+            "caption": "Kits de 2 e 3 potes de 400 g do Doce de Leite Zero. Imagem: La Ganexa.",
+            "objectFit": "contain",
+            "aspectRatio": 1.78,
+            "href": "https://lojalaganexa.com.br/products/kit-2-doce-de-leite-zero-400g"
+          }
+        ]
+      },
+      {
+        "heading": "Quando cada embalagem compensa e como pagar com o código",
+        "paragraphs": [
+          "Escolha o [Kit 2 × 400 g](https://lojalaganexa.com.br/products/kit-2-doce-de-leite-zero-400g) se você busca o menor preço por 100 g (R$ 11,81 com o CECILIA aceito no checkout) e dá conta de um pote aberto em sete dias. Escolha o [Kit 3 × 250 g](https://lojalaganexa.com.br/products/kit-3-doce-de-leite-250g) se preferir embalagens menores de abertura por vez, ainda pagando menos por 100 g que no pote avulso de 400 g e no Kit 3 × 400 g.",
+          "Veja o passo a passo da caixa de desconto no checkout em [como usar o cupom La Ganexa](/reviews/cupom-la-ganexa-como-usar). Como regra geral da loja, frete grátis (acima de R$ 250 no Sul e Sudeste e R$ 350 nas demais regiões) e eventual brinde acima de R$ 180 contam após o desconto do código."
+        ],
+        "emphasis": "O Doce de Leite Zero La Ganexa traz 28 g de polióis e 11 g de açúcares próprios do leite por 100 g, sem adição de açúcar e sem lactose via lactase: o pote de 400 g sai por R$ 62,99 com o CECILIA, e o Kit 2 × 400 g derruba o custo para R$ 11,81 por 100 g.",
+        "links": [
+          {
+            "label": "Ir para a La Ganexa com o CECILIA",
+            "href": "https://lojalaganexa.com.br/",
+            "sponsored": true
+          },
+          {
+            "label": "Ver o cupom La Ganexa",
+            "href": "/cupons/la-ganexa"
+          }
+        ]
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "O Doce de Leite Zero La Ganexa é bom? Pelo rótulo, destaca-se por usar leite integral sem amido, com 8 g de proteína, 7,5 g de fibras e 28 g de polióis por 100 g, mas traz 11 g de açúcares próprios do leite e pede consumo em até sete dias após aberto na orientação do pote de 400 g.",
+          "O Doce de Leite Zero La Ganexa tem açúcar? Adicionado, não (0 g na tabela). Porém contém 11 g de açúcares totais por 100 g vindos da quebra natural da lactose do leite (5,5 g de galactose e 5,5 g de glicose).",
+          "O Doce de Leite Zero La Ganexa tem lactose? Não: o produto declara 0 g de lactose no rótulo graças à adição da enzima lactase, embora contenha leite integral nos ingredientes e não sirva para alérgicos à proteína do leite.",
+          "Qual versão do Doce de Leite Zero compensa mais? Pelo custo por 100 g, o Kit 2 × 400 g vence (R$ 11,81 por 100 g com o CECILIA), seguido pelo Kit 3 × 250 g (R$ 14,40) — o Kit 3 × 400 g sai mais caro por grama que ambos.",
+          "A La Ganexa dá desconto no Pix? Não: a loja não oferece desconto extra no Pix, e o código CECILIA vale com 10% OFF em todas as formas de pagamento."
         ]
       }
     ]

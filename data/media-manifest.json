@@ -130489,6 +130489,276 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/laganexa/doce-de-leite-zero-la-ganexa-e-bom-capa.webp",
+      "local_url": "/images/reviews/laganexa/doce-de-leite-zero-la-ganexa-e-bom-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 163892,
+      "sha256": "59b1b68674975141d51323d961e73042fcdb96c24ac612a35d44679f5cf146bd",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "doce-de-leite-zero-la-ganexa-e-bom-capa.webp",
+      "storage_filename": "doce-de-leite-zero-la-ganexa-e-bom-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/doce-de-leite-zero-la-ganexa-e-bom.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/doce-de-leite-zero-la-ganexa-e-bom.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/doce-de-leite-zero-la-ganexa-e-bom.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/laganexa/doce-de-leite-zero-la-ganexa-e-bom-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/doce-de-leite-zero-la-ganexa-e-bom.md",
+          "line": 199,
+          "column": 6,
+          "literal": "/images/reviews/laganexa/doce-de-leite-zero-la-ganexa-e-bom-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 391844,
+          "column": 15,
+          "literal": "/images/reviews/laganexa/doce-de-leite-zero-la-ganexa-e-bom-capa.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/59b1b68674975141d51323d961e73042fcdb96c24ac612a35d44679f5cf146bd/doce-de-leite-zero-la-ganexa-e-bom-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/59b1b68674975141d51323d961e73042fcdb96c24ac612a35d44679f5cf146bd/doce-de-leite-zero-la-ganexa-e-bom-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T13:10:54.561Z",
+      "verification_etag_or_digest": "59b1b68674975141d51323d961e73042fcdb96c24ac612a35d44679f5cf146bd",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/laganexa/doce-de-leite-zero-la-ganexa-kits.webp",
+      "local_url": "/images/reviews/laganexa/doce-de-leite-zero-la-ganexa-kits.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 115272,
+      "sha256": "c7f1e9ad4656e222d66935a8c08b4b163ec853e1812c7c5ca4fc5ef439cd2494",
+      "width": 1200,
+      "height": 675,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "doce-de-leite-zero-la-ganexa-kits.webp",
+      "storage_filename": "doce-de-leite-zero-la-ganexa-kits.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/doce-de-leite-zero-la-ganexa-e-bom.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/doce-de-leite-zero-la-ganexa-e-bom.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/doce-de-leite-zero-la-ganexa-e-bom.json",
+          "line": 271,
+          "column": 19,
+          "literal": "/images/reviews/laganexa/doce-de-leite-zero-la-ganexa-kits.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/doce-de-leite-zero-la-ganexa-e-bom.md",
+          "line": 202,
+          "column": 6,
+          "literal": "/images/reviews/laganexa/doce-de-leite-zero-la-ganexa-kits.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 392091,
+          "column": 21,
+          "literal": "/images/reviews/laganexa/doce-de-leite-zero-la-ganexa-kits.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/c7f1e9ad4656e222d66935a8c08b4b163ec853e1812c7c5ca4fc5ef439cd2494/doce-de-leite-zero-la-ganexa-kits.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/c7f1e9ad4656e222d66935a8c08b4b163ec853e1812c7c5ca4fc5ef439cd2494/doce-de-leite-zero-la-ganexa-kits.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T13:10:54.562Z",
+      "verification_etag_or_digest": "c7f1e9ad4656e222d66935a8c08b4b163ec853e1812c7c5ca4fc5ef439cd2494",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/laganexa/doce-de-leite-zero-la-ganexa-tabela.webp",
+      "local_url": "/images/reviews/laganexa/doce-de-leite-zero-la-ganexa-tabela.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 159108,
+      "sha256": "d7b4091f78d3bc481a485b4df0b7f87d271c4ed43fdd23d91494144d132f33b1",
+      "width": 1024,
+      "height": 1024,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "doce-de-leite-zero-la-ganexa-tabela.webp",
+      "storage_filename": "doce-de-leite-zero-la-ganexa-tabela.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/doce-de-leite-zero-la-ganexa-e-bom.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/doce-de-leite-zero-la-ganexa-e-bom.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/doce-de-leite-zero-la-ganexa-e-bom.json",
+          "line": 194,
+          "column": 19,
+          "literal": "/images/reviews/laganexa/doce-de-leite-zero-la-ganexa-tabela.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/doce-de-leite-zero-la-ganexa-e-bom.md",
+          "line": 201,
+          "column": 6,
+          "literal": "/images/reviews/laganexa/doce-de-leite-zero-la-ganexa-tabela.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 392014,
+          "column": 21,
+          "literal": "/images/reviews/laganexa/doce-de-leite-zero-la-ganexa-tabela.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/d7b4091f78d3bc481a485b4df0b7f87d271c4ed43fdd23d91494144d132f33b1/doce-de-leite-zero-la-ganexa-tabela.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/d7b4091f78d3bc481a485b4df0b7f87d271c4ed43fdd23d91494144d132f33b1/doce-de-leite-zero-la-ganexa-tabela.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T13:10:54.562Z",
+      "verification_etag_or_digest": "d7b4091f78d3bc481a485b4df0b7f87d271c4ed43fdd23d91494144d132f33b1",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/laganexa/doce-de-leite-zero-la-ganexa-textura.webp",
+      "local_url": "/images/reviews/laganexa/doce-de-leite-zero-la-ganexa-textura.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 77796,
+      "sha256": "0b675d7b428eb782f32b3896f5de19c124538a21b62dd650472d6de0fa924d24",
+      "width": 1024,
+      "height": 1024,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "doce-de-leite-zero-la-ganexa-textura.webp",
+      "storage_filename": "doce-de-leite-zero-la-ganexa-textura.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/doce-de-leite-zero-la-ganexa-e-bom.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/doce-de-leite-zero-la-ganexa-e-bom.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/doce-de-leite-zero-la-ganexa-e-bom.json",
+          "line": 80,
+          "column": 19,
+          "literal": "/images/reviews/laganexa/doce-de-leite-zero-la-ganexa-textura.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/doce-de-leite-zero-la-ganexa-e-bom.md",
+          "line": 200,
+          "column": 6,
+          "literal": "/images/reviews/laganexa/doce-de-leite-zero-la-ganexa-textura.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 391900,
+          "column": 21,
+          "literal": "/images/reviews/laganexa/doce-de-leite-zero-la-ganexa-textura.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/0b675d7b428eb782f32b3896f5de19c124538a21b62dd650472d6de0fa924d24/doce-de-leite-zero-la-ganexa-textura.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/0b675d7b428eb782f32b3896f5de19c124538a21b62dd650472d6de0fa924d24/doce-de-leite-zero-la-ganexa-textura.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T13:10:54.562Z",
+      "verification_etag_or_digest": "0b675d7b428eb782f32b3896f5de19c124538a21b62dd650472d6de0fa924d24",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/laganexa/kit-degustacao-la-ganexa-capa.webp",
+      "local_url": "/images/reviews/laganexa/kit-degustacao-la-ganexa-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 166426,
+      "sha256": "666f4b1ab87b3e13783b9a575367723c2ef3155b3b7f07d0807dd1f0f48d2dcb",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "kit-degustacao-la-ganexa-capa.webp",
+      "storage_filename": "kit-degustacao-la-ganexa-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/kit-degustacao-la-ganexa.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/kit-degustacao-la-ganexa.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/kit-degustacao-la-ganexa.json",
+          "line": 24,
+          "column": 13,
+          "literal": "/images/reviews/laganexa/kit-degustacao-la-ganexa-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/kit-degustacao-la-ganexa.md",
+          "line": 176,
+          "column": 6,
+          "literal": "/images/reviews/laganexa/kit-degustacao-la-ganexa-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 391597,
+          "column": 15,
+          "literal": "/images/reviews/laganexa/kit-degustacao-la-ganexa-capa.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/666f4b1ab87b3e13783b9a575367723c2ef3155b3b7f07d0807dd1f0f48d2dcb/kit-degustacao-la-ganexa-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/666f4b1ab87b3e13783b9a575367723c2ef3155b3b7f07d0807dd1f0f48d2dcb/kit-degustacao-la-ganexa-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T13:10:54.562Z",
+      "verification_etag_or_digest": "666f4b1ab87b3e13783b9a575367723c2ef3155b3b7f07d0807dd1f0f48d2dcb",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/laganexa/kit-la-ganexa-degustacao-alfajores.webp",
       "local_url": "/images/reviews/laganexa/kit-la-ganexa-degustacao-alfajores.webp",
       "media_kind": "image",

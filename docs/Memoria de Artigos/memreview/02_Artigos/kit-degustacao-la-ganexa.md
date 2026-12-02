@@ -7,9 +7,9 @@ parceiro_slug: "la-ganexa"
 category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Guia de Compra"
-status: "briefing"
-responsavel: "Job-1 (Claude Haiku 5.5)"
-proxima_acao: "Job 2: confirmar a variante do kit de 8 suspiros (conflito), refazer o carrinho com o CECILIA em cada kit e reler os preços no dia"
+status: "pronto-para-merge"
+responsavel: "Execução"
+proxima_acao: "Deploy Hostinger e IndexNow pós-merge"
 bloqueado_por: "variante do kit de 8 suspiros (Job 2)"
 data_criacao: "2026-12-01"
 i18n_cluster: null
@@ -166,3 +166,12 @@ Notas da tabela:
 | Sem desconto no Pix | Bruno, 13/11 | Informação dele | "a loja não dá desconto extra no Pix" |
 | Ingredientes e tabela das degustações | Página do kit | Não lido em 01/12 | Fora do texto até a leitura |
 | Sabor disponível | Página do kit no dia | Leitura de 01/12: todos disponíveis | Só o que a loja mostra no dia |
+
+## Registro de execução e aprovação (`02/12/2026`)
+
+- **ID / Arquivo:** `1638` (`content/reviews/kit-degustacao-la-ganexa.json`).
+- **Aprovação do Bruno (`02/12/2026`):** Folha de Aprovação e revisão editorial aprovadas (`"Aprovado"`), com abertura focada no teste do `CECILIA` nos sete kits, conta condicional no kit de suspiros de 4 sabores (`R$ 11,22 se vierem oito`), estimativa explícita no Xagadinho (`90 g pelos pacotes avulsos de 45 g`) e verificação de alergênicos antes da compra.
+- **Leituras ao vivo (`02/12/2026`, `la-ganexa-lg9-lg10-leituras-0212.md`):** os 7 kits aceitaram `CECILIA` individualmente no checkout Yampi (`seguro.lojalaganexa.com.br`), com ingredientes/alergênicos conferidos e aviso ativo de substituição do `Leitinho Black` por `Chocrante` na pasta 6 sabores.
+- **Capa e imagens:**
+  - `/images/reviews/laganexa/kit-degustacao-la-ganexa-capa.webp` (`1600×900`, `contain`, `landscape`) — origem: fotos oficiais de `Suspiros 5 sabores` e `Xagadinho 2 sabores` (`lojalaganexa.com.br`, `02/12/2026`) + logo `laganexa.png`, montada em `scripts/media/covers/render.mjs`.
+  - Corpo (reuso CDN existente): `/images/reviews/laganexa/kit-la-ganexa-degustacao-pasta-6-sabores.webp`, `/images/reviews/laganexa/kit-la-ganexa-degustacao-alfajores.webp` e `/images/reviews/laganexa/black-friday-la-ganexa-kit-degustacao-cookies.webp`.

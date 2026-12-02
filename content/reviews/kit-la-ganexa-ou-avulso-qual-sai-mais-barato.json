@@ -17,7 +17,7 @@
   "metaDescription": "O cupom CECILIA dá 10% OFF também nos kits La Ganexa. Veja a conta de kit contra pote avulso nos mais vendidos e onde o kit não compensa.",
   "publishedAt": "15 de novembro de 2026",
   "publishedAtISO": "2026-11-15",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/laganexa/kit-la-ganexa-ou-avulso-qual-sai-mais-barato-capa-v2.webp",
@@ -57,6 +57,12 @@
     },
     {
       "slug": "dr-peanut-ou-la-ganexa"
+    },
+    {
+      "slug": "kit-degustacao-la-ganexa"
+    },
+    {
+      "slug": "doce-de-leite-zero-la-ganexa-e-bom"
     }
   ],
   "contentSections": [
@@ -70,7 +76,7 @@
       "heading": "O cupom CECILIA vale em kit?",
       "paragraphs": [
         "Vale. No checkout seguro da loja, o [cupom La Ganexa](/cupons/la-ganexa) foi aceito nos dois kits que a página de regras diz não acumularem com cupom: o Kit 2 Doce de Leite Zero (R$ 104,99) e o Kit 2 Brigadeiro de Colher (R$ 83,99) somaram R$ 188,98 e caíram para R$ 170,08, o que dá R$ 94,49 e R$ 75,59 por kit. O desconto é de 10% nos kits e nos avulsos, então o cupom não muda quem ganha a comparação: kit e avulso caem na mesma proporção.",
-        "A página do Kit 2 Brigadeiro repete a regra e diz que o desconto já está aplicado, e a regra escrita avisa que o Kit 2 Doce de Leite não conta para o mínimo do frete grátis. Como a regra escrita e o checkout divergem no desconto, confira a linha Descontos antes de pagar. O cupom vale em todas as formas de pagamento, e a loja não dá desconto extra no Pix."
+        "As páginas do Kit 2 Brigadeiro e do [Kit 2 de Doce de Leite Zero](/reviews/doce-de-leite-zero-la-ganexa-e-bom) avisam que o desconto já está aplicado e não acumula com cupons. Testamos o Kit 2 de Doce de Leite sozinho. O checkout aceitou CECILIA e baixou o preço de R$ 104,99 para R$ 94,49, apesar do aviso na página. Já na regra escrita de entrega, a loja exclui esse kit do cálculo do valor mínimo para frete grátis. Como o aviso e o checkout divergem no desconto, confira a linha Descontos e o frete antes de pagar; o cupom vale em todas as formas de pagamento, sem desconto extra no Pix."
       ],
       "comparisonTable": {
         "caption": "Preços das páginas da La Ganexa em 01/12/2026, sem frete. O Kit 2 Brigadeiro e o Kit 2 Doce de Leite foram testados juntos no checkout com o CECILIA; nos demais, 10% sobre o preço da página.",
@@ -350,6 +356,9 @@
           "objectFit": "square",
           "href": "https://lojalaganexa.com.br/products/kit-alfajor-todos-sabores-50g"
         }
+      ],
+      "postParagraphs": [
+        "A lista completa de sabores, gramaturas e preços por unidade dos sete kits de degustação (incluindo os de suspiro) está no guia de [kit degustação La Ganexa](/reviews/kit-degustacao-la-ganexa)."
       ]
     },
     {
