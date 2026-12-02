@@ -665,3 +665,9 @@ Loja nova (PR #1624). Autocompletar de 01/12 (presença, não volume):
 - Natal: "presente de natal fitness" e "kit fitness feminino presente" sem variações; "presente para quem treina mulher", "presente natal roupa de academia" e "legging de presente" sem sugestão.
 
 No acervo em 01/12: nenhum artigo da Arm Fitness; `presente-natal-quem-treina` (25/10, sem a Arm Fitness) cobre presente para quem treina, com outras lojas.
+
+## La Ganexa: Frente B, degustação e doce de leite zero (01/12/2026)
+
+- **Autocompletar (01/12):** "doce de leite la ganexa" traz "zero", "250g", "tabela nutricional", "é bom", "ingredientes", "valor", "calorias" e "ou hey mu"; "doce de leite zero la ganexa" traz "tabela nutricional", "250g", "ingredientes", "zero lactose". "la ganexa degustação" traz "kit degustação" e "pasta de amendoim la ganexa degustação"; "kit degustação la ganexa" só se repete. "doce de leite zero la ganexa é bom" sem sugestão (a forma com sugestão é "doce de leite la ganexa é bom").
+- **Preço (página do produto, 01/12):** Kit 2 Doce de Leite Zero 400 g R$ 104,99 (de R$ 169,99; em 15/11, R$ 127,99); Doce de Leite Zero 400 g R$ 69,99 (de R$ 84,99). O `/products.json` devolveu 429.
+- **Acervo:** a LG8 já compara as degustações com os avulsos; o `la-ganexa-e-boa` resume o doce de leite zero em quatro parágrafos. Propostas LG9 e LG10 na seção 3 da [[Fila-de-Pautas]].
