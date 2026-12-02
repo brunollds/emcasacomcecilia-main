@@ -214240,7 +214240,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "O que a loja vende",
         "paragraphs": [
-          "A loja vende refeições de despensa, como sopas, macarrões e risotos, em avulsos, packs e kits. A Super Aveia, nos dois sabores, estava esgotada na consulta mais recente e por isso não tem link de compra aqui. As refeições exigem preparo; confira o modo e o tempo na embalagem de cada produto. O quadro mostra as linhas e os rendimentos publicados. Os preços estão na loja e, para a Black, no artigo de Black Friday entre os relacionados."
+          "A loja vende refeições de despensa, como sopas, macarrões e risotos, em avulsos, packs e kits. As refeições exigem preparo; confira o modo e o tempo na embalagem de cada produto. O quadro mostra as linhas e os rendimentos publicados. Os preços estão na loja e nos guias entre os relacionados."
         ],
         "comparisonTable": {
           "headers": [
@@ -214327,7 +214327,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "O que o Reclame Aqui mostra",
         "paragraphs": [
-          "Na consulta de novembro de 2026, a HolyFoods tinha nota 7,6, reputação Boa, na aba de 6 meses. Das 252 reclamações recebidas, 141 tinham avaliação; entre as avaliadas, 91,4% foram resolvidas e 52,1% declararam intenção de voltar a fazer negócio. Todas as recebidas nessa aba tinham resposta. Em 2025, a nota era 8,1, Ótima. Os períodos estão em [HolyFoods no Reclame Aqui](/reviews/holyfoods-reclame-aqui-nota-reputacao)."
+          "Na consulta de dezembro de 2026, referente à janela de junho a novembro de 2026 (aba de 6 meses), a HolyFoods tinha nota 7,2, reputação Boa. Das 215 reclamações recebidas, 212 foram respondidas (98,6%, com 3 aguardando resposta) e 113 tinham avaliação; entre as avaliadas, 86,7% foram resolvidas e 47,8% declararam intenção de voltar a fazer negócio. Em 2025, a nota fechou em 8,1, Ótima. Todos os períodos estão em [HolyFoods no Reclame Aqui](/reviews/holyfoods-reclame-aqui-nota-reputacao)."
         ]
       },
       {
@@ -214347,8 +214347,8 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "HolyFoods é confiável? O que pesa",
         "paragraphs": [
-          "Pelos dados públicos, dá para comprar: o CNPJ é ativo e igual ao do perfil no Reclame Aqui, o site e o checkout são da própria loja, a política de reembolso está escrita e a garantia de 30 dias aceita unidade provada. Do lado do Reclame Aqui, a empresa responde a todas as reclamações e resolve cerca de nove em cada dez das avaliadas nos últimos 6 meses (91,4%).",
-          "O ponto de atenção é a entrega: a queixa mais citada é pedido que não chegou, e a nota de 2025 para cá caiu. Se o prazo importa, compre com folga e use o rastreio. Este artigo fala da loja, não do cardápio: o que comer, e quanto, é conversa com o nutricionista.",
+          "Pelos dados públicos, dá para comprar, com acompanhamento próximo da entrega: o CNPJ é ativo e igual ao do perfil no Reclame Aqui, o site e o checkout são da própria loja, a política de reembolso está escrita e a garantia de 30 dias aceita uma unidade provada. No Reclame Aqui, a empresa respondeu 98,6% das reclamações dos últimos 6 meses e resolveu 86,7% das avaliadas.",
+          "O ponto de atenção é a entrega e a queda recente nos indicadores: a queixa mais citada na aba Geral é pedido que não chegou (29,07%), a nota recuou de 8,1 em 2025 para 7,2 nos 6 meses e menos da metade de quem avaliou no semestre (47,8%) disse que voltaria a comprar. Se o prazo importa, compre com folga e use o rastreio. Este artigo fala da loja, não do cardápio: o que comer, e quanto, é conversa com o nutricionista.",
           "Se for comprar, entre pelo holyfoods.com.br, confira o CNPJ no rodapé, guarde o número do pedido e veja o desconto antes de pagar."
         ]
       },
@@ -214416,10 +214416,10 @@ const reviewsChunk1: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "HolyFoods no Reclame Aqui: reputação Boa nos últimos 6 meses, nota 7,6 e 91,4% das avaliadas resolvidas. Veja as queixas mais comuns e o que conferir se o pedido atrasar.",
-    "metaDescription": "O cupom EMCASA dá 15% OFF na HolyFoods. No Reclame Aqui: reputação Boa, nota 7,6, 91,4% das avaliadas resolvidas e as queixas mais comuns.",
+    "description": "HolyFoods no Reclame Aqui: veja a reputação atual, os indicadores das quatro abas do perfil, as queixas mais comuns de entrega e o que conferir se o pedido atrasar.",
+    "metaDescription": "O cupom EMCASA dá 15% OFF na HolyFoods. Veja a reputação da marca no Reclame Aqui, as principais queixas de entrega e como a loja responde.",
     "publishedAt": "5 de novembro de 2026",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "publishedAtISO": "2026-11-05",
     "draft": false,
     "isNew": true,
@@ -214431,13 +214431,13 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Sim, com atenção à entrega: nos 6 meses até outubro de 2026, a HolyFoods tem reputação Boa, nota 7,6, 100% das reclamações respondidas e 91,4% de solução entre as avaliadas. O principal ponto de atenção é a entrega: produto não recebido lidera os problemas da aba Geral. O EMCASA dá 15% OFF no site da loja."
+          "Dá para comprar, mas com atenção redobrada à entrega: nos 6 meses de junho a novembro de 2026, a HolyFoods mantém reputação Boa (nota 7,2), com 98,6% das reclamações respondidas e 86,7% de solução entre as avaliadas, mas só 47,8% de quem avaliou diz que voltaria a fazer negócio. Produto não recebido lidera o histórico da aba Geral (29,07%). No site oficial, o EMCASA dá 15% OFF."
         ]
       },
       {
         "heading": "A nota e os indicadores do período",
         "paragraphs": [
-          "A tabela reúne as quatro abas do [perfil da HolyFoods no Reclame Aqui](https://www.reclameaqui.com.br/empresa/holysoup/), lidas em novembro de 2026. As janelas se sobrepõem: os 6 meses estão dentro dos 12, e o ano de 2025 e a aba Geral também cobrem períodos em comum. Por isso, compare as colunas sem tratá-las como grupos independentes."
+          "A tabela reúne quatro abas do [perfil da HolyFoods no Reclame Aqui](https://www.reclameaqui.com.br/empresa/holysoup/), lidas em dezembro de 2026 (há também a aba encerrada de 2024, Ótima, nota 8,2). As janelas se sobrepõem: os 6 meses estão dentro dos 12, e o ano de 2025 e a aba Geral também cobrem períodos em comum. Por isso, compare as colunas sem tratá-las como grupos independentes."
         ],
         "comparisonTable": {
           "headers": [
@@ -214457,80 +214457,80 @@ const reviewsChunk1: unknown[] = [
             ],
             [
               "Nota",
-              "7,6",
-              "7,6",
+              "7,2",
+              "7,5",
               "8,1",
-              "7,9"
+              "7,8"
             ],
             [
               "Reclamações recebidas",
-              "252",
-              "525",
-              "292",
-              "1.015"
+              "215",
+              "532",
+              "291",
+              "1.032"
             ],
             [
               "Respondidas",
+              "98,6%",
+              "99,4%",
               "100%",
-              "100%",
-              "100%",
-              "99,8%"
+              "99,4%"
             ],
             [
               "Aguardando resposta",
+              "3",
+              "3",
               "0",
-              "0",
-              "0",
-              "2"
+              "6"
             ],
             [
               "Avaliadas",
-              "141",
-              "313",
-              "218",
-              "675"
+              "113",
+              "312",
+              "217",
+              "680"
             ],
             [
               "Resolvidas, entre as avaliadas",
-              "91,4%",
-              "87,2%",
-              "88,1%",
-              "87,7%"
+              "86,7%",
+              "86,8%",
+              "88,0%",
+              "87,5%"
             ],
             [
               "Voltariam a fazer negócio, entre as avaliadas",
-              "52,1%",
-              "56,7%",
-              "67,9%",
-              "63,2%"
+              "47,8%",
+              "55,9%",
+              "67,7%",
+              "62,9%"
             ],
             [
               "Nota média do consumidor",
-              "5,96",
-              "6",
-              "7,11",
+              "5,73",
+              "6,01",
+              "7,12",
               "6,59"
             ],
             [
               "Tempo médio de resposta",
-              "1 dia e 15 h",
+              "1 dia e 16 h",
               "2 dias e 17 h",
               "1 dia e 9 h",
-              "2 dias e 5 h"
+              "2 dias e 4 h"
             ]
           ],
-          "caption": "HolyFoods no Reclame Aqui por aba. 6 meses: de maio a outubro de 2026. 12 meses: de novembro de 2025 a outubro de 2026. 2025: o ano inteiro. Geral: até 3 anos, de novembro de 2023 a novembro de 2026. Resolvidas e voltariam a fazer negócio são calculados sobre as avaliadas."
+          "caption": "HolyFoods no Reclame Aqui por aba. 6 meses: de junho a novembro de 2026. 12 meses: de dezembro de 2025 a novembro de 2026. 2025: o ano inteiro. Geral: até 3 anos, até o começo de dezembro de 2026. Resolvidas e voltariam a fazer negócio são calculados sobre as avaliadas."
         },
         "postParagraphs": [
-          "As 252 reclamações dos 6 meses, as 525 de 12 meses e as 1.015 da aba Geral são números absolutos. Sem o total de pedidos da loja, eles não viram taxa de reclamação e não dizem se são muitas ou poucas."
+          "As 215 reclamações dos 6 meses, as 532 de 12 meses e as 1.032 da aba Geral são números absolutos. Sem o total de pedidos da loja, eles não viram taxa de reclamação e não dizem se são muitas ou poucas."
         ]
       },
       {
         "heading": "O que a nota e a faixa medem (e o que não medem)",
         "paragraphs": [
           "A nota do Reclame Aqui mede como a empresa atende as reclamações registradas na plataforma. Ela não mede o sabor, a composição nem a qualidade dos produtos, e muda com o tempo: confira o perfil no dia em que for comprar.",
-          "Boa e Ótima são as faixas que a plataforma dá à nota do período. A HolyFoods está na Boa nos 6 meses, nos 12 meses e na aba Geral, e na Ótima em 2025. O perfil não exibe o selo Empresa Verificada nem o RA1000: é a ausência de um selo, não uma nota baixa.",
-          "A nota 7,6 é a que a plataforma calcula para o período. A nota média do consumidor, 5,96 nos 6 meses, é outra coisa: é a média que as pessoas deram ao atendimento ao avaliar a reclamação, depois de finalizada. Resolvidas e voltariam a fazer negócio valem só para as avaliadas, 141 nos 6 meses, e não para todos os clientes da loja."
+          "Boa e Ótima são as faixas que a plataforma dá à nota do período. A HolyFoods está na Boa nos 6 meses, nos 12 meses e na aba Geral, e fechou na Ótima em 2024 (8,2) e em 2025 (8,1). O perfil não exibe o selo Empresa Verificada nem o RA1000: é a ausência de um selo, não uma nota baixa.",
+          "A nota 7,2 é a que a plataforma calcula para os 6 meses. A nota média do consumidor, 5,73 no mesmo recorte, é outra coisa: é a média que as pessoas deram ao atendimento ao avaliar a reclamação, depois de finalizada. Resolvidas e voltariam a fazer negócio valem só para as avaliadas, 113 nos 6 meses, e não para todos os clientes da loja."
         ]
       },
       {
@@ -214539,19 +214539,19 @@ const reviewsChunk1: unknown[] = [
           "O perfil mostra estes pontos a favor da HolyFoods:"
         ],
         "bullets": [
-          "Reputação Boa e nota 7,6 nos 6 meses, e reputação Ótima com nota 8,1 em 2025.",
-          "100% das reclamações respondidas nos 6 meses, nos 12 meses e em 2025, sem nenhuma aguardando. Na aba Geral, são 99,8% respondidas e 2 aguardando resposta.",
-          "Tempo médio de resposta de 1 dia e 15 horas nos 6 meses e de 1 dia e 9 horas em 2025.",
-          "Entre as 141 reclamações avaliadas nos 6 meses, 91,4% aparecem como resolvidas. Esse índice vale só para as avaliadas.",
-          "Na aba Geral, 63,2% de quem avaliou diz que voltaria a fazer negócio, também entre as avaliadas.",
+          "Reputação Boa e nota 7,2 nos 6 meses, após encerrar 2024 (8,2) e 2025 (8,1) como Ótima.",
+          "Índice alto de resposta: 98,6% nos 6 meses (212 de 215, com 3 aguardando), 99,4% nos 12 meses e na aba Geral, e 100% em 2025.",
+          "Tempo médio de resposta de 1 dia e 16 horas nos 6 meses e de 1 dia e 9 horas em 2025.",
+          "Entre as 113 reclamações avaliadas nos 6 meses, 86,7% aparecem como resolvidas. Esse índice vale só para as avaliadas.",
+          "Na aba Geral, 62,9% de quem avaliou diz que voltaria a fazer negócio, também entre as avaliadas.",
           "O perfil informa que a empresa está no Reclame Aqui há 5 anos e a coloca em 9º lugar no ranking de melhor empresa da categoria Alimentos Diet e Light."
         ]
       },
       {
         "heading": "Pontos de atenção e principais queixas",
         "paragraphs": [
-          "Nos 6 meses, a nota (7,6), a nota média do consumidor (5,96) e a parcela que voltaria a fazer negócio (52,1% das avaliadas) ficam abaixo das de 2025 (8,1, 7,11 e 67,9%). A tabela mostra a queda, mas não explica o motivo.",
-          "Os principais problemas vêm de outra aba. Na Geral, que soma até 3 anos, o perfil lista: problema Produto não recebido, com 29,26%; produto Outro Tipo de produto/Serviço, com 9,46%; e categoria Não categorizado, com 8,87%. Esses percentuais são da aba Geral e não se aplicam aos 6 meses. O Reclame Aqui publica só o agrupamento, e não quantas pessoas se queixam de cada coisa dentro dele.",
+          "Nos 6 meses, a nota (7,2), a nota média do consumidor (5,73) e a parcela que voltaria a fazer negócio (47,8% das avaliadas, abaixo da metade) recuaram em relação a 2025 (8,1, 7,12 e 67,7%). Também passaram a constar 3 reclamações aguardando resposta nos 6 meses. A tabela mostra a queda, mas não explica sozinha o motivo.",
+          "Os principais problemas vêm de outra aba. Na Geral, que soma até 3 anos, o perfil lista: problema Produto não recebido, com 29,07% (300 registros), seguido de Atraso na entrega (244); produto Outro Tipo de produto/Serviço, com 9,69% (100); e categoria Não categorizado, com 9,21% (95). Esses percentuais são da aba Geral e não se aplicam isoladamente aos 6 meses.",
           "Para quem compra, o recado prático é a entrega: confira o rastreio e as quantidades ao receber, como no próximo capítulo."
         ]
       },
@@ -214581,20 +214581,20 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Vale a pena comprar na HolyFoods?",
         "paragraphs": [
-          "De um lado, reputação Boa, todas as reclamações dos 6 meses respondidas e 91,4% de solução entre as avaliadas. Do outro, a entrega concentra os problemas da aba Geral, e a nota e a vontade de voltar a comprar caíram em relação a 2025. Dá para comprar com o pedido acompanhado de perto.",
+          "De um lado, reputação Boa (7,2), 98,6% das reclamações dos 6 meses respondidas e 86,7% de solução entre as avaliadas. Do outro, a entrega concentra os problemas da aba Geral e menos da metade de quem avaliou nos últimos 6 meses (47,8%) disse que voltaria a fazer negócio, abaixo do patamar de 2025. Dá para comprar, mas com folga de prazo e o pedido acompanhado de perto.",
           "O Em Casa com Cecília tem parceria com a HolyFoods e pode receber comissão pelas compras feitas com o EMCASA, o [cupom HolyFoods](/cupons/holyfoods). Os números deste artigo vêm do perfil público no Reclame Aqui e não mudam por causa disso.",
-          "O cupom dá 15% OFF no site todo e entra só na tela \"Finalizar compra\", em \"Inserir cupom de desconto\", não no carrinho. O link da parceria não aplica o código: copie o EMCASA e cole nessa tela. O passo a passo está em [Cupom HolyFoods: como usar](/reviews/cupom-holyfoods-como-usar).",
+          "O cupom dá 15% OFF no site todo e entra só na tela \"Finalizar compra\", clicando em \"Inserir cupom de desconto\" e digitando no campo \"Cupom (opcional)\", não no carrinho. O link da parceria não aplica o código: copie o EMCASA e digite nessa tela. O passo a passo está em [Cupom HolyFoods: como usar](/reviews/cupom-holyfoods-como-usar).",
           "A Cecília comprou um kit da HolyFoods pelo TikTok Shop antes da parceria: a abertura da caixa e o risoto feito em casa estão no vídeo do fim do artigo."
         ],
-        "emphasis": "Loja que responde a tudo e resolve a maior parte das avaliadas passa no teste. O cuidado que fica é com a entrega: acompanhe o pedido do começo ao fim."
+        "emphasis": "A HolyFoods responde quase tudo e resolve a maior parte das queixas avaliadas, mas a entrega pesa e menos da metade voltaria a comprar nos últimos 6 meses: compre com folga de prazo e acompanhe o rastreio do começo ao fim."
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "HolyFoods é confiável no Reclame Aqui? Dá para comprar, com atenção à entrega: a reputação é Boa nos 6 meses, a loja responde a quase todas as reclamações e produto não recebido lidera os problemas da aba Geral.",
-          "Qual a nota da HolyFoods no Reclame Aqui? Nos 6 meses e nos 12 meses, 7,6; em 2025, 8,1; na aba Geral, 7,9. A nota muda com o tempo, então confira o perfil.",
-          "A HolyFoods tem selo Empresa Verificada ou RA1000? O perfil não mostra nenhum dos dois. A reputação aparece como Boa nos 6 meses e como Ótima em 2025.",
-          "A HolyFoods responde e resolve as reclamações? Respondeu 100% nos 6 meses, em média em 1 dia e 15 horas. Entre as 141 avaliadas, 91,4% aparecem como resolvidas; o índice vale só para as avaliadas.",
+          "HolyFoods é confiável no Reclame Aqui? Dá para comprar, com atenção à entrega: a reputação é Boa nos 6 meses, a loja responde a quase todas as reclamações, mas menos da metade de quem avaliou nesse recorte voltaria a comprar e produto não recebido lidera os problemas da aba Geral.",
+          "Qual a nota da HolyFoods no Reclame Aqui? Na leitura mais recente, a nota é 7,2 na aba de 6 meses, 7,5 na de 12 meses e 7,8 na Geral, todas na faixa Boa. A nota muda com o tempo, então confira o perfil.",
+          "A HolyFoods tem selo Empresa Verificada ou RA1000? O perfil não mostra nenhum dos dois. A reputação atual da janela de 6 meses aparece como Boa.",
+          "A HolyFoods responde e resolve as reclamações? Na aba de 6 meses, respondeu 98,6% das reclamações (212 de 215), em média em 1 dia e 16 horas. Entre as 113 avaliadas, 86,7% aparecem como resolvidas e 47,8% voltariam a fazer negócio.",
           "O que fazer se o pedido da HolyFoods não chegou? Consulte o rastreio e fale com a loja pelo WhatsApp ou por contato@holyfoods.com.br, com o número do pedido. A garantia de 30 dias trata de produto já recebido."
         ]
       }
