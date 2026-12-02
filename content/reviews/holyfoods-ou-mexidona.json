@@ -309,7 +309,7 @@
     {
       "heading": "Quanto custa sem a campanha da HolyFoods",
       "paragraphs": [
-        "Os preços de lista mostram a conta sem a campanha, com o EMCASA ativo."
+        "A conta abaixo usa o preço de lista, sem a campanha, com os 15% do EMCASA."
       ],
       "comparisonTable": {
         "caption": "Em R$, antes do frete. A conta usa o preço de lista da HolyFoods, com e sem 15% de EMCASA, e simula 5% de Pix na Mexidona. Arredondamento por pacote.",
@@ -376,7 +376,7 @@
         "Quer uma embalagem que já é uma refeição: HolyFoods. A Mexidona vende pacote de três porções no risoto e na sopa.",
         "Quer evitar lactose no risoto de queijo: Mexidona, que anuncia zero lactose; confira a embalagem.",
         "Quer o mac com menos sódio e mais proteína na tabela, e o preparo mais curto: Mexidona.",
-        "Compara pelo preço de lista: com EMCASA, a Mexidona ganha por 100 g no risoto e por 20 g de proteína declarada no mac."
+        "Compare pelo preço de lista: com EMCASA, a Mexidona ganha por 100 g no risoto e por 20 g de proteína declarada no mac."
       ],
       "emphasis": "Com EMCASA e a preço de lista, o risoto da Mexidona custa menos por peso da mistura. O risoto da HolyFoods custa menos por 20 g de proteína declarada."
     },

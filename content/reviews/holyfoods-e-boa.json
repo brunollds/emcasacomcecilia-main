@@ -309,7 +309,7 @@
         "headers": [
           "Produto",
           "Embalagem e rendimento informado",
-          "Preço com o código"
+          "Na Black, com o código"
         ],
         "rows": [
           [
@@ -340,7 +340,7 @@
         ]
       },
       "postParagraphs": [
-        "Esses preços são os da Black da loja. Com os produtos nos preços de referência que a loja mostra e o EMCASA, o avulso sai por cerca de R$ 16,92 e o pack por cerca de R$ 50,92. Fora da campanha, o preço depende da oferta que estiver no site.",
+        "Esses preços são os da Black da loja. A preço de lista, de R$ 19,90 o avulso e R$ 59,90 o pack, os 15% do EMCASA dão cerca de R$ 16,92 e R$ 50,92. Fora da campanha, o preço depende da oferta que estiver no site.",
         "Para aplicar o código, clique em \"Finalizar compra\", abra \"Inserir cupom de desconto\", cole EMCASA em \"Cupom (opcional)\" e clique em \"Adicionar\". Na garantia de 30 dias da loja, dá para provar uma unidade e devolver as outras fechadas sem custo. O frete entra à parte e é calculado pelo CEP no checkout: confira o total antes de pagar."
       ],
       "links": [
