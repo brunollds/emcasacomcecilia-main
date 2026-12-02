@@ -391315,6 +391315,245 @@ const reviewsChunk3: unknown[] = [
         ]
       }
     ]
+  },
+  {
+    "id": 1637,
+    "slug": "barra-bold-ou-yopro",
+    "locale": "pt",
+    "title": "BOLD ou YoPRO: barra de proteína pelo rótulo e pelo preço por 100 g de proteína",
+    "seoTitle": "BOLD ou YoPRO: barra de proteína, rótulo e preço",
+    "type": "Comparativo de Snacks",
+    "category": "guias-praticos-utilidade",
+    "reviewKind": "guia",
+    "author": {
+      "name": "Cecília Mauad",
+      "slug": "cecilia-mauad",
+      "role": "Em Casa com Cecília",
+      "initials": "CM",
+      "url": "/sobre"
+    },
+    "description": "Barra BOLD ou YoPRO: a proteína declarada no rótulo, o preço por 100 g de proteína e o glúten lado a lado, com a conta de cada uma e o que cada rótulo diz sobre lactose.",
+    "metaDescription": "CECILIA15 dá 10% OFF na BOLD Snacks. Compare a barra BOLD e a YoPRO pelo rótulo e pelo preço por 100 g de proteína.",
+    "publishedAt": "2 de dezembro de 2026",
+    "publishedAtISO": "2026-12-02",
+    "draft": false,
+    "isNew": true,
+    "image": "/images/reviews/bold/barra-bold-21g.webp",
+    "imageAlt": "Caixa Mista da BOLD 21 g aberta, com barras de vários sabores à mostra e o selo de 21 g de proteína, em foto oficial sobre fundo branco.",
+    "imageFit": "contain",
+    "imageAspect": "landscape",
+    "coupon": "CECILIA15",
+    "affiliate": "bold",
+    "pros": [],
+    "cons": [],
+    "cta": {
+      "text": "Abra o site oficial da BOLD Snacks, escolha a caixa e, no checkout, confira o CECILIA15 no resumo antes de pagar.",
+      "label": "Ir para a BOLD Snacks",
+      "url": "https://www.boldsnacks.com.br/discount/CECILIA15",
+      "sponsored": true
+    },
+    "editorialNote": "Feito com as páginas e os rótulos das marcas, sem degustação. Podemos receber comissão pelo cupom CECILIA15.",
+    "decision": {
+      "takeIf": [
+        "Você quer pagar menos por grama de proteína: as duas barras da BOLD ficam abaixo da YoPRO, com ou sem o código.",
+        "Você quer 21 g de proteína num lanche só: a BOLD de 60 g.",
+        "Você quer uma barra menor, perto dos 15 g de proteína da YoPRO: a BOLD de 14 g, com 40 g."
+      ],
+      "skipIf": [
+        "Você tem doença celíaca ou evita glúten: a BOLD declara glúten nas duas linhas, e a YoPRO declara que não contém.",
+        "Você precisa evitar lactose: nenhuma das duas serve, porque as duas declaram lactose."
+      ]
+    },
+    "relatedArticles": [
+      {
+        "slug": "barra-bold-21g-ou-14g"
+      },
+      {
+        "slug": "barra-bold-e-boa"
+      },
+      {
+        "slug": "barra-bold-saudavel-rotulo"
+      },
+      {
+        "slug": "barra-de-proteina-qual-escolher"
+      },
+      {
+        "slug": "barra-bold-bendu-ou-mais-mu"
+      }
+    ],
+    "contentSections": [
+      {
+        "heading": "Resposta rápida",
+        "paragraphs": [
+          "Pela conta da proteína, a BOLD sai na frente: com o CECILIA15, tanto a barra de 21 g quanto a de 14 g custam menos por grama de proteína que a YoPRO. A YoPRO tem 15 g numa barra de 55 g e é a única das duas que declara não conter glúten. Para quem é celíaco, a escolha começa por aí."
+        ]
+      },
+      {
+        "heading": "BOLD ou YoPRO lado a lado",
+        "paragraphs": [
+          "No rótulo, a YoPRO fica no meio das duas barras da BOLD: mais pesada e com mais proteína que a de 14 g, mais leve e com menos proteína que a de 21 g. A diferença que muda a compra é o glúten, que a BOLD declara e a YoPRO não."
+        ],
+        "comparisonTable": {
+          "caption": "Valores por barra. BOLD: faixa entre os sabores, pelas tabelas de cada sabor na loja. YoPRO: rótulo dos sabores Chocolate e Morango com Chocolate Branco, na loja da Nutrata.",
+          "headers": [
+            "Por barra",
+            "BOLD 21 g",
+            "BOLD 14 g",
+            "YoPRO"
+          ],
+          "rows": [
+            [
+              "Peso",
+              "60 g",
+              "40 g",
+              "55 g"
+            ],
+            [
+              "Proteína",
+              "21 g",
+              "14 g",
+              "15 g"
+            ],
+            [
+              "Calorias",
+              "215 a 239 kcal",
+              "151 a 161 kcal",
+              "229 a 233 kcal"
+            ],
+            [
+              "Carboidratos",
+              "15 g a 20 g",
+              "11 g a 13 g",
+              "15 g a 16 g"
+            ],
+            [
+              "Açúcares totais",
+              "1,8 g a 5,3 g",
+              "1,6 g a 3,6 g",
+              "2,7 g"
+            ],
+            [
+              "Gorduras totais",
+              "7,3 g a 11 g",
+              "5,5 g a 7,1 g",
+              "11 g"
+            ],
+            [
+              "Fibras",
+              "3 g a 4,8 g",
+              "1,4 g a 2,8 g",
+              "5 g"
+            ],
+            [
+              "Glúten",
+              "Contém",
+              "Contém",
+              "Não contém"
+            ],
+            [
+              "Lactose",
+              "Contém",
+              "Contém",
+              "Contém"
+            ],
+            [
+              "Colágeno hidrolisado nos ingredientes",
+              "Sim",
+              "Sim",
+              "Sim"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "A YoPRO é vendida pela Nutrata, em dois sabores: Chocolate e Morango com Chocolate Branco. A Nutrata apresenta a barra como uma parceria com a Danone, dona da marca YoPRO. A BOLD tem mais sabores em cada linha; o rótulo de cada um está no guia da [barra BOLD 21 g ou 14 g](/reviews/barra-bold-21g-ou-14g)."
+        ]
+      },
+      {
+        "heading": "Qual barra da BOLD compara com a YoPRO",
+        "paragraphs": [
+          "Pela proteína, a par da YoPRO é a BOLD de 14 g: são 14 g contra 15 g, numa barra 15 g mais leve. A de 21 g é outro patamar, com 6 g de proteína a mais que a YoPRO numa barra de 60 g.",
+          "Comparar pelo número da embalagem confunde, porque o 21 e o 14 da BOLD são a proteína, e o 55 da YoPRO é o peso. Quem quer um lanche pequeno fica na BOLD de 14 g; quem quer o máximo de proteína numa barra só, na de 21 g. A YoPRO serve a quem quer o meio-termo e não pode ter glúten."
+        ],
+        "image": {
+          "src": "/images/reviews/bold/barra-bold-21g-ou-14g-caixa-21g.webp",
+          "alt": "Caixa Mista da BOLD 21 g com as barras e a caixa de 12 unidades sobre fundo amarelo",
+          "caption": "Caixa Mista da BOLD 21 g. Imagem: BOLD Snacks.",
+          "href": "https://www.boldsnacks.com.br/discount/CECILIA15",
+          "objectFit": "contain",
+          "aspectRatio": 1
+        }
+      },
+      {
+        "heading": "Preço por 100 g de proteína",
+        "paragraphs": [
+          "Por grama de proteína, as duas barras da BOLD saem mais baratas que a YoPRO, e a de 21 g é a mais barata das três. Conta nossa, com o preço da caixa de 12 de cada uma, sem frete:"
+        ],
+        "comparisonTable": {
+          "caption": "Conta nossa: preço da caixa ÷ 12 barras, e preço da caixa ÷ (12 × proteína da barra) × 100. BOLD: preço de tabela com os 10% do CECILIA15. YoPRO: display da loja da Nutrata, sem código.",
+          "headers": [
+            "Barra",
+            "Caixa de 12",
+            "Por barra",
+            "Por 100 g de proteína"
+          ],
+          "rows": [
+            [
+              "BOLD 21 g, com CECILIA15",
+              "R$ 161,10",
+              "R$ 13,43",
+              "R$ 63,93"
+            ],
+            [
+              "BOLD 14 g, com CECILIA15",
+              "R$ 116,10",
+              "R$ 9,68",
+              "R$ 69,11"
+            ],
+            [
+              "YoPRO, sem código",
+              "R$ 150,00",
+              "R$ 12,50",
+              "R$ 83,33"
+            ]
+          ]
+        },
+        "postParagraphs": [
+          "O código não decide a conta. Sem ele, pelo preço de tabela, a BOLD de 21 g fica em R$ 71,03 por 100 g de proteína e a de 14 g em R$ 76,79, as duas ainda abaixo da YoPRO.",
+          "A armadilha está no preço da unidade: por barra, a YoPRO custa menos que a BOLD de 21 g. Quem compara a unidade vê a YoPRO mais barata; quem compara a proteína, vê a BOLD. Para pedir com o código, o [cupom BOLD](/cupons/bold) mostra onde colar o CECILIA15. A faixa do site da BOLD anuncia frete grátis acima de R$ 249, então uma caixa só paga frete pelo CEP."
+        ]
+      },
+      {
+        "heading": "Glúten, lactose e de onde vem a proteína",
+        "paragraphs": [
+          "Quem tem doença celíaca já tem a resposta: o rótulo da YoPRO declara que não contém glúten, e a BOLD declara que contém, na barra de 21 g e na de 14 g. Lactose, as duas declaram.",
+          "Entre os ingredientes das duas aparecem colágeno hidrolisado e proteínas do leite; a YoPRO lista também caseinato, proteína concentrada do leite e proteína de soro isolada. O rótulo dá a proteína total, sem dizer quanto vem de cada fonte, então os 15 g e os 21 g somam tudo. A YoPRO declara derivados de leite e soja e avisa que pode conter amendoim, amêndoa, avelã, castanha-de-caju, castanha-do-brasil, nozes, ovos e pistache.",
+          "Com alergia, intolerância ou doença celíaca, vale o rótulo da embalagem que chegar e a orientação do seu nutricionista ou médico."
+        ]
+      },
+      {
+        "heading": "Onde a YoPRO ganha",
+        "paragraphs": [
+          "A YoPRO ganha em três pontos: não declara glúten, custa menos por unidade que a BOLD de 21 g e tem mais fibra por barra que as duas da BOLD, pela tabela. Para quem evita glúten, ela é a escolha entre as duas; para quem não tem essa restrição, a diferença de preço por proteína pesa a favor da BOLD."
+        ]
+      },
+      {
+        "heading": "Qual escolher",
+        "paragraphs": [
+          "Para quem só compara proteína e preço, a BOLD de 21 g é a que mais entrega pelo que custa, com ou sem o código. A de 14 g é a opção para um lanche menor, com quase a mesma proteína da YoPRO e preço menor por barra. A YoPRO é a resposta para quem precisa de barra sem glúten."
+        ],
+        "emphasis": "Compare pela proteína, não pela barra: por unidade a YoPRO parece barata, mas a BOLD entrega o grama de proteína por menos. Só o glúten muda essa conta."
+      },
+      {
+        "heading": "Perguntas frequentes",
+        "bullets": [
+          "Qual é o cupom da BOLD Snacks? O CECILIA15, que deu 10% OFF no nosso teste mais recente, no site oficial da BOLD; a YoPRO não tem código nosso.",
+          "Por que o CECILIA15 dá 10% e não 15%? O 15 vem da faixa anterior da parceria. Na Black Friday o código chegou a 20%, e percentuais maiores podem voltar em novas ações da loja; o valor que vale é o do resumo do checkout.",
+          "Qual tem mais proteína, BOLD ou YoPRO? A BOLD de 21 g. A YoPRO fica entre as duas linhas da BOLD, e o quadro lado a lado traz o resto do rótulo.",
+          "Qual é mais barata por grama de proteína? As duas barras da BOLD, com ou sem o código; a conta está no capítulo do preço por 100 g de proteína.",
+          "A YoPRO tem glúten? Não, o rótulo declara que não contém glúten. A BOLD declara que contém, e as duas declaram lactose."
+        ]
+      }
+    ]
   }
 ];
 
