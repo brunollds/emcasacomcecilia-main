@@ -14,11 +14,11 @@
     "initials": "CM",
     "url": "/sobre"
   },
-  "description": "Reputação Ótima e nota 8,2 na aba de 6 meses, Boa e 7,6 em 12 meses: o que o Reclame Aqui mostra da Belive, o que gera queixa e o que conferir antes de comprar.",
-  "metaDescription": "O cupom Belive MAUAD dá 10% OFF no site oficial. Veja a nota 8,2 da Belive no Reclame Aqui, a resposta às reclamações e as principais queixas.",
+  "description": "Reputação Ótima na aba de 6 meses e Boa em 12 meses: o que o Reclame Aqui mostra da Belive, o que gera queixa e o que conferir antes de comprar.",
+  "metaDescription": "O cupom Belive MAUAD dá 10% OFF no site oficial. Veja a reputação da Belive no Reclame Aqui, as principais queixas e como a loja responde.",
   "publishedAt": "16 de outubro de 2026",
   "publishedAtISO": "2026-10-16",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-02",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/belive/belive-reclame-aqui-nota-reputacao-capa-v2.webp",
@@ -26,15 +26,15 @@
   "imageFit": "contain",
   "imageAspect": "landscape",
   "pros": [
-    "Reputação Ótima, nota 8,2, na aba de 6 meses",
+    "Reputação Ótima, nota 8,5, na aba de 6 meses",
     "100% das reclamações respondidas nas quatro abas, com nenhuma aguardando resposta",
-    "Tempo médio de resposta de 1 dia e 6 horas no semestre",
-    "Perfil com 10 anos no Reclame Aqui e 7º lugar entre as melhores de Alimentos Diet e Light"
+    "Tempo médio de resposta de 1 dia e 8 horas no semestre",
+    "Perfil com 10 anos no Reclame Aqui e 6º lugar entre as melhores de Alimentos Diet e Light"
   ],
   "cons": [
-    "Em 12 meses a reputação é Boa, com nota 7,6 e 67,7% de quem avaliou dizendo que voltaria a comprar",
-    "A nota média dos consumidores (7,06 no semestre, 6,42 em 12 meses) fica abaixo da nota da plataforma",
-    "Base pequena: só 16 reclamações avaliadas no semestre",
+    "Em 12 meses a reputação é Boa, com nota 7,5 e 66,7% de quem avaliou dizendo que voltaria a comprar",
+    "A nota média dos consumidores (7,5 no semestre, 6,3 em 12 meses) fica abaixo da nota da plataforma",
+    "Base pequena: só 14 reclamações avaliadas no semestre",
     "O perfil não tem o selo Empresa Verificada nem o RA1000"
   ],
   "cta": {
@@ -61,7 +61,7 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "A Belive tem reputação Ótima no Reclame Aqui na aba de 6 meses, com nota 8,2, e Boa em 12 meses, com nota 7,6. Respondeu 100% das reclamações nas quatro abas, mas a base de avaliadas é pequena. O perfil não tem Empresa Verificada nem RA1000. O cupom Belive MAUAD dá 10% OFF no site oficial."
+        "A Belive tem reputação Ótima no Reclame Aqui na aba de 6 meses, com nota 8,5, e Boa em 12 meses, com nota 7,5. Respondeu 100% das reclamações nas quatro abas, mas a base de avaliadas é pequena. O perfil não tem Empresa Verificada nem RA1000. O cupom Belive MAUAD dá 10% OFF no site oficial."
       ]
     },
     {
@@ -70,7 +70,7 @@
         "A tabela reúne os indicadores do [perfil Belive Be Free](https://www.reclameaqui.com.br/empresa/belive-be-free/) em quatro abas do Reclame Aqui. Cada coluna é uma janela diferente, descrita na legenda, e as janelas se sobrepõem em parte: os números de uma coluna não se somam com os de outra."
       ],
       "comparisonTable": {
-        "caption": "Perfil Belive Be Free no Reclame Aqui. Janelas: 6 meses, de maio a outubro de 2026; 12 meses, de novembro de 2025 a outubro de 2026; 2025, de janeiro a dezembro de 2025; Geral, de novembro de 2023 a novembro de 2026. Os índices de solução e de quem voltaria a fazer negócio são calculados pela plataforma sobre as reclamações finalizadas e avaliadas, não sobre todas as recebidas.",
+        "caption": "Perfil Belive Be Free no Reclame Aqui. Janelas: 6 meses, de junho a novembro de 2026; 12 meses, de dezembro de 2025 a novembro de 2026; 2025, de janeiro a dezembro de 2025; Geral, de dezembro de 2023 a dezembro de 2026. Os índices de solução e de quem voltaria a fazer negócio são calculados pela plataforma sobre as reclamações finalizadas e avaliadas, não sobre todas as recebidas.",
         "headers": [
           "Indicador",
           "6 meses",
@@ -88,17 +88,17 @@
           ],
           [
             "Nota",
-            "8,2",
-            "7,6",
+            "8,5",
             "7,5",
-            "7,5"
+            "7,5",
+            "7,6"
           ],
           [
             "Reclamações recebidas",
             "37",
-            "71",
+            "74",
             "59",
-            "165"
+            "164"
           ],
           [
             "Respondidas",
@@ -116,38 +116,38 @@
           ],
           [
             "Tempo médio de resposta",
-            "1 dia e 6 horas",
+            "1 dia e 8 horas",
             "1 dia e 15 horas",
             "1 dia e 23 horas",
-            "3 dias e 18 horas"
+            "3 dias e 19 horas"
           ],
           [
             "Avaliadas",
-            "16",
-            "31",
+            "14",
+            "30",
             "32",
-            "89"
+            "86"
           ],
           [
             "Resolvidas, entre as avaliadas",
-            "81,3%",
-            "77,4%",
+            "85,7%",
+            "76,7%",
             "75%",
-            "77,5%"
+            "76,7%"
           ],
           [
             "Voltariam a fazer negócio, entre as avaliadas",
-            "81,3%",
-            "67,7%",
+            "85,7%",
+            "66,7%",
             "68,8%",
-            "66,3%"
+            "68,6%"
           ],
           [
             "Nota média do consumidor",
-            "7,06",
-            "6,42",
+            "7,5",
+            "6,3",
             "6,22",
-            "6,29"
+            "6,3"
           ]
         ]
       },
@@ -161,8 +161,8 @@
     {
       "heading": "O que a nota e a reputação medem, e o que não medem",
       "paragraphs": [
-        "A nota mede como a empresa atende as reclamações feitas na plataforma: se responde, se resolve e como o consumidor avalia o atendimento. Ela não mede a qualidade nem o sabor dos produtos, e muda com o tempo. A faixa Ótima, com nota 8,2, aparece só na janela de 6 meses; nos 12 meses, em 2025 e na aba Geral, a faixa é Boa, com notas entre 7,5 e 7,6. Cada reputação vale para a sua janela.",
-        "A nota da plataforma também não é a nota média do consumidor. Esta é a média que quem reclamou deu ao atendimento depois de finalizar a reclamação: 7,06 no semestre, 6,42 em 12 meses, 6,22 em 2025 e 6,29 na aba Geral, abaixo da nota da plataforma em todas as janelas.",
+        "A nota mede como a empresa atende as reclamações feitas na plataforma: se responde, se resolve e como o consumidor avalia o atendimento. Ela não mede a qualidade nem o sabor dos produtos, e muda com o tempo. A faixa Ótima, com nota 8,5, aparece só na janela de 6 meses; nos 12 meses, em 2025 e na aba Geral, a faixa é Boa, com notas entre 7,5 e 7,6. Cada reputação vale para a sua janela.",
+        "A nota da plataforma também não é a nota média do consumidor. Esta é a média que quem reclamou deu ao atendimento depois de finalizar a reclamação: 7,5 no semestre, 6,3 em 12 meses, 6,22 em 2025 e 6,3 na aba Geral, abaixo da nota da plataforma em todas as janelas.",
         "O perfil não tem o selo Empresa Verificada nem o RA1000, a reputação mais alta do Reclame Aqui. Por isso este artigo não mostra recorte de selo: o que o perfil prova está na tabela."
       ]
     },
@@ -172,28 +172,28 @@
         "O perfil mostra estes pontos a favor da Belive:"
       ],
       "bullets": [
-        "Reputação Ótima, com nota 8,2, na aba de 6 meses.",
+        "Reputação Ótima, com nota 8,5, na aba de 6 meses.",
         "A empresa respondeu 100% das reclamações nas quatro abas, e nenhuma aguardava resposta.",
-        "O tempo médio de resposta no semestre foi de 1 dia e 6 horas.",
-        "No semestre, 81,3% das reclamações finalizadas e avaliadas aparecem como resolvidas, e 81,3% de quem avaliou diz que voltaria a fazer negócio. Os dois índices valem só para as 16 avaliadas, não para todos os clientes.",
-        "O perfil está no Reclame Aqui há 10 anos e aparece em 7º lugar no ranking de melhor empresa na categoria Alimentos Diet e Light."
+        "O tempo médio de resposta no semestre foi de 1 dia e 8 horas.",
+        "No semestre, 85,7% das reclamações finalizadas e avaliadas aparecem como resolvidas, e 85,7% de quem avaliou diz que voltaria a fazer negócio. Os dois índices valem só para as 14 avaliadas, não para todos os clientes.",
+        "O perfil está no Reclame Aqui há 10 anos e aparece em 6º lugar no ranking de melhor empresa na categoria Alimentos Diet e Light."
       ],
       "postParagraphs": [
-        "As 37 reclamações do semestre, as 71 de 12 meses, as 59 de 2025 e as 165 da aba Geral são números absolutos. Sem o total de pedidos da Belive, eles não viram proporção, e este artigo não diz que são poucas nem muitas. A base de avaliadas também é pequena: 16 no semestre e 31 em 12 meses, o que faz um ou dois casos mexerem nos percentuais."
+        "As 37 reclamações do semestre, as 74 de 12 meses, as 59 de 2025 e as 164 da aba Geral são números absolutos. Sem o total de pedidos da Belive, eles não viram proporção, e este artigo não diz que são poucas nem muitas. A base de avaliadas também é pequena: 14 no semestre e 30 em 12 meses, o que faz um ou dois casos mexerem nos percentuais."
       ]
     },
     {
       "heading": "Pontos de atenção e principais queixas",
       "paragraphs": [
-        "Na aba de 12 meses, a reputação é Boa, com nota 7,6. Nessa janela, o perfil mostra 31 reclamações avaliadas, com 77,4% de solução e 67,7% de quem avaliou dizendo que voltaria a fazer negócio. Responder todas não significa resolver todas: entre as avaliadas, a solução ficou entre 75% e 81,3% nas três primeiras abas.",
-        "O tempo de resposta também varia: 1 dia e 6 horas no semestre, 1 dia e 15 horas em 12 meses, 1 dia e 23 horas em 2025 e 3 dias e 18 horas na aba Geral.",
-        "Os motivos mais citados saem da aba Geral, que soma até três anos e não é a mesma janela dos números acima. Nela, a categoria mais citada é \"Não encontrei meu problema\", com 30,12% das reclamações, e entre os problemas nomeados o atraso na entrega aparece com 4,22%. A categoria mais citada não diz qual foi o problema."
+        "Na aba de 12 meses, a reputação é Boa, com nota 7,5. Nessa janela, o perfil mostra 30 reclamações avaliadas, com 76,7% de solução e 66,7% de quem avaliou dizendo que voltaria a fazer negócio. Responder todas não significa resolver todas: entre as avaliadas, a solução ficou entre 75% e 85,7% nas três primeiras abas.",
+        "O tempo de resposta também varia: 1 dia e 8 horas no semestre, 1 dia e 15 horas em 12 meses, 1 dia e 23 horas em 2025 e 3 dias e 19 horas na aba Geral.",
+        "Os motivos mais citados saem da aba Geral, que soma até três anos e não é a mesma janela dos números acima. Nela, a categoria mais citada é \"Não encontrei meu problema\", com 29,88% das reclamações, e entre os problemas nomeados o atraso na entrega aparece com 4,88%. A categoria mais citada não diz qual foi o problema."
       ],
       "images": [
         {
           "src": "/images/reviews/belive/belive-reclame-aqui-principais-problemas-2026-11.webp",
-          "alt": "Principais problemas comentados no perfil Belive Be Free no Reclame Aqui, na aba Geral: categoria Não encontrei meu problema com 30,12% e atraso na entrega com 4,22%",
-          "caption": "Principais problemas comentados no perfil, na aba Geral, que soma até três anos: \"Não encontrei meu problema\", com 30,12%, e atraso na entrega, com 4,22%. Fonte: Reclame Aqui.",
+          "alt": "Quadro de principais problemas comentados no perfil Belive Be Free no Reclame Aqui, na aba Geral, com Não encontrei meu problema e Atraso na entrega",
+          "caption": "Quadro de principais problemas do perfil Belive Be Free no Reclame Aqui, na aba Geral, numa consulta anterior à da leitura atual. Fonte: Reclame Aqui.",
           "objectFit": "contain",
           "aspectRatio": 1.5218
         }
@@ -216,17 +216,17 @@
     {
       "heading": "Vale a pena comprar na Belive?",
       "paragraphs": [
-        "De um lado, a Belive tem reputação Ótima no semestre, respondeu todas as reclamações em pouco mais de um dia em média e resolveu 81,3% das avaliadas. Do outro, em 12 meses a reputação é Boa, só 67,7% de quem avaliou voltaria a comprar e a base de avaliadas é pequena.",
+        "De um lado, a Belive tem reputação Ótima no semestre, respondeu todas as reclamações em pouco mais de um dia em média e resolveu 85,7% das avaliadas. Do outro, em 12 meses a reputação é Boa, 66,7% de quem avaliou voltaria a comprar e a base de avaliadas é pequena.",
         "Para quem já decidiu pelos produtos, o caminho é comprar no site oficial, conferir o frete pelo CEP e guardar nota e número do pedido. O [cupom Belive](/cupons/belive) MAUAD dá 10% OFF em todo o site, e o passo a passo está em [como usar o cupom MAUAD na Belive](/reviews/cupom-belive-como-usar)."
       ]
     },
     {
       "heading": "Perguntas frequentes",
       "bullets": [
-        "Qual a nota da Belive no Reclame Aqui? Na aba de 6 meses, 8,2, com reputação Ótima. Na aba de 12 meses, 7,6, com reputação Boa. A nota muda com o tempo, então confira o perfil.",
+        "Qual a nota da Belive no Reclame Aqui? Na aba de 6 meses, 8,5, com reputação Ótima. Na aba de 12 meses, 7,5, com reputação Boa. A nota muda com o tempo, então confira o perfil.",
         "A Belive tem selo RA1000 ou Empresa Verificada? Não. O perfil Belive Be Free mostra reputação Ótima no semestre e Boa nas outras janelas, sem os dois selos.",
-        "A Belive responde e resolve as reclamações? Respondeu 100% nas quatro abas, em 1 dia e 6 horas em média no semestre. Entre as reclamações finalizadas e avaliadas, 81,3% aparecem como resolvidas no semestre e 77,4% em 12 meses.",
-        "Qual é a principal reclamação da Belive? Na aba Geral, que soma até três anos, a categoria mais citada é \"Não encontrei meu problema\", com 30,12%. Entre os problemas nomeados, o atraso na entrega aparece com 4,22%.",
+        "A Belive responde e resolve as reclamações? Respondeu 100% nas quatro abas, em 1 dia e 8 horas em média no semestre. Entre as reclamações finalizadas e avaliadas, 85,7% aparecem como resolvidas no semestre e 76,7% em 12 meses.",
+        "Qual é a principal reclamação da Belive? Na aba Geral, que soma até três anos, a categoria mais citada é \"Não encontrei meu problema\", com 29,88%. Entre os problemas nomeados, o atraso na entrega aparece com 4,88%.",
         "Existe cupom para a Belive? Sim, o [cupom Belive](/cupons/belive) MAUAD dá 10% OFF no site oficial, para cliente novo e antigo, e soma com o desconto do Pix. Não vale no Mercado Livre."
       ]
     }

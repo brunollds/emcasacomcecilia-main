@@ -17,7 +17,7 @@
   "metaDescription": "MAUAD dá 10% OFF em todo o site da Belive na primeira compra. O mesmo código vale para quem já comprou e soma com as ofertas e com os 5% do Pix.",
   "publishedAt": "12 de novembro de 2026",
   "publishedAtISO": "2026-11-12",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-02",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/belive/cupom-belive-primeira-compra-capa-v2.webp",
@@ -85,7 +85,7 @@
         ]
       },
       "postParagraphs": [
-        "Abaixo desses valores, o frete é calculado no checkout. O mínimo conta o valor do carrinho antes do cupom: aplicar o MAUAD não tira o frete grátis que o pedido já tinha. A compra é pelo site oficial: a Belive não tem aplicativo, e o código não vale no Mercado Livre.",
+        "Abaixo desses valores, o frete é calculado no checkout. O mínimo conta o valor do carrinho antes do cupom: no teste de 02/12/2026, três panetones de R$ 179,70 caíram para R$ 161,73 com o MAUAD e mantiveram o frete grátis em São Paulo. A compra é pelo site oficial: a Belive não tem aplicativo, e o código não vale no Mercado Livre.",
         "Pedido perto do valor da sua região? Aplique o código, informe o CEP e confira no resumo se há cobrança de frete."
       ]
     },
