@@ -14688,6 +14688,222 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/adaptogen/adaptogen-ou-max-titanium-capa.webp",
+      "local_url": "/images/reviews/adaptogen/adaptogen-ou-max-titanium-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 100042,
+      "sha256": "ac7ceb8a5972e80c2d2f95444b700a3717d466359c8fd2f170cb8a6e25a40679",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "adaptogen-ou-max-titanium-capa.webp",
+      "storage_filename": "adaptogen-ou-max-titanium-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/adaptogen-ou-max-titanium.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/adaptogen-ou-max-titanium.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/adaptogen-ou-max-titanium.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/adaptogen/adaptogen-ou-max-titanium-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/adaptogen-ou-max-titanium.md",
+          "line": 565,
+          "column": 14,
+          "literal": "/images/reviews/adaptogen/adaptogen-ou-max-titanium-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 387769,
+          "column": 15,
+          "literal": "/images/reviews/adaptogen/adaptogen-ou-max-titanium-capa.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/ac7ceb8a5972e80c2d2f95444b700a3717d466359c8fd2f170cb8a6e25a40679/adaptogen-ou-max-titanium-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/ac7ceb8a5972e80c2d2f95444b700a3717d466359c8fd2f170cb8a6e25a40679/adaptogen-ou-max-titanium-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:34:36.827Z",
+      "verification_etag_or_digest": "ac7ceb8a5972e80c2d2f95444b700a3717d466359c8fd2f170cb8a6e25a40679",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/adaptogen/adaptogen-ou-max-titanium-creatina-platinum-tabela-300g.webp",
+      "local_url": "/images/reviews/adaptogen/adaptogen-ou-max-titanium-creatina-platinum-tabela-300g.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 33566,
+      "sha256": "19aac02186d167c4445de964e259c8f740e45d06a81ff8ec779d3908282ac542",
+      "width": 643,
+      "height": 297,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "adaptogen-ou-max-titanium-creatina-platinum-tabela-300g.webp",
+      "storage_filename": "adaptogen-ou-max-titanium-creatina-platinum-tabela-300g.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/adaptogen-ou-max-titanium.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/adaptogen-ou-max-titanium.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/adaptogen-ou-max-titanium.json",
+          "line": 134,
+          "column": 19,
+          "literal": "/images/reviews/adaptogen/adaptogen-ou-max-titanium-creatina-platinum-tabela-300g.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/adaptogen-ou-max-titanium.md",
+          "line": 576,
+          "column": 46,
+          "literal": "/images/reviews/adaptogen/adaptogen-ou-max-titanium-creatina-platinum-tabela-300g.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 387978,
+          "column": 21,
+          "literal": "/images/reviews/adaptogen/adaptogen-ou-max-titanium-creatina-platinum-tabela-300g.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/19aac02186d167c4445de964e259c8f740e45d06a81ff8ec779d3908282ac542/adaptogen-ou-max-titanium-creatina-platinum-tabela-300g.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/19aac02186d167c4445de964e259c8f740e45d06a81ff8ec779d3908282ac542/adaptogen-ou-max-titanium-creatina-platinum-tabela-300g.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:34:36.828Z",
+      "verification_etag_or_digest": "19aac02186d167c4445de964e259c8f740e45d06a81ff8ec779d3908282ac542",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/adaptogen/adaptogen-ou-max-titanium-tasty-iso-900g.webp",
+      "local_url": "/images/reviews/adaptogen/adaptogen-ou-max-titanium-tasty-iso-900g.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 66728,
+      "sha256": "a90df7328346e3571828e5870c24b22a68b4ebe55f98d0a330bb482546b94346",
+      "width": 473,
+      "height": 852,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "adaptogen-ou-max-titanium-tasty-iso-900g.webp",
+      "storage_filename": "adaptogen-ou-max-titanium-tasty-iso-900g.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/adaptogen-ou-max-titanium.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/adaptogen-ou-max-titanium.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/adaptogen-ou-max-titanium.json",
+          "line": 49,
+          "column": 19,
+          "literal": "/images/reviews/adaptogen/adaptogen-ou-max-titanium-tasty-iso-900g.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/adaptogen-ou-max-titanium.md",
+          "line": 568,
+          "column": 38,
+          "literal": "/images/reviews/adaptogen/adaptogen-ou-max-titanium-tasty-iso-900g.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 387795,
+          "column": 21,
+          "literal": "/images/reviews/adaptogen/adaptogen-ou-max-titanium-tasty-iso-900g.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/a90df7328346e3571828e5870c24b22a68b4ebe55f98d0a330bb482546b94346/adaptogen-ou-max-titanium-tasty-iso-900g.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/a90df7328346e3571828e5870c24b22a68b4ebe55f98d0a330bb482546b94346/adaptogen-ou-max-titanium-tasty-iso-900g.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:34:36.828Z",
+      "verification_etag_or_digest": "a90df7328346e3571828e5870c24b22a68b4ebe55f98d0a330bb482546b94346",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/adaptogen/adaptogen-ou-max-titanium-top-whey-3w-tabela.webp",
+      "local_url": "/images/reviews/adaptogen/adaptogen-ou-max-titanium-top-whey-3w-tabela.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 146532,
+      "sha256": "34d53a6b321d760a415cd76c9f94b3076ebed75d29e27c570457d2a7185ae12d",
+      "width": 833,
+      "height": 1257,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "adaptogen-ou-max-titanium-top-whey-3w-tabela.webp",
+      "storage_filename": "adaptogen-ou-max-titanium-top-whey-3w-tabela.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/adaptogen-ou-max-titanium.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/adaptogen-ou-max-titanium.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/adaptogen-ou-max-titanium.json",
+          "line": 67,
+          "column": 19,
+          "literal": "/images/reviews/adaptogen/adaptogen-ou-max-titanium-top-whey-3w-tabela.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/adaptogen-ou-max-titanium.md",
+          "line": 572,
+          "column": 43,
+          "literal": "/images/reviews/adaptogen/adaptogen-ou-max-titanium-top-whey-3w-tabela.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 387813,
+          "column": 21,
+          "literal": "/images/reviews/adaptogen/adaptogen-ou-max-titanium-top-whey-3w-tabela.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/34d53a6b321d760a415cd76c9f94b3076ebed75d29e27c570457d2a7185ae12d/adaptogen-ou-max-titanium-top-whey-3w-tabela.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/34d53a6b321d760a415cd76c9f94b3076ebed75d29e27c570457d2a7185ae12d/adaptogen-ou-max-titanium-top-whey-3w-tabela.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:34:36.828Z",
+      "verification_etag_or_digest": "34d53a6b321d760a415cd76c9f94b3076ebed75d29e27c570457d2a7185ae12d",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/adaptogen/adaptogen-tasty-iso-900g.webp",
       "local_url": "/images/reviews/adaptogen/adaptogen-tasty-iso-900g.webp",
       "media_kind": "image",
@@ -34452,6 +34668,384 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-barra-morango.webp",
+      "local_url": "/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-barra-morango.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 34206,
+      "sha256": "69460806b87f1ac77d9562daf4c983d4339f8e4e48ecd8e70704d09d4c2dd45e",
+      "width": 886,
+      "height": 303,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "barra-de-proteina-black-skull-whey-bar-barra-morango.webp",
+      "storage_filename": "barra-de-proteina-black-skull-whey-bar-barra-morango.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/barra-de-proteina-black-skull-whey-bar.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/barra-de-proteina-black-skull-whey-bar.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/barra-de-proteina-black-skull-whey-bar.json",
+          "line": 179,
+          "column": 19,
+          "literal": "/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-barra-morango.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/barra-de-proteina-black-skull-whey-bar.md",
+          "line": 528,
+          "column": 29,
+          "literal": "/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-barra-morango.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 387232,
+          "column": 21,
+          "literal": "/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-barra-morango.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/69460806b87f1ac77d9562daf4c983d4339f8e4e48ecd8e70704d09d4c2dd45e/barra-de-proteina-black-skull-whey-bar-barra-morango.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/69460806b87f1ac77d9562daf4c983d4339f8e4e48ecd8e70704d09d4c2dd45e/barra-de-proteina-black-skull-whey-bar-barra-morango.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:34:36.828Z",
+      "verification_etag_or_digest": "69460806b87f1ac77d9562daf4c983d4339f8e4e48ecd8e70704d09d4c2dd45e",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-caixa-pistache.webp",
+      "local_url": "/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-caixa-pistache.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 145634,
+      "sha256": "fd85ff9b1d3e3f071921170249ff6d30917f0844ae2acc7627ddab5e3d91af6a",
+      "width": 913,
+      "height": 1118,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "barra-de-proteina-black-skull-whey-bar-caixa-pistache.webp",
+      "storage_filename": "barra-de-proteina-black-skull-whey-bar-caixa-pistache.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/barra-de-proteina-black-skull-whey-bar.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/barra-de-proteina-black-skull-whey-bar.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/barra-de-proteina-black-skull-whey-bar.json",
+          "line": 172,
+          "column": 19,
+          "literal": "/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-caixa-pistache.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/barra-de-proteina-black-skull-whey-bar.md",
+          "line": 527,
+          "column": 29,
+          "literal": "/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-caixa-pistache.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 387225,
+          "column": 21,
+          "literal": "/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-caixa-pistache.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/fd85ff9b1d3e3f071921170249ff6d30917f0844ae2acc7627ddab5e3d91af6a/barra-de-proteina-black-skull-whey-bar-caixa-pistache.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/fd85ff9b1d3e3f071921170249ff6d30917f0844ae2acc7627ddab5e3d91af6a/barra-de-proteina-black-skull-whey-bar-caixa-pistache.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:34:36.828Z",
+      "verification_etag_or_digest": "fd85ff9b1d3e3f071921170249ff6d30917f0844ae2acc7627ddab5e3d91af6a",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-capa.webp",
+      "local_url": "/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 82174,
+      "sha256": "b6c9730083fc201821a20cbff07d0e01d30cb83298c960a4f6b101cb3e9e1ece",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "barra-de-proteina-black-skull-whey-bar-capa.webp",
+      "storage_filename": "barra-de-proteina-black-skull-whey-bar-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/barra-de-proteina-black-skull-whey-bar.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/barra-de-proteina-black-skull-whey-bar.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/barra-de-proteina-black-skull-whey-bar.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/barra-de-proteina-black-skull-whey-bar.md",
+          "line": 525,
+          "column": 67,
+          "literal": "/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 387076,
+          "column": 15,
+          "literal": "/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-capa.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/b6c9730083fc201821a20cbff07d0e01d30cb83298c960a4f6b101cb3e9e1ece/barra-de-proteina-black-skull-whey-bar-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/b6c9730083fc201821a20cbff07d0e01d30cb83298c960a4f6b101cb3e9e1ece/barra-de-proteina-black-skull-whey-bar-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:34:36.828Z",
+      "verification_etag_or_digest": "b6c9730083fc201821a20cbff07d0e01d30cb83298c960a4f6b101cb3e9e1ece",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-tabela.webp",
+      "local_url": "/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-tabela.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 71766,
+      "sha256": "6e67a2dc1859c4d7f2c34687a9e2de1f2f9e3ab7e7212791d4681a76853cf337",
+      "width": 729,
+      "height": 713,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "barra-de-proteina-black-skull-whey-bar-tabela.webp",
+      "storage_filename": "barra-de-proteina-black-skull-whey-bar-tabela.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/barra-de-proteina-black-skull-whey-bar.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/barra-de-proteina-black-skull-whey-bar.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/barra-de-proteina-black-skull-whey-bar.json",
+          "line": 96,
+          "column": 19,
+          "literal": "/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-tabela.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/barra-de-proteina-black-skull-whey-bar.md",
+          "line": 526,
+          "column": 53,
+          "literal": "/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-tabela.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 387149,
+          "column": 21,
+          "literal": "/images/reviews/black-skull/barra-de-proteina-black-skull-whey-bar-tabela.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/6e67a2dc1859c4d7f2c34687a9e2de1f2f9e3ab7e7212791d4681a76853cf337/barra-de-proteina-black-skull-whey-bar-tabela.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/6e67a2dc1859c4d7f2c34687a9e2de1f2f9e3ab7e7212791d4681a76853cf337/barra-de-proteina-black-skull-whey-bar-tabela.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:34:36.828Z",
+      "verification_etag_or_digest": "6e67a2dc1859c4d7f2c34687a9e2de1f2f9e3ab7e7212791d4681a76853cf337",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/black-skull/bcaa-black-skull-qual-escolher-capa.webp",
+      "local_url": "/images/reviews/black-skull/bcaa-black-skull-qual-escolher-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 69474,
+      "sha256": "c00df023ac4f679e3b1659d830bd7c60966fd6d9b961cc47f7f41ec9063ec632",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "bcaa-black-skull-qual-escolher-capa.webp",
+      "storage_filename": "bcaa-black-skull-qual-escolher-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/bcaa-black-skull-qual-escolher.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/bcaa-black-skull-qual-escolher.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/bcaa-black-skull-qual-escolher.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/black-skull/bcaa-black-skull-qual-escolher-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/bcaa-black-skull-qual-escolher.md",
+          "line": 486,
+          "column": 59,
+          "literal": "/images/reviews/black-skull/bcaa-black-skull-qual-escolher-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 387320,
+          "column": 15,
+          "literal": "/images/reviews/black-skull/bcaa-black-skull-qual-escolher-capa.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/c00df023ac4f679e3b1659d830bd7c60966fd6d9b961cc47f7f41ec9063ec632/bcaa-black-skull-qual-escolher-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/c00df023ac4f679e3b1659d830bd7c60966fd6d9b961cc47f7f41ec9063ec632/bcaa-black-skull-qual-escolher-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:34:36.828Z",
+      "verification_etag_or_digest": "c00df023ac4f679e3b1659d830bd7c60966fd6d9b961cc47f7f41ec9063ec632",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/black-skull/bcaa-black-skull-qual-escolher-tabela-9eaa.webp",
+      "local_url": "/images/reviews/black-skull/bcaa-black-skull-qual-escolher-tabela-9eaa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 93870,
+      "sha256": "237295eae3a3009c44eade4c709a774c884f5637e4960f2e7aca8c692ec6ea1b",
+      "width": 852,
+      "height": 1167,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "bcaa-black-skull-qual-escolher-tabela-9eaa.webp",
+      "storage_filename": "bcaa-black-skull-qual-escolher-tabela-9eaa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/bcaa-black-skull-qual-escolher.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/bcaa-black-skull-qual-escolher.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/bcaa-black-skull-qual-escolher.json",
+          "line": 165,
+          "column": 19,
+          "literal": "/images/reviews/black-skull/bcaa-black-skull-qual-escolher-tabela-9eaa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/bcaa-black-skull-qual-escolher.md",
+          "line": 488,
+          "column": 27,
+          "literal": "/images/reviews/black-skull/bcaa-black-skull-qual-escolher-tabela-9eaa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 387462,
+          "column": 21,
+          "literal": "/images/reviews/black-skull/bcaa-black-skull-qual-escolher-tabela-9eaa.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/237295eae3a3009c44eade4c709a774c884f5637e4960f2e7aca8c692ec6ea1b/bcaa-black-skull-qual-escolher-tabela-9eaa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/237295eae3a3009c44eade4c709a774c884f5637e4960f2e7aca8c692ec6ea1b/bcaa-black-skull-qual-escolher-tabela-9eaa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:34:36.828Z",
+      "verification_etag_or_digest": "237295eae3a3009c44eade4c709a774c884f5637e4960f2e7aca8c692ec6ea1b",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/black-skull/bcaa-black-skull-qual-escolher-tabela-bcaa-2400.webp",
+      "local_url": "/images/reviews/black-skull/bcaa-black-skull-qual-escolher-tabela-bcaa-2400.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 89264,
+      "sha256": "45ca2cff0c343020a867d54a824f3e8427a2e1d1ece95dba96727e7a5fd7bce6",
+      "width": 965,
+      "height": 1018,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "bcaa-black-skull-qual-escolher-tabela-bcaa-2400.webp",
+      "storage_filename": "bcaa-black-skull-qual-escolher-tabela-bcaa-2400.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/bcaa-black-skull-qual-escolher.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/bcaa-black-skull-qual-escolher.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/bcaa-black-skull-qual-escolher.json",
+          "line": 148,
+          "column": 19,
+          "literal": "/images/reviews/black-skull/bcaa-black-skull-qual-escolher-tabela-bcaa-2400.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/bcaa-black-skull-qual-escolher.md",
+          "line": 487,
+          "column": 39,
+          "literal": "/images/reviews/black-skull/bcaa-black-skull-qual-escolher-tabela-bcaa-2400.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 387445,
+          "column": 21,
+          "literal": "/images/reviews/black-skull/bcaa-black-skull-qual-escolher-tabela-bcaa-2400.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/45ca2cff0c343020a867d54a824f3e8427a2e1d1ece95dba96727e7a5fd7bce6/bcaa-black-skull-qual-escolher-tabela-bcaa-2400.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/45ca2cff0c343020a867d54a824f3e8427a2e1d1ece95dba96727e7a5fd7bce6/bcaa-black-skull-qual-escolher-tabela-bcaa-2400.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:34:36.828Z",
+      "verification_etag_or_digest": "45ca2cff0c343020a867d54a824f3e8427a2e1d1ece95dba96727e7a5fd7bce6",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/black-skull/black-friday-black-skull-capa-discover.webp",
       "local_url": "/images/reviews/black-skull/black-friday-black-skull-capa-discover.webp",
       "media_kind": "image",
@@ -39611,6 +40205,222 @@
       "uploaded_at": null,
       "verified_at": "2026-10-23T22:31:30.577Z",
       "verification_etag_or_digest": "90e7dc4851ae7a642f4e146c72707a9c406eaa327918d8aa3bcc73c24a7b75f1",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/black-skull/thermo-flame-black-skull-e-bom-capa.webp",
+      "local_url": "/images/reviews/black-skull/thermo-flame-black-skull-e-bom-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 57408,
+      "sha256": "a7901685a5e6c63ee1612d870318714a324f08944164008f49f64f031e912e1d",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "thermo-flame-black-skull-e-bom-capa.webp",
+      "storage_filename": "thermo-flame-black-skull-e-bom-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/thermo-flame-black-skull-e-bom.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/thermo-flame-black-skull-e-bom.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/thermo-flame-black-skull-e-bom.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/black-skull/thermo-flame-black-skull-e-bom-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/thermo-flame-black-skull-e-bom.md",
+          "line": 452,
+          "column": 59,
+          "literal": "/images/reviews/black-skull/thermo-flame-black-skull-e-bom-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 387555,
+          "column": 15,
+          "literal": "/images/reviews/black-skull/thermo-flame-black-skull-e-bom-capa.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/a7901685a5e6c63ee1612d870318714a324f08944164008f49f64f031e912e1d/thermo-flame-black-skull-e-bom-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/a7901685a5e6c63ee1612d870318714a324f08944164008f49f64f031e912e1d/thermo-flame-black-skull-e-bom-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:34:36.828Z",
+      "verification_etag_or_digest": "a7901685a5e6c63ee1612d870318714a324f08944164008f49f64f031e912e1d",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/black-skull/thermo-flame-black-skull-e-bom-kit-3-potes.webp",
+      "local_url": "/images/reviews/black-skull/thermo-flame-black-skull-e-bom-kit-3-potes.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 68970,
+      "sha256": "2cef18b2a9f2532752e4d8578226c9ee1f79f94fa073202e57d21b6c6be75310",
+      "width": 1044,
+      "height": 825,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "thermo-flame-black-skull-e-bom-kit-3-potes.webp",
+      "storage_filename": "thermo-flame-black-skull-e-bom-kit-3-potes.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/thermo-flame-black-skull-e-bom.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/thermo-flame-black-skull-e-bom.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/thermo-flame-black-skull-e-bom.json",
+          "line": 173,
+          "column": 19,
+          "literal": "/images/reviews/black-skull/thermo-flame-black-skull-e-bom-kit-3-potes.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/thermo-flame-black-skull-e-bom.md",
+          "line": 455,
+          "column": 31,
+          "literal": "/images/reviews/black-skull/thermo-flame-black-skull-e-bom-kit-3-potes.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 387705,
+          "column": 21,
+          "literal": "/images/reviews/black-skull/thermo-flame-black-skull-e-bom-kit-3-potes.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/2cef18b2a9f2532752e4d8578226c9ee1f79f94fa073202e57d21b6c6be75310/thermo-flame-black-skull-e-bom-kit-3-potes.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/2cef18b2a9f2532752e4d8578226c9ee1f79f94fa073202e57d21b6c6be75310/thermo-flame-black-skull-e-bom-kit-3-potes.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:34:36.828Z",
+      "verification_etag_or_digest": "2cef18b2a9f2532752e4d8578226c9ee1f79f94fa073202e57d21b6c6be75310",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/black-skull/thermo-flame-black-skull-e-bom-tabela-120-tabletes.webp",
+      "local_url": "/images/reviews/black-skull/thermo-flame-black-skull-e-bom-tabela-120-tabletes.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 93926,
+      "sha256": "e200536a361cd353da9c8af25f0068c7e3a347f4345b4468db3015afb791150c",
+      "width": 1013,
+      "height": 932,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "thermo-flame-black-skull-e-bom-tabela-120-tabletes.webp",
+      "storage_filename": "thermo-flame-black-skull-e-bom-tabela-120-tabletes.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/thermo-flame-black-skull-e-bom.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/thermo-flame-black-skull-e-bom.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/thermo-flame-black-skull-e-bom.json",
+          "line": 93,
+          "column": 19,
+          "literal": "/images/reviews/black-skull/thermo-flame-black-skull-e-bom-tabela-120-tabletes.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/thermo-flame-black-skull-e-bom.md",
+          "line": 454,
+          "column": 39,
+          "literal": "/images/reviews/black-skull/thermo-flame-black-skull-e-bom-tabela-120-tabletes.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 387625,
+          "column": 21,
+          "literal": "/images/reviews/black-skull/thermo-flame-black-skull-e-bom-tabela-120-tabletes.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/e200536a361cd353da9c8af25f0068c7e3a347f4345b4468db3015afb791150c/thermo-flame-black-skull-e-bom-tabela-120-tabletes.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/e200536a361cd353da9c8af25f0068c7e3a347f4345b4468db3015afb791150c/thermo-flame-black-skull-e-bom-tabela-120-tabletes.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:34:36.828Z",
+      "verification_etag_or_digest": "e200536a361cd353da9c8af25f0068c7e3a347f4345b4468db3015afb791150c",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/black-skull/thermo-flame-black-skull-e-bom-tabela-60-tabletes.webp",
+      "local_url": "/images/reviews/black-skull/thermo-flame-black-skull-e-bom-tabela-60-tabletes.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 94402,
+      "sha256": "006c9d7186226b7c3efbd36254e55bca03800467fb92652336939cae1da28595",
+      "width": 1013,
+      "height": 932,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "thermo-flame-black-skull-e-bom-tabela-60-tabletes.webp",
+      "storage_filename": "thermo-flame-black-skull-e-bom-tabela-60-tabletes.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/thermo-flame-black-skull-e-bom.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/thermo-flame-black-skull-e-bom.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/thermo-flame-black-skull-e-bom.json",
+          "line": 86,
+          "column": 19,
+          "literal": "/images/reviews/black-skull/thermo-flame-black-skull-e-bom-tabela-60-tabletes.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/thermo-flame-black-skull-e-bom.md",
+          "line": 453,
+          "column": 39,
+          "literal": "/images/reviews/black-skull/thermo-flame-black-skull-e-bom-tabela-60-tabletes.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 387618,
+          "column": 21,
+          "literal": "/images/reviews/black-skull/thermo-flame-black-skull-e-bom-tabela-60-tabletes.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/006c9d7186226b7c3efbd36254e55bca03800467fb92652336939cae1da28595/thermo-flame-black-skull-e-bom-tabela-60-tabletes.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/006c9d7186226b7c3efbd36254e55bca03800467fb92652336939cae1da28595/thermo-flame-black-skull-e-bom-tabela-60-tabletes.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:34:36.828Z",
+      "verification_etag_or_digest": "006c9d7186226b7c3efbd36254e55bca03800467fb92652336939cae1da28595",
       "verification_status": "verified"
     },
     {
@@ -75976,6 +76786,128 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/dr-peanut/dr-peanut-ou-growth-capa.webp",
+      "local_url": "/images/reviews/dr-peanut/dr-peanut-ou-growth-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 165208,
+      "sha256": "f68f2540b8df21e00a823267bdaf4ccdf219e1eb148b73c835caac3dba8609d7",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "dr-peanut-ou-growth-capa.webp",
+      "storage_filename": "dr-peanut-ou-growth-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/dr-peanut-ou-growth.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/dr-peanut-ou-growth.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/dr-peanut-ou-growth.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/dr-peanut/dr-peanut-ou-growth-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/dr-peanut-ou-growth.md",
+          "line": 472,
+          "column": 48,
+          "literal": "/images/reviews/dr-peanut/dr-peanut-ou-growth-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/dr-peanut-ou-growth.md",
+          "line": 519,
+          "column": 39,
+          "literal": "/images/reviews/dr-peanut/dr-peanut-ou-growth-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386786,
+          "column": 15,
+          "literal": "/images/reviews/dr-peanut/dr-peanut-ou-growth-capa.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/f68f2540b8df21e00a823267bdaf4ccdf219e1eb148b73c835caac3dba8609d7/dr-peanut-ou-growth-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/f68f2540b8df21e00a823267bdaf4ccdf219e1eb148b73c835caac3dba8609d7/dr-peanut-ou-growth-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:34:36.828Z",
+      "verification_etag_or_digest": "f68f2540b8df21e00a823267bdaf4ccdf219e1eb148b73c835caac3dba8609d7",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/dr-peanut/dr-peanut-ou-growth-pote-avela-250g.webp",
+      "local_url": "/images/reviews/dr-peanut/dr-peanut-ou-growth-pote-avela-250g.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 109780,
+      "sha256": "facb55f8e0af46bd411fa10a6185edf77d5dd8e15b6d3c129cec6044307fdba6",
+      "width": 489,
+      "height": 773,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "dr-peanut-ou-growth-pote-avela-250g.webp",
+      "storage_filename": "dr-peanut-ou-growth-pote-avela-250g.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/dr-peanut-ou-growth.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/dr-peanut-ou-growth.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/dr-peanut-ou-growth.json",
+          "line": 228,
+          "column": 17,
+          "literal": "/images/reviews/dr-peanut/dr-peanut-ou-growth-pote-avela-250g.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/dr-peanut-ou-growth.md",
+          "line": 473,
+          "column": 29,
+          "literal": "/images/reviews/dr-peanut/dr-peanut-ou-growth-pote-avela-250g.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/dr-peanut-ou-growth.md",
+          "line": 519,
+          "column": 152,
+          "literal": "/images/reviews/dr-peanut/dr-peanut-ou-growth-pote-avela-250g.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386991,
+          "column": 19,
+          "literal": "/images/reviews/dr-peanut/dr-peanut-ou-growth-pote-avela-250g.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/facb55f8e0af46bd411fa10a6185edf77d5dd8e15b6d3c129cec6044307fdba6/dr-peanut-ou-growth-pote-avela-250g.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/facb55f8e0af46bd411fa10a6185edf77d5dd8e15b6d3c129cec6044307fdba6/dr-peanut-ou-growth-pote-avela-250g.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:34:36.828Z",
+      "verification_etag_or_digest": "facb55f8e0af46bd411fa10a6185edf77d5dd8e15b6d3c129cec6044307fdba6",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/dr-peanut/dr-peanut-ou-la-ganexa-capa-buenissimo.webp",
       "local_url": "/images/reviews/dr-peanut/dr-peanut-ou-la-ganexa-capa-buenissimo.webp",
       "media_kind": "image",
@@ -76487,6 +77419,128 @@
       "uploaded_at": null,
       "verified_at": "2026-10-25T20:41:44.781Z",
       "verification_etag_or_digest": "c2d15a3b85b5989e53b071f6cb6b17954b83976bea50b1625ff2fb1049b70d9c",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/dr-peanut/dr-peanut-ou-power-one-capa.webp",
+      "local_url": "/images/reviews/dr-peanut/dr-peanut-ou-power-one-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 152470,
+      "sha256": "62940011bcf50b253d67e1a3611bfab006e83f3bb72ce9e11cafad67551db013",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "dr-peanut-ou-power-one-capa.webp",
+      "storage_filename": "dr-peanut-ou-power-one-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/dr-peanut-ou-power-one.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/dr-peanut-ou-power-one.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/dr-peanut-ou-power-one.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/dr-peanut/dr-peanut-ou-power-one-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/dr-peanut-ou-power-one.md",
+          "line": 442,
+          "column": 51,
+          "literal": "/images/reviews/dr-peanut/dr-peanut-ou-power-one-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/dr-peanut-ou-power-one.md",
+          "line": 492,
+          "column": 39,
+          "literal": "/images/reviews/dr-peanut/dr-peanut-ou-power-one-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386573,
+          "column": 15,
+          "literal": "/images/reviews/dr-peanut/dr-peanut-ou-power-one-capa.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/62940011bcf50b253d67e1a3611bfab006e83f3bb72ce9e11cafad67551db013/dr-peanut-ou-power-one-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/62940011bcf50b253d67e1a3611bfab006e83f3bb72ce9e11cafad67551db013/dr-peanut-ou-power-one-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:34:36.828Z",
+      "verification_etag_or_digest": "62940011bcf50b253d67e1a3611bfab006e83f3bb72ce9e11cafad67551db013",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/dr-peanut/dr-peanut-ou-power-one-sabores.webp",
+      "local_url": "/images/reviews/dr-peanut/dr-peanut-ou-power-one-sabores.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 305138,
+      "sha256": "17b38ca6cc2f0698f64df049297c3ce6533cc4769a8ed54b071d30bb15acc946",
+      "width": 1579,
+      "height": 729,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "dr-peanut-ou-power-one-sabores.webp",
+      "storage_filename": "dr-peanut-ou-power-one-sabores.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/dr-peanut-ou-power-one.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/dr-peanut-ou-power-one.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/dr-peanut-ou-power-one.json",
+          "line": 43,
+          "column": 17,
+          "literal": "/images/reviews/dr-peanut/dr-peanut-ou-power-one-sabores.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/dr-peanut-ou-power-one.md",
+          "line": 443,
+          "column": 40,
+          "literal": "/images/reviews/dr-peanut/dr-peanut-ou-power-one-sabores.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/dr-peanut-ou-power-one.md",
+          "line": 492,
+          "column": 155,
+          "literal": "/images/reviews/dr-peanut/dr-peanut-ou-power-one-sabores.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 386593,
+          "column": 19,
+          "literal": "/images/reviews/dr-peanut/dr-peanut-ou-power-one-sabores.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/17b38ca6cc2f0698f64df049297c3ce6533cc4769a8ed54b071d30bb15acc946/dr-peanut-ou-power-one-sabores.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/17b38ca6cc2f0698f64df049297c3ce6533cc4769a8ed54b071d30bb15acc946/dr-peanut-ou-power-one-sabores.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:34:36.828Z",
+      "verification_etag_or_digest": "17b38ca6cc2f0698f64df049297c3ce6533cc4769a8ed54b071d30bb15acc946",
       "verification_status": "verified"
     },
     {
@@ -146356,6 +147410,276 @@
       "staged": true
     },
     {
+      "source_path": "public/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-41g-barra.webp",
+      "local_url": "/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-41g-barra.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 114636,
+      "sha256": "1dcec636ca1539cdf8d3210a4ca0ed175e9d057cd240c4c1d341256de2b058e4",
+      "width": 1335,
+      "height": 485,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "barra-de-proteina-max-titanium-power-protein-bar-41g-barra.webp",
+      "storage_filename": "barra-de-proteina-max-titanium-power-protein-bar-41g-barra.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/barra-de-proteina-max-titanium-power-protein-bar.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/barra-de-proteina-max-titanium-power-protein-bar.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/barra-de-proteina-max-titanium-power-protein-bar.json",
+          "line": 101,
+          "column": 19,
+          "literal": "/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-41g-barra.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/barra-de-proteina-max-titanium-power-protein-bar.md",
+          "line": 629,
+          "column": 39,
+          "literal": "/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-41g-barra.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 388287,
+          "column": 21,
+          "literal": "/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-41g-barra.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/1dcec636ca1539cdf8d3210a4ca0ed175e9d057cd240c4c1d341256de2b058e4/barra-de-proteina-max-titanium-power-protein-bar-41g-barra.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/1dcec636ca1539cdf8d3210a4ca0ed175e9d057cd240c4c1d341256de2b058e4/barra-de-proteina-max-titanium-power-protein-bar-41g-barra.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:34:36.829Z",
+      "verification_etag_or_digest": "1dcec636ca1539cdf8d3210a4ca0ed175e9d057cd240c4c1d341256de2b058e4",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-41g-tabela-bom-bom.webp",
+      "local_url": "/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-41g-tabela-bom-bom.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 66454,
+      "sha256": "b3d1c4c2002aa5f8fe65ce2fd159e138df05ebce48f1e2a70db780e569d210c3",
+      "width": 1045,
+      "height": 465,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "barra-de-proteina-max-titanium-power-protein-bar-41g-tabela-bom-bom.webp",
+      "storage_filename": "barra-de-proteina-max-titanium-power-protein-bar-41g-tabela-bom-bom.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/barra-de-proteina-max-titanium-power-protein-bar.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/barra-de-proteina-max-titanium-power-protein-bar.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/barra-de-proteina-max-titanium-power-protein-bar.json",
+          "line": 109,
+          "column": 19,
+          "literal": "/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-41g-tabela-bom-bom.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/barra-de-proteina-max-titanium-power-protein-bar.md",
+          "line": 633,
+          "column": 39,
+          "literal": "/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-41g-tabela-bom-bom.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 388295,
+          "column": 21,
+          "literal": "/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-41g-tabela-bom-bom.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/b3d1c4c2002aa5f8fe65ce2fd159e138df05ebce48f1e2a70db780e569d210c3/barra-de-proteina-max-titanium-power-protein-bar-41g-tabela-bom-bom.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/b3d1c4c2002aa5f8fe65ce2fd159e138df05ebce48f1e2a70db780e569d210c3/barra-de-proteina-max-titanium-power-protein-bar-41g-tabela-bom-bom.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:34:36.829Z",
+      "verification_etag_or_digest": "b3d1c4c2002aa5f8fe65ce2fd159e138df05ebce48f1e2a70db780e569d210c3",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-90g-unidade.webp",
+      "local_url": "/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-90g-unidade.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 52236,
+      "sha256": "107bdbf1738054906c4f149dbff3b03fd29c33a88f461648fe1eb3e60c35af49",
+      "width": 826,
+      "height": 311,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "barra-de-proteina-max-titanium-power-protein-bar-90g-unidade.webp",
+      "storage_filename": "barra-de-proteina-max-titanium-power-protein-bar-90g-unidade.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/barra-de-proteina-max-titanium-power-protein-bar.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/barra-de-proteina-max-titanium-power-protein-bar.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/barra-de-proteina-max-titanium-power-protein-bar.json",
+          "line": 154,
+          "column": 19,
+          "literal": "/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-90g-unidade.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/barra-de-proteina-max-titanium-power-protein-bar.md",
+          "line": 637,
+          "column": 39,
+          "literal": "/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-90g-unidade.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 388403,
+          "column": 21,
+          "literal": "/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-90g-unidade.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/107bdbf1738054906c4f149dbff3b03fd29c33a88f461648fe1eb3e60c35af49/barra-de-proteina-max-titanium-power-protein-bar-90g-unidade.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/107bdbf1738054906c4f149dbff3b03fd29c33a88f461648fe1eb3e60c35af49/barra-de-proteina-max-titanium-power-protein-bar-90g-unidade.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:34:36.829Z",
+      "verification_etag_or_digest": "107bdbf1738054906c4f149dbff3b03fd29c33a88f461648fe1eb3e60c35af49",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-capa.webp",
+      "local_url": "/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 153438,
+      "sha256": "aae24c265315a6f3edf2d125a99cc65f70f4984826665f39b19b5e179a879424",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "barra-de-proteina-max-titanium-power-protein-bar-capa.webp",
+      "storage_filename": "barra-de-proteina-max-titanium-power-protein-bar-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/barra-de-proteina-max-titanium-power-protein-bar.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/barra-de-proteina-max-titanium-power-protein-bar.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/barra-de-proteina-max-titanium-power-protein-bar.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/barra-de-proteina-max-titanium-power-protein-bar.md",
+          "line": 626,
+          "column": 14,
+          "literal": "/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 388119,
+          "column": 15,
+          "literal": "/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-capa.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/aae24c265315a6f3edf2d125a99cc65f70f4984826665f39b19b5e179a879424/barra-de-proteina-max-titanium-power-protein-bar-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/aae24c265315a6f3edf2d125a99cc65f70f4984826665f39b19b5e179a879424/barra-de-proteina-max-titanium-power-protein-bar-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:34:36.829Z",
+      "verification_etag_or_digest": "aae24c265315a6f3edf2d125a99cc65f70f4984826665f39b19b5e179a879424",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-crisp-44g.webp",
+      "local_url": "/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-crisp-44g.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 293438,
+      "sha256": "440194174428b1b6af35208a7be2ba10a8e5f1251ed9d4e297e6a6ed01efd97a",
+      "width": 1389,
+      "height": 1276,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "barra-de-proteina-max-titanium-power-protein-bar-crisp-44g.webp",
+      "storage_filename": "barra-de-proteina-max-titanium-power-protein-bar-crisp-44g.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/barra-de-proteina-max-titanium-power-protein-bar.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/barra-de-proteina-max-titanium-power-protein-bar.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/barra-de-proteina-max-titanium-power-protein-bar.json",
+          "line": 197,
+          "column": 19,
+          "literal": "/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-crisp-44g.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/barra-de-proteina-max-titanium-power-protein-bar.md",
+          "line": 641,
+          "column": 41,
+          "literal": "/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-crisp-44g.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 388488,
+          "column": 21,
+          "literal": "/images/reviews/max-titanium/barra-de-proteina-max-titanium-power-protein-bar-crisp-44g.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/440194174428b1b6af35208a7be2ba10a8e5f1251ed9d4e297e6a6ed01efd97a/barra-de-proteina-max-titanium-power-protein-bar-crisp-44g.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/440194174428b1b6af35208a7be2ba10a8e5f1251ed9d4e297e6a6ed01efd97a/barra-de-proteina-max-titanium-power-protein-bar-crisp-44g.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:34:36.829Z",
+      "verification_etag_or_digest": "440194174428b1b6af35208a7be2ba10a8e5f1251ed9d4e297e6a6ed01efd97a",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/max-titanium/bcaa-max-titanium-qual-escolher-411.webp",
       "local_url": "/images/reviews/max-titanium/bcaa-max-titanium-qual-escolher-411.webp",
       "media_kind": "image",
@@ -147596,6 +148920,276 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-capa.webp",
+      "local_url": "/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 178256,
+      "sha256": "106a059b218071a58a745b630081ce8008057c32aee6a7fa205546441a821c34",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "horus-elite-max-titanium-e-bom-capa.webp",
+      "storage_filename": "horus-elite-max-titanium-e-bom-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/horus-elite-max-titanium-e-bom.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/horus-elite-max-titanium-e-bom.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/horus-elite-max-titanium-e-bom.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/horus-elite-max-titanium-e-bom.md",
+          "line": 561,
+          "column": 14,
+          "literal": "/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 388668,
+          "column": 15,
+          "literal": "/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-capa.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/106a059b218071a58a745b630081ce8008057c32aee6a7fa205546441a821c34/horus-elite-max-titanium-e-bom-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/106a059b218071a58a745b630081ce8008057c32aee6a7fa205546441a821c34/horus-elite-max-titanium-e-bom-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:34:36.829Z",
+      "verification_etag_or_digest": "106a059b218071a58a745b630081ce8008057c32aee6a7fa205546441a821c34",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-horus-300g-amora.webp",
+      "local_url": "/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-horus-300g-amora.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 108548,
+      "sha256": "e7521585127667269399cb44a64a0f1380591f9b1dc1d6141c6c1efbcfa3c54d",
+      "width": 1245,
+      "height": 1417,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "horus-elite-max-titanium-e-bom-horus-300g-amora.webp",
+      "storage_filename": "horus-elite-max-titanium-e-bom-horus-300g-amora.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/horus-elite-max-titanium-e-bom.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/horus-elite-max-titanium-e-bom.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/horus-elite-max-titanium-e-bom.json",
+          "line": 125,
+          "column": 19,
+          "literal": "/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-horus-300g-amora.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/horus-elite-max-titanium-e-bom.md",
+          "line": 568,
+          "column": 27,
+          "literal": "/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-horus-300g-amora.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 388853,
+          "column": 21,
+          "literal": "/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-horus-300g-amora.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/e7521585127667269399cb44a64a0f1380591f9b1dc1d6141c6c1efbcfa3c54d/horus-elite-max-titanium-e-bom-horus-300g-amora.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/e7521585127667269399cb44a64a0f1380591f9b1dc1d6141c6c1efbcfa3c54d/horus-elite-max-titanium-e-bom-horus-300g-amora.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:34:36.829Z",
+      "verification_etag_or_digest": "e7521585127667269399cb44a64a0f1380591f9b1dc1d6141c6c1efbcfa3c54d",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-shook-300g-uva.webp",
+      "local_url": "/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-shook-300g-uva.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 102696,
+      "sha256": "9ff47ce8ecfcb1496264513bb341f6248665183b37172d60ab0b5b575ac03416",
+      "width": 1244,
+      "height": 1294,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "horus-elite-max-titanium-e-bom-shook-300g-uva.webp",
+      "storage_filename": "horus-elite-max-titanium-e-bom-shook-300g-uva.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/horus-elite-max-titanium-e-bom.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/horus-elite-max-titanium-e-bom.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/horus-elite-max-titanium-e-bom.json",
+          "line": 133,
+          "column": 19,
+          "literal": "/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-shook-300g-uva.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/horus-elite-max-titanium-e-bom.md",
+          "line": 572,
+          "column": 27,
+          "literal": "/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-shook-300g-uva.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 388861,
+          "column": 21,
+          "literal": "/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-shook-300g-uva.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/9ff47ce8ecfcb1496264513bb341f6248665183b37172d60ab0b5b575ac03416/horus-elite-max-titanium-e-bom-shook-300g-uva.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/9ff47ce8ecfcb1496264513bb341f6248665183b37172d60ab0b5b575ac03416/horus-elite-max-titanium-e-bom-shook-300g-uva.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:34:36.829Z",
+      "verification_etag_or_digest": "9ff47ce8ecfcb1496264513bb341f6248665183b37172d60ab0b5b575ac03416",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-tabela-red-explosion.webp",
+      "local_url": "/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-tabela-red-explosion.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 167484,
+      "sha256": "cd3653b3ebe7be0633a0a0f0999791e7e0f7d3768356a17837df5504fb063041",
+      "width": 1027,
+      "height": 1387,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "horus-elite-max-titanium-e-bom-tabela-red-explosion.webp",
+      "storage_filename": "horus-elite-max-titanium-e-bom-tabela-red-explosion.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/horus-elite-max-titanium-e-bom.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/horus-elite-max-titanium-e-bom.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/horus-elite-max-titanium-e-bom.json",
+          "line": 82,
+          "column": 19,
+          "literal": "/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-tabela-red-explosion.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/horus-elite-max-titanium-e-bom.md",
+          "line": 564,
+          "column": 33,
+          "literal": "/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-tabela-red-explosion.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 388782,
+          "column": 21,
+          "literal": "/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-tabela-red-explosion.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/cd3653b3ebe7be0633a0a0f0999791e7e0f7d3768356a17837df5504fb063041/horus-elite-max-titanium-e-bom-tabela-red-explosion.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/cd3653b3ebe7be0633a0a0f0999791e7e0f7d3768356a17837df5504fb063041/horus-elite-max-titanium-e-bom-tabela-red-explosion.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:34:36.829Z",
+      "verification_etag_or_digest": "cd3653b3ebe7be0633a0a0f0999791e7e0f7d3768356a17837df5504fb063041",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-tdz-force-300g.webp",
+      "local_url": "/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-tdz-force-300g.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 507784,
+      "sha256": "ee997afa461b7a6e8bcbaee505161a208cb754dda2a5ee0a034dd60a18ca4328",
+      "width": 1242,
+      "height": 1414,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "horus-elite-max-titanium-e-bom-tdz-force-300g.webp",
+      "storage_filename": "horus-elite-max-titanium-e-bom-tdz-force-300g.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/horus-elite-max-titanium-e-bom.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/horus-elite-max-titanium-e-bom.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/horus-elite-max-titanium-e-bom.json",
+          "line": 141,
+          "column": 19,
+          "literal": "/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-tdz-force-300g.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/horus-elite-max-titanium-e-bom.md",
+          "line": 576,
+          "column": 27,
+          "literal": "/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-tdz-force-300g.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 388869,
+          "column": 21,
+          "literal": "/images/reviews/max-titanium/horus-elite-max-titanium-e-bom-tdz-force-300g.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/ee997afa461b7a6e8bcbaee505161a208cb754dda2a5ee0a034dd60a18ca4328/horus-elite-max-titanium-e-bom-tdz-force-300g.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/ee997afa461b7a6e8bcbaee505161a208cb754dda2a5ee0a034dd60a18ca4328/horus-elite-max-titanium-e-bom-tdz-force-300g.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:34:36.829Z",
+      "verification_etag_or_digest": "ee997afa461b7a6e8bcbaee505161a208cb754dda2a5ee0a034dd60a18ca4328",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/max-titanium/kit-max-titanium-quando-compensa-capa-v2.webp",
       "local_url": "/images/reviews/max-titanium/kit-max-titanium-quando-compensa-capa-v2.webp",
       "media_kind": "image",
@@ -148240,6 +149834,222 @@
       "uploaded_at": null,
       "verified_at": "2026-11-11T17:10:05.129Z",
       "verification_etag_or_digest": "1661e70a17ad3817bae8a04e970dee8d930f2711a6697fa8b1b3adc70f266c7a",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/max-titanium/max-titanium-ou-dark-lab-capa.webp",
+      "local_url": "/images/reviews/max-titanium/max-titanium-ou-dark-lab-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 77768,
+      "sha256": "13805c80b5e6d74b673892da4796e001c043fabf92f1854074933a3020c9c6fb",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "max-titanium-ou-dark-lab-capa.webp",
+      "storage_filename": "max-titanium-ou-dark-lab-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/max-titanium-ou-dark-lab.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/max-titanium-ou-dark-lab.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/max-titanium-ou-dark-lab.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/max-titanium/max-titanium-ou-dark-lab-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/max-titanium-ou-dark-lab.md",
+          "line": 519,
+          "column": 14,
+          "literal": "/images/reviews/max-titanium/max-titanium-ou-dark-lab-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 389009,
+          "column": 15,
+          "literal": "/images/reviews/max-titanium/max-titanium-ou-dark-lab-capa.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/13805c80b5e6d74b673892da4796e001c043fabf92f1854074933a3020c9c6fb/max-titanium-ou-dark-lab-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/13805c80b5e6d74b673892da4796e001c043fabf92f1854074933a3020c9c6fb/max-titanium-ou-dark-lab-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:34:36.829Z",
+      "verification_etag_or_digest": "13805c80b5e6d74b673892da4796e001c043fabf92f1854074933a3020c9c6fb",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/max-titanium/max-titanium-ou-dark-lab-creapure-250g.webp",
+      "local_url": "/images/reviews/max-titanium/max-titanium-ou-dark-lab-creapure-250g.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 76404,
+      "sha256": "105cb9a7d876644834d71c1fe4e529f8a9fbc5b905d6d3daabe337b372884713",
+      "width": 1237,
+      "height": 1410,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "max-titanium-ou-dark-lab-creapure-250g.webp",
+      "storage_filename": "max-titanium-ou-dark-lab-creapure-250g.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/max-titanium-ou-dark-lab.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/max-titanium-ou-dark-lab.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/max-titanium-ou-dark-lab.json",
+          "line": 119,
+          "column": 19,
+          "literal": "/images/reviews/max-titanium/max-titanium-ou-dark-lab-creapure-250g.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/max-titanium-ou-dark-lab.md",
+          "line": 530,
+          "column": 25,
+          "literal": "/images/reviews/max-titanium/max-titanium-ou-dark-lab-creapure-250g.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 389157,
+          "column": 21,
+          "literal": "/images/reviews/max-titanium/max-titanium-ou-dark-lab-creapure-250g.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/105cb9a7d876644834d71c1fe4e529f8a9fbc5b905d6d3daabe337b372884713/max-titanium-ou-dark-lab-creapure-250g.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/105cb9a7d876644834d71c1fe4e529f8a9fbc5b905d6d3daabe337b372884713/max-titanium-ou-dark-lab-creapure-250g.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:34:36.829Z",
+      "verification_etag_or_digest": "105cb9a7d876644834d71c1fe4e529f8a9fbc5b905d6d3daabe337b372884713",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/max-titanium/max-titanium-ou-dark-lab-creatina-tabela-300g.webp",
+      "local_url": "/images/reviews/max-titanium/max-titanium-ou-dark-lab-creatina-tabela-300g.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 95292,
+      "sha256": "6a23ca8644ddab4afe0e96e32db30df4b8bdc28eb931147f44b8165e467aad9d",
+      "width": 1037,
+      "height": 654,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "max-titanium-ou-dark-lab-creatina-tabela-300g.webp",
+      "storage_filename": "max-titanium-ou-dark-lab-creatina-tabela-300g.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/max-titanium-ou-dark-lab.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/max-titanium-ou-dark-lab.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/max-titanium-ou-dark-lab.json",
+          "line": 102,
+          "column": 19,
+          "literal": "/images/reviews/max-titanium/max-titanium-ou-dark-lab-creatina-tabela-300g.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/max-titanium-ou-dark-lab.md",
+          "line": 526,
+          "column": 25,
+          "literal": "/images/reviews/max-titanium/max-titanium-ou-dark-lab-creatina-tabela-300g.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 389140,
+          "column": 21,
+          "literal": "/images/reviews/max-titanium/max-titanium-ou-dark-lab-creatina-tabela-300g.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/6a23ca8644ddab4afe0e96e32db30df4b8bdc28eb931147f44b8165e467aad9d/max-titanium-ou-dark-lab-creatina-tabela-300g.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/6a23ca8644ddab4afe0e96e32db30df4b8bdc28eb931147f44b8165e467aad9d/max-titanium-ou-dark-lab-creatina-tabela-300g.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:34:36.829Z",
+      "verification_etag_or_digest": "6a23ca8644ddab4afe0e96e32db30df4b8bdc28eb931147f44b8165e467aad9d",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/max-titanium/max-titanium-ou-dark-lab-whey-tabela-baunilha.webp",
+      "local_url": "/images/reviews/max-titanium/max-titanium-ou-dark-lab-whey-tabela-baunilha.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 126186,
+      "sha256": "3d3b1af70ea641e0de378341f9376260ade6c871b596bc252e74271c049d3eb8",
+      "width": 882,
+      "height": 1269,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "max-titanium-ou-dark-lab-whey-tabela-baunilha.webp",
+      "storage_filename": "max-titanium-ou-dark-lab-whey-tabela-baunilha.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/max-titanium-ou-dark-lab.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/max-titanium-ou-dark-lab.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/max-titanium-ou-dark-lab.json",
+          "line": 64,
+          "column": 19,
+          "literal": "/images/reviews/max-titanium/max-titanium-ou-dark-lab-whey-tabela-baunilha.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/max-titanium-ou-dark-lab.md",
+          "line": 522,
+          "column": 30,
+          "literal": "/images/reviews/max-titanium/max-titanium-ou-dark-lab-whey-tabela-baunilha.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 389078,
+          "column": 21,
+          "literal": "/images/reviews/max-titanium/max-titanium-ou-dark-lab-whey-tabela-baunilha.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/3d3b1af70ea641e0de378341f9376260ade6c871b596bc252e74271c049d3eb8/max-titanium-ou-dark-lab-whey-tabela-baunilha.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/3d3b1af70ea641e0de378341f9376260ade6c871b596bc252e74271c049d3eb8/max-titanium-ou-dark-lab-whey-tabela-baunilha.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-02T00:34:36.829Z",
+      "verification_etag_or_digest": "3d3b1af70ea641e0de378341f9376260ade6c871b596bc252e74271c049d3eb8",
       "verification_status": "verified"
     },
     {
