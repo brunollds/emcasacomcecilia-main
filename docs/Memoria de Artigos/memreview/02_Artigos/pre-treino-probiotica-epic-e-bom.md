@@ -9,9 +9,9 @@ category: "guias-praticos-utilidade"
 reviewKind: "guia"
 type: "Guia de Produto"
 anexo_tipo: "Anexo-Suplementos-Alimentos"
-status: "briefing"
-responsavel: "Claude"
-proxima_acao: "decisao-do-bruno"
+status: "pronto-para-deploy"
+responsavel: "Gemini"
+proxima_acao: "abrir-pr-e-merge"
 bloqueado_por: ""
 score_autoridade: 70
 score_conversao: 60
@@ -216,3 +216,21 @@ Abreviações de fonte: R-L = rótulo do Limão (leitura do reforço de 01/12); 
 - **Beta-alanina pura (alternativa):** sem leitura do rótulo da 100% Pure Beta Alanina 150 g nesta rodada; o que entra é a ficha da vitrine e o preço no cartão (pergunta 3).
 - **Sabor "Frutas Vermelhas" e "Guaraná com Laranja" sem controle de estoque na API:** a quantidade `99999` é só o cadastro, não estoque. Não citar número.
 - **Concorrentes:** nenhum concorrente entra no texto (sem link, cupom, reputação ou foto).
+
+---
+
+## Decisões do Bruno e Leitura Integral dos 6 Sabores (`01/12/2026`)
+- GO de pauta em 30/11 e handoff para redação em 01/12 (`PRO10EMCASACOMCECILIA`, `"até 10% OFF"` em todas as formas de pagamento; apenas valores em reais do carrinho, `R$ 87,11` / `R$ 1,45` por dose de `5 g`).
+- `M5` mantido fora do título, da recomendação e do corpo; sem alegações `"energia, foco e resistência"`; sem versão descafeinada nem sachê (`100% Pure Beta Alanina 150 g` citada só como alternativa sem cafeína pela ficha/tabela oficial).
+- Rótulos e tabelas em imagem de **todos os 6 sabores disponíveis** (`Limão`, `Melancia`, `Brazilian Fruits`, `Guaraná com Laranja`, `Tipo Energético`, `Frutas Vermelhas`) lidos em `01/12/2026` (`[[probiotica-pb1-pb2-leituras-0112]]`): `Tipo Energético` e `Limão` levam amarelo tartrazina (`INS 102`); `Melancia` leva vermelho 40; `Brazilian Fruits` e `Frutas Vermelhas` levam amaranto e azul brilhante FCF; `Guaraná com Laranja` leva caramelo IV. Todos levam sucralose; `Guaraná com Laranja` e `Frutas Vermelhas` não trazem isomaltulose.
+
+---
+
+## Capa e Imagens (Job 6 — aprovado pelo Bruno e verificado no CDN em 01/12/2026)
+
+| Papel | Caminho local (`public/`) | Dimensões (`aspectRatio`) | `alt` / `caption` | Origem |
+|---|---|---|---|---|
+| **Capa (Hero)** | `/images/reviews/probiotica/pre-treino-probiotica-epic-e-bom-capa.webp` | `1600×900` (`1.778`, `imageFit: "contain"`) | Potes de 300 g do pré-treino Epic da Probiótica nos sabores Melancia e Tipo Energético. A capa mostra o logo Probiótica e o cupom PRO10EMCASACOMCECILIA até 10% OFF. | Montagem `covers/render.mjs` sobre fotos oficiais `ids/160800` e `ids/158116` + `probiotica.png` (`01/12/2026`) |
+| **Corpo 1 (`Epic 300 g`)** | `/images/reviews/probiotica/probiotica-pre-treino-epic-300g-limao.webp` | `1000×1054` (`0.949`) | **Alt:** Pote azul de 300 g do pré-treino Epic Probiótica sabor Limão, de frente. **Legenda:** Pré-Treino Epic 300 g no sabor Limão. Foto: Probiótica. | PDP oficial (`ids/160992`, recorte justo, `href` com UTM) |
+| **Corpo 2 (`Tabela`)** | `/images/reviews/probiotica/probiotica-epic-300g-tabela-limao.webp` | `1018×822` (`1.238`) | **Alt:** Tabela nutricional oficial do pré-treino Epic 300 g sabor Limão mostrando 60 porções de 5 g, 2.000 mg de beta-alanina, 200 mg de cafeína e 1.200 mg de taurina. **Legenda:** Tabela nutricional oficial do Epic 300 g no sabor Limão. Imagem: Probiótica. | Tabela oficial VTEX (`ids/161428`, recorte justo) |
+| **Corpo 3 (`Beta Alanina`)** | `/images/reviews/probiotica/probiotica-100-pure-beta-alanina-150g.webp` | `801×859` (`0.932`) | **Alt:** Pote azul de 150 g do suplemento 100% Pure Beta Alanina da Probiótica, sem cafeína. **Legenda:** 100% Pure Beta Alanina 150 g, suplemento isolado sem cafeína vendido pela marca. Foto: Probiótica. | PDP oficial (`ids/158935`, recorte justo, `href` com UTM) |
