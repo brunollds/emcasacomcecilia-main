@@ -18,18 +18,19 @@ import { getShareCopy } from '@/components/shared/shareCopy';
 import { getStylingCopy } from '@/components/review/stylingCopy';
 import { getCouponBySlug } from '@/lib/couponsData';
 import { getCouponStorePath, getLocalizedCoupon, isTranslatedLocale } from '@/lib/couponTranslations';
-import { LOCALE_KEYS, type Locale } from '@/lib/i18n/locales';
+import { LOCALES, LOCALE_KEYS, type Locale } from '@/lib/i18n/locales';
 import { getReviewDocumentTitle } from '@/lib/reviewDocumentTitle';
 import { getCouponBrandFromHref, getInternalHref, isCouponPageLink } from '@/lib/internalLinks';
 import { getFaqItems, isFaqHeading, parseFaqBullet } from '@/lib/faq';
 import { resolveRelatedArticleLinks } from '@/lib/review-template-props';
 import { getSingleStoreSlug, type ReviewAffiliate } from '@/lib/reviewStores';
 
-// O sufixo da marca no <title> do artigo: só em título curto e só nos idiomas de alfabeto latino.
+// O sufixo da marca no <title> do artigo: só em título curto e só nos idiomas de alfabeto latino, pela
+// `script` de LOCALES. O português e o coreano ficam escritos aqui para a regra não depender só do dado.
 const SHORT_TITLE = 'Título curto de quarenta e dois caracteres';
 assert.equal(SHORT_TITLE.length, 42);
 for (const locale of LOCALE_KEYS) {
-  const latin = ['pt', 'en', 'es', 'fr', 'de', 'it'].includes(locale);
+  const latin = LOCALES[locale].script === 'latin';
   assert.equal(
     getReviewDocumentTitle(SHORT_TITLE, locale),
     latin ? `${SHORT_TITLE} - Em Casa com Cecília` : SHORT_TITLE,
@@ -37,6 +38,8 @@ for (const locale of LOCALE_KEYS) {
   );
   assert.equal(getReviewDocumentTitle(`${SHORT_TITLE}!`, locale), `${SHORT_TITLE}!`, `${locale}: título de 43 sem sufixo`);
 }
+assert.equal(LOCALES.pt.script, 'latin');
+assert.notEqual(LOCALES.ko.script, 'latin');
 
 interface ReviewSource {
   slug: string;
