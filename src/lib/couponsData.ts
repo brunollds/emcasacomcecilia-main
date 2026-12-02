@@ -1710,7 +1710,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'link principal, código de indicação e campanhas vigentes',
     longDescription:
       'O 4CW5Y é o código de indicação da Cecília: abre uma seleção da SHEIN com promoções e descontos. O botão abaixo já leva até ela; se preferir, copie o código e pesquise no app ou no site. Outras campanhas estão disponíveis abaixo.',
-    metaTitle: 'SHEIN: 4CW5Y na busca e cupom K49L457 (50% para novos)',
+    metaTitle: 'SHEIN: 4CW5Y na busca e campanha K49L457',
     metaDescription:
       'Indicação SHEIN 4CW5Y: use o link da Cecília ou pesquise 4CW5Y na busca para ver a seleção de ofertas. Campanha K49L457: cupom de 50% para novos.',
     eligibleCategories:
@@ -1973,7 +1973,7 @@ const STORE_COUPONS: Coupon[] = [
     shortDescription: 'até 80% OFF no plano mensal do Proton Mail, Pass e Drive e até 70% no VPN pelos links da Cecília',
     longDescription:
       'A Proton tem até 80% OFF pelos links da Cecília, e o desconto muda com o produto e o prazo: Mail, Pass e Drive chegam a 80% no plano mensal, o Proton VPN a 70% no de 2 anos e o Lumo a 23% no de 1 ano. É só tocar no botão do produto, escolher o plano e assinar, sem código para copiar. E, se não gostar, a Proton devolve o valor da assinatura se o reembolso for pedido em até 30 dias.',
-    metaTitle: 'Cupom Proton? Até 80% OFF em Mail e Drive, 70% em VPN',
+    metaTitle: 'Cupom Proton? Até 80% em Mail e Drive, até 70% em VPN',
     metaDescription:
       'Proton com até 80% OFF no mensal de Mail, Pass e Drive e até 70% no VPN pelos links da Cecília, sem código e com reembolso em até 30 dias.',
     eligibleCategories: 'Planos pagos do Proton VPN, Proton Mail, Proton Pass, Proton Drive e Lumo',
