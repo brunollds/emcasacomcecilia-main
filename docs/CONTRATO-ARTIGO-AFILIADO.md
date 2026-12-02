@@ -91,6 +91,24 @@ Um campo, sem tocar em slug nem em cabeçalho visível.
 Ver a regra de sequência no `HANDOFF-CUPONS-FASE-1A.md`: só recuar o artigo quando a página
 de cupom estiver a até ~3 posições dele.
 
+### Artigo de primeira compra (`cupom-<marca>-primeira-compra`)
+
+O `seoTitle` abre pelo código, que é o que a pessoa precisa ler no resultado mesmo sem clicar:
+`Use <CÓDIGO> na 1ª compra da <Marca>`. O percentual entra depois do código quando cabe
+(`Use CECILIA15: 10% OFF na 1ª compra da BOLD Snacks`), e o `Use ` sai quando o código é longo
+(`MAX10EMCASACOMCECILIA na 1ª compra da Max Titanium`).
+
+Duas medidas, as duas obrigatórias:
+
+- **43 caracteres ou mais.** Com 42 ou menos, o `ReviewPageContainer` anexa
+  ` - Em Casa com Cecília` ao `<title>`, e o título estoura a largura.
+- **Até ~600 px em Google Sans 22 px**, a largura do título no resultado do Google. Acima
+  disso o Bing corta e o Google troca o título pelo H1, e o código some do resultado. Na
+  prática, com código em maiúsculas, o teto fica em 50 caracteres.
+
+Só o `seoTitle` muda: `title` (H1), slug, datas e `metaDescription` ficam como estão. O guia
+de aplicação (`como-usar`) continua com "Como usar…", pela regra acima.
+
 ## 4. FAQ com a pergunta literal
 
 Incluir a pergunta como a pessoa — e a IA — formula: "Qual é o cupom da Damie?", "Qual o

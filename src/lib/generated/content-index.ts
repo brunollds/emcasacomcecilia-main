@@ -242942,7 +242942,7 @@ const reviewsChunk1: unknown[] = [
     "id": 912,
     "slug": "cupom-skelt-primeira-compra",
     "title": "Cupom Skelt primeira compra: SKEMCASACOMCECILIA dá até 10% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom Skelt primeira compra: SKEMCASACOMCECILIA, até 10%",
+    "seoTitle": "Use SKEMCASACOMCECILIA na 1ª compra da Skelt",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -243118,7 +243118,7 @@ const reviewsChunk1: unknown[] = [
     "id": 913,
     "slug": "cupom-probiotica-primeira-compra",
     "title": "Cupom Probiótica primeira compra: PRO10EMCASACOMCECILIA dá até 10% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom Probiótica 1ª compra: até 10% com PRO10EMCASACOMCECILIA",
+    "seoTitle": "PRO10EMCASACOMCECILIA na 1ª compra da Probiótica",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -243324,7 +243324,7 @@ const reviewsChunk1: unknown[] = [
     "id": 914,
     "slug": "cupom-insider-primeira-compra",
     "title": "Cupom Insider primeira compra: EMCASACOMCECILIA dá 15% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom Insider primeira compra: 15% OFF com EMCASACOMCECILIA",
+    "seoTitle": "Use EMCASACOMCECILIA na 1ª compra da Insider",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -243678,7 +243678,7 @@ const reviewsChunk1: unknown[] = [
     "id": 916,
     "slug": "cupom-mais-mu-primeira-compra",
     "title": "Cupom Mais Mu primeira compra: MMEMCASACOMCECILIA dá 10% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom Mais Mu primeira compra: 10% com MMEMCASACOMCECILIA",
+    "seoTitle": "Use MMEMCASACOMCECILIA na 1ª compra da Mais Mu",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -244596,7 +244596,7 @@ const reviewsChunk1: unknown[] = [
     "id": 921,
     "slug": "cupom-max-titanium-primeira-compra",
     "title": "Cupom Max Titanium primeira compra: MAX10EMCASACOMCECILIA dá até 10% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom Max Titanium 1ª compra: até 10% com MAX10EMCASACOMCECILIA",
+    "seoTitle": "MAX10EMCASACOMCECILIA na 1ª compra da Max Titanium",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -244775,7 +244775,7 @@ const reviewsChunk1: unknown[] = [
     "id": 922,
     "slug": "cupom-dr-peanut-primeira-compra",
     "title": "Cupom Dr. Peanut primeira compra: DREMCASACOMCECILIA dá 10% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom Dr. Peanut primeira compra: 10% com DREMCASACOMCECILIA",
+    "seoTitle": "Use DREMCASACOMCECILIA na 1ª compra da Dr. Peanut",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -245798,7 +245798,7 @@ const reviewsChunk1: unknown[] = [
     "id": 928,
     "slug": "cupom-simple-organic-primeira-compra",
     "title": "Cupom Simple Organic primeira compra: S-EMCASACOMCECILIA dá 5% OFF e vale nas compras seguintes",
-    "seoTitle": "Simple Organic primeira compra: 5% OFF com S-EMCASACOMCECILIA",
+    "seoTitle": "S-EMCASACOMCECILIA na 1ª compra da Simple Organic",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -246000,7 +246000,7 @@ const reviewsChunk1: unknown[] = [
     "id": 929,
     "slug": "cupom-clea-store-primeira-compra",
     "title": "Cupom Cléa Store primeira compra: CSEMCASACOMCECILIA dá 10% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom Cléa Store 1ª compra: 10% com CSEMCASACOMCECILIA",
+    "seoTitle": "Use CSEMCASACOMCECILIA na 1ª compra da Cléa Store",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -246770,7 +246770,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "cupom-prohall-primeira-compra",
     "locale": "pt",
     "title": "Cupom Prohall primeira compra: CECILIAMC dá até 10% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom Prohall primeira compra: até 10% OFF com CECILIAMC",
+    "seoTitle": "Use CECILIAMC: até 10% OFF na 1ª compra da Prohall",
     "type": "Guia & Cupons",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -259193,7 +259193,7 @@ const reviewsChunk1: unknown[] = [
     "coupon": "BAWEMCASACOMCECILIA",
     "affiliate": "baw",
     "title": "Cupom BAW primeira compra: BAWEMCASACOMCECILIA dá 10% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom BAW primeira compra: 10% OFF com BAWEMCASACOMCECILIA",
+    "seoTitle": "Use BAWEMCASACOMCECILIA na 1ª compra da BAW",
     "type": "Guia & Cupons",
     "description": "O código que vale no primeiro pedido na BAW Clothing e nos seguintes, a conta do nosso teste e o que conferir antes de comprar roupa pela primeira vez na loja.",
     "metaDescription": "BAWEMCASACOMCECILIA dá 10% OFF na primeira compra da BAW e nas seguintes, no site e no app. Soma com promoções e Pix; veja como aplicar.",
@@ -276298,7 +276298,7 @@ const reviewsChunk2: unknown[] = [
     "coupon": "CECILIALINHARES",
     "affiliate": "barbours",
     "title": "Cupom Barbour's primeira compra: CECILIALINHARES dá 10% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom Barbour's primeira compra: 10% com CECILIALINHARES",
+    "seoTitle": "Use CECILIALINHARES na 1ª compra da Barbour's",
     "type": "Guia & Cupons",
     "description": "Qual cupom usar no primeiro pedido da Barbour's Beauty, quanto ele tira em dois carrinhos testados, o que muda na segunda compra e o que checar de frete, prazo e devolução.",
     "metaDescription": "Na primeira compra da Barbour's Beauty, use CECILIALINHARES: 10% OFF no site oficial. O mesmo código vale para quem já comprou e soma com kit em promoção.",
@@ -278181,7 +278181,7 @@ const reviewsChunk2: unknown[] = [
     "coupon": "CECILIA15",
     "affiliate": "bold",
     "title": "Cupom BOLD Snacks primeira compra: CECILIA15 dá 10% OFF e vale nas compras seguintes",
-    "seoTitle": "Cupom BOLD Snacks primeira compra: 10% OFF com CECILIA15",
+    "seoTitle": "Use CECILIA15: 10% OFF na 1ª compra da BOLD Snacks",
     "type": "Guia & Cupons",
     "description": "O código que vale no primeiro pedido na BOLD Snacks e nos seguintes, a conta do nosso teste, onde digitar o código e o que conferir no total antes de pagar.",
     "metaDescription": "Na primeira compra da BOLD Snacks, use CECILIA15: 10% OFF no site oficial. Vale para quem já comprou e, no nosso teste, entrou sobre preço em promoção.",
@@ -286179,7 +286179,7 @@ const reviewsChunk2: unknown[] = [
     "coupon": "PNK-EMCASACOMCECILIA",
     "affiliate": "pinkcheeks",
     "title": "Cupom Pink Cheeks na primeira compra: 10% OFF com PNK-EMCASACOMCECILIA",
-    "seoTitle": "Cupom Pink Cheeks primeira compra: PNK-EMCASACOMCECILIA",
+    "seoTitle": "PNK-EMCASACOMCECILIA na 1ª compra da Pink Cheeks",
     "type": "Guia & Cupons",
     "description": "Saiba onde achar o cupom PNK-EMCASACOMCECILIA na primeira compra na Pink Cheeks, em qual campo aplicar os 10% e o que conferir sobre frete e devolução antes de pagar.",
     "metaDescription": "O PNK-EMCASACOMCECILIA dá 10% OFF na primeira compra da Pink Cheeks e também para quem já é cliente. Veja como aplicar e o que soma no carrinho.",
@@ -286279,7 +286279,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "19 de novembro de 2026",
     "publishedAtISO": "2026-11-19",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -286290,9 +286290,9 @@ const reviewsChunk2: unknown[] = [
     "affiliate": "gocase",
     "type": "Guia & Cupons",
     "title": "Cupom Gocase: como aplicar o CECILIAA no checkout e com o que ele soma",
-    "seoTitle": "Como usar o cupom CECILIAA na Gocase, 5% OFF",
-    "description": "Saiba onde digitar o CECILIAA na Gocase, veja os três carrinhos em que o cupom deu 5% e confira a exceção da oferta de capinhas e a regra do frete grátis.",
-    "metaDescription": "O cupom CECILIAA dá 5% OFF na Gocase, para cliente novo e antigo, e somou com os preços da Black Friday. Veja onde digitar e a conta dos testes.",
+    "seoTitle": "Como usar o cupom CECILIAA na Gocase, 12% OFF",
+    "description": "Saiba onde digitar o CECILIAA na Gocase, veja o carrinho em que o cupom deu 12% e confira o valor mínimo, a exceção da oferta de capinhas e a regra do frete grátis.",
+    "metaDescription": "O cupom CECILIAA dá 12% OFF na Gocase em compras a partir de R$ 99,90, para cliente novo e antigo. Veja onde digitar e a conta do nosso teste.",
     "image": "/images/reviews/gocase/cupom-gocase-como-usar-capa-v2.webp",
     "imageAlt": "Três copos térmicos Life da Gocase, em lavanda, branco e preto, sobre fundo azul em imagem oficial. A capa traz o logo Gocase e a chamada “Como usar o cupom”, com o cupom CECILIAA.",
     "cta": {
@@ -286315,7 +286315,7 @@ const reviewsChunk2: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "Você vai comprar no site oficial da Gocase e quer 5% a menos, mesmo em produto que já está em promoção.",
+        "Você vai comprar no site oficial da Gocase e quer 12% a menos, mesmo em produto que já está em promoção.",
         "Você é cliente novo ou antigo: o código vale para os dois."
       ],
       "skipIf": [
@@ -286327,7 +286327,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Use o [cupom Gocase](/cupons/gocase) CECILIAA, com dois A no fim, para ter 5% OFF no site oficial da Gocase, na primeira compra ou nas seguintes. No checkout, informe e-mail e CPF e cole o código em “Tem um cupom?”. Nos nossos testes, o desconto também entrou sobre os preços da Black Friday."
+          "Use o [cupom Gocase](/cupons/gocase) CECILIAA, com dois A no fim, para ter 12% OFF no site oficial da Gocase em compras a partir de R$ 99,90, na primeira compra ou nas seguintes. No checkout, informe e-mail e CPF e cole o código em “Tem um cupom?”. No nosso teste, o desconto também entrou sobre produtos em promoção."
         ]
       },
       {
@@ -286345,54 +286345,58 @@ const reviewsChunk2: unknown[] = [
           {
             "src": "/images/reviews/gocase/cupom-gocase-checkout-com-cupom.webp",
             "alt": "Resumo do checkout da Gocase com o cupom CECILIAA aplicado: desconto de R$ 18,99 sobre R$ 379,70 em produtos e total de R$ 360,71",
-            "caption": "O CECILIAA aplicado no resumo do checkout. A linha de desconto mostra quanto o cupom tirou do pedido.",
+            "caption": "O CECILIAA aplicado no resumo do checkout, num teste de novembro, quando o código dava 5%. A linha de desconto mostra quanto o cupom tirou do pedido.",
             "objectFit": "contain",
             "aspectRatio": 0.65
           }
         ]
       },
       {
-        "heading": "Quanto o CECILIAA descontou nos nossos carrinhos",
+        "heading": "Quanto o CECILIAA descontou no nosso carrinho",
         "paragraphs": [
-          "Testamos três carrinhos. O CECILIAA tirou 5% do valor dos produtos em todos eles."
+          "No teste mais recente, o CECILIAA tirou 12% do valor dos produtos, num carrinho com dois itens em promoção."
         ],
         "comparisonTable": {
-          "caption": "Carrinhos testados, com 5% sobre o total dos produtos",
+          "caption": "Carrinho testado, com 12% sobre o total dos produtos",
           "headers": [
-            "Carrinho",
-            "Produtos",
-            "Desconto (5%)",
-            "Produtos com o cupom"
+            "Item do carrinho",
+            "Valor"
           ],
           "rows": [
             [
-              "Quatro produtos com preço da GoBlack",
-              "R$ 789,60",
-              "− R$ 39,48",
-              "R$ 750,12"
+              "Copo Térmico Life de 880 ml, em promoção",
+              "R$ 99,90"
             ],
             [
-              "Dois [Copos Térmicos Moove](https://www.gocase.com.br/copo-termico-moove-clear/p/14346) a preço cheio e a [Tote Mini](https://www.gocase.com.br/tote-mini-clear/p/7894) em promoção",
-              "R$ 379,70",
-              "− R$ 18,99",
-              "R$ 360,71"
+              "Organizador Tote Bag, em promoção",
+              "R$ 39,90"
             ],
             [
-              "Pedido com frete grátis",
-              "R$ 319,70",
-              "− R$ 15,99",
-              "R$ 303,71"
+              "Base de Silicone Fit",
+              "R$ 29,90"
+            ],
+            [
+              "Total dos produtos",
+              "R$ 169,70"
+            ],
+            [
+              "Desconto (CECILIAA)",
+              "− R$ 20,36"
+            ],
+            [
+              "Produtos com o cupom",
+              "R$ 149,34"
             ]
           ]
         },
         "postParagraphs": [
-          "No seu pedido, vale o que aparece na linha Desconto (CECILIAA) do checkout."
+          "O cupom vale em compras a partir de R$ 99,90. Em novembro, com 5%, o desconto também entrou nos três carrinhos que testamos. No seu pedido, vale o que aparece na linha Desconto (CECILIAA) do checkout."
         ],
         "images": [
           {
             "src": "/images/reviews/gocase/gocase-copo-termico-moove.webp",
             "alt": "Copo Térmico Moove Clear da Gocase, em foto oficial da loja",
-            "caption": "Copo Térmico Moove, um dos itens do segundo carrinho. Foto da loja.",
+            "caption": "Copo Térmico Moove, um dos itens do carrinho de novembro que aparece no print. Foto da loja.",
             "href": "https://www.gocase.com.br/copo-termico-moove-clear/p/14346",
             "objectFit": "contain",
             "aspectRatio": 1
@@ -286400,11 +286404,11 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "O cupom soma com a Black Friday e com promoção?",
+        "heading": "O cupom soma com promoção e somou com a Black Friday?",
         "paragraphs": [
-          "Nos nossos testes, sim. No primeiro carrinho, todos os produtos eram da GoBlack, a campanha de Black Friday da loja, e os 5% saíram sobre o preço deles. No segundo, a Tote Mini estava em promoção, de R$ 219,90 por R$ 149,90, e também ganhou o desconto.",
+          "Nos nossos testes, sim. No carrinho mais recente, o Copo Térmico Life, de R$ 239,90 por R$ 99,90, e o Organizador Tote Bag, de R$ 79,90 por R$ 39,90, estavam em promoção e entraram no desconto. Em novembro, o código também entrou sobre os preços da GoBlack, a campanha de Black Friday da loja, e sobre a Tote Mini em promoção, de R$ 219,90 por R$ 149,90.",
           "O [regulamento do Compre 1 e Leve 2](https://gocase.goconnect360.com.br/hc/gocase/articles/1752173798-promocao-compre-1-e-leve-2-entenda-como-funciona) exclui o uso de cupons nessa oferta de capinhas. Na vitrine ela aparece como “Leve 2, Pague 1”.",
-          "Para quem nunca comprou na loja, veja o [cupom na primeira compra](/reviews/cupom-gocase-primeira-compra). Para a campanha, veja [Black Friday na Gocase](/reviews/black-friday-gocase)."
+          "Para quem nunca comprou na loja, veja o [cupom na primeira compra](/reviews/cupom-gocase-primeira-compra). Para a campanha de novembro, veja [Black Friday na Gocase](/reviews/black-friday-gocase)."
         ]
       },
       {
@@ -286418,10 +286422,11 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Se o código não entrar",
         "paragraphs": [
-          "Se o desconto não aparecer, confira três coisas antes de pagar."
+          "Se o desconto não aparecer, confira quatro coisas antes de pagar."
         ],
         "bullets": [
           "**A grafia.** CECILIAA, com dois A, tudo junto e sem espaço antes ou depois.",
+          "**O valor mínimo.** O código vale em compras a partir de R$ 99,90.",
           "**A identificação.** O campo só aceita o código depois da identificação no checkout.",
           "**A linha de desconto.** Ela aparece no resumo do pedido, como Desconto (CECILIAA), quando o cupom entra."
         ],
@@ -286432,9 +286437,9 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Vale usar o CECILIAA?",
         "paragraphs": [
-          "Nos três carrinhos, o código deu 5% sobre os produtos, inclusive sobre preços da GoBlack e sobre uma bolsa em promoção. A exceção é o Compre 1 e Leve 2 das capinhas, que não soma com cupom."
+          "No nosso carrinho, o código deu 12% sobre os produtos, inclusive sobre os que estavam em promoção. Ele pede compra a partir de R$ 99,90, e a exceção é o Compre 1 e Leve 2 das capinhas, que não soma com cupom."
         ],
-        "emphasis": "Para garrafa, copo ou bolsa, eu usaria o CECILIAA em todo pedido do site oficial, deixaria de fora o Compre 1 e Leve 2 das capinhas e conferiria a linha Desconto (CECILIAA) antes de pagar.",
+        "emphasis": "Para garrafa, copo ou bolsa, eu usaria o CECILIAA em todo pedido do site oficial a partir de R$ 99,90, deixaria de fora o Compre 1 e Leve 2 das capinhas e conferiria a linha Desconto (CECILIAA) antes de pagar.",
         "links": [
           {
             "label": "Ver o Copo Térmico Moove na Gocase",
@@ -286446,11 +286451,11 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual é o cupom da Gocase? O cupom da Gocase é o CECILIAA, com dois A no fim, que dá 5% OFF no site oficial, em todas as formas de pagamento, e soma com os preços da GoBlack. No checkout, informe e-mail e CPF antes de digitar o código.",
-          "Onde coloco o cupom na Gocase? Clique em “Finalizar compra”, identifique-se e cole CECILIAA em “Tem um cupom?”. Clique em “Aplicar” e confira os 5% no resumo do pedido.",
-          "O cupom Gocase soma com a Black Friday? Nos nossos testes, sim: os 5% entraram sobre produtos da GoBlack e sobre uma bolsa em promoção. A promoção de capinhas Compre 1 e Leve 2 fica de fora, pela regra da loja.",
-          "O cupom vale para quem já comprou? Sim. O CECILIAA dá 5% OFF no site oficial para cliente novo e antigo.",
-          "O cupom Gocase dá frete grátis? O CECILIAA dá 5% OFF nos produtos do site oficial. O frete grátis da entrega Normal segue o valor do pedido depois dos descontos e a regra para o seu CEP. Confira o total antes de pagar.",
+          "Qual é o cupom da Gocase? O cupom da Gocase é o CECILIAA, com dois A no fim, que dá 12% OFF no site oficial em compras a partir de R$ 99,90, em todas as formas de pagamento, e soma com as promoções. No checkout, informe e-mail e CPF antes de digitar o código.",
+          "Onde coloco o cupom na Gocase? Clique em “Finalizar compra”, identifique-se e cole CECILIAA em “Tem um cupom?”. Clique em “Aplicar” e confira a linha Desconto (CECILIAA) no resumo do pedido.",
+          "O cupom Gocase soma com a Black Friday? Nos nossos testes de novembro, sim: o desconto entrou sobre produtos da GoBlack e sobre uma bolsa em promoção. A promoção de capinhas Compre 1 e Leve 2 fica de fora, pela regra da loja.",
+          "O cupom vale para quem já comprou? Sim. O CECILIAA dá 12% OFF no site oficial, em compras a partir de R$ 99,90, para cliente novo e antigo.",
+          "O cupom Gocase dá frete grátis? O CECILIAA dá 12% OFF nos produtos do site oficial, em compras a partir de R$ 99,90. O frete grátis da entrega Normal segue o valor do pedido depois dos descontos e a regra para o seu CEP. Confira o total antes de pagar.",
           "O cupom vale no Mercado Livre? O CECILIAA é um código do site oficial da Gocase e entra no checkout de lá. Não conferimos marketplaces nem o TikTok Shop."
         ]
       }
@@ -286471,7 +286476,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "19 de novembro de 2026",
     "publishedAtISO": "2026-11-19",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -286484,7 +286489,7 @@ const reviewsChunk2: unknown[] = [
     "title": "Black Friday Gocase 2026: preços de garrafas, copos e bolsas com o CECILIAA",
     "seoTitle": "Black Friday Gocase 2026: cupom CECILIAA e ofertas",
     "description": "Compare os preços de garrafas, copos e bolsas na Black Friday da Gocase, veja a conta com o CECILIAA e confira a regra do Leve 2, Pague 1.",
-    "metaDescription": "CECILIAA dá 5% OFF na Gocase e somou com preços de Black Friday nos nossos testes. Compare garrafas, copos e bolsas e confira o frete.",
+    "metaDescription": "CECILIAA dá 12% OFF na Gocase em compras a partir de R$ 99,90 e somou com os preços de Black Friday nos nossos testes. Veja garrafas, copos e bolsas.",
     "image": "/images/reviews/gocase/black-friday-gocase-capa-v2.webp",
     "imageAlt": "Três garrafas térmicas Fresh da Gocase com estampas florais e de borboletas, em cena oficial com luz alaranjada. A capa traz o logo Gocase e a chamada “Black Friday — O que vale?”, com o cupom CECILIAA.",
     "cta": {
@@ -286508,7 +286513,7 @@ const reviewsChunk2: unknown[] = [
     "decision": {
       "takeIf": [
         "Você quer garrafa, copo ou bolsa e topa conferir o preço da cor e do modelo no carrinho.",
-        "Você quer 5% a menos por cima dos preços da GoBlack."
+        "Você quer o desconto do código por cima dos preços em promoção."
       ],
       "skipIf": [
         "Você vai comprar capinhas: a oferta de leve 2 tem regra própria.",
@@ -286519,17 +286524,17 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Na Black Friday da Gocase, o [cupom Gocase](/cupons/gocase) CECILIAA deu mais 5% OFF em produtos já em promoção nos nossos testes. Veja os preços de garrafas, copos e bolsas com o código, a Fresh por cor, e confira o frete e o checkout antes de pagar."
+          "Na Black Friday da Gocase, que já terminou, o [cupom Gocase](/cupons/gocase) CECILIAA entrou sobre produtos já em promoção nos nossos testes. Hoje ele dá 12% OFF em compras a partir de R$ 99,90. Veja os preços de garrafas, copos e bolsas na campanha, a Fresh por cor, e confira o frete e o checkout antes de pagar."
         ]
       },
       {
         "heading": "Garrafas e copos: quanto saem com o CECILIAA",
         "paragraphs": [
           "Entre os três térmicos que comparamos, a Urban de 500 ml tem o menor preço. A Fresh de 650 ml muda de preço com a cor: a Melancia e a Amarela custam menos, e as demais cores custam mais. O Life de 880 ml vem com alça e canudo.",
-          "Os preços são da leitura de 22/11. Nas duas tabelas, calculamos 5% de desconto sobre o valor anunciado, com o desconto arredondado ao centavo como nos carrinhos testados. O frete depende do seu CEP."
+          "Os preços são da leitura de 22/11. Nas duas tabelas, a coluna do código usa os 5% que o CECILIAA dava naquela data, com o desconto arredondado ao centavo como nos carrinhos testados. Hoje o código dá 12% em compras a partir de R$ 99,90: confira o preço do dia e o desconto no carrinho. O frete depende do seu CEP."
         ],
         "comparisonTable": {
-          "caption": "Preço anunciado e simulação com 5% OFF no valor dos produtos.",
+          "caption": "Preço anunciado na leitura e simulação com os 5% que o código dava na data.",
           "headers": [
             "Produto",
             "Preço na loja",
@@ -286559,7 +286564,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Com o código, a economia estimada é de R$ 5,00 na Fresh Melancia ou Amarela e no Life, de R$ 6,00 nas cores da Fresh a R$ 119,90 e de R$ 4,50 na Urban. Confira tamanho, cor e total no checkout."
+          "Naquela conta, a economia estimada era de R$ 5,00 na Fresh Melancia ou Amarela e no Life, de R$ 6,00 nas cores da Fresh a R$ 119,90 e de R$ 4,50 na Urban. Confira tamanho, cor e total no checkout."
         ],
         "images": [
           {
@@ -286595,7 +286600,7 @@ const reviewsChunk2: unknown[] = [
           "A Tote Mini e a Moove Manuscrita têm o mesmo preço nesta leitura, mas a Bolsa Moove aparecia esgotada nessa consulta: confirme a disponibilidade na página antes de contar com ela. Se quer levar notebook, confira as medidas da bolsa e do compartimento no [guia de produtos da Gocase](/reviews/gocase-e-boa)."
         ],
         "comparisonTable": {
-          "caption": "Preço anunciado na versão indicada e simulação com 5% OFF.",
+          "caption": "Preço anunciado na versão indicada e simulação com os 5% que o código dava na data.",
           "headers": [
             "Produto",
             "Preço na loja",
@@ -286662,13 +286667,13 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "A [vitrine do Piscou Perdeu](https://www.gocase.com.br/lp/piscou-perdeu-bf26/garrafa-fresh) separa as ofertas por produto. Use as abas para encontrar seu modelo e confira o preço da cor ou estampa que vai comprar.",
           "No [Leve 2, Pague 1 das capinhas](https://gocase.goconnect360.com.br/hc/gocase/articles/1752173798-promocao-compre-1-e-leve-2-entenda-como-funciona), coloque duas capinhas participantes no mesmo carrinho. A loja desconta automaticamente a de menor preço. O regulamento exclui cupons nessa oferta.",
-          "A Gocase exibe um contador na vitrine, mas as páginas consultadas não traziam uma data de fim da campanha. Abra a oferta do modelo que você quer e confirme o preço no carrinho."
+          "A Gocase exibia um contador na vitrine, mas as páginas consultadas não traziam uma data de fim da campanha. Abra a página do modelo que você quer e confirme o preço do dia no carrinho."
         ]
       },
       {
         "heading": "O cupom soma com a Black Friday e onde digitar",
         "paragraphs": [
-          "Nos nossos testes, o cupom CECILIAA deu 5% sobre preços de Black Friday. Em um carrinho, a Tote Mini em promoção fazia parte de um pedido de R$ 379,70 em produtos. Com o código, o valor dos produtos caiu para R$ 360,71."
+          "Nos nossos testes de novembro, o cupom CECILIAA entrou sobre preços de Black Friday, com os 5% que dava na época: em um carrinho, a Tote Mini em promoção fazia parte de um pedido de R$ 379,70 em produtos, que caiu para R$ 360,71. No teste mais recente, já com 12%, um carrinho de R$ 169,70 com produtos em promoção caiu para R$ 149,34."
         ],
         "bullets": [
           "Abra a loja, monte o carrinho e clique em “Finalizar compra”.",
@@ -286690,9 +286695,9 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Vale comprar na Black Friday da Gocase?",
         "paragraphs": [
-          "Os preços da campanha são os da vitrine de Black Friday, e o CECILIAA entrou por cima deles nos nossos testes. Pesam contra as regras próprias de cada oferta, que vale conferir antes de pagar."
+          "Os preços da campanha eram os da vitrine de Black Friday, e o CECILIAA entrou por cima deles nos nossos testes. Pesam contra as regras próprias de cada oferta, que vale conferir antes de pagar."
         ],
-        "emphasis": "Para gastar menos, eu escolheria a Garrafa Urban, a R$ 85,40 com o CECILIAA, e, entre as bolsas, a Tote Mini, a R$ 142,40, que custa o mesmo que a Moove e aparecia disponível.",
+        "emphasis": "Para gastar menos, eu escolheria a Garrafa Urban, a R$ 89,90 na leitura, sem o código, e, entre as bolsas, a Tote Mini, a R$ 149,90, que custava o mesmo que a Moove e aparecia disponível.",
         "links": [
           {
             "label": "Ver a Garrafa Urban Futurist na Gocase",
@@ -286704,11 +286709,11 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual é o cupom da Gocase? O cupom da Gocase é o CECILIAA, com dois A no fim, que dá 5% OFF no site oficial, em todas as formas de pagamento, e soma com os preços da GoBlack. No checkout, informe e-mail e CPF antes de digitar o código.",
-          "A Gocase tem Black Friday? A vitrine da Gocase mostra o Esquenta Black Friday e o Piscou Perdeu, com ofertas em térmicos e bolsas, entre outras linhas.",
-          "Até quando vai a Black Friday da Gocase? As páginas consultadas exibiam um contador, sem data de fim publicada. Confira o preço do seu modelo no carrinho.",
-          "O cupom Gocase soma com a Black Friday? Nos nossos testes, os 5% do CECILIAA entraram sobre preços de Black Friday. O regulamento do Leve 2, Pague 1 das capinhas exclui cupons nessa oferta.",
-          "O cupom Gocase dá frete grátis? O CECILIAA dá 5% OFF nos produtos do site oficial. O frete grátis da entrega Normal segue o valor do pedido depois dos descontos e a regra para o seu CEP. Confira o total antes de pagar."
+          "Qual é o cupom da Gocase? O cupom da Gocase é o CECILIAA, com dois A no fim, que dá 12% OFF no site oficial em compras a partir de R$ 99,90, em todas as formas de pagamento, e soma com as promoções. No checkout, informe e-mail e CPF antes de digitar o código.",
+          "A Gocase tem Black Friday? Teve em novembro: a vitrine da Gocase mostrou o Esquenta Black Friday e o Piscou Perdeu, com ofertas em térmicos e bolsas, entre outras linhas.",
+          "Até quando vai a Black Friday da Gocase? A campanha já terminou. As páginas consultadas exibiam um contador, sem data de fim publicada. Confira o preço do dia do seu modelo no carrinho.",
+          "O cupom Gocase soma com a Black Friday? Nos nossos testes de novembro, o desconto do CECILIAA entrou sobre preços de Black Friday. O regulamento do Leve 2, Pague 1 das capinhas exclui cupons nessa oferta.",
+          "O cupom Gocase dá frete grátis? O CECILIAA dá 12% OFF nos produtos do site oficial, em compras a partir de R$ 99,90. O frete grátis da entrega Normal segue o valor do pedido depois dos descontos e a regra para o seu CEP. Confira o total antes de pagar."
         ]
       }
     ]
@@ -286728,7 +286733,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "19 de novembro de 2026",
     "publishedAtISO": "2026-11-19",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -286741,7 +286746,7 @@ const reviewsChunk2: unknown[] = [
     "seoTitle": "Gocase é confiável? Reclame Aqui, entrega e trocas",
     "type": "Editorial",
     "description": "Confira quem vende no site da Gocase, a nota no Reclame Aqui, onde ficam as lojas físicas e as políticas de entrega, personalização, troca e garantia.",
-    "metaDescription": "CECILIAA dá 5% OFF na Gocase. Antes, veja quem vende, de onde é a marca, a nota no Reclame Aqui, o prazo de entrega e as regras de troca.",
+    "metaDescription": "CECILIAA dá 12% OFF na Gocase. Antes, veja quem vende, de onde é a marca, a nota no Reclame Aqui, o prazo de entrega e as regras de troca.",
     "image": "/images/reviews/gocase/gocase-e-confiavel-capa-v2.webp",
     "imageAlt": "Fachada e interior da loja Gocase no ParkShopping Brasília, em fotografia institucional publicada pela marca. A capa traz o logo Gocase e a chamada “É confiável?”, com o cupom CECILIAA.",
     "cta": {
@@ -286766,7 +286771,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Gocase tem matriz em Fortaleza, filial em Extrema e três lojas físicas. No Reclame Aqui, teve reputação Ótima, com nota 8,5 nos últimos seis meses. Antes de comprar, confira a previsão de entrega para o seu CEP e revise a estampa, o nome ou a foto; a loja restringe devolução por arrependimento de personalizados. No site oficial, o cupom CECILIAA dá 5% OFF."
+          "A Gocase tem matriz em Fortaleza, filial em Extrema e três lojas físicas. No Reclame Aqui, teve reputação Ótima, com nota 8,5 nos últimos seis meses. Antes de comprar, confira a previsão de entrega para o seu CEP e revise a estampa, o nome ou a foto; a loja restringe devolução por arrependimento de personalizados. No site oficial, o cupom CECILIAA dá 12% OFF em compras a partir de R$ 99,90."
         ]
       },
       {
@@ -286830,14 +286835,14 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Se decidir comprar",
         "paragraphs": [
-          "O [cupom Gocase](/cupons/gocase) CECILIAA dá 5% OFF no site oficial, para cliente novo e antigo. Para ele entrar, identifique-se com e-mail e CPF no checkout; o passo a passo está em [como usar o cupom CECILIAA](/reviews/cupom-gocase-como-usar)."
+          "O [cupom Gocase](/cupons/gocase) CECILIAA dá 12% OFF no site oficial, em compras a partir de R$ 99,90, para cliente novo e antigo. Para ele entrar, identifique-se com e-mail e CPF no checkout; o passo a passo está em [como usar o cupom CECILIAA](/reviews/cupom-gocase-como-usar)."
         ],
         "emphasis": "Eu compraria no site oficial da Gocase e, para poder trocar, escolheria a versão Clear; o item com nome, foto ou estampa eu deixaria para quando tivesse certeza do pedido."
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual é o cupom da Gocase? O cupom da Gocase é o CECILIAA, com dois A no fim, que dá 5% OFF no site oficial, em todas as formas de pagamento, e soma com os preços da GoBlack. No checkout, informe e-mail e CPF antes de digitar o código.",
+          "Qual é o cupom da Gocase? O cupom da Gocase é o CECILIAA, com dois A no fim, que dá 12% OFF no site oficial em compras a partir de R$ 99,90, em todas as formas de pagamento, e soma com as promoções. No checkout, informe e-mail e CPF antes de digitar o código.",
           "A Gocase é brasileira? Sim. A matriz da empresa fica em Fortaleza, no Ceará.",
           "A Gocase é de qual estado? A matriz, pela consulta pública do CNPJ, fica em Fortaleza, no Ceará. O CNPJ do rodapé do site é de uma filial em Extrema, em Minas Gerais.",
           "A Gocase tem loja física? Sim. A loja lista três: no Shopping Iguatemi Fortaleza, no ParkShopping, em Brasília, e no Shopping Anália Franco, em São Paulo.",
@@ -286862,7 +286867,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "19 de novembro de 2026",
     "publishedAtISO": "2026-11-19",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -286875,7 +286880,7 @@ const reviewsChunk2: unknown[] = [
     "title": "Gocase é boa? Como escolher garrafa térmica, bolsa e capinha",
     "seoTitle": "Gocase é boa? Garrafa, bolsa e capinha pela ficha",
     "description": "Compare a capacidade das garrafas, as medidas das bolsas e a garantia das capinhas da Gocase. Veja o que a loja informa para escolher cada produto.",
-    "metaDescription": "CECILIAA dá 5% OFF na Gocase. Compare capacidades da Fresh e da Urban, espaço para notebook nas bolsas e garantia das capinhas.",
+    "metaDescription": "CECILIAA dá 12% OFF na Gocase. Compare capacidades da Fresh e da Urban, espaço para notebook nas bolsas e garantia das capinhas.",
     "image": "/images/reviews/gocase/gocase-e-boa-capa-v2.webp",
     "imageAlt": "Modelo carrega no ombro uma Tote Daily clara da Gocase, em ambiente externo, em imagem oficial da loja. A capa traz o logo Gocase e a chamada “Vale a pena?”, com o cupom CECILIAA.",
     "cta": {
@@ -286910,7 +286915,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Vale a pena, sim, sobretudo para quem quer garrafas, bolsas ou capinhas personalizáveis com ficha clara. A Fresh vem em três tamanhos e a Urban em 500 ml, com conservação térmica declarada, e as bolsas trazem medidas do compartimento de notebook. O cupom CECILIAA dá 5% OFF no site. Veja abaixo capacidades e regras de troca."
+          "Vale a pena, sim, sobretudo para quem quer garrafas, bolsas ou capinhas personalizáveis com ficha clara. A Fresh vem em três tamanhos e a Urban em 500 ml, com conservação térmica declarada, e as bolsas trazem medidas do compartimento de notebook. O cupom CECILIAA dá 12% OFF no site, em compras a partir de R$ 99,90. Veja abaixo capacidades e regras de troca."
         ]
       },
       {
@@ -287112,7 +287117,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Qual escolher e o cupom",
         "paragraphs": [
           "Se a prioridade é uma garrafa que cabe na bolsa, olhe a Fresh de 650 ml ou a Urban; para beber de canudo, o Life; para notebook, escolha a bolsa pelas medidas do compartimento. Para capinha, confirme o modelo exato do celular antes de escolher a linha.",
-          "O [cupom Gocase](/cupons/gocase) CECILIAA dá 5% OFF no pedido, em todas as formas de pagamento, para cliente novo e antigo. No checkout, informe e-mail e CPF antes de digitar o código, porque sem isso o campo Tem um cupom? não aceita. Os preços da campanha estão na [Black Friday da Gocase](/reviews/black-friday-gocase), e o passo a passo, em [como usar o CECILIAA](/reviews/cupom-gocase-como-usar)."
+          "O [cupom Gocase](/cupons/gocase) CECILIAA dá 12% OFF no pedido, em compras a partir de R$ 99,90 e em todas as formas de pagamento, para cliente novo e antigo. No checkout, informe e-mail e CPF antes de digitar o código, porque sem isso o campo Tem um cupom? não aceita. Os preços da campanha de novembro estão na [Black Friday da Gocase](/reviews/black-friday-gocase), e o passo a passo, em [como usar o CECILIAA](/reviews/cupom-gocase-como-usar)."
         ],
         "emphasis": "Para levar notebook e peso, eu escolheria a Joy Pro, de maior carga da tabela, depois de medir o aparelho contra o compartimento; para a garrafa, eu partiria da Fresh de 650 ml e usaria o CECILIAA no site oficial.",
         "links": [
@@ -287126,7 +287131,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual é o cupom da Gocase? O cupom da Gocase é o CECILIAA, com dois A no fim, que dá 5% OFF no site oficial, em todas as formas de pagamento, e soma com os preços da GoBlack. No checkout, informe e-mail e CPF antes de digitar o código.",
+          "Qual é o cupom da Gocase? O cupom da Gocase é o CECILIAA, com dois A no fim, que dá 12% OFF no site oficial em compras a partir de R$ 99,90, em todas as formas de pagamento, e soma com as promoções. No checkout, informe e-mail e CPF antes de digitar o código.",
           "Quanto tempo a Fresh da Gocase mantém a bebida gelada? A Gocase informa até 24 horas para bebidas frias e até 12 horas para quentes nas condições da ficha.",
           "A Gocase tem garantia? Na Central de Ajuda, os térmicos têm um ano contra defeitos de fabricação e seis meses contra descascamento. Nas capinhas e nas bolsas, o prazo depende do defeito. Confira a cobertura do modelo que escolher.",
           "Produto personalizado da Gocase tem troca? A política da Gocase restringe a troca por arrependimento de itens com estampa, nome ou foto. Se houver defeito ou problema na entrega, acione o atendimento.",
@@ -287151,7 +287156,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "19 de novembro de 2026",
     "publishedAtISO": "2026-11-19",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -287164,7 +287169,7 @@ const reviewsChunk2: unknown[] = [
     "seoTitle": "Gocase no Reclame Aqui: nota, reputação e reclamações",
     "type": "Análise de Reputação",
     "description": "Veja a nota da Gocase no Reclame Aqui, o que muda entre os recortes de seis e doze meses, quais queixas aparecem e como acionar o atendimento.",
-    "metaDescription": "Na Gocase, CECILIAA dá 5% OFF. No Reclame Aqui, a loja teve nota 8,5 e reputação Ótima. Veja as queixas mais citadas.",
+    "metaDescription": "Na Gocase, CECILIAA dá 12% OFF. No Reclame Aqui, a loja teve nota 8,5 e reputação Ótima. Veja as queixas mais citadas.",
     "image": "/images/reviews/gocase/gocase-reclame-aqui-nota-reputacao-capa-v2.webp",
     "imageAlt": "Mochila Pop preta da Gocase com estampa de corações coloridos, de uma foto oficial montada sobre bancada lilás ilustrativa. A capa traz o logo Gocase e a chamada “Reclame Aqui — Nota e queixas”, com o cupom CECILIAA.",
     "cta": {
@@ -287189,7 +287194,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Gocase tem reputação Ótima no Reclame Aqui, com nota 8,5, nos últimos 6 e 12 meses, e o selo Empresa Verificada. No semestre, respondeu a 99,7% das reclamações, e 85,7% das avaliadas foram resolvidas. No histórico de três anos, a queixa mais citada é produto com defeito. O cupom CECILIAA dá 5% OFF no site oficial."
+          "A Gocase tem reputação Ótima no Reclame Aqui, com nota 8,5, nos últimos 6 e 12 meses, e o selo Empresa Verificada. No semestre, respondeu a 99,7% das reclamações, e 85,7% das avaliadas foram resolvidas. No histórico de três anos, a queixa mais citada é produto com defeito. O cupom CECILIAA dá 12% OFF no site oficial, em compras a partir de R$ 99,90."
         ]
       },
       {
@@ -287304,14 +287309,14 @@ const reviewsChunk2: unknown[] = [
         "heading": "Vale a pena comprar na Gocase?",
         "paragraphs": [
           "Nos recortes de 6 e 12 meses, o perfil mostra reputação Ótima, selo de empresa verificada e quase todas as reclamações respondidas. Na aba Geral, que cobre três anos, produto com defeito é a queixa mais citada.",
-          "Se a compra faz sentido, o [cupom Gocase](/cupons/gocase) CECILIAA dá 5% OFF no site oficial, em todas as formas de pagamento, para cliente novo e antigo. No checkout, informe e-mail e CPF antes de digitar o código; o passo a passo está em [como usar o CECILIAA](/reviews/cupom-gocase-como-usar)."
+          "Se a compra faz sentido, o [cupom Gocase](/cupons/gocase) CECILIAA dá 12% OFF no site oficial, em compras a partir de R$ 99,90, em todas as formas de pagamento, para cliente novo e antigo. No checkout, informe e-mail e CPF antes de digitar o código; o passo a passo está em [como usar o CECILIAA](/reviews/cupom-gocase-como-usar)."
         ],
         "emphasis": "Eu compraria na Gocase com o CECILIAA e, se a entrega passasse do prazo, abriria a solicitação assim que a loja permite, com o número do pedido à mão."
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual é o cupom da Gocase? O cupom da Gocase é o CECILIAA, com dois A no fim, que dá 5% OFF no site oficial, em todas as formas de pagamento, e soma com os preços da GoBlack. No checkout, informe e-mail e CPF antes de digitar o código.",
+          "Qual é o cupom da Gocase? O cupom da Gocase é o CECILIAA, com dois A no fim, que dá 12% OFF no site oficial em compras a partir de R$ 99,90, em todas as formas de pagamento, e soma com as promoções. No checkout, informe e-mail e CPF antes de digitar o código.",
           "Qual a nota da Gocase no Reclame Aqui? Nos últimos 6 e nos últimos 12 meses, a reputação é Ótima, com nota 8,5 de 10.",
           "O que é o selo Empresa Verificada? Segundo o Reclame Aqui, ele assegura que a empresa existe, com checagem mensal. Não mede a qualidade do produto.",
           "A Gocase responde e resolve as reclamações? No semestre, respondeu a 99,7%. Entre as reclamações avaliadas, 85,7% foram resolvidas.",
@@ -287336,7 +287341,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "19 de novembro de 2026",
     "publishedAtISO": "2026-11-19",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -287346,10 +287351,10 @@ const reviewsChunk2: unknown[] = [
     "coupon": "CECILIAA",
     "affiliate": "gocase",
     "type": "Guia & Cupons",
-    "title": "Cupom Gocase na primeira compra: 5% OFF com CECILIAA",
-    "seoTitle": "Cupom Gocase primeira compra: 5% OFF com CECILIAA",
+    "title": "Cupom Gocase na primeira compra: 12% OFF com CECILIAA",
+    "seoTitle": "Cupom Gocase primeira compra: 12% OFF com CECILIAA",
     "description": "Encontre o cupom de primeira compra da Gocase, saiba onde aplicar o CECILIAA no checkout e confira o frete e as condições de troca antes de personalizar.",
-    "metaDescription": "O CECILIAA dá 5% OFF na primeira compra da Gocase e também para quem já é cliente. Veja como aplicar, o frete grátis e a troca de personalizado.",
+    "metaDescription": "O CECILIAA dá 12% OFF na primeira compra da Gocase, em compras a partir de R$ 99,90, e também para quem já é cliente. Veja como aplicar e o frete.",
     "image": "/images/reviews/gocase/cupom-gocase-primeira-compra-capa-v2.webp",
     "imageAlt": "Garrafa térmica Urban preta da Gocase com alça e a inscrição de exemplo “SEU NOME”, em imagem oficial montada sobre uma bancada ilustrativa. A capa traz o logo Gocase e a chamada “Cupom na primeira compra”, com o cupom CECILIAA.",
     "cta": {
@@ -287372,7 +287377,7 @@ const reviewsChunk2: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "Você nunca comprou na Gocase e quer 5% OFF no primeiro pedido do site oficial.",
+        "Você nunca comprou na Gocase e quer 12% OFF no primeiro pedido do site oficial.",
         "Você já é cliente: o código vale do mesmo jeito."
       ],
       "skipIf": [
@@ -287384,20 +287389,20 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Na primeira compra no site da Gocase, use CECILIAA, com dois A no fim, para ter 5% OFF. Você encontra o código na [página do cupom Gocase](/cupons/gocase). Depois de informar e-mail e CPF no checkout, cole em “Tem um cupom?” e confira o desconto no resumo do pedido."
+          "Na primeira compra no site da Gocase, use CECILIAA, com dois A no fim, para ter 12% OFF em compras a partir de R$ 99,90. Você encontra o código na [página do cupom Gocase](/cupons/gocase). Depois de informar e-mail e CPF no checkout, cole em “Tem um cupom?” e confira o desconto no resumo do pedido."
         ]
       },
       {
         "heading": "Onde achar o cupom da Gocase na primeira compra",
         "paragraphs": [
           "A Gocase é uma marca brasileira de capinhas, garrafas térmicas e bolsas, com opções de personalização. Se ainda está escolhendo o produto, compare tamanhos de garrafa, medidas de bolsa e linhas de capinha no [guia de produtos da Gocase](/reviews/gocase-e-boa).",
-          "Use CECILIAA, com dois A no fim: ele dá 5% OFF no site oficial para clientes novos e antigos. Num carrinho que testamos, os produtos passaram de R$ 379,70 para R$ 360,71 com o código."
+          "Use CECILIAA, com dois A no fim: ele dá 12% OFF no site oficial, em compras a partir de R$ 99,90, para clientes novos e antigos. No nosso teste mais recente, já com 12%, os produtos passaram de R$ 169,70 para R$ 149,34 com o código."
         ],
         "images": [
           {
             "src": "/images/reviews/gocase/cupom-gocase-checkout-com-cupom.webp",
             "alt": "Resumo do checkout da Gocase com o cupom CECILIAA aplicado: desconto de R$ 18,99 sobre R$ 379,70 em produtos e total de R$ 360,71",
-            "caption": "O CECILIAA aplicado no resumo do checkout, com a linha de desconto do pedido.",
+            "caption": "O CECILIAA aplicado no resumo do checkout, num teste de novembro, quando o código dava 5%, com a linha de desconto do pedido.",
             "objectFit": "contain",
             "aspectRatio": 0.65
           },
@@ -287446,7 +287451,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Vale usar o CECILIAA na primeira compra?",
         "paragraphs": [
-          "O código dá 5% OFF no site oficial também para quem já comprou, e nos nossos testes entrou sobre preços de Black Friday. Antes de pagar, vale conferir o nome, a foto ou a estampa, porque a devolução por arrependimento de item personalizado é restrita."
+          "O código dá 12% OFF no site oficial também para quem já comprou, e nos nossos testes entrou sobre produtos em promoção. Antes de pagar, vale conferir o nome, a foto ou a estampa, porque a devolução por arrependimento de item personalizado é restrita."
         ],
         "emphasis": "Na primeira compra, eu usaria o CECILIAA no site oficial, depois de informar e-mail e CPF, e só personalizaria nome ou estampa depois de conferir tudo.",
         "links": [
@@ -287460,10 +287465,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual é o cupom da Gocase? O cupom da Gocase é o CECILIAA, com dois A no fim, que dá 5% OFF no site oficial, em todas as formas de pagamento, e soma com os preços da GoBlack. No checkout, informe e-mail e CPF antes de digitar o código.",
-          "O cupom Gocase vale para quem já comprou? Sim. O CECILIAA dá 5% OFF no site oficial para clientes novos e antigos.",
+          "Qual é o cupom da Gocase? O cupom da Gocase é o CECILIAA, com dois A no fim, que dá 12% OFF no site oficial em compras a partir de R$ 99,90, em todas as formas de pagamento, e soma com as promoções. No checkout, informe e-mail e CPF antes de digitar o código.",
+          "O cupom Gocase vale para quem já comprou? Sim. O CECILIAA dá 12% OFF no site oficial, em compras a partir de R$ 99,90, para clientes novos e antigos.",
           "A primeira compra da Gocase tem frete grátis? O frete grátis da entrega Normal segue a regra para o CEP e o valor do pedido depois dos descontos. Simule com seu CEP e confira o total depois de aplicar CECILIAA.",
-          "O cupom Gocase soma com a Black Friday? Nos nossos testes, os 5% do CECILIAA entraram sobre preços de Black Friday. O regulamento do Compre 1 e Leve 2 das capinhas exclui o uso de cupons nessa oferta."
+          "O cupom Gocase soma com a Black Friday? Nos nossos testes de novembro, o desconto do CECILIAA entrou sobre preços de Black Friday. O regulamento do Compre 1 e Leve 2 das capinhas exclui o uso de cupons nessa oferta."
         ]
       }
     ]
@@ -287483,7 +287488,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "1 de dezembro de 2026",
     "publishedAtISO": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-02",
     "isNew": true,
     "bodyDatesReason": "prazo-entrega",
     "imageFit": "contain",
@@ -287496,7 +287501,7 @@ const reviewsChunk2: unknown[] = [
     "title": "Presente personalizado da Gocase para o amigo secreto e o Natal: o que dá para gravar e se chega a tempo",
     "seoTitle": "Gocase personalizada para o Natal: prazo e troca",
     "description": "Presente personalizado da Gocase para o amigo secreto e o Natal: o que dá para gravar, quanto custa, o prazo de produção declarado e como conferir a entrega.",
-    "metaDescription": "CECILIAA dá 5% OFF na Gocase. Copo e capinha com nome grátis, garrafa Fresh e capinhas com foto, e o prazo de produção de cada item.",
+    "metaDescription": "CECILIAA dá 12% OFF na Gocase. Copo e capinha com nome grátis, garrafa Fresh e capinhas com foto, e o prazo de produção de cada item.",
     "image": "/images/reviews/gocase/presente-personalizado-amigo-secreto-natal-gocase-hero-pt-v2.webp",
     "imageAlt": "Garrafa Fresh branca com ramos, laços e a inscrição “Seu Nome”, ao lado da capinha Run Club com o mesmo campo de personalização. Imagens oficiais da Gocase, com o cupom CECILIAA.",
     "cta": {
@@ -287606,7 +287611,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Quanto custa personalizar",
         "paragraphs": [
           "Nome no copo Lemon Fruit e na capinha Run Club é grátis, pela página de cada um.",
-          "O [cupom Gocase](/cupons/gocase) CECILIAA dá 5% OFF no site oficial e vale em todas as formas de pagamento, inclusive sobre produtos em promoção. Pela conta do preço de vitrine, sai cerca de R$ 4 no copo de R$ 79,90 e cerca de R$ 9 na bolsa de R$ 179,90. O código vai no campo Tem um cupom? do checkout, depois que você informa e-mail e CPF: antes disso, o campo não aceita o código, que tem dois A no fim.",
+          "O [cupom Gocase](/cupons/gocase) CECILIAA dá 12% OFF no site oficial em compras a partir de R$ 99,90 e vale em todas as formas de pagamento, inclusive sobre produtos em promoção. Pela conta do preço de vitrine, sai cerca de R$ 22 na bolsa de R$ 179,90. O copo de R$ 79,90 sozinho fica abaixo do mínimo: o código entra quando o pedido chega a R$ 99,90. O código vai no campo Tem um cupom? do checkout, depois que você informa e-mail e CPF: antes disso, o campo não aceita o código, que tem dois A no fim.",
           "As páginas da mala, da bolsa e da garrafa Fresh não mostram preço separado para a versão com nome: o valor final é o do carrinho.",
           "Se o presente for kit, a garrafa Flow aparece em kit com a bolsa Daily, e a página diz que os itens extras do kit vão sem personalização."
         ]
@@ -287710,7 +287715,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual é o cupom da Gocase? É o CECILIAA, com dois A no fim, que dá 5% OFF no site oficial, em todas as formas de pagamento.",
+          "Qual é o cupom da Gocase? É o CECILIAA, com dois A no fim, que dá 12% OFF no site oficial em compras a partir de R$ 99,90, em todas as formas de pagamento.",
           "Dá para personalizar com nome na Gocase? Sim. O copo Lemon Fruit e a capinha Run Club levam nome grátis, e a garrafa Fresh grava nome, iniciais ou arte própria.",
           "Chega a tempo do Natal? Depende do pagamento até a data-limite do produto e do frete do seu CEP, que aparece no carrinho antes de pagar.",
           "Dá para trocar se errar o nome? Não por arrependimento. Com defeito ou diferença no pedido, a loja analisa com fotos e vídeo, por isso confira o nome antes de pagar.",
@@ -288822,7 +288827,7 @@ const reviewsChunk2: unknown[] = [
     "coupon": "EMCASACOMCECILIA",
     "affiliate": "colaedecora",
     "title": "Cupom Cola e Decora na primeira compra: 10% OFF com EMCASACOMCECILIA",
-    "seoTitle": "Use EMCASACOMCECILIA: 10% OFF na 1ª compra da Cola e Decora",
+    "seoTitle": "Use EMCASACOMCECILIA na 1ª compra da Cola e Decora",
     "type": "Guia & Cupons",
     "description": "Aplique o EMCASACOMCECILIA no carrinho da Cola e Decora, veja peças de entrada com o preço já com 10% OFF e confira o frete grátis e a entrega pelo CEP.",
     "metaDescription": "O EMCASACOMCECILIA dá 10% OFF na primeira compra da Cola e Decora e nas seguintes. Veja onde aplicar no carrinho, móveis de entrada e frete grátis.",
@@ -333225,10 +333230,10 @@ const reviewsChunk2: unknown[] = [
       "url": "/sobre"
     },
     "description": "Fresh e Flip Pro da Gocase, Dual da Bagaggio: capacidade, preço de venda, preço por 100 ml e o que cada página promete de frio e calor, sem teste nosso das garrafas.",
-    "metaDescription": "Gocase: CECILIAA dá 5%. Bagaggio: CECILIA10 dá 10%. Compare tamanhos, preços e conservação das garrafas Fresh, Flip Pro e Dual.",
+    "metaDescription": "Gocase: CECILIAA dá 12%. Bagaggio: CECILIA10 dá 10%. Compare tamanhos, preços e conservação das garrafas Fresh, Flip Pro e Dual.",
     "publishedAt": "21 de novembro de 2026",
     "publishedAtISO": "2026-11-21",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/gocase/garrafa-termica-qual-escolher-parceiras-capa-v2.webp",
@@ -333273,7 +333278,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Para levar café ou chá, a Fresh da Gocase e a Dual da Bagaggio aceitam bebidas quentes, enquanto a Flip Pro atende só bebidas frias pela tampa. A Dual com alça azul de 900 ml tem o menor preço por 100 ml da tabela. Só a Gocase declara horas de conservação. Na Gocase, o cupom CECILIAA dá 5% OFF; na Bagaggio, o CECILIA10 dá 10% OFF."
+          "Para levar café ou chá, a Fresh da Gocase e a Dual da Bagaggio aceitam bebidas quentes, enquanto a Flip Pro atende só bebidas frias pela tampa. A Dual com alça azul de 900 ml tem o menor preço por 100 ml da tabela. Só a Gocase declara horas de conservação. Na Gocase, o cupom CECILIAA dá 12% OFF em compras a partir de R$ 99,90; na Bagaggio, o CECILIA10 dá 10% OFF."
         ]
       },
       {
@@ -333394,9 +333399,9 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Códigos de desconto das duas lojas",
         "paragraphs": [
-          "Na Gocase, o código é CECILIAA, com dois A no fim, e dá 5% OFF no pedido. No checkout, informe e-mail e CPF antes de digitar o código; sem isso o campo Tem um cupom? não aceita o código. As regras e o passo a passo estão na página do [cupom Gocase](/cupons/gocase) e em [como usar o cupom da Gocase](/reviews/cupom-gocase-como-usar).",
+          "Na Gocase, o código é CECILIAA, com dois A no fim, e dá 12% OFF no pedido, em compras a partir de R$ 99,90. No checkout, informe e-mail e CPF antes de digitar o código; sem isso o campo Tem um cupom? não aceita o código. As regras e o passo a passo estão na página do [cupom Gocase](/cupons/gocase) e em [como usar o cupom da Gocase](/reviews/cupom-gocase-como-usar).",
           "Na Bagaggio, o código é CECILIA10 e dá 10% OFF em todo o site. Na sacola, cole o CECILIA10 no campo Cupom de desconto e confira o desconto no resumo antes de pagar. O resumo fica em [cupom Bagaggio](/cupons/bagaggio), e o passo a passo, em [como usar o cupom da Bagaggio](/reviews/cupom-bagaggio-como-usar).",
-          "Em simulação direta sobre os preços da tabela, a Dual com alça azul de 900 ml cairia para R$ 89,91 com CECILIA10, e a Fresh de 950 ml branca ou preta ficaria em R$ 132,90 com CECILIAA, antes do frete. Confira o valor final no carrinho da loja escolhida antes de pagar."
+          "Em simulação direta sobre os preços da tabela, a Dual com alça azul de 900 ml cairia para R$ 89,91 com CECILIA10, e a Fresh de 950 ml branca ou preta ficaria em R$ 123,11 com CECILIAA, antes do frete. Confira o valor final no carrinho da loja escolhida antes de pagar."
         ]
       },
       {
@@ -333418,7 +333423,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da Bagaggio? O cupom da Bagaggio é o CECILIA10, que dá 10% OFF em todo o site oficial, inclusive no Outlet, em todas as formas de pagamento. Vale só nas garrafas da Bagaggio; o código da Gocase é outro.",
-          "Qual é o cupom da Gocase? O cupom da Gocase é o CECILIAA, com dois A no fim, que dá 5% OFF no site oficial, em todas as formas de pagamento, e soma com os preços da GoBlack. No checkout, informe e-mail e CPF antes de digitar o código.",
+          "Qual é o cupom da Gocase? O cupom da Gocase é o CECILIAA, com dois A no fim, que dá 12% OFF no site oficial em compras a partir de R$ 99,90, em todas as formas de pagamento, e soma com as promoções. No checkout, informe e-mail e CPF antes de digitar o código.",
           "Qual garrafa térmica escolher? A Dual azul com alça de 900 ml custa menos por 100 ml na tabela. Para bebida quente com horas declaradas na página, veja a Fresh. A Flip Pro atende apenas bebidas frias.",
           "Quanto tempo a garrafa térmica mantém a bebida? A Gocase declara até 24h gelada e até 12h quente na Fresh, e até 48h gelada com gelo na Flip Pro. A Bagaggio informa apenas “por horas” na página da Dual com alça, sem número exato.",
           "Posso pôr bebida quente na Flip Pro? Não: a Gocase orienta que ela seja usada somente com bebidas frias por causa do mecanismo de sucção e vedação da tampa. Para café ou chá, prefira a Fresh ou a Dual.",
@@ -389877,7 +389882,7 @@ const reviewsChunk3: unknown[] = [
     "metaDescription": "Presente de Natal para namorado ou marido por faixa de preço: body splash, camiseta, térmica e capinha, com o código de cada loja e a troca.",
     "publishedAt": "1 de dezembro de 2026",
     "publishedAtISO": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/presentes/presente-de-natal-para-namorado-ou-marido-hero-pt-v1.webp",
@@ -389901,7 +389906,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Como ler as faixas",
         "paragraphs": [
-          "A faixa vale pelo preço de tabela da loja, não pelo preço de um dia de promoção. Na Barbour's, a faixa usa o que a loja cobra fora de campanha. Os valores das tabelas abaixo são os lidos em 01/12, e cada um deve ser conferido de novo antes da compra. Os preços da tabela são sem código. CECILIALINHARES na Barbour's dá 15%, BAWEMCASACOMCECILIA na BAW, 10%, e CECILIAA na Gocase, 5%."
+          "A faixa vale pelo preço de tabela da loja, não pelo preço de um dia de promoção. Na Barbour's, a faixa usa o que a loja cobra fora de campanha. Os valores das tabelas abaixo são os lidos em 01/12, e cada um deve ser conferido de novo antes da compra. Os preços da tabela são sem código. CECILIALINHARES na Barbour's dá 15%, BAWEMCASACOMCECILIA na BAW, 10%, e CECILIAA na Gocase, 12% em compras a partir de R$ 99,90."
         ]
       },
       {
