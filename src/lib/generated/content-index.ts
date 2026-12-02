@@ -28873,7 +28873,7 @@ const reviewsChunk0: unknown[] = [
           "Sabores diferentes da mesma linha podem ter preços do dia diferentes, por isso há faixas."
         ],
         "comparisonTable": {
-          "caption": "Preço cheio da caixa e preço do dia em 26/11, sem frete. Por unidade e por grama de proteína são contas nossas; a coluna com código aplica 20% (CECILIA15, na BOLD) ou 10% (MMEMCASACOMCECILIA, na Mais Mu) sobre a tabela. A Bendu não tem desconto na página nem código nosso.",
+          "caption": "Preço cheio da caixa e preço do dia em 26/11, sem frete. Por unidade e por grama de proteína são contas nossas; a coluna com código aplica 10% sobre a tabela (CECILIA15, na BOLD, e MMEMCASACOMCECILIA, na Mais Mu). A Bendu não tem desconto na página nem código nosso.",
           "headers": [
             "Produto (caixa)",
             "Unidade e proteína",
@@ -28891,7 +28891,7 @@ const reviewsChunk0: unknown[] = [
               "R$ 179,00",
               "R$ 149 a R$ 159",
               "R$ 0,71",
-              "R$ 0,57"
+              "R$ 0,64"
             ],
             [
               "BOLD Barra 14 g, 12 un.",
@@ -28900,7 +28900,7 @@ const reviewsChunk0: unknown[] = [
               "R$ 129,00",
               "R$ 99 a R$ 109",
               "R$ 0,77",
-              "R$ 0,61"
+              "R$ 0,69"
             ],
             [
               "BOLD Crunch, 12 un.",
@@ -28909,7 +28909,7 @@ const reviewsChunk0: unknown[] = [
               "R$ 179,00",
               "R$ 159",
               "R$ 0,83",
-              "R$ 0,66"
+              "R$ 0,75"
             ],
             [
               "BOLD Wafer e Tube, 12 un.",
@@ -28918,7 +28918,7 @@ const reviewsChunk0: unknown[] = [
               "R$ 119,00",
               "R$ 89 a R$ 109",
               "R$ 0,99",
-              "R$ 0,79"
+              "R$ 0,89"
             ],
             [
               "Mais Mu Mukebar, 12 un.",
@@ -29089,7 +29089,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Como comprar com código na BOLD e na Mais Mu",
         "paragraphs": [
-          "Cada código vale só na loja dele. Na BOLD, o CECILIA15 dá 20%, apesar do 15 no nome, e o link abaixo já leva o código; as regras estão em [cupom BOLD](/cupons/bold). Na Mais Mu, o MMEMCASACOMCECILIA dá 10%, digitado no checkout; as regras estão em [cupom Mais Mu](/cupons/mais-mu). Os dois códigos entram sobre o preço em promoção, então o valor no carrinho fica abaixo do da coluna \"Com o código\" da tabela. Na Mais Mu, o Pix tira mais 3%.",
+          "Cada código vale só na loja dele. Na BOLD, o CECILIA15 deu 10% no nosso teste mais recente, apesar do 15 no nome, e o link abaixo já leva o código; as regras estão em [cupom BOLD](/cupons/bold). Na Mais Mu, o MMEMCASACOMCECILIA dá 10%, digitado no checkout; as regras estão em [cupom Mais Mu](/cupons/mais-mu). Os dois códigos entram sobre o preço em promoção, então o valor no carrinho fica abaixo do da coluna \"Com o código\" da tabela. Na Mais Mu, o Pix tira mais 3%.",
           "Na Mais Mu, a faixa do site anuncia frete grátis acima de R$ 299 em Sul, Sudeste e Centro-Oeste. Na BOLD, o frete sai pelo CEP no carrinho."
         ],
         "links": [
@@ -29126,11 +29126,12 @@ const reviewsChunk0: unknown[] = [
           "Qual barra é zero lactose entre BOLD, Bendu e Mais Mu? Só as duas linhas da Bendu declaram: a Soft Bar, com 12 g de proteína, e o Crispy Wafer, com 10 g. As linhas da BOLD, a Mukebar e o Chocowheyfer declaram lactose. O Veggie Wafer da Mais Mu não leva leite na receita, mas o alerta diz que pode conter.",
           "Quanto custa o grama de proteína em cada barra? Pela tabela de cada loja, vai de menos de um real nas barras da BOLD e na Soft Bar a perto de R$ 1,40 no Veggie Wafer e no Crispy Wafer. A conta produto a produto, com e sem código, está na primeira tabela.",
           "Entre o wafer da Mais Mu, da BOLD e da Bendu, qual muda mais no rótulo? A proteína por unidade vai de 5 g a 12 g, e o peso, de 25 g a 50 g. A BOLD e o Chocowheyfer contêm lactose e glúten, o Crispy Wafer da Bendu contém glúten e declara zero lactose, e o Veggie Wafer é sem leite na receita, mas pode conter leite.",
-          "Os códigos CECILIA15 (BOLD) e MMEMCASACOMCECILIA (Mais Mu) valem em caixas fechadas? Sim. O CECILIA15 entrou numa Caixa Mista em promoção no nosso teste, e o MMEMCASACOMCECILIA vale em todo o site da Mais Mu. Cada código vale só na loja dele; as regras estão em [cupom BOLD](/cupons/bold) e [cupom Mais Mu](/cupons/mais-mu)."
+          "Os códigos CECILIA15 (BOLD) e MMEMCASACOMCECILIA (Mais Mu) valem em caixas fechadas? Sim. O CECILIA15 entrou numa Caixa Mista e num whey em promoção no nosso teste, e o MMEMCASACOMCECILIA vale em todo o site da Mais Mu. Cada código vale só na loja dele; as regras estão em [cupom BOLD](/cupons/bold) e [cupom Mais Mu](/cupons/mais-mu).",
+          "Por que o CECILIA15 dá 10% e não 15%? O 15 vem da faixa anterior da parceria. Na Black Friday o código chegou a 20%, e percentuais maiores podem voltar em novas ações da loja; o valor que vale é o do resumo do checkout."
         ]
       }
     ],
-    "updatedAt": "2026-11-27"
+    "updatedAt": "2026-12-02"
   },
   {
     "id": 1474,
@@ -277057,6 +277058,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "18 de novembro de 2026",
     "publishedAtISO": "2026-11-18",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -277065,11 +277067,11 @@ const reviewsChunk2: unknown[] = [
     "cons": [],
     "coupon": "CECILIA15",
     "affiliate": "bold",
-    "title": "Black Friday BOLD Snacks 2026: como o cupom entra e a conta dos brindes",
+    "title": "Black Friday BOLD Snacks 2026: como o cupom entrou e a conta dos brindes",
     "seoTitle": "Black Friday BOLD Snacks 2026: cupom CECILIA15 e brindes",
     "type": "Guia de Black Friday",
-    "description": "A Black Friday da BOLD Snacks vem em fases, cada uma com regulamento. Veja o que vale na atual, como o cupom entra no preço e a conta dos brindes por faixa de valor.",
-    "metaDescription": "CECILIA15 dá 20% OFF na BOLD Snacks. Veja como o código entra na Black Friday BOLD Snacks 2026 e a conta dos brindes por faixa.",
+    "description": "A Black Friday da BOLD Snacks veio em fases, cada uma com regulamento. Veja como o cupom entrou no preço, a conta dos brindes por faixa e quanto o código dá hoje.",
+    "metaDescription": "CECILIA15 dá 10% OFF na BOLD Snacks. Veja como o código entrou na Black Friday BOLD Snacks 2026 e a conta dos brindes por faixa.",
     "image": "/images/reviews/bold/black-friday-bold-snacks-capa-v2.webp",
     "imageAlt": "Barra BOLD Mousse de Maracujá cortada, com cobertura clara e calda sendo vertida sobre ela, em cena promocional oficial sobre fundo amarelo. A arte traz o logo BOLD Snacks, a chamada “Black Friday — Ofertas e brindes” e o cupom CECILIA15.",
     "cta": {
@@ -277095,13 +277097,13 @@ const reviewsChunk2: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "O valor depois do cupom já passa da faixa de brinde que você quer.",
-        "Você conferiu o resumo do checkout e a fase continua no ar.",
-        "Você já ia comprar as caixas ou o whey, com ou sem brinde."
+        "Você já ia comprar as caixas ou o whey e confere o código no resumo do checkout.",
+        "Os 10% do CECILIA15 já bastam para a compra, sem brinde.",
+        "Você conferiu o frete e o prazo pelo seu CEP antes de fechar."
       ],
       "skipIf": [
-        "A compra só compensa pelo brinde, que tem estoque limitado e depende de uma faixa recalculada a cada troca no carrinho.",
-        "O seu total depende do desconto por quantidade, que não vale nesta fase.",
+        "A compra só compensava pelos brindes da Black Friday, que acabou.",
+        "Você contava com os 20% da campanha: no teste mais recente, o código deu 10%.",
         "O prazo de entrega aperta e você não pode esperar um atraso."
       ]
     },
@@ -277109,36 +277111,36 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Na Black Friday da BOLD Snacks, o [cupom BOLD](/cupons/bold) CECILIA15 deu 20% OFF no nosso teste, com um código por pedido. Pelo regulamento, os brindes dependem do valor dos produtos após os descontos, sem frete. O print do teste mostrou um brinde além da faixa publicada; abaixo estão a regra e o que conferir no pedido."
+          "Hoje o [cupom BOLD](/cupons/bold) CECILIA15 dá 10% OFF no nosso teste mais recente, com um código por pedido. Na Black Friday da BOLD Snacks, que já acabou, ele deu 20%, e os brindes dependiam do valor dos produtos após os descontos, sem frete. Abaixo ficam o registro da campanha e o que vale agora."
         ]
       },
       {
-        "heading": "A campanha da BOLD tem fases",
+        "heading": "A campanha da BOLD teve fases",
         "paragraphs": [
-          "A campanha no ar é a Black BOLD 2026, Fase 3: Pré-Black. Pelo regulamento, ela vale só no site oficial, até 22/11, às 23h59 de Brasília.",
-          "Cada fase tem condições próprias, independentes das outras, e a loja diz que não há prorrogação automática. A fase seguinte ainda não tinha regulamento publicado quando conferimos. Se a BOLD publicar outro, vale o outro. Leia o regulamento da fase em que você comprar."
+          "A campanha foi a Black BOLD 2026. A fase que conferimos, a Fase 3: Pré-Black, valia só no site oficial, até 22/11, às 23h59 de Brasília, pelo regulamento.",
+          "Cada fase tinha condições próprias, independentes das outras, e a loja dizia que não havia prorrogação automática. A Black Friday acabou; numa nova ação da loja, vale o regulamento dela."
         ]
       },
       {
-        "heading": "Como o cupom CECILIA15 entra",
+        "heading": "Como o cupom CECILIA15 entrou",
         "paragraphs": [
-          "O CECILIA15 é o cupom da parceria do Em Casa com Cecília na BOLD Snacks, para cliente novo e antigo. O nome tem 15, mas no nosso teste, nesta fase da campanha, o desconto foi de 20%. Depois dela o percentual pode mudar, e vale o que o resumo do checkout mostrar no dia da compra.",
-          "O código vai no campo “Código de desconto ou cartão-presente” do checkout. O caminho completo está em [como usar o cupom CECILIA15 na BOLD Snacks](/reviews/cupom-bold-snacks-como-usar), e as condições do código estão na página do cupom BOLD. O regulamento da fase diz o seguinte."
+          "O CECILIA15 é o cupom da parceria do Em Casa com Cecília na BOLD Snacks, para cliente novo e antigo. O nome tem 15. Durante a campanha, no nosso teste, o desconto foi de 20%; no teste mais recente, depois dela, foi de 10%. Vale o que o resumo do checkout mostrar no dia da compra.",
+          "O código vai no campo “Código de desconto ou cartão-presente” do checkout. O caminho completo está em [como usar o cupom CECILIA15 na BOLD Snacks](/reviews/cupom-bold-snacks-como-usar), e as condições do código estão na página do cupom BOLD. O regulamento da fase dizia o seguinte."
         ],
         "bullets": [
-          "O cupom vale sobre o preço de venda informado, também nos itens com preço promocional, e os descontos entram um depois do outro.",
-          "Vale um cupom por pedido.",
-          "O desconto progressivo por quantidade não vale nesta fase.",
-          "Incluir o produto no carrinho não garante o cupom. Confira o código, o percentual e o valor final antes de pagar."
+          "O cupom valia sobre o preço de venda informado, também nos itens com preço promocional, e os descontos entravam um depois do outro.",
+          "Valia um cupom por pedido.",
+          "O desconto progressivo por quantidade não valia nessa fase.",
+          "Incluir o produto no carrinho não garantia o cupom. Confira o código, o percentual e o valor final antes de pagar."
         ]
       },
       {
         "heading": "Os brindes por faixa",
         "paragraphs": [
-          "A loja dá brindes pelo valor total dos produtos no pedido. Cada faixa inclui os brindes da anterior."
+          "Durante a campanha, a loja dava brindes pelo valor total dos produtos no pedido. Cada faixa incluía os brindes da anterior."
         ],
         "comparisonTable": {
-          "caption": "Pelo regulamento, as faixas contam o valor dos produtos depois de todos os descontos, sem o frete.",
+          "caption": "Pelo regulamento da campanha, as faixas contavam o valor dos produtos depois de todos os descontos, sem o frete.",
           "headers": [
             "Valor dos produtos",
             "Brindes"
@@ -277159,20 +277161,20 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Pelo regulamento, o cupom e o cashback usado como abatimento entram na conta antes da faixa. Os brindes são adicionados sozinhos, sem cupom de brinde, em uma unidade de cada, e o estoque é limitado, então podem esgotar antes do fim da fase. Se você trocar um produto ou o cupom, a faixa é recalculada.",
-          "Para saber a faixa, olhe o valor depois do cupom, nunca o de vitrine."
+          "Pelo regulamento, o cupom e o cashback usado como abatimento entravam na conta antes da faixa. Os brindes eram adicionados sozinhos, sem cupom de brinde, em uma unidade de cada, e o estoque era limitado. Se você trocasse um produto ou o cupom, a faixa era recalculada.",
+          "Com a campanha encerrada, essas faixas não valem mais."
         ]
       },
       {
-        "heading": "A conta com o cupom",
+        "heading": "A conta com o cupom na campanha",
         "paragraphs": [
-          "A tabela mostra em que faixa cada carrinho cai depois dos 20%."
+          "A tabela registra em que faixa cada carrinho caía depois dos 20% da campanha. No teste mais recente, com 10%, a Caixa Mista de 21 g saiu de R$ 179,00 por R$ 161,10."
         ],
         "comparisonTable": {
-          "caption": "Valor dos produtos após 20%, sem frete e sem eventuais centavos cobrados por brindes. Apenas Caixa Mista e whey de 450 g passaram pelo carrinho; os outros cenários são cálculos. A coluna de brindes segue o regulamento, não uma garantia de checkout.",
+          "caption": "Valor dos produtos após os 20% da campanha, sem frete e sem eventuais centavos cobrados por brindes. Apenas Caixa Mista e whey de 450 g passaram pelo carrinho; os outros cenários são cálculos. A coluna de brindes seguia o regulamento, não uma garantia de checkout.",
           "headers": [
             "Carrinho",
-            "Produtos com CECILIA15 (20%)",
+            "Produtos com CECILIA15 (20%, na campanha)",
             "Faixa pelo regulamento"
           ],
           "rows": [
@@ -277214,15 +277216,15 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "No print do teste, Caixa Mista e whey somam R$ 294,40 em produtos após o cupom. O resumo também mostra coqueteleira e térmica a R$ 0,01 cada, levando o subtotal exibido a R$ 294,42. Pelo regulamento da fase, R$ 294,40 alcançaria apenas a coqueteleira. A origem dessa diferença não foi confirmada; confira os brindes discriminados no seu pedido antes de pagar.",
-          "A Caixa Mista de 21 g com a de 14 g fica em R$ 246,40 após o cupom, R$ 2,61 abaixo da primeira faixa. Trocar a caixa de 14 g por outra de 21 g eleva os produtos a R$ 286,40: são R$ 40 a mais. Faça essa troca se preferir as barras maiores, depois de conferir o brinde e o total entregue.",
-          "O próprio regulamento traz um exemplo na mesma lógica: R$ 350 em produtos com um cupom de 20% viram R$ 280, e esse valor fica na faixa da coqueteleira."
+          "No print do teste, Caixa Mista e whey somaram R$ 294,40 em produtos após o cupom. O resumo também mostrou coqueteleira e térmica a R$ 0,01 cada, levando o subtotal exibido a R$ 294,42. Pelo regulamento da fase, R$ 294,40 alcançaria apenas a coqueteleira. A origem dessa diferença não foi confirmada.",
+          "A Caixa Mista de 21 g com a de 14 g ficava em R$ 246,40 após o cupom, R$ 2,61 abaixo da primeira faixa. Trocar a caixa de 14 g por outra de 21 g levava os produtos a R$ 286,40.",
+          "O próprio regulamento trazia um exemplo na mesma lógica: R$ 350 em produtos com um cupom de 20% viravam R$ 280, e esse valor ficava na faixa da coqueteleira."
         ],
         "images": [
           {
             "src": "/images/reviews/bold/cupom-bold-checkout-com-cupom.webp",
             "alt": "Resumo do checkout da BOLD Snacks com o CECILIA15 aplicado: Caixa Mista a R$ 143,20, whey de 450 g a R$ 151,20, coqueteleira e bolsa térmica a R$ 0,01 cada e subtotal de R$ 294,42",
-            "caption": "Print do teste: R$ 294,40 em produtos e dois brindes a R$ 0,01 cada, com subtotal de R$ 294,42. A térmica aparece abaixo da faixa prevista no regulamento.",
+            "caption": "Print do teste da Black Friday, com o código a 20%: R$ 294,40 em produtos e dois brindes a R$ 0,01 cada, com subtotal de R$ 294,42. A térmica aparece abaixo da faixa prevista no regulamento.",
             "objectFit": "contain",
             "aspectRatio": 0.9164
           }
@@ -277231,14 +277233,14 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "O cupom na assinatura",
         "paragraphs": [
-          "No print do nosso teste, a caixa BOLD Mousse de Maracujá aparece com frequência de 2 meses e preço de assinatura de R$ 152,00. O CECILIA15 abate R$ 30,40, deixando subtotal de R$ 121,60, com um brinde do BOLD Club grátis. A compra única estava em R$ 179,00 na vitrine.",
+          "No teste mais recente, a Caixa Mista na assinatura mensal estava em R$ 152,00, e o CECILIA15 abateu R$ 15,20: subtotal de R$ 136,80. Durante a campanha, o print abaixo mostrou a caixa BOLD Mousse de Maracujá a cada 2 meses, com R$ 30,40 de desconto, os 20%, e um brinde do BOLD Club grátis.",
           "O print mostra o desconto no resumo de adesão, sem comprovar o preço das cobranças seguintes. A assinatura tem compromisso de dois ciclos após o prazo de arrependimento; veja os cuidados no [guia de uso do CECILIA15](/reviews/cupom-bold-snacks-como-usar) antes de aderir."
         ],
         "images": [
           {
             "src": "/images/reviews/bold/cupom-bold-assinatura-com-cupom.webp",
             "alt": "Resumo da assinatura da caixa BOLD Mousse de Maracujá com o código CECILIA15 aplicado: R$ 152,00, desconto de R$ 30,40, subtotal de R$ 121,60 e um brinde do BOLD Club a R$ 0,00",
-            "caption": "Print do nosso teste: desconto na adesão ao BOLD Club. O brinde grátis da assinatura é separado dos brindes por faixa da compra única.",
+            "caption": "Print do teste da Black Friday, com o código a 20%: desconto na adesão ao BOLD Club. O brinde grátis da assinatura era separado dos brindes por faixa da compra única.",
             "objectFit": "contain",
             "aspectRatio": 1.1157
           }
@@ -277248,28 +277250,28 @@ const reviewsChunk2: unknown[] = [
         "heading": "Cashback e pagamento",
         "bullets": [
           "**Cashback.** A loja informa que devolve até 10% do valor da compra para a próxima compra. Pela política, o cashback não se usa junto com outros cupons e não vale em produto em promoção. Não conte com os dois no mesmo pedido.",
-          "**Pagamento.** A campanha aceita cartão, Pix e os outros meios do checkout. Pelo regulamento, o Pix não pago no prazo pode cancelar o pedido e as condições da campanha."
+          "**Pagamento.** A campanha aceitava cartão, Pix e os outros meios do checkout. Pelo regulamento, o Pix não pago no prazo podia cancelar o pedido e as condições da campanha."
         ]
       },
       {
         "heading": "Prazo de entrega e o que conferir",
         "paragraphs": [
-          "A loja entrega em todo o Brasil, e o prazo e o frete saem pelo CEP no checkout. O regulamento avisa que a demanda de Black Friday pode causar atrasos.",
+          "A loja entrega em todo o Brasil, e o prazo e o frete saem pelo CEP no checkout. Durante a campanha, o regulamento avisava que a demanda de Black Friday podia causar atrasos.",
           "Segundo o perfil da marca no Reclame Aqui, o atraso na entrega é o problema mais frequente. O quadro completo está em [BOLD Snacks no Reclame Aqui: nota e reclamações](/reviews/bold-snacks-reclame-aqui-nota-reputacao)."
         ],
         "bullets": [
-          "**Antes de pagar.** Confira no resumo o código, o percentual do desconto e a faixa de brinde que o seu total alcança.",
+          "**Antes de pagar.** Confira no resumo o código, o percentual do desconto e o frete.",
           "**Depois do pedido.** Guarde o resumo e compare o pedido com o que chegou, item por item."
         ]
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "A BOLD Snacks tem Black Friday? Tem, em fases, cada uma com regulamento próprio. A fase em andamento é a Pré-Black, só no site oficial.",
-          "O cupom CECILIA15 vale na Black Friday da BOLD? No nosso teste, sim. Deu 20% durante a campanha, vale um cupom por pedido e entrou também num produto em promoção. Confira o percentual no resumo antes de pagar.",
-          "Como ganho a coqueteleira, a térmica e a bolsa? Pelo valor dos produtos depois de todos os descontos e sem o frete. A tabela do artigo traz as três faixas e a conta de cada carrinho.",
-          "O CECILIA15 dá 15% ou 20%? O nome tem 15, mas no nosso teste desta fase o desconto foi de 20%. Vale o percentual que o resumo do checkout mostrar.",
-          "O CECILIA15 vale na assinatura? Sim. No nosso teste, deu 20% na adesão ao BOLD Club. As cobranças seguintes seguem as regras da assinatura; confira a recorrência e o compromisso mínimo antes de assinar."
+          "A BOLD Snacks teve Black Friday? Teve, em fases, cada uma com regulamento próprio, só no site oficial. A campanha já acabou.",
+          "O cupom CECILIA15 valeu na Black Friday da BOLD? Sim. No nosso teste, deu 20% durante a campanha, com um cupom por pedido, e entrou também num produto em promoção. No teste mais recente, depois dela, deu 10%.",
+          "Como se ganhavam a coqueteleira, a térmica e a bolsa? Pelo valor dos produtos depois de todos os descontos e sem o frete, durante a campanha. A tabela do artigo traz as três faixas e a conta de cada carrinho.",
+          "Por que o CECILIA15 dá 10% e não 15%? O 15 vem da faixa anterior da parceria. Na Black Friday o código chegou a 20%, e percentuais maiores podem voltar em novas ações da loja; o valor que vale é o do resumo do checkout.",
+          "O CECILIA15 vale na assinatura? Sim. No teste mais recente, deu 10% na adesão ao BOLD Club, sobre o preço da assinatura. As cobranças seguintes seguem as regras da assinatura; confira a recorrência e o compromisso mínimo antes de assinar."
         ]
       }
     ]
@@ -277470,6 +277472,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "18 de novembro de 2026",
     "publishedAtISO": "2026-11-18",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -277482,7 +277485,7 @@ const reviewsChunk2: unknown[] = [
     "seoTitle": "BOLD Snacks no Reclame Aqui: nota e reclamações",
     "type": "Análise de Reputação",
     "description": "A nota da BOLD Snacks no Reclame Aqui, o que mais gera reclamação, quanto a empresa demora para responder e o que conferir no pedido antes de abrir uma queixa.",
-    "metaDescription": "O cupom CECILIA15 dá 20% OFF na BOLD Snacks. Veja a nota no Reclame Aqui, o que mais gera reclamação e o que conferir antes de pagar.",
+    "metaDescription": "O cupom CECILIA15 dá 10% OFF na BOLD Snacks. Veja a nota no Reclame Aqui, o que mais gera reclamação e o que conferir antes de pagar.",
     "image": "/images/reviews/bold/bold-snacks-reclame-aqui-nota-reputacao-capa-v2.webp",
     "imageAlt": "BOLD Crunch Morango e Chantilly cortado sobre uma tábua com morangos, com a embalagem ao fundo, em foto oficial. A capa traz o logo BOLD Snacks e a chamada “Reclame Aqui — Nota e queixas”, com o cupom CECILIA15.",
     "cta": {
@@ -277507,7 +277510,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A BOLD Snacks tinha reputação Boa e nota 7,9 no semestre consultado, com todas as 147 reclamações respondidas. Entre as avaliadas, 83,1% constavam como resolvidas; atraso na entrega liderava a aba geral, de outro período. Se decidir comprar, o cupom BOLD CECILIA15 deu 20% OFF no teste da Black Friday."
+          "A BOLD Snacks tinha reputação Boa e nota 7,9 no semestre consultado, com todas as 147 reclamações respondidas. Entre as avaliadas, 83,1% constavam como resolvidas; atraso na entrega liderava a aba geral, de outro período. Se decidir comprar, o cupom BOLD CECILIA15 deu 10% OFF no nosso teste mais recente."
         ]
       },
       {
@@ -277639,7 +277642,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Se a compra fizer sentido",
         "paragraphs": [
-          "O cupom CECILIA15 na BOLD dá 20% OFF no site oficial, para cliente novo e antigo. O nome traz um 15, mas no nosso teste no checkout, durante a Pré-Black, o desconto foi de 20%. O percentual pode mudar quando a campanha acabar. Veja onde digitar o código na página do [cupom BOLD](/cupons/bold)."
+          "O cupom CECILIA15 na BOLD dá 10% OFF no site oficial, para cliente novo e antigo, no nosso teste mais recente. O nome traz um 15; na Black Friday, o código chegou a 20%. Veja onde digitar o código na página do [cupom BOLD](/cupons/bold)."
         ]
       },
       {
@@ -277648,7 +277651,8 @@ const reviewsChunk2: unknown[] = [
           "A BOLD Snacks é confiável no Reclame Aqui? A reputação do perfil é Boa no recorte de seis meses. Ela descreve o atendimento às reclamações, e os números estão no capítulo A nota em números.",
           "A BOLD Snacks responde às reclamações? Segundo o perfil, todas as reclamações do recorte de seis meses tiveram resposta. O tempo de resposta e o índice de solução estão no capítulo Os dois lados da nota.",
           "O que fazer se o pedido da BOLD Snacks não chegou? Confira o rastreio e fale com a loja pela central de ajuda, guardando o número do pedido. Se não houver solução, procure o Reclame Aqui ou o Procon. O passo a passo está no capítulo Antes de reclamar.",
-          "O Reclame Aqui do whey é separado do das barras? Não, o perfil é da empresa e reúne todos os produtos. O capítulo Qual perfil é o da BOLD explica como reconhecer o perfil e o aviso de golpe."
+          "O Reclame Aqui do whey é separado do das barras? Não, o perfil é da empresa e reúne todos os produtos. O capítulo Qual perfil é o da BOLD explica como reconhecer o perfil e o aviso de golpe.",
+          "Por que o CECILIA15 dá 10% e não 15%? O 15 vem da faixa anterior da parceria. Na Black Friday o código chegou a 20%, e percentuais maiores podem voltar em novas ações da loja; o valor que vale é o do resumo do checkout."
         ]
       }
     ]
@@ -277668,6 +277672,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "18 de novembro de 2026",
     "publishedAtISO": "2026-11-18",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -277680,7 +277685,7 @@ const reviewsChunk2: unknown[] = [
     "seoTitle": "BOLD Snacks é confiável? CNPJ, Ferrero e site oficial",
     "type": "Editorial",
     "description": "Quem vende a BOLD Snacks, o que se sabe do acordo com a Ferrero, a nota no Reclame Aqui, como reconhecer o site oficial, o que o site diz da Anvisa e as regras de troca.",
-    "metaDescription": "Com o CECILIA15, 20% OFF na BOLD Snacks. Antes, veja quem vende, o acordo com a Ferrero, a nota no Reclame Aqui, como achar o site oficial e as trocas.",
+    "metaDescription": "Com o CECILIA15, 10% OFF na BOLD Snacks. Antes, veja quem vende, o acordo com a Ferrero, a nota no Reclame Aqui, como achar o site oficial e as trocas.",
     "image": "/images/reviews/bold/bold-snacks-e-confiavel-capa-v2.webp",
     "imageAlt": "Caixa e embalagens vermelhas de BOLD Tube Speculoos sobre tecido, em foto oficial da marca. A capa traz o logo BOLD Snacks e a chamada “É confiável?”, com o cupom CECILIA15.",
     "cta": {
@@ -277705,7 +277710,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A BOLD Snacks tem empresa identificada em Divinópolis e reputação Boa no Reclame Aqui; a entrega exige atenção. A Ferrero anunciou um acordo de aquisição, sem confirmação de fechamento entre as fontes consultadas. Se decidir comprar, comece no site oficial e confira o cupom BOLD CECILIA15, que deu 20% OFF no teste da Black Friday."
+          "A BOLD Snacks tem empresa identificada em Divinópolis e reputação Boa no Reclame Aqui; a entrega exige atenção. A Ferrero anunciou um acordo de aquisição, sem confirmação de fechamento entre as fontes consultadas. Se decidir comprar, comece no site oficial e confira o cupom BOLD CECILIA15, que deu 10% OFF no nosso teste mais recente."
         ]
       },
       {
@@ -277776,21 +277781,21 @@ const reviewsChunk2: unknown[] = [
         "heading": "O que dá para conferir e o que fica em aberto",
         "paragraphs": [
           "Dá para conferir o CNPJ na Receita, a reputação Boa no Reclame Aqui, as políticas de troca e entrega e o aviso da própria empresa sobre anúncios falsos. Ficam em aberto o desfecho do acordo com a Ferrero, o fabricante e a regularização de cada produto, que estão no rótulo, e quem vende nos marketplaces. A entrega é o ponto que mais pede atenção.",
-          "Se decidir comprar no site oficial, o [cupom BOLD](/cupons/bold) CECILIA15 deu 20% OFF no teste da Pré-Black, para cliente novo e antigo. O percentual pode mudar com a campanha. O guia de uso mostra a compra única e o print de adesão ao BOLD Club; o desconto visto nessa adesão não comprova as renovações.",
+          "Se decidir comprar no site oficial, o [cupom BOLD](/cupons/bold) CECILIA15 deu 10% OFF no nosso teste mais recente, para cliente novo e antigo; na Black Friday, chegou a 20%. O guia de uso mostra a compra única e a assinatura; o desconto visto na adesão não comprova as renovações.",
           "Este artigo é sobre a loja. O produto está em [Barra BOLD é boa?](/reviews/barra-bold-e-boa), e o passo a passo do código, no [guia de uso do CECILIA15](/reviews/cupom-bold-snacks-como-usar)."
         ],
         "images": [
           {
             "src": "/images/reviews/bold/cupom-bold-checkout-com-cupom.webp",
             "alt": "Resumo do checkout da BOLD Snacks com o código CECILIA15 aplicado: o whey de 450 g sai por R$ 151,20 e a Caixa Mista por R$ 143,20.",
-            "caption": "Resumo do checkout da BOLD Snacks com o CECILIA15 aplicado.",
+            "caption": "Print do teste da Black Friday, com o código a 20%: resumo do checkout com o CECILIA15 aplicado.",
             "objectFit": "contain",
             "aspectRatio": 0.9165
           },
           {
             "src": "/images/reviews/bold/cupom-bold-assinatura-com-cupom.webp",
             "alt": "Resumo de uma assinatura do BOLD Club com o código CECILIA15 aplicado: a caixa BOLD Mousse de Maracujá sai de R$ 152,00 para R$ 121,60, com um brinde a R$ 0,00.",
-            "caption": "Print do nosso teste: desconto aplicado na adesão ao BOLD Club.",
+            "caption": "Print do teste da Black Friday, com o código a 20%: desconto aplicado na adesão ao BOLD Club.",
             "objectFit": "contain",
             "aspectRatio": 1.1157
           }
@@ -277803,7 +277808,8 @@ const reviewsChunk2: unknown[] = [
           "A BOLD Snacks foi vendida para a Ferrero? A Ferrero anunciou no início de 2026 um acordo para comprar a marca. O Nosso Meio e a TV Sim Brasil escrevem que a operação depende do Cade, e nenhuma fonte confirma a conclusão.",
           "A BOLD Snacks é brasileira? O CNPJ é de Divinópolis (MG), e o comunicado da Ferrero fala no escritório e na fábrica da cidade.",
           "A BOLD Snacks vende no Mercado Livre? Não conferimos se a marca tem loja oficial lá. Antes de comprar, veja quem é o vendedor do anúncio. O código CECILIA15 é do site oficial.",
-          "O whey BOLD é aprovado pela Anvisa? As páginas do site não mostram número de registro nem de notificação do whey ou das barras. Quem confirma é o rótulo, com a frase de regularização e o número, e a consulta pública da Anvisa."
+          "O whey BOLD é aprovado pela Anvisa? As páginas do site não mostram número de registro nem de notificação do whey ou das barras. Quem confirma é o rótulo, com a frase de regularização e o número, e a consulta pública da Anvisa.",
+          "Por que o CECILIA15 dá 10% e não 15%? O 15 vem da faixa anterior da parceria. Na Black Friday o código chegou a 20%, e percentuais maiores podem voltar em novas ações da loja; o valor que vale é o do resumo do checkout."
         ]
       }
     ]
@@ -277835,7 +277841,7 @@ const reviewsChunk2: unknown[] = [
     "title": "Barra BOLD é boa? O que o rótulo entrega e quanto custa a proteína",
     "seoTitle": "Barra BOLD é boa? O que o rótulo e a conta mostram",
     "description": "O que o rótulo da barra BOLD entrega em cada linha, quanto custa a proteína de cada uma e para quem a conta fecha, com o resultado do cupom no nosso carrinho.",
-    "metaDescription": "CECILIA15 dá 20% OFF na BOLD Snacks. Veja o rótulo da barra BOLD, o preço por proteína e para quem a conta fecha.",
+    "metaDescription": "CECILIA15 dá 10% OFF na BOLD Snacks. Veja o rótulo da barra BOLD, o preço por proteína e para quem a conta fecha.",
     "image": "/images/reviews/bold/barra-bold-e-boa-capa-v2.webp",
     "imageAlt": "Mãos segurando uma barra BOLD Bombom Crocante aberta e escrevendo num planner sobre mesa vermelha, em cena promocional oficial. A capa traz o logo BOLD Snacks, a chamada “Barra proteica: vale a pena?” e o cupom CECILIA15.",
     "cta": {
@@ -277873,7 +277879,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "É ótima para quem quer um snack, um lanche ou um doce sem sair da dieta: a BOLD tem produtos ricos em proteína, saborosos e nutritivos, numa linha com barras, wafers, tubes e muito mais. O cupom CECILIA15 deu 20% OFF no nosso teste; compare abaixo rótulos e preços."
+          "É ótima para quem quer um snack, um lanche ou um doce sem sair da dieta: a BOLD tem produtos ricos em proteína, saborosos e nutritivos, numa linha com barras, wafers, tubes e muito mais. O cupom CECILIA15 deu 10% OFF no nosso teste mais recente; compare abaixo rótulos e preços."
         ]
       },
       {
@@ -277988,10 +277994,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "A barra BOLD vale a pena? O preço por proteína",
         "paragraphs": [
-          "A tabela aplica 20% ao preço de compra única das caixas de 12 unidades. O percentual passou pelo carrinho em duas caixas, a Mista de 21 g e o Cookies Black de 14 g; nas demais linhas, o valor é cálculo. O custo abaixo usa a proteína total declarada; três linhas incluem colágeno, sem proporção divulgada."
+          "A tabela aplica 10% ao preço de tabela das caixas de 12 unidades, na compra única. O percentual passou pelo carrinho na Caixa Mista de 21 g; nas demais linhas, o valor é cálculo. O custo abaixo usa a proteína total declarada; três linhas incluem colágeno, sem proporção divulgada."
         ],
         "comparisonTable": {
-          "caption": "Preços de vitrine de 18/11, compra única, sem frete. Caixa de 12 unidades; proteína conforme a página do produto. Os 20% são cálculo nosso, salvo nas duas caixas que passaram pelo carrinho.",
+          "caption": "Preço de tabela, compra única, sem frete. Caixa de 12 unidades; proteína conforme a página do produto. Os 10% são cálculo nosso, salvo na Caixa Mista de 21 g, que passou pelo carrinho.",
           "headers": [
             "Linha",
             "Caixa com CECILIA15",
@@ -278001,33 +278007,33 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "BOLD 21 g",
-              "R$ 143,20",
-              "R$ 11,93",
-              "R$ 56,83"
+              "R$ 161,10",
+              "R$ 13,43",
+              "R$ 63,93"
             ],
             [
               "BOLD 14 g",
-              "R$ 103,20",
-              "R$ 8,60",
-              "R$ 61,43"
+              "R$ 116,10",
+              "R$ 9,68",
+              "R$ 69,11"
             ],
             [
               "Crunch",
-              "R$ 143,20",
-              "R$ 11,93",
-              "R$ 66,30"
+              "R$ 161,10",
+              "R$ 13,43",
+              "R$ 74,58"
             ],
             [
               "Wafer",
-              "R$ 95,20",
-              "R$ 7,93",
-              "R$ 79,33"
+              "R$ 107,10",
+              "R$ 8,93",
+              "R$ 89,25"
             ],
             [
               "Tube",
-              "R$ 95,20",
-              "R$ 7,93",
-              "R$ 79,33"
+              "R$ 107,10",
+              "R$ 8,93",
+              "R$ 89,25"
             ]
           ]
         },
@@ -278035,7 +278041,7 @@ const reviewsChunk2: unknown[] = [
           {
             "src": "/images/reviews/bold/cupom-bold-checkout-com-cupom.webp",
             "alt": "Resumo do checkout da BOLD Snacks com o cupom CECILIA15 aplicado e o código mostrado embaixo de cada produto, com o valor do desconto",
-            "caption": "O CECILIA15 aplicado no checkout. O código aparece embaixo de cada produto, com o valor abatido.",
+            "caption": "O CECILIA15 aplicado no checkout, no teste da Black Friday, com o código a 20%. O código aparece embaixo de cada produto, com o valor abatido.",
             "objectFit": "contain",
             "aspectRatio": 0.916
           }
@@ -278043,7 +278049,7 @@ const reviewsChunk2: unknown[] = [
         "postParagraphs": [
           "O BOLD 21 g tem o menor custo por proteína declarada nos preços da tabela e custa mais por unidade que o BOLD 14 g. Wafer e Tube são os mais baratos por unidade. A ordem de preço não transforma leite, soja e colágeno em fontes equivalentes, nem responde qual sabor você vai preferir.",
           "Em 23/11, na Black Friday da loja, as caixas de 21 g custavam de R$ 149 a R$ 159 e as de 14 g, de R$ 99 a R$ 109, conforme o sabor. Com preços assim, a diferença por proteína entre as duas linhas encolhe, e vale refazer a conta com o preço do sabor que você vai comprar.",
-          "O [cupom BOLD](/cupons/bold) CECILIA15 vale no site oficial, para cliente novo e antigo. O nome tem 15, e o desconto dos nossos testes foi de 20%, na Pré-Black e na Black Friday da loja. No carrinho, a Caixa Mista do BOLD 21 g foi de R$ 179,00 para R$ 143,20, e, no teste mais recente, o Cookies Black 14 g foi de R$ 109,00 para R$ 87,20. O percentual pode mudar com as campanhas, então confira o resumo antes de pagar. Vale um cupom por pedido.",
+          "O [cupom BOLD](/cupons/bold) CECILIA15 vale no site oficial, para cliente novo e antigo. O nome tem 15. Na Black Friday da loja o código chegou a 20%, e no teste mais recente, fora da campanha, deu 10%: no carrinho, a Caixa Mista do BOLD 21 g foi de R$ 179,00 para R$ 161,10. Confira o resumo antes de pagar. Vale um cupom por pedido.",
           "Para comparar com outras marcas, veja o guia [barra de proteína: qual escolher](/reviews/barra-de-proteina-qual-escolher)."
         ]
       },
@@ -278069,11 +278075,12 @@ const reviewsChunk2: unknown[] = [
           "A barra BOLD vale a pena? Vale para quem compara o custo por proteína com o cupom CECILIA15: o BOLD 21 g custa menos por 100 g de proteína que Crunch, Wafer e Tube, e nas ofertas da loja a diferença por proteína entre 21 g e 14 g diminui.",
           "A barra BOLD é saudável? Saudável não é uma palavra do rótulo: o que se compara é proteína, calorias, açúcares e ingredientes de cada sabor, e o guia [Barra BOLD é saudável? Açúcar, calorias, glúten e lactose pelo rótulo](/reviews/barra-bold-saudavel-rotulo) mostra essa leitura por linha.",
           "A barra BOLD tem açúcar? A loja informa “zero açúcar adicionado”, e a tabela mostra açúcares totais de 1,6 g a 5,3 g por barra, conforme o sabor; a leitura por linha está no [guia do rótulo da barra BOLD](/reviews/barra-bold-saudavel-rotulo).",
-          "A barra BOLD tem glúten e lactose? O alerta de alérgicos de cada sabor diz que contém os dois. Quem tem doença celíaca ou intolerância à lactose segue o rótulo da embalagem e o profissional de saúde; o “pode conter” de cada linha está no [guia do rótulo da barra BOLD](/reviews/barra-bold-saudavel-rotulo)."
+          "A barra BOLD tem glúten e lactose? O alerta de alérgicos de cada sabor diz que contém os dois. Quem tem doença celíaca ou intolerância à lactose segue o rótulo da embalagem e o profissional de saúde; o “pode conter” de cada linha está no [guia do rótulo da barra BOLD](/reviews/barra-bold-saudavel-rotulo).",
+          "Por que o CECILIA15 dá 10% e não 15%? O 15 vem da faixa anterior da parceria. Na Black Friday o código chegou a 20%, e percentuais maiores podem voltar em novas ações da loja; o valor que vale é o do resumo do checkout."
         ]
       }
     ],
-    "updatedAt": "2026-11-24"
+    "updatedAt": "2026-12-02"
   },
   {
     "id": 1072,
@@ -308518,6 +308525,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "20 de novembro de 2026",
     "publishedAtISO": "2026-11-20",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -308530,7 +308538,7 @@ const reviewsChunk2: unknown[] = [
     "title": "Whey BOLD é bom? O rótulo do 3W, 450 g ou 900 g e o preço por dose com o cupom",
     "seoTitle": "Whey BOLD é bom? Rótulo, 450 g ou 900 g e preço",
     "description": "O que o rótulo do whey BOLD 3W mostra, quanta proteína vem em cada dose, se compensa o pacote de 450 g, o de 900 g ou o sachê e quanto sai com o código.",
-    "metaDescription": "CECILIA15 dá 20% OFF no whey BOLD. Veja o rótulo do 3W, a proteína por dose, 450 g ou 900 g e o preço por dose com o código.",
+    "metaDescription": "CECILIA15 dá 10% OFF no whey BOLD. Veja o rótulo do 3W, a proteína por dose, 450 g ou 900 g e o preço por dose com o código.",
     "image": "/images/reviews/bold/whey-bold-e-bom-capa-v2.webp",
     "imageAlt": "Pacote azul de Whey BOLD Cookies & Cream com um copo de shake e biscoitos na bancada, em foto oficial. A capa pergunta «Whey BOLD é bom?» e mostra o cupom CECILIA15.",
     "cta": {
@@ -308568,7 +308576,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Claro que vale: pelo rótulo, o whey BOLD é um 3W com 22 g de proteína por dose de 30 g e 0 g de açúcar adicionado, opção para quem quer proteína do leite e aceita lactose e glúten. O de 900 g reduz o custo por dose, e o cupom CECILIA15 deu 20% OFF no teste; compare tamanhos e marcas abaixo."
+          "Claro que vale: pelo rótulo, o whey BOLD é um 3W com 22 g de proteína por dose de 30 g e 0 g de açúcar adicionado, opção para quem quer proteína do leite e aceita lactose e glúten. O de 900 g reduz o custo por dose, e o cupom CECILIA15 deu 10% OFF no teste mais recente; compare tamanhos e marcas abaixo."
         ]
       },
       {
@@ -308747,7 +308755,7 @@ const reviewsChunk2: unknown[] = [
         },
         "postParagraphs": [
           "Sem código, o pacote de 900 g da BOLD fica acima do Max Titanium, da Probiótica e do Black Skull da tabela, em pote ou refil,, no mesmo valor do Dr. Peanut e abaixo do refil da Mais Mu. No pacote de 450 g e no sachê, a BOLD custa menos por proteína que os formatos equivalentes da Mais Mu.",
-          "Com os 20% do CECILIA15, o pacote de 900 g cai para R$ 39,88 por 100 g de proteína. As outras lojas também têm código nosso, de até 10%, e as contas com eles estão no [melhor whey em 2026](/reviews/melhor-whey-qual-escolher-por-objetivo)."
+          "Com os 10% do CECILIA15, o pacote de 900 g cai para R$ 44,86 por 100 g de proteína. As outras lojas também têm código nosso, de até 10%, e as contas com eles estão no [melhor whey em 2026](/reviews/melhor-whey-qual-escolher-por-objetivo)."
         ]
       },
       {
@@ -308822,7 +308830,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "O whey BOLD na assinatura BOLD Club",
         "paragraphs": [
           "No BOLD Club, o pacote de 900 g custa R$ 279,65, com entrega mensal ou a cada 2 meses. Pela nossa conta, são R$ 9,32 por dose e R$ 42,37 por 100 g de proteína, sem código. A loja pede permanência mínima de 2 ciclos. O 450 g e os sachês não mostram preço de assinatura.",
-          "Comparar a assinatura com a compra única pede atenção: o pacote de 900 g com os 20% do CECILIA15, pela nossa conta, sai a R$ 263,20, abaixo do preço da assinatura. Não testamos o CECILIA15 na assinatura do whey. Se for assinar, confira o resumo do carrinho para ver se o código entrou."
+          "Comparar a assinatura com a compra única pede atenção: o pacote de 900 g com os 10% do CECILIA15, pela nossa conta, sai a R$ 296,10, acima do preço da assinatura. Não testamos o CECILIA15 na assinatura do whey. Se for assinar, confira o resumo do carrinho para ver se o código entrou."
         ]
       },
       {
@@ -308835,11 +308843,11 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "O cupom CECILIA15 no whey BOLD",
         "paragraphs": [
-          "O [cupom BOLD](/cupons/bold) CECILIA15 vale no site oficial, para cliente novo e antigo. O nome tem 15, e o desconto do nosso teste foi de 20%, dentro da Pré-Black da loja. No carrinho, o whey de 450 g foi de R$ 189,00 para R$ 151,20, em 18/11. As contas de 20% no pacote de 900 g e nos sachês são nossas, não passaram pelo carrinho.",
-          "O percentual pode mudar quando a campanha acabar, então confira o resumo antes de pagar. Vale um cupom por pedido. O código entra no campo Código de desconto ou cartão-presente do checkout."
+          "O [cupom BOLD](/cupons/bold) CECILIA15 vale no site oficial, para cliente novo e antigo. O nome tem 15. Na Black Friday da loja o código chegou a 20%, e no teste mais recente, fora da campanha, deu 10%: no carrinho de 02/12, o whey de 450 g, em promoção, foi de R$ 189,00 para R$ 170,10. As contas de 10% no pacote de 900 g e nos sachês são nossas, não passaram pelo carrinho.",
+          "Confira o resumo antes de pagar. Vale um cupom por pedido. O código entra no campo Código de desconto ou cartão-presente do checkout."
         ],
         "comparisonTable": {
-          "caption": "Cálculo nosso com 20% de desconto sobre o preço do pacote ou do kit. Só o pacote de 450 g passou pelo carrinho.",
+          "caption": "Cálculo nosso com 10% de desconto sobre o preço do pacote ou do kit. Só o pacote de 450 g passou pelo carrinho.",
           "headers": [
             "Formato",
             "Com CECILIA15",
@@ -308849,21 +308857,21 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "Pacote de 900 g",
-              "R$ 263,20",
-              "R$ 8,77",
-              "R$ 39,88"
+              "R$ 296,10",
+              "R$ 9,87",
+              "R$ 44,86"
             ],
             [
               "Pacote de 450 g",
-              "R$ 151,20",
-              "R$ 10,08",
-              "R$ 45,82"
+              "R$ 170,10",
+              "R$ 11,34",
+              "R$ 51,55"
             ],
             [
               "Kit com 10 sachês",
-              "R$ 111,20",
-              "R$ 11,12",
-              "R$ 50,55"
+              "R$ 125,10",
+              "R$ 12,51",
+              "R$ 56,86"
             ]
           ]
         }
@@ -308875,7 +308883,8 @@ const reviewsChunk2: unknown[] = [
           "Whey BOLD é isolado ou concentrado? É um 3W: a lista traz proteína do soro do leite concentrada, isolada e hidrolisada, sem a proporção de cada uma.",
           "Quantas doses tem o whey BOLD de 900 g? A loja informa 30 doses de 30 g. O pacote de 450 g tem 15 doses, e o kit de sachês, 10.",
           "Whey BOLD tem lactose? O rótulo declara “contém lactose” e “contém glúten”. Quem tem intolerância ou doença celíaca confere o alerta impresso no pacote e fala com o profissional de saúde.",
-          "Tem cupom para o whey BOLD? O CECILIA15 vale no site oficial e deu 20% no nosso teste de carrinho no pacote de 450 g. O percentual pode mudar depois da campanha, então confira o resumo antes de pagar."
+          "Tem cupom para o whey BOLD? O CECILIA15 vale no site oficial e deu 10% no nosso teste de carrinho mais recente, no pacote de 450 g. Confira o resumo antes de pagar.",
+          "Por que o CECILIA15 dá 10% e não 15%? O 15 vem da faixa anterior da parceria. Na Black Friday o código chegou a 20%, e percentuais maiores podem voltar em novas ações da loja; o valor que vale é o do resumo do checkout."
         ]
       }
     ]
@@ -308907,7 +308916,7 @@ const reviewsChunk2: unknown[] = [
     "title": "Barra BOLD 21 g ou 14 g? A tabela de cada linha, Crunch, Wafer e Tube, e o preço por proteína",
     "seoTitle": "Barra BOLD 21 g ou 14 g? Tabela e preço por linha",
     "description": "A barra BOLD 21 g, a 14 g, o Crunch, o Wafer e o Tube lado a lado: proteína, calorias e açúcares de cada sabor e quanto custa a proteína com o código.",
-    "metaDescription": "CECILIA15 dá 20% OFF na BOLD Snacks. Veja a tabela nutricional da barra BOLD 21 g, 14 g, Crunch, Wafer e Tube, sabor a sabor, e quanto custa a proteína.",
+    "metaDescription": "CECILIA15 dá 10% OFF na BOLD Snacks. Veja a tabela nutricional da barra BOLD 21 g, 14 g, Crunch, Wafer e Tube, sabor a sabor, e quanto custa a proteína.",
     "image": "/images/reviews/bold/barra-bold-21g-ou-14g-capa-v2.webp",
     "imageAlt": "Caixa aberta de barras BOLD Bombom Crocante de 21 g de proteína, ao lado de uma foto da barra de 14 g na mão. A capa pergunta «Barra BOLD 21 g ou 14 g?» e mostra o cupom CECILIA15.",
     "cta": {
@@ -308944,7 +308953,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A BOLD 21 g é a barra de 60 g, com 21 g de proteína; a 14 g é a de 40 g, com menos calorias por unidade. O Crunch traz 18 g, e o Wafer e o Tube, 10 g. Todas contêm glúten e lactose, e o preço por grama de proteína muda conforme o sabor. No site oficial, o cupom CECILIA15 deu 20% OFF no nosso teste."
+          "A BOLD 21 g é a barra de 60 g, com 21 g de proteína; a 14 g é a de 40 g, com menos calorias por unidade. O Crunch traz 18 g, e o Wafer e o Tube, 10 g. Todas contêm glúten e lactose, e o preço por grama de proteína muda conforme o sabor. No site oficial, o cupom CECILIA15 deu 10% OFF no nosso teste mais recente."
         ]
       },
       {
@@ -309495,10 +309504,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto custa a proteína de cada linha",
         "paragraphs": [
-          "A conta é o preço da caixa dividido por 12 barras e pela proteína declarada de cada uma. Com o código, aplicamos 20% sobre o preço da caixa. Só a Caixa Mista da 21 g passou pelo carrinho (de R$ 179,00 para R$ 143,20); nas outras linhas, os 20% são conta nossa."
+          "A conta é o preço da caixa dividido por 12 barras e pela proteína declarada de cada uma. Com o código, aplicamos 10% sobre o preço de tabela da caixa. Só a Caixa Mista da 21 g passou pelo carrinho (de R$ 179,00 para R$ 161,10); nas outras linhas, os 10% são conta nossa."
         ],
         "comparisonTable": {
-          "caption": "A loja informa: preços de compra única na vitrine em 20/11, caixa de 12 unidades, sem frete. Por barra e por 100 g de proteína são cálculos nossos.",
+          "caption": "A loja informa: preço de tabela da compra única, caixa de 12 unidades, sem frete. Por barra e por 100 g de proteína são cálculos nossos.",
           "headers": [
             "Linha",
             "Caixa",
@@ -309513,46 +309522,45 @@ const reviewsChunk2: unknown[] = [
               "R$ 179,00",
               "R$ 14,92",
               "R$ 71,03",
-              "R$ 143,20",
-              "R$ 56,83"
+              "R$ 161,10",
+              "R$ 63,93"
             ],
             [
               "BOLD 14 g",
               "R$ 129,00",
               "R$ 10,75",
               "R$ 76,79",
-              "R$ 103,20",
-              "R$ 61,43"
+              "R$ 116,10",
+              "R$ 69,11"
             ],
             [
               "Crunch",
               "R$ 179,00",
               "R$ 14,92",
               "R$ 82,87",
-              "R$ 143,20",
-              "R$ 66,30"
+              "R$ 161,10",
+              "R$ 74,58"
             ],
             [
               "Wafer",
               "R$ 119,00",
               "R$ 9,92",
               "R$ 99,17",
-              "R$ 95,20",
-              "R$ 79,33"
+              "R$ 107,10",
+              "R$ 89,25"
             ],
             [
               "Tube",
               "R$ 119,00",
               "R$ 9,92",
               "R$ 99,17",
-              "R$ 95,20",
-              "R$ 79,33"
+              "R$ 107,10",
+              "R$ 89,25"
             ]
           ]
         },
         "postParagraphs": [
-          "Com o código, a barra sai a R$ 11,93 na 21 g e no Crunch, R$ 8,60 na 14 g e R$ 7,93 no Wafer e no Tube. A ordem entre as linhas não muda.",
-          "No mesmo dia, a caixa de Doce de Leite 14 g estava a R$ 99,00, e as outras de 14 g, a R$ 129,00. É o preço do dia desse sabor, e a tabela acima usa o das demais. A R$ 99,00, a caixa dá R$ 58,93 por 100 g de proteína, sem código.",
+          "Com o código, a barra sai a R$ 13,43 na 21 g e no Crunch, R$ 9,68 na 14 g e R$ 8,93 no Wafer e no Tube. A ordem entre as linhas não muda.",
           "Em 23/11, na Black Friday da loja, as caixas de 21 g custavam de R$ 149 a R$ 159 e as de 14 g, de R$ 99 a R$ 109, conforme o sabor; Crunch, a R$ 159; Wafer, de R$ 93 a R$ 109; Tube, de R$ 89 a R$ 109. Com a 21 g e a 14 g nessas faixas, a diferença por proteína entre as duas encolhe, e vale refazer a conta com o preço do sabor que você vai comprar.",
           "Quem compara com outras marcas pode ver o guia [barra de proteína: qual escolher](/reviews/barra-de-proteina-qual-escolher)."
         ]
@@ -309605,8 +309613,8 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "No nosso teste, o código valeu numa caixa de 21 g da assinatura: de R$ 152,00 para R$ 121,60. Não testamos as outras linhas na assinatura.",
-          "O [cupom BOLD](/cupons/bold) CECILIA15 vale no site oficial, para cliente novo e antigo, e um por pedido. O nome tem 15, e o desconto dos nossos testes foi de 20%, na Pré-Black e na Black Friday da loja; no mais recente, o Cookies Black 14 g foi de R$ 109,00 para R$ 87,20. O percentual pode mudar com as campanhas, então confira o resumo antes de pagar."
+          "No nosso teste, o código valeu na Caixa Mista da 21 g na assinatura mensal: de R$ 152,00 para R$ 136,80. Não testamos as outras linhas na assinatura.",
+          "O [cupom BOLD](/cupons/bold) CECILIA15 vale no site oficial, para cliente novo e antigo, e um por pedido. O nome tem 15. Na Black Friday da loja o código chegou a 20%, e no teste mais recente, fora da campanha, deu 10%: a Caixa Mista da 21 g foi de R$ 179,00 para R$ 161,10. Confira o resumo antes de pagar."
         ]
       },
       {
@@ -309624,11 +309632,12 @@ const reviewsChunk2: unknown[] = [
           "Qual sabor da barra BOLD tem menos açúcar? Nas tabelas usadas neste guia, o Bombom Crocante 14 g tem o menor valor, 1,6 g de açúcares totais; o maior é o do Chocomalte 21 g, com 5,3 g no texto da loja e 5,4 g na foto do rótulo.",
           "Quantas barras vêm na caixa da BOLD? As caixas das cinco linhas têm 12 unidades.",
           "A barra BOLD tem sabor Pistache? Na vitrine consultada, encontramos Pistache só no Tube, de 40 g e 10 g de proteína, e não na linha de 21 g.",
-          "Quais sabores tem a barra BOLD de 14 g? Bombom Crocante, Chocomalte, Cookies Black, Cookies & Cream, Doce de Leite e Trufa de Chocolate. O Mousse de Maracujá existe só na linha de 21 g."
+          "Quais sabores tem a barra BOLD de 14 g? Bombom Crocante, Chocomalte, Cookies Black, Cookies & Cream, Doce de Leite e Trufa de Chocolate. O Mousse de Maracujá existe só na linha de 21 g.",
+          "Por que o CECILIA15 dá 10% e não 15%? O 15 vem da faixa anterior da parceria. Na Black Friday o código chegou a 20%, e percentuais maiores podem voltar em novas ações da loja; o valor que vale é o do resumo do checkout."
         ]
       }
     ],
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-02"
   },
   {
     "id": 1188,
@@ -336154,7 +336163,7 @@ const reviewsChunk2: unknown[] = [
     "title": "Barra BOLD é saudável? Açúcar, calorias, glúten e lactose pelo rótulo",
     "seoTitle": "Barra BOLD é saudável? Rótulo: açúcar, glúten e lactose",
     "description": "Açúcar, calorias, glúten, lactose e leite da barra BOLD, linha por linha, como a embalagem declara, e um roteiro de cinco passos para ler o rótulo de qualquer barra.",
-    "metaDescription": "Com o CECILIA15, 20% OFF na BOLD Snacks. Veja açúcar, calorias, glúten e lactose da barra BOLD pelo rótulo de cada linha.",
+    "metaDescription": "Com o CECILIA15, 10% OFF na BOLD Snacks. Veja açúcar, calorias, glúten e lactose da barra BOLD pelo rótulo de cada linha.",
     "image": "/images/reviews/bold/barra-bold-saudavel-rotulo-hero-pt-v2.webp",
     "imageAlt": "Caixa Mista de barras BOLD de 14 g em ângulo, sobre fundo azul-esverdeado. A capa pergunta se a barra é saudável e mostra o cupom CECILIA15.",
     "cta": {
@@ -336192,7 +336201,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Pelo rótulo, a pergunta útil não é se a barra BOLD é saudável, e sim o que cada linha declara: açúcares totais, calorias, glúten, lactose, leite e soja. Todas as linhas lidas declaram glúten e lactose, nenhuma se diz vegana, e a tabela de cada sabor está no guia da barra BOLD 21 g ou 14 g. No site oficial, o cupom CECILIA15 deu 20% OFF no nosso teste."
+          "Pelo rótulo, a pergunta útil não é se a barra BOLD é saudável, e sim o que cada linha declara: açúcares totais, calorias, glúten, lactose, leite e soja. Todas as linhas lidas declaram glúten e lactose, nenhuma se diz vegana, e a tabela de cada sabor está no guia da barra BOLD 21 g ou 14 g. No site oficial, o cupom CECILIA15 deu 10% OFF no nosso teste mais recente."
         ]
       },
       {
@@ -336421,8 +336430,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Preço da barra BOLD com o código",
         "paragraphs": [
-          "A conta do preço por barra e por proteína de cada linha, com o código, está no guia [Barra BOLD 21 g ou 14 g?](/reviews/barra-bold-21g-ou-14g), feita sobre os preços de vitrine da data indicada lá, que não são os de hoje. O [cupom BOLD](/cupons/bold) CECILIA15 vale no site oficial, para cliente novo e antigo, e a loja aceita um cupom por pedido.",
-          "O nome tem 15, e o desconto do nosso teste mais recente foi de 20%: a caixa de Cookies Black 14 g, a R$ 109,00 em 23/11, foi a R$ 87,20 no checkout. O percentual pode mudar com as campanhas da loja, então confira o resumo antes de pagar."
+          "A conta do preço por barra e por proteína de cada linha, com o código, está no guia [Barra BOLD 21 g ou 14 g?](/reviews/barra-bold-21g-ou-14g), feita sobre o preço de tabela das caixas. O [cupom BOLD](/cupons/bold) CECILIA15 vale no site oficial, para cliente novo e antigo, e a loja aceita um cupom por pedido.",
+          "O nome tem 15. Na Black Friday da loja o código chegou a 20%, e no teste mais recente, fora da campanha, deu 10%: a Caixa Mista da 21 g, a R$ 179,00, foi a R$ 161,10 no checkout. Confira o resumo antes de pagar."
         ],
         "images": [
           {
@@ -336445,16 +336454,17 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual é o cupom da BOLD Snacks? O CECILIA15 dá 20% OFF no site oficial, para cliente novo e antigo, no nosso teste mais recente. O nome tem 15, o percentual pode mudar com as campanhas da loja, e vale um cupom por pedido.",
+          "Qual é o cupom da BOLD Snacks? O CECILIA15 deu 10% OFF no site oficial, para cliente novo e antigo, no nosso teste mais recente. Vale um cupom por pedido.",
           "A barra BOLD tem açúcar? A loja informa “zero açúcar adicionado”, mas zero adicionado não é zero açúcar: os açúcares totais de cada sabor estão na tabela do capítulo sobre açúcar.",
           "A barra BOLD tem glúten e lactose? O alerta de todos os sabores lidos diz que contém os dois. Quem tem doença celíaca ou intolerância à lactose segue o rótulo da embalagem e o profissional de saúde.",
           "A barra BOLD é vegana? Não encontramos barra BOLD que se declare vegana ou sem leite e lactose; todas as linhas declaram leite e derivados.",
           "Quantas barras BOLD posso comer por dia? A marca indica, para adultos a partir de 19 anos, até duas unidades por dia ou conforme o profissional de saúde. É a indicação da loja, não uma recomendação nossa.",
-          "Qual barra BOLD tem mais proteína? A BOLD 21 g, com 21 g por barra de 60 g. A tabela de cada sabor está no guia [Barra BOLD 21 g ou 14 g?](/reviews/barra-bold-21g-ou-14g)."
+          "Qual barra BOLD tem mais proteína? A BOLD 21 g, com 21 g por barra de 60 g. A tabela de cada sabor está no guia [Barra BOLD 21 g ou 14 g?](/reviews/barra-bold-21g-ou-14g).",
+          "Por que o CECILIA15 dá 10% e não 15%? O 15 vem da faixa anterior da parceria. Na Black Friday o código chegou a 20%, e percentuais maiores podem voltar em novas ações da loja; o valor que vale é o do resumo do checkout."
         ]
       }
     ],
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-02"
   },
   {
     "id": 1312,
@@ -352520,7 +352530,7 @@ const reviewsChunk2: unknown[] = [
     },
     "publishedAt": "25 de novembro de 2026",
     "publishedAtISO": "2026-11-25",
-    "updatedAt": "2026-11-25",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/bold/bold-snacks-e-boa-hero-pt.webp",
@@ -352534,7 +352544,7 @@ const reviewsChunk2: unknown[] = [
     "title": "BOLD Snacks é boa? O que comprar entre barras, wafers, tubes e whey",
     "seoTitle": "BOLD Snacks é boa? Barras, wafers, tubes e whey",
     "description": "Como montar seu primeiro pedido na BOLD Snacks entre barras, wafers, tubes e whey, quanto custa cada formato com o CECILIA15 e o que conferir no rótulo.",
-    "metaDescription": "O CECILIA15 deu 20% OFF na BOLD Snacks no teste. Compare barras, wafers, tubes e whey para escolher o que vai no primeiro pedido.",
+    "metaDescription": "O CECILIA15 deu 10% OFF na BOLD Snacks no teste. Compare barras, wafers, tubes e whey para escolher o que vai no primeiro pedido.",
     "cta": {
       "label": "Ir para a BOLD Snacks",
       "text": "Escolha os formatos para o seu primeiro pedido no site oficial da BOLD Snacks e digite CECILIA15 no campo Código de desconto ou cartão-presente no checkout.",
@@ -352578,7 +352588,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Sim, a BOLD Snacks é boa para quem busca variedade entre snacks prontos (barras de 21 g e 14 g, Crunch, Wafer e Tube) e whey em sachês ou pacote. O cupom CECILIA15 deu 20% OFF no teste do site oficial, para cliente novo e antigo. Veja abaixo qual formato cabe no primeiro pedido."
+          "Sim, a BOLD Snacks é boa para quem busca variedade entre snacks prontos (barras de 21 g e 14 g, Crunch, Wafer e Tube) e whey em sachês ou pacote. O cupom CECILIA15 deu 10% OFF no nosso teste mais recente no site oficial, para cliente novo e antigo. Veja abaixo qual formato cabe no primeiro pedido."
         ]
       },
       {
@@ -352629,70 +352639,70 @@ const reviewsChunk2: unknown[] = [
           "As caixas mistas de Wafer, Tube e da barra de 14 g pedem o menor desembolso inicial, enquanto a barra de 21 g e o whey em pacote reduzem o custo quando você olha para uma porção maior de proteína por unidade ou dose."
         ],
         "comparisonTable": {
-          "caption": "Preços de vitrine e testes no checkout do site oficial em 25/11/2026 para o CEP 01310-100, antes do frete. Caixa Mista 21 g, Wafer Caixa Mista e Whey 450 g passaram pelo carrinho com o cupom CECILIA15; os demais itens usam simulação de 20% sobre o preço de vitrine.",
+          "caption": "Preços de vitrine do site oficial, antes do frete. A Caixa Mista de 21 g e o whey de 450 g passaram pelo carrinho com o CECILIA15 a 10%; os demais itens são simulação de 10% sobre a vitrine.",
           "headers": [
             "Produto e apresentação",
             "Vitrine",
-            "Com CECILIA15 (20%)",
+            "Com CECILIA15 (10%)",
             "Por unidade ou dose",
             "Origem do dado"
           ],
           "rows": [
             [
               "BOLD Caixa Mista (12 barras 60 g, 21 g proteína)",
-              "R$ 159,00",
-              "R$ 127,20",
-              "R$ 10,60 / barra",
+              "R$ 179,00",
+              "R$ 161,10",
+              "R$ 13,43 / barra",
               "Testado no carrinho"
             ],
             [
               "BOLD Caixa Mista 14g (12 barras 40 g, 14 g proteína)",
-              "R$ 109,00",
-              "R$ 87,20",
-              "R$ 7,27 / barra",
-              "Simulação de 20%"
+              "R$ 129,00",
+              "R$ 116,10",
+              "R$ 9,68 / barra",
+              "Simulação de 10%"
             ],
             [
               "BOLD Crunch Caixa Mista (12 barras 60 g, 18 g proteína)",
               "R$ 159,00",
-              "R$ 127,20",
-              "R$ 10,60 / barra",
-              "Simulação de 20%"
+              "R$ 143,10",
+              "R$ 11,93 / barra",
+              "Simulação de 10%"
             ],
             [
               "BOLD Wafer Caixa Mista (12 un., 10 g proteína)",
-              "R$ 109,00",
-              "R$ 87,20",
-              "R$ 7,27 / un.",
-              "Testado no carrinho"
+              "R$ 119,00",
+              "R$ 107,10",
+              "R$ 8,93 / un.",
+              "Simulação de 10%"
             ],
             [
               "BOLD Tube Caixa Mista (12 un., 10 g proteína)",
-              "R$ 109,00",
-              "R$ 87,20",
-              "R$ 7,27 / un.",
-              "Simulação de 20%"
+              "R$ 119,00",
+              "R$ 107,10",
+              "R$ 8,93 / un.",
+              "Simulação de 10%"
             ],
             [
               "BOLD Whey Caixa Mista (10 sachês 30 g, 5 sabores, 22 g proteína)",
               "R$ 139,00",
-              "R$ 111,20",
-              "R$ 11,12 / dose",
-              "Simulação de 20%"
+              "R$ 125,10",
+              "R$ 12,51 / dose",
+              "Simulação de 10%"
             ],
             [
               "BOLD Whey Chocolate ao Leite 450g (15 doses 30 g, 22 g proteína)",
               "R$ 189,00",
-              "R$ 151,20",
-              "R$ 10,08 / dose",
+              "R$ 170,10",
+              "R$ 11,34 / dose",
               "Testado no carrinho"
             ]
           ]
         },
         "postParagraphs": [
-          "Conta nossa: no carrinho testado, a Caixa Mista de 21 g e o pacote de Whey 450 g juntos caíram de R$ 348,00 para R$ 278,40 com o CECILIA15, com entrega grátis pela Mandaê Econômico.",
-          "Entre as caixas, a de 21 g custa R$ 40,00 a mais que as de 14 g, Wafer e Tube depois do desconto, mas traz 252 g de proteína na caixa, contra 168 g na de 14 g e 120 g em Wafer e Tube.",
-          "No whey, o pacote de 450 g sai R$ 40,00 acima da caixa de sachês, rende cinco doses a mais e baixa o custo em R$ 1,04 por preparo."
+          "No teste mais recente, a Caixa Mista de 21 g caiu de R$ 179,00 para R$ 161,10 com o CECILIA15. O whey de 450 g, em promoção na vitrine de R$ 209,00 por R$ 189,00, saiu por R$ 170,10 no mesmo teste: o código entra sobre o preço promocional.",
+          "Entre as caixas, depois do desconto, a de 21 g custa R$ 45,00 a mais que a de 14 g e R$ 54,00 a mais que Wafer e Tube, mas traz 252 g de proteína na caixa, contra 168 g na de 14 g e 120 g em Wafer e Tube.",
+          "No whey, o pacote de 450 g sai R$ 45,00 acima da caixa de sachês, rende cinco doses a mais e baixa o custo em R$ 1,17 por preparo."
         ]
       },
       {
@@ -352708,9 +352718,9 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Onde o cupom CECILIA15 muda o pedido, frete e cashback",
         "paragraphs": [
-          "O cupom CECILIA15 tirou 20% sobre os preços de venda atuais nos nossos testes de carrinho, embora leve 15 no nome por conta do identificador da parceria. Ele vale no site oficial para clientes novos e antigos, em todas as formas de pagamento, com limite de um cupom por pedido.",
-          "Como o percentual aplicado pode mudar com as campanhas da loja, confira sempre o desconto exibido no resumo antes de pagar. Já o cashback da loja (de até 10% de crédito para a compra seguinte, com validade de 60 a 120 dias e limite de abatimento de até 30%) não vale em itens em promoção nem acumula automaticamente com cupons, pelas regras da política de cashback do site. Regra prática, sem teste nosso: pelo regulamento da loja, trate os 20% do cupom como o abatimento imediato do pedido e não conte com saldo de cashback somado na mesma compra.",
-          "No frete, valor e prazo saem pelo CEP no checkout. A loja exibia frete grátis acima de R$ 99, e no teste com uma única caixa de Wafer a entrega continuou grátis mesmo depois de o cupom baixar o total para R$ 87,20. Como essa faixa é promocional, simule o seu CEP no carrinho já com o código aplicado. Se precisar desistir ou trocar, a loja prevê devolução em até 7 dias a contar da entrega, com embalagem original de lacre intacto e todos os itens do pedido."
+          "O cupom CECILIA15 tirou 10% sobre o preço de venda no nosso teste mais recente, embora leve 15 no nome por conta do identificador da parceria; na Black Friday, chegou a 20%. Ele vale no site oficial para clientes novos e antigos, em todas as formas de pagamento, com limite de um cupom por pedido.",
+          "Como o percentual aplicado pode mudar com as campanhas da loja, confira sempre o desconto exibido no resumo antes de pagar. Já o cashback da loja (de até 10% de crédito para a compra seguinte, com validade de 60 a 120 dias e limite de abatimento de até 30%) não vale em itens em promoção nem acumula automaticamente com cupons, pelas regras da política de cashback do site. Regra prática, sem teste nosso: pelo regulamento da loja, trate os 10% do cupom como o abatimento imediato do pedido e não conte com saldo de cashback somado na mesma compra.",
+          "No frete, valor e prazo saem pelo CEP no checkout. O cupom não dá frete grátis; a faixa do site anuncia frete grátis acima de R$ 249, e no teste mais recente um pedido de R$ 268,00 (a Caixa Mista com a creatina de 300 g) caiu para R$ 241,20 e manteve a entrega grátis num CEP de São Paulo. Como essa faixa é promocional, simule o seu CEP no carrinho já com o código aplicado. Se precisar desistir ou trocar, a loja prevê devolução em até 7 dias a contar da entrega, com embalagem original de lacre intacto e todos os itens do pedido."
         ],
         "bullets": [
           "No site oficial, adicione os produtos ao carrinho e clique em FINALIZAR na gaveta (feche eventual popup de pré-venda).",
@@ -352724,7 +352734,7 @@ const reviewsChunk2: unknown[] = [
           {
             "src": "/images/reviews/bold/cupom-bold-checkout-com-cupom.webp",
             "alt": "Resumo do checkout da BOLD Snacks com o cupom CECILIA15 aplicado embaixo de cada produto e o desconto exibido no total",
-            "caption": "Exemplo anterior no checkout da BOLD Snacks: o código CECILIA15 aparece embaixo de cada item com o valor abatido.",
+            "caption": "Print do teste da Black Friday, com o código a 20%: o CECILIA15 aparece embaixo de cada item com o valor abatido.",
             "objectFit": "contain",
             "aspectRatio": 0.9165
           }
@@ -352733,7 +352743,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Por que vale a pena comprar na BOLD Snacks e para quem indicamos",
         "paragraphs": [
-          "A BOLD Snacks vale a pena para quem quer montar uma rotina prática de lanches proteicos prontos ou complementar o pedido com whey em pó direto do site oficial, usando os 20% testados com o CECILIA15 em cima dos preços de vitrine.",
+          "A BOLD Snacks vale a pena para quem quer montar uma rotina prática de lanches proteicos prontos ou complementar o pedido com whey em pó direto do site oficial, usando os 10% testados com o CECILIA15 sobre o preço de venda.",
           "Para experimentar sabores no primeiro pedido, a Caixa Mista de 21 g entrega mais proteína declarada por barra, enquanto as caixas de 14 g, Wafer e Tube reduzem o desembolso de entrada por caixa; no whey, o display com 10 sachês evita arriscar um pacote fechado de um único sabor, e o pacote de 450 g diminui o valor por dose para quem já escolheu o sabor fixo. Antes de fechar, valide glúten, lactose, açúcares totais e o frete pelo CEP com o [cupom BOLD](/cupons/bold)."
         ],
         "emphasis": "Nossa indicação: para uma primeira cesta equilibrada, combine uma caixa mista no formato que cabe no seu orçamento com os 10 sachês de whey se quiser testar sabores ou o pacote de 450 g se já definiu um sabor, sempre conferindo rótulo e frete após o CECILIA15.",
@@ -352752,11 +352762,12 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "A BOLD Snacks é boa? Sim, compensa para quem busca variedade de snacks proteicos em caixas mistas (barras de 21 g e 14 g, Crunch, Wafer e Tube) e whey em sachês ou pacote, com tabelas publicadas por sabor e 20% OFF testados com o cupom CECILIA15. O cuidado principal é conferir os avisos de glúten e lactose e simular o frete pelo CEP.",
-          "Qual é o cupom da BOLD Snacks? O cupom da parceria é o CECILIA15, que aplicou 20% OFF nos nossos testes no site oficial, para clientes novos e antigos e em todas as formas de pagamento. Embora tenha 15 no nome, o percentual pode variar com as campanhas da loja, com limite de um cupom por pedido.",
+          "A BOLD Snacks é boa? Sim, compensa para quem busca variedade de snacks proteicos em caixas mistas (barras de 21 g e 14 g, Crunch, Wafer e Tube) e whey em sachês ou pacote, com tabelas publicadas por sabor e 10% OFF testados com o cupom CECILIA15. O cuidado principal é conferir os avisos de glúten e lactose e simular o frete pelo CEP.",
+          "Qual é o cupom da BOLD Snacks? O cupom da parceria é o CECILIA15, que deu 10% OFF no nosso teste mais recente no site oficial, para clientes novos e antigos e em todas as formas de pagamento, com limite de um cupom por pedido.",
+          "Por que o CECILIA15 dá 10% e não 15%? O 15 vem da faixa anterior da parceria. Na Black Friday o código chegou a 20%, e percentuais maiores podem voltar em novas ações da loja; o valor que vale é o do resumo do checkout.",
           "O que escolher primeiro entre caixa mista de barras, Wafer, Tube e whey? As caixas mistas de Wafer, Tube e da barra de 14 g pedem o menor desembolso inicial por caixa de 12 unidades, enquanto a de 21 g entrega mais proteína por barra. No whey, a caixa com 10 sachês serve para provar cinco sabores, e o pacote de 450 g reduz o custo por dose para quem já fechou um sabor, como mostra a tabela acima.",
           "Os produtos da BOLD Snacks têm glúten, lactose e açúcar? Os itens lidos nas páginas oficiais declaram que contêm glúten e lactose, além de leite e soja na maioria das versões. Mesmo nos produtos anunciados como zero açúcar adicionado, a tabela traz açúcares totais por porção, e dúvidas de consumo vão ao médico ou nutricionista.",
-          "O cupom CECILIA15 acumula com cashback ou tira o frete grátis? Pela política da loja, o cashback de até 10% para a próxima compra não vale em itens em promoção nem acumula automaticamente com cupons. O frete grátis depende da faixa promocional e do CEP; no nosso teste, ele continuou valendo depois do desconto."
+          "O cupom CECILIA15 acumula com cashback ou tira o frete grátis? Pela política da loja, o cashback de até 10% para a próxima compra não vale em itens em promoção nem acumula automaticamente com cupons. O cupom não dá frete grátis: ele depende da faixa do site e do CEP. No nosso teste mais recente, um pedido acima da faixa manteve a entrega grátis depois do desconto."
         ]
       }
     ]
