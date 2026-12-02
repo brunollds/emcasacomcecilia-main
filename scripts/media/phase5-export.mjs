@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto';
+import { existsSync } from 'node:fs';
 import { readFile } from 'node:fs/promises';
-import { execFile } from 'node:child_process';
+import { execFile, execFileSync } from 'node:child_process';
 import { promisify } from 'node:util';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -149,10 +150,102 @@ function assertManifestShape(manifest) {
   }
 }
 
-function assertMonotonicBaseline(currentMap, currentManifest, baselineMap, baselineManifest, fallback) {
+export const RETIRED_LEDGER_PATH = 'scripts/media/retired-media.json';
+const RETIRED_REMOTE_KEY = /^v1\/(image|video)\/([a-f0-9]{64})\/[A-Za-z0-9][A-Za-z0-9._-]{0,254}$/;
+const RETIRED_IDENTITY = ['source_path', 'media_kind', 'mime', 'bytes', 'sha256', 'remote_key', 'remote_url'];
+
+export function emptyRetiredLedger() {
+  return { version: 1, retired: [] };
+}
+
+function assertRetiredShape(ledger, label) {
+  if (!ledger || ledger.version !== 1 || !Array.isArray(ledger.retired)) fail(`${label} retired ledger must be version 1 with a retired array`);
+  const seen = new Set();
+  for (const entry of ledger.retired) {
+    const url = entry?.local_url;
+    if (typeof url !== 'string' || !/^\/(?:images|videos)\//.test(url)) fail(`${label} retired ledger has an invalid local_url`);
+    if (seen.has(url)) fail(`retired ledger lists ${url} twice`);
+    seen.add(url);
+    if (entry.source_path !== `public${url}`) fail(`retired source_path mismatch: ${url}`);
+    const key = RETIRED_REMOTE_KEY.exec(entry.remote_key ?? '');
+    if (!key || key[1] !== entry.media_kind || key[2] !== entry.sha256) fail(`retired remote_key does not match kind and SHA-256: ${url}`);
+    if (entry.remote_url !== `https://cdn.emcasacomcecilia.com/${entry.remote_key}`) fail(`retired remote_url mismatch: ${url}`);
+    if (!Number.isSafeInteger(entry.bytes) || entry.bytes <= 0) fail(`retired byte count invalid: ${url}`);
+    if (typeof entry.was_mapped !== 'boolean') fail(`retired was_mapped must be a boolean: ${url}`);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(entry.retired_at ?? '')) fail(`retired_at must be YYYY-MM-DD: ${url}`);
+    if (typeof entry.reason !== 'string' || !entry.reason.trim()) fail(`retired reason is required: ${url}`);
+    if (!/^[a-f0-9]{40}$/.test(entry.recovery_commit ?? '')) fail(`retired recovery_commit must be a full commit SHA: ${url}`);
+  }
+}
+
+// O registro de aposentadoria é a única porta para uma mídia sair do mapa e do manifesto. Só cresce;
+// cada entrada nova copia a identidade que o manifesto tinha na base, aponta um commit que guarda os
+// mesmos bytes (para restaurar) e exige a mídia fora do mapa, do manifesto e do original.
+// isPresent(sourcePath) e recoveryDigest(commit, sourcePath) vêm de quem chama: o disco, o índice ou
+// a árvore do candidato.
+export function validateRetiredLedger({ retired, baselineRetired, map, manifest, baselineMap, baselineManifest, isPresent, recoveryDigest }) {
+  assertRetiredShape(retired, 'current');
+  assertRetiredShape(baselineRetired, 'baseline');
+  if (retired.retired.length < baselineRetired.retired.length) fail('retired ledger is append-only: entries were removed');
+  baselineRetired.retired.forEach((entry, index) => {
+    if (JSON.stringify(entry) !== JSON.stringify(retired.retired[index])) fail(`retired ledger is append-only: ${entry.local_url} changed or moved`);
+  });
+  const manifestUrls = new Set(manifest.assets.map((asset) => asset.local_url));
+  const baselineAssets = new Map(baselineManifest.assets.map((asset) => [asset.local_url, asset]));
+  for (const entry of retired.retired) {
+    if (Object.hasOwn(map, entry.local_url)) fail(`retired media is still mapped: ${entry.local_url}`);
+    if (manifestUrls.has(entry.local_url)) fail(`retired media is still in the manifest: ${entry.local_url}`);
+    if (isPresent(entry.source_path)) fail(`retired media original is still present: ${entry.source_path}`);
+  }
+  for (const entry of retired.retired.slice(baselineRetired.retired.length)) {
+    const before = baselineAssets.get(entry.local_url);
+    if (!before) fail(`retired media was not in the baseline manifest: ${entry.local_url}`);
+    for (const field of RETIRED_IDENTITY) {
+      if (entry[field] !== before[field]) fail(`retired ${field} differs from the baseline manifest: ${entry.local_url}`);
+    }
+    const wasMapped = Object.hasOwn(baselineMap, entry.local_url);
+    if (entry.was_mapped !== wasMapped) fail(`retired was_mapped differs from the baseline map: ${entry.local_url}`);
+    if (wasMapped && baselineMap[entry.local_url] !== entry.remote_url) fail(`retired remote_url differs from the baseline map: ${entry.local_url}`);
+    const recovered = recoveryDigest(entry.recovery_commit, entry.source_path);
+    if (!recovered || recovered.bytes !== entry.bytes || recovered.sha256 !== entry.sha256) {
+      fail(`retired recovery_commit does not hold the retired bytes: ${entry.local_url}`);
+    }
+  }
+  return new Map(retired.retired.map((entry) => [entry.local_url, entry]));
+}
+
+// Mídia verificada no CDN não some do manifesto sem passar pelo registro.
+function assertVerifiedManifestMonotonic(manifest, baselineManifest, retiredByUrl) {
+  const current = new Set(manifest.assets.map((asset) => asset.local_url));
+  for (const asset of baselineManifest.assets) {
+    if (asset.verification_status !== 'verified' || current.has(asset.local_url) || retiredByUrl.has(asset.local_url)) continue;
+    fail(`verified manifest entry removed without retirement: ${asset.local_url}`);
+  }
+}
+
+export function gitBlobDigest(repoRoot, revision, relativePath) {
+  try {
+    const contents = execFileSync('git', ['show', `${revision}:${gitPath(relativePath)}`], { cwd: repoRoot, maxBuffer: 256 * 1024 * 1024, stdio: ['ignore', 'pipe', 'ignore'] });
+    return { bytes: contents.length, sha256: createHash('sha256').update(contents).digest('hex') };
+  } catch {
+    return null;
+  }
+}
+
+function readHeadJsonOptional(repoRoot, headSha, relativePath, fallback) {
+  try {
+    return JSON.parse(execFileSync('git', ['show', `${headSha}:${gitPath(relativePath)}`], { cwd: repoRoot, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024, stdio: ['ignore', 'pipe', 'ignore'] }));
+  } catch (error) {
+    if (error instanceof SyntaxError) fail(`Git HEAD baseline ${relativePath} is not valid JSON`);
+    return fallback;
+  }
+}
+
+function assertMonotonicBaseline(currentMap, currentManifest, baselineMap, baselineManifest, fallback, retiredByUrl) {
   const baselineAssets = new Map((baselineManifest.assets ?? []).map((asset) => [asset.local_url, asset]));
   const currentAssets = new Map((currentManifest.assets ?? []).map((asset) => [asset.local_url, asset]));
   for (const [localUrl, baselineRemoteUrl] of Object.entries(baselineMap)) {
+    if (retiredByUrl.has(localUrl)) continue;
     const baselineAsset = baselineAssets.get(localUrl);
     const currentAsset = currentAssets.get(localUrl);
     if (!baselineAsset || !currentAsset) fail(`previously exported manifest entry removed: ${localUrl}`);
@@ -169,7 +262,8 @@ function assertMonotonicBaseline(currentMap, currentManifest, baselineMap, basel
   }
 }
 
-export async function validatePhase5({ repoRoot = DEFAULT_REPO_ROOT, manifestPath = 'data/media-manifest.json', mapPath = 'src/lib/generated/media-delivery-map.json', attributesPath = '.gitattributes', fallbackPath = 'scripts/media/local-fallback-media.json', manifestValue, mapValue, attributesValue, fallbackValue } = {}) {
+// presenceRoot: onde conferir que o original aposentado saiu (o disco, ou a árvore extraída do candidato).
+export async function validatePhase5({ repoRoot = DEFAULT_REPO_ROOT, manifestPath = 'data/media-manifest.json', mapPath = 'src/lib/generated/media-delivery-map.json', attributesPath = '.gitattributes', fallbackPath = 'scripts/media/local-fallback-media.json', retiredPath = RETIRED_LEDGER_PATH, manifestValue, mapValue, attributesValue, fallbackValue, retiredValue, presenceRoot } = {}) {
   const resolvedRoot = path.resolve(repoRoot);
   const manifest = manifestValue ?? await readJson(resolvedRoot, manifestPath);
   const map = mapValue ?? await readJson(resolvedRoot, mapPath);
@@ -194,7 +288,28 @@ export async function validatePhase5({ repoRoot = DEFAULT_REPO_ROOT, manifestPat
   } catch (error) {
     fail(`delivery map is invalid: ${error.message}`);
   }
-  assertMonotonicBaseline(map, manifest, baselineMap, baselineManifest, fallback);
+  let retired = retiredValue;
+  if (retired === undefined) {
+    try {
+      retired = JSON.parse(await readFile(path.join(resolvedRoot, retiredPath), 'utf8'));
+    } catch (error) {
+      if (error.code !== 'ENOENT') fail(`cannot read retired ledger: ${error.message}`);
+      retired = emptyRetiredLedger();
+    }
+  }
+  const presence = path.resolve(presenceRoot ?? resolvedRoot);
+  const retiredByUrl = validateRetiredLedger({
+    retired,
+    baselineRetired: readHeadJsonOptional(resolvedRoot, headSha, retiredPath, emptyRetiredLedger()),
+    map,
+    manifest,
+    baselineMap,
+    baselineManifest,
+    isPresent: (sourcePath) => existsSync(path.join(presence, sourcePath)),
+    recoveryDigest: (commit, sourcePath) => gitBlobDigest(resolvedRoot, commit, sourcePath),
+  });
+  assertMonotonicBaseline(map, manifest, baselineMap, baselineManifest, fallback, retiredByUrl);
+  assertVerifiedManifestMonotonic(manifest, baselineManifest, retiredByUrl);
   const mapEntries = Object.entries(map);
   if (new Set(mapEntries.map(([localUrl]) => localUrl)).size !== mapEntries.length) fail('delivery map contains duplicate local URLs');
 

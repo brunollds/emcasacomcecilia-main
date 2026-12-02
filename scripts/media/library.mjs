@@ -440,12 +440,13 @@ async function collectAsset(filePath, sourcePath, localUrl, {
   };
 }
 
-async function buildReferenceIndex({ repoRoot, excludedPaths = [] }) {
+export async function buildReferenceIndex({ repoRoot, excludedPaths = [], extraSkipDirectories = [] }) {
   const excluded = new Set(excludedPaths.map((entry) => toPosix(path.resolve(repoRoot, entry))));
+  const skipDirectories = new Set([...IGNORED_REFERENCE_DIRS, ...extraSkipDirectories]);
   const index = [];
-  for (const filePath of await walkFiles(repoRoot, { skipDirectories: IGNORED_REFERENCE_DIRS })) {
+  for (const filePath of await walkFiles(repoRoot, { skipDirectories })) {
     const relative = toPosix(path.relative(repoRoot, filePath));
-    if (relative.split('/').some((part) => IGNORED_REFERENCE_DIRS.has(part))) continue;
+    if (relative.split('/').some((part) => skipDirectories.has(part))) continue;
     if (!TEXT_REFERENCE_EXTENSIONS.has(path.extname(filePath).toLowerCase())) continue;
     if (excluded.has(toPosix(path.resolve(filePath)))) continue;
     const contents = await readFile(filePath);
