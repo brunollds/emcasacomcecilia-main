@@ -660,12 +660,10 @@ const STORE_COUPONS: Coupon[] = [
     get lastVerified() {
       return getLatestYesStyleVerifiedAtISO();
     },
+    // O mesmo título da página /cupons/yesstyle (titleTemplate do PT em yesstyleCopy.ts).
     get metaTitle() {
       const r = getPrimaryRewardCode();
-      const d = new Date(`${this.lastVerified}T00:00:00Z`);
-      const months = ['Janeiro', 'Fevereiro', 'Março', 'Abril', 'Maio', 'Junho', 'Julho', 'Agosto', 'Setembro', 'Outubro', 'Novembro', 'Dezembro'];
-      const monthYear = `${months[d.getUTCMonth()]} ${d.getUTCFullYear()}`;
-      return `Cupom YesStyle ${monthYear}: ${r.code} — Até ${r.newCustomerDiscount}% Extra Cumulativo`;
+      return `Cupom YesStyle + código de recompensa ${r.code}: até ${r.newCustomerDiscount}%`;
     },
     get metaDescription() {
       const r = getPrimaryRewardCode();
