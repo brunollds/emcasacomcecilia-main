@@ -5,7 +5,7 @@ import { ReviewNotebookTemplate } from '@/components/review';
 import { buildReviewTemplateProps } from '@/lib/review-template-props';
 import { LOCALES, type Locale } from '@/lib/i18n/locales';
 import { getReviewCanonicalPathname, getReviewDefaultTranslationPathname, getReviewTranslationPathnames, resolveReviewLocale } from '@/lib/content/review-i18n';
-import { getReviewDocumentTitle } from '@/lib/reviewDocumentTitle';
+import { getReviewDocumentTitle, getReviewSeoTitle } from '@/lib/reviewDocumentTitle';
 import { resolveMediaUrl } from '@/lib/resolve-media.mjs';
 
 function getReviewList() {
@@ -44,7 +44,7 @@ export async function generateReviewMetadataBySlug(slug: string, locale?: Locale
   if (defaultTranslationPath) languages['x-default'] = `https://emcasacomcecilia.com${defaultTranslationPath}`;
 
   const seoDescription = review.metaDescription || review.description;
-  const seoTitle = review.seoTitle || review.title;
+  const seoTitle = getReviewSeoTitle(review);
   const documentTitle = getReviewDocumentTitle(seoTitle, resolveReviewLocale(review.locale));
   const authorNames = review.authors?.length
     ? review.authors.map((author) => author.name)

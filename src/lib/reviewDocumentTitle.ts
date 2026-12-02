@@ -9,6 +9,12 @@ const BRAND_SUFFIX = ' - Em Casa com Cecília';
 // Em coreano, japonês, chinês e árabe o nome nunca entra: um título de 22 a 28 caracteres já ocupa quase
 // toda a largura do resultado, e a tabela de larguras só tem letras latinas. A escrita vem de LOCALES.
 
+// O título de busca do artigo, sem o nome do site: o seoTitle, ou o H1 quando não há seoTitle. É o que a página
+// usa e o que a catraca de largura do validate:content mede (scripts/review-title-width.ts).
+export function getReviewSeoTitle(review: { seoTitle?: string; title: string }): string {
+  return review.seoTitle || review.title;
+}
+
 export function getReviewDocumentTitle(seoTitle: string, locale: Locale): string {
   if (LOCALES[locale].script !== 'latin') return seoTitle;
   const withBrand = `${seoTitle}${BRAND_SUFFIX}`;
