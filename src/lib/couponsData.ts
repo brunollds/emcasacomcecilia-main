@@ -6214,7 +6214,7 @@ const STORE_COUPONS: Coupon[] = [
       { title: 'Black Friday Gocase 2026: preços de garrafas, copos e bolsas com o CECILIAA', url: '/reviews/black-friday-gocase', type: 'review', publishedAt: '2026-11-19' },
       { title: 'Gocase é boa? Como escolher garrafa térmica, bolsa e capinha', url: '/reviews/gocase-e-boa', type: 'review', publishedAt: '2026-11-19' },
       { title: 'Garrafa térmica: qual escolher entre Gocase e Bagaggio', url: '/reviews/garrafa-termica-qual-escolher-parceiras', type: 'review', publishedAt: '2026-11-21' },
-      { title: 'Cupom Gocase na primeira compra: 5% OFF com CECILIAA', url: '/reviews/cupom-gocase-primeira-compra', type: 'review', publishedAt: '2026-11-19' },
+      { title: 'Cupom Gocase na primeira compra: 12% OFF com CECILIAA', url: '/reviews/cupom-gocase-primeira-compra', type: 'review', publishedAt: '2026-11-19' },
       { title: 'Gocase no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde', url: '/reviews/gocase-reclame-aqui-nota-reputacao', type: 'review', publishedAt: '2026-11-19' },
     ],
     status: 'ativo',
