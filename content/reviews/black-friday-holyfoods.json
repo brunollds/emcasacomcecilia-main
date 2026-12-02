@@ -14,11 +14,11 @@
     "initials": "CM",
     "url": "/sobre"
   },
-  "description": "A Black da HolyFoods dá 30% no site todo, e o cupom EMCASA tirou mais 15% por cima nos três kits. Veja o que levar, a conta das sopas por 100 g e o mínimo do frete grátis.",
+  "description": "A Black da HolyFoods dá 30% no site todo, e o cupom EMCASA tirou mais 15% por cima nos três kits. Veja o que levar, a conta das sopas por 100 g e como consultar o frete.",
   "metaDescription": "Black Friday HolyFoods: use o cupom EMCASA e tire mais 15% por cima dos 30% do site, na tela de finalizar a compra. Veja os kits, o frete e a garantia.",
   "publishedAt": "5 de novembro de 2026",
   "publishedAtISO": "2026-11-05",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-02",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/holyfoods/black-friday-holyfoods-capa-v2.webp",
@@ -200,8 +200,8 @@
       "bullets": [
         "Monte o carrinho com os itens ou com o kit e clique em \"Finalizar compra\".",
         "Na tela seguinte, procure \"Inserir cupom de desconto\".",
-        "Se aparecer outro código já aplicado no resumo, remova-o antes de colar o EMCASA.",
-        "Cole o EMCASA em \"Código do cupom\" e clique em \"Adicionar\".",
+        "Se aparecer outro código já aplicado no resumo, clique em \"Remover\" antes de digitar o EMCASA.",
+        "Digite o EMCASA no campo \"Cupom (opcional)\" e confirme.",
         "Confira a linha \"Descontos\" antes de pagar."
       ],
       "comparisonTable": {
@@ -258,39 +258,11 @@
       ]
     },
     {
-      "heading": "Frete grátis na Black: o mínimo de cada região",
+      "heading": "Frete e entrega na campanha",
       "paragraphs": [
-        "O frete grátis da Black depende do estado e do valor do pedido. Os mínimos, pelo FAQ da home da loja:"
-      ],
-      "comparisonTable": {
-        "headers": [
-          "Estados",
-          "Frete grátis a partir de"
-        ],
-        "rows": [
-          [
-            "SP",
-            "R$ 199,00"
-          ],
-          [
-            "RJ, MG, DF e PR",
-            "R$ 249,00"
-          ],
-          [
-            "GO, SC, ES e RS",
-            "R$ 289,00"
-          ],
-          [
-            "Demais estados",
-            "Frete e prazo no checkout"
-          ]
-        ],
-        "caption": "Mínimos da campanha da Black, no FAQ da home da loja."
-      },
-      "postParagraphs": [
-        "Pelos preços de tabela, o Descoberta fica abaixo dos três mínimos, a Rotina Resolvida passa só o de SP e a Despensa Cheia passa os três. O que não conseguimos confirmar é se o mínimo conta o valor antes ou depois do EMCASA: a loja só mostra o frete depois de CPF e endereço, e nos nossos testes o carrinho não chegou a essa etapa. O valor do frete para o seu CEP aparece no checkout.",
-        "Decida pelo total entregue, com produtos, cupom e frete. Um carrinho pouco abaixo do mínimo pode sair mais caro que o mesmo carrinho com um item a mais, mas só complete com o que você vai comer: no checkout, veja o frete e a linha \"Descontos\" antes de pagar.",
-        "Frete grátis não é prazo. A política da loja diz que a preparação para postagem leva até 3 dias úteis depois da aprovação do pagamento, e o transporte soma a isso; o prazo para o seu CEP aparece no checkout. Guarde o número do pedido, use o \"Rastrear pedido\" do menu da loja e, ao receber, confira a caixa e as quantidades."
+        "Na leitura de 2 de dezembro de 2026, a HolyFoods tirou da home a tabela de frete grátis por estado que esteve no ar em novembro (R$ 199 em SP; R$ 249 em RJ, MG, DF e PR; R$ 289 em GO, SC, ES e RS), e a sacola lateral também deixou de mostrar barra de progresso por região. Tanto o FAQ quanto a política de envio informam agora que o valor do frete e o prazo de entrega saem pelo CEP no checkout, na etapa Entrega, depois de preencher os dados de identificação.",
+        "Decida pelo total entregue, somando os produtos com o EMCASA e o frete calculado para o seu CEP antes de pagar. Só complete o carrinho com itens que você realmente vai consumir: no checkout, confira o frete e a linha \"Descontos\" antes de concluir.",
+        "A política da loja informa que a preparação para postagem leva até 3 dias úteis depois da aprovação do pagamento, e o transporte por transportadora soma a isso. Guarde o número do pedido, use o \"Rastrear pedido\" do menu da loja e, ao receber, confira a caixa e as quantidades."
       ]
     },
     {
@@ -306,9 +278,9 @@
       "heading": "Qual kit levar na Black",
       "paragraphs": [
         "Pelos números das tabelas, o perfil decide:",
-        "**Primeira vez na loja:** o Descoberta. É o menor, a loja o indica para conhecer, e a garantia cobre a unidade aberta. Com o EMCASA, saiu por R$ 94,72 no nosso teste. Ele fica abaixo dos três mínimos publicados do frete grátis, então some o frete na conta.",
+        "**Primeira vez na loja:** o Descoberta. É o menor, a loja o indica para conhecer, e a garantia cobre a unidade aberta. Com o EMCASA, saiu por R$ 94,72 no nosso teste, antes do frete calculado pelo CEP no checkout.",
         "**Massa e risoto para o mês:** a Rotina Resolvida, com 15 refeições e sem sopa, por R$ 177,61 com o EMCASA. Só vale para quem vai comer as 15: a unidade custa o mesmo no avulso, então dá para montar um carrinho menor com os sabores que você prefere.",
-        "**Massa, risoto e sopa:** o Despensa Cheia, por R$ 284,41 com o EMCASA. Antes do cupom, é o que passa os três mínimos publicados do frete grátis. A média por refeição menor vem das sopas.",
+        "**Massa, risoto e sopa:** o Despensa Cheia, por R$ 284,41 com o EMCASA, antes do frete. A média por refeição menor vem das sopas.",
         "**Só sopa:** os packs. Por 100 g de mistura, o pack sai cerca de 9% abaixo da sopa avulsa, e a avulsa serve para provar o sabor antes.",
         "Antes de pagar:"
       ],
@@ -329,8 +301,8 @@
         "O cupom EMCASA vale na Black Friday? Vale. Nos nossos testes, o cupom HolyFoods EMCASA somou com a Black: 15% sobre o preço que já tinha os 30%. O capítulo do cupom traz os cinco carrinhos.",
         "O cupom EMCASA vale nos kits da Black da HolyFoods? Vale. Nos nossos testes na tela de finalizar a compra, ele tirou 15% do Descoberta, da Rotina Resolvida e de um carrinho igual ao Despensa Cheia, sobre o preço que já tinha os 30%.",
         "Qual kit da Black da HolyFoods escolher para começar? A loja indica o Descoberta para conhecer a linha; a comparação dos três está no capítulo \"Qual kit levar\".",
-        "A HolyFoods tem frete grátis na Black? Tem, a partir de um mínimo que muda por estado; a tabela está no capítulo do frete.",
-        "Preciso remover algum cupom antes de colar o EMCASA? Se aparecer outro código já aplicado no resumo da compra, remova-o e cole o EMCASA em \"Código do cupom\". No nosso teste mais recente, a tela não trazia nenhum código pré-preenchido.",
+        "Como consultar o frete na Black da HolyFoods? A loja tirou do ar a tabela fixa por estado que apareceu no começo da campanha e informa que o valor do frete e o prazo saem pelo CEP no checkout, na etapa Entrega, depois da identificação.",
+        "Preciso remover algum cupom antes de colar o EMCASA? Se aparecer outro código já aplicado no resumo da compra, clique em \"Remover\", abra \"Inserir cupom de desconto\" e digite EMCASA no campo \"Cupom (opcional)\". Nos nossos testes mais recentes, a tela abriu sem código pré-preenchido.",
         "Dá para pagar no Pix ou parcelar na HolyFoods? A loja aceita Pix e cartão de crédito, com parcelamento em até 3x sem juros no cartão. Hoje ela não mostra desconto extra no Pix, então o desconto do pedido é o dos 30% da Black mais os 15% do EMCASA.",
         "Pack de sopa ou sopa avulsa da HolyFoods: qual sai mais em conta? Por 100 g de mistura seca, o pack sai cerca de 9% abaixo da avulsa. A porção do sachê é maior que a da avulsa, então a comparação por porção engana.",
         "Qual a diferença entre a garantia de 30 dias da HolyFoods e o direito de arrependimento? O arrependimento é da lei: 7 dias corridos do recebimento para desistir da compra online. A garantia é da loja: 30 dias, com uma unidade aberta e as demais fechadas."

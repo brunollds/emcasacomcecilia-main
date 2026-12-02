@@ -214240,7 +214240,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "O que a loja vende",
         "paragraphs": [
-          "A loja vende refeições de despensa, como sopas, macarrões e risotos, em avulsos, packs e kits. A Super Aveia, nos dois sabores, estava esgotada na consulta mais recente e por isso não tem link de compra aqui. As refeições exigem preparo; confira o modo e o tempo na embalagem de cada produto. O quadro mostra as linhas e os rendimentos publicados. Os preços estão na loja e, para a campanha, no artigo de Black Friday entre os relacionados."
+          "A loja vende refeições de despensa, como sopas, macarrões e risotos, em avulsos, packs e kits. As refeições exigem preparo; confira o modo e o tempo na embalagem de cada produto. O quadro mostra as linhas e os rendimentos publicados. Os preços estão na loja e nos guias entre os relacionados."
         ],
         "comparisonTable": {
           "headers": [
@@ -214301,7 +214301,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Entrega e frete",
         "paragraphs": [
-          "O prazo só fecha no checkout, pelo CEP. Depois da aprovação do pagamento, a loja leva até 3 dias úteis para preparar e postar o pedido, e o transporte, por transportadora contratada, soma a isso. Na Black, o frete grátis depende de um mínimo de compra que muda por estado: R$ 199 em SP, R$ 249 em RJ, MG, DF e PR e R$ 289 em GO, SC, ES e RS; nos outros estados, o frete sai pelo CEP no checkout. O pagamento é por Pix ou cartão de crédito, com parcelamento em até 3x sem juros no cartão; hoje a loja não mostra desconto extra no Pix.",
+          "Tanto o valor do frete quanto o prazo de entrega só fecham no checkout, pelo CEP, na etapa Entrega, depois de preencher a identificação: a loja retirou do site a tabela fixa de frete grátis por estado que esteve no ar na Black Friday, e a sacola lateral não exibe cálculo nem barra de frete. Depois da aprovação do pagamento, a loja leva até 3 dias úteis para preparar e postar o pedido, e o transporte, por transportadora contratada, soma a isso. O pagamento é por Pix ou cartão de crédito, com parcelamento em até 3x sem juros no cartão; hoje a loja não mostra desconto extra no Pix.",
           "Esse é o ponto que mais pesa. No Reclame Aqui, o problema mais citado na aba Geral do perfil da HolyFoods, que soma até 3 anos, é \"produto não recebido\", e as reclamações recentes falam de atraso, pedido marcado como entregue sem ter chegado, mercadoria faltando e cancelamento com reembolso. O que fazer:"
         ],
         "bullets": [
@@ -214327,7 +214327,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "O que o Reclame Aqui mostra",
         "paragraphs": [
-          "Na consulta de novembro de 2026, a HolyFoods tinha nota 7,6, reputação Boa, na aba de 6 meses. Das 252 reclamações recebidas, 141 tinham avaliação; entre as avaliadas, 91,4% foram resolvidas e 52,1% declararam intenção de voltar a fazer negócio. Todas as recebidas nessa aba tinham resposta. Em 2025, a nota era 8,1, Ótima. Os períodos estão em [HolyFoods no Reclame Aqui](/reviews/holyfoods-reclame-aqui-nota-reputacao)."
+          "Na consulta de dezembro de 2026, referente à janela de junho a novembro de 2026 (aba de 6 meses), a HolyFoods tinha nota 7,2, reputação Boa. Das 215 reclamações recebidas, 212 foram respondidas (98,6%, com 3 aguardando resposta) e 113 tinham avaliação; entre as avaliadas, 86,7% foram resolvidas e 47,8% declararam intenção de voltar a fazer negócio. Em 2025, a nota fechou em 8,1, Ótima. Todos os períodos estão em [HolyFoods no Reclame Aqui](/reviews/holyfoods-reclame-aqui-nota-reputacao)."
         ]
       },
       {
@@ -214340,15 +214340,15 @@ const reviewsChunk1: unknown[] = [
         "heading": "Parceria e cupom",
         "paragraphs": [
           "O Em Casa com Cecília tem parceria com a HolyFoods e pode receber comissão pelas compras com o código EMCASA, que dá 15% OFF em todo o site da loja online. As condições vigentes estão na página do [cupom HolyFoods](/cupons/holyfoods).",
-          "O código entra só na tela \"Finalizar compra\", em \"Inserir cupom de desconto\", e não no carrinho. O link da parceria, que leva ao site da loja, não aplica o código: copie o EMCASA e cole nessa tela. Se aparecer outro código já aplicado no resumo, remova-o e cole o EMCASA. O passo a passo com as telas está no artigo de como usar o cupom, entre os relacionados.",
+          "O código entra só na tela \"Finalizar compra\", clicando em \"Inserir cupom de desconto\" e digitando no campo \"Cupom (opcional)\", e não no carrinho. O link da parceria, que leva ao site da loja, não aplica o código: copie o EMCASA e digite nessa tela. Se aparecer outro código já aplicado no resumo, clique em \"Remover\" e digite o EMCASA. O passo a passo com as telas está no artigo de como usar o cupom, entre os relacionados.",
           "A loja está com a Black da Holy, 30% de desconto no site todo, enquanto a campanha estiver no ar. Em carrinhos de sopas, risotos e macarrões avulsos e em packs, o EMCASA entrou por cima dos 30% e tirou exatos 15% do total. O kit da Black entra na sacola como itens avulsos, e fora da campanha a loja tem desconto progressivo por quantidade; nesses dois casos, confira a linha de desconto antes de pagar, e se o EMCASA não aparecer, não conte com ele. Os 30% e os kits estão no [artigo da Black Friday da HolyFoods](/reviews/black-friday-holyfoods)."
         ]
       },
       {
         "heading": "HolyFoods é confiável? O que pesa",
         "paragraphs": [
-          "Pelos dados públicos, dá para comprar: o CNPJ é ativo e igual ao do perfil no Reclame Aqui, o site e o checkout são da própria loja, a política de reembolso está escrita e a garantia de 30 dias aceita unidade provada. Do lado do Reclame Aqui, a empresa responde a todas as reclamações e resolve cerca de nove em cada dez das avaliadas nos últimos 6 meses (91,4%).",
-          "O ponto de atenção é a entrega: a queixa mais citada é pedido que não chegou, e a nota de 2025 para cá caiu. Se o prazo importa, compre com folga e use o rastreio. Este artigo fala da loja, não do cardápio: o que comer, e quanto, é conversa com o nutricionista.",
+          "Pelos dados públicos, dá para comprar, com acompanhamento próximo da entrega: o CNPJ é ativo e igual ao do perfil no Reclame Aqui, o site e o checkout são da própria loja, a política de reembolso está escrita e a garantia de 30 dias aceita uma unidade provada. No Reclame Aqui, a empresa respondeu 98,6% das reclamações dos últimos 6 meses e resolveu 86,7% das avaliadas.",
+          "O ponto de atenção é a entrega e a queda recente nos indicadores: a queixa mais citada na aba Geral é pedido que não chegou (29,07%), a nota recuou de 8,1 em 2025 para 7,2 nos 6 meses e menos da metade de quem avaliou no semestre (47,8%) disse que voltaria a comprar. Se o prazo importa, compre com folga e use o rastreio. Este artigo fala da loja, não do cardápio: o que comer, e quanto, é conversa com o nutricionista.",
           "Se for comprar, entre pelo holyfoods.com.br, confira o CNPJ no rodapé, guarde o número do pedido e veja o desconto antes de pagar."
         ]
       },
@@ -214398,7 +214398,7 @@ const reviewsChunk1: unknown[] = [
       }
     ],
     "youtubeUrl": "https://youtube.com/shorts/cSGGCKqv4VU",
-    "updatedAt": "2026-11-22"
+    "updatedAt": "2026-12-02"
   },
   {
     "bodyDatesReason": "reclame-aqui",
@@ -214416,10 +214416,10 @@ const reviewsChunk1: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "HolyFoods no Reclame Aqui: reputação Boa nos últimos 6 meses, nota 7,6 e 91,4% das avaliadas resolvidas. Veja as queixas mais comuns e o que conferir se o pedido atrasar.",
-    "metaDescription": "O cupom EMCASA dá 15% OFF na HolyFoods. No Reclame Aqui: reputação Boa, nota 7,6, 91,4% das avaliadas resolvidas e as queixas mais comuns.",
+    "description": "HolyFoods no Reclame Aqui: veja a reputação atual, os indicadores das quatro abas do perfil, as queixas mais comuns de entrega e o que conferir se o pedido atrasar.",
+    "metaDescription": "O cupom EMCASA dá 15% OFF na HolyFoods. Veja a reputação da marca no Reclame Aqui, as principais queixas de entrega e como a loja responde.",
     "publishedAt": "5 de novembro de 2026",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "publishedAtISO": "2026-11-05",
     "draft": false,
     "isNew": true,
@@ -214431,13 +214431,13 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Sim, com atenção à entrega: nos 6 meses até outubro de 2026, a HolyFoods tem reputação Boa, nota 7,6, 100% das reclamações respondidas e 91,4% de solução entre as avaliadas. O principal ponto de atenção é a entrega: produto não recebido lidera os problemas da aba Geral. O EMCASA dá 15% OFF no site da loja."
+          "Dá para comprar, mas com atenção redobrada à entrega: nos 6 meses de junho a novembro de 2026, a HolyFoods mantém reputação Boa (nota 7,2), com 98,6% das reclamações respondidas e 86,7% de solução entre as avaliadas, mas só 47,8% de quem avaliou diz que voltaria a fazer negócio. Produto não recebido lidera o histórico da aba Geral (29,07%). No site oficial, o EMCASA dá 15% OFF."
         ]
       },
       {
         "heading": "A nota e os indicadores do período",
         "paragraphs": [
-          "A tabela reúne as quatro abas do [perfil da HolyFoods no Reclame Aqui](https://www.reclameaqui.com.br/empresa/holysoup/), lidas em novembro de 2026. As janelas se sobrepõem: os 6 meses estão dentro dos 12, e o ano de 2025 e a aba Geral também cobrem períodos em comum. Por isso, compare as colunas sem tratá-las como grupos independentes."
+          "A tabela reúne quatro abas do [perfil da HolyFoods no Reclame Aqui](https://www.reclameaqui.com.br/empresa/holysoup/), lidas em dezembro de 2026 (há também a aba encerrada de 2024, Ótima, nota 8,2). As janelas se sobrepõem: os 6 meses estão dentro dos 12, e o ano de 2025 e a aba Geral também cobrem períodos em comum. Por isso, compare as colunas sem tratá-las como grupos independentes."
         ],
         "comparisonTable": {
           "headers": [
@@ -214457,80 +214457,80 @@ const reviewsChunk1: unknown[] = [
             ],
             [
               "Nota",
-              "7,6",
-              "7,6",
+              "7,2",
+              "7,5",
               "8,1",
-              "7,9"
+              "7,8"
             ],
             [
               "Reclamações recebidas",
-              "252",
-              "525",
-              "292",
-              "1.015"
+              "215",
+              "532",
+              "291",
+              "1.032"
             ],
             [
               "Respondidas",
+              "98,6%",
+              "99,4%",
               "100%",
-              "100%",
-              "100%",
-              "99,8%"
+              "99,4%"
             ],
             [
               "Aguardando resposta",
+              "3",
+              "3",
               "0",
-              "0",
-              "0",
-              "2"
+              "6"
             ],
             [
               "Avaliadas",
-              "141",
-              "313",
-              "218",
-              "675"
+              "113",
+              "312",
+              "217",
+              "680"
             ],
             [
               "Resolvidas, entre as avaliadas",
-              "91,4%",
-              "87,2%",
-              "88,1%",
-              "87,7%"
+              "86,7%",
+              "86,8%",
+              "88,0%",
+              "87,5%"
             ],
             [
               "Voltariam a fazer negócio, entre as avaliadas",
-              "52,1%",
-              "56,7%",
-              "67,9%",
-              "63,2%"
+              "47,8%",
+              "55,9%",
+              "67,7%",
+              "62,9%"
             ],
             [
               "Nota média do consumidor",
-              "5,96",
-              "6",
-              "7,11",
+              "5,73",
+              "6,01",
+              "7,12",
               "6,59"
             ],
             [
               "Tempo médio de resposta",
-              "1 dia e 15 h",
+              "1 dia e 16 h",
               "2 dias e 17 h",
               "1 dia e 9 h",
-              "2 dias e 5 h"
+              "2 dias e 4 h"
             ]
           ],
-          "caption": "HolyFoods no Reclame Aqui por aba. 6 meses: de maio a outubro de 2026. 12 meses: de novembro de 2025 a outubro de 2026. 2025: o ano inteiro. Geral: até 3 anos, de novembro de 2023 a novembro de 2026. Resolvidas e voltariam a fazer negócio são calculados sobre as avaliadas."
+          "caption": "HolyFoods no Reclame Aqui por aba. 6 meses: de junho a novembro de 2026. 12 meses: de dezembro de 2025 a novembro de 2026. 2025: o ano inteiro. Geral: até 3 anos, até o começo de dezembro de 2026. Resolvidas e voltariam a fazer negócio são calculados sobre as avaliadas."
         },
         "postParagraphs": [
-          "As 252 reclamações dos 6 meses, as 525 de 12 meses e as 1.015 da aba Geral são números absolutos. Sem o total de pedidos da loja, eles não viram taxa de reclamação e não dizem se são muitas ou poucas."
+          "As 215 reclamações dos 6 meses, as 532 de 12 meses e as 1.032 da aba Geral são números absolutos. Sem o total de pedidos da loja, eles não viram taxa de reclamação e não dizem se são muitas ou poucas."
         ]
       },
       {
         "heading": "O que a nota e a faixa medem (e o que não medem)",
         "paragraphs": [
           "A nota do Reclame Aqui mede como a empresa atende as reclamações registradas na plataforma. Ela não mede o sabor, a composição nem a qualidade dos produtos, e muda com o tempo: confira o perfil no dia em que for comprar.",
-          "Boa e Ótima são as faixas que a plataforma dá à nota do período. A HolyFoods está na Boa nos 6 meses, nos 12 meses e na aba Geral, e na Ótima em 2025. O perfil não exibe o selo Empresa Verificada nem o RA1000: é a ausência de um selo, não uma nota baixa.",
-          "A nota 7,6 é a que a plataforma calcula para o período. A nota média do consumidor, 5,96 nos 6 meses, é outra coisa: é a média que as pessoas deram ao atendimento ao avaliar a reclamação, depois de finalizada. Resolvidas e voltariam a fazer negócio valem só para as avaliadas, 141 nos 6 meses, e não para todos os clientes da loja."
+          "Boa e Ótima são as faixas que a plataforma dá à nota do período. A HolyFoods está na Boa nos 6 meses, nos 12 meses e na aba Geral, e fechou na Ótima em 2024 (8,2) e em 2025 (8,1). O perfil não exibe o selo Empresa Verificada nem o RA1000: é a ausência de um selo, não uma nota baixa.",
+          "A nota 7,2 é a que a plataforma calcula para os 6 meses. A nota média do consumidor, 5,73 no mesmo recorte, é outra coisa: é a média que as pessoas deram ao atendimento ao avaliar a reclamação, depois de finalizada. Resolvidas e voltariam a fazer negócio valem só para as avaliadas, 113 nos 6 meses, e não para todos os clientes da loja."
         ]
       },
       {
@@ -214539,19 +214539,19 @@ const reviewsChunk1: unknown[] = [
           "O perfil mostra estes pontos a favor da HolyFoods:"
         ],
         "bullets": [
-          "Reputação Boa e nota 7,6 nos 6 meses, e reputação Ótima com nota 8,1 em 2025.",
-          "100% das reclamações respondidas nos 6 meses, nos 12 meses e em 2025, sem nenhuma aguardando. Na aba Geral, são 99,8% respondidas e 2 aguardando resposta.",
-          "Tempo médio de resposta de 1 dia e 15 horas nos 6 meses e de 1 dia e 9 horas em 2025.",
-          "Entre as 141 reclamações avaliadas nos 6 meses, 91,4% aparecem como resolvidas. Esse índice vale só para as avaliadas.",
-          "Na aba Geral, 63,2% de quem avaliou diz que voltaria a fazer negócio, também entre as avaliadas.",
+          "Reputação Boa e nota 7,2 nos 6 meses, após encerrar 2024 (8,2) e 2025 (8,1) como Ótima.",
+          "Índice alto de resposta: 98,6% nos 6 meses (212 de 215, com 3 aguardando), 99,4% nos 12 meses e na aba Geral, e 100% em 2025.",
+          "Tempo médio de resposta de 1 dia e 16 horas nos 6 meses e de 1 dia e 9 horas em 2025.",
+          "Entre as 113 reclamações avaliadas nos 6 meses, 86,7% aparecem como resolvidas. Esse índice vale só para as avaliadas.",
+          "Na aba Geral, 62,9% de quem avaliou diz que voltaria a fazer negócio, também entre as avaliadas.",
           "O perfil informa que a empresa está no Reclame Aqui há 5 anos e a coloca em 9º lugar no ranking de melhor empresa da categoria Alimentos Diet e Light."
         ]
       },
       {
         "heading": "Pontos de atenção e principais queixas",
         "paragraphs": [
-          "Nos 6 meses, a nota (7,6), a nota média do consumidor (5,96) e a parcela que voltaria a fazer negócio (52,1% das avaliadas) ficam abaixo das de 2025 (8,1, 7,11 e 67,9%). A tabela mostra a queda, mas não explica o motivo.",
-          "Os principais problemas vêm de outra aba. Na Geral, que soma até 3 anos, o perfil lista: problema Produto não recebido, com 29,26%; produto Outro Tipo de produto/Serviço, com 9,46%; e categoria Não categorizado, com 8,87%. Esses percentuais são da aba Geral e não se aplicam aos 6 meses. O Reclame Aqui publica só o agrupamento, e não quantas pessoas se queixam de cada coisa dentro dele.",
+          "Nos 6 meses, a nota (7,2), a nota média do consumidor (5,73) e a parcela que voltaria a fazer negócio (47,8% das avaliadas, abaixo da metade) recuaram em relação a 2025 (8,1, 7,12 e 67,7%). Também passaram a constar 3 reclamações aguardando resposta nos 6 meses. A tabela mostra a queda, mas não explica sozinha o motivo.",
+          "Os principais problemas vêm de outra aba. Na Geral, que soma até 3 anos, o perfil lista: problema Produto não recebido, com 29,07% (300 registros), seguido de Atraso na entrega (244); produto Outro Tipo de produto/Serviço, com 9,69% (100); e categoria Não categorizado, com 9,21% (95). Esses percentuais são da aba Geral e não se aplicam isoladamente aos 6 meses.",
           "Para quem compra, o recado prático é a entrega: confira o rastreio e as quantidades ao receber, como no próximo capítulo."
         ]
       },
@@ -214581,20 +214581,20 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Vale a pena comprar na HolyFoods?",
         "paragraphs": [
-          "De um lado, reputação Boa, todas as reclamações dos 6 meses respondidas e 91,4% de solução entre as avaliadas. Do outro, a entrega concentra os problemas da aba Geral, e a nota e a vontade de voltar a comprar caíram em relação a 2025. Dá para comprar com o pedido acompanhado de perto.",
+          "De um lado, reputação Boa (7,2), 98,6% das reclamações dos 6 meses respondidas e 86,7% de solução entre as avaliadas. Do outro, a entrega concentra os problemas da aba Geral e menos da metade de quem avaliou nos últimos 6 meses (47,8%) disse que voltaria a fazer negócio, abaixo do patamar de 2025. Dá para comprar, mas com folga de prazo e o pedido acompanhado de perto.",
           "O Em Casa com Cecília tem parceria com a HolyFoods e pode receber comissão pelas compras feitas com o EMCASA, o [cupom HolyFoods](/cupons/holyfoods). Os números deste artigo vêm do perfil público no Reclame Aqui e não mudam por causa disso.",
-          "O cupom dá 15% OFF no site todo e entra só na tela \"Finalizar compra\", em \"Inserir cupom de desconto\", não no carrinho. O link da parceria não aplica o código: copie o EMCASA e cole nessa tela. O passo a passo está em [Cupom HolyFoods: como usar](/reviews/cupom-holyfoods-como-usar).",
+          "O cupom dá 15% OFF no site todo e entra só na tela \"Finalizar compra\", clicando em \"Inserir cupom de desconto\" e digitando no campo \"Cupom (opcional)\", não no carrinho. O link da parceria não aplica o código: copie o EMCASA e digite nessa tela. O passo a passo está em [Cupom HolyFoods: como usar](/reviews/cupom-holyfoods-como-usar).",
           "A Cecília comprou um kit da HolyFoods pelo TikTok Shop antes da parceria: a abertura da caixa e o risoto feito em casa estão no vídeo do fim do artigo."
         ],
-        "emphasis": "Loja que responde a tudo e resolve a maior parte das avaliadas passa no teste. O cuidado que fica é com a entrega: acompanhe o pedido do começo ao fim."
+        "emphasis": "A HolyFoods responde quase tudo e resolve a maior parte das queixas avaliadas, mas a entrega pesa e menos da metade voltaria a comprar nos últimos 6 meses: compre com folga de prazo e acompanhe o rastreio do começo ao fim."
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "HolyFoods é confiável no Reclame Aqui? Dá para comprar, com atenção à entrega: a reputação é Boa nos 6 meses, a loja responde a quase todas as reclamações e produto não recebido lidera os problemas da aba Geral.",
-          "Qual a nota da HolyFoods no Reclame Aqui? Nos 6 meses e nos 12 meses, 7,6; em 2025, 8,1; na aba Geral, 7,9. A nota muda com o tempo, então confira o perfil.",
-          "A HolyFoods tem selo Empresa Verificada ou RA1000? O perfil não mostra nenhum dos dois. A reputação aparece como Boa nos 6 meses e como Ótima em 2025.",
-          "A HolyFoods responde e resolve as reclamações? Respondeu 100% nos 6 meses, em média em 1 dia e 15 horas. Entre as 141 avaliadas, 91,4% aparecem como resolvidas; o índice vale só para as avaliadas.",
+          "HolyFoods é confiável no Reclame Aqui? Dá para comprar, com atenção à entrega: a reputação é Boa nos 6 meses, a loja responde a quase todas as reclamações, mas menos da metade de quem avaliou nesse recorte voltaria a comprar e produto não recebido lidera os problemas da aba Geral.",
+          "Qual a nota da HolyFoods no Reclame Aqui? Na leitura mais recente, a nota é 7,2 na aba de 6 meses, 7,5 na de 12 meses e 7,8 na Geral, todas na faixa Boa. A nota muda com o tempo, então confira o perfil.",
+          "A HolyFoods tem selo Empresa Verificada ou RA1000? O perfil não mostra nenhum dos dois. A reputação atual da janela de 6 meses aparece como Boa.",
+          "A HolyFoods responde e resolve as reclamações? Na aba de 6 meses, respondeu 98,6% das reclamações (212 de 215), em média em 1 dia e 16 horas. Entre as 113 avaliadas, 86,7% aparecem como resolvidas e 47,8% voltariam a fazer negócio.",
           "O que fazer se o pedido da HolyFoods não chegou? Consulte o rastreio e fale com a loja pelo WhatsApp ou por contato@holyfoods.com.br, com o número do pedido. A garantia de 30 dias trata de produto já recebido."
         ]
       }
@@ -214679,21 +214679,21 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "1. Monte o carrinho e clique em \"Finalizar compra\"",
         "paragraphs": [
-          "Escolha o que quer e abra o carrinho. O carrinho lateral mostra os itens, o aviso da promoção da loja e o frete, mas não tem campo de cupom. O código é digitado na tela seguinte.",
+          "Escolha o que quer e abra o carrinho. A sacola lateral mostra os itens, o aviso da promoção ativa e o subtotal, sem barra de frete nem campo de cupom. O código entra na tela seguinte.",
           "Clique em \"Finalizar compra\". O endereço muda para seguro.holyfoods.com.br, e é assim mesmo: o checkout é da própria loja, com o mesmo carrinho."
         ]
       },
       {
-        "heading": "2. Digite o EMCASA e clique em \"Adicionar\"",
+        "heading": "2. Digite o EMCASA no campo \"Cupom (opcional)\"",
         "paragraphs": [
-          "Na tela da loja, procure \"Inserir cupom de desconto\" no resumo do pedido. Ao clicar, abre o campo \"Código do cupom\": digite EMCASA, sem espaço antes ou depois, e clique em \"Adicionar\". Copiar pelo botão desta página evita erro de digitação. Não use o campo \"Cartão-presente\": ele não aceita o EMCASA.",
-          "Se aparecer outro código já aplicado no resumo, remova-o e cole o EMCASA. No nosso teste mais recente, a tela não trazia nenhum código pré-preenchido; em outro, a loja abriu com um cupom de campanha no campo, e foi preciso tirá-lo."
+          "Na tela da loja, procure \"Inserir cupom de desconto\" no resumo da compra. Ao clicar, abre o campo \"Cupom (opcional)\": digite EMCASA, sem espaço antes ou depois, e confirme a aplicação. Copiar pelo botão desta página evita erro de digitação.",
+          "Se aparecer outro código já aplicado no resumo, clique em \"Remover\" e digite o EMCASA. Nos nossos testes mais recentes, a tela abriu sem código pré-preenchido; em outro, a loja abriu com um cupom de campanha no campo, e foi preciso tirá-lo."
         ]
       },
       {
         "heading": "3. Confira o desconto antes de pagar",
         "paragraphs": [
-          "Confira três coisas no resumo do pedido: a linha de desconto (nos nossos testes, \"Cupom de desconto\" ou \"Descontos\"), o valor de cada item e o total. Quando o código entra, a linha mostra 15% sobre os produtos e o total acompanha. Se a linha não aparece, o preço é o de antes: volte ao passo 2 antes de pagar."
+          "Confira três coisas no resumo da compra: a linha \"Descontos\" (ou \"Cupom de desconto\"), o subtotal dos produtos e o total. Quando o código entra, a linha mostra 15% sobre os produtos e o total acompanha. Se a linha não aparece, o preço é o de antes: volte ao passo 2 antes de pagar."
         ],
         "image": "/images/reviews/holyfoods/cupom-holyfoods-checkout-com-cupom.webp",
         "imageAlt": "Resumo da compra na HolyFoods com a linha Descontos e o aviso Cupom EMCASA adicionado",
@@ -214704,8 +214704,8 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Por que o carrinho não aceita o código",
         "paragraphs": [
-          "O campo de cupom não está no carrinho porque a HolyFoods tem a vitrine numa página e o pagamento em outra. No carrinho lateral, o que existe é o aviso da promoção e o frete; o cupom só é lido na tela \"Finalizar compra\". O link da parceria, que só abre a loja, também não leva o código junto.",
-          "Na dúvida, o caminho é sempre o mesmo: carrinho, \"Finalizar compra\", \"Inserir cupom de desconto\", EMCASA, \"Adicionar\"."
+          "O campo de cupom não está no carrinho porque a HolyFoods tem a vitrine numa página e o pagamento em outra. Na sacola lateral aparecem os itens, a promoção ativa e o subtotal; tanto o frete quanto o cupom ficam na tela \"Finalizar compra\". O link da parceria, que só abre a loja, também não leva o código junto.",
+          "Na dúvida, o caminho é sempre o mesmo: carrinho, \"Finalizar compra\", \"Inserir cupom de desconto\" e EMCASA no campo \"Cupom (opcional)\"."
         ]
       },
       {
@@ -214757,9 +214757,9 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "Frete grátis e kits",
+        "heading": "Frete e kits",
         "paragraphs": [
-          "O cupom não dá frete grátis: o frete grátis é da loja, por um mínimo de cada região, e o EMCASA só tira 15% dos produtos. A loja informa: na Black, o frete é grátis a partir de R$ 199 em SP; R$ 249 em RJ, MG, DF e PR; R$ 289 em GO, SC, ES e RS. Nos demais estados, o frete e o prazo aparecem no checkout. Não conseguimos confirmar se o mínimo conta o valor antes ou depois do EMCASA: o frete só aparece depois de CPF e endereço, e o valor para o seu CEP está no checkout.",
+          "O cupom não dá frete grátis: o EMCASA tira 15% apenas sobre os produtos. A loja retirou do site a tabela fixa de frete grátis por estado que esteve no ar na Black Friday e também não exibe barra de frete na sacola lateral; hoje, tanto o valor do frete quanto o prazo de entrega saem pelo CEP no checkout, na etapa Entrega, depois de preencher os dados de identificação. A preparação para postagem leva até 3 dias úteis após a aprovação do pagamento.",
           "Os kits da Black (Descoberta, Rotina Resolvida e Despensa Cheia) não têm página de produto: o botão da home põe cada item avulso no carrinho. O segundo teste da tabela tem exatamente a composição e o preço do Despensa Cheia, e o código entrou. Os outros dois kits entram do mesmo jeito, como itens avulsos, mas não passaram pelo nosso checkout: a linha de desconto é quem confirma."
         ],
         "images": [
@@ -214791,12 +214791,11 @@ const reviewsChunk1: unknown[] = [
           "Se o EMCASA não entrar, confira estes pontos antes de pagar:"
         ],
         "bullets": [
-          "**Digitou no carrinho.** O carrinho lateral não tem campo de cupom. Vá em \"Finalizar compra\" e use \"Inserir cupom de desconto\".",
-          "**Colou no campo \"Cartão-presente\".** Ele só aceita cartão-presente. O EMCASA vai em \"Inserir cupom de desconto\", no campo \"Código do cupom\".",
-          "**Esqueceu de clicar em \"Adicionar\".** Só digitar não basta: o desconto aparece no resumo depois do clique.",
+          "**Procurou no carrinho.** A sacola lateral não tem campo de cupom. Vá em \"Finalizar compra\", clique em \"Inserir cupom de desconto\" e use o campo \"Cupom (opcional)\".",
+          "**Digitou sem confirmar.** Só preencher o campo não basta: confirme a aplicação para que a linha \"Descontos\" apareça no resumo.",
           "**Código com espaço.** Digite EMCASA sem espaço antes ou depois. O botão de copiar desta página evita isso.",
           "**Entrou pelo link da parceria e esperou o código pronto.** O link abre a loja, mas não aplica o cupom: copie o EMCASA e digite no checkout.",
-          "**Outro código já aplicado.** Se o resumo mostrar um cupom que você não digitou, remova-o e cole o EMCASA em \"Código do cupom\".",
+          "**Outro código já aplicado.** Se o resumo mostrar um cupom que você não digitou, clique em \"Remover\", abra \"Inserir cupom de desconto\" e digite EMCASA no campo \"Cupom (opcional)\".",
           "**Aviso de uso.** Se o checkout mostrar aviso de que o cupom já foi usado, a recusa vem da loja: não prometemos que o código vale mais de uma vez no mesmo e-mail.",
           "**Loja física, revenda ou Mercado Livre.** O código é da loja online."
         ],
@@ -214818,8 +214817,8 @@ const reviewsChunk1: unknown[] = [
           "Tem cupom de primeira compra na HolyFoods? O nosso é o EMCASA: 15% OFF em todo o site, digitado na tela \"Finalizar compra\". Não prometemos outro código; o passo a passo está acima.",
           "O cupom EMCASA soma com a Black da HolyFoods? Nos nossos testes, sim: o código entrou sobre os 30% da campanha. Os números estão em \"Onde o código valeu\".",
           "O EMCASA vale nos kits da HolyFoods? Os kits entram no carrinho como itens avulsos, e um carrinho com a composição do Despensa Cheia aceitou o código. Confira a linha de desconto no checkout.",
-          "O que faço se já aparecer outro cupom no checkout? Remova o código que estiver aplicado, abra \"Inserir cupom de desconto\", cole o EMCASA em \"Código do cupom\" e clique em \"Adicionar\".",
-          "Onde coloco o cupom na HolyFoods? Na tela \"Finalizar compra\", em \"Inserir cupom de desconto\". O carrinho lateral não tem esse campo.",
+          "O que faço se já aparecer outro cupom no checkout? Clique em \"Remover\" no código que estiver aplicado, abra \"Inserir cupom de desconto\", digite EMCASA no campo \"Cupom (opcional)\" e confirme.",
+          "Onde coloco o cupom na HolyFoods? Na tela \"Finalizar compra\", clicando em \"Inserir cupom de desconto\" e digitando EMCASA no campo \"Cupom (opcional)\". A sacola lateral não tem esse campo.",
           "Posso pagar no Pix ou parcelar na HolyFoods? A loja aceita Pix e cartão de crédito, com parcelamento em até 3x sem juros no cartão. Hoje ela não mostra desconto extra no Pix, então não conte com um Pix somado ao EMCASA.",
           "O cupom vale na loja física ou no Mercado Livre? Não: o EMCASA é da loja online. No Mercado Livre vale o preço do anúncio, que você vê [pelo link da marca](https://meli.la/2mjWEVp)."
         ]
@@ -214858,7 +214857,7 @@ const reviewsChunk1: unknown[] = [
       }
     ],
     "youtubeUrl": "https://youtube.com/shorts/EFJy5dJudpw",
-    "updatedAt": "2026-11-22"
+    "updatedAt": "2026-12-02"
   },
   {
     "id": 829,
@@ -214876,11 +214875,11 @@ const reviewsChunk1: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "A Black da HolyFoods dá 30% no site todo, e o cupom EMCASA tirou mais 15% por cima nos três kits. Veja o que levar, a conta das sopas por 100 g e o mínimo do frete grátis.",
+    "description": "A Black da HolyFoods dá 30% no site todo, e o cupom EMCASA tirou mais 15% por cima nos três kits. Veja o que levar, a conta das sopas por 100 g e como consultar o frete.",
     "metaDescription": "Black Friday HolyFoods: use o cupom EMCASA e tire mais 15% por cima dos 30% do site, na tela de finalizar a compra. Veja os kits, o frete e a garantia.",
     "publishedAt": "5 de novembro de 2026",
     "publishedAtISO": "2026-11-05",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/holyfoods/black-friday-holyfoods-capa-v2.webp",
@@ -215062,8 +215061,8 @@ const reviewsChunk1: unknown[] = [
         "bullets": [
           "Monte o carrinho com os itens ou com o kit e clique em \"Finalizar compra\".",
           "Na tela seguinte, procure \"Inserir cupom de desconto\".",
-          "Se aparecer outro código já aplicado no resumo, remova-o antes de colar o EMCASA.",
-          "Cole o EMCASA em \"Código do cupom\" e clique em \"Adicionar\".",
+          "Se aparecer outro código já aplicado no resumo, clique em \"Remover\" antes de digitar o EMCASA.",
+          "Digite o EMCASA no campo \"Cupom (opcional)\" e confirme.",
           "Confira a linha \"Descontos\" antes de pagar."
         ],
         "comparisonTable": {
@@ -215120,39 +215119,11 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "Frete grátis na Black: o mínimo de cada região",
+        "heading": "Frete e entrega na campanha",
         "paragraphs": [
-          "O frete grátis da Black depende do estado e do valor do pedido. Os mínimos, pelo FAQ da home da loja:"
-        ],
-        "comparisonTable": {
-          "headers": [
-            "Estados",
-            "Frete grátis a partir de"
-          ],
-          "rows": [
-            [
-              "SP",
-              "R$ 199,00"
-            ],
-            [
-              "RJ, MG, DF e PR",
-              "R$ 249,00"
-            ],
-            [
-              "GO, SC, ES e RS",
-              "R$ 289,00"
-            ],
-            [
-              "Demais estados",
-              "Frete e prazo no checkout"
-            ]
-          ],
-          "caption": "Mínimos da campanha da Black, no FAQ da home da loja."
-        },
-        "postParagraphs": [
-          "Pelos preços de tabela, o Descoberta fica abaixo dos três mínimos, a Rotina Resolvida passa só o de SP e a Despensa Cheia passa os três. O que não conseguimos confirmar é se o mínimo conta o valor antes ou depois do EMCASA: a loja só mostra o frete depois de CPF e endereço, e nos nossos testes o carrinho não chegou a essa etapa. O valor do frete para o seu CEP aparece no checkout.",
-          "Decida pelo total entregue, com produtos, cupom e frete. Um carrinho pouco abaixo do mínimo pode sair mais caro que o mesmo carrinho com um item a mais, mas só complete com o que você vai comer: no checkout, veja o frete e a linha \"Descontos\" antes de pagar.",
-          "Frete grátis não é prazo. A política da loja diz que a preparação para postagem leva até 3 dias úteis depois da aprovação do pagamento, e o transporte soma a isso; o prazo para o seu CEP aparece no checkout. Guarde o número do pedido, use o \"Rastrear pedido\" do menu da loja e, ao receber, confira a caixa e as quantidades."
+          "Na leitura de 2 de dezembro de 2026, a HolyFoods tirou da home a tabela de frete grátis por estado que esteve no ar em novembro (R$ 199 em SP; R$ 249 em RJ, MG, DF e PR; R$ 289 em GO, SC, ES e RS), e a sacola lateral também deixou de mostrar barra de progresso por região. Tanto o FAQ quanto a política de envio informam agora que o valor do frete e o prazo de entrega saem pelo CEP no checkout, na etapa Entrega, depois de preencher os dados de identificação.",
+          "Decida pelo total entregue, somando os produtos com o EMCASA e o frete calculado para o seu CEP antes de pagar. Só complete o carrinho com itens que você realmente vai consumir: no checkout, confira o frete e a linha \"Descontos\" antes de concluir.",
+          "A política da loja informa que a preparação para postagem leva até 3 dias úteis depois da aprovação do pagamento, e o transporte por transportadora soma a isso. Guarde o número do pedido, use o \"Rastrear pedido\" do menu da loja e, ao receber, confira a caixa e as quantidades."
         ]
       },
       {
@@ -215168,9 +215139,9 @@ const reviewsChunk1: unknown[] = [
         "heading": "Qual kit levar na Black",
         "paragraphs": [
           "Pelos números das tabelas, o perfil decide:",
-          "**Primeira vez na loja:** o Descoberta. É o menor, a loja o indica para conhecer, e a garantia cobre a unidade aberta. Com o EMCASA, saiu por R$ 94,72 no nosso teste. Ele fica abaixo dos três mínimos publicados do frete grátis, então some o frete na conta.",
+          "**Primeira vez na loja:** o Descoberta. É o menor, a loja o indica para conhecer, e a garantia cobre a unidade aberta. Com o EMCASA, saiu por R$ 94,72 no nosso teste, antes do frete calculado pelo CEP no checkout.",
           "**Massa e risoto para o mês:** a Rotina Resolvida, com 15 refeições e sem sopa, por R$ 177,61 com o EMCASA. Só vale para quem vai comer as 15: a unidade custa o mesmo no avulso, então dá para montar um carrinho menor com os sabores que você prefere.",
-          "**Massa, risoto e sopa:** o Despensa Cheia, por R$ 284,41 com o EMCASA. Antes do cupom, é o que passa os três mínimos publicados do frete grátis. A média por refeição menor vem das sopas.",
+          "**Massa, risoto e sopa:** o Despensa Cheia, por R$ 284,41 com o EMCASA, antes do frete. A média por refeição menor vem das sopas.",
           "**Só sopa:** os packs. Por 100 g de mistura, o pack sai cerca de 9% abaixo da sopa avulsa, e a avulsa serve para provar o sabor antes.",
           "Antes de pagar:"
         ],
@@ -215191,8 +215162,8 @@ const reviewsChunk1: unknown[] = [
           "O cupom EMCASA vale na Black Friday? Vale. Nos nossos testes, o cupom HolyFoods EMCASA somou com a Black: 15% sobre o preço que já tinha os 30%. O capítulo do cupom traz os cinco carrinhos.",
           "O cupom EMCASA vale nos kits da Black da HolyFoods? Vale. Nos nossos testes na tela de finalizar a compra, ele tirou 15% do Descoberta, da Rotina Resolvida e de um carrinho igual ao Despensa Cheia, sobre o preço que já tinha os 30%.",
           "Qual kit da Black da HolyFoods escolher para começar? A loja indica o Descoberta para conhecer a linha; a comparação dos três está no capítulo \"Qual kit levar\".",
-          "A HolyFoods tem frete grátis na Black? Tem, a partir de um mínimo que muda por estado; a tabela está no capítulo do frete.",
-          "Preciso remover algum cupom antes de colar o EMCASA? Se aparecer outro código já aplicado no resumo da compra, remova-o e cole o EMCASA em \"Código do cupom\". No nosso teste mais recente, a tela não trazia nenhum código pré-preenchido.",
+          "Como consultar o frete na Black da HolyFoods? A loja tirou do ar a tabela fixa por estado que apareceu no começo da campanha e informa que o valor do frete e o prazo saem pelo CEP no checkout, na etapa Entrega, depois da identificação.",
+          "Preciso remover algum cupom antes de colar o EMCASA? Se aparecer outro código já aplicado no resumo da compra, clique em \"Remover\", abra \"Inserir cupom de desconto\" e digite EMCASA no campo \"Cupom (opcional)\". Nos nossos testes mais recentes, a tela abriu sem código pré-preenchido.",
           "Dá para pagar no Pix ou parcelar na HolyFoods? A loja aceita Pix e cartão de crédito, com parcelamento em até 3x sem juros no cartão. Hoje ela não mostra desconto extra no Pix, então o desconto do pedido é o dos 30% da Black mais os 15% do EMCASA.",
           "Pack de sopa ou sopa avulsa da HolyFoods: qual sai mais em conta? Por 100 g de mistura seca, o pack sai cerca de 9% abaixo da avulsa. A porção do sachê é maior que a da avulsa, então a comparação por porção engana.",
           "Qual a diferença entre a garantia de 30 dias da HolyFoods e o direito de arrependimento? O arrependimento é da lei: 7 dias corridos do recebimento para desistir da compra online. A garantia é da loja: 30 dias, com uma unidade aberta e as demais fechadas."
@@ -245143,7 +245114,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "EMCASA dá 15% OFF em todo o site da HolyFoods na primeira compra, inclusive em produtos já em promoção. O mesmo código vale para quem já comprou.",
     "publishedAt": "12 de novembro de 2026",
     "publishedAtISO": "2026-11-12",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-02",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/holyfoods/cupom-holyfoods-primeira-compra-capa-v2.webp",
@@ -245173,7 +245144,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Para a primeira compra na HolyFoods, use o [cupom HolyFoods](/cupons/holyfoods) EMCASA: 15% OFF em todo o site oficial, inclusive em avulsos e kits em promoção. O mesmo código vale para quem já comprou, com todas as formas de pagamento. Aplique na tela “Finalizar compra”, no campo de cupom; o campo “Cartão-presente” não aceita EMCASA."
+          "Para a primeira compra na HolyFoods, use o [cupom HolyFoods](/cupons/holyfoods) EMCASA: 15% OFF em todo o site oficial, inclusive em avulsos e kits em promoção. O mesmo código vale para quem já comprou, com todas as formas de pagamento. Aplique na tela “Finalizar compra”, clicando em “Inserir cupom de desconto” e digitando no campo “Cupom (opcional)”."
         ]
       },
       {
@@ -245191,8 +245162,8 @@ const reviewsChunk1: unknown[] = [
         ],
         "bullets": [
           "**Na tela “Finalizar compra”.** É nela que o campo do cupom aparece. O botão desta página abre a loja sem aplicar o código.",
-          "**Campo certo.** Clique em “Inserir cupom de desconto”. O campo “Cartão-presente” não aceita o código.",
-          "**Frete grátis por estado.** Na campanha da Black, o mínimo é de R$ 199 em SP, R$ 249 em RJ, MG, DF e PR e R$ 289 em GO, SC, ES e RS. Nos outros estados, o frete sai pelo CEP no checkout.",
+          "**Campo certo.** No resumo da compra, clique em “Inserir cupom de desconto” e digite EMCASA no campo “Cupom (opcional)”.",
+          "**Frete pelo CEP.** O valor do frete e o prazo de entrega são calculados pelo CEP no checkout, na etapa Entrega, depois de preencher a identificação.",
           "**Só no site oficial.** O código não vale no Mercado Livre."
         ],
         "postParagraphs": [
@@ -245242,7 +245213,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "E na segunda compra?",
         "paragraphs": [
           "O EMCASA vale de novo para quem já comprou, com os mesmos 15%. O código não é só de primeira compra: a nossa página de cupom o traz tanto para quem pede pela primeira vez quanto para quem já é cliente, e é o mesmo código nos dois casos.",
-          "Na segunda compra, o caminho é o mesmo: carrinho, \"Finalizar compra\", \"Inserir cupom de desconto\", EMCASA no campo \"Código do cupom\" e \"Adicionar\". Serve para repor a sopa preferida, provar outro sabor ou fechar um pack depois de testar a sopa avulsa.",
+          "Na segunda compra, o caminho é o mesmo: carrinho, \"Finalizar compra\", \"Inserir cupom de desconto\" e EMCASA no campo \"Cupom (opcional)\". Serve para repor a sopa preferida, provar outro sabor ou fechar um pack depois de testar a sopa avulsa.",
           "Quanto ao número de usos, vale a regra da loja. Se o checkout recusar o código, a recusa vem da loja, e a linha de desconto no resumo é quem confirma se ele entrou. Como em qualquer pedido, o EMCASA só vale no site oficial, e não no Mercado Livre."
         ]
       },
@@ -245253,7 +245224,7 @@ const reviewsChunk1: unknown[] = [
         ],
         "bullets": [
           "Coloque os produtos no carrinho do site oficial e siga até a tela “Finalizar compra”.",
-          "Clique em “Inserir cupom de desconto”. Se já houver outro código aplicado, remova-o; no campo “Código do cupom”, digite EMCASA e clique em “Adicionar”.",
+          "Clique em “Inserir cupom de desconto”. Se já houver outro código aplicado, clique em “Remover”; no campo “Cupom (opcional)”, digite EMCASA e confirme.",
           "Confira no resumo se o EMCASA foi adicionado e se o desconto apareceu antes de pagar."
         ],
         "postParagraphs": [
@@ -245267,7 +245238,7 @@ const reviewsChunk1: unknown[] = [
           "Qual cupom HolyFoods vale para quem já é cliente? O mesmo EMCASA, com os mesmos 15%.",
           "O cupom HolyFoods soma com produto em promoção? Sim. Os 15% entram sobre o preço que a loja já baixou. No Pix, a loja não mostra desconto extra hoje.",
           "O cupom HolyFoods vale no Mercado Livre? Não. Ele vale no site oficial da HolyFoods.",
-          "Onde colar o cupom na HolyFoods? Na tela “Finalizar compra”, em “Inserir cupom de desconto”."
+          "Onde colar o cupom na HolyFoods? Na tela “Finalizar compra”, clicando em “Inserir cupom de desconto” e digitando EMCASA no campo “Cupom (opcional)”."
         ]
       }
     ]
