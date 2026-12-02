@@ -1,0 +1,524 @@
+{
+  "id": 1640,
+  "slug": "pao-sem-gluten-belive",
+  "locale": "pt",
+  "title": "Pão sem glúten Belive: tabela nutricional, ingredientes e preço de cada pão",
+  "seoTitle": "Pão sem glúten Belive: rótulo e preço por 100 g",
+  "type": "Guia de Compra",
+  "category": "guias-praticos-utilidade",
+  "reviewKind": "guia",
+  "author": {
+    "name": "Cecília Mauad",
+    "slug": "cecilia-mauad",
+    "role": "Em Casa com Cecília",
+    "initials": "CM",
+    "url": "/sobre"
+  },
+  "publishedAt": "2 de dezembro de 2026",
+  "publishedAtISO": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "draft": false,
+  "isNew": true,
+  "description": "Os nove pães sem glúten da Belive pelo rótulo: tabela nutricional, ingredientes e alergênicos, e quanto sai cada um por 100 g com o cupom Belive MAUAD.",
+  "metaDescription": "O cupom Belive MAUAD dá 10% OFF nos pães sem glúten. Forma, pãozinho e bisnaguinha pelo rótulo, com preço por 100 g e frete por região.",
+  "image": "/images/reviews/belive/pao-sem-gluten-belive-capa.webp",
+  "imageAlt": "Pacotes de pão de forma, pãozinho de batata e bisnaguinha sem glúten da Belive, com o logo da marca e o título do guia",
+  "imageFit": "contain",
+  "imageAspect": "landscape",
+  "pros": [],
+  "cons": [],
+  "decision": {
+    "takeIf": [
+      "Leve o pão de forma se quer o menor preço por 100 g e um pão fatiado para sanduíche.",
+      "Leve o pãozinho de cebola se quer pão de porção com menos açúcar adicionado.",
+      "Leve o Kit COMPLETÃO se quer provar a linha toda pagando menos que os avulsos."
+    ],
+    "skipIf": [
+      "Passe a linha se evita ovo ou soja, porque os nove pães trazem os dois.",
+      "Passe o multigrãos se alguém em casa tem alergia a castanha, porque ele leva castanha-do-pará."
+    ]
+  },
+  "cta": {
+    "text": "Entre no site oficial da Belive pelo botão, digite MAUAD no campo “Código do cupom” do carrinho e confira o desconto antes de pagar: 10% no site, em todas as formas de pagamento.",
+    "label": "Ir para a Belive com o cupom",
+    "url": "https://belivebefree.com.br/",
+    "sponsored": true
+  },
+  "coupon": "MAUAD",
+  "affiliate": "belive",
+  "editorialNote": "Preços e rótulos lidos na loja oficial da Belive. Podemos receber comissão pelo cupom MAUAD. Ninguém da equipe provou os pães.",
+  "relatedArticles": [
+    {
+      "slug": "belive-e-boa"
+    },
+    {
+      "slug": "bolinho-kids-belive-lancheira"
+    },
+    {
+      "slug": "cookies-sem-acucar-belive"
+    }
+  ],
+  "contentSections": [
+    {
+      "heading": "Resposta rápida",
+      "paragraphs": [
+        "A Belive vende nove pães sem glúten: três de forma de 400 g, quatro pãezinhos e duas bisnaguinhas. Pelo preço de tabela, a forma custa R$ 22,90 e os outros, R$ 20,90, mas por 100 g a forma sai por pouco mais da metade. O cupom Belive MAUAD dá 10% OFF e soma com os 5% do Pix."
+      ]
+    },
+    {
+      "heading": "Quanto sai cada pão, por pacote e por 100 g",
+      "paragraphs": [
+        "Os preços abaixo são os de tabela da loja oficial, lidos em 02/12, e as duas colunas da direita são a nossa conta com o cupom. Os pacotes têm pesos diferentes, então a comparação justa é por 100 g."
+      ],
+      "comparisonTable": {
+        "headers": [
+          "Pão",
+          "Pacote",
+          "Preço de tabela",
+          "Com MAUAD",
+          "Com MAUAD e Pix",
+          "Por 100 g (tabela)",
+          "Por 100 g (MAUAD e Pix)"
+        ],
+        "rows": [
+          [
+            "[Forma tradicional](https://belivebefree.com.br/produto/pao-sem-gluten-sem-lactose-sem-leite-tradicional-belive/)",
+            "400 g",
+            "R$ 22,90",
+            "R$ 20,61",
+            "R$ 19,58",
+            "R$ 5,73",
+            "R$ 4,89"
+          ],
+          [
+            "[Forma multigrãos](https://belivebefree.com.br/produto/pao-sem-gluten-sem-lactose-sem-leite-multigraos-belive/)",
+            "400 g",
+            "R$ 22,90",
+            "R$ 20,61",
+            "R$ 19,58",
+            "R$ 5,73",
+            "R$ 4,89"
+          ],
+          [
+            "[Forma batata-doce](https://belivebefree.com.br/produto/pao-de-batata-doce-pao-de-forma-sem-gluten-sem-lactose-sem-leite-belive-400g/)",
+            "400 g",
+            "R$ 22,90",
+            "R$ 20,61",
+            "R$ 19,58",
+            "R$ 5,73",
+            "R$ 4,89"
+          ],
+          [
+            "[Pãozinho de batata](https://belivebefree.com.br/produto/pao-de-batata-sem-gluten-sem-leite-sem-lactose-paozinho-belive/)",
+            "198 g",
+            "R$ 20,90",
+            "R$ 18,81",
+            "R$ 17,87",
+            "R$ 10,56",
+            "R$ 9,03"
+          ],
+          [
+            "[Pãozinho de cebola](https://belivebefree.com.br/produto/pao-de-cebola-sem-gluten-sem-lactose-sem-leite-belive/)",
+            "200 g",
+            "R$ 20,90",
+            "R$ 18,81",
+            "R$ 17,87",
+            "R$ 10,45",
+            "R$ 8,93"
+          ],
+          [
+            "[Pãozinho de cenoura](https://belivebefree.com.br/produto/pao-de-cenoura-sem-gluten-sem-leite-zero-lactose-belive-200g/)",
+            "200 g",
+            "R$ 20,90",
+            "R$ 18,81",
+            "R$ 17,87",
+            "R$ 10,45",
+            "R$ 8,93"
+          ],
+          [
+            "[Brioche de coco](https://belivebefree.com.br/produto/pao-brioche-de-coco-pao-doce-sem-gluten-sem-leite-zero-lactose-belive-200g/)",
+            "200 g",
+            "R$ 20,90",
+            "R$ 18,81",
+            "R$ 17,87",
+            "R$ 10,45",
+            "R$ 8,93"
+          ],
+          [
+            "[Bisnaguinha tradicional](https://belivebefree.com.br/produto/bisnaguinha-sem-gluten-sem-lactose-sem-leite-com-vitaminas-tradicional-belive/)",
+            "200 g",
+            "R$ 20,90",
+            "R$ 18,81",
+            "R$ 17,87",
+            "R$ 10,45",
+            "R$ 8,93"
+          ],
+          [
+            "[Bisnaguinha multigrãos](https://belivebefree.com.br/produto/bisnaguinha-sem-gluten-sem-lactose-sem-leite-com-vitaminas-multigraos-belive/)",
+            "200 g",
+            "R$ 20,90",
+            "R$ 18,81",
+            "R$ 17,87",
+            "R$ 10,45",
+            "R$ 8,93"
+          ]
+        ]
+      },
+      "postParagraphs": [
+        "O cupom tira 10% do valor dos produtos, e o Pix tira mais 5% sobre o que sobrou: 14,5% no total. Em dia de oferta, o preço do pacote fica abaixo da tabela, e o cupom soma com a oferta. O carrinho mostra o valor do dia.",
+        "Por 100 g, o pão de forma custa R$ 5,73 de tabela e o pãozinho ou a bisnaguinha, de R$ 10,45 a R$ 10,56. Quem compara só o preço do pacote vê R$ 2 de diferença; pelo peso, o mesmo dinheiro compra cerca de 80% mais pão de forma."
+      ],
+      "image": {
+        "src": "/images/reviews/belive/pao-sem-gluten-belive-pacotes.webp",
+        "alt": "Os nove pacotes de pão sem glúten da Belive: pão de forma tradicional, multigrãos e batata-doce, pãozinho de batata, cebola e cenoura, brioche de coco e bisnaguinhas tradicional e multigrãos",
+        "caption": "Os nove pães da linha, na ordem da tabela. Fotos oficiais da Belive.",
+        "objectFit": "contain",
+        "aspectRatio": 1
+      }
+    },
+    {
+      "heading": "Tabela nutricional dos pães de forma",
+      "paragraphs": [
+        "A porção do rótulo é de 50 g, uma fatia e meia. A tabela abaixo traz os valores por 100 g, como estão impressos nas fichas, para comparar com os pãezinhos na mesma base."
+      ],
+      "comparisonTable": {
+        "headers": [
+          "Por 100 g",
+          "Tradicional",
+          "Multigrãos",
+          "Batata-doce"
+        ],
+        "rows": [
+          [
+            "Calorias (kcal)",
+            "228",
+            "228",
+            "218"
+          ],
+          [
+            "Carboidratos (g)",
+            "37",
+            "34",
+            "37"
+          ],
+          [
+            "Açúcares totais (g)",
+            "4,4",
+            "4,8",
+            "4,5"
+          ],
+          [
+            "Açúcares adicionados (g)",
+            "4,4",
+            "4,8",
+            "4,3"
+          ],
+          [
+            "Proteínas (g)",
+            "4,4",
+            "4,7",
+            "3,6"
+          ],
+          [
+            "Gorduras totais (g)",
+            "6,9",
+            "8,4",
+            "6,2"
+          ],
+          [
+            "Gorduras saturadas (g)",
+            "1,5",
+            "1,8",
+            "1,4"
+          ],
+          [
+            "Fibras (g)",
+            "2",
+            "2,8",
+            "2"
+          ],
+          [
+            "Sódio (mg)",
+            "200",
+            "191",
+            "187"
+          ]
+        ]
+      },
+      "postParagraphs": [
+        "O multigrãos tem um pouco mais de proteína, de gordura e de fibra que o tradicional, com as mesmas 228 kcal. O de batata-doce tem menos calorias e menos proteína. Nos três, a gordura trans é zero."
+      ]
+    },
+    {
+      "heading": "Tabela nutricional dos pãezinhos e das bisnaguinhas",
+      "paragraphs": [
+        "Aqui a porção do rótulo também é de 50 g: duas unidades, ou duas e um quarto no pãozinho de batata. Os valores são por 100 g."
+      ],
+      "comparisonTable": {
+        "headers": [
+          "Por 100 g",
+          "Calorias (kcal)",
+          "Açúcares adicionados (g)",
+          "Proteínas (g)",
+          "Gorduras totais (g)",
+          "Gorduras saturadas (g)",
+          "Fibras (g)",
+          "Sódio (mg)"
+        ],
+        "rows": [
+          [
+            "Pãozinho de batata",
+            "300",
+            "6,8",
+            "3,2",
+            "15",
+            "5,8",
+            "2,4",
+            "205"
+          ],
+          [
+            "Pãozinho de cebola",
+            "304",
+            "3,5",
+            "3,2",
+            "14",
+            "5,6",
+            "2,5",
+            "187"
+          ],
+          [
+            "Pãozinho de cenoura",
+            "304",
+            "5,9",
+            "3,5",
+            "14",
+            "5,7",
+            "2",
+            "204"
+          ],
+          [
+            "Brioche de coco",
+            "315",
+            "6,1",
+            "3,4",
+            "16",
+            "7",
+            "2,2",
+            "131"
+          ],
+          [
+            "Bisnaguinha tradicional",
+            "264",
+            "6",
+            "3,6",
+            "10",
+            "4,4",
+            "2,6",
+            "198"
+          ],
+          [
+            "Bisnaguinha multigrãos",
+            "262",
+            "5,8",
+            "4,3",
+            "10",
+            "4",
+            "2,7",
+            "209"
+          ]
+        ]
+      },
+      "postParagraphs": [
+        "Os pãezinhos têm cerca de 300 kcal e de 14 a 16 g de gordura por 100 g, cerca do dobro do pão de forma, que tem de 6,2 a 8,4 g. As bisnaguinhas ficam no meio, com 10 g.",
+        "O nome engana no brioche: ele não é o mais doce da linha. O pãozinho de batata tem mais açúcar adicionado (6,8 g contra 6,1 g por 100 g), e o de cebola, o menos (3,5 g). O brioche tem a maior gordura saturada da linha (7 g por 100 g), com o selo \"alto em gordura saturada\" na frente do pacote, e o menor sódio.",
+        "Na tabela publicada do pãozinho de cebola, o sódio da porção de 50 g aparece maior que o de 100 g, o que não fecha. Por isso usamos só o valor por 100 g, 187 mg; confira o rótulo do pacote."
+      ]
+    },
+    {
+      "heading": "Ingredientes e alergênicos",
+      "paragraphs": [
+        "Os nove trazem \"NÃO CONTÉM GLÚTEN\" na lista de ingredientes da ficha. A tabela de alergênicos da Belive marca ovo e soja em todos e deixa a coluna de leite em branco, e nenhum tem leite de vaca na lista de ingredientes. Seis deles levam leite de coco."
+      ],
+      "comparisonTable": {
+        "headers": [
+          "Pão",
+          "Alérgicos declarados",
+          "Leite de coco na lista"
+        ],
+        "rows": [
+          [
+            "Forma tradicional",
+            "Soja e ovo",
+            "Não"
+          ],
+          [
+            "Forma multigrãos",
+            "Soja, ovo e castanha-do-pará",
+            "Não"
+          ],
+          [
+            "Forma batata-doce",
+            "Soja e ovo",
+            "Não"
+          ],
+          [
+            "Pãozinho de batata",
+            "Ovo e soja",
+            "Sim"
+          ],
+          [
+            "Pãozinho de cebola",
+            "Ovo e soja",
+            "Sim"
+          ],
+          [
+            "Pãozinho de cenoura",
+            "Ovo e soja",
+            "Sim"
+          ],
+          [
+            "Brioche de coco",
+            "Ovo e soja",
+            "Sim, e coco ralado"
+          ],
+          [
+            "Bisnaguinha tradicional",
+            "Ovo e soja",
+            "Sim"
+          ],
+          [
+            "Bisnaguinha multigrãos",
+            "Ovo e soja",
+            "Sim"
+          ]
+        ]
+      },
+      "emphasis": "O pão de forma multigrãos tem castanha-do-pará na lista, com chia, linhaça e quinoa. É o único dos nove com castanha.",
+      "postParagraphs": [
+        "A base dos nove é um mix de farinha de arroz, amido modificado e féculas de mandioca e de batata, com óleo, ovo em pó e açúcar. O pão de forma tradicional e o multigrãos levam também açúcar mascavo. Todos usam os conservantes propionato de cálcio e ácido sórbico.",
+        "A Belive informa que os pães são sem lactose e sem proteína do leite, e os indica para celíacos e para quem tem alergia à proteína do leite de vaca. Quem tem doença celíaca ou alergia confere o rótulo e fala com o médico ou nutricionista."
+      ],
+      "image": {
+        "src": "/images/reviews/belive/pao-sem-gluten-belive-alergenicos.webp",
+        "alt": "Trecho dos pães na tabela de alergênicos da Belive, com ovo e soja marcados nos nove pães e outras castanhas no pão de forma multigrãos",
+        "caption": "Os pães na tabela de alergênicos publicada pela Belive.",
+        "objectFit": "contain"
+      }
+    },
+    {
+      "heading": "Validade e como vem cada pacote",
+      "paragraphs": [
+        "A ficha do pão de forma diz \"pacote de 400 g com 120 dias de validade\", e o pão vem fatiado. As fichas dos pãezinhos e das bisnaguinhas não trazem o prazo: a data fica no pacote.",
+        "Pela ficha, o pãozinho de batata vem em pacote de 198 g, com cerca de 9 unidades pequenas. Os outros pacotes são de 200 g: cerca de 9 unidades no de cebola, 8 no de cenoura e no brioche de coco e 7 nas bisnaguinhas. A loja sugere aquecer no micro-ondas ou na airfryer antes de comer."
+      ]
+    },
+    {
+      "heading": "Combos e Kit COMPLETÃO: quando compensa",
+      "paragraphs": [
+        "No preço de tabela, o combo custa o mesmo que os pacotes avulsos: 4 pães de forma saem a R$ 91,60, ou R$ 22,90 cada. No preço de tabela, portanto, o combo não dá desconto. Em dia de oferta, compare no carrinho o combo com a mesma quantidade de pacotes avulsos, porque um pode sair mais barato que o outro."
+      ],
+      "comparisonTable": {
+        "headers": [
+          "Combo",
+          "Pacotes",
+          "Preço de tabela",
+          "Com MAUAD",
+          "Com MAUAD e Pix"
+        ],
+        "rows": [
+          [
+            "[Forma tradicional](https://belivebefree.com.br/produto/combo-pao-sem-gluten-sem-lactose-sem-leite-tradicionais-belive/), [multigrãos](https://belivebefree.com.br/produto/combo-pao-sem-gluten-sem-lactose-sem-leite-multigraos-belive/) ou [batata-doce](https://belivebefree.com.br/produto/combo-pao-de-batata-doce-pao-de-forma-sem-gluten-sem-lactose-sem-leite-belive-4-pacotes/)",
+            "4 de 400 g",
+            "R$ 91,60",
+            "R$ 82,44",
+            "R$ 78,32"
+          ],
+          [
+            "[Pãozinho de batata](https://belivebefree.com.br/produto/combo-pao-de-batata-sem-gluten-sem-leite-sem-lactose-belive-4-pacotes/), [cebola](https://belivebefree.com.br/produto/combo-pao-de-cebola-sem-gluten-sem-lactose-sem-leite-belive/), [cenoura](https://belivebefree.com.br/produto/combo-pao-de-cenoura-sem-gluten-sem-leite-zero-lactose-belive-4-pacotes/) ou [brioche](https://belivebefree.com.br/produto/combo-pao-doce-de-coco-brioche-sem-gluten-sem-leite-zero-lactose-belive-4-pacotes/)",
+            "4",
+            "R$ 83,60",
+            "R$ 75,24",
+            "R$ 71,48"
+          ],
+          [
+            "[Bisnaguinha tradicional](https://belivebefree.com.br/produto/combo-bisnaguinha-sem-gluten-sem-leite-com-vitaminas-tradicional-belive/)",
+            "4 de 200 g",
+            "R$ 83,60",
+            "R$ 75,24",
+            "R$ 71,48"
+          ],
+          [
+            "[Pãozinho de batata](https://belivebefree.com.br/produto/combo-pao-de-batata-sem-gluten-sem-leite-sem-lactose-belive-6-pacotes-2/)",
+            "6 de 198 g",
+            "R$ 125,40",
+            "R$ 112,86",
+            "R$ 107,22"
+          ],
+          [
+            "5 pãezinhos sortidos",
+            "5",
+            "R$ 104,50",
+            "R$ 94,05",
+            "R$ 89,35"
+          ],
+          [
+            "Pães variados",
+            "4",
+            "R$ 87,60",
+            "R$ 78,84",
+            "R$ 74,90"
+          ],
+          [
+            "[Kit Pães COMPLETÃO](https://belivebefree.com.br/produto/kit-paes-sem-gluten-sem-lactose-sem-leite-completao-belive-10-pacotes/)",
+            "11",
+            "R$ 207,50",
+            "R$ 186,75",
+            "R$ 177,41"
+          ]
+        ]
+      },
+      "postParagraphs": [
+        "O Kit COMPLETÃO é o único que sai abaixo dos avulsos no preço de tabela. A lista da ficha traz 11 pacotes: 2 de forma tradicional, 1 de multigrãos, 1 de batata-doce, 2 de pãozinho de batata, 1 de cebola, 1 de cenoura, 1 de brioche de coco e uma bisnaguinha de cada sabor. Comprados avulsos, esses 11 somam R$ 237,90; o kit custa R$ 30,40 a menos.",
+        "Os dois combos sortidos também custam de tabela a soma dos avulsos. O de 5 pãezinhos traz brioche de coco, bisnaguinha tradicional e pãozinho de batata, de cebola e de cenoura; o de pães variados, forma tradicional, forma multigrãos, bisnaguinha tradicional e pãozinho de batata."
+      ]
+    },
+    {
+      "heading": "Lancheira: bisnaguinha ou pãozinho",
+      "paragraphs": [
+        "Pelo rótulo, a porção de duas bisnaguinhas tem 132 kcal e 3 g de açúcar adicionado na tradicional, e a multigrãos tem um pouco mais de proteína. Duas unidades de pãozinho de cebola têm 152 kcal e 1,7 g de açúcar adicionado, e o de batata, com duas e um quarto, 150 kcal e 3,4 g. Pela porção, a bisnaguinha tem menos calorias e menos gordura (5 g contra 7 g); o pãozinho de cebola tem menos açúcar adicionado.",
+        "O preço é o mesmo, R$ 20,90 de tabela por pacote. Para o lanche doce da escola, o bolinho kids tem um guia próprio: [bolinho kids da Belive na lancheira](/reviews/bolinho-kids-belive-lancheira)."
+      ]
+    },
+    {
+      "heading": "Onde comprar com o cupom",
+      "paragraphs": [
+        "A compra é no site oficial da Belive. Digite o cupom Belive MAUAD no campo \"Código do cupom\" do carrinho e clique em \"Aplicar cupom\": são 10% OFF em todo o site, para cliente novo e antigo, em todas as formas de pagamento. O [passo a passo do cupom](/reviews/cupom-belive-como-usar) mostra onde fica o campo.",
+        "O frete grátis depende da região, pela página de regras da loja: acima de R$ 170 em SP, MG, RJ, DF e GO, acima de R$ 250 no Sul e acima de R$ 300 nos demais estados. A faixa conta o valor antes do cupom. O Kit COMPLETÃO, a R$ 207,50 de tabela, passa sozinho da faixa de R$ 170; um combo de quatro pacotes não chega a ela.",
+        "A Belive também vende no Mercado Livre, mas lá o cupom não vale. As condições do código estão na [página do cupom Belive](/cupons/belive)."
+      ]
+    },
+    {
+      "heading": "Qual escolher",
+      "emphasis": "Para render mais por real, o pão de forma: R$ 4,89 por 100 g com o cupom e o Pix. Para o café da manhã com pão de porção, o pãozinho de cebola é o que tem menos açúcar adicionado.",
+      "bullets": [
+        "Pão para sanduíche: a forma de 400 g, que vem fatiada e tem 120 dias de validade.",
+        "Mais fibra e proteína no pão de forma: o multigrãos, desde que ninguém em casa tenha alergia a castanha.",
+        "Menos açúcar adicionado: o pãozinho de cebola, com 3,5 g por 100 g.",
+        "Menos gordura entre os pães de porção: as bisnaguinhas, com 10 g por 100 g.",
+        "Experimentar a linha toda: o Kit COMPLETÃO, que sai R$ 30,40 abaixo dos 11 pacotes avulsos."
+      ]
+    },
+    {
+      "heading": "Perguntas frequentes",
+      "bullets": [
+        "O pão sem glúten da Belive tem leite? Nenhum dos nove tem leite de vaca na lista de ingredientes. Os quatro pãezinhos e as duas bisnaguinhas levam leite de coco.",
+        "O pão sem glúten da Belive tem açúcar? Tem. Os nove trazem açúcar na lista, de 3,5 g a 6,8 g de açúcar adicionado por 100 g. O pãozinho de cebola tem menos, e o de batata, mais.",
+        "O pão da Belive é sem lactose? A Belive informa que os pães são sem lactose e sem proteína do leite. Quem tem doença celíaca ou alergia confere o rótulo e fala com o médico ou nutricionista.",
+        "O pão sem glúten da Belive tem ovo? Tem. Os nove têm ovo e soja pela tabela de alergênicos da loja.",
+        "Qual pão da Belive sai mais barato? Por 100 g, o pão de forma: R$ 5,73 de tabela, contra R$ 10,45 a R$ 10,56 dos pãezinhos e das bisnaguinhas.",
+        "Qual a validade do pão sem glúten da Belive? A ficha do pão de forma informa 120 dias. A dos pãezinhos e das bisnaguinhas não traz o prazo, que vem impresso no pacote.",
+        "O cupom MAUAD vale nos combos e no kit? Vale. O código dá 10% OFF em todo o site oficial, combos e kit incluídos, e soma com o desconto do Pix."
+      ]
+    }
+  ]
+}
