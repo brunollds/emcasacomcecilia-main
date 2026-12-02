@@ -4786,7 +4786,7 @@ const STORE_COUPONS: Coupon[] = [
     lastVerified: '2026-12-01',
     testedAt: '2026-12-01',
     testNote:
-      'No checkout seguro da loja (seguro.lojalaganexa.com.br), aplicamos o CECILIA num carrinho com o Kit 2 Brigadeiro de Colher, a R$ 83,99, e o Kit 3 Doce de Leite, a R$ 119,99, os dois em promoção: o cupom tirou R$ 20,40 dos R$ 203,98 e o total caiu para R$ 183,58, os 10%. O checkout avisava que a promoção em dobro não vale com cupom e que, com ele, o pedido sai sem o presente.',
+      'No checkout seguro da loja (seguro.lojalaganexa.com.br), aplicamos o CECILIA num carrinho com o Kit 2 Doce de Leite Zero 400g, a R$ 104,99, e o Kit 2 Brigadeiro de Colher, a R$ 83,99, os dois em promoção: o cupom tirou R$ 18,90 dos R$ 188,98 e o total caiu para R$ 170,08, os 10%. O checkout mostrou o aviso "Cupom adicionado" e a linha Descontos no resumo da compra.',
     codeInstructions: [
       'Copie o código CECILIA no card acima.',
       'Monte o carrinho no site oficial da La Ganexa e clique em "Finalizar a compra".',
