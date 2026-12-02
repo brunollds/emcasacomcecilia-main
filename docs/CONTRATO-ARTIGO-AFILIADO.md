@@ -100,14 +100,30 @@ O `seoTitle` abre pelo código, que é o que a pessoa precisa ler no resultado m
 
 Duas medidas, as duas obrigatórias:
 
-- **43 caracteres ou mais.** Com 42 ou menos, o `ReviewPageContainer` anexa
-  ` - Em Casa com Cecília` ao `<title>`, e o título estoura a largura.
+- **43 caracteres ou mais.** Com 42 ou menos, o `getReviewDocumentTitle`
+  (`src/lib/reviewDocumentTitle.ts`) anexa ` - Em Casa com Cecília` ao `<title>` nos idiomas de
+  alfabeto latino, e o título estoura a largura.
 - **Até ~600 px em Google Sans 22 px**, a largura do título no resultado do Google. Acima
   disso o Bing corta e o Google troca o título pelo H1, e o código some do resultado. Na
   prática, com código em maiúsculas, o teto fica em 50 caracteres.
 
 Só o `seoTitle` muda: `title` (H1), slug, datas e `metaDescription` ficam como estão. O guia
 de aplicação (`como-usar`) continua com "Como usar…", pela regra acima.
+
+### Fora do português
+
+O teto de 50 caracteres vale para o português, em que o código costuma ser longo e em
+maiúsculas. Nas famílias em outros idiomas, o que manda é o código na abertura: se o resultado
+cortar, o corte come o fim do título, e o código continua à vista.
+
+- **en, es, fr, de e it:** de 43 a 57 caracteres.
+- **ko, ja, zh-hant e zh-hans:** de 18 a 28 caracteres. Ideograma e hangul ocupam o dobro da
+  largura de uma letra latina, e o título curto não ganha o sufixo da marca nesses idiomas.
+- **ar:** até 52 caracteres, também sem o sufixo.
+
+O CECILIA010 da YesStyle e o 4CW5Y da SHEIN não são cupons: nenhuma palavra de cupom ou de
+desconto fica colada neles no título, em nenhum idioma. A palavra só aparece longe do código,
+falando do cupom da própria loja. No título da SHEIN não entra percentual nem país.
 
 ## 4. FAQ com a pergunta literal
 
