@@ -7003,9 +7003,9 @@ const STORE_COUPONS: Coupon[] = [
     codeFieldLabel: 'Possui voucher?',
     discount: 'Até 15% OFF',
     discountNumber: 15,
-    category: 'Sapatos, bolsas, roupas e acessórios de Arezzo, Schutz, Anacapri, Vans e Vicenza',
+    category: 'Sapatos, bolsas, roupas e acessórios de Arezzo, Schutz, Vans e Vicenza',
     hubCategory: 'moda',
-    shortDescription: 'sapatos, bolsas e roupas de Arezzo, Schutz, Anacapri, Vans e Vicenza no site da ZZ Mall',
+    shortDescription: 'sapatos, bolsas e roupas de Arezzo, Schutz, Vans e Vicenza no site da ZZ Mall',
     longDescription:
       'O cupom ZZ Mall ZZCUPOM43177 dá até 15% OFF nas peças elegíveis de marcas como Arezzo, Schutz, Vans e Vicenza, para quem compra pela primeira vez e para quem já é cliente. Nem toda marca do site dá desconto pelo voucher. O código vai no campo "Possui voucher?" da sacola, e o desconto aparece em cada peça antes do pagamento. O parcelamento vai até 10x sem juros no cartão.',
     metaTitle: 'Cupom ZZ Mall: até 15% OFF com ZZCUPOM43177',
