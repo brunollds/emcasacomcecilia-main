@@ -1,0 +1,1870 @@
+{
+  "base": "74d5d2a85",
+  "data": "2026-12-02",
+  "nota": "Tabela fechada em 02/12/2026. title e seoTitle \"proposto\" nulos querem dizer que o campo fica como está; seoTitle \"atual\" nulo quer dizer que o artigo não tem o campo. As larguras são do <title> final, em px calculados (Google Sans 22 px). Para gravar nos artigos: aplicar-lote-1.cjs.",
+  "linhas": [
+    {
+      "slug": "creatina-adaptogen-e-boa",
+      "grupo": "3.2",
+      "loja": "adaptogen",
+      "publicado": "2026-11-26",
+      "familia": false,
+      "decisao": "Trocar só a busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "Creatina Adaptogen é boa? Platinum, Pro ou Flavor e qual pote compensa",
+        "proposto": null
+      },
+      "seoTitle": {
+        "atual": "Creatina Adaptogen é boa? Platinum, Pro e Flavor comparadas",
+        "proposto": "Creatina Adaptogen é boa? Platinum, Pro ou Flavor"
+      },
+      "larguraPx": {
+        "atual": 620,
+        "proposto": 505
+      },
+      "googleEm0212": null,
+      "nota": "O H1 já pergunta e nomeia as três opções. Na busca sai \"comparadas\", que estourava."
+    },
+    {
+      "slug": "hit-protein-adaptogen-e-bom",
+      "grupo": "3.2",
+      "loja": "adaptogen",
+      "publicado": "2026-11-26",
+      "familia": false,
+      "decisao": "Trocar H1 e busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "HIT Protein Adaptogen é bom? Tabela nutricional, o colágeno e o custo por dose",
+        "proposto": "HIT Protein Adaptogen é bom? Vale para quem aceita colágeno no whey"
+      },
+      "seoTitle": {
+        "atual": "HIT Protein Adaptogen é bom? Tabela, colágeno e custo por dose",
+        "proposto": "HIT Protein Adaptogen é bom? O whey com colágeno"
+      },
+      "larguraPx": {
+        "atual": 650,
+        "proposto": 533
+      },
+      "googleEm0212": null,
+      "nota": "A resposta do artigo é \"vale para quem aceita o colágeno junto\". Tabela e custo por dose vão para o subtítulo."
+    },
+    {
+      "slug": "adaptogen-ou-max-titanium",
+      "grupo": "3.2",
+      "loja": "adaptogen+max-titanium",
+      "publicado": "2026-12-01",
+      "familia": false,
+      "decisao": "Trocar H1 e busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "Adaptogen ou Max Titanium: whey gourmet, proteína mais barata e creatina por grama",
+        "proposto": "Adaptogen ou Max Titanium: qual whey e qual creatina escolher?"
+      },
+      "seoTitle": {
+        "atual": "Adaptogen ou Max Titanium: whey gourmet e proteína barata",
+        "proposto": "Adaptogen ou Max Titanium: qual whey e creatina levar?"
+      },
+      "larguraPx": {
+        "atual": 609,
+        "proposto": 557
+      },
+      "googleEm0212": null,
+      "nota": "O artigo decide o whey por sabor (Adaptogen) ou por preço da proteína (Max) e tem um capítulo de creatina. A busca passa a cobrir as duas compras e fecha com verbo. As duas são parceiras."
+    },
+    {
+      "slug": "bagaggio-e-boa-malas-mochilas",
+      "grupo": "3.3",
+      "loja": "bagaggio",
+      "publicado": "2026-10-29",
+      "familia": false,
+      "decisao": "Manter",
+      "motivoBusca": null,
+      "title": {
+        "atual": "Bagaggio é boa? Malas, mochilas, garantia e cupom",
+        "proposto": null
+      },
+      "seoTitle": {
+        "atual": "Bagaggio é boa? Malas, mochilas e garantia",
+        "proposto": null
+      },
+      "larguraPx": {
+        "atual": 657,
+        "proposto": null
+      },
+      "googleEm0212": "não apareceu",
+      "nota": "O título de busca fica como está. Ele só passa da largura por causa do nome do site, e isso se resolve no código: o PR de infraestrutura faz o `getReviewDocumentTitle` anexar o nome só quando o título com ele cabe em 590 px."
+    },
+    {
+      "slug": "conjunto-de-malas-bagaggio-compensa",
+      "grupo": "3.2",
+      "loja": "bagaggio",
+      "publicado": "2026-10-29",
+      "familia": false,
+      "decisao": "Trocar H1 e busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "Conjunto de malas Bagaggio compensa? A soma das peças, conta por conta",
+        "proposto": "Conjunto de malas Bagaggio compensa? Somamos as peças avulsas"
+      },
+      "seoTitle": {
+        "atual": "Conjunto de malas Bagaggio compensa? Soma das peças em 2026",
+        "proposto": "Conjunto de malas Bagaggio: quando compensa comprar?"
+      },
+      "larguraPx": {
+        "atual": 662,
+        "proposto": 581
+      },
+      "googleEm0212": null,
+      "nota": "Sai \"conta por conta\" do H1 e \"em 2026\" da busca, que envelhece em janeiro. A busca passa a perguntar quando compensa, que é o que o artigo responde; a soma das peças já está na descrição. Fica \"conjunto\", a palavra do artigo e do endereço."
+    },
+    {
+      "slug": "mala-de-bordo-bagaggio-qual-compensa",
+      "grupo": "3.2",
+      "loja": "bagaggio",
+      "publicado": "2026-10-30",
+      "familia": false,
+      "decisao": "Manter",
+      "motivoBusca": null,
+      "title": {
+        "atual": "Mala de bordo Bagaggio: qual compensa em preço, medida e selo",
+        "proposto": null
+      },
+      "seoTitle": {
+        "atual": "Mala de bordo Bagaggio: qual compensa em preço e medida",
+        "proposto": null
+      },
+      "larguraPx": {
+        "atual": 601,
+        "proposto": null
+      },
+      "googleEm0212": "inteiro",
+      "nota": "O título já é a pergunta, com os critérios que pesam numa mala de bordo, e aparece inteiro no Google."
+    },
+    {
+      "slug": "mochila-de-viagem-bagaggio-qual-escolher",
+      "grupo": "3.2",
+      "loja": "bagaggio",
+      "publicado": "2026-10-31",
+      "familia": false,
+      "decisao": "Trocar só a busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "Mochila de viagem Bagaggio: qual escolher e qual vai como bagagem de mão",
+        "proposto": null
+      },
+      "seoTitle": {
+        "atual": "Mochila de viagem Bagaggio: qual vai como bagagem de mão",
+        "proposto": "Mochila Bagaggio: qual vai como bagagem de mão?"
+      },
+      "larguraPx": {
+        "atual": 611,
+        "proposto": 514
+      },
+      "googleEm0212": null,
+      "nota": "O H1 já traz as duas dúvidas. Na busca sai \"de viagem\", que continua no H1 e no endereço."
+    },
+    {
+      "slug": "presente-de-natal-para-namorado-ou-marido",
+      "grupo": "3.2",
+      "loja": "barbours+baw+gocase",
+      "publicado": "2026-12-01",
+      "familia": false,
+      "decisao": "Trocar H1 e busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "Presente de Natal para namorado ou marido por faixa de preço: body splash, camiseta e térmica, com a troca de cada loja",
+        "proposto": "Presente de Natal para namorado ou marido: ideias por faixa de preço"
+      },
+      "seoTitle": {
+        "atual": "Presente de Natal para namorado ou marido: ideias por preço",
+        "proposto": "Presente de Natal para namorado ou marido por preço"
+      },
+      "larguraPx": {
+        "atual": 610,
+        "proposto": 542
+      },
+      "googleEm0212": null,
+      "nota": "O artigo organiza 11 presentes em três faixas de preço. Os três tipos (body splash, camiseta e térmica) e a troca de cada loja já estão no subtítulo."
+    },
+    {
+      "slug": "bolinho-sem-acucar-belive-ou-suavipan",
+      "grupo": "3.1",
+      "loja": "belive",
+      "publicado": "2026-10-17",
+      "familia": false,
+      "decisao": "Trocar H1 e busca",
+      "motivoBusca": "promessa",
+      "title": {
+        "atual": "Bolinho sem açúcar: Belive ou Suavipan, pelo rótulo de cada um",
+        "proposto": "Bolinho Belive ou Suavipan: sem açúcar ou zero adição de açúcar?"
+      },
+      "seoTitle": {
+        "atual": "Bolinho sem açúcar ou zero açúcar: Belive ou Suavipan",
+        "proposto": "Bolinho zero açúcar ou zero adição? Belive ou Suavipan"
+      },
+      "larguraPx": {
+        "atual": 541,
+        "proposto": 548
+      },
+      "googleEm0212": null,
+      "nota": "O artigo separa \"sem açúcar\" (o da Belive, com 0 g na tabela) de \"zero adição de açúcar\" (o da Suavipan, que avisa dos açúcares dos ingredientes). O H1 passa a perguntar isso, e sai \"pelo rótulo de cada um\". A busca dizia \"sem açúcar ou zero açúcar\", duas formas da mesma coisa, e dava a entender que o da Suavipan é zero açúcar; agora ela pergunta a diferença com as palavras do capítulo do artigo e guarda \"zero açúcar\", um dos dois termos pelos quais o artigo diz que os bolinhos são procurados (\"sem açúcar\" fica no H1 e no endereço)."
+    },
+    {
+      "slug": "panetone-belive-e-bom",
+      "grupo": "3.1",
+      "loja": "belive",
+      "publicado": "2026-11-04",
+      "familia": false,
+      "decisao": "Trocar H1 e busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "Panetone Belive é bom? Chocotone, zero açúcar e sem glúten pelo rótulo",
+        "proposto": "Panetone Belive é bom? Chocotone, zero açúcar adicionado e sem glúten"
+      },
+      "seoTitle": {
+        "atual": "Panetone Belive é bom? Zero açúcar e sem glúten pelo rótulo",
+        "proposto": "Panetone Belive é bom? Sem glúten e açúcar adicionado"
+      },
+      "larguraPx": {
+        "atual": 608,
+        "proposto": 561
+      },
+      "googleEm0212": null,
+      "nota": "Sai \"pelo rótulo\". Sem ele, \"zero açúcar\" viraria afirmação nossa; o artigo diz \"zero açúcar adicionado\" (o de frutas tem o açúcar da fruta), e o título passa a dizer o mesmo."
+    },
+    {
+      "slug": "biobio-ou-ollie",
+      "grupo": "3.1",
+      "loja": "biobio",
+      "publicado": "2026-11-28",
+      "familia": false,
+      "decisao": "Trocar só o H1",
+      "motivoBusca": null,
+      "title": {
+        "atual": "BioBio ou Ollie: qual protetor solar facial escolher para o dia a dia pelo rótulo, filtros e preço por grama",
+        "proposto": "BioBio ou Ollie: qual protetor solar facial escolher?"
+      },
+      "seoTitle": {
+        "atual": "BioBio ou Ollie: qual protetor solar facial escolher?",
+        "proposto": null
+      },
+      "larguraPx": {
+        "atual": 497,
+        "proposto": null
+      },
+      "googleEm0212": null,
+      "nota": "O H1 assume a pergunta que a busca já faz."
+    },
+    {
+      "slug": "black-skull-ou-dux",
+      "grupo": "3.1",
+      "loja": "black-skull",
+      "publicado": "2026-10-20",
+      "familia": false,
+      "decisao": "Trocar H1 e busca",
+      "motivoBusca": "promessa",
+      "title": {
+        "atual": "Black Skull ou Dux: qual whey e qual creatina compensam pelo rótulo, dose e preço",
+        "proposto": "Black Skull ou Dux: qual whey e qual creatina compensam?"
+      },
+      "seoTitle": {
+        "atual": "Black Skull ou Dux: whey e creatina por dose",
+        "proposto": "Black Skull ou Dux: qual whey e creatina compensam?"
+      },
+      "larguraPx": {
+        "atual": 438,
+        "proposto": 531
+      },
+      "googleEm0212": null,
+      "nota": "A pergunta já estava no H1; sai \"pelo rótulo, dose e preço\". A busca troca \"por dose\" pela mesma pergunta."
+    },
+    {
+      "slug": "black-skull-ou-growth",
+      "grupo": "3.2",
+      "loja": "black-skull",
+      "publicado": "2026-10-18",
+      "familia": false,
+      "decisao": "Trocar H1 e busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "Black Skull ou Growth: whey e creatina comparados por dose, proteína e preço",
+        "proposto": "Black Skull ou Growth: qual whey e qual creatina compensam?"
+      },
+      "seoTitle": {
+        "atual": "Black Skull ou Growth: qual whey e qual creatina compensam",
+        "proposto": "Black Skull ou Growth: qual whey e creatina compensam?"
+      },
+      "larguraPx": {
+        "atual": 604,
+        "proposto": 568
+      },
+      "googleEm0212": null,
+      "nota": "O H1 assume a pergunta da busca, e a busca perde um \"qual\" para caber."
+    },
+    {
+      "slug": "black-skull-ou-integralmedica",
+      "grupo": "3.1",
+      "loja": "black-skull",
+      "publicado": "2026-10-25",
+      "familia": false,
+      "decisao": "Trocar H1 e busca",
+      "motivoBusca": "promessa",
+      "title": {
+        "atual": "Black Skull ou Integralmédica: whey e creatina pelo rótulo, preço por 100 g de proteína e de creatina",
+        "proposto": "Black Skull ou Integralmédica: qual whey e qual creatina compensam?"
+      },
+      "seoTitle": {
+        "atual": "Black Skull ou Integralmédica: whey e creatina pelo rótulo",
+        "proposto": "Black Skull ou Integralmédica: qual whey e creatina levar?"
+      },
+      "larguraPx": {
+        "atual": 568,
+        "proposto": 566
+      },
+      "googleEm0212": null,
+      "nota": "Mesma pergunta da série. Na busca a pergunta fecha com verbo curto, para caberem o whey e a creatina."
+    },
+    {
+      "slug": "creatina-com-sabor-qual-escolher",
+      "grupo": "3.1",
+      "loja": "black-skull",
+      "publicado": "2026-10-25",
+      "familia": false,
+      "decisao": "Trocar H1 e busca",
+      "motivoBusca": "promessa",
+      "title": {
+        "atual": "Creatina com sabor: qual escolher, pelo rótulo e pelo preço por grama",
+        "proposto": "Creatina com sabor: o que muda em relação à sem sabor e qual escolher?"
+      },
+      "seoTitle": {
+        "atual": "Creatina com sabor: qual escolher e o que o rótulo diz",
+        "proposto": "Creatina com sabor: o que muda e qual escolher?"
+      },
+      "larguraPx": {
+        "atual": 534,
+        "proposto": 490
+      },
+      "googleEm0212": null,
+      "nota": "O artigo responde o que muda (porção, carboidrato e preço; a creatina por dose é a mesma). A busca que mais mostra o artigo é \"creatina com sabor tem o mesmo efeito\": o título abre pelo que muda e fecha com a pergunta. Não promete falar de efeito, que o artigo não avalia."
+    },
+    {
+      "slug": "hipercalorico-black-skull-qual-escolher",
+      "grupo": "3.1",
+      "loja": "black-skull",
+      "publicado": "2026-10-27",
+      "familia": false,
+      "decisao": "Trocar só o H1",
+      "motivoBusca": null,
+      "title": {
+        "atual": "Hipercalórico Black Skull: Masstodon 3 kg ou Monstrous 2,7 kg, pelo rótulo e pelo preço por 100 g de proteína",
+        "proposto": "Hipercalórico Black Skull: Masstodon ou Monstrous, qual escolher?"
+      },
+      "seoTitle": {
+        "atual": "Hipercalórico Black Skull: Masstodon ou Monstrous?",
+        "proposto": null
+      },
+      "larguraPx": {
+        "atual": 517,
+        "proposto": null
+      },
+      "googleEm0212": null,
+      "nota": "O H1 assume a pergunta que a busca já faz. Peso dos potes e preço por proteína vão para o subtítulo."
+    },
+    {
+      "slug": "pre-treino-black-skull-bope-ou-bone-crusher",
+      "grupo": "3.1",
+      "loja": "black-skull",
+      "publicado": "2026-10-23",
+      "familia": false,
+      "decisao": "Trocar só o H1",
+      "motivoBusca": null,
+      "title": {
+        "atual": "Pré-treino Black Skull: BOPE ou Bone Crusher, pela tabela do rótulo e pelo preço por dose",
+        "proposto": "Pré-treino Black Skull: BOPE ou Bone Crusher, qual escolher?"
+      },
+      "seoTitle": {
+        "atual": "Pré-treino Black Skull: BOPE ou Bone Crusher",
+        "proposto": null
+      },
+      "larguraPx": {
+        "atual": 449,
+        "proposto": null
+      },
+      "googleEm0212": null,
+      "nota": "Sai \"pela tabela do rótulo e pelo preço por dose\"."
+    },
+    {
+      "slug": "black-skull-ou-max-titanium",
+      "grupo": "3.1",
+      "loja": "black-skull+max-titanium",
+      "publicado": "2026-10-16",
+      "familia": false,
+      "decisao": "Trocar só o H1",
+      "motivoBusca": null,
+      "title": {
+        "atual": "Black Skull ou Max Titanium: whey e creatina comparados pelo rótulo, preço por dose e cupom",
+        "proposto": "Black Skull ou Max Titanium: qual whey e qual creatina comprar?"
+      },
+      "seoTitle": {
+        "atual": "Black Skull ou Max Titanium: qual whey e creatina comprar",
+        "proposto": null
+      },
+      "larguraPx": {
+        "atual": 575,
+        "proposto": null
+      },
+      "googleEm0212": null,
+      "nota": "O H1 assume a pergunta que a busca já faz. As duas são parceiras."
+    },
+    {
+      "slug": "glutamina-qual-escolher-black-skull-max-probiotica",
+      "grupo": "3.1",
+      "loja": "black-skull+max-titanium+probiotica",
+      "publicado": "2026-10-30",
+      "familia": false,
+      "decisao": "Trocar só o H1",
+      "motivoBusca": null,
+      "title": {
+        "atual": "Glutamina: Black Skull, Max Titanium ou Probiótica, qual compensa pelo rótulo e pelo preço por 100 g",
+        "proposto": "Glutamina: Black Skull, Max Titanium ou Probiótica, qual compensa?"
+      },
+      "seoTitle": {
+        "atual": "Glutamina: qual compensa, Black Skull, Max ou Probiótica",
+        "proposto": null
+      },
+      "larguraPx": {
+        "atual": 565,
+        "proposto": null
+      },
+      "googleEm0212": null,
+      "nota": "Sai \"pelo rótulo e pelo preço por 100 g\"."
+    },
+    {
+      "slug": "barra-bold-saudavel-rotulo",
+      "grupo": "3.1",
+      "loja": "bold",
+      "publicado": "2026-11-23",
+      "familia": false,
+      "decisao": "Trocar só o H1",
+      "motivoBusca": null,
+      "title": {
+        "atual": "Barra BOLD é saudável? Açúcar, calorias, glúten e lactose pelo rótulo",
+        "proposto": "Barra BOLD é saudável? Açúcar, calorias, glúten e lactose de cada linha"
+      },
+      "seoTitle": {
+        "atual": "Barra BOLD é saudável? Rótulo: açúcar, glúten e lactose",
+        "proposto": null
+      },
+      "larguraPx": {
+        "atual": 552,
+        "proposto": null
+      },
+      "googleEm0212": null,
+      "nota": "\"Pelo rótulo\" vira \"de cada linha\", que é o que o artigo entrega: ele diz que a pergunta útil é o que cada linha declara."
+    },
+    {
+      "slug": "barra-bold-bendu-ou-mais-mu",
+      "grupo": "3.1",
+      "loja": "bold+mais-mu",
+      "publicado": "2026-11-27",
+      "familia": false,
+      "decisao": "Trocar só o H1",
+      "motivoBusca": null,
+      "title": {
+        "atual": "BOLD, Bendu ou Mais Mu: qual barra de proteína escolher pelo rótulo e pelo preço por grama",
+        "proposto": "BOLD, Bendu ou Mais Mu: qual barra de proteína escolher?"
+      },
+      "seoTitle": {
+        "atual": "BOLD, Bendu ou Mais Mu: qual barra de proteína escolher?",
+        "proposto": null
+      },
+      "larguraPx": {
+        "atual": 581,
+        "proposto": null
+      },
+      "googleEm0212": null,
+      "nota": "Exemplo do Bruno. O H1 assume a pergunta que a busca já faz."
+    },
+    {
+      "slug": "cozinha-infantil-madeira-colaedecora",
+      "grupo": "3.2",
+      "loja": "colaedecora",
+      "publicado": "2026-11-28",
+      "familia": false,
+      "decisao": "Trocar H1 e busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "Cozinha infantil e mercadinho de madeira Cola e Decora: medidas da Pocket, 3 módulos e prazo de envio",
+        "proposto": "Cozinha infantil de madeira Cola e Decora: Pocket ou 3 módulos, qual escolher?"
+      },
+      "seoTitle": {
+        "atual": "Cozinha infantil de madeira Cola e Decora: medidas e prazos",
+        "proposto": "Cozinha infantil de madeira Cola e Decora: qual escolher?"
+      },
+      "larguraPx": {
+        "atual": 601,
+        "proposto": 570
+      },
+      "googleEm0212": null,
+      "nota": "O H1 tinha 101 caracteres de lista. A dúvida do artigo é Pocket (70 cm de parede) ou 3 módulos (120 cm); medidas, prazo e mercadinho já estão no subtítulo."
+    },
+    {
+      "slug": "presente-de-natal-para-crianca-de-1-a-3-anos",
+      "grupo": "3.2",
+      "loja": "colaedecora",
+      "publicado": "2026-12-01",
+      "familia": false,
+      "decisao": "Trocar só a busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "Presente de Natal para criança de 1 a 3 anos: brinquedos de madeira por idade e preço",
+        "proposto": null
+      },
+      "seoTitle": {
+        "atual": "Presente de Natal para criança de 1 a 3 anos: brinquedos por preço",
+        "proposto": "Presente de Natal para criança de 1 a 3 anos: o que dar"
+      },
+      "larguraPx": {
+        "atual": 660,
+        "proposto": 538
+      },
+      "googleEm0212": null,
+      "nota": "O H1 diz o que o guia traz. A busca tinha 660 px; \"o que dar\" é a dúvida de quem procura."
+    },
+    {
+      "slug": "damie-prazo-de-entrega",
+      "grupo": "3.2",
+      "loja": "damie",
+      "publicado": "2026-11-13",
+      "familia": false,
+      "decisao": "Trocar só a busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "Prazo de entrega da DAMIE: quanto demora e como consultar",
+        "proposto": null
+      },
+      "seoTitle": {
+        "atual": "Prazo de entrega da DAMIE: quanto demora e como consultar",
+        "proposto": "Prazo de entrega DAMIE: quanto demora e como consultar"
+      },
+      "larguraPx": {
+        "atual": 613,
+        "proposto": 583
+      },
+      "googleEm0212": null,
+      "nota": "O título já é a dúvida. Na busca sai o \"da\", para sair do limite."
+    },
+    {
+      "slug": "poltrona-de-amamentacao-como-escolher",
+      "grupo": "3.2",
+      "loja": "damie",
+      "publicado": "2026-10-07",
+      "familia": false,
+      "decisao": "Trocar só a busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "Poltrona de amamentação: como escolher entre com puff, com balanço e reclinável",
+        "proposto": null
+      },
+      "seoTitle": {
+        "atual": "Poltrona de amamentação: como escolher a melhor para você",
+        "proposto": "Poltrona de amamentação: como escolher a sua"
+      },
+      "larguraPx": {
+        "atual": 616,
+        "proposto": 477
+      },
+      "googleEm0212": null,
+      "nota": "O H1 já nomeia as três opções. Na busca sai \"a melhor para você\", que servia em qualquer guia; \"como escolher\" fica, porque é a busca."
+    },
+    {
+      "slug": "denavita-e-boa",
+      "grupo": "3.1",
+      "loja": "denavita",
+      "publicado": "2026-11-19",
+      "familia": false,
+      "decisao": "Trocar só o H1",
+      "motivoBusca": null,
+      "title": {
+        "atual": "Denavita é boa? Compare os suplementos pelo rótulo e pelo preço por dia",
+        "proposto": "Denavita é boa? Suplementos, kits e o que vale comprar da marca"
+      },
+      "seoTitle": {
+        "atual": "Denavita é boa? Rótulo, preço por dia e kits",
+        "proposto": null
+      },
+      "larguraPx": {
+        "atual": 429,
+        "proposto": null
+      },
+      "googleEm0212": null,
+      "nota": "Sai \"pelo rótulo e pelo preço por dia\". O H1 fica no formato que a série \"é boa\" mais usa (\"o que vale comprar da marca\"). A busca cabe e fica."
+    },
+    {
+      "slug": "caramelo-salgado-dolce-gusto",
+      "grupo": "3.1",
+      "loja": "dolce-gusto",
+      "publicado": "2026-10-17",
+      "familia": false,
+      "decisao": "Trocar só o H1",
+      "motivoBusca": null,
+      "title": {
+        "atual": "Caramelo Salgado Dolce Gusto: ingredientes, calorias e o que a loja informa sobre cafeína",
+        "proposto": "Caramelo Salgado Dolce Gusto: ingredientes, calorias e se tem cafeína"
+      },
+      "seoTitle": {
+        "atual": "Caramelo Salgado Dolce Gusto: ingredientes e calorias",
+        "proposto": null
+      },
+      "larguraPx": {
+        "atual": 545,
+        "proposto": null
+      },
+      "googleEm0212": null,
+      "nota": "Em ficha de cápsula a lista é a resposta. \"O que a loja informa sobre cafeína\" vira a dúvida: se tem cafeína."
+    },
+    {
+      "slug": "dolce-gusto-descalcificacao-passo-a-passo",
+      "grupo": "3.2",
+      "loja": "dolce-gusto",
+      "publicado": "2026-09-29",
+      "familia": false,
+      "decisao": "Trocar H1 e busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "Como Descalcificar a Dolce Gusto: Passo a Passo por Modelo e o que Fazer com a Luz Laranja",
+        "proposto": "Como descalcificar a Dolce Gusto: passo a passo por modelo e o que fazer com a luz laranja"
+      },
+      "seoTitle": {
+        "atual": "Descalcificação Dolce Gusto: Passo a Passo por Modelo [2026]",
+        "proposto": "Descalcificação Dolce Gusto: passo a passo por modelo"
+      },
+      "larguraPx": {
+        "atual": 633,
+        "proposto": 555
+      },
+      "googleEm0212": null,
+      "nota": "Mesmas palavras, sem maiúscula em cada palavra. Na busca sai o [2026], que envelhece em janeiro; o começo fica igual, porque é a busca."
+    },
+    {
+      "slug": "dolce-gusto-genio-s-touch-vale-a-pena",
+      "grupo": "3.2",
+      "loja": "dolce-gusto",
+      "publicado": "2026-07-23",
+      "familia": false,
+      "decisao": "Trocar só a busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "Dolce Gusto Genio S Touch vale a pena? Review após o primeiro uso",
+        "proposto": null
+      },
+      "seoTitle": {
+        "atual": "Dolce Gusto Genio S Touch vale a pena? Primeiro uso e veredito",
+        "proposto": "Dolce Gusto Genio S Touch vale a pena? Primeiro uso"
+      },
+      "larguraPx": {
+        "atual": 637,
+        "proposto": 531
+      },
+      "googleEm0212": null,
+      "nota": "O H1 é de review com uso real e fica. Na busca sai \"e veredito\"."
+    },
+    {
+      "slug": "dolce-gusto-neo-vale-a-pena",
+      "grupo": "3.2",
+      "loja": "dolce-gusto",
+      "publicado": "2026-11-19",
+      "familia": false,
+      "decisao": "Trocar só a busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "Dolce Gusto NEO vale a pena? Como é usar a máquina em casa",
+        "proposto": null
+      },
+      "seoTitle": {
+        "atual": "Dolce Gusto NEO vale a pena? Cápsulas, app e preço com CECI",
+        "proposto": "Dolce Gusto NEO vale a pena? Cápsulas, app e preço"
+      },
+      "larguraPx": {
+        "atual": 630,
+        "proposto": 526
+      },
+      "googleEm0212": null,
+      "nota": "O H1 já é o título que dá vontade de abrir. Na busca só sai \"com CECI\", a ponta que o Google cortava."
+    },
+    {
+      "slug": "holyfoods-ou-mexidona",
+      "grupo": "3.1",
+      "loja": "holyfoods",
+      "publicado": "2026-11-20",
+      "familia": false,
+      "decisao": "Trocar H1 e busca",
+      "motivoBusca": "promessa",
+      "title": {
+        "atual": "HolyFoods ou Mexidona: sopas, risotos e macs pela tabela e pelo preço por 100 g",
+        "proposto": "HolyFoods ou Mexidona: qual escolher? Sopa, risoto e mac lado a lado"
+      },
+      "seoTitle": {
+        "atual": "HolyFoods ou Mexidona: sopas, risotos e macs pelo rótulo",
+        "proposto": "HolyFoods ou Mexidona: qual escolher? Sopa, risoto e mac"
+      },
+      "larguraPx": {
+        "atual": 575,
+        "proposto": 581
+      },
+      "googleEm0212": null,
+      "nota": "Sai \"pela tabela e pelo preço por 100 g\". O artigo ajuda a escolher a marca por perfil e compara as três categorias; na sopa ele não aponta uma, por isso a pergunta fica na marca."
+    },
+    {
+      "slug": "hostinger-ou-hetzner-vps",
+      "grupo": "3.3",
+      "loja": "hostinger",
+      "publicado": "2026-11-29",
+      "familia": true,
+      "decisao": "Manter",
+      "motivoBusca": null,
+      "title": {
+        "atual": "VPS da Hostinger ou Hetzner: preço, região e o que vem pronto",
+        "proposto": null
+      },
+      "seoTitle": {
+        "atual": "Hostinger ou Hetzner: qual VPS compensa",
+        "proposto": null
+      },
+      "larguraPx": {
+        "atual": 645,
+        "proposto": null
+      },
+      "googleEm0212": "sem o nome do site",
+      "nota": "Família em 11 idiomas. O título de busca fica como está. Ele só passa da largura por causa do nome do site, e isso se resolve no código: o PR de infraestrutura faz o `getReviewDocumentTitle` anexar o nome só quando o título com ele cabe em 590 px. O H1 fica para o lote 2 (assumir a pergunta da busca)."
+    },
+    {
+      "slug": "hostinger-renovacao-cupom-sonar20",
+      "grupo": "3.2",
+      "loja": "hostinger",
+      "publicado": "2026-11-05",
+      "familia": true,
+      "decisao": "Trocar só a busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "Renovação Hostinger: preço, cupom SONAR20 e reembolso antes de pagar",
+        "proposto": null
+      },
+      "seoTitle": {
+        "atual": "Renovação Hostinger com SONAR20? Entenda antes de renovar",
+        "proposto": "Renovação Hostinger: SONAR20 vale? Preço e reembolso"
+      },
+      "larguraPx": {
+        "atual": 638,
+        "proposto": 572
+      },
+      "googleEm0212": null,
+      "nota": "Família em 11 idiomas: só o PT entra agora. O título de busca entrou em 02/12 pelo #1681 com 57 caracteres e 638 px: cabe na régua de caracteres e estoura na de largura. A proposta faz a mesma pergunta e cabe com folga. O H1 é uma lista de assuntos e entra no lote 2, com a família."
+    },
+    {
+      "slug": "i-wanna-sleep-e-boa",
+      "grupo": "3.2",
+      "loja": "i-wanna-sleep",
+      "publicado": "2026-11-04",
+      "familia": false,
+      "decisao": "Trocar só a busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "I Wanna Sleep é boa? Travesseiros, melatonina e o que vale comprar da marca",
+        "proposto": null
+      },
+      "seoTitle": {
+        "atual": "I Wanna Sleep é boa? Travesseiro Snow, cervical e melatonina",
+        "proposto": "I Wanna Sleep é boa? Travesseiros e melatonina"
+      },
+      "larguraPx": {
+        "atual": 611,
+        "proposto": 474
+      },
+      "googleEm0212": null,
+      "nota": "A busca fica com as mesmas palavras do H1, sem os nomes de modelo que estouravam a largura."
+    },
+    {
+      "slug": "i-wanna-sleep-e-confiavel",
+      "grupo": "3.2",
+      "loja": "i-wanna-sleep",
+      "publicado": "2026-08-14",
+      "familia": false,
+      "decisao": "Trocar só a busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "I Wanna Sleep é confiável? O que observar antes de comprar",
+        "proposto": null
+      },
+      "seoTitle": {
+        "atual": null,
+        "proposto": "I Wanna Sleep é confiável? CNPJ, lojas físicas e Sleeptest"
+      },
+      "larguraPx": {
+        "atual": 604,
+        "proposto": 563
+      },
+      "googleEm0212": "não apareceu",
+      "nota": "O artigo não tem `seoTitle`, e o H1 mede 604 px como título do resultado. A busca ganha os três dados que sustentam o \"sim\" da resposta rápida; em reputação a lista é a resposta. O H1 fica neste lote: ele fecha com \"o que observar antes de comprar\", da família do final que a regra nova proíbe, e entra na onda da série de reputação."
+    },
+    {
+      "slug": "i-wanna-sleep-ou-ortobom",
+      "grupo": "3.2",
+      "loja": "i-wanna-sleep",
+      "publicado": "2026-10-16",
+      "familia": false,
+      "decisao": "Trocar só a busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "Travesseiro I Wanna Sleep ou Ortobom: qual escolher por material, altura e jeito de dormir",
+        "proposto": null
+      },
+      "seoTitle": {
+        "atual": "Travesseiro I Wanna Sleep ou Ortobom: qual escolher [2026]",
+        "proposto": "Travesseiro I Wanna Sleep ou Ortobom: qual escolher?"
+      },
+      "larguraPx": {
+        "atual": 609,
+        "proposto": 542
+      },
+      "googleEm0212": null,
+      "nota": "O H1 já é a pergunta, com os critérios de quem escolhe travesseiro (o jeito de dormir tem capítulo próprio). Na busca só sai o [2026] e entra o ponto de interrogação."
+    },
+    {
+      "slug": "i-wanna-sleep-reclame-aqui-nota-reputacao",
+      "grupo": "3.2",
+      "loja": "i-wanna-sleep",
+      "publicado": "2026-10-24",
+      "familia": false,
+      "decisao": "Trocar só a busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "I Wanna Sleep no Reclame Aqui: nota, reclamações e o que os dados mostram",
+        "proposto": null
+      },
+      "seoTitle": {
+        "atual": "I Wanna Sleep no Reclame Aqui: RA1000, nota e reclamações",
+        "proposto": "I Wanna Sleep no Reclame Aqui: RA1000, nota e queixas"
+      },
+      "larguraPx": {
+        "atual": 605,
+        "proposto": 553
+      },
+      "googleEm0212": "cortado",
+      "nota": "Reclame Aqui: a lista é a resposta. O Google corta o \"reclamações\"; com \"queixas\" o título cabe com o selo e a nota."
+    },
+    {
+      "slug": "pillow-top-magnum-iws-colchao-dor-nas-costas",
+      "grupo": "3.2",
+      "loja": "i-wanna-sleep",
+      "publicado": "2026-10-03",
+      "familia": false,
+      "decisao": "Trocar só a busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "Pillow Top Magnum IWS vale a pena? Guia para colchão duro",
+        "proposto": null
+      },
+      "seoTitle": {
+        "atual": "Pillow Top Magnum IWS: Vale a Pena para Colchão Duro? [2026]",
+        "proposto": "Pillow Top Magnum IWS vale a pena para colchão duro?"
+      },
+      "larguraPx": {
+        "atual": 642,
+        "proposto": 549
+      },
+      "googleEm0212": null,
+      "nota": "O H1 já está certo. Na busca saem as maiúsculas em cada palavra e o [2026]."
+    },
+    {
+      "slug": "sleepspray-kidz-iws-como-funciona-ritual-do-sono",
+      "grupo": "3.2",
+      "loja": "i-wanna-sleep",
+      "publicado": "2026-09-29",
+      "familia": false,
+      "decisao": "Trocar H1 e busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "SleepSpray Kidz IWS: Como Funciona o Spray para Travesseiro e o Ritual do Sono Infantil",
+        "proposto": "SleepSpray Kidz IWS: como funciona o spray para travesseiro e o ritual do sono infantil"
+      },
+      "seoTitle": {
+        "atual": "SleepSpray Kidz IWS: Como Funciona e Ritual do Sono Infantil",
+        "proposto": "SleepSpray Kidz IWS: como funciona e o ritual do sono"
+      },
+      "larguraPx": {
+        "atual": 607,
+        "proposto": 538
+      },
+      "googleEm0212": null,
+      "nota": "Artigo de setembro, com histórico de busca: mesmas palavras, sem maiúscula em cada uma. Na busca sai \"infantil\", que estourava."
+    },
+    {
+      "slug": "calcinha-insider-qual-escolher",
+      "grupo": "3.3",
+      "loja": "insider",
+      "publicado": "2026-11-08",
+      "familia": false,
+      "decisao": "Manter",
+      "motivoBusca": null,
+      "title": {
+        "atual": "Calcinha Insider: Brief, Minimal, String, Safe, Cover ou NakedFeel, qual escolher?",
+        "proposto": null
+      },
+      "seoTitle": {
+        "atual": "Calcinha Insider: qual modelo escolher?",
+        "proposto": null
+      },
+      "larguraPx": {
+        "atual": 619,
+        "proposto": null
+      },
+      "googleEm0212": "sem o nome do site",
+      "nota": "O título de busca fica como está. Ele só passa da largura por causa do nome do site, e isso se resolve no código: o PR de infraestrutura faz o `getReviewDocumentTitle` anexar o nome só quando o título com ele cabe em 590 px."
+    },
+    {
+      "slug": "insider-store-e-confiavel",
+      "grupo": "3.2",
+      "loja": "insider",
+      "publicado": "2026-10-05",
+      "familia": false,
+      "decisao": "Manter",
+      "motivoBusca": null,
+      "title": {
+        "atual": "Insider Store é confiável? CNPJ, loja física, trocas e reputação",
+        "proposto": null
+      },
+      "seoTitle": {
+        "atual": "Insider Store é confiável? O que checamos antes de comprar",
+        "proposto": null
+      },
+      "larguraPx": {
+        "atual": 605,
+        "proposto": null
+      },
+      "googleEm0212": "inteiro",
+      "nota": "A busca é a versão que o Bruno mandou manter em 07/11, até a leitura do Search Console, e aparece inteira no Google. O H1 entra na revisão da série \"é confiável\"."
+    },
+    {
+      "slug": "insider-store-reclame-aqui-nota-reputacao",
+      "grupo": "3.2",
+      "loja": "insider",
+      "publicado": "2026-10-05",
+      "familia": false,
+      "decisao": "Trocar só a busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "Insider Store no Reclame Aqui: nota, reclamações e o que os dados mostram",
+        "proposto": null
+      },
+      "seoTitle": {
+        "atual": "Insider Store no Reclame Aqui: nota, reclamações e pós-venda",
+        "proposto": "Insider Store no Reclame Aqui: nota e reclamações"
+      },
+      "larguraPx": {
+        "atual": 620,
+        "proposto": 503
+      },
+      "googleEm0212": "cortado",
+      "nota": "Reclame Aqui: a lista é a resposta. Na busca sai \"e pós-venda\", que estourava."
+    },
+    {
+      "slug": "polo-insider-e-boa",
+      "grupo": "3.2",
+      "loja": "insider",
+      "publicado": "2026-11-29",
+      "familia": false,
+      "decisao": "Trocar H1 e busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "Polo Insider é boa? Tudo que você precisa saber antes de comprar a Game Changer",
+        "proposto": "Polo Insider é boa? Para quem a Game Changer vale a pena"
+      },
+      "seoTitle": {
+        "atual": "Polo Insider é boa? Tecido, tamanho e preço da Game Changer",
+        "proposto": "Polo Insider é boa? Tecido e tamanho da Game Changer"
+      },
+      "larguraPx": {
+        "atual": 627,
+        "proposto": 557
+      },
+      "googleEm0212": null,
+      "nota": "Guia de produto, fora da exceção do \"Tudo que você precisa saber\", que fica só nos guias de marca. O H1 passa a dizer o que o artigo responde: para quem a polo vale. A busca tinha 627 px: sai \"e preço\", que continua no subtítulo e na descrição do resultado, e o nome do modelo fica."
+    },
+    {
+      "slug": "le-creuset-travessa-qual-escolher",
+      "grupo": "3.1",
+      "loja": "letseatit",
+      "publicado": "2026-11-20",
+      "familia": false,
+      "decisao": "Trocar só o H1",
+      "motivoBusca": null,
+      "title": {
+        "atual": "Travessa Le Creuset: qual tamanho escolher, com ou sem tampa e o que a ficha diz do forno",
+        "proposto": "Travessa Le Creuset: qual tamanho escolher, com ou sem tampa e se vai ao forno"
+      },
+      "seoTitle": {
+        "atual": "Travessa Le Creuset: tamanho, tampa e uso no forno",
+        "proposto": null
+      },
+      "larguraPx": {
+        "atual": 523,
+        "proposto": null
+      },
+      "googleEm0212": null,
+      "nota": "\"O que a ficha diz do forno\" vira a dúvida: se vai ao forno. O resto do título fica."
+    },
+    {
+      "slug": "magazine-voce-e-confiavel",
+      "grupo": "3.2",
+      "loja": "magalu",
+      "publicado": "2026-10-12",
+      "familia": false,
+      "decisao": "Trocar só a busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "Magazine Você é confiável? É golpe? Como funciona a loja de influenciador do Magalu",
+        "proposto": null
+      },
+      "seoTitle": {
+        "atual": "Magazine Você (Magalu) é confiável? Como funciona e cupons",
+        "proposto": "Magazine Você (Magalu) é confiável? Como funciona"
+      },
+      "larguraPx": {
+        "atual": 622,
+        "proposto": 526
+      },
+      "googleEm0212": null,
+      "nota": "Artigo de outubro, com histórico de busca: só sai \"e cupons\", a ponta cortada. No Search Console nenhuma busca do artigo traz \"cupom\", e várias trazem \"magalu\", que fica no título."
+    },
+    {
+      "slug": "mais-mu-ou-growth",
+      "grupo": "3.1",
+      "loja": "mais-mu",
+      "publicado": "2026-10-21",
+      "familia": false,
+      "decisao": "Trocar H1 e busca",
+      "motivoBusca": "promessa",
+      "title": {
+        "atual": "Mais Mu ou Growth: qual whey e qual creatina compensam pelo rótulo, dose e preço",
+        "proposto": "Mais Mu ou Growth: qual whey e qual creatina compensam?"
+      },
+      "seoTitle": {
+        "atual": "Mais Mu ou Growth: whey e creatina por 100 g, com preço",
+        "proposto": "Mais Mu ou Growth: qual whey e creatina compensam?"
+      },
+      "larguraPx": {
+        "atual": 580,
+        "proposto": 548
+      },
+      "googleEm0212": null,
+      "nota": "A pergunta já estava no H1; sai \"pelo rótulo, dose e preço\". A busca troca \"por 100 g, com preço\" pela mesma pergunta."
+    },
+    {
+      "slug": "bcaa-max-titanium-qual-escolher",
+      "grupo": "3.1",
+      "loja": "max-titanium",
+      "publicado": "2026-11-20",
+      "familia": false,
+      "decisao": "Trocar só o H1",
+      "motivoBusca": null,
+      "title": {
+        "atual": "BCAA Max Titanium: 2400 em cápsulas ou 4:1:1 em pó, pelo rótulo e pelo preço por dose",
+        "proposto": "BCAA Max Titanium: 2400 em cápsulas ou 4:1:1 em pó, qual escolher?"
+      },
+      "seoTitle": {
+        "atual": "BCAA Max Titanium: 2400 em cápsulas ou 4:1:1 em pó",
+        "proposto": null
+      },
+      "larguraPx": {
+        "atual": 531,
+        "proposto": null
+      },
+      "googleEm0212": null,
+      "nota": "Sai \"pelo rótulo e pelo preço por dose\"."
+    },
+    {
+      "slug": "hipercalorico-max-titanium-mass-17500",
+      "grupo": "3.1",
+      "loja": "max-titanium",
+      "publicado": "2026-11-20",
+      "familia": false,
+      "decisao": "Trocar H1 e busca",
+      "motivoBusca": "promessa",
+      "title": {
+        "atual": "Hipercalórico Max Titanium: Mass 17500 de 3 kg, 1,4 kg ou “zero lactose”, pelo rótulo e pelo preço",
+        "proposto": "Hipercalórico Max Titanium Mass 17500: 3 kg, 1,4 kg ou “zero lactose”, qual escolher?"
+      },
+      "seoTitle": {
+        "atual": "Hipercalórico Max Titanium Mass 17500: rótulo e preço",
+        "proposto": "Hipercalórico Max Titanium Mass 17500: qual escolher?"
+      },
+      "larguraPx": {
+        "atual": 544,
+        "proposto": 547
+      },
+      "googleEm0212": null,
+      "nota": "Sai \"pelo rótulo e pelo preço\". As três versões seguem no H1, com as aspas que o artigo põe em \"zero lactose\"."
+    },
+    {
+      "slug": "max-titanium-ou-integralmedica",
+      "grupo": "3.1",
+      "loja": "max-titanium",
+      "publicado": "2026-10-28",
+      "familia": false,
+      "decisao": "Trocar H1 e busca",
+      "motivoBusca": "promessa",
+      "title": {
+        "atual": "Max Titanium ou Integralmédica: whey e creatina pelo rótulo, preço por 100 g de proteína e de creatina",
+        "proposto": "Max Titanium ou Integralmédica: qual whey e qual creatina compensam?"
+      },
+      "seoTitle": {
+        "atual": "Max Titanium ou Integralmédica: whey e creatina no rótulo",
+        "proposto": "Max Titanium ou Integralmédica: qual whey compensa?"
+      },
+      "larguraPx": {
+        "atual": 579,
+        "proposto": 547
+      },
+      "googleEm0212": null,
+      "nota": "Mesma pergunta da série. Com \"levar?\", como nas outras duas da Integralmédica, o título mede 595 px. Na busca fica o whey, em que o artigo dá uma resposta só (a Max); a creatina, que depende do tamanho do pote, fica no H1 e na descrição do resultado."
+    },
+    {
+      "slug": "pre-treino-max-titanium-horus-ou-egide",
+      "grupo": "3.1",
+      "loja": "max-titanium",
+      "publicado": "2026-10-28",
+      "familia": false,
+      "decisao": "Trocar só o H1",
+      "motivoBusca": null,
+      "title": {
+        "atual": "Pré-treino Max Titanium: Hórus ou Égide, pela cafeína no rótulo e pelo preço por dose",
+        "proposto": "Pré-treino Max Titanium: Hórus, Égide ou Night Train, qual escolher?"
+      },
+      "seoTitle": {
+        "atual": "Pré-treino Max Titanium: Hórus, Égide ou Night Train",
+        "proposto": null
+      },
+      "larguraPx": {
+        "atual": 519,
+        "proposto": null
+      },
+      "googleEm0212": null,
+      "nota": "Sai \"pela cafeína no rótulo e pelo preço por dose\". Entra o Night Train, a opção sem cafeína, que a busca já citava."
+    },
+    {
+      "slug": "termogenico-max-titanium-qual-escolher",
+      "grupo": "3.1",
+      "loja": "max-titanium",
+      "publicado": "2026-11-20",
+      "familia": false,
+      "decisao": "Trocar H1 e busca",
+      "motivoBusca": "promessa",
+      "title": {
+        "atual": "Termogênico Max Titanium: 2Hot, Shot Dry ou Shot Thermo, pela cafeína do rótulo e pelo preço por porção",
+        "proposto": "Termogênico Max Titanium: 2Hot, Shot Dry ou Shot Thermo Max, qual escolher?"
+      },
+      "seoTitle": {
+        "atual": "Termogênico Max Titanium: cafeína e preço por porção",
+        "proposto": "Termogênico Max Titanium: 2Hot ou Shot Dry?"
+      },
+      "larguraPx": {
+        "atual": 550,
+        "proposto": 461
+      },
+      "googleEm0212": null,
+      "nota": "Sai \"pela cafeína do rótulo e pelo preço por porção\", e o Shot Thermo Max ganha o nome completo. A busca passa a nomear os dois que o quadro compara."
+    },
+    {
+      "slug": "guia-linha-ninho-nestle-leite-vs-composto-lacteo",
+      "grupo": "3.2",
+      "loja": "nestle-nutre",
+      "publicado": "2026-10-04",
+      "familia": false,
+      "decisao": "Manter",
+      "motivoBusca": null,
+      "title": {
+        "atual": "Leite Ninho: tipos, qual usar no bolo e onde comprar com desconto",
+        "proposto": null
+      },
+      "seoTitle": {
+        "atual": "Leite Ninho: tipos, bolo, recheio e onde comprar com cupom",
+        "proposto": null
+      },
+      "larguraPx": {
+        "atual": 601,
+        "proposto": null
+      },
+      "googleEm0212": "inteiro",
+      "nota": "Artigo de outubro, com histórico de busca, e o título aparece inteiro no Google. Troca só com o Search Console na mão."
+    },
+    {
+      "slug": "nanlac-supreme-ou-ninho-fases",
+      "grupo": "3.2",
+      "loja": "nestle-nutre",
+      "publicado": "2026-10-17",
+      "familia": false,
+      "decisao": "Trocar só a busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "Nanlac Supreme Pro ou Ninho Fases 1+: o que o rótulo de cada fórmula de 1 a 3 anos mostra e quanto custa",
+        "proposto": null
+      },
+      "seoTitle": {
+        "atual": "Nanlac Supreme Pro ou Ninho Fases 1+: comparação pelo rótulo",
+        "proposto": "Nanlac Supreme Pro ou Ninho Fases 1+: o que diz o rótulo"
+      },
+      "larguraPx": {
+        "atual": 632,
+        "proposto": 567
+      },
+      "googleEm0212": null,
+      "nota": "Fórmula de 1 a 3 anos: o título fica preso ao rótulo e sem \"qual escolher\", pela regra do pediatra. Só a busca encurta."
+    },
+    {
+      "slug": "nanlac-supreme-pro-ou-comfor",
+      "grupo": "3.2",
+      "loja": "nestle-nutre",
+      "publicado": "2026-10-17",
+      "familia": false,
+      "decisao": "Trocar só a busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "Nanlac Supreme Pro ou Nanlac Comfor HMO: diferenças de rótulo e preço (1 a 3 anos)",
+        "proposto": null
+      },
+      "seoTitle": {
+        "atual": "Nanlac Supreme Pro ou Comfor HMO: diferenças (1 a 3 anos)",
+        "proposto": "Nanlac Supreme Pro ou Comfor: diferenças (1 a 3 anos)"
+      },
+      "larguraPx": {
+        "atual": 602,
+        "proposto": 545
+      },
+      "googleEm0212": "cortado",
+      "nota": "Fórmula de 1 a 3 anos: o título fica preso ao rótulo e sem \"qual escolher\", pela regra do pediatra. O Google corta a idade; sai \"HMO\", que continua no H1."
+    },
+    {
+      "slug": "nutren-creatina-e-boa-comparativo-growth-ftw-cimed",
+      "grupo": "3.2",
+      "loja": "nestle-nutre",
+      "publicado": "2026-08-26",
+      "familia": false,
+      "decisao": "Trocar H1 e busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "Nutren Creatina é Boa? Comparativo com Growth, FTW e Cimed (Lavitan)",
+        "proposto": "Nutren Creatina é boa? Comparativo com Growth, FTW e Cimed (Lavitan)"
+      },
+      "seoTitle": {
+        "atual": "Nutren Creatina é Boa? Comparativo vs Growth, FTW e Cimed",
+        "proposto": "Nutren Creatina é boa? Growth, FTW e Cimed (Lavitan)"
+      },
+      "larguraPx": {
+        "atual": 617,
+        "proposto": 545
+      },
+      "googleEm0212": null,
+      "nota": "Artigo de agosto, com histórico de busca: no H1 só sai a maiúscula de \"Boa\". Na busca sai \"Comparativo vs\" e entra \"(Lavitan)\", como no H1: o corpo do artigo só fala em Lavitan, e \"Cimed\" está no título e no endereço desde agosto. Trocar \"Cimed\" por \"Lavitan\" de vez é decisão para o Search Console."
+    },
+    {
+      "slug": "nutren-protein-ou-whey",
+      "grupo": "3.1",
+      "loja": "nestle-nutre",
+      "publicado": "2026-10-12",
+      "familia": false,
+      "decisao": "Trocar só o H1",
+      "motivoBusca": null,
+      "title": {
+        "atual": "Nutren Protein ou whey protein: como escolher pelo rótulo, com YoPRO e Nutren Senior",
+        "proposto": "Nutren Protein ou whey protein: qual a diferença e qual escolher?"
+      },
+      "seoTitle": {
+        "atual": "Nutren Protein ou whey: comparação com YoPRO e Senior",
+        "proposto": null
+      },
+      "larguraPx": {
+        "atual": 581,
+        "proposto": null
+      },
+      "googleEm0212": null,
+      "nota": "O artigo responde que o Nutren Protein tem whey com cafeína, lactose e glúten. A busca cabe e cita YoPRO e Senior, nomes procurados: fica até olharmos o Search Console."
+    },
+    {
+      "slug": "nutren-senior-como-tomar-sem-empelotar",
+      "grupo": "3.2",
+      "loja": "nestle-nutre",
+      "publicado": "2026-09-30",
+      "familia": false,
+      "decisao": "Trocar só a busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "Como tomar Nutren Senior sem empelotar",
+        "proposto": null
+      },
+      "seoTitle": {
+        "atual": "Como tomar Nutren Senior sem empelotar, com leite ou água",
+        "proposto": "Como tomar Nutren Senior sem empelotar: leite ou água?"
+      },
+      "larguraPx": {
+        "atual": 611,
+        "proposto": 573
+      },
+      "googleEm0212": null,
+      "nota": "O H1 já é a tarefa, em 38 caracteres. A busca troca \", com\" por dois-pontos e sai do limite."
+    },
+    {
+      "slug": "nutren-senior-ensure-ou-sustagen-senior",
+      "grupo": "3.1",
+      "loja": "nestle-nutre",
+      "publicado": "2026-10-12",
+      "familia": false,
+      "decisao": "Trocar H1 e busca",
+      "motivoBusca": "promessa",
+      "title": {
+        "atual": "Nutren Senior, Ensure ou Sustagen Senior: qual escolher pelo rótulo de cada um",
+        "proposto": "Nutren Senior, Ensure ou Sustagen Senior: qual a diferença?"
+      },
+      "seoTitle": {
+        "atual": "Nutren Senior, Ensure ou Sustagen: comparação pelo rótulo",
+        "proposto": "Nutren Senior, Ensure ou Sustagen: qual a diferença?"
+      },
+      "larguraPx": {
+        "atual": 592,
+        "proposto": 524
+      },
+      "googleEm0212": null,
+      "nota": "O artigo diz que não existe um melhor e que a dose é do médico. \"Qual a diferença\" promete o que ele entrega. No export do Search Console de 17/11, as buscas que mais mostram o artigo perguntam \"qual o melhor\"; trocar para essa pergunta é decisão do Bruno."
+    },
+    {
+      "slug": "oceane-e-confiavel",
+      "grupo": "3.3",
+      "loja": "oceane",
+      "publicado": "2026-11-23",
+      "familia": false,
+      "decisao": "Manter",
+      "motivoBusca": null,
+      "title": {
+        "atual": "Océane é confiável? Quem vende, onde comprar, pagamento e trocas",
+        "proposto": null
+      },
+      "seoTitle": {
+        "atual": "Océane é confiável? CNPJ, canais e trocas",
+        "proposto": null
+      },
+      "larguraPx": {
+        "atual": 649,
+        "proposto": null
+      },
+      "googleEm0212": "sem o nome do site",
+      "nota": "Reputação: a lista é a resposta. O título de busca fica como está. Ele só passa da largura por causa do nome do site, e isso se resolve no código: o PR de infraestrutura faz o `getReviewDocumentTitle` anexar o nome só quando o título com ele cabe em 590 px."
+    },
+    {
+      "slug": "oceane-reclame-aqui-nota-reputacao",
+      "grupo": "3.1",
+      "loja": "oceane",
+      "publicado": "2026-11-23",
+      "familia": false,
+      "decisao": "Trocar só o H1",
+      "motivoBusca": null,
+      "title": {
+        "atual": "Océane no Reclame Aqui: a nota, o que mais gera queixa e o que conferir antes de comprar",
+        "proposto": "Océane no Reclame Aqui: a nota e o que mais gera queixa"
+      },
+      "seoTitle": {
+        "atual": "Océane no Reclame Aqui: nota e queixas",
+        "proposto": null
+      },
+      "larguraPx": {
+        "atual": 630,
+        "proposto": null
+      },
+      "googleEm0212": "sem o nome do site",
+      "nota": "Sai \"e o que conferir antes de comprar\", o final que a regra atual já proíbe. O título de busca fica como está. Ele só passa da largura por causa do nome do site, e isso se resolve no código: o PR de infraestrutura faz o `getReviewDocumentTitle` anexar o nome só quando o título com ele cabe em 590 px."
+    },
+    {
+      "slug": "maquiagem-natal-reveillon-oceane-biobio",
+      "grupo": "3.2",
+      "loja": "oceane+biobio",
+      "publicado": "2026-12-01",
+      "familia": false,
+      "decisao": "Trocar só a busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "Maquiagem para o Natal e o réveillon: pele e iluminado com Océane e BioBio",
+        "proposto": null
+      },
+      "seoTitle": {
+        "atual": "Maquiagem de festas: pele e iluminado com Océane e BioBio",
+        "proposto": "Maquiagem para Natal e réveillon: pele e iluminado"
+      },
+      "larguraPx": {
+        "atual": 605,
+        "proposto": 502
+      },
+      "googleEm0212": null,
+      "nota": "Guia de tarefa: a tarefa abre. Na busca saem os nomes das lojas, que ficam no H1 e na descrição."
+    },
+    {
+      "slug": "protetor-solar-creamy-oceane-ou-pink-cheeks",
+      "grupo": "3.2",
+      "loja": "oceane+pinkcheeks",
+      "publicado": "2026-11-27",
+      "familia": false,
+      "decisao": "Trocar só a busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "Protetor solar Creamy, Océane ou Pink Cheeks: fluido sem cor ou bastão com cor",
+        "proposto": null
+      },
+      "seoTitle": {
+        "atual": "Protetor solar Creamy, Océane ou Pink Cheeks: qual escolher?",
+        "proposto": "Protetor solar: Creamy, Océane ou Pink Cheeks?"
+      },
+      "larguraPx": {
+        "atual": 620,
+        "proposto": 483
+      },
+      "googleEm0212": null,
+      "nota": "O H1 já traz a dúvida (fluido sem cor ou bastão com cor). A busca tinha 620 px."
+    },
+    {
+      "slug": "pinkcheeks-glow-booster-pure-gold-ou-rose-gold",
+      "grupo": "3.1",
+      "loja": "pinkcheeks",
+      "publicado": "2026-11-24",
+      "familia": false,
+      "decisao": "Trocar só o H1",
+      "motivoBusca": null,
+      "title": {
+        "atual": "Glow Booster Pink Cheeks: Pure Gold ou Rose Gold, o que a loja diz de cada cor",
+        "proposto": "Glow Booster Pink Cheeks: Pure Gold ou Rose Gold, como escolher a cor"
+      },
+      "seoTitle": {
+        "atual": "Glow Booster Pink Cheeks: Pure Gold ou Rose Gold",
+        "proposto": null
+      },
+      "larguraPx": {
+        "atual": 510,
+        "proposto": null
+      },
+      "googleEm0212": null,
+      "nota": "\"O que a loja diz de cada cor\" vira a dúvida de quem compra. O artigo ensina a decidir (a loja não indica cor por tom de pele), então o título não promete uma cor."
+    },
+    {
+      "slug": "creatina-probiotica-qual-compensa",
+      "grupo": "3.1",
+      "loja": "probiotica",
+      "publicado": "2026-10-28",
+      "familia": false,
+      "decisao": "Trocar só o H1",
+      "motivoBusca": null,
+      "title": {
+        "atual": "Creatina Probiótica: qual versão compensa pelo preço por 100 g e pelo rótulo",
+        "proposto": "Creatina Probiótica: qual versão compensa?"
+      },
+      "seoTitle": {
+        "atual": "Creatina Probiótica: qual versão compensa por grama",
+        "proposto": null
+      },
+      "larguraPx": {
+        "atual": 533,
+        "proposto": null
+      },
+      "googleEm0212": null,
+      "nota": "Só sai \"pelo preço por 100 g e pelo rótulo\". O artigo compara cinco versões, e a pergunta do título já cobre todas."
+    },
+    {
+      "slug": "hipercalorico-probiotica-massa-nitro-ou-mass-monster",
+      "grupo": "3.2",
+      "loja": "probiotica",
+      "publicado": "2026-12-01",
+      "familia": false,
+      "decisao": "Trocar só a busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "Hipercalórico Probiótica: Massa Nitro ou Mass Monster 3200?",
+        "proposto": null
+      },
+      "seoTitle": {
+        "atual": "Hipercalórico Probiótica: Massa Nitro ou Mass Monster 3200",
+        "proposto": "Hipercalórico Probiótica: Massa Nitro ou Mass Monster?"
+      },
+      "larguraPx": {
+        "atual": 601,
+        "proposto": 555
+      },
+      "googleEm0212": "não apareceu",
+      "nota": "Artigo de 01/12, ainda fora do Google. Com 601 px, está na faixa em que quatro de sete títulos apareceram cortados: sai o \"3200\", que continua no H1, e entra o ponto de interrogação."
+    },
+    {
+      "slug": "monodose-probiotica-sache-ou-pote",
+      "grupo": "3.1",
+      "loja": "probiotica",
+      "publicado": "2026-10-28",
+      "familia": false,
+      "decisao": "Trocar só o H1",
+      "motivoBusca": null,
+      "title": {
+        "atual": "Monodose Probiótica: sachê ou pote, qual compensa pelo preço por 100 g",
+        "proposto": "Monodose Probiótica: sachê ou pote, qual compensa?"
+      },
+      "seoTitle": {
+        "atual": "Monodose Probiótica: sachê ou pote, qual compensa",
+        "proposto": null
+      },
+      "larguraPx": {
+        "atual": 526,
+        "proposto": null
+      },
+      "googleEm0212": null,
+      "nota": "O H1 assume a pergunta que a busca já faz."
+    },
+    {
+      "slug": "probiotica-ou-integralmedica",
+      "grupo": "3.1",
+      "loja": "probiotica",
+      "publicado": "2026-10-28",
+      "familia": false,
+      "decisao": "Trocar H1 e busca",
+      "motivoBusca": "promessa",
+      "title": {
+        "atual": "Probiótica ou Integralmédica: whey e creatina pelo rótulo, preço por 100 g de proteína e de creatina",
+        "proposto": "Probiótica ou Integralmédica: qual whey e qual creatina compensam?"
+      },
+      "seoTitle": {
+        "atual": "Probiótica ou Integralmédica: whey e creatina pelo rótulo",
+        "proposto": "Probiótica ou Integralmédica: qual whey e creatina levar?"
+      },
+      "larguraPx": {
+        "atual": 567,
+        "proposto": 565
+      },
+      "googleEm0212": null,
+      "nota": "Mesma pergunta da série. O artigo responde pelo custo total, com o frete, não só pelo preço. Na busca a pergunta fecha com verbo curto."
+    },
+    {
+      "slug": "prohall-ou-forever-liss",
+      "grupo": "3.1",
+      "loja": "prohall",
+      "publicado": "2026-11-24",
+      "familia": false,
+      "decisao": "Trocar H1 e busca",
+      "motivoBusca": "promessa",
+      "title": {
+        "atual": "Prohall ou Forever Liss: BTX ou máscara de volume, pelo tamanho e pelo preço por grama",
+        "proposto": "Prohall ou Forever Liss: BTX ou máscara Volume Zero, qual escolher?"
+      },
+      "seoTitle": {
+        "atual": "Prohall ou Forever Liss: o que declaram e preço por grama",
+        "proposto": "Prohall ou Forever Liss: BTX ou máscara Volume Zero?"
+      },
+      "larguraPx": {
+        "atual": 577,
+        "proposto": 536
+      },
+      "googleEm0212": null,
+      "nota": "Sai \"pelo tamanho e pelo preço por grama\". \"Máscara de volume\" dava a entender que aumenta o volume; entra o nome do produto, Volume Zero."
+    },
+    {
+      "slug": "secar-sem-frizz-prohall",
+      "grupo": "3.2",
+      "loja": "prohall",
+      "publicado": "2026-11-24",
+      "familia": false,
+      "decisao": "Trocar só a busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "Secar sem Frizz Prohall: os itens da linha, a ordem de uso e qual comprar",
+        "proposto": null
+      },
+      "seoTitle": {
+        "atual": "Secar sem Frizz Prohall: linha, ordem de uso e o que comprar",
+        "proposto": "Secar sem Frizz Prohall: ordem de uso e qual comprar"
+      },
+      "larguraPx": {
+        "atual": 601,
+        "proposto": 531
+      },
+      "googleEm0212": "cortado",
+      "nota": "O Google corta o \"comprar\". A busca fica com as palavras do H1, sem \"linha\"."
+    },
+    {
+      "slug": "select-one-ou-burix-one",
+      "grupo": "3.1",
+      "loja": "prohall",
+      "publicado": "2026-11-20",
+      "familia": false,
+      "decisao": "Trocar H1 e busca",
+      "motivoBusca": "promessa",
+      "title": {
+        "atual": "Select One ou Burix One: qual escolher, pelo que a Prohall declara e pelo preço por ml",
+        "proposto": "Select One ou Burix One, da Prohall: qual a diferença e quanto custa cada tamanho?"
+      },
+      "seoTitle": {
+        "atual": "Select One ou Burix One: qual escolher e preço por ml",
+        "proposto": "Select One ou Burix One, da Prohall: qual a diferença?"
+      },
+      "larguraPx": {
+        "atual": 535,
+        "proposto": 530
+      },
+      "googleEm0212": null,
+      "nota": "Sai \"pelo que a Prohall declara e pelo preço por ml\". O artigo não escolhe entre as duas (o subtítulo diz \"sem veredito de resultado\"), então o título troca \"qual escolher\" pelo que ele entrega: a diferença pelas fichas e o preço de cada tamanho. \"Qual custa menos\" não tinha uma resposta só: os frascos de 120 ml empatam, e a Select One só sai mais barata no de 300 ml. A marca entra para situar os dois produtos."
+    },
+    {
+      "slug": "samsung-lava-seca-13kg-primeiro-uso",
+      "grupo": "3.2",
+      "loja": "sem loja",
+      "publicado": "2026-08-17",
+      "familia": false,
+      "decisao": "Trocar só a busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "Minha primeira lava e seca: Samsung 13 kg, unboxing e primeiro uso",
+        "proposto": null
+      },
+      "seoTitle": {
+        "atual": "Lava e seca Samsung 13 kg: unboxing e primeiras impressões",
+        "proposto": "Lava e seca Samsung 13 kg: unboxing e primeiro uso"
+      },
+      "larguraPx": {
+        "atual": 604,
+        "proposto": 516
+      },
+      "googleEm0212": null,
+      "nota": "O H1 já é pessoal e de uso real. A busca passa a usar as palavras do H1 e sai do limite."
+    },
+    {
+      "slug": "shein-reclame-aqui-nota-reputacao",
+      "grupo": "3.3",
+      "loja": "shein",
+      "publicado": "2026-10-29",
+      "familia": true,
+      "decisao": "Manter",
+      "motivoBusca": null,
+      "title": {
+        "atual": "SHEIN no Reclame Aqui: nota, reclamações e o que os dados mostram",
+        "proposto": null
+      },
+      "seoTitle": {
+        "atual": "SHEIN no Reclame Aqui: nota e reclamações",
+        "proposto": null
+      },
+      "larguraPx": {
+        "atual": 664,
+        "proposto": null
+      },
+      "googleEm0212": "não apareceu",
+      "nota": "Família em 11 idiomas. O título de busca fica como está. Ele só passa da largura por causa do nome do site, e isso se resolve no código: o PR de infraestrutura faz o `getReviewDocumentTitle` anexar o nome só quando o título com ele cabe em 590 px. O H1 fecha com \"e o que os dados mostram\", fórmula da série Reclame Aqui, que tem onda própria."
+    },
+    {
+      "slug": "shein-vale-a-pena",
+      "grupo": "3.2",
+      "loja": "shein",
+      "publicado": "2026-11-04",
+      "familia": true,
+      "decisao": "Trocar só a busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "SHEIN vale a pena? Quando compensa comprar e quando é melhor passar",
+        "proposto": null
+      },
+      "seoTitle": {
+        "atual": "SHEIN vale a pena? Prazo, imposto e devolução antes de pagar",
+        "proposto": "SHEIN vale a pena? Prazo, imposto e devolução"
+      },
+      "larguraPx": {
+        "atual": 621,
+        "proposto": 468
+      },
+      "googleEm0212": null,
+      "nota": "Família em 11 idiomas: só o PT entra agora. A lista são as dúvidas de quem compra; sai \"antes de pagar\", que estourava."
+    },
+    {
+      "slug": "tamanho-shein-brasil",
+      "grupo": "3.2",
+      "loja": "shein",
+      "publicado": "2026-11-04",
+      "familia": true,
+      "decisao": "Trocar só a busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "Tamanho na SHEIN: qual letra pedir, o tamanho brasileiro e como ler o guia de cada peça",
+        "proposto": null
+      },
+      "seoTitle": {
+        "atual": "Tabela de tamanho SHEIN: P, M, G no Brasil (XS a XXL em cm)",
+        "proposto": "Tabela de tamanho SHEIN: P, M, G no Brasil (XS a XXL)"
+      },
+      "larguraPx": {
+        "atual": 604,
+        "proposto": 530
+      },
+      "googleEm0212": "cortado",
+      "nota": "Família em 11 idiomas: só o PT entra agora. O Google corta o fim do título; sai \"em cm\", que continua no H1."
+    },
+    {
+      "slug": "shein-ou-temu-qual-escolher",
+      "grupo": "3.3",
+      "loja": "shein+temu",
+      "publicado": "2026-11-17",
+      "familia": true,
+      "decisao": "Manter",
+      "motivoBusca": null,
+      "title": {
+        "atual": "SHEIN ou Temu: qual escolher (frete, prazo, devolução e imposto)",
+        "proposto": null
+      },
+      "seoTitle": {
+        "atual": "SHEIN ou Temu: qual escolher para comprar?",
+        "proposto": null
+      },
+      "larguraPx": {
+        "atual": 673,
+        "proposto": null
+      },
+      "googleEm0212": "sem o nome do site",
+      "nota": "Família em 11 idiomas. O título de busca fica como está. Ele só passa da largura por causa do nome do site, e isso se resolve no código: o PR de infraestrutura faz o `getReviewDocumentTitle` anexar o nome só quando o título com ele cabe em 590 px. O H1 fica para o lote 2."
+    },
+    {
+      "slug": "creamy-simple-organic-ou-lamazonie",
+      "grupo": "3.2",
+      "loja": "simple-organic+lamazonie",
+      "publicado": "2026-11-27",
+      "familia": false,
+      "decisao": "Trocar H1 e busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "Creamy, Simple Organic ou L’Amazonie: qual sérum escolher por ativo, fragrância e preço",
+        "proposto": "Creamy, Simple Organic ou L’Amazonie: qual sérum de vitamina C, niacinamida ou retinol escolher?"
+      },
+      "seoTitle": {
+        "atual": "Creamy, Simple Organic ou L’Amazonie: qual sérum escolher?",
+        "proposto": "Creamy, Simple Organic ou L’Amazonie: qual sérum levar?"
+      },
+      "larguraPx": {
+        "atual": 614,
+        "proposto": 576
+      },
+      "googleEm0212": null,
+      "nota": "O H1 troca a lista de critérios (\"por ativo, fragrância e preço\") pelos três tipos de sérum que o artigo compara; a fragrância e o preço vão para o subtítulo, que já os traz. A busca tinha 614 px e fecha com verbo curto."
+    },
+    {
+      "slug": "sutia-sem-costura-toda-up-ou-lupo",
+      "grupo": "3.2",
+      "loja": "toda-up",
+      "publicado": "2026-11-29",
+      "familia": false,
+      "decisao": "Trocar H1 e busca",
+      "motivoBusca": "largura",
+      "title": {
+        "atual": "Sutiã sem costura Toda Up ou Lupo: qual escolher",
+        "proposto": "Sutiã sem costura Toda Up ou Lupo: qual escolher?"
+      },
+      "seoTitle": {
+        "atual": "Sutiã sem costura Toda Up ou Lupo: modelos, tamanhos e trocas",
+        "proposto": "Sutiã sem costura Toda Up ou Lupo: qual escolher?"
+      },
+      "larguraPx": {
+        "atual": 641,
+        "proposto": 503
+      },
+      "googleEm0212": null,
+      "nota": "O H1 só ganha o ponto de interrogação. A busca listava modelos, tamanhos e trocas e tinha 641 px."
+    },
+    {
+      "slug": "yesstyle-trustpilot-nota-reclamacoes",
+      "grupo": "3.3",
+      "loja": "yesstyle",
+      "publicado": "2026-10-29",
+      "familia": true,
+      "decisao": "Manter",
+      "motivoBusca": null,
+      "title": {
+        "atual": "YesStyle na Trustpilot: nota, reclamações e o que os dados mostram",
+        "proposto": null
+      },
+      "seoTitle": {
+        "atual": "YesStyle na Trustpilot: nota e reclamações",
+        "proposto": null
+      },
+      "larguraPx": {
+        "atual": 646,
+        "proposto": null
+      },
+      "googleEm0212": "sem o nome do site",
+      "nota": "Família em 11 idiomas. O título de busca fica como está. Ele só passa da largura por causa do nome do site, e isso se resolve no código: o PR de infraestrutura faz o `getReviewDocumentTitle` anexar o nome só quando o título com ele cabe em 590 px. O H1 traz o mesmo final de série (\"e o que os dados mostram\")."
+    },
+    {
+      "slug": "max-titanium-ou-dark-lab",
+      "grupo": "3.4",
+      "loja": "max-titanium",
+      "publicado": "2026-12-01",
+      "familia": false,
+      "decisao": "Trocar H1 e busca",
+      "motivoBusca": "promessa",
+      "title": {
+        "atual": "Max Titanium ou Dark Lab: whey e creatina, proteína e preço por 100 g",
+        "proposto": "Max Titanium ou Dark Lab: qual whey e qual creatina escolher?"
+      },
+      "seoTitle": {
+        "atual": "Max Titanium ou Dark Lab: whey e creatina, preço por 100 g",
+        "proposto": "Max Titanium ou Dark Lab: qual whey e creatina escolher?"
+      },
+      "larguraPx": {
+        "atual": 591,
+        "proposto": 571
+      },
+      "googleEm0212": "inteiro",
+      "nota": "Exemplo do Bruno. \"Qual escolher\" é o que o quadro \"Leve se / Passe se\" responde. Com \"qual é melhor\", o artigo teria de dizer em quê, e hoje ele compara rótulo e preço."
+    },
+    {
+      "slug": "barra-bold-21g-ou-14g",
+      "grupo": "3.4",
+      "loja": "bold",
+      "publicado": "2026-11-20",
+      "familia": false,
+      "decisao": "Trocar H1 e busca",
+      "motivoBusca": "promessa",
+      "title": {
+        "atual": "Barra BOLD 21 g ou 14 g? A tabela de cada linha, Crunch, Wafer e Tube, e o preço por proteína",
+        "proposto": "Barra BOLD com 21 g ou 14 g de proteína: qual vale a pena?"
+      },
+      "seoTitle": {
+        "atual": "Barra BOLD 21 g ou 14 g? Tabela e preço por linha",
+        "proposto": "Barra BOLD com 21 g ou 14 g de proteína: qual vale a pena?"
+      },
+      "larguraPx": {
+        "atual": 488,
+        "proposto": 583
+      },
+      "googleEm0212": null,
+      "nota": "Exemplo do Bruno, na versão ajustada na revisão: \"de proteína\" evita ler 21 g como o peso da barra."
+    },
+    {
+      "slug": "cachorro-medo-de-fogos-reveillon-petz",
+      "grupo": "3.4",
+      "loja": "petz",
+      "publicado": "2026-12-01",
+      "familia": false,
+      "decisao": "Trocar H1 e busca",
+      "motivoBusca": "promessa",
+      "title": {
+        "atual": "Cachorro com medo de fogos no réveillon: o que fazer e os produtos da Petz",
+        "proposto": "Cachorro com medo de fogos no réveillon: o que fazer e como a Petz pode ajudar"
+      },
+      "seoTitle": {
+        "atual": "Cachorro com medo de fogos: o que fazer e produtos Petz",
+        "proposto": "Cachorro com medo de fogos no réveillon: o que fazer?"
+      },
+      "larguraPx": {
+        "atual": 586,
+        "proposto": 554
+      },
+      "googleEm0212": null,
+      "nota": "Exemplo do Bruno: o H1 é o texto dele. Guia de dor: a dor abre, e a loja não entra na busca."
+    }
+  ]
+}
