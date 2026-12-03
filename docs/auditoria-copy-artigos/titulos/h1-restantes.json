@@ -1,0 +1,990 @@
+{
+ "linhas": [
+  {
+   "slug": "10-fatos-surpreendentes-sobre-a-air-fryer-que-voce-nao-sabia",
+   "arquivo": "content/reviews/10-fatos-surpreendentes-sobre-a-air-fryer-que-voce-nao-sabia.json",
+   "title": {
+    "atual": "Air fryer: 10 fatos sobre como funciona e como usar melhor",
+    "proposto": "10 fatos sobre a air fryer que ajudam no dia a dia"
+   }
+  },
+  {
+   "slug": "adaptador-neo-start-o-que-e",
+   "arquivo": "content/reviews/adaptador-neo-start-o-que-e.json",
+   "title": {
+    "atual": "Adaptador NEO Start: o que é e quando você precisa dele",
+    "proposto": "Adaptador NEO Start: a sua Dolce Gusto aceita?"
+   }
+  },
+  {
+   "slug": "airfryer-uma-breve-historia",
+   "arquivo": "content/reviews/airfryer-uma-breve-historia.json",
+   "title": {
+    "atual": "História da air fryer: dos anos 1940 à Philips em 2010 e como ela funciona",
+    "proposto": "História da air fryer: quem inventou?"
+   }
+  },
+  {
+   "slug": "alfaiataria-verao-clea-store",
+   "arquivo": "content/reviews/alfaiataria-verao-clea-store.json",
+   "title": {
+    "atual": "Alfaiataria de verão na Cléa Store: dá para montar conjunto com peças avulsas",
+    "proposto": "Alfaiataria de verão na Cléa Store: como montar conjunto com peças avulsas"
+   }
+  },
+  {
+   "slug": "alternativas-a-growth-whey",
+   "arquivo": "content/reviews/alternativas-a-growth-whey.json",
+   "title": {
+    "atual": "Alternativas ao whey da Growth: onde cada marca fica mais barata",
+    "proposto": "Alternativas ao WHEY da Growth: nossa seleção especial"
+   }
+  },
+  {
+   "slug": "areia-para-gato-petz-custo-por-quilo",
+   "arquivo": "content/reviews/areia-para-gato-petz-custo-por-quilo.json",
+   "title": {
+    "atual": "Areia para gato na Petz: quanto custa o quilo de cada tipo",
+    "proposto": "Areia para gato na Petz: qual tipo sai mais barato por quilo?"
+   }
+  },
+  {
+   "slug": "autobronzeador-skelt-qual-escolher",
+   "arquivo": "content/reviews/autobronzeador-skelt-qual-escolher.json",
+   "title": {
+    "atual": "Autobronzeador Skelt: mousse, água, gel, bifásico ou Dark, qual escolher?",
+    "proposto": "Autobronzeador Skelt: qual escolher?"
+   }
+  },
+  {
+   "slug": "barbours-body-splash-inspiracoes",
+   "arquivo": "content/reviews/barbours-body-splash-inspiracoes.json",
+   "title": {
+    "atual": "Body splash Barbour's: o perfume que a loja indica como inspiração de cada fragrância",
+    "proposto": "Body splash Barbour's: qual perfume inspira cada fragrância?"
+   }
+  },
+  {
+   "slug": "barbours-body-splash-masculino",
+   "arquivo": "content/reviews/barbours-body-splash-masculino.json",
+   "title": {
+    "atual": "Body splash masculino da Barbour's: notas e referência de cada fragrância Homme",
+    "proposto": "Body splash masculino da Barbour's: qual perfume inspira cada um?"
+   }
+  },
+  {
+   "slug": "bbs-biobio-blush-batom-sombra-fps-63",
+   "arquivo": "content/reviews/bbs-biobio-blush-batom-sombra-fps-63.json",
+   "title": {
+    "atual": "BBS BioBio (Blush, Batom e Sombra FPS 63): como escolher a cor e quando o kit compensa",
+    "proposto": "BBS BioBio (blush, batom e sombra): como escolher a cor"
+   }
+  },
+  {
+   "slug": "bolsas-arezzo-schutz-zz-mall",
+   "arquivo": "content/reviews/bolsas-arezzo-schutz-zz-mall.json",
+   "title": {
+    "atual": "Bolsa Arezzo ou Schutz na ZZ Mall: quanto custa e quando o código entra?",
+    "proposto": "Bolsa Arezzo ou Schutz na ZZ Mall: quanto custa?"
+   }
+  },
+  {
+   "slug": "brownie-sem-acucar-belive",
+   "arquivo": "content/reviews/brownie-sem-acucar-belive.json",
+   "title": {
+    "atual": "Brownie sem açúcar da Belive: comum ou proteico, e quanto custa cada sabor?",
+    "proposto": "Brownie sem açúcar da Belive: comum ou proteico, qual escolher?"
+   }
+  },
+  {
+   "slug": "btx-blend-repair-prohall-como-usar",
+   "arquivo": "content/reviews/btx-blend-repair-prohall-como-usar.json",
+   "title": {
+    "atual": "BTX Blend Repair Prohall: como usar e qual tamanho escolher",
+    "proposto": "BTX Blend Repair Prohall: como usar?"
+   }
+  },
+  {
+   "slug": "cachorro-medo-de-fogos-reveillon-petz",
+   "arquivo": "content/reviews/cachorro-medo-de-fogos-reveillon-petz.json",
+   "title": {
+    "atual": "Cachorro com medo de fogos no réveillon: o que fazer e como a Petz pode ajudar",
+    "proposto": "Cachorro com medo de fogos no réveillon: o que fazer?"
+   }
+  },
+  {
+   "slug": "cafeteira-escritorio-qual-escolher-custo-mes",
+   "arquivo": "content/reviews/cafeteira-escritorio-qual-escolher-custo-mes.json",
+   "title": {
+    "atual": "Cafeteira para escritório: qual escolher e quanto custa por mês para a equipe?",
+    "proposto": "Cafeteira para escritório: quanto custa por mês?"
+   }
+  },
+  {
+   "slug": "cafeteira-para-airbnb-pousada",
+   "arquivo": "content/reviews/cafeteira-para-airbnb-pousada.json",
+   "title": {
+    "atual": "Cafeteira para Airbnb e pousada: cápsula ou filtro, e quanto custa o café por estadia?",
+    "proposto": "Cafeteira para Airbnb e pousada: cápsula ou filtro?"
+   }
+  },
+  {
+   "slug": "calcinha-insider-qual-escolher",
+   "arquivo": "content/reviews/calcinha-insider-qual-escolher.json",
+   "title": {
+    "atual": "Calcinha Insider: Brief, Minimal, String, Safe, Cover ou NakedFeel, qual escolher?",
+    "proposto": "Calcinha Insider: qual modelo escolher?"
+   }
+  },
+  {
+   "slug": "calcinha-para-academia",
+   "arquivo": "content/reviews/calcinha-para-academia.json",
+   "title": {
+    "atual": "Calcinha para academia: o que conferir para evitar marcas na legging",
+    "proposto": "Calcinha para academia: qual escolher para usar com legging?"
+   }
+  },
+  {
+   "slug": "cama-montessoriana-colaedecora",
+   "arquivo": "content/reviews/cama-montessoriana-colaedecora.json",
+   "title": {
+    "atual": "Cama montessoriana Cola e Decora: qual modelo cabe no seu quarto?",
+    "proposto": "Cama montessoriana Cola e Decora: qual modelo ideal pro quarto do seu filho?"
+   }
+  },
+  {
+   "slug": "camiseta-feminina-insider-qual-escolher",
+   "arquivo": "content/reviews/camiseta-feminina-insider-qual-escolher.json",
+   "title": {
+    "atual": "Camiseta feminina Insider: Tech, Gola V, Manga Longa, Daily, NEXTECH ou Perfect Top, qual escolher?",
+    "proposto": "Camiseta feminina Insider: qual modelo escolher?"
+   }
+  },
+  {
+   "slug": "camiseta-insider-qual-escolher",
+   "arquivo": "content/reviews/camiseta-insider-qual-escolher.json",
+   "title": {
+    "atual": "Camiseta masculina Insider: Tech, Heavy, Core, Daily, Polo ou Henley, qual escolher?",
+    "proposto": "Camiseta masculina Insider: qual modelo escolher?"
+   }
+  },
+  {
+   "slug": "clea-store-ou-hering-camiseta-feminina",
+   "arquivo": "content/reviews/clea-store-ou-hering-camiseta-feminina.json",
+   "title": {
+    "atual": "Cléa Store ou Hering: camiseta oversized e de algodão peruano, qual escolher?",
+    "proposto": "Cléa Store ou Hering: qual camiseta feminina escolher?"
+   }
+  },
+  {
+   "slug": "cookies-sem-acucar-belive",
+   "arquivo": "content/reviews/cookies-sem-acucar-belive.json",
+   "title": {
+    "atual": "Cookies sem açúcar da Belive: qual sabor escolher e quanto sai cada um?",
+    "proposto": "Cookies sem açúcar da Belive: qual sabor escolher?"
+   }
+  },
+  {
+   "slug": "creamy-simple-organic-ou-lamazonie",
+   "arquivo": "content/reviews/creamy-simple-organic-ou-lamazonie.json",
+   "title": {
+    "atual": "Creamy, Simple Organic ou L’Amazonie: qual sérum de vitamina C, niacinamida ou retinol escolher?",
+    "proposto": "Creamy, Simple Organic ou L’Amazonie: qual sérum escolher?"
+   }
+  },
+  {
+   "slug": "creatina-black-skull-qual-escolher",
+   "arquivo": "content/reviews/creatina-black-skull-qual-escolher.json",
+   "title": {
+    "atual": "Creatina Black Skull: Creator, Creatine ou Turbo, qual escolher e qual tamanho compensa?",
+    "proposto": "Creatina Black Skull: Creator, Creatine ou Turbo, qual escolher?"
+   }
+  },
+  {
+   "slug": "creatina-com-sabor-qual-escolher",
+   "arquivo": "content/reviews/creatina-com-sabor-qual-escolher.json",
+   "title": {
+    "atual": "Creatina com sabor: o que muda em relação à sem sabor e qual escolher?",
+    "proposto": "Creatina com sabor ou sem sabor: o que muda?"
+   }
+  },
+  {
+   "slug": "cueca-para-academia",
+   "arquivo": "content/reviews/cueca-para-academia.json",
+   "title": {
+    "atual": "Cueca para academia: qual tecido e qual modelo escolher para treinar?",
+    "proposto": "Cueca para academia: qual escolher para treinar?"
+   }
+  },
+  {
+   "slug": "damie-prazo-de-entrega",
+   "arquivo": "content/reviews/damie-prazo-de-entrega.json",
+   "title": {
+    "atual": "Prazo de entrega da DAMIE: quanto demora e como consultar",
+    "proposto": "Prazo de entrega da DAMIE: quanto demora?"
+   }
+  },
+  {
+   "slug": "dolce-gusto-descalcificacao-passo-a-passo",
+   "arquivo": "content/reviews/dolce-gusto-descalcificacao-passo-a-passo.json",
+   "title": {
+    "atual": "Como descalcificar a Dolce Gusto: passo a passo por modelo e o que fazer com a luz laranja",
+    "proposto": "Luz laranja na Dolce Gusto? Como descalcificar a máquina"
+   }
+  },
+  {
+   "slug": "dolce-gusto-mini-me-2-0-vale-a-pena",
+   "arquivo": "content/reviews/dolce-gusto-mini-me-2-0-vale-a-pena.json",
+   "title": {
+    "atual": "NESCAFÉ Dolce Gusto Mini Me 2.0 é boa? Teste real",
+    "proposto": "Dolce Gusto Mini Me 2.0 é boa? O Bruno testou"
+   }
+  },
+  {
+   "slug": "dr-peanut-melhor-sabor",
+   "arquivo": "content/reviews/dr-peanut-melhor-sabor.json",
+   "title": {
+    "atual": "Qual é o melhor sabor da Dr. Peanut? Compare pastas e whey",
+    "proposto": "Qual é o melhor sabor da Dr. Peanut?"
+   }
+  },
+  {
+   "slug": "faqueiro-laguiole-la-maison-qual-escolher",
+   "arquivo": "content/reviews/faqueiro-laguiole-la-maison-qual-escolher.json",
+   "title": {
+    "atual": "Faqueiro Laguiole La Maison de 12, 18 ou 30 peças: qual escolher e quando vale a pena?",
+    "proposto": "Faqueiro Laguiole La Maison de 12, 18 ou 30 peças: qual escolher?"
+   }
+  },
+  {
+   "slug": "faqueiro-wolff-qual-escolher",
+   "arquivo": "content/reviews/faqueiro-wolff-qual-escolher.json",
+   "title": {
+    "atual": "Faqueiro Wolff de 24, 54, 101 ou 130 peças: para quantas pessoas cada um serve e qual escolher?",
+    "proposto": "Faqueiro Wolff de 24, 54, 101 ou 130 peças: qual escolher?"
+   }
+  },
+  {
+   "slug": "fita-up-como-usar",
+   "arquivo": "content/reviews/fita-up-como-usar.json",
+   "title": {
+    "atual": "Fita Up: como usar no tomara que caia e no decote (e se dá para reutilizar)",
+    "proposto": "Fita Up: como usar no tomara que caia e no decote"
+   }
+  },
+  {
+   "slug": "fita-up-ou-blumi-ou-lib",
+   "arquivo": "content/reviews/fita-up-ou-blumi-ou-lib.json",
+   "title": {
+    "atual": "Fita Up, Blumi ou Lib: qual a diferença e qual escolher?",
+    "proposto": "Fita Up, Blumi ou Lib: qual escolher?"
+   }
+  },
+  {
+   "slug": "fita-up-ou-trifil-up",
+   "arquivo": "content/reviews/fita-up-ou-trifil-up.json",
+   "title": {
+    "atual": "Fita Up ou Trifil Up: fita e protetor de mamilo, qual escolher?",
+    "proposto": "Fita Up ou Trifil Up: qual escolher?"
+   }
+  },
+  {
+   "slug": "guardanapo-de-tecido-quantos-tamanho",
+   "arquivo": "content/reviews/guardanapo-de-tecido-quantos-tamanho.json",
+   "title": {
+    "atual": "Guardanapo de tecido: quantos por pessoa e qual tamanho escolher",
+    "proposto": "Guardanapo de tecido: quantos por pessoa?"
+   }
+  },
+  {
+   "slug": "jogo-americano-tecido-tamanho-cor",
+   "arquivo": "content/reviews/jogo-americano-tecido-tamanho-cor.json",
+   "title": {
+    "atual": "Jogo americano de tecido: qual tamanho e cor escolher?",
+    "proposto": "Jogo americano de tecido: qual tamanho comprar?"
+   }
+  },
+  {
+   "slug": "kit-degustacao-la-ganexa",
+   "arquivo": "content/reviews/kit-degustacao-la-ganexa.json",
+   "title": {
+    "atual": "Kit degustação La Ganexa: o que vem em cada um e quanto sai com o CECILIA",
+    "proposto": "Kit degustação La Ganexa: o que vem em cada um?"
+   }
+  },
+  {
+   "slug": "kit-la-ganexa-ou-avulso-qual-sai-mais-barato",
+   "arquivo": "content/reviews/kit-la-ganexa-ou-avulso-qual-sai-mais-barato.json",
+   "title": {
+    "atual": "Kit La Ganexa ou avulso: qual sai mais barato com o cupom CECILIA?",
+    "proposto": "Kit La Ganexa ou avulso: qual sai mais barato?"
+   }
+  },
+  {
+   "slug": "laranja-moro-denavita",
+   "arquivo": "content/reviews/laranja-moro-denavita.json",
+   "title": {
+    "atual": "Laranja Moro Denavita: composição do Morosil® e preço por dia",
+    "proposto": "Laranja Moro Denavita: quanto Morosil tem na cápsula?"
+   }
+  },
+  {
+   "slug": "le-creuset-original-como-saber",
+   "arquivo": "content/reviews/le-creuset-original-como-saber.json",
+   "title": {
+    "atual": "Le Creuset original: como saber e onde comprar",
+    "proposto": "Como saber se a Le Creuset é original?"
+   }
+  },
+  {
+   "slug": "le-creuset-qual-tamanho-escolher",
+   "arquivo": "content/reviews/le-creuset-qual-tamanho-escolher.json",
+   "title": {
+    "atual": "Le Creuset 20 ou 24 cm: qual tamanho escolher e quando o buffet faz sentido?",
+    "proposto": "Le Creuset 20 ou 24 cm: qual tamanho escolher?"
+   }
+  },
+  {
+   "slug": "lista-de-casamento-lejour-como-criar",
+   "arquivo": "content/reviews/lista-de-casamento-lejour-como-criar.json",
+   "title": {
+    "atual": "Como criar a lista de casamento na Lejour: passo a passo do site e da lista de presentes",
+    "proposto": "Como criar a lista de casamento na Lejour"
+   }
+  },
+  {
+   "slug": "look-trabalho-alfaiataria-feminina-clea-store",
+   "arquivo": "content/reviews/look-trabalho-alfaiataria-feminina-clea-store.json",
+   "title": {
+    "atual": "Look de trabalho com alfaiataria: combinações com peças da Cléa Store e quanto custa cada uma",
+    "proposto": "Look de trabalho com alfaiataria: três jeitos de montar"
+   }
+  },
+  {
+   "slug": "max-titanium-ou-dux",
+   "arquivo": "content/reviews/max-titanium-ou-dux.json",
+   "title": {
+    "atual": "Max Titanium ou Dux: qual whey, qual creatina e qual pré-treino compensam?",
+    "proposto": "Max Titanium ou Dux: qual compensa em cada suplemento?"
+   }
+  },
+  {
+   "slug": "meia-insider-qual-escolher",
+   "arquivo": "content/reviews/meia-insider-qual-escolher.json",
+   "title": {
+    "atual": "Meia Insider: Spectrum Low, Mid ou High, SneakIN ou NoHo, qual escolher?",
+    "proposto": "Meia Insider: qual modelo escolher?"
+   }
+  },
+  {
+   "slug": "melhor-vps-para-openclaw",
+   "arquivo": "content/reviews/melhor-vps-para-openclaw.json",
+   "title": {
+    "atual": "Melhor VPS para OpenClaw: requisitos e qual plano KVM escolher",
+    "proposto": "Melhor VPS para OpenClaw: qual plano KVM escolher?"
+   }
+  },
+  {
+   "slug": "melhor-whey-qual-escolher-por-objetivo",
+   "arquivo": "content/reviews/melhor-whey-qual-escolher-por-objetivo.json",
+   "title": {
+    "atual": "Melhor whey em 2026: qual escolher para cada objetivo",
+    "proposto": "Qual whey escolher: concentrado, isolado ou zero lactose?"
+   }
+  },
+  {
+   "slug": "mesa-cadeira-escrivaninha-infantil-colaedecora",
+   "arquivo": "content/reviews/mesa-cadeira-escrivaninha-infantil-colaedecora.json",
+   "title": {
+    "atual": "Mesa, cadeira e escrivaninha infantil Cola e Decora: qual cabe no quarto e quando o avulso vence o combo?",
+    "proposto": "Mesa, cadeira e escrivaninha infantil Cola e Decora: combo ou avulso?"
+   }
+  },
+  {
+   "slug": "mesa-posta-dia-a-dia-o-que-comprar",
+   "arquivo": "content/reviews/mesa-posta-dia-a-dia-o-que-comprar.json",
+   "title": {
+    "atual": "Mesa posta do dia a dia: o que comprar primeiro e quanto custa por peça",
+    "proposto": "Mesa posta do dia a dia: o que comprar primeiro?"
+   }
+  },
+  {
+   "slug": "mochila-de-viagem-bagaggio-qual-escolher",
+   "arquivo": "content/reviews/mochila-de-viagem-bagaggio-qual-escolher.json",
+   "title": {
+    "atual": "Mochila de viagem Bagaggio: qual escolher e qual vai como bagagem de mão",
+    "proposto": "Mochila de viagem Bagaggio: qual vai como bagagem de mão?"
+   }
+  },
+  {
+   "slug": "n8n-hostinger-gerenciado-ou-vps",
+   "arquivo": "content/reviews/n8n-hostinger-gerenciado-ou-vps.json",
+   "title": {
+    "atual": "n8n na Hostinger: gerenciado ou VPS, qual escolher e quanto custa cada um?",
+    "proposto": "n8n na Hostinger: gerenciado ou VPS?"
+   }
+  },
+  {
+   "slug": "nanlac-supreme-ou-ninho-fases",
+   "arquivo": "content/reviews/nanlac-supreme-ou-ninho-fases.json",
+   "title": {
+    "atual": "Nanlac Supreme Pro ou Ninho Fases 1+: o que o rótulo de cada fórmula de 1 a 3 anos mostra e quanto custa",
+    "proposto": "Nanlac Supreme Pro ou Ninho Fases 1+: diferenças de rótulo (1 a 3 anos)"
+   }
+  },
+  {
+   "slug": "nanlac-supreme-pro-ou-comfor",
+   "arquivo": "content/reviews/nanlac-supreme-pro-ou-comfor.json",
+   "title": {
+    "atual": "Nanlac Supreme Pro ou Nanlac Comfor HMO: diferenças de rótulo e preço (1 a 3 anos)",
+    "proposto": "Nanlac Supreme Pro ou Nanlac Comfor HMO: diferenças de rótulo (1 a 3 anos)"
+   }
+  },
+  {
+   "slug": "nestonutri-ou-ninho-fases",
+   "arquivo": "content/reviews/nestonutri-ou-ninho-fases.json",
+   "title": {
+    "atual": "Nestonutri ou Ninho Fases 1+: o que o rótulo de cada fórmula de 1 a 3 anos mostra e quanto custa",
+    "proposto": "Nestonutri ou Ninho Fases 1+: diferenças de rótulo (1 a 3 anos)"
+   }
+  },
+  {
+   "slug": "nutren-a-z-ou-centrum",
+   "arquivo": "content/reviews/nutren-a-z-ou-centrum.json",
+   "title": {
+    "atual": "Nutren A-Z ou Centrum A a Zinco: qual a diferença e quanto custa por dia?",
+    "proposto": "Nutren A-Z ou Centrum A a Zinco: qual a diferença?"
+   }
+  },
+  {
+   "slug": "nutren-protein-ou-whey",
+   "arquivo": "content/reviews/nutren-protein-ou-whey.json",
+   "title": {
+    "atual": "Nutren Protein ou whey protein: qual a diferença e qual escolher?",
+    "proposto": "Nutren Protein ou whey protein: qual a diferença?"
+   }
+  },
+  {
+   "slug": "oceane-e-boa",
+   "arquivo": "content/reviews/oceane-e-boa.json",
+   "title": {
+    "atual": "Océane é boa? Tudo que você precisa saber antes de comprar",
+    "proposto": "Océane é boa?"
+   }
+  },
+  {
+   "slug": "openclaw-hostinger-gerenciado-ou-vps",
+   "arquivo": "content/reviews/openclaw-hostinger-gerenciado-ou-vps.json",
+   "title": {
+    "atual": "OpenClaw na Hostinger: gerenciado ou VPS, qual escolher e quanto custa cada um?",
+    "proposto": "OpenClaw na Hostinger: gerenciado ou VPS?"
+   }
+  },
+  {
+   "slug": "openclaw-ou-hermes-agent",
+   "arquivo": "content/reviews/openclaw-ou-hermes-agent.json",
+   "title": {
+    "atual": "OpenClaw ou Hermes Agent: qual escolher e onde rodar cada um na Hostinger?",
+    "proposto": "OpenClaw ou Hermes Agent: qual escolher?"
+   }
+  },
+  {
+   "slug": "outlet-insider-masculino-vale-a-pena",
+   "arquivo": "content/reviews/outlet-insider-masculino-vale-a-pena.json",
+   "title": {
+    "atual": "Outlet Insider masculino: o que vale a pena e quanto sai com o cupom",
+    "proposto": "Outlet Insider masculino: qual peça vale mais?"
+   }
+  },
+  {
+   "slug": "pillow-top-magnum-iws-colchao-dor-nas-costas",
+   "arquivo": "content/reviews/pillow-top-magnum-iws-colchao-dor-nas-costas.json",
+   "title": {
+    "atual": "Pillow Top Magnum IWS vale a pena? Guia para colchão duro",
+    "proposto": "Pillow Top Magnum IWS vale a pena? Para quem acha o colchão duro demais"
+   }
+  },
+  {
+   "slug": "pinkcheeks-antiatrito-bastao-spray-creme",
+   "arquivo": "content/reviews/pinkcheeks-antiatrito-bastao-spray-creme.json",
+   "title": {
+    "atual": "Antiatrito Pink Cheeks: bastão, spray ou creme, qual usar na corrida e no treino?",
+    "proposto": "Antiatrito Pink Cheeks: bastão, spray ou creme?"
+   }
+  },
+  {
+   "slug": "poltrona-do-papai-couro-ou-corino",
+   "arquivo": "content/reviews/poltrona-do-papai-couro-ou-corino.json",
+   "title": {
+    "atual": "Poltrona do papai de couro ou corino: qual escolher e como saber o que você está levando?",
+    "proposto": "Poltrona do papai de couro ou corino: qual escolher?"
+   }
+  },
+  {
+   "slug": "poltrona-moon-design-que-parece-obra-de-arte",
+   "arquivo": "content/reviews/poltrona-moon-design-que-parece-obra-de-arte.json",
+   "title": {
+    "atual": "Poltrona Moon da DAMIE saiu do site: mais de um ano de uso e o que comprar no lugar",
+    "proposto": "Poltrona Moon da DAMIE saiu do site: o que comprar no lugar"
+   }
+  },
+  {
+   "slug": "presente-de-natal-fitness-feminino-arm-fitness",
+   "arquivo": "content/reviews/presente-de-natal-fitness-feminino-arm-fitness.json",
+   "title": {
+    "atual": "Presente de Natal fitness feminino Arm Fitness: peças e prazo",
+    "proposto": "Presente de Natal fitness feminino: o que dar da Arm Fitness?"
+   }
+  },
+  {
+   "slug": "presente-de-natal-para-crianca-de-1-a-3-anos",
+   "arquivo": "content/reviews/presente-de-natal-para-crianca-de-1-a-3-anos.json",
+   "title": {
+    "atual": "Presente de Natal para criança de 1 a 3 anos: brinquedos de madeira por idade e preço",
+    "proposto": "Presente de Natal para criança de 1 a 3 anos: qual brinquedo para cada idade?"
+   }
+  },
+  {
+   "slug": "presente-de-natal-para-namorado-ou-marido",
+   "arquivo": "content/reviews/presente-de-natal-para-namorado-ou-marido.json",
+   "title": {
+    "atual": "Presente de Natal para namorado ou marido: ideias por faixa de preço",
+    "proposto": "Presente de Natal para namorado ou marido: o que dar?"
+   }
+  },
+  {
+   "slug": "presente-natal-bagaggio",
+   "arquivo": "content/reviews/presente-natal-bagaggio.json",
+   "title": {
+    "atual": "Presente de Natal na Bagaggio por faixa de preço",
+    "proposto": "Presente de Natal na Bagaggio: o que dar em cada faixa de preço?"
+   }
+  },
+  {
+   "slug": "presente-natal-quem-gosta-de-cozinhar",
+   "arquivo": "content/reviews/presente-natal-quem-gosta-de-cozinhar.json",
+   "title": {
+    "atual": "Presente de Natal para quem gosta de cozinhar: ideias por faixa de preço",
+    "proposto": "Presente de Natal para quem gosta de cozinhar: o que dar?"
+   }
+  },
+  {
+   "slug": "presente-natal-quem-treina",
+   "arquivo": "content/reviews/presente-natal-quem-treina.json",
+   "title": {
+    "atual": "Presente de Natal para quem treina: kits e lembranças por faixa de preço",
+    "proposto": "Presente de Natal para quem treina: o que dar sem errar?"
+   }
+  },
+  {
+   "slug": "presente-personalizado-amigo-secreto-natal-gocase",
+   "arquivo": "content/reviews/presente-personalizado-amigo-secreto-natal-gocase.json",
+   "title": {
+    "atual": "Presente personalizado da Gocase para o amigo secreto e o Natal: o que dá para gravar e se chega a tempo",
+    "proposto": "Presente personalizado da Gocase: chega antes do Natal?"
+   }
+  },
+  {
+   "slug": "prohall-ou-cadiveu",
+   "arquivo": "content/reviews/prohall-ou-cadiveu.json",
+   "title": {
+    "atual": "Prohall ou Cadiveu: BTX Blend Repair ou Bye Bye Frizz, qual a diferença e qual levar?",
+    "proposto": "Prohall ou Cadiveu: BTX Blend Repair ou Bye Bye Frizz, qual levar?"
+   }
+  },
+  {
+   "slug": "protetor-de-silicone-mamilo-como-usar",
+   "arquivo": "content/reviews/protetor-de-silicone-mamilo-como-usar.json",
+   "title": {
+    "atual": "Protetor de silicone da Toda Up: qual tamanho e quantas vezes dá para usar",
+    "proposto": "Protetor de silicone da Toda Up: quantas vezes dá para usar?"
+   }
+  },
+  {
+   "slug": "protetor-solar-creamy-oceane-ou-pink-cheeks",
+   "arquivo": "content/reviews/protetor-solar-creamy-oceane-ou-pink-cheeks.json",
+   "title": {
+    "atual": "Protetor solar Creamy, Océane ou Pink Cheeks: fluido sem cor ou bastão com cor",
+    "proposto": "Protetor solar Creamy, Océane ou Pink Cheeks: fluido ou bastão?"
+   }
+  },
+  {
+   "slug": "proton-vpn-ou-mullvad",
+   "arquivo": "content/reviews/proton-vpn-ou-mullvad.json",
+   "title": {
+    "atual": "Proton VPN ou Mullvad: tarifa fixa de 5 € por mês ou desconto por prazo, qual escolher?",
+    "proposto": "Proton VPN ou Mullvad: qual escolher?"
+   }
+  },
+  {
+   "slug": "proton-vpn-ou-nordvpn",
+   "arquivo": "content/reviews/proton-vpn-ou-nordvpn.json",
+   "title": {
+    "atual": "Proton VPN ou NordVPN: qual VPN escolher e quanto custa cada uma na renovação?",
+    "proposto": "Proton VPN ou NordVPN: qual escolher?"
+   }
+  },
+  {
+   "slug": "proton-vpn-reembolso-como-cancelar",
+   "arquivo": "content/reviews/proton-vpn-reembolso-como-cancelar.json",
+   "title": {
+    "atual": "Proton VPN: como cancelar a assinatura e pedir o reembolso em 30 dias",
+    "proposto": "Como cancelar o Proton VPN e pedir o reembolso"
+   }
+  },
+  {
+   "slug": "queda-de-cabelo-mounjaro",
+   "arquivo": "content/reviews/queda-de-cabelo-mounjaro.json",
+   "title": {
+    "atual": "Queda de cabelo com Mounjaro: o que fazer e como cuidar dos fios nessa fase",
+    "proposto": "Queda de cabelo com Mounjaro: o que fazer?"
+   }
+  },
+  {
+   "slug": "select-one-como-usar",
+   "arquivo": "content/reviews/select-one-como-usar.json",
+   "title": {
+    "atual": "Select One: como é a aplicação no salão e o que perguntar antes",
+    "proposto": "Select One Prohall: como é a aplicação no salão?"
+   }
+  },
+  {
+   "slug": "select-one-ou-burix-one",
+   "arquivo": "content/reviews/select-one-ou-burix-one.json",
+   "title": {
+    "atual": "Select One ou Burix One, da Prohall: qual a diferença e quanto custa cada tamanho?",
+    "proposto": "Select One ou Burix One, da Prohall: qual a diferença?"
+   }
+  },
+  {
+   "slug": "simple-organic-e-boa",
+   "arquivo": "content/reviews/simple-organic-e-boa.json",
+   "title": {
+    "atual": "Simple Organic é boa? Tudo que você precisa saber antes de comprar",
+    "proposto": "Simple Organic é boa?"
+   }
+  },
+  {
+   "slug": "simple-organic-ou-principia",
+   "arquivo": "content/reviews/simple-organic-ou-principia.json",
+   "title": {
+    "atual": "Simple Organic ou Principia: qual sérum e qual gel de limpeza escolher?",
+    "proposto": "Simple Organic ou Principia: qual escolher?"
+   }
+  },
+  {
+   "slug": "simple-organic-ou-sallve",
+   "arquivo": "content/reviews/simple-organic-ou-sallve.json",
+   "title": {
+    "atual": "Simple Organic ou Sallve: qual escolher para a sua rotina?",
+    "proposto": "Simple Organic ou Sallve: qual escolher?"
+   }
+  },
+  {
+   "slug": "simple-organic-para-acne",
+   "arquivo": "content/reviews/simple-organic-para-acne.json",
+   "title": {
+    "atual": "Simple Organic para acne: quais produtos a marca vende, como usar e quanto custa?",
+    "proposto": "Simple Organic para acne: quais produtos a marca tem?"
+   }
+  },
+  {
+   "slug": "simple-organic-vitamina-c-ou-niacinamida",
+   "arquivo": "content/reviews/simple-organic-vitamina-c-ou-niacinamida.json",
+   "title": {
+    "atual": "Vitamina C ou niacinamida na Simple Organic: qual escolher e para quê?",
+    "proposto": "Vitamina C ou niacinamida na Simple Organic: qual escolher?"
+   }
+  },
+  {
+   "slug": "skinup-ou-cotton-up-toda-up",
+   "arquivo": "content/reviews/skinup-ou-cotton-up-toda-up.json",
+   "title": {
+    "atual": "SkinUp ou Cotton Up: segunda pele ou algodão, qual escolher na Toda Up?",
+    "proposto": "SkinUp ou Cotton Up da Toda Up: qual escolher?"
+   }
+  },
+  {
+   "slug": "sleepspray-kidz-iws-como-funciona-ritual-do-sono",
+   "arquivo": "content/reviews/sleepspray-kidz-iws-como-funciona-ritual-do-sono.json",
+   "title": {
+    "atual": "SleepSpray Kidz IWS: como funciona o spray para travesseiro e o ritual do sono infantil",
+    "proposto": "SleepSpray Kidz IWS: como funciona o spray de travesseiro infantil?"
+   }
+  },
+  {
+   "slug": "sofa-na-caixa-inflow-ou-damie",
+   "arquivo": "content/reviews/sofa-na-caixa-inflow-ou-damie.json",
+   "title": {
+    "atual": "Sofá na Caixa, Inflow ou DAMIE: qual a diferença e qual escolher?",
+    "proposto": "Sofá na Caixa, Inflow ou DAMIE: qual escolher?"
+   }
+  },
+  {
+   "slug": "starlink-site-oficial-ou-mercado-livre-varejo",
+   "arquivo": "content/reviews/starlink-site-oficial-ou-mercado-livre-varejo.json",
+   "title": {
+    "atual": "Comprar Starlink no site oficial ou no Mercado Livre, Amazon, Magalu e varejo?",
+    "proposto": "Comprar Starlink no site oficial ou no varejo?"
+   }
+  },
+  {
+   "slug": "sutia-de-silicone-invisivel-como-usar",
+   "arquivo": "content/reviews/sutia-de-silicone-invisivel-como-usar.json",
+   "title": {
+    "atual": "Sutiã de silicone invisível: como usar e para qual roupa",
+    "proposto": "Sutiã de silicone invisível: como usar?"
+   }
+  },
+  {
+   "slug": "toda-up-ou-intimissimi",
+   "arquivo": "content/reviews/toda-up-ou-intimissimi.json",
+   "title": {
+    "atual": "Toda Up ou Intimissimi: qual fita, sutiã adesivo e protetor de mamilo escolher?",
+    "proposto": "Toda Up ou Intimissimi: qual escolher?"
+   }
+  },
+  {
+   "slug": "toda-up-ou-zee-rucci",
+   "arquivo": "content/reviews/toda-up-ou-zee-rucci.json",
+   "title": {
+    "atual": "Toda Up ou Zee Rucci: qual fita, sutiã adesivo e protetor de mamilo escolher?",
+    "proposto": "Toda Up ou Zee Rucci: qual escolher?"
+   }
+  },
+  {
+   "slug": "trio-magnesio-ou-bio-magnesio-denavita",
+   "arquivo": "content/reviews/trio-magnesio-ou-bio-magnesio-denavita.json",
+   "title": {
+    "atual": "Trio Magnésio ou Bio Magnésio Denavita: qual a diferença e qual escolher?",
+    "proposto": "Trio Magnésio ou Bio Magnésio Denavita: qual escolher?"
+   }
+  },
+  {
+   "slug": "valley-inflow-ou-damie",
+   "arquivo": "content/reviews/valley-inflow-ou-damie.json",
+   "title": {
+    "atual": "Valley Modular, Inflow ou DAMIE: qual a diferença e qual escolher?",
+    "proposto": "Valley Modular, Inflow ou DAMIE: qual escolher?"
+   }
+  },
+  {
+   "slug": "whey-black-skull-qual-escolher",
+   "arquivo": "content/reviews/whey-black-skull-qual-escolher.json",
+   "title": {
+    "atual": "Whey Black Skull: 80% HD, 100% HD, 3W Core, Gourmet ou Turbo, qual escolher?",
+    "proposto": "Whey Black Skull: qual escolher?"
+   }
+  },
+  {
+   "slug": "whey-mais-mu-qual-escolher",
+   "arquivo": "content/reviews/whey-mais-mu-qual-escolher.json",
+   "title": {
+    "atual": "Whey Mais Mu: pote, refil, sachê ou isolado, qual versão e qual sabor escolher?",
+    "proposto": "Whey Mais Mu: qual escolher?"
+   }
+  },
+  {
+   "slug": "whey-max-titanium-qual-escolher",
+   "arquivo": "content/reviews/whey-max-titanium-qual-escolher.json",
+   "title": {
+    "atual": "Whey Max Titanium: 100%, Pro, 3W, IsoWhey ou Super Whey, qual a diferença e qual escolher?",
+    "proposto": "Whey Max Titanium: qual escolher?"
+   }
+  },
+  {
+   "slug": "wordpress-na-hostinger",
+   "arquivo": "content/reviews/wordpress-na-hostinger.json",
+   "title": {
+    "atual": "WordPress na Hostinger: qual plano pegar e como começar",
+    "proposto": "WordPress na Hostinger: qual plano pegar?"
+   }
+  },
+  {
+   "slug": "yesstyle-ou-olive-young",
+   "arquivo": "content/reviews/yesstyle-ou-olive-young.json",
+   "title": {
+    "atual": "YesStyle ou Olive Young: qual entrega no seu país e qual escolher?",
+    "proposto": "YesStyle ou Olive Young: qual entrega no seu país?"
+   }
+  },
+  {
+   "slug": "yesstyle-ou-stylevana",
+   "arquivo": "content/reviews/yesstyle-ou-stylevana.json",
+   "title": {
+    "atual": "YesStyle, Stylevana, Olive Young, StyleKorean ou Jolse: quem entrega no Brasil e em Portugal?",
+    "proposto": "YesStyle, Stylevana e mais 3 lojas de K-beauty: quem entrega no Brasil e em Portugal?"
+   }
+  }
+ ],
+ "manter": [
+  "adaptogen-ou-dux",
+  "adaptogen-ou-growth",
+  "adaptogen-ou-max-titanium",
+  "air-fryer-haier-12l-espeto-giratorio-primeiras-impressoes",
+  "aparelho-de-jantar-quantas-pecas-escolher",
+  "arm-fitness-ou-donna-carioca",
+  "bagaggio-ou-sestini-qual-mala-compensa",
+  "barbours-ou-primacial",
+  "barbours-ou-wepink",
+  "barra-bold-21g-ou-14g",
+  "barra-bold-bendu-ou-mais-mu",
+  "barra-bold-ou-yopro",
+  "barra-de-proteina-mais-mu-qual-escolher",
+  "barra-de-proteina-max-titanium-power-protein-bar",
+  "barra-de-proteina-qual-escolher",
+  "baw-ou-carnan",
+  "baw-ou-pace",
+  "bcaa-black-skull-qual-escolher",
+  "bcaa-max-titanium-qual-escolher",
+  "bermuda-insider-masculina-qual-escolher",
+  "biobio-ou-ollie",
+  "black-skull-mercado-livre-ou-site",
+  "black-skull-ou-dark-lab",
+  "black-skull-ou-dux",
+  "black-skull-ou-growth",
+  "black-skull-ou-integralmedica",
+  "black-skull-ou-max-titanium",
+  "body-clea-store-second-skin-qual-escolher",
+  "body-splash-skelt-qual-escolher",
+  "bolinho-sem-acucar-belive-ou-suavipan",
+  "bronzeado-instantaneo-skelt-ou-autobronzeador",
+  "cabelo-fino-e-fraco-qual-linha-prohall",
+  "calca-insider-feminina-qual-escolher",
+  "calca-insider-masculina-qual-escolher",
+  "clea-store-aniversario-14-anos-t-shirt-brinde",
+  "clea-store-mercado-livre-ou-site",
+  "clea-store-tabela-de-medidas-como-escolher-tamanho",
+  "colageno-nestle-nutre-qual-escolher",
+  "como-colocar-senha-mala-bagaggio",
+  "conjunto-de-malas-bagaggio-compensa",
+  "cozinha-infantil-madeira-colaedecora",
+  "creatina-probiotica-qual-compensa",
+  "cueca-insider-comfort-ou-performance",
+  "cueca-insider-ou-lupo",
+  "damie-mercado-livre-ou-site",
+  "damie-norte-nordeste",
+  "denavita-ou-rituaria",
+  "doces-sem-acucar-para-diabeticos",
+  "dolce-gusto-capsulas-compativeis-guia",
+  "dolce-gusto-genio-s-basic-vs-plus-vs-touch",
+  "dolce-gusto-genio-s-touch-vale-a-pena",
+  "dolce-gusto-maquinas-qual-escolher",
+  "dolce-gusto-nao-sai-agua-luz-vermelha",
+  "dolce-gusto-neo-vale-a-pena",
+  "dolce-gusto-vs-nespresso-qual-escolher",
+  "dolce-gusto-vs-nespresso-vs-3-coracoes",
+  "dominio-hostinger-comprar-transferir-ou-fora",
+  "dr-peanut-ou-growth",
+  "dr-peanut-ou-la-ganexa",
+  "dr-peanut-ou-power-one",
+  "dr-peanut-qual-tamanho-compensa",
+  "enxoval-filhote-cachorro-lista-com-preco",
+  "garrafa-termica-qual-escolher-parceiras",
+  "glutamina-qual-escolher-black-skull-max-probiotica",
+  "hidratante-corporal-skelt-qual-fragrancia",
+  "hipercalorico-black-skull-qual-escolher",
+  "hipercalorico-max-titanium-mass-17500",
+  "hipercalorico-probiotica-massa-nitro-ou-mass-monster",
+  "hit-protein-adaptogen-e-bom",
+  "hostinger-horizons-vale-a-pena",
+  "hostinger-ou-godaddy",
+  "hostinger-ou-hetzner-vps",
+  "hostinger-ou-hostgator",
+  "hostinger-ou-locaweb",
+  "hostinger-reach-ou-mailchimp-brevo",
+  "insider-mercado-livre-ou-site",
+  "insider-ou-minimal-club",
+  "insider-ou-mirante",
+  "isosource-1-5-ou-trophic-1-5",
+  "kit-insider-quando-compensa",
+  "kit-max-titanium-quando-compensa",
+  "kit-skincare-presente-simple-organic",
+  "kit-toda-up-quando-compensa",
+  "laranja-moro-denavita-ou-desincha",
+  "lejour-ou-icasei",
+  "look-natal-reveillon-2026-clea-store",
+  "mais-mu-ou-dux",
+  "mais-mu-ou-growth",
+  "mala-de-bordo-bagaggio-qual-compensa",
+  "mala-policarbonato-ou-abs-bagaggio",
+  "max-titanium-ou-dark-lab",
+  "max-titanium-ou-growth",
+  "max-titanium-ou-integralmedica",
+  "max-titanium-ou-probiotica",
+  "melhores-capsulas-dolce-gusto-2026",
+  "minha-experiencia-manteiga-batida-aerada",
+  "mochila-escolar-bagaggio",
+  "mochila-notebook-bagaggio-qual-escolher",
+  "monodose-probiotica-sache-ou-pote",
+  "nestle-nutre-vale-a-pena",
+  "novasource-proline-ou-cubitan",
+  "novasource-proline-ou-impact",
+  "nutren-senior-como-tomar-sem-empelotar",
+  "nutren-senior-ensure-ou-sustagen-senior",
+  "nutren-senior-kit-combo-ou-assinatura",
+  "nutren-senior-ou-nutridrink",
+  "pao-de-mel-sem-acucar-belive",
+  "petz-entrega-expressa-ou-retirar-na-loja",
+  "petz-ou-cobasi",
+  "petz-ou-petlove",
+  "pink-stick-qual-cor-escolher",
+  "pinkcheeks-ou-ollie-protetor-bastao",
+  "planos-starlink-100-200-mbps-ou-max",
+  "polo-insider-e-boa",
+  "poltrona-amamentacao-rotina",
+  "poltrona-damie-e-boa",
+  "poltrona-de-amamentacao-vs-poltrona-reclinavel",
+  "poltrona-levita-o-topo-da-tecnologia-e-conforto",
+  "poltronas-damie-no-mercado-livre",
+  "pre-treino-black-skull-bope-ou-bone-crusher",
+  "pre-treino-max-titanium-horus-ou-egide",
+  "presente-amigo-secreto-masculino",
+  "presente-de-casamento-ideias-por-preco",
+  "presente-de-natal-para-pai-poltrona-do-papai",
+  "probiotica-ou-dux",
+  "probiotica-ou-growth",
+  "probiotica-ou-integralmedica",
+  "prohall-ou-forever-liss",
+  "promocao-dolce-gusto-caixas-mini-me-gratis",
+  "protetor-solar-mineral-ou-quimico-rotulo",
+  "proton-unlimited-vale-a-pena",
+  "regata-insider-feminina-qual-escolher",
+  "salgadinho-proteico-qual-escolher",
+  "shein-ou-aliexpress-qual-escolher",
+  "shein-ou-shopee-temu",
+  "shein-ou-temu-qual-escolher",
+  "simple-organic-retinol-like-ou-retinol",
+  "skelt-ou-australian-gold",
+  "skelt-ou-best-bronze",
+  "skelt-ou-episol-gold",
+  "skelt-ou-panvel-glow",
+  "skincare-coreano-30-anos-rotina-iniciante-yesstyle",
+  "snack-proteico-ou-snack-de-arroz-belive",
+  "snacks-dr-peanut-qual-escolher",
+  "sofa-damie-na-caixa-vale-a-pena-o-modular",
+  "sofa-modular-ou-retratil-qual-escolher",
+  "sofa-na-caixa-crise-reclamacoes-procon-sp",
+  "sofa-na-caixa-ou-sofa-montado-qual-dura-mais",
+  "starlink-indicacao-como-usar",
+  "starlink-mini-ou-padrao-qual-escolher",
+  "sutia-insider-qual-escolher",
+  "sutia-para-decote-profundo-costas-abertas",
+  "sutia-sem-costura-toda-up-ou-lupo",
+  "sutia-toda-up-qual-escolher",
+  "tabela-medidas-dolce-gusto-ml-por-nivel",
+  "tamanho-mala-bagaggio-p-m-g",
+  "tasty-iso-adaptogen-vale-a-pena",
+  "termogenico-max-titanium-qual-escolher",
+  "toda-up-ou-hope-sutia-adesivo",
+  "toda-up-ou-lupo-sutia-adesivo",
+  "travesseiro-i-wanna-sleep-ou-emma",
+  "undershirt-insider-qual-escolher-funciona",
+  "vestido-insider-qual-escolher",
+  "vps-ou-hospedagem-compartilhada-qual-escolher",
+  "wafer-proteico-qual-escolher",
+  "whey-dr-peanut-max-titanium",
+  "whey-probiotica-qual-escolher",
+  "yesstyle-ou-stylekorean"
+ ]
+}
