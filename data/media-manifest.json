@@ -24569,6 +24569,60 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/barbours/barbours-ou-primacial-hero-pt-v2.webp",
+      "local_url": "/images/reviews/barbours/barbours-ou-primacial-hero-pt-v2.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 39844,
+      "sha256": "0d1cedde8b25920d99d1aaadf3d6918af1a25f1e5a23be8d7e46ae7747e54b8a",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "barbours-ou-primacial-hero-pt-v2.webp",
+      "storage_filename": "barbours-ou-primacial-hero-pt-v2.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/barbours-ou-primacial.json",
+        "docs/Memoria de Artigos/memreview/02_Artigos/barbours-ou-primacial.md",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/barbours-ou-primacial.json",
+          "line": 29,
+          "column": 13,
+          "literal": "/images/reviews/barbours/barbours-ou-primacial-hero-pt-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "docs/Memoria de Artigos/memreview/02_Artigos/barbours-ou-primacial.md",
+          "line": 168,
+          "column": 11,
+          "literal": "/images/reviews/barbours/barbours-ou-primacial-hero-pt-v2.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 392737,
+          "column": 15,
+          "literal": "/images/reviews/barbours/barbours-ou-primacial-hero-pt-v2.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/0d1cedde8b25920d99d1aaadf3d6918af1a25f1e5a23be8d7e46ae7747e54b8a/barbours-ou-primacial-hero-pt-v2.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/0d1cedde8b25920d99d1aaadf3d6918af1a25f1e5a23be8d7e46ae7747e54b8a/barbours-ou-primacial-hero-pt-v2.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-03T03:29:55.274Z",
+      "verification_etag_or_digest": "0d1cedde8b25920d99d1aaadf3d6918af1a25f1e5a23be8d7e46ae7747e54b8a",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/barbours/barbours-ou-wepink-capa.webp",
       "local_url": "/images/reviews/barbours/barbours-ou-wepink-capa.webp",
       "media_kind": "image",

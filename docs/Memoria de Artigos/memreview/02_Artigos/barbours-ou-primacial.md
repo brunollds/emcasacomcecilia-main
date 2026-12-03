@@ -165,7 +165,7 @@ Três revisores (fatos e contas, travas, redação), mais um parecer externo. Co
 
 | Imagem | Caminho | Alt | Legenda | Origem |
 |---|---|---|---|---|
-| Capa | `/images/reviews/barbours/barbours-ou-primacial-hero-pt.webp` | Frascos dos body splashes Bold Homme e Urban Homme, da Barbour’s Beauty, sobre fundo branco. A capa pergunta «Barbour’s ou Primacial?». | (capa) | Fotos oficiais do Bold Homme e do Urban Homme, de thebarboursbeauty.com.br, em 02/12/2026, com a margem branca recortada; montagem nossa pelo gerador |
+| Capa | `/images/reviews/barbours/barbours-ou-primacial-hero-pt-v2.webp` | Frascos dos body splashes Bold Homme e Urban Homme, da Barbour’s Beauty, sobre fundo branco. A capa pergunta «Barbour’s ou Primacial?». | (capa) | Fotos oficiais do Bold Homme e do Urban Homme, de thebarboursbeauty.com.br, em 02/12/2026, com a margem branca recortada; montagem nossa pelo gerador |
 | Corpo, "Quais fragrâncias têm par nas duas marcas" | `/images/reviews/barbours/barbours-body-splash-inspiracoes-bold-homme.webp` | Frasco do body splash Bold Homme, de 200 ml, da Barbour’s Beauty, em foto oficial sobre fundo branco. | Body Splash Bold Homme, 200 ml, o par do Sauvage na Barbour's. Foto: Barbour's Beauty. | Foto oficial, já no CDN |
 | Corpo, "Quanto custa levar 1, 2, 3 ou 6 frascos" | `/images/reviews/barbours/cupom-barbours-como-usar-kit-classicos-masculinos.webp` | Kit Clássicos Masculinos da Barbour's Beauty, com os body splashes Ocean Homme, Bold Homme e Seduction Homme de 200 ml, em foto oficial da loja. | Kit Clássicos Masculinos, o trio da Barbour's usado na comparação. Foto: Barbour's Beauty. | Foto oficial, já no CDN |
 
