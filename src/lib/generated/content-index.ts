@@ -392597,7 +392597,7 @@ const reviewsChunk3: unknown[] = [
     },
     "publishedAt": "1 de dezembro de 2026",
     "publishedAtISO": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "imageFit": "contain",
@@ -392654,40 +392654,45 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Preço peça por peça com EMCASARM",
         "paragraphs": [
-          "Na leitura de 01/12/2026, comparamos modelos equivalentes lisos disponíveis nas duas lojas. Na Arm Fitness, o valor da Legging Darkness preta vem de teste real no carrinho antes do login (R$ 79,90 menos R$ 4,00); os demais valores com EMCASARM representam a conta exata de 5% sobre o preço exibido na página. Na Donna Carioca, os valores vêm da página oficial na mesma data, quando a loja exibia campanha Black Donna e informava 5% OFF no Pix à vista no detalhe dos itens.",
-          "A conclusão de preço vale apenas para esse recorte de modelos: enquanto a Legging Darkness em 85% poliéster cai para R$ 75,90 com o código, a Legging Básica Elite fica em R$ 94,90 na conta (diferença de R$ 5,05 para a legging em promoção na Donna Carioca), e o Top Básico Elite a R$ 56,90 fica apenas R$ 3,05 abaixo do Top Bold em 84% poliamida — diferença estreita demais em fibras diferentes para chamar de vantagem."
+          "Na leitura de 01/12/2026, comparamos modelos equivalentes lisos disponíveis nas duas lojas. Na Arm Fitness, o valor da Legging Darkness preta fica em R$ 79,90 (mais barato); os demais valores com EMCASARM representam a conta exata de 5% sobre o preço exibido na página. Na Donna Carioca, os valores vêm da página oficial na mesma data, quando a loja exibia campanha Black Donna e informava 5% OFF no Pix à vista no detalhe dos itens.",
+          "A conclusão de preço vale apenas para esse recorte de modelos: enquanto a Legging Darkness em 85% poliéster cai para R$ 75,90 com o código, a Legging Básica Elite fica em R$ 94,90 na conta (diferença de R$ 5,05 para a legging em promoção na Donna Carioca), e o Top Básico Elite a R$ 56,90 sai R$ 3,05 abaixo do Top Bold em 84% poliamida — diferença estreita demais em fibras diferentes para chamar de vantagem."
         ],
         "comparisonTable": {
-          "caption": "Peças lisas comparadas por categoria, com a composição declarada ao lado do preço. Na Arm Fitness, o desconto de 5% é com EMCASARM.",
+          "caption": "Peças lisas comparadas por categoria. Na Arm Fitness, o segundo preço é com 5% de EMCASARM.",
           "headers": [
-            "Peça e tecido",
+            "Peça (Arm Fitness vs Donna Carioca)",
             "Arm Fitness (página / com EMCASARM)",
-            "Donna Carioca (página / referência)"
+            "Donna Carioca"
           ],
           "rows": [
             [
-              "Legging lisa: Darkness (Arm, 85% poliéster, 15% elastano) x Sem Gancho Frontal Flex (Donna, 84% poliamida, 16% elastano)",
-              "R$ 79,90 / R$ 75,90 no teste do carrinho",
+              "Legging lisa: Darkness (poliéster) vs Sem Gancho Frontal Flex (poliamida)",
+              "R$ 79,90 / R$ 75,90",
               "R$ 99,95 (de R$ 139,90)"
             ],
             [
-              "Legging intermediária: Básica Elite (Arm, 85% poliéster, 15% elastano) x mesma Flex (Donna, 84% poliamida, 16% elastano)",
-              "R$ 99,90 / R$ 94,90 na conta",
+              "Legging intermediária: Básica Elite (poliéster) vs Sem Gancho Frontal Flex (poliamida)",
+              "R$ 99,90 / R$ 94,90",
               "R$ 99,95 (de R$ 139,90)"
             ],
             [
-              "Top liso: Básico Elite (Arm, 85% poliéster e forro 90% poliamida) x Bold Flex (Donna, 84% poliamida, 16% elastano)",
-              "R$ 59,90 / R$ 56,90 na conta",
+              "Top liso: Básico Elite (poliéster) vs Bold Flex (poliamida)",
+              "R$ 59,90 / R$ 56,90",
               "R$ 59,95 (de R$ 79,90)"
             ],
             [
-              "Short liso: Darkness ou Açaí (Arm, 85% poliéster, 15% elastano) x Sem Gancho Frontal Poliamida (Donna, 84% poliamida, 16% elastano)",
-              "R$ 56,90 (Darkness) ou R$ 75,90 (Açaí) na conta",
-              "R$ 89,90 (sem remarcação na data)"
+              "Short liso: Darkness (poliéster) vs Sem Gancho Frontal (poliamida)",
+              "R$ 59,90 / R$ 56,90",
+              "R$ 89,90"
             ],
             [
-              "Conjunto legging + top: Terracota (Arm, 85% poliéster, 15% elastano) x Sem Costura Bold (Donna, 84% poliamida, 16% elastano)",
-              "R$ 119,00 / R$ 113,05 na conta",
+              "Short liso: Açaí (poliéster) vs Sem Gancho Frontal (poliamida)",
+              "R$ 79,90 / R$ 75,90",
+              "R$ 89,90"
+            ],
+            [
+              "Conjunto legging + top: Terracota (poliéster) vs Sem Costura Bold (poliamida)",
+              "R$ 119,00 / R$ 113,05",
               "R$ 159,90 (de R$ 219,80)"
             ]
           ]
@@ -392710,39 +392715,32 @@ const reviewsChunk3: unknown[] = [
           "A equipe não vestiu as peças das duas marcas, então toda a leitura de tecido vem apenas das composições descritas nas páginas de produto. Na Arm Fitness, o material muda de modelo para modelo e não segue uma fibra única em todo o catálogo."
         ],
         "comparisonTable": {
-          "caption": "Composições textuais informadas por modelo nas páginas oficiais. Sem teste físico de transparência ou compressão.",
+          "caption": "Composições informadas nas páginas oficiais das duas lojas. Sem teste físico de transparência ou compressão.",
           "headers": [
-            "Peça e loja",
-            "Composição declarada"
+            "Composição",
+            "Arm Fitness",
+            "Donna Carioca"
           ],
           "rows": [
             [
-              "Arm Fitness — Leggings Darkness, Básica Elite e PowerSlim Verde Verdant",
-              "A loja informa: \"85% poliéster, 15% elastano\""
+              "85% poliéster, 15% elastano",
+              "Leggings, shorts e conjuntos consultados; tops Básico Elite e Básico Elixir, com forro de 90% poliamida e 10% elastano",
+              "Nenhuma das peças comparadas"
             ],
             [
-              "Arm Fitness — Shorts Darkness, Açaí e PowerSlim Verde Verdant",
-              "A loja informa: \"85% poliéster, 15% elastano\""
+              "84% poliamida, 16% elastano",
+              "Top Nadador Verde Verdant, Top Faixa Alça Premium e Macaquinho Espresso",
+              "Todas as peças comparadas: legging, top, short e conjunto"
             ],
             [
-              "Arm Fitness — Conjuntos Terracota e PowerSlim Top Alça Digital",
-              "A loja informa: \"85% poliéster, 15% elastano\""
+              "90% poliamida, 10% elastano",
+              "Vestido Verdant e Macacão Canelado",
+              "Nenhuma das peças comparadas"
             ],
             [
-              "Arm Fitness — Tops Básico Elite e Básico Elixir",
-              "A loja informa: \"85% poliéster, 15% elastano\" no tecido principal e \"90% poliamida, 10% elastano\" no forro"
-            ],
-            [
-              "Arm Fitness — Top Nadador Verde Verdant e Top Faixa Alça Premium",
-              "A loja informa: \"84% poliamida, 16% elastano\""
-            ],
-            [
-              "Arm Fitness — Vestido Verdant, Jaqueta Bomber, Macaquinho Espresso e Macacão Canelado",
-              "A loja informa: \"90% poliamida, 10% elastano\" no vestido e no macacão; \"78% poliamida, 22% elastano\" na jaqueta; \"84% poliamida, 16% elastano\" no macaquinho"
-            ],
-            [
-              "Donna Carioca — Legging Sem Gancho Flex, Top Bold Flex, Short Poliamida e Conjunto Bold",
-              "A loja informa: \"84% poliamida, 16% elastano\""
+              "78% poliamida, 22% elastano",
+              "Jaqueta Bomber",
+              "Nenhuma das peças comparadas"
             ]
           ]
         },
