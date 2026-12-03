@@ -3993,13 +3993,13 @@ const STORE_COUPONS: Coupon[] = [
     validity: 'Cupom ativo enquanto a parceria estiver vigente',
     reusable: 'Conforme regras da loja',
     shipping:
-      'Frete grátis a partir de R$ 99,00 em produtos; abaixo disso, calculado pelo CEP no checkout, por PAC, Sedex ou JadLog. O pedido sai em 3 a 5 dias úteis depois da confirmação do pagamento',
+      'Frete grátis a partir de R$ 149,00 em produtos, contados depois do desconto do cupom; abaixo disso, calculado pelo CEP no checkout, por PAC, Sedex ou JadLog. O pedido sai em 3 a 5 dias úteis depois da confirmação do pagamento',
     combinable:
-      'Soma com as promoções do site e vale nos kits: nos nossos testes, os 5% entraram sobre o preço promocional de todos os itens do carrinho',
+      'Nos nossos testes, soma com as promoções do site e vale nos kits: os 5% entraram sobre o preço promocional de um kit e sobre o produto pago do Leve 2, Pague 1 da Linha POP',
     stacking: [
-      { benefit: 'promocoes', stacks: 'sim', condition: 'Os 5% entram sobre o preço promocional e nos kits' },
+      { benefit: 'promocoes', stacks: 'sim', condition: 'No teste, os 5% entraram sobre o preço promocional de um kit e no produto pago do Leve 2, Pague 1' },
       { benefit: 'pix', stacks: 'sim', condition: 'O código vale com qualquer forma de pagamento; no teste, o checkout não mostrou desconto próprio no Pix' },
-      { benefit: 'frete', stacks: 'depende', condition: 'Grátis a partir de R$ 99 em produtos; o mínimo conta depois do desconto do cupom' },
+      { benefit: 'frete', stacks: 'depende', condition: 'Grátis a partir de R$ 149 em produtos, contados depois do cupom: no teste, R$ 153,00 caíram para R$ 145,35 e o pedido perdeu o frete grátis' },
     ],
     paymentPerks: [
       'Até 5x sem juros no cartão, com parcela mínima de R$ 30',
@@ -4036,15 +4036,15 @@ const STORE_COUPONS: Coupon[] = [
         publishedAt: '2026-11-03',
       },
     ],
-    lastVerified: '2026-12-01',
-    testedAt: '2026-12-01',
+    lastVerified: '2026-12-02',
+    testedAt: '2026-12-02',
     testNote:
-      'Testamos o S-EMCASACOMCECILIA no Hidratante Facial Antioleosidade. O código deu R$ 1,35 de desconto sobre R$ 27,00 e o total ficou em R$ 25,65 antes do frete.',
+      'Testamos o S-EMCASACOMCECILIA no checkout com o kit Rotina pele sensível, em promoção de R$ 182,00 por R$ 128,00. O código tirou R$ 6,40 e o total ficou em R$ 121,60 antes do frete. No mesmo dia, o Ultra Sérum Niacinamida passou de R$ 69,00 para R$ 65,55, e dois Ultra Séruns no Leve 2, Pague 1 da Linha POP, de R$ 138,00, saíram por R$ 65,55.',
     codeInstructions: [
       'Copie o código S-EMCASACOMCECILIA no card acima.',
-      'Acesse o site oficial da Simple Organic pelo botão indicado: ele abre a loja com o cupom aplicado. Depois, coloque os produtos no carrinho.',
-      'Confira se o S-EMCASACOMCECILIA aparece em "Desconto" no carrinho; se não, cole o código nesse campo ou no campo de cupom do checkout e clique em "Aplicar".',
-      'Confira o desconto no resumo do pedido antes de pagar.',
+      'Acesse o site oficial da Simple Organic pelo botão indicado e coloque os produtos no carrinho.',
+      'Confira se o desconto aparece no resumo do pedido; se faltar, aplique o S-EMCASACOMCECILIA no campo "Digite seu código de cupom ou gift card" do checkout e clique em "Aplicar".',
+      'O checkout abre em checkout.simpleorganic.com.br, endereço da própria loja. Antes de pagar, confira o total com os 5%.',
     ],
     aboutBrand:
       'A Simple Organic é uma marca brasileira de beleza limpa e vegana, criada em 2017 em Florianópolis (SC) e parte da Hypera Pharma desde 2020. Vende séruns, hidratantes, limpeza facial, maquiagem e body splash. O cupom S-EMCASACOMCECILIA é o benefício da parceria para quem acompanha o Em Casa com Cecília: dá 5% OFF em todo o site, inclusive nos produtos em promoção e nos kits. A recomendação é conferir o resumo do pedido antes de pagar.',
@@ -4072,7 +4072,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com produtos em promoção?',
         answer:
-          'Sim, nos produtos elegíveis em promoção. No teste de 01/12/2026, o Hidratante Facial Antioleosidade passou de R$ 27,00 para R$ 25,65 com o cupom.',
+          'Somou nos nossos testes. Em 02/12/2026, o kit Rotina pele sensível, em promoção por R$ 128,00, caiu para R$ 121,60 com o cupom, e no Leve 2, Pague 1 da Linha POP os 5% entraram no produto pago. A política geral da loja diz que cupom não vale em kits nem em promoções, então confira o desconto no resumo do pedido antes de pagar.',
       },
       {
         question: 'O cupom S-EMCASACOMCECILIA está funcionando hoje?',
@@ -4082,17 +4082,17 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Onde coloco o cupom na Simple Organic?',
         answer:
-          'No campo "Desconto" do carrinho ou no campo de cupom do checkout, antes de pagar. Pelo botão desta página, o site da Simple Organic já abre com o cupom aplicado; confira o desconto no resumo do pedido.',
+          'No campo "Digite seu código de cupom ou gift card" do checkout, antes de pagar; depois, clique em "Aplicar". Pelo botão desta página o cupom pode já chegar aplicado, mas confira o resumo do pedido: nos nossos testes, um carrinho abriu o checkout com o código e outro, sem.',
       },
       {
         question: 'A Simple Organic tem frete grátis?',
         answer:
-          'Sim, a partir de R$ 99,00 em produtos, segundo a faixa do site. Abaixo disso, o frete é calculado pelo CEP no checkout, por PAC, Sedex ou JadLog, e o pedido sai em 3 a 5 dias úteis depois da confirmação do pagamento.',
+          'Sim, a partir de R$ 149,00 em produtos, segundo a faixa do site, e o mínimo conta depois do desconto do cupom: no nosso teste, um carrinho de R$ 153,00 caiu para R$ 145,35 com os 5% e ficou a R$ 3,65 do frete grátis. Abaixo disso, o frete é calculado pelo CEP no checkout, por PAC, Sedex ou JadLog, e o pedido sai em 3 a 5 dias úteis depois da confirmação do pagamento.',
       },
       {
         question: 'O que fazer se o cupom S-EMCASACOMCECILIA não funcionar?',
         answer:
-          'Pelo botão desta página, o cupom já entra aplicado; se ele não aparecer no carrinho, cole o código no campo "Desconto", sem espaços, e clique em "Aplicar". Ele vale no site oficial simpleorganic.com.br. Se ainda assim não funcionar, avise pelo contato do site para revisarmos a informação.',
+          'Confira primeiro o resumo do pedido no checkout: se o desconto não aparecer, digite o código no campo "Digite seu código de cupom ou gift card", sem espaços, e clique em "Aplicar". Ele vale no site oficial simpleorganic.com.br, e o checkout abre em checkout.simpleorganic.com.br, endereço da própria loja. Se ainda assim não funcionar, avise pelo contato do site para revisarmos a informação.',
       },
       {
         question: 'Posso trocar ou devolver a compra feita com o cupom?',
@@ -4102,12 +4102,12 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Tem cupom Simple Organic na Black Friday?',
         answer:
-          'Tem. O cupom Simple Organic S-EMCASACOMCECILIA dá 5% OFF em todo o site, inclusive nos kits, em todas as formas de pagamento.',
+          'O S-EMCASACOMCECILIA é o mesmo o ano todo, Black Friday inclusive: 5% OFF no site oficial, em todas as formas de pagamento. A Clean Friday de 2026, a Black Friday da marca, já acabou.',
       },
       {
         question: 'O cupom Simple Organic vale na Black Friday?',
         answer:
-          'O S-EMCASACOMCECILIA dá 5% nos produtos elegíveis. Durante a Clean Friday, confira o desconto no resumo do pedido.',
+          'A regra é a do resto do ano: 5% nos produtos elegíveis. A política geral da loja deixa kits e promoções de fora do cupom, então em campanha vale conferir o desconto no resumo do pedido antes de pagar.',
       },
       {
         question: 'Comprar com o cupom apoia o Em Casa com Cecília?',
