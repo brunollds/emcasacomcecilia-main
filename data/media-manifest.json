@@ -75315,44 +75315,6 @@
       "verification_status": "verified"
     },
     {
-      "source_path": "public/images/reviews/dr-peanut/black-friday-dr-peanut-capa-discover.webp",
-      "local_url": "/images/reviews/dr-peanut/black-friday-dr-peanut-capa-discover.webp",
-      "media_kind": "image",
-      "mime": "image/webp",
-      "mime_extension_match": true,
-      "bytes": 155048,
-      "sha256": "8a2efb3b3278a2a40be1902186f69eebd484f612b5c3465499bb3badc436d635",
-      "width": 1600,
-      "height": 900,
-      "duration_seconds": null,
-      "codec": null,
-      "metadata_tool": "sharp",
-      "metadata_pending": [],
-      "original_filename": "black-friday-dr-peanut-capa-discover.webp",
-      "storage_filename": "black-friday-dr-peanut-capa-discover.webp",
-      "status": "candidate",
-      "reference_status": "referenced",
-      "draft_owners": [],
-      "owners": [
-        "src/lib/generated/media-delivery-map.json"
-      ],
-      "references": [
-        {
-          "file": "src/lib/generated/media-delivery-map.json",
-          "line": 955,
-          "column": 4,
-          "literal": "/images/reviews/dr-peanut/black-friday-dr-peanut-capa-discover.webp",
-          "authority": "generated"
-        }
-      ],
-      "remote_key": "v1/image/8a2efb3b3278a2a40be1902186f69eebd484f612b5c3465499bb3badc436d635/black-friday-dr-peanut-capa-discover.webp",
-      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/8a2efb3b3278a2a40be1902186f69eebd484f612b5c3465499bb3badc436d635/black-friday-dr-peanut-capa-discover.webp",
-      "uploaded_at": null,
-      "verified_at": "2026-10-22T17:08:30.863Z",
-      "verification_etag_or_digest": "8a2efb3b3278a2a40be1902186f69eebd484f612b5c3465499bb3badc436d635",
-      "verification_status": "verified"
-    },
-    {
       "source_path": "public/images/reviews/dr-peanut/black-friday-dr-peanut-capa-v2.webp",
       "local_url": "/images/reviews/dr-peanut/black-friday-dr-peanut-capa-v2.webp",
       "media_kind": "image",
@@ -77428,44 +77390,6 @@
       "uploaded_at": null,
       "verified_at": "2026-11-13T18:13:04.285Z",
       "verification_etag_or_digest": "9bab6042abaaa7223c65dde1504fc58b7cc83426b6513fdb63a5b2b3f696a099",
-      "verification_status": "verified"
-    },
-    {
-      "source_path": "public/images/reviews/dr-peanut/dr-peanut-ou-la-ganexa-capa.webp",
-      "local_url": "/images/reviews/dr-peanut/dr-peanut-ou-la-ganexa-capa.webp",
-      "media_kind": "image",
-      "mime": "image/webp",
-      "mime_extension_match": true,
-      "bytes": 60374,
-      "sha256": "50f3b370c969b923864b7f30dcd56118fe1522a904269b631e64536cf4f931b3",
-      "width": 1600,
-      "height": 900,
-      "duration_seconds": null,
-      "codec": null,
-      "metadata_tool": "sharp",
-      "metadata_pending": [],
-      "original_filename": "dr-peanut-ou-la-ganexa-capa.webp",
-      "storage_filename": "dr-peanut-ou-la-ganexa-capa.webp",
-      "status": "candidate",
-      "reference_status": "referenced",
-      "draft_owners": [],
-      "owners": [
-        "src/lib/generated/media-delivery-map.json"
-      ],
-      "references": [
-        {
-          "file": "src/lib/generated/media-delivery-map.json",
-          "line": 1116,
-          "column": 4,
-          "literal": "/images/reviews/dr-peanut/dr-peanut-ou-la-ganexa-capa.webp",
-          "authority": "generated"
-        }
-      ],
-      "remote_key": "v1/image/50f3b370c969b923864b7f30dcd56118fe1522a904269b631e64536cf4f931b3/dr-peanut-ou-la-ganexa-capa.webp",
-      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/50f3b370c969b923864b7f30dcd56118fe1522a904269b631e64536cf4f931b3/dr-peanut-ou-la-ganexa-capa.webp",
-      "uploaded_at": null,
-      "verified_at": "2026-10-25T20:41:44.781Z",
-      "verification_etag_or_digest": "50f3b370c969b923864b7f30dcd56118fe1522a904269b631e64536cf4f931b3",
       "verification_status": "verified"
     },
     {
@@ -105171,44 +105095,6 @@
       "uploaded_at": null,
       "verified_at": "2026-11-13T02:54:59.201Z",
       "verification_etag_or_digest": "32cc024f6b3043298d634500d7b6a1683b6c75e56a52d650289e28ea4c3ae9ce",
-      "verification_status": "verified"
-    },
-    {
-      "source_path": "public/images/reviews/hostinger/openclaw-ou-hermes-agent-capa.webp",
-      "local_url": "/images/reviews/hostinger/openclaw-ou-hermes-agent-capa.webp",
-      "media_kind": "image",
-      "mime": "image/webp",
-      "mime_extension_match": true,
-      "bytes": 20306,
-      "sha256": "5cd91ec5bd5876bc25f26be4a70a5e24676120a03ab4539dc5718ba4f1f61cf8",
-      "width": 1600,
-      "height": 900,
-      "duration_seconds": null,
-      "codec": null,
-      "metadata_tool": "sharp",
-      "metadata_pending": [],
-      "original_filename": "openclaw-ou-hermes-agent-capa.webp",
-      "storage_filename": "openclaw-ou-hermes-agent-capa.webp",
-      "status": "candidate",
-      "reference_status": "referenced",
-      "draft_owners": [],
-      "owners": [
-        "src/lib/generated/media-delivery-map.json"
-      ],
-      "references": [
-        {
-          "file": "src/lib/generated/media-delivery-map.json",
-          "line": 879,
-          "column": 4,
-          "literal": "/images/reviews/hostinger/openclaw-ou-hermes-agent-capa.webp",
-          "authority": "generated"
-        }
-      ],
-      "remote_key": "v1/image/5cd91ec5bd5876bc25f26be4a70a5e24676120a03ab4539dc5718ba4f1f61cf8/openclaw-ou-hermes-agent-capa.webp",
-      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/5cd91ec5bd5876bc25f26be4a70a5e24676120a03ab4539dc5718ba4f1f61cf8/openclaw-ou-hermes-agent-capa.webp",
-      "uploaded_at": null,
-      "verified_at": "2026-10-21T21:43:07.241Z",
-      "verification_etag_or_digest": "5cd91ec5bd5876bc25f26be4a70a5e24676120a03ab4539dc5718ba4f1f61cf8",
       "verification_status": "verified"
     },
     {
@@ -155311,44 +155197,6 @@
       "verification_status": "verified"
     },
     {
-      "source_path": "public/images/reviews/nutren/guia-linha-ninho-capa-discover.webp",
-      "local_url": "/images/reviews/nutren/guia-linha-ninho-capa-discover.webp",
-      "media_kind": "image",
-      "mime": "image/webp",
-      "mime_extension_match": true,
-      "bytes": 106986,
-      "sha256": "be3c99bbc05e237bbf743db74ca69d2fde46c730bb20ffad79135916c0b26295",
-      "width": 1600,
-      "height": 900,
-      "duration_seconds": null,
-      "codec": null,
-      "metadata_tool": "sharp",
-      "metadata_pending": [],
-      "original_filename": "guia-linha-ninho-capa-discover.webp",
-      "storage_filename": "guia-linha-ninho-capa-discover.webp",
-      "status": "candidate",
-      "reference_status": "referenced",
-      "draft_owners": [],
-      "owners": [
-        "src/lib/generated/media-delivery-map.json"
-      ],
-      "references": [
-        {
-          "file": "src/lib/generated/media-delivery-map.json",
-          "line": 1080,
-          "column": 4,
-          "literal": "/images/reviews/nutren/guia-linha-ninho-capa-discover.webp",
-          "authority": "generated"
-        }
-      ],
-      "remote_key": "v1/image/be3c99bbc05e237bbf743db74ca69d2fde46c730bb20ffad79135916c0b26295/guia-linha-ninho-capa-discover.webp",
-      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/be3c99bbc05e237bbf743db74ca69d2fde46c730bb20ffad79135916c0b26295/guia-linha-ninho-capa-discover.webp",
-      "uploaded_at": null,
-      "verified_at": "2026-10-24T04:35:12.136Z",
-      "verification_etag_or_digest": "be3c99bbc05e237bbf743db74ca69d2fde46c730bb20ffad79135916c0b26295",
-      "verification_status": "verified"
-    },
-    {
       "source_path": "public/images/reviews/nutren/guia-linha-ninho-nestle-leite-vs-composto-lacteo-capa-v2.webp",
       "local_url": "/images/reviews/nutren/guia-linha-ninho-nestle-leite-vs-composto-lacteo-capa-v2.webp",
       "media_kind": "image",
@@ -158390,44 +158238,6 @@
       "uploaded_at": null,
       "verified_at": "2026-10-25T00:31:12.214Z",
       "verification_etag_or_digest": "015ef53d46575d76a08862ae118d66c14caa8e60c211bd71a1c1931e7394812c",
-      "verification_status": "verified"
-    },
-    {
-      "source_path": "public/images/reviews/nutren/nutren-creatina-e-boa-capa-discover.webp",
-      "local_url": "/images/reviews/nutren/nutren-creatina-e-boa-capa-discover.webp",
-      "media_kind": "image",
-      "mime": "image/webp",
-      "mime_extension_match": true,
-      "bytes": 48718,
-      "sha256": "621f5cdd0ba9fbbb8f387f398e23f47e98f22d0b52d8a5ea8207dbdde1ea219b",
-      "width": 1600,
-      "height": 900,
-      "duration_seconds": null,
-      "codec": null,
-      "metadata_tool": "sharp",
-      "metadata_pending": [],
-      "original_filename": "nutren-creatina-e-boa-capa-discover.webp",
-      "storage_filename": "nutren-creatina-e-boa-capa-discover.webp",
-      "status": "candidate",
-      "reference_status": "referenced",
-      "draft_owners": [],
-      "owners": [
-        "src/lib/generated/media-delivery-map.json"
-      ],
-      "references": [
-        {
-          "file": "src/lib/generated/media-delivery-map.json",
-          "line": 1081,
-          "column": 4,
-          "literal": "/images/reviews/nutren/nutren-creatina-e-boa-capa-discover.webp",
-          "authority": "generated"
-        }
-      ],
-      "remote_key": "v1/image/621f5cdd0ba9fbbb8f387f398e23f47e98f22d0b52d8a5ea8207dbdde1ea219b/nutren-creatina-e-boa-capa-discover.webp",
-      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/621f5cdd0ba9fbbb8f387f398e23f47e98f22d0b52d8a5ea8207dbdde1ea219b/nutren-creatina-e-boa-capa-discover.webp",
-      "uploaded_at": null,
-      "verified_at": "2026-10-24T04:35:12.136Z",
-      "verification_etag_or_digest": "621f5cdd0ba9fbbb8f387f398e23f47e98f22d0b52d8a5ea8207dbdde1ea219b",
       "verification_status": "verified"
     },
     {

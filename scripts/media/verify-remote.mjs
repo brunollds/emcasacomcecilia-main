@@ -201,6 +201,54 @@ export async function verifyAsset(asset, { repoRoot = process.cwd(), fetchImpl =
   return { source_path: asset.source_path, remote_url: asset.remote_url, ok: errors.length === 0, checks, errors };
 }
 
+// Depois do delete-ftps.py: a mídia aposentada tem de responder 404 ou 410 no endereço exato do registro.
+export async function verifyAbsent(entry, { fetchImpl = fetch, allowedOrigins = [DEFAULT_ORIGIN], timeoutMs = 15000 } = {}) {
+  const result = { local_url: entry.local_url, remote_url: entry.remote_url, ok: false, status: null, errors: [] };
+  let remoteUrl;
+  try {
+    remoteUrl = new URL(entry.remote_url);
+  } catch (error) {
+    result.errors.push(`invalid-remote-url:${error.message}`);
+    return result;
+  }
+  if (!allowedOrigins.includes(remoteUrl.origin)) result.errors.push(`origin-not-allowlisted:${remoteUrl.origin}`);
+  if (remoteUrl.pathname !== `/${entry.remote_key.split('/').map(encodeURIComponent).join('/')}`) result.errors.push('remote-path-does-not-match-key');
+  if (result.errors.length) return result;
+  try {
+    const response = await fetchImpl(remoteUrl, { method: 'GET', redirect: 'error', signal: AbortSignal.timeout(timeoutMs) });
+    await response.body?.cancel();
+    result.status = response.status;
+    if (![404, 410].includes(response.status)) result.errors.push(`still-served:${response.status}`);
+  } catch (error) {
+    result.errors.push(`get-error:${error.message}`);
+  }
+  result.ok = result.errors.length === 0;
+  return result;
+}
+
+export function selectRetired(ledger, selectors = []) {
+  if (ledger?.version !== 1 || !Array.isArray(ledger.retired)) throw new Error('Retired ledger must be version 1 with a retired array');
+  if (!selectors.length) return ledger.retired;
+  const fields = ['local_url', 'source_path', 'remote_key'];
+  const selected = ledger.retired.filter((entry) => fields.some((field) => selectors.includes(entry[field])));
+  const found = new Set(selected.flatMap((entry) => fields.map((field) => entry[field])));
+  const missing = selectors.filter((selector) => !found.has(selector));
+  if (missing.length) throw new Error(`Not in the retired ledger: ${missing.join(', ')}`);
+  return selected;
+}
+
+async function verifyRetiredAbsent(repoRoot, options) {
+  const ledger = JSON.parse(await readFile(path.resolve(repoRoot, options.retired ?? 'scripts/media/retired-media.json'), 'utf8'));
+  const results = [];
+  for (const entry of selectRetired(ledger, options.asset)) {
+    results.push(await verifyAbsent(entry));
+    process.stderr.write(`Absent ${results.length}: ${results.at(-1).ok ? 'OK' : 'FAIL'} ${entry.remote_key}\n`);
+  }
+  const failed = results.filter((result) => !result.ok);
+  process.stdout.write(`${JSON.stringify({ expect_absent: true, absent: results.length - failed.length, failed: failed.length, results }, null, 2)}\n`);
+  if (failed.length > 0) process.exitCode = 1;
+}
+
 export async function verifyManifest(manifest, { repoRoot = process.cwd(), fetchImpl = fetch, allowedOrigins = [DEFAULT_ORIGIN], assetPaths, onResult } = {}) {
   if (manifest.manifest_version !== 1 || manifest.origin !== DEFAULT_ORIGIN || !Array.isArray(manifest.assets)) {
     throw new Error(`Manifest must be version 1 and use the fixed HTTPS origin ${DEFAULT_ORIGIN}`);
@@ -219,10 +267,15 @@ export async function verifyManifest(manifest, { repoRoot = process.cwd(), fetch
 async function main() {
   const options = parseCliArgs(process.argv.slice(2));
   if (options.help) {
-  process.stdout.write(`Usage: node scripts/media/verify-remote.mjs [options]\n\nOptions:\n  --manifest PATH  Manifest path (default: data/media-manifest.json)\n  --repo-root PATH Repository root (default: current directory)\n  --asset PATH     Verify only this source_path; repeatable\n  --write          Record verification_status=verified only after all checks pass\n  --help           Show this help\n\nThe verifier uses bounded HTTPS GETs, rejects redirects, requires the exact allowlisted origin and verifies media Range responses.\n`);
+  process.stdout.write(`Usage: node scripts/media/verify-remote.mjs [options]\n\nOptions:\n  --manifest PATH  Manifest path (default: data/media-manifest.json)\n  --repo-root PATH Repository root (default: current directory)\n  --asset PATH     Verify only this source_path; repeatable\n  --write          Record verification_status=verified only after all checks pass\n  --expect-absent  Check that retired media (scripts/media/retired-media.json, or --retired PATH) now returns 404/410; --asset selects by local_url, source_path or remote_key\n  --help           Show this help\n\nThe verifier uses bounded HTTPS GETs, rejects redirects, requires the exact allowlisted origin and verifies media Range responses.\n`);
     return;
   }
   const repoRoot = path.resolve(options.repo_root ?? process.cwd());
+  if (options.expect_absent) {
+    if (options.write) throw new Error('--expect-absent never writes');
+    await verifyRetiredAbsent(repoRoot, options);
+    return;
+  }
   const manifestPath = path.resolve(repoRoot, options.manifest ?? 'data/media-manifest.json');
   const manifest = JSON.parse(await readFile(manifestPath, 'utf8'));
   if (options.scope && options.scope !== 'media') throw new Error('Unsupported scope');

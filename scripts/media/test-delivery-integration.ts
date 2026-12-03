@@ -8,6 +8,7 @@ import { localVideoMetadata, getPrimaryLocalVideoMeta } from '../../src/lib/vide
 import { buildLocalVideoObject } from '../../src/lib/video-schema';
 import sitemap from '../../src/app/sitemap';
 import { validateMediaAssetAvailability } from './video-asset-proof.mjs';
+import { RETIRED_LEDGER_PATH } from './phase5-export.mjs';
 
 const map = JSON.parse(readFileSync('src/lib/generated/media-delivery-map.json', 'utf8'));
 const manifest = JSON.parse(readFileSync('data/media-manifest.json', 'utf8'));
@@ -44,7 +45,15 @@ assert.equal(siteBatch.site_images.length, 78, 'Site selection is frozen');
 assert.equal(new Set(siteBatch.site_images).size, 78);
 const expectedSite = [...new Set<string>([...expectedCombined, ...siteBatch.site_images])].sort();
 assert.equal(expectedSite.length, 304);
+// As levas congeladas continuam no mapa, salvo o que saiu pelo registro de aposentadoria
+// (validado pelo phase5-export): a capa trocada de uma leva antiga não precisa ficar no CDN para sempre.
+const retiredLedger = existsSync(RETIRED_LEDGER_PATH) ? JSON.parse(readFileSync(RETIRED_LEDGER_PATH, 'utf8')) : { retired: [] };
+const retired = new Set<string>(retiredLedger.retired.map((entry: { local_url: string }) => entry.local_url));
 for (const local of expectedSite) {
+  if (retired.has(local)) {
+    assert.ok(!Object.hasOwn(map, local), `Retired batch entry must leave the map: ${local}`);
+    continue;
+  }
   assert.ok(Object.hasOwn(map, local), `Historical batch entry must be preserved: ${local}`);
 }
 // New explicit appends are allowed; every entry, including additions, is verified below.
@@ -103,6 +112,7 @@ assert.equal(iwsSchema?.thumbnailUrl, map[iwsMetadata.thumbnailUrl]);
 assert.ok(videoEntries.some((entry) => entry.content_loc === map[iwsMp4]));
 assert.ok(videoEntries.some((entry) => entry.thumbnail_loc === map[iwsMetadata.thumbnailUrl]));
 for (const local of expectedDeliveryAssets) {
+  if (retired.has(local)) continue;
   assert.ok(map[local], `Batch A asset is mapped: ${local}`);
   assert.equal(resolveMediaUrl(local), map[local]);
 }

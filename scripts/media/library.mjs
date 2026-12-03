@@ -59,7 +59,7 @@ const EXPECTED_MIMES = new Map([
 ]);
 
 const IGNORED_REFERENCE_DIRS = new Set(['.git', '.next', 'node_modules', 'tmp']);
-const TEXT_REFERENCE_EXTENSIONS = new Set(['.css', '.html', '.htm', '.js', '.jsx', '.json', '.md', '.mdx', '.mjs', '.scss', '.ts', '.tsx', '.txt', '.xml', '.yaml', '.yml']);
+export const TEXT_REFERENCE_EXTENSIONS = new Set(['.css', '.html', '.htm', '.js', '.jsx', '.json', '.md', '.mdx', '.mjs', '.scss', '.ts', '.tsx', '.txt', '.xml', '.yaml', '.yml']);
 
 export function toPosix(value) {
   return value.replaceAll(path.sep, '/').replaceAll('\\', '/');
@@ -440,12 +440,13 @@ async function collectAsset(filePath, sourcePath, localUrl, {
   };
 }
 
-async function buildReferenceIndex({ repoRoot, excludedPaths = [] }) {
+export async function buildReferenceIndex({ repoRoot, excludedPaths = [], extraSkipDirectories = [] }) {
   const excluded = new Set(excludedPaths.map((entry) => toPosix(path.resolve(repoRoot, entry))));
+  const skipDirectories = new Set([...IGNORED_REFERENCE_DIRS, ...extraSkipDirectories]);
   const index = [];
-  for (const filePath of await walkFiles(repoRoot, { skipDirectories: IGNORED_REFERENCE_DIRS })) {
+  for (const filePath of await walkFiles(repoRoot, { skipDirectories })) {
     const relative = toPosix(path.relative(repoRoot, filePath));
-    if (relative.split('/').some((part) => IGNORED_REFERENCE_DIRS.has(part))) continue;
+    if (relative.split('/').some((part) => skipDirectories.has(part))) continue;
     if (!TEXT_REFERENCE_EXTENSIONS.has(path.extname(filePath).toLowerCase())) continue;
     if (excluded.has(toPosix(path.resolve(filePath)))) continue;
     const contents = await readFile(filePath);
@@ -622,7 +623,7 @@ export function parseCliArgs(argv) {
     const argument = argv[index];
     if (argument === '--help' || argument === '-h') options.help = true;
     else if (argument === '--stdout' || argument === '--write' || argument === '--json'
-      || argument === '--merge' || argument === '--append') {
+      || argument === '--merge' || argument === '--append' || argument === '--expect-absent') {
       options[argument.slice(2).replace('-', '_')] = true;
     }
     else if (argument.startsWith('--')) {

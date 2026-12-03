@@ -4,6 +4,7 @@ import { closeSync, existsSync, mkdtempSync, mkdirSync, openSync, readFileSync, 
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { RETIRED_LEDGER_PATH, emptyRetiredLedger, gitBlobDigest, validateRetiredLedger } from './phase5-export.mjs';
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 
@@ -34,10 +35,49 @@ function stagedAttributes(root, relativePath) {
   return { exportIgnore: fields[2], text: fields[5] };
 }
 
+function optionalJson(root, revision, relativePath, fallback) {
+  try {
+    return JSON.parse(execFileSync('git', ['show', `${revision}:${relativePath}`], { cwd: root, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024, stdio: ['ignore', 'pipe', 'ignore'] }));
+  } catch (error) {
+    if (error instanceof SyntaxError) throw new Error(`${relativePath} is not valid JSON in ${revision || 'the index'}`);
+    return fallback;
+  }
+}
+
+function inIndex(root, relativePath) {
+  return spawnSync('git', ['cat-file', '-e', `:${relativePath}`], { cwd: root, stdio: 'ignore' }).status === 0;
+}
+
+// Apagar uma mídia do índice só vale para o que está no registro de aposentadoria, com os bytes do
+// HEAD iguais aos registrados e sem export-ignore. O registro staged é conferido contra o HEAD mesmo
+// num commit sem mídia nova (só aposentadoria, ou o Eames, cujo original já saiu do Git).
+function validateStagedRetirement(root, staged, deleted) {
+  if (!deleted.length && !staged.includes(RETIRED_LEDGER_PATH)) return;
+  const empty = emptyRetiredLedger();
+  const retiredByUrl = validateRetiredLedger({
+    retired: optionalJson(root, '', RETIRED_LEDGER_PATH, empty),
+    baselineRetired: optionalJson(root, 'HEAD', RETIRED_LEDGER_PATH, empty),
+    map: stagedJson(root, 'src/lib/generated/media-delivery-map.json'),
+    manifest: stagedJson(root, 'data/media-manifest.json'),
+    baselineMap: optionalJson(root, 'HEAD', 'src/lib/generated/media-delivery-map.json', {}),
+    baselineManifest: optionalJson(root, 'HEAD', 'data/media-manifest.json', { manifest_version: 1, assets: [] }),
+    isPresent: (sourcePath) => inIndex(root, sourcePath),
+    recoveryDigest: (commit, sourcePath) => gitBlobDigest(root, commit, sourcePath),
+  });
+  const bySource = new Map([...retiredByUrl.values()].map((entry) => [entry.source_path, entry]));
+  for (const sourcePath of deleted) {
+    const entry = bySource.get(sourcePath);
+    if (!entry) throw new Error(`Staged media deletion is forbidden: ${sourcePath} is not in ${RETIRED_LEDGER_PATH}`);
+    const head = gitBlobDigest(root, 'HEAD', sourcePath);
+    if (!head || head.bytes !== entry.bytes || head.sha256 !== entry.sha256) throw new Error(`Staged media deletion does not match the retired bytes: ${sourcePath}`);
+    if (stagedAttributes(root, sourcePath).exportIgnore === 'set') throw new Error(`Retired media is still export-ignored: ${sourcePath}`);
+  }
+}
+
 export function validateStagedMediaDelta({ root = repoRoot } = {}) {
   const staged = git(['diff', '--cached', '--name-only', '--diff-filter=ACMR'], root).split(/\r?\n/).filter(Boolean);
   const deleted = git(['diff', '--cached', '--name-only', '--diff-filter=D'], root).split(/\r?\n/).filter((entry) => /^public\/(images|videos)\//.test(entry));
-  if (deleted.length) throw new Error(`Staged media deletion is forbidden: ${deleted.join(', ')}`);
+  validateStagedRetirement(root, staged, deleted);
   const media = staged.filter((entry) => /^public\/(images|videos)\//.test(entry));
   if (!media.length) return { mode: 'delta', staged, assets: 0 };
   const manifest = stagedJson(root, 'data/media-manifest.json');
@@ -86,11 +126,14 @@ export async function validateStagedMediaCandidate({ root = repoRoot, delta = fa
     const attributes = readFileSync(path.join(extracted, '.gitattributes'), 'utf8').replaceAll('\r\n', '\n');
     const fallbackPath = path.join(extracted, 'scripts/media/local-fallback-media.json');
     const fallback = existsSync(fallbackPath) ? JSON.parse(readFileSync(fallbackPath, 'utf8')) : {};
+    const retiredPath = path.join(extracted, RETIRED_LEDGER_PATH);
+    const retired = existsSync(retiredPath) ? JSON.parse(readFileSync(retiredPath, 'utf8')) : emptyRetiredLedger();
     const phase5Module = await import(`${pathToFileURL(path.join(extracted, 'scripts/media/phase5-export.mjs')).href}?tree=${tree}`);
     const archiveModule = await import(`${pathToFileURL(path.join(extracted, 'scripts/media/archive-proof.mjs')).href}?tree=${tree}`);
     const { validatePhase5 } = phase5Module;
     const { assertArchiveMedia, assertGitMediaRecovery } = archiveModule;
-    const phase5 = await validatePhase5({ repoRoot: root, manifestValue: manifest, mapValue: map, attributesValue: attributes, fallbackValue: fallback });
+    // O original aposentado tem de ter saído da árvore do candidato, não só do disco.
+    const phase5 = await validatePhase5({ repoRoot: root, manifestValue: manifest, mapValue: map, attributesValue: attributes, fallbackValue: fallback, retiredValue: retired, presenceRoot: extracted });
     if (phase5.attributesChanged) throw new Error('Staged .gitattributes does not match the staged media map');
     assertArchiveMedia(extracted);
     assertGitMediaRecovery(extracted, root, tree);

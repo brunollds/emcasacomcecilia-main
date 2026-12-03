@@ -6,7 +6,7 @@ import path from 'node:path';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import test from 'node:test';
-import { formatReport, gitAttributesPattern, validatePhase5 } from './phase5-export.mjs';
+import { formatReport, gitAttributesPattern, newRecoveryCommits, validatePhase5 } from './phase5-export.mjs';
 
 const execFileAsync = promisify(execFile);
 
@@ -217,5 +217,135 @@ test('quotes Git attributes paths with spaces and brackets', async () => {
     assert.match(stdout, /export-ignore: set/);
   } finally {
     await rm(root, { recursive: true, force: true });
+  }
+});
+
+function retiredEntry(asset, { wasMapped = true, recoveryCommit, reason = 'capa trocada no artigo' } = {}) {
+  return {
+    local_url: asset.local_url,
+    source_path: asset.source_path,
+    media_kind: asset.media_kind,
+    mime: asset.mime,
+    bytes: asset.bytes,
+    sha256: asset.sha256,
+    remote_key: asset.remote_key,
+    remote_url: asset.remote_url,
+    was_mapped: wasMapped,
+    retired_at: '2026-12-02',
+    reason,
+    recovery_commit: recoveryCommit,
+  };
+}
+
+async function headSha(root) {
+  return (await execFileAsync('git', ['rev-parse', 'HEAD'], { cwd: root })).stdout.trim();
+}
+
+async function retireFirst(fixture, ledgerEntries) {
+  await writeFixtureState(fixture, { ...fixture.manifest, assets: [] }, {});
+  await rm(path.join(fixture.root, fixture.first.source_path), { force: true });
+  const ledger = { version: 1, retired: ledgerEntries };
+  await mkdir(path.join(fixture.root, 'scripts/media'), { recursive: true });
+  await writeFile(path.join(fixture.root, 'scripts/media/retired-media.json'), JSON.stringify(ledger));
+  return ledger;
+}
+
+test('aposenta uma mídia do mapa pelo registro, com o commit que guarda os bytes', async () => {
+  const fixture = await makeFixture();
+  try {
+    const recoveryCommit = await headSha(fixture.root);
+    await retireFirst(fixture, [retiredEntry(fixture.first, { recoveryCommit })]);
+    const result = await validatePhase5({ repoRoot: fixture.root });
+    assert.equal(result.counts.assets, 0);
+    assert.doesNotMatch(result.block, /first\.png/);
+  } finally {
+    await rm(fixture.root, { recursive: true, force: true });
+  }
+});
+
+test('recusa aposentadoria com o original no disco, ainda no mapa, sem os bytes no commit ou com outra identidade', async () => {
+  const fixture = await makeFixture();
+  try {
+    const recoveryCommit = await headSha(fixture.root);
+    const entry = retiredEntry(fixture.first, { recoveryCommit });
+    await retireFirst(fixture, [entry]);
+    const ledger = (entries) => ({ version: 1, retired: entries });
+
+    await writeFile(path.join(fixture.root, fixture.first.source_path), Buffer.from('first fixture image'));
+    await assert.rejects(validatePhase5({ repoRoot: fixture.root }), /original is still present/);
+    await rm(path.join(fixture.root, fixture.first.source_path));
+
+    await assert.rejects(validatePhase5({ repoRoot: fixture.root, mapValue: fixture.map, manifestValue: fixture.manifest }), /still mapped/);
+    await assert.rejects(validatePhase5({ repoRoot: fixture.root, retiredValue: ledger([{ ...entry, recovery_commit: '0'.repeat(40) }]) }), /recovery_commit does not hold/);
+    await assert.rejects(validatePhase5({ repoRoot: fixture.root, retiredValue: ledger([{ ...entry, bytes: entry.bytes + 1 }]) }), /bytes differs from the baseline manifest/);
+    await assert.rejects(validatePhase5({ repoRoot: fixture.root, retiredValue: ledger([{ ...entry, was_mapped: false }]) }), /was_mapped differs/);
+    await assert.rejects(validatePhase5({ repoRoot: fixture.root, retiredValue: ledger([{ ...entry, remote_key: `v1/image/${'c'.repeat(64)}/first.png` }]) }), /remote_key does not match/);
+    await assert.rejects(validatePhase5({ repoRoot: fixture.root, retiredValue: ledger([{ ...entry, reason: ' ' }]) }), /reason is required/);
+  } finally {
+    await rm(fixture.root, { recursive: true, force: true });
+  }
+});
+
+test('o registro só cresce: entrada do HEAD não sai nem muda', async () => {
+  const fixture = await makeFixture();
+  try {
+    const recoveryCommit = await headSha(fixture.root);
+    const entry = retiredEntry(fixture.first, { recoveryCommit });
+    await retireFirst(fixture, [entry]);
+    await execFileAsync('git', ['add', '-A'], { cwd: fixture.root });
+    await execFileAsync('git', ['commit', '--quiet', '-m', 'aposenta first'], { cwd: fixture.root });
+
+    await assert.doesNotReject(validatePhase5({ repoRoot: fixture.root }));
+    await assert.rejects(validatePhase5({ repoRoot: fixture.root, retiredValue: { version: 1, retired: [] } }), /append-only: entries were removed/);
+    await assert.rejects(validatePhase5({ repoRoot: fixture.root, retiredValue: { version: 1, retired: [{ ...entry, reason: 'outro motivo' }] } }), /append-only: .*changed or moved/);
+  } finally {
+    await rm(fixture.root, { recursive: true, force: true });
+  }
+});
+
+test('mídia verificada fora do mapa sai do manifesto só pelo registro, mesmo sem original no disco', async () => {
+  const fixture = await makeFixture();
+  try {
+    // Como o Eames: verificada no CDN, fora do mapa, com o original apagado do Git num commit antigo.
+    const bytes = Buffer.from('eames fixture');
+    const eames = fixtureAsset({ sourcePath: 'public/images/eames.jpg', bytes });
+    await writeFixtureState(fixture, { ...fixture.manifest, assets: [...fixture.manifest.assets, eames] }, fixture.map, { localFiles: [[eames.source_path, bytes]] });
+    await execFileAsync('git', ['add', '-A'], { cwd: fixture.root });
+    await execFileAsync('git', ['commit', '--quiet', '-m', 'eames no Git'], { cwd: fixture.root });
+    const recoveryCommit = await headSha(fixture.root);
+    await rm(path.join(fixture.root, eames.source_path));
+    await execFileAsync('git', ['add', '-A'], { cwd: fixture.root });
+    await execFileAsync('git', ['commit', '--quiet', '-m', 'original do eames sai do Git'], { cwd: fixture.root });
+
+    await writeFixtureState(fixture, fixture.manifest, fixture.map);
+    await assert.rejects(validatePhase5({ repoRoot: fixture.root }), /verified manifest entry removed without retirement: \/images\/eames\.jpg/);
+
+    const retiredValue = { version: 1, retired: [retiredEntry(eames, { wasMapped: false, recoveryCommit, reason: 'original fora do Git; bytes no commit antigo' })] };
+    await assert.doesNotReject(validatePhase5({ repoRoot: fixture.root, retiredValue }));
+  } finally {
+    await rm(fixture.root, { recursive: true, force: true });
+  }
+});
+
+test('--base compara com a base do PR: o candidato já commitado não serve de base para ele mesmo', async () => {
+  const fixture = await makeFixture();
+  try {
+    const base = await headSha(fixture.root);
+    await writeFixtureState(fixture, { ...fixture.manifest, assets: [] }, {});
+    await rm(path.join(fixture.root, fixture.first.source_path));
+    await execFileAsync('git', ['add', '-A'], { cwd: fixture.root });
+    await execFileAsync('git', ['commit', '--quiet', '-m', 'tira a mídia sem registro'], { cwd: fixture.root });
+    await assert.doesNotReject(validatePhase5({ repoRoot: fixture.root }));
+    await assert.rejects(validatePhase5({ repoRoot: fixture.root, baseRevision: base }), /previously exported (?:manifest )?entry removed/);
+    await assert.rejects(validatePhase5({ repoRoot: fixture.root, baseRevision: 'nao-existe' }), /cannot resolve Git baseline nao-existe/);
+
+    await retireFirst(fixture, [retiredEntry(fixture.first, { recoveryCommit: base })]);
+    await execFileAsync('git', ['add', '-A'], { cwd: fixture.root });
+    await execFileAsync('git', ['commit', '--quiet', '-m', 'registra a aposentadoria'], { cwd: fixture.root });
+    await assert.doesNotReject(validatePhase5({ repoRoot: fixture.root, baseRevision: base }));
+    assert.deepEqual(await newRecoveryCommits({ repoRoot: fixture.root, baseRevision: base }), [base]);
+    assert.deepEqual(await newRecoveryCommits({ repoRoot: fixture.root }), []);
+  } finally {
+    await rm(fixture.root, { recursive: true, force: true });
   }
 });

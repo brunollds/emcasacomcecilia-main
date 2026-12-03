@@ -17,7 +17,10 @@ jobs:
     timeout-minutes: 15
 
     steps:
+      # Dois níveis: no PR o HEAD é o merge com a main, e HEAD^1 é a main contra a qual o phase5-export compara.
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
 
       - uses: actions/setup-node@v4
         with:
@@ -34,7 +37,24 @@ jobs:
           npm run check:archive-size -- .archive-check/source.tar.gz
 
       - run: npm ci
-      - run: node scripts/media/phase5-export.mjs --check
+      # Comparado com o próprio HEAD, o candidato passaria sempre: o PR compara com a main. Os commits de
+      # recuperação das mídias aposentadas no PR vêm à parte, porque o checkout é raso.
+      - name: Media export against the PR base
+        shell: bash
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          set -euo pipefail
+          if [ "$EVENT_NAME" != "pull_request" ]; then
+            node scripts/media/phase5-export.mjs --check
+            exit 0
+          fi
+          base="$(git rev-parse HEAD^1)"
+          commits="$(node scripts/media/phase5-export.mjs --recovery-commits --base "$base")"
+          for sha in $commits; do
+            git fetch --no-tags --depth=1 origin "$sha"
+          done
+          node scripts/media/phase5-export.mjs --check --base "$base"
       - run: npm run test:deploy-guard
       - run: npm run test:indexnow
       - run: npm run test:migrate-categories
