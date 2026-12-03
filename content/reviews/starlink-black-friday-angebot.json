@@ -23,11 +23,11 @@
       "initials": "BL"
     }
   ],
-  "description": "So funktionieren die Privathaushalt-Tarife, das Miet-Kit in Deutschland, die Jahresrechnung und die Empfehlungsgutschrift über unseren Einladungslink.",
+  "description": "So funktionieren das Jahresendangebot von Starlink, die Privathaushalt-Tarife, das Miet-Kit in Deutschland, die Jahresrechnung und die Empfehlungsgutschrift.",
   "metaDescription": "Starlink Black Friday & Cyber Monday 2026 in Deutschland: Privathaushalt-Tarife, Miet-Kit ohne Laufzeit und Empfehlungsgutschrift auf die Rechnung.",
   "publishedAt": "20. November 2026",
   "publishedAtISO": "2026-11-20",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -39,7 +39,7 @@
     {
       "heading": "Schnelle Antwort",
       "paragraphs": [
-        "Von Black Friday bis Cyber Monday (offizielles Aktionsende am 1. Dezember 2026 um 08:00 UTC, auf dem Banner als 30. November ausgewiesen) gewährt [Starlink](/de/coupons/starlink) Neukunden in ausgewählten Gebieten Deutschlands laut dem am 28. November 2026 geprüften offiziellen Aktionsartikel 50 % Rabatt für die ersten 6 Monate auf Privathaushalt-Tarife — in unserer Berliner Bestellabfrage vom 23. November ab 17,50 €/Monat für 100 Mbit/s bei 0 € Miet-Kit und 19 € Versand am Bestelltag.",
+        "Black Friday und Cyber Monday sind vorbei, aber [Starlink](/de/coupons/starlink) hat ein Jahresendangebot: In ausgewählten Gebieten Deutschlands zahlen Neukunden sechs Monate lang nur die Hälfte der Monatsgebühr, wenn sie bis zum 26. Dezember 2026 bestellen. In unserer Berliner Bestellabfrage (Alexanderplatz) kostet der 100-Mbit/s-Tarif dann 17,50 € statt 35 € im Monat, bei 0 € Miet-Kit und 19 € Versand am Bestelltag.",
         "Wer die Bestellung über unseren Empfehlungslink startet, erhält nach zwei vollständig bezahlten Monatszyklen zusätzlich eine Rechnungsgutschrift (45 € Referenzwert in Deutschland, maßgeblich ist der in Ihrer über den Link geöffneten Bestellung vor Zahlung angezeigte Betrag). Prüfen Sie Ihre Adresse unten unverbindlich und lesen Sie auch unseren [Praxistest zu Hause mit Starlink Mini X und Router Mini](/de/reviews/starlink-mini-x-test-zuhause-erste-eindruecke)."
       ],
       "links": [
@@ -53,7 +53,7 @@
     {
       "heading": "Die drei Tarife in Deutschland: 6 Monate mit 50 % und 12-Monats-Rechnung",
       "paragraphs": [
-        "Am 28. November 2026 bestätigten die aktualisierten offiziellen Starlink-Aktionsbedingungen („Black Friday Residential Service Promotion“) für Deutschland 50 % Rabatt auf die ersten 6 Monate (von Black Friday bis Cyber Monday) für Neukunden in den Tarifen Privathaushalt 100 Mbit/s, 200 Mbit/s und Max inklusive Mietoptionen. In unserer Berliner Bestellabfrage vom 23. November 2026 (Alexanderplatz) lagen die Monatspreise bei 17,50 € statt 35 € (100 Mbit/s), 27,50 € statt 55 € (200 Mbit/s) und 37,50 € statt 75 € (Max), jeweils mit Miet-Kit zu 0 € vorab / 0 € monatlich und 19 € Versand am Bestelltag.",
+        "Das Jahresendangebot gilt für Neukunden in den Tarifen Privathaushalt 100 Mbit/s, 200 Mbit/s und Max, auch mit Miet-Kit: 50 % Rabatt auf die Monatsgebühr der ersten 6 Monate, nur auf den Service. Auch wer das Kit bei einem autorisierten Händler kauft, bekommt den Rabatt, wenn er es rechtzeitig aktiviert. In unserer Berliner Bestellabfrage (Alexanderplatz) lagen die Monatspreise bei 17,50 € statt 35 € (100 Mbit/s), 27,50 € statt 55 € (200 Mbit/s) und 37,50 € statt 75 € (Max), jeweils mit Miet-Kit zu 0 € vorab / 0 € monatlich und 19 € Versand am Bestelltag.",
         "Da die 45 € Empfehlungsgutschrift nach zwei bezahlten Monatszyklen auf der Rechnung landet und ab Monat 7 der Normalpreis gilt, sehen die beiden Summen beim 100-Mbit/s-Tarif so aus: Versand (19 €) plus die ersten zwei Monatsrechnungen (2 × 17,50 €) ergeben 54 € Vorleistung vor der 45-€-Gutschrift; auf 12 Monate gerechnet (19 € + 105 € für 6 Aktionsmonate + 210 € für 6 Normalmonate) zahlen Sie 334 € ohne Link bzw. 289 € netto mit der 45-€-Prämie."
       ],
       "comparisonTable": {
@@ -94,7 +94,7 @@
             "-"
           ]
         ],
-        "caption": "Berliner Bestellabfrage vom 23.11.2026 kombiniert mit der am 28.11.2026 im offiziellen Regelwerk bestätigten 6-Monats-Aktionsdauer in Deutschland."
+        "caption": "Preise aus unserer Berliner Bestellabfrage (Alexanderplatz) mit dem Jahresendangebot: 50 % Rabatt für 6 Monate."
       },
       "simulator": {
         "title": "Schneller Rechner: 2 Zyklen und 12 Monate (100 Mbit/s)",
@@ -167,7 +167,7 @@
       "postParagraphs": [
         "Auf sechs Monate gerechnet kostet der 100-Mbit/s-Tarif 105 €, der 200-Mbit/s-Tarif 165 € und der Max 225 €, bevor ab Monat 7 der reguläre Tarif greift. Wie schnell die kompakte Antenne samt Router Mini im Alltag eingerichtet ist, zeigt unser [Testbericht zu Hause mit der Starlink Mini X](/de/reviews/starlink-mini-x-test-zuhause-erste-eindruecke)."
       ],
-      "emphasis": "Auf Basis der Berliner Abfrage vom 23. November und der bestätigten 6-Monats-Regel fallen beim 100-Mbit/s-Tarif 19 € am Bestelltag und 17,50 €/Monat in den ersten sechs Monaten an (54 € bis zum Ende des zweiten Zyklus vor der Gutschrift, und 289 € netto über 12 Monate bei 45 € Empfehlungsprämie).",
+      "emphasis": "Auf Basis der Berliner Abfrage und der 6-Monats-Regel des Jahresendangebots fallen beim 100-Mbit/s-Tarif 19 € am Bestelltag und 17,50 €/Monat in den ersten sechs Monaten an (54 € bis zum Ende des zweiten Zyklus vor der Gutschrift, und 289 € netto über 12 Monate bei 45 € Empfehlungsprämie).",
       "links": [
         {
           "label": "Rabatt und Empfehlungsprämie für meine Adresse prüfen",
@@ -193,13 +193,13 @@
     {
       "heading": "Gilt das Angebot an Ihrer Adresse?",
       "paragraphs": [
-        "Die 50-%-Aktion für die ersten 6 Monate gilt in ausgewählten Gebieten Deutschlands (sowie in Österreich/Schweiz nur, sofern die Bestellseite sie vor Ort ausweist; im offiziellen globalen 6-Monats-Artikel ist Deutschland namentlich aufgeführt). Geben Sie immer Ihre genaue Installationsadresse ein.",
-        "Der Berliner Screenshot unten stammt aus unserer früheren Abfrage vom 23. November, bevor wir am 28. November im offiziellen Regelwerk die 6-Monats-Dauer für die Black-Friday-bis-Cyber-Monday-Aktion verifiziert haben."
+        "Das Jahresendangebot gilt nur in ausgewählten Gebieten, nicht im ganzen Land. Deutschland und Österreich stehen in der offiziellen Länderliste der Aktion. Geben Sie immer Ihre genaue Installationsadresse ein.",
+        "Der Berliner Screenshot unten stammt aus einer früheren Aktion und zeigt die Tarifansicht mit den drei Privathaushalt-Stufen. Maßgeblich ist immer Ihre eigene Bestellseite."
       ],
       "image": {
         "src": "/images/reviews/starlink/starlink-de-planos-berlim.webp",
         "alt": "Starlink-Bestellung für Berlin mit den Tarifen 100 Mbit/s, 200 Mbit/s und Max, dem Aktionspreis und dem Hinweis, das gemietete Kit zurückzusenden",
-        "caption": "Berliner Tarifansicht mit den drei Privathaushalt-Stufen und Miet-Kit für 0 €.",
+        "caption": "Aufnahme aus einer früheren Aktion: Berliner Tarifansicht mit den drei Privathaushalt-Stufen und Miet-Kit für 0 €.",
         "aspectRatio": 0.5909,
         "objectFit": "portrait"
       }
@@ -207,13 +207,13 @@
     {
       "heading": "Miet-Kit, Kündigung und 30 Tage zum Testen",
       "paragraphs": [
-        "Das Kit wird für 0 € gemietet und muss bei Kündigung zurückgeschickt werden. Kündigen Sie innerhalb von 30 Tagen und senden das unbeschädigte Kit zurück, erstattet Starlink die Zahlung. Der Screenshot unten zeigt eine frühere Berliner Bestellübersicht vom 23. November (damals noch mit 3-Monats-Zeile im Formular; prüfen Sie die Monatszahl in Ihrer aktuellen Zusammenfassung).",
+        "Das Kit wird für 0 € gemietet und muss bei Kündigung zurückgeschickt werden. Kündigen Sie innerhalb von 30 Tagen und senden das unbeschädigte Kit zurück, erstattet Starlink die Zahlung. Der Screenshot unten zeigt eine Berliner Bestellübersicht aus einer früheren Aktion (damals noch mit 3-Monats-Zeile im Formular; prüfen Sie die Monatszahl in Ihrer aktuellen Zusammenfassung).",
         "Auch nach den 30 Tagen läuft das Miet-Abo monatlich gebührenfrei kündbar weiter — ein Wechsel in einen Nicht-Privathaushalt-Tarif, eine Pause oder Kündigung beendet jedoch den 6-Monats-Aktionspreis. Details stehen im [Ratgeber zu Vertrag und Kündigung](/de/reviews/starlink-vertrag-kuendigen)."
       ],
       "image": {
         "src": "/images/reviews/starlink/starlink-de-bestelluebersicht-berlim.webp",
         "alt": "Bestellübersicht von Starlink in Berlin für 200 Mbit/s mit Rabatt und dem Hinweis auf die gebührenfreie Kündigung von Monat zu Monat",
-        "caption": "Frühere Berliner Bestellübersicht (vor der Umstellung auf die offizielle 6-Monats-Aktion) mit 19 € Versand am Bestelltag.",
+        "caption": "Aufnahme aus einer früheren Aktion: Berliner Bestellübersicht mit 19 € Versand am Bestelltag.",
         "aspectRatio": 0.5889,
         "objectFit": "portrait"
       },
@@ -228,7 +228,7 @@
     {
       "heading": "Nach den 6 Monaten: den Preis absichern",
       "paragraphs": [
-        "Laut offiziellem Starlink-Supportartikel gilt der 50-%-Rabatt in Deutschland für Neukunden bei Bestellung bis zum 1. Dezember 2026 um 08:00 UTC und läuft über die ersten 6 Monate. Ab dem siebten Monat greift der reguläre Preis (35 €, 55 € oder 75 € in Berlin), den Starlink mit Frist anpassen kann.",
+        "Laut den Bedingungen des Jahresendangebots gilt der 50-%-Rabatt in Deutschland für Neukunden, die bis zum 26. Dezember 2026, 23:59 Uhr Pazifikzeit (27. Dezember, 8:59 Uhr in Deutschland), bestellen, und zwar auf die ersten 6 Monatsgebühren. Auch wer das Kit bei einem autorisierten Händler kauft, kann profitieren, wenn er es rechtzeitig aktiviert. Ab dem siebten Monat greift der reguläre Preis (35 €, 55 € oder 75 € in Berlin), den Starlink mit Frist anpassen kann.",
         "Speichern Sie vor dem Bezahlen unbedingt einen Screenshot der Bestellübersicht mit den 6 Aktionsmonaten, der Miet-Kit-Zeile und dem grünen Empfehlungshinweis."
       ]
     },
@@ -272,23 +272,23 @@
       "heading": "Häufige Fragen",
       "bullets": [
         "Hat Starlink einen Gutscheincode? Nein. Statt eines Codes nutzt Starlink Empfehlungslinks: Neukunden über Cecílias Link erhalten nach zwei bezahlten Monatszyklen eine Rechnungsgutschrift (45 € in Deutschland, sofern dieser Betrag in der über den Link geöffneten Bestellung vor Zahlung angezeigt wird), und die empfehlende Person bekommt denselben Betrag.",
-        "Was bietet Starlink von Black Friday bis Cyber Monday in Deutschland? Laut offiziellem Aktionsartikel erhalten Neukunden in ausgewählten Gebieten Deutschlands 50 % Rabatt für die ersten 6 Monate auf Privathaushalt 100 Mbit/s, 200 Mbit/s und Max inklusive Mietoptionen.",
-        "Lässt sich der Empfehlungslink mit den 50 % kombinieren? Beide Vorteile laufen über getrennte Posten: Die 50 % reduzieren die ersten sechs Monatsraten, während die Empfehlungsgutschrift nach zwei bezahlten Zyklen gutgeschrieben wird. Da unsere Prüfung vom 28. November ohne Öffnen des Empfehlungslinks erfolgte, prüfen Sie vor dem Bezahlen den grünen Empfehlungshinweis und den Betrag direkt in Ihrer Bestellung.",
-        "Was zahle ich vor der Prämie und über 12 Monate? Auf Basis der Berliner Abfrage vom 23. November (100 Mbit/s) und der 6-Monats-Regel summieren sich Versand (19 €) und die ersten zwei Monatsraten (17,50 € × 2) auf 54 € vor Eingang der Gutschrift; über 12 Monate (6 Monate zu 17,50 € + 6 Monate zu 35 €) liegen die Nettokosten bei angezeigter 45-€-Prämie bei 289 € statt 334 €.",
+        "Was bietet Starlink aktuell in Deutschland? Black Friday und Cyber Monday sind vorbei. Jetzt gilt ein Jahresendangebot: Neukunden in ausgewählten Gebieten Deutschlands erhalten 50 % Rabatt auf die Monatsgebühr der ersten 6 Monate bei Privathaushalt 100 Mbit/s, 200 Mbit/s und Max, auch mit Miet-Kit. In Berlin kostet der 100-Mbit/s-Tarif dann 17,50 € im Monat.",
+        "Lässt sich der Empfehlungslink mit den 50 % kombinieren? Beide Vorteile laufen über getrennte Posten: Die 50 % reduzieren die ersten sechs Monatsraten, während die Empfehlungsgutschrift nach zwei bezahlten Zyklen gutgeschrieben wird. Prüfen Sie vor dem Bezahlen den grünen Empfehlungshinweis und den Betrag direkt in Ihrer über den Link geöffneten Bestellung.",
+        "Was zahle ich vor der Prämie und über 12 Monate? Auf Basis der Berliner Abfrage (100 Mbit/s) und der 6-Monats-Regel summieren sich Versand (19 €) und die ersten zwei Monatsraten (17,50 € × 2) auf 54 € vor Eingang der Gutschrift; über 12 Monate (6 Monate zu 17,50 € + 6 Monate zu 35 €) liegen die Nettokosten bei angezeigter 45-€-Prämie bei 289 € statt 334 €.",
         "Gibt es beim Miet-Kit eine Mindestvertragslaufzeit? Nein, der Vertrag verlängert sich monatlich und ist gebührenfrei kündbar, das Miet-Kit muss bei Kündigung aber zurückgesendet werden.",
         "Kann ich Starlink 30 Tage testen? Ja. Bei Kündigung und unbeschädigter Rücksendung innerhalb von 30 Tagen erstattet Starlink die Zahlung.",
-        "Wann endet die Aktion? Der 50-%-Rabatt über sechs Monate endet direkt nach dem Cyber Monday (frühmorgens UTC beim Übergang in den Dezember; Japan und Südkorea haben eigene 50-%-Angebote auf Tarif und Hardware), während unser Empfehlungslink dauerhaft gültig bleibt, solange Starlinks Empfehlungsprogramm läuft."
+        "Wann endet das Angebot? Das Jahresendangebot gilt für Bestellungen bis zu dem Termin, der am Anfang dieses Ratgebers steht. In Japan und Südkorea gibt es eigene 50-%-Angebote. Unser Empfehlungslink bleibt dauerhaft gültig, solange Starlinks Empfehlungsprogramm läuft."
       ]
     }
   ],
   "cta": {
-    "text": "Kombinieren Sie die Aktion von Black Friday bis Cyber Monday in ausgewählten Gebieten Deutschlands mit der Empfehlungsgutschrift nach zwei pünktlich bezahlten Monatszyklen (45 € in Deutschland, maßgeblich ist der in Ihrer über den Link geöffneten Bestellung angezeigte Betrag). Die Adressprüfung ist kostenlos und ohne Karte möglich.",
+    "text": "Kombinieren Sie das Jahresendangebot in ausgewählten Gebieten Deutschlands mit der Empfehlungsgutschrift nach zwei pünktlich bezahlten Monatszyklen (45 € in Deutschland, maßgeblich ist der in Ihrer über den Link geöffneten Bestellung angezeigte Betrag). Die Adressprüfung ist kostenlos und ohne Karte möglich.",
     "label": "Adresse kostenlos über den offiziellen Empfehlungslink prüfen",
     "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
     "sponsored": true
   },
   "affiliate": "starlink",
-  "editorialNote": "Berliner Bestellpreise am 23. November 2026 gelesen und 6-Monats-Aktionsdauer am 28. November 2026 im offiziellen Regelwerk geprüft, jeweils ohne Kaufabschluss und ohne Öffnen des Empfehlungslinks. Die 2-Zyklen- und 12-Monats-Summen sind eigene Beispielrechnungen. Wir nehmen am Empfehlungsprogramm teil und erhalten möglicherweise eine Prämie, wenn Sie über unseren Link abonnieren und die Regeln erfüllen.",
+  "editorialNote": "Preise in der Berliner Bestellabfrage (Alexanderplatz) auf starlink.com gelesen, ohne Kaufabschluss und ohne Öffnen des Empfehlungslinks. Die 2-Zyklen- und 12-Monats-Summen sind eigene Beispielrechnungen. Wir nehmen am Empfehlungsprogramm teil und erhalten möglicherweise eine Prämie, wenn Sie über unseren Link abonnieren und die Regeln erfüllen.",
   "relatedArticles": [
     {
       "slug": "starlink-mini-x-test-zuhause-erste-eindruecke"

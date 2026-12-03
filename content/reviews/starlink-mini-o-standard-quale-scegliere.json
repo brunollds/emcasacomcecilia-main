@@ -26,7 +26,7 @@
   "metaDescription": "Starlink Mini o Standard 4 X: confronta Wi-Fi 5 e Wi-Fi 6, consumi 25-40 W vs 75-100 W su gruppo di continuità, noleggio 0 € e credito da 45 €.",
   "publishedAt": "24 novembre 2026",
   "publishedAtISO": "2026-11-24",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -38,7 +38,7 @@
     {
       "heading": "Risposta rapida",
       "paragraphs": [
-        "[Starlink](/it/coupons/starlink) Mini (Mini X) è la scelta migliore per installazioni semplici, bassi consumi su gruppo di continuità o batteria e spazi ridotti. Lo Standard (Standard 4 X, che Starlink chiama anche V4, con Router 3) vince per portata Wi-Fi 6 e porte cablate interne. Entrambi danno diritto al credito invito ufficiale su starlink.com; vedi sotto quale piano assegna ciascun kit."
+        "[Starlink](/it/coupons/starlink) Mini (Mini X) è la scelta migliore per installazioni semplici, bassi consumi su gruppo di continuità o batteria e spazi ridotti. Lo Standard (Standard 4 X, che Starlink chiama anche V4, con Router 3) vince per portata Wi-Fi 6 e porte cablate interne. Entrambi danno diritto al credito di invito di 45 € in fattura su starlink.com, dopo due cicli mensili pagati (da confermare nell'ordine); vedi sotto quale piano assegna ciascun kit."
       ],
       "links": [
         {
@@ -52,42 +52,42 @@
       "heading": "Dove compare ciascun kit nell'ordine in Italia",
       "paragraphs": [
         "Nella pagina d'ordine residenziale in Italia il kit non viene selezionato a parte: cambia automaticamente in base alla fascia di velocità scelta.",
-        "Nella verifica per Milano, tutti e tre i piani usano hardware a noleggio a 0 € (0 € iniziali e 0 € al mese, spedizione 19 € oggi, «Nessun contratto, prova di 30 giorni», da restituire in caso di disdetta). Scegliendo il piano da 100 Mbps (17,50 €/mese per 3 mesi fino a fine novembre, poi 35 €; installazione professionale opzionale 172 €) l'ordine abbina il kit Mini X.",
-        "Passando a 200 Mbps (22,50 €/mese per 3 mesi, poi 45 €; installazione opzionale 172 €) o al piano Max (32,50 €/mese per 3 mesi, poi 65 €; installazione professionale gratuita a 0 €), il kit incluso diventa automaticamente lo Standard 4."
+        "Nella verifica per Milano, tutti e tre i piani usano hardware a noleggio a 0 € (0 € iniziali e 0 € al mese, spedizione 19 € oggi, «Nessun contratto, prova di 30 giorni», da restituire in caso di disdetta). Scegliendo il piano da 100 Mbps (35 €/mese; installazione professionale opzionale 172 €) l'ordine abbina il kit Mini X.",
+        "Passando a 200 Mbps (45 €/mese; installazione opzionale 172 €) o al piano Max (65 €/mese; installazione professionale gratuita a 0 €), il kit incluso diventa automaticamente lo Standard 4. Nelle campagne per i nuovi clienti, alcuni indirizzi hanno uno sconto sulle prime mensilità: consulta la [guida all'offerta attuale](/it/reviews/starlink-black-friday-offerta)."
       ],
       "comparisonTable": {
-        "caption": "Pagine d'ordine pubbliche consultate il 23/11/2026 per Milano. Prezzi e kit possono variare in base all'indirizzo.",
+        "caption": "Pagine d'ordine pubbliche per Milano, con il canone mensile senza promozione. Prezzi e kit possono variare in base all'indirizzo.",
         "headers": [
           "Piano residenziale (Milano)",
           "Kit incluso nell'ordine",
           "Formula hardware e vincolo",
-          "Canone mensile (primi 3 mesi / poi)"
+          "Canone mensile senza promozione"
         ],
         "rows": [
           [
             "100 Mbps",
             "Mini X (installazione 172 € facoltativa)",
             "Noleggio 0 €, nessun contratto (da restituire se disdici)",
-            "17,50 € / poi 35 €"
+            "35 €"
           ],
           [
             "200 Mbps",
             "Standard 4 (installazione 172 € facoltativa)",
             "Noleggio 0 €, nessun contratto (da restituire se disdici)",
-            "22,50 € / poi 45 €"
+            "45 €"
           ],
           [
             "Max",
             "Standard 4 (installazione inclusa 0 €)",
             "Noleggio 0 €, nessun contratto (da restituire se disdici)",
-            "32,50 € / poi 65 €"
+            "65 €"
           ]
         ]
       },
       "image": {
         "src": "/images/reviews/starlink/starlink-it-planos-milao.webp",
         "alt": "Pagina dei piani Starlink a Milano con il piano 100 Mbps a 17,50 € al mese e il kit Mini X a noleggio a 0 €",
-        "caption": "Schermata di Milano: il piano 100 Mbps include il Mini X a noleggio 0 € senza vincoli contrattuali.",
+        "caption": "Schermata di una promozione precedente a Milano: il piano 100 Mbps include il Mini X a noleggio 0 € senza vincoli contrattuali.",
         "objectFit": "contain",
         "aspectRatio": 0.6065
       }
@@ -196,8 +196,8 @@
                 "value": "0 € (da restituire in caso di disdetta)"
               },
               {
-                "label": "Canone mensile (Milano, primi 3 mesi / poi)",
-                "value": "17,50 €/mese, poi 35 €/mese"
+                "label": "Canone mensile (Milano)",
+                "value": "35 €/mese"
               },
               {
                 "label": "Credito invito tramite link",
@@ -217,8 +217,8 @@
                 "value": "0 € (da restituire in caso di disdetta)"
               },
               {
-                "label": "Canone (200 Mbps / Max, primi 3 mesi)",
-                "value": "22,50 € o 32,50 €/mese (poi 45 / 65 €)"
+                "label": "Canone mensile (200 Mbps / Max)",
+                "value": "45 € o 65 €/mese"
               },
               {
                 "label": "Credito invito tramite link",

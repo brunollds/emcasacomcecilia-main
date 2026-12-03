@@ -27,7 +27,7 @@
   "metaDescription": "Starlink in Italia: nessun contratto, kit a noleggio a 0 € da restituire e 30 giorni per il rimborso. Scopri come annullare l'abbonamento dall'account.",
   "publishedAt": "20 novembre 2026",
   "publishedAtISO": "2026-11-20",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -39,8 +39,8 @@
     {
       "heading": "Risposta rapida",
       "paragraphs": [
-        "L'ordine consultato a Milano riportava «Nessun contratto, prova di 30 giorni». Il kit è a noleggio, con 0 € iniziali e 0 € al mese, e va restituito se annulli il servizio. L'ordine descrive il rimborso del kit e del primo mese se annulli e restituisci l'attrezzatura senza danni entro 30 giorni. Gli sconti del 50 % sui primi 3 mesi valgono fino a fine novembre, e dopo i 3 mesi si paga il prezzo pieno.",
-        "Se sei un nuovo cliente in Italia, puoi ricevere 45 € di credito in fattura. Apri il nostro link di invito prima di ordinare, controlla l’importo indicato e mantieni l’abbonamento idoneo attivo e in regola per due cicli completi di fatturazione."
+        "L'ordine consultato a Milano riportava «Nessun contratto, prova di 30 giorni». Il kit è a noleggio, con 0 € iniziali e 0 € al mese, e va restituito se annulli il servizio. L'ordine descrive il rimborso del kit e del primo mese se annulli e restituisci l'attrezzatura senza danni entro 30 giorni.",
+        "Se sei un nuovo cliente in Italia, puoi ricevere 45 € di credito in fattura. Apri il nostro link di invito prima di ordinare, controlla l’importo indicato nell'ordine e mantieni l’abbonamento idoneo attivo e in regola per due cicli mensili completi pagati."
       ],
       "links": [
         {
@@ -53,21 +53,21 @@
     {
       "heading": "Milano: tre piani, un solo modello di noleggio",
       "paragraphs": [
-        "Nella pagina d'ordine letta il 23 novembre 2026 per un indirizzo di Piazza del Duomo, a Milano, tutti e tre i piani residenziali usano l'hardware a noleggio, a 0 € al mese. Il piano da 100 Mbps costava 17,50 € al mese per 3 mesi (35 € dopo) con il Mini X; quello da 200 Mbps, 22,50 € (45 € dopo) con uno Standard 4; il Max, 32,50 € (65 € dopo), anche con uno Standard 4.",
-        "Il riepilogo dell'ordine mostrava 35 € al mese meno 17,50 € di sconto sul servizio per 3 mesi, il kit a noleggio Mini X a 0 € e 19 € da pagare oggi per la spedizione. L'installazione professionale è facoltativa: 172 € sul 100 e sul 200 Mbps, 0 € sul Max. La pagina mostra anche «Nessun contratto»; non abbiamo trovato né una durata minima né una penale."
+        "Nella pagina d'ordine per un indirizzo di Piazza del Duomo, a Milano, tutti e tre i piani residenziali usano l'hardware a noleggio, a 0 € al mese. Il piano da 100 Mbps costa 35 € al mese con il Mini X; quello da 200 Mbps, 45 € con uno Standard 4; il Max, 65 €, anche con uno Standard 4.",
+        "Il riepilogo dell'ordine mostra il canone mensile del piano, il kit a noleggio Mini X a 0 € e 19 € da pagare oggi per la spedizione. L'installazione professionale è facoltativa: 172 € sul 100 e sul 200 Mbps, 0 € sul Max. La pagina mostra anche «Nessun contratto»; non abbiamo trovato né una durata minima né una penale."
       ],
       "images": [
         {
           "src": "/images/reviews/starlink/starlink-it-planos-milao.webp",
           "alt": "Pagina dei piani Starlink a Milano con Nessun contratto, prova di 30 giorni, il 100 Mbps a 17,50 € al mese e il kit a noleggio a 0 €",
-          "caption": "Milano, consultato il 23/11/2026: 100 Mbps a 17,50 € al mese e kit a noleggio a 0 €.",
+          "caption": "Schermata di una promozione precedente a Milano: «Nessun contratto, prova di 30 giorni» e kit a noleggio a 0 €.",
           "objectFit": "portrait",
           "aspectRatio": 0.6065
         },
         {
           "src": "/images/reviews/starlink/starlink-it-riepilogo-milao.webp",
           "alt": "Riepilogo dell'ordine Starlink a Milano con 35 € meno 17,50 € per 3 mesi, il Mini X a noleggio a 0 € e 19 € da pagare oggi",
-          "caption": "Riepilogo a Milano, consultato il 23/11/2026: 35 € meno 17,50 € per 3 mesi, Mini X a 0 € e 19 € oggi.",
+          "caption": "Riepilogo di una promozione precedente a Milano: Mini X a 0 € e 19 € oggi.",
           "objectFit": "portrait",
           "aspectRatio": 0.6709
         }
@@ -76,36 +76,36 @@
     {
       "heading": "I tre piani di Milano in una tabella",
       "paragraphs": [
-        "La tabella riprende ciò che mostrava l'ordine per questo indirizzo. Il tuo indirizzo può mostrare altro."
+        "La tabella riprende ciò che mostra l'ordine per questo indirizzo, con il canone mensile senza promozione. Il tuo indirizzo può mostrare altro. Nelle campagne per i nuovi clienti, alcuni indirizzi hanno uno sconto sulle prime mensilità: consulta la [guida all'offerta attuale](/it/reviews/starlink-black-friday-offerta)."
       ],
       "comparisonTable": {
-        "caption": "Valori letti nell'ordine; lo sconto del 50 % sui primi 3 mesi valeva fino a fine novembre.",
+        "caption": "Valori letti nell'ordine, con il canone mensile senza promozione.",
         "headers": [
           "Piano",
-          "Primi 3 mesi",
-          "Poi",
+          "Canone mensile senza promozione",
+          "Da pagare oggi",
           "Kit a noleggio",
           "Installazione"
         ],
         "rows": [
           [
             "100 Mbps",
-            "17,50 €",
             "35 €",
+            "19 € (spedizione)",
             "Mini X a 0 €",
             "172 €, facoltativa"
           ],
           [
             "200 Mbps",
-            "22,50 €",
             "45 €",
+            "19 € (spedizione)",
             "Standard 4 a 0 €",
             "172 €, facoltativa"
           ],
           [
             "Max",
-            "32,50 €",
             "65 €",
+            "19 € (spedizione)",
             "Standard 4 a 0 €",
             "0 €"
           ]
@@ -163,13 +163,13 @@
     {
       "heading": "Prezzo promozionale e cambio di piano",
       "paragraphs": [
-        "Gli sconti letti erano del 50 % sul servizio per 3 mesi, fino a fine novembre. Cosa succede al prezzo promozionale se cambi piano, annulli o vieni sospeso è scritto nelle condizioni del tuo ordine, e le pagine pubbliche italiane non lo spiegano: leggile prima di cambiare piano, o chiedilo a Starlink."
+        "Quando un indirizzo ha uno sconto promozionale, passare a un piano non residenziale, mettere in pausa o annullare fa perdere lo sconto, e dopo vale il prezzo normale. Il prezzo standard non ha una durata fissa e può cambiare con preavviso. I dettagli sono nelle condizioni del tuo ordine: leggile prima di cambiare piano, o chiedi a Starlink."
       ]
     },
     {
       "heading": "Prima di pagare: controlla il tuo ordine",
       "paragraphs": [
-        "L'invito conta solo se l'ordine parte da un link di invito, aperto prima del pagamento e su starlink.com. Dopo il pagamento, o su un marketplace, non si può aggiungere. Aprire il link non ti impegna a niente: il tuo indirizzo mostra quale modello vale per te, e i 30 giorni coprono la prova. Il credito arriva in fattura dopo due mesi di abbonamento e non abbassa il prezzo del kit."
+        "L'invito conta solo se l'ordine parte da un link di invito, aperto prima del pagamento e su starlink.com. Dopo il pagamento, o su un marketplace, non si può aggiungere. Aprire il link non ti impegna a niente: il tuo indirizzo mostra quale modello vale per te, e i 30 giorni coprono la prova. Il credito arriva in fattura dopo due cicli mensili completi pagati, da confermare nell'ordine, e non abbassa il prezzo del kit."
       ],
       "checklist": {
         "title": "Prima di pagare",
@@ -191,11 +191,11 @@
     {
       "heading": "Domande frequenti",
       "bullets": [
-        "Starlink ha un codice sconto? No. Starlink non ha un coupon: con il link di invito di Cecília, chi si abbona riceve 45 € in Italia dopo due mesi di abbonamento, come credito in fattura, e chi ha invitato riceve lo stesso importo.",
+        "Starlink ha un codice sconto? No. Starlink non ha un coupon: con il link di invito di Cecília, chi si abbona riceve 45 € in Italia, come credito in fattura, dopo due cicli mensili pagati, e chi ha invitato riceve lo stesso importo.",
         "Starlink ha un contratto? Nell'ordine italiano che abbiamo letto compariva «Nessun contratto», con il kit a noleggio e una prova di 30 giorni. In altri paesi un kit con sconto può richiedere 12 mesi. Controlla il riepilogo del tuo ordine.",
         "Si può annullare Starlink in qualsiasi momento? La richiesta si fa dall'account. Il servizio resta attivo fino alla fine del periodo pagato.",
         "Devo restituire il kit? Il kit è a noleggio e, se annulli il servizio, va restituito.",
-        "Cosa succede dopo i primi 3 mesi di sconto? Il prezzo mensile sale a quello pieno: 35 € sul piano da 100 Mbps, 45 € sul 200 Mbps e 65 € sul Max.",
+        "Quanto costa il piano Starlink al mese a Milano? Senza promozione, 35 € sul piano da 100 Mbps, 45 € sul 200 Mbps e 65 € sul Max.",
         "Si può restituire Starlink entro 30 giorni? Sì, secondo l'ordine: se annulli e restituisci il kit senza danni entro 30 giorni, il kit e il primo mese vengono rimborsati.",
         "Cosa succede dopo l'annullamento? Il servizio resta attivo fino alla data già pagata. Se cambi idea prima, cerca «Riprendi» nella pagina iniziale."
       ]

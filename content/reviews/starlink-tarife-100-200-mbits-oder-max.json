@@ -23,11 +23,11 @@
       "initials": "BL"
     }
   ],
-  "description": "Starlink 100 Mbit/s, 200 Mbit/s und Max in Deutschland im Vergleich: 3-Monats-Rabatt, Mini X oder Standard 4, Gratis-Montage und Tarifwechsel.",
-  "metaDescription": "Starlink Tarife 100 Mbit/s, 200 Mbit/s oder Max in Deutschland: Preise nach 3 Monaten, Mietkit-Unterschiede, Kündigung und Tempo.",
+  "description": "Starlink 100 Mbit/s, 200 Mbit/s und Max in Deutschland im Vergleich: Monatspreise, Mini X oder Standard 4, Gratis-Montage und Tarifwechsel.",
+  "metaDescription": "Starlink Tarife 100 Mbit/s, 200 Mbit/s oder Max in Deutschland: Monatspreise, Mietkit-Unterschiede, Kündigung und Tempo.",
   "publishedAt": "24. November 2026",
   "publishedAtISO": "2026-11-24",
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/starlink/planos-starlink-100-200-mbps-ou-max-hero-de-v2.webp",
@@ -38,7 +38,7 @@
     {
       "heading": "Kurze Antwort",
       "paragraphs": [
-        "[Starlink](/de/coupons/starlink) staffelt seine Heimtarife in 100 Mbit/s, 200 Mbit/s und Max, doch die Wahl beeinflusst weit mehr als das Tempolimit. Je nach Stufe ändern sich die gelieferte Antenne, die kostenlose Profi-Montage und die Regeln für spätere Tarifwechsel. Prüfen Sie Ihre Adresse über unseren offiziellen Link, um lokale Konditionen zu sehen und nach zwei bezahlten Monaten Rechnungsguthaben zu erhalten."
+        "[Starlink](/de/coupons/starlink) staffelt seine Heimtarife in 100 Mbit/s, 200 Mbit/s und Max, doch die Wahl beeinflusst weit mehr als das Tempolimit. Je nach Stufe ändern sich die gelieferte Antenne, die kostenlose Profi-Montage und die Regeln für spätere Tarifwechsel. Prüfen Sie Ihre Adresse über unseren offiziellen Link: Nach zwei bezahlten Abrechnungszyklen erhalten Sie 45 € Rechnungsguthaben, den Betrag bestätigt Ihre Bestellung."
       ],
       "links": [
         {
@@ -51,33 +51,33 @@
     {
       "heading": "Preise in Deutschland und wie die 45-Euro-Gutschrift funktioniert",
       "paragraphs": [
-        "Für eine Berliner Testadresse zeigen auf starlink.com alle drei Privathaushaltstarife einen 50-Prozent-Rabatt für die ersten drei Monate: 100 Mbit/s für 17,50 €/Monat (danach 35 €/Monat), 200 Mbit/s für 27,50 €/Monat (danach 55 €/Monat) und Max für 37,50 €/Monat (danach 75 €/Monat), jeweils zuzüglich 19 € Versand.",
+        "Für eine Berliner Testadresse (Alexanderplatz) zeigen auf starlink.com die drei Privathaushaltstarife diese Monatspreise ohne Aktion: 100 Mbit/s für 35 €, 200 Mbit/s für 55 € und Max für 75 €, jeweils zuzüglich 19 € Versand. In Aktionen für Neukunden gibt es an manchen Adressen Rabatt auf die ersten Monatsraten, das aktuelle Angebot steht im [Ratgeber zum aktuellen Angebot](/de/reviews/starlink-black-friday-angebot).",
         "Alle drei Stufen kommen in Deutschland mit einem Mietkit zu 0 € und sind monatlich ohne Strafgebühr kündbar (Kündigung ist gebührenfrei, Rückgabe der Miethardware erforderlich). Wer als Neukunde über den offiziellen Empfehlungslink bestellt, erhält nach zwei vollständig bezahlten Abrechnungszyklen 45 € als Rechnungsgutschrift, ohne dass sich der Bestellpreis am ersten Tag verringert."
       ],
       "comparisonTable": {
-        "caption": "Abgerufene Preise für eine Berliner Testadresse im offiziellen Bestellvorgang am 23.11.2026. Das Empfehlungsguthaben wird nach zwei bezahlten Monatszyklen auf der Rechnung gutgeschrieben.",
+        "caption": "Preise für eine Berliner Testadresse im offiziellen Bestellvorgang, ohne Aktion. Das Empfehlungsguthaben wird nach zwei bezahlten Monatszyklen auf der Rechnung gutgeschrieben.",
         "headers": [
           "Tarif in Deutschland",
-          "3 Monate Aktionspreis (danach)",
+          "Monatspreis ohne Aktion",
           "Miet-Hardware im Paket",
           "Montage und Rechnungsguthaben"
         ],
         "rows": [
           [
             "Privathaushalte 100 Mbit/s",
-            "17,50 €/Monat (dann 35 €)",
+            "35 €/Monat",
             "Mini X als Mietkit für 0 €",
             "Profi-Montage 172 € optional; 45 € Guthaben"
           ],
           [
             "Privathaushalte 200 Mbit/s",
-            "27,50 €/Monat (dann 55 €)",
+            "55 €/Monat",
             "Standard 4 als Mietkit für 0 €",
             "Profi-Montage 172 € optional; 45 € Guthaben"
           ],
           [
             "Privathaushalte Max",
-            "37,50 €/Monat (dann 75 €)",
+            "75 €/Monat",
             "Standard 4 als Mietkit für 0 €",
             "Profi-Montage 172 € inklusive; 45 € Guthaben"
           ]
@@ -94,8 +94,8 @@
                 "value": "0,00 € + 19,00 €"
               },
               {
-                "label": "Erster Aktionsmonat (danach 55 €/Monat)",
-                "value": "27,50 €/Monat (ab Aktivierung oder 7 Tage nach Lieferung)"
+                "label": "Erste Monatsgebühr",
+                "value": "55 €/Monat (ab Aktivierung oder 7 Tage nach Lieferung)"
               },
               {
                 "label": "Rechnungsgutschrift nach 2 bezahlten Zyklen",
@@ -115,8 +115,8 @@
                 "value": "0,00 € + 0,00 € + 19,00 €"
               },
               {
-                "label": "Erster Aktionsmonat (danach 75 €/Monat)",
-                "value": "37,50 €/Monat (ab Aktivierung oder 7 Tage nach Lieferung)"
+                "label": "Erste Monatsgebühr",
+                "value": "75 €/Monat (ab Aktivierung oder 7 Tage nach Lieferung)"
               },
               {
                 "label": "Rechnungsgutschrift nach 2 bezahlten Zyklen",
@@ -126,7 +126,7 @@
             ],
             "totalLabel": "Zahlung am Bestelltag (nur Versand)",
             "totalValue": "19 €",
-            "note": "Spart 172 € Profi-Montage. Die Monatsgebühr startet bei Aktivierung oder 7 Tage nach Lieferung; ab Monat 4 regulär 75 €/Monat."
+            "note": "Spart 172 € Profi-Montage. Die Monatsgebühr von 75 € startet bei Aktivierung oder 7 Tage nach Lieferung."
           },
           {
             "label": "200 Mbit/s ohne Empfehlungslink",
@@ -136,8 +136,8 @@
                 "value": "0,00 € + 19,00 €"
               },
               {
-                "label": "Erster Aktionsmonat (danach 55 €/Monat)",
-                "value": "27,50 €/Monat (ab Aktivierung oder 7 Tage nach Lieferung)"
+                "label": "Erste Monatsgebühr",
+                "value": "55 €/Monat (ab Aktivierung oder 7 Tage nach Lieferung)"
               },
               {
                 "label": "Empfehlungsguthaben auf der Rechnung",
@@ -156,7 +156,7 @@
       "image": {
         "src": "/images/reviews/starlink/starlink-de-planos-berlim.webp",
         "alt": "Starlink-Bestellseite für Berlin mit den Tarifen 100 Mbit/s, 200 Mbit/s und Max sowie Mietkit-Angaben",
-        "caption": "Deutsche Bestellansicht: Alle Tarife starten 3 Monate zum halben Preis, ab 200 Mbit/s wechselt das Mietkit auf Standard 4.",
+        "caption": "Aufnahme aus einer früheren Aktion: Deutsche Bestellansicht mit den drei Tarifen zum halben Preis; ab 200 Mbit/s wechselt das Mietkit auf Standard 4.",
         "objectFit": "contain",
         "aspectRatio": 0.5909
       }
@@ -164,7 +164,7 @@
     {
       "heading": "Was sich außer Mbit/s ändert: Antenne, Mietkit und Gratis-Montage",
       "paragraphs": [
-        "Wer nur auf die Monatsrate nach drei Monaten blickt, übersieht die gekoppelten Hardware- und Servicevorteile. In Deutschland liefert der Tarif 100 Mbit/s das Mietkit Mini X zu 0 €, während 200 Mbit/s und Max auf die größere Standard 4 zu 0 € wechseln. Die Selbstmontage bleibt immer kostenfrei; wer hingegen einen Techniker wünscht, zahlt bei 100 und 200 Mbit/s pauschal 172 €, während Max diese Profi-Installation ohne Aufpreis einschließt.",
+        "Wer nur auf die Monatsrate blickt, übersieht die gekoppelten Hardware- und Servicevorteile. In Deutschland liefert der Tarif 100 Mbit/s das Mietkit Mini X zu 0 €, während 200 Mbit/s und Max auf die größere Standard 4 zu 0 € wechseln. Die Selbstmontage bleibt immer kostenfrei; wer hingegen einen Techniker wünscht, zahlt bei 100 und 200 Mbit/s pauschal 172 €, während Max diese Profi-Installation ohne Aufpreis einschließt.",
         "Gleichzeitig lohnt der Blick ins Kleingedruckte der deutschen Bestellseite: Da die Hardware gemietet ist, bleibt sie Eigentum von Starlink und muss bei einer Vertragsbeendigung zurückgeschickt werden. Zudem weist der deutsche Checkout ausdrücklich darauf hin, dass die Kündigung gebührenfrei bleibt, im Gegensatz zu subventionierten 12-Monats-Kaufmodellen in Regionen wie Brasilien oder Mexiko.",
         "Wenn Sie die genauen Rückgaberegeln, Kündigungsfristen und internationalen Vertragsunterschiede nachlesen möchten, finden Sie alle Details in unserem [Ratgeber zu Starlink-Vertrag und Kündigung](/de/reviews/starlink-vertrag-kuendigen)."
       ],
@@ -224,12 +224,12 @@
       "heading": "Tarifwechsel-Regeln und 30-Tage-Rückgabefrist",
       "paragraphs": [
         "Alle Abrechnungszyklen bei Starlink enden exakt um 00:00 UTC (01:00 Uhr MEZ in Deutschland). Sofern ein Tarifwechsel im Konto vorgesehen ist, schaltet die Option JETZT ein Upgrade sofort gegen anteilige Nachberechnung frei, während ein sofortiges Downgrade das Tempo umgehend drosselt, ohne bereits bezahlte Resttage zu erstatten; die Option DATUM verschiebt den Wechsel sauber auf den nächsten Abrechnungsstichtag.",
-        "Für deutsche Kunden gibt es dabei zwei zentrale Stolpersteine: Erstens erlauben Privattarife mit gemieteter Hardware ausdrücklich keinen eigenständigen Tarifwechsel im Kundenportal. Zweitens kann ein Wechsel außerhalb bestimmter Aktionsregeln laufende Rabatte beenden. Dennoch testen Sie risikoarm, denn Sie können den Dienst innerhalb von 30 Tagen ab dem Zahlungsfälligkeitsdatum kündigen und das unbeschädigte Kit gegen Erstattung von Hardware und erstem Monat zurücksenden; weitere Infos finden Sie auch auf unserer [Starlink-Gutschein- und Empfehlungsseite](/de/coupons/starlink)."
+        "Für deutsche Kunden gibt es dabei zwei zentrale Stolpersteine: Erstens erlauben Privattarife mit gemieteter Hardware ausdrücklich keinen eigenständigen Tarifwechsel im Kundenportal. Zweitens wirkt ein Downgrade mit der Option JETZT sofort, ohne dass bezahlte Resttage erstattet werden. Dennoch testen Sie risikoarm, denn Sie können den Dienst innerhalb von 30 Tagen ab dem Zahlungsfälligkeitsdatum kündigen und das unbeschädigte Kit gegen Erstattung von Hardware und erstem Monat zurücksenden; weitere Infos finden Sie auch auf unserer [Starlink-Gutschein- und Empfehlungsseite](/de/coupons/starlink)."
       ],
       "checklist": {
         "title": "Checkliste vor dem Bestellabschluss",
         "items": [
-          "Prüfen Sie in der Zusammenfassung, ob für Sie 35 €, 55 € oder 75 € ab Monat 4 gilt.",
+          "Prüfen Sie in der Zusammenfassung, ob für Sie 35 €, 55 € oder 75 € im Monat gilt.",
           "Kontrollieren Sie, ob Ihr Wunschtarif das Mini-X-Kit oder Standard 4 zu 0 € Miete liefert.",
           "Kalkulieren Sie ein, dass Mietkit-Tarife keinen Self-Service-Tarifwechsel im Portal erlauben.",
           "Prüfen Sie vorab per App den freien Himmel am geplanten Dach- oder Gartenstandort.",
@@ -247,16 +247,16 @@
     {
       "heading": "Fazit: Welcher Starlink-Tarif passt am besten",
       "paragraphs": [
-        "Für die meisten Haushalte in Deutschland ist Privathaushalte 100 Mbit/s mit dauerhaft 35 € nach den drei Rabattmonaten preislich sehr stark, solange Sie das Mini-X-Kit selbst aufstellen und keine hohen Parallel-Downloads fahren. Wer Wert auf die größere Standard-4-Antenne und reichlich Reserve für Homeoffice und mehrere Streams legt, findet bei 200 Mbit/s für 55 € ab Monat 4 die rundere Allround-Wahl.",
+        "Für die meisten Haushalte in Deutschland ist Privathaushalte 100 Mbit/s mit 35 € im Monat preislich sehr stark, solange Sie das Mini-X-Kit selbst aufstellen und keine hohen Parallel-Downloads fahren. Wer Wert auf die größere Standard-4-Antenne und reichlich Reserve für Homeoffice und mehrere Streams legt, findet bei 200 Mbit/s für 55 € im Monat die rundere Allround-Wahl.",
         "Der Tarif Max rechnet sich bei 75 € regulär vor allem dann, wenn Sie ohnehin eine professionelle Dachmontage für 172 € beauftragen wollten und so die Installationskosten direkt durch den Tarif einsparen."
       ],
-      "emphasis": "Entscheiden Sie in Deutschland nicht nur nach den ersten drei Aktionsmonaten: Rechnen Sie mit dem regulären Preis ab Monat 4, wählen Sie zwischen Mini X und Standard 4 und beachten Sie die Tarifwechsel-Sperre beim Mietkit."
+      "emphasis": "Entscheiden Sie in Deutschland nicht nur nach dem Tempo: Rechnen Sie mit dem Monatspreis Ihrer Adresse, wählen Sie zwischen Mini X und Standard 4 und beachten Sie die Tarifwechsel-Sperre beim Mietkit."
     },
     {
       "heading": "Häufige Fragen",
       "bullets": [
         "Kann ich beim deutschen Mietkit-Tarif später einfach selbst zwischen 100, 200 und Max wechseln? Nein per Self-Service: Starlink schließt bei Privattarifen mit Mietkit den eigenständigen Tarifwechsel über das Kontoportal aus.",
-        "Wie hoch ist der Preis nach den ersten drei Rabattmonaten in Deutschland? In der Berliner Testabfrage steigt 100 Mbit/s nach drei Monaten von 17,50 € auf 35 €, 200 Mbit/s von 27,50 € auf 55 € und Max von 37,50 € auf 75 €.",
+        "Wie hoch ist der Monatspreis in Deutschland? In der Berliner Testabfrage kostet 100 Mbit/s 35 €, 200 Mbit/s 55 € und Max 75 € im Monat, ohne Aktion.",
         "Wird die 45-Euro-Empfehlung direkt vom ersten Zahlbetrag abgezogen? Nein. Die 45 € erscheinen als Rechnungsgutschrift auf Ihrem Konto, nachdem zwei vollständige Monatszyklen bezahlt wurden.",
         "Gibt es bei einer Kündigung in Deutschland eine Strafgebühr? Nein, die deutsche Bestellseite bestätigt gebührenfreie monatliche Kündigung, allerdings müssen Sie die gemietete Hardware zurücksenden.",
         "Wie funktioniert die 30-Tage-Testphase genau? Sie können innerhalb von 30 Tagen ab dem Zahlungsfälligkeitsdatum kündigen und das unbeschädigte Kit zurückschicken, um Ausrüstung und den ersten Monat erstattet zu bekommen."
@@ -264,7 +264,7 @@
     }
   ],
   "cta": {
-    "text": "Geben Sie Ihre Straße direkt auf starlink.com ein, prüfen Sie Mietkit, 3-Monats-Rabatt sowie Folgepreis und sichern Sie sich 45 € Rechnungsguthaben nach zwei bezahlten Zyklen.",
+    "text": "Geben Sie Ihre Straße direkt auf starlink.com ein, prüfen Sie Mietkit und Monatspreis und sichern Sie sich 45 € Rechnungsguthaben nach zwei bezahlten Zyklen.",
     "label": "Tarife mit 45 € Rechnungsgutschrift nach 2 Zyklen prüfen",
     "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
     "sponsored": true

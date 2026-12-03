@@ -27,7 +27,7 @@
   "metaDescription": "Starlink sur Trustpilot : note de 1,6 pour 879 avis sur un profil non revendiqué. Ce que disent les avis récents à une et à cinq étoiles.",
   "publishedAt": "20 novembre 2026",
   "publishedAtISO": "2026-11-20",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -53,7 +53,7 @@
     {
       "heading": "La note et la répartition des étoiles",
       "paragraphs": [
-        "Nous avons lu le profil public de Starlink Development le 23 novembre 2026."
+        "Nous avons lu le profil public de Starlink Development."
       ],
       "comparisonTable": {
         "headers": [
@@ -102,7 +102,7 @@
             "0 % (aucune sur 464)"
           ]
         ],
-        "caption": "Trustpilot, profil starlink.com, lu le 23 novembre 2026."
+        "caption": "Trustpilot, profil starlink.com, au moment de notre lecture."
       },
       "metrics": {
         "items": [
@@ -189,7 +189,7 @@
         {
           "src": "/images/reviews/starlink/starlink-fr-planos-paris.webp",
           "alt": "Écran des offres Starlink pour Paris : 100 Mbit/s à 24,50 € par mois, avec le matériel en location à 0 €",
-          "caption": "Paris, offre 100 Mbit/s : mensualité, matériel en location à 0 € et l’indication de rendre le matériel loué. Le genre d’écran à conserver. Consultation du 23 novembre 2026.",
+          "caption": "Capture d’une promotion antérieure à Paris : mensualité, matériel en location à 0 € et l’indication de rendre le matériel loué. Le genre d’écran à conserver.",
           "objectFit": "portrait",
           "aspectRatio": 0.5909
         },
@@ -228,7 +228,7 @@
       "paragraphs": [
         "Avant de souscrire, vérifiez le site et les conditions. Pour reconnaître le site officiel et les profils qui reprennent le nom, voir [Starlink est-il fiable ?](/fr/reviews/starlink-est-il-fiable).",
         "Ouvrir la commande ne vous engage à rien : offre, prix, disponibilité et conditions du contrat n’apparaissent qu’après la saisie de votre adresse. La politique des 30 jours de Starlink prévoit un remboursement si vous résiliez et renvoyez le kit sans dommage dans ce délai, selon votre commande ; pour un kit subventionné avec engagement, vérifiez s’il y a des frais après les 30 jours.",
-        "La page du [parrainage Starlink](/fr/coupons/starlink) donne le lien et les règles du programme. Un parrainage n’est pas un coupon : la récompense arrive en crédit sur la facture après deux mois d’abonnement, et les offres Prioritaire, Enterprise et Commerciale n’y ouvrent pas droit."
+        "La page du [parrainage Starlink](/fr/coupons/starlink) donne le lien et les règles du programme. Un parrainage n’est pas un coupon : la récompense arrive en crédit sur la facture après deux cycles mensuels payés, et les offres Prioritaire, Enterprise et Commerciale n’y ouvrent pas droit."
       ],
       "emphasis": "D’après les chiffres du tableau, pour qui n’a pas de bonne solution internet à son adresse, s’abonner est raisonnable une fois l’offre, le kit, les taxes et le contrat vérifiés sur starlink.com pour cette adresse, car le 1,6 reflète des plaintes de support, de facturation et de prix plus que de qualité du signal.",
       "links": [
@@ -242,7 +242,7 @@
     {
       "heading": "Questions fréquentes",
       "bullets": [
-        "Starlink propose-t-il un code de réduction ? Non. Starlink n’a pas de coupon : avec le lien de parrainage de Cecília, le nouvel abonné reçoit 45 € en France après deux mois d’abonnement, en crédit sur la facture, et la personne qui l’a parrainé reçoit le même montant.",
+        "Starlink propose-t-il un code de réduction ? Non. Starlink n’a pas de coupon : avec le lien de parrainage de Cecília, le nouvel abonné reçoit 45 € en France après deux cycles mensuels payés, en crédit sur la facture, et la personne qui l’a parrainé reçoit le même montant.",
         "Quelle est la note de Starlink sur Trustpilot ? Le profil de starlink.com affiche un TrustScore de 1,6 pour 879 avis, dont 71 % à une étoile.",
         "Pourquoi la note est-elle si basse ? Le profil n’est pas revendiqué : pas d’offre payante, pas d’invitations à laisser un avis, pas de réponses de l’entreprise, il réunit donc surtout des personnes qui ont eu un problème. Dans notre lecture des 40 avis à une étoile les plus récents, le support, les coupures, les hausses de prix et la facturation dominaient les plaintes.",
         "Quel profil Starlink consulter ? Cherchez le profil dont le domaine est starlink.com. D’autres reprennent le nom avec des domaines différents.",

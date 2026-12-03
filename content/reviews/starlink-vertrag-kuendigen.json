@@ -27,7 +27,7 @@
   "metaDescription": "Starlink kündigen in Deutschland: Vertrag von Monat zu Monat, gebührenfrei kündbar, Kit zur Miete geht zurück. 30 Tage und Schritte im Konto.",
   "publishedAt": "20. November 2026",
   "publishedAtISO": "2026-11-20",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -40,7 +40,7 @@
       "heading": "Schnelle Antwort",
       "paragraphs": [
         "Die Bestellübersicht für Berlin nennt es ausdrücklich: Der Vertrag wird automatisch von Monat zu Monat auf unbestimmte Zeit verlängert, bis er gekündigt wird, und die Kündigung ist gebührenfrei. Das Kit ist gemietet, mit 0 € Vorauszahlung und 0 € im Monat, und geht bei Kündigung an [Starlink](/de/coupons/starlink) zurück. Wer kündigt und das Kit innerhalb von 30 Tagen unbeschädigt zurückgibt, bekommt nach den Bedingungen des Angebots Kit und ersten Monat erstattet.",
-        "Als Neukunde in Deutschland können Sie 45 € Rechnungsguthaben erhalten. Öffnen Sie vor der Bestellung unseren Empfehlungslink, prüfen Sie die Prämie in der Bestellübersicht und halten Sie Ihren berechtigten Tarif zwei volle Abrechnungszyklen aktiv und bezahlt."
+        "Als Neukunde in Deutschland können Sie 45 € Rechnungsguthaben erhalten, nach zwei vollständig bezahlten Abrechnungszyklen. Öffnen Sie vor der Bestellung unseren Empfehlungslink, prüfen Sie die Prämie in der Bestellübersicht und halten Sie Ihren berechtigten Tarif zwei volle Abrechnungszyklen aktiv und bezahlt."
       ],
       "links": [
         {
@@ -53,21 +53,21 @@
     {
       "heading": "Berlin: drei Tarife, ein Mietmodell",
       "paragraphs": [
-        "Auf der Bestellseite, die wir am 23. November 2026 für eine Adresse am Alexanderplatz in Berlin gelesen haben, laufen alle drei Wohnkunden-Tarife mit gemieteter Hardware für 0 € im Monat. Der Tarif mit 100 Mbit/s kostete 17,50 € im Monat, mit dem Mini X; der mit 200 Mbit/s 27,50 € mit einem Standard 4; Max 37,50 €, ebenfalls mit einem Standard 4. Das sind 50 % Servicerabatt für die ersten 3 Monate (Aktion bis Ende November), danach gelten 35 €, 55 € und 75 €.",
-        "Die Bestellübersicht für 200 Mbit/s zeigte 55 € im Monat und 27,50 € Rabatt für 3 Monate. Der Versand kostete 19 € (15,97 € plus 3,03 € Steuer). Die Montage ist optional: 172 € bei 100 und 200 Mbit/s, 0 € bei Max."
+        "Auf der Bestellseite für eine Adresse am Alexanderplatz in Berlin laufen alle drei Wohnkunden-Tarife mit gemieteter Hardware für 0 € im Monat. Der Tarif mit 100 Mbit/s kostet 35 € im Monat, mit dem Mini X; der mit 200 Mbit/s 55 € mit einem Standard 4; Max 75 €, ebenfalls mit einem Standard 4. In Aktionen für Neukunden gibt es an manchen Adressen Rabatt auf die ersten Monatsraten, das aktuelle Angebot steht im [Ratgeber zum aktuellen Angebot](/de/reviews/starlink-black-friday-angebot).",
+        "Die Bestellübersicht für 200 Mbit/s zeigte 55 € im Monat. Der Versand kostete 19 € (15,97 € plus 3,03 € Steuer). Die Montage ist optional: 172 € bei 100 und 200 Mbit/s, 0 € bei Max."
       ],
       "images": [
         {
           "src": "/images/reviews/starlink/starlink-de-planos-berlim.webp",
           "alt": "Tarifseite von Starlink für Berlin mit 100 Mbit/s zu 17,50 € im Monat, Hardware-Miete für 0 € und dem Hinweis, die gemietete Hardware zurückzusenden",
-          "caption": "Berlin, Stand 23.11.2026: 100 Mbit/s zu 17,50 € im Monat und Hardware-Miete für 0 €.",
+          "caption": "Aufnahme aus einer früheren Aktion: Berlin, 100 Mbit/s und Hardware-Miete für 0 €.",
           "objectFit": "portrait",
           "aspectRatio": 0.5909
         },
         {
           "src": "/images/reviews/starlink/starlink-de-bestelluebersicht-berlim.webp",
           "alt": "Bestellübersicht von Starlink in Berlin für 200 Mbit/s zu 55 € mit dem Hinweis auf Verlängerung von Monat zu Monat, gebührenfreier Kündigung und 3 Monaten Rabatt",
-          "caption": "Bestellübersicht in Berlin, Stand 23.11.2026: Vertrag von Monat zu Monat, Kündigung gebührenfrei, 3 Monate Rabatt von 27,50 €.",
+          "caption": "Aufnahme aus einer früheren Aktion: Bestellübersicht in Berlin mit Vertrag von Monat zu Monat und gebührenfreier Kündigung.",
           "objectFit": "portrait",
           "aspectRatio": 0.5889
         }
@@ -77,36 +77,36 @@
       "heading": "Gibt es eine Mindestlaufzeit?",
       "paragraphs": [
         "Nein, nach dem, was die Bestellübersicht für Berlin sagt. Dort steht in jeder Tarifzeile sinngemäß: Der Vertrag wird automatisch von Monat zu Monat auf unbestimmte Zeit verlängert, bis er gekündigt wird, und die Kündigung ist gebührenfrei. Eine Mindestvertragslaufzeit und eine Gebühr für den vorzeitigen Ausstieg haben wir nicht gefunden.",
-        "Den Mietgegenstand müssen Sie trotzdem zurückgeben: Beim Kündigen schickt man das Rental-Kit an Starlink zurück, also das Mini X beim Tarif mit 100 Mbit/s und das Standard 4 bei 200 Mbit/s und Max. Neben den 30 Tagen von Starlink gilt außerdem das gesetzliche Widerrufsrecht, dessen Frist Sie in Ihrer Bestellung und den Bedingungen nachlesen. Was beim Wechsel des Tarifs in den 3 Rabattmonaten passiert, zeigen die öffentlichen Seiten nicht: Fragen Sie das bei Starlink nach, bevor Sie wechseln."
+        "Den Mietgegenstand müssen Sie trotzdem zurückgeben: Beim Kündigen schickt man das Rental-Kit an Starlink zurück, also das Mini X beim Tarif mit 100 Mbit/s und das Standard 4 bei 200 Mbit/s und Max. Neben den 30 Tagen von Starlink gilt außerdem das gesetzliche Widerrufsrecht, dessen Frist Sie in Ihrer Bestellung und den Bedingungen nachlesen. Was bei einem Tarifwechsel passiert, zeigen die öffentlichen Seiten nicht: Fragen Sie das bei Starlink nach, bevor Sie wechseln."
       ],
       "comparisonTable": {
-        "caption": "Werte der Bestellseite für Berlin; der 50-%-Rabatt galt für 3 Monate, bis Ende November.",
+        "caption": "Monatspreise der Bestellseite für Berlin ohne Aktion; die dritte Spalte ist die Summe von 12 Monatsraten.",
         "headers": [
           "Tarif",
-          "Erste 3 Monate",
-          "Danach",
+          "Pro Monat",
+          "12 Monatsraten",
           "Gemietete Hardware",
           "Montage"
         ],
         "rows": [
           [
             "100 Mbit/s",
-            "17,50 €",
             "35 €",
+            "420 €",
             "Mini X für 0 €",
             "172 €, optional"
           ],
           [
             "200 Mbit/s",
-            "27,50 €",
             "55 €",
+            "660 €",
             "Standard 4 für 0 €",
             "172 €, optional"
           ],
           [
             "Max",
-            "37,50 €",
             "75 €",
+            "900 €",
             "Standard 4 für 0 €",
             "0 €"
           ]
@@ -141,7 +141,7 @@
       "heading": "So kündigen Sie",
       "paragraphs": [
         "Öffnen Sie auf der Startseite Ihres Starlink-Kontos „Ihr Abonnement“. Wählen Sie neben dem Tarif „Verwalten“ und dann „Dienst kündigen“.",
-        "Wenn Sie einen neuen Zyklus vermeiden wollen, nehmen Sie die Änderung vor 00:00 Uhr UTC am Abrechnungstag vor. Im November entspricht das 01:00 Uhr in Berlin.",
+        "Wenn Sie einen neuen Zyklus vermeiden wollen, nehmen Sie die Änderung vor 00:00 Uhr UTC am Abrechnungstag vor. Im Winter entspricht das 01:00 Uhr in Berlin.",
         "Laut Hilfecenter bleibt der Dienst bis zum Ende des bezahlten Zeitraums aktiv. Überlegen Sie es sich vorher anders, suchen Sie auf der Startseite nach „Fortsetzen“. Ob eine Reaktivierung nach der Kündigung möglich ist, hängt von der Verfügbarkeit im Gebiet ab."
       ],
       "bullets": [
@@ -163,15 +163,15 @@
       ]
     },
     {
-      "heading": "Aktionspreis und Tarifwechsel",
+      "heading": "Preisänderung und Tarifwechsel",
       "paragraphs": [
-        "Der Aktionspreis für Berlin galt für 3 Monate, danach zahlen Sie den regulären Preis. Starlink behält sich laut den Angaben in anderen Märkten vor, Preise mit 30 Tagen Vorlauf zu ändern. Was bei einer Kündigung, einem Tarifwechsel oder einer Sperrung mit dem Aktionspreis passiert, haben wir für Deutschland nicht gelesen. Fragen Sie das vor der Änderung bei Starlink nach."
+        "Der Monatspreis gilt nicht auf Dauer: Starlink behält sich laut den Angaben in anderen Märkten vor, Preise mit 30 Tagen Vorlauf zu ändern. Wer einen Rabatt für Neukunden hat, verliert ihn beim Wechsel in einen Nicht-Privathaushalt-Tarif, bei einer Pause oder bei der Kündigung. Fragen Sie vor jeder Änderung bei Starlink nach, was für Ihre Bestellung gilt."
       ]
     },
     {
       "heading": "Vor der Zahlung: Bestellung prüfen",
       "paragraphs": [
-        "Die Empfehlung zählt nur, wenn die Bestellung über einen Empfehlungslink beginnt, der vor der Zahlung auf starlink.com geöffnet wird. Nach der Zahlung oder bei einem Marktplatz lässt sie sich nicht mehr nachtragen. Das Öffnen des Links verpflichtet zu nichts: Ihre Adresse zeigt, welches Modell für Sie gilt, und die 30 Tage decken den Test ab. Die Gutschrift erscheint nach zwei Monaten Abonnement auf der Rechnung und senkt den Preis des Kits nicht."
+        "Die Empfehlung zählt nur, wenn die Bestellung über einen Empfehlungslink beginnt, der vor der Zahlung auf starlink.com geöffnet wird. Nach der Zahlung oder bei einem Marktplatz lässt sie sich nicht mehr nachtragen. Das Öffnen des Links verpflichtet zu nichts: Ihre Adresse zeigt, welches Modell für Sie gilt, und die 30 Tage decken den Test ab. Die Gutschrift erscheint nach zwei bezahlten Abrechnungszyklen auf der Rechnung, der Betrag ist in der Bestellung zu bestätigen, und sie senkt den Preis des Kits nicht."
       ],
       "checklist": {
         "title": "Vor der Zahlung",
@@ -194,12 +194,12 @@
     {
       "heading": "Häufige Fragen",
       "bullets": [
-        "Hat Starlink einen Rabattcode? Nein. Starlink hat keinen Gutschein: Über den Empfehlungslink von Cecília erhält, wer abonniert, in Deutschland 45 € nach zwei Monaten Abonnement, als Gutschrift auf der Rechnung, und wer empfohlen hat, erhält denselben Betrag.",
+        "Hat Starlink einen Rabattcode? Nein. Starlink hat keinen Gutschein: Über den Empfehlungslink von Cecília erhält, wer abonniert, in Deutschland 45 € als Gutschrift auf der Rechnung, nach zwei bezahlten Abrechnungszyklen, und wer empfohlen hat, erhält denselben Betrag.",
         "Hat Starlink eine Vertragslaufzeit? In Berlin nein: Die Bestellübersicht nennt eine Verlängerung von Monat zu Monat auf unbestimmte Zeit und eine gebührenfreie Kündigung. In anderen Ländern kann ein gefördertes Kit 12 Monate verlangen. Prüfen Sie die Zusammenfassung Ihrer Bestellung.",
         "Was kostet es, Starlink zu kündigen? Die Bestellübersicht nennt die Kündigung gebührenfrei. Das gemietete Kit muss bei Kündigung zurückgeschickt werden.",
         "Kann ich Starlink jederzeit kündigen? Die Kündigung geht über das Konto. Der Dienst bleibt bis zum Ende des bezahlten Zeitraums aktiv.",
         "Muss ich das Kit zurückgeben? Die Bestellseite für Berlin zeigte das Kit zur Miete. Bei Kündigung muss es zurückgeschickt werden.",
-        "Wie lange gilt der Rabatt von 50 %? In Berlin für die ersten 3 Monate. Danach gelten 35 € beim Tarif mit 100 Mbit/s, 55 € bei 200 Mbit/s und 75 € bei Max.",
+        "Wie viel kostet der Tarif in Berlin im Monat? Ohne Aktion 35 € beim Tarif mit 100 Mbit/s, 55 € bei 200 Mbit/s und 75 € bei Max.",
         "Kann ich Starlink innerhalb von 30 Tagen zurückgeben? Das Angebot nennt die Erstattung von Kit und erstem Monat, wenn der Dienst gekündigt wird und das Kit innerhalb von 30 Tagen unbeschädigt zurückgeht."
       ]
     }

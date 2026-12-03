@@ -26,7 +26,7 @@
   "metaDescription": "Starlink 官網推薦連結 vs 馬來西亞授權經銷商與蝦皮 Lazada 比較：推薦獎勵資格、設備租用、30 天退貨與二手轉讓鎖定規則。",
   "publishedAt": "2026年11月24日",
   "publishedAtISO": "2026-11-24",
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -38,7 +38,7 @@
     {
       "heading": "快速回答",
       "paragraphs": [
-        "在有 [Starlink](/zh-hant/coupons/starlink) 服務的國家首次申裝時，透過推薦連結直接在 starlink.com 下單，通常比在經銷商或電商平台購買更划算也更安全。Starlink 目前沒有中文官網介面，且台灣、香港、新加坡與中國大陸均無門市列於官方授權經銷商清單（8a90222d）。在馬來西亞，授權經銷商包含 Harvey Norman、SenHeng、Courts、SNS Network 等八家，但只有 starlink.com 提供 Max 方案設備租用、統一 30 天退貨與滿兩個計費週期後的推薦獎勵（各地金額請以訂購頁為準）。"
+        "在有 [Starlink](/zh-hant/coupons/starlink) 服務的國家首次申裝時，透過推薦連結直接在 starlink.com 下單，通常比在經銷商或電商平台購買更划算也更安全。Starlink 目前沒有中文官網介面，且台灣、香港、新加坡與中國大陸均無門市列於官方授權經銷商清單（8a90222d）。在馬來西亞，授權經銷商包含 Harvey Norman、SenHeng、Courts、SNS Network 等八家，但只有 starlink.com 提供 Max 方案設備租用、統一 30 天退貨與滿兩個完整計費週期後的推薦獎勵（馬來西亞為 RM180，各地金額請以訂購頁為準）。"
       ],
       "links": [
         {
@@ -52,10 +52,10 @@
       "heading": "官網下單與經銷商、電商平台到底差在哪裡",
       "paragraphs": [
         "我們實測查詢了 starlink.com 馬來西亞吉隆坡、美國內華達等公開訂購頁與官方授權經銷商清單（未實際完成付款）。在多數國家，只有官網能提供優惠或特定方案的設備租用：例如吉隆坡同一地址上，Max 方案在官網提供 Rental Kit (Mini X) RM 0 租用，而 100 Mbps 則是購買 Mini X RM 900；若去經銷商買套件，通常只能單買硬體並放棄推薦獎勵。",
-        "本文不引用任何第三方賣家價格，只對比官方頁面與協助中心規則所呈現的結構差異。馬來西亞的推薦金額為 RM180，各地實際金額依 starlink.com 系統判定為準，付款前請以訂購頁顯示金額為準。"
+        "本文不引用任何第三方賣家價格，只對比官方頁面與協助中心規則所呈現的結構差異。馬來西亞的推薦金額為 RM180，各地實際金額依 starlink.com 系統判定為準，付款前請以訂購頁顯示金額為準。新客戶活動期間，部分地址的前幾期月費會有折扣，詳見[目前優惠指南](/zh-hant/reviews/starlink-black-friday-zh-hant)。"
       ],
       "comparisonTable": {
-        "caption": "2026 年 11 月 23–24 日依據 starlink.com 訂購頁（吉隆坡與美國示例）及官方經銷商清單（8a90222d）整理的結構對比，不含第三方售價。",
+        "caption": "依據 starlink.com 訂購頁（吉隆坡與美國示例）及官方經銷商清單（8a90222d）整理的結構對比，不含第三方售價。",
         "headers": [
           "比較項目",
           "starlink.com（透過推薦連結）",
@@ -219,7 +219,7 @@
       "image": {
         "src": "/images/reviews/starlink/starlink-order-referral-applied-en.webp",
         "alt": "starlink.com 訂購頁面顯示 Referral Code Applied 推薦代碼已套用的官方畫面示例（美國內華達）",
-        "caption": "starlink.com 訂購頁面出現推薦代碼已套用的確認提示（美國畫面示例）。只有官網直購才會顯示此提示並計入獎勵。",
+        "caption": "先前促銷期間的截圖：starlink.com 訂購頁面出現推薦代碼已套用的確認提示（美國畫面示例，價格已不適用）。只有官網直購才會顯示此提示並計入獎勵。",
         "objectFit": "contain",
         "aspectRatio": 0.8747
       }

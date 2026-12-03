@@ -27,7 +27,7 @@
   "metaDescription": "Starlink bei Trustpilot: TrustScore 1,6 bei 879 Bewertungen auf einem nicht beanspruchten Profil. Was aktuelle Ein- und Fünf-Sterne-Bewertungen sagen.",
   "publishedAt": "20. November 2026",
   "publishedAtISO": "2026-11-20",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -53,7 +53,7 @@
     {
       "heading": "Die Note und die Verteilung der Sterne",
       "paragraphs": [
-        "Wir haben das öffentliche Profil von Starlink Development am 23. November 2026 gelesen."
+        "Wir haben das öffentliche Profil von Starlink Development gelesen."
       ],
       "comparisonTable": {
         "headers": [
@@ -102,7 +102,7 @@
             "0 % (keine von 464)"
           ]
         ],
-        "caption": "Trustpilot, Profil von starlink.com, gelesen am 23. November 2026."
+        "caption": "Trustpilot, Profil von starlink.com."
       },
       "metrics": {
         "items": [
@@ -189,7 +189,7 @@
         {
           "src": "/images/reviews/starlink/starlink-de-planos-berlim.webp",
           "alt": "Starlink-Tarifseite für Berlin: 100 Mbit/s für 17,50 € im Monat, mit Mietkit für 0 €",
-          "caption": "Berlin, Tarif 100 Mbit/s: Monatspreis, Mietkit für 0 € und der Hinweis, die gemietete Hardware zurückzusenden. So ein Bildschirm lohnt sich zu speichern. Abgerufen am 23. November 2026.",
+          "caption": "Aufnahme aus einer früheren Aktion: Berlin, Tarif 100 Mbit/s mit Mietkit für 0 € und dem Hinweis, die gemietete Hardware zurückzusenden. So ein Bildschirm lohnt sich zu speichern.",
           "objectFit": "portrait",
           "aspectRatio": 0.5909
         },
@@ -228,7 +228,7 @@
       "paragraphs": [
         "Prüfen Sie vor dem Abschluss die Website und die Bedingungen. Wie Sie die offizielle Seite und Profile mit ähnlichem Namen erkennen, steht in [Ist Starlink seriös?](/de/reviews/ist-starlink-serioes).",
         "Die Bestellung zu öffnen verpflichtet zu nichts: Tarif, Preis, Verfügbarkeit und Vertragsbedingungen erscheinen erst, wenn Sie Ihre Adresse eingeben. Die 30-Tage-Regel von Starlink sieht eine Erstattung vor, wenn Sie innerhalb dieser Frist kündigen und das Kit unbeschädigt zurückgeben, so wie in Ihrer Bestellung angegeben; bei einem bezuschussten Kit mit Vertrag prüfen Sie, ob nach den 30 Tagen eine Gebühr anfällt.",
-        "Die Seite zur [Starlink-Empfehlung](/de/coupons/starlink) enthält den Link und die Programmregeln. Eine Empfehlung ist kein Gutschein: Die Prämie kommt nach zwei Monaten Abonnement als Guthaben auf der Rechnung, und die Tarife Priority, Enterprise und Commercial erhalten sie nicht."
+        "Die Seite zur [Starlink-Empfehlung](/de/coupons/starlink) enthält den Link und die Programmregeln. Eine Empfehlung ist kein Gutschein: Die Prämie kommt nach zwei vollen, bezahlten Abrechnungszyklen als Guthaben auf der Rechnung, und die Tarife Priority, Enterprise und Commercial erhalten sie nicht."
       ],
       "emphasis": "Nach den Zahlen der Tabelle ist das Abonnieren für alle ohne gute Internetalternative an ihrer Adresse vertretbar, sobald Tarif, Kit, Steuern und Vertrag auf starlink.com für diese Adresse geprüft sind, denn die 1,6 spiegelt Beschwerden über Support, Abrechnung und Preis stärker wider als die Signalqualität.",
       "links": [
@@ -242,7 +242,7 @@
     {
       "heading": "Häufige Fragen",
       "bullets": [
-        "Hat Starlink einen Rabattcode? Nein. Starlink hat keinen Gutschein: Über den Empfehlungslink von Cecília erhält, wer abschließt, in Deutschland 45 € nach zwei Monaten Abonnement als Guthaben auf der Rechnung, und wer empfohlen hat, bekommt denselben Betrag.",
+        "Hat Starlink einen Rabattcode? Nein. Starlink hat keinen Gutschein: Über den Empfehlungslink von Cecília erhält, wer abschließt, in Deutschland 45 € als Guthaben auf der Rechnung, nach zwei bezahlten Abrechnungszyklen, und wer empfohlen hat, bekommt denselben Betrag.",
         "Welche Note hat Starlink bei Trustpilot? Das Profil von starlink.com hat einen TrustScore von 1,6 bei 879 Bewertungen, davon 71 % mit einem Stern.",
         "Warum ist die Note so niedrig? Das Profil ist nicht beansprucht, ohne kostenpflichtigen Tarif, ohne Einladungen zu Bewertungen und ohne Antworten des Unternehmens, es sammelt also vor allem Menschen mit einem Problem. In unserer Auswertung der 40 neuesten Ein-Sterne-Bewertungen standen Support, Verbindungsabbrüche, Preiserhöhungen und Abrechnung im Vordergrund.",
         "Welches Starlink-Profil soll ich prüfen? Suchen Sie das Profil mit der Domain starlink.com. Andere verwenden den Namen mit anderen Domains.",

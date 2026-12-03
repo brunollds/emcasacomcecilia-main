@@ -26,7 +26,7 @@
   "metaDescription": "Starlink sur starlink.com ou chez FNAC, Boulanger, E.Leclerc et Amazon ? Comparez les 45 € de crédit, la location à 0 € et les revendeurs agréés.",
   "publishedAt": "24 novembre 2026",
   "publishedAtISO": "2026-11-24",
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -38,7 +38,7 @@
     {
       "heading": "Réponse rapide",
       "paragraphs": [
-        "Pour la majorité des nouveaux abonnés en France, commander sur starlink.com via le lien de parrainage reste plus avantageux que passer chez FNAC Darty, Boulanger, E.Leclerc, Carrefour ou Amazon. Seul le site officiel débloque le crédit de parrainage après deux cycles payés, offre la location gratuite du kit et centralise le retour sous 30 jours."
+        "Pour la majorité des nouveaux abonnés en France, commander sur starlink.com via le lien de parrainage reste plus avantageux que passer chez FNAC Darty, Boulanger, E.Leclerc, Carrefour ou Amazon. Seul le site officiel débloque le crédit de parrainage de 45 € après deux cycles mensuels payés, à confirmer sur la commande, offre la location gratuite du kit et centralise le retour sous 30 jours."
       ],
       "links": [
         {
@@ -51,19 +51,19 @@
     {
       "heading": "Site officiel ou magasin : ce qui change vraiment",
       "paragraphs": [
-        "Passer chez FNAC Darty, Boulanger, E.Leclerc, Leroy Merlin, LDLC, Carrefour ou Costco semble plus direct, mais les conditions commerciales diffèrent nettement de starlink.com. Lors de notre vérification à Paris, la commande officielle proposait la location du matériel à 0 € et 0 €/mois sur les trois forfaits résidentiels : 100 Mbit/s à 24,50 €/mois (plein tarif 35 €) avec le kit Mini X, 200 Mbit/s à 31,50 €/mois (45 €) et Max à 45,50 €/mois (65 €) avec le Standard 4, pour 19 € d'expédition aujourd'hui.",
+        "Passer chez FNAC Darty, Boulanger, E.Leclerc, Leroy Merlin, LDLC, Carrefour ou Costco semble plus direct, mais les conditions commerciales diffèrent nettement de starlink.com. Lors de notre vérification à Guéret (place Bonnyaud), la commande officielle proposait la location du matériel à 0 € et 0 €/mois sur les trois forfaits résidentiels : 100 Mbit/s à 35 €/mois avec le kit Mini X, 200 Mbit/s à 45 € et Max à 65 € avec le Standard 4, pour 19 € d'expédition aujourd'hui. Lors des campagnes pour nouveaux clients, certaines adresses bénéficient d'une réduction sur les premières mensualités : consultez le [guide de l'offre actuelle](/fr/reviews/starlink-black-friday-offre).",
         "En magasin, vous achetez uniquement le matériel plein tarif sans accéder à la location à 0 € ni à l'installation professionnelle offerte à 0 € sur le forfait Max (contre 172 € en option sur 100 et 200 Mbit/s). Autre point clé : Amazon France ne figure pas sur la liste officielle des revendeurs agréés en France.",
         "Précision importante : les 45 € de parrainage ne réduisent jamais le prix du kit au moment du paiement. Vous réglez le montant standard affiché sur starlink.com aujourd'hui et, après deux cycles mensuels complets actifs et payés à temps, les 45 € sont crédités sur votre facture (ou versés par virement (via Stripe) lorsque le compte le propose)."
       ],
       "image": {
         "src": "/images/reviews/starlink/starlink-fr-planos-paris.webp",
         "alt": "Page de commande officielle starlink.com pour Paris avec le forfait Résidentiel 100 Mbit/s à 24,50 €/mois et le matériel loué à 0 €",
-        "caption": "Écran de commande à Paris sur starlink.com : la location à 0 € et les tarifs par adresse n'existent que sur le site officiel.",
+        "caption": "Capture d'une promotion antérieure à Paris sur starlink.com : la location à 0 € et les tarifs par adresse n'existent que sur le site officiel.",
         "objectFit": "contain",
         "aspectRatio": 0.5909
       },
       "comparisonTable": {
-        "caption": "Comparatif structurel établi d'après les pages publiques et le centre d'aide starlink.com consultés le 24 novembre 2026, sans prix de tiers.",
+        "caption": "Comparatif structurel établi d'après les pages publiques et le centre d'aide starlink.com, sans prix de tiers.",
         "headers": [
           "Critère",
           "starlink.com via lien de parrainage",
@@ -110,12 +110,12 @@
             "label": "starlink.com 100 Mbit/s + lien",
             "lines": [
               {
-                "label": "Location du kit Mini X (Paris)",
+                "label": "Location du kit Mini X (Guéret)",
                 "value": "0 € aujourd'hui (à rendre en cas de résiliation)"
               },
               {
-                "label": "Expédition et forfait (plein tarif 35 €/mois)",
-                "value": "19 € aujourd'hui ; 24,50 €/mois"
+                "label": "Expédition et forfait (100 Mbit/s, 35 €/mois)",
+                "value": "19 € aujourd'hui ; 35 €/mois"
               },
               {
                 "label": "Crédit parrainage après 2 cycles payés",
@@ -125,18 +125,18 @@
             ],
             "totalLabel": "Ce que vous réglez à la commande",
             "totalValue": "19 € aujourd'hui ; après 2 cycles payés, 45 € reviennent en crédit sur facture",
-            "note": "Le bonus arrive sur la facture après deux mois complets payés ; il ne baisse pas l'envoi du jour J."
+            "note": "Le bonus arrive sur la facture après deux cycles mensuels payés ; il ne baisse pas l'envoi du jour J."
           },
           {
             "label": "starlink.com 200 Mbit/s + lien",
             "lines": [
               {
-                "label": "Location du kit Standard 4 (Paris)",
+                "label": "Location du kit Standard 4 (Guéret)",
                 "value": "0 € aujourd'hui (à rendre en cas de résiliation)"
               },
               {
-                "label": "Expédition et forfait (plein tarif 45 €/mois)",
-                "value": "19 € aujourd'hui ; 31,50 €/mois"
+                "label": "Expédition et forfait (200 Mbit/s, 45 €/mois)",
+                "value": "19 € aujourd'hui ; 45 €/mois"
               },
               {
                 "label": "Crédit parrainage après 2 cycles payés",

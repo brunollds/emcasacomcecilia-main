@@ -26,7 +26,7 @@
   "metaDescription": "Starlink auf starlink.com oder bei MediaMarkt, OTTO, Cyberport und Amazon kaufen? 45 € Gutschrift, 0-€-Miete und offizielle Händlerliste im Vergleich.",
   "publishedAt": "24. November 2026",
   "publishedAtISO": "2026-11-24",
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -38,7 +38,7 @@
     {
       "heading": "Schnelle Antwort",
       "paragraphs": [
-        "Für die meisten Neukunden in Deutschland lohnt sich die Bestellung direkt auf starlink.com über den Empfehlungslink deutlich mehr als der Kauf bei MediaMarkt Saturn, OTTO, Cyberport, Euronics oder Amazon. Nur die offizielle Seite gewährt die Empfehlungsgutschrift nach zwei bezahlten Monatszyklen, bietet kostenlose Hardware-Miete an und bündelt Kit-Rückgabe sowie Kündigung in einem 30-Tage-Prozess."
+        "Für die meisten Neukunden in Deutschland lohnt sich die Bestellung direkt auf starlink.com über den Empfehlungslink deutlich mehr als der Kauf bei MediaMarkt Saturn, OTTO, Cyberport, Euronics oder Amazon. Nur die offizielle Seite gewährt die Empfehlungsgutschrift von 45 € nach zwei bezahlten Monatszyklen (den Betrag bestätigt die Bestellung), bietet kostenlose Hardware-Miete an und bündelt Kit-Rückgabe sowie Kündigung in einem 30-Tage-Prozess."
       ],
       "links": [
         {
@@ -51,19 +51,19 @@
     {
       "heading": "Was sich zwischen starlink.com und dem Handel wirklich unterscheidet",
       "paragraphs": [
-        "Ein Kauf bei MediaMarkt Saturn, OTTO, Cyberport, Euronics, Alternate, Hornbach, Digitec Galaxus oder Tink wirkt bequem, verändert aber die Konditionen grundlegend. Bei unserer Prüfung für Berlin zeigte starlink.com in allen drei Tarifen für Privathaushalte 0 € Hardware-Miete bei 0 €/Monat und monatlicher Kündbarkeit ohne Gebühr: 100 Mbit/s für 17,50 €/Monat in den ersten 3 Monaten (danach 35 €) mit dem Mini-X-Kit sowie 200 Mbit/s (27,50 €, danach 55 €) und Max (37,50 €, danach 75 €) mit dem Standard-4-Kit bei jeweils 19 € Versand heute.",
+        "Ein Kauf bei MediaMarkt Saturn, OTTO, Cyberport, Euronics, Alternate, Hornbach, Digitec Galaxus oder Tink wirkt bequem, verändert aber die Konditionen grundlegend. Bei unserer Prüfung für Berlin zeigte starlink.com in allen drei Tarifen für Privathaushalte 0 € Hardware-Miete bei 0 €/Monat und monatlicher Kündbarkeit ohne Gebühr: 100 Mbit/s für 35 €/Monat mit dem Mini-X-Kit sowie 200 Mbit/s (55 €) und Max (75 €) mit dem Standard-4-Kit bei jeweils 19 € Versand heute. In Aktionen für Neukunden gibt es an manchen Adressen Rabatt auf die ersten Monatsraten, das aktuelle Angebot steht im [Ratgeber zum aktuellen Angebot](/de/reviews/starlink-black-friday-angebot).",
         "Im Einzelhandel kaufen Sie stattdessen die Hardware direkt zum Ladenpreis, ohne Zugang zur 0-€-Miete und ohne kostenlose Profi-Montage im Max-Tarif (0 € statt 172 € Option bei 100/200 Mbit/s). Außerdem wichtig: Amazon Deutschland steht nicht auf der offiziellen Händlerliste von Starlink für Deutschland.",
         "Zur Einordnung des Bonus: Die 45 € Empfehlungsgutschrift senken niemals den Zahlbetrag am Bestelltag. Sie zahlen zunächst denselben Betrag wie regulär auf starlink.com; erst nachdem Ihr Abo zwei volle Monatszyklen aktiv und pünktlich bezahlt blieb, erscheinen 45 € als Rechnungsgutschrift (oder Auszahlung, sofern im Konto angeboten)."
       ],
       "image": {
         "src": "/images/reviews/starlink/starlink-de-planos-berlim.webp",
         "alt": "Offizielle Bestellseite auf starlink.com für Berlin mit dem 100-Mbit/s-Tarif zu 17,50 €/Monat und 0 € Hardware-Miete",
-        "caption": "Berliner Bestellseite auf starlink.com: Die 0-€-Miete und die Aktionstarife gibt es nur bei direkter Online-Bestellung.",
+        "caption": "Aufnahme aus einer früheren Aktion: Berliner Bestellseite auf starlink.com. Die 0-€-Miete gibt es nur bei direkter Online-Bestellung.",
         "objectFit": "contain",
         "aspectRatio": 0.5909
       },
       "comparisonTable": {
-        "caption": "Struktureller Vergleich anhand öffentlicher Bestellseiten und Hilfecenter-Regeln auf starlink.com (Stand 24. November 2026), ohne Fremdpreise.",
+        "caption": "Struktureller Vergleich anhand öffentlicher Bestellseiten und Hilfecenter-Regeln auf starlink.com, ohne Fremdpreise.",
         "headers": [
           "Kriterium",
           "starlink.com per Empfehlungslink",
@@ -114,8 +114,8 @@
                 "value": "0 € heute (Rückgabe bei Kündigung)"
               },
               {
-                "label": "Versand und Tarif (danach 35 €/Monat)",
-                "value": "19 € heute; 17,50 €/Monat für 3 Monate"
+                "label": "Versand und Monatspreis",
+                "value": "19 € heute; 35 €/Monat"
               },
               {
                 "label": "Empfehlungsgutschrift nach 2 Zyklen",
@@ -135,8 +135,8 @@
                 "value": "0 € heute (Rückgabe bei Kündigung)"
               },
               {
-                "label": "Versand und Tarif (danach 55 €/Monat)",
-                "value": "19 € heute; 27,50 €/Monat für 3 Monate"
+                "label": "Versand und Monatspreis",
+                "value": "19 € heute; 55 €/Monat"
               },
               {
                 "label": "Empfehlungsgutschrift nach 2 Zyklen",
@@ -205,7 +205,7 @@
       "checklist": {
         "title": "Fünf Checks vor der Zahlung Ihres Kits",
         "items": [
-          "Ich habe meine Adresse über den Empfehlungslink auf starlink.com geprüft, um 0-€-Miete und Aktionspreise mit dem Handel zu vergleichen.",
+          "Ich habe meine Adresse über den Empfehlungslink auf starlink.com geprüft, um 0-€-Miete und Monatspreis mit dem Handel zu vergleichen.",
           "Ich habe in der Bestellübersicht bestätigt, dass der Hinweis auf die angewendete Empfehlung erscheint.",
           "Beim Kauf im Handel habe ich einen gelisteten deutschen Fachhändler (etwa MediaMarkt Saturn, OTTO, Cyberport oder Euronics) gewählt.",
           "Ich habe Drittangebote auf Amazon Deutschland sowie gebrauchte Kits ohne 90-/120-Tage-Freigabe gemieden.",

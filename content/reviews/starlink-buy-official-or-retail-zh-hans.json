@@ -26,7 +26,7 @@
   "metaDescription": "Starlink 官网推荐链接 vs 马来西亚授权经销商与虾皮 Lazada 对比：推荐奖励资格、设备租用、30 天退货与二手转让锁定规则。",
   "publishedAt": "2026年11月24日",
   "publishedAtISO": "2026-11-24",
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -38,7 +38,7 @@
     {
       "heading": "快速回答",
       "paragraphs": [
-        "在支持 [Starlink](/zh-hans/coupons/starlink) 服务的国家首次订阅时，通过推荐链接直接在 starlink.com 下单，通常比去门店或第三方电商平台买更省心、更安全。Starlink 目前没有简体中文官网界面，中国大陆、台湾、香港与新加坡也均无商家列在官方授权经销商名单（8a90222d）中。在马来西亚，官方名单包含 Harvey Norman、SenHeng、Courts 等八家，但只有 starlink.com 提供 Max 套餐设备租用、统一 30 天退货与付清两个计费周期后的推荐奖励（各地金额请以订购页显示为准）。"
+        "在支持 [Starlink](/zh-hans/coupons/starlink) 服务的国家首次订阅时，通过推荐链接直接在 starlink.com 下单，通常比去门店或第三方电商平台买更省心、更安全。Starlink 目前没有简体中文官网界面，中国大陆、台湾、香港与新加坡也均无商家列在官方授权经销商名单（8a90222d）中。在马来西亚，官方名单包含 Harvey Norman、SenHeng、Courts 等八家，但只有 starlink.com 提供 Max 套餐设备租用、统一 30 天退货与付清两个计费周期后的推荐奖励（马来西亚为 RM180，付满两个完整计费周期后记入账单，金额请在订购页确认）。"
       ],
       "links": [
         {
@@ -52,10 +52,10 @@
       "heading": "官网下单与授权经销商、电商平台到底差在哪里",
       "paragraphs": [
         "我们实地查看了 starlink.com 马来西亚吉隆坡、美国内华达等公开订购页面及官方授权经销商名单（未实际完成付款）。在不少市场，只有官网才有租用或组合优惠：比如吉隆坡同一地址上，Max 套餐在官网提供 Rental Kit (Mini X) RM 0 租用，而 100 Mbps 则是买断 Mini X RM 900；如果去实体店买套件，往往只能全款买断硬件，同时失去推荐奖励。",
-        "本文不引用任何第三方店铺售价，只对比官方订购页面和帮助中心写明的制度差异。文中提到的马来西亚推荐奖励为 RM180，具体国家奖励以官网订单页面实时判定为准，付款前请以订购页显示金额为准。"
+        "本文不引用任何第三方店铺售价，只对比官方订购页面和帮助中心写明的制度差异。文中提到的马来西亚推荐奖励为 RM180，具体国家奖励以官网订单页面实时判定为准，付款前请以订购页显示金额为准。在面向新客户的活动里，部分地址的头几期月费会有折扣，见[当前优惠指南](/zh-hans/reviews/starlink-black-friday-zh-hans)。"
       ],
       "comparisonTable": {
-        "caption": "2026 年 11 月 23–24 日根据 starlink.com 订购页（吉隆坡与美国示例）及官方经销商名单（8a90222d）整理的结构对比，不含第三方售价。",
+        "caption": "根据 starlink.com 订购页（吉隆坡与美国示例）及官方经销商名单（8a90222d）整理的结构对比，不含第三方售价。",
         "headers": [
           "对比项目",
           "starlink.com（通过推荐链接）",
@@ -219,7 +219,7 @@
       "image": {
         "src": "/images/reviews/starlink/starlink-order-referral-applied-en.webp",
         "alt": "starlink.com 订购页显示 Referral Code Applied 推荐码已应用的官方截图示例（美国内华达）",
-        "caption": "starlink.com 订购页显示推荐码已应用的确认提示（美国示例）。只有官网直接下单才会出现这一提示并计入奖励。",
+        "caption": "来自此前一次促销的截图：starlink.com 订购页显示推荐码已应用的确认提示（美国示例）。只有官网直接下单才会出现这一提示并计入奖励。",
         "objectFit": "contain",
         "aspectRatio": 0.8747
       }

@@ -26,7 +26,7 @@
   "metaDescription": "Starlink Mini o Estándar (Standard 4): router, cobertura Wi-Fi, consumo de 25-40 W vs 75-100 W, alquiler en España, compra en México y bono oficial.",
   "publishedAt": "24 de noviembre de 2026",
   "publishedAtISO": "2026-11-24",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -38,7 +38,7 @@
     {
       "heading": "Respuesta rápida",
       "paragraphs": [
-        "[Starlink](/es/coupons/starlink) Mini (Mini X) conviene si buscas instalación sencilla, bajo consumo en SAI o batería, portabilidad o, en México, evitar el plazo de 12 meses del Standard 4 X. El kit Estándar (Standard 4) gana en cobertura Wi-Fi y puertos Ethernet. Ambos mantienen el bono oficial en starlink.com; mira cómo aparece cada uno abajo."
+        "[Starlink](/es/coupons/starlink) Mini (Mini X) conviene si buscas instalación sencilla, bajo consumo en SAI o batería, portabilidad o, en México, evitar el plazo de 12 meses del Standard 4 X. El kit Estándar (Standard 4) gana en cobertura Wi-Fi y puertos Ethernet. Con el enlace oficial, los dos kits reciben el crédito en factura (45 € en España y 700 MXN de referencia en México, según tu pedido) tras dos ciclos mensuales completos pagados; mira cómo aparece cada uno abajo."
       ],
       "links": [
         {
@@ -52,11 +52,11 @@
       "heading": "Dónde aparece cada kit hoy en España y México",
       "paragraphs": [
         "Según el país, el kit cambia por el plan que eliges o por selección directa en pantalla.",
-        "En España (Madrid), los tres planes van en alquiler de 0 € sin permanencia de 12 meses (19 € de envío hoy; hay que devolver el hardware alquilado si cancelas). El Residencial 100 Mbps (24,50 €/mes, base 35 € con 30 % hasta fin de noviembre) entrega el Mini X; en cambio, el 200 Mbps (31,50 €/mes, base 45 €, instalación opcional de 172 € igual que en 100 Mbps) y el Máx. (45,50 €/mes, base 65 €, instalación profesional a 0 €) entregan el Standard 4.",
+        "En España (Madrid), los tres planes van en alquiler de 0 € sin permanencia de 12 meses (19 € de envío hoy; hay que devolver el hardware alquilado si cancelas). El Residencial 100 Mbps (35 €/mes) entrega el Mini X; en cambio, el 200 Mbps (45 €/mes, instalación opcional de 172 € igual que en 100 Mbps) y el Máx. (65 €/mes, instalación profesional a 0 €) entregan el Standard 4. En campañas para clientes nuevos, algunas direcciones tienen descuento en las primeras mensualidades: mira la [guía de la oferta actual](/es/reviews/starlink-black-friday-oferta).",
         "En México (Ciudad de México), la pantalla mostró únicamente Residencial Max ($1,485 MXN al mes más $55 MXN de costo del servicio regulatorio) con compra directa y elección entre dos kits: el Kit Starlink Mini sale en $2,303 MXN ($2,999 menos $696; $2,778 MXN hoy con $475 MXN de envío) sin botón de plazo de 12 meses en el resumen, mientras que el Standard 4 X cuesta $5,743 MXN ($7,599 menos $1,856; $6,218 MXN hoy) e incluye un plazo de 12 meses con tarifa de rescisión anticipada de hasta $4,600 MXN."
       ],
       "comparisonTable": {
-        "caption": "Pantallas públicas de pedido consultadas el 23/11/2026. Precios y kits varían según la dirección.",
+        "caption": "Pantallas públicas de pedido, con la mensualidad sin promoción. Precios y kits varían según la dirección.",
         "headers": [
           "Mercado y plan",
           "Kit en el pedido",
@@ -68,13 +68,13 @@
             "España, Residencial 100 Mbps (Madrid)",
             "Mini X",
             "Alquiler 0 €, sin permanencia (devolver al cancelar)",
-            "24,50 € (base 35 €)"
+            "35 €"
           ],
           [
             "España, 200 Mbps y Máx. (Madrid)",
             "Standard 4 (instalación 0 € en Máx.)",
             "Alquiler 0 €, sin permanencia (devolver al cancelar)",
-            "31,50 € (200) / 45,50 € (Máx.)"
+            "45 € (200) / 65 € (Máx.)"
           ],
           [
             "México, Residencial Max + Kit Mini (CDMX)",
@@ -93,7 +93,7 @@
       "image": {
         "src": "/images/reviews/starlink/starlink-es-planos-madrid.webp",
         "alt": "Pantalla de pedido de Starlink en Madrid con el plan 100 Mbps a 24,50 € al mes, el alquiler del Mini X a 0 € y el aviso de devolución",
-        "caption": "Pedido en Madrid: el plan de 100 Mbps incluye el Mini X en alquiler a 0 € sin compromiso anual.",
+        "caption": "Captura de una promoción anterior en Madrid: el plan de 100 Mbps incluye el Mini X en alquiler a 0 € sin compromiso anual.",
         "objectFit": "contain",
         "aspectRatio": 0.622
       }
@@ -187,7 +187,7 @@
     {
       "heading": "Coste con el bono de referido tras 2 ciclos y regla de 30 días",
       "paragraphs": [
-        "Tanto la antena Mini como el kit Standard conservan el bono oficial cuando el pedido nace en starlink.com desde el enlace de referido: 45 € en España y, como valor de referencia de noviembre en México, MX$ 700 (confirma el importe en tu pantalla de pedido antes de pagar).",
+        "Tanto la antena Mini como el kit Standard conservan el bono oficial cuando el pedido nace en starlink.com desde el enlace de referido: 45 € en España y, como valor de referencia en México, MX$ 700 (confirma el importe en tu pantalla de pedido antes de pagar).",
         "Este crédito entra en la factura después de dos ciclos mensuales completos y al día (o en efectivo mediante Stripe donde esté disponible) y nunca rebaja el precio del hardware en el checkout. Si compras un kit en tienda física, marketplace o por transferencia de cuenta, pierdes el bono por completo y no se puede añadir después.",
         "Para comprobar si el Wi-Fi o la cobertura del cielo te convencen en casa, aplica la regla de 30 días: cancelar el servicio y devolver el kit sin daños dentro de los 30 días da derecho al reembolso según las condiciones mostradas en tu pedido. Revisa cómo activar el bono en la [página de referido Starlink](/es/coupons/starlink) y consulta las diferencias de contrato en la [guía de permanencia y cancelación](/es/reviews/starlink-permanencia-cancelar)."
       ],
@@ -203,17 +203,17 @@
               },
               {
                 "label": "Cuota mensual (100 Mbps ES / Max MX)",
-                "value": "24,50 €/mes (ES) o $1,485+$55 MXN (MX)"
+                "value": "35 €/mes (ES) o $1,485+$55 MXN (MX)"
               },
               {
                 "label": "Bono de referido tras 2 ciclos",
-                "value": "45 € (ES) o MX$ 700 ref. nov. (MX)",
+                "value": "45 € (ES) o MX$ 700 ref. (MX)",
                 "highlight": true
               }
             ],
             "totalLabel": "A pagar hoy en el pedido",
             "totalValue": "19 € envío (ES) o $2,778 MXN (MX); bono tras 2 ciclos",
-            "note": "En México el bono es referencia de noviembre: confirma el importe en tu pantalla de pedido antes de pagar."
+            "note": "En México el bono es una referencia: confirma el importe en tu pantalla de pedido antes de pagar."
           },
           {
             "label": "Kit Standard 4 / 4 X por enlace oficial",
@@ -224,17 +224,17 @@
               },
               {
                 "label": "Cuota mensual (200 ES / Max MX)",
-                "value": "31,50 €/mes (ES) o $1,485+$55 MXN (MX)"
+                "value": "45 €/mes (ES) o $1,485+$55 MXN (MX)"
               },
               {
                 "label": "Bono de referido tras 2 ciclos",
-                "value": "45 € (ES) o MX$ 700 ref. nov. (MX)",
+                "value": "45 € (ES) o MX$ 700 ref. (MX)",
                 "highlight": true
               }
             ],
             "totalLabel": "A pagar hoy en el pedido",
             "totalValue": "19 € envío (ES) o $6,218 MXN (MX); bono tras 2 ciclos",
-            "note": "En España devuelves el kit al cancelar; en México el Standard 4 X tiene plazo de 12 meses. En México, frente a la referencia de noviembre de MX$ 700, confirma el importe en tu pantalla de pedido antes de pagar."
+            "note": "En España devuelves el kit al cancelar; en México el Standard 4 X tiene plazo de 12 meses. En México, frente a la referencia de MX$ 700, confirma el importe en tu pantalla de pedido antes de pagar."
           },
           {
             "label": "Kit comprado fuera de starlink.com",
@@ -244,7 +244,7 @@
                 "value": "Hardware pagado íntegro, sin oferta de plan"
               },
               {
-                "label": "Alquiler 0 € o promo de dirección",
+                "label": "Alquiler 0 € o descuento por dirección",
                 "value": "No aplica fuera de starlink.com"
               },
               {
@@ -335,7 +335,7 @@
     }
   ],
   "cta": {
-    "text": "El pedido se abre en starlink.com desde el enlace de referido oficial, mostrando el kit disponible en tu dirección y manteniendo los 30 días para cancelar y devolver el kit sin daños. El bono (45 € en España; en México MX$ 700 de referencia en noviembre —confirma el importe en tu pantalla de pedido antes de pagar—) llega a tu factura tras dos ciclos pagados.",
+    "text": "El pedido se abre en starlink.com desde el enlace de referido oficial, mostrando el kit disponible en tu dirección y manteniendo los 30 días para cancelar y devolver el kit sin daños. El bono (45 € en España; en México MX$ 700 de referencia —confirma el importe en tu pantalla de pedido antes de pagar—) llega a tu factura tras dos ciclos pagados.",
     "label": "Ver kit en mi dirección con 45 € (ES) o bono tras 2 ciclos",
     "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
     "sponsored": true
