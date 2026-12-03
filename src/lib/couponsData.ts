@@ -2161,7 +2161,6 @@ const STORE_COUPONS: Coupon[] = [
         publishedAt: '2026-10-14',
       },
       {
-        title: 'Black Friday Probiótica 2026: qual whey e creatina comprar no Novembro PRO e quanto o cupom PRO10EMCASACOMCECILIA tira',
         url: '/reviews/black-friday-probiotica',
         type: 'review',
         publishedAt: '2026-10-15',
@@ -4013,7 +4012,6 @@ const STORE_COUPONS: Coupon[] = [
         publishedAt: '2026-11-03',
       },
       {
-        title: 'Simple Organic é boa? Os séruns, as soluções e o que vale comprar da marca',
         url: '/reviews/simple-organic-e-boa',
         type: 'review',
         publishedAt: '2026-11-03',
@@ -4630,7 +4628,6 @@ const STORE_COUPONS: Coupon[] = [
         publishedAt: '2026-11-21',
       },
       {
-        title: 'Prohall é boa? As linhas da marca, o que os clientes dizem e para quem vale a pena',
         url: '/reviews/prohall-e-boa',
         type: 'review',
         publishedAt: '2026-11-12',
@@ -4775,7 +4772,7 @@ const STORE_COUPONS: Coupon[] = [
       { url: '/reviews/cupom-la-ganexa-como-usar', type: 'review', publishedAt: '2026-11-13' },
       { url: '/reviews/cupom-la-ganexa-primeira-compra', type: 'review', publishedAt: '2026-11-13' },
       { title: 'Black Friday La Ganexa 2026: o que está em oferta e como o cupom entra', url: '/reviews/black-friday-la-ganexa', type: 'review', publishedAt: '2026-11-13' },
-      { title: 'La Ganexa é boa? As pastas e o doce de leite pelo rótulo e pelo preço com cupom', url: '/reviews/la-ganexa-e-boa', type: 'review', publishedAt: '2026-11-13' },
+      { url: '/reviews/la-ganexa-e-boa', type: 'review', publishedAt: '2026-11-13' },
       { url: '/reviews/kit-la-ganexa-ou-avulso-qual-sai-mais-barato', type: 'review', publishedAt: '2026-11-15' },
       { url: '/reviews/dr-peanut-ou-la-ganexa', type: 'review', publishedAt: '2026-10-25' },
       { url: '/reviews/la-ganexa-e-confiavel', type: 'review', publishedAt: '2026-11-13' },
@@ -4983,7 +4980,6 @@ const STORE_COUPONS: Coupon[] = [
         publishedAt: '2026-11-16',
       },
       {
-        title: 'L’Amazonie é boa? O que conferir antes de comprar o sérum de sobrancelhas',
         url: '/reviews/lamazonie-e-boa',
         type: 'review',
         publishedAt: '2026-11-16',
@@ -5147,7 +5143,6 @@ const STORE_COUPONS: Coupon[] = [
         publishedAt: '2026-11-18',
       },
       {
-        title: 'Rituária é boa? Composição, preço por porção e o que conferir',
         url: '/reviews/rituaria-e-boa',
         type: 'review',
         publishedAt: '2026-11-18',
@@ -5334,7 +5329,6 @@ const STORE_COUPONS: Coupon[] = [
         publishedAt: '2026-11-18',
       },
       {
-        title: 'Adaptogen é boa? O que dá para conferir nos wheys e na creatina antes de comprar',
         url: '/reviews/adaptogen-e-boa',
         type: 'review',
         publishedAt: '2026-11-18',
@@ -5500,18 +5494,18 @@ const STORE_COUPONS: Coupon[] = [
     validity: 'Cupom ativo enquanto a parceria estiver vigente',
     reusable: 'Pode ser usado por clientes novos e antigos',
     shipping:
-      'Frete grátis acima de R$ 119 em São Paulo, de R$ 149 no Espírito Santo, no Rio de Janeiro e em Minas Gerais, de R$ 169 no Sul e no Centro-Oeste, de R$ 199 no Nordeste e de R$ 259 no Norte, segundo a central de ajuda da loja; abaixo disso, frete e prazo saem no checkout pelo CEP',
+      'O valor do frete, o prazo e o frete grátis aparecem pelo CEP na etapa de entrega do checkout. A política da loja informa frete grátis acima de R$ 119 em São Paulo, de R$ 149 no Espírito Santo, no Rio de Janeiro e em Minas Gerais, de R$ 169 no Sul e no Centro-Oeste, de R$ 199 no Nordeste e de R$ 259 no Norte',
     combinable: 'Soma com as promoções vigentes do site e vale com todas as formas de pagamento',
     stacking: [
-      { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço promocional: no teste, os 10% entraram num kit de R$ 209,70 por R$ 109,90' },
+      { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço promocional: no teste, os 10% entraram num kit de R$ 179,70 por R$ 139,90, que saiu por R$ 125,91' },
       { benefit: 'pix', stacks: 'sim', condition: 'O cupom vale no Pix; não vimos desconto extra para o Pix nas páginas de produto nem no começo do checkout' },
-      { benefit: 'frete', stacks: 'depende', condition: 'Grátis acima de R$ 119 em SP, R$ 149 no ES, RJ e MG, R$ 169 no Sul e no Centro-Oeste, R$ 199 no Nordeste e R$ 259 no Norte; o carrinho conta o valor antes do cupom' },
+      { benefit: 'frete', stacks: 'depende', condition: 'Política da loja: grátis acima de R$ 119 em SP, R$ 149 no ES, RJ e MG, R$ 169 no Sul e no Centro-Oeste, R$ 199 no Nordeste e R$ 259 no Norte; confira pelo CEP no checkout' },
     ],
     paymentPerks: ['Até 4x sem juros no cartão de crédito, conforme o valor da compra', 'Pix e cartões Visa, Mastercard, Elo, American Express, Hipercard, Diners, Discover e Aura'],
-    lastVerified: '2026-12-01',
-    testedAt: '2026-12-01',
+    lastVerified: '2026-12-02',
+    testedAt: '2026-12-02',
     testNote:
-      'Aplicamos o CECILIALINHARES no Kit Clássicos Masculinos (Bold Homme, Seduction Homme e Ocean Homme) em promoção, de R$ 209,70 por R$ 99,90: o cupom tirou R$ 14,99 e o total caiu para R$ 84,92, 15% naquele carrinho, mais do que os 10% do código.',
+      'Aplicamos o CECILIALINHARES em três carrinhos e ele tirou 10% em todos. No Body Splash Bold Homme de 200 ml, de R$ 59,90, saíram R$ 5,99 e o total foi a R$ 53,91. No Kit Clássicos Masculinos (Bold Homme, Seduction Homme e Ocean Homme) em promoção, de R$ 179,70 por R$ 139,90, saíram R$ 13,99 e o total foi a R$ 125,91. Com o kit e um Body Splash Midnight Homme juntos, R$ 199,80, saíram R$ 19,98 e o total foi a R$ 179,82.',
     codeInstructions: [
       'Copie o código CECILIALINHARES no card acima.',
       "Acesse o site oficial da Barbour's Beauty pelo botão indicado, coloque os produtos no carrinho e clique em Finalizar a compra.",
@@ -5524,7 +5518,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: "Quanto de desconto o cupom CECILIALINHARES dá na Barbour's?",
         answer:
-          '10% OFF nos produtos do site oficial. Na Black Friday, o cupom tirou R$ 17,97 de dois body splashes que somavam R$ 119,80, mais do que os 10% do código, e o resumo da compra mostrou o valor na linha Descontos.',
+          '10% OFF nos produtos do site oficial. No nosso teste, o cupom tirou R$ 5,99 de um body splash de R$ 59,90 e R$ 13,99 de um kit em promoção de R$ 139,90, e o resumo da compra mostrou o valor na linha Descontos.',
       },
       {
         question: "Existe cupom Barbour's de 20%?",
@@ -5557,7 +5551,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com produtos em promoção?',
         answer:
-          'Sim. No nosso teste, o Kit Clássicos Masculinos estava em promoção, de R$ 209,70 por R$ 109,90, e o cupom tirou os 10% dele também: o kit saiu por R$ 98,91.',
+          'Sim. No nosso teste, o Kit Clássicos Masculinos estava em promoção, de R$ 179,70 por R$ 139,90, e o cupom tirou os 10% dele também: o kit saiu por R$ 125,91.',
       },
       {
         question: 'O cupom CECILIALINHARES está funcionando hoje?',
@@ -5582,7 +5576,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom dá frete grátis?',
         answer:
-          'O cupom não mexe no frete, mas a loja dá frete grátis acima de R$ 119 em São Paulo, de R$ 149 no Espírito Santo, no Rio de Janeiro e em Minas Gerais, de R$ 169 no Sul e no Centro-Oeste, de R$ 199 no Nordeste e de R$ 259 no Norte. A barra do carrinho conta o valor dos produtos antes do cupom; abaixo do mínimo, o valor e o prazo aparecem no checkout depois do CEP.',
+          'O cupom não mexe no frete. A política da loja informa frete grátis acima de R$ 119 em São Paulo, de R$ 149 no Espírito Santo, no Rio de Janeiro e em Minas Gerais, de R$ 169 no Sul e no Centro-Oeste, de R$ 199 no Nordeste e de R$ 259 no Norte. O valor do frete, o prazo e o frete grátis do seu pedido aparecem pelo CEP na etapa de entrega do checkout.',
       },
       {
         question: "Como funciona a troca na Barbour's?",
@@ -5618,7 +5612,6 @@ const STORE_COUPONS: Coupon[] = [
         publishedAt: '2026-11-18',
       },
       {
-        title: "Barbour's Beauty é boa? O que a página, as avaliações e o Reclame Aqui mostram",
         url: '/reviews/barbours-e-boa',
         type: 'review',
         publishedAt: '2026-11-18',
