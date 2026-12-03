@@ -37,11 +37,11 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "O Starlink Viagem oferece duas modalidades, 100 GB ou Ilimitado, e ambas servem para viagens dentro do país. Caso queira atravessar as fronteiras, só o Ilimitado serve. Pausar o serviço ainda gera uma pequena despesa. Clientes novos recebem R$ 200 de bônus cadastrando-se através do nosso link (sem pausar nos primeiros 2 meses)."
+        "O Starlink Viagem oferece duas modalidades, 100 GB ou Ilimitado, e ambas servem para viagens dentro do país. Caso queira atravessar as fronteiras, só o Ilimitado serve. Pausar o serviço ainda gera uma pequena despesa. Clientes novos recebem R$ 200 / 45 € (Portugal) de bônus cadastrando-se através do nosso link (sem pausar nos primeiros 2 meses)."
       ],
       "links": [
         {
-          "label": "Ver planos Viagem e o bônus de R$ 200",
+          "label": "Ver planos Viagem e o bônus de R$ 200 / 45 €",
           "href": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
           "sponsored": true
         }
@@ -228,7 +228,7 @@
   ],
   "cta": {
     "text": "O pedido abre em starlink.com pelo link de indicação, com os planos Viagem e a antena do seu endereço. O crédito de R$ 200 entra na fatura depois de dois meses seguidos num plano de alta velocidade.",
-    "label": "Ver planos Viagem e o bônus de R$ 200",
+    "label": "Ver planos Viagem e o bônus de R$ 200 / 45 €",
     "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
     "sponsored": true
   }

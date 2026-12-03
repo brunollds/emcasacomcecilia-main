@@ -26,7 +26,7 @@
   "metaDescription": "Starlink Roam: the 100GB works in your home region, Unlimited in 160+ countries. In-motion use up to 160 km/h where allowed, and a paid standby mode.",
   "publishedAt": "November 28, 2026",
   "publishedAtISO": "2026-11-28",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -38,7 +38,7 @@
     {
       "heading": "Quick answer",
       "paragraphs": [
-        "Starlink Roam 100GB, from $55 a month in the US, suits trips inside your home country or region; to go beyond it, only Unlimited works, from $175. A new customer who orders through the link gets a $100 bonus in the US (£40 in the UK) after activating the kit and staying 60 days in a row on a high-speed plan, and pausing in that period interrupts the referral."
+        "Starlink Roam comes in two plans, 100GB or Unlimited, and both work for trips within your country or region. To go beyond that, only Unlimited works. Pausing the service still costs a small fee. New customers get a $100 (US) / £40 (UK) bonus when they sign up through our link (as long as you don’t pause in the first 2 months)."
       ],
       "links": [
         {
@@ -51,7 +51,7 @@
     {
       "heading": "Roam 100GB or Unlimited: what changes between the plans",
       "paragraphs": [
-        "Your home region decides between the two plans. The 100GB is for use in your registered home country or its pooled region (US and Canada, or Europe); Unlimited is the only Roam plan that works beyond it, in more than 160 countries and territories, up to 30 days at a time.",
+        "Many people comparing the 2 plans only look at the data limit and forget about the geographic limit: Unlimited is the only Roam plan that works outside your home country and its region, in more than 160 countries and territories, for up to 30 days at a time. That pooled region is the US plus Canada, or Europe.",
         "Both advertise up to 300 Mbps or more, with no speed guarantee. The difference is what happens after the 100GB: Starlink says the connection continues at low speed, enough for email, messages and calls, while streaming, large downloads and video calls are limited. The page itself estimates that 100GB lasts about a week of typical use. A weekend a month at the cabin or on the road fits in the 100GB; by Starlink’s own math, anyone working from the road all month goes over.",
         "Inside the pooled region, Unlimited has no 30-day limit, although Starlink may ask you to transfer the account if long-term use happens in another country. Outside the region, Unlimited needs you to complete the travel registration before using Starlink outside your account’s country or region, and after 30 days away there are three ways out: return to your home country or region (the count resets), transfer the account to the new country or switch to a global business plan. The US page also sells a Roam 300GB, from $80 a month, which sits between the two for anyone who goes past 100GB without leaving the region; the UK page sells only the 100GB and Unlimited."
       ],
@@ -183,7 +183,7 @@
         "For trips inside your own country or region a few times a year, Roam 100GB does the job and costs far less than Unlimited; in the US, anyone who goes past 100GB without leaving the region can look at the Roam 300GB, from $80, which sits between the two. Anyone who will leave the pooled region, or needs video every day on the road, should take Unlimited.",
         "If the dish will stay at one address, Roam is wasted money: the way to go is a Residential plan, explained in the guide [Residential 100, 200 Mbps or Max](/en/reviews/starlink-residential-100-200-mbps-or-max). For the open sea, neither plan is enough alone; you need Starlink Maritime or the maritime mode of Unlimited."
       ],
-      "emphasis": "For most trips inside your own country or region, the 100GB is enough. Unlimited only pays off beyond the region or for daily video work."
+      "emphasis": "Of course it depends on how much you need it: as long as you don’t have to handle large files or play video games while traveling, the 100GB plan is enough. Unlimited is the only viable option for anyone moving not just within their country or region, but beyond it."
     },
     {
       "heading": "Frequently asked questions",

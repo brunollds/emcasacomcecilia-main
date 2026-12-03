@@ -26,7 +26,7 @@
   "metaDescription": "Starlink Roaming: il 100 GB vale in Italia ed Europa, l'Illimitato in oltre 160 paesi. Uso in movimento dove autorizzato; la pausa è a pagamento.",
   "publishedAt": "28 novembre 2026",
   "publishedAtISO": "2026-11-28",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -38,7 +38,7 @@
     {
       "heading": "Risposta rapida",
       "paragraphs": [
-        "Lo Starlink Roaming 100 GB, da 45 € al mese in Italia, va bene se viaggi in Italia o nella regione europea raggruppata; per uscirne serve l'Illimitato, da 95 €, fino a 30 giorni per volta. Il nuovo cliente che ordina dal link riceve 45 € di bonus in Italia (credito in fattura) dopo aver attivato il kit e restato 60 giorni consecutivi su un piano ad alta velocità, e mettere in pausa in quel periodo interrompe l'invito."
+        "Starlink Roaming offre due piani, 100 GB o Illimitato, e tutti e due vanno bene per i viaggi nel tuo paese o nella tua regione. Per andare oltre, serve l'Illimitato. Mettere in pausa il servizio costa comunque una piccola cifra. I nuovi clienti ricevono 45 € di bonus (Italia) registrandosi dal nostro link (senza metterlo in pausa nei primi 2 mesi)."
       ],
       "links": [
         {
@@ -51,7 +51,7 @@
     {
       "heading": "Roaming 100 GB o Illimitato: cosa cambia tra i piani",
       "paragraphs": [
-        "A decidere tra i due piani è il confine. Il 100 GB è per muoversi nel proprio paese di origine e nella regione europea raggruppata, che comprende tra gli altri Austria, Francia, Germania, Italia, Portogallo, Spagna, Svizzera e Regno Unito; l'Illimitato è l'unico piano Roaming che funziona anche fuori da quella regione, in oltre 160 paesi e territori, fino a 30 giorni per volta.",
+        "Molti, confrontando i 2 piani, guardano solo il limite di dati e dimenticano il limite geografico: l'Illimitato è l'unico piano Roaming che funziona fuori dal tuo paese di origine e dalla sua regione, in oltre 160 paesi e territori, fino a 30 giorni per volta. In Europa la regione raggruppata comprende tra gli altri Austria, Francia, Germania, Italia, Portogallo, Spagna, Svizzera e Regno Unito.",
         "Entrambi annunciano fino a 300 Mbps o più, senza velocità garantita. La differenza sta in cosa succede dopo i 100 GB: Starlink dice che la connessione continua a bassa velocità, sufficiente per e-mail, messaggi e chiamate, mentre streaming, download grandi e videochiamate vengono limitati. La stessa pagina calcola che i 100 GB durino circa una settimana di uso normale. Chi passa un weekend al mese in campagna o in giro rientra nei 100 GB; secondo il calcolo di Starlink, chi lavora dalla strada tutto il mese supera la soglia.",
         "Per usare l'Illimitato fuori dalla regione, Starlink chiede di fare la registrazione di viaggio prima di usare Starlink fuori dal paese o dalla regione dell'account. Dentro la regione europea l'Illimitato non ha il limite dei 30 giorni, anche se Starlink può chiedere il trasferimento dell'account se l'uso prolungato avviene in un altro paese. Passati i 30 giorni fuori regione le strade sono tre: tornare nel paese di origine (il conteggio si azzera), trasferire l'account nel nuovo paese o passare a un piano business globale. Il Roaming 300 GB compare nell'elenco dei piani dell'invito, ma la pagina italiana vende solo il 100 GB e l'Illimitato."
       ],
@@ -183,7 +183,7 @@
         "Per viaggiare in Italia e in Europa qualche volta all'anno il Roaming 100 GB basta e costa poco più della metà dell'Illimitato. Chi esce dalla regione europea, o ha bisogno di video ogni giorno in viaggio, resta con l'Illimitato.",
         "Se l'antenna resta a un indirizzo solo, il Roaming è denaro sprecato: la strada è un piano Residenziale, spiegato nella guida [Residenziale 100, 200 Mbps o Max](/it/reviews/piani-starlink-100-200-mbps-o-max). Per l'alto mare nessuno dei due basta da solo: serve Starlink Marittimo o la modalità marittima dell'Illimitato."
       ],
-      "emphasis": "Per la maggior parte dei viaggi in Italia e in Europa il 100 GB basta. L'Illimitato si ripaga solo fuori regione o con il lavoro quotidiano in video."
+      "emphasis": "Dipende, ovviamente, da quanto ti serve: se non devi gestire file grandi né giocare ai videogiochi in viaggio, il piano da 100 GB basta. L'Illimitato è l'unica opzione sensata per chi si sposta non solo nel proprio paese o nella propria regione, ma oltre."
     },
     {
       "heading": "Domande frequenti",

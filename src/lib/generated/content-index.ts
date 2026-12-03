@@ -355565,7 +355565,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Testei a Starlink Mini X com Mini Roteador no Residencial Max: ativação em 15 a 20 min, 200 Mbps no 1º teste na varanda e sinal Wi-Fi em paredes grossas.",
     "publishedAt": "26 de novembro de 2026",
     "publishedAtISO": "2026-11-26",
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/starlink/starlink-mini-x-teste-em-casa-hero-pt.webp",
@@ -355617,7 +355617,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Starlink Mini X com Mini Roteador entregou internet estável em 15 a 20 minutos e bateu 200 Mbps no primeiro teste na varanda, servindo bem contra fibra instável. Novos clientes recebem crédito de R$ 200 no Brasil ou 45 € em Portugal, além das promoções na antena e na mensalidade."
+          "Em menos de 20 minutos já tínhamos instalado e configurado nossa antena. No primeiro teste de velocidade chegamos a 200 Mbps (download, no plano Max), servindo bem contra fibra instável. Clientes novos recebem R$ 200 / 45 € (Portugal) de bônus cadastrando-se através do nosso link (sem pausar nos primeiros 2 meses)."
         ],
         "links": [
           {
@@ -355869,7 +355869,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "I tested Starlink Mini X with Router Mini at home: 15-20 min setup, 200 Mbps on 1st test on the balcony and Wi-Fi reach through thick walls.",
     "publishedAt": "November 26, 2026",
     "publishedAtISO": "2026-11-26",
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -355922,7 +355922,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quick answer",
         "paragraphs": [
-          "Starlink Mini X with a Router Mini got me online in 15 to 20 minutes and hit 200 Mbps on my first balcony test, making a solid backup for unstable local fiber. New customers get a US$ 100 credit in the US or £40 in the UK, plus any promotions running on the kit and the monthly plan."
+          "In under 20 minutes we had our dish installed and set up. On the first speed test we hit 200 Mbps (download, on the Max plan), which makes it a solid backup for unstable fiber. New customers get a US$ 100 / £40 (UK) bonus when they sign up through our link (as long as you don’t pause in the first 2 months)."
         ],
         "links": [
           {
@@ -356174,7 +356174,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Probé Starlink Mini X con Router Mini en Residencial Max: activación en 15 a 20 min, 200 Mbps en 1.ª prueba en el balcón y Wi-Fi tras muros gruesos.",
     "publishedAt": "26 de noviembre de 2026",
     "publishedAtISO": "2026-11-26",
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -356227,7 +356227,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Respuesta rápida",
         "paragraphs": [
-          "Starlink Mini X con Router Mini me dio internet estable en 15 a 20 minutos y alcanzó 200 Mbps en la primera prueba en el balcón frente a una fibra inestable. Los nuevos clientes en España reciben un crédito de 45 €, además de las promociones que estén vigentes para el kit y la mensualidad."
+          "En menos de 20 minutos ya teníamos la antena instalada y configurada. En la primera prueba de velocidad llegamos a 200 Mbps (descarga, con el plan Max), un buen respaldo frente a una fibra inestable. Los clientes nuevos reciben 45 € de bonificación (España) al registrarse con nuestro enlace (sin pausar en los primeros 2 meses)."
         ],
         "links": [
           {
@@ -356479,7 +356479,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "J'ai testé Starlink Mini X avec Routeur Mini chez moi : activation en 15 à 20 min, 200 Mbps au 1er essai sur le balcon et Wi-Fi à travers murs épais.",
     "publishedAt": "26 novembre 2026",
     "publishedAtISO": "2026-11-26",
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -356532,7 +356532,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Réponse rapide",
         "paragraphs": [
-          "La Starlink Mini X avec Routeur Mini m'a donné une connexion stable en 15 à 20 minutes et a atteint 200 Mbps au premier essai sur le balcon face à une fibre instable. Les nouveaux clients en France reçoivent un crédit de 45 €, en plus des promotions en vigueur pour le kit et l'abonnement mensuel."
+          "En moins de 20 minutes, notre antenne était installée et configurée. Au premier test de débit, nous avons atteint 200 Mbps (téléchargement, sur le forfait Max), un bon secours face à une fibre instable. Les nouveaux clients reçoivent 45 € de bonus (France) en s’inscrivant par notre lien (sans pause pendant les 2 premiers mois)."
         ],
         "links": [
           {
@@ -356837,7 +356837,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Schnelle Antwort",
         "paragraphs": [
-          "Starlink Mini X mit Router Mini lieferte mir in 15 bis 20 Minuten stabiles Internet und erreichte im ersten Balkontest 200 Mbit/s als Absicherung gegen unzuverlässige Glasfaser. Neukunden in Deutschland erhalten eine Gutschrift von 45 €, Rabatte für Neukunden gibt es an manchen Adressen; das aktuelle Angebot steht im [Ratgeber zum aktuellen Angebot](/de/reviews/starlink-black-friday-angebot)."
+          "In weniger als 20 Minuten hatten wir unsere Antenne installiert und eingerichtet. Beim ersten Geschwindigkeitstest kamen wir auf 200 Mbit/s (Download, im Max-Tarif), eine gute Absicherung gegen instabile Glasfaser. Neukunden erhalten 45 € Bonus (Deutschland), wenn sie sich über unseren Link anmelden (ohne Pause in den ersten 2 Monaten)."
         ],
         "links": [
           {
@@ -357142,7 +357142,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Risposta rapida",
         "paragraphs": [
-          "Starlink Mini X con Router Mini mi ha dato connessione stabile in 15-20 minuti toccando 200 Mbps al primo test dal balcone contro una fibra instabile. I nuovi clienti in Italia ricevono un credito di 45 €, oltre alle eventuali promozioni per indirizzo sul kit e sul canone mensile."
+          "In meno di 20 minuti avevamo già installato e configurato la nostra antenna. Al primo test di velocità abbiamo raggiunto 200 Mbps (download, con il piano Max), una buona riserva quando la fibra è instabile. I nuovi clienti ricevono 45 € di bonus (Italia) registrandosi dal nostro link (senza metterlo in pausa nei primi 2 mesi)."
         ],
         "links": [
           {
@@ -357447,7 +357447,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "빠른 답변",
         "paragraphs": [
-          "스타링크 Mini X와 Mini 라우터 조합은 15~20분 만에 개통되어 베란다 첫 측정에서 200 Mbps를 기록하며 불안정한 광랜의 든든한 대안이 되었습니다. 한국 신규 고객은 65,000원 크레딧을 받으며, 키트 가격과 월 요금은 주문 화면에서 확인하세요."
+          "20분도 안 돼서 안테나 설치와 설정을 끝냈습니다. 첫 속도 테스트에서 200 Mbps(다운로드, Max 플랜)가 나와 불안정한 광랜의 대비책으로 충분했습니다. 신규 고객은 저희 링크로 가입하면 65,000원(한국) 보너스를 받습니다(처음 2개월 동안 일시정지하지 않을 경우)."
         ],
         "links": [
           {
@@ -357699,7 +357699,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink Mini Xとミニルーター自宅実機レビュー：15〜20分で開通、初回実測200 Mbpsと2 GBの安定アップロード、厚い壁の室内Wi-Fi検証。",
     "publishedAt": "2026年11月26日",
     "publishedAtISO": "2026-11-26",
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -357752,7 +357752,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "クイックアンサー",
         "paragraphs": [
-          "Starlink Mini Xとミニルーターは15〜20分で安定開通し、ベランダ初回計測で200 Mbpsを記録して不安定な光回線の備えになりました。日本の新規のお客様は 7,000 円のクレジットを受け取れ、キットと月額料金に適用中のキャンペーンも利用できます。"
+          "20分もかからずに、アンテナの設置と設定が終わりました。最初の速度テストでは200 Mbps（ダウンロード、Maxプラン）が出て、不安定な光回線のバックアップとして十分使えます。新規のお客様は、私たちのリンクから登録すると7,000円（日本）のボーナスを受け取れます（最初の2か月は一時停止しないこと）。"
         ],
         "links": [
           {
@@ -358057,7 +358057,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "Starlink Mini X 搭配 Mini 路由器在 15 至 20 分鐘內完成穩定連網，陽台首測跑出 200 Mbps，能作為不穩家用光纖的可靠備援。馬來西亞新客戶可獲得 RM 180 抵免。"
+          "不到 20 分鐘，我們就把天線裝好並設定完成。第一次測速就跑到了 200 Mbps（下載，Max 方案），拿來備援不穩定的光纖很合適。新客戶透過我們的連結註冊，可獲得 RM 180（馬來西亞）獎勵（前 2 個月內不暫停）。"
         ],
         "links": [
           {
@@ -358362,7 +358362,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "Starlink Mini X 搭配 Mini 路由器在 15 至 20 分钟内稳定上线，阳台首测跑出 200 Mbps，适合作为不稳家用光纤的可靠备援。马来西亚新客户通过推荐链接下单，满两个完整计费周期后可获得 RM 180 抵扣。"
+          "不到 20 分钟，我们就把天线装好并设置完成。第一次测速就跑到了 200 Mbps（下载，Max 方案），用来备援不稳定的光纤很合适。新客户通过我们的链接注册，可获得 RM 180（马来西亚）奖励（前 2 个月内不暂停）。"
         ],
         "links": [
           {
@@ -358614,7 +358614,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "اختبار منزلي لطقم Starlink Mini X مع راوتر ميني: التفعيل في 15 إلى 20 دقيقة، 200 ميجابت بأول فحص، ورفع مستقر بحجم 2 جيجابايت.",
     "publishedAt": "26 نوفمبر 2026",
     "publishedAtISO": "2026-11-26",
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -358667,7 +358667,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "الإجابة السريعة",
         "paragraphs": [
-          "وفّر لي طقم Starlink Mini X مع راوتر ميني اتصالًا مستقرًا خلال 15 إلى 20 دقيقة وحقق 200 ميجابت في أول فحص على الشرفة كبديل للألياف المتقطعة. يحصل العملاء الجدد على رصيد قدره 160 ر.ق. في قطر أو 150 د.إ. في الإمارات، إضافة إلى العروض السارية على الطقم والاشتراك الشهري."
+          "في أقل من 20 دقيقة كنا قد ركّبنا الطبق وضبطناه. وفي أول فحص للسرعة وصلنا إلى 200 ميجابت (تنزيلًا، على باقة Max)، وهو بديل جيد للألياف غير المستقرة. يحصل العملاء الجدد على مكافأة 160 ر.ق. (قطر) / 150 د.إ. (الإمارات) عند التسجيل عبر رابطنا (دون إيقاف مؤقت في أول شهرين)."
         ],
         "links": [
           {
@@ -370907,11 +370907,11 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O Starlink Viagem oferece duas modalidades, 100 GB ou Ilimitado, e ambas servem para viagens dentro do país. Caso queira atravessar as fronteiras, só o Ilimitado serve. Pausar o serviço ainda gera uma pequena despesa. Clientes novos recebem R$ 200 de bônus cadastrando-se através do nosso link (sem pausar nos primeiros 2 meses)."
+          "O Starlink Viagem oferece duas modalidades, 100 GB ou Ilimitado, e ambas servem para viagens dentro do país. Caso queira atravessar as fronteiras, só o Ilimitado serve. Pausar o serviço ainda gera uma pequena despesa. Clientes novos recebem R$ 200 / 45 € (Portugal) de bônus cadastrando-se através do nosso link (sem pausar nos primeiros 2 meses)."
         ],
         "links": [
           {
-            "label": "Ver planos Viagem e o bônus de R$ 200",
+            "label": "Ver planos Viagem e o bônus de R$ 200 / 45 €",
             "href": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
             "sponsored": true
           }
@@ -371098,7 +371098,7 @@ const reviewsChunk3: unknown[] = [
     ],
     "cta": {
       "text": "O pedido abre em starlink.com pelo link de indicação, com os planos Viagem e a antena do seu endereço. O crédito de R$ 200 entra na fatura depois de dois meses seguidos num plano de alta velocidade.",
-      "label": "Ver planos Viagem e o bônus de R$ 200",
+      "label": "Ver planos Viagem e o bônus de R$ 200 / 45 €",
       "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
       "sponsored": true
     }
@@ -371131,7 +371131,7 @@ const reviewsChunk3: unknown[] = [
     "metaDescription": "Starlink Roam: the 100GB works in your home region, Unlimited in 160+ countries. In-motion use up to 160 km/h where allowed, and a paid standby mode.",
     "publishedAt": "November 28, 2026",
     "publishedAtISO": "2026-11-28",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -371143,7 +371143,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Quick answer",
         "paragraphs": [
-          "Starlink Roam 100GB, from $55 a month in the US, suits trips inside your home country or region; to go beyond it, only Unlimited works, from $175. A new customer who orders through the link gets a $100 bonus in the US (£40 in the UK) after activating the kit and staying 60 days in a row on a high-speed plan, and pausing in that period interrupts the referral."
+          "Starlink Roam comes in two plans, 100GB or Unlimited, and both work for trips within your country or region. To go beyond that, only Unlimited works. Pausing the service still costs a small fee. New customers get a $100 (US) / £40 (UK) bonus when they sign up through our link (as long as you don’t pause in the first 2 months)."
         ],
         "links": [
           {
@@ -371156,7 +371156,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Roam 100GB or Unlimited: what changes between the plans",
         "paragraphs": [
-          "Your home region decides between the two plans. The 100GB is for use in your registered home country or its pooled region (US and Canada, or Europe); Unlimited is the only Roam plan that works beyond it, in more than 160 countries and territories, up to 30 days at a time.",
+          "Many people comparing the 2 plans only look at the data limit and forget about the geographic limit: Unlimited is the only Roam plan that works outside your home country and its region, in more than 160 countries and territories, for up to 30 days at a time. That pooled region is the US plus Canada, or Europe.",
           "Both advertise up to 300 Mbps or more, with no speed guarantee. The difference is what happens after the 100GB: Starlink says the connection continues at low speed, enough for email, messages and calls, while streaming, large downloads and video calls are limited. The page itself estimates that 100GB lasts about a week of typical use. A weekend a month at the cabin or on the road fits in the 100GB; by Starlink’s own math, anyone working from the road all month goes over.",
           "Inside the pooled region, Unlimited has no 30-day limit, although Starlink may ask you to transfer the account if long-term use happens in another country. Outside the region, Unlimited needs you to complete the travel registration before using Starlink outside your account’s country or region, and after 30 days away there are three ways out: return to your home country or region (the count resets), transfer the account to the new country or switch to a global business plan. The US page also sells a Roam 300GB, from $80 a month, which sits between the two for anyone who goes past 100GB without leaving the region; the UK page sells only the 100GB and Unlimited."
         ],
@@ -371288,7 +371288,7 @@ const reviewsChunk3: unknown[] = [
           "For trips inside your own country or region a few times a year, Roam 100GB does the job and costs far less than Unlimited; in the US, anyone who goes past 100GB without leaving the region can look at the Roam 300GB, from $80, which sits between the two. Anyone who will leave the pooled region, or needs video every day on the road, should take Unlimited.",
           "If the dish will stay at one address, Roam is wasted money: the way to go is a Residential plan, explained in the guide [Residential 100, 200 Mbps or Max](/en/reviews/starlink-residential-100-200-mbps-or-max). For the open sea, neither plan is enough alone; you need Starlink Maritime or the maritime mode of Unlimited."
         ],
-        "emphasis": "For most trips inside your own country or region, the 100GB is enough. Unlimited only pays off beyond the region or for daily video work."
+        "emphasis": "Of course it depends on how much you need it: as long as you don’t have to handle large files or play video games while traveling, the 100GB plan is enough. Unlimited is the only viable option for anyone moving not just within their country or region, but beyond it."
       },
       {
         "heading": "Frequently asked questions",
@@ -371367,7 +371367,7 @@ const reviewsChunk3: unknown[] = [
     "metaDescription": "Starlink Itinerante: el 100 GB vale en tu región, el Ilimitado en más de 160 países. Uso en movimiento hasta 160 km/h donde se permite; pausa de pago.",
     "publishedAt": "28 de noviembre de 2026",
     "publishedAtISO": "2026-11-28",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -371379,7 +371379,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Respuesta rápida",
         "paragraphs": [
-          "Starlink Itinerante 100 GB, desde 45 € al mes en España, sirve para viajar dentro de tu país o de la región europea; para ir más allá, solo el Ilimitado, desde 95 €. En España y en México la antena solo se puede usar con el vehículo parado en tierra. El cliente nuevo que pide por el enlace recibe 45 € de bonificación en la factura (en México, confírmalo en el pedido) tras activar el kit y pasar 60 días seguidos en un plan de alta velocidad, y pausar en ese plazo interrumpe el referido."
+          "Starlink Itinerante ofrece dos planes, 100 GB o Ilimitado, y los dos sirven para viajes dentro de tu país o región. Para ir más allá, solo sirve el Ilimitado. Pausar el servicio también tiene un pequeño coste. Los clientes nuevos reciben 45 € de bonificación (España) al registrarse con nuestro enlace (sin pausar en los primeros 2 meses)."
         ],
         "links": [
           {
@@ -371392,7 +371392,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Itinerante 100 GB o Ilimitado: qué cambia entre los planes",
         "paragraphs": [
-          "Tu región decide entre los dos planes. El 100 GB es para usar en tu país de origen registrado o en su región agrupada (en Europa, la lista de Starlink incluye España, Francia, Alemania, Italia, Portugal, Suiza y el Reino Unido, entre otros); el Ilimitado es el único plan Itinerante que sirve fuera de ella, en más de 160 países y territorios, hasta 30 días cada vez.",
+          "Mucha gente, al comparar los 2 planes, se fija solo en el límite de datos y se olvida del límite geográfico: el Ilimitado es el único plan Itinerante que funciona fuera de tu país de origen y de su región, en más de 160 países y territorios, hasta 30 días cada vez. En Europa, esa región agrupada incluye, según Starlink, España, Francia, Alemania, Italia, Portugal, Suiza y el Reino Unido, entre otros países.",
           "Los dos anuncian hasta 300 Mbps o más, sin garantía de velocidad. La diferencia está en lo que pasa después de los 100 GB: Starlink informa de que la conexión continúa a baja velocidad, suficiente para correo, mensajes y llamadas, y que limita el streaming, las descargas grandes y las videollamadas. La propia página calcula que los 100 GB duran cerca de una semana de uso normal. Un fin de semana al mes en el campo o en la carretera cabe en el 100 GB; según la cuenta de Starlink, quien trabaja desde la carretera todo el mes se pasa.",
           "Dentro de la región agrupada, el Ilimitado no tiene el límite de 30 días, aunque Starlink puede pedir el traslado de la cuenta si el uso prolongado ocurre en otro país. Fuera de la región, el Ilimitado pide hacer el registro de viaje antes de usar la Starlink fuera del país o de la región de la cuenta y, pasados los 30 días fuera, hay tres salidas: volver a tu país o región (la cuenta se pone a cero), trasladar la cuenta al nuevo país o pasar a un plan empresarial global. El Itinerante 300 GB aparece en la lista de planes del referido, pero la página española vende solo el 100 GB y el Ilimitado."
         ],
@@ -371525,7 +371525,7 @@ const reviewsChunk3: unknown[] = [
           "Para viajar unas veces al año dentro de tu país o de tu región, el Itinerante 100 GB resuelve y cuesta menos de la mitad que el Ilimitado. Quien vaya a salir de la región, o necesite vídeo a diario en la carretera, se queda con el Ilimitado.",
           "Si la antena va a quedarse en una sola dirección, el Itinerante es dinero tirado: el camino es un plan Residencial, explicado en la guía [Residencial 100, 200 Mbps o Max](/es/reviews/planes-starlink-100-200-mbps-o-max). Para alta mar, ninguno de los dos basta solo; hace falta Starlink Marítimo o el modo marítimo del Ilimitado."
         ],
-        "emphasis": "Para la mayoría de los viajes dentro de tu país o región, el 100 GB basta. El Ilimitado solo compensa fuera de la región o con trabajo diario en vídeo."
+        "emphasis": "Claro que depende de lo que necesites: mientras no tengas que manejar archivos grandes ni jugar a videojuegos en el viaje, el plan de 100 GB basta. El Ilimitado es la única opción viable para quien se va a desplazar no solo dentro de su país o región, sino más allá."
       },
       {
         "heading": "Preguntas frecuentes",
@@ -371604,7 +371604,7 @@ const reviewsChunk3: unknown[] = [
     "metaDescription": "Starlink Itinérance : 100 Go dans votre région, Illimité dans plus de 160 pays. Usage en mouvement jusqu’à 160 km/h là où c’est autorisé ; pause payante.",
     "publishedAt": "28 novembre 2026",
     "publishedAtISO": "2026-11-28",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -371616,7 +371616,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Réponse rapide",
         "paragraphs": [
-          "Le forfait Starlink Itinérance 100 Go, à partir de 45 € par mois en France, convient aux trajets dans votre pays ou dans la région européenne ; au-delà, seul l’Illimité fonctionne, à partir de 95 €. Le nouveau client qui commande par le lien reçoit 45 € de bonus en France (crédit sur la facture) après avoir activé le kit et passé 60 jours d’affilée sur un forfait haut débit, et la pause pendant cette période interrompt le parrainage."
+          "Starlink Itinérance propose deux forfaits, 100 Go ou Illimité, et les deux conviennent aux voyages dans votre pays ou votre région. Pour aller au-delà, seul l’Illimité convient. Mettre le service en pause entraîne tout de même de petits frais. Les nouveaux clients reçoivent 45 € de bonus (France) en s’inscrivant par notre lien (sans pause pendant les 2 premiers mois)."
         ],
         "links": [
           {
@@ -371629,7 +371629,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Itinérance 100 Go ou Illimité : ce qui change entre les forfaits",
         "paragraphs": [
-          "Votre région tranche entre les deux forfaits. Le 100 Go sert dans votre pays d’origine enregistré ou dans sa région regroupée (en Europe, la liste de Starlink comprend notamment l’Espagne, la France, l’Allemagne, l’Italie, le Portugal, la Suisse et le Royaume-Uni) ; l’Illimité est le seul forfait Itinérance qui fonctionne au-delà, dans plus de 160 pays et territoires, jusqu’à 30 jours à la fois.",
+          "Beaucoup de gens, en comparant les 2 forfaits, ne regardent que la limite de données et oublient la limite géographique : l’Illimité est le seul forfait Itinérance qui fonctionne hors de votre pays d’origine et de sa région, dans plus de 160 pays et territoires, jusqu’à 30 jours à la fois. En Europe, cette région regroupée comprend notamment, selon Starlink, l’Espagne, la France, l’Allemagne, l’Italie, le Portugal, la Suisse et le Royaume-Uni.",
           "Les deux annoncent jusqu’à 300 Mbit/s ou plus, sans garantie de débit. La différence tient à ce qui se passe après les 100 Go : Starlink indique que la connexion continue à bas débit, suffisant pour les e-mails, les messages et les appels, tandis que le streaming, les gros téléchargements et la visioconférence sont limités. La page elle-même estime que les 100 Go durent environ une semaine d’usage courant. Un week-end par mois à la campagne ou sur la route tient dans les 100 Go ; selon le calcul de Starlink, qui travaille depuis la route tout le mois dépasse.",
           "Dans la région regroupée, l’Illimité n’a pas la limite de 30 jours, mais Starlink peut demander le transfert du compte si l’usage prolongé a lieu dans un autre pays. Hors de la région, l’Illimité exige de faire l’enregistrement de voyage avant d’utiliser Starlink hors du pays ou de la région du compte et, passés 30 jours à l’étranger, il reste trois issues : revenir dans votre pays ou région (le compteur repart à zéro), transférer le compte vers le nouveau pays ou passer à un forfait professionnel mondial. L’Itinérance 300 Go figure dans la liste des forfaits du parrainage, mais la page française ne vend que le 100 Go et l’Illimité."
         ],
@@ -371761,7 +371761,7 @@ const reviewsChunk3: unknown[] = [
           "Pour voyager quelques fois par an dans votre pays ou votre région, l’Itinérance 100 Go suffit et coûte moins de la moitié de l’Illimité. Qui doit sortir de la région, ou a besoin de vidéo tous les jours sur la route, prend l’Illimité.",
           "Si l’antenne reste à une seule adresse, l’Itinérance est de l’argent perdu : la voie est un forfait Résidentiel, expliqué dans le guide [Résidentiel 100, 200 Mbit/s ou Max](/fr/reviews/forfaits-starlink-100-200-mbps-ou-max). Pour la haute mer, aucun des deux ne suffit seul ; il faut Starlink Maritime ou le mode maritime de l’Illimité."
         ],
-        "emphasis": "Pour la plupart des voyages dans votre pays ou votre région, le 100 Go suffit. L’Illimité ne se justifie qu’au-delà de la région ou pour du travail vidéo quotidien."
+        "emphasis": "Bien sûr, cela dépend de vos besoins : tant que vous n’avez pas à gérer de gros fichiers ni à jouer aux jeux vidéo en voyage, le forfait 100 Go suffit. L’Illimité est la seule option viable pour qui se déplace non seulement dans son pays ou sa région, mais au-delà."
       },
       {
         "heading": "Questions fréquentes",
@@ -371840,7 +371840,7 @@ const reviewsChunk3: unknown[] = [
     "metaDescription": "Starlink Reise-Tarif: 100 GB gelten in Ihrer Region, Unbegrenzt in über 160 Ländern. Nutzung in Bewegung bis 160 km/h, wo erlaubt; Pause kostenpflichtig.",
     "publishedAt": "28. November 2026",
     "publishedAtISO": "2026-11-28",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -371852,7 +371852,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Schnelle Antwort",
         "paragraphs": [
-          "Der Starlink Reise-Tarif 100 GB, ab 45 € im Monat in Deutschland, passt zu Fahrten innerhalb Ihres Landes oder der europäischen Region; darüber hinaus geht nur Unbegrenzt, ab 95 €. Ein Neukunde, der über den Link bestellt, erhält in Deutschland 45 € Bonus (Gutschrift auf der Rechnung), nachdem er das Kit aktiviert und 60 Tage am Stück in einem Hochgeschwindigkeits-Tarif geblieben ist; eine Pause in dieser Zeit unterbricht die Empfehlung."
+          "Den Starlink Reise-Tarif gibt es in zwei Varianten, 100 GB oder Unbegrenzt, und beide eignen sich für Reisen innerhalb Ihres Landes oder Ihrer Region. Wer darüber hinaus reisen will, braucht Unbegrenzt. Auch eine Pause kostet eine kleine Gebühr. Neukunden erhalten 45 € Bonus (Deutschland), wenn sie sich über unseren Link anmelden (ohne Pause in den ersten 2 Monaten)."
         ],
         "links": [
           {
@@ -371865,7 +371865,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Reise 100 GB oder Unbegrenzt: Was die Tarife unterscheidet",
         "paragraphs": [
-          "Ihre Region entscheidet zwischen den beiden Tarifen. Der 100-GB-Tarif gilt im registrierten Heimatland oder in dessen zusammengefasster Region (in Europa nennt die Starlink-Liste unter anderem Spanien, Frankreich, Deutschland, Italien, Portugal, die Schweiz und das Vereinigte Königreich); Unbegrenzt ist der einzige Reise-Tarif, der darüber hinaus funktioniert, in mehr als 160 Ländern und Gebieten, jeweils bis zu 30 Tage.",
+          "Viele vergleichen die 2 Tarife nur nach dem Datenlimit und vergessen das geografische Limit: Unbegrenzt ist der einzige Reise-Tarif, der außerhalb Ihres Heimatlandes und seiner Region funktioniert, in mehr als 160 Ländern und Gebieten, jeweils bis zu 30 Tage. In Europa gehören zu dieser zusammengefassten Region laut Starlink unter anderem Spanien, Frankreich, Deutschland, Italien, Portugal, die Schweiz und das Vereinigte Königreich.",
           "Beide werben mit bis zu 300 Mbit/s oder mehr, ohne Geschwindigkeitsgarantie. Der Unterschied liegt in dem, was nach den 100 GB passiert: Laut Starlink läuft die Verbindung mit niedriger Geschwindigkeit weiter, genug für E-Mail, Nachrichten und Anrufe, während Streaming, große Downloads und Videoanrufe eingeschränkt sind. Die Seite selbst schätzt, dass 100 GB für etwa eine Woche normaler Nutzung reichen. Ein Wochenende im Monat auf dem Land oder unterwegs passt in die 100 GB; nach Starlinks eigener Rechnung kommt, wer den ganzen Monat von unterwegs arbeitet, nicht damit aus.",
           "Innerhalb der zusammengefassten Region hat Unbegrenzt keine 30-Tage-Grenze, doch Starlink kann die Übertragung des Kontos verlangen, wenn die längere Nutzung in einem anderen Land stattfindet. Außerhalb der Region verlangt Unbegrenzt die Reiseregistrierung, bevor Sie Starlink außerhalb des Landes oder der Region des Kontos nutzen, und nach 30 Tagen im Ausland gibt es drei Auswege: ins Heimatland oder die Region zurückkehren (die Zählung beginnt neu), das Konto ins neue Land übertragen oder auf einen globalen Business-Tarif wechseln. Der Reise-Tarif 300 GB steht in der Liste der Empfehlungs-Tarife, doch die deutsche Seite verkauft nur 100 GB und Unbegrenzt."
         ],
@@ -371997,7 +371997,7 @@ const reviewsChunk3: unknown[] = [
           "Für Fahrten innerhalb Ihres Landes oder Ihrer Region einige Male im Jahr genügt der Reise-Tarif 100 GB und kostet weniger als die Hälfte von Unbegrenzt. Wer die Region verlässt oder täglich Video unterwegs braucht, nimmt Unbegrenzt.",
           "Bleibt die Antenne an einer Adresse, ist der Reise-Tarif rausgeworfenes Geld: Der Weg ist ein Wohnkunden-Tarif, erklärt im Ratgeber [Starlink-Tarife 100, 200 Mbit/s oder Max](/de/reviews/starlink-tarife-100-200-mbits-oder-max). Für die hohe See reicht keiner der beiden allein; es braucht Starlink Maritime oder den Seemodus von Unbegrenzt."
         ],
-        "emphasis": "Für die meisten Reisen innerhalb Ihres Landes oder Ihrer Region reichen die 100 GB. Unbegrenzt lohnt sich nur über die Region hinaus oder für tägliche Videoarbeit."
+        "emphasis": "Das hängt natürlich davon ab, was Sie brauchen: Solange Sie keine großen Dateien übertragen oder unterwegs Videospiele spielen müssen, reicht der 100-GB-Tarif. Unbegrenzt ist die einzige brauchbare Option für alle, die nicht nur innerhalb ihres Landes oder ihrer Region unterwegs sind, sondern darüber hinaus."
       },
       {
         "heading": "Häufige Fragen",
@@ -372076,7 +372076,7 @@ const reviewsChunk3: unknown[] = [
     "metaDescription": "Starlink Roaming: il 100 GB vale in Italia ed Europa, l'Illimitato in oltre 160 paesi. Uso in movimento dove autorizzato; la pausa è a pagamento.",
     "publishedAt": "28 novembre 2026",
     "publishedAtISO": "2026-11-28",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -372088,7 +372088,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Risposta rapida",
         "paragraphs": [
-          "Lo Starlink Roaming 100 GB, da 45 € al mese in Italia, va bene se viaggi in Italia o nella regione europea raggruppata; per uscirne serve l'Illimitato, da 95 €, fino a 30 giorni per volta. Il nuovo cliente che ordina dal link riceve 45 € di bonus in Italia (credito in fattura) dopo aver attivato il kit e restato 60 giorni consecutivi su un piano ad alta velocità, e mettere in pausa in quel periodo interrompe l'invito."
+          "Starlink Roaming offre due piani, 100 GB o Illimitato, e tutti e due vanno bene per i viaggi nel tuo paese o nella tua regione. Per andare oltre, serve l'Illimitato. Mettere in pausa il servizio costa comunque una piccola cifra. I nuovi clienti ricevono 45 € di bonus (Italia) registrandosi dal nostro link (senza metterlo in pausa nei primi 2 mesi)."
         ],
         "links": [
           {
@@ -372101,7 +372101,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Roaming 100 GB o Illimitato: cosa cambia tra i piani",
         "paragraphs": [
-          "A decidere tra i due piani è il confine. Il 100 GB è per muoversi nel proprio paese di origine e nella regione europea raggruppata, che comprende tra gli altri Austria, Francia, Germania, Italia, Portogallo, Spagna, Svizzera e Regno Unito; l'Illimitato è l'unico piano Roaming che funziona anche fuori da quella regione, in oltre 160 paesi e territori, fino a 30 giorni per volta.",
+          "Molti, confrontando i 2 piani, guardano solo il limite di dati e dimenticano il limite geografico: l'Illimitato è l'unico piano Roaming che funziona fuori dal tuo paese di origine e dalla sua regione, in oltre 160 paesi e territori, fino a 30 giorni per volta. In Europa la regione raggruppata comprende tra gli altri Austria, Francia, Germania, Italia, Portogallo, Spagna, Svizzera e Regno Unito.",
           "Entrambi annunciano fino a 300 Mbps o più, senza velocità garantita. La differenza sta in cosa succede dopo i 100 GB: Starlink dice che la connessione continua a bassa velocità, sufficiente per e-mail, messaggi e chiamate, mentre streaming, download grandi e videochiamate vengono limitati. La stessa pagina calcola che i 100 GB durino circa una settimana di uso normale. Chi passa un weekend al mese in campagna o in giro rientra nei 100 GB; secondo il calcolo di Starlink, chi lavora dalla strada tutto il mese supera la soglia.",
           "Per usare l'Illimitato fuori dalla regione, Starlink chiede di fare la registrazione di viaggio prima di usare Starlink fuori dal paese o dalla regione dell'account. Dentro la regione europea l'Illimitato non ha il limite dei 30 giorni, anche se Starlink può chiedere il trasferimento dell'account se l'uso prolungato avviene in un altro paese. Passati i 30 giorni fuori regione le strade sono tre: tornare nel paese di origine (il conteggio si azzera), trasferire l'account nel nuovo paese o passare a un piano business globale. Il Roaming 300 GB compare nell'elenco dei piani dell'invito, ma la pagina italiana vende solo il 100 GB e l'Illimitato."
         ],
@@ -372233,7 +372233,7 @@ const reviewsChunk3: unknown[] = [
           "Per viaggiare in Italia e in Europa qualche volta all'anno il Roaming 100 GB basta e costa poco più della metà dell'Illimitato. Chi esce dalla regione europea, o ha bisogno di video ogni giorno in viaggio, resta con l'Illimitato.",
           "Se l'antenna resta a un indirizzo solo, il Roaming è denaro sprecato: la strada è un piano Residenziale, spiegato nella guida [Residenziale 100, 200 Mbps o Max](/it/reviews/piani-starlink-100-200-mbps-o-max). Per l'alto mare nessuno dei due basta da solo: serve Starlink Marittimo o la modalità marittima dell'Illimitato."
         ],
-        "emphasis": "Per la maggior parte dei viaggi in Italia e in Europa il 100 GB basta. L'Illimitato si ripaga solo fuori regione o con il lavoro quotidiano in video."
+        "emphasis": "Dipende, ovviamente, da quanto ti serve: se non devi gestire file grandi né giocare ai videogiochi in viaggio, il piano da 100 GB basta. L'Illimitato è l'unica opzione sensata per chi si sposta non solo nel proprio paese o nella propria regione, ma oltre."
       },
       {
         "heading": "Domande frequenti",
@@ -372324,7 +372324,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "빠른 답변",
         "paragraphs": [
-          "스타링크 로밍(Roam) 100GB는 한국 안에서 이동하는 사람에게 맞고, 국경을 넘으려면 무제한이 필요하며 한 번에 최대 30일까지 쓸 수 있습니다. 한국에서는 육상 주행 중 사용이 금지되어 있어 차량을 세운 상태에서 쓰고, 주행 중에는 바다에서만 쓸 수 있습니다. 링크로 주문한 신규 고객은 키트를 활성화하고 고속 플랜에 60일 연속 가입하면 ₩65,000 보너스(주문 화면에서 확인)를 받고, 그 사이 일시정지하면 추천이 끊깁니다."
+          "스타링크 로밍은 100GB와 무제한 두 가지가 있고, 둘 다 국내 여행에 쓸 수 있습니다. 국경을 넘으려면 무제한만 가능합니다. 일시정지해도 약간의 비용이 듭니다. 신규 고객은 저희 링크로 가입하면 ₩65,000(한국) 보너스를 받습니다(처음 2개월 동안 일시정지하지 않을 경우)."
         ],
         "links": [
           {
@@ -372337,7 +372337,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "로밍 100GB vs 무제한: 플랜별 차이",
         "paragraphs": [
-          "두 플랜을 가르는 것은 국경입니다. 100GB는 등록한 본국 안에서 쓰는 플랜이고, 무제한은 그 밖에서 쓸 수 있는 유일한 로밍 플랜으로 160개 이상의 국가와 지역에서 한 번에 최대 30일까지 사용할 수 있습니다.",
+          "많은 분이 두 플랜을 비교할 때 데이터 한도만 보고 사용 가능 지역의 제한은 잊곤 합니다. 무제한은 등록한 본국 밖에서 쓸 수 있는 유일한 로밍 플랜으로, 160개 이상의 국가와 지역에서 한 번에 최대 30일까지 쓸 수 있습니다.",
           "두 플랜 모두 최대 300Mbps 이상을 내세우지만 속도는 보장되지 않습니다. 차이는 100GB를 다 쓴 뒤에 나타납니다. 스타링크에 따르면 연결은 저속으로 이어지며, 이메일과 메시지, 통화는 되고 스트리밍과 큰 다운로드, 화상통화는 제한됩니다. 같은 페이지는 100GB를 일반적인 사용으로 약 1주일 분량으로 계산합니다. 한 달에 한 번 주말 캠핑이나 차박을 가는 정도면 100GB 안에 들어오지만, 스타링크 계산대로라면 한 달 내내 이동하며 일하는 사람은 한도를 넘깁니다.",
           "해외나 계정의 국가·지역 밖에서 무제한을 쓰려면 사용 전에 스타링크 여행 등록을 해야 합니다. 해외에서 30일이 지나면 선택지는 세 가지입니다. 한국으로 돌아오거나(카운트가 초기화됩니다), 계정을 새 국가로 이전하거나, 글로벌 비즈니스 플랜으로 바꾸는 것입니다. 로밍 300GB는 추천 프로그램 대상 플랜 목록에 있지만, 한국 페이지에서 판매하는 것은 100GB와 무제한입니다."
         ],
@@ -372469,7 +372469,7 @@ const reviewsChunk3: unknown[] = [
           "한국 안에서 1년에 몇 번 여행하는 정도라면 로밍 100GB로 충분합니다. 국경을 넘거나 이동 중 매일 영상이 필요한 사람은 무제한을 써야 합니다.",
           "안테나를 한 주소에 계속 둘 거라면 로밍은 돈 낭비입니다. 맞는 것은 주거용 플랜이고, [주거용 100, 200Mbps, 맥스 비교 가이드](/ko/reviews/starlink-plans-100-200-max-ko)에서 설명합니다. 원양에서는 둘 다 단독으로는 부족하고, 스타링크 해상 플랜이나 무제한의 해상 모드가 필요합니다."
         ],
-        "emphasis": "한국 안 여행이라면 대부분 100GB로 충분합니다. 무제한은 국경을 넘을 때나 매일 영상으로 일할 때만 값을 합니다."
+        "emphasis": "물론 사용량과 필요에 따라 다릅니다. 큰 파일을 다루거나 여행 중 게임을 할 일이 없다면 100GB로 충분합니다. 국내뿐 아니라 국가 사이를 오가는 사람에게는 무제한이 유일한 현실적 선택입니다."
       },
       {
         "heading": "자주 묻는 질문",
@@ -372560,7 +372560,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "クイックアンサー",
         "paragraphs": [
-          "ポータブルプラン（Roam）の100GBは日本国内で使うためのプランで、国外に持ち出すなら無制限が必要です。日本では陸上での走行中の利用が禁止されているため、車で使うときは停車して使います。紹介リンクから注文した新規のお客様は、キットを有効化して高速プランに60日連続で加入すると、日本では7,000円のボーナス（請求へのクレジット）を受け取れ、その期間に一時停止すると紹介が途切れます。"
+          "Starlinkのポータブルプラン（Roam）には100GBと無制限の2種類があり、どちらも国内の旅行に使えます。国境を越えるなら、使えるのは無制限だけです。一時停止しても、わずかな費用はかかります。新規のお客様は、私たちのリンクから登録すると7,000円（日本）のボーナスを受け取れます（最初の2か月は一時停止しないこと）。"
         ],
         "links": [
           {
@@ -372573,7 +372573,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "ポータブル100GBと無制限：プランの違い",
         "paragraphs": [
-          "2つのプランを分けるのは国境です。100GBは自国内で使うプランで、無制限は国外で使えるポータブルプラン唯一の選択肢です。160以上の国と地域に対応し、1回につき最大30日まで利用できます。",
+          "多くの方は2つのプランを比べるとき、データ量の上限ばかり見て、使える地域の制限を忘れがちです。無制限は、登録した国の外で使えるポータブルプラン唯一の選択肢で、160以上の国と地域で、1回につき最大30日まで利用できます。",
           "どちらも最大300Mbps以上をうたっていますが、速度は保証されていません。違いが出るのは100GBを使い切ったあとです。Starlinkによると通信は低速のまま続き、メール、メッセージ、通話はできる一方で、動画のストリーミング、大きなダウンロード、ビデオ通話は制限されます。同ページは、100GBが通常の使い方で約1週間分としています。月に1回、週末にキャンプや車中泊に行く程度なら100GBに収まりますが、Starlinkの目安では、1か月ずっと移動先で仕事をする人は上限を超えます。",
           "無制限を国外や、アカウントの国・地域の外で使うには、使う前にStarlinkの旅行登録をする必要があります。国外で30日を過ぎたときの選択肢は3つあります。日本に戻る（カウントがリセットされます）、アカウントを新しい国に移す、グローバルのビジネスプランに切り替える、のいずれかです。ポータブル300GBは紹介プログラムの対象プランの一覧に載っていますが、日本のページで案内されているのは100GBと無制限です。"
         ],
@@ -372705,7 +372705,7 @@ const reviewsChunk3: unknown[] = [
           "年に数回、日本国内を旅行する程度なら、100GBで足ります。国境を越える人や、移動先で毎日動画が必要な人は、無制限になります。",
           "アンテナを1か所に据えるなら、ポータブルプランは割に合いません。選ぶのはレジデンシャルプランで、[レジデンシャル100、200 Mbps、Maxの比較ガイド](/ja/reviews/starlink-plans-100-200-max-ja)で説明しています。外洋ではどちらも単独では足りず、Starlinkのマリタイムプランか、無制限の海上モードが必要です。"
         ],
-        "emphasis": "日本国内の旅行なら100GBで足ります。無制限が元を取れるのは、国境を越えるときか、毎日動画で仕事をするときだけです。"
+        "emphasis": "もちろん使い方や必要に応じて変わります。大きなファイルを扱わず、旅行先でゲームもしないなら、100GBで足ります。国内だけでなく国をまたいで移動する人にとって、現実的な選択肢は無制限だけです。"
       },
       {
         "heading": "よくある質問",
@@ -372784,7 +372784,7 @@ const reviewsChunk3: unknown[] = [
     "metaDescription": "Starlink Roam 漫遊方案：100 GB 限居住國，Unlimited 涵蓋 160 多個國家。行駛中最高 160 km/h，馬來西亞陸上禁止；暫停要付月費，也會影響推薦抵扣。",
     "publishedAt": "2026年11月28日",
     "publishedAtISO": "2026-11-28",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -372796,7 +372796,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "Roam 漫遊方案的 100 GB 在馬來西亞每月 RM 235 起、在美國每月 US$ 55 起，適合只在居住國或同一個合併區域內移動的人；要帶出國，只有 Unlimited（馬來西亞 RM 455 起、美國 US$ 175 起）。馬來西亞禁止在陸地上行駛中使用。新客戶透過推薦連結下單，啟用套件並連續 60 天訂閱高速方案後，可獲得馬來西亞 RM 180、美國 US$ 100 的獎勵（馬來西亞請在訂購頁確認金額），期間暫停服務會中斷推薦。"
+          "Starlink Roam 漫遊方案有 100 GB 和 Unlimited 兩種，兩者都適合在居住國（或所屬合併區域）內旅行；要走出這個範圍，只有 Unlimited 可用。暫停服務仍會產生一小筆費用。新客戶透過我們的連結註冊，可獲得 RM 180（馬來西亞）/ US$ 100（美國）獎勵（前 2 個月內不暫停）。"
         ],
         "links": [
           {
@@ -372809,7 +372809,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Roam 100 GB 與 Unlimited：差在哪裡",
         "paragraphs": [
-          "兩個方案的分界在於國界。100 GB 用在你註冊所在的國家；Unlimited 是唯一能在國外使用的 Roam 方案，涵蓋 160 多個國家與地區，每次最多連續 30 天。",
+          "很多人比較這 2 個方案時，只看流量上限，忘了使用範圍的限制：Unlimited 是唯一能在居住國（或所屬合併區域）之外使用的 Roam 方案，涵蓋 160 多個國家與地區，每次最多連續 30 天。",
           "兩者都標示最高 300 Mbps 以上，但不保證速度。差別在 100 GB 用完之後：Starlink 說明連線會繼續，只是變成低速，足夠收發電郵、訊息與通話，串流影片、大檔案下載和視訊通話會受限。官方頁面估計 100 GB 約等於一週的一般使用量。每個月只在郊外或路上待一個週末，100 GB 夠用；依 Starlink 的估算，整個月都在路上工作的人會超出流量。",
           "在美國與加拿大（或歐洲）這類合併區域內，規則更寬鬆：100 GB 方案可以在整個合併區域使用，Unlimited 在區域內也沒有 30 天限制，不過長期待在別的國家時，Starlink 可能要求你把帳號轉到當地。馬來西亞不屬於任何合併區域，適用一般規則：100 GB 只能在馬來西亞境內使用，Unlimited 要在國外（或帳號所屬國家／區域之外）使用前先完成旅行登記，連續待滿 30 天後，可以回到原註冊國（天數歸零）、把帳號轉到新國家，或改用 Global Business 方案。美國頁面另有 300 GB 方案（US$ 80 起），馬來西亞頁面只賣 100 GB 與 Unlimited。"
         ],
@@ -372942,7 +372942,7 @@ const reviewsChunk3: unknown[] = [
           "如果一年只有幾次在居住國內旅行，Roam 100 GB 就夠，價格比 Unlimited 低得多。要出國，或每天路上都要視訊的人，選 Unlimited。",
           "如果天線只會固定在同一個地址，Roam 就是白花錢：該選的是住宅方案，見[住宅 100、200 Mbps 或 Max 比較指南](/zh-hant/reviews/starlink-plans-100-200-max-zh-hant)。要在遠洋使用，兩個方案單獨都不夠，得用 Starlink 海事方案，或 Unlimited 的海事模式。"
         ],
-        "emphasis": "多數在居住國內的旅行，100 GB 就夠。Unlimited 只在出國或每天視訊工作時才划算。"
+        "emphasis": "當然要看你的需求：只要不用處理大檔案，也不在旅途中玩遊戲，100 GB 方案就夠了。對於不只在居住國內、還要出境的人，Unlimited 是唯一可行的選擇。"
       },
       {
         "heading": "常見問題",
@@ -373021,7 +373021,7 @@ const reviewsChunk3: unknown[] = [
     "metaDescription": "Starlink Roam 漫游方案：100 GB 限居住国，Unlimited 覆盖 160 多个国家。行驶中最高 160 km/h，马来西亚陆上禁止；暂停要付月费，也会影响推荐抵扣。",
     "publishedAt": "2026年11月28日",
     "publishedAtISO": "2026-11-28",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -373033,7 +373033,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "Roam 漫游方案的 100 GB 在马来西亚每月 RM 235 起、在美国每月 US$ 55 起，适合只在居住国或同一个合并区域内出行的人；要带出国，只有 Unlimited（马来西亚 RM 455 起、美国 US$ 175 起）。马来西亚禁止在陆地上行驶中使用。新客户通过推荐链接下单，激活套件并连续 60 天订阅高速方案后，可获得马来西亚 RM 180、美国 US$ 100 的奖励（马来西亚请在订购页确认金额），期间暂停服务会中断推荐。"
+          "Starlink Roam 漫游方案有 100 GB 和 Unlimited 两种，两者都适合在居住国（或所属合并区域）内旅行；要走出这个范围，只有 Unlimited 可用。暂停服务仍会产生一小笔费用。新客户通过我们的链接注册，可获得 RM 180（马来西亚）/ US$ 100（美国）奖励（前 2 个月内不暂停）。"
         ],
         "links": [
           {
@@ -373046,7 +373046,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Roam 100 GB 与 Unlimited：差在哪里",
         "paragraphs": [
-          "两个方案的分界在于国界。100 GB 用在你注册所在的国家；Unlimited 是唯一能在国外使用的 Roam 方案，覆盖 160 多个国家和地区，每次最多连续 30 天。",
+          "很多人比较这 2 个方案时，只看流量上限，忘了使用范围的限制：Unlimited 是唯一能在居住国（或所属合并区域）之外使用的 Roam 方案，覆盖 160 多个国家和地区，每次最多连续 30 天。",
           "两者都标示最高 300 Mbps 以上，但不保证速度。区别在 100 GB 用完之后：Starlink 说明连接会继续，只是变成低速，够收发邮件、消息和通话，流媒体视频、大文件下载和视频通话会受限。官方页面估计 100 GB 约等于一周的一般使用量。每个月只在郊外或路上待一个周末，100 GB 够用；按 Starlink 的估算，整个月都在路上工作的人会超出流量。",
           "在美国与加拿大（或欧洲）这类合并区域内，规则更宽松：100 GB 方案可以在整个合并区域使用，Unlimited 在区域内也没有 30 天限制，不过长期待在别的国家时，Starlink 可能要求你把账号转到当地。马来西亚不属于任何合并区域，适用一般规则：100 GB 只能在马来西亚境内使用，Unlimited 要在国外（或账号所属国家／区域之外）使用前先完成旅行登记，连续待满 30 天后，可以回到原注册国（天数清零）、把账号转到新国家，或改用 Global Business 方案。美国页面另有 300 GB 方案（US$ 80 起），马来西亚页面只卖 100 GB 和 Unlimited。"
         ],
@@ -373179,7 +373179,7 @@ const reviewsChunk3: unknown[] = [
           "如果一年只有几次在居住国内旅行，Roam 100 GB 就够，价格也比 Unlimited 低得多。要出国，或每天路上都要视频通话的人，选 Unlimited。",
           "如果天线只会固定在同一个地址，Roam 就是白花钱：该选的是住宅方案，见[住宅 100、200 Mbps 或 Max 对比指南](/zh-hans/reviews/starlink-plans-100-200-max-zh-hans)。要在远洋使用，两个方案单独都不够，得用 Starlink 海事方案，或 Unlimited 的海事模式。"
         ],
-        "emphasis": "多数在居住国内的旅行，100 GB 就够。Unlimited 只在出国或每天视频工作时才划算。"
+        "emphasis": "当然要看你的需求：只要不用处理大文件，也不在旅途中玩游戏，100 GB 方案就够了。对于不只在居住国内、还要出境的人，Unlimited 是唯一可行的选择。"
       },
       {
         "heading": "常见问题",
@@ -373258,7 +373258,7 @@ const reviewsChunk3: unknown[] = [
     "metaDescription": "Starlink التجوال (Roam): 100 غيغابايت داخل بلد التسجيل وغير المحدود في أكثر من 160 بلدًا. الاستخدام أثناء الحركة حتى 160 كم/س، ويُمنع في الأردن.",
     "publishedAt": "28 نوفمبر 2026",
     "publishedAtISO": "2026-11-28",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -373270,7 +373270,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "الإجابة السريعة",
         "paragraphs": [
-          "باقة التجوال (Roam) بسعة 100 غيغابايت تبدأ في قطر من 190 QAR شهريًا وتناسب من يتنقل داخل بلده، أما الخروج بالطبق من البلاد فيتطلب باقة «غير محدود» التي تبدأ من 370 QAR. تظهر قطر ضمن الأسواق المعتمدة لفئة واحدة على الأقل من الاستخدام أثناء الحركة، فتأكد من السماح به على اليابسة في بلدك. العميل الجديد الذي يطلب عبر الرابط يحصل على مكافأة 160 QAR في قطر (أكّد المبلغ في طلبك) بعد تفعيل الطقم والبقاء 60 يومًا متتاليًا في باقة عالية السرعة، والإيقاف المؤقت خلال هذه المدة يقطع الإحالة."
+          "تقدّم باقة التجوال (Roam) من Starlink خيارين، 100 غيغابايت أو «غير محدود»، وكلاهما يصلح للتنقل داخل البلد. أما عبور الحدود فلا يصلح له إلا «غير محدود». وحتى الإيقاف المؤقت للخدمة يكلّف مبلغًا صغيرًا. يحصل العملاء الجدد على مكافأة 160 QAR (قطر) عند التسجيل عبر رابطنا (دون إيقاف مؤقت في أول شهرين)."
         ],
         "links": [
           {
@@ -373283,7 +373283,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "التجوال 100 غيغابايت أم غير محدود: ما الفرق بين الباقتين",
         "paragraphs": [
-          "الحدود هي التي تفصل بين الباقتين. باقة 100 غيغابايت للتنقل داخل بلد تسجيل حسابك، أما «غير محدود» فهي باقة التجوال الوحيدة التي تعمل خارجه، في أكثر من 160 بلدًا وإقليمًا، لمدة تصل إلى 30 يومًا في المرة الواحدة.",
+          "كثيرون عند المقارنة بين الباقتين ينظرون إلى حدّ البيانات فقط وينسون الحدّ الجغرافي، فـ«غير محدود» هو باقة التجوال الوحيدة التي تعمل خارج بلد التسجيل، في أكثر من 160 بلدًا وإقليمًا، لمدة تصل إلى 30 يومًا في المرة الواحدة.",
           "تعلن الباقتان سرعات حتى 300 ميغابت في الثانية أو أكثر دون ضمان للسرعة. والفرق يظهر بعد انتهاء الـ 100 غيغابايت: تذكر Starlink أن الاتصال يستمر بسرعة منخفضة تكفي للبريد والرسائل والمكالمات، بينما يتقيّد بث الفيديو والتنزيلات الكبيرة ومكالمات الفيديو. وتقدّر صفحتها أن الـ 100 غيغابايت تكفي نحو أسبوع من الاستخدام المعتاد. من يقضي عطلة نهاية أسبوع في الشهر في البر أو على الطريق تكفيه 100 غيغابايت، أما من يعمل من الطريق الشهر كله فسيتجاوزها بحسب تقدير Starlink.",
           "في قطر لا توجد منطقة مجمّعة تشمل بلدانًا أخرى، لذا تنطبق القاعدة العامة: باقة 100 غيغابايت داخل قطر فقط. وللعمل بـ «غير محدود» خارجها تطلب Starlink إجراء تسجيل السفر قبل استخدام Starlink خارج بلد الحساب أو منطقته. وبعد 30 يومًا في الخارج هناك ثلاثة خيارات: العودة إلى قطر فتبدأ العدّة من جديد، أو نقل الحساب إلى البلد الجديد، أو التحويل إلى باقة أعمال عالمية. وفي سلطنة عُمان لا تبيع صفحة Roam الرسمية الباقة (تحوّلك إلى صفحة المنازل)، ويذكر مركز المساعدة أن عُمان والإمارات فيهما نسخة 50 غيغابايت فقط من التجوال."
         ],
@@ -373416,7 +373416,7 @@ const reviewsChunk3: unknown[] = [
           "للتنقل داخل بلدك بضع مرات في السنة تكفي باقة التجوال 100 غيغابايت وسعرها أقل بكثير من «غير محدود». ومن سيعبر الحدود أو يحتاج الفيديو يوميًا على الطريق فعليه بـ «غير محدود».",
           "وإذا كان الطبق سيبقى في عنوان واحد فالتجوال مال ضائع: الطريق هو باقة منزلية، وهي مشروحة في دليل [الباقات المنزلية 100 أو 200 ميغابت أو Max](/ar/reviews/starlink-plans-100-200-max-ar). وفي أعالي البحار لا تكفي أي من الباقتين وحدها؛ المطلوب Starlink البحرية أو الوضع البحري في «غير محدود»."
         ],
-        "emphasis": "لمعظم الرحلات داخل البلد تكفي 100 غيغابايت. ولا يستحق «غير محدود» ثمنه إلا عند عبور الحدود أو العمل اليومي بالفيديو."
+        "emphasis": "بالطبع الأمر يعتمد على حاجتك واستخدامك: ما دمت لا تتعامل مع ملفات كبيرة ولا تلعب ألعاب الفيديو أثناء السفر، فباقة 100 غيغابايت تكفي. و«غير محدود» هو الخيار العملي الوحيد لمن سيتنقل لا داخل بلده فحسب، بل بين البلدان."
       },
       {
         "heading": "الأسئلة الشائعة",

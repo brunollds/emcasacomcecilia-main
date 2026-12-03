@@ -26,7 +26,7 @@
   "metaDescription": "Starlink Itinerante: el 100 GB vale en tu región, el Ilimitado en más de 160 países. Uso en movimiento hasta 160 km/h donde se permite; pausa de pago.",
   "publishedAt": "28 de noviembre de 2026",
   "publishedAtISO": "2026-11-28",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -38,7 +38,7 @@
     {
       "heading": "Respuesta rápida",
       "paragraphs": [
-        "Starlink Itinerante 100 GB, desde 45 € al mes en España, sirve para viajar dentro de tu país o de la región europea; para ir más allá, solo el Ilimitado, desde 95 €. En España y en México la antena solo se puede usar con el vehículo parado en tierra. El cliente nuevo que pide por el enlace recibe 45 € de bonificación en la factura (en México, confírmalo en el pedido) tras activar el kit y pasar 60 días seguidos en un plan de alta velocidad, y pausar en ese plazo interrumpe el referido."
+        "Starlink Itinerante ofrece dos planes, 100 GB o Ilimitado, y los dos sirven para viajes dentro de tu país o región. Para ir más allá, solo sirve el Ilimitado. Pausar el servicio también tiene un pequeño coste. Los clientes nuevos reciben 45 € de bonificación (España) al registrarse con nuestro enlace (sin pausar en los primeros 2 meses)."
       ],
       "links": [
         {
@@ -51,7 +51,7 @@
     {
       "heading": "Itinerante 100 GB o Ilimitado: qué cambia entre los planes",
       "paragraphs": [
-        "Tu región decide entre los dos planes. El 100 GB es para usar en tu país de origen registrado o en su región agrupada (en Europa, la lista de Starlink incluye España, Francia, Alemania, Italia, Portugal, Suiza y el Reino Unido, entre otros); el Ilimitado es el único plan Itinerante que sirve fuera de ella, en más de 160 países y territorios, hasta 30 días cada vez.",
+        "Mucha gente, al comparar los 2 planes, se fija solo en el límite de datos y se olvida del límite geográfico: el Ilimitado es el único plan Itinerante que funciona fuera de tu país de origen y de su región, en más de 160 países y territorios, hasta 30 días cada vez. En Europa, esa región agrupada incluye, según Starlink, España, Francia, Alemania, Italia, Portugal, Suiza y el Reino Unido, entre otros países.",
         "Los dos anuncian hasta 300 Mbps o más, sin garantía de velocidad. La diferencia está en lo que pasa después de los 100 GB: Starlink informa de que la conexión continúa a baja velocidad, suficiente para correo, mensajes y llamadas, y que limita el streaming, las descargas grandes y las videollamadas. La propia página calcula que los 100 GB duran cerca de una semana de uso normal. Un fin de semana al mes en el campo o en la carretera cabe en el 100 GB; según la cuenta de Starlink, quien trabaja desde la carretera todo el mes se pasa.",
         "Dentro de la región agrupada, el Ilimitado no tiene el límite de 30 días, aunque Starlink puede pedir el traslado de la cuenta si el uso prolongado ocurre en otro país. Fuera de la región, el Ilimitado pide hacer el registro de viaje antes de usar la Starlink fuera del país o de la región de la cuenta y, pasados los 30 días fuera, hay tres salidas: volver a tu país o región (la cuenta se pone a cero), trasladar la cuenta al nuevo país o pasar a un plan empresarial global. El Itinerante 300 GB aparece en la lista de planes del referido, pero la página española vende solo el 100 GB y el Ilimitado."
       ],
@@ -184,7 +184,7 @@
         "Para viajar unas veces al año dentro de tu país o de tu región, el Itinerante 100 GB resuelve y cuesta menos de la mitad que el Ilimitado. Quien vaya a salir de la región, o necesite vídeo a diario en la carretera, se queda con el Ilimitado.",
         "Si la antena va a quedarse en una sola dirección, el Itinerante es dinero tirado: el camino es un plan Residencial, explicado en la guía [Residencial 100, 200 Mbps o Max](/es/reviews/planes-starlink-100-200-mbps-o-max). Para alta mar, ninguno de los dos basta solo; hace falta Starlink Marítimo o el modo marítimo del Ilimitado."
       ],
-      "emphasis": "Para la mayoría de los viajes dentro de tu país o región, el 100 GB basta. El Ilimitado solo compensa fuera de la región o con trabajo diario en vídeo."
+      "emphasis": "Claro que depende de lo que necesites: mientras no tengas que manejar archivos grandes ni jugar a videojuegos en el viaje, el plan de 100 GB basta. El Ilimitado es la única opción viable para quien se va a desplazar no solo dentro de su país o región, sino más allá."
     },
     {
       "heading": "Preguntas frecuentes",
