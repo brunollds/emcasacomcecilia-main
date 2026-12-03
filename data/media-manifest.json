@@ -165630,6 +165630,98 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/pinkcheeks/antiatrito-pinkcheeks-ou-sallve-bastao-speedo.webp",
+      "local_url": "/images/reviews/pinkcheeks/antiatrito-pinkcheeks-ou-sallve-bastao-speedo.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 16050,
+      "sha256": "1c8d0291227c5233b906471f558afdfc957b810c08aa93b26fb291162fb7da56",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "antiatrito-pinkcheeks-ou-sallve-bastao-speedo.webp",
+      "storage_filename": "antiatrito-pinkcheeks-ou-sallve-bastao-speedo.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/antiatrito-pinkcheeks-ou-sallve.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/antiatrito-pinkcheeks-ou-sallve.json",
+          "line": 149,
+          "column": 19,
+          "literal": "/images/reviews/pinkcheeks/antiatrito-pinkcheeks-ou-sallve-bastao-speedo.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 395469,
+          "column": 21,
+          "literal": "/images/reviews/pinkcheeks/antiatrito-pinkcheeks-ou-sallve-bastao-speedo.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/1c8d0291227c5233b906471f558afdfc957b810c08aa93b26fb291162fb7da56/antiatrito-pinkcheeks-ou-sallve-bastao-speedo.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/1c8d0291227c5233b906471f558afdfc957b810c08aa93b26fb291162fb7da56/antiatrito-pinkcheeks-ou-sallve-bastao-speedo.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-03T22:42:09.533Z",
+      "verification_etag_or_digest": "1c8d0291227c5233b906471f558afdfc957b810c08aa93b26fb291162fb7da56",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/pinkcheeks/antiatrito-pinkcheeks-ou-sallve-capa.webp",
+      "local_url": "/images/reviews/pinkcheeks/antiatrito-pinkcheeks-ou-sallve-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 165300,
+      "sha256": "aafc82235bcca222002c5319f27a3c6e0c86ead733938c88d72f7b2d338cbc5d",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "antiatrito-pinkcheeks-ou-sallve-capa.webp",
+      "storage_filename": "antiatrito-pinkcheeks-ou-sallve-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/antiatrito-pinkcheeks-ou-sallve.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/antiatrito-pinkcheeks-ou-sallve.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/pinkcheeks/antiatrito-pinkcheeks-ou-sallve-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 395343,
+          "column": 15,
+          "literal": "/images/reviews/pinkcheeks/antiatrito-pinkcheeks-ou-sallve-capa.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/aafc82235bcca222002c5319f27a3c6e0c86ead733938c88d72f7b2d338cbc5d/antiatrito-pinkcheeks-ou-sallve-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/aafc82235bcca222002c5319f27a3c6e0c86ead733938c88d72f7b2d338cbc5d/antiatrito-pinkcheeks-ou-sallve-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-03T22:42:09.534Z",
+      "verification_etag_or_digest": "aafc82235bcca222002c5319f27a3c6e0c86ead733938c88d72f7b2d338cbc5d",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/pinkcheeks/black-friday-pinkcheeks-blush-pilha.webp",
       "local_url": "/images/reviews/pinkcheeks/black-friday-pinkcheeks-blush-pilha.webp",
       "media_kind": "image",
@@ -166191,6 +166283,144 @@
       "uploaded_at": null,
       "verified_at": "2026-11-19T20:13:34.831Z",
       "verification_etag_or_digest": "17632a9e03c8f7a0e4ab65c9d83d969ebb1aa02a63ca0230b37a6245c7c6e087",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/pinkcheeks/pink-stick-ou-pro-stick-capa.webp",
+      "local_url": "/images/reviews/pinkcheeks/pink-stick-ou-pro-stick-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 66396,
+      "sha256": "736265c4308f61cef0c93c134cd87e8897378976ba264fcc65b22028f018bd7a",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "pink-stick-ou-pro-stick-capa.webp",
+      "storage_filename": "pink-stick-ou-pro-stick-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/pink-stick-ou-pro-stick.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/pink-stick-ou-pro-stick.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/pinkcheeks/pink-stick-ou-pro-stick-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 395030,
+          "column": 15,
+          "literal": "/images/reviews/pinkcheeks/pink-stick-ou-pro-stick-capa.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/736265c4308f61cef0c93c134cd87e8897378976ba264fcc65b22028f018bd7a/pink-stick-ou-pro-stick-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/736265c4308f61cef0c93c134cd87e8897378976ba264fcc65b22028f018bd7a/pink-stick-ou-pro-stick-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-03T22:42:09.534Z",
+      "verification_etag_or_digest": "736265c4308f61cef0c93c134cd87e8897378976ba264fcc65b22028f018bd7a",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/pinkcheeks/pink-stick-ou-pro-stick-pro-stick-cores-braco.webp",
+      "local_url": "/images/reviews/pinkcheeks/pink-stick-ou-pro-stick-pro-stick-cores-braco.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 205016,
+      "sha256": "4ef5a8ec2962812d0dadf8e7bcac281517d903d5fa185c5502c23ee92903bfe0",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "pink-stick-ou-pro-stick-pro-stick-cores-braco.webp",
+      "storage_filename": "pink-stick-ou-pro-stick-pro-stick-cores-braco.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/pink-stick-ou-pro-stick.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/pink-stick-ou-pro-stick.json",
+          "line": 181,
+          "column": 19,
+          "literal": "/images/reviews/pinkcheeks/pink-stick-ou-pro-stick-pro-stick-cores-braco.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 395188,
+          "column": 21,
+          "literal": "/images/reviews/pinkcheeks/pink-stick-ou-pro-stick-pro-stick-cores-braco.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/4ef5a8ec2962812d0dadf8e7bcac281517d903d5fa185c5502c23ee92903bfe0/pink-stick-ou-pro-stick-pro-stick-cores-braco.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/4ef5a8ec2962812d0dadf8e7bcac281517d903d5fa185c5502c23ee92903bfe0/pink-stick-ou-pro-stick-pro-stick-cores-braco.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-03T22:42:09.534Z",
+      "verification_etag_or_digest": "4ef5a8ec2962812d0dadf8e7bcac281517d903d5fa185c5502c23ee92903bfe0",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/pinkcheeks/pink-stick-ou-pro-stick-pro-stick-cores-rosto.webp",
+      "local_url": "/images/reviews/pinkcheeks/pink-stick-ou-pro-stick-pro-stick-cores-rosto.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 211328,
+      "sha256": "72a9e1a0b59ceec9893d07eba997f867a7131bb32b60c9312204ca66edb51b1d",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "pink-stick-ou-pro-stick-pro-stick-cores-rosto.webp",
+      "storage_filename": "pink-stick-ou-pro-stick-pro-stick-cores-rosto.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/pink-stick-ou-pro-stick.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/pink-stick-ou-pro-stick.json",
+          "line": 165,
+          "column": 19,
+          "literal": "/images/reviews/pinkcheeks/pink-stick-ou-pro-stick-pro-stick-cores-rosto.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 395172,
+          "column": 21,
+          "literal": "/images/reviews/pinkcheeks/pink-stick-ou-pro-stick-pro-stick-cores-rosto.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/72a9e1a0b59ceec9893d07eba997f867a7131bb32b60c9312204ca66edb51b1d/pink-stick-ou-pro-stick-pro-stick-cores-rosto.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/72a9e1a0b59ceec9893d07eba997f867a7131bb32b60c9312204ca66edb51b1d/pink-stick-ou-pro-stick-pro-stick-cores-rosto.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-03T22:42:09.534Z",
+      "verification_etag_or_digest": "72a9e1a0b59ceec9893d07eba997f867a7131bb32b60c9312204ca66edb51b1d",
       "verification_status": "verified"
     },
     {
