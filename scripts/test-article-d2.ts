@@ -666,6 +666,7 @@ assert.ok(/href="\/cupons\/letseatit"(?![^>]*rel=)/.test(inline), 'link interno 
   assert.ok(simHtml.includes('data-article="simulator"') && simHtml.includes('role="tablist"'), 'ArticleSimulator sem tablist');
   assert.ok(simHtml.includes('<bdi dir="ltr">-R$\u00a019,00</bdi>') && simHtml.includes('<bdi dir="ltr">R$\u00a081,00</bdi>'), 'ArticleSimulator sem bdi dir="ltr" nos valores em árabe');
   assert.ok(simHtml.includes('R$\u00a081,00') && simHtml.includes('R$\u00a090,00'), 'ArticleSimulator omitiu cenário fechado do HTML inicial');
+  assert.ok([...simHtml.matchAll(/<dd class="([^"]*)"/g)].every(([, classes]) => classes.includes('max-w-')), 'ArticleSimulator: valor sem largura máxima, e o texto longo sai cortado no celular');
 
   const notebookPlain = contentSectionsToPlainText([
     {
