@@ -5819,12 +5819,12 @@ const STORE_COUPONS: Coupon[] = [
     eligibleCategories: 'Produtos do site oficial da Pink Cheeks, inclusive os que estão em promoção',
     validity: 'Cupom ativo enquanto a parceria estiver vigente',
     reusable: 'Pode ser usado por clientes novos e antigos',
-    shipping: 'Frete grátis na Entrega Normal em compras a partir de R$ 199, segundo a loja; na Black Friday, a faixa do site anuncia frete grátis nas compras acima de 3 itens; a Entrega Expressa tem valor e prazo no checkout',
+    shipping: 'Frete grátis na Entrega Normal a partir de R$ 199 em produtos, contados depois do cupom; abaixo disso e na Entrega Expressa, o valor e o prazo saem pelo CEP no checkout',
     combinable: 'Soma com as promoções vigentes do site e vale com todas as formas de pagamento, inclusive o Pix',
     stacking: [
       { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço promocional: no teste, o blush de R$ 89,90 por R$ 69,90 também ganhou os 10%' },
-      { benefit: 'pix', stacks: 'sim', condition: 'O código seguiu aplicado com o Pix escolhido no checkout; a loja não dá desconto próprio no Pix' },
-      { benefit: 'frete', stacks: 'depende', condition: 'Grátis na Entrega Normal a partir de R$ 199 ou, na Black Friday, acima de 3 itens, segundo a loja; fora disso e na Expressa, o frete sai pelo CEP' },
+      { benefit: 'pix', stacks: 'sim', condition: 'No teste, o código seguiu aplicado com o Pix escolhido no checkout e o total não mudou: a loja não dá desconto próprio no Pix' },
+      { benefit: 'frete', stacks: 'depende', condition: 'Grátis na Entrega Normal a partir de R$ 199 depois do cupom: com R$ 221,12 ou mais em produtos, os 10% não tiram o frete grátis; confira o CEP no checkout' },
     ],
     paymentPerks: ['Até 5x sem juros no cartão de crédito'],
     relatedContent: [
@@ -5859,10 +5859,10 @@ const STORE_COUPONS: Coupon[] = [
         publishedAt: '2026-11-19',
       },
     ],
-    lastVerified: '2026-12-01',
-    testedAt: '2026-12-01',
+    lastVerified: '2026-12-03',
+    testedAt: '2026-12-03',
     testNote:
-      'Aplicamos o PNK-EMCASACOMCECILIA num carrinho de R$ 227,25, com o Pink Stick 5 KM, de R$ 129,90 por R$ 99,90, e o Kit Favoritos da Juh Pasa, a R$ 127,35: o código tirou R$ 22,72, 10% do pedido, e o total caiu para R$ 204,53.',
+      'Aplicamos o PNK-EMCASACOMCECILIA no Pink Stick Para Presente 21 KM, de R$ 119,90: o código tirou R$ 11,99, 10% do pedido, os produtos ficaram em R$ 107,91 e o desconto continuou aplicado com o Pix escolhido, sem desconto extra no Pix. Num segundo carrinho, o Pink Stick 21 KM e o Antiatrito Redless 18 g passaram de R$ 209,80 para R$ 188,82 (-R$ 20,98).',
     codeInstructions: [
       'Copie o código PNK-EMCASACOMCECILIA no card acima.',
       'Acesse o site oficial da Pink Cheeks pelo botão indicado, adicione os produtos ao carrinho e clique em Finalizar pedido.',
@@ -5880,7 +5880,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Quanto de desconto o cupom PNK-EMCASACOMCECILIA dá na Pink Cheeks?',
         answer:
-          '10% OFF nos produtos do site oficial. No nosso teste, um carrinho com o Pink Stick 5 KM e o Kit Favoritos da Juh Pasa caiu de R$ 227,25 para R$ 204,53 (-R$ 22,72), mostrado na linha Desconto no pedido.',
+          '10% OFF nos produtos do site oficial. No nosso teste, o Pink Stick Para Presente 21 KM caiu de R$ 119,90 para R$ 107,91 (-R$ 11,99), e um carrinho com o Pink Stick 21 KM e o Antiatrito Redless 18 g, de R$ 209,80 para R$ 188,82 (-R$ 20,98), mostrado na linha Desconto no pedido.',
       },
       {
         question: 'O cupom Pink Cheeks vale na primeira compra?',
@@ -5898,12 +5898,12 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom soma com produtos em promoção?',
         answer:
-          'Sim. No nosso teste, o Pink Stick 5 KM em promoção (de R$ 129,90 por R$ 99,90) e o Kit Favoritos da Juh Pasa caíram de R$ 227,25 para R$ 204,53 com o PNK-EMCASACOMCECILIA.',
+          'Sim. Na Black Friday, um carrinho com o Kit Natação e o Pink Stick 21 KM em promoção caiu de R$ 234,75 para R$ 211,28 com o PNK-EMCASACOMCECILIA. Em 03/12, o Pink Stick Para Presente, a R$ 119,90 (o avulso custa R$ 129,90), caiu para R$ 107,91.',
       },
       {
         question: 'O cupom vale no Pix?',
         answer:
-          'Vale. No nosso teste, o código seguiu aplicado com o Pix escolhido no checkout, e o total não mudou: a Pink Cheeks não dá desconto próprio no Pix. No cartão de crédito, a loja parcela em até 5x sem juros.',
+          'Vale. No teste de 03/12/2026, o código seguiu aplicado com o Pix escolhido no checkout, e o total não mudou: a Pink Cheeks não dá desconto próprio no Pix. No cartão de crédito, a loja parcela em até 5x sem juros.',
       },
       {
         question: 'O cupom PNK-EMCASACOMCECILIA está funcionando hoje?',
@@ -5928,7 +5928,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'O cupom dá frete grátis?',
         answer:
-          'O cupom não mexe no frete, mas a loja dá frete grátis na Entrega Normal em compras a partir de R$ 199, e na Black Friday a faixa do site anuncia frete grátis nas compras acima de 3 itens. Fora disso, e na Entrega Expressa, o valor e o prazo aparecem no checkout depois do CEP.',
+          'A loja dá frete grátis na Entrega Normal a partir de R$ 199 em produtos, contados depois do cupom, então o desconto pode deixar o pedido abaixo do mínimo. No nosso teste, um carrinho de R$ 209,80 tinha frete grátis; com o código, foi a R$ 188,82 mais R$ 9,77 de frete Expresso para São Paulo, R$ 198,59 no total, ainda menos que sem o cupom. Com R$ 221,12 ou mais em produtos, os 10% não tiram o frete grátis. Confira sempre o frete do seu CEP no checkout.',
       },
       {
         question: 'Como funciona a troca na Pink Cheeks?',
