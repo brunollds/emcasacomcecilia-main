@@ -282556,7 +282556,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "When not to choose Hostinger",
         "paragraphs": [
           "If the renewal price is outside your budget, check whether you can change your plan or billing term in hPanel. If you switch providers, schedule the migration before the plan expires.",
-          "If you want to compare with another company before deciding, [how to choose a web host](/en/reviews/how-to-choose-web-host-hostinger), which looks at Hostinger next to HostGator, and [Hostinger or GoDaddy](/en/reviews/hostinger-or-godaddy) do the math with the renewal.",
+          "If you want to compare with another company before deciding, [how to choose a web host](/en/reviews/how-to-choose-web-host-hostinger) and [Hostinger or GoDaddy](/en/reviews/hostinger-or-godaddy) do the math with the renewal.",
           "If the question is whether you can trust it, [Is Hostinger legit?](/en/reviews/is-hostinger-legit) shows who bills you and how the 30 days to ask for a refund on hosting and VPS work; the [reputation on Trustpilot](/en/reviews/hostinger-trustpilot-reviews) has an article of its own."
         ],
         "emphasis": "By the table's numbers, the 48-month Premium costs US$ 1.99 a month at entry and US$ 10.99 at renewal, about 5.5 times more: Hostinger pays off for whoever plans for the renewal price from the day of purchase."
@@ -282851,7 +282851,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Cuándo no elegir Hostinger",
         "paragraphs": [
           "Si la renovación se sale de tu presupuesto, revisa en hPanel si puedes cambiar de plan o de plazo de facturación. Si cambias de proveedor, prepara la migración antes del vencimiento.",
-          "Si quieres comparar con otra empresa antes de decidir, [cómo elegir hosting](/es/reviews/como-elegir-hosting-hostinger), que mira Hostinger junto a HostGator, y [Hostinger o GoDaddy](/es/reviews/hostinger-o-godaddy) hacen la cuenta con la renovación.",
+          "Si quieres comparar con otra empresa antes de decidir, [cómo elegir hosting](/es/reviews/como-elegir-hosting-hostinger) y [Hostinger o GoDaddy](/es/reviews/hostinger-o-godaddy) hacen la cuenta con la renovación.",
           "Si la duda es si se puede confiar, [¿Es confiable Hostinger?](/es/reviews/hostinger-es-confiable) muestra quién cobra y cómo funcionan los 30 días para pedir el reembolso en hosting y VPS; la [reputación en Trustpilot](/es/reviews/hostinger-opiniones-trustpilot) tiene un artículo propio."
         ],
         "emphasis": "Según la tabla, el Premium de 48 meses cuesta 1,99 US$ al mes en la entrada y 10,99 US$ en la renovación, unas 5,5 veces más: Hostinger compensa a quien planifica el precio de renovación desde el día de la compra."
@@ -283146,7 +283146,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Quand ne pas choisir Hostinger",
         "paragraphs": [
           "Si le tarif de renouvellement dépasse votre budget, vérifiez dans hPanel si vous pouvez changer de forfait ou de période de facturation. Si vous changez d’hébergeur, prévoyez la migration avant l’échéance.",
-          "Si vous voulez comparer avec une autre entreprise avant de décider, [choisir un hébergeur web](/fr/reviews/choisir-hebergeur-hostinger), qui met Hostinger face à HostGator, et [Hostinger ou GoDaddy](/fr/reviews/hostinger-ou-godaddy-comparatif) font le calcul avec le renouvellement.",
+          "Si vous voulez comparer avec une autre entreprise avant de décider, [choisir un hébergeur web](/fr/reviews/choisir-hebergeur-hostinger) et [Hostinger ou GoDaddy](/fr/reviews/hostinger-ou-godaddy-comparatif) font le calcul avec le renouvellement.",
           "Si la question est de savoir si on peut lui faire confiance, [Hostinger est-il fiable ?](/fr/reviews/hostinger-est-il-fiable) montre qui facture et comment fonctionnent les 30 jours pour demander un remboursement sur l'hébergement et le VPS ; la [réputation sur Trustpilot](/fr/reviews/hostinger-avis-trustpilot) a son propre article."
         ],
         "emphasis": "D'après le tableau, le Premium sur 48 mois coûte 1,99 US$ par mois à l'entrée et 10,99 US$ au renouvellement, soit environ 5,5 fois plus : Hostinger convient à qui prévoit le tarif de renouvellement dès le jour de l'achat."
@@ -318272,7 +318272,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "متى لا تختار Hostinger",
         "paragraphs": [
           "إن كان سعر التجديد خارج ميزانيتك فتحقق هل يمكنك تغيير خطتك أو مدة الفوترة في hPanel. وإن بدّلت المزوّد فحدّد موعد الانتقال قبل انتهاء الخطة.",
-          "وإن أردت المقارنة بشركة أخرى قبل أن تقرر فإن [كيف تختار استضافة ويب](/ar/reviews/choose-web-host-hostinger-ar)، الذي ينظر إلى Hostinger بجانب HostGator، و[Hostinger أم GoDaddy](/ar/reviews/hostinger-or-godaddy-ar) يجريان الحساب مع التجديد.",
+          "وإن أردت المقارنة بشركة أخرى قبل أن تقرر فإن [كيف تختار استضافة ويب](/ar/reviews/choose-web-host-hostinger-ar) و[Hostinger أم GoDaddy](/ar/reviews/hostinger-or-godaddy-ar) يجريان الحساب مع التجديد.",
           "وإن كان السؤال هل يمكن الوثوق بها فإن [هل Hostinger جديرة بالثقة؟](/ar/reviews/hostinger-trust-guide-ar) يبيّن من يحاسبك وكيف تعمل الأيام الثلاثون لطلب الاسترداد على الاستضافة وVPS؛ أما [السمعة على Trustpilot](/ar/reviews/hostinger-trustpilot-reviews-ar) ففيها مقال خاص."
         ],
         "emphasis": "وفق أرقام الجدول، تبلغ تكلفة Premium لمدة 48 شهرًا US$ 1.99 شهريًا عند البداية وUS$ 10.99 عند التجديد، أي نحو 5.5 أضعاف: تناسب Hostinger من يحسب سعر التجديد منذ يوم الشراء."
@@ -349645,11 +349645,11 @@ const reviewsChunk2: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "서울 주문 화면의 주거용 100Mbps(월 ₩34,000)와 맥스(월 ₩46,500), Mini·Standard 키트 구매 조건, 해외 200Mbps 차이, 공식 속도 사양과 요금제 변경 규칙을 정리했습니다.",
+    "description": "서울 주문 화면의 주거용 100Mbps(할인가 월 ₩34,000)와 맥스(할인가 월 ₩46,500), Mini·Standard 키트 구매 조건, 해외 200Mbps 차이, 공식 속도 사양과 요금제 변경 규칙을 정리했습니다.",
     "metaDescription": "스타링크 100Mbps vs 맥스(Max) 및 해외 200Mbps 비교. 서울 월 요금·키트 구매·무약정, 공식 속도 사양, 요금제 변경(00:00 UTC), 추천 크레딧 조건 안내.",
     "publishedAt": "2026년 11월 24일",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -349674,7 +349674,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "한국 100Mbps·맥스(Max) vs 해외 100·200·Max 요금과 추천 크레딧 비교",
         "paragraphs": [
-          "서울시청 주소로 확인한 starlink.com 공개 주문 화면에서 한국 주거용 요금제는 100Mbps와 맥스(Max) 두 가지입니다. 11월 프로모션(50% 할인, 11월 말까지 표시) 기준으로 100Mbps는 월 ₩34,000(정상 ₩68,000), 맥스는 월 ₩46,500(정상 ₩93,000)이며, 첫 달 요금은 개통 시 또는 배송 후 7일 중 먼저 도래하는 시점에 청구됩니다. 한국은 임대 키트가 없으며 Mini 키트(₩160,000, 세전 할인 전 ₩290,909, 배송·세금 포함 오늘 결제 ₩192,000)와 Standard 4 X 키트(₩275,000, 세전 할인 전 ₩500,000, 오늘 결제 ₩307,000) 중 직접 선택해 구매하며 한국 발급 카드가 필요합니다.",
+          "서울시청 주소로 확인한 starlink.com 공개 주문 화면에서 한국 주거용 요금제는 100Mbps와 맥스(Max) 두 가지입니다. 50% 할인 프로모션(12월 31일까지 표시) 기준으로 100Mbps는 월 ₩34,000(정상 ₩68,000), 맥스는 월 ₩46,500(정상 ₩93,000)이며, 첫 달 요금은 개통 시 또는 배송 후 7일 중 먼저 도래하는 시점에 청구됩니다. 한국은 임대 키트가 없으며 Mini 키트(₩160,000, 세전 할인 전 ₩290,909, 배송·세금 포함 오늘 결제 ₩192,000)와 Standard 4 X 키트(₩275,000, 세전 할인 전 ₩500,000, 오늘 결제 ₩307,000) 중 직접 선택해 구매하며 한국 발급 카드가 필요합니다.",
           "starlink.com 공식 추천 프로그램은 첫 가입 고객이 추천 링크로 주문해 두 번의 월 결제 주기를 완료하면 청구서 크레딧(지원 지역은 현금 선택 가능)을 지급하며, 주문 당일 키트 결제 금액을 즉시 할인해 주지는 않습니다. 한국 보상액은 65,000원이며, 결제 전에 주문 화면에서 확인하세요(비교용으로 미국은 US$ 100, 유럽은 45 €, 영국은 £40, 일본은 ¥7,000이 확인된 금액입니다)."
         ],
         "comparisonTable": {
