@@ -14,6 +14,12 @@ export type ArticleSimulatorProps = {
   locale?: Locale;
 };
 
+// O valor curto fica inteiro numa linha; o longo quebra, em vez de sair cortado do cartão no celular.
+const VALUE_FIT = 'max-w-[60%] sm:max-w-[70%] shrink-0 text-end wrap-break-word';
+
+// Valor com texto em árabe lê da direita para a esquerda; em ltr, os números trocam de lugar com as palavras.
+const valueDir = (value: string) => (/\p{Script=Arabic}/u.test(value) ? 'rtl' : 'ltr');
+
 // Simulador rápido de cenários reais verificados no carrinho (ex.: "Pix + cupom" vs "Cartão" ou faixas de compra).
 // Todos os cenários saem no HTML inicial (abas escondidas com `hidden`), garantindo indexação integral.
 export function ArticleSimulator({ simulator, locale = 'pt' }: ArticleSimulatorProps) {
@@ -120,22 +126,22 @@ export function ArticleSimulator({ simulator, locale = 'pt' }: ArticleSimulatorP
                     : 'flex items-baseline justify-between gap-4 border-b border-dashed border-marinho/20 pb-2 text-marinho'
                 }
               >
-                <dt className="text-sm font-semibold">
+                <dt className="min-w-0 text-sm font-semibold wrap-break-word hyphens-auto">
                   <HighlightCoupon text={line.label} />
                 </dt>
-                <dd className="shrink-0 text-sm font-extrabold">
-                  <bdi dir="ltr">{keepCurrencyTogether(line.value)}</bdi>
+                <dd className={`${VALUE_FIT} text-sm font-extrabold`}>
+                  <bdi dir={valueDir(line.value)}>{keepCurrencyTogether(line.value)}</bdi>
                 </dd>
               </div>
             ))}
           </dl>
 
           <div className="mt-3.5 flex items-baseline justify-between gap-4 rounded-xl border-2 border-marinho bg-amarelo-cupom/45 px-4 py-3">
-            <span className="text-sm font-extrabold uppercase tracking-[0.06em] text-marinho">
+            <span className="min-w-0 text-sm font-extrabold uppercase tracking-[0.06em] text-marinho wrap-break-word hyphens-auto">
               {scenario.totalLabel || copy.simulatorTotalLabel}
             </span>
-            <span className="font-condensada text-[26px] leading-none font-black font-stretch-extra-condensed text-marinho">
-              <bdi dir="ltr">{keepCurrencyTogether(scenario.totalValue)}</bdi>
+            <span className={`${VALUE_FIT} font-condensada text-[26px] leading-none font-black font-stretch-extra-condensed text-marinho`}>
+              <bdi dir={valueDir(scenario.totalValue)}>{keepCurrencyTogether(scenario.totalValue)}</bdi>
             </span>
           </div>
 

@@ -658,14 +658,16 @@ assert.ok(/href="\/cupons\/letseatit"(?![^>]*rel=)/.test(inline), 'link interno 
       simulator: {
         scenarios: [
           { label: 'مع Pix', lines: [{ label: 'المنتج', value: 'R$ 100,00' }, { label: 'الخصم', value: '-R$ 19,00', highlight: true }], totalValue: 'R$ 81,00', note: 'يشمل الخصم.' },
-          { label: 'بالبطاقة', lines: [{ label: 'المنتج', value: 'R$ 100,00' }], totalValue: 'R$ 90,00' },
+          { label: 'بالبطاقة', lines: [{ label: 'المنتج', value: '54 يورو قبل الرصيد' }], totalValue: 'R$ 90,00' },
         ],
       },
     })
   );
   assert.ok(simHtml.includes('data-article="simulator"') && simHtml.includes('role="tablist"'), 'ArticleSimulator sem tablist');
   assert.ok(simHtml.includes('<bdi dir="ltr">-R$\u00a019,00</bdi>') && simHtml.includes('<bdi dir="ltr">R$\u00a081,00</bdi>'), 'ArticleSimulator sem bdi dir="ltr" nos valores em árabe');
+  assert.ok(simHtml.includes('<bdi dir="rtl">54 يورو قبل الرصيد</bdi>'), 'ArticleSimulator: valor com texto em árabe sem dir="rtl"');
   assert.ok(simHtml.includes('R$\u00a081,00') && simHtml.includes('R$\u00a090,00'), 'ArticleSimulator omitiu cenário fechado do HTML inicial');
+  assert.ok([...simHtml.matchAll(/<dd class="([^"]*)"/g)].every(([, classes]) => classes.includes('max-w-')), 'ArticleSimulator: valor sem largura máxima, e o texto longo sai cortado no celular');
 
   const notebookPlain = contentSectionsToPlainText([
     {
