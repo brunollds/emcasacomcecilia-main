@@ -394277,7 +394277,7 @@ const reviewsChunk3: unknown[] = [
     "cons": [],
     "decision": {
       "takeIf": [
-        "Você vai levar dois ou três produtos da linha POP, em que o de menor valor sai grátis.",
+        "Você vai levar dois produtos da linha POP da Simple Organic, em que o de menor valor sai grátis.",
         "Você quer um gel de limpeza sem fragrância e sem sulfatos, ou quer saber o percentual de ácido salicílico do gel.",
         "Você procura retinol a 0,3% pagando menos por um frasco."
       ],
@@ -394319,13 +394319,13 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Simple Organic compensa para quem vai levar dois ou três produtos da linha POP, em que o de menor valor sai grátis, ou procura retinol 0,3% pagando menos, e o S-EMCASACOMCECILIA ainda dá 5% OFF. A Sallve atende melhor quem evita perfume no sérum, quer niacinamida a 20% ou prefere ter 30 dias para devolver."
+          "A Simple Organic compensa para quem leva dois produtos da linha POP, que saem pelo preço de um, ou procura retinol 0,3% pagando menos, e o S-EMCASACOMCECILIA ainda dá 5% OFF. A Sallve atende melhor quem compra um frasco só de niacinamida ou vitamina C, evita perfume no sérum ou prefere ter 30 dias para devolver."
         ]
       },
       {
         "heading": "Niacinamida: 10% ou 20%?",
         "paragraphs": [
-          "Muita gente compara as duas niacinamidas só pela porcentagem do rótulo e esquece de olhar o perfume e o que mais vem no frasco. A Super Niacinamida da Sallve tem o dobro da concentração, mas não vem sozinha: junta ácido tranexâmico, um peptídeo e os ácidos mandélico e kójico, sem fragrância. O Ultra Sérum Niacinamida da Simple Organic leva só a niacinamida, a 10%, e tem perfume na composição."
+          "Muita gente compara as duas niacinamidas só pela porcentagem do rótulo e esquece de olhar o perfume e o que mais vem no frasco. A Super Niacinamida da Sallve tem o dobro da concentração, mas não vem sozinha: junta ácido tranexâmico, um peptídeo e os ácidos mandélico e kójico, sem fragrância. No Ultra Sérum Niacinamida, a Simple Organic destaca a niacinamida a 10% e lista perfume na composição."
         ],
         "comparisonTable": {
           "caption": "Pela página e pelo rótulo de cada produto, em 3 de dezembro de 2026. Preço de tabela; na Simple Organic, com os 5% do S-EMCASACOMCECILIA.",
@@ -394351,7 +394351,7 @@ const reviewsChunk3: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Concentração maior não quer dizer que um frasco é melhor que o outro: são fórmulas diferentes. Quem evita perfume no rosto ou quer vários ativos num passo só fica com a Sallve. Quem prefere um ativo por frasco, para combinar com outro sérum da mesma linha, fica com a Simple Organic.",
+          "Concentração maior não quer dizer que um frasco é melhor que o outro: são fórmulas diferentes. Quem evita perfume no rosto ou quer vários ativos num passo só fica com a Sallve. Quem prefere um ativo em destaque por frasco, para combinar com outro sérum da mesma linha, fica com a Simple Organic.",
           "No preço, a conta é apertada. Pela tabela, a Simple Organic com o código sai R$ 4,35 mais barata; com os 10% OFF que a Sallve dava na Super Niacinamida no dia da leitura, ela passava a custar R$ 2,64 a menos. Quando o frasco vai junto com outro da linha POP, a conta vira, como mostra o capítulo da promoção."
         ],
         "images": [
@@ -394424,7 +394424,7 @@ const reviewsChunk3: unknown[] = [
         "heading": "Retinol e a alternativa sem retinol",
         "paragraphs": [
           "No retinol a 0,3%, a Simple Organic custa menos: o Ultra Sérum Retinol sai R$ 14,35 abaixo do Sérum Antissinais da Sallve, que tem a mesma concentração. A Sallve põe peptídeo de cobre e niacinamida junto e não tem fragrância; a Simple Organic soma esqualano e leva perfume.",
-          "Os retinóis são de uso noturno, com protetor solar pela manhã. A Sallve não indica o Sérum Antissinais para pele sensível; o Creme Retexturizador Noturno, com nano retinol 1,5% e ácido glicólico 5%, ela aceita nesse tipo de pele. O nano retinol é outra forma do ativo, e os 1,5% não se comparam com os 0,3% dos séruns."
+          "Os retinóis são de uso noturno, com protetor solar pela manhã. A Sallve não indica o Sérum Antissinais para pele sensível; segundo a marca, o Creme Retexturizador Noturno, com nano retinol 1,5% e ácido glicólico 5%, pode ser usado em pele sensível. O nano retinol é outra forma do ativo, e os 1,5% não se comparam com os 0,3% dos séruns."
         ],
         "comparisonTable": {
           "caption": "Pela página e pelo rótulo de cada produto. Preço de tabela; na Simple Organic, com os 5% do S-EMCASACOMCECILIA.",
@@ -394548,7 +394548,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Um frasco ou dois: a promoção muda a conta",
         "paragraphs": [
-          "Quem compara as duas lojas pelo preço de um frasco costuma esquecer a promoção da Simple Organic, e é ela que muda o resultado. Até 3 de janeiro de 2027, a [linha POP](https://simpleorganic.com.br/collections/linha-pop) está em leve 2, pague 1: com dois produtos da linha no carrinho, o de menor valor sai grátis. Entram os três Ultra Séruns e os dois géis deste comparativo; as Soluções ficam de fora.",
+          "No nosso carrinho, niacinamida e retinol juntos saíram pelos mesmos R$ 65,55 da niacinamida sozinha, antes do frete. É a promoção da Simple Organic que muda a comparação: até 3 de janeiro de 2027, a [linha POP](https://simpleorganic.com.br/collections/linha-pop) está em leve 2, pague 1: com dois produtos da linha no carrinho, o de menor valor sai grátis. Entram os três Ultra Séruns e os dois géis deste comparativo; as Soluções ficam de fora.",
           "Com um frasco só, depende do ativo: na niacinamida e na vitamina C, a Sallve com a oferta dela sai um pouco mais barata; no retinol, a Simple Organic já custa menos. A partir de dois produtos da linha POP, a Simple Organic com o código fica bem abaixo, como mostram os carrinhos abaixo."
         ],
         "simulator": {
@@ -394617,6 +394617,7 @@ const reviewsChunk3: unknown[] = [
         },
         "postParagraphs": [
           "Conta nossa, com os preços da Sallve do mesmo dia: uma Super Niacinamida saía R$ 2,64 mais barata lá; o par niacinamida e retinol, R$ 77,26 mais caro; o trio com o Limpador Facial, R$ 71,61 mais caro.",
+          "A promoção dá um item grátis, não um a cada dois: com três produtos da linha no carrinho, só o de menor valor saiu de graça. Pôr o gel junto do par de séruns subiu o pedido em R$ 65,55, mais que os R$ 56,05 do gel comprado sozinho com o código, porque um dos séruns voltou a ser pago.",
           "A política de cupons da Simple Organic diz que cupom não soma com promoção, mas nos nossos carrinhos o código entrou junto com a linha POP. Confira no resumo do pedido se o desconto está lá; se faltar, aplique o código no campo de cupom do checkout. O passo a passo está no [cupom Simple Organic](/cupons/simple-organic).",
           "As vantagens do simulador são antes do frete, e o próximo capítulo mostra onde a Sallve recupera um pouco."
         ]
@@ -394664,7 +394665,7 @@ const reviewsChunk3: unknown[] = [
         "bullets": [
           "Evita perfume no sérum: Sallve, nos três ativos.",
           "Quer niacinamida a 20% com outros ativos juntos: Super Niacinamida 20% da Sallve.",
-          "Vai levar dois ou três produtos da linha POP: Simple Organic, em que o de menor valor sai grátis e o código ainda tira 5%.",
+          "Vai levar dois produtos da linha POP: Simple Organic, em que o de menor valor sai grátis e o código ainda tira 5%.",
           "Quer retinol 0,3% pagando menos por um frasco: Ultra Sérum Retinol da Simple Organic.",
           "Quer gel sem fragrância e sem sulfatos, ou o percentual de ácido salicílico declarado: os géis da Simple Organic.",
           "Quer 30 dias para devolver: Sallve."
@@ -394675,7 +394676,7 @@ const reviewsChunk3: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da Simple Organic? O S-EMCASACOMCECILIA, que dá 5% OFF no site oficial; nos nossos carrinhos, ele também entrou junto com o leve 2, pague 1 da linha POP.",
-          "Qual é melhor, Sallve ou Simple Organic? Depende do que você procura: a Sallve tem séruns sem fragrância e prazo maior para devolver; a Simple Organic sai mais barata a partir de dois produtos da linha POP e no retinol 0,3%.",
+          "Qual é melhor, Sallve ou Simple Organic? Depende do que você procura: a Sallve tem séruns sem fragrância e prazo maior para devolver; a Simple Organic sai mais barata com dois produtos da linha POP e no retinol 0,3%.",
           "Niacinamida 10% ou 20%: qual escolher? A de 20% da Sallve junta outros ativos e não tem fragrância; a de 10% da Simple Organic leva só a niacinamida e tem perfume. O capítulo da niacinamida compara as duas.",
           "Qual das duas marcas não tem perfume nos séruns? A Sallve declara que os séruns comparados não têm fragrância; os três Ultra Séruns da Simple Organic comparados aqui levam perfume.",
           "O Retinol-Like da Simple Organic é retinol? Não: o ativo dele é o bakuchiol, a 1%. O sérum com retinol da marca é o Ultra Sérum Retinol."
@@ -394756,15 +394757,15 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Sim, para quem quer PDRN vegano, exossomos e peptídeos num frasco só, de manhã e à noite; a marca indica a solução sobretudo para pele madura ou sem viço. Quem evita perfume deve olhar outra fórmula. O S-EMCASACOMCECILIA dá 5% OFF, e quem também quer a Solução Gaba paga menos levando as duas no kit."
+          "Sim, se você procura PDRN vegano, exossomos de centella e peptídeos num frasco só. A Simple Organic indica a solução principalmente para pele madura ou sem viço, e a fórmula tem perfume. O S-EMCASACOMCECILIA dá 5% OFF no site oficial."
         ]
       },
       {
         "heading": "O que é o PDRN e para que serve",
         "paragraphs": [
           "A Solução Exossomos + PDRN + Peptídeos é para quem já tem limpeza e hidratante na rotina e quer acrescentar um passo. A Simple Organic indica a solução para variados tipos de pele, \"em especial as maduras e desvitalizadas\", e põe firmeza e regeneração no nome do kit em que ela entra.",
-          "PDRN é o nome de um DNA hidrolisado, que aparece na composição como Hydrolyzed DNA. O PDRN mais conhecido costuma vir do salmão; o da Simple Organic é vegano e, segundo a marca, derivado do DNA do arroz. É o ingrediente que dá nome à moda, mas no frasco ele divide espaço com outros dois ativos.",
-          "Para quem chegou aqui perguntando se o PDRN funciona: nas artes do produto, a marca mostra um teste de 28 dias feito com as respostas de quem usou (eficácia percebida) e não informa quantas pessoas participaram. É um cosmético de uso diário, não um tratamento."
+          "PDRN é o nome de um DNA hidrolisado; na lista de ingredientes, ele aparece como Hydrolyzed DNA. O mais conhecido costuma vir do salmão; segundo a Simple Organic, o dela vem do DNA do arroz e é vegano. No frasco, ele divide espaço com outros dois ativos.",
+          "Para quem chegou aqui perguntando se o PDRN funciona: nas artes do produto, a marca divulga o que as pessoas relataram depois de 28 dias de uso e não informa quantas participaram. É um cosmético de uso diário, não um tratamento."
         ],
         "images": [
           {
@@ -394835,14 +394836,14 @@ const reviewsChunk3: unknown[] = [
           "De manhã, termine com protetor solar."
         ],
         "postParagraphs": [
-          "A página sugere usar a solução com a [Solução Gaba](https://simpleorganic.com.br/products/solucao-gaba), o [Ultra Sérum Vitamina C](https://simpleorganic.com.br/products/ultra-serum-vitamina-c) ou o [Ultra Sérum Ácido Hialurônico](https://simpleorganic.com.br/products/ultra-serum-acido-hialuronico). Com a Gaba, a própria loja dá duas ordens: a página do kit põe o PDRN primeiro, e a página da Gaba sugere a Gaba como primeiro produto. Siga a do kit, que fala das duas juntas. A ordem dos outros produtos da marca está na [rotina da Simple Organic](/reviews/simple-organic-rotina-de-uso).",
+          "A página sugere usar a solução com a [Solução Gaba](https://simpleorganic.com.br/products/solucao-gaba), o [Ultra Sérum Vitamina C](https://simpleorganic.com.br/products/ultra-serum-vitamina-c) ou o [Ultra Sérum Ácido Hialurônico](https://simpleorganic.com.br/products/ultra-serum-acido-hialuronico). Com a Gaba, a loja dá duas ordens: na página do kit, que trata das duas juntas, o PDRN vem primeiro e a Gaba em seguida; a página da Gaba sugere a Gaba como primeiro produto. A ordem dos outros produtos da marca está na [rotina da Simple Organic](/reviews/simple-organic-rotina-de-uso).",
           "A página do produto avisa: gestantes, lactantes e quem tem pele sensibilizada, ferimento na pele ou alergia a algum componente devem falar com o dermatologista antes de começar."
         ]
       },
       {
         "heading": "Só o frasco ou o kit com a Gaba?",
         "paragraphs": [
-          "Quem vê o kit costuma olhar só para o desconto e esquece de perguntar se queria a Gaba. Na loja, ele se chama Kit GLP-1 Firmeza e Regeneração e leva a Solução PDRN e a Solução Gaba, 30 mL cada. O kit só compensa para quem ia levar as duas."
+          "O kit só compensa para quem ia levar as duas soluções. Pela nossa conta, com o código, ele fica R$ 39,61 abaixo das duas compradas separadas; para quem só queria o PDRN, são R$ 54,44 a mais para levar a Gaba. Na loja, ele se chama Kit GLP-1 Firmeza e Regeneração e leva a Solução PDRN e a Solução Gaba, 30 mL cada."
         ],
         "comparisonTable": {
           "caption": "Preço de tabela na loja da Simple Organic, em 3 de dezembro de 2026. Só o frasco e o kit: com o código, visto no carrinho. As duas separadas: com o código, conta nossa pela regra da loja.",
