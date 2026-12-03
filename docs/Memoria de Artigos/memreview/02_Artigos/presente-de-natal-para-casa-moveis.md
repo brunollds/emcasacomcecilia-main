@@ -278,7 +278,7 @@ Lidos nas páginas de produto, sem login. Cartão → Pix (10% nas três lojas).
 | 2 braços + puff | R$ 3.850 → 3.388,00 com o código → 3.049,20 | R$ 3.479,10 → 3.131,19 | R$ 3.433,33 → 3.090,00 (Flow, bouclé cinza) |
 
 ## Campanha de Natal da DAMIE, lida em 03/12/2026 no site
-- Barra do topo: porta-copos, entrada USB, massagem e frete grátis; brinde exclusivo pelo WhatsApp; até 24/12/2026 ou enquanto durarem os estoques. A página `/pages/cupons` está vazia; giftback de 15% e "massagem 20% OFF" não aparecem mais.
+- Barra do topo: porta-copos, entrada USB, massagem e frete grátis; brinde exclusivo pelo WhatsApp; até 24/12/2026 ou enquanto durarem os estoques. A página `/pages/cupons` é toda em imagem (o texto da página vem vazio) e repete as condições da Black Friday: R$ 1.000 nas poltronas, 20% na massagem, giftback de 15%, acessórios com desconto, desconto por quantidade e frete grátis no Sul e no Sudeste. A massagem shiatsu saiu da lista e da página da Levita. O frete do carrinho confirma os prazos abaixo.
 - Configurador (manual e elétrica com giro e balanço): mesa R$ 490, indução R$ 590, encosto alto R$ 450, motor do apoio de cabeça R$ 1.000 (só na elétrica). Preços das poltronas sem mudança.
 - Prazo por estado na página do produto: giro e balanço, 16 a 20 dias úteis (SP, PR, SC, RS) e 16 a 22 (RJ, MG, ES, DF, GO, MT, MS); sofá modular de 3 lugares, 20 a 25 (SP, RJ, MG, ES, PR, SC, RS, DF, GO). Frete grátis em todos, Centro-Oeste inclusive.
 - O quadro do calendário com 27/11 saiu do artigo.

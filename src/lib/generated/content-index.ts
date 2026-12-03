@@ -30073,7 +30073,7 @@ const reviewsChunk0: unknown[] = [
           "Nessas primeiras semanas, a poltrona foi mais confortável do que esperávamos. O motor elétrico de reclinação opera com ruído quase imperceptível, o que é ótimo para assistir a filmes ou ler à noite. Para nós, a combinação de giro e balanço com o revestimento fácil de limpar fez dela o lugar da casa onde todo mundo quer sentar no fim do dia.",
           "Usamos a configuração completa, com todos os opcionais do capítulo de acessórios abaixo. Todos foram úteis na rotina, mas a massagem foi a favorita da Cecília.",
           "Entre a emissão da nota fiscal e a chegada da poltrona passaram aproximadamente 15 dias corridos. Esse foi o nosso caso, não um prazo garantido; a entrega foi ágil para um móvel produzido de forma personalizada.",
-          "O código CECILIA12 oferece 12% de desconto nos produtos (não no frete) e soma com os 10% do Pix. A marca também informa parcelamento em até 12 vezes sem juros, com parcela mínima de R$ 100, e frete grátis para poltronas e sofás no Sul e no Sudeste. Norte e Nordeste são atendidos pelo Mercado Livre, onde o CECILIA12 não vale. Na campanha de Black Friday, válida até 27/11, a compra de uma poltrona leva brindes como massagem, entrada USB e porta-copos."
+          "O código CECILIA12 oferece 12% de desconto nos produtos (não no frete) e soma com os 10% do Pix. A marca também informa parcelamento em até 12 vezes sem juros, com parcela mínima de R$ 100, e frete grátis para poltronas e sofás no Sul e no Sudeste. Norte e Nordeste são atendidos pelo Mercado Livre, onde o CECILIA12 não vale. Na campanha de Natal, válida até 24/12, a compra de uma poltrona leva brindes como massagem, entrada USB e porta-copos."
         ],
         "bullets": [
           "12% de desconto nos produtos aplicando o código CECILIA12 no site da DAMIE."
@@ -30244,7 +30244,7 @@ const reviewsChunk0: unknown[] = [
       "mp4": "/videos/reviews/damie/poltrona-reclinavel-damie-2-0-hero-loop.mp4",
       "poster": "/images/reviews/poltrona-reclinavel-2-0-cecilia-sentada.webp"
     },
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-03"
   },
   {
     "id": 25,
@@ -34141,7 +34141,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "O cupom CECILIA12 dá 12% OFF na DAMIE. Poltrona Levita elétrica: dois motores independentes, ajuste de pescoço, base giratória e se vale pagar por eles.",
     "publishedAt": "18 Abr 2026",
     "publishedAtISO": "2026-04-18",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "image": "/images/reviews/damie/poltrona-levita-o-topo-da-tecnologia-e-conforto-capa-v2.webp",
     "imageAlt": "Cecília sentada na Poltrona Levita da DAMIE, em couro caramelo.",
     "imageFit": "contain",
@@ -34263,7 +34263,7 @@ const reviewsChunk0: unknown[] = [
         "paragraphs": [
           "A Levita faz sentido para quem usa a reclinação no dia a dia. Na nossa casa, os ajustes separados de pés e encosto e o apoio de cabeça foram mais úteis que a ideia genérica de uma poltrona “premium”.",
           "Ela não é a escolha mais barata. Aqui, com duas crianças e duas pessoas trabalhando em casa, a Levita passou pelo uso diário, pela limpeza e pelos jogos longos do Bruno, e seguimos gostando muito dela. Para quem vai usar esse conforto todo dia, vale o investimento.",
-          "O CECILIA12 dá 12% OFF em todo o site, em todas as formas de pagamento. Ele soma com as promoções e com os 10% do Pix, mas não com outro cupom nem com o giftback de 15%. Na campanha de Black Friday, até 27/11, a Levita aparece com preço riscado na página e a DAMIE dá brindes na compra de uma poltrona; confira no carrinho o que entra no seu pedido."
+          "O CECILIA12 dá 12% OFF em todo o site, em todas as formas de pagamento. Ele soma com as promoções e com os 10% do Pix, mas não com outro cupom nem com o giftback de 15%. Na campanha de Natal, até 24/12, a Levita aparece com preço riscado na página e a DAMIE dá brindes na compra de uma poltrona; confira no carrinho o que entra no seu pedido."
         ],
         "emphasis": "Na minha casa, eu escolheria a Levita outra vez, porque o dia a dia pede pés para cima sem deitar o encosto; se o que eu quisesse fosse só uma poltrona bonita, eu ficaria com uma mais simples.",
         "links": [
@@ -56642,7 +56642,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "O cupom CECILIA12 dá 12% OFF na DAMIE. Poltrona de amamentação: com balanço ou sem, com puff ou reclinável, tecido, medidas e as três faixas de preço.",
     "publishedAt": "7 de outubro de 2026",
     "publishedAtISO": "2026-10-07",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "isNew": false,
     "image": "/images/reviews/damie/poltrona-de-amamentacao-como-escolher-capa-v2.webp",
     "imageAlt": "Cecília sentada na poltrona reclinável bege, olhando para Ian no assento ao lado, em foto própria da sala de casa.",
@@ -56911,7 +56911,7 @@ const reviewsChunk0: unknown[] = [
           "Qual é a garantia e como funciona a troca se algo vier com defeito?"
         ],
         "postParagraphs": [
-          "Se a reclinável da DAMIE for a sua escolha, o CECILIA12 dá 12% OFF em todo o site da marca, em todas as formas de pagamento, e soma com o desconto de 10% do Pix e com as promoções ativas. Ele não soma com outro cupom nem com o giftback de 15%. Na Black Friday da DAMIE, até 27/11, a poltrona leva de brinde massagem, entrada USB e porta-copos.",
+          "Se a reclinável da DAMIE for a sua escolha, o CECILIA12 dá 12% OFF em todo o site da marca, em todas as formas de pagamento, e soma com o desconto de 10% do Pix e com as promoções ativas. Ele não soma com outro cupom nem com o giftback de 15%. No Natal da DAMIE, até 24/12, a poltrona leva de brinde massagem, entrada USB e porta-copos.",
           "Para usar, monte a poltrona no site da DAMIE, escolhendo base, revestimento e cor, e digite CECILIA12 no campo de cupom do checkout. O desconto aparece antes do pagamento."
         ],
         "links": [
@@ -57230,7 +57230,7 @@ const reviewsChunk0: unknown[] = [
           "Porta-copos e porta-taças, para as sessões de filme e série."
         ],
         "postParagraphs": [
-          "Os opcionais são pagos à parte. No site, custam de R$ 299 a R$ 590 cada. Na Black Friday da DAMIE, até 27/11, a poltrona leva de brinde massagem, entrada USB e porta-copos."
+          "Os opcionais são pagos à parte. No site, custam de R$ 299 a R$ 590 cada. No Natal da DAMIE, até 24/12, a poltrona leva de brinde massagem, entrada USB e porta-copos."
         ]
       },
       {
@@ -57325,7 +57325,7 @@ const reviewsChunk0: unknown[] = [
         "slug": "poltronas-reclinaveis-damie-vale-o-investimento"
       }
     ],
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "bodyDatesReason": "campanha"
   },
   {
@@ -57768,11 +57768,11 @@ const reviewsChunk0: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "Na Black Friday da DAMIE, até 27/11, a poltrona vem com massagem, entrada USB e porta-copos de brinde. Veja qual base e revestimento escolher e a conta com o CECILIA12 e o Pix.",
-    "metaDescription": "CECILIA12 dá 12% OFF na DAMIE e soma com o Pix. Na Black Friday, poltrona com 3 brindes e frete grátis no Sul e Sudeste.",
+    "description": "A Black Friday da DAMIE acabou, mas os preços e os brindes seguem no Natal, até 24/12. Veja qual base e revestimento escolher e a conta com o CECILIA12 e o Pix.",
+    "metaDescription": "CECILIA12 dá 12% OFF na DAMIE e soma com o Pix. A Black Friday acabou, mas os preços e os 3 brindes da poltrona seguem no Natal.",
     "publishedAt": "9 de outubro de 2026",
     "publishedAtISO": "2026-10-09",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/damie/black-friday-damie-capa-v2.webp",
@@ -57785,21 +57785,21 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Black Friday da DAMIE vai até 27/11 e mantém os preços de antes; a poltrona vem com massagem, entrada USB e porta-copos de brinde. O [cupom DAMIE](/cupons/damie) CECILIA12 dá 12% OFF e soma com os 10% do Pix. A escolha começa pela base: giro e balanço para amamentar, base fixa para reclinar mais, elevação para quem precisa de ajuda ao levantar."
+          "Perdeu a Black Friday da DAMIE? No Natal, até 24/12, os preços são os mesmos e a poltrona continua vindo com massagem, entrada USB e porta-copos de brinde. O [cupom DAMIE](/cupons/damie) CECILIA12 dá 12% OFF e soma com os 10% do Pix. A escolha começa pela base: giro e balanço para amamentar, base fixa para reclinar mais, elevação para quem precisa de ajuda ao levantar."
         ]
       },
       {
         "heading": "A DAMIE tem Black Friday?",
         "paragraphs": [
-          "Tem. A Black Friday de 2026 é em 27 de novembro, e a Cyber Monday, em 30 de novembro. A página de ofertas da DAMIE diz que as promoções valem somente até 27/11, ou enquanto durarem os estoques.",
-          "O site já tinha, antes da campanha, 10% de desconto no Pix à vista, até 12x sem juros, giftback de 15%, frete grátis para o Sul e o Sudeste e 30 dias para testar em casa. As reclináveis também já vinham com R$ 1.000 de desconto no preço. O que a campanha acrescenta é a massagem entre os brindes."
+          "Tem, e a de 2026 foi até 27 de novembro. Quem perdeu ainda compra nas mesmas condições: a campanha de Natal repete os preços e os brindes até 24/12, ou enquanto durarem os estoques.",
+          "O site já tinha, antes da campanha, 10% de desconto no Pix à vista, até 12x sem juros, giftback de 15%, frete grátis para o Sul e o Sudeste e 30 dias para testar em casa. As reclináveis também já vinham com R$ 1.000 de desconto no preço. A Black Friday acrescentou a massagem entre os brindes, e o Natal a manteve."
         ]
       },
       {
-        "heading": "O que a DAMIE anunciou para a Black Friday 2026",
+        "heading": "O que valeu na Black Friday e continua no Natal",
         "paragraphs": [
-          "A faixa do topo do site chama a campanha de \"Black Friday\" e lista o que vem na compra de uma poltrona: porta-copos, entrada USB, massagem e frete grátis no Sul e no Sudeste. A página de ofertas detalha as condições, e o que vale no seu pedido é o que o carrinho mostra.",
-          "Os preços de venda das poltronas, do sofá e da [Poltrona Cinema](https://www.damie.com.br/products/poltrona-cinema-damie-2-0) não mudaram com a campanha. O desconto de R$ 1.000 nas poltronas já vinha no preço antes dela."
+          "Na compra de uma poltrona, vêm de brinde o porta-copos, a entrada USB e a massagem. A [página de ofertas da DAMIE](https://www.damie.com.br/pages/cupons) detalha as condições, e o que vale no seu pedido é o que o carrinho mostra.",
+          "Os preços de venda das poltronas, do sofá e da [Poltrona Cinema](https://www.damie.com.br/products/poltrona-cinema-damie-2-0) não mudaram com a Black Friday nem com o Natal. O desconto de R$ 1.000 nas poltronas já vinha no preço antes dela."
         ],
         "bullets": [
           "**Brindes na compra de uma poltrona:** sistema de massagem, entrada USB (tipo A e tipo C) e porta-copos. A entrada USB é brinde da campanha, não item de série.",
@@ -57810,7 +57810,7 @@ const reviewsChunk0: unknown[] = [
           "**Giftback:** 15% do pedido em crédito para a próxima compra, com as regras da seção dos descontos, abaixo."
         ],
         "comparisonTable": {
-          "caption": "Preços do site em 23/11/2026, no cartão. Acessórios da DAMIE com preço de campanha; os valores podem mudar sem aviso.",
+          "caption": "Preços do site em 03/12/2026, no cartão. Acessórios da DAMIE com preço de campanha; os valores podem mudar sem aviso.",
           "headers": [
             "Acessório",
             "De",
@@ -57846,11 +57846,6 @@ const reviewsChunk0: unknown[] = [
               "[Porta-taça](https://www.damie.com.br/products/porta-tacas)",
               "R$ 669",
               "R$ 299"
-            ],
-            [
-              "Massagem shiatsu",
-              "R$ 2.500",
-              "R$ 1.000"
             ]
           ]
         },
@@ -57860,7 +57855,7 @@ const reviewsChunk0: unknown[] = [
         "image": {
           "src": "/images/reviews/damie/black-friday-damie-banner-esquenta.webp",
           "alt": "Banner da DAMIE: sua poltrona com 3 presentes e frete grátis, R$ 1.150,00 de economia na compra de qualquer poltrona, com carregador USB, massagem e porta-copos grátis",
-          "caption": "Os três presentes e o frete grátis da poltrona, no banner da home da DAMIE.",
+          "caption": "Os três presentes e o frete grátis da poltrona, no banner da Black Friday.",
           "objectFit": "contain",
           "aspectRatio": 2.974,
           "href": "https://www.damie.com.br/pages/cupons"
@@ -58012,7 +58007,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "O que a campanha mexeu nos preços",
         "paragraphs": [
-          "Os preços de venda não subiram nem caíram com a Black Friday: a oferta ficou igual no preço e melhorou no brinde, com a massagem. A tabela mostra o preço cheio, o que a loja risca, e o preço do site hoje."
+          "Os preços de venda não subiram nem caíram com a Black Friday, e continuam os mesmos no Natal: a oferta ficou igual no preço e melhorou no brinde, com a massagem. A tabela mostra o preço cheio, o que a loja risca, e o preço do site hoje."
         ],
         "comparisonTable": {
           "caption": "Preços do site, no cartão, em suede, bouclé ou linho. O corino custa de R$ 80 a R$ 100 a mais. Os preços mudam sem aviso.",
@@ -58110,22 +58105,22 @@ const reviewsChunk0: unknown[] = [
         ]
       },
       {
-        "heading": "Prazo de entrega da DAMIE e frete antes do Natal",
+        "heading": "Prazo de entrega e frete: chega antes do Natal?",
         "paragraphs": [
-          "A DAMIE dá frete grátis em poltronas e sofás para o Sul e o Sudeste. Para o Centro-Oeste, a política diz que o frete é calculado pelo CEP no carrinho; na nossa simulação, uma poltrona saiu com frete grátis também para um CEP de Goiânia, na faixa que o carrinho chama de DF, ES, GO, MG e RJ, com prazo de 8 a 13 dias úteis. Para a capital paulista, o prazo foi de 7 a 11 dias úteis. No Norte e no Nordeste, a marca vende só pelos anúncios oficiais dela no Mercado Livre, onde o frete e o prazo aparecem ao simular o CEP: um CEP de Salvador não recebeu opção de entrega no site. O CECILIA12 é aplicado no checkout do site da DAMIE.",
-          "O prazo de entrega varia por região e aparece no cálculo do frete, antes de pagar. Ele começa a contar na confirmação do pagamento: o Pix libera o pedido mais rápido, e o boleto leva até 2 dias úteis para compensar. Se você quer a poltrona antes do Natal, simule o CEP no carrinho e veja o prazo antes de fechar. O logo bordado, opcional, acrescenta 7 dias.",
+          "Comprando agora, conte com a entrega depois do Natal. A poltrona leva de 16 a 20 dias úteis para São Paulo e o Sul e até 22 para os outros estados do Sudeste e o Centro-Oeste; o sofá modular de 3 lugares, de 20 a 25. O frete é grátis nessas regiões. No Norte e no Nordeste, a marca vende só pelos anúncios oficiais dela no Mercado Livre, onde o frete e o prazo aparecem ao simular o CEP e o CECILIA12 não vale.",
+          "O prazo de entrega varia por região e aparece no cálculo do frete, antes de pagar. Ele começa a contar na confirmação do pagamento: o Pix libera o pedido mais rápido, e o boleto leva até 2 dias úteis para compensar. O logo bordado, opcional, acrescenta 7 dias.",
           "Em prédio, a entrega vai até o hall de entrada, então confira antes se a caixa passa no elevador ou na escada. A montagem é feita por você, só com encaixes e sem ferramentas. A reclinável passa em portas a partir de 65 cm, informa a marca, se você levar primeiro o encosto e depois a base.",
           "Confira o produto na hora da entrega, com a transportadora esperando: se houver avaria, recuse, e a DAMIE manda outro. Depois disso, valem dois prazos diferentes. O direito de arrependimento, do artigo 49 do Código de Defesa do Consumidor, dá 7 dias corridos do recebimento para desistir de uma compra feita pela internet. O teste de 30 dias é política da DAMIE: a poltrona volta completa, com os acessórios, na embalagem original e sem sinais de uso severo, com a coleta por conta da loja. Guarde a caixa até decidir, porque sem a embalagem a loja não coleta."
         ]
       },
       {
-        "heading": "Qual comprar na Black Friday da DAMIE?",
-        "emphasis": "Se eu fosse comprar na Black Friday, eu escolheria a reclinável elétrica com giro e balanço, a que temos em casa: com os três brindes, o CECILIA12 e o Pix, é o melhor equilíbrio entre preço e uso. Para quem tem dificuldade de levantar, eu iria direto na base com elevação.",
+        "heading": "Qual comprar na DAMIE?",
+        "emphasis": "Se eu fosse comprar agora, eu escolheria a reclinável elétrica com giro e balanço, a que temos em casa: com os três brindes, o CECILIA12 e o Pix, é o melhor equilíbrio entre preço e uso. Para quem tem dificuldade de levantar, eu iria direto na base com elevação.",
         "bullets": [
           "**Compare com o preço cheio da tabela.** Todas as reclináveis já estão R$ 1.000 abaixo dele.",
           "**Confira o revestimento e os opcionais.** O preço muda com o tecido: na [giro e balanço](https://www.damie.com.br/products/poltrona-reclinavel-damie-eletrica-com-giro-e-balanco), o couro custa R$ 1.400 a mais que o suede. Opcionais como a [mesa de apoio](https://www.damie.com.br/products/mesa-de-apoio) e a [luminária](https://www.damie.com.br/products/luminaria-de-embutir) somam ao total.",
           "**Aplique o CECILIA12 antes de pagar.** Confira a linha dos 12% no resumo. Ele não soma com outro cupom.",
-          "**Simule o frete e o prazo.** Fora do Sul e do Sudeste, confirme o frete pelo CEP; no Norte e no Nordeste, a compra é feita pelo Mercado Livre.",
+          "**Simule o frete e o prazo.** No Norte e no Nordeste, a compra é feita pelo Mercado Livre.",
           "**Vai comprar mais de uma?** Fale com os consultores da DAMIE no WhatsApp antes de fechar: o desconto por quantidade, de R$ 500 a R$ 2.000, não aparece no carrinho."
         ],
         "links": [
@@ -58149,19 +58144,19 @@ const reviewsChunk0: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "Qual é o cupom da DAMIE? O cupom da DAMIE da nossa parceria é CECILIA12, com 12% OFF em todo o site oficial, em todas as formas de pagamento. Ele soma com o preço de campanha, com os brindes e com os 10% do Pix; não soma com outro cupom nem com o giftback.",
-          "Quando começa e quanto dura a Black Friday da DAMIE? A campanha já está no ar e vai até o dia da Black Friday, ou enquanto durarem os estoques. A Cyber Monday, na segunda-feira seguinte, fica fora desse prazo.",
-          "Poltrona reclinável fica mais barata na Black Friday? Na DAMIE, o preço de venda é o mesmo de antes da campanha, com o desconto da página já aplicado nas poltronas. A campanha acrescentou brindes: massagem, entrada USB e porta-copos.",
+          "A Black Friday da DAMIE já acabou? Sim, mas a campanha de Natal manteve os preços e os brindes e vai até a véspera de Natal, ou enquanto durarem os estoques.",
+          "Poltrona reclinável fica mais barata na Black Friday? Na DAMIE, o preço de venda é o mesmo de antes da campanha, com o desconto da página já aplicado nas poltronas. A campanha acrescentou a massagem aos brindes, e o Natal manteve os três: massagem, entrada USB e porta-copos.",
           "Qual o preço da poltrona DAMIE? Muda com a base e o revestimento, e o couro custa mais que o suede, o bouclé e o linho. A tabela do guia mostra o preço cheio e o do site de cada base, e o Pix dá mais 10% de desconto.",
           "O cupom CECILIA12 soma com o desconto do Pix? Soma. Pagando no Pix, entram os 12% do cupom e os 10% do Pix, um sobre o outro.",
           "Qual poltrona DAMIE escolher para amamentar? A marca indica a elétrica com giro e balanço, que reclina até 145°, gira 180° e balança. É a base da nossa 2.0.",
           "O giftback da DAMIE vale junto com o CECILIA12? Não no uso: a página do giftback diz que o bônus não soma com cupons de desconto. Ele é um crédito de 15% para a compra seguinte, vale 30 dias corridos e cobre até 20% do novo pedido. A página não informa se a compra feita com cupom gera o bônus.",
-          "Qual o prazo de entrega da DAMIE? Varia por região e aparece no cálculo do frete, antes de pagar. O prazo começa a contar na confirmação do pagamento, e o frete é grátis no Sul e no Sudeste.",
+          "Qual o prazo de entrega da DAMIE? Varia por região e aparece no cálculo do frete, antes de pagar. O prazo começa a contar na confirmação do pagamento, e o frete é grátis no Sul, no Sudeste e no Centro-Oeste.",
           "A DAMIE entrega no Nordeste? Sim, pelos anúncios oficiais da marca no Mercado Livre, que é como a DAMIE atende o Norte e o Nordeste. O frete e o prazo aparecem ao simular o CEP no anúncio."
         ]
       }
     ],
     "cta": {
-      "text": "A Black Friday da DAMIE já está no ar: monte a sua poltrona no site e aplique o cupom CECILIA12 no carrinho. Os 12% somam com a promoção do momento.",
+      "text": "A campanha de Natal da DAMIE manteve as ofertas da Black Friday: monte a sua poltrona no site e aplique o cupom CECILIA12 no carrinho. Os 12% somam com a promoção do momento.",
       "label": "Ver o cupom CECILIA12 e ir para a DAMIE",
       "url": "https://damie.emcasacomcecilia.com/cupom-cecilia12?utm_source=site-principal&utm_medium=blog&utm_campaign=cecilia12&utm_content=black-friday-damie-cta",
       "sponsored": true
@@ -144175,7 +144170,7 @@ const reviewsChunk0: unknown[] = [
         "paragraphs": [
           "Comprando agora, conte com a entrega depois do Natal. A poltrona elétrica com giro e balanço leva de 16 a 22 dias úteis, conforme o estado, e o sofá modular de 3 lugares, de 20 a 25. Para não chegar de mãos vazias na noite do dia 24, dê uma foto do móvel num cartão e deixe a peça chegar depois.",
           "O prazo da sua região aparece na página do produto, ao escolher o estado, e no frete, pelo CEP. Ele conta da confirmação do pagamento: o Pix libera o pedido mais rápido, e o boleto leva até 2 dias úteis para compensar. O logo bordado, opcional nas reclináveis, soma 7 dias.",
-          "Mesmo com a entrega em janeiro, comprar até 24/12 garante a campanha de Natal: brindes na poltrona, frete grátis e um brinde extra para quem fecha pelo WhatsApp da loja. O CECILIA12 soma com a promoção e com o Pix."
+          "Mesmo com a entrega em janeiro, comprar até 24/12 garante as [ofertas de Natal da DAMIE](https://www.damie.com.br/pages/cupons): brindes na poltrona, frete grátis, 15% do pedido em giftback para a próxima compra e um brinde extra para quem fecha pelo WhatsApp da loja. O CECILIA12 soma com a promoção e com o Pix, mas não com o uso do giftback."
         ],
         "comparisonTable": {
           "headers": [
@@ -144197,7 +144192,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Cupom e pagamento",
         "paragraphs": [
-          "O CECILIA12 dá 12% de desconto em todo o site da DAMIE, em todas as formas de pagamento. Ele soma com as promoções e com os 10% do Pix à vista. É um cupom por pedido: não soma com outro cupom.",
+          "O CECILIA12 dá 12% de desconto em todo o site da DAMIE, em todas as formas de pagamento. Ele soma com as promoções e com os 10% do Pix à vista. É um cupom por pedido: não soma com outro cupom nem com o giftback da loja.",
           "A conta de exemplo, nossa: a espreguiçadeira Caraíva custa R$ 2.250. Com os 12% do CECILIA12, vai a R$ 1.980 no cartão. No Pix, entram também os 10%, e, pela nossa conta, aplicando um desconto sobre o outro, ela sai por R$ 1.782. O resumo do checkout mostra o valor exato antes de pagar.",
           "O cartão e o PayPal parcelam em até 12x sem juros, com parcela mínima de R$ 100, e o boleto é à vista. O passo a passo no checkout está em [como usar o CECILIA12](/reviews/cupom-cecilia12-como-usar)."
         ]
@@ -144236,7 +144231,7 @@ const reviewsChunk0: unknown[] = [
           "Comprando agora, chega antes do Natal? Não conte com isso: a poltrona elétrica com giro e balanço leva de 16 a 22 dias úteis e o sofá modular, de 20 a 25. O prazo certo aparece no frete, pelo CEP.",
           "Puff de piscina pode ficar no sol e na chuva? Só o de tecido impermeável com proteção UV. Segundo a DAMIE, o tecido dos puffs e da espreguiçadeira Garden não absorve água e pode ficar perto da piscina e até submerso.",
           "Poltrona de cinema precisa de tomada? As elétricas precisam de uma tomada por perto. Confira na configuração da Cinema 2.0 se há motor antes de comprar.",
-          "O CECILIA12 soma com a campanha de Natal? Sim. Ele soma com as promoções do site e com o Pix, mas não com outro cupom.",
+          "O CECILIA12 soma com a campanha de Natal? Sim. Ele soma com as promoções do site e com o Pix, mas não com outro cupom nem com o uso do giftback.",
           "Quanto custa uma poltrona de cinema para casa? A Cinema 2.0 da DAMIE muda de preço com o número de lugares e o revestimento; veja a tabela da seção de cinema e confira o valor no site antes de decidir."
         ]
       }
@@ -234260,7 +234255,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "CECILIA12 dá 12% na DAMIE e soma com promoções. Compare os preços de outubro e novembro e veja o que mudou nos brindes da Black Friday.",
     "publishedAt": "9 de novembro de 2026",
     "publishedAtISO": "2026-11-09",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/damie/poltrona-do-papai-black-friday-capa-v2.webp",
@@ -234273,7 +234268,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A DAMIE manteve os preços de outubro e acrescentou a massagem como brinde nas reclináveis, em campanha até 27/11. O [cupom DAMIE](/cupons/damie) CECILIA12 dá 12% OFF no site, soma com a promoção e os 10% do Pix e deixou a elétrica em suede abaixo dos anúncios da própria marca na Amazon, Magalu e Mercado Livre, antes do frete."
+          "A DAMIE passou a Black Friday com os preços de outubro e a massagem de brinde nas reclináveis, e a campanha de Natal repete tudo até 24/12. O [cupom DAMIE](/cupons/damie) CECILIA12 dá 12% OFF no site, soma com a promoção e os 10% do Pix e deixou a elétrica em suede abaixo dos anúncios da própria marca na Amazon, Magalu e Mercado Livre, antes do frete."
         ]
       },
       {
@@ -234290,7 +234285,7 @@ const reviewsChunk1: unknown[] = [
           "aspectRatio": 1.3333
         },
         "comparisonTable": {
-          "caption": "Outras marcas lidas em 9 de novembro, sem frete; DAMIE com preços do site em 23/11/2026, no cartão. As mesmas condições valem para os demais quadros de modelos.",
+          "caption": "Outras marcas lidas em 9 de novembro, sem frete; DAMIE com preços do site em 03/12/2026, no cartão. As mesmas condições valem para os demais quadros de modelos.",
           "headers": [
             "Modelo e loja",
             "O que você está comparando",
@@ -234546,7 +234541,7 @@ const reviewsChunk1: unknown[] = [
           "Das outras marcas só temos o preço de novembro, então não dá para dizer que é o menor do ano.",
           "Para quem já queria a massagem, a campanha melhora a compra sem aumentar o preço da poltrona. A loja cobra R$ 550 por esse opcional fora da oferta. Se o recurso não interessa, a escolha continua dependendo do modelo, do preço e do frete. Massagem aqui é conforto: para dor ou recuperação, quem orienta é o médico.",
           "O CECILIA12 vale no site da DAMIE em todas as formas de pagamento e soma com as promoções, o Pix e o desconto por quantidade. Não acumula com outro cupom nem com o giftback de 15%, que é crédito para uma compra futura.",
-          "As ofertas anunciadas vão até 27 de novembro, enquanto houver disponibilidade. Os demais benefícios estão no guia da [Black Friday da DAMIE](/reviews/black-friday-damie)."
+          "A massagem de brinde continua na campanha de Natal, até 24/12 ou enquanto durarem os estoques. Os demais benefícios estão no guia da [Black Friday da DAMIE](/reviews/black-friday-damie)."
         ],
         "links": [
           {
@@ -234577,7 +234572,7 @@ const reviewsChunk1: unknown[] = [
           "Nas configurações comparadas, o site com o CECILIA12 ficou abaixo dos anúncios da própria DAMIE na Amazon, Magalu e Mercado Livre, no cartão e antes do frete. A elétrica em suede mostra essa diferença:"
         ],
         "comparisonTable": {
-          "caption": "Marketplaces na leitura de novembro; site em 23/11/2026, no cartão.",
+          "caption": "Marketplaces na leitura de novembro; site em 03/12/2026, no cartão.",
           "headers": [
             "Onde comprar",
             "Preço no cartão"
@@ -234607,10 +234602,10 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "Comprar agora ou esperar a Black Friday?",
+        "heading": "Comprar agora ou esperar outra oferta?",
         "paragraphs": [
-          "Comprar agora pode fazer sentido se o modelo já atende ao que você precisa, o total cabe no orçamento e você quer aproveitar a massagem de brinde. Se prefere esperar outra oferta, ainda não temos o preço do dia da Black Friday para comparar com os atuais.",
-          "Antes de decidir, simule a entrega. No CEP consultado, o frete da Toronto foi de R$ 646,98 e o da Austin Lift, de R$ 242,07. Uma diferença desse tamanho pode mudar a ordem dos preços entre lojas; use o seu CEP para fazer a comparação. Se for um [presente de Natal para a casa](/reviews/presente-de-natal-para-casa-moveis), confira também o prazo de entrega.",
+          "Se o modelo atende ao que você precisa e o total cabe no orçamento, compre agora e leve a massagem de brinde. Na DAMIE, o preço da poltrona é o mesmo desde outubro, então esperar outra oferta não promete economia.",
+          "Antes de decidir, simule a entrega. No CEP consultado, o frete da Toronto foi de R$ 646,98 e o da Austin Lift, de R$ 242,07. Uma diferença desse tamanho pode mudar a ordem dos preços entre lojas; use o seu CEP para fazer a comparação. Se for um [presente de Natal para a casa](/reviews/presente-de-natal-para-casa-moveis), saiba que, comprando agora, a poltrona da DAMIE chega depois da festa.",
           "Quem precisa de giro, balanço ou elevação deve ficar no grupo que oferece essa função, para não pagar por uma poltrona que não resolve o que procura.",
           "Das poltronas DAMIE, recebi em parceria duas reclináveis 1.0 em linho bege, a 2.0 em corino caramelo com giro e balanço e a [Levita em couro caramelo](/reviews/poltrona-levita-o-topo-da-tecnologia-e-conforto). O relato da que usamos em casa está em [a Reclinável 2.0 é boa?](/reviews/poltrona-damie-e-boa)."
         ],
@@ -234646,7 +234641,7 @@ const reviewsChunk1: unknown[] = [
           "Qual é o cupom da DAMIE? O cupom da DAMIE da nossa parceria é CECILIA12, com 12% OFF em todo o site oficial, em todas as formas de pagamento. Soma com as promoções e o Pix, mas não vale nos anúncios do Mercado Livre.",
           "Poltrona do papai fica mais barata na Black Friday? Na DAMIE, os preços que acompanhamos não mudaram entre as duas leituras, e a campanha acrescentou a massagem nas reclináveis. Para as demais marcas, veja os valores nos quadros e compare o histórico da mesma peça antes de tratar a oferta como a menor do ano.",
           "Qual é a poltrona do papai mais barata desta seleção? A Matrix Caravelli é a de menor preço entre os modelos apresentados. Ela é manual; para quem precisa reclinar no botão ou ter ajuda para se levantar, a comparação deve ser feita nos grupos de elétricas ou de elevação.",
-          "Vale esperar a Black Friday? A campanha de Black Friday da DAMIE já está no ar e inclui a massagem. Quem já escolheu a poltrona decide pelo preço final, pelos acessórios e pelo frete; quem espera outra oferta não tem garantia de preço menor.",
+          "Vale esperar a próxima Black Friday? Se você já escolheu a poltrona, não precisa: no Natal, a DAMIE manteve o mesmo preço e a massagem de brinde.",
           "Como saber se o desconto é real? Compare o preço cobrado pela mesma poltrona, com a mesma base, revestimento e cor, em datas diferentes. O preço anterior mostrado pela loja não substitui esse histórico."
         ]
       }
@@ -234923,7 +234918,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "CECILIA12 dá 12% OFF na poltrona do papai elétrica da DAMIE. Quanto custa cada faixa, do corino ao couro, e o que muda no preço.",
     "publishedAt": "9 de novembro de 2026",
     "publishedAtISO": "2026-11-09",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/damie/poltrona-do-papai-eletrica-quanto-custa-capa-v2.webp",
@@ -234945,7 +234940,7 @@ const reviewsChunk1: unknown[] = [
           "Escolha primeiro como a poltrona precisa se mover: apenas reclinar, girar ou ajudar a levantar. Depois compare o revestimento e os acessórios incluídos, porque eles também mudam o preço."
         ],
         "comparisonTable": {
-          "caption": "Menor e maior preço no cartão entre as poltronas deste guia, sem frete. DAMIE com preços do site em 23/11/2026; demais lojas lidas em 9 de novembro. Os preços mudam sem aviso.",
+          "caption": "Menor e maior preço no cartão entre as poltronas deste guia, sem frete. DAMIE com preços do site em 03/12/2026; demais lojas lidas em 9 de novembro. Os preços mudam sem aviso.",
           "headers": [
             "Tipo de poltrona",
             "A partir de",
@@ -235337,7 +235332,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Massagem, aquecimento e USB: incluídos, opcionais ou brinde de campanha",
         "paragraphs": [
           "O mesmo item pode estar incluído numa marca, ser opcional em outra e virar brinde durante uma campanha. Confira o que vale no dia da compra.",
-          "Na DAMIE, durante a Black Friday, a massagem por vibração, a entrada USB e o porta-copos entram de brinde na compra da poltrona. A campanha vai até 27/11, enquanto durarem os estoques. Fora dela, a massagem custa R$ 550 à parte; o USB e o porta-copos já vinham de brinde antes da campanha. Na Levita, a massagem shiatsu é um opcional de R$ 1.000.",
+          "Na DAMIE, a massagem por vibração, a entrada USB e o porta-copos vêm de brinde na compra da poltrona durante a campanha de Natal, até 24/12 ou enquanto durarem os estoques. Fora da campanha, a massagem custa R$ 550 à parte.",
           "Na Chicago, na Boston e na Austin Lift, o anúncio já traz massagem e aquecimento no preço, e na Aurora da D'Rossi, massagem. Cada anúncio descreve o sistema de um jeito, e só usei o da 2.0, então leia o que cada um diz antes de tratar os itens como iguais.",
           "A massagem deve pesar na escolha se você pretende usá-la. Além do preço, compare o tipo de sistema descrito em cada modelo; ter “massagem” no anúncio não garante a mesma sensação de uso. Para dor ou recuperação, converse com o profissional que acompanha você."
         ],
@@ -235530,7 +235525,7 @@ const reviewsChunk1: unknown[] = [
     "metaDescription": "CECILIA12 dá 12% OFF na poltrona do papai da DAMIE. Vale como presente de Natal para pai? Prazo, medidas e o que conferir antes.",
     "publishedAt": "9 de novembro de 2026",
     "publishedAtISO": "2026-11-09",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/damie/presente-de-natal-para-pai-poltrona-do-papai-capa-v2.webp",
@@ -235544,12 +235539,12 @@ const reviewsChunk1: unknown[] = [
       "takeIf": [
         "Leve se seu pai quer uma poltrona e tem um lugar para usá-la reclinada.",
         "Leve o modelo cujo mecanismo ele consegue usar com facilidade.",
-        "Leve se o prazo confirmado permite organizar a entrega com antecedência."
+        "Leve se tudo bem a poltrona chegar depois do Natal, com um cartão no lugar dela na ceia."
       ],
       "skipIf": [
         "Passe se você ainda não sabe se ele quer esse móvel em casa.",
         "Passe se a poltrona não cabe no lugar ou não passa pelo caminho da entrega.",
-        "Passe se a compra depende de chegar no último dia possível para ser o presente de Natal."
+        "Passe se a poltrona precisa estar em casa na noite de Natal: comprando agora, ela chega depois."
       ]
     },
     "cta": {
@@ -235576,7 +235571,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Com certeza vale como presente de Natal quando seu pai quer uma reclinável, o mecanismo combina com a rotina dele e há espaço para abri-la em casa. Na DAMIE, o [cupom DAMIE](/cupons/damie) CECILIA12 dá 12% OFF e soma com as promoções e os 10% do Pix. Confira medidas e prazo do CEP abaixo e compre com duas a três semanas de folga."
+          "Com certeza vale como presente de Natal quando seu pai quer uma reclinável, o mecanismo combina com a rotina dele e há espaço para abri-la em casa. Na DAMIE, o [cupom DAMIE](/cupons/damie) CECILIA12 dá 12% OFF e soma com as promoções e os 10% do Pix. Comprando agora, ela chega depois do Natal: na ceia, entregue um cartão com a foto."
         ]
       },
       {
@@ -235619,7 +235614,7 @@ const reviewsChunk1: unknown[] = [
           }
         ],
         "comparisonTable": {
-          "caption": "Preços do site em 23/11/2026, no cartão, já com o CECILIA12. Mudam sem aviso. Matrix: preço do anúncio na Magalu, sem releitura. A DAMIE anuncia R$ 1.000 de desconto nas poltronas até 27/11; depois disso, confira o preço.",
+          "caption": "Preços do site em 03/12/2026, no cartão, já com o CECILIA12. Mudam sem aviso. Matrix: preço do anúncio na Magalu, sem releitura. O desconto de R$ 1.000 da DAMIE já está no preço.",
           "headers": [
             "Para quem",
             "Modelo",
@@ -235655,8 +235650,8 @@ const reviewsChunk1: unknown[] = [
         },
         "postParagraphs": [
           "Se ele tem dificuldade para se levantar, vale escolher com ele ou com quem o acompanha no dia a dia. A DAMIE indica a base com elevação para idosos; o [guia de poltrona reclinável para idosos](https://damie.emcasacomcecilia.com/guias/poltrona-reclinavel-para-idosos) detalha essa opção. A garantia informada pela DAMIE é de um ano. Os dados da Matrix são os do anúncio.",
-          "O CECILIA12 dá 12% OFF no site da DAMIE, vale em todas as formas de pagamento e soma com promoções, com os 10% do Pix e com o desconto por quantidade. Não acumula com outro cupom nem com o giftback de 15% e não vale no Mercado Livre.",
-          "Para ver mais modelos, consulte [quanto custa uma poltrona do papai elétrica e qual compensa](/reviews/poltrona-do-papai-eletrica-quanto-custa). O guia de [poltrona do papai na Black Friday](/reviews/poltrona-do-papai-black-friday) acompanha os preços, e o [guia da melhor poltrona para o seu pai](https://damie.emcasacomcecilia.com/guias/melhor-poltrona-para-o-seu-pai-dia-dos-pais) explica as diferenças entre as linhas da DAMIE."
+          "No Natal da DAMIE, até 24/12 ou enquanto durarem os estoques, a poltrona vem com massagem, entrada USB e porta-copos de brinde. O CECILIA12 dá 12% OFF no site da DAMIE, vale em todas as formas de pagamento e soma com promoções, com os 10% do Pix e com o desconto por quantidade. Não acumula com outro cupom nem com o giftback de 15% e não vale no Mercado Livre.",
+          "Para ver mais modelos, consulte [quanto custa uma poltrona do papai elétrica e qual compensa](/reviews/poltrona-do-papai-eletrica-quanto-custa). O guia de [poltrona do papai na Black Friday](/reviews/poltrona-do-papai-black-friday) compara os preços com outras lojas, e o [guia da melhor poltrona para o seu pai](https://damie.emcasacomcecilia.com/guias/melhor-poltrona-para-o-seu-pai-dia-dos-pais) explica as diferenças entre as linhas da DAMIE."
         ]
       },
       {
@@ -235680,46 +235675,41 @@ const reviewsChunk1: unknown[] = [
         ]
       },
       {
-        "heading": "Quando encomendar para o Natal",
+        "heading": "Chega antes do Natal?",
         "paragraphs": [
-          "Planeje a compra com duas a três semanas de antecedência e confira o prazo atualizado para o CEP do seu pai. Os prazos abaixo são os que a DAMIE mostrou para a 2.0 manual, elétrica fixa e com elevação. Para a Matrix ou outro anúncio, consulte a previsão do vendedor."
+          "Comprando agora, não. A poltrona da DAMIE leva mais de três semanas para chegar, então ela fica para depois da festa. Na ceia, você entrega um cartão com a foto do modelo, e seu pai ainda pode escolher a cor com você. Para a Matrix ou outro anúncio, veja a previsão do vendedor."
         ],
         "comparisonTable": {
           "headers": [
             "Estados",
-            "Prazo anunciado",
-            "Referência: pagamento confirmado até"
+            "Prazo de entrega"
           ],
           "rows": [
             [
               "SP, PR, SC e RS",
-              "4 a 8 dias úteis",
-              "11 de dezembro"
+              "16 a 20 dias úteis"
             ],
             [
               "RJ, MG, ES, DF, GO, MT e MS",
-              "5 a 10 dias úteis",
-              "9 de dezembro"
+              "16 a 22 dias úteis"
             ],
             [
               "Norte e Nordeste",
-              "Pelo CEP, no Mercado Livre",
-              "Veja o prazo no anúncio"
+              "Pelo CEP, no Mercado Livre"
             ]
-          ],
-          "caption": "Conta nossa, com os prazos anunciados: referências para chegada até 23 de dezembro. Não são datas-limite divulgadas pela loja."
+          ]
         },
         "postParagraphs": [
-          "As referências usam o prazo máximo anunciado, contado a partir do dia seguinte à confirmação do pagamento, e consideram que não há feriado no período. Comprar na data indicada deixa a entrega sem margem para atraso. Confirme a previsão do pedido com a loja antes de pagar.",
+          "O prazo conta da confirmação do pagamento. Confirme a previsão do pedido no frete, pelo CEP do seu pai, antes de pagar.",
           "No boleto, a confirmação pode levar até dois dias úteis. O logo bordado acrescenta sete dias ao prazo; se quiser personalizar, confirme a nova previsão e as condições de devolução antes de escolher esse opcional.",
-          "A DAMIE informa frete grátis no Sul e no Sudeste. No Centro-Oeste, confira o valor para o CEP. Norte e Nordeste são atendidos pelos anúncios oficiais no Mercado Livre, onde o CECILIA12 não vale."
+          "O frete é grátis no Sul, no Sudeste e no Centro-Oeste. Norte e Nordeste são atendidos pelos anúncios oficiais no Mercado Livre, onde o CECILIA12 não vale."
         ]
       },
       {
         "heading": "Se ele não gostar: como funciona o teste em casa",
         "paragraphs": [
           "A loja informa: a página da poltrona dá 30 dias para experimentar em casa, com coleta e devolução do valor pago. A [página do teste de 30 dias](https://www.damie.com.br/pages/teste-por-30-dias) exige a embalagem original preservada e todos os itens, sem sujeira, uso severo ou avaria por mau uso. Guarde a caixa, as proteções e a nota fiscal durante esse período.",
-          "Se a poltrona chegar cedo, considere dar o presente antes do Natal. Contando os 30 dias a partir da entrega, deixá-la guardada até a ceia reduz o tempo que seu pai terá para experimentar.",
+          "Os 30 dias contam da entrega. Como a poltrona chega depois do Natal, seu pai aproveita o prazo inteiro para experimentar.",
           "Antes de pagar, confirme com a DAMIE como o teste funciona quando quem compra é diferente de quem usa, inclusive nas compras em promoção e com cupom. Se a dúvida é a cor ou o modelo, convide seu pai para escolher com você."
         ]
       },
@@ -235741,7 +235731,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Vale dar uma poltrona de presente?",
         "paragraphs": [
-          "Vale quando três coisas fecham: ele quer a poltrona, ela cabe aberta no lugar e o prazo do CEP chega antes da ceia. Para quem tem dificuldade de levantar, a base com elevação; para quem só quer reclinar no botão, a elétrica de base fixa. Se alguma das três não fecha, estes guias ajudam a procurar outro presente:"
+          "Vale quando ele quer a poltrona e ela cabe aberta no lugar. Para quem tem dificuldade de levantar, a base com elevação; para quem só quer reclinar no botão, a elétrica de base fixa. Se o presente precisa estar em mãos na ceia, estes guias ajudam a procurar outro presente:"
         ],
         "bullets": [
           "[Presentes para quem treina](/reviews/presente-natal-quem-treina).",
@@ -235774,7 +235764,7 @@ const reviewsChunk1: unknown[] = [
           "Qual é o cupom da DAMIE? O cupom da DAMIE da nossa parceria é CECILIA12, com 12% OFF em todo o site oficial, em todas as formas de pagamento. Ele soma com as promoções e não vale no Mercado Livre, aplicado no campo de cupom do checkout.",
           "Poltrona do papai é um bom presente de Natal? Sim, quando ele quer esse móvel, vai usá-lo e tem espaço em casa. Se você ainda não sabe a preferência dele, vale descobrir antes de escolher o modelo.",
           "Qual poltrona dar de presente para pai idoso? Se ele procura ajuda para se levantar, veja a base com elevação, que a DAMIE indica para idosos. Confira com ele a altura do assento e a facilidade de usar os comandos.",
-          "A poltrona chega antes do Natal? O prazo precisa ser confirmado para o pedido e o CEP da entrega. Compre com duas a três semanas de folga: as referências deste guia ajudam a planejar, mas não garantem a chegada.",
+          "A poltrona chega antes do Natal? Comprando agora, não conte com isso: a DAMIE leva de 16 a 22 dias úteis, conforme o estado. Dê um cartão com a foto e deixe a poltrona chegar depois.",
           "E se meu pai não gostar da poltrona? A DAMIE anuncia um teste de 30 dias, com coleta e devolução do valor pago, desde que ela esteja na embalagem original. Antes de pagar, confirme com a loja se isso vale para quem ganhou de presente."
         ]
       }
