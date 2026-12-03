@@ -32,7 +32,14 @@ Este arquivo é o roteiro do teste, não o briefing. O briefing sai com os núme
 - **Título de trabalho:** "Quanto tempo leva para baixar um jogo com a internet Starlink? Testei na Steam, Xbox, PS5 e Switch".
 - **Não repete:** a SL10 traz a instalação e um teste de velocidade; a SL7 atualiza a SL10 depois do telhado; a SL13 é Starlink ou fibra.
 
-## Roteiro do teste (depois da instalação no telhado, prevista para 10/12)
+## Duas rodadas: instalação provisória e telhado (Bruno, 03/12)
+
+- **Agora:** o teste e o artigo saem com a antena na instalação provisória.
+- **Depois do telhado (previsto para 10/12):** o mesmo teste, para ver se a instalação profissional muda a velocidade. Atualização do artigo ou parte 2: decide-se com os números. Sugestão do Job 1: atualizar a mesma URL com o antes e depois.
+- **O teste provisório precisa terminar antes da visita técnica:** depois dela não dá para repetir.
+- **Para comparar:** mesmos aparelhos, mesmo lugar, mesma rede, mesmo jogo e horários parecidos. Guardar agora uma foto da antena e o print da tela de obstruções do app.
+
+## Roteiro do teste
 
 1. **Jogo:** Warframe (escolha provável do Bruno, 03/12). É gratuito e existe no PC, no Xbox, no PS5, no Switch e, desde março de 2026, no Switch 2, com versão própria (38,8 GB segundo a RPG Site). Apex Legends fica de reserva.
    - **Conferir na Steam:** se ela baixa o jogo inteiro ou só parte, e o launcher do Warframe baixa o resto. O que o launcher baixa não mede a Steam. Se ele baixar quase tudo, usar o Apex em todas as plataformas.
@@ -68,6 +75,6 @@ Este arquivo é o roteiro do teste, não o briefing. O briefing sai com os núme
 
 ## Limites do texto
 
-- É o resultado na casa do Bruno, no plano e nos dias do teste. Não dizer que uma plataforma é sempre mais rápida.
+- É o resultado na casa do Bruno, no plano, na instalação e nos dias do teste. A primeira versão diz que a antena está em instalação provisória e não promete que o telhado será mais rápido. Não dizer que uma plataforma é sempre mais rápida.
 - A tabela "tempo para 50, 100 e 150 GB" sai da velocidade medida e é apresentada como conta.
 - Link de indicação e valor do crédito por país: regras da [[starlink-indicacao-como-usar]].
