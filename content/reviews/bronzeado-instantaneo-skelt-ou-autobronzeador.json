@@ -77,10 +77,10 @@
             "Corpo"
           ]
         ],
-        "caption": "Dados da ficha de cada item na Skelt; preço e estoque mudam, confira no site antes de comprar."
+        "caption": "Dados da ficha de cada item na Skelt; os preços mudam no site; confira antes de comprar."
       },
       "postParagraphs": [
-        "Preço de cartão na loja. Depois do código, o Pix tem ainda 5% de desconto da loja."
+        "Preço de cartão na loja. Depois do código, a loja anuncia desconto adicional para pagamento no Pix."
       ],
       "image": {
         "src": "/images/reviews/skelt/bronzeado-instantaneo-skelt-ou-autobronzeador-frasco.webp",
@@ -191,5 +191,5 @@
       "O brilho vem por cima do bronze: o iluminador é outro produto."
     ]
   },
-  "updatedAt": "2026-11-23"
+  "updatedAt": "2026-12-03"
 }

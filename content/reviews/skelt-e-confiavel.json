@@ -16,7 +16,7 @@
   "description": "Quem opera a Skelt, o que os dois CNPJs ligados à marca mostram, como conferir o site oficial e o que a loja publica sobre trocas, reembolso, frete e pagamento.",
   "metaDescription": "O SKEMCASACOMCECILIA dá 10% OFF na Skelt. A loja é confiável? Veja a empresa por trás do site, os dois CNPJs, trocas, reembolso e frete grátis.",
   "publishedAt": "21 de outubro de 2026",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-03",
   "publishedAtISO": "2026-10-21",
   "draft": false,
   "isNew": false,
@@ -111,7 +111,7 @@
       },
       "postParagraphs": [
         "Para defeito, é obrigatório enviar fotos ou vídeos do produto e do lote. Para desistir, a loja pede o produto na embalagem original e sem sinais de uso; o arrependimento de 7 dias vale de qualquer jeito.",
-        "Em compra pelo site, a loja pede o número do pedido e o CPF do titular da compra. A troca só é feita por produto de mesmo valor e que esteja disponível em estoque. A primeira devolução é grátis, com o frete incluído. A devolução é feita pelo site skelt.troque.app.br, que gera um código dos Correios válido por 10 dias corridos.",
+        "Em compra pelo site, a loja pede o número do pedido e o CPF do titular da compra. A troca só é feita por produto de mesmo valor e que esteja disponível no site. A primeira devolução é grátis, com o frete incluído. A devolução é feita pelo site skelt.troque.app.br, que gera um código dos Correios válido por 10 dias corridos.",
         "O reembolso sai em até 7 dias úteis, contados do recebimento do produto e depois de conferido na central. A política não separa esse prazo por forma de pagamento.",
         "Na compra pela internet, a lei dá 7 dias de arrependimento (Código de Defesa do Consumidor, art. 49). A política da loja não publica prazo próprio para isso, então a lei é a referência."
       ]
@@ -119,7 +119,7 @@
     {
       "heading": "Como funciona o frete grátis?",
       "paragraphs": [
-        "A política de frete do site divide o frete grátis por região e avisa que pode mudar sem aviso:"
+        "A política de frete publicada no site estabelece uma faixa única nacional e avisa que pode ser alterada sem aviso prévio:"
       ],
       "comparisonTable": {
         "headers": [
@@ -128,24 +128,20 @@
         ],
         "rows": [
           [
-            "Sul, Sudeste e Centro-Oeste",
-            "Sem valor mínimo"
-          ],
-          [
-            "Norte e Nordeste",
-            "A partir de R$ 199"
+            "Todo o Brasil",
+            "Pedidos com valor final a partir de R$ 180,00"
           ]
         ]
       },
       "postParagraphs": [
-        "No Sul, no Sudeste e no Centro-Oeste, o frete grátis vale sem valor mínimo, inclusive em São Paulo, Belo Horizonte, Curitiba e Goiânia. No Norte e no Nordeste, o mínimo vale sobre o valor final do pedido.",
-        "Os brindes têm regra própria. O valor mínimo da campanha conta o pedido depois dos descontos. Por isso, um cupom ou o Pix que baixe o total abaixo do mínimo tira o brinde do carrinho. Num exemplo do próprio site, a campanha começava em R$ 249."
+        "O piso de R$ 180,00 vale sobre o valor final do pedido, já descontados o cupom e eventual abatimento do Pix. Abaixo desse patamar, o valor e o prazo da entrega são calculados pelo CEP na sacola.",
+        "Os brindes seguem a mesma lógica: o valor mínimo da campanha considera o total líquido depois de cupons, promoções e Pix. Num exemplo da própria Política de Brindes, um pedido que caia abaixo de R$ 249 após os descontos deixa de levar o brinde."
       ]
     },
     {
       "heading": "Quais formas de pagamento e canais de atendimento a loja tem?",
       "paragraphs": [
-        "A loja aceita Pix, cartões Visa, Mastercard, Elo, Hipercard, Diners e American Express, Apple Pay, Vale e Pagaleve Pix Mensal. O Pix tem 5% de desconto da própria loja. O número de parcelas sem juros muda de produto para produto, então confira no checkout."
+        "A loja aceita Pix, cartões Visa, Mastercard, Elo, Hipercard, Diners e American Express, Apple Pay, Vale e Pagaleve Pix Mensal. A Skelt anuncia desconto adicional para pagamentos no Pix sobre o total do pedido, e o número de parcelas sem juros varia conforme o valor da compra no checkout."
       ],
       "postParagraphs": [
         "Para falar com a loja, use o e-mail contato@skelt.com.br ou o WhatsApp (41) 3042-4721. O site diz que responde em até 48 horas úteis. A página de contato e a política de troca dão horários diferentes de atendimento, e o Reclame Aqui traz um terceiro. Confira o horário no canal que você usar."
@@ -161,7 +157,7 @@
       "heading": "Vale a pena comprar na Skelt?",
       "paragraphs": [
         "Do lado da empresa, a Skelt mostra o que um comprador procura: uma S/A ativa com CNPJ no rodapé, sede em Curitiba, regras de troca e de frete publicadas e canais de atendimento. O perfil do Reclame Aqui está em nome de outra empresa, que tem a S/A como sócia. O site declara que os produtos são 100% veganos e não são testados em animais; é uma afirmação da marca, não uma certificação de terceiros.",
-        "O Em Casa com Cecília tem parceria com a Skelt e pode receber comissão pelas compras feitas com o cupom SKEMCASACOMCECILIA. O cupom dá 10% OFF em todo o site oficial, em todas as formas de pagamento, e soma com as promoções do site e com os 5% do Pix da loja. A loja aceita um cupom por pedido.",
+        "O Em Casa com Cecília tem parceria com a Skelt e pode receber comissão pelas compras feitas com o cupom SKEMCASACOMCECILIA. O cupom dá 10% OFF em todo o site oficial, em todas as formas de pagamento, e soma com as promoções do site e com o desconto do Pix anunciado pela loja. A loja aceita um cupom por pedido.",
         "Para aplicar, cole SKEMCASACOMCECILIA no campo de cupom de desconto do carrinho ou do checkout do site oficial e aplique; o resumo do pedido mostra o desconto. O cupom não vale no Mercado Livre, onde vale o preço do anúncio, e a Skelt não tem aplicativo. O passo a passo está em [como usar o cupom da Skelt](/reviews/cupom-skelt-como-usar), e as condições vigentes, na página do [cupom Skelt](/cupons/skelt)."
       ],
       "emphasis": "Pelo que a empresa publica, eu compraria no site oficial, conferindo o CNPJ do rodapé antes de pagar e guardando o número do pedido.",
@@ -195,9 +191,9 @@
         "Qual é o CNPJ da Skelt? O CNPJ da loja é o da SKELT BEAUTY BRANDS S/A, que está no rodapé do site. O que aparece no perfil do Reclame Aqui é o da BELEZE & OLIVEIRA, ligada à S/A por sociedade. Os dois constam na tabela deste artigo.",
         "O site skelt.com.br é o oficial? O endereço oficial é skelt.com.br. Confira o endereço na barra do navegador e compare o CNPJ do rodapé com a consulta pública da Receita.",
         "A Skelt tem telefone de atendimento? Tem WhatsApp, no número (41) 3042-4721, e o e-mail contato@skelt.com.br. O site diz que responde em até 48 horas úteis.",
-        "Quanto tempo tenho para trocar ou devolver um produto da Skelt? Sem defeito, 20 dias a partir da entrega; com defeito, 45 dias. A troca é só por produto de mesmo valor e em estoque. Para desistir, a loja pede o produto na embalagem original e sem sinais de uso. Pela lei, a compra online tem 7 dias de arrependimento, independentemente dessa exigência.",
+        "Quanto tempo tenho para trocar ou devolver um produto da Skelt? Sem defeito, 20 dias a partir da entrega; com defeito, 45 dias. A troca é só por produto de mesmo valor e disponível no site. Para desistir, a loja pede o produto na embalagem original e sem sinais de uso. Pela lei, a compra online tem 7 dias de arrependimento, independentemente dessa exigência.",
         "Quando o reembolso cai? Em até 7 dias úteis, contados do recebimento do produto e depois de conferido na central. A política não separa esse prazo por forma de pagamento.",
-        "A Skelt tem frete grátis? Tem. No Sul, no Sudeste e no Centro-Oeste, inclusive em São Paulo, Belo Horizonte e Curitiba, o frete é grátis sem valor mínimo. No Norte e no Nordeste, é grátis a partir de um mínimo que vale sobre o valor final do pedido, informado na política de frete da loja.",
+        "A Skelt tem frete grátis? Sim. Pela política vigente da loja, pedidos com valor final a partir de R$ 180 recebem frete grátis em todo o Brasil, contados depois dos descontos.",
         "O cupom vale no Mercado Livre? Não. Lá vale o preço do anúncio. O [link de compra da marca no Mercado Livre](https://meli.la/2unTb7k) abre antes a página da Cecília no Mercado Livre, como todo link meli.la."
       ]
     }

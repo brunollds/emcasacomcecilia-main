@@ -1,0 +1,25 @@
+Coleta de Reforço — Skelt (#24, 03/12/2026, fuso America/Sao_Paulo -03:00)
+
+1. VITRINE E CAMPANHA (https://www.skelt.com.br/, 03/12/2026 ~12h40 BRT)
+- Top bar: "+5% OFF na primeira compra com o cupom PRIMEIRA5" | "+10% OFF no Pix" | "November Glow" | "15% OFF em duos e 20%OFF em Kits e Rotinas".
+- Contador: "Últimas horas de desconto!" (encerrando às 23h59 de 03/12/2026; releitura de preços agendada para Fase 2 em 04/12/2026).
+- Hero slides: Slide 1 "15% OFF + 10% OFF no pix em todos os Body Splashes, Body Creams e Perfume para cabelo"; Slide 2 "DESCONTO PRORROGADO | ATÉ 60% OFF + 10% OFF no pix"; Slide 3 "15% OFF EM DUOS + 10% OFF no pix | 20% OFF EM KITS/ROTINAS"; Slide 4 "GANHE Body Cream VELVET MILANO em compras acima de R$249 + 10% OFF no pix".
+- Catálogo VTEX (/api/catalog_system/pub/products/search?O=OrderByTopSaleDESC): 98 produtos ativos (93 com AvailableQuantity > 0; 5 com AvailableQuantity = 0: Autobronzeador Facial 11, Spray Gradual 2, Removedor 18, Protetor Solar Instant Bronzer 477, Kit Bronze Body & Face 33). Zero links HTTP 404 nas 74 URLs de produto citadas nos artigos.
+
+2. TESTES DE SACOLA (/checkout/#/cart, cupom SKEMCASACOMCECILIA, 03/12/2026)
+- Teste A (preço cheio): 1x Mousse Autobronzeador 140 ml (R$ 119,90) -> "10% de desconto INBAZZ" (-R$ 11,99, 10,00%) -> R$ 107,91.
+- Teste B (kit 20% OFF): 1x Kit Iniciante (lista R$ 130,90 -> R$ 104,72) -> "10% de desconto INBAZZ" (-R$ 10,47, 10,00%) -> R$ 94,25.
+- Teste C (perfumaria 15% OFF): 1x Body Splash Amalfi Sunset (lista R$ 99,90 -> R$ 84,92) -> "10% de desconto INBAZZ" (-R$ 8,49, 10,00%) -> R$ 76,43.
+- Teste D (Dark 60% OFF): 1x Mousse Autobronzeador Dark (lista R$ 129,90 -> R$ 51,96) -> "10% de desconto INBAZZ" (-R$ 5,20, 10,00%) -> R$ 46,76.
+- Teste E (frete grátis nacional R$ 180 pós-descontos): /politica-de-frete declara "Pedidos com valor final a partir de R$ 180 recebem frete grátis para entregas em todo Brasil." Sacola R$ 189,70 -> R$ 170,73 pós-cupom acusou "Faltam R$ 9,27 para ganhar frete grátis" (frete R$ 11,39 em SP 01001-000, R$ 6,76 em Curitiba 80010-010, R$ 14,81 em Salvador 40010-000). Sacola R$ 224,60 -> R$ 202,14 pós-cupom liberou "Você ganhou frete grátis!". Desconto do Pix também reduz o valor final contado para os pisos de R$ 180 (frete) e R$ 249 (brinde).
+
+3. RECLAME AQUI (https://www.reclameaqui.com.br/empresa/skelt-cosmeticos/, 03/12/2026)
+- 6 meses (01/06–30/11/2026): RA1000, nota 8,5/10, 657 recebidas, 98,6% respondidas (9 aguardando), 347 avaliadas, 91,4% resolvidas, 77,2% voltariam, nota consumidor 7,31, tempo médio 7d 8h.
+- 12 meses (01/12/2025–30/11/2026): RA1000, nota 8,4/10, 1.181 recebidas, 99,2% respondidas, 615 avaliadas, 91,5% resolvidas, 75,2% voltariam, consumidor 7,14, 7d 12h.
+- 2025: RA1000, 8,4/10, 1.202 recebidas, 99,4% respondidas, 583 avaliadas, 90,9% resolvidas, 76,6% voltariam, consumidor 7,04, 18d 21h.
+- 2024: RA1000, 8,6/10, 607 recebidas, 99,2% respondidas, 344 avaliadas, 90,9% resolvidas, 77,2% voltariam, consumidor 7,65, 10d 11h.
+- Geral (3 anos): RA1000, 8,4/10, 2.952 recebidas, 98,3% respondidas, 1.526 avaliadas, 91,4% resolvidas, 76,4% voltariam, consumidor 7,24, 12d 22h. Principais problemas: Produto não recebido (26,24% / 775), Produto com defeito (768), Atraso na entrega (465). Categoria principal: Problemas com o Atendimento (19,36% / 572).
+
+4. NOSSOS DADOS (GSC 28d 04/11–01/12/2026 + Bing 30d/3m)
+- GSC (Page contains skelt): 38 cliques, 8.719 impressões, CTR 0,4%, posição média 8,2 (23 URLs). Consultas expostas: +skelt 2.792 impr (96,5%) vs -skelt 101 impr (3,5%).
+- Bing (30d): 7 cliques, 27 impressões (4 URLs). Bing AI Performance (3m): 57 citações Copilot (autobronzeador-skelt-como-usar 29, autobronzeador-skelt-qual-escolher 27, bronzeado-instantaneo-skelt-ou-autobronzeador 1).
