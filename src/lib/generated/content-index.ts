@@ -32936,7 +32936,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 19,
     "slug": "damie-reclame-aqui-o-que-os-dados-mostram",
-    "title": "Damie no Reclame Aqui: o que os dados mostram antes de você comprar",
+    "title": "DAMIE no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde",
     "type": "Análise de Reputação",
     "category": "confianca-reputacao",
     "description": "Damie Móveis no Reclame Aqui: nota 7,9 e reputação Boa no semestre. Veja os números, o que a nota mede, as queixas mais citadas e o que conferir antes de comprar.",
@@ -33106,7 +33106,7 @@ const reviewsChunk0: unknown[] = [
     "editorialNote": "Dados do painel público do Reclame Aqui. A DAMIE é parceira e paga comissão.",
     "updatedAt": "2026-11-23",
     "bodyDatesReason": "reclame-aqui",
-    "seoTitle": "DAMIE no Reclame Aqui: nota 7,9 e o que conferir",
+    "seoTitle": "DAMIE no Reclame Aqui: nota 7,9 e reclamações",
     "reviewKind": "editorial",
     "coupon": "CECILIA12",
     "metaDescription": "CECILIA12 dá 12% OFF na DAMIE. No Reclame Aqui, nota 7,9 e reputação Boa no semestre: veja o que a nota mede e o que conferir antes de comprar.",
@@ -36532,7 +36532,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 221,
     "slug": "i-wanna-sleep-e-confiavel",
-    "title": "I Wanna Sleep é confiável? O que observar antes de comprar",
+    "title": "I Wanna Sleep é confiável? CNPJ, lojas físicas, Sleeptest e regras de troca",
     "seoTitle": "I Wanna Sleep é confiável? CNPJ, lojas físicas e Sleeptest",
     "type": "Editorial",
     "reviewKind": "editorial",
@@ -43731,7 +43731,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 259,
     "slug": "i-wanna-sleep-reclame-aqui-nota-reputacao",
-    "title": "I Wanna Sleep no Reclame Aqui: nota, reclamações e o que os dados mostram",
+    "title": "I Wanna Sleep no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde",
     "seoTitle": "I Wanna Sleep no Reclame Aqui: RA1000, nota e queixas",
     "type": "Análise de Reputação",
     "category": "confianca-reputacao",
@@ -54417,7 +54417,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 320,
     "slug": "lets-eat-it-reclame-aqui-nota-reputacao",
-    "title": "Let's Eat It no Reclame Aqui: nota, reclamações e o que os dados mostram",
+    "title": "Let's Eat It no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde",
     "seoTitle": "Let's Eat It no Reclame Aqui: nota 7,7 e reclamações",
     "type": "Análise de Reputação",
     "category": "confianca-reputacao",
@@ -55937,7 +55937,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "links": [
           {
-            "label": "Insider Store no Reclame Aqui: nota, reclamações e o que os dados mostram",
+            "label": "Insider Store no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde",
             "href": "/reviews/insider-store-reclame-aqui-nota-reputacao"
           }
         ]
@@ -56041,7 +56041,7 @@ const reviewsChunk0: unknown[] = [
     "id": 326,
     "slug": "insider-store-reclame-aqui-nota-reputacao",
     "bodyDatesReason": "reclame-aqui",
-    "title": "Insider Store no Reclame Aqui: nota, reclamações e o que os dados mostram",
+    "title": "Insider Store no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde",
     "seoTitle": "Insider Store no Reclame Aqui: nota e reclamações",
     "type": "Análise de Reputação",
     "category": "confianca-reputacao",
@@ -91849,8 +91849,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 415,
     "slug": "probiotica-e-confiavel",
-    "title": "Probiótica é confiável? Quem fabrica, site oficial, trocas e reputação",
-    "seoTitle": "Probiótica é confiável? Quem fabrica e site oficial",
+    "title": "Probiótica é confiável? De quem é a marca, site oficial, trocas e reputação",
+    "seoTitle": "Probiótica é confiável? De quem é a marca e site oficial",
     "type": "Editorial",
     "category": "confianca-reputacao",
     "reviewKind": "editorial",
@@ -92032,7 +92032,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "links": [
           {
-            "label": "Probiótica no Reclame Aqui: nota, reclamações e o que os dados mostram",
+            "label": "Probiótica no Reclame Aqui: a nota, o que mais gera reclamação e como falar com a loja",
             "href": "/reviews/probiotica-reclame-aqui-nota-reputacao"
           }
         ]
@@ -92087,7 +92087,7 @@ const reviewsChunk0: unknown[] = [
     "id": 416,
     "slug": "probiotica-reclame-aqui-nota-reputacao",
     "bodyDatesReason": "reclame-aqui",
-    "title": "Probiótica no Reclame Aqui: nota, reclamações e o que os dados mostram",
+    "title": "Probiótica no Reclame Aqui: a nota, o que mais gera reclamação e como falar com a loja",
     "seoTitle": "Probiótica no Reclame Aqui: nota, reputação e queixas",
     "type": "Análise de Reputação",
     "category": "confianca-reputacao",
@@ -92276,7 +92276,7 @@ const reviewsChunk0: unknown[] = [
         "paragraphs": [
           "Quem pesquisa encontra dois perfis no Reclame Aqui: \"Probiótica Laboratórios\" e \"Supley Laboratório de Alimentos e Suplementos Nutricionais\". A Supley é a empresa que opera a loja: a razão social e o CNPJ do rodapé de probiotica.com.br são dela, e a Probiótica é uma das marcas do grupo.",
           "Os números das seções acima são só os do perfil da Probiótica Laboratórios. O perfil da Supley, que está no Reclame Aqui há 5 anos, mostrava na janela de seis meses (de maio a outubro) reputação Boa, nota 7,4, com 49 reclamações, 100% respondidas, 80% de solução entre as 30 avaliadas e 60% dos autores dispostos a voltar a comprar, com tempo médio de resposta de 12 dias e 6 horas. É uma base pequena, que mostra tendência e não garantia. Como uma reclamação de pedido feito no site pode estar em qualquer um dos dois perfis, vale buscar pelos dois nomes.",
-          "O atendimento é o SAC da Supley, pelo e-mail sac@supley.com.br, e o rodapé do site traz também os telefones (16) 3506-2045, (16) 3506-2046 e 4004-2696. Os prazos e as regras de troca estão em [Probiótica é confiável? Quem fabrica, site oficial, trocas e reputação](/reviews/probiotica-e-confiavel). Em resumo, o caminho é este:"
+          "O atendimento é o SAC da Supley, pelo e-mail sac@supley.com.br, e o rodapé do site traz também os telefones (16) 3506-2045, (16) 3506-2046 e 4004-2696. Os prazos e as regras de troca estão em [Probiótica é confiável? De quem é a marca, site oficial, trocas e reputação](/reviews/probiotica-e-confiavel). Em resumo, o caminho é este:"
         ],
         "bullets": [
           "**Pedido atrasado:** acompanhe o rastreio e guarde o número do pedido. O prazo de entrega é contado em dias úteis e aparece na hora da compra. Quando ele vencer, escreva para o SAC com o número do pedido, sem esperar semanas.",
@@ -92574,7 +92574,7 @@ const reviewsChunk0: unknown[] = [
     "id": 418,
     "slug": "dr-peanut-e-confiavel",
     "title": "Dr. Peanut é confiável? De quem é a marca, site oficial, trocas e frete",
-    "seoTitle": "Dr. Peanut é confiável? De quem é e site oficial",
+    "seoTitle": "Dr. Peanut é confiável? De quem é a marca e site oficial",
     "type": "Editorial",
     "category": "confianca-reputacao",
     "reviewKind": "editorial",
@@ -92622,7 +92622,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "links": [
           {
-            "label": "Probiótica é confiável? Quem fabrica, site oficial, trocas e reputação",
+            "label": "Probiótica é confiável? De quem é a marca, site oficial, trocas e reputação",
             "href": "/reviews/probiotica-e-confiavel"
           }
         ]
@@ -92742,7 +92742,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "links": [
           {
-            "label": "Dr. Peanut no Reclame Aqui: nota, reclamações e o que os dados mostram",
+            "label": "Dr. Peanut no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde",
             "href": "/reviews/dr-peanut-reclame-aqui-nota-reputacao"
           }
         ]
@@ -92818,7 +92818,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 419,
     "slug": "dr-peanut-reclame-aqui-nota-reputacao",
-    "title": "Dr. Peanut no Reclame Aqui: nota, reclamações e o que os dados mostram",
+    "title": "Dr. Peanut no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde",
     "seoTitle": "Dr. Peanut no Reclame Aqui: nota 7,9 e reclamações",
     "type": "Análise de Reputação",
     "category": "confianca-reputacao",
@@ -93286,7 +93286,7 @@ const reviewsChunk0: unknown[] = [
     "id": 421,
     "slug": "black-skull-e-confiavel",
     "title": "Black Skull é confiável? De quem é a marca, site oficial, trocas e frete",
-    "seoTitle": "Black Skull é confiável? Site oficial e de quem é",
+    "seoTitle": "Black Skull é confiável? De quem é a marca e site oficial",
     "type": "Editorial",
     "category": "confianca-reputacao",
     "reviewKind": "editorial",
@@ -93543,7 +93543,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 422,
     "slug": "black-skull-reclame-aqui-nota-reputacao",
-    "title": "Black Skull no Reclame Aqui: nota, reclamações e o que os dados mostram",
+    "title": "Black Skull no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde",
     "seoTitle": "Black Skull no Reclame Aqui: nota e reclamações",
     "type": "Análise de Reputação",
     "category": "confianca-reputacao",
@@ -94049,7 +94049,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 424,
     "slug": "lejour-e-confiavel",
-    "title": "Lejour é confiável? Quem está por trás, Fast Shop, segurança e saques",
+    "title": "Lejour é confiável? Quem está por trás, parceria com a Fast Shop, segurança, taxas e saques",
     "seoTitle": "Lejour é confiável? Fast Shop, taxas e saques",
     "type": "Editorial",
     "category": "confianca-reputacao",
@@ -94231,7 +94231,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "links": [
           {
-            "label": "Lejour no Reclame Aqui: nota, reclamações e o que os dados mostram",
+            "label": "Lejour no Reclame Aqui",
             "href": "/reviews/lejour-reclame-aqui-nota-reputacao"
           }
         ]
@@ -94298,7 +94298,7 @@ const reviewsChunk0: unknown[] = [
     "id": 425,
     "slug": "lejour-reclame-aqui-nota-reputacao",
     "title": "Lejour no Reclame Aqui: nota 9,8, reputação Ótima e reclamações",
-    "seoTitle": "Lejour no Reclame Aqui: nota 9,8, Ótima e reclamações",
+    "seoTitle": "Lejour no Reclame Aqui: nota 9,8 e reclamações",
     "type": "Análise de Reputação",
     "category": "confianca-reputacao",
     "reviewKind": "editorial",
@@ -94902,7 +94902,7 @@ const reviewsChunk0: unknown[] = [
         "paragraphs": [
           "A prévia do site tem 3 passos e começa sem login, pelo cadastro indicado no botão desta página. Refizemos o início com dados de teste, até o painel; da lista de presentes em diante, os passos seguem a central de ajuda da Lejour.",
           "O dinheiro dos presentes só sai por Pix para uma chave do mesmo CPF de quem publicou a lista, e a Lejour pede validação de identidade, com documento com foto e selfie, antes do primeiro saque. Por isso, combinem antes quem vai criar a conta e publicar a lista: ela deve ficar no CPF da pessoa que vai receber o dinheiro.",
-          "Os detalhes de prazo e segurança do saque estão em [Lejour é confiável? Quem está por trás, Fast Shop, segurança e saques](/reviews/lejour-e-confiavel)."
+          "Os detalhes de prazo e segurança do saque estão em [Lejour é confiável? Quem está por trás, parceria com a Fast Shop, segurança, taxas e saques](/reviews/lejour-e-confiavel)."
         ]
       },
       {
@@ -95022,7 +95022,7 @@ const reviewsChunk0: unknown[] = [
         "paragraphs": [
           "O dinheiro dos presentes fica como crédito no painel do casal. Pagamentos por Pix e boleto ficam disponíveis depois da confirmação do pagamento, e os de cartão, 15 dias corridos depois da compra.",
           "O saque sai por Pix, em até 1 dia útil, depois da validação de identidade do primeiro saque. No plano Basic, os dois primeiros saques eram grátis e os seguintes custavam R$ 5 cada; Premium e Pro têm saques ilimitados.",
-          "O site do casal fica público até 90 dias depois do casamento. Passado esse prazo, os convidados deixam de acessá-lo, mas o painel de administração e o saldo continuam acessíveis. O que protege o saque e o saldo está em [Lejour é confiável? Quem está por trás, Fast Shop, segurança e saques](/reviews/lejour-e-confiavel)."
+          "O site do casal fica público até 90 dias depois do casamento. Passado esse prazo, os convidados deixam de acessá-lo, mas o painel de administração e o saldo continuam acessíveis. O que protege o saque e o saldo está em [Lejour é confiável? Quem está por trás, parceria com a Fast Shop, segurança, taxas e saques](/reviews/lejour-e-confiavel)."
         ]
       },
       {
@@ -95718,8 +95718,8 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 430,
     "slug": "max-titanium-e-confiavel",
-    "title": "Max Titanium é confiável? Quem fabrica, site oficial, trocas e reputação",
-    "seoTitle": "Max Titanium é confiável? Quem fabrica e site oficial",
+    "title": "Max Titanium é confiável? De quem é a marca, site oficial, trocas e reputação",
+    "seoTitle": "Max Titanium é confiável? De quem é a marca e site oficial",
     "type": "Editorial",
     "category": "confianca-reputacao",
     "reviewKind": "editorial",
@@ -95777,7 +95777,7 @@ const reviewsChunk0: unknown[] = [
           "O site da Max Titanium não tem uma página \"Quem somos\", e o rodapé mostra só \"Supley\" como razão social, sem dizer que ela é o grupo da marca. A ligação vem de duas fontes públicas: o rodapé da loja e o site da Supley.",
           "Nos dados públicos da Receita Federal, o CNPJ do rodapé é o de uma filial ativa da Supley. É o mesmo CNPJ do rodapé da Probiótica: as duas lojas são operadas pela mesma empresa. A matriz da Supley fica em Matão (SP), está ativa desde 2005 e tem como atividade a fabricação de alimentos dietéticos e complementos alimentares. O endereço que o rodapé mostra, Avenida José Pilo, 161, em Matão, também é de uma unidade da Supley, ativa desde 2015 e com a mesma atividade de fabricação.",
           "A Supley diz que iniciou a trajetória em 2006. O site não informa desde quando existe a marca Max Titanium.",
-          "Para conhecer as marcas irmãs, veja [Probiótica é confiável? Quem fabrica, site oficial, trocas e reputação](/reviews/probiotica-e-confiavel) e [Dr. Peanut é confiável? De quem é a marca, site oficial, trocas e frete](/reviews/dr-peanut-e-confiavel). A Znack That também apareceu no nosso carrinho com o cupom: os dois brindes que o site adicionou eram dessa quarta marca do grupo."
+          "Para conhecer as marcas irmãs, veja [Probiótica é confiável? De quem é a marca, site oficial, trocas e reputação](/reviews/probiotica-e-confiavel) e [Dr. Peanut é confiável? De quem é a marca, site oficial, trocas e frete](/reviews/dr-peanut-e-confiavel). A Znack That também apareceu no nosso carrinho com o cupom: os dois brindes que o site adicionou eram dessa quarta marca do grupo."
         ]
       },
       {
@@ -95913,7 +95913,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "A reputação da Max Titanium no Reclame Aqui",
         "paragraphs": [
-          "O perfil \"Max Titanium Suplementos\" no Reclame Aqui mostra reputação **Boa** e nota 7,8 nos 6 meses de maio a outubro de 2026, com 99,5% das reclamações respondidas. O índice de solução é de 84,6% entre as reclamações finalizadas e avaliadas. A tabela das quatro abas, o que mais aparece nas reclamações e o que fazer se o pedido der problema estão em [Max Titanium no Reclame Aqui: nota, reclamações e o que os dados mostram](/reviews/max-titanium-reclame-aqui-nota-reputacao)."
+          "O perfil \"Max Titanium Suplementos\" no Reclame Aqui mostra reputação **Boa** e nota 7,8 nos 6 meses de maio a outubro de 2026, com 99,5% das reclamações respondidas. O índice de solução é de 84,6% entre as reclamações finalizadas e avaliadas. A tabela das quatro abas, o que mais aparece nas reclamações e o que fazer se o pedido der problema estão em [Max Titanium no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde](/reviews/max-titanium-reclame-aqui-nota-reputacao)."
         ]
       },
       {
@@ -95958,7 +95958,7 @@ const reviewsChunk0: unknown[] = [
     "bodyDatesReason": "reclame-aqui",
     "id": 431,
     "slug": "max-titanium-reclame-aqui-nota-reputacao",
-    "title": "Max Titanium no Reclame Aqui: nota, reclamações e o que os dados mostram",
+    "title": "Max Titanium no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde",
     "seoTitle": "Max Titanium no Reclame Aqui: nota 7,8 e reclamações",
     "type": "Análise de Reputação",
     "category": "confianca-reputacao",
@@ -96128,7 +96128,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Como a Max Titanium responde e o que conferir antes de comprar",
         "paragraphs": [
-          "O perfil é o da Supley, que opera a loja. O rodapé do site traz o SAC 4004-2696, os telefones (16) 3506-2045 e (16) 3506-2046, o e-mail sac@supley.com.br e o portal atendimento.maxtitanium.com.br. Os prazos e as regras da loja estão em [Max Titanium é confiável? Quem fabrica, site oficial, trocas e reputação](/reviews/max-titanium-e-confiavel). Em resumo:"
+          "O perfil é o da Supley, que opera a loja. O rodapé do site traz o SAC 4004-2696, os telefones (16) 3506-2045 e (16) 3506-2046, o e-mail sac@supley.com.br e o portal atendimento.maxtitanium.com.br. Os prazos e as regras da loja estão em [Max Titanium é confiável? De quem é a marca, site oficial, trocas e reputação](/reviews/max-titanium-e-confiavel). Em resumo:"
         ],
         "bullets": [
           "**Pedido atrasado:** acompanhe o rastreio e guarde o número do pedido. Quando o prazo informado na compra vencer, abra um chamado em \"Problemas com seu pedido\", no portal de atendimento, ou fale com o SAC pelos telefones e pelo e-mail.",
@@ -96741,7 +96741,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 434,
     "slug": "clea-store-reclame-aqui-nota-reputacao",
-    "title": "Cléa Store no Reclame Aqui: nota, reclamações e o que os dados mostram",
+    "title": "Cléa Store no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde",
     "seoTitle": "Cléa Store no Reclame Aqui: nota 7,1 e reclamações",
     "type": "Análise de Reputação",
     "category": "confianca-reputacao",
@@ -101696,7 +101696,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Max Titanium e Probiótica são a mesma coisa? Não. São marcas do grupo Supley, e o rótulo das duas aponta a mesma fábrica, mas as linhas, as porções e os preços são diferentes. A Probiótica não é linha da Max Titanium; de quem é cada marca está em [Probiótica é confiável? Quem fabrica, site oficial, trocas e reputação](/reviews/probiotica-e-confiavel).",
+          "Max Titanium e Probiótica são a mesma coisa? Não. São marcas do grupo Supley, e o rótulo das duas aponta a mesma fábrica, mas as linhas, as porções e os preços são diferentes. A Probiótica não é linha da Max Titanium; de quem é cada marca está em [Probiótica é confiável? De quem é a marca, site oficial, trocas e reputação](/reviews/probiotica-e-confiavel).",
           "Qual é o cupom da Max Titanium e o da Probiótica? O da Max Titanium é o MAX10EMCASACOMCECILIA, com até 10% OFF no site oficial e no aplicativo; o da Probiótica é o PRO10EMCASACOMCECILIA, com até 10% OFF no site oficial. Os dois valem em todas as formas de pagamento. Na Max, clique em “Adicionar cupom de desconto” no carrinho, digite o código no campo “Código” e clique em “Adicionar”; na Probiótica, use o campo “Cupom de Desconto”. Os códigos e as regras ficam no [cupom Max Titanium](/cupons/max-titanium) e no [cupom Probiótica](/cupons/probiotica).",
           "Qual a diferença entre Probiótica e Max Titanium? Mudam as linhas, o número de sabores e as porções. No whey concentrado, a Max tem 21 g em 30 g e a Probiótica 20 g em 30 g (sabor Baunilha), com 13 sabores e versão zero lactose.",
           "Qual a melhor creatina, Max Titanium ou Probiótica? O pote de 300 g tem a mesma porção de 5 g e o mesmo preço nas duas lojas; a diferença está nos outros tamanhos e formatos de cada uma.",
@@ -113074,7 +113074,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "hostinger-reclame-aqui-nota-reputacao",
     "locale": "pt",
     "translationKey": "hostinger-reputation",
-    "title": "Hostinger no Reclame Aqui: nota, reclamações e o que os dados mostram",
+    "title": "Hostinger no Reclame Aqui: a nota, o que mais gera reclamação e como desligar a renovação automática",
     "seoTitle": "Hostinger no Reclame Aqui: nota e reclamações",
     "type": "Análise de Reputação",
     "category": "confianca-reputacao",
@@ -126599,7 +126599,7 @@ const reviewsChunk0: unknown[] = [
         "paragraphs": [
           "Nos últimos 6 meses, a Mais Mu tem reputação Boa no Reclame Aqui, com nota 7,1 em 10. Nesse período, 95,4% das 109 reclamações foram respondidas; entre as 55 avaliadas, 78,2% foram resolvidas e 56,4% dos consumidores disseram que voltariam a fazer negócio. Nos 12 meses, a reputação também é Boa, com nota 7,4 e 98,3% das reclamações respondidas. O histórico do semestre passou por uma fase Regular e voltou a Boa no mês mais recente.",
           "Na aba Geral, as queixas mais citadas são produto não recebido e entrega. A loja é real e tem CNPJ ativo. O que pesa na compra é a entrega e o tempo de resposta às reclamações, que nos 6 meses ficou perto de 26 dias. O perfil muda com o tempo, então confira de novo no dia da compra.",
-          "Na prática, acompanhe o rastreio desde a postagem e guarde o número do pedido. Se o prazo estourar, é com esses dados que você abre o chamado. Os números completos, aba por aba, estão em [Mais Mu no Reclame Aqui: nota, reclamações e o que os dados mostram](/reviews/mais-mu-reclame-aqui-nota-reputacao)."
+          "Na prática, acompanhe o rastreio desde a postagem e guarde o número do pedido. Se o prazo estourar, é com esses dados que você abre o chamado. Os números completos, aba por aba, estão em [Mais Mu no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde](/reviews/mais-mu-reclame-aqui-nota-reputacao)."
         ]
       },
       {
@@ -126680,7 +126680,7 @@ const reviewsChunk0: unknown[] = [
     "bodyDatesReason": "reclame-aqui",
     "id": 529,
     "slug": "mais-mu-reclame-aqui-nota-reputacao",
-    "title": "Mais Mu no Reclame Aqui: nota, reclamações e o que os dados mostram",
+    "title": "Mais Mu no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde",
     "seoTitle": "Mais Mu no Reclame Aqui: nota e reclamações",
     "type": "Análise de Reputação",
     "category": "confianca-reputacao",
@@ -141492,7 +141492,7 @@ const reviewsChunk0: unknown[] = [
     "id": 585,
     "slug": "skelt-reclame-aqui-nota-reputacao",
     "bodyDatesReason": "reclame-aqui",
-    "title": "Skelt no Reclame Aqui: nota, reclamações e o que os dados mostram",
+    "title": "Skelt no Reclame Aqui: a nota, o que mais gera reclamação e o que fazer se o pedido der problema",
     "seoTitle": "Skelt no Reclame Aqui: nota 8,4, RA1000 e reclamações",
     "type": "Análise de Reputação",
     "category": "confianca-reputacao",
@@ -152766,7 +152766,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "toda-up-reclame-aqui-nota-reputacao",
     "bodyDatesReason": "reclame-aqui",
     "locale": "pt",
-    "title": "Toda Up (antiga Fita Up) no Reclame Aqui: nota, reputação e o que os números mostram",
+    "title": "Toda Up (antiga Fita Up) no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde",
     "seoTitle": "Fita Up (Toda Up) no Reclame Aqui: nota e reputação",
     "type": "Análise de Reputação",
     "category": "confianca-reputacao",
@@ -167695,7 +167695,7 @@ const reviewsChunk1: unknown[] = [
           "Qual é o cupom da Probiótica? É o PRO10EMCASACOMCECILIA, com até 10% OFF no site oficial da Probiótica, em todas as formas de pagamento. Cole no campo \"Cupom de Desconto\" do carrinho e clique em \"Adicionar\". As regras estão na página do [cupom Probiótica](/cupons/probiotica).",
           "Creatina Probiótica é boa? Pelo rótulo, os potes de 300 g e de 100 g, a Creapure e os sachês, todos com porção de 5 g, trazem creatina monohidratada com 5.000 mg por porção; a Pure Creatina Monster tem porção de 3 g, com 3.000 mg. A tabela não lista carboidrato, proteína, gordura nem sódio em quantidade significativa. A qualidade de cada lote não se mede pela ficha; o texto lê o rótulo e o preço.",
           "Creatina Probiótica é pura? \"Pura\" é o nome do produto. O rótulo declara creatina monohidratada, com 5.000 mg por porção de 5 g na tabela (3.000 mg em 3 g na Pure Creatina Monster). A Creapure traz o selo de origem da matéria-prima, com a mesma composição por porção na tabela.",
-          "Como saber se a creatina da Probiótica é original? Compre no site oficial, probiotica.com.br, ou numa revenda indicada pelo localizador \"Encontre a loja mais próxima\", do \"Quem Somos\". O site mostra o selo \"Garantia de originalidade\", que é da própria marca e não uma certificação de terceiros. Na embalagem, o selo Creapure com o código 18SP11 aparece só nas versões Creapure, e o verso da Creapure diz que o produto é fabricado pela Supley em Matão (SP). Em marketplace, confira o vendedor antes de pagar. Mais sobre onde comprar em [Probiótica é confiável? Quem fabrica, site oficial, trocas e reputação](/reviews/probiotica-e-confiavel).",
+          "Como saber se a creatina da Probiótica é original? Compre no site oficial, probiotica.com.br, ou numa revenda indicada pelo localizador \"Encontre a loja mais próxima\", do \"Quem Somos\". O site mostra o selo \"Garantia de originalidade\", que é da própria marca e não uma certificação de terceiros. Na embalagem, o selo Creapure com o código 18SP11 aparece só nas versões Creapure, e o verso da Creapure diz que o produto é fabricado pela Supley em Matão (SP). Em marketplace, confira o vendedor antes de pagar. Mais sobre onde comprar em [Probiótica é confiável? De quem é a marca, site oficial, trocas e reputação](/reviews/probiotica-e-confiavel).",
           "A embalagem da creatina Probiótica mudou? Segundo o blog oficial da marca, sim: a Probiótica anunciou uma nova identidade visual para as embalagens e citou a Creatina Creapure 150 g e a Creatina 100 g e 300 g. A página do pote de 300 g já mostra o pote azul, sem texto explicando a mudança. O capítulo do pote de 300 g traz o link do comunicado.",
           "A creatina da Probiótica tem laudo? Não encontramos laudo de terceiro da creatina publicado no site nem no blog da Probiótica. O que a loja publica é a tabela do rótulo, com 5.000 mg por porção de 5 g. Quem quer o dado de pureza de um lote pede à loja, pelo SAC do rótulo.",
           "Creatina Probiótica é Creapure? Só as versões com o selo no rótulo: a Creatina Creapure Monohidratada de 150 g e a Pure Creatina de 150 g da linha Monster, as duas a R$ 99,89. Os potes de 300 g e de 100 g e a monodose não trazem o selo.",
@@ -176731,7 +176731,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "yesstyle-trustpilot-nota-reclamacoes",
     "locale": "pt",
     "translationKey": "yesstyle-reputation",
-    "title": "YesStyle na Trustpilot: nota, reclamações e o que os dados mostram",
+    "title": "YesStyle na Trustpilot: a nota, o que mais gera reclamação e como a loja responde",
     "seoTitle": "YesStyle na Trustpilot: nota e reclamações",
     "type": "Análise de Reputação",
     "category": "confianca-reputacao",
@@ -178671,7 +178671,7 @@ const reviewsChunk1: unknown[] = [
     "bodyDatesReason": "reclame-aqui",
     "locale": "pt",
     "translationKey": "shein-reputation",
-    "title": "SHEIN no Reclame Aqui: nota, reclamações e o que os dados mostram",
+    "title": "SHEIN no Reclame Aqui: a nota, o que mais gera reclamação e como a loja responde",
     "seoTitle": "SHEIN no Reclame Aqui: nota e reclamações",
     "type": "Análise de Reputação",
     "category": "confianca-reputacao",
@@ -213681,7 +213681,7 @@ const reviewsChunk1: unknown[] = [
     "id": 824,
     "slug": "dolce-gusto-reclame-aqui-nota-reputacao",
     "bodyDatesReason": "reclame-aqui",
-    "title": "Dolce Gusto no Reclame Aqui: nota, reclamações e o que os dados mostram",
+    "title": "Dolce Gusto no Reclame Aqui: a nota, o que mais gera reclamação e o que fazer se o pedido der problema",
     "seoTitle": "Dolce Gusto no Reclame Aqui: nota e reclamações",
     "type": "Análise de Reputação",
     "category": "confianca-reputacao",
@@ -288509,7 +288509,7 @@ const reviewsChunk2: unknown[] = [
     "coupon": "EMCASACOMCECILIA",
     "bodyDatesReason": "reclame-aqui",
     "affiliate": "colaedecora",
-    "title": "Cola e Decora é confiável? Quem vende e o que conferir na entrega",
+    "title": "Cola e Decora é confiável? Quem vende, Reclame Aqui, prazo de entrega e trocas",
     "seoTitle": "Cola e Decora é confiável? Entrega, Reclame Aqui e trocas",
     "type": "Editorial",
     "description": "Veja quem vende no site da Cola e Decora, o que o Reclame Aqui mostra sobre a entrega, como confirmar o prazo pelo CEP e o que conferir ao receber o móvel.",
@@ -288652,7 +288652,7 @@ const reviewsChunk2: unknown[] = [
     "coupon": "EMCASACOMCECILIA",
     "affiliate": "colaedecora",
     "title": "Cola e Decora no Reclame Aqui: nota 7,1, tempo de resposta e entregas",
-    "seoTitle": "Cola e Decora no Reclame Aqui: nota 7,1, Boa e entregas",
+    "seoTitle": "Cola e Decora no Reclame Aqui: nota 7,1 e reclamações",
     "type": "Análise de Reputação",
     "description": "Nota 7,1 e reputação Boa da Cola e Decora no Reclame Aqui, quanto a loja demora para responder, o peso dos atrasos nas queixas e como conferir o prazo pelo CEP.",
     "metaDescription": "EMCASACOMCECILIA dá 10% OFF na Cola e Decora. Veja a nota no Reclame Aqui, o tempo de resposta e o peso dos atrasos nas queixas.",
@@ -386247,8 +386247,8 @@ const reviewsChunk3: unknown[] = [
     "coupon": "EMCASARM",
     "affiliate": "arm-fitness",
     "type": "Análise de Reputação",
-    "title": "Arm Fitness no Reclame Aqui: nota 9,2, RA1000 e queixas",
-    "seoTitle": "Arm Fitness no Reclame Aqui: nota e reclamações",
+    "title": "Arm Fitness no Reclame Aqui: a nota, o que mais gera reclamação e o que fazer se o pedido der problema",
+    "seoTitle": "Arm Fitness no Reclame Aqui: nota 9,2 e reclamações",
     "description": "Análise da Arm Fitness no Reclame Aqui: reputação Ótima e RA1000, histórico mensal, principais reclamações, posição da loja e canais antes de abrir queixa.",
     "metaDescription": "Na Arm Fitness, o código EMCASARM dá 5% OFF. Antes de comprar, veja a nota no Reclame Aqui, as queixas por atraso na entrega e os índices de solução.",
     "image": "/images/reviews/arm-fitness/arm-fitness-reclame-aqui-nota-reputacao-hero-pt-v2.webp",
