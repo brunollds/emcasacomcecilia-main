@@ -79,7 +79,7 @@
     {
       "heading": "快速回答",
       "paragraphs": [
-        "Starlink Mini X 搭配 Mini 路由器在 15 至 20 分钟内稳定上线，阳台首测跑出 200 Mbps，适合作为不稳家用光纤的可靠备援。马来西亚新客户通过推荐链接下单，满两个完整计费周期后可获得 RM 180 抵扣。"
+        "不到 20 分钟，我们就把天线装好并设置完成。第一次测速就跑到了 200 Mbps（下载，Max 方案），用来备援不稳定的光纤很合适。新客户通过我们的链接注册，可获得 RM 180（马来西亚）奖励（前 2 个月内不暂停）。"
       ],
       "links": [
         {
@@ -257,7 +257,75 @@
           "label": "对比 Starlink Mini 与 Standard 的实际差异",
           "href": "/zh-hans/reviews/starlink-mini-or-standard-zh-hans"
         }
-      ]
+      ],
+      "simulator": {
+        "title": "试算：下单时要付的钱和账单抵扣（马来西亚）",
+        "scenarios": [
+          {
+            "label": "100 Mbps，用我们的链接",
+            "lines": [
+              {
+                "label": "Mini X 套件 + 运费",
+                "value": "RM 900 + RM 89"
+              },
+              {
+                "label": "月费（激活或送达后 7 天起扣）",
+                "value": "RM 135／月"
+              },
+              {
+                "label": "满 2 个月未暂停后的账单抵扣",
+                "value": "RM 180",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "今天下单合计",
+            "totalValue": "RM 989",
+            "note": "下单当天只付套件和运费。RM 180 之后会以抵扣形式出现在账单上。"
+          },
+          {
+            "label": "Max，用我们的链接",
+            "lines": [
+              {
+                "label": "套件租用 + 运费",
+                "value": "RM 0 + RM 89"
+              },
+              {
+                "label": "月费（激活或送达后 7 天起扣）",
+                "value": "RM 235／月"
+              },
+              {
+                "label": "满 2 个月未暂停后的账单抵扣",
+                "value": "RM 180",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "今天下单合计",
+            "totalValue": "RM 89",
+            "note": "这是我们在家里用的方案。"
+          },
+          {
+            "label": "没有链接",
+            "lines": [
+              {
+                "label": "套件和月费",
+                "value": "价格相同"
+              },
+              {
+                "label": "账单抵扣",
+                "value": "RM 0"
+              },
+              {
+                "label": "你拿不到的金额",
+                "value": "RM 180",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "今天下单合计（100 Mbps / Max）",
+            "totalValue": "RM 989 / RM 89",
+            "note": "链接必须从一开始就在订单里；事后无法补加。"
+          }
+        ]
+      }
     },
     {
       "heading": "常见问题",

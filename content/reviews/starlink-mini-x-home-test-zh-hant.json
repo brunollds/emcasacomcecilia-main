@@ -79,7 +79,7 @@
     {
       "heading": "快速回答",
       "paragraphs": [
-        "Starlink Mini X 搭配 Mini 路由器在 15 至 20 分鐘內完成穩定連網，陽台首測跑出 200 Mbps，能作為不穩家用光纖的可靠備援。馬來西亞新客戶可獲得 RM 180 抵免。"
+        "不到 20 分鐘，我們就把天線裝好並設定完成。第一次測速就跑到了 200 Mbps（下載，Max 方案），拿來備援不穩定的光纖很合適。新客戶透過我們的連結註冊，可獲得 RM 180（馬來西亞）獎勵（前 2 個月內不暫停）。"
       ],
       "links": [
         {
@@ -257,7 +257,75 @@
           "label": "實務比較 Starlink Mini 與 Standard",
           "href": "/zh-hant/reviews/starlink-mini-or-standard-zh-hant"
         }
-      ]
+      ],
+      "simulator": {
+        "title": "試算：下單時要付的錢和帳單抵免（馬來西亞）",
+        "scenarios": [
+          {
+            "label": "100 Mbps，用我們的連結",
+            "lines": [
+              {
+                "label": "Mini X 套件 + 運費",
+                "value": "RM 900 + RM 89"
+              },
+              {
+                "label": "月費（啟用或送達後 7 天起計）",
+                "value": "RM 135／月"
+              },
+              {
+                "label": "滿 2 個月未暫停後的帳單抵免",
+                "value": "RM 180",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "今天下單合計",
+            "totalValue": "RM 989",
+            "note": "下單當天只付套件和運費。RM 180 之後會以抵免形式出現在帳單上。"
+          },
+          {
+            "label": "Max，用我們的連結",
+            "lines": [
+              {
+                "label": "套件租用 + 運費",
+                "value": "RM 0 + RM 89"
+              },
+              {
+                "label": "月費（啟用或送達後 7 天起計）",
+                "value": "RM 235／月"
+              },
+              {
+                "label": "滿 2 個月未暫停後的帳單抵免",
+                "value": "RM 180",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "今天下單合計",
+            "totalValue": "RM 89",
+            "note": "這是我們在家裡用的方案。"
+          },
+          {
+            "label": "沒有連結",
+            "lines": [
+              {
+                "label": "套件和月費",
+                "value": "價格相同"
+              },
+              {
+                "label": "帳單抵免",
+                "value": "RM 0"
+              },
+              {
+                "label": "你拿不到的金額",
+                "value": "RM 180",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "今天下單合計（100 Mbps / Max）",
+            "totalValue": "RM 989 / RM 89",
+            "note": "連結必須從一開始就在訂單裡；事後無法補加。"
+          }
+        ]
+      }
     },
     {
       "heading": "常見問題",

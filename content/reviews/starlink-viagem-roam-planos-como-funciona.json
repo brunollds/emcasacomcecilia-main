@@ -26,7 +26,7 @@
   "metaDescription": "Starlink Viagem: o 100 GB só vale no Brasil, o Ilimitado vale em mais de 160 países. Uso em movimento até 160 km/h onde é autorizado e pausa paga.",
   "publishedAt": "28 de novembro de 2026",
   "publishedAtISO": "2026-11-28",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/starlink/starlink-viagem-roam-planos-como-funciona-hero-pt.webp",
@@ -37,11 +37,11 @@
     {
       "heading": "Resposta rápida",
       "paragraphs": [
-        "O Starlink Viagem 100 GB, a partir de R$ 339 por mês, serve para viagens pelo Brasil; para cruzar a fronteira, só o Ilimitado, a partir de R$ 619. O cliente novo que pede pelo link recebe R$ 200 de bônus depois de 60 dias seguidos num plano de alta velocidade, e pausar nesse período interrompe a indicação."
+        "O Starlink Viagem oferece duas modalidades, 100 GB ou Ilimitado, e ambas servem para viagens dentro do país. Caso queira atravessar as fronteiras, só o Ilimitado serve. Pausar o serviço ainda gera uma pequena despesa. Clientes novos recebem R$ 200 / 45 € (Portugal) de bônus cadastrando-se através do nosso link (sem pausar nos primeiros 2 meses)."
       ],
       "links": [
         {
-          "label": "Ver planos Viagem e o bônus de R$ 200",
+          "label": "Ver planos Viagem e o bônus de R$ 200 / 45 €",
           "href": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
           "sponsored": true
         }
@@ -50,7 +50,7 @@
     {
       "heading": "Viagem 100 GB ou Ilimitado: o que muda entre os planos",
       "paragraphs": [
-        "A fronteira decide entre os dois planos. O 100 GB é para rodar dentro do seu país; o Ilimitado é o único plano Viagem que funciona fora dele, em mais de 160 países e territórios, por até 30 dias de cada vez.",
+        "Muitas pessoas, ao compararem os 2 planos, focam apenas no limite de uso de dados e esquecem do limite de uso geográfico, sendo o Ilimitado o único plano Viagem que funciona fora do seu país de origem, em mais de 160 países e territórios, por até 30 dias de cada vez.",
         "Os dois anunciam até 300 Mbps ou mais, sem garantia de velocidade. A diferença está no que acontece depois dos 100 GB: a Starlink informa que a conexão continua, em baixa velocidade, que dá para e-mail, mensagem e chamada e limita streaming, download grande e videochamada. A própria página calcula que os 100 GB duram cerca de uma semana de uso comum. Quem passa um fim de semana por mês no sítio ou na estrada cabe no 100 GB; pela conta da Starlink, quem trabalha da estrada o mês inteiro passa da franquia.",
         "Para usar o Ilimitado no exterior, é preciso fazer o registro de viagem antes de usar a Starlink fora do país da conta. Passados os 30 dias fora, há três saídas: voltar ao Brasil (a contagem zera), transferir a conta para o novo país ou trocar por um plano empresarial global. O Viagem 300 GB aparece na lista de planos da indicação, mas a página brasileira vende só o 100 GB e o Ilimitado."
       ],
@@ -102,6 +102,74 @@
             "Sim, para cliente novo",
             "Sim, para cliente novo"
           ]
+        ]
+      },
+      "simulator": {
+        "title": "Simulador de pagamento no pedido e crédito na fatura (Brasil)",
+        "scenarios": [
+          {
+            "label": "Viagem 100 GB pelo nosso link",
+            "lines": [
+              {
+                "label": "Kit Mini X + frete",
+                "value": "R$ 299 + R$ 0"
+              },
+              {
+                "label": "Mensalidade (na ativação ou 7 dias após a entrega)",
+                "value": "R$ 339/mês"
+              },
+              {
+                "label": "Crédito na fatura após 2 meses sem pausar",
+                "value": "R$ 200",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total hoje no pedido",
+            "totalValue": "R$ 299",
+            "note": "No dia do pedido você paga só o kit. Os R$ 200 entram depois, na fatura."
+          },
+          {
+            "label": "Viagem Ilimitado pelo nosso link",
+            "lines": [
+              {
+                "label": "Kit Mini X + frete",
+                "value": "R$ 299 + R$ 0"
+              },
+              {
+                "label": "Mensalidade (na ativação ou 7 dias após a entrega)",
+                "value": "R$ 619/mês"
+              },
+              {
+                "label": "Crédito na fatura após 2 meses sem pausar",
+                "value": "R$ 200",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total hoje no pedido",
+            "totalValue": "R$ 299",
+            "note": "O kit é o mesmo do 100 GB; só a mensalidade muda."
+          },
+          {
+            "label": "Sem o link",
+            "lines": [
+              {
+                "label": "Kit e mensalidade",
+                "value": "O mesmo preço"
+              },
+              {
+                "label": "Crédito na fatura",
+                "value": "R$ 0"
+              },
+              {
+                "label": "O que você deixa de receber",
+                "value": "R$ 200",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total hoje no pedido",
+            "totalValue": "R$ 299",
+            "note": "O link precisa estar no pedido desde o início; não dá para incluir depois."
+          }
         ]
       },
       "image": {
@@ -182,7 +250,7 @@
         "Para viagem dentro do Brasil algumas vezes por ano, o Viagem 100 GB resolve e custa pouco mais da metade do Ilimitado. Quem vai cruzar a fronteira, ou precisa de vídeo todo dia na estrada, fica com o Ilimitado.",
         "Se a antena vai ficar num endereço só, o Viagem é dinheiro jogado fora: o caminho é um plano Residencial, explicado no guia [Residencial 100, 200 Mbps ou Max](/reviews/planos-starlink-100-200-mbps-ou-max). Para alto-mar, nenhum dos dois basta sozinho; é a Starlink Marítima ou o modo marítimo do Ilimitado."
       ],
-      "emphasis": "Para a maioria das viagens pelo Brasil, o 100 GB basta. O Ilimitado só se paga na fronteira ou no trabalho diário em vídeo."
+      "emphasis": "Claro que vai depender da sua demanda e necessidade de uso: desde que não precise lidar com arquivos grandes ou jogar em viagem, o plano de 100 GB basta. O Ilimitado é a única opção viável para quem vai se deslocar não só dentro do país, mas entre países."
     },
     {
       "heading": "Perguntas frequentes",
@@ -228,7 +296,7 @@
   ],
   "cta": {
     "text": "O pedido abre em starlink.com pelo link de indicação, com os planos Viagem e a antena do seu endereço. O crédito de R$ 200 entra na fatura depois de dois meses seguidos num plano de alta velocidade.",
-    "label": "Ver planos Viagem e o bônus de R$ 200",
+    "label": "Ver planos Viagem e o bônus de R$ 200 / 45 €",
     "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
     "sponsored": true
   }

@@ -26,7 +26,7 @@
   "metaDescription": "Starlink Itinérance : 100 Go dans votre région, Illimité dans plus de 160 pays. Usage en mouvement jusqu’à 160 km/h là où c’est autorisé ; pause payante.",
   "publishedAt": "28 novembre 2026",
   "publishedAtISO": "2026-11-28",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -38,7 +38,7 @@
     {
       "heading": "Réponse rapide",
       "paragraphs": [
-        "Le forfait Starlink Itinérance 100 Go, à partir de 45 € par mois en France, convient aux trajets dans votre pays ou dans la région européenne ; au-delà, seul l’Illimité fonctionne, à partir de 95 €. Le nouveau client qui commande par le lien reçoit 45 € de bonus en France (crédit sur la facture) après avoir activé le kit et passé 60 jours d’affilée sur un forfait haut débit, et la pause pendant cette période interrompt le parrainage."
+        "Starlink Itinérance propose deux forfaits, 100 Go ou Illimité, et les deux conviennent aux voyages dans votre pays ou votre région. Pour aller au-delà, seul l’Illimité convient. Mettre le service en pause entraîne tout de même de petits frais. Les nouveaux clients reçoivent 45 € de bonus (France) en s’inscrivant par notre lien (sans pause pendant les 2 premiers mois)."
       ],
       "links": [
         {
@@ -51,7 +51,7 @@
     {
       "heading": "Itinérance 100 Go ou Illimité : ce qui change entre les forfaits",
       "paragraphs": [
-        "Votre région tranche entre les deux forfaits. Le 100 Go sert dans votre pays d’origine enregistré ou dans sa région regroupée (en Europe, la liste de Starlink comprend notamment l’Espagne, la France, l’Allemagne, l’Italie, le Portugal, la Suisse et le Royaume-Uni) ; l’Illimité est le seul forfait Itinérance qui fonctionne au-delà, dans plus de 160 pays et territoires, jusqu’à 30 jours à la fois.",
+        "Beaucoup de gens, en comparant les 2 forfaits, ne regardent que la limite de données et oublient la limite géographique : l’Illimité est le seul forfait Itinérance qui fonctionne hors de votre pays d’origine et de sa région, dans plus de 160 pays et territoires, jusqu’à 30 jours à la fois. En Europe, cette région regroupée comprend notamment, selon Starlink, l’Espagne, la France, l’Allemagne, l’Italie, le Portugal, la Suisse et le Royaume-Uni.",
         "Les deux annoncent jusqu’à 300 Mbit/s ou plus, sans garantie de débit. La différence tient à ce qui se passe après les 100 Go : Starlink indique que la connexion continue à bas débit, suffisant pour les e-mails, les messages et les appels, tandis que le streaming, les gros téléchargements et la visioconférence sont limités. La page elle-même estime que les 100 Go durent environ une semaine d’usage courant. Un week-end par mois à la campagne ou sur la route tient dans les 100 Go ; selon le calcul de Starlink, qui travaille depuis la route tout le mois dépasse.",
         "Dans la région regroupée, l’Illimité n’a pas la limite de 30 jours, mais Starlink peut demander le transfert du compte si l’usage prolongé a lieu dans un autre pays. Hors de la région, l’Illimité exige de faire l’enregistrement de voyage avant d’utiliser Starlink hors du pays ou de la région du compte et, passés 30 jours à l’étranger, il reste trois issues : revenir dans votre pays ou région (le compteur repart à zéro), transférer le compte vers le nouveau pays ou passer à un forfait professionnel mondial. L’Itinérance 300 Go figure dans la liste des forfaits du parrainage, mais la page française ne vend que le 100 Go et l’Illimité."
       ],
@@ -103,6 +103,74 @@
             "Oui, pour les nouveaux clients",
             "Oui, pour les nouveaux clients"
           ]
+        ]
+      },
+      "simulator": {
+        "title": "Simulateur : ce que vous payez à la commande et le crédit sur votre facture (France)",
+        "scenarios": [
+          {
+            "label": "100 Go par notre lien",
+            "lines": [
+              {
+                "label": "Kit Mini X + livraison",
+                "value": "167,30 € + 19 €"
+              },
+              {
+                "label": "Mensualité (à l’activation ou 7 jours après la livraison)",
+                "value": "45 €/mois"
+              },
+              {
+                "label": "Crédit sur facture après 2 mois sans pause",
+                "value": "45 €",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total à payer aujourd’hui",
+            "totalValue": "186,30 €",
+            "note": "Le jour de la commande, vous ne payez que le kit et la livraison. Les 45 € arrivent ensuite, sur la facture."
+          },
+          {
+            "label": "Illimité par notre lien",
+            "lines": [
+              {
+                "label": "Kit Mini X + livraison",
+                "value": "167,30 € + 19 €"
+              },
+              {
+                "label": "Mensualité (à l’activation ou 7 jours après la livraison)",
+                "value": "95 €/mois"
+              },
+              {
+                "label": "Crédit sur facture après 2 mois sans pause",
+                "value": "45 €",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total à payer aujourd’hui",
+            "totalValue": "186,30 €",
+            "note": "Le kit est le même qu’avec le 100 Go ; seule la mensualité change."
+          },
+          {
+            "label": "Sans le lien",
+            "lines": [
+              {
+                "label": "Kit et mensualité",
+                "value": "Le même prix"
+              },
+              {
+                "label": "Crédit sur facture",
+                "value": "0 €"
+              },
+              {
+                "label": "Ce que vous ne recevez pas",
+                "value": "45 €",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total à payer aujourd’hui",
+            "totalValue": "186,30 €",
+            "note": "Le lien doit figurer dans la commande dès le départ ; on ne peut pas l’ajouter après."
+          }
         ]
       },
       "image": {
@@ -183,7 +251,7 @@
         "Pour voyager quelques fois par an dans votre pays ou votre région, l’Itinérance 100 Go suffit et coûte moins de la moitié de l’Illimité. Qui doit sortir de la région, ou a besoin de vidéo tous les jours sur la route, prend l’Illimité.",
         "Si l’antenne reste à une seule adresse, l’Itinérance est de l’argent perdu : la voie est un forfait Résidentiel, expliqué dans le guide [Résidentiel 100, 200 Mbit/s ou Max](/fr/reviews/forfaits-starlink-100-200-mbps-ou-max). Pour la haute mer, aucun des deux ne suffit seul ; il faut Starlink Maritime ou le mode maritime de l’Illimité."
       ],
-      "emphasis": "Pour la plupart des voyages dans votre pays ou votre région, le 100 Go suffit. L’Illimité ne se justifie qu’au-delà de la région ou pour du travail vidéo quotidien."
+      "emphasis": "Bien sûr, cela dépend de vos besoins : tant que vous n’avez pas à gérer de gros fichiers ni à jouer aux jeux vidéo en voyage, le forfait 100 Go suffit. L’Illimité est la seule option viable pour qui se déplace non seulement dans son pays ou sa région, mais au-delà."
     },
     {
       "heading": "Questions fréquentes",

@@ -26,7 +26,7 @@
   "metaDescription": "Probé Starlink Mini X con Router Mini en Residencial Max: activación en 15 a 20 min, 200 Mbps en 1.ª prueba en el balcón y Wi-Fi tras muros gruesos.",
   "publishedAt": "26 de noviembre de 2026",
   "publishedAtISO": "2026-11-26",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -79,7 +79,7 @@
     {
       "heading": "Respuesta rápida",
       "paragraphs": [
-        "Starlink Mini X con Router Mini me dio internet estable en 15 a 20 minutos y alcanzó 200 Mbps en la primera prueba en el balcón frente a una fibra inestable. Los nuevos clientes en España reciben un crédito de 45 €, además de las promociones que estén vigentes para el kit y la mensualidad."
+        "En menos de 20 minutos ya teníamos la antena instalada y configurada. En la primera prueba de velocidad llegamos a 200 Mbps (descarga, con el plan Max), un buen respaldo frente a una fibra inestable. Los clientes nuevos reciben 45 € de bonificación (España) al registrarse con nuestro enlace (sin pausar en los primeros 2 meses)."
       ],
       "links": [
         {
@@ -257,7 +257,75 @@
           "label": "Comparar Starlink Mini y Estándar en la práctica",
           "href": "/es/reviews/starlink-mini-o-estandar-cual-elegir"
         }
-      ]
+      ],
+      "simulator": {
+        "title": "Simulador: lo que pagas en el pedido y el crédito en la factura (España)",
+        "scenarios": [
+          {
+            "label": "100 Mbps con nuestro enlace",
+            "lines": [
+              {
+                "label": "Alquiler Mini X + envío",
+                "value": "0 € + 19 €"
+              },
+              {
+                "label": "Mensualidad (al activar o 7 días tras la entrega)",
+                "value": "35 €/mes"
+              },
+              {
+                "label": "Crédito en factura tras 2 meses sin pausar",
+                "value": "45 €",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total hoy en el pedido",
+            "totalValue": "19 €",
+            "note": "El día del pedido pagas solo el envío. Los 45 € entran después, en la factura."
+          },
+          {
+            "label": "Max con nuestro enlace",
+            "lines": [
+              {
+                "label": "Alquiler Standard 4 + instalación + envío",
+                "value": "0 € + 0 € + 19 €"
+              },
+              {
+                "label": "Mensualidad (al activar o 7 días tras la entrega)",
+                "value": "65 €/mes"
+              },
+              {
+                "label": "Crédito en factura tras 2 meses sin pausar",
+                "value": "45 €",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total hoy en el pedido",
+            "totalValue": "19 €",
+            "note": "Es el plan que usamos en casa."
+          },
+          {
+            "label": "Sin el enlace",
+            "lines": [
+              {
+                "label": "Kit y mensualidad",
+                "value": "El mismo precio"
+              },
+              {
+                "label": "Crédito en factura",
+                "value": "0 €"
+              },
+              {
+                "label": "Lo que dejas de recibir",
+                "value": "45 €",
+                "highlight": true
+              }
+            ],
+            "totalLabel": "Total hoy en el pedido",
+            "totalValue": "19 €",
+            "note": "El enlace tiene que estar en el pedido desde el principio; no se puede añadir después."
+          }
+        ]
+      }
     },
     {
       "heading": "Preguntas frecuentes",
