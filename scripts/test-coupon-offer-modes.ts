@@ -128,8 +128,9 @@ for (const partner of newPartners) {
   assert.equal(store.hubCategory, partner.hubCategory);
   assert.equal(store.offerUrl, partner.offerUrl);
 }
-// O desconto da Probiótica, da Max Titanium, da Prohall e da Skelt é "até 10%": o destaque diz o "até", sem o aviso de percentual menor (Bruno, 25–26/11/2026).
-for (const slug of ['probiotica', 'max-titanium', 'prohall', 'skelt']) {
+// O desconto da Probiótica, da Max Titanium e da Prohall é "até 10%": o destaque diz o "até", sem o aviso de percentual menor (Bruno, 25–26/11/2026).
+// A Skelt saiu da lista em 03/12/2026: nos testes de sacola o código deu 10% em todos os itens, e a página diz "10% OFF".
+for (const slug of ['probiotica', 'max-titanium', 'prohall']) {
   const note = getCouponBySlug(slug)?.monthlyHighlight?.note ?? '';
   assert.match(note, /^Até 10% OFF/, `${slug} sem o "até 10%" no destaque`);
   assert.doesNotMatch(note, /pode ser menor|7%|5%|2%/, `${slug} voltou com o aviso de percentual menor`);

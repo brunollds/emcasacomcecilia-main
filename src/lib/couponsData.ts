@@ -501,6 +501,11 @@ const STORE_COUPONS: Coupon[] = [
           'O código da parceria é o CECI: 10% em compras a partir de R$ 100. Os descontos maiores da Dolce Gusto vêm das promoções da própria loja, e o CECI soma com elas: os 10% entram sobre o preço promocional.',
       },
       {
+        question: 'O cupom DOLCEGUSTO15 funciona?',
+        answer:
+          'No nosso teste de 03/12/2026, não. O DOLCEGUSTO15 aparece em sites de cupom como 15% OFF em cápsulas, mas, num carrinho de R$ 242,18 com dois combos em promoção, o campo de cupom ficou vermelho e o desconto não entrou. O código da parceria é o CECI: 10% em compras a partir de R$ 100, somando com as promoções da loja. Confira a linha do desconto no resumo do carrinho antes de pagar.',
+      },
+      {
         question: 'Posso usar o cupom CECI mais de uma vez?',
         answer:
           'Pode. O CECI vale em mais de um pedido, sempre em compras a partir de R$ 100. Se o checkout recusar o código, confira o valor do carrinho e se há resgate de pontos do Club no pedido.',
@@ -3452,34 +3457,34 @@ const STORE_COUPONS: Coupon[] = [
     brandWatermark: '/images/logos/watermarks/skelt.webp',
     brandColor: '#212121',
     code: 'SKEMCASACOMCECILIA',
-    discount: 'Até 10% OFF',
+    discount: '10% OFF',
     discountNumber: 10,
     category: 'Autobronzeador, body splash e hidratação corporal',
     hubCategory: 'beleza',
     shortDescription: 'todo o site Skelt, com todas as formas de pagamento',
     longDescription:
-      'O cupom Skelt SKEMCASACOMCECILIA dá até 10% OFF em todo o site, para quem compra pela primeira vez e para quem já é cliente, soma com as promoções e com o desconto do Pix, e vale em todas as formas de pagamento. No teste da sacola, o cupom deu desconto extra num Body Splash já remarcado.',
-    metaTitle: 'Cupom Skelt: SKEMCASACOMCECILIA até 10% OFF',
+      'O cupom Skelt SKEMCASACOMCECILIA dá 10% OFF em todo o site, para quem compra pela primeira vez e para quem já é cliente, soma com as promoções e com o desconto do Pix, e vale em todas as formas de pagamento. No teste da sacola, o cupom tirou 10% de um produto a preço cheio e de um kit que já estava com desconto.',
+    metaTitle: 'Cupom Skelt: SKEMCASACOMCECILIA 10% OFF',
     metaTitleMonth: true,
     metaDescription:
-      'Cupom Skelt: SKEMCASACOMCECILIA dá até 10% OFF no site oficial para cliente novo ou antigo, soma com as promoções e com o desconto do Pix.',
+      'Cupom Skelt: SKEMCASACOMCECILIA dá 10% OFF no site oficial para cliente novo ou antigo, soma com as promoções e com o desconto do Pix.',
     eligibleCategories: 'Todos os produtos do site oficial da Skelt, inclusive kits e combos',
     validity: 'Cupom ativo enquanto a parceria estiver vigente',
     reusable: 'Conforme regras da loja',
     shipping:
-      'O valor da entrega e o mínimo para frete grátis aparecem na sacola ao informar o CEP',
+      'Frete grátis para todo o Brasil em pedidos a partir de R$ 180,00, contados no valor final, depois do cupom e do desconto do Pix; abaixo disso, o frete e o prazo saem pelo CEP na sacola',
     combinable:
       'Soma com as promoções vigentes do site e vale com todas as formas de pagamento; a loja anuncia desconto no Pix na etapa de pagamento (confira o total antes de pagar). Não soma com outro cupom da loja',
     stacking: [
-      { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço promocional, inclusive em kits: na Black Friday, o Mousse caiu de R$ 101,92 para R$ 96,82 e o Kit Iniciante de R$ 98,18 para R$ 93,27' },
-      { benefit: 'pix', stacks: 'sim', condition: 'O cupom vale pagando no Pix; confira o desconto de pagamento que a Skelt mostrar no checkout' },
+      { benefit: 'promocoes', stacks: 'sim', condition: 'Entra sobre o preço promocional, inclusive em kits: no teste, o Kit Iniciante com 20% da loja caiu de R$ 104,72 para R$ 94,25' },
+      { benefit: 'pix', stacks: 'sim', condition: 'Vale no Pix: confira no checkout o desconto do Pix sobre o total já com o cupom; ele também baixa o valor contado para o frete grátis e o brinde' },
       { benefit: 'outro-cupom', stacks: 'nao', condition: 'A loja aceita um cupom por pedido, e aplicar outro código troca o anterior' },
-      { benefit: 'frete', stacks: 'depende', condition: 'A sacola mostra o valor da entrega e o mínimo do frete grátis ao informar o CEP' },
+      { benefit: 'frete', stacks: 'depende', condition: 'Grátis em todo o Brasil a partir de R$ 180 no valor final: no teste, R$ 189,70 caíram para R$ 170,73 com o cupom e ficaram sem o frete grátis' },
     ],
-    lastVerified: '2026-12-01',
-    testedAt: '2026-12-01',
+    lastVerified: '2026-12-03',
+    testedAt: '2026-12-03',
     testNote:
-      'Na sacola com o Body Splash Amalfi Sunset, o SKEMCASACOMCECILIA tirou R$ 3,50 sobre o preço promocional de R$ 69,93. Os produtos ficaram em R$ 66,43, com 5% de desconto adicional. Para o CEP 01001-000, a entrega selecionada no resumo custava R$ 10,59.',
+      'Na sacola, o SKEMCASACOMCECILIA tirou R$ 11,99 do Mousse Autobronzeador a preço cheio, que passou de R$ 119,90 para R$ 107,91, os 10%. No Kit Iniciante, já com 20% de desconto da loja, o código tirou R$ 10,47 e o total caiu de R$ 104,72 para R$ 94,25.',
     codeInstructions: [
       'Copie o código SKEMCASACOMCECILIA no card acima.',
       'Acesse o site oficial da Skelt pelo botão indicado e coloque os produtos no carrinho.',
@@ -3487,46 +3492,46 @@ const STORE_COUPONS: Coupon[] = [
       'Confira o desconto no resumo do pedido antes de escolher a forma de pagamento.',
     ],
     aboutBrand:
-      'A Skelt é uma marca brasileira de Curitiba, criada em 2017, conhecida pelos autobronzeadores em mousse, água e gel, e que hoje também vende body splash, body cream, maquiagem corporal e kits, com fórmulas veganas e cruelty-free. O cupom SKEMCASACOMCECILIA é o benefício da parceria para quem acompanha o Em Casa com Cecília: dá até 10% OFF em todo o site, com qualquer forma de pagamento, e soma com as promoções e com o desconto do Pix anunciado pela loja. A recomendação é conferir o resumo do pedido antes de finalizar.',
+      'A Skelt é uma marca brasileira de Curitiba, criada em 2017, conhecida pelos autobronzeadores em mousse, água e gel, e que hoje também vende body splash, body cream, maquiagem corporal e kits, com fórmulas veganas e cruelty-free. O cupom SKEMCASACOMCECILIA é o benefício da parceria para quem acompanha o Em Casa com Cecília: dá 10% OFF em todo o site, com qualquer forma de pagamento, e soma com as promoções e com o desconto do Pix anunciado pela loja. A recomendação é conferir o resumo do pedido antes de finalizar.',
     faqs: [
       {
         question: 'Qual é o cupom de desconto da Skelt?',
         answer:
-          'O cupom da Skelt da nossa parceria é SKEMCASACOMCECILIA, com até 10% OFF em todo o site oficial, para cliente novo ou antigo, somando com as promoções. Confira o total na etapa de pagamento.',
+          'O cupom da Skelt da nossa parceria é SKEMCASACOMCECILIA, com 10% OFF em todo o site oficial, para cliente novo ou antigo, somando com as promoções. Confira o total na etapa de pagamento.',
       },
       {
         question: 'Quanto de desconto o cupom SKEMCASACOMCECILIA dá?',
         answer:
-          'Até 10% OFF, segundo a parceria. No nosso teste, o Body Splash Amalfi Sunset em promoção caiu de R$ 69,93 para R$ 66,43 com o código.',
+          '10% OFF. No nosso teste, o Mousse Autobronzeador a preço cheio caiu de R$ 119,90 para R$ 107,91 com o código.',
       },
       {
         question: 'O cupom SKEMCASACOMCECILIA vale para todos os produtos da Skelt?',
-        answer: 'Sim. O SKEMCASACOMCECILIA dá até 10% OFF em todos os produtos do site oficial da Skelt, inclusive kits e combos.',
+        answer: 'Sim. O SKEMCASACOMCECILIA dá 10% OFF em todos os produtos do site oficial da Skelt, inclusive kits e combos.',
       },
       {
         question: 'Qual cupom Skelt vale para quem já é cliente?',
         answer:
-          'O SKEMCASACOMCECILIA. Ele dá até 10% OFF em todo o site da Skelt para quem compra pela primeira vez e para quem já comprou.',
+          'O SKEMCASACOMCECILIA. Ele dá 10% OFF em todo o site da Skelt para quem compra pela primeira vez e para quem já comprou.',
       },
       {
         question: 'Existe cupom Skelt de 15%?',
         answer:
-          'Com código, o desconto que testamos é o do SKEMCASACOMCECILIA: até 10% OFF em todo o site, somando com as promoções e com o desconto do Pix anunciado pela loja.',
+          'Com código, o desconto que testamos é o do SKEMCASACOMCECILIA: 10% OFF em todo o site, somando com as promoções e com o desconto do Pix anunciado pela loja.',
       },
       {
         question: 'O cupom soma com produtos em promoção?',
         answer:
-          'Sim. O SKEMCASACOMCECILIA deu 5% de desconto adicional no Body Splash Amalfi Sunset que já estava em promoção.',
+          'Sim. No teste de 03/12/2026, o Kit Iniciante, já com 20% de desconto da loja, caiu de R$ 104,72 para R$ 94,25 com o código: 10% a mais sobre o preço promocional.',
       },
       {
         question: 'O cupom SKEMCASACOMCECILIA soma com o desconto do Pix?',
         answer:
-          'O cupom vale pagando no Pix. Confira o valor do desconto no checkout, na etapa de pagamento.',
+          'Soma. O cupom vale pagando no Pix, e o desconto do Pix entra sobre o total já com o cupom; confira o percentual na etapa de pagamento. Ele também baixa o valor final que conta para o frete grátis de R$ 180 e para o mínimo dos brindes.',
       },
       {
         question: 'O SKEMCASACOMCECILIA vale na primeira compra? Soma com o PRIMEIRA5?',
         answer:
-          'Vale, mas não soma: a Skelt aceita um cupom por pedido, e aplicar outro código troca o anterior. Na primeira compra, o SKEMCASACOMCECILIA dá até 10% OFF no site oficial e segue valendo nas compras seguintes; confira o desconto no resumo da sacola.',
+          'Vale, mas não soma: a Skelt aceita um cupom por pedido, e aplicar outro código troca o anterior. Na primeira compra, o SKEMCASACOMCECILIA dá 10% OFF no site oficial e segue valendo nas compras seguintes; confira o desconto no resumo da sacola.',
       },
       {
         question: 'O SKEMCASACOMCECILIA é cupom de influenciadora?',
@@ -3561,7 +3566,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'A Skelt tem frete grátis?',
         answer:
-          'A Skelt mostra a condição na sacola após você informar o CEP. No nosso teste, a entrega selecionada para o CEP 01001-000 custava R$ 10,59 num pedido de R$ 66,43 em produtos.',
+          'Tem, para todo o Brasil, em pedidos a partir de R$ 180,00 no valor final, contado depois do cupom e do desconto do Pix. No nosso teste, uma sacola de R$ 189,70 caiu para R$ 170,73 com o cupom e ficou a R$ 9,27 do frete grátis. Abaixo do mínimo, o frete e o prazo aparecem na sacola ao informar o CEP.',
       },
       {
         question: 'O que fazer se o cupom SKEMCASACOMCECILIA não funcionar?',
@@ -3571,7 +3576,7 @@ const STORE_COUPONS: Coupon[] = [
       {
         question: 'Tem cupom Skelt na Black Friday?',
         answer:
-          'Tem. O cupom Skelt SKEMCASACOMCECILIA dá até 10% OFF em todo o site, inclusive em kits e combos, em todas as formas de pagamento.',
+          'Tem. O cupom Skelt SKEMCASACOMCECILIA dá 10% OFF em todo o site, inclusive em kits e combos, em todas as formas de pagamento.',
       },
       {
         question: 'O cupom Skelt vale na Black Friday?',
@@ -3586,7 +3591,7 @@ const STORE_COUPONS: Coupon[] = [
     ],
     monthlyHighlight: {
       scope: 'em todo o site',
-      note: 'Até 10% OFF; soma com as promoções do site e com o desconto do Pix, inclusive em kits',
+      note: '10% OFF; soma com as promoções do site e com o desconto do Pix, inclusive em kits',
     },
     relatedContent: [
       {
