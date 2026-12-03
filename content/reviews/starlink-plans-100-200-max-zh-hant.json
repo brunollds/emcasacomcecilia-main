@@ -169,7 +169,7 @@
       "heading": "除了 Mbps 之外還差在哪：天線（Mini 與 Standard）、合約與安裝費",
       "paragraphs": [
         "在多數海外 100 / 200 / Max 市場裡，方案分級會直接連動你收到的硬體世代與安裝福利。在葡萄牙、西班牙、法國、德國與義大利，100 Mbps 搭配緊湊型 Mini X（0 € 租賃，選配專業安裝 172 €），但選到 200 Mbps 與 Max 時會改發較大的 Standard 4（葡萄牙的 Max 則是 Standard 4 X，同樣 0 € 租賃），且只有 Max 免除 172 € 的專業安裝費；英國三個方案都是 Standard 4（£0 租賃），專業安裝費 £74、£74，Max 免費。在美國內華達，100 Mbps 搭配 Starlink V5 + Router Mini（專業安裝 $99 選配），200 Mbps 與 Max 則都是 Standard 4 X，專業安裝費分別降為 $49 與 $0，Max 另可選一台 $0 的 Router Mini。",
-        "合約條款也高度取決於地區與方案：巴西 Residencial 100 Mbps 買斷 Mini X 不綁 12 個月約，但 Max 的補貼套件卻強制綁約 12 個月並設提前解約違約金；墨西哥 Standard 4 X 同樣有 12 個月期限；而德國則註明為按月自動續約、無固定期限且免費取消；馬來西亞則在同一頁讓 100 Mbps 買斷、Max 租賃。關於各國解約與退還規範可看[合約與取消指南](/zh-hant/reviews/starlink-cancel-zh-hant)，關於 Mini 內建路由器與 Standard 分離式路由器的耗電與覆蓋差異可看[Starlink Mini 與 Standard 比較](/zh-hant/reviews/starlink-mini-or-standard-zh-hant)。"
+        "合約條款也高度取決於地區與方案：墨西哥 Standard 4 X 有 12 個月期限，並設提前解約違約金；而德國則註明為按月自動續約、無固定期限且免費取消；馬來西亞則在同一頁讓 100 Mbps 買斷、Max 租賃。關於各國解約與退還規範可看[合約與取消指南](/zh-hant/reviews/starlink-cancel-zh-hant)，關於 Mini 內建路由器與 Standard 分離式路由器的耗電與覆蓋差異可看[Starlink Mini 與 Standard 比較](/zh-hant/reviews/starlink-mini-or-standard-zh-hant)。"
       ],
       "image": {
         "src": "/images/reviews/starlink/starlink-antena-roteador-oficial.webp",
@@ -182,7 +182,7 @@
     {
       "heading": "官方速率與延遲規格（DOC-1470-99699-90、說明中心 886607c4 與舊表 DOC-1414-37800-64）",
       "paragraphs": [
-        "查對速度時必須區分 Starlink 現行規格文件（[DOC-1470-99699-90](https://starlink.com/legal/documents/DOC-1470-99699-90?regionCode=US)）與舊版文件（[DOC-1414-37800-64](https://starlink.com/legal/documents/DOC-1414-37800-64)）。依官方說明中心 886607c4 公告，Starlink 已在美國、巴西、歐洲等市場將原本的 Residential 更名為 Residential Max，並將原本的 Residential Lite 更名為 Residential 100 Mbps。現行 DOC-1470-99699-90 清楚列出 100 Mbps（下載 80–100 Mbps 上限）、200 Mbps（下載 80–200 Mbps 上限）與 Max（下載 80–400 Mbps，說明中心 886607c4 標示典型最高 400+ Mbps），三者上傳皆為 15–35 Mbps（Max 在說明中心標示 20–40 Mbps）、延遲低於 50 ms、可用性 ≥99%。",
+        "查對速度時必須區分 Starlink 現行規格文件（[DOC-1470-99699-90](https://starlink.com/legal/documents/DOC-1470-99699-90?regionCode=US)）與舊版文件（[DOC-1414-37800-64](https://starlink.com/legal/documents/DOC-1414-37800-64)）。依官方說明中心 886607c4 公告，Starlink 已在美國、歐洲等市場將原本的 Residential 更名為 Residential Max，並將原本的 Residential Lite 更名為 Residential 100 Mbps。現行 DOC-1470-99699-90 清楚列出 100 Mbps（下載 80–100 Mbps 上限）、200 Mbps（下載 80–200 Mbps 上限）與 Max（下載 80–400 Mbps，說明中心 886607c4 標示典型最高 400+ Mbps），三者上傳皆為 15–35 Mbps（Max 在說明中心標示 20–40 Mbps）、延遲低於 50 ms、可用性 ≥99%。",
         "許多網路舊文章之所以仍寫「25–100 Mbps」，是因為舊版法務文件 DOC-1414-37800-64 僅列單一「STANDARD (FIXED)」條目（下載 25–100 Mbps、上傳 5–10 Mbps、延遲 25–60 ms、一般正文寫 25–220 Mbps）。實務選購原則（非本站實測）：1–2 人遠距辦公、視訊會議與備援網路選 100 Mbps 通常已足夠；3–4 人多裝置同時 4K 串流或頻繁下載可考慮 200 Mbps；大家庭或需要最高上限與免費歐美安裝則選 Max。"
       ],
       "comparisonTable": {

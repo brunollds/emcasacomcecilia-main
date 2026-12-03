@@ -92,12 +92,12 @@
     {
       "heading": "地域とトラフィック",
       "paragraphs": [
-        "どちらにも日本のサーバーはありません。Hostinger のカートでは、米国、フランス、英国、ドイツ、リトアニア、インド、インドネシア、マレーシア、ブラジルから場所を選べます。Hetzner のサーバーはドイツ、フィンランド、米国（オレゴンとバージニア）、シンガポールにあります。アジアで選べるのは、Hostinger がインド、インドネシア、マレーシア、Hetzner がシンガポールです。",
+        "どちらにも日本のサーバーはありません。Hostinger のカートでは、米国、フランス、英国、ドイツ、リトアニア、インド、インドネシア、マレーシアなどから場所を選べます。Hetzner のサーバーはドイツ、フィンランド、米国（オレゴンとバージニア）、シンガポールにあります。アジアで選べるのは、Hostinger がインド、インドネシア、マレーシア、Hetzner がシンガポールです。",
         "Hetzner の含まれるトラフィックも地域で変わります。欧州は月 20 TB、米国はプランにより 1〜5 TB、シンガポールは 0.5〜5 TB です。Hostinger は KVM 1 の 4 TB から KVM 8 の 32 TB までです。"
       ],
       "image": {
         "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-ja.webp",
-        "alt": "サーバーの場所の表：Hostinger はブラジル、米国、フランス、英国、ドイツ、リトアニア、インド、インドネシア、マレーシア。Hetzner はドイツ、フィンランド、米国、シンガポール。",
+        "alt": "サーバーの場所の表：Hostinger は米国、フランス、英国、ドイツ、リトアニア、インド、インドネシア、マレーシアなど。Hetzner はドイツ、フィンランド、米国、シンガポール。",
         "caption": "Hostinger のカートと、Hetzner の公式サイトによる。"
       }
     },
@@ -131,7 +131,7 @@
     {
       "heading": "クーポン SONAR20 と更新",
       "paragraphs": [
-        "VPS のカートの「Have a coupon code?」欄に **SONAR20** を入力し、支払う前に「Coupon applied」の行を確認してください。SONAR20 の20%は、2026年11月29日のブラジルのカートのテストで KVM 2 の24か月から引かれました。表の日本円の合計は、その率で計算した試算です。更新はクーポンなしの通常料金です。[SONAR20 の使い方](/ja/reviews/hostinger-referral-code-ja) と [Hostinger のページ](/ja/coupons/hostinger) を見てください。",
+        "VPS のカートの「Have a coupon code?」欄に **SONAR20** を入力し、支払う前に「Coupon applied」の行を確認してください。SONAR20 の20%は、2026年11月29日のカートのテストで KVM 2 の24か月から引かれました。表の日本円の合計は、その率で計算した試算です。更新はクーポンなしの通常料金です。[SONAR20 の使い方](/ja/reviews/hostinger-referral-code-ja) と [Hostinger のページ](/ja/coupons/hostinger) を見てください。",
         "n8n でマネージドと VPS のどちらにするか迷うなら、[Hostinger の n8n：マネージドか VPS か](/ja/reviews/n8n-hostinger-managed-or-vps-ja) を見てください。"
       ]
     },

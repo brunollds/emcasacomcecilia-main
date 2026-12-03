@@ -100,7 +100,7 @@
     {
       "heading": "公式仕様で比べるStarlink MiniとStandard 4 Xの違い",
       "paragraphs": [
-        "見た目の大きさだけでなく、消費電力、Wi-Fi規格、ルーター一体型か分離型か、LANポートの数と防水仕様まで設計が大きく異なります。以下は[Starlink公式仕様ページ](https://www.starlink.com/specifications)で確認したMiniとStandard 4 X（V4、Router 3付属）の数値比較です。 なお、ブラジルの住宅プラン注文画面で「Mini X」と表示された当サイトの購入実機では、本体ラベルにモデル「UTA-231」（Anatel認証 01537-25-13890）と記載されており、[Starlink公開のUTA-231規制適合文書](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)と同じ型番でした。Starlinkのヘルプセンターは[Mini Xキット](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941)を、Starlink MiniとRouter Miniのセットと説明しています。また[Mini Xの仕様書](https://starlink.com/public-files/specification_sheet_mini_x_ja-JP.pdf)もアンテナをMiniとして記載しており、重量1.10 kg、消費電力25〜40 Wは同じです。当サイトが確認したブラジルの注文画面ではRouter Miniは任意の追加品目として表示されていたため、お手元の画面で同梱品を確認してください。"
+        "見た目の大きさだけでなく、消費電力、Wi-Fi規格、ルーター一体型か分離型か、LANポートの数と防水仕様まで設計が大きく異なります。以下は[Starlink公式仕様ページ](https://www.starlink.com/specifications)で確認したMiniとStandard 4 X（V4、Router 3付属）の数値比較です。 なお、住宅プランの注文画面で「Mini X」と表示された当サイトの購入実機では、本体ラベルにモデル「UTA-231」（Anatel認証 01537-25-13890）と記載されており、[Starlink公開のUTA-231規制適合文書](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)と同じ型番でした。Starlinkのヘルプセンターは[Mini Xキット](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941)を、Starlink MiniとRouter Miniのセットと説明しています。また[Mini Xの仕様書](https://starlink.com/public-files/specification_sheet_mini_x_ja-JP.pdf)もアンテナをMiniとして記載しており、重量1.10 kg、消費電力25〜40 Wは同じです。当サイトが確認した注文画面ではRouter Miniは任意の追加品目として表示されていたため、お手元の画面で同梱品を確認してください。"
       ],
       "comparisonTable": {
         "caption": "Starlink公式仕様に基づくStarlink MiniとStarlink Standard 4 X（V4、Router 3セット）の比較。実測値ではなく公式スペック表の数値です。",
@@ -294,7 +294,7 @@
         "7,000円の紹介クレジットはMiniとStandardのどちらでも受け取れますか？ はい。starlink.comの専用紹介リンクから新規で住宅または旅行プランを申し込めば、使用するキットの種類に関わらず対象になります。2請求サイクルの継続・支払い後に請求クレジットとして反映されます。",
         "停電時にポータブル電源やUPSで動かすならどちらが有利ですか？ 消費電力が平均25〜40 WのStarlink Miniが圧倒的に有利です。Standard（75〜100 W）に比べて消費電力が大幅に少ないため、同じバッテリーでも長く稼働させやすいうえ、MiniはDC電源入力や100 W以上のUSB PD出力にも対応するため長時間運用に向いています。",
         "どちらのキットでも手持ちのWi-Fiルーターを有線で接続できますか？ はい。Miniはロック付Ethernet LANポートを1口備えており（Ethernetケーブルは別売、通常のRJ45ケーブルを挿すとIP67防水が失われます）、StandardのRouter 3は2口を備えます。どちらも有線接続向けにバイパスモードへ切り替え可能ですが、Miniでバイパスを解除するには工場出荷時リセットが必要です。また、公式メッシュはStarlink製機器（Router Mini、Router 3、第2世代ルーターで最大3ノードまで）のみ対応し、他社製メッシュとは非互換です。",
-        "Starlink MiniとStarlink Mini Xの違いは何ですか？Starlinkのヘルプセンターによると、Mini Xはキットの名前で、Starlink MiniとRouter Miniのセットです。アンテナは同じMiniで、Mini Xの仕様書にも同じデータが載っています。Starlink公式仕様ページでは小型アンテナは「Starlink Mini」と表記されていますが、ブラジル・ポルトガル・マレーシアなどの注文画面では「Mini X」（米国の100 Mbpsレンタル画面では「Starlink V5」）と表示されます。当サイトがブラジルで「Mini X」表示の住宅プランを注文して受け取った実機ラベルの型番は「UTA-231」（Anatel 01537-25-13890）で、Starlink公開の規制適合文書のUTA-231と同一コードでした。ブラジルの注文画面ではRouter Miniは任意の追加品目として表示されていたため、お手元の画面で同梱品を確認してください。"
+        "Starlink MiniとStarlink Mini Xの違いは何ですか？Starlinkのヘルプセンターによると、Mini Xはキットの名前で、Starlink MiniとRouter Miniのセットです。アンテナは同じMiniで、Mini Xの仕様書にも同じデータが載っています。Starlink公式仕様ページでは小型アンテナは「Starlink Mini」と表記されていますが、ポルトガル・マレーシアなどの注文画面では「Mini X」（米国の100 Mbpsレンタル画面では「Starlink V5」）と表示されます。当サイトが「Mini X」表示の住宅プランを注文して受け取った実機ラベルの型番は「UTA-231」（Anatel 01537-25-13890）で、Starlink公開の規制適合文書のUTA-231と同一コードでした。当サイトの注文画面ではRouter Miniは任意の追加品目として表示されていたため、お手元の画面で同梱品を確認してください。"
       ]
     }
   ],
