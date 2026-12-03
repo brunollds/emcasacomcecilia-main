@@ -217341,6 +217341,52 @@
       "verification_status": "verified"
     },
     {
+      "source_path": "public/images/reviews/simple-organic/simple-organic-ou-sallve-capa.webp",
+      "local_url": "/images/reviews/simple-organic/simple-organic-ou-sallve-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 198992,
+      "sha256": "7b717c45b8aa9299a56ba647a7b1c53e296f0f8b7f290efbf7566c5add0f2a36",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "simple-organic-ou-sallve-capa.webp",
+      "storage_filename": "simple-organic-ou-sallve-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/simple-organic-ou-sallve.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/simple-organic-ou-sallve.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/simple-organic/simple-organic-ou-sallve-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 394272,
+          "column": 15,
+          "literal": "/images/reviews/simple-organic/simple-organic-ou-sallve-capa.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/7b717c45b8aa9299a56ba647a7b1c53e296f0f8b7f290efbf7566c5add0f2a36/simple-organic-ou-sallve-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/7b717c45b8aa9299a56ba647a7b1c53e296f0f8b7f290efbf7566c5add0f2a36/simple-organic-ou-sallve-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-03T15:43:32.164Z",
+      "verification_etag_or_digest": "7b717c45b8aa9299a56ba647a7b1c53e296f0f8b7f290efbf7566c5add0f2a36",
+      "verification_status": "verified"
+    },
+    {
       "source_path": "public/images/reviews/simple-organic/simple-organic-para-acne-adesivos-bye-bye-acne.webp",
       "local_url": "/images/reviews/simple-organic/simple-organic-para-acne-adesivos-bye-bye-acne.webp",
       "media_kind": "image",
@@ -218678,6 +218724,144 @@
       "uploaded_at": null,
       "verified_at": "2026-11-21T02:55:49.313Z",
       "verification_etag_or_digest": "576d1deabdf5d44bb145464980721bd73912167fd1cd071dc16525964a793c45",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/simple-organic/solucao-pdrn-simple-organic-capa.webp",
+      "local_url": "/images/reviews/simple-organic/solucao-pdrn-simple-organic-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 80860,
+      "sha256": "b1edd32992c353b402cbb8d170d72a67b7a797796de925f45b0e46f8eb9421c5",
+      "width": 1600,
+      "height": 900,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "solucao-pdrn-simple-organic-capa.webp",
+      "storage_filename": "solucao-pdrn-simple-organic-capa.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/solucao-pdrn-simple-organic.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/solucao-pdrn-simple-organic.json",
+          "line": 23,
+          "column": 13,
+          "literal": "/images/reviews/simple-organic/solucao-pdrn-simple-organic-capa.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 394710,
+          "column": 15,
+          "literal": "/images/reviews/simple-organic/solucao-pdrn-simple-organic-capa.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/b1edd32992c353b402cbb8d170d72a67b7a797796de925f45b0e46f8eb9421c5/solucao-pdrn-simple-organic-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/b1edd32992c353b402cbb8d170d72a67b7a797796de925f45b0e46f8eb9421c5/solucao-pdrn-simple-organic-capa.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-03T15:43:32.164Z",
+      "verification_etag_or_digest": "b1edd32992c353b402cbb8d170d72a67b7a797796de925f45b0e46f8eb9421c5",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/simple-organic/solucao-pdrn-simple-organic-frasco.webp",
+      "local_url": "/images/reviews/simple-organic/solucao-pdrn-simple-organic-frasco.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 29168,
+      "sha256": "be422659c5e5e85093ac40914c3afd53e78d6b6e5f933e60f4f2f987efa08d2e",
+      "width": 1000,
+      "height": 1000,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "solucao-pdrn-simple-organic-frasco.webp",
+      "storage_filename": "solucao-pdrn-simple-organic-frasco.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/solucao-pdrn-simple-organic.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/solucao-pdrn-simple-organic.json",
+          "line": 85,
+          "column": 19,
+          "literal": "/images/reviews/simple-organic/solucao-pdrn-simple-organic-frasco.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 394772,
+          "column": 21,
+          "literal": "/images/reviews/simple-organic/solucao-pdrn-simple-organic-frasco.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/be422659c5e5e85093ac40914c3afd53e78d6b6e5f933e60f4f2f987efa08d2e/solucao-pdrn-simple-organic-frasco.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/be422659c5e5e85093ac40914c3afd53e78d6b6e5f933e60f4f2f987efa08d2e/solucao-pdrn-simple-organic-frasco.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-03T15:43:32.164Z",
+      "verification_etag_or_digest": "be422659c5e5e85093ac40914c3afd53e78d6b6e5f933e60f4f2f987efa08d2e",
+      "verification_status": "verified"
+    },
+    {
+      "source_path": "public/images/reviews/simple-organic/solucao-pdrn-simple-organic-kit-gaba.webp",
+      "local_url": "/images/reviews/simple-organic/solucao-pdrn-simple-organic-kit-gaba.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "mime_extension_match": true,
+      "bytes": 52768,
+      "sha256": "a1017e0c41520262a92596f564d154dc3bb0a8a620def475d78decbed26b1478",
+      "width": 1200,
+      "height": 1200,
+      "duration_seconds": null,
+      "codec": null,
+      "metadata_tool": "sharp",
+      "metadata_pending": [],
+      "original_filename": "solucao-pdrn-simple-organic-kit-gaba.webp",
+      "storage_filename": "solucao-pdrn-simple-organic-kit-gaba.webp",
+      "status": "candidate",
+      "reference_status": "referenced",
+      "draft_owners": [],
+      "owners": [
+        "content/reviews/solucao-pdrn-simple-organic.json",
+        "src/lib/generated/content-index.ts"
+      ],
+      "references": [
+        {
+          "file": "content/reviews/solucao-pdrn-simple-organic.json",
+          "line": 192,
+          "column": 19,
+          "literal": "/images/reviews/simple-organic/solucao-pdrn-simple-organic-kit-gaba.webp",
+          "authority": "source"
+        },
+        {
+          "file": "src/lib/generated/content-index.ts",
+          "line": 394879,
+          "column": 21,
+          "literal": "/images/reviews/simple-organic/solucao-pdrn-simple-organic-kit-gaba.webp",
+          "authority": "generated"
+        }
+      ],
+      "remote_key": "v1/image/a1017e0c41520262a92596f564d154dc3bb0a8a620def475d78decbed26b1478/solucao-pdrn-simple-organic-kit-gaba.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/a1017e0c41520262a92596f564d154dc3bb0a8a620def475d78decbed26b1478/solucao-pdrn-simple-organic-kit-gaba.webp",
+      "uploaded_at": null,
+      "verified_at": "2026-12-03T15:43:32.164Z",
+      "verification_etag_or_digest": "a1017e0c41520262a92596f564d154dc3bb0a8a620def475d78decbed26b1478",
       "verification_status": "verified"
     },
     {
