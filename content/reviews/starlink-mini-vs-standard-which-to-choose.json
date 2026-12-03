@@ -23,10 +23,10 @@
     }
   ],
   "description": "Compare Starlink Mini (V5 + Router Mini) and Standard (V4 + Router 3): built-in vs external router, Wi-Fi coverage, power draw, US/UK order kits and referral credit.",
-  "metaDescription": "Starlink Mini vs Standard V4: compare Wi-Fi 5 vs Wi-Fi 6 range, 25-40 W vs 75-100 W backup power draw, US/UK $0 rental kits and referral credit.",
+  "metaDescription": "Starlink Mini vs Standard 4 X (V4): compare Wi-Fi 5 vs Wi-Fi 6 range, 25-40 W vs 75-100 W backup power draw, US/UK $0 rental kits and referral credit.",
   "publishedAt": "November 24, 2026",
   "publishedAtISO": "2026-11-24",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-02",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -99,13 +99,13 @@
       }
     },
     {
-      "heading": "Official technical specs: Mini vs Standard V4 + Router 3",
+      "heading": "Official technical specs: Mini vs Standard 4 X (V4) + Router 3",
       "paragraphs": [
         "The store states: the biggest hardware difference is whether the primary router lives inside the outdoor dish or sits separately inside your home, alongside power draw and dish footprint.",
-        "Starlink Mini puts an integrated Wi-Fi 5 router inside the compact dish and runs on just 25 to 40 W on average. Starlink Standard (V4) connects its larger dish to an indoor Router 3 via a 15 m cable, bringing tri-band Wi-Fi 6 coverage and higher wattage. Where orders also include or offer the compact Router Mini (83.6 × 138 × 27 mm, 112 g, indoor only), that unit adds dual-band Wi-Fi 6 (802.11ax 2×2 MU-MIMO) for up to 204 m², up to 235 devices, and two 1 Gbps Ethernet RJ-45 ports. On our own residential order in Brazil—where checkout displays Mini X—the physical dish label identifies model UTA-231 (Anatel 01537-25-13890), the same model code listed in [Starlink's public UTA-231 regulatory declaration](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf); because Starlink publishes no separate spec sheet distinguishing Mini from Mini X, we report strictly what the order screen and hardware label show."
+        "Starlink Mini puts an integrated Wi-Fi 5 router inside the compact dish and runs on just 25 to 40 W on average. Starlink Standard (Standard 4 X, which Starlink also calls V4) connects its larger dish to an indoor Router 3 via a 15 m cable, bringing tri-band Wi-Fi 6 coverage and higher wattage. Where orders also include or offer the compact Router Mini (83.6 × 138 × 27 mm, 112 g, indoor only), that unit adds dual-band Wi-Fi 6 (802.11ax 2×2 MU-MIMO) for up to 204 m², up to 235 devices, and two 1 Gbps Ethernet RJ-45 ports. On our own residential order in Brazil—where checkout displays Mini X—the physical dish label identifies model UTA-231 (Anatel 01537-25-13890), the same model code listed in [Starlink's public UTA-231 regulatory declaration](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf). Starlink's help center defines the [Mini X kit](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941) as a Starlink Mini with a Router Mini, and the Mini X specifications sheet describes the dish as the Mini, with the same 1.10 kg and 25 to 40 W average draw. On the order screen we checked in Brazil, the Router Mini appeared as an optional item, so check yours to see what comes in the box."
       ],
       "comparisonTable": {
-        "caption": "Official public hardware specifications published by Starlink for Mini, Router Mini and Standard V4 with Router 3.",
+        "caption": "Official public hardware specifications published by Starlink for Mini, Router Mini and Standard 4 X (V4) with Router 3.",
         "headers": [
           "Specification",
           "Starlink Mini",
@@ -275,7 +275,7 @@
       "checklist": {
         "title": "5 checks before choosing your kit",
         "items": [
-          "I checked on starlink.com which kit comes with each speed tier at my address (V5/Mini + Router Mini vs V4/Standard 4) and whether pro installation is free.",
+          "I checked on starlink.com which kit comes with each speed tier at my address (V5/Mini + Router Mini vs V4/Standard 4 X) and whether pro installation is free.",
           "I checked Wi-Fi layout: over 112 m² or thick walls need the Router Mini included in US/UK 100 Mbps orders, Standard's Router 3 (up to 297 m²), or Starlink mesh.",
           "For UPS or portable battery backup, I compared the Mini's 25 to 40 W average draw against Standard's 75 to 100 W.",
           "For wired Dual-WAN or Ethernet runs, I noted that Mini has 1 locking port (cable not included, standard RJ45 loses IP67) while Router 3 has 2 ports indoors.",
@@ -299,7 +299,7 @@
         "Which kit uses less power on a UPS or backup battery? Starlink Mini averages 25 to 40 W (and supports 100 W 20 V/5 A USB-C PD with the official cable), whereas Standard averages 75 to 100 W. With lower draw, the Mini consumes less power and tends to last longer on the same battery.",
         "Can I connect an Ethernet cable and use Bypass mode on both? Yes. Mini has 1 locking Ethernet LAN port (Ethernet cable sold separately; a regular RJ45 cable voids IP67) and Router 3 has 2 locking LAN ports. Both support Bypass mode to pass the connection over Ethernet to your own router or mesh (exiting Bypass on Mini requires a factory reset) and official Starlink mesh (compatible with Router Mini, Router 3, and Gen 2 routers up to 3 nodes; incompatible with third-party mesh).",
         "Does the referral credit work on both Starlink Mini and Standard? Yes. Ordering either kit directly on starlink.com via the referral link applies the US$ 100 (US) or £40 (UK) bill credit after two paid monthly cycles.",
-        "What is the difference between Starlink Mini and Starlink Mini X? Starlink's official specifications page lists the compact dish as Starlink Mini, while residential order screens in markets such as Brazil, Portugal, and Malaysia display the name Mini X (and US 100 Mbps rental checkouts list Starlink V5). On the residential unit delivered in our Brazilian order—shown as Mini X at checkout—the physical label identifies model UTA-231 (Anatel 01537-25-13890), matching the UTA-231 model code in Starlink's public regulatory filings. Because Starlink does not publish a separate spec sheet contrasting Mini and Mini X, we report strictly what the checkout screen and hardware label show without assuming every market or batch is identical."
+        "What is the difference between Starlink Mini and Starlink Mini X? According to Starlink's help center, Mini X is the name of the kit: a Starlink Mini with a Router Mini. The dish is the same Mini, and the Mini X specifications sheet repeats its data. Starlink's official specifications page lists the compact dish as Starlink Mini, while residential order screens in markets such as Brazil, Portugal, and Malaysia display the name Mini X (and US 100 Mbps rental checkouts list Starlink V5). On the residential unit delivered in our Brazilian order—shown as Mini X at checkout—the physical label identifies model UTA-231 (Anatel 01537-25-13890), matching the UTA-231 model code in Starlink's public regulatory filings. On the order screen we checked in Brazil, the Router Mini appeared as an optional item, so check yours to see what comes in the box."
       ]
     }
   ],
