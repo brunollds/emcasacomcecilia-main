@@ -394269,8 +394269,8 @@ const reviewsChunk3: unknown[] = [
     "publishedAtISO": "2026-12-03",
     "draft": false,
     "isNew": true,
-    "image": "/images/reviews/simple-organic/alternativas-a-creamy-ultra-serum-niacinamida.webp",
-    "imageAlt": "Frasco do Ultra Sérum Niacinamida da Simple Organic, em foto oficial da marca.",
+    "image": "/images/reviews/simple-organic/simple-organic-ou-sallve-capa.webp",
+    "imageAlt": "Mulher sorrindo com um frasco do Ultra Sérum Niacinamida da Simple Organic perto do rosto e o conta-gotas na bochecha, em foto oficial da marca, com o cupom S-EMCASACOMCECILIA no painel verde.",
     "imageFit": "contain",
     "imageAspect": "landscape",
     "pros": [],
@@ -394707,8 +394707,8 @@ const reviewsChunk3: unknown[] = [
     "publishedAtISO": "2026-12-03",
     "draft": false,
     "isNew": true,
-    "image": "/images/reviews/simple-organic/simple-organic-e-boa-solucao-pdrn.webp",
-    "imageAlt": "Frasco da Solução Exossomos + PDRN + Peptídeos da Simple Organic, em foto oficial da marca.",
+    "image": "/images/reviews/simple-organic/solucao-pdrn-simple-organic-capa.webp",
+    "imageAlt": "Três frascos da Solução PDRN da Simple Organic, de tamanhos diferentes, sobre fundo rosa, em foto oficial da marca, com o cupom S-EMCASACOMCECILIA no painel verde.",
     "imageFit": "contain",
     "imageAspect": "landscape",
     "pros": [],
@@ -394769,8 +394769,8 @@ const reviewsChunk3: unknown[] = [
         ],
         "images": [
           {
-            "src": "/images/reviews/simple-organic/simple-organic-e-boa-solucao-pdrn.webp",
-            "alt": "Frasco da Solução Exossomos + PDRN + Peptídeos da Simple Organic, em foto oficial da marca",
+            "src": "/images/reviews/simple-organic/solucao-pdrn-simple-organic-frasco.webp",
+            "alt": "Frasco da Solução PDRN da Simple Organic, com o rótulo rosa de PDRN, exossomos e peptídeos, em foto oficial da marca",
             "caption": "Solução Exossomos + PDRN + Peptídeos, 30 mL. Imagem: Simple Organic.",
             "objectFit": "contain",
             "aspectRatio": 1,
@@ -394873,6 +394873,16 @@ const reviewsChunk3: unknown[] = [
         "postParagraphs": [
           "A política de cupons da loja diz que o cupom não vale em kits, mas o código entrou no carrinho com o kit. Confira no resumo do pedido se o desconto está lá; se faltar, aplique o código no campo de cupom do checkout, como mostra o [cupom Simple Organic](/cupons/simple-organic). A solução fica fora da promoção leve 2, pague 1 da linha POP.",
           "O frete grátis da Simple Organic começa em R$ 149, contados depois do código, e o frasco sozinho já passa desse valor."
+        ],
+        "images": [
+          {
+            "src": "/images/reviews/simple-organic/solucao-pdrn-simple-organic-kit-gaba.webp",
+            "alt": "Frascos da Solução PDRN e da Solução Gaba da Simple Organic lado a lado, em foto oficial do kit",
+            "caption": "O kit leva a Solução PDRN e a Solução Gaba. Imagem: Simple Organic.",
+            "objectFit": "contain",
+            "aspectRatio": 1,
+            "href": "https://simpleorganic.com.br/products/kit-glp-1-firmeza-regeneracao"
+          }
         ]
       },
       {
