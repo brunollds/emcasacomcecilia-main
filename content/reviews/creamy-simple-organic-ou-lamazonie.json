@@ -18,7 +18,8 @@
   "metaDescription": "Séruns de vitamina C, niacinamida e retinol da Creamy, Simple Organic e L’Amazonie: ativo, fragrância e preço por frasco, com os códigos de 5%.",
   "publishedAt": "27 de novembro de 2026",
   "publishedAtISO": "2026-11-27",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-03",
+  "bodyDatesReason": "campanha",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/skincare/creamy-simple-organic-ou-lamazonie-hero.webp",
@@ -267,14 +268,14 @@
     {
       "heading": "Quanto custa cada frasco",
       "paragraphs": [
-        "Por frasco, a Simple Organic é a entrada mais barata, a Creamy fica no meio e a L’Amazonie custa mais, com cinco ativos num sérum. A tabela usa o preço cheio de cada loja e põe ao lado o preço do dia. Os 5% dos códigos foram calculados sobre a tabela, sem frete e sem o desconto do Pix. Enquanto a campanha durar, o código entra sobre o preço do dia, que na Simple Organic fica abaixo da coluna “Tabela com o código”. Na L’Amazonie, o preço do dia é o de catálogo, R$ 289, e com o CECILIA fica em R$ 274,55. Onde a página não informa o volume, não há conta por ml: compare pelo preço do frasco."
+        "Por frasco, a Simple Organic é a entrada mais barata, a Creamy fica no meio e a L’Amazonie custa mais, reunindo cinco ativos num único sérum. Na leitura de 2 de dezembro de 2026, a Simple Organic voltou aos preços regulares nos avulsos (R$ 69 nos Ultra Séruns e R$ 99 nas Soluções), mas colocou os três Ultra Séruns na ação [Linha POP: leve 2, pague 1](https://simpleorganic.com.br/collections/linha-pop) até 3 de janeiro de 2027 (no teste com dois séruns e o S-EMCASACOMCECILIA, os dois saíram por R$ 65,55, ou R$ 32,78 cada). Na L’Amazonie, o preço de catálogo é R$ 289 e cai a R$ 274,55 com o CECILIA. Onde a página não informa o volume, compare pelo preço do frasco."
       ],
       "comparisonTable": {
-        "caption": "Preços dos sites em 26 de novembro de 2026. Por ml ou por g, na tabela e com o código. A Creamy entra pelo preço da página. O traço marca o dado que a página não informa.",
+        "caption": "Preços regulares e valores com os códigos de 5%. Creamy e L’Amazonie conferidas em 26/11 e Simple Organic atualizada em 02/12/2026.",
         "headers": [
           "Sérum e medida",
           "Tabela",
-          "Preço do dia",
+          "Preço avulso no site",
           "Tabela com o código",
           "Por ml ou g"
         ],
@@ -291,7 +292,7 @@
             "R$ 129,99",
             "R$ 90,99",
             "Sem código",
-            "—"
+            "Não informado"
           ],
           [
             "Niacinamide B, Creamy, 30 ml",
@@ -308,37 +309,37 @@
             "R$ 4,00 por g"
           ],
           [
-            "Ultra Sérum Vitamina C, Simple Organic",
+            "Ultra Sérum Vitamina C, Simple Organic (Linha POP)",
             "R$ 69,00",
-            "R$ 41,40",
+            "R$ 69,00",
             "R$ 65,55",
             "Volume não informado"
           ],
           [
-            "Ultra Sérum Niacinamida, Simple Organic, 30 ml",
+            "Ultra Sérum Niacinamida, Simple Organic, 30 ml (Linha POP)",
             "R$ 69,00",
-            "R$ 41,40",
+            "R$ 69,00",
             "R$ 65,55",
             "R$ 2,30; com o código, R$ 2,19"
           ],
           [
-            "Ultra Sérum Retinol, Simple Organic, 30 ml",
+            "Ultra Sérum Retinol, Simple Organic, 30 ml (Linha POP)",
             "R$ 69,00",
-            "R$ 41,40",
+            "R$ 69,00",
             "R$ 65,55",
             "R$ 2,30; com o código, R$ 2,19"
           ],
           [
             "Solução Vitamina C, Simple Organic, 30 ml",
             "R$ 99,00",
-            "R$ 59,40",
+            "R$ 99,00",
             "R$ 94,05",
             "R$ 3,30; com o código, R$ 3,14"
           ],
           [
             "Solução Retinol-Like, Simple Organic, 30 ml",
             "R$ 99,00",
-            "R$ 59,40",
+            "R$ 99,00",
             "R$ 94,05",
             "R$ 3,30; com o código, R$ 3,14"
           ],
@@ -420,7 +421,7 @@
         "Qual das três marcas tem sérum sem fragrância? Nos quatro produtos da Creamy que entram aqui, a composição publicada não traz Parfum. A L’Amazonie diz que o Vitamina C20 é sem fragrância, mas a página não publica o INCI. A Simple Organic lista Parfum nos Ultra Séruns Niacinamida e Retinol.",
         "O Retinol 0,3% da Simple Organic e o da Creamy têm a mesma concentração? As duas declaram retinol a 0,3%, mas um é sérum só noturno e o outro é creme com outros ativos; a comparação está no capítulo do retinol.",
         "Gestante pode usar retinol ou bakuchiol? A Simple Organic pede que gestantes e lactantes consultem o médico antes de usar os produtos, e a L’Amazonie manda consultar o dermatologista antes de usar o sérum de vitamina C. Na gestação e na amamentação, a decisão é do médico que acompanha você.",
-        "Como aplicar os códigos da Simple Organic e da L’Amazonie? O S-EMCASACOMCECILIA já entra aplicado pelo botão desta página; se não aparecer, digite no campo “Desconto” do carrinho. O CECILIA é digitado em “Tem um cupom?”, no checkout próprio da L’Amazonie, que abre em “Finalizar compra”."
+        "Como aplicar os códigos da Simple Organic e da L’Amazonie? Na Simple Organic, confira se o S-EMCASACOMCECILIA já aparece no resumo do pedido; se faltar, digite o código no campo de cupom do checkout. O CECILIA é digitado em “Tem um cupom?”, no checkout próprio da L’Amazonie, que abre em “Finalizar compra”."
       ]
     }
   ]

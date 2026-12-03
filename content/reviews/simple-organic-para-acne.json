@@ -18,6 +18,8 @@
   "metaDescription": "O S-EMCASACOMCECILIA dá 5% OFF na Simple Organic. Produtos para pele oleosa e espinhas, o que cada página declara e quando procurar dermatologista.",
   "publishedAt": "21 de novembro de 2026",
   "publishedAtISO": "2026-11-21",
+  "updatedAt": "2026-12-03",
+  "bodyDatesReason": "campanha",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/simple-organic/simple-organic-para-acne-capa-v2.webp",
@@ -40,7 +42,7 @@
   },
   "cta": {
     "label": "Ir para a Simple Organic com o cupom",
-    "text": "Entre pelo link da parceria: a loja abre com o S-EMCASACOMCECILIA, de 5% OFF na loja online, já aplicado. Confira a linha do desconto no carrinho antes de pagar.",
+    "text": "Entre pelo botão da parceria para abrir a loja com o S-EMCASACOMCECILIA (5% OFF). Confira se o desconto aparece no resumo do pedido; se faltar, aplique o código no campo de cupom do checkout.",
     "url": "https://simpleorganic.com.br//discount/S-EMCASACOMCECILIA",
     "sponsored": true
   },
@@ -118,10 +120,7 @@
             "Diariamente, depois da limpeza"
           ]
         ]
-      },
-      "postParagraphs": [
-        "A Máscara de Argila Control também é da linha, mas está esgotada e fica fora da conta."
-      ]
+      }
     },
     {
       "heading": "Ativos que aparecem em mais de um produto",
@@ -171,7 +170,7 @@
       "heading": "Super Balm Antiacne: o que a página diz",
       "paragraphs": [
         "O Super Balm é um bastão com melaleuca, copaíba e niacinamida. A ficha da Simple Organic separa as instruções por campo. A quantidade é para aplicação localizada, e a frequência indicada é de manhã e à noite.",
-        "A página cita o ativo sem dar a concentração, então a niacinamida dele não se compara à do [Ultra Sérum Niacinamida](https://simpleorganic.com.br/products/ultra-serum-niacinamida), que declara 10%. O balm custa R$ 47,40 na campanha, como mostra a tabela de preços mais abaixo. Em acne inflamada ou persistente, ele não substitui a consulta com o dermatologista."
+        "A página cita o ativo sem dar a concentração, então a niacinamida dele não se compara à do [Ultra Sérum Niacinamida](https://simpleorganic.com.br/products/ultra-serum-niacinamida), que declara 10%. O balm tem preço regular de R$ 79,00 na vitrine, como mostra a tabela de preços mais abaixo. Em acne inflamada ou persistente, ele não substitui a consulta com o dermatologista."
       ],
       "images": [
         {
@@ -187,8 +186,8 @@
     {
       "heading": "Kits de acne: o que vem em cada um",
       "paragraphs": [
-        "Três kits cruzam com esta linha. O [Duo Tchau Acne](https://simpleorganic.com.br/products/kit-tchau-acne) traz o [Gel de Limpeza Profunda](https://simpleorganic.com.br/products/gel-de-limpeza-profunda) de 350 g e o [Ultra Sérum Ácido Salicílico](https://simpleorganic.com.br/products/ultra-serum-acido-salicilico) de 30 mL, e a página diz: gel de manhã e à noite, salicílico exclusivamente à noite. O [Acne, poros e cravos](https://simpleorganic.com.br/products/acne-poros-e-cravos) soma o [Hidratante Facial Antioleosidade](https://simpleorganic.com.br/products/hidratante-facial-antioleosidade) de 40 g: a ordem da página é o gel na pele úmida, depois o salicílico conforme as orientações dele e depois o hidratante, com protetor solar durante o dia.",
-        "O terceiro, [Acne e Oleosidade sob controle](https://simpleorganic.com.br/products/niacinamida-retinol), traz a Solução Niacinamida e a [Solução Retinol-Like](https://simpleorganic.com.br/products/solucao-retinol-like). A loja diz que o [Ultra Sérum Niacinamida](https://simpleorganic.com.br/products/ultra-serum-niacinamida) é a mesma fórmula da Solução Niacinamida, em embalagem nova. O Retinol-Like tem o bakuchiol como ativo, e a diferença para o retinol está no guia [Retinol-Like ou retinol na Simple Organic](/reviews/simple-organic-retinol-like-ou-retinol). Para escolher entre kit e avulsos em geral, veja o guia de [kit de skincare](/reviews/kit-skincare-presente-simple-organic)."
+        "Dois kits ativos da marca cruzam diretamente com esta linha. O [Duo Tchau Acne](https://simpleorganic.com.br/products/kit-tchau-acne) traz o [Gel de Limpeza Profunda](https://simpleorganic.com.br/products/gel-de-limpeza-profunda) de 350 g e o [Ultra Sérum Ácido Salicílico](https://simpleorganic.com.br/products/ultra-serum-acido-salicilico) de 30 mL, com indicação do gel de manhã e à noite e do salicílico exclusivamente à noite.",
+        "Já o [Acne, poros e cravos](https://simpleorganic.com.br/products/acne-poros-e-cravos) acrescenta o [Hidratante Facial Antioleosidade](https://simpleorganic.com.br/products/hidratante-facial-antioleosidade) de 40 g ao gel e ao sérum, finalizando com protetor solar durante o dia. Quem busca combinar niacinamida com bakuchiol avulso pode consultar [Retinol-Like ou retinol na Simple Organic](/reviews/simple-organic-retinol-like-ou-retinol), e a comparação geral entre conjuntos e avulsos está no guia de [kits de skincare](/reviews/kit-skincare-presente-simple-organic)."
       ],
       "images": [
         {
@@ -204,59 +203,54 @@
     {
       "heading": "Quanto custa, com o código",
       "paragraphs": [
-        "Os preços da tabela são de campanha, da Clean Friday. Conta nossa, com 5% sobre o preço do dia de cada linha: o resultado é a coluna do código, e a linha do desconto no carrinho é a que confirma. Somando os avulsos pelo preço do dia, o [Duo Tchau Acne](https://simpleorganic.com.br/products/kit-tchau-acne) custa o mesmo que o gel e o sérum separados, e o kit [Acne, poros e cravos](https://simpleorganic.com.br/products/acne-poros-e-cravos) sai R$ 6,90 mais barato que os três avulsos.",
-        "A política da loja diz que o cupom não soma com promoção, mas nos testes que fizemos em outras compras o cupom entrou em item em promoção. O que vale é o resumo do pedido: o [guia do cupom](/reviews/cupom-simple-organic-como-usar) mostra como conferir. Para comprar com o [cupom Simple Organic](/cupons/simple-organic), pelo link da parceria ou colando o código no carrinho, o frete é grátis a partir de R$ 99 em produtos, contados depois do desconto."
+        "Na leitura de 2 de dezembro de 2026, os avulsos voltaram aos preços regulares, enquanto os dois kits mantiveram desconto sobre a soma separada. Além disso, até 3 de janeiro de 2027, o Gel Profunda, o Hidratante Antioleosidade e os dois Ultra Séruns participam da ação [Linha POP: leve 2, pague 1](https://simpleorganic.com.br/collections/linha-pop), que zera o item de menor valor a cada dupla.",
+        "Nos nossos testes de checkout, o [cupom Simple Organic](/cupons/simple-organic) S-EMCASACOMCECILIA (5% OFF) acumulou tanto com kit promocional quanto com o item pago da linha POP; confira se o desconto aparece no resumo do pedido e veja os detalhes no [guia do cupom](/reviews/cupom-simple-organic-como-usar). O frete grátis começa em R$ 149,00 contados depois do desconto."
       ],
       "comparisonTable": {
-        "caption": "Preço do dia em 22/11, de campanha, e o mesmo preço menos 5% do código.",
+        "caption": "Preços conferidos em 02/12/2026 e simulação com os 5% do S-EMCASACOMCECILIA antes do frete.",
         "headers": [
           "Produto",
-          "Preço do dia",
-          "Simulação com 5%"
+          "Preço no site",
+          "Com 5% (simulação)"
         ],
         "rows": [
           [
             "[Adesivos Bye Bye Acne](https://simpleorganic.com.br/products/adesivos-secativos-para-espinhas)",
-            "R$ 23,40",
-            "R$ 22,23"
+            "R$ 39,00",
+            "R$ 37,05"
           ],
           [
-            "[Hidratante Antioleosidade](https://simpleorganic.com.br/products/hidratante-facial-antioleosidade)",
-            "R$ 27,00",
-            "R$ 25,65"
+            "[Hidratante Antioleosidade](https://simpleorganic.com.br/products/hidratante-facial-antioleosidade) (Linha POP)",
+            "R$ 54,00",
+            "R$ 51,30"
           ],
           [
-            "[Gel de Limpeza Profunda](https://simpleorganic.com.br/products/gel-de-limpeza-profunda)",
-            "R$ 29,50",
-            "R$ 28,03"
+            "[Gel de Limpeza Profunda](https://simpleorganic.com.br/products/gel-de-limpeza-profunda) (Linha POP)",
+            "R$ 59,00",
+            "R$ 56,05"
           ],
           [
-            "[Ultra Sérum Ácido Salicílico](https://simpleorganic.com.br/products/ultra-serum-acido-salicilico)",
-            "R$ 41,40",
-            "R$ 39,33"
+            "[Ultra Sérum Ácido Salicílico](https://simpleorganic.com.br/products/ultra-serum-acido-salicilico) (Linha POP)",
+            "R$ 69,00",
+            "R$ 65,55"
           ],
           [
-            "[Ultra Sérum Niacinamida](https://simpleorganic.com.br/products/ultra-serum-niacinamida)",
-            "R$ 41,40",
-            "R$ 39,33"
+            "[Ultra Sérum Niacinamida](https://simpleorganic.com.br/products/ultra-serum-niacinamida) (Linha POP)",
+            "R$ 69,00",
+            "R$ 65,55 (testado)"
           ],
           [
             "[Super Balm Antiacne](https://simpleorganic.com.br/products/super-balm-antiacne)",
-            "R$ 47,40",
-            "R$ 45,03"
+            "R$ 79,00",
+            "R$ 75,05"
           ],
           [
-            "[Duo Tchau Acne](https://simpleorganic.com.br/products/kit-tchau-acne)",
-            "R$ 70,90",
-            "R$ 67,36"
+            "[Duo Tchau Acne](https://simpleorganic.com.br/products/kit-tchau-acne) (de R$ 128,00)",
+            "R$ 69,00",
+            "R$ 65,55"
           ],
           [
-            "[Acne, poros e cravos](https://simpleorganic.com.br/products/acne-poros-e-cravos)",
-            "R$ 91,00",
-            "R$ 86,45"
-          ],
-          [
-            "[Acne e Oleosidade sob controle](https://simpleorganic.com.br/products/niacinamida-retinol)",
+            "[Acne, poros e cravos](https://simpleorganic.com.br/products/acne-poros-e-cravos) (de R$ 182,00)",
             "R$ 128,00",
             "R$ 121,60"
           ]

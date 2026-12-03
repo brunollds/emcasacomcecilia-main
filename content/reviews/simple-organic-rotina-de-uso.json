@@ -18,6 +18,8 @@
   "metaDescription": "Com o S-EMCASACOMCECILIA, 5% OFF na Simple Organic. Ordem de uso e o que cada produto declara de manhã e à noite, com a fonte de cada linha.",
   "publishedAt": "21 de novembro de 2026",
   "publishedAtISO": "2026-11-21",
+  "updatedAt": "2026-12-03",
+  "bodyDatesReason": "campanha",
   "draft": false,
   "isNew": true,
   "image": "/images/reviews/simple-organic/simple-organic-rotina-de-uso-capa-v2.webp",
@@ -38,7 +40,7 @@
   },
   "cta": {
     "label": "Ir para a Simple Organic com o cupom",
-    "text": "Entre pelo link da parceria: a loja abre com o S-EMCASACOMCECILIA, de 5% OFF na loja online, já aplicado. Confira a linha do desconto no carrinho antes de pagar.",
+    "text": "Entre pelo botão da parceria para abrir a loja com o S-EMCASACOMCECILIA (5% OFF). Confira se o desconto aparece no resumo do pedido; se faltar, aplique o código no campo de cupom do checkout.",
     "url": "https://simpleorganic.com.br//discount/S-EMCASACOMCECILIA",
     "sponsored": true
   },
@@ -192,9 +194,9 @@
           ],
           [
             "[Solução Exossomos + PDRN + Peptídeos](https://simpleorganic.com.br/products/solucao-pdrn)",
-            "A ficha cita manhã",
-            "A ficha cita noite",
-            "Nos kits, a sequência varia. Confira a página da combinação."
+            "Sim",
+            "Sim",
+            "Ficha (30 mL): uso diário após a limpeza (3 gotas), na etapa 2 Soluções, antes dos séruns e hidratantes"
           ]
         ]
       }
@@ -310,19 +312,14 @@
             "Manhã e noite"
           ],
           [
-            "[Rotina Pele Madura](https://simpleorganic.com.br/products/rotina-pele-madura)",
-            "Gel Suave, Ultra Sérum Retinol, Balm Antiolheiras",
-            "Retinol só à noite"
+            "[Flacidez e rugas](https://simpleorganic.com.br/products/flacidez-rugas)",
+            "Gel Profunda, Ultra Sérum Retinol, Hidratante Calmante",
+            "Retinol só à noite; protetor de manhã"
           ],
           [
-            "[Rotina Anti-idade](https://simpleorganic.com.br/products/rotina-anti-idade)",
-            "Solução PDRN, Ultra Sérum Retinol, Balm Antiolheiras",
-            "Retinol só à noite"
-          ],
-          [
-            "[Rotina Noturna de Regeneração](https://simpleorganic.com.br/products/ritual-noturno-de-regeneracao)",
-            "Gel Suave, Solução PDRN, Ultra Sérum Retinol",
-            "Noite; protetor de manhã"
+            "[Kit GLP-1 Firmeza e Regeneração](https://simpleorganic.com.br/products/kit-glp-1-firmeza-regeneracao)",
+            "Solução PDRN e Solução Gaba (30 mL cada)",
+            "Manhã e noite, após a limpeza"
           ],
           [
             "[Rotina pele sensível](https://simpleorganic.com.br/products/rotina-pele-sensivel)",
@@ -332,7 +329,7 @@
         ]
       },
       "postParagraphs": [
-        "Na Rotina Noturna, a página manda aguardar a absorção completa do PDRN antes do retinol. Para escolher entre os kits como presente, o caminho é [kit de skincare Simple Organic: o que vale](/reviews/kit-skincare-presente-simple-organic)."
+        "Quando o PDRN entra na mesma rotina noturna que o retinol, a orientação publicada pela marca é aplicar a solução primeiro e aguardar a absorção completa antes do retinol. Para escolher entre os conjuntos ativos, veja [kit de skincare Simple Organic: como escolher](/reviews/kit-skincare-presente-simple-organic)."
       ],
       "images": [
         {
@@ -359,7 +356,7 @@
       ],
       "bullets": [
         "**Balm Antiolheiras.** A ficha do avulso coloca o balm depois de hidratantes e óleos. No kit de pele sensível, ele vem antes do hidratante.",
-        "**PDRN.** O modo de uso da [Rotina Anti-idade](https://simpleorganic.com.br/products/rotina-anti-idade) cita a manhã. A Rotina Noturna coloca o mesmo sérum à noite, antes do retinol. A ficha geral menciona manhã e noite.",
+        "**PDRN.** A ficha da [Solução Exossomos + PDRN + Peptídeos](https://simpleorganic.com.br/products/solucao-pdrn) indica uso diurno e noturno na etapa 2 (Soluções), antes dos séruns e cremes mais densos.",
         "**Super Balm Antiacne.** A ficha usa “pontual” para indicar a região onde se aplica. No campo de frequência, orienta uso diário de manhã e à noite."
       ],
       "postParagraphs": [
@@ -379,51 +376,50 @@
     {
       "heading": "Quanto custam os produtos da rotina",
       "paragraphs": [
-        "A Simple Organic está na Clean Friday, e os preços abaixo são os de venda da campanha. O cupom da parceria, o S-EMCASACOMCECILIA, dá 5% OFF no site."
+        "Na leitura de 2 de dezembro de 2026, os itens avulsos voltaram aos valores regulares, enquanto o Gel Suave, os Ultra Séruns e o Balm Antiolheiras passaram a integrar a promoção [Linha POP: leve 2, pague 1](https://simpleorganic.com.br/collections/linha-pop) (até 3 de janeiro de 2027). O cupom da parceria, S-EMCASACOMCECILIA, dá 5% OFF na loja online."
       ],
       "comparisonTable": {
-        "caption": "Preços de 22/11, de campanha. Com o código, 5% sobre o preço do dia.",
+        "caption": "Preços conferidos na loja oficial e simulação com os 5% do S-EMCASACOMCECILIA antes do frete.",
         "headers": [
           "Produto",
-          "Preço do dia",
-          "Simulação com 5%"
+          "Preço no site",
+          "Com 5% (simulação)"
         ],
         "rows": [
           [
-            "[Gel de Limpeza Suave](https://simpleorganic.com.br/products/gel-de-limpeza-suave)",
-            "R$ 29,50",
-            "R$ 28,03"
+            "[Gel de Limpeza Suave](https://simpleorganic.com.br/products/gel-de-limpeza-suave) (Linha POP)",
+            "R$ 59,00",
+            "R$ 56,05"
           ],
           [
-            "[Ultra Sérum Vitamina C](https://simpleorganic.com.br/products/ultra-serum-vitamina-c)",
-            "R$ 41,40",
-            "R$ 39,33"
+            "[Ultra Sérum Vitamina C](https://simpleorganic.com.br/products/ultra-serum-vitamina-c) (Linha POP)",
+            "R$ 69,00",
+            "R$ 65,55"
           ],
           [
-            "[Ultra Sérum Retinol](https://simpleorganic.com.br/products/ultra-serum-retinol)",
-            "R$ 41,40",
-            "R$ 39,33"
+            "[Ultra Sérum Retinol](https://simpleorganic.com.br/products/ultra-serum-retinol) (Linha POP)",
+            "R$ 69,00",
+            "R$ 65,55"
           ],
           [
-            "[Balm Antiolheiras](https://simpleorganic.com.br/products/balm-antiolheiras)",
-            "R$ 41,40",
-            "R$ 39,33"
+            "[Balm Antiolheiras](https://simpleorganic.com.br/products/balm-antiolheiras) (Linha POP)",
+            "R$ 69,00",
+            "R$ 65,55"
           ],
           [
             "[Balm CB.2](https://simpleorganic.com.br/products/balm-cb-2)",
-            "R$ 47,40",
-            "R$ 45,03"
+            "R$ 79,00",
+            "R$ 75,05"
           ],
           [
-            "[Rotina Pele Iluminada](https://simpleorganic.com.br/products/kit-pele-iluminada) (kit)",
-            "R$ 112,30",
-            "R$ 106,69"
+            "[Rotina Pele Iluminada](https://simpleorganic.com.br/products/kit-pele-iluminada) (kit, de R$ 197,00)",
+            "R$ 138,00",
+            "R$ 131,10"
           ]
         ]
       },
       "postParagraphs": [
-        "Conta nossa: a coluna do código é o preço do dia menos 5%; confira a linha do desconto no carrinho antes de pagar. A política da loja diz que o cupom não soma com promoção, mas os testes em kit e em item em promoção deram os 5%, e o passo a passo está em [Como usar o cupom S-EMCASACOMCECILIA na Simple Organic](/reviews/cupom-simple-organic-como-usar). O botão desta página abre a loja com o [cupom Simple Organic](/cupons/simple-organic) já aplicado.",
-        "Os preços da campanha estão no [guia da Black Friday da Simple Organic](/reviews/black-friday-simple-organic)."
+        "Nos nossos testes em checkout.simpleorganic.com.br, o [cupom Simple Organic](/cupons/simple-organic) S-EMCASACOMCECILIA somou tanto com kit quanto com o leve 2, pague 1; confira sempre o resumo do pedido e reaplique o código se faltar, como mostramos em [Como usar o cupom S-EMCASACOMCECILIA na Simple Organic](/reviews/cupom-simple-organic-como-usar). O frete grátis começa em R$ 149,00 contados após o cupom."
       ]
     },
     {
