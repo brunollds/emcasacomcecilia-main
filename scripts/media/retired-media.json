@@ -1,4 +1,75 @@
 {
   "version": 1,
-  "retired": []
+  "retired": [
+    {
+      "local_url": "/images/reviews/dr-peanut/black-friday-dr-peanut-capa-discover.webp",
+      "source_path": "public/images/reviews/dr-peanut/black-friday-dr-peanut-capa-discover.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "bytes": 155048,
+      "sha256": "8a2efb3b3278a2a40be1902186f69eebd484f612b5c3465499bb3badc436d635",
+      "remote_key": "v1/image/8a2efb3b3278a2a40be1902186f69eebd484f612b5c3465499bb3badc436d635/black-friday-dr-peanut-capa-discover.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/8a2efb3b3278a2a40be1902186f69eebd484f612b5c3465499bb3badc436d635/black-friday-dr-peanut-capa-discover.webp",
+      "was_mapped": true,
+      "retired_at": "2026-12-03",
+      "reason": "capa trocada: o artigo usa outra imagem",
+      "recovery_commit": "eb4fe8f0b2ff05af2489fac0a820aba7c16a3a6c"
+    },
+    {
+      "local_url": "/images/reviews/dr-peanut/dr-peanut-ou-la-ganexa-capa.webp",
+      "source_path": "public/images/reviews/dr-peanut/dr-peanut-ou-la-ganexa-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "bytes": 60374,
+      "sha256": "50f3b370c969b923864b7f30dcd56118fe1522a904269b631e64536cf4f931b3",
+      "remote_key": "v1/image/50f3b370c969b923864b7f30dcd56118fe1522a904269b631e64536cf4f931b3/dr-peanut-ou-la-ganexa-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/50f3b370c969b923864b7f30dcd56118fe1522a904269b631e64536cf4f931b3/dr-peanut-ou-la-ganexa-capa.webp",
+      "was_mapped": true,
+      "retired_at": "2026-12-03",
+      "reason": "capa trocada: o artigo usa outra imagem",
+      "recovery_commit": "eb4fe8f0b2ff05af2489fac0a820aba7c16a3a6c"
+    },
+    {
+      "local_url": "/images/reviews/nutren/guia-linha-ninho-capa-discover.webp",
+      "source_path": "public/images/reviews/nutren/guia-linha-ninho-capa-discover.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "bytes": 106986,
+      "sha256": "be3c99bbc05e237bbf743db74ca69d2fde46c730bb20ffad79135916c0b26295",
+      "remote_key": "v1/image/be3c99bbc05e237bbf743db74ca69d2fde46c730bb20ffad79135916c0b26295/guia-linha-ninho-capa-discover.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/be3c99bbc05e237bbf743db74ca69d2fde46c730bb20ffad79135916c0b26295/guia-linha-ninho-capa-discover.webp",
+      "was_mapped": true,
+      "retired_at": "2026-12-03",
+      "reason": "capa trocada: o artigo usa outra imagem",
+      "recovery_commit": "eb4fe8f0b2ff05af2489fac0a820aba7c16a3a6c"
+    },
+    {
+      "local_url": "/images/reviews/nutren/nutren-creatina-e-boa-capa-discover.webp",
+      "source_path": "public/images/reviews/nutren/nutren-creatina-e-boa-capa-discover.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "bytes": 48718,
+      "sha256": "621f5cdd0ba9fbbb8f387f398e23f47e98f22d0b52d8a5ea8207dbdde1ea219b",
+      "remote_key": "v1/image/621f5cdd0ba9fbbb8f387f398e23f47e98f22d0b52d8a5ea8207dbdde1ea219b/nutren-creatina-e-boa-capa-discover.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/621f5cdd0ba9fbbb8f387f398e23f47e98f22d0b52d8a5ea8207dbdde1ea219b/nutren-creatina-e-boa-capa-discover.webp",
+      "was_mapped": true,
+      "retired_at": "2026-12-03",
+      "reason": "capa trocada: o artigo usa outra imagem",
+      "recovery_commit": "eb4fe8f0b2ff05af2489fac0a820aba7c16a3a6c"
+    },
+    {
+      "local_url": "/images/reviews/hostinger/openclaw-ou-hermes-agent-capa.webp",
+      "source_path": "public/images/reviews/hostinger/openclaw-ou-hermes-agent-capa.webp",
+      "media_kind": "image",
+      "mime": "image/webp",
+      "bytes": 20306,
+      "sha256": "5cd91ec5bd5876bc25f26be4a70a5e24676120a03ab4539dc5718ba4f1f61cf8",
+      "remote_key": "v1/image/5cd91ec5bd5876bc25f26be4a70a5e24676120a03ab4539dc5718ba4f1f61cf8/openclaw-ou-hermes-agent-capa.webp",
+      "remote_url": "https://cdn.emcasacomcecilia.com/v1/image/5cd91ec5bd5876bc25f26be4a70a5e24676120a03ab4539dc5718ba4f1f61cf8/openclaw-ou-hermes-agent-capa.webp",
+      "was_mapped": true,
+      "retired_at": "2026-12-03",
+      "reason": "capa trocada: o artigo usa outra imagem",
+      "recovery_commit": "eb4fe8f0b2ff05af2489fac0a820aba7c16a3a6c"
+    }
+  ]
 }
