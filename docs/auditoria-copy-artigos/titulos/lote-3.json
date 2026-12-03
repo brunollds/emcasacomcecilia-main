@@ -1,0 +1,5041 @@
+{
+ "base": "92811ef55",
+ "data": "2026-12-02",
+ "nota": "Lote 3 da força-tarefa de títulos: o título de busca (seoTitle) e, nas linhas que trazem, o H1 (title), só no artigo em português. \"liberaEm\" é o dia em que o artigo completa 30 dias no ar e a trava do PROGRAMA.md (2.3, item 4) deixa trocar o título de busca; null quando a linha não troca a busca ou quando o título atual passa de 600 px (fora da trava). \"title.doLote2\" marca os artigos em que o H1 de referência é o do lote 2: o aplicador exige que ele já esteja no artigo.",
+ "linhas": [
+  {
+   "slug": "mala-de-bordo-bagaggio-qual-compensa",
+   "grupo": "3.1",
+   "triagem": "F",
+   "loja": "bagaggio",
+   "publicado": "2026-10-30",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": null,
+   "foraDaTrava": "acima de 600 px",
+   "title": {
+    "atual": "Mala de bordo Bagaggio: qual compensa em preço, medida e selo",
+    "proposto": "Mala de bordo Bagaggio: qual compensa?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Mala de bordo Bagaggio: qual compensa em preço e medida",
+    "proposto": "Mala de bordo Bagaggio: qual compensa?"
+   },
+   "larguraPx": {
+    "atual": 601,
+    "proposto": 414
+   },
+   "naCatracaDeLargura": true,
+   "gsc3Meses": {
+    "impressoes": 56,
+    "cliques": 0,
+    "posicao": 6.77
+   },
+   "nota": "Sai \"em preço e medida\" (e \"selo\", no H1). Estava em 601 px e na lista da catraca de largura: fora da trava."
+  },
+  {
+   "slug": "mochila-escolar-bagaggio",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "bagaggio",
+   "publicado": "2026-10-30",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-29",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Mochila escolar Bagaggio: qual escolher por linha e preço",
+    "proposto": "Mochila escolar Bagaggio: qual escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Mochila escolar Bagaggio: linhas, preços e medidas",
+    "proposto": "Mochila escolar Bagaggio: qual escolher?"
+   },
+   "larguraPx": {
+    "atual": 508,
+    "proposto": 408
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 15,
+    "cliques": 0,
+    "posicao": 9.07
+   },
+   "nota": "Entrou pela varredura. Saem \"linhas, preços e medidas\" e \"por linha e preço\". O artigo tem o capítulo \"Qual escolher\" e o quadro."
+  },
+  {
+   "slug": "mochila-notebook-bagaggio-qual-escolher",
+   "grupo": "3.1",
+   "triagem": "F",
+   "loja": "bagaggio",
+   "publicado": "2026-10-30",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-29",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Mochila para notebook Bagaggio: qual escolher por preço e uso",
+    "proposto": "Mochila para notebook Bagaggio: qual escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Mochila para notebook Bagaggio: qual escolher em 2026",
+    "proposto": "Mochila para notebook Bagaggio: qual escolher?"
+   },
+   "larguraPx": {
+    "atual": 562,
+    "proposto": 481
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 17,
+    "cliques": 0,
+    "posicao": 6.41
+   },
+   "nota": "Sai o ano da busca e \"por preço e uso\" do H1."
+  },
+  {
+   "slug": "tamanho-mala-bagaggio-p-m-g",
+   "grupo": "3.1",
+   "triagem": "Q",
+   "loja": "bagaggio",
+   "publicado": "2026-10-30",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-29",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Qual tamanho de mala comprar: 10 kg, 23 kg ou 32 kg (P, M e G) na Bagaggio",
+    "proposto": "Qual tamanho de mala comprar na Bagaggio: 10 kg, 23 kg ou 32 kg (P, M ou G)?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Qual tamanho de mala comprar: P, M ou G na Bagaggio",
+    "proposto": "Qual tamanho de mala comprar na Bagaggio: P, M ou G?"
+   },
+   "larguraPx": {
+    "atual": 546,
+    "proposto": 557
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 227,
+    "cliques": 1,
+    "posicao": 7.76
+   },
+   "nota": "A loja vai para dentro da pergunta, que ganha o ponto de interrogação."
+  },
+  {
+   "slug": "bolinho-kids-belive-lancheira",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "belive",
+   "publicado": "2026-10-28",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-27",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Bolinho kids da Belive para a lancheira: sabores, preço e o que diz o rótulo",
+    "proposto": "Bolinho kids da Belive para a lancheira: calorias, açúcar, adoçantes e preço",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Bolinho kids da Belive para a lancheira: preço e rótulo",
+    "proposto": "Bolinho kids da Belive na lancheira: calorias, açúcar e preço"
+   },
+   "larguraPx": {
+    "atual": 525,
+    "proposto": 583
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 12,
+    "cliques": 0,
+    "posicao": 7.58
+   },
+   "nota": "Ficha de produto: sai \"o que diz o rótulo\" e entra o que o rótulo responde (calorias, açúcar, adoçantes)."
+  },
+  {
+   "slug": "brownie-sem-acucar-belive",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "belive",
+   "publicado": "2026-10-17",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-16",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Brownie sem açúcar da Belive: sabores, o que diz o rótulo e preço por unidade",
+    "proposto": "Brownie sem açúcar da Belive: comum ou proteico, e quanto custa cada sabor?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Brownie sem açúcar Belive: rótulo e preço por unidade",
+    "proposto": "Brownie sem açúcar Belive: comum ou proteico?"
+   },
+   "larguraPx": {
+    "atual": 542,
+    "proposto": 484
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 20,
+    "cliques": 0,
+    "posicao": 8.7
+   },
+   "nota": "Sai \"o que diz o rótulo\". A dúvida do artigo é comum ou proteico; o preço por sabor fica no H1."
+  },
+  {
+   "slug": "pao-de-mel-sem-acucar-belive",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "belive",
+   "publicado": "2026-10-17",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-16",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Pão de mel sem açúcar da Belive: comum ou proteico, o que diz o rótulo",
+    "proposto": "Pão de mel sem açúcar da Belive: comum ou proteico, qual escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Pão de mel sem açúcar Belive: comum ou proteico no rótulo",
+    "proposto": "Pão de mel sem açúcar Belive: comum ou proteico?"
+   },
+   "larguraPx": {
+    "atual": 595,
+    "proposto": 512
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 40,
+    "cliques": 0,
+    "posicao": 8.12
+   },
+   "nota": "Sai \"no rótulo\" e \"o que diz o rótulo\". O quadro decide entre o comum e o proteico."
+  },
+  {
+   "slug": "black-skull-e-boa",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "black-skull",
+   "publicado": "2026-11-02",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-12-02",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Black Skull é boa? O whey, a creatina e o que vale comprar da marca",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Black Skull é boa? Whey, creatina e pré-treino pelo rótulo",
+    "proposto": "Black Skull é boa? Whey, creatina e pré-treino da marca"
+   },
+   "larguraPx": {
+    "atual": 566,
+    "proposto": 551
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 51,
+    "cliques": 1,
+    "posicao": 9.16
+   },
+   "nota": "Sai \"pelo rótulo\" do título de busca, que passa a listar os produtos da marca, como a regra pede no guia \"é boa?\". O H1 já segue o formato da série."
+  },
+  {
+   "slug": "black-skull-ou-dark-lab",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "black-skull",
+   "publicado": "2026-10-25",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-24",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Black Skull ou Dark Lab: whey e creatina comparados por dose, proteína e preço",
+    "proposto": "Black Skull ou Dark Lab: qual whey e qual creatina compensam?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Black Skull ou Dark Lab: whey e creatina pelo rótulo",
+    "proposto": "Black Skull ou Dark Lab: qual whey e creatina compensam?"
+   },
+   "larguraPx": {
+    "atual": 506,
+    "proposto": 579
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 873,
+    "cliques": 0,
+    "posicao": 7.11
+   },
+   "nota": "Sai a lista de critérios (dose, proteína e preço), que está no subtítulo. A pergunta é a dos comparativos de suplemento do lote 1. Nas buscas do artigo aparece \"são a mesma coisa?\", que o artigo responde no corpo."
+  },
+  {
+   "slug": "whey-black-skull-qual-escolher",
+   "grupo": "3.1",
+   "triagem": "F",
+   "loja": "black-skull",
+   "publicado": "2026-10-23",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-22",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Whey Black Skull: qual escolher entre 80% HD, 100% HD, 3W Core, Gourmet e Turbo",
+    "proposto": "Whey Black Skull: 80% HD, 100% HD, 3W Core, Gourmet ou Turbo, qual escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Whey Black Skull: qual escolher (80% HD, 100% HD, 3W)",
+    "proposto": "Whey Black Skull: 80% HD, 100% HD ou 3W?"
+   },
+   "larguraPx": {
+    "atual": 552,
+    "proposto": 436
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 274,
+    "cliques": 2,
+    "posicao": 6.32
+   },
+   "nota": "Escolha dentro da marca: as opções pelo nome e a pergunta, no lugar de \"qual escolher (…)\" ou \"qual escolher entre\". Na busca ficam as três linhas principais, pela largura."
+  },
+  {
+   "slug": "body-clea-store-second-skin-qual-escolher",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "clea-store",
+   "publicado": "2026-10-20",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-19",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Body Cléa Store Second Skin: qual modelo escolher por uso, tamanho e preço",
+    "proposto": "Body Cléa Store Second Skin: qual modelo escolher para cada uso?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Body Cléa Store Second Skin: 6 modelos e qual escolher",
+    "proposto": "Body Cléa Store Second Skin: qual modelo escolher?"
+   },
+   "larguraPx": {
+    "atual": 555,
+    "proposto": 521
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 38,
+    "cliques": 1,
+    "posicao": 9.66
+   },
+   "nota": "Entrou pela varredura. Saem \"6 modelos e\" e \"por uso, tamanho e preço\"; \"para cada uso\" é o capítulo que decide."
+  },
+  {
+   "slug": "camiseta-clea-store-e-boa",
+   "grupo": "3.1",
+   "triagem": "F",
+   "loja": "clea-store",
+   "publicado": "2026-10-23",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-11-22",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Camiseta Cléa Store é boa? Oversized ou Comfort, e vale o kit?",
+    "proposto": null,
+    "doLote2": true
+   },
+   "seoTitle": {
+    "atual": "Camiseta Cléa Store é boa? Tecido, kits e preço [2026]",
+    "proposto": "Camiseta Cléa Store é boa? Oversized, Comfort e kits"
+   },
+   "larguraPx": {
+    "atual": 542,
+    "proposto": 535
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 187,
+    "cliques": 1,
+    "posicao": 8.51
+   },
+   "nota": "Sai \"[2026]\" e \"preço\". A busca lista o que o H1 do lote 2 compara."
+  },
+  {
+   "slug": "poltrona-moon-design-que-parece-obra-de-arte",
+   "grupo": "3.1",
+   "triagem": "F",
+   "loja": "damie",
+   "publicado": "2026-04-18",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-05-18",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Poltrona Moon da DAMIE saiu do site: mais de um ano de uso e o que comprar no lugar",
+    "proposto": null,
+    "doLote2": true
+   },
+   "seoTitle": {
+    "atual": "Poltrona Moon Damie: saiu do site? Uso real e alternativas",
+    "proposto": "Poltrona Moon DAMIE saiu do site: o que comprar no lugar"
+   },
+   "larguraPx": {
+    "atual": 571,
+    "proposto": 577
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 26,
+    "cliques": 0,
+    "posicao": 9.35
+   },
+   "nota": "DAMIE na grafia da marca, e a busca passa a dizer o que o H1 do lote 2 diz (saiu do site; o que comprar no lugar)."
+  },
+  {
+   "slug": "presente-de-natal-para-casa-moveis",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "damie",
+   "publicado": "2026-10-23",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-11-22",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Presente de Natal para a casa: sofá, poltrona, cinema em casa e área de piscina",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Presente de Natal para casa: guia de móveis 2026",
+    "proposto": "Presente de Natal para a casa: qual móvel dar?"
+   },
+   "larguraPx": {
+    "atual": 491,
+    "proposto": 460
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 10,
+    "cliques": 0,
+    "posicao": 10
+   },
+   "nota": "Sai \"guia de móveis 2026\". A pergunta de quem procura presente."
+  },
+  {
+   "slug": "sofa-damie-modular-vale-a-pena",
+   "grupo": "3.1",
+   "triagem": "F",
+   "loja": "damie",
+   "publicado": "2026-06-26",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-07-26",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Sofá modular DAMIE vale a pena? Mais de um ano de uso, com a entrega em caixas e o puff separado",
+    "proposto": null,
+    "doLote2": true
+   },
+   "seoTitle": {
+    "atual": "Sofá modular Damie vale a pena? Entrega, puff e tecido",
+    "proposto": "Sofá modular DAMIE vale a pena? Entrega em caixas e puff"
+   },
+   "larguraPx": {
+    "atual": 549,
+    "proposto": 581
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 10,
+    "cliques": 0,
+    "posicao": 5.2
+   },
+   "nota": "DAMIE na grafia da marca, e sai \"tecido\": o artigo não trata do tecido como assunto. A entrega em caixas e o puff têm capítulo, e o título deixa de se confundir com o do Sofá DAMIE na Caixa."
+  },
+  {
+   "slug": "sofa-damie-na-caixa-vale-a-pena-o-modular",
+   "grupo": "3.1",
+   "triagem": "F",
+   "loja": "damie",
+   "publicado": "2026-04-18",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-05-18",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Sofá Damie na Caixa: Vale a pena o modular?",
+    "proposto": "Sofá DAMIE na Caixa vale a pena? Mais de um ano com o modular na sala",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Sofá Damie na Caixa vale a pena? Mais de 1 ano de uso",
+    "proposto": "Sofá DAMIE na Caixa vale a pena? Mais de 1 ano de uso"
+   },
+   "larguraPx": {
+    "atual": 539,
+    "proposto": 542
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 25,
+    "cliques": 0,
+    "posicao": 5.68
+   },
+   "nota": "DAMIE na grafia da marca. O H1 ganha a pergunta da busca no lugar de \"Vale a pena o modular?\" com maiúscula."
+  },
+  {
+   "slug": "sofa-modular-ou-retratil-qual-escolher",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "damie",
+   "publicado": "2026-08-25",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-09-24",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Sofá modular ou retrátil: qual escolher?",
+    "proposto": null,
+    "doLote2": true
+   },
+   "seoTitle": {
+    "atual": "Sofá modular ou retrátil: qual escolher? Comparativo 2026",
+    "proposto": "Sofá modular ou retrátil: qual escolher?"
+   },
+   "larguraPx": {
+    "atual": 578,
+    "proposto": 388
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 112,
+    "cliques": 0,
+    "posicao": 6.71
+   },
+   "nota": "Sai \"Comparativo 2026\". A busca fica igual ao H1."
+  },
+  {
+   "slug": "cafeteira-escritorio-qual-escolher-custo-mes",
+   "grupo": "3.1",
+   "triagem": "Q",
+   "loja": "dolce-gusto",
+   "publicado": "2026-10-20",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-19",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Cafeteira para escritório: qual escolher e quanto custa por mês para a equipe",
+    "proposto": "Cafeteira para escritório: qual escolher e quanto custa por mês para a equipe?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Cafeteira para escritório: qual e quanto custa por mês",
+    "proposto": "Cafeteira para escritório: qual escolher e quanto custa?"
+   },
+   "larguraPx": {
+    "atual": 534,
+    "proposto": 549
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 104,
+    "cliques": 0,
+    "posicao": 5.95
+   },
+   "nota": "Entrou pela varredura. \"Qual e quanto custa por mês\" estava sem verbo e sem ponto de interrogação."
+  },
+  {
+   "slug": "dolce-gusto-genio-s-basic-vs-plus-vs-touch",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "dolce-gusto",
+   "publicado": "2026-08-24",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-09-23",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Genio S Basic, Plus ou Touch: qual vale mais a pena?",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Genio S Basic vs Plus vs Touch: Diferenças e Comparativo",
+    "proposto": "Genio S Basic, Plus ou Touch: diferenças e qual vale a pena?"
+   },
+   "larguraPx": {
+    "atual": 571,
+    "proposto": 590
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 4109,
+    "cliques": 25,
+    "posicao": 7.15
+   },
+   "nota": "Saem \"vs\", \"Comparativo\" e as maiúsculas. \"Diferenças\" fica porque é a palavra das consultas do artigo (\"qual a diferença da Genio S Plus e Touch\"), e \"qual vale a pena?\" é a pergunta do H1."
+  },
+  {
+   "slug": "dolce-gusto-maquinas-qual-escolher",
+   "grupo": "3.1",
+   "triagem": "Q",
+   "loja": "dolce-gusto",
+   "publicado": "2026-10-12",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-11",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Qual Dolce Gusto comprar: Mini Me 2.0, Genio S ou NEO, pelo seu jeito de tomar café",
+    "proposto": "Qual Dolce Gusto comprar: Mini Me 2.0, Genio S ou NEO?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Qual Dolce Gusto comprar: Mini Me, Genio S ou NEO",
+    "proposto": "Qual Dolce Gusto comprar: Mini Me, Genio S ou NEO?"
+   },
+   "larguraPx": {
+    "atual": 524,
+    "proposto": 535
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 921,
+    "cliques": 6,
+    "posicao": 7.08
+   },
+   "nota": "Ponto de interrogação na busca. No H1 sai \"pelo seu jeito de tomar café\"."
+  },
+  {
+   "slug": "dolce-gusto-vs-nespresso-qual-escolher",
+   "grupo": "3.1",
+   "triagem": "C",
+   "loja": "dolce-gusto",
+   "publicado": "2026-09-05",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-10-05",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Dolce Gusto ou Nespresso: qual compensa pelo custo da cápsula e pelas bebidas",
+    "proposto": "Dolce Gusto ou Nespresso: qual cafeteira de cápsula escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Dolce Gusto ou Nespresso: cápsula, bebidas e custo",
+    "proposto": "Dolce Gusto ou Nespresso: qual cafeteira escolher?"
+   },
+   "larguraPx": {
+    "atual": 519,
+    "proposto": 514
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 2281,
+    "cliques": 32,
+    "posicao": 8
+   },
+   "nota": "Sai \"cápsula, bebidas e custo\" e \"pelo custo da cápsula e pelas bebidas\". \"Dolce Gusto ou Nespresso\" é a consulta e abre os dois. Era \"qual compensa\": vira \"qual escolher\" porque o artigo decide por perfil de uso, e não só por custo."
+  },
+  {
+   "slug": "dolce-gusto-vs-nespresso-vs-3-coracoes",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "dolce-gusto",
+   "publicado": "2026-09-01",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-10-01",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Dolce Gusto, Nespresso ou 3 Corações: custo por 100 ml e qual escolher",
+    "proposto": "Dolce Gusto, Nespresso ou 3 Corações: qual escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Dolce Gusto, Nespresso ou TRES: custo por 100 ml",
+    "proposto": "Dolce Gusto, Nespresso ou 3 Corações: qual escolher?"
+   },
+   "larguraPx": {
+    "atual": 501,
+    "proposto": 544
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 1475,
+    "cliques": 7,
+    "posicao": 8.49
+   },
+   "nota": "Sai \"custo por 100 ml\" e \"TRES\" vira \"3 Corações\", como no H1 e como as pessoas buscam. O artigo decide por perfil."
+  },
+  {
+   "slug": "melhores-capsulas-dolce-gusto-2026",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "dolce-gusto",
+   "publicado": "2026-10-12",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-11",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Qual sabor de cápsula Dolce Gusto escolher: guia por perfil, Original e NEO",
+    "proposto": "Qual sabor de cápsula Dolce Gusto escolher, na Original e na NEO?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Sabores de cápsulas Dolce Gusto: qual escolher por perfil",
+    "proposto": "Sabores de cápsulas Dolce Gusto: qual escolher?"
+   },
+   "larguraPx": {
+    "atual": 570,
+    "proposto": 486
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 649,
+    "cliques": 2,
+    "posicao": 7.09
+   },
+   "nota": "Entrou pela varredura. Sai \"por perfil\" e \"guia por perfil\". \"Sabores\" e \"cápsulas Dolce Gusto\" ficam na busca."
+  },
+  {
+   "slug": "dr-peanut-e-saudavel",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "dr-peanut",
+   "publicado": "2026-10-20",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-19",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Dr. Peanut é saudável? O que a pasta, o alfajor, a Doctor Bar, a Doctor Wafer e o whey trazem no rótulo",
+    "proposto": "Dr. Peanut é saudável? Açúcar, adoçantes, lactose e glúten da pasta, das barras e do whey",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Dr. Peanut é saudável? O que o rótulo mostra, por produto",
+    "proposto": "Dr. Peanut é saudável? Açúcar, adoçantes, lactose e glúten"
+   },
+   "larguraPx": {
+    "atual": 580,
+    "proposto": 583
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 141,
+    "cliques": 1,
+    "posicao": 7.09
+   },
+   "nota": "Sai \"o que o rótulo mostra, por produto\". Entra o que o rótulo responde. O alfajor sai do H1 porque a ficha dele não publica os ingredientes, e a lista não vale para ele."
+  },
+  {
+   "slug": "dr-peanut-melhor-sabor",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "dr-peanut",
+   "publicado": "2026-10-16",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-11-15",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Qual é o melhor sabor da Dr. Peanut? Compare pastas e whey",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Dr. Peanut: qual o melhor sabor? Rótulo e preço",
+    "proposto": "Dr. Peanut: qual o melhor sabor de pasta e de whey?"
+   },
+   "larguraPx": {
+    "atual": 472,
+    "proposto": 519
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 539,
+    "cliques": 10,
+    "posicao": 5.97
+   },
+   "nota": "Sai \"Rótulo e preço\". A busca fica com a pergunta do H1 e o que ele compara (pasta e whey)."
+  },
+  {
+   "slug": "dr-peanut-qual-tamanho-compensa",
+   "grupo": "3.1",
+   "triagem": "F",
+   "loja": "dr-peanut",
+   "publicado": "2026-10-25",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-24",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Dr. Peanut: 250 g, 600 g ou kit, qual tamanho compensa",
+    "proposto": "Dr. Peanut: 250 g, 600 g ou kit, qual tamanho compensa?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Dr. Peanut: qual tamanho compensa (250 g, 600 g, kit)",
+    "proposto": "Dr. Peanut: 250 g, 600 g ou kit, qual tamanho compensa?"
+   },
+   "larguraPx": {
+    "atual": 537,
+    "proposto": 564
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 21,
+    "cliques": 0,
+    "posicao": 9.1
+   },
+   "nota": "Escolha dentro da marca: as opções pelo nome e a pergunta, no lugar de \"qual escolher (…)\" ou \"qual escolher entre\"."
+  },
+  {
+   "slug": "snacks-dr-peanut-qual-escolher",
+   "grupo": "3.1",
+   "triagem": "F",
+   "loja": "dr-peanut",
+   "publicado": "2026-10-25",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-11-24",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Doctor Bar, alfajor ou Doctor Wafer: qual snack da Dr. Peanut escolher?",
+    "proposto": null,
+    "doLote2": true
+   },
+   "seoTitle": {
+    "atual": "Dr. Peanut: Doctor Bar, alfajor ou wafer? Proteína",
+    "proposto": "Dr. Peanut: Doctor Bar, alfajor ou Doctor Wafer?"
+   },
+   "larguraPx": {
+    "atual": 487,
+    "proposto": 477
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 29,
+    "cliques": 0,
+    "posicao": 7.45
+   },
+   "nota": "Sai \"Proteína\" e \"wafer\" vira \"Doctor Wafer\", como no H1 do lote 2."
+  },
+  {
+   "slug": "dr-peanut-ou-la-ganexa",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "dr-peanut+la-ganexa",
+   "publicado": "2026-10-25",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-24",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Dr. Peanut ou La Ganexa: qual pasta de amendoim escolher (rótulo, proteína e preço por 100 g)",
+    "proposto": "Dr. Peanut ou La Ganexa: qual pasta de amendoim escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Dr. Peanut ou La Ganexa: qual pasta de amendoim escolher",
+    "proposto": "Dr. Peanut ou La Ganexa: qual pasta de amendoim levar?"
+   },
+   "larguraPx": {
+    "atual": 587,
+    "proposto": 561
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 103,
+    "cliques": 6,
+    "posicao": 3.85
+   },
+   "nota": "Sai \"(rótulo, proteína e preço por 100 g)\". Na busca, \"levar?\" só pela largura."
+  },
+  {
+   "slug": "dominio-hostinger-comprar-transferir-ou-fora",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "hostinger",
+   "publicado": "2026-10-28",
+   "familia": true,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-27",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Domínio na Hostinger: comprar ali, transferir ou registrar em outro lugar? Preço, renovação e o que checar",
+    "proposto": "Domínio na Hostinger: comprar ali, transferir ou registrar em outro lugar?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Domínio na Hostinger: comprar, transferir ou fora",
+    "proposto": "Domínio Hostinger: comprar, transferir ou registrar fora?"
+   },
+   "larguraPx": {
+    "atual": 490,
+    "proposto": 562
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 108,
+    "cliques": 0,
+    "posicao": 12.05
+   },
+   "nota": "Entrou pela varredura. Sai \"Preço, renovação e o que checar\" do H1; \"ou fora\" vira \"ou registrar fora?\"."
+  },
+  {
+   "slug": "hostinger-ou-hostgator",
+   "grupo": "3.1",
+   "triagem": "C",
+   "loja": "hostinger",
+   "publicado": "2026-10-30",
+   "familia": true,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-11-29",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Hostinger ou HostGator: qual compensa para hospedar um site?",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Hostinger ou HostGator: qual compensa? Preço e recursos",
+    "proposto": "Hostinger ou HostGator: qual compensa?"
+   },
+   "larguraPx": {
+    "atual": 584,
+    "proposto": 411
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 90,
+    "cliques": 0,
+    "posicao": 29.9
+   },
+   "nota": "Entrou pela varredura. Sai \"Preço e recursos\" depois da pergunta."
+  },
+  {
+   "slug": "melatonina-liquida-iws-ficha-tecnica",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "i-wanna-sleep",
+   "publicado": "2026-08-20",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-09-19",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Melatonina Líquida IWS 30 ml: ficha do rótulo e preço",
+    "proposto": "Melatonina Líquida IWS 30 ml: mg por gota, quanto rende e preço",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Melatonina Líquida IWS 30 ml: ficha e preço",
+    "proposto": "Melatonina Líquida IWS 30 ml: mg por gota e preço"
+   },
+   "larguraPx": {
+    "atual": 431,
+    "proposto": 504
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 114,
+    "cliques": 0,
+    "posicao": 7.63
+   },
+   "nota": "Ficha de produto: \"ficha do rótulo\" vira o que a ficha responde (mg por gota, quanto rende)."
+  },
+  {
+   "slug": "qual-cobertor-escolher-guia-linhas-i-wanna-sleep",
+   "grupo": "3.1",
+   "triagem": "F",
+   "loja": "i-wanna-sleep",
+   "publicado": "2026-09-07",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-10-07",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Qual Cobertor Escolher? As opções da I Wanna Sleep",
+    "proposto": "Qual cobertor escolher na I Wanna Sleep? Igloo, Huggy, Puffer Ultralight ou Cozy",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Qual Cobertor Escolher? Igloo, Huggy, Puffer ou Cozy",
+    "proposto": "Qual cobertor escolher? Igloo, Huggy, Puffer ou Cozy"
+   },
+   "larguraPx": {
+    "atual": 534,
+    "proposto": 530
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 72,
+    "cliques": 3,
+    "posicao": 7.03
+   },
+   "nota": "Minúsculas na busca. O H1 ganha o nome da loja e as quatro linhas, no lugar de \"As opções da I Wanna Sleep\"."
+  },
+  {
+   "slug": "qual-travesseiro-escolher-guia-linhas-i-wanna-sleep",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "i-wanna-sleep",
+   "publicado": "2026-09-04",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-10-04",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Qual travesseiro escolher na I Wanna Sleep? Pela posição de dormir, altura e material, não pela linha",
+    "proposto": null,
+    "doLote2": true
+   },
+   "seoTitle": {
+    "atual": "Qual travesseiro escolher? Guia das linhas IWS",
+    "proposto": "Qual travesseiro escolher na I Wanna Sleep?"
+   },
+   "larguraPx": {
+    "atual": 461,
+    "proposto": 438
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 568,
+    "cliques": 2,
+    "posicao": 7.54
+   },
+   "nota": "Sai \"Guia das linhas IWS\" e entra o nome da loja por extenso, como no H1 do lote 2. A pergunta, que é a busca do leitor, fica."
+  },
+  {
+   "slug": "travesseiro-i-wanna-sleep-ou-emma",
+   "grupo": "3.1",
+   "triagem": "F",
+   "loja": "i-wanna-sleep",
+   "publicado": "2026-10-12",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-11",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Travesseiro I Wanna Sleep ou Emma (e Ortobom): qual escolher pelo seu jeito de dormir",
+    "proposto": "Travesseiro I Wanna Sleep, Emma ou Ortobom: qual escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Travesseiro I Wanna Sleep ou Emma: qual escolher [2026]",
+    "proposto": "Travesseiro I Wanna Sleep ou Emma: qual escolher?"
+   },
+   "larguraPx": {
+    "atual": 569,
+    "proposto": 511
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 157,
+    "cliques": 2,
+    "posicao": 6.58
+   },
+   "nota": "Sai \"[2026]\". No H1 saem os parênteses e \"pelo seu jeito de dormir\", e a Ortobom entra pelo nome."
+  },
+  {
+   "slug": "camiseta-feminina-insider-qual-escolher",
+   "grupo": "3.1",
+   "triagem": "F",
+   "loja": "insider",
+   "publicado": "2026-10-30",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-29",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Camiseta feminina Insider: qual escolher entre Tech, Gola V, Manga Longa, Daily, NEXTECH e Perfect Top",
+    "proposto": "Camiseta feminina Insider: Tech, Gola V, Manga Longa, Daily, NEXTECH ou Perfect Top, qual escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Camiseta feminina Insider: qual escolher (Tech, Gola V)",
+    "proposto": "Camiseta feminina Insider: Tech, Gola V ou Daily?"
+   },
+   "larguraPx": {
+    "atual": 544,
+    "proposto": 487
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 85,
+    "cliques": 1,
+    "posicao": 7.93
+   },
+   "nota": "Escolha dentro da marca: as opções pelo nome e a pergunta, no lugar de \"qual escolher (…)\" ou \"qual escolher entre\". Na busca ficam três linhas, pela largura."
+  },
+  {
+   "slug": "camiseta-insider-qual-escolher",
+   "grupo": "3.1",
+   "triagem": "F",
+   "loja": "insider",
+   "publicado": "2026-10-30",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-29",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Camiseta masculina Insider: qual escolher entre Tech, Heavy, Core, Daily, Polo e Henley",
+    "proposto": "Camiseta masculina Insider: Tech, Heavy, Core, Daily, Polo ou Henley, qual escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Camiseta masculina Insider: qual escolher (Tech, Heavy)",
+    "proposto": "Camiseta masculina Insider: Tech, Heavy, Core ou Daily?"
+   },
+   "larguraPx": {
+    "atual": 554,
+    "proposto": 557
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 460,
+    "cliques": 7,
+    "posicao": 6.59
+   },
+   "nota": "Escolha dentro da marca: as opções pelo nome e a pergunta, no lugar de \"qual escolher (…)\" ou \"qual escolher entre\". Na busca ficam quatro linhas, pela largura."
+  },
+  {
+   "slug": "insider-store-e-confiavel",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "insider",
+   "publicado": "2026-10-05",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": null,
+   "foraDaTrava": "acima de 600 px",
+   "title": {
+    "atual": "Insider Store é confiável? CNPJ, loja física, trocas e reputação",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Insider Store é confiável? O que checamos antes de comprar",
+    "proposto": "Insider Store é confiável? CNPJ, loja física e trocas"
+   },
+   "larguraPx": {
+    "atual": 605,
+    "proposto": 499
+   },
+   "naCatracaDeLargura": true,
+   "gsc3Meses": {
+    "impressoes": 306,
+    "cliques": 1,
+    "posicao": 7.98
+   },
+   "nota": "Sai \"O que checamos antes de comprar\" e entra a lista de provas do H1. Estava em 605 px e na lista da catraca de largura: fora da trava."
+  },
+  {
+   "slug": "kit-insider-quando-compensa",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "insider",
+   "publicado": "2026-10-30",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-29",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Kit Insider: quando compensa mais que comprar peças avulsas (conta por peça)",
+    "proposto": "Kit Insider: quando compensa mais que comprar as peças avulsas?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Kit Insider: quando compensa (conta por peça)",
+    "proposto": "Kit Insider: quando compensa mais que o avulso?"
+   },
+   "larguraPx": {
+    "atual": 463,
+    "proposto": 486
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 30,
+    "cliques": 0,
+    "posicao": 6.73
+   },
+   "nota": "Sai \"(conta por peça)\". A pergunta é a que o artigo responde com a conta."
+  },
+  {
+   "slug": "lejour-ou-icasei",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "lejour",
+   "publicado": "2026-10-16",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-15",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Lejour, iCasei ou Casar.com: taxas, planos e quanto o casal recebe numa lista de R$ 20 mil",
+    "proposto": "Lejour, iCasei ou Casar.com: quanto o casal recebe numa lista de R$ 20 mil?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Lejour ou iCasei (e Casar.com): taxas e planos [2026]",
+    "proposto": "Lejour, iCasei ou Casar.com: quanto o casal recebe?"
+   },
+   "larguraPx": {
+    "atual": 522,
+    "proposto": 518
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 180,
+    "cliques": 1,
+    "posicao": 6.71
+   },
+   "nota": "Saem \"taxas e planos [2026]\" e os parênteses. No plano grátis as três cobram a mesma taxa, e o que o artigo calcula é quanto sobra numa lista de R$ 20 mil. Um conferente preferia \"qual compensa?\"; fiquei com a pergunta que o H1 já fazia."
+  },
+  {
+   "slug": "barra-de-proteina-mais-mu-qual-escolher",
+   "grupo": "3.1",
+   "triagem": "Q",
+   "loja": "mais-mu",
+   "publicado": "2026-10-25",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-24",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Barrinhas e wafers proteicos da Mais Mu: Mukebar, Crush Bar e Chocowheyfer, qual escolher (proteína, açúcar e preço por unidade)",
+    "proposto": "Barrinhas e wafers proteicos da Mais Mu: Mukebar, Crush Bar ou Chocowheyfer, qual escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Barras Mais Mu: Mukebar, Crush Bar ou Chocowheyfer",
+    "proposto": "Barras Mais Mu: Mukebar, Crush Bar ou Chocowheyfer?"
+   },
+   "larguraPx": {
+    "atual": 541,
+    "proposto": 553
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 159,
+    "cliques": 1,
+    "posicao": 4.57
+   },
+   "nota": "Sai \"(proteína, açúcar e preço por unidade)\" do H1. Na busca, só o ponto de interrogação."
+  },
+  {
+   "slug": "mais-mu-ou-dux",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "mais-mu",
+   "publicado": "2026-10-21",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-20",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Mais Mu ou Dux: whey e creatina comparados por dose, proteína e preço",
+    "proposto": "Mais Mu ou Dux: qual whey e qual creatina compensam?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Mais Mu ou Dux: whey e creatina por 100 g, com preço",
+    "proposto": "Mais Mu ou Dux: qual whey e creatina compensam?"
+   },
+   "larguraPx": {
+    "atual": 542,
+    "proposto": 510
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 80,
+    "cliques": 0,
+    "posicao": 3.55
+   },
+   "nota": "Sai a lista de critérios (dose, proteína e preço), que está no subtítulo. A pergunta é a dos comparativos de suplemento do lote 1."
+  },
+  {
+   "slug": "pre-treino-exquenta-mais-mu-e-bom",
+   "grupo": "3.1",
+   "triagem": "C",
+   "loja": "mais-mu",
+   "publicado": "2026-10-25",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-11-24",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Pré-treino Exquenta Mais Mu é bom? Sabores, sachê, versão sem cafeína e dose",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Exquenta Mais Mu: cafeína, taurina e preço por dose",
+    "proposto": "Pré-treino Exquenta Mais Mu é bom? Cafeína e sabores"
+   },
+   "larguraPx": {
+    "atual": 518,
+    "proposto": 551
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 13,
+    "cliques": 0,
+    "posicao": 7.62
+   },
+   "nota": "A busca passa a fazer a pergunta do H1."
+  },
+  {
+   "slug": "whey-mais-mu-qual-escolher",
+   "grupo": "3.1",
+   "triagem": "F",
+   "loja": "mais-mu",
+   "publicado": "2026-10-25",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-24",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Whey Mais Mu: qual sabor e qual versão escolher (pote, refil, sachê e isolado)",
+    "proposto": "Whey Mais Mu: pote, refil, sachê ou isolado, qual versão e qual sabor escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Whey Mais Mu: qual sabor e versão escolher [2026]",
+    "proposto": "Whey Mais Mu: qual sabor e versão escolher?"
+   },
+   "larguraPx": {
+    "atual": 508,
+    "proposto": 450
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 35,
+    "cliques": 0,
+    "posicao": 6.57
+   },
+   "nota": "Sai \"[2026]\" e os parênteses do H1."
+  },
+  {
+   "slug": "max-titanium-e-boa",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "max-titanium",
+   "publicado": "2026-11-02",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-12-02",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Max Titanium é boa? O whey, a creatina e o que vale comprar da marca",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Max Titanium é boa? Whey e creatina pelo rótulo",
+    "proposto": "Max Titanium é boa? Whey, creatina e pré-treino da marca"
+   },
+   "larguraPx": {
+    "atual": 482,
+    "proposto": 579
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 207,
+    "cliques": 0,
+    "posicao": 16.5
+   },
+   "nota": "Sai \"pelo rótulo\" do título de busca, que passa a listar os produtos da marca, como a regra pede no guia \"é boa?\". O H1 já segue o formato da série. Entra o pré-treino, que tem capítulo."
+  },
+  {
+   "slug": "max-titanium-ou-dux",
+   "grupo": "3.1",
+   "triagem": "C",
+   "loja": "max-titanium",
+   "publicado": "2026-10-20",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-19",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Max Titanium ou Dux: whey, creatina, multivitamínico e pré-treino comparados por dose, proteína e preço",
+    "proposto": "Max Titanium ou Dux: qual whey, qual creatina e qual pré-treino compensam?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Max Titanium ou Dux: whey, creatina e pré-treino",
+    "proposto": "Max Titanium ou Dux: qual whey e creatina compensam?"
+   },
+   "larguraPx": {
+    "atual": 486,
+    "proposto": 559
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 830,
+    "cliques": 2,
+    "posicao": 7.79
+   },
+   "nota": "Sai a lista de critérios (dose, proteína e preço), que está no subtítulo. A pergunta é a dos comparativos de suplemento do lote 1. O H1 mantém o pré-treino, que o artigo também compara."
+  },
+  {
+   "slug": "max-titanium-ou-growth",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "max-titanium",
+   "publicado": "2026-10-18",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-17",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Max Titanium ou Growth: whey e creatina comparados por dose, proteína e preço",
+    "proposto": "Max Titanium ou Growth: qual whey e qual creatina compensam?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Max Titanium ou Growth: qual whey e creatina compensam",
+    "proposto": "Max Titanium ou Growth: whey e creatina, qual compensa?"
+   },
+   "larguraPx": {
+    "atual": 586,
+    "proposto": 583
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 1887,
+    "cliques": 1,
+    "posicao": 8.04
+   },
+   "nota": "Sai a lista de critérios (dose, proteína e preço), que está no subtítulo. A pergunta é a dos comparativos de suplemento do lote 1. Na busca a ordem muda (\"whey e creatina, qual compensa?\") porque a pergunta do H1 media 597 px."
+  },
+  {
+   "slug": "max-titanium-ou-probiotica",
+   "grupo": "3.1",
+   "triagem": "Q",
+   "loja": "max-titanium+probiotica",
+   "publicado": "2026-10-16",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-15",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Max Titanium ou Probiótica: whey e creatina lado a lado (proteína por dose, preço por 100 g e cupom)",
+    "proposto": "Max Titanium ou Probiótica: qual whey e qual creatina escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Max Titanium ou Probiótica: qual whey e creatina escolher",
+    "proposto": "Max Titanium ou Probiótica: qual whey e creatina escolher?"
+   },
+   "larguraPx": {
+    "atual": 574,
+    "proposto": 585
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 790,
+    "cliques": 6,
+    "posicao": 5.6
+   },
+   "nota": "O H1 era \"lado a lado (proteína por dose, preço por 100 g e cupom)\" e passa a fazer a pergunta da busca. As duas são parceiras: fica \"escolher\"."
+  },
+  {
+   "slug": "fibermais-como-usar-em-receitas-e-bebidas",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "nestle-nutre",
+   "publicado": "2026-10-02",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-11-01",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "FiberMais Nestlé: como usar em receitas e bebidas quentes ou frias",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Como Usar FiberMais em Receitas e Bebidas: Guia Prático",
+    "proposto": "Como usar FiberMais em receitas e bebidas"
+   },
+   "larguraPx": {
+    "atual": 573,
+    "proposto": 434
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 205,
+    "cliques": 0,
+    "posicao": 6.24
+   },
+   "nota": "Sai \": Guia Prático\" e as maiúsculas. Guia de tarefa: a tarefa abre e basta."
+  },
+  {
+   "slug": "guia-linha-ninho-nestle-leite-vs-composto-lacteo",
+   "grupo": "3.1",
+   "triagem": "F",
+   "loja": "nestle-nutre",
+   "publicado": "2026-10-04",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": null,
+   "foraDaTrava": "acima de 600 px",
+   "title": {
+    "atual": "Leite Ninho: tipos, qual usar no bolo e onde comprar com desconto",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Leite Ninho: tipos, bolo, recheio e onde comprar com cupom",
+    "proposto": "Leite Ninho: tipos e qual usar no bolo e no recheio"
+   },
+   "larguraPx": {
+    "atual": 601,
+    "proposto": 493
+   },
+   "naCatracaDeLargura": true,
+   "gsc3Meses": {
+    "impressoes": 932,
+    "cliques": 4,
+    "posicao": 6.34
+   },
+   "nota": "Sai \"onde comprar com cupom\". \"Tipos\" fica: \"tipos de leite ninho\" é a consulta do artigo. Estava em 601 px e na lista da catraca: fora da trava."
+  },
+  {
+   "slug": "isosource-1-5-ou-trophic-1-5",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "nestle-nutre",
+   "publicado": "2026-10-17",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-16",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Isosource 1.5 ou Trophic 1.5: o que muda entre os dois rótulos e o preço por 1.000 kcal",
+    "proposto": "Isosource 1.5 ou Trophic 1.5: qual a diferença entre as duas fórmulas?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Isosource 1.5 ou Trophic 1.5: rótulo e preço",
+    "proposto": "Isosource 1.5 ou Trophic 1.5: qual a diferença?"
+   },
+   "larguraPx": {
+    "atual": 422,
+    "proposto": 451
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 284,
+    "cliques": 0,
+    "posicao": 5.03
+   },
+   "nota": "Fórmula de uso orientado: \"qual a diferença?\", sem \"qual escolher?\". Sai o método (rótulo, tabela, lado a lado)."
+  },
+  {
+   "slug": "nutren-a-z-ou-centrum",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "nestle-nutre",
+   "publicado": "2026-10-17",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-16",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Nutren A-Z ou Centrum A a Zinco: o que muda no rótulo de cada multivitamínico e quanto custa por dia",
+    "proposto": "Nutren A-Z ou Centrum A a Zinco: qual a diferença e quanto custa por dia?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Nutren A-Z ou Centrum: comparação pelo rótulo",
+    "proposto": "Nutren A-Z ou Centrum: qual a diferença e quanto custa?"
+   },
+   "larguraPx": {
+    "atual": 484,
+    "proposto": 568
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 363,
+    "cliques": 7,
+    "posicao": 4.46
+   },
+   "nota": "Multivitamínico: \"qual a diferença?\", sem \"qual escolher?\". Sai \"comparação pelo rótulo\"."
+  },
+  {
+   "slug": "nutren-protein-ou-whey",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "nestle-nutre",
+   "publicado": "2026-10-12",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-11-11",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Nutren Protein ou whey protein: qual a diferença e qual escolher?",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Nutren Protein ou whey: comparação com YoPRO e Senior",
+    "proposto": "Nutren Protein ou whey protein: qual a diferença?"
+   },
+   "larguraPx": {
+    "atual": 581,
+    "proposto": 492
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 2608,
+    "cliques": 30,
+    "posicao": 3.75
+   },
+   "nota": "A busca passa a fazer a pergunta do H1. \"Diferença\" é a palavra das consultas do artigo. YoPRO e Senior seguem no subtítulo."
+  },
+  {
+   "slug": "nutren-senior-ou-nutridrink",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "nestle-nutre",
+   "publicado": "2026-10-17",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-16",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Nutren Senior ou Nutridrink Protein Senior: o que muda entre os dois rótulos",
+    "proposto": "Nutren Senior ou Nutridrink Protein Senior: qual a diferença?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Nutren Senior ou Nutridrink: comparação de rótulo e preço",
+    "proposto": "Nutren Senior ou Nutridrink: qual a diferença?"
+   },
+   "larguraPx": {
+    "atual": 584,
+    "proposto": 452
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 2376,
+    "cliques": 30,
+    "posicao": 4.47
+   },
+   "nota": "Fórmula de uso orientado: \"qual a diferença?\", sem \"qual escolher?\". Sai o método (rótulo, tabela, lado a lado). \"Diferença\" e \"qual o melhor\" são as consultas do artigo; fico com \"qual a diferença?\" porque a indicação é do médico ou do nutricionista."
+  },
+  {
+   "slug": "nutren-senior-zero-lactose-ficha-tecnica",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "nestle-nutre",
+   "publicado": "2026-08-17",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-09-16",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Nutren Senior Zero Lactose: o que saber antes de comprar",
+    "proposto": "Nutren Senior Zero Lactose: sem sabor ou baunilha, como preparar e quanto rende a lata",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Nutren Senior Zero Lactose: o que saber antes de comprar",
+    "proposto": "Nutren Senior Zero Lactose: sem sabor ou baunilha?"
+   },
+   "larguraPx": {
+    "atual": 581,
+    "proposto": 517
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 505,
+    "cliques": 1,
+    "posicao": 7.97
+   },
+   "nota": "\"O que saber antes de comprar\" é o final de defesa. Entra o que a ficha responde: as duas versões, o preparo e o rendimento."
+  },
+  {
+   "slug": "creatina-probiotica-qual-compensa",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "probiotica",
+   "publicado": "2026-10-28",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-11-27",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Creatina Probiótica: qual versão compensa?",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Creatina Probiótica: qual versão compensa por grama",
+    "proposto": "Creatina Probiótica: qual versão compensa?"
+   },
+   "larguraPx": {
+    "atual": 533,
+    "proposto": 436
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 15,
+    "cliques": 0,
+    "posicao": 9.93
+   },
+   "nota": "Sai \"por grama\". A busca fica igual ao H1."
+  },
+  {
+   "slug": "probiotica-ou-dux",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "probiotica",
+   "publicado": "2026-10-20",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-19",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Probiótica ou Dux: whey e creatina comparados por dose, proteína e preço",
+    "proposto": "Probiótica ou Dux: qual whey e qual creatina compensam?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Probiótica ou Dux: whey e creatina por dose e preço",
+    "proposto": "Probiótica ou Dux: qual whey e creatina compensam?"
+   },
+   "larguraPx": {
+    "atual": 518,
+    "proposto": 529
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 215,
+    "cliques": 1,
+    "posicao": 5.02
+   },
+   "nota": "Sai a lista de critérios (dose, proteína e preço), que está no subtítulo. A pergunta é a dos comparativos de suplemento do lote 1."
+  },
+  {
+   "slug": "probiotica-ou-growth",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "probiotica",
+   "publicado": "2026-10-18",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-17",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Probiótica ou Growth: whey e creatina comparados por dose, proteína e preço",
+    "proposto": "Probiótica ou Growth: qual whey e qual creatina compensam?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Probiótica ou Growth: whey e creatina por dose",
+    "proposto": "Probiótica ou Growth: qual whey e creatina compensam?"
+   },
+   "larguraPx": {
+    "atual": 475,
+    "proposto": 567
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 415,
+    "cliques": 3,
+    "posicao": 5.24
+   },
+   "nota": "Sai a lista de critérios (dose, proteína e preço), que está no subtítulo. A pergunta é a dos comparativos de suplemento do lote 1."
+  },
+  {
+   "slug": "autobronzeador-skelt-qual-escolher",
+   "grupo": "3.1",
+   "triagem": "F",
+   "loja": "skelt",
+   "publicado": "2026-10-23",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-22",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Autobronzeador Skelt: qual escolher entre mousse, água, gel, bifásico e Dark",
+    "proposto": "Autobronzeador Skelt: mousse, água, gel, bifásico ou Dark, qual escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Autobronzeador Skelt: qual escolher (mousse, água ou Dark)",
+    "proposto": "Autobronzeador Skelt: mousse, água ou Dark?"
+   },
+   "larguraPx": {
+    "atual": 599,
+    "proposto": 458
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 397,
+    "cliques": 2,
+    "posicao": 6.25
+   },
+   "nota": "Escolha dentro da marca: as opções pelo nome e a pergunta, no lugar de \"qual escolher (…)\" ou \"qual escolher entre\". Na busca ficam três versões, pela largura."
+  },
+  {
+   "slug": "body-splash-skelt-qual-escolher",
+   "grupo": "3.1",
+   "triagem": "Q",
+   "loja": "skelt",
+   "publicado": "2026-10-23",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-22",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Body splash Skelt: qual escolher por fragrância, com hidratantes e kits",
+    "proposto": "Body splash Skelt: qual fragrância escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Body splash Skelt: qual escolher por fragrância",
+    "proposto": "Body splash Skelt: qual fragrância escolher?"
+   },
+   "larguraPx": {
+    "atual": 461,
+    "proposto": 432
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 159,
+    "cliques": 1,
+    "posicao": 9.09
+   },
+   "nota": "Sai \"por fragrância, com hidratantes e kits\". Quatro das fragrâncias não têm hidratante, então o H1 não promete os dois."
+  },
+  {
+   "slug": "bronzeado-instantaneo-skelt-ou-autobronzeador",
+   "grupo": "3.1",
+   "triagem": "Q",
+   "loja": "skelt",
+   "publicado": "2026-10-30",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-29",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Bronzeado instantâneo Skelt: qual usar para hoje (e o que muda do autobronzeador)",
+    "proposto": "Bronzeado instantâneo ou autobronzeador Skelt: qual usar para hoje e qual para a semana?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Bronzeado instantâneo ou autobronzeador Skelt: qual usar",
+    "proposto": "Skelt: bronzeado instantâneo ou autobronzeador?"
+   },
+   "larguraPx": {
+    "atual": 580,
+    "proposto": 497
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 120,
+    "cliques": 1,
+    "posicao": 5.62
+   },
+   "nota": "A pergunta com ponto de interrogação passava de 590 px: a marca abre e a pergunta fica curta. O H1 troca os parênteses pela pergunta inteira."
+  },
+  {
+   "slug": "hidratante-corporal-skelt-qual-fragrancia",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "skelt",
+   "publicado": "2026-10-29",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-28",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Hidratante corporal Skelt: qual fragrância escolher e quanto sai por 100 g",
+    "proposto": "Hidratante corporal Skelt: qual fragrância escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Hidratante corporal Skelt: fragrância e preço por 100 g",
+    "proposto": "Hidratante corporal Skelt: qual fragrância escolher?"
+   },
+   "larguraPx": {
+    "atual": 541,
+    "proposto": 508
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 22,
+    "cliques": 0,
+    "posicao": 12.77
+   },
+   "nota": "Sai \"preço por 100 g\" e \"quanto sai por 100 g\", que é o método e está no subtítulo."
+  },
+  {
+   "slug": "skelt-ou-best-bronze",
+   "grupo": "3.1",
+   "triagem": "Q",
+   "loja": "skelt",
+   "publicado": "2026-10-23",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-22",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Skelt ou Best Bronze: qual autobronzeador escolher (mousse, transparente e preço por ml)",
+    "proposto": "Skelt ou Best Bronze: qual autobronzeador escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Skelt ou Best Bronze: qual autobronzeador escolher",
+    "proposto": "Skelt ou Best Bronze: qual autobronzeador escolher?"
+   },
+   "larguraPx": {
+    "atual": 513,
+    "proposto": 524
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 150,
+    "cliques": 2,
+    "posicao": 4.89
+   },
+   "nota": "Sai \"(mousse, transparente e preço por ml)\" do H1."
+  },
+  {
+   "slug": "kit-toda-up-quando-compensa",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "toda-up",
+   "publicado": "2026-10-31",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-30",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Kits da Toda Up: quando compensam (conta por peça)",
+    "proposto": "Kits da Toda Up: quando compensam mais que as peças avulsas?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Kits Toda Up: quando compensam (conta por peça)",
+    "proposto": "Kits Toda Up: quando compensam mais que o avulso?"
+   },
+   "larguraPx": {
+    "atual": 508,
+    "proposto": 531
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 3,
+    "cliques": 0,
+    "posicao": 6.33
+   },
+   "nota": "Sai \"(conta por peça)\"."
+  },
+  {
+   "slug": "yesstyle-e-confiavel",
+   "grupo": "3.1",
+   "triagem": "M",
+   "loja": "yesstyle",
+   "publicado": "2026-08-02",
+   "familia": true,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-09-01",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "YesStyle é confiável? O que observar antes de comprar",
+    "proposto": "YesStyle é confiável? De onde é a loja, se os produtos são originais e como é a devolução",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "YesStyle é confiável? Dados da empresa e o que conferir",
+    "proposto": "YesStyle é confiável? De onde é, originais e devolução"
+   },
+   "larguraPx": {
+    "atual": 563,
+    "proposto": 536
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 378,
+    "cliques": 3,
+    "posicao": 7.62
+   },
+   "nota": "Saem \"o que conferir\" e \"O que observar antes de comprar\". Entram as três dúvidas que o artigo responde. \"YesStyle é confiável\" é a consulta do artigo e fica."
+  },
+  {
+   "slug": "yesstyle-ou-olive-young",
+   "grupo": "3.1",
+   "triagem": "C",
+   "loja": "yesstyle",
+   "publicado": "2026-10-21",
+   "familia": true,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-20",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "YesStyle ou Olive Young: quem entrega no seu país, frete, imposto e devolução",
+    "proposto": "YesStyle ou Olive Young: qual entrega no seu país e qual escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "YesStyle ou Olive Young: entrega, frete e devolução",
+    "proposto": "YesStyle ou Olive Young: qual entrega no seu país?"
+   },
+   "larguraPx": {
+    "atual": 515,
+    "proposto": 503
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 68,
+    "cliques": 2,
+    "posicao": 7.13
+   },
+   "nota": "Sai \"entrega, frete e devolução\". A primeira dúvida do artigo é quem entrega no país de quem lê."
+  },
+  {
+   "slug": "yesstyle-ou-stylevana",
+   "grupo": "3.1",
+   "triagem": "C",
+   "loja": "yesstyle",
+   "publicado": "2026-10-13",
+   "familia": true,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-12",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "YesStyle ou Stylevana: entrega, frete, imposto e devolução lado a lado, com Olive Young, StyleKorean e Jolse",
+    "proposto": "YesStyle, Stylevana, Olive Young, StyleKorean ou Jolse: quem entrega no Brasil e em Portugal?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "YesStyle ou Stylevana: frete, prazo e devolução por país",
+    "proposto": "YesStyle ou Stylevana: quem entrega no Brasil?"
+   },
+   "larguraPx": {
+    "atual": 553,
+    "proposto": 467
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 301,
+    "cliques": 0,
+    "posicao": 7.92
+   },
+   "nota": "Sai \"frete, prazo e devolução por país\" e \"lado a lado\". O artigo não escolhe entre as duas: responde quem entrega em cada país. Em Portugal as cinco entregam, então a dúvida da busca é o Brasil; o H1 nomeia as cinco lojas e os dois países."
+  },
+  {
+   "slug": "cookies-sem-acucar-belive",
+   "grupo": "3.2",
+   "triagem": "Q",
+   "loja": "belive",
+   "publicado": "2026-10-28",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-27",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Cookies sem açúcar da Belive: qual sabor escolher e quanto sai cada um",
+    "proposto": "Cookies sem açúcar da Belive: qual sabor escolher e quanto sai cada um?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Cookies sem açúcar da Belive: qual sabor e quanto sai",
+    "proposto": "Cookies sem açúcar da Belive: qual sabor e quanto sai?"
+   },
+   "larguraPx": {
+    "atual": 534,
+    "proposto": 545
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 10,
+    "cliques": 0,
+    "posicao": 9.6
+   },
+   "nota": "Só forma. Nos dois: entra o ponto de interrogação."
+  },
+  {
+   "slug": "black-skull-mercado-livre-ou-site",
+   "grupo": "3.2",
+   "triagem": "Q",
+   "loja": "black-skull",
+   "publicado": "2026-10-27",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-26",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Black Skull no Mercado Livre ou no site: onde sai mais barato",
+    "proposto": "Black Skull no Mercado Livre ou no site: onde sai mais barato?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Black Skull: Mercado Livre ou site, onde sai mais barato",
+    "proposto": "Black Skull: Mercado Livre ou site, onde sai mais barato?"
+   },
+   "larguraPx": {
+    "atual": 543,
+    "proposto": 554
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 40,
+    "cliques": 0,
+    "posicao": 7.08
+   },
+   "nota": "Só forma. Nos dois: entra o ponto de interrogação."
+  },
+  {
+   "slug": "pre-treino-black-skull-bope-ou-bone-crusher",
+   "grupo": "3.2",
+   "triagem": "Q",
+   "loja": "black-skull",
+   "publicado": "2026-10-23",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-11-22",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Pré-treino Black Skull: BOPE ou Bone Crusher, qual escolher?",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Pré-treino Black Skull: BOPE ou Bone Crusher",
+    "proposto": "Pré-treino Black Skull: BOPE ou Bone Crusher?"
+   },
+   "larguraPx": {
+    "atual": 449,
+    "proposto": 460
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 187,
+    "cliques": 2,
+    "posicao": 3.39
+   },
+   "nota": "Só forma. Busca: entra o ponto de interrogação."
+  },
+  {
+   "slug": "black-skull-ou-max-titanium",
+   "grupo": "3.2",
+   "triagem": "Q",
+   "loja": "black-skull+max-titanium",
+   "publicado": "2026-10-16",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-11-15",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Black Skull ou Max Titanium: qual whey e qual creatina comprar?",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Black Skull ou Max Titanium: qual whey e creatina comprar",
+    "proposto": "Black Skull ou Max Titanium: qual whey e creatina comprar?"
+   },
+   "larguraPx": {
+    "atual": 575,
+    "proposto": 586
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 767,
+    "cliques": 5,
+    "posicao": 4.67
+   },
+   "nota": "Só forma. Busca: entra o ponto de interrogação."
+  },
+  {
+   "slug": "glutamina-qual-escolher-black-skull-max-probiotica",
+   "grupo": "3.2",
+   "triagem": "Q",
+   "loja": "black-skull+max-titanium+probiotica",
+   "publicado": "2026-10-30",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-11-29",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Glutamina: Black Skull, Max Titanium ou Probiótica, qual compensa?",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Glutamina: qual compensa, Black Skull, Max ou Probiótica",
+    "proposto": "Glutamina: Black Skull, Max ou Probiótica, qual compensa?"
+   },
+   "larguraPx": {
+    "atual": 565,
+    "proposto": 576
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 5,
+    "cliques": 0,
+    "posicao": 8
+   },
+   "nota": "Só forma. Busca: a pergunta ganha o ponto de interrogação e a ordem direta."
+  },
+  {
+   "slug": "clea-store-mercado-livre-ou-site",
+   "grupo": "3.2",
+   "triagem": "Q",
+   "loja": "clea-store",
+   "publicado": "2026-10-20",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-19",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Cléa Store no Mercado Livre ou no site: onde sai mais barato",
+    "proposto": "Cléa Store no Mercado Livre ou no site: onde sai mais barato?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Cléa Store: Mercado Livre ou site, onde sai mais barato",
+    "proposto": "Cléa Store: Mercado Livre ou site, onde sai mais barato?"
+   },
+   "larguraPx": {
+    "atual": 544,
+    "proposto": 555
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 131,
+    "cliques": 2,
+    "posicao": 11.13
+   },
+   "nota": "Só forma. Nos dois: entra o ponto de interrogação."
+  },
+  {
+   "slug": "poltrona-damie-e-boa",
+   "grupo": "3.2",
+   "triagem": "F",
+   "loja": "damie",
+   "publicado": "2026-07-21",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-08-20",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Poltrona Damie é boa? Minha experiência com a nova versão 2.0",
+    "proposto": "Poltrona DAMIE é boa? Minha experiência com a nova versão 2.0",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Poltrona Damie é boa? Minha experiência com a versão 2.0",
+    "proposto": "Poltrona DAMIE é boa? Minha experiência com a versão 2.0"
+   },
+   "larguraPx": {
+    "atual": 584,
+    "proposto": 587
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 2155,
+    "cliques": 35,
+    "posicao": 7.37
+   },
+   "nota": "Só forma. Nos dois: DAMIE na grafia da marca."
+  },
+  {
+   "slug": "poltrona-levita-o-topo-da-tecnologia-e-conforto",
+   "grupo": "3.2",
+   "triagem": "F",
+   "loja": "damie",
+   "publicado": "2026-04-18",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-05-18",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Poltrona Levita Damie: vale pagar pelos dois motores?",
+    "proposto": "Poltrona Levita DAMIE: vale pagar pelos dois motores?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Poltrona Levita Damie: vale a pena pelos dois motores?",
+    "proposto": "Poltrona Levita DAMIE: vale a pena pelos dois motores?"
+   },
+   "larguraPx": {
+    "atual": 545,
+    "proposto": 548
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 42,
+    "cliques": 0,
+    "posicao": 9.24
+   },
+   "nota": "Só forma. Nos dois: DAMIE na grafia da marca."
+  },
+  {
+   "slug": "poltronas-reclinaveis-damie-vale-o-investimento",
+   "grupo": "3.2",
+   "triagem": "F",
+   "loja": "damie",
+   "publicado": "2026-04-17",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-05-17",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Poltrona reclinável DAMIE vale o investimento? Uso diário, tecido e amamentação",
+    "proposto": null,
+    "doLote2": true
+   },
+   "seoTitle": {
+    "atual": "Poltrona reclinável Damie vale a pena? Mais de 1 ano",
+    "proposto": "Poltrona reclinável DAMIE vale a pena? Mais de 1 ano"
+   },
+   "larguraPx": {
+    "atual": 517,
+    "proposto": 520
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 64,
+    "cliques": 3,
+    "posicao": 7.88
+   },
+   "nota": "Só forma. Busca: DAMIE na grafia da marca."
+  },
+  {
+   "slug": "sofa-na-caixa-inflow-ou-damie",
+   "grupo": "3.2",
+   "triagem": "Q",
+   "loja": "damie",
+   "publicado": "2026-10-14",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-13",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Sofá na Caixa, Inflow ou DAMIE: qual a diferença e qual escolher",
+    "proposto": "Sofá na Caixa, Inflow ou DAMIE: qual a diferença e qual escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Sofá na Caixa, Inflow ou DAMIE: diferença e qual escolher",
+    "proposto": "Sofá na Caixa, Inflow ou DAMIE: diferença e qual escolher?"
+   },
+   "larguraPx": {
+    "atual": 568,
+    "proposto": 579
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 125,
+    "cliques": 3,
+    "posicao": 5.49
+   },
+   "nota": "Só forma. Nos dois: entra o ponto de interrogação."
+  },
+  {
+   "slug": "valley-inflow-ou-damie",
+   "grupo": "3.2",
+   "triagem": "Q",
+   "loja": "damie",
+   "publicado": "2026-10-26",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-25",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Valley Modular, Inflow ou DAMIE: qual a diferença e qual escolher",
+    "proposto": "Valley Modular, Inflow ou DAMIE: qual a diferença e qual escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Valley Modular, Inflow ou DAMIE: qual escolher",
+    "proposto": "Valley Modular, Inflow ou DAMIE: qual escolher?"
+   },
+   "larguraPx": {
+    "atual": 462,
+    "proposto": 473
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 99,
+    "cliques": 4,
+    "posicao": 6.04
+   },
+   "nota": "Só forma. Nos dois: entra o ponto de interrogação."
+  },
+  {
+   "slug": "assinatura-dolce-gusto-como-funciona",
+   "grupo": "3.2",
+   "triagem": "F",
+   "loja": "dolce-gusto",
+   "publicado": "2026-08-03",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-09-02",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Assinatura Dolce Gusto: como funciona, regras e como cancelar",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Assinatura Dolce Gusto: Como Funciona e Como Cancelar",
+    "proposto": "Assinatura Dolce Gusto: como funciona e como cancelar"
+   },
+   "larguraPx": {
+    "atual": 579,
+    "proposto": 563
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 501,
+    "cliques": 2,
+    "posicao": 8.01
+   },
+   "nota": "Só forma. Busca: minúsculas no lugar das maiúsculas em cada palavra."
+  },
+  {
+   "slug": "assinatura-dolce-gusto-vale-a-pena",
+   "grupo": "3.2",
+   "triagem": "F",
+   "loja": "dolce-gusto",
+   "publicado": "2026-10-05",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-11-04",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Assinatura Dolce Gusto vale a pena? Valor, cupom CECI e máquina grátis",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Assinatura Dolce Gusto Vale a Pena? Valor e Máquina Grátis",
+    "proposto": "Assinatura Dolce Gusto vale a pena? Valor e máquina grátis"
+   },
+   "larguraPx": {
+    "atual": 593,
+    "proposto": 587
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 214,
+    "cliques": 3,
+    "posicao": 7.18
+   },
+   "nota": "Só forma. Busca: minúsculas no lugar das maiúsculas em cada palavra."
+  },
+  {
+   "slug": "dolce-gusto-mini-me-2-0-vale-a-pena",
+   "grupo": "3.2",
+   "triagem": "M",
+   "loja": "dolce-gusto",
+   "publicado": "2026-08-12",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-09-11",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "NESCAFÉ Dolce Gusto Mini Me 2.0 é Boa? Teste Real",
+    "proposto": "NESCAFÉ Dolce Gusto Mini Me 2.0 é boa? Teste real",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "NESCAFÉ Dolce Gusto Mini Me 2.0 é Boa? Review Real",
+    "proposto": "NESCAFÉ Dolce Gusto Mini Me 2.0 é boa? Review real"
+   },
+   "larguraPx": {
+    "atual": 538,
+    "proposto": 533
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 1182,
+    "cliques": 16,
+    "posicao": 7.27
+   },
+   "nota": "Só forma. Nos dois: minúsculas no lugar das maiúsculas em cada palavra."
+  },
+  {
+   "slug": "vps-ou-hospedagem-compartilhada-qual-escolher",
+   "grupo": "3.2",
+   "triagem": "Q",
+   "loja": "hostinger",
+   "publicado": "2026-10-28",
+   "familia": true,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-27",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "VPS ou hospedagem compartilhada: qual compensa para o seu site na Hostinger",
+    "proposto": "VPS ou hospedagem compartilhada: qual compensa para o seu site na Hostinger?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "VPS ou hospedagem compartilhada: qual escolher",
+    "proposto": "VPS ou hospedagem compartilhada: qual escolher?"
+   },
+   "larguraPx": {
+    "atual": 497,
+    "proposto": 508
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 93,
+    "cliques": 0,
+    "posicao": 27.51
+   },
+   "nota": "Só forma. Nos dois: entra o ponto de interrogação."
+  },
+  {
+   "slug": "melatonina-gummy-iws-para-que-serve-como-tomar",
+   "grupo": "3.2",
+   "triagem": "F",
+   "loja": "i-wanna-sleep",
+   "publicado": "2026-08-26",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-09-25",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Melatonina Gummy IWS: para que serve, como tomar e cuidados",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Melatonina Gummy IWS: Para que Serve e Como Tomar",
+    "proposto": "Melatonina Gummy IWS: para que serve e como tomar"
+   },
+   "larguraPx": {
+    "atual": 551,
+    "proposto": 541
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 321,
+    "cliques": 2,
+    "posicao": 7.85
+   },
+   "nota": "Só forma. Busca: minúsculas no lugar das maiúsculas em cada palavra."
+  },
+  {
+   "slug": "insider-mercado-livre-ou-site",
+   "grupo": "3.2",
+   "triagem": "Q",
+   "loja": "insider",
+   "publicado": "2026-10-27",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-26",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Insider no Mercado Livre ou no site: onde sai mais barato",
+    "proposto": "Insider no Mercado Livre ou no site: onde sai mais barato?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Insider: Mercado Livre ou site, onde sai mais barato",
+    "proposto": "Insider: Mercado Livre ou site, onde sai mais barato?"
+   },
+   "larguraPx": {
+    "atual": 507,
+    "proposto": 518
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 80,
+    "cliques": 0,
+    "posicao": 8.5
+   },
+   "nota": "Só forma. Nos dois: entra o ponto de interrogação."
+  },
+  {
+   "slug": "undershirt-insider-qual-escolher-funciona",
+   "grupo": "3.2",
+   "triagem": "Q",
+   "loja": "insider",
+   "publicado": "2026-10-20",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-19",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Undershirt Insider: Leve, Moderado ou Block, qual escolher para o seu nível de suor",
+    "proposto": "Undershirt Insider: Leve, Moderado ou Block, qual escolher para o seu nível de suor?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Undershirt Insider: Leve, Moderado ou Block",
+    "proposto": "Undershirt Insider: Leve, Moderado ou Block?"
+   },
+   "larguraPx": {
+    "atual": 438,
+    "proposto": 450
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 107,
+    "cliques": 3,
+    "posicao": 8.48
+   },
+   "nota": "Só forma. Nos dois: entra o ponto de interrogação."
+  },
+  {
+   "slug": "jogo-americano-tecido-tamanho-cor",
+   "grupo": "3.2",
+   "triagem": "Q",
+   "loja": "letseatit",
+   "publicado": "2026-10-29",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-28",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Jogo americano de tecido: qual tamanho e cor escolher",
+    "proposto": "Jogo americano de tecido: qual tamanho e cor escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Jogo americano de tecido: qual tamanho e cor escolher",
+    "proposto": "Jogo americano de tecido: qual tamanho e cor escolher?"
+   },
+   "larguraPx": {
+    "atual": 553,
+    "proposto": 564
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 312,
+    "cliques": 1,
+    "posicao": 6.97
+   },
+   "nota": "Só forma. Nos dois: entra o ponto de interrogação."
+  },
+  {
+   "slug": "le-creuset-qual-tamanho-escolher",
+   "grupo": "3.2",
+   "triagem": "Q",
+   "loja": "letseatit",
+   "publicado": "2026-10-26",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-25",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Le Creuset 20 ou 24 cm: qual tamanho escolher (e quando o buffet faz sentido)",
+    "proposto": "Le Creuset 20 ou 24 cm: qual tamanho escolher e quando o buffet faz sentido?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Le Creuset 20 ou 24 cm: qual tamanho escolher",
+    "proposto": "Le Creuset 20 ou 24 cm: qual tamanho escolher?"
+   },
+   "larguraPx": {
+    "atual": 472,
+    "proposto": 483
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 84,
+    "cliques": 0,
+    "posicao": 7.7
+   },
+   "nota": "Só forma. Busca: entra o ponto de interrogação. H1: a pergunta ganha o ponto de interrogação e a ordem direta."
+  },
+  {
+   "slug": "pre-treino-max-titanium-horus-ou-egide",
+   "grupo": "3.2",
+   "triagem": "Q",
+   "loja": "max-titanium",
+   "publicado": "2026-10-28",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-11-27",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Pré-treino Max Titanium: Hórus, Égide ou Night Train, qual escolher?",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Pré-treino Max Titanium: Hórus, Égide ou Night Train",
+    "proposto": "Pré-treino Max Titanium: Hórus, Égide ou Night Train?"
+   },
+   "larguraPx": {
+    "atual": 519,
+    "proposto": 530
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 578,
+    "cliques": 3,
+    "posicao": 7.17
+   },
+   "nota": "Só forma. Busca: entra o ponto de interrogação."
+  },
+  {
+   "slug": "monodose-probiotica-sache-ou-pote",
+   "grupo": "3.2",
+   "triagem": "Q",
+   "loja": "probiotica",
+   "publicado": "2026-10-28",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-11-27",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Monodose Probiótica: sachê ou pote, qual compensa?",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Monodose Probiótica: sachê ou pote, qual compensa",
+    "proposto": "Monodose Probiótica: sachê ou pote, qual compensa?"
+   },
+   "larguraPx": {
+    "atual": 526,
+    "proposto": 537
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 26,
+    "cliques": 0,
+    "posicao": 9.31
+   },
+   "nota": "Só forma. Busca: entra o ponto de interrogação."
+  },
+  {
+   "slug": "skinup-ou-cotton-up-toda-up",
+   "grupo": "3.2",
+   "triagem": "Q",
+   "loja": "toda-up",
+   "publicado": "2026-10-31",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-30",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "SkinUp ou Cotton Up: segunda pele ou algodão, qual escolher na Toda Up",
+    "proposto": "SkinUp ou Cotton Up: segunda pele ou algodão, qual escolher na Toda Up?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Toda Up: SkinUp ou Cotton Up, segunda pele ou algodão",
+    "proposto": "Toda Up: SkinUp ou Cotton Up, segunda pele ou algodão?"
+   },
+   "larguraPx": {
+    "atual": 558,
+    "proposto": 569
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 36,
+    "cliques": 0,
+    "posicao": 8.67
+   },
+   "nota": "Só forma. Nos dois: entra o ponto de interrogação."
+  },
+  {
+   "slug": "sutia-toda-up-qual-escolher",
+   "grupo": "3.2",
+   "triagem": "Q",
+   "loja": "toda-up",
+   "publicado": "2026-10-30",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-11-29",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Sutiã Toda Up: Comfort Up, Comfort Line ou Comfort Slim, qual escolher",
+    "proposto": "Sutiã Toda Up: Comfort Up, Comfort Line ou Comfort Slim, qual escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Sutiã Toda Up: Comfort Up, Line ou Slim, qual escolher",
+    "proposto": "Sutiã Toda Up: Comfort Up, Line ou Slim, qual escolher?"
+   },
+   "larguraPx": {
+    "atual": 536,
+    "proposto": 547
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 54,
+    "cliques": 2,
+    "posicao": 6.94
+   },
+   "nota": "Só forma. Nos dois: entra o ponto de interrogação."
+  },
+  {
+   "slug": "dolce-gusto-capsulas-compativeis-guia",
+   "grupo": "3.3",
+   "triagem": "F",
+   "loja": "dolce-gusto",
+   "publicado": "2026-09-30",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "liberaEm": null,
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Cápsulas Compatíveis com Dolce Gusto: O Que Serve na Sua Máquina",
+    "proposto": "Cápsulas compatíveis com Dolce Gusto: o que serve na sua máquina",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Cápsulas compatíveis Dolce Gusto: Original e NEO",
+    "proposto": null
+   },
+   "larguraPx": {
+    "atual": 501,
+    "proposto": null
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 888,
+    "cliques": 9,
+    "posicao": 8.04
+   },
+   "nota": "Só forma. H1: minúsculas no lugar das maiúsculas em cada palavra."
+  },
+  {
+   "slug": "dolce-gusto-e-confiavel",
+   "grupo": "3.3",
+   "triagem": "M",
+   "loja": "dolce-gusto",
+   "publicado": "2026-07-14",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "liberaEm": null,
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Dolce Gusto é confiável? O que observar antes de comprar",
+    "proposto": "Dolce Gusto é confiável? CNPJ da Nestlé, prazo de entrega, devolução e assistência das máquinas",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Dolce Gusto é confiável? CNPJ, entrega e assistência",
+    "proposto": null
+   },
+   "larguraPx": {
+    "atual": 529,
+    "proposto": null
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 210,
+    "cliques": 0,
+    "posicao": 8.72
+   },
+   "nota": "Só o H1: sai \"O que observar antes de comprar\" e entra a lista de provas que a busca já traz. \"Devolução\", e não \"trocas\", porque é do que o artigo trata."
+  },
+  {
+   "slug": "nestle-nutre-e-confiavel",
+   "grupo": "3.3",
+   "triagem": "M",
+   "loja": "nestle-nutre",
+   "publicado": "2026-08-05",
+   "familia": false,
+   "decisao": "Trocar o H1",
+   "liberaEm": null,
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Nestlé Nutre é confiável? O que observar antes de comprar",
+    "proposto": "Nestlé Nutre é confiável? É a loja oficial da Nestlé: CNPJ, SAC, entrega e devolução",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Nestlé Nutre é confiável? É a loja oficial da Nestlé",
+    "proposto": null
+   },
+   "larguraPx": {
+    "atual": 486,
+    "proposto": null
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 1402,
+    "cliques": 6,
+    "posicao": 8.28
+   },
+   "nota": "Só o H1: sai \"O que observar antes de comprar\". A resposta da busca (\"é a loja oficial da Nestlé\") entra, com as provas."
+  },
+  {
+   "slug": "adaptogen-ou-dux",
+   "grupo": "3.4",
+   "triagem": "M",
+   "loja": "adaptogen",
+   "publicado": "2026-11-18",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-18",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Adaptogen ou Dux: whey comparado por dose, proteína e preço",
+    "proposto": "Adaptogen ou Dux: qual whey compensa?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Adaptogen ou Dux: qual whey, por dose, proteína e preço",
+    "proposto": "Adaptogen ou Dux: qual whey compensa?"
+   },
+   "larguraPx": {
+    "atual": 570,
+    "proposto": 416
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Sai \"por dose, proteína e preço\". O artigo decide pelo custo por 100 g de proteína com o cupom, e o quadro \"Leve se / Passe se\" sustenta a pergunta."
+  },
+  {
+   "slug": "adaptogen-ou-growth",
+   "grupo": "3.4",
+   "triagem": "C",
+   "loja": "adaptogen",
+   "publicado": "2026-11-18",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-18",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Adaptogen ou Growth: preço dos wheys, lactose e outras proteínas",
+    "proposto": "Adaptogen ou Growth: qual whey compensa?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Adaptogen ou Growth: preço dos wheys e lactose",
+    "proposto": "Adaptogen ou Growth: qual whey compensa?"
+   },
+   "larguraPx": {
+    "atual": 498,
+    "proposto": 454
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Sai \"preço dos wheys e lactose\". Mesma pergunta do Adaptogen ou Dux."
+  },
+  {
+   "slug": "tasty-iso-adaptogen-vale-a-pena",
+   "grupo": "3.4",
+   "triagem": "M",
+   "loja": "adaptogen",
+   "publicado": "2026-11-21",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-12-21",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Tasty Iso da Adaptogen vale a pena? Para quem compensa pagar mais pelo whey isolado",
+    "proposto": null,
+    "doLote2": true
+   },
+   "seoTitle": {
+    "atual": "Tasty Iso da Adaptogen vale a pena? Rótulo e preço",
+    "proposto": "Whey isolado Tasty Iso da Adaptogen vale a pena?"
+   },
+   "larguraPx": {
+    "atual": 511,
+    "proposto": 499
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Sai \"Rótulo e preço\". \"Whey isolado\" entra na busca porque é o recorte do H1 do lote 2 (\"pagar mais pelo whey isolado\")."
+  },
+  {
+   "slug": "arm-fitness-e-boa",
+   "grupo": "3.4",
+   "triagem": "C",
+   "loja": "arm-fitness",
+   "publicado": "2026-12-01",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-12-31",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Arm Fitness é boa? Leggings, tops e conjuntos de treino: para quem vale a pena",
+    "proposto": null,
+    "doLote2": true
+   },
+   "seoTitle": {
+    "atual": "Arm Fitness é boa? Tecidos, medidas e preços",
+    "proposto": "Arm Fitness é boa? Leggings, tops e conjuntos de treino"
+   },
+   "larguraPx": {
+    "atual": 459,
+    "proposto": 556
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Sai \"Tecidos, medidas e preços\". A busca lista os produtos do H1 do lote 2."
+  },
+  {
+   "slug": "arm-fitness-ou-donna-carioca",
+   "grupo": "3.4",
+   "triagem": "C",
+   "loja": "arm-fitness",
+   "publicado": "2026-12-01",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-31",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Arm Fitness ou Donna Carioca? Compare preços, tecidos e tamanhos",
+    "proposto": "Arm Fitness ou Donna Carioca: qual escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Arm Fitness ou Donna Carioca? Preços, tecidos e tamanhos",
+    "proposto": "Arm Fitness ou Donna Carioca: qual escolher?"
+   },
+   "larguraPx": {
+    "atual": 591,
+    "proposto": 454
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Sai \"Preços, tecidos e tamanhos\". O quadro decide."
+  },
+  {
+   "slug": "bagaggio-ou-sestini-qual-mala-compensa",
+   "grupo": "3.4",
+   "triagem": "Q",
+   "loja": "bagaggio",
+   "publicado": "2026-11-15",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-15",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Bagaggio ou Sestini: qual mala compensa, tamanho por tamanho",
+    "proposto": "Bagaggio ou Sestini: qual mala compensa em cada tamanho?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Bagaggio ou Sestini: qual mala compensa por tamanho",
+    "proposto": "Bagaggio ou Sestini: qual mala compensa?"
+   },
+   "larguraPx": {
+    "atual": 541,
+    "proposto": 419
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Sai \"por tamanho\" e \"tamanho por tamanho\", que é o método. No H1 fica \"em cada tamanho\", que é o que o artigo responde."
+  },
+  {
+   "slug": "barbours-ou-wepink",
+   "grupo": "3.4",
+   "triagem": "M",
+   "loja": "barbours",
+   "publicado": "2026-11-23",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-23",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Barbour's ou Wepink: body splash de 200 ml, preço por ml e o que cada ficha informa",
+    "proposto": "Barbour's ou Wepink: qual body splash escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Barbour's ou Wepink: body splash, preço por ml",
+    "proposto": "Barbour's ou Wepink: qual body splash escolher?"
+   },
+   "larguraPx": {
+    "atual": 471,
+    "proposto": 482
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Saem \"preço por ml\" e \"o que cada ficha informa\". O quadro decide entre os dois."
+  },
+  {
+   "slug": "baw-clothing-e-boa",
+   "grupo": "3.4",
+   "triagem": "C",
+   "loja": "baw",
+   "publicado": "2026-11-16",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-12-16",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "BAW Clothing é boa? Camisetas e moletons de streetwear: para quem vale a pena",
+    "proposto": null,
+    "doLote2": true
+   },
+   "seoTitle": {
+    "atual": "BAW Clothing é boa? Tecidos, tamanhos e troca",
+    "proposto": "BAW Clothing é boa? Camisetas e moletons de streetwear"
+   },
+   "larguraPx": {
+    "atual": 477,
+    "proposto": 580
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Sai \"Tecidos, tamanhos e troca\". A busca lista os produtos do H1 do lote 2."
+  },
+  {
+   "slug": "baw-ou-carnan",
+   "grupo": "3.4",
+   "triagem": "C",
+   "loja": "baw",
+   "publicado": "2026-11-23",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-12-23",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "BAW ou Carnan? Se vestir com estilo não precisa custar uma fortuna",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "BAW ou Carnan? Preço de tabela e o que cada uma vende",
+    "proposto": "BAW ou Carnan: qual escolher?"
+   },
+   "larguraPx": {
+    "atual": 576,
+    "proposto": 310
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Só a busca: sai \"Preço de tabela e o que cada uma vende\". O H1 é texto do Bruno (PR #1408) e fica."
+  },
+  {
+   "slug": "baw-ou-pace",
+   "grupo": "3.4",
+   "triagem": "C",
+   "loja": "baw",
+   "publicado": "2026-11-21",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-12-21",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "BAW ou Pace: qual marca de streetwear escolher?",
+    "proposto": null,
+    "doLote2": true
+   },
+   "seoTitle": {
+    "atual": "BAW ou Pace? Preço, tênis e para quem é cada uma",
+    "proposto": "BAW ou Pace: qual marca de streetwear escolher?"
+   },
+   "larguraPx": {
+    "atual": 515,
+    "proposto": 499
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "A busca passa a fazer a pergunta do H1 do lote 2."
+  },
+  {
+   "slug": "pao-sem-gluten-belive",
+   "grupo": "3.4",
+   "triagem": "M",
+   "loja": "belive",
+   "publicado": "2026-12-02",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2027-01-01",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Pão sem glúten Belive: tabela nutricional, ingredientes e preço de cada pão",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Pão sem glúten Belive: rótulo e preço por 100 g",
+    "proposto": "Pão sem glúten Belive: tabela nutricional e preço por pão"
+   },
+   "larguraPx": {
+    "atual": 467,
+    "proposto": 562
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Ficha de produto: \"rótulo\" vira o que o H1 já lista (tabela nutricional e preço de cada pão)."
+  },
+  {
+   "slug": "salgadinho-proteico-qual-escolher",
+   "grupo": "3.4",
+   "triagem": "Q",
+   "loja": "belive+mais-mu",
+   "publicado": "2026-11-14",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-14",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Salgadinho proteico: qual escolher por preço e composição",
+    "proposto": "Salgadinho proteico: Belive ou Mais Mu, qual escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Salgadinho proteico: qual escolher",
+    "proposto": "Salgadinho proteico: Belive ou Mais Mu, qual escolher?"
+   },
+   "larguraPx": {
+    "atual": 342,
+    "proposto": 541
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Sai \"por preço e composição\" e entram as duas marcas comparadas."
+  },
+  {
+   "slug": "bbs-biobio-blush-batom-sombra-fps-63",
+   "grupo": "3.4",
+   "triagem": "M",
+   "loja": "biobio",
+   "publicado": "2026-11-28",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-28",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "BBS BioBio (Blush, Batom e Sombra FPS 63): como escolher a cor, o que diz o rótulo e quando o kit compensa",
+    "proposto": "BBS BioBio (Blush, Batom e Sombra FPS 63): como escolher a cor e quando o kit compensa",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "BBS BioBio FPS 63: cores, rótulo e conta dos kits",
+    "proposto": "BBS BioBio FPS 63: cores e quando o kit compensa"
+   },
+   "larguraPx": {
+    "atual": 475,
+    "proposto": 499
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Sai \"o que diz o rótulo\" do H1 e \"rótulo e conta dos kits\" da busca. Ficam a cor e a conta do kit, que são os dois capítulos que decidem."
+  },
+  {
+   "slug": "bcaa-black-skull-qual-escolher",
+   "grupo": "3.4",
+   "triagem": "M",
+   "loja": "black-skull",
+   "publicado": "2026-12-01",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-31",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "BCAA 2400 ou 9EAA Black Skull: aminoácidos, tabela e preço por porção",
+    "proposto": "BCAA 2400 ou 9EAA Black Skull: qual escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "BCAA 2400 ou 9EAA Black Skull: tabela e preço por porção",
+    "proposto": "BCAA 2400 ou 9EAA Black Skull: qual escolher?"
+   },
+   "larguraPx": {
+    "atual": 583,
+    "proposto": 468
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Sai \"tabela e preço por porção\". O quadro decide entre o BCAA 2400 e o 9EAA."
+  },
+  {
+   "slug": "barra-bold-e-boa",
+   "grupo": "3.4",
+   "triagem": "M",
+   "loja": "bold",
+   "publicado": "2026-11-18",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-12-18",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Barra BOLD é boa? 21 g, 14 g, Crunch, Wafer ou Tube: qual linha vale a pena?",
+    "proposto": null,
+    "doLote2": true
+   },
+   "seoTitle": {
+    "atual": "Barra BOLD é boa? O que o rótulo e a conta mostram",
+    "proposto": "Barra BOLD é boa? 21 g, 14 g, Crunch, Wafer ou Tube"
+   },
+   "larguraPx": {
+    "atual": 527,
+    "proposto": 521
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Sai \"O que o rótulo e a conta mostram\". A busca passa a listar as cinco linhas do H1 do lote 2."
+  },
+  {
+   "slug": "barra-bold-saudavel-rotulo",
+   "grupo": "3.4",
+   "triagem": "M",
+   "loja": "bold",
+   "publicado": "2026-11-23",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-12-23",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Barra BOLD é saudável? Açúcar, calorias, glúten e lactose de cada linha",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Barra BOLD é saudável? Rótulo: açúcar, glúten e lactose",
+    "proposto": "Barra BOLD é saudável? Açúcar, calorias, glúten e lactose"
+   },
+   "larguraPx": {
+    "atual": 552,
+    "proposto": 568
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Sai \"Rótulo:\" e entra \"calorias\", que o H1 já traz."
+  },
+  {
+   "slug": "whey-bold-e-bom",
+   "grupo": "3.4",
+   "triagem": "M",
+   "loja": "bold",
+   "publicado": "2026-11-20",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-12-20",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Whey BOLD é bom? 450 g, 900 g ou sachê: qual compensa?",
+    "proposto": null,
+    "doLote2": true
+   },
+   "seoTitle": {
+    "atual": "Whey BOLD é bom? Rótulo, 450 g ou 900 g e preço",
+    "proposto": "Whey BOLD é bom? 450 g, 900 g ou sachê?"
+   },
+   "larguraPx": {
+    "atual": 512,
+    "proposto": 437
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Sai \"Rótulo\" e \"preço\". A busca repete as opções do H1 do lote 2."
+  },
+  {
+   "slug": "clea-store-e-boa",
+   "grupo": "3.4",
+   "triagem": "M",
+   "loja": "clea-store",
+   "publicado": "2026-11-04",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-12-04",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Cléa Store é boa? As camisetas, os bodies, a alfaiataria e o que vale comprar da marca",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Cléa Store é boa? Camiseta, bodies e alfaiataria pelo site",
+    "proposto": "Cléa Store é boa? Camisetas, bodies e alfaiataria de linho"
+   },
+   "larguraPx": {
+    "atual": 561,
+    "proposto": 565
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 100,
+    "cliques": 2,
+    "posicao": 7.67
+   },
+   "nota": "Sai \"pelo site\" do título de busca, que passa a listar os produtos da marca, como a regra pede no guia \"é boa?\". O H1 já segue o formato da série."
+  },
+  {
+   "slug": "cama-montessoriana-colaedecora",
+   "grupo": "3.4",
+   "triagem": "M",
+   "loja": "colaedecora",
+   "publicado": "2026-11-19",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-12-19",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Cama montessoriana Cola e Decora: qual modelo cabe no seu quarto?",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Cama montessoriana Cola e Decora: compare os modelos",
+    "proposto": "Cama montessoriana Cola e Decora: qual cabe no quarto?"
+   },
+   "larguraPx": {
+    "atual": 577,
+    "proposto": 576
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "\"Compare os modelos\" vira a pergunta do H1."
+  },
+  {
+   "slug": "mesa-cadeira-escrivaninha-infantil-colaedecora",
+   "grupo": "3.4",
+   "triagem": "M",
+   "loja": "colaedecora",
+   "publicado": "2026-11-28",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-28",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Mesa, cadeira e escrivaninha infantil Cola e Decora: medidas por linha e a conta do avulso contra o combo",
+    "proposto": "Mesa, cadeira e escrivaninha infantil Cola e Decora: qual cabe no quarto e quando o avulso vence o combo?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Mesa e escrivaninha infantil Cola e Decora: medidas e conta",
+    "proposto": "Mesa e escrivaninha infantil Cola e Decora: qual escolher?"
+   },
+   "larguraPx": {
+    "atual": 593,
+    "proposto": 572
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Saem \"medidas por linha\" e \"a conta\". O artigo mostra que as peças avulsas saem abaixo do combo, e o H1 pergunta isso. Na busca, \"avulso ou combo?\" com mesa e escrivaninha não cabia em 590 px: fica a pergunta curta."
+  },
+  {
+   "slug": "damie-mercado-livre-ou-site",
+   "grupo": "3.4",
+   "triagem": "Q",
+   "loja": "damie",
+   "publicado": "2026-11-13",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-12-13",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Onde é melhor comprar sua nova DAMIE: no site oficial ou no Mercado Livre?",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "DAMIE: site oficial ou Mercado Livre, onde comprar",
+    "proposto": "DAMIE: site oficial ou Mercado Livre, onde comprar?"
+   },
+   "larguraPx": {
+    "atual": 507,
+    "proposto": 519
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Só forma. Busca: entra o ponto de interrogação."
+  },
+  {
+   "slug": "poltrona-do-papai-couro-ou-corino",
+   "grupo": "3.4",
+   "triagem": "Q",
+   "loja": "damie",
+   "publicado": "2026-11-09",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-09",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Poltrona do papai de couro ou corino: qual escolher e como saber o que você está levando",
+    "proposto": "Poltrona do papai de couro ou corino: qual escolher e como saber o que você está levando?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Poltrona do papai de couro ou corino: qual escolher",
+    "proposto": "Poltrona do papai de couro ou corino: qual escolher?"
+   },
+   "larguraPx": {
+    "atual": 511,
+    "proposto": 522
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Só forma. Nos dois: entra o ponto de interrogação."
+  },
+  {
+   "slug": "denavita-e-boa",
+   "grupo": "3.4",
+   "triagem": "M",
+   "loja": "denavita",
+   "publicado": "2026-11-19",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-12-19",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Denavita é boa? Suplementos, kits e o que vale comprar da marca",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Denavita é boa? Rótulo, preço por dia e kits",
+    "proposto": "Denavita é boa? Laranja Moro, Trio Magnésio e kits"
+   },
+   "larguraPx": {
+    "atual": 429,
+    "proposto": 503
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Saem \"Rótulo\" e \"preço por dia\". A busca lista os produtos de que o artigo faz a conta (Laranja Moro, Trio Magnésio) e os kits."
+  },
+  {
+   "slug": "denavita-ou-rituaria",
+   "grupo": "3.4",
+   "triagem": "Q",
+   "loja": "denavita+rituaria",
+   "publicado": "2026-11-23",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-23",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Denavita ou Rituária: qual escolher por produto, rótulo e preço por dia",
+    "proposto": "Denavita ou Rituária: qual escolher em cada produto?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Denavita ou Rituária: qual escolher por produto",
+    "proposto": "Denavita ou Rituária: qual escolher em cada produto?"
+   },
+   "larguraPx": {
+    "atual": 466,
+    "proposto": 528
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Sai \"rótulo e preço por dia\"; \"por produto\" vira \"em cada produto\"."
+  },
+  {
+   "slug": "cafeteira-para-airbnb-pousada",
+   "grupo": "3.4",
+   "triagem": "C",
+   "loja": "dolce-gusto",
+   "publicado": "2026-11-27",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-27",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Cafeteira para Airbnb e pousada: cápsula no quarto, custo por hóspede e o que deixar na cozinha",
+    "proposto": "Cafeteira para Airbnb e pousada: cápsula ou filtro, e quanto custa o café por estadia?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Cafeteira para Airbnb e pousada: qual e quanto custa",
+    "proposto": "Cafeteira para Airbnb e pousada: cápsula ou filtro?"
+   },
+   "larguraPx": {
+    "atual": 526,
+    "proposto": 501
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Entrou pela varredura. \"Qual e quanto custa\" estava sem verbo, e o H1 listava temas. A dúvida do artigo é cápsula ou filtro, e ele faz a conta por estadia."
+  },
+  {
+   "slug": "dr-peanut-e-boa",
+   "grupo": "3.4",
+   "triagem": "M",
+   "loja": "dr-peanut",
+   "publicado": "2026-11-03",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-12-03",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Dr. Peanut é boa? A pasta de amendoim, o whey, os snacks e o que vale comprar da marca",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Dr. Peanut é boa? Pasta, whey e snacks pelo rótulo",
+    "proposto": "Dr. Peanut é boa? Pasta de amendoim, whey e snacks"
+   },
+   "larguraPx": {
+    "atual": 501,
+    "proposto": 530
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 67,
+    "cliques": 0,
+    "posicao": 9.72
+   },
+   "nota": "Sai \"pelo rótulo\" do título de busca, que passa a listar os produtos da marca, como a regra pede no guia \"é boa?\". O H1 já segue o formato da série."
+  },
+  {
+   "slug": "dr-peanut-ou-growth",
+   "grupo": "3.4",
+   "triagem": "M",
+   "loja": "dr-peanut",
+   "publicado": "2026-12-01",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-31",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Dr. Peanut ou Growth: qual pasta de amendoim escolher (rótulo, proteína e preço por 100 g)",
+    "proposto": "Dr. Peanut ou Growth: qual pasta de amendoim escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Dr. Peanut ou Growth: qual pasta de amendoim escolher",
+    "proposto": "Dr. Peanut ou Growth: qual pasta de amendoim escolher?"
+   },
+   "larguraPx": {
+    "atual": 560,
+    "proposto": 571
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Sai \"(rótulo, proteína e preço por 100 g)\" e entra o ponto de interrogação."
+  },
+  {
+   "slug": "dr-peanut-ou-power-one",
+   "grupo": "3.4",
+   "triagem": "M",
+   "loja": "dr-peanut",
+   "publicado": "2026-12-01",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-31",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Dr. Peanut ou Power One: qual pasta de amendoim escolher (rótulo e preço por 100 g)",
+    "proposto": "Dr. Peanut ou Power One: qual pasta de amendoim escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Dr. Peanut ou Power One: qual pasta de amendoim escolher",
+    "proposto": "Dr. Peanut ou Power One: qual pasta de amendoim levar?"
+   },
+   "larguraPx": {
+    "atual": 595,
+    "proposto": 568
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Sai \"(rótulo e preço por 100 g)\". Na busca, \"levar?\" no lugar de \"escolher?\" só pela largura: com \"escolher?\" passava de 600 px."
+  },
+  {
+   "slug": "whey-dr-peanut-max-titanium",
+   "grupo": "3.4",
+   "triagem": "Q",
+   "loja": "dr-peanut",
+   "publicado": "2026-11-05",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-05",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Whey Dr. Peanut: Max Titanium ou Dr. Peanut, onde sai mais barato",
+    "proposto": "Whey Dr. Peanut: na Max Titanium ou na Dr. Peanut, onde compensa comprar?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Whey Dr. Peanut: Max ou Dr. Peanut, onde compensa",
+    "proposto": "Whey Dr. Peanut: Max ou Dr. Peanut, onde compensa?"
+   },
+   "larguraPx": {
+    "atual": 527,
+    "proposto": 538
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 47,
+    "cliques": 0,
+    "posicao": 7.17
+   },
+   "nota": "\"Onde sai mais barato\" vira \"onde compensa comprar\" no H1, porque são duas lojas parceiras. Na busca, só o ponto de interrogação."
+  },
+  {
+   "slug": "gocase-e-boa",
+   "grupo": "3.4",
+   "triagem": "M",
+   "loja": "gocase",
+   "publicado": "2026-11-19",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-12-19",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Gocase é boa? Como escolher garrafa térmica, bolsa e capinha",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Gocase é boa? Garrafa, bolsa e capinha pela ficha",
+    "proposto": "Gocase é boa? Garrafa térmica, bolsa e capinha"
+   },
+   "larguraPx": {
+    "atual": 494,
+    "proposto": 475
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Sai \"pela ficha\"."
+  },
+  {
+   "slug": "garrafa-termica-qual-escolher-parceiras",
+   "grupo": "3.4",
+   "triagem": "C",
+   "loja": "gocase+bagaggio",
+   "publicado": "2026-11-21",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-21",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Garrafa térmica: qual escolher entre Gocase e Bagaggio",
+    "proposto": "Garrafa térmica: Gocase ou Bagaggio, qual escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Garrafa térmica Gocase ou Bagaggio: tamanhos e preços",
+    "proposto": "Garrafa térmica Gocase ou Bagaggio: qual escolher?"
+   },
+   "larguraPx": {
+    "atual": 570,
+    "proposto": 523
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Sai \"tamanhos e preços\"."
+  },
+  {
+   "slug": "hostinger-ou-hetzner-vps",
+   "grupo": "3.4",
+   "triagem": "Q",
+   "loja": "hostinger",
+   "publicado": "2026-11-29",
+   "familia": true,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-12-29",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "VPS da Hostinger ou Hetzner: qual compensa?",
+    "proposto": null,
+    "doLote2": true
+   },
+   "seoTitle": {
+    "atual": "Hostinger ou Hetzner: qual VPS compensa",
+    "proposto": "Hostinger ou Hetzner: qual VPS compensa?"
+   },
+   "larguraPx": {
+    "atual": 418,
+    "proposto": 429
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Só forma. Busca: entra o ponto de interrogação."
+  },
+  {
+   "slug": "calca-para-viagem-de-aviao",
+   "grupo": "3.4",
+   "triagem": "M",
+   "loja": "insider",
+   "publicado": "2026-11-30",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-12-30",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Calça para viagem de avião: o que olhar no tecido, no cós e nos bolsos",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Calça para viagem de avião: o que olhar antes de comprar",
+    "proposto": "Calça para viagem de avião: o que olhar no tecido e no cós"
+   },
+   "larguraPx": {
+    "atual": 574,
+    "proposto": 581
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "\"O que olhar antes de comprar\" é o final de defesa; entra o que o H1 já diz (tecido e cós)."
+  },
+  {
+   "slug": "cueca-insider-ou-lupo",
+   "grupo": "3.4",
+   "triagem": "C",
+   "loja": "insider",
+   "publicado": "2026-11-30",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-30",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Cueca Insider ou Lupo: tecido, costura e preço por peça",
+    "proposto": "Cueca Insider ou Lupo: qual escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Cueca Insider ou Lupo: tecido, costura e preço por peça",
+    "proposto": "Cueca Insider ou Lupo: qual escolher?"
+   },
+   "larguraPx": {
+    "atual": 556,
+    "proposto": 375
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Sai \"tecido, costura e preço por peça\"."
+  },
+  {
+   "slug": "cueca-para-academia",
+   "grupo": "3.4",
+   "triagem": "Q",
+   "loja": "insider",
+   "publicado": "2026-11-11",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-11",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Cueca para academia: qual tecido e qual modelo escolher para treinar",
+    "proposto": "Cueca para academia: qual tecido e qual modelo escolher para treinar?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Cueca para academia: melhor tecido e modelo para treinar",
+    "proposto": "Cueca para academia: qual tecido e modelo escolher?"
+   },
+   "larguraPx": {
+    "atual": 583,
+    "proposto": 536
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Entrou pela varredura. A busca passa a fazer a pergunta do H1, e os dois ganham o ponto de interrogação."
+  },
+  {
+   "slug": "insider-ou-minimal-club",
+   "grupo": "3.4",
+   "triagem": "Q",
+   "loja": "insider",
+   "publicado": "2026-11-05",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-05",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Insider ou Minimal Club: qual camiseta básica masculina escolher",
+    "proposto": "Insider ou Minimal Club: qual camiseta básica masculina escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Insider ou Minimal Club: qual camiseta básica escolher",
+    "proposto": "Insider ou Minimal Club: qual camiseta básica escolher?"
+   },
+   "larguraPx": {
+    "atual": 537,
+    "proposto": 548
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 1730,
+    "cliques": 23,
+    "posicao": 6.23
+   },
+   "nota": "Só forma. Nos dois: entra o ponto de interrogação."
+  },
+  {
+   "slug": "insider-ou-mirante",
+   "grupo": "3.4",
+   "triagem": "Q",
+   "loja": "insider",
+   "publicado": "2026-11-30",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-30",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Insider ou Mirante: qual camiseta de modal escolher",
+    "proposto": "Insider ou Mirante: qual camiseta de modal escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Insider ou Mirante: qual camiseta de modal escolher",
+    "proposto": "Insider ou Mirante: qual camiseta de modal escolher?"
+   },
+   "larguraPx": {
+    "atual": 515,
+    "proposto": 526
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Só forma. Nos dois: entra o ponto de interrogação."
+  },
+  {
+   "slug": "doce-de-leite-zero-la-ganexa-e-bom",
+   "grupo": "3.4",
+   "triagem": "M",
+   "loja": "la-ganexa",
+   "publicado": "2026-12-02",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2027-01-01",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Doce de Leite Zero La Ganexa é bom? Zero lactose, sem açúcar adicionado e para quem vale a pena",
+    "proposto": null,
+    "doLote2": true
+   },
+   "seoTitle": {
+    "atual": "Doce de Leite Zero La Ganexa é bom? Rótulo e preço",
+    "proposto": "Doce de Leite Zero La Ganexa é bom? Lactose e açúcar"
+   },
+   "larguraPx": {
+    "atual": 528,
+    "proposto": 552
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Sai \"Rótulo e preço\". Entra o que o H1 do lote 2 responde (zero lactose, sem açúcar adicionado)."
+  },
+  {
+   "slug": "creatina-mais-mu-e-pura",
+   "grupo": "3.4",
+   "triagem": "M",
+   "loja": "mais-mu",
+   "publicado": "2026-11-23",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-23",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Creatina Mais Mu é pura? Creapure, rótulo e preço por dose",
+    "proposto": "Creatina Mais Mu é pura? Tem Creapure e quanto custa a dose?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Creatina Mais Mu é pura? Rótulo, Creapure e preço",
+    "proposto": "Creatina Mais Mu é pura? Tem Creapure?"
+   },
+   "larguraPx": {
+    "atual": 507,
+    "proposto": 411
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Sai \"Rótulo\". \"Tem Creapure?\" é a dúvida de quem busca, e o artigo responde."
+  },
+  {
+   "slug": "mais-mu-e-boa",
+   "grupo": "3.4",
+   "triagem": "M",
+   "loja": "mais-mu",
+   "publicado": "2026-11-03",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-12-03",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Mais Mu é boa? O whey, o Exquenta, as barras e o que vale comprar da marca",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Mais Mu é boa? Whey, Exquenta e barras pelo rótulo",
+    "proposto": "Mais Mu é boa? Whey, Exquenta, barras e creatina"
+   },
+   "larguraPx": {
+    "atual": 518,
+    "proposto": 496
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 95,
+    "cliques": 0,
+    "posicao": 8.67
+   },
+   "nota": "Sai \"pelo rótulo\" do título de busca, que passa a listar os produtos da marca, como a regra pede no guia \"é boa?\". O H1 já segue o formato da série."
+  },
+  {
+   "slug": "wafer-proteico-qual-escolher",
+   "grupo": "3.4",
+   "triagem": "M",
+   "loja": "mais-mu+dr-peanut",
+   "publicado": "2026-11-14",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-14",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Wafer proteico: qual escolher por preço, porção e composição",
+    "proposto": "Wafer proteico: Mais Mu ou Dr. Peanut, qual escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Wafer proteico: Mais Mu ou Dr. Peanut? Preço e rótulo",
+    "proposto": "Wafer proteico: Mais Mu ou Dr. Peanut, qual escolher?"
+   },
+   "larguraPx": {
+    "atual": 539,
+    "proposto": 537
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Sai \"Preço e rótulo\" e \"por preço, porção e composição\". O H1 ganha as duas marcas pelo nome."
+  },
+  {
+   "slug": "barra-de-proteina-max-titanium-power-protein-bar",
+   "grupo": "3.4",
+   "triagem": "M",
+   "loja": "max-titanium",
+   "publicado": "2026-12-01",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-31",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Barra de proteína Max Titanium: Power Protein Bar 41 g, 90 g e Crisp, com proteína, açúcar e preço por grama",
+    "proposto": "Barra de proteína Max Titanium: Power Protein Bar de 41 g, de 90 g ou Crisp, qual escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Barra de proteína Max Titanium: proteína e preço por grama",
+    "proposto": "Barra de proteína Max Titanium: 41 g, 90 g ou Crisp?"
+   },
+   "larguraPx": {
+    "atual": 593,
+    "proposto": 513
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Sai \"proteína e preço por grama\". As três barras pelo nome e a pergunta."
+  },
+  {
+   "slug": "bcaa-max-titanium-qual-escolher",
+   "grupo": "3.4",
+   "triagem": "Q",
+   "loja": "max-titanium",
+   "publicado": "2026-11-20",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-12-20",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "BCAA Max Titanium: 2400 em cápsulas ou 4:1:1 em pó, qual escolher?",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "BCAA Max Titanium: 2400 em cápsulas ou 4:1:1 em pó",
+    "proposto": "BCAA Max Titanium: 2400 em cápsulas ou 4:1:1 em pó?"
+   },
+   "larguraPx": {
+    "atual": 531,
+    "proposto": 542
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Só forma. Busca: entra o ponto de interrogação."
+  },
+  {
+   "slug": "kit-max-titanium-quando-compensa",
+   "grupo": "3.4",
+   "triagem": "M",
+   "loja": "max-titanium",
+   "publicado": "2026-11-20",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-20",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Kit Max Titanium: quando compensa mais que comprar avulso",
+    "proposto": "Kit Max Titanium: quando compensa mais que comprar avulso?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Kit Max Titanium: quando compensa (conta por item)",
+    "proposto": "Kit Max Titanium: quando compensa mais que o avulso?"
+   },
+   "larguraPx": {
+    "atual": 524,
+    "proposto": 551
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Sai \"(conta por item)\"."
+  },
+  {
+   "slug": "novasource-proline-ou-cubitan",
+   "grupo": "3.4",
+   "triagem": "M",
+   "loja": "nestle-nutre",
+   "publicado": "2026-11-19",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-19",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Novasource Proline ou Cubitan: tabela nutricional e preço das duas fórmulas de 200 ml",
+    "proposto": "Novasource Proline ou Cubitan: qual a diferença entre as duas fórmulas de 200 ml?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Novasource Proline ou Cubitan: tabela e preço lado a lado",
+    "proposto": "Novasource Proline ou Cubitan: qual a diferença?"
+   },
+   "larguraPx": {
+    "atual": 573,
+    "proposto": 487
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Fórmula de uso orientado: \"qual a diferença?\", sem \"qual escolher?\". Sai o método (rótulo, tabela, lado a lado)."
+  },
+  {
+   "slug": "novasource-proline-ou-impact",
+   "grupo": "3.4",
+   "triagem": "M",
+   "loja": "nestle-nutre",
+   "publicado": "2026-11-19",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-19",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Novasource Proline ou Impact: o que muda na tabela e no preço das duas fórmulas da Nestlé",
+    "proposto": "Novasource Proline ou Impact: qual a diferença entre as duas fórmulas da Nestlé?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Novasource Proline ou Impact: tabela e preço lado a lado",
+    "proposto": "Novasource Proline ou Impact: qual a diferença?"
+   },
+   "larguraPx": {
+    "atual": 563,
+    "proposto": 478
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Fórmula de uso orientado: \"qual a diferença?\", sem \"qual escolher?\". Sai o método (rótulo, tabela, lado a lado)."
+  },
+  {
+   "slug": "assinatura-petz-ou-cupom",
+   "grupo": "3.4",
+   "triagem": "Q",
+   "loja": "petz",
+   "publicado": "2026-11-11",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-11",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Assinatura Petz ou cupom EMCASA: qual sai mais barato",
+    "proposto": "Assinatura Petz ou cupom EMCASA: qual sai mais barato?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Assinatura Petz ou cupom: qual sai mais barato",
+    "proposto": "Assinatura Petz ou cupom: qual sai mais barato?"
+   },
+   "larguraPx": {
+    "atual": 465,
+    "proposto": 476
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 26,
+    "cliques": 0,
+    "posicao": 12.96
+   },
+   "nota": "Só forma. Nos dois: entra o ponto de interrogação."
+  },
+  {
+   "slug": "petz-ou-cobasi",
+   "grupo": "3.4",
+   "triagem": "P",
+   "loja": "petz",
+   "publicado": "2026-11-11",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-11",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Petz ou Cobasi: qual é mais barata com o mesmo produto",
+    "proposto": "Petz ou Cobasi: qual compensa no mesmo produto?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Petz ou Cobasi: qual é mais barata no mesmo produto?",
+    "proposto": "Petz ou Cobasi: qual compensa no mesmo produto?"
+   },
+   "larguraPx": {
+    "atual": 546,
+    "proposto": 517
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 103,
+    "cliques": 2,
+    "posicao": 4.85
+   },
+   "nota": "\"Qual é mais barata\" não entra em comparativo da parceira com outra loja: vira \"qual compensa\"."
+  },
+  {
+   "slug": "petz-ou-petlove",
+   "grupo": "3.4",
+   "triagem": "P",
+   "loja": "petz",
+   "publicado": "2026-11-11",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-11",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Petz ou Petlove: preço, assinatura e entrega com o mesmo produto",
+    "proposto": "Petz ou Petlove: qual compensa no mesmo produto?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Petz ou Petlove: qual é melhor e qual sai mais barata",
+    "proposto": "Petz ou Petlove: qual compensa no mesmo produto?"
+   },
+   "larguraPx": {
+    "atual": 516,
+    "proposto": 522
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 98,
+    "cliques": 0,
+    "posicao": 6.23
+   },
+   "nota": "\"Qual sai mais barata\" não entra em comparativo da parceira com outra loja: vira \"qual compensa\". O H1 listava critérios."
+  },
+  {
+   "slug": "pinkcheeks-antiatrito-bastao-spray-creme",
+   "grupo": "3.4",
+   "triagem": "Q",
+   "loja": "pinkcheeks",
+   "publicado": "2026-11-24",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-24",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Antiatrito Pink Cheeks: bastão, spray ou creme, qual usar na corrida e no treino",
+    "proposto": "Antiatrito Pink Cheeks: bastão, spray ou creme, qual usar na corrida e no treino?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Antiatrito Pink Cheeks: bastão, spray ou creme",
+    "proposto": "Antiatrito Pink Cheeks: bastão, spray ou creme?"
+   },
+   "larguraPx": {
+    "atual": 463,
+    "proposto": 474
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Só forma. Nos dois: entra o ponto de interrogação."
+  },
+  {
+   "slug": "pinkcheeks-glow-booster-pure-gold-ou-rose-gold",
+   "grupo": "3.4",
+   "triagem": "Q",
+   "loja": "pinkcheeks",
+   "publicado": "2026-11-24",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-12-24",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Glow Booster Pink Cheeks: Pure Gold ou Rose Gold, como escolher a cor",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Glow Booster Pink Cheeks: Pure Gold ou Rose Gold",
+    "proposto": "Glow Booster Pink Cheeks: Pure Gold ou Rose Gold?"
+   },
+   "larguraPx": {
+    "atual": 510,
+    "proposto": 521
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Só forma. Busca: entra o ponto de interrogação."
+  },
+  {
+   "slug": "pinkcheeks-ou-ollie-protetor-bastao",
+   "grupo": "3.4",
+   "triagem": "C",
+   "loja": "pinkcheeks",
+   "publicado": "2026-11-24",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-24",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Pink Cheeks ou Ollie: qual protetor solar em bastão sai melhor pelo FPS, FPUVA e preço por grama",
+    "proposto": "Pink Cheeks ou Ollie: qual protetor solar em bastão escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Pink Cheeks ou Ollie: protetor em bastão, FPS e preço",
+    "proposto": "Pink Cheeks ou Ollie: qual protetor em bastão escolher?"
+   },
+   "larguraPx": {
+    "atual": 534,
+    "proposto": 554
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Sai \"FPS e preço\" e \"pelo FPS, FPUVA e preço por grama\"."
+  },
+  {
+   "slug": "whey-probiotica-qual-escolher",
+   "grupo": "3.4",
+   "triagem": "M",
+   "loja": "probiotica",
+   "publicado": "2026-11-05",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-05",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Whey Probiótica: qual escolher entre 100% Pure, Zero Lactose, Hiper e Iso Pro",
+    "proposto": "Whey Probiótica: 100% Pure, Zero Lactose, Hiper ou Iso Pro, qual escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Whey Probiótica: qual escolher pelo rótulo e preço",
+    "proposto": "Whey Probiótica: Pure, Zero Lactose, Hiper ou Iso Pro?"
+   },
+   "larguraPx": {
+    "atual": 501,
+    "proposto": 540
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 32,
+    "cliques": 0,
+    "posicao": 8.91
+   },
+   "nota": "Sai \"pelo rótulo e preço\". Escolha dentro da marca: as opções pelo nome e a pergunta, no lugar de \"qual escolher (…)\" ou \"qual escolher entre\"."
+  },
+  {
+   "slug": "barra-de-proteina-qual-escolher",
+   "grupo": "3.4",
+   "triagem": "M",
+   "loja": "probiotica+black-skull+dr-peanut+mais-mu",
+   "publicado": "2026-11-14",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-14",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Barra de proteína: qual escolher por grama de proteína, açúcar e preço",
+    "proposto": "Barra de proteína: Probiótica, Black Skull, Dr. Peanut ou Mais Mu, qual escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Barra de proteína: qual escolher e quanto custa",
+    "proposto": "Barra de proteína: qual escolher e quanto custa?"
+   },
+   "larguraPx": {
+    "atual": 468,
+    "proposto": 479
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Entrou pela varredura. Sai \"por grama de proteína, açúcar e preço\" e entram as quatro marcas comparadas."
+  },
+  {
+   "slug": "prohall-ou-cadiveu",
+   "grupo": "3.4",
+   "triagem": "M",
+   "loja": "prohall",
+   "publicado": "2026-11-24",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-24",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Prohall ou Cadiveu: BTX Blend Repair ou Bye Bye Frizz, o que cada loja declara e o preço do dia",
+    "proposto": "Prohall ou Cadiveu: BTX Blend Repair ou Bye Bye Frizz, qual a diferença e qual levar?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Prohall ou Cadiveu: BTX ou selagem, o que cada loja diz",
+    "proposto": "Prohall ou Cadiveu: BTX Blend Repair ou Bye Bye Frizz?"
+   },
+   "larguraPx": {
+    "atual": 547,
+    "proposto": 541
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Sai \"o que cada loja diz\" e \"o preço do dia\". Os dois produtos pelo nome."
+  },
+  {
+   "slug": "proton-vpn-ou-mullvad",
+   "grupo": "3.4",
+   "triagem": "C",
+   "loja": "proton",
+   "publicado": "2026-11-27",
+   "familia": true,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-27",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Proton VPN ou Mullvad: tarifa fixa de 5 € por mês ou desconto por prazo",
+    "proposto": "Proton VPN ou Mullvad: tarifa fixa de 5 € por mês ou desconto por prazo, qual escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Proton VPN ou Mullvad: preço, privacidade e recursos",
+    "proposto": "Proton VPN ou Mullvad: qual VPN escolher?"
+   },
+   "larguraPx": {
+    "atual": 533,
+    "proposto": 428
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Sai \"preço, privacidade e recursos\". O H1 mantém a tese (tarifa fixa ou desconto por prazo) e ganha a pergunta."
+  },
+  {
+   "slug": "proton-vpn-ou-nordvpn",
+   "grupo": "3.4",
+   "triagem": "C",
+   "loja": "proton",
+   "publicado": "2026-11-27",
+   "familia": true,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-27",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Proton VPN ou NordVPN: plano grátis, preço com renovação e qual escolher",
+    "proposto": "Proton VPN ou NordVPN: qual VPN escolher e quanto custa cada uma na renovação?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Proton VPN ou NordVPN: preço, renovação e diferenças",
+    "proposto": "Proton VPN ou NordVPN: qual VPN escolher?"
+   },
+   "larguraPx": {
+    "atual": 556,
+    "proposto": 444
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Sai \"preço, renovação e diferenças\". O H1 mantém a renovação, que é o ponto do artigo."
+  },
+  {
+   "slug": "rituaria-e-boa",
+   "grupo": "3.4",
+   "triagem": "C",
+   "loja": "rituaria",
+   "publicado": "2026-11-18",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-18",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Rituária é boa? Composição, rendimento, preços e cupom",
+    "proposto": "Rituária é boa? 4Mag, Prebiótica, NAC e o que vale comprar da marca",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Rituária é boa? Composição, porções e preços",
+    "proposto": "Rituária é boa? 4Mag, Prebiótica e NAC"
+   },
+   "larguraPx": {
+    "atual": 462,
+    "proposto": 388
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Sai \"Composição, porções e preços\" e \"cupom\". Entram os três produtos que o artigo analisa."
+  },
+  {
+   "slug": "kit-skincare-presente-simple-organic",
+   "grupo": "3.4",
+   "triagem": "Q",
+   "loja": "simple-organic",
+   "publicado": "2026-11-10",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-12-10",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Kit de skincare para presente: como escolher na Simple Organic",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Kit skincare para presente Simple Organic: qual escolher",
+    "proposto": "Kit skincare para presente Simple Organic: qual escolher?"
+   },
+   "larguraPx": {
+    "atual": 558,
+    "proposto": 569
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 5,
+    "cliques": 0,
+    "posicao": 30.2
+   },
+   "nota": "Só forma. Busca: entra o ponto de interrogação."
+  },
+  {
+   "slug": "simple-organic-ou-principia",
+   "grupo": "3.4",
+   "triagem": "Q",
+   "loja": "simple-organic",
+   "publicado": "2026-11-10",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-10",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Simple Organic ou Principia: niacinamida, retinol, vitamina C e gel de limpeza",
+    "proposto": "Simple Organic ou Principia: qual sérum e qual gel de limpeza escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Simple Organic ou Principia: qual sérum e gel escolher",
+    "proposto": "Simple Organic ou Principia: qual sérum e gel escolher?"
+   },
+   "larguraPx": {
+    "atual": 535,
+    "proposto": 547
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 300,
+    "cliques": 5,
+    "posicao": 5.09
+   },
+   "nota": "O H1 listava os produtos e passa a fazer a pergunta da busca."
+  },
+  {
+   "slug": "simple-organic-para-acne",
+   "grupo": "3.4",
+   "triagem": "M",
+   "loja": "simple-organic",
+   "publicado": "2026-11-21",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-21",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Simple Organic para acne: o que cada produto declara e quanto custa",
+    "proposto": "Simple Organic para acne: quais produtos a marca vende, como usar e quanto custa?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Simple Organic para acne: o que cada produto declara",
+    "proposto": "Simple Organic para acne: quais produtos a marca vende?"
+   },
+   "larguraPx": {
+    "atual": 539,
+    "proposto": 576
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Sai \"o que cada produto declara\". O artigo lista o que a marca vende e manda ao dermatologista; por isso o título não pergunta \"quais usar\"."
+  },
+  {
+   "slug": "simple-organic-retinol-like-ou-retinol",
+   "grupo": "3.4",
+   "triagem": "Q",
+   "loja": "simple-organic",
+   "publicado": "2026-11-21",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-21",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Retinol ou Retinol-Like na Simple Organic: qual sérum escolher",
+    "proposto": "Retinol ou Retinol-Like na Simple Organic: qual sérum escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Retinol ou Retinol-Like: qual escolher na Simple Organic",
+    "proposto": "Retinol ou Retinol-Like: qual escolher na Simple Organic?"
+   },
+   "larguraPx": {
+    "atual": 551,
+    "proposto": 562
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Só forma. Nos dois: entra o ponto de interrogação."
+  },
+  {
+   "slug": "simple-organic-vitamina-c-ou-niacinamida",
+   "grupo": "3.4",
+   "triagem": "Q",
+   "loja": "simple-organic",
+   "publicado": "2026-11-21",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-21",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Vitamina C ou niacinamida na Simple Organic: qual escolher, para quê e em que ordem",
+    "proposto": "Vitamina C ou niacinamida na Simple Organic: qual escolher e para quê?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Vitamina C ou niacinamida na Simple Organic: qual escolher",
+    "proposto": "Simple Organic: vitamina C ou niacinamida, qual escolher?"
+   },
+   "larguraPx": {
+    "atual": 590,
+    "proposto": 575
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Sai \"em que ordem\" do H1: o artigo registra que a loja não informa a ordem. Na busca a marca abre, para a pergunta caber com o ponto de interrogação."
+  },
+  {
+   "slug": "skelt-ou-episol-gold",
+   "grupo": "3.4",
+   "triagem": "Q",
+   "loja": "skelt",
+   "publicado": "2026-11-19",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-19",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Skelt ou Episol Gold: qual água autobronzeadora escolher",
+    "proposto": "Skelt ou Episol Gold: qual água autobronzeadora escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Skelt ou Episol Gold: qual água autobronzeadora escolher",
+    "proposto": "Skelt ou Episol Gold: qual água autobronzeadora escolher?"
+   },
+   "larguraPx": {
+    "atual": 570,
+    "proposto": 581
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Só forma. Nos dois: entra o ponto de interrogação."
+  },
+  {
+   "slug": "skelt-ou-panvel-glow",
+   "grupo": "3.4",
+   "triagem": "Q",
+   "loja": "skelt",
+   "publicado": "2026-11-21",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-21",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Skelt ou Panvel Glow: qual autobronzeador escolher",
+    "proposto": "Skelt ou Panvel Glow: qual autobronzeador escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Skelt ou Panvel Glow: qual autobronzeador escolher",
+    "proposto": "Skelt ou Panvel Glow: qual autobronzeador escolher?"
+   },
+   "larguraPx": {
+    "atual": 516,
+    "proposto": 527
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Só forma. Nos dois: entra o ponto de interrogação."
+  },
+  {
+   "slug": "planos-starlink-100-200-mbps-ou-max",
+   "grupo": "3.4",
+   "triagem": "Q",
+   "loja": "starlink",
+   "publicado": "2026-11-24",
+   "familia": true,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-24",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Planos Starlink 100 Mbps, 200 Mbps ou Max: preços, antena, contrato e qual escolher",
+    "proposto": "Planos Starlink 100 Mbps, 200 Mbps ou Max: qual escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Planos Starlink 100 Mbps, 200 Mbps ou Max: qual escolher",
+    "proposto": "Planos Starlink 100 Mbps, 200 Mbps ou Max: qual escolher?"
+   },
+   "larguraPx": {
+    "atual": 576,
+    "proposto": 587
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Ponto de interrogação na busca. No H1 sai \"preços, antena, contrato\"."
+  },
+  {
+   "slug": "starlink-e-confiavel",
+   "grupo": "3.4",
+   "triagem": "P",
+   "loja": "starlink",
+   "publicado": "2026-11-19",
+   "familia": true,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-12-19",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Starlink é confiável? Como achar o site oficial e conferir quem vende",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Starlink é confiável? Site oficial e golpes",
+    "proposto": "Starlink é confiável? Site oficial e quem vende"
+   },
+   "larguraPx": {
+    "atual": 394,
+    "proposto": 451
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "A busca prometia \"golpes\", palavra que não aparece no corpo do artigo. Passa a prometer o que o H1 entrega."
+  },
+  {
+   "slug": "starlink-site-oficial-ou-mercado-livre-varejo",
+   "grupo": "3.4",
+   "triagem": "Q",
+   "loja": "starlink",
+   "publicado": "2026-11-24",
+   "familia": true,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-12-24",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Comprar Starlink no site oficial ou no Mercado Livre, Amazon, Magalu e varejo?",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Starlink no site oficial ou Mercado Livre, Amazon e varejo",
+    "proposto": "Starlink: site oficial ou Mercado Livre, Amazon e varejo?"
+   },
+   "larguraPx": {
+    "atual": 564,
+    "proposto": 550
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "A marca abre, e a pergunta ganha o ponto de interrogação."
+  },
+  {
+   "slug": "fita-up-ou-blumi-ou-lib",
+   "grupo": "3.4",
+   "triagem": "Q",
+   "loja": "toda-up",
+   "publicado": "2026-11-05",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-05",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Fita Up ou Blumi (ou Lib)? Empresa, formato e onde comprar cada uma",
+    "proposto": "Fita Up, Blumi ou Lib: qual a diferença e qual escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Fita Up ou Blumi ou Lib: qual escolher e onde comprar",
+    "proposto": "Fita Up, Blumi ou Lib: qual a diferença e qual escolher?"
+   },
+   "larguraPx": {
+    "atual": 531,
+    "proposto": 533
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 57,
+    "cliques": 1,
+    "posicao": 8.04
+   },
+   "nota": "Saem o \"ou … ou\", \"Empresa, formato\" e \"onde comprar\". A Blumi não vende fita: \"qual a diferença\" responde a quem confunde as três, e o quadro decide entre a Fita Up e a Lib. Foi a linha mais difícil do lote: quatro redações caíram na conferência antes desta."
+  },
+  {
+   "slug": "toda-up-ou-intimissimi",
+   "grupo": "3.4",
+   "triagem": "C",
+   "loja": "toda-up",
+   "publicado": "2026-11-06",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-06",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Toda Up ou Intimissimi: fita, sutiã adesivo e protetor de mamilo",
+    "proposto": "Toda Up ou Intimissimi: qual fita, sutiã adesivo e protetor de mamilo escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Toda Up ou Intimissimi: fita, sutiã adesivo e protetor",
+    "proposto": "Toda Up ou Intimissimi: qual fita e sutiã adesivo escolher?"
+   },
+   "larguraPx": {
+    "atual": 512,
+    "proposto": 566
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 27,
+    "cliques": 0,
+    "posicao": 9.81
+   },
+   "nota": "A lista de produtos vira pergunta. Na busca o protetor de mamilo sai pela largura e segue no H1."
+  },
+  {
+   "slug": "toda-up-ou-zee-rucci",
+   "grupo": "3.4",
+   "triagem": "C",
+   "loja": "toda-up",
+   "publicado": "2026-11-06",
+   "familia": false,
+   "decisao": "Trocar a busca e o H1",
+   "liberaEm": "2026-12-06",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Toda Up ou Zee Rucci: fita, sutiã adesivo e protetor de mamilo",
+    "proposto": "Toda Up ou Zee Rucci: qual fita, sutiã adesivo e protetor de mamilo escolher?",
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Toda Up ou Zee Rucci: fita, sutiã adesivo e protetor",
+    "proposto": "Toda Up ou Zee Rucci: qual fita e sutiã adesivo escolher?"
+   },
+   "larguraPx": {
+    "atual": 504,
+    "proposto": 558
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 11,
+    "cliques": 0,
+    "posicao": 8
+   },
+   "nota": "A lista de produtos vira pergunta. Na busca o protetor de mamilo sai pela largura e segue no H1."
+  },
+  {
+   "slug": "stylekorean-e-confiavel",
+   "grupo": "3.4",
+   "triagem": "M",
+   "loja": "yesstyle",
+   "publicado": "2026-11-09",
+   "familia": true,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-12-09",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "StyleKorean é confiável? A empresa é real; as queixas são de entrega, taxa e reembolso",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "StyleKorean é confiável? Nota, queixas e o que conferir",
+    "proposto": "StyleKorean é confiável? De quem é, nota e queixas"
+   },
+   "larguraPx": {
+    "atual": 547,
+    "proposto": 511
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 19,
+    "cliques": 0,
+    "posicao": 6.68
+   },
+   "nota": "Sai \"o que conferir\". Fica a lista de provas."
+  },
+  {
+   "slug": "yesstyle-ou-stylekorean",
+   "grupo": "3.4",
+   "triagem": "C",
+   "loja": "yesstyle",
+   "publicado": "2026-11-09",
+   "familia": true,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-12-09",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "YesStyle ou StyleKorean: qual compensa para comprar skincare coreano?",
+    "proposto": null,
+    "doLote2": true
+   },
+   "seoTitle": {
+    "atual": "YesStyle ou StyleKorean: qual compensa? Preços e frete",
+    "proposto": "YesStyle ou StyleKorean: qual compensa?"
+   },
+   "larguraPx": {
+    "atual": 559,
+    "proposto": 413
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 15,
+    "cliques": 0,
+    "posicao": 7.8
+   },
+   "nota": "Entrou pela varredura. Sai \"Preços e frete\" depois da pergunta."
+  },
+  {
+   "slug": "bolsas-arezzo-schutz-zz-mall",
+   "grupo": "3.4",
+   "triagem": "P",
+   "loja": "zz-mall",
+   "publicado": "2026-12-01",
+   "familia": false,
+   "decisao": "Trocar a busca",
+   "liberaEm": "2026-12-31",
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Bolsa Arezzo ou Schutz na ZZ Mall: quanto custa e quando o código entra?",
+    "proposto": null,
+    "doLote2": true
+   },
+   "seoTitle": {
+    "atual": "Bolsa Arezzo ou Schutz? Preço na ZZ Mall com o código",
+    "proposto": "Bolsa Arezzo ou Schutz na ZZ Mall: quanto custa?"
+   },
+   "larguraPx": {
+    "atual": 552,
+    "proposto": 487
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Sai \"com o código\" da promessa: o código não entra em todas as bolsas, e o H1 do lote 2 já pergunta \"quando o código entra?\"."
+  },
+  {
+   "slug": "poltrona-charles-eames-design-iconico-e-alternativas",
+   "grupo": "3.5",
+   "triagem": "P",
+   "loja": "damie",
+   "publicado": "2026-09-02",
+   "familia": false,
+   "decisao": "Manter",
+   "liberaEm": null,
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Como escolher uma poltrona decorativa: Aurora ou Levita da DAMIE, com a Eames como referência",
+    "proposto": null,
+    "doLote2": true
+   },
+   "seoTitle": {
+    "atual": "Poltrona decorativa: Eames, Aurora ou Levita?",
+    "proposto": null
+   },
+   "larguraPx": {
+    "atual": 456,
+    "proposto": null
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 26,
+    "cliques": 0,
+    "posicao": 10.62
+   },
+   "nota": "Fica. \"Eames\" é o nome que traz o leitor, e o H1 do lote 2 já explica que ela entra como referência."
+  },
+  {
+   "slug": "openclaw-ou-hermes-agent",
+   "grupo": "3.5",
+   "triagem": "F",
+   "loja": "hostinger",
+   "publicado": "2026-10-21",
+   "familia": true,
+   "decisao": "Manter",
+   "liberaEm": null,
+   "foraDaTrava": null,
+   "title": {
+    "atual": "OpenClaw ou Hermes Agent: qual escolher e onde rodar cada um na Hostinger?",
+    "proposto": null,
+    "doLote2": true
+   },
+   "seoTitle": {
+    "atual": "OpenClaw ou Hermes Agent: qual escolher em 2026?",
+    "proposto": null
+   },
+   "larguraPx": {
+    "atual": 530,
+    "proposto": null
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": {
+    "impressoes": 33,
+    "cliques": 1,
+    "posicao": 14.76
+   },
+   "nota": "Fica. O ano faz parte da pergunta num comparativo de ferramentas que mudam a cada versão."
+  },
+  {
+   "slug": "pink-stick-qual-cor-escolher",
+   "grupo": "3.5",
+   "triagem": "P",
+   "loja": "pinkcheeks",
+   "publicado": "2026-11-21",
+   "familia": false,
+   "decisao": "Manter",
+   "liberaEm": null,
+   "foraDaTrava": null,
+   "title": {
+    "atual": "Pink Stick: como escolher entre oito tons e a versão incolor",
+    "proposto": null,
+    "doLote2": false
+   },
+   "seoTitle": {
+    "atual": "Pink Stick da Pink Cheeks: qual cor escolher?",
+    "proposto": null
+   },
+   "larguraPx": {
+    "atual": 443,
+    "proposto": null
+   },
+   "naCatracaDeLargura": false,
+   "gsc3Meses": null,
+   "nota": "Fica. A pergunta da busca é sustentada pelo capítulo \"Qual escolher e quanto sai com o cupom\"."
+  }
+ ]
+}
