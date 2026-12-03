@@ -3,7 +3,7 @@
   "slug": "yesstyle-shipping-by-country-ar",
   "locale": "ar",
   "translationKey": "yesstyle-shipping-by-country",
-  "title": "هل تشحن YesStyle إلى الولايات المتحدة والمملكة المتحدة وكندا وأستراليا؟ مدد التوصيل وتكاليف الشحن والجمارك",
+  "title": "هل تشحن YesStyle إلى الولايات المتحدة والمملكة المتحدة وكندا وأستراليا؟ كم يستغرق التوصيل",
   "seoTitle": "شحن YesStyle إلى أمريكا وبريطانيا وكندا وأستراليا",
   "type": "دليل الشحن",
   "category": "guias-praticos-utilidade",
@@ -227,7 +227,7 @@
       ],
       "links": [
         {
-          "label": "هل YesStyle موثوق وآمن؟ من أين المتجر وهل المنتجات أصلية وكيف الإرجاع",
+          "label": "هل YesStyle موثوق؟ وهل المنتجات أصلية؟",
           "href": "/ar/reviews/yesstyle-trust-guide-ar"
         }
       ]

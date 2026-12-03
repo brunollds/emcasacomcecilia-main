@@ -92,12 +92,12 @@
     {
       "heading": "Región y tráfico",
       "paragraphs": [
-        "Las dos tienen servidores en Alemania. En el carrito de Hostinger, la lista es EE. UU., Francia, Reino Unido, Alemania, Lituania, India, Indonesia, Malasia y Brasil. Hetzner tiene servidores en Alemania, Finlandia, EE. UU. (Oregón y Virginia) y Singapur.",
+        "Las dos tienen servidores en Alemania. En el carrito de Hostinger, la lista es EE. UU., Francia, Reino Unido, Alemania, Lituania, India, Indonesia y Malasia, entre otros. Hetzner tiene servidores en Alemania, Finlandia, EE. UU. (Oregón y Virginia) y Singapur.",
         "El tráfico incluido de Hetzner también cambia con la región: 20 TB al mes en Europa, de 1 a 5 TB en EE. UU. y de 0,5 a 5 TB en Singapur, según el plan. En Hostinger, el tráfico va de 4 TB en el KVM 1 a 32 TB en el KVM 8."
       ],
       "image": {
         "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-es.webp",
-        "alt": "Cuadro con las ubicaciones de los servidores: Hostinger en EE. UU., Francia, Reino Unido, Alemania, Lituania, India, Indonesia, Malasia y Brasil; Hetzner en Alemania, Finlandia, EE. UU. y Singapur.",
+        "alt": "Cuadro con las ubicaciones de los servidores: Hostinger en EE. UU., Francia, Reino Unido, Alemania, Lituania, India, Indonesia y Malasia, entre otros; Hetzner en Alemania, Finlandia, EE. UU. y Singapur.",
         "caption": "Según el carrito de Hostinger y el sitio oficial de Hetzner."
       }
     },
@@ -131,7 +131,7 @@
     {
       "heading": "Cupón SONAR20 y renovación",
       "paragraphs": [
-        "Escribe **SONAR20** en el campo «Have a coupon code?» del carrito del VPS y comprueba la línea «Coupon applied» antes de pagar. En nuestra prueba del 29 de noviembre de 2026 en el carrito de Brasil, descontó 20% del KVM 2 de 24 meses; el total en euros (unos 37,39 € menos) es una estimación. La renovación se cobra al precio de lista, sin el cupón. Mira [cómo usar SONAR20](/es/reviews/cupon-hostinger-codigo-de-referido) y la [página de Hostinger](/es/coupons/hostinger).",
+        "Escribe **SONAR20** en el campo «Have a coupon code?» del carrito del VPS y comprueba la línea «Coupon applied» antes de pagar. En nuestra prueba del 29 de noviembre de 2026, descontó 20% del KVM 2 de 24 meses; el total en euros (unos 37,39 € menos) es una estimación. La renovación se cobra al precio de lista, sin el cupón. Mira [cómo usar SONAR20](/es/reviews/cupon-hostinger-codigo-de-referido) y la [página de Hostinger](/es/coupons/hostinger).",
         "Para elegir entre el plan gestionado y el VPS para el n8n, mira [n8n en Hostinger: gestionado o VPS](/es/reviews/n8n-hostinger-gestionado-o-vps)."
       ]
     },

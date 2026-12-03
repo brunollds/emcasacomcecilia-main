@@ -3,7 +3,7 @@
   "slug": "paperclip-ai-que-es-hostinger",
   "locale": "es",
   "translationKey": "hostinger-paperclip-ai",
-  "title": "Paperclip AI: qué es, si es confiable y cómo alojarlo en Hostinger",
+  "title": "¿Qué es Paperclip AI y cómo alojarlo en Hostinger?",
   "seoTitle": "¿Paperclip AI es confiable? Gestionado o VPS en Hostinger",
   "type": "Guía de hosting",
   "category": "guias-praticos-utilidade",
@@ -46,7 +46,7 @@
     {
       "heading": "Respuesta rápida",
       "paragraphs": [
-        "Paperclip organiza equipos de agentes de IA con roles, metas, presupuesto y aprobaciones, conectados a los modelos con tus propias cuentas. En [Hostinger](/es/coupons/hostinger), la decisión principal es quién administra el servidor: Hostinger en el gestionado o tú en un VPS. En nuestra prueba en el carrito brasileño, SONAR20 dio 20 % en el VPS y se rechazó en el gestionado."
+        "Paperclip organiza equipos de agentes de IA con roles, metas, presupuesto y aprobaciones, conectados a los modelos con tus propias cuentas. En [Hostinger](/es/coupons/hostinger), la decisión principal es quién administra el servidor: Hostinger en el gestionado o tú en un VPS. En nuestra prueba, SONAR20 dio 20 % en el VPS y se rechazó en el gestionado."
       ]
     },
     {
@@ -160,7 +160,7 @@
     {
       "heading": "Cupón SONAR20",
       "paragraphs": [
-        "Introduce **SONAR20** en el campo \"Have a coupon code?\" del carrito: 20 % en el primer periodo de una compra nueva elegible, también con cuenta existente. En los ciclos de 12, 24 y 48 meses entran los 20 %; en los planes de 1 mes la aceptación depende del plan, así que comprueba la línea \"Coupon applied\" del carrito antes de pagar. El registro de dominios queda fuera y la renovación se cobra al precio de lista, sin descuento. En el gestionado, el código se rechazó en nuestra prueba en el carrito brasileño del APP 1 de 24 meses. Consulta las condiciones en la [página de Hostinger](/es/coupons/hostinger). Dónde pegar el código está en [cómo usar el cupón SONAR20](/es/reviews/cupon-hostinger-codigo-de-referido)."
+        "Introduce **SONAR20** en el campo \"Have a coupon code?\" del carrito: 20 % en el primer periodo de una compra nueva elegible, también con cuenta existente. En los ciclos de 12, 24 y 48 meses entran los 20 %; en los planes de 1 mes la aceptación depende del plan, así que comprueba la línea \"Coupon applied\" del carrito antes de pagar. El registro de dominios queda fuera y la renovación se cobra al precio de lista, sin descuento. En el gestionado, el código se rechazó en nuestra prueba del APP 1 de 24 meses. Consulta las condiciones en la [página de Hostinger](/es/coupons/hostinger). Dónde pegar el código está en [cómo usar el cupón SONAR20](/es/reviews/cupon-hostinger-codigo-de-referido)."
       ]
     },
     {
@@ -185,7 +185,7 @@
         "¿Paperclip es confiable? Se puede comprobar que el código es público, que el repositorio indica al equipo de Paperclip (Paperclip Labs, Inc. en el aviso de copyright) como responsable, y que las fallas de seguridad se reportan por un canal oficial en GitHub.",
         "¿Necesita clave de API? En la mayoría de los casos, sí. En el gestionado, Hostinger acepta una clave de API de OpenAI, Anthropic, Gemini o Cursor, o una suscripción activa de ChatGPT. En el VPS, la página pide que traigas tus claves. En la computadora, el README también acepta la suscripción de Claude o de Codex, sin clave de API.",
         "¿Funciona con Ollama? Depende del agente que conectes. El README de Paperclip no menciona Ollama, un programa para ejecutar un modelo de IA en la propia computadora. OpenClaw, por ejemplo, documenta modelos locales; en Paperclip, el modelo queda con el agente que conectes.",
-        "¿SONAR20 vale en el gestionado? No en nuestra prueba: en el carrito brasileño del APP 1 de 24 meses, el código volvió como inválido. En el VPS, el 20 % se aplicó.",
+        "¿SONAR20 vale en el gestionado? No en nuestra prueba: en el APP 1 de 24 meses, el código volvió como inválido. En el VPS, el 20 % se aplicó.",
         "¿El SONAR20 vale para quien ya es cliente de Hostinger? Sí, en compra nueva: quien ya tiene cuenta y contrata un plan o producto nuevo también obtiene el 20 %. La renovación de un plan que ya tienes se cobra al precio de lista, sin descuento."
       ]
     }

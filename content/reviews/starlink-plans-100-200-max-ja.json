@@ -3,7 +3,7 @@
   "slug": "starlink-plans-100-200-max-ja",
   "locale": "ja",
   "translationKey": "starlink-planos-residenciais",
-  "title": "Starlinkの住宅プランはどれを選ぶ？100・200・Maxと日本の「ホーム」",
+  "title": "Starlinkの住宅プラン：東京で確認した「ホーム」とは？",
   "seoTitle": "Starlink 100・200・Maxの選び方と日本のホーム",
   "type": "選び方ガイド",
   "category": "guias-praticos-utilidade",
@@ -23,7 +23,7 @@
     }
   ],
   "description": "日本では住宅向けが「ホーム（Max 300+ Mbps）」の1プランのみ表示され、海外では100・200・Maxの3段階があります。料金、レンタル機器、公式速度仕様、プラン変更の注意点を比較します。",
-  "metaDescription": "Starlinkの100 Mbps・200 Mbps・Maxの違いと日本の「ホーム（JP¥3,550/月・Miniレンタル¥0）」を比較。公式速度仕様やプラン変更時の制限、紹介特典7,000円の条件まで整理しました。",
+  "metaDescription": "Starlinkの100 Mbps・200 Mbps・Maxの違いと日本の「ホーム（JP¥7,100/月・Miniレンタル¥0）」を比較。公式速度仕様やプラン変更時の制限、紹介特典7,000円の条件まで整理しました。",
   "publishedAt": "2026年11月24日",
   "publishedAtISO": "2026-11-24",
   "updatedAt": "2026-12-03",
@@ -169,7 +169,7 @@
       "heading": "速度以外に変わること：アンテナ（MiniとStandard）、契約、設置費用",
       "paragraphs": [
         "100 Mbps・200 Mbps・Maxの区別がある地域では、選択するタブによって届くアンテナと付属費用が変わります。欧州では100 MbpsにMini X（0 €レンタル）が付く一方、200 MbpsとMaxは大型のStandard 4系（0 €レンタル）へ切り替わり、専門設置の無料枠（172 €相当）はMaxのみに付きます。英国では3プランともStandard 4（£0レンタル）で、設置は£74／£74／無料です。米国では100 MbpsがStarlink V5（設置$99任意）、200 MbpsとMaxがStandard 4 Xで、設置は200 Mbpsが$49、Maxが$0です。",
-        "日本の「ホーム」プランでは、東京の画面上でMiniレンタルと小型ルーター（Wi-Fiルーター）の組み合わせが初期費用JP¥0・月額JP¥0で提示され、12か月の最低利用期間や解約違約金の記載はありませんでした。ただしレンタル機器のため、サービス解約時にはStarlinkへの返却が必要です。一方、ブラジルのMaxやメキシコのStandard 4 Xのように補助金付き購入キットに12か月の契約縛りと中途解約手数料が付く国や、韓国・オマーン・カタールのように買い切りで返却義務がない国もあります。解約時の返却手順や契約モデルの違いは[Starlinkの契約と解約ガイド](/ja/reviews/starlink-cancel-ja)、MiniとStandardの消費電力・Wi-Fi範囲の違いは[Starlink MiniとStandardの比較](/ja/reviews/starlink-mini-or-standard-ja)で詳しく確認できます。"
+        "日本の「ホーム」プランでは、東京の画面上でMiniレンタルと小型ルーター（Wi-Fiルーター）の組み合わせが初期費用JP¥0・月額JP¥0で提示され、12か月の最低利用期間や解約違約金の記載はありませんでした。ただしレンタル機器のため、サービス解約時にはStarlinkへの返却が必要です。一方、メキシコのStandard 4 Xのように補助金付き購入キットに12か月の契約縛りと中途解約手数料が付く国や、韓国・オマーン・カタールのように買い切りで返却義務がない国もあります。解約時の返却手順や契約モデルの違いは[Starlinkの契約と解約ガイド](/ja/reviews/starlink-cancel-ja)、MiniとStandardの消費電力・Wi-Fi範囲の違いは[Starlink MiniとStandardの比較](/ja/reviews/starlink-mini-or-standard-ja)で詳しく確認できます。"
       ],
       "image": {
         "src": "/images/reviews/starlink/starlink-antena-roteador-oficial.webp",
@@ -262,7 +262,7 @@
     {
       "heading": "結論：どのプランを選ぶべきか",
       "paragraphs": [
-        "日本国内で契約する場合は選択肢が「ホーム（Max 300+ Mbps）」の一択となるため、レンタル返却条件・設置場所の空の見通しを確認したうえで紹介リンク経由で申し込めば、最もシンプルに始められます。海外で100 Mbps・200 Mbps・Maxの3つから選べる住所なら、月額を抑えたい場合やバックアップ用途・12か月縛り回避（ブラジルなど）には100 Mbps、米国でより速い回線とStandard 4 Xが欲しいなら200 Mbps、大人数世帯や欧州で無料専門設置まで含めたいならMaxを選ぶのが合理的です。"
+        "日本国内で契約する場合は選択肢が「ホーム（Max 300+ Mbps）」の一択となるため、レンタル返却条件・設置場所の空の見通しを確認したうえで紹介リンク経由で申し込めば、最もシンプルに始められます。海外で100 Mbps・200 Mbps・Maxの3つから選べる住所なら、月額を抑えたい場合やバックアップ用途・12か月縛りの回避には100 Mbps、米国でより速い回線とStandard 4 Xが欲しいなら200 Mbps、大人数世帯や欧州で無料専門設置まで含めたいならMaxを選ぶのが合理的です。"
       ],
       "emphasis": "プラン変更で月額料金が変わったりレンタル契約で切り替えが制限されたりするため、最初の申し込み時に自分の用途と住まいの住所に合った速度帯を正しく選び、必ずstarlink.comの紹介リンク経由で注文して30日間の返却保証と紹介クレジットを両方確保するのが最も失敗しにくい進め方です。"
     },

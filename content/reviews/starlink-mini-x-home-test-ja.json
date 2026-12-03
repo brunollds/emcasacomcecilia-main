@@ -3,7 +3,7 @@
   "slug": "starlink-mini-x-home-test-ja",
   "translationKey": "starlink-mini-x-primeiras-impressoes",
   "locale": "ja",
-  "title": "自宅でStarlink Mini Xとミニルーターを実機テスト：開封、ベランダ仮設置、初期レビュー",
+  "title": "Starlink Mini Xを自宅で試した：20分もかからず設置できました",
   "seoTitle": "Starlink Mini X 自宅実機テスト：200 Mbpsとミニルーター",
   "type": "ファーストインプレッション",
   "category": "produtos-experiencias",
@@ -22,7 +22,7 @@
       "initials": "BL"
     }
   ],
-  "description": "ブラジルの自宅でStarlink Mini Xとミニルーターを自費購入し検証。ベランダ仮設置での開通、初回200 Mbpsの実測速度、厚い壁越しのWi-Fi範囲をまとめました。",
+  "description": "自宅でStarlink Mini Xとミニルーターを自費購入し検証。ベランダ仮設置での開通、初回200 Mbpsの実測速度、厚い壁越しのWi-Fi範囲をまとめました。",
   "metaDescription": "Starlink Mini Xとミニルーター自宅実機レビュー：15〜20分で開通、初回実測200 Mbpsと2 GBの安定アップロード、厚い壁の室内Wi-Fi検証。",
   "publishedAt": "2026年11月26日",
   "publishedAtISO": "2026-11-26",
@@ -42,7 +42,7 @@
     {
       "image": "/images/reviews/starlink/starlink-mini-x-caixa-fechada.webp",
       "alt": "テーブルの上に置かれた未開封のStarlink Mini Xキットの段ボール箱",
-      "caption": "ブラジルの自宅に届いたStarlink Mini Xキットの外箱。",
+      "caption": "自宅に届いたStarlink Mini Xキットの外箱。",
       "objectFit": "cover",
       "aspectRatio": 1.6842
     },
@@ -55,7 +55,7 @@
     },
     {
       "image": "/images/reviews/starlink/starlink-mini-x-traseira-portas-anatel.webp",
-      "alt": "折りたたみスタンドを立てたStarlink Mini Xアンテナ背面、DC電源端子、防水栓付きのRJ45ポート、ブラジル通信認証ラベル",
+      "alt": "折りたたみスタンドを立てたStarlink Mini Xアンテナ背面、DC電源端子、防水栓付きのRJ45ポート、通信認証ラベル",
       "caption": "Mini Xの背面スタンドの下には電源コネクタと防水キャップで保護されたRJ45ポートが配置されています。",
       "objectFit": "contain",
       "aspectRatio": 0.5631
@@ -69,7 +69,7 @@
     },
     {
       "image": "/images/reviews/starlink/starlink-mini-roteador-portas-base.webp",
-      "alt": "1番・2番の番号付き有線Ethernetポート2口とブラジル通信認証表記が確認できるStarlinkミニルーターの底面と金属製ベース",
+      "alt": "1番・2番の番号付き有線Ethernetポート2口と通信認証表記が確認できるStarlinkミニルーターの底面と金属製ベース",
       "caption": "ミニルーターには専用の金属ベースが付属し、底面に1番と2番の有線LANポートを2口備えています。",
       "objectFit": "cover",
       "aspectRatio": 1.7758
@@ -94,10 +94,10 @@
       "paragraphs": [
         "自宅エリアの光回線が仕事中に不安定になったり切断されたりする場合、都市部の回線提供エリア内であっても独立した通信経路を持っておく価値があります。",
         "2026年11月19日にStarlink Mini Xのキットを住宅向け上位プラン（Residencial Max）で購入しました。キットにはアンテナと電源類に加えて、専用の台座付きのミニルーターが入っていました。注文品は7日後の2026年11月26日に届き、しっかり梱包され、各パーツが成形パルプの仕切りに分けて収まっていました。",
-        "公式サイトで注文を確定した直後、ブラジル向けプランに含まれる無料の専門設置サービス（国によって異なります）を、Starlink側が案内する外部パートナーサイトから2026年12月10日訪問で直接予約できました。これから新規契約する場合は、[Starlink紹介リンクガイド](/ja/coupons/starlink)の公式リンク経由でstarlink.comから注文し、2請求サイクルを期限内に支払うと、日本では7,000円が請求へのクレジットとして付与されます（紹介元にも同額が付与され、実際の表示額は支払い前の注文画面で確認できます）。さらに、自宅環境に合わない場合は30日以内であれば破損なく返却して返金を受けられます。"
+        "公式サイトで注文を確定した直後、契約したプランに含まれる無料の専門設置サービス（国によって異なります）を、Starlink側が案内する外部パートナーサイトから2026年12月10日訪問で直接予約できました。これから新規契約する場合は、[Starlink紹介リンクガイド](/ja/coupons/starlink)の公式リンク経由でstarlink.comから注文し、2請求サイクルを期限内に支払うと、日本では7,000円が請求へのクレジットとして付与されます（紹介元にも同額が付与され、実際の表示額は支払い前の注文画面で確認できます）。さらに、自宅環境に合わない場合は30日以内であれば破損なく返却して返金を受けられます。"
       ],
       "comparisonTable": {
-        "caption": "ブラジル・ホームMaxプランでの注文時に届いた機材とラベル記載の仕様。",
+        "caption": "ホームMaxプランでの注文時に届いた機材とラベル記載の仕様。",
         "headers": [
           "注文した機材",
           "型番と認証番号",
@@ -107,7 +107,7 @@
           [
             "Starlink Mini Xキット（ルーター内蔵）",
             "UTA-231、防塵防水IP67 Type 4、Anatel 01537-25-13890",
-            "背面キックスタンド、グレーのDC電源ケーブル、60 W電源アダプター（UTP-231P・ブラジル仕様プラグ）、パイプアダプター"
+            "背面キックスタンド、グレーのDC電源ケーブル、60 W電源アダプター（UTP-231P）、パイプアダプター"
           ],
           [
             "Starlinkミニルーター（Mini Xキットに同梱）",
@@ -157,7 +157,7 @@
       },
       "image": {
         "src": "/images/reviews/starlink/starlink-mini-x-app-painel-residencial-max.webp",
-        "alt": "ブラジル向けポルトガル語版Starlinkアプリの管理画面で、ホームMaxプランのMiniアンテナが86%までアップデート中の表示",
+        "alt": "ポルトガル語版Starlinkアプリの管理画面で、ホームMaxプランのMiniアンテナが86%までアップデート中の表示",
         "caption": "初期アップデート実行中にホームMaxプランでのMini有効化を示すポルトガル語版アプリ画面。",
         "objectFit": "portrait",
         "aspectRatio": 0.4943
@@ -189,7 +189,7 @@
             "label": "初回テスト上り速度",
             "value": "19",
             "unit": " Mbps",
-            "note": "ブラジル・ホームMaxプラン"
+            "note": "ホームMaxプラン"
           },
           {
             "label": "応答速度（ping）",
@@ -243,7 +243,7 @@
       "image": {
         "src": "/images/reviews/starlink/starlink-mini-x-app-configuracoes.webp",
         "alt": "ルーターとStarlinkタブ、スリープ時間、障害物マップのリセット項目が並ぶポルトガル語版Starlinkアプリの設定メニュー",
-        "caption": "ブラジル向けポルトガル語版Starlinkアプリのアンテナ設定メニュー。",
+        "caption": "ポルトガル語版Starlinkアプリのアンテナ設定メニュー。",
         "objectFit": "portrait",
         "aspectRatio": 0.4943
       },

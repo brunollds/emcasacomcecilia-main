@@ -3,7 +3,7 @@
   "slug": "n8n-hostinger-managed-or-vps-zh-hans",
   "locale": "zh-hans",
   "translationKey": "hostinger-n8n-gerenciado-ou-vps",
-  "title": "Hostinger 上的 n8n：托管还是 VPS，该选哪个，各要多少钱？",
+  "title": "Hostinger 上的 n8n：托管还是 VPS？",
   "seoTitle": "Hostinger n8n：托管还是 VPS？价格与选择",
   "type": "主机指南",
   "category": "guias-praticos-utilidade",
@@ -38,7 +38,7 @@
     {
       "heading": "快速回答",
       "paragraphs": [
-        "想在几分钟内让自动化上线、只跑 n8n，选托管；想要面板备份、现成的 queue mode，或想在同一台服务器上跑其他程序，选 VPS。SONAR20 的 20% 是在我们的巴西购物车测试中观察到的：VPS 可用，托管版却拒绝了它；按这个比率估算，KVM 2 在 24 个月内只比 APP 2 贵 ¥72.05，详见价格表。"
+        "想在几分钟内让自动化上线、只跑 n8n，选托管；想要面板备份、现成的 queue mode，或想在同一台服务器上跑其他程序，选 VPS。SONAR20 的 20% 是在我们的购物车测试中观察到的：VPS 可用，托管版却拒绝了它；按这个比率估算，KVM 2 在 24 个月内只比 APP 2 贵 ¥72.05，详见价格表。"
       ]
     },
     {
@@ -65,7 +65,7 @@
             "每周免费；每日备份为付费加购"
           ],
           [
-            "巴西购物车测试中的 SONAR20",
+            "购物车测试中的 SONAR20",
             "被拒绝",
             "KVM 2 可用"
           ],
@@ -214,14 +214,14 @@
     {
       "heading": "SONAR20 优惠码与续费",
       "paragraphs": [
-        "在购物车的“Have a coupon code?”栏输入 **SONAR20**，付款前确认“Coupon applied”那一行。SONAR20 的 20% 是在我们 2026年11月29日 的巴西购物车测试中，从 24 个月的 KVM 2 扣除的；表中的人民币总额 ¥1,247.81（少 ¥311.95）是按这个比率估算的。黑五期间，购物车拒绝了它（提示代码无效），包括 APP 1 的 1、12 和 24 个月，以及 24 个月的 APP 2。续费按定价计算，不含优惠码。见[SONAR20 使用说明](/zh-hans/reviews/hostinger-referral-code-zh-hans)与 [Hostinger 页面](/zh-hans/coupons/hostinger)。"
+        "在购物车的“Have a coupon code?”栏输入 **SONAR20**，付款前确认“Coupon applied”那一行。SONAR20 的 20% 是在我们 2026年11月29日 的购物车测试中，从 24 个月的 KVM 2 扣除的；表中的人民币总额 ¥1,247.81（少 ¥311.95）是按这个比率估算的。黑五期间，购物车拒绝了它（提示代码无效），包括 APP 1 的 1、12 和 24 个月，以及 24 个月的 APP 2。续费按定价计算，不含优惠码。见[SONAR20 使用说明](/zh-hans/reviews/hostinger-referral-code-zh-hans)与 [Hostinger 页面](/zh-hans/coupons/hostinger)。"
       ]
     },
     {
       "heading": "常见问题",
       "bullets": [
         "Hostinger 的优惠码是什么？是 SONAR20：新购首期享 20% 折扣，在 VPS 的购物车输入。续费按定价计算。",
-        "SONAR20 能用在托管版 n8n 吗？在我们的测试中不行：购物车在 APP 1 和 APP 2 套餐拒绝了这个代码。在 VPS KVM 2 上，巴西购物车测试中它为首期减了 20%。",
+        "SONAR20 能用在托管版 n8n 吗？在我们的测试中不行：购物车在 APP 1 和 APP 2 套餐拒绝了这个代码。在 VPS KVM 2 上，它为首期减了 20%。",
         "能从托管版 n8n 改成 VPS 吗？不能直接改：托管套餐不会变成 VPS。做法是购买 VPS，导出工作流和凭据，再以同一把加密密钥导入新服务器。",
         "n8n 需要多少内存？文件没有订出正式环境的最低值。用 Docker Compose 安装要 4 GB RAM 和 2 vCPU，APP 2 和 KVM 2 都达标。",
         "托管版 n8n 有备份吗？依我们的阅读，Hostinger 的比较表写著托管版的备份尚未提供。请自行保存工作流与凭据的导出档，以及加密密钥。",

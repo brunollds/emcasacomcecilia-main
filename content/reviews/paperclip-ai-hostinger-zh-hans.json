@@ -3,7 +3,7 @@
   "slug": "paperclip-ai-hostinger-zh-hans",
   "locale": "zh-hans",
   "translationKey": "hostinger-paperclip-ai",
-  "title": "Paperclip AI 是什么：是否可靠，以及如何在 Hostinger 上托管",
+  "title": "Paperclip AI 是什么？怎么放在 Hostinger 上跑？",
   "seoTitle": "Paperclip AI 靠谱吗？Hostinger 托管还是 VPS",
   "type": "主机指南",
   "category": "guias-praticos-utilidade",
@@ -160,7 +160,7 @@
     {
       "heading": "优惠码 SONAR20",
       "paragraphs": [
-        "在购物车的“Have a coupon code?”栏输入 **SONAR20**：符合条件的新购首期享 20% 折扣，已有账户也适用。12、24、48 个月的方案可享 20%；1 个月的方案是否适用取决于方案本身，付款前请确认购物车里的“Coupon applied”那一行。域名注册不适用，续费按标价收费，没有折扣。条件请看 [Hostinger 优惠码页面](/zh-hans/coupons/hostinger)。在托管应用，我们的测试（巴西购物车、APP 1、24 个月）中，代码被拒绝。代码填在哪里，见[如何使用优惠码 SONAR20](/zh-hans/reviews/hostinger-referral-code-zh-hans)。"
+        "在购物车的“Have a coupon code?”栏输入 **SONAR20**：符合条件的新购首期享 20% 折扣，已有账户也适用。12、24、48 个月的方案可享 20%；1 个月的方案是否适用取决于方案本身，付款前请确认购物车里的“Coupon applied”那一行。域名注册不适用，续费按标价收费，没有折扣。条件请看 [Hostinger 优惠码页面](/zh-hans/coupons/hostinger)。在托管应用，我们的测试（APP 1、24 个月）中，代码被拒绝。代码填在哪里，见[如何使用优惠码 SONAR20](/zh-hans/reviews/hostinger-referral-code-zh-hans)。"
       ]
     },
     {
@@ -185,7 +185,7 @@
         "Paperclip 可靠吗？ 可以核实的是：代码是公开的，仓库指明 Paperclip 团队（版权声明中为 Paperclip Labs, Inc.）为负责方，安全漏洞通过 GitHub 上的官方渠道报告。",
         "需要 API 密钥吗？ 大多数情况下需要。托管版可以使用 OpenAI、Anthropic、Gemini 或 Cursor 的 API 密钥，或有效的 ChatGPT 订阅；VPS 则要求您自带密钥。在电脑上运行时，README 也支持 Claude 或 Codex 的订阅，无需 API 密钥。",
         "能搭配 Ollama 使用吗？ 取决于您连接的智能体。Paperclip 的 README 没有提到 Ollama，这是一个在自己电脑上运行 AI 模型的程序。例如 OpenClaw 记录了本地模型的用法；而在 Paperclip 中，模型取决于您连接的智能体。",
-        "SONAR20 在托管版能用吗？在我们的测试中不行：巴西购物车里 APP 1、24 个月，代码显示无效。在 VPS 则享有 20% 折扣。",
+        "SONAR20 在托管版能用吗？在我们的测试中不行：APP 1、24 个月，代码显示无效。在 VPS 则享有 20% 折扣。",
         "SONAR20 适用于已经是 Hostinger 客户的人吗？适用，限新购：已有账户的人购买新的套餐或产品，同样可享 20% 折扣。已有套餐的续费按标价收费，没有折扣。"
       ]
     }

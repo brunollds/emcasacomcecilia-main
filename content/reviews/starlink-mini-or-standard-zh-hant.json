@@ -100,7 +100,7 @@
     {
       "heading": "官方規格對比：Starlink Mini vs Standard（V4＋Router 3）",
       "paragraphs": [
-        "不要只看外觀大小：兩代硬體在路由器架構、供電功耗、Wi-Fi 世代、網路埠數量與防水設計上完全不同。以下數據全數取自 [Starlink 官方硬體規格頁面](https://www.starlink.com/specifications)，沒有自行估算數字。 此外，我們在巴西下單（結帳頁顯示為 Mini X）並實際收到的家用天線，機身標籤型號為 UTA-231（巴西 Anatel 認證號 01537-25-13890），與 [Starlink 公開的 UTA-231 法規符合性文件](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)中的型號代碼相同。Starlink 說明中心將 [Mini X 套件](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941)定義為一台 Starlink Mini 加一台 Router Mini，而 Starlink 發布的「Specifications – Mini X」規格表（沒有繁體中文版）把天線描述為 Mini，同樣是 1.10 kg、平均耗電 25–40 W。在我們於巴西查看的訂購畫面上，Router Mini 為選購項目，請以你的訂購畫面為準，確認盒內附有哪些配件。"
+        "不要只看外觀大小：兩代硬體在路由器架構、供電功耗、Wi-Fi 世代、網路埠數量與防水設計上完全不同。以下數據全數取自 [Starlink 官方硬體規格頁面](https://www.starlink.com/specifications)，沒有自行估算數字。 此外，我們下單（結帳頁顯示為 Mini X）並實際收到的家用天線，機身標籤型號為 UTA-231（Anatel 認證號 01537-25-13890），與 [Starlink 公開的 UTA-231 法規符合性文件](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)中的型號代碼相同。Starlink 說明中心將 [Mini X 套件](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941)定義為一台 Starlink Mini 加一台 Router Mini，而 Starlink 發布的「Specifications – Mini X」規格表（沒有繁體中文版）把天線描述為 Mini，同樣是 1.10 kg、平均耗電 25–40 W。在我們查看的訂購畫面上，Router Mini 為選購項目，請以你的訂購畫面為準，確認盒內附有哪些配件。"
       ],
       "comparisonTable": {
         "caption": "Starlink Mini 與 Starlink Standard 4 X（V4，含 Router 3）官方規格比較。",
@@ -295,7 +295,7 @@
         "只有 Mini 的內建 Wi-Fi 夠用嗎？Mini 內建 Wi-Fi 5（標稱最大 112 m²），如果天線裝在室外穿過厚實水泥牆，屋內角落訊號可能會變弱。大屋建議改選 Standard 4 X（V4）＋Router 3，或透過有線／Starlink Router Mini 延伸訊號。",
         "買 Mini 或 Standard 都能拿到推薦獎勵嗎？可以，只要是在 starlink.com 透過推薦連結建立的新住宅或旅行方案訂單都符合資格，並於付清兩個完整計費週期後發放。金額依註冊國家而定，例如馬來西亞為 RM180，實際金額皆以你付款前訂購頁實際顯示為準。",
         "Mini 可以直接插家裡一般的網路線連接路由器嗎？Mini 附有 1 個帶鎖 Ethernet LAN 埠（原廠網線須另購），在戶外改插一般 RJ45 接頭會失去 IP67 防水保護。兩者皆支援以有線方式啟用 Bypass 模式連接自備路由器或 Mesh（Mini 退出 Bypass 須恢復原廠設定），官方 Mesh 相容 Router Mini、Router 3 與第 2 代路由器（最多 3 節點，不相容第三方 Mesh）。",
-        "Starlink Mini 和 Starlink Mini X 有什麼差別？依 Starlink 說明中心，Mini X 是套件名稱：一台 Starlink Mini 加一台 Router Mini。天線即為同一款 Mini，規格表的數據相同。在巴西、葡萄牙、馬來西亞等市場的訂購頁上顯示為 Mini X（美國 100 Mbps 租賃頁顯示為 Starlink V5）。我們在巴西依頁面顯示的 Mini X 下單收貨後，機身實物標籤印製的型號為 UTA-231（Anatel 01537-25-13890），與 Starlink 公開法規文件中的 UTA-231 型號一致。在我們於巴西查看的訂購畫面上，Router Mini 為選購項目，請以你的訂購畫面為準，確認盒內附有哪些配件。"
+        "Starlink Mini 和 Starlink Mini X 有什麼差別？依 Starlink 說明中心，Mini X 是套件名稱：一台 Starlink Mini 加一台 Router Mini。天線即為同一款 Mini，規格表的數據相同。在葡萄牙、馬來西亞等市場的訂購頁上顯示為 Mini X（美國 100 Mbps 租賃頁顯示為 Starlink V5）。我們依頁面顯示的 Mini X 下單收貨後，機身實物標籤印製的型號為 UTA-231（Anatel 01537-25-13890），與 Starlink 公開法規文件中的 UTA-231 型號一致。在我們查看的訂購畫面上，Router Mini 為選購項目，請以你的訂購畫面為準，確認盒內附有哪些配件。"
       ]
     }
   ],

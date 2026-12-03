@@ -31035,7 +31035,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "What is YesStyle?",
         "paragraphs": [
           "YesStyle is an online store based in Hong Kong, founded in 2006, that sells K-beauty, J-beauty, fashion and Asian accessories to more than 150 countries and regions.",
-          "What to check before your first order is in [Is YesStyle legit and safe? Where it is from, whether products are authentic and how returns work](/en/reviews/is-yesstyle-legit-and-safe-review), and the most sought-after Korean brands and products are in [K-Beauty Explained: Why It Became a Global Trend and Where to Shop](/en/reviews/k-beauty-trend-explained-where-to-buy)."
+          "What to check before your first order is in [Is YesStyle legit? Are the products authentic?](/en/reviews/is-yesstyle-legit-and-safe-review), and the most sought-after Korean brands and products are in [What is K-beauty, and why did it become a trend?](/en/reviews/k-beauty-trend-explained-where-to-buy)."
         ],
         "image": "/images/reviews/cupons/yesstyle-home-promocoes.webp",
         "imageAlt": "YesStyle home page with a K-beauty promotion banner and featured products.",
@@ -31045,7 +31045,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Taxes and import: what can be charged",
         "paragraphs": [
-          "International purchases may go through customs inspection and may incur taxes, import duties, administrative charges or other costs related to releasing the order. So, besides working out the product and shipping, it is worth allowing for the possibility of an extra cost before you buy. Shipping, delivery time and rules change with the destination country. For the United States, the United Kingdom, Canada and Australia, see [Does YesStyle ship to the US, UK, Canada and Australia? Delivery times, shipping costs and customs](/en/reviews/yesstyle-shipping-us-uk-canada-australia).",
+          "International purchases may go through customs inspection and may incur taxes, import duties, administrative charges or other costs related to releasing the order. So, besides working out the product and shipping, it is worth allowing for the possibility of an extra cost before you buy. Shipping, delivery time and rules change with the destination country. For the United States, the United Kingdom, Canada and Australia, see [Does YesStyle ship to the US, UK, Canada and Australia? How long shipping takes](/en/reviews/yesstyle-shipping-us-uk-canada-australia).",
           "Under [YesStyle's customs tax refund policy](https://www.yesstyle.com/en/refund-of-customs-taxes-and-fees/help/section.html/hsi.2212), orders under US$ 1,000 (amount before the coupon discount and without shipping) may get these costs back. You pay first, keep the receipt and ask customer service within 30 days of the date on the proof of payment. An approved refund is issued as YesStyle Credit.",
           "The policy does not cover post or carrier fees, such as storage and parcels not collected or returned. Sales tax is also left out, and for deliveries to the United States, the United Kingdom, Australia and New Zealand, and Canada (Saskatchewan only), VAT, GST and PST are left out too; the list of destinations with exclusions is on the YesStyle page."
         ],
@@ -31289,7 +31289,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "¿Qué es YesStyle?",
         "paragraphs": [
           "YesStyle es una tienda en línea con sede en Hong Kong, fundada en 2006, que vende K-beauty, J-beauty, moda y accesorios asiáticos a más de 150 países y regiones.",
-          "Lo que conviene revisar antes de la primera compra está en [¿YesStyle es confiable y seguro? Quién la opera, de dónde es y envíos](/es/reviews/es-yesstyle-de-fiar-y-seguro), y las marcas y los productos coreanos más buscados, en [K-Beauty: Por Qué Se Convirtió en Tendencia Mundial y Dónde Comprar las Marcas Coreanas](/es/reviews/k-beauty-marcas-coreanas-tendencia-mundial)."
+          "Lo que conviene revisar antes de la primera compra está en [¿YesStyle es confiable? ¿Los productos son originales?](/es/reviews/es-yesstyle-de-fiar-y-seguro), y las marcas y los productos coreanos más buscados, en [K-Beauty: Por Qué Se Convirtió en Tendencia Mundial y Dónde Comprar las Marcas Coreanas](/es/reviews/k-beauty-marcas-coreanas-tendencia-mundial)."
         ],
         "image": "/images/reviews/cupons/yesstyle-home-promocoes.webp",
         "imageAlt": "Página de inicio de YesStyle con un banner de promoción de K-beauty y productos destacados.",
@@ -31299,7 +31299,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Aranceles e importación: qué se puede cobrar",
         "paragraphs": [
-          "Las compras internacionales pueden pasar por un control aduanero y pueden generar impuestos, tasas de importación, cobros administrativos u otros gastos relacionados con la liberación del pedido. Por eso, además de calcular el producto y el envío, conviene tener en cuenta la posibilidad de un costo extra antes de comprar. El envío, el plazo y las reglas cambian según el país de entrega. Para España y América Latina, consulta [¿YesStyle envía a España, México, Chile, Perú, Argentina y Colombia? Plazos, costo de envío e impuestos](/es/reviews/yesstyle-envios-espana-mexico-chile-peru-argentina-colombia).",
+          "Las compras internacionales pueden pasar por un control aduanero y pueden generar impuestos, tasas de importación, cobros administrativos u otros gastos relacionados con la liberación del pedido. Por eso, además de calcular el producto y el envío, conviene tener en cuenta la posibilidad de un costo extra antes de comprar. El envío, el plazo y las reglas cambian según el país de entrega. Para España y América Latina, consulta [Envíos de YesStyle a España y 5 países de Latinoamérica: ¿cuánto tardan?](/es/reviews/yesstyle-envios-espana-mexico-chile-peru-argentina-colombia).",
           "Según la [política de reembolso de tasas aduaneras de YesStyle](https://www.yesstyle.com/en/refund-of-customs-taxes-and-fees/help/section.html/hsi.2212), los pedidos de menos de US$ 1.000 (importe antes del descuento del cupón y sin el envío) pueden recuperar esos costos. Pagas primero, guardas el comprobante y se lo pides a atención al cliente en un plazo de 30 días, contados desde la fecha del comprobante de pago. El reembolso aprobado se emite como crédito de YesStyle (YesStyle Credit).",
           "La política no cubre las tarifas del correo o del transportista, como el almacenamiento y los paquetes no recogidos o devueltos. El impuesto sobre las ventas también queda excluido; en los envíos a España (Unión Europea) el IVA no se reembolsa, y en el resto de países depende del destino. La lista de destinos con exclusiones está en la página de YesStyle."
         ],
@@ -31543,7 +31543,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "Qu'est-ce que YesStyle ?",
         "paragraphs": [
           "YesStyle est une boutique en ligne basée à Hong Kong, fondée en 2006, qui vend de la K-beauty, de la J-beauty, de la mode et des accessoires asiatiques dans plus de 150 pays et régions.",
-          "Ce qu'il faut vérifier avant une première commande se trouve dans [YesStyle est-il fiable et sûr ? D'où vient la boutique et les produits sont-ils authentiques ?](/fr/reviews/yesstyle-est-il-fiable-et-sur), et les marques et produits coréens les plus recherchés dans [K-Beauty : Pourquoi Cette Tendance Beauté Coréenne Conquiert le Monde et Où L'Acheter](/fr/reviews/k-beauty-tendance-beaute-coreenne)."
+          "Ce qu'il faut vérifier avant une première commande se trouve dans [YesStyle est-il fiable ? Les produits sont-ils authentiques ?](/fr/reviews/yesstyle-est-il-fiable-et-sur), et les marques et produits coréens les plus recherchés dans [K-Beauty : Pourquoi Cette Tendance Beauté Coréenne Conquiert le Monde et Où L'Acheter](/fr/reviews/k-beauty-tendance-beaute-coreenne)."
         ],
         "image": "/images/reviews/cupons/yesstyle-home-promocoes.webp",
         "imageAlt": "Page d'accueil de YesStyle avec une bannière de promotion K-beauty et des produits mis en avant.",
@@ -31553,7 +31553,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Taxes et importation : ce qui peut être facturé",
         "paragraphs": [
-          "Les achats internationaux peuvent être soumis à un contrôle douanier et entraîner des impôts, des taxes d'importation, des frais administratifs ou d'autres dépenses liées au dédouanement de la commande. C'est pourquoi, en plus de calculer le produit et la livraison, il vaut mieux envisager un éventuel surcoût avant d'acheter. La livraison, les délais et les règles changent selon le pays de destination. Pour la France, la Belgique et le Canada, consultez [YesStyle livre-t-il en France, en Belgique et au Canada ? Délais, frais de port et taxes](/fr/reviews/yesstyle-livraison-france-belgique-canada).",
+          "Les achats internationaux peuvent être soumis à un contrôle douanier et entraîner des impôts, des taxes d'importation, des frais administratifs ou d'autres dépenses liées au dédouanement de la commande. C'est pourquoi, en plus de calculer le produit et la livraison, il vaut mieux envisager un éventuel surcoût avant d'acheter. La livraison, les délais et les règles changent selon le pays de destination. Pour la France, la Belgique et le Canada, consultez [YesStyle livre-t-il en France, en Belgique et au Canada ? En combien de temps ?](/fr/reviews/yesstyle-livraison-france-belgique-canada).",
           "Selon la [politique de remboursement des taxes douanières de YesStyle](https://www.yesstyle.com/en/refund-of-customs-taxes-and-fees/help/section.html/hsi.2212), les commandes de moins de 1 000 US$ (montant avant la remise du coupon et hors livraison) peuvent se faire rembourser ces frais. Vous payez d'abord, conservez le justificatif et en faites la demande au service client dans les 30 jours suivant la date du justificatif de paiement. Le remboursement approuvé est émis sous forme de crédit YesStyle (YesStyle Credit).",
           "La politique ne couvre pas les frais de la poste ou du transporteur, comme le stockage et les colis non retirés ou renvoyés. La taxe sur les ventes est aussi exclue ; pour les livraisons en France et en Belgique (Union européenne), la TVA est exclue ; au Canada, l'exclusion ne vaut que pour la Saskatchewan (PST). La liste des destinations avec exclusions se trouve sur la page de YesStyle."
         ],
@@ -32415,7 +32415,7 @@ const reviewsChunk0: unknown[] = [
         "ショップのクーポンの代わりになるコードを探している人。CECILIA010はクーポン1枚と併用するリワードコードで、クーポンの代わりにはなりません。"
       ]
     },
-    "seoTitle": "YesStyle リワードコード CECILIA010の使い方：最大5%追加オフ"
+    "seoTitle": "YesStyle リワードコードCECILIA010の使い方（最大+5%）"
   },
   {
     "id": 42,
@@ -40356,7 +40356,7 @@ const reviewsChunk0: unknown[] = [
         "ショップのクーポンを2枚重ねたい人。YesStyleは1注文につきCoupon Codeを1つしか受け付けず、別の欄に入るのはCECILIA010だけです。"
       ]
     },
-    "seoTitle": "YesStyleクーポンの探し方とCECILIA010併用ガイド（最大5%）"
+    "seoTitle": "YesStyleクーポンの探し方とCECILIA010併用（最大5%）"
   },
   {
     "id": 241,
@@ -42242,7 +42242,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 250,
     "slug": "is-yesstyle-legit-and-safe-review",
-    "title": "Is YesStyle legit and safe? Where it is from, whether products are authentic and how returns work",
+    "title": "Is YesStyle legit? Are the products authentic?",
     "seoTitle": "Is YesStyle Legit? Yes: Hong Kong Retailer Since 2006",
     "type": "Editorial",
     "reviewKind": "editorial",
@@ -42402,7 +42402,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 251,
     "slug": "es-yesstyle-de-fiar-y-seguro",
-    "title": "¿YesStyle es confiable y seguro? Quién la opera, de dónde es y envíos",
+    "title": "¿YesStyle es confiable? ¿Los productos son originales?",
     "seoTitle": "¿YesStyle es confiable? Sí, de Hong Kong desde 2006",
     "type": "Editorial",
     "reviewKind": "editorial",
@@ -42562,7 +42562,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 252,
     "slug": "yesstyle-est-il-fiable-et-sur",
-    "title": "YesStyle est-il fiable et sûr ? D'où vient la boutique et les produits sont-ils authentiques ?",
+    "title": "YesStyle est-il fiable ? Les produits sont-ils authentiques ?",
     "type": "Éditorial",
     "reviewKind": "editorial",
     "author": {
@@ -42722,7 +42722,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 253,
     "slug": "ist-yesstyle-serioes-und-sicher",
-    "title": "Ist YesStyle seriös und sicher? Wer dahintersteckt und ob die Produkte original sind",
+    "title": "Ist YesStyle seriös? Und sind die Produkte original?",
     "type": "Redaktionell",
     "reviewKind": "editorial",
     "author": {
@@ -42882,7 +42882,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 254,
     "slug": "yesstyle-trust-guide-ko",
-    "title": "YesStyle은 믿을 수 있을까? 홍콩 기업, 정품 여부, 반품",
+    "title": "YesStyle은 믿을 수 있을까? 상품은 정품일까?",
     "type": "에디토리얼",
     "reviewKind": "editorial",
     "author": {
@@ -43042,7 +43042,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 255,
     "slug": "yesstyle-trust-guide-ja",
-    "title": "YesStyleは安全？どこの会社で、商品は本物か、返品はどうなるか",
+    "title": "YesStyleは信頼できる？商品は本物？",
     "type": "エディトリアル",
     "reviewKind": "editorial",
     "author": {
@@ -43202,7 +43202,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 256,
     "slug": "yesstyle-trust-guide-zh-hant",
-    "title": "YesStyle 值得信賴嗎？公司背景、商品是否正品與退貨",
+    "title": "YesStyle 值得信賴嗎？商品是正品嗎？",
     "type": "編輯專題",
     "reviewKind": "editorial",
     "author": {
@@ -43361,7 +43361,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 257,
     "slug": "yesstyle-trust-guide-zh-hans",
-    "title": "YesStyle 值得信赖吗？公司背景、正品与退货",
+    "title": "YesStyle 值得信赖吗？商品是正品吗？",
     "type": "编辑专题",
     "reviewKind": "editorial",
     "author": {
@@ -45392,7 +45392,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 266,
     "slug": "k-beauty-trend-explained-where-to-buy",
-    "title": "K-Beauty Explained: Why It Became a Global Trend and Where to Shop",
+    "title": "What is K-beauty, and why did it become a trend?",
     "seoTitle": "What is K-Beauty? Why it's popular and where to buy it",
     "type": "Editorial",
     "reviewKind": "editorial",
@@ -45544,7 +45544,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 267,
     "slug": "k-beauty-marcas-coreanas-tendencia-mundial",
-    "title": "K-Beauty: por qué se convirtió en tendencia mundial y dónde comprar las marcas coreanas",
+    "title": "¿Qué es el K-Beauty y por qué se volvió tendencia?",
     "seoTitle": "K-Beauty: marcas coreanas de skincare",
     "type": "Editorial",
     "reviewKind": "editorial",
@@ -45696,7 +45696,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 268,
     "slug": "k-beauty-tendance-beaute-coreenne",
-    "title": "K-Beauty : pourquoi cette tendance beauté coréenne conquiert le monde et où l'acheter",
+    "title": "Qu'est-ce que la K-Beauty, et pourquoi est-elle devenue une tendance ?",
     "seoTitle": "K-Beauty : tendance beauté coréenne et où l’acheter",
     "type": "Éditorial",
     "reviewKind": "editorial",
@@ -45848,7 +45848,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 269,
     "slug": "k-beauty-trend-koreanische-marken-kaufen",
-    "title": "K-Beauty: Was dahintersteckt, warum sie zum Trend wurde und wo Sie koreanische Marken kaufen",
+    "title": "Was ist K-Beauty, und warum wurde sie zum Trend?",
     "seoTitle": "K-Beauty kaufen: Marken, Trend & YesStyle",
     "type": "Redaktionell",
     "reviewKind": "editorial",
@@ -46000,7 +46000,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 270,
     "slug": "yesstyle-kbeauty-guide-ko",
-    "title": "K-뷰티가 세계를 사로잡은 이유와 한국 브랜드 구매처 찾기",
+    "title": "K-뷰티란? 왜 세계적인 트렌드가 됐을까?",
     "seoTitle": "K-뷰티 열풍의 비결과 구매 가이드 | YesStyle",
     "type": "에디토리얼",
     "reviewKind": "editorial",
@@ -46152,7 +46152,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 271,
     "slug": "yesstyle-kbeauty-guide-ja",
-    "title": "K-Beautyがなぜ世界中で流行？韓国コスメの特徴と購入方法",
+    "title": "K-Beautyとは？なぜ世界で流行したの？",
     "seoTitle": "K-Beauty：世界で流行する韓国コスメの魅力と購入方法",
     "type": "エディトリアル",
     "reviewKind": "editorial",
@@ -46304,7 +46304,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 272,
     "slug": "yesstyle-kbeauty-guide-zh-hant",
-    "title": "K-Beauty 韓妝：什麼是韓國美妝、為何流行，以及哪裡買得到",
+    "title": "K-Beauty 是什麼？為什麼會成為全球潮流？",
     "seoTitle": "K-Beauty 韓妝：全球趨勢與 YesStyle 購買指南",
     "type": "編輯專題",
     "reviewKind": "editorial",
@@ -46456,7 +46456,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 273,
     "slug": "yesstyle-kbeauty-guide-zh-hans",
-    "title": "K-Beauty 是什么？为什么风靡全球，在哪里买",
+    "title": "K-Beauty 是什么？为什么会成为全球潮流？",
     "seoTitle": "K-Beauty 是什么？韩国护肤品风靡全球的原因与购买渠道",
     "type": "编辑专题",
     "reviewKind": "editorial",
@@ -49488,7 +49488,7 @@ const reviewsChunk0: unknown[] = [
     "locale": "en",
     "translationKey": "yesstyle-skincare-30",
     "hideFromPortugueseListings": true,
-    "title": "Korean Skincare at 30: I Tried a Beginner Routine with Abib from YesStyle",
+    "title": "Korean skincare at 30: I tried a beginner routine with Abib from YesStyle",
     "seoTitle": "Korean Skincare at 30: Beginner Routine with Abib",
     "type": "First Impressions",
     "category": "produtos-experiencias",
@@ -51047,7 +51047,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "abib-skincare-routine-30-ja",
     "locale": "ja",
     "translationKey": "yesstyle-skincare-30",
-    "title": "30歳で始めた韓国スキンケア：YesStyleで届いたアビブ（Abib）で初めてのルーティンを試してみました",
+    "title": "30歳で始める韓国スキンケア：YesStyleのAbibで初心者ルーティンを試した",
     "seoTitle": "30代 韓国スキンケア入門｜アビブ3点を使ってみた初印象",
     "type": "ファーストインプレッション",
     "category": "produtos-experiencias",
@@ -52301,7 +52301,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 311,
     "slug": "yesstyle-e-affidabile-e-sicuro",
-    "title": "YesStyle è affidabile e sicuro? Azienda, prodotti originali e resi",
+    "title": "YesStyle è affidabile?",
     "seoTitle": "YesStyle è affidabile e sicuro? Azienda, originali e resi",
     "type": "Editoriale",
     "reviewKind": "editorial",
@@ -52461,7 +52461,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 312,
     "slug": "k-beauty-tendenza-bellezza-coreana",
-    "title": "K-Beauty spiegata: perché la bellezza coreana è diventata una tendenza globale e dove comprarla",
+    "title": "Cos'è la K-Beauty e perché è diventata una tendenza?",
     "seoTitle": "K-Beauty: cos'è e dove comprare la bellezza coreana",
     "type": "Editoriale",
     "reviewKind": "editorial",
@@ -81100,7 +81100,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "is-shein-legit-and-safe",
     "locale": "en",
     "translationKey": "shein-trust",
-    "title": "Is SHEIN legit and safe? Who runs it, where it's from and its return policy",
+    "title": "Is SHEIN legit? Is it safe to pay there?",
     "seoTitle": "Is SHEIN legit and safe? Who runs it, origin and returns",
     "type": "Editorial",
     "category": "confianca-reputacao",
@@ -81289,7 +81289,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "shein-es-confiable-y-seguro",
     "locale": "es",
     "translationKey": "shein-trust",
-    "title": "¿SHEIN es confiable y segura? Quién la opera, de dónde es, devoluciones y aduana",
+    "title": "¿SHEIN es confiable? ¿Es seguro pagar ahí?",
     "seoTitle": "¿SHEIN es confiable? Operador, origen y devoluciones",
     "type": "Editorial",
     "category": "confianca-reputacao",
@@ -81488,7 +81488,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "shein-est-il-fiable-et-sur",
     "locale": "fr",
     "translationKey": "shein-trust",
-    "title": "SHEIN est-il fiable et sûr ? Qui l'exploite, d'où il vient, les retours et la douane",
+    "title": "SHEIN est-il fiable ? Peut-on y payer sans risque ?",
     "seoTitle": "SHEIN est-il fiable ? Exploitant, origine et retours",
     "type": "Éditorial",
     "category": "confianca-reputacao",
@@ -81665,7 +81665,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "ist-shein-serioes-und-sicher",
     "locale": "de",
     "translationKey": "shein-trust",
-    "title": "Ist SHEIN seriös und sicher? Betreiber, Herkunft, Rückgabe und Zoll",
+    "title": "Ist SHEIN seriös? Und ist Bezahlen dort sicher?",
     "seoTitle": "Ist SHEIN seriös? Betreiber, Herkunft, Rückgabe, Zoll",
     "type": "Redaktionell",
     "category": "confianca-reputacao",
@@ -81837,7 +81837,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "shein-e-affidabile-e-sicuro",
     "locale": "it",
     "translationKey": "shein-trust",
-    "title": "SHEIN è affidabile e sicuro? Chi lo gestisce, da dove viene, resi e dogana",
+    "title": "SHEIN è affidabile?",
     "seoTitle": "SHEIN è affidabile? Gestore, origine, resi e dogana",
     "type": "Editoriale",
     "category": "confianca-reputacao",
@@ -82009,7 +82009,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "shein-trust-guide-ko",
     "locale": "ko",
     "translationKey": "shein-trust",
-    "title": "SHEIN(쉬인)은 믿을 만하고 안전한가요? 운영 회사, 어느 나라 회사인지, 반품 기한",
+    "title": "SHEIN(쉬인)은 믿을 만하고 안전한가요?",
     "seoTitle": "SHEIN(쉬인) 믿을 만한가요? 운영 회사, 국가, 반품",
     "type": "에디토리얼",
     "category": "confianca-reputacao",
@@ -82168,7 +82168,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "shein-trust-guide-ja",
     "locale": "ja",
     "translationKey": "shein-trust",
-    "title": "SHEIN は安全？信頼できる？運営会社、どこの国の会社か、返品期限と関税",
+    "title": "SHEINは信頼できる？安全に支払える？",
     "seoTitle": "SHEIN は信頼できる？運営会社・国・返品・関税",
     "type": "エディトリアル",
     "category": "confianca-reputacao",
@@ -82331,7 +82331,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "shein-trust-guide-zh-hant",
     "locale": "zh-hant",
     "translationKey": "shein-trust",
-    "title": "SHEIN 可靠嗎？誰在營運、是哪個國家的公司，以及台灣站的退貨規則",
+    "title": "SHEIN 可靠嗎？",
     "seoTitle": "SHEIN 可靠嗎？營運公司、來自哪裡與退貨規則",
     "type": "編輯專題",
     "category": "confianca-reputacao",
@@ -82492,7 +82492,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "shein-trust-guide-zh-hans",
     "locale": "zh-hans",
     "translationKey": "shein-trust",
-    "title": "SHEIN 可靠吗？谁在运营、是哪国公司，退货与进口税怎么算",
+    "title": "SHEIN 可靠吗？",
     "seoTitle": "SHEIN 可靠吗？运营公司、来历与退货规则",
     "type": "编辑专题",
     "category": "confianca-reputacao",
@@ -83581,7 +83581,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "links": [
           {
-            "label": "Is SHEIN legit and safe? Who runs it, where it's from and its return policy",
+            "label": "Is SHEIN legit? Is it safe to pay there?",
             "href": "/en/reviews/is-shein-legit-and-safe"
           }
         ]
@@ -83865,7 +83865,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "shein-o-temu-cual-elegir",
     "locale": "es",
     "translationKey": "shein-vs-shopee-temu",
-    "title": "SHEIN o Temu: ¿cuál elegir para comprar?",
+    "title": "SHEIN o Temu: ¿cuál elegir?",
     "seoTitle": "SHEIN o Temu: cómo elegir, envío y devoluciones",
     "type": "Guía comparativa",
     "category": "guias-praticos-utilidade",
@@ -83980,7 +83980,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "links": [
           {
-            "label": "¿SHEIN es confiable y segura? Quién la opera, de dónde es, devoluciones y aduana",
+            "label": "¿SHEIN es confiable? ¿Es seguro pagar ahí?",
             "href": "/es/reviews/shein-es-confiable-y-seguro"
           }
         ]
@@ -84363,7 +84363,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "links": [
           {
-            "label": "SHEIN est-il fiable et sûr ? Qui l'exploite, d'où il vient, les retours et la douane",
+            "label": "SHEIN est-il fiable ? Peut-on y payer sans risque ?",
             "href": "/fr/reviews/shein-est-il-fiable-et-sur"
           }
         ]
@@ -84746,7 +84746,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "links": [
           {
-            "label": "Ist SHEIN seriös und sicher? Betreiber, Herkunft, Rückgabe und Zoll",
+            "label": "Ist SHEIN seriös? Und ist Bezahlen dort sicher?",
             "href": "/de/reviews/ist-shein-serioes-und-sicher"
           }
         ]
@@ -85129,7 +85129,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "links": [
           {
-            "label": "SHEIN è affidabile e sicuro? Chi lo gestisce, da dove viene, resi e dogana",
+            "label": "SHEIN è affidabile?",
             "href": "/it/reviews/shein-e-affidabile-e-sicuro"
           }
         ]
@@ -85515,7 +85515,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "links": [
           {
-            "label": "SHEIN(쉬인)은 믿을 만하고 안전한가요? 운영 회사, 어느 나라 회사인지, 반품 기한",
+            "label": "SHEIN(쉬인)은 믿을 만하고 안전한가요?",
             "href": "/ko/reviews/shein-trust-guide-ko"
           }
         ]
@@ -85799,7 +85799,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "shein-vs-temu-ja",
     "locale": "ja",
     "translationKey": "shein-vs-shopee-temu",
-    "title": "SHEIN と Temu どちらを選ぶ？送料・返品・関税の違い",
+    "title": "SHEIN と Temu：どちらを選ぶ？",
     "seoTitle": "SHEIN と Temu の選び方：送料・返品・関税",
     "type": "比較ガイド",
     "category": "guias-praticos-utilidade",
@@ -85901,7 +85901,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "links": [
           {
-            "label": "SHEIN は安全？信頼できる？運営会社、どこの国の会社か、返品期限と関税",
+            "label": "SHEINは信頼できる？安全に支払える？",
             "href": "/ja/reviews/shein-trust-guide-ja"
           }
         ]
@@ -86595,7 +86595,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "shein-vs-temu-zh-hans",
     "locale": "zh-hans",
     "translationKey": "shein-vs-shopee-temu",
-    "title": "SHEIN 还是 Temu？新加坡和马来西亚怎么选：运费、时效与退货",
+    "title": "SHEIN 还是 Temu：在新加坡和马来西亚该选哪个？",
     "seoTitle": "SHEIN 还是 Temu？新马运费、时效与退货",
     "type": "对比指南",
     "category": "guias-praticos-utilidade",
@@ -86721,7 +86721,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "links": [
           {
-            "label": "SHEIN 可靠吗？谁在运营、是哪国公司，退货与进口税怎么算",
+            "label": "SHEIN 可靠吗？",
             "href": "/zh-hans/reviews/shein-trust-guide-zh-hans"
           }
         ]
@@ -87266,7 +87266,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "yesstyle-shipping-us-uk-canada-australia",
     "locale": "en",
     "translationKey": "yesstyle-shipping-by-country",
-    "title": "Does YesStyle ship to the US, UK, Canada and Australia? Delivery times, shipping costs and customs",
+    "title": "Does YesStyle ship to the US, UK, Canada and Australia? How long shipping takes",
     "seoTitle": "YesStyle Shipping to US, UK, Canada, Australia: Time & Cost",
     "type": "Shipping Guide",
     "category": "guias-praticos-utilidade",
@@ -87490,7 +87490,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "links": [
           {
-            "label": "Is YesStyle legit and safe? Where it is from, whether products are authentic and how returns work",
+            "label": "Is YesStyle legit? Are the products authentic?",
             "href": "/en/reviews/is-yesstyle-legit-and-safe-review"
           }
         ]
@@ -87567,7 +87567,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "yesstyle-envios-espana-mexico-chile-peru-argentina-colombia",
     "locale": "es",
     "translationKey": "yesstyle-shipping-by-country",
-    "title": "¿YesStyle envía a España, México, Chile, Perú, Argentina y Colombia? Plazos, costo de envío e impuestos",
+    "title": "Envíos de YesStyle a España y 5 países de Latinoamérica: ¿cuánto tardan?",
     "seoTitle": "Envíos de YesStyle a España, México, Chile y Perú: plazos",
     "type": "Guía de Envíos",
     "category": "guias-praticos-utilidade",
@@ -87763,7 +87763,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "links": [
           {
-            "label": "¿YesStyle es confiable y seguro? Quién la opera, de dónde es y envíos",
+            "label": "¿YesStyle es confiable? ¿Los productos son originales?",
             "href": "/es/reviews/es-yesstyle-de-fiar-y-seguro"
           }
         ]
@@ -87840,7 +87840,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "yesstyle-livraison-france-belgique-canada",
     "locale": "fr",
     "translationKey": "yesstyle-shipping-by-country",
-    "title": "YesStyle livre-t-il en France, en Belgique et au Canada ? Délais, frais de port et taxes",
+    "title": "YesStyle livre-t-il en France, en Belgique et au Canada ? En combien de temps ?",
     "seoTitle": "Livraison YesStyle France, Belgique, Canada : délais, frais",
     "type": "Guide de livraison",
     "category": "guias-praticos-utilidade",
@@ -88019,7 +88019,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "links": [
           {
-            "label": "YesStyle est-il fiable et sûr ? D'où vient la boutique et les produits sont-ils authentiques ?",
+            "label": "YesStyle est-il fiable ? Les produits sont-ils authentiques ?",
             "href": "/fr/reviews/yesstyle-est-il-fiable-et-sur"
           }
         ]
@@ -88096,7 +88096,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "yesstyle-versand-deutschland-oesterreich-schweiz",
     "locale": "de",
     "translationKey": "yesstyle-shipping-by-country",
-    "title": "Liefert YesStyle nach Deutschland, Österreich und in die Schweiz? Lieferzeit, Versandkosten und Zoll",
+    "title": "Liefert YesStyle nach Deutschland, Österreich und in die Schweiz?",
     "seoTitle": "YesStyle Versand: Deutschland, Österreich, Schweiz, Zoll",
     "type": "Versand-Ratgeber",
     "category": "guias-praticos-utilidade",
@@ -88281,7 +88281,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "links": [
           {
-            "label": "Ist YesStyle seriös und sicher? Wer dahintersteckt und ob die Produkte original sind",
+            "label": "Ist YesStyle seriös? Und sind die Produkte original?",
             "href": "/de/reviews/ist-yesstyle-serioes-und-sicher"
           }
         ]
@@ -88358,7 +88358,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "yesstyle-spedizione-italia-tempi-costi-dogana",
     "locale": "it",
     "translationKey": "yesstyle-shipping-by-country",
-    "title": "YesStyle spedisce in Italia? Tempi di consegna, spese di spedizione e dogana",
+    "title": "YesStyle spedisce in Italia? In quanto tempo arriva",
     "seoTitle": "YesStyle spedisce in Italia? Tempi, costi e dogana",
     "type": "Guida alle spedizioni",
     "category": "guias-praticos-utilidade",
@@ -88523,7 +88523,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "links": [
           {
-            "label": "YesStyle è affidabile e sicuro? Azienda, prodotti originali e resi",
+            "label": "YesStyle è affidabile?",
             "href": "/it/reviews/yesstyle-e-affidabile-e-sicuro"
           }
         ]
@@ -88600,7 +88600,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "yesstyle-shipping-korea-ko",
     "locale": "ko",
     "translationKey": "yesstyle-shipping-by-country",
-    "title": "YesStyle 한국 배송: 배송 기간, 배송비, 관세",
+    "title": "YesStyle 한국 배송은 며칠 걸릴까?",
     "seoTitle": "YesStyle 한국 배송: 기간, 무료배송 기준, 관세",
     "type": "배송 가이드",
     "category": "guias-praticos-utilidade",
@@ -88765,7 +88765,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "links": [
           {
-            "label": "YesStyle은 믿을 수 있을까? 홍콩 기업, 정품 여부, 반품",
+            "label": "YesStyle은 믿을 수 있을까? 상품은 정품일까?",
             "href": "/ko/reviews/yesstyle-trust-guide-ko"
           }
         ]
@@ -88842,7 +88842,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "yesstyle-shipping-japan-ja",
     "locale": "ja",
     "translationKey": "yesstyle-shipping-by-country",
-    "title": "YesStyleの日本への配送：日数・送料・関税",
+    "title": "YesStyleは日本に届く？何日かかる？",
     "seoTitle": "YesStyleの日本配送：日数・送料・関税ガイド",
     "type": "配送ガイド",
     "category": "guias-praticos-utilidade",
@@ -89007,7 +89007,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "links": [
           {
-            "label": "YesStyleは安全？どこの会社で、商品は本物か、返品はどうなるか",
+            "label": "YesStyleは信頼できる？商品は本物？",
             "href": "/ja/reviews/yesstyle-trust-guide-ja"
           }
         ]
@@ -89084,7 +89084,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "yesstyle-shipping-taiwan-hong-kong-zh-hant",
     "locale": "zh-hant",
     "translationKey": "yesstyle-shipping-by-country",
-    "title": "YesStyle 寄送台灣、香港與澳門：運送時間、運費與稅費",
+    "title": "YesStyle 寄到台灣、香港與澳門要等多久？",
     "seoTitle": "YesStyle 台灣、香港、澳門運送時間、運費與稅費",
     "type": "運送指南",
     "category": "guias-praticos-utilidade",
@@ -89261,7 +89261,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "links": [
           {
-            "label": "YesStyle 值得信賴嗎？公司背景、商品是否正品與退貨",
+            "label": "YesStyle 值得信賴嗎？商品是正品嗎？",
             "href": "/zh-hant/reviews/yesstyle-trust-guide-zh-hant"
           }
         ]
@@ -89338,7 +89338,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "yesstyle-shipping-singapore-malaysia-zh-hans",
     "locale": "zh-hans",
     "translationKey": "yesstyle-shipping-by-country",
-    "title": "YesStyle 寄往新加坡与马来西亚：运送时间、运费与税费",
+    "title": "YesStyle 寄到新加坡和马来西亚要多久？",
     "seoTitle": "YesStyle 新加坡与马来西亚：运送时间、运费与税费",
     "type": "运送指南",
     "category": "guias-praticos-utilidade",
@@ -89510,7 +89510,7 @@ const reviewsChunk0: unknown[] = [
         ],
         "links": [
           {
-            "label": "YesStyle 值得信赖吗？公司背景、正品与退货",
+            "label": "YesStyle 值得信赖吗？商品是正品吗？",
             "href": "/zh-hans/reviews/yesstyle-trust-guide-zh-hans"
           }
         ]
@@ -89939,7 +89939,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "yesstyle-vs-stylevana-olive-young",
     "locale": "en",
     "translationKey": "yesstyle-vs-alternatives",
-    "title": "YesStyle vs Stylevana, Olive Young, StyleKorean and Jolse: which ones take returns, and for how long?",
+    "title": "YesStyle, Stylevana and 3 more K-beauty stores: which ones take returns?",
     "seoTitle": "YesStyle vs Stylevana: returns, free shipping, Reward Code",
     "type": "Store Comparison",
     "category": "guias-praticos-utilidade",
@@ -90150,7 +90150,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "yesstyle-o-stylevana-cual-elegir",
     "locale": "es",
     "translationKey": "yesstyle-vs-alternatives",
-    "title": "YesStyle, Stylevana, Olive Young, StyleKorean o Jolse: ¿cuál acepta devoluciones y en qué plazo?",
+    "title": "YesStyle, Stylevana y 3 tiendas más de K-beauty: ¿cuáles aceptan devoluciones?",
     "seoTitle": "YesStyle o Stylevana: devoluciones, código de recompensa",
     "type": "Comparativa de Tiendas",
     "category": "guias-praticos-utilidade",
@@ -90361,7 +90361,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "yesstyle-ou-stylevana-que-choisir",
     "locale": "fr",
     "translationKey": "yesstyle-vs-alternatives",
-    "title": "YesStyle, Stylevana, Olive Young, StyleKorean ou Jolse : lesquelles reprennent les produits, et sous quel délai ?",
+    "title": "YesStyle, Stylevana et trois autres boutiques K-beauty : lesquelles reprennent les produits ?",
     "seoTitle": "YesStyle ou Stylevana : retours et code récompense",
     "type": "Comparatif de boutiques",
     "category": "guias-praticos-utilidade",
@@ -90572,7 +90572,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "yesstyle-oder-stylevana-welcher-shop",
     "locale": "de",
     "translationKey": "yesstyle-vs-alternatives",
-    "title": "YesStyle oder Stylevana: Welcher Shop nimmt Rückgaben an, und wie lange?",
+    "title": "YesStyle, Stylevana und 3 weitere K-Beauty-Shops: Wer nimmt Rückgaben an?",
     "seoTitle": "YesStyle oder Stylevana: Rückgabe, Versand, Reward Code",
     "type": "Shop-Vergleich",
     "category": "guias-praticos-utilidade",
@@ -90783,7 +90783,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "yesstyle-o-stylevana-quale-scegliere",
     "locale": "it",
     "translationKey": "yesstyle-vs-alternatives",
-    "title": "YesStyle o Stylevana (e Olive Young, StyleKorean, Jolse): chi accetta i resi e per quanto tempo?",
+    "title": "YesStyle, Stylevana e altri 3 negozi di K-beauty: chi accetta i resi?",
     "seoTitle": "YesStyle o Stylevana: resi e codice ricompensa",
     "type": "Confronto tra negozi",
     "category": "guias-praticos-utilidade",
@@ -90994,7 +90994,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "yesstyle-vs-stylevana-ko",
     "locale": "ko",
     "translationKey": "yesstyle-vs-alternatives",
-    "title": "YesStyle, Stylevana, Olive Young, StyleKorean, Jolse: 반품은 어디서 며칠까지 될까?",
+    "title": "YesStyle, Stylevana 등 K-뷰티 쇼핑몰 5곳: 어디서 반품이 될까?",
     "seoTitle": "YesStyle vs Stylevana: 반품, 무료 배송, 리워드 코드",
     "type": "쇼핑몰 비교",
     "category": "guias-praticos-utilidade",
@@ -91205,7 +91205,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "yesstyle-vs-stylevana-ja",
     "locale": "ja",
     "translationKey": "yesstyle-vs-alternatives",
-    "title": "YesStyleとStylevana、返品しやすいのはどっち？5店の返品条件の違い",
+    "title": "YesStyleやStylevanaなど韓国コスメ5店：返品できるのはどこ？",
     "seoTitle": "YesStyleとStylevana：返品・リワードコード",
     "type": "ショップ比較",
     "category": "guias-praticos-utilidade",
@@ -91416,7 +91416,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "yesstyle-vs-stylevana-zh-hant",
     "locale": "zh-hant",
     "translationKey": "yesstyle-vs-alternatives",
-    "title": "YesStyle、Stylevana 等五家韓妝店：誰接受退貨、期限多久？",
+    "title": "YesStyle、Stylevana 等五家韓妝店：哪家接受退貨？",
     "seoTitle": "YesStyle 與 Stylevana 比較：退貨、免運與獎勵碼",
     "type": "購物平台比較",
     "category": "guias-praticos-utilidade",
@@ -91627,7 +91627,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "yesstyle-vs-stylevana-zh-hans",
     "locale": "zh-hans",
     "translationKey": "yesstyle-vs-alternatives",
-    "title": "YesStyle、Stylevana 等五家韩妆店：谁接受退货、期限多久？",
+    "title": "YesStyle、Stylevana 等五家韩妆店：哪家接受退货？",
     "seoTitle": "YesStyle 还是 Stylevana？退货、免运费与奖励码",
     "type": "购物平台比较",
     "category": "guias-praticos-utilidade",
@@ -91717,7 +91717,7 @@ const reviewsChunk0: unknown[] = [
         "heading": "StyleKorean：运费、订单上限与退货",
         "paragraphs": [
           "StyleKorean 的运费按重量计算，订单从韩国的仓库发出。免运费只适用于美妆产品，按运费页面的表格，各国门槛从 US$60 到 US$100 不等。每笔订单上限为 US$500（不含运费）。因改变主意而退货，商品必须密封且未使用，寄出时的运费会从退款中扣除。",
-          "想把 StyleKorean 和 YesStyle 放在一起，对比价格、运费、税费与退货，请看 [YesStyle 还是 StyleKorean？买韩国护肤品哪家更划算](/zh-hans/reviews/yesstyle-vs-stylekorean-zh-hans)。"
+          "想把 StyleKorean 和 YesStyle 放在一起，对比价格、运费、税费与退货，请看 [YesStyle 还是 StyleKorean：买韩国护肤品该选哪家？](/zh-hans/reviews/yesstyle-vs-stylekorean-zh-hans)。"
         ],
         "links": [
           {
@@ -111026,7 +111026,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "is-hostinger-legit",
     "locale": "en",
     "translationKey": "hostinger-trust-guide",
-    "title": "Is Hostinger legit? How long you have to ask for a refund and how automatic renewal works",
+    "title": "Is Hostinger legit?",
     "seoTitle": "Is Hostinger legit? Refunds and automatic renewal",
     "type": "Editorial",
     "category": "confianca-reputacao",
@@ -111252,7 +111252,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "hostinger-es-confiable",
     "locale": "es",
     "translationKey": "hostinger-trust-guide",
-    "title": "¿Es confiable Hostinger? 30 días para pedir el reembolso y cómo funciona la renovación automática",
+    "title": "¿Hostinger es confiable?",
     "seoTitle": "¿Es confiable Hostinger? Reembolso y renovación",
     "type": "Editorial",
     "category": "confianca-reputacao",
@@ -111478,7 +111478,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "hostinger-est-il-fiable",
     "locale": "fr",
     "translationKey": "hostinger-trust-guide",
-    "title": "Hostinger est-il fiable ? 30 jours pour demander un remboursement, et comment marche le renouvellement automatique",
+    "title": "Hostinger est-il fiable ?",
     "seoTitle": "Hostinger est-il fiable ? Remboursement et renouvellement",
     "type": "Éditorial",
     "category": "confianca-reputacao",
@@ -111704,7 +111704,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "ist-hostinger-serioes",
     "locale": "de",
     "translationKey": "hostinger-trust-guide",
-    "title": "Ist Hostinger seriös? Unternehmen, Erstattung und Verlängerung",
+    "title": "Ist Hostinger seriös?",
     "seoTitle": "Ist Hostinger seriös? Erstattung und Verlängerung",
     "type": "Redaktionell",
     "category": "confianca-reputacao",
@@ -111930,7 +111930,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "hostinger-e-affidabile",
     "locale": "it",
     "translationKey": "hostinger-trust-guide",
-    "title": "Hostinger è affidabile? 30 giorni per chiedere il rimborso e come funziona il rinnovo automatico",
+    "title": "Hostinger è affidabile?",
     "seoTitle": "Hostinger è affidabile? Rimborso e rinnovo",
     "type": "Editoriale",
     "category": "confianca-reputacao",
@@ -112156,7 +112156,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "hostinger-trust-guide-ko",
     "locale": "ko",
     "translationKey": "hostinger-trust-guide",
-    "title": "호스팅어는 믿을 만한가요? 회사, 30일 이내 환불 신청, 자동 갱신",
+    "title": "호스팅어는 믿을 만한가요?",
     "seoTitle": "호스팅어는 믿을 만한가요? 환불과 갱신",
     "type": "에디토리얼",
     "category": "confianca-reputacao",
@@ -112382,7 +112382,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "hostinger-trust-guide-ja",
     "locale": "ja",
     "translationKey": "hostinger-trust-guide",
-    "title": "Hostingerは信頼できる？30日以内の返金申請と自動更新のしくみ",
+    "title": "Hostingerは信頼できる？",
     "seoTitle": "Hostingerは信頼できる？ 返金と更新",
     "type": "エディトリアル",
     "category": "confianca-reputacao",
@@ -112608,7 +112608,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "hostinger-trust-guide-zh-hant",
     "locale": "zh-hant",
     "translationKey": "hostinger-trust-guide",
-    "title": "Hostinger 可靠嗎？公司、30 天內申請退款與自動續訂",
+    "title": "Hostinger 可靠嗎？",
     "seoTitle": "Hostinger 可靠嗎？退款與續訂",
     "type": "編輯專題",
     "category": "confianca-reputacao",
@@ -112834,7 +112834,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "hostinger-trust-guide-zh-hans",
     "locale": "zh-hans",
     "translationKey": "hostinger-trust-guide",
-    "title": "Hostinger 靠谱吗？公司背景、30 天内申请退款和自动续费",
+    "title": "Hostinger 靠谱吗？",
     "seoTitle": "Hostinger 靠谱吗？退款与续费",
     "type": "编辑专题",
     "category": "confianca-reputacao",
@@ -113359,7 +113359,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "hostinger-trustpilot-reviews",
     "locale": "en",
     "translationKey": "hostinger-reputation",
-    "title": "Hostinger on Trustpilot: the score, what people complain about most and how to turn off auto-renewal",
+    "title": "Hostinger on Trustpilot: why does billing come up so often?",
     "seoTitle": "Hostinger Trustpilot reviews: score and complaints",
     "type": "Reputation Analysis",
     "category": "confianca-reputacao",
@@ -113651,7 +113651,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "hostinger-opiniones-trustpilot",
     "locale": "es",
     "translationKey": "hostinger-reputation",
-    "title": "Hostinger en Trustpilot: la calificación, de qué se quejan y cómo desactivar la renovación automática",
+    "title": "Hostinger en Trustpilot: ¿por qué los cobros salen tanto en las quejas?",
     "seoTitle": "Hostinger en Trustpilot: calificación y quejas",
     "type": "Análisis de reputación",
     "category": "confianca-reputacao",
@@ -113943,7 +113943,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "hostinger-avis-trustpilot",
     "locale": "fr",
     "translationKey": "hostinger-reputation",
-    "title": "Hostinger sur Trustpilot : la note, les plaintes les plus citées et comment couper le renouvellement automatique",
+    "title": "Hostinger sur Trustpilot : pourquoi la facturation revient-elle si souvent dans les avis ?",
     "seoTitle": "Hostinger sur Trustpilot : note et plaintes",
     "type": "Analyse de réputation",
     "category": "confianca-reputacao",
@@ -114235,7 +114235,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "hostinger-trustpilot-bewertungen",
     "locale": "de",
     "translationKey": "hostinger-reputation",
-    "title": "Hostinger auf Trustpilot: Wie ist die Bewertung, und worüber beschweren sich Kunden?",
+    "title": "Hostinger auf Trustpilot: Warum geht es so oft um die Abrechnung?",
     "seoTitle": "Hostinger auf Trustpilot: Bewertung und Beschwerden",
     "type": "Reputationsanalyse",
     "category": "confianca-reputacao",
@@ -114527,7 +114527,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "hostinger-recensioni-trustpilot",
     "locale": "it",
     "translationKey": "hostinger-reputation",
-    "title": "Hostinger su Trustpilot: punteggio, reclami più frequenti e come disattivare il rinnovo automatico",
+    "title": "Hostinger su Trustpilot: perché la fatturazione compare così spesso?",
     "seoTitle": "Hostinger su Trustpilot: punteggio e reclami",
     "type": "Analisi della reputazione",
     "category": "confianca-reputacao",
@@ -114819,7 +114819,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "hostinger-trustpilot-reviews-ko",
     "locale": "ko",
     "translationKey": "hostinger-reputation",
-    "title": "Hostinger Trustpilot 평점과 가장 많은 불만, 자동 갱신 끄는 법",
+    "title": "Hostinger Trustpilot 평점: 청구 불만이 왜 이렇게 많을까?",
     "seoTitle": "Hostinger Trustpilot 리뷰: 평점과 불만",
     "type": "평판 분석",
     "category": "confianca-reputacao",
@@ -115105,7 +115105,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "hostinger-trustpilot-reviews-ja",
     "locale": "ja",
     "translationKey": "hostinger-reputation",
-    "title": "Hostinger の Trustpilot 評価は？苦情の中心と自動更新の止め方",
+    "title": "Hostinger の Trustpilot：請求の苦情が多いのはなぜ？",
     "seoTitle": "Hostinger の Trustpilot 評価と苦情",
     "type": "評判分析",
     "category": "confianca-reputacao",
@@ -115391,7 +115391,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "hostinger-trustpilot-reviews-zh-hant",
     "locale": "zh-hant",
     "translationKey": "hostinger-reputation",
-    "title": "Hostinger 在 Trustpilot 的評分與投訴：最常被抱怨什麼？",
+    "title": "Hostinger 在 Trustpilot：為什麼常有人抱怨帳單？",
     "seoTitle": "Hostinger Trustpilot 評價：評分與投訴",
     "type": "口碑分析",
     "category": "confianca-reputacao",
@@ -115677,7 +115677,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "hostinger-trustpilot-reviews-zh-hans",
     "locale": "zh-hans",
     "translationKey": "hostinger-reputation",
-    "title": "Hostinger 在 Trustpilot 的评分如何？投诉集中在账单与续费",
+    "title": "Hostinger 在 Trustpilot：为什么常有人抱怨账单？",
     "seoTitle": "Hostinger Trustpilot 评价：评分与投诉",
     "type": "口碑分析",
     "category": "confianca-reputacao",
@@ -116946,7 +116946,7 @@ const reviewsChunk0: unknown[] = [
     "locale": "ko",
     "translationKey": "hostinger-cupom-como-funciona",
     "title": "Hostinger 쿠폰 SONAR20: 20% 할인, 코드를 넣을 곳과 적용 범위",
-    "seoTitle": "Hostinger 쿠폰·추천 코드 SONAR20 사용법 (첫 기간 20% 할인)",
+    "seoTitle": "Hostinger 쿠폰 SONAR20 사용법 (첫 기간 20% 할인)",
     "type": "쿠폰 가이드",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -117100,7 +117100,7 @@ const reviewsChunk0: unknown[] = [
     "locale": "ja",
     "translationKey": "hostinger-cupom-como-funciona",
     "title": "Hostingerクーポン SONAR20：20%割引、入力する場所と対象範囲",
-    "seoTitle": "Hostinger クーポン・紹介コード SONAR20 の使い方（20%オフ）",
+    "seoTitle": "Hostinger クーポン SONAR20：初回期間20%オフの使い方",
     "type": "クーポンガイド",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -118830,7 +118830,7 @@ const reviewsChunk0: unknown[] = [
         "postParagraphs": [
           "**Node.js change le choix.** D’après la documentation sur les limites de Hostinger, Single et Premium n’ont pas de sites Node.js. Qui va publier un projet Next.js, par exemple, commence avec Unlimited ou un forfait Cloud. Un site WordPress ou PHP tient dans n’importe lequel des quatre.",
           "Bruno, qui s’occupe de ce site, est client de Hostinger depuis 2024, avec l’hébergement, un VPS KVM 2, la messagerie et des noms de domaine. Em Casa com Cecília tourne sur Node.js, avec un contrat Business souscrit cette année-là. Dans la grille actuelle, Hostinger vend l’ancien Business sous le nom d’Unlimited sur la plupart des pages, et les clients qui avaient déjà Business gardent leur forfait et ses limites. Le retour d’usage de ce site vient de ce contrat Business de 2024. Pour souscrire aujourd’hui, vérifiez les ressources et les limites d’Unlimited et de Cloud ; les forfaits actuels n’ont pas été testés ici comme équivalents de ce contrat.",
-          "Pour WordPress, ce que contient chaque forfait est dans [WordPress chez Hostinger : quel forfait choisir et comment commencer](/fr/reviews/wordpress-chez-hostinger). Le domaine offert la première année et son prix ensuite sont dans [Domaine chez Hostinger : l’acheter là, le transférer ou l’enregistrer ailleurs](/fr/reviews/domaine-hostinger-acheter-ou-transferer)."
+          "Pour WordPress, ce que contient chaque forfait est dans [WordPress chez Hostinger : quel forfait choisir ?](/fr/reviews/wordpress-chez-hostinger). Le domaine offert la première année et son prix ensuite sont dans [Domaine chez Hostinger : l’acheter là, le transférer ou l’enregistrer ailleurs](/fr/reviews/domaine-hostinger-acheter-ou-transferer)."
         ]
       },
       {
@@ -118883,7 +118883,7 @@ const reviewsChunk0: unknown[] = [
           "Vérifiez le prix de renouvellement avant de valider. Hostinger l’affiche avant le paiement, et ce n’est pas celui de la campagne. Les 20 % de SONAR20 valent pour les nouveaux forfaits éligibles, aussi pour qui est déjà client ; le renouvellement est facturé au prix catalogue."
         ],
         "postParagraphs": [
-          "Avant de payer, l’historique des plaintes de l’entreprise est dans [Hostinger sur Trustpilot : la note, les plaintes les plus citées et comment couper le renouvellement automatique](/fr/reviews/hostinger-avis-trustpilot), et ce que la garantie couvre et ce qu’elle exclut se trouve dans [Hostinger est-il fiable ?](/fr/reviews/hostinger-est-il-fiable)."
+          "Avant de payer, l’historique des plaintes de l’entreprise est dans [Hostinger sur Trustpilot : pourquoi la facturation revient-elle si souvent dans les avis ?](/fr/reviews/hostinger-avis-trustpilot), et ce que la garantie couvre et ce qu’elle exclut se trouve dans [Hostinger est-il fiable ?](/fr/reviews/hostinger-est-il-fiable)."
         ]
       },
       {
@@ -128471,7 +128471,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "yesstyle-vs-olive-young",
     "locale": "en",
     "translationKey": "yesstyle-vs-olive-young",
-    "title": "YesStyle vs Olive Young: which one ships to your country, and which should you choose?",
+    "title": "YesStyle vs Olive Young: which one ships to your country?",
     "seoTitle": "YesStyle vs Olive Young: which ships to your country?",
     "type": "Store Comparison",
     "category": "guias-praticos-utilidade",
@@ -128734,7 +128734,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "yesstyle-o-olive-young-cual-elegir",
     "locale": "es",
     "translationKey": "yesstyle-vs-olive-young",
-    "title": "YesStyle o Olive Young: ¿cuál envía a tu país y cuál conviene elegir?",
+    "title": "YesStyle o Olive Young: ¿cuál envía a tu país?",
     "seoTitle": "YesStyle o Olive Young: envío, impuestos y devoluciones",
     "type": "Comparativa de Tiendas",
     "category": "guias-praticos-utilidade",
@@ -128997,7 +128997,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "yesstyle-ou-olive-young-que-choisir",
     "locale": "fr",
     "translationKey": "yesstyle-vs-olive-young",
-    "title": "YesStyle ou Olive Young : laquelle livre chez vous, et laquelle choisir ?",
+    "title": "YesStyle ou Olive Young : laquelle livre chez vous ?",
     "seoTitle": "YesStyle ou Olive Young : livraison, taxes et retours",
     "type": "Comparatif de boutiques",
     "category": "guias-praticos-utilidade",
@@ -129260,7 +129260,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "yesstyle-oder-olive-young-welcher-shop",
     "locale": "de",
     "translationKey": "yesstyle-vs-olive-young",
-    "title": "YesStyle oder Olive Young: Wer liefert in Ihr Land, und was lohnt sich?",
+    "title": "YesStyle oder Olive Young: Wer liefert in Ihr Land?",
     "seoTitle": "YesStyle oder Olive Young: Versand, Zoll und Rückgabe",
     "type": "Shop-Vergleich",
     "category": "guias-praticos-utilidade",
@@ -129523,7 +129523,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "yesstyle-o-olive-young-quale-scegliere",
     "locale": "it",
     "translationKey": "yesstyle-vs-olive-young",
-    "title": "YesStyle o Olive Young: quale spedisce nel tuo paese e quale scegliere?",
+    "title": "YesStyle o Olive Young: quale spedisce nel tuo paese?",
     "seoTitle": "YesStyle o Olive Young: spedizione, dogana e resi",
     "type": "Confronto tra negozi",
     "category": "guias-praticos-utilidade",
@@ -129786,7 +129786,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "yesstyle-vs-olive-young-ko",
     "locale": "ko",
     "translationKey": "yesstyle-vs-olive-young",
-    "title": "YesStyle vs Olive Young Global: 사는 나라에는 어디가 배송하고, 어느 쪽이 나을까?",
+    "title": "YesStyle vs Olive Young Global: 내 나라에는 어디가 배송할까?",
     "seoTitle": "YesStyle vs Olive Young: 무료배송, 세금, 반품",
     "type": "쇼핑몰 비교",
     "category": "guias-praticos-utilidade",
@@ -130049,7 +130049,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "yesstyle-vs-olive-young-ja",
     "locale": "ja",
     "translationKey": "yesstyle-vs-olive-young",
-    "title": "YesStyleとOlive Young：どちらがあなたの国に届く？どちらを選ぶ？",
+    "title": "YesStyleとOlive Young：あなたの国に届くのはどちら？",
     "seoTitle": "YesStyleとOlive Young：送料無料・税金・返品の違い",
     "type": "ショップ比較",
     "category": "guias-praticos-utilidade",
@@ -130312,7 +130312,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "yesstyle-vs-olive-young-zh-hant",
     "locale": "zh-hant",
     "translationKey": "yesstyle-vs-olive-young",
-    "title": "YesStyle 還是 Olive Young：哪家寄到你的國家，該選哪個？",
+    "title": "YesStyle 還是 Olive Young：哪家能寄到你的國家？",
     "seoTitle": "YesStyle 與 Olive Young 比較：免運、稅金與退貨",
     "type": "購物平台比較",
     "category": "guias-praticos-utilidade",
@@ -130575,7 +130575,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "yesstyle-vs-olive-young-zh-hans",
     "locale": "zh-hans",
     "translationKey": "yesstyle-vs-olive-young",
-    "title": "YesStyle 还是 Olive Young？哪家寄到你的国家，该选哪家",
+    "title": "YesStyle 还是 Olive Young：哪家能寄到你的国家？",
     "seoTitle": "YesStyle 还是 Olive Young？哪家寄到你的国家",
     "type": "购物平台比较",
     "category": "guias-praticos-utilidade",
@@ -131124,7 +131124,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "openclaw-hostinger-managed-or-vps",
     "locale": "en",
     "translationKey": "hostinger-openclaw-gerenciado-ou-vps",
-    "title": "OpenClaw on Hostinger: managed or VPS, which should you choose?",
+    "title": "OpenClaw on Hostinger: managed or VPS?",
     "seoTitle": "OpenClaw on Hostinger: managed or VPS? How to choose",
     "type": "Hosting Guide",
     "category": "guias-praticos-utilidade",
@@ -131151,7 +131151,7 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "OpenClaw on Hostinger: with SONAR20, the VPS costs less over the first 24 months; managed renews for less and leaves the server to Hostinger. Who each one suits.",
+    "description": "OpenClaw on Hostinger: managed costs less over the first 24 months and at renewal, even with SONAR20 on the VPS, and leaves the server to Hostinger. Who each one suits.",
     "metaDescription": "OpenClaw on Hostinger with SONAR20 and 20% off the VPS: managed or VPS, the price, renewal, AI credits and who looks after the server.",
     "publishedAt": "October 21, 2026",
     "publishedAtISO": "2026-10-21",
@@ -131167,7 +131167,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Quick answer",
         "paragraphs": [
-          "Choose managed if you want to avoid looking after a server, and the VPS if you want to install other programs on the same server and handle the configuration yourself. In our test in the Brazilian cart, SONAR20 gave 20% on the [Hostinger](/en/coupons/hostinger) VPS and was rejected on managed: with it, the KVM 1 costs less over the first 24 months. On renewal, managed costs less."
+          "Choose managed if you want to avoid looking after a server, and the VPS if you want to install other programs on the same server and handle the configuration yourself. In our test, SONAR20 gave 20% on the [Hostinger](/en/coupons/hostinger) VPS and was rejected on managed, yet managed still costs less over the first 24 months and on renewal."
         ]
       },
       {
@@ -131288,14 +131288,14 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "**Choose the VPS if:** you want full root access and to run other programs on the same server, such as a website or n8n; you know your way around a server, or want to learn, and accept updating and securing the system; or you need more memory and disk: KVM plans range from 4 GB to 32 GB of RAM.",
-          "**If in doubt, start with managed.** It doesn't require server knowledge and renews for less; the VPS is only cheaper over the first 24 months, with SONAR20."
+          "**If in doubt, start with managed.** It doesn't require server knowledge and costs less, over the first 24 months and at renewal, even with SONAR20 on the VPS."
         ],
-        "emphasis": "By the table, for anyone who wants OpenClaw online without looking after a server, the choice is managed: the KVM 1 with SONAR20 costs less over the first 24 months, but managed renews for less, and Hostinger handles updates and security, while on the VPS both fall to you."
+        "emphasis": "By the table, for anyone who wants OpenClaw online without looking after a server, the choice is managed: it costs less over the first 24 months and at renewal, even with SONAR20 on the KVM 1, and Hostinger handles updates and security, while on the VPS both fall to you."
       },
       {
         "heading": "SONAR20 coupon",
         "paragraphs": [
-          "Enter **SONAR20** in the cart for 20% off the first period of an eligible new purchase, including with an existing account. On 12, 24 and 48-month terms the 20% applies; on 1-month plans acceptance depends on the plan, so check the \"Coupon applied\" line in the cart before paying. Domain registration and renewal are excluded; renewal is charged at the list price. On managed, the code was rejected in our test in the Brazilian cart for APP 1 on a 24-month term. See the [SONAR20 guide](/en/reviews/hostinger-coupon-code-referral) and [Hostinger coupon page](/en/coupons/hostinger) for conditions."
+          "Enter **SONAR20** in the cart for 20% off the first period of an eligible new purchase, including with an existing account. On 12, 24 and 48-month terms the 20% applies; on 1-month plans acceptance depends on the plan, so check the \"Coupon applied\" line in the cart before paying. Domain registration and renewal are excluded; renewal is charged at the list price. On managed, the code was rejected in our test for APP 1 on a 24-month term. See the [SONAR20 guide](/en/reviews/hostinger-coupon-code-referral) and [Hostinger coupon page](/en/coupons/hostinger) for conditions."
         ],
         "postParagraphs": [
           "Hostinger is running a Black Friday campaign, and prices change. See [Hostinger's Black Friday](/en/reviews/hostinger-black-friday) and check the amount in the cart before you pay."
@@ -131305,9 +131305,9 @@ const reviewsChunk0: unknown[] = [
         "heading": "Frequently asked questions",
         "bullets": [
           "What is the Hostinger coupon code? The Hostinger coupon code is SONAR20, with 20% off the first period of an eligible new purchase: enter the code in the \"Have a coupon code?\" field in the cart and check the \"Coupon applied\" line before paying. Renewal is charged at the list price, with no discount.",
-          "Is Hostinger's managed OpenClaw worth it? It is for people who want the assistant without looking after a server: it renews for less than the KVM 1, though in the Brazilian cart the VPS with SONAR20 costs less over the first 24 months. Anyone who wants full root access and other programs on the server is better off with the VPS.",
+          "Is Hostinger's managed OpenClaw worth it? It is for people who want the assistant without looking after a server: it costs less than the KVM 1 over the first 24 months and at renewal, even with SONAR20 on the VPS. Anyone who wants full root access and other programs on the server is better off with the VPS.",
           "Do you need an OpenAI or Anthropic account? No. On both options you can use Hostinger's AI credits. You only need an account with a provider if you prefer your own key.",
-          "Does SONAR20 work on managed? Not in our test: in the Brazilian cart for APP 1 on a 24-month term, the code came back as invalid. On the VPS, the 20% applied.",
+          "Does SONAR20 work on managed? Not in our test: for APP 1 on a 24-month term, the code came back as invalid. On the VPS, the 20% applied.",
           "Does the managed plan work for Hermes Agent or Paperclip? Yes. OpenClaw, the other two and n8n use the same managed plans, at the same price, one app per plan. The Paperclip page does not list AI credits, so bring your own key.",
           "Can existing Hostinger customers use SONAR20? Yes, on an eligible new purchase with the same account; renewal of the current service is excluded. It gives 20% off the first term, and domain registration is also excluded. Check the cart total."
         ]
@@ -131352,7 +131352,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "openclaw-hostinger-gestionado-o-vps",
     "locale": "es",
     "translationKey": "hostinger-openclaw-gerenciado-ou-vps",
-    "title": "OpenClaw en Hostinger: ¿gestionado o VPS? Cuál te conviene",
+    "title": "OpenClaw en Hostinger: ¿gestionado o VPS?",
     "seoTitle": "OpenClaw en Hostinger: ¿gestionado o VPS? Cómo elegir",
     "type": "Guía de hosting",
     "category": "guias-praticos-utilidade",
@@ -131379,7 +131379,7 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "OpenClaw en Hostinger: con SONAR20, el VPS sale más barato en los primeros 24 meses; el gestionado se renueva por menos y deja el servidor a Hostinger. Para quién sirve cada uno.",
+    "description": "OpenClaw en Hostinger: el gestionado sale más barato en los 24 meses y en la renovación, incluso con SONAR20 en el VPS, y deja el servidor a Hostinger. Para quién sirve cada uno.",
     "metaDescription": "OpenClaw en Hostinger con SONAR20 y 20 % de descuento en el VPS: gestionado o VPS, el precio, la renovación, los créditos de IA y quién cuida el servidor.",
     "publishedAt": "21 de octubre de 2026",
     "publishedAtISO": "2026-10-21",
@@ -131395,7 +131395,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Respuesta rápida",
         "paragraphs": [
-          "Elige el gestionado para no ocuparte de un servidor, y el VPS si quieres instalar otros programas en el mismo servidor y encargarte tú de la configuración. En nuestra prueba en el carrito brasileño, SONAR20 dio 20 % en el VPS de [Hostinger](/es/coupons/hostinger) y se rechazó en el gestionado: con él, el KVM 1 sale más barato en los primeros 24 meses. En la renovación, el gestionado cuesta menos."
+          "Elige el gestionado para no ocuparte de un servidor, y el VPS si quieres instalar otros programas en el mismo servidor y encargarte tú de la configuración. En nuestra prueba, SONAR20 dio 20 % en el VPS de [Hostinger](/es/coupons/hostinger) y se rechazó en el gestionado, pero aun así el gestionado sale más barato en los primeros 24 meses y también en la renovación."
         ]
       },
       {
@@ -131516,14 +131516,14 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "**Elige el VPS si:** quieres acceso root completo y ejecutar otros programas en el mismo servidor, como un sitio web o n8n; sabes manejar un servidor, o quieres aprender, y aceptas actualizar y proteger el sistema; o necesitas más memoria y disco: los planes KVM van de 4 GB a 32 GB de RAM.",
-          "**Si tienes dudas, empieza por el gestionado.** No exige conocimientos de servidores y se renueva por menos; el VPS solo sale más barato en los primeros 24 meses, con el SONAR20."
+          "**Si tienes dudas, empieza por el gestionado.** No exige conocimientos de servidores y sale más barato en los primeros 24 meses y en la renovación, incluso con el SONAR20 en el VPS."
         ],
-        "emphasis": "Por la tabla, para quien quiere OpenClaw en marcha sin ocuparse de un servidor, la elección es el gestionado: el KVM 1 con SONAR20 sale más barato en los primeros 24 meses, pero el gestionado se renueva por menos, y Hostinger se encarga de las actualizaciones y de la seguridad, mientras que en el VPS ambas quedan de tu parte."
+        "emphasis": "Por la tabla, para quien quiere OpenClaw en marcha sin ocuparse de un servidor, la elección es el gestionado: el gestionado sale más barato en los primeros 24 meses y en la renovación, incluso con SONAR20 en el VPS, y Hostinger se encarga de las actualizaciones y de la seguridad, mientras que en el VPS ambas quedan de tu parte."
       },
       {
         "heading": "Cupón SONAR20",
         "paragraphs": [
-          "Introduce **SONAR20** en el carrito: 20 % en el primer período de una compra nueva elegible, también con cuenta existente. En los ciclos de 12, 24 y 48 meses se aplica el 20 %; en los planes de 1 mes la aceptación depende del plan, así que revisa la línea «Coupon applied» del carrito antes de pagar. El registro de dominios y la renovación quedan fuera; la renovación se cobra al precio de lista. En el gestionado, el código se rechazó en nuestra prueba en el carrito brasileño del APP 1 de 24 meses. Consulta la [guía SONAR20](/es/reviews/cupon-hostinger-codigo-de-referido) y la [página de Hostinger](/es/coupons/hostinger)."
+          "Introduce **SONAR20** en el carrito: 20 % en el primer período de una compra nueva elegible, también con cuenta existente. En los ciclos de 12, 24 y 48 meses se aplica el 20 %; en los planes de 1 mes la aceptación depende del plan, así que revisa la línea «Coupon applied» del carrito antes de pagar. El registro de dominios y la renovación quedan fuera; la renovación se cobra al precio de lista. En el gestionado, el código se rechazó en nuestra prueba del APP 1 de 24 meses. Consulta la [guía SONAR20](/es/reviews/cupon-hostinger-codigo-de-referido) y la [página de Hostinger](/es/coupons/hostinger)."
         ],
         "postParagraphs": [
           "Hostinger está en campaña de Black Friday, y los precios cambian. Mira [el Black Friday de Hostinger](/es/reviews/black-friday-hostinger-ofertas) y revisa el importe en el carrito antes de pagar."
@@ -131533,9 +131533,9 @@ const reviewsChunk0: unknown[] = [
         "heading": "Preguntas frecuentes",
         "bullets": [
           "¿Cuál es el cupón de Hostinger? El cupón de Hostinger es SONAR20, con 20 % de descuento en el primer período de una compra nueva elegible: escribe el código en el campo «Have a coupon code?» del carrito y revisa la línea «Coupon applied» antes de pagar. La renovación se cobra al precio de lista, sin descuento.",
-          "¿Vale la pena el OpenClaw gestionado de Hostinger? Vale para quien quiere el asistente sin ocuparse de un servidor: se renueva por menos que el KVM 1, aunque en el carrito brasileño el VPS con SONAR20 sale más barato en los primeros 24 meses. Quien quiera acceso root completo y otros programas en el servidor estará mejor con el VPS.",
+          "¿Vale la pena el OpenClaw gestionado de Hostinger? Vale para quien quiere el asistente sin ocuparse de un servidor: sale más barato que el KVM 1 en los primeros 24 meses y también se renueva por menos, incluso con SONAR20 en el VPS. Quien quiera acceso root completo y otros programas en el servidor estará mejor con el VPS.",
           "¿Necesitas una cuenta en OpenAI o Anthropic? No. En las dos opciones puedes usar los créditos de IA de Hostinger. La cuenta con el proveedor solo hace falta si prefieres tu propia clave.",
-          "¿SONAR20 vale en el gestionado? No en nuestra prueba: en el carrito brasileño del APP 1 de 24 meses, el código volvió como inválido. En el VPS, el 20 % se aplicó.",
+          "¿SONAR20 vale en el gestionado? No en nuestra prueba: en el APP 1 de 24 meses, el código volvió como inválido. En el VPS, el 20 % se aplicó.",
           "¿El plan gestionado sirve para Hermes Agent o Paperclip? Sí. OpenClaw, los otros dos y n8n usan los mismos planes gestionados, al mismo precio, una aplicación por plan. La página de Paperclip no incluye créditos de IA, así que lleva tu propia clave.",
           "¿Un cliente existente de Hostinger puede usar SONAR20? Puede aplicarse a una compra nueva elegible con la misma cuenta, no a renovar el servicio actual. Ofrece un 20 % en el primer período; el registro de dominio también queda fuera. Comprueba el total del carrito."
         ]
@@ -131607,7 +131607,7 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "OpenClaw chez Hostinger : avec SONAR20, le VPS coûte moins cher sur les 24 premiers mois ; le géré se renouvelle moins cher et laisse le serveur à Hostinger. À qui convient chacun.",
+    "description": "OpenClaw chez Hostinger : le géré coûte moins cher que le VPS, même avec SONAR20, et laisse le serveur à Hostinger. À qui convient chacun.",
     "metaDescription": "OpenClaw chez Hostinger avec SONAR20 et 20 % de réduction sur le VPS : géré ou VPS, le prix, le renouvellement, les crédits d'IA et qui s'occupe du serveur.",
     "publishedAt": "21 octobre 2026",
     "publishedAtISO": "2026-10-21",
@@ -131623,7 +131623,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Réponse rapide",
         "paragraphs": [
-          "Choisissez le géré pour ne pas gérer de serveur, et le VPS si vous voulez installer d'autres programmes sur le même serveur et vous occuper vous-même de la configuration. Dans notre test sur le panier brésilien, SONAR20 a donné 20 % sur le VPS de [Hostinger](/fr/coupons/hostinger) et a été refusé sur le géré : avec lui, le KVM 1 coûte moins cher sur les 24 premiers mois. Au renouvellement, le géré coûte moins."
+          "Choisissez le géré pour ne pas gérer de serveur, et le VPS si vous voulez installer d'autres programmes sur le même serveur et vous occuper vous-même de la configuration. Dans notre test, SONAR20 a donné 20 % sur le VPS de [Hostinger](/fr/coupons/hostinger) et a été refusé sur le géré ; même avec lui, le géré coûte moins cher que le KVM 1, sur les 24 premiers mois comme au renouvellement."
         ]
       },
       {
@@ -131744,14 +131744,14 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "**Choisissez le VPS si :** vous voulez un accès root complet et faire tourner d'autres programmes sur le même serveur, comme un site ou n8n ; vous savez manier un serveur, ou voulez apprendre, et acceptez de mettre à jour et de protéger le système ; ou il vous faut plus de mémoire et de disque : les forfaits KVM vont de 4 Go à 32 Go de RAM.",
-          "**Dans le doute, commencez par le géré.** Il ne demande aucune connaissance en serveurs et se renouvelle moins cher ; le VPS ne coûte moins que sur les 24 premiers mois, avec SONAR20."
+          "**Dans le doute, commencez par le géré.** Il ne demande aucune connaissance en serveurs et coûte moins cher que le VPS, même avec SONAR20, sur les 24 premiers mois comme au renouvellement."
         ],
-        "emphasis": "D'après le tableau, pour qui veut OpenClaw en ligne sans gérer de serveur, le bon choix est le géré : le KVM 1 avec SONAR20 coûte moins cher sur les 24 premiers mois, mais le géré se renouvelle moins cher, et Hostinger s'occupe des mises à jour et de la sécurité, alors que sur le VPS les deux vous incombent."
+        "emphasis": "D'après le tableau, pour qui veut OpenClaw en ligne sans gérer de serveur, le bon choix est le géré : il coûte moins cher que le KVM 1, même avec SONAR20, sur les 24 premiers mois comme au renouvellement, et Hostinger s'occupe des mises à jour et de la sécurité, alors que sur le VPS les deux vous incombent."
       },
       {
         "heading": "Code promo SONAR20",
         "paragraphs": [
-          "Saisissez **SONAR20** dans le panier : 20 % sur la première période d'un nouvel achat éligible, y compris avec un compte existant. Sur les durées de 12, 24 et 48 mois, les 20 % s'appliquent ; sur les forfaits d'1 mois, l'acceptation dépend du forfait, alors vérifiez la ligne « Coupon applied » du panier avant de payer. L'enregistrement de domaines et le renouvellement sont exclus ; le renouvellement est facturé au prix catalogue. En géré, le code a été refusé dans notre test sur le panier brésilien de l'APP 1 sur 24 mois. Consultez le [guide SONAR20](/fr/reviews/code-promo-hostinger-parrainage) et la [page Hostinger](/fr/coupons/hostinger)."
+          "Saisissez **SONAR20** dans le panier : 20 % sur la première période d'un nouvel achat éligible, y compris avec un compte existant. Sur les durées de 12, 24 et 48 mois, les 20 % s'appliquent ; sur les forfaits d'1 mois, l'acceptation dépend du forfait, alors vérifiez la ligne « Coupon applied » du panier avant de payer. L'enregistrement de domaines et le renouvellement sont exclus ; le renouvellement est facturé au prix catalogue. En géré, le code a été refusé dans notre test sur l'APP 1 de 24 mois. Consultez le [guide SONAR20](/fr/reviews/code-promo-hostinger-parrainage) et la [page Hostinger](/fr/coupons/hostinger)."
         ],
         "postParagraphs": [
           "Hostinger est en pleine campagne de Black Friday, et les prix changent. Consultez [le Black Friday de Hostinger](/fr/reviews/black-friday-hostinger-offres) et vérifiez le montant dans le panier avant de payer."
@@ -131761,9 +131761,9 @@ const reviewsChunk0: unknown[] = [
         "heading": "Questions fréquentes",
         "bullets": [
           "Quel est le code promo Hostinger ? Le code promo Hostinger est SONAR20, avec 20 % de réduction sur la première période d'un nouvel achat éligible : saisissez le code dans le champ « Have a coupon code? » du panier et vérifiez la ligne « Coupon applied » avant de payer. Le renouvellement est facturé au prix catalogue, sans réduction.",
-          "L'offre OpenClaw gérée de Hostinger vaut-elle le coup ? Elle s'adresse à ceux qui veulent l'assistant sans s'occuper d'un serveur : elle se renouvelle moins cher que le KVM 1, même si, sur le panier brésilien, le VPS avec SONAR20 coûte moins cher sur les 24 premiers mois. Qui veut un accès root complet et d'autres programmes sur le serveur a intérêt à prendre le VPS.",
+          "L'offre OpenClaw gérée de Hostinger vaut-elle le coup ? Elle s'adresse à ceux qui veulent l'assistant sans s'occuper d'un serveur : elle coûte moins cher que le KVM 1, même avec SONAR20 sur le VPS, sur les 24 premiers mois comme au renouvellement. Qui veut un accès root complet et d'autres programmes sur le serveur a intérêt à prendre le VPS.",
           "Faut-il un compte OpenAI ou Anthropic ? Non. Dans les deux cas, vous pouvez utiliser les crédits d'IA de Hostinger. Un compte chez le fournisseur n'est nécessaire que si vous préférez votre propre clé.",
-          "SONAR20 fonctionne-t-il en géré ? Pas dans notre test : sur le panier brésilien de l'APP 1 sur 24 mois, le code est revenu comme invalide. Sur le VPS, les 20 % ont été appliqués.",
+          "SONAR20 fonctionne-t-il en géré ? Pas dans notre test : sur l'APP 1 de 24 mois, le code est revenu comme invalide. Sur le VPS, les 20 % ont été appliqués.",
           "L'offre gérée convient-elle à Hermes Agent ou à Paperclip ? Oui. OpenClaw, les deux autres et n8n utilisent les mêmes offres gérées, au même prix, une application par offre. La page de Paperclip ne mentionne pas de crédits d'IA, alors apportez votre propre clé.",
           "Un client Hostinger existant peut-il utiliser SONAR20 ? Il peut s'appliquer à un nouvel achat éligible avec le même compte, pas au renouvellement du service actuel. La réduction est de 20 % sur la première période ; l'enregistrement de domaine est également exclu. Vérifiez le total du panier."
         ]
@@ -131808,7 +131808,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "openclaw-hostinger-verwaltet-oder-vps",
     "locale": "de",
     "translationKey": "hostinger-openclaw-gerenciado-ou-vps",
-    "title": "OpenClaw bei Hostinger: verwaltet oder VPS, was passt zu Ihnen?",
+    "title": "OpenClaw bei Hostinger: verwaltet oder VPS?",
     "seoTitle": "OpenClaw Hostinger: verwaltet oder VPS? So wählen Sie",
     "type": "Hosting-Ratgeber",
     "category": "guias-praticos-utilidade",
@@ -131835,7 +131835,7 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "OpenClaw bei Hostinger: Mit SONAR20 ist der VPS in den ersten 24 Monaten günstiger; die verwaltete Option verlängert sich günstiger und nimmt den Server ab. Für wen welche passt.",
+    "description": "OpenClaw bei Hostinger: Die verwaltete Option ist in den ersten 24 Monaten und bei der Verlängerung günstiger, auch mit SONAR20 beim VPS, und nimmt den Server ab. Wer wählt was?",
     "metaDescription": "OpenClaw bei Hostinger mit SONAR20 und 20 % Rabatt auf den VPS: verwaltet oder VPS, Preis, Verlängerung, KI-Guthaben und wer sich um den Server kümmert.",
     "publishedAt": "21. Oktober 2026",
     "publishedAtISO": "2026-10-21",
@@ -131850,7 +131850,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Kurze Antwort",
         "paragraphs": [
-          "Wählen Sie die verwaltete Option, um sich nicht um einen Server zu kümmern, und den VPS, wenn Sie weitere Programme auf demselben Server installieren und die Konfiguration selbst übernehmen wollen. In unserem Test im brasilianischen Warenkorb gab SONAR20 20 % auf den VPS von [Hostinger](/de/coupons/hostinger) und wurde bei der verwalteten Option abgelehnt: Mit ihm ist der KVM 1 in den ersten 24 Monaten günstiger. Bei der Verlängerung kostet die verwaltete Option weniger."
+          "Wählen Sie die verwaltete Option, um sich nicht um einen Server zu kümmern, und den VPS, wenn Sie weitere Programme auf demselben Server installieren und die Konfiguration selbst übernehmen wollen. In unserem Test gab SONAR20 20 % auf den VPS von [Hostinger](/de/coupons/hostinger) und wurde bei der verwalteten Option abgelehnt. Trotzdem ist die verwaltete Option in den ersten 24 Monaten und bei der Verlängerung günstiger als der KVM 1."
         ]
       },
       {
@@ -131971,14 +131971,14 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "**Wählen Sie den VPS, wenn:** Sie vollständigen Root-Zugriff wollen und weitere Programme auf demselben Server betreiben, etwa eine Website oder n8n; Sie sich mit Servern auskennen oder es lernen wollen und bereit sind, das System zu aktualisieren und abzusichern; oder Sie mehr Arbeitsspeicher und Speicherplatz brauchen: Die KVM-Tarife reichen von 4 GB bis 32 GB RAM.",
-          "**Im Zweifel beginnen Sie mit der verwalteten Option.** Sie verlangt keine Serverkenntnisse und verlängert sich günstiger; der VPS ist nur in den ersten 24 Monaten günstiger, mit SONAR20."
+          "**Im Zweifel beginnen Sie mit der verwalteten Option.** Sie verlangt keine Serverkenntnisse und ist günstiger, in den ersten 24 Monaten wie bei der Verlängerung, auch wenn Sie SONAR20 beim VPS nutzen."
         ],
-        "emphasis": "Laut Tabelle ist für alle, die OpenClaw ohne Serverpflege online haben wollen, die verwaltete Option die richtige Wahl: Der KVM 1 mit SONAR20 ist in den ersten 24 Monaten günstiger, aber die verwaltete Option verlängert sich günstiger, und Hostinger übernimmt Updates und Sicherheit, während beides beim VPS bei Ihnen liegt."
+        "emphasis": "Laut Tabelle ist für alle, die OpenClaw ohne Serverpflege online haben wollen, die verwaltete Option die richtige Wahl: Die verwaltete Option ist in den ersten 24 Monaten und bei der Verlängerung günstiger als der KVM 1, auch mit SONAR20, und Hostinger übernimmt Updates und Sicherheit, während beides beim VPS bei Ihnen liegt."
       },
       {
         "heading": "Gutschein SONAR20",
         "paragraphs": [
-          "Geben Sie **SONAR20** im Warenkorb ein: 20 % im ersten Zeitraum eines berechtigten Neukaufs, auch mit bestehendem Konto. Bei Laufzeiten von 12, 24 und 48 Monaten gelten die 20 %; bei 1-Monats-Tarifen hängt die Annahme vom Tarif ab, prüfen Sie also die Zeile „Coupon applied“ im Warenkorb, bevor Sie bezahlen. Domainregistrierungen und Verlängerungen sind ausgeschlossen; die Verlängerung wird zum Listenpreis berechnet. Bei der verwalteten Option wurde der Code in unserem Test im brasilianischen Warenkorb für APP 1 mit 24 Monaten abgelehnt. Einzelheiten stehen im [SONAR20-Ratgeber](/de/reviews/hostinger-gutschein-empfehlungscode) und auf der [Hostinger-Seite](/de/coupons/hostinger)."
+          "Geben Sie **SONAR20** im Warenkorb ein: 20 % im ersten Zeitraum eines berechtigten Neukaufs, auch mit bestehendem Konto. Bei Laufzeiten von 12, 24 und 48 Monaten gelten die 20 %; bei 1-Monats-Tarifen hängt die Annahme vom Tarif ab, prüfen Sie also die Zeile „Coupon applied“ im Warenkorb, bevor Sie bezahlen. Domainregistrierungen und Verlängerungen sind ausgeschlossen; die Verlängerung wird zum Listenpreis berechnet. Bei der verwalteten Option wurde der Code in unserem Test für APP 1 mit 24 Monaten abgelehnt. Einzelheiten stehen im [SONAR20-Ratgeber](/de/reviews/hostinger-gutschein-empfehlungscode) und auf der [Hostinger-Seite](/de/coupons/hostinger)."
         ],
         "postParagraphs": [
           "Hostinger hat gerade eine Black-Friday-Aktion, und die Preise ändern sich. Sehen Sie sich [den Black Friday von Hostinger](/de/reviews/hostinger-black-friday-angebote) an und prüfen Sie den Betrag im Warenkorb, bevor Sie bezahlen."
@@ -131988,9 +131988,9 @@ const reviewsChunk0: unknown[] = [
         "heading": "Häufige Fragen",
         "bullets": [
           "Wie lautet der Hostinger-Gutschein? Der Hostinger-Gutschein ist SONAR20, mit 20 % Rabatt auf den ersten Zeitraum eines berechtigten Neukaufs: Geben Sie den Code im Feld „Have a coupon code?“ im Warenkorb ein und prüfen Sie vor der Zahlung die Zeile „Coupon applied“. Die Verlängerung wird zum Listenpreis berechnet, ohne Rabatt.",
-          "Lohnt sich das verwaltete OpenClaw von Hostinger? Ja, wenn Sie den Assistenten ohne Serverpflege wollen: Die Verlängerung ist günstiger als beim KVM 1, auch wenn der VPS mit SONAR20 im brasilianischen Warenkorb in den ersten 24 Monaten günstiger ist. Wer vollständigen Root-Zugriff und andere Programme auf dem Server braucht, ist mit dem VPS besser bedient.",
+          "Lohnt sich das verwaltete OpenClaw von Hostinger? Ja, wenn Sie den Assistenten ohne Serverpflege wollen: Sie ist günstiger als der KVM 1, in den ersten 24 Monaten wie bei der Verlängerung, auch wenn SONAR20 beim VPS 20 % abzieht. Wer vollständigen Root-Zugriff und andere Programme auf dem Server braucht, ist mit dem VPS besser bedient.",
           "Braucht man ein Konto bei OpenAI oder Anthropic? Nein. Bei beiden Optionen können Sie das KI-Guthaben von Hostinger nutzen. Ein Konto beim Anbieter brauchen Sie nur, wenn Sie lieber Ihren eigenen Schlüssel verwenden.",
-          "Gilt SONAR20 bei der verwalteten Option? In unserem Test nicht: Im brasilianischen Warenkorb für APP 1 mit 24 Monaten kam der Code als ungültig zurück. Beim VPS wurden die 20 % angewendet.",
+          "Gilt SONAR20 bei der verwalteten Option? In unserem Test nicht: Bei APP 1 mit 24 Monaten kam der Code als ungültig zurück. Beim VPS wurden die 20 % angewendet.",
           "Passt der verwaltete Tarif auch für Hermes Agent oder Paperclip? Ja. OpenClaw, die beiden anderen und n8n nutzen dieselben verwalteten Tarife, zum gleichen Preis, eine App pro Tarif. Die Paperclip-Seite nennt kein KI-Guthaben, bringen Sie also Ihren eigenen Schlüssel mit.",
           "Können Hostinger-Bestandskunden SONAR20 nutzen? Bei einem berechtigten Neukauf mit demselben Konto kann der Code gelten, nicht bei der Verlängerung des bestehenden Dienstes. Er gibt 20 % auf die erste Laufzeit; Domainregistrierungen sind ebenfalls ausgeschlossen. Prüfen Sie den Gesamtbetrag."
         ]
@@ -132063,7 +132063,7 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "OpenClaw su Hostinger: con SONAR20, il VPS costa meno nei primi 24 mesi; il gestito si rinnova a meno e lascia il server a Hostinger. A chi serve ciascuno.",
+    "description": "OpenClaw su Hostinger: il gestito costa meno nei primi 24 mesi e al rinnovo, anche con SONAR20 sul VPS, e lascia il server a Hostinger. A chi serve ciascuno.",
     "metaDescription": "OpenClaw su Hostinger con SONAR20 e il 20% di sconto sul VPS: gestito o VPS, il prezzo, il rinnovo, i crediti IA e chi si occupa del server.",
     "publishedAt": "21 ottobre 2026",
     "publishedAtISO": "2026-10-21",
@@ -132078,7 +132078,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Risposta rapida",
         "paragraphs": [
-          "Scegli il gestito per non occuparti di un server, e il VPS se vuoi installare altri programmi sullo stesso server e curare tu la configurazione. Nel nostro test nel carrello brasiliano, SONAR20 ha dato il 20% sul VPS di [Hostinger](/it/coupons/hostinger) ed è stato rifiutato sul gestito: con lui, il KVM 1 costa meno nei primi 24 mesi. Al rinnovo, il gestito costa meno."
+          "Scegli il gestito per non occuparti di un server, e il VPS se vuoi installare altri programmi sullo stesso server e curare tu la configurazione. Nel nostro test, SONAR20 ha dato il 20% sul VPS di [Hostinger](/it/coupons/hostinger) ed è stato rifiutato sul gestito, ma il gestito costa comunque meno, sia nei primi 24 mesi sia al rinnovo."
         ]
       },
       {
@@ -132199,14 +132199,14 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "**Scegli il VPS se:** vuoi accesso root completo e far girare altri programmi sullo stesso server, come un sito o n8n; sai gestire un server, o vuoi imparare, e accetti di aggiornare e proteggere il sistema; oppure ti servono più memoria e spazio: i piani KVM vanno da 4 GB a 32 GB di RAM.",
-          "**Se hai dei dubbi, parti dal gestito.** Non richiede conoscenze di server e si rinnova a meno; il VPS costa meno solo nei primi 24 mesi, con SONAR20."
+          "**Se hai dei dubbi, parti dal gestito.** Non richiede conoscenze di server e costa meno, nei primi 24 mesi e al rinnovo, anche con SONAR20 sul VPS."
         ],
-        "emphasis": "Dalla tabella, per chi vuole OpenClaw online senza occuparsi di un server, la scelta è il gestito: il KVM 1 con SONAR20 costa meno nei primi 24 mesi, ma il gestito si rinnova a meno, e Hostinger si occupa di aggiornamenti e sicurezza, mentre sul VPS restano entrambi a te."
+        "emphasis": "Dalla tabella, per chi vuole OpenClaw online senza occuparsi di un server, la scelta è il gestito: costa meno del KVM 1 nei primi 24 mesi e al rinnovo, anche con SONAR20 sul VPS, e Hostinger si occupa di aggiornamenti e sicurezza, mentre sul VPS restano entrambi a te."
       },
       {
         "heading": "Coupon SONAR20",
         "paragraphs": [
-          "Inserisci **SONAR20** nel carrello: 20% sul primo periodo di un nuovo acquisto idoneo, anche con account esistente. Sui cicli da 12, 24 e 48 mesi si applica il 20%; sui piani da 1 mese l'accettazione dipende dal piano, quindi controlla la riga «Coupon applied» nel carrello prima di pagare. Registrazione di domini e rinnovo sono esclusi; il rinnovo si paga al prezzo di listino. Sul gestito, il codice è stato rifiutato nel nostro test nel carrello brasiliano dell'APP 1 da 24 mesi. Consulta la [guida SONAR20](/it/reviews/coupon-hostinger-codice-invito) e la [pagina Hostinger](/it/coupons/hostinger)."
+          "Inserisci **SONAR20** nel carrello: 20% sul primo periodo di un nuovo acquisto idoneo, anche con account esistente. Sui cicli da 12, 24 e 48 mesi si applica il 20%; sui piani da 1 mese l'accettazione dipende dal piano, quindi controlla la riga «Coupon applied» nel carrello prima di pagare. Registrazione di domini e rinnovo sono esclusi; il rinnovo si paga al prezzo di listino. Sul gestito, il codice è stato rifiutato nel nostro test dell'APP 1 da 24 mesi. Consulta la [guida SONAR20](/it/reviews/coupon-hostinger-codice-invito) e la [pagina Hostinger](/it/coupons/hostinger)."
         ],
         "postParagraphs": [
           "Hostinger è in piena campagna di Black Friday, e i prezzi cambiano. Guarda [il Black Friday di Hostinger](/it/reviews/black-friday-hostinger-offerte) e controlla l'importo nel carrello prima di pagare."
@@ -132216,9 +132216,9 @@ const reviewsChunk0: unknown[] = [
         "heading": "Domande frequenti",
         "bullets": [
           "Qual è il coupon di Hostinger? Il coupon di Hostinger è SONAR20, con il 20% di sconto sul primo periodo di un nuovo acquisto idoneo: inserisci il codice nel campo «Have a coupon code?» del carrello e controlla la riga «Coupon applied» prima di pagare. Il rinnovo si paga al prezzo di listino, senza sconto.",
-          "Vale la pena l'OpenClaw gestito di Hostinger? Sì, per chi vuole l'assistente senza gestire un server: si rinnova a meno del KVM 1, anche se nel carrello brasiliano il VPS con SONAR20 costa meno nei primi 24 mesi. Chi vuole root completo e altri programmi sul server si trova meglio con il VPS.",
+          "Vale la pena l'OpenClaw gestito di Hostinger? Sì, per chi vuole l'assistente senza gestire un server: costa meno del KVM 1 nei primi 24 mesi e al rinnovo, anche con SONAR20 sul VPS. Chi vuole root completo e altri programmi sul server si trova meglio con il VPS.",
           "Serve un account su OpenAI o Anthropic? No. In entrambe le opzioni puoi usare i crediti IA di Hostinger. L'account presso il fornitore serve solo se preferisci la tua chiave.",
-          "SONAR20 vale sul gestito? Non nel nostro test: nel carrello brasiliano dell'APP 1 da 24 mesi, il codice è tornato come non valido. Sul VPS, il 20% è stato applicato.",
+          "SONAR20 vale sul gestito? Non nel nostro test: sull'APP 1 da 24 mesi, il codice è tornato come non valido. Sul VPS, il 20% è stato applicato.",
           "Il piano gestito va bene per Hermes Agent o Paperclip? Sì. OpenClaw, gli altri due e n8n usano gli stessi piani gestiti, allo stesso prezzo, un'app per piano. La pagina di Paperclip non elenca crediti IA, quindi porta la tua chiave.",
           "Un cliente Hostinger esistente può usare SONAR20? Può applicarsi a un nuovo acquisto idoneo con lo stesso account, non al rinnovo del servizio attuale. Offre il 20% sul primo periodo; anche la registrazione di dominio è esclusa. Controlla il totale nel carrello."
         ]
@@ -132291,7 +132291,7 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "호스팅어의 OpenClaw: SONAR20을 쓰면 VPS가 첫 24개월 동안 더 저렴하고, 관리형은 갱신가가 더 낮고 서버 관리를 맡깁니다. 각각 어떤 사람에게 맞는지도 정리했습니다.",
+    "description": "호스팅어의 OpenClaw: SONAR20을 쓴 VPS와 비교해도 관리형이 첫 24개월과 갱신 모두 더 저렴하고 서버 관리를 맡깁니다. 각각 어떤 사람에게 맞는지도 정리했습니다.",
     "metaDescription": "SONAR20은 호스팅어 VPS에서 20% 할인. OpenClaw를 관리형으로 쓸지 VPS로 쓸지, AI 크레딧, 텔레그램과 왓츠앱, 서버를 누가 관리하는지를 비교합니다.",
     "publishedAt": "2026년 10월 21일",
     "publishedAtISO": "2026-10-21",
@@ -132306,7 +132306,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "빠른 답변",
         "paragraphs": [
-          "서버 관리에 시간을 쓰지 않고 바로 쓰고 싶다면 관리형을, 같은 서버에 다른 프로그램을 설치하고 설정을 직접 관리하고 싶다면 VPS를 고르세요(관리형에도 SSH와 웹 콘솔로 root가 있습니다). 우리 테스트에서 SONAR20은 VPS에서 20% 할인이 적용됐고 관리형에서는 거부됐습니다. 브라질 장바구니에서는 SONAR20을 쓴 VPS가 첫 24개월 동안 더 저렴했고, 관리형은 갱신가가 더 낮습니다. 결정은 맡을 수 있는 관리 범위에 달려 있습니다."
+          "서버 관리에 시간을 쓰지 않고 바로 쓰고 싶다면 관리형을, 같은 서버에 다른 프로그램을 설치하고 설정을 직접 관리하고 싶다면 VPS를 고르세요(관리형에도 SSH와 웹 콘솔로 root가 있습니다). 우리 테스트에서 SONAR20은 VPS에서 20% 할인이 적용됐고 관리형에서는 거부됐습니다. SONAR20을 쓴 VPS와 비교해도 관리형이 첫 24개월과 갱신 모두 더 저렴합니다. 결정은 맡을 수 있는 관리 범위에 달려 있습니다."
         ]
       },
       {
@@ -132427,14 +132427,14 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "**다음에 해당한다면 VPS를 고르세요:** 전체 root 접근이 필요하고 같은 서버에서 웹사이트나 n8n 같은 다른 프로그램도 돌리고 싶다면, 서버를 다룰 줄 알거나 배우고 싶고 시스템 업데이트와 보호를 직접 맡을 수 있다면, 또는 더 많은 메모리와 디스크가 필요하다면. KVM 플랜은 RAM 4GB에서 32GB까지 있습니다.",
-          "**고민된다면 관리형부터 시작하세요.** 서버 지식이 필요 없고 갱신가도 더 낮습니다. VPS가 더 저렴한 것은 SONAR20을 쓴 첫 24개월뿐입니다."
+          "**고민된다면 관리형부터 시작하세요.** 서버 지식이 필요 없고, SONAR20을 쓴 VPS와 비교해도 첫 24개월과 갱신 모두 더 저렴합니다."
         ],
-        "emphasis": "비교표로 보면 서버를 직접 관리하지 않고 OpenClaw를 쓰려는 사람에게는 관리형이 맞습니다. SONAR20을 쓰면 첫 24개월은 VPS(KVM 1)가 더 저렴하지만, 관리형은 갱신가가 더 낮고 호스팅어가 업데이트와 보안을 맡으며, VPS에서는 둘 다 직접 맡아야 하기 때문입니다."
+        "emphasis": "비교표로 보면 서버를 직접 관리하지 않고 OpenClaw를 쓰려는 사람에게는 관리형이 맞습니다. SONAR20을 쓴 VPS(KVM 1)와 비교해도 관리형이 첫 24개월과 갱신 모두 더 저렴하고, 호스팅어가 업데이트와 보안을 맡으며, VPS에서는 둘 다 직접 맡아야 하기 때문입니다."
       },
       {
         "heading": "쿠폰 SONAR20",
         "paragraphs": [
-          "장바구니에 **SONAR20**을 입력하면 적용 대상인 신규 구매의 첫 기간에 20% 할인됩니다. 기존 계정도 대상 신규 구매에는 쓸 수 있습니다. 12개월, 24개월, 48개월 계약에는 20%가 적용되고, 1개월 플랜은 플랜에 따라 적용 여부가 달라지므로 결제 전에 장바구니의 \"Coupon applied\" 줄을 확인하세요. 도메인 등록과 갱신은 제외되며 갱신은 정가로 청구됩니다. 관리형에서는 우리 테스트(브라질 장바구니, APP 1, 24개월)에서 코드가 유효하지 않다고 나왔습니다. 조건은 [SONAR20 사용법](/ko/reviews/hostinger-referral-code-ko)과 [호스팅어 쿠폰 페이지](/ko/coupons/hostinger)에서 확인하세요."
+          "장바구니에 **SONAR20**을 입력하면 적용 대상인 신규 구매의 첫 기간에 20% 할인됩니다. 기존 계정도 대상 신규 구매에는 쓸 수 있습니다. 12개월, 24개월, 48개월 계약에는 20%가 적용되고, 1개월 플랜은 플랜에 따라 적용 여부가 달라지므로 결제 전에 장바구니의 \"Coupon applied\" 줄을 확인하세요. 도메인 등록과 갱신은 제외되며 갱신은 정가로 청구됩니다. 관리형에서는 우리 테스트(APP 1, 24개월)에서 코드가 유효하지 않다고 나왔습니다. 조건은 [SONAR20 사용법](/ko/reviews/hostinger-referral-code-ko)과 [호스팅어 쿠폰 페이지](/ko/coupons/hostinger)에서 확인하세요."
         ],
         "postParagraphs": [
           "호스팅어는 블랙프라이데이 행사 중이며 가격이 달라집니다. [호스팅어 블랙프라이데이](/ko/reviews/hostinger-black-friday-ko)를 보고, 결제하기 전에 장바구니에서 금액을 확인하세요."
@@ -132444,9 +132444,9 @@ const reviewsChunk0: unknown[] = [
         "heading": "자주 묻는 질문",
         "bullets": [
           "호스팅어 쿠폰 코드는 무엇인가요? 호스팅어 쿠폰은 SONAR20이며, 적용 대상인 신규 구매의 첫 기간에 20% 할인됩니다. 장바구니의 \"Have a coupon code?\" 입력란에 코드를 넣고, 결제 전에 \"Coupon applied\" 줄을 확인하세요. 갱신은 할인 없이 정가로 청구됩니다.",
-          "호스팅어의 관리형 OpenClaw는 살 만한가요? 서버를 직접 관리하고 싶지 않은 사람에게 가치가 있습니다. 갱신가는 VPS보다 낮지만, SONAR20을 쓴 VPS가 첫 24개월은 더 저렴합니다. 전체 root와 서버의 다른 프로그램이 필요하다면 VPS가 더 맞습니다. 이 가격 비교는 브라질 장바구니 기준입니다.",
+          "호스팅어의 관리형 OpenClaw는 살 만한가요? 서버를 직접 관리하고 싶지 않은 사람에게 가치가 있습니다. SONAR20을 쓴 VPS와 비교해도 첫 24개월과 갱신 모두 관리형이 더 저렴합니다. 전체 root와 서버의 다른 프로그램이 필요하다면 VPS가 더 맞습니다.",
           "OpenAI나 Anthropic 계정이 필요한가요? 아니요. 두 방식 모두 호스팅어 AI 크레딧을 쓸 수 있습니다. 제공업체 계정은 직접 가진 API 키를 쓰고 싶을 때만 필요합니다.",
-          "SONAR20이 관리형에서도 되나요? 우리 테스트에서는 안 됐습니다. 브라질 장바구니의 APP 1, 24개월에서 코드가 유효하지 않다고 나왔습니다. VPS에서는 20%가 적용됐습니다.",
+          "SONAR20이 관리형에서도 되나요? 우리 테스트에서는 안 됐습니다. APP 1, 24개월에서 코드가 유효하지 않다고 나왔습니다. VPS에서는 20%가 적용됐습니다.",
           "관리형 플랜으로 Hermes Agent나 Paperclip도 쓸 수 있나요? 네. OpenClaw, 이 둘, n8n은 같은 관리형 플랜을 같은 가격으로 쓰며, 플랜 하나에 앱 하나입니다. Paperclip 페이지에는 AI 크레딧이 나와 있지 않으니 직접 가진 키를 쓰세요.",
           "기존 Hostinger 고객도 SONAR20을 쓸 수 있나요? 같은 계정의 대상 신규 구매에는 적용될 수 있지만 현재 서비스 갱신에는 적용되지 않습니다. 첫 계약 기간 20% 할인이며 도메인 등록도 제외됩니다. 장바구니 총액을 확인하세요."
         ]
@@ -132492,7 +132492,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "openclaw-hostinger-managed-or-vps-ja",
     "locale": "ja",
     "translationKey": "hostinger-openclaw-gerenciado-ou-vps",
-    "title": "Hostinger の OpenClaw：マネージドか VPS か？どちらを選ぶ？",
+    "title": "Hostinger の OpenClaw：マネージドか VPS か？",
     "seoTitle": "OpenClaw Hostinger：マネージドか VPS か？選び方",
     "type": "ホスティングガイド",
     "category": "guias-praticos-utilidade",
@@ -132519,7 +132519,7 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "Hostinger の OpenClaw：SONAR20 を使うと VPS は最初の24か月が安く、マネージドは更新が安く、サーバー管理も任せられます。向いている人も紹介します。",
+    "description": "Hostinger の OpenClaw：マネージドは VPS（KVM 1）より安く、サーバー管理も任せられます。SONAR20 で20%引きになるのは VPS です。向いている人も紹介します。",
     "metaDescription": "SONAR20 は Hostinger の VPS で20%割引。OpenClaw をマネージドにするか VPS にするか、AI クレジット、Telegram と WhatsApp、サーバーを誰が管理するかを比べます。",
     "publishedAt": "2026年10月21日",
     "publishedAtISO": "2026-10-21",
@@ -132535,7 +132535,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "クイックアンサー",
         "paragraphs": [
-          "サーバー管理に時間をかけず、すぐ動かしたいならマネージド、同じサーバーに他のプログラムを入れ、設定を自分で管理したいなら VPS を選んでください（マネージドにも SSH と Web コンソールで root があります）。私たちのテストでは、SONAR20 は VPS で20%割引になり、マネージドでは拒否されました。ブラジルのカートでは、SONAR20 を使った VPS のほうが最初の24か月は安く、マネージドは更新が安くなります。決め手は、引き受けられる管理の範囲です。"
+          "サーバー管理に時間をかけず、すぐ動かしたいならマネージド、同じサーバーに他のプログラムを入れ、設定を自分で管理したいなら VPS を選んでください（マネージドにも SSH と Web コンソールで root があります）。私たちのテストでは、SONAR20 は VPS で20%割引になり、マネージドでは拒否されました。それでも、最初の24か月も更新も、マネージド（APP 1）のほうが VPS（KVM 1）より安くなります。決め手は、引き受けられる管理の範囲です。"
         ]
       },
       {
@@ -132656,14 +132656,14 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "**VPS を選ぶのは次の場合です：** root のフルアクセスが欲しく、同じサーバーでウェブサイトや n8n などほかのプログラムも動かしたい場合。サーバーを扱い慣れている、または学びたく、システムの更新と保護を自分で行える場合。あるいは、より多くのメモリとディスクが必要な場合です。KVM プランは RAM 4 GB から 32 GB まであります。",
-          "**迷ったら、マネージドから始めてください。** サーバーの知識は要らず、更新時の料金も安くなります。VPS が安いのは、SONAR20 を使った最初の24か月だけです。"
+          "**迷ったら、マネージドから始めてください。** サーバーの知識は要らず、更新時の料金も安くなります。最初の24か月も、SONAR20 を使った VPS（KVM 1）より安く済みます。"
         ],
-        "emphasis": "比較表を見ると、サーバーを管理せずに OpenClaw を動かしたい人にはマネージドが向いています。SONAR20 を使うと最初の24か月は VPS（KVM 1）のほうが安くなりますが、マネージドは更新が安く、Hostinger が更新とセキュリティを担当し、VPS ではその両方があなたの担当になるからです。"
+        "emphasis": "比較表を見ると、サーバーを管理せずに OpenClaw を動かしたい人にはマネージドが向いています。SONAR20 を使った VPS（KVM 1）より最初の24か月も更新も安く、Hostinger が更新とセキュリティを担当し、VPS ではその両方があなたの担当になるからです。"
       },
       {
         "heading": "クーポン SONAR20",
         "paragraphs": [
-          "カートに **SONAR20** を入力すると、対象の新規購入で初回期間が20%割引になります。既存アカウントでも対象の新規購入なら使えます。12か月・24か月・48か月の契約には20%が適用されます。1か月プランは適用されるかどうかがプランによって異なるため、支払う前にカートの「Coupon applied」の行を確認してください。ドメイン登録と更新は対象外で、更新は通常料金です。マネージドでは、私たちのテスト（ブラジルのカートの APP 1、24か月）でコードが無効と表示されました。条件は [SONAR20 の使い方](/ja/reviews/hostinger-referral-code-ja) と [Hostinger のクーポンページ](/ja/coupons/hostinger) を確認してください。"
+          "カートに **SONAR20** を入力すると、対象の新規購入で初回期間が20%割引になります。既存アカウントでも対象の新規購入なら使えます。12か月・24か月・48か月の契約には20%が適用されます。1か月プランは適用されるかどうかがプランによって異なるため、支払う前にカートの「Coupon applied」の行を確認してください。ドメイン登録と更新は対象外で、更新は通常料金です。マネージドでは、私たちのテスト（APP 1、24か月）でコードが無効と表示されました。条件は [SONAR20 の使い方](/ja/reviews/hostinger-referral-code-ja) と [Hostinger のクーポンページ](/ja/coupons/hostinger) を確認してください。"
         ],
         "postParagraphs": [
           "Hostinger はブラックフライデーのキャンペーン中で、価格が変わります。[Hostinger のブラックフライデー](/ja/reviews/hostinger-black-friday-ja) を見て、支払う前にカートで金額を確認してください。"
@@ -132673,9 +132673,9 @@ const reviewsChunk0: unknown[] = [
         "heading": "よくある質問",
         "bullets": [
           "Hostinger のクーポンコードは何ですか？ Hostinger のクーポンは SONAR20 で、対象の新規購入の最初の期間が20%割引になります。カートの「Have a coupon code?」欄にコードを入力し、支払う前に「Coupon applied」の行を確認してください。更新は割引なしの通常料金です。",
-          "OpenClaw のマネージドプランは買う価値がありますか？ サーバーを管理したくない人には価値があります。更新は VPS より安くなりますが、SONAR20 を使った VPS のほうが最初の24か月は安くなります。root のフルアクセスや他のプログラムをサーバーで動かしたい人には VPS が向いています。この価格比較はブラジルのカートの結果です。",
+          "OpenClaw のマネージドプランは買う価値がありますか？ サーバーを管理したくない人には価値があります。最初の24か月も更新も、SONAR20 を使った VPS（KVM 1）より安くなります。root のフルアクセスや他のプログラムをサーバーで動かしたい人には VPS が向いています。",
           "OpenAI や Anthropic のアカウントは必要ですか？ いいえ。どちらの方法でも Hostinger の AI クレジットを使えます。プロバイダーのアカウントが必要なのは、自分の API キーを使いたい場合だけです。",
-          "SONAR20 はマネージドで使えますか？ 私たちのテストでは使えませんでした。ブラジルのカートの APP 1（24か月）で、コードは無効と表示されました。VPS では20%が適用されました。",
+          "SONAR20 はマネージドで使えますか？ 私たちのテストでは使えませんでした。APP 1（24か月）で、コードは無効と表示されました。VPS では20%が適用されました。",
           "マネージドプランで Hermes Agent や Paperclip も使えますか？ はい。OpenClaw、この二つ、n8n は同じマネージドプランで、料金も同じです。1プランにつき1アプリです。Paperclip のページには AI クレジットが載っていないので、自分のキーを用意してください。",
           "既存ユーザーもSONAR20を使えますか？ 同じアカウントでも対象の新規購入には使える場合がありますが、現在のサービスの更新には使えません。初回契約期間が20%割引で、ドメイン登録も対象外です。カートの総額を確認してください。"
         ]
@@ -132747,7 +132747,7 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "Hostinger 上的 OpenClaw：用 SONAR20 時 VPS 前 24 個月較便宜，託管版續訂較便宜。看看各自適合誰。",
+    "description": "Hostinger 上的 OpenClaw：託管版比 VPS（KVM 1）便宜，SONAR20 的 20% 折扣用於 VPS。看看各自適合誰。",
     "metaDescription": "SONAR20 在 Hostinger VPS 享 20% 折扣。OpenClaw 選託管還是 VPS：AI 額度、Telegram 與 WhatsApp，以及誰來維護伺服器。",
     "publishedAt": "2026年10月21日",
     "publishedAtISO": "2026-10-21",
@@ -132763,7 +132763,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "不想花時間管伺服器、想讓助理直接上線，就選託管；想在同一台伺服器上安裝其他程式並自己管理設定，就選 VPS（託管版也有透過 SSH 和網頁主控台的 root）。在我們的測試中，SONAR20 在 VPS 享 20% 折扣，在託管版被拒絕。在巴西購物車裡，用 SONAR20 的 VPS 前 24 個月較便宜，託管版續訂較便宜。關鍵在於你願意承擔的維護。"
+          "不想花時間管伺服器、想讓助理直接上線，就選託管；想在同一台伺服器上安裝其他程式並自己管理設定，就選 VPS（託管版也有透過 SSH 和網頁主控台的 root）。在我們的測試中，SONAR20 在 VPS 享 20% 折扣，在託管版被拒絕。即便如此，依 Hostinger 的美元價格，託管版（APP 1）前 24 個月和續訂都比 VPS（KVM 1）便宜。關鍵在於你願意承擔的維護。"
         ]
       },
       {
@@ -132884,14 +132884,14 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "**如果你符合以下情況，選 VPS：** 你想要完整 root 存取，並在同一台伺服器上跑網站或 n8n 等其他程式；你熟悉伺服器，或想學習，並願意自己更新與保護系統；或者你需要更多記憶體與硬碟。KVM 方案提供 4 GB 到 32 GB 的 RAM。",
-          "**拿不定主意，先從託管開始。** 它不需要伺服器知識，續訂也較便宜；VPS 只有在用 SONAR20 的前 24 個月比較便宜。"
+          "**拿不定主意，先從託管開始。** 它不需要伺服器知識，前 24 個月和續訂也都比 VPS（KVM 1）便宜，即使 VPS 用上 SONAR20。"
         ],
-        "emphasis": "從比較表來看，想讓 OpenClaw 上線又不想管伺服器的人，答案是託管：用 SONAR20 時 VPS（KVM 1）前 24 個月較便宜，但託管版續訂較便宜，而且更新與安全由 Hostinger 負責，VPS 這兩件事都要自己來。"
+        "emphasis": "從比較表來看，想讓 OpenClaw 上線又不想管伺服器的人，答案是託管：前 24 個月和續訂都比用 SONAR20 的 VPS（KVM 1）便宜，而且更新與安全由 Hostinger 負責，VPS 這兩件事都要自己來。"
       },
       {
         "heading": "SONAR20 優惠碼",
         "paragraphs": [
-          "在購物車輸入 **SONAR20**：符合資格的新購買首期享 20% 折扣，既有帳號的新購買同樣適用。12、24、48 個月的方案適用 20%；1 個月的方案是否接受，取決於方案本身，付款前請在購物車確認「Coupon applied」那一行。網域註冊及續訂不適用；續訂按定價計算。在託管版，我們的測試（巴西購物車、APP 1、24 個月）中，這個代碼顯示無效。條件請看 [SONAR20 使用說明](/zh-hant/reviews/hostinger-referral-code-zh-hant) 與 [Hostinger 優惠碼頁面](/zh-hant/coupons/hostinger)。"
+          "在購物車輸入 **SONAR20**：符合資格的新購買首期享 20% 折扣，既有帳號的新購買同樣適用。12、24、48 個月的方案適用 20%；1 個月的方案是否接受，取決於方案本身，付款前請在購物車確認「Coupon applied」那一行。網域註冊及續訂不適用；續訂按定價計算。在託管版，我們的測試（APP 1、24 個月）中，這個代碼顯示無效。條件請看 [SONAR20 使用說明](/zh-hant/reviews/hostinger-referral-code-zh-hant) 與 [Hostinger 優惠碼頁面](/zh-hant/coupons/hostinger)。"
         ],
         "postParagraphs": [
           "Hostinger 正在進行黑五活動，價格會變動。請看[Hostinger 黑五](/zh-hant/reviews/hostinger-black-friday-zh-hant)，付款前在購物車確認金額。"
@@ -132901,9 +132901,9 @@ const reviewsChunk0: unknown[] = [
         "heading": "常見問題",
         "bullets": [
           "Hostinger 的優惠碼是什麼？Hostinger 優惠碼是 SONAR20，符合資格的新購買首期享 20% 折扣：在購物車的「Have a coupon code?」欄輸入代碼，付款前確認「Coupon applied」那一行。續訂按定價計算，沒有折扣。",
-          "OpenClaw 的託管方案值得買嗎？對於不想管理伺服器的人來說值得：續訂比 VPS 便宜，不過用 SONAR20 的 VPS 前 24 個月比較便宜。需要完整 root 權限並想在伺服器上跑其他程式的人，VPS 比較適合。這個價格比較是巴西購物車的結果。",
+          "OpenClaw 的託管方案值得買嗎？對於不想管理伺服器的人來說值得：前 24 個月和續訂都比用 SONAR20 的 VPS（KVM 1）便宜。需要完整 root 權限並想在伺服器上跑其他程式的人，VPS 比較適合。",
           "需要 OpenAI 或 Anthropic 帳戶嗎？不需要。兩種方式都能使用 Hostinger 的 AI 額度。只有想用自己的 API 金鑰時，才需要該供應商的帳戶。",
-          "SONAR20 在託管版能用嗎？在我們的測試中不行：巴西購物車裡 APP 1、24 個月，代碼顯示無效。在 VPS 則享有 20% 折扣。",
+          "SONAR20 在託管版能用嗎？在我們的測試中不行：APP 1、24 個月，代碼顯示無效。在 VPS 則享有 20% 折扣。",
           "託管方案能用於 Hermes Agent 或 Paperclip 嗎？可以。OpenClaw、這兩者和 n8n 使用相同的託管方案，價格也相同，每個方案一個應用。Paperclip 的頁面沒有列出 AI 額度，所以請自備金鑰。",
           "舊客戶也能用 SONAR20 嗎？同一帳號符合資格的新購買可以適用，但目前服務的續訂不適用。首個合約期間享 20% 折扣，網域註冊也除外。請確認購物車總額。"
         ]
@@ -132975,7 +132975,7 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "Hostinger 上的 OpenClaw：用 SONAR20 时 VPS 前 24 个月更便宜，托管版续费更便宜。看看各自适合谁。",
+    "description": "Hostinger 上的 OpenClaw：托管版比 VPS（KVM 1）便宜，SONAR20 的 20% 折扣用于 VPS。看看各自适合谁。",
     "metaDescription": "SONAR20 在 Hostinger VPS 享 20% 折扣。OpenClaw 选托管还是 VPS：AI 额度、Telegram 和 WhatsApp，以及谁来维护服务器。",
     "publishedAt": "2026年10月21日",
     "publishedAtISO": "2026-10-21",
@@ -132991,7 +132991,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "不想花时间管服务器、想让助理直接运行，就选托管；想在同一台服务器上安装其他程序并自己管理配置，就选 VPS（托管版也有通过 SSH 和网页控制台的 root）。在我们的测试中，SONAR20 在 VPS 享 20% 折扣，在托管版被拒绝。在巴西购物车里，用 SONAR20 的 VPS 前 24 个月更便宜，托管版续费更便宜。关键在于你愿意承担的维护。"
+          "不想花时间管服务器、想让助理直接运行，就选托管；想在同一台服务器上安装其他程序并自己管理配置，就选 VPS（托管版也有通过 SSH 和网页控制台的 root）。在我们的测试中，SONAR20 在 VPS 享 20% 折扣，在托管版被拒绝。即便如此，按 Hostinger 的美元价格，托管版（APP 1）前 24 个月和续费都比 VPS（KVM 1）便宜。关键在于你愿意承担的维护。"
         ]
       },
       {
@@ -133112,14 +133112,14 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "**如果符合以下情况，选 VPS：** 你需要完整 root 权限，并想在同一台服务器上运行网站或 n8n 等其他程序；你熟悉服务器，或想学习，并愿意自己维护系统的更新和安全；或者你需要更多内存和硬盘。KVM 套餐提供 4 GB 到 32 GB 的内存。",
-          "**拿不定主意，就从托管开始。** 它不需要服务器知识，续费也更便宜；VPS 只有在用 SONAR20 的前 24 个月更便宜。"
+          "**拿不定主意，就从托管开始。** 它不需要服务器知识，前 24 个月和续费也都比 VPS（KVM 1）便宜，即使 VPS 用上 SONAR20。"
         ],
-        "emphasis": "从对比表来看，想让 OpenClaw 运行又不想管服务器的人，答案是托管：用 SONAR20 时 VPS（KVM 1）前 24 个月更便宜，但托管版续费更便宜，而且更新和安全由 Hostinger 负责，VPS 这两件事都要自己来。"
+        "emphasis": "从对比表来看，想让 OpenClaw 运行又不想管服务器的人，答案是托管：前 24 个月和续费都比用 SONAR20 的 VPS（KVM 1）便宜，而且更新和安全由 Hostinger 负责，VPS 这两件事都要自己来。"
       },
       {
         "heading": "优惠码 SONAR20",
         "paragraphs": [
-          "在购物车输入 **SONAR20**：符合条件的新购首期享 20% 折扣，已有账户的新购同样适用。12、24、48 个月的周期适用 20%；1 个月的套餐是否接受，取决于套餐本身，付款前请在购物车确认“Coupon applied”那一行。域名注册及续费不适用；续费按标价收费。在托管版，我们的测试（巴西购物车、APP 1、24 个月）中，这个代码显示无效。条件请看 [SONAR20 使用说明](/zh-hans/reviews/hostinger-referral-code-zh-hans) 与 [Hostinger 优惠码页面](/zh-hans/coupons/hostinger)。"
+          "在购物车输入 **SONAR20**：符合条件的新购首期享 20% 折扣，已有账户的新购同样适用。12、24、48 个月的周期适用 20%；1 个月的套餐是否接受，取决于套餐本身，付款前请在购物车确认“Coupon applied”那一行。域名注册及续费不适用；续费按标价收费。在托管版，我们的测试（APP 1、24 个月）中，这个代码显示无效。条件请看 [SONAR20 使用说明](/zh-hans/reviews/hostinger-referral-code-zh-hans) 与 [Hostinger 优惠码页面](/zh-hans/coupons/hostinger)。"
         ],
         "postParagraphs": [
           "Hostinger 正在进行黑五活动，价格会变动。请看[Hostinger 黑五](/zh-hans/reviews/hostinger-black-friday-zh-hans)，付款前在购物车确认金额。"
@@ -133129,9 +133129,9 @@ const reviewsChunk0: unknown[] = [
         "heading": "常见问题",
         "bullets": [
           "Hostinger 的优惠码是什么？Hostinger 优惠码是 SONAR20，符合条件的新购首期享 20% 折扣：在购物车的“Have a coupon code?”栏输入代码，付款前确认“Coupon applied”那一行。续费按标价收费，没有折扣。",
-          "OpenClaw 的托管套餐值得买吗？对于不想管理服务器的人来说值得：续费比 VPS 便宜，不过用 SONAR20 的 VPS 前 24 个月更便宜。需要完整 root 权限并想在服务器上运行其他程序的人，更适合 VPS。这个价格比较是巴西购物车的结果。",
+          "OpenClaw 的托管套餐值得买吗？对于不想管理服务器的人来说值得：前 24 个月和续费都比用 SONAR20 的 VPS（KVM 1）便宜。需要完整 root 权限并想在服务器上运行其他程序的人，更适合 VPS。",
           "需要 OpenAI 或 Anthropic 账户吗？不需要。两种方式都可以使用 Hostinger 的 AI 额度。只有想用自己的 API 密钥时，才需要该服务商的账户。",
-          "SONAR20 在托管版能用吗？在我们的测试中不行：巴西购物车里 APP 1、24 个月，代码显示无效。在 VPS 则享有 20% 折扣。",
+          "SONAR20 在托管版能用吗？在我们的测试中不行：APP 1、24 个月，代码显示无效。在 VPS 则享有 20% 折扣。",
           "托管套餐能用于 Hermes Agent 或 Paperclip 吗？可以。OpenClaw、这两者和 n8n 使用相同的托管套餐，价格也相同，每个套餐一个应用。Paperclip 的页面没有列出 AI 额度，所以请自备密钥。",
           "已有客户也能用 SONAR20 吗？同一账户符合条件的新购可以适用，但当前服务的续费不适用。首个合同期间享 20% 折扣，域名注册也除外。请确认购物车总额。"
         ]
@@ -133176,7 +133176,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "best-vps-for-openclaw-ja",
     "locale": "ja",
     "translationKey": "hostinger-openclaw-melhor-vps",
-    "title": "OpenClaw に最適な VPS：必要な条件と選ぶべき KVM プラン",
+    "title": "OpenClaw に最適な VPS：どの KVM プランを選ぶ？",
     "seoTitle": "OpenClaw 向け VPS：どの Hostinger KVM プランを選ぶか",
     "type": "ホスティングガイド",
     "category": "guias-praticos-utilidade",
@@ -133472,7 +133472,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "best-vps-for-openclaw-ko",
     "locale": "ko",
     "translationKey": "hostinger-openclaw-melhor-vps",
-    "title": "OpenClaw에 가장 좋은 VPS: 요구 사항과 골라야 할 KVM 플랜",
+    "title": "OpenClaw에 가장 좋은 VPS: 어떤 KVM 플랜을 고를까?",
     "seoTitle": "OpenClaw VPS: 어떤 호스팅어 KVM 플랜을 고를까",
     "type": "호스팅 가이드",
     "category": "guias-praticos-utilidade",
@@ -133768,7 +133768,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "best-vps-for-openclaw-zh-hans",
     "locale": "zh-hans",
     "translationKey": "hostinger-openclaw-melhor-vps",
-    "title": "OpenClaw 最适合的 VPS：要求与该选哪个 KVM 套餐",
+    "title": "OpenClaw 用哪个 KVM 套餐的 VPS 才够？",
     "seoTitle": "OpenClaw 最佳 VPS：该选哪个 Hostinger KVM 套餐",
     "type": "主机指南",
     "category": "guias-praticos-utilidade",
@@ -134064,7 +134064,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "best-vps-for-openclaw-zh-hant",
     "locale": "zh-hant",
     "translationKey": "hostinger-openclaw-melhor-vps",
-    "title": "OpenClaw 最適合的 VPS：需求與該選哪個 KVM 方案",
+    "title": "OpenClaw 要用哪個 KVM 方案的 VPS 才夠？",
     "seoTitle": "OpenClaw 最佳 VPS：該選哪個 Hostinger KVM 方案",
     "type": "主機指南",
     "category": "guias-praticos-utilidade",
@@ -134360,7 +134360,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "best-vps-for-openclaw",
     "locale": "en",
     "translationKey": "hostinger-openclaw-melhor-vps",
-    "title": "Best VPS for OpenClaw: requirements and which KVM plan to pick",
+    "title": "Best VPS for OpenClaw: which KVM plan should you pick?",
     "seoTitle": "Best VPS for OpenClaw: which Hostinger KVM plan to pick",
     "type": "Hosting Guide",
     "category": "guias-praticos-utilidade",
@@ -134656,7 +134656,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "bester-vps-fuer-openclaw",
     "locale": "de",
     "translationKey": "hostinger-openclaw-melhor-vps",
-    "title": "Bester VPS für OpenClaw: Anforderungen und welcher KVM-Tarif passt",
+    "title": "Bester VPS für OpenClaw: Welcher KVM-Tarif passt?",
     "seoTitle": "Bester VPS für OpenClaw: welcher KVM-Tarif passt",
     "type": "Hosting-Ratgeber",
     "category": "guias-praticos-utilidade",
@@ -134952,7 +134952,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "meilleur-vps-pour-openclaw",
     "locale": "fr",
     "translationKey": "hostinger-openclaw-melhor-vps",
-    "title": "Meilleur VPS pour OpenClaw : besoins et forfait KVM à choisir",
+    "title": "Quel VPS Hostinger choisir pour OpenClaw ?",
     "seoTitle": "Meilleur VPS pour OpenClaw : quel KVM Hostinger choisir",
     "type": "Guide d'hébergement",
     "category": "guias-praticos-utilidade",
@@ -135248,7 +135248,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "mejor-vps-para-openclaw",
     "locale": "es",
     "translationKey": "hostinger-openclaw-melhor-vps",
-    "title": "Mejor VPS para OpenClaw: requisitos y qué plan KVM elegir",
+    "title": "Mejor VPS para OpenClaw: ¿qué plan KVM elegir?",
     "seoTitle": "Mejor VPS para OpenClaw: qué KVM de Hostinger elegir",
     "type": "Guía de hosting",
     "category": "guias-praticos-utilidade",
@@ -135856,7 +135856,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "miglior-vps-per-openclaw",
     "locale": "it",
     "translationKey": "hostinger-openclaw-melhor-vps",
-    "title": "Miglior VPS per OpenClaw: requisiti e quale piano KVM scegliere",
+    "title": "Miglior VPS per OpenClaw: quale piano KVM scegliere?",
     "seoTitle": "Miglior VPS per OpenClaw: quale KVM Hostinger scegliere",
     "type": "Guida all'hosting",
     "category": "guias-praticos-utilidade",
@@ -136152,7 +136152,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "openclaw-o-hermes-agent-quale-scegliere",
     "locale": "it",
     "translationKey": "hostinger-openclaw-ou-hermes-agent",
-    "title": "OpenClaw o Hermes Agent: quale scegliere e come farli girare su Hostinger?",
+    "title": "OpenClaw o Hermes Agent: quale scegliere?",
     "seoTitle": "OpenClaw o Hermes Agent: quale scegliere?",
     "type": "Guida all'hosting",
     "category": "guias-praticos-utilidade",
@@ -136194,7 +136194,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Risposta rapida",
         "paragraphs": [
-          "Scegli OpenClaw se vuoi molti canali di messaggistica e app native per telefono e computer, e Hermes Agent se vuoi un agente che impara dall'uso. Il software è gratuito in entrambi, e il piano gestito di [Hostinger](/it/coupons/hostinger) va bene per tutti e due. Nel nostro test nel carrello brasiliano, SONAR20 ha dato il 20% sul VPS ed è stato rifiutato sul gestito."
+          "Scegli OpenClaw se vuoi molti canali di messaggistica e app native per telefono e computer, e Hermes Agent se vuoi un agente che impara dall'uso. Il software è gratuito in entrambi, e il piano gestito di [Hostinger](/it/coupons/hostinger) va bene per tutti e due. Nel nostro test, SONAR20 ha dato il 20% sul VPS ed è stato rifiutato sul gestito."
         ]
       },
       {
@@ -136374,7 +136374,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Coupon SONAR20",
         "paragraphs": [
-          "Inserisci **SONAR20** nel campo \"Have a coupon code?\" del carrello: 20% sul primo periodo di un nuovo acquisto idoneo, anche con account esistente. Sui cicli da 12, 24 e 48 mesi il 20% si applica; sui piani da 1 mese l'accettazione dipende dal piano, quindi controlla la riga \"Coupon applied\" nel carrello prima di pagare. La registrazione di domini è esclusa e il rinnovo si paga al prezzo di listino, senza sconto. Sul gestito, il codice è stato rifiutato nel nostro test nel carrello brasiliano dell'APP 1 da 24 mesi. Consulta le condizioni nella [pagina Hostinger](/it/coupons/hostinger).",
+          "Inserisci **SONAR20** nel campo \"Have a coupon code?\" del carrello: 20% sul primo periodo di un nuovo acquisto idoneo, anche con account esistente. Sui cicli da 12, 24 e 48 mesi il 20% si applica; sui piani da 1 mese l'accettazione dipende dal piano, quindi controlla la riga \"Coupon applied\" nel carrello prima di pagare. La registrazione di domini è esclusa e il rinnovo si paga al prezzo di listino, senza sconto. Sul gestito, il codice è stato rifiutato nel nostro test dell'APP 1 da 24 mesi. Consulta le condizioni nella [pagina Hostinger](/it/coupons/hostinger).",
           "Dove incollare il codice è spiegato in [come usare il coupon SONAR20](/it/reviews/coupon-hostinger-codice-invito)."
         ]
       },
@@ -136387,7 +136387,7 @@ const reviewsChunk0: unknown[] = [
           "Serve saper programmare? Per avviare il gestito no: scegli i canali e incolli il token. Nel VPS serve conoscere le basi dei server, come root, Docker e aggiornamenti. Programmare entra in gioco solo se vuoi mettere mano al codice del progetto.",
           "È sicuro? Dipende da come lo usi. Le due politiche di sicurezza chiedono la stessa cautela: uso da parte di una persona o di un team che si fida a vicenda, senza esposizione diretta a internet e con controllo di ciò che installi da terzi.",
           "Quale scegliere se uso già Claude Code? Claude Code è uno strumento per programmare nel terminale e non sostituisce nessuno dei due. Entrambi accettano la chiave di Anthropic: OpenClaw elenca Anthropic tra i provider, e il README di Hermes Agent riporta la chiave di Anthropic tra i segreti. Se vuoi un agente che impara dall'uso, Hermes Agent si adatta meglio. Se vuoi molti canali e un'app sul telefono, OpenClaw.",
-          "SONAR20 vale sul gestito? Non nel nostro test: nel carrello brasiliano dell'APP 1 da 24 mesi, il codice è tornato come non valido. Sul VPS, il 20% è stato applicato.",
+          "SONAR20 vale sul gestito? Non nel nostro test: sull'APP 1 da 24 mesi, il codice è tornato come non valido. Sul VPS, il 20% è stato applicato.",
           "Un cliente Hostinger esistente può usare SONAR20? Sì, su un nuovo acquisto idoneo con lo stesso account; il rinnovo del servizio attuale è escluso. Offre il 20% sul primo periodo, e anche la registrazione di dominio è esclusa. Controlla il totale nel carrello."
         ]
       }
@@ -136431,7 +136431,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "openclaw-o-hermes-agent",
     "locale": "es",
     "translationKey": "hostinger-openclaw-ou-hermes-agent",
-    "title": "OpenClaw o Hermes Agent: cuál elegir y cómo ejecutar cada uno en Hostinger",
+    "title": "OpenClaw o Hermes Agent: ¿cuál elegir?",
     "seoTitle": "OpenClaw o Hermes Agent: ¿cuál elegir?",
     "type": "Guía de hosting",
     "category": "guias-praticos-utilidade",
@@ -136474,7 +136474,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Respuesta rápida",
         "paragraphs": [
-          "Elige OpenClaw si quieres muchos canales de mensajería y aplicaciones nativas para móvil y ordenador, y Hermes Agent si quieres un agente que aprende con el uso. El software es gratis en los dos, y el plan gestionado de [Hostinger](/es/coupons/hostinger) sirve para ambos. En nuestra prueba en el carrito brasileño, SONAR20 dio 20 % en el VPS y se rechazó en el gestionado."
+          "Elige OpenClaw si quieres muchos canales de mensajería y aplicaciones nativas para móvil y ordenador, y Hermes Agent si quieres un agente que aprende con el uso. El software es gratis en los dos, y el plan gestionado de [Hostinger](/es/coupons/hostinger) sirve para ambos. En nuestra prueba, SONAR20 dio 20 % en el VPS y se rechazó en el gestionado."
         ]
       },
       {
@@ -136654,7 +136654,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Cupón SONAR20",
         "paragraphs": [
-          "Introduce **SONAR20** en el campo \"Have a coupon code?\" del carrito: 20 % en el primer periodo de una compra nueva elegible, también con cuenta existente. En los ciclos de 12, 24 y 48 meses entran los 20 %; en los planes de 1 mes la aceptación depende del plan, así que comprueba la línea \"Coupon applied\" del carrito antes de pagar. El registro de dominios queda fuera y la renovación se cobra al precio de lista, sin descuento. En el gestionado, el código se rechazó en nuestra prueba en el carrito brasileño del APP 1 de 24 meses. Consulta las condiciones en la [página de Hostinger](/es/coupons/hostinger).",
+          "Introduce **SONAR20** en el campo \"Have a coupon code?\" del carrito: 20 % en el primer periodo de una compra nueva elegible, también con cuenta existente. En los ciclos de 12, 24 y 48 meses entran los 20 %; en los planes de 1 mes la aceptación depende del plan, así que comprueba la línea \"Coupon applied\" del carrito antes de pagar. El registro de dominios queda fuera y la renovación se cobra al precio de lista, sin descuento. En el gestionado, el código se rechazó en nuestra prueba del APP 1 de 24 meses. Consulta las condiciones en la [página de Hostinger](/es/coupons/hostinger).",
           "Dónde pegar el código está en [cómo usar el cupón SONAR20](/es/reviews/cupon-hostinger-codigo-de-referido)."
         ]
       },
@@ -136667,7 +136667,7 @@ const reviewsChunk0: unknown[] = [
           "¿Hace falta saber programar? Para poner en marcha el gestionado, no: eliges los canales y pegas el token. En el VPS, hace falta saber lo básico de servidores, como root, Docker y actualizaciones. Programar solo entra si quieres tocar el código del proyecto.",
           "¿Es seguro? Depende de cómo lo uses. Las dos políticas de seguridad piden el mismo cuidado: uso por una persona o un equipo que confía entre sí, sin exposición directa a internet y con revisión de lo que instalas de terceros.",
           "¿Cuál elegir si ya uso Claude Code? Claude Code es una herramienta para programar en la terminal y no sustituye a ninguno de los dos. Los dos aceptan clave de Anthropic: OpenClaw incluye a Anthropic entre los proveedores, y el README de Hermes Agent trae la clave de Anthropic entre los secretos. Si quieres un agente que aprende con el uso, Hermes Agent encaja mejor. Si quieres muchos canales y app en el móvil, OpenClaw.",
-          "¿SONAR20 vale en el gestionado? No en nuestra prueba: en el carrito brasileño del APP 1 de 24 meses, el código volvió como inválido. En el VPS, el 20 % se aplicó.",
+          "¿SONAR20 vale en el gestionado? No en nuestra prueba: en el APP 1 de 24 meses, el código volvió como inválido. En el VPS, el 20 % se aplicó.",
           "¿Un cliente existente de Hostinger puede usar SONAR20? Sí, en una compra nueva elegible con la misma cuenta; la renovación del servicio actual queda fuera. Da un 20 % en el primer periodo, y el registro de dominio también queda fuera. Comprueba el total del carrito."
         ]
       }
@@ -136710,7 +136710,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "openclaw-oder-hermes-agent",
     "locale": "de",
     "translationKey": "hostinger-openclaw-ou-hermes-agent",
-    "title": "OpenClaw oder Hermes Agent: welcher passt und wie Sie jeden bei Hostinger betreiben",
+    "title": "OpenClaw oder Hermes Agent: Welchen sollten Sie nehmen?",
     "seoTitle": "OpenClaw oder Hermes Agent: Welcher passt?",
     "type": "Hosting-Ratgeber",
     "category": "guias-praticos-utilidade",
@@ -136752,7 +136752,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Schnelle Antwort",
         "paragraphs": [
-          "Wählen Sie OpenClaw, wenn Sie viele Nachrichtenkanäle und native Apps für Handy und Computer wollen, und Hermes Agent, wenn Sie einen Agenten wollen, der aus der Nutzung lernt. Die Software ist bei beiden kostenlos, und der verwaltete Tarif von [Hostinger](/de/coupons/hostinger) passt zu beiden. In unserem Test im brasilianischen Warenkorb gab SONAR20 20 % auf den VPS und wurde bei der verwalteten Option abgelehnt."
+          "Wählen Sie OpenClaw, wenn Sie viele Nachrichtenkanäle und native Apps für Handy und Computer wollen, und Hermes Agent, wenn Sie einen Agenten wollen, der aus der Nutzung lernt. Die Software ist bei beiden kostenlos, und der verwaltete Tarif von [Hostinger](/de/coupons/hostinger) passt zu beiden. In unserem Test gab SONAR20 20 % auf den VPS und wurde bei der verwalteten Option abgelehnt."
         ]
       },
       {
@@ -136932,7 +136932,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Gutschein SONAR20",
         "paragraphs": [
-          "Geben Sie **SONAR20** im Feld \"Have a coupon code?\" im Warenkorb ein: 20 % im ersten Zeitraum eines berechtigten Neukaufs, auch mit bestehendem Konto. Bei Laufzeiten von 12, 24 und 48 Monaten greifen die 20 %; bei Tarifen mit 1 Monat hängt die Annahme vom Tarif ab, prüfen Sie daher vor der Zahlung die Zeile \"Coupon applied\" im Warenkorb. Domainregistrierung ist ausgeschlossen, und die Verlängerung wird zum Listenpreis ohne Rabatt berechnet. Bei der verwalteten Option wurde der Code in unserem Test im brasilianischen Warenkorb für APP 1 mit 24 Monaten abgelehnt. Bedingungen stehen auf der [Hostinger-Seite](/de/coupons/hostinger).",
+          "Geben Sie **SONAR20** im Feld \"Have a coupon code?\" im Warenkorb ein: 20 % im ersten Zeitraum eines berechtigten Neukaufs, auch mit bestehendem Konto. Bei Laufzeiten von 12, 24 und 48 Monaten greifen die 20 %; bei Tarifen mit 1 Monat hängt die Annahme vom Tarif ab, prüfen Sie daher vor der Zahlung die Zeile \"Coupon applied\" im Warenkorb. Domainregistrierung ist ausgeschlossen, und die Verlängerung wird zum Listenpreis ohne Rabatt berechnet. Bei der verwalteten Option wurde der Code in unserem Test für APP 1 mit 24 Monaten abgelehnt. Bedingungen stehen auf der [Hostinger-Seite](/de/coupons/hostinger).",
           "Wo Sie den Code einfügen, steht in [so nutzen Sie den Gutschein SONAR20](/de/reviews/hostinger-gutschein-empfehlungscode)."
         ]
       },
@@ -136945,7 +136945,7 @@ const reviewsChunk0: unknown[] = [
           "Muss man programmieren können? Für den verwalteten Tarif nicht: Sie wählen die Kanäle und fügen den Token ein. Beim VPS braucht es Grundwissen über Server, etwa Root, Docker und Aktualisierungen. Programmieren kommt nur ins Spiel, wenn Sie den Code des Projekts anpassen wollen.",
           "Ist es sicher? Das hängt von der Nutzung ab. Beide Sicherheitsrichtlinien verlangen dieselbe Sorgfalt: Nutzung durch eine vertrauenswürdige Person oder ein Team mit gegenseitigem Vertrauen, keine direkte Erreichbarkeit aus dem Internet und eine Prüfung dessen, was Sie von Dritten installieren.",
           "Was wähle ich, wenn ich schon Claude Code nutze? Claude Code ist ein Werkzeug zum Programmieren im Terminal und ersetzt keinen der beiden. Beide akzeptieren einen Anthropic-Schlüssel: OpenClaw nennt Anthropic unter den Anbietern, und das README von Hermes Agent führt den Anthropic-Schlüssel unter den Secrets auf. Wenn Sie einen Agenten wollen, der aus der Nutzung lernt, passt Hermes Agent besser. Wenn Sie viele Kanäle und eine App auf dem Handy wollen, OpenClaw.",
-          "Gilt SONAR20 bei der verwalteten Option? In unserem Test nicht: Im brasilianischen Warenkorb für APP 1 mit 24 Monaten kam der Code als ungültig zurück. Beim VPS wurden die 20 % angewendet.",
+          "Gilt SONAR20 bei der verwalteten Option? In unserem Test nicht: Bei APP 1 mit 24 Monaten kam der Code als ungültig zurück. Beim VPS wurden die 20 % angewendet.",
           "Können Hostinger-Bestandskunden SONAR20 nutzen? Ja, bei einem berechtigten Neukauf mit demselben Konto; die Verlängerung des bestehenden Dienstes ist ausgeschlossen. Er gibt 20 % auf die erste Laufzeit, und Domainregistrierungen sind ebenfalls ausgeschlossen. Prüfen Sie den Gesamtbetrag."
         ]
       }
@@ -136989,7 +136989,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "openclaw-ou-hermes-agent-que-choisir",
     "locale": "fr",
     "translationKey": "hostinger-openclaw-ou-hermes-agent",
-    "title": "OpenClaw ou Hermes Agent : lequel choisir et comment faire tourner chacun chez Hostinger ?",
+    "title": "OpenClaw ou Hermes Agent : lequel choisir ?",
     "seoTitle": "OpenClaw ou Hermes Agent : lequel choisir ?",
     "type": "Guide d'hébergement",
     "category": "guias-praticos-utilidade",
@@ -137032,7 +137032,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Réponse rapide",
         "paragraphs": [
-          "Choisissez OpenClaw si vous voulez beaucoup de canaux de messagerie et des applications natives pour le téléphone et l'ordinateur, et Hermes Agent si vous voulez un agent qui apprend à l'usage. Le logiciel est gratuit pour les deux, et l'offre gérée d'[Hostinger](/fr/coupons/hostinger) convient aux deux. Dans notre test sur le panier brésilien, SONAR20 a donné 20 % sur le VPS et a été refusé sur le géré."
+          "Choisissez OpenClaw si vous voulez beaucoup de canaux de messagerie et des applications natives pour le téléphone et l'ordinateur, et Hermes Agent si vous voulez un agent qui apprend à l'usage. Le logiciel est gratuit pour les deux, et l'offre gérée d'[Hostinger](/fr/coupons/hostinger) convient aux deux. Dans notre test, SONAR20 a donné 20 % sur le VPS et a été refusé sur le géré."
         ]
       },
       {
@@ -137212,7 +137212,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Code promo SONAR20",
         "paragraphs": [
-          "Saisissez **SONAR20** dans le champ \"Have a coupon code?\" du panier : 20 % sur la première période d'un nouvel achat éligible, y compris avec un compte existant. Sur les durées de 12, 24 et 48 mois, les 20 % s'appliquent ; sur les offres d'1 mois, l'acceptation dépend de l'offre, donc vérifiez la ligne \"Coupon applied\" du panier avant de payer. L'enregistrement de domaines est exclu et le renouvellement est facturé au prix catalogue, sans réduction. En géré, le code a été refusé dans notre test sur le panier brésilien de l'APP 1 sur 24 mois. Consultez les conditions sur la [page Hostinger](/fr/coupons/hostinger).",
+          "Saisissez **SONAR20** dans le champ \"Have a coupon code?\" du panier : 20 % sur la première période d'un nouvel achat éligible, y compris avec un compte existant. Sur les durées de 12, 24 et 48 mois, les 20 % s'appliquent ; sur les offres d'1 mois, l'acceptation dépend de l'offre, donc vérifiez la ligne \"Coupon applied\" du panier avant de payer. L'enregistrement de domaines est exclu et le renouvellement est facturé au prix catalogue, sans réduction. En géré, le code a été refusé dans notre test sur l'APP 1 de 24 mois. Consultez les conditions sur la [page Hostinger](/fr/coupons/hostinger).",
           "Où coller le code est expliqué dans [comment utiliser le code promo SONAR20](/fr/reviews/code-promo-hostinger-parrainage)."
         ]
       },
@@ -137225,7 +137225,7 @@ const reviewsChunk0: unknown[] = [
           "Faut-il savoir programmer ? Pour lancer l'offre gérée, non : vous choisissez les canaux et collez le jeton. En VPS, il faut connaître les bases des serveurs, comme root, Docker et les mises à jour. La programmation n'entre en jeu que si vous voulez toucher au code du projet.",
           "Est-ce sûr ? Cela dépend de l'usage. Les deux politiques de sécurité demandent la même précaution : usage par une personne ou une équipe de confiance mutuelle, sans exposition directe à l'internet et avec un examen de ce que vous installez de tiers.",
           "Lequel choisir si j'utilise déjà Claude Code ? Claude Code est un outil pour programmer dans le terminal et ne remplace aucun des deux. Les deux acceptent une clé Anthropic : OpenClaw cite Anthropic parmi ses fournisseurs, et le README de Hermes Agent range la clé Anthropic parmi les secrets. Si vous voulez un agent qui apprend en s'utilisant, Hermes Agent convient mieux. Si vous voulez beaucoup de canaux et une appli sur le téléphone, OpenClaw.",
-          "SONAR20 fonctionne-t-il en géré ? Pas dans notre test : sur le panier brésilien de l'APP 1 sur 24 mois, le code est revenu comme invalide. Sur le VPS, les 20 % ont été appliqués.",
+          "SONAR20 fonctionne-t-il en géré ? Pas dans notre test : sur l'APP 1 de 24 mois, le code est revenu comme invalide. Sur le VPS, les 20 % ont été appliqués.",
           "Un client Hostinger existant peut-il utiliser SONAR20 ? Oui, sur un nouvel achat éligible avec le même compte ; le renouvellement du service actuel est exclu. La réduction est de 20 % sur la première période, et l'enregistrement de domaine est également exclu. Vérifiez le total du panier."
         ]
       }
@@ -137564,7 +137564,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "openclaw-vs-hermes-agent-ja",
     "locale": "ja",
     "translationKey": "hostinger-openclaw-ou-hermes-agent",
-    "title": "OpenClaw か Hermes Agent か：どちらを選び、Hostinger でそれぞれどう動かすか",
+    "title": "OpenClaw か Hermes Agent か：どちらを選ぶ？",
     "seoTitle": "OpenClaw か Hermes Agent か：どちらを選ぶ？",
     "type": "ホスティングガイド",
     "category": "guias-praticos-utilidade",
@@ -137787,7 +137787,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "クーポン SONAR20",
         "paragraphs": [
-          "カートの「Have a coupon code?」欄に **SONAR20** を入力してください。対象の新規購入で初回期間が20%割引になり、既存アカウントも対象です。12・24・48か月の契約期間では20%が適用されます。1か月プランはプランによって適用されるかどうかが異なるため、お支払い前にカートの「Coupon applied」の行を確認してください。ドメイン登録は対象外で、更新は通常料金で割引はありません。マネージドアプリでは、私たちのテスト（ブラジルのカートの APP 1、24か月）でコードが拒否されました。条件は [Hostinger のクーポンページ](/ja/coupons/hostinger) を確認してください。",
+          "カートの「Have a coupon code?」欄に **SONAR20** を入力してください。対象の新規購入で初回期間が20%割引になり、既存アカウントも対象です。12・24・48か月の契約期間では20%が適用されます。1か月プランはプランによって適用されるかどうかが異なるため、お支払い前にカートの「Coupon applied」の行を確認してください。ドメイン登録は対象外で、更新は通常料金で割引はありません。マネージドアプリでは、私たちのテスト（APP 1、24か月）でコードが拒否されました。条件は [Hostinger のクーポンページ](/ja/coupons/hostinger) を確認してください。",
           "コードを貼り付ける場所は、[SONAR20 クーポンの使い方](/ja/reviews/hostinger-referral-code-ja)にあります。"
         ]
       },
@@ -137800,7 +137800,7 @@ const reviewsChunk0: unknown[] = [
           "プログラミングの知識は必要ですか？マネージドを立ち上げるだけなら不要です。チャンネルを選んでトークンを貼り付けます。VPS では、root、Docker、更新といったサーバーの基本が必要です。プログラミングが必要になるのは、プロジェクトのコードを触りたいときだけです。",
           "安全ですか？使い方しだいです。二つのセキュリティポリシーは同じ注意を求めています。信頼できる一人、または互いに信頼し合うチームが使い、インターネットに直接さらさず、サードパーティのものをインストールする前に中身を確認することです。",
           "すでに Claude Code を使っていたら、どちらを選べばいいですか？Claude Code はターミナルで開発するためのツールで、どちらの代わりにもなりません。どちらも Anthropic のキーに対応しています。OpenClaw はプロバイダーの一つに Anthropic を挙げ、Hermes Agent の README は Anthropic のキーをシークレットの一つとして挙げています。使うほど学習するエージェントがほしいなら Hermes Agent が合います。チャンネルが多くスマートフォンのアプリもほしいなら OpenClaw です。",
-          "SONAR20 はマネージドで使えますか？ 私たちのテストでは使えませんでした。ブラジルのカートの APP 1（24か月）で、コードは無効と表示されました。VPS では20%が適用されました。",
+          "SONAR20 はマネージドで使えますか？ 私たちのテストでは使えませんでした。APP 1（24か月）で、コードは無効と表示されました。VPS では20%が適用されました。",
           "既存ユーザーもSONAR20を使える？ はい、同じアカウントで対象の新規購入に使えます。現在のサービスの更新は対象外です。初回契約期間が20%割引で、ドメイン登録も対象外です。カートの総額を確認してください。"
         ]
       }
@@ -137843,7 +137843,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "openclaw-vs-hermes-agent-ko",
     "locale": "ko",
     "translationKey": "hostinger-openclaw-ou-hermes-agent",
-    "title": "OpenClaw 또는 Hermes Agent: 어떤 것을 고르고 호스팅어에서 각각 어떻게 돌릴까",
+    "title": "OpenClaw 또는 Hermes Agent: 어떤 것을 고를까?",
     "seoTitle": "OpenClaw 또는 Hermes Agent: 어떤 것을 고를까?",
     "type": "호스팅 가이드",
     "category": "guias-praticos-utilidade",
@@ -138065,7 +138065,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "쿠폰 SONAR20",
         "paragraphs": [
-          "장바구니의 \"Have a coupon code?\" 입력란에 **SONAR20**을 입력하세요. 적용 대상 신규 구매의 첫 기간 20% 할인이며, 기존 계정도 가능합니다. 12·24·48개월 주기에는 20%가 적용됩니다. 1개월 플랜은 플랜에 따라 적용 여부가 다르니, 결제 전에 장바구니의 \"Coupon applied\" 줄을 확인하세요. 도메인 등록은 제외되며 갱신은 정가로 청구되어 할인이 없습니다. 관리형 앱에서는 우리 테스트(브라질 장바구니, APP 1, 24개월)에서 코드가 거부됐습니다. 조건은 [호스팅어 쿠폰 페이지](/ko/coupons/hostinger)에서 확인하세요.",
+          "장바구니의 \"Have a coupon code?\" 입력란에 **SONAR20**을 입력하세요. 적용 대상 신규 구매의 첫 기간 20% 할인이며, 기존 계정도 가능합니다. 12·24·48개월 주기에는 20%가 적용됩니다. 1개월 플랜은 플랜에 따라 적용 여부가 다르니, 결제 전에 장바구니의 \"Coupon applied\" 줄을 확인하세요. 도메인 등록은 제외되며 갱신은 정가로 청구되어 할인이 없습니다. 관리형 앱에서는 우리 테스트(APP 1, 24개월)에서 코드가 거부됐습니다. 조건은 [호스팅어 쿠폰 페이지](/ko/coupons/hostinger)에서 확인하세요.",
           "코드를 붙여 넣는 위치는 [SONAR20 쿠폰 사용법](/ko/reviews/hostinger-referral-code-ko)에 있습니다."
         ]
       },
@@ -138078,7 +138078,7 @@ const reviewsChunk0: unknown[] = [
           "프로그래밍을 알아야 하나요? 관리형을 띄우는 데는 필요 없습니다. 채널을 고르고 토큰을 붙여 넣으면 됩니다. VPS에서는 root, Docker, 업데이트 같은 서버 기초가 필요합니다. 프로그래밍은 프로젝트 코드를 직접 손보려는 경우에만 필요합니다.",
           "안전한가요? 쓰는 방법에 달려 있습니다. 두 보안 정책이 요구하는 주의는 같습니다. 믿을 수 있는 한 사람이나 서로 신뢰하는 팀이 쓰고, 인터넷에 직접 노출하지 않고, 서드파티를 설치하기 전에 내용을 검토하는 것입니다.",
           "이미 Claude Code를 쓰는데 무엇을 고를까요? Claude Code는 터미널에서 프로그래밍하는 도구이며 둘 중 어느 것도 대신하지 못합니다. 둘 다 Anthropic 키를 받습니다. OpenClaw는 제공업체 중 하나로 Anthropic을 들고, Hermes Agent의 README는 Anthropic 키를 시크릿의 하나로 듭니다. 쓸수록 배우는 에이전트를 원한다면 Hermes Agent가 더 맞습니다. 채널이 많고 휴대폰 앱도 원한다면 OpenClaw입니다.",
-          "SONAR20이 관리형에서도 되나요? 우리 테스트에서는 안 됐습니다. 브라질 장바구니의 APP 1, 24개월에서 코드가 유효하지 않다고 나왔습니다. VPS에서는 20%가 적용됐습니다.",
+          "SONAR20이 관리형에서도 되나요? 우리 테스트에서는 안 됐습니다. APP 1, 24개월에서 코드가 유효하지 않다고 나왔습니다. VPS에서는 20%가 적용됐습니다.",
           "기존 호스팅어 고객도 SONAR20을 쓸 수 있나요? 네, 같은 계정의 대상 신규 구매에는 적용됩니다. 현재 서비스의 갱신은 제외됩니다. 첫 계약 기간 20% 할인이며 도메인 등록도 제외됩니다. 장바구니 총액을 확인하세요."
         ]
       }
@@ -138122,7 +138122,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "openclaw-vs-hermes-agent-zh-hans",
     "locale": "zh-hans",
     "translationKey": "hostinger-openclaw-ou-hermes-agent",
-    "title": "OpenClaw 还是 Hermes Agent？怎么选，以及在 Hostinger 上各自怎么跑",
+    "title": "OpenClaw 还是 Hermes Agent：该选哪个？",
     "seoTitle": "OpenClaw 还是 Hermes Agent：该选哪个？",
     "type": "主机指南",
     "category": "guias-praticos-utilidade",
@@ -138345,7 +138345,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "优惠码 SONAR20",
         "paragraphs": [
-          "在购物车的“Have a coupon code?”栏输入 **SONAR20**：符合条件的新购首期享 20% 折扣，已有账户也适用。12、24、48 个月的方案可享 20%；1 个月的方案是否适用取决于方案本身，付款前请确认购物车里的“Coupon applied”那一行。域名注册不适用，续费按标价收费，没有折扣。在托管应用，我们的测试（巴西购物车、APP 1、24 个月）中，代码被拒绝。条件请看 [Hostinger 优惠码页面](/zh-hans/coupons/hostinger)。",
+          "在购物车的“Have a coupon code?”栏输入 **SONAR20**：符合条件的新购首期享 20% 折扣，已有账户也适用。12、24、48 个月的方案可享 20%；1 个月的方案是否适用取决于方案本身，付款前请确认购物车里的“Coupon applied”那一行。域名注册不适用，续费按标价收费，没有折扣。在托管应用，我们的测试（APP 1、24 个月）中，代码被拒绝。条件请看 [Hostinger 优惠码页面](/zh-hans/coupons/hostinger)。",
           "代码填在哪里，见[如何使用 SONAR20 优惠码](/zh-hans/reviews/hostinger-referral-code-zh-hans)。"
         ]
       },
@@ -138358,7 +138358,7 @@ const reviewsChunk0: unknown[] = [
           "需要会编程吗？启动托管版不需要：选好渠道，粘贴令牌就行。用 VPS 则需要懂服务器基础，比如 root、Docker 和更新。只有想改项目代码时才需要编程。",
           "安全吗？取决于你怎么用。两个安全政策要求的注意事项是一样的：由一位受信任的人或互相信任的团队使用，不直接暴露在互联网上，并审查你安装的第三方内容。",
           "如果我已经在用 Claude Code，该选哪个？Claude Code 是在终端里编程的工具，不能替代这两者中的任何一个。两者都支持 Anthropic 的密钥：OpenClaw 把 Anthropic 列为服务商之一，Hermes Agent 的 README 把 Anthropic 密钥列在密钥项里。想要越用越会学习的智能体，Hermes Agent 更合适；想要很多渠道和手机应用，选 OpenClaw。",
-          "SONAR20 在托管版能用吗？在我们的测试中不行：巴西购物车里 APP 1、24 个月，代码显示无效。在 VPS 则享有 20% 折扣。",
+          "SONAR20 在托管版能用吗？在我们的测试中不行：APP 1、24 个月，代码显示无效。在 VPS 则享有 20% 折扣。",
           "已有客户也能用 SONAR20 吗？同一账户符合条件的新购可以适用，但当前服务的续费不适用。首个合同期间享 20% 折扣，域名注册也除外。请确认购物车总额。"
         ]
       }
@@ -138401,7 +138401,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "openclaw-vs-hermes-agent-zh-hant",
     "locale": "zh-hant",
     "translationKey": "hostinger-openclaw-ou-hermes-agent",
-    "title": "OpenClaw 還是 Hermes Agent？怎麼選，以及在 Hostinger 上各自怎麼跑",
+    "title": "OpenClaw 還是 Hermes Agent：該選哪個？",
     "seoTitle": "OpenClaw 還是 Hermes Agent：該選哪個？",
     "type": "主機指南",
     "category": "guias-praticos-utilidade",
@@ -138624,7 +138624,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "優惠碼 SONAR20",
         "paragraphs": [
-          "在購物車的「Have a coupon code?」欄位輸入 **SONAR20**：符合資格的新購買首期享 20% 折扣，既有帳號也適用。12、24、48 個月的方案可享 20%；1 個月的方案是否適用取決於方案本身，付款前請確認購物車裡的「Coupon applied」那一行。網域註冊不適用，續訂按定價計算，沒有折扣。在託管應用，我們的測試（巴西購物車、APP 1、24 個月）中，代碼被拒絕。條件請看 [Hostinger 優惠碼頁面](/zh-hant/coupons/hostinger)。",
+          "在購物車的「Have a coupon code?」欄位輸入 **SONAR20**：符合資格的新購買首期享 20% 折扣，既有帳號也適用。12、24、48 個月的方案可享 20%；1 個月的方案是否適用取決於方案本身，付款前請確認購物車裡的「Coupon applied」那一行。網域註冊不適用，續訂按定價計算，沒有折扣。在託管應用，我們的測試（APP 1、24 個月）中，代碼被拒絕。條件請看 [Hostinger 優惠碼頁面](/zh-hant/coupons/hostinger)。",
           "代碼填在哪裡，見[如何使用 SONAR20 優惠碼](/zh-hant/reviews/hostinger-referral-code-zh-hant)。"
         ]
       },
@@ -138637,7 +138637,7 @@ const reviewsChunk0: unknown[] = [
           "需要會寫程式嗎？啟動託管版不需要：選好管道，貼上權杖就行。用 VPS 則需要懂伺服器基礎，例如 root、Docker 和更新。只有想修改專案程式碼時才需要寫程式。",
           "安全嗎？取決於你怎麼用。兩個安全政策要求的注意事項是一樣的：由一位受信任的人或互相信任的團隊使用，不直接暴露在網際網路上，並審查你安裝的第三方內容。",
           "如果我已經在用 Claude Code，該選哪個？Claude Code 是在終端機裡寫程式的工具，無法取代這兩者中的任何一個。兩者都支援 Anthropic 的金鑰：OpenClaw 把 Anthropic 列為供應商之一，Hermes Agent 的 README 把 Anthropic 金鑰列在密鑰項目裡。想要越用越會學習的代理，Hermes Agent 比較合適；想要很多管道和手機應用程式，選 OpenClaw。",
-          "SONAR20 在託管版能用嗎？在我們的測試中不行：巴西購物車裡 APP 1、24 個月，代碼顯示無效。在 VPS 則享有 20% 折扣。",
+          "SONAR20 在託管版能用嗎？在我們的測試中不行：APP 1、24 個月，代碼顯示無效。在 VPS 則享有 20% 折扣。",
           "既有客戶也能用 SONAR20 嗎？同一帳號符合資格的新購買可以適用，但目前服務的續約不適用。首個合約期間享 20% 折扣，網域註冊也除外。請確認購物車總額。"
         ]
       }
@@ -138680,7 +138680,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "openclaw-vs-hermes-agent",
     "locale": "en",
     "translationKey": "hostinger-openclaw-ou-hermes-agent",
-    "title": "OpenClaw vs Hermes Agent: which should you choose and where do you run each one on Hostinger?",
+    "title": "OpenClaw vs Hermes Agent: which should you choose?",
     "seoTitle": "OpenClaw vs Hermes Agent: which should you choose?",
     "type": "Hosting Guide",
     "category": "guias-praticos-utilidade",
@@ -138723,7 +138723,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Quick answer",
         "paragraphs": [
-          "Choose OpenClaw if you want many messaging channels and native apps for phone and computer, and Hermes Agent if you want an agent that learns from use. The software is free for both, and [Hostinger](/en/coupons/hostinger)'s managed plan serves either. In our test in the Brazilian cart, SONAR20 gave 20% on the VPS and was rejected on managed."
+          "Choose OpenClaw if you want many messaging channels and native apps for phone and computer, and Hermes Agent if you want an agent that learns from use. The software is free for both, and [Hostinger](/en/coupons/hostinger)'s managed plan serves either. In our test, SONAR20 gave 20% on the VPS and was rejected on managed."
         ]
       },
       {
@@ -138903,7 +138903,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "SONAR20 coupon",
         "paragraphs": [
-          "Enter **SONAR20** in the \"Have a coupon code?\" field in the cart: 20% off the first period of an eligible new purchase, including with an existing account. On 12-, 24- and 48-month terms the 20% applies; on 1-month plans acceptance depends on the plan, so check the \"Coupon applied\" line in the cart before paying. Domain registration is excluded and renewal is charged at the list price, with no discount. On managed, the code was rejected in our test in the Brazilian cart for APP 1 on a 24-month term. See the [Hostinger coupon page](/en/coupons/hostinger) for conditions.",
+          "Enter **SONAR20** in the \"Have a coupon code?\" field in the cart: 20% off the first period of an eligible new purchase, including with an existing account. On 12-, 24- and 48-month terms the 20% applies; on 1-month plans acceptance depends on the plan, so check the \"Coupon applied\" line in the cart before paying. Domain registration is excluded and renewal is charged at the list price, with no discount. On managed, the code was rejected in our test for APP 1 on a 24-month term. See the [Hostinger coupon page](/en/coupons/hostinger) for conditions.",
           "Where to paste the code is in [how to use the SONAR20 coupon](/en/reviews/hostinger-coupon-code-referral)."
         ]
       },
@@ -138916,7 +138916,7 @@ const reviewsChunk0: unknown[] = [
           "Do you need to know how to code? To set up the managed plan, no: you choose the channels and paste the token. On a VPS, you need the basics of servers, such as root, Docker and updates. Coding only comes in if you want to change the project's code.",
           "Is it safe? It depends on how you use it. Both security policies ask for the same care: use by one trusted person or a team that trusts each other, no direct exposure to the internet, and a review of whatever you install from third parties.",
           "Which one should I choose if I already use Claude Code? Claude Code is a tool for coding in the terminal and does not replace either of them. Both accept an Anthropic key: OpenClaw lists Anthropic among its providers, and the Hermes Agent README lists the Anthropic key among its secrets. If you want an agent that learns from use, Hermes Agent fits better. If you want many channels and a phone app, OpenClaw.",
-          "Does SONAR20 work on managed? Not in our test: in the Brazilian cart for APP 1 on a 24-month term, the code came back as invalid. On the VPS, the 20% applied.",
+          "Does SONAR20 work on managed? Not in our test: for APP 1 on a 24-month term, the code came back as invalid. On the VPS, the 20% applied.",
           "Can existing Hostinger customers use SONAR20? Yes, on an eligible new purchase with the same account; renewal of the current service is excluded. It gives 20% off the first term, and domain registration is also excluded. Check the cart total."
         ]
       }
@@ -138959,7 +138959,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "paperclip-ai-hostinger-anleitung",
     "locale": "de",
     "translationKey": "hostinger-paperclip-ai",
-    "title": "Paperclip AI: was es ist, ob es vertrauenswürdig ist und wie Sie es bei Hostinger hosten",
+    "title": "Was ist Paperclip AI, und wie hosten Sie es bei Hostinger?",
     "seoTitle": "Paperclip AI seriös? Hostinger verwaltet oder VPS",
     "type": "Hosting-Ratgeber",
     "category": "guias-praticos-utilidade",
@@ -139001,7 +139001,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Kurze Antwort",
         "paragraphs": [
-          "Paperclip organisiert Teams aus KI-Agenten mit Rollen, Zielen, Budgets und Freigaben, verbunden mit den Modellen über Ihre eigenen Konten. Bei [Hostinger](/de/coupons/hostinger) entscheidet vor allem die Serververwaltung: Hostinger im verwalteten Tarif oder Sie selbst beim VPS. In unserem Test im brasilianischen Warenkorb gab SONAR20 20 % auf den VPS und wurde bei der verwalteten Option abgelehnt."
+          "Paperclip organisiert Teams aus KI-Agenten mit Rollen, Zielen, Budgets und Freigaben, verbunden mit den Modellen über Ihre eigenen Konten. Bei [Hostinger](/de/coupons/hostinger) entscheidet vor allem die Serververwaltung: Hostinger im verwalteten Tarif oder Sie selbst beim VPS. In unserem Test gab SONAR20 20 % auf den VPS und wurde bei der verwalteten Option abgelehnt."
         ]
       },
       {
@@ -139115,7 +139115,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Gutscheincode SONAR20",
         "paragraphs": [
-          "Geben Sie **SONAR20** im Feld \"Have a coupon code?\" im Warenkorb ein: 20 % im ersten Zeitraum eines berechtigten Neukaufs, auch mit bestehendem Konto. Bei Laufzeiten von 12, 24 und 48 Monaten greifen die 20 %; bei Tarifen mit 1 Monat hängt die Annahme vom Tarif ab, prüfen Sie daher vor der Zahlung die Zeile \"Coupon applied\" im Warenkorb. Domainregistrierung ist ausgeschlossen, und die Verlängerung wird zum Listenpreis ohne Rabatt berechnet. Bei der verwalteten Option wurde der Code in unserem Test im brasilianischen Warenkorb für APP 1 mit 24 Monaten abgelehnt. Bedingungen stehen auf der [Hostinger-Seite](/de/coupons/hostinger). Wo Sie den Code einfügen, steht unter [so verwenden Sie den Code SONAR20](/de/reviews/hostinger-gutschein-empfehlungscode)."
+          "Geben Sie **SONAR20** im Feld \"Have a coupon code?\" im Warenkorb ein: 20 % im ersten Zeitraum eines berechtigten Neukaufs, auch mit bestehendem Konto. Bei Laufzeiten von 12, 24 und 48 Monaten greifen die 20 %; bei Tarifen mit 1 Monat hängt die Annahme vom Tarif ab, prüfen Sie daher vor der Zahlung die Zeile \"Coupon applied\" im Warenkorb. Domainregistrierung ist ausgeschlossen, und die Verlängerung wird zum Listenpreis ohne Rabatt berechnet. Bei der verwalteten Option wurde der Code in unserem Test für APP 1 mit 24 Monaten abgelehnt. Bedingungen stehen auf der [Hostinger-Seite](/de/coupons/hostinger). Wo Sie den Code einfügen, steht unter [so verwenden Sie den Code SONAR20](/de/reviews/hostinger-gutschein-empfehlungscode)."
         ]
       },
       {
@@ -139140,7 +139140,7 @@ const reviewsChunk0: unknown[] = [
           "Ist Paperclip vertrauenswürdig? Überprüfen lässt sich, dass der Code öffentlich ist, dass das Repository das Paperclip-Team (Paperclip Labs, Inc. im Copyright-Hinweis) als Verantwortlichen nennt und dass Sicherheitslücken über einen offiziellen Kanal auf GitHub gemeldet werden.",
           "Braucht man einen API-Schlüssel? In den meisten Fällen ja. Beim verwalteten Angebot akzeptiert Hostinger einen API-Schlüssel von OpenAI, Anthropic, Gemini oder Cursor oder ein aktives ChatGPT-Abonnement. Beim VPS verlangt die Seite, dass man eigene Schlüssel mitbringt. Auf dem Computer akzeptiert die README auch das Abonnement von Claude oder Codex, ohne API-Schlüssel.",
           "Läuft es mit Ollama? Das hängt vom Agenten ab, den Sie verbinden. Die README von Paperclip nennt Ollama nicht, ein Programm, um ein KI-Modell auf dem eigenen Computer auszuführen. OpenClaw dokumentiert zum Beispiel lokale Modelle; bei Paperclip liegt das Modell beim Agenten, den Sie verbinden.",
-          "Gilt SONAR20 bei der verwalteten Option? In unserem Test nicht: Im brasilianischen Warenkorb für APP 1 mit 24 Monaten kam der Code als ungültig zurück. Beim VPS wurden die 20 % angewendet.",
+          "Gilt SONAR20 bei der verwalteten Option? In unserem Test nicht: Bei APP 1 mit 24 Monaten kam der Code als ungültig zurück. Beim VPS wurden die 20 % angewendet.",
           "Gilt SONAR20 auch für Personen, die schon Hostinger-Kunden sind? Ja, bei einem Neukauf: Wer bereits ein Konto hat und einen neuen Tarif oder ein neues Produkt abschließt, erhält ebenfalls die 20 %. Die Verlängerung eines Tarifs, den Sie schon haben, wird zum Listenpreis berechnet, ohne Rabatt."
         ]
       }
@@ -139184,7 +139184,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "paperclip-ai-hostinger-guida",
     "locale": "it",
     "translationKey": "hostinger-paperclip-ai",
-    "title": "Paperclip AI: cos'è, se è affidabile e come ospitarlo su Hostinger",
+    "title": "Cos'è Paperclip AI e come ospitarlo su Hostinger?",
     "seoTitle": "Paperclip AI è affidabile? Hostinger gestito o VPS",
     "type": "Guida all'hosting",
     "category": "guias-praticos-utilidade",
@@ -139226,7 +139226,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Risposta rapida",
         "paragraphs": [
-          "Paperclip organizza squadre di agenti IA con ruoli, obiettivi, budget e approvazioni, collegate ai modelli con i tuoi account. Su [Hostinger](/it/coupons/hostinger) la scelta principale riguarda chi gestisce il server: Hostinger nel piano gestito o tu sul VPS. Nel nostro test nel carrello brasiliano, SONAR20 ha dato il 20% sul VPS ed è stato rifiutato sul gestito."
+          "Paperclip organizza squadre di agenti IA con ruoli, obiettivi, budget e approvazioni, collegate ai modelli con i tuoi account. Su [Hostinger](/it/coupons/hostinger) la scelta principale riguarda chi gestisce il server: Hostinger nel piano gestito o tu sul VPS. Nel nostro test, SONAR20 ha dato il 20% sul VPS ed è stato rifiutato sul gestito."
         ]
       },
       {
@@ -139340,7 +139340,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Codice SONAR20",
         "paragraphs": [
-          "Inserisci **SONAR20** nel campo \"Have a coupon code?\" del carrello: 20% sul primo periodo di un nuovo acquisto idoneo, anche con account esistente. Sui cicli da 12, 24 e 48 mesi il 20% si applica; sui piani da 1 mese l'accettazione dipende dal piano, quindi controlla la riga \"Coupon applied\" nel carrello prima di pagare. La registrazione di domini è esclusa e il rinnovo si paga al prezzo di listino, senza sconto. Sul gestito, il codice è stato rifiutato nel nostro test nel carrello brasiliano dell'APP 1 da 24 mesi. Consulta le condizioni nella [pagina Hostinger](/it/coupons/hostinger). Dove incollare il codice è spiegato in [come usare il codice SONAR20](/it/reviews/coupon-hostinger-codice-invito)."
+          "Inserisci **SONAR20** nel campo \"Have a coupon code?\" del carrello: 20% sul primo periodo di un nuovo acquisto idoneo, anche con account esistente. Sui cicli da 12, 24 e 48 mesi il 20% si applica; sui piani da 1 mese l'accettazione dipende dal piano, quindi controlla la riga \"Coupon applied\" nel carrello prima di pagare. La registrazione di domini è esclusa e il rinnovo si paga al prezzo di listino, senza sconto. Sul gestito, il codice è stato rifiutato nel nostro test dell'APP 1 da 24 mesi. Consulta le condizioni nella [pagina Hostinger](/it/coupons/hostinger). Dove incollare il codice è spiegato in [come usare il codice SONAR20](/it/reviews/coupon-hostinger-codice-invito)."
         ]
       },
       {
@@ -139365,7 +139365,7 @@ const reviewsChunk0: unknown[] = [
           "Paperclip è affidabile? Si può verificare che il codice è pubblico, che il repository indica il team Paperclip (Paperclip Labs, Inc. nell’avviso di copyright) come responsabile, e che le falle di sicurezza si segnalano tramite un canale ufficiale su GitHub.",
           "Serve una chiave API? Nella maggior parte dei casi, sì. Sul gestito, Hostinger accetta una chiave API di OpenAI, Anthropic, Gemini o Cursor, oppure un abbonamento ChatGPT attivo. Sul VPS, la pagina chiede di portare le proprie chiavi. Sul computer, il README accetta anche l’abbonamento a Claude o a Codex, senza chiave API.",
           "Funziona con Ollama? Dipende dall’agente che colleghi. Il README di Paperclip non cita Ollama, un programma per far girare un modello IA sul proprio computer. OpenClaw, per esempio, documenta modelli locali; in Paperclip, il modello resta all’agente che colleghi.",
-          "SONAR20 vale sul gestito? Non nel nostro test: nel carrello brasiliano dell'APP 1 da 24 mesi, il codice è tornato come non valido. Sul VPS, il 20% è stato applicato.",
+          "SONAR20 vale sul gestito? Non nel nostro test: sull'APP 1 da 24 mesi, il codice è tornato come non valido. Sul VPS, il 20% è stato applicato.",
           "SONAR20 vale per chi è già cliente di Hostinger? Sì, sugli acquisti nuovi: chi ha già un account e sottoscrive un piano o un prodotto nuovo ottiene comunque il 20%. Il rinnovo di un piano che hai già si paga al prezzo di listino, senza sconto."
         ]
       }
@@ -139409,7 +139409,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "paperclip-ai-hostinger-guide-fr",
     "locale": "fr",
     "translationKey": "hostinger-paperclip-ai",
-    "title": "Paperclip AI : ce que c'est, s'il est fiable et comment l'héberger chez Hostinger",
+    "title": "Paperclip AI : qu'est-ce que c'est et comment l'héberger chez Hostinger ?",
     "seoTitle": "Paperclip AI est-il fiable ? Hostinger géré ou VPS",
     "type": "Guide d'hébergement",
     "category": "guias-praticos-utilidade",
@@ -139452,7 +139452,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Réponse rapide",
         "paragraphs": [
-          "Paperclip organise des équipes d’agents d’IA avec des rôles, des objectifs, des budgets et des approbations, reliées aux modèles par vos propres comptes. Chez [Hostinger](/fr/coupons/hostinger), le choix principal porte sur la gestion du serveur : Hostinger dans l’offre gérée, ou vous sur un VPS. Dans notre test sur le panier brésilien, SONAR20 a donné 20 % sur le VPS et a été refusé sur le géré."
+          "Paperclip organise des équipes d’agents d’IA avec des rôles, des objectifs, des budgets et des approbations, reliées aux modèles par vos propres comptes. Chez [Hostinger](/fr/coupons/hostinger), le choix principal porte sur la gestion du serveur : Hostinger dans l’offre gérée, ou vous sur un VPS. Dans notre test, SONAR20 a donné 20 % sur le VPS et a été refusé sur le géré."
         ]
       },
       {
@@ -139566,7 +139566,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Code SONAR20",
         "paragraphs": [
-          "Saisissez **SONAR20** dans le champ \"Have a coupon code?\" du panier : 20 % sur la première période d'un nouvel achat éligible, y compris avec un compte existant. Sur les durées de 12, 24 et 48 mois, les 20 % s'appliquent ; sur les offres d'1 mois, l'acceptation dépend de l'offre, donc vérifiez la ligne \"Coupon applied\" du panier avant de payer. L'enregistrement de domaines est exclu et le renouvellement est facturé au prix catalogue, sans réduction. En géré, le code a été refusé dans notre test sur le panier brésilien de l'APP 1 sur 24 mois. Consultez les conditions sur la [page Hostinger](/fr/coupons/hostinger). Où coller le code est expliqué dans [comment utiliser le code SONAR20](/fr/reviews/code-promo-hostinger-parrainage)."
+          "Saisissez **SONAR20** dans le champ \"Have a coupon code?\" du panier : 20 % sur la première période d'un nouvel achat éligible, y compris avec un compte existant. Sur les durées de 12, 24 et 48 mois, les 20 % s'appliquent ; sur les offres d'1 mois, l'acceptation dépend de l'offre, donc vérifiez la ligne \"Coupon applied\" du panier avant de payer. L'enregistrement de domaines est exclu et le renouvellement est facturé au prix catalogue, sans réduction. En géré, le code a été refusé dans notre test sur l'APP 1 de 24 mois. Consultez les conditions sur la [page Hostinger](/fr/coupons/hostinger). Où coller le code est expliqué dans [comment utiliser le code SONAR20](/fr/reviews/code-promo-hostinger-parrainage)."
         ]
       },
       {
@@ -139591,7 +139591,7 @@ const reviewsChunk0: unknown[] = [
           "Paperclip est-il fiable ? On peut vérifier que le code est public, que le dépôt désigne l’équipe Paperclip (Paperclip Labs, Inc. dans la mention de copyright) comme responsable, et que les failles de sécurité sont signalées par un canal officiel sur GitHub.",
           "Faut-il une clé d’API ? Dans la plupart des cas, oui. Sur le géré, Hostinger accepte une clé d’API d’OpenAI, d’Anthropic, de Gemini ou de Cursor, ou un abonnement ChatGPT actif. Sur le VPS, la page demande d’apporter vos propres clés. Sur l’ordinateur, le README accepte aussi l’abonnement Claude ou Codex, sans clé d’API.",
           "Fonctionne-t-il avec Ollama ? Cela dépend de l’agent que vous connectez. Le README de Paperclip ne cite pas Ollama, un programme pour faire tourner un modèle d’IA sur son propre ordinateur. OpenClaw, par exemple, documente des modèles locaux ; dans Paperclip, le modèle reste du côté de l’agent que vous connectez.",
-          "SONAR20 fonctionne-t-il en géré ? Pas dans notre test : sur le panier brésilien de l'APP 1 sur 24 mois, le code est revenu comme invalide. Sur le VPS, les 20 % ont été appliqués.",
+          "SONAR20 fonctionne-t-il en géré ? Pas dans notre test : sur l'APP 1 de 24 mois, le code est revenu comme invalide. Sur le VPS, les 20 % ont été appliqués.",
           "Le SONAR20 vaut-il pour qui est déjà client de Hostinger ? Oui, sur un nouvel achat : qui a déjà un compte et souscrit un forfait ou un produit nouveau obtient aussi les 20 %. Le renouvellement du forfait que vous avez déjà est facturé au prix catalogue, sans réduction."
         ]
       }
@@ -139634,7 +139634,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "paperclip-ai-hostinger-guide",
     "locale": "en",
     "translationKey": "hostinger-paperclip-ai",
-    "title": "Paperclip AI: what it is, whether it's reliable and how to host it on Hostinger",
+    "title": "What is Paperclip AI, and how do you host it on Hostinger?",
     "seoTitle": "Paperclip AI: is it reliable? Managed or VPS on Hostinger",
     "type": "Hosting Guide",
     "category": "guias-praticos-utilidade",
@@ -139677,7 +139677,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Quick answer",
         "paragraphs": [
-          "Paperclip organizes teams of AI agents with roles, goals, budgets and approvals, connected to models through your own accounts. On [Hostinger](/en/coupons/hostinger), the main choice is who manages the server: Hostinger on managed hosting, or you on a VPS. In our test in the Brazilian cart, SONAR20 gave 20% on the VPS and was rejected on managed."
+          "Paperclip organizes teams of AI agents with roles, goals, budgets and approvals, connected to models through your own accounts. On [Hostinger](/en/coupons/hostinger), the main choice is who manages the server: Hostinger on managed hosting, or you on a VPS. In our test, SONAR20 gave 20% on the VPS and was rejected on managed."
         ]
       },
       {
@@ -139791,7 +139791,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "SONAR20 coupon",
         "paragraphs": [
-          "Enter **SONAR20** in the \"Have a coupon code?\" field in the cart: 20% off the first period of an eligible new purchase, including with an existing account. On 12-, 24- and 48-month terms the 20% applies; on 1-month plans acceptance depends on the plan, so check the \"Coupon applied\" line in the cart before paying. Domain registration is excluded and renewal is charged at the list price, with no discount. On managed, the code was rejected in our test in the Brazilian cart for APP 1 on a 24-month term. See the [Hostinger coupon page](/en/coupons/hostinger) for conditions. Where to paste the code is covered in [how to use the SONAR20 coupon](/en/reviews/hostinger-coupon-code-referral)."
+          "Enter **SONAR20** in the \"Have a coupon code?\" field in the cart: 20% off the first period of an eligible new purchase, including with an existing account. On 12-, 24- and 48-month terms the 20% applies; on 1-month plans acceptance depends on the plan, so check the \"Coupon applied\" line in the cart before paying. Domain registration is excluded and renewal is charged at the list price, with no discount. On managed, the code was rejected in our test for APP 1 on a 24-month term. See the [Hostinger coupon page](/en/coupons/hostinger) for conditions. Where to paste the code is covered in [how to use the SONAR20 coupon](/en/reviews/hostinger-coupon-code-referral)."
         ]
       },
       {
@@ -139816,7 +139816,7 @@ const reviewsChunk0: unknown[] = [
           "Is Paperclip reliable? What you can verify is that the code is public, that the repository names the Paperclip team (Paperclip Labs, Inc. in the copyright notice) as responsible, and that security flaws are reported through an official channel on GitHub.",
           "Does it need an API key? In most cases, yes. On managed, Hostinger accepts an API key from OpenAI, Anthropic, Gemini or Cursor, or an active ChatGPT subscription. On the VPS, the page asks you to bring your own keys. On your computer, the README also accepts a Claude or Codex subscription, without an API key.",
           "Does it run with Ollama? It depends on the agent you connect. Paperclip’s README does not mention Ollama, a program for running an AI model on your own computer. OpenClaw, for example, documents local models; in Paperclip, the model stays with the agent you connect.",
-          "Does SONAR20 work on managed? Not in our test: in the Brazilian cart for APP 1 on a 24-month term, the code came back as invalid. On the VPS, the 20% applied.",
+          "Does SONAR20 work on managed? Not in our test: for APP 1 on a 24-month term, the code came back as invalid. On the VPS, the 20% applied.",
           "Does SONAR20 work for people who are already Hostinger customers? Yes, on a new purchase: if you already have an account and buy a new plan or product, you also get the 20%. The renewal of a plan you already have is charged at the list price, with no discount."
         ]
       }
@@ -139859,7 +139859,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "paperclip-ai-hostinger-ja",
     "locale": "ja",
     "translationKey": "hostinger-paperclip-ai",
-    "title": "Paperclip AI とは：信頼できるか、Hostinger で運用する方法",
+    "title": "Paperclip AI とは？Hostinger で動かす方法",
     "seoTitle": "Paperclip AI は信頼できる？ Hostinger での運用方法",
     "type": "ホスティングガイド",
     "category": "guias-praticos-utilidade",
@@ -140016,7 +140016,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "クーポン SONAR20",
         "paragraphs": [
-          "カートの「Have a coupon code?」欄に **SONAR20** を入力してください。対象の新規購入で初回期間が20%割引になり、既存アカウントも対象です。12・24・48か月の契約期間では20%が適用されます。1か月プランはプランによって適用されるかどうかが異なるため、お支払い前にカートの「Coupon applied」の行を確認してください。ドメイン登録は対象外で、更新は通常料金で割引はありません。条件は [Hostinger のクーポンページ](/ja/coupons/hostinger) を確認してください。マネージドアプリでは、私たちのテスト（ブラジルのカートの APP 1、24か月）でコードが拒否されました。コードを入れる場所は[クーポン SONAR20 の使い方](/ja/reviews/hostinger-referral-code-ja)にあります。"
+          "カートの「Have a coupon code?」欄に **SONAR20** を入力してください。対象の新規購入で初回期間が20%割引になり、既存アカウントも対象です。12・24・48か月の契約期間では20%が適用されます。1か月プランはプランによって適用されるかどうかが異なるため、お支払い前にカートの「Coupon applied」の行を確認してください。ドメイン登録は対象外で、更新は通常料金で割引はありません。条件は [Hostinger のクーポンページ](/ja/coupons/hostinger) を確認してください。マネージドアプリでは、私たちのテスト（APP 1、24か月）でコードが拒否されました。コードを入れる場所は[クーポン SONAR20 の使い方](/ja/reviews/hostinger-referral-code-ja)にあります。"
         ]
       },
       {
@@ -140041,7 +140041,7 @@ const reviewsChunk0: unknown[] = [
           "Paperclip は信頼できますか？ 確認できるのは、コードが公開されていること、リポジトリが Paperclip チーム（著作権表示では Paperclip Labs, Inc.）を責任者としていること、セキュリティ上の不具合は GitHub の公式窓口で報告されることです。",
           "API キーは必要ですか？ ほとんどの場合は必要です。マネージド版では、OpenAI、Anthropic、Gemini、Cursor のいずれかの API キー、または有効な ChatGPT サブスクリプションが使えます。VPS では、ページがご自身のキーを持ち込むよう求めています。コンピューターで動かす場合は、README により Claude または Codex のサブスクリプションでも、API キーなしで利用できます。",
           "Ollama で動きますか？ 接続するエージェント次第です。Paperclip の README には、AI モデルを自分のコンピューターで動かすプログラムである Ollama への言及がありません。たとえば OpenClaw はローカルモデルを文書化していますが、Paperclip ではモデルは接続したエージェント側にあります。",
-          "SONAR20 はマネージドで使えますか？ 私たちのテストでは使えませんでした。ブラジルのカートの APP 1（24か月）で、コードは無効と表示されました。VPS では20%が適用されました。",
+          "SONAR20 はマネージドで使えますか？ 私たちのテストでは使えませんでした。APP 1（24か月）で、コードは無効と表示されました。VPS では20%が適用されました。",
           "SONAR20はすでにHostingerのお客様でも使えますか？ はい、新規購入なら使えます。すでにアカウントをお持ちの方が新しいプランや商品を契約する場合も、20%割引が適用されます。すでにお持ちのプランの更新は通常料金で、割引はありません。"
         ]
       }
@@ -140084,7 +140084,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "paperclip-ai-hostinger-ko",
     "locale": "ko",
     "translationKey": "hostinger-paperclip-ai",
-    "title": "Paperclip AI란? 믿을 만한지, 호스팅어에서 운영하는 방법",
+    "title": "Paperclip AI란? 호스팅어에서 어떻게 운영할까?",
     "seoTitle": "Paperclip AI 믿을 만한가? 호스팅어 관리형 또는 VPS",
     "type": "호스팅 가이드",
     "category": "guias-praticos-utilidade",
@@ -140240,7 +140240,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "쿠폰 SONAR20",
         "paragraphs": [
-          "장바구니의 \"Have a coupon code?\" 입력란에 **SONAR20**을 입력하세요. 적용 대상 신규 구매의 첫 기간 20% 할인이며, 기존 계정도 가능합니다. 12·24·48개월 주기에는 20%가 적용됩니다. 1개월 플랜은 플랜에 따라 적용 여부가 다르니, 결제 전에 장바구니의 \"Coupon applied\" 줄을 확인하세요. 도메인 등록은 제외되며 갱신은 정가로 청구되어 할인이 없습니다. 조건은 [호스팅어 쿠폰 페이지](/ko/coupons/hostinger)에서 확인하세요. 관리형 앱에서는 우리 테스트(브라질 장바구니, APP 1, 24개월)에서 코드가 거부됐습니다. 코드를 붙여 넣는 위치는 [쿠폰 SONAR20 사용법](/ko/reviews/hostinger-referral-code-ko)에 있습니다."
+          "장바구니의 \"Have a coupon code?\" 입력란에 **SONAR20**을 입력하세요. 적용 대상 신규 구매의 첫 기간 20% 할인이며, 기존 계정도 가능합니다. 12·24·48개월 주기에는 20%가 적용됩니다. 1개월 플랜은 플랜에 따라 적용 여부가 다르니, 결제 전에 장바구니의 \"Coupon applied\" 줄을 확인하세요. 도메인 등록은 제외되며 갱신은 정가로 청구되어 할인이 없습니다. 조건은 [호스팅어 쿠폰 페이지](/ko/coupons/hostinger)에서 확인하세요. 관리형 앱에서는 우리 테스트(APP 1, 24개월)에서 코드가 거부됐습니다. 코드를 붙여 넣는 위치는 [쿠폰 SONAR20 사용법](/ko/reviews/hostinger-referral-code-ko)에 있습니다."
         ]
       },
       {
@@ -140265,7 +140265,7 @@ const reviewsChunk0: unknown[] = [
           "Paperclip은 믿을 만한가요? 확인할 수 있는 것은 코드가 공개되어 있다는 점, 저장소가 Paperclip 팀(저작권 표기로는 Paperclip Labs, Inc.)을 책임자로 밝힌다는 점, 보안 결함은 GitHub의 공식 창구로 신고된다는 점입니다.",
           "API 키가 필요한가요? 대부분의 경우 필요합니다. 관리형에서는 OpenAI, Anthropic, Gemini, Cursor 중 하나의 API 키 또는 활성 ChatGPT 구독을 쓸 수 있습니다. VPS에서는 페이지가 자신의 키를 가져오라고 안내합니다. 컴퓨터에서는 README에 따라 Claude나 Codex 구독으로도 API 키 없이 쓸 수 있습니다.",
           "Ollama와 함께 작동하나요? 연결하는 에이전트에 따라 다릅니다. Paperclip의 README에는 AI 모델을 컴퓨터에서 직접 실행하는 프로그램인 Ollama가 언급되어 있지 않습니다. 예를 들어 OpenClaw는 로컬 모델을 문서화하고 있지만, Paperclip에서 모델은 연결한 에이전트 쪽에 있습니다.",
-          "SONAR20이 관리형에서도 되나요? 우리 테스트에서는 안 됐습니다. 브라질 장바구니의 APP 1, 24개월에서 코드가 유효하지 않다고 나왔습니다. VPS에서는 20%가 적용됐습니다.",
+          "SONAR20이 관리형에서도 되나요? 우리 테스트에서는 안 됐습니다. APP 1, 24개월에서 코드가 유효하지 않다고 나왔습니다. VPS에서는 20%가 적용됐습니다.",
           "SONAR20은 Hostinger의 기존 고객도 쓸 수 있나요? 네, 신규 구매에서는 가능합니다. 이미 계정이 있어도 새 플랜이나 제품을 계약하면 20% 할인을 받습니다. 이미 쓰고 있는 플랜의 갱신은 할인 없이 정가로 청구됩니다."
         ]
       }
@@ -140309,7 +140309,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "paperclip-ai-hostinger-zh-hans",
     "locale": "zh-hans",
     "translationKey": "hostinger-paperclip-ai",
-    "title": "Paperclip AI 是什么：是否可靠，以及如何在 Hostinger 上托管",
+    "title": "Paperclip AI 是什么？怎么放在 Hostinger 上跑？",
     "seoTitle": "Paperclip AI 靠谱吗？Hostinger 托管还是 VPS",
     "type": "主机指南",
     "category": "guias-praticos-utilidade",
@@ -140466,7 +140466,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "优惠码 SONAR20",
         "paragraphs": [
-          "在购物车的“Have a coupon code?”栏输入 **SONAR20**：符合条件的新购首期享 20% 折扣，已有账户也适用。12、24、48 个月的方案可享 20%；1 个月的方案是否适用取决于方案本身，付款前请确认购物车里的“Coupon applied”那一行。域名注册不适用，续费按标价收费，没有折扣。条件请看 [Hostinger 优惠码页面](/zh-hans/coupons/hostinger)。在托管应用，我们的测试（巴西购物车、APP 1、24 个月）中，代码被拒绝。代码填在哪里，见[如何使用优惠码 SONAR20](/zh-hans/reviews/hostinger-referral-code-zh-hans)。"
+          "在购物车的“Have a coupon code?”栏输入 **SONAR20**：符合条件的新购首期享 20% 折扣，已有账户也适用。12、24、48 个月的方案可享 20%；1 个月的方案是否适用取决于方案本身，付款前请确认购物车里的“Coupon applied”那一行。域名注册不适用，续费按标价收费，没有折扣。条件请看 [Hostinger 优惠码页面](/zh-hans/coupons/hostinger)。在托管应用，我们的测试（APP 1、24 个月）中，代码被拒绝。代码填在哪里，见[如何使用优惠码 SONAR20](/zh-hans/reviews/hostinger-referral-code-zh-hans)。"
         ]
       },
       {
@@ -140491,7 +140491,7 @@ const reviewsChunk0: unknown[] = [
           "Paperclip 可靠吗？ 可以核实的是：代码是公开的，仓库指明 Paperclip 团队（版权声明中为 Paperclip Labs, Inc.）为负责方，安全漏洞通过 GitHub 上的官方渠道报告。",
           "需要 API 密钥吗？ 大多数情况下需要。托管版可以使用 OpenAI、Anthropic、Gemini 或 Cursor 的 API 密钥，或有效的 ChatGPT 订阅；VPS 则要求您自带密钥。在电脑上运行时，README 也支持 Claude 或 Codex 的订阅，无需 API 密钥。",
           "能搭配 Ollama 使用吗？ 取决于您连接的智能体。Paperclip 的 README 没有提到 Ollama，这是一个在自己电脑上运行 AI 模型的程序。例如 OpenClaw 记录了本地模型的用法；而在 Paperclip 中，模型取决于您连接的智能体。",
-          "SONAR20 在托管版能用吗？在我们的测试中不行：巴西购物车里 APP 1、24 个月，代码显示无效。在 VPS 则享有 20% 折扣。",
+          "SONAR20 在托管版能用吗？在我们的测试中不行：APP 1、24 个月，代码显示无效。在 VPS 则享有 20% 折扣。",
           "SONAR20 适用于已经是 Hostinger 客户的人吗？适用，限新购：已有账户的人购买新的套餐或产品，同样可享 20% 折扣。已有套餐的续费按标价收费，没有折扣。"
         ]
       }
@@ -140534,7 +140534,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "paperclip-ai-hostinger-zh-hant",
     "locale": "zh-hant",
     "translationKey": "hostinger-paperclip-ai",
-    "title": "Paperclip AI 是什麼：是否可靠，以及如何在 Hostinger 上託管",
+    "title": "Paperclip AI 是什麼？怎麼放在 Hostinger 上跑？",
     "seoTitle": "Paperclip AI 可靠嗎？Hostinger 託管還是 VPS",
     "type": "主機指南",
     "category": "guias-praticos-utilidade",
@@ -140691,7 +140691,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "優惠碼 SONAR20",
         "paragraphs": [
-          "在購物車的「Have a coupon code?」欄位輸入 **SONAR20**：符合資格的新購買首期享 20% 折扣，既有帳號也適用。12、24、48 個月的方案可享 20%；1 個月的方案是否適用取決於方案本身，付款前請確認購物車裡的「Coupon applied」那一行。網域註冊不適用，續訂按定價計算，沒有折扣。條件請看 [Hostinger 優惠碼頁面](/zh-hant/coupons/hostinger)。在代管應用，我們的測試（巴西購物車、APP 1、24 個月）中，代碼被拒絕。代碼填在哪裡，請見[如何使用優惠碼 SONAR20](/zh-hant/reviews/hostinger-referral-code-zh-hant)。"
+          "在購物車的「Have a coupon code?」欄位輸入 **SONAR20**：符合資格的新購買首期享 20% 折扣，既有帳號也適用。12、24、48 個月的方案可享 20%；1 個月的方案是否適用取決於方案本身，付款前請確認購物車裡的「Coupon applied」那一行。網域註冊不適用，續訂按定價計算，沒有折扣。條件請看 [Hostinger 優惠碼頁面](/zh-hant/coupons/hostinger)。在代管應用，我們的測試（APP 1、24 個月）中，代碼被拒絕。代碼填在哪裡，請見[如何使用優惠碼 SONAR20](/zh-hant/reviews/hostinger-referral-code-zh-hant)。"
         ]
       },
       {
@@ -140716,7 +140716,7 @@ const reviewsChunk0: unknown[] = [
           "Paperclip 可靠嗎？ 可以查證的是：程式碼是公開的，儲存庫指明 Paperclip 團隊（著作權聲明中為 Paperclip Labs, Inc.）為負責方，安全漏洞透過 GitHub 上的官方管道回報。",
           "需要 API 金鑰嗎？ 大多數情況下需要。代管方案可以使用 OpenAI、Anthropic、Gemini 或 Cursor 的 API 金鑰，或有效的 ChatGPT 訂閱；VPS 則要求您自備金鑰。在電腦上執行時，README 也支援 Claude 或 Codex 的訂閱，不需要 API 金鑰。",
           "能搭配 Ollama 使用嗎？ 取決於您連接的代理。Paperclip 的 README 沒有提到 Ollama，這是一個在自己電腦上執行 AI 模型的程式。例如 OpenClaw 記錄了本機模型的用法；而在 Paperclip 中，模型取決於您連接的代理。",
-          "SONAR20 在託管版能用嗎？在我們的測試中不行：巴西購物車裡 APP 1、24 個月，代碼顯示無效。在 VPS 則享有 20% 折扣。",
+          "SONAR20 在託管版能用嗎？在我們的測試中不行：APP 1、24 個月，代碼顯示無效。在 VPS 則享有 20% 折扣。",
           "SONAR20 適用於已是 Hostinger 客戶的人嗎？適用，限新購買：已有帳號的人購買新方案或新產品，同樣享有 20% 折扣。已有方案的續約按定價計算，沒有折扣。"
         ]
       }
@@ -141027,7 +141027,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "paperclip-ai-que-es-hostinger",
     "locale": "es",
     "translationKey": "hostinger-paperclip-ai",
-    "title": "Paperclip AI: qué es, si es confiable y cómo alojarlo en Hostinger",
+    "title": "¿Qué es Paperclip AI y cómo alojarlo en Hostinger?",
     "seoTitle": "¿Paperclip AI es confiable? Gestionado o VPS en Hostinger",
     "type": "Guía de hosting",
     "category": "guias-praticos-utilidade",
@@ -141070,7 +141070,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Respuesta rápida",
         "paragraphs": [
-          "Paperclip organiza equipos de agentes de IA con roles, metas, presupuesto y aprobaciones, conectados a los modelos con tus propias cuentas. En [Hostinger](/es/coupons/hostinger), la decisión principal es quién administra el servidor: Hostinger en el gestionado o tú en un VPS. En nuestra prueba en el carrito brasileño, SONAR20 dio 20 % en el VPS y se rechazó en el gestionado."
+          "Paperclip organiza equipos de agentes de IA con roles, metas, presupuesto y aprobaciones, conectados a los modelos con tus propias cuentas. En [Hostinger](/es/coupons/hostinger), la decisión principal es quién administra el servidor: Hostinger en el gestionado o tú en un VPS. En nuestra prueba, SONAR20 dio 20 % en el VPS y se rechazó en el gestionado."
         ]
       },
       {
@@ -141184,7 +141184,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Cupón SONAR20",
         "paragraphs": [
-          "Introduce **SONAR20** en el campo \"Have a coupon code?\" del carrito: 20 % en el primer periodo de una compra nueva elegible, también con cuenta existente. En los ciclos de 12, 24 y 48 meses entran los 20 %; en los planes de 1 mes la aceptación depende del plan, así que comprueba la línea \"Coupon applied\" del carrito antes de pagar. El registro de dominios queda fuera y la renovación se cobra al precio de lista, sin descuento. En el gestionado, el código se rechazó en nuestra prueba en el carrito brasileño del APP 1 de 24 meses. Consulta las condiciones en la [página de Hostinger](/es/coupons/hostinger). Dónde pegar el código está en [cómo usar el cupón SONAR20](/es/reviews/cupon-hostinger-codigo-de-referido)."
+          "Introduce **SONAR20** en el campo \"Have a coupon code?\" del carrito: 20 % en el primer periodo de una compra nueva elegible, también con cuenta existente. En los ciclos de 12, 24 y 48 meses entran los 20 %; en los planes de 1 mes la aceptación depende del plan, así que comprueba la línea \"Coupon applied\" del carrito antes de pagar. El registro de dominios queda fuera y la renovación se cobra al precio de lista, sin descuento. En el gestionado, el código se rechazó en nuestra prueba del APP 1 de 24 meses. Consulta las condiciones en la [página de Hostinger](/es/coupons/hostinger). Dónde pegar el código está en [cómo usar el cupón SONAR20](/es/reviews/cupon-hostinger-codigo-de-referido)."
         ]
       },
       {
@@ -141209,7 +141209,7 @@ const reviewsChunk0: unknown[] = [
           "¿Paperclip es confiable? Se puede comprobar que el código es público, que el repositorio indica al equipo de Paperclip (Paperclip Labs, Inc. en el aviso de copyright) como responsable, y que las fallas de seguridad se reportan por un canal oficial en GitHub.",
           "¿Necesita clave de API? En la mayoría de los casos, sí. En el gestionado, Hostinger acepta una clave de API de OpenAI, Anthropic, Gemini o Cursor, o una suscripción activa de ChatGPT. En el VPS, la página pide que traigas tus claves. En la computadora, el README también acepta la suscripción de Claude o de Codex, sin clave de API.",
           "¿Funciona con Ollama? Depende del agente que conectes. El README de Paperclip no menciona Ollama, un programa para ejecutar un modelo de IA en la propia computadora. OpenClaw, por ejemplo, documenta modelos locales; en Paperclip, el modelo queda con el agente que conectes.",
-          "¿SONAR20 vale en el gestionado? No en nuestra prueba: en el carrito brasileño del APP 1 de 24 meses, el código volvió como inválido. En el VPS, el 20 % se aplicó.",
+          "¿SONAR20 vale en el gestionado? No en nuestra prueba: en el APP 1 de 24 meses, el código volvió como inválido. En el VPS, el 20 % se aplicó.",
           "¿El SONAR20 vale para quien ya es cliente de Hostinger? Sí, en compra nueva: quien ya tiene cuenta y contrata un plan o producto nuevo también obtiene el 20 %. La renovación de un plan que ya tienes se cobra al precio de lista, sin descuento."
         ]
       }
@@ -169495,7 +169495,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "creador-ia-hostinger-vale-la-pena",
     "locale": "es",
     "translationKey": "hostinger-ai-builder",
-    "title": "Hostinger AI Builder (el creador con IA, antes Horizons): ¿vale la pena o WordPress?",
+    "title": "Hostinger AI Builder (antes Horizons): ¿vale la pena o es mejor WordPress?",
     "seoTitle": "¿Hostinger Horizons vale la pena? Web sin programar",
     "type": "Guía de elección",
     "category": "guias-praticos-utilidade",
@@ -169816,7 +169816,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "createur-ia-hostinger-avis",
     "locale": "fr",
     "translationKey": "hostinger-ai-builder",
-    "title": "Hostinger AI Builder (le créateur IA, ex-Horizons) : vaut-il le coup, ou WordPress ?",
+    "title": "Hostinger AI Builder (ex-Horizons) : vaut-il le coup, ou WordPress est-il préférable ?",
     "seoTitle": "Hostinger Horizons vaut-il le coup ? Un site sans coder",
     "type": "Guide de choix",
     "category": "guias-praticos-utilidade",
@@ -174775,7 +174775,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "vps-o-hosting-compartido-cual-elegir",
     "locale": "es",
     "translationKey": "hostinger-vps-ou-compartilhada",
-    "title": "VPS o hosting compartido: cuál conviene para tu sitio en Hostinger",
+    "title": "VPS o hosting compartido: ¿cuál conviene para tu sitio en Hostinger?",
     "seoTitle": "VPS o hosting compartido: cuál elegir",
     "type": "Guía de elección",
     "category": "guias-praticos-utilidade",
@@ -176221,7 +176221,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "vps-or-shared-hosting-zh-hans",
     "locale": "zh-hans",
     "translationKey": "hostinger-vps-ou-compartilhada",
-    "title": "VPS 还是共享主机？在 Hostinger 上哪种更适合你的网站",
+    "title": "VPS 还是共享主机：Hostinger 上该选哪个？",
     "seoTitle": "VPS 还是共享主机：该选哪一种？",
     "type": "选择指南",
     "category": "guias-praticos-utilidade",
@@ -176896,7 +176896,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "yesstyle-trustpilot-reviews",
     "locale": "en",
     "translationKey": "yesstyle-reputation",
-    "title": "YesStyle on Trustpilot: the score, what people complain about most and how the store replies",
+    "title": "YesStyle on Trustpilot: what do one-star reviews complain about?",
     "seoTitle": "YesStyle Trustpilot reviews: score and complaints",
     "type": "Reputation Analysis",
     "category": "confianca-reputacao",
@@ -177090,7 +177090,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "yesstyle-opiniones-trustpilot",
     "locale": "es",
     "translationKey": "yesstyle-reputation",
-    "title": "YesStyle en Trustpilot: la calificación, de qué se quejan y cómo responde la tienda",
+    "title": "YesStyle en Trustpilot: ¿de qué se quejan quienes ponen una estrella?",
     "seoTitle": "YesStyle en Trustpilot: calificación y quejas",
     "type": "Análisis de reputación",
     "category": "confianca-reputacao",
@@ -177284,7 +177284,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "yesstyle-avis-trustpilot",
     "locale": "fr",
     "translationKey": "yesstyle-reputation",
-    "title": "YesStyle sur Trustpilot : la note, les plaintes et la réponse de la boutique",
+    "title": "YesStyle sur Trustpilot : de quoi se plaignent les avis à une étoile ?",
     "seoTitle": "YesStyle sur Trustpilot : note et plaintes",
     "type": "Analyse de réputation",
     "category": "confianca-reputacao",
@@ -177478,7 +177478,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "yesstyle-recensioni-trustpilot",
     "locale": "it",
     "translationKey": "yesstyle-reputation",
-    "title": "YesStyle su Trustpilot: punteggio, reclami e come risponde il negozio",
+    "title": "YesStyle su Trustpilot: di cosa si lamentano le recensioni a una stella?",
     "seoTitle": "YesStyle su Trustpilot: punteggio e reclami",
     "type": "Analisi della reputazione",
     "category": "confianca-reputacao",
@@ -177672,7 +177672,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "yesstyle-trustpilot-bewertungen",
     "locale": "de",
     "translationKey": "yesstyle-reputation",
-    "title": "YesStyle auf Trustpilot: Wie ist die Bewertung, und worüber beschweren sich Kunden?",
+    "title": "YesStyle auf Trustpilot: Worüber beschweren sich die Ein-Stern-Bewertungen?",
     "seoTitle": "YesStyle auf Trustpilot: Bewertung und Beschwerden",
     "type": "Reputationsanalyse",
     "category": "confianca-reputacao",
@@ -177866,7 +177866,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "yesstyle-trustpilot-reviews-ja",
     "locale": "ja",
     "translationKey": "yesstyle-reputation",
-    "title": "YesStyleのTrustpilot評価は？スコア、苦情、ショップの返信",
+    "title": "YesStyleのTrustpilot：星1つのレビューは何に不満？",
     "seoTitle": "YesStyleのTrustpilot評価：スコアと苦情",
     "type": "評判分析",
     "category": "confianca-reputacao",
@@ -178060,7 +178060,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "yesstyle-trustpilot-reviews-ko",
     "locale": "ko",
     "translationKey": "yesstyle-reputation",
-    "title": "YesStyle의 Trustpilot 평점과 가장 많은 불만, 쇼핑몰의 답변",
+    "title": "YesStyle의 Trustpilot 평점: 별 1개 리뷰는 무엇을 불평할까?",
     "seoTitle": "YesStyle Trustpilot 평점과 불만 사항",
     "type": "평판 분석",
     "category": "confianca-reputacao",
@@ -178254,7 +178254,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "yesstyle-trustpilot-reviews-zh-hans",
     "locale": "zh-hans",
     "translationKey": "yesstyle-reputation",
-    "title": "YesStyle 在 Trustpilot 的评分如何？投诉集中在哪里",
+    "title": "YesStyle 在 Trustpilot 上的一星评价都在抱怨什么？",
     "seoTitle": "YesStyle Trustpilot 评价：评分与投诉",
     "type": "口碑分析",
     "category": "confianca-reputacao",
@@ -178448,7 +178448,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "yesstyle-trustpilot-reviews-zh-hant",
     "locale": "zh-hant",
     "translationKey": "yesstyle-reputation",
-    "title": "YesStyle 在 Trustpilot 的評分與投訴：大家最常抱怨什麼？",
+    "title": "YesStyle 在 Trustpilot 上的一星評價都在抱怨什麼？",
     "seoTitle": "YesStyle Trustpilot 評價：評分與投訴",
     "type": "口碑分析",
     "category": "confianca-reputacao",
@@ -178863,7 +178863,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "shein-trustpilot-reviews",
     "locale": "en",
     "translationKey": "shein-reputation",
-    "title": "SHEIN on Trustpilot: the score, what people complain about and what they praise",
+    "title": "SHEIN on Trustpilot: can you trust the score?",
     "seoTitle": "SHEIN on Trustpilot: score and complaints",
     "type": "Reputation Analysis",
     "category": "confianca-reputacao",
@@ -179059,7 +179059,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "shein-opiniones-trustpilot",
     "locale": "es",
     "translationKey": "shein-reputation",
-    "title": "SHEIN en Trustpilot: la calificación, las quejas y lo que se elogia",
+    "title": "SHEIN en Trustpilot: ¿se puede confiar en la nota?",
     "seoTitle": "SHEIN en Trustpilot: calificación y quejas",
     "type": "Análisis de reputación",
     "category": "confianca-reputacao",
@@ -179255,7 +179255,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "shein-avis-trustpilot",
     "locale": "fr",
     "translationKey": "shein-reputation",
-    "title": "SHEIN sur Trustpilot : la note, les plaintes et les éloges",
+    "title": "SHEIN sur Trustpilot : peut-on se fier à la note ?",
     "seoTitle": "SHEIN sur Trustpilot : note et plaintes",
     "type": "Analyse de réputation",
     "category": "confianca-reputacao",
@@ -179451,7 +179451,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "shein-recensioni-trustpilot",
     "locale": "it",
     "translationKey": "shein-reputation",
-    "title": "SHEIN su Trustpilot: punteggio, reclami e cosa lodano i clienti",
+    "title": "SHEIN su Trustpilot: puoi fidarti del punteggio?",
     "seoTitle": "SHEIN su Trustpilot: punteggio e reclami",
     "type": "Analisi della reputazione",
     "category": "confianca-reputacao",
@@ -179647,7 +179647,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "shein-trustpilot-bewertungen",
     "locale": "de",
     "translationKey": "shein-reputation",
-    "title": "SHEIN auf Trustpilot: Wie ist die Bewertung, und worüber beschweren sich Kunden?",
+    "title": "SHEIN auf Trustpilot: Kann man der Bewertung trauen?",
     "seoTitle": "SHEIN auf Trustpilot: Bewertung und Beschwerden",
     "type": "Reputationsanalyse",
     "category": "confianca-reputacao",
@@ -179843,7 +179843,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "shein-trustpilot-reviews-ja",
     "locale": "ja",
     "translationKey": "shein-reputation",
-    "title": "SHEIN の Trustpilot 評価は？スコアと苦情、称賛されている点",
+    "title": "SHEIN の Trustpilot 評価は信じていい？",
     "seoTitle": "SHEIN の Trustpilot 評価と苦情",
     "type": "評判分析",
     "category": "confianca-reputacao",
@@ -180039,7 +180039,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "shein-trustpilot-reviews-ko",
     "locale": "ko",
     "translationKey": "shein-reputation",
-    "title": "SHEIN(쉬인) Trustpilot 평점과 가장 많은 불만, 칭찬",
+    "title": "SHEIN(쉬인) Trustpilot 평점, 믿어도 될까요?",
     "seoTitle": "SHEIN Trustpilot 리뷰: 평점과 불만",
     "type": "평판 분석",
     "category": "confianca-reputacao",
@@ -180235,7 +180235,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "shein-trustpilot-reviews-zh-hans",
     "locale": "zh-hans",
     "translationKey": "shein-reputation",
-    "title": "SHEIN 在 Trustpilot 的评分如何？投诉集中在哪里",
+    "title": "SHEIN 在 Trustpilot 的评分可信吗？",
     "seoTitle": "SHEIN Trustpilot 评价：评分与投诉",
     "type": "口碑分析",
     "category": "confianca-reputacao",
@@ -180431,7 +180431,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "shein-trustpilot-reviews-zh-hant",
     "locale": "zh-hant",
     "translationKey": "shein-reputation",
-    "title": "SHEIN 在 Trustpilot 的評分與投訴：大家抱怨什麼、稱讚什麼？",
+    "title": "SHEIN 在 Trustpilot 的評分可信嗎？",
     "seoTitle": "SHEIN Trustpilot 評價：評分與投訴",
     "type": "口碑分析",
     "category": "confianca-reputacao",
@@ -183670,7 +183670,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "hostinger-reach-o-mailchimp-brevo",
     "locale": "es",
     "translationKey": "hostinger-reach-ou-mailchimp-brevo",
-    "title": "Hostinger Reach, Mailchimp o Brevo: cuál elegir para el email marketing",
+    "title": "Hostinger Reach, Mailchimp o Brevo: ¿cuál elegir para email marketing?",
     "seoTitle": "¿Vale la pena Hostinger Reach? Vs. Mailchimp y Brevo",
     "type": "Guía de elección",
     "category": "guias-praticos-utilidade",
@@ -185428,7 +185428,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "hostinger-reach-zh-hant",
     "locale": "zh-hant",
     "translationKey": "hostinger-reach-ou-mailchimp-brevo",
-    "title": "Hostinger Reach、Mailchimp 還是 Brevo：郵件行銷該選哪個",
+    "title": "Hostinger Reach、Mailchimp 還是 Brevo：郵件行銷該選哪個？",
     "seoTitle": "Hostinger Reach 值得用嗎？與 Mailchimp、Brevo 比較",
     "type": "選擇指南",
     "category": "guias-praticos-utilidade",
@@ -186020,7 +186020,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "how-to-choose-web-host-hostinger",
     "locale": "en",
     "translationKey": "hostinger-ou-hostgator",
-    "title": "How to choose a web host and which Hostinger plan to pick",
+    "title": "Choosing a web host: which Hostinger plan should you pick?",
     "seoTitle": "How to choose a web host: which Hostinger plan to pick?",
     "type": "Decision Guide",
     "category": "guias-praticos-utilidade",
@@ -186264,7 +186264,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "como-elegir-hosting-hostinger",
     "locale": "es",
     "translationKey": "hostinger-ou-hostgator",
-    "title": "Cómo elegir hosting para tu sitio: ¿compensa Hostinger?",
+    "title": "Hosting para tu sitio: ¿qué plan de Hostinger elegir?",
     "seoTitle": "Cómo elegir hosting: precio y renovación de Hostinger",
     "type": "Guía de elección",
     "category": "guias-praticos-utilidade",
@@ -186398,7 +186398,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "¿Y si es VPS?",
         "paragraphs": [
-          "Si todavía no sabes si necesitas un VPS o hosting compartido, empieza por [VPS o hosting compartido: cuál conviene para tu sitio en Hostinger](/es/reviews/vps-o-hosting-compartido-cual-elegir). Para quien ya decidió por el VPS, estos son los planes de entrada del sitio internacional, en dólares:"
+          "Si todavía no sabes si necesitas un VPS o hosting compartido, empieza por [VPS o hosting compartido: ¿cuál conviene para tu sitio en Hostinger?](/es/reviews/vps-o-hosting-compartido-cual-elegir). Para quien ya decidió por el VPS, estos son los planes de entrada del sitio internacional, en dólares:"
         ],
         "comparisonTable": {
           "headers": [
@@ -186508,7 +186508,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "choisir-hebergeur-hostinger",
     "locale": "fr",
     "translationKey": "hostinger-ou-hostgator",
-    "title": "Comment choisir un hébergeur web et quel forfait Hostinger prendre ?",
+    "title": "Quel forfait d'hébergement Hostinger choisir ?",
     "seoTitle": "Choisir un hébergeur : prix et renouvellement Hostinger",
     "type": "Guide de choix",
     "category": "guias-praticos-utilidade",
@@ -186753,7 +186753,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "it",
     "translationKey": "hostinger-ou-hostgator",
     "hideFromPortugueseListings": true,
-    "title": "Hosting per un sito: quale piano Hostinger scegliere, contando il rinnovo?",
+    "title": "Quale piano di hosting Hostinger scegliere per il tuo sito?",
     "seoTitle": "Hosting per un sito: quale conviene? Prezzo e rinnovo",
     "type": "Guida alla scelta",
     "category": "guias-praticos-utilidade",
@@ -186997,7 +186997,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "de",
     "translationKey": "hostinger-ou-hostgator",
     "hideFromPortugueseListings": true,
-    "title": "Webhosting für eine Website: Was lohnt sich, wenn man auf die Verlängerung schaut?",
+    "title": "Webhosting für eine Website: Welchen Hostinger-Tarif sollten Sie nehmen?",
     "seoTitle": "Webhoster wählen: Hostinger-Preis und Verlängerung",
     "type": "Entscheidungshilfe",
     "category": "guias-praticos-utilidade",
@@ -187241,7 +187241,7 @@ const reviewsChunk1: unknown[] = [
     "locale": "ja",
     "translationKey": "hostinger-ou-hostgator",
     "hideFromPortugueseListings": true,
-    "title": "サイト用のレンタルサーバーはどれが得？Hostingerならどのプラン？",
+    "title": "レンタルサーバーはHostingerのどのプランを選ぶ？",
     "seoTitle": "レンタルサーバーの選び方：Hostingerはどのプラン？",
     "type": "選び方ガイド",
     "category": "guias-praticos-utilidade",
@@ -187728,7 +187728,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "choose-web-host-hostinger-zh-hans",
     "locale": "zh-hans",
     "translationKey": "hostinger-ou-hostgator",
-    "title": "怎么选主机？Hostinger 哪个套餐更适合你的网站",
+    "title": "Hostinger 的主机套餐怎么选：Premium 还是 Unlimited？",
     "seoTitle": "Hostinger 套餐怎么选？价格与续费",
     "type": "选择指南",
     "category": "guias-praticos-utilidade",
@@ -188443,7 +188443,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "wordpress-on-hostinger",
     "locale": "en",
     "translationKey": "hostinger-wordpress",
-    "title": "WordPress on Hostinger: which plan to pick and how to start",
+    "title": "WordPress on Hostinger: which plan should you pick?",
     "seoTitle": "WordPress on Hostinger: which plan and how to start",
     "type": "Decision Guide",
     "category": "guias-praticos-utilidade",
@@ -188652,7 +188652,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "wordpress-en-hostinger",
     "locale": "es",
     "translationKey": "hostinger-wordpress",
-    "title": "WordPress en Hostinger: qué plan elegir y cómo empezar",
+    "title": "WordPress en Hostinger: ¿qué plan elegir?",
     "seoTitle": "WordPress en Hostinger: qué plan y cómo empezar",
     "type": "Guía de elección",
     "category": "guias-praticos-utilidade",
@@ -188792,7 +188792,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Si no quieres WordPress",
         "paragraphs": [
-          "Si prefieres reducir el mantenimiento de temas y plugins, compara el creador con IA con WordPress. Decide por funciones, integraciones y mantenimiento; conocer un plugin no basta. Mira la comparación por proyecto en [Hostinger AI Builder (el creador con IA, antes Horizons): ¿vale la pena o WordPress?](/es/reviews/creador-ia-hostinger-vale-la-pena)."
+          "Si prefieres reducir el mantenimiento de temas y plugins, compara el creador con IA con WordPress. Decide por funciones, integraciones y mantenimiento; conocer un plugin no basta. Mira la comparación por proyecto en [Hostinger AI Builder (antes Horizons): ¿vale la pena o es mejor WordPress?](/es/reviews/creador-ia-hostinger-vale-la-pena)."
         ]
       },
       {
@@ -188861,7 +188861,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "wordpress-chez-hostinger",
     "locale": "fr",
     "translationKey": "hostinger-wordpress",
-    "title": "WordPress chez Hostinger : quel forfait choisir et comment commencer",
+    "title": "WordPress chez Hostinger : quel forfait choisir ?",
     "seoTitle": "WordPress chez Hostinger : quel forfait choisir ?",
     "type": "Guide de choix",
     "category": "guias-praticos-utilidade",
@@ -189001,7 +189001,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Si vous ne voulez pas de WordPress",
         "paragraphs": [
-          "Pour réduire l'entretien des thèmes et extensions, comparez le créateur IA à WordPress. Choisissez selon fonctions, intégrations et maintenance ; connaître une extension ne suffit pas. Voir le comparatif par projet dans [Hostinger AI Builder (le créateur IA, ex-Horizons) : vaut-il le coup, ou WordPress ?](/fr/reviews/createur-ia-hostinger-avis)."
+          "Pour réduire l'entretien des thèmes et extensions, comparez le créateur IA à WordPress. Choisissez selon fonctions, intégrations et maintenance ; connaître une extension ne suffit pas. Voir le comparatif par projet dans [Hostinger AI Builder (ex-Horizons) : vaut-il le coup, ou WordPress est-il préférable ?](/fr/reviews/createur-ia-hostinger-avis)."
         ]
       },
       {
@@ -189070,7 +189070,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "wordpress-su-hostinger",
     "locale": "it",
     "translationKey": "hostinger-wordpress",
-    "title": "WordPress su Hostinger: quale piano scegliere e come iniziare",
+    "title": "WordPress su Hostinger: quale piano scegliere?",
     "seoTitle": "WordPress su Hostinger: quale piano e come iniziare",
     "type": "Guida alla scelta",
     "category": "guias-praticos-utilidade",
@@ -189279,7 +189279,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "wordpress-bei-hostinger",
     "locale": "de",
     "translationKey": "hostinger-wordpress",
-    "title": "WordPress bei Hostinger: welcher Tarif passt und wie Sie anfangen",
+    "title": "WordPress bei Hostinger: Welcher Tarif passt?",
     "seoTitle": "WordPress bei Hostinger: welcher Tarif und wie anfangen",
     "type": "Entscheidungshilfe",
     "category": "guias-praticos-utilidade",
@@ -189488,7 +189488,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "wordpress-hostinger-ja",
     "locale": "ja",
     "translationKey": "hostinger-wordpress",
-    "title": "Hostinger の WordPress：どのプランを選び、どう始めるか",
+    "title": "Hostinger の WordPress：どのプランを選ぶ？",
     "seoTitle": "Hostinger の WordPress：プランの選び方と始め方",
     "type": "選び方ガイド",
     "category": "guias-praticos-utilidade",
@@ -189697,7 +189697,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "wordpress-hostinger-ko",
     "locale": "ko",
     "translationKey": "hostinger-wordpress",
-    "title": "호스팅어 WordPress: 어떤 플랜을 고를지, 어떻게 시작할지",
+    "title": "호스팅어 WordPress: 어떤 플랜을 고를까?",
     "seoTitle": "호스팅어 WordPress: 플랜 고르기와 시작 방법",
     "type": "선택 가이드",
     "category": "guias-praticos-utilidade",
@@ -189906,7 +189906,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "wordpress-hostinger-zh-hans",
     "locale": "zh-hans",
     "translationKey": "hostinger-wordpress",
-    "title": "Hostinger WordPress：该选哪个套餐？怎么开始",
+    "title": "Hostinger 上的 WordPress：该选哪个套餐？",
     "seoTitle": "Hostinger WordPress：选哪个套餐与如何开始",
     "type": "选择指南",
     "category": "guias-praticos-utilidade",
@@ -190115,7 +190115,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "wordpress-hostinger-zh-hant",
     "locale": "zh-hant",
     "translationKey": "hostinger-wordpress",
-    "title": "Hostinger WordPress：該選哪個方案，怎麼開始",
+    "title": "Hostinger 上的 WordPress：該選哪個方案？",
     "seoTitle": "Hostinger WordPress：選哪個方案與如何開始",
     "type": "選擇指南",
     "category": "guias-praticos-utilidade",
@@ -194914,7 +194914,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "shein-party-dress-guide",
     "locale": "en",
     "translationKey": "shein-vestido-festa",
-    "title": "SHEIN party dresses: how to choose by occasion, fabric and delivery time",
+    "title": "SHEIN party dresses: start with the date of the party",
     "seoTitle": "SHEIN party dress: fabric, size and delivery time",
     "type": "Buying Guide",
     "category": "guias-praticos-utilidade",
@@ -195281,7 +195281,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "vestido-de-fiesta-shein",
     "locale": "es",
     "translationKey": "shein-vestido-festa",
-    "title": "Vestido de fiesta en SHEIN: cómo elegir según la ocasión, la tela y el plazo",
+    "title": "Vestido de fiesta en SHEIN: empieza por la fecha de la fiesta",
     "seoTitle": "Vestido de fiesta SHEIN: tela, talla y plazo",
     "type": "Guía de compra",
     "category": "guias-praticos-utilidade",
@@ -195648,7 +195648,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "robe-de-soiree-shein",
     "locale": "fr",
     "translationKey": "shein-vestido-festa",
-    "title": "Robe de soirée sur SHEIN : comment choisir selon l'occasion, le tissu et le délai",
+    "title": "Robe de soirée sur SHEIN : partez de la date de l'événement",
     "seoTitle": "Robe de soirée SHEIN : tissu, taille et délai",
     "type": "Guide d'achat",
     "category": "guias-praticos-utilidade",
@@ -196015,7 +196015,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "partykleid-shein",
     "locale": "de",
     "translationKey": "shein-vestido-festa",
-    "title": "Partykleid bei SHEIN: so wählen Sie nach Anlass, Stoff und Lieferzeit",
+    "title": "Partykleid bei SHEIN: Fangen Sie beim Termin der Feier an",
     "seoTitle": "SHEIN-Partykleid: Stoff, Größe und Lieferzeit",
     "type": "Kaufratgeber",
     "category": "guias-praticos-utilidade",
@@ -196382,7 +196382,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "abito-da-festa-shein",
     "locale": "it",
     "translationKey": "shein-vestido-festa",
-    "title": "Abito da festa su SHEIN: come scegliere per occasione, tessuto e tempi di consegna",
+    "title": "Abito da festa su SHEIN: parti dalla data della festa",
     "seoTitle": "Abito da festa SHEIN: tessuto, taglia e consegna",
     "type": "Guida all'acquisto",
     "category": "guias-praticos-utilidade",
@@ -196749,7 +196749,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "shein-party-dress-guide-ko",
     "locale": "ko",
     "translationKey": "shein-vestido-festa",
-    "title": "SHEIN 파티 드레스: 행사, 소재, 배송 기간으로 고르는 법",
+    "title": "SHEIN 파티 드레스는 어떻게 고를까? 행사 날짜부터",
     "seoTitle": "SHEIN 파티 드레스: 연말 모임, 졸업식에 고르는 법",
     "type": "구매 가이드",
     "category": "guias-praticos-utilidade",
@@ -197116,7 +197116,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "shein-party-dress-guide-ja",
     "locale": "ja",
     "translationKey": "shein-vestido-festa",
-    "title": "SHEINのパーティードレス：場面・生地・納期で選ぶ方法",
+    "title": "SHEINのパーティードレス：まずパーティーの日から逆算",
     "seoTitle": "SHEINのパーティードレス：場面・生地・納期で選ぶ",
     "type": "購入ガイド",
     "category": "guias-praticos-utilidade",
@@ -197483,7 +197483,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "shein-party-dress-guide-zh-hant",
     "locale": "zh-hant",
     "translationKey": "shein-vestido-festa",
-    "title": "SHEIN 派對禮服：依場合、布料與到貨時間怎麼選",
+    "title": "SHEIN 派對禮服怎麼選？先看聚會的日期",
     "seoTitle": "SHEIN 派對禮服：聖誕、跨年與畢業典禮怎麼選",
     "type": "購買指南",
     "category": "guias-praticos-utilidade",
@@ -197850,7 +197850,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "shein-party-dress-guide-zh-hans",
     "locale": "zh-hans",
     "translationKey": "shein-vestido-festa",
-    "title": "SHEIN 派对礼服：按场合、面料和到货时间怎么选",
+    "title": "SHEIN 派对礼服怎么选？先看聚会的日期",
     "seoTitle": "SHEIN 派对礼服：圣诞、跨年和毕业典礼怎么选",
     "type": "购买指南",
     "category": "guias-praticos-utilidade",
@@ -206679,7 +206679,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "is-shein-worth-it",
     "locale": "en",
     "translationKey": "shein-vale-a-pena",
-    "title": "Is SHEIN worth it? When buying pays off and when to skip it",
+    "title": "Is SHEIN worth it?",
     "seoTitle": "Is SHEIN worth it? Delivery, returns and sizing",
     "type": "Buying Guide",
     "category": "guias-praticos-utilidade",
@@ -206835,7 +206835,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "vale-la-pena-shein",
     "locale": "es",
     "translationKey": "shein-vale-a-pena",
-    "title": "¿SHEIN vale la pena? Cuándo compensa comprar y cuándo es mejor pasar",
+    "title": "¿Vale la pena SHEIN?",
     "seoTitle": "¿Vale la pena SHEIN? Envío, devolución y talla",
     "type": "Guía de compra",
     "category": "guias-praticos-utilidade",
@@ -206991,7 +206991,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "shein-ca-vaut-le-coup",
     "locale": "fr",
     "translationKey": "shein-vale-a-pena",
-    "title": "SHEIN vaut-il le coup ? Quand acheter et quand passer son tour",
+    "title": "SHEIN vaut-il le coup ?",
     "seoTitle": "SHEIN, ça vaut le coup ? Délais, retours et tailles",
     "type": "Guide d'achat",
     "category": "guias-praticos-utilidade",
@@ -207147,7 +207147,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "lohnt-sich-shein",
     "locale": "de",
     "translationKey": "shein-vale-a-pena",
-    "title": "Lohnt sich SHEIN? Wann sich der Kauf rechnet und wann Sie besser verzichten",
+    "title": "Lohnt sich SHEIN?",
     "seoTitle": "Lohnt sich SHEIN? Lieferzeit, Rückgabe, Größe",
     "type": "Kaufratgeber",
     "category": "guias-praticos-utilidade",
@@ -207303,7 +207303,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "shein-conviene",
     "locale": "it",
     "translationKey": "shein-vale-a-pena",
-    "title": "SHEIN conviene? Quando vale la pena comprare e quando è meglio lasciar perdere",
+    "title": "SHEIN conviene?",
     "seoTitle": "SHEIN conviene? Tempi, resi e taglia",
     "type": "Guida all'acquisto",
     "category": "guias-praticos-utilidade",
@@ -207459,7 +207459,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "shein-worth-it-ko",
     "locale": "ko",
     "translationKey": "shein-vale-a-pena",
-    "title": "SHEIN은 살 만할까요? 언제 사면 좋고 언제 건너뛰어야 할지",
+    "title": "SHEIN은 살 만할까요?",
     "seoTitle": "SHEIN 살 만한가요? 배송, 반품, 사이즈",
     "type": "구매 가이드",
     "category": "guias-praticos-utilidade",
@@ -207615,7 +207615,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "shein-worth-it-ja",
     "locale": "ja",
     "translationKey": "shein-vale-a-pena",
-    "title": "SHEINは買う価値がある？買うべきときと見送るべきとき",
+    "title": "SHEINは買う価値がある？",
     "seoTitle": "SHEINは買う価値あり？配送・返品・サイズ",
     "type": "購入ガイド",
     "category": "guias-praticos-utilidade",
@@ -207771,7 +207771,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "shein-worth-it-zh-hant",
     "locale": "zh-hant",
     "translationKey": "shein-vale-a-pena",
-    "title": "SHEIN 值得買嗎？什麼時候買划算，什麼時候別買",
+    "title": "SHEIN 值得買嗎？",
     "seoTitle": "SHEIN 值得買嗎？運送時間、退貨與付款前要看的事",
     "type": "購買指南",
     "category": "guias-praticos-utilidade",
@@ -207927,7 +207927,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "shein-worth-it-zh-hans",
     "locale": "zh-hans",
     "translationKey": "shein-vale-a-pena",
-    "title": "SHEIN 值得买吗？什么时候买划算，什么时候别买",
+    "title": "SHEIN 值得买吗？",
     "seoTitle": "SHEIN 值得买吗？配送、退货与尺码",
     "type": "购买指南",
     "category": "guias-praticos-utilidade",
@@ -208391,7 +208391,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "shein-size-guide",
     "locale": "en",
     "translationKey": "shein-tamanho",
-    "title": "SHEIN size guide: which size to order and how to read each size chart",
+    "title": "SHEIN size guide: which size should you order?",
     "seoTitle": "SHEIN Size Chart (XS to XXL in cm): Which Size to Order",
     "type": "Size Guide",
     "category": "guias-praticos-utilidade",
@@ -208664,7 +208664,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "tallas-shein",
     "locale": "es",
     "translationKey": "shein-tamanho",
-    "title": "Guía de tallas de SHEIN: qué talla pedir y cómo leer la tabla de cada prenda",
+    "title": "Guía de tallas de SHEIN: ¿qué talla pedir?",
     "seoTitle": "Tabla de tallas SHEIN (XS a XXL en cm): qué talla pedir",
     "type": "Guía de tallas",
     "category": "guias-praticos-utilidade",
@@ -208937,7 +208937,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "tailles-shein",
     "locale": "fr",
     "translationKey": "shein-tamanho",
-    "title": "Tailles SHEIN : quelle taille commander et comment lire le guide de chaque article",
+    "title": "Tailles SHEIN : quelle taille commander ?",
     "seoTitle": "Guide des tailles SHEIN (XS à XXL en cm) : comment le lire",
     "type": "Guide des tailles",
     "category": "guias-praticos-utilidade",
@@ -209210,7 +209210,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "shein-groessen",
     "locale": "de",
     "translationKey": "shein-tamanho",
-    "title": "Größen bei SHEIN: welche Größe bestellen und wie Sie den Guide jedes Artikels lesen",
+    "title": "Größen bei SHEIN: Welche Größe sollten Sie bestellen?",
     "seoTitle": "SHEIN Größentabelle (XS bis XXL in cm) richtig lesen",
     "type": "Größenratgeber",
     "category": "guias-praticos-utilidade",
@@ -209483,7 +209483,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "taglie-shein",
     "locale": "it",
     "translationKey": "shein-tamanho",
-    "title": "Taglie SHEIN: quale taglia ordinare e come leggere la guida di ogni capo",
+    "title": "Taglie SHEIN: quale taglia ordinare?",
     "seoTitle": "Tabella taglie SHEIN (XS-XXL in cm): quale taglia scegliere",
     "type": "Guida alle taglie",
     "category": "guias-praticos-utilidade",
@@ -209756,7 +209756,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "shein-size-guide-ko",
     "locale": "ko",
     "translationKey": "shein-tamanho",
-    "title": "SHEIN 사이즈는 어떻게 고를까? 글자 대신 상품 치수(cm)로",
+    "title": "SHEIN 사이즈: 어떤 사이즈로 주문할까?",
     "seoTitle": "SHEIN(쉬인) 사이즈표 (XS~XXL·cm): 상품별로 보는 법",
     "type": "사이즈 가이드",
     "category": "guias-praticos-utilidade",
@@ -210029,7 +210029,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "shein-size-guide-ja",
     "locale": "ja",
     "translationKey": "shein-tamanho",
-    "title": "SHEINのサイズの選び方：商品ごとのサイズガイドの読み方",
+    "title": "SHEINのサイズ選び：どのサイズを注文する？",
     "seoTitle": "SHEINサイズ表（XS〜XXL・cm）：商品ごとの見方",
     "type": "サイズガイド",
     "category": "guias-praticos-utilidade",
@@ -210302,7 +210302,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "shein-size-guide-zh-hant",
     "locale": "zh-hant",
     "translationKey": "shein-tamanho",
-    "title": "SHEIN 尺碼怎麼選：如何看每件商品的尺碼表",
+    "title": "SHEIN 該下單哪個尺碼？",
     "seoTitle": "SHEIN 尺碼對照表（XS 至 XXL 公分）：每件商品怎麼看",
     "type": "尺碼指南",
     "category": "guias-praticos-utilidade",
@@ -210575,7 +210575,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "shein-size-guide-zh-hans",
     "locale": "zh-hans",
     "translationKey": "shein-tamanho",
-    "title": "SHEIN 尺码怎么选：如何看每件商品的尺码表",
+    "title": "SHEIN 该下单哪个尺码？",
     "seoTitle": "SHEIN 尺码对照表（XS 至 XXL 厘米）：每件商品怎么看",
     "type": "尺码指南",
     "category": "guias-praticos-utilidade",
@@ -219604,7 +219604,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "hostinger-ou-godaddy-comparatif",
     "locale": "fr",
     "translationKey": "hostinger-ou-godaddy",
-    "title": "Hostinger ou GoDaddy : quel hébergeur vaut le coup une fois le renouvellement compté ?",
+    "title": "Hostinger ou GoDaddy : quel hébergeur vaut le coup une fois le renouvellement compté ?",
     "seoTitle": "Hostinger ou GoDaddy : lequel vaut le coup ?",
     "type": "Guide comparatif",
     "category": "guias-praticos-utilidade",
@@ -230112,7 +230112,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "yesstyle-vs-stylekorean-zh-hans",
     "locale": "zh-hans",
     "translationKey": "yesstyle-vs-stylekorean",
-    "title": "YesStyle 还是 StyleKorean？买韩国护肤品哪家更划算",
+    "title": "YesStyle 还是 StyleKorean：买韩国护肤品该选哪家？",
     "seoTitle": "YesStyle 还是 StyleKorean？价格与运费比较",
     "type": "购物平台比较",
     "category": "guias-praticos-utilidade",
@@ -230851,7 +230851,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "is-stylekorean-legit",
     "locale": "en",
     "translationKey": "stylekorean-trust",
-    "title": "Is StyleKorean legit? The company is real; the complaints are about delivery, fees and refunds",
+    "title": "Is StyleKorean legit?",
     "seoTitle": "Is StyleKorean legit? Who runs it, rating and complaints",
     "type": "Reputation Analysis",
     "category": "confianca-reputacao",
@@ -231207,7 +231207,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "stylekorean-es-confiable",
     "locale": "es",
     "translationKey": "stylekorean-trust",
-    "title": "¿StyleKorean es confiable? La empresa es real; las quejas son de envío, tasas y reembolso",
+    "title": "¿StyleKorean es confiable?",
     "seoTitle": "¿StyleKorean es confiable? Nota, quejas y qué revisar",
     "type": "Análisis de reputación",
     "category": "confianca-reputacao",
@@ -231563,7 +231563,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "stylekorean-fiable-avis",
     "locale": "fr",
     "translationKey": "stylekorean-trust",
-    "title": "StyleKorean est-elle fiable ? L'entreprise existe ; les plaintes portent sur la livraison, les taxes et les remboursements",
+    "title": "StyleKorean est-il fiable ?",
     "seoTitle": "StyleKorean est-elle fiable ? Avis, note et plaintes",
     "type": "Analyse de réputation",
     "category": "confianca-reputacao",
@@ -231919,7 +231919,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "ist-stylekorean-serioes",
     "locale": "de",
     "translationKey": "stylekorean-trust",
-    "title": "Ist StyleKorean seriös? Das Unternehmen ist echt; die Beschwerden betreffen Lieferung, Abgaben und Erstattung",
+    "title": "Ist StyleKorean seriös?",
     "seoTitle": "Ist StyleKorean seriös? Bewertung und Beschwerden",
     "type": "Reputationsanalyse",
     "category": "confianca-reputacao",
@@ -232275,7 +232275,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "stylekorean-e-affidabile",
     "locale": "it",
     "translationKey": "stylekorean-trust",
-    "title": "StyleKorean è affidabile? L'azienda esiste; i reclami riguardano consegna, imposte e rimborsi",
+    "title": "StyleKorean è affidabile?",
     "seoTitle": "StyleKorean è affidabile? Recensioni, reclami e controlli",
     "type": "Analisi della reputazione",
     "category": "confianca-reputacao",
@@ -232534,7 +232534,7 @@ const reviewsChunk1: unknown[] = [
       {
         "heading": "Quando considerare YesStyle",
         "paragraphs": [
-          "Scegli YesStyle se consegna al tuo indirizzo e dai peso alla reputazione su Trustpilot. Il voto è più alto e il negozio risponde a quasi tutte le recensioni negative sul profilo. Ha anche reclami su consegna e tracciamento, che trovi in [YesStyle su Trustpilot: punteggio, reclami e come risponde il negozio](/it/reviews/yesstyle-recensioni-trustpilot).",
+          "Scegli YesStyle se consegna al tuo indirizzo e dai peso alla reputazione su Trustpilot. Il voto è più alto e il negozio risponde a quasi tutte le recensioni negative sul profilo. Ha anche reclami su consegna e tracciamento, che trovi in [YesStyle su Trustpilot: di cosa si lamentano le recensioni a una stella?](/it/reviews/yesstyle-recensioni-trustpilot).",
           "CECILIA010 dà il 5% in più sul primo acquisto e il 2% sui successivi, e si somma ai coupon idonei del negozio. Va nel campo Reward Code del checkout. Prima di decidere in base al prezzo, vedi [YesStyle o StyleKorean: quale conviene per le tue tasche?](/it/reviews/yesstyle-o-stylekorean-quale-scegliere), con gli stessi prodotti nei due negozi, spedizione, imposte e reso. I coupon del momento sono in [coupon e codice ricompensa di YesStyle](/it/coupons/yesstyle)."
         ],
         "images": [
@@ -232631,7 +232631,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "stylekorean-reliable-ko",
     "locale": "ko",
     "translationKey": "stylekorean-trust",
-    "title": "StyleKorean 믿어도 될까? 회사는 실재하고, 불만은 배송·세금·환불에 몰려 있다",
+    "title": "StyleKorean 믿어도 될까?",
     "seoTitle": "StyleKorean 믿어도 될까? 평점, 불만, 확인할 점",
     "type": "평판 분석",
     "category": "confianca-reputacao",
@@ -232992,7 +232992,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "stylekorean-reliable-ja",
     "locale": "ja",
     "translationKey": "stylekorean-trust",
-    "title": "StyleKoreanは信頼できる？ 会社は実在し、不満は配送・税金・返金に集中",
+    "title": "StyleKoreanは信頼できる？",
     "seoTitle": "StyleKoreanは信頼できる？運営会社・評価・不満",
     "type": "評判分析",
     "category": "confianca-reputacao",
@@ -233359,7 +233359,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "stylekorean-reliable-zh-hant",
     "locale": "zh-hant",
     "translationKey": "stylekorean-trust",
-    "title": "StyleKorean 可靠嗎？公司真實存在；客訴集中在寄送、稅費與退款",
+    "title": "StyleKorean 可靠嗎？",
     "seoTitle": "StyleKorean 可靠嗎？公司、評分與客訴",
     "type": "口碑分析",
     "category": "confianca-reputacao",
@@ -233715,7 +233715,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "stylekorean-reliable-zh-hans",
     "locale": "zh-hans",
     "translationKey": "stylekorean-trust",
-    "title": "StyleKorean 可靠吗？公司是真实存在的，投诉集中在配送、税费和退款",
+    "title": "StyleKorean 可靠吗？",
     "seoTitle": "StyleKorean 可靠吗？评分、投诉与配送税费",
     "type": "口碑分析",
     "category": "confianca-reputacao",
@@ -251147,7 +251147,7 @@ const reviewsChunk1: unknown[] = [
         "heading": "Avant la première commande : vérifiez que YesStyle livre dans votre pays",
         "paragraphs": [
           "Avant de remplir le panier, vérifiez la destination : confirmez que YesStyle livre dans votre pays. Le code ne change rien à cela.",
-          "Pour les délais, les frais de port et les taxes en France, en Belgique et au Canada, consultez [YesStyle livre-t-il en France, en Belgique et au Canada ? Délais, frais de port et taxes](/fr/reviews/yesstyle-livraison-france-belgique-canada)."
+          "Pour les délais, les frais de port et les taxes en France, en Belgique et au Canada, consultez [YesStyle livre-t-il en France, en Belgique et au Canada ? En combien de temps ?](/fr/reviews/yesstyle-livraison-france-belgique-canada)."
         ]
       },
       {
@@ -262579,7 +262579,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-refund-how-to-cancel",
     "locale": "en",
     "translationKey": "proton-vpn-reembolso",
-    "title": "Proton VPN: how to cancel your subscription and ask for a refund within 30 days",
+    "title": "How to cancel Proton VPN and request a refund",
     "seoTitle": "Proton VPN: how to cancel and request a refund",
     "type": "How-to Guide",
     "category": "guias-praticos-utilidade",
@@ -262789,7 +262789,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-reembolso-cancelar-suscripcion",
     "locale": "es",
     "translationKey": "proton-vpn-reembolso",
-    "title": "Proton VPN: cómo cancelar la suscripción y pedir el reembolso en los primeros 30 días",
+    "title": "Cómo cancelar Proton VPN y pedir el reembolso",
     "seoTitle": "Proton VPN: cómo cancelar y pedir el reembolso",
     "type": "Guía de uso",
     "category": "guias-praticos-utilidade",
@@ -262999,7 +262999,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-remboursement-resilier",
     "locale": "fr",
     "translationKey": "proton-vpn-reembolso",
-    "title": "Proton VPN : comment résilier l'abonnement et demander un remboursement dans les 30 jours",
+    "title": "Comment résilier Proton VPN et demander un remboursement ?",
     "seoTitle": "Proton VPN : résilier et demander un remboursement",
     "type": "Guide pratique",
     "category": "guias-praticos-utilidade",
@@ -263209,7 +263209,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-kuendigen-rueckerstattung",
     "locale": "de",
     "translationKey": "proton-vpn-reembolso",
-    "title": "Proton VPN: Abo kündigen und innerhalb von 30 Tagen eine Rückerstattung beantragen",
+    "title": "Proton VPN kündigen und eine Rückerstattung beantragen",
     "seoTitle": "Proton VPN kündigen und Rückerstattung beantragen",
     "type": "Anleitung",
     "category": "guias-praticos-utilidade",
@@ -263419,7 +263419,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-rimborso-come-disdire",
     "locale": "it",
     "translationKey": "proton-vpn-reembolso",
-    "title": "Proton VPN: come disdire l'abbonamento e chiedere il rimborso entro 30 giorni",
+    "title": "Come disdire Proton VPN e chiedere il rimborso",
     "seoTitle": "Proton VPN: come disdire e chiedere il rimborso",
     "type": "Guida all'uso",
     "category": "guias-praticos-utilidade",
@@ -263629,7 +263629,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-refund-ko",
     "locale": "ko",
     "translationKey": "proton-vpn-reembolso",
-    "title": "Proton VPN 구독 해지 방법과 30일 이내 환불 신청하는 법",
+    "title": "Proton VPN 구독 해지와 환불 신청하는 법",
     "seoTitle": "Proton VPN 해지 방법과 30일 이내 환불 신청",
     "type": "사용 가이드",
     "category": "guias-praticos-utilidade",
@@ -263839,7 +263839,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-refund-ja",
     "locale": "ja",
     "translationKey": "proton-vpn-reembolso",
-    "title": "Proton VPNの解約方法と、30日以内に返金を申請する手順",
+    "title": "Proton VPNの解約方法と返金の申請方法",
     "seoTitle": "Proton VPNの解約方法と30日以内の返金申請",
     "type": "使い方ガイド",
     "category": "guias-praticos-utilidade",
@@ -264049,7 +264049,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-refund-zh-hant",
     "locale": "zh-hant",
     "translationKey": "proton-vpn-reembolso",
-    "title": "Proton VPN：如何取消訂閱，並在 30 天內申請退款",
+    "title": "Proton VPN 怎麼取消訂閱並申請退款？",
     "seoTitle": "Proton VPN：如何取消訂閱並在 30 天內申請退款",
     "type": "使用指南",
     "category": "guias-praticos-utilidade",
@@ -264259,7 +264259,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-refund-zh-hans",
     "locale": "zh-hans",
     "translationKey": "proton-vpn-reembolso",
-    "title": "Proton VPN：如何取消订阅，并在 30 天内申请退款",
+    "title": "Proton VPN 怎么取消订阅并申请退款？",
     "seoTitle": "Proton VPN：如何取消订阅并在 30 天内申请退款",
     "type": "使用指南",
     "category": "guias-praticos-utilidade",
@@ -264661,7 +264661,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "is-proton-vpn-safe",
     "locale": "en",
     "translationKey": "proton-vpn-e-confiavel",
-    "title": "Is Proton VPN safe? Who is behind it, what has been audited and what the free plan delivers",
+    "title": "Is Proton VPN safe? What about the free plan?",
     "seoTitle": "Is Proton VPN safe? Company, audits and the free plan",
     "type": "Editorial",
     "category": "confianca-reputacao",
@@ -264848,7 +264848,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-es-confiable",
     "locale": "es",
     "translationKey": "proton-vpn-e-confiavel",
-    "title": "¿Es seguro Proton VPN? Quién está detrás, qué se ha auditado y qué ofrece el plan gratuito",
+    "title": "¿Proton VPN es seguro? ¿Y el plan gratuito?",
     "seoTitle": "¿Es seguro Proton VPN? Empresa, auditorías y plan gratis",
     "type": "Editorial",
     "category": "confianca-reputacao",
@@ -265035,7 +265035,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-est-il-fiable",
     "locale": "fr",
     "translationKey": "proton-vpn-e-confiavel",
-    "title": "Proton VPN est-il fiable ? Qui est derrière, ce qui a été audité et ce que propose l'offre gratuite",
+    "title": "Proton VPN est-il fiable ? Et l'offre gratuite ?",
     "seoTitle": "Proton VPN est-il fiable ? Société, audits et offre gratuite",
     "type": "Éditorial",
     "category": "confianca-reputacao",
@@ -265222,7 +265222,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "ist-proton-vpn-serioes",
     "locale": "de",
     "translationKey": "proton-vpn-e-confiavel",
-    "title": "Ist Proton VPN seriös? Wer dahintersteckt, was geprüft wurde und was der kostenlose Tarif bietet",
+    "title": "Ist Proton VPN sicher? Und der kostenlose Tarif?",
     "seoTitle": "Ist Proton VPN seriös? Firma, Audits und kostenloser Tarif",
     "type": "Redaktionell",
     "category": "confianca-reputacao",
@@ -265409,7 +265409,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-e-affidabile",
     "locale": "it",
     "translationKey": "proton-vpn-e-confiavel",
-    "title": "Proton VPN è affidabile? Chi c'è dietro, cosa è stato sottoposto ad audit e cosa offre il piano gratuito",
+    "title": "Proton VPN è affidabile?",
     "seoTitle": "Proton VPN è affidabile? Azienda, audit e piano gratuito",
     "type": "Editoriale",
     "category": "confianca-reputacao",
@@ -265596,7 +265596,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-trust-ko",
     "locale": "ko",
     "translationKey": "proton-vpn-e-confiavel",
-    "title": "Proton VPN은 안전할까요? 운영 회사, 감사 내용, 무료 플랜으로 되는 것",
+    "title": "Proton VPN은 안전할까요? 무료 플랜도 괜찮을까요?",
     "seoTitle": "Proton VPN은 안전할까요? 회사, 감사, 무료 플랜",
     "type": "에디토리얼",
     "category": "confianca-reputacao",
@@ -265783,7 +265783,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-trust-ja",
     "locale": "ja",
     "translationKey": "proton-vpn-e-confiavel",
-    "title": "Proton VPNは安全？運営会社、監査の内容、無料プランでできること",
+    "title": "Proton VPNは安全？無料プランも信頼できる？",
     "seoTitle": "Proton VPNは安全？運営会社、監査、無料プラン",
     "type": "エディトリアル",
     "category": "confianca-reputacao",
@@ -265970,7 +265970,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-trust-zh-hant",
     "locale": "zh-hant",
     "translationKey": "proton-vpn-e-confiavel",
-    "title": "Proton VPN 安全嗎？背後是誰、哪些經過稽核，以及免費方案能做什麼",
+    "title": "Proton VPN 安全嗎？免費方案也一樣嗎？",
     "seoTitle": "Proton VPN 安全嗎？公司背景、稽核與免費方案",
     "type": "編輯專題",
     "category": "confianca-reputacao",
@@ -266157,7 +266157,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-trust-zh-hans",
     "locale": "zh-hans",
     "translationKey": "proton-vpn-e-confiavel",
-    "title": "Proton VPN 安全吗？背后是谁、哪些经过审计，以及免费套餐能做什么",
+    "title": "Proton VPN 安全吗？免费套餐也一样吗？",
     "seoTitle": "Proton VPN 安全吗？公司背景、审计与免费套餐",
     "type": "编辑专题",
     "category": "confianca-reputacao",
@@ -267158,7 +267158,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "shein-o-aliexpress-cual-elegir",
     "locale": "es",
     "translationKey": "shein-vs-aliexpress",
-    "title": "SHEIN o AliExpress: ¿cuál elegir para comprar?",
+    "title": "SHEIN o AliExpress: ¿cuál elegir?",
     "seoTitle": "SHEIN o AliExpress: ¿cuál elegir?",
     "type": "Guía comparativa",
     "category": "guias-praticos-utilidade",
@@ -268726,7 +268726,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "shein-vs-aliexpress-ja",
     "locale": "ja",
     "translationKey": "shein-vs-aliexpress",
-    "title": "SHEIN と AliExpress どちらを選ぶ？送料・返品・関税の違い",
+    "title": "SHEIN と AliExpress：どちらを選ぶ？",
     "seoTitle": "SHEIN と AliExpress の選び方：送料・返品・関税",
     "type": "比較ガイド",
     "category": "guias-praticos-utilidade",
@@ -269900,7 +269900,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "shein-vs-aliexpress-zh-hans",
     "locale": "zh-hans",
     "translationKey": "shein-vs-aliexpress",
-    "title": "SHEIN 还是 AliExpress？新加坡和马来西亚怎么选：运费、退货与税费",
+    "title": "SHEIN 还是 AliExpress：在新加坡和马来西亚该选哪个？",
     "seoTitle": "SHEIN 还是 AliExpress？新马运费、退货与税费",
     "type": "对比指南",
     "category": "guias-praticos-utilidade",
@@ -270547,7 +270547,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "is-proton-vpn-worth-it",
     "locale": "en",
     "translationKey": "proton-vpn-vale-a-pena",
-    "title": "Is Proton VPN worth it? When to stay on the free plan and when to pay for Plus",
+    "title": "Is Proton VPN worth it? When to pay for Plus",
     "seoTitle": "Is Proton VPN worth it? Free vs Plus, price and renewal",
     "type": "Buying Guide",
     "category": "guias-praticos-utilidade",
@@ -270800,7 +270800,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-vale-la-pena",
     "locale": "es",
     "translationKey": "proton-vpn-vale-a-pena",
-    "title": "¿Vale la pena Proton VPN? Cuándo basta el plan gratuito y cuándo pagar Plus",
+    "title": "¿Vale la pena Proton VPN? Cuándo pagar por Plus",
     "seoTitle": "¿Vale la pena Proton VPN? Gratis o Plus y su precio",
     "type": "Guía de compra",
     "category": "guias-praticos-utilidade",
@@ -271054,7 +271054,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-vaut-il-le-coup",
     "locale": "fr",
     "translationKey": "proton-vpn-vale-a-pena",
-    "title": "Proton VPN vaut-il le coup ? Quand rester sur l'offre gratuite et quand payer Plus",
+    "title": "Proton VPN vaut-il le coup ? Quand passer à Plus",
     "seoTitle": "Proton VPN vaut-il le coup ? Gratuit, Plus et renouvellement",
     "type": "Guide d'achat",
     "category": "guias-praticos-utilidade",
@@ -271308,7 +271308,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "lohnt-sich-proton-vpn",
     "locale": "de",
     "translationKey": "proton-vpn-vale-a-pena",
-    "title": "Lohnt sich Proton VPN? Wann der Gratis-Tarif reicht und wann Plus sinnvoll ist",
+    "title": "Lohnt sich Proton VPN? Wann Sie für Plus zahlen sollten",
     "seoTitle": "Lohnt sich Proton VPN? Gratis, Plus und Verlängerung",
     "type": "Kaufratgeber",
     "category": "guias-praticos-utilidade",
@@ -271562,7 +271562,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-conviene",
     "locale": "it",
     "translationKey": "proton-vpn-vale-a-pena",
-    "title": "Proton VPN conviene? Cosa fa il piano gratuito, cosa aggiunge Plus e quanto costa",
+    "title": "Proton VPN conviene? Quando pagare Plus",
     "seoTitle": "Proton VPN conviene? Gratis o Plus, prezzo e rinnovo",
     "type": "Guida all'acquisto",
     "category": "guias-praticos-utilidade",
@@ -271816,7 +271816,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-worth-it-ko",
     "locale": "ko",
     "translationKey": "proton-vpn-vale-a-pena",
-    "title": "Proton VPN, 유료로 쓸 만할까요? 무료로 충분한 경우와 Plus가 필요한 경우",
+    "title": "Proton VPN, 유료로 쓸 만할까요? Plus를 결제할 때",
     "seoTitle": "Proton VPN 쓸 만할까? 무료와 Plus, 가격, 갱신",
     "type": "구매 가이드",
     "category": "guias-praticos-utilidade",
@@ -272069,7 +272069,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-worth-it-ja",
     "locale": "ja",
     "translationKey": "proton-vpn-vale-a-pena",
-    "title": "Proton VPNは有料にする価値がある？無料で足りる人とPlusが向く人",
+    "title": "Proton VPNは有料にする価値がある？Plusにするのはいつ？",
     "seoTitle": "Proton VPNは有料にする価値は？無料とPlus、料金、更新",
     "type": "購入ガイド",
     "category": "guias-praticos-utilidade",
@@ -272322,7 +272322,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-worth-it-zh-hant",
     "locale": "zh-hant",
     "translationKey": "proton-vpn-vale-a-pena",
-    "title": "Proton VPN 值得買嗎？免費版何時夠用，何時該付費升級 Plus",
+    "title": "Proton VPN 值得買嗎？免費版夠用，還是該升級 Plus？",
     "seoTitle": "Proton VPN 值得買嗎？免費版與 Plus、價格和續訂",
     "type": "購買指南",
     "category": "guias-praticos-utilidade",
@@ -281967,7 +281967,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "is-hostinger-good",
     "locale": "en",
     "translationKey": "hostinger-e-boa",
-    "title": "Is Hostinger good? Who its hosting, VPS and email suit, and when to skip it",
+    "title": "Is Hostinger good? We've run this site on it since 2024",
     "seoTitle": "Is Hostinger good? Who each plan suits",
     "type": "Editorial",
     "category": "produtos-experiencias",
@@ -282262,7 +282262,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "hostinger-es-bueno",
     "locale": "es",
     "translationKey": "hostinger-e-boa",
-    "title": "¿Hostinger es bueno? Para quién sirven el hosting, el VPS y el correo, y cuándo no elegirlo",
+    "title": "¿Hostinger es bueno? Este sitio funciona ahí desde 2024",
     "seoTitle": "¿Hostinger es bueno? Para quién sirve cada plan",
     "type": "Editorial",
     "category": "produtos-experiencias",
@@ -282557,7 +282557,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "hostinger-est-il-un-bon-hebergeur",
     "locale": "fr",
     "translationKey": "hostinger-e-boa",
-    "title": "Hostinger est-il un bon hébergeur ? À qui servent l'hébergement, le VPS et l'e-mail",
+    "title": "Hostinger est-il un bon hébergeur ? Nous y avons notre site depuis 2024",
     "seoTitle": "Hostinger est-il un bon hébergeur ?",
     "type": "Éditorial",
     "category": "produtos-experiencias",
@@ -282852,7 +282852,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "ist-hostinger-gut",
     "locale": "de",
     "translationKey": "hostinger-e-boa",
-    "title": "Ist Hostinger gut? Meine Erfahrungen mit Webhosting, VPS und E-Mail",
+    "title": "Ist Hostinger gut? Wir betreiben diese Website seit 2024 dort",
     "seoTitle": "Ist Hostinger gut? Erfahrungen nach Tarif",
     "type": "Redaktionell",
     "category": "produtos-experiencias",
@@ -283147,7 +283147,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "hostinger-opinioni",
     "locale": "it",
     "translationKey": "hostinger-e-boa",
-    "title": "Hostinger opinioni: per chi vanno bene hosting, VPS ed email, e quando no",
+    "title": "Hostinger conviene? Questo sito gira lì dal 2024",
     "seoTitle": "Hostinger opinioni: a chi serve ogni piano",
     "type": "Editoriale",
     "category": "produtos-experiencias",
@@ -283442,7 +283442,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "is-hostinger-good-ko",
     "locale": "ko",
     "translationKey": "hostinger-e-boa",
-    "title": "호스팅어 괜찮을까? 호스팅, VPS, 이메일은 누구에게 맞을까",
+    "title": "호스팅어 괜찮을까? 이 사이트를 2024년부터 여기서 운영합니다",
     "seoTitle": "호스팅어 괜찮을까? 플랜별로 맞는 사람",
     "type": "에디토리얼",
     "category": "produtos-experiencias",
@@ -283737,7 +283737,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "is-hostinger-good-ja",
     "locale": "ja",
     "translationKey": "hostinger-e-boa",
-    "title": "Hostingerの評判は？ホスティング・VPS・メールの使い方と向かない人",
+    "title": "Hostingerはおすすめ？このサイトは2024年から使っています",
     "seoTitle": "Hostingerの評判と使い方",
     "type": "エディトリアル",
     "category": "produtos-experiencias",
@@ -284032,7 +284032,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "is-hostinger-good-zh-hant",
     "locale": "zh-hant",
     "translationKey": "hostinger-e-boa",
-    "title": "Hostinger 好用嗎？主機、VPS 與郵箱適合誰，什麼時候別選",
+    "title": "Hostinger 好用嗎？這個網站從 2024 年起就放在上面",
     "seoTitle": "Hostinger 好用嗎？每個方案適合誰",
     "type": "編輯專題",
     "category": "produtos-experiencias",
@@ -284327,7 +284327,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "is-hostinger-good-zh-hans",
     "locale": "zh-hans",
     "translationKey": "hostinger-e-boa",
-    "title": "Hostinger 好用吗？主机、VPS 和邮箱适合谁，什么时候别选",
+    "title": "Hostinger 好用吗？这个网站从 2024 年起就放在上面",
     "seoTitle": "Hostinger 好用吗？每个方案适合谁",
     "type": "编辑专题",
     "category": "produtos-experiencias",
@@ -292527,7 +292527,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "is-starlink-worth-it",
     "translationKey": "starlink-vale-a-pena",
     "locale": "en",
-    "title": "Is Starlink worth it? Plan cost, unstable local fiber and backup use",
+    "title": "Is Starlink worth it? We got it for when our fiber drops",
     "seoTitle": "Is Starlink worth it? Cost, unstable fiber and backup",
     "type": "Buying Guide",
     "category": "guias-praticos-utilidade",
@@ -292840,7 +292840,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-contract-cancel-refund",
     "translationKey": "starlink-fidelidade",
     "locale": "en",
-    "title": "Does Starlink have a contract? How the kit rental works and how to cancel",
+    "title": "Does Starlink have a contract? How to cancel",
     "seoTitle": "Does Starlink have a contract? Rental, cancel, refund",
     "type": "Practical Guide",
     "category": "guias-praticos-utilidade",
@@ -292876,7 +292876,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quick answer",
         "paragraphs": [
-          "On the order pages we read for Carson City (US) and Exeter (UK), [Starlink](/en/coupons/starlink) had no contract: the kit is a rental at $0 upfront and $0 a month (£0 in the UK), and you return it if you cancel. The monthly prices shown are the regular ones and have no fixed duration, and Starlink may update pricing with 30 days' notice. If you cancel and return the kit undamaged within 30 days of the payment due date, the offer refunds the kit and the first month. It is not the same everywhere: in Brazil and Mexico, a subsidised kit can come with a 12-month term.",
+          "On the order pages we read for Carson City (US) and Exeter (UK), [Starlink](/en/coupons/starlink) had no contract: the kit is a rental at $0 upfront and $0 a month (£0 in the UK), and you return it if you cancel. The monthly prices shown are the regular ones and have no fixed duration, and Starlink may update pricing with 30 days' notice. If you cancel and return the kit undamaged within 30 days of the payment due date, the offer refunds the kit and the first month. It is not the same everywhere: in Mexico, a subsidised kit can come with a 12-month term.",
           "New customers can get a $100 bill credit in the US or £40 in the UK. Open our referral link before you order, check that the reward is shown, and keep your eligible subscription paid and active for two full billing cycles. Confirm the reward on your order."
         ],
         "links": [
@@ -292986,7 +292986,7 @@ const reviewsChunk2: unknown[] = [
           "To ask for the refund of the kit and the first month under the offer, cancel the service and return the equipment undamaged within 30 days of the payment due date shown on that order.",
           "Cancelling the subscription stops future charges according to the billing cycle. Through Starlink support, check how to open the kit return too, and keep the shipping receipt.",
           "The [Starlink referral](/en/coupons/starlink) link opens the same order on the official site. Check the rental and return terms on your own order summary before you pay.",
-          "A rental is not universal. In some countries, such as Brazil and Mexico, the kit is bought, and a subsidised kit can come with a 12-month term and an early termination fee after the 30 days. That is why the order summary for your own address is the one that counts."
+          "A rental is not universal. In some countries, such as Mexico, the kit is bought, and a subsidised kit can come with a 12-month term and an early termination fee after the 30 days. That is why the order summary for your own address is the one that counts."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-kit-standard-oficial.webp",
@@ -293056,7 +293056,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Frequently asked questions",
         "bullets": [
           "Does Starlink have a discount code? No. Starlink has no coupon: through Cecília's referral link, a new subscriber gets $100 in the US and £40 in the UK after two full paid billing cycles, as a credit on the bill, and the person who referred gets the same amount.",
-          "Does Starlink have a contract? On the pages we read in Carson City and Exeter, no: the kit was a rental at $0 upfront and $0 a month, and the UK page said \"No contracts\". In Brazil and Mexico, a subsidised kit can carry a 12-month term. Confirm the terms on the summary of your own order.",
+          "Does Starlink have a contract? On the pages we read in Carson City and Exeter, no: the kit was a rental at $0 upfront and $0 a month, and the UK page said \"No contracts\". In Mexico, a subsidised kit can carry a 12-month term. Confirm the terms on the summary of your own order.",
           "What is the fee to cancel Starlink? We did not see an early cancellation fee on the US and UK pages. You do have to return the rented hardware if you cancel. Check the summary of your order before you confirm.",
           "Can I cancel Starlink at any time? You can request it from your account. Cancelling stops future charges, and you have to return the rented hardware.",
           "Do I have to send the Starlink kit back? Yes. The page says that if you cancel service, you will have to return your Starlink hardware rental.",
@@ -293105,7 +293105,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "is-starlink-legit",
     "translationKey": "starlink-trust-guide",
     "locale": "en",
-    "title": "Is Starlink legit? How to find the official site and check who is selling",
+    "title": "Is Starlink legit? How to find the official site",
     "seoTitle": "Is Starlink legit? Official site and authorized sellers",
     "type": "Editorial",
     "category": "confianca-reputacao",
@@ -293306,7 +293306,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-trustpilot-reviews",
     "translationKey": "starlink-reputation",
     "locale": "en",
-    "title": "Starlink on Trustpilot: a 1.6 score from 879 reviews and what people complain about",
+    "title": "Starlink on Trustpilot: why is the score so low?",
     "seoTitle": "Starlink on Trustpilot: score and complaints",
     "type": "Reputation Analysis",
     "category": "confianca-reputacao",
@@ -293593,7 +293593,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-enlace-referido-como-funciona",
     "translationKey": "starlink-indicacao",
     "locale": "es",
-    "title": "Starlink: cómo recibir 45 € en España o 700 pesos en México al contratar",
+    "title": "Starlink: cómo recibir crédito en la factura de tu primera suscripción",
     "seoTitle": "Starlink: 45 € en España o 700 pesos en México",
     "type": "Guía del código de referido",
     "category": "cupons-como-usar",
@@ -294246,7 +294246,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-vale-la-pena",
     "translationKey": "starlink-vale-a-pena",
     "locale": "es",
-    "title": "¿Vale la pena Starlink? Precio real, fibra inestable y uso como respaldo",
+    "title": "¿Vale la pena Starlink? La contratamos para cuando se cae la fibra",
     "seoTitle": "¿Vale la pena Starlink? Precios, fibra y respaldo",
     "type": "Guía de compra",
     "category": "guias-praticos-utilidade",
@@ -294552,7 +294552,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-permanencia-cancelar",
     "translationKey": "starlink-fidelidade",
     "locale": "es",
-    "title": "¿Tiene Starlink permanencia? Alquiler sin contrato en España, 12 meses en México y los 30 días de prueba",
+    "title": "¿Starlink tiene permanencia? Cómo cancelar",
     "seoTitle": "¿Starlink tiene permanencia? España y México",
     "type": "Guía práctica",
     "category": "guias-praticos-utilidade",
@@ -294813,7 +294813,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-es-fiable",
     "translationKey": "starlink-trust-guide",
     "locale": "es",
-    "title": "¿Es fiable Starlink? Cómo reconocer el sitio oficial y comprobar quién vende",
+    "title": "¿Starlink es confiable? Cómo reconocer el sitio oficial",
     "seoTitle": "¿Es fiable Starlink? Sitio oficial y estafas",
     "type": "Editorial",
     "category": "confianca-reputacao",
@@ -295014,7 +295014,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-trustpilot-opiniones",
     "translationKey": "starlink-reputation",
     "locale": "es",
-    "title": "Starlink en Trustpilot: nota 1,6, perfil sin reclamar y qué quejas aparecen",
+    "title": "Starlink en Trustpilot: ¿por qué la nota es tan baja?",
     "seoTitle": "Starlink en Trustpilot: nota y opiniones",
     "type": "Análisis de reputación",
     "category": "confianca-reputacao",
@@ -295947,7 +295947,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-vaut-il-le-coup",
     "translationKey": "starlink-vale-a-pena",
     "locale": "fr",
-    "title": "Starlink vaut-il le coup ? Tarifs, fibre instable et connexion de secours",
+    "title": "Starlink vaut-il le coup ? Nous l'avons pris pour les pannes de fibre",
     "seoTitle": "Starlink vaut-il le coup ? Prix, fibre et secours",
     "type": "Guide d'achat",
     "category": "guias-praticos-utilidade",
@@ -296253,7 +296253,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-engagement-resilier",
     "translationKey": "starlink-fidelidade",
     "locale": "fr",
-    "title": "Starlink a-t-il un engagement ? Kit loué sans durée fixe, résiliation et les 30 jours pour le renvoyer",
+    "title": "Starlink a-t-il un engagement ? Comment résilier",
     "seoTitle": "Starlink a-t-il un engagement ? Résiliation et retour du kit",
     "type": "Guide pratique",
     "category": "guias-praticos-utilidade",
@@ -296365,7 +296365,7 @@ const reviewsChunk2: unknown[] = [
           "Pour demander le remboursement du kit et du premier mois dans les conditions de l'offre, annulez le service et renvoyez le matériel en bon état dans les 30 jours.",
           "Annuler l'abonnement arrête les prélèvements à venir selon le cycle. Avec le support de Starlink, vérifiez comment lancer aussi le retour du kit et gardez la preuve d'expédition.",
           "Le [lien de parrainage Starlink](/fr/coupons/starlink) ouvre la même commande sur le site officiel. Vérifiez la politique de retour sur le récapitulatif avant de payer.",
-          "La location n'est pas universelle : dans d'autres pays, comme le Brésil ou le Mexique, le kit s'achète, et un kit subventionné peut s'accompagner d'une durée de 12 mois et de frais de résiliation. Seul le récapitulatif de votre adresse fait foi."
+          "La location n'est pas universelle : dans d'autres pays, comme le Mexique, le kit s'achète, et un kit subventionné peut s'accompagner d'une durée de 12 mois et de frais de résiliation. Seul le récapitulatif de votre adresse fait foi."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-kit-standard-oficial.webp",
@@ -296489,7 +296489,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-est-il-fiable",
     "translationKey": "starlink-trust-guide",
     "locale": "fr",
-    "title": "Starlink est-il fiable ? Reconnaître le site officiel et vérifier qui vend",
+    "title": "Starlink est-il fiable ? Comment reconnaître le site officiel",
     "seoTitle": "Starlink est-il fiable ? Site officiel et arnaques",
     "type": "Éditorial",
     "category": "confianca-reputacao",
@@ -296690,7 +296690,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-trustpilot-avis",
     "translationKey": "starlink-reputation",
     "locale": "fr",
-    "title": "Starlink sur Trustpilot : la note de 1,6, les 879 avis et ce que disent les plaintes",
+    "title": "Starlink sur Trustpilot : pourquoi la note est-elle si basse ?",
     "seoTitle": "Starlink sur Trustpilot : la note et les avis",
     "type": "Analyse de réputation",
     "category": "confianca-reputacao",
@@ -297624,7 +297624,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "lohnt-sich-starlink",
     "translationKey": "starlink-vale-a-pena",
     "locale": "de",
-    "title": "Lohnt sich Starlink? Preise, instabiles Glasfaser-Netz und Backup-Internet",
+    "title": "Lohnt sich Starlink? Bei uns springt es ein, wenn die Glasfaser ausfällt",
     "seoTitle": "Lohnt sich Starlink? Kosten, Glasfaser & Backup",
     "type": "Kaufratgeber",
     "category": "guias-praticos-utilidade",
@@ -297930,7 +297930,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-vertrag-kuendigen",
     "translationKey": "starlink-fidelidade",
     "locale": "de",
-    "title": "Hat Starlink eine Vertragslaufzeit? Monatlich kündbar, Kit zur Miete und die 30 Tage zur Rückgabe",
+    "title": "Hat Starlink eine Vertragslaufzeit? So kündigen Sie",
     "seoTitle": "Starlink kündigen: monatlich, Kit-Rückgabe, 30 Tage",
     "type": "Anleitung",
     "category": "guias-praticos-utilidade",
@@ -298046,7 +298046,7 @@ const reviewsChunk2: unknown[] = [
           "Die Bestellseite nennt eine Frist von 30 Tagen. Um die Erstattung von Kit und erstem Monat unter den Bedingungen des Angebots zu erhalten, kündigen Sie den Dienst und senden das Kit innerhalb dieser Frist unbeschädigt zurück.",
           "Die Kündigung des Abonnements stoppt die künftigen Abbuchungen im Rahmen des Abrechnungszyklus. Klären Sie mit dem Starlink-Support, wie Sie auch die Rückgabe des Kits einleiten, und bewahren Sie den Versandbeleg auf.",
           "Der Link der [Starlink-Empfehlung](/de/coupons/starlink) führt zur selben Bestellung auf der offiziellen Seite. Die Rückgabebedingungen prüfen Sie dort, bevor Sie bezahlen.",
-          "Eine Miete gibt es nicht überall. In anderen Ländern, etwa in Brasilien oder Mexiko, wird das Kit gekauft, und ein gefördertes Kit kann mit 12 Monaten Laufzeit und einer Gebühr für den vorzeitigen Ausstieg kommen. Maßgeblich ist immer die Zusammenfassung Ihrer eigenen Bestellung."
+          "Eine Miete gibt es nicht überall. In anderen Ländern, etwa in Mexiko, wird das Kit gekauft, und ein gefördertes Kit kann mit 12 Monaten Laufzeit und einer Gebühr für den vorzeitigen Ausstieg kommen. Maßgeblich ist immer die Zusammenfassung Ihrer eigenen Bestellung."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-kit-standard-oficial.webp",
@@ -298171,7 +298171,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "ist-starlink-serioes",
     "translationKey": "starlink-trust-guide",
     "locale": "de",
-    "title": "Ist Starlink seriös? So finden Sie die offizielle Seite und prüfen, wer verkauft",
+    "title": "Ist Starlink seriös? So erkennen Sie die offizielle Seite",
     "seoTitle": "Ist Starlink seriös? Offizielle Seite und Fälschungen",
     "type": "Redaktionell",
     "category": "confianca-reputacao",
@@ -298372,7 +298372,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-trustpilot-bewertungen",
     "translationKey": "starlink-reputation",
     "locale": "de",
-    "title": "Starlink bei Trustpilot: TrustScore 1,6 und was Kunden am häufigsten beanstanden",
+    "title": "Starlink auf Trustpilot: Warum ist die Bewertung so niedrig?",
     "seoTitle": "Starlink bei Trustpilot: Bewertung und Beschwerden",
     "type": "Reputationsanalyse",
     "category": "confianca-reputacao",
@@ -299303,7 +299303,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-conviene",
     "translationKey": "starlink-vale-a-pena",
     "locale": "it",
-    "title": "Starlink conviene? Prezzi reali, fibra instabile e uso come backup",
+    "title": "Starlink conviene? L'abbiamo preso per quando la fibra non va",
     "seoTitle": "Starlink conviene? Costi, fibra instabile e backup",
     "type": "Guida all'acquisto",
     "category": "guias-praticos-utilidade",
@@ -299609,7 +299609,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-contratto-disdetta",
     "translationKey": "starlink-fidelidade",
     "locale": "it",
-    "title": "Starlink ha un contratto? Nessun vincolo, kit a noleggio da restituire e 30 giorni per il rimborso",
+    "title": "Starlink ha un contratto? Come disdire",
     "seoTitle": "Starlink ha un contratto? Disdetta e rimborso",
     "type": "Guida pratica",
     "category": "guias-praticos-utilidade",
@@ -299722,7 +299722,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "La restituzione del kit",
         "paragraphs": [
           "L'ordine dice che il kit è a noleggio e che, se annulli il servizio, devi restituirlo. Oltre ai 30 giorni di Starlink vale il diritto di recesso previsto dalla legge per i contratti a distanza, di cui trovi il termine nelle condizioni dell'ordine. Fai attenzione alla tempistica e conserva la ricevuta di spedizione.",
-          "In altri paesi, come il Brasile o il Messico, il kit si compra, e un kit con sconto può essere legato a 12 mesi con una penale di uscita. Per questo conta solo il riepilogo del tuo ordine.",
+          "In altri paesi, come il Messico, il kit si compra, e un kit con sconto può essere legato a 12 mesi con una penale di uscita. Per questo conta solo il riepilogo del tuo ordine.",
           "Il link dell'[invito Starlink](/it/coupons/starlink) porta allo stesso ordine sul sito ufficiale. Le condizioni di restituzione si controllano lì, prima di pagare."
         ],
         "image": {
@@ -299847,7 +299847,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-e-affidabile",
     "translationKey": "starlink-trust-guide",
     "locale": "it",
-    "title": "Starlink è affidabile? Come trovare il sito ufficiale e controllare chi vende",
+    "title": "Starlink è affidabile?",
     "seoTitle": "Starlink è affidabile? Sito ufficiale e truffe",
     "type": "Editoriale",
     "category": "confianca-reputacao",
@@ -300048,7 +300048,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-trustpilot-recensioni",
     "translationKey": "starlink-reputation",
     "locale": "it",
-    "title": "Starlink su Trustpilot: il voto, la distribuzione delle stelle e le lamentele più frequenti",
+    "title": "Starlink su Trustpilot: perché il voto è così basso?",
     "seoTitle": "Starlink su Trustpilot: voto e lamentele",
     "type": "Analisi della reputazione",
     "category": "confianca-reputacao",
@@ -300967,7 +300967,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-worth-it-ja",
     "translationKey": "starlink-vale-a-pena",
     "locale": "ja",
-    "title": "Starlinkは買う価値がある？不安定な光回線の乗り換えとバックアップ",
+    "title": "Starlinkは買う価値がある？光回線が不安定なときの備えとして",
     "seoTitle": "Starlinkは買う価値がある？不安定な光回線とバックアップ",
     "type": "購入ガイド",
     "category": "guias-praticos-utilidade",
@@ -301269,7 +301269,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-cancel-ja",
     "translationKey": "starlink-fidelidade",
     "locale": "ja",
-    "title": "Starlinkに契約縛りはある？レンタル、解約、30日間の返却",
+    "title": "Starlinkに契約縛りはある？解約するには？",
     "seoTitle": "Starlinkの契約と解約：レンタルと30日間の返却",
     "type": "使い方ガイド",
     "category": "guias-praticos-utilidade",
@@ -301343,7 +301343,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "国によって変わる3つのモデル",
         "paragraphs": [
-          "Starlinkには世界共通の契約ルールがありません。日本のようにキットをレンタルして、キャンセル時に返す国があります。韓国のように、キットを購入して終わりの国もあります。ブラジルやメキシコでは、補助つきのキットを受け取る代わりに12か月の契約と中途解約の費用が付く場合があります。",
+          "Starlinkには世界共通の契約ルールがありません。日本のようにキットをレンタルして、キャンセル時に返す国があります。韓国のように、キットを購入して終わりの国もあります。メキシコでは、補助つきのキットを受け取る代わりに12か月の契約と中途解約の費用が付く場合があります。",
           "日本で見えたのは1つ目のレンタル型です。ただし、ほかの住所や将来の画面で同じとは限らないので、支払いの前に、自分の注文の概要で機器の行を読んでください。"
         ]
       },
@@ -301422,7 +301422,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "よくある質問",
         "bullets": [
           "Starlinkに割引コードはありますか？ ありません。Starlinkにクーポンはありません。Ceciliaの紹介リンクから登録した人は、日本では請求サイクル2回分の支払い後に7,000円が請求へのクレジットとして付与され、紹介した人も同じ額を受け取ります。",
-          "Starlinkに契約縛りはありますか？ 東京駅の住所で読んだ画面では、キットは月額0円のレンタルで、契約期間の表示は見つかりませんでした。キャンセル時にはレンタル機器の返却が必要です。ブラジルなど、補助つきのキットに12か月の契約が付く国もあります。",
+          "Starlinkに契約縛りはありますか？ 東京駅の住所で読んだ画面では、キットは月額0円のレンタルで、契約期間の表示は見つかりませんでした。キャンセル時にはレンタル機器の返却が必要です。メキシコなど、補助つきのキットに12か月の契約が付く国もあります。",
           "Starlinkを解約するといくらかかりますか？ 日本の画面では、解約の費用の表示を確認できませんでした。キャンセルを確定する前に、あなたの注文の条件を確認してください。",
           "Starlinkはいつでも解約できますか？ アカウントから申請できます。請求日のUTC 0:00より前に済ませないと、変更は次の請求サイクルからになります。",
           "Starlink Miniは購入ですか、レンタルですか？ 日本の画面では、Miniと小型ルーターはレンタルで、初期費用も月額も0円でした。購入型の国もあるので、注文の概要で確認してください。",
@@ -301470,7 +301470,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-trust-ja",
     "translationKey": "starlink-trust-guide",
     "locale": "ja",
-    "title": "Starlinkは信頼できる？ 公式サイトの見分け方と、販売元の確認",
+    "title": "Starlinkは信頼できる？公式サイトの見分け方",
     "seoTitle": "Starlinkは信頼できる？ 公式サイトと偽サイト",
     "type": "エディトリアル",
     "category": "confianca-reputacao",
@@ -301671,7 +301671,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-trustpilot-ja",
     "translationKey": "starlink-reputation",
     "locale": "ja",
-    "title": "StarlinkのTrustpilot評価：スコア1.6と、多い不満の内容",
+    "title": "StarlinkのTrustpilot評価はなぜ低い？",
     "seoTitle": "StarlinkのTrustpilot評価と不満の内容",
     "type": "評判分析",
     "category": "confianca-reputacao",
@@ -302602,7 +302602,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-worth-it-ko",
     "locale": "ko",
     "translationKey": "starlink-vale-a-pena",
-    "title": "스타링크 가입할 만한가요? 12개월 계산과 불안정한 광랜 대안·백업 활용",
+    "title": "스타링크 가입할 만한가요? 광랜이 끊길 때를 대비해 계약했습니다",
     "seoTitle": "스타링크 가입할 만한가요? 비용·불안정 광랜 대안·백업",
     "type": "구매 가이드",
     "category": "guias-praticos-utilidade",
@@ -302908,7 +302908,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-cancel-ko",
     "locale": "ko",
     "translationKey": "starlink-fidelidade",
-    "title": "스타링크 약정이 있나요? 한국은 키트 구매 방식, 약정 표시는 없고 30일 반납과 해지 방법",
+    "title": "스타링크 약정이 있나요? 해지하는 방법",
     "seoTitle": "스타링크 약정과 해지, 키트 구매와 30일 반납",
     "type": "실용 가이드",
     "category": "guias-praticos-utilidade",
@@ -302982,7 +302982,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "나라마다 다른 세 가지 방식",
         "paragraphs": [
-          "스타링크에는 전 세계 공통의 계약 규칙이 없습니다. 한국처럼 키트를 구매하고 끝나는 나라가 있고, 미국이나 일본처럼 키트를 0원에 빌려 쓰다가 취소할 때 돌려주는 나라가 있습니다. 브라질과 멕시코에서는 지원금이 붙은 키트를 받는 대신 12개월 계약과 중도 해지 비용이 붙을 수 있습니다.",
+          "스타링크에는 전 세계 공통의 계약 규칙이 없습니다. 한국처럼 키트를 구매하고 끝나는 나라가 있고, 미국이나 일본처럼 키트를 0원에 빌려 쓰다가 취소할 때 돌려주는 나라가 있습니다. 멕시코에서는 12개월 계약이 붙기도 합니다.",
           "한국에서 보인 것은 첫 번째, 구매 방식입니다. 다른 주소나 앞으로의 화면에서도 같다는 보장은 없으니, 결제 전에 내 주문 요약의 장비 줄을 읽으세요."
         ]
       },
@@ -303060,7 +303060,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "자주 묻는 질문",
         "bullets": [
           "스타링크에 할인 코드가 있나요? 없습니다. 스타링크에는 쿠폰이 없습니다. 세실리아의 추천 링크로 가입하면 두 번의 월 결제 주기를 완납한 뒤 청구서 크레딧으로 보상을 받고, 추천한 사람도 같은 금액을 받습니다. 금액은 국가마다 다르며, 예를 들어 한국에서는 65,000원입니다.",
-          "스타링크에 약정이 있나요? 서울 주문 화면에서 키트는 구매 방식이었고, 약정 기간이나 위약금 문구는 보이지 않았습니다. 브라질 같은 나라에서는 지원금이 붙은 키트에 12개월 계약이 붙기도 하니, 결제 전에 내 주문 요약을 읽으세요.",
+          "스타링크에 약정이 있나요? 서울 주문 화면에서 키트는 구매 방식이었고, 약정 기간이나 위약금 문구는 보이지 않았습니다. 멕시코 같은 나라에서는 12개월 계약이 붙기도 하니, 결제 전에 내 주문 요약을 읽으세요.",
           "스타링크를 해지하면 위약금이 있나요? 한국 주문 화면에서는 위약금 문구를 확인하지 못했습니다. 본인 주문의 조건을 읽은 뒤 해지하세요.",
           "스타링크는 언제든 해지할 수 있나요? 계정에서 취소를 신청할 수 있고, 청구일 00:00 UTC 전에 해야 이번 주기에 반영됩니다.",
           "스타링크 키트는 임대인가요, 구매인가요? 한국에서는 구매입니다. 미니는 ₩160,000, 스탠다드 4 X는 ₩275,000이며 임대 키트는 없었습니다.",
@@ -303309,7 +303309,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-trustpilot-ko",
     "locale": "ko",
     "translationKey": "starlink-reputation",
-    "title": "스타링크 트러스트파일럿 평점: TrustScore 1.6과 가장 많은 불만",
+    "title": "스타링크 트러스트파일럿 평점: 왜 이렇게 낮을까?",
     "seoTitle": "스타링크 트러스트파일럿 평점과 불만",
     "type": "평판 분석",
     "category": "confianca-reputacao",
@@ -304253,7 +304253,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-worth-it-zh-hant",
     "locale": "zh-hant",
     "translationKey": "starlink-vale-a-pena",
-    "title": "Starlink 值得買嗎？成本試算、光纖不穩地區與備援網路評估",
+    "title": "Starlink 值得買嗎？我們買它是為了光纖斷線時備援",
     "seoTitle": "Starlink 值得買嗎？成本試算、光纖不穩與備援",
     "type": "購買指南",
     "category": "guias-praticos-utilidade",
@@ -304560,7 +304560,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-cancel-zh-hant",
     "locale": "zh-hant",
     "translationKey": "starlink-fidelidade",
-    "title": "Starlink 有合約嗎？購買、租賃與 12 個月合約的差別，以及怎麼取消",
+    "title": "Starlink 有合約嗎？怎麼取消",
     "seoTitle": "Starlink 有合約嗎？三種設備模式與取消退款",
     "type": "實用指南",
     "category": "guias-praticos-utilidade",
@@ -304596,7 +304596,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "[Starlink](/zh-hant/coupons/starlink) 沒有一套全球通用的合約規則，設備條件依地址而不同，而且官方訂購頁沒有繁體中文版。我們看到三種模式：購買設備且沒有合約期限，例如馬來西亞的 100 Mbps；0 元租賃設備、取消時須歸還，例如馬來西亞的 Max、美國、日本與歐洲；以及補貼設備但綁 12 個月合約並有提前解約費，例如巴西的 Max 與墨西哥的 Standard 4 X。各種模式都有 30 天的歸還與退款期，請以你自己訂單上的條款為準。",
+          "[Starlink](/zh-hant/coupons/starlink) 沒有一套全球通用的合約規則，設備條件依地址而不同，而且官方訂購頁沒有繁體中文版。我們看到三種模式：購買設備且沒有合約期限，例如馬來西亞的 100 Mbps；0 元租賃設備、取消時須歸還，例如馬來西亞的 Max、美國、日本與歐洲；以及補貼設備但綁 12 個月合約並有提前解約費，例如墨西哥的 Standard 4 X。各種模式都有 30 天的歸還與退款期，請以你自己訂單上的條款為準。",
           "首次訂閱符合資格的方案可獲得帳單折抵。以馬來西亞為例，獎勵為 RM180。請先打開我們的推薦連結，確認你的地址及獎勵金額，再維持方案有效並按時繳費滿兩個完整帳單週期。"
         ],
         "links": [
@@ -304635,7 +304635,7 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "第一種是購買設備，沒有合約期限。馬來西亞的 100 Mbps、韓國與阿曼都是這樣：設備買斷，30 天內可依條件歸還並退款。我們讀到的頁面沒有出現合約期限或違約金。",
           "第二種是 0 元租賃，取消時須歸還。馬來西亞的 Max、美國、日本與歐洲的多數市場是這樣。頁面會寫明如果取消服務，必須歸還租賃的 Starlink 硬體，但沒有 12 個月的綁約。",
-          "第三種是補貼設備加 12 個月合約。巴西的 Residencial Max 用 R$ 49 取得 Mini X，頁面寫明 12 個月合約，提前解約費最高 R$ 1,099；墨西哥的 Standard 4 X 也有 12 個月期限，解約費最高 4,600 墨西哥披索。同一個國家也可能並排出現兩種模式，例如巴西的 100 Mbps 買下 Mini X R$ 299，頁面沒有 12 個月的字樣。"
+          "第三種是補貼設備加 12 個月合約。墨西哥的 Standard 4 X 有 12 個月期限，解約費最高 4,600 墨西哥披索。同一個國家也可能並排出現兩種模式，例如馬來西亞的 100 Mbps 要買下設備，Max 則是 0 元租賃。"
         ],
         "comparisonTable": {
           "caption": "各模式的例子取自官方訂購頁，實際條款以你的地址為準。",
@@ -304660,9 +304660,9 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "補貼設備加合約",
-              "巴西 Max；墨西哥 Standard 4 X",
-              "Mini X R$ 49；Standard 4 X 打折後購買",
-              "12 個月合約，提前解約費最高 R$ 1,099 或 4,600 披索"
+              "墨西哥 Standard 4 X",
+              "Standard 4 X 打折後購買",
+              "12 個月合約，提前解約費最高 4,600 墨西哥披索"
             ]
           ]
         }
@@ -304741,7 +304741,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "常見問題",
         "bullets": [
           "Starlink 有優惠碼嗎？沒有。Starlink 沒有優惠券：透過 Cecília 的推薦連結訂購的人，付滿兩個完整計費週期後會以帳單抵扣的方式獲得獎勵，推薦人獲得同樣金額。金額依國家而異，例如在馬來西亞是 RM180。",
-          "Starlink 有合約嗎？依地址不同。馬來西亞的 100 Mbps 是購買設備，我們沒有看到合約期限；馬來西亞的 Max 是 0 元租賃；巴西的 Max 與墨西哥的 Standard 4 X 則綁 12 個月。請在訂購頁的設備一欄確認。",
+          "Starlink 有合約嗎？依地址不同。馬來西亞的 100 Mbps 是購買設備，我們沒有看到合約期限；馬來西亞的 Max 是 0 元租賃；墨西哥的 Standard 4 X 則綁 12 個月。請在訂購頁的設備一欄確認。",
           "Starlink 隨時可以取消嗎？可以在帳戶中提出取消，並在扣款日 00:00 UTC 前完成。如果你的訂單有合約，提前退出前請先看適用的條件。",
           "取消後要歸還硬體嗎？租賃設備的地區，取消時須歸還。購買設備的地區，則依 30 天歸還條款處理。",
           "官網有中文版嗎？沒有。語言選單沒有繁體中文，也沒有簡體中文，請用英文或當地語言的頁面，並在設備一欄確認你的模式。",
@@ -304789,7 +304789,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-trust-zh-hant",
     "locale": "zh-hant",
     "translationKey": "starlink-trust-guide",
-    "title": "Starlink 可靠嗎？如何找到官方網站，並確認誰在賣",
+    "title": "Starlink 可靠嗎？怎麼認出官網",
     "seoTitle": "Starlink 可靠嗎？官方網站與詐騙",
     "type": "編輯專題",
     "category": "confianca-reputacao",
@@ -304996,7 +304996,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-trustpilot-zh-hant",
     "locale": "zh-hant",
     "translationKey": "starlink-reputation",
-    "title": "Starlink 在 Trustpilot 的評分：1.6 分，以及最常見的抱怨",
+    "title": "Starlink 在 Trustpilot 上為什麼評分這麼低？",
     "seoTitle": "Starlink Trustpilot 評分與抱怨",
     "type": "口碑分析",
     "category": "confianca-reputacao",
@@ -305926,7 +305926,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-worth-it-zh-hans",
     "translationKey": "starlink-vale-a-pena",
     "locale": "zh-hans",
-    "title": "Starlink 值得买吗？光纤不稳或想要备用网络，一年要花多少",
+    "title": "Starlink 值得买吗？我们买它是为了光纤掉线时备用",
     "seoTitle": "Starlink 值得买吗？成本、光纤不稳与备用",
     "type": "购买指南",
     "category": "guias-praticos-utilidade",
@@ -306227,7 +306227,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-cancel-zh-hans",
     "translationKey": "starlink-fidelidade",
     "locale": "zh-hans",
-    "title": "Starlink 有合约吗？购买、租用还是 12 个月合约，怎么取消",
+    "title": "Starlink 有合约吗？怎么取消",
     "seoTitle": "Starlink 有合约吗？三种设备模式与取消退款",
     "type": "实用指南",
     "category": "guias-praticos-utilidade",
@@ -306263,7 +306263,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "[Starlink](/zh-hans/coupons/starlink) 没有一套全球通用的合约规则，设备条件因地址而不同，而且官方订购页没有简体中文版。我们看到三种模式：购买设备且没有合约期限，例如马来西亚的 100 Mbps；0 元租用设备、取消时须退回，例如马来西亚的 Max、美国、日本和欧洲；以及补贴设备但绑 12 个月合约并有提前解约费，例如巴西的 Max 和墨西哥的 Standard 4 X。各种模式都有 30 天的退回与退款期，请以你自己订单上的条款为准。",
+          "[Starlink](/zh-hans/coupons/starlink) 没有一套全球通用的合约规则，设备条件因地址而不同，而且官方订购页没有简体中文版。我们看到三种模式：购买设备且没有合约期限，例如马来西亚的 100 Mbps；0 元租用设备、取消时须退回，例如马来西亚的 Max、美国、日本和欧洲；以及补贴设备但绑 12 个月合约并有提前解约费，例如墨西哥的 Standard 4 X。各种模式都有 30 天的退回与退款期，请以你自己订单上的条款为准。",
           "首次订阅符合条件的套餐可获得账单抵扣。以马来西亚为例，奖励为 RM180。请先打开我们的推荐链接，在订单页确认你的地址与奖励金额，然后保持套餐有效并按时付费满两个完整账单周期。"
         ],
         "links": [
@@ -306302,7 +306302,7 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "第一种是购买设备，没有合约期限。马来西亚的 100 Mbps、韩国和阿曼都是这样：设备买断，30 天内可按条件退回并退款。我们读到的页面没有出现合约期限或违约金。",
           "第二种是 0 元租用，取消时须退回。马来西亚的 Max、美国、日本和欧洲的多数市场是这样。页面会写明如果取消服务，必须退回租用的 Starlink 硬件，但没有 12 个月的绑约。",
-          "第三种是补贴设备加 12 个月合约。巴西的 Residencial Max 用 R$ 49 拿到 Mini X，页面写明 12 个月合约，提前解约费最高 R$ 1,099；墨西哥的 Standard 4 X 也有 12 个月期限，解约费最高 4,600 墨西哥比索。同一个国家也可能并排出现两种模式，例如巴西的 100 Mbps 买下 Mini X R$ 299，页面没有 12 个月的字样。"
+          "第三种是补贴设备加 12 个月合约。墨西哥的 Standard 4 X 有 12 个月期限，解约费最高 4,600 墨西哥比索。同一个国家也可能并排出现两种模式，例如马来西亚的 100 Mbps 要买下设备，Max 则是 0 元租用。"
         ],
         "comparisonTable": {
           "caption": "各模式的例子取自官方订购页，实际条款以你的地址为准。",
@@ -306327,9 +306327,9 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "补贴设备加合约",
-              "巴西 Max；墨西哥 Standard 4 X",
-              "Mini X R$ 49；Standard 4 X 打折后购买",
-              "12 个月合约，提前解约费最高 R$ 1,099 或 4,600 比索"
+              "墨西哥 Standard 4 X",
+              "Standard 4 X 打折后购买",
+              "12 个月合约，提前解约费最高 4,600 墨西哥比索"
             ]
           ]
         }
@@ -306406,8 +306406,8 @@ const reviewsChunk2: unknown[] = [
         "heading": "常见问题",
         "bullets": [
           "Starlink 有优惠码吗？没有。Starlink 没有优惠券：通过 Cecília 的推荐链接订购的人，在付满两个完整计费周期后会以账单抵扣的形式获得奖励，推荐人获得同样的金额。金额因国家而异，例如在马来西亚是 RM180。",
-          "Starlink 有合约吗？因地址而异。马来西亚的 100 Mbps 是购买设备，我们没有看到合约期限；马来西亚的 Max 是 0 元租用；巴西的 Max 和墨西哥的 Standard 4 X 则绑 12 个月。请在订购页的设备一栏确认。",
-          "取消 Starlink 有违约金吗？以你的订单页为准。巴西 Max 的订单写明提前解约费最高 R$ 1,099，墨西哥 Standard 4 X 最高 4,600 比索；租用和购买设备的页面我们没有看到违约金。",
+          "Starlink 有合约吗？因地址而异。马来西亚的 100 Mbps 是购买设备，我们没有看到合约期限；马来西亚的 Max 是 0 元租用；墨西哥的 Standard 4 X 则绑 12 个月。请在订购页的设备一栏确认。",
+          "取消 Starlink 有违约金吗？以你的订单页为准。墨西哥 Standard 4 X 的订单写明提前解约费最高 4,600 墨西哥比索；租用和购买设备的页面我们没有看到违约金。",
           "Starlink 可以随时取消吗？可以在账户里提交，并在计费日 UTC 00:00 之前完成。如果订单里有合约条款，提前退出前请先核对。",
           "官网有中文版吗？没有。语言菜单里没有简体中文，也没有繁体中文，请用英文或当地语言的页面，并在设备一栏确认你的模式。",
           "取消要在什么时候之前操作？计费按 UTC 时间，要在计费日 UTC 00:00 之前完成，否则下个周期照常扣款。"
@@ -306454,7 +306454,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-trust-zh-hans",
     "translationKey": "starlink-trust-guide",
     "locale": "zh-hans",
-    "title": "Starlink 靠谱吗？怎么认出官网，怎么确认卖家",
+    "title": "Starlink 靠谱吗？怎么认出官网",
     "seoTitle": "Starlink 靠谱吗？官网与防骗",
     "type": "编辑专题",
     "category": "confianca-reputacao",
@@ -306655,7 +306655,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-trustpilot-zh-hans",
     "translationKey": "starlink-reputation",
     "locale": "zh-hans",
-    "title": "Starlink 在 Trustpilot 上的评分：1.6 分，差评集中在哪里",
+    "title": "Starlink 在 Trustpilot 上为什么评分这么低？",
     "seoTitle": "Starlink 的 Trustpilot 评分与差评",
     "type": "口碑分析",
     "category": "confianca-reputacao",
@@ -317615,7 +317615,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "is-hostinger-good-ar",
     "locale": "ar",
     "translationKey": "hostinger-e-boa",
-    "title": "هل Hostinger جيدة؟ لمن تناسب استضافتها وVPS والبريد، ومتى تتجاوزها",
+    "title": "هل Hostinger جيدة؟ نستخدمها لتشغيل هذا الموقع منذ 2024",
     "seoTitle": "هل Hostinger جيدة؟ لمن تناسب كل خطة",
     "type": "مقال تحريري",
     "category": "produtos-experiencias",
@@ -317910,7 +317910,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "openclaw-hostinger-managed-or-vps-ar",
     "locale": "ar",
     "translationKey": "hostinger-openclaw-gerenciado-ou-vps",
-    "title": "OpenClaw على Hostinger: مُدار أم VPS؟ أيهما تختار؟",
+    "title": "OpenClaw على Hostinger: مُدار أم VPS؟",
     "seoTitle": "OpenClaw على Hostinger: مُدار أم VPS؟ كيف تختار",
     "type": "دليل الاستضافة",
     "category": "guias-praticos-utilidade",
@@ -317937,7 +317937,7 @@ const reviewsChunk2: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "OpenClaw على Hostinger: مع SONAR20 يكون VPS أرخص في أول 24 شهرًا، والمُدار يتجدد بسعر أقل، ولمن يناسب كل منهما.",
+    "description": "OpenClaw على Hostinger: المُدار أرخص في أول 24 شهرًا وعند التجديد حتى مع SONAR20 على VPS، ولمن يناسب كل منهما.",
     "metaDescription": "SONAR20 يمنح خصم 20% على VPS في Hostinger. OpenClaw مُدار أم VPS: أرصدة الذكاء الاصطناعي وTelegram وWhatsApp، ومن يتولى الخادم.",
     "publishedAt": "21 نوفمبر 2026",
     "publishedAtISO": "2026-11-21",
@@ -317953,7 +317953,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "الإجابة السريعة",
         "paragraphs": [
-          "اختر الخيار المُدار إن أردت تشغيل المساعد دون رعاية خادم، واختر VPS إن أردت تثبيت برامج أخرى على الخادم نفسه وإدارة الإعداد بنفسك (للمُدار أيضًا صلاحية root عبر SSH ووحدة التحكم على الويب). في اختبارنا، منح SONAR20 خصم 20% على VPS ورُفض في المُدار. وفي سلة البرازيل كان VPS مع SONAR20 أرخص في أول 24 شهرًا، بينما يتجدد المُدار بسعر أقل. المهم هو الصيانة."
+          "اختر الخيار المُدار إن أردت تشغيل المساعد دون رعاية خادم، واختر VPS إن أردت تثبيت برامج أخرى على الخادم نفسه وإدارة الإعداد بنفسك (للمُدار أيضًا صلاحية root عبر SSH ووحدة التحكم على الويب). في اختبارنا، منح SONAR20 خصم 20% على VPS ورُفض في المُدار. وبعملات مثل الدولار واليورو يكون المُدار أرخص في أول 24 شهرًا وعند التجديد، حتى مع SONAR20 على VPS. المهم هو الصيانة."
         ]
       },
       {
@@ -318074,14 +318074,14 @@ const reviewsChunk2: unknown[] = [
         ],
         "postParagraphs": [
           "**اختر VPS إن:** أردت صلاحية root كاملة وتشغيل برامج أخرى على الخادم نفسه، مثل موقع أو n8n؛ أو كنت تعرف الخوادم أو تريد أن تتعلم وتقبل تحديث النظام وتأمينه؛ أو احتجت إلى ذاكرة وقرص أكبر: تتراوح خطط KVM من 4 GB إلى 32 GB من الذاكرة.",
-          "**إن ترددت فابدأ بالمُدار.** فهو لا يتطلب معرفة بالخوادم ويتجدد بسعر أقل؛ أما VPS فيكون أرخص فقط في أول 24 شهرًا مع SONAR20."
+          "**إن ترددت فابدأ بالمُدار.** فهو لا يتطلب معرفة بالخوادم وهو أرخص في أول 24 شهرًا وعند التجديد، حتى مع SONAR20 على VPS."
         ],
-        "emphasis": "بحسب الجدول، لمن يريد تشغيل OpenClaw دون رعاية خادم، الاختيار هو المُدار: مع SONAR20 يكون VPS (KVM 1) أرخص في أول 24 شهرًا، لكن المُدار يتجدد بسعر أقل، وHostinger تتولى التحديثات والأمان، بينما يقعان معًا على عاتقك في VPS."
+        "emphasis": "بحسب الجدول، لمن يريد تشغيل OpenClaw دون رعاية خادم، الاختيار هو المُدار: فهو أرخص في أول 24 شهرًا وعند التجديد حتى مع SONAR20 على VPS (KVM 1)، وHostinger تتولى التحديثات والأمان، بينما يقعان معًا على عاتقك في VPS."
       },
       {
         "heading": "كود الخصم SONAR20",
         "paragraphs": [
-          "أدخل **SONAR20** في السلة للحصول على خصم 20% على الفترة الأولى من عملية شراء جديدة مؤهلة، بما في ذلك مع حساب قائم. في الفترات 12 و24 و48 شهرًا يُطبَّق الخصم 20%؛ وفي خطط الشهر الواحد يعتمد القبول على الخطة، لذا تحقق من سطر \"Coupon applied\" في السلة قبل أن تدفع. تسجيل النطاقات وتجديدها مستثنيان؛ ويُحاسَب التجديد بسعر القائمة. في المُدار، ظهر الكود غير صالح في اختبارنا (سلة البرازيل، APP 1، 24 شهرًا). راجع [دليل SONAR20](/ar/reviews/hostinger-referral-code-ar) و[صفحة كوبونات Hostinger](/ar/coupons/hostinger) للشروط."
+          "أدخل **SONAR20** في السلة للحصول على خصم 20% على الفترة الأولى من عملية شراء جديدة مؤهلة، بما في ذلك مع حساب قائم. في الفترات 12 و24 و48 شهرًا يُطبَّق الخصم 20%؛ وفي خطط الشهر الواحد يعتمد القبول على الخطة، لذا تحقق من سطر \"Coupon applied\" في السلة قبل أن تدفع. تسجيل النطاقات وتجديدها مستثنيان؛ ويُحاسَب التجديد بسعر القائمة. في المُدار، ظهر الكود غير صالح في اختبارنا (APP 1، 24 شهرًا). راجع [دليل SONAR20](/ar/reviews/hostinger-referral-code-ar) و[صفحة كوبونات Hostinger](/ar/coupons/hostinger) للشروط."
         ],
         "postParagraphs": [
           "تجري Hostinger حملة الجمعة البيضاء، والأسعار تتغير. راجع [الجمعة البيضاء من Hostinger](/ar/reviews/hostinger-black-friday-ar) وتحقق من المبلغ في السلة قبل أن تدفع."
@@ -318091,9 +318091,9 @@ const reviewsChunk2: unknown[] = [
         "heading": "الأسئلة الشائعة",
         "bullets": [
           "ما هو كوبون Hostinger؟ كوبون Hostinger هو SONAR20، بخصم 20% على الفترة الأولى من عملية شراء جديدة مؤهلة: أدخل الكود في حقل \"Have a coupon code?\" في السلة وتحقق من سطر \"Coupon applied\" قبل أن تدفع. يُحاسَب التجديد بسعر القائمة دون خصم.",
-          "هل يستحق OpenClaw المُدار من Hostinger؟ يستحق لمن يريد المساعد دون رعاية خادم: فهو يتجدد بسعر أقل من VPS، مع أن VPS مع SONAR20 أرخص في أول 24 شهرًا. ومن يريد صلاحية root كاملة وبرامج أخرى على الخادم فالأفضل له VPS. هذه المقارنة بين الأسعار من سلة البرازيل.",
+          "هل يستحق OpenClaw المُدار من Hostinger؟ يستحق لمن يريد المساعد دون رعاية خادم: فهو أرخص من VPS في أول 24 شهرًا وعند التجديد، حتى مع SONAR20 على VPS. ومن يريد صلاحية root كاملة وبرامج أخرى على الخادم فالأفضل له VPS.",
           "هل تحتاج إلى حساب في OpenAI أو Anthropic؟ لا. في الخيارين كليهما يمكنك استخدام أرصدة الذكاء الاصطناعي من Hostinger. ولا تحتاج إلى حساب لدى مزوّد إلا إن فضّلت مفتاحك الخاص.",
-          "هل يعمل SONAR20 في المُدار؟ ليس في اختبارنا: في سلة البرازيل، APP 1 لمدة 24 شهرًا، ظهر الكود غير صالح. وفي VPS دخل الخصم 20%.",
+          "هل يعمل SONAR20 في المُدار؟ ليس في اختبارنا: في APP 1 لمدة 24 شهرًا ظهر الكود غير صالح. وفي VPS دخل الخصم 20%.",
           "هل تصلح الخطة المُدارة لـ Hermes Agent أو Paperclip؟ نعم. OpenClaw وهذان وn8n على خطط الإدارة نفسها وبالسعر نفسه، تطبيق واحد لكل خطة. ولا تذكر صفحة Paperclip أرصدة الذكاء الاصطناعي، فاستخدم مفتاحك الخاص.",
           "هل يستطيع عملاء Hostinger الحاليون استخدام SONAR20؟ نعم، في عملية شراء جديدة مؤهلة بالحساب نفسه؛ وتجديد الخدمة الحالية مستثنى. يمنح خصم 20% على الفترة الأولى، وتسجيل النطاقات مستثنى أيضًا. تحقق من إجمالي السلة."
         ]
@@ -318138,7 +318138,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "best-vps-for-openclaw-ar",
     "locale": "ar",
     "translationKey": "hostinger-openclaw-melhor-vps",
-    "title": "أفضل VPS لتشغيل OpenClaw: المتطلبات وأي خطة KVM تختار",
+    "title": "أفضل VPS لتشغيل OpenClaw: أي خطة KVM تختار؟",
     "seoTitle": "أفضل VPS لـ OpenClaw: أي خطة KVM من Hostinger تختار",
     "type": "دليل الاستضافة",
     "category": "guias-praticos-utilidade",
@@ -318434,7 +318434,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "openclaw-vs-hermes-agent-ar",
     "locale": "ar",
     "translationKey": "hostinger-openclaw-ou-hermes-agent",
-    "title": "OpenClaw أم Hermes Agent: أيهما تختار وأين تشغّل كلًّا منهما على Hostinger؟",
+    "title": "OpenClaw أم Hermes Agent: أيهما تختار؟",
     "seoTitle": "OpenClaw أم Hermes Agent: أيهما تختار؟",
     "type": "دليل الاستضافة",
     "category": "guias-praticos-utilidade",
@@ -318657,7 +318657,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "كوبون SONAR20",
         "paragraphs": [
-          "أدخل **SONAR20** في حقل \"Have a coupon code?\" في السلة: خصم 20% على الفترة الأولى من عملية شراء جديدة مؤهلة، حتى مع حساب قائم. في فترات 12 و24 و48 شهرًا يُطبَّق خصم 20%؛ أما في خطط الشهر الواحد فيعتمد القبول على الخطة، لذا تحقق من سطر \"Coupon applied\" في السلة قبل الدفع. يُستثنى تسجيل النطاقات، ويُحتسب التجديد بالسعر المعلن دون خصم. وفي التطبيقات المُدارة رُفض الرمز في اختبارنا (سلة البرازيل، APP 1، 24 شهرًا). راجع [صفحة كوبون Hostinger](/ar/coupons/hostinger) للاطلاع على الشروط.",
+          "أدخل **SONAR20** في حقل \"Have a coupon code?\" في السلة: خصم 20% على الفترة الأولى من عملية شراء جديدة مؤهلة، حتى مع حساب قائم. في فترات 12 و24 و48 شهرًا يُطبَّق خصم 20%؛ أما في خطط الشهر الواحد فيعتمد القبول على الخطة، لذا تحقق من سطر \"Coupon applied\" في السلة قبل الدفع. يُستثنى تسجيل النطاقات، ويُحتسب التجديد بالسعر المعلن دون خصم. وفي التطبيقات المُدارة رُفض الرمز في اختبارنا (APP 1، 24 شهرًا). راجع [صفحة كوبون Hostinger](/ar/coupons/hostinger) للاطلاع على الشروط.",
           "ومكان لصق الرمز في [كيف تستخدم كوبون SONAR20](/ar/reviews/hostinger-referral-code-ar)."
         ]
       },
@@ -318670,7 +318670,7 @@ const reviewsChunk2: unknown[] = [
           "هل يلزم أن تعرف البرمجة؟ لإعداد الخطة المُدارة، لا: تختار القنوات وتلصق الرمز. وعلى VPS تحتاج إلى أساسيات الخوادم، مثل root وDocker والتحديثات. والبرمجة لا تدخل إلا إذا أردت تعديل شيفرة المشروع.",
           "هل هو آمن؟ يعتمد على طريقة استخدامه. تطلب سياستا الأمان العناية نفسها: استخدام من شخص موثوق واحد أو فريق يثق بعضه ببعض، ودون تعريض مباشر للإنترنت، ومراجعة كل ما تثبّته من جهات خارجية.",
           "أيهما أختار إذا كنت أستخدم Claude Code بالفعل؟ Claude Code أداة للبرمجة في الطرفية ولا تحل محل أيٍّ منهما. وكلاهما يقبل مفتاح Anthropic: يدرج OpenClaw شركة Anthropic بين مزوّديه، ويدرج README الخاص بـ Hermes Agent مفتاح Anthropic بين أسراره. وإذا أردت وكيلًا يتعلم من الاستخدام فـ Hermes Agent أنسب. وإذا أردت قنوات كثيرة وتطبيقًا للهاتف فـ OpenClaw.",
-          "هل يعمل SONAR20 في المُدار؟ ليس في اختبارنا: في سلة البرازيل، APP 1 لمدة 24 شهرًا، ظهر الرمز غير صالح. وفي VPS دخل الخصم 20%.",
+          "هل يعمل SONAR20 في المُدار؟ ليس في اختبارنا: في APP 1 لمدة 24 شهرًا ظهر الرمز غير صالح. وفي VPS دخل الخصم 20%.",
           "هل يستطيع عملاء Hostinger الحاليون استخدام SONAR20؟ نعم، في عملية شراء جديدة مؤهلة بالحساب نفسه؛ ويُستثنى تجديد الخدمة الحالية. ويمنح خصم 20% على الفترة الأولى، ويُستثنى أيضًا تسجيل النطاقات. تحقق من إجمالي السلة."
         ]
       }
@@ -319038,7 +319038,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "choose-web-host-hostinger-ar",
     "locale": "ar",
     "translationKey": "hostinger-ou-hostgator",
-    "title": "كيف تختار استضافة ويب وأي خطة من Hostinger تناسبك؟",
+    "title": "Premium أم Unlimited من Hostinger: أيهما تختار؟",
     "seoTitle": "كيف تختار استضافة ويب؟ أي خطة من Hostinger تناسبك؟",
     "type": "دليل",
     "category": "guias-praticos-utilidade",
@@ -319282,7 +319282,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "paperclip-ai-hostinger-ar",
     "locale": "ar",
     "translationKey": "hostinger-paperclip-ai",
-    "title": "Paperclip AI: ما هو، وهل هو موثوق، وكيف تستضيفه على Hostinger",
+    "title": "ما هو Paperclip AI وكيف تستضيفه على Hostinger؟",
     "seoTitle": "Paperclip AI: هل هو موثوق؟ مُدار أم VPS على Hostinger",
     "type": "دليل",
     "category": "guias-praticos-utilidade",
@@ -319439,7 +319439,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "كوبون SONAR20",
         "paragraphs": [
-          "أدخل **SONAR20** في حقل \"Have a coupon code?\" في السلة: خصم 20% على الفترة الأولى من عملية شراء جديدة مؤهلة، حتى مع حساب قائم. في فترات 12 و24 و48 شهرًا يُطبَّق خصم 20%؛ أما في خطط الشهر الواحد فيعتمد القبول على الخطة، لذا تحقق من سطر \"Coupon applied\" في السلة قبل الدفع. يُستثنى تسجيل النطاقات، ويُحتسب التجديد بالسعر المعلن دون خصم. راجع [صفحة كوبون Hostinger](/ar/coupons/hostinger) للاطلاع على الشروط. وفي التطبيقات المُدارة رُفض الرمز في اختبارنا (سلة البرازيل، APP 1، 24 شهرًا). ومكان لصق الرمز مشروح في [كيف تستخدم كوبون SONAR20](/ar/reviews/hostinger-referral-code-ar)."
+          "أدخل **SONAR20** في حقل \"Have a coupon code?\" في السلة: خصم 20% على الفترة الأولى من عملية شراء جديدة مؤهلة، حتى مع حساب قائم. في فترات 12 و24 و48 شهرًا يُطبَّق خصم 20%؛ أما في خطط الشهر الواحد فيعتمد القبول على الخطة، لذا تحقق من سطر \"Coupon applied\" في السلة قبل الدفع. يُستثنى تسجيل النطاقات، ويُحتسب التجديد بالسعر المعلن دون خصم. راجع [صفحة كوبون Hostinger](/ar/coupons/hostinger) للاطلاع على الشروط. وفي التطبيقات المُدارة رُفض الرمز في اختبارنا (APP 1، 24 شهرًا). ومكان لصق الرمز مشروح في [كيف تستخدم كوبون SONAR20](/ar/reviews/hostinger-referral-code-ar)."
         ]
       },
       {
@@ -319464,7 +319464,7 @@ const reviewsChunk2: unknown[] = [
           "هل Paperclip موثوق؟ ما يمكنك التحقق منه أن الشيفرة عامة، وأن المستودع يسمّي فريق Paperclip (Paperclip Labs, Inc. في إشعار حقوق النشر) مسؤولًا، وأن الثغرات الأمنية يُبلَّغ عنها عبر قناة رسمية على GitHub.",
           "هل يحتاج إلى مفتاح API؟ في معظم الحالات، نعم. في الخيار المُدار تقبل Hostinger مفتاح API من OpenAI أو Anthropic أو Gemini أو Cursor، أو اشتراكًا فعّالًا في ChatGPT. وعلى VPS تطلب الصفحة أن تحضر مفاتيحك الخاصة. وعلى حاسوبك يقبل README أيضًا اشتراك Claude أو Codex، دون مفتاح API.",
           "هل يعمل مع Ollama؟ يتوقف على الوكيل الذي تربطه. لا يذكر README الخاص بـ Paperclip برنامج Ollama، وهو برنامج لتشغيل نموذج ذكاء اصطناعي على حاسوبك. فمثلًا يوثّق OpenClaw النماذج المحلية؛ وفي Paperclip يبقى النموذج مع الوكيل الذي تربطه.",
-          "هل يعمل SONAR20 في المُدار؟ ليس في اختبارنا: في سلة البرازيل، APP 1 لمدة 24 شهرًا، ظهر الرمز غير صالح. وفي VPS دخل الخصم 20%.",
+          "هل يعمل SONAR20 في المُدار؟ ليس في اختبارنا: في APP 1 لمدة 24 شهرًا ظهر الرمز غير صالح. وفي VPS دخل الخصم 20%.",
           "هل يصلح SONAR20 لمن هو عميل لدى Hostinger بالفعل؟ نعم، في عملية شراء جديدة: إذا كان لديك حساب وتشتري خطة أو منتجًا جديدًا فتحصل أيضًا على الخصم 20%. أما تجديد خطة تملكها فيُحاسَب بسعر القائمة دون خصم."
         ]
       }
@@ -320208,7 +320208,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "hostinger-trustpilot-reviews-ar",
     "locale": "ar",
     "translationKey": "hostinger-reputation",
-    "title": "Hostinger على Trustpilot: التقييم وأكثر الشكاوى وكيف توقف التجديد التلقائي",
+    "title": "Hostinger على Trustpilot: لماذا تتكرر الفوترة في الشكاوى؟",
     "seoTitle": "مراجعات Hostinger على Trustpilot: التقييم والشكاوى",
     "type": "تحليل السمعة",
     "category": "confianca-reputacao",
@@ -320500,7 +320500,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "hostinger-trust-guide-ar",
     "locale": "ar",
     "translationKey": "hostinger-trust-guide",
-    "title": "هل Hostinger جديرة بالثقة؟ 30 يومًا لطلب الاسترداد وكيف يعمل التجديد التلقائي",
+    "title": "هل Hostinger جديرة بالثقة؟",
     "seoTitle": "هل Hostinger جديرة بالثقة؟ الاسترداد والتجديد التلقائي",
     "type": "مقال تحريري",
     "category": "confianca-reputacao",
@@ -320967,7 +320967,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "wordpress-hostinger-ar",
     "locale": "ar",
     "translationKey": "hostinger-wordpress",
-    "title": "WordPress على Hostinger: أي خطة تختار وكيف تبدأ",
+    "title": "WordPress على Hostinger: أي خطة تختار؟",
     "seoTitle": "WordPress على Hostinger: أي خطة وكيف تبدأ",
     "type": "دليل",
     "category": "guias-praticos-utilidade",
@@ -321343,7 +321343,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-trust-ar",
     "locale": "ar",
     "translationKey": "proton-vpn-e-confiavel",
-    "title": "هل Proton VPN آمنة؟ من يقف خلفها، وما الذي خضع للتدقيق، وماذا تقدّم الخطة المجانية",
+    "title": "هل Proton VPN آمنة؟ وماذا عن الخطة المجانية؟",
     "seoTitle": "هل Proton VPN آمنة؟ الشركة والتدقيق والخطة المجانية",
     "type": "مقال تحريري",
     "category": "confianca-reputacao",
@@ -321530,7 +321530,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-refund-ar",
     "locale": "ar",
     "translationKey": "proton-vpn-reembolso",
-    "title": "Proton VPN: كيف تلغي اشتراكك وتطلب استرداد المبلغ خلال 30 يومًا",
+    "title": "كيف تلغي Proton VPN وتطلب استرداد المبلغ؟",
     "seoTitle": "Proton VPN: كيف تلغي اشتراكك وتطلب استرداد المبلغ",
     "type": "دليل عملي",
     "category": "guias-praticos-utilidade",
@@ -321740,7 +321740,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-worth-it-ar",
     "locale": "ar",
     "translationKey": "proton-vpn-vale-a-pena",
-    "title": "هل Proton VPN تستحق الاشتراك؟ متى تكفيك الخطة المجانية ومتى تدفع مقابل Plus",
+    "title": "هل تستحق Proton VPN الاشتراك؟ متى تدفع مقابل Plus",
     "seoTitle": "هل Proton VPN تستحق الاشتراك؟ المجانية أم Plus",
     "type": "دليل شراء",
     "category": "guias-praticos-utilidade",
@@ -324079,7 +324079,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "shein-trustpilot-reviews-ar",
     "locale": "ar",
     "translationKey": "shein-reputation",
-    "title": "SHEIN على Trustpilot: التقييم والشكاوى وما يمدحه الناس",
+    "title": "SHEIN على Trustpilot: هل تثق بالتقييم؟",
     "seoTitle": "SHEIN على Trustpilot: التقييم والشكاوى",
     "type": "تحليل السمعة",
     "category": "confianca-reputacao",
@@ -324275,7 +324275,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "shein-size-guide-ar",
     "locale": "ar",
     "translationKey": "shein-tamanho",
-    "title": "دليل مقاسات SHEIN: أي مقاس تطلب وكيف تقرأ جدول مقاسات كل قطعة",
+    "title": "مقاسات SHEIN: أي مقاس تطلب؟",
     "seoTitle": "جدول مقاسات SHEIN بالسنتيمتر (XS إلى XXL): أي مقاس تطلب",
     "type": "دليل المقاسات",
     "category": "guias-praticos-utilidade",
@@ -324548,7 +324548,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "shein-trust-guide-ar",
     "locale": "ar",
     "translationKey": "shein-trust",
-    "title": "هل SHEIN موثوقة وآمنة؟ من يديرها، وما بلد منشئها، وما سياسة الإرجاع",
+    "title": "هل SHEIN موثوقة؟ وهل الدفع فيها آمن؟",
     "seoTitle": "هل SHEIN موثوقة وآمنة؟ الجهة المشغّلة والمنشأ والإرجاع",
     "type": "مقال تحريري",
     "category": "confianca-reputacao",
@@ -324738,7 +324738,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "shein-worth-it-ar",
     "locale": "ar",
     "translationKey": "shein-vale-a-pena",
-    "title": "هل تستحق SHEIN الشراء؟ متى يجدي الشراء ومتى تتجنبه",
+    "title": "هل تستحق SHEIN الشراء؟",
     "seoTitle": "هل تستحق SHEIN الشراء؟ التسليم والإرجاع والمقاس",
     "type": "دليل",
     "category": "guias-praticos-utilidade",
@@ -324894,7 +324894,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "shein-party-dress-guide-ar",
     "locale": "ar",
     "translationKey": "shein-vestido-festa",
-    "title": "فستان سهرة من SHEIN: كيف تختاره بحسب المناسبة والقماش وموعد التسليم",
+    "title": "فستان سهرة من SHEIN: ابدأ بموعد الحفلة",
     "seoTitle": "فستان سهرة من SHEIN: القماش والمقاس وموعد التسليم",
     "type": "دليل",
     "category": "guias-praticos-utilidade",
@@ -325744,7 +325744,7 @@ const reviewsChunk2: unknown[] = [
         ],
         "links": [
           {
-            "label": "هل SHEIN موثوقة وآمنة؟ من يديرها، وما بلد منشئها، وما سياسة الإرجاع",
+            "label": "هل SHEIN موثوقة؟ وهل الدفع فيها آمن؟",
             "href": "/ar/reviews/shein-trust-guide-ar"
           }
         ]
@@ -326248,7 +326248,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "بعد انتهاء العرض: كيف تحمي سعرك",
         "paragraphs": [
-          "انتهت الجمعة البيضاء في 1 ديسمبر 2026 الساعة 08:00 UTC، وفتحت Starlink عرضًا منفصلًا لنهاية العام: خصم 50% على الاشتراك لأول 6 أشهر للعملاء الجدد في مناطق مختارة من أستراليا والنمسا وبلجيكا والبرازيل وكندا وكولومبيا وكرواتيا وفرنسا وألمانيا واليونان وإيطاليا والمكسيك ونيوزيلندا والنرويج وبيرو وبولندا وإسبانيا والسويد وبريطانيا وأمريكا (عدا ألاسكا)، حتى 26 ديسمبر 2026 الساعة 23:59 بتوقيت المحيط الهادئ. ويسري على باقات 100 و200 وMax المنزلية، مع الإيجار أو مع جهاز من موزّع معتمد يُفعَّل خلال المدة، ثم يعود السعر العادي من الشهر السابع. ومن ينتقل إلى باقة غير منزلية أو يوقف الخدمة أو يلغيها يفقد السعر المخفض. ولا يشمل العرض عُمان ولا قطر، ولليابان وكوريا الجنوبية عرض محلي منفصل حتى 31 ديسمبر.",
+          "انتهت الجمعة البيضاء في 1 ديسمبر 2026 الساعة 08:00 UTC، وفتحت Starlink عرضًا منفصلًا لنهاية العام: خصم 50% على الاشتراك لأول 6 أشهر للعملاء الجدد في مناطق مختارة من أستراليا والنمسا وبلجيكا وكندا وكولومبيا وكرواتيا وفرنسا وألمانيا واليونان وإيطاليا والمكسيك ونيوزيلندا والنرويج وبيرو وبولندا وإسبانيا والسويد وبريطانيا وأمريكا (عدا ألاسكا)، حتى 26 ديسمبر 2026 الساعة 23:59 بتوقيت المحيط الهادئ. ويسري على باقات 100 و200 وMax المنزلية، مع الإيجار أو مع جهاز من موزّع معتمد يُفعَّل خلال المدة، ثم يعود السعر العادي من الشهر السابع. ومن ينتقل إلى باقة غير منزلية أو يوقف الخدمة أو يلغيها يفقد السعر المخفض. ولا يشمل العرض عُمان ولا قطر، ولليابان وكوريا الجنوبية عرض محلي منفصل حتى 31 ديسمبر.",
           "قبل الدفع احفظ لقطة شاشة لملخص الطلب تُظهر السعر وسطر الجهاز وإشعار الإحالة، وقارنها بفاتورتك الأولى. وإذا لم تتطابق، افتح طلب دعم من حسابك وأرفق اللقطة."
         ]
       },
@@ -326341,7 +326341,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-cancel-ar",
     "translationKey": "starlink-fidelidade",
     "locale": "ar",
-    "title": "هل لدى Starlink عقد التزام؟ في عُمان وقطر الجهاز مشترى بلا تعاقد، والاسترداد خلال 30 يومًا",
+    "title": "هل لدى Starlink عقد التزام؟ كيف تلغي الاشتراك",
     "seoTitle": "هل لدى Starlink عقد التزام؟ الإلغاء والاسترداد",
     "type": "دليل عملي",
     "category": "guias-praticos-utilidade",
@@ -326416,7 +326416,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "قطر وبقية القراء العرب",
         "paragraphs": [
           "في قطر، ظهرت باقة «المنازل Lite» بسعر 220 QAR شهريًا، مع جهاز Standard 4 X بسعر 1,500 QAR، ورسم شحن 80 QAR، فيكون الإجمالي 1,580 QAR. وظهرت هنا أيضًا عبارة «بدون تعاقد». الجهاز مشترى كما في عُمان، فلا يوجد إيجار يُعاد عند الإلغاء.",
-          "الأمر يختلف في بلدان أخرى. في الولايات المتحدة والمملكة المتحدة وأوروبا، رأينا الجهاز يُستأجر بسعر 0 مقدمًا و0 شهريًا ويُعاد عند الإلغاء. وفي البرازيل والمكسيك قد يأتي جهاز مدعوم مع مدة التزام 12 شهرًا ورسم إنهاء مبكر. لذلك الحكم دائمًا لملخص طلبك أنت."
+          "الأمر يختلف في بلدان أخرى. في الولايات المتحدة والمملكة المتحدة وأوروبا، رأينا الجهاز يُستأجر بسعر 0 مقدمًا و0 شهريًا ويُعاد عند الإلغاء. وفي المكسيك قد يأتي جهاز مدعوم مع مدة التزام 12 شهرًا ورسم إنهاء مبكر. لذلك الحكم دائمًا لملخص طلبك أنت."
         ]
       },
       {
@@ -326866,7 +326866,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-trustpilot-ar",
     "translationKey": "starlink-reputation",
     "locale": "ar",
-    "title": "Starlink على Trustpilot: تقييم 1.6 من 879 مراجعة وما يشتكي منه الناس",
+    "title": "Starlink على Trustpilot: لماذا التقييم منخفض جدًا؟",
     "seoTitle": "Starlink على Trustpilot: التقييم والشكاوى",
     "type": "تحليل السمعة",
     "category": "confianca-reputacao",
@@ -327153,7 +327153,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-trust-ar",
     "translationKey": "starlink-trust-guide",
     "locale": "ar",
-    "title": "هل Starlink موثوقة؟ كيف تجد الموقع الرسمي وتتحقق من البائع",
+    "title": "هل Starlink موثوقة؟ كيف تجد الموقع الرسمي",
     "seoTitle": "هل Starlink موثوقة؟ الموقع الرسمي والاحتيال",
     "type": "مقال تحريري",
     "category": "confianca-reputacao",
@@ -327354,7 +327354,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-worth-it-ar",
     "translationKey": "starlink-vale-a-pena",
     "locale": "ar",
-    "title": "هل تستحق Starlink الاشتراك؟ التكلفة، تقطّع الألياف المحلية والاستخدام كخط احتياطي",
+    "title": "هل تستحق Starlink الاشتراك؟ اشتركنا فيها لأيام تنقطع فيها الألياف",
     "seoTitle": "هل تستحق Starlink الاشتراك؟ السعر والخط الاحتياطي",
     "type": "دليل شراء",
     "category": "guias-praticos-utilidade",
@@ -327660,7 +327660,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "stylekorean-reliable-ar",
     "locale": "ar",
     "translationKey": "stylekorean-trust",
-    "title": "هل StyleKorean موثوق؟ الشركة حقيقية، والشكاوى تدور حول التوصيل والرسوم والاسترداد",
+    "title": "هل StyleKorean موثوق؟",
     "seoTitle": "هل StyleKorean موثوق؟ من يديره والتقييم والشكاوى",
     "type": "تحليل السمعة",
     "category": "confianca-reputacao",
@@ -329057,7 +329057,7 @@ const reviewsChunk2: unknown[] = [
   {
     "id": 1260,
     "slug": "yesstyle-kbeauty-guide-ar",
-    "title": "شرح K-Beauty: لماذا أصبحت ظاهرة عالمية وأين تتسوق منتجاتها",
+    "title": "ما هي K-Beauty ولماذا أصبحت اتجاهًا عالميًا؟",
     "seoTitle": "K-Beauty: لماذا هي عالمية وأين تشتريها",
     "type": "مقال تحريري",
     "reviewKind": "editorial",
@@ -329378,7 +329378,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "yesstyle-trustpilot-reviews-ar",
     "locale": "ar",
     "translationKey": "yesstyle-reputation",
-    "title": "YesStyle على Trustpilot: التقييم وأكثر الشكاوى وكيف يرد المتجر",
+    "title": "YesStyle على Trustpilot: مم تشكو مراجعات النجمة الواحدة؟",
     "seoTitle": "مراجعات YesStyle على Trustpilot: التقييم والشكاوى",
     "type": "تحليل السمعة",
     "category": "confianca-reputacao",
@@ -329709,7 +329709,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "ما هي YesStyle؟",
         "paragraphs": [
           "YesStyle متجر إلكتروني مقرّه هونغ كونغ، تأسس عام 2006، ويبيع منتجات K-beauty وJ-beauty والأزياء والإكسسوارات الآسيوية إلى أكثر من 150 دولة ومنطقة.",
-          "ما ينبغي التحقق منه قبل أول طلب موجود في [هل YesStyle موثوق وآمن؟ من أين المتجر وهل المنتجات أصلية وكيف الإرجاع](/ar/reviews/yesstyle-trust-guide-ar)، وأكثر العلامات والمنتجات الكورية طلبًا في [K-Beauty: لماذا أصبح ظاهرة عالمية وأين تتسوق](/ar/reviews/yesstyle-kbeauty-guide-ar)."
+          "ما ينبغي التحقق منه قبل أول طلب موجود في [هل YesStyle موثوق؟ وهل المنتجات أصلية؟](/ar/reviews/yesstyle-trust-guide-ar)، وأكثر العلامات والمنتجات الكورية طلبًا في [K-Beauty: لماذا أصبح ظاهرة عالمية وأين تتسوق](/ar/reviews/yesstyle-kbeauty-guide-ar)."
         ],
         "image": "/images/reviews/cupons/yesstyle-home-promocoes.webp",
         "imageAlt": "الصفحة الرئيسية لـ YesStyle فيها لافتة عرض K-beauty ومنتجات مميزة.",
@@ -329719,7 +329719,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "الضرائب والاستيراد: ما الذي قد يُحتسب",
         "paragraphs": [
-          "قد تخضع المشتريات الدولية للتفتيش الجمركي، وقد تترتب عليها ضرائب ورسوم استيراد ورسوم إدارية أو تكاليف أخرى مرتبطة بالإفراج عن الطلب. لذا، إلى جانب حساب المنتج والشحن، من المفيد أن تحسب احتمال تكلفة إضافية قبل الشراء. الشحن ومدة التوصيل والقواعد تتغير بحسب بلد الوجهة. وبالنسبة إلى الولايات المتحدة والمملكة المتحدة وكندا وأستراليا، راجع [هل تشحن YesStyle إلى الولايات المتحدة والمملكة المتحدة وكندا وأستراليا؟ مدد التوصيل وتكاليف الشحن والجمارك](/ar/reviews/yesstyle-shipping-by-country-ar).",
+          "قد تخضع المشتريات الدولية للتفتيش الجمركي، وقد تترتب عليها ضرائب ورسوم استيراد ورسوم إدارية أو تكاليف أخرى مرتبطة بالإفراج عن الطلب. لذا، إلى جانب حساب المنتج والشحن، من المفيد أن تحسب احتمال تكلفة إضافية قبل الشراء. الشحن ومدة التوصيل والقواعد تتغير بحسب بلد الوجهة. وبالنسبة إلى الولايات المتحدة والمملكة المتحدة وكندا وأستراليا، راجع [هل تشحن YesStyle إلى الولايات المتحدة والمملكة المتحدة وكندا وأستراليا؟ كم يستغرق التوصيل](/ar/reviews/yesstyle-shipping-by-country-ar).",
           "بموجب [سياسة YesStyle لاسترداد الضرائب الجمركية](https://www.yesstyle.com/en/refund-of-customs-taxes-and-fees/help/section.html/hsi.2212)، يجوز استرداد هذه التكاليف للطلبات التي تقل عن 1,000 دولار أمريكي (المبلغ قبل خصم الكوبون ودون الشحن). تدفع أولًا، وتحتفظ بالإيصال، وتتواصل مع خدمة العملاء خلال 30 يومًا من تاريخ إثبات الدفع. ويُصدَر الاسترداد المعتمد على شكل رصيد YesStyle Credit.",
           "لا تغطي السياسة رسوم البريد أو شركات الشحن، مثل التخزين والطرود التي لم تُستلم أو أُعيدت. كما تُستثنى ضريبة المبيعات، وفي التسليم إلى الولايات المتحدة والمملكة المتحدة وأستراليا ونيوزيلندا وكندا (ساسكاتشوان فقط) تُستثنى كذلك ضريبة القيمة المضافة وGST وPST؛ وقائمة الوجهات المستثناة موجودة في صفحة YesStyle."
         ],
@@ -329826,7 +329826,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "yesstyle-shipping-by-country-ar",
     "locale": "ar",
     "translationKey": "yesstyle-shipping-by-country",
-    "title": "هل تشحن YesStyle إلى الولايات المتحدة والمملكة المتحدة وكندا وأستراليا؟ مدد التوصيل وتكاليف الشحن والجمارك",
+    "title": "هل تشحن YesStyle إلى الولايات المتحدة والمملكة المتحدة وكندا وأستراليا؟ كم يستغرق التوصيل",
     "seoTitle": "شحن YesStyle إلى أمريكا وبريطانيا وكندا وأستراليا",
     "type": "دليل الشحن",
     "category": "guias-praticos-utilidade",
@@ -330050,7 +330050,7 @@ const reviewsChunk2: unknown[] = [
         ],
         "links": [
           {
-            "label": "هل YesStyle موثوق وآمن؟ من أين المتجر وهل المنتجات أصلية وكيف الإرجاع",
+            "label": "هل YesStyle موثوق؟ وهل المنتجات أصلية؟",
             "href": "/ar/reviews/yesstyle-trust-guide-ar"
           }
         ]
@@ -330385,7 +330385,7 @@ const reviewsChunk2: unknown[] = [
   {
     "id": 1266,
     "slug": "yesstyle-trust-guide-ar",
-    "title": "هل YesStyle موثوق وآمن؟ من أين المتجر وهل المنتجات أصلية وكيف الإرجاع",
+    "title": "هل YesStyle موثوق؟ وهل المنتجات أصلية؟",
     "seoTitle": "هل YesStyle موثوق؟ نعم: متجر من هونغ كونغ منذ 2006",
     "type": "مقال تحريري",
     "reviewKind": "editorial",
@@ -330547,7 +330547,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "yesstyle-vs-stylevana-ar",
     "locale": "ar",
     "translationKey": "yesstyle-vs-alternatives",
-    "title": "YesStyle أم Stylevana أم Olive Young أم StyleKorean أم Jolse: أيها يقبل الإرجاع وبأي مهلة؟",
+    "title": "YesStyle وStylevana و3 متاجر K-beauty أخرى: أيها يقبل الإرجاع؟",
     "seoTitle": "YesStyle مقابل Stylevana: الإرجاع والشحن المجاني",
     "type": "مقارنة متاجر",
     "category": "guias-praticos-utilidade",
@@ -330758,7 +330758,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "yesstyle-vs-olive-young-ar",
     "locale": "ar",
     "translationKey": "yesstyle-vs-olive-young",
-    "title": "YesStyle أم Olive Young Global: أيهما يشحن إلى بلدك وأيهما تختار؟",
+    "title": "YesStyle أم Olive Young: أيهما يشحن إلى بلدك؟",
     "seoTitle": "YesStyle أم Olive Young: أيهما يشحن إلى بلدك؟",
     "type": "مقارنة متاجر",
     "category": "guias-praticos-utilidade",
@@ -340389,7 +340389,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "buy-starlink-official-site-or-retailers",
     "translationKey": "starlink-onde-comprar",
     "locale": "en",
-    "title": "Should you buy Starlink on starlink.com or at Best Buy, Amazon, Home Depot or Currys?",
+    "title": "Should you buy Starlink on starlink.com or from a retailer?",
     "seoTitle": "Where to buy Starlink: starlink.com, Best Buy or Amazon?",
     "type": "Buying Guide",
     "category": "guias-praticos-utilidade",
@@ -340675,7 +340675,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "comprar-starlink-web-oficial-o-tiendas",
     "translationKey": "starlink-onde-comprar",
     "locale": "es",
-    "title": "¿Comprar Starlink en starlink.com o en El Corte Inglés, MediaMarkt, Mercado Libre y Home Depot?",
+    "title": "¿Comprar Starlink en la web oficial o en una tienda?",
     "seoTitle": "Comprar Starlink: web oficial o MediaMarkt, Mercado Libre",
     "type": "Guía de compra",
     "category": "guias-praticos-utilidade",
@@ -340961,7 +340961,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "acheter-starlink-site-officiel-ou-revendeurs",
     "translationKey": "starlink-onde-comprar",
     "locale": "fr",
-    "title": "Acheter Starlink sur le site officiel ou chez FNAC Darty, Boulanger, E.Leclerc et Amazon ?",
+    "title": "Acheter Starlink sur le site officiel ou en magasin ?",
     "seoTitle": "Starlink : site officiel ou FNAC, Boulanger et E.Leclerc",
     "type": "Guide d'achat",
     "category": "guias-praticos-utilidade",
@@ -341247,7 +341247,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-offizielle-seite-oder-haendler",
     "translationKey": "starlink-onde-comprar",
     "locale": "de",
-    "title": "Starlink auf starlink.com oder bei MediaMarkt Saturn, OTTO, Cyberport und Amazon kaufen?",
+    "title": "Starlink auf starlink.com oder im Handel kaufen?",
     "seoTitle": "Starlink: offizielle Seite oder MediaMarkt, OTTO & Amazon",
     "type": "Kaufratgeber",
     "category": "guias-praticos-utilidade",
@@ -341533,7 +341533,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "comprare-starlink-sito-ufficiale-o-negozi",
     "translationKey": "starlink-onde-comprar",
     "locale": "it",
-    "title": "Comprare Starlink sul sito ufficiale o da Media World, Unieuro, Euronics e Amazon?",
+    "title": "Starlink: meglio comprarlo su starlink.com o in negozio?",
     "seoTitle": "Starlink: sito ufficiale o Media World, Unieuro e Amazon",
     "type": "Guida all'acquisto",
     "category": "guias-praticos-utilidade",
@@ -341819,7 +341819,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-buy-official-or-retail-ja",
     "translationKey": "starlink-onde-comprar",
     "locale": "ja",
-    "title": "Starlinkは公式サイトと量販店（コストコ・ビックカメラ・ヤマダデンキ）・Amazon.co.jpや楽天市場のどこで買うべき？",
+    "title": "Starlinkは公式サイトと量販店のどちらで買う？",
     "seoTitle": "Starlinkはどこで買う？公式サイトか量販店・通販か",
     "type": "購入ガイド",
     "category": "guias-praticos-utilidade",
@@ -342102,7 +342102,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-buy-official-or-retail-ko",
     "translationKey": "starlink-onde-comprar",
     "locale": "ko",
-    "title": "스타링크는 공식 사이트와 이마트·쿠팡·네이버 중 어디서 사야 할까?",
+    "title": "스타링크는 공식 사이트와 이마트·오픈마켓 중 어디서 사야 할까?",
     "seoTitle": "스타링크 어디서 살까? 공식 사이트 vs 이마트·쿠팡·네이버",
     "type": "구매 가이드",
     "category": "guias-praticos-utilidade",
@@ -342385,7 +342385,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-buy-official-or-retail-zh-hant",
     "translationKey": "starlink-onde-comprar",
     "locale": "zh-hant",
-    "title": "Starlink 該在官網買，還是找經銷商、蝦皮、Lazada 買？",
+    "title": "Starlink 該在官網買，還是找經銷商買？",
     "seoTitle": "Starlink 官網下單 vs 授權經銷商與蝦皮 Lazada 比較",
     "type": "購買指南",
     "category": "guias-praticos-utilidade",
@@ -342668,7 +342668,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-buy-official-or-retail-zh-hans",
     "translationKey": "starlink-onde-comprar",
     "locale": "zh-hans",
-    "title": "Starlink 在哪买：官网还是马来西亚授权经销商、虾皮和 Lazada？",
+    "title": "Starlink 该在官网买，还是找经销商买？",
     "seoTitle": "Starlink 在哪买：官网还是授权经销商、虾皮、Lazada？",
     "type": "购买指南",
     "category": "guias-praticos-utilidade",
@@ -342951,7 +342951,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-buy-official-or-retail-ar",
     "translationKey": "starlink-onde-comprar",
     "locale": "ar",
-    "title": "شراء Starlink من الموقع الرسمي أم من نون وأمازون والمتاجر في عُمان وقطر والخليج؟",
+    "title": "هل تشتري Starlink من الموقع الرسمي أم من متجر؟",
     "seoTitle": "شراء Starlink: الموقع الرسمي أم نون وأمازون؟",
     "type": "دليل شراء",
     "category": "guias-praticos-utilidade",
@@ -343675,7 +343675,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Official technical specs: Mini vs Standard 4 X (V4) + Router 3",
         "paragraphs": [
           "The store states: the biggest hardware difference is whether the primary router lives inside the outdoor dish or sits separately inside your home, alongside power draw and dish footprint.",
-          "Starlink Mini puts an integrated Wi-Fi 5 router inside the compact dish and runs on just 25 to 40 W on average. Starlink Standard (Standard 4 X, which Starlink also calls V4) connects its larger dish to an indoor Router 3 via a 15 m cable, bringing tri-band Wi-Fi 6 coverage and higher wattage. Where orders also include or offer the compact Router Mini (83.6 × 138 × 27 mm, 112 g, indoor only), that unit adds dual-band Wi-Fi 6 (802.11ax 2×2 MU-MIMO) for up to 204 m², up to 235 devices, and two 1 Gbps Ethernet RJ-45 ports. On our own residential order in Brazil—where checkout displays Mini X—the physical dish label identifies model UTA-231 (Anatel 01537-25-13890), the same model code listed in [Starlink's public UTA-231 regulatory declaration](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf). Starlink's help center defines the [Mini X kit](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941) as a Starlink Mini with a Router Mini, and the Mini X specifications sheet describes the dish as the Mini, with the same 1.10 kg and 25 to 40 W average draw. On the order screen we checked in Brazil, the Router Mini appeared as an optional item, so check yours to see what comes in the box."
+          "Starlink Mini puts an integrated Wi-Fi 5 router inside the compact dish and runs on just 25 to 40 W on average. Starlink Standard (Standard 4 X, which Starlink also calls V4) connects its larger dish to an indoor Router 3 via a 15 m cable, bringing tri-band Wi-Fi 6 coverage and higher wattage. Where orders also include or offer the compact Router Mini (83.6 × 138 × 27 mm, 112 g, indoor only), that unit adds dual-band Wi-Fi 6 (802.11ax 2×2 MU-MIMO) for up to 204 m², up to 235 devices, and two 1 Gbps Ethernet RJ-45 ports. On our own residential order—where checkout displays Mini X—the physical dish label identifies model UTA-231 (Anatel 01537-25-13890), the same model code listed in [Starlink's public UTA-231 regulatory declaration](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf). Starlink's help center defines the [Mini X kit](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941) as a Starlink Mini with a Router Mini, and the Mini X specifications sheet describes the dish as the Mini, with the same 1.10 kg and 25 to 40 W average draw. On the order screen we checked, the Router Mini appeared as an optional item, so check yours to see what comes in the box."
         ],
         "comparisonTable": {
           "caption": "Official public hardware specifications published by Starlink for Mini, Router Mini and Standard 4 X (V4) with Router 3.",
@@ -343872,7 +343872,7 @@ const reviewsChunk2: unknown[] = [
           "Which kit uses less power on a UPS or backup battery? Starlink Mini averages 25 to 40 W (and supports 100 W 20 V/5 A USB-C PD with the official cable), whereas Standard averages 75 to 100 W. With lower draw, the Mini consumes less power and tends to last longer on the same battery.",
           "Can I connect an Ethernet cable and use Bypass mode on both? Yes. Mini has 1 locking Ethernet LAN port (Ethernet cable sold separately; a regular RJ45 cable voids IP67) and Router 3 has 2 locking LAN ports. Both support Bypass mode to pass the connection over Ethernet to your own router or mesh (exiting Bypass on Mini requires a factory reset) and official Starlink mesh (compatible with Router Mini, Router 3, and Gen 2 routers up to 3 nodes; incompatible with third-party mesh).",
           "Does the referral credit work on both Starlink Mini and Standard? Yes. Ordering either kit directly on starlink.com via the referral link applies the US$ 100 (US) or £40 (UK) bill credit after two paid monthly cycles.",
-          "What is the difference between Starlink Mini and Starlink Mini X? According to Starlink's help center, Mini X is the name of the kit: a Starlink Mini with a Router Mini. The dish is the same Mini, and the Mini X specifications sheet repeats its data. Starlink's official specifications page lists the compact dish as Starlink Mini, while residential order screens in markets such as Brazil, Portugal, and Malaysia display the name Mini X (and US 100 Mbps rental checkouts list Starlink V5). On the residential unit delivered in our Brazilian order—shown as Mini X at checkout—the physical label identifies model UTA-231 (Anatel 01537-25-13890), matching the UTA-231 model code in Starlink's public regulatory filings. On the order screen we checked in Brazil, the Router Mini appeared as an optional item, so check yours to see what comes in the box."
+          "What is the difference between Starlink Mini and Starlink Mini X? According to Starlink's help center, Mini X is the name of the kit: a Starlink Mini with a Router Mini. The dish is the same Mini, and the Mini X specifications sheet repeats its data. Starlink's official specifications page lists the compact dish as Starlink Mini, while residential order screens in markets such as Portugal and Malaysia display the name Mini X (and US 100 Mbps rental checkouts list Starlink V5). On the residential unit delivered in our order—shown as Mini X at checkout—the physical label identifies model UTA-231 (Anatel 01537-25-13890), matching the UTA-231 model code in Starlink's public regulatory filings. On the order screen we checked, the Router Mini appeared as an optional item, so check yours to see what comes in the box."
         ]
       }
     ],
@@ -343919,7 +343919,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-mini-o-estandar-cual-elegir",
     "translationKey": "starlink-mini-ou-padrao",
     "locale": "es",
-    "title": "Starlink Mini (Mini X) o Estándar (Standard 4): ¿cuál elegir?",
+    "title": "Starlink Mini o Estándar: ¿cuál elegir?",
     "seoTitle": "Starlink Mini o Estándar: diferencias y cuál elegir",
     "type": "Guía comparativa",
     "category": "guias-praticos-utilidade",
@@ -344018,7 +344018,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Diferencias técnicas oficiales: Mini vs Standard 4 X + Router 3",
         "paragraphs": [
           "La tienda informa: la diferencia de arquitectura está en integrar el router Wi-Fi dentro de la antena compacta o separarlo en el interior de la vivienda, además del consumo eléctrico.",
-          "Starlink Mini integra Wi-Fi 5 en el plato exterior y consume una media de 25 a 40 W. El kit Estándar (Standard 4 X, que Starlink también llama V4) conecta la antena exterior por un cable de 15 m al Router 3 interior con Wi-Fi 6 tribanda. Donde esté disponible como accesorio o en malla, el Router Mini opcional (83,6 × 138 × 27 mm, 112 g, uso interior) aporta Wi-Fi 6 Dual Band 2×2 MU-MIMO hasta 204 m², 235 dispositivos y 2 puertos Ethernet RJ-45 de 1 Gbps. En el pedido residencial que recibimos en Brasil (donde la pantalla mostraba Mini X), la etiqueta física de la antena identifica el modelo UTA-231 (Anatel 01537-25-13890), el mismo código que figura en la [documentación regulatoria pública del modelo UTA-231](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf). El centro de ayuda de Starlink define el [kit Mini X](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941) como una Starlink Mini con un Router Mini, y la [ficha de especificaciones del Mini X](https://starlink.com/public-files/specification_sheet_mini_x_es-ES.pdf) describe la antena como Mini, con los mismos 1,10 kg y consumo de 25 a 40 W. En la pantalla de pedido que consultamos en Brasil, el Router Mini aparecía como artículo opcional; confirma en la tuya qué viene en la caja."
+          "Starlink Mini integra Wi-Fi 5 en el plato exterior y consume una media de 25 a 40 W. El kit Estándar (Standard 4 X, que Starlink también llama V4) conecta la antena exterior por un cable de 15 m al Router 3 interior con Wi-Fi 6 tribanda. Donde esté disponible como accesorio o en malla, el Router Mini opcional (83,6 × 138 × 27 mm, 112 g, uso interior) aporta Wi-Fi 6 Dual Band 2×2 MU-MIMO hasta 204 m², 235 dispositivos y 2 puertos Ethernet RJ-45 de 1 Gbps. En el pedido residencial que recibimos (donde la pantalla mostraba Mini X), la etiqueta física de la antena identifica el modelo UTA-231 (Anatel 01537-25-13890), el mismo código que figura en la [documentación regulatoria pública del modelo UTA-231](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf). El centro de ayuda de Starlink define el [kit Mini X](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941) como una Starlink Mini con un Router Mini, y la [ficha de especificaciones del Mini X](https://starlink.com/public-files/specification_sheet_mini_x_es-ES.pdf) describe la antena como Mini, con los mismos 1,10 kg y consumo de 25 a 40 W. En la pantalla de pedido que consultamos, el Router Mini aparecía como artículo opcional; confirma en la tuya qué viene en la caja."
         ],
         "comparisonTable": {
           "caption": "Especificaciones públicas de hardware publicadas por Starlink para Mini, Router Mini y Standard 4 X con Router 3.",
@@ -344215,7 +344215,7 @@ const reviewsChunk2: unknown[] = [
           "¿Cuál consume menos electricidad en un SAI o no-break? La Starlink Mini consume una media de 25 a 40 W (y acepta USB-C PD mínimo de 100 W 20 V/5 A con cable oficial), frente a 75 a 100 W del kit Standard, por lo que consume menos y tiende a durar más con la misma batería.",
           "¿Puedo conectar cable Ethernet y activar Modo Bypass en ambas? Sí. La Mini tiene 1 puerto Ethernet LAN con bloqueo (cable Ethernet vendido aparte; un RJ45 común anula el IP67) y el Router 3 del kit Standard trae 2 puertos. Ambas admiten Modo Bypass para conectar un router o sistema propio por cable (salir en la Mini exige restablecimiento de fábrica) y mesh oficial Starlink (compatible con Router Mini, Router 3 y router de 2.ª generación, hasta 3 nodos; incompatible con mesh de terceros).",
           "¿El enlace de referido funciona tanto con Mini como con Estándar? Sí. Todo pedido residencial nuevo realizado en starlink.com desde el enlace recibe el crédito de factura tras dos ciclos pagados (45 € en España; confirma en pantalla el importe en México).",
-          "¿Cuál es la diferencia entre Starlink Mini y Starlink Mini X? Según el centro de ayuda de Starlink, Mini X es el nombre del kit: una Starlink Mini con un Router Mini. La antena es la misma Mini, y la ficha de especificaciones del Mini X repite sus datos. En la página oficial de especificaciones el equipo figura como Starlink Mini, mientras que la pantalla de pedido en mercados como España, Portugal, Brasil o Malasia muestra el nombre Mini X (y en Estados Unidos el alquiler de 100 Mbps lista Starlink V5). En la unidad residencial que recibimos en Brasil bajo el nombre Mini X, la etiqueta física indica el modelo UTA-231 (Anatel 01537-25-13890), el mismo código UTA-231 de la documentación regulatoria pública de Starlink. En la pantalla de pedido que consultamos en Brasil, el Router Mini aparecía como artículo opcional, así que confirma en la tuya qué viene en la caja."
+          "¿Cuál es la diferencia entre Starlink Mini y Starlink Mini X? Según el centro de ayuda de Starlink, Mini X es el nombre del kit: una Starlink Mini con un Router Mini. La antena es la misma Mini, y la ficha de especificaciones del Mini X repite sus datos. En la página oficial de especificaciones el equipo figura como Starlink Mini, mientras que la pantalla de pedido en mercados como España, Portugal o Malasia muestra el nombre Mini X (y en Estados Unidos el alquiler de 100 Mbps lista Starlink V5). En la unidad residencial que recibimos bajo el nombre Mini X, la etiqueta física indica el modelo UTA-231 (Anatel 01537-25-13890), el mismo código UTA-231 de la documentación regulatoria pública de Starlink. En la pantalla de pedido que consultamos, el Router Mini aparecía como artículo opcional, así que confirma en la tuya qué viene en la caja."
         ]
       }
     ],
@@ -344355,7 +344355,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Différences techniques officielles : Mini vs Standard 4 X + Router 3",
         "paragraphs": [
           "La boutique indique : l'écart principal tient à l'emplacement du routeur Wi-Fi (intégré dans l'antenne sur la Mini, séparé à l'intérieur sur la Standard), au gabarit et à la puissance électrique requise.",
-          "Starlink Mini réunit antenne et routeur Wi-Fi 5 dans un boîtier de 1,10 kg pour 25 à 40 W en moyenne. Starlink Standard (V4) déporte un Router 3 tri-bande Wi-Fi 6 à l'intérieur via un câble de 15 m, pour 75 à 100 W. En complément optionnel, le Router Mini (83,6 × 138 × 27 mm, 112 g, usage intérieur uniquement) offre du Wi-Fi 6 Dual Band 2×2 MU-MIMO jusqu'à 204 m², 235 appareils et 2 ports Ethernet RJ-45 1 Gbit/s. Sur notre commande résidentielle reçue au Brésil (affichée sous le nom Mini X au paiement), l'étiquette physique de l'antenne indique le modèle UTA-231 (Anatel 01537-25-13890), le même code que dans la [documentation réglementaire publique du modèle UTA-231](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf). Le centre d'aide Starlink définit le [kit Mini X](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941) comme une Starlink Mini avec un Router Mini, et la [fiche de spécifications du Mini X](https://starlink.com/public-files/specification_sheet_mini_x_fr-FR.pdf) décrit l'antenne comme une Mini, avec les mêmes 1,10 kg et 25 à 40 W de consommation. Sur l'écran de commande consulté au Brésil, le Router Mini apparaissait comme article facultatif ; vérifiez sur le vôtre ce que contient le carton."
+          "Starlink Mini réunit antenne et routeur Wi-Fi 5 dans un boîtier de 1,10 kg pour 25 à 40 W en moyenne. Starlink Standard (V4) déporte un Router 3 tri-bande Wi-Fi 6 à l'intérieur via un câble de 15 m, pour 75 à 100 W. En complément optionnel, le Router Mini (83,6 × 138 × 27 mm, 112 g, usage intérieur uniquement) offre du Wi-Fi 6 Dual Band 2×2 MU-MIMO jusqu'à 204 m², 235 appareils et 2 ports Ethernet RJ-45 1 Gbit/s. Sur notre commande résidentielle reçue (affichée sous le nom Mini X au paiement), l'étiquette physique de l'antenne indique le modèle UTA-231 (Anatel 01537-25-13890), le même code que dans la [documentation réglementaire publique du modèle UTA-231](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf). Le centre d'aide Starlink définit le [kit Mini X](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941) comme une Starlink Mini avec un Router Mini, et la [fiche de spécifications du Mini X](https://starlink.com/public-files/specification_sheet_mini_x_fr-FR.pdf) décrit l'antenne comme une Mini, avec les mêmes 1,10 kg et 25 à 40 W de consommation. Sur l'écran de commande consulté, le Router Mini apparaissait comme article facultatif ; vérifiez sur le vôtre ce que contient le carton."
         ],
         "comparisonTable": {
           "caption": "Caractéristiques matérielles officielles publiées par Starlink pour Mini, Router Mini et Standard 4 X avec Router 3.",
@@ -344552,7 +344552,7 @@ const reviewsChunk2: unknown[] = [
           "Quel kit consomme le moins sur un onduleur lors d'une coupure ? Starlink Mini consomme en moyenne 25 à 40 W (et accepte l'USB-C PD 100 W 20 V/5 A avec câble officiel), contre 75 à 100 W pour la Standard, si bien qu'elle consomme moins et tend à durer plus longtemps sur la même batterie.",
           "Peut-on brancher un câble Ethernet et activer le mode Bypass sur les deux ? Oui. La Mini intègre 1 port Ethernet LAN verrouillable (câble Ethernet vendu séparément ; un RJ45 standard fait perdre l'IP67) et le Router 3 offre 2 ports. Les deux acceptent le mode Bypass pour relier votre propre routeur ou système par câble (sortir du Bypass sur la Mini exige une réinitialisation d'usine) ainsi que le mesh officiel Starlink (compatible avec Router Mini, Router 3 et routeur 2ᵉ génération jusqu'à 3 nœuds ; incompatible avec le mesh tiers).",
           "Le lien de parrainage de 45 € fonctionne-t-il sur Mini et Standard ? Oui. Toute nouvelle souscription résidentielle passée directement sur starlink.com via le lien officiel reçoit 45 € en crédit sur facture après deux cycles payés, quel que soit le kit associé au forfait.",
-          "Quelle est la différence entre Starlink Mini et Starlink Mini X ? D'après le centre d'aide de Starlink, Mini X est le nom du kit : une Starlink Mini avec un Router Mini. L'antenne est la même Mini, et la fiche de spécifications du Mini X reprend ses données. La page officielle des caractéristiques nomme l'antenne compacte Starlink Mini, tandis que l'écran de commande affiche Mini X sur plusieurs marchés comme la France, le Portugal, le Brésil ou la Malaisie (et Starlink V5 en location 100 Mbit/s aux États-Unis). Sur l'unité résidentielle reçue lors de notre commande au Brésil sous le nom Mini X, l'étiquette du matériel porte le modèle UTA-231 (Anatel 01537-25-13890), identique au code UTA-231 de la documentation réglementaire publique de Starlink. Sur l'écran de commande consulté au Brésil, le Router Mini apparaissait comme article facultatif ; vérifiez sur le vôtre ce que contient le carton."
+          "Quelle est la différence entre Starlink Mini et Starlink Mini X ? D'après le centre d'aide de Starlink, Mini X est le nom du kit : une Starlink Mini avec un Router Mini. L'antenne est la même Mini, et la fiche de spécifications du Mini X reprend ses données. La page officielle des caractéristiques nomme l'antenne compacte Starlink Mini, tandis que l'écran de commande affiche Mini X sur plusieurs marchés comme la France, le Portugal ou la Malaisie (et Starlink V5 en location 100 Mbit/s aux États-Unis). Sur l'unité résidentielle reçue lors de notre commande sous le nom Mini X, l'étiquette du matériel porte le modèle UTA-231 (Anatel 01537-25-13890), identique au code UTA-231 de la documentation réglementaire publique de Starlink. Sur l'écran de commande consulté, le Router Mini apparaissait comme article facultatif ; vérifiez sur le vôtre ce que contient le carton."
         ]
       }
     ],
@@ -344692,7 +344692,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Offizielle technische Unterschiede: Mini vs. Standard 4 X (V4) + Router 3",
         "paragraphs": [
           "Laut Herstellerseite liegt der architektonische Unterschied darin, ob der Router direkt in der Außenantenne sitzt oder über ein 15-m-Kabel getrennt im Haus steht.",
-          "Die Starlink Mini integriert Wi-Fi 5 direkt in die kompakte Schüssel und begnügt sich mit durchschnittlich 25 bis 40 W. Starlink Standard (Standard 4 X, von Starlink auch V4 genannt) schickt das Signal per 15-m-Kabel an den separaten Router 3 mit Tri-Band-Wi-Fi 6 im Wohnraum und benötigt 75 bis 100 W. Als separates Zubehör erweitert zudem der Router Mini (83,6 × 138 × 27 mm, 112 g, nur Innenbereich) Netze um Dual-Band-Wi-Fi 6 (2×2 MU-MIMO) bis 204 m², 235 Geräte und zwei 1-Gbit/s-RJ45-Ports. Bei unserer eigenen Privatkunden-Bestellung in Brasilien (im Checkout als Mini X bezeichnet) weist das Typenschild der gelieferten Antenne das Modell UTA-231 aus (Anatel 01537-25-13890) — derselbe Modellcode wie in [Starlinks öffentlicher Konformitätsdokumentation zu UTA-231](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf). Die Starlink-Hilfe definiert das [Mini X Kit](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941) als Starlink Mini mit einem Router Mini, und das [Datenblatt zum Mini X](https://starlink.com/public-files/specification_sheet_mini_x_de-DE.pdf) beschreibt die Antenne als Mini, mit denselben 1,10 kg und 25 bis 40 W Verbrauch. Auf dem Bestellbildschirm, den wir in Brasilien gesehen haben, erschien der Router Mini als optionaler Artikel; prüfen Sie in Ihrer Bestellansicht, was im Karton liegt."
+          "Die Starlink Mini integriert Wi-Fi 5 direkt in die kompakte Schüssel und begnügt sich mit durchschnittlich 25 bis 40 W. Starlink Standard (Standard 4 X, von Starlink auch V4 genannt) schickt das Signal per 15-m-Kabel an den separaten Router 3 mit Tri-Band-Wi-Fi 6 im Wohnraum und benötigt 75 bis 100 W. Als separates Zubehör erweitert zudem der Router Mini (83,6 × 138 × 27 mm, 112 g, nur Innenbereich) Netze um Dual-Band-Wi-Fi 6 (2×2 MU-MIMO) bis 204 m², 235 Geräte und zwei 1-Gbit/s-RJ45-Ports. Bei unserer eigenen Privatkunden-Bestellung (im Checkout als Mini X bezeichnet) weist das Typenschild der gelieferten Antenne das Modell UTA-231 aus (Anatel 01537-25-13890) — derselbe Modellcode wie in [Starlinks öffentlicher Konformitätsdokumentation zu UTA-231](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf). Die Starlink-Hilfe definiert das [Mini X Kit](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941) als Starlink Mini mit einem Router Mini, und das [Datenblatt zum Mini X](https://starlink.com/public-files/specification_sheet_mini_x_de-DE.pdf) beschreibt die Antenne als Mini, mit denselben 1,10 kg und 25 bis 40 W Verbrauch. Auf dem Bestellbildschirm, den wir gesehen haben, erschien der Router Mini als optionaler Artikel; prüfen Sie in Ihrer Bestellansicht, was im Karton liegt."
         ],
         "comparisonTable": {
           "caption": "Offizielle Hardware-Spezifikationen von Starlink für Mini, Router Mini und Standard 4 X (V4) mit Router 3.",
@@ -344889,7 +344889,7 @@ const reviewsChunk2: unknown[] = [
           "Welches Kit braucht weniger Strom an einer USV bei Stromausfall? Starlink Mini benötigt im Schnitt 25 bis 40 W (und läuft per offiziellem Kabel auch an 100 W USB-C PD 20 V/5 A), während Standard 75 bis 100 W zieht. Dadurch verbraucht die Mini weniger Strom und hält am gleichen Akku tendenziell länger durch.",
           "Kann man bei beiden ein LAN-Kabel anschließen und den Bypass-Modus nutzen? Ja. Die Mini hat 1 verriegelbaren Ethernet-LAN-Port (Ethernet-Kabel separat erhältlich; ein normales RJ45-Kabel hebt IP67 auf) und der Router 3 hat 2 Ports. Beide unterstützen den Bypass-Modus zur Kabelweitergabe an einen eigenen Router (bei der Mini ist zum Beenden ein Werksreset nötig) sowie offizielles Starlink-Mesh (kompatibel mit Router Mini, Router 3 und Router der 2. Generation bis zu 3 Knoten; kein Drittanbieter-Mesh).",
           "Gilt der 45-€-Empfehlungslink für Mini und Standard? Ja. Sowohl Bestellungen mit Mini X (100 Mbit/s) als auch mit Standard 4 (200 Mbit/s und Max) direkt auf starlink.com über den Empfehlungslink erhalten nach zwei bezahlten Zyklen 45 € Gutschrift auf der Rechnung.",
-          "Was ist der Unterschied zwischen Starlink Mini und Starlink Mini X? Laut Starlink-Hilfe ist Mini X der Name des Kits: eine Starlink Mini mit einem Router Mini. Die Antenne ist dieselbe Mini, und das [Datenblatt zum Mini X](https://starlink.com/public-files/specification_sheet_mini_x_de-DE.pdf) wiederholt ihre Daten. Auf Starlinks offizieller Spezifikationsseite heißt die kompakte Antenne Starlink Mini, während der Bestellbildschirm in Märkten wie Deutschland, Portugal, Brasilien oder Malaysia Mini X anzeigt (und in den USA beim 100-Mbit/s-Miettarif Starlink V5). Auf dem Gerät aus unserer brasilianischen Bestellung mit der Anzeige Mini X nennt das Typenschild das Modell UTA-231 (Anatel 01537-25-13890), denselben Modellcode wie in Starlinks öffentlichen Konformitätsdokumenten. Auf dem Bestellbildschirm, den wir in Brasilien gesehen haben, erschien der Router Mini als optionaler Artikel; prüfen Sie in Ihrer Bestellansicht, was im Karton liegt."
+          "Was ist der Unterschied zwischen Starlink Mini und Starlink Mini X? Laut Starlink-Hilfe ist Mini X der Name des Kits: eine Starlink Mini mit einem Router Mini. Die Antenne ist dieselbe Mini, und das [Datenblatt zum Mini X](https://starlink.com/public-files/specification_sheet_mini_x_de-DE.pdf) wiederholt ihre Daten. Auf Starlinks offizieller Spezifikationsseite heißt die kompakte Antenne Starlink Mini, während der Bestellbildschirm in Märkten wie Deutschland, Portugal oder Malaysia Mini X anzeigt (und in den USA beim 100-Mbit/s-Miettarif Starlink V5). Auf dem Gerät aus unserer Bestellung mit der Anzeige Mini X nennt das Typenschild das Modell UTA-231 (Anatel 01537-25-13890), denselben Modellcode wie in Starlinks öffentlichen Konformitätsdokumenten. Auf dem Bestellbildschirm, den wir gesehen haben, erschien der Router Mini als optionaler Artikel; prüfen Sie in Ihrer Bestellansicht, was im Karton liegt."
         ]
       }
     ],
@@ -345029,7 +345029,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Differenze tecniche ufficiali: Mini vs Standard 4 X + Router 3",
         "paragraphs": [
           "Il sito ufficiale segnala che il vero divario sta tra integrare il router Wi-Fi dentro l'antenna esterna o portarlo all'interno dell'abitazione, oltre ai consumi elettrici.",
-          "Starlink Mini integra il Wi-Fi 5 direttamente nel piatto compatto da 1,10 kg e richiede in media da 25 a 40 W. Starlink Standard (Standard 4 X) collega invece l'antenna al Router 3 interno tramite un cavo da 15 m, portando il Wi-Fi 6 tri-band dentro casa con un consumo da 75 a 100 W. Come accessorio opzionale da interno esiste anche il Router Mini (83,6 × 138 × 27 mm, 112 g), dotato di Wi-Fi 6 Dual Band 2×2 MU-MIMO fino a 204 m², 235 dispositivi e 2 porte Ethernet RJ-45 da 1 Gbps. Nel nostro ordine residenziale ricevuto in Brasile (mostrato come Mini X al checkout), l'etichetta fisica dell'antenna riporta il modello UTA-231 (Anatel 01537-25-13890), lo stesso codice presente nella [documentazione normativa pubblica del modello UTA-231](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf). Il centro assistenza di Starlink definisce il [kit Mini X](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941) come una Starlink Mini con un Router Mini, e la [scheda delle specifiche del Mini X](https://starlink.com/public-files/specification_sheet_mini_x_it-IT.pdf) descrive l'antenna come Mini, con gli stessi 1,10 kg e consumi da 25 a 40 W. Nella schermata d'ordine che abbiamo consultato in Brasile, il Router Mini compariva come articolo opzionale; controlla cosa c'è nella tua scatola."
+          "Starlink Mini integra il Wi-Fi 5 direttamente nel piatto compatto da 1,10 kg e richiede in media da 25 a 40 W. Starlink Standard (Standard 4 X) collega invece l'antenna al Router 3 interno tramite un cavo da 15 m, portando il Wi-Fi 6 tri-band dentro casa con un consumo da 75 a 100 W. Come accessorio opzionale da interno esiste anche il Router Mini (83,6 × 138 × 27 mm, 112 g), dotato di Wi-Fi 6 Dual Band 2×2 MU-MIMO fino a 204 m², 235 dispositivi e 2 porte Ethernet RJ-45 da 1 Gbps. Nel nostro ordine residenziale ricevuto (mostrato come Mini X al checkout), l'etichetta fisica dell'antenna riporta il modello UTA-231 (Anatel 01537-25-13890), lo stesso codice presente nella [documentazione normativa pubblica del modello UTA-231](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf). Il centro assistenza di Starlink definisce il [kit Mini X](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941) come una Starlink Mini con un Router Mini, e la [scheda delle specifiche del Mini X](https://starlink.com/public-files/specification_sheet_mini_x_it-IT.pdf) descrive l'antenna come Mini, con gli stessi 1,10 kg e consumi da 25 a 40 W. Nella schermata d'ordine che abbiamo consultato, il Router Mini compariva come articolo opzionale; controlla cosa c'è nella tua scatola."
         ],
         "comparisonTable": {
           "caption": "Specifiche pubbliche ufficiali pubblicate da Starlink per Mini, Router Mini e Standard 4 X (V4) con Router 3.",
@@ -345226,7 +345226,7 @@ const reviewsChunk2: unknown[] = [
           "Quale kit consuma meno su un gruppo di continuità in caso di blackout? Starlink Mini assorbe in media 25–40 W (e supporta USB-C PD da almeno 100 W 20 V/5 A con cavo ufficiale), contro 75–100 W dello Standard, consumando quindi meno e tendendo a durare di più a parità di batteria.",
           "Posso collegare il cavo Ethernet e attivare la modalità Bypass su entrambi? Sì. La Mini ha 1 porta Ethernet LAN con blocco (cavo Ethernet venduto a parte; un normale RJ45 rimuove la tenuta IP67) e il Router 3 dello Standard ne ha 2. Entrambe supportano il Bypass per collegare via cavo un router o sistema proprio (sulla Mini per uscire dal Bypass serve il reset di fabbrica) e il mesh ufficiale Starlink (compatibile con Router Mini, Router 3 e router di 2ª generazione fino a 3 nodi; incompatibile con mesh di terzi).",
           "Il credito invito da 45 € vale sia sulla Mini sia sullo Standard? Sì. Qualsiasi nuovo abbonamento residenziale ordinato direttamente su starlink.com dal link ufficiale riceve i 45 € in fattura dopo due cicli mensili pagati, indipendentemente dal kit del piano.",
-          "Qual è la differenza tra Starlink Mini e Starlink Mini X? Secondo il centro assistenza di Starlink, Mini X è il nome del kit: una Starlink Mini con un Router Mini. L'antenna è la stessa Mini, e la scheda delle specifiche del Mini X ne ripete i dati. Nella pagina ufficiale delle specifiche il kit compatto è chiamato Starlink Mini, mentre la schermata d'ordine in mercati come Italia, Portogallo, Brasile e Malesia mostra la dicitura Mini X (e negli Stati Uniti il noleggio da 100 Mbps indica Starlink V5). Sull'unità ricevuta nel nostro ordine in Brasile con dicitura Mini X, l'etichetta fisica riporta il modello UTA-231 (Anatel 01537-25-13890), lo stesso codice UTA-231 della documentazione normativa pubblica di Starlink. Nella schermata d'ordine che abbiamo consultato in Brasile, il Router Mini compariva come articolo opzionale, quindi controlla cosa c'è nella tua scatola."
+          "Qual è la differenza tra Starlink Mini e Starlink Mini X? Secondo il centro assistenza di Starlink, Mini X è il nome del kit: una Starlink Mini con un Router Mini. L'antenna è la stessa Mini, e la scheda delle specifiche del Mini X ne ripete i dati. Nella pagina ufficiale delle specifiche il kit compatto è chiamato Starlink Mini, mentre la schermata d'ordine in mercati come Italia, Portogallo e Malesia mostra la dicitura Mini X (e negli Stati Uniti il noleggio da 100 Mbps indica Starlink V5). Sull'unità ricevuta nel nostro ordine con dicitura Mini X, l'etichetta fisica riporta il modello UTA-231 (Anatel 01537-25-13890), lo stesso codice UTA-231 della documentazione normativa pubblica di Starlink. Nella schermata d'ordine che abbiamo consultato, il Router Mini compariva come articolo opzionale, quindi controlla cosa c'è nella tua scatola."
         ]
       }
     ],
@@ -345370,7 +345370,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "公式仕様で比べるStarlink MiniとStandard 4 Xの違い",
         "paragraphs": [
-          "見た目の大きさだけでなく、消費電力、Wi-Fi規格、ルーター一体型か分離型か、LANポートの数と防水仕様まで設計が大きく異なります。以下は[Starlink公式仕様ページ](https://www.starlink.com/specifications)で確認したMiniとStandard 4 X（V4、Router 3付属）の数値比較です。 なお、ブラジルの住宅プラン注文画面で「Mini X」と表示された当サイトの購入実機では、本体ラベルにモデル「UTA-231」（Anatel認証 01537-25-13890）と記載されており、[Starlink公開のUTA-231規制適合文書](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)と同じ型番でした。Starlinkのヘルプセンターは[Mini Xキット](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941)を、Starlink MiniとRouter Miniのセットと説明しています。また[Mini Xの仕様書](https://starlink.com/public-files/specification_sheet_mini_x_ja-JP.pdf)もアンテナをMiniとして記載しており、重量1.10 kg、消費電力25〜40 Wは同じです。当サイトが確認したブラジルの注文画面ではRouter Miniは任意の追加品目として表示されていたため、お手元の画面で同梱品を確認してください。"
+          "見た目の大きさだけでなく、消費電力、Wi-Fi規格、ルーター一体型か分離型か、LANポートの数と防水仕様まで設計が大きく異なります。以下は[Starlink公式仕様ページ](https://www.starlink.com/specifications)で確認したMiniとStandard 4 X（V4、Router 3付属）の数値比較です。 なお、住宅プランの注文画面で「Mini X」と表示された当サイトの購入実機では、本体ラベルにモデル「UTA-231」（Anatel認証 01537-25-13890）と記載されており、[Starlink公開のUTA-231規制適合文書](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)と同じ型番でした。Starlinkのヘルプセンターは[Mini Xキット](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941)を、Starlink MiniとRouter Miniのセットと説明しています。また[Mini Xの仕様書](https://starlink.com/public-files/specification_sheet_mini_x_ja-JP.pdf)もアンテナをMiniとして記載しており、重量1.10 kg、消費電力25〜40 Wは同じです。当サイトが確認した注文画面ではRouter Miniは任意の追加品目として表示されていたため、お手元の画面で同梱品を確認してください。"
         ],
         "comparisonTable": {
           "caption": "Starlink公式仕様に基づくStarlink MiniとStarlink Standard 4 X（V4、Router 3セット）の比較。実測値ではなく公式スペック表の数値です。",
@@ -345564,7 +345564,7 @@ const reviewsChunk2: unknown[] = [
           "7,000円の紹介クレジットはMiniとStandardのどちらでも受け取れますか？ はい。starlink.comの専用紹介リンクから新規で住宅または旅行プランを申し込めば、使用するキットの種類に関わらず対象になります。2請求サイクルの継続・支払い後に請求クレジットとして反映されます。",
           "停電時にポータブル電源やUPSで動かすならどちらが有利ですか？ 消費電力が平均25〜40 WのStarlink Miniが圧倒的に有利です。Standard（75〜100 W）に比べて消費電力が大幅に少ないため、同じバッテリーでも長く稼働させやすいうえ、MiniはDC電源入力や100 W以上のUSB PD出力にも対応するため長時間運用に向いています。",
           "どちらのキットでも手持ちのWi-Fiルーターを有線で接続できますか？ はい。Miniはロック付Ethernet LANポートを1口備えており（Ethernetケーブルは別売、通常のRJ45ケーブルを挿すとIP67防水が失われます）、StandardのRouter 3は2口を備えます。どちらも有線接続向けにバイパスモードへ切り替え可能ですが、Miniでバイパスを解除するには工場出荷時リセットが必要です。また、公式メッシュはStarlink製機器（Router Mini、Router 3、第2世代ルーターで最大3ノードまで）のみ対応し、他社製メッシュとは非互換です。",
-          "Starlink MiniとStarlink Mini Xの違いは何ですか？Starlinkのヘルプセンターによると、Mini Xはキットの名前で、Starlink MiniとRouter Miniのセットです。アンテナは同じMiniで、Mini Xの仕様書にも同じデータが載っています。Starlink公式仕様ページでは小型アンテナは「Starlink Mini」と表記されていますが、ブラジル・ポルトガル・マレーシアなどの注文画面では「Mini X」（米国の100 Mbpsレンタル画面では「Starlink V5」）と表示されます。当サイトがブラジルで「Mini X」表示の住宅プランを注文して受け取った実機ラベルの型番は「UTA-231」（Anatel 01537-25-13890）で、Starlink公開の規制適合文書のUTA-231と同一コードでした。ブラジルの注文画面ではRouter Miniは任意の追加品目として表示されていたため、お手元の画面で同梱品を確認してください。"
+          "Starlink MiniとStarlink Mini Xの違いは何ですか？Starlinkのヘルプセンターによると、Mini Xはキットの名前で、Starlink MiniとRouter Miniのセットです。アンテナは同じMiniで、Mini Xの仕様書にも同じデータが載っています。Starlink公式仕様ページでは小型アンテナは「Starlink Mini」と表記されていますが、ポルトガル・マレーシアなどの注文画面では「Mini X」（米国の100 Mbpsレンタル画面では「Starlink V5」）と表示されます。当サイトが「Mini X」表示の住宅プランを注文して受け取った実機ラベルの型番は「UTA-231」（Anatel 01537-25-13890）で、Starlink公開の規制適合文書のUTA-231と同一コードでした。当サイトの注文画面ではRouter Miniは任意の追加品目として表示されていたため、お手元の画面で同梱品を確認してください。"
         ]
       }
     ],
@@ -345708,7 +345708,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "공식 사양 비교: Mini vs 스탠다드 4 X(Router 3 포함)",
         "paragraphs": [
-          "스탠다드 4 X는 Mini보다 ₩115,000 더 비싼 만큼 안테나 면적이 두 배 이상 넓고, 실내용 독립 공유기(Router 3)가 기본 포함됩니다. 아래 수치는 임의 추정치가 아니라 [스타링크 공식 사양 페이지](https://www.starlink.com/specifications)에 등재된 값입니다. 참고로 브라질 주거용 주문 화면에서 'Mini X'로 표시된 당사 수령 실물 안테나 라벨에는 모델명 'UTA-231'(브라질 Anatel 인증 01537-25-13890)이 기재되어 있었으며, 이는 [스타링크 공개 UTA-231 규제 적합성 문서](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)의 모델 코드와 동일합니다. 스타링크 고객센터는 [Mini X 키트](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941)를 Starlink Mini와 Router Mini로 구성된 제품으로 설명하며, [Mini X 사양표](https://starlink.com/public-files/specification_sheet_mini_x_ko-KR.pdf)는 안테나를 Mini로 기재하고 같은 1.10 kg, 25~40 W를 제시합니다. 당사가 확인한 브라질 주문 화면에서는 Router Mini가 선택 품목으로 표시되었으니, 본인 주문 화면에서 구성품을 확인하세요."
+          "스탠다드 4 X는 Mini보다 ₩115,000 더 비싼 만큼 안테나 면적이 두 배 이상 넓고, 실내용 독립 공유기(Router 3)가 기본 포함됩니다. 아래 수치는 임의 추정치가 아니라 [스타링크 공식 사양 페이지](https://www.starlink.com/specifications)에 등재된 값입니다. 참고로 주거용 주문 화면에서 'Mini X'로 표시된 당사 수령 실물 안테나 라벨에는 모델명 'UTA-231'(Anatel 인증 01537-25-13890)이 기재되어 있었으며, 이는 [스타링크 공개 UTA-231 규제 적합성 문서](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)의 모델 코드와 동일합니다. 스타링크 고객센터는 [Mini X 키트](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941)를 Starlink Mini와 Router Mini로 구성된 제품으로 설명하며, [Mini X 사양표](https://starlink.com/public-files/specification_sheet_mini_x_ko-KR.pdf)는 안테나를 Mini로 기재하고 같은 1.10 kg, 25~40 W를 제시합니다. 당사가 확인한 주문 화면에서는 Router Mini가 선택 품목으로 표시되었으니, 본인 주문 화면에서 구성품을 확인하세요."
         ],
         "comparisonTable": {
           "caption": "스타링크 공식 사양표 기준 Mini와 Standard 4 X(Gen 3 + Router 3) 비교.",
@@ -345903,7 +345903,7 @@ const reviewsChunk2: unknown[] = [
           "추천 크레딧은 두 키트 중 무엇을 사도 받을 수 있나요? 네. starlink.com의 추천 링크로 처음 주문하고 두 번의 청구 주기를 유지·납부하면 Mini와 스탠다드 4 X 모두 대상에 포함됩니다. 한국 보상 금액은 65,000원(주문 화면에서 확인)입니다.",
           "정전 대비 UPS나 휴대용 파워뱅크에 연결하기에는 어느 쪽이 좋나요? 평균 소비전력이 25~40 W인 Mini가 훨씬 유리합니다. 스탠다드 4 X(75~100 W)보다 소비전력이 훨씬 적어 같은 배터리에서도 더 오래 버티는 편이며 100 W USB PD 전원도 공식 지원합니다.",
           "Mini에도 일반 LAN선(RJ45)을 꽂거나 바이패스 모드를 쓸 수 있나요? Mini에는 잠금식 Ethernet LAN 포트 1개가 있으며 전용 Ethernet 케이블은 별매입니다(일반 RJ45 케이블을 쓰면 IP67 Type 4 방수 성능이 유지되지 않습니다). 유선으로 개인 라우터를 연결하는 바이패스 모드를 지원하며(Mini에서 바이패스 해제 시 공장 초기화 필요), 공식 스타링크 메시(Router Mini, Router 3, 2세대 라우터 최대 3노드)만 호환되고 타사 메시는 지원하지 않습니다.",
-          "Starlink Mini와 Starlink Mini X의 차이는 무엇인가요? 스타링크 고객센터에 따르면 Mini X는 키트 이름으로, Starlink Mini와 Router Mini로 구성됩니다. 안테나는 같은 Mini이며 Mini X 사양표도 같은 안테나 데이터를 제시합니다. 스타링크 공식 사양 페이지에는 소형 안테나가 'Starlink Mini'로 표기되지만, 브라질·포르투갈·말레이시아 등의 주문 화면에서는 'Mini X'(미국 100Mbps 임대 화면에서는 'Starlink V5')라는 이름으로 표시됩니다. 당사가 브라질에서 'Mini X' 표시로 주문해 수령한 실물 기기 라벨의 모델명은 'UTA-231'(Anatel 01537-25-13890)로, 스타링크 공개 규제 문서의 UTA-231 코드와 같았습니다. 당사가 확인한 브라질 주문 화면에서는 Router Mini가 선택 품목으로 표시되었으니, 본인 주문 화면에서 박스 구성품을 확인하세요."
+          "Starlink Mini와 Starlink Mini X의 차이는 무엇인가요? 스타링크 고객센터에 따르면 Mini X는 키트 이름으로, Starlink Mini와 Router Mini로 구성됩니다. 안테나는 같은 Mini이며 Mini X 사양표도 같은 안테나 데이터를 제시합니다. 스타링크 공식 사양 페이지에는 소형 안테나가 'Starlink Mini'로 표기되지만, 포르투갈·말레이시아 등의 주문 화면에서는 'Mini X'(미국 100Mbps 임대 화면에서는 'Starlink V5')라는 이름으로 표시됩니다. 당사가 'Mini X' 표시로 주문해 수령한 실물 기기 라벨의 모델명은 'UTA-231'(Anatel 01537-25-13890)로, 스타링크 공개 규제 문서의 UTA-231 코드와 같았습니다. 당사가 확인한 주문 화면에서는 Router Mini가 선택 품목으로 표시되었으니, 본인 주문 화면에서 박스 구성품을 확인하세요."
         ]
       }
     ],
@@ -346047,7 +346047,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "官方規格對比：Starlink Mini vs Standard（V4＋Router 3）",
         "paragraphs": [
-          "不要只看外觀大小：兩代硬體在路由器架構、供電功耗、Wi-Fi 世代、網路埠數量與防水設計上完全不同。以下數據全數取自 [Starlink 官方硬體規格頁面](https://www.starlink.com/specifications)，沒有自行估算數字。 此外，我們在巴西下單（結帳頁顯示為 Mini X）並實際收到的家用天線，機身標籤型號為 UTA-231（巴西 Anatel 認證號 01537-25-13890），與 [Starlink 公開的 UTA-231 法規符合性文件](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)中的型號代碼相同。Starlink 說明中心將 [Mini X 套件](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941)定義為一台 Starlink Mini 加一台 Router Mini，而 Starlink 發布的「Specifications – Mini X」規格表（沒有繁體中文版）把天線描述為 Mini，同樣是 1.10 kg、平均耗電 25–40 W。在我們於巴西查看的訂購畫面上，Router Mini 為選購項目，請以你的訂購畫面為準，確認盒內附有哪些配件。"
+          "不要只看外觀大小：兩代硬體在路由器架構、供電功耗、Wi-Fi 世代、網路埠數量與防水設計上完全不同。以下數據全數取自 [Starlink 官方硬體規格頁面](https://www.starlink.com/specifications)，沒有自行估算數字。 此外，我們下單（結帳頁顯示為 Mini X）並實際收到的家用天線，機身標籤型號為 UTA-231（Anatel 認證號 01537-25-13890），與 [Starlink 公開的 UTA-231 法規符合性文件](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)中的型號代碼相同。Starlink 說明中心將 [Mini X 套件](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941)定義為一台 Starlink Mini 加一台 Router Mini，而 Starlink 發布的「Specifications – Mini X」規格表（沒有繁體中文版）把天線描述為 Mini，同樣是 1.10 kg、平均耗電 25–40 W。在我們查看的訂購畫面上，Router Mini 為選購項目，請以你的訂購畫面為準，確認盒內附有哪些配件。"
         ],
         "comparisonTable": {
           "caption": "Starlink Mini 與 Starlink Standard 4 X（V4，含 Router 3）官方規格比較。",
@@ -346242,7 +346242,7 @@ const reviewsChunk2: unknown[] = [
           "只有 Mini 的內建 Wi-Fi 夠用嗎？Mini 內建 Wi-Fi 5（標稱最大 112 m²），如果天線裝在室外穿過厚實水泥牆，屋內角落訊號可能會變弱。大屋建議改選 Standard 4 X（V4）＋Router 3，或透過有線／Starlink Router Mini 延伸訊號。",
           "買 Mini 或 Standard 都能拿到推薦獎勵嗎？可以，只要是在 starlink.com 透過推薦連結建立的新住宅或旅行方案訂單都符合資格，並於付清兩個完整計費週期後發放。金額依註冊國家而定，例如馬來西亞為 RM180，實際金額皆以你付款前訂購頁實際顯示為準。",
           "Mini 可以直接插家裡一般的網路線連接路由器嗎？Mini 附有 1 個帶鎖 Ethernet LAN 埠（原廠網線須另購），在戶外改插一般 RJ45 接頭會失去 IP67 防水保護。兩者皆支援以有線方式啟用 Bypass 模式連接自備路由器或 Mesh（Mini 退出 Bypass 須恢復原廠設定），官方 Mesh 相容 Router Mini、Router 3 與第 2 代路由器（最多 3 節點，不相容第三方 Mesh）。",
-          "Starlink Mini 和 Starlink Mini X 有什麼差別？依 Starlink 說明中心，Mini X 是套件名稱：一台 Starlink Mini 加一台 Router Mini。天線即為同一款 Mini，規格表的數據相同。在巴西、葡萄牙、馬來西亞等市場的訂購頁上顯示為 Mini X（美國 100 Mbps 租賃頁顯示為 Starlink V5）。我們在巴西依頁面顯示的 Mini X 下單收貨後，機身實物標籤印製的型號為 UTA-231（Anatel 01537-25-13890），與 Starlink 公開法規文件中的 UTA-231 型號一致。在我們於巴西查看的訂購畫面上，Router Mini 為選購項目，請以你的訂購畫面為準，確認盒內附有哪些配件。"
+          "Starlink Mini 和 Starlink Mini X 有什麼差別？依 Starlink 說明中心，Mini X 是套件名稱：一台 Starlink Mini 加一台 Router Mini。天線即為同一款 Mini，規格表的數據相同。在葡萄牙、馬來西亞等市場的訂購頁上顯示為 Mini X（美國 100 Mbps 租賃頁顯示為 Starlink V5）。我們依頁面顯示的 Mini X 下單收貨後，機身實物標籤印製的型號為 UTA-231（Anatel 01537-25-13890），與 Starlink 公開法規文件中的 UTA-231 型號一致。在我們查看的訂購畫面上，Router Mini 為選購項目，請以你的訂購畫面為準，確認盒內附有哪些配件。"
         ]
       }
     ],
@@ -346386,7 +346386,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "官方规格对比：Starlink Mini vs Standard（V4＋Router 3）",
         "paragraphs": [
-          "两款硬件的差异不只是尺寸大小，它们在路由器是否独立、功耗、Wi-Fi 世代、网口数量以及防水接口设计上截然不同。以下参数全部读取自 [Starlink 官方规格页面](https://www.starlink.com/specifications)，未做估算或删改。 此外，我们在巴西下单（结账页显示为 Mini X）并实际收到的家用天线，机身标签型号为 UTA-231（巴西 Anatel 认证号 01537-25-13890），与 [Starlink 公开的 UTA-231 法规符合性文件](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)中的型号代码相同。Starlink 帮助中心把 [Mini X 套件](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941)定义为一台 Starlink Mini 加一个 Router Mini，官方发布的“规格：Mini X”文件也把天线描述为 Mini，重量同为 1.10 kg，平均功耗同为 25–40 W。在我们于巴西查看的订购页上，Router Mini 为可选项，请对照你自己的订单页确认盒内配件。"
+          "两款硬件的差异不只是尺寸大小，它们在路由器是否独立、功耗、Wi-Fi 世代、网口数量以及防水接口设计上截然不同。以下参数全部读取自 [Starlink 官方规格页面](https://www.starlink.com/specifications)，未做估算或删改。 此外，我们下单（结账页显示为 Mini X）并实际收到的家用天线，机身标签型号为 UTA-231（Anatel 认证号 01537-25-13890），与 [Starlink 公开的 UTA-231 法规符合性文件](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)中的型号代码相同。Starlink 帮助中心把 [Mini X 套件](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941)定义为一台 Starlink Mini 加一个 Router Mini，官方发布的“规格：Mini X”文件也把天线描述为 Mini，重量同为 1.10 kg，平均功耗同为 25–40 W。在我们查看的订购页上，Router Mini 为可选项，请对照你自己的订单页确认盒内配件。"
         ],
         "comparisonTable": {
           "caption": "Starlink Mini 与 Starlink Standard 4 X（V4，配 Router 3）官方硬件参数对比。",
@@ -346581,7 +346581,7 @@ const reviewsChunk2: unknown[] = [
           "只靠 Mini 内置的 Wi-Fi 够覆盖整套房子吗？Mini 内置 Wi-Fi 5（标称最大 112 m²），当机身装在室外且房屋墙体较厚时，室内信号容易衰减。大房子建议选用 Standard 4 X（V4）＋Router 3，或把网线拉进室内接独立路由器。",
           "选 Mini 或 Standard 都能拿到推荐奖励吗？可以，只要是在 starlink.com 通过推荐链接发起的符合条件的家用或旅行新订单都能参与，并于付清两个完整账单周期后入账。在马来西亚是 RM180，各地实际金额均以你付款前订单页实际显示为准。",
           "Mini 能直接插家里普通的网线接路由器吗？Mini 有 1 个锁紧式 Ethernet LAN 口，专用网线需另购，且在户外插普通 RJ45 插头会破坏 IP67 防水等级。两款均支持 Bypass 模式以有线连接自备路由器或 Mesh（Mini 退出 Bypass 须恢复出厂设置），官方 Mesh 兼容 Router Mini、Router 3 与第 2 代路由器（最多 3 节点，不兼容第三方 Mesh）。",
-          "Starlink Mini 和 Starlink Mini X 有什么区别？按 Starlink 帮助中心的说法，Mini X 是套件名称：一台 Starlink Mini 加一个 Router Mini。天线就是同一台 Mini，Mini X 规格表重复了它的数据。在巴西、葡萄牙、马来西亚等市场的订购页上则显示为 Mini X（美国 100 Mbps 租用页显示为 Starlink V5）。我们在巴西按页面显示的 Mini X 下单收货后，机身实物标签印制的型号为 UTA-231（Anatel 01537-25-13890），与 Starlink 公开法规文件中的 UTA-231 型号一致。在我们于巴西查看的订购页上，Router Mini 为可选项，请对照你自己的订单页确认盒内配件。"
+          "Starlink Mini 和 Starlink Mini X 有什么区别？按 Starlink 帮助中心的说法，Mini X 是套件名称：一台 Starlink Mini 加一个 Router Mini。天线就是同一台 Mini，Mini X 规格表重复了它的数据。在葡萄牙、马来西亚等市场的订购页上则显示为 Mini X（美国 100 Mbps 租用页显示为 Starlink V5）。我们按页面显示的 Mini X 下单收货后，机身实物标签印制的型号为 UTA-231（Anatel 01537-25-13890），与 Starlink 公开法规文件中的 UTA-231 型号一致。在我们查看的订购页上，Router Mini 为可选项，请对照你自己的订单页确认盒内配件。"
         ]
       }
     ],
@@ -346719,7 +346719,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "المقارنة التقنية الرسمية: Starlink Mini مقابل Standard 4 X",
         "paragraphs": [
-          "الفارق بين الطبقين لا يقتصر على الحجم والسعر في عُمان أو قطر، بل يشمل مكان الراوتر (مدمج أم منفصل)، استهلاك الكهرباء، جيل الواي فاي، وعدد منافذ الشبكة السلكية. البيانات التالية مأخوذة حرفيًا من [صفحة المواصفات الرسمية لـ Starlink](https://www.starlink.com/specifications). وفي الطلب المنزلي الذي استلمناه فعليًا في البرازيل (حيث ظهرت التسمية Mini X في شاشة الطلب)، يحمل ملصق الطبق الفعلي طراز UTA-231 (اعتماد Anatel رقم 01537-25-13890)، وهو رمز الطراز نفسه الوارد في [وثيقة المطابقة التنظيمية العامة لطراز UTA-231 من Starlink](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf). ويعرّف مركز مساعدة Starlink [طقم Mini X](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941) بأنه Starlink Mini مع Router Mini، وتصف [ورقة مواصفات Mini X](https://starlink.com/public-files/specification_sheet_mini_x_ar-SA.pdf) الهوائي بأنه Mini، بالوزن نفسه 1.10 كجم واستهلاك 25–40 واط. وفي شاشة الطلب التي راجعناها في البرازيل ظهر Router Mini كعنصر اختياري، فتأكد في طلبك مما يأتي في العلبة."
+          "الفارق بين الطبقين لا يقتصر على الحجم والسعر في عُمان أو قطر، بل يشمل مكان الراوتر (مدمج أم منفصل)، استهلاك الكهرباء، جيل الواي فاي، وعدد منافذ الشبكة السلكية. البيانات التالية مأخوذة حرفيًا من [صفحة المواصفات الرسمية لـ Starlink](https://www.starlink.com/specifications). وفي الطلب المنزلي الذي استلمناه فعليًا (حيث ظهرت التسمية Mini X في شاشة الطلب)، يحمل ملصق الطبق الفعلي طراز UTA-231 (اعتماد Anatel رقم 01537-25-13890)، وهو رمز الطراز نفسه الوارد في [وثيقة المطابقة التنظيمية العامة لطراز UTA-231 من Starlink](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf). ويعرّف مركز مساعدة Starlink [طقم Mini X](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941) بأنه Starlink Mini مع Router Mini، وتصف [ورقة مواصفات Mini X](https://starlink.com/public-files/specification_sheet_mini_x_ar-SA.pdf) الهوائي بأنه Mini، بالوزن نفسه 1.10 كجم واستهلاك 25–40 واط. وفي شاشة الطلب التي راجعناها ظهر Router Mini كعنصر اختياري، فتأكد في طلبك مما يأتي في العلبة."
         ],
         "comparisonTable": {
           "caption": "مواصفات المصنع الرسمية لطقم Starlink Mini مقابل Starlink Standard 4 X (V4) مع Router 3.",
@@ -346914,7 +346914,7 @@ const reviewsChunk2: unknown[] = [
           "أيهما أفضل للعمل على بطارية أو UPS عند انقطاع الكهرباء؟ يتفوّق Mini بفارق كبير لأن متوسط استهلاكه 25–40 واط فقط مقارنة بـ 75–100 واط في Standard 4 X، كما يدعم التشغيل عبر كابل USB PD بقدرة 100 واط أو تيار مستمر 12–48 فولت.",
           "هل يحصل المشتري على مكافأة الإحالة مع كل من Mini وStandard؟ نعم، كلا الجهازين مؤهل عند فتح الطلب الجديد عبر رابط الإحالة على starlink.com ودفع دورتي فوترة كاملتين. وتختلف قيمة المكافأة من بلد لآخر (مثلًا ر.ق. 160 في قطر ود.إ. 150 في الإمارات)، لذلك اعتمد المبلغ الذي يظهر في طلبك قبل الدفع.",
           "هل يمكن توصيل كابل شبكة عادي بمنفذ Starlink Mini أو تفعيل وضع Bypass؟ تحتوي Mini على منفذ Ethernet LAN واحد بقفل ويُباع كابل Ethernet الخاص بها منفصلًا، كما أن استخدام كابل RJ45 عادي يفقد الطبق عزل IP67 Type 4. وتدعم وضع Bypass لتمرير الاتصال سلكيًا إلى راوتر أو نظام خاص (يتطلب الخروج من Bypass إعادة ضبط المصنع) وتدعم شبكة Mesh الرسمية من Starlink (المتوافقة مع Router Mini وRouter 3 وراوتر الجيل الثاني حتى 3 عقد؛ ولا تدعم Mesh من شركات أخرى).",
-          "ما الفرق بين Starlink Mini وStarlink Mini X؟ بحسب مركز مساعدة Starlink، Mini X هو اسم الطقم: Starlink Mini مع Router Mini. الهوائي هو Mini نفسه، وتكرر [ورقة مواصفات Mini X](https://starlink.com/public-files/specification_sheet_mini_x_ar-SA.pdf) بياناته. وتعرض شاشة الطلب في أسواق مثل البرازيل والبرتغال وماليزيا اسم Mini X (وتعرض شاشة إيجار 100 Mbps في الولايات المتحدة اسم Starlink V5). وفي الوحدة التي استلمناها فعليًا في البرازيل تحت اسم Mini X، يحمل ملصق الجهاز طراز UTA-231 (اعتماد Anatel رقم 01537-25-13890)، وهو نفس الرمز الوارد في وثائق المطابقة التنظيمية العامة لـ Starlink. وفي شاشة الطلب التي راجعناها في البرازيل ظهر Router Mini كعنصر اختياري، فتأكد في طلبك مما يأتي في العلبة."
+          "ما الفرق بين Starlink Mini وStarlink Mini X؟ بحسب مركز مساعدة Starlink، Mini X هو اسم الطقم: Starlink Mini مع Router Mini. الهوائي هو Mini نفسه، وتكرر [ورقة مواصفات Mini X](https://starlink.com/public-files/specification_sheet_mini_x_ar-SA.pdf) بياناته. وتعرض شاشة الطلب في أسواق مثل البرتغال وماليزيا اسم Mini X (وتعرض شاشة إيجار 100 Mbps في الولايات المتحدة اسم Starlink V5). وفي الوحدة التي استلمناها فعليًا تحت اسم Mini X، يحمل ملصق الجهاز طراز UTA-231 (اعتماد Anatel رقم 01537-25-13890)، وهو نفس الرمز الوارد في وثائق المطابقة التنظيمية العامة لـ Starlink. وفي شاشة الطلب التي راجعناها ظهر Router Mini كعنصر اختياري، فتأكد في طلبك مما يأتي في العلبة."
         ]
       }
     ],
@@ -347464,7 +347464,7 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "Most shoppers compare only the headline megabit caps, yet the checkout silently ties each plan to distinct hardware and installation pricing. In the US Carson City checkout, choosing 100 Mbps assigns a V5 kit plus Router Mini rental and charges $99 if you want professional installation; moving to 200 Mbps switches the kit to the Standard 4 X and cuts professional installation to $49; picking Max adds an extra Router Mini alongside the Standard 4 X kit at $0 rental and drops installation to $0.",
           "In the UK, all three plans ship with the Standard 4 rental, and the free installation trigger waits until Max. Specifically, UK 100 Mbps and 200 Mbps both price optional installation at £74, and only Max bundles professional installation at £0.",
-          "Unlike Brazil or Mexico, where subsidized hardware purchase offers can attach a mandatory 12-month term and early change fees, the tested US and UK rental offers carried no fixed-term lockup, requiring only that rented kits be returned if you cancel. If you want to review full cancellation mechanics and regional 12-month contract rules across countries, read our [Starlink contract and cancellation guide](/en/reviews/starlink-contract-cancel-refund)."
+          "Unlike Mexico, where subsidized hardware purchase offers can attach a mandatory 12-month term and early change fees, the tested US and UK rental offers carried no fixed-term lockup, requiring only that rented kits be returned if you cancel. If you want to review full cancellation mechanics and regional 12-month contract rules across countries, read our [Starlink contract and cancellation guide](/en/reviews/starlink-contract-cancel-refund)."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-antena-roteador-oficial.webp",
@@ -347605,7 +347605,7 @@ const reviewsChunk2: unknown[] = [
     "translationKey": "starlink-planos-residenciais",
     "locale": "es",
     "hideFromPortugueseListings": true,
-    "title": "¿Qué plan Starlink elegir: 100 Mbps, 200 Mbps o Max?",
+    "title": "Planes Starlink de 100 Mbps, 200 Mbps o Max: ¿cuál elegir?",
     "seoTitle": "Planes Starlink 100 Mbps, 200 Mbps o Max: cuál elegir",
     "type": "Guía de elección",
     "category": "guias-praticos-utilidade",
@@ -348082,7 +348082,7 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "Comparer uniquement le plafond de téléchargement masque deux différences concrètes visibles sur la colonne de matériel. En France, le forfait Résidentiel 100 Mbit/s expédie le kit Mini X en location gratuite, alors que le passage à 200 Mbit/s remplace ce matériel par l'antenne Standard 4 tout en conservant le loyer du kit à 0 €. L'auto-installation ne coûte rien sur aucun palier, mais une pose professionnelle facturée 172 € sur 100 Mbit/s et 200 Mbit/s devient gratuite avec le forfait Max.",
           "Comme le matériel est fourni en location à 0 € dans cette offre française, vous devez impérativement restituer le kit complet si vous résiliez le contrat. Par ailleurs, la page indique que Starlink se réserve la possibilité d'ajuster ses prix avec un préavis de 30 jours.",
-          "Sur d'autres marchés comme le Brésil ou le Mexique, certains kits subventionnés imposent une durée minimale de 12 mois avec indemnité proportionnelle en cas de sortie anticipée. Pour comparer en détail les conditions de résiliation et de restitution de matériel, consultez notre [guide sur l'engagement et la résiliation Starlink](/fr/reviews/starlink-engagement-resilier)."
+          "Sur d'autres marchés comme le Mexique, certains kits subventionnés imposent une durée minimale de 12 mois avec indemnité proportionnelle en cas de sortie anticipée. Pour comparer en détail les conditions de résiliation et de restitution de matériel, consultez notre [guide sur l'engagement et la résiliation Starlink](/fr/reviews/starlink-engagement-resilier)."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-antena-roteador-oficial.webp",
@@ -348384,7 +348384,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Was sich außer Mbit/s ändert: Antenne, Mietkit und Gratis-Montage",
         "paragraphs": [
           "Wer nur auf die Monatsrate blickt, übersieht die gekoppelten Hardware- und Servicevorteile. In Deutschland liefert der Tarif 100 Mbit/s das Mietkit Mini X zu 0 €, während 200 Mbit/s und Max auf die größere Standard 4 zu 0 € wechseln. Die Selbstmontage bleibt immer kostenfrei; wer hingegen einen Techniker wünscht, zahlt bei 100 und 200 Mbit/s pauschal 172 €, während Max diese Profi-Installation ohne Aufpreis einschließt.",
-          "Gleichzeitig lohnt der Blick ins Kleingedruckte der deutschen Bestellseite: Da die Hardware gemietet ist, bleibt sie Eigentum von Starlink und muss bei einer Vertragsbeendigung zurückgeschickt werden. Zudem weist der deutsche Checkout ausdrücklich darauf hin, dass die Kündigung gebührenfrei bleibt, im Gegensatz zu subventionierten 12-Monats-Kaufmodellen in Regionen wie Brasilien oder Mexiko.",
+          "Gleichzeitig lohnt der Blick ins Kleingedruckte der deutschen Bestellseite: Da die Hardware gemietet ist, bleibt sie Eigentum von Starlink und muss bei einer Vertragsbeendigung zurückgeschickt werden. Zudem weist der deutsche Checkout ausdrücklich darauf hin, dass die Kündigung gebührenfrei bleibt, im Gegensatz zu subventionierten 12-Monats-Kaufmodellen in Ländern wie Mexiko.",
           "Wenn Sie die genauen Rückgaberegeln, Kündigungsfristen und internationalen Vertragsunterschiede nachlesen möchten, finden Sie alle Details in unserem [Ratgeber zu Starlink-Vertrag und Kündigung](/de/reviews/starlink-vertrag-kuendigen)."
         ],
         "image": {
@@ -348687,7 +348687,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Cosa cambia oltre ai Mbps: antenna, noleggio e posa gratuita",
         "paragraphs": [
           "Fermarsi al numero di megabit nasconde due differenze pratiche fondamentali nella pagina d'ordine. In Italia, il piano 100 Mbps include il kit Mini X a noleggio a 0 €, mentre passando a 200 Mbps o Max si riceve la parabola Standard 4 sempre a 0 €. L'installazione fai-da-te non comporta costi extra su nessun livello, ma richiedere un tecnico costa 172 € su 100 Mbps e 200 Mbps e diventa gratuito solo scegliendo Max.",
-          "Poiché in Italia l'hardware viene concesso in comodato o noleggio gratuito, non esistono vincoli temporali fissi ma in caso di disdetta occorre restituire l'attrezzatura completa. Nei mercati extraeuropei come Brasile o Messico esistono invece offerte d'acquisto scontate soggette a vincolo di 12 mesi e penali proporzionali.",
+          "Poiché in Italia l'hardware viene concesso in comodato o noleggio gratuito, non esistono vincoli temporali fissi ma in caso di disdetta occorre restituire l'attrezzatura completa. Nei mercati extraeuropei come il Messico esistono invece offerte d'acquisto scontate soggette a vincolo di 12 mesi e penali proporzionali.",
           "Per approfondire le condizioni di recesso, restituzione del kit e le regole contrattuali nei diversi Paesi, puoi leggere la nostra [guida su contratto e disdetta Starlink](/it/reviews/starlink-contratto-disdetta)."
         ],
         "image": {
@@ -348828,7 +348828,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-plans-100-200-max-ja",
     "locale": "ja",
     "translationKey": "starlink-planos-residenciais",
-    "title": "Starlinkの住宅プランはどれを選ぶ？100・200・Maxと日本の「ホーム」",
+    "title": "Starlinkの住宅プラン：東京で確認した「ホーム」とは？",
     "seoTitle": "Starlink 100・200・Maxの選び方と日本のホーム",
     "type": "選び方ガイド",
     "category": "guias-praticos-utilidade",
@@ -348848,7 +348848,7 @@ const reviewsChunk2: unknown[] = [
       }
     ],
     "description": "日本では住宅向けが「ホーム（Max 300+ Mbps）」の1プランのみ表示され、海外では100・200・Maxの3段階があります。料金、レンタル機器、公式速度仕様、プラン変更の注意点を比較します。",
-    "metaDescription": "Starlinkの100 Mbps・200 Mbps・Maxの違いと日本の「ホーム（JP¥3,550/月・Miniレンタル¥0）」を比較。公式速度仕様やプラン変更時の制限、紹介特典7,000円の条件まで整理しました。",
+    "metaDescription": "Starlinkの100 Mbps・200 Mbps・Maxの違いと日本の「ホーム（JP¥7,100/月・Miniレンタル¥0）」を比較。公式速度仕様やプラン変更時の制限、紹介特典7,000円の条件まで整理しました。",
     "publishedAt": "2026年11月24日",
     "publishedAtISO": "2026-11-24",
     "updatedAt": "2026-12-03",
@@ -348994,7 +348994,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "速度以外に変わること：アンテナ（MiniとStandard）、契約、設置費用",
         "paragraphs": [
           "100 Mbps・200 Mbps・Maxの区別がある地域では、選択するタブによって届くアンテナと付属費用が変わります。欧州では100 MbpsにMini X（0 €レンタル）が付く一方、200 MbpsとMaxは大型のStandard 4系（0 €レンタル）へ切り替わり、専門設置の無料枠（172 €相当）はMaxのみに付きます。英国では3プランともStandard 4（£0レンタル）で、設置は£74／£74／無料です。米国では100 MbpsがStarlink V5（設置$99任意）、200 MbpsとMaxがStandard 4 Xで、設置は200 Mbpsが$49、Maxが$0です。",
-          "日本の「ホーム」プランでは、東京の画面上でMiniレンタルと小型ルーター（Wi-Fiルーター）の組み合わせが初期費用JP¥0・月額JP¥0で提示され、12か月の最低利用期間や解約違約金の記載はありませんでした。ただしレンタル機器のため、サービス解約時にはStarlinkへの返却が必要です。一方、ブラジルのMaxやメキシコのStandard 4 Xのように補助金付き購入キットに12か月の契約縛りと中途解約手数料が付く国や、韓国・オマーン・カタールのように買い切りで返却義務がない国もあります。解約時の返却手順や契約モデルの違いは[Starlinkの契約と解約ガイド](/ja/reviews/starlink-cancel-ja)、MiniとStandardの消費電力・Wi-Fi範囲の違いは[Starlink MiniとStandardの比較](/ja/reviews/starlink-mini-or-standard-ja)で詳しく確認できます。"
+          "日本の「ホーム」プランでは、東京の画面上でMiniレンタルと小型ルーター（Wi-Fiルーター）の組み合わせが初期費用JP¥0・月額JP¥0で提示され、12か月の最低利用期間や解約違約金の記載はありませんでした。ただしレンタル機器のため、サービス解約時にはStarlinkへの返却が必要です。一方、メキシコのStandard 4 Xのように補助金付き購入キットに12か月の契約縛りと中途解約手数料が付く国や、韓国・オマーン・カタールのように買い切りで返却義務がない国もあります。解約時の返却手順や契約モデルの違いは[Starlinkの契約と解約ガイド](/ja/reviews/starlink-cancel-ja)、MiniとStandardの消費電力・Wi-Fi範囲の違いは[Starlink MiniとStandardの比較](/ja/reviews/starlink-mini-or-standard-ja)で詳しく確認できます。"
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-antena-roteador-oficial.webp",
@@ -349087,7 +349087,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "結論：どのプランを選ぶべきか",
         "paragraphs": [
-          "日本国内で契約する場合は選択肢が「ホーム（Max 300+ Mbps）」の一択となるため、レンタル返却条件・設置場所の空の見通しを確認したうえで紹介リンク経由で申し込めば、最もシンプルに始められます。海外で100 Mbps・200 Mbps・Maxの3つから選べる住所なら、月額を抑えたい場合やバックアップ用途・12か月縛り回避（ブラジルなど）には100 Mbps、米国でより速い回線とStandard 4 Xが欲しいなら200 Mbps、大人数世帯や欧州で無料専門設置まで含めたいならMaxを選ぶのが合理的です。"
+          "日本国内で契約する場合は選択肢が「ホーム（Max 300+ Mbps）」の一択となるため、レンタル返却条件・設置場所の空の見通しを確認したうえで紹介リンク経由で申し込めば、最もシンプルに始められます。海外で100 Mbps・200 Mbps・Maxの3つから選べる住所なら、月額を抑えたい場合やバックアップ用途・12か月縛りの回避には100 Mbps、米国でより速い回線とStandard 4 Xが欲しいなら200 Mbps、大人数世帯や欧州で無料専門設置まで含めたいならMaxを選ぶのが合理的です。"
         ],
         "emphasis": "プラン変更で月額料金が変わったりレンタル契約で切り替えが制限されたりするため、最初の申し込み時に自分の用途と住まいの住所に合った速度帯を正しく選び、必ずstarlink.comの紹介リンク経由で注文して30日間の返却保証と紹介クレジットを両方確保するのが最も失敗しにくい進め方です。"
       },
@@ -349311,7 +349311,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "속도 외에 달라지는 점: 안테나(Mini vs Standard), 약정, 설치 비용",
         "paragraphs": [
           "해외 3단계 요금제(100 / 200 / Max)에서는 요금제 선택이 곧 안테나와 설치 비용으로 이어집니다. 유럽은 100Mbps에서 Mini X(0 € 임대)를 주지만 200Mbps와 Max부터는 Standard 4(0 € 임대)로 바뀌고, 영국은 세 요금제 모두 Standard 4(£0 임대)입니다. 무료 전문 설치(172 € / £74 절약)는 Max에만 포함됩니다. 미국에서는 100Mbps가 Starlink V5(전문 설치 $99), 200Mbps가 Standard 4 X(전문 설치 $49), Max가 Standard 4 X(전문 설치 $0) 구성입니다.",
-          "반면 한국 주문 화면에서는 100Mbps를 고르든 맥스를 고르든 구매할 키트(Mini ₩160,000 또는 Standard 4 X ₩275,000)를 사용자가 직접 선택하며, 두 경우 모두 12개월 약정이나 임대 반납 의무가 없습니다. 참고로 브라질(Max 보조금 키트 R$ 49는 12개월 약정 및 중도 해지 위약금 부과, 100Mbps는 무약정)이나 멕시코(Standard 4 X 12개월 약정)처럼 국가에 따라 12개월 약정이 붙기도 합니다. 해지·환불 규정은 [스타링크 약정과 해지 가이드](/ko/reviews/starlink-cancel-ko)에서, 두 키트의 소비전력·Wi-Fi 범위·포트 차이는 [스타링크 Mini vs Standard 비교](/ko/reviews/starlink-mini-or-standard-ko)에서 자세히 다룹니다."
+          "반면 한국 주문 화면에서는 100Mbps를 고르든 맥스를 고르든 구매할 키트(Mini ₩160,000 또는 Standard 4 X ₩275,000)를 사용자가 직접 선택하며, 두 경우 모두 12개월 약정이나 임대 반납 의무가 없습니다. 참고로 멕시코(Standard 4 X 12개월 약정)처럼 국가에 따라 12개월 약정이 붙기도 합니다. 해지·환불 규정은 [스타링크 약정과 해지 가이드](/ko/reviews/starlink-cancel-ko)에서, 두 키트의 소비전력·Wi-Fi 범위·포트 차이는 [스타링크 Mini vs Standard 비교](/ko/reviews/starlink-mini-or-standard-ko)에서 자세히 다룹니다."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-antena-roteador-oficial.webp",
@@ -349628,7 +349628,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "除了 Mbps 之外還差在哪：天線（Mini 與 Standard）、合約與安裝費",
         "paragraphs": [
           "在多數海外 100 / 200 / Max 市場裡，方案分級會直接連動你收到的硬體世代與安裝福利。在葡萄牙、西班牙、法國、德國與義大利，100 Mbps 搭配緊湊型 Mini X（0 € 租賃，選配專業安裝 172 €），但選到 200 Mbps 與 Max 時會改發較大的 Standard 4（葡萄牙的 Max 則是 Standard 4 X，同樣 0 € 租賃），且只有 Max 免除 172 € 的專業安裝費；英國三個方案都是 Standard 4（£0 租賃），專業安裝費 £74、£74，Max 免費。在美國內華達，100 Mbps 搭配 Starlink V5 + Router Mini（專業安裝 $99 選配），200 Mbps 與 Max 則都是 Standard 4 X，專業安裝費分別降為 $49 與 $0，Max 另可選一台 $0 的 Router Mini。",
-          "合約條款也高度取決於地區與方案：巴西 Residencial 100 Mbps 買斷 Mini X 不綁 12 個月約，但 Max 的補貼套件卻強制綁約 12 個月並設提前解約違約金；墨西哥 Standard 4 X 同樣有 12 個月期限；而德國則註明為按月自動續約、無固定期限且免費取消；馬來西亞則在同一頁讓 100 Mbps 買斷、Max 租賃。關於各國解約與退還規範可看[合約與取消指南](/zh-hant/reviews/starlink-cancel-zh-hant)，關於 Mini 內建路由器與 Standard 分離式路由器的耗電與覆蓋差異可看[Starlink Mini 與 Standard 比較](/zh-hant/reviews/starlink-mini-or-standard-zh-hant)。"
+          "合約條款也高度取決於地區與方案：墨西哥 Standard 4 X 有 12 個月期限，並設提前解約違約金；而德國則註明為按月自動續約、無固定期限且免費取消；馬來西亞則在同一頁讓 100 Mbps 買斷、Max 租賃。關於各國解約與退還規範可看[合約與取消指南](/zh-hant/reviews/starlink-cancel-zh-hant)，關於 Mini 內建路由器與 Standard 分離式路由器的耗電與覆蓋差異可看[Starlink Mini 與 Standard 比較](/zh-hant/reviews/starlink-mini-or-standard-zh-hant)。"
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-antena-roteador-oficial.webp",
@@ -349641,7 +349641,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "官方速率與延遲規格（DOC-1470-99699-90、說明中心 886607c4 與舊表 DOC-1414-37800-64）",
         "paragraphs": [
-          "查對速度時必須區分 Starlink 現行規格文件（[DOC-1470-99699-90](https://starlink.com/legal/documents/DOC-1470-99699-90?regionCode=US)）與舊版文件（[DOC-1414-37800-64](https://starlink.com/legal/documents/DOC-1414-37800-64)）。依官方說明中心 886607c4 公告，Starlink 已在美國、巴西、歐洲等市場將原本的 Residential 更名為 Residential Max，並將原本的 Residential Lite 更名為 Residential 100 Mbps。現行 DOC-1470-99699-90 清楚列出 100 Mbps（下載 80–100 Mbps 上限）、200 Mbps（下載 80–200 Mbps 上限）與 Max（下載 80–400 Mbps，說明中心 886607c4 標示典型最高 400+ Mbps），三者上傳皆為 15–35 Mbps（Max 在說明中心標示 20–40 Mbps）、延遲低於 50 ms、可用性 ≥99%。",
+          "查對速度時必須區分 Starlink 現行規格文件（[DOC-1470-99699-90](https://starlink.com/legal/documents/DOC-1470-99699-90?regionCode=US)）與舊版文件（[DOC-1414-37800-64](https://starlink.com/legal/documents/DOC-1414-37800-64)）。依官方說明中心 886607c4 公告，Starlink 已在美國、歐洲等市場將原本的 Residential 更名為 Residential Max，並將原本的 Residential Lite 更名為 Residential 100 Mbps。現行 DOC-1470-99699-90 清楚列出 100 Mbps（下載 80–100 Mbps 上限）、200 Mbps（下載 80–200 Mbps 上限）與 Max（下載 80–400 Mbps，說明中心 886607c4 標示典型最高 400+ Mbps），三者上傳皆為 15–35 Mbps（Max 在說明中心標示 20–40 Mbps）、延遲低於 50 ms、可用性 ≥99%。",
           "許多網路舊文章之所以仍寫「25–100 Mbps」，是因為舊版法務文件 DOC-1414-37800-64 僅列單一「STANDARD (FIXED)」條目（下載 25–100 Mbps、上傳 5–10 Mbps、延遲 25–60 ms、一般正文寫 25–220 Mbps）。實務選購原則（非本站實測）：1–2 人遠距辦公、視訊會議與備援網路選 100 Mbps 通常已足夠；3–4 人多裝置同時 4K 串流或頻繁下載可考慮 200 Mbps；大家庭或需要最高上限與免費歐美安裝則選 Max。"
         ],
         "comparisonTable": {
@@ -349945,7 +349945,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "除了 Mbps 之外还差在哪：天线（Mini 与 Standard）、合约与安装费",
         "paragraphs": [
           "在提供 100 / 200 / Max 的海外地区，不同档次往往对应不同的天线与安装费政策。在葡萄牙、西班牙、法国、德国和意大利，100 Mbps 配送紧凑型 Mini X（0 € 租用，可选专业安装 172 €），而选 200 Mbps 或 Max 会改为 Standard 4 天线（葡萄牙的 Max 为 Standard 4 X，同为 0 € 租用），且只有 Max 免除 172 € 安装费。在英国（埃克塞特），三档都配 Standard 4（£0 租用），100 Mbps 和 200 Mbps 的专业安装为 £74，Max 免费。在美国内华达，100 Mbps 配发 Starlink V5 + Router Mini（专业安装 $99 可选），200 Mbps 起改配 Standard 4 X（专业安装 200 Mbps 为 $49，Max 为 $0），Max 另附一台 $0 的 Router Mini。",
-          "合约绑定同样随国家变化：巴西 Residencial 100 Mbps 买断 Mini X 无 12 个月合约，但 Max 补贴套件绑定 12 个月合约及提前解约费；墨西哥 Standard 4 X 也设 12 个月期限；德国明确标注按月自动续订且可免费随时取消；马来西亚则同城分别执行买断与租用。各地解约和退货细则见[合约与取消指南](/zh-hans/reviews/starlink-cancel-zh-hans)，Mini 内置路由器与 Standard 独立路由器的功耗及 Wi-Fi 覆盖对比见[Starlink Mini 与 Standard 对比](/zh-hans/reviews/starlink-mini-or-standard-zh-hans)。"
+          "合约绑定同样随国家变化：墨西哥 Standard 4 X 设 12 个月期限和提前解约费；德国明确标注按月自动续订且可免费随时取消；马来西亚则同城分别执行买断与租用。各地解约和退货细则见[合约与取消指南](/zh-hans/reviews/starlink-cancel-zh-hans)，Mini 内置路由器与 Standard 独立路由器的功耗及 Wi-Fi 覆盖对比见[Starlink Mini 与 Standard 对比](/zh-hans/reviews/starlink-mini-or-standard-zh-hans)。"
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-antena-roteador-oficial.webp",
@@ -349958,7 +349958,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "官方速率与延迟规格（DOC-1470-99699-90、帮助中心 886607c4 与旧表 DOC-1414-37800-64）",
         "paragraphs": [
-          "查对各档网速时，要注意区分 Starlink 现行规格文件（[DOC-1470-99699-90](https://starlink.com/legal/documents/DOC-1470-99699-90?regionCode=US)）与旧版文件（[DOC-1414-37800-64](https://starlink.com/legal/documents/DOC-1414-37800-64)）。根据帮助中心 886607c4 说明，Starlink 已在美国、巴西和欧洲等市场将原 Residential 更名为 Residential Max，将原 Residential Lite 更名为 Residential 100 Mbps。现行 DOC-1470-99699-90 明确给出 100 Mbps（下载 80–100 Mbps 上限）、200 Mbps（下载 80–200 Mbps 上限）和 Max（下载 80–400 Mbps，帮助中心 886607c4 写明典型最高 400+ Mbps），三者上传均为 15–35 Mbps（Max 在帮助中心标注 20–40 Mbps）、延迟低于 50 ms、可用性 ≥99%。",
+          "查对各档网速时，要注意区分 Starlink 现行规格文件（[DOC-1470-99699-90](https://starlink.com/legal/documents/DOC-1470-99699-90?regionCode=US)）与旧版文件（[DOC-1414-37800-64](https://starlink.com/legal/documents/DOC-1414-37800-64)）。根据帮助中心 886607c4 说明，Starlink 已在美国和欧洲等市场将原 Residential 更名为 Residential Max，将原 Residential Lite 更名为 Residential 100 Mbps。现行 DOC-1470-99699-90 明确给出 100 Mbps（下载 80–100 Mbps 上限）、200 Mbps（下载 80–200 Mbps 上限）和 Max（下载 80–400 Mbps，帮助中心 886607c4 写明典型最高 400+ Mbps），三者上传均为 15–35 Mbps（Max 在帮助中心标注 20–40 Mbps）、延迟低于 50 ms、可用性 ≥99%。",
           "不少早期评测仍写“25–100 Mbps”，源于旧版法律文档 DOC-1414-37800-64 仅列有一条“STANDARD (FIXED)”（下载 25–100 Mbps、上传 5–10 Mbps、延迟 25–60 ms，正文泛指 25–220 Mbps）。实用选档参考（非本站实测）：1–2 人居家办公、视频会议或光纤备用选 100 Mbps 通常已够用；3–4 人多设备同时 4K 串流与大文件下载可考虑 200 Mbps；多人口家庭或需要无上限高速及欧美免费安装则选 Max。"
         ],
         "comparisonTable": {
@@ -350096,7 +350096,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-plans-100-200-max-ar",
     "locale": "ar",
     "translationKey": "starlink-planos-residenciais",
-    "title": "باقات Starlink المنزلية: أيها تختار، باقتا عُمان وقطر أم 100 و200 وMax الدولية؟",
+    "title": "باقات Starlink المنزلية: أيها تختار؟",
     "seoTitle": "باقات Starlink: 100 و200 وMax مقابل عُمان وقطر",
     "type": "دليل",
     "category": "guias-praticos-utilidade",
@@ -350262,7 +350262,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "ما الذي يتغير غير السرعة: الطبق (Mini مقابل Standard)، التعاقد، والتركيب",
         "paragraphs": [
           "في أسواق 100 و200 وMax، لا تغيّر الترقية سرعة التنزيل وحدها، بل تغيّر الطبق ورسوم التركيب أيضًا. في أوروبا تأتي باقة 100 Mbps مع طبق Mini X (إيجار 0 €، وتركيب احترافي اختياري بـ 172 €)، بينما تنتقل باقتا 200 Mbps وMax إلى طبق Standard 4 الأكبر (وStandard 4 X في Max بلشبونة)، وتقتصر مجانية التركيب الاحترافي على باقة Max وحدها. أما في بريطانيا فتأتي الباقات الثلاث مع Standard 4 (إيجار £0، وتركيب £74 في 100 و200 ومجاني في Max). وفي الولايات المتحدة تمنح 100 Mbps جهاز Starlink V5 (تركيب $99 اختياري)، وتخفض 200 Mbps رسم التركيب إلى $49 مع Standard 4 X، بينما تلغيه Max ($0) مع Standard 4 X أيضًا.",
-          "أما في عُمان وقطر، فالجهاز يُشترى بالكامل بدون عقد التزام لـ 12 شهرًا (على عكس باقة Max المدعومة في البرازيل أو Standard 4 X في المكسيك حيث يُفرض التزام 12 شهرًا وغرامة إلغاء مبكر). وفي عُمان تتيح الشاشة للمشترك اختيار Standard 4 X أو Mini الأقل استهلاكًا للطاقة بنفس السعر الشهري للباقة. راجع تفاصيل الإلغاء والاسترداد في [دليل العقد والإلغاء](/ar/reviews/starlink-cancel-ar) والفروق التقنية بين الجهازين في [مقارنة Mini مقابل Standard](/ar/reviews/starlink-mini-or-standard-ar)."
+          "أما في عُمان وقطر، فالجهاز يُشترى بالكامل بدون عقد التزام لـ 12 شهرًا (على عكس Standard 4 X في المكسيك حيث يُفرض التزام 12 شهرًا وغرامة إلغاء مبكر). وفي عُمان تتيح الشاشة للمشترك اختيار Standard 4 X أو Mini الأقل استهلاكًا للطاقة بنفس السعر الشهري للباقة. راجع تفاصيل الإلغاء والاسترداد في [دليل العقد والإلغاء](/ar/reviews/starlink-cancel-ar) والفروق التقنية بين الجهازين في [مقارنة Mini مقابل Standard](/ar/reviews/starlink-mini-or-standard-ar)."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-antena-roteador-oficial.webp",
@@ -352632,7 +352632,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "is-yesstyle-worth-it",
     "locale": "en",
     "translationKey": "yesstyle-worth-it",
-    "title": "Is YesStyle worth it? What K-beauty and J-beauty to buy and when ordering pays off",
+    "title": "Is YesStyle worth it? When ordering pays off",
     "seoTitle": "Is YesStyle Worth It? K-Beauty, Shipping & Rewards",
     "type": "Buying Guide",
     "category": "guias-praticos-utilidade",
@@ -352875,7 +352875,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "yesstyle-vale-la-pena",
     "locale": "es",
     "translationKey": "yesstyle-worth-it",
-    "title": "¿YesStyle vale la pena? Qué comprar de belleza asiática y cuándo compensa pedir",
+    "title": "¿Vale la pena YesStyle? Cuándo compensa pedir",
     "seoTitle": "¿YesStyle vale la pena? K-beauty, envíos y ahorro",
     "type": "Guía de compra",
     "category": "guias-praticos-utilidade",
@@ -353118,7 +353118,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "yesstyle-vaut-il-le-coup",
     "locale": "fr",
     "translationKey": "yesstyle-worth-it",
-    "title": "YesStyle vaut-il le coup ? Quoi acheter en beauté asiatique et quand commander",
+    "title": "YesStyle vaut-il le coup ? Quand commander",
     "seoTitle": "YesStyle vaut-il le coup ? K-beauty, livraison et prix",
     "type": "Guide d'achat",
     "category": "guias-praticos-utilidade",
@@ -353361,7 +353361,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "lohnt-sich-yesstyle",
     "locale": "de",
     "translationKey": "yesstyle-worth-it",
-    "title": "Lohnt sich YesStyle? Was sich bei asiatischer Kosmetik lohnt und wann die Bestellung aufgeht",
+    "title": "Lohnt sich YesStyle? Wann sich eine Bestellung rechnet",
     "seoTitle": "Lohnt sich YesStyle? K-Beauty, Versand und Ersparnis",
     "type": "Kaufratgeber",
     "category": "guias-praticos-utilidade",
@@ -353604,7 +353604,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "yesstyle-conviene",
     "locale": "it",
     "translationKey": "yesstyle-worth-it",
-    "title": "YesStyle conviene? Cosa comprare nella bellezza asiatica e quando ha senso ordinare",
+    "title": "YesStyle conviene? Quando vale la pena ordinare",
     "seoTitle": "YesStyle conviene? K-beauty, spedizione e risparmi",
     "type": "Guida all'acquisto",
     "category": "guias-praticos-utilidade",
@@ -353847,7 +353847,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "yesstyle-worth-it-ko",
     "locale": "ko",
     "translationKey": "yesstyle-worth-it",
-    "title": "YesStyle 살 만할까? K-뷰티 추천 품목과 직구가 유리한 경우",
+    "title": "YesStyle 살 만할까? 직구가 이득인 경우",
     "seoTitle": "YesStyle 살 만할까? K-뷰티, 배송, 리워드 코드",
     "type": "구매 가이드",
     "category": "guias-praticos-utilidade",
@@ -354016,11 +354016,11 @@ const reviewsChunk2: unknown[] = [
         ],
         "links": [
           {
-            "label": "YesStyle 한국 배송: 배송 기간, 배송비, 관세",
+            "label": "YesStyle 한국 배송은 며칠 걸릴까?",
             "href": "/ko/reviews/yesstyle-shipping-korea-ko"
           },
           {
-            "label": "YesStyle, Stylevana, Olive Young, StyleKorean, Jolse: 반품은 어디서 며칠까지 될까?",
+            "label": "YesStyle, Stylevana 등 K-뷰티 쇼핑몰 5곳: 어디서 반품이 될까?",
             "href": "/ko/reviews/yesstyle-vs-stylevana-ko"
           }
         ]
@@ -354090,7 +354090,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "yesstyle-worth-it-ja",
     "locale": "ja",
     "translationKey": "yesstyle-worth-it",
-    "title": "YesStyleは買う価値ある？アジアコスメで狙う商品と、まとめ買いが得になるとき",
+    "title": "YesStyleは買う価値ある？まとめ買いが得になるのはいつ？",
     "seoTitle": "YesStyleは買う価値ある？K-beauty・配送・割引",
     "type": "購入ガイド",
     "category": "guias-praticos-utilidade",
@@ -354259,11 +354259,11 @@ const reviewsChunk2: unknown[] = [
         ],
         "links": [
           {
-            "label": "YesStyleの日本への配送：日数・送料・関税",
+            "label": "YesStyleは日本に届く？何日かかる？",
             "href": "/ja/reviews/yesstyle-shipping-japan-ja"
           },
           {
-            "label": "YesStyleとStylevana、返品しやすいのはどっち？5店の返品条件の違い",
+            "label": "YesStyleやStylevanaなど韓国コスメ5店：返品できるのはどこ？",
             "href": "/ja/reviews/yesstyle-vs-stylevana-ja"
           }
         ]
@@ -354333,7 +354333,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "yesstyle-worth-it-zh-hant",
     "locale": "zh-hant",
     "translationKey": "yesstyle-worth-it",
-    "title": "YesStyle 值得買嗎？哪些亞洲美妝值得買，何時該拆單？",
+    "title": "YesStyle 值得買嗎？什麼時候下單才划算",
     "seoTitle": "YesStyle 值得買嗎？韓妝、運送與獎勵碼指南",
     "type": "購買指南",
     "category": "guias-praticos-utilidade",
@@ -354502,11 +354502,11 @@ const reviewsChunk2: unknown[] = [
         ],
         "links": [
           {
-            "label": "YesStyle 寄送台灣、香港與澳門：運送時間、運費與稅費",
+            "label": "YesStyle 寄到台灣、香港與澳門要等多久？",
             "href": "/zh-hant/reviews/yesstyle-shipping-taiwan-hong-kong-zh-hant"
           },
           {
-            "label": "YesStyle、Stylevana 等五家韓妝店：誰接受退貨、期限多久？",
+            "label": "YesStyle、Stylevana 等五家韓妝店：哪家接受退貨？",
             "href": "/zh-hant/reviews/yesstyle-vs-stylevana-zh-hant"
           }
         ]
@@ -354554,7 +354554,7 @@ const reviewsChunk2: unknown[] = [
         "emphasis": "Cecília 的總結建議：挑選有庫存的商品避免單一品項卡住整箱出貨，並善用商店優惠券搭配獎勵碼 CECILIA010，不要為了湊免運而硬塞不需要的品項，這樣在 YesStyle 下單最划算。",
         "links": [
           {
-            "label": "YesStyle 還是 Olive Young：哪家寄到你的國家，該選哪個？",
+            "label": "YesStyle 還是 Olive Young：哪家能寄到你的國家？",
             "href": "/zh-hant/reviews/yesstyle-vs-olive-young-zh-hant"
           }
         ]
@@ -354576,7 +354576,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "yesstyle-worth-it-zh-hans",
     "locale": "zh-hans",
     "translationKey": "yesstyle-worth-it",
-    "title": "YesStyle 值得买吗？亚洲美妆买什么、什么时候下单划算",
+    "title": "YesStyle 值得买吗？什么时候下单才划算",
     "seoTitle": "YesStyle 值得买吗？韩妆、运送与奖励码指南",
     "type": "购买指南",
     "category": "guias-praticos-utilidade",
@@ -354745,11 +354745,11 @@ const reviewsChunk2: unknown[] = [
         ],
         "links": [
           {
-            "label": "YesStyle 寄往新加坡与马来西亚：运送时间、运费与税费",
+            "label": "YesStyle 寄到新加坡和马来西亚要多久？",
             "href": "/zh-hans/reviews/yesstyle-shipping-singapore-malaysia-zh-hans"
           },
           {
-            "label": "YesStyle、Stylevana 等五家韩妆店：谁接受退货、期限多久？",
+            "label": "YesStyle、Stylevana 等五家韩妆店：哪家接受退货？",
             "href": "/zh-hans/reviews/yesstyle-vs-stylevana-zh-hans"
           }
         ]
@@ -354797,7 +354797,7 @@ const reviewsChunk2: unknown[] = [
         "emphasis": "Cecília 的总结：筛选有库存商品避免整箱发货被单个慢发单品卡住，并用商店优惠券叠加奖励码 CECILIA010，不去硬凑不必要的商品拿免运费，是在 YesStyle 下单最划算的方式。",
         "links": [
           {
-            "label": "YesStyle 还是 Olive Young？哪家寄到你的国家，该选哪家",
+            "label": "YesStyle 还是 Olive Young：哪家能寄到你的国家？",
             "href": "/zh-hans/reviews/yesstyle-vs-olive-young-zh-hans"
           }
         ]
@@ -354819,7 +354819,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "yesstyle-worth-it-ar",
     "locale": "ar",
     "translationKey": "yesstyle-worth-it",
-    "title": "هل متجر YesStyle يستحق الشراء؟ ماذا تشتري من الجمال الآسيوي ومتى يناسبك الطلب",
+    "title": "هل YesStyle يستحق الشراء؟ متى يجدي الطلب",
     "seoTitle": "هل YesStyle يستحق الشراء؟ الجمال الكوري والشحن والتوفير",
     "type": "دليل شراء",
     "category": "guias-praticos-utilidade",
@@ -354921,7 +354921,7 @@ const reviewsChunk2: unknown[] = [
         ],
         "links": [
           {
-            "label": "شرح K-Beauty: لماذا أصبحت ظاهرة عالمية وأين تتسوق منتجاتها",
+            "label": "ما هي K-Beauty ولماذا أصبحت اتجاهًا عالميًا؟",
             "href": "/ar/reviews/yesstyle-kbeauty-guide-ar"
           }
         ]
@@ -355435,7 +355435,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-mini-x-home-test-first-impressions",
     "translationKey": "starlink-mini-x-primeiras-impressoes",
     "locale": "en",
-    "title": "I tested Starlink Mini X with Router Mini at home: unboxing, balcony setup and first impressions",
+    "title": "I tested Starlink Mini X at home: set up in under 20 minutes",
     "seoTitle": "Starlink Mini X home test: setup, speed and Router Mini",
     "type": "First Impressions",
     "category": "produtos-experiencias",
@@ -355454,7 +355454,7 @@ const reviewsChunk2: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "I bought and tested Starlink Mini X with Router Mini on Brazil's Residential Max plan: delivery, balcony test setup, 200 Mbps first test and indoor Wi-Fi.",
+    "description": "I bought and tested Starlink Mini X with Router Mini on the Residential Max plan: delivery, balcony test setup, 200 Mbps first test and indoor Wi-Fi.",
     "metaDescription": "I tested Starlink Mini X with Router Mini at home: 15-20 min setup, 200 Mbps on 1st test on the balcony and Wi-Fi reach through thick walls.",
     "publishedAt": "November 26, 2026",
     "publishedAtISO": "2026-11-26",
@@ -355474,7 +355474,7 @@ const reviewsChunk2: unknown[] = [
       {
         "image": "/images/reviews/starlink/starlink-mini-x-caixa-fechada.webp",
         "alt": "Closed cardboard shipping box of the Starlink Mini X kit resting on a table",
-        "caption": "Outer shipping box of the Starlink Mini X kit delivered to my home in Brazil.",
+        "caption": "Outer shipping box of the Starlink Mini X kit delivered to my home.",
         "objectFit": "cover",
         "aspectRatio": 1.6842
       },
@@ -355487,7 +355487,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-x-traseira-portas-anatel.webp",
-        "alt": "Rear of the Starlink Mini X dish with kickstand lifted, showing the DC power input, sealed RJ45 port and Brazil Anatel label",
+        "alt": "Rear of the Starlink Mini X dish with kickstand lifted, showing the DC power input, sealed RJ45 port and Anatel label",
         "caption": "Under the Mini X hinged kickstand sit the power connector and the RJ45 port protected by a weather seal plug.",
         "objectFit": "contain",
         "aspectRatio": 0.5631
@@ -355501,7 +355501,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-roteador-portas-base.webp",
-        "alt": "Metal stand and underside of the Starlink Router Mini showing the two numbered Ethernet ports 1 and 2 and Brazil Anatel certification",
+        "alt": "Metal stand and underside of the Starlink Router Mini showing the two numbered Ethernet ports 1 and 2 and Anatel certification",
         "caption": "The Router Mini includes its own metal base and features two wired Ethernet ports (1 and 2) underneath.",
         "objectFit": "cover",
         "aspectRatio": 1.7758
@@ -355526,10 +355526,10 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "When neighborhood fiber fluctuates or drops in the middle of work, having an independent backup connection pays off even at an urban address with wired service.",
           "On November 19, 2026, I bought the Starlink Mini X kit on the Residential Max plan. The kit came with the dish, the power accessories and a Router Mini with its own base. The order arrived seven days later, on November 26, 2026, well packed, with each piece separated in molded pulp dividers.",
-          "Right after completing the purchase on the official website, I was able to schedule the free professional installation included with the Brazilian plan (this varies by country) directly through an external booking partner linked by Starlink, with the visit set for December 10, 2026. If you plan to subscribe for the first time, starting your order on starlink.com through the official link on our [Starlink referral page](/en/coupons/starlink) locks in US$ 100 in the US or £40 in the UK as a bill credit after two paid billing cycles (and the referrer gets the same reward), alongside the 30-day window to test and return the undamaged kit if the signal does not meet your needs."
+          "Right after completing the purchase on the official website, I was able to schedule the free professional installation included with the plan (this varies by country) directly through an external booking partner linked by Starlink, with the visit set for December 10, 2026. If you plan to subscribe for the first time, starting your order on starlink.com through the official link on our [Starlink referral page](/en/coupons/starlink) locks in US$ 100 in the US or £40 in the UK as a bill credit after two paid billing cycles (and the referrer gets the same reward), alongside the 30-day window to test and return the undamaged kit if the signal does not meet your needs."
         ],
         "comparisonTable": {
-          "caption": "Items received in my Residential Max order in Brazil and specs printed on the labels.",
+          "caption": "Items received in my Residential Max order and specs printed on the labels.",
           "headers": [
             "Order hardware",
             "Model and certification",
@@ -355538,12 +355538,12 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "Starlink Mini X kit (with built-in router)",
-              "UTA-231, IP67 Type 4 rating, Brazil Anatel 01537-25-13890",
-              "Rear hinged kickstand, grey DC power cable, 60 W power supply (UTP-231P, Brazil plug) and pipe adapter"
+              "UTA-231, IP67 Type 4 rating, Anatel 01537-25-13890",
+              "Rear hinged kickstand, grey DC power cable, 60 W power supply (UTP-231P) and pipe adapter"
             ],
             [
               "Starlink Router Mini (included in the Mini X kit)",
-              "Brazil Anatel 03912-25-13890",
+              "Anatel 03912-25-13890",
               "Metal stand base, compact power adapter (UTP-251L) and 2 numbered RJ45 Ethernet ports (1 and 2) on the base"
             ]
           ]
@@ -355589,8 +355589,8 @@ const reviewsChunk2: unknown[] = [
         },
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-painel-residencial-max.webp",
-          "alt": "Starlink app dashboard in Portuguese from the Brazilian unit showing the Mini dish on the Residential Max plan downloading a software update at 86%",
-          "caption": "Portuguese Starlink app dashboard on my Brazilian unit confirming the Mini on the Residential Max plan during the initial update.",
+          "alt": "Starlink app dashboard in Portuguese from my unit showing the Mini dish on the Residential Max plan downloading a software update at 86%",
+          "caption": "Portuguese Starlink app dashboard on my unit confirming the Mini on the Residential Max plan during the initial update.",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
         },
@@ -355621,7 +355621,7 @@ const reviewsChunk2: unknown[] = [
               "label": "First test upload",
               "value": "19",
               "unit": " Mbps",
-              "note": "Brazil Residential Max plan"
+              "note": "Residential Max plan"
             },
             {
               "label": "Latency (ping)",
@@ -355675,7 +355675,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-configuracoes.webp",
           "alt": "Settings menu in the Portuguese Starlink app showing Router and Starlink tabs, sleep schedule and obstruction map reset",
-          "caption": "Dish settings menu inside the Portuguese Starlink app on my Brazilian unit.",
+          "caption": "Dish settings menu inside the Portuguese Starlink app on my unit.",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
         },
@@ -355808,7 +355808,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-mini-x-prueba-en-casa-primeras-impresiones",
     "translationKey": "starlink-mini-x-primeiras-impressoes",
     "locale": "es",
-    "title": "Probé Starlink Mini X con Router Mini en casa: unboxing, prueba en el balcón y primeras impresiones",
+    "title": "Probé la Starlink Mini X en casa: instalada en menos de 20 minutos",
     "seoTitle": "Starlink Mini X en casa: prueba real y Router Mini",
     "type": "Primeras Impresiones",
     "category": "produtos-experiencias",
@@ -355827,7 +355827,7 @@ const reviewsChunk2: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "Compré y probé Starlink Mini X con Router Mini en el plan Residencial Max de Brasil: envío, apoyo en el balcón, 200 Mbps en la primera prueba y alcance Wi-Fi.",
+    "description": "Compré y probé Starlink Mini X con Router Mini en el plan Residencial Max: envío, apoyo en el balcón, 200 Mbps en la primera prueba y alcance Wi-Fi.",
     "metaDescription": "Probé Starlink Mini X con Router Mini en Residencial Max: activación en 15 a 20 min, 200 Mbps en 1.ª prueba en el balcón y Wi-Fi tras muros gruesos.",
     "publishedAt": "26 de noviembre de 2026",
     "publishedAtISO": "2026-11-26",
@@ -355847,7 +355847,7 @@ const reviewsChunk2: unknown[] = [
       {
         "image": "/images/reviews/starlink/starlink-mini-x-caixa-fechada.webp",
         "alt": "Caja de cartón cerrada del kit Starlink Mini X apoyada sobre una mesa",
-        "caption": "Embalaje exterior del kit Starlink Mini X entregado en mi domicilio en Brasil.",
+        "caption": "Embalaje exterior del kit Starlink Mini X entregado en mi domicilio.",
         "objectFit": "cover",
         "aspectRatio": 1.6842
       },
@@ -355860,7 +355860,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-x-traseira-portas-anatel.webp",
-        "alt": "Parte trasera de la antena Starlink Mini X con el soporte articulado levantado, entrada de corriente CC, puerto RJ45 sellado y etiqueta de Anatel en Brasil",
+        "alt": "Parte trasera de la antena Starlink Mini X con el soporte articulado levantado, entrada de corriente CC, puerto RJ45 sellado y etiqueta de Anatel",
         "caption": "Bajo el soporte articulado de la Mini X quedan el conector de corriente y el puerto RJ45 protegido con tapón de sellado.",
         "objectFit": "contain",
         "aspectRatio": 0.5631
@@ -355874,7 +355874,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-roteador-portas-base.webp",
-        "alt": "Base metálica y parte inferior del Router Mini de Starlink con los dos puertos Ethernet numerados 1 y 2 y la homologación de Anatel en Brasil",
+        "alt": "Base metálica y parte inferior del Router Mini de Starlink con los dos puertos Ethernet numerados 1 y 2 y la homologación de Anatel",
         "caption": "El Router Mini incluye su propia base metálica y trae dos puertos Ethernet cableados (1 y 2) en la parte inferior.",
         "objectFit": "cover",
         "aspectRatio": 1.7758
@@ -355899,10 +355899,10 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "Cuando la fibra del barrio oscila o se corta en plena jornada laboral, contar con un enlace independiente compensa incluso en una dirección urbana con servicio por cable.",
           "El 19/11/2026 compré el kit de la Starlink Mini X con el plan Residencial Max. El kit llegó con la antena, los accesorios de la fuente y un Router Mini con base propia. El pedido llegó siete días después, el 26/11/2026, bien embalado, con cada pieza separada en las bandejas de pulpa moldeada.",
-          "Nada más cerrar la compra en la web oficial, pude programar la instalación profesional gratuita incluida en el plan brasileño (esto varía según el país) directamente en una plataforma externa indicada por la propia Starlink, con visita prevista para el 10/12/2026. Si vas a contratar por primera vez, abrir el pedido en starlink.com desde el enlace oficial de nuestra [página de referido de Starlink](/es/coupons/starlink) asegura 45 € de crédito en factura en España (y referencia de MX$ 700 en México; confirma siempre el importe que muestra tu pantalla de pedido antes de pagar) tras dos ciclos pagados al día, y quien invita recibe el mismo valor, además de la ventana de 30 días para probar y devolver el kit sin daños si la señal no cumple en tu domicilio."
+          "Nada más cerrar la compra en la web oficial, pude programar la instalación profesional gratuita incluida en el plan (esto varía según el país) directamente en una plataforma externa indicada por la propia Starlink, con visita prevista para el 10/12/2026. Si vas a contratar por primera vez, abrir el pedido en starlink.com desde el enlace oficial de nuestra [página de referido de Starlink](/es/coupons/starlink) asegura 45 € de crédito en factura en España (y referencia de MX$ 700 en México; confirma siempre el importe que muestra tu pantalla de pedido antes de pagar) tras dos ciclos pagados al día, y quien invita recibe el mismo valor, además de la ventana de 30 días para probar y devolver el kit sin daños si la señal no cumple en tu domicilio."
         ],
         "comparisonTable": {
-          "caption": "Artículos recibidos en mi pedido del plan Residencial Max en Brasil y datos visibles en las etiquetas.",
+          "caption": "Artículos recibidos en mi pedido del plan Residencial Max y datos visibles en las etiquetas.",
           "headers": [
             "Equipo del pedido",
             "Modelo y homologación",
@@ -355911,12 +355911,12 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "Kit Starlink Mini X (con router integrado)",
-              "UTA-231, protección IP67 Tipo 4, Anatel Brasil 01537-25-13890",
-              "Soporte articulado trasero, cable de alimentación CC gris, fuente de 60 W (UTP-231P, clavija brasileña) y adaptador de tubo"
+              "UTA-231, protección IP67 Tipo 4, Anatel 01537-25-13890",
+              "Soporte articulado trasero, cable de alimentación CC gris, fuente de 60 W (UTP-231P) y adaptador de tubo"
             ],
             [
               "Router Mini Starlink (incluido en el kit de la Mini X)",
-              "Anatel Brasil 03912-25-13890",
+              "Anatel 03912-25-13890",
               "Base metálica de apoyo, fuente compacta (UTP-251L) y 2 puertos Ethernet RJ45 numerados (1 y 2) en la base"
             ]
           ]
@@ -355962,8 +355962,8 @@ const reviewsChunk2: unknown[] = [
         },
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-painel-residencial-max.webp",
-          "alt": "Panel de la app de Starlink en portugués de mi unidad brasileña mostrando la antena Mini en el plan Residencial Max descargando la actualización al 86%",
-          "caption": "Panel en portugués de la app en mi unidad brasileña confirmando la Mini en el plan Residencial Max durante la actualización inicial.",
+          "alt": "Panel de la app de Starlink en portugués de mi unidad mostrando la antena Mini en el plan Residencial Max descargando la actualización al 86%",
+          "caption": "Panel en portugués de la app en mi unidad confirmando la Mini en el plan Residencial Max durante la actualización inicial.",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
         },
@@ -355994,7 +355994,7 @@ const reviewsChunk2: unknown[] = [
               "label": "Subida en 1.ª prueba",
               "value": "19",
               "unit": " Mbps",
-              "note": "Plan Residencial Max en Brasil"
+              "note": "Plan Residencial Max"
             },
             {
               "label": "Latencia (ping)",
@@ -356048,7 +356048,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-configuracoes.webp",
           "alt": "Menú de ajustes en la app de Starlink en portugués con las pestañas de Router y Starlink, horario de inactividad y reinicio del mapa de obstrucciones",
-          "caption": "Menú de ajustes de la antena en la app de Starlink en portugués de mi unidad brasileña.",
+          "caption": "Menú de ajustes de la antena en la app de Starlink en portugués de mi unidad.",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
         },
@@ -356181,7 +356181,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-mini-x-test-maison-premieres-impressions",
     "translationKey": "starlink-mini-x-primeiras-impressoes",
     "locale": "fr",
-    "title": "J'ai testé Starlink Mini X avec Routeur Mini chez moi : déballage, essai sur le balcon et premières impressions",
+    "title": "J'ai testé Starlink Mini X chez moi : installé en moins de 20 minutes",
     "seoTitle": "Starlink Mini X à la maison : test réel et Routeur Mini",
     "type": "Premières impressions",
     "category": "produtos-experiencias",
@@ -356200,7 +356200,7 @@ const reviewsChunk2: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "J'ai acheté et testé Starlink Mini X avec Routeur Mini sur le forfait brésilien Résidentiel Max : livraison, appui sur le balcon, 200 Mbps au 1er test et portée Wi-Fi.",
+    "description": "J'ai acheté et testé Starlink Mini X avec Routeur Mini sur le forfait Résidentiel Max : livraison, appui sur le balcon, 200 Mbps au 1er test et portée Wi-Fi.",
     "metaDescription": "J'ai testé Starlink Mini X avec Routeur Mini chez moi : activation en 15 à 20 min, 200 Mbps au 1er essai sur le balcon et Wi-Fi à travers murs épais.",
     "publishedAt": "26 novembre 2026",
     "publishedAtISO": "2026-11-26",
@@ -356220,7 +356220,7 @@ const reviewsChunk2: unknown[] = [
       {
         "image": "/images/reviews/starlink/starlink-mini-x-caixa-fechada.webp",
         "alt": "Carton d'expédition fermé du kit Starlink Mini X posé sur une table",
-        "caption": "Emballage extérieur du kit Starlink Mini X livré à mon domicile au Brésil.",
+        "caption": "Emballage extérieur du kit Starlink Mini X livré à mon domicile.",
         "objectFit": "cover",
         "aspectRatio": 1.6842
       },
@@ -356233,7 +356233,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-x-traseira-portas-anatel.webp",
-        "alt": "Face arrière de l'antenne Starlink Mini X avec béquille relevée, prise d'alimentation CC, port RJ45 protégé et étiquette Anatel du Brésil",
+        "alt": "Face arrière de l'antenne Starlink Mini X avec béquille relevée, prise d'alimentation CC, port RJ45 protégé et étiquette Anatel",
         "caption": "Sous la béquille articulée de la Mini X se trouvent le connecteur d'alimentation et le port RJ45 protégé par un bouchon d'étanchéité.",
         "objectFit": "contain",
         "aspectRatio": 0.5631
@@ -356247,7 +356247,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-roteador-portas-base.webp",
-        "alt": "Base métallique et dessous du Routeur Mini Starlink montrant les deux ports Ethernet numérotés 1 et 2 et l'homologation Anatel du Brésil",
+        "alt": "Base métallique et dessous du Routeur Mini Starlink montrant les deux ports Ethernet numérotés 1 et 2 et l'homologation Anatel",
         "caption": "Le Routeur Mini s'accompagne de sa propre base métallique et intègre deux ports Ethernet filaires (1 et 2) par-dessous.",
         "objectFit": "cover",
         "aspectRatio": 1.7758
@@ -356272,10 +356272,10 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "Lorsque la fibre du quartier varie ou coupe en pleine journée de travail, disposer d'un lien de secours indépendant se justifie même à une adresse urbaine raccordée.",
           "Le 19/11/2026, j'ai acheté le kit Starlink Mini X avec le forfait Résidentiel Max. Le kit est arrivé avec l'antenne, les accessoires d'alimentation et un Routeur Mini avec son propre socle. La commande est arrivée sept jours plus tard, le 26/11/2026, bien emballée, chaque pièce séparée dans des compartiments en pulpe moulée.",
-          "Juste après avoir validé l'achat sur le site officiel, j'ai pu planifier l'installation professionnelle gratuite incluse dans l'offre brésilienne (cela varie selon les pays) directement sur un portail partenaire indiqué par Starlink, avec une intervention prévue le 10/12/2026. Si vous comptez vous abonner pour la première fois, ouvrir votre commande sur starlink.com depuis le lien officiel de notre [page de parrainage Starlink](/fr/coupons/starlink) garantit 45 € de crédit sur facture après deux cycles payés à temps (et le parrain reçoit le même montant), en plus de la fenêtre de 30 jours pour tester et renvoyer le kit intact si le signal ne convient pas à votre adresse."
+          "Juste après avoir validé l'achat sur le site officiel, j'ai pu planifier l'installation professionnelle gratuite incluse dans l'offre (cela varie selon les pays) directement sur un portail partenaire indiqué par Starlink, avec une intervention prévue le 10/12/2026. Si vous comptez vous abonner pour la première fois, ouvrir votre commande sur starlink.com depuis le lien officiel de notre [page de parrainage Starlink](/fr/coupons/starlink) garantit 45 € de crédit sur facture après deux cycles payés à temps (et le parrain reçoit le même montant), en plus de la fenêtre de 30 jours pour tester et renvoyer le kit intact si le signal ne convient pas à votre adresse."
         ],
         "comparisonTable": {
-          "caption": "Matériel reçu dans ma commande sur le forfait Résidentiel Max au Brésil et mentions lisibles sur les étiquettes.",
+          "caption": "Matériel reçu dans ma commande sur le forfait Résidentiel Max et mentions lisibles sur les étiquettes.",
           "headers": [
             "Matériel commandé",
             "Modèle et homologation",
@@ -356284,12 +356284,12 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "Kit Starlink Mini X (avec routeur intégré)",
-              "UTA-231, protection IP67 Type 4, Anatel Brésil 01537-25-13890",
-              "Béquille arrière articulée, câble d'alimentation CC gris, bloc 60 W (UTP-231P, prise brésilienne) et adaptateur de mât"
+              "UTA-231, protection IP67 Type 4, Anatel 01537-25-13890",
+              "Béquille arrière articulée, câble d'alimentation CC gris, bloc 60 W (UTP-231P) et adaptateur de mât"
             ],
             [
               "Routeur Mini Starlink (inclus dans le kit de la Mini X)",
-              "Anatel Brésil 03912-25-13890",
+              "Anatel 03912-25-13890",
               "Socle métallique d'appui, alimentation compacte (UTP-251L) et 2 ports Ethernet RJ45 numérotés (1 et 2) sous la base"
             ]
           ]
@@ -356335,8 +356335,8 @@ const reviewsChunk2: unknown[] = [
         },
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-painel-residencial-max.webp",
-          "alt": "Tableau de bord de l'appli Starlink en portugais sur mon appareil brésilien montrant l'antenne Mini sur le forfait Résidentiel Max pendant le téléchargement de la mise à jour à 86 %",
-          "caption": "Tableau de bord en portugais de l'appli sur mon appareil brésilien confirmant la Mini sur le forfait Résidentiel Max durant la mise à jour initiale.",
+          "alt": "Tableau de bord de l'appli Starlink en portugais sur mon appareil montrant l'antenne Mini sur le forfait Résidentiel Max pendant le téléchargement de la mise à jour à 86 %",
+          "caption": "Tableau de bord en portugais de l'appli sur mon appareil confirmant la Mini sur le forfait Résidentiel Max durant la mise à jour initiale.",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
         },
@@ -356367,7 +356367,7 @@ const reviewsChunk2: unknown[] = [
               "label": "Émission au 1er test",
               "value": "19",
               "unit": " Mbps",
-              "note": "Forfait brésilien Résidentiel Max"
+              "note": "Forfait Résidentiel Max"
             },
             {
               "label": "Latence (ping)",
@@ -356421,7 +356421,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-configuracoes.webp",
           "alt": "Menu Paramètres de l'appli Starlink en portugais affichant les onglets Routeur et Starlink, l'horaire d'inactivité et la réinitialisation de la carte d'obstructions",
-          "caption": "Menu des paramètres de l'antenne dans l'appli Starlink en portugais sur mon appareil brésilien.",
+          "caption": "Menu des paramètres de l'antenne dans l'appli Starlink en portugais sur mon appareil.",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
         },
@@ -356554,7 +356554,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-mini-x-test-zuhause-erste-eindruecke",
     "translationKey": "starlink-mini-x-primeiras-impressoes",
     "locale": "de",
-    "title": "Ich habe Starlink Mini X mit Router Mini zuhause getestet: Unboxing, Balkon-Aufbau und erste Eindrücke",
+    "title": "Ich habe Starlink Mini X zuhause getestet: In unter 20 Minuten eingerichtet",
     "seoTitle": "Starlink Mini X zuhause: Praxistest & Router Mini",
     "type": "Erste Eindrücke",
     "category": "produtos-experiencias",
@@ -356573,7 +356573,7 @@ const reviewsChunk2: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "Ich habe Starlink Mini X mit Router Mini im brasilianischen Tarif Residential Max getestet: Lieferung, Balkon-Test, 200 Mbit/s beim ersten Test und WLAN-Reichweite.",
+    "description": "Ich habe Starlink Mini X mit Router Mini im Tarif Residential Max getestet: Lieferung, Balkon-Test, 200 Mbit/s beim ersten Test und WLAN-Reichweite.",
     "metaDescription": "Starlink Mini X mit Router Mini zuhause getestet: Setup in 15 bis 20 Min., 200 Mbit/s im 1. Test auf dem Balkon und WLAN-Signal durch dicke Wände.",
     "publishedAt": "26. November 2026",
     "publishedAtISO": "2026-11-26",
@@ -356593,7 +356593,7 @@ const reviewsChunk2: unknown[] = [
       {
         "image": "/images/reviews/starlink/starlink-mini-x-caixa-fechada.webp",
         "alt": "Geschlossener Versandkarton des Starlink Mini X Kits auf einem Tisch",
-        "caption": "Außenverpackung des Starlink Mini X Kits nach der Lieferung bei mir zuhause in Brasilien.",
+        "caption": "Außenverpackung des Starlink Mini X Kits nach der Lieferung bei mir zuhause.",
         "objectFit": "cover",
         "aspectRatio": 1.6842
       },
@@ -356606,7 +356606,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-x-traseira-portas-anatel.webp",
-        "alt": "Rückseite der Starlink Mini X Antenne mit aufgeklapptem Standfuß, DC-Stromeingang, abgedichtetem RJ45-Anschluss und brasilianischem Anatel-Siegel",
+        "alt": "Rückseite der Starlink Mini X Antenne mit aufgeklapptem Standfuß, DC-Stromeingang, abgedichtetem RJ45-Anschluss und Anatel-Siegel",
         "caption": "Unter dem ausklappbaren Ständer der Mini X sitzen der Stromanschluss und der durch einen Dichtstopfen geschützte RJ45-Port.",
         "objectFit": "contain",
         "aspectRatio": 0.5631
@@ -356620,7 +356620,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-roteador-portas-base.webp",
-        "alt": "Metallfuß und Unterseite des Starlink Router Mini mit den zwei nummerierten Ethernet-Ports 1 und 2 sowie brasilianischer Anatel-Zulassung",
+        "alt": "Metallfuß und Unterseite des Starlink Router Mini mit den zwei nummerierten Ethernet-Ports 1 und 2 sowie Anatel-Zulassung",
         "caption": "Der Router Mini bringt einen eigenen Metallfuß mit und bietet an der Unterseite zwei kabelgebundene Ethernet-Ports (1 und 2).",
         "objectFit": "cover",
         "aspectRatio": 1.7758
@@ -356645,10 +356645,10 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "Wenn die Glasfaserleitung im Viertel mitten in der Arbeit schwankt oder ausfällt, lohnt sich eine unabhängige Zweitleitung selbst an einer städtischen Adresse mit Kabelanschluss.",
           "Am 19.11.2026 habe ich das Starlink Mini X Kit im Tarif Residential Max gekauft. Das Kit kam mit der Antenne, dem Netzteil-Zubehör und einem Router Mini mit eigener Basis. Die Bestellung traf sieben Tage später, am 26.11.2026, gut verpackt ein, jedes Teil getrennt in geformten Zellstofffächern.",
-          "Direkt nach dem Kauf auf der offiziellen Website konnte ich die im brasilianischen Tarif kostenlos enthaltene (das ist je nach Land unterschiedlich) professionelle Montage über einen von Starlink verlinkten Partner terminieren; der Besuch ist für den 10.12.2026 angesetzt. Wer erstmals abonniert, sichert sich bei Bestellung auf starlink.com über den offiziellen Link auf unserer [Starlink-Empfehlungsseite](/de/coupons/starlink) nach zwei pünktlich bezahlten Zyklen 45 € Rechnungsgutschrift (und der Empfehlende erhält denselben Betrag), zusätzlich zum 30-Tage-Fenster zum Testen und unbeschädigten Zurücksenden, falls das Signal vor Ort nicht passt."
+          "Direkt nach dem Kauf auf der offiziellen Website konnte ich die im Tarif kostenlos enthaltene (das ist je nach Land unterschiedlich) professionelle Montage über einen von Starlink verlinkten Partner terminieren; der Besuch ist für den 10.12.2026 angesetzt. Wer erstmals abonniert, sichert sich bei Bestellung auf starlink.com über den offiziellen Link auf unserer [Starlink-Empfehlungsseite](/de/coupons/starlink) nach zwei pünktlich bezahlten Zyklen 45 € Rechnungsgutschrift (und der Empfehlende erhält denselben Betrag), zusätzlich zum 30-Tage-Fenster zum Testen und unbeschädigten Zurücksenden, falls das Signal vor Ort nicht passt."
         ],
         "comparisonTable": {
-          "caption": "In meiner Bestellung im brasilianischen Tarif Residential Max gelieferte Geräte und abgelesene Etikettendaten.",
+          "caption": "In meiner Bestellung im Tarif Residential Max gelieferte Geräte und abgelesene Etikettendaten.",
           "headers": [
             "Bestelltes Gerät",
             "Modell und Zulassung",
@@ -356657,12 +356657,12 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "Starlink Mini X Kit (mit integriertem Router)",
-              "UTA-231, Schutzart IP67 Typ 4, Anatel Brasilien 01537-25-13890",
-              "Ausklappbarer Ständer hinten, graues DC-Stromkabel, 60-W-Netzteil (UTP-231P, Brasilien-Stecker) und Rohradapter"
+              "UTA-231, Schutzart IP67 Typ 4, Anatel 01537-25-13890",
+              "Ausklappbarer Ständer hinten, graues DC-Stromkabel, 60-W-Netzteil (UTP-231P) und Rohradapter"
             ],
             [
               "Starlink Router Mini (im Mini-X-Kit enthalten)",
-              "Anatel Brasilien 03912-25-13890",
+              "Anatel 03912-25-13890",
               "Metallstandfuß, kompaktes Netzteil (UTP-251L) und 2 nummerierte RJ45-Ethernet-Ports (1 und 2) unten"
             ]
           ]
@@ -356708,8 +356708,8 @@ const reviewsChunk2: unknown[] = [
         },
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-painel-residencial-max.webp",
-          "alt": "Portugiesisches App-Dashboard auf meinem brasilianischen Gerät mit der Mini-Antenne im Tarif Residential Max beim Update-Download bei 86 %",
-          "caption": "Portugiesisches Starlink-App-Dashboard meines brasilianischen Geräts mit der Mini im Tarif Residential Max beim Erst-Update.",
+          "alt": "Portugiesisches App-Dashboard auf meinem Gerät mit der Mini-Antenne im Tarif Residential Max beim Update-Download bei 86 %",
+          "caption": "Portugiesisches Starlink-App-Dashboard meines Geräts mit der Mini im Tarif Residential Max beim Erst-Update.",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
         },
@@ -356740,7 +356740,7 @@ const reviewsChunk2: unknown[] = [
               "label": "Upload im 1. Test",
               "value": "19",
               "unit": " Mbit/s",
-              "note": "Brasilianischer Tarif Residential Max"
+              "note": "Tarif Residential Max"
             },
             {
               "label": "Latenz (Ping)",
@@ -356794,7 +356794,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-configuracoes.webp",
           "alt": "Einstellungsmenü der portugiesischen Starlink-App mit Reitern für Router und Starlink, Ruhezeitplan und Zurücksetzen der Hinderniskarte",
-          "caption": "Einstellungsmenü der Antenne in der portugiesischen Starlink-App meines brasilianischen Geräts.",
+          "caption": "Einstellungsmenü der Antenne in der portugiesischen Starlink-App meines Geräts.",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
         },
@@ -356927,7 +356927,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-mini-x-prova-a-casa-prime-impressioni",
     "translationKey": "starlink-mini-x-primeiras-impressoes",
     "locale": "it",
-    "title": "Ho provato Starlink Mini X con Router Mini a casa: unboxing, test sul balcone e prime impressioni",
+    "title": "Ho provato Starlink Mini X a casa: installata in meno di 20 minuti",
     "seoTitle": "Starlink Mini X a casa: prova reale e Router Mini",
     "type": "Prime impressioni",
     "category": "produtos-experiencias",
@@ -356946,7 +356946,7 @@ const reviewsChunk2: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "Ho comprato e provato Starlink Mini X con Router Mini sul piano Residenziale Max in Brasile: consegna, prova sul balcone, 200 Mbps al primo test e copertura Wi-Fi in casa.",
+    "description": "Ho comprato e provato Starlink Mini X con Router Mini sul piano Residenziale Max: consegna, prova sul balcone, 200 Mbps al primo test e copertura Wi-Fi in casa.",
     "metaDescription": "Ho provato Starlink Mini X con Router Mini a casa: attivazione in 15-20 min, 200 Mbps al 1° test dal balcone e Wi-Fi tra muri spessi.",
     "publishedAt": "26 novembre 2026",
     "publishedAtISO": "2026-11-26",
@@ -356966,7 +356966,7 @@ const reviewsChunk2: unknown[] = [
       {
         "image": "/images/reviews/starlink/starlink-mini-x-caixa-fechada.webp",
         "alt": "Scatola di cartone chiusa del kit Starlink Mini X appoggiata su un tavolo",
-        "caption": "Imballaggio esterno del kit Starlink Mini X consegnato a casa mia in Brasile.",
+        "caption": "Imballaggio esterno del kit Starlink Mini X consegnato a casa mia.",
         "objectFit": "cover",
         "aspectRatio": 1.6842
       },
@@ -356979,7 +356979,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-x-traseira-portas-anatel.webp",
-        "alt": "Retro dell'antenna Starlink Mini X con supporto basculante sollevato, ingresso alimentazione CC, porta RJ45 sigillata ed etichetta Anatel del Brasile",
+        "alt": "Retro dell'antenna Starlink Mini X con supporto basculante sollevato, ingresso alimentazione CC, porta RJ45 sigillata ed etichetta Anatel",
         "caption": "Sotto il piedino pieghevole della Mini X si trovano il connettore di alimentazione e la porta RJ45 protetta dal tappo di tenuta.",
         "objectFit": "contain",
         "aspectRatio": 0.5631
@@ -356993,7 +356993,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-roteador-portas-base.webp",
-        "alt": "Base metallica e parte inferiore del Router Mini Starlink con le due porte Ethernet numerate 1 e 2 e l'omologazione Anatel del Brasile",
+        "alt": "Base metallica e parte inferiore del Router Mini Starlink con le due porte Ethernet numerate 1 e 2 e l'omologazione Anatel",
         "caption": "Il Router Mini include la sua base metallica e integra due porte Ethernet cablate (1 e 2) sul lato inferiore.",
         "objectFit": "cover",
         "aspectRatio": 1.7758
@@ -357018,10 +357018,10 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "Quando la fibra di quartiere oscilla o cade nel bel mezzo del lavoro, avere una linea indipendente conviene anche in una zona urbana già cablata.",
           "Il 19/11/2026 ho comprato il kit Starlink Mini X con il piano Residenziale Max. Il kit è arrivato con l'antenna, gli accessori di alimentazione e un Router Mini con base propria. L'ordine è arrivato sette giorni dopo, il 26/11/2026, ben imballato, con ogni pezzo separato nei vassoi in polpa sagomata.",
-          "Subito dopo aver completato l'ordine sul sito ufficiale, ho potuto fissare l'installazione professionale gratuita inclusa nel piano brasiliano (varia da paese a paese) direttamente su un sito partner indicato da Starlink, con intervento previsto per il 10/12/2026. Se stai per abbonarti per la prima volta, avviare l'ordine su starlink.com dal link ufficiale della nostra [pagina invito Starlink](/it/coupons/starlink) assicura 45 € di credito sulla fattura dopo due cicli mensili pagati regolarmente (e chi invita riceve lo stesso importo), oltre alla finestra di 30 giorni per provare e restituire il kit integro se il segnale non ti soddisfa."
+          "Subito dopo aver completato l'ordine sul sito ufficiale, ho potuto fissare l'installazione professionale gratuita inclusa nel piano (varia da paese a paese) direttamente su un sito partner indicato da Starlink, con intervento previsto per il 10/12/2026. Se stai per abbonarti per la prima volta, avviare l'ordine su starlink.com dal link ufficiale della nostra [pagina invito Starlink](/it/coupons/starlink) assicura 45 € di credito sulla fattura dopo due cicli mensili pagati regolarmente (e chi invita riceve lo stesso importo), oltre alla finestra di 30 giorni per provare e restituire il kit integro se il segnale non ti soddisfa."
         ],
         "comparisonTable": {
-          "caption": "Apparati ricevuti nel mio ordine sul piano Residenziale Max in Brasile e dati leggibili sulle etichette.",
+          "caption": "Apparati ricevuti nel mio ordine sul piano Residenziale Max e dati leggibili sulle etichette.",
           "headers": [
             "Apparato dell'ordine",
             "Modello e omologazione",
@@ -357030,12 +357030,12 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "Kit Starlink Mini X (con router integrato)",
-              "UTA-231, protezione IP67 Tipo 4, Anatel Brasile 01537-25-13890",
-              "Supporto posteriore pieghevole, cavo alimentazione CC grigio, alimentatore 60 W (UTP-231P, spina brasiliana) e adattatore per palo"
+              "UTA-231, protezione IP67 Tipo 4, Anatel 01537-25-13890",
+              "Supporto posteriore pieghevole, cavo alimentazione CC grigio, alimentatore 60 W (UTP-231P) e adattatore per palo"
             ],
             [
               "Router Mini Starlink (incluso nel kit della Mini X)",
-              "Anatel Brasile 03912-25-13890",
+              "Anatel 03912-25-13890",
               "Base metallica d'appoggio, alimentatore compatto (UTP-251L) e 2 porte Ethernet RJ45 numerate (1 e 2) sulla base"
             ]
           ]
@@ -357081,8 +357081,8 @@ const reviewsChunk2: unknown[] = [
         },
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-painel-residencial-max.webp",
-          "alt": "Pannello dell'app Starlink in portoghese sulla mia unità brasiliana con l'antenna Mini sul piano Residenziale Max durante il download dell'aggiornamento all'86%",
-          "caption": "Pannello in portoghese dell'app sulla mia unità brasiliana che conferma la Mini sul piano Residenziale Max durante il primo aggiornamento.",
+          "alt": "Pannello dell'app Starlink in portoghese sulla mia unità con l'antenna Mini sul piano Residenziale Max durante il download dell'aggiornamento all'86%",
+          "caption": "Pannello in portoghese dell'app sulla mia unità che conferma la Mini sul piano Residenziale Max durante il primo aggiornamento.",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
         },
@@ -357113,7 +357113,7 @@ const reviewsChunk2: unknown[] = [
               "label": "Upload al 1° test",
               "value": "19",
               "unit": " Mbps",
-              "note": "Piano Residenziale Max in Brasile"
+              "note": "Piano Residenziale Max"
             },
             {
               "label": "Latenza (ping)",
@@ -357167,7 +357167,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-configuracoes.webp",
           "alt": "Menu Impostazioni dell'app Starlink in portoghese con le schede Router e Starlink, orario di sospensione e ripristino della mappa ostruzioni",
-          "caption": "Menu delle impostazioni dell'antenna nell'app Starlink in portoghese sulla mia unità brasiliana.",
+          "caption": "Menu delle impostazioni dell'antenna nell'app Starlink in portoghese sulla mia unità.",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
         },
@@ -357300,7 +357300,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-mini-x-home-test-ko",
     "translationKey": "starlink-mini-x-primeiras-impressoes",
     "locale": "ko",
-    "title": "집에서 스타링크 Mini X와 미니 라우터 직접 써 본 후기: 개봉기, 베란다 설치와 첫인상",
+    "title": "집에서 스타링크 Mini X를 써 봤어요: 20분도 안 돼 설치 완료",
     "seoTitle": "스타링크 Mini X 실사용 첫인상: 200 Mbps 속도·미니 라우터",
     "type": "첫인상 리뷰",
     "category": "produtos-experiencias",
@@ -357319,8 +357319,8 @@ const reviewsChunk2: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "브라질 자택에서 스타링크 Mini X와 미니 라우터를 직접 구매해 테스트했습니다. 베란다 임시 거치 200 Mbps 실측과 두꺼운 벽 Wi-Fi 범위를 정리했습니다.",
-    "metaDescription": "브라질 자택 스타링크 Mini X와 미니 라우터 후기: 15~20분 개통, 첫 측정 200 Mbps와 2 GB 안정적 업로드, 두꺼운 벽 실내 Wi-Fi 범위.",
+    "description": "자택에서 스타링크 Mini X와 미니 라우터를 직접 구매해 테스트했습니다. 베란다 임시 거치 200 Mbps 실측과 두꺼운 벽 Wi-Fi 범위를 정리했습니다.",
+    "metaDescription": "자택 스타링크 Mini X와 미니 라우터 후기: 15~20분 개통, 첫 측정 200 Mbps와 2 GB 안정적 업로드, 두꺼운 벽 실내 Wi-Fi 범위.",
     "publishedAt": "2026년 11월 26일",
     "publishedAtISO": "2026-11-26",
     "updatedAt": "2026-12-03",
@@ -357339,7 +357339,7 @@ const reviewsChunk2: unknown[] = [
       {
         "image": "/images/reviews/starlink/starlink-mini-x-caixa-fechada.webp",
         "alt": "테이블 위에 놓인 미개봉 스타링크 Mini X 키트 골판지 박스",
-        "caption": "브라질 자택으로 배송된 스타링크 Mini X 키트 외부 포장.",
+        "caption": "자택으로 배송된 스타링크 Mini X 키트 외부 포장.",
         "objectFit": "cover",
         "aspectRatio": 1.6842
       },
@@ -357352,7 +357352,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-x-traseira-portas-anatel.webp",
-        "alt": "스타링크 Mini X 안테나 뒷면의 접이식 거치대를 세운 모습, DC 전원 단자, 방수 마개로 닫힌 RJ45 포트와 브라질 전파인증 라벨",
+        "alt": "스타링크 Mini X 안테나 뒷면의 접이식 거치대를 세운 모습, DC 전원 단자, 방수 마개로 닫힌 RJ45 포트와 전파인증 라벨",
         "caption": "Mini X의 뒤쪽 접이식 거치대 아래에 전원 단자와 방수 마개로 보호되는 RJ45 이더넷 포트가 있습니다.",
         "objectFit": "contain",
         "aspectRatio": 0.5631
@@ -357366,7 +357366,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-roteador-portas-base.webp",
-        "alt": "1번과 2번으로 번호가 표기된 두 개의 이더넷 포트와 브라질 전파인증 표시가 보이는 스타링크 Mini 라우터 하단 및 금속 받침대",
+        "alt": "1번과 2번으로 번호가 표기된 두 개의 이더넷 포트와 전파인증 표시가 보이는 스타링크 Mini 라우터 하단 및 금속 받침대",
         "caption": "Mini 라우터는 전용 금속 받침대가 기본 포함되며 바닥면에 유선 이더넷 포트 2개(1번, 2번)가 배치되어 있습니다.",
         "objectFit": "cover",
         "aspectRatio": 1.7758
@@ -357391,10 +357391,10 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "동네 광랜이 업무 시간 도중에 흔들리거나 끊기면, 유선 케이블이 들어오는 도심 주택이라도 독립 회선 하나를 갖추는 편이 훨씬 든든합니다.",
           "2026년 11월 19일에 Residencial Max 요금제로 스타링크 Mini X 키트를 구매했습니다. 키트에는 안테나, 전원 구성품, 그리고 자체 거치대가 있는 Mini 라우터가 들어 있었습니다. 주문품은 7일 뒤인 2026년 11월 26일에 도착했고, 포장이 깔끔했으며 모든 부품이 성형 펄프 칸막이에 하나씩 분리되어 있었습니다.",
-          "공식 사이트에서 결제를 마치자마자, 브라질 요금제에 포함된(국가마다 다릅니다) 무료 전문 설치 서비스를 스타링크가 안내한 외부 제휴 페이지에서 2026년 12월 10일 방문 일정으로 바로 예약할 수 있었습니다. 처음 가입하는 분이라면 [스타링크 추천 안내 페이지](/ko/coupons/starlink)의 공식 링크로 starlink.com에서 주문을 시작해 두 번의 결제 주기를 정상 납부하면 한국 기준 65,000원 상당의 청구서 크레딧을 받을 수 있습니다(결제 전에 주문 화면에서 실제 표시 금액을 꼭 확인하세요). 추천인에게도 같은 금액이 적립되며, 신호가 집에 맞지 않을 경우 30일 이내에 손상 없이 반납하고 환불받을 수 있습니다."
+          "공식 사이트에서 결제를 마치자마자, 내 요금제에 포함된(국가마다 다릅니다) 무료 전문 설치 서비스를 스타링크가 안내한 외부 제휴 페이지에서 2026년 12월 10일 방문 일정으로 바로 예약할 수 있었습니다. 처음 가입하는 분이라면 [스타링크 추천 안내 페이지](/ko/coupons/starlink)의 공식 링크로 starlink.com에서 주문을 시작해 두 번의 결제 주기를 정상 납부하면 한국 기준 65,000원 상당의 청구서 크레딧을 받을 수 있습니다(결제 전에 주문 화면에서 실제 표시 금액을 꼭 확인하세요). 추천인에게도 같은 금액이 적립되며, 신호가 집에 맞지 않을 경우 30일 이내에 손상 없이 반납하고 환불받을 수 있습니다."
         ],
         "comparisonTable": {
-          "caption": "브라질 주거용 Max 요금제 주문에서 실제로 수령한 구성품과 라벨에 표기된 모델 정보.",
+          "caption": "주거용 Max 요금제 주문에서 실제로 수령한 구성품과 라벨에 표기된 모델 정보.",
           "headers": [
             "주문 장비",
             "모델명 및 인증 번호",
@@ -357404,7 +357404,7 @@ const reviewsChunk2: unknown[] = [
             [
               "스타링크 Mini X 키트 (라우터 내장)",
               "UTA-231, IP67 Type 4 방수방진, Anatel 01537-25-13890",
-              "후면 접이식 거치대, 회색 DC 전원 케이블, 60 W 전원 어댑터(UTP-231P, 브라질 플러그), 파이프 어댑터"
+              "후면 접이식 거치대, 회색 DC 전원 케이블, 60 W 전원 어댑터(UTP-231P), 파이프 어댑터"
             ],
             [
               "스타링크 Mini 라우터 (Mini X 키트에 포함)",
@@ -357454,8 +357454,8 @@ const reviewsChunk2: unknown[] = [
         },
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-painel-residencial-max.webp",
-          "alt": "브라질에서 사용한 포르투갈어 스타링크 앱 대시보드 화면으로 주거용 Max 요금제와 Mini 안테나 업데이트 86% 진행 상태를 표시함",
-          "caption": "초기 업데이트 진행 중 브라질 주거용 Max 요금제로 활성화된 Mini를 보여 주는 포르투갈어 앱 대시보드.",
+          "alt": "포르투갈어 스타링크 앱 대시보드 화면으로 주거용 Max 요금제와 Mini 안테나 업데이트 86% 진행 상태를 표시함",
+          "caption": "초기 업데이트 진행 중 주거용 Max 요금제로 활성화된 Mini를 보여 주는 포르투갈어 앱 대시보드.",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
         },
@@ -357486,7 +357486,7 @@ const reviewsChunk2: unknown[] = [
               "label": "1차 테스트 업로드",
               "value": "19",
               "unit": " Mbps",
-              "note": "브라질 가정용 Max 요금제"
+              "note": "가정용 Max 요금제"
             },
             {
               "label": "지연 시간(ping)",
@@ -357540,7 +357540,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-configuracoes.webp",
           "alt": "라우터와 스타링크 탭, 절전 시간, 장애물 지도 초기화 메뉴가 표시된 포르투갈어 스타링크 앱 설정 화면",
-          "caption": "브라질에서 사용한 포르투갈어 스타링크 앱의 안테나 설정 메뉴.",
+          "caption": "포르투갈어 스타링크 앱의 안테나 설정 메뉴.",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
         },
@@ -357673,7 +357673,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-mini-x-home-test-ja",
     "translationKey": "starlink-mini-x-primeiras-impressoes",
     "locale": "ja",
-    "title": "自宅でStarlink Mini Xとミニルーターを実機テスト：開封、ベランダ仮設置、初期レビュー",
+    "title": "Starlink Mini Xを自宅で試した：20分もかからず設置できました",
     "seoTitle": "Starlink Mini X 自宅実機テスト：200 Mbpsとミニルーター",
     "type": "ファーストインプレッション",
     "category": "produtos-experiencias",
@@ -357692,7 +357692,7 @@ const reviewsChunk2: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "ブラジルの自宅でStarlink Mini Xとミニルーターを自費購入し検証。ベランダ仮設置での開通、初回200 Mbpsの実測速度、厚い壁越しのWi-Fi範囲をまとめました。",
+    "description": "自宅でStarlink Mini Xとミニルーターを自費購入し検証。ベランダ仮設置での開通、初回200 Mbpsの実測速度、厚い壁越しのWi-Fi範囲をまとめました。",
     "metaDescription": "Starlink Mini Xとミニルーター自宅実機レビュー：15〜20分で開通、初回実測200 Mbpsと2 GBの安定アップロード、厚い壁の室内Wi-Fi検証。",
     "publishedAt": "2026年11月26日",
     "publishedAtISO": "2026-11-26",
@@ -357712,7 +357712,7 @@ const reviewsChunk2: unknown[] = [
       {
         "image": "/images/reviews/starlink/starlink-mini-x-caixa-fechada.webp",
         "alt": "テーブルの上に置かれた未開封のStarlink Mini Xキットの段ボール箱",
-        "caption": "ブラジルの自宅に届いたStarlink Mini Xキットの外箱。",
+        "caption": "自宅に届いたStarlink Mini Xキットの外箱。",
         "objectFit": "cover",
         "aspectRatio": 1.6842
       },
@@ -357725,7 +357725,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-x-traseira-portas-anatel.webp",
-        "alt": "折りたたみスタンドを立てたStarlink Mini Xアンテナ背面、DC電源端子、防水栓付きのRJ45ポート、ブラジル通信認証ラベル",
+        "alt": "折りたたみスタンドを立てたStarlink Mini Xアンテナ背面、DC電源端子、防水栓付きのRJ45ポート、通信認証ラベル",
         "caption": "Mini Xの背面スタンドの下には電源コネクタと防水キャップで保護されたRJ45ポートが配置されています。",
         "objectFit": "contain",
         "aspectRatio": 0.5631
@@ -357739,7 +357739,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-roteador-portas-base.webp",
-        "alt": "1番・2番の番号付き有線Ethernetポート2口とブラジル通信認証表記が確認できるStarlinkミニルーターの底面と金属製ベース",
+        "alt": "1番・2番の番号付き有線Ethernetポート2口と通信認証表記が確認できるStarlinkミニルーターの底面と金属製ベース",
         "caption": "ミニルーターには専用の金属ベースが付属し、底面に1番と2番の有線LANポートを2口備えています。",
         "objectFit": "cover",
         "aspectRatio": 1.7758
@@ -357764,10 +357764,10 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "自宅エリアの光回線が仕事中に不安定になったり切断されたりする場合、都市部の回線提供エリア内であっても独立した通信経路を持っておく価値があります。",
           "2026年11月19日にStarlink Mini Xのキットを住宅向け上位プラン（Residencial Max）で購入しました。キットにはアンテナと電源類に加えて、専用の台座付きのミニルーターが入っていました。注文品は7日後の2026年11月26日に届き、しっかり梱包され、各パーツが成形パルプの仕切りに分けて収まっていました。",
-          "公式サイトで注文を確定した直後、ブラジル向けプランに含まれる無料の専門設置サービス（国によって異なります）を、Starlink側が案内する外部パートナーサイトから2026年12月10日訪問で直接予約できました。これから新規契約する場合は、[Starlink紹介リンクガイド](/ja/coupons/starlink)の公式リンク経由でstarlink.comから注文し、2請求サイクルを期限内に支払うと、日本では7,000円が請求へのクレジットとして付与されます（紹介元にも同額が付与され、実際の表示額は支払い前の注文画面で確認できます）。さらに、自宅環境に合わない場合は30日以内であれば破損なく返却して返金を受けられます。"
+          "公式サイトで注文を確定した直後、契約したプランに含まれる無料の専門設置サービス（国によって異なります）を、Starlink側が案内する外部パートナーサイトから2026年12月10日訪問で直接予約できました。これから新規契約する場合は、[Starlink紹介リンクガイド](/ja/coupons/starlink)の公式リンク経由でstarlink.comから注文し、2請求サイクルを期限内に支払うと、日本では7,000円が請求へのクレジットとして付与されます（紹介元にも同額が付与され、実際の表示額は支払い前の注文画面で確認できます）。さらに、自宅環境に合わない場合は30日以内であれば破損なく返却して返金を受けられます。"
         ],
         "comparisonTable": {
-          "caption": "ブラジル・ホームMaxプランでの注文時に届いた機材とラベル記載の仕様。",
+          "caption": "ホームMaxプランでの注文時に届いた機材とラベル記載の仕様。",
           "headers": [
             "注文した機材",
             "型番と認証番号",
@@ -357777,7 +357777,7 @@ const reviewsChunk2: unknown[] = [
             [
               "Starlink Mini Xキット（ルーター内蔵）",
               "UTA-231、防塵防水IP67 Type 4、Anatel 01537-25-13890",
-              "背面キックスタンド、グレーのDC電源ケーブル、60 W電源アダプター（UTP-231P・ブラジル仕様プラグ）、パイプアダプター"
+              "背面キックスタンド、グレーのDC電源ケーブル、60 W電源アダプター（UTP-231P）、パイプアダプター"
             ],
             [
               "Starlinkミニルーター（Mini Xキットに同梱）",
@@ -357827,7 +357827,7 @@ const reviewsChunk2: unknown[] = [
         },
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-painel-residencial-max.webp",
-          "alt": "ブラジル向けポルトガル語版Starlinkアプリの管理画面で、ホームMaxプランのMiniアンテナが86%までアップデート中の表示",
+          "alt": "ポルトガル語版Starlinkアプリの管理画面で、ホームMaxプランのMiniアンテナが86%までアップデート中の表示",
           "caption": "初期アップデート実行中にホームMaxプランでのMini有効化を示すポルトガル語版アプリ画面。",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
@@ -357859,7 +357859,7 @@ const reviewsChunk2: unknown[] = [
               "label": "初回テスト上り速度",
               "value": "19",
               "unit": " Mbps",
-              "note": "ブラジル・ホームMaxプラン"
+              "note": "ホームMaxプラン"
             },
             {
               "label": "応答速度（ping）",
@@ -357913,7 +357913,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-configuracoes.webp",
           "alt": "ルーターとStarlinkタブ、スリープ時間、障害物マップのリセット項目が並ぶポルトガル語版Starlinkアプリの設定メニュー",
-          "caption": "ブラジル向けポルトガル語版Starlinkアプリのアンテナ設定メニュー。",
+          "caption": "ポルトガル語版Starlinkアプリのアンテナ設定メニュー。",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
         },
@@ -358046,7 +358046,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-mini-x-home-test-zh-hant",
     "translationKey": "starlink-mini-x-primeiras-impressoes",
     "locale": "zh-hant",
-    "title": "我在家實測 Starlink Mini X 搭配 Mini 路由器：開箱、陽台暫放與初體驗",
+    "title": "我在家實測 Starlink Mini X：不到 20 分鐘就裝好了",
     "seoTitle": "Starlink Mini X 居家實測：陽台 200 Mbps 與 Mini 路由器",
     "type": "初次使用心得",
     "category": "produtos-experiencias",
@@ -358065,8 +358065,8 @@ const reviewsChunk2: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "我在巴西住家自費購買並實測 Starlink Mini X 與 Mini 路由器：配送開箱、陽台暫放開通、首次測速 200 Mbps 與厚牆環境 Wi-Fi 覆蓋表現。",
-    "metaDescription": "我在巴西實測 Starlink Mini X 與 Mini 路由器：15 至 20 分鐘開通、首測 200 Mbps 與 2 GB 穩定上傳、厚牆室內訊號實感。",
+    "description": "我在家自費購買並實測 Starlink Mini X 與 Mini 路由器：配送開箱、陽台暫放開通、首次測速 200 Mbps 與厚牆環境 Wi-Fi 覆蓋表現。",
+    "metaDescription": "我在家實測 Starlink Mini X 與 Mini 路由器：15 至 20 分鐘開通、首測 200 Mbps 與 2 GB 穩定上傳、厚牆室內訊號實感。",
     "publishedAt": "2026年11月26日",
     "publishedAtISO": "2026-11-26",
     "updatedAt": "2026-12-03",
@@ -358085,7 +358085,7 @@ const reviewsChunk2: unknown[] = [
       {
         "image": "/images/reviews/starlink/starlink-mini-x-caixa-fechada.webp",
         "alt": "放在桌上的 Starlink Mini X 套件未開封瓦楞紙箱",
-        "caption": "寄送到巴西住家的 Starlink Mini X 套件外箱包裝。",
+        "caption": "寄送到家中的 Starlink Mini X 套件外箱包裝。",
         "objectFit": "cover",
         "aspectRatio": 1.6842
       },
@@ -358098,7 +358098,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-x-traseira-portas-anatel.webp",
-        "alt": "展開後方折疊支架後的 Starlink Mini X 天線背面，顯示 DC 電源插孔、帶防水塞的 RJ45 網路埠與巴西電信認證標籤",
+        "alt": "展開後方折疊支架後的 Starlink Mini X 天線背面，顯示 DC 電源插孔、帶防水塞的 RJ45 網路埠與電信認證標籤",
         "caption": "Mini X 背面的折疊支架下方設有電源插孔，以及附有防水塞保護的 RJ45 網路埠。",
         "objectFit": "contain",
         "aspectRatio": 0.5631
@@ -358112,7 +358112,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-roteador-portas-base.webp",
-        "alt": "Starlink Mini 路由器金屬底座與底部特寫，顯示標號 1 與 2 的兩個有線網路埠與巴西電信認證資訊",
+        "alt": "Starlink Mini 路由器金屬底座與底部特寫，顯示標號 1 與 2 的兩個有線網路埠與電信認證資訊",
         "caption": "Mini 路由器隨附專用金屬底座，底部配有兩個標有 1 與 2 的有線網路埠。",
         "objectFit": "cover",
         "aspectRatio": 1.7758
@@ -358137,10 +358137,10 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "只要社區光纖在工作時段偶爾不穩或突然斷線，即使住在有線寬頻覆蓋的市區住宅，擁有一條獨立的衛星線路仍然相當值得。",
           "2026 年 11 月 19 日，我訂購了 Starlink Mini X 套件，選的是住宅最高階方案（Residencial Max）。套件內有天線、電源配件和一顆自帶底座的 Mini 路由器。訂單在七天後的 2026 年 11 月 26 日送達，包裝完整，每件物品都分開放在模壓紙漿分格裡。",
-          "在官網完成結帳後，我隨即依照 Starlink 指引連往合作夥伴網站，直接預約巴西方案內含的免費專業安裝服務（各國情況不同），上門時間排在 2026 年 12 月 10 日。如果你是初次訂閱，透過 [Starlink 推薦說明頁面](/zh-hant/coupons/starlink) 的官方連結前往 starlink.com 下單並按時繳清兩個計費週期，即可獲得所在國家對應的帳單抵扣（例如馬來西亞為 RM 180，實際金額請務必在付款前於訂單頁面確認），推薦人也會拿到相同額度；此外還有 30 天試用期，若訊號不符合住家需求，可在無損壞情況下退回套件。"
+          "在官網完成結帳後，我隨即依照 Starlink 指引連往合作夥伴網站，直接預約方案內含的免費專業安裝服務（各國情況不同），上門時間排在 2026 年 12 月 10 日。如果你是初次訂閱，透過 [Starlink 推薦說明頁面](/zh-hant/coupons/starlink) 的官方連結前往 starlink.com 下單並按時繳清兩個計費週期，即可獲得所在國家對應的帳單抵扣（例如馬來西亞為 RM 180，實際金額請務必在付款前於訂單頁面確認），推薦人也會拿到相同額度；此外還有 30 天試用期，若訊號不符合住家需求，可在無損壞情況下退回套件。"
         ],
         "comparisonTable": {
-          "caption": "本次巴西家用 Max 方案訂單實際收到的硬體項目與標籤標示規格。",
+          "caption": "本次家用 Max 方案訂單實際收到的硬體項目與標籤標示規格。",
           "headers": [
             "訂單設備項目",
             "型號與認證標示",
@@ -358150,7 +358150,7 @@ const reviewsChunk2: unknown[] = [
             [
               "Starlink Mini X 套件（內建路由器）",
               "UTA-231、防塵防水 IP67 Type 4、Anatel 01537-25-13890",
-              "後方折疊支架、灰色 DC 電源線、60 W 電源供應器（UTP-231P，巴西插頭）與管柱轉接座"
+              "後方折疊支架、灰色 DC 電源線、60 W 電源供應器（UTP-231P）與管柱轉接座"
             ],
             [
               "Starlink Mini 路由器（Mini X 套件已含）",
@@ -358200,8 +358200,8 @@ const reviewsChunk2: unknown[] = [
         },
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-painel-residencial-max.webp",
-          "alt": "在巴西使用的葡萄牙文版 Starlink App 儀表板畫面，顯示家用 Max 方案的 Mini 天線正下載更新至 86%",
-          "caption": "初期更新期間，葡萄牙文 App 畫面確認 Mini 已啟用於巴西家用 Max 方案。",
+          "alt": "葡萄牙文版 Starlink App 儀表板畫面，顯示家用 Max 方案的 Mini 天線正下載更新至 86%",
+          "caption": "初期更新期間，葡萄牙文 App 畫面確認 Mini 已啟用於家用 Max 方案。",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
         },
@@ -358232,7 +358232,7 @@ const reviewsChunk2: unknown[] = [
               "label": "首次測試上傳",
               "value": "19",
               "unit": " Mbps",
-              "note": "巴西家用 Max 方案"
+              "note": "家用 Max 方案"
             },
             {
               "label": "連線延遲（ping）",
@@ -358285,7 +358285,7 @@ const reviewsChunk2: unknown[] = [
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-configuracoes.webp",
-          "alt": "在巴西使用的葡萄牙文版 Starlink App 設定選單，顯示路由器與 Starlink 分頁、休眠排程與重設遮蔽物地圖選項",
+          "alt": "葡萄牙文版 Starlink App 設定選單，顯示路由器與 Starlink 分頁、休眠排程與重設遮蔽物地圖選項",
           "caption": "葡萄牙文版 Starlink App 內的天線設定選單。",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
@@ -358419,7 +358419,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-mini-x-home-test-zh-hans",
     "translationKey": "starlink-mini-x-primeiras-impressoes",
     "locale": "zh-hans",
-    "title": "我在家实测 Starlink Mini X 搭配 Mini 路由器：开箱、阳台暂放与初体验",
+    "title": "我在家实测 Starlink Mini X：不到 20 分钟就装好了",
     "seoTitle": "Starlink Mini X 居家实测：阳台初测与 Mini 路由器",
     "type": "首次使用体验",
     "category": "produtos-experiencias",
@@ -358438,8 +358438,8 @@ const reviewsChunk2: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "我在巴西家中自费购买并实测 Starlink Mini X 与 Mini 路由器：配送开箱、阳台临时放置激活、首次测速 200 Mbps 及厚墙环境 Wi-Fi 覆盖体验。",
-    "metaDescription": "我在巴西实测 Starlink Mini X 与 Mini 路由器：15 至 20 分钟激活、首测 200 Mbps 与 2 GB 稳定上传、厚墙室内信号体验。",
+    "description": "我在家自费购买并实测 Starlink Mini X 与 Mini 路由器：配送开箱、阳台临时放置激活、首次测速 200 Mbps 及厚墙环境 Wi-Fi 覆盖体验。",
+    "metaDescription": "我在家实测 Starlink Mini X 与 Mini 路由器：15 至 20 分钟激活、首测 200 Mbps 与 2 GB 稳定上传、厚墙室内信号体验。",
     "publishedAt": "2026年11月26日",
     "publishedAtISO": "2026-11-26",
     "updatedAt": "2026-12-03",
@@ -358458,7 +358458,7 @@ const reviewsChunk2: unknown[] = [
       {
         "image": "/images/reviews/starlink/starlink-mini-x-caixa-fechada.webp",
         "alt": "放在桌上的 Starlink Mini X 套件未拆封瓦楞纸箱",
-        "caption": "寄送到巴西家中的 Starlink Mini X 套件外箱包装。",
+        "caption": "寄送到家中的 Starlink Mini X 套件外箱包装。",
         "objectFit": "cover",
         "aspectRatio": 1.6842
       },
@@ -358471,7 +358471,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-x-traseira-portas-anatel.webp",
-        "alt": "展开后方折叠支架后的 Starlink Mini X 天线背面，显示 DC 电源口、带防水塞的 RJ45 网口以及巴西电信认证标签",
+        "alt": "展开后方折叠支架后的 Starlink Mini X 天线背面，显示 DC 电源口、带防水塞的 RJ45 网口以及电信认证标签",
         "caption": "Mini X 背面折叠支架下方有电源接口和带防水塞保护的 RJ45 有线网口。",
         "objectFit": "contain",
         "aspectRatio": 0.5631
@@ -358485,7 +358485,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-roteador-portas-base.webp",
-        "alt": "Starlink Mini 路由器金属底座与底部特写，显示编号 1 和 2 的两个有线网口及巴西电信认证信息",
+        "alt": "Starlink Mini 路由器金属底座与底部特写，显示编号 1 和 2 的两个有线网口及电信认证信息",
         "caption": "Mini 路由器配备专用金属底座，底部带有两个编号为 1 和 2 的有线以太网口。",
         "objectFit": "cover",
         "aspectRatio": 1.7758
@@ -358510,10 +358510,10 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "当小区光纤在工作时间波动或突然断线时，哪怕住在有线宽带覆盖的城市住宅，多准备一条独立链路也很划算。",
           "2026 年 11 月 19 日，我订购了 Starlink Mini X 套件，选的是家用高阶套餐（Residencial Max）。套件里有天线、电源配件和一台自带底座的 Mini 路由器。订单在七天后的 2026 年 11 月 26 日送达，包装很好，每件物品都分开放在模压纸浆格挡里。",
-          "在官网提交订单后，我立即通过 Starlink 指引的外部合作页面预约了巴西套餐包含的免费专业安装服务（各国情况不同），上门日期定在 2026 年 12 月 10 日。如果你是初次开通用户，从 [Starlink 推荐说明页面](/zh-hans/coupons/starlink) 的官方链接进入 starlink.com 下单并按时缴清两个完整计费周期，即可在账单上收到所在国家对应的抵扣金额（例如马来西亚为 RM 180，付款前请务必在订单页确认实际显示数额），推荐人也会获得同等奖励；此外享有 30 天试用窗口，若信号不理想可在无损坏情况下退回套件。"
+          "在官网提交订单后，我立即通过 Starlink 指引的外部合作页面预约了套餐包含的免费专业安装服务（各国情况不同），上门日期定在 2026 年 12 月 10 日。如果你是初次开通用户，从 [Starlink 推荐说明页面](/zh-hans/coupons/starlink) 的官方链接进入 starlink.com 下单并按时缴清两个完整计费周期，即可在账单上收到所在国家对应的抵扣金额（例如马来西亚为 RM 180，付款前请务必在订单页确认实际显示数额），推荐人也会获得同等奖励；此外享有 30 天试用窗口，若信号不理想可在无损坏情况下退回套件。"
         ],
         "comparisonTable": {
-          "caption": "本次巴西家用 Max 套餐订单实际收到的设备清单与机身标签信息。",
+          "caption": "本次家用 Max 套餐订单实际收到的设备清单与机身标签信息。",
           "headers": [
             "订单中的设备",
             "型号与认证标识",
@@ -358523,7 +358523,7 @@ const reviewsChunk2: unknown[] = [
             [
               "Starlink Mini X 套件（内置路由器）",
               "UTA-231、防护等级 IP67 Type 4、Anatel 01537-25-13890",
-              "背面折叠支架、灰色 DC 电源线、60 W 电源适配器（UTP-231P，巴西插头）和抱杆转接座"
+              "背面折叠支架、灰色 DC 电源线、60 W 电源适配器（UTP-231P）和抱杆转接座"
             ],
             [
               "Starlink Mini 路由器（Mini X 套件已含）",
@@ -358573,8 +358573,8 @@ const reviewsChunk2: unknown[] = [
         },
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-painel-residencial-max.webp",
-          "alt": "在巴西使用的葡萄牙语版 Starlink App 主界面，显示家用 Max 套餐中的 Mini 天线正在下载更新至 86%",
-          "caption": "初始更新过程中，葡萄牙语版 App 面板确认 Mini 已激活为巴西家用 Max 套餐。",
+          "alt": "葡萄牙语版 Starlink App 主界面，显示家用 Max 套餐中的 Mini 天线正在下载更新至 86%",
+          "caption": "初始更新过程中，葡萄牙语版 App 面板确认 Mini 已激活为家用 Max 套餐。",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
         },
@@ -358605,7 +358605,7 @@ const reviewsChunk2: unknown[] = [
               "label": "首次测速上传",
               "value": "19",
               "unit": " Mbps",
-              "note": "巴西家用 Max 套餐"
+              "note": "家用 Max 套餐"
             },
             {
               "label": "网络延迟（ping）",
@@ -358658,7 +358658,7 @@ const reviewsChunk2: unknown[] = [
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-configuracoes.webp",
-          "alt": "在巴西使用的葡萄牙语版 Starlink App 设置菜单，包含路由器与 Starlink 标签页、休眠时段设置与重置遮挡图选项",
+          "alt": "葡萄牙语版 Starlink App 设置菜单，包含路由器与 Starlink 标签页、休眠时段设置与重置遮挡图选项",
           "caption": "葡萄牙语版 Starlink App 中的天线设置菜单。",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
@@ -358792,7 +358792,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-mini-x-home-test-ar",
     "translationKey": "starlink-mini-x-primeiras-impressoes",
     "locale": "ar",
-    "title": "تجربتي المنزلية لطقم Starlink Mini X مع راوتر ميني: فتح الصندوق، الوضع المؤقت بالشرفة والانطباعات الأولى",
+    "title": "جرّبنا Starlink Mini X في المنزل: ركّبناه في أقل من 20 دقيقة",
     "seoTitle": "تجربة Starlink Mini X في المنزل: 200 ميجابت وراوتر ميني",
     "type": "انطباعات أولى",
     "category": "produtos-experiencias",
@@ -358831,7 +358831,7 @@ const reviewsChunk2: unknown[] = [
       {
         "image": "/images/reviews/starlink/starlink-mini-x-caixa-fechada.webp",
         "alt": "صندوق كرتوني مغلق لطقم Starlink Mini X موضوع فوق طاولة",
-        "caption": "العبوة الخارجية لطقم Starlink Mini X كما وصلت إلى المنزل في البرازيل.",
+        "caption": "العبوة الخارجية لطقم Starlink Mini X كما وصلت إلى المنزل.",
         "objectFit": "cover",
         "aspectRatio": 1.6842
       },
@@ -358844,7 +358844,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-x-traseira-portas-anatel.webp",
-        "alt": "الجهة الخلفية لطبق Starlink Mini X مع رفع المسند المفصلي وإظهار مدخل طاقة DC ومنفذ RJ45 المختوم وملصق اعتماد الاتصالات البرازيلي",
+        "alt": "الجهة الخلفية لطبق Starlink Mini X مع رفع المسند المفصلي وإظهار مدخل طاقة DC ومنفذ RJ45 المختوم وملصق اعتماد الاتصالات",
         "caption": "أسفل المسند المفصلي الخلفي في Mini X يوجد موصل الطاقة ومنفذ RJ45 المحمي بسدادة عازلة.",
         "objectFit": "contain",
         "aspectRatio": 0.5631
@@ -358858,7 +358858,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-roteador-portas-base.webp",
-        "alt": "القاعدة المعدنية والجزء السفلي من راوتر ميني من Starlink مع منفذي Ethernet المرقمين 1 و2 واعتماد الاتصالات البرازيلي",
+        "alt": "القاعدة المعدنية والجزء السفلي من راوتر ميني من Starlink مع منفذي Ethernet المرقمين 1 و2 واعتماد الاتصالات",
         "caption": "يأتي راوتر ميني مع قاعدة معدنية خاصة ويضم منفذي شبكة سلكية (1 و2) في الجزء السفلي.",
         "objectFit": "cover",
         "aspectRatio": 1.7758
@@ -358883,10 +358883,10 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "عندما تتذبذب خدمة الألياف في الحي أو تنقطع وسط ساعات العمل، يصبح امتلاك اتصال فضائي مستقل خيارًا مجديًا حتى داخل الأحياء المخدومة بالكابلات.",
           "في 19 نوفمبر 2026 اشتريت طقم Starlink Mini X ضمن الباقة السكنية العليا (Residencial Max). وصل الطقم مع الطبق وملحقات الطاقة وراوتر ميني بقاعدته الخاصة. ووصل الطلب بعد سبعة أيام، في 26 نوفمبر 2026، مغلفًا بإحكام، وكل قطعة منفصلة داخل الأقسام الداخلية من اللب المقولب.",
-          "فور إتمام الطلب في الموقع الرسمي، تمكنت من حجز التركيب الاحترافي المجاني المشمول في الباقة البرازيلية (يختلف ذلك من بلد إلى آخر) مباشرة عبر موقع شريك تحيله Starlink نفسها، على أن تتم الزيارة في 10 ديسمبر 2026. وإذا كنت تشترك للمرة الأولى، فإن بدء الطلب على starlink.com عبر الرابط الرسمي في [صفحة إحالة Starlink](/ar/coupons/starlink) يمنحك رصيدًا في الفاتورة بعد سداد دورتي فوترة كاملتين، مثل 160 ر.ق. في قطر أو 150 د.إ. في الإمارات (تحقق دائمًا من المبلغ الظاهر في طلبك قبل الدفع)، ويحصل المُحيل على المبلغ نفسه، مع مهلة 30 يومًا لتجربة الطقم وإعادته سليمًا إذا لم يناسب عنوانك."
+          "فور إتمام الطلب في الموقع الرسمي، تمكنت من حجز التركيب الاحترافي المجاني المشمول في الباقة (يختلف ذلك من بلد إلى آخر) مباشرة عبر موقع شريك تحيله Starlink نفسها، على أن تتم الزيارة في 10 ديسمبر 2026. وإذا كنت تشترك للمرة الأولى، فإن بدء الطلب على starlink.com عبر الرابط الرسمي في [صفحة إحالة Starlink](/ar/coupons/starlink) يمنحك رصيدًا في الفاتورة بعد سداد دورتي فوترة كاملتين، مثل 160 ر.ق. في قطر أو 150 د.إ. في الإمارات (تحقق دائمًا من المبلغ الظاهر في طلبك قبل الدفع)، ويحصل المُحيل على المبلغ نفسه، مع مهلة 30 يومًا لتجربة الطقم وإعادته سليمًا إذا لم يناسب عنوانك."
         ],
         "comparisonTable": {
-          "caption": "القطع التي وصلتني في طلبي على باقة Residencial Max البرازيلية والمواصفات الظاهرة على الملصقات.",
+          "caption": "القطع التي وصلتني في طلبي على باقة Residencial Max والمواصفات الظاهرة على الملصقات.",
           "headers": [
             "معدات الطلب",
             "الطراز والاعتماد",
@@ -358896,7 +358896,7 @@ const reviewsChunk2: unknown[] = [
             [
               "طقم Starlink Mini X (مع راوتر مدمج)",
               "UTA-231، حماية IP67 Type 4، اعتماد Anatel 01537-25-13890",
-              "مسند خلفي مفصلي، كابل طاقة DC رمادي، مزود طاقة 60 واط (UTP-231P بقابس برازيلي) ومحول عمود"
+              "مسند خلفي مفصلي، كابل طاقة DC رمادي، مزود طاقة 60 واط (UTP-231P) ومحول عمود"
             ],
             [
               "راوتر ميني من Starlink (مضمّن في طقم Mini X)",
@@ -358946,7 +358946,7 @@ const reviewsChunk2: unknown[] = [
         },
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-painel-residencial-max.webp",
-          "alt": "لوحة تطبيق Starlink باللغة البرتغالية المُستخدم في البرازيل وتظهر طبق Mini على باقة المنازل Max أثناء تنزيل التحديث عند 86%",
+          "alt": "لوحة تطبيق Starlink باللغة البرتغالية وتظهر طبق Mini على باقة المنازل Max أثناء تنزيل التحديث عند 86%",
           "caption": "شاشة التطبيق بالبرتغالية تؤكد تشغيل Mini على باقة المنازل Max أثناء التحديث الأولي.",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
@@ -358978,7 +358978,7 @@ const reviewsChunk2: unknown[] = [
               "label": "الرفع في أول اختبار",
               "value": "19",
               "unit": " ميجابت/ث",
-              "note": "باقة المنازل Max البرازيلية"
+              "note": "باقة المنازل Max"
             },
             {
               "label": "زمن الاستجابة (ping)",
@@ -359031,7 +359031,7 @@ const reviewsChunk2: unknown[] = [
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-configuracoes.webp",
-          "alt": "قائمة الإعدادات في تطبيق Starlink بالبرتغالية المُستخدم في البرازيل وتظهر تبويبات الراوتر وStarlink وجدول السكون وإعادة ضبط خريطة العوائق",
+          "alt": "قائمة الإعدادات في تطبيق Starlink بالبرتغالية وتظهر تبويبات الراوتر وStarlink وجدول السكون وإعادة ضبط خريطة العوائق",
           "caption": "قائمة إعدادات الطبق داخل تطبيق Starlink باللغة البرتغالية.",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
@@ -360684,7 +360684,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-unlimited-vale-la-pena",
     "locale": "es",
     "translationKey": "proton-unlimited-vale-a-pena",
-    "title": "¿Vale la pena Proton Unlimited? Cuándo sale mejor que comprar los planes sueltos",
+    "title": "¿Vale la pena Proton Unlimited? Cuándo sale mejor que los planes sueltos",
     "seoTitle": "¿Vale la pena Proton Unlimited? Qué incluye y su precio real",
     "type": "Guía de compra",
     "category": "guias-praticos-utilidade",
@@ -360996,7 +360996,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-unlimited-vaut-il-le-coup",
     "locale": "fr",
     "translationKey": "proton-unlimited-vale-a-pena",
-    "title": "Proton Unlimited vaut-il le coup ? Quand il est plus avantageux que les offres à l'unité",
+    "title": "Proton Unlimited vaut-il le coup face aux offres à l'unité ?",
     "seoTitle": "Proton Unlimited vaut-il le coup ? Contenu et prix réel",
     "type": "Guide d'achat",
     "category": "guias-praticos-utilidade",
@@ -361620,7 +361620,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-unlimited-conviene",
     "locale": "it",
     "translationKey": "proton-unlimited-vale-a-pena",
-    "title": "Proton Unlimited conviene? Quando ha senso rispetto ai piani singoli",
+    "title": "Proton Unlimited conviene più dei piani singoli?",
     "seoTitle": "Proton Unlimited conviene? Cosa include e il prezzo reale",
     "type": "Guida all'acquisto",
     "category": "guias-praticos-utilidade",
@@ -363763,7 +363763,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-vs-nordvpn",
     "locale": "en",
     "translationKey": "proton-vpn-ou-nordvpn",
-    "title": "Proton VPN or NordVPN: which should you choose and what does each cost at renewal?",
+    "title": "Proton VPN or NordVPN: which should you choose?",
     "seoTitle": "Proton VPN or NordVPN: which VPN should you choose?",
     "type": "Comparison Guide",
     "category": "guias-praticos-utilidade",
@@ -364026,7 +364026,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-o-nordvpn",
     "locale": "es",
     "translationKey": "proton-vpn-ou-nordvpn",
-    "title": "¿Proton VPN o NordVPN: cuál elegir y cuánto cuesta cada una al renovar?",
+    "title": "Proton VPN o NordVPN: ¿cuál elegir?",
     "seoTitle": "Proton VPN o NordVPN: ¿cuál elegir?",
     "type": "Guía comparativa",
     "category": "guias-praticos-utilidade",
@@ -364290,7 +364290,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-ou-nordvpn-comparatif",
     "locale": "fr",
     "translationKey": "proton-vpn-ou-nordvpn",
-    "title": "Proton VPN ou NordVPN : lequel choisir et que coûte chacun au renouvellement ?",
+    "title": "Proton VPN ou NordVPN : lequel choisir ?",
     "seoTitle": "Proton VPN ou NordVPN : quel VPN choisir ?",
     "type": "Guide comparatif",
     "category": "guias-praticos-utilidade",
@@ -364554,7 +364554,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-oder-nordvpn",
     "locale": "de",
     "translationKey": "proton-vpn-ou-nordvpn",
-    "title": "Proton VPN oder NordVPN: Welches VPN passt, und was kostet die Verlängerung?",
+    "title": "Proton VPN oder NordVPN: Welches VPN passt zu Ihnen?",
     "seoTitle": "Proton VPN oder NordVPN: Welches VPN wählen?",
     "type": "Vergleich",
     "category": "guias-praticos-utilidade",
@@ -364818,7 +364818,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-o-nordvpn-confronto",
     "locale": "it",
     "translationKey": "proton-vpn-ou-nordvpn",
-    "title": "Proton VPN o NordVPN: quale scegliere e quanto costa ciascuna al rinnovo?",
+    "title": "Proton VPN o NordVPN: quale scegliere?",
     "seoTitle": "Proton VPN o NordVPN: prezzo, rinnovo e differenze",
     "type": "Guida comparativa",
     "category": "guias-praticos-utilidade",
@@ -365082,7 +365082,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-vs-nordvpn-ko",
     "locale": "ko",
     "translationKey": "proton-vpn-ou-nordvpn",
-    "title": "Proton VPN 아니면 NordVPN: 어떤 VPN을 고를까? 갱신 가격은 각각 얼마일까?",
+    "title": "Proton VPN 아니면 NordVPN: 어떤 VPN을 고를까?",
     "seoTitle": "Proton VPN 아니면 NordVPN: 어떤 VPN을 고를까?",
     "type": "비교 가이드",
     "category": "guias-praticos-utilidade",
@@ -365345,7 +365345,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-vs-nordvpn-ja",
     "locale": "ja",
     "translationKey": "proton-vpn-ou-nordvpn",
-    "title": "Proton VPNかNordVPNか：どちらを選ぶ？更新後の料金は？",
+    "title": "Proton VPNかNordVPNか：どちらを選ぶ？",
     "seoTitle": "Proton VPNかNordVPNか：料金、更新、違い",
     "type": "比較ガイド",
     "category": "guias-praticos-utilidade",
@@ -365608,7 +365608,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-vs-nordvpn-zh-hant",
     "locale": "zh-hant",
     "translationKey": "proton-vpn-ou-nordvpn",
-    "title": "Proton VPN 還是 NordVPN：該選哪個？續訂各要多少錢？",
+    "title": "Proton VPN 還是 NordVPN：該選哪個？",
     "seoTitle": "Proton VPN 還是 NordVPN：價格、續訂與差異",
     "type": "比較指南",
     "category": "guias-praticos-utilidade",
@@ -365871,7 +365871,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-vs-nordvpn-zh-hans",
     "locale": "zh-hans",
     "translationKey": "proton-vpn-ou-nordvpn",
-    "title": "Proton VPN 还是 NordVPN：该选哪个，续订各要多少钱？",
+    "title": "Proton VPN 还是 NordVPN：该选哪个？",
     "seoTitle": "Proton VPN 还是 NordVPN：该选哪个 VPN？",
     "type": "对比指南",
     "category": "guias-praticos-utilidade",
@@ -366134,7 +366134,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-vs-nordvpn-ar",
     "locale": "ar",
     "translationKey": "proton-vpn-ou-nordvpn",
-    "title": "Proton VPN أم NordVPN: أيهما تختار وكم تكلّف كل منهما عند التجديد؟",
+    "title": "Proton VPN أم NordVPN: أيهما تختار؟",
     "seoTitle": "Proton VPN أم NordVPN: أي VPN تختار؟",
     "type": "مقارنة",
     "category": "guias-praticos-utilidade",
@@ -366656,7 +366656,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-or-mullvad",
     "locale": "en",
     "translationKey": "proton-vpn-ou-mullvad",
-    "title": "Proton VPN or Mullvad: which should you choose, a long-term discount or a flat €5 a month?",
+    "title": "Proton VPN or Mullvad: which should you choose?",
     "seoTitle": "Proton VPN or Mullvad: which VPN should you choose?",
     "type": "Comparison Guide",
     "category": "guias-praticos-utilidade",
@@ -366877,7 +366877,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-o-mullvad",
     "locale": "es",
     "translationKey": "proton-vpn-ou-mullvad",
-    "title": "¿Proton VPN o Mullvad? Cuál elegir: descuento por plazo o 5 € fijos al mes",
+    "title": "Proton VPN o Mullvad: ¿cuál elegir?",
     "seoTitle": "Proton VPN o Mullvad: ¿cuál elegir?",
     "type": "Guía comparativa",
     "category": "guias-praticos-utilidade",
@@ -367099,7 +367099,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-ou-mullvad-fr",
     "locale": "fr",
     "translationKey": "proton-vpn-ou-mullvad",
-    "title": "Proton VPN ou Mullvad : lequel choisir, tarif fixe de 5 € par mois ou réduction selon la durée ?",
+    "title": "Proton VPN ou Mullvad : lequel choisir ?",
     "seoTitle": "Proton VPN ou Mullvad : quel VPN choisir ?",
     "type": "Guide comparatif",
     "category": "guias-praticos-utilidade",
@@ -367321,7 +367321,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-oder-mullvad",
     "locale": "de",
     "translationKey": "proton-vpn-ou-mullvad",
-    "title": "Proton VPN oder Mullvad: Welches VPN passt zu Ihnen, fester Preis oder Laufzeitrabatt?",
+    "title": "Proton VPN oder Mullvad: Welches VPN passt zu Ihnen?",
     "seoTitle": "Proton VPN oder Mullvad: Welches VPN wählen?",
     "type": "Vergleich",
     "category": "guias-praticos-utilidade",
@@ -367543,7 +367543,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-o-mullvad-it",
     "locale": "it",
     "translationKey": "proton-vpn-ou-mullvad",
-    "title": "Proton VPN o Mullvad: quale scegliere tra tariffa fissa di 5 € al mese e sconto in base alla durata?",
+    "title": "Proton VPN o Mullvad: quale scegliere?",
     "seoTitle": "Proton VPN o Mullvad: prezzo, privacy e funzioni",
     "type": "Guida comparativa",
     "category": "guias-praticos-utilidade",
@@ -367765,7 +367765,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-or-mullvad-ko",
     "locale": "ko",
     "translationKey": "proton-vpn-ou-mullvad",
-    "title": "Proton VPN 아니면 Mullvad: 월 5유로 고정 요금과 장기 할인 중 무엇이 나을까?",
+    "title": "Proton VPN 아니면 Mullvad: 어느 쪽을 고를까?",
     "seoTitle": "Proton VPN 아니면 Mullvad: 어떤 VPN을 고를까?",
     "type": "비교 가이드",
     "category": "guias-praticos-utilidade",
@@ -367986,7 +367986,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-or-mullvad-ja",
     "locale": "ja",
     "translationKey": "proton-vpn-ou-mullvad",
-    "title": "Proton VPNかMullvadか：月5ユーロの固定料金か、期間別の割引か",
+    "title": "Proton VPNかMullvadか：どちらを選ぶ？",
     "seoTitle": "Proton VPNとMullvad：月5ユーロの固定料金か割引か",
     "type": "比較ガイド",
     "category": "guias-praticos-utilidade",
@@ -368207,7 +368207,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-or-mullvad-zh-hant",
     "locale": "zh-hant",
     "translationKey": "proton-vpn-ou-mullvad",
-    "title": "Proton VPN 還是 Mullvad：長期折扣和每月固定 5 歐元，哪個划算？",
+    "title": "Proton VPN 還是 Mullvad：該選哪個？",
     "seoTitle": "Proton VPN 還是 Mullvad：價格與功能，哪個划算？",
     "type": "比較指南",
     "category": "guias-praticos-utilidade",
@@ -368428,7 +368428,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-or-mullvad-zh-hans",
     "locale": "zh-hans",
     "translationKey": "proton-vpn-ou-mullvad",
-    "title": "Proton VPN 还是 Mullvad：该选哪个？固定月费还是长期折扣",
+    "title": "Proton VPN 还是 Mullvad：该选哪个？",
     "seoTitle": "Proton VPN 还是 Mullvad：该选哪个 VPN？",
     "type": "对比指南",
     "category": "guias-praticos-utilidade",
@@ -368649,7 +368649,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-or-mullvad-ar",
     "locale": "ar",
     "translationKey": "proton-vpn-ou-mullvad",
-    "title": "Proton VPN أم Mullvad: أيهما تختار، سعر ثابت 5 يورو شهريًا أم خصم بحسب المدة؟",
+    "title": "Proton VPN أم Mullvad: أيهما تختار؟",
     "seoTitle": "Proton VPN أم Mullvad: أي VPN تختار؟",
     "type": "مقارنة",
     "category": "guias-praticos-utilidade",
@@ -371445,7 +371445,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "starlink-roam-plans-how-it-works",
     "translationKey": "starlink-viagem-roam",
     "locale": "en",
-    "title": "Starlink Roam: 100GB or Unlimited, Car Use, Pausing and the Referral Credit",
+    "title": "Starlink Roam: which plan should you choose?",
     "seoTitle": "Starlink Roam: plans, car use and pausing",
     "type": "Practical Guide",
     "category": "guias-praticos-utilidade",
@@ -371480,7 +371480,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Quick answer",
         "paragraphs": [
-          "Starlink Roam comes in two plans, 100GB or Unlimited, and both work for trips within your country or region. To go beyond that, only Unlimited works. Pausing the service still costs a small fee. New customers get a $100 (US) / £40 (UK) bonus when they sign up through our link (as long as you don’t pause in the first 2 months)."
+          "Starlink Roam comes in 100GB and Unlimited plans, and the US also has a 300GB one. All of them work for trips within your country or region. To go beyond that, only Unlimited works. Pausing the service still costs a small fee. New customers get a $100 (US) / £40 (UK) bonus when they sign up through our link (as long as you don’t pause in the first 2 months)."
         ],
         "links": [
           {
@@ -371749,7 +371749,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "starlink-itinerante-roam-planes-como-funciona",
     "translationKey": "starlink-viagem-roam",
     "locale": "es",
-    "title": "Starlink Itinerante (Roam): 100 GB o ilimitado, uso en vehículo, pausa y referido",
+    "title": "Starlink Itinerante (Roam): ¿100 GB o ilimitado?",
     "seoTitle": "Starlink Itinerante (Roam): planes, coche y pausa",
     "type": "Guía práctica",
     "category": "guias-praticos-utilidade",
@@ -372054,7 +372054,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "starlink-itinerance-roam-forfaits",
     "translationKey": "starlink-viagem-roam",
     "locale": "fr",
-    "title": "Starlink Itinérance (Roam) : 100 Go ou illimité, usage en voiture, pause et parrainage",
+    "title": "Starlink Itinérance (Roam) : 100 Go ou illimité ?",
     "seoTitle": "Starlink Itinérance (Roam) : forfaits, voiture et pause",
     "type": "Guide pratique",
     "category": "guias-praticos-utilidade",
@@ -372358,7 +372358,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "starlink-reise-roam-tarife",
     "translationKey": "starlink-viagem-roam",
     "locale": "de",
-    "title": "Starlink Reise-Tarif (Roam): 100 GB oder unbegrenzt, Nutzung im Auto, Pause und Empfehlung",
+    "title": "Starlink Reise-Tarif (Roam): 100 GB oder unbegrenzt?",
     "seoTitle": "Starlink Reise-Tarif (Roam): Tarife, Auto und Pause",
     "type": "Praxisratgeber",
     "category": "guias-praticos-utilidade",
@@ -372662,7 +372662,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "starlink-roam-viaggio-piani",
     "translationKey": "starlink-viagem-roam",
     "locale": "it",
-    "title": "Starlink Roaming (Roam): 100 GB o Illimitato, uso in auto, pausa e invito",
+    "title": "Starlink Roaming: 100 GB o Illimitato?",
     "seoTitle": "Starlink Roaming (Roam): piani, uso in auto e pausa",
     "type": "Guida pratica",
     "category": "guias-praticos-utilidade",
@@ -372966,7 +372966,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "starlink-roam-plans-ko",
     "translationKey": "starlink-viagem-roam",
     "locale": "ko",
-    "title": "스타링크 로밍(Roam): 100GB vs 무제한, 차량 사용, 일시정지와 추천 크레딧",
+    "title": "스타링크 로밍(Roam): 100GB와 무제한 중 무엇을 고를까?",
     "seoTitle": "스타링크 로밍(Roam) 플랜: 100GB와 무제한, 차량 사용",
     "type": "실용 가이드",
     "category": "guias-praticos-utilidade",
@@ -373270,7 +373270,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "starlink-roam-plans-ja",
     "translationKey": "starlink-viagem-roam",
     "locale": "ja",
-    "title": "Starlinkポータブルプラン（Roam）：100GBか無制限か、車での利用・一時停止・紹介クレジット",
+    "title": "Starlinkポータブルプラン（Roam）：100GBか無制限か？",
     "seoTitle": "Starlinkポータブルプラン（Roam）：100GBか無制限か",
     "type": "実用ガイド",
     "category": "guias-praticos-utilidade",
@@ -373574,7 +373574,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "starlink-roam-plans-zh-hant",
     "translationKey": "starlink-viagem-roam",
     "locale": "zh-hant",
-    "title": "Starlink Roam 漫遊方案：100 GB 還是 Unlimited？車上能用嗎？",
+    "title": "Starlink Roam 漫遊方案：100 GB 還是 Unlimited？",
     "seoTitle": "Starlink Roam 漫遊方案：車上使用、暫停與推薦",
     "type": "實用指南",
     "category": "guias-praticos-utilidade",
@@ -373879,7 +373879,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "starlink-roam-plans-zh-hans",
     "translationKey": "starlink-viagem-roam",
     "locale": "zh-hans",
-    "title": "Starlink Roam 漫游方案：100 GB 还是 Unlimited？车上使用、暂停与推荐抵扣",
+    "title": "Starlink Roam 漫游方案：100 GB 还是 Unlimited？",
     "seoTitle": "Starlink Roam 漫游方案：车上使用、暂停与推荐",
     "type": "实用指南",
     "category": "guias-praticos-utilidade",
@@ -374184,7 +374184,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "starlink-roam-plans-ar",
     "translationKey": "starlink-viagem-roam",
     "locale": "ar",
-    "title": "Starlink التجوال (Roam): 100 غيغابايت أم غير محدود؟ الاستخدام في السيارة والإيقاف المؤقت ورصيد الإحالة",
+    "title": "Starlink التجوال (Roam): 100 غيغابايت أم غير محدود؟",
     "seoTitle": "Starlink التجوال (Roam): السيارة والإيقاف والإحالة",
     "type": "دليل عملي",
     "category": "guias-praticos-utilidade",
@@ -374945,7 +374945,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "n8n-hostinger-managed-or-vps",
     "locale": "en",
     "translationKey": "hostinger-n8n-gerenciado-ou-vps",
-    "title": "n8n on Hostinger: managed or VPS, which should you choose and what does each cost?",
+    "title": "n8n on Hostinger: managed or VPS?",
     "seoTitle": "n8n on Hostinger: managed or VPS, which to choose?",
     "type": "Hosting Guide",
     "category": "guias-praticos-utilidade",
@@ -374980,7 +374980,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Quick answer",
         "paragraphs": [
-          "Choose managed n8n if you want the automation up in minutes and will run only n8n. Choose the VPS if you want panel backups, ready-made queue mode or other programs on the same server. SONAR20 took 20% off the VPS and was rejected on managed in our test on the Brazilian cart; at that rate, the 24-month KVM 2 would come to about $1.01 more than the APP 2 and bring 2 GB more RAM and 20 GB more disk."
+          "Choose managed n8n if you want the automation up in minutes and will run only n8n. Choose the VPS if you want panel backups, ready-made queue mode or other programs on the same server. SONAR20 took 20% off the VPS and was rejected on managed in our test; at that rate, the 24-month KVM 2 would come to about $1.01 more than the APP 2 and bring 2 GB more RAM and 20 GB more disk."
         ]
       },
       {
@@ -375105,7 +375105,7 @@ const reviewsChunk3: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "SONAR20 took 20% off the KVM 2 in our test on the Brazilian cart; applied to the global price, the 24-month total would be about $168.77, an estimate. With the same 2 vCPU, the KVM 2 would then cost about $1.01 more than the APP 2 over the first 24 months and bring 2 GB more RAM and 20 GB more disk. At renewal the APP 2 is also cheaper: $12.99/mo against $14.99/mo for the KVM 2, without the coupon.",
+          "SONAR20 took 20% off the KVM 2 in our test; applied to the global price, the 24-month total would be about $168.77, an estimate. With the same 2 vCPU, the KVM 2 would then cost about $1.01 more than the APP 2 over the first 24 months and bring 2 GB more RAM and 20 GB more disk. At renewal the APP 2 is also cheaper: $12.99/mo against $14.99/mo for the KVM 2, without the coupon.",
           "On the larger plans, managed also renews cheaper than the VPS. For Black Friday, the managed n8n page advertises 1,000 free Hostinger Credits."
         ]
       },
@@ -375156,14 +375156,14 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "SONAR20 coupon and renewal",
         "paragraphs": [
-          "Enter **SONAR20** in the \"Have a coupon code?\" field in the cart and check the \"Coupon applied\" line before paying. In our test on November 29, 2026, on the Brazilian cart, it took 20% off the 24-month KVM 2 (in US dollars, about $42.19 off, an estimate) and was rejected as invalid on the APP 1, for 1, 12 and 24 months, and on the 24-month APP 2, with Black Friday running. Renewal is charged at the list price, without the coupon. See [how to use SONAR20](/en/reviews/hostinger-coupon-code-referral) and the [Hostinger page](/en/coupons/hostinger)."
+          "Enter **SONAR20** in the \"Have a coupon code?\" field in the cart and check the \"Coupon applied\" line before paying. In our test on November 29, 2026, it took 20% off the 24-month KVM 2 (in US dollars, about $42.19 off, an estimate) and was rejected as invalid on the APP 1, for 1, 12 and 24 months, and on the 24-month APP 2, with Black Friday running. Renewal is charged at the list price, without the coupon. See [how to use SONAR20](/en/reviews/hostinger-coupon-code-referral) and the [Hostinger page](/en/coupons/hostinger)."
         ]
       },
       {
         "heading": "Frequently asked questions",
         "bullets": [
           "What is the Hostinger coupon code? It is SONAR20: 20% off the first period of a new purchase, entered in the VPS cart. Renewal is charged at the list price.",
-          "Does SONAR20 work on managed n8n? Not in our test on the Brazilian cart: it rejected the code on the APP 1 and APP 2 plans. On the VPS KVM 2, it gave 20% off the first period; the total in your currency is an estimate.",
+          "Does SONAR20 work on managed n8n? Not in our test: it rejected the code on the APP 1 and APP 2 plans. On the VPS KVM 2, it gave 20% off the first period; the total in your currency is an estimate.",
           "Can I move from managed n8n to the VPS? Not directly: a managed plan does not become a VPS. The way is to buy the VPS, export the workflows and credentials and import them on the new server, with the same encryption key.",
           "How much memory does n8n need? The documentation sets no minimum for production. The Docker Compose install asks for 4 GB of RAM and 2 vCPU, which the APP 2 and the KVM 2 meet.",
           "Does managed n8n have backup? In our reading, Hostinger's comparison table said managed backups were not yet available. Keep the export of the workflows and credentials and the encryption key.",
@@ -375215,7 +375215,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "n8n-hostinger-gestionado-o-vps",
     "locale": "es",
     "translationKey": "hostinger-n8n-gerenciado-ou-vps",
-    "title": "n8n en Hostinger: ¿gestionado o VPS? Cuál elegir y cuánto cuesta cada uno",
+    "title": "n8n en Hostinger: ¿gestionado o VPS?",
     "seoTitle": "n8n en Hostinger: ¿gestionado o VPS? Precio y elección",
     "type": "Guía de hosting",
     "category": "guias-praticos-utilidade",
@@ -375250,7 +375250,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Respuesta rápida",
         "paragraphs": [
-          "Elige el n8n gestionado si quieres la automatización en marcha en minutos y vas a ejecutar solo el n8n. Elige el VPS si quieres copia de seguridad en el panel, el queue mode listo u otros programas en el mismo servidor. En nuestra prueba en el carrito de Brasil, SONAR20 dio 20% en el VPS y fue rechazado en el gestionado; a ese ritmo, el KVM 2 costaría unos 5,81 € más que el APP 2 en 24 meses (estimación) y trae 2 GB más de RAM y 20 GB más de disco."
+          "Elige el n8n gestionado si quieres la automatización en marcha en minutos y vas a ejecutar solo el n8n. Elige el VPS si quieres copia de seguridad en el panel, el queue mode listo u otros programas en el mismo servidor. En nuestra prueba, SONAR20 dio 20% en el VPS y fue rechazado en el gestionado; a ese ritmo, el KVM 2 costaría unos 5,81 € más que el APP 2 en 24 meses (estimación) y trae 2 GB más de RAM y 20 GB más de disco."
         ]
       },
       {
@@ -375375,7 +375375,7 @@ const reviewsChunk3: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Los 20% de SONAR20 los observamos en nuestra prueba en el carrito de Brasil; el total en euros, unos 149,57 € a 24 meses, es una estimación. Con los mismos 2 vCPU, el KVM 2 costaría entonces unos 5,81 € más que el APP 2 en los primeros 24 meses y trae 2 GB más de RAM y 20 GB más de disco. En la renovación, el APP 2 también sale más barato: 12,99 €/mes frente a 14,99 €/mes del KVM 2, sin el cupón.",
+          "Los 20% de SONAR20 los observamos en nuestra prueba; el total en euros, unos 149,57 € a 24 meses, es una estimación. Con los mismos 2 vCPU, el KVM 2 costaría entonces unos 5,81 € más que el APP 2 en los primeros 24 meses y trae 2 GB más de RAM y 20 GB más de disco. En la renovación, el APP 2 también sale más barato: 12,99 €/mes frente a 14,99 €/mes del KVM 2, sin el cupón.",
           "En los planes mayores, el gestionado también renueva más barato que el VPS. En el Black Friday, la página del n8n gestionado anuncia 1.000 créditos de Hostinger gratis."
         ]
       },
@@ -375426,14 +375426,14 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Cupón SONAR20 y renovación",
         "paragraphs": [
-          "Escribe **SONAR20** en el campo «Have a coupon code?» del carrito y comprueba la línea «Coupon applied» antes de pagar. En nuestra prueba del 29 de noviembre de 2026 en el carrito de Brasil, descontó 20% del KVM 2 de 24 meses (en euros, unos 37,39 €, una estimación) y fue rechazado como no válido en el APP 1, en los períodos de 1, 12 y 24 meses, y en el APP 2 de 24 meses, con el Black Friday en marcha. La renovación se cobra al precio de lista, sin el cupón. Mira [cómo usar SONAR20](/es/reviews/cupon-hostinger-codigo-de-referido) y la [página de Hostinger](/es/coupons/hostinger)."
+          "Escribe **SONAR20** en el campo «Have a coupon code?» del carrito y comprueba la línea «Coupon applied» antes de pagar. En nuestra prueba del 29 de noviembre de 2026, descontó 20% del KVM 2 de 24 meses (en euros, unos 37,39 €, una estimación) y fue rechazado como no válido en el APP 1, en los períodos de 1, 12 y 24 meses, y en el APP 2 de 24 meses, con el Black Friday en marcha. La renovación se cobra al precio de lista, sin el cupón. Mira [cómo usar SONAR20](/es/reviews/cupon-hostinger-codigo-de-referido) y la [página de Hostinger](/es/coupons/hostinger)."
         ]
       },
       {
         "heading": "Preguntas frecuentes",
         "bullets": [
           "¿Cuál es el cupón de Hostinger? Es SONAR20: 20% en el primer período de una compra nueva, escrito en el carrito del VPS. La renovación se cobra al precio de lista.",
-          "¿SONAR20 vale en el n8n gestionado? En nuestra prueba en el carrito de Brasil, no: rechazó el código en los planes APP 1 y APP 2. En el VPS KVM 2, dio 20% en el primer período; el total en tu moneda es una estimación.",
+          "¿SONAR20 vale en el n8n gestionado? En nuestra prueba, no: rechazó el código en los planes APP 1 y APP 2. En el VPS KVM 2, dio 20% en el primer período; el total en tu moneda es una estimación.",
           "¿Se puede pasar del n8n gestionado al VPS? No directamente: el plan gestionado no pasa a VPS. El camino es contratar el VPS, exportar los flujos y las credenciales e importarlos en el servidor nuevo, con la misma clave de cifrado.",
           "¿Cuánta memoria necesita el n8n? La documentación no fija un mínimo para producción. La instalación con Docker Compose pide 4 GB de RAM y 2 vCPU, que el APP 2 y el KVM 2 cumplen.",
           "¿El n8n gestionado tiene copia de seguridad? En nuestra lectura, la tabla comparativa de Hostinger decía que las copias del gestionado todavía no estaban disponibles. Guarda la exportación de los flujos y de las credenciales y la clave de cifrado.",
@@ -375486,7 +375486,7 @@ const reviewsChunk3: unknown[] = [
     "locale": "fr",
     "translationKey": "hostinger-n8n-gerenciado-ou-vps",
     "hideFromPortugueseListings": true,
-    "title": "n8n chez Hostinger : géré ou VPS, lequel choisir et combien coûte chacun ?",
+    "title": "n8n chez Hostinger : géré ou VPS ?",
     "seoTitle": "n8n chez Hostinger : géré ou VPS ? Prix et choix",
     "type": "Guide d'hébergement",
     "category": "guias-praticos-utilidade",
@@ -375520,7 +375520,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Réponse rapide",
         "paragraphs": [
-          "Choisissez le n8n géré si vous voulez l'automatisation en marche en quelques minutes et ne ferez tourner que n8n. Choisissez le VPS si vous voulez la sauvegarde du panneau, le queue mode prêt ou d'autres programmes sur le même serveur. Dans notre test sur le panier brésilien, SONAR20 a donné 20 % sur le VPS et a été refusé sur le géré : à ce taux, le KVM 2 coûterait environ 5,81 € de plus que l'APP 2 sur 24 mois (estimation), et le tableau des prix montre le détail."
+          "Choisissez le n8n géré si vous voulez l'automatisation en marche en quelques minutes et ne ferez tourner que n8n. Choisissez le VPS si vous voulez la sauvegarde du panneau, le queue mode prêt ou d'autres programmes sur le même serveur. Dans notre test, SONAR20 a donné 20 % sur le VPS et a été refusé sur le géré : à ce taux, le KVM 2 coûterait environ 5,81 € de plus que l'APP 2 sur 24 mois (estimation), et le tableau des prix montre le détail."
         ]
       },
       {
@@ -375645,7 +375645,7 @@ const reviewsChunk3: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Les 20 % de SONAR20 ont été observés dans notre test sur le panier brésilien ; le total en euros, environ 149,57 € sur 24 mois, est une estimation. Avec les mêmes 2 vCPU, le KVM 2 coûterait alors environ 5,81 € de plus que l'APP 2 sur les 24 premiers mois, et apporte 2 Go de RAM et 20 Go de disque en plus. Au renouvellement, l'APP 2 reste aussi moins cher : 12,99 €/mois, contre 14,99 €/mois pour le KVM 2, sans le code.",
+          "Les 20 % de SONAR20 ont été observés dans notre test ; le total en euros, environ 149,57 € sur 24 mois, est une estimation. Avec les mêmes 2 vCPU, le KVM 2 coûterait alors environ 5,81 € de plus que l'APP 2 sur les 24 premiers mois, et apporte 2 Go de RAM et 20 Go de disque en plus. Au renouvellement, l'APP 2 reste aussi moins cher : 12,99 €/mois, contre 14,99 €/mois pour le KVM 2, sans le code.",
           "Sur les forfaits plus grands, le géré renouvelle aussi moins cher que le VPS. Pendant le Black Friday, la page du n8n géré annonce 1 000 crédits Hostinger offerts."
         ]
       },
@@ -375696,14 +375696,14 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Code SONAR20 et renouvellement",
         "paragraphs": [
-          "Saisissez **SONAR20** dans le champ « Have a coupon code? » du panier et vérifiez la ligne « Coupon applied » avant de payer. Dans notre test du 29/11/2026 sur le panier brésilien, il a retiré 20 % du KVM 2 de 24 mois (en euros, environ 37,39 €, une estimation) et a été refusé sur l'APP 1, pour les périodes de 1, 12 et 24 mois, et sur l'APP 2 de 24 mois, avec le Black Friday en cours. Le renouvellement est facturé au tarif catalogue, sans le code. Voyez [comment utiliser SONAR20](/fr/reviews/code-promo-hostinger-parrainage) et la [page Hostinger](/fr/coupons/hostinger)."
+          "Saisissez **SONAR20** dans le champ « Have a coupon code? » du panier et vérifiez la ligne « Coupon applied » avant de payer. Dans notre test du 29/11/2026, il a retiré 20 % du KVM 2 de 24 mois (en euros, environ 37,39 €, une estimation) et a été refusé sur l'APP 1, pour les périodes de 1, 12 et 24 mois, et sur l'APP 2 de 24 mois, avec le Black Friday en cours. Le renouvellement est facturé au tarif catalogue, sans le code. Voyez [comment utiliser SONAR20](/fr/reviews/code-promo-hostinger-parrainage) et la [page Hostinger](/fr/coupons/hostinger)."
         ]
       },
       {
         "heading": "Questions fréquentes",
         "bullets": [
           "Quel est le code promo de Hostinger ? C'est SONAR20 : 20 % sur la première période d'un nouvel achat, saisi dans le panier du VPS. Le renouvellement est facturé au tarif catalogue.",
-          "SONAR20 fonctionne-t-il sur le n8n géré ? Dans notre test sur le panier brésilien, non : il a refusé le code sur les forfaits APP 1 et APP 2. Sur le VPS KVM 2, il a donné 20 % sur la première période ; le total dans votre devise est une estimation.",
+          "SONAR20 fonctionne-t-il sur le n8n géré ? Dans notre test, non : il a refusé le code sur les forfaits APP 1 et APP 2. Sur le VPS KVM 2, il a donné 20 % sur la première période ; le total dans votre devise est une estimation.",
           "Peut-on passer du n8n géré au VPS ? Pas directement : le forfait géré ne devient pas un VPS. Il faut souscrire le VPS, exporter les flux et les identifiants et les importer sur le nouveau serveur, avec la même clé de chiffrement.",
           "De combien de mémoire n8n a-t-il besoin ? La documentation ne fixe pas de minimum pour la production. L'installation par Docker Compose demande 4 Go de RAM et 2 vCPU, ce que l'APP 2 et le KVM 2 remplissent.",
           "Le n8n géré a-t-il une sauvegarde ? Dans notre lecture, le tableau comparatif de Hostinger disait que les sauvegardes du géré n'étaient pas encore disponibles. Gardez l'export des flux et des identifiants et la clé de chiffrement.",
@@ -375756,7 +375756,7 @@ const reviewsChunk3: unknown[] = [
     "locale": "de",
     "translationKey": "hostinger-n8n-gerenciado-ou-vps",
     "hideFromPortugueseListings": true,
-    "title": "n8n bei Hostinger: verwaltet oder VPS? Was passt, und was kostet jede Variante?",
+    "title": "n8n bei Hostinger: verwaltet oder VPS?",
     "seoTitle": "n8n bei Hostinger: verwaltet oder VPS? Preis und Wahl",
     "type": "Hosting-Ratgeber",
     "category": "guias-praticos-utilidade",
@@ -375790,7 +375790,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Kurze Antwort",
         "paragraphs": [
-          "Wählen Sie das verwaltete n8n, wenn die Automatisierung in wenigen Minuten laufen soll und Sie nur n8n betreiben. Wählen Sie den VPS, wenn Sie das Backup im Panel, den fertigen Queue-Modus oder weitere Programme auf demselben Server wollen. In unserem Test im brasilianischen Warenkorb gab SONAR20 20 % auf den VPS und wurde beim verwalteten Tarif abgelehnt: Mit diesem Satz würde der KVM 2 über 24 Monate nur etwa 5,81 € mehr kosten als der APP 2 (Schätzung), die Details zeigt die Preistabelle."
+          "Wählen Sie das verwaltete n8n, wenn die Automatisierung in wenigen Minuten laufen soll und Sie nur n8n betreiben. Wählen Sie den VPS, wenn Sie das Backup im Panel, den fertigen Queue-Modus oder weitere Programme auf demselben Server wollen. In unserem Test gab SONAR20 20 % auf den VPS und wurde beim verwalteten Tarif abgelehnt: Mit diesem Satz würde der KVM 2 über 24 Monate nur etwa 5,81 € mehr kosten als der APP 2 (Schätzung), die Details zeigt die Preistabelle."
         ]
       },
       {
@@ -375915,7 +375915,7 @@ const reviewsChunk3: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Die 20 % von SONAR20 haben wir in unserem Test im brasilianischen Warenkorb beobachtet; die Summe in Euro, etwa 149,57 € für 24 Monate, ist eine Schätzung. Bei gleichen 2 vCPU würde der KVM 2 dann in den ersten 24 Monaten nur etwa 5,81 € mehr kosten als der APP 2 und bringt 2 GB RAM und 20 GB Speicher mehr. Bei der Verlängerung bleibt der APP 2 ebenfalls günstiger: 12,99 €/Monat gegenüber 14,99 €/Monat für den KVM 2, ohne den Code.",
+          "Die 20 % von SONAR20 haben wir in unserem Test beobachtet; die Summe in Euro, etwa 149,57 € für 24 Monate, ist eine Schätzung. Bei gleichen 2 vCPU würde der KVM 2 dann in den ersten 24 Monaten nur etwa 5,81 € mehr kosten als der APP 2 und bringt 2 GB RAM und 20 GB Speicher mehr. Bei der Verlängerung bleibt der APP 2 ebenfalls günstiger: 12,99 €/Monat gegenüber 14,99 €/Monat für den KVM 2, ohne den Code.",
           "Bei den größeren Tarifen verlängert die verwaltete Variante ebenfalls günstiger als der VPS. Im Black Friday wirbt die Seite des verwalteten n8n mit 1.000 geschenkten Hostinger-Guthaben."
         ]
       },
@@ -375966,14 +375966,14 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Gutschein SONAR20 und Verlängerung",
         "paragraphs": [
-          "Geben Sie **SONAR20** im Feld „Have a coupon code?“ des Warenkorbs ein und prüfen Sie vor der Zahlung die Zeile „Coupon applied“. In unserem Test vom 29.11.2026 im brasilianischen Warenkorb nahm er 20 % vom KVM 2 mit 24 Monaten ab (in Euro etwa 37,39 €, eine Schätzung) und wurde beim APP 1 für die Laufzeiten 1, 12 und 24 Monate sowie beim APP 2 mit 24 Monaten abgelehnt, bei laufendem Black Friday. Die Verlängerung wird zum Listenpreis berechnet, ohne den Code. Lesen Sie [wie Sie SONAR20 verwenden](/de/reviews/hostinger-gutschein-empfehlungscode) und die [Hostinger-Seite](/de/coupons/hostinger)."
+          "Geben Sie **SONAR20** im Feld „Have a coupon code?“ des Warenkorbs ein und prüfen Sie vor der Zahlung die Zeile „Coupon applied“. In unserem Test vom 29.11.2026 nahm er 20 % vom KVM 2 mit 24 Monaten ab (in Euro etwa 37,39 €, eine Schätzung) und wurde beim APP 1 für die Laufzeiten 1, 12 und 24 Monate sowie beim APP 2 mit 24 Monaten abgelehnt, bei laufendem Black Friday. Die Verlängerung wird zum Listenpreis berechnet, ohne den Code. Lesen Sie [wie Sie SONAR20 verwenden](/de/reviews/hostinger-gutschein-empfehlungscode) und die [Hostinger-Seite](/de/coupons/hostinger)."
         ]
       },
       {
         "heading": "Häufige Fragen",
         "bullets": [
           "Wie lautet der Hostinger-Gutschein? Es ist SONAR20: 20 % im ersten Zeitraum eines Neukaufs, im Warenkorb des VPS eingegeben. Die Verlängerung wird zum Listenpreis berechnet.",
-          "Gilt SONAR20 für das verwaltete n8n? In unserem Test im brasilianischen Warenkorb nicht: Er lehnte den Code bei den Tarifen APP 1 und APP 2 ab. Beim VPS KVM 2 gab er 20 % im ersten Zeitraum; die Summe in Ihrer Währung ist eine Schätzung.",
+          "Gilt SONAR20 für das verwaltete n8n? In unserem Test nicht: Er lehnte den Code bei den Tarifen APP 1 und APP 2 ab. Beim VPS KVM 2 gab er 20 % im ersten Zeitraum; die Summe in Ihrer Währung ist eine Schätzung.",
           "Kann man vom verwalteten n8n zum VPS wechseln? Nicht direkt: Der verwaltete Tarif wird nicht zum VPS. Der Weg ist, den VPS zu buchen, Workflows und Zugangsdaten zu exportieren und auf dem neuen Server mit demselben Verschlüsselungsschlüssel zu importieren.",
           "Wie viel Speicher braucht n8n? Die Dokumentation legt für die Produktion kein Minimum fest. Die Installation mit Docker Compose verlangt 4 GB RAM und 2 vCPU, was der APP 2 und der KVM 2 erfüllen.",
           "Hat das verwaltete n8n ein Backup? Nach unserer Lesart sagte die Vergleichstabelle von Hostinger, dass Backups der verwalteten Variante noch nicht verfügbar waren. Sichern Sie den Export der Workflows und Zugangsdaten sowie den Verschlüsselungsschlüssel.",
@@ -376025,7 +376025,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "n8n-hostinger-gestito-o-vps",
     "locale": "it",
     "translationKey": "hostinger-n8n-gerenciado-ou-vps",
-    "title": "n8n su Hostinger: gestito o VPS, quale scegliere e quanto costa ciascuno?",
+    "title": "n8n su Hostinger: gestito o VPS?",
     "seoTitle": "n8n su Hostinger: gestito o VPS? Prezzo e scelta",
     "type": "Guida all'hosting",
     "category": "guias-praticos-utilidade",
@@ -376060,7 +376060,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Risposta rapida",
         "paragraphs": [
-          "Scegli l'n8n gestito se vuoi l'automazione attiva in pochi minuti e farai girare solo n8n. Scegli il VPS se vuoi il backup nel pannello, il queue mode pronto o altri programmi sullo stesso server. Nel nostro test nel carrello brasiliano, SONAR20 ha dato il 20% sul VPS ed è stato rifiutato sul gestito; a quel tasso, il KVM 2 costerebbe circa 5,81 € in più dell'APP 2 su 24 mesi (stima), e la tabella dei prezzi mostra il conto."
+          "Scegli l'n8n gestito se vuoi l'automazione attiva in pochi minuti e farai girare solo n8n. Scegli il VPS se vuoi il backup nel pannello, il queue mode pronto o altri programmi sullo stesso server. Nel nostro test, SONAR20 ha dato il 20% sul VPS ed è stato rifiutato sul gestito; a quel tasso, il KVM 2 costerebbe circa 5,81 € in più dell'APP 2 su 24 mesi (stima), e la tabella dei prezzi mostra il conto."
         ]
       },
       {
@@ -376185,7 +376185,7 @@ const reviewsChunk3: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Il 20% di SONAR20 l'abbiamo osservato nel nostro test nel carrello brasiliano; il totale in euro, circa 149,57 € su 24 mesi, è una stima. Con quel totale, il KVM 2 costerebbe circa 5,81 € in più dell'APP 2 nei primi 24 mesi e porta 2 GB di RAM e 20 GB di disco in più. Al rinnovo l'APP 2 resta più conveniente anche qui: 12,99 €/mese contro 14,99 €/mese del KVM 2, senza coupon.",
+          "Il 20% di SONAR20 l'abbiamo osservato nel nostro test; il totale in euro, circa 149,57 € su 24 mesi, è una stima. Con quel totale, il KVM 2 costerebbe circa 5,81 € in più dell'APP 2 nei primi 24 mesi e porta 2 GB di RAM e 20 GB di disco in più. Al rinnovo l'APP 2 resta più conveniente anche qui: 12,99 €/mese contro 14,99 €/mese del KVM 2, senza coupon.",
           "Nei piani più grandi, il gestito rinnova a meno del VPS anche in questo mercato. Nel Black Friday, la pagina dell'n8n gestito annuncia 1.000 crediti Hostinger gratis."
         ]
       },
@@ -376236,14 +376236,14 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Coupon SONAR20 e rinnovo",
         "paragraphs": [
-          "Inserisci **SONAR20** nel campo «Have a coupon code?» del carrello e controlla la riga «Coupon applied» prima di pagare. Nel nostro test del 29 novembre 2026 nel carrello brasiliano, ha tolto il 20% al KVM 2 di 24 mesi (in euro, circa 37,39 € in meno, una stima) ed è stato rifiutato (coupon non valido) sull'APP 1, nei periodi di 1, 12 e 24 mesi, e sull'APP 2 di 24 mesi, con il Black Friday attivo. Il rinnovo si paga a prezzo di listino, senza coupon. Vedi [come usare SONAR20](/it/reviews/coupon-hostinger-codice-invito) e la [pagina di Hostinger](/it/coupons/hostinger)."
+          "Inserisci **SONAR20** nel campo «Have a coupon code?» del carrello e controlla la riga «Coupon applied» prima di pagare. Nel nostro test del 29 novembre 2026 ha tolto il 20% al KVM 2 di 24 mesi (in euro, circa 37,39 € in meno, una stima) ed è stato rifiutato (coupon non valido) sull'APP 1, nei periodi di 1, 12 e 24 mesi, e sull'APP 2 di 24 mesi, con il Black Friday attivo. Il rinnovo si paga a prezzo di listino, senza coupon. Vedi [come usare SONAR20](/it/reviews/coupon-hostinger-codice-invito) e la [pagina di Hostinger](/it/coupons/hostinger)."
         ]
       },
       {
         "heading": "Domande frequenti",
         "bullets": [
           "Qual è il coupon di Hostinger? È SONAR20: 20% sul primo periodo di un nuovo acquisto, inserito nel carrello del VPS. Il rinnovo si paga a prezzo di listino.",
-          "SONAR20 vale sull'n8n gestito? Nel nostro test nel carrello brasiliano no: ha rifiutato il codice sui piani APP 1 e APP 2. Sul VPS KVM 2 ha dato il 20% sul primo periodo; il totale nella tua valuta è una stima.",
+          "SONAR20 vale sull'n8n gestito? Nel nostro test no: ha rifiutato il codice sui piani APP 1 e APP 2. Sul VPS KVM 2 ha dato il 20% sul primo periodo; il totale nella tua valuta è una stima.",
           "Si può passare dall'n8n gestito al VPS? Non direttamente: il piano gestito non diventa VPS. La strada è acquistare il VPS, esportare i flussi e le credenziali e importarli nel server nuovo, con la stessa chiave di crittografia.",
           "Quanta memoria serve a n8n? La documentazione non fissa un minimo per la produzione. L'installazione con Docker Compose chiede 4 GB di RAM e 2 vCPU, che APP 2 e KVM 2 soddisfano.",
           "L'n8n gestito ha il backup? Nella nostra lettura, la tabella di confronto di Hostinger diceva che i backup del gestito non erano ancora disponibili. Conserva l'export dei flussi e delle credenziali e la chiave di crittografia.",
@@ -376295,7 +376295,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "n8n-hostinger-managed-or-vps-ja",
     "locale": "ja",
     "translationKey": "hostinger-n8n-gerenciado-ou-vps",
-    "title": "Hostinger の n8n：マネージドか VPS か？どちらを選び、いくらかかる？",
+    "title": "Hostinger の n8n：マネージドか VPS か？",
     "seoTitle": "Hostinger の n8n：マネージドか VPS か？料金と選び方",
     "type": "ホスティングガイド",
     "category": "guias-praticos-utilidade",
@@ -376330,7 +376330,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "クイックアンサー",
         "paragraphs": [
-          "数分で自動化を動かしたく、動かすのが n8n だけならマネージドを選んでください。パネルのバックアップ、すぐ使えるキューモード、または同じサーバーで他のプログラムも動かしたいなら VPS です。SONAR20 の20%は、私たちのブラジルのカートのテストで VPS に効き、マネージドでは拒否されました。日本円の合計は試算です。料金表で、これが計算をどう変えるかを確認してください。"
+          "数分で自動化を動かしたく、動かすのが n8n だけならマネージドを選んでください。パネルのバックアップ、すぐ使えるキューモード、または同じサーバーで他のプログラムも動かしたいなら VPS です。SONAR20 の20%は、私たちのカートのテストで VPS に効き、マネージドでは拒否されました。日本円の合計は試算です。料金表で、これが計算をどう変えるかを確認してください。"
         ]
       },
       {
@@ -376357,7 +376357,7 @@ const reviewsChunk3: unknown[] = [
               "毎週無料。毎日は有料オプション"
             ],
             [
-              "ブラジルのカートテストでの SONAR20",
+              "カートのテストでの SONAR20",
               "拒否された",
               "KVM 2 で適用された"
             ],
@@ -376506,14 +376506,14 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "クーポン SONAR20 と更新",
         "paragraphs": [
-          "カートの「Have a coupon code?」欄に **SONAR20** を入力し、支払う前に「Coupon applied」の行を確認してください。SONAR20 の20%は、2026年11月29日のブラジルのカートのテストで KVM 2 の24か月から引かれました。日本円の合計は、その率で計算した試算です。一方、ブラックフライデー中の APP 1（1か月、12か月、24か月）と APP 2（24か月）では、カートがコードを無効として拒否しました。更新はクーポンなしの通常料金です。[SONAR20 の使い方](/ja/reviews/hostinger-referral-code-ja) と [Hostinger のページ](/ja/coupons/hostinger) を見てください。"
+          "カートの「Have a coupon code?」欄に **SONAR20** を入力し、支払う前に「Coupon applied」の行を確認してください。SONAR20 の20%は、2026年11月29日のカートのテストで KVM 2 の24か月から引かれました。日本円の合計は、その率で計算した試算です。一方、ブラックフライデー中の APP 1（1か月、12か月、24か月）と APP 2（24か月）では、カートがコードを無効として拒否しました。更新はクーポンなしの通常料金です。[SONAR20 の使い方](/ja/reviews/hostinger-referral-code-ja) と [Hostinger のページ](/ja/coupons/hostinger) を見てください。"
         ]
       },
       {
         "heading": "よくある質問",
         "bullets": [
           "Hostinger のクーポンコードは何ですか？ SONAR20 です。新規購入の最初の期間が20%割引になり、VPS のカートで入力します。更新は通常料金です。",
-          "n8n のマネージドで SONAR20 は使えますか？ 私たちのテストでは使えませんでした。カートは APP 1 と APP 2 でコードを拒否しました。VPS の KVM 2 では、ブラジルのカートのテストで最初の期間が20%割引になりました。",
+          "n8n のマネージドで SONAR20 は使えますか？ 私たちのテストでは使えませんでした。カートは APP 1 と APP 2 でコードを拒否しました。VPS の KVM 2 では、最初の期間が20%割引になりました。",
           "n8n のマネージドから VPS に変えられますか？ 直接はできません。マネージドのプランは VPS になりません。VPS を契約し、フローと認証情報をエクスポートして、同じ暗号化キーで新しいサーバーにインポートします。",
           "n8n にはどれだけのメモリが必要ですか？ ドキュメントは本番の下限を決めていません。Docker Compose でのインストールは RAM 4 GB と 2 vCPU を求めており、APP 2 と KVM 2 は満たしています。",
           "n8n のマネージドにバックアップはありますか？ 私たちが読んだ時点では、Hostinger の比較表にマネージドのバックアップはまだ提供されていないとありました。フローと認証情報のエクスポート、暗号化キーを自分で保管してください。",
@@ -376565,7 +376565,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "n8n-hostinger-managed-or-vps-ko",
     "locale": "ko",
     "translationKey": "hostinger-n8n-gerenciado-ou-vps",
-    "title": "호스팅어 n8n: 관리형과 VPS 중 무엇을 고를까? 비용은 각각 얼마일까?",
+    "title": "호스팅어 n8n: 관리형과 VPS 중 무엇을 고를까?",
     "seoTitle": "호스팅어 n8n: 관리형 또는 VPS? 가격과 선택",
     "type": "호스팅 가이드",
     "category": "guias-praticos-utilidade",
@@ -376600,7 +376600,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "빠른 답변",
         "paragraphs": [
-          "자동화를 몇 분 만에 띄우고 싶고 돌릴 것이 n8n뿐이라면 관리형을 고르세요. 패널 백업, 바로 쓸 수 있는 큐 모드, 또는 같은 서버에서 다른 프로그램도 돌리고 싶다면 VPS입니다. SONAR20의 20%는 브라질 장바구니 테스트에서 VPS에 적용되었고 관리형에서는 거부되었습니다. 원화 합계는 추정치입니다. 가격표에서 이것이 계산을 어떻게 바꾸는지 확인하세요."
+          "자동화를 몇 분 만에 띄우고 싶고 돌릴 것이 n8n뿐이라면 관리형을 고르세요. 패널 백업, 바로 쓸 수 있는 큐 모드, 또는 같은 서버에서 다른 프로그램도 돌리고 싶다면 VPS입니다. SONAR20의 20%는 장바구니 테스트에서 VPS에 적용되었고 관리형에서는 거부되었습니다. 원화 합계는 추정치입니다. 가격표에서 이것이 계산을 어떻게 바꾸는지 확인하세요."
         ]
       },
       {
@@ -376627,7 +376627,7 @@ const reviewsChunk3: unknown[] = [
               "주간 무료, 일간은 유료 옵션"
             ],
             [
-              "브라질 장바구니 테스트의 SONAR20",
+              "장바구니 테스트의 SONAR20",
               "거부됨",
               "KVM 2에서 적용됨"
             ],
@@ -376776,14 +376776,14 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "쿠폰 SONAR20과 갱신",
         "paragraphs": [
-          "장바구니의 \"Have a coupon code?\" 입력란에 **SONAR20**을 넣고 결제 전에 \"Coupon applied\" 줄을 확인하세요. SONAR20의 20%는 2026년 11월 29일 브라질 장바구니 테스트에서 24개월 KVM 2에 적용되었습니다. 원화 합계는 그 비율로 계산한 추정치입니다. 반면 블랙프라이데이 기간의 APP 1(1개월, 12개월, 24개월)과 APP 2(24개월)에서는 장바구니가 코드를 유효하지 않다며 거부했습니다. 갱신은 쿠폰 없는 정가입니다. [SONAR20 사용법](/ko/reviews/hostinger-referral-code-ko)과 [호스팅어 페이지](/ko/coupons/hostinger)를 확인하세요."
+          "장바구니의 \"Have a coupon code?\" 입력란에 **SONAR20**을 넣고 결제 전에 \"Coupon applied\" 줄을 확인하세요. SONAR20의 20%는 2026년 11월 29일 장바구니 테스트에서 24개월 KVM 2에 적용되었습니다. 원화 합계는 그 비율로 계산한 추정치입니다. 반면 블랙프라이데이 기간의 APP 1(1개월, 12개월, 24개월)과 APP 2(24개월)에서는 장바구니가 코드를 유효하지 않다며 거부했습니다. 갱신은 쿠폰 없는 정가입니다. [SONAR20 사용법](/ko/reviews/hostinger-referral-code-ko)과 [호스팅어 페이지](/ko/coupons/hostinger)를 확인하세요."
         ]
       },
       {
         "heading": "자주 묻는 질문",
         "bullets": [
           "호스팅어 쿠폰 코드는 무엇인가요? SONAR20입니다. 신규 구매의 첫 기간에 20% 할인되며 VPS 장바구니에서 입력합니다. 갱신은 정가입니다.",
-          "n8n 관리형에서 SONAR20이 되나요? 우리 테스트에서는 되지 않았습니다. 장바구니가 APP 1과 APP 2에서 코드를 거부했습니다. VPS KVM 2에서는 브라질 장바구니 테스트에서 첫 기간에 20% 할인이 적용되었습니다.",
+          "n8n 관리형에서 SONAR20이 되나요? 우리 테스트에서는 되지 않았습니다. 장바구니가 APP 1과 APP 2에서 코드를 거부했습니다. VPS KVM 2에서는 장바구니 테스트에서 첫 기간에 20% 할인이 적용되었습니다.",
           "n8n 관리형에서 VPS로 바꿀 수 있나요? 바로는 안 됩니다. 관리형 플랜은 VPS가 되지 않습니다. VPS를 계약하고, 플로우와 자격 증명을 내보내 같은 암호화 키로 새 서버에 가져오는 방법입니다.",
           "n8n에는 메모리가 얼마나 필요한가요? 문서는 운영 환경의 최소치를 정하지 않았습니다. Docker Compose 설치는 RAM 4 GB와 2 vCPU를 요구하며, APP 2와 KVM 2가 이를 충족합니다.",
           "n8n 관리형에 백업이 있나요? 우리가 읽은 시점에는 호스팅어 비교표에 관리형 백업이 아직 제공되지 않는다고 되어 있었습니다. 플로우와 자격 증명의 내보내기본, 암호화 키를 직접 보관하세요.",
@@ -376835,7 +376835,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "n8n-hostinger-managed-or-vps-zh-hant",
     "locale": "zh-hant",
     "translationKey": "hostinger-n8n-gerenciado-ou-vps",
-    "title": "Hostinger 上的 n8n：託管還是 VPS，該選哪個？各要多少錢？",
+    "title": "Hostinger 上的 n8n：託管還是 VPS？",
     "seoTitle": "Hostinger n8n：託管還是 VPS？價格與選擇",
     "type": "主機指南",
     "category": "guias-praticos-utilidade",
@@ -376870,7 +376870,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "想在幾分鐘內讓自動化上線、只跑 n8n，選託管；想要面板備份、現成的 queue mode，或想在同一台伺服器上跑其他程式，選 VPS。SONAR20 的 20% 是在我們的巴西購物車測試中觀察到的：VPS 可用，託管版卻拒絕了它；以這個比率估算，KVM 2 在 24 個月內只比 APP 2 貴 $1.01，詳見價格表。"
+          "想在幾分鐘內讓自動化上線、只跑 n8n，選託管；想要面板備份、現成的 queue mode，或想在同一台伺服器上跑其他程式，選 VPS。SONAR20 的 20% 是在我們的購物車測試中觀察到的：VPS 可用，託管版卻拒絕了它；以這個比率估算，KVM 2 在 24 個月內只比 APP 2 貴 $1.01，詳見價格表。"
         ]
       },
       {
@@ -376897,7 +376897,7 @@ const reviewsChunk3: unknown[] = [
               "每週免費；每日備份為付費加購"
             ],
             [
-              "巴西購物車測試中的 SONAR20",
+              "購物車測試中的 SONAR20",
               "被拒絕",
               "KVM 2 可用"
             ],
@@ -377046,14 +377046,14 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "SONAR20 優惠碼與續訂",
         "paragraphs": [
-          "在購物車的「Have a coupon code?」欄輸入 **SONAR20**，付款前確認「Coupon applied」那一行。SONAR20 的 20% 是在我們 2026年11月29日 的巴西購物車測試中，從 24 個月的 KVM 2 扣除的；表中的美元總額 $168.77（少 $42.19）是依這個比率估算的。黑五期間，購物車拒絕了它（提示代碼無效），包括 APP 1 的 1、12 和 24 個月，以及 24 個月的 APP 2。續訂按定價計算，不含優惠碼。見[SONAR20 使用說明](/zh-hant/reviews/hostinger-referral-code-zh-hant)與 [Hostinger 頁面](/zh-hant/coupons/hostinger)。"
+          "在購物車的「Have a coupon code?」欄輸入 **SONAR20**，付款前確認「Coupon applied」那一行。SONAR20 的 20% 是在我們 2026年11月29日 的購物車測試中，從 24 個月的 KVM 2 扣除的；表中的美元總額 $168.77（少 $42.19）是依這個比率估算的。黑五期間，購物車拒絕了它（提示代碼無效），包括 APP 1 的 1、12 和 24 個月，以及 24 個月的 APP 2。續訂按定價計算，不含優惠碼。見[SONAR20 使用說明](/zh-hant/reviews/hostinger-referral-code-zh-hant)與 [Hostinger 頁面](/zh-hant/coupons/hostinger)。"
         ]
       },
       {
         "heading": "常見問題",
         "bullets": [
           "Hostinger 的優惠碼是什麼？是 SONAR20：新購首期享 20% 折扣，在 VPS 的購物車輸入。續訂按定價計算。",
-          "SONAR20 能用在託管版 n8n 嗎？在我們的測試中不行：購物車在 APP 1 和 APP 2 方案拒絕了這個代碼。在 VPS KVM 2 上，巴西購物車測試中它為首期減了 20%。",
+          "SONAR20 能用在託管版 n8n 嗎？在我們的測試中不行：購物車在 APP 1 和 APP 2 方案拒絕了這個代碼。在 VPS KVM 2 上，它為首期減了 20%。",
           "能從託管版 n8n 改成 VPS 嗎？不能直接改：託管方案不會變成 VPS。做法是購買 VPS，匯出工作流程和憑證，再以同一把加密金鑰匯入新伺服器。",
           "n8n 需要多少記憶體？文件沒有訂出正式環境的最低值。用 Docker Compose 安裝要 4 GB RAM 和 2 vCPU，APP 2 和 KVM 2 都達標。",
           "託管版 n8n 有備份嗎？依我們的閱讀，Hostinger 的比較表寫著託管版的備份尚未提供。請自行保存工作流程與憑證的匯出檔，以及加密金鑰。",
@@ -377105,7 +377105,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "n8n-hostinger-managed-or-vps-zh-hans",
     "locale": "zh-hans",
     "translationKey": "hostinger-n8n-gerenciado-ou-vps",
-    "title": "Hostinger 上的 n8n：托管还是 VPS，该选哪个，各要多少钱？",
+    "title": "Hostinger 上的 n8n：托管还是 VPS？",
     "seoTitle": "Hostinger n8n：托管还是 VPS？价格与选择",
     "type": "主机指南",
     "category": "guias-praticos-utilidade",
@@ -377140,7 +377140,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "想在几分钟内让自动化上线、只跑 n8n，选托管；想要面板备份、现成的 queue mode，或想在同一台服务器上跑其他程序，选 VPS。SONAR20 的 20% 是在我们的巴西购物车测试中观察到的：VPS 可用，托管版却拒绝了它；按这个比率估算，KVM 2 在 24 个月内只比 APP 2 贵 ¥72.05，详见价格表。"
+          "想在几分钟内让自动化上线、只跑 n8n，选托管；想要面板备份、现成的 queue mode，或想在同一台服务器上跑其他程序，选 VPS。SONAR20 的 20% 是在我们的购物车测试中观察到的：VPS 可用，托管版却拒绝了它；按这个比率估算，KVM 2 在 24 个月内只比 APP 2 贵 ¥72.05，详见价格表。"
         ]
       },
       {
@@ -377167,7 +377167,7 @@ const reviewsChunk3: unknown[] = [
               "每周免费；每日备份为付费加购"
             ],
             [
-              "巴西购物车测试中的 SONAR20",
+              "购物车测试中的 SONAR20",
               "被拒绝",
               "KVM 2 可用"
             ],
@@ -377316,14 +377316,14 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "SONAR20 优惠码与续费",
         "paragraphs": [
-          "在购物车的“Have a coupon code?”栏输入 **SONAR20**，付款前确认“Coupon applied”那一行。SONAR20 的 20% 是在我们 2026年11月29日 的巴西购物车测试中，从 24 个月的 KVM 2 扣除的；表中的人民币总额 ¥1,247.81（少 ¥311.95）是按这个比率估算的。黑五期间，购物车拒绝了它（提示代码无效），包括 APP 1 的 1、12 和 24 个月，以及 24 个月的 APP 2。续费按定价计算，不含优惠码。见[SONAR20 使用说明](/zh-hans/reviews/hostinger-referral-code-zh-hans)与 [Hostinger 页面](/zh-hans/coupons/hostinger)。"
+          "在购物车的“Have a coupon code?”栏输入 **SONAR20**，付款前确认“Coupon applied”那一行。SONAR20 的 20% 是在我们 2026年11月29日 的购物车测试中，从 24 个月的 KVM 2 扣除的；表中的人民币总额 ¥1,247.81（少 ¥311.95）是按这个比率估算的。黑五期间，购物车拒绝了它（提示代码无效），包括 APP 1 的 1、12 和 24 个月，以及 24 个月的 APP 2。续费按定价计算，不含优惠码。见[SONAR20 使用说明](/zh-hans/reviews/hostinger-referral-code-zh-hans)与 [Hostinger 页面](/zh-hans/coupons/hostinger)。"
         ]
       },
       {
         "heading": "常见问题",
         "bullets": [
           "Hostinger 的优惠码是什么？是 SONAR20：新购首期享 20% 折扣，在 VPS 的购物车输入。续费按定价计算。",
-          "SONAR20 能用在托管版 n8n 吗？在我们的测试中不行：购物车在 APP 1 和 APP 2 套餐拒绝了这个代码。在 VPS KVM 2 上，巴西购物车测试中它为首期减了 20%。",
+          "SONAR20 能用在托管版 n8n 吗？在我们的测试中不行：购物车在 APP 1 和 APP 2 套餐拒绝了这个代码。在 VPS KVM 2 上，它为首期减了 20%。",
           "能从托管版 n8n 改成 VPS 吗？不能直接改：托管套餐不会变成 VPS。做法是购买 VPS，导出工作流和凭据，再以同一把加密密钥导入新服务器。",
           "n8n 需要多少内存？文件没有订出正式环境的最低值。用 Docker Compose 安装要 4 GB RAM 和 2 vCPU，APP 2 和 KVM 2 都达标。",
           "托管版 n8n 有备份吗？依我们的阅读，Hostinger 的比较表写著托管版的备份尚未提供。请自行保存工作流与凭据的导出档，以及加密密钥。",
@@ -377375,7 +377375,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "n8n-hostinger-managed-or-vps-ar",
     "locale": "ar",
     "translationKey": "hostinger-n8n-gerenciado-ou-vps",
-    "title": "n8n على Hostinger: مُدار أم VPS؟ أيهما تختار وكم يكلّف كل منهما؟",
+    "title": "n8n على Hostinger: مُدار أم VPS؟",
     "seoTitle": "n8n على Hostinger: مُدار أم VPS؟ السعر والاختيار",
     "type": "دليل الاستضافة",
     "category": "guias-praticos-utilidade",
@@ -377410,7 +377410,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "الإجابة السريعة",
         "paragraphs": [
-          "اختر n8n المُدار إن أردت الأتمتة تعمل خلال دقائق وستشغّل n8n وحده. واختر VPS إن أردت نسخًا احتياطية من اللوحة أو وضع الطابور الجاهز أو برامج أخرى على الخادم نفسه. لوحظ خصم SONAR20 بنسبة 20% في اختبارنا على سلة البرازيل: منحه على VPS ورُفض على المُدار؛ والإجمالي بعملتك تقدير بهذه النسبة، ويبيّن جدول الأسعار كيف يغيّر ذلك الحساب."
+          "اختر n8n المُدار إن أردت الأتمتة تعمل خلال دقائق وستشغّل n8n وحده. واختر VPS إن أردت نسخًا احتياطية من اللوحة أو وضع الطابور الجاهز أو برامج أخرى على الخادم نفسه. لوحظ خصم SONAR20 بنسبة 20% في اختبارنا: منحه على VPS ورُفض على المُدار؛ والإجمالي بعملتك تقدير بهذه النسبة، ويبيّن جدول الأسعار كيف يغيّر ذلك الحساب."
         ]
       },
       {
@@ -377437,7 +377437,7 @@ const reviewsChunk3: unknown[] = [
               "أسبوعي مجاني؛ واليومي إضافة مدفوعة"
             ],
             [
-              "SONAR20 في اختبار سلة البرازيل",
+              "SONAR20 في اختبارنا",
               "مرفوض",
               "مقبول على KVM 2"
             ],
@@ -377586,14 +377586,14 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "كوبون SONAR20 والتجديد",
         "paragraphs": [
-          "أدخل **SONAR20** في حقل «Have a coupon code?» في السلة وتحقق من سطر «Coupon applied» قبل أن تدفع. لوحظ خصم 20% من KVM 2 لمدة 24 شهرًا في اختبارنا على سلة البرازيل بتاريخ 29 نوفمبر 2026؛ والإجمالي بالدولار، 168.77 دولارًا (أقل بـ 42.19 دولارًا)، تقدير بهذه النسبة. ورُفض الكود (كوبون غير صالح) على APP 1 في الفترات 1 و12 و24 شهرًا، وعلى APP 2 لمدة 24 شهرًا، مع بقاء الجمعة البيضاء قائمة. ويُحاسَب التجديد بسعر القائمة، دون كوبون. راجع [كيف تستخدم SONAR20](/ar/reviews/hostinger-referral-code-ar) و[صفحة Hostinger](/ar/coupons/hostinger)."
+          "أدخل **SONAR20** في حقل «Have a coupon code?» في السلة وتحقق من سطر «Coupon applied» قبل أن تدفع. لوحظ خصم 20% من KVM 2 لمدة 24 شهرًا في اختبارنا بتاريخ 29 نوفمبر 2026؛ والإجمالي بالدولار، 168.77 دولارًا (أقل بـ 42.19 دولارًا)، تقدير بهذه النسبة. ورُفض الكود (كوبون غير صالح) على APP 1 في الفترات 1 و12 و24 شهرًا، وعلى APP 2 لمدة 24 شهرًا، مع بقاء الجمعة البيضاء قائمة. ويُحاسَب التجديد بسعر القائمة، دون كوبون. راجع [كيف تستخدم SONAR20](/ar/reviews/hostinger-referral-code-ar) و[صفحة Hostinger](/ar/coupons/hostinger)."
         ]
       },
       {
         "heading": "الأسئلة الشائعة",
         "bullets": [
           "ما هو كوبون Hostinger؟ هو SONAR20: خصم 20% على الفترة الأولى من عملية شراء جديدة، يُدخل في سلة VPS. ويُحاسَب التجديد بسعر القائمة.",
-          "هل يعمل SONAR20 على n8n المُدار؟ في اختبارنا لا: رفضت السلة الكود على خطتي APP 1 وAPP 2. وعلى VPS KVM 2 منح خصم 20% على الفترة الأولى في اختبار سلة البرازيل.",
+          "هل يعمل SONAR20 على n8n المُدار؟ في اختبارنا لا: رفضت السلة الكود على خطتي APP 1 وAPP 2. وعلى VPS KVM 2 منح خصم 20% على الفترة الأولى في اختبارنا.",
           "هل يمكن الانتقال من n8n المُدار إلى VPS؟ ليس مباشرة: الخطة المُدارة لا تتحول إلى VPS. الطريق أن تشتري VPS وتصدّر سير العمل وبيانات الاعتماد وتستوردها في الخادم الجديد، بمفتاح التشفير نفسه.",
           "كم ذاكرة يحتاج n8n؟ لا تحدد الوثائق حدًّا أدنى للإنتاج. ويطلب التثبيت بـ Docker Compose ذاكرة 4 GB و2 vCPU، وهو ما يستوفيه APP 2 وKVM 2.",
           "هل لدى n8n المُدار نسخ احتياطي؟ في قراءتنا، كان جدول المقارنة عند Hostinger يقول إن النسخ الاحتياطية في المُدار غير متاحة بعد. احفظ تصدير سير العمل وبيانات الاعتماد ومفتاح التشفير.",
@@ -377734,12 +377734,12 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Region and traffic",
         "paragraphs": [
-          "Both have servers in the US. In Hostinger's cart, the list is the USA, France, the UK, Germany, Lithuania, India, Indonesia, Malaysia and Brazil. Hetzner has servers in Germany, Finland, the USA (Oregon and Virginia) and Singapore.",
+          "Both have servers in the US. In Hostinger's cart, the list is the USA, France, the UK, Germany, Lithuania, India, Indonesia and Malaysia, among others. Hetzner has servers in Germany, Finland, the USA (Oregon and Virginia) and Singapore.",
           "Hetzner's included traffic also changes with the region: 20 TB a month in Europe, 1 to 5 TB in the US and 0.5 to 5 TB in Singapore, depending on the plan. In the US, that means 3 TB on the CPX31, where Hostinger's KVM 2 includes 8 TB. At Hostinger, traffic runs from 4 TB on the KVM 1 to 32 TB on the KVM 8."
         ],
         "image": {
           "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-en.webp",
-          "alt": "Chart with the server locations: Hostinger in the USA, France, the UK, Germany, Lithuania, India, Indonesia, Malaysia and Brazil; Hetzner in Germany, Finland, the USA and Singapore.",
+          "alt": "Chart with the server locations: Hostinger in the USA, France, the UK, Germany, Lithuania, India, Indonesia and Malaysia, among others; Hetzner in Germany, Finland, the USA and Singapore.",
           "caption": "From Hostinger's cart and Hetzner's official site."
         }
       },
@@ -377773,7 +377773,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "SONAR20 coupon and renewal",
         "paragraphs": [
-          "Enter **SONAR20** in the \"Have a coupon code?\" field in the VPS cart and check the \"Coupon applied\" line before paying. In our test on November 29, 2026, on the Brazilian cart, it took 20% off the 24-month KVM 2; the total in your currency (about $42.19 off) is an estimate. Renewal is charged at the list price, without the coupon. See [how to use SONAR20](/en/reviews/hostinger-coupon-code-referral) and the [Hostinger page](/en/coupons/hostinger).",
+          "Enter **SONAR20** in the \"Have a coupon code?\" field in the VPS cart and check the \"Coupon applied\" line before paying. In our test on November 29, 2026, it took 20% off the 24-month KVM 2; the total in your currency (about $42.19 off) is an estimate. Renewal is charged at the list price, without the coupon. See [how to use SONAR20](/en/reviews/hostinger-coupon-code-referral) and the [Hostinger page](/en/coupons/hostinger).",
           "To choose between the managed plan and the VPS for n8n, see [n8n on Hostinger: managed or VPS](/en/reviews/n8n-hostinger-managed-or-vps)."
         ]
       },
@@ -377922,12 +377922,12 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Región y tráfico",
         "paragraphs": [
-          "Las dos tienen servidores en Alemania. En el carrito de Hostinger, la lista es EE. UU., Francia, Reino Unido, Alemania, Lituania, India, Indonesia, Malasia y Brasil. Hetzner tiene servidores en Alemania, Finlandia, EE. UU. (Oregón y Virginia) y Singapur.",
+          "Las dos tienen servidores en Alemania. En el carrito de Hostinger, la lista es EE. UU., Francia, Reino Unido, Alemania, Lituania, India, Indonesia y Malasia, entre otros. Hetzner tiene servidores en Alemania, Finlandia, EE. UU. (Oregón y Virginia) y Singapur.",
           "El tráfico incluido de Hetzner también cambia con la región: 20 TB al mes en Europa, de 1 a 5 TB en EE. UU. y de 0,5 a 5 TB en Singapur, según el plan. En Hostinger, el tráfico va de 4 TB en el KVM 1 a 32 TB en el KVM 8."
         ],
         "image": {
           "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-es.webp",
-          "alt": "Cuadro con las ubicaciones de los servidores: Hostinger en EE. UU., Francia, Reino Unido, Alemania, Lituania, India, Indonesia, Malasia y Brasil; Hetzner en Alemania, Finlandia, EE. UU. y Singapur.",
+          "alt": "Cuadro con las ubicaciones de los servidores: Hostinger en EE. UU., Francia, Reino Unido, Alemania, Lituania, India, Indonesia y Malasia, entre otros; Hetzner en Alemania, Finlandia, EE. UU. y Singapur.",
           "caption": "Según el carrito de Hostinger y el sitio oficial de Hetzner."
         }
       },
@@ -377961,7 +377961,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Cupón SONAR20 y renovación",
         "paragraphs": [
-          "Escribe **SONAR20** en el campo «Have a coupon code?» del carrito del VPS y comprueba la línea «Coupon applied» antes de pagar. En nuestra prueba del 29 de noviembre de 2026 en el carrito de Brasil, descontó 20% del KVM 2 de 24 meses; el total en euros (unos 37,39 € menos) es una estimación. La renovación se cobra al precio de lista, sin el cupón. Mira [cómo usar SONAR20](/es/reviews/cupon-hostinger-codigo-de-referido) y la [página de Hostinger](/es/coupons/hostinger).",
+          "Escribe **SONAR20** en el campo «Have a coupon code?» del carrito del VPS y comprueba la línea «Coupon applied» antes de pagar. En nuestra prueba del 29 de noviembre de 2026, descontó 20% del KVM 2 de 24 meses; el total en euros (unos 37,39 € menos) es una estimación. La renovación se cobra al precio de lista, sin el cupón. Mira [cómo usar SONAR20](/es/reviews/cupon-hostinger-codigo-de-referido) y la [página de Hostinger](/es/coupons/hostinger).",
           "Para elegir entre el plan gestionado y el VPS para el n8n, mira [n8n en Hostinger: gestionado o VPS](/es/reviews/n8n-hostinger-gestionado-o-vps)."
         ]
       },
@@ -378110,12 +378110,12 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Région et trafic",
         "paragraphs": [
-          "Les deux ont des serveurs en Allemagne. Dans son panier, Hostinger propose la France, le Royaume-Uni, l'Allemagne, la Lituanie, les États-Unis, l'Inde, l'Indonésie, la Malaisie et le Brésil. Hetzner a des serveurs en Allemagne, en Finlande, aux États-Unis (Oregon et Virginie) et à Singapour.",
+          "Les deux ont des serveurs en Allemagne. Dans son panier, Hostinger propose la France, le Royaume-Uni, l'Allemagne, la Lituanie, les États-Unis, l'Inde, l'Indonésie et la Malaisie, entre autres. Hetzner a des serveurs en Allemagne, en Finlande, aux États-Unis (Oregon et Virginie) et à Singapour.",
           "Le trafic inclus de Hetzner change aussi avec la région : 20 To par mois en Europe, de 1 à 5 To aux États-Unis et de 0,5 à 5 To à Singapour, selon le forfait. Chez Hostinger, le trafic va de 4 To sur le KVM 1 à 32 To sur le KVM 8."
         ],
         "image": {
           "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-fr.webp",
-          "alt": "Tableau des emplacements des serveurs : Hostinger en France, en Allemagne, au Royaume-Uni, en Lituanie, aux États-Unis, en Inde, en Indonésie, en Malaisie et au Brésil ; Hetzner en Allemagne, en Finlande, aux États-Unis et à Singapour.",
+          "alt": "Tableau des emplacements des serveurs : Hostinger en France, en Allemagne, au Royaume-Uni, en Lituanie, aux États-Unis, en Inde, en Indonésie, en Malaisie, entre autres ; Hetzner en Allemagne, en Finlande, aux États-Unis et à Singapour.",
           "caption": "Selon le panier de Hostinger et le site officiel de Hetzner."
         }
       },
@@ -378149,7 +378149,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Code SONAR20 et renouvellement",
         "paragraphs": [
-          "Saisissez **SONAR20** dans le champ « Have a coupon code? » du panier du VPS et vérifiez la ligne « Coupon applied » avant de payer. Dans notre test du 29/11/2026 sur le panier brésilien, il a retiré 20 % du KVM 2 de 24 mois ; le total en euro (environ 37,39 € de moins) est une estimation. Le renouvellement est facturé au tarif catalogue, sans le code. Voyez [comment utiliser SONAR20](/fr/reviews/code-promo-hostinger-parrainage) et la [page Hostinger](/fr/coupons/hostinger).",
+          "Saisissez **SONAR20** dans le champ « Have a coupon code? » du panier du VPS et vérifiez la ligne « Coupon applied » avant de payer. Dans notre test du 29/11/2026, il a retiré 20 % du KVM 2 de 24 mois ; le total en euro (environ 37,39 € de moins) est une estimation. Le renouvellement est facturé au tarif catalogue, sans le code. Voyez [comment utiliser SONAR20](/fr/reviews/code-promo-hostinger-parrainage) et la [page Hostinger](/fr/coupons/hostinger).",
           "Pour choisir entre le forfait géré et le VPS pour n8n, voyez [n8n chez Hostinger : géré ou VPS](/fr/reviews/n8n-hostinger-gere-ou-vps)."
         ]
       },
@@ -378298,12 +378298,12 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Region und Traffic",
         "paragraphs": [
-          "Beide haben Server in Deutschland. Im Warenkorb bietet Hostinger Frankreich, Großbritannien, Deutschland, Litauen, die USA, Indien, Indonesien, Malaysia und Brasilien. Hetzner hat Server in Deutschland, Finnland, den USA (Oregon und Virginia) und Singapur.",
+          "Beide haben Server in Deutschland. Im Warenkorb bietet Hostinger Frankreich, Großbritannien, Deutschland, Litauen, die USA, Indien, Indonesien, Malaysia und anderen Ländern. Hetzner hat Server in Deutschland, Finnland, den USA (Oregon und Virginia) und Singapur.",
           "Auch der inklusive Traffic von Hetzner hängt von der Region ab: 20 TB pro Monat in Europa, 1 bis 5 TB in den USA und 0,5 bis 5 TB in Singapur, je nach Tarif. Bei Hostinger reicht der Traffic von 4 TB beim KVM 1 bis 32 TB beim KVM 8."
         ],
         "image": {
           "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-de.webp",
-          "alt": "Tafel mit den Serverstandorten: Hostinger in Frankreich, Deutschland, Großbritannien, Litauen, den USA, Indien, Indonesien, Malaysia und Brasilien; Hetzner in Deutschland, Finnland, den USA und Singapur.",
+          "alt": "Tafel mit den Serverstandorten: Hostinger in Frankreich, Deutschland, Großbritannien, Litauen, den USA, Indien, Indonesien, Malaysia und anderen Ländern; Hetzner in Deutschland, Finnland, den USA und Singapur.",
           "caption": "Laut Warenkorb von Hostinger und der offiziellen Seite von Hetzner."
         }
       },
@@ -378337,7 +378337,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Gutschein SONAR20 und Verlängerung",
         "paragraphs": [
-          "Geben Sie **SONAR20** im Feld „Have a coupon code?“ des VPS-Warenkorbs ein und prüfen Sie vor der Zahlung die Zeile „Coupon applied“. In unserem Test vom 29.11.2026 im brasilianischen Warenkorb nahm er 20 % vom KVM 2 mit 24 Monaten ab; die Summe in Euro (etwa 37,39 € weniger) ist eine Schätzung. Die Verlängerung wird zum Listenpreis berechnet, ohne den Code. Lesen Sie [wie Sie SONAR20 verwenden](/de/reviews/hostinger-gutschein-empfehlungscode) und die [Hostinger-Seite](/de/coupons/hostinger).",
+          "Geben Sie **SONAR20** im Feld „Have a coupon code?“ des VPS-Warenkorbs ein und prüfen Sie vor der Zahlung die Zeile „Coupon applied“. In unserem Test vom 29.11.2026 nahm er 20 % vom KVM 2 mit 24 Monaten ab; die Summe in Euro (etwa 37,39 € weniger) ist eine Schätzung. Die Verlängerung wird zum Listenpreis berechnet, ohne den Code. Lesen Sie [wie Sie SONAR20 verwenden](/de/reviews/hostinger-gutschein-empfehlungscode) und die [Hostinger-Seite](/de/coupons/hostinger).",
           "Für die Wahl zwischen verwaltetem Tarif und VPS für n8n lesen Sie [n8n bei Hostinger: verwaltet oder VPS](/de/reviews/n8n-hostinger-verwaltet-oder-vps)."
         ]
       },
@@ -378486,12 +378486,12 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Località e traffico",
         "paragraphs": [
-          "Le due hanno server in Germania. Nel carrello di Hostinger trovi anche Francia, Regno Unito e Lituania in Europa, più Stati Uniti, Brasile, India, Indonesia e Malesia. Hetzner ha server in Germania, in Finlandia, negli USA (Oregon e Virginia) e a Singapore.",
+          "Le due hanno server in Germania. Nel carrello di Hostinger trovi anche Francia, Regno Unito e Lituania in Europa, più Stati Uniti, India, Indonesia, Malesia e altre ancora. Hetzner ha server in Germania, in Finlandia, negli USA (Oregon e Virginia) e a Singapore.",
           "Anche il traffico incluso di Hetzner cambia con la località: 20 TB al mese in Europa, da 1 a 5 TB negli USA e da 0,5 a 5 TB a Singapore, secondo il piano. Su Hostinger il traffico va da 4 TB sul KVM 1 a 32 TB sul KVM 8."
         ],
         "image": {
           "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-it.webp",
-          "alt": "Tabella con le località dei server: Hostinger in Brasile, USA, Francia, Regno Unito, Germania, Lituania, India, Indonesia e Malesia; Hetzner in Germania, Finlandia, USA e Singapore.",
+          "alt": "Tabella con le località dei server: Hostinger in USA, Francia, Regno Unito, Germania, Lituania, India, Indonesia, Malesia e altre; Hetzner in Germania, Finlandia, USA e Singapore.",
           "caption": "Dal carrello di Hostinger e dal sito ufficiale di Hetzner."
         }
       },
@@ -378525,7 +378525,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Coupon SONAR20 e rinnovo",
         "paragraphs": [
-          "Inserisci **SONAR20** nel campo «Have a coupon code?» del carrello del VPS e controlla la riga «Coupon applied» prima di pagare. Nel nostro test del 29 novembre 2026 nel carrello brasiliano, ha tolto il 20% al KVM 2 di 24 mesi; il totale in euro (circa 37,39 € in meno) è una stima. Il rinnovo si paga a prezzo di listino, senza coupon. Vedi [come usare SONAR20](/it/reviews/coupon-hostinger-codice-invito) e la [pagina di Hostinger](/it/coupons/hostinger).",
+          "Inserisci **SONAR20** nel campo «Have a coupon code?» del carrello del VPS e controlla la riga «Coupon applied» prima di pagare. Nel nostro test del 29 novembre 2026 ha tolto il 20% al KVM 2 di 24 mesi; il totale in euro (circa 37,39 € in meno) è una stima. Il rinnovo si paga a prezzo di listino, senza coupon. Vedi [come usare SONAR20](/it/reviews/coupon-hostinger-codice-invito) e la [pagina di Hostinger](/it/coupons/hostinger).",
           "Per scegliere tra il piano gestito e il VPS per n8n, vedi [n8n su Hostinger: gestito o VPS](/it/reviews/n8n-hostinger-gestito-o-vps)."
         ]
       },
@@ -378674,12 +378674,12 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "地域とトラフィック",
         "paragraphs": [
-          "どちらにも日本のサーバーはありません。Hostinger のカートでは、米国、フランス、英国、ドイツ、リトアニア、インド、インドネシア、マレーシア、ブラジルから場所を選べます。Hetzner のサーバーはドイツ、フィンランド、米国（オレゴンとバージニア）、シンガポールにあります。アジアで選べるのは、Hostinger がインド、インドネシア、マレーシア、Hetzner がシンガポールです。",
+          "どちらにも日本のサーバーはありません。Hostinger のカートでは、米国、フランス、英国、ドイツ、リトアニア、インド、インドネシア、マレーシアなどから場所を選べます。Hetzner のサーバーはドイツ、フィンランド、米国（オレゴンとバージニア）、シンガポールにあります。アジアで選べるのは、Hostinger がインド、インドネシア、マレーシア、Hetzner がシンガポールです。",
           "Hetzner の含まれるトラフィックも地域で変わります。欧州は月 20 TB、米国はプランにより 1〜5 TB、シンガポールは 0.5〜5 TB です。Hostinger は KVM 1 の 4 TB から KVM 8 の 32 TB までです。"
         ],
         "image": {
           "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-ja.webp",
-          "alt": "サーバーの場所の表：Hostinger はブラジル、米国、フランス、英国、ドイツ、リトアニア、インド、インドネシア、マレーシア。Hetzner はドイツ、フィンランド、米国、シンガポール。",
+          "alt": "サーバーの場所の表：Hostinger は米国、フランス、英国、ドイツ、リトアニア、インド、インドネシア、マレーシアなど。Hetzner はドイツ、フィンランド、米国、シンガポール。",
           "caption": "Hostinger のカートと、Hetzner の公式サイトによる。"
         }
       },
@@ -378713,7 +378713,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "クーポン SONAR20 と更新",
         "paragraphs": [
-          "VPS のカートの「Have a coupon code?」欄に **SONAR20** を入力し、支払う前に「Coupon applied」の行を確認してください。SONAR20 の20%は、2026年11月29日のブラジルのカートのテストで KVM 2 の24か月から引かれました。表の日本円の合計は、その率で計算した試算です。更新はクーポンなしの通常料金です。[SONAR20 の使い方](/ja/reviews/hostinger-referral-code-ja) と [Hostinger のページ](/ja/coupons/hostinger) を見てください。",
+          "VPS のカートの「Have a coupon code?」欄に **SONAR20** を入力し、支払う前に「Coupon applied」の行を確認してください。SONAR20 の20%は、2026年11月29日のカートのテストで KVM 2 の24か月から引かれました。表の日本円の合計は、その率で計算した試算です。更新はクーポンなしの通常料金です。[SONAR20 の使い方](/ja/reviews/hostinger-referral-code-ja) と [Hostinger のページ](/ja/coupons/hostinger) を見てください。",
           "n8n でマネージドと VPS のどちらにするか迷うなら、[Hostinger の n8n：マネージドか VPS か](/ja/reviews/n8n-hostinger-managed-or-vps-ja) を見てください。"
         ]
       },
@@ -378862,12 +378862,12 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "지역과 트래픽",
         "paragraphs": [
-          "두 곳 모두 한국에는 서버가 없습니다. 호스팅어 장바구니에서는 미국, 프랑스, 영국, 독일, 리투아니아, 인도, 인도네시아, 말레이시아, 브라질 중에서 위치를 고를 수 있습니다. Hetzner의 서버는 독일, 핀란드, 미국(오리건과 버지니아), 싱가포르에 있습니다. 아시아에서 고를 수 있는 곳은 호스팅어가 인도, 인도네시아, 말레이시아, Hetzner가 싱가포르입니다.",
+          "두 곳 모두 한국에는 서버가 없습니다. 호스팅어 장바구니에서는 미국, 프랑스, 영국, 독일, 리투아니아, 인도, 인도네시아, 말레이시아 등에서 위치를 고를 수 있습니다. Hetzner의 서버는 독일, 핀란드, 미국(오리건과 버지니아), 싱가포르에 있습니다. 아시아에서 고를 수 있는 곳은 호스팅어가 인도, 인도네시아, 말레이시아, Hetzner가 싱가포르입니다.",
           "Hetzner의 포함 트래픽도 지역에 따라 달라집니다. 유럽은 월 20 TB, 미국은 플랜에 따라 1~5 TB, 싱가포르는 0.5~5 TB입니다. 호스팅어는 KVM 1의 4 TB에서 KVM 8의 32 TB까지입니다."
         ],
         "image": {
           "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-ko.webp",
-          "alt": "서버 위치 표: 호스팅어는 브라질, 미국, 프랑스, 영국, 독일, 리투아니아, 인도, 인도네시아, 말레이시아. Hetzner는 독일, 핀란드, 미국, 싱가포르.",
+          "alt": "서버 위치 표: 호스팅어는 미국, 프랑스, 영국, 독일, 리투아니아, 인도, 인도네시아, 말레이시아 등. Hetzner는 독일, 핀란드, 미국, 싱가포르.",
           "caption": "호스팅어 장바구니와 Hetzner 공식 사이트 기준."
         }
       },
@@ -378901,7 +378901,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "쿠폰 SONAR20과 갱신",
         "paragraphs": [
-          "VPS 장바구니의 \"Have a coupon code?\" 입력란에 **SONAR20**을 넣고 결제 전에 \"Coupon applied\" 줄을 확인하세요. SONAR20의 20%는 2026년 11월 29일 브라질 장바구니 테스트에서 24개월 KVM 2에 적용되었습니다. 표의 원화 합계는 그 비율로 계산한 추정치입니다. 갱신은 쿠폰 없는 정가입니다. [SONAR20 사용법](/ko/reviews/hostinger-referral-code-ko)과 [호스팅어 페이지](/ko/coupons/hostinger)를 확인하세요.",
+          "VPS 장바구니의 \"Have a coupon code?\" 입력란에 **SONAR20**을 넣고 결제 전에 \"Coupon applied\" 줄을 확인하세요. SONAR20의 20%는 2026년 11월 29일 장바구니 테스트에서 24개월 KVM 2에 적용되었습니다. 표의 원화 합계는 그 비율로 계산한 추정치입니다. 갱신은 쿠폰 없는 정가입니다. [SONAR20 사용법](/ko/reviews/hostinger-referral-code-ko)과 [호스팅어 페이지](/ko/coupons/hostinger)를 확인하세요.",
           "n8n에서 관리형과 VPS 중 무엇을 고를지는 [호스팅어의 n8n: 관리형인가 VPS인가](/ko/reviews/n8n-hostinger-managed-or-vps-ko)를 보세요."
         ]
       },
@@ -379050,13 +379050,13 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "地區與流量",
         "paragraphs": [
-          "在 Hostinger 的購物車裡，可選的地點有巴西、美國、法國、英國、德國、立陶宛、印度、印尼與馬來西亞。Hetzner 的伺服器在德國、芬蘭、美國（奧勒岡與維吉尼亞）和新加坡。",
+          "在 Hostinger 的購物車裡，可選的地點有美國、法國、英國、德國、立陶宛、印度、印尼、馬來西亞等地。Hetzner 的伺服器在德國、芬蘭、美國（奧勒岡與維吉尼亞）和新加坡。",
           "兩家在台灣或香港都沒有伺服器。亞洲方面，Hetzner 有新加坡，Hostinger 有印度、印尼與馬來西亞。這裡不比較延遲，我們沒有量測。",
           "Hetzner 的內含流量也隨地區而異：歐洲每月 20 TB，美國 1 到 5 TB，新加坡 0.5 到 5 TB，依方案而定。Hostinger 的流量從 KVM 1 的 4 TB 到 KVM 8 的 32 TB。"
         ],
         "image": {
           "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-zh-hant.webp",
-          "alt": "伺服器位置對照圖：Hostinger 在巴西、美國、法國、英國、德國、立陶宛、印度、印尼與馬來西亞；Hetzner 在德國、芬蘭、美國與新加坡。",
+          "alt": "伺服器位置對照圖：Hostinger 在美國、法國、英國、德國、立陶宛、印度、印尼、馬來西亞等地；Hetzner 在德國、芬蘭、美國與新加坡。",
           "caption": "依 Hostinger 購物車與 Hetzner 官網。"
         }
       },
@@ -379090,7 +379090,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "SONAR20 優惠碼與續訂",
         "paragraphs": [
-          "在 VPS 購物車的「Have a coupon code?」欄輸入 **SONAR20**，付款前確認「Coupon applied」那一行。SONAR20 的 20% 是在我們 2026年11月29日 的巴西購物車測試中，從 24 個月的 KVM 2 扣除的；表中的美元總額是依這個比率估算的。續訂按定價計算，不含優惠碼。見[SONAR20 使用說明](/zh-hant/reviews/hostinger-referral-code-zh-hant)與 [Hostinger 頁面](/zh-hant/coupons/hostinger)。",
+          "在 VPS 購物車的「Have a coupon code?」欄輸入 **SONAR20**，付款前確認「Coupon applied」那一行。SONAR20 的 20% 是在我們 2026年11月29日 的購物車測試中，從 24 個月的 KVM 2 扣除的；表中的美元總額是依這個比率估算的。續訂按定價計算，不含優惠碼。見[SONAR20 使用說明](/zh-hant/reviews/hostinger-referral-code-zh-hant)與 [Hostinger 頁面](/zh-hant/coupons/hostinger)。",
           "要在託管與 VPS 之間為 n8n 做選擇，見[Hostinger 上的 n8n：託管還是 VPS](/zh-hant/reviews/n8n-hostinger-managed-or-vps-zh-hant)。"
         ]
       },
@@ -379239,13 +379239,13 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "地区与流量",
         "paragraphs": [
-          "在 Hostinger 的购物车里，可选的地点有巴西、美国、法国、英国、德国、立陶宛、印度、印尼与马来西亚。Hetzner 的服务器在德国、芬兰、美国（俄勒冈与弗吉尼亚）和新加坡。",
+          "在 Hostinger 的购物车里，可选的地点有美国、法国、英国、德国、立陶宛、印度、印尼、马来西亚等地。Hetzner 的服务器在德国、芬兰、美国（俄勒冈与弗吉尼亚）和新加坡。",
           "两家在中国大陆或香港都没有服务器。亚洲方面，Hetzner 有新加坡，Hostinger 有印度、印尼与马来西亚。这里不比较延迟，我们没有测量。",
           "Hetzner 的内含流量也随地区而异：欧洲每月 20 TB，美国 1 到 5 TB，新加坡 0.5 到 5 TB，依套餐而定。Hostinger 的流量从 KVM 1 的 4 TB 到 KVM 8 的 32 TB。"
         ],
         "image": {
           "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-zh-hans.webp",
-          "alt": "服务器位置对照图：Hostinger 在巴西、美国、法国、英国、德国、立陶宛、印度、印尼与马来西亚；Hetzner 在德国、芬兰、美国与新加坡。",
+          "alt": "服务器位置对照图：Hostinger 在美国、法国、英国、德国、立陶宛、印度、印尼、马来西亚等地；Hetzner 在德国、芬兰、美国与新加坡。",
           "caption": "依 Hostinger 购物车与 Hetzner 官网。"
         }
       },
@@ -379279,7 +379279,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "SONAR20 优惠码与续费",
         "paragraphs": [
-          "在 VPS 购物车的“Have a coupon code?”栏输入 **SONAR20**，付款前确认“Coupon applied”那一行。SONAR20 的 20% 是在我们 2026年11月29日 的巴西购物车测试中，从 24 个月的 KVM 2 扣除的；表中的人民币总额是按这个比率估算的。续费按定价计算，不含优惠码。见[SONAR20 使用说明](/zh-hans/reviews/hostinger-referral-code-zh-hans)与 [Hostinger 页面](/zh-hans/coupons/hostinger)。",
+          "在 VPS 购物车的“Have a coupon code?”栏输入 **SONAR20**，付款前确认“Coupon applied”那一行。SONAR20 的 20% 是在我们 2026年11月29日 的购物车测试中，从 24 个月的 KVM 2 扣除的；表中的人民币总额是按这个比率估算的。续费按定价计算，不含优惠码。见[SONAR20 使用说明](/zh-hans/reviews/hostinger-referral-code-zh-hans)与 [Hostinger 页面](/zh-hans/coupons/hostinger)。",
           "要在托管与 VPS 之间为 n8n 做选择，见[Hostinger 上的 n8n：托管还是 VPS](/zh-hans/reviews/n8n-hostinger-managed-or-vps-zh-hans)。"
         ]
       },
@@ -379428,12 +379428,12 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "الموقع وحجم البيانات",
         "paragraphs": [
-          "لا توجد في قائمة أي من الشركتين خوادم في الشرق الأوسط، بحسب ما قرأنا. تعرض سلة Hostinger مواقع في الهند وإندونيسيا وماليزيا في آسيا، إضافة إلى الولايات المتحدة وفرنسا والمملكة المتحدة وألمانيا وليتوانيا والبرازيل. ولدى Hetzner خوادم في ألمانيا وفنلندا والولايات المتحدة (أوريغون وفيرجينيا) وسنغافورة.",
+          "لا توجد في قائمة أي من الشركتين خوادم في الشرق الأوسط، بحسب ما قرأنا. تعرض سلة Hostinger مواقع في الهند وإندونيسيا وماليزيا في آسيا، إضافة إلى الولايات المتحدة وفرنسا والمملكة المتحدة وألمانيا وليتوانيا، بين مواقع أخرى. ولدى Hetzner خوادم في ألمانيا وفنلندا والولايات المتحدة (أوريغون وفيرجينيا) وسنغافورة.",
           "وحجم البيانات المشمول في Hetzner يتغير أيضًا بحسب الموقع: 20 TB شهريًا في أوروبا، ومن 1 إلى 5 TB في الولايات المتحدة، ومن 0.5 إلى 5 TB في سنغافورة، بحسب الخطة. أما في Hostinger فيتراوح من 4 TB في KVM 1 إلى 32 TB في KVM 8."
         ],
         "image": {
           "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-ar.webp",
-          "alt": "جدول بمواقع الخوادم: Hostinger في البرازيل والولايات المتحدة وفرنسا والمملكة المتحدة وألمانيا وليتوانيا والهند وإندونيسيا وماليزيا؛ وHetzner في ألمانيا وفنلندا والولايات المتحدة وسنغافورة.",
+          "alt": "جدول بمواقع الخوادم: Hostinger في الولايات المتحدة وفرنسا والمملكة المتحدة وألمانيا وليتوانيا والهند وإندونيسيا وماليزيا وغيرها؛ وHetzner في ألمانيا وفنلندا والولايات المتحدة وسنغافورة.",
           "caption": "من سلة Hostinger ومن الموقع الرسمي لـ Hetzner."
         }
       },
@@ -379467,7 +379467,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "كوبون SONAR20 والتجديد",
         "paragraphs": [
-          "أدخل **SONAR20** في حقل «Have a coupon code?» في سلة VPS وتحقق من سطر «Coupon applied» قبل أن تدفع. لوحظ خصم 20% من KVM 2 لمدة 24 شهرًا في اختبارنا على سلة البرازيل بتاريخ 29 نوفمبر 2026؛ والإجمالي بالدولار في الجدول تقدير بهذه النسبة. ويُحاسَب التجديد بسعر القائمة، دون كوبون. راجع [كيف تستخدم SONAR20](/ar/reviews/hostinger-referral-code-ar) و[صفحة Hostinger](/ar/coupons/hostinger).",
+          "أدخل **SONAR20** في حقل «Have a coupon code?» في سلة VPS وتحقق من سطر «Coupon applied» قبل أن تدفع. لوحظ خصم 20% من KVM 2 لمدة 24 شهرًا في اختبارنا بتاريخ 29 نوفمبر 2026؛ والإجمالي بالدولار في الجدول تقدير بهذه النسبة. ويُحاسَب التجديد بسعر القائمة، دون كوبون. راجع [كيف تستخدم SONAR20](/ar/reviews/hostinger-referral-code-ar) و[صفحة Hostinger](/ar/coupons/hostinger).",
           "وللاختيار بين الخطة المُدارة وVPS لتشغيل n8n، راجع [n8n على Hostinger: مُدار أم VPS](/ar/reviews/n8n-hostinger-managed-or-vps-ar)."
         ]
       },
@@ -380212,7 +380212,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "is-proton-mail-worth-it",
     "locale": "en",
     "translationKey": "proton-mail-vale-a-pena",
-    "title": "Is Proton Mail worth it? When the free plan is enough and when to pay for Mail Plus",
+    "title": "Is Proton Mail worth it? Almost ten years on the free plan",
     "seoTitle": "Is Proton Mail worth it? Free plan, Mail Plus and Gmail",
     "type": "Buying Guide",
     "category": "guias-praticos-utilidade",
@@ -380504,7 +380504,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "proton-mail-vale-la-pena",
     "locale": "es",
     "translationKey": "proton-mail-vale-a-pena",
-    "title": "¿Vale la pena Proton Mail? Qué da el plan gratis, cuándo pagar Mail Plus y cómo usarlo junto con Gmail",
+    "title": "¿Vale la pena Proton Mail? Casi diez años con el plan gratis",
     "seoTitle": "¿Vale la pena Proton Mail? Plan gratis, Mail Plus y Gmail",
     "type": "Guía de compra",
     "category": "guias-praticos-utilidade",
@@ -380796,7 +380796,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "proton-mail-vaut-il-le-coup",
     "locale": "fr",
     "translationKey": "proton-mail-vale-a-pena",
-    "title": "Proton Mail vaut-il le coup ? Quand l'offre gratuite suffit et quand payer Mail Plus",
+    "title": "Proton Mail vaut-il le coup ? Presque dix ans sur l'offre gratuite",
     "seoTitle": "Proton Mail vaut-il le coup ? Gratuit, Mail Plus et Gmail",
     "type": "Guide d'achat",
     "category": "guias-praticos-utilidade",
@@ -381088,7 +381088,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "lohnt-sich-proton-mail",
     "locale": "de",
     "translationKey": "proton-mail-vale-a-pena",
-    "title": "Lohnt sich Proton Mail? Wann der Gratis-Tarif reicht und wann Mail Plus sinnvoll ist",
+    "title": "Lohnt sich Proton Mail? Fast zehn Jahre im Gratis-Tarif",
     "seoTitle": "Lohnt sich Proton Mail? Gratis-Tarif, Mail Plus und Gmail",
     "type": "Kaufratgeber",
     "category": "guias-praticos-utilidade",
@@ -381380,7 +381380,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "proton-mail-conviene",
     "locale": "it",
     "translationKey": "proton-mail-vale-a-pena",
-    "title": "Proton Mail conviene? Cosa offre il piano gratuito, quando pagare Mail Plus e come usarlo insieme a Gmail",
+    "title": "Proton Mail conviene? Quasi dieci anni nel piano gratuito",
     "seoTitle": "Proton Mail conviene? Piano gratuito, Mail Plus e Gmail",
     "type": "Guida all'acquisto",
     "category": "guias-praticos-utilidade",
@@ -381672,7 +381672,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "proton-mail-worth-it-ko",
     "locale": "ko",
     "translationKey": "proton-mail-vale-a-pena",
-    "title": "Proton Mail 쓸 만할까요? 무료로 충분한 경우와 Mail Plus를 결제할 때",
+    "title": "Proton Mail 쓸 만할까요? 거의 10년째 무료 플랜을 씁니다",
     "seoTitle": "Proton Mail 쓸 만할까? 무료, Mail Plus, Gmail",
     "type": "구매 가이드",
     "category": "guias-praticos-utilidade",
@@ -381964,7 +381964,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "proton-mail-worth-it-ja",
     "locale": "ja",
     "translationKey": "proton-mail-vale-a-pena",
-    "title": "Proton Mailは価値がある？無料プランでできること、Mail Plusにお金を払うとき、Gmailとの併用法",
+    "title": "Proton Mailは価値がある？無料プランで10年近く使ってみて",
     "seoTitle": "Proton Mailは価値がある？無料、Mail Plus、Gmail",
     "type": "購入ガイド",
     "category": "guias-praticos-utilidade",
@@ -382256,7 +382256,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "proton-mail-worth-it-zh-hant",
     "locale": "zh-hant",
     "translationKey": "proton-mail-vale-a-pena",
-    "title": "Proton Mail 值得用嗎？免費方案何時夠用，何時該升級 Mail Plus",
+    "title": "Proton Mail 值得用嗎？免費方案用了將近十年",
     "seoTitle": "Proton Mail 值得用嗎？免費、Mail Plus 與 Gmail",
     "type": "購買指南",
     "category": "guias-praticos-utilidade",
@@ -382548,7 +382548,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "proton-mail-worth-it-zh-hans",
     "locale": "zh-hans",
     "translationKey": "proton-mail-vale-a-pena",
-    "title": "Proton Mail 值得用吗？免费套餐何时够用，何时该升级 Mail Plus",
+    "title": "Proton Mail 值得用吗？免费套餐用了将近十年",
     "seoTitle": "Proton Mail 值得用吗？免费、Mail Plus 与 Gmail",
     "type": "购买指南",
     "category": "guias-praticos-utilidade",
@@ -382840,7 +382840,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "proton-mail-worth-it-ar",
     "locale": "ar",
     "translationKey": "proton-mail-vale-a-pena",
-    "title": "هل يستحق Proton Mail؟ متى تكفيك الخطة المجانية ومتى تدفع مقابل Mail Plus",
+    "title": "هل يستحق Proton Mail الاستخدام؟ نستخدمه مجانًا منذ نحو عشر سنوات",
     "seoTitle": "هل يستحق Proton Mail؟ المجاني وMail Plus وGmail",
     "type": "دليل شراء",
     "category": "guias-praticos-utilidade",
@@ -391208,7 +391208,7 @@ const reviewsChunk3: unknown[] = [
       "initials": "CM",
       "url": "/sobre"
     },
-    "description": "Nove brinquedos de madeira da Cola e Decora com idade recomendada para criança de 1 a 3 anos, com preço de tabela, faixa de preço e o código EMCASACOMCECILIA para 10% OFF.",
+    "description": "Oito brinquedos de madeira da Cola e Decora com idade recomendada para criança de 1 a 3 anos, com preço de tabela, faixa de preço e o código EMCASACOMCECILIA para 10% OFF.",
     "metaDescription": "Com o código EMCASACOMCECILIA e 10% OFF na Cola e Decora, brinquedos de madeira por idade e preço para criança de 1 a 3 anos.",
     "publishedAt": "1 de dezembro de 2026",
     "publishedAtISO": "2026-12-01",
@@ -391223,7 +391223,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Para uma criança de 1 a 3 anos, a idade indicativa do produto vem primeiro. O Aramado Foguete é indicado a partir de 12 meses, na faixa até R$ 250, e o Vilarejo a partir de 18 meses, até R$ 200."
+          "Para uma criança de 1 a 3 anos, a idade indicativa do produto vem primeiro. O Aramado Foguete é indicado a partir de 12 meses, na faixa até R$ 250, e o Vilarejo acima de 18 meses, até R$ 200."
         ]
       },
       {
@@ -391236,7 +391236,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Por idade",
         "paragraphs": [
-          "Três produtos indicam 12 meses, dois indicam 18 meses e quatro indicam 3 anos. Para 1 e 2 anos, ficam os cinco de 12 e de 18 meses. Nenhum dos brinquedos que analisamos é recomendado para crianças com menos de 1 ano."
+          "Três produtos indicam a partir de 12 meses, dois indicam acima de 18 meses e três indicam 3 anos. De 12 a 17 meses, ficam os três primeiros; depois dos 18 meses, entram também o Vilarejo e a Cidadela. Nenhum dos brinquedos que analisamos é recomendado para crianças com menos de 1 ano."
         ],
         "comparisonTable": {
           "caption": "Idade recomendada e preço de tabela, lidos no site da loja em 27/11.",
@@ -391267,21 +391267,15 @@ const reviewsChunk3: unknown[] = [
             ],
             [
               "Vilarejo",
-              "18 meses",
+              "Acima de 18 meses",
               "R$ 199,90",
               "Até R$ 200"
             ],
             [
               "Cidadela",
-              "18 meses",
+              "Acima de 18 meses",
               "R$ 399,90",
               "Até R$ 400"
-            ],
-            [
-              "Carretinha de Encaixe",
-              "Acima de 3 anos",
-              "R$ 249,90",
-              "Até R$ 250"
             ],
             [
               "Kit Batedeira",
@@ -391436,7 +391430,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "Qual brinquedo dar para criança de 1 ano? Entre os nove com idade recomendada, o Aramado Foguete (12 meses ou mais), a Mesa Musical e a Floresta Aramada são indicados a partir de 12 meses. Confira a idade antes de escolher.",
+          "Qual brinquedo dar para criança de 1 ano? Entre os oito com idade recomendada, o Aramado Foguete (12 meses ou mais), a Mesa Musical e a Floresta Aramada são indicados a partir de 12 meses. Confira a idade antes de escolher.",
           "E se o brinquedo não tiver idade recomendada? A decisão fica com os pais e responsáveis. Na dúvida, fale com a loja e converse com o pediatra da criança.",
           "Dá para trocar brinquedo de presente? Dá, em até 7 dias corridos do recebimento, com o produto sem uso, na embalagem original e com etiquetas e nota fiscal.",
           "O cupom vale com promoção? Vale. No nosso teste, os 10% entraram sobre o preço de promoção de um quadro e de uma prateleira.",
@@ -391446,7 +391440,7 @@ const reviewsChunk3: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "Você quer um dos nove brinquedos com idade recomendada, de 12 meses a 3 anos.",
+        "Você quer um dos oito brinquedos com idade recomendada, de 12 meses a 3 anos.",
         "Você quer uma peça de madeira e já sabe em que faixa de preço cabe."
       ],
       "skipIf": [

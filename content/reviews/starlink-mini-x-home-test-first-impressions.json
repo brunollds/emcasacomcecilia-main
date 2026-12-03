@@ -3,7 +3,7 @@
   "slug": "starlink-mini-x-home-test-first-impressions",
   "translationKey": "starlink-mini-x-primeiras-impressoes",
   "locale": "en",
-  "title": "I tested Starlink Mini X with Router Mini at home: unboxing, balcony setup and first impressions",
+  "title": "I tested Starlink Mini X at home: set up in under 20 minutes",
   "seoTitle": "Starlink Mini X home test: setup, speed and Router Mini",
   "type": "First Impressions",
   "category": "produtos-experiencias",
@@ -22,7 +22,7 @@
       "initials": "BL"
     }
   ],
-  "description": "I bought and tested Starlink Mini X with Router Mini on Brazil's Residential Max plan: delivery, balcony test setup, 200 Mbps first test and indoor Wi-Fi.",
+  "description": "I bought and tested Starlink Mini X with Router Mini on the Residential Max plan: delivery, balcony test setup, 200 Mbps first test and indoor Wi-Fi.",
   "metaDescription": "I tested Starlink Mini X with Router Mini at home: 15-20 min setup, 200 Mbps on 1st test on the balcony and Wi-Fi reach through thick walls.",
   "publishedAt": "November 26, 2026",
   "publishedAtISO": "2026-11-26",
@@ -42,7 +42,7 @@
     {
       "image": "/images/reviews/starlink/starlink-mini-x-caixa-fechada.webp",
       "alt": "Closed cardboard shipping box of the Starlink Mini X kit resting on a table",
-      "caption": "Outer shipping box of the Starlink Mini X kit delivered to my home in Brazil.",
+      "caption": "Outer shipping box of the Starlink Mini X kit delivered to my home.",
       "objectFit": "cover",
       "aspectRatio": 1.6842
     },
@@ -55,7 +55,7 @@
     },
     {
       "image": "/images/reviews/starlink/starlink-mini-x-traseira-portas-anatel.webp",
-      "alt": "Rear of the Starlink Mini X dish with kickstand lifted, showing the DC power input, sealed RJ45 port and Brazil Anatel label",
+      "alt": "Rear of the Starlink Mini X dish with kickstand lifted, showing the DC power input, sealed RJ45 port and Anatel label",
       "caption": "Under the Mini X hinged kickstand sit the power connector and the RJ45 port protected by a weather seal plug.",
       "objectFit": "contain",
       "aspectRatio": 0.5631
@@ -69,7 +69,7 @@
     },
     {
       "image": "/images/reviews/starlink/starlink-mini-roteador-portas-base.webp",
-      "alt": "Metal stand and underside of the Starlink Router Mini showing the two numbered Ethernet ports 1 and 2 and Brazil Anatel certification",
+      "alt": "Metal stand and underside of the Starlink Router Mini showing the two numbered Ethernet ports 1 and 2 and Anatel certification",
       "caption": "The Router Mini includes its own metal base and features two wired Ethernet ports (1 and 2) underneath.",
       "objectFit": "cover",
       "aspectRatio": 1.7758
@@ -94,10 +94,10 @@
       "paragraphs": [
         "When neighborhood fiber fluctuates or drops in the middle of work, having an independent backup connection pays off even at an urban address with wired service.",
         "On November 19, 2026, I bought the Starlink Mini X kit on the Residential Max plan. The kit came with the dish, the power accessories and a Router Mini with its own base. The order arrived seven days later, on November 26, 2026, well packed, with each piece separated in molded pulp dividers.",
-        "Right after completing the purchase on the official website, I was able to schedule the free professional installation included with the Brazilian plan (this varies by country) directly through an external booking partner linked by Starlink, with the visit set for December 10, 2026. If you plan to subscribe for the first time, starting your order on starlink.com through the official link on our [Starlink referral page](/en/coupons/starlink) locks in US$ 100 in the US or £40 in the UK as a bill credit after two paid billing cycles (and the referrer gets the same reward), alongside the 30-day window to test and return the undamaged kit if the signal does not meet your needs."
+        "Right after completing the purchase on the official website, I was able to schedule the free professional installation included with the plan (this varies by country) directly through an external booking partner linked by Starlink, with the visit set for December 10, 2026. If you plan to subscribe for the first time, starting your order on starlink.com through the official link on our [Starlink referral page](/en/coupons/starlink) locks in US$ 100 in the US or £40 in the UK as a bill credit after two paid billing cycles (and the referrer gets the same reward), alongside the 30-day window to test and return the undamaged kit if the signal does not meet your needs."
       ],
       "comparisonTable": {
-        "caption": "Items received in my Residential Max order in Brazil and specs printed on the labels.",
+        "caption": "Items received in my Residential Max order and specs printed on the labels.",
         "headers": [
           "Order hardware",
           "Model and certification",
@@ -106,12 +106,12 @@
         "rows": [
           [
             "Starlink Mini X kit (with built-in router)",
-            "UTA-231, IP67 Type 4 rating, Brazil Anatel 01537-25-13890",
-            "Rear hinged kickstand, grey DC power cable, 60 W power supply (UTP-231P, Brazil plug) and pipe adapter"
+            "UTA-231, IP67 Type 4 rating, Anatel 01537-25-13890",
+            "Rear hinged kickstand, grey DC power cable, 60 W power supply (UTP-231P) and pipe adapter"
           ],
           [
             "Starlink Router Mini (included in the Mini X kit)",
-            "Brazil Anatel 03912-25-13890",
+            "Anatel 03912-25-13890",
             "Metal stand base, compact power adapter (UTP-251L) and 2 numbered RJ45 Ethernet ports (1 and 2) on the base"
           ]
         ]
@@ -157,8 +157,8 @@
       },
       "image": {
         "src": "/images/reviews/starlink/starlink-mini-x-app-painel-residencial-max.webp",
-        "alt": "Starlink app dashboard in Portuguese from the Brazilian unit showing the Mini dish on the Residential Max plan downloading a software update at 86%",
-        "caption": "Portuguese Starlink app dashboard on my Brazilian unit confirming the Mini on the Residential Max plan during the initial update.",
+        "alt": "Starlink app dashboard in Portuguese from my unit showing the Mini dish on the Residential Max plan downloading a software update at 86%",
+        "caption": "Portuguese Starlink app dashboard on my unit confirming the Mini on the Residential Max plan during the initial update.",
         "objectFit": "portrait",
         "aspectRatio": 0.4943
       },
@@ -189,7 +189,7 @@
             "label": "First test upload",
             "value": "19",
             "unit": " Mbps",
-            "note": "Brazil Residential Max plan"
+            "note": "Residential Max plan"
           },
           {
             "label": "Latency (ping)",
@@ -243,7 +243,7 @@
       "image": {
         "src": "/images/reviews/starlink/starlink-mini-x-app-configuracoes.webp",
         "alt": "Settings menu in the Portuguese Starlink app showing Router and Starlink tabs, sleep schedule and obstruction map reset",
-        "caption": "Dish settings menu inside the Portuguese Starlink app on my Brazilian unit.",
+        "caption": "Dish settings menu inside the Portuguese Starlink app on my unit.",
         "objectFit": "portrait",
         "aspectRatio": 0.4943
       },

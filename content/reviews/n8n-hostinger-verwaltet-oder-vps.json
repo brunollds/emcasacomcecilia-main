@@ -4,7 +4,7 @@
   "locale": "de",
   "translationKey": "hostinger-n8n-gerenciado-ou-vps",
   "hideFromPortugueseListings": true,
-  "title": "n8n bei Hostinger: verwaltet oder VPS? Was passt, und was kostet jede Variante?",
+  "title": "n8n bei Hostinger: verwaltet oder VPS?",
   "seoTitle": "n8n bei Hostinger: verwaltet oder VPS? Preis und Wahl",
   "type": "Hosting-Ratgeber",
   "category": "guias-praticos-utilidade",
@@ -38,7 +38,7 @@
     {
       "heading": "Kurze Antwort",
       "paragraphs": [
-        "Wählen Sie das verwaltete n8n, wenn die Automatisierung in wenigen Minuten laufen soll und Sie nur n8n betreiben. Wählen Sie den VPS, wenn Sie das Backup im Panel, den fertigen Queue-Modus oder weitere Programme auf demselben Server wollen. In unserem Test im brasilianischen Warenkorb gab SONAR20 20 % auf den VPS und wurde beim verwalteten Tarif abgelehnt: Mit diesem Satz würde der KVM 2 über 24 Monate nur etwa 5,81 € mehr kosten als der APP 2 (Schätzung), die Details zeigt die Preistabelle."
+        "Wählen Sie das verwaltete n8n, wenn die Automatisierung in wenigen Minuten laufen soll und Sie nur n8n betreiben. Wählen Sie den VPS, wenn Sie das Backup im Panel, den fertigen Queue-Modus oder weitere Programme auf demselben Server wollen. In unserem Test gab SONAR20 20 % auf den VPS und wurde beim verwalteten Tarif abgelehnt: Mit diesem Satz würde der KVM 2 über 24 Monate nur etwa 5,81 € mehr kosten als der APP 2 (Schätzung), die Details zeigt die Preistabelle."
       ]
     },
     {
@@ -163,7 +163,7 @@
         ]
       },
       "postParagraphs": [
-        "Die 20 % von SONAR20 haben wir in unserem Test im brasilianischen Warenkorb beobachtet; die Summe in Euro, etwa 149,57 € für 24 Monate, ist eine Schätzung. Bei gleichen 2 vCPU würde der KVM 2 dann in den ersten 24 Monaten nur etwa 5,81 € mehr kosten als der APP 2 und bringt 2 GB RAM und 20 GB Speicher mehr. Bei der Verlängerung bleibt der APP 2 ebenfalls günstiger: 12,99 €/Monat gegenüber 14,99 €/Monat für den KVM 2, ohne den Code.",
+        "Die 20 % von SONAR20 haben wir in unserem Test beobachtet; die Summe in Euro, etwa 149,57 € für 24 Monate, ist eine Schätzung. Bei gleichen 2 vCPU würde der KVM 2 dann in den ersten 24 Monaten nur etwa 5,81 € mehr kosten als der APP 2 und bringt 2 GB RAM und 20 GB Speicher mehr. Bei der Verlängerung bleibt der APP 2 ebenfalls günstiger: 12,99 €/Monat gegenüber 14,99 €/Monat für den KVM 2, ohne den Code.",
         "Bei den größeren Tarifen verlängert die verwaltete Variante ebenfalls günstiger als der VPS. Im Black Friday wirbt die Seite des verwalteten n8n mit 1.000 geschenkten Hostinger-Guthaben."
       ]
     },
@@ -214,14 +214,14 @@
     {
       "heading": "Gutschein SONAR20 und Verlängerung",
       "paragraphs": [
-        "Geben Sie **SONAR20** im Feld „Have a coupon code?“ des Warenkorbs ein und prüfen Sie vor der Zahlung die Zeile „Coupon applied“. In unserem Test vom 29.11.2026 im brasilianischen Warenkorb nahm er 20 % vom KVM 2 mit 24 Monaten ab (in Euro etwa 37,39 €, eine Schätzung) und wurde beim APP 1 für die Laufzeiten 1, 12 und 24 Monate sowie beim APP 2 mit 24 Monaten abgelehnt, bei laufendem Black Friday. Die Verlängerung wird zum Listenpreis berechnet, ohne den Code. Lesen Sie [wie Sie SONAR20 verwenden](/de/reviews/hostinger-gutschein-empfehlungscode) und die [Hostinger-Seite](/de/coupons/hostinger)."
+        "Geben Sie **SONAR20** im Feld „Have a coupon code?“ des Warenkorbs ein und prüfen Sie vor der Zahlung die Zeile „Coupon applied“. In unserem Test vom 29.11.2026 nahm er 20 % vom KVM 2 mit 24 Monaten ab (in Euro etwa 37,39 €, eine Schätzung) und wurde beim APP 1 für die Laufzeiten 1, 12 und 24 Monate sowie beim APP 2 mit 24 Monaten abgelehnt, bei laufendem Black Friday. Die Verlängerung wird zum Listenpreis berechnet, ohne den Code. Lesen Sie [wie Sie SONAR20 verwenden](/de/reviews/hostinger-gutschein-empfehlungscode) und die [Hostinger-Seite](/de/coupons/hostinger)."
       ]
     },
     {
       "heading": "Häufige Fragen",
       "bullets": [
         "Wie lautet der Hostinger-Gutschein? Es ist SONAR20: 20 % im ersten Zeitraum eines Neukaufs, im Warenkorb des VPS eingegeben. Die Verlängerung wird zum Listenpreis berechnet.",
-        "Gilt SONAR20 für das verwaltete n8n? In unserem Test im brasilianischen Warenkorb nicht: Er lehnte den Code bei den Tarifen APP 1 und APP 2 ab. Beim VPS KVM 2 gab er 20 % im ersten Zeitraum; die Summe in Ihrer Währung ist eine Schätzung.",
+        "Gilt SONAR20 für das verwaltete n8n? In unserem Test nicht: Er lehnte den Code bei den Tarifen APP 1 und APP 2 ab. Beim VPS KVM 2 gab er 20 % im ersten Zeitraum; die Summe in Ihrer Währung ist eine Schätzung.",
         "Kann man vom verwalteten n8n zum VPS wechseln? Nicht direkt: Der verwaltete Tarif wird nicht zum VPS. Der Weg ist, den VPS zu buchen, Workflows und Zugangsdaten zu exportieren und auf dem neuen Server mit demselben Verschlüsselungsschlüssel zu importieren.",
         "Wie viel Speicher braucht n8n? Die Dokumentation legt für die Produktion kein Minimum fest. Die Installation mit Docker Compose verlangt 4 GB RAM und 2 vCPU, was der APP 2 und der KVM 2 erfüllen.",
         "Hat das verwaltete n8n ein Backup? Nach unserer Lesart sagte die Vergleichstabelle von Hostinger, dass Backups der verwalteten Variante noch nicht verfügbar waren. Sichern Sie den Export der Workflows und Zugangsdaten sowie den Verschlüsselungsschlüssel.",

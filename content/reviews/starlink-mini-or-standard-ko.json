@@ -100,7 +100,7 @@
     {
       "heading": "공식 사양 비교: Mini vs 스탠다드 4 X(Router 3 포함)",
       "paragraphs": [
-        "스탠다드 4 X는 Mini보다 ₩115,000 더 비싼 만큼 안테나 면적이 두 배 이상 넓고, 실내용 독립 공유기(Router 3)가 기본 포함됩니다. 아래 수치는 임의 추정치가 아니라 [스타링크 공식 사양 페이지](https://www.starlink.com/specifications)에 등재된 값입니다. 참고로 브라질 주거용 주문 화면에서 'Mini X'로 표시된 당사 수령 실물 안테나 라벨에는 모델명 'UTA-231'(브라질 Anatel 인증 01537-25-13890)이 기재되어 있었으며, 이는 [스타링크 공개 UTA-231 규제 적합성 문서](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)의 모델 코드와 동일합니다. 스타링크 고객센터는 [Mini X 키트](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941)를 Starlink Mini와 Router Mini로 구성된 제품으로 설명하며, [Mini X 사양표](https://starlink.com/public-files/specification_sheet_mini_x_ko-KR.pdf)는 안테나를 Mini로 기재하고 같은 1.10 kg, 25~40 W를 제시합니다. 당사가 확인한 브라질 주문 화면에서는 Router Mini가 선택 품목으로 표시되었으니, 본인 주문 화면에서 구성품을 확인하세요."
+        "스탠다드 4 X는 Mini보다 ₩115,000 더 비싼 만큼 안테나 면적이 두 배 이상 넓고, 실내용 독립 공유기(Router 3)가 기본 포함됩니다. 아래 수치는 임의 추정치가 아니라 [스타링크 공식 사양 페이지](https://www.starlink.com/specifications)에 등재된 값입니다. 참고로 주거용 주문 화면에서 'Mini X'로 표시된 당사 수령 실물 안테나 라벨에는 모델명 'UTA-231'(Anatel 인증 01537-25-13890)이 기재되어 있었으며, 이는 [스타링크 공개 UTA-231 규제 적합성 문서](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)의 모델 코드와 동일합니다. 스타링크 고객센터는 [Mini X 키트](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941)를 Starlink Mini와 Router Mini로 구성된 제품으로 설명하며, [Mini X 사양표](https://starlink.com/public-files/specification_sheet_mini_x_ko-KR.pdf)는 안테나를 Mini로 기재하고 같은 1.10 kg, 25~40 W를 제시합니다. 당사가 확인한 주문 화면에서는 Router Mini가 선택 품목으로 표시되었으니, 본인 주문 화면에서 구성품을 확인하세요."
       ],
       "comparisonTable": {
         "caption": "스타링크 공식 사양표 기준 Mini와 Standard 4 X(Gen 3 + Router 3) 비교.",
@@ -295,7 +295,7 @@
         "추천 크레딧은 두 키트 중 무엇을 사도 받을 수 있나요? 네. starlink.com의 추천 링크로 처음 주문하고 두 번의 청구 주기를 유지·납부하면 Mini와 스탠다드 4 X 모두 대상에 포함됩니다. 한국 보상 금액은 65,000원(주문 화면에서 확인)입니다.",
         "정전 대비 UPS나 휴대용 파워뱅크에 연결하기에는 어느 쪽이 좋나요? 평균 소비전력이 25~40 W인 Mini가 훨씬 유리합니다. 스탠다드 4 X(75~100 W)보다 소비전력이 훨씬 적어 같은 배터리에서도 더 오래 버티는 편이며 100 W USB PD 전원도 공식 지원합니다.",
         "Mini에도 일반 LAN선(RJ45)을 꽂거나 바이패스 모드를 쓸 수 있나요? Mini에는 잠금식 Ethernet LAN 포트 1개가 있으며 전용 Ethernet 케이블은 별매입니다(일반 RJ45 케이블을 쓰면 IP67 Type 4 방수 성능이 유지되지 않습니다). 유선으로 개인 라우터를 연결하는 바이패스 모드를 지원하며(Mini에서 바이패스 해제 시 공장 초기화 필요), 공식 스타링크 메시(Router Mini, Router 3, 2세대 라우터 최대 3노드)만 호환되고 타사 메시는 지원하지 않습니다.",
-        "Starlink Mini와 Starlink Mini X의 차이는 무엇인가요? 스타링크 고객센터에 따르면 Mini X는 키트 이름으로, Starlink Mini와 Router Mini로 구성됩니다. 안테나는 같은 Mini이며 Mini X 사양표도 같은 안테나 데이터를 제시합니다. 스타링크 공식 사양 페이지에는 소형 안테나가 'Starlink Mini'로 표기되지만, 브라질·포르투갈·말레이시아 등의 주문 화면에서는 'Mini X'(미국 100Mbps 임대 화면에서는 'Starlink V5')라는 이름으로 표시됩니다. 당사가 브라질에서 'Mini X' 표시로 주문해 수령한 실물 기기 라벨의 모델명은 'UTA-231'(Anatel 01537-25-13890)로, 스타링크 공개 규제 문서의 UTA-231 코드와 같았습니다. 당사가 확인한 브라질 주문 화면에서는 Router Mini가 선택 품목으로 표시되었으니, 본인 주문 화면에서 박스 구성품을 확인하세요."
+        "Starlink Mini와 Starlink Mini X의 차이는 무엇인가요? 스타링크 고객센터에 따르면 Mini X는 키트 이름으로, Starlink Mini와 Router Mini로 구성됩니다. 안테나는 같은 Mini이며 Mini X 사양표도 같은 안테나 데이터를 제시합니다. 스타링크 공식 사양 페이지에는 소형 안테나가 'Starlink Mini'로 표기되지만, 포르투갈·말레이시아 등의 주문 화면에서는 'Mini X'(미국 100Mbps 임대 화면에서는 'Starlink V5')라는 이름으로 표시됩니다. 당사가 'Mini X' 표시로 주문해 수령한 실물 기기 라벨의 모델명은 'UTA-231'(Anatel 01537-25-13890)로, 스타링크 공개 규제 문서의 UTA-231 코드와 같았습니다. 당사가 확인한 주문 화면에서는 Router Mini가 선택 품목으로 표시되었으니, 본인 주문 화면에서 박스 구성품을 확인하세요."
       ]
     }
   ],

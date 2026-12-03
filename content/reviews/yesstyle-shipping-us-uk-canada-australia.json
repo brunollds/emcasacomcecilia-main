@@ -3,7 +3,7 @@
   "slug": "yesstyle-shipping-us-uk-canada-australia",
   "locale": "en",
   "translationKey": "yesstyle-shipping-by-country",
-  "title": "Does YesStyle ship to the US, UK, Canada and Australia? Delivery times, shipping costs and customs",
+  "title": "Does YesStyle ship to the US, UK, Canada and Australia? How long shipping takes",
   "seoTitle": "YesStyle Shipping to US, UK, Canada, Australia: Time & Cost",
   "type": "Shipping Guide",
   "category": "guias-praticos-utilidade",
@@ -227,7 +227,7 @@
       ],
       "links": [
         {
-          "label": "Is YesStyle legit and safe? Where it is from, whether products are authentic and how returns work",
+          "label": "Is YesStyle legit? Are the products authentic?",
           "href": "/en/reviews/is-yesstyle-legit-and-safe-review"
         }
       ]

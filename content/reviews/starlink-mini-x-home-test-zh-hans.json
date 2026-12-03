@@ -3,7 +3,7 @@
   "slug": "starlink-mini-x-home-test-zh-hans",
   "translationKey": "starlink-mini-x-primeiras-impressoes",
   "locale": "zh-hans",
-  "title": "我在家实测 Starlink Mini X 搭配 Mini 路由器：开箱、阳台暂放与初体验",
+  "title": "我在家实测 Starlink Mini X：不到 20 分钟就装好了",
   "seoTitle": "Starlink Mini X 居家实测：阳台初测与 Mini 路由器",
   "type": "首次使用体验",
   "category": "produtos-experiencias",
@@ -22,8 +22,8 @@
       "initials": "BL"
     }
   ],
-  "description": "我在巴西家中自费购买并实测 Starlink Mini X 与 Mini 路由器：配送开箱、阳台临时放置激活、首次测速 200 Mbps 及厚墙环境 Wi-Fi 覆盖体验。",
-  "metaDescription": "我在巴西实测 Starlink Mini X 与 Mini 路由器：15 至 20 分钟激活、首测 200 Mbps 与 2 GB 稳定上传、厚墙室内信号体验。",
+  "description": "我在家自费购买并实测 Starlink Mini X 与 Mini 路由器：配送开箱、阳台临时放置激活、首次测速 200 Mbps 及厚墙环境 Wi-Fi 覆盖体验。",
+  "metaDescription": "我在家实测 Starlink Mini X 与 Mini 路由器：15 至 20 分钟激活、首测 200 Mbps 与 2 GB 稳定上传、厚墙室内信号体验。",
   "publishedAt": "2026年11月26日",
   "publishedAtISO": "2026-11-26",
   "updatedAt": "2026-12-03",
@@ -42,7 +42,7 @@
     {
       "image": "/images/reviews/starlink/starlink-mini-x-caixa-fechada.webp",
       "alt": "放在桌上的 Starlink Mini X 套件未拆封瓦楞纸箱",
-      "caption": "寄送到巴西家中的 Starlink Mini X 套件外箱包装。",
+      "caption": "寄送到家中的 Starlink Mini X 套件外箱包装。",
       "objectFit": "cover",
       "aspectRatio": 1.6842
     },
@@ -55,7 +55,7 @@
     },
     {
       "image": "/images/reviews/starlink/starlink-mini-x-traseira-portas-anatel.webp",
-      "alt": "展开后方折叠支架后的 Starlink Mini X 天线背面，显示 DC 电源口、带防水塞的 RJ45 网口以及巴西电信认证标签",
+      "alt": "展开后方折叠支架后的 Starlink Mini X 天线背面，显示 DC 电源口、带防水塞的 RJ45 网口以及电信认证标签",
       "caption": "Mini X 背面折叠支架下方有电源接口和带防水塞保护的 RJ45 有线网口。",
       "objectFit": "contain",
       "aspectRatio": 0.5631
@@ -69,7 +69,7 @@
     },
     {
       "image": "/images/reviews/starlink/starlink-mini-roteador-portas-base.webp",
-      "alt": "Starlink Mini 路由器金属底座与底部特写，显示编号 1 和 2 的两个有线网口及巴西电信认证信息",
+      "alt": "Starlink Mini 路由器金属底座与底部特写，显示编号 1 和 2 的两个有线网口及电信认证信息",
       "caption": "Mini 路由器配备专用金属底座，底部带有两个编号为 1 和 2 的有线以太网口。",
       "objectFit": "cover",
       "aspectRatio": 1.7758
@@ -94,10 +94,10 @@
       "paragraphs": [
         "当小区光纤在工作时间波动或突然断线时，哪怕住在有线宽带覆盖的城市住宅，多准备一条独立链路也很划算。",
         "2026 年 11 月 19 日，我订购了 Starlink Mini X 套件，选的是家用高阶套餐（Residencial Max）。套件里有天线、电源配件和一台自带底座的 Mini 路由器。订单在七天后的 2026 年 11 月 26 日送达，包装很好，每件物品都分开放在模压纸浆格挡里。",
-        "在官网提交订单后，我立即通过 Starlink 指引的外部合作页面预约了巴西套餐包含的免费专业安装服务（各国情况不同），上门日期定在 2026 年 12 月 10 日。如果你是初次开通用户，从 [Starlink 推荐说明页面](/zh-hans/coupons/starlink) 的官方链接进入 starlink.com 下单并按时缴清两个完整计费周期，即可在账单上收到所在国家对应的抵扣金额（例如马来西亚为 RM 180，付款前请务必在订单页确认实际显示数额），推荐人也会获得同等奖励；此外享有 30 天试用窗口，若信号不理想可在无损坏情况下退回套件。"
+        "在官网提交订单后，我立即通过 Starlink 指引的外部合作页面预约了套餐包含的免费专业安装服务（各国情况不同），上门日期定在 2026 年 12 月 10 日。如果你是初次开通用户，从 [Starlink 推荐说明页面](/zh-hans/coupons/starlink) 的官方链接进入 starlink.com 下单并按时缴清两个完整计费周期，即可在账单上收到所在国家对应的抵扣金额（例如马来西亚为 RM 180，付款前请务必在订单页确认实际显示数额），推荐人也会获得同等奖励；此外享有 30 天试用窗口，若信号不理想可在无损坏情况下退回套件。"
       ],
       "comparisonTable": {
-        "caption": "本次巴西家用 Max 套餐订单实际收到的设备清单与机身标签信息。",
+        "caption": "本次家用 Max 套餐订单实际收到的设备清单与机身标签信息。",
         "headers": [
           "订单中的设备",
           "型号与认证标识",
@@ -107,7 +107,7 @@
           [
             "Starlink Mini X 套件（内置路由器）",
             "UTA-231、防护等级 IP67 Type 4、Anatel 01537-25-13890",
-            "背面折叠支架、灰色 DC 电源线、60 W 电源适配器（UTP-231P，巴西插头）和抱杆转接座"
+            "背面折叠支架、灰色 DC 电源线、60 W 电源适配器（UTP-231P）和抱杆转接座"
           ],
           [
             "Starlink Mini 路由器（Mini X 套件已含）",
@@ -157,8 +157,8 @@
       },
       "image": {
         "src": "/images/reviews/starlink/starlink-mini-x-app-painel-residencial-max.webp",
-        "alt": "在巴西使用的葡萄牙语版 Starlink App 主界面，显示家用 Max 套餐中的 Mini 天线正在下载更新至 86%",
-        "caption": "初始更新过程中，葡萄牙语版 App 面板确认 Mini 已激活为巴西家用 Max 套餐。",
+        "alt": "葡萄牙语版 Starlink App 主界面，显示家用 Max 套餐中的 Mini 天线正在下载更新至 86%",
+        "caption": "初始更新过程中，葡萄牙语版 App 面板确认 Mini 已激活为家用 Max 套餐。",
         "objectFit": "portrait",
         "aspectRatio": 0.4943
       },
@@ -189,7 +189,7 @@
             "label": "首次测速上传",
             "value": "19",
             "unit": " Mbps",
-            "note": "巴西家用 Max 套餐"
+            "note": "家用 Max 套餐"
           },
           {
             "label": "网络延迟（ping）",
@@ -242,7 +242,7 @@
       ],
       "image": {
         "src": "/images/reviews/starlink/starlink-mini-x-app-configuracoes.webp",
-        "alt": "在巴西使用的葡萄牙语版 Starlink App 设置菜单，包含路由器与 Starlink 标签页、休眠时段设置与重置遮挡图选项",
+        "alt": "葡萄牙语版 Starlink App 设置菜单，包含路由器与 Starlink 标签页、休眠时段设置与重置遮挡图选项",
         "caption": "葡萄牙语版 Starlink App 中的天线设置菜单。",
         "objectFit": "portrait",
         "aspectRatio": 0.4943
