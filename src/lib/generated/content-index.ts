@@ -31299,7 +31299,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Aranceles e importación: qué se puede cobrar",
         "paragraphs": [
-          "Las compras internacionales pueden pasar por un control aduanero y pueden generar impuestos, tasas de importación, cobros administrativos u otros gastos relacionados con la liberación del pedido. Por eso, además de calcular el producto y el envío, conviene tener en cuenta la posibilidad de un costo extra antes de comprar. El envío, el plazo y las reglas cambian según el país de entrega. Para España y América Latina, consulta [¿YesStyle envía a España y Latinoamérica? Cuánto tarda en llegar](/es/reviews/yesstyle-envios-espana-mexico-chile-peru-argentina-colombia).",
+          "Las compras internacionales pueden pasar por un control aduanero y pueden generar impuestos, tasas de importación, cobros administrativos u otros gastos relacionados con la liberación del pedido. Por eso, además de calcular el producto y el envío, conviene tener en cuenta la posibilidad de un costo extra antes de comprar. El envío, el plazo y las reglas cambian según el país de entrega. Para España y América Latina, consulta [Envíos de YesStyle a España y 5 países de Latinoamérica: ¿cuánto tardan?](/es/reviews/yesstyle-envios-espana-mexico-chile-peru-argentina-colombia).",
           "Según la [política de reembolso de tasas aduaneras de YesStyle](https://www.yesstyle.com/en/refund-of-customs-taxes-and-fees/help/section.html/hsi.2212), los pedidos de menos de US$ 1.000 (importe antes del descuento del cupón y sin el envío) pueden recuperar esos costos. Pagas primero, guardas el comprobante y se lo pides a atención al cliente en un plazo de 30 días, contados desde la fecha del comprobante de pago. El reembolso aprobado se emite como crédito de YesStyle (YesStyle Credit).",
           "La política no cubre las tarifas del correo o del transportista, como el almacenamiento y los paquetes no recogidos o devueltos. El impuesto sobre las ventas también queda excluido; en los envíos a España (Unión Europea) el IVA no se reembolsa, y en el resto de países depende del destino. La lista de destinos con exclusiones está en la página de YesStyle."
         ],
@@ -32415,7 +32415,7 @@ const reviewsChunk0: unknown[] = [
         "ショップのクーポンの代わりになるコードを探している人。CECILIA010はクーポン1枚と併用するリワードコードで、クーポンの代わりにはなりません。"
       ]
     },
-    "seoTitle": "YesStyle リワードコード CECILIA010の使い方（最大5%）"
+    "seoTitle": "YesStyle リワードコードCECILIA010の使い方（最大+5%）"
   },
   {
     "id": 42,
@@ -87567,7 +87567,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "yesstyle-envios-espana-mexico-chile-peru-argentina-colombia",
     "locale": "es",
     "translationKey": "yesstyle-shipping-by-country",
-    "title": "¿YesStyle envía a España y Latinoamérica? Cuánto tarda en llegar",
+    "title": "Envíos de YesStyle a España y 5 países de Latinoamérica: ¿cuánto tardan?",
     "seoTitle": "Envíos de YesStyle a España, México, Chile y Perú: plazos",
     "type": "Guía de Envíos",
     "category": "guias-praticos-utilidade",
@@ -117100,7 +117100,7 @@ const reviewsChunk0: unknown[] = [
     "locale": "ja",
     "translationKey": "hostinger-cupom-como-funciona",
     "title": "Hostingerクーポン SONAR20：20%割引、入力する場所と対象範囲",
-    "seoTitle": "Hostinger クーポン SONAR20 の使い方（20%オフ）",
+    "seoTitle": "Hostinger クーポン SONAR20：初回期間20%オフの使い方",
     "type": "クーポンガイド",
     "category": "cupons-como-usar",
     "reviewKind": "guia",
@@ -131151,7 +131151,7 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "OpenClaw on Hostinger: with SONAR20, the VPS costs less over the first 24 months; managed renews for less and leaves the server to Hostinger. Who each one suits.",
+    "description": "OpenClaw on Hostinger: managed costs less over the first 24 months and at renewal, even with SONAR20 on the VPS, and leaves the server to Hostinger. Who each one suits.",
     "metaDescription": "OpenClaw on Hostinger with SONAR20 and 20% off the VPS: managed or VPS, the price, renewal, AI credits and who looks after the server.",
     "publishedAt": "October 21, 2026",
     "publishedAtISO": "2026-10-21",
@@ -131167,7 +131167,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Quick answer",
         "paragraphs": [
-          "Choose managed if you want to avoid looking after a server, and the VPS if you want to install other programs on the same server and handle the configuration yourself. In our test in the Brazilian cart, SONAR20 gave 20% on the [Hostinger](/en/coupons/hostinger) VPS and was rejected on managed: with it, the KVM 1 costs less over the first 24 months. On renewal, managed costs less."
+          "Choose managed if you want to avoid looking after a server, and the VPS if you want to install other programs on the same server and handle the configuration yourself. In our test, SONAR20 gave 20% on the [Hostinger](/en/coupons/hostinger) VPS and was rejected on managed, yet managed still costs less over the first 24 months and on renewal."
         ]
       },
       {
@@ -131288,14 +131288,14 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "**Choose the VPS if:** you want full root access and to run other programs on the same server, such as a website or n8n; you know your way around a server, or want to learn, and accept updating and securing the system; or you need more memory and disk: KVM plans range from 4 GB to 32 GB of RAM.",
-          "**If in doubt, start with managed.** It doesn't require server knowledge and renews for less; the VPS is only cheaper over the first 24 months, with SONAR20."
+          "**If in doubt, start with managed.** It doesn't require server knowledge and costs less, over the first 24 months and at renewal, even with SONAR20 on the VPS."
         ],
-        "emphasis": "By the table, for anyone who wants OpenClaw online without looking after a server, the choice is managed: the KVM 1 with SONAR20 costs less over the first 24 months, but managed renews for less, and Hostinger handles updates and security, while on the VPS both fall to you."
+        "emphasis": "By the table, for anyone who wants OpenClaw online without looking after a server, the choice is managed: it costs less over the first 24 months and at renewal, even with SONAR20 on the KVM 1, and Hostinger handles updates and security, while on the VPS both fall to you."
       },
       {
         "heading": "SONAR20 coupon",
         "paragraphs": [
-          "Enter **SONAR20** in the cart for 20% off the first period of an eligible new purchase, including with an existing account. On 12, 24 and 48-month terms the 20% applies; on 1-month plans acceptance depends on the plan, so check the \"Coupon applied\" line in the cart before paying. Domain registration and renewal are excluded; renewal is charged at the list price. On managed, the code was rejected in our test in the Brazilian cart for APP 1 on a 24-month term. See the [SONAR20 guide](/en/reviews/hostinger-coupon-code-referral) and [Hostinger coupon page](/en/coupons/hostinger) for conditions."
+          "Enter **SONAR20** in the cart for 20% off the first period of an eligible new purchase, including with an existing account. On 12, 24 and 48-month terms the 20% applies; on 1-month plans acceptance depends on the plan, so check the \"Coupon applied\" line in the cart before paying. Domain registration and renewal are excluded; renewal is charged at the list price. On managed, the code was rejected in our test for APP 1 on a 24-month term. See the [SONAR20 guide](/en/reviews/hostinger-coupon-code-referral) and [Hostinger coupon page](/en/coupons/hostinger) for conditions."
         ],
         "postParagraphs": [
           "Hostinger is running a Black Friday campaign, and prices change. See [Hostinger's Black Friday](/en/reviews/hostinger-black-friday) and check the amount in the cart before you pay."
@@ -131305,9 +131305,9 @@ const reviewsChunk0: unknown[] = [
         "heading": "Frequently asked questions",
         "bullets": [
           "What is the Hostinger coupon code? The Hostinger coupon code is SONAR20, with 20% off the first period of an eligible new purchase: enter the code in the \"Have a coupon code?\" field in the cart and check the \"Coupon applied\" line before paying. Renewal is charged at the list price, with no discount.",
-          "Is Hostinger's managed OpenClaw worth it? It is for people who want the assistant without looking after a server: it renews for less than the KVM 1, though in the Brazilian cart the VPS with SONAR20 costs less over the first 24 months. Anyone who wants full root access and other programs on the server is better off with the VPS.",
+          "Is Hostinger's managed OpenClaw worth it? It is for people who want the assistant without looking after a server: it costs less than the KVM 1 over the first 24 months and at renewal, even with SONAR20 on the VPS. Anyone who wants full root access and other programs on the server is better off with the VPS.",
           "Do you need an OpenAI or Anthropic account? No. On both options you can use Hostinger's AI credits. You only need an account with a provider if you prefer your own key.",
-          "Does SONAR20 work on managed? Not in our test: in the Brazilian cart for APP 1 on a 24-month term, the code came back as invalid. On the VPS, the 20% applied.",
+          "Does SONAR20 work on managed? Not in our test: for APP 1 on a 24-month term, the code came back as invalid. On the VPS, the 20% applied.",
           "Does the managed plan work for Hermes Agent or Paperclip? Yes. OpenClaw, the other two and n8n use the same managed plans, at the same price, one app per plan. The Paperclip page does not list AI credits, so bring your own key.",
           "Can existing Hostinger customers use SONAR20? Yes, on an eligible new purchase with the same account; renewal of the current service is excluded. It gives 20% off the first term, and domain registration is also excluded. Check the cart total."
         ]
@@ -131379,7 +131379,7 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "OpenClaw en Hostinger: con SONAR20, el VPS sale más barato en los primeros 24 meses; el gestionado se renueva por menos y deja el servidor a Hostinger. Para quién sirve cada uno.",
+    "description": "OpenClaw en Hostinger: el gestionado sale más barato en los 24 meses y en la renovación, incluso con SONAR20 en el VPS, y deja el servidor a Hostinger. Para quién sirve cada uno.",
     "metaDescription": "OpenClaw en Hostinger con SONAR20 y 20 % de descuento en el VPS: gestionado o VPS, el precio, la renovación, los créditos de IA y quién cuida el servidor.",
     "publishedAt": "21 de octubre de 2026",
     "publishedAtISO": "2026-10-21",
@@ -131395,7 +131395,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Respuesta rápida",
         "paragraphs": [
-          "Elige el gestionado para no ocuparte de un servidor, y el VPS si quieres instalar otros programas en el mismo servidor y encargarte tú de la configuración. En nuestra prueba en el carrito brasileño, SONAR20 dio 20 % en el VPS de [Hostinger](/es/coupons/hostinger) y se rechazó en el gestionado: con él, el KVM 1 sale más barato en los primeros 24 meses. En la renovación, el gestionado cuesta menos."
+          "Elige el gestionado para no ocuparte de un servidor, y el VPS si quieres instalar otros programas en el mismo servidor y encargarte tú de la configuración. En nuestra prueba, SONAR20 dio 20 % en el VPS de [Hostinger](/es/coupons/hostinger) y se rechazó en el gestionado, pero aun así el gestionado sale más barato en los primeros 24 meses y también en la renovación."
         ]
       },
       {
@@ -131516,14 +131516,14 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "**Elige el VPS si:** quieres acceso root completo y ejecutar otros programas en el mismo servidor, como un sitio web o n8n; sabes manejar un servidor, o quieres aprender, y aceptas actualizar y proteger el sistema; o necesitas más memoria y disco: los planes KVM van de 4 GB a 32 GB de RAM.",
-          "**Si tienes dudas, empieza por el gestionado.** No exige conocimientos de servidores y se renueva por menos; el VPS solo sale más barato en los primeros 24 meses, con el SONAR20."
+          "**Si tienes dudas, empieza por el gestionado.** No exige conocimientos de servidores y sale más barato en los primeros 24 meses y en la renovación, incluso con el SONAR20 en el VPS."
         ],
-        "emphasis": "Por la tabla, para quien quiere OpenClaw en marcha sin ocuparse de un servidor, la elección es el gestionado: el KVM 1 con SONAR20 sale más barato en los primeros 24 meses, pero el gestionado se renueva por menos, y Hostinger se encarga de las actualizaciones y de la seguridad, mientras que en el VPS ambas quedan de tu parte."
+        "emphasis": "Por la tabla, para quien quiere OpenClaw en marcha sin ocuparse de un servidor, la elección es el gestionado: el gestionado sale más barato en los primeros 24 meses y en la renovación, incluso con SONAR20 en el VPS, y Hostinger se encarga de las actualizaciones y de la seguridad, mientras que en el VPS ambas quedan de tu parte."
       },
       {
         "heading": "Cupón SONAR20",
         "paragraphs": [
-          "Introduce **SONAR20** en el carrito: 20 % en el primer período de una compra nueva elegible, también con cuenta existente. En los ciclos de 12, 24 y 48 meses se aplica el 20 %; en los planes de 1 mes la aceptación depende del plan, así que revisa la línea «Coupon applied» del carrito antes de pagar. El registro de dominios y la renovación quedan fuera; la renovación se cobra al precio de lista. En el gestionado, el código se rechazó en nuestra prueba en el carrito brasileño del APP 1 de 24 meses. Consulta la [guía SONAR20](/es/reviews/cupon-hostinger-codigo-de-referido) y la [página de Hostinger](/es/coupons/hostinger)."
+          "Introduce **SONAR20** en el carrito: 20 % en el primer período de una compra nueva elegible, también con cuenta existente. En los ciclos de 12, 24 y 48 meses se aplica el 20 %; en los planes de 1 mes la aceptación depende del plan, así que revisa la línea «Coupon applied» del carrito antes de pagar. El registro de dominios y la renovación quedan fuera; la renovación se cobra al precio de lista. En el gestionado, el código se rechazó en nuestra prueba del APP 1 de 24 meses. Consulta la [guía SONAR20](/es/reviews/cupon-hostinger-codigo-de-referido) y la [página de Hostinger](/es/coupons/hostinger)."
         ],
         "postParagraphs": [
           "Hostinger está en campaña de Black Friday, y los precios cambian. Mira [el Black Friday de Hostinger](/es/reviews/black-friday-hostinger-ofertas) y revisa el importe en el carrito antes de pagar."
@@ -131533,9 +131533,9 @@ const reviewsChunk0: unknown[] = [
         "heading": "Preguntas frecuentes",
         "bullets": [
           "¿Cuál es el cupón de Hostinger? El cupón de Hostinger es SONAR20, con 20 % de descuento en el primer período de una compra nueva elegible: escribe el código en el campo «Have a coupon code?» del carrito y revisa la línea «Coupon applied» antes de pagar. La renovación se cobra al precio de lista, sin descuento.",
-          "¿Vale la pena el OpenClaw gestionado de Hostinger? Vale para quien quiere el asistente sin ocuparse de un servidor: se renueva por menos que el KVM 1, aunque en el carrito brasileño el VPS con SONAR20 sale más barato en los primeros 24 meses. Quien quiera acceso root completo y otros programas en el servidor estará mejor con el VPS.",
+          "¿Vale la pena el OpenClaw gestionado de Hostinger? Vale para quien quiere el asistente sin ocuparse de un servidor: sale más barato que el KVM 1 en los primeros 24 meses y también se renueva por menos, incluso con SONAR20 en el VPS. Quien quiera acceso root completo y otros programas en el servidor estará mejor con el VPS.",
           "¿Necesitas una cuenta en OpenAI o Anthropic? No. En las dos opciones puedes usar los créditos de IA de Hostinger. La cuenta con el proveedor solo hace falta si prefieres tu propia clave.",
-          "¿SONAR20 vale en el gestionado? No en nuestra prueba: en el carrito brasileño del APP 1 de 24 meses, el código volvió como inválido. En el VPS, el 20 % se aplicó.",
+          "¿SONAR20 vale en el gestionado? No en nuestra prueba: en el APP 1 de 24 meses, el código volvió como inválido. En el VPS, el 20 % se aplicó.",
           "¿El plan gestionado sirve para Hermes Agent o Paperclip? Sí. OpenClaw, los otros dos y n8n usan los mismos planes gestionados, al mismo precio, una aplicación por plan. La página de Paperclip no incluye créditos de IA, así que lleva tu propia clave.",
           "¿Un cliente existente de Hostinger puede usar SONAR20? Puede aplicarse a una compra nueva elegible con la misma cuenta, no a renovar el servicio actual. Ofrece un 20 % en el primer período; el registro de dominio también queda fuera. Comprueba el total del carrito."
         ]
@@ -131607,7 +131607,7 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "OpenClaw chez Hostinger : avec SONAR20, le VPS coûte moins cher sur les 24 premiers mois ; le géré se renouvelle moins cher et laisse le serveur à Hostinger. À qui convient chacun.",
+    "description": "OpenClaw chez Hostinger : le géré coûte moins cher que le VPS, même avec SONAR20, et laisse le serveur à Hostinger. À qui convient chacun.",
     "metaDescription": "OpenClaw chez Hostinger avec SONAR20 et 20 % de réduction sur le VPS : géré ou VPS, le prix, le renouvellement, les crédits d'IA et qui s'occupe du serveur.",
     "publishedAt": "21 octobre 2026",
     "publishedAtISO": "2026-10-21",
@@ -131623,7 +131623,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Réponse rapide",
         "paragraphs": [
-          "Choisissez le géré pour ne pas gérer de serveur, et le VPS si vous voulez installer d'autres programmes sur le même serveur et vous occuper vous-même de la configuration. Dans notre test sur le panier brésilien, SONAR20 a donné 20 % sur le VPS de [Hostinger](/fr/coupons/hostinger) et a été refusé sur le géré : avec lui, le KVM 1 coûte moins cher sur les 24 premiers mois. Au renouvellement, le géré coûte moins."
+          "Choisissez le géré pour ne pas gérer de serveur, et le VPS si vous voulez installer d'autres programmes sur le même serveur et vous occuper vous-même de la configuration. Dans notre test, SONAR20 a donné 20 % sur le VPS de [Hostinger](/fr/coupons/hostinger) et a été refusé sur le géré ; même avec lui, le géré coûte moins cher que le KVM 1, sur les 24 premiers mois comme au renouvellement."
         ]
       },
       {
@@ -131744,14 +131744,14 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "**Choisissez le VPS si :** vous voulez un accès root complet et faire tourner d'autres programmes sur le même serveur, comme un site ou n8n ; vous savez manier un serveur, ou voulez apprendre, et acceptez de mettre à jour et de protéger le système ; ou il vous faut plus de mémoire et de disque : les forfaits KVM vont de 4 Go à 32 Go de RAM.",
-          "**Dans le doute, commencez par le géré.** Il ne demande aucune connaissance en serveurs et se renouvelle moins cher ; le VPS ne coûte moins que sur les 24 premiers mois, avec SONAR20."
+          "**Dans le doute, commencez par le géré.** Il ne demande aucune connaissance en serveurs et coûte moins cher que le VPS, même avec SONAR20, sur les 24 premiers mois comme au renouvellement."
         ],
-        "emphasis": "D'après le tableau, pour qui veut OpenClaw en ligne sans gérer de serveur, le bon choix est le géré : le KVM 1 avec SONAR20 coûte moins cher sur les 24 premiers mois, mais le géré se renouvelle moins cher, et Hostinger s'occupe des mises à jour et de la sécurité, alors que sur le VPS les deux vous incombent."
+        "emphasis": "D'après le tableau, pour qui veut OpenClaw en ligne sans gérer de serveur, le bon choix est le géré : il coûte moins cher que le KVM 1, même avec SONAR20, sur les 24 premiers mois comme au renouvellement, et Hostinger s'occupe des mises à jour et de la sécurité, alors que sur le VPS les deux vous incombent."
       },
       {
         "heading": "Code promo SONAR20",
         "paragraphs": [
-          "Saisissez **SONAR20** dans le panier : 20 % sur la première période d'un nouvel achat éligible, y compris avec un compte existant. Sur les durées de 12, 24 et 48 mois, les 20 % s'appliquent ; sur les forfaits d'1 mois, l'acceptation dépend du forfait, alors vérifiez la ligne « Coupon applied » du panier avant de payer. L'enregistrement de domaines et le renouvellement sont exclus ; le renouvellement est facturé au prix catalogue. En géré, le code a été refusé dans notre test sur le panier brésilien de l'APP 1 sur 24 mois. Consultez le [guide SONAR20](/fr/reviews/code-promo-hostinger-parrainage) et la [page Hostinger](/fr/coupons/hostinger)."
+          "Saisissez **SONAR20** dans le panier : 20 % sur la première période d'un nouvel achat éligible, y compris avec un compte existant. Sur les durées de 12, 24 et 48 mois, les 20 % s'appliquent ; sur les forfaits d'1 mois, l'acceptation dépend du forfait, alors vérifiez la ligne « Coupon applied » du panier avant de payer. L'enregistrement de domaines et le renouvellement sont exclus ; le renouvellement est facturé au prix catalogue. En géré, le code a été refusé dans notre test sur l'APP 1 de 24 mois. Consultez le [guide SONAR20](/fr/reviews/code-promo-hostinger-parrainage) et la [page Hostinger](/fr/coupons/hostinger)."
         ],
         "postParagraphs": [
           "Hostinger est en pleine campagne de Black Friday, et les prix changent. Consultez [le Black Friday de Hostinger](/fr/reviews/black-friday-hostinger-offres) et vérifiez le montant dans le panier avant de payer."
@@ -131761,9 +131761,9 @@ const reviewsChunk0: unknown[] = [
         "heading": "Questions fréquentes",
         "bullets": [
           "Quel est le code promo Hostinger ? Le code promo Hostinger est SONAR20, avec 20 % de réduction sur la première période d'un nouvel achat éligible : saisissez le code dans le champ « Have a coupon code? » du panier et vérifiez la ligne « Coupon applied » avant de payer. Le renouvellement est facturé au prix catalogue, sans réduction.",
-          "L'offre OpenClaw gérée de Hostinger vaut-elle le coup ? Elle s'adresse à ceux qui veulent l'assistant sans s'occuper d'un serveur : elle se renouvelle moins cher que le KVM 1, même si, sur le panier brésilien, le VPS avec SONAR20 coûte moins cher sur les 24 premiers mois. Qui veut un accès root complet et d'autres programmes sur le serveur a intérêt à prendre le VPS.",
+          "L'offre OpenClaw gérée de Hostinger vaut-elle le coup ? Elle s'adresse à ceux qui veulent l'assistant sans s'occuper d'un serveur : elle coûte moins cher que le KVM 1, même avec SONAR20 sur le VPS, sur les 24 premiers mois comme au renouvellement. Qui veut un accès root complet et d'autres programmes sur le serveur a intérêt à prendre le VPS.",
           "Faut-il un compte OpenAI ou Anthropic ? Non. Dans les deux cas, vous pouvez utiliser les crédits d'IA de Hostinger. Un compte chez le fournisseur n'est nécessaire que si vous préférez votre propre clé.",
-          "SONAR20 fonctionne-t-il en géré ? Pas dans notre test : sur le panier brésilien de l'APP 1 sur 24 mois, le code est revenu comme invalide. Sur le VPS, les 20 % ont été appliqués.",
+          "SONAR20 fonctionne-t-il en géré ? Pas dans notre test : sur l'APP 1 de 24 mois, le code est revenu comme invalide. Sur le VPS, les 20 % ont été appliqués.",
           "L'offre gérée convient-elle à Hermes Agent ou à Paperclip ? Oui. OpenClaw, les deux autres et n8n utilisent les mêmes offres gérées, au même prix, une application par offre. La page de Paperclip ne mentionne pas de crédits d'IA, alors apportez votre propre clé.",
           "Un client Hostinger existant peut-il utiliser SONAR20 ? Il peut s'appliquer à un nouvel achat éligible avec le même compte, pas au renouvellement du service actuel. La réduction est de 20 % sur la première période ; l'enregistrement de domaine est également exclu. Vérifiez le total du panier."
         ]
@@ -131835,7 +131835,7 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "OpenClaw bei Hostinger: Mit SONAR20 ist der VPS in den ersten 24 Monaten günstiger; die verwaltete Option verlängert sich günstiger und nimmt den Server ab. Für wen welche passt.",
+    "description": "OpenClaw bei Hostinger: Die verwaltete Option ist in den ersten 24 Monaten und bei der Verlängerung günstiger, auch mit SONAR20 beim VPS, und nimmt den Server ab. Wer wählt was?",
     "metaDescription": "OpenClaw bei Hostinger mit SONAR20 und 20 % Rabatt auf den VPS: verwaltet oder VPS, Preis, Verlängerung, KI-Guthaben und wer sich um den Server kümmert.",
     "publishedAt": "21. Oktober 2026",
     "publishedAtISO": "2026-10-21",
@@ -131850,7 +131850,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Kurze Antwort",
         "paragraphs": [
-          "Wählen Sie die verwaltete Option, um sich nicht um einen Server zu kümmern, und den VPS, wenn Sie weitere Programme auf demselben Server installieren und die Konfiguration selbst übernehmen wollen. In unserem Test im brasilianischen Warenkorb gab SONAR20 20 % auf den VPS von [Hostinger](/de/coupons/hostinger) und wurde bei der verwalteten Option abgelehnt: Mit ihm ist der KVM 1 in den ersten 24 Monaten günstiger. Bei der Verlängerung kostet die verwaltete Option weniger."
+          "Wählen Sie die verwaltete Option, um sich nicht um einen Server zu kümmern, und den VPS, wenn Sie weitere Programme auf demselben Server installieren und die Konfiguration selbst übernehmen wollen. In unserem Test gab SONAR20 20 % auf den VPS von [Hostinger](/de/coupons/hostinger) und wurde bei der verwalteten Option abgelehnt. Trotzdem ist die verwaltete Option in den ersten 24 Monaten und bei der Verlängerung günstiger als der KVM 1."
         ]
       },
       {
@@ -131971,14 +131971,14 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "**Wählen Sie den VPS, wenn:** Sie vollständigen Root-Zugriff wollen und weitere Programme auf demselben Server betreiben, etwa eine Website oder n8n; Sie sich mit Servern auskennen oder es lernen wollen und bereit sind, das System zu aktualisieren und abzusichern; oder Sie mehr Arbeitsspeicher und Speicherplatz brauchen: Die KVM-Tarife reichen von 4 GB bis 32 GB RAM.",
-          "**Im Zweifel beginnen Sie mit der verwalteten Option.** Sie verlangt keine Serverkenntnisse und verlängert sich günstiger; der VPS ist nur in den ersten 24 Monaten günstiger, mit SONAR20."
+          "**Im Zweifel beginnen Sie mit der verwalteten Option.** Sie verlangt keine Serverkenntnisse und ist günstiger, in den ersten 24 Monaten wie bei der Verlängerung, auch wenn Sie SONAR20 beim VPS nutzen."
         ],
-        "emphasis": "Laut Tabelle ist für alle, die OpenClaw ohne Serverpflege online haben wollen, die verwaltete Option die richtige Wahl: Der KVM 1 mit SONAR20 ist in den ersten 24 Monaten günstiger, aber die verwaltete Option verlängert sich günstiger, und Hostinger übernimmt Updates und Sicherheit, während beides beim VPS bei Ihnen liegt."
+        "emphasis": "Laut Tabelle ist für alle, die OpenClaw ohne Serverpflege online haben wollen, die verwaltete Option die richtige Wahl: Die verwaltete Option ist in den ersten 24 Monaten und bei der Verlängerung günstiger als der KVM 1, auch mit SONAR20, und Hostinger übernimmt Updates und Sicherheit, während beides beim VPS bei Ihnen liegt."
       },
       {
         "heading": "Gutschein SONAR20",
         "paragraphs": [
-          "Geben Sie **SONAR20** im Warenkorb ein: 20 % im ersten Zeitraum eines berechtigten Neukaufs, auch mit bestehendem Konto. Bei Laufzeiten von 12, 24 und 48 Monaten gelten die 20 %; bei 1-Monats-Tarifen hängt die Annahme vom Tarif ab, prüfen Sie also die Zeile „Coupon applied“ im Warenkorb, bevor Sie bezahlen. Domainregistrierungen und Verlängerungen sind ausgeschlossen; die Verlängerung wird zum Listenpreis berechnet. Bei der verwalteten Option wurde der Code in unserem Test im brasilianischen Warenkorb für APP 1 mit 24 Monaten abgelehnt. Einzelheiten stehen im [SONAR20-Ratgeber](/de/reviews/hostinger-gutschein-empfehlungscode) und auf der [Hostinger-Seite](/de/coupons/hostinger)."
+          "Geben Sie **SONAR20** im Warenkorb ein: 20 % im ersten Zeitraum eines berechtigten Neukaufs, auch mit bestehendem Konto. Bei Laufzeiten von 12, 24 und 48 Monaten gelten die 20 %; bei 1-Monats-Tarifen hängt die Annahme vom Tarif ab, prüfen Sie also die Zeile „Coupon applied“ im Warenkorb, bevor Sie bezahlen. Domainregistrierungen und Verlängerungen sind ausgeschlossen; die Verlängerung wird zum Listenpreis berechnet. Bei der verwalteten Option wurde der Code in unserem Test für APP 1 mit 24 Monaten abgelehnt. Einzelheiten stehen im [SONAR20-Ratgeber](/de/reviews/hostinger-gutschein-empfehlungscode) und auf der [Hostinger-Seite](/de/coupons/hostinger)."
         ],
         "postParagraphs": [
           "Hostinger hat gerade eine Black-Friday-Aktion, und die Preise ändern sich. Sehen Sie sich [den Black Friday von Hostinger](/de/reviews/hostinger-black-friday-angebote) an und prüfen Sie den Betrag im Warenkorb, bevor Sie bezahlen."
@@ -131988,9 +131988,9 @@ const reviewsChunk0: unknown[] = [
         "heading": "Häufige Fragen",
         "bullets": [
           "Wie lautet der Hostinger-Gutschein? Der Hostinger-Gutschein ist SONAR20, mit 20 % Rabatt auf den ersten Zeitraum eines berechtigten Neukaufs: Geben Sie den Code im Feld „Have a coupon code?“ im Warenkorb ein und prüfen Sie vor der Zahlung die Zeile „Coupon applied“. Die Verlängerung wird zum Listenpreis berechnet, ohne Rabatt.",
-          "Lohnt sich das verwaltete OpenClaw von Hostinger? Ja, wenn Sie den Assistenten ohne Serverpflege wollen: Die Verlängerung ist günstiger als beim KVM 1, auch wenn der VPS mit SONAR20 im brasilianischen Warenkorb in den ersten 24 Monaten günstiger ist. Wer vollständigen Root-Zugriff und andere Programme auf dem Server braucht, ist mit dem VPS besser bedient.",
+          "Lohnt sich das verwaltete OpenClaw von Hostinger? Ja, wenn Sie den Assistenten ohne Serverpflege wollen: Sie ist günstiger als der KVM 1, in den ersten 24 Monaten wie bei der Verlängerung, auch wenn SONAR20 beim VPS 20 % abzieht. Wer vollständigen Root-Zugriff und andere Programme auf dem Server braucht, ist mit dem VPS besser bedient.",
           "Braucht man ein Konto bei OpenAI oder Anthropic? Nein. Bei beiden Optionen können Sie das KI-Guthaben von Hostinger nutzen. Ein Konto beim Anbieter brauchen Sie nur, wenn Sie lieber Ihren eigenen Schlüssel verwenden.",
-          "Gilt SONAR20 bei der verwalteten Option? In unserem Test nicht: Im brasilianischen Warenkorb für APP 1 mit 24 Monaten kam der Code als ungültig zurück. Beim VPS wurden die 20 % angewendet.",
+          "Gilt SONAR20 bei der verwalteten Option? In unserem Test nicht: Bei APP 1 mit 24 Monaten kam der Code als ungültig zurück. Beim VPS wurden die 20 % angewendet.",
           "Passt der verwaltete Tarif auch für Hermes Agent oder Paperclip? Ja. OpenClaw, die beiden anderen und n8n nutzen dieselben verwalteten Tarife, zum gleichen Preis, eine App pro Tarif. Die Paperclip-Seite nennt kein KI-Guthaben, bringen Sie also Ihren eigenen Schlüssel mit.",
           "Können Hostinger-Bestandskunden SONAR20 nutzen? Bei einem berechtigten Neukauf mit demselben Konto kann der Code gelten, nicht bei der Verlängerung des bestehenden Dienstes. Er gibt 20 % auf die erste Laufzeit; Domainregistrierungen sind ebenfalls ausgeschlossen. Prüfen Sie den Gesamtbetrag."
         ]
@@ -132063,7 +132063,7 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "OpenClaw su Hostinger: con SONAR20, il VPS costa meno nei primi 24 mesi; il gestito si rinnova a meno e lascia il server a Hostinger. A chi serve ciascuno.",
+    "description": "OpenClaw su Hostinger: il gestito costa meno nei primi 24 mesi e al rinnovo, anche con SONAR20 sul VPS, e lascia il server a Hostinger. A chi serve ciascuno.",
     "metaDescription": "OpenClaw su Hostinger con SONAR20 e il 20% di sconto sul VPS: gestito o VPS, il prezzo, il rinnovo, i crediti IA e chi si occupa del server.",
     "publishedAt": "21 ottobre 2026",
     "publishedAtISO": "2026-10-21",
@@ -132078,7 +132078,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Risposta rapida",
         "paragraphs": [
-          "Scegli il gestito per non occuparti di un server, e il VPS se vuoi installare altri programmi sullo stesso server e curare tu la configurazione. Nel nostro test nel carrello brasiliano, SONAR20 ha dato il 20% sul VPS di [Hostinger](/it/coupons/hostinger) ed è stato rifiutato sul gestito: con lui, il KVM 1 costa meno nei primi 24 mesi. Al rinnovo, il gestito costa meno."
+          "Scegli il gestito per non occuparti di un server, e il VPS se vuoi installare altri programmi sullo stesso server e curare tu la configurazione. Nel nostro test, SONAR20 ha dato il 20% sul VPS di [Hostinger](/it/coupons/hostinger) ed è stato rifiutato sul gestito, ma il gestito costa comunque meno, sia nei primi 24 mesi sia al rinnovo."
         ]
       },
       {
@@ -132199,14 +132199,14 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "**Scegli il VPS se:** vuoi accesso root completo e far girare altri programmi sullo stesso server, come un sito o n8n; sai gestire un server, o vuoi imparare, e accetti di aggiornare e proteggere il sistema; oppure ti servono più memoria e spazio: i piani KVM vanno da 4 GB a 32 GB di RAM.",
-          "**Se hai dei dubbi, parti dal gestito.** Non richiede conoscenze di server e si rinnova a meno; il VPS costa meno solo nei primi 24 mesi, con SONAR20."
+          "**Se hai dei dubbi, parti dal gestito.** Non richiede conoscenze di server e costa meno, nei primi 24 mesi e al rinnovo, anche con SONAR20 sul VPS."
         ],
-        "emphasis": "Dalla tabella, per chi vuole OpenClaw online senza occuparsi di un server, la scelta è il gestito: il KVM 1 con SONAR20 costa meno nei primi 24 mesi, ma il gestito si rinnova a meno, e Hostinger si occupa di aggiornamenti e sicurezza, mentre sul VPS restano entrambi a te."
+        "emphasis": "Dalla tabella, per chi vuole OpenClaw online senza occuparsi di un server, la scelta è il gestito: costa meno del KVM 1 nei primi 24 mesi e al rinnovo, anche con SONAR20 sul VPS, e Hostinger si occupa di aggiornamenti e sicurezza, mentre sul VPS restano entrambi a te."
       },
       {
         "heading": "Coupon SONAR20",
         "paragraphs": [
-          "Inserisci **SONAR20** nel carrello: 20% sul primo periodo di un nuovo acquisto idoneo, anche con account esistente. Sui cicli da 12, 24 e 48 mesi si applica il 20%; sui piani da 1 mese l'accettazione dipende dal piano, quindi controlla la riga «Coupon applied» nel carrello prima di pagare. Registrazione di domini e rinnovo sono esclusi; il rinnovo si paga al prezzo di listino. Sul gestito, il codice è stato rifiutato nel nostro test nel carrello brasiliano dell'APP 1 da 24 mesi. Consulta la [guida SONAR20](/it/reviews/coupon-hostinger-codice-invito) e la [pagina Hostinger](/it/coupons/hostinger)."
+          "Inserisci **SONAR20** nel carrello: 20% sul primo periodo di un nuovo acquisto idoneo, anche con account esistente. Sui cicli da 12, 24 e 48 mesi si applica il 20%; sui piani da 1 mese l'accettazione dipende dal piano, quindi controlla la riga «Coupon applied» nel carrello prima di pagare. Registrazione di domini e rinnovo sono esclusi; il rinnovo si paga al prezzo di listino. Sul gestito, il codice è stato rifiutato nel nostro test dell'APP 1 da 24 mesi. Consulta la [guida SONAR20](/it/reviews/coupon-hostinger-codice-invito) e la [pagina Hostinger](/it/coupons/hostinger)."
         ],
         "postParagraphs": [
           "Hostinger è in piena campagna di Black Friday, e i prezzi cambiano. Guarda [il Black Friday di Hostinger](/it/reviews/black-friday-hostinger-offerte) e controlla l'importo nel carrello prima di pagare."
@@ -132216,9 +132216,9 @@ const reviewsChunk0: unknown[] = [
         "heading": "Domande frequenti",
         "bullets": [
           "Qual è il coupon di Hostinger? Il coupon di Hostinger è SONAR20, con il 20% di sconto sul primo periodo di un nuovo acquisto idoneo: inserisci il codice nel campo «Have a coupon code?» del carrello e controlla la riga «Coupon applied» prima di pagare. Il rinnovo si paga al prezzo di listino, senza sconto.",
-          "Vale la pena l'OpenClaw gestito di Hostinger? Sì, per chi vuole l'assistente senza gestire un server: si rinnova a meno del KVM 1, anche se nel carrello brasiliano il VPS con SONAR20 costa meno nei primi 24 mesi. Chi vuole root completo e altri programmi sul server si trova meglio con il VPS.",
+          "Vale la pena l'OpenClaw gestito di Hostinger? Sì, per chi vuole l'assistente senza gestire un server: costa meno del KVM 1 nei primi 24 mesi e al rinnovo, anche con SONAR20 sul VPS. Chi vuole root completo e altri programmi sul server si trova meglio con il VPS.",
           "Serve un account su OpenAI o Anthropic? No. In entrambe le opzioni puoi usare i crediti IA di Hostinger. L'account presso il fornitore serve solo se preferisci la tua chiave.",
-          "SONAR20 vale sul gestito? Non nel nostro test: nel carrello brasiliano dell'APP 1 da 24 mesi, il codice è tornato come non valido. Sul VPS, il 20% è stato applicato.",
+          "SONAR20 vale sul gestito? Non nel nostro test: sull'APP 1 da 24 mesi, il codice è tornato come non valido. Sul VPS, il 20% è stato applicato.",
           "Il piano gestito va bene per Hermes Agent o Paperclip? Sì. OpenClaw, gli altri due e n8n usano gli stessi piani gestiti, allo stesso prezzo, un'app per piano. La pagina di Paperclip non elenca crediti IA, quindi porta la tua chiave.",
           "Un cliente Hostinger esistente può usare SONAR20? Può applicarsi a un nuovo acquisto idoneo con lo stesso account, non al rinnovo del servizio attuale. Offre il 20% sul primo periodo; anche la registrazione di dominio è esclusa. Controlla il totale nel carrello."
         ]
@@ -132291,7 +132291,7 @@ const reviewsChunk0: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "호스팅어의 OpenClaw: SONAR20을 쓰면 VPS가 첫 24개월 동안 더 저렴하고, 관리형은 갱신가가 더 낮고 서버 관리를 맡깁니다. 각각 어떤 사람에게 맞는지도 정리했습니다.",
+    "description": "호스팅어의 OpenClaw: SONAR20을 쓴 VPS와 비교해도 관리형이 첫 24개월과 갱신 모두 더 저렴하고 서버 관리를 맡깁니다. 각각 어떤 사람에게 맞는지도 정리했습니다.",
     "metaDescription": "SONAR20은 호스팅어 VPS에서 20% 할인. OpenClaw를 관리형으로 쓸지 VPS로 쓸지, AI 크레딧, 텔레그램과 왓츠앱, 서버를 누가 관리하는지를 비교합니다.",
     "publishedAt": "2026년 10월 21일",
     "publishedAtISO": "2026-10-21",
@@ -132306,7 +132306,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "빠른 답변",
         "paragraphs": [
-          "서버 관리에 시간을 쓰지 않고 바로 쓰고 싶다면 관리형을, 같은 서버에 다른 프로그램을 설치하고 설정을 직접 관리하고 싶다면 VPS를 고르세요(관리형에도 SSH와 웹 콘솔로 root가 있습니다). 우리 테스트에서 SONAR20은 VPS에서 20% 할인이 적용됐고 관리형에서는 거부됐습니다. 브라질 장바구니에서는 SONAR20을 쓴 VPS가 첫 24개월 동안 더 저렴했고, 관리형은 갱신가가 더 낮습니다. 결정은 맡을 수 있는 관리 범위에 달려 있습니다."
+          "서버 관리에 시간을 쓰지 않고 바로 쓰고 싶다면 관리형을, 같은 서버에 다른 프로그램을 설치하고 설정을 직접 관리하고 싶다면 VPS를 고르세요(관리형에도 SSH와 웹 콘솔로 root가 있습니다). 우리 테스트에서 SONAR20은 VPS에서 20% 할인이 적용됐고 관리형에서는 거부됐습니다. SONAR20을 쓴 VPS와 비교해도 관리형이 첫 24개월과 갱신 모두 더 저렴합니다. 결정은 맡을 수 있는 관리 범위에 달려 있습니다."
         ]
       },
       {
@@ -132427,14 +132427,14 @@ const reviewsChunk0: unknown[] = [
         ],
         "postParagraphs": [
           "**다음에 해당한다면 VPS를 고르세요:** 전체 root 접근이 필요하고 같은 서버에서 웹사이트나 n8n 같은 다른 프로그램도 돌리고 싶다면, 서버를 다룰 줄 알거나 배우고 싶고 시스템 업데이트와 보호를 직접 맡을 수 있다면, 또는 더 많은 메모리와 디스크가 필요하다면. KVM 플랜은 RAM 4GB에서 32GB까지 있습니다.",
-          "**고민된다면 관리형부터 시작하세요.** 서버 지식이 필요 없고 갱신가도 더 낮습니다. VPS가 더 저렴한 것은 SONAR20을 쓴 첫 24개월뿐입니다."
+          "**고민된다면 관리형부터 시작하세요.** 서버 지식이 필요 없고, SONAR20을 쓴 VPS와 비교해도 첫 24개월과 갱신 모두 더 저렴합니다."
         ],
-        "emphasis": "비교표로 보면 서버를 직접 관리하지 않고 OpenClaw를 쓰려는 사람에게는 관리형이 맞습니다. SONAR20을 쓰면 첫 24개월은 VPS(KVM 1)가 더 저렴하지만, 관리형은 갱신가가 더 낮고 호스팅어가 업데이트와 보안을 맡으며, VPS에서는 둘 다 직접 맡아야 하기 때문입니다."
+        "emphasis": "비교표로 보면 서버를 직접 관리하지 않고 OpenClaw를 쓰려는 사람에게는 관리형이 맞습니다. SONAR20을 쓴 VPS(KVM 1)와 비교해도 관리형이 첫 24개월과 갱신 모두 더 저렴하고, 호스팅어가 업데이트와 보안을 맡으며, VPS에서는 둘 다 직접 맡아야 하기 때문입니다."
       },
       {
         "heading": "쿠폰 SONAR20",
         "paragraphs": [
-          "장바구니에 **SONAR20**을 입력하면 적용 대상인 신규 구매의 첫 기간에 20% 할인됩니다. 기존 계정도 대상 신규 구매에는 쓸 수 있습니다. 12개월, 24개월, 48개월 계약에는 20%가 적용되고, 1개월 플랜은 플랜에 따라 적용 여부가 달라지므로 결제 전에 장바구니의 \"Coupon applied\" 줄을 확인하세요. 도메인 등록과 갱신은 제외되며 갱신은 정가로 청구됩니다. 관리형에서는 우리 테스트(브라질 장바구니, APP 1, 24개월)에서 코드가 유효하지 않다고 나왔습니다. 조건은 [SONAR20 사용법](/ko/reviews/hostinger-referral-code-ko)과 [호스팅어 쿠폰 페이지](/ko/coupons/hostinger)에서 확인하세요."
+          "장바구니에 **SONAR20**을 입력하면 적용 대상인 신규 구매의 첫 기간에 20% 할인됩니다. 기존 계정도 대상 신규 구매에는 쓸 수 있습니다. 12개월, 24개월, 48개월 계약에는 20%가 적용되고, 1개월 플랜은 플랜에 따라 적용 여부가 달라지므로 결제 전에 장바구니의 \"Coupon applied\" 줄을 확인하세요. 도메인 등록과 갱신은 제외되며 갱신은 정가로 청구됩니다. 관리형에서는 우리 테스트(APP 1, 24개월)에서 코드가 유효하지 않다고 나왔습니다. 조건은 [SONAR20 사용법](/ko/reviews/hostinger-referral-code-ko)과 [호스팅어 쿠폰 페이지](/ko/coupons/hostinger)에서 확인하세요."
         ],
         "postParagraphs": [
           "호스팅어는 블랙프라이데이 행사 중이며 가격이 달라집니다. [호스팅어 블랙프라이데이](/ko/reviews/hostinger-black-friday-ko)를 보고, 결제하기 전에 장바구니에서 금액을 확인하세요."
@@ -132444,9 +132444,9 @@ const reviewsChunk0: unknown[] = [
         "heading": "자주 묻는 질문",
         "bullets": [
           "호스팅어 쿠폰 코드는 무엇인가요? 호스팅어 쿠폰은 SONAR20이며, 적용 대상인 신규 구매의 첫 기간에 20% 할인됩니다. 장바구니의 \"Have a coupon code?\" 입력란에 코드를 넣고, 결제 전에 \"Coupon applied\" 줄을 확인하세요. 갱신은 할인 없이 정가로 청구됩니다.",
-          "호스팅어의 관리형 OpenClaw는 살 만한가요? 서버를 직접 관리하고 싶지 않은 사람에게 가치가 있습니다. 갱신가는 VPS보다 낮지만, SONAR20을 쓴 VPS가 첫 24개월은 더 저렴합니다. 전체 root와 서버의 다른 프로그램이 필요하다면 VPS가 더 맞습니다. 이 가격 비교는 브라질 장바구니 기준입니다.",
+          "호스팅어의 관리형 OpenClaw는 살 만한가요? 서버를 직접 관리하고 싶지 않은 사람에게 가치가 있습니다. SONAR20을 쓴 VPS와 비교해도 첫 24개월과 갱신 모두 관리형이 더 저렴합니다. 전체 root와 서버의 다른 프로그램이 필요하다면 VPS가 더 맞습니다.",
           "OpenAI나 Anthropic 계정이 필요한가요? 아니요. 두 방식 모두 호스팅어 AI 크레딧을 쓸 수 있습니다. 제공업체 계정은 직접 가진 API 키를 쓰고 싶을 때만 필요합니다.",
-          "SONAR20이 관리형에서도 되나요? 우리 테스트에서는 안 됐습니다. 브라질 장바구니의 APP 1, 24개월에서 코드가 유효하지 않다고 나왔습니다. VPS에서는 20%가 적용됐습니다.",
+          "SONAR20이 관리형에서도 되나요? 우리 테스트에서는 안 됐습니다. APP 1, 24개월에서 코드가 유효하지 않다고 나왔습니다. VPS에서는 20%가 적용됐습니다.",
           "관리형 플랜으로 Hermes Agent나 Paperclip도 쓸 수 있나요? 네. OpenClaw, 이 둘, n8n은 같은 관리형 플랜을 같은 가격으로 쓰며, 플랜 하나에 앱 하나입니다. Paperclip 페이지에는 AI 크레딧이 나와 있지 않으니 직접 가진 키를 쓰세요.",
           "기존 Hostinger 고객도 SONAR20을 쓸 수 있나요? 같은 계정의 대상 신규 구매에는 적용될 수 있지만 현재 서비스 갱신에는 적용되지 않습니다. 첫 계약 기간 20% 할인이며 도메인 등록도 제외됩니다. 장바구니 총액을 확인하세요."
         ]
@@ -136194,7 +136194,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Risposta rapida",
         "paragraphs": [
-          "Scegli OpenClaw se vuoi molti canali di messaggistica e app native per telefono e computer, e Hermes Agent se vuoi un agente che impara dall'uso. Il software è gratuito in entrambi, e il piano gestito di [Hostinger](/it/coupons/hostinger) va bene per tutti e due. Nel nostro test nel carrello brasiliano, SONAR20 ha dato il 20% sul VPS ed è stato rifiutato sul gestito."
+          "Scegli OpenClaw se vuoi molti canali di messaggistica e app native per telefono e computer, e Hermes Agent se vuoi un agente che impara dall'uso. Il software è gratuito in entrambi, e il piano gestito di [Hostinger](/it/coupons/hostinger) va bene per tutti e due. Nel nostro test, SONAR20 ha dato il 20% sul VPS ed è stato rifiutato sul gestito."
         ]
       },
       {
@@ -136374,7 +136374,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Coupon SONAR20",
         "paragraphs": [
-          "Inserisci **SONAR20** nel campo \"Have a coupon code?\" del carrello: 20% sul primo periodo di un nuovo acquisto idoneo, anche con account esistente. Sui cicli da 12, 24 e 48 mesi il 20% si applica; sui piani da 1 mese l'accettazione dipende dal piano, quindi controlla la riga \"Coupon applied\" nel carrello prima di pagare. La registrazione di domini è esclusa e il rinnovo si paga al prezzo di listino, senza sconto. Sul gestito, il codice è stato rifiutato nel nostro test nel carrello brasiliano dell'APP 1 da 24 mesi. Consulta le condizioni nella [pagina Hostinger](/it/coupons/hostinger).",
+          "Inserisci **SONAR20** nel campo \"Have a coupon code?\" del carrello: 20% sul primo periodo di un nuovo acquisto idoneo, anche con account esistente. Sui cicli da 12, 24 e 48 mesi il 20% si applica; sui piani da 1 mese l'accettazione dipende dal piano, quindi controlla la riga \"Coupon applied\" nel carrello prima di pagare. La registrazione di domini è esclusa e il rinnovo si paga al prezzo di listino, senza sconto. Sul gestito, il codice è stato rifiutato nel nostro test dell'APP 1 da 24 mesi. Consulta le condizioni nella [pagina Hostinger](/it/coupons/hostinger).",
           "Dove incollare il codice è spiegato in [come usare il coupon SONAR20](/it/reviews/coupon-hostinger-codice-invito)."
         ]
       },
@@ -136387,7 +136387,7 @@ const reviewsChunk0: unknown[] = [
           "Serve saper programmare? Per avviare il gestito no: scegli i canali e incolli il token. Nel VPS serve conoscere le basi dei server, come root, Docker e aggiornamenti. Programmare entra in gioco solo se vuoi mettere mano al codice del progetto.",
           "È sicuro? Dipende da come lo usi. Le due politiche di sicurezza chiedono la stessa cautela: uso da parte di una persona o di un team che si fida a vicenda, senza esposizione diretta a internet e con controllo di ciò che installi da terzi.",
           "Quale scegliere se uso già Claude Code? Claude Code è uno strumento per programmare nel terminale e non sostituisce nessuno dei due. Entrambi accettano la chiave di Anthropic: OpenClaw elenca Anthropic tra i provider, e il README di Hermes Agent riporta la chiave di Anthropic tra i segreti. Se vuoi un agente che impara dall'uso, Hermes Agent si adatta meglio. Se vuoi molti canali e un'app sul telefono, OpenClaw.",
-          "SONAR20 vale sul gestito? Non nel nostro test: nel carrello brasiliano dell'APP 1 da 24 mesi, il codice è tornato come non valido. Sul VPS, il 20% è stato applicato.",
+          "SONAR20 vale sul gestito? Non nel nostro test: sull'APP 1 da 24 mesi, il codice è tornato come non valido. Sul VPS, il 20% è stato applicato.",
           "Un cliente Hostinger esistente può usare SONAR20? Sì, su un nuovo acquisto idoneo con lo stesso account; il rinnovo del servizio attuale è escluso. Offre il 20% sul primo periodo, e anche la registrazione di dominio è esclusa. Controlla il totale nel carrello."
         ]
       }
@@ -136474,7 +136474,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Respuesta rápida",
         "paragraphs": [
-          "Elige OpenClaw si quieres muchos canales de mensajería y aplicaciones nativas para móvil y ordenador, y Hermes Agent si quieres un agente que aprende con el uso. El software es gratis en los dos, y el plan gestionado de [Hostinger](/es/coupons/hostinger) sirve para ambos. En nuestra prueba en el carrito brasileño, SONAR20 dio 20 % en el VPS y se rechazó en el gestionado."
+          "Elige OpenClaw si quieres muchos canales de mensajería y aplicaciones nativas para móvil y ordenador, y Hermes Agent si quieres un agente que aprende con el uso. El software es gratis en los dos, y el plan gestionado de [Hostinger](/es/coupons/hostinger) sirve para ambos. En nuestra prueba, SONAR20 dio 20 % en el VPS y se rechazó en el gestionado."
         ]
       },
       {
@@ -136654,7 +136654,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Cupón SONAR20",
         "paragraphs": [
-          "Introduce **SONAR20** en el campo \"Have a coupon code?\" del carrito: 20 % en el primer periodo de una compra nueva elegible, también con cuenta existente. En los ciclos de 12, 24 y 48 meses entran los 20 %; en los planes de 1 mes la aceptación depende del plan, así que comprueba la línea \"Coupon applied\" del carrito antes de pagar. El registro de dominios queda fuera y la renovación se cobra al precio de lista, sin descuento. En el gestionado, el código se rechazó en nuestra prueba en el carrito brasileño del APP 1 de 24 meses. Consulta las condiciones en la [página de Hostinger](/es/coupons/hostinger).",
+          "Introduce **SONAR20** en el campo \"Have a coupon code?\" del carrito: 20 % en el primer periodo de una compra nueva elegible, también con cuenta existente. En los ciclos de 12, 24 y 48 meses entran los 20 %; en los planes de 1 mes la aceptación depende del plan, así que comprueba la línea \"Coupon applied\" del carrito antes de pagar. El registro de dominios queda fuera y la renovación se cobra al precio de lista, sin descuento. En el gestionado, el código se rechazó en nuestra prueba del APP 1 de 24 meses. Consulta las condiciones en la [página de Hostinger](/es/coupons/hostinger).",
           "Dónde pegar el código está en [cómo usar el cupón SONAR20](/es/reviews/cupon-hostinger-codigo-de-referido)."
         ]
       },
@@ -136667,7 +136667,7 @@ const reviewsChunk0: unknown[] = [
           "¿Hace falta saber programar? Para poner en marcha el gestionado, no: eliges los canales y pegas el token. En el VPS, hace falta saber lo básico de servidores, como root, Docker y actualizaciones. Programar solo entra si quieres tocar el código del proyecto.",
           "¿Es seguro? Depende de cómo lo uses. Las dos políticas de seguridad piden el mismo cuidado: uso por una persona o un equipo que confía entre sí, sin exposición directa a internet y con revisión de lo que instalas de terceros.",
           "¿Cuál elegir si ya uso Claude Code? Claude Code es una herramienta para programar en la terminal y no sustituye a ninguno de los dos. Los dos aceptan clave de Anthropic: OpenClaw incluye a Anthropic entre los proveedores, y el README de Hermes Agent trae la clave de Anthropic entre los secretos. Si quieres un agente que aprende con el uso, Hermes Agent encaja mejor. Si quieres muchos canales y app en el móvil, OpenClaw.",
-          "¿SONAR20 vale en el gestionado? No en nuestra prueba: en el carrito brasileño del APP 1 de 24 meses, el código volvió como inválido. En el VPS, el 20 % se aplicó.",
+          "¿SONAR20 vale en el gestionado? No en nuestra prueba: en el APP 1 de 24 meses, el código volvió como inválido. En el VPS, el 20 % se aplicó.",
           "¿Un cliente existente de Hostinger puede usar SONAR20? Sí, en una compra nueva elegible con la misma cuenta; la renovación del servicio actual queda fuera. Da un 20 % en el primer periodo, y el registro de dominio también queda fuera. Comprueba el total del carrito."
         ]
       }
@@ -136752,7 +136752,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Schnelle Antwort",
         "paragraphs": [
-          "Wählen Sie OpenClaw, wenn Sie viele Nachrichtenkanäle und native Apps für Handy und Computer wollen, und Hermes Agent, wenn Sie einen Agenten wollen, der aus der Nutzung lernt. Die Software ist bei beiden kostenlos, und der verwaltete Tarif von [Hostinger](/de/coupons/hostinger) passt zu beiden. In unserem Test im brasilianischen Warenkorb gab SONAR20 20 % auf den VPS und wurde bei der verwalteten Option abgelehnt."
+          "Wählen Sie OpenClaw, wenn Sie viele Nachrichtenkanäle und native Apps für Handy und Computer wollen, und Hermes Agent, wenn Sie einen Agenten wollen, der aus der Nutzung lernt. Die Software ist bei beiden kostenlos, und der verwaltete Tarif von [Hostinger](/de/coupons/hostinger) passt zu beiden. In unserem Test gab SONAR20 20 % auf den VPS und wurde bei der verwalteten Option abgelehnt."
         ]
       },
       {
@@ -136932,7 +136932,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Gutschein SONAR20",
         "paragraphs": [
-          "Geben Sie **SONAR20** im Feld \"Have a coupon code?\" im Warenkorb ein: 20 % im ersten Zeitraum eines berechtigten Neukaufs, auch mit bestehendem Konto. Bei Laufzeiten von 12, 24 und 48 Monaten greifen die 20 %; bei Tarifen mit 1 Monat hängt die Annahme vom Tarif ab, prüfen Sie daher vor der Zahlung die Zeile \"Coupon applied\" im Warenkorb. Domainregistrierung ist ausgeschlossen, und die Verlängerung wird zum Listenpreis ohne Rabatt berechnet. Bei der verwalteten Option wurde der Code in unserem Test im brasilianischen Warenkorb für APP 1 mit 24 Monaten abgelehnt. Bedingungen stehen auf der [Hostinger-Seite](/de/coupons/hostinger).",
+          "Geben Sie **SONAR20** im Feld \"Have a coupon code?\" im Warenkorb ein: 20 % im ersten Zeitraum eines berechtigten Neukaufs, auch mit bestehendem Konto. Bei Laufzeiten von 12, 24 und 48 Monaten greifen die 20 %; bei Tarifen mit 1 Monat hängt die Annahme vom Tarif ab, prüfen Sie daher vor der Zahlung die Zeile \"Coupon applied\" im Warenkorb. Domainregistrierung ist ausgeschlossen, und die Verlängerung wird zum Listenpreis ohne Rabatt berechnet. Bei der verwalteten Option wurde der Code in unserem Test für APP 1 mit 24 Monaten abgelehnt. Bedingungen stehen auf der [Hostinger-Seite](/de/coupons/hostinger).",
           "Wo Sie den Code einfügen, steht in [so nutzen Sie den Gutschein SONAR20](/de/reviews/hostinger-gutschein-empfehlungscode)."
         ]
       },
@@ -136945,7 +136945,7 @@ const reviewsChunk0: unknown[] = [
           "Muss man programmieren können? Für den verwalteten Tarif nicht: Sie wählen die Kanäle und fügen den Token ein. Beim VPS braucht es Grundwissen über Server, etwa Root, Docker und Aktualisierungen. Programmieren kommt nur ins Spiel, wenn Sie den Code des Projekts anpassen wollen.",
           "Ist es sicher? Das hängt von der Nutzung ab. Beide Sicherheitsrichtlinien verlangen dieselbe Sorgfalt: Nutzung durch eine vertrauenswürdige Person oder ein Team mit gegenseitigem Vertrauen, keine direkte Erreichbarkeit aus dem Internet und eine Prüfung dessen, was Sie von Dritten installieren.",
           "Was wähle ich, wenn ich schon Claude Code nutze? Claude Code ist ein Werkzeug zum Programmieren im Terminal und ersetzt keinen der beiden. Beide akzeptieren einen Anthropic-Schlüssel: OpenClaw nennt Anthropic unter den Anbietern, und das README von Hermes Agent führt den Anthropic-Schlüssel unter den Secrets auf. Wenn Sie einen Agenten wollen, der aus der Nutzung lernt, passt Hermes Agent besser. Wenn Sie viele Kanäle und eine App auf dem Handy wollen, OpenClaw.",
-          "Gilt SONAR20 bei der verwalteten Option? In unserem Test nicht: Im brasilianischen Warenkorb für APP 1 mit 24 Monaten kam der Code als ungültig zurück. Beim VPS wurden die 20 % angewendet.",
+          "Gilt SONAR20 bei der verwalteten Option? In unserem Test nicht: Bei APP 1 mit 24 Monaten kam der Code als ungültig zurück. Beim VPS wurden die 20 % angewendet.",
           "Können Hostinger-Bestandskunden SONAR20 nutzen? Ja, bei einem berechtigten Neukauf mit demselben Konto; die Verlängerung des bestehenden Dienstes ist ausgeschlossen. Er gibt 20 % auf die erste Laufzeit, und Domainregistrierungen sind ebenfalls ausgeschlossen. Prüfen Sie den Gesamtbetrag."
         ]
       }
@@ -137032,7 +137032,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Réponse rapide",
         "paragraphs": [
-          "Choisissez OpenClaw si vous voulez beaucoup de canaux de messagerie et des applications natives pour le téléphone et l'ordinateur, et Hermes Agent si vous voulez un agent qui apprend à l'usage. Le logiciel est gratuit pour les deux, et l'offre gérée d'[Hostinger](/fr/coupons/hostinger) convient aux deux. Dans notre test sur le panier brésilien, SONAR20 a donné 20 % sur le VPS et a été refusé sur le géré."
+          "Choisissez OpenClaw si vous voulez beaucoup de canaux de messagerie et des applications natives pour le téléphone et l'ordinateur, et Hermes Agent si vous voulez un agent qui apprend à l'usage. Le logiciel est gratuit pour les deux, et l'offre gérée d'[Hostinger](/fr/coupons/hostinger) convient aux deux. Dans notre test, SONAR20 a donné 20 % sur le VPS et a été refusé sur le géré."
         ]
       },
       {
@@ -137212,7 +137212,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Code promo SONAR20",
         "paragraphs": [
-          "Saisissez **SONAR20** dans le champ \"Have a coupon code?\" du panier : 20 % sur la première période d'un nouvel achat éligible, y compris avec un compte existant. Sur les durées de 12, 24 et 48 mois, les 20 % s'appliquent ; sur les offres d'1 mois, l'acceptation dépend de l'offre, donc vérifiez la ligne \"Coupon applied\" du panier avant de payer. L'enregistrement de domaines est exclu et le renouvellement est facturé au prix catalogue, sans réduction. En géré, le code a été refusé dans notre test sur le panier brésilien de l'APP 1 sur 24 mois. Consultez les conditions sur la [page Hostinger](/fr/coupons/hostinger).",
+          "Saisissez **SONAR20** dans le champ \"Have a coupon code?\" du panier : 20 % sur la première période d'un nouvel achat éligible, y compris avec un compte existant. Sur les durées de 12, 24 et 48 mois, les 20 % s'appliquent ; sur les offres d'1 mois, l'acceptation dépend de l'offre, donc vérifiez la ligne \"Coupon applied\" du panier avant de payer. L'enregistrement de domaines est exclu et le renouvellement est facturé au prix catalogue, sans réduction. En géré, le code a été refusé dans notre test sur l'APP 1 de 24 mois. Consultez les conditions sur la [page Hostinger](/fr/coupons/hostinger).",
           "Où coller le code est expliqué dans [comment utiliser le code promo SONAR20](/fr/reviews/code-promo-hostinger-parrainage)."
         ]
       },
@@ -137225,7 +137225,7 @@ const reviewsChunk0: unknown[] = [
           "Faut-il savoir programmer ? Pour lancer l'offre gérée, non : vous choisissez les canaux et collez le jeton. En VPS, il faut connaître les bases des serveurs, comme root, Docker et les mises à jour. La programmation n'entre en jeu que si vous voulez toucher au code du projet.",
           "Est-ce sûr ? Cela dépend de l'usage. Les deux politiques de sécurité demandent la même précaution : usage par une personne ou une équipe de confiance mutuelle, sans exposition directe à l'internet et avec un examen de ce que vous installez de tiers.",
           "Lequel choisir si j'utilise déjà Claude Code ? Claude Code est un outil pour programmer dans le terminal et ne remplace aucun des deux. Les deux acceptent une clé Anthropic : OpenClaw cite Anthropic parmi ses fournisseurs, et le README de Hermes Agent range la clé Anthropic parmi les secrets. Si vous voulez un agent qui apprend en s'utilisant, Hermes Agent convient mieux. Si vous voulez beaucoup de canaux et une appli sur le téléphone, OpenClaw.",
-          "SONAR20 fonctionne-t-il en géré ? Pas dans notre test : sur le panier brésilien de l'APP 1 sur 24 mois, le code est revenu comme invalide. Sur le VPS, les 20 % ont été appliqués.",
+          "SONAR20 fonctionne-t-il en géré ? Pas dans notre test : sur l'APP 1 de 24 mois, le code est revenu comme invalide. Sur le VPS, les 20 % ont été appliqués.",
           "Un client Hostinger existant peut-il utiliser SONAR20 ? Oui, sur un nouvel achat éligible avec le même compte ; le renouvellement du service actuel est exclu. La réduction est de 20 % sur la première période, et l'enregistrement de domaine est également exclu. Vérifiez le total du panier."
         ]
       }
@@ -138065,7 +138065,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "쿠폰 SONAR20",
         "paragraphs": [
-          "장바구니의 \"Have a coupon code?\" 입력란에 **SONAR20**을 입력하세요. 적용 대상 신규 구매의 첫 기간 20% 할인이며, 기존 계정도 가능합니다. 12·24·48개월 주기에는 20%가 적용됩니다. 1개월 플랜은 플랜에 따라 적용 여부가 다르니, 결제 전에 장바구니의 \"Coupon applied\" 줄을 확인하세요. 도메인 등록은 제외되며 갱신은 정가로 청구되어 할인이 없습니다. 관리형 앱에서는 우리 테스트(브라질 장바구니, APP 1, 24개월)에서 코드가 거부됐습니다. 조건은 [호스팅어 쿠폰 페이지](/ko/coupons/hostinger)에서 확인하세요.",
+          "장바구니의 \"Have a coupon code?\" 입력란에 **SONAR20**을 입력하세요. 적용 대상 신규 구매의 첫 기간 20% 할인이며, 기존 계정도 가능합니다. 12·24·48개월 주기에는 20%가 적용됩니다. 1개월 플랜은 플랜에 따라 적용 여부가 다르니, 결제 전에 장바구니의 \"Coupon applied\" 줄을 확인하세요. 도메인 등록은 제외되며 갱신은 정가로 청구되어 할인이 없습니다. 관리형 앱에서는 우리 테스트(APP 1, 24개월)에서 코드가 거부됐습니다. 조건은 [호스팅어 쿠폰 페이지](/ko/coupons/hostinger)에서 확인하세요.",
           "코드를 붙여 넣는 위치는 [SONAR20 쿠폰 사용법](/ko/reviews/hostinger-referral-code-ko)에 있습니다."
         ]
       },
@@ -138078,7 +138078,7 @@ const reviewsChunk0: unknown[] = [
           "프로그래밍을 알아야 하나요? 관리형을 띄우는 데는 필요 없습니다. 채널을 고르고 토큰을 붙여 넣으면 됩니다. VPS에서는 root, Docker, 업데이트 같은 서버 기초가 필요합니다. 프로그래밍은 프로젝트 코드를 직접 손보려는 경우에만 필요합니다.",
           "안전한가요? 쓰는 방법에 달려 있습니다. 두 보안 정책이 요구하는 주의는 같습니다. 믿을 수 있는 한 사람이나 서로 신뢰하는 팀이 쓰고, 인터넷에 직접 노출하지 않고, 서드파티를 설치하기 전에 내용을 검토하는 것입니다.",
           "이미 Claude Code를 쓰는데 무엇을 고를까요? Claude Code는 터미널에서 프로그래밍하는 도구이며 둘 중 어느 것도 대신하지 못합니다. 둘 다 Anthropic 키를 받습니다. OpenClaw는 제공업체 중 하나로 Anthropic을 들고, Hermes Agent의 README는 Anthropic 키를 시크릿의 하나로 듭니다. 쓸수록 배우는 에이전트를 원한다면 Hermes Agent가 더 맞습니다. 채널이 많고 휴대폰 앱도 원한다면 OpenClaw입니다.",
-          "SONAR20이 관리형에서도 되나요? 우리 테스트에서는 안 됐습니다. 브라질 장바구니의 APP 1, 24개월에서 코드가 유효하지 않다고 나왔습니다. VPS에서는 20%가 적용됐습니다.",
+          "SONAR20이 관리형에서도 되나요? 우리 테스트에서는 안 됐습니다. APP 1, 24개월에서 코드가 유효하지 않다고 나왔습니다. VPS에서는 20%가 적용됐습니다.",
           "기존 호스팅어 고객도 SONAR20을 쓸 수 있나요? 네, 같은 계정의 대상 신규 구매에는 적용됩니다. 현재 서비스의 갱신은 제외됩니다. 첫 계약 기간 20% 할인이며 도메인 등록도 제외됩니다. 장바구니 총액을 확인하세요."
         ]
       }
@@ -138723,7 +138723,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Quick answer",
         "paragraphs": [
-          "Choose OpenClaw if you want many messaging channels and native apps for phone and computer, and Hermes Agent if you want an agent that learns from use. The software is free for both, and [Hostinger](/en/coupons/hostinger)'s managed plan serves either. In our test in the Brazilian cart, SONAR20 gave 20% on the VPS and was rejected on managed."
+          "Choose OpenClaw if you want many messaging channels and native apps for phone and computer, and Hermes Agent if you want an agent that learns from use. The software is free for both, and [Hostinger](/en/coupons/hostinger)'s managed plan serves either. In our test, SONAR20 gave 20% on the VPS and was rejected on managed."
         ]
       },
       {
@@ -138903,7 +138903,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "SONAR20 coupon",
         "paragraphs": [
-          "Enter **SONAR20** in the \"Have a coupon code?\" field in the cart: 20% off the first period of an eligible new purchase, including with an existing account. On 12-, 24- and 48-month terms the 20% applies; on 1-month plans acceptance depends on the plan, so check the \"Coupon applied\" line in the cart before paying. Domain registration is excluded and renewal is charged at the list price, with no discount. On managed, the code was rejected in our test in the Brazilian cart for APP 1 on a 24-month term. See the [Hostinger coupon page](/en/coupons/hostinger) for conditions.",
+          "Enter **SONAR20** in the \"Have a coupon code?\" field in the cart: 20% off the first period of an eligible new purchase, including with an existing account. On 12-, 24- and 48-month terms the 20% applies; on 1-month plans acceptance depends on the plan, so check the \"Coupon applied\" line in the cart before paying. Domain registration is excluded and renewal is charged at the list price, with no discount. On managed, the code was rejected in our test for APP 1 on a 24-month term. See the [Hostinger coupon page](/en/coupons/hostinger) for conditions.",
           "Where to paste the code is in [how to use the SONAR20 coupon](/en/reviews/hostinger-coupon-code-referral)."
         ]
       },
@@ -138916,7 +138916,7 @@ const reviewsChunk0: unknown[] = [
           "Do you need to know how to code? To set up the managed plan, no: you choose the channels and paste the token. On a VPS, you need the basics of servers, such as root, Docker and updates. Coding only comes in if you want to change the project's code.",
           "Is it safe? It depends on how you use it. Both security policies ask for the same care: use by one trusted person or a team that trusts each other, no direct exposure to the internet, and a review of whatever you install from third parties.",
           "Which one should I choose if I already use Claude Code? Claude Code is a tool for coding in the terminal and does not replace either of them. Both accept an Anthropic key: OpenClaw lists Anthropic among its providers, and the Hermes Agent README lists the Anthropic key among its secrets. If you want an agent that learns from use, Hermes Agent fits better. If you want many channels and a phone app, OpenClaw.",
-          "Does SONAR20 work on managed? Not in our test: in the Brazilian cart for APP 1 on a 24-month term, the code came back as invalid. On the VPS, the 20% applied.",
+          "Does SONAR20 work on managed? Not in our test: for APP 1 on a 24-month term, the code came back as invalid. On the VPS, the 20% applied.",
           "Can existing Hostinger customers use SONAR20? Yes, on an eligible new purchase with the same account; renewal of the current service is excluded. It gives 20% off the first term, and domain registration is also excluded. Check the cart total."
         ]
       }
@@ -139001,7 +139001,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Kurze Antwort",
         "paragraphs": [
-          "Paperclip organisiert Teams aus KI-Agenten mit Rollen, Zielen, Budgets und Freigaben, verbunden mit den Modellen über Ihre eigenen Konten. Bei [Hostinger](/de/coupons/hostinger) entscheidet vor allem die Serververwaltung: Hostinger im verwalteten Tarif oder Sie selbst beim VPS. In unserem Test im brasilianischen Warenkorb gab SONAR20 20 % auf den VPS und wurde bei der verwalteten Option abgelehnt."
+          "Paperclip organisiert Teams aus KI-Agenten mit Rollen, Zielen, Budgets und Freigaben, verbunden mit den Modellen über Ihre eigenen Konten. Bei [Hostinger](/de/coupons/hostinger) entscheidet vor allem die Serververwaltung: Hostinger im verwalteten Tarif oder Sie selbst beim VPS. In unserem Test gab SONAR20 20 % auf den VPS und wurde bei der verwalteten Option abgelehnt."
         ]
       },
       {
@@ -139115,7 +139115,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Gutscheincode SONAR20",
         "paragraphs": [
-          "Geben Sie **SONAR20** im Feld \"Have a coupon code?\" im Warenkorb ein: 20 % im ersten Zeitraum eines berechtigten Neukaufs, auch mit bestehendem Konto. Bei Laufzeiten von 12, 24 und 48 Monaten greifen die 20 %; bei Tarifen mit 1 Monat hängt die Annahme vom Tarif ab, prüfen Sie daher vor der Zahlung die Zeile \"Coupon applied\" im Warenkorb. Domainregistrierung ist ausgeschlossen, und die Verlängerung wird zum Listenpreis ohne Rabatt berechnet. Bei der verwalteten Option wurde der Code in unserem Test im brasilianischen Warenkorb für APP 1 mit 24 Monaten abgelehnt. Bedingungen stehen auf der [Hostinger-Seite](/de/coupons/hostinger). Wo Sie den Code einfügen, steht unter [so verwenden Sie den Code SONAR20](/de/reviews/hostinger-gutschein-empfehlungscode)."
+          "Geben Sie **SONAR20** im Feld \"Have a coupon code?\" im Warenkorb ein: 20 % im ersten Zeitraum eines berechtigten Neukaufs, auch mit bestehendem Konto. Bei Laufzeiten von 12, 24 und 48 Monaten greifen die 20 %; bei Tarifen mit 1 Monat hängt die Annahme vom Tarif ab, prüfen Sie daher vor der Zahlung die Zeile \"Coupon applied\" im Warenkorb. Domainregistrierung ist ausgeschlossen, und die Verlängerung wird zum Listenpreis ohne Rabatt berechnet. Bei der verwalteten Option wurde der Code in unserem Test für APP 1 mit 24 Monaten abgelehnt. Bedingungen stehen auf der [Hostinger-Seite](/de/coupons/hostinger). Wo Sie den Code einfügen, steht unter [so verwenden Sie den Code SONAR20](/de/reviews/hostinger-gutschein-empfehlungscode)."
         ]
       },
       {
@@ -139140,7 +139140,7 @@ const reviewsChunk0: unknown[] = [
           "Ist Paperclip vertrauenswürdig? Überprüfen lässt sich, dass der Code öffentlich ist, dass das Repository das Paperclip-Team (Paperclip Labs, Inc. im Copyright-Hinweis) als Verantwortlichen nennt und dass Sicherheitslücken über einen offiziellen Kanal auf GitHub gemeldet werden.",
           "Braucht man einen API-Schlüssel? In den meisten Fällen ja. Beim verwalteten Angebot akzeptiert Hostinger einen API-Schlüssel von OpenAI, Anthropic, Gemini oder Cursor oder ein aktives ChatGPT-Abonnement. Beim VPS verlangt die Seite, dass man eigene Schlüssel mitbringt. Auf dem Computer akzeptiert die README auch das Abonnement von Claude oder Codex, ohne API-Schlüssel.",
           "Läuft es mit Ollama? Das hängt vom Agenten ab, den Sie verbinden. Die README von Paperclip nennt Ollama nicht, ein Programm, um ein KI-Modell auf dem eigenen Computer auszuführen. OpenClaw dokumentiert zum Beispiel lokale Modelle; bei Paperclip liegt das Modell beim Agenten, den Sie verbinden.",
-          "Gilt SONAR20 bei der verwalteten Option? In unserem Test nicht: Im brasilianischen Warenkorb für APP 1 mit 24 Monaten kam der Code als ungültig zurück. Beim VPS wurden die 20 % angewendet.",
+          "Gilt SONAR20 bei der verwalteten Option? In unserem Test nicht: Bei APP 1 mit 24 Monaten kam der Code als ungültig zurück. Beim VPS wurden die 20 % angewendet.",
           "Gilt SONAR20 auch für Personen, die schon Hostinger-Kunden sind? Ja, bei einem Neukauf: Wer bereits ein Konto hat und einen neuen Tarif oder ein neues Produkt abschließt, erhält ebenfalls die 20 %. Die Verlängerung eines Tarifs, den Sie schon haben, wird zum Listenpreis berechnet, ohne Rabatt."
         ]
       }
@@ -139226,7 +139226,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Risposta rapida",
         "paragraphs": [
-          "Paperclip organizza squadre di agenti IA con ruoli, obiettivi, budget e approvazioni, collegate ai modelli con i tuoi account. Su [Hostinger](/it/coupons/hostinger) la scelta principale riguarda chi gestisce il server: Hostinger nel piano gestito o tu sul VPS. Nel nostro test nel carrello brasiliano, SONAR20 ha dato il 20% sul VPS ed è stato rifiutato sul gestito."
+          "Paperclip organizza squadre di agenti IA con ruoli, obiettivi, budget e approvazioni, collegate ai modelli con i tuoi account. Su [Hostinger](/it/coupons/hostinger) la scelta principale riguarda chi gestisce il server: Hostinger nel piano gestito o tu sul VPS. Nel nostro test, SONAR20 ha dato il 20% sul VPS ed è stato rifiutato sul gestito."
         ]
       },
       {
@@ -139340,7 +139340,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Codice SONAR20",
         "paragraphs": [
-          "Inserisci **SONAR20** nel campo \"Have a coupon code?\" del carrello: 20% sul primo periodo di un nuovo acquisto idoneo, anche con account esistente. Sui cicli da 12, 24 e 48 mesi il 20% si applica; sui piani da 1 mese l'accettazione dipende dal piano, quindi controlla la riga \"Coupon applied\" nel carrello prima di pagare. La registrazione di domini è esclusa e il rinnovo si paga al prezzo di listino, senza sconto. Sul gestito, il codice è stato rifiutato nel nostro test nel carrello brasiliano dell'APP 1 da 24 mesi. Consulta le condizioni nella [pagina Hostinger](/it/coupons/hostinger). Dove incollare il codice è spiegato in [come usare il codice SONAR20](/it/reviews/coupon-hostinger-codice-invito)."
+          "Inserisci **SONAR20** nel campo \"Have a coupon code?\" del carrello: 20% sul primo periodo di un nuovo acquisto idoneo, anche con account esistente. Sui cicli da 12, 24 e 48 mesi il 20% si applica; sui piani da 1 mese l'accettazione dipende dal piano, quindi controlla la riga \"Coupon applied\" nel carrello prima di pagare. La registrazione di domini è esclusa e il rinnovo si paga al prezzo di listino, senza sconto. Sul gestito, il codice è stato rifiutato nel nostro test dell'APP 1 da 24 mesi. Consulta le condizioni nella [pagina Hostinger](/it/coupons/hostinger). Dove incollare il codice è spiegato in [come usare il codice SONAR20](/it/reviews/coupon-hostinger-codice-invito)."
         ]
       },
       {
@@ -139365,7 +139365,7 @@ const reviewsChunk0: unknown[] = [
           "Paperclip è affidabile? Si può verificare che il codice è pubblico, che il repository indica il team Paperclip (Paperclip Labs, Inc. nell’avviso di copyright) come responsabile, e che le falle di sicurezza si segnalano tramite un canale ufficiale su GitHub.",
           "Serve una chiave API? Nella maggior parte dei casi, sì. Sul gestito, Hostinger accetta una chiave API di OpenAI, Anthropic, Gemini o Cursor, oppure un abbonamento ChatGPT attivo. Sul VPS, la pagina chiede di portare le proprie chiavi. Sul computer, il README accetta anche l’abbonamento a Claude o a Codex, senza chiave API.",
           "Funziona con Ollama? Dipende dall’agente che colleghi. Il README di Paperclip non cita Ollama, un programma per far girare un modello IA sul proprio computer. OpenClaw, per esempio, documenta modelli locali; in Paperclip, il modello resta all’agente che colleghi.",
-          "SONAR20 vale sul gestito? Non nel nostro test: nel carrello brasiliano dell'APP 1 da 24 mesi, il codice è tornato come non valido. Sul VPS, il 20% è stato applicato.",
+          "SONAR20 vale sul gestito? Non nel nostro test: sull'APP 1 da 24 mesi, il codice è tornato come non valido. Sul VPS, il 20% è stato applicato.",
           "SONAR20 vale per chi è già cliente di Hostinger? Sì, sugli acquisti nuovi: chi ha già un account e sottoscrive un piano o un prodotto nuovo ottiene comunque il 20%. Il rinnovo di un piano che hai già si paga al prezzo di listino, senza sconto."
         ]
       }
@@ -139452,7 +139452,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Réponse rapide",
         "paragraphs": [
-          "Paperclip organise des équipes d’agents d’IA avec des rôles, des objectifs, des budgets et des approbations, reliées aux modèles par vos propres comptes. Chez [Hostinger](/fr/coupons/hostinger), le choix principal porte sur la gestion du serveur : Hostinger dans l’offre gérée, ou vous sur un VPS. Dans notre test sur le panier brésilien, SONAR20 a donné 20 % sur le VPS et a été refusé sur le géré."
+          "Paperclip organise des équipes d’agents d’IA avec des rôles, des objectifs, des budgets et des approbations, reliées aux modèles par vos propres comptes. Chez [Hostinger](/fr/coupons/hostinger), le choix principal porte sur la gestion du serveur : Hostinger dans l’offre gérée, ou vous sur un VPS. Dans notre test, SONAR20 a donné 20 % sur le VPS et a été refusé sur le géré."
         ]
       },
       {
@@ -139566,7 +139566,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Code SONAR20",
         "paragraphs": [
-          "Saisissez **SONAR20** dans le champ \"Have a coupon code?\" du panier : 20 % sur la première période d'un nouvel achat éligible, y compris avec un compte existant. Sur les durées de 12, 24 et 48 mois, les 20 % s'appliquent ; sur les offres d'1 mois, l'acceptation dépend de l'offre, donc vérifiez la ligne \"Coupon applied\" du panier avant de payer. L'enregistrement de domaines est exclu et le renouvellement est facturé au prix catalogue, sans réduction. En géré, le code a été refusé dans notre test sur le panier brésilien de l'APP 1 sur 24 mois. Consultez les conditions sur la [page Hostinger](/fr/coupons/hostinger). Où coller le code est expliqué dans [comment utiliser le code SONAR20](/fr/reviews/code-promo-hostinger-parrainage)."
+          "Saisissez **SONAR20** dans le champ \"Have a coupon code?\" du panier : 20 % sur la première période d'un nouvel achat éligible, y compris avec un compte existant. Sur les durées de 12, 24 et 48 mois, les 20 % s'appliquent ; sur les offres d'1 mois, l'acceptation dépend de l'offre, donc vérifiez la ligne \"Coupon applied\" du panier avant de payer. L'enregistrement de domaines est exclu et le renouvellement est facturé au prix catalogue, sans réduction. En géré, le code a été refusé dans notre test sur l'APP 1 de 24 mois. Consultez les conditions sur la [page Hostinger](/fr/coupons/hostinger). Où coller le code est expliqué dans [comment utiliser le code SONAR20](/fr/reviews/code-promo-hostinger-parrainage)."
         ]
       },
       {
@@ -139591,7 +139591,7 @@ const reviewsChunk0: unknown[] = [
           "Paperclip est-il fiable ? On peut vérifier que le code est public, que le dépôt désigne l’équipe Paperclip (Paperclip Labs, Inc. dans la mention de copyright) comme responsable, et que les failles de sécurité sont signalées par un canal officiel sur GitHub.",
           "Faut-il une clé d’API ? Dans la plupart des cas, oui. Sur le géré, Hostinger accepte une clé d’API d’OpenAI, d’Anthropic, de Gemini ou de Cursor, ou un abonnement ChatGPT actif. Sur le VPS, la page demande d’apporter vos propres clés. Sur l’ordinateur, le README accepte aussi l’abonnement Claude ou Codex, sans clé d’API.",
           "Fonctionne-t-il avec Ollama ? Cela dépend de l’agent que vous connectez. Le README de Paperclip ne cite pas Ollama, un programme pour faire tourner un modèle d’IA sur son propre ordinateur. OpenClaw, par exemple, documente des modèles locaux ; dans Paperclip, le modèle reste du côté de l’agent que vous connectez.",
-          "SONAR20 fonctionne-t-il en géré ? Pas dans notre test : sur le panier brésilien de l'APP 1 sur 24 mois, le code est revenu comme invalide. Sur le VPS, les 20 % ont été appliqués.",
+          "SONAR20 fonctionne-t-il en géré ? Pas dans notre test : sur l'APP 1 de 24 mois, le code est revenu comme invalide. Sur le VPS, les 20 % ont été appliqués.",
           "Le SONAR20 vaut-il pour qui est déjà client de Hostinger ? Oui, sur un nouvel achat : qui a déjà un compte et souscrit un forfait ou un produit nouveau obtient aussi les 20 %. Le renouvellement du forfait que vous avez déjà est facturé au prix catalogue, sans réduction."
         ]
       }
@@ -139677,7 +139677,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Quick answer",
         "paragraphs": [
-          "Paperclip organizes teams of AI agents with roles, goals, budgets and approvals, connected to models through your own accounts. On [Hostinger](/en/coupons/hostinger), the main choice is who manages the server: Hostinger on managed hosting, or you on a VPS. In our test in the Brazilian cart, SONAR20 gave 20% on the VPS and was rejected on managed."
+          "Paperclip organizes teams of AI agents with roles, goals, budgets and approvals, connected to models through your own accounts. On [Hostinger](/en/coupons/hostinger), the main choice is who manages the server: Hostinger on managed hosting, or you on a VPS. In our test, SONAR20 gave 20% on the VPS and was rejected on managed."
         ]
       },
       {
@@ -139791,7 +139791,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "SONAR20 coupon",
         "paragraphs": [
-          "Enter **SONAR20** in the \"Have a coupon code?\" field in the cart: 20% off the first period of an eligible new purchase, including with an existing account. On 12-, 24- and 48-month terms the 20% applies; on 1-month plans acceptance depends on the plan, so check the \"Coupon applied\" line in the cart before paying. Domain registration is excluded and renewal is charged at the list price, with no discount. On managed, the code was rejected in our test in the Brazilian cart for APP 1 on a 24-month term. See the [Hostinger coupon page](/en/coupons/hostinger) for conditions. Where to paste the code is covered in [how to use the SONAR20 coupon](/en/reviews/hostinger-coupon-code-referral)."
+          "Enter **SONAR20** in the \"Have a coupon code?\" field in the cart: 20% off the first period of an eligible new purchase, including with an existing account. On 12-, 24- and 48-month terms the 20% applies; on 1-month plans acceptance depends on the plan, so check the \"Coupon applied\" line in the cart before paying. Domain registration is excluded and renewal is charged at the list price, with no discount. On managed, the code was rejected in our test for APP 1 on a 24-month term. See the [Hostinger coupon page](/en/coupons/hostinger) for conditions. Where to paste the code is covered in [how to use the SONAR20 coupon](/en/reviews/hostinger-coupon-code-referral)."
         ]
       },
       {
@@ -139816,7 +139816,7 @@ const reviewsChunk0: unknown[] = [
           "Is Paperclip reliable? What you can verify is that the code is public, that the repository names the Paperclip team (Paperclip Labs, Inc. in the copyright notice) as responsible, and that security flaws are reported through an official channel on GitHub.",
           "Does it need an API key? In most cases, yes. On managed, Hostinger accepts an API key from OpenAI, Anthropic, Gemini or Cursor, or an active ChatGPT subscription. On the VPS, the page asks you to bring your own keys. On your computer, the README also accepts a Claude or Codex subscription, without an API key.",
           "Does it run with Ollama? It depends on the agent you connect. Paperclip’s README does not mention Ollama, a program for running an AI model on your own computer. OpenClaw, for example, documents local models; in Paperclip, the model stays with the agent you connect.",
-          "Does SONAR20 work on managed? Not in our test: in the Brazilian cart for APP 1 on a 24-month term, the code came back as invalid. On the VPS, the 20% applied.",
+          "Does SONAR20 work on managed? Not in our test: for APP 1 on a 24-month term, the code came back as invalid. On the VPS, the 20% applied.",
           "Does SONAR20 work for people who are already Hostinger customers? Yes, on a new purchase: if you already have an account and buy a new plan or product, you also get the 20%. The renewal of a plan you already have is charged at the list price, with no discount."
         ]
       }
@@ -140240,7 +140240,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "쿠폰 SONAR20",
         "paragraphs": [
-          "장바구니의 \"Have a coupon code?\" 입력란에 **SONAR20**을 입력하세요. 적용 대상 신규 구매의 첫 기간 20% 할인이며, 기존 계정도 가능합니다. 12·24·48개월 주기에는 20%가 적용됩니다. 1개월 플랜은 플랜에 따라 적용 여부가 다르니, 결제 전에 장바구니의 \"Coupon applied\" 줄을 확인하세요. 도메인 등록은 제외되며 갱신은 정가로 청구되어 할인이 없습니다. 조건은 [호스팅어 쿠폰 페이지](/ko/coupons/hostinger)에서 확인하세요. 관리형 앱에서는 우리 테스트(브라질 장바구니, APP 1, 24개월)에서 코드가 거부됐습니다. 코드를 붙여 넣는 위치는 [쿠폰 SONAR20 사용법](/ko/reviews/hostinger-referral-code-ko)에 있습니다."
+          "장바구니의 \"Have a coupon code?\" 입력란에 **SONAR20**을 입력하세요. 적용 대상 신규 구매의 첫 기간 20% 할인이며, 기존 계정도 가능합니다. 12·24·48개월 주기에는 20%가 적용됩니다. 1개월 플랜은 플랜에 따라 적용 여부가 다르니, 결제 전에 장바구니의 \"Coupon applied\" 줄을 확인하세요. 도메인 등록은 제외되며 갱신은 정가로 청구되어 할인이 없습니다. 조건은 [호스팅어 쿠폰 페이지](/ko/coupons/hostinger)에서 확인하세요. 관리형 앱에서는 우리 테스트(APP 1, 24개월)에서 코드가 거부됐습니다. 코드를 붙여 넣는 위치는 [쿠폰 SONAR20 사용법](/ko/reviews/hostinger-referral-code-ko)에 있습니다."
         ]
       },
       {
@@ -140265,7 +140265,7 @@ const reviewsChunk0: unknown[] = [
           "Paperclip은 믿을 만한가요? 확인할 수 있는 것은 코드가 공개되어 있다는 점, 저장소가 Paperclip 팀(저작권 표기로는 Paperclip Labs, Inc.)을 책임자로 밝힌다는 점, 보안 결함은 GitHub의 공식 창구로 신고된다는 점입니다.",
           "API 키가 필요한가요? 대부분의 경우 필요합니다. 관리형에서는 OpenAI, Anthropic, Gemini, Cursor 중 하나의 API 키 또는 활성 ChatGPT 구독을 쓸 수 있습니다. VPS에서는 페이지가 자신의 키를 가져오라고 안내합니다. 컴퓨터에서는 README에 따라 Claude나 Codex 구독으로도 API 키 없이 쓸 수 있습니다.",
           "Ollama와 함께 작동하나요? 연결하는 에이전트에 따라 다릅니다. Paperclip의 README에는 AI 모델을 컴퓨터에서 직접 실행하는 프로그램인 Ollama가 언급되어 있지 않습니다. 예를 들어 OpenClaw는 로컬 모델을 문서화하고 있지만, Paperclip에서 모델은 연결한 에이전트 쪽에 있습니다.",
-          "SONAR20이 관리형에서도 되나요? 우리 테스트에서는 안 됐습니다. 브라질 장바구니의 APP 1, 24개월에서 코드가 유효하지 않다고 나왔습니다. VPS에서는 20%가 적용됐습니다.",
+          "SONAR20이 관리형에서도 되나요? 우리 테스트에서는 안 됐습니다. APP 1, 24개월에서 코드가 유효하지 않다고 나왔습니다. VPS에서는 20%가 적용됐습니다.",
           "SONAR20은 Hostinger의 기존 고객도 쓸 수 있나요? 네, 신규 구매에서는 가능합니다. 이미 계정이 있어도 새 플랜이나 제품을 계약하면 20% 할인을 받습니다. 이미 쓰고 있는 플랜의 갱신은 할인 없이 정가로 청구됩니다."
         ]
       }
@@ -141070,7 +141070,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Respuesta rápida",
         "paragraphs": [
-          "Paperclip organiza equipos de agentes de IA con roles, metas, presupuesto y aprobaciones, conectados a los modelos con tus propias cuentas. En [Hostinger](/es/coupons/hostinger), la decisión principal es quién administra el servidor: Hostinger en el gestionado o tú en un VPS. En nuestra prueba en el carrito brasileño, SONAR20 dio 20 % en el VPS y se rechazó en el gestionado."
+          "Paperclip organiza equipos de agentes de IA con roles, metas, presupuesto y aprobaciones, conectados a los modelos con tus propias cuentas. En [Hostinger](/es/coupons/hostinger), la decisión principal es quién administra el servidor: Hostinger en el gestionado o tú en un VPS. En nuestra prueba, SONAR20 dio 20 % en el VPS y se rechazó en el gestionado."
         ]
       },
       {
@@ -141184,7 +141184,7 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Cupón SONAR20",
         "paragraphs": [
-          "Introduce **SONAR20** en el campo \"Have a coupon code?\" del carrito: 20 % en el primer periodo de una compra nueva elegible, también con cuenta existente. En los ciclos de 12, 24 y 48 meses entran los 20 %; en los planes de 1 mes la aceptación depende del plan, así que comprueba la línea \"Coupon applied\" del carrito antes de pagar. El registro de dominios queda fuera y la renovación se cobra al precio de lista, sin descuento. En el gestionado, el código se rechazó en nuestra prueba en el carrito brasileño del APP 1 de 24 meses. Consulta las condiciones en la [página de Hostinger](/es/coupons/hostinger). Dónde pegar el código está en [cómo usar el cupón SONAR20](/es/reviews/cupon-hostinger-codigo-de-referido)."
+          "Introduce **SONAR20** en el campo \"Have a coupon code?\" del carrito: 20 % en el primer periodo de una compra nueva elegible, también con cuenta existente. En los ciclos de 12, 24 y 48 meses entran los 20 %; en los planes de 1 mes la aceptación depende del plan, así que comprueba la línea \"Coupon applied\" del carrito antes de pagar. El registro de dominios queda fuera y la renovación se cobra al precio de lista, sin descuento. En el gestionado, el código se rechazó en nuestra prueba del APP 1 de 24 meses. Consulta las condiciones en la [página de Hostinger](/es/coupons/hostinger). Dónde pegar el código está en [cómo usar el cupón SONAR20](/es/reviews/cupon-hostinger-codigo-de-referido)."
         ]
       },
       {
@@ -141209,7 +141209,7 @@ const reviewsChunk0: unknown[] = [
           "¿Paperclip es confiable? Se puede comprobar que el código es público, que el repositorio indica al equipo de Paperclip (Paperclip Labs, Inc. en el aviso de copyright) como responsable, y que las fallas de seguridad se reportan por un canal oficial en GitHub.",
           "¿Necesita clave de API? En la mayoría de los casos, sí. En el gestionado, Hostinger acepta una clave de API de OpenAI, Anthropic, Gemini o Cursor, o una suscripción activa de ChatGPT. En el VPS, la página pide que traigas tus claves. En la computadora, el README también acepta la suscripción de Claude o de Codex, sin clave de API.",
           "¿Funciona con Ollama? Depende del agente que conectes. El README de Paperclip no menciona Ollama, un programa para ejecutar un modelo de IA en la propia computadora. OpenClaw, por ejemplo, documenta modelos locales; en Paperclip, el modelo queda con el agente que conectes.",
-          "¿SONAR20 vale en el gestionado? No en nuestra prueba: en el carrito brasileño del APP 1 de 24 meses, el código volvió como inválido. En el VPS, el 20 % se aplicó.",
+          "¿SONAR20 vale en el gestionado? No en nuestra prueba: en el APP 1 de 24 meses, el código volvió como inválido. En el VPS, el 20 % se aplicó.",
           "¿El SONAR20 vale para quien ya es cliente de Hostinger? Sí, en compra nueva: quien ya tiene cuenta y contrata un plan o producto nuevo también obtiene el 20 %. La renovación de un plan que ya tienes se cobra al precio de lista, sin descuento."
         ]
       }
@@ -262999,7 +262999,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-vpn-remboursement-resilier",
     "locale": "fr",
     "translationKey": "proton-vpn-reembolso",
-    "title": "Comment résilier Proton VPN et se faire rembourser ?",
+    "title": "Comment résilier Proton VPN et demander un remboursement ?",
     "seoTitle": "Proton VPN : résilier et demander un remboursement",
     "type": "Guide pratique",
     "category": "guias-praticos-utilidade",
@@ -292914,7 +292914,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quick answer",
         "paragraphs": [
-          "On the order pages we read for Carson City (US) and Exeter (UK), [Starlink](/en/coupons/starlink) had no contract: the kit is a rental at $0 upfront and $0 a month (£0 in the UK), and you return it if you cancel. The monthly prices shown are the regular ones and have no fixed duration, and Starlink may update pricing with 30 days' notice. If you cancel and return the kit undamaged within 30 days of the payment due date, the offer refunds the kit and the first month. It is not the same everywhere: in Brazil and Mexico, a subsidised kit can come with a 12-month term.",
+          "On the order pages we read for Carson City (US) and Exeter (UK), [Starlink](/en/coupons/starlink) had no contract: the kit is a rental at $0 upfront and $0 a month (£0 in the UK), and you return it if you cancel. The monthly prices shown are the regular ones and have no fixed duration, and Starlink may update pricing with 30 days' notice. If you cancel and return the kit undamaged within 30 days of the payment due date, the offer refunds the kit and the first month. It is not the same everywhere: in Mexico, a subsidised kit can come with a 12-month term.",
           "New customers can get a $100 bill credit in the US or £40 in the UK. Open our referral link before you order, check that the reward is shown, and keep your eligible subscription paid and active for two full billing cycles. Confirm the reward on your order."
         ],
         "links": [
@@ -293024,7 +293024,7 @@ const reviewsChunk2: unknown[] = [
           "To ask for the refund of the kit and the first month under the offer, cancel the service and return the equipment undamaged within 30 days of the payment due date shown on that order.",
           "Cancelling the subscription stops future charges according to the billing cycle. Through Starlink support, check how to open the kit return too, and keep the shipping receipt.",
           "The [Starlink referral](/en/coupons/starlink) link opens the same order on the official site. Check the rental and return terms on your own order summary before you pay.",
-          "A rental is not universal. In some countries, such as Brazil and Mexico, the kit is bought, and a subsidised kit can come with a 12-month term and an early termination fee after the 30 days. That is why the order summary for your own address is the one that counts."
+          "A rental is not universal. In some countries, such as Mexico, the kit is bought, and a subsidised kit can come with a 12-month term and an early termination fee after the 30 days. That is why the order summary for your own address is the one that counts."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-kit-standard-oficial.webp",
@@ -293094,7 +293094,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Frequently asked questions",
         "bullets": [
           "Does Starlink have a discount code? No. Starlink has no coupon: through Cecília's referral link, a new subscriber gets $100 in the US and £40 in the UK after two full paid billing cycles, as a credit on the bill, and the person who referred gets the same amount.",
-          "Does Starlink have a contract? On the pages we read in Carson City and Exeter, no: the kit was a rental at $0 upfront and $0 a month, and the UK page said \"No contracts\". In Brazil and Mexico, a subsidised kit can carry a 12-month term. Confirm the terms on the summary of your own order.",
+          "Does Starlink have a contract? On the pages we read in Carson City and Exeter, no: the kit was a rental at $0 upfront and $0 a month, and the UK page said \"No contracts\". In Mexico, a subsidised kit can carry a 12-month term. Confirm the terms on the summary of your own order.",
           "What is the fee to cancel Starlink? We did not see an early cancellation fee on the US and UK pages. You do have to return the rented hardware if you cancel. Check the summary of your order before you confirm.",
           "Can I cancel Starlink at any time? You can request it from your account. Cancelling stops future charges, and you have to return the rented hardware.",
           "Do I have to send the Starlink kit back? Yes. The page says that if you cancel service, you will have to return your Starlink hardware rental.",
@@ -296403,7 +296403,7 @@ const reviewsChunk2: unknown[] = [
           "Pour demander le remboursement du kit et du premier mois dans les conditions de l'offre, annulez le service et renvoyez le matériel en bon état dans les 30 jours.",
           "Annuler l'abonnement arrête les prélèvements à venir selon le cycle. Avec le support de Starlink, vérifiez comment lancer aussi le retour du kit et gardez la preuve d'expédition.",
           "Le [lien de parrainage Starlink](/fr/coupons/starlink) ouvre la même commande sur le site officiel. Vérifiez la politique de retour sur le récapitulatif avant de payer.",
-          "La location n'est pas universelle : dans d'autres pays, comme le Brésil ou le Mexique, le kit s'achète, et un kit subventionné peut s'accompagner d'une durée de 12 mois et de frais de résiliation. Seul le récapitulatif de votre adresse fait foi."
+          "La location n'est pas universelle : dans d'autres pays, comme le Mexique, le kit s'achète, et un kit subventionné peut s'accompagner d'une durée de 12 mois et de frais de résiliation. Seul le récapitulatif de votre adresse fait foi."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-kit-standard-oficial.webp",
@@ -298084,7 +298084,7 @@ const reviewsChunk2: unknown[] = [
           "Die Bestellseite nennt eine Frist von 30 Tagen. Um die Erstattung von Kit und erstem Monat unter den Bedingungen des Angebots zu erhalten, kündigen Sie den Dienst und senden das Kit innerhalb dieser Frist unbeschädigt zurück.",
           "Die Kündigung des Abonnements stoppt die künftigen Abbuchungen im Rahmen des Abrechnungszyklus. Klären Sie mit dem Starlink-Support, wie Sie auch die Rückgabe des Kits einleiten, und bewahren Sie den Versandbeleg auf.",
           "Der Link der [Starlink-Empfehlung](/de/coupons/starlink) führt zur selben Bestellung auf der offiziellen Seite. Die Rückgabebedingungen prüfen Sie dort, bevor Sie bezahlen.",
-          "Eine Miete gibt es nicht überall. In anderen Ländern, etwa in Brasilien oder Mexiko, wird das Kit gekauft, und ein gefördertes Kit kann mit 12 Monaten Laufzeit und einer Gebühr für den vorzeitigen Ausstieg kommen. Maßgeblich ist immer die Zusammenfassung Ihrer eigenen Bestellung."
+          "Eine Miete gibt es nicht überall. In anderen Ländern, etwa in Mexiko, wird das Kit gekauft, und ein gefördertes Kit kann mit 12 Monaten Laufzeit und einer Gebühr für den vorzeitigen Ausstieg kommen. Maßgeblich ist immer die Zusammenfassung Ihrer eigenen Bestellung."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-kit-standard-oficial.webp",
@@ -299760,7 +299760,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "La restituzione del kit",
         "paragraphs": [
           "L'ordine dice che il kit è a noleggio e che, se annulli il servizio, devi restituirlo. Oltre ai 30 giorni di Starlink vale il diritto di recesso previsto dalla legge per i contratti a distanza, di cui trovi il termine nelle condizioni dell'ordine. Fai attenzione alla tempistica e conserva la ricevuta di spedizione.",
-          "In altri paesi, come il Brasile o il Messico, il kit si compra, e un kit con sconto può essere legato a 12 mesi con una penale di uscita. Per questo conta solo il riepilogo del tuo ordine.",
+          "In altri paesi, come il Messico, il kit si compra, e un kit con sconto può essere legato a 12 mesi con una penale di uscita. Per questo conta solo il riepilogo del tuo ordine.",
           "Il link dell'[invito Starlink](/it/coupons/starlink) porta allo stesso ordine sul sito ufficiale. Le condizioni di restituzione si controllano lì, prima di pagare."
         ],
         "image": {
@@ -303020,7 +303020,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "나라마다 다른 세 가지 방식",
         "paragraphs": [
-          "스타링크에는 전 세계 공통의 계약 규칙이 없습니다. 한국처럼 키트를 구매하고 끝나는 나라가 있고, 미국이나 일본처럼 키트를 0원에 빌려 쓰다가 취소할 때 돌려주는 나라가 있습니다. 브라질과 멕시코에서는 지원금이 붙은 키트를 받는 대신 12개월 계약과 중도 해지 비용이 붙을 수 있습니다.",
+          "스타링크에는 전 세계 공통의 계약 규칙이 없습니다. 한국처럼 키트를 구매하고 끝나는 나라가 있고, 미국이나 일본처럼 키트를 0원에 빌려 쓰다가 취소할 때 돌려주는 나라가 있습니다. 멕시코에서는 12개월 계약이 붙기도 합니다.",
           "한국에서 보인 것은 첫 번째, 구매 방식입니다. 다른 주소나 앞으로의 화면에서도 같다는 보장은 없으니, 결제 전에 내 주문 요약의 장비 줄을 읽으세요."
         ]
       },
@@ -303098,7 +303098,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "자주 묻는 질문",
         "bullets": [
           "스타링크에 할인 코드가 있나요? 없습니다. 스타링크에는 쿠폰이 없습니다. 세실리아의 추천 링크로 가입하면 두 번의 월 결제 주기를 완납한 뒤 청구서 크레딧으로 보상을 받고, 추천한 사람도 같은 금액을 받습니다. 금액은 국가마다 다르며, 예를 들어 한국에서는 65,000원입니다.",
-          "스타링크에 약정이 있나요? 서울 주문 화면에서 키트는 구매 방식이었고, 약정 기간이나 위약금 문구는 보이지 않았습니다. 브라질 같은 나라에서는 지원금이 붙은 키트에 12개월 계약이 붙기도 하니, 결제 전에 내 주문 요약을 읽으세요.",
+          "스타링크에 약정이 있나요? 서울 주문 화면에서 키트는 구매 방식이었고, 약정 기간이나 위약금 문구는 보이지 않았습니다. 멕시코 같은 나라에서는 12개월 계약이 붙기도 하니, 결제 전에 내 주문 요약을 읽으세요.",
           "스타링크를 해지하면 위약금이 있나요? 한국 주문 화면에서는 위약금 문구를 확인하지 못했습니다. 본인 주문의 조건을 읽은 뒤 해지하세요.",
           "스타링크는 언제든 해지할 수 있나요? 계정에서 취소를 신청할 수 있고, 청구일 00:00 UTC 전에 해야 이번 주기에 반영됩니다.",
           "스타링크 키트는 임대인가요, 구매인가요? 한국에서는 구매입니다. 미니는 ₩160,000, 스탠다드 4 X는 ₩275,000이며 임대 키트는 없었습니다.",
@@ -317975,7 +317975,7 @@ const reviewsChunk2: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "OpenClaw على Hostinger: مع SONAR20 يكون VPS أرخص في أول 24 شهرًا، والمُدار يتجدد بسعر أقل، ولمن يناسب كل منهما.",
+    "description": "OpenClaw على Hostinger: المُدار أرخص في أول 24 شهرًا وعند التجديد حتى مع SONAR20 على VPS، ولمن يناسب كل منهما.",
     "metaDescription": "SONAR20 يمنح خصم 20% على VPS في Hostinger. OpenClaw مُدار أم VPS: أرصدة الذكاء الاصطناعي وTelegram وWhatsApp، ومن يتولى الخادم.",
     "publishedAt": "21 نوفمبر 2026",
     "publishedAtISO": "2026-11-21",
@@ -317991,7 +317991,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "الإجابة السريعة",
         "paragraphs": [
-          "اختر الخيار المُدار إن أردت تشغيل المساعد دون رعاية خادم، واختر VPS إن أردت تثبيت برامج أخرى على الخادم نفسه وإدارة الإعداد بنفسك (للمُدار أيضًا صلاحية root عبر SSH ووحدة التحكم على الويب). في اختبارنا، منح SONAR20 خصم 20% على VPS ورُفض في المُدار. وفي سلة البرازيل كان VPS مع SONAR20 أرخص في أول 24 شهرًا، بينما يتجدد المُدار بسعر أقل. المهم هو الصيانة."
+          "اختر الخيار المُدار إن أردت تشغيل المساعد دون رعاية خادم، واختر VPS إن أردت تثبيت برامج أخرى على الخادم نفسه وإدارة الإعداد بنفسك (للمُدار أيضًا صلاحية root عبر SSH ووحدة التحكم على الويب). في اختبارنا، منح SONAR20 خصم 20% على VPS ورُفض في المُدار. وبعملات مثل الدولار واليورو يكون المُدار أرخص في أول 24 شهرًا وعند التجديد، حتى مع SONAR20 على VPS. المهم هو الصيانة."
         ]
       },
       {
@@ -318112,14 +318112,14 @@ const reviewsChunk2: unknown[] = [
         ],
         "postParagraphs": [
           "**اختر VPS إن:** أردت صلاحية root كاملة وتشغيل برامج أخرى على الخادم نفسه، مثل موقع أو n8n؛ أو كنت تعرف الخوادم أو تريد أن تتعلم وتقبل تحديث النظام وتأمينه؛ أو احتجت إلى ذاكرة وقرص أكبر: تتراوح خطط KVM من 4 GB إلى 32 GB من الذاكرة.",
-          "**إن ترددت فابدأ بالمُدار.** فهو لا يتطلب معرفة بالخوادم ويتجدد بسعر أقل؛ أما VPS فيكون أرخص فقط في أول 24 شهرًا مع SONAR20."
+          "**إن ترددت فابدأ بالمُدار.** فهو لا يتطلب معرفة بالخوادم وهو أرخص في أول 24 شهرًا وعند التجديد، حتى مع SONAR20 على VPS."
         ],
-        "emphasis": "بحسب الجدول، لمن يريد تشغيل OpenClaw دون رعاية خادم، الاختيار هو المُدار: مع SONAR20 يكون VPS (KVM 1) أرخص في أول 24 شهرًا، لكن المُدار يتجدد بسعر أقل، وHostinger تتولى التحديثات والأمان، بينما يقعان معًا على عاتقك في VPS."
+        "emphasis": "بحسب الجدول، لمن يريد تشغيل OpenClaw دون رعاية خادم، الاختيار هو المُدار: فهو أرخص في أول 24 شهرًا وعند التجديد حتى مع SONAR20 على VPS (KVM 1)، وHostinger تتولى التحديثات والأمان، بينما يقعان معًا على عاتقك في VPS."
       },
       {
         "heading": "كود الخصم SONAR20",
         "paragraphs": [
-          "أدخل **SONAR20** في السلة للحصول على خصم 20% على الفترة الأولى من عملية شراء جديدة مؤهلة، بما في ذلك مع حساب قائم. في الفترات 12 و24 و48 شهرًا يُطبَّق الخصم 20%؛ وفي خطط الشهر الواحد يعتمد القبول على الخطة، لذا تحقق من سطر \"Coupon applied\" في السلة قبل أن تدفع. تسجيل النطاقات وتجديدها مستثنيان؛ ويُحاسَب التجديد بسعر القائمة. في المُدار، ظهر الكود غير صالح في اختبارنا (سلة البرازيل، APP 1، 24 شهرًا). راجع [دليل SONAR20](/ar/reviews/hostinger-referral-code-ar) و[صفحة كوبونات Hostinger](/ar/coupons/hostinger) للشروط."
+          "أدخل **SONAR20** في السلة للحصول على خصم 20% على الفترة الأولى من عملية شراء جديدة مؤهلة، بما في ذلك مع حساب قائم. في الفترات 12 و24 و48 شهرًا يُطبَّق الخصم 20%؛ وفي خطط الشهر الواحد يعتمد القبول على الخطة، لذا تحقق من سطر \"Coupon applied\" في السلة قبل أن تدفع. تسجيل النطاقات وتجديدها مستثنيان؛ ويُحاسَب التجديد بسعر القائمة. في المُدار، ظهر الكود غير صالح في اختبارنا (APP 1، 24 شهرًا). راجع [دليل SONAR20](/ar/reviews/hostinger-referral-code-ar) و[صفحة كوبونات Hostinger](/ar/coupons/hostinger) للشروط."
         ],
         "postParagraphs": [
           "تجري Hostinger حملة الجمعة البيضاء، والأسعار تتغير. راجع [الجمعة البيضاء من Hostinger](/ar/reviews/hostinger-black-friday-ar) وتحقق من المبلغ في السلة قبل أن تدفع."
@@ -318129,9 +318129,9 @@ const reviewsChunk2: unknown[] = [
         "heading": "الأسئلة الشائعة",
         "bullets": [
           "ما هو كوبون Hostinger؟ كوبون Hostinger هو SONAR20، بخصم 20% على الفترة الأولى من عملية شراء جديدة مؤهلة: أدخل الكود في حقل \"Have a coupon code?\" في السلة وتحقق من سطر \"Coupon applied\" قبل أن تدفع. يُحاسَب التجديد بسعر القائمة دون خصم.",
-          "هل يستحق OpenClaw المُدار من Hostinger؟ يستحق لمن يريد المساعد دون رعاية خادم: فهو يتجدد بسعر أقل من VPS، مع أن VPS مع SONAR20 أرخص في أول 24 شهرًا. ومن يريد صلاحية root كاملة وبرامج أخرى على الخادم فالأفضل له VPS. هذه المقارنة بين الأسعار من سلة البرازيل.",
+          "هل يستحق OpenClaw المُدار من Hostinger؟ يستحق لمن يريد المساعد دون رعاية خادم: فهو أرخص من VPS في أول 24 شهرًا وعند التجديد، حتى مع SONAR20 على VPS. ومن يريد صلاحية root كاملة وبرامج أخرى على الخادم فالأفضل له VPS.",
           "هل تحتاج إلى حساب في OpenAI أو Anthropic؟ لا. في الخيارين كليهما يمكنك استخدام أرصدة الذكاء الاصطناعي من Hostinger. ولا تحتاج إلى حساب لدى مزوّد إلا إن فضّلت مفتاحك الخاص.",
-          "هل يعمل SONAR20 في المُدار؟ ليس في اختبارنا: في سلة البرازيل، APP 1 لمدة 24 شهرًا، ظهر الكود غير صالح. وفي VPS دخل الخصم 20%.",
+          "هل يعمل SONAR20 في المُدار؟ ليس في اختبارنا: في APP 1 لمدة 24 شهرًا ظهر الكود غير صالح. وفي VPS دخل الخصم 20%.",
           "هل تصلح الخطة المُدارة لـ Hermes Agent أو Paperclip؟ نعم. OpenClaw وهذان وn8n على خطط الإدارة نفسها وبالسعر نفسه، تطبيق واحد لكل خطة. ولا تذكر صفحة Paperclip أرصدة الذكاء الاصطناعي، فاستخدم مفتاحك الخاص.",
           "هل يستطيع عملاء Hostinger الحاليون استخدام SONAR20؟ نعم، في عملية شراء جديدة مؤهلة بالحساب نفسه؛ وتجديد الخدمة الحالية مستثنى. يمنح خصم 20% على الفترة الأولى، وتسجيل النطاقات مستثنى أيضًا. تحقق من إجمالي السلة."
         ]
@@ -318695,7 +318695,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "كوبون SONAR20",
         "paragraphs": [
-          "أدخل **SONAR20** في حقل \"Have a coupon code?\" في السلة: خصم 20% على الفترة الأولى من عملية شراء جديدة مؤهلة، حتى مع حساب قائم. في فترات 12 و24 و48 شهرًا يُطبَّق خصم 20%؛ أما في خطط الشهر الواحد فيعتمد القبول على الخطة، لذا تحقق من سطر \"Coupon applied\" في السلة قبل الدفع. يُستثنى تسجيل النطاقات، ويُحتسب التجديد بالسعر المعلن دون خصم. وفي التطبيقات المُدارة رُفض الرمز في اختبارنا (سلة البرازيل، APP 1، 24 شهرًا). راجع [صفحة كوبون Hostinger](/ar/coupons/hostinger) للاطلاع على الشروط.",
+          "أدخل **SONAR20** في حقل \"Have a coupon code?\" في السلة: خصم 20% على الفترة الأولى من عملية شراء جديدة مؤهلة، حتى مع حساب قائم. في فترات 12 و24 و48 شهرًا يُطبَّق خصم 20%؛ أما في خطط الشهر الواحد فيعتمد القبول على الخطة، لذا تحقق من سطر \"Coupon applied\" في السلة قبل الدفع. يُستثنى تسجيل النطاقات، ويُحتسب التجديد بالسعر المعلن دون خصم. وفي التطبيقات المُدارة رُفض الرمز في اختبارنا (APP 1، 24 شهرًا). راجع [صفحة كوبون Hostinger](/ar/coupons/hostinger) للاطلاع على الشروط.",
           "ومكان لصق الرمز في [كيف تستخدم كوبون SONAR20](/ar/reviews/hostinger-referral-code-ar)."
         ]
       },
@@ -318708,7 +318708,7 @@ const reviewsChunk2: unknown[] = [
           "هل يلزم أن تعرف البرمجة؟ لإعداد الخطة المُدارة، لا: تختار القنوات وتلصق الرمز. وعلى VPS تحتاج إلى أساسيات الخوادم، مثل root وDocker والتحديثات. والبرمجة لا تدخل إلا إذا أردت تعديل شيفرة المشروع.",
           "هل هو آمن؟ يعتمد على طريقة استخدامه. تطلب سياستا الأمان العناية نفسها: استخدام من شخص موثوق واحد أو فريق يثق بعضه ببعض، ودون تعريض مباشر للإنترنت، ومراجعة كل ما تثبّته من جهات خارجية.",
           "أيهما أختار إذا كنت أستخدم Claude Code بالفعل؟ Claude Code أداة للبرمجة في الطرفية ولا تحل محل أيٍّ منهما. وكلاهما يقبل مفتاح Anthropic: يدرج OpenClaw شركة Anthropic بين مزوّديه، ويدرج README الخاص بـ Hermes Agent مفتاح Anthropic بين أسراره. وإذا أردت وكيلًا يتعلم من الاستخدام فـ Hermes Agent أنسب. وإذا أردت قنوات كثيرة وتطبيقًا للهاتف فـ OpenClaw.",
-          "هل يعمل SONAR20 في المُدار؟ ليس في اختبارنا: في سلة البرازيل، APP 1 لمدة 24 شهرًا، ظهر الرمز غير صالح. وفي VPS دخل الخصم 20%.",
+          "هل يعمل SONAR20 في المُدار؟ ليس في اختبارنا: في APP 1 لمدة 24 شهرًا ظهر الرمز غير صالح. وفي VPS دخل الخصم 20%.",
           "هل يستطيع عملاء Hostinger الحاليون استخدام SONAR20؟ نعم، في عملية شراء جديدة مؤهلة بالحساب نفسه؛ ويُستثنى تجديد الخدمة الحالية. ويمنح خصم 20% على الفترة الأولى، ويُستثنى أيضًا تسجيل النطاقات. تحقق من إجمالي السلة."
         ]
       }
@@ -319477,7 +319477,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "كوبون SONAR20",
         "paragraphs": [
-          "أدخل **SONAR20** في حقل \"Have a coupon code?\" في السلة: خصم 20% على الفترة الأولى من عملية شراء جديدة مؤهلة، حتى مع حساب قائم. في فترات 12 و24 و48 شهرًا يُطبَّق خصم 20%؛ أما في خطط الشهر الواحد فيعتمد القبول على الخطة، لذا تحقق من سطر \"Coupon applied\" في السلة قبل الدفع. يُستثنى تسجيل النطاقات، ويُحتسب التجديد بالسعر المعلن دون خصم. راجع [صفحة كوبون Hostinger](/ar/coupons/hostinger) للاطلاع على الشروط. وفي التطبيقات المُدارة رُفض الرمز في اختبارنا (سلة البرازيل، APP 1، 24 شهرًا). ومكان لصق الرمز مشروح في [كيف تستخدم كوبون SONAR20](/ar/reviews/hostinger-referral-code-ar)."
+          "أدخل **SONAR20** في حقل \"Have a coupon code?\" في السلة: خصم 20% على الفترة الأولى من عملية شراء جديدة مؤهلة، حتى مع حساب قائم. في فترات 12 و24 و48 شهرًا يُطبَّق خصم 20%؛ أما في خطط الشهر الواحد فيعتمد القبول على الخطة، لذا تحقق من سطر \"Coupon applied\" في السلة قبل الدفع. يُستثنى تسجيل النطاقات، ويُحتسب التجديد بالسعر المعلن دون خصم. راجع [صفحة كوبون Hostinger](/ar/coupons/hostinger) للاطلاع على الشروط. وفي التطبيقات المُدارة رُفض الرمز في اختبارنا (APP 1، 24 شهرًا). ومكان لصق الرمز مشروح في [كيف تستخدم كوبون SONAR20](/ar/reviews/hostinger-referral-code-ar)."
         ]
       },
       {
@@ -319502,7 +319502,7 @@ const reviewsChunk2: unknown[] = [
           "هل Paperclip موثوق؟ ما يمكنك التحقق منه أن الشيفرة عامة، وأن المستودع يسمّي فريق Paperclip (Paperclip Labs, Inc. في إشعار حقوق النشر) مسؤولًا، وأن الثغرات الأمنية يُبلَّغ عنها عبر قناة رسمية على GitHub.",
           "هل يحتاج إلى مفتاح API؟ في معظم الحالات، نعم. في الخيار المُدار تقبل Hostinger مفتاح API من OpenAI أو Anthropic أو Gemini أو Cursor، أو اشتراكًا فعّالًا في ChatGPT. وعلى VPS تطلب الصفحة أن تحضر مفاتيحك الخاصة. وعلى حاسوبك يقبل README أيضًا اشتراك Claude أو Codex، دون مفتاح API.",
           "هل يعمل مع Ollama؟ يتوقف على الوكيل الذي تربطه. لا يذكر README الخاص بـ Paperclip برنامج Ollama، وهو برنامج لتشغيل نموذج ذكاء اصطناعي على حاسوبك. فمثلًا يوثّق OpenClaw النماذج المحلية؛ وفي Paperclip يبقى النموذج مع الوكيل الذي تربطه.",
-          "هل يعمل SONAR20 في المُدار؟ ليس في اختبارنا: في سلة البرازيل، APP 1 لمدة 24 شهرًا، ظهر الرمز غير صالح. وفي VPS دخل الخصم 20%.",
+          "هل يعمل SONAR20 في المُدار؟ ليس في اختبارنا: في APP 1 لمدة 24 شهرًا ظهر الرمز غير صالح. وفي VPS دخل الخصم 20%.",
           "هل يصلح SONAR20 لمن هو عميل لدى Hostinger بالفعل؟ نعم، في عملية شراء جديدة: إذا كان لديك حساب وتشتري خطة أو منتجًا جديدًا فتحصل أيضًا على الخصم 20%. أما تجديد خطة تملكها فيُحاسَب بسعر القائمة دون خصم."
         ]
       }
@@ -326286,7 +326286,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "بعد انتهاء العرض: كيف تحمي سعرك",
         "paragraphs": [
-          "انتهت الجمعة البيضاء في 1 ديسمبر 2026 الساعة 08:00 UTC، وفتحت Starlink عرضًا منفصلًا لنهاية العام: خصم 50% على الاشتراك لأول 6 أشهر للعملاء الجدد في مناطق مختارة من أستراليا والنمسا وبلجيكا والبرازيل وكندا وكولومبيا وكرواتيا وفرنسا وألمانيا واليونان وإيطاليا والمكسيك ونيوزيلندا والنرويج وبيرو وبولندا وإسبانيا والسويد وبريطانيا وأمريكا (عدا ألاسكا)، حتى 26 ديسمبر 2026 الساعة 23:59 بتوقيت المحيط الهادئ. ويسري على باقات 100 و200 وMax المنزلية، مع الإيجار أو مع جهاز من موزّع معتمد يُفعَّل خلال المدة، ثم يعود السعر العادي من الشهر السابع. ومن ينتقل إلى باقة غير منزلية أو يوقف الخدمة أو يلغيها يفقد السعر المخفض. ولا يشمل العرض عُمان ولا قطر، ولليابان وكوريا الجنوبية عرض محلي منفصل حتى 31 ديسمبر.",
+          "انتهت الجمعة البيضاء في 1 ديسمبر 2026 الساعة 08:00 UTC، وفتحت Starlink عرضًا منفصلًا لنهاية العام: خصم 50% على الاشتراك لأول 6 أشهر للعملاء الجدد في مناطق مختارة من أستراليا والنمسا وبلجيكا وكندا وكولومبيا وكرواتيا وفرنسا وألمانيا واليونان وإيطاليا والمكسيك ونيوزيلندا والنرويج وبيرو وبولندا وإسبانيا والسويد وبريطانيا وأمريكا (عدا ألاسكا)، حتى 26 ديسمبر 2026 الساعة 23:59 بتوقيت المحيط الهادئ. ويسري على باقات 100 و200 وMax المنزلية، مع الإيجار أو مع جهاز من موزّع معتمد يُفعَّل خلال المدة، ثم يعود السعر العادي من الشهر السابع. ومن ينتقل إلى باقة غير منزلية أو يوقف الخدمة أو يلغيها يفقد السعر المخفض. ولا يشمل العرض عُمان ولا قطر، ولليابان وكوريا الجنوبية عرض محلي منفصل حتى 31 ديسمبر.",
           "قبل الدفع احفظ لقطة شاشة لملخص الطلب تُظهر السعر وسطر الجهاز وإشعار الإحالة، وقارنها بفاتورتك الأولى. وإذا لم تتطابق، افتح طلب دعم من حسابك وأرفق اللقطة."
         ]
       },
@@ -326454,7 +326454,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "قطر وبقية القراء العرب",
         "paragraphs": [
           "في قطر، ظهرت باقة «المنازل Lite» بسعر 220 QAR شهريًا، مع جهاز Standard 4 X بسعر 1,500 QAR، ورسم شحن 80 QAR، فيكون الإجمالي 1,580 QAR. وظهرت هنا أيضًا عبارة «بدون تعاقد». الجهاز مشترى كما في عُمان، فلا يوجد إيجار يُعاد عند الإلغاء.",
-          "الأمر يختلف في بلدان أخرى. في الولايات المتحدة والمملكة المتحدة وأوروبا، رأينا الجهاز يُستأجر بسعر 0 مقدمًا و0 شهريًا ويُعاد عند الإلغاء. وفي البرازيل والمكسيك قد يأتي جهاز مدعوم مع مدة التزام 12 شهرًا ورسم إنهاء مبكر. لذلك الحكم دائمًا لملخص طلبك أنت."
+          "الأمر يختلف في بلدان أخرى. في الولايات المتحدة والمملكة المتحدة وأوروبا، رأينا الجهاز يُستأجر بسعر 0 مقدمًا و0 شهريًا ويُعاد عند الإلغاء. وفي المكسيك قد يأتي جهاز مدعوم مع مدة التزام 12 شهرًا ورسم إنهاء مبكر. لذلك الحكم دائمًا لملخص طلبك أنت."
         ]
       },
       {
@@ -343760,7 +343760,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Official technical specs: Mini vs Standard 4 X (V4) + Router 3",
         "paragraphs": [
           "The store states: the biggest hardware difference is whether the primary router lives inside the outdoor dish or sits separately inside your home, alongside power draw and dish footprint.",
-          "Starlink Mini puts an integrated Wi-Fi 5 router inside the compact dish and runs on just 25 to 40 W on average. Starlink Standard (Standard 4 X, which Starlink also calls V4) connects its larger dish to an indoor Router 3 via a 15 m cable, bringing tri-band Wi-Fi 6 coverage and higher wattage. Where orders also include or offer the compact Router Mini (83.6 × 138 × 27 mm, 112 g, indoor only), that unit adds dual-band Wi-Fi 6 (802.11ax 2×2 MU-MIMO) for up to 204 m², up to 235 devices, and two 1 Gbps Ethernet RJ-45 ports. On our own residential order in Brazil—where checkout displays Mini X—the physical dish label identifies model UTA-231 (Anatel 01537-25-13890), the same model code listed in [Starlink's public UTA-231 regulatory declaration](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf). Starlink's help center defines the [Mini X kit](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941) as a Starlink Mini with a Router Mini, and the Mini X specifications sheet describes the dish as the Mini, with the same 1.10 kg and 25 to 40 W average draw. On the order screen we checked in Brazil, the Router Mini appeared as an optional item, so check yours to see what comes in the box."
+          "Starlink Mini puts an integrated Wi-Fi 5 router inside the compact dish and runs on just 25 to 40 W on average. Starlink Standard (Standard 4 X, which Starlink also calls V4) connects its larger dish to an indoor Router 3 via a 15 m cable, bringing tri-band Wi-Fi 6 coverage and higher wattage. Where orders also include or offer the compact Router Mini (83.6 × 138 × 27 mm, 112 g, indoor only), that unit adds dual-band Wi-Fi 6 (802.11ax 2×2 MU-MIMO) for up to 204 m², up to 235 devices, and two 1 Gbps Ethernet RJ-45 ports. On our own residential order—where checkout displays Mini X—the physical dish label identifies model UTA-231 (Anatel 01537-25-13890), the same model code listed in [Starlink's public UTA-231 regulatory declaration](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf). Starlink's help center defines the [Mini X kit](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941) as a Starlink Mini with a Router Mini, and the Mini X specifications sheet describes the dish as the Mini, with the same 1.10 kg and 25 to 40 W average draw. On the order screen we checked, the Router Mini appeared as an optional item, so check yours to see what comes in the box."
         ],
         "comparisonTable": {
           "caption": "Official public hardware specifications published by Starlink for Mini, Router Mini and Standard 4 X (V4) with Router 3.",
@@ -343957,7 +343957,7 @@ const reviewsChunk2: unknown[] = [
           "Which kit uses less power on a UPS or backup battery? Starlink Mini averages 25 to 40 W (and supports 100 W 20 V/5 A USB-C PD with the official cable), whereas Standard averages 75 to 100 W. With lower draw, the Mini consumes less power and tends to last longer on the same battery.",
           "Can I connect an Ethernet cable and use Bypass mode on both? Yes. Mini has 1 locking Ethernet LAN port (Ethernet cable sold separately; a regular RJ45 cable voids IP67) and Router 3 has 2 locking LAN ports. Both support Bypass mode to pass the connection over Ethernet to your own router or mesh (exiting Bypass on Mini requires a factory reset) and official Starlink mesh (compatible with Router Mini, Router 3, and Gen 2 routers up to 3 nodes; incompatible with third-party mesh).",
           "Does the referral credit work on both Starlink Mini and Standard? Yes. Ordering either kit directly on starlink.com via the referral link applies the US$ 100 (US) or £40 (UK) bill credit after two paid monthly cycles.",
-          "What is the difference between Starlink Mini and Starlink Mini X? According to Starlink's help center, Mini X is the name of the kit: a Starlink Mini with a Router Mini. The dish is the same Mini, and the Mini X specifications sheet repeats its data. Starlink's official specifications page lists the compact dish as Starlink Mini, while residential order screens in markets such as Brazil, Portugal, and Malaysia display the name Mini X (and US 100 Mbps rental checkouts list Starlink V5). On the residential unit delivered in our Brazilian order—shown as Mini X at checkout—the physical label identifies model UTA-231 (Anatel 01537-25-13890), matching the UTA-231 model code in Starlink's public regulatory filings. On the order screen we checked in Brazil, the Router Mini appeared as an optional item, so check yours to see what comes in the box."
+          "What is the difference between Starlink Mini and Starlink Mini X? According to Starlink's help center, Mini X is the name of the kit: a Starlink Mini with a Router Mini. The dish is the same Mini, and the Mini X specifications sheet repeats its data. Starlink's official specifications page lists the compact dish as Starlink Mini, while residential order screens in markets such as Portugal and Malaysia display the name Mini X (and US 100 Mbps rental checkouts list Starlink V5). On the residential unit delivered in our order—shown as Mini X at checkout—the physical label identifies model UTA-231 (Anatel 01537-25-13890), matching the UTA-231 model code in Starlink's public regulatory filings. On the order screen we checked, the Router Mini appeared as an optional item, so check yours to see what comes in the box."
         ]
       }
     ],
@@ -344103,7 +344103,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Diferencias técnicas oficiales: Mini vs Standard 4 X + Router 3",
         "paragraphs": [
           "La tienda informa: la diferencia de arquitectura está en integrar el router Wi-Fi dentro de la antena compacta o separarlo en el interior de la vivienda, además del consumo eléctrico.",
-          "Starlink Mini integra Wi-Fi 5 en el plato exterior y consume una media de 25 a 40 W. El kit Estándar (Standard 4 X, que Starlink también llama V4) conecta la antena exterior por un cable de 15 m al Router 3 interior con Wi-Fi 6 tribanda. Donde esté disponible como accesorio o en malla, el Router Mini opcional (83,6 × 138 × 27 mm, 112 g, uso interior) aporta Wi-Fi 6 Dual Band 2×2 MU-MIMO hasta 204 m², 235 dispositivos y 2 puertos Ethernet RJ-45 de 1 Gbps. En el pedido residencial que recibimos en Brasil (donde la pantalla mostraba Mini X), la etiqueta física de la antena identifica el modelo UTA-231 (Anatel 01537-25-13890), el mismo código que figura en la [documentación regulatoria pública del modelo UTA-231](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf). El centro de ayuda de Starlink define el [kit Mini X](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941) como una Starlink Mini con un Router Mini, y la [ficha de especificaciones del Mini X](https://starlink.com/public-files/specification_sheet_mini_x_es-ES.pdf) describe la antena como Mini, con los mismos 1,10 kg y consumo de 25 a 40 W. En la pantalla de pedido que consultamos en Brasil, el Router Mini aparecía como artículo opcional; confirma en la tuya qué viene en la caja."
+          "Starlink Mini integra Wi-Fi 5 en el plato exterior y consume una media de 25 a 40 W. El kit Estándar (Standard 4 X, que Starlink también llama V4) conecta la antena exterior por un cable de 15 m al Router 3 interior con Wi-Fi 6 tribanda. Donde esté disponible como accesorio o en malla, el Router Mini opcional (83,6 × 138 × 27 mm, 112 g, uso interior) aporta Wi-Fi 6 Dual Band 2×2 MU-MIMO hasta 204 m², 235 dispositivos y 2 puertos Ethernet RJ-45 de 1 Gbps. En el pedido residencial que recibimos (donde la pantalla mostraba Mini X), la etiqueta física de la antena identifica el modelo UTA-231 (Anatel 01537-25-13890), el mismo código que figura en la [documentación regulatoria pública del modelo UTA-231](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf). El centro de ayuda de Starlink define el [kit Mini X](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941) como una Starlink Mini con un Router Mini, y la [ficha de especificaciones del Mini X](https://starlink.com/public-files/specification_sheet_mini_x_es-ES.pdf) describe la antena como Mini, con los mismos 1,10 kg y consumo de 25 a 40 W. En la pantalla de pedido que consultamos, el Router Mini aparecía como artículo opcional; confirma en la tuya qué viene en la caja."
         ],
         "comparisonTable": {
           "caption": "Especificaciones públicas de hardware publicadas por Starlink para Mini, Router Mini y Standard 4 X con Router 3.",
@@ -344300,7 +344300,7 @@ const reviewsChunk2: unknown[] = [
           "¿Cuál consume menos electricidad en un SAI o no-break? La Starlink Mini consume una media de 25 a 40 W (y acepta USB-C PD mínimo de 100 W 20 V/5 A con cable oficial), frente a 75 a 100 W del kit Standard, por lo que consume menos y tiende a durar más con la misma batería.",
           "¿Puedo conectar cable Ethernet y activar Modo Bypass en ambas? Sí. La Mini tiene 1 puerto Ethernet LAN con bloqueo (cable Ethernet vendido aparte; un RJ45 común anula el IP67) y el Router 3 del kit Standard trae 2 puertos. Ambas admiten Modo Bypass para conectar un router o sistema propio por cable (salir en la Mini exige restablecimiento de fábrica) y mesh oficial Starlink (compatible con Router Mini, Router 3 y router de 2.ª generación, hasta 3 nodos; incompatible con mesh de terceros).",
           "¿El enlace de referido funciona tanto con Mini como con Estándar? Sí. Todo pedido residencial nuevo realizado en starlink.com desde el enlace recibe el crédito de factura tras dos ciclos pagados (45 € en España; confirma en pantalla el importe en México).",
-          "¿Cuál es la diferencia entre Starlink Mini y Starlink Mini X? Según el centro de ayuda de Starlink, Mini X es el nombre del kit: una Starlink Mini con un Router Mini. La antena es la misma Mini, y la ficha de especificaciones del Mini X repite sus datos. En la página oficial de especificaciones el equipo figura como Starlink Mini, mientras que la pantalla de pedido en mercados como España, Portugal, Brasil o Malasia muestra el nombre Mini X (y en Estados Unidos el alquiler de 100 Mbps lista Starlink V5). En la unidad residencial que recibimos en Brasil bajo el nombre Mini X, la etiqueta física indica el modelo UTA-231 (Anatel 01537-25-13890), el mismo código UTA-231 de la documentación regulatoria pública de Starlink. En la pantalla de pedido que consultamos en Brasil, el Router Mini aparecía como artículo opcional, así que confirma en la tuya qué viene en la caja."
+          "¿Cuál es la diferencia entre Starlink Mini y Starlink Mini X? Según el centro de ayuda de Starlink, Mini X es el nombre del kit: una Starlink Mini con un Router Mini. La antena es la misma Mini, y la ficha de especificaciones del Mini X repite sus datos. En la página oficial de especificaciones el equipo figura como Starlink Mini, mientras que la pantalla de pedido en mercados como España, Portugal o Malasia muestra el nombre Mini X (y en Estados Unidos el alquiler de 100 Mbps lista Starlink V5). En la unidad residencial que recibimos bajo el nombre Mini X, la etiqueta física indica el modelo UTA-231 (Anatel 01537-25-13890), el mismo código UTA-231 de la documentación regulatoria pública de Starlink. En la pantalla de pedido que consultamos, el Router Mini aparecía como artículo opcional, así que confirma en la tuya qué viene en la caja."
         ]
       }
     ],
@@ -344440,7 +344440,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Différences techniques officielles : Mini vs Standard 4 X + Router 3",
         "paragraphs": [
           "La boutique indique : l'écart principal tient à l'emplacement du routeur Wi-Fi (intégré dans l'antenne sur la Mini, séparé à l'intérieur sur la Standard), au gabarit et à la puissance électrique requise.",
-          "Starlink Mini réunit antenne et routeur Wi-Fi 5 dans un boîtier de 1,10 kg pour 25 à 40 W en moyenne. Starlink Standard (V4) déporte un Router 3 tri-bande Wi-Fi 6 à l'intérieur via un câble de 15 m, pour 75 à 100 W. En complément optionnel, le Router Mini (83,6 × 138 × 27 mm, 112 g, usage intérieur uniquement) offre du Wi-Fi 6 Dual Band 2×2 MU-MIMO jusqu'à 204 m², 235 appareils et 2 ports Ethernet RJ-45 1 Gbit/s. Sur notre commande résidentielle reçue au Brésil (affichée sous le nom Mini X au paiement), l'étiquette physique de l'antenne indique le modèle UTA-231 (Anatel 01537-25-13890), le même code que dans la [documentation réglementaire publique du modèle UTA-231](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf). Le centre d'aide Starlink définit le [kit Mini X](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941) comme une Starlink Mini avec un Router Mini, et la [fiche de spécifications du Mini X](https://starlink.com/public-files/specification_sheet_mini_x_fr-FR.pdf) décrit l'antenne comme une Mini, avec les mêmes 1,10 kg et 25 à 40 W de consommation. Sur l'écran de commande consulté au Brésil, le Router Mini apparaissait comme article facultatif ; vérifiez sur le vôtre ce que contient le carton."
+          "Starlink Mini réunit antenne et routeur Wi-Fi 5 dans un boîtier de 1,10 kg pour 25 à 40 W en moyenne. Starlink Standard (V4) déporte un Router 3 tri-bande Wi-Fi 6 à l'intérieur via un câble de 15 m, pour 75 à 100 W. En complément optionnel, le Router Mini (83,6 × 138 × 27 mm, 112 g, usage intérieur uniquement) offre du Wi-Fi 6 Dual Band 2×2 MU-MIMO jusqu'à 204 m², 235 appareils et 2 ports Ethernet RJ-45 1 Gbit/s. Sur notre commande résidentielle reçue (affichée sous le nom Mini X au paiement), l'étiquette physique de l'antenne indique le modèle UTA-231 (Anatel 01537-25-13890), le même code que dans la [documentation réglementaire publique du modèle UTA-231](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf). Le centre d'aide Starlink définit le [kit Mini X](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941) comme une Starlink Mini avec un Router Mini, et la [fiche de spécifications du Mini X](https://starlink.com/public-files/specification_sheet_mini_x_fr-FR.pdf) décrit l'antenne comme une Mini, avec les mêmes 1,10 kg et 25 à 40 W de consommation. Sur l'écran de commande consulté, le Router Mini apparaissait comme article facultatif ; vérifiez sur le vôtre ce que contient le carton."
         ],
         "comparisonTable": {
           "caption": "Caractéristiques matérielles officielles publiées par Starlink pour Mini, Router Mini et Standard 4 X avec Router 3.",
@@ -344637,7 +344637,7 @@ const reviewsChunk2: unknown[] = [
           "Quel kit consomme le moins sur un onduleur lors d'une coupure ? Starlink Mini consomme en moyenne 25 à 40 W (et accepte l'USB-C PD 100 W 20 V/5 A avec câble officiel), contre 75 à 100 W pour la Standard, si bien qu'elle consomme moins et tend à durer plus longtemps sur la même batterie.",
           "Peut-on brancher un câble Ethernet et activer le mode Bypass sur les deux ? Oui. La Mini intègre 1 port Ethernet LAN verrouillable (câble Ethernet vendu séparément ; un RJ45 standard fait perdre l'IP67) et le Router 3 offre 2 ports. Les deux acceptent le mode Bypass pour relier votre propre routeur ou système par câble (sortir du Bypass sur la Mini exige une réinitialisation d'usine) ainsi que le mesh officiel Starlink (compatible avec Router Mini, Router 3 et routeur 2ᵉ génération jusqu'à 3 nœuds ; incompatible avec le mesh tiers).",
           "Le lien de parrainage de 45 € fonctionne-t-il sur Mini et Standard ? Oui. Toute nouvelle souscription résidentielle passée directement sur starlink.com via le lien officiel reçoit 45 € en crédit sur facture après deux cycles payés, quel que soit le kit associé au forfait.",
-          "Quelle est la différence entre Starlink Mini et Starlink Mini X ? D'après le centre d'aide de Starlink, Mini X est le nom du kit : une Starlink Mini avec un Router Mini. L'antenne est la même Mini, et la fiche de spécifications du Mini X reprend ses données. La page officielle des caractéristiques nomme l'antenne compacte Starlink Mini, tandis que l'écran de commande affiche Mini X sur plusieurs marchés comme la France, le Portugal, le Brésil ou la Malaisie (et Starlink V5 en location 100 Mbit/s aux États-Unis). Sur l'unité résidentielle reçue lors de notre commande au Brésil sous le nom Mini X, l'étiquette du matériel porte le modèle UTA-231 (Anatel 01537-25-13890), identique au code UTA-231 de la documentation réglementaire publique de Starlink. Sur l'écran de commande consulté au Brésil, le Router Mini apparaissait comme article facultatif ; vérifiez sur le vôtre ce que contient le carton."
+          "Quelle est la différence entre Starlink Mini et Starlink Mini X ? D'après le centre d'aide de Starlink, Mini X est le nom du kit : une Starlink Mini avec un Router Mini. L'antenne est la même Mini, et la fiche de spécifications du Mini X reprend ses données. La page officielle des caractéristiques nomme l'antenne compacte Starlink Mini, tandis que l'écran de commande affiche Mini X sur plusieurs marchés comme la France, le Portugal ou la Malaisie (et Starlink V5 en location 100 Mbit/s aux États-Unis). Sur l'unité résidentielle reçue lors de notre commande sous le nom Mini X, l'étiquette du matériel porte le modèle UTA-231 (Anatel 01537-25-13890), identique au code UTA-231 de la documentation réglementaire publique de Starlink. Sur l'écran de commande consulté, le Router Mini apparaissait comme article facultatif ; vérifiez sur le vôtre ce que contient le carton."
         ]
       }
     ],
@@ -344777,7 +344777,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Offizielle technische Unterschiede: Mini vs. Standard 4 X (V4) + Router 3",
         "paragraphs": [
           "Laut Herstellerseite liegt der architektonische Unterschied darin, ob der Router direkt in der Außenantenne sitzt oder über ein 15-m-Kabel getrennt im Haus steht.",
-          "Die Starlink Mini integriert Wi-Fi 5 direkt in die kompakte Schüssel und begnügt sich mit durchschnittlich 25 bis 40 W. Starlink Standard (Standard 4 X, von Starlink auch V4 genannt) schickt das Signal per 15-m-Kabel an den separaten Router 3 mit Tri-Band-Wi-Fi 6 im Wohnraum und benötigt 75 bis 100 W. Als separates Zubehör erweitert zudem der Router Mini (83,6 × 138 × 27 mm, 112 g, nur Innenbereich) Netze um Dual-Band-Wi-Fi 6 (2×2 MU-MIMO) bis 204 m², 235 Geräte und zwei 1-Gbit/s-RJ45-Ports. Bei unserer eigenen Privatkunden-Bestellung in Brasilien (im Checkout als Mini X bezeichnet) weist das Typenschild der gelieferten Antenne das Modell UTA-231 aus (Anatel 01537-25-13890) — derselbe Modellcode wie in [Starlinks öffentlicher Konformitätsdokumentation zu UTA-231](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf). Die Starlink-Hilfe definiert das [Mini X Kit](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941) als Starlink Mini mit einem Router Mini, und das [Datenblatt zum Mini X](https://starlink.com/public-files/specification_sheet_mini_x_de-DE.pdf) beschreibt die Antenne als Mini, mit denselben 1,10 kg und 25 bis 40 W Verbrauch. Auf dem Bestellbildschirm, den wir in Brasilien gesehen haben, erschien der Router Mini als optionaler Artikel; prüfen Sie in Ihrer Bestellansicht, was im Karton liegt."
+          "Die Starlink Mini integriert Wi-Fi 5 direkt in die kompakte Schüssel und begnügt sich mit durchschnittlich 25 bis 40 W. Starlink Standard (Standard 4 X, von Starlink auch V4 genannt) schickt das Signal per 15-m-Kabel an den separaten Router 3 mit Tri-Band-Wi-Fi 6 im Wohnraum und benötigt 75 bis 100 W. Als separates Zubehör erweitert zudem der Router Mini (83,6 × 138 × 27 mm, 112 g, nur Innenbereich) Netze um Dual-Band-Wi-Fi 6 (2×2 MU-MIMO) bis 204 m², 235 Geräte und zwei 1-Gbit/s-RJ45-Ports. Bei unserer eigenen Privatkunden-Bestellung (im Checkout als Mini X bezeichnet) weist das Typenschild der gelieferten Antenne das Modell UTA-231 aus (Anatel 01537-25-13890) — derselbe Modellcode wie in [Starlinks öffentlicher Konformitätsdokumentation zu UTA-231](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf). Die Starlink-Hilfe definiert das [Mini X Kit](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941) als Starlink Mini mit einem Router Mini, und das [Datenblatt zum Mini X](https://starlink.com/public-files/specification_sheet_mini_x_de-DE.pdf) beschreibt die Antenne als Mini, mit denselben 1,10 kg und 25 bis 40 W Verbrauch. Auf dem Bestellbildschirm, den wir gesehen haben, erschien der Router Mini als optionaler Artikel; prüfen Sie in Ihrer Bestellansicht, was im Karton liegt."
         ],
         "comparisonTable": {
           "caption": "Offizielle Hardware-Spezifikationen von Starlink für Mini, Router Mini und Standard 4 X (V4) mit Router 3.",
@@ -344974,7 +344974,7 @@ const reviewsChunk2: unknown[] = [
           "Welches Kit braucht weniger Strom an einer USV bei Stromausfall? Starlink Mini benötigt im Schnitt 25 bis 40 W (und läuft per offiziellem Kabel auch an 100 W USB-C PD 20 V/5 A), während Standard 75 bis 100 W zieht. Dadurch verbraucht die Mini weniger Strom und hält am gleichen Akku tendenziell länger durch.",
           "Kann man bei beiden ein LAN-Kabel anschließen und den Bypass-Modus nutzen? Ja. Die Mini hat 1 verriegelbaren Ethernet-LAN-Port (Ethernet-Kabel separat erhältlich; ein normales RJ45-Kabel hebt IP67 auf) und der Router 3 hat 2 Ports. Beide unterstützen den Bypass-Modus zur Kabelweitergabe an einen eigenen Router (bei der Mini ist zum Beenden ein Werksreset nötig) sowie offizielles Starlink-Mesh (kompatibel mit Router Mini, Router 3 und Router der 2. Generation bis zu 3 Knoten; kein Drittanbieter-Mesh).",
           "Gilt der 45-€-Empfehlungslink für Mini und Standard? Ja. Sowohl Bestellungen mit Mini X (100 Mbit/s) als auch mit Standard 4 (200 Mbit/s und Max) direkt auf starlink.com über den Empfehlungslink erhalten nach zwei bezahlten Zyklen 45 € Gutschrift auf der Rechnung.",
-          "Was ist der Unterschied zwischen Starlink Mini und Starlink Mini X? Laut Starlink-Hilfe ist Mini X der Name des Kits: eine Starlink Mini mit einem Router Mini. Die Antenne ist dieselbe Mini, und das [Datenblatt zum Mini X](https://starlink.com/public-files/specification_sheet_mini_x_de-DE.pdf) wiederholt ihre Daten. Auf Starlinks offizieller Spezifikationsseite heißt die kompakte Antenne Starlink Mini, während der Bestellbildschirm in Märkten wie Deutschland, Portugal, Brasilien oder Malaysia Mini X anzeigt (und in den USA beim 100-Mbit/s-Miettarif Starlink V5). Auf dem Gerät aus unserer brasilianischen Bestellung mit der Anzeige Mini X nennt das Typenschild das Modell UTA-231 (Anatel 01537-25-13890), denselben Modellcode wie in Starlinks öffentlichen Konformitätsdokumenten. Auf dem Bestellbildschirm, den wir in Brasilien gesehen haben, erschien der Router Mini als optionaler Artikel; prüfen Sie in Ihrer Bestellansicht, was im Karton liegt."
+          "Was ist der Unterschied zwischen Starlink Mini und Starlink Mini X? Laut Starlink-Hilfe ist Mini X der Name des Kits: eine Starlink Mini mit einem Router Mini. Die Antenne ist dieselbe Mini, und das [Datenblatt zum Mini X](https://starlink.com/public-files/specification_sheet_mini_x_de-DE.pdf) wiederholt ihre Daten. Auf Starlinks offizieller Spezifikationsseite heißt die kompakte Antenne Starlink Mini, während der Bestellbildschirm in Märkten wie Deutschland, Portugal oder Malaysia Mini X anzeigt (und in den USA beim 100-Mbit/s-Miettarif Starlink V5). Auf dem Gerät aus unserer Bestellung mit der Anzeige Mini X nennt das Typenschild das Modell UTA-231 (Anatel 01537-25-13890), denselben Modellcode wie in Starlinks öffentlichen Konformitätsdokumenten. Auf dem Bestellbildschirm, den wir gesehen haben, erschien der Router Mini als optionaler Artikel; prüfen Sie in Ihrer Bestellansicht, was im Karton liegt."
         ]
       }
     ],
@@ -345114,7 +345114,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Differenze tecniche ufficiali: Mini vs Standard 4 X + Router 3",
         "paragraphs": [
           "Il sito ufficiale segnala che il vero divario sta tra integrare il router Wi-Fi dentro l'antenna esterna o portarlo all'interno dell'abitazione, oltre ai consumi elettrici.",
-          "Starlink Mini integra il Wi-Fi 5 direttamente nel piatto compatto da 1,10 kg e richiede in media da 25 a 40 W. Starlink Standard (Standard 4 X) collega invece l'antenna al Router 3 interno tramite un cavo da 15 m, portando il Wi-Fi 6 tri-band dentro casa con un consumo da 75 a 100 W. Come accessorio opzionale da interno esiste anche il Router Mini (83,6 × 138 × 27 mm, 112 g), dotato di Wi-Fi 6 Dual Band 2×2 MU-MIMO fino a 204 m², 235 dispositivi e 2 porte Ethernet RJ-45 da 1 Gbps. Nel nostro ordine residenziale ricevuto in Brasile (mostrato come Mini X al checkout), l'etichetta fisica dell'antenna riporta il modello UTA-231 (Anatel 01537-25-13890), lo stesso codice presente nella [documentazione normativa pubblica del modello UTA-231](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf). Il centro assistenza di Starlink definisce il [kit Mini X](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941) come una Starlink Mini con un Router Mini, e la [scheda delle specifiche del Mini X](https://starlink.com/public-files/specification_sheet_mini_x_it-IT.pdf) descrive l'antenna come Mini, con gli stessi 1,10 kg e consumi da 25 a 40 W. Nella schermata d'ordine che abbiamo consultato in Brasile, il Router Mini compariva come articolo opzionale; controlla cosa c'è nella tua scatola."
+          "Starlink Mini integra il Wi-Fi 5 direttamente nel piatto compatto da 1,10 kg e richiede in media da 25 a 40 W. Starlink Standard (Standard 4 X) collega invece l'antenna al Router 3 interno tramite un cavo da 15 m, portando il Wi-Fi 6 tri-band dentro casa con un consumo da 75 a 100 W. Come accessorio opzionale da interno esiste anche il Router Mini (83,6 × 138 × 27 mm, 112 g), dotato di Wi-Fi 6 Dual Band 2×2 MU-MIMO fino a 204 m², 235 dispositivi e 2 porte Ethernet RJ-45 da 1 Gbps. Nel nostro ordine residenziale ricevuto (mostrato come Mini X al checkout), l'etichetta fisica dell'antenna riporta il modello UTA-231 (Anatel 01537-25-13890), lo stesso codice presente nella [documentazione normativa pubblica del modello UTA-231](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf). Il centro assistenza di Starlink definisce il [kit Mini X](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941) come una Starlink Mini con un Router Mini, e la [scheda delle specifiche del Mini X](https://starlink.com/public-files/specification_sheet_mini_x_it-IT.pdf) descrive l'antenna come Mini, con gli stessi 1,10 kg e consumi da 25 a 40 W. Nella schermata d'ordine che abbiamo consultato, il Router Mini compariva come articolo opzionale; controlla cosa c'è nella tua scatola."
         ],
         "comparisonTable": {
           "caption": "Specifiche pubbliche ufficiali pubblicate da Starlink per Mini, Router Mini e Standard 4 X (V4) con Router 3.",
@@ -345311,7 +345311,7 @@ const reviewsChunk2: unknown[] = [
           "Quale kit consuma meno su un gruppo di continuità in caso di blackout? Starlink Mini assorbe in media 25–40 W (e supporta USB-C PD da almeno 100 W 20 V/5 A con cavo ufficiale), contro 75–100 W dello Standard, consumando quindi meno e tendendo a durare di più a parità di batteria.",
           "Posso collegare il cavo Ethernet e attivare la modalità Bypass su entrambi? Sì. La Mini ha 1 porta Ethernet LAN con blocco (cavo Ethernet venduto a parte; un normale RJ45 rimuove la tenuta IP67) e il Router 3 dello Standard ne ha 2. Entrambe supportano il Bypass per collegare via cavo un router o sistema proprio (sulla Mini per uscire dal Bypass serve il reset di fabbrica) e il mesh ufficiale Starlink (compatibile con Router Mini, Router 3 e router di 2ª generazione fino a 3 nodi; incompatibile con mesh di terzi).",
           "Il credito invito da 45 € vale sia sulla Mini sia sullo Standard? Sì. Qualsiasi nuovo abbonamento residenziale ordinato direttamente su starlink.com dal link ufficiale riceve i 45 € in fattura dopo due cicli mensili pagati, indipendentemente dal kit del piano.",
-          "Qual è la differenza tra Starlink Mini e Starlink Mini X? Secondo il centro assistenza di Starlink, Mini X è il nome del kit: una Starlink Mini con un Router Mini. L'antenna è la stessa Mini, e la scheda delle specifiche del Mini X ne ripete i dati. Nella pagina ufficiale delle specifiche il kit compatto è chiamato Starlink Mini, mentre la schermata d'ordine in mercati come Italia, Portogallo, Brasile e Malesia mostra la dicitura Mini X (e negli Stati Uniti il noleggio da 100 Mbps indica Starlink V5). Sull'unità ricevuta nel nostro ordine in Brasile con dicitura Mini X, l'etichetta fisica riporta il modello UTA-231 (Anatel 01537-25-13890), lo stesso codice UTA-231 della documentazione normativa pubblica di Starlink. Nella schermata d'ordine che abbiamo consultato in Brasile, il Router Mini compariva come articolo opzionale, quindi controlla cosa c'è nella tua scatola."
+          "Qual è la differenza tra Starlink Mini e Starlink Mini X? Secondo il centro assistenza di Starlink, Mini X è il nome del kit: una Starlink Mini con un Router Mini. L'antenna è la stessa Mini, e la scheda delle specifiche del Mini X ne ripete i dati. Nella pagina ufficiale delle specifiche il kit compatto è chiamato Starlink Mini, mentre la schermata d'ordine in mercati come Italia, Portogallo e Malesia mostra la dicitura Mini X (e negli Stati Uniti il noleggio da 100 Mbps indica Starlink V5). Sull'unità ricevuta nel nostro ordine con dicitura Mini X, l'etichetta fisica riporta il modello UTA-231 (Anatel 01537-25-13890), lo stesso codice UTA-231 della documentazione normativa pubblica di Starlink. Nella schermata d'ordine che abbiamo consultato, il Router Mini compariva come articolo opzionale, quindi controlla cosa c'è nella tua scatola."
         ]
       }
     ],
@@ -345793,7 +345793,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "공식 사양 비교: Mini vs 스탠다드 4 X(Router 3 포함)",
         "paragraphs": [
-          "스탠다드 4 X는 Mini보다 ₩115,000 더 비싼 만큼 안테나 면적이 두 배 이상 넓고, 실내용 독립 공유기(Router 3)가 기본 포함됩니다. 아래 수치는 임의 추정치가 아니라 [스타링크 공식 사양 페이지](https://www.starlink.com/specifications)에 등재된 값입니다. 참고로 브라질 주거용 주문 화면에서 'Mini X'로 표시된 당사 수령 실물 안테나 라벨에는 모델명 'UTA-231'(브라질 Anatel 인증 01537-25-13890)이 기재되어 있었으며, 이는 [스타링크 공개 UTA-231 규제 적합성 문서](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)의 모델 코드와 동일합니다. 스타링크 고객센터는 [Mini X 키트](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941)를 Starlink Mini와 Router Mini로 구성된 제품으로 설명하며, [Mini X 사양표](https://starlink.com/public-files/specification_sheet_mini_x_ko-KR.pdf)는 안테나를 Mini로 기재하고 같은 1.10 kg, 25~40 W를 제시합니다. 당사가 확인한 브라질 주문 화면에서는 Router Mini가 선택 품목으로 표시되었으니, 본인 주문 화면에서 구성품을 확인하세요."
+          "스탠다드 4 X는 Mini보다 ₩115,000 더 비싼 만큼 안테나 면적이 두 배 이상 넓고, 실내용 독립 공유기(Router 3)가 기본 포함됩니다. 아래 수치는 임의 추정치가 아니라 [스타링크 공식 사양 페이지](https://www.starlink.com/specifications)에 등재된 값입니다. 참고로 주거용 주문 화면에서 'Mini X'로 표시된 당사 수령 실물 안테나 라벨에는 모델명 'UTA-231'(Anatel 인증 01537-25-13890)이 기재되어 있었으며, 이는 [스타링크 공개 UTA-231 규제 적합성 문서](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf)의 모델 코드와 동일합니다. 스타링크 고객센터는 [Mini X 키트](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941)를 Starlink Mini와 Router Mini로 구성된 제품으로 설명하며, [Mini X 사양표](https://starlink.com/public-files/specification_sheet_mini_x_ko-KR.pdf)는 안테나를 Mini로 기재하고 같은 1.10 kg, 25~40 W를 제시합니다. 당사가 확인한 주문 화면에서는 Router Mini가 선택 품목으로 표시되었으니, 본인 주문 화면에서 구성품을 확인하세요."
         ],
         "comparisonTable": {
           "caption": "스타링크 공식 사양표 기준 Mini와 Standard 4 X(Gen 3 + Router 3) 비교.",
@@ -345988,7 +345988,7 @@ const reviewsChunk2: unknown[] = [
           "추천 크레딧은 두 키트 중 무엇을 사도 받을 수 있나요? 네. starlink.com의 추천 링크로 처음 주문하고 두 번의 청구 주기를 유지·납부하면 Mini와 스탠다드 4 X 모두 대상에 포함됩니다. 한국 보상 금액은 65,000원(주문 화면에서 확인)입니다.",
           "정전 대비 UPS나 휴대용 파워뱅크에 연결하기에는 어느 쪽이 좋나요? 평균 소비전력이 25~40 W인 Mini가 훨씬 유리합니다. 스탠다드 4 X(75~100 W)보다 소비전력이 훨씬 적어 같은 배터리에서도 더 오래 버티는 편이며 100 W USB PD 전원도 공식 지원합니다.",
           "Mini에도 일반 LAN선(RJ45)을 꽂거나 바이패스 모드를 쓸 수 있나요? Mini에는 잠금식 Ethernet LAN 포트 1개가 있으며 전용 Ethernet 케이블은 별매입니다(일반 RJ45 케이블을 쓰면 IP67 Type 4 방수 성능이 유지되지 않습니다). 유선으로 개인 라우터를 연결하는 바이패스 모드를 지원하며(Mini에서 바이패스 해제 시 공장 초기화 필요), 공식 스타링크 메시(Router Mini, Router 3, 2세대 라우터 최대 3노드)만 호환되고 타사 메시는 지원하지 않습니다.",
-          "Starlink Mini와 Starlink Mini X의 차이는 무엇인가요? 스타링크 고객센터에 따르면 Mini X는 키트 이름으로, Starlink Mini와 Router Mini로 구성됩니다. 안테나는 같은 Mini이며 Mini X 사양표도 같은 안테나 데이터를 제시합니다. 스타링크 공식 사양 페이지에는 소형 안테나가 'Starlink Mini'로 표기되지만, 브라질·포르투갈·말레이시아 등의 주문 화면에서는 'Mini X'(미국 100Mbps 임대 화면에서는 'Starlink V5')라는 이름으로 표시됩니다. 당사가 브라질에서 'Mini X' 표시로 주문해 수령한 실물 기기 라벨의 모델명은 'UTA-231'(Anatel 01537-25-13890)로, 스타링크 공개 규제 문서의 UTA-231 코드와 같았습니다. 당사가 확인한 브라질 주문 화면에서는 Router Mini가 선택 품목으로 표시되었으니, 본인 주문 화면에서 박스 구성품을 확인하세요."
+          "Starlink Mini와 Starlink Mini X의 차이는 무엇인가요? 스타링크 고객센터에 따르면 Mini X는 키트 이름으로, Starlink Mini와 Router Mini로 구성됩니다. 안테나는 같은 Mini이며 Mini X 사양표도 같은 안테나 데이터를 제시합니다. 스타링크 공식 사양 페이지에는 소형 안테나가 'Starlink Mini'로 표기되지만, 포르투갈·말레이시아 등의 주문 화면에서는 'Mini X'(미국 100Mbps 임대 화면에서는 'Starlink V5')라는 이름으로 표시됩니다. 당사가 'Mini X' 표시로 주문해 수령한 실물 기기 라벨의 모델명은 'UTA-231'(Anatel 01537-25-13890)로, 스타링크 공개 규제 문서의 UTA-231 코드와 같았습니다. 당사가 확인한 주문 화면에서는 Router Mini가 선택 품목으로 표시되었으니, 본인 주문 화면에서 박스 구성품을 확인하세요."
         ]
       }
     ],
@@ -346804,7 +346804,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "المقارنة التقنية الرسمية: Starlink Mini مقابل Standard 4 X",
         "paragraphs": [
-          "الفارق بين الطبقين لا يقتصر على الحجم والسعر في عُمان أو قطر، بل يشمل مكان الراوتر (مدمج أم منفصل)، استهلاك الكهرباء، جيل الواي فاي، وعدد منافذ الشبكة السلكية. البيانات التالية مأخوذة حرفيًا من [صفحة المواصفات الرسمية لـ Starlink](https://www.starlink.com/specifications). وفي الطلب المنزلي الذي استلمناه فعليًا في البرازيل (حيث ظهرت التسمية Mini X في شاشة الطلب)، يحمل ملصق الطبق الفعلي طراز UTA-231 (اعتماد Anatel رقم 01537-25-13890)، وهو رمز الطراز نفسه الوارد في [وثيقة المطابقة التنظيمية العامة لطراز UTA-231 من Starlink](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf). ويعرّف مركز مساعدة Starlink [طقم Mini X](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941) بأنه Starlink Mini مع Router Mini، وتصف [ورقة مواصفات Mini X](https://starlink.com/public-files/specification_sheet_mini_x_ar-SA.pdf) الهوائي بأنه Mini، بالوزن نفسه 1.10 كجم واستهلاك 25–40 واط. وفي شاشة الطلب التي راجعناها في البرازيل ظهر Router Mini كعنصر اختياري، فتأكد في طلبك مما يأتي في العلبة."
+          "الفارق بين الطبقين لا يقتصر على الحجم والسعر في عُمان أو قطر، بل يشمل مكان الراوتر (مدمج أم منفصل)، استهلاك الكهرباء، جيل الواي فاي، وعدد منافذ الشبكة السلكية. البيانات التالية مأخوذة حرفيًا من [صفحة المواصفات الرسمية لـ Starlink](https://www.starlink.com/specifications). وفي الطلب المنزلي الذي استلمناه فعليًا (حيث ظهرت التسمية Mini X في شاشة الطلب)، يحمل ملصق الطبق الفعلي طراز UTA-231 (اعتماد Anatel رقم 01537-25-13890)، وهو رمز الطراز نفسه الوارد في [وثيقة المطابقة التنظيمية العامة لطراز UTA-231 من Starlink](https://starlink.com/public-files/EU_DOC_UTA-231_R04.pdf). ويعرّف مركز مساعدة Starlink [طقم Mini X](https://starlink.com/support/article/55a3095c-62ea-59c7-dacb-a91dde272941) بأنه Starlink Mini مع Router Mini، وتصف [ورقة مواصفات Mini X](https://starlink.com/public-files/specification_sheet_mini_x_ar-SA.pdf) الهوائي بأنه Mini، بالوزن نفسه 1.10 كجم واستهلاك 25–40 واط. وفي شاشة الطلب التي راجعناها ظهر Router Mini كعنصر اختياري، فتأكد في طلبك مما يأتي في العلبة."
         ],
         "comparisonTable": {
           "caption": "مواصفات المصنع الرسمية لطقم Starlink Mini مقابل Starlink Standard 4 X (V4) مع Router 3.",
@@ -346999,7 +346999,7 @@ const reviewsChunk2: unknown[] = [
           "أيهما أفضل للعمل على بطارية أو UPS عند انقطاع الكهرباء؟ يتفوّق Mini بفارق كبير لأن متوسط استهلاكه 25–40 واط فقط مقارنة بـ 75–100 واط في Standard 4 X، كما يدعم التشغيل عبر كابل USB PD بقدرة 100 واط أو تيار مستمر 12–48 فولت.",
           "هل يحصل المشتري على مكافأة الإحالة مع كل من Mini وStandard؟ نعم، كلا الجهازين مؤهل عند فتح الطلب الجديد عبر رابط الإحالة على starlink.com ودفع دورتي فوترة كاملتين. وتختلف قيمة المكافأة من بلد لآخر (مثلًا ر.ق. 160 في قطر ود.إ. 150 في الإمارات)، لذلك اعتمد المبلغ الذي يظهر في طلبك قبل الدفع.",
           "هل يمكن توصيل كابل شبكة عادي بمنفذ Starlink Mini أو تفعيل وضع Bypass؟ تحتوي Mini على منفذ Ethernet LAN واحد بقفل ويُباع كابل Ethernet الخاص بها منفصلًا، كما أن استخدام كابل RJ45 عادي يفقد الطبق عزل IP67 Type 4. وتدعم وضع Bypass لتمرير الاتصال سلكيًا إلى راوتر أو نظام خاص (يتطلب الخروج من Bypass إعادة ضبط المصنع) وتدعم شبكة Mesh الرسمية من Starlink (المتوافقة مع Router Mini وRouter 3 وراوتر الجيل الثاني حتى 3 عقد؛ ولا تدعم Mesh من شركات أخرى).",
-          "ما الفرق بين Starlink Mini وStarlink Mini X؟ بحسب مركز مساعدة Starlink، Mini X هو اسم الطقم: Starlink Mini مع Router Mini. الهوائي هو Mini نفسه، وتكرر [ورقة مواصفات Mini X](https://starlink.com/public-files/specification_sheet_mini_x_ar-SA.pdf) بياناته. وتعرض شاشة الطلب في أسواق مثل البرازيل والبرتغال وماليزيا اسم Mini X (وتعرض شاشة إيجار 100 Mbps في الولايات المتحدة اسم Starlink V5). وفي الوحدة التي استلمناها فعليًا في البرازيل تحت اسم Mini X، يحمل ملصق الجهاز طراز UTA-231 (اعتماد Anatel رقم 01537-25-13890)، وهو نفس الرمز الوارد في وثائق المطابقة التنظيمية العامة لـ Starlink. وفي شاشة الطلب التي راجعناها في البرازيل ظهر Router Mini كعنصر اختياري، فتأكد في طلبك مما يأتي في العلبة."
+          "ما الفرق بين Starlink Mini وStarlink Mini X؟ بحسب مركز مساعدة Starlink، Mini X هو اسم الطقم: Starlink Mini مع Router Mini. الهوائي هو Mini نفسه، وتكرر [ورقة مواصفات Mini X](https://starlink.com/public-files/specification_sheet_mini_x_ar-SA.pdf) بياناته. وتعرض شاشة الطلب في أسواق مثل البرتغال وماليزيا اسم Mini X (وتعرض شاشة إيجار 100 Mbps في الولايات المتحدة اسم Starlink V5). وفي الوحدة التي استلمناها فعليًا تحت اسم Mini X، يحمل ملصق الجهاز طراز UTA-231 (اعتماد Anatel رقم 01537-25-13890)، وهو نفس الرمز الوارد في وثائق المطابقة التنظيمية العامة لـ Starlink. وفي شاشة الطلب التي راجعناها ظهر Router Mini كعنصر اختياري، فتأكد في طلبك مما يأتي في العلبة."
         ]
       }
     ],
@@ -347549,7 +347549,7 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "Most shoppers compare only the headline megabit caps, yet the checkout silently ties each plan to distinct hardware and installation pricing. In the US Carson City checkout, choosing 100 Mbps assigns a V5 kit plus Router Mini rental and charges $99 if you want professional installation; moving to 200 Mbps switches the kit to the Standard 4 X and cuts professional installation to $49; picking Max adds an extra Router Mini alongside the Standard 4 X kit at $0 rental and drops installation to $0.",
           "In the UK, all three plans ship with the Standard 4 rental, and the free installation trigger waits until Max. Specifically, UK 100 Mbps and 200 Mbps both price optional installation at £74, and only Max bundles professional installation at £0.",
-          "Unlike Brazil or Mexico, where subsidized hardware purchase offers can attach a mandatory 12-month term and early change fees, the tested US and UK rental offers carried no fixed-term lockup, requiring only that rented kits be returned if you cancel. If you want to review full cancellation mechanics and regional 12-month contract rules across countries, read our [Starlink contract and cancellation guide](/en/reviews/starlink-contract-cancel-refund)."
+          "Unlike Mexico, where subsidized hardware purchase offers can attach a mandatory 12-month term and early change fees, the tested US and UK rental offers carried no fixed-term lockup, requiring only that rented kits be returned if you cancel. If you want to review full cancellation mechanics and regional 12-month contract rules across countries, read our [Starlink contract and cancellation guide](/en/reviews/starlink-contract-cancel-refund)."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-antena-roteador-oficial.webp",
@@ -348167,7 +348167,7 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "Comparer uniquement le plafond de téléchargement masque deux différences concrètes visibles sur la colonne de matériel. En France, le forfait Résidentiel 100 Mbit/s expédie le kit Mini X en location gratuite, alors que le passage à 200 Mbit/s remplace ce matériel par l'antenne Standard 4 tout en conservant le loyer du kit à 0 €. L'auto-installation ne coûte rien sur aucun palier, mais une pose professionnelle facturée 172 € sur 100 Mbit/s et 200 Mbit/s devient gratuite avec le forfait Max.",
           "Comme le matériel est fourni en location à 0 € dans cette offre française, vous devez impérativement restituer le kit complet si vous résiliez le contrat. Par ailleurs, la page indique que Starlink se réserve la possibilité d'ajuster ses prix avec un préavis de 30 jours.",
-          "Sur d'autres marchés comme le Brésil ou le Mexique, certains kits subventionnés imposent une durée minimale de 12 mois avec indemnité proportionnelle en cas de sortie anticipée. Pour comparer en détail les conditions de résiliation et de restitution de matériel, consultez notre [guide sur l'engagement et la résiliation Starlink](/fr/reviews/starlink-engagement-resilier)."
+          "Sur d'autres marchés comme le Mexique, certains kits subventionnés imposent une durée minimale de 12 mois avec indemnité proportionnelle en cas de sortie anticipée. Pour comparer en détail les conditions de résiliation et de restitution de matériel, consultez notre [guide sur l'engagement et la résiliation Starlink](/fr/reviews/starlink-engagement-resilier)."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-antena-roteador-oficial.webp",
@@ -348469,7 +348469,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Was sich außer Mbit/s ändert: Antenne, Mietkit und Gratis-Montage",
         "paragraphs": [
           "Wer nur auf die Monatsrate blickt, übersieht die gekoppelten Hardware- und Servicevorteile. In Deutschland liefert der Tarif 100 Mbit/s das Mietkit Mini X zu 0 €, während 200 Mbit/s und Max auf die größere Standard 4 zu 0 € wechseln. Die Selbstmontage bleibt immer kostenfrei; wer hingegen einen Techniker wünscht, zahlt bei 100 und 200 Mbit/s pauschal 172 €, während Max diese Profi-Installation ohne Aufpreis einschließt.",
-          "Gleichzeitig lohnt der Blick ins Kleingedruckte der deutschen Bestellseite: Da die Hardware gemietet ist, bleibt sie Eigentum von Starlink und muss bei einer Vertragsbeendigung zurückgeschickt werden. Zudem weist der deutsche Checkout ausdrücklich darauf hin, dass die Kündigung gebührenfrei bleibt, im Gegensatz zu subventionierten 12-Monats-Kaufmodellen in Regionen wie Brasilien oder Mexiko.",
+          "Gleichzeitig lohnt der Blick ins Kleingedruckte der deutschen Bestellseite: Da die Hardware gemietet ist, bleibt sie Eigentum von Starlink und muss bei einer Vertragsbeendigung zurückgeschickt werden. Zudem weist der deutsche Checkout ausdrücklich darauf hin, dass die Kündigung gebührenfrei bleibt, im Gegensatz zu subventionierten 12-Monats-Kaufmodellen in Ländern wie Mexiko.",
           "Wenn Sie die genauen Rückgaberegeln, Kündigungsfristen und internationalen Vertragsunterschiede nachlesen möchten, finden Sie alle Details in unserem [Ratgeber zu Starlink-Vertrag und Kündigung](/de/reviews/starlink-vertrag-kuendigen)."
         ],
         "image": {
@@ -348772,7 +348772,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Cosa cambia oltre ai Mbps: antenna, noleggio e posa gratuita",
         "paragraphs": [
           "Fermarsi al numero di megabit nasconde due differenze pratiche fondamentali nella pagina d'ordine. In Italia, il piano 100 Mbps include il kit Mini X a noleggio a 0 €, mentre passando a 200 Mbps o Max si riceve la parabola Standard 4 sempre a 0 €. L'installazione fai-da-te non comporta costi extra su nessun livello, ma richiedere un tecnico costa 172 € su 100 Mbps e 200 Mbps e diventa gratuito solo scegliendo Max.",
-          "Poiché in Italia l'hardware viene concesso in comodato o noleggio gratuito, non esistono vincoli temporali fissi ma in caso di disdetta occorre restituire l'attrezzatura completa. Nei mercati extraeuropei come Brasile o Messico esistono invece offerte d'acquisto scontate soggette a vincolo di 12 mesi e penali proporzionali.",
+          "Poiché in Italia l'hardware viene concesso in comodato o noleggio gratuito, non esistono vincoli temporali fissi ma in caso di disdetta occorre restituire l'attrezzatura completa. Nei mercati extraeuropei come il Messico esistono invece offerte d'acquisto scontate soggette a vincolo di 12 mesi e penali proporzionali.",
           "Per approfondire le condizioni di recesso, restituzione del kit e le regole contrattuali nei diversi Paesi, puoi leggere la nostra [guida su contratto e disdetta Starlink](/it/reviews/starlink-contratto-disdetta)."
         ],
         "image": {
@@ -348913,7 +348913,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-plans-100-200-max-ja",
     "locale": "ja",
     "translationKey": "starlink-planos-residenciais",
-    "title": "Starlinkの住宅プラン：日本で選べるのは「ホーム」だけ？",
+    "title": "Starlinkの住宅プラン：東京で確認した「ホーム」とは？",
     "seoTitle": "Starlink 100・200・Maxの選び方と日本のホーム",
     "type": "選び方ガイド",
     "category": "guias-praticos-utilidade",
@@ -348933,7 +348933,7 @@ const reviewsChunk2: unknown[] = [
       }
     ],
     "description": "日本では住宅向けが「ホーム（Max 300+ Mbps）」の1プランのみ表示され、海外では100・200・Maxの3段階があります。料金、レンタル機器、公式速度仕様、プラン変更の注意点を比較します。",
-    "metaDescription": "Starlinkの100 Mbps・200 Mbps・Maxの違いと日本の「ホーム（JP¥3,550/月・Miniレンタル¥0）」を比較。公式速度仕様やプラン変更時の制限、紹介特典7,000円の条件まで整理しました。",
+    "metaDescription": "Starlinkの100 Mbps・200 Mbps・Maxの違いと日本の「ホーム（JP¥7,100/月・Miniレンタル¥0）」を比較。公式速度仕様やプラン変更時の制限、紹介特典7,000円の条件まで整理しました。",
     "publishedAt": "2026年11月24日",
     "publishedAtISO": "2026-11-24",
     "updatedAt": "2026-12-03",
@@ -349396,7 +349396,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "속도 외에 달라지는 점: 안테나(Mini vs Standard), 약정, 설치 비용",
         "paragraphs": [
           "해외 3단계 요금제(100 / 200 / Max)에서는 요금제 선택이 곧 안테나와 설치 비용으로 이어집니다. 유럽은 100Mbps에서 Mini X(0 € 임대)를 주지만 200Mbps와 Max부터는 Standard 4(0 € 임대)로 바뀌고, 영국은 세 요금제 모두 Standard 4(£0 임대)입니다. 무료 전문 설치(172 € / £74 절약)는 Max에만 포함됩니다. 미국에서는 100Mbps가 Starlink V5(전문 설치 $99), 200Mbps가 Standard 4 X(전문 설치 $49), Max가 Standard 4 X(전문 설치 $0) 구성입니다.",
-          "반면 한국 주문 화면에서는 100Mbps를 고르든 맥스를 고르든 구매할 키트(Mini ₩160,000 또는 Standard 4 X ₩275,000)를 사용자가 직접 선택하며, 두 경우 모두 12개월 약정이나 임대 반납 의무가 없습니다. 참고로 브라질(Max 보조금 키트 R$ 49는 12개월 약정 및 중도 해지 위약금 부과, 100Mbps는 무약정)이나 멕시코(Standard 4 X 12개월 약정)처럼 국가에 따라 12개월 약정이 붙기도 합니다. 해지·환불 규정은 [스타링크 약정과 해지 가이드](/ko/reviews/starlink-cancel-ko)에서, 두 키트의 소비전력·Wi-Fi 범위·포트 차이는 [스타링크 Mini vs Standard 비교](/ko/reviews/starlink-mini-or-standard-ko)에서 자세히 다룹니다."
+          "반면 한국 주문 화면에서는 100Mbps를 고르든 맥스를 고르든 구매할 키트(Mini ₩160,000 또는 Standard 4 X ₩275,000)를 사용자가 직접 선택하며, 두 경우 모두 12개월 약정이나 임대 반납 의무가 없습니다. 참고로 멕시코(Standard 4 X 12개월 약정)처럼 국가에 따라 12개월 약정이 붙기도 합니다. 해지·환불 규정은 [스타링크 약정과 해지 가이드](/ko/reviews/starlink-cancel-ko)에서, 두 키트의 소비전력·Wi-Fi 범위·포트 차이는 [스타링크 Mini vs Standard 비교](/ko/reviews/starlink-mini-or-standard-ko)에서 자세히 다룹니다."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-antena-roteador-oficial.webp",
@@ -350347,7 +350347,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "ما الذي يتغير غير السرعة: الطبق (Mini مقابل Standard)، التعاقد، والتركيب",
         "paragraphs": [
           "في أسواق 100 و200 وMax، لا تغيّر الترقية سرعة التنزيل وحدها، بل تغيّر الطبق ورسوم التركيب أيضًا. في أوروبا تأتي باقة 100 Mbps مع طبق Mini X (إيجار 0 €، وتركيب احترافي اختياري بـ 172 €)، بينما تنتقل باقتا 200 Mbps وMax إلى طبق Standard 4 الأكبر (وStandard 4 X في Max بلشبونة)، وتقتصر مجانية التركيب الاحترافي على باقة Max وحدها. أما في بريطانيا فتأتي الباقات الثلاث مع Standard 4 (إيجار £0، وتركيب £74 في 100 و200 ومجاني في Max). وفي الولايات المتحدة تمنح 100 Mbps جهاز Starlink V5 (تركيب $99 اختياري)، وتخفض 200 Mbps رسم التركيب إلى $49 مع Standard 4 X، بينما تلغيه Max ($0) مع Standard 4 X أيضًا.",
-          "أما في عُمان وقطر، فالجهاز يُشترى بالكامل بدون عقد التزام لـ 12 شهرًا (على عكس باقة Max المدعومة في البرازيل أو Standard 4 X في المكسيك حيث يُفرض التزام 12 شهرًا وغرامة إلغاء مبكر). وفي عُمان تتيح الشاشة للمشترك اختيار Standard 4 X أو Mini الأقل استهلاكًا للطاقة بنفس السعر الشهري للباقة. راجع تفاصيل الإلغاء والاسترداد في [دليل العقد والإلغاء](/ar/reviews/starlink-cancel-ar) والفروق التقنية بين الجهازين في [مقارنة Mini مقابل Standard](/ar/reviews/starlink-mini-or-standard-ar)."
+          "أما في عُمان وقطر، فالجهاز يُشترى بالكامل بدون عقد التزام لـ 12 شهرًا (على عكس Standard 4 X في المكسيك حيث يُفرض التزام 12 شهرًا وغرامة إلغاء مبكر). وفي عُمان تتيح الشاشة للمشترك اختيار Standard 4 X أو Mini الأقل استهلاكًا للطاقة بنفس السعر الشهري للباقة. راجع تفاصيل الإلغاء والاسترداد في [دليل العقد والإلغاء](/ar/reviews/starlink-cancel-ar) والفروق التقنية بين الجهازين في [مقارنة Mini مقابل Standard](/ar/reviews/starlink-mini-or-standard-ar)."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-antena-roteador-oficial.webp",
@@ -355539,7 +355539,7 @@ const reviewsChunk2: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "I bought and tested Starlink Mini X with Router Mini on Brazil's Residential Max plan: delivery, balcony test setup, 200 Mbps first test and indoor Wi-Fi.",
+    "description": "I bought and tested Starlink Mini X with Router Mini on the Residential Max plan: delivery, balcony test setup, 200 Mbps first test and indoor Wi-Fi.",
     "metaDescription": "I tested Starlink Mini X with Router Mini at home: 15-20 min setup, 200 Mbps on 1st test on the balcony and Wi-Fi reach through thick walls.",
     "publishedAt": "November 26, 2026",
     "publishedAtISO": "2026-11-26",
@@ -355559,7 +355559,7 @@ const reviewsChunk2: unknown[] = [
       {
         "image": "/images/reviews/starlink/starlink-mini-x-caixa-fechada.webp",
         "alt": "Closed cardboard shipping box of the Starlink Mini X kit resting on a table",
-        "caption": "Outer shipping box of the Starlink Mini X kit delivered to my home in Brazil.",
+        "caption": "Outer shipping box of the Starlink Mini X kit delivered to my home.",
         "objectFit": "cover",
         "aspectRatio": 1.6842
       },
@@ -355572,7 +355572,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-x-traseira-portas-anatel.webp",
-        "alt": "Rear of the Starlink Mini X dish with kickstand lifted, showing the DC power input, sealed RJ45 port and Brazil Anatel label",
+        "alt": "Rear of the Starlink Mini X dish with kickstand lifted, showing the DC power input, sealed RJ45 port and Anatel label",
         "caption": "Under the Mini X hinged kickstand sit the power connector and the RJ45 port protected by a weather seal plug.",
         "objectFit": "contain",
         "aspectRatio": 0.5631
@@ -355586,7 +355586,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-roteador-portas-base.webp",
-        "alt": "Metal stand and underside of the Starlink Router Mini showing the two numbered Ethernet ports 1 and 2 and Brazil Anatel certification",
+        "alt": "Metal stand and underside of the Starlink Router Mini showing the two numbered Ethernet ports 1 and 2 and Anatel certification",
         "caption": "The Router Mini includes its own metal base and features two wired Ethernet ports (1 and 2) underneath.",
         "objectFit": "cover",
         "aspectRatio": 1.7758
@@ -355611,10 +355611,10 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "When neighborhood fiber fluctuates or drops in the middle of work, having an independent backup connection pays off even at an urban address with wired service.",
           "On November 19, 2026, I bought the Starlink Mini X kit on the Residential Max plan. The kit came with the dish, the power accessories and a Router Mini with its own base. The order arrived seven days later, on November 26, 2026, well packed, with each piece separated in molded pulp dividers.",
-          "Right after completing the purchase on the official website, I was able to schedule the free professional installation included with the Brazilian plan (this varies by country) directly through an external booking partner linked by Starlink, with the visit set for December 10, 2026. If you plan to subscribe for the first time, starting your order on starlink.com through the official link on our [Starlink referral page](/en/coupons/starlink) locks in US$ 100 in the US or £40 in the UK as a bill credit after two paid billing cycles (and the referrer gets the same reward), alongside the 30-day window to test and return the undamaged kit if the signal does not meet your needs."
+          "Right after completing the purchase on the official website, I was able to schedule the free professional installation included with the plan (this varies by country) directly through an external booking partner linked by Starlink, with the visit set for December 10, 2026. If you plan to subscribe for the first time, starting your order on starlink.com through the official link on our [Starlink referral page](/en/coupons/starlink) locks in US$ 100 in the US or £40 in the UK as a bill credit after two paid billing cycles (and the referrer gets the same reward), alongside the 30-day window to test and return the undamaged kit if the signal does not meet your needs."
         ],
         "comparisonTable": {
-          "caption": "Items received in my Residential Max order in Brazil and specs printed on the labels.",
+          "caption": "Items received in my Residential Max order and specs printed on the labels.",
           "headers": [
             "Order hardware",
             "Model and certification",
@@ -355623,12 +355623,12 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "Starlink Mini X kit (with built-in router)",
-              "UTA-231, IP67 Type 4 rating, Brazil Anatel 01537-25-13890",
-              "Rear hinged kickstand, grey DC power cable, 60 W power supply (UTP-231P, Brazil plug) and pipe adapter"
+              "UTA-231, IP67 Type 4 rating, Anatel 01537-25-13890",
+              "Rear hinged kickstand, grey DC power cable, 60 W power supply (UTP-231P) and pipe adapter"
             ],
             [
               "Starlink Router Mini (included in the Mini X kit)",
-              "Brazil Anatel 03912-25-13890",
+              "Anatel 03912-25-13890",
               "Metal stand base, compact power adapter (UTP-251L) and 2 numbered RJ45 Ethernet ports (1 and 2) on the base"
             ]
           ]
@@ -355674,8 +355674,8 @@ const reviewsChunk2: unknown[] = [
         },
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-painel-residencial-max.webp",
-          "alt": "Starlink app dashboard in Portuguese from the Brazilian unit showing the Mini dish on the Residential Max plan downloading a software update at 86%",
-          "caption": "Portuguese Starlink app dashboard on my Brazilian unit confirming the Mini on the Residential Max plan during the initial update.",
+          "alt": "Starlink app dashboard in Portuguese from my unit showing the Mini dish on the Residential Max plan downloading a software update at 86%",
+          "caption": "Portuguese Starlink app dashboard on my unit confirming the Mini on the Residential Max plan during the initial update.",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
         },
@@ -355706,7 +355706,7 @@ const reviewsChunk2: unknown[] = [
               "label": "First test upload",
               "value": "19",
               "unit": " Mbps",
-              "note": "Brazil Residential Max plan"
+              "note": "Residential Max plan"
             },
             {
               "label": "Latency (ping)",
@@ -355760,7 +355760,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-configuracoes.webp",
           "alt": "Settings menu in the Portuguese Starlink app showing Router and Starlink tabs, sleep schedule and obstruction map reset",
-          "caption": "Dish settings menu inside the Portuguese Starlink app on my Brazilian unit.",
+          "caption": "Dish settings menu inside the Portuguese Starlink app on my unit.",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
         },
@@ -355912,7 +355912,7 @@ const reviewsChunk2: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "Compré y probé Starlink Mini X con Router Mini en el plan Residencial Max de Brasil: envío, apoyo en el balcón, 200 Mbps en la primera prueba y alcance Wi-Fi.",
+    "description": "Compré y probé Starlink Mini X con Router Mini en el plan Residencial Max: envío, apoyo en el balcón, 200 Mbps en la primera prueba y alcance Wi-Fi.",
     "metaDescription": "Probé Starlink Mini X con Router Mini en Residencial Max: activación en 15 a 20 min, 200 Mbps en 1.ª prueba en el balcón y Wi-Fi tras muros gruesos.",
     "publishedAt": "26 de noviembre de 2026",
     "publishedAtISO": "2026-11-26",
@@ -355932,7 +355932,7 @@ const reviewsChunk2: unknown[] = [
       {
         "image": "/images/reviews/starlink/starlink-mini-x-caixa-fechada.webp",
         "alt": "Caja de cartón cerrada del kit Starlink Mini X apoyada sobre una mesa",
-        "caption": "Embalaje exterior del kit Starlink Mini X entregado en mi domicilio en Brasil.",
+        "caption": "Embalaje exterior del kit Starlink Mini X entregado en mi domicilio.",
         "objectFit": "cover",
         "aspectRatio": 1.6842
       },
@@ -355945,7 +355945,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-x-traseira-portas-anatel.webp",
-        "alt": "Parte trasera de la antena Starlink Mini X con el soporte articulado levantado, entrada de corriente CC, puerto RJ45 sellado y etiqueta de Anatel en Brasil",
+        "alt": "Parte trasera de la antena Starlink Mini X con el soporte articulado levantado, entrada de corriente CC, puerto RJ45 sellado y etiqueta de Anatel",
         "caption": "Bajo el soporte articulado de la Mini X quedan el conector de corriente y el puerto RJ45 protegido con tapón de sellado.",
         "objectFit": "contain",
         "aspectRatio": 0.5631
@@ -355959,7 +355959,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-roteador-portas-base.webp",
-        "alt": "Base metálica y parte inferior del Router Mini de Starlink con los dos puertos Ethernet numerados 1 y 2 y la homologación de Anatel en Brasil",
+        "alt": "Base metálica y parte inferior del Router Mini de Starlink con los dos puertos Ethernet numerados 1 y 2 y la homologación de Anatel",
         "caption": "El Router Mini incluye su propia base metálica y trae dos puertos Ethernet cableados (1 y 2) en la parte inferior.",
         "objectFit": "cover",
         "aspectRatio": 1.7758
@@ -355984,10 +355984,10 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "Cuando la fibra del barrio oscila o se corta en plena jornada laboral, contar con un enlace independiente compensa incluso en una dirección urbana con servicio por cable.",
           "El 19/11/2026 compré el kit de la Starlink Mini X con el plan Residencial Max. El kit llegó con la antena, los accesorios de la fuente y un Router Mini con base propia. El pedido llegó siete días después, el 26/11/2026, bien embalado, con cada pieza separada en las bandejas de pulpa moldeada.",
-          "Nada más cerrar la compra en la web oficial, pude programar la instalación profesional gratuita incluida en el plan brasileño (esto varía según el país) directamente en una plataforma externa indicada por la propia Starlink, con visita prevista para el 10/12/2026. Si vas a contratar por primera vez, abrir el pedido en starlink.com desde el enlace oficial de nuestra [página de referido de Starlink](/es/coupons/starlink) asegura 45 € de crédito en factura en España (y referencia de MX$ 700 en México; confirma siempre el importe que muestra tu pantalla de pedido antes de pagar) tras dos ciclos pagados al día, y quien invita recibe el mismo valor, además de la ventana de 30 días para probar y devolver el kit sin daños si la señal no cumple en tu domicilio."
+          "Nada más cerrar la compra en la web oficial, pude programar la instalación profesional gratuita incluida en el plan (esto varía según el país) directamente en una plataforma externa indicada por la propia Starlink, con visita prevista para el 10/12/2026. Si vas a contratar por primera vez, abrir el pedido en starlink.com desde el enlace oficial de nuestra [página de referido de Starlink](/es/coupons/starlink) asegura 45 € de crédito en factura en España (y referencia de MX$ 700 en México; confirma siempre el importe que muestra tu pantalla de pedido antes de pagar) tras dos ciclos pagados al día, y quien invita recibe el mismo valor, además de la ventana de 30 días para probar y devolver el kit sin daños si la señal no cumple en tu domicilio."
         ],
         "comparisonTable": {
-          "caption": "Artículos recibidos en mi pedido del plan Residencial Max en Brasil y datos visibles en las etiquetas.",
+          "caption": "Artículos recibidos en mi pedido del plan Residencial Max y datos visibles en las etiquetas.",
           "headers": [
             "Equipo del pedido",
             "Modelo y homologación",
@@ -355996,12 +355996,12 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "Kit Starlink Mini X (con router integrado)",
-              "UTA-231, protección IP67 Tipo 4, Anatel Brasil 01537-25-13890",
-              "Soporte articulado trasero, cable de alimentación CC gris, fuente de 60 W (UTP-231P, clavija brasileña) y adaptador de tubo"
+              "UTA-231, protección IP67 Tipo 4, Anatel 01537-25-13890",
+              "Soporte articulado trasero, cable de alimentación CC gris, fuente de 60 W (UTP-231P) y adaptador de tubo"
             ],
             [
               "Router Mini Starlink (incluido en el kit de la Mini X)",
-              "Anatel Brasil 03912-25-13890",
+              "Anatel 03912-25-13890",
               "Base metálica de apoyo, fuente compacta (UTP-251L) y 2 puertos Ethernet RJ45 numerados (1 y 2) en la base"
             ]
           ]
@@ -356047,8 +356047,8 @@ const reviewsChunk2: unknown[] = [
         },
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-painel-residencial-max.webp",
-          "alt": "Panel de la app de Starlink en portugués de mi unidad brasileña mostrando la antena Mini en el plan Residencial Max descargando la actualización al 86%",
-          "caption": "Panel en portugués de la app en mi unidad brasileña confirmando la Mini en el plan Residencial Max durante la actualización inicial.",
+          "alt": "Panel de la app de Starlink en portugués de mi unidad mostrando la antena Mini en el plan Residencial Max descargando la actualización al 86%",
+          "caption": "Panel en portugués de la app en mi unidad confirmando la Mini en el plan Residencial Max durante la actualización inicial.",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
         },
@@ -356079,7 +356079,7 @@ const reviewsChunk2: unknown[] = [
               "label": "Subida en 1.ª prueba",
               "value": "19",
               "unit": " Mbps",
-              "note": "Plan Residencial Max en Brasil"
+              "note": "Plan Residencial Max"
             },
             {
               "label": "Latencia (ping)",
@@ -356133,7 +356133,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-configuracoes.webp",
           "alt": "Menú de ajustes en la app de Starlink en portugués con las pestañas de Router y Starlink, horario de inactividad y reinicio del mapa de obstrucciones",
-          "caption": "Menú de ajustes de la antena en la app de Starlink en portugués de mi unidad brasileña.",
+          "caption": "Menú de ajustes de la antena en la app de Starlink en portugués de mi unidad.",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
         },
@@ -356285,7 +356285,7 @@ const reviewsChunk2: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "J'ai acheté et testé Starlink Mini X avec Routeur Mini sur le forfait brésilien Résidentiel Max : livraison, appui sur le balcon, 200 Mbps au 1er test et portée Wi-Fi.",
+    "description": "J'ai acheté et testé Starlink Mini X avec Routeur Mini sur le forfait Résidentiel Max : livraison, appui sur le balcon, 200 Mbps au 1er test et portée Wi-Fi.",
     "metaDescription": "J'ai testé Starlink Mini X avec Routeur Mini chez moi : activation en 15 à 20 min, 200 Mbps au 1er essai sur le balcon et Wi-Fi à travers murs épais.",
     "publishedAt": "26 novembre 2026",
     "publishedAtISO": "2026-11-26",
@@ -356305,7 +356305,7 @@ const reviewsChunk2: unknown[] = [
       {
         "image": "/images/reviews/starlink/starlink-mini-x-caixa-fechada.webp",
         "alt": "Carton d'expédition fermé du kit Starlink Mini X posé sur une table",
-        "caption": "Emballage extérieur du kit Starlink Mini X livré à mon domicile au Brésil.",
+        "caption": "Emballage extérieur du kit Starlink Mini X livré à mon domicile.",
         "objectFit": "cover",
         "aspectRatio": 1.6842
       },
@@ -356318,7 +356318,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-x-traseira-portas-anatel.webp",
-        "alt": "Face arrière de l'antenne Starlink Mini X avec béquille relevée, prise d'alimentation CC, port RJ45 protégé et étiquette Anatel du Brésil",
+        "alt": "Face arrière de l'antenne Starlink Mini X avec béquille relevée, prise d'alimentation CC, port RJ45 protégé et étiquette Anatel",
         "caption": "Sous la béquille articulée de la Mini X se trouvent le connecteur d'alimentation et le port RJ45 protégé par un bouchon d'étanchéité.",
         "objectFit": "contain",
         "aspectRatio": 0.5631
@@ -356332,7 +356332,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-roteador-portas-base.webp",
-        "alt": "Base métallique et dessous du Routeur Mini Starlink montrant les deux ports Ethernet numérotés 1 et 2 et l'homologation Anatel du Brésil",
+        "alt": "Base métallique et dessous du Routeur Mini Starlink montrant les deux ports Ethernet numérotés 1 et 2 et l'homologation Anatel",
         "caption": "Le Routeur Mini s'accompagne de sa propre base métallique et intègre deux ports Ethernet filaires (1 et 2) par-dessous.",
         "objectFit": "cover",
         "aspectRatio": 1.7758
@@ -356357,10 +356357,10 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "Lorsque la fibre du quartier varie ou coupe en pleine journée de travail, disposer d'un lien de secours indépendant se justifie même à une adresse urbaine raccordée.",
           "Le 19/11/2026, j'ai acheté le kit Starlink Mini X avec le forfait Résidentiel Max. Le kit est arrivé avec l'antenne, les accessoires d'alimentation et un Routeur Mini avec son propre socle. La commande est arrivée sept jours plus tard, le 26/11/2026, bien emballée, chaque pièce séparée dans des compartiments en pulpe moulée.",
-          "Juste après avoir validé l'achat sur le site officiel, j'ai pu planifier l'installation professionnelle gratuite incluse dans l'offre brésilienne (cela varie selon les pays) directement sur un portail partenaire indiqué par Starlink, avec une intervention prévue le 10/12/2026. Si vous comptez vous abonner pour la première fois, ouvrir votre commande sur starlink.com depuis le lien officiel de notre [page de parrainage Starlink](/fr/coupons/starlink) garantit 45 € de crédit sur facture après deux cycles payés à temps (et le parrain reçoit le même montant), en plus de la fenêtre de 30 jours pour tester et renvoyer le kit intact si le signal ne convient pas à votre adresse."
+          "Juste après avoir validé l'achat sur le site officiel, j'ai pu planifier l'installation professionnelle gratuite incluse dans l'offre (cela varie selon les pays) directement sur un portail partenaire indiqué par Starlink, avec une intervention prévue le 10/12/2026. Si vous comptez vous abonner pour la première fois, ouvrir votre commande sur starlink.com depuis le lien officiel de notre [page de parrainage Starlink](/fr/coupons/starlink) garantit 45 € de crédit sur facture après deux cycles payés à temps (et le parrain reçoit le même montant), en plus de la fenêtre de 30 jours pour tester et renvoyer le kit intact si le signal ne convient pas à votre adresse."
         ],
         "comparisonTable": {
-          "caption": "Matériel reçu dans ma commande sur le forfait Résidentiel Max au Brésil et mentions lisibles sur les étiquettes.",
+          "caption": "Matériel reçu dans ma commande sur le forfait Résidentiel Max et mentions lisibles sur les étiquettes.",
           "headers": [
             "Matériel commandé",
             "Modèle et homologation",
@@ -356369,12 +356369,12 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "Kit Starlink Mini X (avec routeur intégré)",
-              "UTA-231, protection IP67 Type 4, Anatel Brésil 01537-25-13890",
-              "Béquille arrière articulée, câble d'alimentation CC gris, bloc 60 W (UTP-231P, prise brésilienne) et adaptateur de mât"
+              "UTA-231, protection IP67 Type 4, Anatel 01537-25-13890",
+              "Béquille arrière articulée, câble d'alimentation CC gris, bloc 60 W (UTP-231P) et adaptateur de mât"
             ],
             [
               "Routeur Mini Starlink (inclus dans le kit de la Mini X)",
-              "Anatel Brésil 03912-25-13890",
+              "Anatel 03912-25-13890",
               "Socle métallique d'appui, alimentation compacte (UTP-251L) et 2 ports Ethernet RJ45 numérotés (1 et 2) sous la base"
             ]
           ]
@@ -356420,8 +356420,8 @@ const reviewsChunk2: unknown[] = [
         },
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-painel-residencial-max.webp",
-          "alt": "Tableau de bord de l'appli Starlink en portugais sur mon appareil brésilien montrant l'antenne Mini sur le forfait Résidentiel Max pendant le téléchargement de la mise à jour à 86 %",
-          "caption": "Tableau de bord en portugais de l'appli sur mon appareil brésilien confirmant la Mini sur le forfait Résidentiel Max durant la mise à jour initiale.",
+          "alt": "Tableau de bord de l'appli Starlink en portugais sur mon appareil montrant l'antenne Mini sur le forfait Résidentiel Max pendant le téléchargement de la mise à jour à 86 %",
+          "caption": "Tableau de bord en portugais de l'appli sur mon appareil confirmant la Mini sur le forfait Résidentiel Max durant la mise à jour initiale.",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
         },
@@ -356452,7 +356452,7 @@ const reviewsChunk2: unknown[] = [
               "label": "Émission au 1er test",
               "value": "19",
               "unit": " Mbps",
-              "note": "Forfait brésilien Résidentiel Max"
+              "note": "Forfait Résidentiel Max"
             },
             {
               "label": "Latence (ping)",
@@ -356506,7 +356506,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-configuracoes.webp",
           "alt": "Menu Paramètres de l'appli Starlink en portugais affichant les onglets Routeur et Starlink, l'horaire d'inactivité et la réinitialisation de la carte d'obstructions",
-          "caption": "Menu des paramètres de l'antenne dans l'appli Starlink en portugais sur mon appareil brésilien.",
+          "caption": "Menu des paramètres de l'antenne dans l'appli Starlink en portugais sur mon appareil.",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
         },
@@ -356658,7 +356658,7 @@ const reviewsChunk2: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "Ich habe Starlink Mini X mit Router Mini im brasilianischen Tarif Residential Max getestet: Lieferung, Balkon-Test, 200 Mbit/s beim ersten Test und WLAN-Reichweite.",
+    "description": "Ich habe Starlink Mini X mit Router Mini im Tarif Residential Max getestet: Lieferung, Balkon-Test, 200 Mbit/s beim ersten Test und WLAN-Reichweite.",
     "metaDescription": "Starlink Mini X mit Router Mini zuhause getestet: Setup in 15 bis 20 Min., 200 Mbit/s im 1. Test auf dem Balkon und WLAN-Signal durch dicke Wände.",
     "publishedAt": "26. November 2026",
     "publishedAtISO": "2026-11-26",
@@ -356678,7 +356678,7 @@ const reviewsChunk2: unknown[] = [
       {
         "image": "/images/reviews/starlink/starlink-mini-x-caixa-fechada.webp",
         "alt": "Geschlossener Versandkarton des Starlink Mini X Kits auf einem Tisch",
-        "caption": "Außenverpackung des Starlink Mini X Kits nach der Lieferung bei mir zuhause in Brasilien.",
+        "caption": "Außenverpackung des Starlink Mini X Kits nach der Lieferung bei mir zuhause.",
         "objectFit": "cover",
         "aspectRatio": 1.6842
       },
@@ -356691,7 +356691,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-x-traseira-portas-anatel.webp",
-        "alt": "Rückseite der Starlink Mini X Antenne mit aufgeklapptem Standfuß, DC-Stromeingang, abgedichtetem RJ45-Anschluss und brasilianischem Anatel-Siegel",
+        "alt": "Rückseite der Starlink Mini X Antenne mit aufgeklapptem Standfuß, DC-Stromeingang, abgedichtetem RJ45-Anschluss und Anatel-Siegel",
         "caption": "Unter dem ausklappbaren Ständer der Mini X sitzen der Stromanschluss und der durch einen Dichtstopfen geschützte RJ45-Port.",
         "objectFit": "contain",
         "aspectRatio": 0.5631
@@ -356705,7 +356705,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-roteador-portas-base.webp",
-        "alt": "Metallfuß und Unterseite des Starlink Router Mini mit den zwei nummerierten Ethernet-Ports 1 und 2 sowie brasilianischer Anatel-Zulassung",
+        "alt": "Metallfuß und Unterseite des Starlink Router Mini mit den zwei nummerierten Ethernet-Ports 1 und 2 sowie Anatel-Zulassung",
         "caption": "Der Router Mini bringt einen eigenen Metallfuß mit und bietet an der Unterseite zwei kabelgebundene Ethernet-Ports (1 und 2).",
         "objectFit": "cover",
         "aspectRatio": 1.7758
@@ -356730,10 +356730,10 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "Wenn die Glasfaserleitung im Viertel mitten in der Arbeit schwankt oder ausfällt, lohnt sich eine unabhängige Zweitleitung selbst an einer städtischen Adresse mit Kabelanschluss.",
           "Am 19.11.2026 habe ich das Starlink Mini X Kit im Tarif Residential Max gekauft. Das Kit kam mit der Antenne, dem Netzteil-Zubehör und einem Router Mini mit eigener Basis. Die Bestellung traf sieben Tage später, am 26.11.2026, gut verpackt ein, jedes Teil getrennt in geformten Zellstofffächern.",
-          "Direkt nach dem Kauf auf der offiziellen Website konnte ich die im brasilianischen Tarif kostenlos enthaltene (das ist je nach Land unterschiedlich) professionelle Montage über einen von Starlink verlinkten Partner terminieren; der Besuch ist für den 10.12.2026 angesetzt. Wer erstmals abonniert, sichert sich bei Bestellung auf starlink.com über den offiziellen Link auf unserer [Starlink-Empfehlungsseite](/de/coupons/starlink) nach zwei pünktlich bezahlten Zyklen 45 € Rechnungsgutschrift (und der Empfehlende erhält denselben Betrag), zusätzlich zum 30-Tage-Fenster zum Testen und unbeschädigten Zurücksenden, falls das Signal vor Ort nicht passt."
+          "Direkt nach dem Kauf auf der offiziellen Website konnte ich die im Tarif kostenlos enthaltene (das ist je nach Land unterschiedlich) professionelle Montage über einen von Starlink verlinkten Partner terminieren; der Besuch ist für den 10.12.2026 angesetzt. Wer erstmals abonniert, sichert sich bei Bestellung auf starlink.com über den offiziellen Link auf unserer [Starlink-Empfehlungsseite](/de/coupons/starlink) nach zwei pünktlich bezahlten Zyklen 45 € Rechnungsgutschrift (und der Empfehlende erhält denselben Betrag), zusätzlich zum 30-Tage-Fenster zum Testen und unbeschädigten Zurücksenden, falls das Signal vor Ort nicht passt."
         ],
         "comparisonTable": {
-          "caption": "In meiner Bestellung im brasilianischen Tarif Residential Max gelieferte Geräte und abgelesene Etikettendaten.",
+          "caption": "In meiner Bestellung im Tarif Residential Max gelieferte Geräte und abgelesene Etikettendaten.",
           "headers": [
             "Bestelltes Gerät",
             "Modell und Zulassung",
@@ -356742,12 +356742,12 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "Starlink Mini X Kit (mit integriertem Router)",
-              "UTA-231, Schutzart IP67 Typ 4, Anatel Brasilien 01537-25-13890",
-              "Ausklappbarer Ständer hinten, graues DC-Stromkabel, 60-W-Netzteil (UTP-231P, Brasilien-Stecker) und Rohradapter"
+              "UTA-231, Schutzart IP67 Typ 4, Anatel 01537-25-13890",
+              "Ausklappbarer Ständer hinten, graues DC-Stromkabel, 60-W-Netzteil (UTP-231P) und Rohradapter"
             ],
             [
               "Starlink Router Mini (im Mini-X-Kit enthalten)",
-              "Anatel Brasilien 03912-25-13890",
+              "Anatel 03912-25-13890",
               "Metallstandfuß, kompaktes Netzteil (UTP-251L) und 2 nummerierte RJ45-Ethernet-Ports (1 und 2) unten"
             ]
           ]
@@ -356793,8 +356793,8 @@ const reviewsChunk2: unknown[] = [
         },
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-painel-residencial-max.webp",
-          "alt": "Portugiesisches App-Dashboard auf meinem brasilianischen Gerät mit der Mini-Antenne im Tarif Residential Max beim Update-Download bei 86 %",
-          "caption": "Portugiesisches Starlink-App-Dashboard meines brasilianischen Geräts mit der Mini im Tarif Residential Max beim Erst-Update.",
+          "alt": "Portugiesisches App-Dashboard auf meinem Gerät mit der Mini-Antenne im Tarif Residential Max beim Update-Download bei 86 %",
+          "caption": "Portugiesisches Starlink-App-Dashboard meines Geräts mit der Mini im Tarif Residential Max beim Erst-Update.",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
         },
@@ -356825,7 +356825,7 @@ const reviewsChunk2: unknown[] = [
               "label": "Upload im 1. Test",
               "value": "19",
               "unit": " Mbit/s",
-              "note": "Brasilianischer Tarif Residential Max"
+              "note": "Tarif Residential Max"
             },
             {
               "label": "Latenz (Ping)",
@@ -356879,7 +356879,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-configuracoes.webp",
           "alt": "Einstellungsmenü der portugiesischen Starlink-App mit Reitern für Router und Starlink, Ruhezeitplan und Zurücksetzen der Hinderniskarte",
-          "caption": "Einstellungsmenü der Antenne in der portugiesischen Starlink-App meines brasilianischen Geräts.",
+          "caption": "Einstellungsmenü der Antenne in der portugiesischen Starlink-App meines Geräts.",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
         },
@@ -357031,7 +357031,7 @@ const reviewsChunk2: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "Ho comprato e provato Starlink Mini X con Router Mini sul piano Residenziale Max in Brasile: consegna, prova sul balcone, 200 Mbps al primo test e copertura Wi-Fi in casa.",
+    "description": "Ho comprato e provato Starlink Mini X con Router Mini sul piano Residenziale Max: consegna, prova sul balcone, 200 Mbps al primo test e copertura Wi-Fi in casa.",
     "metaDescription": "Ho provato Starlink Mini X con Router Mini a casa: attivazione in 15-20 min, 200 Mbps al 1° test dal balcone e Wi-Fi tra muri spessi.",
     "publishedAt": "26 novembre 2026",
     "publishedAtISO": "2026-11-26",
@@ -357051,7 +357051,7 @@ const reviewsChunk2: unknown[] = [
       {
         "image": "/images/reviews/starlink/starlink-mini-x-caixa-fechada.webp",
         "alt": "Scatola di cartone chiusa del kit Starlink Mini X appoggiata su un tavolo",
-        "caption": "Imballaggio esterno del kit Starlink Mini X consegnato a casa mia in Brasile.",
+        "caption": "Imballaggio esterno del kit Starlink Mini X consegnato a casa mia.",
         "objectFit": "cover",
         "aspectRatio": 1.6842
       },
@@ -357064,7 +357064,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-x-traseira-portas-anatel.webp",
-        "alt": "Retro dell'antenna Starlink Mini X con supporto basculante sollevato, ingresso alimentazione CC, porta RJ45 sigillata ed etichetta Anatel del Brasile",
+        "alt": "Retro dell'antenna Starlink Mini X con supporto basculante sollevato, ingresso alimentazione CC, porta RJ45 sigillata ed etichetta Anatel",
         "caption": "Sotto il piedino pieghevole della Mini X si trovano il connettore di alimentazione e la porta RJ45 protetta dal tappo di tenuta.",
         "objectFit": "contain",
         "aspectRatio": 0.5631
@@ -357078,7 +357078,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-roteador-portas-base.webp",
-        "alt": "Base metallica e parte inferiore del Router Mini Starlink con le due porte Ethernet numerate 1 e 2 e l'omologazione Anatel del Brasile",
+        "alt": "Base metallica e parte inferiore del Router Mini Starlink con le due porte Ethernet numerate 1 e 2 e l'omologazione Anatel",
         "caption": "Il Router Mini include la sua base metallica e integra due porte Ethernet cablate (1 e 2) sul lato inferiore.",
         "objectFit": "cover",
         "aspectRatio": 1.7758
@@ -357103,10 +357103,10 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "Quando la fibra di quartiere oscilla o cade nel bel mezzo del lavoro, avere una linea indipendente conviene anche in una zona urbana già cablata.",
           "Il 19/11/2026 ho comprato il kit Starlink Mini X con il piano Residenziale Max. Il kit è arrivato con l'antenna, gli accessori di alimentazione e un Router Mini con base propria. L'ordine è arrivato sette giorni dopo, il 26/11/2026, ben imballato, con ogni pezzo separato nei vassoi in polpa sagomata.",
-          "Subito dopo aver completato l'ordine sul sito ufficiale, ho potuto fissare l'installazione professionale gratuita inclusa nel piano brasiliano (varia da paese a paese) direttamente su un sito partner indicato da Starlink, con intervento previsto per il 10/12/2026. Se stai per abbonarti per la prima volta, avviare l'ordine su starlink.com dal link ufficiale della nostra [pagina invito Starlink](/it/coupons/starlink) assicura 45 € di credito sulla fattura dopo due cicli mensili pagati regolarmente (e chi invita riceve lo stesso importo), oltre alla finestra di 30 giorni per provare e restituire il kit integro se il segnale non ti soddisfa."
+          "Subito dopo aver completato l'ordine sul sito ufficiale, ho potuto fissare l'installazione professionale gratuita inclusa nel piano (varia da paese a paese) direttamente su un sito partner indicato da Starlink, con intervento previsto per il 10/12/2026. Se stai per abbonarti per la prima volta, avviare l'ordine su starlink.com dal link ufficiale della nostra [pagina invito Starlink](/it/coupons/starlink) assicura 45 € di credito sulla fattura dopo due cicli mensili pagati regolarmente (e chi invita riceve lo stesso importo), oltre alla finestra di 30 giorni per provare e restituire il kit integro se il segnale non ti soddisfa."
         ],
         "comparisonTable": {
-          "caption": "Apparati ricevuti nel mio ordine sul piano Residenziale Max in Brasile e dati leggibili sulle etichette.",
+          "caption": "Apparati ricevuti nel mio ordine sul piano Residenziale Max e dati leggibili sulle etichette.",
           "headers": [
             "Apparato dell'ordine",
             "Modello e omologazione",
@@ -357115,12 +357115,12 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "Kit Starlink Mini X (con router integrato)",
-              "UTA-231, protezione IP67 Tipo 4, Anatel Brasile 01537-25-13890",
-              "Supporto posteriore pieghevole, cavo alimentazione CC grigio, alimentatore 60 W (UTP-231P, spina brasiliana) e adattatore per palo"
+              "UTA-231, protezione IP67 Tipo 4, Anatel 01537-25-13890",
+              "Supporto posteriore pieghevole, cavo alimentazione CC grigio, alimentatore 60 W (UTP-231P) e adattatore per palo"
             ],
             [
               "Router Mini Starlink (incluso nel kit della Mini X)",
-              "Anatel Brasile 03912-25-13890",
+              "Anatel 03912-25-13890",
               "Base metallica d'appoggio, alimentatore compatto (UTP-251L) e 2 porte Ethernet RJ45 numerate (1 e 2) sulla base"
             ]
           ]
@@ -357166,8 +357166,8 @@ const reviewsChunk2: unknown[] = [
         },
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-painel-residencial-max.webp",
-          "alt": "Pannello dell'app Starlink in portoghese sulla mia unità brasiliana con l'antenna Mini sul piano Residenziale Max durante il download dell'aggiornamento all'86%",
-          "caption": "Pannello in portoghese dell'app sulla mia unità brasiliana che conferma la Mini sul piano Residenziale Max durante il primo aggiornamento.",
+          "alt": "Pannello dell'app Starlink in portoghese sulla mia unità con l'antenna Mini sul piano Residenziale Max durante il download dell'aggiornamento all'86%",
+          "caption": "Pannello in portoghese dell'app sulla mia unità che conferma la Mini sul piano Residenziale Max durante il primo aggiornamento.",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
         },
@@ -357198,7 +357198,7 @@ const reviewsChunk2: unknown[] = [
               "label": "Upload al 1° test",
               "value": "19",
               "unit": " Mbps",
-              "note": "Piano Residenziale Max in Brasile"
+              "note": "Piano Residenziale Max"
             },
             {
               "label": "Latenza (ping)",
@@ -357252,7 +357252,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-configuracoes.webp",
           "alt": "Menu Impostazioni dell'app Starlink in portoghese con le schede Router e Starlink, orario di sospensione e ripristino della mappa ostruzioni",
-          "caption": "Menu delle impostazioni dell'antenna nell'app Starlink in portoghese sulla mia unità brasiliana.",
+          "caption": "Menu delle impostazioni dell'antenna nell'app Starlink in portoghese sulla mia unità.",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
         },
@@ -357404,8 +357404,8 @@ const reviewsChunk2: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "브라질 자택에서 스타링크 Mini X와 미니 라우터를 직접 구매해 테스트했습니다. 베란다 임시 거치 200 Mbps 실측과 두꺼운 벽 Wi-Fi 범위를 정리했습니다.",
-    "metaDescription": "브라질 자택 스타링크 Mini X와 미니 라우터 후기: 15~20분 개통, 첫 측정 200 Mbps와 2 GB 안정적 업로드, 두꺼운 벽 실내 Wi-Fi 범위.",
+    "description": "자택에서 스타링크 Mini X와 미니 라우터를 직접 구매해 테스트했습니다. 베란다 임시 거치 200 Mbps 실측과 두꺼운 벽 Wi-Fi 범위를 정리했습니다.",
+    "metaDescription": "자택 스타링크 Mini X와 미니 라우터 후기: 15~20분 개통, 첫 측정 200 Mbps와 2 GB 안정적 업로드, 두꺼운 벽 실내 Wi-Fi 범위.",
     "publishedAt": "2026년 11월 26일",
     "publishedAtISO": "2026-11-26",
     "updatedAt": "2026-12-03",
@@ -357424,7 +357424,7 @@ const reviewsChunk2: unknown[] = [
       {
         "image": "/images/reviews/starlink/starlink-mini-x-caixa-fechada.webp",
         "alt": "테이블 위에 놓인 미개봉 스타링크 Mini X 키트 골판지 박스",
-        "caption": "브라질 자택으로 배송된 스타링크 Mini X 키트 외부 포장.",
+        "caption": "자택으로 배송된 스타링크 Mini X 키트 외부 포장.",
         "objectFit": "cover",
         "aspectRatio": 1.6842
       },
@@ -357437,7 +357437,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-x-traseira-portas-anatel.webp",
-        "alt": "스타링크 Mini X 안테나 뒷면의 접이식 거치대를 세운 모습, DC 전원 단자, 방수 마개로 닫힌 RJ45 포트와 브라질 전파인증 라벨",
+        "alt": "스타링크 Mini X 안테나 뒷면의 접이식 거치대를 세운 모습, DC 전원 단자, 방수 마개로 닫힌 RJ45 포트와 전파인증 라벨",
         "caption": "Mini X의 뒤쪽 접이식 거치대 아래에 전원 단자와 방수 마개로 보호되는 RJ45 이더넷 포트가 있습니다.",
         "objectFit": "contain",
         "aspectRatio": 0.5631
@@ -357451,7 +357451,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-roteador-portas-base.webp",
-        "alt": "1번과 2번으로 번호가 표기된 두 개의 이더넷 포트와 브라질 전파인증 표시가 보이는 스타링크 Mini 라우터 하단 및 금속 받침대",
+        "alt": "1번과 2번으로 번호가 표기된 두 개의 이더넷 포트와 전파인증 표시가 보이는 스타링크 Mini 라우터 하단 및 금속 받침대",
         "caption": "Mini 라우터는 전용 금속 받침대가 기본 포함되며 바닥면에 유선 이더넷 포트 2개(1번, 2번)가 배치되어 있습니다.",
         "objectFit": "cover",
         "aspectRatio": 1.7758
@@ -357476,10 +357476,10 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "동네 광랜이 업무 시간 도중에 흔들리거나 끊기면, 유선 케이블이 들어오는 도심 주택이라도 독립 회선 하나를 갖추는 편이 훨씬 든든합니다.",
           "2026년 11월 19일에 Residencial Max 요금제로 스타링크 Mini X 키트를 구매했습니다. 키트에는 안테나, 전원 구성품, 그리고 자체 거치대가 있는 Mini 라우터가 들어 있었습니다. 주문품은 7일 뒤인 2026년 11월 26일에 도착했고, 포장이 깔끔했으며 모든 부품이 성형 펄프 칸막이에 하나씩 분리되어 있었습니다.",
-          "공식 사이트에서 결제를 마치자마자, 브라질 요금제에 포함된(국가마다 다릅니다) 무료 전문 설치 서비스를 스타링크가 안내한 외부 제휴 페이지에서 2026년 12월 10일 방문 일정으로 바로 예약할 수 있었습니다. 처음 가입하는 분이라면 [스타링크 추천 안내 페이지](/ko/coupons/starlink)의 공식 링크로 starlink.com에서 주문을 시작해 두 번의 결제 주기를 정상 납부하면 한국 기준 65,000원 상당의 청구서 크레딧을 받을 수 있습니다(결제 전에 주문 화면에서 실제 표시 금액을 꼭 확인하세요). 추천인에게도 같은 금액이 적립되며, 신호가 집에 맞지 않을 경우 30일 이내에 손상 없이 반납하고 환불받을 수 있습니다."
+          "공식 사이트에서 결제를 마치자마자, 내 요금제에 포함된(국가마다 다릅니다) 무료 전문 설치 서비스를 스타링크가 안내한 외부 제휴 페이지에서 2026년 12월 10일 방문 일정으로 바로 예약할 수 있었습니다. 처음 가입하는 분이라면 [스타링크 추천 안내 페이지](/ko/coupons/starlink)의 공식 링크로 starlink.com에서 주문을 시작해 두 번의 결제 주기를 정상 납부하면 한국 기준 65,000원 상당의 청구서 크레딧을 받을 수 있습니다(결제 전에 주문 화면에서 실제 표시 금액을 꼭 확인하세요). 추천인에게도 같은 금액이 적립되며, 신호가 집에 맞지 않을 경우 30일 이내에 손상 없이 반납하고 환불받을 수 있습니다."
         ],
         "comparisonTable": {
-          "caption": "브라질 주거용 Max 요금제 주문에서 실제로 수령한 구성품과 라벨에 표기된 모델 정보.",
+          "caption": "주거용 Max 요금제 주문에서 실제로 수령한 구성품과 라벨에 표기된 모델 정보.",
           "headers": [
             "주문 장비",
             "모델명 및 인증 번호",
@@ -357489,7 +357489,7 @@ const reviewsChunk2: unknown[] = [
             [
               "스타링크 Mini X 키트 (라우터 내장)",
               "UTA-231, IP67 Type 4 방수방진, Anatel 01537-25-13890",
-              "후면 접이식 거치대, 회색 DC 전원 케이블, 60 W 전원 어댑터(UTP-231P, 브라질 플러그), 파이프 어댑터"
+              "후면 접이식 거치대, 회색 DC 전원 케이블, 60 W 전원 어댑터(UTP-231P), 파이프 어댑터"
             ],
             [
               "스타링크 Mini 라우터 (Mini X 키트에 포함)",
@@ -357539,8 +357539,8 @@ const reviewsChunk2: unknown[] = [
         },
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-painel-residencial-max.webp",
-          "alt": "브라질에서 사용한 포르투갈어 스타링크 앱 대시보드 화면으로 주거용 Max 요금제와 Mini 안테나 업데이트 86% 진행 상태를 표시함",
-          "caption": "초기 업데이트 진행 중 브라질 주거용 Max 요금제로 활성화된 Mini를 보여 주는 포르투갈어 앱 대시보드.",
+          "alt": "포르투갈어 스타링크 앱 대시보드 화면으로 주거용 Max 요금제와 Mini 안테나 업데이트 86% 진행 상태를 표시함",
+          "caption": "초기 업데이트 진행 중 주거용 Max 요금제로 활성화된 Mini를 보여 주는 포르투갈어 앱 대시보드.",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
         },
@@ -357571,7 +357571,7 @@ const reviewsChunk2: unknown[] = [
               "label": "1차 테스트 업로드",
               "value": "19",
               "unit": " Mbps",
-              "note": "브라질 가정용 Max 요금제"
+              "note": "가정용 Max 요금제"
             },
             {
               "label": "지연 시간(ping)",
@@ -357625,7 +357625,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-configuracoes.webp",
           "alt": "라우터와 스타링크 탭, 절전 시간, 장애물 지도 초기화 메뉴가 표시된 포르투갈어 스타링크 앱 설정 화면",
-          "caption": "브라질에서 사용한 포르투갈어 스타링크 앱의 안테나 설정 메뉴.",
+          "caption": "포르투갈어 스타링크 앱의 안테나 설정 메뉴.",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
         },
@@ -358916,7 +358916,7 @@ const reviewsChunk2: unknown[] = [
       {
         "image": "/images/reviews/starlink/starlink-mini-x-caixa-fechada.webp",
         "alt": "صندوق كرتوني مغلق لطقم Starlink Mini X موضوع فوق طاولة",
-        "caption": "العبوة الخارجية لطقم Starlink Mini X كما وصلت إلى المنزل في البرازيل.",
+        "caption": "العبوة الخارجية لطقم Starlink Mini X كما وصلت إلى المنزل.",
         "objectFit": "cover",
         "aspectRatio": 1.6842
       },
@@ -358929,7 +358929,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-x-traseira-portas-anatel.webp",
-        "alt": "الجهة الخلفية لطبق Starlink Mini X مع رفع المسند المفصلي وإظهار مدخل طاقة DC ومنفذ RJ45 المختوم وملصق اعتماد الاتصالات البرازيلي",
+        "alt": "الجهة الخلفية لطبق Starlink Mini X مع رفع المسند المفصلي وإظهار مدخل طاقة DC ومنفذ RJ45 المختوم وملصق اعتماد الاتصالات",
         "caption": "أسفل المسند المفصلي الخلفي في Mini X يوجد موصل الطاقة ومنفذ RJ45 المحمي بسدادة عازلة.",
         "objectFit": "contain",
         "aspectRatio": 0.5631
@@ -358943,7 +358943,7 @@ const reviewsChunk2: unknown[] = [
       },
       {
         "image": "/images/reviews/starlink/starlink-mini-roteador-portas-base.webp",
-        "alt": "القاعدة المعدنية والجزء السفلي من راوتر ميني من Starlink مع منفذي Ethernet المرقمين 1 و2 واعتماد الاتصالات البرازيلي",
+        "alt": "القاعدة المعدنية والجزء السفلي من راوتر ميني من Starlink مع منفذي Ethernet المرقمين 1 و2 واعتماد الاتصالات",
         "caption": "يأتي راوتر ميني مع قاعدة معدنية خاصة ويضم منفذي شبكة سلكية (1 و2) في الجزء السفلي.",
         "objectFit": "cover",
         "aspectRatio": 1.7758
@@ -358968,10 +358968,10 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "عندما تتذبذب خدمة الألياف في الحي أو تنقطع وسط ساعات العمل، يصبح امتلاك اتصال فضائي مستقل خيارًا مجديًا حتى داخل الأحياء المخدومة بالكابلات.",
           "في 19 نوفمبر 2026 اشتريت طقم Starlink Mini X ضمن الباقة السكنية العليا (Residencial Max). وصل الطقم مع الطبق وملحقات الطاقة وراوتر ميني بقاعدته الخاصة. ووصل الطلب بعد سبعة أيام، في 26 نوفمبر 2026، مغلفًا بإحكام، وكل قطعة منفصلة داخل الأقسام الداخلية من اللب المقولب.",
-          "فور إتمام الطلب في الموقع الرسمي، تمكنت من حجز التركيب الاحترافي المجاني المشمول في الباقة البرازيلية (يختلف ذلك من بلد إلى آخر) مباشرة عبر موقع شريك تحيله Starlink نفسها، على أن تتم الزيارة في 10 ديسمبر 2026. وإذا كنت تشترك للمرة الأولى، فإن بدء الطلب على starlink.com عبر الرابط الرسمي في [صفحة إحالة Starlink](/ar/coupons/starlink) يمنحك رصيدًا في الفاتورة بعد سداد دورتي فوترة كاملتين، مثل 160 ر.ق. في قطر أو 150 د.إ. في الإمارات (تحقق دائمًا من المبلغ الظاهر في طلبك قبل الدفع)، ويحصل المُحيل على المبلغ نفسه، مع مهلة 30 يومًا لتجربة الطقم وإعادته سليمًا إذا لم يناسب عنوانك."
+          "فور إتمام الطلب في الموقع الرسمي، تمكنت من حجز التركيب الاحترافي المجاني المشمول في الباقة (يختلف ذلك من بلد إلى آخر) مباشرة عبر موقع شريك تحيله Starlink نفسها، على أن تتم الزيارة في 10 ديسمبر 2026. وإذا كنت تشترك للمرة الأولى، فإن بدء الطلب على starlink.com عبر الرابط الرسمي في [صفحة إحالة Starlink](/ar/coupons/starlink) يمنحك رصيدًا في الفاتورة بعد سداد دورتي فوترة كاملتين، مثل 160 ر.ق. في قطر أو 150 د.إ. في الإمارات (تحقق دائمًا من المبلغ الظاهر في طلبك قبل الدفع)، ويحصل المُحيل على المبلغ نفسه، مع مهلة 30 يومًا لتجربة الطقم وإعادته سليمًا إذا لم يناسب عنوانك."
         ],
         "comparisonTable": {
-          "caption": "القطع التي وصلتني في طلبي على باقة Residencial Max البرازيلية والمواصفات الظاهرة على الملصقات.",
+          "caption": "القطع التي وصلتني في طلبي على باقة Residencial Max والمواصفات الظاهرة على الملصقات.",
           "headers": [
             "معدات الطلب",
             "الطراز والاعتماد",
@@ -358981,7 +358981,7 @@ const reviewsChunk2: unknown[] = [
             [
               "طقم Starlink Mini X (مع راوتر مدمج)",
               "UTA-231، حماية IP67 Type 4، اعتماد Anatel 01537-25-13890",
-              "مسند خلفي مفصلي، كابل طاقة DC رمادي، مزود طاقة 60 واط (UTP-231P بقابس برازيلي) ومحول عمود"
+              "مسند خلفي مفصلي، كابل طاقة DC رمادي، مزود طاقة 60 واط (UTP-231P) ومحول عمود"
             ],
             [
               "راوتر ميني من Starlink (مضمّن في طقم Mini X)",
@@ -359031,7 +359031,7 @@ const reviewsChunk2: unknown[] = [
         },
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-painel-residencial-max.webp",
-          "alt": "لوحة تطبيق Starlink باللغة البرتغالية المُستخدم في البرازيل وتظهر طبق Mini على باقة المنازل Max أثناء تنزيل التحديث عند 86%",
+          "alt": "لوحة تطبيق Starlink باللغة البرتغالية وتظهر طبق Mini على باقة المنازل Max أثناء تنزيل التحديث عند 86%",
           "caption": "شاشة التطبيق بالبرتغالية تؤكد تشغيل Mini على باقة المنازل Max أثناء التحديث الأولي.",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
@@ -359063,7 +359063,7 @@ const reviewsChunk2: unknown[] = [
               "label": "الرفع في أول اختبار",
               "value": "19",
               "unit": " ميجابت/ث",
-              "note": "باقة المنازل Max البرازيلية"
+              "note": "باقة المنازل Max"
             },
             {
               "label": "زمن الاستجابة (ping)",
@@ -359116,7 +359116,7 @@ const reviewsChunk2: unknown[] = [
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-mini-x-app-configuracoes.webp",
-          "alt": "قائمة الإعدادات في تطبيق Starlink بالبرتغالية المُستخدم في البرازيل وتظهر تبويبات الراوتر وStarlink وجدول السكون وإعادة ضبط خريطة العوائق",
+          "alt": "قائمة الإعدادات في تطبيق Starlink بالبرتغالية وتظهر تبويبات الراوتر وStarlink وجدول السكون وإعادة ضبط خريطة العوائق",
           "caption": "قائمة إعدادات الطبق داخل تطبيق Starlink باللغة البرتغالية.",
           "objectFit": "portrait",
           "aspectRatio": 0.4943
@@ -371530,7 +371530,7 @@ const reviewsChunk3: unknown[] = [
     "slug": "starlink-roam-plans-how-it-works",
     "translationKey": "starlink-viagem-roam",
     "locale": "en",
-    "title": "Starlink Roam: 100GB or Unlimited?",
+    "title": "Starlink Roam: which plan should you choose?",
     "seoTitle": "Starlink Roam: plans, car use and pausing",
     "type": "Practical Guide",
     "category": "guias-praticos-utilidade",
@@ -371565,7 +371565,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Quick answer",
         "paragraphs": [
-          "Starlink Roam comes in two plans, 100GB or Unlimited, and both work for trips within your country or region. To go beyond that, only Unlimited works. Pausing the service still costs a small fee. New customers get a $100 (US) / £40 (UK) bonus when they sign up through our link (as long as you don’t pause in the first 2 months)."
+          "Starlink Roam comes in 100GB and Unlimited plans, and the US also has a 300GB one. All of them work for trips within your country or region. To go beyond that, only Unlimited works. Pausing the service still costs a small fee. New customers get a $100 (US) / £40 (UK) bonus when they sign up through our link (as long as you don’t pause in the first 2 months)."
         ],
         "links": [
           {
@@ -375065,7 +375065,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Quick answer",
         "paragraphs": [
-          "Choose managed n8n if you want the automation up in minutes and will run only n8n. Choose the VPS if you want panel backups, ready-made queue mode or other programs on the same server. SONAR20 took 20% off the VPS and was rejected on managed in our test on the Brazilian cart; at that rate, the 24-month KVM 2 would come to about $1.01 more than the APP 2 and bring 2 GB more RAM and 20 GB more disk."
+          "Choose managed n8n if you want the automation up in minutes and will run only n8n. Choose the VPS if you want panel backups, ready-made queue mode or other programs on the same server. SONAR20 took 20% off the VPS and was rejected on managed in our test; at that rate, the 24-month KVM 2 would come to about $1.01 more than the APP 2 and bring 2 GB more RAM and 20 GB more disk."
         ]
       },
       {
@@ -375190,7 +375190,7 @@ const reviewsChunk3: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "SONAR20 took 20% off the KVM 2 in our test on the Brazilian cart; applied to the global price, the 24-month total would be about $168.77, an estimate. With the same 2 vCPU, the KVM 2 would then cost about $1.01 more than the APP 2 over the first 24 months and bring 2 GB more RAM and 20 GB more disk. At renewal the APP 2 is also cheaper: $12.99/mo against $14.99/mo for the KVM 2, without the coupon.",
+          "SONAR20 took 20% off the KVM 2 in our test; applied to the global price, the 24-month total would be about $168.77, an estimate. With the same 2 vCPU, the KVM 2 would then cost about $1.01 more than the APP 2 over the first 24 months and bring 2 GB more RAM and 20 GB more disk. At renewal the APP 2 is also cheaper: $12.99/mo against $14.99/mo for the KVM 2, without the coupon.",
           "On the larger plans, managed also renews cheaper than the VPS. For Black Friday, the managed n8n page advertises 1,000 free Hostinger Credits."
         ]
       },
@@ -375241,14 +375241,14 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "SONAR20 coupon and renewal",
         "paragraphs": [
-          "Enter **SONAR20** in the \"Have a coupon code?\" field in the cart and check the \"Coupon applied\" line before paying. In our test on November 29, 2026, on the Brazilian cart, it took 20% off the 24-month KVM 2 (in US dollars, about $42.19 off, an estimate) and was rejected as invalid on the APP 1, for 1, 12 and 24 months, and on the 24-month APP 2, with Black Friday running. Renewal is charged at the list price, without the coupon. See [how to use SONAR20](/en/reviews/hostinger-coupon-code-referral) and the [Hostinger page](/en/coupons/hostinger)."
+          "Enter **SONAR20** in the \"Have a coupon code?\" field in the cart and check the \"Coupon applied\" line before paying. In our test on November 29, 2026, it took 20% off the 24-month KVM 2 (in US dollars, about $42.19 off, an estimate) and was rejected as invalid on the APP 1, for 1, 12 and 24 months, and on the 24-month APP 2, with Black Friday running. Renewal is charged at the list price, without the coupon. See [how to use SONAR20](/en/reviews/hostinger-coupon-code-referral) and the [Hostinger page](/en/coupons/hostinger)."
         ]
       },
       {
         "heading": "Frequently asked questions",
         "bullets": [
           "What is the Hostinger coupon code? It is SONAR20: 20% off the first period of a new purchase, entered in the VPS cart. Renewal is charged at the list price.",
-          "Does SONAR20 work on managed n8n? Not in our test on the Brazilian cart: it rejected the code on the APP 1 and APP 2 plans. On the VPS KVM 2, it gave 20% off the first period; the total in your currency is an estimate.",
+          "Does SONAR20 work on managed n8n? Not in our test: it rejected the code on the APP 1 and APP 2 plans. On the VPS KVM 2, it gave 20% off the first period; the total in your currency is an estimate.",
           "Can I move from managed n8n to the VPS? Not directly: a managed plan does not become a VPS. The way is to buy the VPS, export the workflows and credentials and import them on the new server, with the same encryption key.",
           "How much memory does n8n need? The documentation sets no minimum for production. The Docker Compose install asks for 4 GB of RAM and 2 vCPU, which the APP 2 and the KVM 2 meet.",
           "Does managed n8n have backup? In our reading, Hostinger's comparison table said managed backups were not yet available. Keep the export of the workflows and credentials and the encryption key.",
@@ -375335,7 +375335,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Respuesta rápida",
         "paragraphs": [
-          "Elige el n8n gestionado si quieres la automatización en marcha en minutos y vas a ejecutar solo el n8n. Elige el VPS si quieres copia de seguridad en el panel, el queue mode listo u otros programas en el mismo servidor. En nuestra prueba en el carrito de Brasil, SONAR20 dio 20% en el VPS y fue rechazado en el gestionado; a ese ritmo, el KVM 2 costaría unos 5,81 € más que el APP 2 en 24 meses (estimación) y trae 2 GB más de RAM y 20 GB más de disco."
+          "Elige el n8n gestionado si quieres la automatización en marcha en minutos y vas a ejecutar solo el n8n. Elige el VPS si quieres copia de seguridad en el panel, el queue mode listo u otros programas en el mismo servidor. En nuestra prueba, SONAR20 dio 20% en el VPS y fue rechazado en el gestionado; a ese ritmo, el KVM 2 costaría unos 5,81 € más que el APP 2 en 24 meses (estimación) y trae 2 GB más de RAM y 20 GB más de disco."
         ]
       },
       {
@@ -375460,7 +375460,7 @@ const reviewsChunk3: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Los 20% de SONAR20 los observamos en nuestra prueba en el carrito de Brasil; el total en euros, unos 149,57 € a 24 meses, es una estimación. Con los mismos 2 vCPU, el KVM 2 costaría entonces unos 5,81 € más que el APP 2 en los primeros 24 meses y trae 2 GB más de RAM y 20 GB más de disco. En la renovación, el APP 2 también sale más barato: 12,99 €/mes frente a 14,99 €/mes del KVM 2, sin el cupón.",
+          "Los 20% de SONAR20 los observamos en nuestra prueba; el total en euros, unos 149,57 € a 24 meses, es una estimación. Con los mismos 2 vCPU, el KVM 2 costaría entonces unos 5,81 € más que el APP 2 en los primeros 24 meses y trae 2 GB más de RAM y 20 GB más de disco. En la renovación, el APP 2 también sale más barato: 12,99 €/mes frente a 14,99 €/mes del KVM 2, sin el cupón.",
           "En los planes mayores, el gestionado también renueva más barato que el VPS. En el Black Friday, la página del n8n gestionado anuncia 1.000 créditos de Hostinger gratis."
         ]
       },
@@ -375511,14 +375511,14 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Cupón SONAR20 y renovación",
         "paragraphs": [
-          "Escribe **SONAR20** en el campo «Have a coupon code?» del carrito y comprueba la línea «Coupon applied» antes de pagar. En nuestra prueba del 29 de noviembre de 2026 en el carrito de Brasil, descontó 20% del KVM 2 de 24 meses (en euros, unos 37,39 €, una estimación) y fue rechazado como no válido en el APP 1, en los períodos de 1, 12 y 24 meses, y en el APP 2 de 24 meses, con el Black Friday en marcha. La renovación se cobra al precio de lista, sin el cupón. Mira [cómo usar SONAR20](/es/reviews/cupon-hostinger-codigo-de-referido) y la [página de Hostinger](/es/coupons/hostinger)."
+          "Escribe **SONAR20** en el campo «Have a coupon code?» del carrito y comprueba la línea «Coupon applied» antes de pagar. En nuestra prueba del 29 de noviembre de 2026, descontó 20% del KVM 2 de 24 meses (en euros, unos 37,39 €, una estimación) y fue rechazado como no válido en el APP 1, en los períodos de 1, 12 y 24 meses, y en el APP 2 de 24 meses, con el Black Friday en marcha. La renovación se cobra al precio de lista, sin el cupón. Mira [cómo usar SONAR20](/es/reviews/cupon-hostinger-codigo-de-referido) y la [página de Hostinger](/es/coupons/hostinger)."
         ]
       },
       {
         "heading": "Preguntas frecuentes",
         "bullets": [
           "¿Cuál es el cupón de Hostinger? Es SONAR20: 20% en el primer período de una compra nueva, escrito en el carrito del VPS. La renovación se cobra al precio de lista.",
-          "¿SONAR20 vale en el n8n gestionado? En nuestra prueba en el carrito de Brasil, no: rechazó el código en los planes APP 1 y APP 2. En el VPS KVM 2, dio 20% en el primer período; el total en tu moneda es una estimación.",
+          "¿SONAR20 vale en el n8n gestionado? En nuestra prueba, no: rechazó el código en los planes APP 1 y APP 2. En el VPS KVM 2, dio 20% en el primer período; el total en tu moneda es una estimación.",
           "¿Se puede pasar del n8n gestionado al VPS? No directamente: el plan gestionado no pasa a VPS. El camino es contratar el VPS, exportar los flujos y las credenciales e importarlos en el servidor nuevo, con la misma clave de cifrado.",
           "¿Cuánta memoria necesita el n8n? La documentación no fija un mínimo para producción. La instalación con Docker Compose pide 4 GB de RAM y 2 vCPU, que el APP 2 y el KVM 2 cumplen.",
           "¿El n8n gestionado tiene copia de seguridad? En nuestra lectura, la tabla comparativa de Hostinger decía que las copias del gestionado todavía no estaban disponibles. Guarda la exportación de los flujos y de las credenciales y la clave de cifrado.",
@@ -375605,7 +375605,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Réponse rapide",
         "paragraphs": [
-          "Choisissez le n8n géré si vous voulez l'automatisation en marche en quelques minutes et ne ferez tourner que n8n. Choisissez le VPS si vous voulez la sauvegarde du panneau, le queue mode prêt ou d'autres programmes sur le même serveur. Dans notre test sur le panier brésilien, SONAR20 a donné 20 % sur le VPS et a été refusé sur le géré : à ce taux, le KVM 2 coûterait environ 5,81 € de plus que l'APP 2 sur 24 mois (estimation), et le tableau des prix montre le détail."
+          "Choisissez le n8n géré si vous voulez l'automatisation en marche en quelques minutes et ne ferez tourner que n8n. Choisissez le VPS si vous voulez la sauvegarde du panneau, le queue mode prêt ou d'autres programmes sur le même serveur. Dans notre test, SONAR20 a donné 20 % sur le VPS et a été refusé sur le géré : à ce taux, le KVM 2 coûterait environ 5,81 € de plus que l'APP 2 sur 24 mois (estimation), et le tableau des prix montre le détail."
         ]
       },
       {
@@ -375730,7 +375730,7 @@ const reviewsChunk3: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Les 20 % de SONAR20 ont été observés dans notre test sur le panier brésilien ; le total en euros, environ 149,57 € sur 24 mois, est une estimation. Avec les mêmes 2 vCPU, le KVM 2 coûterait alors environ 5,81 € de plus que l'APP 2 sur les 24 premiers mois, et apporte 2 Go de RAM et 20 Go de disque en plus. Au renouvellement, l'APP 2 reste aussi moins cher : 12,99 €/mois, contre 14,99 €/mois pour le KVM 2, sans le code.",
+          "Les 20 % de SONAR20 ont été observés dans notre test ; le total en euros, environ 149,57 € sur 24 mois, est une estimation. Avec les mêmes 2 vCPU, le KVM 2 coûterait alors environ 5,81 € de plus que l'APP 2 sur les 24 premiers mois, et apporte 2 Go de RAM et 20 Go de disque en plus. Au renouvellement, l'APP 2 reste aussi moins cher : 12,99 €/mois, contre 14,99 €/mois pour le KVM 2, sans le code.",
           "Sur les forfaits plus grands, le géré renouvelle aussi moins cher que le VPS. Pendant le Black Friday, la page du n8n géré annonce 1 000 crédits Hostinger offerts."
         ]
       },
@@ -375781,14 +375781,14 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Code SONAR20 et renouvellement",
         "paragraphs": [
-          "Saisissez **SONAR20** dans le champ « Have a coupon code? » du panier et vérifiez la ligne « Coupon applied » avant de payer. Dans notre test du 29/11/2026 sur le panier brésilien, il a retiré 20 % du KVM 2 de 24 mois (en euros, environ 37,39 €, une estimation) et a été refusé sur l'APP 1, pour les périodes de 1, 12 et 24 mois, et sur l'APP 2 de 24 mois, avec le Black Friday en cours. Le renouvellement est facturé au tarif catalogue, sans le code. Voyez [comment utiliser SONAR20](/fr/reviews/code-promo-hostinger-parrainage) et la [page Hostinger](/fr/coupons/hostinger)."
+          "Saisissez **SONAR20** dans le champ « Have a coupon code? » du panier et vérifiez la ligne « Coupon applied » avant de payer. Dans notre test du 29/11/2026, il a retiré 20 % du KVM 2 de 24 mois (en euros, environ 37,39 €, une estimation) et a été refusé sur l'APP 1, pour les périodes de 1, 12 et 24 mois, et sur l'APP 2 de 24 mois, avec le Black Friday en cours. Le renouvellement est facturé au tarif catalogue, sans le code. Voyez [comment utiliser SONAR20](/fr/reviews/code-promo-hostinger-parrainage) et la [page Hostinger](/fr/coupons/hostinger)."
         ]
       },
       {
         "heading": "Questions fréquentes",
         "bullets": [
           "Quel est le code promo de Hostinger ? C'est SONAR20 : 20 % sur la première période d'un nouvel achat, saisi dans le panier du VPS. Le renouvellement est facturé au tarif catalogue.",
-          "SONAR20 fonctionne-t-il sur le n8n géré ? Dans notre test sur le panier brésilien, non : il a refusé le code sur les forfaits APP 1 et APP 2. Sur le VPS KVM 2, il a donné 20 % sur la première période ; le total dans votre devise est une estimation.",
+          "SONAR20 fonctionne-t-il sur le n8n géré ? Dans notre test, non : il a refusé le code sur les forfaits APP 1 et APP 2. Sur le VPS KVM 2, il a donné 20 % sur la première période ; le total dans votre devise est une estimation.",
           "Peut-on passer du n8n géré au VPS ? Pas directement : le forfait géré ne devient pas un VPS. Il faut souscrire le VPS, exporter les flux et les identifiants et les importer sur le nouveau serveur, avec la même clé de chiffrement.",
           "De combien de mémoire n8n a-t-il besoin ? La documentation ne fixe pas de minimum pour la production. L'installation par Docker Compose demande 4 Go de RAM et 2 vCPU, ce que l'APP 2 et le KVM 2 remplissent.",
           "Le n8n géré a-t-il une sauvegarde ? Dans notre lecture, le tableau comparatif de Hostinger disait que les sauvegardes du géré n'étaient pas encore disponibles. Gardez l'export des flux et des identifiants et la clé de chiffrement.",
@@ -375875,7 +375875,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Kurze Antwort",
         "paragraphs": [
-          "Wählen Sie das verwaltete n8n, wenn die Automatisierung in wenigen Minuten laufen soll und Sie nur n8n betreiben. Wählen Sie den VPS, wenn Sie das Backup im Panel, den fertigen Queue-Modus oder weitere Programme auf demselben Server wollen. In unserem Test im brasilianischen Warenkorb gab SONAR20 20 % auf den VPS und wurde beim verwalteten Tarif abgelehnt: Mit diesem Satz würde der KVM 2 über 24 Monate nur etwa 5,81 € mehr kosten als der APP 2 (Schätzung), die Details zeigt die Preistabelle."
+          "Wählen Sie das verwaltete n8n, wenn die Automatisierung in wenigen Minuten laufen soll und Sie nur n8n betreiben. Wählen Sie den VPS, wenn Sie das Backup im Panel, den fertigen Queue-Modus oder weitere Programme auf demselben Server wollen. In unserem Test gab SONAR20 20 % auf den VPS und wurde beim verwalteten Tarif abgelehnt: Mit diesem Satz würde der KVM 2 über 24 Monate nur etwa 5,81 € mehr kosten als der APP 2 (Schätzung), die Details zeigt die Preistabelle."
         ]
       },
       {
@@ -376000,7 +376000,7 @@ const reviewsChunk3: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Die 20 % von SONAR20 haben wir in unserem Test im brasilianischen Warenkorb beobachtet; die Summe in Euro, etwa 149,57 € für 24 Monate, ist eine Schätzung. Bei gleichen 2 vCPU würde der KVM 2 dann in den ersten 24 Monaten nur etwa 5,81 € mehr kosten als der APP 2 und bringt 2 GB RAM und 20 GB Speicher mehr. Bei der Verlängerung bleibt der APP 2 ebenfalls günstiger: 12,99 €/Monat gegenüber 14,99 €/Monat für den KVM 2, ohne den Code.",
+          "Die 20 % von SONAR20 haben wir in unserem Test beobachtet; die Summe in Euro, etwa 149,57 € für 24 Monate, ist eine Schätzung. Bei gleichen 2 vCPU würde der KVM 2 dann in den ersten 24 Monaten nur etwa 5,81 € mehr kosten als der APP 2 und bringt 2 GB RAM und 20 GB Speicher mehr. Bei der Verlängerung bleibt der APP 2 ebenfalls günstiger: 12,99 €/Monat gegenüber 14,99 €/Monat für den KVM 2, ohne den Code.",
           "Bei den größeren Tarifen verlängert die verwaltete Variante ebenfalls günstiger als der VPS. Im Black Friday wirbt die Seite des verwalteten n8n mit 1.000 geschenkten Hostinger-Guthaben."
         ]
       },
@@ -376051,14 +376051,14 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Gutschein SONAR20 und Verlängerung",
         "paragraphs": [
-          "Geben Sie **SONAR20** im Feld „Have a coupon code?“ des Warenkorbs ein und prüfen Sie vor der Zahlung die Zeile „Coupon applied“. In unserem Test vom 29.11.2026 im brasilianischen Warenkorb nahm er 20 % vom KVM 2 mit 24 Monaten ab (in Euro etwa 37,39 €, eine Schätzung) und wurde beim APP 1 für die Laufzeiten 1, 12 und 24 Monate sowie beim APP 2 mit 24 Monaten abgelehnt, bei laufendem Black Friday. Die Verlängerung wird zum Listenpreis berechnet, ohne den Code. Lesen Sie [wie Sie SONAR20 verwenden](/de/reviews/hostinger-gutschein-empfehlungscode) und die [Hostinger-Seite](/de/coupons/hostinger)."
+          "Geben Sie **SONAR20** im Feld „Have a coupon code?“ des Warenkorbs ein und prüfen Sie vor der Zahlung die Zeile „Coupon applied“. In unserem Test vom 29.11.2026 nahm er 20 % vom KVM 2 mit 24 Monaten ab (in Euro etwa 37,39 €, eine Schätzung) und wurde beim APP 1 für die Laufzeiten 1, 12 und 24 Monate sowie beim APP 2 mit 24 Monaten abgelehnt, bei laufendem Black Friday. Die Verlängerung wird zum Listenpreis berechnet, ohne den Code. Lesen Sie [wie Sie SONAR20 verwenden](/de/reviews/hostinger-gutschein-empfehlungscode) und die [Hostinger-Seite](/de/coupons/hostinger)."
         ]
       },
       {
         "heading": "Häufige Fragen",
         "bullets": [
           "Wie lautet der Hostinger-Gutschein? Es ist SONAR20: 20 % im ersten Zeitraum eines Neukaufs, im Warenkorb des VPS eingegeben. Die Verlängerung wird zum Listenpreis berechnet.",
-          "Gilt SONAR20 für das verwaltete n8n? In unserem Test im brasilianischen Warenkorb nicht: Er lehnte den Code bei den Tarifen APP 1 und APP 2 ab. Beim VPS KVM 2 gab er 20 % im ersten Zeitraum; die Summe in Ihrer Währung ist eine Schätzung.",
+          "Gilt SONAR20 für das verwaltete n8n? In unserem Test nicht: Er lehnte den Code bei den Tarifen APP 1 und APP 2 ab. Beim VPS KVM 2 gab er 20 % im ersten Zeitraum; die Summe in Ihrer Währung ist eine Schätzung.",
           "Kann man vom verwalteten n8n zum VPS wechseln? Nicht direkt: Der verwaltete Tarif wird nicht zum VPS. Der Weg ist, den VPS zu buchen, Workflows und Zugangsdaten zu exportieren und auf dem neuen Server mit demselben Verschlüsselungsschlüssel zu importieren.",
           "Wie viel Speicher braucht n8n? Die Dokumentation legt für die Produktion kein Minimum fest. Die Installation mit Docker Compose verlangt 4 GB RAM und 2 vCPU, was der APP 2 und der KVM 2 erfüllen.",
           "Hat das verwaltete n8n ein Backup? Nach unserer Lesart sagte die Vergleichstabelle von Hostinger, dass Backups der verwalteten Variante noch nicht verfügbar waren. Sichern Sie den Export der Workflows und Zugangsdaten sowie den Verschlüsselungsschlüssel.",
@@ -376145,7 +376145,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Risposta rapida",
         "paragraphs": [
-          "Scegli l'n8n gestito se vuoi l'automazione attiva in pochi minuti e farai girare solo n8n. Scegli il VPS se vuoi il backup nel pannello, il queue mode pronto o altri programmi sullo stesso server. Nel nostro test nel carrello brasiliano, SONAR20 ha dato il 20% sul VPS ed è stato rifiutato sul gestito; a quel tasso, il KVM 2 costerebbe circa 5,81 € in più dell'APP 2 su 24 mesi (stima), e la tabella dei prezzi mostra il conto."
+          "Scegli l'n8n gestito se vuoi l'automazione attiva in pochi minuti e farai girare solo n8n. Scegli il VPS se vuoi il backup nel pannello, il queue mode pronto o altri programmi sullo stesso server. Nel nostro test, SONAR20 ha dato il 20% sul VPS ed è stato rifiutato sul gestito; a quel tasso, il KVM 2 costerebbe circa 5,81 € in più dell'APP 2 su 24 mesi (stima), e la tabella dei prezzi mostra il conto."
         ]
       },
       {
@@ -376270,7 +376270,7 @@ const reviewsChunk3: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Il 20% di SONAR20 l'abbiamo osservato nel nostro test nel carrello brasiliano; il totale in euro, circa 149,57 € su 24 mesi, è una stima. Con quel totale, il KVM 2 costerebbe circa 5,81 € in più dell'APP 2 nei primi 24 mesi e porta 2 GB di RAM e 20 GB di disco in più. Al rinnovo l'APP 2 resta più conveniente anche qui: 12,99 €/mese contro 14,99 €/mese del KVM 2, senza coupon.",
+          "Il 20% di SONAR20 l'abbiamo osservato nel nostro test; il totale in euro, circa 149,57 € su 24 mesi, è una stima. Con quel totale, il KVM 2 costerebbe circa 5,81 € in più dell'APP 2 nei primi 24 mesi e porta 2 GB di RAM e 20 GB di disco in più. Al rinnovo l'APP 2 resta più conveniente anche qui: 12,99 €/mese contro 14,99 €/mese del KVM 2, senza coupon.",
           "Nei piani più grandi, il gestito rinnova a meno del VPS anche in questo mercato. Nel Black Friday, la pagina dell'n8n gestito annuncia 1.000 crediti Hostinger gratis."
         ]
       },
@@ -376321,14 +376321,14 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Coupon SONAR20 e rinnovo",
         "paragraphs": [
-          "Inserisci **SONAR20** nel campo «Have a coupon code?» del carrello e controlla la riga «Coupon applied» prima di pagare. Nel nostro test del 29 novembre 2026 nel carrello brasiliano, ha tolto il 20% al KVM 2 di 24 mesi (in euro, circa 37,39 € in meno, una stima) ed è stato rifiutato (coupon non valido) sull'APP 1, nei periodi di 1, 12 e 24 mesi, e sull'APP 2 di 24 mesi, con il Black Friday attivo. Il rinnovo si paga a prezzo di listino, senza coupon. Vedi [come usare SONAR20](/it/reviews/coupon-hostinger-codice-invito) e la [pagina di Hostinger](/it/coupons/hostinger)."
+          "Inserisci **SONAR20** nel campo «Have a coupon code?» del carrello e controlla la riga «Coupon applied» prima di pagare. Nel nostro test del 29 novembre 2026 ha tolto il 20% al KVM 2 di 24 mesi (in euro, circa 37,39 € in meno, una stima) ed è stato rifiutato (coupon non valido) sull'APP 1, nei periodi di 1, 12 e 24 mesi, e sull'APP 2 di 24 mesi, con il Black Friday attivo. Il rinnovo si paga a prezzo di listino, senza coupon. Vedi [come usare SONAR20](/it/reviews/coupon-hostinger-codice-invito) e la [pagina di Hostinger](/it/coupons/hostinger)."
         ]
       },
       {
         "heading": "Domande frequenti",
         "bullets": [
           "Qual è il coupon di Hostinger? È SONAR20: 20% sul primo periodo di un nuovo acquisto, inserito nel carrello del VPS. Il rinnovo si paga a prezzo di listino.",
-          "SONAR20 vale sull'n8n gestito? Nel nostro test nel carrello brasiliano no: ha rifiutato il codice sui piani APP 1 e APP 2. Sul VPS KVM 2 ha dato il 20% sul primo periodo; il totale nella tua valuta è una stima.",
+          "SONAR20 vale sull'n8n gestito? Nel nostro test no: ha rifiutato il codice sui piani APP 1 e APP 2. Sul VPS KVM 2 ha dato il 20% sul primo periodo; il totale nella tua valuta è una stima.",
           "Si può passare dall'n8n gestito al VPS? Non direttamente: il piano gestito non diventa VPS. La strada è acquistare il VPS, esportare i flussi e le credenziali e importarli nel server nuovo, con la stessa chiave di crittografia.",
           "Quanta memoria serve a n8n? La documentazione non fissa un minimo per la produzione. L'installazione con Docker Compose chiede 4 GB di RAM e 2 vCPU, che APP 2 e KVM 2 soddisfano.",
           "L'n8n gestito ha il backup? Nella nostra lettura, la tabella di confronto di Hostinger diceva che i backup del gestito non erano ancora disponibili. Conserva l'export dei flussi e delle credenziali e la chiave di crittografia.",
@@ -376685,7 +376685,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "빠른 답변",
         "paragraphs": [
-          "자동화를 몇 분 만에 띄우고 싶고 돌릴 것이 n8n뿐이라면 관리형을 고르세요. 패널 백업, 바로 쓸 수 있는 큐 모드, 또는 같은 서버에서 다른 프로그램도 돌리고 싶다면 VPS입니다. SONAR20의 20%는 브라질 장바구니 테스트에서 VPS에 적용되었고 관리형에서는 거부되었습니다. 원화 합계는 추정치입니다. 가격표에서 이것이 계산을 어떻게 바꾸는지 확인하세요."
+          "자동화를 몇 분 만에 띄우고 싶고 돌릴 것이 n8n뿐이라면 관리형을 고르세요. 패널 백업, 바로 쓸 수 있는 큐 모드, 또는 같은 서버에서 다른 프로그램도 돌리고 싶다면 VPS입니다. SONAR20의 20%는 장바구니 테스트에서 VPS에 적용되었고 관리형에서는 거부되었습니다. 원화 합계는 추정치입니다. 가격표에서 이것이 계산을 어떻게 바꾸는지 확인하세요."
         ]
       },
       {
@@ -376712,7 +376712,7 @@ const reviewsChunk3: unknown[] = [
               "주간 무료, 일간은 유료 옵션"
             ],
             [
-              "브라질 장바구니 테스트의 SONAR20",
+              "장바구니 테스트의 SONAR20",
               "거부됨",
               "KVM 2에서 적용됨"
             ],
@@ -376861,14 +376861,14 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "쿠폰 SONAR20과 갱신",
         "paragraphs": [
-          "장바구니의 \"Have a coupon code?\" 입력란에 **SONAR20**을 넣고 결제 전에 \"Coupon applied\" 줄을 확인하세요. SONAR20의 20%는 2026년 11월 29일 브라질 장바구니 테스트에서 24개월 KVM 2에 적용되었습니다. 원화 합계는 그 비율로 계산한 추정치입니다. 반면 블랙프라이데이 기간의 APP 1(1개월, 12개월, 24개월)과 APP 2(24개월)에서는 장바구니가 코드를 유효하지 않다며 거부했습니다. 갱신은 쿠폰 없는 정가입니다. [SONAR20 사용법](/ko/reviews/hostinger-referral-code-ko)과 [호스팅어 페이지](/ko/coupons/hostinger)를 확인하세요."
+          "장바구니의 \"Have a coupon code?\" 입력란에 **SONAR20**을 넣고 결제 전에 \"Coupon applied\" 줄을 확인하세요. SONAR20의 20%는 2026년 11월 29일 장바구니 테스트에서 24개월 KVM 2에 적용되었습니다. 원화 합계는 그 비율로 계산한 추정치입니다. 반면 블랙프라이데이 기간의 APP 1(1개월, 12개월, 24개월)과 APP 2(24개월)에서는 장바구니가 코드를 유효하지 않다며 거부했습니다. 갱신은 쿠폰 없는 정가입니다. [SONAR20 사용법](/ko/reviews/hostinger-referral-code-ko)과 [호스팅어 페이지](/ko/coupons/hostinger)를 확인하세요."
         ]
       },
       {
         "heading": "자주 묻는 질문",
         "bullets": [
           "호스팅어 쿠폰 코드는 무엇인가요? SONAR20입니다. 신규 구매의 첫 기간에 20% 할인되며 VPS 장바구니에서 입력합니다. 갱신은 정가입니다.",
-          "n8n 관리형에서 SONAR20이 되나요? 우리 테스트에서는 되지 않았습니다. 장바구니가 APP 1과 APP 2에서 코드를 거부했습니다. VPS KVM 2에서는 브라질 장바구니 테스트에서 첫 기간에 20% 할인이 적용되었습니다.",
+          "n8n 관리형에서 SONAR20이 되나요? 우리 테스트에서는 되지 않았습니다. 장바구니가 APP 1과 APP 2에서 코드를 거부했습니다. VPS KVM 2에서는 장바구니 테스트에서 첫 기간에 20% 할인이 적용되었습니다.",
           "n8n 관리형에서 VPS로 바꿀 수 있나요? 바로는 안 됩니다. 관리형 플랜은 VPS가 되지 않습니다. VPS를 계약하고, 플로우와 자격 증명을 내보내 같은 암호화 키로 새 서버에 가져오는 방법입니다.",
           "n8n에는 메모리가 얼마나 필요한가요? 문서는 운영 환경의 최소치를 정하지 않았습니다. Docker Compose 설치는 RAM 4 GB와 2 vCPU를 요구하며, APP 2와 KVM 2가 이를 충족합니다.",
           "n8n 관리형에 백업이 있나요? 우리가 읽은 시점에는 호스팅어 비교표에 관리형 백업이 아직 제공되지 않는다고 되어 있었습니다. 플로우와 자격 증명의 내보내기본, 암호화 키를 직접 보관하세요.",
@@ -377495,7 +377495,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "الإجابة السريعة",
         "paragraphs": [
-          "اختر n8n المُدار إن أردت الأتمتة تعمل خلال دقائق وستشغّل n8n وحده. واختر VPS إن أردت نسخًا احتياطية من اللوحة أو وضع الطابور الجاهز أو برامج أخرى على الخادم نفسه. لوحظ خصم SONAR20 بنسبة 20% في اختبارنا على سلة البرازيل: منحه على VPS ورُفض على المُدار؛ والإجمالي بعملتك تقدير بهذه النسبة، ويبيّن جدول الأسعار كيف يغيّر ذلك الحساب."
+          "اختر n8n المُدار إن أردت الأتمتة تعمل خلال دقائق وستشغّل n8n وحده. واختر VPS إن أردت نسخًا احتياطية من اللوحة أو وضع الطابور الجاهز أو برامج أخرى على الخادم نفسه. لوحظ خصم SONAR20 بنسبة 20% في اختبارنا: منحه على VPS ورُفض على المُدار؛ والإجمالي بعملتك تقدير بهذه النسبة، ويبيّن جدول الأسعار كيف يغيّر ذلك الحساب."
         ]
       },
       {
@@ -377522,7 +377522,7 @@ const reviewsChunk3: unknown[] = [
               "أسبوعي مجاني؛ واليومي إضافة مدفوعة"
             ],
             [
-              "SONAR20 في اختبار سلة البرازيل",
+              "SONAR20 في اختبارنا",
               "مرفوض",
               "مقبول على KVM 2"
             ],
@@ -377671,14 +377671,14 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "كوبون SONAR20 والتجديد",
         "paragraphs": [
-          "أدخل **SONAR20** في حقل «Have a coupon code?» في السلة وتحقق من سطر «Coupon applied» قبل أن تدفع. لوحظ خصم 20% من KVM 2 لمدة 24 شهرًا في اختبارنا على سلة البرازيل بتاريخ 29 نوفمبر 2026؛ والإجمالي بالدولار، 168.77 دولارًا (أقل بـ 42.19 دولارًا)، تقدير بهذه النسبة. ورُفض الكود (كوبون غير صالح) على APP 1 في الفترات 1 و12 و24 شهرًا، وعلى APP 2 لمدة 24 شهرًا، مع بقاء الجمعة البيضاء قائمة. ويُحاسَب التجديد بسعر القائمة، دون كوبون. راجع [كيف تستخدم SONAR20](/ar/reviews/hostinger-referral-code-ar) و[صفحة Hostinger](/ar/coupons/hostinger)."
+          "أدخل **SONAR20** في حقل «Have a coupon code?» في السلة وتحقق من سطر «Coupon applied» قبل أن تدفع. لوحظ خصم 20% من KVM 2 لمدة 24 شهرًا في اختبارنا بتاريخ 29 نوفمبر 2026؛ والإجمالي بالدولار، 168.77 دولارًا (أقل بـ 42.19 دولارًا)، تقدير بهذه النسبة. ورُفض الكود (كوبون غير صالح) على APP 1 في الفترات 1 و12 و24 شهرًا، وعلى APP 2 لمدة 24 شهرًا، مع بقاء الجمعة البيضاء قائمة. ويُحاسَب التجديد بسعر القائمة، دون كوبون. راجع [كيف تستخدم SONAR20](/ar/reviews/hostinger-referral-code-ar) و[صفحة Hostinger](/ar/coupons/hostinger)."
         ]
       },
       {
         "heading": "الأسئلة الشائعة",
         "bullets": [
           "ما هو كوبون Hostinger؟ هو SONAR20: خصم 20% على الفترة الأولى من عملية شراء جديدة، يُدخل في سلة VPS. ويُحاسَب التجديد بسعر القائمة.",
-          "هل يعمل SONAR20 على n8n المُدار؟ في اختبارنا لا: رفضت السلة الكود على خطتي APP 1 وAPP 2. وعلى VPS KVM 2 منح خصم 20% على الفترة الأولى في اختبار سلة البرازيل.",
+          "هل يعمل SONAR20 على n8n المُدار؟ في اختبارنا لا: رفضت السلة الكود على خطتي APP 1 وAPP 2. وعلى VPS KVM 2 منح خصم 20% على الفترة الأولى في اختبارنا.",
           "هل يمكن الانتقال من n8n المُدار إلى VPS؟ ليس مباشرة: الخطة المُدارة لا تتحول إلى VPS. الطريق أن تشتري VPS وتصدّر سير العمل وبيانات الاعتماد وتستوردها في الخادم الجديد، بمفتاح التشفير نفسه.",
           "كم ذاكرة يحتاج n8n؟ لا تحدد الوثائق حدًّا أدنى للإنتاج. ويطلب التثبيت بـ Docker Compose ذاكرة 4 GB و2 vCPU، وهو ما يستوفيه APP 2 وKVM 2.",
           "هل لدى n8n المُدار نسخ احتياطي؟ في قراءتنا، كان جدول المقارنة عند Hostinger يقول إن النسخ الاحتياطية في المُدار غير متاحة بعد. احفظ تصدير سير العمل وبيانات الاعتماد ومفتاح التشفير.",
@@ -377819,12 +377819,12 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Region and traffic",
         "paragraphs": [
-          "Both have servers in the US. In Hostinger's cart, the list is the USA, France, the UK, Germany, Lithuania, India, Indonesia, Malaysia and Brazil. Hetzner has servers in Germany, Finland, the USA (Oregon and Virginia) and Singapore.",
+          "Both have servers in the US. In Hostinger's cart, the list is the USA, France, the UK, Germany, Lithuania, India, Indonesia and Malaysia, among others. Hetzner has servers in Germany, Finland, the USA (Oregon and Virginia) and Singapore.",
           "Hetzner's included traffic also changes with the region: 20 TB a month in Europe, 1 to 5 TB in the US and 0.5 to 5 TB in Singapore, depending on the plan. In the US, that means 3 TB on the CPX31, where Hostinger's KVM 2 includes 8 TB. At Hostinger, traffic runs from 4 TB on the KVM 1 to 32 TB on the KVM 8."
         ],
         "image": {
           "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-en.webp",
-          "alt": "Chart with the server locations: Hostinger in the USA, France, the UK, Germany, Lithuania, India, Indonesia, Malaysia and Brazil; Hetzner in Germany, Finland, the USA and Singapore.",
+          "alt": "Chart with the server locations: Hostinger in the USA, France, the UK, Germany, Lithuania, India, Indonesia and Malaysia, among others; Hetzner in Germany, Finland, the USA and Singapore.",
           "caption": "From Hostinger's cart and Hetzner's official site."
         }
       },
@@ -377858,7 +377858,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "SONAR20 coupon and renewal",
         "paragraphs": [
-          "Enter **SONAR20** in the \"Have a coupon code?\" field in the VPS cart and check the \"Coupon applied\" line before paying. In our test on November 29, 2026, on the Brazilian cart, it took 20% off the 24-month KVM 2; the total in your currency (about $42.19 off) is an estimate. Renewal is charged at the list price, without the coupon. See [how to use SONAR20](/en/reviews/hostinger-coupon-code-referral) and the [Hostinger page](/en/coupons/hostinger).",
+          "Enter **SONAR20** in the \"Have a coupon code?\" field in the VPS cart and check the \"Coupon applied\" line before paying. In our test on November 29, 2026, it took 20% off the 24-month KVM 2; the total in your currency (about $42.19 off) is an estimate. Renewal is charged at the list price, without the coupon. See [how to use SONAR20](/en/reviews/hostinger-coupon-code-referral) and the [Hostinger page](/en/coupons/hostinger).",
           "To choose between the managed plan and the VPS for n8n, see [n8n on Hostinger: managed or VPS](/en/reviews/n8n-hostinger-managed-or-vps)."
         ]
       },
@@ -378007,12 +378007,12 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Región y tráfico",
         "paragraphs": [
-          "Las dos tienen servidores en Alemania. En el carrito de Hostinger, la lista es EE. UU., Francia, Reino Unido, Alemania, Lituania, India, Indonesia, Malasia y Brasil. Hetzner tiene servidores en Alemania, Finlandia, EE. UU. (Oregón y Virginia) y Singapur.",
+          "Las dos tienen servidores en Alemania. En el carrito de Hostinger, la lista es EE. UU., Francia, Reino Unido, Alemania, Lituania, India, Indonesia y Malasia, entre otros. Hetzner tiene servidores en Alemania, Finlandia, EE. UU. (Oregón y Virginia) y Singapur.",
           "El tráfico incluido de Hetzner también cambia con la región: 20 TB al mes en Europa, de 1 a 5 TB en EE. UU. y de 0,5 a 5 TB en Singapur, según el plan. En Hostinger, el tráfico va de 4 TB en el KVM 1 a 32 TB en el KVM 8."
         ],
         "image": {
           "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-es.webp",
-          "alt": "Cuadro con las ubicaciones de los servidores: Hostinger en EE. UU., Francia, Reino Unido, Alemania, Lituania, India, Indonesia, Malasia y Brasil; Hetzner en Alemania, Finlandia, EE. UU. y Singapur.",
+          "alt": "Cuadro con las ubicaciones de los servidores: Hostinger en EE. UU., Francia, Reino Unido, Alemania, Lituania, India, Indonesia y Malasia, entre otros; Hetzner en Alemania, Finlandia, EE. UU. y Singapur.",
           "caption": "Según el carrito de Hostinger y el sitio oficial de Hetzner."
         }
       },
@@ -378046,7 +378046,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Cupón SONAR20 y renovación",
         "paragraphs": [
-          "Escribe **SONAR20** en el campo «Have a coupon code?» del carrito del VPS y comprueba la línea «Coupon applied» antes de pagar. En nuestra prueba del 29 de noviembre de 2026 en el carrito de Brasil, descontó 20% del KVM 2 de 24 meses; el total en euros (unos 37,39 € menos) es una estimación. La renovación se cobra al precio de lista, sin el cupón. Mira [cómo usar SONAR20](/es/reviews/cupon-hostinger-codigo-de-referido) y la [página de Hostinger](/es/coupons/hostinger).",
+          "Escribe **SONAR20** en el campo «Have a coupon code?» del carrito del VPS y comprueba la línea «Coupon applied» antes de pagar. En nuestra prueba del 29 de noviembre de 2026, descontó 20% del KVM 2 de 24 meses; el total en euros (unos 37,39 € menos) es una estimación. La renovación se cobra al precio de lista, sin el cupón. Mira [cómo usar SONAR20](/es/reviews/cupon-hostinger-codigo-de-referido) y la [página de Hostinger](/es/coupons/hostinger).",
           "Para elegir entre el plan gestionado y el VPS para el n8n, mira [n8n en Hostinger: gestionado o VPS](/es/reviews/n8n-hostinger-gestionado-o-vps)."
         ]
       },
@@ -378195,12 +378195,12 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Région et trafic",
         "paragraphs": [
-          "Les deux ont des serveurs en Allemagne. Dans son panier, Hostinger propose la France, le Royaume-Uni, l'Allemagne, la Lituanie, les États-Unis, l'Inde, l'Indonésie, la Malaisie et le Brésil. Hetzner a des serveurs en Allemagne, en Finlande, aux États-Unis (Oregon et Virginie) et à Singapour.",
+          "Les deux ont des serveurs en Allemagne. Dans son panier, Hostinger propose la France, le Royaume-Uni, l'Allemagne, la Lituanie, les États-Unis, l'Inde, l'Indonésie et la Malaisie, entre autres. Hetzner a des serveurs en Allemagne, en Finlande, aux États-Unis (Oregon et Virginie) et à Singapour.",
           "Le trafic inclus de Hetzner change aussi avec la région : 20 To par mois en Europe, de 1 à 5 To aux États-Unis et de 0,5 à 5 To à Singapour, selon le forfait. Chez Hostinger, le trafic va de 4 To sur le KVM 1 à 32 To sur le KVM 8."
         ],
         "image": {
           "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-fr.webp",
-          "alt": "Tableau des emplacements des serveurs : Hostinger en France, en Allemagne, au Royaume-Uni, en Lituanie, aux États-Unis, en Inde, en Indonésie, en Malaisie et au Brésil ; Hetzner en Allemagne, en Finlande, aux États-Unis et à Singapour.",
+          "alt": "Tableau des emplacements des serveurs : Hostinger en France, en Allemagne, au Royaume-Uni, en Lituanie, aux États-Unis, en Inde, en Indonésie, en Malaisie, entre autres ; Hetzner en Allemagne, en Finlande, aux États-Unis et à Singapour.",
           "caption": "Selon le panier de Hostinger et le site officiel de Hetzner."
         }
       },
@@ -378234,7 +378234,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Code SONAR20 et renouvellement",
         "paragraphs": [
-          "Saisissez **SONAR20** dans le champ « Have a coupon code? » du panier du VPS et vérifiez la ligne « Coupon applied » avant de payer. Dans notre test du 29/11/2026 sur le panier brésilien, il a retiré 20 % du KVM 2 de 24 mois ; le total en euro (environ 37,39 € de moins) est une estimation. Le renouvellement est facturé au tarif catalogue, sans le code. Voyez [comment utiliser SONAR20](/fr/reviews/code-promo-hostinger-parrainage) et la [page Hostinger](/fr/coupons/hostinger).",
+          "Saisissez **SONAR20** dans le champ « Have a coupon code? » du panier du VPS et vérifiez la ligne « Coupon applied » avant de payer. Dans notre test du 29/11/2026, il a retiré 20 % du KVM 2 de 24 mois ; le total en euro (environ 37,39 € de moins) est une estimation. Le renouvellement est facturé au tarif catalogue, sans le code. Voyez [comment utiliser SONAR20](/fr/reviews/code-promo-hostinger-parrainage) et la [page Hostinger](/fr/coupons/hostinger).",
           "Pour choisir entre le forfait géré et le VPS pour n8n, voyez [n8n chez Hostinger : géré ou VPS](/fr/reviews/n8n-hostinger-gere-ou-vps)."
         ]
       },
@@ -378383,12 +378383,12 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Region und Traffic",
         "paragraphs": [
-          "Beide haben Server in Deutschland. Im Warenkorb bietet Hostinger Frankreich, Großbritannien, Deutschland, Litauen, die USA, Indien, Indonesien, Malaysia und Brasilien. Hetzner hat Server in Deutschland, Finnland, den USA (Oregon und Virginia) und Singapur.",
+          "Beide haben Server in Deutschland. Im Warenkorb bietet Hostinger Frankreich, Großbritannien, Deutschland, Litauen, die USA, Indien, Indonesien, Malaysia und anderen Ländern. Hetzner hat Server in Deutschland, Finnland, den USA (Oregon und Virginia) und Singapur.",
           "Auch der inklusive Traffic von Hetzner hängt von der Region ab: 20 TB pro Monat in Europa, 1 bis 5 TB in den USA und 0,5 bis 5 TB in Singapur, je nach Tarif. Bei Hostinger reicht der Traffic von 4 TB beim KVM 1 bis 32 TB beim KVM 8."
         ],
         "image": {
           "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-de.webp",
-          "alt": "Tafel mit den Serverstandorten: Hostinger in Frankreich, Deutschland, Großbritannien, Litauen, den USA, Indien, Indonesien, Malaysia und Brasilien; Hetzner in Deutschland, Finnland, den USA und Singapur.",
+          "alt": "Tafel mit den Serverstandorten: Hostinger in Frankreich, Deutschland, Großbritannien, Litauen, den USA, Indien, Indonesien, Malaysia und anderen Ländern; Hetzner in Deutschland, Finnland, den USA und Singapur.",
           "caption": "Laut Warenkorb von Hostinger und der offiziellen Seite von Hetzner."
         }
       },
@@ -378422,7 +378422,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Gutschein SONAR20 und Verlängerung",
         "paragraphs": [
-          "Geben Sie **SONAR20** im Feld „Have a coupon code?“ des VPS-Warenkorbs ein und prüfen Sie vor der Zahlung die Zeile „Coupon applied“. In unserem Test vom 29.11.2026 im brasilianischen Warenkorb nahm er 20 % vom KVM 2 mit 24 Monaten ab; die Summe in Euro (etwa 37,39 € weniger) ist eine Schätzung. Die Verlängerung wird zum Listenpreis berechnet, ohne den Code. Lesen Sie [wie Sie SONAR20 verwenden](/de/reviews/hostinger-gutschein-empfehlungscode) und die [Hostinger-Seite](/de/coupons/hostinger).",
+          "Geben Sie **SONAR20** im Feld „Have a coupon code?“ des VPS-Warenkorbs ein und prüfen Sie vor der Zahlung die Zeile „Coupon applied“. In unserem Test vom 29.11.2026 nahm er 20 % vom KVM 2 mit 24 Monaten ab; die Summe in Euro (etwa 37,39 € weniger) ist eine Schätzung. Die Verlängerung wird zum Listenpreis berechnet, ohne den Code. Lesen Sie [wie Sie SONAR20 verwenden](/de/reviews/hostinger-gutschein-empfehlungscode) und die [Hostinger-Seite](/de/coupons/hostinger).",
           "Für die Wahl zwischen verwaltetem Tarif und VPS für n8n lesen Sie [n8n bei Hostinger: verwaltet oder VPS](/de/reviews/n8n-hostinger-verwaltet-oder-vps)."
         ]
       },
@@ -378571,12 +378571,12 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Località e traffico",
         "paragraphs": [
-          "Le due hanno server in Germania. Nel carrello di Hostinger trovi anche Francia, Regno Unito e Lituania in Europa, più Stati Uniti, Brasile, India, Indonesia e Malesia. Hetzner ha server in Germania, in Finlandia, negli USA (Oregon e Virginia) e a Singapore.",
+          "Le due hanno server in Germania. Nel carrello di Hostinger trovi anche Francia, Regno Unito e Lituania in Europa, più Stati Uniti, India, Indonesia, Malesia e altre ancora. Hetzner ha server in Germania, in Finlandia, negli USA (Oregon e Virginia) e a Singapore.",
           "Anche il traffico incluso di Hetzner cambia con la località: 20 TB al mese in Europa, da 1 a 5 TB negli USA e da 0,5 a 5 TB a Singapore, secondo il piano. Su Hostinger il traffico va da 4 TB sul KVM 1 a 32 TB sul KVM 8."
         ],
         "image": {
           "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-it.webp",
-          "alt": "Tabella con le località dei server: Hostinger in Brasile, USA, Francia, Regno Unito, Germania, Lituania, India, Indonesia e Malesia; Hetzner in Germania, Finlandia, USA e Singapore.",
+          "alt": "Tabella con le località dei server: Hostinger in USA, Francia, Regno Unito, Germania, Lituania, India, Indonesia, Malesia e altre; Hetzner in Germania, Finlandia, USA e Singapore.",
           "caption": "Dal carrello di Hostinger e dal sito ufficiale di Hetzner."
         }
       },
@@ -378610,7 +378610,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "Coupon SONAR20 e rinnovo",
         "paragraphs": [
-          "Inserisci **SONAR20** nel campo «Have a coupon code?» del carrello del VPS e controlla la riga «Coupon applied» prima di pagare. Nel nostro test del 29 novembre 2026 nel carrello brasiliano, ha tolto il 20% al KVM 2 di 24 mesi; il totale in euro (circa 37,39 € in meno) è una stima. Il rinnovo si paga a prezzo di listino, senza coupon. Vedi [come usare SONAR20](/it/reviews/coupon-hostinger-codice-invito) e la [pagina di Hostinger](/it/coupons/hostinger).",
+          "Inserisci **SONAR20** nel campo «Have a coupon code?» del carrello del VPS e controlla la riga «Coupon applied» prima di pagare. Nel nostro test del 29 novembre 2026 ha tolto il 20% al KVM 2 di 24 mesi; il totale in euro (circa 37,39 € in meno) è una stima. Il rinnovo si paga a prezzo di listino, senza coupon. Vedi [come usare SONAR20](/it/reviews/coupon-hostinger-codice-invito) e la [pagina di Hostinger](/it/coupons/hostinger).",
           "Per scegliere tra il piano gestito e il VPS per n8n, vedi [n8n su Hostinger: gestito o VPS](/it/reviews/n8n-hostinger-gestito-o-vps)."
         ]
       },
@@ -378947,12 +378947,12 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "지역과 트래픽",
         "paragraphs": [
-          "두 곳 모두 한국에는 서버가 없습니다. 호스팅어 장바구니에서는 미국, 프랑스, 영국, 독일, 리투아니아, 인도, 인도네시아, 말레이시아, 브라질 중에서 위치를 고를 수 있습니다. Hetzner의 서버는 독일, 핀란드, 미국(오리건과 버지니아), 싱가포르에 있습니다. 아시아에서 고를 수 있는 곳은 호스팅어가 인도, 인도네시아, 말레이시아, Hetzner가 싱가포르입니다.",
+          "두 곳 모두 한국에는 서버가 없습니다. 호스팅어 장바구니에서는 미국, 프랑스, 영국, 독일, 리투아니아, 인도, 인도네시아, 말레이시아 등에서 위치를 고를 수 있습니다. Hetzner의 서버는 독일, 핀란드, 미국(오리건과 버지니아), 싱가포르에 있습니다. 아시아에서 고를 수 있는 곳은 호스팅어가 인도, 인도네시아, 말레이시아, Hetzner가 싱가포르입니다.",
           "Hetzner의 포함 트래픽도 지역에 따라 달라집니다. 유럽은 월 20 TB, 미국은 플랜에 따라 1~5 TB, 싱가포르는 0.5~5 TB입니다. 호스팅어는 KVM 1의 4 TB에서 KVM 8의 32 TB까지입니다."
         ],
         "image": {
           "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-ko.webp",
-          "alt": "서버 위치 표: 호스팅어는 브라질, 미국, 프랑스, 영국, 독일, 리투아니아, 인도, 인도네시아, 말레이시아. Hetzner는 독일, 핀란드, 미국, 싱가포르.",
+          "alt": "서버 위치 표: 호스팅어는 미국, 프랑스, 영국, 독일, 리투아니아, 인도, 인도네시아, 말레이시아 등. Hetzner는 독일, 핀란드, 미국, 싱가포르.",
           "caption": "호스팅어 장바구니와 Hetzner 공식 사이트 기준."
         }
       },
@@ -378986,7 +378986,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "쿠폰 SONAR20과 갱신",
         "paragraphs": [
-          "VPS 장바구니의 \"Have a coupon code?\" 입력란에 **SONAR20**을 넣고 결제 전에 \"Coupon applied\" 줄을 확인하세요. SONAR20의 20%는 2026년 11월 29일 브라질 장바구니 테스트에서 24개월 KVM 2에 적용되었습니다. 표의 원화 합계는 그 비율로 계산한 추정치입니다. 갱신은 쿠폰 없는 정가입니다. [SONAR20 사용법](/ko/reviews/hostinger-referral-code-ko)과 [호스팅어 페이지](/ko/coupons/hostinger)를 확인하세요.",
+          "VPS 장바구니의 \"Have a coupon code?\" 입력란에 **SONAR20**을 넣고 결제 전에 \"Coupon applied\" 줄을 확인하세요. SONAR20의 20%는 2026년 11월 29일 장바구니 테스트에서 24개월 KVM 2에 적용되었습니다. 표의 원화 합계는 그 비율로 계산한 추정치입니다. 갱신은 쿠폰 없는 정가입니다. [SONAR20 사용법](/ko/reviews/hostinger-referral-code-ko)과 [호스팅어 페이지](/ko/coupons/hostinger)를 확인하세요.",
           "n8n에서 관리형과 VPS 중 무엇을 고를지는 [호스팅어의 n8n: 관리형인가 VPS인가](/ko/reviews/n8n-hostinger-managed-or-vps-ko)를 보세요."
         ]
       },
@@ -379513,12 +379513,12 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "الموقع وحجم البيانات",
         "paragraphs": [
-          "لا توجد في قائمة أي من الشركتين خوادم في الشرق الأوسط، بحسب ما قرأنا. تعرض سلة Hostinger مواقع في الهند وإندونيسيا وماليزيا في آسيا، إضافة إلى الولايات المتحدة وفرنسا والمملكة المتحدة وألمانيا وليتوانيا والبرازيل. ولدى Hetzner خوادم في ألمانيا وفنلندا والولايات المتحدة (أوريغون وفيرجينيا) وسنغافورة.",
+          "لا توجد في قائمة أي من الشركتين خوادم في الشرق الأوسط، بحسب ما قرأنا. تعرض سلة Hostinger مواقع في الهند وإندونيسيا وماليزيا في آسيا، إضافة إلى الولايات المتحدة وفرنسا والمملكة المتحدة وألمانيا وليتوانيا، بين مواقع أخرى. ولدى Hetzner خوادم في ألمانيا وفنلندا والولايات المتحدة (أوريغون وفيرجينيا) وسنغافورة.",
           "وحجم البيانات المشمول في Hetzner يتغير أيضًا بحسب الموقع: 20 TB شهريًا في أوروبا، ومن 1 إلى 5 TB في الولايات المتحدة، ومن 0.5 إلى 5 TB في سنغافورة، بحسب الخطة. أما في Hostinger فيتراوح من 4 TB في KVM 1 إلى 32 TB في KVM 8."
         ],
         "image": {
           "src": "/images/reviews/hostinger/hostinger-ou-hetzner-vps-regioes-ar.webp",
-          "alt": "جدول بمواقع الخوادم: Hostinger في البرازيل والولايات المتحدة وفرنسا والمملكة المتحدة وألمانيا وليتوانيا والهند وإندونيسيا وماليزيا؛ وHetzner في ألمانيا وفنلندا والولايات المتحدة وسنغافورة.",
+          "alt": "جدول بمواقع الخوادم: Hostinger في الولايات المتحدة وفرنسا والمملكة المتحدة وألمانيا وليتوانيا والهند وإندونيسيا وماليزيا وغيرها؛ وHetzner في ألمانيا وفنلندا والولايات المتحدة وسنغافورة.",
           "caption": "من سلة Hostinger ومن الموقع الرسمي لـ Hetzner."
         }
       },
@@ -379552,7 +379552,7 @@ const reviewsChunk3: unknown[] = [
       {
         "heading": "كوبون SONAR20 والتجديد",
         "paragraphs": [
-          "أدخل **SONAR20** في حقل «Have a coupon code?» في سلة VPS وتحقق من سطر «Coupon applied» قبل أن تدفع. لوحظ خصم 20% من KVM 2 لمدة 24 شهرًا في اختبارنا على سلة البرازيل بتاريخ 29 نوفمبر 2026؛ والإجمالي بالدولار في الجدول تقدير بهذه النسبة. ويُحاسَب التجديد بسعر القائمة، دون كوبون. راجع [كيف تستخدم SONAR20](/ar/reviews/hostinger-referral-code-ar) و[صفحة Hostinger](/ar/coupons/hostinger).",
+          "أدخل **SONAR20** في حقل «Have a coupon code?» في سلة VPS وتحقق من سطر «Coupon applied» قبل أن تدفع. لوحظ خصم 20% من KVM 2 لمدة 24 شهرًا في اختبارنا بتاريخ 29 نوفمبر 2026؛ والإجمالي بالدولار في الجدول تقدير بهذه النسبة. ويُحاسَب التجديد بسعر القائمة، دون كوبون. راجع [كيف تستخدم SONAR20](/ar/reviews/hostinger-referral-code-ar) و[صفحة Hostinger](/ar/coupons/hostinger).",
           "وللاختيار بين الخطة المُدارة وVPS لتشغيل n8n، راجع [n8n على Hostinger: مُدار أم VPS](/ar/reviews/n8n-hostinger-managed-or-vps-ar)."
         ]
       },

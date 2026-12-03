@@ -22,7 +22,7 @@
       "initials": "BL"
     }
   ],
-  "description": "J'ai acheté et testé Starlink Mini X avec Routeur Mini sur le forfait brésilien Résidentiel Max : livraison, appui sur le balcon, 200 Mbps au 1er test et portée Wi-Fi.",
+  "description": "J'ai acheté et testé Starlink Mini X avec Routeur Mini sur le forfait Résidentiel Max : livraison, appui sur le balcon, 200 Mbps au 1er test et portée Wi-Fi.",
   "metaDescription": "J'ai testé Starlink Mini X avec Routeur Mini chez moi : activation en 15 à 20 min, 200 Mbps au 1er essai sur le balcon et Wi-Fi à travers murs épais.",
   "publishedAt": "26 novembre 2026",
   "publishedAtISO": "2026-11-26",
@@ -42,7 +42,7 @@
     {
       "image": "/images/reviews/starlink/starlink-mini-x-caixa-fechada.webp",
       "alt": "Carton d'expédition fermé du kit Starlink Mini X posé sur une table",
-      "caption": "Emballage extérieur du kit Starlink Mini X livré à mon domicile au Brésil.",
+      "caption": "Emballage extérieur du kit Starlink Mini X livré à mon domicile.",
       "objectFit": "cover",
       "aspectRatio": 1.6842
     },
@@ -55,7 +55,7 @@
     },
     {
       "image": "/images/reviews/starlink/starlink-mini-x-traseira-portas-anatel.webp",
-      "alt": "Face arrière de l'antenne Starlink Mini X avec béquille relevée, prise d'alimentation CC, port RJ45 protégé et étiquette Anatel du Brésil",
+      "alt": "Face arrière de l'antenne Starlink Mini X avec béquille relevée, prise d'alimentation CC, port RJ45 protégé et étiquette Anatel",
       "caption": "Sous la béquille articulée de la Mini X se trouvent le connecteur d'alimentation et le port RJ45 protégé par un bouchon d'étanchéité.",
       "objectFit": "contain",
       "aspectRatio": 0.5631
@@ -69,7 +69,7 @@
     },
     {
       "image": "/images/reviews/starlink/starlink-mini-roteador-portas-base.webp",
-      "alt": "Base métallique et dessous du Routeur Mini Starlink montrant les deux ports Ethernet numérotés 1 et 2 et l'homologation Anatel du Brésil",
+      "alt": "Base métallique et dessous du Routeur Mini Starlink montrant les deux ports Ethernet numérotés 1 et 2 et l'homologation Anatel",
       "caption": "Le Routeur Mini s'accompagne de sa propre base métallique et intègre deux ports Ethernet filaires (1 et 2) par-dessous.",
       "objectFit": "cover",
       "aspectRatio": 1.7758
@@ -94,10 +94,10 @@
       "paragraphs": [
         "Lorsque la fibre du quartier varie ou coupe en pleine journée de travail, disposer d'un lien de secours indépendant se justifie même à une adresse urbaine raccordée.",
         "Le 19/11/2026, j'ai acheté le kit Starlink Mini X avec le forfait Résidentiel Max. Le kit est arrivé avec l'antenne, les accessoires d'alimentation et un Routeur Mini avec son propre socle. La commande est arrivée sept jours plus tard, le 26/11/2026, bien emballée, chaque pièce séparée dans des compartiments en pulpe moulée.",
-        "Juste après avoir validé l'achat sur le site officiel, j'ai pu planifier l'installation professionnelle gratuite incluse dans l'offre brésilienne (cela varie selon les pays) directement sur un portail partenaire indiqué par Starlink, avec une intervention prévue le 10/12/2026. Si vous comptez vous abonner pour la première fois, ouvrir votre commande sur starlink.com depuis le lien officiel de notre [page de parrainage Starlink](/fr/coupons/starlink) garantit 45 € de crédit sur facture après deux cycles payés à temps (et le parrain reçoit le même montant), en plus de la fenêtre de 30 jours pour tester et renvoyer le kit intact si le signal ne convient pas à votre adresse."
+        "Juste après avoir validé l'achat sur le site officiel, j'ai pu planifier l'installation professionnelle gratuite incluse dans l'offre (cela varie selon les pays) directement sur un portail partenaire indiqué par Starlink, avec une intervention prévue le 10/12/2026. Si vous comptez vous abonner pour la première fois, ouvrir votre commande sur starlink.com depuis le lien officiel de notre [page de parrainage Starlink](/fr/coupons/starlink) garantit 45 € de crédit sur facture après deux cycles payés à temps (et le parrain reçoit le même montant), en plus de la fenêtre de 30 jours pour tester et renvoyer le kit intact si le signal ne convient pas à votre adresse."
       ],
       "comparisonTable": {
-        "caption": "Matériel reçu dans ma commande sur le forfait Résidentiel Max au Brésil et mentions lisibles sur les étiquettes.",
+        "caption": "Matériel reçu dans ma commande sur le forfait Résidentiel Max et mentions lisibles sur les étiquettes.",
         "headers": [
           "Matériel commandé",
           "Modèle et homologation",
@@ -106,12 +106,12 @@
         "rows": [
           [
             "Kit Starlink Mini X (avec routeur intégré)",
-            "UTA-231, protection IP67 Type 4, Anatel Brésil 01537-25-13890",
-            "Béquille arrière articulée, câble d'alimentation CC gris, bloc 60 W (UTP-231P, prise brésilienne) et adaptateur de mât"
+            "UTA-231, protection IP67 Type 4, Anatel 01537-25-13890",
+            "Béquille arrière articulée, câble d'alimentation CC gris, bloc 60 W (UTP-231P) et adaptateur de mât"
           ],
           [
             "Routeur Mini Starlink (inclus dans le kit de la Mini X)",
-            "Anatel Brésil 03912-25-13890",
+            "Anatel 03912-25-13890",
             "Socle métallique d'appui, alimentation compacte (UTP-251L) et 2 ports Ethernet RJ45 numérotés (1 et 2) sous la base"
           ]
         ]
@@ -157,8 +157,8 @@
       },
       "image": {
         "src": "/images/reviews/starlink/starlink-mini-x-app-painel-residencial-max.webp",
-        "alt": "Tableau de bord de l'appli Starlink en portugais sur mon appareil brésilien montrant l'antenne Mini sur le forfait Résidentiel Max pendant le téléchargement de la mise à jour à 86 %",
-        "caption": "Tableau de bord en portugais de l'appli sur mon appareil brésilien confirmant la Mini sur le forfait Résidentiel Max durant la mise à jour initiale.",
+        "alt": "Tableau de bord de l'appli Starlink en portugais sur mon appareil montrant l'antenne Mini sur le forfait Résidentiel Max pendant le téléchargement de la mise à jour à 86 %",
+        "caption": "Tableau de bord en portugais de l'appli sur mon appareil confirmant la Mini sur le forfait Résidentiel Max durant la mise à jour initiale.",
         "objectFit": "portrait",
         "aspectRatio": 0.4943
       },
@@ -189,7 +189,7 @@
             "label": "Émission au 1er test",
             "value": "19",
             "unit": " Mbps",
-            "note": "Forfait brésilien Résidentiel Max"
+            "note": "Forfait Résidentiel Max"
           },
           {
             "label": "Latence (ping)",
@@ -243,7 +243,7 @@
       "image": {
         "src": "/images/reviews/starlink/starlink-mini-x-app-configuracoes.webp",
         "alt": "Menu Paramètres de l'appli Starlink en portugais affichant les onglets Routeur et Starlink, l'horaire d'inactivité et la réinitialisation de la carte d'obstructions",
-        "caption": "Menu des paramètres de l'antenne dans l'appli Starlink en portugais sur mon appareil brésilien.",
+        "caption": "Menu des paramètres de l'antenne dans l'appli Starlink en portugais sur mon appareil.",
         "objectFit": "portrait",
         "aspectRatio": 0.4943
       },

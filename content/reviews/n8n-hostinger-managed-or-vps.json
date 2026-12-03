@@ -38,7 +38,7 @@
     {
       "heading": "Quick answer",
       "paragraphs": [
-        "Choose managed n8n if you want the automation up in minutes and will run only n8n. Choose the VPS if you want panel backups, ready-made queue mode or other programs on the same server. SONAR20 took 20% off the VPS and was rejected on managed in our test on the Brazilian cart; at that rate, the 24-month KVM 2 would come to about $1.01 more than the APP 2 and bring 2 GB more RAM and 20 GB more disk."
+        "Choose managed n8n if you want the automation up in minutes and will run only n8n. Choose the VPS if you want panel backups, ready-made queue mode or other programs on the same server. SONAR20 took 20% off the VPS and was rejected on managed in our test; at that rate, the 24-month KVM 2 would come to about $1.01 more than the APP 2 and bring 2 GB more RAM and 20 GB more disk."
       ]
     },
     {
@@ -163,7 +163,7 @@
         ]
       },
       "postParagraphs": [
-        "SONAR20 took 20% off the KVM 2 in our test on the Brazilian cart; applied to the global price, the 24-month total would be about $168.77, an estimate. With the same 2 vCPU, the KVM 2 would then cost about $1.01 more than the APP 2 over the first 24 months and bring 2 GB more RAM and 20 GB more disk. At renewal the APP 2 is also cheaper: $12.99/mo against $14.99/mo for the KVM 2, without the coupon.",
+        "SONAR20 took 20% off the KVM 2 in our test; applied to the global price, the 24-month total would be about $168.77, an estimate. With the same 2 vCPU, the KVM 2 would then cost about $1.01 more than the APP 2 over the first 24 months and bring 2 GB more RAM and 20 GB more disk. At renewal the APP 2 is also cheaper: $12.99/mo against $14.99/mo for the KVM 2, without the coupon.",
         "On the larger plans, managed also renews cheaper than the VPS. For Black Friday, the managed n8n page advertises 1,000 free Hostinger Credits."
       ]
     },
@@ -214,14 +214,14 @@
     {
       "heading": "SONAR20 coupon and renewal",
       "paragraphs": [
-        "Enter **SONAR20** in the \"Have a coupon code?\" field in the cart and check the \"Coupon applied\" line before paying. In our test on November 29, 2026, on the Brazilian cart, it took 20% off the 24-month KVM 2 (in US dollars, about $42.19 off, an estimate) and was rejected as invalid on the APP 1, for 1, 12 and 24 months, and on the 24-month APP 2, with Black Friday running. Renewal is charged at the list price, without the coupon. See [how to use SONAR20](/en/reviews/hostinger-coupon-code-referral) and the [Hostinger page](/en/coupons/hostinger)."
+        "Enter **SONAR20** in the \"Have a coupon code?\" field in the cart and check the \"Coupon applied\" line before paying. In our test on November 29, 2026, it took 20% off the 24-month KVM 2 (in US dollars, about $42.19 off, an estimate) and was rejected as invalid on the APP 1, for 1, 12 and 24 months, and on the 24-month APP 2, with Black Friday running. Renewal is charged at the list price, without the coupon. See [how to use SONAR20](/en/reviews/hostinger-coupon-code-referral) and the [Hostinger page](/en/coupons/hostinger)."
       ]
     },
     {
       "heading": "Frequently asked questions",
       "bullets": [
         "What is the Hostinger coupon code? It is SONAR20: 20% off the first period of a new purchase, entered in the VPS cart. Renewal is charged at the list price.",
-        "Does SONAR20 work on managed n8n? Not in our test on the Brazilian cart: it rejected the code on the APP 1 and APP 2 plans. On the VPS KVM 2, it gave 20% off the first period; the total in your currency is an estimate.",
+        "Does SONAR20 work on managed n8n? Not in our test: it rejected the code on the APP 1 and APP 2 plans. On the VPS KVM 2, it gave 20% off the first period; the total in your currency is an estimate.",
         "Can I move from managed n8n to the VPS? Not directly: a managed plan does not become a VPS. The way is to buy the VPS, export the workflows and credentials and import them on the new server, with the same encryption key.",
         "How much memory does n8n need? The documentation sets no minimum for production. The Docker Compose install asks for 4 GB of RAM and 2 vCPU, which the APP 2 and the KVM 2 meet.",
         "Does managed n8n have backup? In our reading, Hostinger's comparison table said managed backups were not yet available. Keep the export of the workflows and credentials and the encryption key.",
