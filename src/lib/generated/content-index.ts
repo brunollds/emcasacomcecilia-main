@@ -143857,7 +143857,7 @@ const reviewsChunk0: unknown[] = [
     "metaDescription": "Presente de Natal para a casa com o CECILIA12 e 12% OFF na DAMIE: sofá, poltrona reclinável, cinema em casa e piscina, com faixa de preço e prazo.",
     "publishedAt": "23 de outubro de 2026",
     "publishedAtISO": "2026-10-23",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/damie/presente-de-natal-para-casa-moveis-capa-v2.webp",
@@ -143868,13 +143868,13 @@ const reviewsChunk0: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Na hora de presentear, a escolha fica entre sofá, poltrona reclinável, poltrona de cinema e o canto da piscina. Para os pais, a reclinável; para a sala, o sofá modular. O que pesa é espaço, porta, quem usa e o prazo do CEP; na DAMIE, o [cupom DAMIE](/cupons/damie) CECILIA12 dá 12% OFF em todo o site."
+          "Na hora de presentear, a escolha fica entre sofá, poltrona reclinável, poltrona de cinema e o canto da piscina. Para os pais, a reclinável; para sua sala, o sofá modular. Atenção ao espaço do ambiente, à porta de passagem, a quem vai usar e ao prazo de entrega no CEP (pensando no Natal); na DAMIE, o [cupom DAMIE](/cupons/damie) CECILIA12 dá 12% OFF em todo o site."
         ]
       },
       {
         "heading": "Antes de escolher: o que vale para todos os móveis",
         "paragraphs": [
-          "Comece por espaço, acesso e por quem vai usar o móvel. Os preços da DAMIE são do site, no cartão; os das outras marcas são faixas observadas no varejo. Consulte preço, prazo e campanha antes de comprar.",
+          "Comece por espaço, acesso e por quem vai usar o móvel. Os preços da DAMIE são do site, no cartão, salvo onde a tabela diz Pix; os das outras marcas são faixas observadas no varejo. Consulte preço, prazo e campanha antes de comprar.",
           "Cinco conferências valem para qualquer móvel deste guia, da DAMIE ou de outra marca. Faça antes de olhar o preço."
         ],
         "bullets": [
@@ -143895,31 +143895,36 @@ const reviewsChunk0: unknown[] = [
           "Para decidir entre eles, leia [sofá na caixa ou sofá montado: qual dura mais](/reviews/sofa-na-caixa-ou-sofa-montado-qual-dura-mais) e [sofá modular ou retrátil: qual escolher](/reviews/sofa-modular-ou-retratil-qual-escolher). Na DAMIE, as duas coisas se juntam: o Sofá Damie na Caixa Modular é modular e chega em caixas. Quem tem escada, elevador pequeno ou planeja mudar a sala de lugar tem aqui um bom motivo para olhar o modular."
         ],
         "comparisonTable": {
-          "caption": "Preços do site em 23/11/2026, no cartão. Sofás modulares de 3 lugares vendidos na caixa; a faixa muda com o revestimento e a configuração.",
+          "caption": "Sofás modulares de 2 lugares vendidos na caixa, com o preço no Pix em 03/12/2026. Na DAMIE, já com o CECILIA12. O valor muda com o revestimento e a cor.",
           "headers": [
             "Marca",
-            "3 lugares",
-            "Como chega"
+            "Sem puff",
+            "Um braço + puff",
+            "Dois braços + puff"
           ],
           "rows": [
             [
               "DAMIE",
-              "de R$ 5.100 a R$ 8.100, com apoio de pé grátis",
-              "Modular, em caixas"
+              "O puff já vem de graça",
+              "a partir de R$ 2.859,12",
+              "a partir de R$ 3.049,20"
             ],
             [
               "Sofá na Caixa",
-              "a partir de R$ 3.869",
-              "Modular, na caixa"
+              "a partir de R$ 2.231,19",
+              "a partir de R$ 3.041,19",
+              "R$ 3.131,19"
             ],
             [
               "Inflow",
-              "a partir de R$ 4.060",
-              "Modular, na caixa"
+              "a partir de R$ 2.490,00",
+              "a partir de R$ 2.890,00",
+              "a partir de R$ 3.090,00"
             ]
           ]
         },
         "postParagraphs": [
+          "Detalhe: só o da DAMIE vem com o puff grátis. Na Sofá na Caixa e na Inflow, o sofá com puff custa mais que o modelo sem ele.",
           "A Inflow vende sofá modular na caixa desde o início de 2026. Para comparar a DAMIE com ela e com a Sofá na Caixa em entrega, teste em casa, devolução e garantia, veja [Sofá na Caixa, Inflow ou DAMIE](/reviews/sofa-na-caixa-inflow-ou-damie)."
         ],
         "image": {

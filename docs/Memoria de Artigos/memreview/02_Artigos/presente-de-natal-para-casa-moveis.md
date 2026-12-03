@@ -266,3 +266,13 @@ Releitura no Chrome em 23/10/2026: as páginas de produto da linha Garden (medid
 - **Alt:** Cecília sentada no sofá modular azul da DAMIE, em foto própria, ao lado da chamada Presente de Natal para a casa.
 - **Origem:** foto própria da Cecília no sofá modular azul da DAMIE, recebido em parceria; não atribui compra, Natal real nem presente entregue, e a foto não mostra o sofá inteiro. Sem geração por IA.
 - **Lote 27 do piloto de capas (sequência 8 do Codex, revisão visual e dos alts traduzidos do GPT-6.1 Terra):** aprovado pelo Bruno em 11/11/2026 e entregue em `docs/auditoria-capas/ENTREGA-24-HEROES-SEQUENCIA-8-CLAUDE.zip` no checkout principal: painel verde à esquerda, Sharp e Segoe UI, sem a faixa de baixo do Job 6. A regra geral do Job 6 não muda por este piloto. A capa anterior (`/images/reviews/damie/presente-de-natal-para-casa-moveis-capa.webp`) fica no CDN, sem uso como capa.
+
+## Leitura de preços de 03/12/2026 (sofá modular de 2 lugares)
+
+Lidos nas páginas de produto, sem login. Cartão → Pix (10% nas três lojas). Na DAMIE, o CECILIA12 entra antes do Pix (conta nossa).
+
+| Configuração | DAMIE | Sofá na Caixa | Inflow |
+|---|---|---|---|
+| Sem puff | não vende (o puff vem grátis) | R$ 2.479,10 → 2.231,19 (sem braço) | R$ 2.766,67 → 2.490,00 (Flow, 1 canto, bouclé cinza) |
+| 1 braço + puff | R$ 3.610 (linho) → 3.176,80 com o código → 2.859,12 | R$ 3.379,10 → 3.041,19 | R$ 3.211,11 → 2.890,00 (bouclé azul-marinho) |
+| 2 braços + puff | R$ 3.850 → 3.388,00 com o código → 3.049,20 | R$ 3.479,10 → 3.131,19 | R$ 3.433,33 → 3.090,00 (Flow, bouclé cinza) |
