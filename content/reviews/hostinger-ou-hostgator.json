@@ -4,7 +4,7 @@
   "locale": "pt",
   "translationKey": "hostinger-ou-hostgator",
   "title": "Hostinger ou HostGator: qual compensa para hospedar um site?",
-  "seoTitle": "Hostinger ou HostGator: qual compensa? Preço e recursos",
+  "seoTitle": "Hostinger ou HostGator: qual compensa?",
   "type": "Guia de Escolha",
   "category": "guias-praticos-utilidade",
   "reviewKind": "guia",
@@ -216,7 +216,7 @@
     {
       "heading": "E se for VPS?",
       "paragraphs": [
-        "Se você ainda não sabe se precisa de VPS ou de hospedagem compartilhada, comece por [VPS ou hospedagem compartilhada: qual escolher](/reviews/vps-ou-hospedagem-compartilhada-qual-escolher). Para quem já decidiu pelo VPS, os planos de entrada lado a lado:"
+        "Se você ainda não sabe se precisa de VPS ou de hospedagem compartilhada, comece por [VPS ou hospedagem compartilhada: qual compensa para o seu site na Hostinger?](/reviews/vps-ou-hospedagem-compartilhada-qual-escolher). Para quem já decidiu pelo VPS, os planos de entrada lado a lado:"
       ],
       "comparisonTable": {
         "headers": [
