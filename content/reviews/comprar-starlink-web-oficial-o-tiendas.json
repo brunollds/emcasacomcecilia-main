@@ -26,7 +26,7 @@
   "metaDescription": "¿Web oficial de Starlink o MediaMarkt, El Corte Inglés y Mercado Libre? Crédito de 45 € en España, alquiler a 0 € y lista oficial de tiendas sin bloqueo.",
   "publishedAt": "24 de noviembre de 2026",
   "publishedAtISO": "2026-11-24",
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -38,7 +38,7 @@
     {
       "heading": "Respuesta rápida",
       "paragraphs": [
-        "Para la mayoría de los nuevos clientes, pedir directamente en starlink.com con enlace de referido compensa más que comprar en El Corte Inglés, MediaMarkt, PcComponentes, FNAC, Mercado Libre o Home Depot. Solo la web oficial libera el crédito en factura tras dos ciclos, ofrece alquiler gratuito en España y unifica la devolución en 30 días."
+        "Para la mayoría de los clientes nuevos, pedir directamente en starlink.com con enlace de referido compensa más que comprar en El Corte Inglés, MediaMarkt, PcComponentes, FNAC, Mercado Libre o Home Depot. Solo la web oficial da el crédito en factura tras dos ciclos mensuales completos pagados (45 € en España y 700 MXN de referencia en México, según el importe de tu pedido) y ofrece alquiler gratuito en España. Además, junta kit y servicio en la misma devolución de 30 días."
       ],
       "links": [
         {
@@ -51,19 +51,19 @@
     {
       "heading": "Qué cambia de verdad entre starlink.com y una tienda",
       "paragraphs": [
-        "Aunque veas el kit expuesto en El Corte Inglés, MediaMarkt, PcComponentes, FNAC o Costco en España —o en Mercado Libre, Home Depot, Liverpool o Coppel en México—, las condiciones comerciales cambian mucho frente a starlink.com. En España (consulta en Madrid), la web oficial mostró alquiler del equipo por 0 € al mes en los tres planes residenciales (100 Mbps a 24,50 €/mes, 200 Mbps a 31,50 €/mes y Máx. a 45,50 €/mes con el descuento vigente), pagando 19 € de envío el primer día.",
+        "Aunque veas el kit expuesto en El Corte Inglés, MediaMarkt, PcComponentes, FNAC o Costco en España —o en Mercado Libre, Home Depot, Liverpool o Coppel en México—, las condiciones comerciales cambian mucho frente a starlink.com. En campañas para clientes nuevos, algunas direcciones tienen descuento en las primeras mensualidades: mira la [guía de la oferta actual](/es/reviews/starlink-black-friday-oferta). En España (consulta en Madrid), la web oficial mostró alquiler del equipo por 0 € al mes en los tres planes residenciales (100 Mbps a 35 €/mes, 200 Mbps a 45 €/mes y Máx. a 65 €/mes), pagando 19 € de envío el primer día.",
         "En México (consulta en Ciudad de México), el pedido oficial mostró únicamente Residencial Max en modalidad de compra directa: Kit Mini por $2,303 MXN (sin botón de plazo de 12 meses en el resumen) o Standard 4 X por $5,743 MXN con plazo de 12 meses y penalización anticipada de hasta $4,600 MXN, más $475 MXN de envío. En tienda física o marketplace compras solo el kit suelto sin estas condiciones de contratación ni acceso al crédito de referido.",
-        "Ten clara la regla del bono: el crédito (45 € en España o MX$ 700 como importe de referencia publicado en noviembre en México —confirma el importe mostrado en tu pantalla de pedido antes de pagar—) nunca baja el precio del kit al pagar el pedido. Llega como crédito en la factura (o pago donde aplique) después de mantener dos ciclos mensuales completos al día."
+        "Ten clara la regla del bono: el crédito (45 € en España o MX$ 700 como importe de referencia en México —confirma el importe mostrado en tu pantalla de pedido antes de pagar—) nunca baja el precio del kit al pagar el pedido. Llega como crédito en la factura (o pago donde aplique) después de mantener dos ciclos mensuales completos al día."
       ],
       "image": {
         "src": "/images/reviews/starlink/starlink-es-planos-madrid.webp",
         "alt": "Pantalla oficial de starlink.com para Madrid con el plan Residencial 100 Mbps a 24,50 €/mes y equipo en alquiler por 0 €",
-        "caption": "Madrid en starlink.com: el alquiler de hardware por 0 € y los planes regionales solo están disponibles en el pedido oficial.",
+        "caption": "Captura de una promoción anterior de Madrid en starlink.com: el alquiler de hardware por 0 € y los planes regionales solo están disponibles en el pedido oficial.",
         "objectFit": "contain",
         "aspectRatio": 0.622
       },
       "comparisonTable": {
-        "caption": "Comparativa estructural según pantallas públicas y centro de ayuda de starlink.com consultados el 24 de noviembre de 2026, sin citar precios de terceros.",
+        "caption": "Comparativa estructural según pantallas públicas y centro de ayuda de starlink.com consultados sin citar precios de terceros.",
         "headers": [
           "Criterio",
           "starlink.com con enlace de referido",
@@ -73,12 +73,12 @@
         "rows": [
           [
             "Crédito de referido tras 2 ciclos pagados",
-            "Sí: 45 € en España; MX$ 700 ref. nov. en México (confirma el importe mostrado en tu pantalla de pedido antes de pagar)",
+            "Sí: 45 € en España; MX$ 700 de referencia en México (confirma el importe mostrado en tu pantalla de pedido antes de pagar)",
             "No aplica (compras en tienda quedan fuera)",
             "No aplica"
           ],
           [
-            "Alquiler a 0 € (España) o configuración por dirección",
+            "Alquiler a 0 € (España) o kit con descuento en el pedido (México)",
             "Sí, según dirección en el pedido",
             "No: solo compra del kit en tienda",
             "No"
@@ -114,8 +114,8 @@
                 "value": "0 € hoy (se devuelve si cancelas)"
               },
               {
-                "label": "Envío y cuota (sin promo 35 €/mes)",
-                "value": "19 € hoy; 24,50 €/mes"
+                "label": "Envío y cuota mensual (100 Mbps, Madrid)",
+                "value": "19 € hoy; 35 €/mes"
               },
               {
                 "label": "Crédito de referido tras 2 ciclos pagados",
@@ -139,14 +139,14 @@
                 "value": "$475 MXN envío hoy; $1,540 MXN/mes"
               },
               {
-                "label": "Referido publicado en nov. (confirma antes de pagar)",
-                "value": "MX$ 700 (referencia de noviembre): confirma el importe mostrado en tu pantalla de pedido antes de pagar",
+                "label": "Referido en México (confirma antes de pagar)",
+                "value": "MX$ 700 (referencia): confirma el importe mostrado en tu pantalla de pedido antes de pagar",
                 "highlight": true
               }
             ],
             "totalLabel": "Lo que pagas en el pedido",
             "totalValue": "Kit + $475 MXN de envío hoy; confirma el importe mostrado en tu pantalla de pedido antes de pagar",
-            "note": "El valor MX$ 700 es referencia publicada en noviembre: confirma el importe mostrado en tu pantalla de pedido antes de pagar."
+            "note": "El valor MX$ 700 es una referencia: confirma el importe mostrado en tu pantalla de pedido antes de pagar."
           },
           {
             "label": "Tienda autorizada o marketplace",
@@ -156,7 +156,7 @@
                 "value": "Precio íntegro de compra en tienda"
               },
               {
-                "label": "Alquiler 0 € u oferta por dirección",
+                "label": "Alquiler 0 € o kit con descuento por dirección",
                 "value": "No disponible en tiendas"
               },
               {
@@ -205,8 +205,8 @@
       "checklist": {
         "title": "Cinco comprobaciones antes de comprar tu antena",
         "items": [
-          "Comprobé mi dirección en starlink.com desde el enlace de referido para ver alquiler a 0 € u oferta local antes de mirar tiendas.",
-          "Verifiqué en pantalla el aviso de referido aplicado (y en México, frente a la referencia de MX$ 700 de noviembre, confirma el importe mostrado en tu pantalla de pedido antes de pagar).",
+          "Comprobé mi dirección en starlink.com desde el enlace de referido para ver alquiler a 0 € o el precio del kit antes de mirar tiendas.",
+          "Verifiqué en pantalla el aviso de referido aplicado (y en México, frente a la referencia de MX$ 700, confirma el importe mostrado en tu pantalla de pedido antes de pagar).",
           "Si elegí una tienda física o Mercado Libre, comprobé que figure en la lista oficial y pertenezca a la tienda oficial de Starlink.",
           "Descarté kits usados o abiertos sin prueba de liberación en la cuenta anterior y fuera del bloqueo de 90 o 120 días.",
           "Guardé captura de la cuota mensual, el compromiso si aplica y la regla de 30 días antes de pagar."
@@ -230,10 +230,10 @@
     {
       "heading": "Veredicto: dónde conviene comprar en cada caso",
       "paragraphs": [
-        "Para nuevos clientes en España y México, contratar en starlink.com mediante el enlace de referido es la opción más rentable y sencilla: protege el crédito posterior en factura (45 € en España o MX$ 700 como referencia publicada en noviembre en México; confirma el importe mostrado en tu pantalla de pedido antes de pagar), habilita el alquiler a 0 € en España y mantiene devolución y suscripción bajo el mismo soporte durante 30 días.",
+        "Para nuevos clientes en España y México, contratar en starlink.com mediante el enlace de referido es la opción más rentable y sencilla: protege el crédito posterior en factura (45 € en España o MX$ 700 como referencia en México; confirma el importe mostrado en tu pantalla de pedido antes de pagar), habilita el alquiler a 0 € en España y mantiene devolución y suscripción bajo el mismo soporte durante 30 días.",
         "Acudir a El Corte Inglés, MediaMarkt, PcComponentes, Liverpool o Mercado Libre solo merece la pena cuando necesitas entrega física inmediata o quieres usar financiación o saldo de esa tienda, comprando en canal autorizado y asumiendo que pierdes el bono de referido."
       ],
-      "emphasis": "Pedir en starlink.com con enlace de referido une la devolución unificada de 30 días, el alquiler a 0 € en España y el crédito tras dos ciclos pagados (45 € en España; MX$ 700 de referencia en noviembre en México —confirma el importe mostrado en tu pantalla de pedido antes de pagar—); Amazon ES y Amazon MX no constan en la lista oficial."
+      "emphasis": "Pedir en starlink.com con enlace de referido une la devolución unificada de 30 días, el alquiler a 0 € en España y el crédito tras dos ciclos pagados (45 € en España; MX$ 700 de referencia en México —confirma el importe mostrado en tu pantalla de pedido antes de pagar—); Amazon ES y Amazon MX no constan en la lista oficial."
     },
     {
       "heading": "Preguntas frecuentes",
@@ -278,7 +278,7 @@
     ]
   },
   "cta": {
-    "text": "Revisa planes, alquiler o compra de hardware y el bono en factura tras dos ciclos pagados en starlink.com (45 € en España; en México MX$ 700 como referencia de noviembre —confirma el importe en tu pantalla de pedido antes de pagar—), manteniendo los 30 días de prueba.",
+    "text": "Revisa planes, alquiler o compra de hardware y el bono en factura tras dos ciclos pagados en starlink.com (45 € en España; en México MX$ 700 como referencia —confirma el importe en tu pantalla de pedido antes de pagar—), manteniendo los 30 días de prueba.",
     "label": "Comprobar mi dirección con 45 € (ES) o bono tras 2 ciclos",
     "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
     "sponsored": true

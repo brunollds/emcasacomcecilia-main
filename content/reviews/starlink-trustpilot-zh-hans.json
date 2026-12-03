@@ -27,7 +27,7 @@
   "metaDescription": "Starlink 在 Trustpilot 的 TrustScore 为 1.6，共 879 条评价，主页尚未认领。整理近期一星和五星评价的内容。",
   "publishedAt": "2026年11月20日",
   "publishedAtISO": "2026-11-20",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -189,7 +189,7 @@
         {
           "src": "/images/reviews/starlink/starlink-my-planos-100mbps-compra.webp",
           "alt": "马来西亚吉隆坡的 Starlink 方案页面：100 Mbps 每月 RM 135，Mini X 套件 RM 900（购买）",
-          "caption": "马来西亚吉隆坡，100 Mbps 方案：月费和购买 Mini X 套件的价格。Starlink 的选择器没有中文界面，这里以马来西亚为例，说明值得保存的页面。2026年11月23日查询。",
+          "caption": "马来西亚吉隆坡，100 Mbps 方案：月费和购买 Mini X 套件的价格。Starlink 的选择器没有中文界面，这里以马来西亚为例，说明值得保存的页面。",
           "objectFit": "square",
           "aspectRatio": 0.9898
         },
@@ -228,7 +228,7 @@
       "paragraphs": [
         "订阅之前，请先确认网站和条款。如何认出官方网站和冒用名称的主页，见[Starlink 可靠吗？](/zh-hans/reviews/starlink-trust-zh-hans)。",
         "打开订单不会让你承担任何义务：方案、价格、可用性和合同条件，要输入地址后才会显示。Starlink 的 30 天政策在订单上写明，若在期限内取消并将套件完好退还，可获退款；若是带合同的补贴套件，请确认 30 天后是否有费用。",
-        "[Starlink 推荐](/zh-hans/coupons/starlink)页面有链接和计划规则。推荐不是优惠券：奖励在订阅满两个月后以账单抵扣的形式到账，优先级、企业和商用方案不适用。"
+        "[Starlink 推荐](/zh-hans/coupons/starlink)页面有链接和计划规则。推荐不是优惠券：奖励在订阅付满两个完整计费周期后以账单抵扣的形式到账，优先级、企业和商用方案不适用。"
       ],
       "emphasis": "按表格里的数字，对地址上没有其他好网络选择的人来说，在 starlink.com 针对该地址确认方案、套件、税费和合同之后再订阅是合理的，因为 1.6 反映的多半是客服、账单和价格方面的抱怨，而不是信号质量。",
       "links": [
@@ -242,7 +242,7 @@
     {
       "heading": "常见问题",
       "bullets": [
-        "Starlink 有折扣码吗？没有。Starlink 没有优惠券：通过 Cecília 的推荐链接订阅，订阅满两个月后会以账单抵扣的形式获得奖励，推荐人也获得相同金额。金额取决于国家，例如马来西亚为 RM180。",
+        "Starlink 有折扣码吗？没有。Starlink 没有优惠券：通过 Cecília 的推荐链接订阅，订阅付满两个完整计费周期后会以账单抵扣的形式获得奖励，推荐人也获得相同金额。金额取决于国家，例如马来西亚为 RM180。",
         "Starlink 在 Trustpilot 的评分是多少？starlink.com 主页的 TrustScore 为 1.6，共 879 条评价，其中 71% 是一星。",
         "为什么分数这么低？这个主页未被认领，没有付费方案、没有评价邀请，公司也不回复，所以主要汇集了遇到问题的人。在我们阅读的最近 40 条一星评价中，客服、连接中断、涨价和账单是主要抱怨。",
         "我该看哪个 Starlink 主页？请找域名为 starlink.com 的主页。其他主页名称相近，但域名不同。",

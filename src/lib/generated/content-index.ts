@@ -290560,7 +290560,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Receba 200 reais de crédito na fatura na primeira assinatura elegível da Starlink no Brasil. Veja como usar nosso link e conferir o bônus no pedido.",
     "publishedAt": "19 de novembro de 2026",
     "publishedAtISO": "2026-11-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/starlink/starlink-indicacao-como-usar-hero-pt-v2.webp",
@@ -290571,7 +290571,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Novos clientes podem receber 200 reais de crédito na fatura no Brasil ou 45 € em Portugal. Abra nosso link de indicação antes de contratar, confirme o bônus no pedido e mantenha os dois primeiros ciclos completos em dia."
+          "Novos clientes podem receber 200 reais de crédito na fatura no Brasil ou 45 € em Portugal. Abra nosso link de indicação antes de contratar, confirme o bônus no pedido e mantenha os dois primeiros ciclos completos em dia, com a assinatura ativa."
         ],
         "links": [
           {
@@ -290584,18 +290584,18 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Por que vale pedir pelo link (e quanto os R$ 200 abatem de verdade)",
         "paragraphs": [
-          "Pelo nosso link, o preço do equipamento e da mensalidade é o mesmo do site oficial. No Brasil, os R$ 200 de crédito cobrem uma mensalidade do 100 Mbps a R$ 189. Em Portugal, os 45 € cobrem quase duas mensalidades do 100 Mbps a 24,50 €, o preço da oferta que consultamos em Lisboa.",
+          "Pelo nosso link, o preço do equipamento e da mensalidade é o mesmo do site oficial. Em Alto Paraíso de Goiás, os R$ 200 cobrem uma mensalidade de R$ 189 do plano de 100 Mbps e ainda sobram R$ 11 de crédito. Na Avenida Paulista, onde ela custa R$ 207,90, faltam R$ 7,90. Em Portugal, os 45 € equivalem a uma mensalidade do 100 Mbps (35 €) e mais 10 €.",
           "O crédito não baixa o preço do kit no dia: ele entra na fatura depois dos dois primeiros ciclos mensais. Os números abaixo vêm de endereços de referência. No seu endereço, preço, kit e contrato podem ser outros, e só o pedido mostra."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-br-planos-100mbps-alto-paraiso.webp",
           "alt": "Página de pedido da Starlink para Alto Paraíso de Goiás com a aba Residencial 100 Mbps: R$ 132,30 por mês e Mini X por R$ 299",
-          "caption": "Alto Paraíso de Goiás (GO): aba 100 Mbps do pedido, com a mensalidade e o Mini X do endereço.",
+          "caption": "Captura de uma promoção anterior, em Alto Paraíso de Goiás (GO): aba 100 Mbps do pedido, com o Mini X do endereço.",
           "objectFit": "square",
           "aspectRatio": 0.9653
         },
         "comparisonTable": {
-          "caption": "Consulta ao site oficial em 23 de novembro de 2026, sem completar a compra. O crédito não dá desconto na hora de pagar o kit: entra depois de dois ciclos mensais completos.",
+          "caption": "Endereços de referência, sem completar a compra. O crédito não dá desconto na hora de pagar o kit: entra depois de dois ciclos mensais completos.",
           "headers": [
             "Cenário lido em starlink.com",
             "Sem link de indicação",
@@ -290605,27 +290605,27 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "Brasil, Residencial 100 Mbps (Alto Paraíso de Goiás, GO)",
-              "Mini X a R$ 299 + R$ 132,30/mês",
+              "Mini X a R$ 299 + R$ 189/mês",
               "Mesmo pedido + R$ 200 de crédito após 2 ciclos pagos",
-              "Uma mensalidade e meia do plano promocional"
+              "Mais de uma mensalidade do plano de 100 Mbps"
             ],
             [
               "Brasil, Residencial Max, contrato de 12 meses (Alto Paraíso de Goiás, GO)",
-              "Kit de R$ 49 + 1ª mensalidade de R$ 174,30 (R$ 223,30)",
+              "Kit de R$ 49 + 1ª mensalidade de R$ 249 (R$ 298)",
               "Mesmo pedido + R$ 200 de crédito na fatura",
-              "Depois de dois meses, R$ 200 voltam como crédito na fatura; o pedido não muda"
+              "Depois de dois ciclos pagos, R$ 200 voltam como crédito na fatura; o pedido não muda"
             ],
             [
-              "Brasil, área em pré-venda (Av. Paulista, SP)",
-              "Depósito de R$ 275 + mensalidade cheia de R$ 189",
-              "Confira se o aviso de indicação aparece no pedido de pré-venda",
-              "R$ 200 passam de uma mensalidade cheia"
+              "Brasil, Residencial 100 Mbps (Av. Paulista, SP)",
+              "Mini X a R$ 299 + R$ 207,90/mês",
+              "Mesmo pedido + R$ 200 de crédito após 2 ciclos pagos",
+              "Quase uma mensalidade do plano de 100 Mbps"
             ],
             [
               "Portugal, Residencial 100 Mbps (Lisboa)",
-              "Aluguer de 0 € + 24,50 €/mês (envio de 20 € hoje)",
+              "Aluguer de 0 € + 35 €/mês (envio de 20 € hoje)",
               "Mesmo pedido + 45 € de crédito após 2 ciclos pagos",
-              "Quase 2 mensalidades do plano 100 Mbps"
+              "Uma mensalidade do 100 Mbps e mais 10 €"
             ]
           ]
         },
@@ -290640,8 +290640,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "R$ 299, sem contrato de 12 meses"
                 },
                 {
-                  "label": "Mensalidade promocional (30% de desconto)",
-                  "value": "R$ 132,30/mês"
+                  "label": "Mensalidade do 100 Mbps",
+                  "value": "R$ 189/mês"
                 },
                 {
                   "label": "Crédito pelo link após 2 ciclos pagos",
@@ -290650,7 +290650,7 @@ const reviewsChunk2: unknown[] = [
                 }
               ],
               "totalLabel": "O que você paga no pedido",
-              "totalValue": "R$ 299; depois de dois meses, R$ 200 voltam como crédito na fatura",
+              "totalValue": "R$ 299; depois de dois ciclos pagos, R$ 200 voltam como crédito na fatura",
               "note": "Você paga o mesmo valor do site oficial e mantém 30 dias para devolver."
             },
             {
@@ -290661,8 +290661,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "R$ 49, contrato de 12 meses"
                 },
                 {
-                  "label": "1ª mensalidade promocional",
-                  "value": "R$ 174,30"
+                  "label": "1ª mensalidade",
+                  "value": "R$ 249"
                 },
                 {
                   "label": "Crédito pelo link após 2 ciclos pagos",
@@ -290671,7 +290671,7 @@ const reviewsChunk2: unknown[] = [
                 }
               ],
               "totalLabel": "O que você paga no pedido",
-              "totalValue": "R$ 49 + 1ª mensalidade de R$ 174,30; depois de dois meses, R$ 200 voltam como crédito na fatura",
+              "totalValue": "R$ 49 + 1ª mensalidade de R$ 249; depois de dois ciclos pagos, R$ 200 voltam como crédito na fatura",
               "note": "O Max exige 12 meses: a saída antecipada tem multa de até R$ 1.099."
             },
             {
@@ -290715,7 +290715,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-pedido-indicacao-aplicada.webp",
           "alt": "Tela do pedido no site oficial da Starlink com a indicação aplicada, os 30% de desconto e o total a pagar no dia",
-          "caption": "Pedido no site oficial com o link de indicação aplicado (endereço escondido).",
+          "caption": "Captura de uma promoção anterior: pedido no site oficial com o link de indicação aplicado (endereço escondido).",
           "objectFit": "contain"
         }
       },
@@ -290749,7 +290749,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Pedir pelo link compromete algo? O teste de 30 dias",
         "paragraphs": [
-          "Abrir o link não obriga a nada. Preço do plano, kit, disponibilidade (entrega ou pré-venda) e a existência de contrato de 12 meses só aparecem depois que você digita o endereço em starlink.com.",
+          "Abrir o link não obriga a nada. Preço do plano, kit, disponibilidade no seu endereço e a existência de contrato de 12 meses só aparecem depois que você digita o endereço em starlink.com.",
           "Depois do pagamento, a Starlink dá 30 dias para devolver, e nas telas do Max que consultamos isso vem escrito no bloco do equipamento. Se a antena não funcionar no seu telhado, cancele e devolva o kit dentro do prazo, conforme os termos da página. No Max com kit de R$ 49, confira a multa por saída antecipada depois desses 30 dias.",
           "É por isso que o link vem antes do teste: a indicação só conta no pedido original. Quem testa sem ele paga o mesmo no primeiro dia e perde os R$ 200 se decidir ficar com a antena."
         ],
@@ -290796,16 +290796,16 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "E a oferta da Black Friday?",
+        "heading": "Promoções e o crédito da indicação",
         "paragraphs": [
-          "Na tela do Residencial Max que consultamos, a indicação apareceu junto dos 30% na mensalidade. Veja a [conta da Black Friday Starlink](/reviews/black-friday-starlink) e consulte a oferta do seu endereço.",
-          "Em Portugal, o pedido com a nossa indicação também trazia os 30% de desconto nos planos de serviço, com prazo para o registo. No Residencial 100 Mbps, o kit saía com custo inicial de 0 €, em aluguel: quem cancela devolve o equipamento.",
-          "Na tela do 100 Mbps em Alto Paraíso de Goiás, o resumo do pedido mostrou R$ 189 menos o ajuste de 30%, o Mini X de R$ 499 com R$ 200 de desconto (R$ 299 no total) e nenhuma linha de contrato de 12 meses no equipamento. No Max, o kit saiu a R$ 49 com contrato de 12 meses. Se a fidelidade é o seu receio, leia o [guia de fidelidade e cancelamento da Starlink](/reviews/starlink-fidelidade-como-cancelar) e o [vale a pena da Starlink](/reviews/starlink-vale-a-pena). A promoção de 30% vai até 30 de novembro nos endereços elegíveis."
+          "Em campanhas para novos clientes, alguns endereços têm desconto nas primeiras mensalidades. Veja o [guia da oferta atual](/reviews/black-friday-starlink) para saber o que vale no seu endereço.",
+          "O crédito da indicação e o desconto são coisas separadas. A indicação entra na fatura depois de dois ciclos pagos; o desconto aparece no pedido. Confira os dois antes de pagar.",
+          "Se a fidelidade é o seu receio, leia o [guia de fidelidade e cancelamento da Starlink](/reviews/starlink-fidelidade-como-cancelar) e o [vale a pena da Starlink](/reviews/starlink-vale-a-pena)."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-br-resumo-max-fidelidade.webp",
           "alt": "Resumo do pedido do Residencial Max no site da Starlink: R$ 249 menos R$ 74,70, Mini X de R$ 99 menos R$ 50 e a pergunta sobre o prazo de 12 meses",
-          "caption": "Resumo do pedido do Max em Alto Paraíso de Goiás (GO), com o kit de R$ 49 e a regra do prazo de 12 meses.",
+          "caption": "Captura de uma promoção anterior: resumo do pedido do Max em Alto Paraíso de Goiás (GO), com o kit de R$ 49 e a regra do prazo de 12 meses.",
           "objectFit": "portrait",
           "aspectRatio": 0.4953
         }
@@ -290820,14 +290820,14 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "A Starlink tem cupom de desconto? Não. A Starlink não tem cupom: pelo link de indicação da Cecília, quem assina recebe R$ 200 no Brasil (45 € em Portugal) depois de dois meses de assinatura, como crédito na fatura, e quem indicou recebe o mesmo valor.",
+          "A Starlink tem cupom de desconto? Não. A Starlink não tem cupom: pelo link de indicação da Cecília, quem assina recebe R$ 200 no Brasil (45 € em Portugal) como crédito na fatura, depois de dois ciclos mensais pagos, e quem indicou recebe o mesmo valor.",
           "Como funciona a indicação da Starlink? Faça o pedido em starlink.com pelo link. Confira a indicação aplicada, ative o kit e mantenha o serviço elegível em dia por dois ciclos mensais completos.",
           "Quanto vale a indicação da Starlink? Na tela brasileira com a nossa indicação, apareceu R$ 200 para quem assina. Confira o valor no seu pedido.",
           "Quando cai a recompensa da Starlink? A central de ajuda informa que a emissão pode começar a partir de 60 dias da ativação, se a indicação cumprir as condições do programa.",
           "A indicação vale no Mercado Livre? O programa exige a compra diretamente em starlink.com pelo link.",
           "Já fui cliente, posso usar o link? A recompensa é para quem assina a Starlink pela primeira vez.",
           "O link de indicação funciona fora do Brasil? Funciona. Pela central de ajuda da Starlink, a indicação vale na maioria dos países onde ela vende, e o valor depende do país em que a pessoa se cadastra. Nos Estados Unidos, o pedido com o nosso link mostrou US$ 100 para quem assina.",
-          "O link vale em Portugal, Angola e Moçambique? Em Portugal, sim: o pedido com o nosso link mostrou 45 € para quem assina, em dinheiro ou como crédito de serviço, junto dos 30% de desconto nos planos. Em Moçambique, a Starlink vende em starlink.com, e o valor aparece no pedido antes de pagar. Em Angola, a Starlink ainda não vende o serviço.",
+          "O link vale em Portugal, Angola e Moçambique? Em Portugal, sim: o pedido com o nosso link mostrou 45 € para quem assina, em dinheiro ou como crédito de serviço. Em Moçambique, a Starlink vende em starlink.com, e o valor aparece no pedido antes de pagar. Em Angola, a Starlink ainda não vende o serviço.",
           "Dá para incluir a indicação depois de pagar? Não. A Starlink exige que a indicação conste no pedido original, feito em starlink.com por um link de indicação, antes do pagamento."
         ]
       }
@@ -290892,11 +290892,11 @@ const reviewsChunk2: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "Veja como funcionam os planos residenciais, o kit, a fidelidade e a conta do primeiro ano na campanha da Starlink, além do crédito pelo link de indicação.",
+    "description": "Veja como funciona a oferta de fim de ano da Starlink, os planos residenciais, o kit, a fidelidade e a conta do primeiro ano, além do crédito pelo link de indicação.",
     "metaDescription": "Black Friday e Cyber Monday Starlink 2026: planos residenciais, kit, fidelidade e como somar o crédito na fatura pelo link oficial de indicação.",
     "publishedAt": "19 de novembro de 2026",
     "publishedAtISO": "2026-11-19",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/starlink/black-friday-starlink-hero-pt-v2.webp",
@@ -290908,8 +290908,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Na campanha da Black Friday até a Cyber Monday da [Starlink](/cupons/starlink), lida em 28/11, novos clientes de planos residenciais elegíveis no Brasil recebem 50% de desconto na mensalidade pelos primeiros seis meses (encerramento oficial em 1º de dezembro de 2026 às 08h00 UTC, ou 05h00 de Brasília; os banners anunciam 30 de novembro). Em Alto Paraíso de Goiás (GO), o Residencial Max saiu a R$ 124,50/mês com kit a R$ 49 e contrato de 12 meses, e o 100 Mbps a R$ 94,50/mês com Mini X a R$ 299.",
-          "Pelo nosso link de indicação, novos clientes elegíveis somam R$ 200 de crédito na fatura no Brasil (ou 45 € em Portugal, sempre condicionado ao valor exibido no pedido) depois de pagar dois ciclos mensais completos em dia, sem abater o kit na hora. Consulte seu CEP pelo link abaixo, confira o aviso verde antes de pagar e veja também nosso [teste em casa da Starlink Mini X](/reviews/starlink-mini-x-teste-em-casa-primeiras-impressoes)."
+          "A Black Friday da [Starlink](/cupons/starlink) acabou, mas há outra oferta: em áreas selecionadas, novos clientes pagam metade da mensalidade por seis meses se assinarem até as 4h59 de 27 de dezembro, no horário de Brasília. Pelo nosso link, você ainda pode receber R$ 200 de crédito (45 € em Portugal) depois de dois ciclos pagos."
         ],
         "links": [
           {
@@ -290922,8 +290921,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Os dois caminhos e a conta de 12 meses",
         "paragraphs": [
-          "Em 28/11, a tela de pedido no Brasil passou a exibir o cabeçalho literal “50% de desconto em planos Residenciais. Oferta disponível apenas da Black Friday até a Cyber Monday. Desconto disponível nos primeiros seis meses”. Em Alto Paraíso de Goiás (GO), o Residencial Max apareceu por R$ 124,50/mês nos primeiros seis meses (metade da base regional de R$ 249/mês), com kit a R$ 49, instalação profissional incluída e contrato obrigatório de 12 meses (multa de até R$ 1.099). Já o Residencial 100 Mbps saiu por R$ 94,50/mês nos seis primeiros meses (base de R$ 189/mês) com o Mini X comprado por R$ 299, sem cláusula de 12 meses no equipamento.",
-          "Como a recompensa da indicação só cai depois de dois ciclos mensais pagos e, no Max, o contrato dura 12 meses (6 meses com 50% + 6 meses na tarifa padrão), vale olhar as duas somas juntas: em Alto Paraíso (GO), kit e primeiro mês somam R$ 173,50 no Max, e kit mais os dois primeiros ciclos somam R$ 298,00 (antes de eventuais taxas) até a entrada dos R$ 200 de crédito; nos 12 meses completos, o Max fecha em R$ 2.290,00 sem indicação ou R$ 2.090,00 com o crédito de R$ 200, enquanto o 100 Mbps fecha em R$ 488,00 até o 2º ciclo e R$ 2.000,00 em 12 meses sem indicação (R$ 1.800,00 com os R$ 200)."
+          "Em Alto Paraíso de Goiás (GO), o Residencial Max sai a R$ 124,50 por mês nos primeiros seis meses e depois passa a R$ 249. O kit custa R$ 49, a instalação profissional vem incluída e o contrato é de 12 meses, com multa de até R$ 1.099. Já o Residencial 100 Mbps sai a R$ 94,50 por mês nos seis primeiros meses e depois passa a R$ 189, com o Mini X a R$ 299, sem cláusula de 12 meses no equipamento.",
+          "A recompensa da indicação só cai depois de dois ciclos pagos, então vale olhar as somas juntas. No Max, o kit e o primeiro mês somam R$ 173,50. O kit mais os dois primeiros ciclos somam R$ 298,00, antes de eventuais taxas e antes dos R$ 200 de crédito. No 100 Mbps, o mesmo conjunto soma R$ 488,00. No ano completo, o Max fecha em R$ 2.290,00 sem indicação, ou R$ 2.090,00 com o crédito. O 100 Mbps fecha em R$ 2.000,00, ou R$ 1.800,00 com o crédito."
         ],
         "comparisonTable": {
           "headers": [
@@ -291034,9 +291033,9 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Repare por que a conta de 12 meses muda a leitura: na entrada o Max pede menos caixa (R$ 49 hoje contra R$ 299 do 100 Mbps), mas a partir do sétimo mês volta à tarifa cheia e mantém fidelidade até fechar um ano. Se quiser ver o que veio na caixa do nosso próprio pedido do Max no Brasil, confira o [unboxing e teste real da Starlink Mini X com Mini Roteador](/reviews/starlink-mini-x-teste-em-casa-primeiras-impressoes)."
+          "Repare por que a conta de 12 meses muda a leitura. Na entrada, o Max pede menos caixa: R$ 49 hoje, contra R$ 299 do 100 Mbps. Mas a partir do sétimo mês ele volta à tarifa cheia e mantém a fidelidade até fechar um ano. Quer ver o que veio na caixa de um pedido real do Max? Confira o [unboxing e teste real da Starlink Mini X com Mini Roteador](/reviews/starlink-mini-x-teste-em-casa-primeiras-impressoes)."
         ],
-        "emphasis": "Nos valores lidos em Alto Paraíso (GO), kit mais os dois primeiros ciclos somam R$ 298,00 no Max e R$ 488,00 no 100 Mbps antes da entrada dos R$ 200 de crédito, e o primeiro ano inteiro fica em R$ 2.090,00 no Max (com contrato de 12 meses) ou R$ 1.800,00 no 100 Mbps já considerando a indicação.",
+        "emphasis": "Em Alto Paraíso (GO), kit e dois primeiros ciclos somam R$ 298,00 no Max e R$ 488,00 no 100 Mbps, antes da entrada dos R$ 200 de crédito. No primeiro ano inteiro, o total fica em R$ 2.090,00 no Max (com contrato de 12 meses) e R$ 1.800,00 no 100 Mbps, já considerando a indicação.",
         "links": [
           {
             "label": "Simular o preço e o bônus no meu CEP",
@@ -291048,13 +291047,13 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Como aparece no pedido",
         "paragraphs": [
-          "A captura abaixo, registrada no início da campanha quando o desconto regional ainda era de 30%, mostra onde aparece o aviso verde de indicação aplicada junto do desconto de serviço e do total do dia. Confirme sempre esse quadro no resumo do seu pedido.",
+          "A captura abaixo é de uma promoção anterior, com 30% de desconto. Ela mostra onde aparece o aviso verde de indicação aplicada, junto do desconto e do total do dia. Confirme sempre esse quadro no resumo do seu pedido.",
           "Abrir o link e digitar o endereço não gera cobrança nem pede cartão: você confere antes de pagar a mensalidade exata da sua cidade, a regra do kit e o valor da recompensa exibido."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-pedido-indicacao-aplicada.webp",
           "alt": "Tela do pedido no site oficial da Starlink com a indicação aplicada, os 30% de desconto e o total a pagar no dia",
-          "caption": "Pedido no site oficial com o link de indicação aplicado (endereço escondido).",
+          "caption": "Captura de uma promoção anterior: pedido com o link de indicação aplicado (endereço escondido).",
           "aspectRatio": 0.9901,
           "objectFit": "contain"
         }
@@ -291062,14 +291061,13 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "O preço muda com o endereço: Goiás, São Paulo e Portugal",
         "paragraphs": [
-          "A Starlink precifica por região, então nenhuma cotação vale como preço único do país. Em 28/11, a Avenida Paulista, 1578, em São Paulo (SP) — que na leitura anterior de 23/11 caía em pré-venda sem desconto, com depósito de R$ 275 no Standard 4 X — passou a mostrar os 50% pelos primeiros seis meses sobre outra base regional: Residencial Max por R$ 136,95/mês (base cheia de R$ 273,90/mês, kit a R$ 49 com contrato de 12 meses, somando R$ 322,90 até o 2º ciclo e R$ 2.514,10 em 12 meses sem indicação, ou R$ 2.314,10 com os R$ 200) e 100 Mbps por R$ 103,95/mês (base de R$ 207,90/mês e Mini X a R$ 299).",
-          "Já a imagem abaixo registra a tela anterior de Alto Paraíso de Goiás (GO) na semana anterior, quando o ajuste ainda era de 30% (R$ 132,30/mês), antes de cair para R$ 94,50/mês nos seis primeiros meses.",
-          "Em Portugal, a página inicial anunciava desconto residencial em áreas selecionadas no mesmo período, mas o país não aparece na lista nominal dos 12 mercados de 50% do artigo oficial da promoção (na consulta anterior de Lisboa, o 100 Mbps saía a 24,50 € com 30% sobre 35 €, kit alugado a 0 €, envio de 20 € e bônus de indicação de 45 €). Digite sempre a sua morada para ver a condição vigente."
+          "A Starlink precifica por região, então nenhuma cotação vale como preço único do país. Em Alto Paraíso, a oferta aparece no pedido. Na Avenida Paulista, 1578, em São Paulo (SP), não há desconto: o 100 Mbps sai a R$ 207,90 por mês, com o Mini X a R$ 299. O Max sai a R$ 273,90 por mês, com o kit a R$ 49 e contrato de 12 meses.",
+          "Em Lisboa também não há desconto, porque Portugal não está na lista da oferta. A mensalidade é de 35 € no 100 Mbps, 45 € no 200 Mbps e 65 € no Max. A indicação dá 45 € em Portugal, nas mesmas regras. Digite sempre o seu endereço para ver a condição vigente."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-br-planos-100mbps-alto-paraiso.webp",
           "alt": "Tela de pedido da Starlink em Alto Paraíso de Goiás com a aba Residencial 100 Mbps, a mensalidade com desconto e o Mini X",
-          "caption": "Tela de Alto Paraíso de Goiás na fase anterior de 30%, antes da redução para 50% nos seis primeiros meses.",
+          "caption": "Captura de uma promoção anterior, com 30% de desconto, em Alto Paraíso de Goiás.",
           "aspectRatio": 0.9653,
           "objectFit": "square"
         }
@@ -291077,13 +291075,13 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Contrato, multa e 30 dias para devolver",
         "paragraphs": [
-          "No Brasil, o Max com kit subsidiado a R$ 49 exige 12 meses de contrato e prevê multa rescisória proporcional de até R$ 1.099 por saída antecipada. Na aba do 100 Mbps com Mini X comprado a R$ 299, a exigência não aparecia junto ao equipamento (embora a FAQ lateral mantivesse o texto geral de 12 meses). Leia sempre o bloco Equipamento do seu pedido.",
+          "No Brasil, o Max com kit a R$ 49 exige 12 meses de contrato e prevê multa rescisória proporcional de até R$ 1.099 se você sair antes. No 100 Mbps com o Mini X a R$ 299, essa exigência não aparece junto ao equipamento. A FAQ lateral, porém, mantém o texto geral de 12 meses. Leia sempre o bloco Equipamento do seu pedido.",
           "Em qualquer plano, cancelar o serviço e devolver o kit sem danos em até 30 dias da data de pagamento garante reembolso integral do equipamento e do primeiro mês. Veja todos os detalhes no [guia de fidelidade e cancelamento](/reviews/starlink-fidelidade-como-cancelar)."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-br-resumo-max-fidelidade.webp",
           "alt": "Resumo do pedido do Residencial Max na Starlink com o Mini X de R$ 99 menos R$ 50, o total de R$ 49 e a pergunta sobre o prazo de 12 meses",
-          "caption": "Resumo do pedido do Max: Mini X de R$ 99 menos R$ 50, total de R$ 49 e a regra do prazo de 12 meses.",
+          "caption": "Captura de uma promoção anterior, do resumo do Max: Mini X de R$ 99 menos R$ 50, total de R$ 49 e a regra do prazo de 12 meses.",
           "aspectRatio": 0.4953,
           "objectFit": "portrait"
         },
@@ -291098,7 +291096,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "E depois dos 6 meses promocionais?",
         "paragraphs": [
-          "Pelo regulamento oficial da campanha (artigo de suporte da Starlink), os 50% na mensalidade duram os primeiros seis meses para novos clientes que assinarem até 01/12 às 08h00 UTC (05h00 de Brasília). A partir do sétimo mês, a cobrança passa para o preço padrão da sua região — que também não tem prazo congelado e pode mudar com aviso de 30 dias. Além disso, trocar para plano não residencial, pausar ou cancelar faz perder o preço promocional.",
+          "Pelo regulamento da oferta de fim de ano, quem assina até 26 de dezembro, às 23h59 do horário do Pacífico (4h59 do dia 27 em Brasília), ganha os 50% nas seis primeiras mensalidades. Quem compra o kit em revendedor autorizado também entra, se ativar no prazo. A partir do sétimo mês, a cobrança passa para o preço padrão da sua região. Esse preço também pode mudar, com aviso de 30 dias. Trocar para plano não residencial, pausar ou cancelar faz perder o preço promocional.",
           "Antes de concluir o pagamento, salve um print do resumo do pedido mostrando a mensalidade promocional dos seis meses, a linha do kit e o aviso verde da indicação para conferir nas primeiras faturas."
         ]
       },
@@ -291127,7 +291125,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Como usar o link",
         "paragraphs": [
-          "Abrir o link não compromete nada nem pede cartão: preço do kit, disponibilidade, desconto na mensalidade e fidelidade aparecem na hora depois que você digita o endereço. Informe o CEP em que vai instalar a antena, escolha o plano, confirme o aviso verde de indicação aplicada e salve a tela antes de pagar.",
+          "Abrir o link não cobra nada e não pede cartão. Depois que você digita o endereço, aparecem o preço do kit, a disponibilidade, o desconto na mensalidade e a fidelidade. Informe o CEP em que vai instalar a antena, escolha o plano, confirme o aviso verde de indicação aplicada e salve a tela antes de pagar.",
           "Na página da [indicação Starlink](/cupons/starlink) estão o link e as regras do programa."
         ],
         "links": [
@@ -291142,12 +291140,12 @@ const reviewsChunk2: unknown[] = [
         "heading": "Perguntas frequentes",
         "bullets": [
           "A Starlink tem cupom de desconto? Não. A Starlink não usa código digitável: abrindo o pedido pelo link de indicação da Cecília, novos clientes elegíveis recebem crédito na fatura (R$ 200 no Brasil ou 45 € em Portugal, condicionado ao valor exibido no pedido aberto pelo link antes de pagar) após dois ciclos mensais pagos, e quem indicou recebe o mesmo valor.",
-          "Qual é a oferta da Black Friday até a Cyber Monday na Starlink? Para novos clientes residenciais em mercados e endereços elegíveis, o regulamento oficial concede 50% de desconto na mensalidade pelos primeiros seis meses. Nos exemplos que lemos no Brasil, o Max manteve kit a R$ 49 com contrato de 12 meses e o 100 Mbps trouxe Mini X a R$ 299.",
-          "A indicação soma com os 50% da campanha? São mecanismos separados: o desconto reduz as seis primeiras mensalidades elegíveis, enquanto a recompensa de indicação entra após dois ciclos mensais completos pagos. Como as simulações recentes de preço foram feitas sem abrir o link de indicação, confirme na tela do seu pedido aberto pelo link se o desconto e o aviso verde da recompensa aparecem antes de pagar.",
-          "Quanto desembolso antes de cair o crédito da indicação? Depende da cidade e do plano. No exemplo lido em Alto Paraíso de Goiás, kit mais os dois primeiros ciclos somaram R$ 298,00 no Max e R$ 488,00 no 100 Mbps (antes de eventuais taxas), e no primeiro ano completo com seis meses cheios o total ficou em R$ 2.090,00 no Max e R$ 1.800,00 no 100 Mbps já descontando os R$ 200.",
+          "Qual é a oferta atual da Starlink? A Black Friday e a Cyber Monday acabaram. Agora a Starlink tem uma oferta de fim de ano: em áreas selecionadas, novos clientes residenciais pagam 50% da mensalidade nos seis primeiros meses. Em Alto Paraíso de Goiás, o Max sai a R$ 124,50, com kit a R$ 49 e contrato de 12 meses, e o 100 Mbps a R$ 94,50, com Mini X a R$ 299.",
+          "A indicação soma com a oferta? São mecanismos separados: o desconto reduz as seis primeiras mensalidades elegíveis, e a recompensa da indicação entra após dois ciclos mensais completos pagos. Confirme na tela do seu pedido, aberto pelo link, se o desconto e o aviso verde da recompensa aparecem antes de pagar.",
+          "Quanto desembolso antes de cair o crédito da indicação? Depende da cidade e do plano. No exemplo de Alto Paraíso de Goiás, kit mais os dois primeiros ciclos somam R$ 298,00 no Max e R$ 488,00 no 100 Mbps, antes de eventuais taxas. No primeiro ano completo, o total fica em R$ 2.090,00 no Max e R$ 1.800,00 no 100 Mbps, já descontados os R$ 200.",
           "O plano de 100 Mbps tem fidelidade? No resumo do pedido consultado com o Mini X a R$ 299, não havia cláusula de 12 meses no equipamento, ao contrário do Max com kit a R$ 49, que exige 12 meses e prevê multa de até R$ 1.099.",
           "Posso testar a Starlink antes de decidir ficar? Sim. Cancelar o serviço e devolver o kit sem danos dentro dos 30 dias iniciais dá reembolso integral do equipamento e da primeira mensalidade.",
-          "Até quando vai a promoção e até quando vale o link? A promoção de 50% por seis meses vale apenas durante a janela da Black Friday até a Cyber Monday nos países participantes (no Japão e na Coreia há oferta própria de 50% em plano e kit), enquanto o crédito pelo nosso link continua ativo enquanto existir o programa oficial de indicação da Starlink."
+          "Até quando vai a oferta e até quando vale o link? A oferta de 50% vale até o fim do prazo do regulamento, que está no começo deste guia. O crédito pelo nosso link continua enquanto existir o programa oficial de indicação da Starlink."
         ]
       }
     ],
@@ -291215,7 +291213,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink vale a pena mesmo com fibra na rua? Veja os custos do kit e dos planos e o que descobrimos ao contratar como internet de backup.",
     "publishedAt": "19 de novembro de 2026",
     "publishedAtISO": "2026-11-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/starlink/starlink-vale-a-pena-hero-pt-v2.webp",
@@ -291240,7 +291238,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto custa em 12 meses e no mês",
         "paragraphs": [
-          "Em 23 de novembro de 2026, consultamos dois endereços públicos do Brasil em starlink.com/br e vimos três cenários bem diferentes. Em Alto Paraíso de Goiás, os planos tinham 30% de desconto na mensalidade e o pedido seguia normalmente. Na Avenida Paulista, a região estava em pré-venda: sem o desconto de 30% e sem kit subsidiado."
+          "Consultamos dois endereços públicos do Brasil em starlink.com/br: Alto Paraíso de Goiás e a Avenida Paulista, em São Paulo. Os valores abaixo são a mensalidade sem promoção. Em campanhas para novos clientes, alguns endereços têm desconto nas primeiras mensalidades; veja o [guia da oferta atual](/reviews/black-friday-starlink)."
         ],
         "comparisonTable": {
           "headers": [
@@ -291253,27 +291251,27 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "Alto Paraíso de Goiás, Residencial 100 Mbps",
-              "R$ 132,30 (base R$ 189)",
+              "R$ 189 por mês",
               "Mini X R$ 299",
               "Sem cláusula de 12 meses na tela",
-              "R$ 1.886,60 (se a oferta for mantida)"
+              "R$ 2.567,00"
             ],
             [
               "Alto Paraíso de Goiás, Residencial Max",
-              "R$ 174,30 (base R$ 249)",
+              "R$ 249 por mês",
               "Mini X R$ 49",
               "12 meses (multa até R$ 1.099)",
-              "R$ 2.140,60"
+              "R$ 3.037,00"
             ],
             [
-              "Av. Paulista, São Paulo, pré-venda (100 Mbps ou Max)",
-              "R$ 189 ou R$ 249 (valor cheio)",
-              "Standard 4 X R$ 2.400 (depósito de R$ 275 hoje)",
-              "Sem cláusula de 12 meses na tela",
-              "R$ 4.668 a R$ 5.388"
+              "Av. Paulista, São Paulo, 100 Mbps e Max",
+              "R$ 207,90 (100 Mbps) ou R$ 273,90 (Max)",
+              "Mini X R$ 299 (100 Mbps) ou R$ 49 (Max)",
+              "12 meses no Max",
+              "R$ 2.793,80 (100 Mbps) ou R$ 3.335,80 (Max)"
             ]
           ],
-          "caption": "Soma do kit com 12 mensalidades nos valores exibidos na tela oficial. O 100 Mbps não informava por quanto tempo o desconto vale, e os totais não descontam a recompensa de indicação."
+          "caption": "Soma do kit com 12 mensalidades sem promoção, nos valores exibidos na tela oficial. Os totais não descontam a recompensa de indicação."
         },
         "simulator": {
           "title": "Simulador: o que cada cenário pede",
@@ -291287,17 +291285,17 @@ const reviewsChunk2: unknown[] = [
                   "highlight": true
                 },
                 {
-                  "label": "Mensalidade com 30% de desconto",
-                  "value": "R$ 132,30"
+                  "label": "Mensalidade",
+                  "value": "R$ 189"
                 },
                 {
-                  "label": "Mensalidade cheia (referência)",
-                  "value": "R$ 189"
+                  "label": "Total de 12 mensalidades",
+                  "value": "R$ 2.268"
                 }
               ],
-              "totalLabel": "Kit + 12 mensalidades com a oferta",
-              "totalValue": "R$ 1.886,60",
-              "note": "Se o desconto não durar 12 meses, refaça a conta com o valor cheio do seu pedido. Há 30 dias para devolver."
+              "totalLabel": "Kit + 12 mensalidades",
+              "totalValue": "R$ 2.567,00",
+              "note": "Confira a mensalidade do seu endereço antes de pagar. Há 30 dias para devolver."
             },
             {
               "label": "Max em Alto Paraíso (contrato de 12 meses)",
@@ -291307,8 +291305,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "R$ 49, contrato de 12 meses"
                 },
                 {
-                  "label": "Mensalidade com 30% de desconto",
-                  "value": "R$ 174,30"
+                  "label": "Mensalidade",
+                  "value": "R$ 249"
                 },
                 {
                   "label": "Multa de saída antecipada",
@@ -291316,40 +291314,41 @@ const reviewsChunk2: unknown[] = [
                   "highlight": true
                 }
               ],
-              "totalLabel": "Kit + 12 mensalidades com a oferta",
-              "totalValue": "R$ 2.140,60",
+              "totalLabel": "Kit + 12 mensalidades",
+              "totalValue": "R$ 3.037,00",
               "note": "Sair antes dos 12 meses, depois da janela de 30 dias, pode custar a multa."
             },
             {
-              "label": "Pré-venda na Av. Paulista",
+              "label": "Max em São Paulo (contrato de 12 meses)",
               "lines": [
                 {
-                  "label": "Kit Standard 4 X",
-                  "value": "R$ 2.400 (depósito de R$ 275 hoje)"
+                  "label": "Kit Mini X no pedido",
+                  "value": "R$ 49, contrato de 12 meses",
+                  "highlight": true
                 },
                 {
-                  "label": "Mensalidade cheia, 100 Mbps",
-                  "value": "R$ 189"
+                  "label": "Mensalidade",
+                  "value": "R$ 273,90"
                 },
                 {
-                  "label": "Mensalidade cheia, Max",
-                  "value": "R$ 249"
+                  "label": "Total de 12 mensalidades",
+                  "value": "R$ 3.286,80"
                 }
               ],
-              "totalLabel": "Kit + 12 mensalidades, de",
-              "totalValue": "R$ 4.668 a R$ 5.388",
-              "note": "Sem cláusula de 12 meses na tela de 12 meses; a devolução em 30 dias segue valendo."
+              "totalLabel": "Kit + 12 mensalidades",
+              "totalValue": "R$ 3.335,80",
+              "note": "Confira a multa de saída no pedido antes de pagar. Há 30 dias para devolver."
             }
           ]
         },
         "postParagraphs": [
           "No Residencial 100 Mbps consultado em Alto Paraíso, o Mini X custava R$ 299. A seção de perguntas do checkout exibia um aviso genérico de 12 meses, mas a cláusula não aparecia junto ao equipamento nem no resumo desse plano. Já no Max a R$ 49, a tela diz “Contrato de 12 meses obrigatório”.",
-          "Quando for calcular o custo no seu endereço, faça a conta primeiro sem a recompensa. Pelo nosso link de indicação, a Starlink dá R$ 200 no Brasil (45 € em Portugal) depois de dois meses de assinatura, como crédito na fatura. Veja a [indicação Starlink](/cupons/starlink)."
+          "Quando for calcular o custo no seu endereço, faça a conta primeiro sem a recompensa. Pelo nosso link de indicação, a Starlink dá R$ 200 no Brasil (45 € em Portugal) como crédito na fatura, depois de dois ciclos mensais pagos. Veja a [indicação Starlink](/cupons/starlink)."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-br-planos-100mbps-alto-paraiso.webp",
           "alt": "Tela oficial da Starlink mostrando o plano Residencial 100 Mbps por R$ 132,30 ao mês e o Mini X por R$ 299",
-          "caption": "Plano Residencial 100 Mbps com Mini X, na consulta em Alto Paraíso de Goiás.",
+          "caption": "Captura de uma promoção anterior: Residencial 100 Mbps com Mini X em Alto Paraíso de Goiás.",
           "objectFit": "square",
           "aspectRatio": 0.9653
         }
@@ -291423,8 +291422,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Contrato e saída",
         "paragraphs": [
-          "Os dois pacotes que consultamos em Alto Paraíso de Goiás não funcionam do mesmo jeito. O Max com kit a R$ 49 tem contrato de 12 meses, com multa de rescisão antecipada de até R$ 1.099. O Residencial 100 Mbps com Mini X a R$ 299 não mostrou fidelidade de 12 meses, e a pré-venda da Av. Paulista também não. Todos têm 30 dias para devolver.",
-          "Abrir o pedido não compromete nada: preço, desconto e disponibilidade só aparecem depois que você digita o endereço em starlink.com. A indicação só conta no pedido feito por um link de indicação, antes de pagar, em starlink.com, e não vale em marketplace. O [guia de fidelidade e cancelamento](/reviews/starlink-fidelidade-como-cancelar) explica as condições de devolução."
+          "Os dois pacotes que consultamos em Alto Paraíso de Goiás não funcionam do mesmo jeito. O Max com kit a R$ 49 tem contrato de 12 meses, com multa de rescisão antecipada de até R$ 1.099. O Residencial 100 Mbps com Mini X a R$ 299 não mostrou fidelidade de 12 meses. No Max da Avenida Paulista, o kit de R$ 49 também vem com 12 meses. Todos têm 30 dias para devolver.",
+          "Abrir o pedido não compromete nada: preço e disponibilidade só aparecem depois que você digita o endereço em starlink.com. A indicação só conta no pedido feito por um link de indicação, antes de pagar, em starlink.com, e não vale em marketplace. O [guia de fidelidade e cancelamento](/reviews/starlink-fidelidade-como-cancelar) explica as condições de devolução."
         ],
         "links": [
           {
@@ -291437,19 +291436,19 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Limitações práticas, contrato e atendimento",
         "paragraphs": [
-          "O custo de saída em planos subsidiados e a falta de preço fixo permanente são as principais limitações contratuais da Starlink depois dos 30 dias de teste. Quando o endereço exige fidelidade, como no Residencial Max com kit subsidiado em Alto Paraíso, o contrato de 12 meses prevê multa de rescisão antecipada até o teto exibido no resumo da oferta. Além disso, os preços promocionais não têm trava permanente nem garantia de preço fixo; por isso, salve um print do resumo do pedido antes de pagar para conferir cada fatura.",
+          "O custo de saída em planos subsidiados e a falta de preço fixo permanente são as principais limitações contratuais da Starlink depois dos 30 dias de teste. Quando o endereço exige fidelidade, como no Residencial Max com kit subsidiado em Alto Paraíso, o contrato de 12 meses prevê multa de rescisão antecipada até o teto exibido no resumo da oferta. Além disso, a mensalidade do seu endereço pode mudar com o tempo; por isso, salve um print do resumo do pedido antes de pagar para conferir cada fatura.",
           "No atendimento e no uso diário, também há restrições práticas importantes. O suporte para contestar cobranças, pedir reembolso ou abrir a devolução do kit funciona pela conta no site ou no aplicativo da Starlink, então guarde o número do pedido e do chamado. No sinal, a antena exige visão livre do céu e sofre interrupções se galhos ou telhados entrarem no campo de visão, perde desempenho temporariamente em chuvas muito fortes ou tempestades e depende de energia elétrica para antena e roteador funcionarem. Veja também nossa análise da [reputação da Starlink no Reclame Aqui](/reviews/starlink-reclame-aqui-nota-reputacao)."
         ]
       },
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "A Starlink tem cupom de desconto? Não. A Starlink não tem cupom: pelo link de indicação da Cecília, quem assina recebe R$ 200 no Brasil (45 € em Portugal) depois de dois meses de assinatura, como crédito na fatura, e quem indicou recebe o mesmo valor.",
+          "A Starlink tem cupom de desconto? Não. A Starlink não tem cupom: pelo link de indicação da Cecília, quem assina recebe R$ 200 no Brasil (45 € em Portugal) como crédito na fatura, depois de dois ciclos mensais pagos, e quem indicou recebe o mesmo valor.",
           "Starlink vale a pena na cidade? Vale, sim, onde a fibra local cai com frequência ou entrega muito abaixo do combinado, desde que haja céu aberto (foi o nosso caso); já se a sua fibra é barata e estável, ela tende a vencer no bolso.",
           "Starlink é melhor que fibra? Em velocidade máxima e latência, uma fibra saudável costuma levar vantagem. Em continuidade contra quedas locais e cabos rompidos na rua, a Starlink ajuda por ser uma rota independente do provedor local.",
           "Starlink é boa para jogos? Teste a latência e as interrupções no seu endereço. A faixa típica que a Starlink publica é uma referência geral.",
           "A Starlink é ilimitada? A Starlink anuncia dados ilimitados nos planos residenciais. Confira os limites de velocidade do plano que aparece no pedido.",
-          "Quanto custa a Starlink por mês? Na consulta em Alto Paraíso de Goiás, o Residencial 100 Mbps saía por R$ 132,30 e o Max por R$ 174,30, com desconto regional de 30%. Na pré-venda da Av. Paulista, os valores cheios eram R$ 189 e R$ 249. O preço muda conforme o endereço.",
+          "Quanto custa a Starlink por mês? Em Alto Paraíso de Goiás, o Residencial 100 Mbps sai por R$ 189 e o Max por R$ 249, sem promoção. Na Avenida Paulista, em São Paulo, o 100 Mbps custa R$ 207,90 e o Max R$ 273,90. O preço muda conforme o endereço.",
           "Dá para usar a Starlink como backup da fibra? Sim. Com um roteador Dual-WAN com failover, a Starlink assume quando a fibra cai; sem ele, dá para trocar de rede manualmente. Confira no suporte da Starlink o que o seu modelo exige para o modo bypass."
         ]
       }
@@ -291519,7 +291518,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "A Starlink tem fidelidade? Compare os termos do Max com kit subsidiado e do 100 Mbps nos pedidos consultados. Veja como cancelar e devolver.",
     "publishedAt": "19 de novembro de 2026",
     "publishedAtISO": "2026-11-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/starlink/starlink-fidelidade-como-cancelar-hero-pt-v2.webp",
@@ -291530,7 +291529,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "O plano e o kit do seu pedido determinam a fidelidade. Na oferta que consultamos em Alto Paraíso, o Max com kit subsidiado exigia 12 meses e previa multa de até 1.099 reais. Na tela do 100 Mbps com kit comprado, a cláusula não apareceu.",
+          "O plano e o kit do seu pedido definem a fidelidade. Em Alto Paraíso de Goiás, o Max com kit de R$ 49 exige 12 meses e prevê multa de até R$ 1.099. No 100 Mbps, com kit de R$ 299, essa cláusula não aparece.",
           "Novos clientes podem receber 200 reais de crédito na fatura no Brasil ou 45 € em Portugal. Abra nosso link de indicação antes de contratar, confirme o bônus no pedido e mantenha os dois primeiros ciclos completos em dia."
         ],
         "links": [
@@ -291544,28 +291543,28 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Brasil: o que os pedidos de 100 Mbps e Max mostram",
         "paragraphs": [
-          "Não existe uma regra única da Starlink: o contrato vem junto com o kit que o seu pedido escolhe. Na consulta de 23 de novembro de 2026 para Alto Paraíso de Goiás, o Residencial 100 Mbps saía a R$ 132,30 por mês (R$ 189 menos 30% de ajuste promocional, válido até o fim de novembro) e o equipamento era o Mini X a R$ 299 (R$ 499 menos R$ 200 de desconto no preço). É um kit comprado, não um kit subsidiado em troca de contrato.",
+          "Não existe uma regra única da Starlink: o contrato vem junto com o kit que o seu pedido escolhe. Em Alto Paraíso de Goiás, o Residencial 100 Mbps custa R$ 189 por mês sem promoção, com o Mini X a R$ 299. Esse kit é comprado, sem cláusula de 12 meses.",
           "Nem o bloco Equipamento nem o Resumo do pedido do 100 Mbps trazem a frase de contrato de 12 meses. Há uma pegadinha de leitura: a pergunta frequente \"Prazo de 12 meses\", na coluna ao lado, é genérica e continua aparecendo quando você troca da aba Max para a de 100 Mbps. O que vale é o bloco Equipamento e o resumo do seu pedido, e é neles que você procura a cláusula antes de pagar.",
-          "Na Avenida Paulista, em São Paulo, a mesma consulta caiu em pré-venda: o pedido pede só o depósito de reserva de R$ 275, abatido do kit Standard 4 X de R$ 2.400, e a mensalidade futura é a cheia (R$ 189 no 100 Mbps, R$ 249 no Max), sem os 30%. A tela não mostrou contrato de 12 meses nem multa. A situação muda de endereço para endereço, então só o pedido do seu CEP diz o que vale."
+          "Na Avenida Paulista, em São Paulo, o Residencial 100 Mbps custa R$ 207,90 por mês, com o Mini X a R$ 299 e sem prazo de 12 meses no equipamento. No Residencial Max, o mesmo endereço pede 12 meses para o Mini X a R$ 49. A situação muda de endereço para endereço, então só o pedido do seu CEP diz o que vale."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-br-planos-100mbps-alto-paraiso.webp",
           "alt": "Tela de pedido da Starlink em Alto Paraíso de Goiás, aba Residencial 100 Mbps, com R$ 132,30 por mês e o Mini X a R$ 299",
-          "caption": "Alto Paraíso de Goiás, aba Residencial 100 Mbps: R$ 132,30 por mês e Mini X a R$ 299, sem a frase de 12 meses no equipamento.",
+          "caption": "Print de uma promoção anterior, em Alto Paraíso de Goiás, aba Residencial 100 Mbps: Mini X a R$ 299, sem a frase de 12 meses no equipamento.",
           "objectFit": "square",
           "aspectRatio": 0.9653
         }
       },
       {
-        "heading": "Brasil: o Max a 49 reais prende 12 meses",
+        "heading": "Brasil: quando o Max exige 12 meses de contrato",
         "paragraphs": [
-          "No Residencial Max, o pedido do mesmo endereço mostrou R$ 174,30 por mês (R$ 249 menos R$ 74,70), o Mini X a R$ 49 (R$ 99 menos R$ 50 de desconto no equipamento) e a instalação profissional incluída. É aqui, no bloco Equipamento, que aparece a frase \"Contrato de 12 meses obrigatório. 30 dias para devolver.\"",
+          "No Residencial Max, a mensalidade em Alto Paraíso é de R$ 249 sem promoção, com o Mini X a R$ 49 e a instalação profissional incluída. É aqui, no bloco Equipamento, que aparece a frase \"Contrato de 12 meses obrigatório. 30 dias para devolver.\"",
           "O resumo do pedido repete a regra na pergunta frequente: prazo de 12 meses obrigatório e taxa de rescisão antecipada de até R$ 1.099. Pense nisso como o preço do subsídio: você paga pouco hoje e se compromete a ficar um ano. Se for se mudar ou trocar de provedor antes disso, o kit barato pode sair caro."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-br-resumo-max-fidelidade.webp",
           "alt": "Resumo do pedido do Residencial Max na Starlink com o Mini X de R$ 99 menos R$ 50, total de R$ 49, e a pergunta sobre o prazo de 12 meses",
-          "caption": "Resumo do pedido do Residencial Max: Mini X a R$ 49 e a pergunta sobre o prazo de 12 meses, com rescisão de até R$ 1.099.",
+          "caption": "Print de uma promoção anterior, do resumo do Residencial Max: Mini X a R$ 49 e a pergunta sobre o prazo de 12 meses, com rescisão de até R$ 1.099.",
           "objectFit": "portrait",
           "aspectRatio": 0.4953
         }
@@ -291573,13 +291572,13 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Portugal: aluguer sem contrato, com devolução do kit",
         "paragraphs": [
-          "Na consulta para a Praça do Comércio, em Lisboa, a página dizia \"Sem contratos, teste de 30 dias\" nos três planos: 100 Mbps a 24,50 € por mês, 200 Mbps a 31,50 € e Max a 45,50 € (30% sobre 35 €, 45 € e 65 €, até o fim de novembro). O hardware é alugado por 0 €: Mini X no 100 Mbps e Standard 4 nos outros dois. O envio custou 20 € no pedido, e a instalação profissional é opcional (172 € nos dois primeiros planos, 0 € no Max).",
+          "Na Praça do Comércio, em Lisboa, a página diz \"Sem contratos, teste de 30 dias\" nos três planos: 100 Mbps a 35 € por mês, 200 Mbps a 45 € e Max a 65 €. O hardware é alugado por 0 €: Mini X no 100 Mbps, Standard 4 no 200 Mbps e Standard 4 X no Max. O envio custa 20 € no pedido, e a instalação profissional é opcional (172 € nos dois primeiros planos, 0 € no Max).",
           "Sem cláusula de 12 meses na tela não quer dizer sem devolução. O kit continua sendo da Starlink, e quem cancela precisa devolver o equipamento alugado."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-pt-planos-lisboa-aluguer.webp",
           "alt": "Tela de planos da Starlink em Lisboa com a frase Sem contratos, teste de 30 dias, o 100 Mbps a 24,50 € por mês e o hardware a 0 €",
-          "caption": "Lisboa: \"Sem contratos, teste de 30 dias\", 100 Mbps a 24,50 € por mês e kit alugado a 0 €.",
+          "caption": "Print de uma promoção anterior, de Lisboa: \"Sem contratos, teste de 30 dias\" e kit alugado a 0 €.",
           "objectFit": "portrait",
           "aspectRatio": 0.5909
         }
@@ -291587,10 +291586,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Os quatro cenários lado a lado",
         "paragraphs": [
-          "A tabela junta o que cada tela mostrou. É um retrato de cada endereço lido, não uma regra para o país inteiro."
+          "A tabela junta o que cada tela mostrou, com a mensalidade sem promoção. É um retrato de cada endereço lido, não uma regra para o país inteiro. Em campanhas para novos clientes, alguns endereços têm desconto nas primeiras mensalidades: veja o [guia da oferta atual](/reviews/black-friday-starlink)."
         ],
         "comparisonTable": {
-          "caption": "Valores lidos na tela de pedido de cada endereço; os 30% de desconto valem até o fim de novembro.",
+          "caption": "Mensalidade sem promoção e equipamento como aparece na tela de pedido de cada endereço.",
           "headers": [
             "Cenário",
             "Mensalidade",
@@ -291600,25 +291599,25 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "Brasil, Residencial 100 Mbps (Alto Paraíso de Goiás)",
-              "R$ 132,30 (R$ 189 cheios)",
+              "R$ 189 por mês",
               "Mini X a R$ 299, comprado",
               "Sem a frase de 12 meses no equipamento nem no resumo"
             ],
             [
               "Brasil, Residencial Max (Alto Paraíso de Goiás)",
-              "R$ 174,30 (R$ 249 cheios)",
+              "R$ 249 por mês",
               "Mini X a R$ 49, subsidiado, com instalação incluída",
               "12 meses obrigatórios; rescisão de até R$ 1.099"
             ],
             [
-              "Brasil, pré-venda (Avenida Paulista, São Paulo)",
-              "R$ 189 ou R$ 249, sem os 30%",
-              "Standard 4 X a R$ 2.400, com depósito de R$ 275",
-              "Sem contrato de 12 meses nem multa na tela"
+              "Brasil, Residencial 100 Mbps (Avenida Paulista, São Paulo)",
+              "R$ 207,90 por mês",
+              "Mini X a R$ 299, comprado",
+              "Sem a frase de 12 meses no equipamento"
             ],
             [
               "Portugal (Lisboa)",
-              "24,50 €, 31,50 € ou 45,50 €",
+              "35 €, 45 € ou 65 €",
               "Aluguer a 0 €, devolver ao cancelar",
               "Sem contratos, teste de 30 dias"
             ]
@@ -291677,14 +291676,14 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Preço promocional e mudança de plano",
         "paragraphs": [
-          "Pelos termos de preço promocional que lemos, cancelar, mudar de plano ou ser suspenso pode fazer você perder o preço promocional. O preço padrão não tem duração fixa e pode subir com aviso de 30 dias.",
+          "Pelos termos de preço promocional que lemos, cancelar, pausar ou mudar para plano não residencial pode fazer você perder o preço promocional. O preço padrão não tem duração fixa e pode subir com aviso de 30 dias.",
           "Se a primeira fatura vier pelo valor cheio, abra um chamado na conta, em Mensagens, com o print do resumo do seu endereço mostrando o desconto."
         ]
       },
       {
         "heading": "Antes de pagar: confira o seu pedido",
         "paragraphs": [
-          "A indicação só conta se o pedido nasce de um link de indicação, aberto antes do pagamento e em starlink.com: depois de pago, ou em marketplace, não dá para acrescentá-la. Abrir o link não compromete nada, porque o endereço mostra qual dos modelos vale para você e os 30 dias cobrem o teste. O crédito é de R$ 200 no Brasil (45 € em Portugal), cai na fatura depois de dois meses de assinatura e não reduz o preço do kit.",
+          "A indicação só conta se o pedido nasce de um link de indicação, aberto antes do pagamento e em starlink.com: depois de pago, ou em marketplace, não dá para acrescentá-la. Abrir o link não compromete nada, porque o endereço mostra qual dos modelos vale para você e os 30 dias cobrem o teste. O crédito é de R$ 200 no Brasil (45 € em Portugal), cai na fatura depois de dois ciclos mensais completos pagos, a confirmar no pedido, e não reduz o preço do kit.",
           "Se o seu objetivo é fugir do contrato, o 100 Mbps com o kit comprado foi o caminho sem os 12 meses que lemos, e entrar pelo link não muda o preço do pedido."
         ],
         "checklist": {
@@ -291708,14 +291707,14 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "A Starlink tem cupom de desconto? Não. A Starlink não tem cupom: pelo link de indicação da Cecília, quem assina recebe R$ 200 no Brasil (45 € em Portugal) depois de dois meses de assinatura, como crédito na fatura, e quem indicou recebe o mesmo valor.",
+          "A Starlink tem cupom de desconto? Não. A Starlink não tem cupom: pelo link de indicação da Cecília, quem assina recebe R$ 200 no Brasil (45 € em Portugal) como crédito na fatura, depois de dois ciclos mensais pagos, e quem indicou recebe o mesmo valor.",
           "A Starlink tem fidelidade? Depende do plano. No Brasil, o Residencial Max com o kit a R$ 49 exige 12 meses; o Residencial 100 Mbps com o Mini X a R$ 299 não mostrou contrato no equipamento nem no resumo; em Portugal não há contrato.",
           "Qual a multa para cancelar a Starlink? Para o kit subsidiado do Max, a tela informa rescisão antecipada de até R$ 1.099. No 100 Mbps com kit comprado e em Portugal, a tela não mostrou multa. Confira o valor do seu pedido antes de cancelar.",
           "Posso cancelar a Starlink a qualquer momento? A solicitação pode ser feita pela conta. Se o seu pedido tem contrato de 12 meses e você sair antes, confira a multa aplicável.",
           "A Starlink Mini tem fidelidade? Depende do pedido: o Mini X a R$ 299 do 100 Mbps não mostrou contrato, e o Mini X a R$ 49 do Max exige 12 meses. Confira o bloco Equipamento do seu pedido.",
           "Em Portugal a Starlink tem fidelidade? Não: a página diz \"Sem contratos, teste de 30 dias\" e o kit é alugado a 0 €, mas precisa ser devolvido se você cancelar.",
-          "O que muda na pré-venda de São Paulo? O pedido pede só o depósito de R$ 275, abatido do kit Standard 4 X de R$ 2.400, com a mensalidade cheia e sem contrato de 12 meses na tela.",
-          "Dá para devolver a Starlink em 30 dias? A oferta consultada do Max prevê 30 dias de teste. Confira o começo da contagem, os valores reembolsáveis e as condições para cancelar e devolver o kit em bom estado."
+          "Em São Paulo, a fidelidade muda? No Residencial 100 Mbps, o Mini X a R$ 299 não mostrou prazo de 12 meses. No Max, o Mini X a R$ 49 vem com 12 meses.",
+          "Dá para devolver a Starlink em 30 dias? Sim. Quem cancela o serviço e devolve o kit sem danos em até 30 dias da data de pagamento recebe de volta o valor do kit e da primeira mensalidade."
         ]
       }
     ],
@@ -291982,7 +291981,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink no Reclame Aqui: nota 7,8 e reputação Boa no perfil verificado Starlink Brazil. Veja as janelas de 6 e 12 meses e as queixas mais frequentes.",
     "publishedAt": "19 de novembro de 2026",
     "publishedAtISO": "2026-11-19",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "bodyDatesReason": "reclame-aqui",
@@ -292129,7 +292128,7 @@ const reviewsChunk2: unknown[] = [
           {
             "src": "/images/reviews/starlink/starlink-br-planos-100mbps-alto-paraiso.webp",
             "alt": "Tela de planos da Starlink para Alto Paraíso de Goiás, com o Residencial 100 Mbps a R$ 132,30 por mês e o Mini X a R$ 299",
-            "caption": "Alto Paraíso de Goiás, aba 100 Mbps: o preço do plano e do kit que aparecem no pedido, o tipo de tela que vale a pena guardar.",
+            "caption": "Captura de uma promoção anterior, em Alto Paraíso de Goiás, aba 100 Mbps: o tipo de tela que vale guardar, com o preço do plano e do kit.",
             "objectFit": "square",
             "aspectRatio": 0.9653
           },
@@ -292172,7 +292171,7 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "Antes de assinar, confira o site e o contrato. Como reconhecer o site oficial e os perfis que usam o nome está em [a Starlink é confiável?](/reviews/starlink-e-confiavel).",
           "Abrir o pedido não compromete nada: plano, preço, disponibilidade e regras do contrato só aparecem depois que você digita o seu endereço. A política de 30 dias da Starlink prevê reembolso se você cancelar e devolver o kit sem danos nesse prazo, conforme o pedido; em kit subsidiado com contrato, confira se há multa depois dos 30 dias.",
-          "A página da [indicação Starlink](/cupons/starlink) tem o link e as regras do programa. A indicação não é cupom: a recompensa cai como crédito na fatura depois de dois meses de assinatura, e os planos Prioritário, Enterprise e Comercial não ganham."
+          "A página da [indicação Starlink](/cupons/starlink) tem o link e as regras do programa. A indicação não é cupom: a recompensa cai como crédito na fatura depois de dois ciclos mensais pagos, e os planos Prioritário, Enterprise e Comercial não ganham."
         ],
         "emphasis": "Pelos números da tabela, para quem depende da Starlink no endereço, a escolha é assinar depois de conferir plano, kit e contrato no pedido, porque a nota 7,8 mede o atendimento às reclamações no Reclame Aqui, e não a qualidade do sinal.",
         "links": [
@@ -292186,7 +292185,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Perguntas frequentes",
         "bullets": [
-          "A Starlink tem cupom de desconto? Não. A Starlink não tem cupom: pelo link de indicação da Cecília, quem assina recebe R$ 200 no Brasil (45 € em Portugal) depois de dois meses de assinatura, como crédito na fatura, e quem indicou recebe o mesmo valor.",
+          "A Starlink tem cupom de desconto? Não. A Starlink não tem cupom: pelo link de indicação da Cecília, quem assina recebe R$ 200 no Brasil (45 € em Portugal) como crédito na fatura, depois de dois ciclos mensais pagos, e quem indicou recebe o mesmo valor.",
           "Qual é a nota da Starlink no Reclame Aqui? O perfil verificado Starlink Brazil tem nota 7,8 e reputação Boa nos últimos seis meses; em 12 meses são 8,0 e Ótima. A média dada pelos consumidores nos seis meses é 6,73.",
           "Qual perfil da Starlink devo consultar? Procure o perfil verificado “Starlink Brazil”, que aponta para starlink.com.",
           "Como reclamar da Starlink? Abra um atendimento pelo site ou pelo aplicativo e guarde o protocolo. Se o problema continuar, registre a queixa no perfil verificado no Reclame Aqui."
@@ -292257,7 +292256,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "New to Starlink? Use our referral link for $100 in US bill credit or £40 in the UK on an eligible first subscription. Confirm the amount before you pay.",
     "publishedAt": "November 20, 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -292288,12 +292287,12 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-us-planos-nevada-100mbps.webp",
           "alt": "Starlink order page for Nevada, USA, with the Residential 100 Mbps tab selected: $38.50 a month, Starlink V5 with a Router Mini, $0 upfront hardware and the note about returning the rented hardware",
-          "caption": "Nevada, USA: the Residential 100 Mbps tab of the order, consulted on November 23, 2026.",
+          "caption": "Capture from an earlier promotion: the Residential 100 Mbps tab of the order in Nevada, USA.",
           "objectFit": "portrait",
           "aspectRatio": 0.7159
         },
         "comparisonTable": {
-          "caption": "Read on starlink.com on November 23, 2026, without completing a purchase. The US prices include the 30% promotion; Starlink says the monthly price has no fixed duration and may change with 30 days’ notice. The credit is not a discount at payment: it arrives after two full cycles.",
+          "caption": "Regular monthly prices read on starlink.com, without completing a purchase. Starlink says the monthly price has no fixed duration and may change with 30 days’ notice. The credit is not a discount at payment: it arrives after two full paid cycles.",
           "headers": [
             "Scenario read on starlink.com",
             "Without a referral link",
@@ -292302,31 +292301,31 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
-              "US, Residential 100 Mbps (Nevada)",
-              "$38.50/mo (standard $55/mo), $0 rental kit, $20 + taxes today",
+              "US, Residential 100 Mbps (Carson City)",
+              "$55/mo, $0 rental kit, $21.52 today",
               "Same order + $100 credit after 2 paid cycles",
-              "About 2.6 months of the 100 Mbps plan"
+              "About 1.8 months of the 100 Mbps plan"
             ],
             [
-              "US, Residential 200 Mbps (Nevada)",
-              "$59.50/mo (standard $85/mo), $0 rental kit, $0 professional install",
+              "US, Residential 200 Mbps (Carson City)",
+              "$85/mo, $0 rental kit, $49 professional install",
               "Same order + $100 credit",
-              "About 1.7 months of the 200 Mbps plan"
+              "About 1.2 months of the 200 Mbps plan"
             ],
             [
-              "US, Residential Max (Nevada)",
-              "$91/mo (standard $130/mo), $0 Standard 4 X rental",
+              "US, Residential Max (Carson City)",
+              "$130/mo, $0 Standard 4 X rental",
               "Same order + $100 credit",
-              "A bit more than one month of Max"
+              "About three quarters of a month of Max"
             ],
             [
-              "UK, Residential 100 Mbps (London)",
-              "£40/mo, £0 Mini rental, £19 today",
+              "UK, Residential 100 Mbps (Exeter)",
+              "£40/mo, £0 Standard 4 rental, £19 today",
               "Same order + £40 credit after 2 paid cycles",
               "One full month of the 100 Mbps plan"
             ],
             [
-              "UK, Residential 200 Mbps and Max (London)",
+              "UK, Residential 200 Mbps and Max (Exeter)",
               "£60/mo and £80/mo, £0 rental",
               "Same order + £40 credit",
               "About two thirds and half a month"
@@ -292344,8 +292343,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "$0, returned if you cancel"
                 },
                 {
-                  "label": "Monthly price (30% off)",
-                  "value": "$38.50/mo"
+                  "label": "Monthly price",
+                  "value": "$55/mo"
                 },
                 {
                   "label": "Referral credit after 2 paid cycles",
@@ -292354,14 +292353,14 @@ const reviewsChunk2: unknown[] = [
                 }
               ],
               "totalLabel": "Credit compared with the monthly price",
-              "totalValue": "About 2.6 months covered",
+              "totalValue": "About 1.8 months covered",
               "note": "You pay the same as on the regular site and keep the 30-day return window."
             },
             {
               "label": "UK 100 Mbps + link",
               "lines": [
                 {
-                  "label": "Mini rental + Router Mini",
+                  "label": "Standard 4 rental",
                   "value": "£0, returned if you cancel"
                 },
                 {
@@ -292419,7 +292418,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-order-referral-applied-en.webp",
           "alt": "Order screen on the official Starlink site with the message Referral Code Applied, saying that by signing up with this code you and your friend get $100 each, as cash or service credit",
-          "caption": "Order on the official site with the referral link applied (Nevada).",
+          "caption": "Capture from an earlier promotion: order on the official site with the referral link applied (Nevada).",
           "objectFit": "contain",
           "aspectRatio": 0.8747
         }
@@ -292443,7 +292442,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "How much it pays and when",
         "paragraphs": [
-          "On the order we saw in Nevada with our link, Starlink showed $100 for the person who signs up. The person who refers also gets the same amount, in cash or as service credit.",
+          "On the order we saw in Nevada with our link, Starlink showed $100 for the person who signs up. The person who refers also gets the same amount, in cash or as service credit. Confirm the amount on your order before you pay.",
           "The subscription has to stay active and paid up for two full monthly cycles. The help center says issuance can start from 60 days after activation, depending on the country, the account and the identity check.",
           "The default is credit on your invoice. If your account offers cash, open Referrals on the website in a browser and choose the reward method there. The credit lands on your invoice; it does not lower the price of the kit on the order."
         ],
@@ -292500,15 +292499,15 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "What about the Black Friday offer?",
+        "heading": "What about the current offer?",
         "paragraphs": [
-          "The Black Friday discount on service plans and the referral reward are two separate lines to check on the order. See the [Starlink Black Friday math](/en/reviews/starlink-black-friday-deal) and look at the offer for your own address.",
-          "On the Nevada order summary for the 100 Mbps plan, Starlink showed $55 minus $16.50 (30%), the rental kit at $349 minus $349 and $20 plus taxes due today. Its FAQ says the monthly price has no fixed duration and that Starlink may update pricing with 30 days’ notice. If the contract is what worries you, read the [Starlink contract, cancellation and refund guide](/en/reviews/starlink-contract-cancel-refund) and [is Starlink worth it](/en/reviews/is-starlink-worth-it)."
+          "The referral reward and any discount on the monthly service are separate lines on the order. In campaigns for new customers, some addresses get a discount on the first monthly bills; see our [current offer guide](/en/reviews/starlink-black-friday-deal) and look at the offer for your own address.",
+          "In the order summary screenshot from an earlier promotion, for the Nevada 100 Mbps plan, the $349 rental kit was credited back in full and only shipping and taxes were due today. Its FAQ says the monthly price has no fixed duration and that Starlink may update pricing with 30 days’ notice. If the contract is what worries you, read the [Starlink contract, cancellation and refund guide](/en/reviews/starlink-contract-cancel-refund) and [is Starlink worth it](/en/reviews/is-starlink-worth-it)."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-us-order-summary-100mbps.webp",
           "alt": "Starlink order summary for Nevada, USA, 100 Mbps: $55 minus $16.50, rental kit $349 minus $349, $20 plus taxes due today and the FAQ about no fixed duration",
-          "caption": "Nevada: order summary of the Residential 100 Mbps plan, consulted on November 23, 2026.",
+          "caption": "Capture from an earlier promotion: Nevada order summary of the Residential 100 Mbps plan.",
           "objectFit": "portrait",
           "aspectRatio": 0.3732
         }
@@ -292523,7 +292522,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Frequently asked questions",
         "bullets": [
-          "Does Starlink have a discount coupon? No. Starlink has no coupon: through Cecília's referral link, the person who subscribes gets US$ 100 in the US (£ 40 in the UK) after two months of subscription, as credit on the bill, and the person who referred gets the same amount.",
+          "Does Starlink have a discount coupon? No. Starlink has no coupon: through Cecília's referral link, the person who subscribes gets US$ 100 in the US (£ 40 in the UK) as credit on the bill, after two full paid billing cycles, and the person who referred gets the same amount.",
           "How does the Starlink referral work? Place the order on starlink.com through the link. Check that the referral shows as applied, activate the kit and keep the service active and paid for two full monthly cycles.",
           "How much is the Starlink referral worth? On the Nevada order with our link, $100 showed up for the person who signs up. Check the amount on your own order.",
           "When does the Starlink referral reward arrive? The help center says issuance can start from 60 days after activation, if the referral meets the program conditions.",
@@ -292594,11 +292593,11 @@ const reviewsChunk2: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "See how Starlink's Residential plans, hardware rental and first-year math work in the US and UK, plus how to add a referral bill credit through our link.",
+    "description": "See Starlink's year-end Residential offer, hardware rental and first-year math in the US and UK, plus how to add a referral bill credit through our link.",
     "metaDescription": "Starlink Black Friday & Cyber Monday 2026: US and UK Residential plans, rental kit rules, first-year math and how to claim the referral bill credit.",
     "publishedAt": "November 20, 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -292610,7 +292609,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quick answer",
         "paragraphs": [
-          "From Black Friday through Cyber Monday (checked November 28, 2026; official cutoff December 1, 2026 at 08:00 UTC / 12:00 AM PT, shown as November 30 on site banners), [Starlink](/en/coupons/starlink) gives new Residential customers 50% off monthly service for the first 6 months in select areas across the US (excluding Alaska), the UK, Canada, Australia and New Zealand. In Carson City, Nevada (USA), 100 Mbps dropped to $27.50/mo with a $0 rental kit ($21.52 shipping/tax today); in Exeter (UK), 100 Mbps dropped to £20/mo with a £0 rental kit (£19 today).",
+          "Starlink's Black Friday offer ended on December 1, 2026, and [Starlink](/en/coupons/starlink) opened a separate year-end offer: in select areas, new Residential customers get 50% off monthly service for the first 6 months if they order by 11:59 PM Pacific on December 26, 2026. In Carson City, Nevada (USA), 100 Mbps is $27.50/mo with a $0 rental kit ($21.52 due today); in Exeter (UK), 100 Mbps is £20/mo with a £0 rental kit (£19 today). Outside the select areas, the regular price applies.",
           "Ordering through our referral link adds a bill credit after two full monthly cycles paid on time—$100 in the US or £40 in the UK, as displayed on eligible orders—without discounting upfront shipping. Check your address below before paying, and see our [hands-on Starlink Mini X and Router Mini home test](/en/reviews/starlink-mini-x-home-test-first-impressions)."
         ],
         "links": [
@@ -292624,12 +292623,12 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "US and UK numbers: 6 months at 50% off and full 12-month math",
         "paragraphs": [
-          "On November 28, 2026, both US and UK order screens displayed the live banner “50% off Residential service plans. Offer available Black Friday through Cyber Monday only. Discount available for the first six months.” In Carson City, Nevada (USA), Residential 100 Mbps came out to $27.50/mo for 6 months (standard $55/mo thereafter), 200 Mbps was $42.50/mo ($85/mo standard, with $0 professional install), and Max was $65/mo ($130/mo standard, with $0 professional install and an optional $0 Router Mini), all with a $0 upfront / $0 monthly rental kit and $21.52 due today. Separately on starlink.com/us/roam, portable plans kept standard monthly rates ($55 for 100 GB, $80 for 300 GB, $175 Unlimited), while the Starlink Mini Kit was discounted to $99 (typically $249, or $8.25/mo for 12 months).",
-          "In Exeter, United Kingdom, where our earlier November 23 check had shown no discount, all three tiers also received 50% off for 6 months on November 28: £20/mo for 100 Mbps (£40 standard), £30/mo for 200 Mbps (£60 standard) and £40/mo for Max (£80 standard, with £0 install and £0 Router Mini), plus a £0 rental kit and £19 due today. Because the referral credit arrives after two paid billing cycles and rates revert after month 6, check both totals: in Nevada (100 Mbps), shipping plus the first two cycles total $76.52 out of pocket before the $100 credit arrives, and 12 full months cost $516.52 without a referral or $416.52 after the $100 credit (in Exeter: £59 through cycle two, and £379 over 12 months or £339 after the £40 credit)."
+          "The year-end offer takes 50% off the monthly service for the first six months, for new customers only, and the order screen shows the discount before you pay. In Carson City, Nevada (USA), Residential 100 Mbps comes out to $27.50/mo for 6 months (regular $55/mo afterwards), 200 Mbps is $42.50/mo ($85/mo regular, with professional install at $49), and Max is $65/mo ($130/mo regular, with $0 professional install and an optional $0 Router Mini), all with a $0 upfront / $0 monthly rental kit and $21.52 due today. Portable Roam plans on starlink.com/us/roam are not part of this residential offer: they stay at $55 for 100 GB, $80 for 300 GB and $175 Unlimited.",
+          "In Exeter, United Kingdom, all three tiers also get 50% off for 6 months: £20/mo for 100 Mbps (£40 regular), £30/mo for 200 Mbps (£60 regular) and £40/mo for Max (£80 regular, with £0 install and £0 Router Mini), plus a £0 rental kit and £19 due today. Because the referral credit arrives after two paid billing cycles and rates revert after month 6, check both totals: in Carson City (100 Mbps), shipping plus the first two cycles total $76.52 out of pocket before the $100 credit arrives, and 12 full months cost $516.52 without a referral or $416.52 after the $100 credit (in Exeter: £59 through cycle two, and £379 over 12 months or £339 after the £40 credit)."
         ],
         "comparisonTable": {
           "headers": [
-            "Order page (read Nov. 28, 2026)",
+            "Order page",
             "Carson City, NV (USA)",
             "Exeter (United Kingdom)"
           ],
@@ -292670,7 +292669,7 @@ const reviewsChunk2: unknown[] = [
               "£379 / £339 (-£40)"
             ]
           ],
-          "caption": "Live public-address quotes in the US and UK. The 50% service discount applies for the first six months on orders placed before the Cyber Monday cutoff."
+          "caption": "Public-address quotes in the US and UK. The 50% service discount applies for the first six months, on orders placed before the year-end offer closes."
         },
         "simulator": {
           "title": "Quick simulator: 2 cycles and 12 months (100 Mbps)",
@@ -292683,7 +292682,7 @@ const reviewsChunk2: unknown[] = [
                   "value": "$76.52 paid before credit"
                 },
                 {
-                  "label": "6 promo months ($165) + 6 standard months ($330)",
+                  "label": "6 discounted months ($165) + 6 regular months ($330)",
                   "value": "$495.00 first-year service"
                 },
                 {
@@ -292704,7 +292703,7 @@ const reviewsChunk2: unknown[] = [
                   "value": "£59 paid before credit"
                 },
                 {
-                  "label": "6 promo months (£120) + 6 standard months (£240)",
+                  "label": "6 discounted months (£120) + 6 regular months (£240)",
                   "value": "£360 first-year service"
                 },
                 {
@@ -292741,7 +292740,7 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Notice what else unlocks on higher tiers in the US and UK: 200 Mbps includes $0 (£0) professional roof installation in Carson City (versus $99 / £74 optional on 100 Mbps), and Max includes both free professional installation and an optional $0 (£0) Router Mini mesh node. For real-world Wi-Fi and speed impressions, read our [Starlink Mini X + Router Mini home test](/en/reviews/starlink-mini-x-home-test-first-impressions)."
+          "Notice what else unlocks on higher tiers. In Carson City, professional roof installation is $49 on 200 Mbps and $0 on Max (versus $99 optional on 100 Mbps); in Exeter it is £74 optional on 100 and 200 Mbps and free on Max. Max also includes an optional $0 (£0) Router Mini mesh node. For real-world Wi-Fi and speed impressions, read our [Starlink Mini X + Router Mini home test](/en/reviews/starlink-mini-x-home-test-first-impressions)."
         ],
         "emphasis": "In Carson City, NV, 100 Mbps costs $21.52 today plus $27.50/mo for the first six months ($76.52 across shipping and the first two bills before the $100 referral credit lands, and $416.52 across all 12 months once standard $55/mo billing resumes in month seven).",
         "links": [
@@ -292761,7 +292760,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-order-referral-applied-en.webp",
           "alt": "Order screen on the official Starlink site with the message Referral Code Applied, saying that by signing up with this code you and your friend get $100 each, as cash or service credit",
-          "caption": "Order on the official site with the referral link applied (Nevada).",
+          "caption": "Capture from an earlier promotion: order on the official site with the referral link applied (Nevada).",
           "aspectRatio": 0.8747,
           "objectFit": "contain"
         }
@@ -292769,13 +292768,13 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Does the offer apply at your address?",
         "paragraphs": [
-          "The 50% Residential promotion applies in select areas across the US (excluding Alaska), UK, Canada, Australia and New Zealand, and pricing still depends on your exact street address. Enter yours on starlink.com to confirm eligible speeds, rental vs. purchase hardware, and shipping time.",
-          "The Nevada screenshot below was captured during our earlier November 23 check when the regional discount stood at 30% ($38.50/mo), before Starlink deepened the Black Friday through Cyber Monday discount to 50% ($27.50/mo for six months) on November 28."
+          "The 50% Residential offer applies only in select areas of 20 countries, including the US (excluding Alaska), the UK, Canada, Australia and New Zealand, plus parts of Europe and Latin America. It is never the whole country, and pricing still depends on your exact street address. Portugal, Japan, South Korea, Oman, Qatar and Malaysia are not on the list; Japan and South Korea run their own local offers. Enter your address on starlink.com to confirm eligible speeds, rental vs. purchase hardware, and shipping time.",
+          "The Nevada screenshot below is from an earlier promotion, when the regional discount stood at 30% ($38.50/mo for 100 Mbps), not the current 50% ($27.50/mo for six months)."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-us-planos-nevada-100mbps.webp",
           "alt": "Starlink order page for Nevada with the Residential 100 Mbps tab selected, the monthly price and the rental hardware at zero dollars",
-          "caption": "Earlier Nevada 100 Mbps screen from the 30% phase, prior to the 50% Cyber Monday drop to $27.50/mo.",
+          "caption": "Capture from an earlier promotion: Nevada 100 Mbps screen with the 30% discount.",
           "aspectRatio": 0.7159,
           "objectFit": "portrait"
         }
@@ -292783,13 +292782,13 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Rental kit, cancelling and the 30-day test",
         "paragraphs": [
-          "On rental orders, you pay $0 upfront and $0/mo for the dish, and you must return the hardware if you cancel. Cancelling and returning the undamaged kit within 30 days refunds your initial payment. The summary screenshot below shows how the $349 rental credit appears on the Nevada checkout (captured during the earlier 30% phase).",
-          "After 30 days there is still no annual lock-in on US and UK rental plans, though switching to a non-Residential plan, pausing or cancelling forfeits the 6-month promotional rate. See our [contract, cancellation and refund guide](/en/reviews/starlink-contract-cancel-refund)."
+          "On rental orders, you pay $0 upfront and $0/mo for the dish, and you must return the hardware if you cancel. Cancelling and returning the undamaged kit within 30 days refunds your initial payment. The summary screenshot below shows how the $349 rental credit appears on the Nevada checkout (captured during an earlier promotion).",
+          "After 30 days there is still no annual lock-in on US and UK rental plans, though switching to a non-Residential plan, pausing or cancelling ends the discounted 6-month rate. See our [contract, cancellation and refund guide](/en/reviews/starlink-contract-cancel-refund)."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-us-order-summary-100mbps.webp",
           "alt": "Starlink order summary for Nevada, 100 Mbps: monthly price with the discount, rental kit with a full credit and the total due today",
-          "caption": "Nevada order summary layout showing the $349 rental waiver and shipping due at checkout.",
+          "caption": "Capture from an earlier promotion: Nevada order summary layout showing the $349 rental waiver and shipping due at checkout.",
           "aspectRatio": 0.3732,
           "objectFit": "portrait"
         },
@@ -292804,7 +292803,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "After the 6 months: how to protect your price",
         "paragraphs": [
-          "Per Starlink's official Black Friday Residential Service Promotion support article, the 50% discount runs from November 27, 2026 (05:00 UTC) until December 1, 2026 at 08:00 UTC (12:00 AM PT) for new customers only, and lasts for the first 6 months of service. Starting in month 7, billing returns to the standard monthly rate ($55, $85 or $130 in Nevada; £40, £60 or £80 in Exeter), which Starlink can adjust with 30 days' notice.",
+          "Per Starlink's support article for the year-end offer, new customers who order by 11:59 PM Pacific on December 26, 2026 get 50% off the monthly service for the first 6 months. The offer covers the Residential 100 Mbps, 200 Mbps and Max plans, rental kits included, and a kit bought from an authorized reseller counts too if you activate it before the deadline. Starting in month 7, billing returns to the regular monthly rate ($55, $85 or $130 in Carson City; £40, £60 or £80 in Exeter), which Starlink can adjust with 30 days' notice. Switching to a non-residential plan, pausing or cancelling ends the discounted price.",
           "Always save a screenshot of your order summary showing the 6-month discount, the kit terms and the green “Referral Code Applied” banner before paying so you can verify your first bills."
         ]
       },
@@ -292847,24 +292846,24 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Frequently asked questions",
         "bullets": [
-          "Does Starlink have a promo code? No. Starlink uses referral links rather than checkout codes: new customers ordering through Cecília's link earn a bill credit after two paid monthly cycles ($100 in the US or £40 in the UK, subject to the reward amount shown on your order opened through the link before payment), and the referrer receives the same amount.",
-          "What is Starlink's Black Friday and Cyber Monday deal? In eligible areas of the US (excluding Alaska), UK, Canada, Australia, New Zealand and select European and Latin American countries, new Residential customers get 50% off monthly service for the first 6 months, alongside a $0 / £0 rental kit in rental markets (and a $99 Starlink Mini kit on US Roam).",
-          "Does the referral credit stack with the 50% Residential promo? They operate as separate items: the 50% discount lowers your first six monthly bills, while the referral credit posts after two full paid billing cycles. Because our November 28 price check was run without opening the referral link, confirm both the 50% discount and the green referral notice on your own order screen before paying.",
+          "Does Starlink have a promo code? No. Starlink uses referral links rather than checkout codes: new customers ordering through Cecília's link earn a bill credit after two full paid billing cycles ($100 in the US or £40 in the UK, subject to the reward amount shown on your order opened through the link before payment), and the referrer receives the same amount.",
+          "What is Starlink's current offer? Black Friday and Cyber Monday are over. Starlink now has a separate year-end offer: in select areas of the US (excluding Alaska), UK, Canada, Australia, New Zealand and other countries in Europe and Latin America, new Residential customers get 50% off monthly service for the first 6 months, alongside a $0 / £0 rental kit in rental markets.",
+          "Does the referral credit stack with the 50% offer? They operate as separate items: the 50% discount lowers your first six monthly bills, while the referral credit posts after two full paid billing cycles. Because our price checks were run without opening the referral link, confirm both the 50% discount and the green referral notice on your own order screen before paying.",
           "How much do I pay before the referral credit arrives, and over 12 months? In our Carson City, NV quote for 100 Mbps, shipping ($21.52) plus the first two discounted bills ($27.50 × 2) totaled $76.52 before the $100 credit arrived; across 12 months (6 promo + 6 standard at $55), the net cost is $416.52 with the referral ($516.52 without).",
           "Is the Starlink kit free? On US and UK Residential orders we checked, the kit is a $0 / £0 rental with no monthly fee, meaning you must return it undamaged if you cancel service.",
           "Can I try Starlink risk-free? Yes. Cancelling service and returning the undamaged kit within 30 days of the payment due date qualifies for a full refund of hardware and first-month service fees.",
-          "When does the Cyber Monday offer end? The 50% six-month Residential promotion closes right after Cyber Monday (midnight Pacific Time into December), while Japan and South Korea run separate local 50% plan-and-kit offers. Our referral link remains active year-round as long as Starlink's referral program runs."
+          "When does the year-end offer end? It ends at the deadline given at the top of this guide, and only select areas qualify. Japan and South Korea run separate local offers. Our referral link remains active year-round as long as Starlink's referral program runs."
         ]
       }
     ],
     "cta": {
-      "text": "Combine Starlink's Black Friday through Cyber Monday Residential promotion in eligible areas with a referral bill credit ($100 in the US or £40 in the UK, subject to the amount shown on your order opened through the link) after two full monthly cycles paid on time. Checking your address requires no card.",
+      "text": "Combine Starlink's year-end Residential offer in eligible areas with a referral bill credit ($100 in the US or £40 in the UK, subject to the amount shown on your order opened through the link) after two full paid billing cycles. Checking your address requires no card.",
       "label": "Check my address with the official referral link",
       "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
       "sponsored": true
     },
     "affiliate": "starlink",
-    "editorialNote": "Prices read on the official public order pages on November 23 and November 28, 2026, without opening the referral link or completing a purchase. We take part in the Starlink referral program and may receive a reward if you subscribe through our link and meet the rules.",
+    "editorialNote": "Prices read on the official public order pages, without opening the referral link or completing a purchase. We take part in the Starlink referral program and may receive a reward if you subscribe through our link and meet the rules.",
     "relatedArticles": [
       {
         "slug": "starlink-mini-x-home-test-first-impressions"
@@ -292921,7 +292920,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Is Starlink worth it with local fiber nearby? Compare US/UK monthly plans, $0 rental kit, unstable fiber as a reason to switch or add backup internet.",
     "publishedAt": "November 20, 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -292933,7 +292932,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quick answer",
         "paragraphs": [
-          "Yes, [Starlink](/en/coupons/starlink) is worth it where no stable connection reaches you, and also where fiber exists but keeps dropping or delivers far less than advertised. We subscribed ourselves as an alternative and backup to our unstable fiber. If your fiber is genuinely stable, it usually wins on price and latency. The Nevada offer we checked listed a $0 rental kit, $20 plus taxes due upfront, and 30 days to try and return it.",
+          "Yes, [Starlink](/en/coupons/starlink) is worth it where no stable connection reaches you, and also where fiber exists but keeps dropping or delivers far less than advertised. We subscribed ourselves as an alternative and backup to our unstable fiber. If your fiber is genuinely stable, it usually wins on price and latency. The Carson City, Nevada order page we checked listed a $0 rental kit, $21.52 due today and 30 days to try and return it.",
           "New customers can get a $100 bill credit in the US or £40 in the UK after two full paid cycles, not as a kit discount. Open our referral link, confirm the reward on your order before paying, and keep your subscription active and paid."
         ],
         "links": [
@@ -292947,53 +292946,53 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "What the plans cost",
         "paragraphs": [
-          "On November 23, 2026 we read the public order page for an address in Nevada and, for comparison, one in London. In Nevada, all three residential plans came with rental hardware ($0 upfront, $0 a month), 30% off the service in select areas and about $20 plus taxes due today. The page says the monthly price has no fixed duration and that Starlink may update pricing with 30 days’ notice."
+          "We read the public order pages for an address in Carson City, Nevada and, for comparison, one in Exeter, England. The monthly prices below are the regular ones, with no promotion. In Carson City, all three residential plans came with rental hardware ($0 upfront, $0 a month) and $21.52 due today. The page says the monthly price has no fixed duration and that Starlink may update pricing with 30 days’ notice. In campaigns for new customers, some addresses get a discount on the first monthly bills; see our [current offer guide](/en/reviews/starlink-black-friday-deal)."
         ],
         "comparisonTable": {
           "headers": [
             "Plan",
-            "Per month with the offer",
-            "Standard price",
+            "Per month",
+            "12 months of service",
             "Rental kit",
             "Professional installation"
           ],
           "rows": [
             [
-              "Nevada, Residential 100 Mbps",
-              "$38.50",
+              "Carson City, Residential 100 Mbps",
               "$55",
+              "$660",
               "Starlink V5 + Router Mini, $0",
               "$99, optional"
             ],
             [
-              "Nevada, Residential 200 Mbps",
-              "$59.50",
+              "Carson City, Residential 200 Mbps",
               "$85",
-              "Starlink V4 + Router 4, $0",
-              "$0"
+              "$1,020",
+              "Standard 4 X, $0",
+              "$49"
             ],
             [
-              "Nevada, Max",
-              "$91",
+              "Carson City, Max",
               "$130",
+              "$1,560",
               "Standard 4 X, $0",
               "$0"
             ],
             [
-              "London, 100 / 200 / Max",
+              "Exeter, 100 / 200 / Max",
               "£40 / £60 / £80",
-              "Same, no promotion shown",
-              "Rental kit, £0",
+              "£480 / £720 / £960",
+              "Standard 4 rental, £0",
               "£74 optional on 100 and 200; free on Max"
             ]
           ],
-          "caption": "Monthly prices as shown on the order pages, before taxes and any referral reward. Nevada’s 30% offer was listed through November 30; the London page showed no promotion."
+          "caption": "Regular monthly prices, with no promotion, as shown on the order pages, before taxes and any referral reward. The 12-month column is the monthly price times 12."
         },
         "simulator": {
           "title": "Simulator: what each scenario asks for",
           "scenarios": [
             {
-              "label": "US 100 Mbps (Nevada)",
+              "label": "US 100 Mbps (Carson City)",
               "lines": [
                 {
                   "label": "Rental kit: Starlink V5 + Router Mini",
@@ -293001,28 +293000,28 @@ const reviewsChunk2: unknown[] = [
                   "highlight": true
                 },
                 {
-                  "label": "Monthly price with 30% off",
-                  "value": "$38.50"
+                  "label": "Monthly price",
+                  "value": "$55"
                 },
                 {
-                  "label": "Standard monthly price",
-                  "value": "$55"
+                  "label": "12 months of service",
+                  "value": "$660"
                 }
               ],
-              "totalLabel": "Due today (shipping + taxes)",
-              "totalValue": "$20 + taxes",
+              "totalLabel": "Due today",
+              "totalValue": "$21.52",
               "note": "Return the rental if you cancel. You have 30 days to try it."
             },
             {
-              "label": "US Max (Nevada)",
+              "label": "US Max (Carson City)",
               "lines": [
                 {
                   "label": "Rental kit: Standard 4 X",
                   "value": "$0 upfront, $0 a month"
                 },
                 {
-                  "label": "Monthly price with 30% off",
-                  "value": "$91"
+                  "label": "Monthly price",
+                  "value": "$130"
                 },
                 {
                   "label": "Professional installation",
@@ -293030,15 +293029,15 @@ const reviewsChunk2: unknown[] = [
                   "highlight": true
                 }
               ],
-              "totalLabel": "Due today (shipping + taxes)",
-              "totalValue": "$20 + taxes",
-              "note": "The standard price after the offer is $130 a month, with no fixed duration."
+              "totalLabel": "Due today",
+              "totalValue": "$21.52",
+              "note": "The monthly price has no fixed duration, and Starlink may change it with 30 days’ notice."
             },
             {
-              "label": "UK 100 Mbps (London)",
+              "label": "UK 100 Mbps (Exeter)",
               "lines": [
                 {
-                  "label": "Rental kit: Mini Rental + Router Mini",
+                  "label": "Rental kit: Standard 4",
                   "value": "£0",
                   "highlight": true
                 },
@@ -293051,20 +293050,20 @@ const reviewsChunk2: unknown[] = [
                   "value": "£74"
                 }
               ],
-              "totalLabel": "Due today (shipping)",
+              "totalLabel": "Due today",
               "totalValue": "£19",
               "note": "No contracts. Return the kit if you cancel."
             }
           ]
         },
         "postParagraphs": [
-          "The 200 Mbps plan is the one many comparisons skip. At $59.50 in Nevada it includes professional installation at $0, while the optional installation on 100 Mbps costs $99. The promotional price has no stated duration, so do not multiply it by 12 without checking your own order.",
-          "Work out the cost before any reward. Through our referral link, Starlink gives US$ 100 in the US and £ 40 in the UK after two months of subscription, as credit on the bill. See the [Starlink referral page](/en/coupons/starlink)."
+          "The 200 Mbps plan is the one many comparisons skip. In Carson City it costs $85 a month, and professional installation is $49, against $99 on the 100 Mbps plan. Max is the only plan with $0 installation. The monthly price has no stated duration, so do not assume it stays the same for 12 months without checking your own order.",
+          "Work out the cost before any reward. Through our referral link, Starlink gives US$ 100 in the US and £ 40 in the UK as a credit on the bill, after two full paid billing cycles. Confirm it on your order. See the [Starlink referral page](/en/coupons/starlink)."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-us-planos-nevada-100mbps.webp",
           "alt": "Starlink residential order screen for Nevada showing the 100 Mbps, 200 Mbps and Max tabs and $0 hardware rental",
-          "caption": "Official order screen in Nevada, checked on November 23, 2026: 100 Mbps at $38.50 a month and a $0 rental kit.",
+          "caption": "Order screen from an earlier promotion: Residential 100 Mbps in Nevada with a $0 rental kit.",
           "objectFit": "portrait",
           "aspectRatio": 0.7159
         }
@@ -293139,7 +293138,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Rental kit and leaving",
         "paragraphs": [
           "The kit on the order pages we read is a rental, and you have to return it if you cancel. The US page says there is no fixed duration and that prices can change with 30 days’ notice; the UK page says no contracts. In both, the 30-day window lets you cancel and return the kit.",
-          "Opening the order costs nothing: prices, discounts and availability only appear once you enter your address on starlink.com. The referral only counts when the order is placed through a referral link, before you pay, on starlink.com, and not on a marketplace. The [contract, cancellation and refund guide](/en/reviews/starlink-contract-cancel-refund) covers the return rules."
+          "Opening the order costs nothing: prices and availability only appear once you enter your address on starlink.com. The referral only counts when the order is placed through a referral link, before you pay, on starlink.com, and not on a marketplace. The [contract, cancellation and refund guide](/en/reviews/starlink-contract-cancel-refund) covers the return rules."
         ],
         "links": [
           {
@@ -293152,19 +293151,19 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Practical, contract and support limitations",
         "paragraphs": [
-          "Hardware return rules and non-fixed monthly pricing are Starlink’s main contractual limits after the 30-day trial window. On the Nevada and London order pages we read, there is no 12-month contract, but the kit is a rental you must return undamaged if you cancel. Promotional monthly rates also have no fixed duration or permanent price lock, so save a screenshot of your order summary before paying to compare with every bill.",
+          "Hardware return rules and non-fixed monthly pricing are Starlink’s main contractual limits after the 30-day trial window. On the Carson City and Exeter order pages we read, there is no 12-month contract, but the kit is a rental you must return undamaged if you cancel. The monthly price also has no fixed duration or permanent price lock, so save a screenshot of your order summary before paying to compare with every bill.",
           "On support and daily operation, there are clear practical constraints as well. Support tickets, billing disputes and kit returns are handled digitally through your Starlink account on the website or in the app, so keep your order number, cancellation date and case number if an invoice differs from your order. In operation, the dish requires an unobstructed view of the sky and drops out when branches or roofs block it, slows down temporarily in very heavy rain or storms, and stops during power cuts unless backed by a UPS or portable power station. For customer feedback on billing and support, see [our reading of Starlink on Trustpilot](/en/reviews/starlink-trustpilot-reviews)."
         ]
       },
       {
         "heading": "Frequently asked questions",
         "bullets": [
-          "Does Starlink have a discount coupon? No. Starlink has no coupon: through Cecília's referral link, the person who subscribes gets US$ 100 in the US (£ 40 in the UK) after two months of subscription, as credit on the bill, and the person who referred gets the same amount.",
+          "Does Starlink have a discount coupon? No. Starlink has no coupon: through Cecília's referral link, the person who subscribes gets US$ 100 in the US (£ 40 in the UK) as credit on the bill, after two full paid billing cycles, and the person who referred gets the same amount.",
           "Is Starlink worth it in a city? Yes, where local fiber drops often or delivers far below what you pay for, as long as you have open sky (that was our case); if your current fiber is cheap and stable, it tends to win on cost.",
           "Is Starlink better than fiber? On peak speed and latency, healthy fiber usually has the edge. On continuity against local outages and cables cut in the street, Starlink helps because it is a route independent of the local provider.",
           "Is Starlink good for gaming? Test the latency and the interruptions at your own address. The typical range Starlink publishes is a general reference.",
           "Is Starlink unlimited? Starlink advertises unlimited data on residential plans. Check the speed limits of the plan shown on your order.",
-          "How much does Starlink cost per month? In Nevada, Residential 100 Mbps was $38.50, 200 Mbps was $59.50 and Max was $91 a month with the offer; the standard prices are $55, $85 and $130. In London they were £40, £60 and £80. The price changes with the address.",
+          "How much does Starlink cost per month? In Carson City, Residential 100 Mbps is $55, 200 Mbps is $85 and Max is $130 a month, with no promotion. In Exeter they are £40, £60 and £80. The price changes with the address.",
           "Can I use Starlink as a backup for my fiber? Yes. With a Dual-WAN router with failover, Starlink takes over when the fiber drops; without one, you can switch networks by hand. Check Starlink support for what your model needs for bypass mode."
         ]
       }
@@ -293230,11 +293229,11 @@ const reviewsChunk2: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "In Nevada and London the Starlink kit is a $0 rental with no contract, and you return it if you cancel. See the three plans, the 30-day refund and how to cancel.",
+    "description": "On the US and UK order pages we read, the Starlink kit is a $0 rental with no contract, and you return it if you cancel. See the three plans, the 30-day refund and how to cancel.",
     "metaDescription": "Starlink in the US and UK: no contract, a $0 rental kit you return if you cancel, a 30-day refund and the steps to cancel from your account.",
     "publishedAt": "November 20, 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -293246,8 +293245,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quick answer",
         "paragraphs": [
-          "On the order pages we read for Nevada and London, [Starlink](/en/coupons/starlink) had no contract: the kit is a rental at $0 upfront and $0 a month (£0 in the UK), and you return it if you cancel. The monthly prices shown are promotional and have no fixed duration, and Starlink may update pricing with 30 days' notice. If you cancel and return the kit undamaged within 30 days of the payment due date, the offer refunds the kit and the first month. It is not the same everywhere: in Brazil and Mexico, a subsidised kit can come with a 12-month term.",
-          "New customers can get a $100 bill credit in the US or £40 in the UK. Open our referral link before you order, check that the reward is shown, and keep your eligible subscription paid and active for two full billing cycles."
+          "On the order pages we read for Carson City (US) and Exeter (UK), [Starlink](/en/coupons/starlink) had no contract: the kit is a rental at $0 upfront and $0 a month (£0 in the UK), and you return it if you cancel. The monthly prices shown are the regular ones and have no fixed duration, and Starlink may update pricing with 30 days' notice. If you cancel and return the kit undamaged within 30 days of the payment due date, the offer refunds the kit and the first month. It is not the same everywhere: in Brazil and Mexico, a subsidised kit can come with a 12-month term.",
+          "New customers can get a $100 bill credit in the US or £40 in the UK. Open our referral link before you order, check that the reward is shown, and keep your eligible subscription paid and active for two full billing cycles. Confirm the reward on your order."
         ],
         "links": [
           {
@@ -293260,22 +293259,22 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "United States: three plans, one rental model",
         "paragraphs": [
-          "On the Nevada order page we read on November 23, 2026, Residential 100 Mbps was $38.50 a month: the regular $55 a month minus a $16.50 promotional adjustment of 30%. It comes with a Starlink V5 and a Router Mini as a rental. The $349 rental kit is credited back at checkout, so the hardware is $0 upfront and $0 a month. Professional installation is optional at $99.",
-          "Residential 200 Mbps was $59.50 a month (regular $85, minus $25.50), with a Starlink V4 and a Router 4 as a rental and free professional installation. Max was $91 a month (regular $130, minus $39), with a Standard 4 X and an extra Router Mini as a rental, also with free installation. On all three, $20 plus taxes was due today for shipping.",
+          "On the Carson City, Nevada order page, Residential 100 Mbps is $55 a month. It comes with a Starlink V5 and a Router Mini as a rental. The $349 rental kit is credited back at checkout, so the hardware is $0 upfront and $0 a month. Professional installation is optional at $99.",
+          "Residential 200 Mbps is $85 a month, with a Standard 4 X as a rental and professional installation at $49. Max is $130 a month, with a Standard 4 X and an extra Router Mini as a rental, and free installation. On all three, $21.52 is due today.",
           "The page is explicit about the exit: if you cancel service, you will have to return your Starlink hardware rental. We did not see an early cancellation fee, and the FAQ on the order summary says the stated monthly price does not have a fixed duration and that Starlink may update pricing with 30 days' notice."
         ],
         "images": [
           {
             "src": "/images/reviews/starlink/starlink-us-planos-nevada-100mbps.webp",
             "alt": "Starlink order page for Nevada, USA, on the 100 Mbps tab: $38.50 a month, a Starlink V5 with a Router Mini and the note about returning the hardware rental",
-            "caption": "Nevada, USA, checked November 23, 2026: Residential 100 Mbps at $38.50 a month and a hardware rental at $0 upfront and $0 a month.",
+            "caption": "Capture from an earlier promotion, Nevada, USA: Residential 100 Mbps with a hardware rental at $0 upfront and $0 a month.",
             "objectFit": "portrait",
             "aspectRatio": 0.7159
           },
           {
             "src": "/images/reviews/starlink/starlink-us-order-summary-100mbps.webp",
             "alt": "Starlink order summary in the US for 100 Mbps with $55 minus $16.50, a $349 rental kit credited back and $20 plus taxes due today",
-            "caption": "Order summary for 100 Mbps in the US, checked November 23, 2026: $55 a month minus $16.50, Rental Kit $349 credited back, $20 plus taxes today.",
+            "caption": "Capture from an earlier promotion: order summary for 100 Mbps in the US, with Rental Kit $349 credited back.",
             "objectFit": "portrait",
             "aspectRatio": 0.3732
           }
@@ -293284,12 +293283,12 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "United Kingdom: no contracts, same rental idea",
         "paragraphs": [
-          "For an address in Westminster, London, the page said \"No contracts\". Residential 100 Mbps was £40 a month with a Mini Rental and a Router Mini at £0, 200 Mbps was £60 and Max was £80, both with a Standard 4 at £0. We saw no promotional discount in the UK order summary. Shipping was £19, and professional installation is optional at £74 on 100 and 200 Mbps and free on Max. As in the US, you return the rented hardware if you cancel."
+          "For an address in Exeter, England, the page said \"No contracts\". Residential 100 Mbps was £40 a month, 200 Mbps was £60 and Max was £80, all three with a Standard 4 at £0. £19 was due today, and professional installation is optional at £74 on 100 and 200 Mbps and free on Max. As in the US, you return the rented hardware if you cancel."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-uk-order-summary-100mbps.webp",
           "alt": "Starlink order summary in the UK for 100 Mbps at £40 a month with the Mini Rental and Router Mini at £0 and £19 due today",
-          "caption": "London, UK, checked 23 November 2026: £40 a month, Mini Rental £0, Router Mini £0 and £19 due today.",
+          "caption": "Capture from an earlier promotion, UK: £40 a month, Mini Rental £0, Router Mini £0 and £19 due today.",
           "objectFit": "portrait",
           "aspectRatio": 0.6543
         }
@@ -293300,11 +293299,11 @@ const reviewsChunk2: unknown[] = [
           "The table puts together what each page showed. It is a snapshot of one address in each country, not a rule for the whole country."
         ],
         "comparisonTable": {
-          "caption": "Values as shown on each order page. The 30% promotion in the US ran through the end of November.",
+          "caption": "Regular monthly prices, with no promotion, as shown on each order page.",
           "headers": [
             "What the page showed",
-            "United States (Nevada)",
-            "United Kingdom (London)"
+            "United States (Carson City)",
+            "United Kingdom (Exeter)"
           ],
           "rows": [
             [
@@ -293314,17 +293313,17 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "100 Mbps per month",
-              "$38.50 ($55 regular)",
+              "$55",
               "£40"
             ],
             [
               "200 Mbps per month",
-              "$59.50 ($85 regular)",
+              "$85",
               "£60"
             ],
             [
               "Max per month",
-              "$91 ($130 regular)",
+              "$130",
               "£80"
             ],
             [
@@ -293333,17 +293332,17 @@ const reviewsChunk2: unknown[] = [
               "£0 upfront and £0 a month"
             ],
             [
-              "Shipping today",
-              "$20 plus taxes",
+              "Due today",
+              "$21.52",
               "£19"
             ],
             [
               "Professional installation",
-              "$99 optional on 100 Mbps, free on 200 Mbps and Max",
+              "$99 optional on 100 Mbps, $49 on 200 Mbps, free on Max",
               "£74 optional on 100 and 200 Mbps, free on Max"
             ],
             [
-              "Referral credit after two months of service",
+              "Referral credit after two full paid billing cycles",
               "$100",
               "£40"
             ]
@@ -293394,15 +293393,15 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "Promotional price and plan changes",
+        "heading": "Monthly price and plan changes",
         "paragraphs": [
-          "The prices on the order pages were 30% off the regular monthly price in the places we checked, offered through the end of November. The page says the stated monthly price does not have a fixed duration and that Starlink may update pricing with 30 days' notice. Cancelling or changing plan can also end a promotional price, so read the terms on your order before you change anything."
+          "The prices on the order pages were the regular monthly prices, with no promotion, in the places we checked. The page says the stated monthly price does not have a fixed duration and that Starlink may update pricing with 30 days' notice. In campaigns for new customers, some addresses get a discount on the first monthly bills; see our [current offer guide](/en/reviews/starlink-black-friday-deal). Cancelling or changing plan can end that discount, so read the terms on your order before you change anything."
         ]
       },
       {
         "heading": "Before you pay: check your order",
         "paragraphs": [
-          "The referral only counts if the order starts from a referral link, opened before you pay and on starlink.com. After the payment, or on a marketplace, it cannot be added. Opening the link commits you to nothing: your address shows which model applies to you, and the 30 days cover the test. The referral credit is $100 in the US and £40 in the UK, lands on your bill after two months of service and does not lower the price of the kit."
+          "The referral only counts if the order starts from a referral link, opened before you pay and on starlink.com. After the payment, or on a marketplace, it cannot be added. Opening the link commits you to nothing: your address shows which model applies to you, and the 30 days cover the test. The referral credit is $100 in the US and £40 in the UK, lands on your bill after two full paid billing cycles, has to be confirmed on your order and does not lower the price of the kit."
         ],
         "checklist": {
           "title": "Before you pay",
@@ -293425,8 +293424,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Frequently asked questions",
         "bullets": [
-          "Does Starlink have a discount code? No. Starlink has no coupon: through Cecília's referral link, a new subscriber gets $100 in the US and £40 in the UK after two months of service, as a credit on the bill, and the person who referred gets the same amount.",
-          "Does Starlink have a contract? On the pages we read in Nevada and London, no: the kit was a rental at $0 upfront and $0 a month, and the UK page said \"No contracts\". In Brazil and Mexico, a subsidised kit can carry a 12-month term. Confirm the terms on the summary of your own order.",
+          "Does Starlink have a discount code? No. Starlink has no coupon: through Cecília's referral link, a new subscriber gets $100 in the US and £40 in the UK after two full paid billing cycles, as a credit on the bill, and the person who referred gets the same amount.",
+          "Does Starlink have a contract? On the pages we read in Carson City and Exeter, no: the kit was a rental at $0 upfront and $0 a month, and the UK page said \"No contracts\". In Brazil and Mexico, a subsidised kit can carry a 12-month term. Confirm the terms on the summary of your own order.",
           "What is the fee to cancel Starlink? We did not see an early cancellation fee on the US and UK pages. You do have to return the rented hardware if you cancel. Check the summary of your order before you confirm.",
           "Can I cancel Starlink at any time? You can request it from your account. Cancelling stops future charges, and you have to return the rented hardware.",
           "Do I have to send the Starlink kit back? Yes. The page says that if you cancel service, you will have to return your Starlink hardware rental.",
@@ -293499,7 +293498,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "See how to recognize the official Starlink site, spot look-alike profiles on Trustpilot and check the list of authorized retailers.",
     "publishedAt": "November 20, 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -293546,7 +293545,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-us-planos-nevada-100mbps.webp",
           "alt": "Official Starlink residential order screen on starlink.com for Nevada, US",
-          "caption": "Official order screen on starlink.com for a Nevada address, checked on November 23, 2026.",
+          "caption": "Capture from an earlier promotion: official order screen on starlink.com for a Nevada address.",
           "objectFit": "portrait",
           "aspectRatio": 0.7159
         }
@@ -293628,7 +293627,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Frequently asked questions",
         "bullets": [
-          "Does Starlink have a coupon? No. Starlink has no coupon code: through Cecília's referral link, a new subscriber gets US$ 100 in the US (£ 40 in the UK) after two months of service, as a credit on the bill, and the person who referred gets the same amount.",
+          "Does Starlink have a coupon? No. Starlink has no coupon code: through Cecília's referral link, a new subscriber gets US$ 100 in the US (£ 40 in the UK) as a credit on the bill, after two full paid billing cycles, and the person who referred gets the same amount.",
           "Is Starlink legit? Yes, Starlink is SpaceX's official satellite internet service. To buy safely, check that you are on starlink.com, or verify the seller on Starlink's list of authorized retailers before you pay.",
           "What is the official Starlink website? The official site is starlink.com.",
           "How do I confirm that a seller is authorized? See the Starlink list of authorized retailers and check who the seller of the listing is before you pay.",
@@ -293700,7 +293699,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink on Trustpilot: a 1.6 TrustScore from 879 reviews on an unclaimed profile. See what recent one-star and five-star reviews say.",
     "publishedAt": "November 20, 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -293862,7 +293861,7 @@ const reviewsChunk2: unknown[] = [
           {
             "src": "/images/reviews/starlink/starlink-us-planos-nevada-100mbps.webp",
             "alt": "Starlink plans screen for Nevada, United States: Residential 100 Mbps at $38.50 a month, with the V5 dish and Router Mini at $0 as a rental",
-            "caption": "Nevada, 100 Mbps plan: monthly price, the $0 rental kit and the note to return the rented hardware. The kind of screen worth saving. Read on November 23, 2026.",
+            "caption": "Nevada, 100 Mbps plan: monthly price, the $0 rental kit and the note to return the rented hardware. Capture from an earlier promotion; it is the kind of screen worth saving.",
             "objectFit": "portrait",
             "aspectRatio": 0.7159
           },
@@ -293901,7 +293900,7 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "Before you subscribe, check the site and the terms. How to recognize the official site and the look-alike profiles is in [is Starlink legit?](/en/reviews/is-starlink-legit).",
           "Opening the order commits you to nothing: plan, price, availability and contract terms only show after you enter your address. Starlink’s 30-day policy describes a refund if you cancel and return the kit undamaged within that window, as stated on your order; on a subsidized kit with a contract, check whether a fee applies after the 30 days.",
-          "The [Starlink referral](/en/coupons/starlink) page has the link and the program rules. A referral is not a coupon: the reward arrives as a bill credit after two months of subscription, and the Priority, Enterprise and Commercial plans do not earn it."
+          "The [Starlink referral](/en/coupons/starlink) page has the link and the program rules. A referral is not a coupon: the reward arrives as a bill credit after two full paid billing cycles, and the Priority, Enterprise and Commercial plans do not earn it."
         ],
         "emphasis": "On the numbers in the table, for anyone who has no good internet option at their address, subscribing is reasonable once plan, kit, tax and contract are checked on starlink.com for that address, because the 1.6 reflects support, billing and price complaints more than signal quality.",
         "links": [
@@ -293915,7 +293914,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Frequently asked questions",
         "bullets": [
-          "Does Starlink have a discount code? No. Starlink has no coupon: through Cecília’s referral link, a new subscriber receives US$ 100 in the United States (£ 40 in the United Kingdom) after two months of subscription, as a credit on the bill, and the person who referred gets the same amount.",
+          "Does Starlink have a discount code? No. Starlink has no coupon: through Cecília’s referral link, a new subscriber receives US$ 100 in the United States (£ 40 in the United Kingdom) as a credit on the bill, after two full paid billing cycles, and the person who referred gets the same amount.",
           "What is Starlink’s score on Trustpilot? The starlink.com profile has a TrustScore of 1.6 from 879 reviews, and 71% of them are one star.",
           "Why is the score so low? The profile is unclaimed, with no paid plan, no review invitations and no replies from the company, so it gathers mostly people who had a problem. In our reading of the 40 most recent one-star reviews, support, dropped connections, price increases and billing led the complaints.",
           "Which Starlink profile should I check? Look for the profile whose domain is starlink.com. Others use the name with different domains.",
@@ -293983,11 +293982,11 @@ const reviewsChunk2: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "Usa nuestro enlace al contratar Starlink. La referencia de noviembre es 45 € en España o 700 pesos en México. Confirma el importe en tu pedido.",
-    "metaDescription": "Usa nuestro enlace al contratar Starlink. La referencia de noviembre es 45 € en España o 700 pesos en México. Confirma el importe en tu pedido.",
+    "description": "Usa nuestro enlace al contratar Starlink. La referencia es 45 € en España o 700 pesos en México. Confirma el importe en tu pedido.",
+    "metaDescription": "Usa nuestro enlace al contratar Starlink. La referencia es 45 € en España o 700 pesos en México. Confirma el importe en tu pedido.",
     "publishedAt": "20 de noviembre de 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -293999,7 +293998,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Respuesta rápida",
         "paragraphs": [
-          "En tu primera suscripción elegible puedes recibir crédito en la factura. Las referencias de noviembre son 45 € en España y 700 pesos en México. Abre nuestro enlace, confirma el importe en el pedido y mantén el plan activo y al día durante dos ciclos completos."
+          "En tu primera suscripción elegible puedes recibir crédito en la factura. Las referencias son 45 € en España y 700 pesos en México. Abre nuestro enlace, confirma el importe en el pedido y mantén el plan activo y al día durante dos ciclos completos."
         ],
         "links": [
           {
@@ -294014,17 +294013,17 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "Si entras en starlink.com por tu cuenta, el equipo y la mensualidad cuestan lo mismo que con el enlace. La diferencia son los 45 € que dejarías sin cobrar. El crédito no baja el precio del kit el día del pedido: llega a tu factura después de dos ciclos mensuales completos y pagados.",
           "Las cifras de abajo salen de direcciones de referencia. En tu dirección, el precio, el kit y las condiciones pueden ser otros, y solo el pedido los muestra.",
-          "La referencia de 700 pesos en México figura en el relevamiento de noviembre de SatNet Watch. El importe de tu pedido es el que cuenta."
+          "La referencia de 700 pesos en México figura en el relevamiento de SatNet Watch. El importe de tu pedido es el que cuenta."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-es-planos-madrid.webp",
           "alt": "Página de pedido de Starlink para Madrid con el plan Residencial de 100 Mbps a 24,50 € al mes, 0 € de hardware y el aviso de devolver el kit alquilado",
-          "caption": "Madrid: pestañas de planes del pedido, consulta del 23 de noviembre de 2026.",
+          "caption": "Captura de una promoción anterior de Madrid: pestañas de planes del pedido.",
           "objectFit": "portrait",
           "aspectRatio": 0.622
         },
         "comparisonTable": {
-          "caption": "Precios leídos en starlink.com el 23 de noviembre de 2026, sin completar ninguna compra. Incluyen la promoción del 30 %; Starlink indica que el precio mensual no tiene duración fija y puede cambiar con 30 días de aviso. El crédito no es un descuento al pagar: llega tras dos ciclos completos.",
+          "caption": "Precios sin promoción, leídos en starlink.com en direcciones de referencia, sin completar ninguna compra. Starlink indica que el precio mensual no tiene duración fija y puede cambiar con 30 días de aviso. El crédito no es un descuento al pagar: llega tras dos ciclos completos.",
           "headers": [
             "Escenario leído en starlink.com",
             "Sin enlace de referido",
@@ -294034,21 +294033,21 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "España, Residencial 100 Mbps (Madrid)",
-              "24,50 €/mes (35 € sin promoción), 0 € de alquiler, 19 € hoy",
+              "35 €/mes, 0 € de alquiler, 19 € hoy",
               "Mismo pedido + 45 € de crédito tras 2 ciclos pagados",
-              "Casi 2 meses del plan de 100 Mbps y más del doble del envío"
+              "Más de 1 mes del plan de 100 Mbps y más del doble del envío"
             ],
             [
               "España, Residencial 200 Mbps (Madrid)",
-              "31,50 €/mes (45 €), 0 € de alquiler",
+              "45 €/mes, 0 € de alquiler",
               "Mismo pedido + 45 € de crédito",
-              "Más de 1 mes del plan de 200 Mbps"
+              "Una mensualidad del plan de 200 Mbps"
             ],
             [
               "España, Residencial Máx. (Madrid)",
-              "45,50 €/mes (65 €), 0 € de alquiler",
+              "65 €/mes, 0 € de alquiler",
               "Mismo pedido + 45 € de crédito",
-              "Casi 1 mes del plan Máx."
+              "Más de la mitad de una mensualidad del plan Máx."
             ],
             [
               "México (CDMX), Residencial Max",
@@ -294069,8 +294068,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "0 €, se devuelve si cancelas"
                 },
                 {
-                  "label": "Mensualidad con la promoción",
-                  "value": "24,50 €/mes"
+                  "label": "Mensualidad del plan",
+                  "value": "35 €/mes"
                 },
                 {
                   "label": "Crédito de referido tras 2 ciclos pagados",
@@ -294079,7 +294078,7 @@ const reviewsChunk2: unknown[] = [
                 }
               ],
               "totalLabel": "Crédito frente a la mensualidad",
-              "totalValue": "Casi 2 mensualidades cubiertas",
+              "totalValue": "Una mensualidad y 10 € más",
               "note": "Pagas lo mismo que en la web y mantienes los 30 días de prueba."
             },
             {
@@ -294090,8 +294089,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "0 €, se devuelve si cancelas"
                 },
                 {
-                  "label": "Mensualidad con la promoción",
-                  "value": "31,50 €/mes"
+                  "label": "Mensualidad del plan",
+                  "value": "45 €/mes"
                 },
                 {
                   "label": "Crédito de referido tras 2 ciclos pagados",
@@ -294100,7 +294099,7 @@ const reviewsChunk2: unknown[] = [
                 }
               ],
               "totalLabel": "Crédito frente a la mensualidad",
-              "totalValue": "Más de 1 mes cubierto",
+              "totalValue": "Una mensualidad cubierta",
               "note": "Hoy se pagan 19 € de envío; el crédito llega después, no en la cesta."
             },
             {
@@ -294225,15 +294224,15 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "¿Y la oferta de Black Friday?",
+        "heading": "Promociones y el crédito del referido",
         "paragraphs": [
-          "En España, el pedido que consultamos mostraba un 30 % de descuento en los planes de servicio, para contratar antes del 30 de noviembre. Mira el [cálculo del Black Friday de Starlink](/es/reviews/starlink-black-friday-oferta) y comprueba la oferta de tu dirección.",
-          "En el resumen del pedido de Madrid con el plan de 100 Mbps, Starlink mostró 35 € menos 10,50 € (30 %), el kit Mini X alquilado a 0 € y 19 € a pagar hoy. Si lo que te preocupa es la permanencia, lee la [guía de permanencia y cancelación de Starlink](/es/reviews/starlink-permanencia-cancelar) y [si Starlink merece la pena](/es/reviews/starlink-vale-la-pena)."
+          "En campañas para clientes nuevos, algunas direcciones tienen descuento en las primeras mensualidades. Mira la [guía de la oferta actual](/es/reviews/starlink-black-friday-oferta) para saber qué vale en tu dirección.",
+          "El crédito del referido y el descuento son cosas separadas: el crédito entra en la factura tras dos ciclos pagados y el descuento aparece en el pedido. Si lo que te preocupa es la permanencia, lee la [guía de permanencia y cancelación de Starlink](/es/reviews/starlink-permanencia-cancelar) y [si Starlink merece la pena](/es/reviews/starlink-vale-la-pena)."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-es-resumen-madrid.webp",
           "alt": "Resumen del pedido de Starlink para Madrid: 35 € menos 10,50 €, kit Mini X a 0 € y 19 € a pagar hoy",
-          "caption": "Madrid: resumen del pedido del plan Residencial de 100 Mbps, consulta del 23 de noviembre de 2026.",
+          "caption": "Captura de una promoción anterior: resumen del pedido de Madrid del plan Residencial de 100 Mbps.",
           "objectFit": "portrait",
           "aspectRatio": 0.726
         }
@@ -294248,7 +294247,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Preguntas frecuentes",
         "bullets": [
-          "¿Tiene Starlink un cupón de descuento? No. Starlink no tiene cupón: con el enlace de referido de Cecília, quien se suscribe recibe 45 € en España tras dos meses de suscripción, como crédito en la factura, y quien invitó recibe el mismo valor.",
+          "¿Tiene Starlink un cupón de descuento? No. Starlink no tiene cupón: con el enlace de referido de Cecília, quien se suscribe recibe 45 € en España como crédito en la factura, tras dos ciclos mensuales pagados, y quien invitó recibe el mismo valor.",
           "¿Cómo funciona el referido de Starlink? Haz el pedido en starlink.com a través del enlace. Comprueba el referido aplicado, activa el kit y mantén el servicio elegible al día durante dos ciclos mensuales completos.",
           "¿Cuánto vale el referido de Starlink? Depende del país y aparece en tu pedido. Compruébalo antes de pagar.",
           "¿Cuándo llega la recompensa de Starlink? El centro de ayuda indica que la emisión puede empezar a partir de 60 días desde la activación, si el referido cumple las condiciones del programa.",
@@ -294323,7 +294322,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Black Friday y Cyber Monday Starlink 2026 en España y México: planes residenciales, kit en alquiler o compra y cómo sumar el crédito por referido.",
     "publishedAt": "20 de noviembre de 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -294335,8 +294334,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Respuesta rápida",
         "paragraphs": [
-          "Del Black Friday al Cyber Monday (lectura del 28 de noviembre de 2026; cierre oficial el 1 de diciembre de 2026 a las 08:00 UTC, anunciado hasta el 30 de noviembre en portada), [Starlink](/es/coupons/starlink) aplica un 50 % de descuento durante los primeros 6 meses en planes Residencial para nuevos clientes en zonas seleccionadas de España, México y Chile. En España (Teruel), el plan de 100 Mbps bajó a 17,50 €/mes con kit en alquiler a 0 € y 19 € de envío hoy.",
-          "Entrando desde nuestro enlace de referido, los nuevos clientes elegibles suman un crédito en factura tras pagar dos ciclos mensuales completos (45 € en España y referencia de 700 MXN en México, siempre según el importe mostrado en tu pedido), sin descontar el envío inicial. Comprueba tu dirección abajo y mira nuestra [prueba real en casa de Starlink Mini X con Router Mini](/es/reviews/starlink-mini-x-prueba-en-casa-primeras-impresiones)."
+          "La Black Friday de [Starlink](/es/coupons/starlink) ya terminó, pero Starlink abrió una oferta aparte de fin de año: en zonas seleccionadas de España y México, los clientes nuevos pagan la mitad de la mensualidad durante 6 meses si contratan hasta el 26 de diciembre de 2026. Con nuestro enlace de referido puedes recibir además un crédito en factura (45 € en España y 700 MXN de referencia en México, según el importe de tu pedido) tras pagar dos ciclos mensuales completos. Confirma siempre el aviso verde de referido antes de pagar."
         ],
         "links": [
           {
@@ -294349,12 +294347,12 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Planes en España: 6 meses al 50 % y cuenta de 12 meses",
         "paragraphs": [
-          "El 28 de noviembre de 2026 leímos el pedido oficial en España (Plaza del Torico, Teruel), donde apareció el aviso literal “50% de descuento en los planes Residencial. Oferta disponible solo del Black Friday al Cyber Monday. Descuento disponible durante los primeros seis meses”. El Residencial 100 Mbps quedó en 17,50 €/mes los primeros 6 meses (35 €/mes después), el 200 Mbps en 22,50 €/mes (45 €/mes después) y el Máx. en 32,50 €/mes (65 €/mes después, con instalación profesional a 0 € y Router Mini opcional a 0 €), todos con kit en alquiler a 0 € y 19 € de envío hoy.",
-          "Como el crédito de referido en España (45 €) llega tras completar dos ciclos mensuales pagados y a partir del séptimo mes vuelve la cuota normal, conviene mirar ambas cuentas para el 100 Mbps: envío más las dos primeras cuotas suman 54 € antes de recibir los 45 € de crédito, y el primer año completo (19 € + 105 € de 6 meses al 50 % + 210 € de 6 meses normales) suma 334 € sin enlace o 289 € descontando los 45 €."
+          "En Madrid (Puerta del Sol), el pedido oficial muestra la oferta de fin de año. El Residencial 100 Mbps queda en 17,50 €/mes los primeros 6 meses (35 €/mes después), el 200 Mbps en 22,50 €/mes (45 €/mes después) y el Máx. en 32,50 €/mes (65 €/mes después). El kit va en alquiler a 0 € (Mini X en el 100 Mbps y Standard 4 en el 200 Mbps y en el Máx.) y hoy se pagan 19 € de envío. La instalación profesional cuesta 172 € en el 100 Mbps y es gratis en el Máx., donde además el Router Mini es opcional a 0 €.",
+          "Como el crédito de referido en España (45 €) llega tras completar dos ciclos mensuales pagados y a partir del séptimo mes vuelve la cuota normal, conviene mirar ambas cuentas para el 100 Mbps: el envío más las dos primeras cuotas suman 54 € antes de recibir los 45 € de crédito, y el primer año completo (19 € + 105 € de 6 meses al 50 % + 210 € de 6 meses normales) suma 334 € sin enlace o 289 € descontando los 45 €."
         ],
         "comparisonTable": {
           "headers": [
-            "Pedido en España (Teruel)",
+            "Pedido en España (Madrid)",
             "Meses 1 a 6 (50 %)",
             "Desde el mes 7 (tarifa normal)"
           ],
@@ -294390,7 +294388,7 @@ const reviewsChunk2: unknown[] = [
               "-"
             ]
           ],
-          "caption": "Cifras leídas en starlink.com para Teruel (España). El descuento del 50 % cubre los primeros seis meses en pedidos elegibles realizados antes del cierre del Cyber Monday."
+          "caption": "Cifras leídas en starlink.com para Madrid (España), sin enlace de referido. El descuento del 50 % cubre los seis primeros meses en pedidos elegibles dentro del plazo de la oferta de fin de año."
         },
         "simulator": {
           "title": "Simulador: 2 ciclos y 12 meses en España (100 Mbps)",
@@ -294463,7 +294461,7 @@ const reviewsChunk2: unknown[] = [
         "postParagraphs": [
           "En España también aparece Klarna como opción para fraccionar pagos cuando aplica compra de accesorios. Si dudas sobre el alcance Wi-Fi real del equipo compacto, revisa nuestra [prueba en casa de Starlink Mini X con Router Mini](/es/reviews/starlink-mini-x-prueba-en-casa-primeras-impresiones)."
         ],
-        "emphasis": "En la cotización de España (Teruel), 100 Mbps supone 19 € hoy y 17,50 €/mes durante seis meses (54 € entre envío y los dos primeros recibos antes de recibir los 45 € de crédito, y 289 € netos en los 12 meses completos).",
+        "emphasis": "En la cotización de España (Madrid), 100 Mbps supone 19 € hoy y 17,50 €/mes durante seis meses (54 € entre envío y los dos primeros recibos antes de recibir los 45 € de crédito, y 289 € netos en los 12 meses completos).",
         "links": [
           {
             "label": "Comprobar el precio y el bono en mi dirección",
@@ -294481,21 +294479,21 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-order-referral-applied-en.webp",
           "alt": "Pantalla de pedido en el sitio oficial de Starlink con el mensaje Referral Code Applied, que indica que al registrarte con este código tú y tu amigo recibís 100 dólares cada uno, en efectivo o crédito de servicio",
-          "caption": "Pedido en el sitio oficial con el enlace de referido aplicado (ejemplo de EE. UU.; en España el importe lo ves en tu pedido).",
+          "caption": "Captura de una promoción anterior: pedido en el sitio oficial con el enlace de referido aplicado (ejemplo de EE. UU.; en España el importe lo ves en tu pedido).",
           "aspectRatio": 0.8747,
           "objectFit": "contain"
         }
       },
       {
-        "heading": "¿Vale la oferta en España, México y Chile?",
+        "heading": "¿Vale la oferta en España y México?",
         "paragraphs": [
-          "Según el artículo oficial de soporte de Starlink, la promoción del 50 % durante los primeros 6 meses incluye zonas seleccionadas de España, México y Chile hasta el 1 de diciembre de 2026 a las 08:00 UTC. Aun dentro del mismo país, los planes y el modo de entrega del equipo cambian según la dirección exacta.",
-          "En México, por ejemplo, el equipo suele venderse en compra y no en alquiler (en nuestra consulta previa del 23 de noviembre en Ciudad de México, antes del salto al 50 %, el Standard 4 X conllevaba compromiso de 12 meses y el Kit Mini salía sin permanencia; verifica tu código postal hoy para ver la cuota rebajada al 50 % y confirma el bono de referencia de 700 MXN en pantalla). La captura de Madrid de abajo corresponde a la lectura previa del 23 de noviembre (cuando el descuento aún era del 30 %)."
+          "Según el artículo de soporte de Starlink, la oferta de fin de año se aplica solo en zonas seleccionadas de España y México (entre otros países), y no en todo el país. Aun dentro del mismo país, los planes y el modo de entrega del equipo cambian según la dirección exacta.",
+          "En Ciudad de México solo aparece el plan Máx.: 1.485 MXN al mes, que durante los 6 primeros meses baja a 742,50 MXN, más 55 MXN de tasa regulatoria. Allí el equipo se compra y no se alquila: el Kit Mini sale a 2.303 MXN (2.999 menos 696) más 475 MXN de envío, es decir, 2.778 MXN hoy. La sección de preguntas del pedido menciona 12 meses, así que lee bien el resumen antes de pagar y confirma el bono de referido de 700 MXN en pantalla. La captura de Madrid de abajo es de una promoción anterior, cuando el descuento era del 30 %."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-es-planos-madrid.webp",
           "alt": "Pedido de Starlink para Madrid con los planes Residencial 100 Mbps, 200 Mbps y Máx., el precio con descuento y el aviso de devolver el hardware en alquiler",
-          "caption": "Pantalla previa de Madrid en la fase del 30 %, antes de pasar al 50 % por seis meses.",
+          "caption": "Captura de una promoción anterior de Madrid, con el 30 % de descuento.",
           "aspectRatio": 0.622,
           "objectFit": "portrait"
         }
@@ -294509,7 +294507,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-es-resumen-madrid.webp",
           "alt": "Resumen del pedido de Starlink en Madrid con descuento mensual, el kit Mini X a 0 € y 19 € a pagar hoy",
-          "caption": "Estructura del resumen de pedido en España con kit Mini X a 0 € y 19 € de envío (fase previa del 30 %).",
+          "caption": "Estructura del resumen de pedido en España con kit Mini X a 0 € y 19 € de envío (captura de una promoción anterior).",
           "aspectRatio": 0.726,
           "objectFit": "portrait"
         },
@@ -294524,7 +294522,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Después de los 6 meses: cómo proteger tu precio",
         "paragraphs": [
-          "El descuento del 50 % dura los primeros 6 meses para clientes nuevos que contraten antes del cierre del Cyber Monday (1 de diciembre de 2026 a las 08:00 UTC). Desde el séptimo mes se factura la tarifa estándar (35 €, 45 € o 65 € en España), sujeta a cambios con preaviso de 30 días.",
+          "Según las condiciones de la oferta de fin de año, el 50 % se aplica a las seis primeras mensualidades de los clientes nuevos que contraten hasta el 26 de diciembre de 2026 a las 23:59, hora del Pacífico (las 08:59 del 27 de diciembre en Madrid). También entra el kit comprado a un revendedor autorizado, si lo activas a tiempo. Desde el séptimo mes se factura la tarifa estándar (35 €, 45 € o 65 € en España), sujeta a cambios con preaviso de 30 días. Cambiar a un plan no residencial, pausar o cancelar hace perder el precio promocional.",
           "Guarda siempre una captura del resumen de tu pedido con el descuento de seis meses, las condiciones del equipo y el aviso verde del referido antes de pagar."
         ]
       },
@@ -294568,17 +294566,17 @@ const reviewsChunk2: unknown[] = [
         "heading": "Preguntas frecuentes",
         "bullets": [
           "¿Tiene Starlink cupón de descuento? No. Starlink funciona mediante enlaces de referido: al contratar como cliente nuevo desde el enlace de Cecília, recibes un crédito en factura tras dos ciclos mensuales pagados (45 € en España o referencia de 700 MXN en México, condicionado al importe que muestre tu pedido abierto desde el enlace antes de pagar), y quien invita recibe lo mismo.",
-          "¿Cuál es la oferta del Black Friday al Cyber Monday en Starlink? En zonas seleccionadas de España, México, Chile y otros mercados incluidos en las bases oficiales, los nuevos clientes de planes Residencial obtienen un 50 % de descuento mensual durante los primeros 6 meses.",
-          "¿Se suma el referido al 50 % de descuento? Funcionan como mecanismos separados: el 50 % rebaja los seis primeros meses y el crédito por referido se abona tras pagar dos ciclos completos. Como la lectura de precios del 28 de noviembre se hizo sin abrir el enlace de referido, verifica que tanto el descuento como el aviso verde del bono aparezcan en tu pedido antes de pagar.",
-          "¿Cuánto pago antes del crédito y cuánto suma el primer año en España? En la cotización de Teruel para 100 Mbps, el envío (19 €) y las dos primeras cuotas (17,50 € × 2) suman 54 € antes de recibir los 45 € de crédito; el año completo (6 meses al 50 % + 6 meses a 35 €) queda en 289 € netos con el referido (334 € sin enlace).",
+          "¿Cuál es la oferta actual de Starlink? El Black Friday y el Cyber Monday ya terminaron. Ahora Starlink tiene una oferta de fin de año: en zonas seleccionadas de España y México, los nuevos clientes de planes Residencial pagan el 50 % de la mensualidad durante los primeros 6 meses.",
+          "¿Se suma el referido a la oferta? Funcionan como mecanismos separados: el 50 % rebaja los seis primeros meses y el crédito por referido se abona tras pagar dos ciclos completos. Como los precios se leyeron sin abrir el enlace de referido, verifica que tanto el descuento como el aviso verde del bono aparezcan en tu pedido antes de pagar.",
+          "¿Cuánto pago antes del crédito y cuánto suma el primer año en España? En la cotización de Madrid para 100 Mbps, el envío (19 €) y las dos primeras cuotas (17,50 € × 2) suman 54 € antes de recibir los 45 € de crédito; el año completo (6 meses al 50 % + 6 meses a 35 €) queda en 289 € netos con el referido (334 € sin enlace).",
           "¿Tiene permanencia el kit en alquiler en España? No fija compromiso de 12 meses, pero exige devolver el equipo si cancelas el servicio; en México, cuando el equipo se compra con subsidio, revisa en el resumen si aplica plazo forzoso.",
           "¿Puedo probar Starlink durante 30 días? Sí. Si cancelas y devuelves el equipo sin daños dentro de los primeros 30 días, Starlink reembolsa el importe inicial.",
-          "¿Hasta cuándo dura la promoción? El 50 % por seis meses termina justo al cerrar el Cyber Monday (madrugada UTC hacia diciembre; en Japón y Corea rige otra oferta local del 50 % en plan y equipo), mientras que nuestro enlace de referido sigue activo todo el año mientras exista el programa oficial de Starlink."
+          "¿Hasta cuándo dura la oferta y hasta cuándo vale el enlace? El 50 % por seis meses vale para quien contrate dentro del plazo indicado al inicio de esta guía. Nuestro enlace de referido sigue activo mientras exista el programa oficial de referidos de Starlink."
         ]
       }
     ],
     "cta": {
-      "text": "Combina la promoción del Black Friday al Cyber Monday en zonas elegibles con la bonificación por referido en factura tras dos ciclos mensuales pagados al día (referencia de 45 € en España y 700 MXN en México; confírmala en pantalla). Consultar tu dirección es gratis y no pide tarjeta.",
+      "text": "Combina la oferta de fin de año en zonas elegibles con el crédito por referido en factura tras dos ciclos mensuales pagados al día (referencia de 45 € en España y 700 MXN en México; confírmala en pantalla). Consultar tu dirección es gratis y no pide tarjeta.",
       "label": "Consultar mi dirección con el enlace oficial de referido",
       "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
       "sponsored": true
@@ -294641,7 +294639,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "¿Vale la pena Starlink incluso con fibra en casa? Precios por dirección, kit en alquiler, inestabilidad de la fibra y uso como alternativa o respaldo.",
     "publishedAt": "20 de noviembre de 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -294653,8 +294651,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Respuesta rápida",
         "paragraphs": [
-          "Sí, [Starlink](/es/coupons/starlink) vale la pena donde no llega una conexión estable y también donde hay fibra, pero se corta a menudo o rinde muy por debajo de lo contratado. Nosotros la contratamos como alternativa y respaldo de nuestra fibra inestable. Si tu fibra es realmente estable, suele ganar en precio y latencia. Probar tiene poco riesgo: en el pedido de Madrid el kit va en alquiler a 0 € y hay 30 días para devolverlo.",
-          "En tu primera suscripción elegible puedes recibir crédito en la factura (no descuenta del kit) tras dos ciclos completos al día: 45 € en España y 700 pesos en México (referencia publicada en noviembre por terceros). Abre nuestro enlace y confirma el importe en el pedido antes de pagar."
+          "Sí, [Starlink](/es/coupons/starlink) vale la pena donde no llega una conexión estable y también donde hay fibra, pero se corta a menudo o rinde muy por debajo de lo contratado; nosotros la contratamos como alternativa y respaldo de nuestra fibra inestable. Si tu fibra es realmente estable, suele ganar en precio y latencia. Probar tiene poco riesgo: en el pedido de Madrid el kit va en alquiler a 0 € y hay 30 días para devolverlo.",
+          "En tu primera suscripción elegible puedes recibir crédito en la factura (no descuenta del kit) tras dos ciclos completos al día: 45 € en España y 700 pesos en México (referencia publicada por terceros). Abre nuestro enlace y confirma el importe en el pedido antes de pagar."
         ],
         "links": [
           {
@@ -294667,40 +294665,40 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Cuánto cuesta al mes",
         "paragraphs": [
-          "El 23 de noviembre de 2026 leímos el pedido oficial para una dirección pública de Madrid, con la oferta del 30 % en los planes. El kit va en alquiler, con 0 € de coste inicial y 0 € al mes, y se devuelve si cancelas. Ese día se pagaban 19 € de envío. El pedido no mostraba cuánto dura el precio con descuento, así que comprueba la condición en el tuyo."
+          "Leímos el pedido oficial para una dirección pública de Madrid (Puerta del Sol). El kit va en alquiler, con 0 € de coste inicial y 0 € al mes, y se devuelve si cancelas. Se pagan 19 € de envío. Los importes de la tabla son la mensualidad sin promoción. En campañas para clientes nuevos, algunas direcciones tienen descuento en las primeras mensualidades: mira la [guía de la oferta actual](/es/reviews/starlink-black-friday-oferta)."
         ],
         "comparisonTable": {
           "headers": [
             "Plan en Madrid",
-            "Por mes con la oferta",
-            "Precio base",
+            "Por mes sin promoción",
+            "Total de 12 mensualidades",
             "Kit en alquiler",
             "Instalación profesional"
           ],
           "rows": [
             [
               "Residencial 100 Mbps",
-              "24,50 €",
               "35 €",
+              "420 €",
               "Mini X, 0 € y 0 € al mes",
               "172 € (opcional)"
             ],
             [
               "Residencial 200 Mbps",
-              "31,50 €",
               "45 €",
+              "540 €",
               "Standard 4, 0 € y 0 € al mes",
               "172 € (opcional)"
             ],
             [
               "Residencial Máx.",
-              "45,50 €",
               "65 €",
+              "780 €",
               "Standard 4, 0 € y 0 € al mes",
               "0 €"
             ]
           ],
-          "caption": "Precios del pedido en Madrid con la oferta del 30 % y 19 € de envío el día del pedido. El precio base es el de la lista sin la oferta."
+          "caption": "Precios sin promoción del pedido en Madrid, con 19 € de envío el día del pedido. El total de 12 mensualidades no incluye el envío ni la instalación."
         },
         "simulator": {
           "title": "Simulador: qué pide cada escenario",
@@ -294714,12 +294712,12 @@ const reviewsChunk2: unknown[] = [
                   "highlight": true
                 },
                 {
-                  "label": "Mensualidad con la oferta del 30 %",
-                  "value": "24,50 €"
+                  "label": "Mensualidad",
+                  "value": "35 €"
                 },
                 {
-                  "label": "Mensualidad base",
-                  "value": "35 €"
+                  "label": "Total de 12 mensualidades",
+                  "value": "420 €"
                 }
               ],
               "totalLabel": "Pago hoy (envío)",
@@ -294735,12 +294733,12 @@ const reviewsChunk2: unknown[] = [
                   "highlight": true
                 },
                 {
-                  "label": "Mensualidad con la oferta del 30 %",
-                  "value": "31,50 €"
+                  "label": "Mensualidad",
+                  "value": "45 €"
                 },
                 {
-                  "label": "Mensualidad base",
-                  "value": "45 €"
+                  "label": "Total de 12 mensualidades",
+                  "value": "540 €"
                 }
               ],
               "totalLabel": "Pago hoy (envío)",
@@ -294755,8 +294753,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "0 € y 0 € al mes"
                 },
                 {
-                  "label": "Mensualidad con la oferta del 30 %",
-                  "value": "45,50 €"
+                  "label": "Mensualidad",
+                  "value": "65 €"
                 },
                 {
                   "label": "Instalación profesional",
@@ -294766,18 +294764,18 @@ const reviewsChunk2: unknown[] = [
               ],
               "totalLabel": "Pago hoy (envío)",
               "totalValue": "19 €",
-              "note": "Mensualidad base de 65 €. Comprueba la duración del descuento en tu pedido."
+              "note": "Instalación profesional gratis en este plan. Comprueba la mensualidad de tu dirección en el pedido."
             }
           ]
         },
         "postParagraphs": [
-          "El plan de 200 Mbps es el que muchas comparativas se saltan: a 31,50 € cuesta 7 € más al mes que el de 100 Mbps y trae el kit Standard 4 en alquiler. En Ciudad de México la situación es otra: el pedido que leímos solo mostraba el plan Max, a 1.485 MXN más 55 MXN de costo regulatorio, con compra del equipo. El Standard 4 X exigía un plazo de 12 meses, con multa de hasta 4.600 MXN, y el Kit Mini no.",
-          "Haz la cuenta primero sin la recompensa del referido. Con nuestro enlace, quien se suscribe recibe 45 € en España tras dos meses de suscripción, como crédito en la factura. Mira la [página de referidos de Starlink](/es/coupons/starlink)."
+          "El plan de 200 Mbps es el que muchas comparativas se saltan: a 45 € cuesta 10 € más al mes que el de 100 Mbps y trae el kit Standard 4 en alquiler. En Ciudad de México la situación es otra: el pedido que leímos solo mostraba el plan Max, a 1.485 MXN más 55 MXN de costo regulatorio, con compra del equipo. El Standard 4 X exigía un plazo de 12 meses, con multa de hasta 4.600 MXN, y el Kit Mini no.",
+          "Haz la cuenta primero sin la recompensa del referido. Con nuestro enlace, quien se suscribe recibe 45 € en España como crédito en la factura, tras dos ciclos mensuales pagados. Mira la [página de referidos de Starlink](/es/coupons/starlink)."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-es-planos-madrid.webp",
           "alt": "Pantalla oficial de Starlink en Madrid con el plan de 100 Mbps a 24,50 € al mes y el kit en alquiler a 0 €",
-          "caption": "Pantalla del pedido en Madrid, consulta del 23/11/2026: 100 Mbps a 24,50 € al mes y devolución del kit alquilado si cancelas.",
+          "caption": "Captura de una promoción anterior del pedido en Madrid: 100 Mbps a 24,50 € al mes y devolución del kit alquilado si cancelas.",
           "objectFit": "portrait",
           "aspectRatio": 0.622
         }
@@ -294865,19 +294863,19 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Limitaciones prácticas, contrato y soporte",
         "paragraphs": [
-          "Las condiciones de devolución del equipo, la permanencia en ciertos kits y las cuotas no fijas marcan las principales limitaciones contractuales de Starlink tras los 30 días de prueba. En Madrid el kit va en alquiler a 0 € sin permanencia, pero debe devolverse en buen estado si cancelas; en México, en cambio, el Standard 4 X del plan Max conlleva un plazo de 12 meses con una tarifa de rescisión anticipada de hasta 4.600 pesos. Además, los precios promocionales no tienen una duración fija ni garantía de precio permanente, así que guarda una captura del resumen del pedido antes de pagar para cotejarla con tu factura.",
+          "Las condiciones de devolución del equipo, la permanencia en ciertos kits y las cuotas no fijas marcan las principales limitaciones contractuales de Starlink tras los 30 días de prueba. En Madrid el kit va en alquiler a 0 € sin permanencia, pero debe devolverse en buen estado si cancelas; en México, en cambio, el Standard 4 X del plan Max conlleva un plazo de 12 meses con una tarifa de rescisión anticipada de hasta 4.600 pesos. Además, la mensualidad de tu dirección puede cambiar con el tiempo y no hay garantía de precio permanente, así que guarda una captura del resumen del pedido antes de pagar para cotejarla con tu factura.",
           "En soporte y uso diario también hay límites concretos. La atención para revisar facturas, gestionar la baja o tramitar la devolución del equipo se realiza desde tu cuenta en la web o en la aplicación de Starlink, por lo que conviene conservar el número de pedido y el de caso ante cualquier incidencia. En la práctica diaria, la antena requiere cielo despejado y sufre cortes si hay ramas o tejados en su campo de visión, pierde rendimiento de forma temporal bajo lluvia muy fuerte o tormentas y deja de funcionar en cortes de luz sin un SAI o batería. Consulta nuestra [lectura de Starlink en Trustpilot](/es/reviews/starlink-trustpilot-opiniones) para ver qué reportan otros usuarios sobre atención y cobros."
         ]
       },
       {
         "heading": "Preguntas frecuentes",
         "bullets": [
-          "¿Tiene Starlink un cupón de descuento? No. Starlink no tiene cupón: con el enlace de referido de Cecília, quien se suscribe recibe 45 € en España tras dos meses de suscripción, como crédito en la factura, y quien invitó recibe el mismo valor.",
+          "¿Tiene Starlink un cupón de descuento? No. Starlink no tiene cupón: con el enlace de referido de Cecília, quien se suscribe recibe 45 € en España como crédito en la factura, tras dos ciclos mensuales pagados, y quien invitó recibe el mismo valor.",
           "¿Vale la pena Starlink en la ciudad? Sí, donde la fibra local se corta a menudo o rinde muy por debajo de lo contratado, siempre que tengas cielo abierto (ese fue nuestro caso); si tu fibra actual es barata y estable, suele ganar en coste.",
           "¿Es mejor Starlink que la fibra? En velocidad máxima y latencia, una fibra sana suele llevar ventaja. En continuidad frente a cortes locales y cables rotos en la calle, Starlink ayuda por ser una ruta independiente del operador local.",
           "¿Es buena Starlink para jugar? Prueba la latencia y los cortes en tu dirección. La latencia típica que publica Starlink es una referencia general.",
           "¿Es ilimitada Starlink? Starlink anuncia datos ilimitados en los planes residenciales. Comprueba los límites de velocidad del plan que aparece en tu pedido.",
-          "¿Cuánto cuesta Starlink al mes? En la consulta de Madrid, con la oferta, 24,50 € el Residencial 100 Mbps, 31,50 € el de 200 Mbps y 45,50 € el Máx.; los precios base son 35 €, 45 € y 65 €. El precio cambia según la dirección.",
+          "¿Cuánto cuesta Starlink al mes? En la consulta de Madrid, sin promoción, 35 € el Residencial 100 Mbps, 45 € el de 200 Mbps y 65 € el Máx. El precio cambia según la dirección.",
           "¿Se puede usar Starlink como respaldo de la fibra? Sí. Con un router Dual-WAN con failover, Starlink toma el relevo cuando la fibra cae; sin él, puedes cambiar de red a mano. Consulta el soporte de Starlink para ver qué necesita tu modelo en modo bypass."
         ]
       }
@@ -294947,7 +294945,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink en España: kit en alquiler sin permanencia que se devuelve al cancelar. En México hay plazo de 12 meses. Prueba de 30 días y pasos para cancelar.",
     "publishedAt": "20 de noviembre de 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -294959,8 +294957,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Respuesta rápida",
         "paragraphs": [
-          "Depende del país y del kit. En el pedido que consultamos en Madrid no hay permanencia: el kit va en alquiler, con 0 € de coste inicial y 0 € al mes, y hay que devolverlo si cancelas. En México, en cambio, el kit se compra, y el Standard 4 X del plan Max exige un plazo de 12 meses con una tarifa de rescisión de hasta 4.600 pesos. En ambos casos hay una prueba de 30 días: si cancelas y devuelves el kit en buen estado dentro del plazo, el pedido ofrece el reembolso del kit y del primer mes.",
-          "En tu primera suscripción elegible puedes recibir crédito en la factura. Las referencias de noviembre son 45 € en España y 700 pesos en México. Abre nuestro enlace, confirma el importe en el pedido y mantén el plan activo y al día durante dos ciclos completos."
+          "Depende del país y del kit. En el pedido de Madrid no hay permanencia: el kit va en alquiler, con 0 € de coste inicial y 0 € al mes, y hay que devolverlo si cancelas. En México el kit se compra y el Standard 4 X del plan Max exige un plazo de 12 meses con una tarifa de rescisión de hasta 4.600 pesos; en ambos países hay una prueba de 30 días, con reembolso del kit y del primer mes si cancelas y devuelves el kit en buen estado dentro del plazo.",
+          "En tu primera suscripción elegible puedes recibir crédito en la factura. Las referencias son 45 € en España y 700 pesos en México. Abre nuestro enlace, confirma el importe en el pedido y mantén el plan activo y al día durante dos ciclos completos."
         ],
         "links": [
           {
@@ -294973,21 +294971,21 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "España: alquiler y sin permanencia",
         "paragraphs": [
-          "En la pantalla de pedido que leímos el 23 de noviembre de 2026 con una dirección de Madrid, los tres planes llevan el hardware en alquiler, con 0 € de coste inicial y 0 € de cuota mensual del kit. El Residencial 100 Mbps costaba 24,50 € al mes (35 € menos un 30 % de promoción hasta final de noviembre) con el Mini X; el de 200 Mbps, 31,50 € (45 € de base) con un Standard 4; y el Máx., 45,50 € (65 € de base), también con un Standard 4.",
-          "El envío costaba 19 € hoy. La instalación profesional es opcional y costaba 172 € en el 100 y el 200 Mbps, y 0 € en el Máx. La pantalla dice que, si cancelas el servicio, tendrás que devolver el hardware de Starlink en alquiler. No vimos ninguna cláusula de permanencia de 12 meses ni penalización por cancelar."
+          "En la pantalla de pedido de una dirección de Madrid, los tres planes llevan el hardware en alquiler, con 0 € de coste inicial y 0 € de cuota mensual del kit. El Residencial 100 Mbps cuesta 35 € al mes con el Mini X; el de 200 Mbps, 45 € con un Standard 4; y el Máx., 65 €, también con un Standard 4. En campañas para clientes nuevos, algunas direcciones tienen descuento en las primeras mensualidades: mira la [guía de la oferta actual](/es/reviews/starlink-black-friday-oferta).",
+          "El envío cuesta 19 € hoy. La instalación profesional es opcional y cuesta 172 € en el 100 y el 200 Mbps, y 0 € en el Máx. La pantalla dice que, si cancelas el servicio, tendrás que devolver el hardware de Starlink en alquiler. No vimos ninguna cláusula de permanencia de 12 meses ni penalización por cancelar."
         ],
         "images": [
           {
             "src": "/images/reviews/starlink/starlink-es-planos-madrid.webp",
             "alt": "Pantalla de planes de Starlink en Madrid con el 100 Mbps a 24,50 € al mes, el hardware en alquiler a 0 € y la nota sobre devolver el equipo alquilado",
-            "caption": "Madrid, consulta del 23/11/2026: 100 Mbps a 24,50 € al mes y hardware en alquiler a 0 €.",
+            "caption": "Captura de una promoción anterior de Madrid: 100 Mbps a 24,50 € al mes y hardware en alquiler a 0 €.",
             "objectFit": "portrait",
             "aspectRatio": 0.622
           },
           {
             "src": "/images/reviews/starlink/starlink-es-resumen-madrid.webp",
             "alt": "Resumen del pedido de Starlink en Madrid con 35 € menos 10,50 €, el Mini X en alquiler a 0 € y 19 € que se pagan hoy",
-            "caption": "Resumen del pedido en Madrid, consulta del 23/11/2026: 35 € menos 10,50 €, Mini X a 0 € y 19 € hoy.",
+            "caption": "Captura de una promoción anterior, resumen del pedido en Madrid: 35 € menos 10,50 €, Mini X a 0 € y 19 € hoy.",
             "objectFit": "portrait",
             "aspectRatio": 0.726
           }
@@ -295002,7 +295000,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-mx-resumen-12-meses.webp",
           "alt": "Resumen del pedido de Starlink en México con el plan Max, el Standard 4 X con descuento y el aviso de Plazo de 12 meses con tarifa de hasta 4.600 pesos",
-          "caption": "Ciudad de México, consulta del 23/11/2026: Standard 4 X con 12 meses de plazo y rescisión de hasta 4.600 pesos.",
+          "caption": "Captura de una promoción anterior de Ciudad de México: Standard 4 X con 12 meses de plazo y rescisión de hasta 4.600 pesos.",
           "objectFit": "portrait",
           "aspectRatio": 0.4862
         }
@@ -295013,7 +295011,7 @@ const reviewsChunk2: unknown[] = [
           "La tabla reúne lo que mostró cada pantalla. Es la foto de una dirección en cada país, no una regla para todo el país."
         ],
         "comparisonTable": {
-          "caption": "Valores leídos en la pantalla de pedido de cada dirección; el 30 % de descuento en España llegaba hasta final de noviembre.",
+          "caption": "Valores de la pantalla de pedido de cada dirección, con la mensualidad sin promoción.",
           "headers": [
             "Qué mostró el pedido",
             "España (Madrid)",
@@ -295027,7 +295025,7 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "Planes",
-              "100 Mbps a 24,50 €, 200 Mbps a 31,50 € y Máx. a 45,50 €",
+              "100 Mbps a 35 €, 200 Mbps a 45 € y Máx. a 65 €",
               "Solo Residencial Max, a 1.485 pesos más 55 pesos regulatorios"
             ],
             [
@@ -295105,13 +295103,13 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Precio promocional y cambio de plan",
         "paragraphs": [
-          "En los pedidos que leímos, el precio promocional era un 30 % menos sobre la cuota mensual, con vigencia hasta final de noviembre. Starlink avisa en otros mercados que el precio mensual indicado no tiene una duración fija y que puede actualizarse con 30 días de aviso, así que no des por hecho que el promocional dura para siempre. Cancelar o cambiar de plan puede además terminar un precio promocional, así que lee las condiciones de tu pedido antes de cambiar nada."
+          "Cuando hay un precio promocional, es temporal y se aplica a las primeras mensualidades. Starlink avisa en otros mercados que el precio mensual indicado no tiene una duración fija y que puede actualizarse con 30 días de aviso, así que no des por hecho que el precio dura para siempre. Cancelar, pausar o cambiar a un plan no residencial hace perder el precio promocional, así que lee las condiciones de tu pedido antes de cambiar nada."
         ]
       },
       {
         "heading": "Antes de pagar: revisa tu pedido",
         "paragraphs": [
-          "El referido solo cuenta si el pedido nace de un enlace de referido, abierto antes de pagar y en starlink.com. Después del pago, o en un marketplace, no se puede añadir. Abrir el enlace no te compromete a nada: tu dirección muestra cuál de los modelos te toca, y los 30 días cubren la prueba. El crédito llega a la factura tras dos meses de servicio y no rebaja el precio del kit."
+          "El referido solo cuenta si el pedido nace de un enlace de referido, abierto antes de pagar y en starlink.com. Después del pago, o en un marketplace, no se puede añadir. Abrir el enlace no te compromete a nada: tu dirección muestra cuál de los modelos te toca, y los 30 días cubren la prueba. El crédito llega a la factura tras dos ciclos mensuales completos pagados, a confirmar en el pedido, y no rebaja el precio del kit."
         ],
         "checklist": {
           "title": "Antes de pagar",
@@ -295134,7 +295132,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Preguntas frecuentes",
         "bullets": [
-          "¿Tiene Starlink cupón de descuento? No. Starlink no tiene cupón: con el enlace de referido de Cecília, quien se suscribe recibe 45 € en España tras dos meses de servicio, como crédito en la factura, y quien lo recomendó recibe el mismo valor.",
+          "¿Tiene Starlink cupón de descuento? No. Starlink no tiene cupón: con el enlace de referido de Cecília, quien se suscribe recibe 45 € en España como crédito en la factura, tras dos ciclos mensuales pagados, y quien lo recomendó recibe el mismo valor.",
           "¿Tiene Starlink permanencia? En el pedido consultado en Madrid, no: el kit iba en alquiler, sin coste inicial ni cuota y sin plazo de 12 meses. En México, el Standard 4 X exige 12 meses. Confirma en el resumen de tu pedido qué condiciones te tocan.",
           "¿Hay que devolver el kit al cancelar? En España, sí: el pedido dice que, si cancelas el servicio, tendrás que devolver el hardware de Starlink en alquiler. Si compras el kit, como en México, lo que cuenta es el plazo de 30 días.",
           "¿Cuánto cuesta cancelar Starlink? En el pedido de Madrid no vimos ninguna penalización. En México, el resumen del Standard 4 X avisa de una tarifa de rescisión anticipada de hasta 4.600 pesos.",
@@ -295208,7 +295206,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Cómo reconocer el sitio oficial de Starlink, usar la lista de distribuidores autorizados y evitar perfiles y sitios que usan su nombre.",
     "publishedAt": "20 de noviembre de 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -295221,7 +295219,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Respuesta rápida",
         "paragraphs": [
           "Sí, [Starlink](/es/coupons/starlink) es fiable: es el servicio oficial de internet por satélite de SpaceX y vende directamente en starlink.com. Nosotros mismos contratamos Starlink como alternativa a una fibra local inestable. La precaución está en las webs imitadas y los anuncios fuera del canal oficial: en Trustpilot, el perfil que apunta a starlink.com es «Starlink Development», y si compras el kit en otro sitio, comprueba al vendedor en la lista de distribuidores autorizados antes de pagar.",
-          "En tu primera suscripción elegible puedes recibir crédito en la factura. Las referencias de noviembre son 45 € en España y 700 pesos en México. Abre nuestro enlace, confirma el importe en el pedido y mantén el plan activo y al día durante dos ciclos completos."
+          "En tu primera suscripción elegible puedes recibir crédito en la factura. Las referencias son 45 € en España y 700 pesos en México. Abre nuestro enlace, confirma el importe en el pedido y mantén el plan activo y al día durante dos ciclos completos."
         ],
         "links": [
           {
@@ -295255,7 +295253,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-es-planos-madrid.webp",
           "alt": "Pantalla oficial de selección de planes residenciales en starlink.com para Madrid",
-          "caption": "Pantalla de planes en starlink.com para una dirección de Madrid, consultada el 23 de noviembre de 2026.",
+          "caption": "Pantalla de planes en starlink.com para una dirección de Madrid (captura de una promoción anterior).",
           "objectFit": "portrait",
           "aspectRatio": 0.622
         }
@@ -295409,7 +295407,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink en Trustpilot: TrustScore de 1,6 con 879 opiniones en un perfil sin reclamar. Qué dicen las opiniones recientes de una y cinco estrellas.",
     "publishedAt": "20 de noviembre de 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -295422,7 +295420,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Respuesta rápida",
         "paragraphs": [
           "[Starlink](/es/coupons/starlink) Development, el perfil de Trustpilot de starlink.com, tiene un TrustScore de 1,6 sobre 5 con 879 opiniones, y el 71% son de una estrella. El perfil no está reclamado: la empresa no tiene plan de pago, no envía invitaciones para opinar y no ha respondido a ninguna de las 464 opiniones negativas de los últimos 12 meses, el periodo que cubre la página de actividad de la empresa en Trustpilot. Las opiniones vienen de clientes de muchos países.",
-          "En tu primera suscripción elegible puedes recibir crédito en la factura. Las referencias de noviembre son 45 € en España y 700 pesos en México. Abre nuestro enlace, confirma el importe en el pedido y mantén el plan activo y al día durante dos ciclos completos."
+          "En tu primera suscripción elegible puedes recibir crédito en la factura. Las referencias son 45 € en España y 700 pesos en México. Abre nuestro enlace, confirma el importe en el pedido y mantén el plan activo y al día durante dos ciclos completos."
         ],
         "links": [
           {
@@ -295435,7 +295433,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "La nota y el reparto de estrellas",
         "paragraphs": [
-          "Leímos el perfil público de Starlink Development el 23 de noviembre de 2026."
+          "Leímos el perfil público de Starlink Development."
         ],
         "comparisonTable": {
           "headers": [
@@ -295484,7 +295482,7 @@ const reviewsChunk2: unknown[] = [
               "0% (ninguna de 464)"
             ]
           ],
-          "caption": "Trustpilot, perfil de starlink.com, leído el 23 de noviembre de 2026."
+          "caption": "Trustpilot, perfil de starlink.com."
         },
         "metrics": {
           "items": [
@@ -295571,7 +295569,7 @@ const reviewsChunk2: unknown[] = [
           {
             "src": "/images/reviews/starlink/starlink-es-planos-madrid.webp",
             "alt": "Pantalla de planes de Starlink para Madrid: Residencial 100 Mbps a 24,50 € al mes, con el equipo en alquiler a 0 €",
-            "caption": "Madrid, plan de 100 Mbps: cuota mensual, equipo en alquiler a 0 € y el aviso de devolver el alquilado. El tipo de pantalla que conviene guardar. Consulta del 23 de noviembre de 2026.",
+            "caption": "Captura de una promoción anterior de Madrid, plan de 100 Mbps: cuota mensual, equipo en alquiler a 0 € y el aviso de devolver el alquilado. El tipo de pantalla que conviene guardar.",
             "objectFit": "portrait",
             "aspectRatio": 0.622
           },
@@ -295610,7 +295608,7 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "Antes de suscribirte, revisa el sitio y las condiciones. Cómo reconocer el sitio oficial y los perfiles que usan el nombre está en [¿es fiable Starlink?](/es/reviews/starlink-es-fiable).",
           "Abrir el pedido no te compromete a nada: plan, precio, disponibilidad y condiciones del contrato solo aparecen cuando escribes tu dirección. La política de 30 días de Starlink prevé el reembolso si cancelas y devuelves el kit sin daños en ese plazo, según indique tu pedido; en un kit subvencionado con contrato, comprueba si hay penalización pasados los 30 días.",
-          "La página de la [indicación de Starlink](/es/coupons/starlink) tiene el enlace y las reglas del programa. Una indicación no es un cupón: la recompensa llega como crédito en la factura después de dos meses de suscripción, y los planes Prioritario, Enterprise y Comercial no la reciben."
+          "La página de la [indicación de Starlink](/es/coupons/starlink) tiene el enlace y las reglas del programa. Una indicación no es un cupón: la recompensa llega como crédito en la factura después de dos ciclos mensuales pagados, y los planes Prioritario, Enterprise y Comercial no la reciben."
         ],
         "emphasis": "Por los números de la tabla, para quien no tiene una buena alternativa de internet en su dirección, suscribirse es razonable si antes comprueba plan, kit, impuestos y contrato en starlink.com para esa dirección, porque el 1,6 refleja quejas de atención, facturación y precio más que de calidad de la señal.",
         "links": [
@@ -295624,7 +295622,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Preguntas frecuentes",
         "bullets": [
-          "¿Tiene Starlink un código de descuento? No. Starlink no tiene cupón: con el enlace de indicación de Cecília, quien se suscribe recibe 45 € en España después de dos meses de suscripción, como crédito en la factura, y quien lo indicó recibe el mismo valor.",
+          "¿Tiene Starlink un código de descuento? No. Starlink no tiene cupón: con el enlace de indicación de Cecília, quien se suscribe recibe 45 € en España como crédito en la factura, después de dos ciclos mensuales pagados, y quien lo indicó recibe el mismo valor.",
           "¿Qué nota tiene Starlink en Trustpilot? El perfil de starlink.com tiene un TrustScore de 1,6 con 879 opiniones, y el 71% son de una estrella.",
           "¿Por qué la nota es tan baja? El perfil no está reclamado, sin plan de pago, sin invitaciones para opinar y sin respuestas de la empresa, así que reúne sobre todo a personas que tuvieron un problema. En nuestra lectura de las 40 opiniones de una estrella más recientes, lideraron las quejas la atención, las caídas de conexión, las subidas de precio y la facturación.",
           "¿Qué perfil de Starlink debo consultar? Busca el perfil cuyo dominio sea starlink.com. Otros usan el nombre con dominios distintos.",
@@ -295696,7 +295694,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "En France, les nouveaux abonnés Starlink peuvent recevoir 45 € de crédit sur leur facture via notre lien. Vérifiez le montant avant de payer.",
     "publishedAt": "20 novembre 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -295708,7 +295706,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Réponse rapide",
         "paragraphs": [
-          "Vous souscrivez pour la première fois en France ? Vous pouvez recevoir 45 € de crédit sur votre facture. Ouvrez notre lien de parrainage avant de commander, vérifiez le montant affiché et gardez votre abonnement éligible actif et à jour pendant deux cycles complets de facturation."
+          "Vous souscrivez pour la première fois en France ? Vous pouvez recevoir 45 € de crédit sur votre facture. Ouvrez notre lien de parrainage avant de commander, confirmez le montant sur la commande et gardez votre abonnement éligible actif et à jour pendant deux cycles complets de facturation."
         ],
         "links": [
           {
@@ -295727,12 +295725,12 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-fr-planos-paris.webp",
           "alt": "Page de commande Starlink pour Paris avec le forfait Résidentiel 100 Mbit/s à 24,50 € par mois, 0 € de matériel et l'indication de rendre le matériel loué",
-          "caption": "Paris : les forfaits de la page de commande, consultés le 23 novembre 2026.",
+          "caption": "Capture d'une promotion antérieure : la page de commande à Paris.",
           "objectFit": "portrait",
           "aspectRatio": 0.5909
         },
         "comparisonTable": {
-          "caption": "Tarifs lus sur starlink.com le 23 novembre 2026, sans finaliser d'achat. Ils incluent la promotion de 30 % ; Starlink indique que le prix mensuel n'a pas de durée fixe et peut changer avec un préavis de 30 jours. Le crédit n'est pas une remise au paiement : il arrive après deux cycles complets.",
+          "caption": "Tarifs lus sur starlink.com pour Guéret (place Bonnyaud), sans promotion et sans finaliser d'achat. Starlink indique que le prix mensuel n'a pas de durée fixe et peut changer avec un préavis de 30 jours. Le crédit n'est pas une remise au paiement : il arrive après deux cycles complets.",
           "headers": [
             "Scénario lu sur starlink.com",
             "Sans lien de parrainage",
@@ -295741,22 +295739,22 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
-              "France, Résidentiel 100 Mbit/s (Paris)",
-              "24,50 €/mois (35 € hors promotion), 0 € de location, 19 € aujourd'hui",
+              "France, Résidentiel 100 Mbit/s (Guéret)",
+              "35 €/mois, 0 € de location, 19 € aujourd'hui",
               "Même commande + 45 € de crédit après 2 cycles payés",
-              "Presque 2 mois du forfait 100 Mbit/s et plus du double des frais de port"
+              "Une mensualité du forfait 100 Mbit/s et 10 € de plus"
             ],
             [
-              "France, Résidentiel 200 Mbit/s (Paris)",
-              "31,50 €/mois (45 €), 0 € de location",
+              "France, Résidentiel 200 Mbit/s (Guéret)",
+              "45 €/mois, 0 € de location",
               "Même commande + 45 € de crédit",
-              "Plus d'un mois du forfait 200 Mbit/s"
+              "Une mensualité complète du forfait 200 Mbit/s"
             ],
             [
-              "France, Résidentiel Max (Paris)",
-              "45,50 €/mois (65 €), 0 € de location",
+              "France, Résidentiel Max (Guéret)",
+              "65 €/mois, 0 € de location",
               "Même commande + 45 € de crédit",
-              "Presque un mois complet du Max"
+              "Environ les deux tiers d'une mensualité du Max"
             ]
           ]
         },
@@ -295764,15 +295762,15 @@ const reviewsChunk2: unknown[] = [
           "title": "Testez votre scénario",
           "scenarios": [
             {
-              "label": "Paris 100 Mbit/s + lien",
+              "label": "Guéret 100 Mbit/s + lien",
               "lines": [
                 {
                   "label": "Location du kit Mini X",
                   "value": "0 €, à rendre en cas de résiliation"
                 },
                 {
-                  "label": "Mensualité avec la promotion",
-                  "value": "24,50 €/mois"
+                  "label": "Mensualité",
+                  "value": "35 €/mois"
                 },
                 {
                   "label": "Crédit de parrainage après 2 cycles payés",
@@ -295781,19 +295779,19 @@ const reviewsChunk2: unknown[] = [
                 }
               ],
               "totalLabel": "Crédit par rapport à la mensualité",
-              "totalValue": "Presque 2 mois couverts",
+              "totalValue": "Une mensualité et 10 € de plus",
               "note": "Vous payez le même prix que sur le site et gardez les 30 jours d'essai."
             },
             {
-              "label": "Paris Max + lien",
+              "label": "Guéret Max + lien",
               "lines": [
                 {
                   "label": "Location du kit Standard 4",
                   "value": "0 €, à rendre en cas de résiliation"
                 },
                 {
-                  "label": "Mensualité avec la promotion",
-                  "value": "45,50 €/mois"
+                  "label": "Mensualité",
+                  "value": "65 €/mois"
                 },
                 {
                   "label": "Crédit de parrainage après 2 cycles payés",
@@ -295802,7 +295800,7 @@ const reviewsChunk2: unknown[] = [
                 }
               ],
               "totalLabel": "Crédit par rapport à la mensualité",
-              "totalValue": "Presque 1 mois couvert",
+              "totalValue": "Environ les deux tiers d'une mensualité",
               "note": "19 € sont dus aujourd'hui ; le crédit arrive plus tard, pas au paiement."
             },
             {
@@ -295926,15 +295924,15 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "Et l'offre Black Friday ?",
+        "heading": "Promotions et crédit de parrainage",
         "paragraphs": [
-          "La page de commande officielle annonçait 30 % de réduction sur les forfaits pour les inscriptions avant le 30 novembre. Le parrainage et l'offre sont deux lignes distinctes. Regardez sur votre commande si les deux apparaissent. Le détail est dans notre [calcul de la Black Friday Starlink](/fr/reviews/starlink-black-friday-offre).",
-          "Dans le récapitulatif de la commande à Paris pour le forfait 100 Mbit/s, Starlink affichait 35 € moins 10,50 € (30 %), le kit Mini X en location à 0 € et 19 € à payer aujourd'hui. Si l'engagement vous inquiète, lisez le [guide de l'engagement et de la résiliation Starlink](/fr/reviews/starlink-engagement-resilier) et [Starlink vaut-il le coup](/fr/reviews/starlink-vaut-il-le-coup)."
+          "Lors des campagnes pour nouveaux clients, certaines adresses bénéficient d'une réduction sur les premières mensualités : consultez le [guide de l'offre actuelle](/fr/reviews/starlink-black-friday-offre) pour savoir ce qui vaut à votre adresse. Le crédit de parrainage et la réduction sont deux choses distinctes : le crédit arrive sur la facture après deux cycles payés, alors que la réduction apparaît sur la commande. Vérifiez les deux avant de payer.",
+          "La capture ci-dessous, prise lors d'une promotion antérieure à Paris, montre la structure d'un récapitulatif : le prix mensuel, le kit Mini X en location à 0 € et 19 € à payer aujourd'hui. Si l'engagement vous inquiète, lisez le [guide de l'engagement et de la résiliation Starlink](/fr/reviews/starlink-engagement-resilier) et [Starlink vaut-il le coup](/fr/reviews/starlink-vaut-il-le-coup)."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-fr-recapitulatif-paris.webp",
           "alt": "Récapitulatif de la commande Starlink à Paris : 35 € moins 10,50 €, kit Mini X à 0 € et 19 € à payer aujourd'hui",
-          "caption": "Paris : récapitulatif de la commande du forfait Résidentiel 100 Mbit/s, consulté le 23 novembre 2026.",
+          "caption": "Capture d'une promotion antérieure à Paris : récapitulatif de la commande du forfait Résidentiel 100 Mbit/s.",
           "objectFit": "portrait",
           "aspectRatio": 0.6625
         }
@@ -295949,7 +295947,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Questions fréquentes",
         "bullets": [
-          "Starlink a-t-il un code promo ? Non. Starlink n'a pas de code promo : avec le lien de parrainage de Cecília, la personne qui s'abonne reçoit 45 € en France après deux mois d'abonnement, sous forme de crédit sur la facture, et le parrain reçoit le même montant.",
+          "Starlink a-t-il un code promo ? Non. Starlink n'a pas de code promo : avec le lien de parrainage de Cecília, la personne qui s'abonne reçoit 45 € en France après deux cycles mensuels payés, sous forme de crédit sur la facture, et le parrain reçoit le même montant.",
           "Comment fonctionne le parrainage Starlink ? Passez commande sur starlink.com via le lien, vérifiez que le parrainage est appliqué, activez le kit et gardez le service éligible en règle pendant deux cycles mensuels complets.",
           "Combien vaut le parrainage Starlink ? Le montant dépend du pays et s'affiche sur la commande. Vérifiez-le avant de payer.",
           "Quand la récompense arrive-t-elle ? Le centre d'aide indique que le versement peut commencer à partir de 60 jours après l'activation, si le parrainage remplit les conditions du programme.",
@@ -296024,7 +296022,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Black Friday et Cyber Monday Starlink 2026 en France : forfaits Résidentiel, conditions du kit loué et comment activer le crédit de parrainage.",
     "publishedAt": "20 novembre 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -296036,8 +296034,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Réponse rapide",
         "paragraphs": [
-          "Du Black Friday au Cyber Monday (lecture du 28 novembre 2026 ; clôture officielle le 1er décembre 2026 à 08h00 UTC, affichée jusqu'au 30 novembre sur la page d'accueil), [Starlink](/fr/coupons/starlink) accorde 50 % de réduction pendant les 6 premiers mois sur les forfaits Résidentiel aux nouveaux clients des zones éligibles en France et au Canada. En France (Guéret), le 100 Mbit/s est passé à 17,50 €/mois avec kit loué à 0 € (19 € de livraison aujourd'hui).",
-          "En ouvrant votre commande depuis notre lien de parrainage, les nouveaux abonnés éligibles ajoutent 45 € de crédit sur facture en France (selon le montant affiché sur la commande) après deux cycles mensuels complets payés à temps, sans réduire les frais de livraison initiaux. Vérifiez votre adresse ci-dessous et consultez notre [test maison du Starlink Mini X avec Routeur Mini](/fr/reviews/starlink-mini-x-test-maison-premieres-impressions)."
+          "La Black Friday de [Starlink](/fr/coupons/starlink) est terminée, mais la marque a ouvert une offre de fin d'année distincte : dans des zones sélectionnées, les nouveaux clients paient la moitié de la mensualité pendant 6 mois s'ils s'abonnent avant le 26 décembre 2026 à 23h59, heure du Pacifique (le 27 à 8h59 à Paris). À Guéret (place Bonnyaud), le Résidentiel 100 Mbit/s passe ainsi à 17,50 €/mois au lieu de 35 €, avec un kit loué à 0 € et 19 € à régler le jour même.",
+          "En ouvrant votre commande depuis notre lien de parrainage, vous pouvez en plus recevoir 45 € de crédit sur facture en France, après deux cycles mensuels complets payés à temps et sous réserve du montant confirmé sur la commande. Ce crédit ne réduit pas les frais à régler le jour même. Vérifiez votre adresse ci-dessous et consultez notre [test maison du Starlink Mini X avec Routeur Mini](/fr/reviews/starlink-mini-x-test-maison-premieres-impressions)."
         ],
         "links": [
           {
@@ -296050,7 +296048,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Les trois forfaits en France : 6 mois à -50 % et calcul sur 12 mois",
         "paragraphs": [
-          "Le 28 novembre 2026, la page de commande officielle en France (Place Bonnyaud, Guéret) affichait le bandeau « 50 % de réduction sur les forfaits Résidentiel. Offre disponible uniquement du Black Friday au Cyber Monday. Réduction disponible pendant les six premiers mois ». Le Résidentiel 100 Mbit/s ressortait à 17,50 €/mois pendant 6 mois (35 €/mois ensuite), le 200 Mbit/s à 22,50 €/mois (45 € ensuite) et le Max à 32,50 €/mois (65 € ensuite, avec installation professionnelle à 0 € et Routeur Mini optionnel à 0 €), tous avec un kit loué à 0 € et 19 € à régler le jour même.",
+          "Avec l'offre de fin d'année, la page de commande officielle en France (place Bonnyaud, Guéret) affiche le Résidentiel 100 Mbit/s à 17,50 €/mois pendant 6 mois (35 €/mois ensuite), le 200 Mbit/s à 22,50 €/mois (45 € ensuite) et le Max à 32,50 €/mois (65 € ensuite, avec installation professionnelle à 0 € et Routeur Mini optionnel à 0 €). Dans les trois cas, le kit est loué à 0 € et vous réglez 19 € le jour même. La remise porte uniquement sur le service.",
           "Comme le crédit de parrainage de 45 € en France tombe après deux cycles mensuels payés et que le tarif normal reprend au septième mois, voici les deux repères sur le 100 Mbit/s : la livraison (19 €) et les deux premières mensualités (17,50 € × 2) totalisent 54 € réglés avant le crédit de 45 €, et l'année complète (19 € + 105 € sur 6 mois remisés + 210 € sur 6 mois pleins) revient à 334 € sans parrainage ou 289 € après déduction des 45 €."
         ],
         "comparisonTable": {
@@ -296091,7 +296089,7 @@ const reviewsChunk2: unknown[] = [
               "-"
             ]
           ],
-          "caption": "Tarifs relevés sur starlink.com pour Guéret (France). La remise de 50 % s'applique pendant les six premiers mois sur les commandes éligibles validées avant la fin du Cyber Monday."
+          "caption": "Tarifs relevés sur starlink.com pour Guéret (France). La remise de 50 % s'applique pendant les six premiers mois aux nouveaux clients qui s'abonnent avant la fin de l'offre."
         },
         "simulator": {
           "title": "Simulateur : 2 cycles et 12 mois en France (100 Mbit/s)",
@@ -296182,7 +296180,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-order-referral-applied-en.webp",
           "alt": "Écran de commande du site officiel Starlink avec le message Referral Code Applied, indiquant qu'en vous inscrivant avec ce code vous et votre ami recevez chacun 100 dollars, en argent ou en crédit de service",
-          "caption": "Commande sur le site officiel avec le lien de parrainage appliqué (exemple américain ; en France, le montant s'affiche sur votre commande).",
+          "caption": "Capture d'une promotion antérieure : commande sur le site officiel avec le lien de parrainage appliqué (exemple américain ; en France, le montant s'affiche sur votre commande).",
           "aspectRatio": 0.8747,
           "objectFit": "contain"
         }
@@ -296190,13 +296188,13 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "L'offre est-elle valable à votre adresse ?",
         "paragraphs": [
-          "D'après le règlement officiel Starlink, la remise de 50 % pendant 6 mois couvre les zones sélectionnées en France et au Canada jusqu'au 1er décembre 2026 à 08h00 UTC. Deux communes peuvent toutefois afficher des disponibilités différentes : tapez toujours votre adresse exacte.",
-          "Les deux captures de Paris ci-dessous datent de notre relevé antérieur du 23 novembre, lorsque la remise affichée n'était encore que de 30 % (24,50 €/mois), avant le passage à 50 % (17,50 €/mois pendant six mois) vérifié le 28 novembre."
+          "D'après le règlement de l'offre de fin d'année, la remise de 50 % pendant 6 mois couvre des zones sélectionnées de plusieurs pays, dont la France, pour les abonnements souscrits jusqu'au 26 décembre 2026 à 23h59, heure du Pacifique. Deux communes peuvent toutefois afficher des disponibilités différentes : tapez toujours votre adresse exacte.",
+          "La capture de Paris ci-dessous vient d'une promotion antérieure, avec 30 % de réduction. Elle montre où lire le prix et l'avis de restitution du matériel loué, pas l'offre actuelle."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-fr-planos-paris.webp",
           "alt": "Commande Starlink pour Paris avec les forfaits 100, 200 Mbit/s et Max, le prix avec réduction et l'avis de rendre le matériel loué",
-          "caption": "Capture antérieure à Paris lors de la phase à 30 %, avant le passage à -50 % pendant six mois.",
+          "caption": "Capture d'une promotion antérieure à Paris, avec 30 % de réduction.",
           "aspectRatio": 0.5909,
           "objectFit": "portrait"
         }
@@ -296210,7 +296208,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-fr-recapitulatif-paris.webp",
           "alt": "Récapitulatif de commande Starlink à Paris avec réduction mensuelle, le kit Mini X à 0 € et 19 € à payer le jour même",
-          "caption": "Structure du récapitulatif français avec kit Mini X loué à 0 € et 19 € de livraison (phase précédente à 30 %).",
+          "caption": "Capture d'une promotion antérieure : récapitulatif français avec kit Mini X loué à 0 € et 19 € à payer le jour même.",
           "aspectRatio": 0.6625,
           "objectFit": "portrait"
         },
@@ -296225,7 +296223,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Après les 6 mois : protéger votre tarif",
         "paragraphs": [
-          "La remise de 50 % s'applique aux 6 premiers mois pour les nouveaux clients inscrits avant le 1er décembre 2026 à 08h00 UTC. À compter du septième mois, la facturation passe au prix standard (35 €, 45 € ou 65 € en France), révisable avec préavis de 30 jours.",
+          "La remise de 50 % s'applique aux 6 premiers mois pour les nouveaux clients qui s'abonnent avant le 26 décembre 2026 à 23h59, heure du Pacifique. Un kit acheté chez un revendeur agréé compte aussi, s'il est activé dans les délais. À compter du septième mois, la facturation passe au prix standard (35 €, 45 € ou 65 € en France), révisable avec préavis de 30 jours.",
           "Conservez toujours une capture d'écran du récapitulatif montrant les six mois remisés, le kit à 0 € et l'avis vert de parrainage avant de valider le paiement."
         ]
       },
@@ -296269,19 +296267,19 @@ const reviewsChunk2: unknown[] = [
         "heading": "Questions fréquentes",
         "bullets": [
           "Starlink propose-t-il un code promo ? Non. Starlink fonctionne uniquement par lien de parrainage : un nouvel abonné qui commande via le lien de Cecília reçoit un crédit sur facture après deux cycles mensuels payés (45 € en France, sous réserve du montant affiché sur la commande ouverte depuis le lien avant paiement), et le parrain reçoit la même somme.",
-          "Quelle est l'offre du Black Friday au Cyber Monday chez Starlink ? Dans les zones éligibles en France et au Canada, les nouveaux clients Résidentiel bénéficient de 50 % de réduction pendant les 6 premiers mois, avec un kit loué à 0 € en France.",
-          "Le parrainage se cumule-t-il avec les 50 % ? Ce sont deux mécanismes distincts : les 50 % réduisent les six premières mensualités tandis que le crédit de parrainage est versé après deux cycles complets payés. Notre relevé tarifaire du 28 novembre ayant été effectué sans ouvrir le lien de parrainage, vérifiez que la remise et l'avis vert de parrainage apparaissent tous deux sur votre commande avant de payer.",
+          "Quelle est l'offre actuelle de Starlink ? Le Black Friday et le Cyber Monday sont terminés. Starlink propose maintenant une offre de fin d'année : dans des zones sélectionnées, les nouveaux clients Résidentiel paient 50 % de la mensualité pendant les 6 premiers mois, avec un kit loué à 0 € en France.",
+          "Le parrainage se cumule-t-il avec les 50 % ? Ce sont deux mécanismes distincts : les 50 % réduisent les six premières mensualités tandis que le crédit de parrainage est versé après deux cycles complets payés. Notre relevé tarifaire ayant été effectué sans ouvrir le lien de parrainage, vérifiez que la remise et l'avis vert de parrainage apparaissent tous deux sur votre commande avant de payer.",
           "Combien paie-t-on avant le crédit et sur 12 mois en France ? Sur le 100 Mbit/s relevé à Guéret, la livraison (19 €) et les deux premiers mois (17,50 € × 2) représentent 54 € avant l'arrivée des 45 € de crédit ; sur 12 mois (6 mois à 17,50 € + 6 mois à 35 €), le coût net ressort à 289 € avec parrainage (334 € sans lien).",
           "Y a-t-il un engagement de 12 mois en France ? Non sur la formule en location relevée, mais le matériel doit être renvoyé en bon état si vous résiliez.",
           "Puis-je tester Starlink pendant 30 jours ? Oui. Une résiliation accompagnée du retour du kit intact dans les 30 jours donne droit au remboursement.",
-          "Quand se termine la promotion ? La remise de 50 % sur six mois prend fin juste après le Cyber Monday (tôt le matin UTC au passage en décembre ; le Japon et la Corée ont leur propre offre locale à -50 % sur forfait et matériel), tandis que notre lien de parrainage reste valable toute l'année tant que le programme officiel Starlink existe."
+          "Jusqu'à quand dure l'offre, et le lien reste-t-il valable ? L'offre de 50 % sur six mois est ouverte aux nouveaux clients des zones sélectionnées jusqu'à la date indiquée au début de ce guide. Notre lien de parrainage reste valable toute l'année tant que le programme officiel Starlink existe."
         ]
       }
     ],
     "pros": [],
     "cons": [],
     "cta": {
-      "text": "Cumulez l'offre du Black Friday au Cyber Monday dans les zones éligibles avec le crédit de parrainage sur facture en France (45 €, sous réserve du montant affiché sur votre commande ouverte depuis le lien) après deux cycles mensuels complets réglés à temps. Tester votre adresse est gratuit et sans carte bancaire.",
+      "text": "Profitez de l'offre de fin d'année dans les zones sélectionnées, avec le crédit de parrainage sur facture en France (45 €, sous réserve du montant affiché sur votre commande ouverte depuis le lien) après deux cycles mensuels complets réglés à temps. Tester votre adresse est gratuit et sans carte bancaire.",
       "label": "Vérifier mon adresse via le lien officiel de parrainage",
       "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
       "sponsored": true
@@ -296342,7 +296340,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink vaut-il le coup même avec la fibre ? Tarifs par forfait, kit loué, fibre instable et utilisation comme connexion principale ou de secours.",
     "publishedAt": "20 novembre 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -296354,7 +296352,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Réponse rapide",
         "paragraphs": [
-          "Oui, [Starlink](/fr/coupons/starlink) vaut le coup là où aucune connexion stable n’arrive, mais aussi là où la fibre existe et coupe souvent ou débite bien moins que prévu. Nous l’avons souscrite comme alternative et connexion de secours à notre fibre instable. Si votre fibre est vraiment stable, elle reste plus avantageuse en prix et en latence. L’essai est peu risqué : le kit est loué à 0 € sur la commande de Paris, avec 30 jours pour le renvoyer.",
+          "Oui, [Starlink](/fr/coupons/starlink) vaut le coup là où aucune connexion stable n’arrive, mais aussi là où la fibre existe et coupe souvent ou débite bien moins que prévu. Nous l’avons souscrite comme alternative et connexion de secours à notre fibre instable. Si votre fibre est vraiment stable, elle reste plus avantageuse en prix et en latence. L’essai est peu risqué : le kit est loué à 0 € sur la commande de Guéret, avec 30 jours pour le renvoyer.",
           "Vous souscrivez pour la première fois en France ? Vous pouvez recevoir 45 € de crédit sur votre facture (sans remise immédiate sur le kit). Ouvrez notre lien de parrainage, vérifiez le montant sur votre commande avant de payer et gardez votre abonnement éligible actif et à jour pendant deux cycles complets."
         ],
         "links": [
@@ -296368,46 +296366,46 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Combien cela coûte",
         "paragraphs": [
-          "Le 23 novembre 2026, nous avons lu la page de commande officielle pour une adresse publique à Paris, avec l’offre de 30 % sur les forfaits. Le kit est loué, à 0 € au départ et 0 € par mois, et se renvoie si vous annulez. Le jour de la commande, il restait 19 € à payer. La page précise que le prix mensuel n’a pas de durée fixe et que Starlink peut le modifier avec un préavis de 30 jours."
+          "Nous avons lu la page de commande officielle pour une adresse publique à Guéret (place Bonnyaud). Les prix ci-dessous sont la mensualité sans promotion. Lors des campagnes pour nouveaux clients, certaines adresses bénéficient d’une réduction sur les premières mensualités : consultez le [guide de l’offre actuelle](/fr/reviews/starlink-black-friday-offre). Le kit est loué, à 0 € au départ et 0 € par mois, et se renvoie si vous annulez. Le jour de la commande, il restait 19 € à payer. La page précise que Starlink peut modifier le prix mensuel avec un préavis de 30 jours."
         ],
         "comparisonTable": {
           "headers": [
-            "Forfait à Paris",
-            "Par mois avec l’offre",
-            "Prix de base",
+            "Forfait à Guéret",
+            "Par mois, sans promotion",
+            "12 mensualités",
             "Kit loué",
             "Installation professionnelle"
           ],
           "rows": [
             [
               "Résidentiel 100 Mbit/s",
-              "24,50 €",
               "35 €",
+              "420 €",
               "Mini X, 0 € et 0 €/mois",
               "172 €, optionnelle"
             ],
             [
               "Résidentiel 200 Mbit/s",
-              "31,50 €",
               "45 €",
+              "540 €",
               "Standard 4, 0 € et 0 €/mois",
               "172 €, optionnelle"
             ],
             [
               "Résidentiel Max",
-              "45,50 €",
               "65 €",
+              "780 €",
               "Standard 4, 0 € et 0 €/mois",
               "Gratuite"
             ]
           ],
-          "caption": "Prix mensuels de la page de commande à Paris avec l’offre de 30 %. Le prix de base est celui de la grille sans l’offre ; le total à payer le jour de la commande était de 19 €."
+          "caption": "Prix mensuels sans promotion de la page de commande à Guéret. La colonne des 12 mensualités multiplie le prix mensuel par 12 ; le total à payer le jour de la commande est de 19 €."
         },
         "simulator": {
           "title": "Simulateur : ce que demande chaque scénario",
           "scenarios": [
             {
-              "label": "Paris, 100 Mbit/s",
+              "label": "Guéret, 100 Mbit/s",
               "lines": [
                 {
                   "label": "Kit loué (Mini X)",
@@ -296415,12 +296413,12 @@ const reviewsChunk2: unknown[] = [
                   "highlight": true
                 },
                 {
-                  "label": "Mensualité avec l’offre de 30 %",
-                  "value": "24,50 €"
+                  "label": "Mensualité",
+                  "value": "35 €"
                 },
                 {
-                  "label": "Mensualité de base",
-                  "value": "35 €"
+                  "label": "12 mensualités",
+                  "value": "420 €"
                 }
               ],
               "totalLabel": "À payer le jour de la commande (livraison)",
@@ -296428,7 +296426,7 @@ const reviewsChunk2: unknown[] = [
               "note": "Installation professionnelle optionnelle à 172 €. Vous renvoyez le kit si vous annulez."
             },
             {
-              "label": "Paris, 200 Mbit/s",
+              "label": "Guéret, 200 Mbit/s",
               "lines": [
                 {
                   "label": "Kit loué (Standard 4)",
@@ -296436,12 +296434,12 @@ const reviewsChunk2: unknown[] = [
                   "highlight": true
                 },
                 {
-                  "label": "Mensualité avec l’offre de 30 %",
-                  "value": "31,50 €"
+                  "label": "Mensualité",
+                  "value": "45 €"
                 },
                 {
-                  "label": "Mensualité de base",
-                  "value": "45 €"
+                  "label": "12 mensualités",
+                  "value": "540 €"
                 }
               ],
               "totalLabel": "À payer le jour de la commande (livraison)",
@@ -296449,15 +296447,15 @@ const reviewsChunk2: unknown[] = [
               "note": "Installation professionnelle optionnelle à 172 €."
             },
             {
-              "label": "Paris, Max",
+              "label": "Guéret, Max",
               "lines": [
                 {
                   "label": "Kit loué (Standard 4)",
                   "value": "0 € et 0 €/mois"
                 },
                 {
-                  "label": "Mensualité avec l’offre de 30 %",
-                  "value": "45,50 €"
+                  "label": "Mensualité",
+                  "value": "65 €"
                 },
                 {
                   "label": "Installation professionnelle",
@@ -296467,18 +296465,18 @@ const reviewsChunk2: unknown[] = [
               ],
               "totalLabel": "À payer le jour de la commande (livraison)",
               "totalValue": "19 €",
-              "note": "Mensualité de base de 65 €, sans durée fixe annoncée et avec un préavis de 30 jours."
+              "note": "Les 12 mensualités représentent 780 €. Pas de durée fixe annoncée, et un préavis de 30 jours en cas de changement de prix."
             }
           ]
         },
         "postParagraphs": [
-          "Le forfait de 200 Mbit/s est celui que beaucoup de comparatifs oublient : à 31,50 €, il coûte 7 € de plus par mois que le 100 Mbit/s et inclut le kit Standard 4 en location. Comme la page ne fixe pas de durée pour le prix réduit, ne multipliez pas ces tarifs par 12 sans vérifier votre propre commande.",
-          "Faites d’abord le calcul sans la récompense. Avec notre lien, la personne qui s’abonne reçoit 45 € en France après deux mois d’abonnement, sous forme de crédit sur la facture. Voyez le [parrainage Starlink](/fr/coupons/starlink)."
+          "Le forfait de 200 Mbit/s est celui que beaucoup de comparatifs oublient : à 45 €, il coûte 10 € de plus par mois que le 100 Mbit/s et inclut le kit Standard 4 en location. Comme le prix peut changer avec un préavis de 30 jours, vérifiez votre propre commande avant de multiplier ces tarifs par 12.",
+          "Faites d’abord le calcul sans la récompense. Avec notre lien, la personne qui s’abonne reçoit 45 € en France après deux cycles mensuels payés, sous forme de crédit sur la facture, à confirmer sur la commande. Voyez le [parrainage Starlink](/fr/coupons/starlink)."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-fr-planos-paris.webp",
           "alt": "Écran officiel de Starlink à Paris montrant le forfait 100 Mbit/s à 24,50 € par mois et le matériel loué à 0 €",
-          "caption": "Page de commande à Paris, consultée le 23/11/2026 : 100 Mbit/s à 24,50 € par mois et matériel loué à renvoyer si vous annulez.",
+          "caption": "Capture d’une promotion antérieure : page de commande à Paris, avec le 100 Mbit/s et le matériel loué à renvoyer si vous annulez.",
           "objectFit": "portrait",
           "aspectRatio": 0.5909
         }
@@ -296540,7 +296538,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Débit et jeux en ligne",
         "paragraphs": [
           "Les forfaits résidentiels annoncent un débit descendant, mais la performance varie selon le lieu et l'heure. Pour le jeu en ligne, regardez aussi le temps de réponse et les coupures.",
-          "Starlink publie dans ses spécifications une latence typique de 25 à 60 ms au sol. C'est une référence de l'entreprise, sans mesure à l'adresse de notre commande."
+          "Starlink publie dans ses spécifications une latence typique de 25 à 60 ms au sol. C'est une référence de l'entreprise, sans mesure à l'adresse de notre commande."
         ],
         "links": [
           {
@@ -296566,19 +296564,19 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Limites pratiques, contrat et support",
         "paragraphs": [
-          "La restitution obligatoire du matériel loué et l’absence de tarif mensuel figé constituent les principales limites contractuelles après les 30 jours d’essai. Sur la commande consultée à Paris, il n’y a pas de durée minimale, mais le kit à 0 € reste loué et doit être renvoyé en bon état en cas de résiliation. De plus, les prix promotionnels affichés n’ont pas de durée fixe ni de blocage tarifaire permanent : pensez à enregistrer une capture du récapitulatif avant de payer pour la comparer à vos factures.",
+          "La restitution obligatoire du matériel loué et l’absence de tarif mensuel figé constituent les principales limites contractuelles après les 30 jours d’essai. Sur la commande consultée à Guéret, il n’y a pas de durée minimale, mais le kit à 0 € reste loué et doit être renvoyé en bon état en cas de résiliation. De plus, la mensualité de votre adresse peut changer avec le temps, sans blocage tarifaire permanent : pensez à enregistrer une capture du récapitulatif avant de payer pour la comparer à vos factures.",
           "Sur le support et le fonctionnement quotidien, plusieurs contraintes s’appliquent aussi. L’assistance, le suivi de facturation et le retour du kit passent par votre compte Starlink sur le site ou dans l’application, d’où l’intérêt de conserver le numéro de commande et la référence de dossier en cas d’écart sur une facture. À l’usage, l’antenne exige une vue dégagée sur le ciel (branches et toits provoquent des coupures), subit des baisses temporaires de débit par très forte pluie ou orage, et s’interrompt lors des coupures de courant sans onduleur. Voyez aussi notre [lecture de Starlink sur Trustpilot](/fr/reviews/starlink-trustpilot-avis) sur l’assistance et la facturation."
         ]
       },
       {
         "heading": "Questions fréquentes",
         "bullets": [
-          "Starlink a-t-il un code promo ? Non. Starlink n'a pas de code promo : avec le lien de parrainage de Cecília, la personne qui s'abonne reçoit 45 € en France après deux mois d'abonnement, sous forme de crédit sur la facture, et le parrain reçoit le même montant.",
+          "Starlink a-t-il un code promo ? Non. Starlink n'a pas de code promo : avec le lien de parrainage de Cecília, la personne qui s'abonne reçoit 45 € en France après deux cycles mensuels payés, sous forme de crédit sur la facture, et le parrain reçoit le même montant.",
           "Starlink vaut-il le coup en ville ? Oui, là où la fibre locale coupe souvent ou débite bien moins que prévu, à condition d’avoir un ciel dégagé (c’était notre cas) ; si votre fibre actuelle est bon marché et stable, elle reste plus économique.",
           "Starlink est-il meilleur que la fibre ? En débit maximal et en latence, une fibre saine garde souvent l’avantage. En continuité face aux pannes locales et aux câbles coupés dans la rue, Starlink aide parce que c’est une voie indépendante de l’opérateur local.",
           "Starlink est-il bon pour les jeux ? Testez la latence et les coupures à votre adresse. La plage typique publiée par Starlink est une référence générale.",
           "Starlink est-il illimité ? Starlink annonce des données illimitées sur les forfaits résidentiels. Vérifiez sur la commande les limites de débit du forfait affiché.",
-          "Combien coûte Starlink par mois ? Pour une adresse à Paris, avec l’offre, 24,50 € le forfait 100 Mbit/s, 31,50 € le 200 Mbit/s et 45,50 € le Max ; les prix de base sont de 35 €, 45 € et 65 €. Le prix change selon l’adresse.",
+          "Combien coûte Starlink par mois ? Pour une adresse à Guéret, sans promotion, le forfait 100 Mbit/s coûte 35 €, le 200 Mbit/s 45 € et le Max 65 €. Le prix change selon l’adresse.",
           "Peut-on utiliser Starlink comme secours de la fibre ? Oui. Avec un routeur Dual-WAN à basculement automatique, Starlink prend le relais quand la fibre tombe ; sans lui, vous pouvez changer de réseau à la main. Vérifiez auprès du support Starlink ce que votre modèle exige pour le mode bypass."
         ]
       }
@@ -296597,7 +296595,7 @@ const reviewsChunk2: unknown[] = [
     "pros": [],
     "cons": [],
     "cta": {
-      "text": "Les nouveaux clients en France peuvent recevoir 45 € de crédit sur leur facture après deux cycles complets réglés. Ouvrez la commande Starlink via notre lien et vérifiez le montant avant de payer.",
+      "text": "Les nouveaux clients en France peuvent recevoir 45 € de crédit sur leur facture après deux cycles mensuels complets réglés. Ouvrez la commande Starlink via notre lien et vérifiez le montant avant de payer.",
       "label": "Ouvrir ma commande avec le parrainage",
       "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
       "sponsored": true
@@ -296644,11 +296642,11 @@ const reviewsChunk2: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "À Paris, le kit Starlink est loué à 0 €, sans durée minimale, et doit être renvoyé si vous annulez. Voyez les trois forfaits, les 30 jours et comment résilier.",
-    "metaDescription": "Starlink à Paris : kit loué à 0 €, pas de durée fixe, à renvoyer en cas d'annulation, remboursement sous 30 jours et résiliation depuis le compte.",
+    "description": "En France, le kit Starlink est loué à 0 €, sans durée minimale, et doit être renvoyé si vous annulez. Voyez les trois forfaits, les 30 jours et comment résilier.",
+    "metaDescription": "Starlink en France : kit loué à 0 €, sans durée fixe. Comment résilier, renvoyer le kit et demander un remboursement.",
     "publishedAt": "20 novembre 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -296660,7 +296658,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Réponse rapide",
         "paragraphs": [
-          "Sur la commande lue pour une adresse à Paris, [Starlink](/fr/coupons/starlink) n'impose pas de durée minimale : le matériel est loué, à 0 € au départ et 0 € par mois, et il faut le renvoyer si vous annulez le service. La commande prévoit le remboursement du kit et du premier mois si vous annulez et renvoyez le matériel en bon état dans les 30 jours. Les prix affichés n'ont pas de durée fixe, et Starlink peut les modifier avec un préavis de 30 jours.",
+          "Sur la commande lue pour une adresse à Guéret, [Starlink](/fr/coupons/starlink) n'impose pas de durée minimale : le matériel est loué, à 0 € au départ et 0 € par mois, et il faut le renvoyer si vous annulez le service. La commande prévoit le remboursement du kit et du premier mois si vous annulez et renvoyez le matériel en bon état dans les 30 jours. Les prix affichés n'ont pas de durée fixe, et Starlink peut les modifier avec un préavis de 30 jours.",
           "Vous souscrivez pour la première fois en France ? Vous pouvez recevoir 45 € de crédit sur votre facture. Ouvrez notre lien de parrainage avant de commander, vérifiez le montant affiché et gardez votre abonnement éligible actif et à jour pendant deux cycles complets de facturation."
         ],
         "links": [
@@ -296672,58 +296670,58 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "Paris : trois forfaits, un seul modèle de location",
+        "heading": "Guéret : trois forfaits, un seul modèle de location",
         "paragraphs": [
-          "Sur la page de commande lue le 23 novembre 2026 pour une adresse à Paris, les trois forfaits résidentiels utilisent du matériel loué à 0 €, sans frais mensuels de kit. Le 100 Mbit/s coûtait 24,50 € par mois (35 € moins 30 % de remise, jusqu'à la fin novembre) avec un Mini X ; le 200 Mbit/s, 31,50 € (45 € de base) avec un Standard 4 ; le Max, 45,50 € (65 € de base), lui aussi avec un Standard 4.",
-          "La livraison coûtait 19 € ce jour-là. L'installation professionnelle est facultative : 172 € sur le 100 et le 200 Mbit/s, 0 € sur le Max. Le récapitulatif indique le prix mensuel de 35 € moins 10,50 € de remise, le Mini X loué à 0 € et 19 € à payer aujourd'hui.",
+          "Sur la page de commande lue pour une adresse à Guéret (place Bonnyaud), les trois forfaits résidentiels utilisent du matériel loué à 0 €, sans frais mensuels de kit. Le 100 Mbit/s coûte 35 € par mois, sans promotion, avec un Mini X ; le 200 Mbit/s, 45 € avec un Standard 4 ; le Max, 65 €, lui aussi avec un Standard 4. Lors des campagnes pour nouveaux clients, certaines adresses bénéficient d'une réduction sur les premières mensualités : consultez le [guide de l'offre actuelle](/fr/reviews/starlink-black-friday-offre).",
+          "La livraison coûte 19 € à la commande. L'installation professionnelle est facultative : 172 € sur le 100 et le 200 Mbit/s, 0 € sur le Max. Les captures de Paris ci-dessous viennent d'une promotion antérieure : elles montrent la structure du récapitulatif, avec le Mini X loué à 0 € et 19 € à payer aujourd'hui, mais pas les prix actuels.",
           "La FAQ du récapitulatif précise que le prix mensuel affiché n'a pas de durée fixe et que Starlink peut modifier ses prix avec un préavis de 30 jours. Nous n'avons relevé aucun frais de résiliation ni durée minimale sur cette page."
         ],
         "images": [
           {
             "src": "/images/reviews/starlink/starlink-fr-planos-paris.webp",
             "alt": "Page des forfaits Starlink à Paris avec le 100 Mbit/s à 24,50 € par mois, le matériel loué à 0 € et la mention de renvoyer le matériel loué",
-            "caption": "Paris, consulté le 23/11/2026 : 100 Mbit/s à 24,50 € par mois et matériel loué à 0 €.",
+            "caption": "Capture d'une promotion antérieure à Paris : 100 Mbit/s et matériel loué à 0 €.",
             "objectFit": "portrait",
             "aspectRatio": 0.5909
           },
           {
             "src": "/images/reviews/starlink/starlink-fr-recapitulatif-paris.webp",
             "alt": "Récapitulatif de commande Starlink à Paris avec 35 € moins 10,50 €, le Mini X loué à 0 € et 19 € à payer aujourd'hui",
-            "caption": "Récapitulatif à Paris, consulté le 23/11/2026 : 35 € moins 10,50 €, Mini X à 0 € et 19 € aujourd'hui.",
+            "caption": "Capture d'une promotion antérieure : récapitulatif à Paris avec le Mini X à 0 € et 19 € à payer aujourd'hui.",
             "objectFit": "portrait",
             "aspectRatio": 0.6625
           }
         ]
       },
       {
-        "heading": "Les trois forfaits à Paris en un coup d'œil",
+        "heading": "Les trois forfaits à Guéret en un coup d'œil",
         "paragraphs": [
-          "Le tableau reprend ce que la page de commande affichait pour cette adresse. Votre adresse peut afficher autre chose."
+          "Le tableau reprend ce que la page de commande affiche pour cette adresse. Votre adresse peut afficher autre chose."
         ],
         "comparisonTable": {
-          "caption": "Valeurs lues sur la commande ; la remise de 30 % allait jusqu'à la fin novembre.",
+          "caption": "Valeurs lues sur la commande, sans promotion.",
           "headers": [
             "Forfait",
-            "Par mois (prix de base)",
+            "Par mois, sans promotion",
             "Matériel loué",
             "Installation professionnelle"
           ],
           "rows": [
             [
               "100 Mbit/s",
-              "24,50 € (35 €)",
+              "35 €",
               "Mini X à 0 €",
               "172 €, facultative"
             ],
             [
               "200 Mbit/s",
-              "31,50 € (45 €)",
+              "45 €",
               "Standard 4 à 0 €",
               "172 €, facultative"
             ],
             [
               "Max",
-              "45,50 € (65 €)",
+              "65 €",
               "Standard 4 à 0 €",
               "0 €"
             ]
@@ -296758,7 +296756,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Comment résilier",
         "paragraphs": [
           "Sur la page d'accueil de votre compte Starlink, ouvrez « Votre abonnement ». À côté du forfait, choisissez « Gérer », puis « Annuler le service ». Les intitulés peuvent varier légèrement selon la langue de l'interface.",
-          "Pour éviter un nouveau cycle, faites la démarche avant 00 h 00 UTC le jour de facturation. À Paris en novembre, cela correspond à 1 h du matin ce jour-là.",
+          "Pour éviter un nouveau cycle, faites la démarche avant 00 h 00 UTC le jour de facturation. En France, en hiver, cela correspond à 1 h du matin ce jour-là.",
           "D'après le centre d'aide, le service reste actif jusqu'à la fin de la période payée. Si vous changez d'avis avant la fin, cherchez « Reprendre » sur la page d'accueil. La réactivation après une annulation dépend de la disponibilité dans la zone."
         ],
         "bullets": [
@@ -296780,15 +296778,15 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "Prix promotionnel et changement de forfait",
+        "heading": "Prix mensuel et changement de forfait",
         "paragraphs": [
-          "Les prix lus étaient remisés de 30 % sur le tarif mensuel jusqu'à la fin novembre. Comme la FAQ de la commande le dit, le prix mensuel n'a pas de durée fixe. Annuler ou changer de forfait peut aussi mettre fin à un prix promotionnel : lisez les conditions de votre commande avant de modifier quoi que ce soit."
+          "Comme la FAQ de la commande le dit, le prix mensuel n'a pas de durée fixe : Starlink peut le modifier avec un préavis de 30 jours. Annuler ou changer de forfait peut aussi modifier les conditions qui s'appliquent à votre abonnement : lisez celles de votre commande avant de modifier quoi que ce soit."
         ]
       },
       {
         "heading": "Avant de payer : vérifiez votre commande",
         "paragraphs": [
-          "Le parrainage ne compte que si la commande part d'un lien de parrainage, ouvert avant le paiement et sur starlink.com. Une fois payé, ou sur une place de marché, il est impossible de l'ajouter. Ouvrir le lien n'engage à rien : votre adresse montre quel modèle s'applique, et les 30 jours couvrent l'essai. Le crédit arrive sur la facture après deux mois d'abonnement et ne réduit pas le prix du kit."
+          "Le parrainage ne compte que si la commande part d'un lien de parrainage, ouvert avant le paiement et sur starlink.com. Une fois payé, ou sur une place de marché, il est impossible de l'ajouter. Ouvrir le lien n'engage à rien : votre adresse montre quel modèle s'applique, et les 30 jours couvrent l'essai. Le crédit arrive sur la facture après deux cycles mensuels payés, à confirmer sur la commande, et ne réduit pas le prix du kit."
         ],
         "checklist": {
           "title": "Avant de payer",
@@ -296810,12 +296808,12 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Questions fréquentes",
         "bullets": [
-          "Starlink a-t-il un code promo ? Non. Starlink n'a pas de code promo : avec le lien de parrainage de Cecília, le nouvel abonné reçoit 45 € en France après deux mois d'abonnement, en crédit sur la facture, et le parrain reçoit le même montant.",
-          "Starlink a-t-il un engagement ? Sur la commande lue pour une adresse à Paris, non : le kit est loué, sans durée minimale ni frais de résiliation relevés. Dans d'autres pays, un kit subventionné peut imposer 12 mois. Vérifiez le récapitulatif de votre commande avant de payer.",
+          "Starlink a-t-il un code promo ? Non. Starlink n'a pas de code promo : avec le lien de parrainage de Cecília, le nouvel abonné reçoit 45 € en France après deux cycles mensuels payés, en crédit sur la facture, et le parrain reçoit le même montant.",
+          "Starlink a-t-il un engagement ? Sur la commande lue pour une adresse à Guéret, non : le kit est loué, sans durée minimale ni frais de résiliation relevés. Dans d'autres pays, un kit subventionné peut imposer 12 mois. Vérifiez le récapitulatif de votre commande avant de payer.",
           "Faut-il renvoyer le matériel Starlink ? Oui. Le kit est loué, et la commande demande de le retourner si vous annulez le service.",
-          "Combien coûte la résiliation de Starlink ? Nous n'avons relevé aucun frais de résiliation sur la commande de Paris. Le matériel loué doit être renvoyé.",
+          "Combien coûte la résiliation de Starlink ? Nous n'avons relevé aucun frais de résiliation sur la commande de Guéret. Le matériel loué doit être renvoyé.",
           "Peut-on annuler Starlink à tout moment ? La demande se fait depuis le compte. Pour éviter un nouveau cycle, faites-la avant 00 h 00 UTC le jour de facturation.",
-          "Le prix promotionnel reste-t-il le même indéfiniment ? Non : la commande précise que le prix mensuel n'a pas de durée fixe et que Starlink peut le modifier avec un préavis de 30 jours.",
+          "Le prix mensuel reste-t-il le même indéfiniment ? Non : la commande précise que le prix mensuel n'a pas de durée fixe et que Starlink peut le modifier avec un préavis de 30 jours.",
           "Peut-on rendre Starlink sous 30 jours ? La commande prévoit le remboursement du kit et du premier mois si le service est annulé et le kit renvoyé en bon état dans les 30 jours."
         ]
       }
@@ -296884,7 +296882,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Comment reconnaître le site officiel de Starlink, utiliser la liste des revendeurs autorisés et éviter les profils et sites qui reprennent son nom.",
     "publishedAt": "20 novembre 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -296931,7 +296929,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-fr-planos-paris.webp",
           "alt": "Écran officiel des forfaits résidentiels sur starlink.com pour Paris",
-          "caption": "Écran des forfaits sur starlink.com pour une adresse à Paris, consulté le 23 novembre 2026.",
+          "caption": "Capture d'une promotion antérieure : écran des forfaits sur starlink.com pour une adresse à Paris.",
           "objectFit": "portrait",
           "aspectRatio": 0.5909
         }
@@ -297013,7 +297011,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Questions fréquentes",
         "bullets": [
-          "Starlink a-t-il un code promo ? Non. Starlink n'a pas de code promo : avec le lien de parrainage de Cecília, le nouvel abonné reçoit 45 € en France après deux mois d'abonnement, en crédit sur la facture, et le parrain reçoit le même montant.",
+          "Starlink a-t-il un code promo ? Non. Starlink n'a pas de code promo : avec le lien de parrainage de Cecília, le nouvel abonné reçoit 45 € en France après deux cycles mensuels payés, en crédit sur la facture, et le parrain reçoit le même montant.",
           "Starlink est-il fiable ? Oui, Starlink est le service officiel d'internet par satellite de SpaceX. Pour acheter en sécurité, vérifiez que vous êtes sur starlink.com ou contrôlez le vendeur sur la liste officielle des revendeurs autorisés avant de payer.",
           "Quel est le site officiel de Starlink ? Le site officiel est starlink.com.",
           "Comment confirmer qu'un vendeur est autorisé ? Consultez la liste des revendeurs de Starlink et vérifiez qui est le vendeur de l'annonce avant de payer.",
@@ -297085,7 +297083,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink sur Trustpilot : note de 1,6 pour 879 avis sur un profil non revendiqué. Ce que disent les avis récents à une et à cinq étoiles.",
     "publishedAt": "20 novembre 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -297111,7 +297109,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "La note et la répartition des étoiles",
         "paragraphs": [
-          "Nous avons lu le profil public de Starlink Development le 23 novembre 2026."
+          "Nous avons lu le profil public de Starlink Development."
         ],
         "comparisonTable": {
           "headers": [
@@ -297160,7 +297158,7 @@ const reviewsChunk2: unknown[] = [
               "0 % (aucune sur 464)"
             ]
           ],
-          "caption": "Trustpilot, profil starlink.com, lu le 23 novembre 2026."
+          "caption": "Trustpilot, profil starlink.com, au moment de notre lecture."
         },
         "metrics": {
           "items": [
@@ -297247,7 +297245,7 @@ const reviewsChunk2: unknown[] = [
           {
             "src": "/images/reviews/starlink/starlink-fr-planos-paris.webp",
             "alt": "Écran des offres Starlink pour Paris : 100 Mbit/s à 24,50 € par mois, avec le matériel en location à 0 €",
-            "caption": "Paris, offre 100 Mbit/s : mensualité, matériel en location à 0 € et l’indication de rendre le matériel loué. Le genre d’écran à conserver. Consultation du 23 novembre 2026.",
+            "caption": "Capture d’une promotion antérieure à Paris : mensualité, matériel en location à 0 € et l’indication de rendre le matériel loué. Le genre d’écran à conserver.",
             "objectFit": "portrait",
             "aspectRatio": 0.5909
           },
@@ -297286,7 +297284,7 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "Avant de souscrire, vérifiez le site et les conditions. Pour reconnaître le site officiel et les profils qui reprennent le nom, voir [Starlink est-il fiable ?](/fr/reviews/starlink-est-il-fiable).",
           "Ouvrir la commande ne vous engage à rien : offre, prix, disponibilité et conditions du contrat n’apparaissent qu’après la saisie de votre adresse. La politique des 30 jours de Starlink prévoit un remboursement si vous résiliez et renvoyez le kit sans dommage dans ce délai, selon votre commande ; pour un kit subventionné avec engagement, vérifiez s’il y a des frais après les 30 jours.",
-          "La page du [parrainage Starlink](/fr/coupons/starlink) donne le lien et les règles du programme. Un parrainage n’est pas un coupon : la récompense arrive en crédit sur la facture après deux mois d’abonnement, et les offres Prioritaire, Enterprise et Commerciale n’y ouvrent pas droit."
+          "La page du [parrainage Starlink](/fr/coupons/starlink) donne le lien et les règles du programme. Un parrainage n’est pas un coupon : la récompense arrive en crédit sur la facture après deux cycles mensuels payés, et les offres Prioritaire, Enterprise et Commerciale n’y ouvrent pas droit."
         ],
         "emphasis": "D’après les chiffres du tableau, pour qui n’a pas de bonne solution internet à son adresse, s’abonner est raisonnable une fois l’offre, le kit, les taxes et le contrat vérifiés sur starlink.com pour cette adresse, car le 1,6 reflète des plaintes de support, de facturation et de prix plus que de qualité du signal.",
         "links": [
@@ -297300,7 +297298,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Questions fréquentes",
         "bullets": [
-          "Starlink propose-t-il un code de réduction ? Non. Starlink n’a pas de coupon : avec le lien de parrainage de Cecília, le nouvel abonné reçoit 45 € en France après deux mois d’abonnement, en crédit sur la facture, et la personne qui l’a parrainé reçoit le même montant.",
+          "Starlink propose-t-il un code de réduction ? Non. Starlink n’a pas de coupon : avec le lien de parrainage de Cecília, le nouvel abonné reçoit 45 € en France après deux cycles mensuels payés, en crédit sur la facture, et la personne qui l’a parrainé reçoit le même montant.",
           "Quelle est la note de Starlink sur Trustpilot ? Le profil de starlink.com affiche un TrustScore de 1,6 pour 879 avis, dont 71 % à une étoile.",
           "Pourquoi la note est-elle si basse ? Le profil n’est pas revendiqué : pas d’offre payante, pas d’invitations à laisser un avis, pas de réponses de l’entreprise, il réunit donc surtout des personnes qui ont eu un problème. Dans notre lecture des 40 avis à une étoile les plus récents, le support, les coupures, les hausses de prix et la facturation dominaient les plaintes.",
           "Quel profil Starlink consulter ? Cherchez le profil dont le domaine est starlink.com. D’autres reprennent le nom avec des domaines différents.",
@@ -297372,7 +297370,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Neukunden in Deutschland können über unseren Empfehlungslink 45 € Rechnungsguthaben erhalten. Prüfen Sie die Prämie vor dem Bezahlen.",
     "publishedAt": "20. November 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -297403,12 +297401,12 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-de-planos-berlim.webp",
           "alt": "Starlink-Bestellseite für Berlin mit dem Tarif Privathaushalt 100 Mbit/s zu 17,50 € pro Monat, 0 € Hardware und dem Hinweis, gemietete Hardware zurückzusenden",
-          "caption": "Berlin: die Tarife der Bestellseite, abgerufen am 23. November 2026.",
+          "caption": "Aufnahme aus einer früheren Aktion: die Tarife der Bestellseite für Berlin.",
           "objectFit": "portrait",
           "aspectRatio": 0.5909
         },
         "comparisonTable": {
-          "caption": "Preise auf starlink.com am 23. November 2026 gelesen, ohne einen Kauf abzuschließen. Die Aktionspreise gelten 3 Monate mit 50 % Rabatt; danach gilt der volle Preis, und der Vertrag läuft von Monat zu Monat mit gebührenfreier Kündigung. Die Gutschrift ist kein Rabatt beim Bezahlen: Sie kommt nach zwei vollen Zyklen.",
+          "caption": "Preise auf starlink.com für Referenzadressen gelesen (Berlin, Alexanderplatz), ohne einen Kauf abzuschließen. Es sind Monatspreise ohne Aktion; der Vertrag läuft von Monat zu Monat mit gebührenfreier Kündigung. Die Gutschrift ist kein Rabatt beim Bezahlen: Sie kommt nach zwei vollen Zyklen.",
           "headers": [
             "Auf starlink.com gelesenes Szenario",
             "Ohne Empfehlungslink",
@@ -297418,21 +297416,21 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "Deutschland, Privathaushalt 100 Mbit/s (Berlin)",
-              "17,50 €/Monat für 3 Monate (danach 35 €), 0 € Hardware-Miete, 19 € heute",
+              "35 €/Monat, 0 € Hardware-Miete, 19 € heute",
               "Dieselbe Bestellung + 45 € Gutschrift nach 2 bezahlten Zyklen",
-              "Mehr als 2,5 Monate des Aktionstarifs und mehr als das Doppelte der Versandkosten"
+              "Mehr als einen Monatspreis und mehr als das Doppelte der Versandkosten"
             ],
             [
               "Deutschland, Privathaushalt 200 Mbit/s (Berlin)",
-              "27,50 €/Monat für 3 Monate (danach 55 €), 0 € Hardware-Miete",
+              "55 €/Monat, 0 € Hardware-Miete",
               "Dieselbe Bestellung + 45 € Gutschrift",
-              "Gut anderthalb Monate des Aktionstarifs"
+              "Gut 80 % eines Monatspreises"
             ],
             [
               "Deutschland, Privathaushalt Max (Berlin)",
-              "37,50 €/Monat für 3 Monate (danach 75 €), 0 € Hardware-Miete",
+              "75 €/Monat, 0 € Hardware-Miete",
               "Dieselbe Bestellung + 45 € Gutschrift",
-              "Gut ein Monat des Aktionstarifs"
+              "Etwa 60 % eines Monatspreises"
             ]
           ]
         },
@@ -297447,8 +297445,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "0 €, bei Kündigung zurückzusenden"
                 },
                 {
-                  "label": "Monatspreis im Aktionszeitraum (3 Monate)",
-                  "value": "17,50 €/Monat"
+                  "label": "Monatspreis",
+                  "value": "35 €/Monat"
                 },
                 {
                   "label": "Empfehlungsgutschrift nach 2 bezahlten Zyklen",
@@ -297457,7 +297455,7 @@ const reviewsChunk2: unknown[] = [
                 }
               ],
               "totalLabel": "Gutschrift im Vergleich zum Monatspreis",
-              "totalValue": "Mehr als 2,5 Monate gedeckt",
+              "totalValue": "Mehr als einen Monat gedeckt",
               "note": "Sie zahlen denselben Preis wie auf der Website und behalten 30 Tage Testzeit."
             },
             {
@@ -297468,8 +297466,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "0 €, bei Kündigung zurückzusenden"
                 },
                 {
-                  "label": "Monatspreis im Aktionszeitraum (3 Monate)",
-                  "value": "27,50 €/Monat"
+                  "label": "Monatspreis",
+                  "value": "55 €/Monat"
                 },
                 {
                   "label": "Empfehlungsgutschrift nach 2 bezahlten Zyklen",
@@ -297478,7 +297476,7 @@ const reviewsChunk2: unknown[] = [
                 }
               ],
               "totalLabel": "Gutschrift im Vergleich zum Monatspreis",
-              "totalValue": "Gut 1,5 Monate gedeckt",
+              "totalValue": "Gut 80 % eines Monats gedeckt",
               "note": "Heute sind 19 € Versand fällig; die Gutschrift kommt später, nicht an der Kasse."
             },
             {
@@ -297538,7 +297536,7 @@ const reviewsChunk2: unknown[] = [
             "Ich habe die Bestellung über Cecílias Empfehlungslink in diesem Fenster geöffnet, damit die Gutschrift nicht verloren geht.",
             "Ich habe geprüft, dass die Adressleiste auf starlink.com steht, bevor ich Daten eingebe.",
             "Ich habe den Hinderniscan der Starlink-App an der geplanten Stelle durchgeführt, um freien Himmel zu bestätigen.",
-            "Ich habe in der Bestellübersicht den Empfehlungshinweis, den Kitpreis und eine mögliche 12-Monats-Bindung gesehen.",
+            "Ich habe in der Bestellübersicht den Empfehlungshinweis, den Kitpreis und die Vertragslaufzeit gesehen.",
             "Ich habe vor dem Bezahlen einen Screenshot der Übersicht mit Monatspreis und 30-Tage-Regel gespeichert."
           ]
         }
@@ -297603,15 +297601,15 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "Und das Black-Friday-Angebot?",
+        "heading": "Aktionen und die Empfehlungsgutschrift",
         "paragraphs": [
-          "In Deutschland zeigte die Bestellseite zuletzt 50 % Rabatt auf Tarife für Privathaushalt und Reise, für 3 Monate. Ob Angebot und Empfehlung in Ihrer Bestellung gemeinsam erscheinen, sehen Sie vor dem Bezahlen. Die Rechnung dazu steht im [Leitfaden zum Black-Friday-Angebot](/de/reviews/starlink-black-friday-angebot).",
-          "In der Bestellübersicht für den 200-Mbit/s-Tarif in Berlin zeigte Starlink 55 € mit 3 Monaten Rabatt von 27,50 €, das Kit zur Miete für 0 € und 19 € am Bestelltag. Wer sich vor der Bindung sorgt, liest den [Leitfaden zu Vertrag und Kündigung bei Starlink](/de/reviews/starlink-vertrag-kuendigen) und [lohnt sich Starlink](/de/reviews/lohnt-sich-starlink)."
+          "In Aktionen für Neukunden gibt es an manchen Adressen Rabatt auf die ersten Monatsraten, das aktuelle Angebot steht im [Ratgeber zum aktuellen Angebot](/de/reviews/starlink-black-friday-angebot). Die Empfehlungsgutschrift und der Rabatt sind zwei getrennte Dinge: Die Gutschrift kommt nach zwei bezahlten Zyklen auf die Rechnung, der Rabatt erscheint in der Bestellung. Prüfen Sie beides vor dem Bezahlen.",
+          "Wer sich vor der Bindung sorgt, liest den [Leitfaden zu Vertrag und Kündigung bei Starlink](/de/reviews/starlink-vertrag-kuendigen) und [lohnt sich Starlink](/de/reviews/lohnt-sich-starlink)."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-de-bestelluebersicht-berlim.webp",
           "alt": "Starlink-Bestellübersicht für Berlin mit dem Tarif 200 Mbit/s zu 55 €, dem Hinweis auf Verlängerung von Monat zu Monat mit gebührenfreier Kündigung, 3 Monaten Rabatt von 27,50 € und 19 € am Bestelltag",
-          "caption": "Berlin: Bestellübersicht des Tarifs 200 Mbit/s, abgerufen am 23. November 2026.",
+          "caption": "Aufnahme aus einer früheren Aktion: Bestellübersicht des Tarifs 200 Mbit/s in Berlin.",
           "objectFit": "portrait",
           "aspectRatio": 0.5889
         }
@@ -297626,7 +297624,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Häufige Fragen",
         "bullets": [
-          "Hat Starlink einen Rabattgutschein? Nein. Starlink hat keinen Gutschein: Über den Empfehlungslink von Cecília erhält, wer abonniert, in Deutschland 45 € nach zwei Monaten Abonnement, als Gutschrift auf der Rechnung, und wer empfohlen hat, erhält denselben Betrag.",
+          "Hat Starlink einen Rabattgutschein? Nein. Starlink hat keinen Gutschein: Über den Empfehlungslink von Cecília erhält, wer abonniert, in Deutschland 45 € als Gutschrift auf der Rechnung, nach zwei bezahlten Abrechnungszyklen, und wer empfohlen hat, erhält denselben Betrag.",
           "Wie funktioniert die Starlink-Empfehlung? Bestellen Sie auf starlink.com über den Link, prüfen Sie die angewendete Empfehlung, aktivieren Sie das Kit und halten Sie den Dienst zwei volle Monatszyklen aktiv und bezahlt.",
           "Wie viel bringt die Starlink-Empfehlung? Der Betrag hängt vom Land ab, in dem Sie sich anmelden, und steht in Ihrer Bestellung. Wer empfiehlt, erhält denselben Betrag.",
           "Wann kommt die Starlink-Prämie? Laut Hilfecenter kann die Auszahlung frühestens 60 Tage nach der Aktivierung beginnen, wenn die Empfehlung die Bedingungen des Programms erfüllt.",
@@ -297697,11 +297695,11 @@ const reviewsChunk2: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "So funktionieren die Privathaushalt-Tarife, das Miet-Kit in Deutschland, die Jahresrechnung und die Empfehlungsgutschrift über unseren Einladungslink.",
+    "description": "So funktionieren das Jahresendangebot von Starlink, die Privathaushalt-Tarife, das Miet-Kit in Deutschland, die Jahresrechnung und die Empfehlungsgutschrift.",
     "metaDescription": "Starlink Black Friday & Cyber Monday 2026 in Deutschland: Privathaushalt-Tarife, Miet-Kit ohne Laufzeit und Empfehlungsgutschrift auf die Rechnung.",
     "publishedAt": "20. November 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -297713,7 +297711,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Schnelle Antwort",
         "paragraphs": [
-          "Von Black Friday bis Cyber Monday (offizielles Aktionsende am 1. Dezember 2026 um 08:00 UTC, auf dem Banner als 30. November ausgewiesen) gewährt [Starlink](/de/coupons/starlink) Neukunden in ausgewählten Gebieten Deutschlands laut dem am 28. November 2026 geprüften offiziellen Aktionsartikel 50 % Rabatt für die ersten 6 Monate auf Privathaushalt-Tarife — in unserer Berliner Bestellabfrage vom 23. November ab 17,50 €/Monat für 100 Mbit/s bei 0 € Miet-Kit und 19 € Versand am Bestelltag.",
+          "Black Friday und Cyber Monday sind vorbei, aber [Starlink](/de/coupons/starlink) hat ein Jahresendangebot: In ausgewählten Gebieten Deutschlands zahlen Neukunden sechs Monate lang nur die Hälfte der Monatsgebühr, wenn sie bis zum 26. Dezember 2026 bestellen. In unserer Berliner Bestellabfrage (Alexanderplatz) kostet der 100-Mbit/s-Tarif dann 17,50 € statt 35 € im Monat, bei 0 € Miet-Kit und 19 € Versand am Bestelltag.",
           "Wer die Bestellung über unseren Empfehlungslink startet, erhält nach zwei vollständig bezahlten Monatszyklen zusätzlich eine Rechnungsgutschrift (45 € Referenzwert in Deutschland, maßgeblich ist der in Ihrer über den Link geöffneten Bestellung vor Zahlung angezeigte Betrag). Prüfen Sie Ihre Adresse unten unverbindlich und lesen Sie auch unseren [Praxistest zu Hause mit Starlink Mini X und Router Mini](/de/reviews/starlink-mini-x-test-zuhause-erste-eindruecke)."
         ],
         "links": [
@@ -297727,7 +297725,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Die drei Tarife in Deutschland: 6 Monate mit 50 % und 12-Monats-Rechnung",
         "paragraphs": [
-          "Am 28. November 2026 bestätigten die aktualisierten offiziellen Starlink-Aktionsbedingungen („Black Friday Residential Service Promotion“) für Deutschland 50 % Rabatt auf die ersten 6 Monate (von Black Friday bis Cyber Monday) für Neukunden in den Tarifen Privathaushalt 100 Mbit/s, 200 Mbit/s und Max inklusive Mietoptionen. In unserer Berliner Bestellabfrage vom 23. November 2026 (Alexanderplatz) lagen die Monatspreise bei 17,50 € statt 35 € (100 Mbit/s), 27,50 € statt 55 € (200 Mbit/s) und 37,50 € statt 75 € (Max), jeweils mit Miet-Kit zu 0 € vorab / 0 € monatlich und 19 € Versand am Bestelltag.",
+          "Das Jahresendangebot gilt für Neukunden in den Tarifen Privathaushalt 100 Mbit/s, 200 Mbit/s und Max, auch mit Miet-Kit: 50 % Rabatt auf die Monatsgebühr der ersten 6 Monate, nur auf den Service. Auch wer das Kit bei einem autorisierten Händler kauft, bekommt den Rabatt, wenn er es rechtzeitig aktiviert. In unserer Berliner Bestellabfrage (Alexanderplatz) lagen die Monatspreise bei 17,50 € statt 35 € (100 Mbit/s), 27,50 € statt 55 € (200 Mbit/s) und 37,50 € statt 75 € (Max), jeweils mit Miet-Kit zu 0 € vorab / 0 € monatlich und 19 € Versand am Bestelltag.",
           "Da die 45 € Empfehlungsgutschrift nach zwei bezahlten Monatszyklen auf der Rechnung landet und ab Monat 7 der Normalpreis gilt, sehen die beiden Summen beim 100-Mbit/s-Tarif so aus: Versand (19 €) plus die ersten zwei Monatsrechnungen (2 × 17,50 €) ergeben 54 € Vorleistung vor der 45-€-Gutschrift; auf 12 Monate gerechnet (19 € + 105 € für 6 Aktionsmonate + 210 € für 6 Normalmonate) zahlen Sie 334 € ohne Link bzw. 289 € netto mit der 45-€-Prämie."
         ],
         "comparisonTable": {
@@ -297768,7 +297766,7 @@ const reviewsChunk2: unknown[] = [
               "-"
             ]
           ],
-          "caption": "Berliner Bestellabfrage vom 23.11.2026 kombiniert mit der am 28.11.2026 im offiziellen Regelwerk bestätigten 6-Monats-Aktionsdauer in Deutschland."
+          "caption": "Preise aus unserer Berliner Bestellabfrage (Alexanderplatz) mit dem Jahresendangebot: 50 % Rabatt für 6 Monate."
         },
         "simulator": {
           "title": "Schneller Rechner: 2 Zyklen und 12 Monate (100 Mbit/s)",
@@ -297841,7 +297839,7 @@ const reviewsChunk2: unknown[] = [
         "postParagraphs": [
           "Auf sechs Monate gerechnet kostet der 100-Mbit/s-Tarif 105 €, der 200-Mbit/s-Tarif 165 € und der Max 225 €, bevor ab Monat 7 der reguläre Tarif greift. Wie schnell die kompakte Antenne samt Router Mini im Alltag eingerichtet ist, zeigt unser [Testbericht zu Hause mit der Starlink Mini X](/de/reviews/starlink-mini-x-test-zuhause-erste-eindruecke)."
         ],
-        "emphasis": "Auf Basis der Berliner Abfrage vom 23. November und der bestätigten 6-Monats-Regel fallen beim 100-Mbit/s-Tarif 19 € am Bestelltag und 17,50 €/Monat in den ersten sechs Monaten an (54 € bis zum Ende des zweiten Zyklus vor der Gutschrift, und 289 € netto über 12 Monate bei 45 € Empfehlungsprämie).",
+        "emphasis": "Auf Basis der Berliner Abfrage und der 6-Monats-Regel des Jahresendangebots fallen beim 100-Mbit/s-Tarif 19 € am Bestelltag und 17,50 €/Monat in den ersten sechs Monaten an (54 € bis zum Ende des zweiten Zyklus vor der Gutschrift, und 289 € netto über 12 Monate bei 45 € Empfehlungsprämie).",
         "links": [
           {
             "label": "Rabatt und Empfehlungsprämie für meine Adresse prüfen",
@@ -297867,13 +297865,13 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Gilt das Angebot an Ihrer Adresse?",
         "paragraphs": [
-          "Die 50-%-Aktion für die ersten 6 Monate gilt in ausgewählten Gebieten Deutschlands (sowie in Österreich/Schweiz nur, sofern die Bestellseite sie vor Ort ausweist; im offiziellen globalen 6-Monats-Artikel ist Deutschland namentlich aufgeführt). Geben Sie immer Ihre genaue Installationsadresse ein.",
-          "Der Berliner Screenshot unten stammt aus unserer früheren Abfrage vom 23. November, bevor wir am 28. November im offiziellen Regelwerk die 6-Monats-Dauer für die Black-Friday-bis-Cyber-Monday-Aktion verifiziert haben."
+          "Das Jahresendangebot gilt nur in ausgewählten Gebieten, nicht im ganzen Land. Deutschland und Österreich stehen in der offiziellen Länderliste der Aktion. Geben Sie immer Ihre genaue Installationsadresse ein.",
+          "Der Berliner Screenshot unten stammt aus einer früheren Aktion und zeigt die Tarifansicht mit den drei Privathaushalt-Stufen. Maßgeblich ist immer Ihre eigene Bestellseite."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-de-planos-berlim.webp",
           "alt": "Starlink-Bestellung für Berlin mit den Tarifen 100 Mbit/s, 200 Mbit/s und Max, dem Aktionspreis und dem Hinweis, das gemietete Kit zurückzusenden",
-          "caption": "Berliner Tarifansicht mit den drei Privathaushalt-Stufen und Miet-Kit für 0 €.",
+          "caption": "Aufnahme aus einer früheren Aktion: Berliner Tarifansicht mit den drei Privathaushalt-Stufen und Miet-Kit für 0 €.",
           "aspectRatio": 0.5909,
           "objectFit": "portrait"
         }
@@ -297881,13 +297879,13 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Miet-Kit, Kündigung und 30 Tage zum Testen",
         "paragraphs": [
-          "Das Kit wird für 0 € gemietet und muss bei Kündigung zurückgeschickt werden. Kündigen Sie innerhalb von 30 Tagen und senden das unbeschädigte Kit zurück, erstattet Starlink die Zahlung. Der Screenshot unten zeigt eine frühere Berliner Bestellübersicht vom 23. November (damals noch mit 3-Monats-Zeile im Formular; prüfen Sie die Monatszahl in Ihrer aktuellen Zusammenfassung).",
+          "Das Kit wird für 0 € gemietet und muss bei Kündigung zurückgeschickt werden. Kündigen Sie innerhalb von 30 Tagen und senden das unbeschädigte Kit zurück, erstattet Starlink die Zahlung. Der Screenshot unten zeigt eine Berliner Bestellübersicht aus einer früheren Aktion (damals noch mit 3-Monats-Zeile im Formular; prüfen Sie die Monatszahl in Ihrer aktuellen Zusammenfassung).",
           "Auch nach den 30 Tagen läuft das Miet-Abo monatlich gebührenfrei kündbar weiter — ein Wechsel in einen Nicht-Privathaushalt-Tarif, eine Pause oder Kündigung beendet jedoch den 6-Monats-Aktionspreis. Details stehen im [Ratgeber zu Vertrag und Kündigung](/de/reviews/starlink-vertrag-kuendigen)."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-de-bestelluebersicht-berlim.webp",
           "alt": "Bestellübersicht von Starlink in Berlin für 200 Mbit/s mit Rabatt und dem Hinweis auf die gebührenfreie Kündigung von Monat zu Monat",
-          "caption": "Frühere Berliner Bestellübersicht (vor der Umstellung auf die offizielle 6-Monats-Aktion) mit 19 € Versand am Bestelltag.",
+          "caption": "Aufnahme aus einer früheren Aktion: Berliner Bestellübersicht mit 19 € Versand am Bestelltag.",
           "aspectRatio": 0.5889,
           "objectFit": "portrait"
         },
@@ -297902,7 +297900,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Nach den 6 Monaten: den Preis absichern",
         "paragraphs": [
-          "Laut offiziellem Starlink-Supportartikel gilt der 50-%-Rabatt in Deutschland für Neukunden bei Bestellung bis zum 1. Dezember 2026 um 08:00 UTC und läuft über die ersten 6 Monate. Ab dem siebten Monat greift der reguläre Preis (35 €, 55 € oder 75 € in Berlin), den Starlink mit Frist anpassen kann.",
+          "Laut den Bedingungen des Jahresendangebots gilt der 50-%-Rabatt in Deutschland für Neukunden, die bis zum 26. Dezember 2026, 23:59 Uhr Pazifikzeit (27. Dezember, 8:59 Uhr in Deutschland), bestellen, und zwar auf die ersten 6 Monatsgebühren. Auch wer das Kit bei einem autorisierten Händler kauft, kann profitieren, wenn er es rechtzeitig aktiviert. Ab dem siebten Monat greift der reguläre Preis (35 €, 55 € oder 75 € in Berlin), den Starlink mit Frist anpassen kann.",
           "Speichern Sie vor dem Bezahlen unbedingt einen Screenshot der Bestellübersicht mit den 6 Aktionsmonaten, der Miet-Kit-Zeile und dem grünen Empfehlungshinweis."
         ]
       },
@@ -297946,23 +297944,23 @@ const reviewsChunk2: unknown[] = [
         "heading": "Häufige Fragen",
         "bullets": [
           "Hat Starlink einen Gutscheincode? Nein. Statt eines Codes nutzt Starlink Empfehlungslinks: Neukunden über Cecílias Link erhalten nach zwei bezahlten Monatszyklen eine Rechnungsgutschrift (45 € in Deutschland, sofern dieser Betrag in der über den Link geöffneten Bestellung vor Zahlung angezeigt wird), und die empfehlende Person bekommt denselben Betrag.",
-          "Was bietet Starlink von Black Friday bis Cyber Monday in Deutschland? Laut offiziellem Aktionsartikel erhalten Neukunden in ausgewählten Gebieten Deutschlands 50 % Rabatt für die ersten 6 Monate auf Privathaushalt 100 Mbit/s, 200 Mbit/s und Max inklusive Mietoptionen.",
-          "Lässt sich der Empfehlungslink mit den 50 % kombinieren? Beide Vorteile laufen über getrennte Posten: Die 50 % reduzieren die ersten sechs Monatsraten, während die Empfehlungsgutschrift nach zwei bezahlten Zyklen gutgeschrieben wird. Da unsere Prüfung vom 28. November ohne Öffnen des Empfehlungslinks erfolgte, prüfen Sie vor dem Bezahlen den grünen Empfehlungshinweis und den Betrag direkt in Ihrer Bestellung.",
-          "Was zahle ich vor der Prämie und über 12 Monate? Auf Basis der Berliner Abfrage vom 23. November (100 Mbit/s) und der 6-Monats-Regel summieren sich Versand (19 €) und die ersten zwei Monatsraten (17,50 € × 2) auf 54 € vor Eingang der Gutschrift; über 12 Monate (6 Monate zu 17,50 € + 6 Monate zu 35 €) liegen die Nettokosten bei angezeigter 45-€-Prämie bei 289 € statt 334 €.",
+          "Was bietet Starlink aktuell in Deutschland? Black Friday und Cyber Monday sind vorbei. Jetzt gilt ein Jahresendangebot: Neukunden in ausgewählten Gebieten Deutschlands erhalten 50 % Rabatt auf die Monatsgebühr der ersten 6 Monate bei Privathaushalt 100 Mbit/s, 200 Mbit/s und Max, auch mit Miet-Kit. In Berlin kostet der 100-Mbit/s-Tarif dann 17,50 € im Monat.",
+          "Lässt sich der Empfehlungslink mit den 50 % kombinieren? Beide Vorteile laufen über getrennte Posten: Die 50 % reduzieren die ersten sechs Monatsraten, während die Empfehlungsgutschrift nach zwei bezahlten Zyklen gutgeschrieben wird. Prüfen Sie vor dem Bezahlen den grünen Empfehlungshinweis und den Betrag direkt in Ihrer über den Link geöffneten Bestellung.",
+          "Was zahle ich vor der Prämie und über 12 Monate? Auf Basis der Berliner Abfrage (100 Mbit/s) und der 6-Monats-Regel summieren sich Versand (19 €) und die ersten zwei Monatsraten (17,50 € × 2) auf 54 € vor Eingang der Gutschrift; über 12 Monate (6 Monate zu 17,50 € + 6 Monate zu 35 €) liegen die Nettokosten bei angezeigter 45-€-Prämie bei 289 € statt 334 €.",
           "Gibt es beim Miet-Kit eine Mindestvertragslaufzeit? Nein, der Vertrag verlängert sich monatlich und ist gebührenfrei kündbar, das Miet-Kit muss bei Kündigung aber zurückgesendet werden.",
           "Kann ich Starlink 30 Tage testen? Ja. Bei Kündigung und unbeschädigter Rücksendung innerhalb von 30 Tagen erstattet Starlink die Zahlung.",
-          "Wann endet die Aktion? Der 50-%-Rabatt über sechs Monate endet direkt nach dem Cyber Monday (frühmorgens UTC beim Übergang in den Dezember; Japan und Südkorea haben eigene 50-%-Angebote auf Tarif und Hardware), während unser Empfehlungslink dauerhaft gültig bleibt, solange Starlinks Empfehlungsprogramm läuft."
+          "Wann endet das Angebot? Das Jahresendangebot gilt für Bestellungen bis zu dem Termin, der am Anfang dieses Ratgebers steht. In Japan und Südkorea gibt es eigene 50-%-Angebote. Unser Empfehlungslink bleibt dauerhaft gültig, solange Starlinks Empfehlungsprogramm läuft."
         ]
       }
     ],
     "cta": {
-      "text": "Kombinieren Sie die Aktion von Black Friday bis Cyber Monday in ausgewählten Gebieten Deutschlands mit der Empfehlungsgutschrift nach zwei pünktlich bezahlten Monatszyklen (45 € in Deutschland, maßgeblich ist der in Ihrer über den Link geöffneten Bestellung angezeigte Betrag). Die Adressprüfung ist kostenlos und ohne Karte möglich.",
+      "text": "Kombinieren Sie das Jahresendangebot in ausgewählten Gebieten Deutschlands mit der Empfehlungsgutschrift nach zwei pünktlich bezahlten Monatszyklen (45 € in Deutschland, maßgeblich ist der in Ihrer über den Link geöffneten Bestellung angezeigte Betrag). Die Adressprüfung ist kostenlos und ohne Karte möglich.",
       "label": "Adresse kostenlos über den offiziellen Empfehlungslink prüfen",
       "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
       "sponsored": true
     },
     "affiliate": "starlink",
-    "editorialNote": "Berliner Bestellpreise am 23. November 2026 gelesen und 6-Monats-Aktionsdauer am 28. November 2026 im offiziellen Regelwerk geprüft, jeweils ohne Kaufabschluss und ohne Öffnen des Empfehlungslinks. Die 2-Zyklen- und 12-Monats-Summen sind eigene Beispielrechnungen. Wir nehmen am Empfehlungsprogramm teil und erhalten möglicherweise eine Prämie, wenn Sie über unseren Link abonnieren und die Regeln erfüllen.",
+    "editorialNote": "Preise in der Berliner Bestellabfrage (Alexanderplatz) auf starlink.com gelesen, ohne Kaufabschluss und ohne Öffnen des Empfehlungslinks. Die 2-Zyklen- und 12-Monats-Summen sind eigene Beispielrechnungen. Wir nehmen am Empfehlungsprogramm teil und erhalten möglicherweise eine Prämie, wenn Sie über unseren Link abonnieren und die Regeln erfüllen.",
     "relatedArticles": [
       {
         "slug": "starlink-mini-x-test-zuhause-erste-eindruecke"
@@ -298015,11 +298013,11 @@ const reviewsChunk2: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "Prüfen Sie, ob sich Starlink lohnt – auf dem Land oder bei instabilem Glasfaser-Internet mit Ausfällen. Aktionspreise, 0-€-Mietkit und Nutzung als Backup-Leitung.",
+    "description": "Prüfen Sie, ob sich Starlink lohnt – auf dem Land oder bei instabilem Glasfaser-Internet mit Ausfällen. Monatspreise, 0-€-Mietkit und Nutzung als Backup-Leitung.",
     "metaDescription": "Lohnt sich Starlink trotz Glasfaser? Tarife, 0-€-Mietkit, monatliche Kündbarkeit und wann sich Satelliten-Internet als Alternative oder Backup rechnet.",
     "publishedAt": "20. November 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -298043,42 +298041,42 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "Was es in den ersten Monaten kostet und danach",
+        "heading": "Was Starlink im Monat kostet",
         "paragraphs": [
-          "Am 23. November 2026 haben wir die Bestellseite für eine öffentliche Adresse in Berlin gelesen. Sie zeigte 50 % Rabatt auf die Tarife für Privathaushalte für 3 Monate. Das Kit ist zur Miete, mit 0 € Vorauszahlung und 0 € Kit-Gebühr im Monat, und am Bestelltag waren 19 € Versand fällig. In der Bestellübersicht steht: Der Vertrag verlängert sich automatisch von Monat zu Monat auf unbestimmte Zeit, die Kündigung ist gebührenfrei."
+          "Wir haben die Bestellseite für eine öffentliche Adresse in Berlin (Alexanderplatz) gelesen; die Preise unten sind die Monatspreise ohne Aktion. In Aktionen für Neukunden gibt es an manchen Adressen Rabatt auf die ersten Monatsraten, das aktuelle Angebot steht im [Ratgeber zum aktuellen Angebot](/de/reviews/starlink-black-friday-angebot). Das Kit ist zur Miete, mit 0 € Vorauszahlung und 0 € Kit-Gebühr im Monat, und am Bestelltag waren 19 € Versand fällig. In der Bestellübersicht steht: Der Vertrag verlängert sich automatisch von Monat zu Monat auf unbestimmte Zeit, die Kündigung ist gebührenfrei."
         ],
         "comparisonTable": {
           "headers": [
             "Privathaushalt in Berlin",
-            "Erste 3 Monate pro Monat",
-            "Danach pro Monat",
+            "Pro Monat",
+            "12 Monatsraten",
             "Kit",
             "Professionelle Montage"
           ],
           "rows": [
             [
               "100 Mbit/s",
-              "17,50 €",
               "35 €",
+              "420 €",
               "Mini X, 0 € (Miete)",
               "172 €, optional"
             ],
             [
               "200 Mbit/s",
-              "27,50 €",
               "55 €",
+              "660 €",
               "Standard 4, 0 € (Miete)",
               "172 €, optional"
             ],
             [
               "Max",
-              "37,50 €",
               "75 €",
+              "900 €",
               "Standard 4, 0 € (Miete)",
               "0 €"
             ]
           ],
-          "caption": "Preise der Bestellübersicht in Berlin: 50 % Rabatt für 3 Monate, danach der Normalpreis. Vor der Empfehlungsprämie und vor möglichen Kosten außerhalb der Standardinstallation."
+          "caption": "Monatspreise der Bestellübersicht in Berlin ohne Aktion. Vor der Empfehlungsprämie und vor möglichen Kosten außerhalb der Standardinstallation."
         },
         "simulator": {
           "title": "Simulator: Was jedes Szenario verlangt",
@@ -298092,12 +298090,12 @@ const reviewsChunk2: unknown[] = [
                   "highlight": true
                 },
                 {
-                  "label": "Monatspreis in den ersten 3 Monaten",
-                  "value": "17,50 €"
+                  "label": "Monatspreis",
+                  "value": "35 €"
                 },
                 {
-                  "label": "Monatspreis danach",
-                  "value": "35 €"
+                  "label": "Zwölf Monatsraten",
+                  "value": "420 €"
                 }
               ],
               "totalLabel": "Heute fällig (Versand)",
@@ -298113,12 +298111,12 @@ const reviewsChunk2: unknown[] = [
                   "highlight": true
                 },
                 {
-                  "label": "Monatspreis in den ersten 3 Monaten",
-                  "value": "27,50 €"
+                  "label": "Monatspreis",
+                  "value": "55 €"
                 },
                 {
-                  "label": "Monatspreis danach",
-                  "value": "55 €"
+                  "label": "Zwölf Monatsraten",
+                  "value": "660 €"
                 }
               ],
               "totalLabel": "Heute fällig (Versand)",
@@ -298133,29 +298131,29 @@ const reviewsChunk2: unknown[] = [
                   "value": "0 € und 0 € im Monat"
                 },
                 {
-                  "label": "Monatspreis in den ersten 3 Monaten",
-                  "value": "37,50 €"
+                  "label": "Monatspreis",
+                  "value": "75 €"
                 },
                 {
-                  "label": "Monatspreis danach",
-                  "value": "75 €",
+                  "label": "Zwölf Monatsraten",
+                  "value": "900 €",
                   "highlight": true
                 }
               ],
               "totalLabel": "Heute fällig (Versand)",
               "totalValue": "19 €",
-              "note": "Die Montage ist hier mit 0 € enthalten. Prüfen Sie den Preis nach den Aktionsmonaten vor dem Bezahlen."
+              "note": "Die Montage ist hier mit 0 € enthalten. Prüfen Sie den Preis vor dem Bezahlen in Ihrer Bestellübersicht."
             }
           ]
         },
         "postParagraphs": [
-          "Der Tarif mit 200 Mbit/s fehlt in vielen Vergleichen: Mit 27,50 € in den ersten Monaten liegt er 10 € über dem 100er und bringt das Kit Standard 4 zur Miete mit. Rechnen Sie Ihre Kosten nicht mit dem Aktionspreis, sondern auch mit dem Normalpreis nach den 3 Monaten: Aus 17,50 € werden 35 €.",
-          "Rechnen Sie an Ihrer Adresse zuerst ohne die Prämie. Über unseren Empfehlungslink erhält, wer abonniert, in Deutschland 45 € nach zwei Monaten Abonnement als Gutschrift auf der Rechnung. Mehr auf der Seite zur [Starlink-Empfehlung](/de/coupons/starlink)."
+          "Der Tarif mit 200 Mbit/s fehlt in vielen Vergleichen: Mit 55 € im Monat liegt er 20 € über dem 100er und bringt das Kit Standard 4 zur Miete mit. Rechnen Sie mit dem Preis, der in Ihrer Bestellung steht, denn er kann je nach Adresse abweichen.",
+          "Rechnen Sie an Ihrer Adresse zuerst ohne die Prämie. Über unseren Empfehlungslink erhält, wer abonniert, in Deutschland 45 € als Gutschrift auf der Rechnung, nach zwei bezahlten Abrechnungszyklen. Mehr auf der Seite zur [Starlink-Empfehlung](/de/coupons/starlink)."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-de-planos-berlim.webp",
           "alt": "Offizielle Starlink-Bestellseite für Berlin mit dem Tarif 100 Mbit/s für 17,50 € im Monat und Kit-Miete für 0 €",
-          "caption": "Bestellseite für Berlin, abgerufen am 23.11.2026: 100 Mbit/s für 17,50 € im Monat und Mietkit, das bei Kündigung zurückgeht.",
+          "caption": "Aufnahme aus einer früheren Aktion: Bestellseite für Berlin mit 100 Mbit/s für 17,50 € im Monat und Mietkit, das bei Kündigung zurückgeht.",
           "objectFit": "portrait",
           "aspectRatio": 0.5909
         }
@@ -298230,7 +298228,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Kit-Miete und Ausstieg",
         "paragraphs": [
           "Das Kit ist gemietet und geht bei Kündigung zurück. Die Bestellübersicht sagt ausdrücklich: Der Vertrag verlängert sich automatisch von Monat zu Monat auf unbestimmte Zeit, bis er gekündigt wird, und die Kündigung ist gebührenfrei. Die Bestellseite nennt die Erstattung von Kit und erstem Monat bei Kündigung und Rückgabe innerhalb von 30 Tagen.",
-          "Die Bestellung zu öffnen kostet nichts: Preise, Rabatte und Verfügbarkeit erscheinen erst, wenn Sie Ihre Adresse auf starlink.com eingeben. Die Empfehlung zählt nur, wenn die Bestellung über einen Empfehlungslink läuft, vor dem Bezahlen, auf starlink.com und nicht auf einem Marktplatz. Der [Ratgeber zu Vertrag und Kündigung](/de/reviews/starlink-vertrag-kuendigen) erklärt die Rückgabe Schritt für Schritt."
+          "Die Bestellung zu öffnen kostet nichts: Preise und Verfügbarkeit erscheinen erst, wenn Sie Ihre Adresse auf starlink.com eingeben. Die Empfehlung zählt nur, wenn die Bestellung über einen Empfehlungslink läuft, vor dem Bezahlen, auf starlink.com und nicht auf einem Marktplatz. Der [Ratgeber zu Vertrag und Kündigung](/de/reviews/starlink-vertrag-kuendigen) erklärt die Rückgabe Schritt für Schritt."
         ],
         "links": [
           {
@@ -298243,19 +298241,19 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Praktische Grenzen, Vertrag und Support",
         "paragraphs": [
-          "Die Rückgabepflicht für das Mietkit und zeitlich begrenzte Aktionspreise sind nach den 30 Tagen Testphase die wichtigsten vertraglichen Grenzen. In Berlin verlängert sich der Vertrag monatlich auf unbestimmte Zeit und ist gebührenfrei kündbar, doch das gemietete Kit muss bei Kündigung unbeschädigt zurückgeschickt werden. Außerdem gilt der Berliner 50-%-Aktionspreis nur für die ersten 3 Monate (danach gelten 35 €, 55 € bzw. 75 € ohne dauerhafte Preisgarantie): Speichern Sie vor dem Bezahlen einen Screenshot der Bestellübersicht zum Abgleich mit der Rechnung.",
+          "Die Rückgabepflicht für das Mietkit und der fehlende dauerhafte Festpreis sind nach den 30 Tagen Testphase die wichtigsten vertraglichen Grenzen. In Berlin verlängert sich der Vertrag monatlich auf unbestimmte Zeit und ist gebührenfrei kündbar, doch das gemietete Kit muss bei Kündigung unbeschädigt zurückgeschickt werden. Außerdem kann sich der Monatspreis (in Berlin 35 €, 55 € bzw. 75 €) ändern, eine dauerhafte Preisgarantie gibt es nicht: Speichern Sie vor dem Bezahlen einen Screenshot der Bestellübersicht zum Abgleich mit der Rechnung.",
           "Auch bei Support und Betrieb gibt es klare praktische Grenzen. Anfragen zu Rechnungen, Tarifwechseln oder der Kit-Rückgabe laufen über Ihr Starlink-Konto auf der Website oder in der App; notieren Sie sich deshalb Bestellnummer, Kündigungsdatum und Vorgangsnummer für eventuelle Rückfragen. Im Alltag verlangt die Antenne freie Sicht zum Himmel (Äste oder Dächer verursachen Ausfälle), verliert bei sehr starkem Regen oder Sturm vorübergehend an Leistung und fällt bei Stromausfällen ohne USV oder Powerstation aus. Eine Einordnung von Berichten zu Support und Abrechnung finden Sie in unserer [Auswertung zu Starlink auf Trustpilot](/de/reviews/starlink-trustpilot-bewertungen)."
         ]
       },
       {
         "heading": "Häufige Fragen",
         "bullets": [
-          "Hat Starlink einen Rabattgutschein? Nein. Starlink hat keinen Gutschein: Über den Empfehlungslink von Cecília erhält, wer abonniert, in Deutschland 45 € nach zwei Monaten Abonnement, als Gutschrift auf der Rechnung, und wer empfohlen hat, erhält denselben Betrag.",
+          "Hat Starlink einen Rabattgutschein? Nein. Starlink hat keinen Gutschein: Über den Empfehlungslink von Cecília erhält, wer abonniert, in Deutschland 45 € als Gutschrift auf der Rechnung, nach zwei bezahlten Abrechnungszyklen, und wer empfohlen hat, erhält denselben Betrag.",
           "Lohnt sich Starlink in der Stadt? Ja, dort, wo die lokale Glasfaser oft ausfällt oder deutlich weniger liefert als gebucht, sofern der Himmel frei ist – so war es bei uns; ist Ihre Glasfaser günstig und stabil, gewinnt sie bei den Kosten.",
           "Ist Starlink besser als Glasfaser? Bei Spitzentempo und Latenz hat gesunde Glasfaser meist die Nase vorn. Bei der Ausfallsicherheit gegen lokale Störungen und durchtrennte Kabel hilft Starlink, weil es ein vom örtlichen Anbieter unabhängiger Weg ist.",
           "Ist Starlink gut zum Spielen? Testen Sie Reaktionszeit und Unterbrechungen an Ihrer Adresse. Die typische Spanne, die Starlink nennt, ist ein allgemeiner Richtwert.",
           "Ist Starlink unbegrenzt? Starlink bewirbt unbegrenztes Datenvolumen bei den Tarifen für Privathaushalte. Prüfen Sie in der Bestellung die Geschwindigkeitsgrenzen des angezeigten Tarifs.",
-          "Wie viel kostet Starlink im Monat? Die Bestellseite für Berlin zeigte in den ersten 3 Monaten 17,50 € für 100 Mbit/s, 27,50 € für 200 Mbit/s und 37,50 € für den Max; danach gelten 35 €, 55 € und 75 €. Der Preis hängt von der Adresse ab.",
+          "Wie viel kostet Starlink im Monat? Die Bestellseite für Berlin zeigte ohne Aktion 35 € für 100 Mbit/s, 55 € für 200 Mbit/s und 75 € für den Max. Der Preis hängt von der Adresse ab.",
           "Kann ich Starlink als Backup für meine Glasfaser nutzen? Ja. Mit einem Dual-WAN-Router mit Failover übernimmt Starlink, wenn die Glasfaser ausfällt; ohne ihn wechseln Sie das Netz von Hand. Fragen Sie den Starlink-Support, was Ihr Modell für den Bypass-Modus braucht."
         ]
       }
@@ -298325,7 +298323,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink kündigen in Deutschland: Vertrag von Monat zu Monat, gebührenfrei kündbar, Kit zur Miete geht zurück. 30 Tage und Schritte im Konto.",
     "publishedAt": "20. November 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -298338,7 +298336,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Schnelle Antwort",
         "paragraphs": [
           "Die Bestellübersicht für Berlin nennt es ausdrücklich: Der Vertrag wird automatisch von Monat zu Monat auf unbestimmte Zeit verlängert, bis er gekündigt wird, und die Kündigung ist gebührenfrei. Das Kit ist gemietet, mit 0 € Vorauszahlung und 0 € im Monat, und geht bei Kündigung an [Starlink](/de/coupons/starlink) zurück. Wer kündigt und das Kit innerhalb von 30 Tagen unbeschädigt zurückgibt, bekommt nach den Bedingungen des Angebots Kit und ersten Monat erstattet.",
-          "Als Neukunde in Deutschland können Sie 45 € Rechnungsguthaben erhalten. Öffnen Sie vor der Bestellung unseren Empfehlungslink, prüfen Sie die Prämie in der Bestellübersicht und halten Sie Ihren berechtigten Tarif zwei volle Abrechnungszyklen aktiv und bezahlt."
+          "Als Neukunde in Deutschland können Sie 45 € Rechnungsguthaben erhalten, nach zwei vollständig bezahlten Abrechnungszyklen. Öffnen Sie vor der Bestellung unseren Empfehlungslink, prüfen Sie die Prämie in der Bestellübersicht und halten Sie Ihren berechtigten Tarif zwei volle Abrechnungszyklen aktiv und bezahlt."
         ],
         "links": [
           {
@@ -298351,21 +298349,21 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Berlin: drei Tarife, ein Mietmodell",
         "paragraphs": [
-          "Auf der Bestellseite, die wir am 23. November 2026 für eine Adresse am Alexanderplatz in Berlin gelesen haben, laufen alle drei Wohnkunden-Tarife mit gemieteter Hardware für 0 € im Monat. Der Tarif mit 100 Mbit/s kostete 17,50 € im Monat, mit dem Mini X; der mit 200 Mbit/s 27,50 € mit einem Standard 4; Max 37,50 €, ebenfalls mit einem Standard 4. Das sind 50 % Servicerabatt für die ersten 3 Monate (Aktion bis Ende November), danach gelten 35 €, 55 € und 75 €.",
-          "Die Bestellübersicht für 200 Mbit/s zeigte 55 € im Monat und 27,50 € Rabatt für 3 Monate. Der Versand kostete 19 € (15,97 € plus 3,03 € Steuer). Die Montage ist optional: 172 € bei 100 und 200 Mbit/s, 0 € bei Max."
+          "Auf der Bestellseite für eine Adresse am Alexanderplatz in Berlin laufen alle drei Wohnkunden-Tarife mit gemieteter Hardware für 0 € im Monat. Der Tarif mit 100 Mbit/s kostet 35 € im Monat, mit dem Mini X; der mit 200 Mbit/s 55 € mit einem Standard 4; Max 75 €, ebenfalls mit einem Standard 4. In Aktionen für Neukunden gibt es an manchen Adressen Rabatt auf die ersten Monatsraten, das aktuelle Angebot steht im [Ratgeber zum aktuellen Angebot](/de/reviews/starlink-black-friday-angebot).",
+          "Die Bestellübersicht für 200 Mbit/s zeigte 55 € im Monat. Der Versand kostete 19 € (15,97 € plus 3,03 € Steuer). Die Montage ist optional: 172 € bei 100 und 200 Mbit/s, 0 € bei Max."
         ],
         "images": [
           {
             "src": "/images/reviews/starlink/starlink-de-planos-berlim.webp",
             "alt": "Tarifseite von Starlink für Berlin mit 100 Mbit/s zu 17,50 € im Monat, Hardware-Miete für 0 € und dem Hinweis, die gemietete Hardware zurückzusenden",
-            "caption": "Berlin, Stand 23.11.2026: 100 Mbit/s zu 17,50 € im Monat und Hardware-Miete für 0 €.",
+            "caption": "Aufnahme aus einer früheren Aktion: Berlin, 100 Mbit/s und Hardware-Miete für 0 €.",
             "objectFit": "portrait",
             "aspectRatio": 0.5909
           },
           {
             "src": "/images/reviews/starlink/starlink-de-bestelluebersicht-berlim.webp",
             "alt": "Bestellübersicht von Starlink in Berlin für 200 Mbit/s zu 55 € mit dem Hinweis auf Verlängerung von Monat zu Monat, gebührenfreier Kündigung und 3 Monaten Rabatt",
-            "caption": "Bestellübersicht in Berlin, Stand 23.11.2026: Vertrag von Monat zu Monat, Kündigung gebührenfrei, 3 Monate Rabatt von 27,50 €.",
+            "caption": "Aufnahme aus einer früheren Aktion: Bestellübersicht in Berlin mit Vertrag von Monat zu Monat und gebührenfreier Kündigung.",
             "objectFit": "portrait",
             "aspectRatio": 0.5889
           }
@@ -298375,36 +298373,36 @@ const reviewsChunk2: unknown[] = [
         "heading": "Gibt es eine Mindestlaufzeit?",
         "paragraphs": [
           "Nein, nach dem, was die Bestellübersicht für Berlin sagt. Dort steht in jeder Tarifzeile sinngemäß: Der Vertrag wird automatisch von Monat zu Monat auf unbestimmte Zeit verlängert, bis er gekündigt wird, und die Kündigung ist gebührenfrei. Eine Mindestvertragslaufzeit und eine Gebühr für den vorzeitigen Ausstieg haben wir nicht gefunden.",
-          "Den Mietgegenstand müssen Sie trotzdem zurückgeben: Beim Kündigen schickt man das Rental-Kit an Starlink zurück, also das Mini X beim Tarif mit 100 Mbit/s und das Standard 4 bei 200 Mbit/s und Max. Neben den 30 Tagen von Starlink gilt außerdem das gesetzliche Widerrufsrecht, dessen Frist Sie in Ihrer Bestellung und den Bedingungen nachlesen. Was beim Wechsel des Tarifs in den 3 Rabattmonaten passiert, zeigen die öffentlichen Seiten nicht: Fragen Sie das bei Starlink nach, bevor Sie wechseln."
+          "Den Mietgegenstand müssen Sie trotzdem zurückgeben: Beim Kündigen schickt man das Rental-Kit an Starlink zurück, also das Mini X beim Tarif mit 100 Mbit/s und das Standard 4 bei 200 Mbit/s und Max. Neben den 30 Tagen von Starlink gilt außerdem das gesetzliche Widerrufsrecht, dessen Frist Sie in Ihrer Bestellung und den Bedingungen nachlesen. Was bei einem Tarifwechsel passiert, zeigen die öffentlichen Seiten nicht: Fragen Sie das bei Starlink nach, bevor Sie wechseln."
         ],
         "comparisonTable": {
-          "caption": "Werte der Bestellseite für Berlin; der 50-%-Rabatt galt für 3 Monate, bis Ende November.",
+          "caption": "Monatspreise der Bestellseite für Berlin ohne Aktion; die dritte Spalte ist die Summe von 12 Monatsraten.",
           "headers": [
             "Tarif",
-            "Erste 3 Monate",
-            "Danach",
+            "Pro Monat",
+            "12 Monatsraten",
             "Gemietete Hardware",
             "Montage"
           ],
           "rows": [
             [
               "100 Mbit/s",
-              "17,50 €",
               "35 €",
+              "420 €",
               "Mini X für 0 €",
               "172 €, optional"
             ],
             [
               "200 Mbit/s",
-              "27,50 €",
               "55 €",
+              "660 €",
               "Standard 4 für 0 €",
               "172 €, optional"
             ],
             [
               "Max",
-              "37,50 €",
               "75 €",
+              "900 €",
               "Standard 4 für 0 €",
               "0 €"
             ]
@@ -298439,7 +298437,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "So kündigen Sie",
         "paragraphs": [
           "Öffnen Sie auf der Startseite Ihres Starlink-Kontos „Ihr Abonnement“. Wählen Sie neben dem Tarif „Verwalten“ und dann „Dienst kündigen“.",
-          "Wenn Sie einen neuen Zyklus vermeiden wollen, nehmen Sie die Änderung vor 00:00 Uhr UTC am Abrechnungstag vor. Im November entspricht das 01:00 Uhr in Berlin.",
+          "Wenn Sie einen neuen Zyklus vermeiden wollen, nehmen Sie die Änderung vor 00:00 Uhr UTC am Abrechnungstag vor. Im Winter entspricht das 01:00 Uhr in Berlin.",
           "Laut Hilfecenter bleibt der Dienst bis zum Ende des bezahlten Zeitraums aktiv. Überlegen Sie es sich vorher anders, suchen Sie auf der Startseite nach „Fortsetzen“. Ob eine Reaktivierung nach der Kündigung möglich ist, hängt von der Verfügbarkeit im Gebiet ab."
         ],
         "bullets": [
@@ -298461,15 +298459,15 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "Aktionspreis und Tarifwechsel",
+        "heading": "Preisänderung und Tarifwechsel",
         "paragraphs": [
-          "Der Aktionspreis für Berlin galt für 3 Monate, danach zahlen Sie den regulären Preis. Starlink behält sich laut den Angaben in anderen Märkten vor, Preise mit 30 Tagen Vorlauf zu ändern. Was bei einer Kündigung, einem Tarifwechsel oder einer Sperrung mit dem Aktionspreis passiert, haben wir für Deutschland nicht gelesen. Fragen Sie das vor der Änderung bei Starlink nach."
+          "Der Monatspreis gilt nicht auf Dauer: Starlink behält sich laut den Angaben in anderen Märkten vor, Preise mit 30 Tagen Vorlauf zu ändern. Wer einen Rabatt für Neukunden hat, verliert ihn beim Wechsel in einen Nicht-Privathaushalt-Tarif, bei einer Pause oder bei der Kündigung. Fragen Sie vor jeder Änderung bei Starlink nach, was für Ihre Bestellung gilt."
         ]
       },
       {
         "heading": "Vor der Zahlung: Bestellung prüfen",
         "paragraphs": [
-          "Die Empfehlung zählt nur, wenn die Bestellung über einen Empfehlungslink beginnt, der vor der Zahlung auf starlink.com geöffnet wird. Nach der Zahlung oder bei einem Marktplatz lässt sie sich nicht mehr nachtragen. Das Öffnen des Links verpflichtet zu nichts: Ihre Adresse zeigt, welches Modell für Sie gilt, und die 30 Tage decken den Test ab. Die Gutschrift erscheint nach zwei Monaten Abonnement auf der Rechnung und senkt den Preis des Kits nicht."
+          "Die Empfehlung zählt nur, wenn die Bestellung über einen Empfehlungslink beginnt, der vor der Zahlung auf starlink.com geöffnet wird. Nach der Zahlung oder bei einem Marktplatz lässt sie sich nicht mehr nachtragen. Das Öffnen des Links verpflichtet zu nichts: Ihre Adresse zeigt, welches Modell für Sie gilt, und die 30 Tage decken den Test ab. Die Gutschrift erscheint nach zwei bezahlten Abrechnungszyklen auf der Rechnung, der Betrag ist in der Bestellung zu bestätigen, und sie senkt den Preis des Kits nicht."
         ],
         "checklist": {
           "title": "Vor der Zahlung",
@@ -298492,12 +298490,12 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Häufige Fragen",
         "bullets": [
-          "Hat Starlink einen Rabattcode? Nein. Starlink hat keinen Gutschein: Über den Empfehlungslink von Cecília erhält, wer abonniert, in Deutschland 45 € nach zwei Monaten Abonnement, als Gutschrift auf der Rechnung, und wer empfohlen hat, erhält denselben Betrag.",
+          "Hat Starlink einen Rabattcode? Nein. Starlink hat keinen Gutschein: Über den Empfehlungslink von Cecília erhält, wer abonniert, in Deutschland 45 € als Gutschrift auf der Rechnung, nach zwei bezahlten Abrechnungszyklen, und wer empfohlen hat, erhält denselben Betrag.",
           "Hat Starlink eine Vertragslaufzeit? In Berlin nein: Die Bestellübersicht nennt eine Verlängerung von Monat zu Monat auf unbestimmte Zeit und eine gebührenfreie Kündigung. In anderen Ländern kann ein gefördertes Kit 12 Monate verlangen. Prüfen Sie die Zusammenfassung Ihrer Bestellung.",
           "Was kostet es, Starlink zu kündigen? Die Bestellübersicht nennt die Kündigung gebührenfrei. Das gemietete Kit muss bei Kündigung zurückgeschickt werden.",
           "Kann ich Starlink jederzeit kündigen? Die Kündigung geht über das Konto. Der Dienst bleibt bis zum Ende des bezahlten Zeitraums aktiv.",
           "Muss ich das Kit zurückgeben? Die Bestellseite für Berlin zeigte das Kit zur Miete. Bei Kündigung muss es zurückgeschickt werden.",
-          "Wie lange gilt der Rabatt von 50 %? In Berlin für die ersten 3 Monate. Danach gelten 35 € beim Tarif mit 100 Mbit/s, 55 € bei 200 Mbit/s und 75 € bei Max.",
+          "Wie viel kostet der Tarif in Berlin im Monat? Ohne Aktion 35 € beim Tarif mit 100 Mbit/s, 55 € bei 200 Mbit/s und 75 € bei Max.",
           "Kann ich Starlink innerhalb von 30 Tagen zurückgeben? Das Angebot nennt die Erstattung von Kit und erstem Monat, wenn der Dienst gekündigt wird und das Kit innerhalb von 30 Tagen unbeschädigt zurückgeht."
         ]
       }
@@ -298767,7 +298765,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink bei Trustpilot: TrustScore 1,6 bei 879 Bewertungen auf einem nicht beanspruchten Profil. Was aktuelle Ein- und Fünf-Sterne-Bewertungen sagen.",
     "publishedAt": "20. November 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -298793,7 +298791,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Die Note und die Verteilung der Sterne",
         "paragraphs": [
-          "Wir haben das öffentliche Profil von Starlink Development am 23. November 2026 gelesen."
+          "Wir haben das öffentliche Profil von Starlink Development gelesen."
         ],
         "comparisonTable": {
           "headers": [
@@ -298842,7 +298840,7 @@ const reviewsChunk2: unknown[] = [
               "0 % (keine von 464)"
             ]
           ],
-          "caption": "Trustpilot, Profil von starlink.com, gelesen am 23. November 2026."
+          "caption": "Trustpilot, Profil von starlink.com."
         },
         "metrics": {
           "items": [
@@ -298929,7 +298927,7 @@ const reviewsChunk2: unknown[] = [
           {
             "src": "/images/reviews/starlink/starlink-de-planos-berlim.webp",
             "alt": "Starlink-Tarifseite für Berlin: 100 Mbit/s für 17,50 € im Monat, mit Mietkit für 0 €",
-            "caption": "Berlin, Tarif 100 Mbit/s: Monatspreis, Mietkit für 0 € und der Hinweis, die gemietete Hardware zurückzusenden. So ein Bildschirm lohnt sich zu speichern. Abgerufen am 23. November 2026.",
+            "caption": "Aufnahme aus einer früheren Aktion: Berlin, Tarif 100 Mbit/s mit Mietkit für 0 € und dem Hinweis, die gemietete Hardware zurückzusenden. So ein Bildschirm lohnt sich zu speichern.",
             "objectFit": "portrait",
             "aspectRatio": 0.5909
           },
@@ -298968,7 +298966,7 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "Prüfen Sie vor dem Abschluss die Website und die Bedingungen. Wie Sie die offizielle Seite und Profile mit ähnlichem Namen erkennen, steht in [Ist Starlink seriös?](/de/reviews/ist-starlink-serioes).",
           "Die Bestellung zu öffnen verpflichtet zu nichts: Tarif, Preis, Verfügbarkeit und Vertragsbedingungen erscheinen erst, wenn Sie Ihre Adresse eingeben. Die 30-Tage-Regel von Starlink sieht eine Erstattung vor, wenn Sie innerhalb dieser Frist kündigen und das Kit unbeschädigt zurückgeben, so wie in Ihrer Bestellung angegeben; bei einem bezuschussten Kit mit Vertrag prüfen Sie, ob nach den 30 Tagen eine Gebühr anfällt.",
-          "Die Seite zur [Starlink-Empfehlung](/de/coupons/starlink) enthält den Link und die Programmregeln. Eine Empfehlung ist kein Gutschein: Die Prämie kommt nach zwei Monaten Abonnement als Guthaben auf der Rechnung, und die Tarife Priority, Enterprise und Commercial erhalten sie nicht."
+          "Die Seite zur [Starlink-Empfehlung](/de/coupons/starlink) enthält den Link und die Programmregeln. Eine Empfehlung ist kein Gutschein: Die Prämie kommt nach zwei vollen, bezahlten Abrechnungszyklen als Guthaben auf der Rechnung, und die Tarife Priority, Enterprise und Commercial erhalten sie nicht."
         ],
         "emphasis": "Nach den Zahlen der Tabelle ist das Abonnieren für alle ohne gute Internetalternative an ihrer Adresse vertretbar, sobald Tarif, Kit, Steuern und Vertrag auf starlink.com für diese Adresse geprüft sind, denn die 1,6 spiegelt Beschwerden über Support, Abrechnung und Preis stärker wider als die Signalqualität.",
         "links": [
@@ -298982,7 +298980,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Häufige Fragen",
         "bullets": [
-          "Hat Starlink einen Rabattcode? Nein. Starlink hat keinen Gutschein: Über den Empfehlungslink von Cecília erhält, wer abschließt, in Deutschland 45 € nach zwei Monaten Abonnement als Guthaben auf der Rechnung, und wer empfohlen hat, bekommt denselben Betrag.",
+          "Hat Starlink einen Rabattcode? Nein. Starlink hat keinen Gutschein: Über den Empfehlungslink von Cecília erhält, wer abschließt, in Deutschland 45 € als Guthaben auf der Rechnung, nach zwei bezahlten Abrechnungszyklen, und wer empfohlen hat, bekommt denselben Betrag.",
           "Welche Note hat Starlink bei Trustpilot? Das Profil von starlink.com hat einen TrustScore von 1,6 bei 879 Bewertungen, davon 71 % mit einem Stern.",
           "Warum ist die Note so niedrig? Das Profil ist nicht beansprucht, ohne kostenpflichtigen Tarif, ohne Einladungen zu Bewertungen und ohne Antworten des Unternehmens, es sammelt also vor allem Menschen mit einem Problem. In unserer Auswertung der 40 neuesten Ein-Sterne-Bewertungen standen Support, Verbindungsabbrüche, Preiserhöhungen und Abrechnung im Vordergrund.",
           "Welches Starlink-Profil soll ich prüfen? Suchen Sie das Profil mit der Domain starlink.com. Andere verwenden den Namen mit anderen Domains.",
@@ -299054,7 +299052,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "I nuovi clienti in Italia possono ricevere 45 € di credito in fattura con il nostro link di invito. Controlla il bonus prima di pagare.",
     "publishedAt": "20 novembre 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -299066,7 +299064,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Risposta rapida",
         "paragraphs": [
-          "Se sei un nuovo cliente in Italia, puoi ricevere 45 € di credito in fattura. Apri il nostro link di invito prima di ordinare, controlla l’importo indicato e mantieni l’abbonamento idoneo attivo e in regola per due cicli completi di fatturazione."
+          "Se sei un nuovo cliente in Italia, puoi ricevere 45 € di credito in fattura. Apri il nostro link di invito prima di ordinare, controlla l’importo indicato nell'ordine e mantieni l’abbonamento idoneo attivo e in regola per due cicli mensili completi pagati."
         ],
         "links": [
           {
@@ -299085,12 +299083,12 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-it-planos-milao.webp",
           "alt": "Pagina d'ordine Starlink per Milano con il piano Residenziale 100 Mbps a 17,50 € al mese, 0 € di hardware e l'avviso di restituire il kit a noleggio",
-          "caption": "Milano: i piani della pagina d'ordine, consultati il 23 novembre 2026.",
+          "caption": "Milano, di una promozione precedente: i piani della pagina d'ordine.",
           "objectFit": "portrait",
           "aspectRatio": 0.6065
         },
         "comparisonTable": {
-          "caption": "Prezzi letti su starlink.com il 23 novembre 2026, senza completare un acquisto. I prezzi in offerta valgono per 3 mesi con il 50% di sconto, poi si paga il prezzo pieno. Il credito non è uno sconto al pagamento: arriva dopo due cicli completi.",
+          "caption": "Canone mensile senza promozione, letto su starlink.com senza completare un acquisto. Il credito non è uno sconto al pagamento: arriva dopo due cicli completi.",
           "headers": [
             "Scenario letto su starlink.com",
             "Senza link di invito",
@@ -299100,21 +299098,21 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "Italia, Residenziale 100 Mbps (Milano)",
-              "17,50 €/mese per 3 mesi (poi 35 €), 0 € di noleggio, 19 € oggi",
+              "35 €/mese, 0 € di noleggio, 19 € oggi",
               "Stesso ordine + 45 € di credito dopo 2 cicli pagati",
-              "Oltre 2 mesi e mezzo del piano in offerta e più del doppio della spedizione"
+              "Più di una mensilità del piano e più del doppio della spedizione"
             ],
             [
               "Italia, Residenziale 200 Mbps (Milano)",
-              "22,50 €/mese per 3 mesi (poi 45 €), 0 € di noleggio",
+              "45 €/mese, 0 € di noleggio",
               "Stesso ordine + 45 € di credito",
-              "Circa 2 mesi del piano in offerta"
+              "Esattamente una mensilità del piano"
             ],
             [
               "Italia, Residenziale Max (Milano)",
-              "32,50 €/mese per 3 mesi (poi 65 €), 0 € di noleggio",
+              "65 €/mese, 0 € di noleggio",
               "Stesso ordine + 45 € di credito",
-              "Più di un mese del piano in offerta"
+              "Meno di una mensilità del piano"
             ]
           ]
         },
@@ -299129,8 +299127,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "0 €, da restituire se disdici"
                 },
                 {
-                  "label": "Canone in offerta (3 mesi)",
-                  "value": "17,50 €/mese"
+                  "label": "Canone mensile",
+                  "value": "35 €/mese"
                 },
                 {
                   "label": "Credito di invito dopo 2 cicli pagati",
@@ -299139,7 +299137,7 @@ const reviewsChunk2: unknown[] = [
                 }
               ],
               "totalLabel": "Credito rispetto al canone",
-              "totalValue": "Oltre 2,5 mesi coperti",
+              "totalValue": "Più di una mensilità coperta",
               "note": "Paghi lo stesso prezzo del sito e mantieni i 30 giorni di prova."
             },
             {
@@ -299150,8 +299148,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "0 €, da restituire se disdici"
                 },
                 {
-                  "label": "Canone in offerta (3 mesi)",
-                  "value": "22,50 €/mese"
+                  "label": "Canone mensile",
+                  "value": "45 €/mese"
                 },
                 {
                   "label": "Credito di invito dopo 2 cicli pagati",
@@ -299160,7 +299158,7 @@ const reviewsChunk2: unknown[] = [
                 }
               ],
               "totalLabel": "Credito rispetto al canone",
-              "totalValue": "Circa 2 mesi coperti",
+              "totalValue": "Esattamente una mensilità coperta",
               "note": "Oggi si pagano 19 € di spedizione; il credito arriva dopo, non al checkout."
             },
             {
@@ -299202,7 +299200,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-order-referral-applied-en.webp",
           "alt": "Schermata d'ordine sul sito ufficiale di Starlink con il messaggio Referral Code Applied, che dice che tu e il tuo amico ricevete 100 $ a testa, in denaro o credito di servizio",
-          "caption": "Ordine sul sito ufficiale con il link di invito applicato (esempio del Nevada, USA).",
+          "caption": "Ordine sul sito ufficiale con il link di invito applicato (esempio del Nevada, USA, di una promozione precedente).",
           "objectFit": "contain",
           "aspectRatio": 0.8747
         }
@@ -299282,15 +299280,15 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "E l'offerta del Black Friday?",
+        "heading": "Promozioni e credito di invito",
         "paragraphs": [
-          "Nell'ordine che abbiamo letto a Milano compariva il 50% di sconto sui piani per 3 mesi, con scadenza al 30 novembre. Guarda [i conti del Black Friday Starlink](/it/reviews/starlink-black-friday-offerta) e controlla nell'ordine per il tuo indirizzo se compaiono sia l'offerta sia l'invito.",
-          "Nel riepilogo dell'ordine di Milano per il piano 100 Mbps, Starlink mostrava 35 € meno 17,50 € per 3 mesi, il kit Mini X a noleggio a 0 € e 19 € da pagare oggi. Se il vincolo ti preoccupa, leggi la [guida a contratto e disdetta di Starlink](/it/reviews/starlink-contratto-disdetta) e [se Starlink conviene](/it/reviews/starlink-conviene)."
+          "Nelle campagne per i nuovi clienti, alcuni indirizzi hanno uno sconto sulle prime mensilità: consulta la [guida all'offerta attuale](/it/reviews/starlink-black-friday-offerta) e controlla nell'ordine per il tuo indirizzo se compaiono sia l'offerta sia l'invito.",
+          "Il credito dell'invito e lo sconto sono voci separate: il primo entra in fattura dopo due cicli pagati, il secondo compare nell'ordine. Il riepilogo dell'ordine di Milano per il piano 100 Mbps mostra il kit Mini X a noleggio a 0 € e 19 € da pagare oggi. Se il vincolo ti preoccupa, leggi la [guida a contratto e disdetta di Starlink](/it/reviews/starlink-contratto-disdetta) e [se Starlink conviene](/it/reviews/starlink-conviene)."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-it-riepilogo-milao.webp",
           "alt": "Riepilogo dell'ordine Starlink a Milano: 35 € meno 17,50 € per 3 mesi, kit Mini X a 0 € e 19 € da pagare oggi",
-          "caption": "Milano: riepilogo dell'ordine del piano Residenziale 100 Mbps, consultato il 23 novembre 2026.",
+          "caption": "Milano: riepilogo di una promozione precedente per il piano Residenziale 100 Mbps.",
           "objectFit": "portrait",
           "aspectRatio": 0.6709
         }
@@ -299305,7 +299303,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Domande frequenti",
         "bullets": [
-          "Starlink ha un coupon sconto? No. Starlink non ha coupon: con il link di invito di Cecília, chi si abbona riceve 45 € in Italia dopo due mesi di abbonamento, come credito in fattura, e chi ha invitato riceve lo stesso importo.",
+          "Starlink ha un coupon sconto? No. Starlink non ha coupon: con il link di invito di Cecília, chi si abbona riceve 45 € in Italia, come credito in fattura, dopo due cicli mensili pagati, e chi ha invitato riceve lo stesso importo.",
           "Come funziona l'invito di Starlink? Fai l'ordine su starlink.com dal link, controlla che l'invito risulti applicato, attiva il kit e mantieni il servizio in regola per due cicli mensili completi.",
           "Quanto vale l'invito di Starlink? Il valore dipende dal paese e compare nel tuo account. Controllalo nell'ordine prima di pagare.",
           "Quando arriva la ricompensa di Starlink? Il centro assistenza indica che l'emissione può partire da 60 giorni dopo l'attivazione, se l'invito rispetta le condizioni del programma.",
@@ -299380,7 +299378,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Black Friday e Cyber Monday Starlink 2026 in Italia: piani Residenziale, condizioni del kit a noleggio e come ottenere il credito di invito.",
     "publishedAt": "20 novembre 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -299392,8 +299390,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Risposta rapida",
         "paragraphs": [
-          "Dal Black Friday al Cyber Monday (chiusura ufficiale il 1° dicembre 2026 alle 08:00 UTC, indicata come 30 novembre sul banner), il regolamento ufficiale [Starlink](/it/coupons/starlink) verificato il 28 novembre 2026 conferma per i nuovi clienti Residenziale in aree selezionate d'Italia il 50% di sconto per i primi 6 mesi — sulla quotazione di Milano rilevata il 23 novembre, da 17,50 €/mese per il 100 Mbps con kit a noleggio a 0 € e 19 € di spedizione oggi.",
-          "Aprendo l'ordine dal nostro link di invito, i nuovi abbonati idonei aggiungono un credito in fattura dopo due cicli mensili completi pagati in regola (45 € in Italia, subordinato all'importo effettivamente mostrato nell'ordine aperto dal link prima del pagamento), senza scontare la spedizione iniziale. Controlla il tuo indirizzo qui sotto e leggi anche la nostra [prova a casa di Starlink Mini X con Router Mini](/it/reviews/starlink-mini-x-prova-a-casa-prime-impressioni)."
+          "Il Black Friday di [Starlink](/it/coupons/starlink) è finito il 1° dicembre 2026, ma ora c'è un'offerta di fine anno separata: in aree selezionate d'Italia i nuovi clienti Residenziale pagano metà canone per 6 mesi se ordinano entro il 26 dicembre 2026, ore 23:59 (fuso del Pacifico). A Milano, in Piazza del Duomo, il 100 Mbps costa 17,50 €/mese per 6 mesi invece di 35 €, con kit a noleggio a 0 € e 19 € di spedizione oggi.",
+          "Aprendo l'ordine dal nostro link di invito, i nuovi abbonati idonei ricevono un credito in fattura di 45 € in Italia, dopo due cicli mensili completi pagati in regola (da confermare nell'importo mostrato nell'ordine aperto dal link prima del pagamento), senza scontare la spedizione iniziale. Controlla il tuo indirizzo qui sotto e leggi anche la nostra [prova a casa di Starlink Mini X con Router Mini](/it/reviews/starlink-mini-x-prova-a-casa-prime-impressioni)."
         ],
         "links": [
           {
@@ -299406,7 +299404,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "I tre piani in Italia: 6 mesi al 50% e conto sui 12 mesi",
         "paragraphs": [
-          "Il 28 novembre 2026 il regolamento ufficiale aggiornato di Starlink („Black Friday Residential Service Promotion“) ha confermato per l'Italia la durata di 6 mesi dello sconto del 50% (dal Black Friday al Cyber Monday) sui piani Residenziale 100 Mbps, 200 Mbps e Max incluse le opzioni a noleggio. Sui prezzi rilevati il 23 novembre 2026 per Milano (Piazza del Duomo), il 100 Mbps scende a 17,50 €/mese invece di 35 €, il 200 Mbps a 22,50 € invece di 45 € e il Max a 32,50 € invece di 65 € (con installazione professionale a 0 €), tutti con kit a noleggio a 0 € e 19 € di spedizione oggi.",
+          "L'offerta di fine anno vale sui piani Residenziale 100 Mbps, 200 Mbps e Max, anche con kit a noleggio, per i nuovi clienti delle aree selezionate. Per Milano (Piazza del Duomo), il 100 Mbps scende a 17,50 €/mese invece di 35 €, il 200 Mbps a 22,50 € invece di 45 € e il Max a 32,50 € invece di 65 € (con installazione professionale a 0 €), tutti con kit a noleggio a 0 € e 19 € di spedizione oggi.",
           "Poiché i 45 € di bonus invito arrivano dopo due cicli mensili pagati e dal settimo mese torna il canone standard, sul 100 Mbps vale guardare entrambi i totali: spedizione (19 €) più i primi due cicli (17,50 € × 2) sommano 54 € anticipati prima del credito di 45 €; sull'intero primo anno (19 € + 105 € per 6 mesi scontati + 210 € per 6 mesi a tariffa piena) si spendono 334 € senza link oppure 289 € netti con i 45 € di invito."
         ],
         "comparisonTable": {
@@ -299447,7 +299445,7 @@ const reviewsChunk2: unknown[] = [
               "-"
             ]
           ],
-          "caption": "Tariffe rilevate a Milano il 23 novembre 2026 unite alla durata ufficiale di 6 mesi confermata nel regolamento aggiornato il 28 novembre 2026."
+          "caption": "Tariffe dell'ordine per Milano con l'offerta di fine anno: 50% di sconto per i primi 6 mesi, poi canone pieno."
         },
         "simulator": {
           "title": "Simulatore rapido: 2 cicli e 12 mesi (100 Mbps)",
@@ -299520,7 +299518,7 @@ const reviewsChunk2: unknown[] = [
         "postParagraphs": [
           "Dopo i primi 6 mesi il canone torna a 35 €, 45 € o 65 € al mese. Se vuoi vedere come si comporta sul campo l'antenna compatta abbinata al Router Mini attraverso muri spessi, leggi la nostra [prova reale a casa di Starlink Mini X](/it/reviews/starlink-mini-x-prova-a-casa-prime-impressioni)."
         ],
-        "emphasis": "Sulla quotazione di Milano del 23 novembre con i 6 mesi confermati dal regolamento aggiornato, il 100 Mbps richiede 19 € oggi e 17,50 €/mese per sei mesi: sono 54 € versati prima del credito, e 289 € netti su 12 mesi se l'ordine col link mostra il bonus da 45 €.",
+        "emphasis": "A Milano, con l'offerta di fine anno, il 100 Mbps richiede 19 € oggi e 17,50 €/mese per sei mesi: sono 54 € versati prima del credito, e 289 € netti su 12 mesi se l'ordine col link mostra il bonus da 45 €.",
         "links": [
           {
             "label": "Controlla sconto e bonus di invito al tuo indirizzo",
@@ -299538,7 +299536,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-order-referral-applied-en.webp",
           "alt": "Schermata d'ordine del sito ufficiale Starlink con il messaggio Referral Code Applied, che indica che iscrivendoti con questo codice tu e il tuo amico ricevete 100 dollari a testa, in denaro o credito di servizio",
-          "caption": "Ordine sul sito ufficiale con il link di invito applicato (esempio statunitense; in Italia controlla l'importo mostrato nel tuo ordine aperto dal link).",
+          "caption": "Ordine sul sito ufficiale con il link di invito applicato (esempio statunitense di una promozione precedente; in Italia controlla l'importo mostrato nel tuo ordine aperto dal link).",
           "aspectRatio": 0.8747,
           "objectFit": "contain"
         }
@@ -299546,13 +299544,13 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "L'offerta vale al tuo indirizzo?",
         "paragraphs": [
-          "Lo sconto del 50% per 6 mesi vale nelle aree selezionate d'Italia per chi ordina entro il 1° dicembre 2026 alle 08:00 UTC. Due indirizzi diversi possono mostrare disponibilità differenti: inserisci sempre il tuo comune esatto.",
-          "Lo screenshot di Milano qui sotto mostra i tre piani e la dicitura «Nessun contratto, prova di 30 giorni» dalla nostra lettura del 23 novembre."
+          "Lo sconto del 50% per 6 mesi vale nelle aree selezionate d'Italia per chi ordina entro il 26 dicembre 2026, ore 23:59 (fuso del Pacifico; le 08:59 del 27 dicembre in Italia). Due indirizzi diversi possono mostrare disponibilità differenti: inserisci sempre il tuo comune esatto.",
+          "Lo screenshot di Milano qui sotto, di una promozione precedente, mostra i tre piani e la dicitura «Nessun contratto, prova di 30 giorni»."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-it-planos-milao.webp",
           "alt": "Ordine Starlink per Milano con i piani 100 Mbps, 200 Mbps e Max, il prezzo scontato e l'avviso di restituire il kit a noleggio",
-          "caption": "Schermata dei piani Residenziale per Milano con kit a noleggio a 0 € e nessun contratto.",
+          "caption": "Schermata di una promozione precedente: piani Residenziale per Milano con kit a noleggio a 0 € e nessun contratto.",
           "aspectRatio": 0.6065,
           "objectFit": "portrait"
         }
@@ -299560,13 +299558,13 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Kit a noleggio, restituzione e prova di 30 giorni",
         "paragraphs": [
-          "Con il noleggio a 0 € non c'è vincolo di 12 mesi e hai 30 giorni di prova per annullare e restituire il kit integro ottenendo il rimborso. Lo screenshot del riepilogo qui sotto era stato acquisito il 23 novembre (quando la riga indicava ancora 3 mesi prima della conferma dei 6 mesi nel regolamento ufficiale Black Friday / Cyber Monday del 28 novembre; verifica sempre la durata indicata nel tuo riepilogo).",
+          "Con il noleggio a 0 € non c'è vincolo di 12 mesi e hai 30 giorni di prova per annullare e restituire il kit integro ottenendo il rimborso. Lo screenshot del riepilogo qui sotto è di una promozione precedente: verifica sempre la durata indicata nel tuo riepilogo.",
           "Passare a un piano non residenziale, mettere in pausa o disdire fa decadere il prezzo promozionale dei sei mesi. Tutti i dettagli sono nella [guida su contratto e disdetta](/it/reviews/starlink-contratto-disdetta)."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-it-riepilogo-milao.webp",
           "alt": "Riepilogo dell'ordine Starlink a Milano con sconto mensile, il kit Mini X a 0 € e 19 € da pagare oggi",
-          "caption": "Riepilogo precedente di Milano (prima dell'estensione ufficiale a 6 mesi) con Mini X a noleggio a 0 € e 19 € oggi.",
+          "caption": "Riepilogo di una promozione precedente a Milano con Mini X a noleggio a 0 € e 19 € oggi.",
           "aspectRatio": 0.6709,
           "objectFit": "portrait"
         },
@@ -299581,7 +299579,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Dopo i 6 mesi: come proteggere il prezzo",
         "paragraphs": [
-          "Secondo il regolamento ufficiale Starlink, il 50% sui piani Residenziale in Italia copre i primi 6 mesi per gli ordini effettuati entro il 1° dicembre 2026 alle 08:00 UTC. Dal settimo mese si applica la tariffa standard (35 €, 45 € o 65 €), modificabile con preavviso.",
+          "Secondo il regolamento ufficiale dell'offerta di fine anno, il 50% sui piani Residenziale in Italia copre i primi 6 mesi per chi ordina entro il 26 dicembre 2026, ore 23:59 (fuso del Pacifico). Vale anche per il kit di un rivenditore autorizzato attivato entro la scadenza. Dal settimo mese si applica la tariffa standard (35 €, 45 € o 65 €), modificabile con preavviso.",
           "Prima di pagare, salva sempre uno screenshot del riepilogo con i 6 mesi scontati, la riga del kit e l'avviso verde dell'invito applicato."
         ]
       },
@@ -299625,25 +299623,25 @@ const reviewsChunk2: unknown[] = [
         "heading": "Domande frequenti",
         "bullets": [
           "Starlink ha un codice sconto? No. Starlink utilizza link di invito anziché codici: con il link di Cecília, i nuovi clienti idonei ricevono un credito in fattura dopo due cicli mensili pagati (45 € in Italia, subordinato al valore mostrato nell'ordine aperto dal link prima di pagare), e chi invita riceve lo stesso importo.",
-          "Qual è l'offerta Starlink dal Black Friday al Cyber Monday in Italia? Nelle aree selezionate d'Italia, il regolamento ufficiale prevede il 50% di sconto sul canone Residenziale per i primi 6 mesi, abbinato al kit a noleggio a 0 €.",
-          "Il bonus di invito si somma al 50%? Sono voci distinte: il 50% dimezza le prime sei mensilità, mentre il credito matura dopo due cicli completi pagati. Poiché la verifica del 28 novembre è stata eseguita senza aprire il link di invito, controlla l'avviso verde e l'importo direttamente nel riepilogo del tuo ordine prima del pagamento.",
-          "Quanto si spende prima del bonus e in 12 mesi? Sulla quotazione di Milano letta il 23 novembre per il 100 Mbps, con i 6 mesi confermati dal regolamento aggiornato, spedizione (19 €) e prime due mensilità (17,50 € × 2) sommano 54 € prima del credito; sui 12 mesi completi (6 mesi a 17,50 € + 6 mesi a 35 €) il costo netto è di 289 € se l'ordine tramite link conferma i 45 € (334 € senza link).",
+          "Qual è l'offerta Starlink attuale in Italia? Il Black Friday e il Cyber Monday sono finiti. Ora c'è un'offerta di fine anno: nelle aree selezionate d'Italia i nuovi clienti Residenziale pagano il 50% del canone per i primi 6 mesi, con kit a noleggio a 0 €.",
+          "Il bonus di invito si somma al 50%? Sono voci distinte: il 50% dimezza le prime sei mensilità, mentre il credito matura dopo due cicli completi pagati. Controlla l'avviso verde e l'importo direttamente nel riepilogo del tuo ordine, aperto dal link, prima del pagamento.",
+          "Quanto si spende prima del bonus e in 12 mesi? A Milano, sul 100 Mbps, spedizione (19 €) e prime due mensilità (17,50 € × 2) sommano 54 € prima del credito; sui 12 mesi completi (19 € di spedizione, 6 mesi a 17,50 € e 6 mesi a 35 €) il costo netto è di 289 € se l'ordine tramite link conferma i 45 € (334 € senza link).",
           "C'è un vincolo contrattuale sul noleggio? No, l'abbonamento è senza vincolo annuale e con 30 giorni di prova, ma l'antenna va restituita integra in caso di disdetta.",
           "Posso aggiungere l'invito dopo aver pagato? No. Vale esclusivamente aprendo l'ordine dal link prima del pagamento.",
-          "Fino a quando dura la promozione? Lo sconto del 50% per sei mesi chiude subito dopo il Cyber Monday (mattina UTC all'inizio di dicembre; Giappone e Corea del Sud seguono una promo locale separata del 50% su piano e kit), mentre il nostro link di invito resta valido tutto l'anno finché esiste il programma ufficiale Starlink."
+          "Fino a quando dura l'offerta e fino a quando vale il link? L'offerta del 50% per sei mesi vale per gli ordini fatti entro la scadenza indicata nella prima sezione di questa guida, nelle aree selezionate. Il nostro link di invito resta valido finché esiste il programma ufficiale Starlink."
         ]
       }
     ],
     "pros": [],
     "cons": [],
     "cta": {
-      "text": "Combina la promozione dal Black Friday al Cyber Monday nelle aree idonee in Italia con il credito di invito in fattura dopo due cicli mensili completi pagati puntualmente (45 € in Italia, subordinato all'importo mostrato nel tuo ordine aperto dal link). Verificare l'indirizzo è gratis e non chiede carta.",
+      "text": "Combina l'offerta di fine anno nelle aree idonee in Italia con il credito di invito in fattura dopo due cicli mensili completi pagati puntualmente (45 € in Italia, subordinato all'importo mostrato nel tuo ordine aperto dal link). Verificare l'indirizzo è gratis e non chiede carta.",
       "label": "Verifica gratis l'indirizzo col link ufficiale di invito",
       "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
       "sponsored": true
     },
     "affiliate": "starlink",
-    "editorialNote": "Prezzi di Milano letti nella schermata d'ordine del 23 novembre 2026 e durata dei 6 mesi verificata nel regolamento ufficiale aggiornato il 28 novembre 2026, senza completare acquisti né aprire il link di invito. Partecipiamo al programma di invito di Starlink e possiamo ricevere una ricompensa se ti abboni tramite il nostro link e rispetti le regole.",
+    "editorialNote": "Prezzi di Milano letti nelle schermate d'ordine del sito ufficiale e regole dell'offerta di fine anno prese dal regolamento ufficiale, senza completare acquisti né aprire il link di invito. Partecipiamo al programma di invito di Starlink e possiamo ricevere una ricompensa se ti abboni tramite il nostro link e rispetti le regole.",
     "relatedArticles": [
       {
         "slug": "starlink-mini-x-prova-a-casa-prime-impressioni"
@@ -299698,7 +299696,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink conviene anche se arriva la fibra? Prezzi a confronto, kit a noleggio, nessun contratto, fibra instabile e utilizzo come linea principale o backup.",
     "publishedAt": "20 novembre 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -299711,7 +299709,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Risposta rapida",
         "paragraphs": [
           "Sì, [Starlink](/it/coupons/starlink) conviene dove non arriva una connessione stabile e anche dove c’è la fibra, ma cade spesso o dà molta meno banda di quella contrattata. Noi l’abbiamo attivata come alternativa e backup alla nostra fibra instabile. Se la tua fibra è davvero stabile, resta più conveniente per prezzo e latenza. La prova è a basso rischio: nell’ordine di Milano il kit è a noleggio a 0 €, con 30 giorni per restituirlo.",
-          "Se sei un nuovo cliente in Italia, puoi ricevere 45 € di credito in fattura (non riduce il prezzo del kit). Apri il nostro link di invito prima di ordinare, controlla l’importo nel riepilogo prima di pagare e mantieni l’abbonamento idoneo attivo e in regola per due cicli completi di fatturazione."
+          "Se sei un nuovo cliente in Italia, puoi ricevere 45 € di credito in fattura (non riduce il prezzo del kit). Apri il nostro link di invito prima di ordinare, controlla l’importo nel riepilogo prima di pagare e mantieni l’abbonamento idoneo attivo e in regola per due cicli mensili completi pagati."
         ],
         "links": [
           {
@@ -299724,40 +299722,40 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quanto costa",
         "paragraphs": [
-          "Il 23 novembre 2026 abbiamo letto l’ordine per un indirizzo pubblico di Milano. Con l’offerta in corso, il 50% di sconto sui piani per 3 mesi, il kit era a noleggio a 0 € e le condizioni dicevano «Nessun contratto», con prova di 30 giorni. Il giorno dell’ordine si pagavano 19 € di spedizione."
+          "Abbiamo letto l’ordine per un indirizzo pubblico di Milano. I valori qui sotto sono il canone mensile senza promozione. Il kit è a noleggio a 0 € e le condizioni dicono «Nessun contratto», con prova di 30 giorni. Il giorno dell’ordine si pagano 19 € di spedizione. Nelle campagne per i nuovi clienti, alcuni indirizzi hanno uno sconto sulle prime mensilità: consulta la [guida all'offerta attuale](/it/reviews/starlink-black-friday-offerta)."
         ],
         "comparisonTable": {
           "headers": [
             "Piano a Milano",
-            "Al mese per i primi 3 mesi",
-            "Poi al mese",
+            "Canone mensile senza promozione",
+            "Totale di 12 canoni",
             "Kit a noleggio",
             "Installazione professionale"
           ],
           "rows": [
             [
               "Residenziale 100 Mbps",
-              "17,50 €",
               "35 €",
+              "420 €",
               "Mini X, 0 €",
               "172 €, facoltativa"
             ],
             [
               "Residenziale 200 Mbps",
-              "22,50 €",
               "45 €",
+              "540 €",
               "Standard 4, 0 €",
               "172 €, facoltativa"
             ],
             [
               "Residenziale Max",
-              "32,50 €",
               "65 €",
+              "780 €",
               "Standard 4, 0 €",
               "Gratuita"
             ]
           ],
-          "caption": "Prezzi del riepilogo a Milano: sconto del 50% per 3 mesi, poi il prezzo pieno. Il totale da pagare il giorno dell’ordine era di 19 €, prima dell’eventuale ricompensa dell’invito."
+          "caption": "Prezzi del riepilogo a Milano senza promozione. Il totale da pagare il giorno dell’ordine è di 19 €, prima dell’eventuale ricompensa dell’invito; i totali di 12 canoni non comprendono la spedizione."
         },
         "simulator": {
           "title": "Simulatore: cosa chiede ogni scenario",
@@ -299771,12 +299769,12 @@ const reviewsChunk2: unknown[] = [
                   "highlight": true
                 },
                 {
-                  "label": "Canone nei primi 3 mesi",
-                  "value": "17,50 €"
+                  "label": "Canone mensile",
+                  "value": "35 €"
                 },
                 {
-                  "label": "Canone pieno dopo i 3 mesi",
-                  "value": "35 €"
+                  "label": "Totale di 12 canoni",
+                  "value": "420 €"
                 }
               ],
               "totalLabel": "Da pagare oggi (spedizione)",
@@ -299792,12 +299790,12 @@ const reviewsChunk2: unknown[] = [
                   "highlight": true
                 },
                 {
-                  "label": "Canone nei primi 3 mesi",
-                  "value": "22,50 €"
+                  "label": "Canone mensile",
+                  "value": "45 €"
                 },
                 {
-                  "label": "Canone pieno dopo i 3 mesi",
-                  "value": "45 €"
+                  "label": "Totale di 12 canoni",
+                  "value": "540 €"
                 }
               ],
               "totalLabel": "Da pagare oggi (spedizione)",
@@ -299812,29 +299810,29 @@ const reviewsChunk2: unknown[] = [
                   "value": "0 € e 0 € al mese"
                 },
                 {
-                  "label": "Canone nei primi 3 mesi",
-                  "value": "32,50 €"
+                  "label": "Canone mensile",
+                  "value": "65 €"
                 },
                 {
-                  "label": "Canone pieno dopo i 3 mesi",
-                  "value": "65 €",
+                  "label": "Totale di 12 canoni",
+                  "value": "780 €",
                   "highlight": true
                 }
               ],
               "totalLabel": "Da pagare oggi (spedizione)",
               "totalValue": "19 €",
-              "note": "L’installazione professionale è inclusa a 0 €. Controlla il prezzo pieno nel tuo ordine prima di pagare."
+              "note": "L’installazione professionale è inclusa a 0 €. Controlla il canone nel tuo ordine prima di pagare."
             }
           ]
         },
         "postParagraphs": [
-          "Il piano da 200 Mbps è quello che molti confronti omettono: a 22,50 € nei primi mesi costa 5 € in più del 100 Mbps e porta con sé il kit Standard 4 a noleggio. Non fermarti al prezzo promozionale: dopo i 3 mesi i canoni tornano a 35 €, 45 € e 65 €.",
-          "Fai il conto prima senza la ricompensa dell’invito. Con il nostro link, chi si abbona riceve 45 € in Italia dopo due mesi di abbonamento, come credito in fattura. Vedi l’[invito Starlink](/it/coupons/starlink)."
+          "Il piano da 200 Mbps è quello che molti confronti omettono: costa 10 € in più del 100 Mbps (45 € contro 35 €) e porta con sé il kit Standard 4 a noleggio. Il canone può cambiare con il tempo, quindi controlla il prezzo del tuo ordine prima di pagare.",
+          "Fai il conto prima senza la ricompensa dell’invito. Con il nostro link, chi si abbona riceve 45 € in Italia, come credito in fattura, dopo due cicli mensili pagati (da confermare nell'ordine). Vedi l’[invito Starlink](/it/coupons/starlink)."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-it-planos-milao.webp",
           "alt": "Schermata ufficiale di Starlink a Milano con il piano 100 Mbps a 17,50 € al mese e il kit a noleggio a 0 €",
-          "caption": "Pagina d’ordine a Milano, consultata il 23/11/2026: 100 Mbps a 17,50 € al mese e kit a noleggio da restituire se annulli.",
+          "caption": "Pagina d’ordine di una promozione precedente a Milano: 100 Mbps a 17,50 € al mese e kit a noleggio da restituire se annulli.",
           "objectFit": "portrait",
           "aspectRatio": 0.6065
         }
@@ -299909,7 +299907,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Contratto e uscita",
         "paragraphs": [
           "L’ordine che abbiamo letto indicava «Nessun contratto», con il kit a noleggio e una prova di 30 giorni. Se annulli devi restituire il kit, e il rimborso si applica se annulli e restituisci il kit in buone condizioni entro i 30 giorni.",
-          "Aprire l’ordine non costa nulla: prezzi, sconti e disponibilità compaiono solo dopo aver inserito l’indirizzo su starlink.com. L’invito conta solo se l’ordine parte da un link di invito, prima di pagare, su starlink.com e non su un marketplace. La [guida su contratto e disdetta](/it/reviews/starlink-contratto-disdetta) spiega anche le condizioni di rimborso."
+          "Aprire l’ordine non costa nulla: prezzi e disponibilità compaiono solo dopo aver inserito l’indirizzo su starlink.com. L’invito conta solo se l’ordine parte da un link di invito, prima di pagare, su starlink.com e non su un marketplace. La [guida su contratto e disdetta](/it/reviews/starlink-contratto-disdetta) spiega anche le condizioni di rimborso."
         ],
         "links": [
           {
@@ -299922,19 +299920,19 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Limiti pratici, contratto e assistenza",
         "paragraphs": [
-          "L’obbligo di restituire il kit a noleggio e i prezzi promozionali a termine sono i principali limiti contrattuali dopo i 30 giorni di prova. Nell’ordine consultato a Milano compare «Nessun contratto», ma l’hardware a 0 € resta a noleggio e va rispedito integro in caso di disdetta. Inoltre lo sconto del 50 % visto a Milano dura solo per i primi 3 mesi prima del ritorno al canone pieno e non offre un blocco permanente del prezzo: salva uno screenshot del riepilogo prima di pagare per verificarlo con le fatture.",
+          "L’obbligo di restituire il kit a noleggio e la mancanza di un prezzo fisso permanente sono i principali limiti contrattuali dopo i 30 giorni di prova. Nell’ordine consultato a Milano compare «Nessun contratto», ma l’hardware a 0 € resta a noleggio e va rispedito integro in caso di disdetta. Inoltre il canone mensile non ha un blocco permanente del prezzo e può cambiare con preavviso: salva uno screenshot del riepilogo prima di pagare per verificarlo con le fatture.",
           "Anche sul piano operativo e dell’assistenza ci sono vincoli precisi. Le richieste di supporto per fatturazione, disdetta o reso del kit passano dall’account sul sito o dall’app Starlink, quindi conserva numero d’ordine, data di annullamento e numero della richiesta in caso di addebiti imprevisti. Nell’uso quotidiano l’antenna richiede cielo libero da rami e tetti per evitare interruzioni, può rallentare temporaneamente con pioggia molto forte o temporali e si spegne durante i blackout senza un gruppo di continuità. Per i riscontri degli utenti su assistenza e addebiti, leggi la nostra [analisi di Starlink su Trustpilot](/it/reviews/starlink-trustpilot-recensioni)."
         ]
       },
       {
         "heading": "Domande frequenti",
         "bullets": [
-          "Starlink ha un coupon sconto? No. Starlink non ha coupon: con il link di invito di Cecília, chi si abbona riceve 45 € in Italia dopo due mesi di abbonamento, come credito in fattura, e chi ha invitato riceve lo stesso importo.",
+          "Starlink ha un coupon sconto? No. Starlink non ha coupon: con il link di invito di Cecília, chi si abbona riceve 45 € in Italia, come credito in fattura, dopo due cicli mensili pagati, e chi ha invitato riceve lo stesso importo.",
           "Starlink conviene in città? Sì, dove la fibra locale cade spesso o rende molto meno del contratto, purché ci sia il cielo aperto (è stato il nostro caso); se la tua fibra attuale costa poco ed è stabile, di solito vince sul prezzo.",
           "Starlink è meglio della fibra? Per velocità massima e latenza, una fibra sana di solito è in vantaggio. Per la continuità contro i guasti locali e i cavi tranciati in strada, Starlink aiuta perché è una via indipendente dall’operatore locale.",
           "Starlink va bene per i giochi? Prova latenza e interruzioni al tuo indirizzo. L’intervallo tipico che Starlink pubblica è un riferimento generale.",
           "Starlink è illimitata? Starlink dichiara dati illimitati nei piani residenziali. Controlla nell’ordine i limiti di velocità del piano mostrato.",
-          "Quanto costa Starlink al mese? Nell’ordine letto a Milano, con l’offerta, il Residenziale 100 Mbps costava 17,50 €, il 200 Mbps 22,50 € e il Max 32,50 € nei primi 3 mesi; poi 35 €, 45 € e 65 €. Il valore cambia con l’indirizzo.",
+          "Quanto costa Starlink al mese? Nell’ordine letto a Milano, senza promozione, il Residenziale 100 Mbps costa 35 €, il 200 Mbps 45 € e il Max 65 €. Il valore cambia con l’indirizzo.",
           "Posso usare Starlink come backup della fibra? Sì. Con un router Dual-WAN con failover, Starlink subentra quando la fibra cade; senza, puoi cambiare rete a mano. Controlla con il supporto Starlink cosa richiede il tuo modello per la modalità bypass."
         ]
       }
@@ -300004,7 +300002,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink in Italia: nessun contratto, kit a noleggio a 0 € da restituire e 30 giorni per il rimborso. Scopri come annullare l'abbonamento dall'account.",
     "publishedAt": "20 novembre 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -300016,8 +300014,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Risposta rapida",
         "paragraphs": [
-          "L'ordine consultato a Milano riportava «Nessun contratto, prova di 30 giorni». Il kit è a noleggio, con 0 € iniziali e 0 € al mese, e va restituito se annulli il servizio. L'ordine descrive il rimborso del kit e del primo mese se annulli e restituisci l'attrezzatura senza danni entro 30 giorni. Gli sconti del 50 % sui primi 3 mesi valgono fino a fine novembre, e dopo i 3 mesi si paga il prezzo pieno.",
-          "Se sei un nuovo cliente in Italia, puoi ricevere 45 € di credito in fattura. Apri il nostro link di invito prima di ordinare, controlla l’importo indicato e mantieni l’abbonamento idoneo attivo e in regola per due cicli completi di fatturazione."
+          "L'ordine consultato a Milano riportava «Nessun contratto, prova di 30 giorni». Il kit è a noleggio, con 0 € iniziali e 0 € al mese, e va restituito se annulli il servizio. L'ordine descrive il rimborso del kit e del primo mese se annulli e restituisci l'attrezzatura senza danni entro 30 giorni.",
+          "Se sei un nuovo cliente in Italia, puoi ricevere 45 € di credito in fattura. Apri il nostro link di invito prima di ordinare, controlla l’importo indicato nell'ordine e mantieni l’abbonamento idoneo attivo e in regola per due cicli mensili completi pagati."
         ],
         "links": [
           {
@@ -300030,21 +300028,21 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Milano: tre piani, un solo modello di noleggio",
         "paragraphs": [
-          "Nella pagina d'ordine letta il 23 novembre 2026 per un indirizzo di Piazza del Duomo, a Milano, tutti e tre i piani residenziali usano l'hardware a noleggio, a 0 € al mese. Il piano da 100 Mbps costava 17,50 € al mese per 3 mesi (35 € dopo) con il Mini X; quello da 200 Mbps, 22,50 € (45 € dopo) con uno Standard 4; il Max, 32,50 € (65 € dopo), anche con uno Standard 4.",
-          "Il riepilogo dell'ordine mostrava 35 € al mese meno 17,50 € di sconto sul servizio per 3 mesi, il kit a noleggio Mini X a 0 € e 19 € da pagare oggi per la spedizione. L'installazione professionale è facoltativa: 172 € sul 100 e sul 200 Mbps, 0 € sul Max. La pagina mostra anche «Nessun contratto»; non abbiamo trovato né una durata minima né una penale."
+          "Nella pagina d'ordine per un indirizzo di Piazza del Duomo, a Milano, tutti e tre i piani residenziali usano l'hardware a noleggio, a 0 € al mese. Il piano da 100 Mbps costa 35 € al mese con il Mini X; quello da 200 Mbps, 45 € con uno Standard 4; il Max, 65 €, anche con uno Standard 4.",
+          "Il riepilogo dell'ordine mostra il canone mensile del piano, il kit a noleggio Mini X a 0 € e 19 € da pagare oggi per la spedizione. L'installazione professionale è facoltativa: 172 € sul 100 e sul 200 Mbps, 0 € sul Max. La pagina mostra anche «Nessun contratto»; non abbiamo trovato né una durata minima né una penale."
         ],
         "images": [
           {
             "src": "/images/reviews/starlink/starlink-it-planos-milao.webp",
             "alt": "Pagina dei piani Starlink a Milano con Nessun contratto, prova di 30 giorni, il 100 Mbps a 17,50 € al mese e il kit a noleggio a 0 €",
-            "caption": "Milano, consultato il 23/11/2026: 100 Mbps a 17,50 € al mese e kit a noleggio a 0 €.",
+            "caption": "Schermata di una promozione precedente a Milano: «Nessun contratto, prova di 30 giorni» e kit a noleggio a 0 €.",
             "objectFit": "portrait",
             "aspectRatio": 0.6065
           },
           {
             "src": "/images/reviews/starlink/starlink-it-riepilogo-milao.webp",
             "alt": "Riepilogo dell'ordine Starlink a Milano con 35 € meno 17,50 € per 3 mesi, il Mini X a noleggio a 0 € e 19 € da pagare oggi",
-            "caption": "Riepilogo a Milano, consultato il 23/11/2026: 35 € meno 17,50 € per 3 mesi, Mini X a 0 € e 19 € oggi.",
+            "caption": "Riepilogo di una promozione precedente a Milano: Mini X a 0 € e 19 € oggi.",
             "objectFit": "portrait",
             "aspectRatio": 0.6709
           }
@@ -300053,36 +300051,36 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "I tre piani di Milano in una tabella",
         "paragraphs": [
-          "La tabella riprende ciò che mostrava l'ordine per questo indirizzo. Il tuo indirizzo può mostrare altro."
+          "La tabella riprende ciò che mostra l'ordine per questo indirizzo, con il canone mensile senza promozione. Il tuo indirizzo può mostrare altro. Nelle campagne per i nuovi clienti, alcuni indirizzi hanno uno sconto sulle prime mensilità: consulta la [guida all'offerta attuale](/it/reviews/starlink-black-friday-offerta)."
         ],
         "comparisonTable": {
-          "caption": "Valori letti nell'ordine; lo sconto del 50 % sui primi 3 mesi valeva fino a fine novembre.",
+          "caption": "Valori letti nell'ordine, con il canone mensile senza promozione.",
           "headers": [
             "Piano",
-            "Primi 3 mesi",
-            "Poi",
+            "Canone mensile senza promozione",
+            "Da pagare oggi",
             "Kit a noleggio",
             "Installazione"
           ],
           "rows": [
             [
               "100 Mbps",
-              "17,50 €",
               "35 €",
+              "19 € (spedizione)",
               "Mini X a 0 €",
               "172 €, facoltativa"
             ],
             [
               "200 Mbps",
-              "22,50 €",
               "45 €",
+              "19 € (spedizione)",
               "Standard 4 a 0 €",
               "172 €, facoltativa"
             ],
             [
               "Max",
-              "32,50 €",
               "65 €",
+              "19 € (spedizione)",
               "Standard 4 a 0 €",
               "0 €"
             ]
@@ -300140,13 +300138,13 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Prezzo promozionale e cambio di piano",
         "paragraphs": [
-          "Gli sconti letti erano del 50 % sul servizio per 3 mesi, fino a fine novembre. Cosa succede al prezzo promozionale se cambi piano, annulli o vieni sospeso è scritto nelle condizioni del tuo ordine, e le pagine pubbliche italiane non lo spiegano: leggile prima di cambiare piano, o chiedilo a Starlink."
+          "Quando un indirizzo ha uno sconto promozionale, passare a un piano non residenziale, mettere in pausa o annullare fa perdere lo sconto, e dopo vale il prezzo normale. Il prezzo standard non ha una durata fissa e può cambiare con preavviso. I dettagli sono nelle condizioni del tuo ordine: leggile prima di cambiare piano, o chiedi a Starlink."
         ]
       },
       {
         "heading": "Prima di pagare: controlla il tuo ordine",
         "paragraphs": [
-          "L'invito conta solo se l'ordine parte da un link di invito, aperto prima del pagamento e su starlink.com. Dopo il pagamento, o su un marketplace, non si può aggiungere. Aprire il link non ti impegna a niente: il tuo indirizzo mostra quale modello vale per te, e i 30 giorni coprono la prova. Il credito arriva in fattura dopo due mesi di abbonamento e non abbassa il prezzo del kit."
+          "L'invito conta solo se l'ordine parte da un link di invito, aperto prima del pagamento e su starlink.com. Dopo il pagamento, o su un marketplace, non si può aggiungere. Aprire il link non ti impegna a niente: il tuo indirizzo mostra quale modello vale per te, e i 30 giorni coprono la prova. Il credito arriva in fattura dopo due cicli mensili completi pagati, da confermare nell'ordine, e non abbassa il prezzo del kit."
         ],
         "checklist": {
           "title": "Prima di pagare",
@@ -300168,11 +300166,11 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Domande frequenti",
         "bullets": [
-          "Starlink ha un codice sconto? No. Starlink non ha un coupon: con il link di invito di Cecília, chi si abbona riceve 45 € in Italia dopo due mesi di abbonamento, come credito in fattura, e chi ha invitato riceve lo stesso importo.",
+          "Starlink ha un codice sconto? No. Starlink non ha un coupon: con il link di invito di Cecília, chi si abbona riceve 45 € in Italia, come credito in fattura, dopo due cicli mensili pagati, e chi ha invitato riceve lo stesso importo.",
           "Starlink ha un contratto? Nell'ordine italiano che abbiamo letto compariva «Nessun contratto», con il kit a noleggio e una prova di 30 giorni. In altri paesi un kit con sconto può richiedere 12 mesi. Controlla il riepilogo del tuo ordine.",
           "Si può annullare Starlink in qualsiasi momento? La richiesta si fa dall'account. Il servizio resta attivo fino alla fine del periodo pagato.",
           "Devo restituire il kit? Il kit è a noleggio e, se annulli il servizio, va restituito.",
-          "Cosa succede dopo i primi 3 mesi di sconto? Il prezzo mensile sale a quello pieno: 35 € sul piano da 100 Mbps, 45 € sul 200 Mbps e 65 € sul Max.",
+          "Quanto costa il piano Starlink al mese a Milano? Senza promozione, 35 € sul piano da 100 Mbps, 45 € sul 200 Mbps e 65 € sul Max.",
           "Si può restituire Starlink entro 30 giorni? Sì, secondo l'ordine: se annulli e restituisci il kit senza danni entro 30 giorni, il kit e il primo mese vengono rimborsati.",
           "Cosa succede dopo l'annullamento? Il servizio resta attivo fino alla data già pagata. Se cambi idea prima, cerca «Riprendi» nella pagina iniziale."
         ]
@@ -300443,7 +300441,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink su Trustpilot: TrustScore 1,6 con 879 recensioni su un profilo non rivendicato. Cosa dicono le recensioni recenti da una e da cinque stelle.",
     "publishedAt": "20 novembre 2026",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -300456,7 +300454,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Risposta rapida",
         "paragraphs": [
           "[Starlink](/it/coupons/starlink) Development, il profilo Trustpilot di starlink.com, ha un TrustScore di 1,6 su 5 con 879 recensioni, il 71% delle quali da una stella. Il profilo non è rivendicato: l’azienda non ha un piano a pagamento, non invia inviti a recensire e non ha risposto a nessuna delle 464 recensioni negative degli ultimi 12 mesi, il periodo coperto dalla pagina sull’attività dell’azienda su Trustpilot. Le recensioni arrivano da clienti di molti paesi.",
-          "Se sei un nuovo cliente in Italia, puoi ricevere 45 € di credito in fattura. Apri il nostro link di invito prima di ordinare, controlla l’importo indicato e mantieni l’abbonamento idoneo attivo e in regola per due cicli completi di fatturazione."
+          "Se sei un nuovo cliente in Italia, puoi ricevere 45 € di credito in fattura. Apri il nostro link di invito prima di ordinare, controlla l’importo indicato nell'ordine e mantieni l’abbonamento idoneo attivo e in regola per due cicli mensili completi pagati."
         ],
         "links": [
           {
@@ -300605,7 +300603,7 @@ const reviewsChunk2: unknown[] = [
           {
             "src": "/images/reviews/starlink/starlink-it-planos-milao.webp",
             "alt": "Schermata dei piani Starlink per Milano: 100 Mbps a 17,50 € al mese, con il kit a noleggio a 0 €",
-            "caption": "Milano, piano 100 Mbps: canone mensile, kit a noleggio a 0 € e l’avviso di restituire il kit a noleggio. Il tipo di schermata da conservare. Consultazione del 23 novembre 2026.",
+            "caption": "Milano, piano 100 Mbps, di una promozione precedente: canone mensile, kit a noleggio a 0 € e l’avviso di restituire il kit a noleggio. Il tipo di schermata da conservare.",
             "objectFit": "portrait",
             "aspectRatio": 0.6065
           },
@@ -300644,7 +300642,7 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "Prima di abbonarti, controlla il sito e le condizioni. Come riconoscere il sito ufficiale e i profili con nomi simili è spiegato in [Starlink è affidabile?](/it/reviews/starlink-e-affidabile).",
           "Aprire l’ordine non ti impegna a nulla: piano, prezzo, disponibilità e condizioni del contratto compaiono solo dopo che inserisci il tuo indirizzo. La politica dei 30 giorni di Starlink prevede un rimborso se disdici e restituisci il kit senza danni entro quel termine, come indicato nel tuo ordine; su un kit agevolato con contratto, verifica se dopo i 30 giorni c’è una penale.",
-          "La pagina dell’[invito Starlink](/it/coupons/starlink) contiene il link e le regole del programma. Un invito non è un coupon: il premio arriva come credito in fattura dopo due mesi di abbonamento, e i piani Priority, Enterprise e Commercial non lo ricevono."
+          "La pagina dell’[invito Starlink](/it/coupons/starlink) contiene il link e le regole del programma. Un invito non è un coupon: il premio arriva come credito in fattura dopo due cicli mensili pagati, e i piani Priority, Enterprise e Commercial non lo ricevono."
         ],
         "emphasis": "Secondo i numeri della tabella, per chi non ha una buona alternativa internet al proprio indirizzo, abbonarsi è ragionevole dopo aver controllato piano, kit, imposte e contratto su starlink.com per quell’indirizzo, perché l’1,6 riflette lamentele su assistenza, fatturazione e prezzo più che sulla qualità del segnale.",
         "links": [
@@ -300658,7 +300656,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Domande frequenti",
         "bullets": [
-          "Starlink ha un codice sconto? No. Starlink non ha coupon: con il link di invito di Cecília, chi si abbona riceve 45 € in Italia dopo due mesi di abbonamento, come credito in fattura, e chi ha invitato riceve lo stesso importo.",
+          "Starlink ha un codice sconto? No. Starlink non ha coupon: con il link di invito di Cecília, chi si abbona riceve 45 € in Italia, come credito in fattura, dopo due cicli mensili pagati, e chi ha invitato riceve lo stesso importo.",
           "Qual è il voto di Starlink su Trustpilot? Il profilo di starlink.com ha un TrustScore di 1,6 con 879 recensioni, il 71% delle quali da una stella.",
           "Perché il voto è così basso? Il profilo non è rivendicato, senza piano a pagamento, senza inviti a recensire e senza risposte dell’azienda, quindi raccoglie soprattutto persone che hanno avuto un problema. Nella nostra lettura delle 40 recensioni da una stella più recenti, dominavano assistenza, cadute di connessione, aumenti di prezzo e fatturazione.",
           "Quale profilo Starlink devo controllare? Cerca il profilo con dominio starlink.com. Altri usano il nome con domini diversi.",
@@ -300730,7 +300728,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "日本で初めてStarlinkを契約する方は、紹介リンクから7,000円分の請求額クレジットを受け取れます。支払い前に特典を確認する手順を紹介します。",
     "publishedAt": "2026年11月20日",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -300742,7 +300740,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "クイックアンサー",
         "paragraphs": [
-          "日本で初めて[Starlink](/ja/coupons/starlink)を契約する方は、7,000円分の請求額クレジットを受け取れます。注文前に私たちの紹介リンクを開き、特典の表示を確認してください。対象プランを契約し、2回の請求サイクルを完了するまで支払いを続けることが条件です。"
+          "日本で初めて[Starlink](/ja/coupons/starlink)を契約する方は、7,000円分の請求額クレジットを受け取れます。注文前に私たちの紹介リンクを開き、特典の表示を確認してください。対象プランを契約し、2回の請求サイクルを完了するまで支払いを続けることが条件で、クレジットは注文画面に表示された額の確認が前提です。"
         ],
         "links": [
           {
@@ -300761,12 +300759,12 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-ja-planos-toquio.webp",
           "alt": "東京の住所でのStarlink注文画面。ホームプランは月額JP¥3,550、機器代JP¥0、レンタル機器の返却に関する表示",
-          "caption": "東京：注文画面のホームプラン。2026年11月23日に確認。",
+          "caption": "以前のキャンペーン時の東京：注文画面のホームプラン。",
           "objectFit": "portrait",
           "aspectRatio": 0.694
         },
         "comparisonTable": {
-          "caption": "2026年11月23日にstarlink.comで読み取った価格。購入は完了していません。ホームプランの割引は11月30日までの注文が対象で、注文画面のFAQには、期限までに注文すれば割引後の月額が続くとありますが、将来の価格は変わることがあります。特典は支払い時の割引ではなく、請求サイクル2回分のあとに入ります。",
+          "caption": "starlink.comで読み取った、プロモーションなしの価格。購入は完了していません。将来の価格は変わることがあります。特典は支払い時の割引ではなく、請求サイクル2回分のあとに入ります。",
           "headers": [
             "starlink.comで確認したケース",
             "紹介リンクなし",
@@ -300775,16 +300773,16 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
-              "日本、ホーム（東京）割引中",
-              "月額3,550円（通常7,100円）、Miniレンタル0円、配送料3,000円",
+              "日本、ホーム（東京）",
+              "月額7,100円、Miniレンタル0円、配送料3,000円",
               "同じ注文＋7,000円のクレジット（請求サイクル2回完了後）",
-              "割引後の月額のほぼ2か月分、配送料の2倍以上"
+              "月額のほぼ1か月分、配送料の2倍以上"
             ],
             [
-              "日本、ホーム（東京）通常価格の目安",
-              "月額7,100円、Miniレンタル0円",
-              "同じ注文＋7,000円のクレジット",
-              "通常月額のほぼ1か月分"
+              "日本、ホーム（東京）、2回分の支払い後",
+              "配送料3,000円＋月額2回分（7,100円×2）で17,200円",
+              "同じ注文＋7,000円のクレジットで、実質10,200円",
+              "支払い総額の約4割"
             ]
           ]
         },
@@ -300792,35 +300790,14 @@ const reviewsChunk2: unknown[] = [
           "title": "ご自身のケースで試算",
           "scenarios": [
             {
-              "label": "ホーム割引中＋紹介リンク",
+              "label": "ホーム＋紹介リンク",
               "lines": [
                 {
                   "label": "Miniレンタル＋小型ルーター",
                   "value": "0円（解約時は返却）"
                 },
                 {
-                  "label": "月額（50%オフ）",
-                  "value": "3,550円/月"
-                },
-                {
-                  "label": "請求サイクル2回完了後の紹介クレジット",
-                  "value": "-7,000円（請求に反映）",
-                  "highlight": true
-                }
-              ],
-              "totalLabel": "月額に対するクレジット",
-              "totalValue": "ほぼ2か月分",
-              "note": "公式サイトと同じ価格で、30日間の返却期間もそのままです。"
-            },
-            {
-              "label": "通常価格の目安＋紹介リンク",
-              "lines": [
-                {
-                  "label": "Miniレンタル＋小型ルーター",
-                  "value": "0円（解約時は返却）"
-                },
-                {
-                  "label": "月額（通常価格）",
+                  "label": "月額",
                   "value": "7,100円/月"
                 },
                 {
@@ -300831,6 +300808,27 @@ const reviewsChunk2: unknown[] = [
               ],
               "totalLabel": "月額に対するクレジット",
               "totalValue": "ほぼ1か月分",
+              "note": "公式サイトと同じ価格で、30日間の返却期間もそのままです。"
+            },
+            {
+              "label": "2回支払い後の実質負担＋紹介リンク",
+              "lines": [
+                {
+                  "label": "Miniレンタル＋小型ルーター",
+                  "value": "0円（解約時は返却）"
+                },
+                {
+                  "label": "配送料3,000円＋月額2回分（7,100円×2）",
+                  "value": "17,200円"
+                },
+                {
+                  "label": "請求サイクル2回完了後の紹介クレジット",
+                  "value": "-7,000円（請求に反映）",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "クレジットが入ったあとの実質負担",
+              "totalValue": "10,200円",
               "note": "配送料3,000円は注文当日に支払い、クレジットはあとから入ります。"
             },
             {
@@ -300874,7 +300872,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-order-referral-applied-en.webp",
           "alt": "Starlink公式サイトの注文画面。Referral Code Appliedの表示があり、このコードで登録するとあなたと友達が各100ドルを現金またはサービスクレジットで受け取れると書かれている",
-          "caption": "紹介リンクが適用された公式サイトの注文画面（米国ネバダの例）。",
+          "caption": "以前のキャンペーン時の画面：紹介リンクが適用された公式サイトの注文画面（米国ネバダの例）。",
           "objectFit": "contain",
           "aspectRatio": 0.8747
         }
@@ -300955,15 +300953,15 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "ブラックフライデーのオファーとは？",
+        "heading": "住所ごとの条件と紹介クレジット",
         "paragraphs": [
-          "Starlinkはトップページで対象のプランとキットの50%オフを案内していました。東京駅の住所で確認したホームプランの初回支払いは[ブラックフライデーのガイド](/ja/reviews/starlink-black-friday-ja)にまとめています。割引と紹介特典の表示は、ご自身の住所で確認してください。",
-          "東京のご注文の概要では、JP¥7,100からJP¥3,550を引き、Mini・ルーターは0円、配送料は3,000円でした。契約が気になる方は、[Starlinkの契約と解約のガイド](/ja/reviews/starlink-cancel-ja)と[Starlinkは買う価値があるか](/ja/reviews/starlink-worth-it-ja)も読んでください。"
+          "新規のお客様向けのキャンペーンでは、住所によって最初の月額料金が割引されることがあります。[現在のオファーガイド](/ja/reviews/starlink-black-friday-ja)をご覧ください。紹介クレジットは請求サイクル2回分を支払い終えたあとに請求へ入ります。支払う前に、注文画面で表示額を確認してください。",
+          "東京のご注文の概要では、通常月額はJP¥7,100、Mini・ルーターは0円、配送料は3,000円でした。契約が気になる方は、[Starlinkの契約と解約のガイド](/ja/reviews/starlink-cancel-ja)と[Starlinkは買う価値があるか](/ja/reviews/starlink-worth-it-ja)も読んでください。"
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-ja-resumo-toquio.webp",
           "alt": "Starlinkのご注文の概要（東京）：JP¥7,100からJP¥3,550を割引、Miniとルーターは0円、配送料JP¥3,000、11月30日までの注文で割引後の月額が続くというFAQ",
-          "caption": "東京：ホームプランの注文の概要。2026年11月23日に確認。",
+          "caption": "以前のキャンペーン時の東京：ホームプランの注文の概要。",
           "objectFit": "portrait",
           "aspectRatio": 0.3442
         }
@@ -300978,7 +300976,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "よくある質問",
         "bullets": [
-          "Starlinkに割引クーポンはありますか？ いいえ。Starlinkにクーポンはありません。私たちの紹介リンクから契約すると、2か月の契約を続けたあとに、日本では7,000円が請求へのクレジットとして付与され、紹介した人にも同じ額が入ります。",
+          "Starlinkに割引クーポンはありますか？ いいえ。Starlinkにクーポンはありません。私たちの紹介リンクから契約すると、請求サイクル2回分を支払い終えたあとに、日本では7,000円が請求へのクレジットとして付与され、紹介した人にも同じ額が入ります。",
           "Starlinkの紹介はどう使いますか？ リンクからstarlink.comで注文し、紹介が適用された表示を確認します。キットを有効化し、毎月の請求サイクル2回分をきちんと支払って続けます。",
           "Starlinkの紹介特典はいくらですか？ 額は登録する国で決まります。注文画面とアカウントに表示された額を確認してください。",
           "Starlinkの紹介特典はいつ入りますか？ ヘルプセンターによると、紹介が条件を満たしていれば、有効化から60日後以降に付与が始まることがあります。",
@@ -301053,7 +301051,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink 2026年キャンペーンガイド：日本のホームプラン・ミニキットのレンタル条件と、新規紹介リンクによる請求クレジットの受け取り方を解説。",
     "publishedAt": "2026年11月20日",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -301065,8 +301063,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "クイックアンサー",
         "paragraphs": [
-          "11月28日時点の日本公式サイト（starlink.com/jp）では、欧米の「6か月間50%オフ（ブラックフライデー〜サイバーマンデー）」とは別枠の日本独自オファーとして、サービスプランとキット本体の50%オフが11月30日まで案内されています。11月23日に東京駅の住所で読んだ注文画面では、ホームプランが月3,550円（通常7,100円）、ミニキットレンタル0円（当日配送3,000円）でした。",
-          "さらに私たちの紹介リンクから開いた注文に特典表示が出ていることを確認して新規契約し、請求サイクル2回分を期日どおり支払うと、請求額へのクレジット（日本では7,000円が目安。支払い前にリンク経由の注文画面に表示される金額が条件で、当日配送料やキット初期費用は下がりません）を受け取れます。[Starlink](/ja/coupons/starlink)の紹介ルールとあわせ、実機の設置・速度を検証した[Starlink Mini Xと小型ルーターの自宅テスト](/ja/reviews/starlink-mini-x-home-test-ja)もご覧ください。"
+          "[Starlink](/ja/coupons/starlink)のブラックフライデーは12月1日に終わりました。日本では欧米の年末オファーとは別に、日本独自のオファーが12月31日まで続いており、東京駅の住所ではホームプランが月3,550円（通常7,100円）、ミニキットのレンタル0円、当日のお支払いは配送料3,000円でした。紹介リンクから注文すると、請求サイクル2回分を支払い終えたあとに7,000円の請求クレジットが入ります（金額は注文画面での確認が条件で、当日の配送料やキット初期費用は下がりません）。",
+          "ブラックフライデーのあと、Starlinkは米国、英国、ドイツ、フランスなど20か国の選ばれた地域で、別の年末オファーを12月26日まで開いています。日本はその対象に含まれず、日本のオファーは別の扱いです。実機の設置・速度を検証した[Starlink Mini Xと小型ルーターの自宅テスト](/ja/reviews/starlink-mini-x-home-test-ja)もご覧ください。"
         ],
         "links": [
           {
@@ -301079,8 +301077,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "東京の注文画面：割引価格と通常価格",
         "paragraphs": [
-          "11月23日に、東京駅の住所で注文画面を読みました。購入は完了していません。日本ではホームプランのみで、月額は通常7,100円のところ、50%オフで3,550円でした。ミニキットと小型ルーターのレンタルはどちらも0円、月額のキット料金も0円で、本日のお支払いは配送料の3,000円でした。",
-          "紹介リンクから開いた注文画面に日本の紹介特典（7,000円）が表示されている場合、請求サイクルを2回支払い終えたあとに請求へのクレジットとして付与されます。仮に割引後の月額3,550円が最初の2サイクルとも適用される条件なら、配送3,000円＋2か月分7,100円＝計10,100円の支払い後に7,000円分のクレジットが入る計算になり、通常月額7,100円で推移する場合でも約1か月分をまかなえます（キットや配送の初期費用は下がりません）。リンクを開いて住所を入力するだけなら請求もカード登録も発生せず、支払い前に紹介の適用表示と割引条件を確認できます。"
+          "東京駅の住所で注文画面を読みました。購入は完了していません。日本ではホームプランのみで、月額は通常7,100円のところ、日本独自のオファーで50%オフの3,550円でした。ミニキットと小型ルーターのレンタルはどちらも0円、月額のキット料金も0円で、本日のお支払いは配送料の3,000円でした。",
+          "紹介リンクから開いた注文画面に日本の紹介特典（7,000円）が表示されている場合、請求サイクルを2回支払い終えたあとに請求へのクレジットとして付与されます。仮に割引後の月額3,550円が最初の2サイクルとも適用される条件なら、配送3,000円＋月額3,550円×2か月＝計10,100円の支払い後に7,000円分のクレジットが入る計算になり、通常月額7,100円で推移する場合でも約1か月分をまかなえます（キットや配送の初期費用は下がりません）。リンクを開いて住所を入力するだけなら請求もカード登録も発生せず、支払い前に紹介の適用表示と割引条件を確認できます。"
         ],
         "comparisonTable": {
           "headers": [
@@ -301110,7 +301108,7 @@ const reviewsChunk2: unknown[] = [
               "7,000円"
             ]
           ],
-          "caption": "11月23日に読んだ注文画面の価格です。50%オフは11月30日までに注文した場合の案内です。"
+          "caption": "注文画面で読んだ価格です。50%オフは、日本独自のオファーの期限までに注文した場合の案内です。"
         },
         "simulator": {
           "title": "かんたんシミュレーター",
@@ -301181,9 +301179,9 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "注文画面の説明では、11月30日までに注文すれば割引後の月額料金が続くとされています。ただし将来の料金は変わることがあるので、長く使う予定なら通常価格の7,100円でも計算してください。なお、紹介リンクから画面を開いて住所を調べるだけでは料金は発生しないため、まずはご自身の住所で適用状況を見比べてから判断できます。"
+          "注文画面の説明では、期限までに注文すれば割引後の月額料金が続くとされています。ただし将来の料金は変わることがあるので、長く使う予定なら通常価格の7,100円でも計算してください。なお、紹介リンクから画面を開いて住所を調べるだけでは料金は発生しないため、まずはご自身の住所で適用状況を見比べてから判断できます。"
         ],
-        "emphasis": "11月23日に東京駅の住所で読んだ注文画面では本日の支払いが配送3,000円、ホームプランが月3,550円でした。紹介クレジット（日本は7,000円目安、リンク経由の注文画面での表示が条件）は2回の請求サイクル完了後に付与されるため、それまでの請求（割引月額が2サイクル続く条件なら配送込み計10,100円）は自己負担になります。",
+        "emphasis": "東京駅の住所で読んだ注文画面では本日の支払いが配送3,000円、ホームプランが月3,550円でした。紹介クレジット（日本は7,000円目安、リンク経由の注文画面での表示が条件）は2回の請求サイクル完了後に付与されるため、それまでの請求（割引月額が2サイクル続く条件なら配送込み計10,100円）は自己負担になります。",
         "links": [
           {
             "label": "紹介リンクで住所の支払額と特典を確認する",
@@ -301201,7 +301199,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-order-referral-applied-en.webp",
           "alt": "Starlink公式サイトの注文画面。Referral Code Appliedと表示され、このコードで登録するとあなたと友人がそれぞれ100ドルを現金またはサービスクレジットで受け取れると書かれている",
-          "caption": "紹介リンクが適用された公式サイトの注文画面（米国の例。日本の特典は7,000円）。",
+          "caption": "以前のキャンペーン時の画面：紹介リンクが適用された公式サイトの注文画面（米国の例。日本の特典は7,000円）。",
           "aspectRatio": 0.8747,
           "objectFit": "contain"
         }
@@ -301215,7 +301213,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-ja-planos-toquio.webp",
           "alt": "Starlinkの東京の注文画面。ホームプランの月額、ミニキットのレンタル0円、小型ルーター、レンタル機器の返却に関する注記",
-          "caption": "東京の注文画面、11月23日に読んだホームプラン：50%オフの月額とレンタル0円。",
+          "caption": "東京の注文画面のホームプラン：50%オフの月額とレンタル0円。",
           "aspectRatio": 0.694,
           "objectFit": "portrait"
         }
@@ -301229,7 +301227,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-ja-resumo-toquio.webp",
           "alt": "Starlinkの東京のご注文の概要。7,100円から3,550円を引いた月額、ミニキットと小型ルーターが0円、配送3,000円、割引の継続に関するよくある質問",
-          "caption": "東京のご注文の概要（11月23日）：7,100円−3,550円、レンタル0円、配送3,000円。",
+          "caption": "東京のご注文の概要：7,100円−3,550円、レンタル0円、配送3,000円。",
           "aspectRatio": 0.3442,
           "objectFit": "portrait"
         },
@@ -301244,7 +301242,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "割引のあと：価格を守るために",
         "paragraphs": [
-          "50%オフは、11月30日までに注文した場合の案内です。注文画面のよくある質問には、その日までに注文すれば割引後の月額料金が続くとありますが、将来の料金は変わることがあります。長く使うなら、通常価格の月7,100円で続けられるかも考えてください。",
+          "50%オフは、日本独自のオファーの期限までに注文した場合の案内です。注文画面のよくある質問には、期限までに注文すれば割引後の月額料金が続くとありますが、将来の料金は変わることがあります。長く使うなら、通常価格の月7,100円で続けられるかも考えてください。",
           "支払いの前に、価格、キットの行、紹介の適用表示が入った注文概要のスクリーンショットを保存し、最初の請求書と見比べます。請求が合わないときは、アカウントからサポートに連絡し、スクリーンショットを添付してください。"
         ]
       },
@@ -301288,13 +301286,13 @@ const reviewsChunk2: unknown[] = [
         "heading": "よくある質問",
         "bullets": [
           "Starlinkに割引コードはありますか？ ありません。Starlinkにクーポンはなく、Ceciliaの紹介リンクから注文を開いて支払い前に特典表示を確認した新規契約者が、2回の請求サイクル完了後に請求クレジット（日本では7,000円目安、注文画面に表示される金額が条件）を受け取れます。紹介した側にも同額が入ります。",
-          "Starlinkにブラックフライデーのセールはありますか？ はい。東京の注文画面では、ホームプランが50%オフの月3,550円で、ミニキットはレンタル0円でした。11月30日までに注文した場合の案内です。",
-          "紹介はオファーと併用できますか？ 注文画面では別の項目として扱われます。11月28日の公開調査では紹介リンクを開かずにキャンペーン条件を確認しているため、必ずご自身で紹介リンクから注文画面を開き、50%オフと紹介特典の両方が支払い前に表示されるか確認してください。",
+          "Starlinkにブラックフライデーのセールはありますか？ ブラックフライデーのオファーは終わりました。日本ではStarlinkが独自のオファーを続けていて、東京の注文画面ではホームプランが50%オフの月3,550円、ミニキットはレンタル0円でした。期限はこのガイドの冒頭に書いています。",
+          "紹介はオファーと併用できますか？ 注文画面では別の項目として扱われます。公開調査では紹介リンクを開かずにキャンペーン条件を確認しているため、必ずご自身で紹介リンクから注文画面を開き、50%オフと紹介特典の両方が支払い前に表示されるか確認してください。",
           "注文時にいくら請求されますか？ 東京駅の住所で読んだ画面では、本日のお支払いは配送料の3,000円でした。",
           "キットはレンタルですか？ はい。初期費用0円、月額0円のレンタルで、キャンセル時に返却する条件です。",
           "契約の前に試せますか？ はい。キャンセルしてキットを破損のない状態で30日以内に返却すると、キットと最初の月の料金が返金されます。",
           "支払いのあとで紹介を追加できますか？ できません。紹介リンクから開いた注文で、支払いの前に適用されたものだけが対象です。",
-          "申込期限はいつですか？ 2つの期限が分かれています。日本のホーム50%オフとレンタル0円の案内は11月30日までの注文が対象です。一方、紹介リンクによる請求クレジット（注文画面での表示と2回の請求サイクル完了が条件）はStarlink公式の紹介プログラムが続く限り利用できます。"
+          "申込期限はいつですか？ 2つの期限が分かれています。日本のホーム50%オフとレンタル0円の案内の期限は、このガイドの冒頭に書いたとおりです。一方、紹介リンクによる請求クレジット（注文画面での表示と2回の請求サイクル完了が条件）はStarlink公式の紹介プログラムが続く限り利用できます。"
         ]
       }
     ],
@@ -301305,7 +301303,7 @@ const reviewsChunk2: unknown[] = [
       "sponsored": true
     },
     "affiliate": "starlink",
-    "editorialNote": "東京の注文画面数値は2026年11月23日、11月30日までのキャンペーン案内は11月28日に紹介リンクを開かずに公式サイトで確認しました（購入は未完了）。紹介プログラムに参加しており、リンク経由で条件を満たすと報酬を受け取る場合があります。",
+    "editorialNote": "東京の注文画面の数値と日本独自オファーの期限は、2026年12月3日に紹介リンクを開かずに公式サイトで確認しました（購入は未完了）。紹介プログラムに参加しており、リンク経由で条件を満たすと報酬を受け取る場合があります。",
     "relatedArticles": [
       {
         "slug": "starlink-mini-x-home-test-ja"
@@ -301362,7 +301360,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlinkは買う価値がある？光回線が不安定な地域の代替・バックアップ用途、東京の月額料金とレンタル条件を整理。",
     "publishedAt": "2026年11月20日",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -301388,7 +301386,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "費用はいくらになるか",
         "paragraphs": [
-          "2026年11月23日に、東京駅の住所で公開の注文画面を読みました。ホームプランは通常月額7,100円のところ50%オフの3,550円と表示され、キットはMiniのレンタルと小型ルーターで、初期費用も月額も0円。本日のお支払いは配送料の3,000円でした。注文画面のFAQには、11月30日までに注文すれば割引後の月額が続くと書かれていますが、将来の料金は変わる可能性があるとも示されています。"
+          "東京駅の住所で公開の注文画面を読みました。ホームプランの月額は7,100円と表示され、キットはMiniのレンタルと小型ルーターで、初期費用も月額も0円。本日のお支払いは配送料の3,000円でした。将来の料金は変わる可能性があるとも示されています。新規のお客様向けのキャンペーンでは、住所によって最初の月額料金が割引されることがあります。[現在のオファーガイド](/ja/reviews/starlink-black-friday-ja)をご覧ください。"
         ],
         "comparisonTable": {
           "headers": [
@@ -301397,12 +301395,12 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
-              "ホームプランの月額（50%オフ）",
-              "3,550円"
+              "ホームプランの月額",
+              "7,100円"
             ],
             [
-              "ホームプランの通常の月額",
-              "7,100円"
+              "12か月の月額の合計",
+              "85,200円"
             ],
             [
               "キットの初期費用",
@@ -301417,13 +301415,13 @@ const reviewsChunk2: unknown[] = [
               "3,000円"
             ]
           ],
-          "caption": "公式の注文画面の表示。50%オフはキャンペーン中の表示で、割引後の月額がいつまで続くかは、あなたの注文画面で確認してください。特典、追加の設置費用、税金は含みません。"
+          "caption": "公式の注文画面の表示。月額はプロモーションなしの価格で、将来変わる可能性があります。特典、追加の設置費用、税金は含みません。"
         },
         "simulator": {
           "title": "シミュレーター：シナリオごとの費用",
           "scenarios": [
             {
-              "label": "割引が続く場合の12か月",
+              "label": "12か月使う場合",
               "lines": [
                 {
                   "label": "キット（Miniレンタルと小型ルーター）",
@@ -301431,29 +301429,8 @@ const reviewsChunk2: unknown[] = [
                   "highlight": true
                 },
                 {
-                  "label": "月額（50%オフ）",
-                  "value": "3,550円"
-                },
-                {
-                  "label": "配送",
-                  "value": "3,000円"
-                }
-              ],
-              "totalLabel": "12か月の概算（月額×12＋配送）",
-              "totalValue": "45,600円",
-              "note": "特典と税金は含みません。キャンセル時はレンタルを返却します。"
-            },
-            {
-              "label": "通常価格に戻った場合の12か月",
-              "lines": [
-                {
-                  "label": "キット（Miniレンタルと小型ルーター）",
-                  "value": "0円"
-                },
-                {
-                  "label": "通常の月額",
-                  "value": "7,100円",
-                  "highlight": true
+                  "label": "月額",
+                  "value": "7,100円"
                 },
                 {
                   "label": "配送",
@@ -301462,18 +301439,39 @@ const reviewsChunk2: unknown[] = [
               ],
               "totalLabel": "12か月の概算（月額×12＋配送）",
               "totalValue": "88,200円",
-              "note": "割引後の月額が続く保証はなく、将来の料金は変わる可能性があります。"
+              "note": "特典と税金は含みません。将来の料金は変わる可能性があります。キャンセル時はレンタルを返却します。"
             },
             {
-              "label": "6か月だけ使う場合（割引が続くと仮定）",
+              "label": "最初の2回の請求サイクルのあと（紹介特典あり）",
               "lines": [
                 {
-                  "label": "月額（50%オフ）",
-                  "value": "3,550円"
+                  "label": "配送",
+                  "value": "3,000円"
+                },
+                {
+                  "label": "月額2回分（7,100円×2）",
+                  "value": "14,200円"
+                },
+                {
+                  "label": "紹介特典（請求へのクレジット）",
+                  "value": "-7,000円",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "クレジットが入ったあとの実質負担",
+              "totalValue": "10,200円",
+              "note": "特典は2回分を支払い終えたあとに入ります。注文画面での表示額が条件です。"
+            },
+            {
+              "label": "6か月だけ使う場合",
+              "lines": [
+                {
+                  "label": "月額",
+                  "value": "7,100円"
                 },
                 {
                   "label": "6か月分の月額",
-                  "value": "21,300円",
+                  "value": "42,600円",
                   "highlight": true
                 },
                 {
@@ -301482,19 +301480,19 @@ const reviewsChunk2: unknown[] = [
                 }
               ],
               "totalLabel": "6か月の概算（月額×6＋配送）",
-              "totalValue": "24,300円",
+              "totalValue": "45,600円",
               "note": "30日以内にキャンセルして返却する条件は、注文画面で確認してください。"
             }
           ]
         },
         "postParagraphs": [
-          "東京の注文画面で選べたプランはホームだけでした。米国や欧州では100Mbps、200Mbps、Maxから選べますが、日本の住所ではこの1つです。50%オフが終わったあとの7,100円まで含めて、12か月の総額を考えてください。",
-          "費用を見積もるときは、まず特典を引かずに計算します。私たちのリンクから契約すると、日本では2か月の契約を続けたあとに7,000円が請求へのクレジットとして付与されます。[Starlinkの紹介ページ](/ja/coupons/starlink)を参照してください。"
+          "東京の注文画面で選べたプランはホームだけでした。米国や欧州では100Mbps、200Mbps、Maxから選べますが、日本の住所ではこの1つです。月額7,100円で、12か月の総額を考えてください。",
+          "費用を見積もるときは、まず特典を引かずに計算します。私たちのリンクから契約すると、日本では請求サイクル2回分を支払い終えたあとに7,000円が請求へのクレジットとして付与されます。[Starlinkの紹介ページ](/ja/coupons/starlink)を参照してください。"
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-ja-planos-toquio.webp",
           "alt": "Starlinkの公式注文画面。東京のホームプランが月額3,550円で、Miniレンタルが0円と表示されている",
-          "caption": "東京の注文画面（2026年11月23日確認）：ホームプランの月額3,550円と、返却が必要なレンタルキット。",
+          "caption": "以前のキャンペーン時の東京の注文画面：ホームプランと、返却が必要なレンタルキット。",
           "objectFit": "portrait",
           "aspectRatio": 0.694
         }
@@ -301569,7 +301567,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "契約と解約",
         "paragraphs": [
           "東京の注文画面では、キットは初期費用0円、月額0円のレンタルで、キャンセル時に返却する条件でした。30日以内にキャンセルして返却すると、キットと最初の月の料金が返金されます。詳しくは[契約とキャンセルのガイド](/ja/reviews/starlink-cancel-ja)を見てください。",
-          "注文画面を開くだけなら費用はかかりません。価格、割引、提供状況は、starlink.comで住所を入力して初めて表示されます。紹介は、紹介リンクから開いた注文で、支払いの前に、starlink.comで行った場合にだけ数えられ、マーケットプレイスでは対象外です。"
+          "注文画面を開くだけなら費用はかかりません。価格や提供状況は、starlink.comで住所を入力して初めて表示されます。紹介は、紹介リンクから開いた注文で、支払いの前に、starlink.comで行った場合にだけ数えられ、マーケットプレイスでは対象外です。"
         ],
         "links": [
           {
@@ -301582,19 +301580,19 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "契約・運用・サポート面での注意点",
         "paragraphs": [
-          "30日間のお試し期間を過ぎたあとに意識したいのは、レンタル機器の返却ルールと割引料金の変動リスクです。東京駅の注文画面では契約期間の定めはありませんでしたが、レンタルのMiniキットは解約時に損傷なく返却する必要があります。また、50%オフの月額3,550円が永久に固定される保証はなく、通常料金の7,100円に戻る可能性や将来の料金改定も示されているため、支払い前に注文画面のスクリーンショットを保存して請求書と照らし合わせるのが安全です。",
+          "30日間のお試し期間を過ぎたあとに意識したいのは、レンタル機器の返却ルールと月額料金の変動リスクです。東京駅の注文画面では契約期間の定めはありませんでしたが、レンタルのMiniキットは解約時に損傷なく返却する必要があります。また、月額7,100円が固定される保証はなく、将来の料金改定も示されているため、支払い前に注文画面のスクリーンショットを保存して請求書と照らし合わせるのが安全です。",
           "サポートや日々の運用にも実務上の制約があります。請求内容の確認、解約、キット返却の手続きはStarlinkの公式サイトまたはアプリ内のアカウント画面から行うため、問い合わせに備えて注文番号やケース番号を控えておくと安心です。設置面では上空に枝や屋根などの障害物があると通信が途切れやすく、非常に強い雨や嵐で一時的に性能が落ちるほか、停電時はUPSやポータブル電源がないとアンテナとルーターも停止します。サポートや請求に関する利用者の声は、[Trustpilotの読み方](/ja/reviews/starlink-trustpilot-ja)も参考にしてください。"
         ]
       },
       {
         "heading": "よくある質問",
         "bullets": [
-          "Starlinkに割引クーポンはありますか？ いいえ。Starlinkにクーポンはありません。私たちの紹介リンクから契約すると、2か月の契約を続けたあとに、日本では7,000円が請求へのクレジットとして付与され、紹介した人にも同じ額が入ります。",
+          "Starlinkに割引クーポンはありますか？ いいえ。Starlinkにクーポンはありません。私たちの紹介リンクから契約すると、請求サイクル2回分を支払い終えたあとに、日本では7,000円が請求へのクレジットとして付与され、紹介した人にも同じ額が入ります。",
           "都市部でもStarlinkは買う価値がありますか？ はい、今の光回線が頻繁に切れる、または契約速度より大幅に遅いなら、空が開けていることを条件に代替やバックアップとして価値があります（私たちが契約したのもその理由です）。安くて安定しているなら費用面では光回線が有利です。",
           "Starlinkは光回線より良いですか？ 最高速度と遅延では、健全な光回線が有利なことが多いです。地域の障害や道路の断線への強さでは、地域の事業者と独立した経路であるStarlinkが役に立ちます。",
           "Starlinkはゲームに向いていますか？ あなたの住所で応答時間と途切れを試してください。Starlinkが公表する一般的な範囲は、全体の目安です。",
           "Starlinkは無制限ですか？ Starlinkは住宅向けプランのデータを無制限と案内しています。注文画面で、表示されたプランの速度制限を確認してください。",
-          "Starlinkの月額はいくらですか？ 東京駅の住所で読んだ画面では、ホームプランが50%オフで月額3,550円、通常は7,100円でした。月額は住所で変わります。",
+          "Starlinkの月額はいくらですか？ 東京駅の住所で読んだ画面では、ホームプランの月額は7,100円でした。月額は住所で変わります。",
           "Starlinkを光回線のバックアップに使えますか？ はい。フェイルオーバー対応のDual-WANルーターがあれば、光回線が落ちたときにStarlinkに自動で切り替わります。なければ手動でネットワークを切り替えられます。バイパスモードに必要な機器は、Starlinkのサポートで確認してください。"
         ]
       }
@@ -301664,7 +301662,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink日本の注文画面：キットは0円のレンタルで縛りの表示はなく、解約時は返却が必要。30日以内の返金と解約の手順を確認できます。",
     "publishedAt": "2026年11月20日",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -301677,7 +301675,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "クイックアンサー",
         "paragraphs": [
           "東京駅の住所で読んだ注文画面では、日本のプランは「ホーム」の1つだけで、Miniと小型ルーターは初期費用0円、月額0円のレンタルでした。契約期間や解約の費用の表示はなく、サービスをキャンセルするときはレンタルのハードウェアを返却する条件です。キャンセルして機器を破損のない状態で30日以内に返却すると、キットと最初の月の料金が返金されます。",
-          "日本で初めて[Starlink](/ja/coupons/starlink)を契約する方は、7,000円分の請求額クレジットを受け取れます。注文前に私たちの紹介リンクを開き、特典の表示を確認してください。対象プランを契約し、2回の請求サイクルを完了するまで支払いを続けることが条件です。"
+          "日本で初めて[Starlink](/ja/coupons/starlink)を契約する方は、7,000円分の請求額クレジットを受け取れます。注文前に私たちの紹介リンクを開き、特典の表示を確認してください。対象プランを契約し、2回の請求サイクルを完了するまで支払いを続けることが条件で、クレジットは注文画面に表示された額の確認が前提です。"
         ],
         "links": [
           {
@@ -301690,22 +301688,22 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "東京で読んだ注文画面",
         "paragraphs": [
-          "2026年11月23日に東京駅の住所で読んだ注文画面では、日本の家庭向けプランは「ホーム」の1つだけで、最大300 Mbps以上と表示されていました。月額はJP¥3,550で、通常のJP¥7,100から50%のサービス割引が入った金額です。Miniレンタルと小型ルーターは、初期費用もキット月額もJP¥0でした。",
-          "注文の概要には、ホームJP¥7,100に対する50%サービス割引でJP¥3,550、Miniレンタル¥0、小型ルーター¥0、配送手数料JP¥3,000が並んでいました。画面のよくある質問には、11月30日までに注文すれば割引後の月額料金が続くとありますが、将来の価格は変わることがあります。",
+          "東京駅の住所で読んだ注文画面では、日本の家庭向けプランは「ホーム」の1つだけで、最大300 Mbps以上と表示されていました。月額はJP¥7,100です。Miniレンタルと小型ルーターは、初期費用もキット月額もJP¥0でした。新規のお客様向けのキャンペーンでは、住所によって最初の月額料金が割引されることがあります。[現在のオファーガイド](/ja/reviews/starlink-black-friday-ja)をご覧ください。",
+          "注文の概要には、ホームJP¥7,100、Miniレンタル¥0、小型ルーター¥0、配送手数料JP¥3,000が並んでいました。将来の価格は変わることがあるので、長く使う予定なら通常のJP¥7,100で計算してください。",
           "ハードウェアの欄には、サービスをキャンセルするとStarlinkのレンタル機器を返却する必要がある、と書かれています。12か月の縛りも、固定の違約金も、私たちが読んだ画面には出ていませんでした。"
         ],
         "images": [
           {
             "src": "/images/reviews/starlink/starlink-ja-planos-toquio.webp",
             "alt": "東京のStarlinkのプラン画面。ホームがJP¥3,550/月で、Miniレンタルが¥0、レンタル機器を返却する旨の表示",
-            "caption": "東京、2026年11月23日に確認：ホームJP¥3,550/月、Miniレンタル¥0。",
+            "caption": "以前のキャンペーン時の東京の画面：ホームJP¥3,550/月、Miniレンタル¥0。",
             "objectFit": "portrait",
             "aspectRatio": 0.694
           },
           {
             "src": "/images/reviews/starlink/starlink-ja-resumo-toquio.webp",
             "alt": "東京のStarlinkのご注文の概要。JP¥7,100から50%割引のJP¥3,550、Miniと小型ルーターは¥0、配送手数料JP¥3,000",
-            "caption": "東京のご注文の概要、2026年11月23日に確認：JP¥7,100から50%割引、配送手数料JP¥3,000。",
+            "caption": "以前のキャンペーン時の東京のご注文の概要：JP¥7,100から50%割引、配送手数料JP¥3,000。",
             "objectFit": "portrait",
             "aspectRatio": 0.3442
           }
@@ -301721,7 +301719,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "30日間の返却",
         "paragraphs": [
-          "注文画面には、30日以内の返却という期間が書かれています。オファーの条件で、キットと最初の月の料金の返金を受けるには、サービスをキャンセルし、機器を破損のない状態で、この期間内に返却します。",
+          "注文画面には、30日以内の返却という期間が書かれています。注文画面の条件で、キットと最初の月の料金の返金を受けるには、サービスをキャンセルし、機器を破損のない状態で、この期間内に返却します。",
           "サービスをキャンセルすると、以後の請求はサイクルに合わせて止まります。キットの返却の手続きはサポートで確認し、発送の控えを残してください。",
           "[Starlinkの紹介ページ](/ja/coupons/starlink)のリンクも、公式サイトの同じ注文画面を開きます。返却の条件は、支払いの前にその画面で確認してください。"
         ],
@@ -301761,15 +301759,15 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "割引価格とプランの変更",
+        "heading": "プランの変更と月額料金",
         "paragraphs": [
-          "私たちが読んだ画面の割引は、サービス料金の50%オフで、11月末までのものでした。画面の説明では、割引後の月額料金は、期限までに注文した人に適用されます。キャンセル、プランの変更、停止をしたときに割引価格がどうなるかは、注文画面の条件に書かれています。変更の前に確認してください。"
+          "キャンセル、プランの変更、停止をしたときの月額料金は、注文画面の条件に書かれています。変更の前に確認してください。通常の月額料金も、将来変わることがあります。"
         ]
       },
       {
         "heading": "支払いの前に注文を確認する",
         "paragraphs": [
-          "紹介が対象になるのは、紹介リンクから始めた注文だけです。リンクは支払いの前に、starlink.comで開く必要があります。支払い後や、マーケットプレイスでの購入では、あとから追加できません。リンクを開くだけでは何も約束したことにならず、あなたの住所に当てはまるモデルが分かります。30日間の返却がテストの保険になります。クレジットは2か月の利用後に請求へ付き、キットの価格は下がりません。"
+          "紹介が対象になるのは、紹介リンクから始めた注文だけです。リンクは支払いの前に、starlink.comで開く必要があります。支払い後や、マーケットプレイスでの購入では、あとから追加できません。リンクを開くだけでは何も約束したことにならず、あなたの住所に当てはまるモデルが分かります。30日間の返却がテストの保険になります。クレジットは請求サイクル2回分を支払い終えたあとに請求へ付き、注文画面での確認が必要です。キットの価格は下がりません。"
         ],
         "checklist": {
           "title": "支払いの前に",
@@ -301792,12 +301790,12 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "よくある質問",
         "bullets": [
-          "Starlinkに割引コードはありますか？ ありません。Starlinkにクーポンはありません。Ceciliaの紹介リンクから登録した人は、日本では2か月の利用後に7,000円が請求へのクレジットとして付与され、紹介した人も同じ額を受け取ります。",
+          "Starlinkに割引コードはありますか？ ありません。Starlinkにクーポンはありません。Ceciliaの紹介リンクから登録した人は、日本では請求サイクル2回分の支払い後に7,000円が請求へのクレジットとして付与され、紹介した人も同じ額を受け取ります。",
           "Starlinkに契約縛りはありますか？ 東京駅の住所で読んだ画面では、キットは月額0円のレンタルで、契約期間の表示は見つかりませんでした。キャンセル時にはレンタル機器の返却が必要です。ブラジルなど、補助つきのキットに12か月の契約が付く国もあります。",
           "Starlinkを解約するといくらかかりますか？ 日本の画面では、解約の費用の表示を確認できませんでした。キャンセルを確定する前に、あなたの注文の条件を確認してください。",
           "Starlinkはいつでも解約できますか？ アカウントから申請できます。請求日のUTC 0:00より前に済ませないと、変更は次の請求サイクルからになります。",
           "Starlink Miniは購入ですか、レンタルですか？ 日本の画面では、Miniと小型ルーターはレンタルで、初期費用も月額も0円でした。購入型の国もあるので、注文の概要で確認してください。",
-          "Starlinkは30日以内に返却できますか？ オファーには、サービスをキャンセルしてキットを破損のない状態で30日以内に返すと、キットと最初の月の料金が返金されると書かれています。"
+          "Starlinkは30日以内に返却できますか？ 注文画面には、サービスをキャンセルしてキットを破損のない状態で30日以内に返すと、キットと最初の月の料金が返金されると書かれています。"
         ]
       }
     ],
@@ -302066,7 +302064,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "StarlinkのTrustpilotスコアは1.6、レビュー879件（未登録ページ）。最近の星1つと星5つのレビューの内容をまとめました。",
     "publishedAt": "2026年11月20日",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -302078,7 +302076,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "クイックアンサー",
         "paragraphs": [
-          "starlink.comのTrustpilotページ「[Starlink](/ja/coupons/starlink) Development」は、レビュー879件でTrustScoreが5点満点の1.6、そのうち71%が星1つです。このページは企業が登録していません。有料プランはなく、レビュー依頼も送らず、過去 12 か月（Trustpilot の企業アクティビティページの対象期間）の否定的なレビュー464件のどれにも返信していません。レビューは多くの国の利用者によるものです。",
+          "starlink.comのTrustpilotページ「[Starlink](/ja/coupons/starlink) Development」は、レビュー879件でTrustScoreが5点満点の1.6、そのうち71%が星1つです。このページは企業が登録していません。有料プランはなく、レビュー依頼も送らず、過去12か月（Trustpilotの企業アクティビティページの対象期間）の否定的なレビュー464件のどれにも返信していません。レビューは多くの国の利用者によるものです。",
           "日本で初めてStarlinkを契約する方は、7,000円分の請求額クレジットを受け取れます。注文前に私たちの紹介リンクを開き、特典の表示を確認してください。対象プランを契約し、2回の請求サイクルを完了するまで支払いを続けることが条件です。"
         ],
         "links": [
@@ -302141,7 +302139,7 @@ const reviewsChunk2: unknown[] = [
               "0%（464件中ゼロ）"
             ]
           ],
-          "caption": "Trustpilot、starlink.comのページ、2026年11月23日に確認。"
+          "caption": "Trustpilot、starlink.comのページで確認。"
         },
         "metrics": {
           "items": [
@@ -302228,7 +302226,7 @@ const reviewsChunk2: unknown[] = [
           {
             "src": "/images/reviews/starlink/starlink-ja-planos-toquio.webp",
             "alt": "東京向けのStarlinkプラン画面。ホームが月額JP¥3,550、レンタルキットはJP¥0",
-            "caption": "東京、ホームプラン：月額、JP¥0のレンタルキット、レンタル品の返却の注意書き。保存しておきたい画面の例。2026年11月23日に確認。",
+            "caption": "以前のキャンペーン時の東京、ホームプランの画面：月額、JP¥0のレンタルキット、レンタル品の返却の注意書き。保存しておきたい画面の例。",
             "objectFit": "portrait",
             "aspectRatio": 0.694
           },
@@ -302266,8 +302264,8 @@ const reviewsChunk2: unknown[] = [
         "heading": "契約の前に",
         "paragraphs": [
           "契約の前に、サイトと規約を確認してください。公式サイトと名前を似せたページの見分け方は[Starlinkは信頼できる？](/ja/reviews/starlink-trust-ja)にあります。",
-          "注文画面を開くだけでは何も確定しません。プラン、料金、提供状況、契約条件は、住所を入力してはじめて表示されます。Starlinkの30日ポリシーでは、その期間内に解約してキットを傷つけずに返却すれば返金される旨が、注文画面に示されています。契約付きの割引キットは、30日を過ぎたあとに費用がかかるか確認してください。",
-          "[Starlinkの紹介](/ja/coupons/starlink)のページに、リンクとプログラムの規則があります。紹介はクーポンではありません。特典は2か月の利用後に請求書のクレジットとして届き、プライオリティ、エンタープライズ、コマーシャルのプランは対象外です。"
+          "注文画面を開くだけでは何も確定しません。プラン、料金、提供状況、契約条件は、住所を入力してはじめて表示されます。Starlinkの30日ポリシーでは、その期間内に解約してキットを傷つけずに返却すれば返金される旨が、注文画面に示されています。契約付きのキットは、30日を過ぎたあとに費用がかかるか確認してください。",
+          "[Starlinkの紹介](/ja/coupons/starlink)のページに、リンクとプログラムの規則があります。紹介はクーポンではありません。特典は請求サイクル2回分を支払い終えたあとに請求書のクレジットとして届き（注文画面での確認が必要です）、プライオリティ、エンタープライズ、ビジネスのプランは対象外です。"
         ],
         "emphasis": "表の数字から見ると、住所に頼れる別のインターネットがない人にとっては、starlink.comでその住所のプラン、キット、税、契約を確認したうえで契約するのは妥当です。1.6というスコアには、電波の品質よりサポート、請求、料金への不満が多く反映されているからです。",
         "links": [
@@ -302281,7 +302279,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "よくある質問",
         "bullets": [
-          "Starlinkに割引コードはありますか？ ありません。Starlinkにクーポンはなく、Cecíliaの紹介リンクから契約すると、2か月の利用後に請求書のクレジットとして日本では¥7,000が届き、紹介した人にも同額が届きます。",
+          "Starlinkに割引コードはありますか？ ありません。Starlinkにクーポンはなく、Cecíliaの紹介リンクから契約すると、請求サイクル2回分の支払い後に請求書のクレジットとして日本では7,000円が届き、紹介した人にも同額が届きます。",
           "StarlinkのTrustpilotスコアはいくつですか？ starlink.comのページはレビュー879件でTrustScoreが1.6、そのうち71%が星1つです。",
           "なぜスコアがこんなに低いのですか？ ページが未登録で、有料プラン、レビュー依頼、企業の返信がいずれもないため、問題があった人が中心に集まります。私たちが読んだ最新の星1つのレビュー40件では、サポート、接続の切断、値上げ、請求が不満の中心でした。",
           "どのStarlinkのページを見ればよいですか？ ドメインがstarlink.comのページを探してください。他のページは名前が似ていてもドメインが違います。",
@@ -302353,7 +302351,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "한국 신규 고객의 추천 보상은 65,000원입니다. 저희 링크로 주문을 열고 결제 전에 주문 화면에서 청구서 크레딧을 확인하세요.",
     "publishedAt": "2026년 11월 20일",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -302385,12 +302383,12 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-ko-planos-seul.webp",
           "alt": "서울 주소로 본 스타링크 주문 화면. 100Mbps 요금제 월 34,000원과 Mini 키트 160,000원이 표시됨",
-          "caption": "서울: 주문 화면의 요금제와 Mini 키트, 2026년 11월 23일 확인.",
+          "caption": "이전 프로모션 때 캡처한 서울 주문 화면의 요금제와 Mini 키트.",
           "objectFit": "portrait",
           "aspectRatio": 0.8041
         },
         "comparisonTable": {
-          "caption": "2026년 11월 23일 starlink.com에서 읽은 가격으로, 구매는 완료하지 않았습니다. 서울의 50% 프로모션은 11월 30일까지의 주문이 대상입니다. 추천 보상은 결제 시 할인이 아니라 월 결제 주기 두 번 뒤에 들어옵니다.",
+          "caption": "starlink.com에서 읽은 가격으로, 구매는 완료하지 않았습니다. 추천 보상은 결제 시 할인이 아니라 월 결제 주기 두 번 뒤에 들어옵니다.",
           "headers": [
             "starlink.com에서 확인한 사례",
             "추천 링크 없이 주문",
@@ -302400,21 +302398,21 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "한국, 가정용 100Mbps (서울)",
-              "월 34,000원(정상가 68,000원) + Mini 키트 구매, 오늘 결제 192,000원(배송·세금 포함)",
+              "월 68,000원 + Mini 키트 구매, 오늘 결제 192,000원(배송·세금 포함)",
               "같은 주문 + 65,000원 추천 보상 크레딧",
               "한국 보상 금액은 65,000원(주문 화면에서 확인)"
             ],
             [
               "한국, 가정용 맥스 (서울)",
-              "월 46,500원(정상가 93,000원) + Standard 4 X 키트 구매, 오늘 결제 307,000원",
+              "월 93,000원 + Standard 4 X 키트 구매, 오늘 결제 307,000원",
               "같은 주문 + 65,000원 추천 보상 크레딧",
               "한국 보상 금액은 65,000원(주문 화면에서 확인)"
             ],
             [
               "미국 예시, 가정용 100Mbps (네바다)",
-              "월 US$ 38.50 + 임대 키트 US$ 0, 오늘 US$ 20 + 세금",
+              "월 US$ 55 + 임대 키트 US$ 0, 오늘 US$ 21.52",
               "같은 주문 + US$ 100 크레딧",
-              "100Mbps 월 요금의 약 2.6개월분"
+              "100Mbps 월 요금의 약 1.8개월분"
             ]
           ]
         },
@@ -302429,8 +302427,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "오늘 192,000원"
                 },
                 {
-                  "label": "월 요금(50% 할인)",
-                  "value": "34,000원/월"
+                  "label": "월 요금",
+                  "value": "68,000원/월"
                 },
                 {
                   "label": "결제 주기 2회 뒤 추천 크레딧",
@@ -302450,8 +302448,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "오늘 307,000원"
                 },
                 {
-                  "label": "월 요금(50% 할인)",
-                  "value": "46,500원/월"
+                  "label": "월 요금",
+                  "value": "93,000원/월"
                 },
                 {
                   "label": "결제 주기 2회 뒤 추천 크레딧",
@@ -302585,15 +302583,15 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "블랙프라이데이 할인과 함께 쓸 수 있나요?",
+        "heading": "할인 오퍼와 함께 쓸 수 있나요?",
         "paragraphs": [
-          "스타링크는 대상 하드웨어와 서비스의 50% 할인을 안내했습니다. 서울의 주문 화면은 [블랙프라이데이 스타링크 가이드](/ko/reviews/starlink-black-friday-ko)에서 확인할 수 있습니다. 신청 기한과 추천 보상은 본인 주소의 주문에서 확인하세요.",
-          "서울 주문의 주문 요약에서 100Mbps는 68,000원에서 34,000원을 뺐고, Mini 키트는 290,909원에서 145,455원을 뺀 값에 배송 29,091원과 세금 17,455원이 더해져 192,000원이었습니다. 약정이 걱정된다면 [스타링크 약정·해지 가이드](/ko/reviews/starlink-cancel-ko)와 [스타링크는 살 만한가](/ko/reviews/starlink-worth-it-ko)도 읽어 보세요."
+          "신규 고객 대상 캠페인에서는 일부 주소가 첫 몇 달 요금 할인을 받기도 하며, 진행 중인 내용은 [현재 오퍼 가이드](/ko/reviews/starlink-black-friday-ko)에서 볼 수 있습니다. 할인과 추천 보상은 따로 표시되니, 신청 기한과 보상은 본인 주소의 주문에서 확인하세요.",
+          "서울 주문의 주문 요약에서 Mini 키트에 배송 29,091원과 세금이 더해져 오늘 결제 금액은 192,000원이었습니다. 약정이 걱정된다면 [스타링크 약정·해지 가이드](/ko/reviews/starlink-cancel-ko)와 [스타링크는 살 만한가](/ko/reviews/starlink-worth-it-ko)도 읽어 보세요."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-ko-resumo-seul.webp",
           "alt": "스타링크 서울 주문 요약: 68,000원에서 34,000원 할인, Mini 290,909원에서 145,455원 할인, 배송 29,091원, 세금 17,455원, 합계 192,000원",
-          "caption": "서울: 100Mbps와 Mini 키트의 주문 요약, 2026년 11월 23일 확인.",
+          "caption": "이전 프로모션 때 캡처한 서울 주문 요약: 100Mbps와 Mini 키트.",
           "objectFit": "portrait",
           "aspectRatio": 0.7571
         }
@@ -302608,7 +302606,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "자주 묻는 질문",
         "bullets": [
-          "스타링크에 할인 쿠폰이 있나요? 아니요. 스타링크에는 쿠폰이 없습니다. 저희 추천 링크로 가입하면 두 달 동안 구독을 유지한 뒤 보상을 받고, 금액은 국가에 따라 다릅니다(예: 한국 65,000원). 기본은 청구서 크레딧이며, 추천한 사람도 같은 금액을 받습니다.",
+          "스타링크에 할인 쿠폰이 있나요? 아니요. 스타링크에는 쿠폰이 없습니다. 저희 추천 링크로 가입하면 두 번의 월 결제 주기를 완납한 뒤 보상을 받고, 금액은 국가에 따라 다릅니다(예: 한국 65,000원). 기본은 청구서 크레딧이며, 추천한 사람도 같은 금액을 받습니다.",
           "스타링크 추천은 어떻게 작동하나요? 링크를 통해 starlink.com에서 주문하세요. 추천 적용을 확인하고, 키트를 활성화한 뒤, 월 결제 주기 두 번 동안 서비스를 정상 유지하면 됩니다.",
           "스타링크 추천 보상은 얼마인가요? 국가에 따라 다르고 주문 화면에 표시됩니다. 한국에서는 65,000원이며, 현금 또는 서비스 크레딧으로 받고 추천한 사람도 같은 금액을 받습니다.",
           "보상은 언제 들어오나요? 고객센터에 따르면 활성화 후 60일부터 지급이 시작될 수 있으며, 추천이 프로그램 조건을 충족해야 합니다.",
@@ -302683,7 +302681,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "스타링크 2026 프로모션 가이드: 한국 주거용 요금제와 미니·스탠다드 키트 구매 조건, 신규 추천 링크 크레딧 확인 방법을 안내합니다.",
     "publishedAt": "2026년 11월 20일",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -302695,7 +302693,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "빠른 답변",
         "paragraphs": [
-          "11월 28일 기준 한국 공식 사이트(starlink.com/kr)는 북미·유럽의 6개월 주거용 프로모션과 별도로, 한국 자체 오퍼로서 서비스 요금제와 하드웨어 모두 50% 할인을 11월 30일까지 안내하고 있습니다(11월 23일 서울시청 주소 조회 기준 100Mbps 월 ₩34,000·정가 ₩68,000, 미니 키트 구매 ₩160,000, 배송·세금 포함 첫날 결제액 ₩192,000).",
+          "블랙프라이데이는 12월 1일에 끝났고, 한국에서는 스타링크가 12월 31일까지 이어지는 자체 오퍼를 따로 운영하고 있습니다. 서비스 요금과 하드웨어가 모두 50% 할인되며, 서울시청 주소에서 100Mbps는 월 ₩34,000(할인 전 ₩68,000), 미니 키트는 ₩160,000, 배송·세금 포함 첫날 결제액은 ₩192,000이었습니다. 다른 나라 일부 지역에서 열린 연말 오퍼(첫 6개월 월 요금 50%)는 한국이 대상에 들어 있지 않습니다.",
           "여기에 저희 추천 링크로 주문을 열어 결제 전 혜택 표시를 확인하고 두 번의 전체 청구 주기를 정상 납부하면 청구서 크레딧(한국 65,000원 기준, 추천 링크로 연 주문 화면에 표시되는 금액에 따르며 초기 키트·배송 결제액은 깎이지 않음)을 추가로 받습니다. [스타링크 추천 안내](/ko/coupons/starlink)와 함께 실제 속도·메시 연결을 검증한 [Starlink Mini X 및 미니 라우터 자택 테스트](/ko/reviews/starlink-mini-x-home-test-ko)도 참고하세요."
         ],
         "links": [
@@ -302709,8 +302707,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "서울 주문 화면: 할인가와 정가",
         "paragraphs": [
-          "11월 23일에 서울시청 주소로 주문 화면을 읽었습니다. 결제는 완료하지 않았습니다. 주거용 100Mbps는 정가 월 ₩68,000이 50% 할인된 ₩34,000이었고, 맥스는 정가 ₩93,000이 ₩46,500이었습니다. 한국에서는 키트를 임대하지 않고 구매합니다. 미니 키트는 ₩160,000(정가 약 ₩290,909에서 50% 할인, 세금 별도), 스탠다드 4 X는 ₩275,000이었습니다.",
-          "11월 23일 조회 기준 미니 키트와 100Mbps를 고르면 첫날 결제액은 배송비 ₩29,091과 세금 ₩17,455를 포함해 ₩192,000이었고, 맥스와 스탠다드 4 X는 ₩307,000이었습니다. 추천 크레딧은 국가마다 다르며 한국 기준 금액은 65,000원입니다(반드시 추천 링크로 연 본인 주문 화면에서 결제 전 표시 금액을 확인해야 합니다). 만약 100Mbps의 50% 할인가(월 ₩34,000)가 첫 두 청구 주기 모두에 그대로 적용되는 조건이라면, 첫날 결제액과 두 달치 요금을 정상 납부한 뒤 들어오는 65,000원 크레딧은 할인 월 요금 거의 2개월분에 해당합니다(키트 구매가는 낮추지 않음)."
+          "서울시청 주소로 주문 화면을 읽었습니다. 결제는 완료하지 않았습니다. 주거용 100Mbps는 정가 월 ₩68,000이 50% 할인된 ₩34,000이었고, 맥스는 정가 ₩93,000이 ₩46,500이었습니다. 한국에서는 키트를 임대하지 않고 구매합니다. 미니 키트는 ₩160,000(50% 할인가, 세금 포함), 스탠다드 4 X는 ₩275,000이었습니다.",
+          "미니 키트와 100Mbps를 고르면 첫날 결제액은 배송비 ₩29,091과 세금 ₩17,455를 포함해 ₩192,000이었고, 맥스와 스탠다드 4 X는 ₩307,000이었습니다. 추천 크레딧은 국가마다 다르며 한국 기준 금액은 65,000원입니다(반드시 추천 링크로 연 본인 주문 화면에서 결제 전 표시 금액을 확인해야 합니다). 만약 100Mbps의 50% 할인가(월 ₩34,000)가 첫 두 청구 주기 모두에 그대로 적용되는 조건이라면, 첫날 결제액과 두 달치 요금을 정상 납부한 뒤 들어오는 65,000원 크레딧은 할인 월 요금 거의 2개월분에 해당합니다(키트 구매가는 낮추지 않음)."
         ],
         "comparisonTable": {
           "headers": [
@@ -302745,7 +302743,7 @@ const reviewsChunk2: unknown[] = [
               "-"
             ]
           ],
-          "caption": "2026년 11월 23일 읽은 값입니다. 50% 할인은 하드웨어와 서비스에 11월 30일까지 적용되는 안내이며, 오늘 결제액에는 배송비와 세금이 들어 있습니다."
+          "caption": "주문 화면에서 읽은 값입니다. 50% 할인은 한국 자체 오퍼가 하드웨어와 서비스에 적용되는 값이며, 오늘 결제액에는 배송비와 세금이 들어 있습니다."
         },
         "simulator": {
           "title": "간단 시뮬레이터",
@@ -302850,7 +302848,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-ko-planos-seul.webp",
           "alt": "스타링크 서울 주문 화면. 100Mbps 요금제의 월 요금, 미니 키트 구매 가격, 한국에서 발행한 카드만 사용할 수 있다는 공지",
-          "caption": "서울 주문 화면, 2026년 11월 23일 읽은 값: 100Mbps 월 34,000원과 미니 키트 160,000원.",
+          "caption": "이전 프로모션 기간에 캡처한 서울 주문 화면: 100Mbps 월 34,000원과 미니 키트 160,000원.",
           "aspectRatio": 0.8041,
           "objectFit": "portrait"
         }
@@ -302864,7 +302862,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-ko-resumo-seul.webp",
           "alt": "스타링크 서울 주문 요약. 월 요금 68,000원에서 34,000원 할인, 미니 키트 290,909원에서 145,455원 할인, 배송비 29,091원, 세금 17,455원, 합계 192,000원",
-          "caption": "서울 주문 요약 (2026년 11월 23일): 68,000원−34,000원, 미니 키트 290,909원−145,455원, 합계 192,000원.",
+          "caption": "이전 프로모션 기간에 캡처한 서울 주문 요약: 68,000원−34,000원, 미니 키트 290,909원−145,455원, 합계 192,000원.",
           "aspectRatio": 0.7571,
           "objectFit": "portrait"
         },
@@ -302879,7 +302877,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "할인이 끝난 뒤: 가격을 지키는 방법",
         "paragraphs": [
-          "50% 할인은 11월 30일까지의 안내입니다. 할인이 끝난 뒤의 월 요금은 정가 ₩68,000과 ₩93,000이고, 오래 쓸 계획이라면 이 가격으로도 계산해 보세요. 요금제 변경, 취소, 일시 중지 때 프로모션 가격이 유지되는지는 본인 주문의 약관에서 확인하세요.",
+          "한국 자체 오퍼의 50% 할인은 12월 31일까지의 안내입니다. 할인이 끝난 뒤의 월 요금은 정가 ₩68,000과 ₩93,000이고, 오래 쓸 계획이라면 이 가격으로도 계산해 보세요. 요금제 변경, 취소, 일시 중지 때 프로모션 가격이 유지되는지는 본인 주문의 약관에서 확인하세요.",
           "결제 전에 가격, 키트 줄, 추천 적용 안내가 나온 주문 요약을 스크린샷으로 저장하고 첫 청구서와 비교하세요. 청구가 맞지 않으면 계정에서 지원 요청을 열고 스크린샷을 첨부하세요."
         ]
       },
@@ -302923,13 +302921,13 @@ const reviewsChunk2: unknown[] = [
         "heading": "자주 묻는 질문",
         "bullets": [
           "스타링크에 할인 코드가 있나요? 없습니다. 쿠폰 코드 대신 추천 링크로 작동하며, 세실리아의 추천 링크로 주문을 열어 결제 전 적용 안내를 확인한 신규 고객은 두 청구 주기 완납 후 청구서 크레딧(한국 65,000원 기준, 주문 화면 표시 금액에 따름)을 받고 추천인도 같은 금액을 받습니다.",
-          "스타링크 블랙프라이데이 할인이 있나요? 네. 한국 주문 화면에서 주거용 100Mbps는 50% 할인된 월 34,000원이었고, 하드웨어에도 50% 할인이 적용되었습니다. 신청 기한은 본인 주소와 요금제를 선택한 뒤 확인하세요.",
-          "추천 보상은 할인과 함께 쓸 수 있나요? 주문 화면에서 별도 항목으로 처리됩니다. 11월 28일 공개 점검에서는 추천 링크를 열지 않고 프로모션 문구만 확인했으므로, 반드시 추천 링크로 본인 주소의 주문 화면을 열어 50% 할인과 추천 크레딧 안내가 함께 표시되는지 결제 전에 확인하세요.",
+          "스타링크 블랙프라이데이 할인이 아직 있나요? 아니요. 블랙프라이데이는 끝났습니다. 다만 한국에는 연말까지 이어지는 스타링크 자체 오퍼가 있어, 서울 주문 화면에서 주거용 100Mbps는 50% 할인된 월 34,000원이고 하드웨어에도 50% 할인이 적용됩니다. 신청 기한은 본인 주소와 요금제를 선택한 뒤 확인하세요.",
+          "추천 보상은 할인과 함께 쓸 수 있나요? 주문 화면에서 별도 항목으로 처리됩니다. 공개 화면에서는 추천 링크를 열지 않고 프로모션 문구만 확인했으므로, 반드시 추천 링크로 본인 주소의 주문 화면을 열어 50% 할인과 추천 크레딧 안내가 함께 표시되는지 결제 전에 확인하세요.",
           "주문할 때 얼마를 내나요? 서울시청 주소로 미니 키트와 100Mbps를 고른 주문의 결제 금액은 ₩192,000이었습니다.",
           "키트는 임대인가요, 구매인가요? 한국 주문 화면에서는 키트를 구매하는 방식이었고, 옵션은 미니와 스탠다드였습니다. 한국에서 발행한 카드로만 결제할 수 있습니다.",
           "결정 전에 써 볼 수 있나요? 네. 서비스를 취소하고 키트를 손상 없이 결제일로부터 30일 안에 반납하면 키트와 첫 달 요금이 환불됩니다.",
           "결제한 뒤에 추천을 추가할 수 있나요? 없습니다. 결제 전에 추천 링크로 연 주문에만 적용됩니다.",
-          "오퍼는 언제까지인가요? 두 가지 기한이 다릅니다. 요금제·하드웨어 50% 블랙프라이데이 할인은 11월 30일까지의 주문 안내이며, 추천 링크 크레딧 혜택은 스타링크 공식 추천 프로그램이 존재하는 동안 계속 유효합니다(결제 전 링크 적용 및 2회 청구 주기 납부 완료 조건). 본인 주소와 요금제를 선택해 주문 화면에서 최종 조건을 확인하세요."
+          "오퍼는 언제까지인가요? 두 가지 기한이 다릅니다. 요금제·하드웨어 50% 한국 자체 오퍼는 이 가이드 첫 부분에 적은 기한까지의 주문 안내이며, 추천 링크 크레딧 혜택은 스타링크 공식 추천 프로그램이 존재하는 동안 계속 유효합니다(결제 전 링크 적용 및 2회 청구 주기 납부 완료 조건). 본인 주소와 요금제를 선택해 주문 화면에서 최종 조건을 확인하세요."
         ]
       }
     ],
@@ -302940,7 +302938,7 @@ const reviewsChunk2: unknown[] = [
       "sponsored": true
     },
     "affiliate": "starlink",
-    "editorialNote": "서울 주문 화면 수치는 2026년 11월 23일에, 11월 30일까지의 한국 프로모션 안내는 11월 28일에 추천 링크를 열지 않은 공개 화면에서 확인했습니다(결제 미완료). 저희 링크로 가입해 조건을 충족하면 추천 보상을 받을 수 있습니다.",
+    "editorialNote": "서울 주문 화면 수치와 12월 31일까지의 한국 오퍼 안내는 2026년 12월 3일에 추천 링크를 열지 않은 공개 화면에서 확인했습니다(결제 미완료). 스탠다드 4 X 가격은 11월에 읽은 값입니다. 저희 링크로 가입해 조건을 충족하면 추천 보상을 받을 수 있습니다.",
     "relatedArticles": [
       {
         "slug": "starlink-mini-x-home-test-ko"
@@ -302997,7 +302995,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "스타링크 가입할 만한가요? 서울 요금·키트 가격뿐 아니라 불안정한 광랜의 대안·백업 회선 활용까지 정리했습니다.",
     "publishedAt": "2026년 11월 20일",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -303023,7 +303021,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "12개월 비용",
         "paragraphs": [
-          "2026년 11월 23일에 서울시청 주소로 공개 주문 화면을 읽었습니다. 서비스 요금과 키트 모두 50% 할인이 11월 30일까지 표시되었고, 한국에서는 키트를 임대하지 않고 구매합니다. 결제에는 한국에서 발급한 카드가 필요하다고 안내합니다. 이 글의 값은 그 주소에서 나온 것이며, 다른 주소는 다를 수 있습니다."
+          "서울시청 주소로 공개 주문 화면을 읽었습니다. 한국에서는 키트를 임대하지 않고 구매합니다. 결제에는 한국에서 발급한 카드가 필요하다고 안내합니다. 이 글의 값은 그 주소에서 나온 것이며, 다른 주소는 다를 수 있습니다. 신규 고객 대상 캠페인에서는 일부 주소가 첫 몇 달 요금 할인을 받기도 하며, 진행 중인 내용은 [현재 오퍼 가이드](/ko/reviews/starlink-black-friday-ko)에서 볼 수 있습니다."
         ],
         "comparisonTable": {
           "headers": [
@@ -303032,20 +303030,20 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
-              "주거용 100Mbps 월 요금 (50% 할인)",
-              "₩34,000 (정상 ₩68,000)"
+              "주거용 100Mbps 월 요금",
+              "₩68,000"
             ],
             [
-              "주거용 맥스 월 요금 (50% 할인)",
-              "₩46,500 (정상 ₩93,000)"
+              "주거용 맥스 월 요금",
+              "₩93,000"
             ],
             [
-              "미니 키트 (50% 할인)",
-              "₩160,000, 세금 별도"
+              "미니 키트 (주문 화면 표시 가격)",
+              "₩160,000, 세금 포함"
             ],
             [
-              "스탠다드 4 X 키트 (50% 할인)",
-              "₩275,000, 세금 별도"
+              "스탠다드 4 X 키트 (주문 화면 표시 가격)",
+              "₩275,000, 세금 포함"
             ],
             [
               "100Mbps + 미니, 오늘 결제",
@@ -303056,7 +303054,7 @@ const reviewsChunk2: unknown[] = [
               "₩307,000"
             ]
           ],
-          "caption": "주문 화면에 표시된 값입니다. 오늘 결제 금액은 키트, 배송, 세금을 합친 값이고, 할인이 끝난 뒤 요금은 정상 요금을 기준으로 계산하세요. 추천 보상은 포함하지 않았습니다."
+          "caption": "주문 화면에 표시된 값입니다. 오늘 결제 금액은 키트, 배송, 세금을 합친 값입니다. 추천 보상은 포함하지 않았습니다."
         },
         "simulator": {
           "title": "시뮬레이터: 시나리오별 비용",
@@ -303065,75 +303063,75 @@ const reviewsChunk2: unknown[] = [
               "label": "100Mbps + 미니 키트",
               "lines": [
                 {
-                  "label": "미니 키트 (50% 할인)",
+                  "label": "미니 키트 (주문 화면 표시 가격)",
                   "value": "₩160,000",
                   "highlight": true
                 },
                 {
-                  "label": "월 요금 (50% 할인)",
-                  "value": "₩34,000"
+                  "label": "월 요금",
+                  "value": "₩68,000"
                 },
                 {
-                  "label": "정상 월 요금",
-                  "value": "₩68,000"
+                  "label": "12개월 월 요금 합계",
+                  "value": "₩816,000"
                 }
               ],
-              "totalLabel": "오늘 결제 (배송·세금 포함)",
-              "totalValue": "₩192,000",
-              "note": "키트를 구매하는 방식이며 임대 반납이 아닙니다. 30일 안 환불 조건은 주문 화면에서 확인하세요."
+              "totalLabel": "키트 + 12개월 (배송·세금 제외)",
+              "totalValue": "₩976,000",
+              "note": "오늘 결제는 배송·세금을 포함해 ₩192,000입니다. 키트를 구매하는 방식이며 임대 반납이 아닙니다. 30일 안 환불 조건은 주문 화면에서 확인하세요."
             },
             {
               "label": "맥스 + 스탠다드 4 X",
               "lines": [
                 {
-                  "label": "스탠다드 4 X 키트 (50% 할인)",
+                  "label": "스탠다드 4 X 키트 (주문 화면 표시 가격)",
                   "value": "₩275,000",
                   "highlight": true
                 },
                 {
-                  "label": "월 요금 (50% 할인)",
-                  "value": "₩46,500"
+                  "label": "월 요금",
+                  "value": "₩93,000"
                 },
                 {
-                  "label": "정상 월 요금",
-                  "value": "₩93,000"
+                  "label": "12개월 월 요금 합계",
+                  "value": "₩1,116,000"
                 }
               ],
-              "totalLabel": "오늘 결제 (배송·세금 포함)",
-              "totalValue": "₩307,000",
-              "note": "할인이 끝나면 월 요금이 정상 요금으로 돌아갈 수 있습니다."
+              "totalLabel": "키트 + 12개월 (배송·세금 제외)",
+              "totalValue": "₩1,391,000",
+              "note": "오늘 결제는 배송·세금을 포함해 ₩307,000입니다. 월 요금은 주소와 시점에 따라 바뀔 수 있습니다."
             },
             {
-              "label": "할인 종료 후 12개월 (100Mbps + 미니)",
+              "label": "맥스 + 미니 키트",
               "lines": [
                 {
                   "label": "미니 키트",
                   "value": "₩160,000"
                 },
                 {
-                  "label": "정상 월 요금",
-                  "value": "₩68,000"
+                  "label": "월 요금",
+                  "value": "₩93,000"
                 },
                 {
                   "label": "12개월 월 요금 합계",
-                  "value": "₩816,000",
+                  "value": "₩1,116,000",
                   "highlight": true
                 }
               ],
               "totalLabel": "키트 + 12개월 (배송·세금 제외)",
-              "totalValue": "₩976,000",
-              "note": "월 요금을 할인가로 유지하면 합계는 더 낮아집니다. 할인 기간은 주문 화면에서 확인하세요."
+              "totalValue": "₩1,276,000",
+              "note": "한국에서는 요금제와 상관없이 미니와 스탠다드 4 X 중 키트를 고를 수 있습니다. 주소에 따라 월 요금이 다를 수 있으니 주문 화면에서 확인하세요."
             }
           ]
         },
         "postParagraphs": [
-          "12개월 비용은 키트 값에 12번의 월 요금을 더해 구합니다. 할인이 몇 개월 이어지는지는 주문 화면에서 확인할 수 있는 만큼만 계산에 넣고, 확인할 수 없으면 정상 요금으로 계산한 값을 위쪽 한도로 보세요.",
-          "계산할 때는 추천 보상을 빼고 먼저 합산하세요. 저희 링크로 가입하면 두 달 동안 구독을 유지한 뒤 보상을 받고, 금액은 국가에 따라 다릅니다(예: 한국 65,000원). [스타링크 추천 안내](/ko/coupons/starlink)를 참고하세요."
+          "12개월 비용은 키트 값에 12번의 월 요금을 더해 구합니다. 주문 화면에 표시된 월 요금을 기준으로 계산하고, 요금이 바뀌면 다시 계산하세요.",
+          "계산할 때는 추천 보상을 빼고 먼저 합산하세요. 저희 링크로 가입하면 두 번의 월 결제 주기를 완납한 뒤 보상을 받고, 금액은 국가에 따라 다릅니다(예: 한국 65,000원). [스타링크 추천 안내](/ko/coupons/starlink)를 참고하세요."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-ko-planos-seul.webp",
           "alt": "서울 주소의 스타링크 공식 주문 화면. 100Mbps 월 ₩34,000과 미니 키트 ₩160,000이 표시되어 있다",
-          "caption": "서울 주문 화면(2026년 11월 23일 확인): 100Mbps 월 ₩34,000과 구매용 미니 키트.",
+          "caption": "이전 프로모션 때 캡처한 서울 주문 화면: 100Mbps 요금제와 구매용 미니 키트.",
           "objectFit": "portrait",
           "aspectRatio": 0.8041
         }
@@ -303221,19 +303219,19 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "계약·운영·고객지원 측면의 제한",
         "paragraphs": [
-          "30일 환불 기간 이후에는 할인가 변동 가능성과 구매·결제 조건이 가장 큰 현실적 제한입니다. 서울시청 주문 화면에서는 12개월 약정이 없고 키트를 직접 구매하는 방식이었지만(결제에는 한국 발급 카드가 필요), 프로모션 50% 할인이 영구 고정되는 것은 아니어서 할인 종료 뒤에는 정상 요금(₩68,000 또는 ₩93,000)이 적용될 수 있습니다. 따라서 결제 전 주문 요약 화면을 스크린샷으로 저장해 두고 첫 청구서와 비교하는 편이 안전합니다.",
+          "30일 환불 기간 이후에는 월 요금 변동 가능성과 구매·결제 조건이 가장 큰 현실적 제한입니다. 서울시청 주문 화면에서는 12개월 약정이 없고 키트를 직접 구매하는 방식이었지만(결제에는 한국 발급 카드가 필요), 월 요금(₩68,000 또는 ₩93,000)이 영구 고정되는 것은 아니어서 주소와 시점에 따라 바뀔 수 있습니다. 따라서 결제 전 주문 요약 화면을 스크린샷으로 저장해 두고 첫 청구서와 비교하는 편이 안전합니다.",
           "고객지원과 일상 사용에서도 분명한 제약이 있습니다. 청구 확인, 해지 신청, 키트 반품 안내는 스타링크 웹사이트나 앱의 계정에서 티켓을 열어 처리하므로 주문 번호와 문의 번호를 함께 보관해 두어야 합니다. 또한 안테나는 하늘 시야가 넓게 트여 있어야 나뭇가지나 지붕에 따른 끊김을 피할 수 있고, 매우 강한 비나 폭풍 시 일시적으로 속도가 떨어질 수 있으며, 정전 시에는 UPS나 휴대용 전원장치가 없으면 연결도 함께 끊어집니다. 고객지원과 요금 관련 이용자 평가는 [트러스트파일럿 평판 분석](/ko/reviews/starlink-trustpilot-ko)에서 확인할 수 있습니다."
         ]
       },
       {
         "heading": "자주 묻는 질문",
         "bullets": [
-          "스타링크에 할인 쿠폰이 있나요? 아니요. 스타링크에는 쿠폰이 없습니다. 저희 추천 링크로 가입하면 두 달 동안 구독을 유지한 뒤 보상을 받고, 금액은 국가에 따라 다릅니다(예: 한국 65,000원). 기본은 청구서 크레딧이며, 추천한 사람도 같은 금액을 받습니다.",
+          "스타링크에 할인 쿠폰이 있나요? 아니요. 스타링크에는 쿠폰이 없습니다. 저희 추천 링크로 가입하면 두 번의 월 결제 주기를 완납한 뒤 보상을 받고, 금액은 국가에 따라 다릅니다(예: 한국 65,000원). 기본은 청구서 크레딧이며, 추천한 사람도 같은 금액을 받습니다.",
           "도심에서도 스타링크가 가입할 만한가요? 네, 지금 쓰는 광랜이 자주 끊기거나 계약 속도보다 크게 느리다면, 하늘이 열려 있다는 조건에서 대안이나 백업으로 충분히 가치가 있습니다(저희가 계약한 이유이기도 합니다). 요금이 저렴하고 안정적이라면 비용 면에서는 광랜이 유리합니다.",
           "스타링크가 광랜보다 나은가요? 최대 속도와 지연 시간에서는 건강한 광랜이 유리한 경우가 많습니다. 지역 장애와 도로 케이블 단선에 대한 지속성에서는 지역 사업자와 독립된 경로인 스타링크가 도움이 됩니다.",
           "스타링크는 게임에 좋은가요? 본인 주소에서 지연 시간과 끊김을 확인하세요. 스타링크가 공개한 일반 지연 시간은 참고용입니다.",
           "스타링크는 무제한인가요? 스타링크는 가정용 요금제를 무제한 데이터로 안내합니다. 주문 화면에서 요금제의 속도 제한을 확인하세요.",
-          "스타링크 월 요금은 얼마인가요? 서울시청 주소 기준으로 50% 할인 중에 주거용 100Mbps가 월 ₩34,000, 주거용 맥스가 월 ₩46,500로 표시되었고, 정상 요금은 ₩68,000과 ₩93,000입니다. 주소에 따라 다릅니다.",
+          "스타링크 월 요금은 얼마인가요? 서울시청 주소 기준으로 주거용 100Mbps가 월 ₩68,000, 주거용 맥스가 월 ₩93,000로 표시되었습니다. 주소에 따라 다릅니다.",
           "스타링크를 광랜 백업으로 쓸 수 있나요? 네. 페일오버를 지원하는 듀얼 WAN 공유기가 있으면 광랜이 끊길 때 스타링크가 이어받습니다. 없다면 수동으로 네트워크를 바꿀 수 있습니다. 바이패스 모드에 필요한 장비는 스타링크 고객지원에서 확인하세요."
         ]
       }
@@ -303303,7 +303301,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "스타링크 한국 주문은 키트를 구매하는 방식이며 약정 문구는 없었습니다. 요금제와 키트 가격, 30일 반납 환불 조건, 해지 방법을 확인하세요.",
     "publishedAt": "2026년 11월 20일",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -303329,22 +303327,22 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "서울에서 읽은 주문 화면",
         "paragraphs": [
-          "2026년 11월 23일에 서울시청 주소로 읽은 주문 화면에서, 100Mbps 요금제는 월 ₩34,000이었습니다. 정가 ₩68,000에서 50% 서비스 할인이 적용된 금액입니다. 맥스는 월 ₩46,500으로, 정가 ₩93,000에서 50% 할인이 들어간 금액이었습니다. 할인은 11월 말까지로 표시되어 있었습니다.",
-          "키트는 두 가지 중에서 고릅니다. 미니는 ₩160,000, 스탠다드 4 X는 ₩275,000이며, 하드웨어에도 50% 할인이 붙어 있었습니다. 주문 요약에서 100Mbps와 미니를 고르면 서비스 ₩68,000에서 ₩34,000 할인, 미니 키트 ₩290,909에서 ₩145,455 할인, 배송 ₩29,091, 세금 ₩17,455가 보였고, 오늘 낼 금액은 ₩192,000이었습니다. 맥스와 스탠다드 4 X를 고르면 오늘 낼 금액이 ₩307,000이었습니다.",
+          "서울시청 주소로 읽은 주문 화면에서, 100Mbps 요금제는 월 ₩68,000이었고 맥스는 월 ₩93,000이었습니다. 할인이 붙지 않은 월 요금입니다.",
+          "키트는 두 가지 중에서 고릅니다. 미니는 주문 화면에 표시된 키트 가격이 ₩160,000이고, 스탠다드 4 X는 ₩275,000입니다. 주문 요약에서 100Mbps와 미니를 고르면 배송비와 세금이 포함된 오늘 낼 금액은 ₩192,000이었습니다. 맥스와 스탠다드 4 X를 고르면 오늘 낼 금액이 ₩307,000이었습니다.",
           "임대 키트나 반납 의무는 없고, 구매한 키트에는 30일 반납 조건만 붙어 있습니다. 약정 기간과 위약금은 이 주문 화면에서 보이지 않았습니다."
         ],
         "images": [
           {
             "src": "/images/reviews/starlink/starlink-ko-planos-seul.webp",
-            "alt": "서울의 스타링크 요금제 화면. 100Mbps가 월 34.000원이고 미니 키트 160.000원은 구매 방식이며 한국에서 발급한 카드가 필요하다는 안내",
-            "caption": "서울, 2026년 11월 23일 확인: 100Mbps 월 ₩34,000과 미니 키트 ₩160,000.",
+            "alt": "서울의 스타링크 요금제 화면. 100Mbps가 월 34,000원이고 미니 키트 160,000원은 구매 방식이며 한국에서 발급한 카드가 필요하다는 안내",
+            "caption": "이전 프로모션 때 캡처한 서울 주문 화면: 100Mbps 요금제와 미니 키트 ₩160,000.",
             "objectFit": "portrait",
             "aspectRatio": 0.8041
           },
           {
             "src": "/images/reviews/starlink/starlink-ko-resumo-seul.webp",
             "alt": "서울의 스타링크 주문 요약. 서비스 68,000원에서 34,000원 할인, 미니 키트 290,909원에서 145,455원 할인, 배송 29,091원, 세금 17,455원, 합계 192,000원",
-            "caption": "서울의 주문 요약, 2026년 11월 23일 확인: 100Mbps와 미니, 오늘 낼 금액 ₩192,000.",
+            "caption": "이전 프로모션 때 캡처한 서울 주문 요약: 100Mbps와 미니, 오늘 낼 금액 ₩192,000.",
             "objectFit": "portrait",
             "aspectRatio": 0.7571
           }
@@ -303402,13 +303400,13 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "프로모션 가격과 요금제 변경",
         "paragraphs": [
-          "읽은 화면의 프로모션은 서비스와 하드웨어 모두 50% 할인이었고 11월 말까지로 표시되어 있었습니다. 요금제 변경, 취소, 일시 중지 때 프로모션 가격이 유지되는지는 본인 주문의 약관에서 확인하세요. 표준 가격은 바뀔 수 있습니다."
+          "신규 고객 대상 캠페인에서는 일부 주소가 첫 몇 달 요금 할인을 받기도 하며, 진행 중인 내용은 [현재 오퍼 가이드](/ko/reviews/starlink-black-friday-ko)에서 볼 수 있습니다. 요금제 변경, 취소, 일시 중지 때 프로모션 가격이 유지되는지는 본인 주문의 약관에서 확인하세요. 표준 가격은 바뀔 수 있습니다."
         ]
       },
       {
         "heading": "결제 전에 내 주문 확인하기",
         "paragraphs": [
-          "추천은 추천 링크로 시작한 주문에만 적용되고, 링크는 결제 전에 starlink.com에서 열어야 합니다. 결제 뒤나 마켓플레이스 구매에서는 나중에 추가할 수 없습니다. 링크를 연다고 약속하는 것은 없으며, 내 주소에 어떤 방식이 적용되는지 보여 줍니다. 30일 반납이 테스트의 안전장치가 됩니다. 크레딧은 두 달 이용 뒤 청구서에 반영되고 키트 가격을 낮추지는 않습니다."
+          "추천은 추천 링크로 시작한 주문에만 적용되고, 링크는 결제 전에 starlink.com에서 열어야 합니다. 결제 뒤나 마켓플레이스 구매에서는 나중에 추가할 수 없습니다. 링크를 연다고 약속하는 것은 없으며, 내 주소에 어떤 방식이 적용되는지 보여 줍니다. 30일 반납이 테스트의 안전장치가 됩니다. 크레딧은 두 번의 월 결제 주기를 완납한 뒤 청구서에 반영되고 키트 가격을 낮추지는 않습니다."
         ],
         "checklist": {
           "title": "결제 전에",
@@ -303430,7 +303428,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "자주 묻는 질문",
         "bullets": [
-          "스타링크에 할인 코드가 있나요? 없습니다. 스타링크에는 쿠폰이 없습니다. 세실리아의 추천 링크로 가입하면 두 달 이용 뒤 청구서 크레딧으로 보상을 받고, 추천한 사람도 같은 금액을 받습니다. 금액은 국가마다 다르며, 예를 들어 한국에서는 65,000원입니다.",
+          "스타링크에 할인 코드가 있나요? 없습니다. 스타링크에는 쿠폰이 없습니다. 세실리아의 추천 링크로 가입하면 두 번의 월 결제 주기를 완납한 뒤 청구서 크레딧으로 보상을 받고, 추천한 사람도 같은 금액을 받습니다. 금액은 국가마다 다르며, 예를 들어 한국에서는 65,000원입니다.",
           "스타링크에 약정이 있나요? 서울 주문 화면에서 키트는 구매 방식이었고, 약정 기간이나 위약금 문구는 보이지 않았습니다. 브라질 같은 나라에서는 지원금이 붙은 키트에 12개월 계약이 붙기도 하니, 결제 전에 내 주문 요약을 읽으세요.",
           "스타링크를 해지하면 위약금이 있나요? 한국 주문 화면에서는 위약금 문구를 확인하지 못했습니다. 본인 주문의 조건을 읽은 뒤 해지하세요.",
           "스타링크는 언제든 해지할 수 있나요? 계정에서 취소를 신청할 수 있고, 청구일 00:00 UTC 전에 해야 이번 주기에 반영됩니다.",
@@ -303503,7 +303501,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "스타링크 공식 사이트를 알아보는 법, 트러스트파일럿의 비슷한 이름 프로필을 가려내는 법, 공인 판매처 목록 활용법을 안내합니다.",
     "publishedAt": "2026년 11월 20일",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -303550,7 +303548,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-ko-planos-seul.webp",
           "alt": "서울 주소 기준으로 표시된 starlink.com 공식 요금제 주문 화면",
-          "caption": "서울 주소로 확인한 starlink.com 요금제 주문 화면 (2026년 11월 23일 확인).",
+          "caption": "이전 프로모션 때 캡처한 서울 주소의 starlink.com 요금제 주문 화면.",
           "objectFit": "portrait",
           "aspectRatio": 0.8041
         }
@@ -303704,7 +303702,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "스타링크 트러스트파일럿 평점은 1.6, 리뷰 879건(미등록 프로필)입니다. 최근 별 1개와 별 5개 리뷰에서 나온 이야기를 정리했습니다.",
     "publishedAt": "2026년 11월 20일",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -303866,7 +303864,7 @@ const reviewsChunk2: unknown[] = [
           {
             "src": "/images/reviews/starlink/starlink-ko-planos-seul.webp",
             "alt": "서울 기준 스타링크 요금제 화면: 100Mbps 월 34,000원, 미니 키트 160,000원",
-            "caption": "서울, 100Mbps 요금제: 월 요금과 구매하는 미니 키트 가격, 한국에서 발급된 카드만 쓸 수 있다는 안내. 저장해 둘 만한 화면의 예. 2026년 11월 23일 확인.",
+            "caption": "이전 프로모션 때 캡처한 화면, 서울 100Mbps 요금제: 월 요금과 구매하는 미니 키트 가격, 한국에서 발급된 카드만 쓸 수 있다는 안내. 저장해 둘 만한 화면의 예.",
             "objectFit": "portrait",
             "aspectRatio": 0.8041
           },
@@ -303904,8 +303902,8 @@ const reviewsChunk2: unknown[] = [
         "heading": "가입 전에",
         "paragraphs": [
           "가입하기 전에 사이트와 약관을 확인하세요. 공식 사이트와 이름을 따라 쓴 프로필을 구별하는 방법은 [스타링크는 믿을 만한가요?](/ko/reviews/starlink-trust-ko)에 있습니다.",
-          "주문 화면을 연다고 해서 아무것도 확정되지 않습니다. 요금제, 가격, 제공 여부, 계약 조건은 주소를 입력한 뒤에야 나타납니다. 스타링크의 30일 정책은 그 기간 안에 해지하고 키트를 손상 없이 반품하면 환불된다고 주문 화면에 안내하고 있습니다. 약정이 있는 할인 키트라면 30일이 지난 뒤 비용이 드는지 확인하세요.",
-          "[스타링크 추천](/ko/coupons/starlink) 페이지에 링크와 프로그램 규정이 있습니다. 추천은 쿠폰이 아닙니다. 보상은 두 달 구독 뒤 청구서 크레딧으로 들어오며, 우선순위, 엔터프라이즈, 상업용 플랜은 받지 못합니다."
+          "주문 화면을 연다고 해서 아무것도 확정되지 않습니다. 요금제, 가격, 제공 여부, 계약 조건은 주소를 입력한 뒤에야 나타납니다. 스타링크의 30일 정책은 그 기간 안에 해지하고 키트를 손상 없이 반품하면 환불된다고 주문 화면에 안내하고 있습니다. 약정이 있는 키트라면 30일이 지난 뒤 비용이 드는지 확인하세요.",
+          "[스타링크 추천](/ko/coupons/starlink) 페이지에 링크와 프로그램 규정이 있습니다. 추천은 쿠폰이 아닙니다. 보상은 두 번의 월 결제 주기를 완납한 뒤 청구서 크레딧으로 들어오며, 우선순위, 엔터프라이즈, 상업용 플랜은 받지 못합니다."
         ],
         "emphasis": "표의 수치로 보면, 주소지에 마땅한 인터넷 선택지가 없는 사람에게는 starlink.com에서 그 주소 기준으로 플랜, 키트, 세금, 계약을 확인한 뒤 가입하는 것이 합리적입니다. 1.6점에는 신호 품질보다 고객지원, 청구, 가격에 대한 불만이 더 많이 반영되어 있기 때문입니다.",
         "links": [
@@ -303919,7 +303917,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "자주 묻는 질문",
         "bullets": [
-          "스타링크에 할인 코드가 있나요? 아닙니다. 스타링크에는 쿠폰이 없습니다. Cecília의 추천 링크로 가입하면 두 달 구독 뒤 청구서 크레딧으로 보상을 받고, 추천한 사람도 같은 금액을 받습니다. 금액은 나라마다 다르며, 예를 들어 한국에서는 65,000원입니다.",
+          "스타링크에 할인 코드가 있나요? 아닙니다. 스타링크에는 쿠폰이 없습니다. Cecília의 추천 링크로 가입하면 두 번의 월 결제 주기를 완납한 뒤 청구서 크레딧으로 보상을 받고, 추천한 사람도 같은 금액을 받습니다. 금액은 나라마다 다르며, 예를 들어 한국에서는 65,000원입니다.",
           "스타링크의 트러스트파일럿 평점은 얼마인가요? starlink.com 프로필은 리뷰 879건에 TrustScore 1.6점이고, 그중 71%가 별 1개입니다.",
           "평점이 왜 이렇게 낮은가요? 프로필이 미등록 상태이고 유료 플랜, 리뷰 요청, 기업 답변이 모두 없어서 문제를 겪은 사람이 주로 모입니다. 저희가 읽은 가장 최근 별 1개 리뷰 40건에서는 고객지원, 연결 끊김, 가격 인상, 청구가 불만의 중심이었습니다.",
           "어느 스타링크 프로필을 확인해야 하나요? 도메인이 starlink.com인 프로필을 찾으세요. 다른 프로필은 이름만 비슷하고 도메인이 다릅니다.",
@@ -303991,7 +303989,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "透過我們的推薦連結訂閱符合資格的 Starlink 方案，可獲得帳單折抵。馬來西亞獎勵為 RM180。付款前請在訂單頁面確認。",
     "publishedAt": "2026年11月20日",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -304024,13 +304022,13 @@ const reviewsChunk2: unknown[] = [
           {
             "src": "/images/reviews/starlink/starlink-my-planos-100mbps-compra.webp",
             "alt": "吉隆坡地址的 Starlink 訂購頁，100 Mbps 方案每月 RM 135，Mini X 購買價 RM 900",
-            "caption": "馬來西亞吉隆坡：訂購頁的 100 Mbps 方案，2026 年 11 月 23 日查詢。Starlink 沒有中文介面，此為英文頁面的範例。",
+            "caption": "馬來西亞吉隆坡：訂購頁的 100 Mbps 方案。Starlink 沒有中文介面，此為英文頁面的範例。",
             "objectFit": "square",
             "aspectRatio": 0.9898
           }
         ],
         "comparisonTable": {
-          "caption": "2026 年 11 月 23 日在 starlink.com 讀取的價格，未完成購買。推薦獎勵不是結帳時的折扣，而是服務滿兩個完整計費週期後才入帳。",
+          "caption": "在 starlink.com 讀取的價格，未完成購買。推薦獎勵不是結帳時的折扣，而是服務滿兩個完整計費週期後才入帳。",
           "headers": [
             "在 starlink.com 讀到的情況",
             "沒有推薦連結",
@@ -304052,9 +304050,9 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "美國示例，Residential 100 Mbps（內華達）",
-              "每月 US$ 38.50，租用套件 US$ 0，今日付款 US$ 20 + 稅",
+              "每月 US$ 55，租用套件 US$ 0，今日付款 US$ 21.52（運費與稅）",
               "同一筆訂單 + US$ 100 抵免",
-              "約等於 100 Mbps 方案 2.6 個月的月費"
+              "約等於 100 Mbps 方案 1.8 個月的月費"
             ]
           ]
         },
@@ -304145,7 +304143,7 @@ const reviewsChunk2: unknown[] = [
           {
             "src": "/images/reviews/starlink/starlink-order-referral-applied-en.webp",
             "alt": "Starlink 官網的訂購頁，出現 Referral Code Applied 提示，說明用此代碼註冊後你與朋友各可獲得 100 美元，形式為現金或服務抵免",
-            "caption": "已套用推薦連結的官網訂購頁（美國內華達的範例）。",
+            "caption": "先前促銷期間的截圖：已套用推薦連結的官網訂購頁（美國內華達的範例，價格已不適用）。",
             "objectFit": "contain",
             "aspectRatio": 0.8747
           }
@@ -304229,16 +304227,16 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "黑色星期五優惠怎麼配合？",
+        "heading": "促銷與推薦獎勵怎麼配合？",
         "paragraphs": [
-          "推薦獎勵是否和黑色星期五優惠同時顯示，依地址而異。請看[黑色星期五訂單怎麼算](/zh-hant/reviews/starlink-black-friday-zh-hant)，再用你的地址查看。",
+          "推薦獎勵與促銷價是兩回事：促銷價顯示在訂單上，推薦抵扣則在付滿兩個完整計費週期後入帳，兩者是否同時出現依地址而異。新客戶活動期間，部分地址的前幾期月費會有折扣，詳見[目前優惠指南](/zh-hant/reviews/starlink-black-friday-zh-hant)，再用你的地址查看。",
           "在馬來西亞的 Max 訂單摘要中，Starlink 顯示每月 RM 235、Hardware Rental 每月 RM 0、Rental Kit (Mini X) RM 0，今日付款 RM 89。若你擔心合約，也可以參考[Starlink 合約與取消指南](/zh-hant/reviews/starlink-cancel-zh-hant)與[Starlink 值得買嗎](/zh-hant/reviews/starlink-worth-it-zh-hant)。"
         ],
         "images": [
           {
             "src": "/images/reviews/starlink/starlink-my-order-summary-max-aluguel.webp",
             "alt": "馬來西亞的 Starlink Max 訂單摘要：每月 RM 235，Hardware Rental 每月 RM 0，Rental Kit (Mini X) RM 0，今日付款 RM 89",
-            "caption": "馬來西亞：Max 方案的訂單摘要，2026 年 11 月 23 日查詢（英文介面範例）。",
+            "caption": "馬來西亞：Max 方案的訂單摘要（英文介面範例）。",
             "objectFit": "portrait",
             "aspectRatio": 0.8154
           }
@@ -304254,7 +304252,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "常見問題",
         "bullets": [
-          "Starlink 有折扣優惠券嗎？沒有。Starlink 沒有優惠券：透過我們的推薦連結訂閱，滿兩個月後可獲得獎勵，金額依國家而定（例如馬來西亞為 RM180），預設為帳單抵免，推薦人也獲得相同金額。",
+          "Starlink 有折扣優惠券嗎？沒有。Starlink 沒有優惠券：透過我們的推薦連結訂閱，付滿兩個完整計費週期後可獲得獎勵，金額依國家而定（例如馬來西亞為 RM180），預設為帳單抵免，推薦人也獲得相同金額。",
           "Starlink 推薦怎麼運作？在 starlink.com 透過連結下單，確認推薦已套用，啟用設備，並讓符合資格的服務保持有效、按時付款滿兩個完整計費週期。",
           "Starlink 推薦獎勵是多少？金額依你註冊的國家而定，並會顯示在訂購頁。在馬來西亞是 RM180，以現金或服務抵免的形式發放。請以你自己的訂單畫面為準。",
           "Starlink 獎勵何時入帳？說明中心指出，獎勵最早從啟用後 60 天起發放，前提是推薦符合計畫條件。",
@@ -304329,7 +304327,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink 2026 黑色星期五與網路星期一指南：比較美國、日本與馬來西亞月費、設備租買方式及新客戶推薦連結帳單抵扣規則。",
     "publishedAt": "2026年11月20日",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -304341,8 +304339,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "Starlink 官網雖無中文介面，但我們在 2026 年 11 月 28 日未開啟推薦連結的公開頁面上核實了最新活動規則：美國（內華達州卡森城，11 月 28 日讀取，黑五至網路星期一活動截至 2026 年 12 月 1 日 08:00 UTC／美西 11 月 30 日午夜）住宅前 6 個月享 50% 折扣，100 Mbps 月費 US$27.50＋設備租用 US$0（當日運費稅費 US$21.52，另美國 Roam 頁面 Mini 套件特價 US$99）；日本（東京站地址價格於 11 月 23 日讀取，官網獨立 50% 活動截至 11 月 30 日於 11 月 28 日確認）ホーム月費 ¥3,550＋租用 ¥0（當日運費 ¥3,000）；馬來西亞（吉隆坡，11 月 23 日讀取，無黑五折扣）Max 月費 RM 235（租用 RM 0，當日運費 RM 89），100 Mbps 月費 RM 135＋購買 Mini X RM 900。若透過推薦連結下單並按時付滿兩個完整計費週期，還可疊加新客戶帳單抵扣（如美國 US$100、日本 ¥7,000、馬來西亞參考值 RM180，均以透過推薦連結開啟的訂購頁在付款前實際顯示的金額為準，且不折抵首日運費或設備款）。",
-          "請務必區分所在國家的促銷截止時間與長期有效的 [Starlink 推薦計畫](/zh-hant/coupons/starlink)。點擊下方連結輸入安裝地址即可免費查看當地價格，無須填寫付款卡；也可先閱讀我們的 [Starlink Mini X 與 Mini 路由器實測](/zh-hant/reviews/starlink-mini-x-home-test-zh-hant)。"
+          "黑色星期五已在 2026 年 12 月 1 日結束，Starlink 接著推出另一檔年終優惠：在部分地區，新客戶前 6 個月只付一半服務費（不含設備），須在 2026 年 12 月 26 日 23:59（太平洋時間）前訂購。各國價格不同：美國（內華達州卡森城）100 Mbps 優惠價為 US$27.50/月，日本另有本地優惠（ホーム ¥3,550/月，至 12 月 31 日），馬來西亞不在名單內，100 Mbps 月費為 RM 135。透過我們的推薦連結下單並付滿兩個完整計費週期後，還可獲得新客戶帳單抵扣（美國 US$100、日本 ¥7,000、馬來西亞 RM180，以付款前訂購頁顯示的金額為準，不折抵首日運費或設備款）。",
+          "請務必區分優惠的截止時間與長期有效的 [Starlink 推薦計畫](/zh-hant/coupons/starlink)。點擊下方連結輸入安裝地址即可免費查看當地價格，無須填寫付款卡；也可先閱讀我們的 [Starlink Mini X 與 Mini 路由器實測](/zh-hant/reviews/starlink-mini-x-home-test-zh-hant)。"
         ],
         "links": [
           {
@@ -304355,8 +304353,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "三個市場的訂單：月費、設備與當天應付",
         "paragraphs": [
-          "比較三個國家時，必須把每個價格與對應國家、期限綁在一起看：在馬來西亞（吉隆坡，11 月 23 日讀取，無黑五折扣），100 Mbps 月費 RM 135、需花 RM 900 購買 Mini X（當天應付 RM 989），而 Max 月費 RM 235、設備 RM 0 租用（當天僅付運費 RM 89）。",
-          "在美國（內華達州卡森城，11 月 28 日讀取，黑五至網路星期一前 6 個月 50% 折扣，截至 12 月 1 日 08:00 UTC），100 Mbps 前 6 個月為 US$27.50/月（第 7 個月起恢復標準價 US$55/月），200 Mbps 為 US$42.50/月（標準價 US$85），Max 為 US$65/月（標準價 US$130，含免費安裝與可選 US$0 Mini 路由器），設備租用 US$0，當天應付 US$21.52：首日加前兩期帳單共先付 US$76.52；若透過推薦連結開啟的訂購頁顯示 US$100 抵扣，首年 12 個月淨支出為 US$416.52（不用連結為 US$516.52）。在日本（東京，11 月 23 日讀取訂單價，本地活動截至 11 月 30 日），ホーム月費 ¥3,550（原價 ¥7,100），租用 ¥0，當天付運費 ¥3,000；若連結訂購頁顯示 ¥7,000 獎勵，則於付滿兩期後入帳。"
+          "比較三個國家時，必須把每個價格與對應國家、期限綁在一起看：在馬來西亞（吉隆坡，不在年終優惠名單內），100 Mbps 月費 RM 135、需花 RM 900 購買 Mini X（當天應付 RM 989），而 Max 月費 RM 235、設備 RM 0 租用（當天僅付運費 RM 89）。",
+          "在美國（內華達州卡森城，年終優惠，須在 12 月 26 日 23:59 太平洋時間前訂購，前 6 個月 50% 折扣），100 Mbps 前 6 個月為 US$27.50/月（第 7 個月起恢復標準價 US$55/月），200 Mbps 為 US$42.50/月（標準價 US$85），Max 為 US$65/月（標準價 US$130，含免費安裝與可選 US$0 Mini 路由器），設備租用 US$0，當天應付 US$21.52：首日加前兩期帳單共先付 US$76.52；若透過推薦連結開啟的訂購頁顯示 US$100 抵扣，首年 12 個月淨支出為 US$416.52（不用連結為 US$516.52）。在日本（東京，本地優惠至 12 月 31 日），ホーム月費 ¥3,550（原價 ¥7,100），租用 ¥0，當天付運費 ¥3,000；若連結訂購頁顯示 ¥7,000 獎勵，則於付滿兩期後入帳。"
         ],
         "comparisonTable": {
           "headers": [
@@ -304367,31 +304365,31 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
-              "馬來西亞吉隆坡，100 Mbps（無黑五折扣）",
+              "馬來西亞吉隆坡，100 Mbps（無優惠）",
               "RM 135/月",
               "購買 Mini X，RM 900",
               "當天 RM 989"
             ],
             [
-              "馬來西亞吉隆坡，Max（無黑五折扣）",
+              "馬來西亞吉隆坡，Max（無優惠）",
               "RM 235/月",
               "租用，RM 0",
               "當天 RM 89"
             ],
             [
-              "美國內華達州，100 Mbps（至 12/1 08:00 UTC）",
+              "美國內華達州，100 Mbps（年終優惠）",
               "前6月 US$27.50，第7月起 US$55",
               "租用，US$0",
               "當天 US$21.52 / 首年淨 US$416.52（含 US$100 抵扣）"
             ],
             [
-              "日本東京，ホーム（本地活動至 11/30）",
+              "日本東京，ホーム（日本本地優惠）",
               "優惠價 ¥3,550（原價 ¥7,100）",
               "租用，¥0",
               "當天 ¥3,000（滿兩期抵 ¥7,000）"
             ]
           ],
-          "caption": "公開訂購頁數據（美國為 11 月 28 日黑五至網一實測；日本與馬來西亞價格為 11 月 23 日讀取，日本 11/30 活動於 11 月 28 日確認；推薦抵扣金額均以透過連結開啟的訂購頁顯示為準）。"
+          "caption": "公開訂購頁數據（美國與日本為優惠價，馬來西亞無優惠；推薦抵扣金額均以透過連結開啟的訂購頁顯示為準）。"
         },
         "simulator": {
           "title": "快速試算",
@@ -304476,14 +304474,14 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "訂購頁怎麼看",
         "paragraphs": [
-          "截圖是透過推薦連結開啟的美國訂單，上面有「Referral Code Applied」的提示。透過連結開啟的訂單會顯示推薦已套用，以及你所在國家的獎勵金額。",
+          "截圖是先前一檔促銷期間、透過推薦連結開啟的美國訂單，價格已不適用，上面有「Referral Code Applied」的提示。透過連結開啟的訂單會顯示推薦已套用，以及你所在國家的獎勵金額。",
           "要核對自己的優惠，先開啟連結，輸入地址，付款前找同樣的提示，再看訂單有沒有顯示獎勵金額與月費條件。試查地址與核對提示的步驟完全不收費、無須綁卡，還能在付款前確認推薦獎勵已顯示在訂單中。"
         ],
         "images": [
           {
             "src": "/images/reviews/starlink/starlink-order-referral-applied-en.webp",
             "alt": "Starlink 官網的訂購頁面，顯示 Referral Code Applied，說明用這個代碼註冊後你和朋友各獲得 100 美元，形式為現金或服務抵免",
-            "caption": "官網訂購頁，推薦連結已套用（美國範例，各國獎勵金額不同）。",
+            "caption": "先前促銷期間的截圖：官網訂購頁，推薦連結已套用（美國範例，各國獎勵金額不同）。",
             "aspectRatio": 0.8747,
             "objectFit": "contain"
           }
@@ -304499,7 +304497,7 @@ const reviewsChunk2: unknown[] = [
           {
             "src": "/images/reviews/starlink/starlink-my-planos-100mbps-compra.webp",
             "alt": "Starlink 馬來西亞吉隆坡訂購頁，100 Mbps 月費 RM 135，Mini X 購買價 RM 900",
-            "caption": "馬來西亞吉隆坡訂購頁：100 Mbps 月費 RM 135，設備購買 RM 900（當地無黑五折扣）。",
+            "caption": "馬來西亞吉隆坡訂購頁：100 Mbps 月費 RM 135，設備購買 RM 900（馬來西亞不在優惠名單內）。",
             "aspectRatio": 0.9898,
             "objectFit": "square"
           }
@@ -304531,7 +304529,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "優惠期結束之後：怎樣守住價格",
         "paragraphs": [
-          "美國的 50% 住宅折扣僅限 2026 年 12 月 1 日 08:00 UTC（美西 11 月 30 日午夜）前下單的新客戶，且只涵蓋前 6 個月，第 7 個月起恢復標準月費（如內華達州 100 Mbps 恢復 US$55/月）；日本本地 50% 方案與設備活動則依日本頁面截至 11 月 30 日執行。長期使用務必以標準月費試算。",
+          "年終優惠只給在 2026 年 12 月 26 日 23:59（太平洋時間）前訂購的新客戶，且只涵蓋前 6 個月的服務費，第 7 個月起恢復標準月費（如內華達州 100 Mbps 恢復 US$55/月）；日本本地優惠價則依日本頁面執行至 12 月 31 日。改用非住宅方案、暫停或取消服務，也會失去優惠價。長期使用務必以標準月費試算。",
           "付款前，先把訂單摘要截圖保存下來，裡面要有月費、設備那一行和推薦已套用的提示，再和第一張帳單對照。如果帳單對不上，在帳戶裡提交支援請求並附上截圖。"
         ]
       },
@@ -304575,12 +304573,12 @@ const reviewsChunk2: unknown[] = [
         "heading": "常見問題",
         "bullets": [
           "Starlink 有優惠碼嗎？沒有。Starlink 不使用優惠碼，新客戶透過 Cecília 的推薦連結開啟訂單並在付款前看到綠色推薦提示後，按時付滿兩個完整計費週期可獲帳單抵扣（參考值：美國 US$100、日本 ¥7,000、馬來西亞 RM180，概以透過連結開啟的訂購頁實際顯示金額為準），推薦人亦獲同等金額。",
-          "黑色星期五到網路星期一各國有什麼折扣？在美國、英國、加拿大、澳洲、歐洲及拉美等 12 個指定市場的選定地區，住宅新客戶前 6 個月享 50% 月費折扣（美國內華達州 100 Mbps 為 US$27.50/月）；日本與韓國提供本地獨立的方案與硬體 50% 折扣；馬來西亞本次未記錄黑五折扣。",
-          "推薦獎勵能與 50% 折扣一起拿嗎？兩者分屬不同機制：促銷折扣降低前幾期月費，推薦抵扣則在付滿兩個完整計費週期後記入帳單。由於我們 11 月 28 日的公開核查未開啟推薦連結，請務必親自從推薦連結進入並在付款前確認兩項提示同時顯示。",
-          "美國首年和抵扣前一共要付多少？以 11 月 28 日美國內華達州 100 Mbps 報價為例，首日 US$21.52 加前兩期月費共先付 US$76.52；算上後 6 個月恢復 US$55 標準價，首年總計 US$516.52，若透過連結開啟的訂購頁確認顯示 US$100 抵扣，則首年淨支出為 US$416.52。",
+          "黑色星期五結束後還有優惠嗎？有，但那是另一檔優惠。黑色星期五與網路星期一已經結束，Starlink 現在有年終優惠：在美國（阿拉斯加除外）、英國、加拿大、澳洲與歐洲多國的選定地區，新客戶前 6 個月享 50% 月費折扣（美國內華達州 100 Mbps 為 US$27.50/月）；日本與韓國另有本地優惠；馬來西亞不在名單內，沒有優惠。",
+          "推薦獎勵能與年終優惠一起拿嗎？兩者分屬不同機制：優惠降低前 6 期月費，推薦抵扣則在付滿兩個完整計費週期後記入帳單。請務必從推薦連結進入，並在付款前確認優惠與推薦提示同時顯示。",
+          "美國首年和抵扣前一共要付多少？以美國內華達州 100 Mbps 的優惠價為例，首日 US$21.52 加前兩期月費共先付 US$76.52；算上後 6 個月恢復 US$55 標準價，首年總計 US$516.52，若透過連結開啟的訂購頁確認顯示 US$100 抵扣，則首年淨支出為 US$416.52。",
           "設備是租還是買？依國家與方案而異：美國和日本住宅訂單為 0 元租用（取消須歸還），馬來西亞 100 Mbps 為購買 Mini X、Max 為租用。",
           "訂購前能試用 30 天嗎？可以。在付款到期日起 30 天內取消並完好退回設備，可獲設備與首月費用退款。",
-          "優惠什麼時候截止？歐美等市場的黑五至網路星期一前 6 個月 50% 折扣在網路星期一結束時截止（UTC 時間進入 12 月初的清晨），日本與韓國本地 50% 優惠截至 11 月底；而我們的推薦連結只要官方推薦計畫存在就長期有效。"
+          "優惠什麼時候截止？年終優惠的訂購期限寫在本文開頭，優惠價只涵蓋前 6 個月，之後恢復標準月費；日本與韓國的本地優惠有各自的期限。我們的推薦連結只要官方推薦計畫存在就長期有效。"
         ]
       }
     ],
@@ -304591,7 +304589,7 @@ const reviewsChunk2: unknown[] = [
       "sponsored": true
     },
     "affiliate": "starlink",
-    "editorialNote": "價格讀取自官方公開訂購頁面（美國更新至 11 月 28 日，日本與馬來西亞訂單價讀取於 11 月 23 日；11 月 28 日核查未開啟推薦連結且未完成購買）。本站參與 Starlink 推薦計畫，若你透過連結訂購並符合規則，我們可能獲得獎勵。",
+    "editorialNote": "價格讀取自官方公開訂購頁面，未開啟推薦連結，也未完成購買。本站參與 Starlink 推薦計畫，若你透過連結訂購並符合規則，我們可能獲得獎勵。",
     "relatedArticles": [
       {
         "slug": "starlink-mini-x-home-test-zh-hant"
@@ -304648,7 +304646,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink 值得買嗎？除無寬頻地區外，本文也從當地光纖不穩與備援需求分析何時值得申裝。",
     "publishedAt": "2026年11月20日",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -304674,7 +304672,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "十二個月成本怎麼算",
         "paragraphs": [
-          "2026 年 11 月 23 日，我們讀了馬來西亞吉隆坡一個公開地址的訂購頁。Starlink 的選單沒有中文，台灣、香港與中國大陸也沒有看到住宅直營銷售，所以這裡用馬來西亞當例子：同一個地址同時出現購買與租賃兩種硬體模式。價格依國家與地址而異，請在 starlink.com 輸入你的地址，以訂購頁的數字為準。"
+          "我們讀了馬來西亞吉隆坡一個公開地址的訂購頁。Starlink 的選單沒有中文，台灣、香港與中國大陸也沒有看到住宅直營銷售，所以這裡用馬來西亞當例子：同一個地址同時出現購買與租賃兩種硬體模式。價格依國家與地址而異，請在 starlink.com 輸入你的地址，以訂購頁的數字為準。新客戶活動期間，部分地址的前幾期月費會有折扣，詳見[目前優惠指南](/zh-hant/reviews/starlink-black-friday-zh-hant)。"
         ],
         "comparisonTable": {
           "headers": [
@@ -304703,7 +304701,7 @@ const reviewsChunk2: unknown[] = [
               "RM 89"
             ]
           ],
-          "caption": "訂購頁顯示的價格，未計推薦獎勵與稅費。促銷價維持多久，請在你自己的訂購頁確認。"
+          "caption": "訂購頁顯示的月費（無促銷），未計推薦獎勵與稅費。"
         },
         "simulator": {
           "title": "試算：每種情況要付多少",
@@ -304769,18 +304767,18 @@ const reviewsChunk2: unknown[] = [
               ],
               "totalLabel": "Max 比 100 Mbps 多出",
               "totalValue": "RM 300",
-              "note": "假設月費全年不變；實際促銷價期限以訂購頁為準。"
+              "note": "假設月費全年不變；實際月費以訂購頁為準。"
             }
           ]
         },
         "postParagraphs": [
-          "先在不含推薦獎勵的情況下算，再看獎勵能抵多少。透過我們的連結訂閱，滿兩個月後可獲得獎勵，金額依國家而定（例如馬來西亞為 RM180）。獎勵說明見[推薦連結指南](/zh-hant/coupons/starlink)。"
+          "先在不含推薦獎勵的情況下算，再看獎勵能抵多少。透過我們的連結訂閱，付滿兩個完整計費週期後可獲得獎勵，金額依國家而定（例如馬來西亞為 RM180）。獎勵說明見[推薦連結指南](/zh-hant/coupons/starlink)。"
         ],
         "images": [
           {
             "src": "/images/reviews/starlink/starlink-my-planos-100mbps-compra.webp",
             "alt": "Starlink 馬來西亞吉隆坡官方訂購畫面，顯示 100 Mbps 月費 RM 135 與 Mini X 購買價 RM 900",
-            "caption": "吉隆坡訂購頁（2026 年 11 月 23 日查詢）：100 Mbps 月費與購買 Mini X。",
+            "caption": "吉隆坡訂購頁：100 Mbps 月費與購買 Mini X。",
             "objectFit": "square",
             "aspectRatio": 0.9898
           }
@@ -304873,14 +304871,14 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "合約、操作與客服方面的限制",
         "paragraphs": [
-          "超過 30 天退貨觀察期後，硬體歸還規定與促銷月費變動是最主要的合約限制。以馬來西亞吉隆坡的訂購頁為例，雖然沒有看到 12 個月合約，但 Max 方案的租賃設備在取消時必須完好歸還（100 Mbps 則為購買 Mini X），且台灣、香港與中國大陸目前未看到住宅直營銷售、訂購選單也沒有中文。此外，促銷月費沒有永久鎖價保證，付款前務必截圖保存訂購頁摘要以核對帳單。",
+          "超過 30 天退貨觀察期後，硬體歸還規定與月費變動是最主要的合約限制。以馬來西亞吉隆坡的訂購頁為例，雖然沒有看到 12 個月合約，但 Max 方案的租賃設備在取消時必須完好歸還（100 Mbps 則為購買 Mini X），且台灣、香港與中國大陸目前未看到住宅直營銷售、訂購選單也沒有中文。此外，月費沒有永久鎖價保證，付款前務必截圖保存訂購頁摘要以核對帳單。",
           "客服管道與實際安裝條件同樣有明顯限制。帳單疑問、取消服務或設備退回都要透過 Starlink 官網或應用程式的帳戶處理，因此建議保留訂單編號、取消日期與案件編號。在訊號表現上，天線必須有開闊的天空視野，樹枝或屋頂遮擋都會造成斷線；豪雨與風暴期間網速可能暫時下降，停電時若沒有搭配 UPS 或行動電源站也會無法連線。關於客服與帳單的用戶回饋，可參考[Trustpilot 評分的解讀](/zh-hant/reviews/starlink-trustpilot-zh-hant)。"
         ]
       },
       {
         "heading": "常見問題",
         "bullets": [
-          "Starlink 有折扣優惠券嗎？沒有。Starlink 沒有優惠券：透過我們的推薦連結訂閱，滿兩個月後可獲得獎勵，金額依國家而定（例如馬來西亞為 RM180），預設為帳單抵免，推薦人也獲得相同金額。",
+          "Starlink 有折扣優惠券嗎？沒有。Starlink 沒有優惠券：透過我們的推薦連結訂閱，付滿兩個完整計費週期後可獲得獎勵，金額依國家而定（例如馬來西亞為 RM180），預設為帳單抵免，推薦人也獲得相同金額。",
           "住在市區值得買 Starlink 嗎？值得，只要你當地的光纖常斷線或實際網速遠低於合約標準，在天空開闊的前提下就很適合作為替代或備援（我們也是因此申裝）；若現有光纖便宜又穩定，費用上通常仍是光纖勝出。",
           "Starlink 比光纖好嗎？在最高速度與延遲上，健康的光纖通常占優。在對抗區域性故障與街上電纜被切斷的持續性上，Starlink 是獨立於當地業者的路徑，有幫助。",
           "Starlink 適合玩遊戲嗎？請在你的地址測試延遲與中斷。官方公布的典型延遲只是一般參考。",
@@ -304955,7 +304953,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink 官網沒有中文介面，設備有購買、租賃與 12 個月合約三種模式。以馬來西亞為例，並說明 30 天退款與取消步驟。",
     "publishedAt": "2026年11月20日",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -304982,20 +304980,20 @@ const reviewsChunk2: unknown[] = [
         "heading": "沒有中文版，所以看你的地址",
         "paragraphs": [
           "Starlink 的語言選單裡沒有繁體中文，也沒有簡體中文，而台灣、香港與中國大陸也沒有一般的住宅訂購頁。想在海外使用的讀者，會看到英文或當地語言的訂購頁，並由你輸入的地址決定屬於哪一種模式。",
-          "我們用同一個馬來西亞地址（吉隆坡）示範兩種模式，因為兩者在同一頁並排出現。2026 年 11 月 23 日，100 Mbps 方案是每月 RM 135，設備 Mini X 要買，價格 RM 900。Max 方案是每月 RM 235，硬體租賃每月 RM 0，租賃套件 Mini X 也是 RM 0，運費 RM 89。"
+          "我們用同一個馬來西亞地址（吉隆坡）示範兩種模式，因為兩者在同一頁並排出現。100 Mbps 方案是每月 RM 135，設備 Mini X 要買，價格 RM 900。Max 方案是每月 RM 235，硬體租賃每月 RM 0，租賃套件 Mini X 也是 RM 0，運費 RM 89。"
         ],
         "images": [
           {
             "src": "/images/reviews/starlink/starlink-my-planos-100mbps-compra.webp",
             "alt": "Starlink 馬來西亞吉隆坡的方案頁：100 Mbps 每月 RM 135，Mini X 購買價 RM 900",
-            "caption": "吉隆坡，2026 年 11 月 23 日查看：100 Mbps 每月 RM 135，Mini X 購買 RM 900。",
+            "caption": "吉隆坡：100 Mbps 每月 RM 135，Mini X 購買 RM 900。",
             "objectFit": "square",
             "aspectRatio": 0.9898
           },
           {
             "src": "/images/reviews/starlink/starlink-my-order-summary-max-aluguel.webp",
             "alt": "Starlink 馬來西亞的 Max 訂單摘要：每月 RM 235、硬體租賃 RM 0、租賃套件 Mini X RM 0、運費 RM 89",
-            "caption": "吉隆坡訂單摘要，2026 年 11 月 23 日查看：Max 每月 RM 235，租賃套件 RM 0。",
+            "caption": "吉隆坡訂單摘要：Max 每月 RM 235，租賃套件 RM 0。",
             "objectFit": "portrait",
             "aspectRatio": 0.8154
           }
@@ -305009,7 +305007,7 @@ const reviewsChunk2: unknown[] = [
           "第三種是補貼設備加 12 個月合約。巴西的 Residencial Max 用 R$ 49 取得 Mini X，頁面寫明 12 個月合約，提前解約費最高 R$ 1,099；墨西哥的 Standard 4 X 也有 12 個月期限，解約費最高 4,600 墨西哥披索。同一個國家也可能並排出現兩種模式，例如巴西的 100 Mbps 買下 Mini X R$ 299，頁面沒有 12 個月的字樣。"
         ],
         "comparisonTable": {
-          "caption": "各模式的例子取自 2026 年 11 月官方訂購頁，實際條款以你的地址為準。",
+          "caption": "各模式的例子取自官方訂購頁，實際條款以你的地址為準。",
           "headers": [
             "模式",
             "例子",
@@ -305083,13 +305081,13 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "促銷價與更換方案",
         "paragraphs": [
-          "我們讀到的幾個國家的訂購頁，促銷是服務費減 30% 或減 50%，期限標示到 11 月底。取消、更換方案或暫停後促銷價會怎樣，以你自己訂單上的條款為準，標準價格也可能調整。"
+          "更換方案、暫停服務或改成非住宅方案，都可能讓促銷價失效，之後依標準價格計費，標準價格也可能調整。新客戶活動期間，部分地址的前幾期月費會有折扣，詳見[目前優惠指南](/zh-hant/reviews/starlink-black-friday-zh-hant)。"
         ]
       },
       {
         "heading": "付款前，先確認你的訂單",
         "paragraphs": [
-          "推薦只在訂單從推薦連結開始時才算，連結要在付款前於 starlink.com 開啟。付款之後，或在第三方平台購買，都無法補上。打開連結不代表承諾任何事：你的地址會顯示屬於哪一種模式，30 天的歸還期就是試用的保險。獎勵會在服務滿兩個月後以帳單抵扣的方式入帳，不會降低設備價格。"
+          "推薦只在訂單從推薦連結開始時才算，連結要在付款前於 starlink.com 開啟。付款之後，或在第三方平台購買，都無法補上。打開連結不代表承諾任何事：你的地址會顯示屬於哪一種模式，30 天的歸還期就是試用的保險。獎勵會在付滿兩個完整計費週期後以帳單抵扣的方式入帳，金額以訂單頁顯示為準，不會降低設備價格。"
         ],
         "checklist": {
           "title": "付款前",
@@ -305111,7 +305109,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "常見問題",
         "bullets": [
-          "Starlink 有優惠碼嗎？沒有。Starlink 沒有優惠券：透過 Cecília 的推薦連結訂購的人，服務滿兩個月後會以帳單抵扣的方式獲得獎勵，推薦人獲得同樣金額。金額依國家而異，例如在馬來西亞是 RM180。",
+          "Starlink 有優惠碼嗎？沒有。Starlink 沒有優惠券：透過 Cecília 的推薦連結訂購的人，付滿兩個完整計費週期後會以帳單抵扣的方式獲得獎勵，推薦人獲得同樣金額。金額依國家而異，例如在馬來西亞是 RM180。",
           "Starlink 有合約嗎？依地址不同。馬來西亞的 100 Mbps 是購買設備，我們沒有看到合約期限；馬來西亞的 Max 是 0 元租賃；巴西的 Max 與墨西哥的 Standard 4 X 則綁 12 個月。請在訂購頁的設備一欄確認。",
           "Starlink 隨時可以取消嗎？可以在帳戶中提出取消，並在扣款日 00:00 UTC 前完成。如果你的訂單有合約，提前退出前請先看適用的條件。",
           "取消後要歸還硬體嗎？租賃設備的地區，取消時須歸還。購買設備的地區，則依 30 天歸還條款處理。",
@@ -305391,7 +305389,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink 在 Trustpilot 的 TrustScore 為 1.6，共 879 則評論，檔案尚未認領。整理近期一星與五星評論的內容。",
     "publishedAt": "2026年11月20日",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -305553,7 +305551,7 @@ const reviewsChunk2: unknown[] = [
           {
             "src": "/images/reviews/starlink/starlink-my-planos-100mbps-compra.webp",
             "alt": "馬來西亞吉隆坡的 Starlink 方案畫面：100 Mbps 每月 RM 135，Mini X 套件 RM 900（購買）",
-            "caption": "馬來西亞吉隆坡，100 Mbps 方案：月費與購買 Mini X 套件的價格。Starlink 的選擇器沒有中文介面，這裡以馬來西亞為例，說明值得存下的畫面。2026年11月23日查詢。",
+            "caption": "馬來西亞吉隆坡，100 Mbps 方案：月費與購買 Mini X 套件的價格。Starlink 的選擇器沒有中文介面，這裡以馬來西亞為例，說明值得存下的畫面。",
             "objectFit": "square",
             "aspectRatio": 0.9898
           },
@@ -305592,7 +305590,7 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "訂閱之前，請先確認網站與條款。如何辨認官方網站與冒用名稱的檔案，請見[Starlink 可靠嗎？](/zh-hant/reviews/starlink-trust-zh-hant)。",
           "開啟訂單不會讓你承擔任何義務：方案、價格、可用性與合約條件，要輸入地址後才會顯示。Starlink 的 30 天政策在訂單上說明，若在期限內取消並將套件完好退還，可獲退款；若是附合約的補貼套件，請確認 30 天後是否有費用。",
-          "[Starlink 推薦](/zh-hant/coupons/starlink)頁面有連結與計畫規則。推薦不是優惠券：獎勵在訂閱滿兩個月後以帳單抵免的形式入帳，優先、企業與商用方案不適用。"
+          "[Starlink 推薦](/zh-hant/coupons/starlink)頁面有連結與計畫規則。推薦不是優惠券：獎勵在付滿兩個完整計費週期後以帳單抵免的形式入帳，優先、企業與商用方案不適用。"
         ],
         "emphasis": "依表格數字，對地址上沒有其他好網路選擇的人來說，在 starlink.com 針對該地址確認方案、套件、稅金與合約之後再訂閱是合理的，因為 1.6 反映的多半是客服、帳單與價格的抱怨，而不是訊號品質。",
         "links": [
@@ -305606,7 +305604,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "常見問題",
         "bullets": [
-          "Starlink 有折扣碼嗎？沒有。Starlink 沒有優惠券：透過 Cecília 的推薦連結訂閱，訂閱滿兩個月後會以帳單抵免的形式獲得獎勵，推薦人也獲得相同金額。金額依國家而定，例如馬來西亞為 RM180。",
+          "Starlink 有折扣碼嗎？沒有。Starlink 沒有優惠券：透過 Cecília 的推薦連結訂閱，付滿兩個完整計費週期後會以帳單抵免的形式獲得獎勵，推薦人也獲得相同金額。金額依國家而定，例如馬來西亞為 RM180。",
           "Starlink 在 Trustpilot 的評分是多少？starlink.com 檔案的 TrustScore 為 1.6，共 879 則評論，其中 71% 是一星。",
           "為什麼分數這麼低？這個檔案未被認領，沒有付費方案、沒有評論邀請，公司也不回覆，所以主要匯集了遇到問題的人。在我們閱讀的最近 40 則一星評論中，客服、連線中斷、漲價與帳單是主要抱怨。",
           "我該看哪個 Starlink 檔案？請找網域為 starlink.com 的檔案。其他檔案名稱相近，但網域不同。",
@@ -305678,7 +305676,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "通过我们的推荐链接订阅符合条件的 Starlink 套餐，可获得账单抵扣。马来西亚的奖励为 RM180。付款前请确认订单上的金额。",
     "publishedAt": "2026年11月20日",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -305710,12 +305708,12 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-my-planos-100mbps-compra.webp",
           "alt": "吉隆坡地址的 Starlink 订购页，100 Mbps 套餐每月 RM 135，Mini X 购买价 RM 900",
-          "caption": "马来西亚吉隆坡：订购页的 100 Mbps 套餐，2026 年 11 月 23 日查询。Starlink 没有中文界面，此为英文页面的示例。",
+          "caption": "马来西亚吉隆坡：订购页的 100 Mbps 套餐。Starlink 没有中文界面，此为英文页面的示例。",
           "objectFit": "square",
           "aspectRatio": 0.9898
         },
         "comparisonTable": {
-          "caption": "2026 年 11 月 23 日在 starlink.com 读取的价格，未完成购买。推荐奖励不是结账时的折扣，而是服务满两个完整计费周期后才到账。",
+          "caption": "在 starlink.com 读取的价格，未完成购买。推荐奖励不是结账时的折扣，而是服务满两个完整计费周期后才到账。",
           "headers": [
             "在 starlink.com 读到的情况",
             "没有推荐链接",
@@ -305737,9 +305735,9 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "美国示例，Residential 100 Mbps（内华达）",
-              "每月 US$ 38.50，租用套件 US$ 0，今日付款 US$ 20 + 税",
+              "每月 US$ 55，租用套件 US$ 0，今日付款 US$ 21.52（含税费）",
               "同一笔订单 + US$ 100 抵扣",
-              "约等于 100 Mbps 套餐 2.6 个月的月费"
+              "约等于 100 Mbps 套餐 1.8 个月的月费"
             ]
           ]
         },
@@ -305829,7 +305827,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-order-referral-applied-en.webp",
           "alt": "Starlink 官网的订购页，出现 Referral Code Applied 提示，说明用此代码注册后你和朋友各可获得 100 美元，形式为现金或服务抵扣",
-          "caption": "已应用推荐链接的官网订购页（美国内华达的示例）。",
+          "caption": "来自此前一次促销的截图：已应用推荐链接的官网订购页（美国内华达的示例）。",
           "objectFit": "contain",
           "aspectRatio": 0.8747
         }
@@ -305910,15 +305908,15 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "黑色星期五优惠能同时用吗？",
+        "heading": "新客户促销能同时用吗？",
         "paragraphs": [
-          "推荐奖励是否和黑色星期五优惠同时显示，取决于地址。请先看[Starlink 黑色星期五的算法](/zh-hans/reviews/starlink-black-friday-zh-hans)，再用你的地址确认。",
+          "推荐奖励和新客户促销是两套机制，能否同时显示取决于地址：在面向新客户的活动里，部分地址的头几期月费会有折扣，见[当前优惠指南](/zh-hans/reviews/starlink-black-friday-zh-hans)，再用你的地址确认。",
           "在马来西亚的 Max 订单摘要里，Starlink 显示每月 RM 235、Hardware Rental 每月 RM 0、Rental Kit (Mini X) RM 0，今日付款 RM 89。如果你担心合约，也可以看看[Starlink 合约与取消指南](/zh-hans/reviews/starlink-cancel-zh-hans)和[Starlink 值得买吗](/zh-hans/reviews/starlink-worth-it-zh-hans)。"
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-my-order-summary-max-aluguel.webp",
           "alt": "马来西亚的 Starlink Max 订单摘要：每月 RM 235，Hardware Rental 每月 RM 0，Rental Kit (Mini X) RM 0，今日付款 RM 89",
-          "caption": "马来西亚：Max 套餐的订单摘要，2026 年 11 月 23 日查询（英文界面示例）。",
+          "caption": "马来西亚：Max 套餐的订单摘要（英文界面示例）。",
           "objectFit": "portrait",
           "aspectRatio": 0.8154
         }
@@ -305933,7 +305931,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "常见问题",
         "bullets": [
-          "Starlink 有折扣优惠券吗？没有。Starlink 没有优惠券：通过我们的推荐链接订阅，满两个月后可获得奖励，金额因国家而异（例如马来西亚为 RM180），默认以账单抵扣的形式发放，推荐人获得相同金额。",
+          "Starlink 有折扣优惠券吗？没有。Starlink 没有优惠券：通过我们的推荐链接订阅，付满两个完整计费周期后可获得奖励，金额因国家而异（例如马来西亚为 RM180），默认以账单抵扣的形式发放，推荐人获得相同金额。",
           "Starlink 推荐计划怎么运作？通过链接在 starlink.com 下单，确认推荐已应用，激活套件，并让符合条件的服务保持有效，满两个完整计费周期。",
           "Starlink 推荐奖励是多少？金额取决于你注册所在的国家，并显示在订单和账户里。在马来西亚是 RM180，以现金或服务抵扣的形式发放。请在付款前核对你自己的订单。",
           "奖励什么时候到账？帮助中心说明，发放最早可在激活后 60 天开始，前提是满足计划条件。",
@@ -306008,7 +306006,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink 2026 黑色星期五与网络星期一指南：对比美国、日本与马来西亚月费、套件租买方式及新客户推荐链接账单抵扣规则。",
     "publishedAt": "2026年11月20日",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -306020,7 +306018,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "Starlink 官网虽无中文界面，但我们在 2026 年 11 月 28 日未打开推荐链接的公开页面上核实了最新活动规则：美国（内华达州卡森城，11 月 28 日读取，黑五至网络星期一活动截至 2026 年 12 月 1 日 08:00 UTC／美西 11 月 30 日午夜）住宅前 6 个月享 50% 折扣，100 Mbps 月费 US$27.50＋套件租用 US$0（当日运费税费 US$21.52，另美国 Roam 页面 Mini 套件特价 US$99）；日本（东京站地址价格于 11 月 23 日读取，官网独立 50% 活动截至 11 月 30 日于 11 月 28 日确认）ホーム月费 ¥3,550＋租用 ¥0（当日运费 ¥3,000）；马来西亚（吉隆坡，11 月 23 日读取，无黑五折扣）Max 月费 RM 235（租用 RM 0，当日运费 RM 89），100 Mbps 月费 RM 135＋购买 Mini X RM 900。若通过推荐链接下单并按时付满两个完整计费周期，还可叠加新客户账单抵扣（如美国 US$100、日本 ¥7,000、马来西亚参考值 RM180，均以通过推荐链接打开的订单页在付款前实际显示的金额为准，且不抵扣首日运费或设备款）。",
+          "黑色星期五和网络星期一已于 2026 年 12 月 1 日结束，Starlink 随后另开了一档年终优惠：在选定地区，新客户的住宅方案前 6 个月月费减半，需在太平洋时间 12 月 26 日 23:59 前下单。我们的例子里，美国（内华达州卡森城）100 Mbps 优惠期月费 US$27.50，日本东京的ホーム是 ¥3,550（日本有自己的本地优惠，至 12 月 31 日），马来西亚（吉隆坡）不在优惠范围内，100 Mbps 月费 RM 135，另需购买 Mini X（RM 900），Max 月费 RM 235，设备租用 RM 0。通过我们的推荐链接下单、并按时付满两个完整计费周期后，还可获得新客户账单抵扣（美国 US$100、日本 ¥7,000、马来西亚 RM180），金额以订单页在付款前显示的为准，且不抵扣首日运费或设备款。",
           "请务必区分所在国家的促销截止时间与长期有效的 [Starlink 推荐计划](/zh-hans/coupons/starlink)。点击下方链接输入安装地址即可免费查看当地价格，无需填写银行卡；也可先阅读我们的 [Starlink Mini X 与 Mini 路由器实测](/zh-hans/reviews/starlink-mini-x-home-test-zh-hans)。"
         ],
         "links": [
@@ -306034,8 +306032,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "三个市场的订单：月费、套件和当天应付",
         "paragraphs": [
-          "对比三个国家时，必须把每个价格与对应国家、期限绑在一起看：在马来西亚（吉隆坡，11 月 23 日读取，无黑五折扣），100 Mbps 月费 RM 135、需花 RM 900 购买 Mini X（当天应付 RM 989），而 Max 月费 RM 235、套件 RM 0 租用（当天仅付运费 RM 89）。",
-          "在美国（内华达州卡森城，11 月 28 日读取，黑五至网络星期一前 6 个月 50% 折扣，截至 12 月 1 日 08:00 UTC），100 Mbps 前 6 个月为 US$27.50/月（第 7 个月起恢复标准价 US$55/月），200 Mbps 为 US$42.50/月（标准价 US$85），Max 为 US$65/月（标准价 US$130，含免费安装与可选 US$0 Mini 路由器），套件租用 US$0，当天应付 US$21.52：首日加前两期账单共先付 US$76.52；若通过推荐链接打开的订单页显示 US$100 抵扣，首年 12 个月净支出为 US$416.52（不用链接为 US$516.52）。在日本（东京，11 月 23 日读取订单价，本地活动截至 11 月 30 日），ホーム月费 ¥3,550（原价 ¥7,100），租用 ¥0，当天付运费 ¥3,000；若链接订单页显示 ¥7,000 奖励，则在付满两期后入账。"
+          "对比三个国家时，必须把每个价格与对应国家、期限绑在一起看：在马来西亚（吉隆坡，不在年终优惠范围内），100 Mbps 月费 RM 135、需花 RM 900 购买 Mini X（当天应付 RM 989），而 Max 月费 RM 235、套件 RM 0 租用（当天仅付运费 RM 89）。",
+          "在美国（内华达州卡森城，年终优惠：新客户前 6 个月 50% 折扣，太平洋时间 12 月 26 日 23:59 截止），100 Mbps 前 6 个月为 US$27.50/月（第 7 个月起恢复标准价 US$55/月），200 Mbps 为 US$42.50/月（标准价 US$85），Max 为 US$65/月（标准价 US$130，含免费安装与可选 US$0 Mini 路由器），套件租用 US$0，当天应付 US$21.52：首日加前两期账单共先付 US$76.52；若通过推荐链接打开的订单页显示 US$100 抵扣，首年 12 个月净支出为 US$416.52（不用链接为 US$516.52）。在日本（东京，本地优惠至 12 月 31 日），ホーム月费 ¥3,550（原价 ¥7,100），租用 ¥0，当天付运费 ¥3,000；若链接订单页显示 ¥7,000 奖励，则在付满两期后入账。"
         ],
         "comparisonTable": {
           "headers": [
@@ -306046,31 +306044,31 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
-              "马来西亚吉隆坡，100 Mbps（无黑五折扣）",
+              "马来西亚吉隆坡，100 Mbps（无优惠）",
               "RM 135/月",
               "购买 Mini X，RM 900",
               "当天 RM 989"
             ],
             [
-              "马来西亚吉隆坡，Max（无黑五折扣）",
+              "马来西亚吉隆坡，Max（无优惠）",
               "RM 235/月",
               "租用，RM 0",
               "当天 RM 89"
             ],
             [
-              "美国内华达州，100 Mbps（至 12/1 08:00 UTC）",
+              "美国内华达州，100 Mbps（年终优惠）",
               "前6月 US$27.50，第7月起 US$55",
               "租用，US$0",
               "当天 US$21.52 / 首年净 US$416.52（含 US$100 抵扣）"
             ],
             [
-              "日本东京，ホーム（本地活动至 11/30）",
+              "日本东京，ホーム（本地优惠）",
               "优惠价 ¥3,550（原价 ¥7,100）",
               "租用，¥0",
               "当天 ¥3,000（满两期抵 ¥7,000）"
             ]
           ],
-          "caption": "公开订购页数据（美国为 11 月 28 日黑五至网一实测；日本与马来西亚价格为 11 月 23 日读取，日本 11/30 活动于 11 月 28 日确认；推荐抵扣金额均以通过链接打开的订单页显示为准）。"
+          "caption": "公开订购页数据（美国为年终优惠价，日本为本地优惠价，马来西亚无优惠；推荐抵扣金额均以通过链接打开的订单页显示为准）。"
         },
         "simulator": {
           "title": "快速模拟",
@@ -306161,7 +306159,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-order-referral-applied-en.webp",
           "alt": "Starlink 官网的订单页面，显示 Referral Code Applied，说明用这个代码注册后你和朋友各获得 100 美元，形式为现金或服务抵扣",
-          "caption": "官网订单页，推荐链接已应用（美国示例，各国奖励金额不同）。",
+          "caption": "来自此前一次促销的截图：官网订单页，推荐链接已应用（美国示例，各国奖励金额不同）。",
           "aspectRatio": 0.8747,
           "objectFit": "contain"
         }
@@ -306175,7 +306173,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-my-planos-100mbps-compra.webp",
           "alt": "Starlink 马来西亚吉隆坡订单页，100 Mbps 月费 RM 135，Mini X 购买价 RM 900",
-          "caption": "马来西亚吉隆坡订单页：100 Mbps 月费 RM 135，套件购买 RM 900（当地无黑五折扣）。",
+          "caption": "马来西亚吉隆坡订单页：100 Mbps 月费 RM 135，套件购买 RM 900（当地无优惠）。",
           "aspectRatio": 0.9898,
           "objectFit": "square"
         }
@@ -306204,7 +306202,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "优惠结束以后：怎样守住价格",
         "paragraphs": [
-          "美国的 50% 住宅折扣仅限 2026 年 12 月 1 日 08:00 UTC（美西 11 月 30 日午夜）前下单的新客户，且只覆盖前 6 个月，第 7 个月起恢复标准月费（如内华达州 100 Mbps 恢复 US$55/月）；日本本地 50% 方案与设备活动则按日本页面截至 11 月 30 日执行。长期使用务必按标准月费核算。",
+          "黑色星期五的折扣已经结束。现在的年终优惠只给新客户，覆盖 100 Mbps、200 Mbps 和 Max（含设备租用）的前 6 个月，须在太平洋时间 12 月 26 日 23:59 前下单；在授权经销商买的套件，也要在期限内激活。第 7 个月起恢复标准月费（如内华达州 100 Mbps 恢复 US$55/月）；改成非住宅方案、暂停或取消服务，也会失去优惠价。日本的本地 50% 方案按日本页面执行，至 12 月 31 日。长期使用务必按标准月费核算。",
           "付款前，先把订单摘要截图保存下来，里面要有月费、套件那一行和推荐已应用的提示，再和第一张账单对照。如果账单对不上，在账户里提交支持请求并附上截图。"
         ]
       },
@@ -306212,7 +306210,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "推荐奖励怎么进入这笔账",
         "paragraphs": [
           "通过推荐链接订购后，订单里会出现“推荐码已应用”的提示。奖励要在服务满两个完整计费周期后发放，形式是账单抵扣，部分国家还提供现金。推荐人也会拿到同样的奖励。",
-          "详细规则见[Starlink 推荐链接的用法](/zh-hans/reviews/starlink-referral-zh-hans)。实际金额请在你的账户中确认。"
+          "详细规则见[Starlink 推荐链接的用法](/zh-hans/reviews/starlink-referral-zh-hans)。实际金额请在付款前于订单页确认。"
         ]
       },
       {
@@ -306247,13 +306245,13 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "常见问题",
         "bullets": [
-          "Starlink 有优惠码吗？没有。Starlink 不使用优惠码，新客户通过 Cecília 的推荐链接打开订单并在付款前看到绿色推荐提示后，按时付满两个完整计费周期可获账单抵扣（参考值：美国 US$100、日本 ¥7,000、马来西亚 RM180，概以通过链接打开的订单页实际显示金额为准），推荐人亦获同等金额。",
-          "黑色星期五到网络星期一各国有什么折扣？在美国、英国、加拿大、澳大利亚、欧洲及拉美等 12 个指定市场的选定地区，住宅新客户前 6 个月享 50% 月费折扣（美国内华达州 100 Mbps 为 US$27.50/月）；日本与韩国提供本地独立的方案与硬件 50% 折扣；马来西亚本次未记录黑五折扣。",
-          "推荐奖励能与 50% 折扣叠加吗？两者分属不同机制：促销折扣降低前几期月费，推荐抵扣则在付满两个完整计费周期后记入账单。由于我们 11 月 28 日的公开核查未打开推荐链接，请务必亲自从推荐链接进入并在付款前确认两项提示同时显示。",
-          "美国首年和抵扣前一共要付多少？以 11 月 28 日美国内华达州 100 Mbps 报价为例，首日 US$21.52 加前两期月费共先付 US$76.52；算上后 6 个月恢复 US$55 标准价，首年总计 US$516.52，若通过链接打开的订单页确认显示 US$100 抵扣，则首年净支出为 US$416.52。",
+          "Starlink 有优惠码吗？没有。Starlink 不使用优惠码，新客户通过 Cecília 的推荐链接打开订单并在付款前看到绿色推荐提示后，按时付满两个完整计费周期可获账单抵扣（参考值：美国 US$100、日本 ¥7,000、马来西亚 RM180，均以通过链接打开的订单页实际显示金额为准），推荐人亦获同等金额。",
+          "现在有什么优惠？黑色星期五和网络星期一已经结束。Starlink 现有一档年终优惠：在美国、英国、加拿大、澳大利亚、欧洲及拉美等约 20 个市场的选定地区，住宅新客户前 6 个月享 50% 月费折扣（美国内华达州 100 Mbps 为 US$27.50/月）；日本与韩国另有本地独立的 50% 优惠；马来西亚没有优惠。",
+          "推荐奖励能与 50% 折扣叠加吗？两者分属不同机制：促销折扣降低前几期月费，推荐抵扣则在付满两个完整计费周期后记入账单。由于我们的公开核查没有打开推荐链接，请务必亲自从推荐链接进入并在付款前确认两项提示同时显示。",
+          "美国首年和抵扣前一共要付多少？以美国内华达州 100 Mbps 报价为例，首日 US$21.52 加前两期月费共先付 US$76.52；算上后 6 个月恢复 US$55 标准价，首年总计 US$516.52，若通过链接打开的订单页确认显示 US$100 抵扣，则首年净支出为 US$416.52。",
           "套件是租还是买？因国家和套餐而异：美国和日本住宅订单为 0 元租用（取消须退回），马来西亚 100 Mbps 为购买 Mini X、Max 为租用。",
           "订购前能试用 30 天吗？可以。在付款到期日起 30 天内取消并完好退回设备，可获设备与首月费用退款。",
-          "优惠什么时候截止？欧美等市场的黑五至网络星期一前 6 个月 50% 折扣在网络星期一结束时截止（UTC 时间进入 12 月初的清晨），日本与韩国本地 50% 优惠截至 11 月底；而我们的推荐链接只要官方推荐计划存在就长期有效。"
+          "年终优惠什么时候截止？截止时间写在本文开头：美国等市场按官方规定的时间，日本与韩国的本地优惠各有自己的期限；而我们的推荐链接只要官方推荐计划存在就长期有效。"
         ]
       }
     ],
@@ -306266,7 +306264,7 @@ const reviewsChunk2: unknown[] = [
       "sponsored": true
     },
     "affiliate": "starlink",
-    "editorialNote": "价格读取自官方公开订购页（美国更新至 11 月 28 日，日本与马来西亚订单价读取于 11 月 23 日；11 月 28 日核查未打开推荐链接且未完成购买）。我们参加 Starlink 推荐计划，若你通过链接订购并符合规则，我们可能获得奖励。",
+    "editorialNote": "价格读取自官方公开订购页（核查时没有打开推荐链接，也没有完成购买）。我们参加 Starlink 推荐计划，若你通过链接订购并符合规则，我们可能获得奖励。",
     "relatedArticles": [
       {
         "slug": "starlink-mini-x-home-test-zh-hans"
@@ -306321,7 +306319,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink 值得买吗？除了看套餐与套件费用，也从当地光纤不稳定和备用宽带需求分析何时值得办理。",
     "publishedAt": "2026年11月20日",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -306347,7 +306345,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "12 个月要花多少",
         "paragraphs": [
-          "2026 年 11 月 23 日，我们读了马来西亚吉隆坡一个公开地址的订购页。Starlink 的选择菜单没有中文，中国大陆、台湾和香港也没有看到住宅直营销售，所以这里用马来西亚当例子：同一个地址同时出现购买和租赁两种硬件模式。价格因国家和地址而异，请在 starlink.com 输入你的地址，以订购页的数字为准。"
+          "我们读了马来西亚吉隆坡一个公开地址的订购页。Starlink 的选择菜单没有中文，中国大陆、台湾和香港也没有看到住宅直营销售，所以这里用马来西亚当例子：同一个地址同时出现购买和租赁两种硬件模式。价格因国家和地址而异，请在 starlink.com 输入你的地址，以订购页的数字为准。在面向新客户的活动里，部分地址的头几期月费会有折扣，见[当前优惠指南](/zh-hans/reviews/starlink-black-friday-zh-hans)。"
         ],
         "comparisonTable": {
           "headers": [
@@ -306376,7 +306374,7 @@ const reviewsChunk2: unknown[] = [
               "RM 89"
             ]
           ],
-          "caption": "订购页显示的价格，未计推荐奖励和税费。促销价能维持多久，请在你自己的订购页确认。"
+          "caption": "订购页显示的价格，未计推荐奖励和税费。标准价格没有固定期限，请在你自己的订购页确认。"
         },
         "simulator": {
           "title": "试算：每种情况要付多少",
@@ -306442,17 +306440,17 @@ const reviewsChunk2: unknown[] = [
               ],
               "totalLabel": "Max 比 100 Mbps 多出",
               "totalValue": "RM 300",
-              "note": "假设月费全年不变；实际促销价期限以订购页为准。"
+              "note": "假设月费全年不变；实际价格以订购页为准。"
             }
           ]
         },
         "postParagraphs": [
-          "先不含奖励算一遍，再看奖励能抵多少。通过我们的链接订阅，满两个月后可获得奖励，金额因国家而异（例如马来西亚为 RM180）。见[Starlink 推荐页面](/zh-hans/coupons/starlink)。"
+          "先不含奖励算一遍，再看奖励能抵多少。通过我们的链接订阅，付满两个完整计费周期后可获得奖励，金额因国家而异（例如马来西亚为 RM180）。见[Starlink 推荐页面](/zh-hans/coupons/starlink)。"
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-my-planos-100mbps-compra.webp",
           "alt": "Starlink 马来西亚吉隆坡官方订购页面，显示 100 Mbps 月费 RM 135 和 Mini X 购买价 RM 900",
-          "caption": "吉隆坡订购页（2026 年 11 月 23 日查询）：100 Mbps 月费和购买 Mini X。",
+          "caption": "吉隆坡订购页：100 Mbps 月费和购买 Mini X。",
           "objectFit": "square",
           "aspectRatio": 0.9898
         }
@@ -306540,14 +306538,14 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "合约、使用与客服方面的限制",
         "paragraphs": [
-          "超过 30 天退货观察期后，硬件归还规则和促销月费变动是最主要的合约限制。以马来西亚吉隆坡的订购页为例，虽然没有看到 12 个月合约，但 Max 套餐的租赁设备在取消时必须完好归还（100 Mbps 为购买 Mini X），而且中国大陆、台湾和香港目前未看到住宅直营销售、订购菜单也没有中文。此外，促销月费没有永久锁定价格的保证，付款前请务必截图保存订购摘要以便对照账单。",
+          "超过 30 天退货观察期后，硬件归还规则和月费变动是最主要的合约限制。以马来西亚吉隆坡的订购页为例，虽然没有看到 12 个月合约，但 Max 套餐的租赁设备在取消时必须完好归还（100 Mbps 为购买 Mini X），而且中国大陆、台湾和香港目前未看到住宅直营销售、订购菜单也没有中文。此外，月费没有永久锁定价格的保证，付款前请务必截图保存订购摘要以便对照账单。",
           "客服通道与日常运行条件同样存在明确限制。账单核对、取消服务与设备退回都需通过 Starlink 官网或应用内的账户处理，建议留存订单号、取消日期和工单编号。在信号方面，天线需要开阔无遮挡的天空视野，树枝和屋顶遮挡会导致断线；暴雨或风暴期间性能可能短暂下降，停电时若未配备 UPS 或便携储能电源，天线和路由器也会停止工作。关于客服和账单方面的用户反馈，可参见[Trustpilot 评价解读](/zh-hans/reviews/starlink-trustpilot-zh-hans)。"
         ]
       },
       {
         "heading": "常见问题",
         "bullets": [
-          "Starlink 有折扣优惠券吗？没有。Starlink 没有优惠券：通过我们的推荐链接订阅，满两个月后可获得奖励，金额因国家而异（例如马来西亚为 RM180），默认以账单抵扣的形式发放，推荐人获得相同金额。",
+          "Starlink 有折扣优惠券吗？没有。Starlink 没有优惠券：通过我们的推荐链接订阅，付满两个完整计费周期后可获得奖励，金额因国家而异（例如马来西亚为 RM180），默认以账单抵扣的形式发放，推荐人获得相同金额。",
           "在城市里值得买 Starlink 吗？值得，只要当地光纤经常掉线或实际网速远低于合同标准，在天空开阔的前提下就很适合作为替代或备用（我们也是因此办理的）；如果现有光纤便宜又稳定，费用上通常仍是光纤胜出。",
           "Starlink 比光纤好吗？在最高速度和延迟上，健康的光纤通常占优。在应对区域性故障和街上电缆被挖断的持续性上，Starlink 是独立于当地运营商的路径，有帮助。",
           "Starlink 适合玩游戏吗？请在你的地址测延迟和中断。Starlink 公布的典型范围只是通用参考。",
@@ -306622,7 +306620,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink 官网没有中文界面，设备有购买、租用和 12 个月合约三种模式。以马来西亚为例，并说明 30 天退款与取消步骤。",
     "publishedAt": "2026年11月20日",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -306635,7 +306633,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "快速回答",
         "paragraphs": [
           "[Starlink](/zh-hans/coupons/starlink) 没有一套全球通用的合约规则，设备条件因地址而不同，而且官方订购页没有简体中文版。我们看到三种模式：购买设备且没有合约期限，例如马来西亚的 100 Mbps；0 元租用设备、取消时须退回，例如马来西亚的 Max、美国、日本和欧洲；以及补贴设备但绑 12 个月合约并有提前解约费，例如巴西的 Max 和墨西哥的 Standard 4 X。各种模式都有 30 天的退回与退款期，请以你自己订单上的条款为准。",
-          "首次订阅符合条件的套餐可获得账单抵扣。以马来西亚为例，奖励为 RM180。请先打开我们的推荐链接，确认你的地址与奖励金额，然后保持套餐有效并按时付费满两个完整账单周期。"
+          "首次订阅符合条件的套餐可获得账单抵扣。以马来西亚为例，奖励为 RM180。请先打开我们的推荐链接，在订单页确认你的地址与奖励金额，然后保持套餐有效并按时付费满两个完整账单周期。"
         ],
         "links": [
           {
@@ -306649,20 +306647,20 @@ const reviewsChunk2: unknown[] = [
         "heading": "没有中文版，所以看你的地址",
         "paragraphs": [
           "Starlink 的语言菜单里没有简体中文，也没有繁体中文，而中国大陆、台湾和香港也没有普通的住宅订购页。想在海外使用的读者，会看到英文或当地语言的订购页，并由你输入的地址决定属于哪一种模式。",
-          "我们用同一个马来西亚地址（吉隆坡）演示两种模式，因为两者在同一页并排出现。2026 年 11 月 23 日，100 Mbps 方案每月 RM 135，设备 Mini X 要买，价格 RM 900。Max 方案每月 RM 235，硬件租用每月 RM 0，租用套件 Mini X 也是 RM 0，运费 RM 89。"
+          "我们用同一个马来西亚地址（吉隆坡）演示两种模式，因为两者在同一页并排出现。在这个地址上，100 Mbps 方案每月 RM 135，设备 Mini X 要买，价格 RM 900。Max 方案每月 RM 235，硬件租用每月 RM 0，租用套件 Mini X 也是 RM 0，运费 RM 89。"
         ],
         "images": [
           {
             "src": "/images/reviews/starlink/starlink-my-planos-100mbps-compra.webp",
             "alt": "Starlink 马来西亚吉隆坡的方案页：100 Mbps 每月 RM 135，Mini X 购买价 RM 900",
-            "caption": "吉隆坡，2026 年 11 月 23 日查看：100 Mbps 每月 RM 135，Mini X 购买 RM 900。",
+            "caption": "吉隆坡：100 Mbps 每月 RM 135，Mini X 购买 RM 900。",
             "objectFit": "square",
             "aspectRatio": 0.9898
           },
           {
             "src": "/images/reviews/starlink/starlink-my-order-summary-max-aluguel.webp",
             "alt": "Starlink 马来西亚的 Max 订单摘要：每月 RM 235、硬件租用 RM 0、租用套件 Mini X RM 0、运费 RM 89",
-            "caption": "吉隆坡订单摘要，2026 年 11 月 23 日查看：Max 每月 RM 235，租用套件 RM 0。",
+            "caption": "吉隆坡订单摘要：Max 每月 RM 235，租用套件 RM 0。",
             "objectFit": "portrait",
             "aspectRatio": 0.8154
           }
@@ -306676,7 +306674,7 @@ const reviewsChunk2: unknown[] = [
           "第三种是补贴设备加 12 个月合约。巴西的 Residencial Max 用 R$ 49 拿到 Mini X，页面写明 12 个月合约，提前解约费最高 R$ 1,099；墨西哥的 Standard 4 X 也有 12 个月期限，解约费最高 4,600 墨西哥比索。同一个国家也可能并排出现两种模式，例如巴西的 100 Mbps 买下 Mini X R$ 299，页面没有 12 个月的字样。"
         ],
         "comparisonTable": {
-          "caption": "各模式的例子取自 2026 年 11 月官方订购页，实际条款以你的地址为准。",
+          "caption": "各模式的例子取自官方订购页，实际条款以你的地址为准。",
           "headers": [
             "模式",
             "例子",
@@ -306748,13 +306746,13 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "优惠价与更换套餐",
         "paragraphs": [
-          "我们读到的几个国家的订购页，优惠是服务费减 30% 或减 50%，期限标示到 11 月底。取消、更换套餐或暂停后优惠价会怎样，以你自己订单里的条款为准，标准价格也可能调整。"
+          "按我们读到的条款，取消、暂停或改为非住宅套餐，可能让你失去优惠价；标准价格没有固定期限，也可能调整。在面向新客户的活动里，部分地址的头几期月费会有折扣，见[当前优惠指南](/zh-hans/reviews/starlink-black-friday-zh-hans)。"
         ]
       },
       {
         "heading": "付款前，先确认你的订单",
         "paragraphs": [
-          "推荐只在订单从推荐链接开始时才算，链接要在付款前于 starlink.com 打开。付款之后，或在第三方平台购买，都无法补上。打开链接不代表承诺任何事：你的地址会显示属于哪一种模式，30 天的退回期就是试用的保险。奖励会在服务满两个月后以账单抵扣的形式入账，不会降低设备价格。"
+          "推荐只在订单从推荐链接开始时才算，链接要在付款前于 starlink.com 打开。付款之后，或在第三方平台购买，都无法补上。打开链接不代表承诺任何事：你的地址会显示属于哪一种模式，30 天的退回期就是试用的保险。奖励会在服务付满两个完整计费周期后以账单抵扣的形式入账，金额以订单页为准，不会降低设备价格。"
         ],
         "checklist": {
           "title": "付款前",
@@ -306776,7 +306774,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "常见问题",
         "bullets": [
-          "Starlink 有优惠码吗？没有。Starlink 没有优惠券：通过 Cecília 的推荐链接订购的人，在服务满两个月后会以账单抵扣的形式获得奖励，推荐人获得同样的金额。金额因国家而异，例如在马来西亚是 RM180。",
+          "Starlink 有优惠码吗？没有。Starlink 没有优惠券：通过 Cecília 的推荐链接订购的人，在付满两个完整计费周期后会以账单抵扣的形式获得奖励，推荐人获得同样的金额。金额因国家而异，例如在马来西亚是 RM180。",
           "Starlink 有合约吗？因地址而异。马来西亚的 100 Mbps 是购买设备，我们没有看到合约期限；马来西亚的 Max 是 0 元租用；巴西的 Max 和墨西哥的 Standard 4 X 则绑 12 个月。请在订购页的设备一栏确认。",
           "取消 Starlink 有违约金吗？以你的订单页为准。巴西 Max 的订单写明提前解约费最高 R$ 1,099，墨西哥 Standard 4 X 最高 4,600 比索；租用和购买设备的页面我们没有看到违约金。",
           "Starlink 可以随时取消吗？可以在账户里提交，并在计费日 UTC 00:00 之前完成。如果订单里有合约条款，提前退出前请先核对。",
@@ -307050,7 +307048,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink 在 Trustpilot 的 TrustScore 为 1.6，共 879 条评价，主页尚未认领。整理近期一星和五星评价的内容。",
     "publishedAt": "2026年11月20日",
     "publishedAtISO": "2026-11-20",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -307212,7 +307210,7 @@ const reviewsChunk2: unknown[] = [
           {
             "src": "/images/reviews/starlink/starlink-my-planos-100mbps-compra.webp",
             "alt": "马来西亚吉隆坡的 Starlink 方案页面：100 Mbps 每月 RM 135，Mini X 套件 RM 900（购买）",
-            "caption": "马来西亚吉隆坡，100 Mbps 方案：月费和购买 Mini X 套件的价格。Starlink 的选择器没有中文界面，这里以马来西亚为例，说明值得保存的页面。2026年11月23日查询。",
+            "caption": "马来西亚吉隆坡，100 Mbps 方案：月费和购买 Mini X 套件的价格。Starlink 的选择器没有中文界面，这里以马来西亚为例，说明值得保存的页面。",
             "objectFit": "square",
             "aspectRatio": 0.9898
           },
@@ -307251,7 +307249,7 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "订阅之前，请先确认网站和条款。如何认出官方网站和冒用名称的主页，见[Starlink 可靠吗？](/zh-hans/reviews/starlink-trust-zh-hans)。",
           "打开订单不会让你承担任何义务：方案、价格、可用性和合同条件，要输入地址后才会显示。Starlink 的 30 天政策在订单上写明，若在期限内取消并将套件完好退还，可获退款；若是带合同的补贴套件，请确认 30 天后是否有费用。",
-          "[Starlink 推荐](/zh-hans/coupons/starlink)页面有链接和计划规则。推荐不是优惠券：奖励在订阅满两个月后以账单抵扣的形式到账，优先级、企业和商用方案不适用。"
+          "[Starlink 推荐](/zh-hans/coupons/starlink)页面有链接和计划规则。推荐不是优惠券：奖励在订阅付满两个完整计费周期后以账单抵扣的形式到账，优先级、企业和商用方案不适用。"
         ],
         "emphasis": "按表格里的数字，对地址上没有其他好网络选择的人来说，在 starlink.com 针对该地址确认方案、套件、税费和合同之后再订阅是合理的，因为 1.6 反映的多半是客服、账单和价格方面的抱怨，而不是信号质量。",
         "links": [
@@ -307265,7 +307263,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "常见问题",
         "bullets": [
-          "Starlink 有折扣码吗？没有。Starlink 没有优惠券：通过 Cecília 的推荐链接订阅，订阅满两个月后会以账单抵扣的形式获得奖励，推荐人也获得相同金额。金额取决于国家，例如马来西亚为 RM180。",
+          "Starlink 有折扣码吗？没有。Starlink 没有优惠券：通过 Cecília 的推荐链接订阅，订阅付满两个完整计费周期后会以账单抵扣的形式获得奖励，推荐人也获得相同金额。金额取决于国家，例如马来西亚为 RM180。",
           "Starlink 在 Trustpilot 的评分是多少？starlink.com 主页的 TrustScore 为 1.6，共 879 条评价，其中 71% 是一星。",
           "为什么分数这么低？这个主页未被认领，没有付费方案、没有评价邀请，公司也不回复，所以主要汇集了遇到问题的人。在我们阅读的最近 40 条一星评价中，客服、连接中断、涨价和账单是主要抱怨。",
           "我该看哪个 Starlink 主页？请找域名为 starlink.com 的主页。其他主页名称相近，但域名不同。",
@@ -326445,7 +326443,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "دليل عروض Starlink لعام 2026 بالعربية: مقارنة الباقات وشراء أو إيجار الجهاز في عُمان وقطر وأمريكا وأوروبا وشروط مكافأة رابط الإحالة.",
     "publishedAt": "21 نوفمبر 2026",
     "publishedAtISO": "2026-11-21",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -326457,7 +326455,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "الإجابة السريعة",
         "paragraphs": [
-          "يعمل موقع [Starlink](/ar/coupons/starlink) الرسمي بالعربية في عُمان (مسقط: الباقة المنزلية بـ 30 ر.ع. شهريًا بلا تعاقد مع شراء Standard 4 X بـ 160 ر.ع. أو Mini بـ 80 ر.ع.، دون خصم للجمعة البيضاء) وقطر (الدوحة: 220 ر.ق. شهريًا مع شراء Standard 4 X بـ 1,500 ر.ق.، دون خصم للجمعة البيضاء)، بينما أظهرت قراءتنا المحدثة في 28 نوفمبر 2026 لعرض الجمعة البيضاء حتى إثنين السايبر (ينتهي في 1 ديسمبر 2026 الساعة 08:00 UTC) خصم 50% لأول 6 أشهر للعملاء الجدد في مناطق مختارة بأمريكا (نيفادا: 27.50$ شهريًا لباقة 100 ميغابت مع إيجار 0$ وشحن 21.52$) وإسبانيا وفرنسا (17.50 يورو شهريًا لأول 6 أشهر مع إيجار 0 يورو وشحن 19 يورو).",
+          "انتهت الجمعة البيضاء يوم 1 ديسمبر 2026، لكن [Starlink](/ar/coupons/starlink) فتحت عرضًا منفصلًا لنهاية العام: في مناطق مختارة من دول مثل أمريكا وإسبانيا وفرنسا وإيطاليا وألمانيا وبريطانيا، يدفع العميل الجديد نصف الاشتراك الشهري لأول 6 أشهر في الباقات المنزلية إن اشترك حتى 26 ديسمبر 2026 الساعة 23:59 بتوقيت المحيط الهادئ (07:59 UTC يوم 27 ديسمبر). أما في مسقط والدوحة فلا يوجد عرض، فلا تتوقع خصمًا إن كنت في الخليج: السعر العادي 30 ر.ع. شهريًا في عُمان و220 ر.ق. في قطر.",
           "ومع رابط الإحالة الخاص بنا، يحصل العملاء الجدد المؤهلون بعد إتمام دورتَي فوترة مدفوعتين على رصيد فاتورة يختلف بحسب البلد (مثل 100$ في أمريكا، و45 يورو في إسبانيا وفرنسا وإيطاليا وألمانيا، وفي الخليج مرجع 160 ر.ق. في قطر و150 د.إ. في الإمارات و15 ر.ع. في عُمان — يُتأكد من القيمة في صفحة الطلب قبل الدفع). افحص عنوانك مجانًا من الرابط أدناه واطّلع أيضًا على [تجربتنا المنزلية لطبق Starlink Mini X مع الراوتر المصغّر](/ar/reviews/starlink-mini-x-home-test-ar)."
         ],
         "links": [
@@ -326471,8 +326469,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "الأسعار في عُمان وقطر وأمريكا وأوروبا",
         "paragraphs": [
-          "عند قراءة الأسعار يجب ربط كل رقم وموعد ببلده: في مسقط (عُمان، قراءة 23 نوفمبر دون خصم موسمي) تبلغ الباقة المنزلية 30 ر.ع. شهريًا مع شراء الجهاز (170 ر.ع. مستحقة اليوم مع Standard 4 X وشحن 10 ر.ع.، أو 90 ر.ع. مع Mini). وفي الدوحة (قطر، دون خصم موسمي) تبلغ باقة المنازل Lite نحو 220 ر.ق. شهريًا مع شراء Standard 4 X بـ 1,500 ر.ق. وشحن 80 ر.ق. (1,580 ر.ق. اليوم).",
-          "أما في الأسواق المشمولة رسميًا بعرض الجمعة البيضاء حتى إثنين السايبر (ينتهي في 1 ديسمبر 2026 الساعة 08:00 UTC)، فقد سجّلنا في 28 نوفمبر خصم 50% لأول 6 أشهر على الاشتراك فقط: في أمريكا (كارسون سيتي، نيفادا) تبلغ باقة 100 ميغابت 27.50$ شهريًا لأول 6 أشهر ثم 55$ بالسعر العادي مع جهاز مستأجر بـ 0$ و21.52$ شحنًا وضرائب اليوم (إجمالي الشحن وأول دورتين 76.52$ قبل وصول رصيد 100$، وصافي أول 12 شهرًا 416.52$ بعد الرصيد مقابل 516.52$ بدونه)؛ وفي إسبانيا وفرنسا (تيرويل وغيريه) تبلغ 17.50 يورو شهريًا لأول 6 أشهر ثم 35 يورو مع إيجار 0 يورو وشحن 19 يورو اليوم (54 يورو حتى الدورة الثانية، وصافي 12 شهرًا 289 يورو بعد رصيد 45 يورو مقابل 334 يورو بدونه)."
+          "عند قراءة الأسعار يجب ربط كل رقم ببلده: في مسقط (عُمان، دون عرض) تبلغ الباقة المنزلية 30 ر.ع. شهريًا مع شراء الجهاز (170 ر.ع. مستحقة اليوم مع Standard 4 X وشحن 10 ر.ع.، أو 90 ر.ع. مع Mini). وفي الدوحة (قطر، دون عرض) تبلغ باقة المنازل Lite نحو 220 ر.ق. شهريًا مع شراء Standard 4 X بـ 1,500 ر.ق. وشحن 80 ر.ق. (1,580 ر.ق. اليوم).",
+          "أما في المناطق المختارة المشمولة بعرض نهاية العام (حتى 26 ديسمبر 2026 الساعة 23:59 بتوقيت المحيط الهادئ)، فالخصم 50% لأول 6 أشهر على الاشتراك فقط: في أمريكا (كارسون سيتي، نيفادا) تبلغ باقة 100 ميغابت 27.50$ شهريًا لأول 6 أشهر ثم 55$ بالسعر العادي مع جهاز مستأجر بـ 0$ و21.52$ شحنًا وضرائب اليوم (إجمالي الشحن وأول دورتين 76.52$ قبل وصول رصيد 100$، وصافي أول 12 شهرًا 416.52$ بعد الرصيد مقابل 516.52$ بدونه)؛ وفي إسبانيا وفرنسا (مدريد وغيريه) تبلغ 17.50 يورو شهريًا لأول 6 أشهر ثم 35 يورو مع إيجار 0 يورو وشحن 19 يورو اليوم (54 يورو حتى الدورة الثانية، وصافي 12 شهرًا 289 يورو بعد رصيد 45 يورو مقابل 334 يورو بدونه). وفي الطلب يظهر رسم تركيب منفصل للباقة 100 ميغابت: 99$ في نيفادا و172 يورو في مدريد، أما باقة Max فتركيبها مجاني في البلدين."
         ],
         "comparisonTable": {
           "headers": [
@@ -326495,19 +326493,19 @@ const reviewsChunk2: unknown[] = [
               "اليوم 1,580 ر.ق."
             ],
             [
-              "أمريكا (نيفادا)، 100 ميغابت (حتى 1 ديسمبر 08:00 UTC)",
+              "أمريكا (نيفادا)، 100 ميغابت (عرض نهاية العام حتى 26 ديسمبر)",
               "27.50$ لأول 6 أشهر ثم 55$",
               "إيجار بـ 0$",
               "اليوم 21.52$ / سنة صافية 416.52$ (برصيد 100$)"
             ],
             [
-              "إسبانيا وفرنسا، 100 ميغابت (حتى 1 ديسمبر 08:00 UTC)",
+              "إسبانيا وفرنسا، 100 ميغابت (عرض نهاية العام حتى 26 ديسمبر)",
               "17.50 يورو لأول 6 أشهر ثم 35 يورو",
               "إيجار بـ 0 يورو",
               "اليوم 19 يورو / سنة صافية 289 يورو (برصيد 45 يورو)"
             ]
           ],
-          "caption": "مقارنة صفحات الطلب حسب البلد (تحديث أمريكا وأوروبا في 28 نوفمبر لخصم 50% لمدة 6 أشهر؛ عُمان وقطر بالسعر العادي)."
+          "caption": "مقارنة صفحات الطلب حسب البلد (عرض نهاية العام: خصم 50% لمدة 6 أشهر في مناطق مختارة بأمريكا وأوروبا؛ عُمان وقطر بالسعر العادي)."
         },
         "simulator": {
           "title": "حاسبة سريعة",
@@ -326534,7 +326532,7 @@ const reviewsChunk2: unknown[] = [
               "note": "بلا تعاقد وبتجربة 30 يومًا، ويُطلب مستند هوية بصورة بعد الطلب."
             },
             {
-              "label": "أمريكا أو إسبانيا/فرنسا مع الرابط (100 ميغابت)",
+              "label": "أمريكا أو إسبانيا/فرنسا مع الرابط (100 ميغابت، عرض نهاية العام)",
               "lines": [
                 {
                   "label": "أمريكا (نيفادا): شحن 21.52$ + أول دورتين (27.50$×2)",
@@ -326632,7 +326630,7 @@ const reviewsChunk2: unknown[] = [
         },
         "links": [
           {
-            "label": "تحقّق عبر رابط الإحالة من عرض الجمعة البيضاء وتجربة 30 يومًا لعنوانك",
+            "label": "تحقّق عبر رابط الإحالة من عرض نهاية العام وتجربة 30 يومًا لعنوانك",
             "href": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
             "sponsored": true
           }
@@ -326641,7 +326639,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "بعد انتهاء العرض: كيف تحمي سعرك",
         "paragraphs": [
-          "بحسب لائحة عرض الجمعة البيضاء الرسمية من Starlink، يسري خصم 50% لأول 6 أشهر في أمريكا وبريطانيا وكندا وأستراليا وإسبانيا وفرنسا وإيطاليا وألمانيا والبرازيل والمكسيك وتشيلي حتى 1 ديسمبر 2026 الساعة 08:00 UTC، ثم يعود السعر العادي بدءًا من الشهر السابع (بينما تُشغّل اليابان وكوريا الجنوبية عرضًا محليًا منفصلًا بنسبة 50% على الباقة والجهاز حتى نهاية نوفمبر، ولا يسري خصم موسمي في عُمان وقطر).",
+          "انتهت الجمعة البيضاء في 1 ديسمبر 2026 الساعة 08:00 UTC، وفتحت Starlink عرضًا منفصلًا لنهاية العام: خصم 50% على الاشتراك لأول 6 أشهر للعملاء الجدد في مناطق مختارة من أستراليا والنمسا وبلجيكا والبرازيل وكندا وكولومبيا وكرواتيا وفرنسا وألمانيا واليونان وإيطاليا والمكسيك ونيوزيلندا والنرويج وبيرو وبولندا وإسبانيا والسويد وبريطانيا وأمريكا (عدا ألاسكا)، حتى 26 ديسمبر 2026 الساعة 23:59 بتوقيت المحيط الهادئ. ويسري على باقات 100 و200 وMax المنزلية، مع الإيجار أو مع جهاز من موزّع معتمد يُفعَّل خلال المدة، ثم يعود السعر العادي من الشهر السابع. ومن ينتقل إلى باقة غير منزلية أو يوقف الخدمة أو يلغيها يفقد السعر المخفض. ولا يشمل العرض عُمان ولا قطر، ولليابان وكوريا الجنوبية عرض محلي منفصل حتى 31 ديسمبر.",
           "قبل الدفع احفظ لقطة شاشة لملخص الطلب تُظهر السعر وسطر الجهاز وإشعار الإحالة، وقارنها بفاتورتك الأولى. وإذا لم تتطابق، افتح طلب دعم من حسابك وأرفق اللقطة."
         ]
       },
@@ -326685,17 +326683,17 @@ const reviewsChunk2: unknown[] = [
         "heading": "الأسئلة الشائعة",
         "bullets": [
           "هل لدى Starlink كود خصم؟ لا. لا توجد قسيمة نصية: عبر رابط الإحالة الخاص بـ Cecília يحصل المشترك الجديد المؤهل بعد دورتين شهريتين مدفوعتين على رصيد فاتورة بحسب البلد (مثل 160 ر.ق. في قطر و150 د.إ. في الإمارات و15 ر.ع. في عُمان و100$ في أمريكا و45 يورو في إسبانيا وفرنسا، شريطة ظهور القيمة في الطلب المفتوح عبر الرابط قبل الدفع)، وينال المُحيل القيمة نفسها.",
-          "ما عرض الجمعة البيضاء وإثنين السايبر حسب البلد؟ في المناطق المختارة بأمريكا وأوروبا (إسبانيا وفرنسا وإيطاليا وألمانيا وبريطانيا) تحصل الباقات المنزلية الجديدة على خصم 50% لأول 6 أشهر مع جهاز مستأجر بـ 0، بينما لم نسجّل خصمًا موسميًا في عُمان وقطر حيث يُشترى الجهاز بالسعر العادي.",
-          "هل تجتمع الإحالة مع خصم 50%؟ يعملان كبندين مستقلين: الخصم يخفض أول ست فواتير شهرية، ورصيد الإحالة يُضاف بعد سداد دورتين كاملتين عبر الرابط. وبما أن قراءتنا السعرية بتاريخ 28 نوفمبر أُجريت دون فتح رابط الإحالة، تحقّق بنفسك من ظهور الخصم والإشعار الأخضر للمكافأة في طلبك المفتوح من الرابط قبل السداد.",
-          "كم أدفع قبل وصول الرصيد وخلال 12 شهرًا؟ في نيفادا بأمريكا لباقة 100 ميغابت يُدفع 76.52$ خلال الشحن وأول شهرين قبل نزول رصيد 100$، ويبلغ صافي السنة الأولى 416.52$ بعد عودة السعر العادي 55$ في النصف الثاني؛ وفي إسبانيا وفرنسا يُدفع 54 يورو قبل رصيد 45 يورو ويبلغ صافي السنة 289 يورو.",
+          "ما العرض الحالي حسب البلد؟ انتهت الجمعة البيضاء وإثنين السايبر، وتقدّم Starlink الآن عرضًا منفصلًا لنهاية العام: في مناطق مختارة بأمريكا وأوروبا (إسبانيا وفرنسا وإيطاليا وألمانيا وبريطانيا) تحصل الباقات المنزلية الجديدة على خصم 50% لأول 6 أشهر مع جهاز مستأجر بـ 0، بينما لا يوجد عرض في عُمان وقطر حيث يُشترى الجهاز بالسعر العادي.",
+          "هل تجتمع الإحالة مع خصم عرض نهاية العام؟ يعملان كبندين مستقلين: الخصم يخفض أول ست فواتير شهرية، ورصيد الإحالة يُضاف بعد سداد دورتين كاملتين عبر الرابط. وبما أن قراءتنا السعرية أُجريت دون فتح رابط الإحالة، تحقّق بنفسك من ظهور الخصم والإشعار الأخضر للمكافأة في طلبك المفتوح من الرابط قبل السداد.",
+          "كم أدفع قبل وصول الرصيد وخلال 12 شهرًا؟ في نيفادا بأمريكا لباقة 100 ميغابت يُدفع 76.52$ خلال الشحن وأول دورتين قبل نزول رصيد 100$، ويبلغ صافي السنة الأولى 416.52$ بعد عودة السعر العادي 55$ في النصف الثاني؛ وفي إسبانيا وفرنسا يُدفع 54 يورو قبل رصيد 45 يورو ويبلغ صافي السنة 289 يورو.",
           "هل الجهاز مجاني؟ في عُمان وقطر يُشترى الجهاز فيبقى ملكك، أما في أمريكا وغرب أوروبا فهو إيجار بـ 0 مقدمًا و0 شهريًا تجب إعادته سليمًا عند الإلغاء.",
           "هل تتوفر تجربة 30 يومًا؟ نعم، إلغاء الخدمة وإعادة الجهاز سليمًا خلال 30 يومًا يتيح استرداد المبلغ المدفوع.",
-          "متى ينتهي العرض؟ ينتهي خصم 50% لمدة ستة أشهر في أمريكا وأوروبا فور انتهاء إثنين السايبر (صباح أول ديسمبر بتوقيت UTC)، في حين يظل رابط الإحالة فعالًا طوال العام ما دام برنامج إحالة Starlink الرسمي قائمًا."
+          "متى ينتهي العرض؟ ينتهي عرض نهاية العام (خصم 50% لمدة ستة أشهر) في الموعد المذكور في بداية هذا الدليل، أما الجمعة البيضاء فقد انتهت. ويظل رابط الإحالة فعالًا ما دام برنامج إحالة Starlink الرسمي قائمًا."
         ]
       }
     ],
     "cta": {
-      "text": "سواء كنت تطلب في عُمان أو قطر أو في أسواق أمريكا وأوروبا المشمولة بعرض الجمعة البيضاء إلى إثنين السايبر، يحصل العملاء الجدد المؤهلون عبر رابط الإحالة بعد سداد دورتَي فوترة كاملتين على رصيد فاتورة رهنًا بالقيمة المعروضة في الطلب المفتوح عبر الرابط قبل الدفع. فحص العنوان مجاني ولا يطلب بطاقة دفع.",
+      "text": "سواء كنت تطلب في عُمان أو قطر أو في أسواق أمريكا وأوروبا المشمولة بعرض نهاية العام، يحصل العملاء الجدد المؤهلون عبر رابط الإحالة بعد سداد دورتَي فوترة كاملتين على رصيد فاتورة رهنًا بالقيمة المعروضة في الطلب المفتوح عبر الرابط قبل الدفع. فحص العنوان مجاني ولا يطلب بطاقة دفع.",
       "label": "افتح رابط الإحالة الرسمي وتحقّق من سعر عنوانك",
       "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
       "sponsored": true
@@ -326758,7 +326756,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink في عُمان وقطر: الجهاز يُشترى وبدون تعاقد، مع تجربة 30 يومًا. اعرف الأسعار والاسترداد وطريقة الإلغاء من حسابك.",
     "publishedAt": "21 نوفمبر 2026",
     "publishedAtISO": "2026-11-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -326784,7 +326782,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "عُمان: الجهاز مشترى وبدون تعاقد",
         "paragraphs": [
-          "في صفحة الطلب بالعربية التي قرأناها في 23 نوفمبر 2026 لعنوان في مسقط، كانت باقة «المنازل» بسعر OMR 30 شهريًا، وتحتها عبارة «بدون تعاقد، فترة تجريبية 30 يومًا». لا يوجد إيجار للجهاز: تختار بين Standard 4 X بـ OMR 160 وMini بـ OMR 80.",
+          "في صفحة الطلب بالعربية التي قرأناها لعنوان في مسقط، كانت باقة «المنازل» بسعر OMR 30 شهريًا، وتحتها عبارة «بدون تعاقد، فترة تجريبية 30 يومًا». لا يوجد إيجار للجهاز: تختار بين Standard 4 X بـ OMR 160 وMini بـ OMR 80.",
           "في ملخص الطلب ظهر Standard 4 X بـ OMR 160، والشحن OMR 10، والإجمالي OMR 170. ومع Mini يصبح الإجمالي OMR 90. ولم نرَ مدة تعاقد أو رسم إلغاء في الصفحة التي قرأناها.",
           "يطلب الموقع بعد الطلب وثيقة هوية بصورة ورقم هاتف يبدأ بـ +968، ولا يقبل إلا بطاقة صادرة في إحدى دول الخليج: عُمان أو البحرين أو الكويت أو قطر أو السعودية أو الإمارات."
         ],
@@ -326792,14 +326790,14 @@ const reviewsChunk2: unknown[] = [
           {
             "src": "/images/reviews/starlink/starlink-ar-planos-oma.webp",
             "alt": "صفحة باقات Starlink بالعربية لمسقط في عُمان: باقة المنازل بـ 30 ر.ع. شهريًا وجهاز Standard 4 X بـ 160 ر.ع. وعبارة بدون تعاقد",
-            "caption": "مسقط، عُمان، بتاريخ 23 نوفمبر 2026: المنازل بـ ٣٠ ر.ع. شهريًا وStandard 4 X بـ ١٦٠ ر.ع.",
+            "caption": "مسقط، عُمان: المنازل بـ ٣٠ ر.ع. شهريًا وStandard 4 X بـ ١٦٠ ر.ع.",
             "objectFit": "portrait",
             "aspectRatio": 0.7414
           },
           {
             "src": "/images/reviews/starlink/starlink-ar-resumo-oma.webp",
             "alt": "ملخص طلب Starlink بالعربية في عُمان: OMR 30 شهريًا وStandard 4 X بـ OMR 160 والشحن OMR 10 والإجمالي OMR 170",
-            "caption": "ملخص الطلب في عُمان بتاريخ 23 نوفمبر 2026: OMR 30 شهريًا، وOMR 160 للجهاز، وOMR 10 للشحن، والإجمالي OMR 170.",
+            "caption": "ملخص الطلب في عُمان: OMR 30 شهريًا، وOMR 160 للجهاز، وOMR 10 للشحن، والإجمالي OMR 170.",
             "objectFit": "square",
             "aspectRatio": 1.0392
           }
@@ -326857,13 +326855,13 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "السعر الترويجي وتغيير الباقة",
         "paragraphs": [
-          "قد يتوقف السعر الترويجي عند الإلغاء أو تغيير الباقة أو إيقاف الخدمة، وتفاصيل ذلك في شروط طلبك. راجعها قبل أي تغيير، فالسعر العادي للباقة قد يتغير."
+          "في حملات العملاء الجدد، قد تحصل بعض العناوين على خصم على أول فواتير شهرية: راجع [دليل العرض الحالي](/ar/reviews/starlink-black-friday-ar). وقد يتوقف السعر الترويجي عند الإلغاء أو إيقاف الخدمة أو الانتقال إلى باقة غير منزلية، وتفاصيل ذلك في شروط طلبك. راجعها قبل أي تغيير، فالسعر العادي للباقة قد يتغير."
         ]
       },
       {
         "heading": "قبل الدفع: راجع طلبك",
         "paragraphs": [
-          "لا تُحتسب الإحالة إلا إذا بدأ الطلب من رابط إحالة فُتح قبل الدفع وفي starlink.com. بعد الدفع، أو عند الشراء من متجر وسيط، لا يمكن إضافتها. فتح الرابط لا يلزمك بشيء: عنوانك يُظهر أي نموذج ينطبق عليك، والثلاثون يومًا تغطي التجربة. يظهر رصيد الإحالة في الفاتورة بعد شهرين من الاشتراك ولا يخفض سعر الجهاز."
+          "لا تُحتسب الإحالة إلا إذا بدأ الطلب من رابط إحالة فُتح قبل الدفع وفي starlink.com. بعد الدفع، أو عند الشراء من متجر وسيط، لا يمكن إضافتها. فتح الرابط لا يلزمك بشيء: عنوانك يُظهر أي نموذج ينطبق عليك، والثلاثون يومًا تغطي التجربة. يظهر رصيد الإحالة في الفاتورة بعد دورتين شهريتين مدفوعتين كاملتين، ويُؤكَّد المبلغ في الطلب، ولا يخفض سعر الجهاز."
         ],
         "checklist": {
           "title": "قبل الدفع",
@@ -326886,7 +326884,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "الأسئلة الشائعة",
         "bullets": [
-          "هل لدى Starlink كود خصم؟ لا. لا يوجد كوبون من Starlink: عبر رابط الإحالة الخاص بـ Cecília، يحصل المشترك بعد شهرين من الاشتراك على مكافأة كرصيد في الفاتورة، ويحصل من أحال على المبلغ نفسه. تختلف القيمة بحسب البلد، ومثالها ر.ق. 160 في قطر ود.إ. 150 في الإمارات.",
+          "هل لدى Starlink كود خصم؟ لا. لا يوجد كوبون من Starlink: عبر رابط الإحالة الخاص بـ Cecília، يحصل المشترك بعد دورتين شهريتين مدفوعتين كاملتين على مكافأة كرصيد في الفاتورة، ويحصل من أحال على المبلغ نفسه. تختلف القيمة بحسب البلد، ومثالها ر.ق. 160 في قطر ود.إ. 150 في الإمارات.",
           "هل لدى Starlink عقد؟ في صفحة الطلب بالعربية لعُمان وقطر ظهرت عبارة «بدون تعاقد». وفي بعض البلدان قد يأتي جهاز مدعوم مع مدة التزام 12 شهرًا، فتأكد من الشروط في ملخص طلبك.",
           "كم رسم إلغاء Starlink؟ لم نرَ رسم إلغاء مبكر في صفحات عُمان وقطر. راجع ملخص طلبك قبل أن تؤكد الإلغاء.",
           "هل الجهاز مشترى أم مستأجر في عُمان؟ مشترى: Standard 4 X بـ OMR 160 أو Mini بـ OMR 80، والشحن OMR 10. وفي أماكن أخرى مثل الولايات المتحدة يُستأجر الجهاز ويُعاد عند الإلغاء.",
@@ -326959,7 +326957,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "افتح طلب Starlink عبر رابطنا لتحصل على رصيد الإحالة: ر.ق. 160 في قطر ود.إ. 150 في الإمارات، ويظهر المبلغ في طلبك قبل الدفع.",
     "publishedAt": "21 نوفمبر 2026",
     "publishedAtISO": "2026-11-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -326991,12 +326989,12 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-ar-planos-oma.webp",
           "alt": "صفحة طلب Starlink بالعربية لعنوان في مسقط: باقة المنازل بـ 30 ر.ع. شهريًا وجهاز Standard 4 X بـ 160 ر.ع.",
-          "caption": "مسقط، سلطنة عُمان: صفحة الطلب بالعربية، استُعلم عنها في 23 نوفمبر 2026.",
+          "caption": "مسقط، سلطنة عُمان: صفحة الطلب بالعربية.",
           "objectFit": "portrait",
           "aspectRatio": 0.7414
         },
         "comparisonTable": {
-          "caption": "أسعار قُرئت على starlink.com في 23 نوفمبر 2026 دون إتمام أي عملية شراء. المكافأة ليست خصمًا عند الدفع، بل تصل بعد دورتين شهريتين كاملتين.",
+          "caption": "أسعار عادية دون خصم قُرئت على starlink.com دون إتمام أي عملية شراء. المكافأة ليست خصمًا عند الدفع، بل تصل بعد دورتين شهريتين كاملتين.",
           "headers": [
             "الحالة التي قرأناها على starlink.com",
             "بدون رابط الإحالة",
@@ -327012,9 +327010,9 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "الولايات المتحدة (مثال)، Residential 100 Mbps (نيفادا)",
-              "38.50$ شهريًا + إيجار الجهاز 0$، ويُدفع اليوم 20$ مع الضرائب",
+              "55$ شهريًا + إيجار الجهاز 0$، ويُدفع اليوم 21.52$ مع الضرائب",
               "الطلب نفسه + رصيد 100$",
-              "نحو 2.6 شهر من الباقة"
+              "نحو 1.8 شهر من الباقة"
             ]
           ]
         },
@@ -327046,12 +327044,12 @@ const reviewsChunk2: unknown[] = [
               "label": "الولايات المتحدة + رابط الإحالة (مثال)",
               "lines": [
                 {
-                  "label": "إيجار الجهاز (Starlink V5 + Router Mini)",
+                  "label": "إيجار الجهاز (Starlink V5)",
                   "value": "0$، يُعاد عند الإلغاء"
                 },
                 {
-                  "label": "الاشتراك الشهري (خصم 30%)",
-                  "value": "38.50$ شهريًا"
+                  "label": "الاشتراك الشهري",
+                  "value": "55$ شهريًا"
                 },
                 {
                   "label": "مكافأة الإحالة بعد دورتين مدفوعتين",
@@ -327060,7 +327058,7 @@ const reviewsChunk2: unknown[] = [
                 }
               ],
               "totalLabel": "المكافأة مقارنة بالاشتراك الشهري",
-              "totalValue": "نحو 2.6 شهر",
+              "totalValue": "نحو 1.8 شهر",
               "note": "تصل المكافأة لاحقًا ولا تخفض ما تدفعه اليوم."
             },
             {
@@ -327185,15 +327183,15 @@ const reviewsChunk2: unknown[] = [
         ]
       },
       {
-        "heading": "وماذا عن عرض الجمعة البيضاء؟",
+        "heading": "العروض الترويجية ورصيد الإحالة",
         "paragraphs": [
-          "خصم الجمعة البيضاء على باقات الخدمة ومكافأة الإحالة سطران منفصلان تتحقق منهما في الطلب. اطّلع على [حسابات الجمعة البيضاء من Starlink](/ar/reviews/starlink-black-friday-ar) وانظر عرض عنوانك.",
+          "في حملات العملاء الجدد، قد تحصل بعض العناوين على خصم على أول فواتير شهرية: اطّلع على [دليل العرض الحالي](/ar/reviews/starlink-black-friday-ar). ورصيد الإحالة بند منفصل يصل بعد دورتين مدفوعتين، أما الخصم فيظهر في الطلب.",
           "في ملخص الطلب بمسقط، عرضت Starlink باقة المنازل بـ 30 ر.ع. شهريًا وجهاز Standard 4 X بـ 160 ر.ع. وشحنًا بـ 10 ر.ع.، فيكون المستحق اليوم 170 ر.ع. وإذا كان الالتزام هو ما يقلقك، فاقرأ [دليل العقد والإلغاء في Starlink](/ar/reviews/starlink-cancel-ar) و[هل Starlink تستحق؟](/ar/reviews/starlink-worth-it-ar)."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-ar-resumo-oma.webp",
           "alt": "ملخص طلب Starlink بالعربية في مسقط: 30 ر.ع. شهريًا، جهاز Standard 4 X بـ 160 ر.ع.، شحن 10 ر.ع.، والإجمالي 170 ر.ع.",
-          "caption": "مسقط: ملخص الطلب بالعربية، استُعلم عنه في 23 نوفمبر 2026.",
+          "caption": "مسقط: ملخص الطلب بالعربية.",
           "objectFit": "square",
           "aspectRatio": 1.0392
         }
@@ -327208,7 +327206,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "الأسئلة الشائعة",
         "bullets": [
-          "هل لدى Starlink كوبون خصم؟ لا. ليس لدى Starlink كوبون: عبر رابط الإحالة الخاص بنا، يحصل المشترك على مكافأة بعد شهرين من الاشتراك، ويعتمد المبلغ على البلد (مثلًا ر.ق. 160 في قطر ود.إ. 150 في الإمارات)، وتُصرف افتراضيًا رصيدًا على الفاتورة، ويحصل المحيل على المبلغ نفسه.",
+          "هل لدى Starlink كوبون خصم؟ لا. ليس لدى Starlink كوبون: عبر رابط الإحالة الخاص بنا، يحصل المشترك على مكافأة بعد دورتين شهريتين مدفوعتين كاملتين، ويعتمد المبلغ على البلد (مثلًا ر.ق. 160 في قطر ود.إ. 150 في الإمارات)، وتُصرف افتراضيًا رصيدًا على الفاتورة، ويحصل المحيل على المبلغ نفسه.",
           "كيف تعمل إحالة Starlink؟ قدّم الطلب على starlink.com عبر الرابط. تأكد من ظهور الإحالة مطبّقة، وفعّل الجهاز، وأبقِ الخدمة فعّالة ومسددة لدورتين شهريتين كاملتين.",
           "كم تساوي إحالة Starlink؟ يعتمد المبلغ على البلد الذي تسجّل فيه ويظهر في طلبك: ر.ق. 160 في قطر، د.إ. 150 في الإمارات، د.أ. 30 في الأردن، ر.ع. 15 في عُمان، د.ب. 15 في البحرين، د.ك. 15 في الكويت، ويحصل المحيل على المبلغ نفسه.",
           "متى تصل مكافأة إحالة Starlink؟ يذكر مركز المساعدة أن الصرف قد يبدأ بعد 60 يومًا من التفعيل، إذا استوفت الإحالة شروط البرنامج.",
@@ -327283,7 +327281,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink على Trustpilot: تقييم TrustScore بقيمة 1.6 من 879 مراجعة على صفحة غير مُطالَب بها. ماذا تقول المراجعات الحديثة بنجمة وبخمس نجوم.",
     "publishedAt": "21 نوفمبر 2026",
     "publishedAtISO": "2026-11-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -327309,7 +327307,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "التقييم وكيف تتوزع النجوم",
         "paragraphs": [
-          "قرأنا صفحة Starlink Development العامة في 23 نوفمبر 2026."
+          "قرأنا صفحة Starlink Development العامة."
         ],
         "comparisonTable": {
           "headers": [
@@ -327358,7 +327356,7 @@ const reviewsChunk2: unknown[] = [
               "0% (لا ردّ على أي من 464)"
             ]
           ],
-          "caption": "Trustpilot، صفحة starlink.com، قُرئت في 23 نوفمبر 2026."
+          "caption": "Trustpilot، صفحة starlink.com."
         },
         "metrics": {
           "items": [
@@ -327445,7 +327443,7 @@ const reviewsChunk2: unknown[] = [
           {
             "src": "/images/reviews/starlink/starlink-ar-planos-oma.webp",
             "alt": "شاشة خطط Starlink لمسقط في سلطنة عُمان: خطة المنازل بسعر 30 ر.ع. في الشهر وجهاز Standard 4 X بسعر 160 ر.ع.",
-            "caption": "مسقط، خطة المنازل: السعر الشهري وسعر شراء جهاز Standard 4 X. نموذج لشاشة تستحق أن تحفظها. اطّلعنا عليها في 23 نوفمبر 2026.",
+            "caption": "مسقط، خطة المنازل: السعر الشهري وسعر شراء جهاز Standard 4 X. نموذج لشاشة تستحق أن تحفظها.",
             "objectFit": "portrait",
             "aspectRatio": 0.7414
           },
@@ -327484,7 +327482,7 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "قبل أن تشترك، تحقق من الموقع والشروط. طريقة التعرف على الموقع الرسمي والصفحات التي تستخدم الاسم في [هل Starlink موثوقة؟](/ar/reviews/starlink-trust-ar).",
           "فتح الطلب لا يُلزمك بشيء: الخطة والسعر والتوافر وشروط العقد لا تظهر إلا بعد أن تُدخل عنوانك. تنص سياسة الـ30 يومًا لدى Starlink على استرداد المبلغ إن ألغيت وأعدت المعدات سليمة خلال هذه المدة، كما يوضح طلبك؛ وفي المعدات المدعومة المرتبطة بعقد تحقق من وجود رسوم بعد الـ30 يومًا.",
-          "صفحة [إحالة Starlink](/ar/coupons/starlink) فيها الرابط وقواعد البرنامج. الإحالة ليست قسيمة: تصل المكافأة رصيدًا في الفاتورة بعد شهرين من الاشتراك، ولا تستحقها خطط الأولوية والمؤسسات والتجارية."
+          "صفحة [إحالة Starlink](/ar/coupons/starlink) فيها الرابط وقواعد البرنامج. الإحالة ليست قسيمة: تصل المكافأة رصيدًا في الفاتورة بعد دورتين شهريتين مدفوعتين كاملتين، ولا تستحقها خطط الأولوية والمؤسسات والتجارية."
         ],
         "emphasis": "بحسب أرقام الجدول، لمن لا يملك خيار إنترنت جيدًا آخر في عنوانه، يبدو الاشتراك معقولًا بعد التحقق على starlink.com من الخطة والمعدات والضرائب والعقد لذلك العنوان، لأن الرقم 1.6 يعكس شكاوى الدعم والفوترة والسعر أكثر مما يعكس جودة الإشارة.",
         "links": [
@@ -327498,7 +327496,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "الأسئلة الشائعة",
         "bullets": [
-          "هل لدى Starlink رمز خصم؟ لا. ليس لدى Starlink قسيمة: عبر رابط إحالة Cecília يحصل المشترك بعد شهرين من الاشتراك على مكافأة رصيدًا في الفاتورة، ويحصل من أحال على المبلغ نفسه. يعتمد المبلغ على البلد، وهو مثلًا ر.ق. 160 في قطر ود.إ. 150 في الإمارات.",
+          "هل لدى Starlink رمز خصم؟ لا. ليس لدى Starlink قسيمة: عبر رابط إحالة Cecília يحصل المشترك بعد دورتين شهريتين مدفوعتين كاملتين على مكافأة رصيدًا في الفاتورة، ويحصل من أحال على المبلغ نفسه. يعتمد المبلغ على البلد، وهو مثلًا ر.ق. 160 في قطر ود.إ. 150 في الإمارات.",
           "ما تقييم Starlink على Trustpilot؟ تحمل صفحة starlink.com تقييم TrustScore بقيمة 1.6 من 879 مراجعة، منها 71% بنجمة واحدة.",
           "لماذا التقييم منخفض إلى هذا الحد؟ الصفحة غير مُطالَب بها، بلا خطة مدفوعة ولا دعوات لكتابة المراجعات ولا ردود من الشركة، فتجمع في الغالب من واجهوا مشكلة. وفي قراءتنا لأحدث 40 مراجعة بنجمة واحدة تصدّرت الشكاوى الدعم وانقطاع الاتصال وزيادات الأسعار والفوترة.",
           "أي صفحة Starlink أتحقق منها؟ ابحث عن الصفحة التي نطاقها starlink.com. غيرها يستخدم الاسم بنطاقات مختلفة.",
@@ -327771,7 +327769,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "هل تستحق Starlink الاشتراك حتى مع وجود ألياف؟ تحليل استقرار الشبكة والخط الاحتياطي وأسعار الباقات في الأسواق العربية وغيرها.",
     "publishedAt": "21 نوفمبر 2026",
     "publishedAtISO": "2026-11-21",
-    "updatedAt": "2026-11-23",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -327797,7 +327795,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "كم تكلّف الباقات",
         "paragraphs": [
-          "في 23 نوفمبر 2026 قرأنا صفحات الطلب العامة بالعربية لعنوانين: مسقط في عُمان والدوحة في قطر. في السوقين يُشترى الجهاز بدل استئجاره، وتظهر عبارة «بدون تعاقد» مع فترة تجريبية مدتها 30 يومًا، ويُطلب مستند هوية بصورة بعد الطلب. للمقارنة أضفنا ولاية نيفادا الأمريكية، حيث الجهاز مستأجر بـ 0$."
+          "قرأنا صفحات الطلب العامة بالعربية لعنوانين: مسقط في عُمان والدوحة في قطر. في السوقين يُشترى الجهاز بدل استئجاره، وتظهر عبارة «بدون تعاقد» مع فترة تجريبية مدتها 30 يومًا، ويُطلب مستند هوية بصورة بعد الطلب. للمقارنة أضفنا ولاية نيفادا الأمريكية، حيث الجهاز مستأجر بـ 0$. وفي حملات العملاء الجدد، قد تحصل بعض العناوين على خصم على أول فواتير شهرية: راجع [دليل العرض الحالي](/ar/reviews/starlink-black-friday-ar)."
         ],
         "comparisonTable": {
           "headers": [
@@ -327824,13 +327822,13 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "الولايات المتحدة (نيفادا، للمقارنة)",
-              "100 ميغابت: 38.50$، و200 ميغابت: 59.50$، وMax: 91$",
+              "100 ميغابت: 55$، و200 ميغابت: 85$، وMax: 130$",
               "إيجار بـ 0$",
-              "20$ + ضرائب",
-              "20$ + ضرائب"
+              "21.52$ مع الضرائب",
+              "21.52$ مع الضرائب"
             ]
           ],
-          "caption": "الأسعار كما ظهرت في صفحات الطلب الرسمية، قبل أي مكافأة إحالة. لم نسجّل مدة بقاء السعر الشهري، فتحقق منها في طلبك."
+          "caption": "الأسعار العادية دون خصم كما ظهرت في صفحات الطلب الرسمية، قبل أي مكافأة إحالة. قد يتغير السعر الشهري، فتحقق منه في طلبك."
         },
         "simulator": {
           "title": "المحاكي: ما الذي يتطلبه كل سيناريو",
@@ -327901,13 +327899,13 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "في الولايات المتحدة يختلف النموذج: الجهاز مستأجر بـ 0$ مقدمًا، والباقات 38.50$ و59.50$ و91$ شهريًا مع خصم 30% في مناطق محددة، وتبقى أسعار النهاية 55$ و85$ و130$ بلا مدة ثابتة معلنة. لذلك لا تحكم على المبلغ قبل أن تدخل عنوانك.",
-          "احسب التكلفة أولًا قبل المكافأة. عبر رابطنا يحصل المشترك على مكافأة بعد شهرين من الاشتراك، ويعتمد المبلغ على البلد (مثلًا ر.ق. 160 في قطر ود.إ. 150 في الإمارات). اطّلع على [صفحة إحالة Starlink](/ar/coupons/starlink)."
+          "في الولايات المتحدة يختلف النموذج: الجهاز مستأجر بـ 0$ مقدمًا، والباقات 55$ و85$ و130$ شهريًا بلا مدة ثابتة معلنة. لذلك لا تحكم على المبلغ قبل أن تدخل عنوانك.",
+          "احسب التكلفة أولًا قبل المكافأة. عبر رابطنا يحصل المشترك على مكافأة بعد دورتين شهريتين مدفوعتين كاملتين، ويعتمد المبلغ على البلد (مثلًا ر.ق. 160 في قطر ود.إ. 150 في الإمارات). اطّلع على [صفحة إحالة Starlink](/ar/coupons/starlink)."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-ar-planos-oma.webp",
           "alt": "صفحة الطلب الرسمية لـ Starlink في مسقط بعُمان تعرض باقة المنازل بـ 30 ر.ع. شهريًا وجهاز Standard 4 X بـ 160 ر.ع.",
-          "caption": "صفحة الطلب في مسقط، اطُّلع عليها في 23/11/2026: المنازل بـ 30 ر.ع. شهريًا وجهاز Standard 4 X بـ 160 ر.ع.",
+          "caption": "صفحة الطلب في مسقط: المنازل بـ 30 ر.ع. شهريًا وجهاز Standard 4 X بـ 160 ر.ع.",
           "objectFit": "portrait",
           "aspectRatio": 0.7414
         }
@@ -327995,19 +327993,19 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "القيود العملية وشروط العقد والدعم",
         "paragraphs": [
-          "بعد انتهاء الفترة التجريبية البالغة 30 يومًا، تبقى شروط الجهاز وإمكانية تغيّر الأسعار الشهرية أبرز القيود التعاقدية. في عُمان وقطر يُشترى الجهاز دون مدة تعاقد معلنة مع طلب مستند هوية بصورة بعد الطلب، بينما في الولايات المتحدة (نيفادا في المقارنة أعلاه) يُستأجر الجهاز بـ 0$ ويجب إعادته سليمًا عند الإلغاء. كما أن الأسعار الشهرية الترويجية ليست مضمونة لمدة ثابتة ولا يوجد تثبيت دائم للسعر، لذا احتفظ بلقطة شاشة لملخص الطلب قبل الدفع لمقارنتها بكل فاتورة.",
+          "بعد انتهاء الفترة التجريبية البالغة 30 يومًا، تبقى شروط الجهاز وإمكانية تغيّر الأسعار الشهرية أبرز القيود التعاقدية. في عُمان وقطر يُشترى الجهاز دون مدة تعاقد معلنة مع طلب مستند هوية بصورة بعد الطلب، بينما في الولايات المتحدة (نيفادا في المقارنة أعلاه) يُستأجر الجهاز بـ 0$ ويجب إعادته سليمًا عند الإلغاء. كما أن السعر الشهري قد يتغير مع الوقت ولا يوجد تثبيت دائم للسعر، لذا احتفظ بلقطة شاشة لملخص الطلب قبل الدفع لمقارنتها بكل فاتورة.",
           "وفي الدعم الفني والتشغيل اليومي توجد قيود واضحة أيضًا. تُدار طلبات الدعم وتعديل الفواتير والإلغاء وإرجاع الجهاز عبر حسابك على موقع Starlink أو داخل التطبيق، لذلك احتفظ برقم الطلب وتاريخ الإلغاء ورقم التذكرة عند مراجعة أي فاتورة. ومن الناحية التشغيلية، يحتاج الطبق إلى سماء مفتوحة تمامًا لأن الأغصان والأسطح تسبب انقطاعات، كما يتأثر الأداء مؤقتًا بالمطر الغزير جدًا أو العواصف ويتوقف الاتصال عند انقطاع الكهرباء دون جهاز UPS أو محطة طاقة. وللاطلاع على آراء المستخدمين حول الدعم والفواتير، راجع [قراءتنا لمراجعات Trustpilot](/ar/reviews/starlink-trustpilot-ar)."
         ]
       },
       {
         "heading": "الأسئلة الشائعة",
         "bullets": [
-          "هل لدى Starlink كوبون خصم؟ لا. ليس لدى Starlink كوبون: عبر رابط الإحالة الخاص بنا، يحصل المشترك على مكافأة بعد شهرين من الاشتراك، ويعتمد المبلغ على البلد (مثلًا ر.ق. 160 في قطر ود.إ. 150 في الإمارات)، وتُصرف افتراضيًا رصيدًا على الفاتورة، ويحصل المحيل على المبلغ نفسه.",
+          "هل لدى Starlink كوبون خصم؟ لا. ليس لدى Starlink كوبون: عبر رابط الإحالة الخاص بنا، يحصل المشترك على مكافأة بعد دورتين شهريتين مدفوعتين كاملتين، ويعتمد المبلغ على البلد (مثلًا ر.ق. 160 في قطر ود.إ. 150 في الإمارات)، وتُصرف افتراضيًا رصيدًا على الفاتورة، ويحصل المحيل على المبلغ نفسه.",
           "هل تستحق Starlink الاشتراك في المدينة؟ نعم، عندما تنقطع الألياف المحلية كثيرًا أو تقدّم سرعة أقل بكثير مما تدفع مقابله بشرط وجود سماء مفتوحة (وهذا ما حدث معنا)؛ أما إن كانت الألياف لديك رخيصة ومستقرة فهي تفوز عادةً في التكلفة.",
           "هل Starlink أفضل من الألياف؟ في أقصى سرعة وزمن الاستجابة تتفوق الألياف السليمة عادةً. وفي الاستمرارية أمام الأعطال المحلية والكابلات المقطوعة في الشارع تفيد Starlink لأنها مسار مستقل عن المزوّد المحلي.",
           "هل Starlink جيدة للألعاب؟ اختبر زمن الاستجابة والانقطاعات في عنوانك. فالنطاق النموذجي الذي تنشره Starlink مرجع عام.",
           "هل Starlink غير محدودة؟ تعلن Starlink عن بيانات غير محدودة في باقات المنازل. تحقق في طلبك من حدود السرعة للباقة المعروضة.",
-          "كم تكلّف Starlink شهريًا؟ في مسقط كانت باقة المنازل بـ 30 ر.ع. شهريًا، وفي الدوحة باقة المنازل Lite بـ 220 ر.ق. شهريًا، وفي نيفادا 38.50$ لباقة 100 ميغابت و59.50$ لباقة 200 ميغابت و91$ لباقة Max. ويتغير السعر بحسب العنوان.",
+          "كم تكلّف Starlink شهريًا؟ في مسقط كانت باقة المنازل بـ 30 ر.ع. شهريًا، وفي الدوحة باقة المنازل Lite بـ 220 ر.ق. شهريًا، وفي نيفادا 55$ لباقة 100 ميغابت و85$ لباقة 200 ميغابت و130$ لباقة Max. ويتغير السعر بحسب العنوان.",
           "هل يمكن استخدام Starlink كاحتياطي للألياف؟ نعم. مع راوتر Dual-WAN يدعم failover تتولى Starlink الاتصال عند انقطاع الألياف، ومن دونه يمكنك تبديل الشبكة يدويًا. تحقق من دعم Starlink مما يحتاجه طرازك لوضع bypass."
         ]
       }
@@ -340608,7 +340606,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Site oficial Starlink ou Mercado Livre, Amazon e Magalu? Veja onde libera R$ 200 de bônus (45 € em Portugal), aluguel gratuito e 30 dias sem bloqueio.",
     "publishedAt": "24 de novembro de 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/starlink/starlink-site-oficial-ou-mercado-livre-varejo-hero-pt-v2.webp",
@@ -340619,7 +340617,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "Para a maioria dos novos assinantes, pedir direto em starlink.com pelo link de indicação compensa mais do que comprar no Mercado Livre, Amazon, Magalu ou loja física. Só o site oficial libera o crédito de indicação na fatura após dois ciclos pagos, traz aluguel gratuito em mercados elegíveis ou oferta por endereço e unifica a devolução em 30 dias."
+          "Para a maioria dos novos assinantes, pedir direto em starlink.com pelo link de indicação compensa mais do que comprar no Mercado Livre, Amazon, Magalu ou loja física. Só o site oficial dá R$ 200 de crédito na fatura depois de dois ciclos pagos (45 € em Portugal) e junta kit e serviço na mesma devolução de 30 dias."
         ],
         "links": [
           {
@@ -340632,19 +340630,19 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Site oficial ou loja e marketplace: o que muda de verdade",
         "paragraphs": [
-          "A diferença entre pedir em starlink.com pelo link de indicação e comprar uma antena no Mercado Livre, na Amazon, no Magazine Luiza (Magalu) ou numa loja de Portugal vai além da vitrine. No site oficial, o endereço digitado define se há oferta local para o kit e para o plano: em Alto Paraíso de Goiás, por exemplo, o Residencial 100 Mbps apareceu a R$ 132,30 por mês com o Mini X a R$ 299 (sem contrato de 12 meses), enquanto o Max trouxe o kit a R$ 49 com contrato de 12 meses, multa de rescisão de até R$ 1.099 e instalação profissional incluída.",
-          "Já em Lisboa, Portugal, o mesmo site mostrou aluguer do hardware por 0 € nos planos 100 Mbps (24,50 €/mês), 200 Mbps (31,50 €/mês) e Max (45,50 €/mês), com envio de 20 € hoje e devolução obrigatória do equipamento se cancelar. Na Avenida Paulista, em São Paulo, o endereço estava em pré-venda com depósito de R$ 275 para o kit Standard 4 X de R$ 2.400. No varejo comum, você compra o equipamento avulso fora dessas ofertas por CEP e ainda fica sem o bônus da indicação.",
+          "A diferença entre pedir em starlink.com pelo link de indicação e comprar uma antena no Mercado Livre, na Amazon, no Magazine Luiza (Magalu) ou numa loja de Portugal vai além da vitrine. No site oficial, o endereço digitado define o preço do kit e do plano. Em campanhas para novos clientes, alguns endereços têm desconto nas primeiras mensalidades: veja o [guia da oferta atual](/reviews/black-friday-starlink). Nos endereços consultados, em Alto Paraíso de Goiás, o Residencial 100 Mbps sai por R$ 189 por mês com o Mini X a R$ 299 (sem contrato de 12 meses), e o Max sai por R$ 249 com o kit a R$ 49, contrato de 12 meses, multa de rescisão de até R$ 1.099 e instalação profissional incluída.",
+          "Já em Lisboa, o mesmo site mostrou aluguer do hardware por 0 € nos planos 100 Mbps (35 €/mês), 200 Mbps (45 €/mês) e Max (65 €/mês), com envio de 20 € hoje e devolução obrigatória do equipamento se cancelar. Na Avenida Paulista, em São Paulo, o 100 Mbps saiu por R$ 207,90 por mês com o Mini X a R$ 299, e o Max por R$ 273,90 com o kit a R$ 49 e contrato de 12 meses. No varejo comum, você compra o equipamento avulso fora dessas ofertas por CEP e ainda fica sem o bônus da indicação.",
           "Vale um cuidado na conta: o crédito de R$ 200 no Brasil (ou 45 € em Portugal) nunca reduz o preço do kit na tela do pedido. Você paga o mesmo valor do site oficial hoje e, depois de manter os dois primeiros ciclos mensais ativos e pagos em dia, o crédito entra na fatura seguinte (ou em dinheiro pela Stripe onde a conta oferecer)."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-br-planos-100mbps-alto-paraiso.webp",
           "alt": "Tela oficial da Starlink para Alto Paraíso de Goiás com o plano Residencial 100 Mbps a R$ 132,30 por mês e o Mini X a R$ 299",
-          "caption": "Alto Paraíso de Goiás em starlink.com: o kit Mini X a R$ 299 no 100 Mbps e as ofertas por endereço só aparecem no pedido oficial.",
+          "caption": "Captura de uma promoção anterior, em Alto Paraíso de Goiás: o kit Mini X a R$ 299 no 100 Mbps. As ofertas por endereço só aparecem no pedido oficial.",
           "objectFit": "contain",
           "aspectRatio": 0.9653
         },
         "comparisonTable": {
-          "caption": "Comparação estrutural com base nas regras e telas públicas de starlink.com consultadas em 24 de novembro de 2026, sem preços de terceiros.",
+          "caption": "Comparação estrutural com base nas regras e telas públicas de starlink.com, sem preços de terceiros.",
           "headers": [
             "Critério",
             "starlink.com pelo link de indicação",
@@ -340659,7 +340657,7 @@ const reviewsChunk2: unknown[] = [
               "Não entra"
             ],
             [
-              "Aluguel 0 € (Portugal) ou oferta por CEP (Brasil)",
+              "Aluguel 0 € (Portugal) ou kit com desconto no pedido (Brasil)",
               "Sim, definido pelo endereço no pedido",
               "Não: compra apenas o kit avulso",
               "Não"
@@ -340695,8 +340693,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "R$ 299, sem contrato de 12 meses"
                 },
                 {
-                  "label": "Mensalidade promocional (cheia R$ 189/mês)",
-                  "value": "R$ 132,30/mês com os 30% de novembro"
+                  "label": "Mensalidade do 100 Mbps (Alto Paraíso, GO)",
+                  "value": "R$ 189/mês"
                 },
                 {
                   "label": "Crédito pelo link após 2 ciclos pagos",
@@ -340716,8 +340714,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "0 € hoje (devolve se cancelar)"
                 },
                 {
-                  "label": "Envio e mensalidade (cheia 35 €/mês)",
-                  "value": "20 € de envio + 24,50 €/mês"
+                  "label": "Envio e mensalidade (100 Mbps)",
+                  "value": "20 € de envio + 35 €/mês"
                 },
                 {
                   "label": "Crédito pelo link após 2 ciclos pagos",
@@ -340803,7 +340801,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-pedido-indicacao-aplicada.webp",
           "alt": "Tela do pedido oficial em starlink.com mostrando o aviso verde de código de indicação aplicado com R$ 200 de recompensa",
-          "caption": "Aviso verde de indicação aplicada na coluna do pedido em starlink.com; essa confirmação só existe no site oficial.",
+          "caption": "Captura de uma promoção anterior: aviso verde de indicação aplicada na coluna do pedido em starlink.com; essa confirmação só existe no site oficial.",
           "objectFit": "contain",
           "aspectRatio": 0.9901
         }
@@ -340893,7 +340891,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Buy Starlink on starlink.com or at Best Buy, Amazon and Currys? See where $100 US or £40 UK bill credit, $0 rental and 30-day returns apply.",
     "publishedAt": "November 24, 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -340905,7 +340903,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quick answer",
         "paragraphs": [
-          "For most new subscribers, ordering directly on starlink.com via a referral link beats buying at Best Buy, Home Depot, Amazon, Walmart, Currys or John Lewis. Only the official site unlocks the referral bill credit after two paid cycles, offers free hardware rental at eligible addresses and keeps returns and cancellation in one 30-day flow."
+          "For most new subscribers, ordering directly on starlink.com via a referral link beats buying at Best Buy, Home Depot, Amazon, Walmart, Currys or John Lewis. Only the official site unlocks the referral bill credit ($100 in the US, £40 in the UK) after two full paid billing cycles, to be confirmed on your order, offers free hardware rental at eligible addresses and keeps returns and cancellation in one 30-day flow."
         ],
         "links": [
           {
@@ -340918,19 +340916,19 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "What actually changes between starlink.com and retail stores",
         "paragraphs": [
-          "Walking into Best Buy, Home Depot, Lowe's or Currys—or ordering on Amazon—feels familiar, yet the financial terms differ sharply from ordering directly on starlink.com. On the official US order page we checked for Nevada, all three Residential tiers (100 Mbps at $38.50/mo, 200 Mbps at $59.50/mo and Max at $91/mo under the 30% promo) came with $0 upfront hardware and $0 monthly kit rental, leaving only $20 plus taxes due today (plus optional $99 professional installation on 100 Mbps, already $0 on 200 Mbps and Max).",
-          "In the UK (Westminster, London), starlink.com likewise offered £0 upfront and £0/mo hardware rental across 100 Mbps (£40/mo), 200 Mbps (£60/mo) and Max (£80/mo), with £19 shipping due today. At retail stores, by contrast, you buy the physical hardware outright at the store price without access to the $0 / £0 rental flow—and without the referral reward.",
+          "Walking into Best Buy, Home Depot, Lowe's or Currys—or ordering on Amazon—feels familiar, yet the financial terms differ sharply from ordering directly on starlink.com. The address you enter sets the kit and plan price. In campaigns for new customers, some addresses get a discount on the first monthly bills; see our [current offer guide](/en/reviews/starlink-black-friday-deal). On the official US order page we checked for Carson City, Nevada, all three Residential tiers (100 Mbps at $55/mo, 200 Mbps at $85/mo and Max at $130/mo) came with $0 upfront hardware and $0 monthly kit rental, leaving only $21.52 due today (plus optional professional installation: $99 on 100 Mbps, $49 on 200 Mbps and $0 on Max).",
+          "In the UK (Exeter), starlink.com likewise offered £0 upfront and £0/mo hardware rental across 100 Mbps (£40/mo), 200 Mbps (£60/mo) and Max (£80/mo), with £19 due today. At retail stores, by contrast, you buy the physical hardware outright at the store price without access to the $0 / £0 rental flow—and without the referral reward.",
           "One key detail: the $100 US (or £40 UK) referral reward never reduces the checkout price of a kit. It lands as an invoice credit (or cash where eligible) only after your subscription stays active and paid on time for two full monthly billing cycles."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-us-planos-nevada-100mbps.webp",
           "alt": "Official Starlink Nevada order screen showing Residential 100 Mbps at $38.50/mo with $0 upfront rental hardware",
-          "caption": "Nevada order screen on starlink.com: $0 upfront hardware rental and regional plan pricing appear only on the official checkout.",
+          "caption": "Order screen from an earlier promotion in Nevada: $0 upfront hardware rental and local plan pricing appear only on the official checkout.",
           "objectFit": "contain",
           "aspectRatio": 0.7159
         },
         "comparisonTable": {
-          "caption": "Structural comparison based on starlink.com public order screens and help center rules checked on November 24, 2026; no third-party store prices cited.",
+          "caption": "Structural comparison based on starlink.com public order screens and help center rules; no third-party store prices cited.",
           "headers": [
             "Factor",
             "starlink.com via referral link",
@@ -340951,7 +340949,7 @@ const reviewsChunk2: unknown[] = [
               "No"
             ],
             [
-              "Professional installation option / $0 on 200+ & Max (US) or Max (UK; £74 on 200 Mbps)",
+              "Professional installation option: $0 on Max and $49 on 200 Mbps (US); £74 on 100 and 200 Mbps, free on Max (UK)",
               "Included or selectable right in checkout",
               "Not bundled with the retail box",
               "No"
@@ -340977,12 +340975,12 @@ const reviewsChunk2: unknown[] = [
               "label": "starlink.com US (100 Mbps) + link",
               "lines": [
                 {
-                  "label": "Starlink V5 + Router Mini rental (Nevada)",
+                  "label": "Starlink V5 rental (Carson City)",
                   "value": "$0 upfront, return hardware if you cancel"
                 },
                 {
-                  "label": "Shipping & service plan (standard $55/mo)",
-                  "value": "$20 + taxes today; $38.50/mo promo"
+                  "label": "Shipping & service plan (100 Mbps)",
+                  "value": "$21.52 today; $55/mo"
                 },
                 {
                   "label": "Referral credit after 2 paid cycles",
@@ -340991,14 +340989,14 @@ const reviewsChunk2: unknown[] = [
                 }
               ],
               "totalLabel": "What you pay on the order",
-              "totalValue": "$20 + taxes today; after 2 paid cycles, $100 returns as bill credit",
+              "totalValue": "$21.52 today; after 2 paid cycles, $100 returns as bill credit",
               "note": "The $100 reward is credited after two paid monthly cycles; it does not discount the day-one checkout."
             },
             {
               "label": "starlink.com UK (100 Mbps) + link",
               "lines": [
                 {
-                  "label": "Mini Rental + Router Mini (London)",
+                  "label": "Standard 4 rental (Exeter)",
                   "value": "£0 upfront, return hardware if you cancel"
                 },
                 {
@@ -341072,7 +341070,7 @@ const reviewsChunk2: unknown[] = [
         "checklist": {
           "title": "Five checks before paying for your Starlink kit",
           "items": [
-            "I entered my service address on starlink.com via the referral link to check $0 rental and local promo pricing before browsing stores.",
+            "I entered my service address on starlink.com via the referral link to check $0 rental and the monthly price at my address before browsing stores.",
             "I confirmed the green Referral Code Applied badge appeared on the order summary before entering payment details.",
             "If buying at Walmart, Amazon or another marketplace, I verified the seller is the official Starlink shop on the authorized list.",
             "I rejected any used or open-box dish without proof that the previous owner released it after the 90- or 120-day transfer lock.",
@@ -341089,7 +341087,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-order-referral-applied-en.webp",
           "alt": "Official starlink.com order screen showing the green Referral Code Applied confirmation badge and $100 reward notice",
-          "caption": "Green Referral Code Applied confirmation on starlink.com; this tracking badge exists only on the official checkout.",
+          "caption": "Capture from an earlier promotion: green Referral Code Applied confirmation on starlink.com; this tracking badge exists only on the official checkout.",
           "objectFit": "contain",
           "aspectRatio": 0.8747
         }
@@ -341179,7 +341177,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "¿Web oficial de Starlink o MediaMarkt, El Corte Inglés y Mercado Libre? Crédito de 45 € en España, alquiler a 0 € y lista oficial de tiendas sin bloqueo.",
     "publishedAt": "24 de noviembre de 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -341191,7 +341189,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Respuesta rápida",
         "paragraphs": [
-          "Para la mayoría de los nuevos clientes, pedir directamente en starlink.com con enlace de referido compensa más que comprar en El Corte Inglés, MediaMarkt, PcComponentes, FNAC, Mercado Libre o Home Depot. Solo la web oficial libera el crédito en factura tras dos ciclos, ofrece alquiler gratuito en España y unifica la devolución en 30 días."
+          "Para la mayoría de los clientes nuevos, pedir directamente en starlink.com con enlace de referido compensa más que comprar en El Corte Inglés, MediaMarkt, PcComponentes, FNAC, Mercado Libre o Home Depot. Solo la web oficial da el crédito en factura tras dos ciclos mensuales completos pagados (45 € en España y 700 MXN de referencia en México, según el importe de tu pedido) y ofrece alquiler gratuito en España. Además, junta kit y servicio en la misma devolución de 30 días."
         ],
         "links": [
           {
@@ -341204,19 +341202,19 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Qué cambia de verdad entre starlink.com y una tienda",
         "paragraphs": [
-          "Aunque veas el kit expuesto en El Corte Inglés, MediaMarkt, PcComponentes, FNAC o Costco en España —o en Mercado Libre, Home Depot, Liverpool o Coppel en México—, las condiciones comerciales cambian mucho frente a starlink.com. En España (consulta en Madrid), la web oficial mostró alquiler del equipo por 0 € al mes en los tres planes residenciales (100 Mbps a 24,50 €/mes, 200 Mbps a 31,50 €/mes y Máx. a 45,50 €/mes con el descuento vigente), pagando 19 € de envío el primer día.",
+          "Aunque veas el kit expuesto en El Corte Inglés, MediaMarkt, PcComponentes, FNAC o Costco en España —o en Mercado Libre, Home Depot, Liverpool o Coppel en México—, las condiciones comerciales cambian mucho frente a starlink.com. En campañas para clientes nuevos, algunas direcciones tienen descuento en las primeras mensualidades: mira la [guía de la oferta actual](/es/reviews/starlink-black-friday-oferta). En España (consulta en Madrid), la web oficial mostró alquiler del equipo por 0 € al mes en los tres planes residenciales (100 Mbps a 35 €/mes, 200 Mbps a 45 €/mes y Máx. a 65 €/mes), pagando 19 € de envío el primer día.",
           "En México (consulta en Ciudad de México), el pedido oficial mostró únicamente Residencial Max en modalidad de compra directa: Kit Mini por $2,303 MXN (sin botón de plazo de 12 meses en el resumen) o Standard 4 X por $5,743 MXN con plazo de 12 meses y penalización anticipada de hasta $4,600 MXN, más $475 MXN de envío. En tienda física o marketplace compras solo el kit suelto sin estas condiciones de contratación ni acceso al crédito de referido.",
-          "Ten clara la regla del bono: el crédito (45 € en España o MX$ 700 como importe de referencia publicado en noviembre en México —confirma el importe mostrado en tu pantalla de pedido antes de pagar—) nunca baja el precio del kit al pagar el pedido. Llega como crédito en la factura (o pago donde aplique) después de mantener dos ciclos mensuales completos al día."
+          "Ten clara la regla del bono: el crédito (45 € en España o MX$ 700 como importe de referencia en México —confirma el importe mostrado en tu pantalla de pedido antes de pagar—) nunca baja el precio del kit al pagar el pedido. Llega como crédito en la factura (o pago donde aplique) después de mantener dos ciclos mensuales completos al día."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-es-planos-madrid.webp",
           "alt": "Pantalla oficial de starlink.com para Madrid con el plan Residencial 100 Mbps a 24,50 €/mes y equipo en alquiler por 0 €",
-          "caption": "Madrid en starlink.com: el alquiler de hardware por 0 € y los planes regionales solo están disponibles en el pedido oficial.",
+          "caption": "Captura de una promoción anterior de Madrid en starlink.com: el alquiler de hardware por 0 € y los planes regionales solo están disponibles en el pedido oficial.",
           "objectFit": "contain",
           "aspectRatio": 0.622
         },
         "comparisonTable": {
-          "caption": "Comparativa estructural según pantallas públicas y centro de ayuda de starlink.com consultados el 24 de noviembre de 2026, sin citar precios de terceros.",
+          "caption": "Comparativa estructural según pantallas públicas y centro de ayuda de starlink.com consultados sin citar precios de terceros.",
           "headers": [
             "Criterio",
             "starlink.com con enlace de referido",
@@ -341226,12 +341224,12 @@ const reviewsChunk2: unknown[] = [
           "rows": [
             [
               "Crédito de referido tras 2 ciclos pagados",
-              "Sí: 45 € en España; MX$ 700 ref. nov. en México (confirma el importe mostrado en tu pantalla de pedido antes de pagar)",
+              "Sí: 45 € en España; MX$ 700 de referencia en México (confirma el importe mostrado en tu pantalla de pedido antes de pagar)",
               "No aplica (compras en tienda quedan fuera)",
               "No aplica"
             ],
             [
-              "Alquiler a 0 € (España) o configuración por dirección",
+              "Alquiler a 0 € (España) o kit con descuento en el pedido (México)",
               "Sí, según dirección en el pedido",
               "No: solo compra del kit en tienda",
               "No"
@@ -341267,8 +341265,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "0 € hoy (se devuelve si cancelas)"
                 },
                 {
-                  "label": "Envío y cuota (sin promo 35 €/mes)",
-                  "value": "19 € hoy; 24,50 €/mes"
+                  "label": "Envío y cuota mensual (100 Mbps, Madrid)",
+                  "value": "19 € hoy; 35 €/mes"
                 },
                 {
                   "label": "Crédito de referido tras 2 ciclos pagados",
@@ -341292,14 +341290,14 @@ const reviewsChunk2: unknown[] = [
                   "value": "$475 MXN envío hoy; $1,540 MXN/mes"
                 },
                 {
-                  "label": "Referido publicado en nov. (confirma antes de pagar)",
-                  "value": "MX$ 700 (referencia de noviembre): confirma el importe mostrado en tu pantalla de pedido antes de pagar",
+                  "label": "Referido en México (confirma antes de pagar)",
+                  "value": "MX$ 700 (referencia): confirma el importe mostrado en tu pantalla de pedido antes de pagar",
                   "highlight": true
                 }
               ],
               "totalLabel": "Lo que pagas en el pedido",
               "totalValue": "Kit + $475 MXN de envío hoy; confirma el importe mostrado en tu pantalla de pedido antes de pagar",
-              "note": "El valor MX$ 700 es referencia publicada en noviembre: confirma el importe mostrado en tu pantalla de pedido antes de pagar."
+              "note": "El valor MX$ 700 es una referencia: confirma el importe mostrado en tu pantalla de pedido antes de pagar."
             },
             {
               "label": "Tienda autorizada o marketplace",
@@ -341309,7 +341307,7 @@ const reviewsChunk2: unknown[] = [
                   "value": "Precio íntegro de compra en tienda"
                 },
                 {
-                  "label": "Alquiler 0 € u oferta por dirección",
+                  "label": "Alquiler 0 € o kit con descuento por dirección",
                   "value": "No disponible en tiendas"
                 },
                 {
@@ -341358,8 +341356,8 @@ const reviewsChunk2: unknown[] = [
         "checklist": {
           "title": "Cinco comprobaciones antes de comprar tu antena",
           "items": [
-            "Comprobé mi dirección en starlink.com desde el enlace de referido para ver alquiler a 0 € u oferta local antes de mirar tiendas.",
-            "Verifiqué en pantalla el aviso de referido aplicado (y en México, frente a la referencia de MX$ 700 de noviembre, confirma el importe mostrado en tu pantalla de pedido antes de pagar).",
+            "Comprobé mi dirección en starlink.com desde el enlace de referido para ver alquiler a 0 € o el precio del kit antes de mirar tiendas.",
+            "Verifiqué en pantalla el aviso de referido aplicado (y en México, frente a la referencia de MX$ 700, confirma el importe mostrado en tu pantalla de pedido antes de pagar).",
             "Si elegí una tienda física o Mercado Libre, comprobé que figure en la lista oficial y pertenezca a la tienda oficial de Starlink.",
             "Descarté kits usados o abiertos sin prueba de liberación en la cuenta anterior y fuera del bloqueo de 90 o 120 días.",
             "Guardé captura de la cuota mensual, el compromiso si aplica y la regla de 30 días antes de pagar."
@@ -341383,10 +341381,10 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Veredicto: dónde conviene comprar en cada caso",
         "paragraphs": [
-          "Para nuevos clientes en España y México, contratar en starlink.com mediante el enlace de referido es la opción más rentable y sencilla: protege el crédito posterior en factura (45 € en España o MX$ 700 como referencia publicada en noviembre en México; confirma el importe mostrado en tu pantalla de pedido antes de pagar), habilita el alquiler a 0 € en España y mantiene devolución y suscripción bajo el mismo soporte durante 30 días.",
+          "Para nuevos clientes en España y México, contratar en starlink.com mediante el enlace de referido es la opción más rentable y sencilla: protege el crédito posterior en factura (45 € en España o MX$ 700 como referencia en México; confirma el importe mostrado en tu pantalla de pedido antes de pagar), habilita el alquiler a 0 € en España y mantiene devolución y suscripción bajo el mismo soporte durante 30 días.",
           "Acudir a El Corte Inglés, MediaMarkt, PcComponentes, Liverpool o Mercado Libre solo merece la pena cuando necesitas entrega física inmediata o quieres usar financiación o saldo de esa tienda, comprando en canal autorizado y asumiendo que pierdes el bono de referido."
         ],
-        "emphasis": "Pedir en starlink.com con enlace de referido une la devolución unificada de 30 días, el alquiler a 0 € en España y el crédito tras dos ciclos pagados (45 € en España; MX$ 700 de referencia en noviembre en México —confirma el importe mostrado en tu pantalla de pedido antes de pagar—); Amazon ES y Amazon MX no constan en la lista oficial."
+        "emphasis": "Pedir en starlink.com con enlace de referido une la devolución unificada de 30 días, el alquiler a 0 € en España y el crédito tras dos ciclos pagados (45 € en España; MX$ 700 de referencia en México —confirma el importe mostrado en tu pantalla de pedido antes de pagar—); Amazon ES y Amazon MX no constan en la lista oficial."
       },
       {
         "heading": "Preguntas frecuentes",
@@ -341431,7 +341429,7 @@ const reviewsChunk2: unknown[] = [
       ]
     },
     "cta": {
-      "text": "Revisa planes, alquiler o compra de hardware y el bono en factura tras dos ciclos pagados en starlink.com (45 € en España; en México MX$ 700 como referencia de noviembre —confirma el importe en tu pantalla de pedido antes de pagar—), manteniendo los 30 días de prueba.",
+      "text": "Revisa planes, alquiler o compra de hardware y el bono en factura tras dos ciclos pagados en starlink.com (45 € en España; en México MX$ 700 como referencia —confirma el importe en tu pantalla de pedido antes de pagar—), manteniendo los 30 días de prueba.",
       "label": "Comprobar mi dirección con 45 € (ES) o bono tras 2 ciclos",
       "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
       "sponsored": true
@@ -341465,7 +341463,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink sur starlink.com ou chez FNAC, Boulanger, E.Leclerc et Amazon ? Comparez les 45 € de crédit, la location à 0 € et les revendeurs agréés.",
     "publishedAt": "24 novembre 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -341477,7 +341475,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Réponse rapide",
         "paragraphs": [
-          "Pour la majorité des nouveaux abonnés en France, commander sur starlink.com via le lien de parrainage reste plus avantageux que passer chez FNAC Darty, Boulanger, E.Leclerc, Carrefour ou Amazon. Seul le site officiel débloque le crédit de parrainage après deux cycles payés, offre la location gratuite du kit et centralise le retour sous 30 jours."
+          "Pour la majorité des nouveaux abonnés en France, commander sur starlink.com via le lien de parrainage reste plus avantageux que passer chez FNAC Darty, Boulanger, E.Leclerc, Carrefour ou Amazon. Seul le site officiel débloque le crédit de parrainage de 45 € après deux cycles mensuels payés, à confirmer sur la commande, offre la location gratuite du kit et centralise le retour sous 30 jours."
         ],
         "links": [
           {
@@ -341490,19 +341488,19 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Site officiel ou magasin : ce qui change vraiment",
         "paragraphs": [
-          "Passer chez FNAC Darty, Boulanger, E.Leclerc, Leroy Merlin, LDLC, Carrefour ou Costco semble plus direct, mais les conditions commerciales diffèrent nettement de starlink.com. Lors de notre vérification à Paris, la commande officielle proposait la location du matériel à 0 € et 0 €/mois sur les trois forfaits résidentiels : 100 Mbit/s à 24,50 €/mois (plein tarif 35 €) avec le kit Mini X, 200 Mbit/s à 31,50 €/mois (45 €) et Max à 45,50 €/mois (65 €) avec le Standard 4, pour 19 € d'expédition aujourd'hui.",
+          "Passer chez FNAC Darty, Boulanger, E.Leclerc, Leroy Merlin, LDLC, Carrefour ou Costco semble plus direct, mais les conditions commerciales diffèrent nettement de starlink.com. Lors de notre vérification à Guéret (place Bonnyaud), la commande officielle proposait la location du matériel à 0 € et 0 €/mois sur les trois forfaits résidentiels : 100 Mbit/s à 35 €/mois avec le kit Mini X, 200 Mbit/s à 45 € et Max à 65 € avec le Standard 4, pour 19 € d'expédition aujourd'hui. Lors des campagnes pour nouveaux clients, certaines adresses bénéficient d'une réduction sur les premières mensualités : consultez le [guide de l'offre actuelle](/fr/reviews/starlink-black-friday-offre).",
           "En magasin, vous achetez uniquement le matériel plein tarif sans accéder à la location à 0 € ni à l'installation professionnelle offerte à 0 € sur le forfait Max (contre 172 € en option sur 100 et 200 Mbit/s). Autre point clé : Amazon France ne figure pas sur la liste officielle des revendeurs agréés en France.",
           "Précision importante : les 45 € de parrainage ne réduisent jamais le prix du kit au moment du paiement. Vous réglez le montant standard affiché sur starlink.com aujourd'hui et, après deux cycles mensuels complets actifs et payés à temps, les 45 € sont crédités sur votre facture (ou versés par virement (via Stripe) lorsque le compte le propose)."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-fr-planos-paris.webp",
           "alt": "Page de commande officielle starlink.com pour Paris avec le forfait Résidentiel 100 Mbit/s à 24,50 €/mois et le matériel loué à 0 €",
-          "caption": "Écran de commande à Paris sur starlink.com : la location à 0 € et les tarifs par adresse n'existent que sur le site officiel.",
+          "caption": "Capture d'une promotion antérieure à Paris sur starlink.com : la location à 0 € et les tarifs par adresse n'existent que sur le site officiel.",
           "objectFit": "contain",
           "aspectRatio": 0.5909
         },
         "comparisonTable": {
-          "caption": "Comparatif structurel établi d'après les pages publiques et le centre d'aide starlink.com consultés le 24 novembre 2026, sans prix de tiers.",
+          "caption": "Comparatif structurel établi d'après les pages publiques et le centre d'aide starlink.com, sans prix de tiers.",
           "headers": [
             "Critère",
             "starlink.com via lien de parrainage",
@@ -341549,12 +341547,12 @@ const reviewsChunk2: unknown[] = [
               "label": "starlink.com 100 Mbit/s + lien",
               "lines": [
                 {
-                  "label": "Location du kit Mini X (Paris)",
+                  "label": "Location du kit Mini X (Guéret)",
                   "value": "0 € aujourd'hui (à rendre en cas de résiliation)"
                 },
                 {
-                  "label": "Expédition et forfait (plein tarif 35 €/mois)",
-                  "value": "19 € aujourd'hui ; 24,50 €/mois"
+                  "label": "Expédition et forfait (100 Mbit/s, 35 €/mois)",
+                  "value": "19 € aujourd'hui ; 35 €/mois"
                 },
                 {
                   "label": "Crédit parrainage après 2 cycles payés",
@@ -341564,18 +341562,18 @@ const reviewsChunk2: unknown[] = [
               ],
               "totalLabel": "Ce que vous réglez à la commande",
               "totalValue": "19 € aujourd'hui ; après 2 cycles payés, 45 € reviennent en crédit sur facture",
-              "note": "Le bonus arrive sur la facture après deux mois complets payés ; il ne baisse pas l'envoi du jour J."
+              "note": "Le bonus arrive sur la facture après deux cycles mensuels payés ; il ne baisse pas l'envoi du jour J."
             },
             {
               "label": "starlink.com 200 Mbit/s + lien",
               "lines": [
                 {
-                  "label": "Location du kit Standard 4 (Paris)",
+                  "label": "Location du kit Standard 4 (Guéret)",
                   "value": "0 € aujourd'hui (à rendre en cas de résiliation)"
                 },
                 {
-                  "label": "Expédition et forfait (plein tarif 45 €/mois)",
-                  "value": "19 € aujourd'hui ; 31,50 €/mois"
+                  "label": "Expédition et forfait (200 Mbit/s, 45 €/mois)",
+                  "value": "19 € aujourd'hui ; 45 €/mois"
                 },
                 {
                   "label": "Crédit parrainage après 2 cycles payés",
@@ -341751,7 +341749,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink auf starlink.com oder bei MediaMarkt, OTTO, Cyberport und Amazon kaufen? 45 € Gutschrift, 0-€-Miete und offizielle Händlerliste im Vergleich.",
     "publishedAt": "24. November 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -341763,7 +341761,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Schnelle Antwort",
         "paragraphs": [
-          "Für die meisten Neukunden in Deutschland lohnt sich die Bestellung direkt auf starlink.com über den Empfehlungslink deutlich mehr als der Kauf bei MediaMarkt Saturn, OTTO, Cyberport, Euronics oder Amazon. Nur die offizielle Seite gewährt die Empfehlungsgutschrift nach zwei bezahlten Monatszyklen, bietet kostenlose Hardware-Miete an und bündelt Kit-Rückgabe sowie Kündigung in einem 30-Tage-Prozess."
+          "Für die meisten Neukunden in Deutschland lohnt sich die Bestellung direkt auf starlink.com über den Empfehlungslink deutlich mehr als der Kauf bei MediaMarkt Saturn, OTTO, Cyberport, Euronics oder Amazon. Nur die offizielle Seite gewährt die Empfehlungsgutschrift von 45 € nach zwei bezahlten Monatszyklen (den Betrag bestätigt die Bestellung), bietet kostenlose Hardware-Miete an und bündelt Kit-Rückgabe sowie Kündigung in einem 30-Tage-Prozess."
         ],
         "links": [
           {
@@ -341776,19 +341774,19 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Was sich zwischen starlink.com und dem Handel wirklich unterscheidet",
         "paragraphs": [
-          "Ein Kauf bei MediaMarkt Saturn, OTTO, Cyberport, Euronics, Alternate, Hornbach, Digitec Galaxus oder Tink wirkt bequem, verändert aber die Konditionen grundlegend. Bei unserer Prüfung für Berlin zeigte starlink.com in allen drei Tarifen für Privathaushalte 0 € Hardware-Miete bei 0 €/Monat und monatlicher Kündbarkeit ohne Gebühr: 100 Mbit/s für 17,50 €/Monat in den ersten 3 Monaten (danach 35 €) mit dem Mini-X-Kit sowie 200 Mbit/s (27,50 €, danach 55 €) und Max (37,50 €, danach 75 €) mit dem Standard-4-Kit bei jeweils 19 € Versand heute.",
+          "Ein Kauf bei MediaMarkt Saturn, OTTO, Cyberport, Euronics, Alternate, Hornbach, Digitec Galaxus oder Tink wirkt bequem, verändert aber die Konditionen grundlegend. Bei unserer Prüfung für Berlin zeigte starlink.com in allen drei Tarifen für Privathaushalte 0 € Hardware-Miete bei 0 €/Monat und monatlicher Kündbarkeit ohne Gebühr: 100 Mbit/s für 35 €/Monat mit dem Mini-X-Kit sowie 200 Mbit/s (55 €) und Max (75 €) mit dem Standard-4-Kit bei jeweils 19 € Versand heute. In Aktionen für Neukunden gibt es an manchen Adressen Rabatt auf die ersten Monatsraten, das aktuelle Angebot steht im [Ratgeber zum aktuellen Angebot](/de/reviews/starlink-black-friday-angebot).",
           "Im Einzelhandel kaufen Sie stattdessen die Hardware direkt zum Ladenpreis, ohne Zugang zur 0-€-Miete und ohne kostenlose Profi-Montage im Max-Tarif (0 € statt 172 € Option bei 100/200 Mbit/s). Außerdem wichtig: Amazon Deutschland steht nicht auf der offiziellen Händlerliste von Starlink für Deutschland.",
           "Zur Einordnung des Bonus: Die 45 € Empfehlungsgutschrift senken niemals den Zahlbetrag am Bestelltag. Sie zahlen zunächst denselben Betrag wie regulär auf starlink.com; erst nachdem Ihr Abo zwei volle Monatszyklen aktiv und pünktlich bezahlt blieb, erscheinen 45 € als Rechnungsgutschrift (oder Auszahlung, sofern im Konto angeboten)."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-de-planos-berlim.webp",
           "alt": "Offizielle Bestellseite auf starlink.com für Berlin mit dem 100-Mbit/s-Tarif zu 17,50 €/Monat und 0 € Hardware-Miete",
-          "caption": "Berliner Bestellseite auf starlink.com: Die 0-€-Miete und die Aktionstarife gibt es nur bei direkter Online-Bestellung.",
+          "caption": "Aufnahme aus einer früheren Aktion: Berliner Bestellseite auf starlink.com. Die 0-€-Miete gibt es nur bei direkter Online-Bestellung.",
           "objectFit": "contain",
           "aspectRatio": 0.5909
         },
         "comparisonTable": {
-          "caption": "Struktureller Vergleich anhand öffentlicher Bestellseiten und Hilfecenter-Regeln auf starlink.com (Stand 24. November 2026), ohne Fremdpreise.",
+          "caption": "Struktureller Vergleich anhand öffentlicher Bestellseiten und Hilfecenter-Regeln auf starlink.com, ohne Fremdpreise.",
           "headers": [
             "Kriterium",
             "starlink.com per Empfehlungslink",
@@ -341839,8 +341837,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "0 € heute (Rückgabe bei Kündigung)"
                 },
                 {
-                  "label": "Versand und Tarif (danach 35 €/Monat)",
-                  "value": "19 € heute; 17,50 €/Monat für 3 Monate"
+                  "label": "Versand und Monatspreis",
+                  "value": "19 € heute; 35 €/Monat"
                 },
                 {
                   "label": "Empfehlungsgutschrift nach 2 Zyklen",
@@ -341860,8 +341858,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "0 € heute (Rückgabe bei Kündigung)"
                 },
                 {
-                  "label": "Versand und Tarif (danach 55 €/Monat)",
-                  "value": "19 € heute; 27,50 €/Monat für 3 Monate"
+                  "label": "Versand und Monatspreis",
+                  "value": "19 € heute; 55 €/Monat"
                 },
                 {
                   "label": "Empfehlungsgutschrift nach 2 Zyklen",
@@ -341930,7 +341928,7 @@ const reviewsChunk2: unknown[] = [
         "checklist": {
           "title": "Fünf Checks vor der Zahlung Ihres Kits",
           "items": [
-            "Ich habe meine Adresse über den Empfehlungslink auf starlink.com geprüft, um 0-€-Miete und Aktionspreise mit dem Handel zu vergleichen.",
+            "Ich habe meine Adresse über den Empfehlungslink auf starlink.com geprüft, um 0-€-Miete und Monatspreis mit dem Handel zu vergleichen.",
             "Ich habe in der Bestellübersicht bestätigt, dass der Hinweis auf die angewendete Empfehlung erscheint.",
             "Beim Kauf im Handel habe ich einen gelisteten deutschen Fachhändler (etwa MediaMarkt Saturn, OTTO, Cyberport oder Euronics) gewählt.",
             "Ich habe Drittangebote auf Amazon Deutschland sowie gebrauchte Kits ohne 90-/120-Tage-Freigabe gemieden.",
@@ -342037,7 +342035,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink su starlink.com o da Media World, Unieuro, Euronics e Amazon? Scopri credito da 45 €, noleggio a 0 € e lista ufficiale dei rivenditori.",
     "publishedAt": "24 novembre 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -342049,7 +342047,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Risposta rapida",
         "paragraphs": [
-          "Per la maggior parte dei nuovi clienti in Italia, ordinare su starlink.com con il link d'invito conviene più che comprare da Media World, Unieuro, DIMO Euronics, Comet o Amazon. Solo il sito ufficiale sblocca il credito in fattura dopo due cicli pagati, offre il noleggio gratuito del kit e gestisce reso e disdetta in 30 giorni."
+          "Per la maggior parte dei nuovi clienti in Italia, ordinare su starlink.com con il link d'invito conviene più che comprare da Media World, Unieuro, DIMO Euronics, Comet o Amazon. Solo il sito ufficiale sblocca il credito di 45 € in fattura dopo due cicli mensili pagati (da confermare nell'ordine), offre il noleggio gratuito del kit e gestisce reso e disdetta in 30 giorni."
         ],
         "links": [
           {
@@ -342062,19 +342060,19 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Cosa cambia davvero tra starlink.com e i negozi",
         "paragraphs": [
-          "Comprare la scatola da Media World, Unieuro, DIMO Euronics o Comet può sembrare più immediato, ma le condizioni commerciali cambiano radicalmente rispetto a starlink.com. Nella nostra verifica su Milano, il sito ufficiale mostrava hardware a noleggio a 0 € e 0 €/mese su tutti e tre i piani residenziali senza vincolo contrattuale: 100 Mbps a 17,50 €/mese per 3 mesi (poi 35 €) con Mini X, 200 Mbps a 22,50 €/mese (poi 45 €) e Max a 32,50 €/mese (poi 65 €) con Standard 4, pagando solo 19 € di spedizione oggi.",
+          "Comprare la scatola da Media World, Unieuro, DIMO Euronics o Comet può sembrare più immediato, ma le condizioni commerciali cambiano radicalmente rispetto a starlink.com. Nella nostra verifica su Milano, il sito ufficiale mostrava hardware a noleggio a 0 € e 0 €/mese su tutti e tre i piani residenziali senza vincolo contrattuale: 100 Mbps a 35 €/mese con Mini X, 200 Mbps a 45 € e Max a 65 € con Standard 4, pagando solo 19 € di spedizione oggi. Nelle campagne per i nuovi clienti, alcuni indirizzi hanno uno sconto sulle prime mensilità: consulta la [guida all'offerta attuale](/it/reviews/starlink-black-friday-offerta).",
           "In negozio invece acquisti il kit a prezzo intero senza accedere al noleggio a 0 € né all'installazione professionale inclusa a 0 € nel piano Max (anziché 172 € opzionali su 100 e 200 Mbps). Un dettaglio decisivo: Amazon Italia non risulta nell'elenco ufficiale dei rivenditori autorizzati Starlink.",
           "Attenzione al funzionamento del bonus: i 45 € di credito d'invito non scontano il totale del carrello al momento del pagamento. Paghi l'importo mostrato su starlink.com e, dopo due cicli mensili completi attivi e pagati in regola, i 45 € arrivano come credito in fattura (o in denaro dove l'account lo prevede)."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-it-planos-milao.webp",
           "alt": "Schermata ufficiale di starlink.com per Milano con Residenziale 100 Mbps a 17,50 €/mese e kit a noleggio a 0 €",
-          "caption": "Schermata di Milano su starlink.com: il noleggio a 0 € e le offerte promozionali per indirizzo sono disponibili solo sul sito ufficiale.",
+          "caption": "Schermata di una promozione precedente per Milano su starlink.com: il noleggio a 0 € e le offerte per indirizzo sono disponibili solo sul sito ufficiale.",
           "objectFit": "contain",
           "aspectRatio": 0.6065
         },
         "comparisonTable": {
-          "caption": "Confronto strutturale basato sulle pagine pubbliche e sul centro assistenza starlink.com consultati il 24 novembre 2026, senza prezzi di terzi.",
+          "caption": "Confronto strutturale basato sulle pagine pubbliche e sul centro assistenza starlink.com, senza prezzi di terzi.",
           "headers": [
             "Criterio",
             "starlink.com con link d'invito",
@@ -342125,8 +342123,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "0 € oggi (da restituire in caso di disdetta)"
                 },
                 {
-                  "label": "Spedizione e piano (poi 35 €/mese)",
-                  "value": "19 € oggi; 17,50 €/mese per 3 mesi"
+                  "label": "Spedizione e canone mensile (100 Mbps)",
+                  "value": "19 € oggi; 35 €/mese"
                 },
                 {
                   "label": "Credito d'invito dopo 2 cicli pagati",
@@ -342146,8 +342144,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "0 € oggi (da restituire in caso di disdetta)"
                 },
                 {
-                  "label": "Spedizione e piano (poi 45 €/mese)",
-                  "value": "19 € oggi; 22,50 €/mese per 3 mesi"
+                  "label": "Spedizione e canone mensile (200 Mbps)",
+                  "value": "19 € oggi; 45 €/mese"
                 },
                 {
                   "label": "Credito d'invito dopo 2 cicli pagati",
@@ -342233,7 +342231,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-order-referral-applied-en.webp",
           "alt": "Schermata d'ordine su starlink.com con l'avviso verde Referral Code Applied per il credito d'invito",
-          "caption": "Avviso verde di conferma dell'invito su starlink.com (schermata di riferimento); compare solo negli ordini sul sito ufficiale.",
+          "caption": "Avviso verde di conferma dell'invito su starlink.com (schermata di una promozione precedente); compare solo negli ordini sul sito ufficiale.",
           "objectFit": "contain",
           "aspectRatio": 0.8747
         }
@@ -342323,7 +342321,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlinkは公式サイトとコストコ・ビックカメラ・Amazon.co.jp・楽天市場のどこがお得？7,000円特典とMiniレンタル0円はstarlink.com限定。",
     "publishedAt": "2026年11月24日",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -342335,7 +342333,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "クイック回答",
         "paragraphs": [
-          "初めて[Starlink](/ja/coupons/starlink)を契約するなら、量販店や通販サイトより、紹介リンク経由でstarlink.comから直接注文するほうが有利です。日本の公式正規販売店リストに掲載されているのはコストコ、ビックカメラ、ヤマダデンキ、KDDIのみで、Amazon.co.jpや楽天市場は公式リストに載っていません。東京の住所で確認したMiniレンタル0円と、請求サイクル2回完了後の7,000円特典が受け取れるのはstarlink.comだけで、注文条件に沿った30日返却も1か所で完結します。"
+          "初めて[Starlink](/ja/coupons/starlink)を契約するなら、量販店や通販サイトより、紹介リンク経由でstarlink.comから直接注文するほうが有利です。日本の公式正規販売店リストに掲載されているのはコストコ、ビックカメラ、ヤマダデンキ、KDDIのみで、Amazon.co.jpや楽天市場は公式リストに載っていません。東京の住所で確認したMiniレンタル0円と、請求サイクル2回を支払い終えたあとの7,000円の請求クレジット（注文画面での表示額が条件）が受け取れるのはstarlink.comだけで、注文条件に沿った30日返却も1か所で完結します。"
         ],
         "links": [
           {
@@ -342348,11 +342346,11 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "starlink.comと日本の量販店・通販サイトで本当に変わること",
         "paragraphs": [
-          "starlink.comの公開注文画面（東京駅周辺）と公式正規販売店リストを確認しました（購入は完了していません）。販売店では端末を買い切る前提になりますが、starlink.comでは東京のホームプランでMiniレンタル（初期費用0円・月額0円）が表示され、さらに新規契約なら紹介リンク経由で請求サイクル2回分の支払い後に7,000円のクレジット（または対象アカウントでは現金）が付与されます。",
+          "starlink.comの公開注文画面（東京駅周辺）と公式正規販売店リストを確認しました（購入は完了していません）。販売店では端末を買い切る前提になりますが、starlink.comでは東京のホームプランでMiniレンタル（初期費用0円・月額0円）が表示され、さらに新規契約なら紹介リンク経由で請求サイクル2回分の支払い後に7,000円のクレジット（または対象アカウントでは現金）が付与されます。東京駅の住所では、ホームプランの月額は7,100円でした。新規のお客様向けのキャンペーンでは、住所によって最初の月額料金が割引されることがあります。[現在のオファーガイド](/ja/reviews/starlink-black-friday-ja)をご覧ください。",
           "量販店やモール側での価格やポイント還元は店舗ごとに変わるため本記事では扱いません。以下はStarlinkの公式注文画面と公式ヘルプセンターで確認できた仕組みそのものの比較です。実際の内容はご自身の住所を入力した注文画面でご確認ください。"
         ],
         "comparisonTable": {
-          "caption": "2026年11月23日〜24日に確認したstarlink.comの注文画面（東京）と公式正規販売店リスト（8a90222d）に基づく仕組みの比較。外部販売店の販売価格は掲載していません。",
+          "caption": "starlink.comの注文画面（東京）と公式正規販売店リスト（8a90222d）に基づく仕組みの比較。外部販売店の販売価格は掲載していません。",
           "headers": [
             "比較項目",
             "starlink.com（紹介リンク経由）",
@@ -342396,15 +342394,15 @@ const reviewsChunk2: unknown[] = [
           "title": "購入ルート別の条件試算（東京・ホームプラン例）",
           "scenarios": [
             {
-              "label": "starlink.com（紹介リンク経由・キャンペーン割引中）",
+              "label": "starlink.com（紹介リンク経由）",
               "lines": [
                 {
                   "label": "Miniレンタル＋小型ルーター（解約時は返却）",
                   "value": "初期費用 0円・月額 0円"
                 },
                 {
-                  "label": "ホーム月額（11月30日まで50%オフ／配送料3,000円）",
-                  "value": "3,550円/月（通常7,100円）"
+                  "label": "ホーム月額（東京駅の住所）",
+                  "value": "7,100円/月"
                 },
                 {
                   "label": "請求サイクル2回完了後の紹介特典",
@@ -342417,25 +342415,25 @@ const reviewsChunk2: unknown[] = [
               "note": "特典は注文当日の機器代を引くものではなく、2か月分の支払い完了後に請求クレジットとして入ります。住所ごとに実際の金額を確認してください。"
             },
             {
-              "label": "starlink.com（紹介リンク経由・通常価格時）",
+              "label": "starlink.com（紹介リンク経由・2か月後の実質負担）",
               "lines": [
                 {
-                  "label": "Miniレンタル＋小型ルーター（解約時は返却）",
+                  "label": "配送料3,000円＋月額2回分（7,100円×2）",
+                  "value": "17,200円"
+                },
+                {
+                  "label": "ミニキットのレンタル",
                   "value": "初期費用 0円・月額 0円"
                 },
                 {
-                  "label": "ホーム月額（通常価格目安／配送料3,000円）",
-                  "value": "7,100円/月"
-                },
-                {
                   "label": "請求サイクル2回完了後の紹介特典",
-                  "value": "7,000円クレジットが請求に反映",
+                  "value": "-7,000円のクレジット",
                   "highlight": true
                 }
               ],
-              "totalLabel": "注文当日の支払い（東京例・配送費のみ）",
-              "totalValue": "3,000円",
-              "note": "通常料金になっても紹介特典7,000円はおよそ月額1か月分に相当します。30日以内に条件どおり解約・無損傷返却すれば機器・初月料金の返金対象になります。"
+              "totalLabel": "2回分を支払い、特典が入ったあとの実質負担",
+              "totalValue": "10,200円",
+              "note": "紹介特典7,000円はおよそ月額1か月分に相当します。30日以内に条件どおり解約・無損傷返却すれば機器・初月料金の返金対象になります。"
             },
             {
               "label": "日本の正規販売店・通販サイトでのキット購入",
@@ -342463,7 +342461,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-ja-planos-toquio.webp",
           "alt": "東京の住所で開いたstarlink.comの公式注文画面。ホームプラン月額JP¥3,550、MiniレンタルJP¥0が表示されている",
-          "caption": "東京の住所で確認したstarlink.comの画面。Miniレンタル0円は公式サイト側の注文画面に表示されます。",
+          "caption": "以前のキャンペーン時の東京の画面です。Miniレンタル0円は公式サイト側の注文画面に表示されます。",
           "objectFit": "contain",
           "aspectRatio": 0.694
         }
@@ -342499,7 +342497,7 @@ const reviewsChunk2: unknown[] = [
         "checklist": {
           "title": "購入方法を決める前の5つのチェック",
           "items": [
-            "店頭やECを見る前に、紹介リンクからstarlink.comを開き、自宅の住所でMiniレンタル0円やキャンペーンが出るか確認した。",
+            "店頭やECを見る前に、紹介リンクからstarlink.comを開き、自宅の住所でMiniレンタル0円の表示が出るか確認した。",
             "配送日数と利用開始予定日を比べ、急ぎでなければ7,000円特典の対象になる公式サイト注文を優先できるか確認した。",
             "量販店で買う場合は、日本の公式リスト（コストコ・ビックカメラ・ヤマダデンキ・KDDI）に掲載された正規販売元であることを確認した。",
             "中古・フリマ品ではないこと（前所有者の解除漏れや90日・120日譲渡制限に引っかからない未開封新品であること）を確認した。",
@@ -342516,7 +342514,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-order-referral-applied-en.webp",
           "alt": "starlink.comの注文画面に表示される紹介コード適用確認表示の例（米国ネバダの画面）",
-          "caption": "starlink.comの注文画面に表示される紹介適用の確認メッセージ例（米国表示）。この表示が支払い前に出るのは公式サイトだけです。",
+          "caption": "以前のキャンペーン時の画面：starlink.comの注文画面に表示される紹介適用の確認メッセージ例（米国表示）。この表示が支払い前に出るのは公式サイトだけです。",
           "objectFit": "contain",
           "aspectRatio": 0.8747
         }
@@ -342606,7 +342604,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "스타링크 공식 사이트 vs 이마트·쿠팡·네이버 구매 비교. 추천 크레딧 적용 조건과 30일 반품, 중고 잠금 위험 안내.",
     "publishedAt": "2026년 11월 24일",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -342618,7 +342616,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "빠른 답변",
         "paragraphs": [
-          "한국에서 [스타링크](/ko/coupons/starlink)를 처음 신청할 때는 오픈마켓보다 추천 링크로 starlink.com에서 직접 주문하는 편이 가장 안전하고 유리합니다. 스타링크 공식 공인 판매처 목록에 등록된 한국 매장은 이마트(Emart) 한 곳뿐이며, 쿠팡·네이버 스마트스토어·G마켓은 공식 목록에 없습니다. 추천 링크로 starlink.com에서 첫 주문을 시작하면 월 결제 주기 2회 완료 후 추천 크레딧과 30일 환불 조건이 적용되지만, 매장이나 오픈마켓 구매는 제외됩니다."
+          "한국에서 [스타링크](/ko/coupons/starlink)를 처음 신청할 때는 오픈마켓보다 추천 링크로 starlink.com에서 직접 주문하는 편이 가장 안전하고 유리합니다. 스타링크 공식 공인 판매처 목록에 등록된 한국 매장은 이마트(Emart) 한 곳뿐이며, 쿠팡·네이버 스마트스토어·G마켓은 공식 목록에 없습니다. 추천 링크로 starlink.com에서 첫 주문을 시작하면 월 결제 주기 2회를 완납한 뒤 청구서 크레딧(한국 65,000원, 결제 전에 주문 화면에서 확인)과 30일 환불 조건이 적용되지만, 매장이나 오픈마켓 구매는 제외됩니다."
         ],
         "links": [
           {
@@ -342631,11 +342629,11 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "starlink.com과 이마트·오픈마켓 구매의 실질적 차이",
         "paragraphs": [
-          "서울시청 주소 기준으로 starlink.com 공개 주문 화면과 공식 공인 판매처 목록을 직접 확인했습니다(결제는 진행하지 않음). 한국 공식 스토어는 키트를 임대하지 않고 직접 구매하는 방식이며, 100Mbps(월 ₩34,000, 정가 ₩68,000)와 맥스(월 ₩46,500, 정가 ₩93,000) 요금제에 Mini(₩160,000) 또는 Standard 4 X(₩275,000) 키트를 선택할 수 있습니다(11월 말까지 50% 할인 적용 표시, 배송비 ₩29,091 및 세금 별도, 한국 발급 카드 필요).",
-          "외부 쇼핑몰이나 오픈마켓의 개별 판매 가격과 카드 할인은 다루지 않으며, 공식 규정상 채널별로 달라지는 구조만 정리했습니다. 한국 추천 보상은 65,000원이며, 결제 전에 주문 화면에서 확인하세요."
+          "서울시청 주소 기준으로 starlink.com 공개 주문 화면과 공식 공인 판매처 목록을 직접 확인했습니다(결제는 진행하지 않음). 한국 공식 스토어는 키트를 임대하지 않고 직접 구매하는 방식이며, 100Mbps(월 ₩68,000)와 맥스(월 ₩93,000) 요금제에 Mini(주문 화면에 표시된 키트 가격 ₩160,000) 또는 Standard 4 X(₩275,000) 키트를 선택할 수 있습니다(키트 가격은 세금 포함, 배송비 별도, 한국 발급 카드 필요).",
+          "외부 쇼핑몰이나 오픈마켓의 개별 판매 가격과 카드 할인은 다루지 않으며, 공식 규정상 채널별로 달라지는 구조만 정리했습니다. 한국 추천 보상은 65,000원이며, 결제 전에 주문 화면에서 확인하세요. 신규 고객 대상 캠페인에서는 일부 주소에 첫 몇 달 요금 할인이 적용되기도 하니, 지금 진행 중인 내용은 [현재 오퍼 가이드](/ko/reviews/starlink-black-friday-ko)에서 확인하세요."
         ],
         "comparisonTable": {
-          "caption": "2026년 11월 23~24일 확인한 starlink.com(서울)과 공식 공인 판매처 목록(8a90222d) 기준 채널 비교. 외부 매장 가격은 포함하지 않았습니다.",
+          "caption": "서울시청 주소로 확인한 starlink.com과 공식 공인 판매처 목록(8a90222d) 기준 채널 비교. 외부 매장 가격은 포함하지 않았습니다.",
           "headers": [
             "비교 항목",
             "starlink.com (추천 링크 주문)",
@@ -342683,11 +342681,11 @@ const reviewsChunk2: unknown[] = [
               "lines": [
                 {
                   "label": "Mini 키트 + 배송비·세금 (서울 기준)",
-                  "value": "오늘 결제 ₩192,000 (키트 ₩160,000)"
+                  "value": "오늘 결제 ₩192,000 (주문 화면의 키트 가격 ₩160,000)"
                 },
                 {
-                  "label": "월 요금 (100Mbps, 50% 프로모션)",
-                  "value": "월 ₩34,000 (정가 ₩68,000)"
+                  "label": "월 요금 (100Mbps)",
+                  "value": "월 ₩68,000"
                 },
                 {
                   "label": "2회 완납 후 추천 크레딧",
@@ -342707,8 +342705,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "오늘 결제 ₩307,000 (키트 ₩275,000)"
                 },
                 {
-                  "label": "월 요금 (맥스, 50% 프로모션)",
-                  "value": "월 ₩46,500 (정가 ₩93,000)"
+                  "label": "월 요금 (맥스)",
+                  "value": "월 ₩93,000"
                 },
                 {
                   "label": "2회 완납 후 추천 크레딧",
@@ -342746,7 +342744,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-ko-planos-seul.webp",
           "alt": "서울시청 주소로 확인한 starlink.com 공식 주문 화면. 100Mbps 월 ₩34,000과 Mini 키트 구매 ₩160,000 표시",
-          "caption": "서울 주소로 확인한 starlink.com 주문 화면. 한국은 키트 구매 방식이며 추천 링크 적용 화면과 한국 발급 카드 결제 안내를 직접 볼 수 있습니다.",
+          "caption": "이전 프로모션 때 캡처한 서울 주소의 starlink.com 주문 화면. 한국은 키트 구매 방식이며 추천 링크 적용 화면과 한국 발급 카드 결제 안내를 직접 볼 수 있습니다.",
           "objectFit": "contain",
           "aspectRatio": 0.8041
         }
@@ -342835,7 +342833,7 @@ const reviewsChunk2: unknown[] = [
     "editorialNote": "starlink.com 공개 주문 화면(서울), 공식 공인 판매처 목록(8a90222d), 스타링크 고객센터 문서를 직접 확인해 작성했습니다(실제 결제는 진행하지 않았습니다). 저희는 스타링크 추천 프로그램에 참여하고 있으며, 링크를 통해 조건을 충족한 가입이 이루어지면 보상을 받을 수 있습니다.",
     "decision": {
       "takeIf": [
-        "배송을 기다릴 수 있어 추천 링크를 통해 starlink.com에서 공식 직구로 안전하게 개통하고 추천 크레딧 대상도 확보하고 싶다.",
+        "배송을 기다릴 수 있어 추천 링크를 통해 starlink.com에서 직접 주문해 안전하게 개통하고 추천 크레딧 대상도 확보하고 싶다.",
         "당일 수령이 꼭 필요해 한국 공식 목록에 있는 이마트 정식 판매처에서 미개봉 새 제품을 직접 구매하려 한다."
       ],
       "skipIf": [
@@ -342889,7 +342887,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink 官網推薦連結 vs 馬來西亞授權經銷商與蝦皮 Lazada 比較：推薦獎勵資格、設備租用、30 天退貨與二手轉讓鎖定規則。",
     "publishedAt": "2026年11月24日",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -342901,7 +342899,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "在有 [Starlink](/zh-hant/coupons/starlink) 服務的國家首次申裝時，透過推薦連結直接在 starlink.com 下單，通常比在經銷商或電商平台購買更划算也更安全。Starlink 目前沒有中文官網介面，且台灣、香港、新加坡與中國大陸均無門市列於官方授權經銷商清單（8a90222d）。在馬來西亞，授權經銷商包含 Harvey Norman、SenHeng、Courts、SNS Network 等八家，但只有 starlink.com 提供 Max 方案設備租用、統一 30 天退貨與滿兩個計費週期後的推薦獎勵（各地金額請以訂購頁為準）。"
+          "在有 [Starlink](/zh-hant/coupons/starlink) 服務的國家首次申裝時，透過推薦連結直接在 starlink.com 下單，通常比在經銷商或電商平台購買更划算也更安全。Starlink 目前沒有中文官網介面，且台灣、香港、新加坡與中國大陸均無門市列於官方授權經銷商清單（8a90222d）。在馬來西亞，授權經銷商包含 Harvey Norman、SenHeng、Courts、SNS Network 等八家，但只有 starlink.com 提供 Max 方案設備租用、統一 30 天退貨與滿兩個完整計費週期後的推薦獎勵（馬來西亞為 RM180，各地金額請以訂購頁為準）。"
         ],
         "links": [
           {
@@ -342915,10 +342913,10 @@ const reviewsChunk2: unknown[] = [
         "heading": "官網下單與經銷商、電商平台到底差在哪裡",
         "paragraphs": [
           "我們實測查詢了 starlink.com 馬來西亞吉隆坡、美國內華達等公開訂購頁與官方授權經銷商清單（未實際完成付款）。在多數國家，只有官網能提供優惠或特定方案的設備租用：例如吉隆坡同一地址上，Max 方案在官網提供 Rental Kit (Mini X) RM 0 租用，而 100 Mbps 則是購買 Mini X RM 900；若去經銷商買套件，通常只能單買硬體並放棄推薦獎勵。",
-          "本文不引用任何第三方賣家價格，只對比官方頁面與協助中心規則所呈現的結構差異。馬來西亞的推薦金額為 RM180，各地實際金額依 starlink.com 系統判定為準，付款前請以訂購頁顯示金額為準。"
+          "本文不引用任何第三方賣家價格，只對比官方頁面與協助中心規則所呈現的結構差異。馬來西亞的推薦金額為 RM180，各地實際金額依 starlink.com 系統判定為準，付款前請以訂購頁顯示金額為準。新客戶活動期間，部分地址的前幾期月費會有折扣，詳見[目前優惠指南](/zh-hant/reviews/starlink-black-friday-zh-hant)。"
         ],
         "comparisonTable": {
-          "caption": "2026 年 11 月 23–24 日依據 starlink.com 訂購頁（吉隆坡與美國示例）及官方經銷商清單（8a90222d）整理的結構對比，不含第三方售價。",
+          "caption": "依據 starlink.com 訂購頁（吉隆坡與美國示例）及官方經銷商清單（8a90222d）整理的結構對比，不含第三方售價。",
           "headers": [
             "比較項目",
             "starlink.com（透過推薦連結）",
@@ -343082,7 +343080,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-order-referral-applied-en.webp",
           "alt": "starlink.com 訂購頁面顯示 Referral Code Applied 推薦代碼已套用的官方畫面示例（美國內華達）",
-          "caption": "starlink.com 訂購頁面出現推薦代碼已套用的確認提示（美國畫面示例）。只有官網直購才會顯示此提示並計入獎勵。",
+          "caption": "先前促銷期間的截圖：starlink.com 訂購頁面出現推薦代碼已套用的確認提示（美國畫面示例，價格已不適用）。只有官網直購才會顯示此提示並計入獎勵。",
           "objectFit": "contain",
           "aspectRatio": 0.8747
         }
@@ -343172,7 +343170,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink 官网推荐链接 vs 马来西亚授权经销商与虾皮 Lazada 对比：推荐奖励资格、设备租用、30 天退货与二手转让锁定规则。",
     "publishedAt": "2026年11月24日",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -343184,7 +343182,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "在支持 [Starlink](/zh-hans/coupons/starlink) 服务的国家首次订阅时，通过推荐链接直接在 starlink.com 下单，通常比去门店或第三方电商平台买更省心、更安全。Starlink 目前没有简体中文官网界面，中国大陆、台湾、香港与新加坡也均无商家列在官方授权经销商名单（8a90222d）中。在马来西亚，官方名单包含 Harvey Norman、SenHeng、Courts 等八家，但只有 starlink.com 提供 Max 套餐设备租用、统一 30 天退货与付清两个计费周期后的推荐奖励（各地金额请以订购页显示为准）。"
+          "在支持 [Starlink](/zh-hans/coupons/starlink) 服务的国家首次订阅时，通过推荐链接直接在 starlink.com 下单，通常比去门店或第三方电商平台买更省心、更安全。Starlink 目前没有简体中文官网界面，中国大陆、台湾、香港与新加坡也均无商家列在官方授权经销商名单（8a90222d）中。在马来西亚，官方名单包含 Harvey Norman、SenHeng、Courts 等八家，但只有 starlink.com 提供 Max 套餐设备租用、统一 30 天退货与付清两个计费周期后的推荐奖励（马来西亚为 RM180，付满两个完整计费周期后记入账单，金额请在订购页确认）。"
         ],
         "links": [
           {
@@ -343198,10 +343196,10 @@ const reviewsChunk2: unknown[] = [
         "heading": "官网下单与授权经销商、电商平台到底差在哪里",
         "paragraphs": [
           "我们实地查看了 starlink.com 马来西亚吉隆坡、美国内华达等公开订购页面及官方授权经销商名单（未实际完成付款）。在不少市场，只有官网才有租用或组合优惠：比如吉隆坡同一地址上，Max 套餐在官网提供 Rental Kit (Mini X) RM 0 租用，而 100 Mbps 则是买断 Mini X RM 900；如果去实体店买套件，往往只能全款买断硬件，同时失去推荐奖励。",
-          "本文不引用任何第三方店铺售价，只对比官方订购页面和帮助中心写明的制度差异。文中提到的马来西亚推荐奖励为 RM180，具体国家奖励以官网订单页面实时判定为准，付款前请以订购页显示金额为准。"
+          "本文不引用任何第三方店铺售价，只对比官方订购页面和帮助中心写明的制度差异。文中提到的马来西亚推荐奖励为 RM180，具体国家奖励以官网订单页面实时判定为准，付款前请以订购页显示金额为准。在面向新客户的活动里，部分地址的头几期月费会有折扣，见[当前优惠指南](/zh-hans/reviews/starlink-black-friday-zh-hans)。"
         ],
         "comparisonTable": {
-          "caption": "2026 年 11 月 23–24 日根据 starlink.com 订购页（吉隆坡与美国示例）及官方经销商名单（8a90222d）整理的结构对比，不含第三方售价。",
+          "caption": "根据 starlink.com 订购页（吉隆坡与美国示例）及官方经销商名单（8a90222d）整理的结构对比，不含第三方售价。",
           "headers": [
             "对比项目",
             "starlink.com（通过推荐链接）",
@@ -343365,7 +343363,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-order-referral-applied-en.webp",
           "alt": "starlink.com 订购页显示 Referral Code Applied 推荐码已应用的官方截图示例（美国内华达）",
-          "caption": "starlink.com 订购页显示推荐码已应用的确认提示（美国示例）。只有官网直接下单才会出现这一提示并计入奖励。",
+          "caption": "来自此前一次促销的截图：starlink.com 订购页显示推荐码已应用的确认提示（美国示例）。只有官网直接下单才会出现这一提示并计入奖励。",
           "objectFit": "contain",
           "aspectRatio": 0.8747
         }
@@ -343455,7 +343453,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "الشراء من starlink.com أم نون وأمازون في عُمان وقطر؟ تعرّف على قائمة التجار المعتمدين، وأهلية رصيد الإحالة، ومخاطر حظر التفعيل والاسترداد خلال 30 يومًا.",
     "publishedAt": "24 نوفمبر 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -343467,7 +343465,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "الإجابة السريعة",
         "paragraphs": [
-          "للمشتركين الجدد في عُمان وقطر والإمارات، الطلب المباشر من starlink.com عبر رابط الإحالة هو الخيار الأكثر أمانًا، إذ لا تضم هذه الدول أي تاجر معتمد في القائمة الرسمية، خلافًا للبحرين والكويت. أما الشراء عبر نون أو أمازون فيعرّضك لرفض التفعيل ويحرمك من رصيد الإحالة بعد دورتين مسددتين ومن الإرجاع الموحّد خلال 30 يومًا."
+          "للمشتركين الجدد في عُمان وقطر والإمارات، الطلب المباشر من starlink.com عبر رابط الإحالة هو الخيار الأكثر أمانًا، إذ لا تضم هذه الدول أي تاجر معتمد في القائمة الرسمية، خلافًا للبحرين والكويت. أما الشراء عبر نون أو أمازون فيعرّضك لرفض التفعيل ويحرمك من رصيد الإحالة (15 ر.ع. في عُمان و160 ر.ق. في قطر) بعد دورتين شهريتين مدفوعتين كاملتين، ويُؤكَّد المبلغ في الطلب، ومن الإرجاع الموحّد خلال 30 يومًا."
         ],
         "links": [
           {
@@ -343480,11 +343478,11 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "ما الذي يتغير فعلًا بين starlink.com والشراء من نون أو أمازون أو المتاجر",
         "paragraphs": [
-          "راجعنا صفحة الطلب العربية في starlink.com لعناوين في مسقط والدوحة وقائمة التجار المعتمدين دون إتمام شراء. في عُمان وقطر يظهر الطقم بنظام الشراء فقط (Standard 4 X بـ OMR 160 أو Mini بـ OMR 80 في عُمان، وStandard 4 X بـ 1,500 QAR في قطر، مع عبارة بدون تعاقد وتجربة 30 يومًا)، بينما تعرض أسواق أخرى مثل الولايات المتحدة وأوروبا إيجار الطقم بمقدم صفر عند الطلب عبر الموقع الرسمي فقط.",
+          "راجعنا صفحة الطلب العربية في starlink.com لعناوين في مسقط والدوحة وقائمة التجار المعتمدين دون إتمام شراء. في عُمان وقطر يظهر الطقم بنظام الشراء فقط (Standard 4 X بـ OMR 160 أو Mini بـ OMR 80 في عُمان، وStandard 4 X بـ 1,500 QAR في قطر، مع عبارة بدون تعاقد وتجربة 30 يومًا)، بينما تعرض أسواق أخرى مثل الولايات المتحدة وأوروبا إيجار الطقم بمقدم صفر عند الطلب عبر الموقع الرسمي فقط. وفي حملات العملاء الجدد، قد تحصل بعض العناوين على خصم على أول فواتير شهرية: راجع [دليل العرض الحالي](/ar/reviews/starlink-black-friday-ar).",
           "لا نذكر أي أسعار لمتاجر خارجية هنا؛ الجدول أدناه يقارن القواعد الرسمية نفسها. وبخصوص مكافأة الإحالة، فهي ر.ق. 160 في قطر ود.إ. 150 في الإمارات (و100$ في الولايات المتحدة)، ويظهر المبلغ في طلبك قبل الدفع."
         ],
         "comparisonTable": {
-          "caption": "مقارنة القنوات وفق شاشات starlink.com وقائمة تجار التجزئة الرسمية (8a90222d) في 23 و24 نوفمبر 2026، دون أي أسعار لمتاجر طرف ثالث.",
+          "caption": "مقارنة القنوات وفق شاشات starlink.com وقائمة تجار التجزئة الرسمية (8a90222d)، دون أي أسعار لمتاجر طرف ثالث.",
           "headers": [
             "وجه المقارنة",
             "starlink.com (عبر رابط الإحالة)",
@@ -343738,7 +343736,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink Mini (Mini X) ou Padrão (Standard 4 X)? Compare roteador, alcance Wi-Fi, consumo em watts, planos sem fidelidade e bônus de R$ 200.",
     "publishedAt": "24 de novembro de 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/starlink/starlink-mini-ou-padrao-qual-escolher-hero-pt-v2.webp",
@@ -343749,11 +343747,11 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A [Starlink](/cupons/starlink) Mini (Mini X nos pedidos) serve melhor quem quer instalação simples, baixo consumo em nobreak, portabilidade e, no plano de 100 Mbps no Brasil, ficar sem fidelidade. A Padrão (Standard 4 X, que a Starlink também chama de V4) ganha em alcance Wi-Fi e portas de rede. Ambas liberam o crédito na fatura após dois ciclos pagos pelo link oficial; confira abaixo."
+          "A [Starlink](/cupons/starlink) Mini (Mini X nos pedidos) serve melhor quem quer instalação simples, baixo consumo em nobreak e portabilidade. A Padrão (Standard 4 X) ganha em alcance Wi-Fi e portas de rede. Na primeira assinatura pelo nosso link, você pode receber R$ 200 (45 € em Portugal) na fatura depois de dois ciclos pagos."
         ],
         "links": [
           {
-            "label": "Conferir kit no meu CEP com R$ 200 na fatura após 2 ciclos (45 € PT)",
+            "label": "Consultar meu endereço e conferir o bônus",
             "href": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
             "sponsored": true
           }
@@ -343763,48 +343761,48 @@ const reviewsChunk2: unknown[] = [
         "heading": "Onde cada kit aparece hoje no pedido oficial",
         "paragraphs": [
           "Na maioria dos endereços, você não escolhe o modelo da antena solto: ele vem ligado ao plano ou à disponibilidade da região.",
-          "No Brasil, na consulta para Alto Paraíso de Goiás, o Residencial 100 Mbps (R$ 132,30/mês com 30% de ajuste sobre R$ 189 até o fim de novembro) entrega o kit Mini X por R$ 299 (R$ 499 menos R$ 200), sem contrato de 12 meses no bloco do equipamento. No Residencial Max (R$ 174,30/mês sobre R$ 249), o mesmo Mini X cai para R$ 49 com instalação profissional inclusa, mas exige contrato de 12 meses e multa de rescisão antecipada de até R$ 1.099. Nos dois planos aparece o Mini Roteador opcional por R$ 290.",
-          "Já na Avenida Paulista, em São Paulo, o endereço estava em pré-venda: sem os 30% de desconto na mensalidade e com o kit Standard 4 X (Padrão) a R$ 2.400, pago com depósito de reserva de R$ 275 hoje e sem fidelidade de 12 meses. Em Portugal (Lisboa), os planos funcionam em aluguer de 0 € (sem contratos e com devolução do kit se cancelar, envio de 20 €): o 100 Mbps (24,50 €/mês sobre 35 €) traz o Mini X, enquanto o 200 Mbps (31,50 €/mês sobre 45 €) e o Max (45,50 €/mês sobre 65 €) entregam o Standard 4, com instalação grátis apenas no Max (172 € opcional nos demais)."
+          "No Brasil, em Alto Paraíso de Goiás, o Residencial 100 Mbps (R$ 189 por mês) entrega o kit Mini X por R$ 299, sem contrato de 12 meses no bloco do equipamento. No Residencial Max (R$ 249 por mês), o mesmo Mini X sai por R$ 49 com instalação profissional inclusa, mas exige contrato de 12 meses e multa de rescisão antecipada de até R$ 1.099. Nos dois planos aparece o Mini Roteador opcional por R$ 290. Em campanhas para novos clientes, alguns endereços têm desconto nas primeiras mensalidades; veja o [guia da oferta atual](/reviews/black-friday-starlink).",
+          "Na Avenida Paulista, em São Paulo, o 100 Mbps sai por R$ 207,90 por mês e traz o Mini X por R$ 299. O Max sai por R$ 273,90 por mês, com o Mini X por R$ 49 e contrato de 12 meses. Em Portugal (Lisboa), os planos funcionam em aluguer de 0 € (sem contratos e com devolução do kit se cancelar, envio de 20 €): o 100 Mbps (35 €/mês) traz o Mini X, enquanto o 200 Mbps (45 €/mês) traz o Standard 4 e o Max (65 €/mês), o Standard 4 X, com instalação grátis apenas no Max (172 € opcional nos demais)."
         ],
         "comparisonTable": {
-          "caption": "Telas públicas de pedido consultadas em 23/11/2026. Preços e kits mudam por endereço e disponibilidade.",
+          "caption": "Telas públicas de pedido dos endereços consultados, com a mensalidade sem promoção. Preços e kits mudam por endereço e disponibilidade.",
           "headers": [
             "Mercado e plano",
             "Kit exibido no pedido",
             "Valor do kit e fidelidade",
-            "Mensalidade exibida"
+            "Mensalidade sem promoção"
           ],
           "rows": [
             [
               "Brasil, Residencial 100 Mbps (Alto Paraíso de Goiás)",
               "Mini X (Mini Roteador opcional a R$ 290)",
               "R$ 299 à vista, sem contrato de 12 meses",
-              "R$ 132,30 (cheio R$ 189)"
+              "R$ 189 por mês"
             ],
             [
               "Brasil, Residencial Max (Alto Paraíso de Goiás)",
               "Mini X (com instalação inclusa)",
               "R$ 49, contrato de 12 meses (multa até R$ 1.099)",
-              "R$ 174,30 (cheio R$ 249)"
+              "R$ 249 por mês"
             ],
             [
-              "Brasil, pré-venda (Av. Paulista, São Paulo)",
-              "Standard 4 X (Padrão)",
-              "R$ 2.400 (depósito R$ 275 hoje), sem 12 meses",
-              "R$ 189 (100 Mbps) ou R$ 249 (Max)"
+              "Brasil, 100 Mbps e Max (Av. Paulista, São Paulo)",
+              "Mini X nos dois planos",
+              "R$ 299 no 100 Mbps; R$ 49 no Max, com 12 meses",
+              "R$ 207,90 (100 Mbps) ou R$ 273,90 (Max)"
             ],
             [
               "Portugal, 100 / 200 Mbps / Max (Lisboa)",
-              "Mini X no 100 Mbps; Standard 4 no 200 e Max",
+              "Mini X no 100; Standard 4 no 200; Standard 4 X no Max",
               "Aluguer 0 € (devolver ao cancelar), sem contratos",
-              "24,50 € / 31,50 € / 45,50 €"
+              "35 € / 45 € / 65 €"
             ]
           ]
         },
         "image": {
           "src": "/images/reviews/starlink/starlink-br-planos-100mbps-alto-paraiso.webp",
           "alt": "Tela de pedido da Starlink em Alto Paraíso de Goiás mostrando o Residencial 100 Mbps por R$ 132,30 ao mês e o kit Mini X por R$ 299",
-          "caption": "Consulta em Alto Paraíso de Goiás: o plano Residencial 100 Mbps traz o kit Mini X por R$ 299 sem cláusula de 12 meses.",
+          "caption": "Captura de uma promoção anterior, em Alto Paraíso de Goiás: o plano Residencial 100 Mbps traz o kit Mini X por R$ 299 sem cláusula de 12 meses.",
           "objectFit": "contain",
           "aspectRatio": 0.9653
         }
@@ -343884,7 +343882,7 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "Se a antena ficar longe dos quartos ou atrás de laje e paredes de alvenaria, o roteador separado da Padrão resolve melhor direto da caixa do que o Wi-Fi embutido na Mini.",
           "Como vimos na prática no [nosso teste em casa da Starlink Mini X com Mini Roteador](/reviews/starlink-mini-x-teste-em-casa-primeiras-impressoes), quando o roteador Wi-Fi 5 fica dentro da antena externa (cobertura declarada de até 112 m²), o sinal perde força ao atravessar laje e paredes grossas: posicionar o Mini Roteador em um ponto intermediário entre a varanda e a sala resolveu o sinal na sala principal, embora cobrir todos os cantos de uma casa grande e dividida ainda possa pedir outro nó Mesh (aquele primeiro teste não mediu cômodo a cômodo). Na Padrão, o Router 3 entra por um cabo de 15 metros até a sala e entrega até 297 m² em Wi-Fi 6 tri-band para até 235 dispositivos. Na Mini, a saída limpa para casa grande é somar um Router Mini interno (até 204 m², R$ 290 no pedido brasileiro) ou montar mesh Starlink com até 3 nós, já que os kits não funcionam com sistemas mesh de terceiros.",
-          "Para backup de energia em nobreak ou estação portátil, a Mini leva vantagem clara: a Mini consome menos (25 a 40 W contra 75 a 100 W da Padrão). Conta nossa, pelos números oficiais de consumo: a Mini consome menos e tende a durar mais na mesma bateria de nobreak e ainda aceita alimentação USB-C PD de no mínimo 100 W (20 V/5 A) com o cabo oficial ou entrada CC de 12 a 48 V.",
+          "Para backup de energia em nobreak ou estação portátil, a Mini leva vantagem clara: a Mini consome menos (25 a 40 W contra 75 a 100 W da Padrão). Por isso, tende a durar mais na mesma bateria, e ainda aceita alimentação USB-C PD de no mínimo 100 W (20 V/5 A) com o cabo oficial ou entrada CC de 12 a 48 V.",
           "Na rede cabeada e no uso com roteador próprio ou Dual-WAN, repare em três detalhes práticos antes de passar o cabo. A Mini traz 1 porta Ethernet LAN com travamento (cabo Ethernet vendido à parte); se você plugar um RJ45 comum sem o cabo vedado oficial, a antena perde a vedação IP67 Tipo 4 contra chuva e poeira. O Router 3 da Padrão já traz duas portas Ethernet LAN protegidas dentro de casa. Ambas aceitam Modo Bypass para passar a conexão a um roteador ou sistema próprio via cabo, mas na Mini sair do Bypass exige redefinição de fábrica. Para expandir sem mesh de terceiros (incompatível), a Mini aceita mesh oficial Starlink com Router Mini, Router 3 e Router 2ª geração em até 3 nós."
         ],
         "image": {
@@ -343899,7 +343897,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Custo com indicação após 2 ciclos e regra dos 30 dias",
         "paragraphs": [
           "Os dois kits mantêm o bônus oficial da indicação quando o pedido nasce em starlink.com pelo link: R$ 200 no Brasil e 45 € em Portugal, creditados na fatura depois de dois ciclos mensais em dia.",
-          "Esse crédito entra na fatura após dois ciclos mensais pagos (ou em dinheiro pela Stripe onde disponível) e nunca abate o valor do kit no checkout. Quem compra pelo link paga exatamente o mesmo total de entrada exibido no pedido oficial e recebe R$ 200 (ou 45 € em Portugal) depois de dois meses ativos. Se você comprar a antena em varejista, marketplace ou transferência de conta, perde 100% do bônus e não consegue incluí-lo depois.",
+          "Esse crédito entra na fatura após dois ciclos mensais pagos (ou em dinheiro pela Stripe onde disponível) e nunca abate o valor do kit no checkout. Quem compra pelo link paga exatamente o mesmo total de entrada exibido no pedido oficial e recebe R$ 200 (ou 45 € em Portugal) depois dos dois ciclos. Se você comprar a antena em varejista, marketplace ou transferência de conta, perde 100% do bônus e não consegue incluí-lo depois.",
           "A mesma segurança vale para testar o alcance do Wi-Fi e o sinal na sua casa: nos termos do pedido, cancelar o serviço e devolver o kit sem danos em até 30 dias dá reembolso pelas condições exibidas na compra. Consulte o passo a passo completo na [página da indicação Starlink](/cupons/starlink) e, no Brasil, confira no [guia de fidelidade e cancelamento](/reviews/starlink-fidelidade-como-cancelar) quando existe multa de 12 meses."
         ],
         "simulator": {
@@ -343913,8 +343911,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "R$ 299 (100 Mbps, sem 12m) ou R$ 49 (Max, 12m)"
                 },
                 {
-                  "label": "Mensalidade na ativação",
-                  "value": "R$ 132,30/mês (100 Mbps) ou R$ 174,30/mês (Max)"
+                  "label": "Mensalidade sem promoção",
+                  "value": "R$ 189/mês (100 Mbps) ou R$ 249/mês (Max)"
                 },
                 {
                   "label": "Crédito de indicação pelo link",
@@ -343924,28 +343922,28 @@ const reviewsChunk2: unknown[] = [
               ],
               "totalLabel": "Pago hoje no pedido",
               "totalValue": "R$ 299 (100 Mbps) ou R$ 49 (Max)",
-              "note": "Na consulta de Alto Paraíso (GO), os dois planos entregam o Mini X; a fidelidade de 12 meses vale apenas no Max subsidiado."
+              "note": "Em Alto Paraíso de Goiás, os dois planos entregam o Mini X; a fidelidade de 12 meses vale só no Max com kit a R$ 49."
             },
             {
-              "label": "Standard 4 X (pré-venda SP) ou Standard 4 (PT) pelo link",
+              "label": "Standard 4 no 200 Mbps (Lisboa) pelo link",
               "lines": [
                 {
-                  "label": "Kit Standard hoje no pedido",
-                  "value": "Depósito R$ 275 de R$ 2.400 (SP) ou 0 € (PT)"
+                  "label": "Kit Standard 4 hoje no pedido",
+                  "value": "Aluguel de 0 €"
                 },
                 {
-                  "label": "Mensalidade na ativação",
-                  "value": "R$ 189–249/mês (SP) ou 31,50–45,50 €/mês (PT)"
+                  "label": "Mensalidade",
+                  "value": "45 €/mês"
                 },
                 {
                   "label": "Crédito de indicação pelo link",
-                  "value": "R$ 200 (BR) ou 45 € (PT) após 2 ciclos pagos",
+                  "value": "45 € (PT) após 2 ciclos pagos",
                   "highlight": true
                 }
               ],
               "totalLabel": "Pago hoje no pedido",
-              "totalValue": "R$ 275 reserva (SP) ou 20 € envio (PT)",
-              "note": "Na Av. Paulista (SP) o Standard 4 X abriu em pré-venda sem 12 meses; em Lisboa o Standard 4 sai em aluguer a 0 € no 200 Mbps e no Max."
+              "totalValue": "20 € (envio)",
+              "note": "Em Lisboa, o Standard 4 do 200 Mbps sai em aluguer de 0 €, sem contrato e com 30 dias para devolver."
             },
             {
               "label": "Kit comprado fora de starlink.com",
@@ -343998,7 +343996,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Veredito: Starlink Mini ou Padrão?",
         "paragraphs": [
           "Para backup de internet em nobreak, sítio com energia solar, instalação rápida ou para contratar o plano de 100 Mbps sem fidelidade no Brasil, a Starlink Mini (Mini X) é a escolha mais equilibrada. Ela pesa 1,10 kg, gasta de 25 a 40 W e resolve bem casas menores que 112 m² ou quem já pretende ligar um roteador próprio.",
-          "Para casa grande com paredes grossas, muitos aparelhos simultâneos ou quando você quer duas portas Ethernet protegidas e Wi-Fi 6 tri-band de até 297 m² direto na caixa, a Starlink Padrão (Standard 4 X com Router 3) entrega mais folga interna. Em Portugal, você escolhe indiretamente pelo plano (100 Mbps traz Mini X; 200 Mbps e Max trazem Standard 4). Se você optar pela Mini e o Wi-Fi não alcançar todos os quartos, pode somar o Router Mini ou cancelar o serviço e devolver o kit sem danos em até 30 dias pelos termos do pedido."
+          "Para casa grande com paredes grossas, muitos aparelhos simultâneos ou quando você quer duas portas Ethernet protegidas e Wi-Fi 6 tri-band de até 297 m² direto na caixa, a Starlink Padrão (Standard 4 X com Router 3) entrega mais folga interna. Em Portugal, você escolhe indiretamente pelo plano (100 Mbps traz Mini X; 200 Mbps, Standard 4; Max, Standard 4 X). Se você optar pela Mini e o Wi-Fi não alcançar todos os quartos, pode somar o Router Mini ou cancelar o serviço e devolver o kit sem danos em até 30 dias pelos termos do pedido."
         ],
         "emphasis": "Para economizar energia no nobreak ou evitar contrato de 12 meses no Brasil pelo 100 Mbps, a Mini resolve com folga; já para cobrir casa grande com Wi-Fi 6 forte sem comprar roteador extra, a Padrão com Router 3 entrega uma rede mais completa."
       },
@@ -344016,7 +344014,7 @@ const reviewsChunk2: unknown[] = [
     ],
     "decision": {
       "takeIf": [
-        "você quer baixo consumo em nobreak ou bateria, instalação compacta ou busca o plano de entrada sem contrato de 12 meses onde o pedido vincula o kit ao plano.",
+        "você quer baixo consumo em nobreak ou bateria, instalação compacta ou um plano de 100 Mbps sem contrato de 12 meses.",
         "a área da casa cabe na cobertura integrada da Mini ou você pretende ligá-la ao Router Mini ou a um roteador cabeado."
       ],
       "skipIf": [
@@ -344080,7 +344078,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink Mini vs Standard 4 X (V4): compare Wi-Fi 5 vs Wi-Fi 6 range, 25-40 W vs 75-100 W backup power draw, US/UK $0 rental kits and referral credit.",
     "publishedAt": "November 24, 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -344092,7 +344090,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Quick answer",
         "paragraphs": [
-          "[Starlink](/en/coupons/starlink) Mini is the better pick for simple setup, low backup power draw on a UPS or battery, and portable mounting. Standard (V4 + Router 3) wins on indoor Wi-Fi 6 coverage and dual Ethernet ports. Both kits qualify for the official referral bill credit when ordered on starlink.com; see which hardware each plan ships below."
+          "[Starlink](/en/coupons/starlink) Mini is the better pick for simple setup, low backup power draw on a UPS or battery, and portable mounting. Standard (V4 + Router 3) wins on indoor Wi-Fi 6 coverage and dual Ethernet ports. Both kits qualify for the official referral bill credit ($100 in the US, £40 in the UK, after two full paid billing cycles and confirmed on your order) when ordered on starlink.com; see which hardware each plan ships below."
         ],
         "links": [
           {
@@ -344106,11 +344104,11 @@ const reviewsChunk2: unknown[] = [
         "heading": "Where each kit shows up on US and UK order pages",
         "paragraphs": [
           "On current residential checkouts in the United States and United Kingdom, the hardware kit is tied directly to the speed tier you select rather than picked separately.",
-          "In Nevada (US), all three residential plans ship as a $0 upfront and $0/month rental ($20 plus taxes shipping today; you must return the rental hardware if you cancel, with no fixed term). Residential 100 Mbps ($38.50/mo, regular $55, optional $99 installation) includes a Starlink V5 with a Router Mini. Residential 200 Mbps ($59.50/mo, regular $85, free installation) switches to a Starlink V4 with Router 4, and Max ($91/mo, regular $130, free installation) comes with Standard 4 X plus an extra Router Mini.",
-          "In London (UK), the order page shows \"No contracts\" with £0 hardware rental (£19 shipping today; return the kit if you cancel): 100 Mbps (£40/mo, optional £74 installation) bundles a Mini Rental with a Router Mini, while 200 Mbps (£60/mo, optional £74 installation) and Max (£80/mo, free installation) ship with the larger Standard 4 kit."
+          "In Carson City, Nevada (US), all three residential plans ship as a $0 upfront and $0/month rental ($21.52 due today; you must return the rental hardware if you cancel, with no fixed term). Residential 100 Mbps ($55/mo, optional $99 installation) includes a Starlink V5 with a Router Mini. Residential 200 Mbps ($85/mo, $49 installation) and Max ($130/mo, free installation) both show the Standard 4 X in the order summary, and Max also comes with an extra Router Mini.",
+          "In Exeter (UK), the order page shows \"No contracts\" with £0 hardware rental (£19 due today; return the kit if you cancel). All three plans ship with the Standard 4 kit: 100 Mbps (£40/mo, optional £74 installation), 200 Mbps (£60/mo, optional £74 installation) and Max (£80/mo, free installation). In campaigns for new customers, some addresses get a discount on the first monthly bills; see our [current offer guide](/en/reviews/starlink-black-friday-deal)."
         ],
         "comparisonTable": {
-          "caption": "Public order pages checked on November 23, 2026. Hardware bundles and monthly prices vary by address.",
+          "caption": "Public order pages. Hardware bundles and monthly prices vary by address.",
           "headers": [
             "Market and plan",
             "Hardware in the order",
@@ -344119,26 +344117,26 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
-              "US, Residential 100 Mbps (Nevada)",
+              "US, Residential 100 Mbps (Carson City)",
               "Starlink V5 + Router Mini",
               "$0 rental ($349 credited), return if cancelled",
-              "$38.50 ($55 regular)"
+              "$55"
             ],
             [
-              "US, Residential 200 Mbps (Nevada)",
-              "Starlink V4 + Router 4 (free installation)",
+              "US, Residential 200 Mbps (Carson City)",
+              "Standard 4 X ($49 installation)",
               "$0 rental, return if cancelled",
-              "$59.50 ($85 regular)"
+              "$85"
             ],
             [
-              "US, Max (Nevada)",
+              "US, Max (Carson City)",
               "Standard 4 X + extra Router Mini (free installation)",
               "$0 rental, return if cancelled",
-              "$91 ($130 regular)"
+              "$130"
             ],
             [
-              "UK, 100 / 200 Mbps / Max (London)",
-              "Mini Rental + Router Mini (100); Standard 4 (200 / Max)",
+              "UK, 100 / 200 Mbps / Max (Exeter)",
+              "Standard 4 (all three plans)",
               "£0 rental, \"No contracts\", return if cancelled",
               "£40 / £60 / £80"
             ]
@@ -344147,7 +344145,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-us-planos-nevada-100mbps.webp",
           "alt": "Starlink residential order page for Nevada showing 100 Mbps at $38.50 per month with Starlink V5, Router Mini and $0 rental hardware",
-          "caption": "Nevada order screen: Residential 100 Mbps bundles a Starlink V5 with a Router Mini at $0 rental.",
+          "caption": "Order screen from an earlier promotion: Residential 100 Mbps bundles a Starlink V5 with a Router Mini at $0 rental.",
           "objectFit": "contain",
           "aspectRatio": 0.7159
         }
@@ -344226,7 +344224,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Wi-Fi in a large home, UPS battery runtime and Ethernet wiring",
         "paragraphs": [
           "When the dish sits outside behind concrete or brick walls, bringing a separate Wi-Fi 6 router indoors beats relying solely on a dish-integrated radio.",
-          "As seen in our [hands-on Starlink Mini X and Router Mini home test](/en/reviews/starlink-mini-x-home-test-first-impressions), because the Mini's built-in Wi-Fi 5 (rated up to 112 m² and 128 devices) broadcasts from outdoors, roof tiles and thick masonry walls weaken indoor reach: repositioning one Router Mini to an intermediate indoor spot between the balcony dish and the main living room resolved the living-room signal, though covering every corner of a large divided house may still take another mesh node (our initial test did not measure room-by-room speeds). Standard solves that by running a 15 m cable indoors to the Router 3 (up to 297 m² and 235 devices on tri-band Wi-Fi 6). That is also why current US and UK 100 Mbps orders pair the compact dish with an indoor Router Mini (up to 204 m² and 235 devices), and both kits support Starlink mesh up to 3 nodes (third-party mesh systems are not supported).",
+          "As seen in our [hands-on Starlink Mini X and Router Mini home test](/en/reviews/starlink-mini-x-home-test-first-impressions), because the Mini's built-in Wi-Fi 5 (rated up to 112 m² and 128 devices) broadcasts from outdoors, roof tiles and thick masonry walls weaken indoor reach: repositioning one Router Mini to an intermediate indoor spot between the balcony dish and the main living room resolved the living-room signal, though covering every corner of a large divided house may still take another mesh node (our initial test did not measure room-by-room speeds). Standard solves that by running a 15 m cable indoors to the Router 3 (up to 297 m² and 235 devices on tri-band Wi-Fi 6). That is also why current US 100 Mbps orders pair the compact dish with an indoor Router Mini (up to 204 m² and 235 devices), and both kits support Starlink mesh up to 3 nodes (third-party mesh systems are not supported).",
           "For backup power on a UPS or portable power station, the Mini has a decisive advantage: it averages 25 to 40 W versus 75 to 100 W on Standard. Based on those official power ratings, the Mini consumes less power and tends to last noticeably longer on the same battery capacity, and it can run from 12 to 48 V DC or USB-C PD (at least 100 W 20 V/5 A using the official cable).",
           "If you plan to run Ethernet cables or a Dual-WAN failover router, check the ports before wiring. The Mini has 1 locking Ethernet LAN port and the Ethernet cable is sold separately; using a regular unsealed RJ45 plug voids its IP67 Type 4 weather seal. Standard's indoor Router 3 gives you two protected LAN ports. Both support Bypass mode to pass the connection over Ethernet to your own router or mesh system, though exiting Bypass on the Mini requires a factory reset. For official Starlink mesh (compatible with Router Mini, Router 3, and Gen 2 routers up to 3 nodes; incompatible with third-party mesh), both kits stay within the Starlink ecosystem."
         ],
@@ -344241,7 +344239,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Referral credit after 2 billing cycles and the 30-day return rule",
         "paragraphs": [
-          "Both Mini and Standard kits qualify for the official referral reward when ordered on starlink.com through the referral link: US$ 100 in the US and £40 in the UK, applied as a bill credit after two paid billing cycles.",
+          "Both Mini and Standard kits qualify for the official referral reward when ordered on starlink.com through the referral link: US$ 100 in the US and £40 in the UK, applied as a bill credit after two full paid billing cycles. Confirm it on your order before paying.",
           "This reward applies as a bill credit after two paid billing cycles (or in cash via Stripe where available) and never reduces the kit price at checkout; on US and UK rental plans, upfront hardware is already $0 or £0, and you only pay shipping today. Kits bought at retail stores, marketplaces or via account transfer do not qualify and cannot be linked retroactively.",
           "You also have 30 days to test real Wi-Fi reach and sky visibility at home: under the order terms, cancelling the service and returning the undamaged kit within 30 days qualifies for a refund as stated at checkout. Check full referral eligibility on our [Starlink referral page](/en/coupons/starlink) and read our [contract, cancellation and refund guide](/en/reviews/starlink-contract-cancel-refund) before ordering."
         ],
@@ -344249,15 +344247,15 @@ const reviewsChunk2: unknown[] = [
           "title": "Simulator: upfront cost and when the referral credit lands",
           "scenarios": [
             {
-              "label": "100 Mbps Mini / V5 via referral link",
+              "label": "100 Mbps via referral link",
               "lines": [
                 {
-                  "label": "Rental kit (US V5 + Router Mini / UK Mini)",
+                  "label": "Rental kit (US V5 + Router Mini / UK Standard 4)",
                   "value": "$0 (US) or £0 (UK) rental hardware"
                 },
                 {
                   "label": "Monthly service price",
-                  "value": "$38.50/mo (US) or £40/mo (UK)"
+                  "value": "$55/mo (US) or £40/mo (UK)"
                 },
                 {
                   "label": "Referral bill credit via link",
@@ -344266,8 +344264,8 @@ const reviewsChunk2: unknown[] = [
                 }
               ],
               "totalLabel": "Due at checkout today",
-              "totalValue": "$20 + taxes (US) or £19 (UK); credit arrives after 2 cycles",
-              "note": "Values read from Nevada and London order pages; credit applies to bills after 2 cycles, not kit checkout."
+              "totalValue": "$21.52 (US) or £19 (UK); credit arrives after 2 cycles",
+              "note": "Values read from Carson City and Exeter order pages; credit applies to bills after 2 cycles, not kit checkout."
             },
             {
               "label": "200 Mbps / Max Standard via referral link",
@@ -344278,7 +344276,7 @@ const reviewsChunk2: unknown[] = [
                 },
                 {
                   "label": "Monthly service (200 Mbps US / UK)",
-                  "value": "$59.50/mo (US, $0 install) or £60/mo (UK)"
+                  "value": "$85/mo (US, $49 install) or £60/mo (UK)"
                 },
                 {
                   "label": "Referral bill credit via link",
@@ -344287,8 +344285,8 @@ const reviewsChunk2: unknown[] = [
                 }
               ],
               "totalLabel": "Due at checkout today",
-              "totalValue": "$20 + taxes (US) or £19 (UK); credit arrives after 2 cycles",
-              "note": "Return the rented hardware undamaged if you cancel; Max also includes free pro installation in UK."
+              "totalValue": "$21.52 (US) or £19 (UK); credit arrives after 2 cycles",
+              "note": "Return the rented hardware undamaged if you cancel; Max also includes free professional installation."
             },
             {
               "label": "Kit bought outside starlink.com (retail)",
@@ -344298,7 +344296,7 @@ const reviewsChunk2: unknown[] = [
                   "value": "Full hardware purchase upfront"
                 },
                 {
-                  "label": "$0 rental or plan promo",
+                  "label": "$0 rental or site bundle",
                   "value": "Unavailable outside official checkout"
                 },
                 {
@@ -344330,7 +344328,7 @@ const reviewsChunk2: unknown[] = [
           "title": "5 checks before choosing your kit",
           "items": [
             "I checked on starlink.com which kit comes with each speed tier at my address (V5/Mini + Router Mini vs V4/Standard 4 X) and whether pro installation is free.",
-            "I checked Wi-Fi layout: over 112 m² or thick walls need the Router Mini included in US/UK 100 Mbps orders, Standard's Router 3 (up to 297 m²), or Starlink mesh.",
+            "I checked Wi-Fi layout: over 112 m² or thick walls need the Router Mini included in US 100 Mbps orders, Standard's Router 3 (up to 297 m²), or Starlink mesh.",
             "For UPS or portable battery backup, I compared the Mini's 25 to 40 W average draw against Standard's 75 to 100 W.",
             "For wired Dual-WAN or Ethernet runs, I noted that Mini has 1 locking port (cable not included, standard RJ45 loses IP67) while Router 3 has 2 ports indoors.",
             "I started the order from the official referral link before checkout to lock in the credit after 2 cycles and the 30-day rule to cancel and return undamaged."
@@ -344340,7 +344338,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Verdict: Starlink Mini or Standard?",
         "paragraphs": [
-          "For power backup on a UPS or solar station, compact roof or balcony installs, or entry-level 100 Mbps service, the Starlink Mini is the most efficient choice. Its lower 25 to 40 W power draw consumes less energy and tends to last noticeably longer on a UPS or battery than Standard (75 to 100 W), and US and UK 100 Mbps rental bundles already pair it with an indoor Router Mini to lift Wi-Fi 6 coverage up to 204 m².",
+          "For power backup on a UPS or solar station, compact roof or balcony installs, or entry-level 100 Mbps service, the Starlink Mini is the most efficient choice. Its lower 25 to 40 W power draw consumes less energy and tends to last noticeably longer on a UPS or battery than Standard (75 to 100 W), and the US 100 Mbps rental bundle already pairs it with an indoor Router Mini to lift Wi-Fi 6 coverage up to 204 m².",
           "For larger homes with thick walls, heavy multi-device households, or anyone who wants tri-band Wi-Fi 6 up to 297 m² and dual Ethernet ports right out of the box, Starlink Standard (V4 + Router 3) is built for full-home coverage. In both cases, cancelling the service and returning the undamaged kit within 30 days is covered under the order terms if real-world testing falls short."
         ],
         "emphasis": "For UPS battery backup and lightweight mounting, Starlink Mini draws substantially less power (25 to 40 W vs 75 to 100 W) and tends to last longer on battery; for large-home Wi-Fi 6 coverage and wired ports straight out of the box, Standard with Router 3 is the stronger indoor setup."
@@ -344349,7 +344347,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Frequently asked questions",
         "bullets": [
           "Is Starlink Mini slower than Standard? Residential speeds are governed mainly by the plan tier you subscribe to (100 Mbps, 200 Mbps or Max) and local capacity. The main hardware gap is indoor Wi-Fi coverage (112 m² Wi-Fi 5 built-in vs 297 m² Wi-Fi 6 tri-band on Router 3) and power draw.",
-          "Can Starlink Mini cover a large house without another router? By itself, the dish's integrated Wi-Fi 5 reaches up to 112 m² and loses strength through roofs and thick walls. US and UK 100 Mbps rental kits include a Router Mini indoors (up to 204 m²), and you can add up to 3 Starlink mesh nodes.",
+          "Can Starlink Mini cover a large house without another router? By itself, the dish's integrated Wi-Fi 5 reaches up to 112 m² and loses strength through roofs and thick walls. The US 100 Mbps rental kit includes a Router Mini indoors (up to 204 m²), and you can add up to 3 Starlink mesh nodes.",
           "Which kit uses less power on a UPS or backup battery? Starlink Mini averages 25 to 40 W (and supports 100 W 20 V/5 A USB-C PD with the official cable), whereas Standard averages 75 to 100 W. With lower draw, the Mini consumes less power and tends to last longer on the same battery.",
           "Can I connect an Ethernet cable and use Bypass mode on both? Yes. Mini has 1 locking Ethernet LAN port (Ethernet cable sold separately; a regular RJ45 cable voids IP67) and Router 3 has 2 locking LAN ports. Both support Bypass mode to pass the connection over Ethernet to your own router or mesh (exiting Bypass on Mini requires a factory reset) and official Starlink mesh (compatible with Router Mini, Router 3, and Gen 2 routers up to 3 nodes; incompatible with third-party mesh).",
           "Does the referral credit work on both Starlink Mini and Standard? Yes. Ordering either kit directly on starlink.com via the referral link applies the US$ 100 (US) or £40 (UK) bill credit after two paid monthly cycles.",
@@ -344423,7 +344421,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink Mini o Estándar (Standard 4): router, cobertura Wi-Fi, consumo de 25-40 W vs 75-100 W, alquiler en España, compra en México y bono oficial.",
     "publishedAt": "24 de noviembre de 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -344435,7 +344433,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Respuesta rápida",
         "paragraphs": [
-          "[Starlink](/es/coupons/starlink) Mini (Mini X) conviene si buscas instalación sencilla, bajo consumo en SAI o batería, portabilidad o, en México, evitar el plazo de 12 meses del Standard 4 X. El kit Estándar (Standard 4) gana en cobertura Wi-Fi y puertos Ethernet. Ambos mantienen el bono oficial en starlink.com; mira cómo aparece cada uno abajo."
+          "[Starlink](/es/coupons/starlink) Mini (Mini X) conviene si buscas instalación sencilla, bajo consumo en SAI o batería, portabilidad o, en México, evitar el plazo de 12 meses del Standard 4 X. El kit Estándar (Standard 4) gana en cobertura Wi-Fi y puertos Ethernet. Si eres cliente nuevo y pides por nuestro enlace, con cualquiera de los dos kits puedes recibir el crédito en factura (45 € en España y 700 MXN de referencia en México, según tu pedido) tras dos ciclos mensuales completos pagados; mira cómo aparece cada uno abajo."
         ],
         "links": [
           {
@@ -344449,11 +344447,11 @@ const reviewsChunk2: unknown[] = [
         "heading": "Dónde aparece cada kit hoy en España y México",
         "paragraphs": [
           "Según el país, el kit cambia por el plan que eliges o por selección directa en pantalla.",
-          "En España (Madrid), los tres planes van en alquiler de 0 € sin permanencia de 12 meses (19 € de envío hoy; hay que devolver el hardware alquilado si cancelas). El Residencial 100 Mbps (24,50 €/mes, base 35 € con 30 % hasta fin de noviembre) entrega el Mini X; en cambio, el 200 Mbps (31,50 €/mes, base 45 €, instalación opcional de 172 € igual que en 100 Mbps) y el Máx. (45,50 €/mes, base 65 €, instalación profesional a 0 €) entregan el Standard 4.",
+          "En España (Madrid), los tres planes van en alquiler de 0 € sin permanencia de 12 meses (19 € de envío hoy; hay que devolver el hardware alquilado si cancelas). El Residencial 100 Mbps (35 €/mes) entrega el Mini X; en cambio, el 200 Mbps (45 €/mes, instalación opcional de 172 € igual que en 100 Mbps) y el Máx. (65 €/mes, instalación profesional a 0 €) entregan el Standard 4. En campañas para clientes nuevos, algunas direcciones tienen descuento en las primeras mensualidades: mira la [guía de la oferta actual](/es/reviews/starlink-black-friday-oferta).",
           "En México (Ciudad de México), la pantalla mostró únicamente Residencial Max ($1,485 MXN al mes más $55 MXN de costo del servicio regulatorio) con compra directa y elección entre dos kits: el Kit Starlink Mini sale en $2,303 MXN ($2,999 menos $696; $2,778 MXN hoy con $475 MXN de envío) sin botón de plazo de 12 meses en el resumen, mientras que el Standard 4 X cuesta $5,743 MXN ($7,599 menos $1,856; $6,218 MXN hoy) e incluye un plazo de 12 meses con tarifa de rescisión anticipada de hasta $4,600 MXN."
         ],
         "comparisonTable": {
-          "caption": "Pantallas públicas de pedido consultadas el 23/11/2026. Precios y kits varían según la dirección.",
+          "caption": "Pantallas públicas de pedido, con la mensualidad sin promoción. Precios y kits varían según la dirección.",
           "headers": [
             "Mercado y plan",
             "Kit en el pedido",
@@ -344465,13 +344463,13 @@ const reviewsChunk2: unknown[] = [
               "España, Residencial 100 Mbps (Madrid)",
               "Mini X",
               "Alquiler 0 €, sin permanencia (devolver al cancelar)",
-              "24,50 € (base 35 €)"
+              "35 €"
             ],
             [
               "España, 200 Mbps y Máx. (Madrid)",
               "Standard 4 (instalación 0 € en Máx.)",
               "Alquiler 0 €, sin permanencia (devolver al cancelar)",
-              "31,50 € (200) / 45,50 € (Máx.)"
+              "45 € (200) / 65 € (Máx.)"
             ],
             [
               "México, Residencial Max + Kit Mini (CDMX)",
@@ -344490,7 +344488,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-es-planos-madrid.webp",
           "alt": "Pantalla de pedido de Starlink en Madrid con el plan 100 Mbps a 24,50 € al mes, el alquiler del Mini X a 0 € y el aviso de devolución",
-          "caption": "Pedido en Madrid: el plan de 100 Mbps incluye el Mini X en alquiler a 0 € sin compromiso anual.",
+          "caption": "Captura de una promoción anterior en Madrid: el plan de 100 Mbps incluye el Mini X en alquiler a 0 € sin compromiso anual.",
           "objectFit": "contain",
           "aspectRatio": 0.622
         }
@@ -344584,7 +344582,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Coste con el bono de referido tras 2 ciclos y regla de 30 días",
         "paragraphs": [
-          "Tanto la antena Mini como el kit Standard conservan el bono oficial cuando el pedido nace en starlink.com desde el enlace de referido: 45 € en España y, como valor de referencia de noviembre en México, MX$ 700 (confirma el importe en tu pantalla de pedido antes de pagar).",
+          "Tanto la antena Mini como el kit Standard conservan el bono oficial cuando el pedido nace en starlink.com desde el enlace de referido: 45 € en España y, como valor de referencia en México, MX$ 700 (confirma el importe en tu pantalla de pedido antes de pagar).",
           "Este crédito entra en la factura después de dos ciclos mensuales completos y al día (o en efectivo mediante Stripe donde esté disponible) y nunca rebaja el precio del hardware en el checkout. Si compras un kit en tienda física, marketplace o por transferencia de cuenta, pierdes el bono por completo y no se puede añadir después.",
           "Para comprobar si el Wi-Fi o la cobertura del cielo te convencen en casa, aplica la regla de 30 días: cancelar el servicio y devolver el kit sin daños dentro de los 30 días da derecho al reembolso según las condiciones mostradas en tu pedido. Revisa cómo activar el bono en la [página de referido Starlink](/es/coupons/starlink) y consulta las diferencias de contrato en la [guía de permanencia y cancelación](/es/reviews/starlink-permanencia-cancelar)."
         ],
@@ -344600,17 +344598,17 @@ const reviewsChunk2: unknown[] = [
                 },
                 {
                   "label": "Cuota mensual (100 Mbps ES / Max MX)",
-                  "value": "24,50 €/mes (ES) o $1,485+$55 MXN (MX)"
+                  "value": "35 €/mes (ES) o $1,485+$55 MXN (MX)"
                 },
                 {
                   "label": "Bono de referido tras 2 ciclos",
-                  "value": "45 € (ES) o MX$ 700 ref. nov. (MX)",
+                  "value": "45 € (ES) o MX$ 700 ref. (MX)",
                   "highlight": true
                 }
               ],
               "totalLabel": "A pagar hoy en el pedido",
               "totalValue": "19 € envío (ES) o $2,778 MXN (MX); bono tras 2 ciclos",
-              "note": "En México el bono es referencia de noviembre: confirma el importe en tu pantalla de pedido antes de pagar."
+              "note": "En México el bono es una referencia: confirma el importe en tu pantalla de pedido antes de pagar."
             },
             {
               "label": "Kit Standard 4 / 4 X por enlace oficial",
@@ -344621,17 +344619,17 @@ const reviewsChunk2: unknown[] = [
                 },
                 {
                   "label": "Cuota mensual (200 ES / Max MX)",
-                  "value": "31,50 €/mes (ES) o $1,485+$55 MXN (MX)"
+                  "value": "45 €/mes (ES) o $1,485+$55 MXN (MX)"
                 },
                 {
                   "label": "Bono de referido tras 2 ciclos",
-                  "value": "45 € (ES) o MX$ 700 ref. nov. (MX)",
+                  "value": "45 € (ES) o MX$ 700 ref. (MX)",
                   "highlight": true
                 }
               ],
               "totalLabel": "A pagar hoy en el pedido",
               "totalValue": "19 € envío (ES) o $6,218 MXN (MX); bono tras 2 ciclos",
-              "note": "En España devuelves el kit al cancelar; en México el Standard 4 X tiene plazo de 12 meses. En México, frente a la referencia de noviembre de MX$ 700, confirma el importe en tu pantalla de pedido antes de pagar."
+              "note": "En España devuelves el kit al cancelar; en México el Standard 4 X tiene plazo de 12 meses. En México, frente a la referencia de MX$ 700, confirma el importe en tu pantalla de pedido antes de pagar."
             },
             {
               "label": "Kit comprado fuera de starlink.com",
@@ -344641,7 +344639,7 @@ const reviewsChunk2: unknown[] = [
                   "value": "Hardware pagado íntegro, sin oferta de plan"
                 },
                 {
-                  "label": "Alquiler 0 € o promo de dirección",
+                  "label": "Alquiler 0 € o descuento por dirección",
                   "value": "No aplica fuera de starlink.com"
                 },
                 {
@@ -344732,7 +344730,7 @@ const reviewsChunk2: unknown[] = [
       }
     ],
     "cta": {
-      "text": "El pedido se abre en starlink.com desde el enlace de referido oficial, mostrando el kit disponible en tu dirección y manteniendo los 30 días para cancelar y devolver el kit sin daños. El bono (45 € en España; en México MX$ 700 de referencia en noviembre —confirma el importe en tu pantalla de pedido antes de pagar—) llega a tu factura tras dos ciclos pagados.",
+      "text": "El pedido se abre en starlink.com desde el enlace de referido oficial, mostrando el kit disponible en tu dirección y manteniendo los 30 días para cancelar y devolver el kit sin daños. El bono (45 € en España; en México MX$ 700 de referencia —confirma el importe en tu pantalla de pedido antes de pagar—) llega a tu factura tras dos ciclos pagados.",
       "label": "Ver kit en mi dirección con 45 € (ES) o bono tras 2 ciclos",
       "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
       "sponsored": true
@@ -344766,7 +344764,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink Mini ou Standard 4 X : comparez Wi-Fi 5 vs Wi-Fi 6, 25-40 W vs 75-100 W sur onduleur, location à 0 € selon le forfait et parrainage de 45 €.",
     "publishedAt": "24 novembre 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -344778,7 +344776,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Réponse rapide",
         "paragraphs": [
-          "[Starlink](/fr/coupons/starlink) Mini (Mini X) convient aux installations simples, à la faible consommation sur onduleur ou batterie et aux petits logements. Le kit Standard (Standard 4 X, que Starlink appelle aussi V4, avec Router 3) l'emporte sur la portée Wi-Fi 6 et les ports filaires. Les deux kits donnent droit au crédit de parrainage sur starlink.com. Découvrez ci-dessous quel forfait livre chaque antenne."
+          "[Starlink](/fr/coupons/starlink) Mini (Mini X) convient aux installations simples, à la faible consommation sur onduleur ou batterie et aux petits logements. Le kit Standard (Standard 4 X, que Starlink appelle aussi V4, avec Router 3) l'emporte sur la portée Wi-Fi 6 et les ports filaires. Les deux kits donnent droit au crédit de parrainage de 45 € sur starlink.com, versé après deux cycles mensuels payés et à confirmer sur la commande. Découvrez ci-dessous quel forfait livre chaque antenne."
         ],
         "links": [
           {
@@ -344792,42 +344790,42 @@ const reviewsChunk2: unknown[] = [
         "heading": "Où chaque kit apparaît dans la commande en France",
         "paragraphs": [
           "Sur la commande résidentielle en France, vous ne choisissez pas l'antenne isolément : le matériel livré dépend directement du forfait sélectionné.",
-          "Lors de notre consultation pour une adresse à Paris, les trois forfaits utilisent du matériel loué à 0 € (0 € à la commande et 0 € par mois, 19 € de livraison aujourd'hui, sans durée minimale fixe, à renvoyer en cas d'annulation). Le forfait 100 Mbit/s (24,50 €/mois, tarif de base 35 € avec 30 % de remise jusqu'à la fin novembre ; installation pro facultative à 172 €) est livré avec le Mini X.",
-          "En passant au forfait 200 Mbit/s (31,50 €/mois, base 45 €, installation facultative à 172 €) ou au forfait Max (45,50 €/mois, base 65 €, installation pro offerte à 0 €), le matériel bascule automatiquement sur le kit Standard 4. La prime de parrainage de 45 € en France s'applique indifféremment sur les deux matériels."
+          "Lors de notre consultation pour une adresse à Guéret (place Bonnyaud), les trois forfaits utilisent du matériel loué à 0 € (0 € à la commande et 0 € par mois, 19 € de livraison aujourd'hui, sans durée minimale fixe, à renvoyer en cas d'annulation). Le forfait 100 Mbit/s (35 €/mois, sans promotion ; installation pro facultative à 172 €) est livré avec le Mini X. Lors des campagnes pour nouveaux clients, certaines adresses bénéficient d'une réduction sur les premières mensualités : consultez le [guide de l'offre actuelle](/fr/reviews/starlink-black-friday-offre).",
+          "En passant au forfait 200 Mbit/s (45 €/mois, installation facultative à 172 €) ou au forfait Max (65 €/mois, installation pro offerte à 0 €), le matériel bascule automatiquement sur le kit Standard 4. La prime de parrainage de 45 € en France s'applique indifféremment sur les deux matériels."
         ],
         "comparisonTable": {
-          "caption": "Pages de commande publiques consultées le 23/11/2026 pour Paris. Les offres peuvent varier selon l'adresse.",
+          "caption": "Pages de commande publiques pour Guéret, sans promotion. Les offres peuvent varier selon l'adresse.",
           "headers": [
-            "Forfait résidentiel (Paris)",
+            "Forfait résidentiel (Guéret)",
             "Kit inclus dans la commande",
             "Tarif matériel et conditions",
-            "Mensualité affichée"
+            "Mensualité sans promotion"
           ],
           "rows": [
             [
               "100 Mbit/s",
               "Mini X (installation pro 172 € facultative)",
               "Location 0 €, sans durée fixe (à renvoyer si résiliation)",
-              "24,50 € (base 35 €)"
+              "35 €"
             ],
             [
               "200 Mbit/s",
               "Standard 4 (installation pro 172 € facultative)",
               "Location 0 €, sans durée fixe (à renvoyer si résiliation)",
-              "31,50 € (base 45 €)"
+              "45 €"
             ],
             [
               "Max",
               "Standard 4 (installation pro offerte 0 €)",
               "Location 0 €, sans durée fixe (à renvoyer si résiliation)",
-              "45,50 € (base 65 €)"
+              "65 €"
             ]
           ]
         },
         "image": {
           "src": "/images/reviews/starlink/starlink-fr-planos-paris.webp",
           "alt": "Page des forfaits Starlink à Paris montrant le 100 Mbit/s à 24,50 € par mois avec le matériel Mini X loué à 0 €",
-          "caption": "Commande à Paris : le forfait 100 Mbit/s associe le Mini X à la location à 0 € sans engagement de durée.",
+          "caption": "Capture d'une promotion antérieure à Paris : le forfait 100 Mbit/s associe le Mini X à la location à 0 € sans engagement de durée.",
           "objectFit": "contain",
           "aspectRatio": 0.5909
         }
@@ -344936,8 +344934,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "0 € (à renvoyer en cas d'annulation)"
                 },
                 {
-                  "label": "Mensualité affichée (Paris)",
-                  "value": "24,50 €/mois (base 35 €)"
+                  "label": "Mensualité affichée (Guéret)",
+                  "value": "35 €/mois"
                 },
                 {
                   "label": "Crédit de parrainage via le lien",
@@ -344947,7 +344945,7 @@ const reviewsChunk2: unknown[] = [
               ],
               "totalLabel": "À payer aujourd'hui à la commande",
               "totalValue": "19 € de livraison ; 45 € crédités après 2 cycles",
-              "note": "Montants relevés sur la page Paris ; le crédit s'impute sur les factures après 2 mois actifs."
+              "note": "Montants relevés sur la page de commande de Guéret ; le crédit s'impute sur les factures après deux cycles mensuels payés."
             },
             {
               "label": "200 Mbit/s ou Max Standard 4 via le lien",
@@ -344958,7 +344956,7 @@ const reviewsChunk2: unknown[] = [
                 },
                 {
                   "label": "Mensualité (200 Mbit/s / Max)",
-                  "value": "31,50 € ou 45,50 €/mois (install. 0 € sur Max)"
+                  "value": "45 € ou 65 €/mois (install. 0 € sur Max)"
                 },
                 {
                   "label": "Crédit de parrainage via le lien",
@@ -345103,7 +345101,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink Mini oder Standard 4 X: WLAN-Reichweite, 25-40 W vs. 75-100 W Stromverbrauch, Mietmodell nach Tarif in Deutschland und 45 € Gutschrift.",
     "publishedAt": "24. November 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -345115,7 +345113,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Schnelle Antwort",
         "paragraphs": [
-          "[Starlink](/de/coupons/starlink) Mini (Mini X) passt am besten zu einfacher Montage, geringem Stromverbrauch an USV oder Akku und kleineren Wohnflächen. Das Standard-Kit (V4 + Router 3) punktet bei WLAN-6-Reichweite und zwei LAN-Anschlüssen im Haus. Beide Kits berechtigen über den Empfehlungslink zur offiziellen Rechnungsgutschrift auf starlink.com; unten sehen Sie, welcher Tarif welches Kit liefert."
+          "[Starlink](/de/coupons/starlink) Mini (Mini X) passt am besten zu einfacher Montage, geringem Stromverbrauch an USV oder Akku und kleineren Wohnflächen. Das Standard-Kit (V4 + Router 3) punktet bei WLAN-6-Reichweite und zwei LAN-Anschlüssen im Haus. Als Neukunde können Sie über den Empfehlungslink bei beiden Kits nach zwei bezahlten Abrechnungszyklen 45 € Rechnungsgutschrift erhalten, den Betrag bestätigt die Bestellung; unten sehen Sie, welcher Tarif welches Kit liefert."
         ],
         "links": [
           {
@@ -345129,42 +345127,42 @@ const reviewsChunk2: unknown[] = [
         "heading": "Welches Kit bei der Bestellung in Deutschland erscheint",
         "paragraphs": [
           "Auf der deutschen Bestellseite wählen Sie nicht die Antenne einzeln aus, sondern das Miet-Kit richtet sich nach dem gewählten Tarif.",
-          "In unserer Abfrage für Berlin laufen alle drei Wohnkunden-Tarife als Miete für 0 € im Monat (19 € Versand heute; Vertrag automatisch von Monat zu Monat auf unbestimmte Zeit, Kündigung gebührenfrei, gemietete Hardware muss bei Kündigung zurück). Wer 100 Mbit/s wählt (17,50 €/Monat in den ersten 3 Monaten, danach 35 €; Montage 172 € optional), bekommt das Mini X.",
-          "Beim Tarif mit 200 Mbit/s (27,50 €/Monat für 3 Monate, danach 55 €; Montage 172 € optional) sowie bei Max (37,50 €/Monat für 3 Monate, danach 75 €; Montage 0 €) wechselt die Miet-Hardware automatisch auf das größere Standard 4."
+          "In unserer Abfrage für Berlin laufen alle drei Wohnkunden-Tarife als Miete für 0 € im Monat (19 € Versand heute; Vertrag automatisch von Monat zu Monat auf unbestimmte Zeit, Kündigung gebührenfrei, gemietete Hardware muss bei Kündigung zurück). Wer 100 Mbit/s wählt (35 €/Monat; Montage 172 € optional), bekommt das Mini X. In Aktionen für Neukunden gibt es an manchen Adressen Rabatt auf die ersten Monatsraten, das aktuelle Angebot steht im [Ratgeber zum aktuellen Angebot](/de/reviews/starlink-black-friday-angebot).",
+          "Beim Tarif mit 200 Mbit/s (55 €/Monat; Montage 172 € optional) sowie bei Max (75 €/Monat; Montage 0 €) wechselt die Miet-Hardware automatisch auf das größere Standard 4."
         ],
         "comparisonTable": {
-          "caption": "Öffentliche Bestellseiten vom 23.11.2026 für Berlin. Verfügbarkeit und Konditionen richten sich nach Ihrer Adresse.",
+          "caption": "Öffentliche Bestellseiten für Berlin (Alexanderplatz), Monatspreise ohne Aktion. Verfügbarkeit und Konditionen richten sich nach Ihrer Adresse.",
           "headers": [
             "Tarif (Berlin)",
             "Enthaltenes Kit",
             "Hardware-Modell und Laufzeit",
-            "Monatspreis (3 Monate / regulär)"
+            "Monatspreis (ohne Aktion)"
           ],
           "rows": [
             [
               "100 Mbit/s",
               "Mini X (Montage 172 € optional)",
               "0 € Miete, monatlich gebührenfrei kündbar (Rückgabe bei Ausstieg)",
-              "17,50 € / danach 35 €"
+              "35 €"
             ],
             [
               "200 Mbit/s",
               "Standard 4 (Montage 172 € optional)",
               "0 € Miete, monatlich gebührenfrei kündbar (Rückgabe bei Ausstieg)",
-              "27,50 € / danach 55 €"
+              "55 €"
             ],
             [
               "Max",
               "Standard 4 (Montage 0 € inklusive)",
               "0 € Miete, monatlich gebührenfrei kündbar (Rückgabe bei Ausstieg)",
-              "37,50 € / danach 75 €"
+              "75 €"
             ]
           ]
         },
         "image": {
           "src": "/images/reviews/starlink/starlink-de-planos-berlim.webp",
           "alt": "Starlink-Bestellseite für Berlin mit 100 Mbit/s zu 17,50 € im Monat und dem Mini X zur Miete für 0 €",
-          "caption": "Bestellansicht für Berlin: Im Tarif 100 Mbit/s wird das Mini X als 0-€-Mietkit bereitgestellt.",
+          "caption": "Aufnahme aus einer früheren Aktion: Im Tarif 100 Mbit/s wird das Mini X als 0-€-Mietkit bereitgestellt.",
           "objectFit": "contain",
           "aspectRatio": 0.5909
         }
@@ -345273,8 +345271,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "0 € (Rückgabe bei Kündigung)"
                 },
                 {
-                  "label": "Monatspreis (Berlin, 3 Monate / danach)",
-                  "value": "17,50 €/Monat, dann 35 €/Monat"
+                  "label": "Monatspreis (Berlin)",
+                  "value": "35 €/Monat"
                 },
                 {
                   "label": "Empfehlungsgutschrift über den Link",
@@ -345294,8 +345292,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "0 € (Rückgabe bei Kündigung)"
                 },
                 {
-                  "label": "Monatspreis (200 Mbit/s / Max, 3 Mon.)",
-                  "value": "27,50 € oder 37,50 €/Monat (danach 55 / 75 €)"
+                  "label": "Monatspreis (200 Mbit/s / Max)",
+                  "value": "55 € oder 75 €/Monat"
                 },
                 {
                   "label": "Empfehlungsgutschrift über den Link",
@@ -345440,7 +345438,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink Mini o Standard 4 X: confronta Wi-Fi 5 e Wi-Fi 6, consumi 25-40 W vs 75-100 W su gruppo di continuità, noleggio 0 € e credito da 45 €.",
     "publishedAt": "24 novembre 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -345452,7 +345450,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Risposta rapida",
         "paragraphs": [
-          "[Starlink](/it/coupons/starlink) Mini (Mini X) è la scelta migliore per installazioni semplici, bassi consumi su gruppo di continuità o batteria e spazi ridotti. Lo Standard (Standard 4 X, che Starlink chiama anche V4, con Router 3) vince per portata Wi-Fi 6 e porte cablate interne. Entrambi danno diritto al credito invito ufficiale su starlink.com; vedi sotto quale piano assegna ciascun kit."
+          "[Starlink](/it/coupons/starlink) Mini (Mini X) è la scelta migliore per installazioni semplici, bassi consumi su gruppo di continuità o batteria e spazi ridotti. Lo Standard (Standard 4 X, che Starlink chiama anche V4, con Router 3) vince per portata Wi-Fi 6 e porte cablate interne. Entrambi danno diritto al credito di invito di 45 € in fattura su starlink.com, dopo due cicli mensili pagati (da confermare nell'ordine); vedi sotto quale piano assegna ciascun kit."
         ],
         "links": [
           {
@@ -345466,42 +345464,42 @@ const reviewsChunk2: unknown[] = [
         "heading": "Dove compare ciascun kit nell'ordine in Italia",
         "paragraphs": [
           "Nella pagina d'ordine residenziale in Italia il kit non viene selezionato a parte: cambia automaticamente in base alla fascia di velocità scelta.",
-          "Nella verifica per Milano, tutti e tre i piani usano hardware a noleggio a 0 € (0 € iniziali e 0 € al mese, spedizione 19 € oggi, «Nessun contratto, prova di 30 giorni», da restituire in caso di disdetta). Scegliendo il piano da 100 Mbps (17,50 €/mese per 3 mesi fino a fine novembre, poi 35 €; installazione professionale opzionale 172 €) l'ordine abbina il kit Mini X.",
-          "Passando a 200 Mbps (22,50 €/mese per 3 mesi, poi 45 €; installazione opzionale 172 €) o al piano Max (32,50 €/mese per 3 mesi, poi 65 €; installazione professionale gratuita a 0 €), il kit incluso diventa automaticamente lo Standard 4."
+          "Nella verifica per Milano, tutti e tre i piani usano hardware a noleggio a 0 € (0 € iniziali e 0 € al mese, spedizione 19 € oggi, «Nessun contratto, prova di 30 giorni», da restituire in caso di disdetta). Scegliendo il piano da 100 Mbps (35 €/mese; installazione professionale opzionale 172 €) l'ordine abbina il kit Mini X.",
+          "Passando a 200 Mbps (45 €/mese; installazione opzionale 172 €) o al piano Max (65 €/mese; installazione professionale gratuita a 0 €), il kit incluso diventa automaticamente lo Standard 4. Nelle campagne per i nuovi clienti, alcuni indirizzi hanno uno sconto sulle prime mensilità: consulta la [guida all'offerta attuale](/it/reviews/starlink-black-friday-offerta)."
         ],
         "comparisonTable": {
-          "caption": "Pagine d'ordine pubbliche consultate il 23/11/2026 per Milano. Prezzi e kit possono variare in base all'indirizzo.",
+          "caption": "Pagine d'ordine pubbliche per Milano, con il canone mensile senza promozione. Prezzi e kit possono variare in base all'indirizzo.",
           "headers": [
             "Piano residenziale (Milano)",
             "Kit incluso nell'ordine",
             "Formula hardware e vincolo",
-            "Canone mensile (primi 3 mesi / poi)"
+            "Canone mensile senza promozione"
           ],
           "rows": [
             [
               "100 Mbps",
               "Mini X (installazione 172 € facoltativa)",
               "Noleggio 0 €, nessun contratto (da restituire se disdici)",
-              "17,50 € / poi 35 €"
+              "35 €"
             ],
             [
               "200 Mbps",
               "Standard 4 (installazione 172 € facoltativa)",
               "Noleggio 0 €, nessun contratto (da restituire se disdici)",
-              "22,50 € / poi 45 €"
+              "45 €"
             ],
             [
               "Max",
               "Standard 4 (installazione inclusa 0 €)",
               "Noleggio 0 €, nessun contratto (da restituire se disdici)",
-              "32,50 € / poi 65 €"
+              "65 €"
             ]
           ]
         },
         "image": {
           "src": "/images/reviews/starlink/starlink-it-planos-milao.webp",
           "alt": "Pagina dei piani Starlink a Milano con il piano 100 Mbps a 17,50 € al mese e il kit Mini X a noleggio a 0 €",
-          "caption": "Schermata di Milano: il piano 100 Mbps include il Mini X a noleggio 0 € senza vincoli contrattuali.",
+          "caption": "Schermata di una promozione precedente a Milano: il piano 100 Mbps include il Mini X a noleggio 0 € senza vincoli contrattuali.",
           "objectFit": "contain",
           "aspectRatio": 0.6065
         }
@@ -345610,8 +345608,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "0 € (da restituire in caso di disdetta)"
                 },
                 {
-                  "label": "Canone mensile (Milano, primi 3 mesi / poi)",
-                  "value": "17,50 €/mese, poi 35 €/mese"
+                  "label": "Canone mensile (Milano)",
+                  "value": "35 €/mese"
                 },
                 {
                   "label": "Credito invito tramite link",
@@ -345631,8 +345629,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "0 € (da restituire in caso di disdetta)"
                 },
                 {
-                  "label": "Canone (200 Mbps / Max, primi 3 mesi)",
-                  "value": "22,50 € o 32,50 €/mese (poi 45 / 65 €)"
+                  "label": "Canone mensile (200 Mbps / Max)",
+                  "value": "45 € o 65 €/mese"
                 },
                 {
                   "label": "Credito invito tramite link",
@@ -345777,7 +345775,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink MiniとStandard（V4）の違いを公式仕様で比較。消費電力25〜40Wと75〜100W、Wi-Fi 5とWi-Fi 6、LANポート数、日本のホームプランでの提供形態と7,000円特典の条件を確認。",
     "publishedAt": "2026年11月24日",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -345789,7 +345787,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "クイックアンサー",
         "paragraphs": [
-          "省電力（平均25〜40 W）でポータブル電源やUPSとの併用がしやすく、限られた設置スペースにも収まるのは[Starlink](/ja/coupons/starlink) Miniです。一方、広い住宅での単体Wi-Fiカバー（最大297 m²）やTri-BandのWi-Fi 6、有線LANの扱いやすさを重視するならStandard（Standard 4 X。Starlinkは「V4」とも呼びます。Router 3付属）が有利になります。東京駅の住所で確認した日本の公式注文画面では「ホーム」プランにMiniレンタル＋小型ルーター（Router Mini）が初期費用JP¥0で付くため、国内の住宅契約ではMini＋Router Miniが基本構成になりますが、量販店での購入や海外利用・広い家での配線検討では両者の公式仕様差を把握しておくことが重要です。"
+          "省電力（平均25〜40 W）でポータブル電源やUPSとの併用がしやすく、限られた設置スペースにも収まるのは[Starlink](/ja/coupons/starlink) Miniです。一方、広い住宅での単体Wi-Fiカバー（最大297 m²）やTri-BandのWi-Fi 6、有線LANの扱いやすさを重視するならStandard（Standard 4 X。Starlinkは「V4」とも呼びます。Router 3付属）が有利になります。東京駅の住所で確認した日本の公式注文画面では「ホーム」プランにMiniレンタル＋小型ルーター（Router Mini）が初期費用JP¥0で付くため、国内の住宅契約ではMini＋Router Miniが基本構成になりますが、量販店での購入や海外利用・広い家での配線検討では両者の公式仕様差を把握しておくことが重要です。なお、紹介リンクから新規契約すると、請求サイクル2回分を支払い終えたあとに7,000円の請求クレジットが入ります（注文画面で表示額をご確認ください）。"
         ],
         "links": [
           {
@@ -345802,11 +345800,11 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "注文画面でどちらのキットが表示されるか（日本と海外の違い）",
         "paragraphs": [
-          "Starlinkのハードウェア選択は、利用する国やプランによって注文画面での出し方が異なります。2026年11月23日に東京駅の住所で公開注文画面を確認したところ、日本の住宅向けプランは「ホーム」（最大300+ Mbps）の1種類で、月額は通常JP¥7,100のところ50%割引のJP¥3,550/月（11月30日までのキャンペーン表示）、配送料はJP¥3,000でした。ハードウェア欄には「Miniレンタル」と「小型ルーター（Router Mini）」が初期費用JP¥0・月額キット料金JP¥0で組み込まれており、サービス解約時にレンタル機器を返却する仕組みです。",
+          "Starlinkのハードウェア選択は、利用する国やプランによって注文画面での出し方が異なります。東京駅の住所で公開注文画面を確認したところ、日本の住宅向けプランは「ホーム」（最大300+ Mbps）の1種類で、月額はJP¥7,100、配送料はJP¥3,000でした。新規のお客様向けのキャンペーンでは、住所によって最初の月額料金が割引されることがあります。[現在のオファーガイド](/ja/reviews/starlink-black-friday-ja)をご覧ください。ハードウェア欄には「Miniレンタル」と「小型ルーター（Router Mini）」が初期費用JP¥0・月額キット料金JP¥0で組み込まれており、サービス解約時にレンタル機器を返却する仕組みです。",
           "つまり日本の公式オンライン注文では、最初からMini本体に別体の小型ルーター（Router Mini）が組み合わさった状態で届きます。日本の正規販売店（ビックカメラ、コストコ、ヤマダデンキ、KDDI）でStandardキット単体を購入する選択肢や、韓国（Mini ₩160,000／Standard 4 X ₩275,000の買い切り選択）や米国（100 MbpsはV5＋Router Mini、200 MbpsやMaxはV4／Standard 4 Xのレンタル）のようにアンテナを自由に選べる・プランで切り替わる市場を比較する際にも、MiniとStandardの仕様差を知っておく必要があります。解約・返却ルールの詳細は[Starlinkの契約と解約ガイド](/ja/reviews/starlink-cancel-ja)も参照してください。"
         ],
         "comparisonTable": {
-          "caption": "2026年11月23日に各国の公開注文画面で確認したハードウェア提供形態の比較。実際の構成は入力した住所で必ず確認してください。",
+          "caption": "各国の公開注文画面で確認したハードウェア提供形態の比較。実際の構成は入力した住所で必ず確認してください。",
           "headers": [
             "市場・プラン例",
             "注文画面で届く主なキット",
@@ -345843,7 +345841,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-ja-planos-toquio.webp",
           "alt": "東京の住所で表示されたStarlink注文画面。ホームプランJP¥3,550/月とハードウェア初期費用JP¥0のレンタル条件を表示",
-          "caption": "東京駅の住所で確認したStarlinkの公開注文画面。ホームプランはMiniレンタル（JP¥0）がセットになっています。",
+          "caption": "以前のキャンペーン時の東京駅の住所の公開注文画面。ホームプランはMiniレンタル（JP¥0）がセットになっています。",
           "objectFit": "contain",
           "aspectRatio": 0.694
         }
@@ -345936,7 +345934,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "どちらを選んでも使える7,000円紹介クレジットとコスト試算",
         "paragraphs": [
           "公式サイト（starlink.com）の専用紹介リンクから新規契約する場合、MiniでもStandardでも住宅向け・旅行向けプランであれば紹介プログラムの対象になります。日本では、有効な契約を2請求サイクル継続してお支払いいただくと、7,000円が請求額へのクレジットとして付与されます（紹介元にも同額が付与されます）。",
-          "重要な点として、この紹介クレジットは2請求サイクルの支払い完了後に請求額へのクレジット（対象地域ではStripe経由の現金受取を選択できる場合もあります）として付与され、注文時のキット価格や配送料（東京の例では配送料JP¥3,000）から直接差し引かれることはありません。まず注文当日の支払額をそのまま把握したうえで、2か月後に戻る特典として見込むのが正確です。詳しい受け取り手順や対象条件は[Starlink紹介リンクの使い方](/ja/coupons/starlink)にまとめています。",
+          "重要な点として、この紹介クレジットは2請求サイクルの支払い完了後に請求額へのクレジット（対象地域ではStripe経由の現金受取を選択できる場合もあります）として付与され、注文時のキット価格や配送料（東京の例では配送料JP¥3,000）から直接差し引かれることはありません。まず注文当日の支払額をそのまま把握したうえで、請求サイクル2回分の支払い後に戻る特典として見込むのが正確です。詳しい受け取り手順や対象条件は[Starlink紹介リンクの使い方](/ja/coupons/starlink)にまとめています。",
           "また、日本の家電量販店やECマーケットプレイスでキットを先に購入してからアプリで有効化する方法では、starlink.com経由の初期注文とみなされず7,000円クレジットの対象外になるほか、日本の公式注文画面のJP¥0レンタルも使えません。購入先の違いによる損得は[Starlinkは公式サイトと量販店・通販のどちらで買うべきか](/ja/reviews/starlink-buy-official-or-retail-ja)で詳しく比較しています。"
         ],
         "simulator": {
@@ -345946,8 +345944,8 @@ const reviewsChunk2: unknown[] = [
               "label": "公式・紹介リンク経由（Miniレンタル＋Router Mini）",
               "lines": [
                 {
-                  "label": "ホーム月額（東京・50%割引適用時）",
-                  "value": "JP¥3,550/月（通常 JP¥7,100）"
+                  "label": "ホーム月額（東京駅の住所）",
+                  "value": "JP¥7,100/月"
                 },
                 {
                   "label": "初期ハードウェア（Mini＋小型ルーター）",
@@ -345961,14 +345959,14 @@ const reviewsChunk2: unknown[] = [
               ],
               "totalLabel": "注文当日の支払額（配送料）",
               "totalValue": "JP¥3,000",
-              "note": "紹介クレジットは2か月経過後に請求へ反映され、当日の支払額からは引かれません。30日間のお試し返却条件が適用されます。"
+              "note": "紹介クレジットは請求サイクル2回分の支払い後に請求へ反映され、当日の支払額からは引かれません。30日間のお試し返却条件が適用されます。"
             },
             {
               "label": "公式・紹介リンクなし（直接注文）",
               "lines": [
                 {
-                  "label": "ホーム月額（東京・50%割引適用時）",
-                  "value": "JP¥3,550/月（通常 JP¥7,100）"
+                  "label": "ホーム月額（東京駅の住所）",
+                  "value": "JP¥7,100/月"
                 },
                 {
                   "label": "初期ハードウェア（Mini＋小型ルーター）",
@@ -346115,7 +346113,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "스타링크 Mini(₩160,000) vs 스탠다드 4 X(₩275,000) 비교. 소비전력 25~40W와 75~100W, Wi-Fi 5·6, LAN 포트, 바이패스 모드 및 30일 반납 조건을 정리했습니다.",
     "publishedAt": "2026년 11월 24일",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -346127,7 +346125,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "빠른 답변",
         "paragraphs": [
-          "한국 주문 화면에서는 요금제와 무관하게 Mini와 스탠다드 4 X 중 원하는 키트를 직접 고를 수 있습니다. 저전력(25~40 W)과 UPS·휴대용 전원 운용이 목적이면 Mini가 유리하고, 넓은 실내 Wi-Fi 6(최대 297 m²)와 유선 LAN 2포트가 필요하면 스탠다드 4 X(V4 + Router 3)가 맞습니다. 두 키트 모두 공식 추천 링크 조건이 적용되며, 결제 전에 주문 화면 금액을 확인하세요."
+          "한국 주문 화면에서는 요금제와 무관하게 Mini와 스탠다드 4 X 중 원하는 키트를 직접 고를 수 있습니다. 저전력(25~40 W)과 UPS·휴대용 전원 운용이 목적이면 Mini가 유리하고, 넓은 실내 Wi-Fi 6(최대 297 m²)와 유선 LAN 2포트가 필요하면 스탠다드 4 X(V4 + Router 3)가 맞습니다. 두 키트 모두 공식 추천 링크 조건이 적용되며, 두 번의 월 결제 주기를 완납하면 청구서 크레딧(한국 65,000원)을 받습니다. 결제 전에 주문 화면 금액을 확인하세요."
         ],
         "links": [
           {
@@ -346140,11 +346138,11 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "서울 주문 화면에서 확인한 두 키트의 위치",
         "paragraphs": [
-          "2026년 11월 23일 서울시청 주소로 공개 주문 화면을 확인했을 때, 한국은 미국·유럽·일본처럼 0원 임대 키트를 쓰는 나라가 아니라 하드웨어를 직접 구매하는 방식이었습니다. 요금제는 100Mbps(월 ₩34,000, 정가 ₩68,000)와 맥스(월 ₩46,500, 정가 ₩93,000) 두 가지이며, 11월 말까지 50% 할인이 표시되어 있었습니다. 하단 하드웨어 탭에서는 사용자가 Mini와 Standard 중 하나를 자유롭게 전환할 수 있었습니다.",
-          "표시된 키트 가격은 50% 할인이 적용되어 Mini 키트 ₩160,000(세금 별도), 스탠다드 4 X 키트 ₩275,000(세금 별도)였습니다. 100Mbps + Mini 조합의 오늘 결제 금액은 배송비(₩29,091)와 세금(₩17,455)을 합쳐 ₩192,000이었고, 맥스 + 스탠다드 4 X 조합은 오늘 결제 금액이 ₩307,000이었습니다. 두 조합 모두 약정 문구는 보이지 않았고, 결제는 한국에서 발급한 카드만 지원된다는 안내가 붙어 있었습니다. 해지 및 반납 규정은 [스타링크 약정과 해지 가이드](/ko/reviews/starlink-cancel-ko)에서 자세히 볼 수 있습니다."
+          "서울시청 주소로 공개 주문 화면을 확인했을 때, 한국은 미국·유럽·일본처럼 0원 임대 키트를 쓰는 나라가 아니라 하드웨어를 직접 구매하는 방식이었습니다. 요금제는 100Mbps(월 ₩68,000)와 맥스(월 ₩93,000) 두 가지입니다. 신규 고객 대상 캠페인에서는 일부 주소가 첫 몇 달 요금 할인을 받기도 하며, 진행 중인 내용은 [현재 오퍼 가이드](/ko/reviews/starlink-black-friday-ko)에서 볼 수 있습니다. 하단 하드웨어 탭에서는 사용자가 Mini와 Standard 중 하나를 자유롭게 전환할 수 있었습니다.",
+          "주문 화면에 표시된 키트 가격은 Mini 키트 ₩160,000(세금 포함), 스탠다드 4 X 키트 ₩275,000(세금 포함)였습니다. 100Mbps + Mini 조합의 오늘 결제 금액은 배송비(₩29,091)와 세금(₩17,455)을 합쳐 ₩192,000이었고, 맥스 + 스탠다드 4 X 조합은 오늘 결제 금액이 ₩307,000이었습니다. 두 조합 모두 약정 문구는 보이지 않았고, 결제는 한국에서 발급한 카드만 지원된다는 안내가 붙어 있었습니다. 해지 및 반납 규정은 [스타링크 약정과 해지 가이드](/ko/reviews/starlink-cancel-ko)에서 자세히 볼 수 있습니다."
         ],
         "comparisonTable": {
-          "caption": "2026년 11월 23일 서울시청 주소 기준 공개 주문 화면과 해외 참고 사례 비교. 실제 가격은 주소와 시점에 따라 달라집니다.",
+          "caption": "서울시청 주소 기준 공개 주문 화면과 해외 참고 사례 비교. 실제 가격은 주소와 시점에 따라 달라집니다.",
           "headers": [
             "시장 및 선택 조합",
             "장비 방식",
@@ -346155,25 +346153,25 @@ const reviewsChunk2: unknown[] = [
             [
               "한국 서울: 100Mbps + Mini",
               "하드웨어 구매",
-              "Mini ₩160,000 / 월 ₩34,000 (오늘 결제 ₩192,000)",
+              "Mini ₩160,000 / 월 ₩68,000 (오늘 결제 ₩192,000)",
               "약정 문구 없음, 30일 이내 손상 없이 반납 시 환불"
             ],
             [
               "한국 서울: 맥스 + 스탠다드 4 X",
               "하드웨어 구매",
-              "스탠다드 4 X ₩275,000 / 월 ₩46,500 (오늘 결제 ₩307,000)",
+              "스탠다드 4 X ₩275,000 / 월 ₩93,000 (오늘 결제 ₩307,000)",
               "약정 문구 없음, 30일 이내 손상 없이 반납 시 환불"
             ],
             [
               "미국 네바다: 100 Mbps / Max",
               "0원 임대",
-              "초기 US$ 0 / 월 US$ 38.50~91 (배송 US$ 20 + 세금)",
+              "초기 US$ 0 / 월 US$ 55~130 (오늘 결제 US$ 21.52)",
               "해지 시 임대 장비 반납 필수"
             ],
             [
               "일본 도쿄: 홈",
               "0원 임대",
-              "Mini + Router Mini JP¥0 / 월 JP¥3,550 (배송 JP¥3,000)",
+              "Mini + Router Mini JP¥0 / 월 JP¥7,100 (배송 JP¥3,000)",
               "해지 시 임대 장비 반납 필수"
             ]
           ]
@@ -346181,7 +346179,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-ko-planos-seul.webp",
           "alt": "서울 주소 기준 스타링크 공식 주문 화면. 100Mbps 요금제와 Mini ₩160,000, Standard 선택 토글이 표시됨",
-          "caption": "서울 주문 화면: 한국에서는 구매자가 Mini와 Standard 중 원하는 키트를 직접 선택할 수 있습니다.",
+          "caption": "이전 프로모션 때 캡처한 서울 주문 화면: 한국에서는 구매자가 Mini와 Standard 중 원하는 키트를 직접 선택할 수 있습니다.",
           "objectFit": "contain",
           "aspectRatio": 0.8041
         }
@@ -346284,12 +346282,12 @@ const reviewsChunk2: unknown[] = [
               "label": "공식 추천 링크 + 100Mbps + Mini",
               "lines": [
                 {
-                  "label": "Mini 키트 (50% 할인)",
-                  "value": "₩160,000 (세금 별도)"
+                  "label": "Mini 키트 (주문 화면 표시 가격)",
+                  "value": "₩160,000 (세금 포함)"
                 },
                 {
-                  "label": "월 요금 (할인 시 / 정상가)",
-                  "value": "₩34,000/월 (정상 ₩68,000)"
+                  "label": "월 요금",
+                  "value": "₩68,000/월"
                 },
                 {
                   "label": "2주기 납부 후 추천 크레딧",
@@ -346305,12 +346303,12 @@ const reviewsChunk2: unknown[] = [
               "label": "공식 추천 링크 + 맥스 + 스탠다드 4 X",
               "lines": [
                 {
-                  "label": "스탠다드 4 X 키트 (50% 할인)",
-                  "value": "₩275,000 (세금 별도)"
+                  "label": "스탠다드 4 X 키트 (주문 화면 표시 가격)",
+                  "value": "₩275,000 (세금 포함)"
                 },
                 {
-                  "label": "월 요금 (할인 시 / 정상가)",
-                  "value": "₩46,500/월 (정상 ₩93,000)"
+                  "label": "월 요금",
+                  "value": "₩93,000/월"
                 },
                 {
                   "label": "2주기 납부 후 추천 크레딧",
@@ -346454,7 +346452,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink Mini 還是 Standard（V4＋Router 3）？比較 25–40 W 與 75–100 W 耗電、Wi-Fi 5 與 Wi-Fi 6、網口數與 Router Mini 差異，並整理台港澳現況與海外訂購實例。",
     "publishedAt": "2026年11月24日",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -346466,7 +346464,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "Starlink Mini（結帳常標示為 Mini X）把 Wi-Fi 5 路由器直接做進天線裡，體積小且平均耗電僅 25–40 W，最適合小宅、陽台簡便安裝、行動攜帶或接 UPS 不斷電系統備援。[Starlink](/zh-hant/coupons/starlink) Standard（V4／第 3 代）搭配獨立的 Router 3，具備 Wi-Fi 6 三頻、最高 297 m² 室內覆蓋與 2 個有線網路埠，更適合多樓層住宅與高密度連網。需先提醒的是，Starlink 目前沒有繁體中文介面，在台灣、香港與中國大陸也沒有一般住宅官網直購；若你在海外透過官方推薦連結下單，兩種套件都能適用推薦獎勵，付款前請務必在訂購頁確認實際金額與硬體模式。"
+          "Starlink Mini（結帳常標示為 Mini X）把 Wi-Fi 5 路由器直接做進天線裡，體積小且平均耗電僅 25–40 W，最適合小宅、陽台簡便安裝、行動攜帶或接 UPS 不斷電系統備援。[Starlink](/zh-hant/coupons/starlink) Standard（V4／第 3 代）搭配獨立的 Router 3，具備 Wi-Fi 6 三頻、最高 297 m² 室內覆蓋與 2 個有線網路埠，更適合多樓層住宅與高密度連網。需先提醒的是，Starlink 目前沒有繁體中文介面，在台灣、香港與中國大陸也沒有一般住宅官網直購；若你在海外透過官方推薦連結下單，兩種套件都能適用推薦獎勵（馬來西亞為 RM180，付滿兩個完整計費週期後以帳單抵扣入帳），付款前請務必在訂購頁確認實際金額與硬體模式。"
         ],
         "links": [
           {
@@ -346480,10 +346478,10 @@ const reviewsChunk2: unknown[] = [
         "heading": "沒有中文官網時，海外訂購頁怎麼配對這兩款硬體？",
         "paragraphs": [
           "打開 Starlink 官網的語言選單，目前找不到繁體中文或簡體中文，台灣、香港與中國大陸也沒有開放住宅服務直購頁面。因此海外華語用戶通常會在英文或當地語言介面輸入地址下單，而系統往往會根據「國家」與「方案」決定你能拿到 Mini 還是 Standard。",
-          "我們在 2026 年 11 月 23 日實測多個海外公開地址後發現三種常見做法：第一種是「同地址依方案拆開買斷或租賃」，例如馬來西亞吉隆坡同一個地址上，100 Mbps 方案（月費 RM 135）要求買斷 Mini X（RM 900，含運費 RM 89 今日實付 RM 989），而 Max 方案（月費 RM 235）則提供 Rental Kit (Mini X) RM 0 租賃（今日僅付運費 RM 89，取消時須歸還）。第二種是「依方案切換天線」，例如美國內華達州在 100 Mbps（US$ 38.50／月）提供 Starlink V5 + Router Mini 租賃 US$ 0，到了 200 Mbps 與 Max 才換成 V4／Standard 4 X 套件；第三種則是「由買家自由點選硬體」，例如韓國首爾頁面可自由選購 Mini（₩160,000）或 Standard 4 X（₩275,000）。關於各國合約與歸還規則，可參考[Starlink 合約與取消指南](/zh-hant/reviews/starlink-cancel-zh-hant)。"
+          "我們查看多個海外公開地址後發現三種常見做法：第一種是「同地址依方案拆開買斷或租賃」，例如馬來西亞吉隆坡同一個地址上，100 Mbps 方案（月費 RM 135）要求買斷 Mini X（RM 900，含運費 RM 89 今日實付 RM 989），而 Max 方案（月費 RM 235）則提供 Rental Kit (Mini X) RM 0 租賃（今日僅付運費 RM 89，取消時須歸還）。第二種是「依方案切換天線」，例如美國內華達州在 100 Mbps（US$ 55／月）提供 Starlink V5 + Router Mini 租賃 US$ 0，到了 200 Mbps 與 Max 才換成 Standard 4 X 套件；第三種則是「由買家自由點選硬體」，例如韓國首爾頁面可自由選購 Mini（₩160,000）或 Standard 4 X（₩275,000）。關於各國合約與歸還規則，可參考[Starlink 合約與取消指南](/zh-hant/reviews/starlink-cancel-zh-hant)。新客戶活動期間，部分地址的前幾期月費會有折扣，詳見[目前優惠指南](/zh-hant/reviews/starlink-black-friday-zh-hant)。"
         ],
         "comparisonTable": {
-          "caption": "2026 年 11 月 23 日於 starlink.com 各海外公開訂購頁讀取的硬體配對範例，實際條件以你的地址為準。",
+          "caption": "starlink.com 各海外公開訂購頁的硬體配對範例，實際條件以你的地址為準。",
           "headers": [
             "海外市場範例",
             "訂購頁提供的硬體",
@@ -346506,7 +346504,7 @@ const reviewsChunk2: unknown[] = [
             [
               "美國（內華達 100 Mbps／Max）",
               "V5 + Router Mini ／ Standard 4 X + Router Mini",
-              "租賃 US$ 0（月費 US$ 38.50／US$ 91）",
+              "租賃 US$ 0（月費 US$ 55／US$ 130）",
               "無年約，取消服務須歸還租賃設備"
             ],
             [
@@ -346649,7 +346647,7 @@ const reviewsChunk2: unknown[] = [
                 },
                 {
                   "label": "Max 月費（例）",
-                  "value": "US$ 91／月（原價 US$ 130）"
+                  "value": "US$ 130／月"
                 },
                 {
                   "label": "滿兩個週期後推薦抵扣",
@@ -346658,7 +346656,7 @@ const reviewsChunk2: unknown[] = [
                 }
               ],
               "totalLabel": "下單當天實付（含運費）",
-              "totalValue": "US$ 20 ＋稅",
+              "totalValue": "US$ 21.52（含運費與稅費）",
               "note": "符合頁面條款下，30 天內取消服務並完好歸還設備可申請退還套件與首月費用。"
             },
             {
@@ -346793,7 +346791,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink Mini 还是 Standard（V4＋Router 3）？对比 25–40 W 与 75–100 W 功耗、Wi-Fi 5 与 Wi-Fi 6、网口数与 Router Mini 差异，并说明中国大陆及港澳台现状与海外实操。",
     "publishedAt": "2026年11月24日",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -346805,7 +346803,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "Starlink Mini（结账页面常称为 Mini X）把 Wi-Fi 5 路由器直接集成在天线内部，尺寸小且平均功耗仅 25–40 W，适合小户型、阳台便携安装、移动携带或接 UPS 不间断电源做断网备份。[Starlink](/zh-hans/coupons/starlink) Standard（Standard 4 X，Starlink 也称 V4／第 3 代）配有独立的 Router 3 路由器，支持 Wi-Fi 6 三频、最高 297 m² 覆盖和 2 个有线网口，更适合大户型和多设备住宅。需要先行说明的是，Starlink 目前没有简体中文界面，在中国大陆、台湾和香港也没有开放住宅官网直购；如果你在海外通过推荐链接下单，两款套件都能参与推荐奖励，付款前请务必在订单页面核对实际显示金额。"
+          "Starlink Mini（结账页面常称为 Mini X）把 Wi-Fi 5 路由器直接集成在天线内部，尺寸小且平均功耗仅 25–40 W，适合小户型、阳台便携安装、移动携带或接 UPS 不间断电源做断网备份。[Starlink](/zh-hans/coupons/starlink) Standard（Standard 4 X，Starlink 也称 V4／第 3 代）配有独立的 Router 3 路由器，支持 Wi-Fi 6 三频、最高 297 m² 覆盖和 2 个有线网口，更适合大户型和多设备住宅。需要先行说明的是，Starlink 目前没有简体中文界面，在中国大陆、台湾和香港也没有开放住宅官网直购；如果你在海外通过推荐链接下单，两款套件都能参与推荐奖励（马来西亚为 RM180，付满两个完整计费周期后记入账单），付款前请务必在订单页面核对实际显示金额。"
         ],
         "links": [
           {
@@ -346819,10 +346817,10 @@ const reviewsChunk2: unknown[] = [
         "heading": "没有中文官网时，海外订单页怎么分配这两款套件？",
         "paragraphs": [
           "查看 Starlink 官网的语言列表可以发现，目前既没有简体中文也没有繁体中文，中国大陆、台湾和香港也未提供一般家用直购入口。因此海外用户下单时需要使用英文或当地语言界面，而系统往往直接按“国家”和“所选套餐”决定配备 Mini 还是 Standard。",
-          "我们在 2026 年 11 月 23 日查询多个海外公开地址后，总结出三种主要规则：第一种是“同地址按套餐区分买断或租用”，例如马来西亚吉隆坡同一地址上，100 Mbps 套餐（每月 RM 135）需购买 Mini X（RM 900，加运费 RM 89 今日实付 RM 989），而 Max 套餐（每月 RM 235）则提供 Rental Kit (Mini X) RM 0 租用（今日仅付运费 RM 89，取消时须退回）。第二种是“按套餐切换硬件”，例如美国内华达州 100 Mbps（US$ 38.50／月）配送 Starlink V5 + Router Mini 租用 US$ 0，200 Mbps 与 Max 才升级为 V4／Standard 4 X 套件；第三种是“买家自主切换选购”，例如韩国首尔订单页允许用户自由选择购买 Mini（₩160,000）或 Standard 4 X（₩275,000）。各地区退回与合约规定见[Starlink 合约与取消指南](/zh-hans/reviews/starlink-cancel-zh-hans)。"
+          "我们查询多个海外公开地址后，总结出三种主要规则：第一种是“同地址按套餐区分买断或租用”，例如马来西亚吉隆坡同一地址上，100 Mbps 套餐（每月 RM 135）需购买 Mini X（RM 900，加运费 RM 89 今日实付 RM 989），而 Max 套餐（每月 RM 235）则提供 Rental Kit (Mini X) RM 0 租用（今日仅付运费 RM 89，取消时须退回）。第二种是“按套餐切换硬件”，例如美国内华达州 100 Mbps（US$ 55／月）配送 Starlink V5 + Router Mini 租用 US$ 0，200 Mbps 与 Max 才升级为 V4／Standard 4 X 套件；第三种是“买家自主切换选购”，例如韩国首尔订单页允许用户自由选择购买 Mini（₩160,000）或 Standard 4 X（₩275,000）。各地区退回与合约规定见[Starlink 合约与取消指南](/zh-hans/reviews/starlink-cancel-zh-hans)。在面向新客户的活动里，部分地址的头几期月费会有折扣，见[当前优惠指南](/zh-hans/reviews/starlink-black-friday-zh-hans)。"
         ],
         "comparisonTable": {
-          "caption": "2026 年 11 月 23 日在 starlink.com 海外公开页面读取的硬件规则示例，实际条款以你的订单地址为准。",
+          "caption": "在 starlink.com 海外公开页面读取的硬件规则示例，实际条款以你的订单地址为准。",
           "headers": [
             "海外市场示例",
             "页面配备硬件",
@@ -346845,7 +346843,7 @@ const reviewsChunk2: unknown[] = [
             [
               "美国（内华达 100 Mbps／Max）",
               "V5 + Router Mini ／ Standard 4 X + Router Mini",
-              "租用 US$ 0（月费 US$ 38.50／US$ 91）",
+              "租用 US$ 0（月费 US$ 55／US$ 130）",
               "无年约限制，取消服务时须归还租用设备"
             ],
             [
@@ -346988,7 +346986,7 @@ const reviewsChunk2: unknown[] = [
                 },
                 {
                   "label": "Max 月费（例）",
-                  "value": "US$ 91／月（原价 US$ 130）"
+                  "value": "US$ 130／月"
                 },
                 {
                   "label": "付清两个周期后推荐抵扣",
@@ -346997,7 +346995,7 @@ const reviewsChunk2: unknown[] = [
                 }
               ],
               "totalLabel": "下单当天应付（含运费）",
-              "totalValue": "US$ 20 ＋税",
+              "totalValue": "US$ 21.52",
               "note": "按页面条款，30 天内取消服务并完好退回设备可申请退还套件与首月费用。"
             },
             {
@@ -347132,7 +347130,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "الفرق الرسمي بين Starlink Mini وStandard 4 X: استهلاك 25–40 واط مقابل 75–100 واط، Wi-Fi 5 وWi-Fi 6، وخيار الشراء المباشر في عُمان وقطر قبل الدفع.",
     "publishedAt": "24 نوفمبر 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -347144,7 +347142,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "الإجابة السريعة",
         "paragraphs": [
-          "اختر [Starlink](/ar/coupons/starlink) Mini إذا كنت تريد حجمًا أصغر واستهلاك طاقة منخفضًا (25–40 واط) للبطاريات وUPS وسعرًا أقل في عُمان. أما للمنازل الواسعة ذات الجدران الخرسانية، فيتفوّق Standard 4 X (الذي تسميه Starlink أيضًا V4) مع Router 3 بتغطية Wi-Fi 6 حتى 297 م² ومنفذي Ethernet. وكلاهما مؤهل لمكافأة الإحالة عبر الرابط الرسمي على starlink.com مع تأكيد المبلغ قبل الدفع."
+          "اختر [Starlink](/ar/coupons/starlink) Mini إذا كنت تريد حجمًا أصغر واستهلاك طاقة منخفضًا (25–40 واط) للبطاريات وUPS وسعرًا أقل في عُمان. أما للمنازل الواسعة ذات الجدران الخرسانية، فيتفوّق Standard 4 X (الذي تسميه Starlink أيضًا V4) مع Router 3 بتغطية Wi-Fi 6 حتى 297 م² ومنفذي Ethernet. وكلاهما مؤهل لمكافأة الإحالة عبر الرابط الرسمي على starlink.com (15 ر.ع. في عُمان و160 ر.ق. في قطر) رصيدًا في الفاتورة بعد دورتين شهريتين مدفوعتين كاملتين، مع تأكيد المبلغ في الطلب قبل الدفع."
         ],
         "links": [
           {
@@ -347157,11 +347155,11 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "أين يظهر كل جهاز في شاشة الطلب في عُمان وقطر والخارج؟",
         "paragraphs": [
-          "تتوفر واجهة starlink.com الرسمية باللغة العربية في الأسواق العربية المدعومة، ومن أبرزها سلطنة عُمان ودولة قطر. وفي فحصنا لصفحة الطلب العامة لمسقط (عُمان) بتاريخ 23 نوفمبر 2026، كان الطبق يُباع شراءً مباشرًا دون إيجار وبعبارة «بدون تعاقد، فترة تجريبية 30 يومًا» على باقة «المنازل» (OMR 30 شهريًا، والشحن OMR 10)، مع حرية الاختيار بين Mini بسعر OMR 80 (الإجمالي اليوم OMR 90) أو Standard 4 X بسعر OMR 160 (الإجمالي اليوم OMR 170). وتتطلب صفحة عُمان وثيقة هوية بصورة بعد الطلب ورقمًا يبدأ بـ +968 وبطاقة صادرة في إحدى دول الخليج.",
-          "في الدوحة (قطر)، ظهرت باقة «المنازل Lite» بسعر 220 QAR شهريًا مع شراء مباشر (Standard 4 X بسعر 1,500 QAR + شحن 80 QAR = 1,580 QAR اليوم، أو خيار Mini عند توفره في الطلب) وبعبارة «بدون تعاقد» أيضًا. أما القراء العرب المقيمون في الولايات المتحدة أو أوروبا، فيجب أن ينتبهوا إلى أن النظام هناك يعتمد غالبًا الإيجار المجاني (0$ أو 0 يورو مقدمًا وشهريًا) مع وجوب إعادة الجهاز عند الإلغاء، ويربط الطبق بالباقة المختارة. لتفاصيل التعاقد والإلغاء راجع [دليل العقد والإلغاء والاسترداد](/ar/reviews/starlink-cancel-ar)."
+          "تتوفر واجهة starlink.com الرسمية باللغة العربية في الأسواق العربية المدعومة، ومن أبرزها سلطنة عُمان ودولة قطر. وفي فحصنا لصفحة الطلب العامة لمسقط (عُمان)، كان الطبق يُباع شراءً مباشرًا دون إيجار وبعبارة «بدون تعاقد، فترة تجريبية 30 يومًا» على باقة «المنازل» (OMR 30 شهريًا، والشحن OMR 10)، مع حرية الاختيار بين Mini بسعر OMR 80 (الإجمالي اليوم OMR 90) أو Standard 4 X بسعر OMR 160 (الإجمالي اليوم OMR 170). وتتطلب صفحة عُمان وثيقة هوية بصورة بعد الطلب ورقمًا يبدأ بـ +968 وبطاقة صادرة في إحدى دول الخليج.",
+          "في الدوحة (قطر)، ظهرت باقة «المنازل Lite» بسعر 220 QAR شهريًا مع شراء مباشر (Standard 4 X بسعر 1,500 QAR + شحن 80 QAR = 1,580 QAR اليوم، أو خيار Mini عند توفره في الطلب) وبعبارة «بدون تعاقد» أيضًا. أما القراء العرب المقيمون في الولايات المتحدة أو أوروبا، فيجب أن ينتبهوا إلى أن النظام هناك يعتمد غالبًا الإيجار المجاني (0$ أو 0 يورو مقدمًا وشهريًا) مع وجوب إعادة الجهاز عند الإلغاء، ويربط الطبق بالباقة المختارة. وفي حملات العملاء الجدد، قد تحصل بعض العناوين على خصم على أول فواتير شهرية: راجع [دليل العرض الحالي](/ar/reviews/starlink-black-friday-ar). لتفاصيل التعاقد والإلغاء راجع [دليل العقد والإلغاء والاسترداد](/ar/reviews/starlink-cancel-ar)."
         ],
         "comparisonTable": {
-          "caption": "شروط الأجهزة كما ظهرت في صفحات الطلب الرسمية في 23 نوفمبر 2026. اعتمد دائمًا الشاشة التي تظهر لعنوانك قبل الدفع.",
+          "caption": "شروط الأجهزة كما ظهرت في صفحات الطلب الرسمية. اعتمد دائمًا الشاشة التي تظهر لعنوانك قبل الدفع.",
           "headers": [
             "السوق والباقة",
             "خيار الجهاز",
@@ -347183,7 +347181,7 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "الولايات المتحدة (نيفادا)",
-              "V5 + Router Mini (100 Mbps) / Standard 4 X (Max)",
+              "V5 (100 Mbps) / Standard 4 X (200 وMax)",
               "إيجار بـ US$ 0 مقدمًا (شحن US$ 20 + ضرائب)",
               "بدون عقد سنوي؛ يجب إعادة الجهاز المستأجر عند الإلغاء"
             ]
@@ -347465,7 +347463,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Planos Starlink 100 Mbps, 200 Mbps e Max: preços no Brasil e em Portugal, antena Mini X ou Standard 4, contrato de 12 meses e velocidades oficiais.",
     "publishedAt": "24 de novembro de 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "image": "/images/reviews/starlink/planos-starlink-100-200-mbps-ou-max-hero-pt-v2.webp",
@@ -347476,7 +347474,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A [Starlink](/cupons/starlink) divide o uso residencial entre 100 Mbps, 200 Mbps e Max, mas nem todos aparecem em todo endereço. Além dos megabits, a escolha muda a antena enviada, a fidelidade e o valor da instalação. Confira o que abre no seu CEP pelo link oficial e receba o crédito na fatura após dois ciclos pagos."
+          "A [Starlink](/cupons/starlink) tem 100 Mbps, 200 Mbps e Max, mas nem todos aparecem em todo endereço. Antena, fidelidade e instalação mudam com o plano. Pelo link oficial, veja o que abre no seu CEP: a indicação rende R$ 200 no Brasil ou 45 € em Portugal na fatura, após dois ciclos mensais pagos, a confirmar no pedido."
         ],
         "links": [
           {
@@ -347489,53 +347487,53 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Preços no Brasil e em Portugal e como entra o crédito de indicação",
         "paragraphs": [
-          "A vitrine residencial de starlink.com muda bastante entre mercados e até dentro do mesmo país. No Brasil, em Alto Paraíso de Goiás (GO), aparecem apenas o Residencial 100 Mbps por R$ 132,30/mês com o ajuste promocional de 30% válido até o fim de novembro (valor cheio de R$ 189/mês) com kit Mini X a R$ 299 e o Residencial Max por R$ 174,30/mês (valor cheio de R$ 249/mês) com kit Mini X a R$ 49. O plano de 200 Mbps não apareceu nos endereços brasileiros testados, e regiões com alta demanda como a Avenida Paulista, em São Paulo (SP), entram em pré-venda com mensalidade cheia, antena Standard 4 X a R$ 2.400 e depósito inicial de R$ 275.",
-          "Em Portugal, os três degraus aparecem juntos em Lisboa: 100 Mbps por 24,50 €/mês (preço cheio 35 €/mês) com Mini X em aluguel a 0 €; 200 Mbps por 31,50 €/mês (cheio 45 €/mês) com Standard 4 a 0 €; e Max por 45,50 €/mês (cheio 65 €/mês) com Standard 4 a 0 € e instalação profissional de 172 € incluída. Em todos esses pedidos novos feitos pelo link oficial de indicação, o bônus é de R$ 200 no Brasil ou 45 € em Portugal, creditado diretamente na fatura após dois ciclos mensais completos pagos em dia, sem alterar o valor cobrado no kit no ato da compra."
+          "A vitrine residencial de starlink.com muda bastante entre mercados e até dentro do mesmo país. No Brasil, em Alto Paraíso de Goiás (GO), aparecem apenas o Residencial 100 Mbps, por R$ 189/mês sem promoção, com kit Mini X a R$ 299, e o Residencial Max, por R$ 249/mês, com kit Mini X a R$ 49 e contrato de 12 meses. O plano de 200 Mbps não apareceu nos endereços brasileiros testados. Em São Paulo, na Avenida Paulista, os dois planos aparecem por R$ 207,90 (100 Mbps) e R$ 273,90 (Max), com Mini X a R$ 299 e a R$ 49.",
+          "Em Portugal, os três degraus aparecem juntos em Lisboa: 100 Mbps por 35 €/mês com Mini X em aluguel a 0 €; 200 Mbps por 45 €/mês com Standard 4 a 0 €; e Max por 65 €/mês com Standard 4 X a 0 € e instalação profissional grátis, que nos outros dois custa 172 €. Em todos esses pedidos novos feitos pelo link oficial de indicação, o bônus é de R$ 200 no Brasil ou 45 € em Portugal, creditado diretamente na fatura após dois ciclos mensais completos pagos em dia, sem alterar o valor cobrado no kit no ato da compra. Em campanhas para novos clientes, alguns endereços têm desconto nas primeiras mensalidades: confira o [guia da oferta atual](/reviews/black-friday-starlink)."
         ],
         "comparisonTable": {
-          "caption": "Valores lidos nos endereços de referência no checkout oficial em 23/11/2026. O bônus de indicação entra como crédito na fatura após dois ciclos mensais completos e nunca abate o kit no ato da compra.",
+          "caption": "Valores sem promoção, lidos nas telas de pedido do site oficial nos endereços de referência. O bônus de indicação entra como crédito na fatura após dois ciclos mensais completos e nunca abate o kit no ato da compra.",
           "headers": [
             "Mercado e plano",
-            "Mensalidade promo (cheia)",
+            "Mensalidade sem promoção",
             "Kit e condição no pedido",
             "Instalação e crédito de indicação"
           ],
           "rows": [
             [
               "Brasil (GO): Residencial 100 Mbps",
-              "R$ 132,30 (de R$ 189)",
+              "R$ 189",
               "Mini X por R$ 299, sem 12 meses",
               "Instalação opcional; R$ 200 na fatura"
             ],
             [
               "Brasil (GO): Residencial Max",
-              "R$ 174,30 (de R$ 249)",
+              "R$ 249",
               "Mini X por R$ 49, contrato 12 meses",
               "Instalação grátis; R$ 200 na fatura"
             ],
             [
-              "Brasil (SP pré-venda): 100 Mbps / Max",
-              "R$ 189 / R$ 249 (sem desconto)",
-              "Standard 4 X por R$ 2.400",
-              "Depósito R$ 275; R$ 200 na fatura após 2 ciclos pagos"
+              "Brasil (SP): 100 Mbps e Max",
+              "R$ 207,90 e R$ 273,90",
+              "Mini X por R$ 299 (100) e R$ 49 (Max, 12 meses)",
+              "Max com instalação grátis; R$ 200 na fatura"
             ],
             [
               "Portugal (Lisboa): Residencial 100 Mbps",
-              "24,50 € (de 35 €)",
+              "35 €",
               "Mini X em aluguel por 0 €",
               "Instalação 172 € opcional; 45 € na fatura"
             ],
             [
               "Portugal (Lisboa): Residencial 200 Mbps",
-              "31,50 € (de 45 €)",
+              "45 €",
               "Standard 4 em aluguel por 0 €",
               "Instalação 172 € opcional; 45 € na fatura"
             ],
             [
               "Portugal (Lisboa): Residencial Max",
-              "45,50 € (de 65 €)",
-              "Standard 4 em aluguel por 0 €",
-              "Instalação de 172 € grátis; 45 € na fatura"
+              "65 €",
+              "Standard 4 X em aluguel por 0 €",
+              "Instalação grátis; 45 € na fatura"
             ]
           ]
         },
@@ -347550,8 +347548,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "R$ 299,00 + frete R$ 0,00"
                 },
                 {
-                  "label": "1ª mensalidade promocional (cheia R$ 189)",
-                  "value": "R$ 132,30/mês (na ativação ou 7 dias após entrega)"
+                  "label": "1ª mensalidade (Residencial 100 Mbps, GO)",
+                  "value": "R$ 189,00/mês (na ativação ou 7 dias após entrega)"
                 },
                 {
                   "label": "Crédito na fatura após 2 ciclos pagos",
@@ -347561,7 +347559,7 @@ const reviewsChunk2: unknown[] = [
               ],
               "totalLabel": "Total hoje no pedido",
               "totalValue": "R$ 299",
-              "note": "Sem fidelidade no kit. A 1ª mensalidade entra na ativação ou 7 dias após a entrega, e os R$ 200 caem na fatura após dois meses pagos."
+              "note": "Sem fidelidade no kit. A 1ª mensalidade entra na ativação ou 7 dias após a entrega, e os R$ 200 caem na fatura após dois ciclos pagos."
             },
             {
               "label": "Max com link de indicação",
@@ -347571,8 +347569,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "R$ 49,00 + R$ 0,00 + R$ 0,00"
                 },
                 {
-                  "label": "1ª mensalidade promocional (cheia R$ 249)",
-                  "value": "R$ 174,30/mês (na ativação ou 7 dias após entrega)"
+                  "label": "1ª mensalidade (Residencial Max, GO)",
+                  "value": "R$ 249,00/mês (na ativação ou 7 dias após entrega)"
                 },
                 {
                   "label": "Crédito na fatura após 2 ciclos pagos",
@@ -347582,7 +347580,7 @@ const reviewsChunk2: unknown[] = [
               ],
               "totalLabel": "Total hoje no pedido",
               "totalValue": "R$ 49",
-              "note": "Exige contrato de 12 meses no endereço cadastrado, com multa proporcional de até R$ 1.099 por rescisão antecipada (trocar de plano no período promocional pode encerrar o desconto ou acionar termos contratuais)."
+              "note": "Exige contrato de 12 meses no endereço cadastrado, com multa proporcional de até R$ 1.099 por rescisão antecipada (trocar de plano antes do fim do prazo pode acionar termos contratuais)."
             },
             {
               "label": "Sem link de indicação / varejo",
@@ -347608,12 +347606,12 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Note que o crédito nunca diminui o valor do kit na hora da compra: ele funciona como saldo para abater faturas depois que a conta completa dois meses seguidos em dia, enquanto a primeira mensalidade recorrente é cobrada apenas na ativação ou 7 dias após a entrega, o que ocorrer primeiro. Em Portugal, o frete padrão observado no pedido foi de 20 € sobre os planos com antena em aluguel."
+          "Note que o crédito nunca diminui o valor do kit na hora da compra: ele funciona como saldo para abater faturas depois que a conta completa dois ciclos seguidos em dia, enquanto a primeira mensalidade recorrente é cobrada apenas na ativação ou 7 dias após a entrega, o que ocorrer primeiro. Em Portugal, o frete padrão observado no pedido foi de 20 € sobre os planos com antena em aluguel."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-br-planos-100mbps-alto-paraiso.webp",
           "alt": "Tela de pedido da Starlink para Alto Paraíso de Goiás exibindo o plano Residencial 100 Mbps com mensalidade promocional e kit Mini X",
-          "caption": "Tela do Residencial 100 Mbps no Brasil: mensalidade reduzida e Mini X sem exigência de 12 meses no equipamento.",
+          "caption": "Tela de uma promoção anterior do Residencial 100 Mbps no Brasil: mensalidade reduzida e Mini X sem exigência de 12 meses no equipamento.",
           "objectFit": "contain",
           "aspectRatio": 0.9653
         }
@@ -347621,8 +347619,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "O que muda além dos megabits: antena, contrato de 12 meses e instalação",
         "paragraphs": [
-          "Muita gente escolhe o plano olhando apenas o teto de download, mas no checkout da Starlink o degrau escolhido altera o hardware e as amarras contratuais. Em Portugal, o plano de 100 Mbps entrega o kit Mini X em aluguel por 0 €, enquanto os planos de 200 Mbps e Max sobem para o kit Standard 4 em aluguel por 0 €. Além disso, quem assina 100 Mbps ou 200 Mbps em Portugal paga 172 € se quiser instalação profissional, ao passo que no Max esse serviço entra incluído sem custo extra.",
-          "No Brasil, a diferença oculta mais importante está entre o 100 Mbps e o Max. Em Alto Paraíso de Goiás, ambos listam o kit Mini X no bloco de equipamento, porém com regras opostas: no 100 Mbps, o Mini X custa R$ 299 sem linha de contrato de 12 meses no resumo; no Max, o mesmo Mini X cai para R$ 49, mas trava o pedido em um contrato obrigatório de 12 meses, com multa proporcional de até R$ 1.099 em caso de rescisão antecipada (enquanto a troca de plano no período promocional pode encerrar o desconto ou acionar termos contratuais e cobrança do equipamento), além de incluir a instalação profissional sem cobrança avulsa.",
+          "Muita gente escolhe o plano olhando apenas o teto de download, mas no checkout da Starlink o degrau escolhido altera o hardware e as amarras contratuais. Em Portugal, o plano de 100 Mbps entrega o kit Mini X em aluguel por 0 €, o de 200 Mbps sobe para o Standard 4 e o Max para o Standard 4 X, os dois em aluguel por 0 €. Além disso, quem assina 100 Mbps ou 200 Mbps em Portugal paga 172 € se quiser instalação profissional, ao passo que no Max esse serviço entra incluído sem custo extra.",
+          "No Brasil, a diferença oculta mais importante está entre o 100 Mbps e o Max. Em Alto Paraíso de Goiás, ambos listam o kit Mini X no bloco de equipamento, porém com regras opostas: no 100 Mbps, o Mini X custa R$ 299 sem linha de contrato de 12 meses no resumo; no Max, o mesmo Mini X custa R$ 49, mas trava o pedido em um contrato obrigatório de 12 meses, com multa proporcional de até R$ 1.099 em caso de rescisão antecipada (trocar de plano antes do fim do prazo pode acionar termos contratuais e cobrança do equipamento), além de incluir a instalação profissional sem cobrança avulsa.",
           "Um detalhe que confunde quem lê rápido a página brasileira: na coluna lateral de perguntas frequentes, o item estático \"Prazo de 12 meses\" (com menção à taxa de rescisão antecipada de até R$ 1.099) continua aparecendo mesmo quando você muda para o plano de 100 Mbps, enquanto o bloco Equipamento e o Resumo do pedido mostram o Mini X a R$ 299 sem essa cláusula contratual. Antes de pagar, confira sempre o bloco Equipamento e o Resumo do pedido, e para os detalhes completos de rescisão veja o [guia de fidelidade e cancelamento da Starlink](/reviews/starlink-fidelidade-como-cancelar)."
         ],
         "image": {
@@ -347681,7 +347679,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Regras para trocar de plano depois e prazo de 30 dias",
         "paragraphs": [
           "Quem assina no plano de entrada muitas vezes conta com subir ou descer de degrau depois, mas a troca segue regras rígidas da conta Starlink. Todos os cortes de ciclo ocorrem às 00:00 UTC (21h no horário de Brasília). Ao pedir alteração pela conta, a opção AGORA aplica upgrades imediatamente com cobrança proporcional da diferença, enquanto downgrades imediatos cortam a velocidade na hora sem reembolso pelos dias já pagos do ciclo; já a opção DATA agenda a mudança para a virada do próximo faturamento.",
-          "Há ainda duas travas críticas. Primeira: planos com kit em aluguel de 0 €, caso dos planos residenciais em Portugal, não permitem trocar de plano pelo autoatendimento. Segunda: contratos promocionais ou com fidelidade de 12 meses podem perder o desconto mensal ou gerar cobrança de taxa contratual se você mudar de plano antes do prazo. Se tiver dúvida se o serviço atenderá seu endereço, lembre que a Starlink garante cancelamento e devolução do kit sem danos em até 30 dias a partir do vencimento do pagamento para reembolso do equipamento e da primeira mensalidade, e você também pode conferir mais detalhes na nossa [página de cupons e indicação da Starlink](/cupons/starlink)."
+          "Há ainda duas travas críticas. Primeira: planos com kit em aluguel de 0 €, caso dos planos residenciais em Portugal, não permitem trocar de plano pelo autoatendimento. Segunda: contratos com fidelidade de 12 meses podem gerar cobrança de taxa contratual se você mudar de plano antes do prazo. Se tiver dúvida se o serviço atenderá seu endereço, lembre que a Starlink garante cancelamento e devolução do kit sem danos em até 30 dias a partir do vencimento do pagamento para reembolso do equipamento e da primeira mensalidade, e você também pode conferir mais detalhes na nossa [página de cupons e indicação da Starlink](/cupons/starlink)."
         ],
         "checklist": {
           "title": "Checklist antes de fechar o plano no pedido",
@@ -347705,7 +347703,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Veredito: qual plano Starlink escolher",
         "paragraphs": [
           "Para a maioria das casas no Brasil onde o 100 Mbps aparece sem contrato de 12 meses, começar pelo plano de 100 Mbps reduz o risco financeiro e mantém a liberdade de cancelar ou mudar depois sem multa pesada. Só vale partir direto para o Residencial Max no Brasil se você realmente precisa da banda maior, vai ficar no mínimo um ano no mesmo endereço e quer aproveitar a instalação incluída.",
-          "Em Portugal, o 200 Mbps costuma ser o meio-termo mais equilibrado para quem quer receber o kit Standard 4 em aluguel pagando mensalidade intermediária, enquanto o Max compensa principalmente quando você precisa da instalação profissional gratuita de 172 € e da máxima prioridade residencial disponível na região."
+          "Em Portugal, o 200 Mbps costuma ser o meio-termo mais equilibrado para quem quer receber o kit Standard 4 em aluguel pagando mensalidade intermediária, enquanto o Max vale para quem precisa de mais velocidade. Ele inclui a instalação profissional de 172 €, mas custa 20 € a mais por mês, e essa economia acaba no nono mês."
         ],
         "emphasis": "Mais importante do que o número em Mbps no título é conferir no Resumo do pedido três linhas antes de pagar: modelo exato da antena, presença de contrato de 12 meses e aviso de indicação aplicada."
       },
@@ -347714,7 +347712,7 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "O plano de 200 Mbps existe no Brasil? Nos endereços brasileiros testados, a Starlink exibiu apenas Residencial 100 Mbps e Residencial Max; em Portugal, os três degraus (100, 200 e Max) aparecem juntos no checkout.",
           "O bônus de indicação deixa o kit mais barato na hora da compra? Não. Os R$ 200 no Brasil ou 45 € em Portugal entram como crédito na fatura após dois ciclos mensais completos pagos em dia, mantendo o preço inicial do equipamento igual.",
-          "Posso escolher a antena Standard no plano de 100 Mbps? Não livremente: a antena é vinculada ao plano e ao endereço. No Brasil, o 100 Mbps e o Max exibiram Mini X nos endereços imediatos e Standard 4 X na pré-venda; em Portugal, 100 Mbps vem com Mini X e 200 Mbps ou Max vêm com Standard 4.",
+          "Posso escolher a antena Standard no plano de 100 Mbps? Não livremente: a antena é vinculada ao plano e ao endereço. No Brasil, o 100 Mbps e o Max exibiram Mini X nos dois endereços testados, em Goiás e em São Paulo; em Portugal, 100 Mbps vem com Mini X, 200 Mbps com Standard 4 e Max com Standard 4 X.",
           "Se eu assinar um plano com aluguel de kit posso trocar depois pelo aplicativo? Em ofertas com kit em aluguel residencial, a Starlink bloqueia a troca de plano pelo autoatendimento da conta.",
           "Como funciona o prazo de teste de 30 dias? Você tem até 30 dias a partir do vencimento do pagamento para cancelar o serviço e devolver o kit sem danos visando o reembolso do equipamento e da primeira mensalidade."
         ]
@@ -347787,7 +347785,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink 100 Mbps, 200 Mbps, or Max: US and UK pricing, V4/V5/Mini vs Standard 4 kit differences, official speeds, and rental plan rules.",
     "publishedAt": "November 24, 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/starlink/planos-starlink-100-200-mbps-ou-max-hero-en-v2.webp",
@@ -347811,11 +347809,11 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "US and UK pricing and how the referral credit applies",
         "paragraphs": [
-          "Both the United States and the United Kingdom display all three residential speed tiers on starlink.com, but with very different promotional structures. For a Nevada test address in the US, Residential 100 Mbps runs $38.50/month promo ($55 regular), Residential 200 Mbps runs $59.50/month promo ($85 regular), and Residential Max runs $91/month promo ($130 regular), each paired with a $0 upfront and $0/month rental kit plus $20 shipping and taxes.",
-          "For a Westminster, London address in the UK, the order summary listed standard rates with no promotional discount: £40/month for 100 Mbps, £60/month for 200 Mbps, and £80/month for Max, with £0 hardware rental, £19 shipping, and an explicit \"No contracts\" label. Starting an order as a first-time customer through the official referral link adds a US$ 100 bill credit in the US or £40 in the UK after two full paid billing cycles, never deducted from hardware charges at checkout."
+          "Both the United States and the United Kingdom display all three residential speed tiers on starlink.com, with regular monthly prices and rental hardware. For a Carson City, Nevada test address in the US, Residential 100 Mbps runs $55/month, Residential 200 Mbps runs $85/month and Residential Max runs $130/month, each paired with a $0 upfront and $0/month rental kit and $21.52 due today. In campaigns for new customers, some addresses get a discount on the first monthly bills; see our [current offer guide](/en/reviews/starlink-black-friday-deal).",
+          "For an Exeter address in the UK, the order summary listed £40/month for 100 Mbps, £60/month for 200 Mbps, and £80/month for Max, with £0 hardware rental, £19 due today, and an explicit \"No contracts\" label. Starting an order as a first-time customer through the official referral link adds a US$ 100 bill credit in the US or £40 in the UK after two full paid billing cycles, never deducted from hardware charges at checkout."
         ],
         "comparisonTable": {
-          "caption": "Prices captured from reference residential addresses in the official checkout flow on November 23, 2026. Referral credit posts to your monthly bill after two complete paid billing cycles.",
+          "caption": "Regular monthly prices captured from reference residential addresses in the official checkout flow. Referral credit posts to your monthly bill after two complete paid billing cycles.",
           "headers": [
             "Market and plan",
             "Monthly rate (regular)",
@@ -347824,37 +347822,37 @@ const reviewsChunk2: unknown[] = [
           ],
           "rows": [
             [
-              "US (Nevada): Residential 100 Mbps",
-              "$38.50/mo ($55 regular)",
+              "US (Carson City): Residential 100 Mbps",
+              "$55/mo",
               "V5 dish + Router Mini ($0 rental)",
               "$99 optional install; US$ 100 bill credit"
             ],
             [
-              "US (Nevada): Residential 200 Mbps",
-              "$59.50/mo ($85 regular)",
-              "V4 dish + Router 4 ($0 rental)",
-              "Free install ($0); US$ 100 bill credit"
+              "US (Carson City): Residential 200 Mbps",
+              "$85/mo",
+              "Standard 4 X ($0 rental)",
+              "$49 install; US$ 100 bill credit"
             ],
             [
-              "US (Nevada): Residential Max",
-              "$91/mo ($130 regular)",
+              "US (Carson City): Residential Max",
+              "$130/mo",
               "Standard 4 X + extra Router Mini ($0)",
               "Free install ($0); US$ 100 bill credit"
             ],
             [
-              "UK (London): Residential 100 Mbps",
+              "UK (Exeter): Residential 100 Mbps",
               "£40/mo",
-              "Mini Rental + Router Mini (£0 rental)",
+              "Standard 4 rental (£0 rental)",
               "£74 optional install; £40 bill credit"
             ],
             [
-              "UK (London): Residential 200 Mbps",
+              "UK (Exeter): Residential 200 Mbps",
               "£60/mo",
               "Standard 4 rental (£0 rental)",
               "£74 optional install; £40 bill credit"
             ],
             [
-              "UK (London): Residential Max",
+              "UK (Exeter): Residential Max",
               "£80/mo",
               "Standard 4 rental (£0 rental)",
               "Free install (£0 vs £74); £40 bill credit"
@@ -347862,18 +347860,18 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "simulator": {
-          "title": "Day-one payment and bill credit simulator (US, Nevada reference)",
+          "title": "Day-one payment and bill credit simulator (US, Carson City reference)",
           "scenarios": [
             {
               "label": "100 Mbps with referral link",
               "lines": [
                 {
-                  "label": "V5 + Router Mini rental + shipping",
-                  "value": "$0.00 kit + $20.00 shipping"
+                  "label": "V5 + Router Mini rental + amount due today",
+                  "value": "$0.00 kit + $21.52 due today"
                 },
                 {
-                  "label": "Monthly service ($38.50/mo promo vs. $55 regular)",
-                  "value": "$38.50/mo (starts on activation or 7 days after delivery)"
+                  "label": "Monthly service ($55 regular)",
+                  "value": "$55/mo (starts on activation or 7 days after delivery)"
                 },
                 {
                   "label": "Bill credit after 2 full paid cycles",
@@ -347882,19 +347880,19 @@ const reviewsChunk2: unknown[] = [
                 }
               ],
               "totalLabel": "Due at checkout (kit + shipping)",
-              "totalValue": "$20 (+ tax)",
+              "totalValue": "$21.52",
               "note": "Optional professional installation adds $99 on 100 Mbps. Monthly billing starts on activation or 7 days after delivery; US$ 100 credits after two paid cycles."
             },
             {
               "label": "200 Mbps with referral link",
               "lines": [
                 {
-                  "label": "V4 + Router 4 rental + pro install + shipping",
-                  "value": "$0.00 kit + $0.00 install + $20.00 shipping"
+                  "label": "Standard 4 X rental + amount due today",
+                  "value": "$0.00 kit + $21.52 due today"
                 },
                 {
-                  "label": "Monthly service ($59.50/mo promo vs. $85 regular)",
-                  "value": "$59.50/mo (starts on activation or 7 days after delivery)"
+                  "label": "Monthly service ($85 regular)",
+                  "value": "$85/mo (starts on activation or 7 days after delivery)"
                 },
                 {
                   "label": "Bill credit after 2 full paid cycles",
@@ -347903,19 +347901,19 @@ const reviewsChunk2: unknown[] = [
                 }
               ],
               "totalLabel": "Due at checkout (kit + shipping)",
-              "totalValue": "$20 (+ tax)",
-              "note": "Stepping up to 200 Mbps in the US waives the $99 install fee and includes Router 4; monthly service starts on activation or 7 days after delivery."
+              "totalValue": "$21.52",
+              "note": "Stepping up to 200 Mbps in the US cuts the optional install fee from $99 to $49 and switches the kit to the Standard 4 X; monthly service starts on activation or 7 days after delivery."
             },
             {
               "label": "Without referral link / retail",
               "lines": [
                 {
                   "label": "Hardware & checkout (official vs. retail)",
-                  "value": "$20 (+ tax) on $0 US rental, or full store price at retail"
+                  "value": "$21.52 on $0 US rental, or full store price at retail"
                 },
                 {
-                  "label": "Monthly service & address promo",
-                  "value": "$38.50/mo starts on activation or 7 days after delivery (no retail $0 kit)"
+                  "label": "Monthly service",
+                  "value": "$55/mo starts on activation or 7 days after delivery (no retail $0 kit)"
                 },
                 {
                   "label": "Referral bill credit",
@@ -347935,7 +347933,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-us-planos-nevada-100mbps.webp",
           "alt": "Starlink US order page for Nevada displaying Residential 100 Mbps, 200 Mbps, and Max tiers with rental hardware lines",
-          "caption": "Nevada US checkout screen: stepping between 100 Mbps, 200 Mbps, and Max swaps both dish generation and free install eligibility.",
+          "caption": "Capture from an earlier promotion: Nevada checkout screen with the 100 Mbps, 200 Mbps and Max tabs.",
           "objectFit": "contain",
           "aspectRatio": 0.7159
         }
@@ -347943,14 +347941,14 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "What changes beyond Mbps: hardware generation, free install, and terms",
         "paragraphs": [
-          "Most shoppers compare only the headline megabit caps, yet the checkout silently ties each plan to distinct hardware and installation pricing. In the US Nevada checkout, choosing 100 Mbps assigns a V5 kit plus Router Mini rental and charges $99 if you want professional installation; moving to 200 Mbps switches the kit to V4 plus Router 4 and drops professional installation to $0; picking Max adds an extra Router Mini alongside the Standard 4 X kit at $0 rental.",
-          "In the UK, the hardware jump happens at 200 Mbps while the free installation trigger waits until Max. Specifically, UK 100 Mbps ships a Mini Rental with Router Mini and prices optional installation at £74, whereas 200 Mbps upgrades the hardware to Standard 4 rental while keeping the £74 install charge, and only Max bundles professional installation at £0.",
+          "Most shoppers compare only the headline megabit caps, yet the checkout silently ties each plan to distinct hardware and installation pricing. In the US Carson City checkout, choosing 100 Mbps assigns a V5 kit plus Router Mini rental and charges $99 if you want professional installation; moving to 200 Mbps switches the kit to the Standard 4 X and cuts professional installation to $49; picking Max adds an extra Router Mini alongside the Standard 4 X kit at $0 rental and drops installation to $0.",
+          "In the UK, all three plans ship with the Standard 4 rental, and the free installation trigger waits until Max. Specifically, UK 100 Mbps and 200 Mbps both price optional installation at £74, and only Max bundles professional installation at £0.",
           "Unlike Brazil or Mexico, where subsidized hardware purchase offers can attach a mandatory 12-month term and early change fees, the tested US and UK rental offers carried no fixed-term lockup, requiring only that rented kits be returned if you cancel. If you want to review full cancellation mechanics and regional 12-month contract rules across countries, read our [Starlink contract and cancellation guide](/en/reviews/starlink-contract-cancel-refund)."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-antena-roteador-oficial.webp",
           "alt": "Official Starlink residential dish and Wi-Fi router hardware kit",
-          "caption": "Hardware kit pairing changes by tier: Mini or V5 kits appear on entry plans, while Standard 4 and Router 4 appear on higher tiers.",
+          "caption": "Hardware kit pairing changes by tier and country: the entry US plan ships a V5 kit, while the other plans ship the Standard 4 or Standard 4 X.",
           "objectFit": "contain",
           "aspectRatio": 1.3316
         }
@@ -347960,7 +347958,7 @@ const reviewsChunk2: unknown[] = [
         "paragraphs": [
           "Starlink's current Broadband Facts documentation (DOC-1470-99699-90) and Help Center residential plan specification (886607c4) define all three tiers with unlimited data, typical latency under 50 ms, and 99% or better typical availability. Download ceilings separate the tiers: Residential 100 Mbps delivers 80 to 100 Mbps typical download (capped at 100 Mbps), Residential 200 Mbps delivers 80 to 200 Mbps typical download (capped at 200 Mbps), and Residential Max delivers 80 to 400 Mbps typical download, reaching 400+ Mbps under light local network load.",
           "Published upload speeds are 15 to 35 Mbps typical across the broadband specification sheet, with Help Center guidance listing 20 to 40 Mbps for Max. Older legacy documentation (DOC-1414-37800-64) listed only a single Standard Fixed profile at 25 to 100 Mbps, which has now been superseded in markets where all three tiers appear.",
-          "As a practical rule of thumb rather than a site-specific speed measurement at your property: 100 Mbps comfortably handles 4K streaming, video calls, and everyday browsing for small households; 200 Mbps adds headroom when multiple remote workers upload files or stream simultaneously, and unlocks V4 + Router 4 hardware plus free install in the US; Max makes the most sense for heavy cloud backups, very large households, or UK buyers who want free £74 installation bundled with Standard 4."
+          "As a practical rule of thumb rather than a site-specific speed measurement at your property: 100 Mbps comfortably handles 4K streaming, video calls, and everyday browsing for small households; 200 Mbps adds headroom when multiple remote workers upload files or stream simultaneously, and unlocks the Standard 4 X hardware and a lower $49 install fee in the US; Max makes the most sense for heavy cloud backups, or very large households, and it includes professional installation."
         ],
         "comparisonTable": {
           "caption": "Official speed and latency metrics from DOC-1470-99699-90 and Help Center article 886607c4. Legacy document DOC-1414-37800-64 previously showed only 25 to 100 Mbps Standard Fixed.",
@@ -348003,7 +348001,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Plan change rules and the 30-day return window",
         "paragraphs": [
           "Billing cycles cut over at 00:00 UTC across all Starlink accounts. When switching tiers inside account management where eligible, selecting NOW triggers upgrades right away with a prorated charge, whereas an immediate downgrade cuts your speed ceiling right away with no refund for unused days left in the current cycle. Selecting DATE schedules the switch cleanly for your next billing date.",
-          "Watch two critical restrictions before counting on easy tier hopping. First, residential plans using a $0 or £0 rental kit do not allow self-service plan changes from your account dashboard. Second, changing plans on a promotional or term-backed offer can forfeit promotional monthly pricing or incur a contract change fee where a 12-month term applies. Remember that you have 30 days from the payment due date to cancel service and return undamaged hardware for a refund of the kit and first monthly charge, and you can also check our [Starlink coupons and referral page](/en/coupons/starlink) before ordering."
+          "Watch two critical restrictions before counting on easy tier hopping. First, residential plans using a $0 or £0 rental kit do not allow self-service plan changes from your account dashboard. Second, changing plans on a discounted or term-backed offer can forfeit a discounted monthly price or incur a contract change fee where a 12-month term applies. Remember that you have 30 days from the payment due date to cancel service and return undamaged hardware for a refund of the kit and first monthly charge, and you can also check our [Starlink coupons and referral page](/en/coupons/starlink) before ordering."
         ],
         "checklist": {
           "title": "Checklist before placing your residential order",
@@ -348011,7 +348009,7 @@ const reviewsChunk2: unknown[] = [
             "Confirm in the order summary which dish and router generation your selected tier ships.",
             "Check whether professional installation is $0 or billed extra at your chosen tier.",
             "Remember that $0 or £0 rental kits block self-service plan switching in the account portal.",
-            "Review whether your market attaches promotional rate conditions or a 12-month hardware term.",
+            "Review whether your market attaches discount conditions or a 12-month hardware term.",
             "Verify the applied referral notice on starlink.com before submitting payment."
           ]
         },
@@ -348026,17 +348024,17 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Verdict: which Starlink plan should you pick",
         "paragraphs": [
-          "In the United States, Residential 200 Mbps often represents the sweet spot: for $21/month above 100 Mbps on promo pricing, you upgrade to V4 plus Router 4 hardware, eliminate the $99 installation fee, and double your download ceiling to 200 Mbps. Only pick 100 Mbps if keeping monthly outlay lowest matters more than installation savings and upgraded hardware.",
-          "In the United Kingdom, 200 Mbps balances £60/month pricing with the Standard 4 dish rental, while 100 Mbps keeps bills lowest at £40/month if you are comfortable self-installing the Mini kit. Max only pays off in the UK if you specifically want the £74 professional install included alongside maximum speed headroom."
+          "In the United States, pick by speed. Residential 200 Mbps comes with the Standard 4 X and cuts the optional installation from $99 to $49, but it costs $30 more a month than 100 Mbps, so that $50 is gone by the second month. Choose it if several people work, upload or stream at once; otherwise, 100 Mbps keeps the bill lowest.",
+          "In the United Kingdom, all three plans ship with the Standard 4 rental, so the choice is mostly speed and installation: 100 Mbps keeps bills lowest at £40/month, 200 Mbps costs £60/month, and Max costs £80/month. Max includes the £74 professional installation, but it costs £20 more a month than 200 Mbps, so that saving is gone by the fourth month. Choose it for the speed."
         ],
-        "emphasis": "Never choose a tier from the speed label alone: verify the assigned hardware generation, whether professional installation becomes free on the next tier up, and whether rental status restricts later plan switches."
+        "emphasis": "Never choose a tier from the speed label alone: verify the assigned hardware generation, whether professional installation gets cheaper or free on the next tier up, and whether rental status restricts later plan switches."
       },
       {
         "heading": "Frequently asked questions",
         "bullets": [
           "Can I switch plans later if I take a free rental kit? No via self-service: Starlink states that residential plans tied to a hardware rental do not permit plan changes through account self-service.",
           "Does the referral bonus make the dish or installation cheaper at checkout? No. Whether US$ 100 in the US or £40 in the UK, the bonus arrives as a service bill credit after two complete paid monthly cycles.",
-          "Is the US 200 Mbps plan better value than 100 Mbps? Often yes if you want professional installation, because 200 Mbps drops the $99 install charge to $0 and upgrades hardware from V5 and Router Mini to V4 and Router 4.",
+          "Is the US 200 Mbps plan better value than 100 Mbps? Only if you need the speed or the Standard 4 X. The cheaper installation ($49 instead of $99) saves $50 once, and the plan costs $30 more every month.",
           "Does downgrading immediately refund the rest of my paid month? No. Choosing an immediate downgrade lowers your speed right away without refunding the remaining days of the current billing cycle.",
           "How does the 30-day trial period work? You can cancel service and return the undamaged kit within 30 days of the payment due date to receive a refund for the kit and the first month of service per order terms."
         ]
@@ -348109,7 +348107,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink 100 Mbps, 200 Mbps o Max: precios en España y México, diferencias de antena, contrato de 12 meses, velocidades y cambio de plan.",
     "publishedAt": "24 de noviembre de 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/starlink/planos-starlink-100-200-mbps-ou-max-hero-es-v2.webp",
@@ -348120,7 +348118,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Respuesta rápida",
         "paragraphs": [
-          "[Starlink](/es/coupons/starlink) divide el servicio doméstico entre 100 Mbps, 200 Mbps y Max, pero la disponibilidad cambia mucho entre países e incluso entre códigos postales. Además del límite de velocidad, el nivel elegido define el modelo de antena, la permanencia y la instalación gratuita. Consulta tu dirección desde el enlace oficial para confirmar condiciones y sumar crédito en factura después."
+          "[Starlink](/es/coupons/starlink) divide el servicio doméstico entre 100 Mbps, 200 Mbps y Max, pero la disponibilidad cambia mucho entre países e incluso entre códigos postales. Además del límite de velocidad, el nivel elegido define el modelo de antena, la permanencia y la instalación gratuita. Desde el enlace oficial puedes ver qué se abre en tu dirección: el referido da 45 € en España (o 700 MXN de referencia en México) en factura tras dos ciclos mensuales pagados, a confirmar en el pedido."
         ],
         "links": [
           {
@@ -348133,47 +348131,47 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Precios en España y México y cómo entra el bono de referido",
         "paragraphs": [
-          "La oferta residencial de starlink.com cambia por completo entre países: España muestra la escalera completa de tres planes mientras México restringe la oferta residencial probada a un único escalón. En Madrid, Residencial 100 Mbps cuesta 24,50 €/mes en oferta (35 €/mes tarifa normal) con kit Mini X en alquiler por 0 €; Residencial 200 Mbps sube a 31,50 €/mes (45 €/mes normal) con Standard 4 en alquiler por 0 €; y Residencial Max pasa a 45,50 €/mes (65 €/mes normal) con Standard 4 a 0 € e instalación profesional de 172 € incluida, además de 19 € de envío.",
-          "En Ciudad de México, el configurador mostró únicamente Residencial Max por $1,485 MXN al mes más $55 MXN de cargo regulatorio (envío de $475 MXN), dando a elegir entre comprar el Kit Mini por $2,303 MXN sin botón de plazo de 12 meses o el kit Standard 4 X por $5,743 MXN sujeto a plazo de 12 meses. Al iniciar un alta nueva mediante el enlace oficial de referido, el crédito de factura es de 45 € en España o MX$ 700 en México como referencia de noviembre; en el caso de México, confirma el importe en tu pedido antes de pagar. En todos los países, el bono se abona en factura tras dos ciclos mensuales completos pagados, sin rebajar el precio del kit en el momento de la compra."
+          "La oferta residencial de starlink.com cambia por completo entre países: España muestra la escalera completa de tres planes mientras México restringe la oferta residencial probada a un único escalón. En Madrid, Residencial 100 Mbps cuesta 35 €/mes con kit Mini X en alquiler por 0 €; Residencial 200 Mbps cuesta 45 €/mes con Standard 4 en alquiler por 0 €; y Residencial Max cuesta 65 €/mes con Standard 4 a 0 € e instalación profesional gratis (172 € en los otros dos planes), además de 19 € de envío. En campañas para clientes nuevos, algunas direcciones tienen descuento en las primeras mensualidades: mira la [guía de la oferta actual](/es/reviews/starlink-black-friday-oferta).",
+          "En Ciudad de México, el configurador mostró únicamente Residencial Max por $1,485 MXN al mes más $55 MXN de cargo regulatorio (envío de $475 MXN), dando a elegir entre comprar el Kit Mini por $2,303 MXN sin botón de plazo de 12 meses o el kit Standard 4 X por $5,743 MXN sujeto a plazo de 12 meses. Al iniciar un alta nueva mediante el enlace oficial de referido, el crédito de factura es de 45 € en España o MX$ 700 en México como referencia; en el caso de México, confirma el importe en tu pedido antes de pagar. En todos los países, el bono se abona en factura tras dos ciclos mensuales completos pagados, sin rebajar el precio del kit en el momento de la compra."
         ],
         "comparisonTable": {
-          "caption": "Importes leídos en direcciones de prueba dentro del flujo oficial de pedido el 23/11/2026. El crédito de referido entra en factura tras dos ciclos completos pagados y nunca rebaja el hardware al pagar.",
+          "caption": "Importes sin promoción, leídos en direcciones de prueba dentro del flujo oficial de pedido. El crédito de referido entra en factura tras dos ciclos completos pagados y nunca rebaja el hardware al pagar.",
           "headers": [
             "Mercado y plan",
-            "Mensualidad promo (normal)",
+            "Mensualidad sin promoción",
             "Equipo y condición",
             "Instalación y crédito en factura"
           ],
           "rows": [
             [
               "España (Madrid): Residencial 100 Mbps",
-              "24,50 € (de 35 €)",
+              "35 €",
               "Mini X en alquiler por 0 €",
               "Instalación 172 € opcional; 45 € en factura"
             ],
             [
               "España (Madrid): Residencial 200 Mbps",
-              "31,50 € (de 45 €)",
+              "45 €",
               "Standard 4 en alquiler por 0 €",
               "Instalación 172 € opcional; 45 € en factura"
             ],
             [
               "España (Madrid): Residencial Máx.",
-              "45,50 € (de 65 €)",
+              "65 €",
               "Standard 4 en alquiler por 0 €",
-              "Instalación 172 € gratis; 45 € en factura"
+              "Instalación gratis; 45 € en factura"
             ],
             [
               "México (CDMX): Residencial Max + Mini",
               "$1,485 MXN + $55 MXN reg.",
               "Kit Mini $2,303 MXN (sin botón 12 meses)",
-              "MX$ 700 ref. noviembre (confirma en tu pantalla antes de pagar)"
+              "MX$ 700 de referencia (confirma en tu pantalla antes de pagar)"
             ],
             [
               "México (CDMX): Residencial Max + Standard 4 X",
               "$1,485 MXN + $55 MXN reg.",
               "Standard 4 X $5,743 MXN (plazo 12 meses)",
-              "MX$ 700 ref. noviembre (confirma en tu pantalla antes de pagar)"
+              "MX$ 700 de referencia (confirma en tu pantalla antes de pagar)"
             ]
           ]
         },
@@ -348188,8 +348186,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "0,00 € + 19,00 €"
                 },
                 {
-                  "label": "Primera mensualidad promocional",
-                  "value": "31,50 €/mes (al activar o 7 días tras entrega)"
+                  "label": "Primera mensualidad (200 Mbps, Madrid)",
+                  "value": "45,00 €/mes (al activar o 7 días tras entrega)"
                 },
                 {
                   "label": "Crédito en factura tras 2 ciclos pagados",
@@ -348213,14 +348211,14 @@ const reviewsChunk2: unknown[] = [
                   "value": "$1,485 + $55 MXN/mes (al activar o 7 días tras entrega)"
                 },
                 {
-                  "label": "Crédito ref. de noviembre tras 2 ciclos",
-                  "value": "MX$ 700 ref. noviembre (confirma en tu pantalla antes de pagar)",
+                  "label": "Crédito de referencia tras 2 ciclos",
+                  "value": "MX$ 700 de referencia (confirma en tu pantalla antes de pagar)",
                   "highlight": true
                 }
               ],
               "totalLabel": "Pago hoy en el pedido (kit + envío)",
               "totalValue": "$2,778 MXN",
-              "note": "Hoy pagas solo el Kit Mini más $475 MXN de envío; la mensualidad inicia al activar o 7 días tras la entrega. Referencia de noviembre: confirma el importe en tu pantalla antes de pagar."
+              "note": "Hoy pagas solo el Kit Mini más $475 MXN de envío; la mensualidad inicia al activar o 7 días tras la entrega. Importe de referencia: confirma el importe en tu pantalla antes de pagar."
             },
             {
               "label": "España 200 Mbps sin enlace de referido",
@@ -348230,8 +348228,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "0,00 € + 19,00 €"
                 },
                 {
-                  "label": "Primera mensualidad promocional",
-                  "value": "31,50 €/mes (al activar o 7 días tras entrega)"
+                  "label": "Primera mensualidad (200 Mbps, Madrid)",
+                  "value": "45,00 €/mes (al activar o 7 días tras entrega)"
                 },
                 {
                   "label": "Crédito en factura por referido",
@@ -348250,7 +348248,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-es-planos-madrid.webp",
           "alt": "Pantalla de pedido de Starlink en Madrid mostrando las tarifas de 100 Mbps, 200 Mbps y Máx. junto al equipo en alquiler",
-          "caption": "Configurador residencial en España: 100 Mbps asigna Mini X, mientras 200 Mbps y Máx. cambian al kit Standard 4 en alquiler.",
+          "caption": "Captura de una promoción anterior del configurador residencial en España: 100 Mbps asigna Mini X, mientras 200 Mbps y Máx. cambian al kit Standard 4 en alquiler.",
           "objectFit": "contain",
           "aspectRatio": 0.622
         }
@@ -348318,7 +348316,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Reglas para cambiar de plan y ventana de devolución de 30 días",
         "paragraphs": [
           "Todos los cortes de ciclo en Starlink se ejecutan a las 00:00 UTC (01:00 en horario peninsular español de invierno o 18:00 en Ciudad de México). Al solicitar un cambio cuando la cuenta lo admite, la opción AHORA aplica subidas al instante con cobro prorrateado, mientras una bajada inmediata recorta el tope al momento sin reembolso por los días restantes del mes ya pagado; la opción FECHA programa el ajuste para el siguiente ciclo.",
-          "Sin embargo, existen dos límites importantes: los planes residenciales con equipo en alquiler no permiten cambiar de tarifa desde el autogestor de la cuenta, y modificar el plan en promociones o contratos de 12 meses puede anular descuentos mensuales o activar cargos contractuales. Además, dispones de 30 días desde la fecha de vencimiento del pago para cancelar el servicio y devolver el kit sin daños con reembolso del equipo y del primer mes según las condiciones del pedido; revisa también nuestra [página de cupones y referidos de Starlink](/es/coupons/starlink)."
+          "Sin embargo, existen dos límites importantes: los planes residenciales con equipo en alquiler no permiten cambiar de tarifa desde el autogestor de la cuenta, y cambiar de plan en contratos de 12 meses puede activar cargos contractuales. Además, dispones de 30 días desde la fecha de vencimiento del pago para cancelar el servicio y devolver el kit sin daños con reembolso del equipo y del primer mes según las condiciones del pedido; revisa también nuestra [página de cupones y referidos de Starlink](/es/coupons/starlink)."
         ],
         "checklist": {
           "title": "Lista rápida antes de pagar tu pedido",
@@ -348341,7 +348339,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Veredicto: qué plan Starlink elegir",
         "paragraphs": [
-          "En España, el plan de 200 Mbps suele ser la elección más equilibrada por 31,50 €/mes en promoción: accedes a la antena Standard 4 en alquiler y doblas el margen frente al escalón básico por solo 7 € más al mes. Reserva el plan de 100 Mbps para viviendas de uso moderado que buscan la cuota mínima, y sube a Máx. solo si necesitas máxima velocidad o vas a contratar la instalación profesional de 172 € incluida.",
+          "En España, el plan de 200 Mbps suele ser la elección más equilibrada por 45 €/mes: accedes a la antena Standard 4 en alquiler y doblas el margen frente al escalón básico por solo 10 € más al mes. Reserva el plan de 100 Mbps para viviendas de uso moderado que buscan la cuota mínima, y sube a Máx. solo si necesitas máxima velocidad o vas a contratar la instalación profesional de 172 € incluida.",
           "En México, donde el configurador probado mostró únicamente Max, la decisión real recae en la antena: opta por el Kit Mini si quieres evitar el compromiso de 12 meses y reducir la inversión inicial, o elige Standard 4 X solo si vas a permanecer un año entero en el mismo domicilio."
         ],
         "emphasis": "Antes de pagar en starlink.com, revisa tres datos del resumen final: si el equipo va en alquiler o compra, si figura compromiso de doce meses y si aparece el aviso de referido aplicado."
@@ -348351,14 +348349,14 @@ const reviewsChunk2: unknown[] = [
         "bullets": [
           "¿Si contrato en España con equipo en alquiler puedo cambiar de plan luego desde la app? No mediante autogestión: en ofertas residenciales con kit en alquiler, Starlink deshabilita el cambio de plan directo en la cuenta.",
           "¿Cuánto da el enlace de referido en España y en México? En España el crédito es de 45 € tras dos ciclos mensuales completos pagados; en México el importe vigente aparece en tu pantalla de pedido antes de pagar (consulta la tabla comparativa anterior para referencia).",
-          "¿El bono de referido descuenta dinero del precio del kit el primer día? No. El crédito se abona en factura después de dos meses completos activos y pagados al día.",
+          "¿El bono de referido descuenta dinero del precio del kit el primer día? No. El crédito se abona en factura después de dos ciclos mensuales completos activos y pagados al día.",
           "¿Me devuelven dinero si bajo de plan con la opción AHORA? No. El cambio inmediato hacia un plan inferior aplica el nuevo límite al instante sin reembolso del resto del ciclo ya abonado.",
           "¿Cómo funciona el periodo de prueba de 30 días? Puedes cancelar el servicio y devolver el kit sin daños dentro de los 30 días posteriores a la fecha de vencimiento del pago para recibir reembolso del equipo y del primer mes."
         ]
       }
     ],
     "cta": {
-      "text": "Introduce tu dirección en el configurador oficial para ver qué planes abren en tu código postal, revisar antena y permanencia y asegurar el bono en factura tras dos ciclos pagados (45 € en España; en México MX$ 700 de referencia en noviembre —confirma el importe en tu pantalla de pedido antes de pagar—).",
+      "text": "Introduce tu dirección en el configurador oficial para ver qué planes abren en tu código postal, revisar antena y permanencia y asegurar el bono en factura tras dos ciclos pagados (45 € en España; en México MX$ 700 de referencia —confirma el importe en tu pantalla de pedido antes de pagar—).",
       "label": "Ver planes con 45 € (ES) o bono tras 2 ciclos",
       "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
       "sponsored": true
@@ -348421,10 +348419,10 @@ const reviewsChunk2: unknown[] = [
       }
     ],
     "description": "Comparez les forfaits Starlink Résidentiel 100 Mbit/s, 200 Mbit/s et Max en France : tarifs, kit Mini X ou Standard 4, installation et règles de changement.",
-    "metaDescription": "Forfaits Starlink 100 Mbit/s, 200 Mbit/s ou Max en France : tarifs promo, kit Mini X vs Standard 4, installation gratuite et débits officiels.",
+    "metaDescription": "Forfaits Starlink 100 Mbit/s, 200 Mbit/s ou Max en France : tarifs, kit Mini X vs Standard 4, installation gratuite et débits officiels.",
     "publishedAt": "24 novembre 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/starlink/planos-starlink-100-200-mbps-ou-max-hero-fr-v2.webp",
@@ -348435,7 +348433,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Réponse rapide",
         "paragraphs": [
-          "[Starlink](/fr/coupons/starlink) répartit son offre résidentielle entre 100 Mbit/s, 200 Mbit/s et Max, mais le choix dépasse le seul débit. Chaque palier modifie le kit livré, le coût de la pose et l'accès au changement d'offre. Testez votre adresse via notre lien officiel pour confirmer les tarifs locaux et obtenir un crédit après deux cycles payés."
+          "[Starlink](/fr/coupons/starlink) propose trois forfaits résidentiels, 100 Mbit/s, 200 Mbit/s et Max, mais ils n'apparaissent pas tous à chaque adresse. Le kit livré, le coût de la pose et les règles de changement dépendent du forfait. Avec notre lien officiel, vérifiez ce qui s'ouvre à votre adresse : le parrainage rapporte 45 € en France, crédités sur la facture après deux cycles mensuels payés, à confirmer sur la commande."
         ],
         "links": [
           {
@@ -348448,33 +348446,33 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Tarifs en France et fonctionnement du crédit de parrainage",
         "paragraphs": [
-          "Pour une adresse à Paris sur starlink.com, les trois paliers résidentiels apparaissent avec une remise promotionnelle de 30 % : Résidentiel 100 Mbit/s à 24,50 €/mois (au lieu de 35 €/mois), Résidentiel 200 Mbit/s à 31,50 €/mois (au lieu de 45 €/mois) et Résidentiel Max à 45,50 €/mois (au lieu de 65 €/mois), auxquels s'ajoutent 19 € de livraison.",
-          "Sur cette page française, chaque formule associe un kit en location à 0 € à la commande et 0 €/mois, sans engagement de durée fixe (avec préavis de 30 jours indiqué pour d'éventuelles évolutions tarifaires). En passant commande pour la première fois via le lien officiel de parrainage, vous recevez 45 € de crédit directement sur votre facture après deux cycles mensuels complets réglés à temps, sans jamais réduire le montant payé pour le matériel le premier jour."
+          "Pour une adresse à Guéret (place Bonnyaud) sur starlink.com, les trois paliers résidentiels s'affichent au tarif normal, sans promotion : Résidentiel 100 Mbit/s à 35 €/mois, Résidentiel 200 Mbit/s à 45 €/mois et Résidentiel Max à 65 €/mois, auxquels s'ajoutent 19 € de livraison.",
+          "Sur cette page française, chaque formule associe un kit en location à 0 € à la commande et 0 €/mois, sans engagement de durée fixe (avec préavis de 30 jours indiqué pour d'éventuelles évolutions tarifaires). En passant commande pour la première fois via le lien officiel de parrainage, vous recevez 45 € de crédit directement sur votre facture après deux cycles mensuels complets réglés à temps, sans jamais réduire le montant payé pour le matériel le premier jour. Lors des campagnes pour nouveaux clients, certaines adresses bénéficient d'une réduction sur les premières mensualités : consultez le [guide de l'offre actuelle](/fr/reviews/starlink-black-friday-offre)."
         ],
         "comparisonTable": {
-          "caption": "Montants relevés pour une adresse de référence à Paris dans le tunnel officiel le 23/11/2026. Le crédit de parrainage arrive en facture après deux cycles complets payés.",
+          "caption": "Montants sans promotion, relevés dans le tunnel de commande officiel pour une adresse de référence à Guéret. Le crédit de parrainage arrive en facture après deux cycles complets payés.",
           "headers": [
             "Forfait résidentiel (France)",
-            "Mensualité promo (normale)",
+            "Mensualité sans promotion",
             "Kit en location inclus",
             "Installation et crédit parrainage"
           ],
           "rows": [
             [
               "Résidentiel 100 Mbit/s",
-              "24,50 €/mois (de 35 €)",
+              "35 €/mois",
               "Mini X en location à 0 €",
               "Installation 172 € optionnelle ; 45 € en facture"
             ],
             [
               "Résidentiel 200 Mbit/s",
-              "31,50 €/mois (de 45 €)",
+              "45 €/mois",
               "Standard 4 en location à 0 €",
               "Installation 172 € optionnelle ; 45 € en facture"
             ],
             [
               "Résidentiel Max",
-              "45,50 €/mois (de 65 €)",
+              "65 €/mois",
               "Standard 4 en location à 0 €",
               "Installation de 172 € offerte ; 45 € en facture"
             ]
@@ -348491,8 +348489,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "0,00 € + 19,00 €"
                 },
                 {
-                  "label": "Première mensualité promotionnelle",
-                  "value": "31,50 €/mois (à l'activation ou 7 jours après livraison)"
+                  "label": "Première mensualité",
+                  "value": "45 €/mois (à l'activation ou 7 jours après livraison)"
                 },
                 {
                   "label": "Crédit sur facture après 2 cycles payés",
@@ -348512,8 +348510,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "0,00 € + 0,00 € + 19,00 €"
                 },
                 {
-                  "label": "Première mensualité promotionnelle",
-                  "value": "45,50 €/mois (à l'activation ou 7 jours après livraison)"
+                  "label": "Première mensualité",
+                  "value": "65 €/mois (à l'activation ou 7 jours après livraison)"
                 },
                 {
                   "label": "Crédit sur facture après 2 cycles payés",
@@ -348533,8 +348531,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "0,00 € + 19,00 €"
                 },
                 {
-                  "label": "Première mensualité promotionnelle",
-                  "value": "31,50 €/mois (à l'activation ou 7 jours après livraison)"
+                  "label": "Première mensualité",
+                  "value": "45 €/mois (à l'activation ou 7 jours après livraison)"
                 },
                 {
                   "label": "Crédit de parrainage sur facture",
@@ -348548,12 +348546,12 @@ const reviewsChunk2: unknown[] = [
           ]
         },
         "postParagraphs": [
-          "Gardez à l'esprit que vous payez uniquement la livraison (19 € sur kit loué à 0 €) le jour de la commande : la première mensualité est facturée à l'activation ou 7 jours après la livraison, selon ce qui intervient en premier, et le bonus de 45 € arrive après deux mois réglés."
+          "Gardez à l'esprit que vous payez uniquement la livraison (19 € sur kit loué à 0 €) le jour de la commande : la première mensualité est facturée à l'activation ou 7 jours après la livraison, selon ce qui intervient en premier, et le bonus de 45 € arrive après deux cycles mensuels réglés."
         ],
         "image": {
           "src": "/images/reviews/starlink/starlink-fr-planos-paris.webp",
           "alt": "Page de commande Starlink à Paris affichant les forfaits 100 Mbit/s, 200 Mbit/s et Max avec les kits en location",
-          "caption": "Écran de commande en France : 100 Mbit/s attribue le kit Mini X à 0 €, tandis que 200 Mbit/s et Max passent au kit Standard 4.",
+          "caption": "Capture d'une promotion antérieure à Paris : le 100 Mbit/s attribue le kit Mini X à 0 €, tandis que 200 Mbit/s et Max passent au kit Standard 4.",
           "objectFit": "contain",
           "aspectRatio": 0.5909
         }
@@ -348562,7 +348560,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Ce qui change au-delà des Mbit/s : antenne, location et pose offerte",
         "paragraphs": [
           "Comparer uniquement le plafond de téléchargement masque deux différences concrètes visibles sur la colonne de matériel. En France, le forfait Résidentiel 100 Mbit/s expédie le kit Mini X en location gratuite, alors que le passage à 200 Mbit/s remplace ce matériel par l'antenne Standard 4 tout en conservant le loyer du kit à 0 €. L'auto-installation ne coûte rien sur aucun palier, mais une pose professionnelle facturée 172 € sur 100 Mbit/s et 200 Mbit/s devient gratuite avec le forfait Max.",
-          "Comme le matériel est fourni en location à 0 € dans cette offre française, vous devez impérativement restituer le kit complet si vous résiliez le contrat. Par ailleurs, la page indique que les tarifs promotionnels n'ont pas de durée fixe garantie et que Starlink se réserve la possibilité d'ajuster ses prix avec un préavis de 30 jours.",
+          "Comme le matériel est fourni en location à 0 € dans cette offre française, vous devez impérativement restituer le kit complet si vous résiliez le contrat. Par ailleurs, la page indique que Starlink se réserve la possibilité d'ajuster ses prix avec un préavis de 30 jours.",
           "Sur d'autres marchés comme le Brésil ou le Mexique, certains kits subventionnés imposent une durée minimale de 12 mois avec indemnité proportionnelle en cas de sortie anticipée. Pour comparer en détail les conditions de résiliation et de restitution de matériel, consultez notre [guide sur l'engagement et la résiliation Starlink](/fr/reviews/starlink-engagement-resilier)."
         ],
         "image": {
@@ -348621,7 +348619,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "Règles de changement de forfait et délai de retour de 30 jours",
         "paragraphs": [
           "Tous les cycles de facturation Starlink basculent à 00:00 UTC (01:00 heure de Paris en hiver). Lorsqu'un compte autorise la modification, l'option MAINTENANT applique immédiatement les hausses de forfait avec facturation au prorata, tandis qu'une baisse immédiate réduit le débit sur-le-champ sans remboursement du reste du mois déjà payé ; l'option DATE planifie le basculement pour la prochaine échéance mensuelle.",
-          "Attention toutefois à deux limites majeures : les forfaits résidentiels accompagnés d'un kit en location ne permettent pas de changer de forfait en libre-service depuis l'espace client, et modifier une offre promotionnelle ou soumise à durée minimale peut faire perdre le tarif réduit. Enfin, vous disposez de 30 jours à compter de la date d'échéance du paiement pour résilier et renvoyer le kit intact afin d'obtenir le remboursement du matériel et du premier mois, et vous pouvez retrouver toutes les infos sur notre [page des codes et du parrainage Starlink](/fr/coupons/starlink)."
+          "Attention toutefois à deux limites majeures : les forfaits résidentiels accompagnés d'un kit en location ne permettent pas de changer de forfait en libre-service depuis l'espace client, et changer de forfait avant la fin d'une durée minimale peut déclencher des clauses contractuelles. Enfin, vous disposez de 30 jours à compter de la date d'échéance du paiement pour résilier et renvoyer le kit intact afin d'obtenir le remboursement du matériel et du premier mois, et vous pouvez retrouver toutes les infos sur notre [page des codes et du parrainage Starlink](/fr/coupons/starlink)."
         ],
         "checklist": {
           "title": "Liste de contrôle avant de valider votre commande",
@@ -348644,8 +348642,8 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Verdict : quel forfait Starlink choisir",
         "paragraphs": [
-          "Pour la majorité des foyers en France, le palier Résidentiel 200 Mbit/s offre le meilleur équilibre à 31,50 €/mois en tarif promotionnel : pour 7 € de plus par mois que le 100 Mbit/s, vous doublez la capacité théorique et vous recevez l'équipement Standard 4 au lieu du Mini X.",
-          "Le forfait 100 Mbit/s reste idéal pour réduire la facture mensuelle au minimum si vous installez l'antenne vous-même, tandis que le forfait Max se justifie surtout si vous souhaitez faire appel à un installateur professionnel pour profiter des 172 € inclus gratuitement."
+          "Pour la majorité des foyers en France, le palier Résidentiel 200 Mbit/s offre le meilleur équilibre à 45 €/mois : pour 10 € de plus par mois que le 100 Mbit/s, vous doublez la capacité théorique et vous recevez l'équipement Standard 4 au lieu du Mini X.",
+          "Le forfait 100 Mbit/s reste idéal pour réduire la facture mensuelle au minimum si vous installez l'antenne vous-même, tandis que le forfait Max convient si vous avez besoin de la vitesse maximale. Il inclut la pose professionnelle à 172 €, mais coûte 20 € de plus par mois que le 200 Mbit/s : cet avantage disparaît au neuvième mois."
         ],
         "emphasis": "Ne choisissez pas votre offre uniquement d'après les Mbit/s affichés : vérifiez l'antenne attribuée, le coût de la pose professionnelle et l'impossibilité de changer d'offre en libre-service sur un kit loué."
       },
@@ -348661,7 +348659,7 @@ const reviewsChunk2: unknown[] = [
       }
     ],
     "cta": {
-      "text": "Saisissez votre adresse sur le site officiel pour consulter les forfaits ouverts dans votre commune, vérifier le kit attribué et recevoir 45 € en facture après deux mois payés.",
+      "text": "Saisissez votre adresse sur le site officiel pour consulter les forfaits ouverts dans votre commune, vérifier le kit attribué et recevoir 45 € en facture après deux cycles mensuels payés, à confirmer sur la commande.",
       "label": "Voir les forfaits avec 45 € de crédit après 2 cycles",
       "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
       "sponsored": true
@@ -348723,11 +348721,11 @@ const reviewsChunk2: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "Starlink 100 Mbit/s, 200 Mbit/s und Max in Deutschland im Vergleich: 3-Monats-Rabatt, Mini X oder Standard 4, Gratis-Montage und Tarifwechsel.",
-    "metaDescription": "Starlink Tarife 100 Mbit/s, 200 Mbit/s oder Max in Deutschland: Preise nach 3 Monaten, Mietkit-Unterschiede, Kündigung und Tempo.",
+    "description": "Starlink 100 Mbit/s, 200 Mbit/s und Max in Deutschland im Vergleich: Monatspreise, Mini X oder Standard 4, Gratis-Montage und Tarifwechsel.",
+    "metaDescription": "Starlink Tarife 100 Mbit/s, 200 Mbit/s oder Max in Deutschland: Monatspreise, Mietkit-Unterschiede, Kündigung und Tempo.",
     "publishedAt": "24. November 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/starlink/planos-starlink-100-200-mbps-ou-max-hero-de-v2.webp",
@@ -348738,7 +348736,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Kurze Antwort",
         "paragraphs": [
-          "[Starlink](/de/coupons/starlink) staffelt seine Heimtarife in 100 Mbit/s, 200 Mbit/s und Max, doch die Wahl beeinflusst weit mehr als das Tempolimit. Je nach Stufe ändern sich die gelieferte Antenne, die kostenlose Profi-Montage und die Regeln für spätere Tarifwechsel. Prüfen Sie Ihre Adresse über unseren offiziellen Link, um lokale Konditionen zu sehen und nach zwei bezahlten Monaten Rechnungsguthaben zu erhalten."
+          "[Starlink](/de/coupons/starlink) staffelt seine Heimtarife in 100 Mbit/s, 200 Mbit/s und Max, doch die Wahl beeinflusst weit mehr als das Tempolimit. Je nach Stufe ändern sich die gelieferte Antenne, die kostenlose Profi-Montage und die Regeln für spätere Tarifwechsel. Prüfen Sie Ihre Adresse über unseren offiziellen Link: Nach zwei bezahlten Abrechnungszyklen erhalten Sie 45 € Rechnungsguthaben, den Betrag bestätigt Ihre Bestellung."
         ],
         "links": [
           {
@@ -348751,33 +348749,33 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Preise in Deutschland und wie die 45-Euro-Gutschrift funktioniert",
         "paragraphs": [
-          "Für eine Berliner Testadresse zeigen auf starlink.com alle drei Privathaushaltstarife einen 50-Prozent-Rabatt für die ersten drei Monate: 100 Mbit/s für 17,50 €/Monat (danach 35 €/Monat), 200 Mbit/s für 27,50 €/Monat (danach 55 €/Monat) und Max für 37,50 €/Monat (danach 75 €/Monat), jeweils zuzüglich 19 € Versand.",
+          "Für eine Berliner Testadresse (Alexanderplatz) zeigen auf starlink.com die drei Privathaushaltstarife diese Monatspreise ohne Aktion: 100 Mbit/s für 35 €, 200 Mbit/s für 55 € und Max für 75 €, jeweils zuzüglich 19 € Versand. In Aktionen für Neukunden gibt es an manchen Adressen Rabatt auf die ersten Monatsraten, das aktuelle Angebot steht im [Ratgeber zum aktuellen Angebot](/de/reviews/starlink-black-friday-angebot).",
           "Alle drei Stufen kommen in Deutschland mit einem Mietkit zu 0 € und sind monatlich ohne Strafgebühr kündbar (Kündigung ist gebührenfrei, Rückgabe der Miethardware erforderlich). Wer als Neukunde über den offiziellen Empfehlungslink bestellt, erhält nach zwei vollständig bezahlten Abrechnungszyklen 45 € als Rechnungsgutschrift, ohne dass sich der Bestellpreis am ersten Tag verringert."
         ],
         "comparisonTable": {
-          "caption": "Abgerufene Preise für eine Berliner Testadresse im offiziellen Bestellvorgang am 23.11.2026. Das Empfehlungsguthaben wird nach zwei bezahlten Monatszyklen auf der Rechnung gutgeschrieben.",
+          "caption": "Preise für eine Berliner Testadresse im offiziellen Bestellvorgang, ohne Aktion. Das Empfehlungsguthaben wird nach zwei bezahlten Monatszyklen auf der Rechnung gutgeschrieben.",
           "headers": [
             "Tarif in Deutschland",
-            "3 Monate Aktionspreis (danach)",
+            "Monatspreis ohne Aktion",
             "Miet-Hardware im Paket",
             "Montage und Rechnungsguthaben"
           ],
           "rows": [
             [
               "Privathaushalte 100 Mbit/s",
-              "17,50 €/Monat (dann 35 €)",
+              "35 €/Monat",
               "Mini X als Mietkit für 0 €",
               "Profi-Montage 172 € optional; 45 € Guthaben"
             ],
             [
               "Privathaushalte 200 Mbit/s",
-              "27,50 €/Monat (dann 55 €)",
+              "55 €/Monat",
               "Standard 4 als Mietkit für 0 €",
               "Profi-Montage 172 € optional; 45 € Guthaben"
             ],
             [
               "Privathaushalte Max",
-              "37,50 €/Monat (dann 75 €)",
+              "75 €/Monat",
               "Standard 4 als Mietkit für 0 €",
               "Profi-Montage 172 € inklusive; 45 € Guthaben"
             ]
@@ -348794,8 +348792,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "0,00 € + 19,00 €"
                 },
                 {
-                  "label": "Erster Aktionsmonat (danach 55 €/Monat)",
-                  "value": "27,50 €/Monat (ab Aktivierung oder 7 Tage nach Lieferung)"
+                  "label": "Erste Monatsgebühr",
+                  "value": "55 €/Monat (ab Aktivierung oder 7 Tage nach Lieferung)"
                 },
                 {
                   "label": "Rechnungsgutschrift nach 2 bezahlten Zyklen",
@@ -348815,8 +348813,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "0,00 € + 0,00 € + 19,00 €"
                 },
                 {
-                  "label": "Erster Aktionsmonat (danach 75 €/Monat)",
-                  "value": "37,50 €/Monat (ab Aktivierung oder 7 Tage nach Lieferung)"
+                  "label": "Erste Monatsgebühr",
+                  "value": "75 €/Monat (ab Aktivierung oder 7 Tage nach Lieferung)"
                 },
                 {
                   "label": "Rechnungsgutschrift nach 2 bezahlten Zyklen",
@@ -348826,7 +348824,7 @@ const reviewsChunk2: unknown[] = [
               ],
               "totalLabel": "Zahlung am Bestelltag (nur Versand)",
               "totalValue": "19 €",
-              "note": "Spart 172 € Profi-Montage. Die Monatsgebühr startet bei Aktivierung oder 7 Tage nach Lieferung; ab Monat 4 regulär 75 €/Monat."
+              "note": "Spart 172 € Profi-Montage. Die Monatsgebühr von 75 € startet bei Aktivierung oder 7 Tage nach Lieferung."
             },
             {
               "label": "200 Mbit/s ohne Empfehlungslink",
@@ -348836,8 +348834,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "0,00 € + 19,00 €"
                 },
                 {
-                  "label": "Erster Aktionsmonat (danach 55 €/Monat)",
-                  "value": "27,50 €/Monat (ab Aktivierung oder 7 Tage nach Lieferung)"
+                  "label": "Erste Monatsgebühr",
+                  "value": "55 €/Monat (ab Aktivierung oder 7 Tage nach Lieferung)"
                 },
                 {
                   "label": "Empfehlungsguthaben auf der Rechnung",
@@ -348856,7 +348854,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-de-planos-berlim.webp",
           "alt": "Starlink-Bestellseite für Berlin mit den Tarifen 100 Mbit/s, 200 Mbit/s und Max sowie Mietkit-Angaben",
-          "caption": "Deutsche Bestellansicht: Alle Tarife starten 3 Monate zum halben Preis, ab 200 Mbit/s wechselt das Mietkit auf Standard 4.",
+          "caption": "Aufnahme aus einer früheren Aktion: Deutsche Bestellansicht mit den drei Tarifen zum halben Preis; ab 200 Mbit/s wechselt das Mietkit auf Standard 4.",
           "objectFit": "contain",
           "aspectRatio": 0.5909
         }
@@ -348864,7 +348862,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Was sich außer Mbit/s ändert: Antenne, Mietkit und Gratis-Montage",
         "paragraphs": [
-          "Wer nur auf die Monatsrate nach drei Monaten blickt, übersieht die gekoppelten Hardware- und Servicevorteile. In Deutschland liefert der Tarif 100 Mbit/s das Mietkit Mini X zu 0 €, während 200 Mbit/s und Max auf die größere Standard 4 zu 0 € wechseln. Die Selbstmontage bleibt immer kostenfrei; wer hingegen einen Techniker wünscht, zahlt bei 100 und 200 Mbit/s pauschal 172 €, während Max diese Profi-Installation ohne Aufpreis einschließt.",
+          "Wer nur auf die Monatsrate blickt, übersieht die gekoppelten Hardware- und Servicevorteile. In Deutschland liefert der Tarif 100 Mbit/s das Mietkit Mini X zu 0 €, während 200 Mbit/s und Max auf die größere Standard 4 zu 0 € wechseln. Die Selbstmontage bleibt immer kostenfrei; wer hingegen einen Techniker wünscht, zahlt bei 100 und 200 Mbit/s pauschal 172 €, während Max diese Profi-Installation ohne Aufpreis einschließt.",
           "Gleichzeitig lohnt der Blick ins Kleingedruckte der deutschen Bestellseite: Da die Hardware gemietet ist, bleibt sie Eigentum von Starlink und muss bei einer Vertragsbeendigung zurückgeschickt werden. Zudem weist der deutsche Checkout ausdrücklich darauf hin, dass die Kündigung gebührenfrei bleibt, im Gegensatz zu subventionierten 12-Monats-Kaufmodellen in Regionen wie Brasilien oder Mexiko.",
           "Wenn Sie die genauen Rückgaberegeln, Kündigungsfristen und internationalen Vertragsunterschiede nachlesen möchten, finden Sie alle Details in unserem [Ratgeber zu Starlink-Vertrag und Kündigung](/de/reviews/starlink-vertrag-kuendigen)."
         ],
@@ -348924,12 +348922,12 @@ const reviewsChunk2: unknown[] = [
         "heading": "Tarifwechsel-Regeln und 30-Tage-Rückgabefrist",
         "paragraphs": [
           "Alle Abrechnungszyklen bei Starlink enden exakt um 00:00 UTC (01:00 Uhr MEZ in Deutschland). Sofern ein Tarifwechsel im Konto vorgesehen ist, schaltet die Option JETZT ein Upgrade sofort gegen anteilige Nachberechnung frei, während ein sofortiges Downgrade das Tempo umgehend drosselt, ohne bereits bezahlte Resttage zu erstatten; die Option DATUM verschiebt den Wechsel sauber auf den nächsten Abrechnungsstichtag.",
-          "Für deutsche Kunden gibt es dabei zwei zentrale Stolpersteine: Erstens erlauben Privattarife mit gemieteter Hardware ausdrücklich keinen eigenständigen Tarifwechsel im Kundenportal. Zweitens kann ein Wechsel außerhalb bestimmter Aktionsregeln laufende Rabatte beenden. Dennoch testen Sie risikoarm, denn Sie können den Dienst innerhalb von 30 Tagen ab dem Zahlungsfälligkeitsdatum kündigen und das unbeschädigte Kit gegen Erstattung von Hardware und erstem Monat zurücksenden; weitere Infos finden Sie auch auf unserer [Starlink-Gutschein- und Empfehlungsseite](/de/coupons/starlink)."
+          "Für deutsche Kunden gibt es dabei zwei zentrale Stolpersteine: Erstens erlauben Privattarife mit gemieteter Hardware ausdrücklich keinen eigenständigen Tarifwechsel im Kundenportal. Zweitens wirkt ein Downgrade mit der Option JETZT sofort, ohne dass bezahlte Resttage erstattet werden. Dennoch testen Sie risikoarm, denn Sie können den Dienst innerhalb von 30 Tagen ab dem Zahlungsfälligkeitsdatum kündigen und das unbeschädigte Kit gegen Erstattung von Hardware und erstem Monat zurücksenden; weitere Infos finden Sie auch auf unserer [Starlink-Gutschein- und Empfehlungsseite](/de/coupons/starlink)."
         ],
         "checklist": {
           "title": "Checkliste vor dem Bestellabschluss",
           "items": [
-            "Prüfen Sie in der Zusammenfassung, ob für Sie 35 €, 55 € oder 75 € ab Monat 4 gilt.",
+            "Prüfen Sie in der Zusammenfassung, ob für Sie 35 €, 55 € oder 75 € im Monat gilt.",
             "Kontrollieren Sie, ob Ihr Wunschtarif das Mini-X-Kit oder Standard 4 zu 0 € Miete liefert.",
             "Kalkulieren Sie ein, dass Mietkit-Tarife keinen Self-Service-Tarifwechsel im Portal erlauben.",
             "Prüfen Sie vorab per App den freien Himmel am geplanten Dach- oder Gartenstandort.",
@@ -348947,16 +348945,16 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Fazit: Welcher Starlink-Tarif passt am besten",
         "paragraphs": [
-          "Für die meisten Haushalte in Deutschland ist Privathaushalte 100 Mbit/s mit dauerhaft 35 € nach den drei Rabattmonaten preislich sehr stark, solange Sie das Mini-X-Kit selbst aufstellen und keine hohen Parallel-Downloads fahren. Wer Wert auf die größere Standard-4-Antenne und reichlich Reserve für Homeoffice und mehrere Streams legt, findet bei 200 Mbit/s für 55 € ab Monat 4 die rundere Allround-Wahl.",
-          "Der Tarif Max rechnet sich bei 75 € regulär vor allem dann, wenn Sie ohnehin eine professionelle Dachmontage für 172 € beauftragen wollten und so die Installationskosten direkt durch den Tarif einsparen."
+          "Für die meisten Haushalte in Deutschland ist Privathaushalte 100 Mbit/s mit 35 € im Monat preislich sehr stark, solange Sie das Mini-X-Kit selbst aufstellen und keine hohen Parallel-Downloads fahren. Wer Wert auf die größere Standard-4-Antenne und reichlich Reserve für Homeoffice und mehrere Streams legt, findet bei 200 Mbit/s für 55 € im Monat die rundere Allround-Wahl.",
+          "Der Tarif Max für 75 € im Monat passt, wenn Sie das höchste Tempo brauchen. Die professionelle Montage für 172 € ist enthalten, doch Max kostet 20 € mehr im Monat als 200 Mbit/s: Ab dem neunten Monat ist dieser Vorteil aufgebraucht."
         ],
-        "emphasis": "Entscheiden Sie in Deutschland nicht nur nach den ersten drei Aktionsmonaten: Rechnen Sie mit dem regulären Preis ab Monat 4, wählen Sie zwischen Mini X und Standard 4 und beachten Sie die Tarifwechsel-Sperre beim Mietkit."
+        "emphasis": "Entscheiden Sie in Deutschland nicht nur nach dem Tempo: Rechnen Sie mit dem Monatspreis Ihrer Adresse, wählen Sie zwischen Mini X und Standard 4 und beachten Sie die Tarifwechsel-Sperre beim Mietkit."
       },
       {
         "heading": "Häufige Fragen",
         "bullets": [
           "Kann ich beim deutschen Mietkit-Tarif später einfach selbst zwischen 100, 200 und Max wechseln? Nein per Self-Service: Starlink schließt bei Privattarifen mit Mietkit den eigenständigen Tarifwechsel über das Kontoportal aus.",
-          "Wie hoch ist der Preis nach den ersten drei Rabattmonaten in Deutschland? In der Berliner Testabfrage steigt 100 Mbit/s nach drei Monaten von 17,50 € auf 35 €, 200 Mbit/s von 27,50 € auf 55 € und Max von 37,50 € auf 75 €.",
+          "Wie hoch ist der Monatspreis in Deutschland? In der Berliner Testabfrage kostet 100 Mbit/s 35 €, 200 Mbit/s 55 € und Max 75 € im Monat, ohne Aktion.",
           "Wird die 45-Euro-Empfehlung direkt vom ersten Zahlbetrag abgezogen? Nein. Die 45 € erscheinen als Rechnungsgutschrift auf Ihrem Konto, nachdem zwei vollständige Monatszyklen bezahlt wurden.",
           "Gibt es bei einer Kündigung in Deutschland eine Strafgebühr? Nein, die deutsche Bestellseite bestätigt gebührenfreie monatliche Kündigung, allerdings müssen Sie die gemietete Hardware zurücksenden.",
           "Wie funktioniert die 30-Tage-Testphase genau? Sie können innerhalb von 30 Tagen ab dem Zahlungsfälligkeitsdatum kündigen und das unbeschädigte Kit zurückschicken, um Ausrüstung und den ersten Monat erstattet zu bekommen."
@@ -348964,7 +348962,7 @@ const reviewsChunk2: unknown[] = [
       }
     ],
     "cta": {
-      "text": "Geben Sie Ihre Straße direkt auf starlink.com ein, prüfen Sie Mietkit, 3-Monats-Rabatt sowie Folgepreis und sichern Sie sich 45 € Rechnungsguthaben nach zwei bezahlten Zyklen.",
+      "text": "Geben Sie Ihre Straße direkt auf starlink.com ein, prüfen Sie Mietkit und Monatspreis und sichern Sie sich 45 € Rechnungsguthaben nach zwei bezahlten Zyklen.",
       "label": "Tarife mit 45 € Rechnungsgutschrift nach 2 Zyklen prüfen",
       "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
       "sponsored": true
@@ -349026,11 +349024,11 @@ const reviewsChunk2: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "Confronto piani Starlink Residenziale 100 Mbps, 200 Mbps e Max in Italia: sconto 3 mesi, kit Mini X o Standard 4, installazione e cambio piano.",
-    "metaDescription": "Piani Starlink 100 Mbps, 200 Mbps o Max in Italia: prezzi per 3 mesi e a regime, kit Mini X vs Standard 4, velocità ufficiali e regole.",
+    "description": "Confronto piani Starlink Residenziale 100 Mbps, 200 Mbps e Max in Italia: canone mensile, kit Mini X o Standard 4, installazione e cambio piano.",
+    "metaDescription": "Piani Starlink 100 Mbps, 200 Mbps o Max in Italia: prezzi senza promozione, kit Mini X vs Standard 4, velocità ufficiali e regole.",
     "publishedAt": "24 novembre 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "image": "/images/reviews/starlink/planos-starlink-100-200-mbps-ou-max-hero-it-v2.webp",
@@ -349041,7 +349039,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Risposta rapida",
         "paragraphs": [
-          "[Starlink](/it/coupons/starlink) suddivide l'abbonamento domestico tra 100 Mbps, 200 Mbps e Max, ma la scelta incide su molto più della sola velocità massima. Salendo di fascia cambiano l'antenna fornita, l'inclusione dell'installazione professionale e la possibilità di modificare il piano in seguito. Verifica il tuo indirizzo dal link ufficiale per confermare tariffe locali e ottenere credito in fattura dopo due cicli pagati."
+          "[Starlink](/it/coupons/starlink) suddivide l'abbonamento domestico tra 100 Mbps, 200 Mbps e Max, ma la scelta incide su molto più della sola velocità massima. Salendo di fascia cambiano l'antenna fornita, l'inclusione dell'installazione professionale e la possibilità di modificare il piano in seguito. Verifica il tuo indirizzo dal link ufficiale per confermare le tariffe locali: con il nostro invito ricevi 45 € di credito in fattura dopo due cicli mensili pagati, da confermare nell'ordine."
         ],
         "links": [
           {
@@ -349054,33 +349052,33 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Prezzi in Italia e come funziona il credito di invito",
         "paragraphs": [
-          "Per un indirizzo di Milano su starlink.com, tutte e tre le opzioni residenziali propongono uno sconto del 50% sui primi tre mesi: Residenziale 100 Mbps a 17,50 €/mese (poi 35 €/mese), Residenziale 200 Mbps a 22,50 €/mese (poi 45 €/mese) e Residenziale Max a 32,50 €/mese (poi 65 €/mese), con spedizione pari a 19 €.",
+          "Per un indirizzo di Milano su starlink.com, senza promozione, le tre opzioni residenziali costano: Residenziale 100 Mbps 35 €/mese, Residenziale 200 Mbps 45 €/mese e Residenziale Max 65 €/mese, con spedizione pari a 19 €. Nelle campagne per i nuovi clienti, alcuni indirizzi hanno uno sconto sulle prime mensilità: consulta la [guida all'offerta attuale](/it/reviews/starlink-black-friday-offerta).",
           "L'intera gamma italiana mostrava kit a noleggio a 0 € e la dicitura chiara \"Nessun contratto, prova di 30 giorni\". Ordinando per la prima volta tramite il link ufficiale di invito, si ottengono 45 € di credito direttamente in fattura dopo due cicli mensili completi pagati puntualmente, senza ridurre in alcun modo il costo dell'ordine al momento dell'acquisto."
         ],
         "comparisonTable": {
-          "caption": "Importi rilevati su un indirizzo di riferimento a Milano nel checkout ufficiale il 23/11/2026. Il bonus di invito entra in fattura dopo due cicli mensili completi pagati.",
+          "caption": "Importi senza promozione per un indirizzo di riferimento a Milano nel checkout ufficiale. Il bonus di invito entra in fattura dopo due cicli mensili completi pagati.",
           "headers": [
             "Piano residenziale (Italia)",
-            "Canone 3 mesi (poi a regime)",
+            "Canone mensile senza promozione",
             "Kit a noleggio incluso",
             "Installazione e credito invito"
           ],
           "rows": [
             [
               "Residenziale 100 Mbps",
-              "17,50 €/mese (poi 35 €)",
+              "35 €/mese",
               "Mini X a noleggio a 0 €",
               "Installazione 172 € opzionale; 45 € in fattura"
             ],
             [
               "Residenziale 200 Mbps",
-              "22,50 €/mese (poi 45 €)",
+              "45 €/mese",
               "Standard 4 a noleggio a 0 €",
               "Installazione 172 € opzionale; 45 € in fattura"
             ],
             [
               "Residenziale Max",
-              "32,50 €/mese (poi 65 €)",
+              "65 €/mese",
               "Standard 4 a noleggio a 0 €",
               "Installazione da 172 € gratis; 45 € in fattura"
             ]
@@ -349097,8 +349095,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "0,00 € + 19,00 €"
                 },
                 {
-                  "label": "Primo mese scontato (primi 3 mesi)",
-                  "value": "22,50 €/mese (all'attivazione o 7 giorni dopo consegna)"
+                  "label": "Primo canone mensile (200 Mbps)",
+                  "value": "45,00 €/mese (all'attivazione o 7 giorni dopo consegna)"
                 },
                 {
                   "label": "Credito in fattura dopo 2 cicli pagati",
@@ -349118,8 +349116,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "0,00 € + 0,00 € + 19,00 €"
                 },
                 {
-                  "label": "Primo mese scontato (primi 3 mesi)",
-                  "value": "32,50 €/mese (all'attivazione o 7 giorni dopo consegna)"
+                  "label": "Primo canone mensile (Max)",
+                  "value": "65,00 €/mese (all'attivazione o 7 giorni dopo consegna)"
                 },
                 {
                   "label": "Credito in fattura dopo 2 cicli pagati",
@@ -349129,7 +349127,7 @@ const reviewsChunk2: unknown[] = [
               ],
               "totalLabel": "Addebito oggi all'ordine (solo spedizione)",
               "totalValue": "19 €",
-              "note": "Azzera i 172 € di installazione tecnica. Il canone parte all'attivazione o 7 giorni dopo la consegna e dal quarto mese passa a 65 €/mese."
+              "note": "Azzera i 172 € di installazione tecnica. Il canone parte all'attivazione o 7 giorni dopo la consegna."
             },
             {
               "label": "200 Mbps senza link di invito",
@@ -349139,8 +349137,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "0,00 € + 19,00 €"
                 },
                 {
-                  "label": "Primo mese scontato (primi 3 mesi)",
-                  "value": "22,50 €/mese (all'attivazione o 7 giorni dopo consegna)"
+                  "label": "Primo canone mensile (200 Mbps)",
+                  "value": "45,00 €/mese (all'attivazione o 7 giorni dopo consegna)"
                 },
                 {
                   "label": "Credito invito in fattura",
@@ -349159,7 +349157,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-it-planos-milao.webp",
           "alt": "Schermata d'ordine Starlink per Milano con i piani 100 Mbps, 200 Mbps e Max e kit a noleggio",
-          "caption": "Checkout italiano: tutti i piani offrono 3 mesi al 50%, mentre da 200 Mbps il kit passa da Mini X a Standard 4.",
+          "caption": "Checkout italiano di una promozione precedente: tutti i piani avevano uno sconto sui primi mesi, e da 200 Mbps il kit passa da Mini X a Standard 4.",
           "objectFit": "contain",
           "aspectRatio": 0.6065
         }
@@ -349232,7 +349230,7 @@ const reviewsChunk2: unknown[] = [
         "checklist": {
           "title": "Lista di controllo prima di completare l'ordine",
           "items": [
-            "Verifica nel riepilogo il prezzo dopo i primi tre mesi (35 €, 45 € oppure 65 €).",
+            "Verifica nel riepilogo il canone mensile del piano (35 €, 45 € oppure 65 € senza promozione).",
             "Controlla se il piano selezionato assegna Mini X oppure Standard 4 a noleggio.",
             "Ricorda che con il kit a noleggio non potrai cambiare piano in autonomia dall'app.",
             "Valuta se il risparmio di 172 € sull'installazione tecnica rende conveniente il piano Max.",
@@ -349250,16 +349248,16 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Verdetto: quale piano Starlink conviene scegliere",
         "paragraphs": [
-          "In Italia il piano Residenziale 200 Mbps rappresenta il miglior punto d'equilibrio per la maggior parte delle abitazioni: con 22,50 € nei primi tre mesi e 45 € a regime, raddoppi il limite rispetto al piano da 100 Mbps e ottieni il kit Standard 4 pagando soltanto 10 € al mese in più rispetto all'offerta base.",
-          "Scegli 100 Mbps se installi da solo l'antenna Mini X e vuoi contenere la spesa mensile a 35 € dal quarto mese, oppure passa a Max soprattutto se intendi richiedere l'installazione professionale inclusa risparmiando subito 172 €."
+          "In Italia il piano Residenziale 200 Mbps rappresenta il miglior punto d'equilibrio per la maggior parte delle abitazioni: con 45 € al mese raddoppi il limite rispetto al piano da 100 Mbps e ottieni il kit Standard 4 pagando soltanto 10 € al mese in più rispetto al piano base.",
+          "Scegli 100 Mbps se installi da solo l'antenna Mini X e vuoi contenere la spesa mensile a 35 €, oppure passa a Max se ti serve la velocità massima. L'installazione professionale da 172 € è inclusa, ma il piano costa 20 € al mese in più del 200 Mbps: il risparmio si esaurisce al nono mese."
         ],
-        "emphasis": "Non valutare solo lo sconto dei primi tre mesi: confronta il canone dal quarto mese in poi, la differenza tra Mini X e Standard 4 e il blocco sul cambio piano per i kit a noleggio."
+        "emphasis": "Non valutare solo i megabit: confronta il canone mensile, la differenza tra Mini X e Standard 4 e il blocco sul cambio piano per i kit a noleggio."
       },
       {
         "heading": "Domande frequenti",
         "bullets": [
           "Posso passare da 100 Mbps a 200 Mbps più avanti se ho il kit a noleggio? No in autonomia: nei piani residenziali con attrezzatura a noleggio Starlink disattiva il cambio piano self-service dall'account.",
-          "Quanto costa Starlink dopo i primi 3 mesi in Italia? Nell'ordine di riferimento a Milano, 100 Mbps passa da 17,50 € a 35 €, 200 Mbps da 22,50 € a 45 € e Max da 32,50 € a 65 € al mese.",
+          "Quanto costa Starlink al mese in Italia? Nell'ordine di riferimento a Milano, senza promozione, 100 Mbps costa 35 €, 200 Mbps 45 € e Max 65 € al mese.",
           "I 45 € del link di invito scalano dal prezzo del kit al checkout? No. Il credito arriva direttamente in fattura dopo due cicli mensili completi pagati.",
           "Se scelgo un downgrade immediato ricevo il rimborso dei giorni rimanenti? No. Quando il cambio piano è disponibile, la riduzione immediata abbassa subito la velocità senza rimborsi sulla parte residua del mese.",
           "Come funziona la prova di 30 giorni? Puoi annullare l'abbonamento e restituire il kit integro entro 30 giorni dalla data di scadenza del pagamento per ricevere il rimborso del kit e del primo mese."
@@ -349267,7 +349265,7 @@ const reviewsChunk2: unknown[] = [
       }
     ],
     "cta": {
-      "text": "Inserisci il tuo indirizzo sul sito ufficiale per verificare tariffe per 3 mesi e a regime, modello di antenna assegnato e credito di 45 € in fattura dopo due cicli pagati.",
+      "text": "Inserisci il tuo indirizzo sul sito ufficiale per verificare il canone mensile, il modello di antenna assegnato e il credito di 45 € in fattura dopo due cicli pagati.",
       "label": "Controlla piani con 45 € di credito dopo 2 cicli",
       "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
       "sponsored": true
@@ -349295,7 +349293,7 @@ const reviewsChunk2: unknown[] = [
     "cons": [],
     "decision": {
       "takeIf": [
-        "vuoi confrontare 100 Mbps, 200 Mbps e Max considerando prezzo dopo tre mesi, kit e posa gratuita.",
+        "vuoi confrontare 100 Mbps, 200 Mbps e Max considerando canone mensile, kit e posa gratuita.",
         "stai ordinando direttamente su starlink.com verificando il bonus di invito prima del pagamento."
       ],
       "skipIf": [
@@ -349332,7 +349330,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlinkの100 Mbps・200 Mbps・Maxの違いと日本の「ホーム（JP¥3,550/月・Miniレンタル¥0）」を比較。公式速度仕様やプラン変更時の制限、紹介特典7,000円の条件まで整理しました。",
     "publishedAt": "2026年11月24日",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -349344,7 +349342,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "クイックアンサー",
         "paragraphs": [
-          "日本国内の[Starlink](/ja/coupons/starlink)住宅向け注文画面では、現在「ホーム（Max 300+ Mbps）」の1プランのみが表示され、50%オフのキャンペーン時は月額JP¥3,550（通常JP¥7,100）、Miniレンタルと小型ルーターが初期・月額ともにJP¥0、配送料JP¥3,000で12か月の契約縛りはありません。一方、米国や欧州など海外では100 Mbps・200 Mbps・Maxの3段階に分かれ、速度上限（80〜100 / 80〜200 / 80〜400 Mbps）だけでなく付属アンテナ（MiniかStandard 4か）や工事費無料の有無も変わります。初めて契約する方はstarlink.comの紹介リンク経由なら同額・30日返却保証のまま、2か月継続後に日本では7,000円の紹介クレジットを受け取れます。"
+          "日本国内の[Starlink](/ja/coupons/starlink)住宅向け注文画面では、現在「ホーム（Max 300+ Mbps）」の1プランのみが表示され、月額はJP¥7,100、Miniレンタルと小型ルーターが初期・月額ともにJP¥0、配送料JP¥3,000で12か月の契約縛りはありません。一方、米国や欧州など海外では100 Mbps・200 Mbps・Maxの3段階に分かれ、速度上限（80〜100 / 80〜200 / 80〜400 Mbps）だけでなく付属アンテナ（MiniかStandard 4か）や工事費無料の有無も変わります。初めて契約する方はstarlink.comの紹介リンク経由なら同額・30日返却保証のまま、請求サイクル2回分を支払い終えたあとに、日本では7,000円の紹介クレジットを受け取れます（注文画面での表示額が条件です）。"
         ],
         "links": [
           {
@@ -349357,87 +349355,87 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "日本の「ホーム」と海外100・200・Maxの料金と紹介特典の比較",
         "paragraphs": [
-          "東京駅の住所でstarlink.comの注文画面を確認すると、日本向け住宅プランは「ホーム（Max 300+ Mbps）」の1種類のみです。通常月額JP¥7,100に対して50%サービス割引が入りJP¥3,550/月、機器はMiniレンタルと小型ルーターがJP¥0（初期費用も月額も0円）、当日支払いは配送手数料JP¥3,000（初回月額は開通時または配送後7日で課金開始）です。画面のFAQでは11月30日までの注文に割引月額が適用されると案内されていますが、将来の通常料金変更の可能性も記載されています。",
-          "海外に在住している方や海外基準と比べたい方向けに整理すると、米国（ネバダ州リノ）や欧州（ポルトガル・スペイン・フランス・ドイツ・イタリア）、英国では住宅向けが100 Mbps・200 Mbps・Maxの3段階に分かれています。どの対象住宅プラン（Lite・100・200・Max・ホーム）を選んでも、starlink.comで初回注文時に紹介リンクを使っていれば2サイクル支払い完了後に国の紹介クレジットが付与されます。日本では7,000円で、注文時のキット代を値引きするものではなく請求へのクレジットとして反映されるため、割引中の月額JP¥3,550なら約2か月分、通常月額JP¥7,100でも約1か月分に相当します（米国ではUS$ 100、欧州では45 €、英国では£40）。"
+          "東京駅の住所でstarlink.comの注文画面を確認すると、日本向け住宅プランは「ホーム（Max 300+ Mbps）」の1種類のみです。月額はJP¥7,100、機器はMiniレンタルと小型ルーターがJP¥0（初期費用も月額も0円）、当日支払いは配送手数料JP¥3,000（初回月額は開通時または配送後7日で課金開始）です。将来の料金が変わる可能性も画面に記載されています。新規のお客様向けのキャンペーンでは、住所によって最初の月額料金が割引されることがあります。[現在のオファーガイド](/ja/reviews/starlink-black-friday-ja)をご覧ください。",
+          "海外に在住している方や海外基準と比べたい方向けに整理すると、米国（ネバダ州カーソンシティ）や欧州（ポルトガル・スペイン・フランス・ドイツ・イタリア）、英国では住宅向けが100 Mbps・200 Mbps・Maxの3段階に分かれています。どの対象住宅プラン（Lite・100・200・Max・ホーム）を選んでも、starlink.comで初回注文時に紹介リンクを使っていれば2サイクル支払い完了後に国の紹介クレジットが付与されます。日本では7,000円で、注文時のキット代を値引きするものではなく請求へのクレジットとして反映されるため、月額JP¥7,100の約1か月分に相当します（米国ではUS$ 100、欧州では45 €、英国では£40）。"
         ],
         "comparisonTable": {
           "headers": [
             "市場・プラン",
-            "月額（割引時／通常）",
+            "月額（プロモーションなし）",
             "キット・契約・設置条件",
             "紹介特典がカバーする目安"
           ],
           "rows": [
             [
               "日本（東京）：ホーム（Max 300+ Mbps）",
-              "JP¥3,550／月（通常 JP¥7,100／月）",
+              "JP¥7,100／月",
               "Miniレンタル＋小型ルーター JP¥0、配送 JP¥3,000、12か月縛りなし（解約時返却）",
-              "7,000円（割引月額の約2か月分、通常月額の約1か月分）"
+              "7,000円（月額の約1か月分）"
             ],
             [
               "米国（ネバダ）：100 / 200 / Max",
-              "$38.50→$55 / $59.50→$85 / $91→$130",
-              "レンタル $0（100はV5+Router Mini・設置$99任意、200/Maxは設置$0）、配送 $20＋税",
-              "US$ 100（100 Mbps割引時で約2.6か月分）"
+              "$55 / $85 / $130",
+              "レンタル $0（100はV5、200/MaxはStandard 4 X。設置は$99／$49／$0）、当日支払い $21.52",
+              "US$ 100（100 Mbpsの約1.8か月分）"
             ],
             [
               "欧州（仏・西・葡）：100 / 200 / Max",
-              "24,50 €→35 € / 31,50 €→45 € / 45,50 €→65 €",
-              "レンタル 0 €（100はMini X、200/MaxはStandard 4、Maxのみ設置 0 €）、配送 19〜20 €",
-              "45 €（100 Mbps割引時で約1.8か月分）"
+              "35 € / 45 € / 65 €",
+              "レンタル 0 €（100はMini X、200はStandard 4、MaxはStandard 4（ポルトガルはStandard 4 X）。設置は172 €／172 €／0 €）、当日支払い 19〜20 €",
+              "45 €（100 Mbpsの約1.3か月分）"
             ],
             [
               "英国（ロンドン）：100 / 200 / Max",
               "£40 / £60 / £80（表示そのまま）",
-              "レンタル £0（100はMini、200/MaxはStandard 4、Maxのみ設置無料）、契約縛りなし、配送 £19",
+              "レンタル £0（3プランともStandard 4。設置は£74／£74／無料）、契約縛りなし、当日支払い £19",
               "£40（100 Mbpsのちょうど1か月分）"
             ]
           ],
-          "caption": "2026年11月23日に公式注文画面で確認した参照住所ごとの比較。紹介特典は初回注文から2回の請求サイクル完了後に付与され、当日の機器代は下がりません。住所により提供プランと条件が異なります。"
+          "caption": "公式注文画面で確認した、プロモーションなしの参照住所ごとの比較。紹介特典は初回注文から2回の請求サイクル完了後に付与され、当日の機器代は下がりません。住所により提供プランと条件が異なります。"
         },
         "simulator": {
           "title": "シミュレーター：プラン別・紹介リンク有無の比較",
           "scenarios": [
             {
-              "label": "日本 ホーム（割引中）＋紹介リンク",
+              "label": "日本 ホーム＋紹介リンク",
               "lines": [
                 {
                   "label": "Miniレンタル＋小型ルーター（配送 JP¥3,000）",
                   "value": "機器 JP¥0（解約時返却・当日支払い配送料のみ）"
                 },
                 {
-                  "label": "キャンペーン月額（50%オフ）",
-                  "value": "JP¥3,550／月（開通時または配送後7日で課金開始）"
-                },
-                {
-                  "label": "2か月継続後の紹介クレジット",
-                  "value": "-7,000円（請求に反映）",
-                  "highlight": true
-                }
-              ],
-              "totalLabel": "紹介クレジットの換算目安",
-              "totalValue": "割引月額の約2か月分",
-              "note": "公式サイトと同額で契約でき、初回月額は開通時または配送後7日で課金開始、30日間の返却保証も維持されます。"
-            },
-            {
-              "label": "日本 ホーム（通常価格）＋紹介リンク",
-              "lines": [
-                {
-                  "label": "Miniレンタル＋小型ルーター（配送 JP¥3,000）",
-                  "value": "機器 JP¥0（解約時返却・当日支払い配送料のみ）"
-                },
-                {
-                  "label": "通常の月額料金",
+                  "label": "月額料金",
                   "value": "JP¥7,100／月（開通時または配送後7日で課金開始）"
                 },
                 {
-                  "label": "2か月継続後の紹介クレジット",
+                  "label": "請求サイクル2回分の支払い後の紹介クレジット",
                   "value": "-7,000円（請求に反映）",
                   "highlight": true
                 }
               ],
-              "totalLabel": "通常月額に対するカバー率",
-              "totalValue": "約1か月分（98.6%）",
+              "totalLabel": "当日の支払い（配送料）",
+              "totalValue": "JP¥3,000",
+              "note": "公式サイトと同額で契約でき、初回月額は開通時または配送後7日で課金開始、30日間の返却保証も維持されます。"
+            },
+            {
+              "label": "日本 ホーム：2回支払い後の実質負担",
+              "lines": [
+                {
+                  "label": "配送料JP¥3,000＋月額2回分（JP¥7,100×2）",
+                  "value": "JP¥17,200"
+                },
+                {
+                  "label": "Miniレンタル＋小型ルーター",
+                  "value": "機器 JP¥0（解約時返却）"
+                },
+                {
+                  "label": "請求サイクル2回分の支払い後の紹介クレジット",
+                  "value": "-7,000円（請求に反映）",
+                  "highlight": true
+                }
+              ],
+              "totalLabel": "クレジットが入ったあとの実質負担",
+              "totalValue": "JP¥10,200",
               "note": "特典はキット購入時ではなく、2サイクル支払い完了後に請求クレジットとして入ります。"
             },
             {
@@ -349466,7 +349464,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-ja-planos-toquio.webp",
           "alt": "東京駅の住所で確認したStarlinkの注文画面。ホームプランJP¥3,550/月とMiniレンタルJP¥0が表示されている",
-          "caption": "東京の住宅向け注文画面：単一の「ホーム」プランとレンタル条件の表示。",
+          "caption": "以前のキャンペーン時の東京の住宅向け注文画面：単一の「ホーム」プランとレンタル条件の表示。",
           "objectFit": "contain",
           "aspectRatio": 0.694
         }
@@ -349474,7 +349472,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "速度以外に変わること：アンテナ（MiniとStandard）、契約、設置費用",
         "paragraphs": [
-          "100 Mbps・200 Mbps・Maxの区別がある地域では、選択するタブによって届くアンテナと付属費用が変わります。欧州や英国では100 MbpsにMini X（0 €／£0レンタル）が付く一方、200 MbpsとMaxは大型のStandard 4（0 €／£0レンタル）へ切り替わり、専門設置の無料枠（172 €／£74相当）はMaxのみに付きます。米国では100 MbpsがStarlink V5＋Router Mini（設置$99任意）、200 MbpsがStarlink V4＋Router 4で設置費用$0となり、MaxはStandard 4 Xに加えて追加のRouter Mini（$0）が同梱されます。",
+          "100 Mbps・200 Mbps・Maxの区別がある地域では、選択するタブによって届くアンテナと付属費用が変わります。欧州では100 MbpsにMini X（0 €レンタル）が付く一方、200 MbpsとMaxは大型のStandard 4系（0 €レンタル）へ切り替わり、専門設置の無料枠（172 €相当）はMaxのみに付きます。英国では3プランともStandard 4（£0レンタル）で、設置は£74／£74／無料です。米国では100 MbpsがStarlink V5（設置$99任意）、200 MbpsとMaxがStandard 4 Xで、設置は200 Mbpsが$49、Maxが$0です。",
           "日本の「ホーム」プランでは、東京の画面上でMiniレンタルと小型ルーター（Wi-Fiルーター）の組み合わせが初期費用JP¥0・月額JP¥0で提示され、12か月の最低利用期間や解約違約金の記載はありませんでした。ただしレンタル機器のため、サービス解約時にはStarlinkへの返却が必要です。一方、ブラジルのMaxやメキシコのStandard 4 Xのように補助金付き購入キットに12か月の契約縛りと中途解約手数料が付く国や、韓国・オマーン・カタールのように買い切りで返却義務がない国もあります。解約時の返却手順や契約モデルの違いは[Starlinkの契約と解約ガイド](/ja/reviews/starlink-cancel-ja)、MiniとStandardの消費電力・Wi-Fi範囲の違いは[Starlink MiniとStandardの比較](/ja/reviews/starlink-mini-or-standard-ja)で詳しく確認できます。"
         ],
         "image": {
@@ -349541,10 +349539,10 @@ const reviewsChunk2: unknown[] = [
         }
       },
       {
-        "heading": "契約後のプラン変更ルール（00:00 UTC・レンタル制限・割引終了）と30日返却",
+        "heading": "契約後のプラン変更ルール（00:00 UTC・レンタル制限・月額の変わり方）と30日返却",
         "paragraphs": [
           "海外で100 Mbpsと200 Mbps・Maxの間で迷う場合や、将来プラン変更を検討する場合は、Starlinkの請求・変更ルールを事前に押さえておく必要があります。請求サイクルは協定世界時（UTC）で処理され、変更の締切は請求日の00:00 UTC（日本時間の午前9時）です。アカウント画面で変更するときは「今すぐ（NOW／即時適用）」と「日付指定（DATE／請求サイクル終了日適用）」の2択があり、上位プランへのアップグレードは「今すぐ」で新料金が即座に開始、「日付指定」で次回請求日から切り替わります。一方、下位プランへのダウングレードで「今すぐ」を選ぶと即座に切り替わる代わりに、現在の請求期間の残り日数分の返金は一切行われないため、支払い済み期間を使い切りたい場合は必ず請求サイクル終了日（日付指定）を選ぶ必要があります。",
-          "特に見落としやすい重大な制限が2つあります。第一に、Starlinkの公式ルールでは「キットをレンタルしている住宅向け・法人向けプランはセルフサービスでのプラン変更ができない」と定められています。日本（Miniレンタル）や米国・欧州のようにレンタル契約で始めた場合は、購入型と同じように管理画面から自由にプランを上下できるとは限りません。第二に、キャンペーン割引や12か月契約中にプランを変更すると割引価格が終了したり、サポート経由での手数料・機器買取が必要になる場合があります（未開通・支払い停止中・満席エリアでも変更不可）。",
+          "特に見落としやすい重大な制限が2つあります。第一に、Starlinkの公式ルールでは「キットをレンタルしている住宅向け・法人向けプランはセルフサービスでのプラン変更ができない」と定められています。日本（Miniレンタル）や米国・欧州のようにレンタル契約で始めた場合は、購入型と同じように管理画面から自由にプランを上下できるとは限りません。第二に、12か月契約中にプランを変更すると、サポート経由での手数料・機器買取が必要になる場合があります（未開通・支払い停止中・満席エリアでも変更不可）。",
           "申し込みのハードルを下げる安全策が「30日間の返却保証」です。すべての検証済み市場で、支払い期日から30日以内にサービスを解約し、機器を破損なく返却すれば、キット代（支払いがある場合）と初月料金の全額返金対象となります（解約操作だけでは返却にならないため、返送手続きと発送控えの保管が必要です）。また、7,000円の紹介クレジットを受け取るには、家電量販店やマーケットプレイスではなく、購入前に必ずstarlink.comの紹介リンクから申し込む必要があります。詳しい手順は[Starlinkの紹介特典ページ](/ja/coupons/starlink)をご確認ください。"
         ],
         "checklist": {
@@ -349552,7 +349550,7 @@ const reviewsChunk2: unknown[] = [
           "items": [
             "自分の住所をstarlink.comに入力し、表示されたプラン（日本はホーム、海外は100・200・Max）とレンタルか購入かを確認した。",
             "設置予定場所でStarlinkアプリの障害物チェックを行い、空が開けていることを確認した。",
-            "レンタル契約の場合は管理画面で自由なプラン変更ができず、変更でキャンペーン割引が終了する可能性を理解した。",
+            "レンタル契約の場合は管理画面で自由なプラン変更ができず、変更で月額料金が変わる可能性を理解した。",
             "支払い期日から30日以内の解約と破損のない機器返却で返金対象になること、解約時にレンタル品の返送が必要なことを確認した。",
             "7,000円（または登録国の紹介クレジット）を受け取るため、決済前に同じブラウザで紹介リンクからstarlink.comを開いた。"
           ]
@@ -349568,25 +349566,25 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "結論：どのプランを選ぶべきか",
         "paragraphs": [
-          "日本国内で契約する場合は選択肢が「ホーム（Max 300+ Mbps）」の一択となるため、50%オフのキャンペーン条件・レンタル返却条件・設置場所の空の見通しを確認したうえで紹介リンク経由で申し込めば、最もシンプルに始められます。海外で100 Mbps・200 Mbps・Maxの3つから選べる住所なら、月額を抑えたい場合やバックアップ用途・12か月縛り回避（ブラジルなど）には100 Mbps、米国で無料設置とStarlink V4が欲しいなら200 Mbps、大人数世帯や欧州で無料専門設置まで含めたいならMaxを選ぶのが合理的です。"
+          "日本国内で契約する場合は選択肢が「ホーム（Max 300+ Mbps）」の一択となるため、レンタル返却条件・設置場所の空の見通しを確認したうえで紹介リンク経由で申し込めば、最もシンプルに始められます。海外で100 Mbps・200 Mbps・Maxの3つから選べる住所なら、月額を抑えたい場合やバックアップ用途・12か月縛り回避（ブラジルなど）には100 Mbps、米国でより速い回線とStandard 4 Xが欲しいなら200 Mbps、大人数世帯や欧州で無料専門設置まで含めたいならMaxを選ぶのが合理的です。"
         ],
-        "emphasis": "プラン変更でキャンペーン割引が外れたりレンタル契約で切り替えが制限されたりするため、最初の申し込み時に自分の用途と住まいの住所に合った速度帯を正しく選び、必ずstarlink.comの紹介リンク経由で注文して30日間の返却保証と紹介クレジットを両方確保するのが最も失敗しにくい進め方です。"
+        "emphasis": "プラン変更で月額料金が変わったりレンタル契約で切り替えが制限されたりするため、最初の申し込み時に自分の用途と住まいの住所に合った速度帯を正しく選び、必ずstarlink.comの紹介リンク経由で注文して30日間の返却保証と紹介クレジットを両方確保するのが最も失敗しにくい進め方です。"
       },
       {
         "heading": "よくある質問",
         "bullets": [
           "日本でも100 Mbpsや200 Mbpsのプランを選べますか？ 東京の公開注文画面で確認した時点では、日本向け住宅プランは「ホーム（Max 300+ Mbps）」の1プランのみが表示されました。100 Mbps・200 Mbps・Maxの3段階は主に米国や欧州などの海外住所で提供されています。",
           "Starlinkの100 Mbpsプランで在宅勤務や動画視聴は足りますか？ 公式仕様（DOC-1470-99699-90）ではダウンロード80〜100 Mbps・アップロード15〜35 Mbps・遅延50 ms未満とされており、一般的な目安として1〜2人世帯のWeb会議や動画視聴、光回線のバックアップ用途であれば十分対応しやすい帯域です。",
-          "100 MbpsからMaxや別プランへ後から変更すると割引は消えますか？ 契約後のプラン変更によってキャンペーン割引価格が終了する場合があります。またレンタル機器の契約ではセルフサービスでのプラン変更ができないため、最初の注文時に適切なプランを選ぶことが重要です。",
+          "100 MbpsからMaxや別プランへ後から変更すると月額は変わりますか？ 契約後のプラン変更によって月額料金が変わる場合があります。またレンタル機器の契約ではセルフサービスでのプラン変更ができないため、最初の注文時に適切なプランを選ぶことが重要です。",
           "プラン変更の締切時間と「今すぐ」「日付指定」の違いは何ですか？ 請求処理はUTC基準で00:00 UTC（日本時間午前9時）が締切です。ダウングレード時に「今すぐ」を選ぶと即座に切り替わる代わりに残り日数の返金がないため、支払い済み期間を使い切りたい場合は請求サイクル終了日（日付指定）を選びます。",
-          "どの住宅プランでも紹介リンクの7,000円特典は対象になりますか？ はい。Starlinkの公式案内ではResidential（100 Mbps、200 Mbps、Max、Lite等を含む住宅向けプラン）が対象で、starlink.comの紹介リンクから新規契約し2か月分の請求を完了すると、日本では7,000円が付与されます。量販店や通販サイト購入は対象外です。"
+          "どの住宅プランでも紹介リンクの7,000円特典は対象になりますか？ はい。Starlinkの公式案内ではResidential（100 Mbps、200 Mbps、Max、Lite等を含む住宅向けプラン）が対象で、starlink.comの紹介リンクから新規契約し請求サイクル2回分の支払いを完了すると、日本では7,000円が付与されます。量販店や通販サイト購入は対象外です。"
         ]
       }
     ],
     "decision": {
       "takeIf": [
-        "住所の注文画面で提示された速度帯・機器条件・キャンペーン有無を確認し、自宅の用途に合うプランを見極めたうえで契約したい。",
-        "初回登録時に紹介リンクからstarlink.comで申し込み、2か月継続後の紹介クレジットと30日間の返却保証の両方を確保したい。"
+        "住所の注文画面で提示された速度帯・機器条件・月額を確認し、自宅の用途に合うプランを見極めたうえで契約したい。",
+        "初回登録時に紹介リンクからstarlink.comで申し込み、請求サイクル2回分の支払い後の紹介クレジットと30日間の返却保証の両方を確保したい。"
       ],
       "skipIf": [
         "すでに契約どおりの速度が出る安定した光回線があり、予備回線や乗り換えの必要性を感じていない。",
@@ -349645,7 +349643,7 @@ const reviewsChunk2: unknown[] = [
         "initials": "BL"
       }
     ],
-    "description": "서울 주문 화면의 주거용 100Mbps(할인가 월 ₩34,000)와 맥스(할인가 월 ₩46,500), Mini·Standard 키트 구매 조건, 해외 200Mbps 차이, 공식 속도 사양과 요금제 변경 규칙을 정리했습니다.",
+    "description": "서울 주문 화면의 주거용 100Mbps(월 ₩68,000)와 맥스(월 ₩93,000), Mini·Standard 키트 구매 조건, 해외 200Mbps 차이, 공식 속도 사양과 요금제 변경 규칙을 정리했습니다.",
     "metaDescription": "스타링크 100Mbps vs 맥스(Max) 및 해외 200Mbps 비교. 서울 월 요금·키트 구매·무약정, 공식 속도 사양, 요금제 변경(00:00 UTC), 추천 크레딧 조건 안내.",
     "publishedAt": "2026년 11월 24일",
     "publishedAtISO": "2026-11-24",
@@ -349661,7 +349659,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "빠른 답변",
         "paragraphs": [
-          "서울 주소로 확인한 한국 [스타링크](/ko/coupons/starlink)에는 주거용 100Mbps와 맥스(Max) 두 요금제가 제공되며, 둘 다 Mini 또는 Standard 4 X 키트를 12개월 약정 없이 직접 구매하는 방식입니다. 미국·유럽의 100·200·Max 요금제는 속도와 함께 안테나와 무료 설치 조건도 달라집니다. starlink.com 추천 링크로 처음 주문하면 동일한 가격과 30일 환불 규정을 유지하며 2개월 후 추천 크레딧을 받을 수 있습니다."
+          "서울 주소로 확인한 한국 [스타링크](/ko/coupons/starlink)에는 주거용 100Mbps와 맥스(Max) 두 요금제가 제공되며, 둘 다 Mini 또는 Standard 4 X 키트를 12개월 약정 없이 직접 구매하는 방식입니다. 미국·유럽의 100·200·Max 요금제는 속도와 함께 안테나와 무료 설치 조건도 달라집니다. starlink.com 추천 링크로 처음 주문하면 동일한 가격과 30일 환불 규정을 유지하며, 두 번의 월 결제 주기를 완납하면 청구서 크레딧(한국 65,000원, 결제 전에 주문 화면에서 확인)을 받을 수 있습니다."
         ],
         "links": [
           {
@@ -349674,43 +349672,43 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "한국 100Mbps·맥스(Max) vs 해외 100·200·Max 요금과 추천 크레딧 비교",
         "paragraphs": [
-          "서울시청 주소로 확인한 starlink.com 공개 주문 화면에서 한국 주거용 요금제는 100Mbps와 맥스(Max) 두 가지입니다. 50% 할인 프로모션(12월 31일까지 표시) 기준으로 100Mbps는 월 ₩34,000(정상 ₩68,000), 맥스는 월 ₩46,500(정상 ₩93,000)이며, 첫 달 요금은 개통 시 또는 배송 후 7일 중 먼저 도래하는 시점에 청구됩니다. 한국은 임대 키트가 없으며 Mini 키트(₩160,000, 세전 할인 전 ₩290,909, 배송·세금 포함 오늘 결제 ₩192,000)와 Standard 4 X 키트(₩275,000, 세전 할인 전 ₩500,000, 오늘 결제 ₩307,000) 중 직접 선택해 구매하며 한국 발급 카드가 필요합니다.",
+          "서울시청 주소로 확인한 starlink.com 공개 주문 화면에서 한국 주거용 요금제는 100Mbps와 맥스(Max) 두 가지입니다. 100Mbps는 월 ₩68,000, 맥스는 월 ₩93,000이며, 첫 달 요금은 개통 시 또는 배송 후 7일 중 먼저 도래하는 시점에 청구됩니다. 한국은 임대 키트가 없으며 Mini 키트(주문 화면에 표시된 가격 ₩160,000, 배송·세금 포함 오늘 결제 ₩192,000)와 Standard 4 X 키트(₩275,000, 오늘 결제 ₩307,000) 중 직접 선택해 구매하며 한국 발급 카드가 필요합니다. 신규 고객 대상 캠페인에서는 일부 주소가 첫 몇 달 요금 할인을 받기도 하며, 진행 중인 내용은 [현재 오퍼 가이드](/ko/reviews/starlink-black-friday-ko)에서 볼 수 있습니다.",
           "starlink.com 공식 추천 프로그램은 첫 가입 고객이 추천 링크로 주문해 두 번의 월 결제 주기를 완료하면 청구서 크레딧(지원 지역은 현금 선택 가능)을 지급하며, 주문 당일 키트 결제 금액을 즉시 할인해 주지는 않습니다. 한국 보상액은 65,000원이며, 결제 전에 주문 화면에서 확인하세요(비교용으로 미국은 US$ 100, 유럽은 45 €, 영국은 £40, 일본은 ¥7,000이 확인된 금액입니다)."
         ],
         "comparisonTable": {
           "headers": [
             "시장 및 요금제",
-            "월 요금 (할인가 / 정상가)",
+            "월 요금",
             "키트·설치·약정 방식",
             "추천 크레딧 기준"
           ],
           "rows": [
             [
               "한국(서울): 100Mbps",
-              "₩34,000 / 월 (정상 ₩68,000)",
+              "₩68,000 / 월",
               "구매 전용(Mini ₩160,000 또는 Standard 4 X ₩275,000), 12개월 약정 없음",
               "한국 65,000원 — 결제 전에 주문 화면에서 확인하세요"
             ],
             [
               "한국(서울): 맥스 (Max)",
-              "₩46,500 / 월 (정상 ₩93,000)",
+              "₩93,000 / 월",
               "구매 전용(Mini ₩160,000 또는 Standard 4 X ₩275,000), 12개월 약정 없음",
               "한국 65,000원 — 결제 전에 주문 화면에서 확인하세요"
             ],
             [
               "미국(네바다): 100 / 200 / Max",
-              "$38.50→$55 / $59.50→$85 / $91→$130",
-              "임대 $0 (100은 V5+Router Mini·설치$99 선택, 200·Max는 설치 $0), 약정 없음",
-              "US$ 100 (100Mbps 할인가 기준 약 2.6개월분)"
+              "$55 / $85 / $130",
+              "임대 $0 (100은 Starlink V5, 200·Max는 Standard 4 X, 설치 $99 / $49 / $0), 약정 없음",
+              "US$ 100 (100Mbps 월 요금 기준 약 1.8개월분)"
             ],
             [
               "유럽(프랑스·스페인·포르투갈): 100 / 200 / Max",
-              "24,50 €→35 € / 31,50 €→45 € / 45,50 €→65 €",
+              "35 € / 45 € / 65 €",
               "임대 0 € (100은 Mini X, 200·Max는 Standard 4, Max만 설치 0 €), 약정 없음",
-              "45 € (100Mbps 할인가 기준 약 1.8개월분)"
+              "45 € (100Mbps 월 요금 기준 약 1.3개월분)"
             ]
           ],
-          "caption": "2026년 11월 23일 공개 주문 화면에서 읽은 기준 주소별 조건. 추천 크레딧은 2개월 결제 주기 유지 후 청구서에 반영되며 키트 결제가를 줄이지 않습니다."
+          "caption": "공개 주문 화면에서 읽은 기준 주소별 조건. 추천 크레딧은 2개월 결제 주기 유지 후 청구서에 반영되며 키트 결제가를 줄이지 않습니다."
         },
         "simulator": {
           "title": "시뮬레이터: 요금제·키트·추천 링크별 비용 흐름",
@@ -349723,8 +349721,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "₩192,000 (약정 없음)"
                 },
                 {
-                  "label": "100Mbps 월 요금 (50% 할인 / 정상 ₩68,000)",
-                  "value": "₩34,000 / 월 (개통 시 또는 배송 7일 후 청구)"
+                  "label": "100Mbps 월 요금",
+                  "value": "₩68,000 / 월 (개통 시 또는 배송 7일 후 청구)"
                 },
                 {
                   "label": "2개월 후 추천 크레딧 (청구서 차감)",
@@ -349732,8 +349730,8 @@ const reviewsChunk2: unknown[] = [
                   "highlight": true
                 }
               ],
-              "totalLabel": "오늘 결제 + 할인가 기준 보상 비율",
-              "totalValue": "₩192,000 + 약 1.9개월분 수준",
+              "totalLabel": "오늘 결제 금액",
+              "totalValue": "₩192,000",
               "note": "오늘 결제는 키트·배송비(₩192,000)만 포함되며, 추천 보상은 2회 결제 후 청구서 크레딧으로 들어옵니다."
             },
             {
@@ -349744,8 +349742,8 @@ const reviewsChunk2: unknown[] = [
                   "value": "₩307,000 (약정 없음)"
                 },
                 {
-                  "label": "맥스(Max) 월 요금 (50% 할인 / 정상 ₩93,000)",
-                  "value": "₩46,500 / 월 (개통 시 또는 배송 7일 후 청구)"
+                  "label": "맥스(Max) 월 요금",
+                  "value": "₩93,000 / 월 (개통 시 또는 배송 7일 후 청구)"
                 },
                 {
                   "label": "2개월 후 추천 크레딧 (청구서 차감)",
@@ -349753,9 +349751,9 @@ const reviewsChunk2: unknown[] = [
                   "highlight": true
                 }
               ],
-              "totalLabel": "오늘 결제 + 할인가 기준 보상 비율",
-              "totalValue": "₩307,000 + 약 1.4개월분 수준",
-              "note": "오늘 결제는 키트·배송비(₩307,000)만 포함되며, 할인 종료 후 정상 요금 ₩93,000 기준으로도 월 부담을 덜 수 있습니다."
+              "totalLabel": "오늘 결제 금액",
+              "totalValue": "₩307,000",
+              "note": "오늘 결제는 키트·배송비(₩307,000)만 포함되며, 추천 보상은 2회 결제 후 청구서 크레딧으로 들어오며, 월 요금 ₩93,000과 비교하면 약 0.7개월분입니다."
             },
             {
               "label": "추천 링크 없이 / 리셀러(Emart 등) 구매",
@@ -349783,7 +349781,7 @@ const reviewsChunk2: unknown[] = [
         "image": {
           "src": "/images/reviews/starlink/starlink-ko-planos-seul.webp",
           "alt": "서울 주소의 스타링크 공식 주문 화면. 100Mbps 월 ₩34,000과 Mini·Standard 키트 선택 화면이 표시되어 있다",
-          "caption": "서울 주문 화면의 요금제(100Mbps·맥스) 및 구매용 키트 선택 화면.",
+          "caption": "이전 프로모션 때 캡처한 서울 주문 화면의 요금제(100Mbps·맥스) 및 구매용 키트 선택 화면.",
           "objectFit": "contain",
           "aspectRatio": 0.8041
         }
@@ -349791,7 +349789,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "속도 외에 달라지는 점: 안테나(Mini vs Standard), 약정, 설치 비용",
         "paragraphs": [
-          "해외 3단계 요금제(100 / 200 / Max)에서는 요금제 선택이 곧 안테나와 설치 비용으로 이어집니다. 유럽과 영국은 100Mbps에서 Mini X(0 € / £0 임대)를 주지만 200Mbps와 Max부터는 Standard 4(0 € / £0 임대)로 바뀌고, 무료 전문 설치(172 € / £74 절약)는 Max에만 포함됩니다. 미국에서는 100Mbps가 Starlink V5 + Router Mini(전문 설치 $99 선택), 200Mbps가 Starlink V4 + Router 4(전문 설치 $0), Max가 Standard 4 X + 추가 Router Mini $0 구성입니다.",
+          "해외 3단계 요금제(100 / 200 / Max)에서는 요금제 선택이 곧 안테나와 설치 비용으로 이어집니다. 유럽은 100Mbps에서 Mini X(0 € 임대)를 주지만 200Mbps와 Max부터는 Standard 4(0 € 임대)로 바뀌고, 영국은 세 요금제 모두 Standard 4(£0 임대)입니다. 무료 전문 설치(172 € / £74 절약)는 Max에만 포함됩니다. 미국에서는 100Mbps가 Starlink V5(전문 설치 $99), 200Mbps가 Standard 4 X(전문 설치 $49), Max가 Standard 4 X(전문 설치 $0) 구성입니다.",
           "반면 한국 주문 화면에서는 100Mbps를 고르든 맥스를 고르든 구매할 키트(Mini ₩160,000 또는 Standard 4 X ₩275,000)를 사용자가 직접 선택하며, 두 경우 모두 12개월 약정이나 임대 반납 의무가 없습니다. 참고로 브라질(Max 보조금 키트 R$ 49는 12개월 약정 및 중도 해지 위약금 부과, 100Mbps는 무약정)이나 멕시코(Standard 4 X 12개월 약정)처럼 국가에 따라 12개월 약정이 붙기도 합니다. 해지·환불 규정은 [스타링크 약정과 해지 가이드](/ko/reviews/starlink-cancel-ko)에서, 두 키트의 소비전력·Wi-Fi 범위·포트 차이는 [스타링크 Mini vs Standard 비교](/ko/reviews/starlink-mini-or-standard-ko)에서 자세히 다룹니다."
         ],
         "image": {
@@ -349861,13 +349859,13 @@ const reviewsChunk2: unknown[] = [
         "heading": "요금제 변경 규칙(00:00 UTC · 즉시 vs 결제일 · 임대 제한)과 30일 환불",
         "paragraphs": [
           "가입 후 100Mbps와 맥스 사이에서 요금제를 바꿀 생각이 있다면 스타링크의 청구·변경 규칙을 미리 확인해야 합니다. 스타링크 청구는 UTC 기준이며 변경 마감 시각은 결제일 00:00 UTC(한국 시간 오전 9시 KST)입니다. 자정 UTC 이후에 신청하면 다음 결제일부터 반영됩니다. 변경 시에는 '지금(NOW, 즉시 적용)'과 '날짜(DATE, 현재 결제 주기 종료일 적용)' 두 가지 옵션이 제공됩니다. 상위 요금제로 업그레이드할 때 '지금'을 선택하면 새 요금제와 가격이 즉시 적용되고, '날짜'를 고르면 현재 주기가 끝난 뒤 시작됩니다. 반대로 하위 요금제로 다운그레이드할 때 '지금'을 누르면 즉시 내려가는 대신 현재 요금제 남은 기간에 대한 환불이 전혀 없으므로, 이미 낸 기간을 끝까지 쓰려면 반드시 결제 주기 종료일(날짜) 옵션을 선택해야 합니다.",
-          "또한 주의할 제한 사항이 있습니다. 첫째, 미국·유럽·일본 등에서 키트를 임대하는 주거용·상업용 고객은 셀프서비스로 요금제를 변경할 수 없습니다(한국은 키트 구매 방식이라 해당 제한에서 자유롭지만, 정원 초과·매진 지역이거나 미납 정지·미개통 상태에서는 변경이 막힐 수 있습니다). 둘째, 요금제를 바꾸면 적용 중이던 프로모션 할인(예: 50% 서비스 할인)이 종료되거나 12개월 약정 상품의 경우 변경 수수료 또는 키트 구매가 요구될 수 있습니다.",
+          "또한 주의할 제한 사항이 있습니다. 첫째, 미국·유럽·일본 등에서 키트를 임대하는 주거용·상업용 고객은 셀프서비스로 요금제를 변경할 수 없습니다(한국은 키트 구매 방식이라 해당 제한에서 자유롭지만, 정원 초과·매진 지역이거나 미납 정지·미개통 상태에서는 변경이 막힐 수 있습니다). 둘째, 요금제를 바꾸면 적용 중이던 프로모션 할인이 종료되거나 12개월 약정 상품의 경우 변경 수수료 또는 키트 구매가 요구될 수 있습니다.",
           "테스트 부담을 줄여 주는 장치는 30일 환불 조건입니다. 결제일로부터 30일 안에 서비스를 해지하고 키트를 손상 없이 반납하면 키트와 첫 달 요금을 환불받을 수 있습니다(단순 구독 해지만으로는 반납이 되지 않으므로 반납 절차와 발송 영수증을 꼭 챙겨야 합니다). 또한 추천 보상은 이마트 등 오프라인·마켓플레이스 구매가 아닌 starlink.com에서 추천 링크로 첫 주문할 때만 적용됩니다. 자세한 절차는 [스타링크 추천 코드·링크 안내](/ko/coupons/starlink)를 확인하세요."
         ],
         "checklist": {
           "title": "요금제 선택 및 결제 전 체크리스트",
           "items": [
-            "내 주소를 starlink.com에 입력해 100Mbps·맥스 제공 여부, 정상가, 할인 마감일, 한국 발급 카드 결제 조건을 확인했다.",
+            "내 주소를 starlink.com에 입력해 100Mbps·맥스 제공 여부, 월 요금, 할인 마감일, 한국 발급 카드 결제 조건을 확인했다.",
             "설치할 위치에서 스타링크 앱의 장애물 점검을 실행해 하늘 시야가 트여 있는지 확인했다.",
             "요금제 변경 시 프로모션 할인이 중단될 수 있고, 다운그레이드 즉시 적용 시 남은 기간 환불이 없다는 점을 확인했다.",
             "결제일로부터 30일 이내 서비스 해지 및 손상 없는 키트 반납 시 키트·첫 달 요금 환불 규정을 확인했다.",
@@ -349885,7 +349883,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "결론: 내 집에 맞는 스타링크 요금제는?",
         "paragraphs": [
-          "한국에서는 두 요금제 모두 12개월 약정 없이 키트를 구매하는 구조이므로 용도에 따라 판단이 깔끔합니다. 1~2인 가구, 재택근무·화상회의, 광랜 백업 회선, 또는 정상가 복귀 후 월 유지비를 아끼는 것이 목표라면 100Mbps(₩34,000→₩68,000)가 가장 무난합니다. 반면 가족 구성원이 많고 동시 4K 스트리밍이나 대용량 업로드·다운로드가 잦아 상한 제한 없는 최대 속도가 필요하다면 맥스(₩46,500→₩93,000)를 선택하는 편이 낫습니다."
+          "한국에서는 두 요금제 모두 12개월 약정 없이 키트를 구매하는 구조이므로 용도에 따라 판단이 깔끔합니다. 1~2인 가구, 재택근무·화상회의, 광랜 백업 회선, 또는 월 유지비를 아끼는 것이 목표라면 100Mbps(월 ₩68,000)가 가장 무난합니다. 반면 가족 구성원이 많고 동시 4K 스트리밍이나 대용량 업로드·다운로드가 잦아 상한 제한 없는 최대 속도가 필요하다면 맥스(월 ₩93,000)를 선택하는 편이 낫습니다."
         ],
         "emphasis": "요금제 변경 시 프로모션 할인이 종료될 수 있고 다운그레이드 즉시 적용은 남은 요금을 돌려주지 않으므로, 처음부터 집 규모와 용도에 맞는 요금제를 고른 뒤 starlink.com 추천 링크로 주문해 30일 환불 안전장치와 2개월 후 추천 크레딧을 함께 챙기세요."
       },
@@ -349966,7 +349964,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "比較 Starlink 住宅 100 Mbps、200 Mbps 與 Max：說明官網無中文住宅頁現況、美國與歐洲價格、馬來西亞買斷對比租賃、DOC-1470-99699-90 官方速率、換方案限制與推薦獎勵條件。",
     "publishedAt": "2026年11月24日",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -349978,7 +349976,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "[Starlink](/zh-hant/coupons/starlink) 目前沒有繁體中文或簡體中文住宅訂購頁（台灣、香港與中國大陸亦未開放一般住宅直營），海外用戶需依安裝地址在英文或當地頁面查看方案：歐美多數市場分為 100 Mbps、200 Mbps 與 Max，連帶影響天線規格與免費安裝；馬來西亞吉隆坡則採 100 Mbps 買斷與 Max 零元租賃混合制。透過推薦連結在 starlink.com 首購，可保留同價與 30 天退貨保障，並於兩個計費週期後獲得所在地推薦獎勵，詳見下方對照與試算。"
+          "[Starlink](/zh-hant/coupons/starlink) 目前沒有繁體中文或簡體中文住宅訂購頁（台灣、香港與中國大陸亦未開放一般住宅直營），海外用戶需依安裝地址在英文或當地頁面查看方案：歐美多數市場分為 100 Mbps、200 Mbps 與 Max，連帶影響天線規格與免費安裝；馬來西亞吉隆坡則採 100 Mbps 買斷與 Max 零元租賃混合制。透過推薦連結在 starlink.com 首購，可保留同價與 30 天退貨保障，並於付滿兩個完整計費週期後獲得所在地推薦獎勵（馬來西亞為 RM180，以訂單頁顯示為準），詳見下方對照與試算。"
         ],
         "links": [
           {
@@ -349992,27 +349990,27 @@ const reviewsChunk2: unknown[] = [
         "heading": "沒有中文住宅頁時，海外 100 / 200 / Max 與馬來西亞實例怎麼比",
         "paragraphs": [
           "先釐清平台現況：Starlink 官網語言選單目前僅提供英文、馬來文、日文、韓文、阿拉伯文與主要歐洲語言，並沒有繁體中文或簡體中文住宅頁面；新加坡與馬來西亞僅顯示 English 與 Melayu，而台灣、香港與中國大陸仍無一般消費者住宅直營下單頁。對在北美、歐洲或東南亞申裝的中文讀者而言，真正重要的是輸入實際使用地址後，系統是提供「三檔分級」還是「買斷／租賃混合」。",
-          "以美國內華達州與歐洲（葡萄牙、西班牙、法國）為例，100 Mbps、200 Mbps 與 Max 均採硬體零元租賃（取消時須歸還設備）；馬來西亞吉隆坡同一地址則並排顯示兩種模式：100 Mbps 月費 RM 135，必須購買 Mini X（RM 900），而 Max 月費 RM 235，改為 Rental Kit (Mini X) 租賃 RM 0（運費同為 RM 89，兩者皆無 12 個月合約；首月月費均於開通或送達後 7 天起計）。提醒一點：推薦獎勵屬於兩個完整計費週期後的帳單抵免（金額依國家而定，馬來西亞為 RM180，付款前請在訂單頁面確認實際金額），不會在結帳當天折減套件價格。"
+          "以美國內華達州與歐洲（葡萄牙、西班牙、法國）為例，100 Mbps、200 Mbps 與 Max 均採硬體零元租賃（取消時須歸還設備）；馬來西亞吉隆坡同一地址則並排顯示兩種模式：100 Mbps 月費 RM 135，必須購買 Mini X（RM 900），而 Max 月費 RM 235，改為 Rental Kit (Mini X) 租賃 RM 0（運費同為 RM 89，兩者皆無 12 個月合約；首月月費均於開通或送達後 7 天起計）。提醒一點：推薦獎勵屬於兩個完整計費週期後的帳單抵免（金額依國家而定，馬來西亞為 RM180，付款前請在訂單頁面確認實際金額），不會在結帳當天折減套件價格。新客戶活動期間，部分地址的前幾期月費會有折扣，詳見[目前優惠指南](/zh-hant/reviews/starlink-black-friday-zh-hant)。"
         ],
         "comparisonTable": {
           "headers": [
             "地區與方案",
-            "月費（優惠／原價）",
+            "月費（無促銷）",
             "硬體、安裝與合約條件",
-            "推薦獎勵參考（滿 2 個月）"
+            "推薦獎勵參考（滿兩個完整計費週期）"
           ],
           "rows": [
             [
               "美國（內華達）：100 / 200 / Max",
-              "US$ 38.50→55 / 59.50→85 / 91→130",
-              "租賃 $0（100 附 V5+Router Mini・安裝 $99 選配；200/Max 專業安裝 $0），無年約",
-              "US$ 100（官方明列金額，約抵 100 Mbps 優惠價 2.6 個月）"
+              "US$ 55 / 85 / 130",
+              "租賃 $0（100 附 V5+Router Mini，專業安裝 $99 選配；200 與 Max 為 Standard 4 X，專業安裝 $49／$0），無年約",
+              "US$ 100（官方明列金額，約抵 100 Mbps 月費 1.8 個月）"
             ],
             [
               "歐洲（西／法／葡）：100 / 200 / Max",
-              "24,50 €→35 € / 31,50 €→45 € / 45,50 €→65 €",
-              "租賃 0 €（100 附 Mini X；200/Max 換 Standard 4；僅 Max 安裝 0 €），無年約",
-              "45 €（約抵 100 Mbps 優惠月費 1.8 個月）"
+              "35 € / 45 € / 65 €",
+              "租賃 0 €（100 附 Mini X；200 換 Standard 4；Max 在葡萄牙為 Standard 4 X、西班牙與法國為 Standard 4；僅 Max 安裝 0 €），無年約",
+              "45 €（約抵 100 Mbps 月費 1.3 個月）"
             ],
             [
               "馬來西亞（吉隆坡）：100 Mbps",
@@ -350027,7 +350025,7 @@ const reviewsChunk2: unknown[] = [
               "馬來西亞為 RM180，付款前請在訂單頁面確認實際金額"
             ]
           ],
-          "caption": "取自各國公開訂購頁面之範例對照（2026 年 11 月 23 日查詢）。無中文官方頁面時請以當地語言訂購摘要為準，推薦抵免不降低下單當日設備款。"
+          "caption": "取自各國公開訂購頁面之月費（無促銷）範例對照。無中文官方頁面時請以當地語言訂購摘要為準，推薦抵免不降低下單當日設備款。"
         },
         "simulator": {
           "title": "試算：海外三檔制與馬來西亞混合制差異",
@@ -350037,20 +350035,20 @@ const reviewsChunk2: unknown[] = [
               "lines": [
                 {
                   "label": "硬體租賃（Starlink V5 + Router Mini）",
-                  "value": "US$ 0（取消須歸還，運費 US$ 20＋稅）"
+                  "value": "US$ 0（取消須歸還，當日運費稅費 US$ 21.52）"
                 },
                 {
-                  "label": "優惠月費（原價 US$ 55）",
-                  "value": "US$ 38.50／月"
+                  "label": "月費（100 Mbps）",
+                  "value": "US$ 55／月"
                 },
                 {
-                  "label": "滿兩個月後官方推薦抵免",
+                  "label": "滿兩個計費週期後官方推薦抵免",
                   "value": "-US$ 100（帳單抵免或現金）",
                   "highlight": true
                 }
               ],
-              "totalLabel": "獎勵相當於優惠月費",
-              "totalValue": "約 2.6 個月",
+              "totalLabel": "獎勵相當於月費",
+              "totalValue": "約 1.8 個月",
               "note": "官方說明文件明確以美國 US$ 100 為例；保留 30 天退貨保障。"
             },
             {
@@ -350065,7 +350063,7 @@ const reviewsChunk2: unknown[] = [
                   "value": "RM 135／月（開通或送達後 7 天起計）"
                 },
                 {
-                  "label": "滿兩個月後推薦抵免",
+                  "label": "滿兩個計費週期後推薦抵免",
                   "value": "馬來西亞為 RM180（付款前請在訂單頁面確認實際金額）",
                   "highlight": true
                 }
@@ -350108,7 +350106,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "除了 Mbps 之外還差在哪：天線（Mini 與 Standard）、合約與安裝費",
         "paragraphs": [
-          "在多數海外 100 / 200 / Max 市場裡，方案分級會直接連動你收到的硬體世代與安裝福利。在葡萄牙、西班牙、法國、德國、義大利與英國，100 Mbps 搭配緊湊型 Mini X（0 €／£0 租賃，選配專業安裝 172 €／£74），但選到 200 Mbps 與 Max 時會改發較大的 Standard 4（0 €／£0 租賃），且只有 Max 免除 172 €／£74 的專業安裝費。在美國內華達，100 Mbps 搭配 Starlink V5 + Router Mini（專業安裝 $99 選配），200 Mbps 即改為 Starlink V4 + Router 4 並免去 $99 安裝費，Max 則附 Standard 4 X 與額外贈送一台 $0 的 Router Mini。",
+          "在多數海外 100 / 200 / Max 市場裡，方案分級會直接連動你收到的硬體世代與安裝福利。在葡萄牙、西班牙、法國、德國與義大利，100 Mbps 搭配緊湊型 Mini X（0 € 租賃，選配專業安裝 172 €），但選到 200 Mbps 與 Max 時會改發較大的 Standard 4（葡萄牙的 Max 則是 Standard 4 X，同樣 0 € 租賃），且只有 Max 免除 172 € 的專業安裝費；英國三個方案都是 Standard 4（£0 租賃），專業安裝費 £74、£74，Max 免費。在美國內華達，100 Mbps 搭配 Starlink V5 + Router Mini（專業安裝 $99 選配），200 Mbps 與 Max 則都是 Standard 4 X，專業安裝費分別降為 $49 與 $0，Max 另可選一台 $0 的 Router Mini。",
           "合約條款也高度取決於地區與方案：巴西 Residencial 100 Mbps 買斷 Mini X 不綁 12 個月約，但 Max 的補貼套件卻強制綁約 12 個月並設提前解約違約金；墨西哥 Standard 4 X 同樣有 12 個月期限；而德國則註明為按月自動續約、無固定期限且免費取消；馬來西亞則在同一頁讓 100 Mbps 買斷、Max 租賃。關於各國解約與退還規範可看[合約與取消指南](/zh-hant/reviews/starlink-cancel-zh-hant)，關於 Mini 內建路由器與 Standard 分離式路由器的耗電與覆蓋差異可看[Starlink Mini 與 Standard 比較](/zh-hant/reviews/starlink-mini-or-standard-zh-hant)。"
         ],
         "image": {
@@ -350178,7 +350176,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "更換方案規則（00:00 UTC 截止、立即 vs 到期日、租賃鎖定與優惠風險）",
         "paragraphs": [
           "在選第一檔還是最高檔之前，務必先看懂 Starlink 官方更換服務方案的限制。計費一律以世界協調時間（UTC）運作，截單時間為帳單日 00:00 UTC（相當於台北／香港／吉隆坡／北京時間上午 8:00）；超過午夜 UTC 才送出的變更會順延到下一個計費日才生效。系統內變更會提供兩個選項：「立即生效（NOW／對應馬上切換）」或「指定日期生效（DATE／即本計費週期結束日）」。升級為較高價方案時，選立即生效會馬上啟用新速度與新價格，選到期日則於下期開始；但降級為較低價方案時，若選立即生效會即刻降檔且剩餘天數不予退費，因此想把已付清的週期用完，必須選計費週期結束日（DATE）。",
-          "更重要的是兩項硬性限制：第一，Starlink 明確規定「採用硬體租賃方案的住宅與商業用戶無法透過自助介面更換方案」——這代表美國、歐洲與馬來西亞 Max 這類租賃訂單無法像買斷套件那樣自由在後台任意切換檔次。第二，切換方案可能導致原本的促銷折扣（如 30% 或 50% 優惠價）終止；若有 12 個月承諾方案則須聯繫客服並可能產生變更費或要求買斷硬體（此外欠費停權、尚未啟用或滿載售罄區域也無法切換為住宅方案）。",
+          "更重要的是兩項硬性限制：第一，Starlink 明確規定「採用硬體租賃方案的住宅與商業用戶無法透過自助介面更換方案」——這代表美國、歐洲與馬來西亞 Max 這類租賃訂單無法像買斷套件那樣自由在後台任意切換檔次。第二，更換方案、暫停服務或改成非住宅方案，可能讓促銷價失效，之後依標準價格計費；若有 12 個月承諾方案則須聯繫客服並可能產生變更費或要求買斷硬體（此外欠費停權、尚未啟用或滿載售罄區域也無法切換為住宅方案）。",
           "試用保險則是 30 天退貨規定：從付款到期日起 30 天內取消服務並將設備完好寄回，即可申請設備款（若有）與首月月費全額退費（請留意單純按取消不會自動退貨，須另辦退回並保存物流憑證）。透過[Starlink 推薦頁](/zh-hant/coupons/starlink)進入 starlink.com 下單，可在不改變官網價格與 30 天保障的前提下鎖定推薦資格（金額依國家而定，馬來西亞為 RM180，付款前請在訂單頁面確認實際金額），經銷商與電商平台購買皆不適用。"
         ],
         "checklist": {
@@ -350187,7 +350185,7 @@ const reviewsChunk2: unknown[] = [
             "已在 starlink.com 輸入實際安裝地址，確認當地提供 100 / 200 / Max 或單一方案，以及硬體屬於買斷還是 0 元租賃。",
             "已用 Starlink App 在預定安裝點測試天空遮擋，確認無樹枝或屋簷阻擋訊號。",
             "已確認租賃套件無法自助換方案，且轉換方案可能終止優惠折扣，因此選定最貼合長期需求的檔次。",
-            "已截圖保存訂單摘要中的月費、原價與 30 天完整退貨退款條件。",
+            "已截圖保存訂單摘要中的月費、設備費與 30 天完整退貨退款條件。",
             "已在付款前於同一瀏覽器視窗透過推薦連結開啟 starlink.com，並於訂單頁面核對所在地推薦獎勵金額。"
           ]
         },
@@ -350202,16 +350200,16 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "總結：哪一檔住宅方案最值得選",
         "paragraphs": [
-          "在歐洲與美國這類提供 100 / 200 / Max 且皆採 0 元租賃的市場，若你是 1–2 人工作使用或作為光纖備援，100 Mbps 最省預算；若在美國想拿 Starlink V4 且免付 $99 專業安裝，200 Mbps 往往是甜蜜點；若在歐洲需要免費專業安裝或多人重度傳輸，則直接選 Max。在馬來西亞這類買斷與租賃並存的混合市場，若想低首付試用且可接受取消時歸還租賃設備就選 Max（首日僅付運費），若確定長期自用且偏好較低月費則選 100 Mbps 買斷 Mini X。"
+          "在歐洲與美國這類提供 100 / 200 / Max 且皆採 0 元租賃的市場，若你是 1–2 人工作使用或作為光纖備援，100 Mbps 最省預算；若多人同時工作或看影片，可選 200 Mbps；需要最高速度，則選 Max。Max 雖含專業安裝，但月費較高，省下的安裝費幾個月內就會被月費差額抵銷。在馬來西亞這類買斷與租賃並存的混合市場，若想低首付試用且可接受取消時歸還租賃設備就選 Max（首日僅付運費），若確定長期自用且偏好較低月費則選 100 Mbps 買斷 Mini X。"
         ],
-        "emphasis": "由於租賃方案會限制自助換方案，且變更檔次可能取消促銷折扣，下單前就依人數、硬體歸屬（買斷或租賃）與免費安裝門檻一次選對方案，並從推薦連結進 starlink.com 保留 30 天退貨期，才是最穩妥的做法。"
+        "emphasis": "由於租賃方案會限制自助換方案，且變更檔次可能讓促銷價失效，下單前就依人數、硬體歸屬（買斷或租賃）與免費安裝門檻一次選對方案，並從推薦連結進 starlink.com 保留 30 天退貨期，才是最穩妥的做法。"
       },
       {
         "heading": "常見問題",
         "bullets": [
           "為什麼 Starlink 官網找不到繁體中文住宅方案頁？ Starlink 目前的語言選單尚未提供繁體中文或簡體中文，台灣、香港與中國大陸也沒有開放一般住宅直營訂購，海外中文用戶需依安裝所在國的英文或當地語言頁面下單。",
           "Starlink 100 Mbps、200 Mbps 與 Max 的官方實際規格差多少？ 依現行官方規格 DOC-1470-99699-90 與說明中心 886607c4，100 Mbps 下載為 80–100 Mbps 上限、200 Mbps 為 80–200 Mbps 上限、Max 為 80–400 Mbps（典型可達 400+ Mbps），三者延遲皆標示小於 50 ms、上傳 15–35 Mbps（Max 說明中心標示 20–40 Mbps）且數據不限量。",
-          "選了租賃硬體的方案之後還可以隨時降級或升級嗎？ 不一定。Starlink 說明明確指出採用硬體租賃選項的住宅與商業用戶無法透過自助方式更換方案，且更換方案也可能取消原本的促銷優惠價格。",
+          "選了租賃硬體的方案之後還可以隨時降級或升級嗎？ 不一定。Starlink 說明明確指出採用硬體租賃選項的住宅與商業用戶無法透過自助方式更換方案，且更換方案也可能讓促銷價失效。",
           "變更方案時選「立即生效」與「計費週期結束日」有什麼差別？ Starlink 計費以 00:00 UTC（台北／吉隆坡時間上午 8 點）為日結點。降級時若選立即生效，剩餘天數不會退費；選計費週期結束日（DATE）則會繼續使用到本期結束才切換。",
           "推薦獎勵一定要在訂單付款前啟用嗎？ 是的，必須在付款前於 starlink.com 透過推薦連結下單，滿兩個完整計費週期後才會以帳單抵免發放且不折減當日設備價；馬來西亞的金額為 RM180，其他國家的實際金額請在付款前於自己的訂單頁面確認。"
         ]
@@ -350283,7 +350281,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "对比 Starlink 家用 100 Mbps、200 Mbps 与 Max：说明官网无中文家用页现状、美国与欧洲价格、马来西亚买断对比租用、DOC-1470-99699-90 官方速率、换套餐限制及推荐奖励条件。",
     "publishedAt": "2026年11月24日",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -350295,7 +350293,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "[Starlink](/zh-hans/coupons/starlink) 官网目前没有简体中文或繁体中文家用订购页（中国大陆、台湾和香港亦未开放普通家用直营），海外用户需按安装地址在英文或当地语言页面查看方案：欧美多数市场分为 100 Mbps、200 Mbps 与 Max，不仅影响网速，也决定配发天线与是否免安装费；马来西亚吉隆坡则采用 100 Mbps 买断与 Max 零元租用混合制。通过推荐链接在 starlink.com 首购，可享同价与 30 天退货保障，并在两个完整周期后获得当地推荐奖励，下文整理具体对比。"
+          "[Starlink](/zh-hans/coupons/starlink) 官网目前没有简体中文或繁体中文家用订购页（中国大陆、台湾和香港亦未开放普通家用直营），海外用户需按安装地址在英文或当地语言页面查看方案：欧美多数市场分为 100 Mbps、200 Mbps 与 Max，不仅影响网速，也决定配发天线与是否免安装费；马来西亚吉隆坡则采用 100 Mbps 买断与 Max 零元租用混合制。通过推荐链接在 starlink.com 首购，可享同价与 30 天退货保障，并在付满两个完整计费周期后获得当地推荐奖励（马来西亚为 RM180，金额须在订单页确认），下文整理具体对比。"
         ],
         "links": [
           {
@@ -350309,27 +350307,27 @@ const reviewsChunk2: unknown[] = [
         "heading": "没有中文家用页时，海外 100 / 200 / Max 与马来西亚实例怎么比",
         "paragraphs": [
           "首先说明页面现状：Starlink 官网语言菜单目前提供英文、马来文、日文、韩文、阿拉伯文和主要欧洲语言，没有简体中文或繁体中文家用页面；新加坡和马来西亚页面仅提供 English 与 Melayu，而中国大陆、台湾和香港目前都没有常规消费者家用直营下单页。对于在北美、欧洲或东南亚居住使用的中文用户，真正决定价格和硬件归属的是输入收货地址后的区域规则。",
-          "在美国内华达州与欧洲（葡萄牙、西班牙、法国）等市场，100 Mbps、200 Mbps 与 Max 均采用 0 元硬件租用（取消服务时须归还设备）；而在马来西亚吉隆坡同一个地址下，两个套餐采用完全不同的硬件规则：100 Mbps 月费 RM 135，必须以 RM 900 买断 Mini X；Max 月费 RM 235，则改为 Rental Kit (Mini X) 零元租用（运费同为 RM 89，两个套餐均无 12 个月合约；首月月费均于激活或送达后 7 天起扣）。另外请注意，推荐奖励是在连续缴满两个计费周期后以账单抵扣发放（马来西亚为 RM180，付款前请在订单页面确认实际金额），绝不会在结账当天抵扣套件价格。"
+          "在美国内华达州与欧洲（葡萄牙、西班牙、法国）等市场，100 Mbps、200 Mbps 与 Max 均采用 0 元硬件租用（取消服务时须归还设备）；而在马来西亚吉隆坡同一个地址下，两个套餐采用完全不同的硬件规则：100 Mbps 月费 RM 135，必须以 RM 900 买断 Mini X；Max 月费 RM 235，则改为 Rental Kit (Mini X) 零元租用（运费同为 RM 89，两个套餐均无 12 个月合约；首月月费均于激活或送达后 7 天起扣）。另外请注意，推荐奖励是在连续缴满两个计费周期后以账单抵扣发放（马来西亚为 RM180，付款前请在订单页面确认实际金额），绝不会在结账当天抵扣套件价格。在面向新客户的活动里，部分地址的头几期月费会有折扣，见[当前优惠指南](/zh-hans/reviews/starlink-black-friday-zh-hans)。"
         ],
         "comparisonTable": {
           "headers": [
             "地区与套餐",
-            "月费（优惠价／原价）",
+            "月费（无优惠）",
             "硬件、安装与合约条件",
-            "推荐奖励参考（满 2 个月）"
+            "推荐奖励参考（满两个计费周期）"
           ],
           "rows": [
             [
               "美国（内华达）：100 / 200 / Max",
-              "US$ 38.50→55 / 59.50→85 / 91→130",
-              "租用 $0（100 配 V5+Router Mini・安装 $99 可选；200/Max 专业安装 $0），无年约",
-              "US$ 100（官方明确示例，约抵 100 Mbps 优惠价 2.6 个月）"
+              "US$ 55 / 85 / 130",
+              "租用 $0（100 配 V5+Router Mini，200/Max 配 Standard 4 X；专业安装 $99／$49／$0），无年约",
+              "US$ 100（官方明确示例，约抵 100 Mbps 月费 1.8 个月）"
             ],
             [
               "欧洲（西／法／葡）：100 / 200 / Max",
-              "24,50 €→35 € / 31,50 €→45 € / 45,50 €→65 €",
+              "35 € / 45 € / 65 €",
               "租用 0 €（100 配 Mini X；200/Max 换 Standard 4；仅 Max 安装 0 €），无年约",
-              "45 €（约抵 100 Mbps 优惠月费 1.8 个月）"
+              "45 €（约抵 100 Mbps 月费 1.3 个月）"
             ],
             [
               "马来西亚（吉隆坡）：100 Mbps",
@@ -350344,7 +350342,7 @@ const reviewsChunk2: unknown[] = [
               "马来西亚为 RM180，付款前请在订单页面确认实际金额"
             ]
           ],
-          "caption": "取自各地区公开订购页面的示例对比（2026 年 11 月 23 日查询）。官网无中文页面时请以当地语言订单摘要为准，推荐抵扣不降低下单当日设备付款。"
+          "caption": "取自各地区公开订购页面的示例对比。官网无中文页面时请以当地语言订单摘要为准，推荐抵扣不降低下单当日设备付款。"
         },
         "simulator": {
           "title": "试算：海外三档制与马来西亚混合制成本差异",
@@ -350354,20 +350352,20 @@ const reviewsChunk2: unknown[] = [
               "lines": [
                 {
                   "label": "硬件租用（Starlink V5 + Router Mini）",
-                  "value": "US$ 0（取消须退回，运费 US$ 20＋税）"
+                  "value": "US$ 0（取消须退回，当天付款 US$ 21.52 含运费税费）"
                 },
                 {
-                  "label": "优惠月费（原价 US$ 55）",
-                  "value": "US$ 38.50／月"
+                  "label": "月费（无优惠）",
+                  "value": "US$ 55／月"
                 },
                 {
-                  "label": "满两个月后官方推荐抵扣",
+                  "label": "满两个计费周期后官方推荐抵扣",
                   "value": "-US$ 100（账单抵扣或现金）",
                   "highlight": true
                 }
               ],
-              "totalLabel": "奖励相当于优惠月费",
-              "totalValue": "约 2.6 个月",
+              "totalLabel": "奖励相当于月费",
+              "totalValue": "约 1.8 个月",
               "note": "官方帮助中心明确以美国 US$ 100 为例；保留 30 天退货退款保障。"
             },
             {
@@ -350382,7 +350380,7 @@ const reviewsChunk2: unknown[] = [
                   "value": "RM 135／月（激活或送达后 7 天起扣）"
                 },
                 {
-                  "label": "满两个月后推荐抵扣",
+                  "label": "满两个计费周期后推荐抵扣",
                   "value": "马来西亚为 RM180（付款前请在订单页面确认实际金额）",
                   "highlight": true
                 }
@@ -350425,7 +350423,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "除了 Mbps 之外还差在哪：天线（Mini 与 Standard）、合约与安装费",
         "paragraphs": [
-          "在提供 100 / 200 / Max 的海外地区，不同档次往往对应不同的天线与安装费政策。在葡萄牙、西班牙、法国、德国、意大利和英国，100 Mbps 配送紧凑型 Mini X（0 €／£0 租用，可选专业安装 172 €／£74），而选 200 Mbps 或 Max 会改为 Standard 4 天线（0 €／£0 租用），且只有 Max 免除 172 €／£74 安装费。在美国内华达，100 Mbps 配发 Starlink V5 + Router Mini（专业安装 $99 可选），200 Mbps 起改配 Starlink V4 + Router 4 且专业安装费降为 $0，Max 则在 Standard 4 X 基础上额外附带一台 $0 的 Router Mini。",
+          "在提供 100 / 200 / Max 的海外地区，不同档次往往对应不同的天线与安装费政策。在葡萄牙、西班牙、法国、德国和意大利，100 Mbps 配送紧凑型 Mini X（0 € 租用，可选专业安装 172 €），而选 200 Mbps 或 Max 会改为 Standard 4 天线（葡萄牙的 Max 为 Standard 4 X，同为 0 € 租用），且只有 Max 免除 172 € 安装费。在英国（埃克塞特），三档都配 Standard 4（£0 租用），100 Mbps 和 200 Mbps 的专业安装为 £74，Max 免费。在美国内华达，100 Mbps 配发 Starlink V5 + Router Mini（专业安装 $99 可选），200 Mbps 起改配 Standard 4 X（专业安装 200 Mbps 为 $49，Max 为 $0），Max 另附一台 $0 的 Router Mini。",
           "合约绑定同样随国家变化：巴西 Residencial 100 Mbps 买断 Mini X 无 12 个月合约，但 Max 补贴套件绑定 12 个月合约及提前解约费；墨西哥 Standard 4 X 也设 12 个月期限；德国明确标注按月自动续订且可免费随时取消；马来西亚则同城分别执行买断与租用。各地解约和退货细则见[合约与取消指南](/zh-hans/reviews/starlink-cancel-zh-hans)，Mini 内置路由器与 Standard 独立路由器的功耗及 Wi-Fi 覆盖对比见[Starlink Mini 与 Standard 对比](/zh-hans/reviews/starlink-mini-or-standard-zh-hans)。"
         ],
         "image": {
@@ -350495,7 +350493,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "更换套餐规则（00:00 UTC 截止、立即 vs 到期日、租用锁定与促销风险）",
         "paragraphs": [
           "在敲定入门档还是最高档之前，有必要先了解 Starlink 官方更换套餐的具体规则。计费全部按协调世界时（UTC）结算，变更截止时间为账单日 00:00 UTC（相当于北京／香港／吉隆坡时间上午 8:00）；超过午夜 UTC 提交的修改将延至下一账单日才生效。账户内操作变更时会出现两个时间选项：“立即生效（NOW）”与“账单结束日期生效（DATE／即当前计费周期结束日）”。升级到更高价位套餐时，选立即生效会马上启用新套餐与新价格，选日期则等到本周期结束切换；但降级到更低价位套餐时，如果选择立即生效会立刻降档且当前周期剩余天数不予退费，想要用完已付费天数，必须选择周期结束日期（DATE）。",
-          "还有两条关键限制极易被忽略：第一，Starlink 官方规则明确写明“采用租用硬件的家用与商业用户无法通过自助操作更换服务套餐”——也就是说在美国、欧洲或马来西亚 Max 这类租用方案中，并不能像买断用户那样随意在后台切换档位。第二，更换套餐可能会终止原有的促销优惠价（如 30% 或 50% 折扣）；若涉及 12 个月承诺方案则需联系客服处理，并可能收取变更费或要求买断硬件（欠费停机、未激活初始套餐或区域满员售罄时也无法切换）。",
+          "还有两条关键限制极易被忽略：第一，Starlink 官方规则明确写明“采用租用硬件的家用与商业用户无法通过自助操作更换服务套餐”——也就是说在美国、欧洲或马来西亚 Max 这类租用方案中，并不能像买断用户那样随意在后台切换档位。第二，更换套餐可能会终止原有的促销优惠价；若涉及 12 个月承诺方案则需联系客服处理，并可能收取变更费或要求买断硬件（欠费停机、未激活初始套餐或区域满员售罄时也无法切换）。",
           "在试用保障方面，Starlink 提供 30 天退货机制：自付款到期日起 30 天内取消服务并将设备完好退回，即可按页面条款退还设备款（如有）和首月月费（注意单纯在账户点取消不会自动完成退回，需办理退货并保存寄送凭证）。通过[Starlink 推荐页面](/zh-hans/coupons/starlink)进入 starlink.com 下单，在不改变官网价格和 30 天退货权益的前提下可确保计入推荐奖励（马来西亚为 RM180，付款前请在订单页面确认实际金额），经销商或电商渠道购买不参与。"
         ],
         "checklist": {
@@ -350519,7 +350517,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "总结：家用到底选哪一档",
         "paragraphs": [
-          "在欧美等提供 100 / 200 / Max 且全档 0 元租用的市场，1–2 人居家办公或用作光纤备用选 100 Mbps 最省月租；美国想配 Starlink V4 且免掉 $99 专业安装可优先看 200 Mbps；欧洲想免掉 172 €／£74 专业安装或多人高并发使用则直接选 Max。在马来西亚吉隆坡这种混合制市场，看重首日少出钱、以后取消能退回设备选 Max（首日仅付运费），确定长期保留且压低月费则选 100 Mbps 买断 Mini X。"
+          "在欧美等提供 100 / 200 / Max 且全档 0 元租用的市场，1–2 人居家办公或用作光纤备用选 100 Mbps 最省月租；多人同时在线办公或看视频选 200 Mbps，需要最高速度选 Max。Max 虽含专业安装，但每月更贵，省下的安装费几个月内就会被月费差额抵消。在马来西亚吉隆坡这种混合制市场，看重首日少出钱、以后取消能退回设备选 Max（首日仅付运费），确定长期保留且压低月费则选 100 Mbps 买断 Mini X。"
         ],
         "emphasis": "由于租用套餐无法自助切换档次，且变更套餐可能取消促销折扣，下单前根据人数、硬件模式（买断或租用）及安装费减免一次性选对套餐，并通过推荐链接在 starlink.com 保留 30 天退货保障，是最稳妥的选择方式。"
       },
@@ -350600,7 +350598,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "دليل باقات Starlink في عُمان وقطر مقابل 100 و200 وMax الدولية: الأسعار بدون تعاقد، مقارنة Standard وMini، مواصفات السرعة وقواعد تغيير الباقة.",
     "publishedAt": "24 نوفمبر 2026",
     "publishedAtISO": "2026-11-24",
-    "updatedAt": "2026-11-24",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -350612,7 +350610,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "الإجابة السريعة",
         "paragraphs": [
-          "تتباين باقات [Starlink](/ar/coupons/starlink) المنزلية حسب البلد: ففي عُمان وقطر تتوفر باقتا «المنازل» و«المنازل Lite» بنظام شراء الجهاز دون تعاقد، بينما تتوزع في أمريكا وأوروبا إلى 100 و200 وMax مع إيجار صفري للجهاز، ويغيّر اختيارك نوع الطبق ورسوم التركيب وشروط التبديل. قارن التفاصيل في الجدول أدناه، واطلب عبر الرابط الرسمي للاطلاع على شروط عنوانك ونيل رصيد الإحالة بعد دورتين."
+          "تتباين باقات [Starlink](/ar/coupons/starlink) المنزلية حسب البلد: ففي عُمان وقطر تتوفر باقتا «المنازل» و«المنازل Lite» بنظام شراء الجهاز دون تعاقد، بينما تتوزع في أمريكا وأوروبا إلى 100 و200 وMax مع إيجار صفري للجهاز، ويغيّر اختيارك نوع الطبق ورسوم التركيب وشروط التبديل. قارن التفاصيل في الجدول أدناه، واطلب عبر الرابط الرسمي للاطلاع على شروط عنوانك. وبرابط الإحالة تحصل على رصيد في الفاتورة بعد دورتين شهريتين مدفوعتين كاملتين (15 ر.ع. في عُمان و160 ر.ق. في قطر)، ويُؤكَّد المبلغ في طلبك."
         ],
         "links": [
           {
@@ -350626,7 +350624,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "باقات عُمان وقطر بالعربية مقارنةً بباقات 100 و200 وMax الدولية",
         "paragraphs": [
           "تظهر شاشات الطلب الرسمية بالواجهة العربية فرقًا جوهريًا بين الأسواق العربية والأسواق الغربية. في مسقط (سلطنة عُمان)، تعرض Starlink باقة «المنازل» بسعر OMR 30 شهريًا تحت عبارة «بدون تعاقد، فترة تجريبية 30 يومًا»، دون خيار استئجار: يشتري المشترك Standard 4 X مقابل OMR 160 (الإجمالي اليوم OMR 170 مع شحن OMR 10) أو Mini مقابل OMR 80 (الإجمالي OMR 90)، مع طلب وثيقة هوية بصورة بعد الطلب، ورقم هاتف يبدأ بـ +968 وبطاقة صادرة في عُمان أو البحرين أو الكويت أو قطر أو السعودية أو الإمارات. وفي الدوحة (قطر)، تظهر باقة «المنازل Lite» بسعر 220 QAR شهريًا إلى جانب باقة «المنازل»، مع شراء Standard 4 X بسعر 1,500 QAR وشحن 80 QAR (الإجمالي 1,580 QAR) وبدون تعاقد أيضًا مع اشتراط الهوية المصوّرة.",
-          "في المقابل، تعتمد الولايات المتحدة (نيفادا) وأوروبا وبريطانيا تقسيم 100 Mbps و200 Mbps وMax مع إيجار صفري للجهاز وإلزام بإعادته عند الإلغاء. وفي جميع هذه الأسواق يُدفع يوم الطلب ثمن الجهاز (إن كان شراءً) والشحن فقط، بينما تبدأ أول فاتورة شهرية عند التفعيل أو بعد 7 أيام من التسليم أيهما أسبق؛ وتنطبق مكافأة الإحالة بعد سداد دورتين شهريتين كاملتين كرصيد على الفاتورة (أو نقدًا حيث يتوفر) ولا تخفض سعر الجهاز يوم الدفع. أما في الخليج فتبلغ المكافأة مثلًا ر.ق. 160 في قطر ود.إ. 150 في الإمارات، وتختلف القيمة بحسب بلد الطلب، ولذلك اعتمد المبلغ الذي يظهر في طلبك قبل الدفع (أما في أمريكا فالمؤكد رسميًا US$ 100، وفي أوروبا 45 €، وفي بريطانيا £40)."
+          "في المقابل، تعتمد الولايات المتحدة (نيفادا) وأوروبا وبريطانيا تقسيم 100 Mbps و200 Mbps وMax مع إيجار صفري للجهاز وإلزام بإعادته عند الإلغاء. وفي جميع هذه الأسواق يُدفع يوم الطلب ثمن الجهاز (إن كان شراءً) والشحن فقط، بينما تبدأ أول فاتورة شهرية عند التفعيل أو بعد 7 أيام من التسليم أيهما أسبق؛ وتنطبق مكافأة الإحالة بعد سداد دورتين شهريتين كاملتين كرصيد على الفاتورة (أو نقدًا حيث يتوفر) ولا تخفض سعر الجهاز يوم الدفع. أما في الخليج فتبلغ المكافأة مثلًا ر.ق. 160 في قطر ود.إ. 150 في الإمارات، وتختلف القيمة بحسب بلد الطلب، ولذلك اعتمد المبلغ الذي يظهر في طلبك قبل الدفع (أما في أمريكا فالمؤكد رسميًا US$ 100، وفي أوروبا 45 €، وفي بريطانيا £40). وفي حملات العملاء الجدد، قد تحصل بعض العناوين على خصم على أول فواتير شهرية: راجع [دليل العرض الحالي](/ar/reviews/starlink-black-friday-ar)."
         ],
         "comparisonTable": {
           "headers": [
@@ -350650,18 +350648,18 @@ const reviewsChunk2: unknown[] = [
             ],
             [
               "أمريكا (نيفادا): 100 / 200 / Max",
-              "$38.50→$55 / $59.50→$85 / $91→$130",
-              "إيجار $0 (100 مع V5+Router Mini وتركيب $99 اختياري؛ 200/Max تركيب $0)، شحن $20+ضرائب",
-              "US$ 100 (يغطي نحو 2.6 شهر من باقة 100 Mbps بالخصم)"
+              "$55 / $85 / $130",
+              "إيجار $0 (100 مع Starlink V5 وتركيب $99 اختياري؛ 200 وMax مع Standard 4 X وتركيب $49 و$0)، شحن $20+ضرائب",
+              "US$ 100 (يغطي نحو 1.8 شهر من باقة 100 Mbps)"
             ],
             [
               "أوروبا (إسبانيا/فرنسا/البرتغال): 100 / 200 / Max",
-              "24,50 €→35 € / 31,50 €→45 € / 45,50 €→65 €",
-              "إيجار 0 € (100 مع Mini X، و200/Max مع Standard 4، والتركيب 0 € في Max فقط)، شحن 19–20 €",
-              "45 € (يغطي نحو 1.8 شهر من باقة 100 Mbps بالخصم)"
+              "35 € / 45 € / 65 €",
+              "إيجار 0 € (100 مع Mini X، و200 مع Standard 4، وMax مع Standard 4 وفي البرتغال Standard 4 X؛ التركيب 172 € في 100 و200 ومجاني في Max)، شحن 19–20 €",
+              "45 € (يغطي نحو 1.3 شهر من باقة 100 Mbps)"
             ]
           ],
-          "caption": "مقارنة مأخوذة من شاشات الطلب الرسمية بتاريخ 23 نوفمبر 2026. لا تخفض مكافأة الإحالة سعر الجهاز يوم الشراء بل تُضاف رصيدًا بعد سداد دورتين شهريتين."
+          "caption": "مقارنة بالأسعار العادية دون خصم، مأخوذة من شاشات الطلب الرسمية في العناوين المرجعية. لا تخفض مكافأة الإحالة سعر الجهاز يوم الشراء بل تُضاف رصيدًا بعد سداد دورتين شهريتين."
         },
         "simulator": {
           "title": "المحاكي: مقارنة التكلفة في عُمان وقطر مقابل أمريكا",
@@ -350713,7 +350711,7 @@ const reviewsChunk2: unknown[] = [
               "lines": [
                 {
                   "label": "أمريكا 100 Mbps عبر الرابط (إيجار $0)",
-                  "value": "$38.50/شهر + US$ 100 رصيد بعد دورتين"
+                  "value": "$55/شهر + US$ 100 رصيد بعد دورتين"
                 },
                 {
                   "label": "رصيد الإحالة عند الطلب دون رابط أو من تاجر",
@@ -350742,7 +350740,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "ما الذي يتغير غير السرعة: الطبق (Mini مقابل Standard)، التعاقد، والتركيب",
         "paragraphs": [
-          "في أسواق 100 و200 وMax، لا تغيّر الترقية سرعة التنزيل وحدها، بل تغيّر الطبق ورسوم التركيب أيضًا. في أوروبا والمملكة المتحدة تأتي باقة 100 Mbps مع طبق Mini X (إيجار 0 € أو £0، وتركيب احترافي اختياري بـ 172 € أو £74)، بينما تنتقل باقتا 200 Mbps وMax إلى طبق Standard 4 الأكبر، وتقتصر مجانية التركيب الاحترافي على باقة Max وحدها. وفي الولايات المتحدة تمنح 100 Mbps جهاز Starlink V5 + Router Mini (تركيب $99 اختياري)، وتلغي 200 Mbps رسوم التركيب ($0) مع التحول إلى Starlink V4 + Router 4، بينما تضيف Max مع Standard 4 X جهاز Router Mini إضافيًا بسعر $0.",
+          "في أسواق 100 و200 وMax، لا تغيّر الترقية سرعة التنزيل وحدها، بل تغيّر الطبق ورسوم التركيب أيضًا. في أوروبا تأتي باقة 100 Mbps مع طبق Mini X (إيجار 0 €، وتركيب احترافي اختياري بـ 172 €)، بينما تنتقل باقتا 200 Mbps وMax إلى طبق Standard 4 الأكبر (وStandard 4 X في Max بلشبونة)، وتقتصر مجانية التركيب الاحترافي على باقة Max وحدها. أما في بريطانيا فتأتي الباقات الثلاث مع Standard 4 (إيجار £0، وتركيب £74 في 100 و200 ومجاني في Max). وفي الولايات المتحدة تمنح 100 Mbps جهاز Starlink V5 (تركيب $99 اختياري)، وتخفض 200 Mbps رسم التركيب إلى $49 مع Standard 4 X، بينما تلغيه Max ($0) مع Standard 4 X أيضًا.",
           "أما في عُمان وقطر، فالجهاز يُشترى بالكامل بدون عقد التزام لـ 12 شهرًا (على عكس باقة Max المدعومة في البرازيل أو Standard 4 X في المكسيك حيث يُفرض التزام 12 شهرًا وغرامة إلغاء مبكر). وفي عُمان تتيح الشاشة للمشترك اختيار Standard 4 X أو Mini الأقل استهلاكًا للطاقة بنفس السعر الشهري للباقة. راجع تفاصيل الإلغاء والاسترداد في [دليل العقد والإلغاء](/ar/reviews/starlink-cancel-ar) والفروق التقنية بين الجهازين في [مقارنة Mini مقابل Standard](/ar/reviews/starlink-mini-or-standard-ar)."
         ],
         "image": {
@@ -350812,7 +350810,7 @@ const reviewsChunk2: unknown[] = [
         "heading": "قواعد تغيير الباقة (00:00 UTC، الآن مقابل التاريخ، قيد الإيجار) وضمان 30 يومًا",
         "paragraphs": [
           "قبل تأكيد الباقة، انتبه لقواعد التعديل في حساب Starlink. تعمل الفوترة وفق التوقيت العالمي المنسق (UTC)، والموعد النهائي لتطبيق أي تعديل في الدورة الجارية هو الساعة 00:00 UTC من تاريخ الفاتورة (الساعة 04:00 فجرًا بتوقيت عُمان والإمارات، و03:00 فجرًا بتوقيت قطر والسعودية)، وأي طلب بعد منتصف الليل يرحّل للدورة التالية. وعند التبديل يعرض الحساب خيارين: «الآن (NOW/تطبيق فوري)» أو «تاريخ انتهاء الدورة (DATE)». في الترقية إلى باقة أغلى يبدأ السعر الجديد والسرعة فورًا عند اختيار «الآن» أو في نهاية الدورة عند اختيار «التاريخ». أما في التخفيض إلى باقة أرخص، فإن اختيار «الآن» ينقلك فورًا دون أي استرداد للمبلغ المتبقي من الدورة المدفوعة، ولذلك يُنصح باختيار تاريخ انتهاء الدورة للاحتفاظ بما دفعته.",
-          "هناك أيضًا قيدان أساسيان: أولًا، تنص قواعد Starlink صراحةً على أن المشتركين بنظام استئجار الأجهزة في الباقات المنزلية والتجارية لا يمكنهم تغيير الباقة عبر الخدمة الذاتية (أي أن مشتركي الإيجار في أمريكا وأوروبا قد يُمنعون من التبديل بحرية داخل البوابة، بخلاف من اشترى الجهاز). ثانيًا، قد يؤدي تغيير الباقة إلى إلغاء السعر الترويجي أو فرض رسوم تعديل وشراء الجهاز إذا كان العقد مشروطًا لمدة 12 شهرًا (كما يتعذر التبديل في الحسابات الموقوفة أو غير المفعلة أو المناطق المكتملة السعة).",
+          "هناك أيضًا قيدان أساسيان: أولًا، تنص قواعد Starlink صراحةً على أن المشتركين بنظام استئجار الأجهزة في الباقات المنزلية والتجارية لا يمكنهم تغيير الباقة عبر الخدمة الذاتية (أي أن مشتركي الإيجار في أمريكا وأوروبا قد يُمنعون من التبديل بحرية داخل البوابة، بخلاف من اشترى الجهاز). ثانيًا، قد يؤدي تغيير الباقة قبل انتهاء المدة إلى فرض رسوم تعديل وشراء الجهاز إذا كان العقد مشروطًا لمدة 12 شهرًا (كما يتعذر التبديل في الحسابات الموقوفة أو غير المفعلة أو المناطق المكتملة السعة).",
           "يمنحك عرض الـ30 يومًا أمان التجربة: إذا ألغيت الخدمة وأعدت الجهاز سليمًا خلال 30 يومًا من تاريخ استحقاق الدفعة تسترد ثمن الجهاز والشهر الأول حسب شروط الطلب (والإلغاء وحده لا يُعيد الجهاز بل يجب إتمام طلب الإرجاع والاحتفاظ بإيصال الشحن). ولضمان أهلية مكافأة الإحالة، لا بد من فتح الطلب عبر رابط الإحالة على starlink.com قبل الدفع كما توضح [صفحة إحالة Starlink](/ar/coupons/starlink)، لأن المشتريات من المتاجر أو الأسواق الإلكترونية أو بعد الدفع لا تدخل في البرنامج."
         ],
         "checklist": {
@@ -350820,7 +350818,7 @@ const reviewsChunk2: unknown[] = [
           "items": [
             "أدخلت عنواني الفعلي في starlink.com وتأكدت من الباقات المتاحة (المنازل / المنازل Lite أو 100 / 200 / Max) وهل الجهاز شراء أم إيجار.",
             "أجريت فحص العوائق في تطبيق Starlink في موضع التركيب للتحقق من خلو السماء من المباني والأشجار.",
-            "تحققت من قواعد تغيير الباقة، ومعرفة أن خطط الإيجار تمنع التبديل الذاتي وأن التبديل قد يُنهي السعر الترويجي.",
+            "تحققت من قواعد تغيير الباقة، ومعرفة أن خطط الإيجار تمنع التبديل الذاتي وأن التبديل قبل انتهاء مدة العقد قد يترتب عليه رسوم.",
             "التقطت صورة لملخص الطلب تُظهر السعر الشهري وشروط الإرجاع خلال 30 يومًا وشرط البطاقة البنكية والهوية في عُمان أو قطر.",
             "فتحت starlink.com من رابط الإحالة في النافذة نفسها قبل الدفع وراجعت إشعار تطبيق الإحالة والمبلغ الظاهر لبلدي في ملخص الطلب."
           ]
@@ -350836,16 +350834,16 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "الخلاصة: أي باقة منزلية تناسب احتياجك",
         "paragraphs": [
-          "إذا كنت في قطر وتظهر لك باقة «المنازل Lite» (سرعة 80–200 Mbps) فتكفي بسهولة للاستخدام المنزلي العادي والعمل عن بُعد بتكلفة شهرية أقل من باقة «المنازل» الكاملة، أما في عُمان فالاختيار يركز على الطبق المناسب (Mini للتوفير والاستهلاك المنخفض للطاقة مقابل Standard 4 X لتغطية Wi-Fi أوسع). وفي الأسواق الدولية ذات الثلاث باقات، تظل 100 Mbps الأفضل للعمل والنسخ الاحتياطي، و200 Mbps نقطة التوازن في أمريكا مع مجانية التركيب، وMax الخيار الأفضل للعائلات الكبيرة أو من يريدون التركيب المجاني في أوروبا."
+          "إذا كنت في قطر وتظهر لك باقة «المنازل Lite» (سرعة 80–200 Mbps) فتكفي بسهولة للاستخدام المنزلي العادي والعمل عن بُعد بتكلفة شهرية أقل من باقة «المنازل» الكاملة، أما في عُمان فالاختيار يركز على الطبق المناسب (Mini للتوفير والاستهلاك المنخفض للطاقة مقابل Standard 4 X لتغطية Wi-Fi أوسع). وفي الأسواق الدولية ذات الثلاث باقات، تظل 100 Mbps الأفضل للعمل والنسخ الاحتياطي، و200 Mbps نقطة التوازن في أمريكا مع رسم تركيب 49$، وMax الخيار الأفضل للعائلات الكبيرة أو من يريدون التركيب المجاني في أوروبا."
         ],
-        "emphasis": "اختيار الباقة المناسبة من البداية يحميك من فقدان أي سعر ترويجي ومن قيود تغيير الباقة في أنظمة الإيجار أو السعة المحدودة؛ لذا أدخل عنوانك في starlink.com عبر رابط الإحالة، واعتمد دائمًا الشروط والأرقام الظاهرة في ملخص طلبك قبل الدفع مع الاحتفاظ بضمان الـ30 يومًا."
+        "emphasis": "اختيار الباقة المناسبة من البداية يحميك من رسوم التبديل ومن قيود تغيير الباقة في أنظمة الإيجار أو السعة المحدودة؛ لذا أدخل عنوانك في starlink.com عبر رابط الإحالة، واعتمد دائمًا الشروط والأرقام الظاهرة في ملخص طلبك قبل الدفع مع الاحتفاظ بضمان الـ30 يومًا."
       },
       {
         "heading": "الأسئلة الشائعة",
         "bullets": [
           "هل توجد باقات 100 و200 وMax في الدول العربية بالعربية؟ في صفحاتنا المفحوصة بالواجهة العربية ظهرت باقة «المنازل» في عُمان وباقتا «المنازل Lite» و«المنازل» في قطر، بينما تتوفر تسمية 100 و200 وMax في أسواق مثل أمريكا وأوروبا وبريطانيا. وتظهر الباقات المتاحة لك بمجرد إدخال عنوانك في starlink.com.",
           "ما الفرق في السرعة بين المنازل Lite و100 Mbps و200 Mbps وMax؟ وفق وثيقة DOC-1470-99699-90 ومركز المساعدة 886607c4، تبلغ سرعة التنزيل 80–100 Mbps لباقة 100 Mbps، و80–200 Mbps لكل من 200 Mbps وResidential Lite، و80–400 Mbps (حتى 400+ Mbps) لباقة Max أو Residential، مع رفع 15–35 Mbps وزمن استجابة أقل من 50 ms.",
-          "هل أستطيع تغيير باقة Starlink بعد الاشتراك دون رسوم؟ يعتمد على طريقة الجهاز والوقت: في خطط شراء الجهاز يمكنك التعديل قبل 00:00 UTC في حسابك، لكن خطط استئجار الأجهزة لا تسمح بتغيير الباقة عبر الخدمة الذاتية، كما أن التبديل قد يُلغي أي سعر ترويجي حالي.",
+          "هل أستطيع تغيير باقة Starlink بعد الاشتراك دون رسوم؟ يعتمد على طريقة الجهاز والوقت: في خطط شراء الجهاز يمكنك التعديل قبل 00:00 UTC في حسابك، لكن خطط استئجار الأجهزة لا تسمح بتغيير الباقة عبر الخدمة الذاتية، كما أن التبديل قبل انتهاء مدة العقد قد يترتب عليه رسوم.",
           "ما الفرق بين تطبيق تغيير الباقة الآن أو في تاريخ الفوترة؟ في التخفيض لباقة أرخص، اختيار التنفيذ الفوري (الآن) يطبّق الباقة الجديدة فورًا دون استرداد لبقية الأيام المدفوعة، بينما يبقيك خيار التاريخ (نهاية الدورة) على باقتك الحالية حتى نهاية الشهر المدفوع.",
           "هل تشمل مكافأة الإحالة جميع الباقات المنزلية وهل تخفض سعر الجهاز؟ نعم، تشمل الإحالة باقات المنازل و100 و200 وMax وLite لعملاء starlink.com الجدد وتُضاف رصيدًا بعد دورتين مدفوعتين دون خفض سعر الجهاز عند الدفع؛ اعتمد دائمًا المبلغ الذي يظهر في طلبك قبل الدفع."
         ]
@@ -356786,7 +356784,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Starlink Mini X mit Router Mini zuhause getestet: Setup in 15 bis 20 Min., 200 Mbit/s im 1. Test auf dem Balkon und WLAN-Signal durch dicke Wände.",
     "publishedAt": "26. November 2026",
     "publishedAtISO": "2026-11-26",
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -356839,7 +356837,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Schnelle Antwort",
         "paragraphs": [
-          "Starlink Mini X mit Router Mini lieferte mir in 15 bis 20 Minuten stabiles Internet und erreichte im ersten Balkontest 200 Mbit/s als Absicherung gegen unzuverlässige Glasfaser. Neukunden in Deutschland erhalten eine Gutschrift von 45 €, zusätzlich zu den Aktionen, die gerade für das Kit und die monatliche Gebühr gelten."
+          "Starlink Mini X mit Router Mini lieferte mir in 15 bis 20 Minuten stabiles Internet und erreichte im ersten Balkontest 200 Mbit/s als Absicherung gegen unzuverlässige Glasfaser. Neukunden in Deutschland erhalten eine Gutschrift von 45 €, Rabatte für Neukunden gibt es an manchen Adressen; das aktuelle Angebot steht im [Ratgeber zum aktuellen Angebot](/de/reviews/starlink-black-friday-angebot)."
         ],
         "links": [
           {
@@ -357091,7 +357089,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "Ho provato Starlink Mini X con Router Mini a casa: attivazione in 15-20 min, 200 Mbps al 1° test dal balcone e Wi-Fi tra muri spessi.",
     "publishedAt": "26 novembre 2026",
     "publishedAtISO": "2026-11-26",
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -357144,7 +357142,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Risposta rapida",
         "paragraphs": [
-          "Starlink Mini X con Router Mini mi ha dato connessione stabile in 15-20 minuti toccando 200 Mbps al primo test dal balcone contro una fibra instabile. I nuovi clienti in Italia ricevono un credito di 45 €, oltre alle promozioni attive per il kit e per il canone mensile."
+          "Starlink Mini X con Router Mini mi ha dato connessione stabile in 15-20 minuti toccando 200 Mbps al primo test dal balcone contro una fibra instabile. I nuovi clienti in Italia ricevono un credito di 45 €, oltre alle eventuali promozioni per indirizzo sul kit e sul canone mensile."
         ],
         "links": [
           {
@@ -357396,7 +357394,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "브라질 자택 스타링크 Mini X와 미니 라우터 후기: 15~20분 개통, 첫 측정 200 Mbps와 2 GB 안정적 업로드, 두꺼운 벽 실내 Wi-Fi 범위.",
     "publishedAt": "2026년 11월 26일",
     "publishedAtISO": "2026-11-26",
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -357449,7 +357447,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "빠른 답변",
         "paragraphs": [
-          "스타링크 Mini X와 Mini 라우터 조합은 15~20분 만에 개통되어 베란다 첫 측정에서 200 Mbps를 기록하며 불안정한 광랜의 든든한 대안이 되었습니다. 한국 신규 고객은 65,000원 크레딧을 받으며, 키트와 월 요금에 적용 중인 프로모션도 함께 받을 수 있습니다."
+          "스타링크 Mini X와 Mini 라우터 조합은 15~20분 만에 개통되어 베란다 첫 측정에서 200 Mbps를 기록하며 불안정한 광랜의 든든한 대안이 되었습니다. 한국 신규 고객은 65,000원 크레딧을 받으며, 키트 가격과 월 요금은 주문 화면에서 확인하세요."
         ],
         "links": [
           {
@@ -358006,7 +358004,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "我在巴西實測 Starlink Mini X 與 Mini 路由器：15 至 20 分鐘開通、首測 200 Mbps 與 2 GB 穩定上傳、厚牆室內訊號實感。",
     "publishedAt": "2026年11月26日",
     "publishedAtISO": "2026-11-26",
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -358059,7 +358057,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "Starlink Mini X 搭配 Mini 路由器在 15 至 20 分鐘內完成穩定連網，陽台首測跑出 200 Mbps，能作為不穩家用光纖的可靠備援。馬來西亞新客戶可獲得 RM 180 抵免，另有套件與月費目前適用的優惠。"
+          "Starlink Mini X 搭配 Mini 路由器在 15 至 20 分鐘內完成穩定連網，陽台首測跑出 200 Mbps，能作為不穩家用光纖的可靠備援。馬來西亞新客戶可獲得 RM 180 抵免。"
         ],
         "links": [
           {
@@ -358311,7 +358309,7 @@ const reviewsChunk2: unknown[] = [
     "metaDescription": "我在巴西实测 Starlink Mini X 与 Mini 路由器：15 至 20 分钟激活、首测 200 Mbps 与 2 GB 稳定上传、厚墙室内信号体验。",
     "publishedAt": "2026年11月26日",
     "publishedAtISO": "2026-11-26",
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": false,
     "hideFromPortugueseListings": true,
@@ -358364,7 +358362,7 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "快速回答",
         "paragraphs": [
-          "Starlink Mini X 搭配 Mini 路由器在 15 至 20 分钟内稳定上线，阳台首测跑出 200 Mbps，适合作为不稳家用光纤的可靠备援。马来西亚新客户可获得 RM 180 抵扣，另有套件和月费上当前适用的优惠。"
+          "Starlink Mini X 搭配 Mini 路由器在 15 至 20 分钟内稳定上线，阳台首测跑出 200 Mbps，适合作为不稳家用光纤的可靠备援。马来西亚新客户通过推荐链接下单，满两个完整计费周期后可获得 RM 180 抵扣。"
         ],
         "links": [
           {
@@ -372314,7 +372312,7 @@ const reviewsChunk3: unknown[] = [
     "metaDescription": "스타링크 로밍(Roam): 100GB는 국내용, 무제한은 160개 이상 국가에서 사용 가능. 허용된 곳에서 시속 160km까지 주행 중 사용, 일시정지는 유료이며 추천 크레딧에 영향을 줍니다.",
     "publishedAt": "2026년 11월 28일",
     "publishedAtISO": "2026-11-28",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -372353,8 +372351,8 @@ const reviewsChunk3: unknown[] = [
           "rows": [
             [
               "한국 월 요금",
-              "한국 페이지에서 확인(11월 말까지 캠페인 중)",
-              "한국 페이지에서 확인(11월 말까지 캠페인 중)"
+              "한국 페이지에서 확인(가격은 시기에 따라 달라짐)",
+              "한국 페이지에서 확인(가격은 시기에 따라 달라짐)"
             ],
             [
               "고속 데이터",
@@ -372550,7 +372548,7 @@ const reviewsChunk3: unknown[] = [
     "metaDescription": "Starlinkポータブルプラン（Roam）：100GBは国内専用、無制限は160以上の国と地域で利用可。日本では陸上での走行中の利用は禁止。一時停止は有料で紹介クレジットに影響します。",
     "publishedAt": "2026年11月28日",
     "publishedAtISO": "2026-11-28",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-03",
     "draft": false,
     "isNew": true,
     "hideFromPortugueseListings": true,
@@ -372589,8 +372587,8 @@ const reviewsChunk3: unknown[] = [
           "rows": [
             [
               "日本での月額",
-              "日本のページで確認（11月末までキャンペーン中）",
-              "日本のページで確認（11月末までキャンペーン中）"
+              "日本のページで確認（価格は時期によって変わります）",
+              "日本のページで確認（価格は時期によって変わります）"
             ],
             [
               "高速データ",

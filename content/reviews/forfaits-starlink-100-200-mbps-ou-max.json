@@ -24,10 +24,10 @@
     }
   ],
   "description": "Comparez les forfaits Starlink Résidentiel 100 Mbit/s, 200 Mbit/s et Max en France : tarifs, kit Mini X ou Standard 4, installation et règles de changement.",
-  "metaDescription": "Forfaits Starlink 100 Mbit/s, 200 Mbit/s ou Max en France : tarifs promo, kit Mini X vs Standard 4, installation gratuite et débits officiels.",
+  "metaDescription": "Forfaits Starlink 100 Mbit/s, 200 Mbit/s ou Max en France : tarifs, kit Mini X vs Standard 4, installation gratuite et débits officiels.",
   "publishedAt": "24 novembre 2026",
   "publishedAtISO": "2026-11-24",
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": false,
   "image": "/images/reviews/starlink/planos-starlink-100-200-mbps-ou-max-hero-fr-v2.webp",
@@ -38,7 +38,7 @@
     {
       "heading": "Réponse rapide",
       "paragraphs": [
-        "[Starlink](/fr/coupons/starlink) répartit son offre résidentielle entre 100 Mbit/s, 200 Mbit/s et Max, mais le choix dépasse le seul débit. Chaque palier modifie le kit livré, le coût de la pose et l'accès au changement d'offre. Testez votre adresse via notre lien officiel pour confirmer les tarifs locaux et obtenir un crédit après deux cycles payés."
+        "[Starlink](/fr/coupons/starlink) propose trois forfaits résidentiels, 100 Mbit/s, 200 Mbit/s et Max, mais ils n'apparaissent pas tous à chaque adresse. Le kit livré, le coût de la pose et les règles de changement dépendent du forfait. Avec notre lien officiel, vérifiez ce qui s'ouvre à votre adresse : le parrainage rapporte 45 € en France, crédités sur la facture après deux cycles mensuels payés, à confirmer sur la commande."
       ],
       "links": [
         {
@@ -51,33 +51,33 @@
     {
       "heading": "Tarifs en France et fonctionnement du crédit de parrainage",
       "paragraphs": [
-        "Pour une adresse à Paris sur starlink.com, les trois paliers résidentiels apparaissent avec une remise promotionnelle de 30 % : Résidentiel 100 Mbit/s à 24,50 €/mois (au lieu de 35 €/mois), Résidentiel 200 Mbit/s à 31,50 €/mois (au lieu de 45 €/mois) et Résidentiel Max à 45,50 €/mois (au lieu de 65 €/mois), auxquels s'ajoutent 19 € de livraison.",
-        "Sur cette page française, chaque formule associe un kit en location à 0 € à la commande et 0 €/mois, sans engagement de durée fixe (avec préavis de 30 jours indiqué pour d'éventuelles évolutions tarifaires). En passant commande pour la première fois via le lien officiel de parrainage, vous recevez 45 € de crédit directement sur votre facture après deux cycles mensuels complets réglés à temps, sans jamais réduire le montant payé pour le matériel le premier jour."
+        "Pour une adresse à Guéret (place Bonnyaud) sur starlink.com, les trois paliers résidentiels s'affichent au tarif normal, sans promotion : Résidentiel 100 Mbit/s à 35 €/mois, Résidentiel 200 Mbit/s à 45 €/mois et Résidentiel Max à 65 €/mois, auxquels s'ajoutent 19 € de livraison.",
+        "Sur cette page française, chaque formule associe un kit en location à 0 € à la commande et 0 €/mois, sans engagement de durée fixe (avec préavis de 30 jours indiqué pour d'éventuelles évolutions tarifaires). En passant commande pour la première fois via le lien officiel de parrainage, vous recevez 45 € de crédit directement sur votre facture après deux cycles mensuels complets réglés à temps, sans jamais réduire le montant payé pour le matériel le premier jour. Lors des campagnes pour nouveaux clients, certaines adresses bénéficient d'une réduction sur les premières mensualités : consultez le [guide de l'offre actuelle](/fr/reviews/starlink-black-friday-offre)."
       ],
       "comparisonTable": {
-        "caption": "Montants relevés pour une adresse de référence à Paris dans le tunnel officiel le 23/11/2026. Le crédit de parrainage arrive en facture après deux cycles complets payés.",
+        "caption": "Montants sans promotion, relevés dans le tunnel de commande officiel pour une adresse de référence à Guéret. Le crédit de parrainage arrive en facture après deux cycles complets payés.",
         "headers": [
           "Forfait résidentiel (France)",
-          "Mensualité promo (normale)",
+          "Mensualité sans promotion",
           "Kit en location inclus",
           "Installation et crédit parrainage"
         ],
         "rows": [
           [
             "Résidentiel 100 Mbit/s",
-            "24,50 €/mois (de 35 €)",
+            "35 €/mois",
             "Mini X en location à 0 €",
             "Installation 172 € optionnelle ; 45 € en facture"
           ],
           [
             "Résidentiel 200 Mbit/s",
-            "31,50 €/mois (de 45 €)",
+            "45 €/mois",
             "Standard 4 en location à 0 €",
             "Installation 172 € optionnelle ; 45 € en facture"
           ],
           [
             "Résidentiel Max",
-            "45,50 €/mois (de 65 €)",
+            "65 €/mois",
             "Standard 4 en location à 0 €",
             "Installation de 172 € offerte ; 45 € en facture"
           ]
@@ -94,8 +94,8 @@
                 "value": "0,00 € + 19,00 €"
               },
               {
-                "label": "Première mensualité promotionnelle",
-                "value": "31,50 €/mois (à l'activation ou 7 jours après livraison)"
+                "label": "Première mensualité",
+                "value": "45 €/mois (à l'activation ou 7 jours après livraison)"
               },
               {
                 "label": "Crédit sur facture après 2 cycles payés",
@@ -115,8 +115,8 @@
                 "value": "0,00 € + 0,00 € + 19,00 €"
               },
               {
-                "label": "Première mensualité promotionnelle",
-                "value": "45,50 €/mois (à l'activation ou 7 jours après livraison)"
+                "label": "Première mensualité",
+                "value": "65 €/mois (à l'activation ou 7 jours après livraison)"
               },
               {
                 "label": "Crédit sur facture après 2 cycles payés",
@@ -136,8 +136,8 @@
                 "value": "0,00 € + 19,00 €"
               },
               {
-                "label": "Première mensualité promotionnelle",
-                "value": "31,50 €/mois (à l'activation ou 7 jours après livraison)"
+                "label": "Première mensualité",
+                "value": "45 €/mois (à l'activation ou 7 jours après livraison)"
               },
               {
                 "label": "Crédit de parrainage sur facture",
@@ -151,12 +151,12 @@
         ]
       },
       "postParagraphs": [
-        "Gardez à l'esprit que vous payez uniquement la livraison (19 € sur kit loué à 0 €) le jour de la commande : la première mensualité est facturée à l'activation ou 7 jours après la livraison, selon ce qui intervient en premier, et le bonus de 45 € arrive après deux mois réglés."
+        "Gardez à l'esprit que vous payez uniquement la livraison (19 € sur kit loué à 0 €) le jour de la commande : la première mensualité est facturée à l'activation ou 7 jours après la livraison, selon ce qui intervient en premier, et le bonus de 45 € arrive après deux cycles mensuels réglés."
       ],
       "image": {
         "src": "/images/reviews/starlink/starlink-fr-planos-paris.webp",
         "alt": "Page de commande Starlink à Paris affichant les forfaits 100 Mbit/s, 200 Mbit/s et Max avec les kits en location",
-        "caption": "Écran de commande en France : 100 Mbit/s attribue le kit Mini X à 0 €, tandis que 200 Mbit/s et Max passent au kit Standard 4.",
+        "caption": "Capture d'une promotion antérieure à Paris : le 100 Mbit/s attribue le kit Mini X à 0 €, tandis que 200 Mbit/s et Max passent au kit Standard 4.",
         "objectFit": "contain",
         "aspectRatio": 0.5909
       }
@@ -165,7 +165,7 @@
       "heading": "Ce qui change au-delà des Mbit/s : antenne, location et pose offerte",
       "paragraphs": [
         "Comparer uniquement le plafond de téléchargement masque deux différences concrètes visibles sur la colonne de matériel. En France, le forfait Résidentiel 100 Mbit/s expédie le kit Mini X en location gratuite, alors que le passage à 200 Mbit/s remplace ce matériel par l'antenne Standard 4 tout en conservant le loyer du kit à 0 €. L'auto-installation ne coûte rien sur aucun palier, mais une pose professionnelle facturée 172 € sur 100 Mbit/s et 200 Mbit/s devient gratuite avec le forfait Max.",
-        "Comme le matériel est fourni en location à 0 € dans cette offre française, vous devez impérativement restituer le kit complet si vous résiliez le contrat. Par ailleurs, la page indique que les tarifs promotionnels n'ont pas de durée fixe garantie et que Starlink se réserve la possibilité d'ajuster ses prix avec un préavis de 30 jours.",
+        "Comme le matériel est fourni en location à 0 € dans cette offre française, vous devez impérativement restituer le kit complet si vous résiliez le contrat. Par ailleurs, la page indique que Starlink se réserve la possibilité d'ajuster ses prix avec un préavis de 30 jours.",
         "Sur d'autres marchés comme le Brésil ou le Mexique, certains kits subventionnés imposent une durée minimale de 12 mois avec indemnité proportionnelle en cas de sortie anticipée. Pour comparer en détail les conditions de résiliation et de restitution de matériel, consultez notre [guide sur l'engagement et la résiliation Starlink](/fr/reviews/starlink-engagement-resilier)."
       ],
       "image": {
@@ -224,7 +224,7 @@
       "heading": "Règles de changement de forfait et délai de retour de 30 jours",
       "paragraphs": [
         "Tous les cycles de facturation Starlink basculent à 00:00 UTC (01:00 heure de Paris en hiver). Lorsqu'un compte autorise la modification, l'option MAINTENANT applique immédiatement les hausses de forfait avec facturation au prorata, tandis qu'une baisse immédiate réduit le débit sur-le-champ sans remboursement du reste du mois déjà payé ; l'option DATE planifie le basculement pour la prochaine échéance mensuelle.",
-        "Attention toutefois à deux limites majeures : les forfaits résidentiels accompagnés d'un kit en location ne permettent pas de changer de forfait en libre-service depuis l'espace client, et modifier une offre promotionnelle ou soumise à durée minimale peut faire perdre le tarif réduit. Enfin, vous disposez de 30 jours à compter de la date d'échéance du paiement pour résilier et renvoyer le kit intact afin d'obtenir le remboursement du matériel et du premier mois, et vous pouvez retrouver toutes les infos sur notre [page des codes et du parrainage Starlink](/fr/coupons/starlink)."
+        "Attention toutefois à deux limites majeures : les forfaits résidentiels accompagnés d'un kit en location ne permettent pas de changer de forfait en libre-service depuis l'espace client, et changer de forfait avant la fin d'une durée minimale peut déclencher des clauses contractuelles. Enfin, vous disposez de 30 jours à compter de la date d'échéance du paiement pour résilier et renvoyer le kit intact afin d'obtenir le remboursement du matériel et du premier mois, et vous pouvez retrouver toutes les infos sur notre [page des codes et du parrainage Starlink](/fr/coupons/starlink)."
       ],
       "checklist": {
         "title": "Liste de contrôle avant de valider votre commande",
@@ -247,8 +247,8 @@
     {
       "heading": "Verdict : quel forfait Starlink choisir",
       "paragraphs": [
-        "Pour la majorité des foyers en France, le palier Résidentiel 200 Mbit/s offre le meilleur équilibre à 31,50 €/mois en tarif promotionnel : pour 7 € de plus par mois que le 100 Mbit/s, vous doublez la capacité théorique et vous recevez l'équipement Standard 4 au lieu du Mini X.",
-        "Le forfait 100 Mbit/s reste idéal pour réduire la facture mensuelle au minimum si vous installez l'antenne vous-même, tandis que le forfait Max se justifie surtout si vous souhaitez faire appel à un installateur professionnel pour profiter des 172 € inclus gratuitement."
+        "Pour la majorité des foyers en France, le palier Résidentiel 200 Mbit/s offre le meilleur équilibre à 45 €/mois : pour 10 € de plus par mois que le 100 Mbit/s, vous doublez la capacité théorique et vous recevez l'équipement Standard 4 au lieu du Mini X.",
+        "Le forfait 100 Mbit/s reste idéal pour réduire la facture mensuelle au minimum si vous installez l'antenne vous-même, tandis que le forfait Max convient si vous avez besoin de la vitesse maximale. Il inclut la pose professionnelle à 172 €, mais coûte 20 € de plus par mois que le 200 Mbit/s : cet avantage disparaît au neuvième mois."
       ],
       "emphasis": "Ne choisissez pas votre offre uniquement d'après les Mbit/s affichés : vérifiez l'antenne attribuée, le coût de la pose professionnelle et l'impossibilité de changer d'offre en libre-service sur un kit loué."
     },
@@ -264,7 +264,7 @@
     }
   ],
   "cta": {
-    "text": "Saisissez votre adresse sur le site officiel pour consulter les forfaits ouverts dans votre commune, vérifier le kit attribué et recevoir 45 € en facture après deux mois payés.",
+    "text": "Saisissez votre adresse sur le site officiel pour consulter les forfaits ouverts dans votre commune, vérifier le kit attribué et recevoir 45 € en facture après deux cycles mensuels payés, à confirmer sur la commande.",
     "label": "Voir les forfaits avec 45 € de crédit après 2 cycles",
     "url": "https://starlink.com/?referral=RC-DF-17132118-63432-88",
     "sponsored": true

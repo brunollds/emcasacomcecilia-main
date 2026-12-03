@@ -26,7 +26,7 @@
   "metaDescription": "Starlink Mini oder Standard 4 X: WLAN-Reichweite, 25-40 W vs. 75-100 W Stromverbrauch, Mietmodell nach Tarif in Deutschland und 45 € Gutschrift.",
   "publishedAt": "24. November 2026",
   "publishedAtISO": "2026-11-24",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -38,7 +38,7 @@
     {
       "heading": "Schnelle Antwort",
       "paragraphs": [
-        "[Starlink](/de/coupons/starlink) Mini (Mini X) passt am besten zu einfacher Montage, geringem Stromverbrauch an USV oder Akku und kleineren Wohnflächen. Das Standard-Kit (V4 + Router 3) punktet bei WLAN-6-Reichweite und zwei LAN-Anschlüssen im Haus. Beide Kits berechtigen über den Empfehlungslink zur offiziellen Rechnungsgutschrift auf starlink.com; unten sehen Sie, welcher Tarif welches Kit liefert."
+        "[Starlink](/de/coupons/starlink) Mini (Mini X) passt am besten zu einfacher Montage, geringem Stromverbrauch an USV oder Akku und kleineren Wohnflächen. Das Standard-Kit (V4 + Router 3) punktet bei WLAN-6-Reichweite und zwei LAN-Anschlüssen im Haus. Als Neukunde können Sie über den Empfehlungslink bei beiden Kits nach zwei bezahlten Abrechnungszyklen 45 € Rechnungsgutschrift erhalten, den Betrag bestätigt die Bestellung; unten sehen Sie, welcher Tarif welches Kit liefert."
       ],
       "links": [
         {
@@ -52,42 +52,42 @@
       "heading": "Welches Kit bei der Bestellung in Deutschland erscheint",
       "paragraphs": [
         "Auf der deutschen Bestellseite wählen Sie nicht die Antenne einzeln aus, sondern das Miet-Kit richtet sich nach dem gewählten Tarif.",
-        "In unserer Abfrage für Berlin laufen alle drei Wohnkunden-Tarife als Miete für 0 € im Monat (19 € Versand heute; Vertrag automatisch von Monat zu Monat auf unbestimmte Zeit, Kündigung gebührenfrei, gemietete Hardware muss bei Kündigung zurück). Wer 100 Mbit/s wählt (17,50 €/Monat in den ersten 3 Monaten, danach 35 €; Montage 172 € optional), bekommt das Mini X.",
-        "Beim Tarif mit 200 Mbit/s (27,50 €/Monat für 3 Monate, danach 55 €; Montage 172 € optional) sowie bei Max (37,50 €/Monat für 3 Monate, danach 75 €; Montage 0 €) wechselt die Miet-Hardware automatisch auf das größere Standard 4."
+        "In unserer Abfrage für Berlin laufen alle drei Wohnkunden-Tarife als Miete für 0 € im Monat (19 € Versand heute; Vertrag automatisch von Monat zu Monat auf unbestimmte Zeit, Kündigung gebührenfrei, gemietete Hardware muss bei Kündigung zurück). Wer 100 Mbit/s wählt (35 €/Monat; Montage 172 € optional), bekommt das Mini X. In Aktionen für Neukunden gibt es an manchen Adressen Rabatt auf die ersten Monatsraten, das aktuelle Angebot steht im [Ratgeber zum aktuellen Angebot](/de/reviews/starlink-black-friday-angebot).",
+        "Beim Tarif mit 200 Mbit/s (55 €/Monat; Montage 172 € optional) sowie bei Max (75 €/Monat; Montage 0 €) wechselt die Miet-Hardware automatisch auf das größere Standard 4."
       ],
       "comparisonTable": {
-        "caption": "Öffentliche Bestellseiten vom 23.11.2026 für Berlin. Verfügbarkeit und Konditionen richten sich nach Ihrer Adresse.",
+        "caption": "Öffentliche Bestellseiten für Berlin (Alexanderplatz), Monatspreise ohne Aktion. Verfügbarkeit und Konditionen richten sich nach Ihrer Adresse.",
         "headers": [
           "Tarif (Berlin)",
           "Enthaltenes Kit",
           "Hardware-Modell und Laufzeit",
-          "Monatspreis (3 Monate / regulär)"
+          "Monatspreis (ohne Aktion)"
         ],
         "rows": [
           [
             "100 Mbit/s",
             "Mini X (Montage 172 € optional)",
             "0 € Miete, monatlich gebührenfrei kündbar (Rückgabe bei Ausstieg)",
-            "17,50 € / danach 35 €"
+            "35 €"
           ],
           [
             "200 Mbit/s",
             "Standard 4 (Montage 172 € optional)",
             "0 € Miete, monatlich gebührenfrei kündbar (Rückgabe bei Ausstieg)",
-            "27,50 € / danach 55 €"
+            "55 €"
           ],
           [
             "Max",
             "Standard 4 (Montage 0 € inklusive)",
             "0 € Miete, monatlich gebührenfrei kündbar (Rückgabe bei Ausstieg)",
-            "37,50 € / danach 75 €"
+            "75 €"
           ]
         ]
       },
       "image": {
         "src": "/images/reviews/starlink/starlink-de-planos-berlim.webp",
         "alt": "Starlink-Bestellseite für Berlin mit 100 Mbit/s zu 17,50 € im Monat und dem Mini X zur Miete für 0 €",
-        "caption": "Bestellansicht für Berlin: Im Tarif 100 Mbit/s wird das Mini X als 0-€-Mietkit bereitgestellt.",
+        "caption": "Aufnahme aus einer früheren Aktion: Im Tarif 100 Mbit/s wird das Mini X als 0-€-Mietkit bereitgestellt.",
         "objectFit": "contain",
         "aspectRatio": 0.5909
       }
@@ -196,8 +196,8 @@
                 "value": "0 € (Rückgabe bei Kündigung)"
               },
               {
-                "label": "Monatspreis (Berlin, 3 Monate / danach)",
-                "value": "17,50 €/Monat, dann 35 €/Monat"
+                "label": "Monatspreis (Berlin)",
+                "value": "35 €/Monat"
               },
               {
                 "label": "Empfehlungsgutschrift über den Link",
@@ -217,8 +217,8 @@
                 "value": "0 € (Rückgabe bei Kündigung)"
               },
               {
-                "label": "Monatspreis (200 Mbit/s / Max, 3 Mon.)",
-                "value": "27,50 € oder 37,50 €/Monat (danach 55 / 75 €)"
+                "label": "Monatspreis (200 Mbit/s / Max)",
+                "value": "55 € oder 75 €/Monat"
               },
               {
                 "label": "Empfehlungsgutschrift über den Link",

@@ -27,7 +27,7 @@
   "metaDescription": "¿Vale la pena Starlink incluso con fibra en casa? Precios por dirección, kit en alquiler, inestabilidad de la fibra y uso como alternativa o respaldo.",
   "publishedAt": "20 de noviembre de 2026",
   "publishedAtISO": "2026-11-20",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -39,8 +39,8 @@
     {
       "heading": "Respuesta rápida",
       "paragraphs": [
-        "Sí, [Starlink](/es/coupons/starlink) vale la pena donde no llega una conexión estable y también donde hay fibra, pero se corta a menudo o rinde muy por debajo de lo contratado. Nosotros la contratamos como alternativa y respaldo de nuestra fibra inestable. Si tu fibra es realmente estable, suele ganar en precio y latencia. Probar tiene poco riesgo: en el pedido de Madrid el kit va en alquiler a 0 € y hay 30 días para devolverlo.",
-        "En tu primera suscripción elegible puedes recibir crédito en la factura (no descuenta del kit) tras dos ciclos completos al día: 45 € en España y 700 pesos en México (referencia publicada en noviembre por terceros). Abre nuestro enlace y confirma el importe en el pedido antes de pagar."
+        "Sí, [Starlink](/es/coupons/starlink) vale la pena donde no llega una conexión estable y también donde hay fibra, pero se corta a menudo o rinde muy por debajo de lo contratado; nosotros la contratamos como alternativa y respaldo de nuestra fibra inestable. Si tu fibra es realmente estable, suele ganar en precio y latencia. Probar tiene poco riesgo: en el pedido de Madrid el kit va en alquiler a 0 € y hay 30 días para devolverlo.",
+        "En tu primera suscripción elegible puedes recibir crédito en la factura (no descuenta del kit) tras dos ciclos completos al día: 45 € en España y 700 pesos en México (referencia publicada por terceros). Abre nuestro enlace y confirma el importe en el pedido antes de pagar."
       ],
       "links": [
         {
@@ -53,40 +53,40 @@
     {
       "heading": "Cuánto cuesta al mes",
       "paragraphs": [
-        "El 23 de noviembre de 2026 leímos el pedido oficial para una dirección pública de Madrid, con la oferta del 30 % en los planes. El kit va en alquiler, con 0 € de coste inicial y 0 € al mes, y se devuelve si cancelas. Ese día se pagaban 19 € de envío. El pedido no mostraba cuánto dura el precio con descuento, así que comprueba la condición en el tuyo."
+        "Leímos el pedido oficial para una dirección pública de Madrid (Puerta del Sol). El kit va en alquiler, con 0 € de coste inicial y 0 € al mes, y se devuelve si cancelas. Se pagan 19 € de envío. Los importes de la tabla son la mensualidad sin promoción. En campañas para clientes nuevos, algunas direcciones tienen descuento en las primeras mensualidades: mira la [guía de la oferta actual](/es/reviews/starlink-black-friday-oferta)."
       ],
       "comparisonTable": {
         "headers": [
           "Plan en Madrid",
-          "Por mes con la oferta",
-          "Precio base",
+          "Por mes sin promoción",
+          "Total de 12 mensualidades",
           "Kit en alquiler",
           "Instalación profesional"
         ],
         "rows": [
           [
             "Residencial 100 Mbps",
-            "24,50 €",
             "35 €",
+            "420 €",
             "Mini X, 0 € y 0 € al mes",
             "172 € (opcional)"
           ],
           [
             "Residencial 200 Mbps",
-            "31,50 €",
             "45 €",
+            "540 €",
             "Standard 4, 0 € y 0 € al mes",
             "172 € (opcional)"
           ],
           [
             "Residencial Máx.",
-            "45,50 €",
             "65 €",
+            "780 €",
             "Standard 4, 0 € y 0 € al mes",
             "0 €"
           ]
         ],
-        "caption": "Precios del pedido en Madrid con la oferta del 30 % y 19 € de envío el día del pedido. El precio base es el de la lista sin la oferta."
+        "caption": "Precios sin promoción del pedido en Madrid, con 19 € de envío el día del pedido. El total de 12 mensualidades no incluye el envío ni la instalación."
       },
       "simulator": {
         "title": "Simulador: qué pide cada escenario",
@@ -100,12 +100,12 @@
                 "highlight": true
               },
               {
-                "label": "Mensualidad con la oferta del 30 %",
-                "value": "24,50 €"
+                "label": "Mensualidad",
+                "value": "35 €"
               },
               {
-                "label": "Mensualidad base",
-                "value": "35 €"
+                "label": "Total de 12 mensualidades",
+                "value": "420 €"
               }
             ],
             "totalLabel": "Pago hoy (envío)",
@@ -121,12 +121,12 @@
                 "highlight": true
               },
               {
-                "label": "Mensualidad con la oferta del 30 %",
-                "value": "31,50 €"
+                "label": "Mensualidad",
+                "value": "45 €"
               },
               {
-                "label": "Mensualidad base",
-                "value": "45 €"
+                "label": "Total de 12 mensualidades",
+                "value": "540 €"
               }
             ],
             "totalLabel": "Pago hoy (envío)",
@@ -141,8 +141,8 @@
                 "value": "0 € y 0 € al mes"
               },
               {
-                "label": "Mensualidad con la oferta del 30 %",
-                "value": "45,50 €"
+                "label": "Mensualidad",
+                "value": "65 €"
               },
               {
                 "label": "Instalación profesional",
@@ -152,18 +152,18 @@
             ],
             "totalLabel": "Pago hoy (envío)",
             "totalValue": "19 €",
-            "note": "Mensualidad base de 65 €. Comprueba la duración del descuento en tu pedido."
+            "note": "Instalación profesional gratis en este plan. Comprueba la mensualidad de tu dirección en el pedido."
           }
         ]
       },
       "postParagraphs": [
-        "El plan de 200 Mbps es el que muchas comparativas se saltan: a 31,50 € cuesta 7 € más al mes que el de 100 Mbps y trae el kit Standard 4 en alquiler. En Ciudad de México la situación es otra: el pedido que leímos solo mostraba el plan Max, a 1.485 MXN más 55 MXN de costo regulatorio, con compra del equipo. El Standard 4 X exigía un plazo de 12 meses, con multa de hasta 4.600 MXN, y el Kit Mini no.",
-        "Haz la cuenta primero sin la recompensa del referido. Con nuestro enlace, quien se suscribe recibe 45 € en España tras dos meses de suscripción, como crédito en la factura. Mira la [página de referidos de Starlink](/es/coupons/starlink)."
+        "El plan de 200 Mbps es el que muchas comparativas se saltan: a 45 € cuesta 10 € más al mes que el de 100 Mbps y trae el kit Standard 4 en alquiler. En Ciudad de México la situación es otra: el pedido que leímos solo mostraba el plan Max, a 1.485 MXN más 55 MXN de costo regulatorio, con compra del equipo. El Standard 4 X exigía un plazo de 12 meses, con multa de hasta 4.600 MXN, y el Kit Mini no.",
+        "Haz la cuenta primero sin la recompensa del referido. Con nuestro enlace, quien se suscribe recibe 45 € en España como crédito en la factura, tras dos ciclos mensuales pagados. Mira la [página de referidos de Starlink](/es/coupons/starlink)."
       ],
       "image": {
         "src": "/images/reviews/starlink/starlink-es-planos-madrid.webp",
         "alt": "Pantalla oficial de Starlink en Madrid con el plan de 100 Mbps a 24,50 € al mes y el kit en alquiler a 0 €",
-        "caption": "Pantalla del pedido en Madrid, consulta del 23/11/2026: 100 Mbps a 24,50 € al mes y devolución del kit alquilado si cancelas.",
+        "caption": "Captura de una promoción anterior del pedido en Madrid: 100 Mbps a 24,50 € al mes y devolución del kit alquilado si cancelas.",
         "objectFit": "portrait",
         "aspectRatio": 0.622
       }
@@ -251,19 +251,19 @@
     {
       "heading": "Limitaciones prácticas, contrato y soporte",
       "paragraphs": [
-        "Las condiciones de devolución del equipo, la permanencia en ciertos kits y las cuotas no fijas marcan las principales limitaciones contractuales de Starlink tras los 30 días de prueba. En Madrid el kit va en alquiler a 0 € sin permanencia, pero debe devolverse en buen estado si cancelas; en México, en cambio, el Standard 4 X del plan Max conlleva un plazo de 12 meses con una tarifa de rescisión anticipada de hasta 4.600 pesos. Además, los precios promocionales no tienen una duración fija ni garantía de precio permanente, así que guarda una captura del resumen del pedido antes de pagar para cotejarla con tu factura.",
+        "Las condiciones de devolución del equipo, la permanencia en ciertos kits y las cuotas no fijas marcan las principales limitaciones contractuales de Starlink tras los 30 días de prueba. En Madrid el kit va en alquiler a 0 € sin permanencia, pero debe devolverse en buen estado si cancelas; en México, en cambio, el Standard 4 X del plan Max conlleva un plazo de 12 meses con una tarifa de rescisión anticipada de hasta 4.600 pesos. Además, la mensualidad de tu dirección puede cambiar con el tiempo y no hay garantía de precio permanente, así que guarda una captura del resumen del pedido antes de pagar para cotejarla con tu factura.",
         "En soporte y uso diario también hay límites concretos. La atención para revisar facturas, gestionar la baja o tramitar la devolución del equipo se realiza desde tu cuenta en la web o en la aplicación de Starlink, por lo que conviene conservar el número de pedido y el de caso ante cualquier incidencia. En la práctica diaria, la antena requiere cielo despejado y sufre cortes si hay ramas o tejados en su campo de visión, pierde rendimiento de forma temporal bajo lluvia muy fuerte o tormentas y deja de funcionar en cortes de luz sin un SAI o batería. Consulta nuestra [lectura de Starlink en Trustpilot](/es/reviews/starlink-trustpilot-opiniones) para ver qué reportan otros usuarios sobre atención y cobros."
       ]
     },
     {
       "heading": "Preguntas frecuentes",
       "bullets": [
-        "¿Tiene Starlink un cupón de descuento? No. Starlink no tiene cupón: con el enlace de referido de Cecília, quien se suscribe recibe 45 € en España tras dos meses de suscripción, como crédito en la factura, y quien invitó recibe el mismo valor.",
+        "¿Tiene Starlink un cupón de descuento? No. Starlink no tiene cupón: con el enlace de referido de Cecília, quien se suscribe recibe 45 € en España como crédito en la factura, tras dos ciclos mensuales pagados, y quien invitó recibe el mismo valor.",
         "¿Vale la pena Starlink en la ciudad? Sí, donde la fibra local se corta a menudo o rinde muy por debajo de lo contratado, siempre que tengas cielo abierto (ese fue nuestro caso); si tu fibra actual es barata y estable, suele ganar en coste.",
         "¿Es mejor Starlink que la fibra? En velocidad máxima y latencia, una fibra sana suele llevar ventaja. En continuidad frente a cortes locales y cables rotos en la calle, Starlink ayuda por ser una ruta independiente del operador local.",
         "¿Es buena Starlink para jugar? Prueba la latencia y los cortes en tu dirección. La latencia típica que publica Starlink es una referencia general.",
         "¿Es ilimitada Starlink? Starlink anuncia datos ilimitados en los planes residenciales. Comprueba los límites de velocidad del plan que aparece en tu pedido.",
-        "¿Cuánto cuesta Starlink al mes? En la consulta de Madrid, con la oferta, 24,50 € el Residencial 100 Mbps, 31,50 € el de 200 Mbps y 45,50 € el Máx.; los precios base son 35 €, 45 € y 65 €. El precio cambia según la dirección.",
+        "¿Cuánto cuesta Starlink al mes? En la consulta de Madrid, sin promoción, 35 € el Residencial 100 Mbps, 45 € el de 200 Mbps y 65 € el Máx. El precio cambia según la dirección.",
         "¿Se puede usar Starlink como respaldo de la fibra? Sí. Con un router Dual-WAN con failover, Starlink toma el relevo cuando la fibra cae; sin él, puedes cambiar de red a mano. Consulta el soporte de Starlink para ver qué necesita tu modelo en modo bypass."
       ]
     }

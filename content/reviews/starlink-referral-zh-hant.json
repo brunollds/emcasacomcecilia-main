@@ -27,7 +27,7 @@
   "metaDescription": "透過我們的推薦連結訂閱符合資格的 Starlink 方案，可獲得帳單折抵。馬來西亞獎勵為 RM180。付款前請在訂單頁面確認。",
   "publishedAt": "2026年11月20日",
   "publishedAtISO": "2026-11-20",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -60,13 +60,13 @@
         {
           "src": "/images/reviews/starlink/starlink-my-planos-100mbps-compra.webp",
           "alt": "吉隆坡地址的 Starlink 訂購頁，100 Mbps 方案每月 RM 135，Mini X 購買價 RM 900",
-          "caption": "馬來西亞吉隆坡：訂購頁的 100 Mbps 方案，2026 年 11 月 23 日查詢。Starlink 沒有中文介面，此為英文頁面的範例。",
+          "caption": "馬來西亞吉隆坡：訂購頁的 100 Mbps 方案。Starlink 沒有中文介面，此為英文頁面的範例。",
           "objectFit": "square",
           "aspectRatio": 0.9898
         }
       ],
       "comparisonTable": {
-        "caption": "2026 年 11 月 23 日在 starlink.com 讀取的價格，未完成購買。推薦獎勵不是結帳時的折扣，而是服務滿兩個完整計費週期後才入帳。",
+        "caption": "在 starlink.com 讀取的價格，未完成購買。推薦獎勵不是結帳時的折扣，而是服務滿兩個完整計費週期後才入帳。",
         "headers": [
           "在 starlink.com 讀到的情況",
           "沒有推薦連結",
@@ -88,9 +88,9 @@
           ],
           [
             "美國示例，Residential 100 Mbps（內華達）",
-            "每月 US$ 38.50，租用套件 US$ 0，今日付款 US$ 20 + 稅",
+            "每月 US$ 55，租用套件 US$ 0，今日付款 US$ 21.52（運費與稅）",
             "同一筆訂單 + US$ 100 抵免",
-            "約等於 100 Mbps 方案 2.6 個月的月費"
+            "約等於 100 Mbps 方案 1.8 個月的月費"
           ]
         ]
       },
@@ -181,7 +181,7 @@
         {
           "src": "/images/reviews/starlink/starlink-order-referral-applied-en.webp",
           "alt": "Starlink 官網的訂購頁，出現 Referral Code Applied 提示，說明用此代碼註冊後你與朋友各可獲得 100 美元，形式為現金或服務抵免",
-          "caption": "已套用推薦連結的官網訂購頁（美國內華達的範例）。",
+          "caption": "先前促銷期間的截圖：已套用推薦連結的官網訂購頁（美國內華達的範例，價格已不適用）。",
           "objectFit": "contain",
           "aspectRatio": 0.8747
         }
@@ -265,16 +265,16 @@
       ]
     },
     {
-      "heading": "黑色星期五優惠怎麼配合？",
+      "heading": "促銷與推薦獎勵怎麼配合？",
       "paragraphs": [
-        "推薦獎勵是否和黑色星期五優惠同時顯示，依地址而異。請看[黑色星期五訂單怎麼算](/zh-hant/reviews/starlink-black-friday-zh-hant)，再用你的地址查看。",
+        "推薦獎勵與促銷價是兩回事：促銷價顯示在訂單上，推薦抵扣則在付滿兩個完整計費週期後入帳，兩者是否同時出現依地址而異。新客戶活動期間，部分地址的前幾期月費會有折扣，詳見[目前優惠指南](/zh-hant/reviews/starlink-black-friday-zh-hant)，再用你的地址查看。",
         "在馬來西亞的 Max 訂單摘要中，Starlink 顯示每月 RM 235、Hardware Rental 每月 RM 0、Rental Kit (Mini X) RM 0，今日付款 RM 89。若你擔心合約，也可以參考[Starlink 合約與取消指南](/zh-hant/reviews/starlink-cancel-zh-hant)與[Starlink 值得買嗎](/zh-hant/reviews/starlink-worth-it-zh-hant)。"
       ],
       "images": [
         {
           "src": "/images/reviews/starlink/starlink-my-order-summary-max-aluguel.webp",
           "alt": "馬來西亞的 Starlink Max 訂單摘要：每月 RM 235，Hardware Rental 每月 RM 0，Rental Kit (Mini X) RM 0，今日付款 RM 89",
-          "caption": "馬來西亞：Max 方案的訂單摘要，2026 年 11 月 23 日查詢（英文介面範例）。",
+          "caption": "馬來西亞：Max 方案的訂單摘要（英文介面範例）。",
           "objectFit": "portrait",
           "aspectRatio": 0.8154
         }
@@ -290,7 +290,7 @@
     {
       "heading": "常見問題",
       "bullets": [
-        "Starlink 有折扣優惠券嗎？沒有。Starlink 沒有優惠券：透過我們的推薦連結訂閱，滿兩個月後可獲得獎勵，金額依國家而定（例如馬來西亞為 RM180），預設為帳單抵免，推薦人也獲得相同金額。",
+        "Starlink 有折扣優惠券嗎？沒有。Starlink 沒有優惠券：透過我們的推薦連結訂閱，付滿兩個完整計費週期後可獲得獎勵，金額依國家而定（例如馬來西亞為 RM180），預設為帳單抵免，推薦人也獲得相同金額。",
         "Starlink 推薦怎麼運作？在 starlink.com 透過連結下單，確認推薦已套用，啟用設備，並讓符合資格的服務保持有效、按時付款滿兩個完整計費週期。",
         "Starlink 推薦獎勵是多少？金額依你註冊的國家而定，並會顯示在訂購頁。在馬來西亞是 RM180，以現金或服務抵免的形式發放。請以你自己的訂單畫面為準。",
         "Starlink 獎勵何時入帳？說明中心指出，獎勵最早從啟用後 60 天起發放，前提是推薦符合計畫條件。",

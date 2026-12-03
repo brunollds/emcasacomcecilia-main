@@ -27,7 +27,7 @@
   "metaDescription": "Starlink en España: kit en alquiler sin permanencia que se devuelve al cancelar. En México hay plazo de 12 meses. Prueba de 30 días y pasos para cancelar.",
   "publishedAt": "20 de noviembre de 2026",
   "publishedAtISO": "2026-11-20",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -39,8 +39,8 @@
     {
       "heading": "Respuesta rápida",
       "paragraphs": [
-        "Depende del país y del kit. En el pedido que consultamos en Madrid no hay permanencia: el kit va en alquiler, con 0 € de coste inicial y 0 € al mes, y hay que devolverlo si cancelas. En México, en cambio, el kit se compra, y el Standard 4 X del plan Max exige un plazo de 12 meses con una tarifa de rescisión de hasta 4.600 pesos. En ambos casos hay una prueba de 30 días: si cancelas y devuelves el kit en buen estado dentro del plazo, el pedido ofrece el reembolso del kit y del primer mes.",
-        "En tu primera suscripción elegible puedes recibir crédito en la factura. Las referencias de noviembre son 45 € en España y 700 pesos en México. Abre nuestro enlace, confirma el importe en el pedido y mantén el plan activo y al día durante dos ciclos completos."
+        "Depende del país y del kit. En el pedido de Madrid no hay permanencia: el kit va en alquiler, con 0 € de coste inicial y 0 € al mes, y hay que devolverlo si cancelas. En México el kit se compra y el Standard 4 X del plan Max exige un plazo de 12 meses con una tarifa de rescisión de hasta 4.600 pesos; en ambos países hay una prueba de 30 días, con reembolso del kit y del primer mes si cancelas y devuelves el kit en buen estado dentro del plazo.",
+        "En tu primera suscripción elegible puedes recibir crédito en la factura. Las referencias son 45 € en España y 700 pesos en México. Abre nuestro enlace, confirma el importe en el pedido y mantén el plan activo y al día durante dos ciclos completos."
       ],
       "links": [
         {
@@ -53,21 +53,21 @@
     {
       "heading": "España: alquiler y sin permanencia",
       "paragraphs": [
-        "En la pantalla de pedido que leímos el 23 de noviembre de 2026 con una dirección de Madrid, los tres planes llevan el hardware en alquiler, con 0 € de coste inicial y 0 € de cuota mensual del kit. El Residencial 100 Mbps costaba 24,50 € al mes (35 € menos un 30 % de promoción hasta final de noviembre) con el Mini X; el de 200 Mbps, 31,50 € (45 € de base) con un Standard 4; y el Máx., 45,50 € (65 € de base), también con un Standard 4.",
-        "El envío costaba 19 € hoy. La instalación profesional es opcional y costaba 172 € en el 100 y el 200 Mbps, y 0 € en el Máx. La pantalla dice que, si cancelas el servicio, tendrás que devolver el hardware de Starlink en alquiler. No vimos ninguna cláusula de permanencia de 12 meses ni penalización por cancelar."
+        "En la pantalla de pedido de una dirección de Madrid, los tres planes llevan el hardware en alquiler, con 0 € de coste inicial y 0 € de cuota mensual del kit. El Residencial 100 Mbps cuesta 35 € al mes con el Mini X; el de 200 Mbps, 45 € con un Standard 4; y el Máx., 65 €, también con un Standard 4. En campañas para clientes nuevos, algunas direcciones tienen descuento en las primeras mensualidades: mira la [guía de la oferta actual](/es/reviews/starlink-black-friday-oferta).",
+        "El envío cuesta 19 € hoy. La instalación profesional es opcional y cuesta 172 € en el 100 y el 200 Mbps, y 0 € en el Máx. La pantalla dice que, si cancelas el servicio, tendrás que devolver el hardware de Starlink en alquiler. No vimos ninguna cláusula de permanencia de 12 meses ni penalización por cancelar."
       ],
       "images": [
         {
           "src": "/images/reviews/starlink/starlink-es-planos-madrid.webp",
           "alt": "Pantalla de planes de Starlink en Madrid con el 100 Mbps a 24,50 € al mes, el hardware en alquiler a 0 € y la nota sobre devolver el equipo alquilado",
-          "caption": "Madrid, consulta del 23/11/2026: 100 Mbps a 24,50 € al mes y hardware en alquiler a 0 €.",
+          "caption": "Captura de una promoción anterior de Madrid: 100 Mbps a 24,50 € al mes y hardware en alquiler a 0 €.",
           "objectFit": "portrait",
           "aspectRatio": 0.622
         },
         {
           "src": "/images/reviews/starlink/starlink-es-resumen-madrid.webp",
           "alt": "Resumen del pedido de Starlink en Madrid con 35 € menos 10,50 €, el Mini X en alquiler a 0 € y 19 € que se pagan hoy",
-          "caption": "Resumen del pedido en Madrid, consulta del 23/11/2026: 35 € menos 10,50 €, Mini X a 0 € y 19 € hoy.",
+          "caption": "Captura de una promoción anterior, resumen del pedido en Madrid: 35 € menos 10,50 €, Mini X a 0 € y 19 € hoy.",
           "objectFit": "portrait",
           "aspectRatio": 0.726
         }
@@ -82,7 +82,7 @@
       "image": {
         "src": "/images/reviews/starlink/starlink-mx-resumen-12-meses.webp",
         "alt": "Resumen del pedido de Starlink en México con el plan Max, el Standard 4 X con descuento y el aviso de Plazo de 12 meses con tarifa de hasta 4.600 pesos",
-        "caption": "Ciudad de México, consulta del 23/11/2026: Standard 4 X con 12 meses de plazo y rescisión de hasta 4.600 pesos.",
+        "caption": "Captura de una promoción anterior de Ciudad de México: Standard 4 X con 12 meses de plazo y rescisión de hasta 4.600 pesos.",
         "objectFit": "portrait",
         "aspectRatio": 0.4862
       }
@@ -93,7 +93,7 @@
         "La tabla reúne lo que mostró cada pantalla. Es la foto de una dirección en cada país, no una regla para todo el país."
       ],
       "comparisonTable": {
-        "caption": "Valores leídos en la pantalla de pedido de cada dirección; el 30 % de descuento en España llegaba hasta final de noviembre.",
+        "caption": "Valores de la pantalla de pedido de cada dirección, con la mensualidad sin promoción.",
         "headers": [
           "Qué mostró el pedido",
           "España (Madrid)",
@@ -107,7 +107,7 @@
           ],
           [
             "Planes",
-            "100 Mbps a 24,50 €, 200 Mbps a 31,50 € y Máx. a 45,50 €",
+            "100 Mbps a 35 €, 200 Mbps a 45 € y Máx. a 65 €",
             "Solo Residencial Max, a 1.485 pesos más 55 pesos regulatorios"
           ],
           [
@@ -185,13 +185,13 @@
     {
       "heading": "Precio promocional y cambio de plan",
       "paragraphs": [
-        "En los pedidos que leímos, el precio promocional era un 30 % menos sobre la cuota mensual, con vigencia hasta final de noviembre. Starlink avisa en otros mercados que el precio mensual indicado no tiene una duración fija y que puede actualizarse con 30 días de aviso, así que no des por hecho que el promocional dura para siempre. Cancelar o cambiar de plan puede además terminar un precio promocional, así que lee las condiciones de tu pedido antes de cambiar nada."
+        "Cuando hay un precio promocional, es temporal y se aplica a las primeras mensualidades. Starlink avisa en otros mercados que el precio mensual indicado no tiene una duración fija y que puede actualizarse con 30 días de aviso, así que no des por hecho que el precio dura para siempre. Cancelar, pausar o cambiar a un plan no residencial hace perder el precio promocional, así que lee las condiciones de tu pedido antes de cambiar nada."
       ]
     },
     {
       "heading": "Antes de pagar: revisa tu pedido",
       "paragraphs": [
-        "El referido solo cuenta si el pedido nace de un enlace de referido, abierto antes de pagar y en starlink.com. Después del pago, o en un marketplace, no se puede añadir. Abrir el enlace no te compromete a nada: tu dirección muestra cuál de los modelos te toca, y los 30 días cubren la prueba. El crédito llega a la factura tras dos meses de servicio y no rebaja el precio del kit."
+        "El referido solo cuenta si el pedido nace de un enlace de referido, abierto antes de pagar y en starlink.com. Después del pago, o en un marketplace, no se puede añadir. Abrir el enlace no te compromete a nada: tu dirección muestra cuál de los modelos te toca, y los 30 días cubren la prueba. El crédito llega a la factura tras dos ciclos mensuales completos pagados, a confirmar en el pedido, y no rebaja el precio del kit."
       ],
       "checklist": {
         "title": "Antes de pagar",
@@ -214,7 +214,7 @@
     {
       "heading": "Preguntas frecuentes",
       "bullets": [
-        "¿Tiene Starlink cupón de descuento? No. Starlink no tiene cupón: con el enlace de referido de Cecília, quien se suscribe recibe 45 € en España tras dos meses de servicio, como crédito en la factura, y quien lo recomendó recibe el mismo valor.",
+        "¿Tiene Starlink cupón de descuento? No. Starlink no tiene cupón: con el enlace de referido de Cecília, quien se suscribe recibe 45 € en España como crédito en la factura, tras dos ciclos mensuales pagados, y quien lo recomendó recibe el mismo valor.",
         "¿Tiene Starlink permanencia? En el pedido consultado en Madrid, no: el kit iba en alquiler, sin coste inicial ni cuota y sin plazo de 12 meses. En México, el Standard 4 X exige 12 meses. Confirma en el resumen de tu pedido qué condiciones te tocan.",
         "¿Hay que devolver el kit al cancelar? En España, sí: el pedido dice que, si cancelas el servicio, tendrás que devolver el hardware de Starlink en alquiler. Si compras el kit, como en México, lo que cuenta es el plazo de 30 días.",
         "¿Cuánto cuesta cancelar Starlink? En el pedido de Madrid no vimos ninguna penalización. En México, el resumen del Standard 4 X avisa de una tarifa de rescisión anticipada de hasta 4.600 pesos.",

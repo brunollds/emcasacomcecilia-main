@@ -26,7 +26,7 @@
   "metaDescription": "Starlink su starlink.com o da Media World, Unieuro, Euronics e Amazon? Scopri credito da 45 €, noleggio a 0 € e lista ufficiale dei rivenditori.",
   "publishedAt": "24 novembre 2026",
   "publishedAtISO": "2026-11-24",
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -38,7 +38,7 @@
     {
       "heading": "Risposta rapida",
       "paragraphs": [
-        "Per la maggior parte dei nuovi clienti in Italia, ordinare su starlink.com con il link d'invito conviene più che comprare da Media World, Unieuro, DIMO Euronics, Comet o Amazon. Solo il sito ufficiale sblocca il credito in fattura dopo due cicli pagati, offre il noleggio gratuito del kit e gestisce reso e disdetta in 30 giorni."
+        "Per la maggior parte dei nuovi clienti in Italia, ordinare su starlink.com con il link d'invito conviene più che comprare da Media World, Unieuro, DIMO Euronics, Comet o Amazon. Solo il sito ufficiale sblocca il credito di 45 € in fattura dopo due cicli mensili pagati (da confermare nell'ordine), offre il noleggio gratuito del kit e gestisce reso e disdetta in 30 giorni."
       ],
       "links": [
         {
@@ -51,19 +51,19 @@
     {
       "heading": "Cosa cambia davvero tra starlink.com e i negozi",
       "paragraphs": [
-        "Comprare la scatola da Media World, Unieuro, DIMO Euronics o Comet può sembrare più immediato, ma le condizioni commerciali cambiano radicalmente rispetto a starlink.com. Nella nostra verifica su Milano, il sito ufficiale mostrava hardware a noleggio a 0 € e 0 €/mese su tutti e tre i piani residenziali senza vincolo contrattuale: 100 Mbps a 17,50 €/mese per 3 mesi (poi 35 €) con Mini X, 200 Mbps a 22,50 €/mese (poi 45 €) e Max a 32,50 €/mese (poi 65 €) con Standard 4, pagando solo 19 € di spedizione oggi.",
+        "Comprare la scatola da Media World, Unieuro, DIMO Euronics o Comet può sembrare più immediato, ma le condizioni commerciali cambiano radicalmente rispetto a starlink.com. Nella nostra verifica su Milano, il sito ufficiale mostrava hardware a noleggio a 0 € e 0 €/mese su tutti e tre i piani residenziali senza vincolo contrattuale: 100 Mbps a 35 €/mese con Mini X, 200 Mbps a 45 € e Max a 65 € con Standard 4, pagando solo 19 € di spedizione oggi. Nelle campagne per i nuovi clienti, alcuni indirizzi hanno uno sconto sulle prime mensilità: consulta la [guida all'offerta attuale](/it/reviews/starlink-black-friday-offerta).",
         "In negozio invece acquisti il kit a prezzo intero senza accedere al noleggio a 0 € né all'installazione professionale inclusa a 0 € nel piano Max (anziché 172 € opzionali su 100 e 200 Mbps). Un dettaglio decisivo: Amazon Italia non risulta nell'elenco ufficiale dei rivenditori autorizzati Starlink.",
         "Attenzione al funzionamento del bonus: i 45 € di credito d'invito non scontano il totale del carrello al momento del pagamento. Paghi l'importo mostrato su starlink.com e, dopo due cicli mensili completi attivi e pagati in regola, i 45 € arrivano come credito in fattura (o in denaro dove l'account lo prevede)."
       ],
       "image": {
         "src": "/images/reviews/starlink/starlink-it-planos-milao.webp",
         "alt": "Schermata ufficiale di starlink.com per Milano con Residenziale 100 Mbps a 17,50 €/mese e kit a noleggio a 0 €",
-        "caption": "Schermata di Milano su starlink.com: il noleggio a 0 € e le offerte promozionali per indirizzo sono disponibili solo sul sito ufficiale.",
+        "caption": "Schermata di una promozione precedente per Milano su starlink.com: il noleggio a 0 € e le offerte per indirizzo sono disponibili solo sul sito ufficiale.",
         "objectFit": "contain",
         "aspectRatio": 0.6065
       },
       "comparisonTable": {
-        "caption": "Confronto strutturale basato sulle pagine pubbliche e sul centro assistenza starlink.com consultati il 24 novembre 2026, senza prezzi di terzi.",
+        "caption": "Confronto strutturale basato sulle pagine pubbliche e sul centro assistenza starlink.com, senza prezzi di terzi.",
         "headers": [
           "Criterio",
           "starlink.com con link d'invito",
@@ -114,8 +114,8 @@
                 "value": "0 € oggi (da restituire in caso di disdetta)"
               },
               {
-                "label": "Spedizione e piano (poi 35 €/mese)",
-                "value": "19 € oggi; 17,50 €/mese per 3 mesi"
+                "label": "Spedizione e canone mensile (100 Mbps)",
+                "value": "19 € oggi; 35 €/mese"
               },
               {
                 "label": "Credito d'invito dopo 2 cicli pagati",
@@ -135,8 +135,8 @@
                 "value": "0 € oggi (da restituire in caso di disdetta)"
               },
               {
-                "label": "Spedizione e piano (poi 45 €/mese)",
-                "value": "19 € oggi; 22,50 €/mese per 3 mesi"
+                "label": "Spedizione e canone mensile (200 Mbps)",
+                "value": "19 € oggi; 45 €/mese"
               },
               {
                 "label": "Credito d'invito dopo 2 cicli pagati",
@@ -222,7 +222,7 @@
       "image": {
         "src": "/images/reviews/starlink/starlink-order-referral-applied-en.webp",
         "alt": "Schermata d'ordine su starlink.com con l'avviso verde Referral Code Applied per il credito d'invito",
-        "caption": "Avviso verde di conferma dell'invito su starlink.com (schermata di riferimento); compare solo negli ordini sul sito ufficiale.",
+        "caption": "Avviso verde di conferma dell'invito su starlink.com (schermata di una promozione precedente); compare solo negli ordini sul sito ufficiale.",
         "objectFit": "contain",
         "aspectRatio": 0.8747
       }

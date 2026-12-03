@@ -23,11 +23,11 @@
       "initials": "BL"
     }
   ],
-  "description": "Usa nuestro enlace al contratar Starlink. La referencia de noviembre es 45 € en España o 700 pesos en México. Confirma el importe en tu pedido.",
-  "metaDescription": "Usa nuestro enlace al contratar Starlink. La referencia de noviembre es 45 € en España o 700 pesos en México. Confirma el importe en tu pedido.",
+  "description": "Usa nuestro enlace al contratar Starlink. La referencia es 45 € en España o 700 pesos en México. Confirma el importe en tu pedido.",
+  "metaDescription": "Usa nuestro enlace al contratar Starlink. La referencia es 45 € en España o 700 pesos en México. Confirma el importe en tu pedido.",
   "publishedAt": "20 de noviembre de 2026",
   "publishedAtISO": "2026-11-20",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -39,7 +39,7 @@
     {
       "heading": "Respuesta rápida",
       "paragraphs": [
-        "En tu primera suscripción elegible puedes recibir crédito en la factura. Las referencias de noviembre son 45 € en España y 700 pesos en México. Abre nuestro enlace, confirma el importe en el pedido y mantén el plan activo y al día durante dos ciclos completos."
+        "En tu primera suscripción elegible puedes recibir crédito en la factura. Las referencias son 45 € en España y 700 pesos en México. Abre nuestro enlace, confirma el importe en el pedido y mantén el plan activo y al día durante dos ciclos completos."
       ],
       "links": [
         {
@@ -54,17 +54,17 @@
       "paragraphs": [
         "Si entras en starlink.com por tu cuenta, el equipo y la mensualidad cuestan lo mismo que con el enlace. La diferencia son los 45 € que dejarías sin cobrar. El crédito no baja el precio del kit el día del pedido: llega a tu factura después de dos ciclos mensuales completos y pagados.",
         "Las cifras de abajo salen de direcciones de referencia. En tu dirección, el precio, el kit y las condiciones pueden ser otros, y solo el pedido los muestra.",
-        "La referencia de 700 pesos en México figura en el relevamiento de noviembre de SatNet Watch. El importe de tu pedido es el que cuenta."
+        "La referencia de 700 pesos en México figura en el relevamiento de SatNet Watch. El importe de tu pedido es el que cuenta."
       ],
       "image": {
         "src": "/images/reviews/starlink/starlink-es-planos-madrid.webp",
         "alt": "Página de pedido de Starlink para Madrid con el plan Residencial de 100 Mbps a 24,50 € al mes, 0 € de hardware y el aviso de devolver el kit alquilado",
-        "caption": "Madrid: pestañas de planes del pedido, consulta del 23 de noviembre de 2026.",
+        "caption": "Captura de una promoción anterior de Madrid: pestañas de planes del pedido.",
         "objectFit": "portrait",
         "aspectRatio": 0.622
       },
       "comparisonTable": {
-        "caption": "Precios leídos en starlink.com el 23 de noviembre de 2026, sin completar ninguna compra. Incluyen la promoción del 30 %; Starlink indica que el precio mensual no tiene duración fija y puede cambiar con 30 días de aviso. El crédito no es un descuento al pagar: llega tras dos ciclos completos.",
+        "caption": "Precios sin promoción, leídos en starlink.com en direcciones de referencia, sin completar ninguna compra. Starlink indica que el precio mensual no tiene duración fija y puede cambiar con 30 días de aviso. El crédito no es un descuento al pagar: llega tras dos ciclos completos.",
         "headers": [
           "Escenario leído en starlink.com",
           "Sin enlace de referido",
@@ -74,21 +74,21 @@
         "rows": [
           [
             "España, Residencial 100 Mbps (Madrid)",
-            "24,50 €/mes (35 € sin promoción), 0 € de alquiler, 19 € hoy",
+            "35 €/mes, 0 € de alquiler, 19 € hoy",
             "Mismo pedido + 45 € de crédito tras 2 ciclos pagados",
-            "Casi 2 meses del plan de 100 Mbps y más del doble del envío"
+            "Más de 1 mes del plan de 100 Mbps y más del doble del envío"
           ],
           [
             "España, Residencial 200 Mbps (Madrid)",
-            "31,50 €/mes (45 €), 0 € de alquiler",
+            "45 €/mes, 0 € de alquiler",
             "Mismo pedido + 45 € de crédito",
-            "Más de 1 mes del plan de 200 Mbps"
+            "Una mensualidad del plan de 200 Mbps"
           ],
           [
             "España, Residencial Máx. (Madrid)",
-            "45,50 €/mes (65 €), 0 € de alquiler",
+            "65 €/mes, 0 € de alquiler",
             "Mismo pedido + 45 € de crédito",
-            "Casi 1 mes del plan Máx."
+            "Más de la mitad de una mensualidad del plan Máx."
           ],
           [
             "México (CDMX), Residencial Max",
@@ -109,8 +109,8 @@
                 "value": "0 €, se devuelve si cancelas"
               },
               {
-                "label": "Mensualidad con la promoción",
-                "value": "24,50 €/mes"
+                "label": "Mensualidad del plan",
+                "value": "35 €/mes"
               },
               {
                 "label": "Crédito de referido tras 2 ciclos pagados",
@@ -119,7 +119,7 @@
               }
             ],
             "totalLabel": "Crédito frente a la mensualidad",
-            "totalValue": "Casi 2 mensualidades cubiertas",
+            "totalValue": "Una mensualidad y 10 € más",
             "note": "Pagas lo mismo que en la web y mantienes los 30 días de prueba."
           },
           {
@@ -130,8 +130,8 @@
                 "value": "0 €, se devuelve si cancelas"
               },
               {
-                "label": "Mensualidad con la promoción",
-                "value": "31,50 €/mes"
+                "label": "Mensualidad del plan",
+                "value": "45 €/mes"
               },
               {
                 "label": "Crédito de referido tras 2 ciclos pagados",
@@ -140,7 +140,7 @@
               }
             ],
             "totalLabel": "Crédito frente a la mensualidad",
-            "totalValue": "Más de 1 mes cubierto",
+            "totalValue": "Una mensualidad cubierta",
             "note": "Hoy se pagan 19 € de envío; el crédito llega después, no en la cesta."
           },
           {
@@ -265,15 +265,15 @@
       ]
     },
     {
-      "heading": "¿Y la oferta de Black Friday?",
+      "heading": "Promociones y el crédito del referido",
       "paragraphs": [
-        "En España, el pedido que consultamos mostraba un 30 % de descuento en los planes de servicio, para contratar antes del 30 de noviembre. Mira el [cálculo del Black Friday de Starlink](/es/reviews/starlink-black-friday-oferta) y comprueba la oferta de tu dirección.",
-        "En el resumen del pedido de Madrid con el plan de 100 Mbps, Starlink mostró 35 € menos 10,50 € (30 %), el kit Mini X alquilado a 0 € y 19 € a pagar hoy. Si lo que te preocupa es la permanencia, lee la [guía de permanencia y cancelación de Starlink](/es/reviews/starlink-permanencia-cancelar) y [si Starlink merece la pena](/es/reviews/starlink-vale-la-pena)."
+        "En campañas para clientes nuevos, algunas direcciones tienen descuento en las primeras mensualidades. Mira la [guía de la oferta actual](/es/reviews/starlink-black-friday-oferta) para saber qué vale en tu dirección.",
+        "El crédito del referido y el descuento son cosas separadas: el crédito entra en la factura tras dos ciclos pagados y el descuento aparece en el pedido. Si lo que te preocupa es la permanencia, lee la [guía de permanencia y cancelación de Starlink](/es/reviews/starlink-permanencia-cancelar) y [si Starlink merece la pena](/es/reviews/starlink-vale-la-pena)."
       ],
       "image": {
         "src": "/images/reviews/starlink/starlink-es-resumen-madrid.webp",
         "alt": "Resumen del pedido de Starlink para Madrid: 35 € menos 10,50 €, kit Mini X a 0 € y 19 € a pagar hoy",
-        "caption": "Madrid: resumen del pedido del plan Residencial de 100 Mbps, consulta del 23 de noviembre de 2026.",
+        "caption": "Captura de una promoción anterior: resumen del pedido de Madrid del plan Residencial de 100 Mbps.",
         "objectFit": "portrait",
         "aspectRatio": 0.726
       }
@@ -288,7 +288,7 @@
     {
       "heading": "Preguntas frecuentes",
       "bullets": [
-        "¿Tiene Starlink un cupón de descuento? No. Starlink no tiene cupón: con el enlace de referido de Cecília, quien se suscribe recibe 45 € en España tras dos meses de suscripción, como crédito en la factura, y quien invitó recibe el mismo valor.",
+        "¿Tiene Starlink un cupón de descuento? No. Starlink no tiene cupón: con el enlace de referido de Cecília, quien se suscribe recibe 45 € en España como crédito en la factura, tras dos ciclos mensuales pagados, y quien invitó recibe el mismo valor.",
         "¿Cómo funciona el referido de Starlink? Haz el pedido en starlink.com a través del enlace. Comprueba el referido aplicado, activa el kit y mantén el servicio elegible al día durante dos ciclos mensuales completos.",
         "¿Cuánto vale el referido de Starlink? Depende del país y aparece en tu pedido. Compruébalo antes de pagar.",
         "¿Cuándo llega la recompensa de Starlink? El centro de ayuda indica que la emisión puede empezar a partir de 60 días desde la activación, si el referido cumple las condiciones del programa.",

@@ -26,7 +26,7 @@
   "metaDescription": "Buy Starlink on starlink.com or at Best Buy, Amazon and Currys? See where $100 US or £40 UK bill credit, $0 rental and 30-day returns apply.",
   "publishedAt": "November 24, 2026",
   "publishedAtISO": "2026-11-24",
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -38,7 +38,7 @@
     {
       "heading": "Quick answer",
       "paragraphs": [
-        "For most new subscribers, ordering directly on starlink.com via a referral link beats buying at Best Buy, Home Depot, Amazon, Walmart, Currys or John Lewis. Only the official site unlocks the referral bill credit after two paid cycles, offers free hardware rental at eligible addresses and keeps returns and cancellation in one 30-day flow."
+        "For most new subscribers, ordering directly on starlink.com via a referral link beats buying at Best Buy, Home Depot, Amazon, Walmart, Currys or John Lewis. Only the official site unlocks the referral bill credit ($100 in the US, £40 in the UK) after two full paid billing cycles, to be confirmed on your order, offers free hardware rental at eligible addresses and keeps returns and cancellation in one 30-day flow."
       ],
       "links": [
         {
@@ -51,19 +51,19 @@
     {
       "heading": "What actually changes between starlink.com and retail stores",
       "paragraphs": [
-        "Walking into Best Buy, Home Depot, Lowe's or Currys—or ordering on Amazon—feels familiar, yet the financial terms differ sharply from ordering directly on starlink.com. On the official US order page we checked for Nevada, all three Residential tiers (100 Mbps at $38.50/mo, 200 Mbps at $59.50/mo and Max at $91/mo under the 30% promo) came with $0 upfront hardware and $0 monthly kit rental, leaving only $20 plus taxes due today (plus optional $99 professional installation on 100 Mbps, already $0 on 200 Mbps and Max).",
-        "In the UK (Westminster, London), starlink.com likewise offered £0 upfront and £0/mo hardware rental across 100 Mbps (£40/mo), 200 Mbps (£60/mo) and Max (£80/mo), with £19 shipping due today. At retail stores, by contrast, you buy the physical hardware outright at the store price without access to the $0 / £0 rental flow—and without the referral reward.",
+        "Walking into Best Buy, Home Depot, Lowe's or Currys—or ordering on Amazon—feels familiar, yet the financial terms differ sharply from ordering directly on starlink.com. The address you enter sets the kit and plan price. In campaigns for new customers, some addresses get a discount on the first monthly bills; see our [current offer guide](/en/reviews/starlink-black-friday-deal). On the official US order page we checked for Carson City, Nevada, all three Residential tiers (100 Mbps at $55/mo, 200 Mbps at $85/mo and Max at $130/mo) came with $0 upfront hardware and $0 monthly kit rental, leaving only $21.52 due today (plus optional professional installation: $99 on 100 Mbps, $49 on 200 Mbps and $0 on Max).",
+        "In the UK (Exeter), starlink.com likewise offered £0 upfront and £0/mo hardware rental across 100 Mbps (£40/mo), 200 Mbps (£60/mo) and Max (£80/mo), with £19 due today. At retail stores, by contrast, you buy the physical hardware outright at the store price without access to the $0 / £0 rental flow—and without the referral reward.",
         "One key detail: the $100 US (or £40 UK) referral reward never reduces the checkout price of a kit. It lands as an invoice credit (or cash where eligible) only after your subscription stays active and paid on time for two full monthly billing cycles."
       ],
       "image": {
         "src": "/images/reviews/starlink/starlink-us-planos-nevada-100mbps.webp",
         "alt": "Official Starlink Nevada order screen showing Residential 100 Mbps at $38.50/mo with $0 upfront rental hardware",
-        "caption": "Nevada order screen on starlink.com: $0 upfront hardware rental and regional plan pricing appear only on the official checkout.",
+        "caption": "Order screen from an earlier promotion in Nevada: $0 upfront hardware rental and local plan pricing appear only on the official checkout.",
         "objectFit": "contain",
         "aspectRatio": 0.7159
       },
       "comparisonTable": {
-        "caption": "Structural comparison based on starlink.com public order screens and help center rules checked on November 24, 2026; no third-party store prices cited.",
+        "caption": "Structural comparison based on starlink.com public order screens and help center rules; no third-party store prices cited.",
         "headers": [
           "Factor",
           "starlink.com via referral link",
@@ -84,7 +84,7 @@
             "No"
           ],
           [
-            "Professional installation option / $0 on 200+ & Max (US) or Max (UK; £74 on 200 Mbps)",
+            "Professional installation option: $0 on Max and $49 on 200 Mbps (US); £74 on 100 and 200 Mbps, free on Max (UK)",
             "Included or selectable right in checkout",
             "Not bundled with the retail box",
             "No"
@@ -110,12 +110,12 @@
             "label": "starlink.com US (100 Mbps) + link",
             "lines": [
               {
-                "label": "Starlink V5 + Router Mini rental (Nevada)",
+                "label": "Starlink V5 rental (Carson City)",
                 "value": "$0 upfront, return hardware if you cancel"
               },
               {
-                "label": "Shipping & service plan (standard $55/mo)",
-                "value": "$20 + taxes today; $38.50/mo promo"
+                "label": "Shipping & service plan (100 Mbps)",
+                "value": "$21.52 today; $55/mo"
               },
               {
                 "label": "Referral credit after 2 paid cycles",
@@ -124,14 +124,14 @@
               }
             ],
             "totalLabel": "What you pay on the order",
-            "totalValue": "$20 + taxes today; after 2 paid cycles, $100 returns as bill credit",
+            "totalValue": "$21.52 today; after 2 paid cycles, $100 returns as bill credit",
             "note": "The $100 reward is credited after two paid monthly cycles; it does not discount the day-one checkout."
           },
           {
             "label": "starlink.com UK (100 Mbps) + link",
             "lines": [
               {
-                "label": "Mini Rental + Router Mini (London)",
+                "label": "Standard 4 rental (Exeter)",
                 "value": "£0 upfront, return hardware if you cancel"
               },
               {
@@ -205,7 +205,7 @@
       "checklist": {
         "title": "Five checks before paying for your Starlink kit",
         "items": [
-          "I entered my service address on starlink.com via the referral link to check $0 rental and local promo pricing before browsing stores.",
+          "I entered my service address on starlink.com via the referral link to check $0 rental and the monthly price at my address before browsing stores.",
           "I confirmed the green Referral Code Applied badge appeared on the order summary before entering payment details.",
           "If buying at Walmart, Amazon or another marketplace, I verified the seller is the official Starlink shop on the authorized list.",
           "I rejected any used or open-box dish without proof that the previous owner released it after the 90- or 120-day transfer lock.",
@@ -222,7 +222,7 @@
       "image": {
         "src": "/images/reviews/starlink/starlink-order-referral-applied-en.webp",
         "alt": "Official starlink.com order screen showing the green Referral Code Applied confirmation badge and $100 reward notice",
-        "caption": "Green Referral Code Applied confirmation on starlink.com; this tracking badge exists only on the official checkout.",
+        "caption": "Capture from an earlier promotion: green Referral Code Applied confirmation on starlink.com; this tracking badge exists only on the official checkout.",
         "objectFit": "contain",
         "aspectRatio": 0.8747
       }

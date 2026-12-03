@@ -27,7 +27,7 @@
   "metaDescription": "Is Starlink worth it with local fiber nearby? Compare US/UK monthly plans, $0 rental kit, unstable fiber as a reason to switch or add backup internet.",
   "publishedAt": "November 20, 2026",
   "publishedAtISO": "2026-11-20",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -39,7 +39,7 @@
     {
       "heading": "Quick answer",
       "paragraphs": [
-        "Yes, [Starlink](/en/coupons/starlink) is worth it where no stable connection reaches you, and also where fiber exists but keeps dropping or delivers far less than advertised. We subscribed ourselves as an alternative and backup to our unstable fiber. If your fiber is genuinely stable, it usually wins on price and latency. The Nevada offer we checked listed a $0 rental kit, $20 plus taxes due upfront, and 30 days to try and return it.",
+        "Yes, [Starlink](/en/coupons/starlink) is worth it where no stable connection reaches you, and also where fiber exists but keeps dropping or delivers far less than advertised. We subscribed ourselves as an alternative and backup to our unstable fiber. If your fiber is genuinely stable, it usually wins on price and latency. The Carson City, Nevada order page we checked listed a $0 rental kit, $21.52 due today and 30 days to try and return it.",
         "New customers can get a $100 bill credit in the US or £40 in the UK after two full paid cycles, not as a kit discount. Open our referral link, confirm the reward on your order before paying, and keep your subscription active and paid."
       ],
       "links": [
@@ -53,53 +53,53 @@
     {
       "heading": "What the plans cost",
       "paragraphs": [
-        "On November 23, 2026 we read the public order page for an address in Nevada and, for comparison, one in London. In Nevada, all three residential plans came with rental hardware ($0 upfront, $0 a month), 30% off the service in select areas and about $20 plus taxes due today. The page says the monthly price has no fixed duration and that Starlink may update pricing with 30 days’ notice."
+        "We read the public order pages for an address in Carson City, Nevada and, for comparison, one in Exeter, England. The monthly prices below are the regular ones, with no promotion. In Carson City, all three residential plans came with rental hardware ($0 upfront, $0 a month) and $21.52 due today. The page says the monthly price has no fixed duration and that Starlink may update pricing with 30 days’ notice. In campaigns for new customers, some addresses get a discount on the first monthly bills; see our [current offer guide](/en/reviews/starlink-black-friday-deal)."
       ],
       "comparisonTable": {
         "headers": [
           "Plan",
-          "Per month with the offer",
-          "Standard price",
+          "Per month",
+          "12 months of service",
           "Rental kit",
           "Professional installation"
         ],
         "rows": [
           [
-            "Nevada, Residential 100 Mbps",
-            "$38.50",
+            "Carson City, Residential 100 Mbps",
             "$55",
+            "$660",
             "Starlink V5 + Router Mini, $0",
             "$99, optional"
           ],
           [
-            "Nevada, Residential 200 Mbps",
-            "$59.50",
+            "Carson City, Residential 200 Mbps",
             "$85",
-            "Starlink V4 + Router 4, $0",
-            "$0"
+            "$1,020",
+            "Standard 4 X, $0",
+            "$49"
           ],
           [
-            "Nevada, Max",
-            "$91",
+            "Carson City, Max",
             "$130",
+            "$1,560",
             "Standard 4 X, $0",
             "$0"
           ],
           [
-            "London, 100 / 200 / Max",
+            "Exeter, 100 / 200 / Max",
             "£40 / £60 / £80",
-            "Same, no promotion shown",
-            "Rental kit, £0",
+            "£480 / £720 / £960",
+            "Standard 4 rental, £0",
             "£74 optional on 100 and 200; free on Max"
           ]
         ],
-        "caption": "Monthly prices as shown on the order pages, before taxes and any referral reward. Nevada’s 30% offer was listed through November 30; the London page showed no promotion."
+        "caption": "Regular monthly prices, with no promotion, as shown on the order pages, before taxes and any referral reward. The 12-month column is the monthly price times 12."
       },
       "simulator": {
         "title": "Simulator: what each scenario asks for",
         "scenarios": [
           {
-            "label": "US 100 Mbps (Nevada)",
+            "label": "US 100 Mbps (Carson City)",
             "lines": [
               {
                 "label": "Rental kit: Starlink V5 + Router Mini",
@@ -107,28 +107,28 @@
                 "highlight": true
               },
               {
-                "label": "Monthly price with 30% off",
-                "value": "$38.50"
+                "label": "Monthly price",
+                "value": "$55"
               },
               {
-                "label": "Standard monthly price",
-                "value": "$55"
+                "label": "12 months of service",
+                "value": "$660"
               }
             ],
-            "totalLabel": "Due today (shipping + taxes)",
-            "totalValue": "$20 + taxes",
+            "totalLabel": "Due today",
+            "totalValue": "$21.52",
             "note": "Return the rental if you cancel. You have 30 days to try it."
           },
           {
-            "label": "US Max (Nevada)",
+            "label": "US Max (Carson City)",
             "lines": [
               {
                 "label": "Rental kit: Standard 4 X",
                 "value": "$0 upfront, $0 a month"
               },
               {
-                "label": "Monthly price with 30% off",
-                "value": "$91"
+                "label": "Monthly price",
+                "value": "$130"
               },
               {
                 "label": "Professional installation",
@@ -136,15 +136,15 @@
                 "highlight": true
               }
             ],
-            "totalLabel": "Due today (shipping + taxes)",
-            "totalValue": "$20 + taxes",
-            "note": "The standard price after the offer is $130 a month, with no fixed duration."
+            "totalLabel": "Due today",
+            "totalValue": "$21.52",
+            "note": "The monthly price has no fixed duration, and Starlink may change it with 30 days’ notice."
           },
           {
-            "label": "UK 100 Mbps (London)",
+            "label": "UK 100 Mbps (Exeter)",
             "lines": [
               {
-                "label": "Rental kit: Mini Rental + Router Mini",
+                "label": "Rental kit: Standard 4",
                 "value": "£0",
                 "highlight": true
               },
@@ -157,20 +157,20 @@
                 "value": "£74"
               }
             ],
-            "totalLabel": "Due today (shipping)",
+            "totalLabel": "Due today",
             "totalValue": "£19",
             "note": "No contracts. Return the kit if you cancel."
           }
         ]
       },
       "postParagraphs": [
-        "The 200 Mbps plan is the one many comparisons skip. At $59.50 in Nevada it includes professional installation at $0, while the optional installation on 100 Mbps costs $99. The promotional price has no stated duration, so do not multiply it by 12 without checking your own order.",
-        "Work out the cost before any reward. Through our referral link, Starlink gives US$ 100 in the US and £ 40 in the UK after two months of subscription, as credit on the bill. See the [Starlink referral page](/en/coupons/starlink)."
+        "The 200 Mbps plan is the one many comparisons skip. In Carson City it costs $85 a month, and professional installation is $49, against $99 on the 100 Mbps plan. Max is the only plan with $0 installation. The monthly price has no stated duration, so do not assume it stays the same for 12 months without checking your own order.",
+        "Work out the cost before any reward. Through our referral link, Starlink gives US$ 100 in the US and £ 40 in the UK as a credit on the bill, after two full paid billing cycles. Confirm it on your order. See the [Starlink referral page](/en/coupons/starlink)."
       ],
       "image": {
         "src": "/images/reviews/starlink/starlink-us-planos-nevada-100mbps.webp",
         "alt": "Starlink residential order screen for Nevada showing the 100 Mbps, 200 Mbps and Max tabs and $0 hardware rental",
-        "caption": "Official order screen in Nevada, checked on November 23, 2026: 100 Mbps at $38.50 a month and a $0 rental kit.",
+        "caption": "Order screen from an earlier promotion: Residential 100 Mbps in Nevada with a $0 rental kit.",
         "objectFit": "portrait",
         "aspectRatio": 0.7159
       }
@@ -245,7 +245,7 @@
       "heading": "Rental kit and leaving",
       "paragraphs": [
         "The kit on the order pages we read is a rental, and you have to return it if you cancel. The US page says there is no fixed duration and that prices can change with 30 days’ notice; the UK page says no contracts. In both, the 30-day window lets you cancel and return the kit.",
-        "Opening the order costs nothing: prices, discounts and availability only appear once you enter your address on starlink.com. The referral only counts when the order is placed through a referral link, before you pay, on starlink.com, and not on a marketplace. The [contract, cancellation and refund guide](/en/reviews/starlink-contract-cancel-refund) covers the return rules."
+        "Opening the order costs nothing: prices and availability only appear once you enter your address on starlink.com. The referral only counts when the order is placed through a referral link, before you pay, on starlink.com, and not on a marketplace. The [contract, cancellation and refund guide](/en/reviews/starlink-contract-cancel-refund) covers the return rules."
       ],
       "links": [
         {
@@ -258,19 +258,19 @@
     {
       "heading": "Practical, contract and support limitations",
       "paragraphs": [
-        "Hardware return rules and non-fixed monthly pricing are Starlink’s main contractual limits after the 30-day trial window. On the Nevada and London order pages we read, there is no 12-month contract, but the kit is a rental you must return undamaged if you cancel. Promotional monthly rates also have no fixed duration or permanent price lock, so save a screenshot of your order summary before paying to compare with every bill.",
+        "Hardware return rules and non-fixed monthly pricing are Starlink’s main contractual limits after the 30-day trial window. On the Carson City and Exeter order pages we read, there is no 12-month contract, but the kit is a rental you must return undamaged if you cancel. The monthly price also has no fixed duration or permanent price lock, so save a screenshot of your order summary before paying to compare with every bill.",
         "On support and daily operation, there are clear practical constraints as well. Support tickets, billing disputes and kit returns are handled digitally through your Starlink account on the website or in the app, so keep your order number, cancellation date and case number if an invoice differs from your order. In operation, the dish requires an unobstructed view of the sky and drops out when branches or roofs block it, slows down temporarily in very heavy rain or storms, and stops during power cuts unless backed by a UPS or portable power station. For customer feedback on billing and support, see [our reading of Starlink on Trustpilot](/en/reviews/starlink-trustpilot-reviews)."
       ]
     },
     {
       "heading": "Frequently asked questions",
       "bullets": [
-        "Does Starlink have a discount coupon? No. Starlink has no coupon: through Cecília's referral link, the person who subscribes gets US$ 100 in the US (£ 40 in the UK) after two months of subscription, as credit on the bill, and the person who referred gets the same amount.",
+        "Does Starlink have a discount coupon? No. Starlink has no coupon: through Cecília's referral link, the person who subscribes gets US$ 100 in the US (£ 40 in the UK) as credit on the bill, after two full paid billing cycles, and the person who referred gets the same amount.",
         "Is Starlink worth it in a city? Yes, where local fiber drops often or delivers far below what you pay for, as long as you have open sky (that was our case); if your current fiber is cheap and stable, it tends to win on cost.",
         "Is Starlink better than fiber? On peak speed and latency, healthy fiber usually has the edge. On continuity against local outages and cables cut in the street, Starlink helps because it is a route independent of the local provider.",
         "Is Starlink good for gaming? Test the latency and the interruptions at your own address. The typical range Starlink publishes is a general reference.",
         "Is Starlink unlimited? Starlink advertises unlimited data on residential plans. Check the speed limits of the plan shown on your order.",
-        "How much does Starlink cost per month? In Nevada, Residential 100 Mbps was $38.50, 200 Mbps was $59.50 and Max was $91 a month with the offer; the standard prices are $55, $85 and $130. In London they were £40, £60 and £80. The price changes with the address.",
+        "How much does Starlink cost per month? In Carson City, Residential 100 Mbps is $55, 200 Mbps is $85 and Max is $130 a month, with no promotion. In Exeter they are £40, £60 and £80. The price changes with the address.",
         "Can I use Starlink as a backup for my fiber? Yes. With a Dual-WAN router with failover, Starlink takes over when the fiber drops; without one, you can switch networks by hand. Check Starlink support for what your model needs for bypass mode."
       ]
     }

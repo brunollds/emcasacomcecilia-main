@@ -27,7 +27,7 @@
   "metaDescription": "Starlink on Trustpilot: a 1.6 TrustScore from 879 reviews on an unclaimed profile. See what recent one-star and five-star reviews say.",
   "publishedAt": "November 20, 2026",
   "publishedAtISO": "2026-11-20",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -189,7 +189,7 @@
         {
           "src": "/images/reviews/starlink/starlink-us-planos-nevada-100mbps.webp",
           "alt": "Starlink plans screen for Nevada, United States: Residential 100 Mbps at $38.50 a month, with the V5 dish and Router Mini at $0 as a rental",
-          "caption": "Nevada, 100 Mbps plan: monthly price, the $0 rental kit and the note to return the rented hardware. The kind of screen worth saving. Read on November 23, 2026.",
+          "caption": "Nevada, 100 Mbps plan: monthly price, the $0 rental kit and the note to return the rented hardware. Capture from an earlier promotion; it is the kind of screen worth saving.",
           "objectFit": "portrait",
           "aspectRatio": 0.7159
         },
@@ -228,7 +228,7 @@
       "paragraphs": [
         "Before you subscribe, check the site and the terms. How to recognize the official site and the look-alike profiles is in [is Starlink legit?](/en/reviews/is-starlink-legit).",
         "Opening the order commits you to nothing: plan, price, availability and contract terms only show after you enter your address. Starlink’s 30-day policy describes a refund if you cancel and return the kit undamaged within that window, as stated on your order; on a subsidized kit with a contract, check whether a fee applies after the 30 days.",
-        "The [Starlink referral](/en/coupons/starlink) page has the link and the program rules. A referral is not a coupon: the reward arrives as a bill credit after two months of subscription, and the Priority, Enterprise and Commercial plans do not earn it."
+        "The [Starlink referral](/en/coupons/starlink) page has the link and the program rules. A referral is not a coupon: the reward arrives as a bill credit after two full paid billing cycles, and the Priority, Enterprise and Commercial plans do not earn it."
       ],
       "emphasis": "On the numbers in the table, for anyone who has no good internet option at their address, subscribing is reasonable once plan, kit, tax and contract are checked on starlink.com for that address, because the 1.6 reflects support, billing and price complaints more than signal quality.",
       "links": [
@@ -242,7 +242,7 @@
     {
       "heading": "Frequently asked questions",
       "bullets": [
-        "Does Starlink have a discount code? No. Starlink has no coupon: through Cecília’s referral link, a new subscriber receives US$ 100 in the United States (£ 40 in the United Kingdom) after two months of subscription, as a credit on the bill, and the person who referred gets the same amount.",
+        "Does Starlink have a discount code? No. Starlink has no coupon: through Cecília’s referral link, a new subscriber receives US$ 100 in the United States (£ 40 in the United Kingdom) as a credit on the bill, after two full paid billing cycles, and the person who referred gets the same amount.",
         "What is Starlink’s score on Trustpilot? The starlink.com profile has a TrustScore of 1.6 from 879 reviews, and 71% of them are one star.",
         "Why is the score so low? The profile is unclaimed, with no paid plan, no review invitations and no replies from the company, so it gathers mostly people who had a problem. In our reading of the 40 most recent one-star reviews, support, dropped connections, price increases and billing led the complaints.",
         "Which Starlink profile should I check? Look for the profile whose domain is starlink.com. Others use the name with different domains.",

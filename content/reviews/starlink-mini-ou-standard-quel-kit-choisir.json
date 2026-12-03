@@ -26,7 +26,7 @@
   "metaDescription": "Starlink Mini ou Standard 4 X : comparez Wi-Fi 5 vs Wi-Fi 6, 25-40 W vs 75-100 W sur onduleur, location à 0 € selon le forfait et parrainage de 45 €.",
   "publishedAt": "24 novembre 2026",
   "publishedAtISO": "2026-11-24",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -38,7 +38,7 @@
     {
       "heading": "Réponse rapide",
       "paragraphs": [
-        "[Starlink](/fr/coupons/starlink) Mini (Mini X) convient aux installations simples, à la faible consommation sur onduleur ou batterie et aux petits logements. Le kit Standard (Standard 4 X, que Starlink appelle aussi V4, avec Router 3) l'emporte sur la portée Wi-Fi 6 et les ports filaires. Les deux kits donnent droit au crédit de parrainage sur starlink.com. Découvrez ci-dessous quel forfait livre chaque antenne."
+        "[Starlink](/fr/coupons/starlink) Mini (Mini X) convient aux installations simples, à la faible consommation sur onduleur ou batterie et aux petits logements. Le kit Standard (Standard 4 X, que Starlink appelle aussi V4, avec Router 3) l'emporte sur la portée Wi-Fi 6 et les ports filaires. Les deux kits donnent droit au crédit de parrainage de 45 € sur starlink.com, versé après deux cycles mensuels payés et à confirmer sur la commande. Découvrez ci-dessous quel forfait livre chaque antenne."
       ],
       "links": [
         {
@@ -52,42 +52,42 @@
       "heading": "Où chaque kit apparaît dans la commande en France",
       "paragraphs": [
         "Sur la commande résidentielle en France, vous ne choisissez pas l'antenne isolément : le matériel livré dépend directement du forfait sélectionné.",
-        "Lors de notre consultation pour une adresse à Paris, les trois forfaits utilisent du matériel loué à 0 € (0 € à la commande et 0 € par mois, 19 € de livraison aujourd'hui, sans durée minimale fixe, à renvoyer en cas d'annulation). Le forfait 100 Mbit/s (24,50 €/mois, tarif de base 35 € avec 30 % de remise jusqu'à la fin novembre ; installation pro facultative à 172 €) est livré avec le Mini X.",
-        "En passant au forfait 200 Mbit/s (31,50 €/mois, base 45 €, installation facultative à 172 €) ou au forfait Max (45,50 €/mois, base 65 €, installation pro offerte à 0 €), le matériel bascule automatiquement sur le kit Standard 4. La prime de parrainage de 45 € en France s'applique indifféremment sur les deux matériels."
+        "Lors de notre consultation pour une adresse à Guéret (place Bonnyaud), les trois forfaits utilisent du matériel loué à 0 € (0 € à la commande et 0 € par mois, 19 € de livraison aujourd'hui, sans durée minimale fixe, à renvoyer en cas d'annulation). Le forfait 100 Mbit/s (35 €/mois, sans promotion ; installation pro facultative à 172 €) est livré avec le Mini X. Lors des campagnes pour nouveaux clients, certaines adresses bénéficient d'une réduction sur les premières mensualités : consultez le [guide de l'offre actuelle](/fr/reviews/starlink-black-friday-offre).",
+        "En passant au forfait 200 Mbit/s (45 €/mois, installation facultative à 172 €) ou au forfait Max (65 €/mois, installation pro offerte à 0 €), le matériel bascule automatiquement sur le kit Standard 4. La prime de parrainage de 45 € en France s'applique indifféremment sur les deux matériels."
       ],
       "comparisonTable": {
-        "caption": "Pages de commande publiques consultées le 23/11/2026 pour Paris. Les offres peuvent varier selon l'adresse.",
+        "caption": "Pages de commande publiques pour Guéret, sans promotion. Les offres peuvent varier selon l'adresse.",
         "headers": [
-          "Forfait résidentiel (Paris)",
+          "Forfait résidentiel (Guéret)",
           "Kit inclus dans la commande",
           "Tarif matériel et conditions",
-          "Mensualité affichée"
+          "Mensualité sans promotion"
         ],
         "rows": [
           [
             "100 Mbit/s",
             "Mini X (installation pro 172 € facultative)",
             "Location 0 €, sans durée fixe (à renvoyer si résiliation)",
-            "24,50 € (base 35 €)"
+            "35 €"
           ],
           [
             "200 Mbit/s",
             "Standard 4 (installation pro 172 € facultative)",
             "Location 0 €, sans durée fixe (à renvoyer si résiliation)",
-            "31,50 € (base 45 €)"
+            "45 €"
           ],
           [
             "Max",
             "Standard 4 (installation pro offerte 0 €)",
             "Location 0 €, sans durée fixe (à renvoyer si résiliation)",
-            "45,50 € (base 65 €)"
+            "65 €"
           ]
         ]
       },
       "image": {
         "src": "/images/reviews/starlink/starlink-fr-planos-paris.webp",
         "alt": "Page des forfaits Starlink à Paris montrant le 100 Mbit/s à 24,50 € par mois avec le matériel Mini X loué à 0 €",
-        "caption": "Commande à Paris : le forfait 100 Mbit/s associe le Mini X à la location à 0 € sans engagement de durée.",
+        "caption": "Capture d'une promotion antérieure à Paris : le forfait 100 Mbit/s associe le Mini X à la location à 0 € sans engagement de durée.",
         "objectFit": "contain",
         "aspectRatio": 0.5909
       }
@@ -196,8 +196,8 @@
                 "value": "0 € (à renvoyer en cas d'annulation)"
               },
               {
-                "label": "Mensualité affichée (Paris)",
-                "value": "24,50 €/mois (base 35 €)"
+                "label": "Mensualité affichée (Guéret)",
+                "value": "35 €/mois"
               },
               {
                 "label": "Crédit de parrainage via le lien",
@@ -207,7 +207,7 @@
             ],
             "totalLabel": "À payer aujourd'hui à la commande",
             "totalValue": "19 € de livraison ; 45 € crédités après 2 cycles",
-            "note": "Montants relevés sur la page Paris ; le crédit s'impute sur les factures après 2 mois actifs."
+            "note": "Montants relevés sur la page de commande de Guéret ; le crédit s'impute sur les factures après deux cycles mensuels payés."
           },
           {
             "label": "200 Mbit/s ou Max Standard 4 via le lien",
@@ -218,7 +218,7 @@
               },
               {
                 "label": "Mensualité (200 Mbit/s / Max)",
-                "value": "31,50 € ou 45,50 €/mois (install. 0 € sur Max)"
+                "value": "45 € ou 65 €/mois (install. 0 € sur Max)"
               },
               {
                 "label": "Crédit de parrainage via le lien",

@@ -27,7 +27,7 @@
   "metaDescription": "Neukunden in Deutschland können über unseren Empfehlungslink 45 € Rechnungsguthaben erhalten. Prüfen Sie die Prämie vor dem Bezahlen.",
   "publishedAt": "20. November 2026",
   "publishedAtISO": "2026-11-20",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -58,12 +58,12 @@
       "image": {
         "src": "/images/reviews/starlink/starlink-de-planos-berlim.webp",
         "alt": "Starlink-Bestellseite für Berlin mit dem Tarif Privathaushalt 100 Mbit/s zu 17,50 € pro Monat, 0 € Hardware und dem Hinweis, gemietete Hardware zurückzusenden",
-        "caption": "Berlin: die Tarife der Bestellseite, abgerufen am 23. November 2026.",
+        "caption": "Aufnahme aus einer früheren Aktion: die Tarife der Bestellseite für Berlin.",
         "objectFit": "portrait",
         "aspectRatio": 0.5909
       },
       "comparisonTable": {
-        "caption": "Preise auf starlink.com am 23. November 2026 gelesen, ohne einen Kauf abzuschließen. Die Aktionspreise gelten 3 Monate mit 50 % Rabatt; danach gilt der volle Preis, und der Vertrag läuft von Monat zu Monat mit gebührenfreier Kündigung. Die Gutschrift ist kein Rabatt beim Bezahlen: Sie kommt nach zwei vollen Zyklen.",
+        "caption": "Preise auf starlink.com für Referenzadressen gelesen (Berlin, Alexanderplatz), ohne einen Kauf abzuschließen. Es sind Monatspreise ohne Aktion; der Vertrag läuft von Monat zu Monat mit gebührenfreier Kündigung. Die Gutschrift ist kein Rabatt beim Bezahlen: Sie kommt nach zwei vollen Zyklen.",
         "headers": [
           "Auf starlink.com gelesenes Szenario",
           "Ohne Empfehlungslink",
@@ -73,21 +73,21 @@
         "rows": [
           [
             "Deutschland, Privathaushalt 100 Mbit/s (Berlin)",
-            "17,50 €/Monat für 3 Monate (danach 35 €), 0 € Hardware-Miete, 19 € heute",
+            "35 €/Monat, 0 € Hardware-Miete, 19 € heute",
             "Dieselbe Bestellung + 45 € Gutschrift nach 2 bezahlten Zyklen",
-            "Mehr als 2,5 Monate des Aktionstarifs und mehr als das Doppelte der Versandkosten"
+            "Mehr als einen Monatspreis und mehr als das Doppelte der Versandkosten"
           ],
           [
             "Deutschland, Privathaushalt 200 Mbit/s (Berlin)",
-            "27,50 €/Monat für 3 Monate (danach 55 €), 0 € Hardware-Miete",
+            "55 €/Monat, 0 € Hardware-Miete",
             "Dieselbe Bestellung + 45 € Gutschrift",
-            "Gut anderthalb Monate des Aktionstarifs"
+            "Gut 80 % eines Monatspreises"
           ],
           [
             "Deutschland, Privathaushalt Max (Berlin)",
-            "37,50 €/Monat für 3 Monate (danach 75 €), 0 € Hardware-Miete",
+            "75 €/Monat, 0 € Hardware-Miete",
             "Dieselbe Bestellung + 45 € Gutschrift",
-            "Gut ein Monat des Aktionstarifs"
+            "Etwa 60 % eines Monatspreises"
           ]
         ]
       },
@@ -102,8 +102,8 @@
                 "value": "0 €, bei Kündigung zurückzusenden"
               },
               {
-                "label": "Monatspreis im Aktionszeitraum (3 Monate)",
-                "value": "17,50 €/Monat"
+                "label": "Monatspreis",
+                "value": "35 €/Monat"
               },
               {
                 "label": "Empfehlungsgutschrift nach 2 bezahlten Zyklen",
@@ -112,7 +112,7 @@
               }
             ],
             "totalLabel": "Gutschrift im Vergleich zum Monatspreis",
-            "totalValue": "Mehr als 2,5 Monate gedeckt",
+            "totalValue": "Mehr als einen Monat gedeckt",
             "note": "Sie zahlen denselben Preis wie auf der Website und behalten 30 Tage Testzeit."
           },
           {
@@ -123,8 +123,8 @@
                 "value": "0 €, bei Kündigung zurückzusenden"
               },
               {
-                "label": "Monatspreis im Aktionszeitraum (3 Monate)",
-                "value": "27,50 €/Monat"
+                "label": "Monatspreis",
+                "value": "55 €/Monat"
               },
               {
                 "label": "Empfehlungsgutschrift nach 2 bezahlten Zyklen",
@@ -133,7 +133,7 @@
               }
             ],
             "totalLabel": "Gutschrift im Vergleich zum Monatspreis",
-            "totalValue": "Gut 1,5 Monate gedeckt",
+            "totalValue": "Gut 80 % eines Monats gedeckt",
             "note": "Heute sind 19 € Versand fällig; die Gutschrift kommt später, nicht an der Kasse."
           },
           {
@@ -193,7 +193,7 @@
           "Ich habe die Bestellung über Cecílias Empfehlungslink in diesem Fenster geöffnet, damit die Gutschrift nicht verloren geht.",
           "Ich habe geprüft, dass die Adressleiste auf starlink.com steht, bevor ich Daten eingebe.",
           "Ich habe den Hinderniscan der Starlink-App an der geplanten Stelle durchgeführt, um freien Himmel zu bestätigen.",
-          "Ich habe in der Bestellübersicht den Empfehlungshinweis, den Kitpreis und eine mögliche 12-Monats-Bindung gesehen.",
+          "Ich habe in der Bestellübersicht den Empfehlungshinweis, den Kitpreis und die Vertragslaufzeit gesehen.",
           "Ich habe vor dem Bezahlen einen Screenshot der Übersicht mit Monatspreis und 30-Tage-Regel gespeichert."
         ]
       }
@@ -258,15 +258,15 @@
       ]
     },
     {
-      "heading": "Und das Black-Friday-Angebot?",
+      "heading": "Aktionen und die Empfehlungsgutschrift",
       "paragraphs": [
-        "In Deutschland zeigte die Bestellseite zuletzt 50 % Rabatt auf Tarife für Privathaushalt und Reise, für 3 Monate. Ob Angebot und Empfehlung in Ihrer Bestellung gemeinsam erscheinen, sehen Sie vor dem Bezahlen. Die Rechnung dazu steht im [Leitfaden zum Black-Friday-Angebot](/de/reviews/starlink-black-friday-angebot).",
-        "In der Bestellübersicht für den 200-Mbit/s-Tarif in Berlin zeigte Starlink 55 € mit 3 Monaten Rabatt von 27,50 €, das Kit zur Miete für 0 € und 19 € am Bestelltag. Wer sich vor der Bindung sorgt, liest den [Leitfaden zu Vertrag und Kündigung bei Starlink](/de/reviews/starlink-vertrag-kuendigen) und [lohnt sich Starlink](/de/reviews/lohnt-sich-starlink)."
+        "In Aktionen für Neukunden gibt es an manchen Adressen Rabatt auf die ersten Monatsraten, das aktuelle Angebot steht im [Ratgeber zum aktuellen Angebot](/de/reviews/starlink-black-friday-angebot). Die Empfehlungsgutschrift und der Rabatt sind zwei getrennte Dinge: Die Gutschrift kommt nach zwei bezahlten Zyklen auf die Rechnung, der Rabatt erscheint in der Bestellung. Prüfen Sie beides vor dem Bezahlen.",
+        "Wer sich vor der Bindung sorgt, liest den [Leitfaden zu Vertrag und Kündigung bei Starlink](/de/reviews/starlink-vertrag-kuendigen) und [lohnt sich Starlink](/de/reviews/lohnt-sich-starlink)."
       ],
       "image": {
         "src": "/images/reviews/starlink/starlink-de-bestelluebersicht-berlim.webp",
         "alt": "Starlink-Bestellübersicht für Berlin mit dem Tarif 200 Mbit/s zu 55 €, dem Hinweis auf Verlängerung von Monat zu Monat mit gebührenfreier Kündigung, 3 Monaten Rabatt von 27,50 € und 19 € am Bestelltag",
-        "caption": "Berlin: Bestellübersicht des Tarifs 200 Mbit/s, abgerufen am 23. November 2026.",
+        "caption": "Aufnahme aus einer früheren Aktion: Bestellübersicht des Tarifs 200 Mbit/s in Berlin.",
         "objectFit": "portrait",
         "aspectRatio": 0.5889
       }
@@ -281,7 +281,7 @@
     {
       "heading": "Häufige Fragen",
       "bullets": [
-        "Hat Starlink einen Rabattgutschein? Nein. Starlink hat keinen Gutschein: Über den Empfehlungslink von Cecília erhält, wer abonniert, in Deutschland 45 € nach zwei Monaten Abonnement, als Gutschrift auf der Rechnung, und wer empfohlen hat, erhält denselben Betrag.",
+        "Hat Starlink einen Rabattgutschein? Nein. Starlink hat keinen Gutschein: Über den Empfehlungslink von Cecília erhält, wer abonniert, in Deutschland 45 € als Gutschrift auf der Rechnung, nach zwei bezahlten Abrechnungszyklen, und wer empfohlen hat, erhält denselben Betrag.",
         "Wie funktioniert die Starlink-Empfehlung? Bestellen Sie auf starlink.com über den Link, prüfen Sie die angewendete Empfehlung, aktivieren Sie das Kit und halten Sie den Dienst zwei volle Monatszyklen aktiv und bezahlt.",
         "Wie viel bringt die Starlink-Empfehlung? Der Betrag hängt vom Land ab, in dem Sie sich anmelden, und steht in Ihrer Bestellung. Wer empfiehlt, erhält denselben Betrag.",
         "Wann kommt die Starlink-Prämie? Laut Hilfecenter kann die Auszahlung frühestens 60 Tage nach der Aktivierung beginnen, wenn die Empfehlung die Bedingungen des Programms erfüllt.",

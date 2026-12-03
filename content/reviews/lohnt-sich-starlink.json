@@ -23,11 +23,11 @@
       "initials": "BL"
     }
   ],
-  "description": "Prüfen Sie, ob sich Starlink lohnt – auf dem Land oder bei instabilem Glasfaser-Internet mit Ausfällen. Aktionspreise, 0-€-Mietkit und Nutzung als Backup-Leitung.",
+  "description": "Prüfen Sie, ob sich Starlink lohnt – auf dem Land oder bei instabilem Glasfaser-Internet mit Ausfällen. Monatspreise, 0-€-Mietkit und Nutzung als Backup-Leitung.",
   "metaDescription": "Lohnt sich Starlink trotz Glasfaser? Tarife, 0-€-Mietkit, monatliche Kündbarkeit und wann sich Satelliten-Internet als Alternative oder Backup rechnet.",
   "publishedAt": "20. November 2026",
   "publishedAtISO": "2026-11-20",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -51,42 +51,42 @@
       ]
     },
     {
-      "heading": "Was es in den ersten Monaten kostet und danach",
+      "heading": "Was Starlink im Monat kostet",
       "paragraphs": [
-        "Am 23. November 2026 haben wir die Bestellseite für eine öffentliche Adresse in Berlin gelesen. Sie zeigte 50 % Rabatt auf die Tarife für Privathaushalte für 3 Monate. Das Kit ist zur Miete, mit 0 € Vorauszahlung und 0 € Kit-Gebühr im Monat, und am Bestelltag waren 19 € Versand fällig. In der Bestellübersicht steht: Der Vertrag verlängert sich automatisch von Monat zu Monat auf unbestimmte Zeit, die Kündigung ist gebührenfrei."
+        "Wir haben die Bestellseite für eine öffentliche Adresse in Berlin (Alexanderplatz) gelesen; die Preise unten sind die Monatspreise ohne Aktion. In Aktionen für Neukunden gibt es an manchen Adressen Rabatt auf die ersten Monatsraten, das aktuelle Angebot steht im [Ratgeber zum aktuellen Angebot](/de/reviews/starlink-black-friday-angebot). Das Kit ist zur Miete, mit 0 € Vorauszahlung und 0 € Kit-Gebühr im Monat, und am Bestelltag waren 19 € Versand fällig. In der Bestellübersicht steht: Der Vertrag verlängert sich automatisch von Monat zu Monat auf unbestimmte Zeit, die Kündigung ist gebührenfrei."
       ],
       "comparisonTable": {
         "headers": [
           "Privathaushalt in Berlin",
-          "Erste 3 Monate pro Monat",
-          "Danach pro Monat",
+          "Pro Monat",
+          "12 Monatsraten",
           "Kit",
           "Professionelle Montage"
         ],
         "rows": [
           [
             "100 Mbit/s",
-            "17,50 €",
             "35 €",
+            "420 €",
             "Mini X, 0 € (Miete)",
             "172 €, optional"
           ],
           [
             "200 Mbit/s",
-            "27,50 €",
             "55 €",
+            "660 €",
             "Standard 4, 0 € (Miete)",
             "172 €, optional"
           ],
           [
             "Max",
-            "37,50 €",
             "75 €",
+            "900 €",
             "Standard 4, 0 € (Miete)",
             "0 €"
           ]
         ],
-        "caption": "Preise der Bestellübersicht in Berlin: 50 % Rabatt für 3 Monate, danach der Normalpreis. Vor der Empfehlungsprämie und vor möglichen Kosten außerhalb der Standardinstallation."
+        "caption": "Monatspreise der Bestellübersicht in Berlin ohne Aktion. Vor der Empfehlungsprämie und vor möglichen Kosten außerhalb der Standardinstallation."
       },
       "simulator": {
         "title": "Simulator: Was jedes Szenario verlangt",
@@ -100,12 +100,12 @@
                 "highlight": true
               },
               {
-                "label": "Monatspreis in den ersten 3 Monaten",
-                "value": "17,50 €"
+                "label": "Monatspreis",
+                "value": "35 €"
               },
               {
-                "label": "Monatspreis danach",
-                "value": "35 €"
+                "label": "Zwölf Monatsraten",
+                "value": "420 €"
               }
             ],
             "totalLabel": "Heute fällig (Versand)",
@@ -121,12 +121,12 @@
                 "highlight": true
               },
               {
-                "label": "Monatspreis in den ersten 3 Monaten",
-                "value": "27,50 €"
+                "label": "Monatspreis",
+                "value": "55 €"
               },
               {
-                "label": "Monatspreis danach",
-                "value": "55 €"
+                "label": "Zwölf Monatsraten",
+                "value": "660 €"
               }
             ],
             "totalLabel": "Heute fällig (Versand)",
@@ -141,29 +141,29 @@
                 "value": "0 € und 0 € im Monat"
               },
               {
-                "label": "Monatspreis in den ersten 3 Monaten",
-                "value": "37,50 €"
+                "label": "Monatspreis",
+                "value": "75 €"
               },
               {
-                "label": "Monatspreis danach",
-                "value": "75 €",
+                "label": "Zwölf Monatsraten",
+                "value": "900 €",
                 "highlight": true
               }
             ],
             "totalLabel": "Heute fällig (Versand)",
             "totalValue": "19 €",
-            "note": "Die Montage ist hier mit 0 € enthalten. Prüfen Sie den Preis nach den Aktionsmonaten vor dem Bezahlen."
+            "note": "Die Montage ist hier mit 0 € enthalten. Prüfen Sie den Preis vor dem Bezahlen in Ihrer Bestellübersicht."
           }
         ]
       },
       "postParagraphs": [
-        "Der Tarif mit 200 Mbit/s fehlt in vielen Vergleichen: Mit 27,50 € in den ersten Monaten liegt er 10 € über dem 100er und bringt das Kit Standard 4 zur Miete mit. Rechnen Sie Ihre Kosten nicht mit dem Aktionspreis, sondern auch mit dem Normalpreis nach den 3 Monaten: Aus 17,50 € werden 35 €.",
-        "Rechnen Sie an Ihrer Adresse zuerst ohne die Prämie. Über unseren Empfehlungslink erhält, wer abonniert, in Deutschland 45 € nach zwei Monaten Abonnement als Gutschrift auf der Rechnung. Mehr auf der Seite zur [Starlink-Empfehlung](/de/coupons/starlink)."
+        "Der Tarif mit 200 Mbit/s fehlt in vielen Vergleichen: Mit 55 € im Monat liegt er 20 € über dem 100er und bringt das Kit Standard 4 zur Miete mit. Rechnen Sie mit dem Preis, der in Ihrer Bestellung steht, denn er kann je nach Adresse abweichen.",
+        "Rechnen Sie an Ihrer Adresse zuerst ohne die Prämie. Über unseren Empfehlungslink erhält, wer abonniert, in Deutschland 45 € als Gutschrift auf der Rechnung, nach zwei bezahlten Abrechnungszyklen. Mehr auf der Seite zur [Starlink-Empfehlung](/de/coupons/starlink)."
       ],
       "image": {
         "src": "/images/reviews/starlink/starlink-de-planos-berlim.webp",
         "alt": "Offizielle Starlink-Bestellseite für Berlin mit dem Tarif 100 Mbit/s für 17,50 € im Monat und Kit-Miete für 0 €",
-        "caption": "Bestellseite für Berlin, abgerufen am 23.11.2026: 100 Mbit/s für 17,50 € im Monat und Mietkit, das bei Kündigung zurückgeht.",
+        "caption": "Aufnahme aus einer früheren Aktion: Bestellseite für Berlin mit 100 Mbit/s für 17,50 € im Monat und Mietkit, das bei Kündigung zurückgeht.",
         "objectFit": "portrait",
         "aspectRatio": 0.5909
       }
@@ -238,7 +238,7 @@
       "heading": "Kit-Miete und Ausstieg",
       "paragraphs": [
         "Das Kit ist gemietet und geht bei Kündigung zurück. Die Bestellübersicht sagt ausdrücklich: Der Vertrag verlängert sich automatisch von Monat zu Monat auf unbestimmte Zeit, bis er gekündigt wird, und die Kündigung ist gebührenfrei. Die Bestellseite nennt die Erstattung von Kit und erstem Monat bei Kündigung und Rückgabe innerhalb von 30 Tagen.",
-        "Die Bestellung zu öffnen kostet nichts: Preise, Rabatte und Verfügbarkeit erscheinen erst, wenn Sie Ihre Adresse auf starlink.com eingeben. Die Empfehlung zählt nur, wenn die Bestellung über einen Empfehlungslink läuft, vor dem Bezahlen, auf starlink.com und nicht auf einem Marktplatz. Der [Ratgeber zu Vertrag und Kündigung](/de/reviews/starlink-vertrag-kuendigen) erklärt die Rückgabe Schritt für Schritt."
+        "Die Bestellung zu öffnen kostet nichts: Preise und Verfügbarkeit erscheinen erst, wenn Sie Ihre Adresse auf starlink.com eingeben. Die Empfehlung zählt nur, wenn die Bestellung über einen Empfehlungslink läuft, vor dem Bezahlen, auf starlink.com und nicht auf einem Marktplatz. Der [Ratgeber zu Vertrag und Kündigung](/de/reviews/starlink-vertrag-kuendigen) erklärt die Rückgabe Schritt für Schritt."
       ],
       "links": [
         {
@@ -251,19 +251,19 @@
     {
       "heading": "Praktische Grenzen, Vertrag und Support",
       "paragraphs": [
-        "Die Rückgabepflicht für das Mietkit und zeitlich begrenzte Aktionspreise sind nach den 30 Tagen Testphase die wichtigsten vertraglichen Grenzen. In Berlin verlängert sich der Vertrag monatlich auf unbestimmte Zeit und ist gebührenfrei kündbar, doch das gemietete Kit muss bei Kündigung unbeschädigt zurückgeschickt werden. Außerdem gilt der Berliner 50-%-Aktionspreis nur für die ersten 3 Monate (danach gelten 35 €, 55 € bzw. 75 € ohne dauerhafte Preisgarantie): Speichern Sie vor dem Bezahlen einen Screenshot der Bestellübersicht zum Abgleich mit der Rechnung.",
+        "Die Rückgabepflicht für das Mietkit und der fehlende dauerhafte Festpreis sind nach den 30 Tagen Testphase die wichtigsten vertraglichen Grenzen. In Berlin verlängert sich der Vertrag monatlich auf unbestimmte Zeit und ist gebührenfrei kündbar, doch das gemietete Kit muss bei Kündigung unbeschädigt zurückgeschickt werden. Außerdem kann sich der Monatspreis (in Berlin 35 €, 55 € bzw. 75 €) ändern, eine dauerhafte Preisgarantie gibt es nicht: Speichern Sie vor dem Bezahlen einen Screenshot der Bestellübersicht zum Abgleich mit der Rechnung.",
         "Auch bei Support und Betrieb gibt es klare praktische Grenzen. Anfragen zu Rechnungen, Tarifwechseln oder der Kit-Rückgabe laufen über Ihr Starlink-Konto auf der Website oder in der App; notieren Sie sich deshalb Bestellnummer, Kündigungsdatum und Vorgangsnummer für eventuelle Rückfragen. Im Alltag verlangt die Antenne freie Sicht zum Himmel (Äste oder Dächer verursachen Ausfälle), verliert bei sehr starkem Regen oder Sturm vorübergehend an Leistung und fällt bei Stromausfällen ohne USV oder Powerstation aus. Eine Einordnung von Berichten zu Support und Abrechnung finden Sie in unserer [Auswertung zu Starlink auf Trustpilot](/de/reviews/starlink-trustpilot-bewertungen)."
       ]
     },
     {
       "heading": "Häufige Fragen",
       "bullets": [
-        "Hat Starlink einen Rabattgutschein? Nein. Starlink hat keinen Gutschein: Über den Empfehlungslink von Cecília erhält, wer abonniert, in Deutschland 45 € nach zwei Monaten Abonnement, als Gutschrift auf der Rechnung, und wer empfohlen hat, erhält denselben Betrag.",
+        "Hat Starlink einen Rabattgutschein? Nein. Starlink hat keinen Gutschein: Über den Empfehlungslink von Cecília erhält, wer abonniert, in Deutschland 45 € als Gutschrift auf der Rechnung, nach zwei bezahlten Abrechnungszyklen, und wer empfohlen hat, erhält denselben Betrag.",
         "Lohnt sich Starlink in der Stadt? Ja, dort, wo die lokale Glasfaser oft ausfällt oder deutlich weniger liefert als gebucht, sofern der Himmel frei ist – so war es bei uns; ist Ihre Glasfaser günstig und stabil, gewinnt sie bei den Kosten.",
         "Ist Starlink besser als Glasfaser? Bei Spitzentempo und Latenz hat gesunde Glasfaser meist die Nase vorn. Bei der Ausfallsicherheit gegen lokale Störungen und durchtrennte Kabel hilft Starlink, weil es ein vom örtlichen Anbieter unabhängiger Weg ist.",
         "Ist Starlink gut zum Spielen? Testen Sie Reaktionszeit und Unterbrechungen an Ihrer Adresse. Die typische Spanne, die Starlink nennt, ist ein allgemeiner Richtwert.",
         "Ist Starlink unbegrenzt? Starlink bewirbt unbegrenztes Datenvolumen bei den Tarifen für Privathaushalte. Prüfen Sie in der Bestellung die Geschwindigkeitsgrenzen des angezeigten Tarifs.",
-        "Wie viel kostet Starlink im Monat? Die Bestellseite für Berlin zeigte in den ersten 3 Monaten 17,50 € für 100 Mbit/s, 27,50 € für 200 Mbit/s und 37,50 € für den Max; danach gelten 35 €, 55 € und 75 €. Der Preis hängt von der Adresse ab.",
+        "Wie viel kostet Starlink im Monat? Die Bestellseite für Berlin zeigte ohne Aktion 35 € für 100 Mbit/s, 55 € für 200 Mbit/s und 75 € für den Max. Der Preis hängt von der Adresse ab.",
         "Kann ich Starlink als Backup für meine Glasfaser nutzen? Ja. Mit einem Dual-WAN-Router mit Failover übernimmt Starlink, wenn die Glasfaser ausfällt; ohne ihn wechseln Sie das Netz von Hand. Fragen Sie den Starlink-Support, was Ihr Modell für den Bypass-Modus braucht."
       ]
     }

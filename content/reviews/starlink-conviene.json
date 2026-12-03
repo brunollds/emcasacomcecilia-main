@@ -27,7 +27,7 @@
   "metaDescription": "Starlink conviene anche se arriva la fibra? Prezzi a confronto, kit a noleggio, nessun contratto, fibra instabile e utilizzo come linea principale o backup.",
   "publishedAt": "20 novembre 2026",
   "publishedAtISO": "2026-11-20",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -40,7 +40,7 @@
       "heading": "Risposta rapida",
       "paragraphs": [
         "Sì, [Starlink](/it/coupons/starlink) conviene dove non arriva una connessione stabile e anche dove c’è la fibra, ma cade spesso o dà molta meno banda di quella contrattata. Noi l’abbiamo attivata come alternativa e backup alla nostra fibra instabile. Se la tua fibra è davvero stabile, resta più conveniente per prezzo e latenza. La prova è a basso rischio: nell’ordine di Milano il kit è a noleggio a 0 €, con 30 giorni per restituirlo.",
-        "Se sei un nuovo cliente in Italia, puoi ricevere 45 € di credito in fattura (non riduce il prezzo del kit). Apri il nostro link di invito prima di ordinare, controlla l’importo nel riepilogo prima di pagare e mantieni l’abbonamento idoneo attivo e in regola per due cicli completi di fatturazione."
+        "Se sei un nuovo cliente in Italia, puoi ricevere 45 € di credito in fattura (non riduce il prezzo del kit). Apri il nostro link di invito prima di ordinare, controlla l’importo nel riepilogo prima di pagare e mantieni l’abbonamento idoneo attivo e in regola per due cicli mensili completi pagati."
       ],
       "links": [
         {
@@ -53,40 +53,40 @@
     {
       "heading": "Quanto costa",
       "paragraphs": [
-        "Il 23 novembre 2026 abbiamo letto l’ordine per un indirizzo pubblico di Milano. Con l’offerta in corso, il 50% di sconto sui piani per 3 mesi, il kit era a noleggio a 0 € e le condizioni dicevano «Nessun contratto», con prova di 30 giorni. Il giorno dell’ordine si pagavano 19 € di spedizione."
+        "Abbiamo letto l’ordine per un indirizzo pubblico di Milano. I valori qui sotto sono il canone mensile senza promozione. Il kit è a noleggio a 0 € e le condizioni dicono «Nessun contratto», con prova di 30 giorni. Il giorno dell’ordine si pagano 19 € di spedizione. Nelle campagne per i nuovi clienti, alcuni indirizzi hanno uno sconto sulle prime mensilità: consulta la [guida all'offerta attuale](/it/reviews/starlink-black-friday-offerta)."
       ],
       "comparisonTable": {
         "headers": [
           "Piano a Milano",
-          "Al mese per i primi 3 mesi",
-          "Poi al mese",
+          "Canone mensile senza promozione",
+          "Totale di 12 canoni",
           "Kit a noleggio",
           "Installazione professionale"
         ],
         "rows": [
           [
             "Residenziale 100 Mbps",
-            "17,50 €",
             "35 €",
+            "420 €",
             "Mini X, 0 €",
             "172 €, facoltativa"
           ],
           [
             "Residenziale 200 Mbps",
-            "22,50 €",
             "45 €",
+            "540 €",
             "Standard 4, 0 €",
             "172 €, facoltativa"
           ],
           [
             "Residenziale Max",
-            "32,50 €",
             "65 €",
+            "780 €",
             "Standard 4, 0 €",
             "Gratuita"
           ]
         ],
-        "caption": "Prezzi del riepilogo a Milano: sconto del 50% per 3 mesi, poi il prezzo pieno. Il totale da pagare il giorno dell’ordine era di 19 €, prima dell’eventuale ricompensa dell’invito."
+        "caption": "Prezzi del riepilogo a Milano senza promozione. Il totale da pagare il giorno dell’ordine è di 19 €, prima dell’eventuale ricompensa dell’invito; i totali di 12 canoni non comprendono la spedizione."
       },
       "simulator": {
         "title": "Simulatore: cosa chiede ogni scenario",
@@ -100,12 +100,12 @@
                 "highlight": true
               },
               {
-                "label": "Canone nei primi 3 mesi",
-                "value": "17,50 €"
+                "label": "Canone mensile",
+                "value": "35 €"
               },
               {
-                "label": "Canone pieno dopo i 3 mesi",
-                "value": "35 €"
+                "label": "Totale di 12 canoni",
+                "value": "420 €"
               }
             ],
             "totalLabel": "Da pagare oggi (spedizione)",
@@ -121,12 +121,12 @@
                 "highlight": true
               },
               {
-                "label": "Canone nei primi 3 mesi",
-                "value": "22,50 €"
+                "label": "Canone mensile",
+                "value": "45 €"
               },
               {
-                "label": "Canone pieno dopo i 3 mesi",
-                "value": "45 €"
+                "label": "Totale di 12 canoni",
+                "value": "540 €"
               }
             ],
             "totalLabel": "Da pagare oggi (spedizione)",
@@ -141,29 +141,29 @@
                 "value": "0 € e 0 € al mese"
               },
               {
-                "label": "Canone nei primi 3 mesi",
-                "value": "32,50 €"
+                "label": "Canone mensile",
+                "value": "65 €"
               },
               {
-                "label": "Canone pieno dopo i 3 mesi",
-                "value": "65 €",
+                "label": "Totale di 12 canoni",
+                "value": "780 €",
                 "highlight": true
               }
             ],
             "totalLabel": "Da pagare oggi (spedizione)",
             "totalValue": "19 €",
-            "note": "L’installazione professionale è inclusa a 0 €. Controlla il prezzo pieno nel tuo ordine prima di pagare."
+            "note": "L’installazione professionale è inclusa a 0 €. Controlla il canone nel tuo ordine prima di pagare."
           }
         ]
       },
       "postParagraphs": [
-        "Il piano da 200 Mbps è quello che molti confronti omettono: a 22,50 € nei primi mesi costa 5 € in più del 100 Mbps e porta con sé il kit Standard 4 a noleggio. Non fermarti al prezzo promozionale: dopo i 3 mesi i canoni tornano a 35 €, 45 € e 65 €.",
-        "Fai il conto prima senza la ricompensa dell’invito. Con il nostro link, chi si abbona riceve 45 € in Italia dopo due mesi di abbonamento, come credito in fattura. Vedi l’[invito Starlink](/it/coupons/starlink)."
+        "Il piano da 200 Mbps è quello che molti confronti omettono: costa 10 € in più del 100 Mbps (45 € contro 35 €) e porta con sé il kit Standard 4 a noleggio. Il canone può cambiare con il tempo, quindi controlla il prezzo del tuo ordine prima di pagare.",
+        "Fai il conto prima senza la ricompensa dell’invito. Con il nostro link, chi si abbona riceve 45 € in Italia, come credito in fattura, dopo due cicli mensili pagati (da confermare nell'ordine). Vedi l’[invito Starlink](/it/coupons/starlink)."
       ],
       "image": {
         "src": "/images/reviews/starlink/starlink-it-planos-milao.webp",
         "alt": "Schermata ufficiale di Starlink a Milano con il piano 100 Mbps a 17,50 € al mese e il kit a noleggio a 0 €",
-        "caption": "Pagina d’ordine a Milano, consultata il 23/11/2026: 100 Mbps a 17,50 € al mese e kit a noleggio da restituire se annulli.",
+        "caption": "Pagina d’ordine di una promozione precedente a Milano: 100 Mbps a 17,50 € al mese e kit a noleggio da restituire se annulli.",
         "objectFit": "portrait",
         "aspectRatio": 0.6065
       }
@@ -238,7 +238,7 @@
       "heading": "Contratto e uscita",
       "paragraphs": [
         "L’ordine che abbiamo letto indicava «Nessun contratto», con il kit a noleggio e una prova di 30 giorni. Se annulli devi restituire il kit, e il rimborso si applica se annulli e restituisci il kit in buone condizioni entro i 30 giorni.",
-        "Aprire l’ordine non costa nulla: prezzi, sconti e disponibilità compaiono solo dopo aver inserito l’indirizzo su starlink.com. L’invito conta solo se l’ordine parte da un link di invito, prima di pagare, su starlink.com e non su un marketplace. La [guida su contratto e disdetta](/it/reviews/starlink-contratto-disdetta) spiega anche le condizioni di rimborso."
+        "Aprire l’ordine non costa nulla: prezzi e disponibilità compaiono solo dopo aver inserito l’indirizzo su starlink.com. L’invito conta solo se l’ordine parte da un link di invito, prima di pagare, su starlink.com e non su un marketplace. La [guida su contratto e disdetta](/it/reviews/starlink-contratto-disdetta) spiega anche le condizioni di rimborso."
       ],
       "links": [
         {
@@ -251,19 +251,19 @@
     {
       "heading": "Limiti pratici, contratto e assistenza",
       "paragraphs": [
-        "L’obbligo di restituire il kit a noleggio e i prezzi promozionali a termine sono i principali limiti contrattuali dopo i 30 giorni di prova. Nell’ordine consultato a Milano compare «Nessun contratto», ma l’hardware a 0 € resta a noleggio e va rispedito integro in caso di disdetta. Inoltre lo sconto del 50 % visto a Milano dura solo per i primi 3 mesi prima del ritorno al canone pieno e non offre un blocco permanente del prezzo: salva uno screenshot del riepilogo prima di pagare per verificarlo con le fatture.",
+        "L’obbligo di restituire il kit a noleggio e la mancanza di un prezzo fisso permanente sono i principali limiti contrattuali dopo i 30 giorni di prova. Nell’ordine consultato a Milano compare «Nessun contratto», ma l’hardware a 0 € resta a noleggio e va rispedito integro in caso di disdetta. Inoltre il canone mensile non ha un blocco permanente del prezzo e può cambiare con preavviso: salva uno screenshot del riepilogo prima di pagare per verificarlo con le fatture.",
         "Anche sul piano operativo e dell’assistenza ci sono vincoli precisi. Le richieste di supporto per fatturazione, disdetta o reso del kit passano dall’account sul sito o dall’app Starlink, quindi conserva numero d’ordine, data di annullamento e numero della richiesta in caso di addebiti imprevisti. Nell’uso quotidiano l’antenna richiede cielo libero da rami e tetti per evitare interruzioni, può rallentare temporaneamente con pioggia molto forte o temporali e si spegne durante i blackout senza un gruppo di continuità. Per i riscontri degli utenti su assistenza e addebiti, leggi la nostra [analisi di Starlink su Trustpilot](/it/reviews/starlink-trustpilot-recensioni)."
       ]
     },
     {
       "heading": "Domande frequenti",
       "bullets": [
-        "Starlink ha un coupon sconto? No. Starlink non ha coupon: con il link di invito di Cecília, chi si abbona riceve 45 € in Italia dopo due mesi di abbonamento, come credito in fattura, e chi ha invitato riceve lo stesso importo.",
+        "Starlink ha un coupon sconto? No. Starlink non ha coupon: con il link di invito di Cecília, chi si abbona riceve 45 € in Italia, come credito in fattura, dopo due cicli mensili pagati, e chi ha invitato riceve lo stesso importo.",
         "Starlink conviene in città? Sì, dove la fibra locale cade spesso o rende molto meno del contratto, purché ci sia il cielo aperto (è stato il nostro caso); se la tua fibra attuale costa poco ed è stabile, di solito vince sul prezzo.",
         "Starlink è meglio della fibra? Per velocità massima e latenza, una fibra sana di solito è in vantaggio. Per la continuità contro i guasti locali e i cavi tranciati in strada, Starlink aiuta perché è una via indipendente dall’operatore locale.",
         "Starlink va bene per i giochi? Prova latenza e interruzioni al tuo indirizzo. L’intervallo tipico che Starlink pubblica è un riferimento generale.",
         "Starlink è illimitata? Starlink dichiara dati illimitati nei piani residenziali. Controlla nell’ordine i limiti di velocità del piano mostrato.",
-        "Quanto costa Starlink al mese? Nell’ordine letto a Milano, con l’offerta, il Residenziale 100 Mbps costava 17,50 €, il 200 Mbps 22,50 € e il Max 32,50 € nei primi 3 mesi; poi 35 €, 45 € e 65 €. Il valore cambia con l’indirizzo.",
+        "Quanto costa Starlink al mese? Nell’ordine letto a Milano, senza promozione, il Residenziale 100 Mbps costa 35 €, il 200 Mbps 45 € e il Max 65 €. Il valore cambia con l’indirizzo.",
         "Posso usare Starlink come backup della fibra? Sì. Con un router Dual-WAN con failover, Starlink subentra quando la fibra cade; senza, puoi cambiare rete a mano. Controlla con il supporto Starlink cosa richiede il tuo modello per la modalità bypass."
       ]
     }

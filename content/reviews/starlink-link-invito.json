@@ -27,7 +27,7 @@
   "metaDescription": "I nuovi clienti in Italia possono ricevere 45 € di credito in fattura con il nostro link di invito. Controlla il bonus prima di pagare.",
   "publishedAt": "20 novembre 2026",
   "publishedAtISO": "2026-11-20",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -39,7 +39,7 @@
     {
       "heading": "Risposta rapida",
       "paragraphs": [
-        "Se sei un nuovo cliente in Italia, puoi ricevere 45 € di credito in fattura. Apri il nostro link di invito prima di ordinare, controlla l’importo indicato e mantieni l’abbonamento idoneo attivo e in regola per due cicli completi di fatturazione."
+        "Se sei un nuovo cliente in Italia, puoi ricevere 45 € di credito in fattura. Apri il nostro link di invito prima di ordinare, controlla l’importo indicato nell'ordine e mantieni l’abbonamento idoneo attivo e in regola per due cicli mensili completi pagati."
       ],
       "links": [
         {
@@ -58,12 +58,12 @@
       "image": {
         "src": "/images/reviews/starlink/starlink-it-planos-milao.webp",
         "alt": "Pagina d'ordine Starlink per Milano con il piano Residenziale 100 Mbps a 17,50 € al mese, 0 € di hardware e l'avviso di restituire il kit a noleggio",
-        "caption": "Milano: i piani della pagina d'ordine, consultati il 23 novembre 2026.",
+        "caption": "Milano, di una promozione precedente: i piani della pagina d'ordine.",
         "objectFit": "portrait",
         "aspectRatio": 0.6065
       },
       "comparisonTable": {
-        "caption": "Prezzi letti su starlink.com il 23 novembre 2026, senza completare un acquisto. I prezzi in offerta valgono per 3 mesi con il 50% di sconto, poi si paga il prezzo pieno. Il credito non è uno sconto al pagamento: arriva dopo due cicli completi.",
+        "caption": "Canone mensile senza promozione, letto su starlink.com senza completare un acquisto. Il credito non è uno sconto al pagamento: arriva dopo due cicli completi.",
         "headers": [
           "Scenario letto su starlink.com",
           "Senza link di invito",
@@ -73,21 +73,21 @@
         "rows": [
           [
             "Italia, Residenziale 100 Mbps (Milano)",
-            "17,50 €/mese per 3 mesi (poi 35 €), 0 € di noleggio, 19 € oggi",
+            "35 €/mese, 0 € di noleggio, 19 € oggi",
             "Stesso ordine + 45 € di credito dopo 2 cicli pagati",
-            "Oltre 2 mesi e mezzo del piano in offerta e più del doppio della spedizione"
+            "Più di una mensilità del piano e più del doppio della spedizione"
           ],
           [
             "Italia, Residenziale 200 Mbps (Milano)",
-            "22,50 €/mese per 3 mesi (poi 45 €), 0 € di noleggio",
+            "45 €/mese, 0 € di noleggio",
             "Stesso ordine + 45 € di credito",
-            "Circa 2 mesi del piano in offerta"
+            "Esattamente una mensilità del piano"
           ],
           [
             "Italia, Residenziale Max (Milano)",
-            "32,50 €/mese per 3 mesi (poi 65 €), 0 € di noleggio",
+            "65 €/mese, 0 € di noleggio",
             "Stesso ordine + 45 € di credito",
-            "Più di un mese del piano in offerta"
+            "Meno di una mensilità del piano"
           ]
         ]
       },
@@ -102,8 +102,8 @@
                 "value": "0 €, da restituire se disdici"
               },
               {
-                "label": "Canone in offerta (3 mesi)",
-                "value": "17,50 €/mese"
+                "label": "Canone mensile",
+                "value": "35 €/mese"
               },
               {
                 "label": "Credito di invito dopo 2 cicli pagati",
@@ -112,7 +112,7 @@
               }
             ],
             "totalLabel": "Credito rispetto al canone",
-            "totalValue": "Oltre 2,5 mesi coperti",
+            "totalValue": "Più di una mensilità coperta",
             "note": "Paghi lo stesso prezzo del sito e mantieni i 30 giorni di prova."
           },
           {
@@ -123,8 +123,8 @@
                 "value": "0 €, da restituire se disdici"
               },
               {
-                "label": "Canone in offerta (3 mesi)",
-                "value": "22,50 €/mese"
+                "label": "Canone mensile",
+                "value": "45 €/mese"
               },
               {
                 "label": "Credito di invito dopo 2 cicli pagati",
@@ -133,7 +133,7 @@
               }
             ],
             "totalLabel": "Credito rispetto al canone",
-            "totalValue": "Circa 2 mesi coperti",
+            "totalValue": "Esattamente una mensilità coperta",
             "note": "Oggi si pagano 19 € di spedizione; il credito arriva dopo, non al checkout."
           },
           {
@@ -175,7 +175,7 @@
       "image": {
         "src": "/images/reviews/starlink/starlink-order-referral-applied-en.webp",
         "alt": "Schermata d'ordine sul sito ufficiale di Starlink con il messaggio Referral Code Applied, che dice che tu e il tuo amico ricevete 100 $ a testa, in denaro o credito di servizio",
-        "caption": "Ordine sul sito ufficiale con il link di invito applicato (esempio del Nevada, USA).",
+        "caption": "Ordine sul sito ufficiale con il link di invito applicato (esempio del Nevada, USA, di una promozione precedente).",
         "objectFit": "contain",
         "aspectRatio": 0.8747
       }
@@ -255,15 +255,15 @@
       ]
     },
     {
-      "heading": "E l'offerta del Black Friday?",
+      "heading": "Promozioni e credito di invito",
       "paragraphs": [
-        "Nell'ordine che abbiamo letto a Milano compariva il 50% di sconto sui piani per 3 mesi, con scadenza al 30 novembre. Guarda [i conti del Black Friday Starlink](/it/reviews/starlink-black-friday-offerta) e controlla nell'ordine per il tuo indirizzo se compaiono sia l'offerta sia l'invito.",
-        "Nel riepilogo dell'ordine di Milano per il piano 100 Mbps, Starlink mostrava 35 € meno 17,50 € per 3 mesi, il kit Mini X a noleggio a 0 € e 19 € da pagare oggi. Se il vincolo ti preoccupa, leggi la [guida a contratto e disdetta di Starlink](/it/reviews/starlink-contratto-disdetta) e [se Starlink conviene](/it/reviews/starlink-conviene)."
+        "Nelle campagne per i nuovi clienti, alcuni indirizzi hanno uno sconto sulle prime mensilità: consulta la [guida all'offerta attuale](/it/reviews/starlink-black-friday-offerta) e controlla nell'ordine per il tuo indirizzo se compaiono sia l'offerta sia l'invito.",
+        "Il credito dell'invito e lo sconto sono voci separate: il primo entra in fattura dopo due cicli pagati, il secondo compare nell'ordine. Il riepilogo dell'ordine di Milano per il piano 100 Mbps mostra il kit Mini X a noleggio a 0 € e 19 € da pagare oggi. Se il vincolo ti preoccupa, leggi la [guida a contratto e disdetta di Starlink](/it/reviews/starlink-contratto-disdetta) e [se Starlink conviene](/it/reviews/starlink-conviene)."
       ],
       "image": {
         "src": "/images/reviews/starlink/starlink-it-riepilogo-milao.webp",
         "alt": "Riepilogo dell'ordine Starlink a Milano: 35 € meno 17,50 € per 3 mesi, kit Mini X a 0 € e 19 € da pagare oggi",
-        "caption": "Milano: riepilogo dell'ordine del piano Residenziale 100 Mbps, consultato il 23 novembre 2026.",
+        "caption": "Milano: riepilogo di una promozione precedente per il piano Residenziale 100 Mbps.",
         "objectFit": "portrait",
         "aspectRatio": 0.6709
       }
@@ -278,7 +278,7 @@
     {
       "heading": "Domande frequenti",
       "bullets": [
-        "Starlink ha un coupon sconto? No. Starlink non ha coupon: con il link di invito di Cecília, chi si abbona riceve 45 € in Italia dopo due mesi di abbonamento, come credito in fattura, e chi ha invitato riceve lo stesso importo.",
+        "Starlink ha un coupon sconto? No. Starlink non ha coupon: con il link di invito di Cecília, chi si abbona riceve 45 € in Italia, come credito in fattura, dopo due cicli mensili pagati, e chi ha invitato riceve lo stesso importo.",
         "Come funziona l'invito di Starlink? Fai l'ordine su starlink.com dal link, controlla che l'invito risulti applicato, attiva il kit e mantieni il servizio in regola per due cicli mensili completi.",
         "Quanto vale l'invito di Starlink? Il valore dipende dal paese e compare nel tuo account. Controllalo nell'ordine prima di pagare.",
         "Quando arriva la ricompensa di Starlink? Il centro assistenza indica che l'emissione può partire da 60 giorni dopo l'attivazione, se l'invito rispetta le condizioni del programma.",

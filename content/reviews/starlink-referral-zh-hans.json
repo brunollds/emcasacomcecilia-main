@@ -27,7 +27,7 @@
   "metaDescription": "通过我们的推荐链接订阅符合条件的 Starlink 套餐，可获得账单抵扣。马来西亚的奖励为 RM180。付款前请确认订单上的金额。",
   "publishedAt": "2026年11月20日",
   "publishedAtISO": "2026-11-20",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": true,
   "hideFromPortugueseListings": true,
@@ -59,12 +59,12 @@
       "image": {
         "src": "/images/reviews/starlink/starlink-my-planos-100mbps-compra.webp",
         "alt": "吉隆坡地址的 Starlink 订购页，100 Mbps 套餐每月 RM 135，Mini X 购买价 RM 900",
-        "caption": "马来西亚吉隆坡：订购页的 100 Mbps 套餐，2026 年 11 月 23 日查询。Starlink 没有中文界面，此为英文页面的示例。",
+        "caption": "马来西亚吉隆坡：订购页的 100 Mbps 套餐。Starlink 没有中文界面，此为英文页面的示例。",
         "objectFit": "square",
         "aspectRatio": 0.9898
       },
       "comparisonTable": {
-        "caption": "2026 年 11 月 23 日在 starlink.com 读取的价格，未完成购买。推荐奖励不是结账时的折扣，而是服务满两个完整计费周期后才到账。",
+        "caption": "在 starlink.com 读取的价格，未完成购买。推荐奖励不是结账时的折扣，而是服务满两个完整计费周期后才到账。",
         "headers": [
           "在 starlink.com 读到的情况",
           "没有推荐链接",
@@ -86,9 +86,9 @@
           ],
           [
             "美国示例，Residential 100 Mbps（内华达）",
-            "每月 US$ 38.50，租用套件 US$ 0，今日付款 US$ 20 + 税",
+            "每月 US$ 55，租用套件 US$ 0，今日付款 US$ 21.52（含税费）",
             "同一笔订单 + US$ 100 抵扣",
-            "约等于 100 Mbps 套餐 2.6 个月的月费"
+            "约等于 100 Mbps 套餐 1.8 个月的月费"
           ]
         ]
       },
@@ -178,7 +178,7 @@
       "image": {
         "src": "/images/reviews/starlink/starlink-order-referral-applied-en.webp",
         "alt": "Starlink 官网的订购页，出现 Referral Code Applied 提示，说明用此代码注册后你和朋友各可获得 100 美元，形式为现金或服务抵扣",
-        "caption": "已应用推荐链接的官网订购页（美国内华达的示例）。",
+        "caption": "来自此前一次促销的截图：已应用推荐链接的官网订购页（美国内华达的示例）。",
         "objectFit": "contain",
         "aspectRatio": 0.8747
       }
@@ -259,15 +259,15 @@
       ]
     },
     {
-      "heading": "黑色星期五优惠能同时用吗？",
+      "heading": "新客户促销能同时用吗？",
       "paragraphs": [
-        "推荐奖励是否和黑色星期五优惠同时显示，取决于地址。请先看[Starlink 黑色星期五的算法](/zh-hans/reviews/starlink-black-friday-zh-hans)，再用你的地址确认。",
+        "推荐奖励和新客户促销是两套机制，能否同时显示取决于地址：在面向新客户的活动里，部分地址的头几期月费会有折扣，见[当前优惠指南](/zh-hans/reviews/starlink-black-friday-zh-hans)，再用你的地址确认。",
         "在马来西亚的 Max 订单摘要里，Starlink 显示每月 RM 235、Hardware Rental 每月 RM 0、Rental Kit (Mini X) RM 0，今日付款 RM 89。如果你担心合约，也可以看看[Starlink 合约与取消指南](/zh-hans/reviews/starlink-cancel-zh-hans)和[Starlink 值得买吗](/zh-hans/reviews/starlink-worth-it-zh-hans)。"
       ],
       "image": {
         "src": "/images/reviews/starlink/starlink-my-order-summary-max-aluguel.webp",
         "alt": "马来西亚的 Starlink Max 订单摘要：每月 RM 235，Hardware Rental 每月 RM 0，Rental Kit (Mini X) RM 0，今日付款 RM 89",
-        "caption": "马来西亚：Max 套餐的订单摘要，2026 年 11 月 23 日查询（英文界面示例）。",
+        "caption": "马来西亚：Max 套餐的订单摘要（英文界面示例）。",
         "objectFit": "portrait",
         "aspectRatio": 0.8154
       }
@@ -282,7 +282,7 @@
     {
       "heading": "常见问题",
       "bullets": [
-        "Starlink 有折扣优惠券吗？没有。Starlink 没有优惠券：通过我们的推荐链接订阅，满两个月后可获得奖励，金额因国家而异（例如马来西亚为 RM180），默认以账单抵扣的形式发放，推荐人获得相同金额。",
+        "Starlink 有折扣优惠券吗？没有。Starlink 没有优惠券：通过我们的推荐链接订阅，付满两个完整计费周期后可获得奖励，金额因国家而异（例如马来西亚为 RM180），默认以账单抵扣的形式发放，推荐人获得相同金额。",
         "Starlink 推荐计划怎么运作？通过链接在 starlink.com 下单，确认推荐已应用，激活套件，并让符合条件的服务保持有效，满两个完整计费周期。",
         "Starlink 推荐奖励是多少？金额取决于你注册所在的国家，并显示在订单和账户里。在马来西亚是 RM180，以现金或服务抵扣的形式发放。请在付款前核对你自己的订单。",
         "奖励什么时候到账？帮助中心说明，发放最早可在激活后 60 天开始，前提是满足计划条件。",

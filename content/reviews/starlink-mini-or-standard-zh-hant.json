@@ -26,7 +26,7 @@
   "metaDescription": "Starlink Mini 還是 Standard（V4＋Router 3）？比較 25–40 W 與 75–100 W 耗電、Wi-Fi 5 與 Wi-Fi 6、網口數與 Router Mini 差異，並整理台港澳現況與海外訂購實例。",
   "publishedAt": "2026年11月24日",
   "publishedAtISO": "2026-11-24",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "draft": false,
   "isNew": false,
   "hideFromPortugueseListings": true,
@@ -38,7 +38,7 @@
     {
       "heading": "快速回答",
       "paragraphs": [
-        "Starlink Mini（結帳常標示為 Mini X）把 Wi-Fi 5 路由器直接做進天線裡，體積小且平均耗電僅 25–40 W，最適合小宅、陽台簡便安裝、行動攜帶或接 UPS 不斷電系統備援。[Starlink](/zh-hant/coupons/starlink) Standard（V4／第 3 代）搭配獨立的 Router 3，具備 Wi-Fi 6 三頻、最高 297 m² 室內覆蓋與 2 個有線網路埠，更適合多樓層住宅與高密度連網。需先提醒的是，Starlink 目前沒有繁體中文介面，在台灣、香港與中國大陸也沒有一般住宅官網直購；若你在海外透過官方推薦連結下單，兩種套件都能適用推薦獎勵，付款前請務必在訂購頁確認實際金額與硬體模式。"
+        "Starlink Mini（結帳常標示為 Mini X）把 Wi-Fi 5 路由器直接做進天線裡，體積小且平均耗電僅 25–40 W，最適合小宅、陽台簡便安裝、行動攜帶或接 UPS 不斷電系統備援。[Starlink](/zh-hant/coupons/starlink) Standard（V4／第 3 代）搭配獨立的 Router 3，具備 Wi-Fi 6 三頻、最高 297 m² 室內覆蓋與 2 個有線網路埠，更適合多樓層住宅與高密度連網。需先提醒的是，Starlink 目前沒有繁體中文介面，在台灣、香港與中國大陸也沒有一般住宅官網直購；若你在海外透過官方推薦連結下單，兩種套件都能適用推薦獎勵（馬來西亞為 RM180，付滿兩個完整計費週期後以帳單抵扣入帳），付款前請務必在訂購頁確認實際金額與硬體模式。"
       ],
       "links": [
         {
@@ -52,10 +52,10 @@
       "heading": "沒有中文官網時，海外訂購頁怎麼配對這兩款硬體？",
       "paragraphs": [
         "打開 Starlink 官網的語言選單，目前找不到繁體中文或簡體中文，台灣、香港與中國大陸也沒有開放住宅服務直購頁面。因此海外華語用戶通常會在英文或當地語言介面輸入地址下單，而系統往往會根據「國家」與「方案」決定你能拿到 Mini 還是 Standard。",
-        "我們在 2026 年 11 月 23 日實測多個海外公開地址後發現三種常見做法：第一種是「同地址依方案拆開買斷或租賃」，例如馬來西亞吉隆坡同一個地址上，100 Mbps 方案（月費 RM 135）要求買斷 Mini X（RM 900，含運費 RM 89 今日實付 RM 989），而 Max 方案（月費 RM 235）則提供 Rental Kit (Mini X) RM 0 租賃（今日僅付運費 RM 89，取消時須歸還）。第二種是「依方案切換天線」，例如美國內華達州在 100 Mbps（US$ 38.50／月）提供 Starlink V5 + Router Mini 租賃 US$ 0，到了 200 Mbps 與 Max 才換成 V4／Standard 4 X 套件；第三種則是「由買家自由點選硬體」，例如韓國首爾頁面可自由選購 Mini（₩160,000）或 Standard 4 X（₩275,000）。關於各國合約與歸還規則，可參考[Starlink 合約與取消指南](/zh-hant/reviews/starlink-cancel-zh-hant)。"
+        "我們查看多個海外公開地址後發現三種常見做法：第一種是「同地址依方案拆開買斷或租賃」，例如馬來西亞吉隆坡同一個地址上，100 Mbps 方案（月費 RM 135）要求買斷 Mini X（RM 900，含運費 RM 89 今日實付 RM 989），而 Max 方案（月費 RM 235）則提供 Rental Kit (Mini X) RM 0 租賃（今日僅付運費 RM 89，取消時須歸還）。第二種是「依方案切換天線」，例如美國內華達州在 100 Mbps（US$ 55／月）提供 Starlink V5 + Router Mini 租賃 US$ 0，到了 200 Mbps 與 Max 才換成 Standard 4 X 套件；第三種則是「由買家自由點選硬體」，例如韓國首爾頁面可自由選購 Mini（₩160,000）或 Standard 4 X（₩275,000）。關於各國合約與歸還規則，可參考[Starlink 合約與取消指南](/zh-hant/reviews/starlink-cancel-zh-hant)。新客戶活動期間，部分地址的前幾期月費會有折扣，詳見[目前優惠指南](/zh-hant/reviews/starlink-black-friday-zh-hant)。"
       ],
       "comparisonTable": {
-        "caption": "2026 年 11 月 23 日於 starlink.com 各海外公開訂購頁讀取的硬體配對範例，實際條件以你的地址為準。",
+        "caption": "starlink.com 各海外公開訂購頁的硬體配對範例，實際條件以你的地址為準。",
         "headers": [
           "海外市場範例",
           "訂購頁提供的硬體",
@@ -78,7 +78,7 @@
           [
             "美國（內華達 100 Mbps／Max）",
             "V5 + Router Mini ／ Standard 4 X + Router Mini",
-            "租賃 US$ 0（月費 US$ 38.50／US$ 91）",
+            "租賃 US$ 0（月費 US$ 55／US$ 130）",
             "無年約，取消服務須歸還租賃設備"
           ],
           [
@@ -221,7 +221,7 @@
               },
               {
                 "label": "Max 月費（例）",
-                "value": "US$ 91／月（原價 US$ 130）"
+                "value": "US$ 130／月"
               },
               {
                 "label": "滿兩個週期後推薦抵扣",
@@ -230,7 +230,7 @@
               }
             ],
             "totalLabel": "下單當天實付（含運費）",
-            "totalValue": "US$ 20 ＋稅",
+            "totalValue": "US$ 21.52（含運費與稅費）",
             "note": "符合頁面條款下，30 天內取消服務並完好歸還設備可申請退還套件與首月費用。"
           },
           {
