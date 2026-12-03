@@ -30,7 +30,7 @@
       "initials": "BL"
     }
   ],
-  "description": "OpenClaw on Hostinger: with SONAR20, the VPS costs less over the first 24 months; managed renews for less and leaves the server to Hostinger. Who each one suits.",
+  "description": "OpenClaw on Hostinger: managed costs less over the first 24 months and at renewal, even with SONAR20 on the VPS, and leaves the server to Hostinger. Who each one suits.",
   "metaDescription": "OpenClaw on Hostinger with SONAR20 and 20% off the VPS: managed or VPS, the price, renewal, AI credits and who looks after the server.",
   "publishedAt": "October 21, 2026",
   "publishedAtISO": "2026-10-21",
@@ -46,7 +46,7 @@
     {
       "heading": "Quick answer",
       "paragraphs": [
-        "Choose managed if you want to avoid looking after a server, and the VPS if you want to install other programs on the same server and handle the configuration yourself. In our test in the Brazilian cart, SONAR20 gave 20% on the [Hostinger](/en/coupons/hostinger) VPS and was rejected on managed: with it, the KVM 1 costs less over the first 24 months. On renewal, managed costs less."
+        "Choose managed if you want to avoid looking after a server, and the VPS if you want to install other programs on the same server and handle the configuration yourself. In our test, SONAR20 gave 20% on the [Hostinger](/en/coupons/hostinger) VPS and was rejected on managed, yet managed still costs less over the first 24 months and on renewal."
       ]
     },
     {
@@ -167,14 +167,14 @@
       ],
       "postParagraphs": [
         "**Choose the VPS if:** you want full root access and to run other programs on the same server, such as a website or n8n; you know your way around a server, or want to learn, and accept updating and securing the system; or you need more memory and disk: KVM plans range from 4 GB to 32 GB of RAM.",
-        "**If in doubt, start with managed.** It doesn't require server knowledge and renews for less; the VPS is only cheaper over the first 24 months, with SONAR20."
+        "**If in doubt, start with managed.** It doesn't require server knowledge and costs less, over the first 24 months and at renewal, even with SONAR20 on the VPS."
       ],
-      "emphasis": "By the table, for anyone who wants OpenClaw online without looking after a server, the choice is managed: the KVM 1 with SONAR20 costs less over the first 24 months, but managed renews for less, and Hostinger handles updates and security, while on the VPS both fall to you."
+      "emphasis": "By the table, for anyone who wants OpenClaw online without looking after a server, the choice is managed: it costs less over the first 24 months and at renewal, even with SONAR20 on the KVM 1, and Hostinger handles updates and security, while on the VPS both fall to you."
     },
     {
       "heading": "SONAR20 coupon",
       "paragraphs": [
-        "Enter **SONAR20** in the cart for 20% off the first period of an eligible new purchase, including with an existing account. On 12, 24 and 48-month terms the 20% applies; on 1-month plans acceptance depends on the plan, so check the \"Coupon applied\" line in the cart before paying. Domain registration and renewal are excluded; renewal is charged at the list price. On managed, the code was rejected in our test in the Brazilian cart for APP 1 on a 24-month term. See the [SONAR20 guide](/en/reviews/hostinger-coupon-code-referral) and [Hostinger coupon page](/en/coupons/hostinger) for conditions."
+        "Enter **SONAR20** in the cart for 20% off the first period of an eligible new purchase, including with an existing account. On 12, 24 and 48-month terms the 20% applies; on 1-month plans acceptance depends on the plan, so check the \"Coupon applied\" line in the cart before paying. Domain registration and renewal are excluded; renewal is charged at the list price. On managed, the code was rejected in our test for APP 1 on a 24-month term. See the [SONAR20 guide](/en/reviews/hostinger-coupon-code-referral) and [Hostinger coupon page](/en/coupons/hostinger) for conditions."
       ],
       "postParagraphs": [
         "Hostinger is running a Black Friday campaign, and prices change. See [Hostinger's Black Friday](/en/reviews/hostinger-black-friday) and check the amount in the cart before you pay."
@@ -184,9 +184,9 @@
       "heading": "Frequently asked questions",
       "bullets": [
         "What is the Hostinger coupon code? The Hostinger coupon code is SONAR20, with 20% off the first period of an eligible new purchase: enter the code in the \"Have a coupon code?\" field in the cart and check the \"Coupon applied\" line before paying. Renewal is charged at the list price, with no discount.",
-        "Is Hostinger's managed OpenClaw worth it? It is for people who want the assistant without looking after a server: it renews for less than the KVM 1, though in the Brazilian cart the VPS with SONAR20 costs less over the first 24 months. Anyone who wants full root access and other programs on the server is better off with the VPS.",
+        "Is Hostinger's managed OpenClaw worth it? It is for people who want the assistant without looking after a server: it costs less than the KVM 1 over the first 24 months and at renewal, even with SONAR20 on the VPS. Anyone who wants full root access and other programs on the server is better off with the VPS.",
         "Do you need an OpenAI or Anthropic account? No. On both options you can use Hostinger's AI credits. You only need an account with a provider if you prefer your own key.",
-        "Does SONAR20 work on managed? Not in our test: in the Brazilian cart for APP 1 on a 24-month term, the code came back as invalid. On the VPS, the 20% applied.",
+        "Does SONAR20 work on managed? Not in our test: for APP 1 on a 24-month term, the code came back as invalid. On the VPS, the 20% applied.",
         "Does the managed plan work for Hermes Agent or Paperclip? Yes. OpenClaw, the other two and n8n use the same managed plans, at the same price, one app per plan. The Paperclip page does not list AI credits, so bring your own key.",
         "Can existing Hostinger customers use SONAR20? Yes, on an eligible new purchase with the same account; renewal of the current service is excluded. It gives 20% off the first term, and domain registration is also excluded. Check the cart total."
       ]

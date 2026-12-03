@@ -22,7 +22,7 @@
       "initials": "BL"
     }
   ],
-  "description": "Ich habe Starlink Mini X mit Router Mini im brasilianischen Tarif Residential Max getestet: Lieferung, Balkon-Test, 200 Mbit/s beim ersten Test und WLAN-Reichweite.",
+  "description": "Ich habe Starlink Mini X mit Router Mini im Tarif Residential Max getestet: Lieferung, Balkon-Test, 200 Mbit/s beim ersten Test und WLAN-Reichweite.",
   "metaDescription": "Starlink Mini X mit Router Mini zuhause getestet: Setup in 15 bis 20 Min., 200 Mbit/s im 1. Test auf dem Balkon und WLAN-Signal durch dicke Wände.",
   "publishedAt": "26. November 2026",
   "publishedAtISO": "2026-11-26",
@@ -42,7 +42,7 @@
     {
       "image": "/images/reviews/starlink/starlink-mini-x-caixa-fechada.webp",
       "alt": "Geschlossener Versandkarton des Starlink Mini X Kits auf einem Tisch",
-      "caption": "Außenverpackung des Starlink Mini X Kits nach der Lieferung bei mir zuhause in Brasilien.",
+      "caption": "Außenverpackung des Starlink Mini X Kits nach der Lieferung bei mir zuhause.",
       "objectFit": "cover",
       "aspectRatio": 1.6842
     },
@@ -55,7 +55,7 @@
     },
     {
       "image": "/images/reviews/starlink/starlink-mini-x-traseira-portas-anatel.webp",
-      "alt": "Rückseite der Starlink Mini X Antenne mit aufgeklapptem Standfuß, DC-Stromeingang, abgedichtetem RJ45-Anschluss und brasilianischem Anatel-Siegel",
+      "alt": "Rückseite der Starlink Mini X Antenne mit aufgeklapptem Standfuß, DC-Stromeingang, abgedichtetem RJ45-Anschluss und Anatel-Siegel",
       "caption": "Unter dem ausklappbaren Ständer der Mini X sitzen der Stromanschluss und der durch einen Dichtstopfen geschützte RJ45-Port.",
       "objectFit": "contain",
       "aspectRatio": 0.5631
@@ -69,7 +69,7 @@
     },
     {
       "image": "/images/reviews/starlink/starlink-mini-roteador-portas-base.webp",
-      "alt": "Metallfuß und Unterseite des Starlink Router Mini mit den zwei nummerierten Ethernet-Ports 1 und 2 sowie brasilianischer Anatel-Zulassung",
+      "alt": "Metallfuß und Unterseite des Starlink Router Mini mit den zwei nummerierten Ethernet-Ports 1 und 2 sowie Anatel-Zulassung",
       "caption": "Der Router Mini bringt einen eigenen Metallfuß mit und bietet an der Unterseite zwei kabelgebundene Ethernet-Ports (1 und 2).",
       "objectFit": "cover",
       "aspectRatio": 1.7758
@@ -94,10 +94,10 @@
       "paragraphs": [
         "Wenn die Glasfaserleitung im Viertel mitten in der Arbeit schwankt oder ausfällt, lohnt sich eine unabhängige Zweitleitung selbst an einer städtischen Adresse mit Kabelanschluss.",
         "Am 19.11.2026 habe ich das Starlink Mini X Kit im Tarif Residential Max gekauft. Das Kit kam mit der Antenne, dem Netzteil-Zubehör und einem Router Mini mit eigener Basis. Die Bestellung traf sieben Tage später, am 26.11.2026, gut verpackt ein, jedes Teil getrennt in geformten Zellstofffächern.",
-        "Direkt nach dem Kauf auf der offiziellen Website konnte ich die im brasilianischen Tarif kostenlos enthaltene (das ist je nach Land unterschiedlich) professionelle Montage über einen von Starlink verlinkten Partner terminieren; der Besuch ist für den 10.12.2026 angesetzt. Wer erstmals abonniert, sichert sich bei Bestellung auf starlink.com über den offiziellen Link auf unserer [Starlink-Empfehlungsseite](/de/coupons/starlink) nach zwei pünktlich bezahlten Zyklen 45 € Rechnungsgutschrift (und der Empfehlende erhält denselben Betrag), zusätzlich zum 30-Tage-Fenster zum Testen und unbeschädigten Zurücksenden, falls das Signal vor Ort nicht passt."
+        "Direkt nach dem Kauf auf der offiziellen Website konnte ich die im Tarif kostenlos enthaltene (das ist je nach Land unterschiedlich) professionelle Montage über einen von Starlink verlinkten Partner terminieren; der Besuch ist für den 10.12.2026 angesetzt. Wer erstmals abonniert, sichert sich bei Bestellung auf starlink.com über den offiziellen Link auf unserer [Starlink-Empfehlungsseite](/de/coupons/starlink) nach zwei pünktlich bezahlten Zyklen 45 € Rechnungsgutschrift (und der Empfehlende erhält denselben Betrag), zusätzlich zum 30-Tage-Fenster zum Testen und unbeschädigten Zurücksenden, falls das Signal vor Ort nicht passt."
       ],
       "comparisonTable": {
-        "caption": "In meiner Bestellung im brasilianischen Tarif Residential Max gelieferte Geräte und abgelesene Etikettendaten.",
+        "caption": "In meiner Bestellung im Tarif Residential Max gelieferte Geräte und abgelesene Etikettendaten.",
         "headers": [
           "Bestelltes Gerät",
           "Modell und Zulassung",
@@ -106,12 +106,12 @@
         "rows": [
           [
             "Starlink Mini X Kit (mit integriertem Router)",
-            "UTA-231, Schutzart IP67 Typ 4, Anatel Brasilien 01537-25-13890",
-            "Ausklappbarer Ständer hinten, graues DC-Stromkabel, 60-W-Netzteil (UTP-231P, Brasilien-Stecker) und Rohradapter"
+            "UTA-231, Schutzart IP67 Typ 4, Anatel 01537-25-13890",
+            "Ausklappbarer Ständer hinten, graues DC-Stromkabel, 60-W-Netzteil (UTP-231P) und Rohradapter"
           ],
           [
             "Starlink Router Mini (im Mini-X-Kit enthalten)",
-            "Anatel Brasilien 03912-25-13890",
+            "Anatel 03912-25-13890",
             "Metallstandfuß, kompaktes Netzteil (UTP-251L) und 2 nummerierte RJ45-Ethernet-Ports (1 und 2) unten"
           ]
         ]
@@ -157,8 +157,8 @@
       },
       "image": {
         "src": "/images/reviews/starlink/starlink-mini-x-app-painel-residencial-max.webp",
-        "alt": "Portugiesisches App-Dashboard auf meinem brasilianischen Gerät mit der Mini-Antenne im Tarif Residential Max beim Update-Download bei 86 %",
-        "caption": "Portugiesisches Starlink-App-Dashboard meines brasilianischen Geräts mit der Mini im Tarif Residential Max beim Erst-Update.",
+        "alt": "Portugiesisches App-Dashboard auf meinem Gerät mit der Mini-Antenne im Tarif Residential Max beim Update-Download bei 86 %",
+        "caption": "Portugiesisches Starlink-App-Dashboard meines Geräts mit der Mini im Tarif Residential Max beim Erst-Update.",
         "objectFit": "portrait",
         "aspectRatio": 0.4943
       },
@@ -189,7 +189,7 @@
             "label": "Upload im 1. Test",
             "value": "19",
             "unit": " Mbit/s",
-            "note": "Brasilianischer Tarif Residential Max"
+            "note": "Tarif Residential Max"
           },
           {
             "label": "Latenz (Ping)",
@@ -243,7 +243,7 @@
       "image": {
         "src": "/images/reviews/starlink/starlink-mini-x-app-configuracoes.webp",
         "alt": "Einstellungsmenü der portugiesischen Starlink-App mit Reitern für Router und Starlink, Ruhezeitplan und Zurücksetzen der Hinderniskarte",
-        "caption": "Einstellungsmenü der Antenne in der portugiesischen Starlink-App meines brasilianischen Geräts.",
+        "caption": "Einstellungsmenü der Antenne in der portugiesischen Starlink-App meines Geräts.",
         "objectFit": "portrait",
         "aspectRatio": 0.4943
       },

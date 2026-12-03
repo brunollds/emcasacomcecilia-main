@@ -169,7 +169,7 @@
       "heading": "속도 외에 달라지는 점: 안테나(Mini vs Standard), 약정, 설치 비용",
       "paragraphs": [
         "해외 3단계 요금제(100 / 200 / Max)에서는 요금제 선택이 곧 안테나와 설치 비용으로 이어집니다. 유럽은 100Mbps에서 Mini X(0 € 임대)를 주지만 200Mbps와 Max부터는 Standard 4(0 € 임대)로 바뀌고, 영국은 세 요금제 모두 Standard 4(£0 임대)입니다. 무료 전문 설치(172 € / £74 절약)는 Max에만 포함됩니다. 미국에서는 100Mbps가 Starlink V5(전문 설치 $99), 200Mbps가 Standard 4 X(전문 설치 $49), Max가 Standard 4 X(전문 설치 $0) 구성입니다.",
-        "반면 한국 주문 화면에서는 100Mbps를 고르든 맥스를 고르든 구매할 키트(Mini ₩160,000 또는 Standard 4 X ₩275,000)를 사용자가 직접 선택하며, 두 경우 모두 12개월 약정이나 임대 반납 의무가 없습니다. 참고로 브라질(Max 보조금 키트 R$ 49는 12개월 약정 및 중도 해지 위약금 부과, 100Mbps는 무약정)이나 멕시코(Standard 4 X 12개월 약정)처럼 국가에 따라 12개월 약정이 붙기도 합니다. 해지·환불 규정은 [스타링크 약정과 해지 가이드](/ko/reviews/starlink-cancel-ko)에서, 두 키트의 소비전력·Wi-Fi 범위·포트 차이는 [스타링크 Mini vs Standard 비교](/ko/reviews/starlink-mini-or-standard-ko)에서 자세히 다룹니다."
+        "반면 한국 주문 화면에서는 100Mbps를 고르든 맥스를 고르든 구매할 키트(Mini ₩160,000 또는 Standard 4 X ₩275,000)를 사용자가 직접 선택하며, 두 경우 모두 12개월 약정이나 임대 반납 의무가 없습니다. 참고로 멕시코(Standard 4 X 12개월 약정)처럼 국가에 따라 12개월 약정이 붙기도 합니다. 해지·환불 규정은 [스타링크 약정과 해지 가이드](/ko/reviews/starlink-cancel-ko)에서, 두 키트의 소비전력·Wi-Fi 범위·포트 차이는 [스타링크 Mini vs Standard 비교](/ko/reviews/starlink-mini-or-standard-ko)에서 자세히 다룹니다."
       ],
       "image": {
         "src": "/images/reviews/starlink/starlink-antena-roteador-oficial.webp",

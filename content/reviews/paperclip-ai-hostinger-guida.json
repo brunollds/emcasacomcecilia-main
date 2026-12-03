@@ -45,7 +45,7 @@
     {
       "heading": "Risposta rapida",
       "paragraphs": [
-        "Paperclip organizza squadre di agenti IA con ruoli, obiettivi, budget e approvazioni, collegate ai modelli con i tuoi account. Su [Hostinger](/it/coupons/hostinger) la scelta principale riguarda chi gestisce il server: Hostinger nel piano gestito o tu sul VPS. Nel nostro test nel carrello brasiliano, SONAR20 ha dato il 20% sul VPS ed è stato rifiutato sul gestito."
+        "Paperclip organizza squadre di agenti IA con ruoli, obiettivi, budget e approvazioni, collegate ai modelli con i tuoi account. Su [Hostinger](/it/coupons/hostinger) la scelta principale riguarda chi gestisce il server: Hostinger nel piano gestito o tu sul VPS. Nel nostro test, SONAR20 ha dato il 20% sul VPS ed è stato rifiutato sul gestito."
       ]
     },
     {
@@ -159,7 +159,7 @@
     {
       "heading": "Codice SONAR20",
       "paragraphs": [
-        "Inserisci **SONAR20** nel campo \"Have a coupon code?\" del carrello: 20% sul primo periodo di un nuovo acquisto idoneo, anche con account esistente. Sui cicli da 12, 24 e 48 mesi il 20% si applica; sui piani da 1 mese l'accettazione dipende dal piano, quindi controlla la riga \"Coupon applied\" nel carrello prima di pagare. La registrazione di domini è esclusa e il rinnovo si paga al prezzo di listino, senza sconto. Sul gestito, il codice è stato rifiutato nel nostro test nel carrello brasiliano dell'APP 1 da 24 mesi. Consulta le condizioni nella [pagina Hostinger](/it/coupons/hostinger). Dove incollare il codice è spiegato in [come usare il codice SONAR20](/it/reviews/coupon-hostinger-codice-invito)."
+        "Inserisci **SONAR20** nel campo \"Have a coupon code?\" del carrello: 20% sul primo periodo di un nuovo acquisto idoneo, anche con account esistente. Sui cicli da 12, 24 e 48 mesi il 20% si applica; sui piani da 1 mese l'accettazione dipende dal piano, quindi controlla la riga \"Coupon applied\" nel carrello prima di pagare. La registrazione di domini è esclusa e il rinnovo si paga al prezzo di listino, senza sconto. Sul gestito, il codice è stato rifiutato nel nostro test dell'APP 1 da 24 mesi. Consulta le condizioni nella [pagina Hostinger](/it/coupons/hostinger). Dove incollare il codice è spiegato in [come usare il codice SONAR20](/it/reviews/coupon-hostinger-codice-invito)."
       ]
     },
     {
@@ -184,7 +184,7 @@
         "Paperclip è affidabile? Si può verificare che il codice è pubblico, che il repository indica il team Paperclip (Paperclip Labs, Inc. nell’avviso di copyright) come responsabile, e che le falle di sicurezza si segnalano tramite un canale ufficiale su GitHub.",
         "Serve una chiave API? Nella maggior parte dei casi, sì. Sul gestito, Hostinger accetta una chiave API di OpenAI, Anthropic, Gemini o Cursor, oppure un abbonamento ChatGPT attivo. Sul VPS, la pagina chiede di portare le proprie chiavi. Sul computer, il README accetta anche l’abbonamento a Claude o a Codex, senza chiave API.",
         "Funziona con Ollama? Dipende dall’agente che colleghi. Il README di Paperclip non cita Ollama, un programma per far girare un modello IA sul proprio computer. OpenClaw, per esempio, documenta modelli locali; in Paperclip, il modello resta all’agente che colleghi.",
-        "SONAR20 vale sul gestito? Non nel nostro test: nel carrello brasiliano dell'APP 1 da 24 mesi, il codice è tornato come non valido. Sul VPS, il 20% è stato applicato.",
+        "SONAR20 vale sul gestito? Non nel nostro test: sull'APP 1 da 24 mesi, il codice è tornato come non valido. Sul VPS, il 20% è stato applicato.",
         "SONAR20 vale per chi è già cliente di Hostinger? Sì, sugli acquisti nuovi: chi ha già un account e sottoscrive un piano o un prodotto nuovo ottiene comunque il 20%. Il rinnovo di un piano che hai già si paga al prezzo di listino, senza sconto."
       ]
     }
