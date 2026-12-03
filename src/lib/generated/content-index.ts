@@ -99126,7 +99126,7 @@ const reviewsChunk0: unknown[] = [
         },
         "postParagraphs": [
           "O brinde entra por cima dessa conta. Com qualquer peça na sacola, o bloco \"Brindes disponíveis\" libera uma T-Shirt Oversized Algodão por R$ 0,00, e você escolhe cor e tamanho. Quem compra a Comfort, portanto, leva também uma oversized. A loja não publica as regras do brinde além da faixa do site: confira se ele aparece na sacola antes de pagar.",
-          "O [kit Brazil Edition](https://www.cleastore.com.br/produto/kit-3-t-shirts-oversized-brazil-edition-4333) estava sem tamanhos disponíveis na nossa leitura. Tecido, lavagem e medidas das duas camisetas estão em [Camiseta Cléa Store é boa? Oversized ou Comfort e quando o kit compensa](/reviews/camiseta-clea-store-e-boa)."
+          "O [kit Brazil Edition](https://www.cleastore.com.br/produto/kit-3-t-shirts-oversized-brazil-edition-4333) estava sem tamanhos disponíveis na nossa leitura. Tecido, lavagem e medidas das duas camisetas estão em [Camiseta Cléa Store é boa? Oversized ou Comfort, e vale o kit?](/reviews/camiseta-clea-store-e-boa)."
         ]
       },
       {
@@ -110810,7 +110810,7 @@ const reviewsChunk0: unknown[] = [
     "slug": "hostinger-e-confiavel",
     "locale": "pt",
     "translationKey": "hostinger-trust-guide",
-    "title": "Hostinger é confiável? Empresa, reembolso de 30 dias e renovação automática",
+    "title": "Hostinger é confiável? Empresa, 30 dias para pedir reembolso e renovação automática",
     "seoTitle": "Hostinger é confiável? Reembolso e renovação",
     "type": "Editorial",
     "category": "confianca-reputacao",
@@ -146444,7 +146444,7 @@ const reviewsChunk0: unknown[] = [
   {
     "id": 599,
     "slug": "camiseta-clea-store-e-boa",
-    "title": "Camiseta Cléa Store é boa? Oversized ou Comfort e quando o kit compensa",
+    "title": "Camiseta Cléa Store é boa? Oversized ou Comfort, e vale o kit?",
     "seoTitle": "Camiseta Cléa Store é boa? Tecido, kits e preço [2026]",
     "type": "Guia de Escolha",
     "category": "guias-praticos-utilidade",
@@ -211029,7 +211029,7 @@ const reviewsChunk1: unknown[] = [
     "slug": "hostinger-renovacao-cupom-sonar20",
     "locale": "pt",
     "translationKey": "hostinger-renovacao-cupom",
-    "title": "Renovação Hostinger: o cupom SONAR20 vale, quanto custa e até quando pedir reembolso?",
+    "title": "O cupom SONAR20 vale na renovação da Hostinger? Preço e reembolso",
     "seoTitle": "Renovação Hostinger: SONAR20 vale? Preço e reembolso",
     "type": "Guia de Decisão",
     "category": "guias-praticos-utilidade",
@@ -276003,13 +276003,13 @@ const reviewsChunk2: unknown[] = [
       {
         "heading": "Resposta rápida",
         "paragraphs": [
-          "A Barbour's Beauty mantém reputação RA1000 e nota 9,0 no Reclame Aqui no semestre de junho a novembro de 2026, com 98,6% das reclamações respondidas e 97,6% resolvidas entre as avaliadas. O ponto de atenção, na aba geral, segue sendo produto não recebido (32,57%). Se decidir comprar, o [cupom Barbour's](/cupons/barbours) CECILIALINHARES dá 10% OFF."
+          "A Barbour's Beauty mantém reputação RA1000 e nota 9,0 no Reclame Aqui no semestre de junho a novembro de 2026, com 98,6% das reclamações respondidas e 97,6% resolvidas entre as avaliadas. O ponto de atenção, na aba geral, segue sendo produto não recebido. Se decidir comprar, o [cupom Barbour's](/cupons/barbours) CECILIALINHARES dá 10% OFF."
         ]
       },
       {
         "heading": "A nota e os indicadores do semestre",
         "paragraphs": [
-          "Consultamos o perfil da Barbours Beauty no Reclame Aqui em 2 de dezembro de 2026, na aba de seis meses. Essa aba cobre as reclamações abertas de junho a novembro de 2026, e é dela que saem a reputação e a nota atuais (na aba de 12 meses e no fechado de 2025, a reputação também é RA1000, com nota 8,6; na aba Geral, Ótima, nota 8,2)."
+          "Consultamos o perfil da Barbours Beauty no Reclame Aqui em 2 de dezembro de 2026, na aba de seis meses. Essa aba cobre as reclamações abertas de junho a novembro de 2026, e é dela que saem a reputação e a nota."
         ],
         "comparisonTable": {
           "caption": "Indicadores da aba de seis meses (junho a novembro de 2026) no perfil da Barbours Beauty no Reclame Aqui. Solução e voltariam a fazer negócio contam só as reclamações avaliadas.",
@@ -337414,7 +337414,7 @@ const reviewsChunk2: unknown[] = [
           "Regra prática, sem teste nosso: a divisão abaixo olha só as notas e famílias que a loja publica na ficha de cada frasco. Não é ranking nem diz como cada um cheira ou dura na pele, mas ajuda a separar os seis por perfil:"
         ],
         "bullets": [
-          "**Cítrico aquático para calor e rotina diurna:** o **Ocean Homme** (referência Acqua di Giò Elixir) é o único que traz notas aquáticas e folhas de violeta no corpo, fechando com couro, patchouli e vetiver.",
+          "**Cítrico aquático:** o **Ocean Homme** (referência Acqua di Giò Elixir) é o único que traz notas aquáticas e folhas de violeta no corpo, fechando com couro, patchouli e vetiver.",
           "**Cítrico especiado e chá preto:** o **Signature Homme** (referência Imagination) combina três cítricos na saída com gengibre, cardamomo e flor de laranjeira, sobre fundo de chá preto, olíbano e guaiaco.",
           "**Fougère seco e aromático:** o **Bold Homme** (referência Sauvage) abre com bergamota, toranja e maçã e junta lavanda, pimenta-rosa, cedro, patchouli e musgo de carvalho, sem baunilha no fundo.",
           "**Amadeirado fresco com menta e sândalo:** o **Seduction Homme** (referência Bleu) mistura toranja, gengibre e menta na abertura e no corpo e fecha em cedro, sândalo e lábdano.",
@@ -343715,7 +343715,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "starlink-mini-ou-padrao-qual-escolher",
     "translationKey": "starlink-mini-ou-padrao",
     "locale": "pt",
-    "title": "Starlink Mini (Mini X) ou Padrão (Standard V4): qual escolher?",
+    "title": "Starlink Mini ou Padrão: qual escolher?",
     "seoTitle": "Starlink Mini ou Padrão (Standard): qual escolher?",
     "type": "Comparativo",
     "category": "guias-praticos-utilidade",
@@ -359795,7 +359795,7 @@ const reviewsChunk2: unknown[] = [
     "slug": "proton-unlimited-vale-a-pena",
     "locale": "pt",
     "translationKey": "proton-unlimited-vale-a-pena",
-    "title": "Proton Unlimited vale a pena? O que vem nos 500 GB e quando compensa mais que os planos avulsos",
+    "title": "Proton Unlimited vale a pena? Quando compensa mais que os planos avulsos",
     "seoTitle": "Proton Unlimited vale a pena? O que inclui e preço real",
     "type": "Guia de Compra",
     "category": "guias-praticos-utilidade",
